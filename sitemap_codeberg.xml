@@ -61,10 +61,6 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-biquaternion-algebra-does-not-support-a-spectral-triple-candidate-data-and-axiom-failures.html</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -74,7 +70,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-spectral-triple-obstruction-why-the-natural-candidate-fails.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-computational-cost-of-biquaternion-arithmetic.html</loc>
@@ -1630,7 +1630,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-truncated-thermodynamics-above-m-c-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute.html</loc>
@@ -1666,7 +1666,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html</loc>
@@ -1702,11 +1702,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/two-thresholds-in-one-row-the-decoupling-limit-above-m-vr.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-only-ratio-the-phase-owns.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-phase-has-a-screening-length-after-all.html</loc>
@@ -1714,7 +1714,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-limit-the-one-computed-number-lives-in.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html</loc>
@@ -1918,7 +1918,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-deleted-row-is-invisible-where-the-numbers-are-taken.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/not-a-correction-a-term.html</loc>
@@ -2034,7 +2034,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-corner-that-lost-its-length.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/nine-marginal-and-one-relevant.html</loc>
@@ -2062,7 +2062,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/six-corners-carry-a-mass-and-no-two-die-alike.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/three-corners-never-mention-a-mass.html</loc>
@@ -2162,7 +2162,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-length-that-exists-only-because-of-the-loop.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/nine-marginal-and-no-relevant.html</loc>
@@ -2278,7 +2278,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-corner-that-prints-one-number-sixteen-times.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-relevant-operator-the-ceiling-left-standing.html</loc>
@@ -3046,7 +3046,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts.html</loc>
@@ -3218,11 +3218,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-eikonal-of-four-carriers-one-phase-and-three-transport-rules.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/bohr-sommerfeld-survives-twice-the-two-actions-whose-expansion-terminates.html</loc>
@@ -3250,7 +3250,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/three-is-not-an-approximation-the-only-count-no-experiment-can-move.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html</loc>
@@ -3474,15 +3474,15 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html</loc>
@@ -3510,7 +3510,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census.html</loc>
@@ -3694,11 +3694,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html</loc>
@@ -3706,11 +3706,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html</loc>
@@ -4122,7 +4122,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused.html</loc>
@@ -4385,10 +4385,6 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-biquaternion-algebra-does-not-support-a-spectral-triple-candidate-data-and-axiom-failures_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom_simplified.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -4398,7 +4394,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-spectral-triple-obstruction-why-the-natural-candidate-fails_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-computational-cost-of-biquaternion-arithmetic_simplified.html</loc>
@@ -5974,7 +5974,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-truncated-thermodynamics-above-m-c-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute_simplified.html</loc>
@@ -6010,7 +6010,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase_simplified.html</loc>
@@ -6050,7 +6050,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-only-ratio-the-phase-owns_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-phase-has-a-screening-length-after-all_simplified.html</loc>
@@ -6058,7 +6058,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-limit-the-one-computed-number-lives-in_simplified.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down_simplified.html</loc>
@@ -6066,7 +6066,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/thirteen-refusals-thirteen-counts_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-static-corner-used-and-never-named_simplified.html</loc>
@@ -6406,7 +6406,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/six-corners-carry-a-mass-and-no-two-die-alike_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/three-corners-never-mention-a-mass_simplified.html</loc>
@@ -6506,7 +6506,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-length-that-exists-only-because-of-the-loop_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/nine-marginal-and-no-relevant_simplified.html</loc>
@@ -6622,7 +6622,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-corner-that-prints-one-number-sixteen-times_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-relevant-operator-the-ceiling-left-standing_simplified.html</loc>
@@ -7562,11 +7562,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-eikonal-of-four-carriers-one-phase-and-three-transport-rules_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/bohr-sommerfeld-survives-twice-the-two-actions-whose-expansion-terminates_simplified.html</loc>
@@ -7794,15 +7794,15 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/interference-without-a-force-what-the-corner-deletes-and-what-survives-it_simplified.html</loc>
@@ -7830,7 +7830,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/four-corners-on-four-coordinates-the-only-category-without-a-composite_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census_simplified.html</loc>
@@ -7838,7 +7838,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/decoupling-without-a-distance-the-corner-that-became-the-premise_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero_simplified.html</loc>
@@ -7946,7 +7946,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order_simplified.html</loc>
@@ -8014,11 +8014,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy_simplified.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three_simplified.html</loc>
@@ -8026,11 +8026,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops_simplified.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not_simplified.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-planar-limit-and-the-two-small-parameters-at-n-equals-three_simplified.html</loc>

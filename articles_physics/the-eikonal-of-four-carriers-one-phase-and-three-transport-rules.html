@@ -79,7 +79,7 @@
 writes each field as an amplitude times a phase. Is the phase the same object for every carrier, and is the transport
 the same?</p>
 <p><strong>The claim.</strong> The phase is one function and the transport is not: a massless vector keeps two polarisations, a
-massive one keeps three and loses the longitudinal component at order $\varepsilon$, a Dirac field transports a spin
+massive one keeps three and loses the longitudinal component at order $\varepsilon_{\mathrm{ad}}$, a Dirac field transports a spin
 density and a scalar only a current. Four carriers, one eikonal equation, and the corner's exactness is a property of
 the scalar and of nothing else.</p>
 <p><strong>The answer.</strong></p>
@@ -99,7 +99,7 @@ adiabatic-action article. It is not a claim that the four transports are unrelat
 not a claim that the scalar is the only carrier with an eikonal; it is the only one whose eikonal closes exactly.</p>
 <p><strong>Standing.</strong> The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The carriers are
 the scalar (the Higgs), the Dirac field (the fermions), the massless vector (the photon and gluons) and the massive
-vector ($W$ and $Z$). The parameter used is $\varepsilon=\lambda/(2\pi L)$, assumed small.</p>
+vector ($W$ and $Z$). The parameter used is $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$, assumed small.</p>
 <h2 id="one-phase">One Phase</h2>
 <p>The eikonal ansatz is the same for all four carriers, and so is the equation the phase obeys.</p>
 <p><strong>The ansatz.</strong> Write each field as $\phi(x)=a(x)e^{2\pi iS(x)}$, with $a$ slowly varying and $S$ rapidly varying.
@@ -139,7 +139,7 @@ spin to the field gradient.</p>
 transports the transverse polarisation along the ray; the two components do not mix at leading order.</p>
 <p><strong>The massive vector.</strong> The amplitude has three components, and the transport is a $3\times3$ system. The longitudinal
 component's amplitude is suppressed by $m/E$ relative to the transverse ones, so it disappears at order
-$\varepsilon$.</p>
+$\varepsilon_{\mathrm{ad}}$.</p>
 <p><strong>The table.</strong> The four transports side by side.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -188,10 +188,10 @@ equals the number of components that can vary along the ray, and only the scalar
 <p><strong>The polarisations.</strong> A massive spin-one field has three polarisations: two transverse and one longitudinal. A
 massless one has two. The difference is the longitudinal mode.</p>
 <p><strong>The suppression.</strong> The longitudinal polarisation vector is $\epsilon_L^\mu\sim k^\mu/m$ at high momentum, and the
-amplitude for emitting it is suppressed by $m/E$ relative to the transverse amplitudes. That ratio is $\varepsilon$,
+amplitude for emitting it is suppressed by $m/E$ relative to the transverse amplitudes. That ratio is $\varepsilon_{\mathrm{ad}}$,
 the eikonal parameter.</p>
 <p><strong>The consequence.</strong> At leading eikonal order the massive vector transports like a massless one: two transverse
-components. The third component appears at order $\varepsilon$, and it is the one that carries the Goldstone
+components. The third component appears at order $\varepsilon_{\mathrm{ad}}$, and it is the one that carries the Goldstone
 degree of freedom.</p>
 <p><strong>Why that matters for the phase.</strong> The phase is unchanged. The longitudinal mode's suppression is a statement about
 the amplitude, not about the phase, which is why one phase can serve a two-component and a three-component transport.</p>
@@ -236,7 +236,7 @@ difference concrete, and the count is the article's cleanest single table.</p>
 </tbody>
 </table></div>
 <p>The counts are the on-shell degrees of freedom times two for the complex amplitude, and the last column is whether
-the leading transport is a closed equation for those data or needs the next order in $\varepsilon$ to close.</p>
+the leading transport is a closed equation for those data or needs the next order in $\varepsilon_{\mathrm{ad}}$ to close.</p>
 <h2 id="the-dirac-field-transports-spin">The Dirac Field Transports Spin</h2>
 <p>The spinor's transport is the one that carries the most structure, and it is where the eikonal's approximation is
 visible.</p>
@@ -244,23 +244,23 @@ visible.</p>
 $u\bar u$ along the ray. The leading term is the classical spin precession in the background field.</p>
 <p><strong>The subleading coupling.</strong> The field gradient couples to the spin through the same commutator that produced the
 spin–orbit half. The eikonal's leading order drops that coupling, and the dropped term is the spin–orbit piece.</p>
-<p><strong>The consequence for the corner.</strong> The Dirac eikonal is exact only to leading order in $\varepsilon$; the spin
+<p><strong>The consequence for the corner.</strong> The Dirac eikonal is exact only to leading order in $\varepsilon_{\mathrm{ad}}$; the spin
 transport is an approximation. The scalar's transport, by contrast, has no spin to couple and closes at leading order.</p>
 <p><strong>The comparison.</strong> The scalar's one equation is exact for the eikonal ansatz; the Dirac's matrix equation is exact
 only in the leading eikonal limit. That is the precise sense in which the corner's exactness belongs to the scalar.</p>
 <p><strong>What the Dirac transport drops.</strong> The dropped term is the field-gradient coupling to the spin, which is the same
 commutator $[D_\mu,D_\nu]$ that produces the spin–orbit half. Its size relative to the leading transport is
-$\varepsilon$ times the ratio of the spin precession rate to the orbital rate, which in a Coulomb field is
-$\varepsilon\times\tfrac12$. The eikonal's error for a spinor is therefore not merely of order $\varepsilon$; it is of
-order $\varepsilon/2$, and the half appears again in a third place.</p>
+$\varepsilon_{\mathrm{ad}}$ times the ratio of the spin precession rate to the orbital rate, which in a Coulomb field is
+$\varepsilon_{\mathrm{ad}}\times\tfrac12$. The eikonal's error for a spinor is therefore not merely of order $\varepsilon_{\mathrm{ad}}$; it is of
+order $\varepsilon_{\mathrm{ad}}/2$, and the half appears again in a third place.</p>
 <h2 id="why-the-scalar-is-exact">Why the Scalar Is Exact</h2>
 <p>The scalar's transport is a conservation law, and a conservation law does not need a spin structure.</p>
 <p><strong>The closure.</strong> The scalar's amplitude is one complex number. The transport equation is one real equation for its
 modulus. There is no leftover component and no matrix structure, so the equation closes on the ansatz.</p>
 <p><strong>The contrast.</strong> The Dirac amplitude has four complex components; the vector has four. Their transports are matrix
-equations, and the leading eikonal truncates them. The truncation is an approximation, controlled by $\varepsilon$.</p>
+equations, and the leading eikonal truncates them. The truncation is an approximation, controlled by $\varepsilon_{\mathrm{ad}}$.</p>
 <p><strong>The exactness claim.</strong> The corner is exact where the transport closes, and it closes only for the scalar. For the
-other three carriers the eikonal is an approximation whose error is the next order in $\varepsilon$.</p>
+other three carriers the eikonal is an approximation whose error is the next order in $\varepsilon_{\mathrm{ad}}$.</p>
 <p><strong>The honest scope.</strong> "Exact" here means exact for the eikonal ansatz at the eikonal order, not exact for the
 full quantum theory. The scalar's leading eikonal has no truncation of its own transport; the others do.</p>
 <p><strong>A worked comparison.</strong> In a Coulomb field the scalar's eikonal reproduces the exact Klein–Gordon phase, because
@@ -272,7 +272,7 @@ wavelength is small compared with the radius of curvature of the wavefront. Thre
 <h2 id="the-refusal">The Refusal</h2>
 <p>The corner refuses two universalities.</p>
 <p><strong>It refuses a universal transport.</strong> The phase is one function; the transport is four. A calculation that uses the
-scalar's transport for a vector or a spinor is wrong at order $\varepsilon$.</p>
+scalar's transport for a vector or a spinor is wrong at order $\varepsilon_{\mathrm{ad}}$.</p>
 <p><strong>It refuses a universal polarisation count.</strong> The counts $1,2,2,3$ are the carriers' on-shell degrees of freedom, and
 they are not the same. The eikonal does not make them the same; it only makes the phase the same.</p>
 <p><strong>What remains.</strong> One phase, four transports, and an exactness that belongs to the scalar. That is the article's
@@ -281,7 +281,7 @@ content, and it is a statement about the solutions and not about the density.</p
 <p>The corpus states the eikonal phase equation in the adiabatic-action article and the polarisation counts in the
 vector articles. What is not already there is the table of four transports and the statement that the eikonal's
 exactness is a property of the scalar alone: the scalar's transport closes, and the other three are approximations
-controlled by $\varepsilon$. The one thing this article adds is that table and that attribution.</p>
+controlled by $\varepsilon_{\mathrm{ad}}$. The one thing this article adds is that table and that attribution.</p>
 <h2 id="notation">Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -300,7 +300,7 @@ controlled by $\varepsilon$. The one thing this article adds is that table and t
 <td>the eikonal amplitude</td>
 </tr>
 <tr>
-<td>$\varepsilon$</td>
+<td>$\varepsilon_{\mathrm{ad}}$</td>
 <td>the short-wavelength parameter</td>
 </tr>
 <tr>
