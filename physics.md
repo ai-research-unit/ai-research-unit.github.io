@@ -802,6 +802,9 @@
 <a href="articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html">The Covariant Derivative and Connection in Biquaternionic Form</a>
 <!-- the covariant derivative and its components; the covariant derivative as a derivation; local covariance and what it forces; the connection as a orbit; the curvature as the commutator of covariant derivatives; the covariant square and the curvature term; the representative and the gravitational connection; the making local/variation commutativity of the internal case and its failure for the standard gravitational coupling, and an external construction in which one algebra-valued connection carries both the local $U(1)$ and the Lorentz connection. **And a central connection multiplies no rate: commuting with every parameter, it cannot pair two of them, so minimal coupling changes exactly one object.** -->
 
+<a href="articles_physics/the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html">The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism</a>
+<!-- the substitution on the chiral pair with the potential central per component; covariance in the massive case and in the massless one; the two momenta and the sign forced by local invariance; the absorbing potential as the free equation at a rotated field; a constant potential as a pure gradient with no pair creation because the connection is central and one-sided; **the natural bilinear $i\tilde\Xi\tilde\Xi^{*}$ is material-sector and not conserved, so the conserved interaction current is not a product of the field with its conjugate inside the algebra**; and why the substitution cannot transfer to the two-sided form. -->
+
 <a href="articles_physics/connection-curvature-and-the-bianchi-identity-in-biquaternionic-form.html">Connection Curvature and the Bianchi Identity in Biquaternionic Form</a>
 <!-- the covariant derivative and the curvature it defines; the curvature as an algebra element, not a matrix commutator; the covariant derivative on the curvature, two-sided not one-sided; the Bianchi identity; the Bianchi identity as the Jacobi identity; explicit verification on a non-abelian connection; whether one biquaternion equation can carry the Bianchi identity. -->
 
@@ -6835,8 +6838,14 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <!-- the equations above solved. The exact solutions already stated in *The Particular Cases and
      Approximations* — the self-dual potential, the null field, the shock waves and the retarded
-     potentials — stay there and are not repeated. To write: the solutions of the coupled system — the
-     Coulomb problem, the bound states, the external-field solutions and the step and barrier problems. -->
+     potentials — stay there and are not repeated. The one background with a closed solution is here: a
+     constant potential is a pure gradient, so the coupled equation is the free one at the shifted
+     wavevector, the mass shell is translated and not resized, and the charges are the standard ones with
+     the gradient made covariant. To write: the Coulomb problem, the bound states, the external-field
+     solutions and the step and barrier problems. -->
+
+<a href="articles_physics/the-coupled-dirac-equation-in-a-constant-potential.html">The Coupled Dirac Equation in a Constant Potential: The Translated Hyperboloid, the Absent Gap and the Covariant Charges</a>
+<!-- the pure gradient and why constant coefficients are the only exact case; one addition to the wavevector and the pair at the shifted argument; the mass shell translated and not resized, with the guard that the norm of the sum is not the sum of the norms; the second-order reading at zero field strength; the conserved energy, momentum and the covariant orbital generator, the covariant energy exceeding the canonical one by $ϙA_tc$; and the formal status of the charges. -->
 
 ### The Applications
 

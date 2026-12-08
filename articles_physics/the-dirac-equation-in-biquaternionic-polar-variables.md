@@ -64,7 +64,8 @@ What the article establishes is short, and each item is one sentence:
 - the mass is not a number in the word but the four-vector factor the boost supplies;
 - the mass shell is the statement that the boost is a boost;
 - the current reads the scale and the boost, the spin reads the scale and the rotor, and neither reads the angle;
-- the word fails exactly on the zero divisors, and the zero divisors that matter physically are the one-sided fields.
+- the word fails exactly on the zero divisors, and the zero divisors that matter physically are the one-sided fields;
+- the coupling is one central addition per component, it lands in the momentum and velocity brackets, and the boost it names is the kinetic one.
 
 The last item repays care, and it is stated in §*Where the Word Ends*.
 
@@ -84,7 +85,7 @@ They do not name two values. The value is a letter returned by one multiplicatio
 
 That is the whole of the alignment, and it is one line of algebra. Nothing in it needs a subspace, an idempotent, a projector or a basis.
 
-The value is not operator chirality. Operator chirality is the side on which an operator multiplies — a property of the gradient, of the mass coefficient, of any operator — and it is developed in *Operator Chirality on the Biquaternion Algebra*. The value is a letter returned by one multiplication applied to the element. The two are linked, and the link is one line of associativity: a left multiplier keeps the value, $(\tilde a\tilde X)\vec e_z=\tilde a(\tilde X\vec e_z)$, so the gradient keeps the value of whatever it multiplies, and this is why no term of the pair moves a value across. Right multiplication by $\vec e_z$ keeps the value too, so the right multiplier of the two-sided mass term is not what exchanges the two parts; the exchange there is carried by the coefficient conjugation, and the right multiplication by $\vec e_z$ carries a direction. The comparison of the two forms is in *The Free Dirac Equation in Biquaternionic Form*, §*The One-Sided and the Two-Sided Equation*.
+The value is not operator chirality. Operator chirality is the side on which an operator multiplies — a property of the gradient, of the mass coefficient, of any operator — and it is developed in *Operator Chirality on the Biquaternion Algebra*. The value is a letter returned by one multiplication applied to the element. The two are linked, and the link is one line of associativity: a left multiplier keeps the value, $(\tilde a\tilde X)\vec e_z=\tilde a(\tilde X\vec e_z)$, so the gradient keeps the value of whatever it multiplies, and this is why no term of the pair moves a value across. Right multiplication by $\vec e_z$ keeps the value too, so the right multiplier of the two-sided mass term is not what exchanges the two parts; the exchange there is carried by the coefficient conjugation, and the right multiplication by $\vec e_z$ carries a direction. The two-sided mass term, and the right multiplication and conjugation that carry a value across, are stated in *The Free Dirac Equation in Biquaternionic Form*, §*The Value Is a Rule*, and compared with the pair in *The Minimal Coupling in Biquaternionic Form*, §*The Mass Term and the Axial Symmetry*.
 
 ### The Word
 
@@ -411,6 +412,91 @@ The word has boundary values on the cone. A family with $\varrho=Re^{-Ξ_{\mathr
 
 Two things follow, and the second is the important one. The element has a limit, so the cone is reachable and the degenerate case is a boundary of the same theory and not a different one. The generator has no limit, and the limit is path-dependent, so the boundary value is not a value of the word: it is what the word does when its domain is exhausted.
 
+## The Coupled Word
+
+The equation this article has read in the word is the free one. The coupled equation adds a single term, and because that term is central per component it reaches exactly two of the four brackets. The element-form statement of the coupling, its covariance, and the obstruction to transferring it to the two-sided form are *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*'s; nothing in this section re-derives them. What the chart adds is the location of the term among the four brackets, and the two consequences that follow from the location.
+
+### The Logarithmic Derivative, Coupled
+
+Differentiate the word and divide by it, and add the connection. Because $\tilde A_\Phi$ is central per component, the two operations commute with the split, and the coupled bracket is the free bracket plus one central number:
+
+$$
+\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi
+=\frac{1}{2}\frac{\partial\ln\varrho^{2}}{\partial R_{\imath}}
++i\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+2\pi i\,ϙA_{\imath}
++\tilde u_{\mathrm r}^{-1}\Bigl(\tilde U_{\Psi,\mathrm b}^{-1}\frac{\partial\tilde U_{\Psi,\mathrm b}}{\partial R_{\imath}}\Bigr)\tilde u_{\mathrm r}
++\tilde u_{\mathrm r}^{-1}\frac{\partial\tilde u_{\mathrm r}}{\partial R_{\imath}} .
+$$
+
+The four parent brackets are unchanged in form; the connection contributes the single added number. That is the whole of the coupling in this chart.
+
+### Which Brackets the Connection Touches
+
+The added term is one element of the material sector per component, and $\mathbb{B}_\Phi$ is the central imaginary line plus the real vector part. Multiplying by $i$ carries it into the central imaginary line plus the Hermitian vector part, which are the second and third brackets:
+
+$$
+2\pi i\,ϙ\tilde A_\Phi
+=\underbrace{2\pi i\,ϙA_t}_{\text{central imaginary}}
++\underbrace{2\pi i\,ϙ\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}}_{\text{Hermitian vector}} .
+$$
+
+| bracket | type | the connection's share |
+| --- | --- | --- |
+| $\tfrac12\partial_{\imath}\ln\varrho^{2}$ | real central scalar | none |
+| $i\partial_{\imath}\theta_{\mathrm{pha}}+2\pi i\,ϙA_{\imath}$ | central imaginary | the temporal slot of $2\pi i\,ϙ\tilde A_\Phi$ |
+| $\tilde u_{\mathrm r}^{-1}\bigl(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm b}\bigr)\tilde u_{\mathrm r}$ | Hermitian | the spatial slot of $2\pi i\,ϙ\tilde A_\Phi$ |
+| $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}$ | real vector part | none |
+
+The scale and the rotor are the two brackets a multiplication by a central scalar cannot reach, and the reason is type and not size. What that buys is a clean statement of where the potential can act: on the momentum and on the velocity, never on the density and never on the spin direction.
+
+**The reparameterisation, in the chart.** A pure gradient potential is absorbed by a shift of the angle,
+$\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piϙ\Lambda$ with $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$,
+and $\varrho$, $\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$ are fixed. The covariant wavevector
+$\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ is invariant, and so is the curvature
+$\tilde F$ of *Maxwell's Equations in the Biquaternionic Formulation*. The angle is a coordinate; the frame factors are the invariant part of the word, and the coupling does not touch them.
+
+### The Boost Is the Kinetic One
+
+The mass-shell proposition applies to whichever wavevector the equation names, so with the coupling it applies to the covariant one:
+
+$$
+\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\,\tilde U_{\Psi,\mathrm{b}}^{-2},
+\qquad
+\tilde V_\Phi=ic\,\tilde U_{\Psi,\mathrm{b}}^{-2},
+\qquad
+\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\qquad
+\gamma=\cosh\theta_{\mathrm{rpd}} .
+$$
+
+**The boost in the word is therefore the kinetic one**, and the canonical wavevector is the covariant one less the potential's share:
+
+$$
+\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi .
+$$
+
+In one sentence: the velocity is built from the wavevector the background leaves, and the potential sits entirely in the canonical wavevector. This is the classical $\vec p_{\mathrm{kin}}=\vec p_{\mathrm{can}}-ϙ\vec A$ stated as a property of which wavevector names the boost. Writing $q=-ϙ$ for the ordinary electric charge, the spatial slot is $\vec p-q\vec A$ in the usual letters.
+
+**The radius does not move.** The added term is central per component and of first degree in the field: it cannot rescale $\varrho$, and it cannot change the rapidity by itself, because the rapidity is read from the shifted wavevector by the same identity. The invariant is
+
+$$
+\tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Upsilon_{\Phi,\mathrm{gco}}^{\natural}=-\nu_m^{2},
+\qquad
+\bigl(\pi_t+ϙA_t\bigr)^{2}-\bigl\lvert\vec\pi+ϙ\vec A\bigr\rvert^{2}=\nu_m^{2},
+$$
+
+with $\tilde\Upsilon_\Phi=i\pi_te_t+\vec\pi$ the canonical wavevector and $\tilde A_\Phi=\sum_\imath A_\imath e_\imath$ the real material-sector potential of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, so that $A_t$ is real and the temporal combination $\pi_t+ϙA_t$ is the kinetic energy in these letters. The hyperboloid is the free one translated — the same surface with a new origin — so a constant potential shifts every level and opens no gap, for the reason the element form gives: a shift of a variable cannot change a radius. That reading is worked out in full, with the charges that go with it, in *The Coupled Dirac Equation in a Constant Potential*.
+
+**The objection, and the answer.** The objection is that the chart has renamed: the covariant wavevector is defined as the canonical one plus the potential, so "the boost is carried by the covariant wavevector" is a definition. The objection is correct as far as it goes, and the answer is the one the mass shell already gives: what the identity fixes is the direction of the reading. Read from the potential to the frame, the coupling changes the boost and hence the velocity; read from the frame to the potential, the velocity is what survives when the potential is removed. The naming is the corpus's convention and not a consequence of the algebra, and the chart says so rather than claiming a derivation.
+
+### The Spin Is Not Turned
+
+The connection is central per component, and a central multiplication acts on the word as a whole; it cannot reach inside the product $e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ to change one factor and not the others. The fourth bracket is untouched, and the type table above is the reason rather than the observation.
+
+**In this chart the magnetic moment is not a rotor rotation.** The coupling enters the momentum bracket and the boost bracket, the spin's own transport is the free one, and the precession an experiment sees is the composition of the rotor's rate with the transport of the frame that carries it — Thomas precession, with the biquaternionic expansion in *The Classical Origin of $g=2$ in Biquaternionic Form*. A reader who expects the chart to write Larmor precession as a rotor equation will not find it, and the absence is structural.
+
+**The one-boost argument for the ratio two.** The factor of the word that carries the velocity also carries the magnetic moment, because both are read from the same boost: $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ and $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ are the two readings of one frame, and the minimal substitution adds one central element that cannot distinguish them. There is one boost in the word, so a coupling that shifts the gradient cannot give the velocity and the magnetic moment different coefficients; with the orbital coefficient one, the spin's is two. That locates the ratio and does not derive its value from first principles, which is the g-2 article's subject.
+
 ## The Non-Relativistic Limit
 
 ### The Rest Phase
@@ -493,6 +579,8 @@ The mass term is a frame factor, and its scale is the scalar $\nu_m$. In polar v
 
 The current is $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ and the spin is $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{h}{4\pi}i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$, where $\vec e_z$ is the frame's third direction, already declared by the value test and not a new choice. The current reads the scale and the boost, the spin reads the scale and the rotor, and neither reads the angle.
 
+The coupling adds one central number per component, and the type of each bracket decides where it lands: on the phase bracket and the boost bracket, never on the scale and never on the rotor. The boost the word names is therefore the kinetic one, $\tilde\Upsilon_{\Phi}=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi$, the covariant wavevector is the invariant, and the mass shell is the free hyperboloid at the shifted origin. The spin is not turned by the coupling, and the ratio two follows from one boost carrying both the velocity and the magnetic moment.
+
 The word fails on the zero divisors and nowhere else, that is on the $N$-degenerate elements and on no others. Two families lie there: the parts of definite value, and the one-sided plane waves, each by the one line that a nonzero element annihilated by, or annihilating, a nonzero element is a zero divisor. This is not the nodal set: a one-sided plane wave is nowhere zero and has $N=0$ everywhere. Masslessness does not put the field on the cone, because the sum of two one-sided parts is generally an invertible element and the cross term carries the norm. What survives on the cone is the two-factor decomposition, not the four-factor word.
 
 ## Summary of Notation
@@ -538,4 +626,4 @@ The word fails on the zero divisors and nowhere else, that is on the $N$-degener
 - Walter Greiner, *Relativistic Quantum Mechanics: Wave Equations* (Springer, 1990), for the Dirac equation, its current and the structure the pair reproduces.
 - Claude Daviau, "Équations de Dirac et de Maxwell en algèbre de Clifford," *Annales de la Fondation Louis de Broglie* **39** (2014), for a field read as an element with eight real parameters, which is the count this article uses.
 
-- The companion articles: [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the same word applied to the non-relativistic equation; *The Klein–Gordon Equation in Biquaternionic Polar Variables*, for the same word applied to the scalar relativistic equation; [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word; [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the exponential form, the sign $\varepsilon$ and the rigidity constraint of $\Sigma_{10}$; and [The Meaning of N-Regularity and Degeneracy](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for $N$, the invertibles and the cone.
+- The companion articles: [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the same word applied to the non-relativistic equation; *The Klein–Gordon Equation in Biquaternionic Polar Variables*, for the same word applied to the scalar relativistic equation; [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html), for the coupled equation this article reads in §*The Coupled Word*; [The Coupled Dirac Equation in a Constant Potential](the-coupled-dirac-equation-in-a-constant-potential.html), for the shifted hyperboloid and its charges; [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word; [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the exponential form, the sign $\varepsilon$ and the rigidity constraint of $\Sigma_{10}$; and [The Meaning of N-Regularity and Degeneracy](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for $N$, the invertibles and the cone.

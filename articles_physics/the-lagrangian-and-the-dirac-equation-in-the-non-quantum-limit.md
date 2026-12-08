@@ -142,6 +142,51 @@ The phase rotation is a symmetry, and its conserved quantity is the momentum tha
 The rotor's momentum is $-\frac{1}{2\pi}\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$, a vector along the boost axis weighted by the rapidity. Its conservation is the statement that the spin direction is transported without precession in the free theory, and the mass term is what couples the spin direction to the momentum, so the free conservation is exact and the coupled one is not.
 
 The Legendre transform of a first-order action is $E=U$, because $p\dot q=A\dot q$ cancels the kinetic term. So the energy of a configuration is the mass term evaluated on it, $U=\frac{1}{2\pi}\,2\pi\nu_m\varrho^{2}\mathcal V$, and the equation of motion is the statement that the flow is tangent to the level surfaces of $U$ in the symplectic form $\Omega$. The energy carries the mass and the density does not, which is the limit's version of the split the element article makes.
+
+## The Coupled One-Form
+
+The action above is the free field's. Minimal coupling changes it by one substitution and by nothing else, and the substitution is a shift of the one-form by a central element:
+
+$$
+\mathrm{d}\theta_{\mathrm{pha}}\ \longmapsto\ \mathrm{d}\theta_{\mathrm{pha}}-2\pi\,ϙ\tilde A_\Phi ,
+\qquad
+\tilde A_\Phi=\tilde A_{\imath}\,\mathrm{d}R^{\imath},
+$$
+
+with $ϙ$ the field's charge, $ϙ=-e$ for the electron. The rotor's term is untouched, because the rotor's bracket is a real vector part and the connection is central; the potential $U$ is untouched, because the mass function knows nothing of the connection. **One shift, one place, and the rest of the display stands.**
+
+### What the Shift Leaves Alone
+
+**The momenta, and therefore the constraints.** The one-form's component multiplying $\mathrm{d}\theta_{\mathrm{pha}}$ is unchanged, so $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ stands, and the three vanishing momenta $p_\varrho$, $p_{\theta_{\mathrm{rpd}}}$, $p_{\vec u_{\mathrm b}}$ vanish as before. A shift of a one-form by another one-form does not change the rank of the Hessian, so the coupling creates no constraint and removes none: the constraint count of the free limit is the constraint count of the coupled one. That is a statement of type — a central element cannot reach the three momenta it does not multiply — and it is the variational face of the bracket table.
+
+**The currents.** The phase rotation remains a symmetry, and its conserved quantity remains the density. The spin's momentum remains $-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$. The charge is the density and carries no mass, the energy carries the mass, and the coupling does not disturb the split: it enters the phase's differential, which is where both currents are read, and it enters them through the covariant derivative and not as a new term.
+
+**The exactness.** The substitution is a reparameterisation of the angle, so it is exact in the same sense the free limit is exact: nothing is truncated, the covariance is inherited, and the truncation error is still identically zero. This is worth stating because the corpus's other families price the coupling, and here there is nothing to price.
+
+### What the Shift Creates: The Curvature in the Symplectic Form
+
+The one-form's exterior derivative is the two-form, and the shift changes it:
+
+$$
+\Omega=\mathrm{d}A\ \longmapsto\ \mathrm{d}A-2\pi\,ϙ\,\mathrm{d}\tilde A_\Phi=\Omega-2\pi\,ϙ\,\tilde F ,
+$$
+
+with $\tilde F$ the field strength of *Maxwell's Equations in the Biquaternionic Formulation*. **The coupling therefore enters the equations as a curvature and not as a potential**: the flow equation $\Omega_{yx}\dot q^{x}=\partial_yU$ becomes
+
+$$
+\Omega_{yx}\dot q^{x}-2\pi\,ϙ\,\tilde F_{yx}\dot q^{x}=\partial_{y}U ,
+$$
+
+and the added term is the contraction of the flow with the field strength.
+
+Two readings of one object follow, and the second is the section's one new statement. On the equation side the same contraction is the Lorentz force of §*The Coupled Limit* of *The Dirac Equation in the Non-Quantum Limit*, $q(\vec E+\vec v\times\vec B)$, obtained there from the gradient of the mechanical shell. On the variational side it is the curvature of the one-form, contracted with the flow — the same object, obtained from the action. **The two routes agree, and the agreement is that a gauge potential can only act through its curvature once the flow is written.** The potential's value is a reparameterisation of the angle and its gradient is the force; that sentence is the whole of the coupling, and the action states it as one shift and one exact two-form.
+
+**The energy moves, and it moves canonically.** The temporal slot of $2\piϙ\tilde A_\Phi$ is $2\pi iϙ\xi_{\mathrm{pot}}$, real in the material sector, so the Legendre energy $E=U$ becomes $E=U+\varrho^{2}\cosh\theta_{\mathrm{rpd}}\,ϙ\xi_{\mathrm{pot}}$ — the canonical energy, in which the potential's temporal slot stands beside the mass. The energy the flow conserves is the mechanical one, $\Pi_t=\partial_{t'}S+ϙ\xi_{\mathrm{pot}}$, and the difference is the same $ϙ\xi_{\mathrm{pot}}$ that separates the two momenta. The charge has no mass, the energy has the mass and the potential's share, and the share is canonical.
+
+### What the Coupling Still Cannot Do
+
+It cannot make the anomalous moment appear. The rotor's bracket is a real vector part and the connection is central, so the coupled action has no slot for a term that rotates the spin independently of the boost; the shift adds nothing to the rotor term, and no reparameterisation of the angle can create one. It cannot change the polarisation law: the mass term's requirement that the direction be transverse to the frame's third axis is untouched by a shift of the phase's differential. And it does not resolve the constraint algebra: the primary constraint the free limit leaves open is left as it is by the coupled one, for the same reason — the coupling adds a curvature to the flow and no term to the vanishing momenta.
+
 ## What the Principle Adds and What It Relabels: By the Variational Route
 
 *The order-zero conditions are momenta and not assumptions.* The mass shell and the polarisation are the vanishing of $p_r$, $p_{\theta_{\mathrm{rpd}}}$ and $p_{\vec u_{\mathrm b}}$. A reader who wants to know why the frame is algebraic at leading order finds the answer in the Lagrangian's linearity, not in an argument about the field's slow variation.

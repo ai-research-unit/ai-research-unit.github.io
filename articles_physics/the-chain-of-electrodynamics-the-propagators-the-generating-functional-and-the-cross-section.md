@@ -177,6 +177,34 @@ carries the two inverses and the scalar's.
 **Why two and not more.** One vector and one Dirac field give one inverse each. The scalar, when kept, adds a third,
 and the three are the only internal lines the category has.
 
+## The Amplitude in a Constant Background
+
+The propagator above is the free fermion's. In a constant background the coupled one is exact, and the exactness is one line, because a constant potential is a pure gradient.
+
+**The kernel.** For a constant $\tilde A_\Phi$ the covariant derivative is removed by a phase, component by component and without an approximation, and the propagator is the free one times that phase:
+
+$$
+S_{A}(x_f,x_i)=\exp\Bigl(-2\pi i\,ϙ\,\tilde A_\Phi\cdot(\tilde R_{\Phi,f}-\tilde R_{\Phi,i})\Bigr)\,S_{0}(x_f,x_i),
+$$
+
+with $ϙ$ the field's charge and $ϙ=-e$ for the electron.
+
+**What that says, in three readings.** The modulus is unchanged, so a constant potential changes the weight of no history and leaves the probability of propagation at fixed endpoints alone. In momentum space the same statement is a translation, $S_A(p)=S_0(p-ϙ\tilde A_\Phi)$, so the pole structure is **translated and not deformed**: the mass shell is the same hyperboloid at a new origin, the spacing of the poles is untouched, and no gap appears. And the spin transport is untouched, because the phase is central and commutes with everything the spin factor does — the worldline face of the bracket table of *The Dirac Equation in Biquaternionic Polar Variables*. The three consequences are one consequence, read on three objects.
+
+**The one-form, and where the phase comes from.** The background enters the worldline action as one term, $-ϙ\oint\tilde A_\Phi\cdot\mathrm{d}\tilde R_\Phi$, the integral of a one-form along the path, and its behaviour is decided by the cohomology of that one-form. If the potential is exact, $\tilde A_\Phi=-\tilde\nabla_\Phi\Gamma$, the integral is $-\Gamma(x_i)+\Gamma(x_f)$ on **every** path, so the phase factors out of the sum over histories exactly; a constant potential is the special case $\Gamma=-\tilde A_\Phi\cdot\tilde R_\Phi$. If the potential is closed but not exact, the integral is path-dependent only through the winding number, and on $\mathbb{R}^4$ no non-contractible loop exists, so this regime is empty in the corpus's setting. If the field strength is nonzero, two histories with the same endpoints differ by the flux through the loop they enclose,
+
+$$
+S_{\mathrm{gco}}[\gamma_1]-S_{\mathrm{gco}}[\gamma_2]=-ϙ\oint_{\gamma_1-\gamma_2}\tilde A_\Phi\cdot\mathrm{d}\tilde R_\Phi=-ϙ\int_{\Sigma}\tilde F ,
+$$
+
+so the one-form is invisible to a single history and visible only between two. **The flux is the only channel by which the potential reaches a relative weight**, and that is the sum-over-histories statement of the force of §*The Coupled Limit* of *The Dirac Equation in the Non-Quantum Limit*.
+
+**Composition, and why the coupling does not obstruct it.** A line integral over a concatenated path is the sum of its pieces, so the connection term splits at an intermediate point exactly as the free action does and the proper-time composition law survives unchanged. The sharp form: a coupling that is the integral of a one-form composes, and a coupling that depended on the path's curvature would not.
+
+**The semiclassical form.** The stationary phase of the action plus the connection term is the Lorentz path — the stationarity condition is $\ddot R_{\imath}=-2ϙ\sum_{\jmath}F_{\imath\jmath}\dot R_{\jmath}$, the Lorentz equation with the kinetic momentum — and the phase is the classical action with the connection term evaluated on it. For an exact potential the connection contributes a boundary phase and nothing else; for a field strength it contributes the flux between the Lorentz path and the straight line. The Gaussian determinant about the stationary path has **no term linear in the field strength**: the term it would come from is a potential term and not a derivative one, and its trace against the symmetric Jacobi kernel vanishes because the field strength is antisymmetric. The amplitude's first response to a weak field is quadratic, and the leading response is even in the field.
+
+**The limit of the statement.** It is exact for a constant potential and for any exact potential, with $\Gamma$ in place of $\tilde A_\Phi\cdot\tilde R_\Phi$. For a potential with nonzero field strength no such factoring exists: the flux reaches the relative weights and the curvature reaches the spin factor, and the sum is a genuinely new object rather than the free one with a phase.
+
 ## The S-Matrix
 
 The $S$-matrix is the amputated, on-shell limit of the correlator. The external legs are put on the mass shell by the

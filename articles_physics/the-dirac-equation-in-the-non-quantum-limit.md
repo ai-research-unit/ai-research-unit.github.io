@@ -98,7 +98,7 @@ $$
 \qquad
 2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_0^{L}=2\pi\nu_m\tilde\Xi_0^{R},
 \qquad
-\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-4\pi^{2}\nu_m^{2}.
+\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}.
 $$
 
 The third relation is not independent and the parent says so. With $\tilde\Upsilon_\Phi=i\nu_m\tilde M$ and $N(\tilde M)=1$ the norm follows, and conversely every element of that norm is of that form. The mass shell is the statement that the four-wavevector over $\nu_m$ is invertible, that is the image of the time axis under a Lorentz transformation — and in the word it holds identically, because $\tilde\Upsilon_\Phi=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$.
@@ -130,12 +130,12 @@ the continuity equation with the velocity of the frame. It is the scalar part of
 The velocity's law. The boost's connection transports $\tilde V_\Phi$, and its content is that the four-velocity is parallel-transported along the ray up to the force. In the free case the ray is straight and the law is empty; with a connection it is the Lorentz force,
 
 $$
-\frac{d\vec\pi}{dt'}=q\bigl(\vec E+\vec v\times\vec B\bigr),
+\frac{d\vec\pi}{dt'}=ϙ\bigl(\vec E+\vec v\times\vec B\bigr),
 \qquad
 \vec\pi=\gamma m\vec v ,
 $$
 
-which is the coupled companion's subject and which the corpus verifies in *Relativistic Mechanics from the Dirac Wave* and in *The Coupled Dirac Equation in the Non-Quantum Limit*. The spin enters nowhere in it, and that absence is exact: a boost does not rotate a transverse direction.
+which is the coupled companion's subject: §*The Coupled Limit* below states it in the mechanical variables, and *Relativistic Mechanics from the Dirac Wave*, §*The Connection, and the Lorentz Force*, derives it from the coupled eikonal. The spin enters nowhere in it, and that absence is exact: a boost does not rotate a transverse direction.
 
 The spin's law. The rotor's connection transports $\vec u_s$, and the statement is the precession of a unit vector along the ray:
 
@@ -148,6 +148,102 @@ with $\vec\Omega_{\mathrm{sp}}$ the precession's angular velocity, whose two con
 Why the two laws are separate and why that is the family's structure. The boost and the rotor are two independent factors of the word, so their connections are two independent brackets, so their transport laws are two. **A reader who expects one equation at order one has counted the factors wrong**: four factors, four brackets, three laws at order one because the phase's is order zero.
 
 The current and the spin are exact and the limit does not produce them. $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi=i\gamma\rho_{\mathrm{num}}\,e_{t}+\rho_{\mathrm{num}}\gamma\vec v$ and $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$ are the parent's displays, valid for every field of the class. **They are not orders of an expansion**: the first is the density times a unit four-vector and the second is the density times a unit direction, and neither carries a derivative. The limit's role is to leave them standing while it orders everything that does carry one.
+
+## The Coupled Limit
+
+The limit above is the free equation's. Minimal coupling changes it in a way that is entirely a matter of which variables carry the frame, and the honest part is that the spin's own law does not change at all. This section states the coupled limit; the coupled equation itself, its covariance and its current are *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*'s, and the polar reading of the coupling is *The Dirac Equation in Biquaternionic Polar Variables*', §*The Coupled Word*.
+
+**The letters.** The corpus's covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial/\partial R_{\imath}+2\pi i\,ϙA_{\imath}$ with $ϙ$ the charge of the field, $ϙ=-e$ for the electron. This section writes $ϙ$ throughout, the potential as $\tilde A_\Phi=i\xi_{\mathrm{pot}}e_t+\vec A$, and the two mechanical variables as the corpus's Dirac side writes them,
+
+$$
+\Pi_t=\partial_{r'_t}S+ϙ\xi_{\mathrm{pot}},
+\qquad
+\vec\pi=\vec\nabla_\Phi S-ϙ\vec A,
+$$
+
+the combinations of *Relativistic Mechanics from the Dirac Wave*, where the relative sign is forced by local invariance.
+
+### One Addition, and Two Frames
+
+The whole of the classical coupling is one addition to the wavevector of the coupling companion, and in these letters it reads $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$, whose slots are the two mechanical variables and nothing else:
+
+$$
+\frac{1}{2\pi}\kappa_t=\Pi_t,
+\qquad
+\frac{1}{2\pi}\vec\kappa=\vec\pi .
+$$
+
+The scalar and the vector potential are the temporal and spatial slots of one element, so no second rule is needed and no sign can be chosen independently.
+
+**The frame is the mechanical one.** The parent's mass-shell proposition says that a wavevector with $\tilde\Upsilon\tilde\Upsilon^{\natural}=-\nu_m^{2}$ is $i\nu_m$ times an inverse-square boost. Applied to the mechanical wavevector it gives
+
+$$
+\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}
+\qquad\Longrightarrow\qquad
+\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(i\,e_t+\vec v\bigr),
+\qquad
+\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\qquad
+\vec\pi=\gamma m\vec v ,
+$$
+
+so the rapidity is the trajectory's and the four-velocity is the one the path has. The canonical wavevector is then the mechanical one plus the potential's share, $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi$. **A reader who keeps the canonical momentum in the frame's slot gets a boost that is not the trajectory's**, and the error is first order in the potential.
+
+### The Criterion Moves to the Mechanical Wavevector
+
+The ordering's parameter is the same, $\epsilon=1/(\pi_\Phi L)$ with $L^{-1}=\lvert\vec\nabla_\Phi\ln\varrho\rvert$. What moves is the slot it reads: the frame's slots are the mechanical variables, so the criterion must be written on $\vec\pi$.
+
+**Why the canonical momentum fails.** A criterion on $\vec p$ changes value under a local transformation, while $\vec\pi$ does not. A limit whose validity depends on the fixing condition is a statement about the chart and not about the field.
+
+**The order table is the free table.** The mechanical wavevector at order zero, the frame's connections at order one, the logarithmic derivative of the density as a transport and not a source at order one, products of two first-order objects as the iteration. Nothing in it mentions the potential's strength: a large potential moves the mechanical wavevector and its frame and creates no parameter. The coupling costs no accuracy, exactly as in the scalar families.
+
+### Order Zero: the Mechanical Shell
+
+$$
+\tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Upsilon_{\Phi,\mathrm{gco}}^{\natural}=-\nu_m^{2}
+\qquad\Longleftrightarrow\qquad
+\Pi_t^{2}-\lvert\vec\pi\rvert^{2}=m^{2},
+$$
+
+the free shell with the mechanical variables in place of the canonical ones. One relation among four components, and the statement that the mechanical wavevector over $\nu_m$ is invertible.
+
+**The polarisation is the free relation in the kinetic frame.** The chiral link is $\tilde\Xi_0^{L}=-\mathcal B_\Psi\tilde\Xi_0^{R}$ with $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$, and $\mathcal B_\Psi$ is now the kinetic boost. The two halves are therefore related in the frame of the trajectory; in the canonical frame the same relation would carry a boost that is not the velocity's, and the difference is the potential's.
+
+**The two momenta are different objects with different laws.** $\vec p=\vec\pi+ϙ\vec A=\gamma m\vec v+ϙ\vec A$ and $\partial_{r'_t}S=\Pi_t-ϙ\xi_{\mathrm{pot}}$. The canonical momentum is conserved only where the potential is; the kinetic one is what the force changes. Nothing in the free limit showed the difference, because without a potential there is none.
+
+### Order One: the Same Three Laws in the Mechanical Variables
+
+**The density's law** is unchanged in form,
+
+$$
+\frac{\partial\rho_{\mathrm{num}}}{\partial r'_{t}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec v)=0 ,
+$$
+
+and its content changes only through $\vec v$, which is now the kinetic velocity.
+
+**The velocity's law** is the Lorentz force, with the relativistic momentum,
+
+$$
+\frac{d\vec\pi}{dt'}=q\bigl(\vec E+\vec v\times\vec B\bigr),
+\qquad
+\vec\pi=\gamma m\vec v ,
+$$
+
+the same identity the free limit's connection produced, read in the mechanical variables. It is not re-derived here: *Relativistic Mechanics from the Dirac Wave*, §*The Connection, and the Lorentz Force*, obtains it from the coupled eikonal, which is the same statement at order zero, and that derivation and this one are two readings of one identity.
+
+**The spin's law does not change.** The rotor's bracket is a real vector part, the potential's contribution to the phase bracket is central imaginary and its contribution to the boost's is Hermitian, so the coupling cannot appear in the rotor's bracket. The spin's own transport is the free one, $\mathrm{d}\vec u_s/\mathrm{d}t'=\vec\Omega_{\mathrm{sp}}\times\vec u_s$ with $\vec\Omega_{\mathrm{sp}}$ the free rate. The exclusion is **by type and not by choice**.
+
+**Where the observed precession comes from.** The background curves the boost, the spin's transport follows the boost's, and where the trajectory bends the frame in which the rotor's rate is zero bends with it. The observed precession is the composition of the frame's bending with the rotor's zero rate — the Thomas term — and the magnetic part enters through the boost's curvature and not through the rotor's bracket.
+
+**The anomalous moment has no slot.** A term that rotated the rotor independently of the boost would be a term in the fourth bracket, and by the same type argument the coupling cannot reach it. The corpus does not derive $g-2$ from this chart, and this section records that the chart's structure is why.
+
+### What the Coupling Changes, and What It Does Not
+
+It changes the frame, and with it the polarisation, the velocity and the current, which become statements about the trajectory. It changes the criterion's slot, from $\vec p$ to $\vec\pi$. It does not change the order structure, which is the same three orders for the same reasons. It does not reach the rotor. And it does not remove the amplitude's absence: the equation is first order, so no amplitude-curvature term exists to order or to discard, in the coupled case as in the free one.
+
+**What was checked.** The substitution was checked to be one addition, slot by slot, with the two slots matching $\Pi_t$ and $\vec\pi$ and no independent sign. The shell was checked to reduce to $\Pi_t^{2}-\lvert\vec\pi\rvert^{2}=m^{2}$ and to the free case at zero potential, term for term. The bracket types were checked against the parent's table, the exclusion of the rotor by type among them. The force was checked independently: with arbitrary $\xi_{\mathrm{pot}}$ and $\vec A$ the three components of $-\frac{1}{2\Pi_t}\partial_{\imath}(\Pi_t^{2}-\lvert\vec\pi\rvert^{2})-(\mathrm{d}\pi_{\imath}/\mathrm{d}t'-ϙ(\vec E+\vec v\times\vec B)_{\imath})$ vanish identically, the algebra kept explicit rather than evaluated.
+
+**What was not checked.** No precession rate was integrated and no anomalous-moment term was constructed. The claims are about structure, identities and types.
 
 ## Order Two: What a First-Order Equation Does Not Have
 
