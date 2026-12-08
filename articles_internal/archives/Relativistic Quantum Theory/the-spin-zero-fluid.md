@@ -99,7 +99,7 @@ $$
 \partial_{t}\rho_{\mathrm{chg}}+\vec\nabla_\Phi\cdot\!\left(\rho_{\mathrm{chg}}\vec v\right)=0 .
 $$
 
-The algebra is one line: $\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec p)=m\nabla\cdot(\rho_{\mathrm{chg}}\vec v)$ because $\vec p=\gamma m\vec v$ and $\rho_{\mathrm{num}}\gamma=\rho_{\mathrm{chg}}$, and $\partial_{r'_t}(\rho_{\mathrm{num}}\partial_{r'_t}S_{\tilde\Xi})=-mc\,\partial_{r'_t}\rho_{\mathrm{chg}}$.
+The algebra is one line: $\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec p)=m\nabla\cdot(\rho_{\mathrm{chg}}\vec v)$ because $\vec p=\gamma m\vec v$ and $\rho_{\mathrm{num}}\gamma=\rho_{\mathrm{chg}}$, and $\partial_{r'_t}(\rho_{\mathrm{num}}\partial_{r'_t}S_{\tilde\Xi})=-m\,\partial_{r'_t}\rho_{\mathrm{chg}}$.
 
 The marker density obeys a different equation, and the difference is the time dilation. $\rho_{\mathrm{num}}$ is the density in the fluid's own frame; $\rho_{\mathrm{chg}}$ is the density in the frame in which the flow is measured. They differ by $\gamma$, and $\gamma$ is not constant along the flow. A reader who writes $\partial_t\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec v)=0$ has written the continuity equation of a different fluid; the correct statement carries $\rho_{\mathrm{chg}}$ on both occurrences.
 

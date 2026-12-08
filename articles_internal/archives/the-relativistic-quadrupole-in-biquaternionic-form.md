@@ -43,7 +43,7 @@ $$
 The quadrupole contributes to the potential of the source at the order $r^{-3}$,
 
 $$
-Ξ(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi\epsilon_0}\left[\frac{ϙ}{r} + \frac{\vec p\cdot\vec u}{r^2} + \frac{1}{2r^3}\mathcal{Q}_{ij}\vec u_i\vec u_j + \ldots\right],
+Ξ(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi}\left[\frac{ϙ}{r} + \frac{\vec p\cdot\vec u}{r^2} + \frac{1}{2r^3}\mathcal{Q}_{ij}\vec u_i\vec u_j + \ldots\right],
 $$
 
 with $\vec u = (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/r$, $ϙ$ the total charge and $\vec p = \int\rho\,(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)\,d^3r_2$ the dipole moment. The term displayed is the exact quadrupole term of the Cartesian expansion, and it is a solid harmonic of degree two: it is $r_2^{\,2}P_2(\cos\gamma)$ continued to the field point.
@@ -239,7 +239,7 @@ In the near zone the quadrupole field is the gradient of the quadrupole potentia
 $$
 \vec E_{quad}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = -\vec\nabla_\PhiΞ_{quad} ,
 \qquad
-Ξ_{quad}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi\epsilon_0}\,\frac{1}{2r^3}\mathcal{Q}_{ij}\vec u_i\vec u_j .
+Ξ_{quad}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi}\,\frac{1}{2r^3}\mathcal{Q}_{ij}\vec u_i\vec u_j .
 $$
 
 This field is not a radiation field: it has no $r^{-1}$ part, and its Poynting flux integrates to zero over a large sphere. It is the static, or quasi-static, quadrupole field, the relativistic correction to the near field of a slowly moving source.
@@ -268,7 +268,7 @@ a consequence of the tracelessness of $\mathcal{Q}$ and of the elementary angula
 
 $$
 \boxed{\;P_{E2} = \frac{\mu_0\,\omega^6}{1440\,\pi\,c^3}\,\mathcal{Q}_{ij}\mathcal{Q}_{ij}
-= \frac{1}{4\pi\epsilon_0}\,\frac{1}{180\,c^5}\,\langle \,d^3Q_{ij}/d{r'_{t}}^3 d^3Q_{ij}/d{r'_{t}}^3\rangle\;}
+= \frac{1}{4\pi}\,\frac{1}{180\,c^5}\,\langle \,d^3Q_{ij}/d{r'_{t}}^3 d^3Q_{ij}/d{r'_{t}}^3\rangle\;}
 $$
 
 where the second form is the standard one, and the two agree because a harmonic quadrupole $\mathcal{Q}_{ij}\cos(\omega r'_t/c)$ has $\langle\,d^3Q_{ij}/d{r'_{t}}^3 d^3Q_{ij}/d{r'_{t}}^3\rangle = \tfrac{1}{2}\omega^6\mathcal{Q}_{ij}\mathcal{Q}_{ij}$. This is the standard long-wavelength electric-quadrupole result, reconstructed here from the radiation vector; the sixth power of the frequency is the reason each successive multipole is harder to excite.

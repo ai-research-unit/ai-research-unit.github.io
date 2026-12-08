@@ -379,7 +379,7 @@ What the revision of this article rests on. The three vanishing momenta and the 
 | $*,\ \natural$ | Hermitian and quaternion conjugation; $\Pi_\pm^{*}=\Pi_\pm$, $\Pi_\pm^{\natural}=\Pi_\mp$ |
 | $\mathrm{Sc}$ | Scalar part |
 | $\tilde\nabla_\Phi,\ (\tilde\nabla_\Phi)^{\natural}$ | Gradient and its quaternion conjugate |
-| $r'_t=ct'$ | Material time; the article uses $t'$ |
+| $r'_t=t'$ | Material time; the article uses $t'$ |
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The word |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | Scale and density |
 | $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ | Phase; conjugate momentum $\frac{1}{2\pi}\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ |
@@ -393,7 +393,7 @@ What the revision of this article rests on. The three vanishing momenta and the 
 | $A=A_x\,\mathrm{d}q^{x}$, $\Omega=\mathrm{d}A$ | Momentum one-form and its exterior derivative |
 | $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction, $\vec u_s^{2}=-e_t$ |
 | $\mathcal{V}$ | Potential factor, the mass term divided by $-\frac{1}{2\pi}k_mr^{2}$ |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $\vec v$ | The fixed unit direction the mass term needs |
 
 ## Further Reading

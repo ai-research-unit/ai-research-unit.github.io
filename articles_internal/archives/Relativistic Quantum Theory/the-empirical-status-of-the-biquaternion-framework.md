@@ -52,7 +52,7 @@ The following table collects the quantitative results the series has obtained an
 | Electron gyromagnetic ratio | $g=2$ at tree level; anomaly absent | Dirac's tree-level value; the anomaly is outside the framework |
 | Hydrogen, relativistic | Exact Dirac–Coulomb spectrum; fine structure | Standard spectrum, quoted not derived |
 | Casimir effect | $-\frac{\pi^{2}\,c}{480\pi \,a^{4}}$, attractive | Standard Casimir force, reproduced |
-| Unruh effect | $T=\frac{a}{4\pi \,\pi\,c\,k_{B}}$ | Standard Unruh temperature, reproduced |
+| Unruh effect | $T=\frac{a}{4\pi^{2}}$ | Standard Unruh temperature, reproduced |
 | CPT, Born rule, Bell/CHSH, decoherence | Standard statements | Standard results, reproduced; CPT transcribed, not established |
 | Linearized gravity and gravitational waves | Standard wave equation assumed; no deviation predicted | No derivation of the field equation |
 
@@ -243,7 +243,7 @@ Several results are sometimes presented as if they were successes of the framewo
 - The tree-level gyromagnetic ratio $g=2$. This is Dirac's tree-level value; the anomaly is outside the framework. The framework can claim agreement with tree-level Dirac theory, not with the measured moment.
 - The relativistic hydrogen spectrum. It is the standard Dirac–Coulomb spectrum, quoted and reproduced; the exact bound-state solution is not derived in the series.
 - The Casimir force $-\frac{\pi^{2}\,c}{480\pi \,a^{4}}$. Reproduced, not modified; the corpus states that the framework supplies no modification.
-- The Unruh temperature $T=\frac{a}{4\pi \,\pi\,c\,k_{B}}$. Reproduced by a reformulation; the corpus states that it yields no discriminating prediction.
+- The Unruh temperature $T=\frac{a}{4\pi^{2}}$. Reproduced by a reformulation; the corpus states that it yields no discriminating prediction.
 - The Born rule, the CPT theorem, and the Bell/CHSH bounds. Standard statements; the Born rule and the Bell/CHSH bounds are reproduced, and the CPT theorem is transcribed rather than established.
 
 Each of these is a check that a transcription is faithful. None is evidence for the material/informational interpretation, because none of those computations uses it.

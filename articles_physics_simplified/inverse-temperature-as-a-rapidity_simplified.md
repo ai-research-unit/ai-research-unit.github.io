@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/inverse-temperature-as-a-rapidity.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A boost of rapidity $\theta$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta/\lvert\vec h_{\Psi}\rvert$, so the quantity a boost translates is not the temperature but the dimensionless product $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ ($\beta$ the inverse temperature, $\lvert\vec h_{\Psi}\rvert$ the Hamiltonian magnitude), which is additive under composition of boosts and is the Klein-metric distance from the maximally mixed state — it is a rapidity, and so $T=0$ and $v=c$ turn out to be the same limit of the same parameter.
+**Claim.** A boost of rapidity $\theta$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta/\lvert\vec h_{\Psi}\rvert$, so the quantity a boost translates is not the temperature but the dimensionless product $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ ($\beta$ the inverse temperature, $\lvert\vec h_{\Psi}\rvert$ the Hamiltonian magnitude), which is additive under composition of boosts and is the Klein-metric distance from the maximally mixed state — it is a rapidity, and so $T=0$ and $v=1$ turn out to be the same limit of the same parameter.
 
 ## The Load-Bearing Ideas
 
@@ -84,7 +84,7 @@ No finite sequence reaches it: with $n$ contacts of rapidity $1$, $r=\tanh n$ �
 | $T=\lvert\vec h_{\Psi}\rvert/\Theta$ | the reciprocal of the rapidity; no kinematic image |
 | the maximally mixed state | the rest frame |
 | the pure state | the light-like value |
-| $T=0$ | $v=c$ |
+| $T=0$ | $v=1$ |
 | a thermal contact | a boost |
 | $1/T=1/T_1+1/T_2$ | $v=(v_1+v_2)/(1+v_1v_2)$ |
 | $S$, $C$ functions of $\Theta$ alone | $\gamma=\cosh\theta$ a function of $\theta$ alone |
@@ -129,7 +129,7 @@ values $0.419974342$ at $\Theta=1$ and $0.282603299$ at $\Theta=2$ (sharp on the
 
 ## One-Sentence Version
 
-The dimensionless product $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ is the rapidity of the thermal family — translated by boosts, additive under composition, measured as Klein distance, bounded at infinity — so that $T=0$ and $v=c$ are one unreachable point of one parameter.
+The dimensionless product $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ is the rapidity of the thermal family — translated by boosts, additive under composition, measured as Klein distance, bounded at infinity — so that $T=0$ and $v=1$ are one unreachable point of one parameter.
 
 ## What This Simplification Omits
 

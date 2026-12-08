@@ -31,26 +31,11 @@ The two vocabularies are opposite in this frame, and that is the point: the two 
 
 A limit stated once: left multiplication cannot tell the two components apart, because a left multiplier keeps every value.
 
-### 4. The one-sided equation and the two-sided dictionary are not one equation
-
-|  | one-sided equation | two-sided equation |
-|---|---|---|
-| the equation | $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$ | $(i\partial/\partial r_t^{\prime}+\vec\nabla_\Phi)F-i\overline{F}\vec e_z2\pi\nu_m=0$ |
-| the action | left, by $\tilde\nabla_\Phi$ and its conjugate | left by the derivative, right by $\vec e_z$ in the mass term, plus the coefficient bar |
-| the field | one element $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ | one element $F$ |
-| the mass | the central coefficient relating the two parts, keeping the value | $-i\overline{F}\vec e_z\nu_m$: a conjugation together with a direction |
-| the subscript | two components, $L$ and $R$ | none, the direction $\vec e_z$ standing in its place |
-| the use | the corpus's formulation and its kinematics | the dictionary, the Cauchy theory and the integral representation |
-
-The dictionary is a change of variable that makes the equation two-sided, and the price of the change is the conjugation in the mass term: the one-sided pair is the definition, the two-sided equation the form in which the analytic theory is available. Removing the conjugation is what buys the analytic theory back: for a time-harmonic field the amplitude obeys $\vec\nabla_\Phi f+f\alpha=0$ with $\alpha=-i\omega\vec e_x$ (the frequency entering as the inverse length $\omega$), and with that remark the hyperholomorphic Cauchy integral formula and its companion theorems hold for the harmonic field in the same shape as for the electromagnetic field.
-
-### 5. The harmonic field, and the objects the equation does not need
-
-For a time-harmonic field of real frequency $\omega$ the general solution is a sum of two exponentials with opposite signs, $F=\frac12f(e_t+\alpha/\sqrt{\alpha^2})\exp(i\theta_{\mathrm{pwt}})+\frac12f(e_t-\alpha/\sqrt{\alpha^2})\exp(-i\theta_{\mathrm{pwt}})$ with $\theta_{\mathrm{pwt}}=\omega r_t^{\prime}$, the two factors being complementary projections multiplying on the right and $f$ solving the shifted amplitude equation; the source relates its two projections to particle helicity. These two projections are not the two values: the value is a property of the element and no parameter enters it, while the projections are built from the parameter $\alpha$ and carry the frequency and the mass.
+### 4. The objects the equation does not need
 
 The objects the equation does not need: a column of four numbers (the field is the element itself, and a column is the element read in a basis and multiplied from outside), four anticommuting arrays (the anticommutation is a product of the algebra's units), a separate state space (the algebra acts on itself by left multiplication), a Peirce decomposition (the value is a letter returned by a test), a chiral projector (the test returns the value, and a projector is derived from the basis operator when wanted), a Clifford algebra (the sign is the side on which an operator multiplies), and a second-order equation (it follows from the gradient being an element).
 
-### 6. The mass is not the algebra's real structure
+### 5. The mass is not the algebra's real structure
 
 The algebra carries, besides $\natural$ and ${}^{*}$, the antilinear involution $\tilde\Xi^{\flat}=-\tilde\Xi^{*}=-\overline{\tilde\Xi^{\natural}}$, order-reversing with a twist $(\tilde Q_2\tilde Q_1)^{\flat}=-\tilde Q_1^{\flat}\tilde Q_2^{\flat}$, acting by a sign on the two Hermitian sectors: $\tilde\Xi^{\flat}=+\tilde\Xi$ on $\mathbb{B}_\Phi$ and $-\tilde\Xi$ on $\mathbb{B}_\Psi$, so its fixed space is the anti-Hermitian sector $\mathbb{B}_\Phi$.
 
@@ -63,7 +48,7 @@ The two-sided display, $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_Li\vec v
 1. The Dirac equation is the chiral pair on one element of $\mathbb{B}$, with a left-multiplying gradient and a central mass coefficient $\nu_m=m$ that couples the two parts.
 2. Each part obeys the Klein–Gordon equation because the gradient's product with its conjugate is the scalar d'Alembertian, with no matrix square.
 3. The letters $L$ and $R$ are values returned by the test $\tilde X\vec e_z=\pm i\tilde X$, with products taking the value of the right factor and left multiplication keeping it.
-4. The one-sided pair is the definition, while the two-sided form with the conjugation and the direction $\vec e_z$ in its mass term is a change of variable that buys the Cauchy theory and the integral representation.
+4. The one-sided pair is the definition, and the two-sided form with the direction $i\vec v$ in its mass term is a rewriting of the same pair, not a second equation.
 5. The algebra's real structure $\flat$ has the shape of a Majorana pairing but is not the mass, and the equation needs no column, no anticommuting arrays, no state space, no projector and no Clifford algebra.
 
 ## One-Sentence Version
@@ -72,6 +57,6 @@ The biquaternionic Dirac equation is a chiral pair on one element of the algebra
 
 ## What This Simplification Omits
 
-- The relativistic kinematics section, the explicit dictionary with conjugation in detail, the conjugation-free operator and its reality, the integral representation beyond the quoted result, the relationship to the legacy Pauli gamma formulation, the open questions, the summary, the notation table and the further reading.
+- The relativistic kinematics section, the relationship to the legacy Pauli gamma formulation, the open questions, the summary, the notation table and the further reading.
 
-Kept: the claim; the symbol list; the chiral pair in full; the unit argument for $\nu_m$ with the Compton wavelength; the massless decoupling; the Klein–Gordon derivation with $4\pi^2\nu_m^2$; the value rule and its three rules; the list of objects the reading does not use; the non-idempotent definition of the letters with $L(a)$ and $R(b)$; the chirality-as-side remark and $-iR_{\vec e_z}$; the helicity derivation with the idempotent and the right ideal; the superposition qualification; the left-multiplication limit; the one-sided/two-sided table with all six rows; the price of the dictionary; the harmonic amplitude equation and the Cauchy formula; the two projections with $\theta_{\mathrm{pwt}}$ and their difference from the values; the seven unnecessary objects; the full $\flat$ definition with its twist and sector signs; the not-the-mass statement; and the two-sided display with $(i\vec v)^2=+1$.
+Kept: the claim; the symbol list; the chiral pair in full; the unit argument for $\nu_m$ with the Compton wavelength; the massless decoupling; the Klein–Gordon derivation with $4\pi^2\nu_m^2$; the value rule and its three rules; the list of objects the reading does not use; the non-idempotent definition of the letters with $L(a)$ and $R(b)$; the chirality-as-side remark and $-iR_{\vec e_z}$; the helicity derivation with the idempotent and the right ideal; the superposition qualification; the left-multiplication limit; the seven unnecessary objects; the full $\flat$ definition with its twist and sector signs; the not-the-mass statement; and the two-sided display with $(i\vec v)^2=+1$.

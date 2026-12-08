@@ -101,7 +101,7 @@ $$
 
 The second line needs the conjugate operator: ${}^{\natural}$ is an anti-automorphism, so it reverses the order of the factors, and the conjugate frame and the conjugate connection appear in the opposite order. It reduces to $(\tilde\nabla_\Phi)^{\natural}$ when the frame is rigid and the connection vanishes.
 
-Why the mass is a chiral pair and not a right multiplication. A right multiplication by a fixed algebra element acts within each chiral half, whereas the mass term must exchange the two halves. The exchange is what the pair above does. The right-multiplication form belongs to the two-sided, Kravchenko representation of the flat equation, where it represents the same coupling; that dictionary has not been extended to a curved background, and this article therefore constructs the one-sided pair only.
+Why the mass is a chiral pair and not a right multiplication. A right multiplication by a fixed algebra element acts within each chiral half, whereas the mass term must exchange the two halves. The exchange is what the pair above does. This article therefore constructs the one-sided pair only.
 
 ## The Flat Limit Is Exact
 

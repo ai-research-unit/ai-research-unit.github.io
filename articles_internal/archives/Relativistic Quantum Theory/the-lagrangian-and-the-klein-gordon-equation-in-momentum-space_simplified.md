@@ -5,7 +5,7 @@
 
 **Claim.** Under the Fourier transform the Klein–Gordon equation becomes the eigenvalue problem $(\omega^2-4\pi^2\nu_\Phi^2)\tilde\Xi_0=\tilde M\tilde\Xi_0$ for left multiplication by the constant potential, the shape of the spectrum is fixed by one algebraic identity, and the article's governing thesis is that the free symbol is a central scalar commuting with everything, so the free scalar theory carries no sector content at all and every sector statement at Klein–Gordon level belongs to the potential.
 
-**Symbols:** $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$ a positive-frequency plane wave with $\theta_{\mathrm{pwp}}=\omega r_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec r$; $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ with $2\pi\nu_t^{\prime}=\omega$; $\tilde M$ the constant potential, $a e_t+i\vec v\cdot\vec e$ when Hermitian and $ia e_t+\vec v\cdot\vec e$ when anti-Hermitian, with $a$ and $\vec v$ real; $L(\tilde M)$ left multiplication; $\eta$ an eigenvalue; $\nu_m=mc$; $X$ the amplitude; $\mathcal{S}$ the symbol; $\mathcal{Q}$ the charge per mode.
+**Symbols:** $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$ a positive-frequency plane wave with $\theta_{\mathrm{pwp}}=\omega r_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec r$; $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ with $2\pi\nu_t^{\prime}=\omega$; $\tilde M$ the constant potential, $a e_t+i\vec v\cdot\vec e$ when Hermitian and $ia e_t+\vec v\cdot\vec e$ when anti-Hermitian, with $a$ and $\vec v$ real; $L(\tilde M)$ left multiplication; $\eta$ an eigenvalue; $\nu_m=m$; $X$ the amplitude; $\mathcal{S}$ the symbol; $\mathcal{Q}$ the charge per mode.
 
 ## The Load-Bearing Ideas
 

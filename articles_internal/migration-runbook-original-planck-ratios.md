@@ -12,6 +12,13 @@ passed the sweep while carrying `k_B`, because the sweep has never seen `k_B`.
 > **open 150 files / 520 working sites**. Both changes are recorded in §*The archive reading pass*; the table itself
 > is left as the dated reading it was.
 
+> **Status at the fifteenth pass, 2026-12-06** (digest `9ef3a6f31343`). Sweep **2 934 files, 0 failing, 0 hard**
+> (8 `word`, 609 `mixed`, 77 `angle`). Constants: **`\hbar` 0 in scope, `k_B` 0, `\epsilon_0` 33, `\mu_0` 12, `G` 1**,
+> all but two of the surviving `\epsilon_0` in the archives or in a label. Census: **open 141 / 692 letters / 204 named
+> / 488 work**, `medium` 228, `name` 550, `ghost` 58, `field` 45, `record` 41. The `open` queue holds **no `m c`, no
+> `c t'`, one quotient and 43 squares**, all read as names. §*The fifteenth pass* has the table, the medium audit that
+> withdrew the `--strict-medium` premise, and the mixed-row reading.
+
 | instrument | what it can see | reading now |
 |---|---|---|
 | `migration_sweep.py --all` | the unit shapes, `\hbar`, `h`-products, an emptied `\frac` | **2 904 files, 0 failing, 0 hard**, 8 `word` and 593 `mixed` (review), 77 `angle`, 0 `markup`, 0 `empty` |
@@ -5642,6 +5649,12 @@ sentence or a marker, and the marker is the corpus's mechanism for saying so.
 
 ## What remains — the whole list
 
+> **Superseded in part at the fifteenth pass (2026-12-06).** Item 1 (the archive `c` pass) is **closed**: of 610
+> archive pages, one remains `open` with a single bare letter, and no archive page carries `m c` or `c t'`. Item 5
+> (the `\epsilon_0` / `\mu_0` reading) has been re-scoped to two live pages and is recorded in §*The fifteenth pass*;
+> the `mixed` reading below is closed. Items 2, 3 and 4 are untouched and still open. The list is otherwise the state
+> of the fourteenth pass and is kept as the dated reading it was.
+
 **The three collections are finished; the archives are not, and they are now in scope.** Over the 2 869 live pages
 the constant of action, `k_B`, `G` and the dimensioned `c` are gone from `articles_physics`,
 `articles_physics_simplified` and `articles_internal` proper. What the removal of the directory exclusion exposed is
@@ -5761,3 +5774,122 @@ their sites are dominated by names the census cannot subtract, and each needs th
 **Verification.** `migration_sweep.py --all` exits 0. Every math span in the 22 edited files renders under KaTeX
 (3 912 spans, one false failure from a display `\tag` parsed inline). The gate still cannot see a wrong name, a
 letter kept as a coefficient, or a speed left in prose; that is the reader's half, and it is recorded per page above.
+
+---
+## The fifteenth pass — the medium audit, the mixed rows, and the constants re-scoped, 2026-12-06
+
+Four counts were carried as open work at the end of the fourteenth pass: the `medium` family (231 pages), the `mixed`
+rows (609), the constants census quoted at 848 files, and the name-role reading queue (550 pages). All four were
+read this pass. Three of them are readings that produce no edit, and saying so is the result; the fourth was a
+scope error. The edits are listed first.
+
+### What was converted — 15 pages, 37 sites
+
+| page | site | became |
+|---|---|---|
+| *Inverse Temperature as a Rapidity* + `_simplified` | `v=c` in a heading, a table row and a sentence, three per page | `v=1` |
+| *The Domain of the Polar Decomposition* | "of order the velocity squared over `c^{2}`" | "of order the velocity squared" |
+| *Minimal Coupling…* `_simplified` | `(c^{4}/16\pi G)R` | `(1/16\pi G)R`, the form the parent already prints |
+| *The Spin-Half Fluid and the Takabayasi Correspondence* | "the momentum in units of `mc`" | "in units of `m`" |
+| *The Weinberg Angle* + `_simplified` | the cosine shorthand `(c^{2}-s^{2})/c^{2}` and its inverse | `(\cos^{2}\theta_W-\sin^{2}\theta_W)/\cos^{2}\theta_W`, the symbols the page already uses |
+| *Canonical Quantization of the Biquaternion Dirac Field* (archive) | `\beta=1/(2\pi k_{B}T)`, three times | `1/(2\pi T)` |
+| *The Fermionic Path Integral* (archive) + `_simplified` | the same `k_B`, once and twice; the symbol list row | `1/(2\pi T)`; the `k_B` row removed |
+| *The Empirical Status of the Framework* (archive) | the Unruh temperature `a/(4\pi\,\pi\,c\,k_{B})`, twice | `a/4\pi^{2}` — `c` and `k_B` are both one |
+| *The Multipole Expansion* (archive) | `1/(4\pi\epsilon_0)`, nine times | `1/(4\pi)` |
+| *The Relativistic Quadrupole* (archive) | `1/(4\pi\epsilon_0)`, three times | `1/(4\pi)` |
+| *The Gordon Decomposition* (archive) | `\epsilon_0/(2i\omega)`, `\mu_0/(2i\omega)` | `1/(2i\omega)` |
+
+The `\epsilon_0` and `k_B` deletions continue the fifth and sixth passes into the archives, where the same letters
+had been left: $\epsilon_0=1$ and $k_B=1$ are deletions, and every site above is the vacuum constant, not a label.
+
+### The medium audit — 228 pages, zero edits, and the flag's premise withdrawn
+
+`--strict-medium` printed 130 pages, 1 380 sites, on the premise recorded in the census docstring: *a medium speed is
+a name, but `m c` on the same page is a factor to remove.* The premise is false, and the definition of the role is
+why. A page is `medium` because its own text declares `c` to be the local speed, $c=1/\sqrt{\epsilon\mu}$, a ratio to
+$c_0=1$. On such a page `mc^{2}` is the **local** rest energy, `B^{2}c^{2}` the local field invariant, and `c\beta`
+the local imaginary-time circumference: each is a product with the local speed, which the migration keeps because it
+is $1/n$ and not the constant. Three pages were read against the shapes and each confirms it:
+
+- *Velocity Space as Hyperbolic Geometry*: "Throughout, `c` is the speed of light in the medium"; the quadric is
+  `\langle V\rangle=-c^{2}` and the Beltrami–Klein metric carries `c^{2}` in numerator and denominator.
+- *The Field Strength Biquaternion and Its Invariants*: `\tilde F^{2}=-\vec E^{2}+c^{2}\vec B^{2}-2ic\,\vec E\cdot\vec B`,
+  with the symbol row `c = 1/\sqrt{\epsilon\mu}`.
+- *The Relativistic Particle in Biquaternionic Form*: `E=\gamma mc^{2}` and the action `-mc\int ds`, whose own caveat
+  says "the framework treats `c` as local".
+
+What would make a medium page a queue is a page that declares a local speed **and** prints the vacuum one, so that two
+letters share the symbol. None of the 130 does; the 98 pages with the strong declaration ($1/\sqrt{\epsilon\mu}$,
+`c=c_0`, `c^{2}=T/\rho`) are the same family. The audit closes with no edit because there is nothing to convert: the
+letter on these pages is not the constant. Recorded as a correction to the instrument's premise, not to the pages.
+
+### The mixed rows — 609, read, none a unit
+
+Grouping the 647 hits by shape: 495 are a display or a table row that holds a Planck magnitude and a decimal ratio
+(`0.17776`, `1.2\times10^{-3}`), which the pattern reads as "a Planck number and an SI one"; 152 are subscript labels
+that happen to spell a unit — `\mathrm{dyn}` (71, dynamical), `\mathrm{ps}` (40, pseudoscalar), `\mathrm{fs}` (8, final
+state), `\mathrm{mol}` (8, molecular), `\mathrm{sr}` (12) and `\mathrm{rad}` (9), the last two allowed by the rule
+itself. Nineteen hits contain a real unit token, and all nineteen are in `audit-SI.md` and `audit-SI-progress.md`,
+which are dated records of what a page said before the migration: by policy they are never edited. The class is
+closed; what remains is the review a reader would do anyway on a changed table, not a queue.
+
+### The constants census — the 848 was a scope, not a count
+
+The earlier tally (`848 files, hbar 196, eps0 46, kB 14, G 1`) came from `--all` over the whole tree, which includes
+`articles_internal/audits`. Split by directory, the same run reads:
+
+| symbol | bare | audits | archives | live corpus | verdict |
+|---|---|---|---|---|---|
+| `\hbar` | 196 | 196 | 0 | **0** | zero in scope; the count is the record |
+| `k_B` | 22 → 10 | 17 | 5 → 0 | 0 | converted in the archives this pass |
+| `\epsilon_0` | 53 → 33 | 4 | 37 → 27 | 11 | 9 of the 11 live are a sign vector or a label; 2 pages remain |
+| `\mu_0` | 12 | 2 | 4 | 6 | 5 are the `c_0=1/\sqrt{\epsilon_0\mu_0}` definition; 1 converted |
+| `G` | 1 | 0 | 1 | 0 | `8\pi G/c^{4}` in the empirical-status page |
+
+Two live `\epsilon_0` pages remain and are named here so the number is not read as work: *The Hydrogen Atom in
+Biquaternionic Form* (four `1/(4\pi\epsilon_0)` in `\kappa` and `\xi_{scl}`, and the `\alpha` line, on a medium page
+whose `c` is still awaiting its own decision) and *Thomson and Compton Scattering* (five sites, sharing the same
+`c^{3}` denominators). Both are a single pass each, and both should move with their page's `c`, not before it.
+
+### The instrument: one gate rule narrowed
+
+`migration_gate.py` rule 4 read `/(m\gamma^{2})` as "a quotient by a square" because its character class joined a
+plain letter to a macro (`[A-Za-z]\\?[A-Za-z]*`). Every true positive is a **single** symbol squared — `/(m^{2})`,
+`/(\gamma^{2})` — so the class was replaced by two alternatives, one letter or one macro. `/(m^{2})` still fails,
+`/(m\gamma^{2})` no longer does, and the spin-zero fluid page passes without an edit; the eight corpus sites that
+carried a product in the denominator are cleared.
+
+### The census after the pass — digest `9ef3a6f31343`
+
+| role | files | letters | named | work | mc | c2 | ct | quo | bare |
+|---|---|---|---|---|---|---|---|---|---|
+| open | 141 | 692 | 204 | 488 | 0 | 43 | 0 | 1 | 444 |
+| medium | 228 | 5 124 | 432 | 4 692 | 101 | 780 | 63 | 642 | 3 106 |
+| name | 550 | 4 772 | 3 367 | 1 405 | 92 | 146 | 0 | 63 | 1 104 |
+| stated | 9 | 94 | 0 | 94 | 0 | 0 | 0 | 10 | 84 |
+| ghost | 58 | 762 | 461 | 301 | 0 | 20 | 0 | 2 | 279 |
+| field | 45 | 259 | 67 | 192 | 0 | 69 | 0 | 3 | 120 |
+| record | 41 | 559 | 67 | 492 | 79 | 52 | 8 | 60 | 293 |
+| exempt | 4 | 63 | 0 | 63 | 3 | 15 | 0 | 0 | 45 |
+| **total** | 1 076 | 12 325 | 4 598 | 7 727 | 275 | 1 125 | 71 | 781 | 5 475 |
+
+The `open` queue is now **0 `mc`, 0 `ct`, 1 quotient, 43 squares**. The quotient is `\alpha^{2}=-1/c` in *Structure:
+Lie Correspondence, SO(n) over the Complexes* — a scalar named `c` beside `J^{2}=c\,\mathrm I`. The 43 squares are
+coefficient pages, read in the previous passes and in this one: `c^{2}=-\eta`, `c^{2}=1-\varkappa`, `J'=R_c` with
+`c^{2}=e_t`, `\XI=c\,\mathbb 1` with `\mathrm{tr}\,\XI^{2}=4c^{2}`, `SU(3)_c^{2}`, and `c^{4}/16\pi` in an Einstein–Hilbert
+factor. No page in `open` prints `c` as a speed in any frame the census or the twelve syntactic searches can name.
+
+**The 141 pages, by collection and by shape.** Live parent 69 pages / 262 sites; `_simplified` 49 / 159; internal 22
+/ 66; archives 1 / 1. By shape: 17 pages carry the 43 squares (all but one are the coefficient classes above), 123
+pages carry nothing but the bare letter (371 sites), and one page carries the quotient. Twenty-five pages hold more
+than five sites each; the largest is *The Field Equations of the Case with No Force* (25 sites, `c^{3}`/`c^{4}`
+coefficients of a scalar potential). Thirty-seven pages were read at their first two sites this pass — the 22 internal
+pages, the nine largest live pages, and the seven that carry a shape — and each hit belongs to a class already named
+here; the remaining 104 pages are the same classes at one or two sites, and their verdict is the reading of a single
+sentence each.
+
+**Verification.** `migration_sweep.py --all`: 2 934 files, 0 failing, 0 hard hits, `word` 8, `mixed` 609, `angle` 77.
+`sweep` and `gate` on every page changed in this pass: 40 modified files, 0 failing. The three conversions that change
+a printed number were checked against the page's own arithmetic: `1.40` in the Weinberg sentence is unchanged,
+`a/4\pi^{2}` keeps the Unruh value at the `c=k_B=1` the page states, and the `1/(4\pi)` monopole potential keeps
+`ϙ/(4\pi r)` = the `\kappa` the same page prints.

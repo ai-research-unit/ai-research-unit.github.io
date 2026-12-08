@@ -121,7 +121,7 @@ The composition law holds because both boosts point along the same axis. For non
 
 The test of the qualifier is a tilt. Boost along the axis and the additive law holds to $3.1\times10^{-16}$; tilt the boost by $15^\circ$ and the radius departs from the prediction by $0.117$; by $45^\circ$, $0.448$; by $90^\circ$, $0.662$, at which point the state is not on the family at all and its axis has moved. **The law is a statement about the axis, and the words "along $\vec u_\Psi$" are the hypothesis, not a convenience.**
 
-## The Bound at $T=0$ and at $v=c$
+## The Bound at $T=0$ and at $v=1$
 
 ### The bound is one point of the boundary
 
@@ -156,7 +156,7 @@ That is the third law in the form the rapidity gives it. Not "zero temperature i
 | $T=\lvert\vec h_\Psi\rvert/\Theta$ | the reciprocal of the rapidity; no kinematic image |
 | the maximally mixed state | the rest frame |
 | the pure state | the light-like value |
-| $T=0$ | $v=c$ |
+| $T=0$ | $v=1$ |
 | a thermal contact | a boost |
 | $\dfrac{1}{T}=\dfrac{1}{T_1}+\dfrac{1}{T_2}$ | $v=\dfrac{v_1+v_2}{1+v_1v_2}$ |
 | $S$, $C$ are functions of $\Theta$ alone | $\gamma=\cosh\theta$ is a function of $\theta$ alone |
@@ -220,7 +220,7 @@ The family is the orbit of the centre under the one-parameter group of boosts al
 
 Rapidities add and radii compose. $\mathrm{Rp}_{\theta_2}\mathrm{Rp}_{\theta_1}=\mathrm{Rp}_{\theta_1+\theta_2}$ to $7.0\times10^{-15}$; the radii obey $r_{1+2}=(r_1+r_2)/(1+r_1r_2)$, and the temperatures obey $1/T=1/T_1+1/T_2$, so two contacts at $3$ and $5$ give $1.875$. The law needs the axis: at $45^\circ$ the prediction is off by $0.448$.
 
-The bound is one point with two names. $r<1$ for every finite $\Theta$, with $1-r\simeq2e^{-2\Theta}$, so $T=0$ and $v=c$ are the same limit, reached by no finite sum of rapidities; double precision flattens the difference at $\Theta=18.767254$.
+The bound is one point with two names. $r<1$ for every finite $\Theta$, with $1-r\simeq2e^{-2\Theta}$, so $T=0$ and $v=1$ are the same limit, reached by no finite sum of rapidities; double precision flattens the difference at $\Theta=18.767254$.
 
 The thermodynamics is a function of $\Theta$ alone, including the heat capacity $\Theta^{2}\operatorname{sech}^{2}\Theta$ and its universal peak at $\Theta^{*}=1.199678640$, $C_{\max}=0.439228840$. The temperature at which a system peaks is a unit conversion; the rapidity at which it peaks is not.
 

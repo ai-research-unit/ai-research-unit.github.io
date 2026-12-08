@@ -41,7 +41,7 @@ $$
 
 In this section we record what is structural about placing it there and what is not.
 
-### The One-Sided and the Two-Sided Equation
+### Two Readings of the Same Pair
 
 The article writes the Dirac equation once, as the pair of two first-order equations, and reads it in two ways: on a pair of elements and on one element. The gradients and the mass coefficient are the same in the two readings; they differ in where the two values are carried.
 

@@ -44,7 +44,7 @@ $$
 \qquad
 \vec v=\frac{\vec\nu_\Phi}{m},
 \qquad
-\gamma=\frac{\nu_t'}{2\pi mc}.
+\gamma=\frac{\nu_t'}{2\pi m}.
 $$
 
 **The quantum potential vanishes at a mode for the same reason as at the rung below: the scale is constant.**
@@ -72,7 +72,7 @@ $$
 =-\frac{1}{m^{2}}\Bigl(E^{2}-\lvert\vec p\rvert^{2}\Bigr) =-1
 $$
 
-at a mode, by the display above and by nothing else. The check on the two modes $(2\pi\vec\nu_\Phi,2\pi\nu_t')=(0.7,1.220656)$ and $(0.3,1.044031)$, with lengths in units of $1/\nu_m$ and momenta in units of $mc$, gave $\langle\tilde V_\Phi\rangle_{\natural}=-1.000000$ in both cases.
+at a mode, by the display above and by nothing else. The check on the two modes $(2\pi\vec\nu_\Phi,2\pi\nu_t')=(0.7,1.220656)$ and $(0.3,1.044031)$, with lengths in units of $1/\nu_m$ and momenta in units of $m$, gave $\langle\tilde V_\Phi\rangle_{\natural}=-1.000000$ in both cases.
 
 So the companion's qualification is a statement about how many modes are present. The velocity is invertible wherever the local word is a single mode, and the failure of the unit is the measure of the local admixture. That is what $Q_{\mathrm{qnt}}$ is, in the momentum-space reading: a measure of the distance between the local field and a single point of the shell.
 
@@ -122,7 +122,7 @@ The zero label is also the only label at which the action and the transform meet
 A mode lies on one sheet. The charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ with $\gamma=E/m$, so its sign is the sign of the mode's energy:
 
 $$
-\rho_{\mathrm{chg}}=\frac{\nu_t'}{2\pi mc}\lvert a\rvert^{2}\ \text{ for the mode }(2\pi\vec\nu_\Phi,2\pi\nu_t'),
+\rho_{\mathrm{chg}}=\frac{\nu_t'}{2\pi m}\lvert a\rvert^{2}\ \text{ for the mode }(2\pi\vec\nu_\Phi,2\pi\nu_t'),
 $$
 
 and a negative-frequency mode carries a negative charge density. **The two sheets of the hyperboloid are two disjoint supports, so no mode can straddle them**: a point of the support is on one sheet or the other, and the transform of a mode is a delta at one point.
@@ -170,7 +170,7 @@ A mode has a constant scale, so its quantum potential vanishes exactly, and the 
 
 The quantum potential is a measure of the distance between the local field and a single point of the shell. It acts on the radius of the support; the connection acts on the centre. A radius cannot be removed by a change of variable and a centre can, so the quantum potential is an intrinsic deformation and the connection is a change of chart.
 
-The charge density of a mode is $\nu_t'\lvert a\rvert^{2}/(mc)$ and its sign is the sign of the energy, so a mode lies on one sheet of the two-sheeted hyperboloid and the sheets are disjoint supports. A superposition that occupies both can have a density of both signs: on one hundred events the amplitudes $0.5$ and $1.0$ gave $-1.777$ to $+2.317$, and equal amplitudes gave $0.0005$ to $8.188$.
+The charge density of a mode is $\nu_t'\lvert a\rvert^{2}/m$ and its sign is the sign of the energy, so a mode lies on one sheet of the two-sheeted hyperboloid and the sheets are disjoint supports. A superposition that occupies both can have a density of both signs: on one hundred events the amplitudes $0.5$ and $1.0$ gave $-1.777$ to $+2.317$, and equal amplitudes gave $0.0005$ to $8.188$.
 
 The passage to the first-order rung removes the shell and with it the radius reading, and keeps the vanishing of $Q_{\mathrm{qnt}}$ at a mode unchanged. The same functional has two pictures, one on the density and one on the radius, and the second exists only because the equation is second order.
 
@@ -180,7 +180,7 @@ The passage to the first-order rung removes the shell and with it the radius rea
 |---|---|
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$ | The central field, in its word |
 | $2\pi\nu_t'=\omega=E$, $\vec\nu_\Phi=\vec p$ | The label of a mode |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime 2}$ | The d'Alembertian on the material sector |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential; zero at a mode |
 | $\tilde V_\Phi=\tilde P_\Phi/m=\tilde\nabla_\Phi S_{\tilde\Xi}/m$ | The four-velocity |

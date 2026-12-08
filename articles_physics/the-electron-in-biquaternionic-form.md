@@ -140,40 +140,6 @@ with $\vec\nu_\Phi^2$ the Euclidean square $\nu_{x}^2+\nu_{y}^2+\nu_{z}^2$, whic
 
 **Antiparticle.** The two frequency branches are exchanged by charge conjugation, and in the quantized interpretation the negative-frequency branch describes the positron. The framework represents the electron and the positron on the same algebraic footing; which branch is called the electron is fixed by the charge convention of the previous section, not by the algebra.
 
-### The One-Sided and the Two-Sided Forms of the Equation
-
-The article carries two Dirac equations, and they must not be read as one. They use the same mass coefficient; they differ in which side of the field the derivative acts and in where the mass sits.
-
-The **one-sided equation** is the corpus's definition: the chirality pair above. The gradient acts by left multiplication, the field is the algebra element $\tilde{Ξ} = \tilde{Ξ}_{L}+\tilde{Ξ}_{R}$, and the mass is the off-diagonal pairing of the two chirality parts,
-
-$$
-\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_{m_e}\,\tilde{Ξ}_{L}, \qquad
-(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_{m_e}\,\tilde{Ξ}_{R} .
-$$
-
-This is the form in which the chirality is visible, and it is the form the sections on mass and on the two chirality values use.
-
-The **two-sided equation** is the dictionary form of V. V. Kravchenko: a single equation on the algebra-valued field $F\in\mathbb{B}$,
-
-$$
-\mathcal{N}F = \Big(i\frac{\partial}{\partial r'_t}+\vec\nabla_\Phi\Big)F - m\,i\,\overline{F}\,\vec e_z = 0,
-\qquad\text{that is}\qquad
--(\tilde\nabla_\Phi)^{\natural}F - 2\pi\nu_m\,i\,\overline{F}\,\vec e_z = 0
-$$
-
-with $\vec\nabla_\Phi = \sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial R_{\imath}$ and the bar the coefficientwise complex conjugation. The time derivative and the spatial gradient act by left multiplication; the mass term acts by right multiplication through $\vec e_z$ and carries the antilinear conjugation. This is the form in which the quaternionic analysis acts — the shifted operator, the Cauchy kernel, and the integral representation of the harmonic field.
-
-| | One-sided equation | Two-sided equation |
-|---|---|---|
-| Equation | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_e}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_{m_e}\tilde{Ξ}_{R}$ | $\mathcal{N}F=0$, as displayed |
-| Field | the element $\tilde{Ξ}\in\mathbb{B}$ | the element $F\in\mathbb{B}$ |
-| Mass | the off-diagonal pairing of the two chirality values | $-\nu_{m_e}i\,\overline{F}\,\vec e_z$: a conjugation and a direction |
-| Derivative | left, by $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ | left by $i\partial/\partial r'_t$ and $\vec\nabla_\Phi$; right by $\vec e_z$ in the mass |
-| Chirality | the subscript, the two values $L$ and $R$ | the same two values, carried by the right multiplication by $\vec e_z$ in the mass |
-| Use | the definition, the kinematics, and the mass term | the analytic theory and the integral representation |
-
-The two are related by an explicit real-linear dictionary, not by an identity of operators. The one-sided pair is the definition, and the two-sided single equation is the form in which the analytic machinery acts. The electron's mass is the same coefficient $m_e$ in both; what changes is the representation, not the physics.
-
 ## Gyromagnetic Ratio: The One Quantitative Number the Equation Predicts
 
 The Dirac description yields one celebrated number. Carrying the biquaternion Dirac equation to the non-relativistic regime — the computation is performed in the companion solutions article and its exercise — eliminates the small part and leaves the Pauli equation with the spin term. That term is the Hermitian element
@@ -242,7 +208,6 @@ Two facts about products carry the whole structure, and they are stated in words
 | Conservation of the current, $\tilde{J}_{\Phi}\in\mathbb{B}_{\Phi}$ | Derived | the law $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = 0$; the bilinear itself is the older display's, in the companion article's closing section |
 | Coulomb field $\tilde{F}\in\mathbb{B}_{\Psi}$ | Derived (from Maxwell) | point-charge solution; purely imaginary vector |
 | Mass term couples the two chirality values, off-diagonally | Derived | the two-value split; the off-diagonal pair |
-| Two-sided single-equation form | Derived (dictionary) | the real-linear dictionary $F\in\mathbb{B}$; a change of representation, not of physics |
 | Rest-energy phase rotates sectors at $2\pi\nu_{m_e}$ | Derived | $\exp(-i\theta_{\mathrm{rst}}) = \cos\theta_{\mathrm{rst}}\,e_t - \sin\theta_{\mathrm{rst}}\,(ie_t)$ |
 | Zitterbewegung frequency and amplitude | Derived | two-branch interference; $2\cdot2\pi\nu_t^{\prime}$, $\dfrac{1}{4\pi\nu_{m_e}}$ |
 | Mass value $m_e$ | Represented | parameter of the equation |
@@ -336,7 +301,6 @@ The electron's data are not confined to either sector: state-like and field-stre
 | $\tilde\Upsilon_{\Phi} = i\,\omega\,e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector |
 | $\varepsilon=(1,-1,-1,-1)$ | Sign weights of the $\mathbb{B}_{\Phi}$ frame; metric in the closing section |
 | $m_e$, $e$, $\frac{1}{2\pi}$ | Electron mass, elementary charge, the action of one radian of phase |
-| $\mathcal{N}F = (i\partial/\partial r'_t+\vec\nabla_\Phi)F - 2\pi\nu_{m_e}i\,\overline{F}\,\vec e_z$, $\vec\nabla_\Phi=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial/\partial R_{\imath}$ | Two-sided Dirac equation of the dictionary form |
 | $g$, $\mu_B = e\dfrac{1}{4\pi\nu_{m_e}}$ | Gyromagnetic factor; Bohr magneton |
 | $\chi=i\tilde{Ζ}_{\mathrm{ad}}$, $\Gamma = -iR_{\mathrm{axf},\vec e_z}$ | Central chirality grading and its representative; closing section |
 | $L_a$, $R_b$, $T_{a,b}=L_aR_b$ | Left and right multiplication and their basis operator; closing section |
@@ -351,6 +315,5 @@ The electron's data are not confined to either sector: state-like and field-stre
 - J. J. Sakurai, *Advanced Quantum Mechanics* (Addison-Wesley, 1967), for the non-relativistic limit, the Darwin term, and the Zitterbewegung.
 - Roger Penrose and Wolfgang Rindler, *Spinors and Space-Time*, Vol. 1 (Cambridge, 1984), for the two-component spinor calculus and the Weyl spinors.
 - Chris Doran and Anthony Lasenby, *Geometric Algebra for Physicists* (Cambridge, 2003), for the spacetime-algebra account of the Dirac electron.
-- V. V. Kravchenko, "On a Biquaternionic Bag Model," *Zeitschrift für Analysis und ihre Anwendungen* **14** (1995), no. 1, 3–14, for the two-sided biquaternionic Dirac equation with the conjugation in the mass term.
 - CODATA Task Group on Fundamental Constants, *CODATA recommended values of the fundamental physical constants* (2018), for $m_e$, $e$, $\frac{1}{2\pi}$, and the measured electron magnetic moment.
 - The companion articles of this series: [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html), [The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit](the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html), [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html), §*Zitterbewegung, and the Two Frequencies* of *The Current Algebra of Electrodynamics: The Vector, the Axial and the Charge in the Polar Chart*, [Spin-1/2 Quantum Physics in Biquaternionic Form](spin-1-2-quantum-physics-in-biquaternionic-form.html), [Four-Vectors and the Interval](four-vectors-and-the-interval.html), and [States, Observables and the Born Weight](states-observables-and-the-born-weight.html).

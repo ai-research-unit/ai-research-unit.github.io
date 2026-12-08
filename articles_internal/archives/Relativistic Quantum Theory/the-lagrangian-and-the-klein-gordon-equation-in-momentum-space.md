@@ -21,7 +21,7 @@ The companion asks a different question of the same equation. *The Fourier Trans
 
 The algebra and its units are those of *Algebra and Element Conventions*, the gradient, the d'Alembertian and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*. The kernel and its $i\epsilon$ prescription are those of *The Klein–Gordon Propagator and Its Green's Functions in Biquaternionic Form*.
 
-The bookkeeping is stated once. With $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega$, $\nu_m=mc$ and $r_t'=ct'$,
+The bookkeeping is stated once. With $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega$, $\nu_m=m$ and $r_t'=t'$,
 
 $$
 \langle\tilde\Upsilon_\Phi\rangle_\natural=-2\pi\nu_t'{}^{2}+4\pi^{2}\nu_{\Phi}^{2},

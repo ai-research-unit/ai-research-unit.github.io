@@ -285,7 +285,7 @@ $$
 
 with $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ the corpus gradient and its conjugate read at $r'_t=-i\tau$: the substitution moves the coordinate $Q_t=i q'_t$ to $Q_t=\tau$ and renames no operator, so the gradient is the one of §*The Two Lines on the Algebra* and the integral is the same density written on the real slice. The kinetic operator is anti-Hermitian and the mass term Hermitian, and the plus sign on the mass is the one that makes the kernel of the Gaussian the pair at $+\nu_m$. The Euclidean determinant is therefore real, and positive for real $m$; a continuous phase appears only when a non-Hermitian deformation is added.
 
-**Antiperiodic boundary conditions.** The Euclidean fermionic integral that computes a thermal trace is taken over fields on a circle of circumference $\beta=\frac{1}{2\pi k_{B}\,T}$ in $\tau$ with the fermions antiperiodic,
+**Antiperiodic boundary conditions.** The Euclidean fermionic integral that computes a thermal trace is taken over fields on a circle of circumference $\beta=\frac{1}{2\pi T}$ in $\tau$ with the fermions antiperiodic,
 
 $$
 \tilde{Ξ}(\tau+\beta)=-\tilde{Ξ}(\tau) ,

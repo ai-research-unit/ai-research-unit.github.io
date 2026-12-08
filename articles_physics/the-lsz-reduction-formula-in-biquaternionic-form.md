@@ -175,17 +175,15 @@ N=-p_0^2+\vec p^{\,2},
 $$
 where the left factor of the energy term is $e_t$ and is not written. It is the momentum symbol of the pair of *Operator and Calculus Conventions*, in the second of the two writings that the propagator article distinguishes: the two lines read that symbol on the two parts of the element and the action reads it on the element itself, the two are not the same map, and each squares to multiplication by $-N$, so the pole set is common. The action $\mathcal{A}_p-m$ is the symbol of the inverse propagator. The energy enters as the coefficient $p_0=E$ and not as the on-shell value $E_{\vec p}$, because the amputation is an off-shell operation; the two coincide only on the shell. The signs are the frame's. The energy term squares to $+p_0^2$ because the central $i^2=-1$ is met by $\vec e_x^2=-e_t$, and each spatial term squares to $-p_{\imath}^2$ because the two quaternion squares give $(-e_t)(-e_t)=+e_t$ and the sign is the central $i^2$ alone.
 
-**The two Dirac equations.** The corpus carries two, and they are not the same operator (see *The Dirac Equation in Biquaternionic Form*, §*The One-Sided and the Two-Sided Equation*). The **one-sided** form is the pair
+**The equation, and which writing is reduced.** The equation is the corpus's chiral pair,
+
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L} ,
 \qquad
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} ,
 $$
-in which the gradient acts by left multiplication and the mass is the pairing of the two parts. The **two-sided** form is the single equation
-$$
--(\tilde\nabla_\Phi)^{\natural}F-2\pi\nu_m\,i\,\overline{F}\,\vec e_z=0 ,
-$$
-in which the time derivative and the spatial gradient act by left multiplication, the mass acts by right multiplication through $\vec e_z$, and the componentwise conjugation $\bar F$ supplies an antilinear part. The reduction of this article is the one-sided pair: it is the pair whose Green element the propagator article inverts, and whose momentum symbol, in the second writing, is the action $\mathcal{A}_p$. The two-sided equation is another writing of the same one, and its mass is a multiplication together with a conjugation rather than a multiplication alone; a reduction in that form would have to carry the conjugation through every leg, and the corpus does not attempt it. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
+
+in which the gradient acts by left multiplication and the mass is the pairing of the two parts. It is the pair whose Green element the propagator article inverts, and whose momentum symbol, in the second writing, is the action $\mathcal{A}_p$. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 **The pole is central; the residue is an action.** On a central-phase plane wave the four coefficients $p_{\imath}$ are constants, so $\mathcal{A}_p$ is a constant action and $\mathcal{A}_p^2$ is multiplication by $-N$. The equation $\mathcal{A}_p\tilde{Ξ}=m\tilde{Ξ}$ then gives
 $$
@@ -299,7 +297,6 @@ so that the one-particle term reproduces $D_F=Z/(N(\tilde Q_{\Phi})+m^{2}-i\epsi
 
 **Open.**
 - The framework has no independent derivation of the asymptotic conditions; they are assumed as in the standard theory.
-- The reduction of the **two-sided** Dirac equation is not written. Its mass is a right multiplication together with the conjugation $\overline{F}$, so the amputation would have to be applied on the right and the conjugation carried through every leg; whether that produces the same residue as the one-sided pair is not settled here.
 - Whether the component-wise structure of the scalar reduction has observable consequences lies outside this article, which only identifies it.
 
 ## The Legacy Pauli Gamma Formulation

@@ -24,7 +24,7 @@ The equation is
 $$
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}=0,
 \qquad
-\nu_m=mc.
+\nu_m=m.
 $$
 
 The companion *The Klein–Gordon Equation in Biquaternionic Form* records that the operator is central and scalar, that the equation decouples into four scalar equations, and that no scalar first-order operator in $\mathbb{B}$ has it as its square. The companion *Klein–Gordon from the Dirac Square in Biquaternionic Form* records the other side: the first-order equation that exists is the chiral pair, its two members act on the two parts of one element, and its mass couples the two. Together they leave Open Question 3 of the Klein–Gordon article: is the pair the only first-orderisation, and why four components?

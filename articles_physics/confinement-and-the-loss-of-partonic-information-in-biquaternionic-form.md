@@ -16,7 +16,7 @@ Four qualifications discipline the article, and they are stated at the outset be
 - **The two confinement pictures are not the same object.** The absent mechanism is the non-perturbative dynamics of the connection behind the loop. There is a second picture, the **bag**, in which confinement is a linear **boundary condition** on the field inside a bounded region; that picture is a boundary-value problem, and it is the one piece of confinement the framework's own function theory does reach. The article keeps the two apart rather than letting "no mechanism" cover both.
 - **The loss of partonic information is a statement in standard quantum field theory.** The strong group, confinement, and the singlet structure of the asymptotic algebra are imported. What the framework contributes is the carrier on which the order parameter is built and the informational language in which the loss is described; the physics of the loss is cited as standard.
 
-The article proceeds as follows. The order parameter is reviewed and the two laws are given their information-theoretic interpretation, with the scaling of the loop's "information cost" recomputed. The loss of the partonic labels is then formulated as a superselection statement and made precise with the relative entropy of the accessible restrictions, recomputed on generic states. The scale-dependence of the parton picture is stated as an ultraviolet-to-infrared coarse-graining, and confinement is modelled as an effectively lossy channel onto the strong-neutral algebra, with the decoherence article as the closest written model. The other confinement picture — the bag as a linear boundary condition, the two Dirac equations it uses (the one-sided chiral pair and the two-sided equation the dictionary produces), and its reduction to a boundary equation in the algebra — is then given, because it is the part of confinement the framework houses. The framework's own objects are then separated from the imports in a ledger, and the ceiling that makes the strong group a no-route obstacle is recorded there.
+The article proceeds as follows. The order parameter is reviewed and the two laws are given their information-theoretic interpretation, with the scaling of the loop's "information cost" recomputed. The loss of the partonic labels is then formulated as a superselection statement and made precise with the relative entropy of the accessible restrictions, recomputed on generic states. The scale-dependence of the parton picture is stated as an ultraviolet-to-infrared coarse-graining, and confinement is modelled as an effectively lossy channel onto the strong-neutral algebra, with the decoherence article as the closest written model. The other confinement picture — the bag as a linear boundary condition on the corpus's chiral pair, and the published reduction of the model to a boundary equation in the algebra — is then reported, because it is the part of confinement the framework houses. The framework's own objects are then separated from the imports in a ledger, and the ceiling that makes the strong group a no-route obstacle is recorded there.
 
 $$
 U(C) = \mathcal{P}\exp\!\left(i\oint_C \sum_{\imath}\varepsilon_{\imath} A_{\imath}\,dx_{\imath}\right),
@@ -261,11 +261,9 @@ This is exactly the position the QCD article records, and the information-theore
 
 The negative result above concerns **strong-group** confinement, and it stands: the order parameter is a loop and the mechanism sought is a non-perturbative property of the strong connection, and the framework has neither. There is, however, a second and older picture of confinement, and it is a different kind of object. In the **bag model** the hadron is a bounded region $\Omega$ and the non-singlet field is required to obey a **linear boundary condition** on $\partial\Omega$ — a ban on the flow of the field through the surface — instead of being held by a non-perturbative loop mechanism. The bag does not derive an area law and does not derive $\mathrm{SU}(3)$; it *assumes* the confining region and asks which fields can live inside it. What it produces is a boundary-value problem, and a boundary-value problem is an object the biquaternion algebra carries natively.
 
-### Two Dirac Equations
+### The Equation and the Bag Condition
 
-Two biquaternionic forms of the massive Dirac equation are in play here, and they must not be read as one.
-
-**The one-sided pair.** The corpus's equation is the chiral pair on the element-valued field,
+The bag model is a classical model of a confined field, and the field it confines is the corpus's own: the chiral pair on the element-valued field,
 
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},
@@ -273,33 +271,9 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
+with $\nu_m=m$ the mass wave number, the inverse of the mass length. Both lines act from the left, and the mass is the off-diagonal pairing of the two halves; the subscripts are the two values of the chirality, $\tilde{Ξ}_{L}$ the $L$ value and $\tilde{Ξ}_{R}$ the $R$ value, read from the element and the declared frame and fixed in *Special Element Conventions*, §*The Chirality Convention*. At $m=0$ the pair decouples into one equation per chirality, and the second is the conjugate of the first.
 
-Both equations act from the left, and the mass is the off-diagonal pairing of the two halves. The two subscripts are the two values of the chirality: $\tilde{Ξ}_{L}$ carries the $L$ value and $\tilde{Ξ}_{R}$ the $R$ value, read from the element and the declared frame and fixed in *Special Element Conventions*, §*The Chirality Convention*. At $m=0$ the pair decouples into
-
-$$
-\tilde\nabla_\Phi\tilde{Ξ}_{R}=0,
-\qquad
-(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=0,
-$$
-
-one equation per chirality; the second is the conjugate of the first, and the subscripts $R$ and $L$ name the chirality and not a side of multiplication.
-
-**The two-sided form.** The bag uses Kravchenko's dictionary. A real-linear bijection $A$ carries the source's four-component field $Ξ$ to a biquaternion-valued function $F=A[Ξ]$, under which the Dirac equation becomes the single equation
-
-$$
-\mathcal NF=\left(i\frac{\partial}{\partial r'_t}+D_3\right)F-2\pi\nu_mi\,\overline{F}\,\vec e_z=0,
-\qquad
-D_3=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial}{\partial R_{\imath}}.
-$$
-
-Since $i\partial/\partial r'_t=-\partial/\partial R_t$ on the material sector, the same operator reads
-
-$$
-\mathcal NF=-(\tilde\nabla_\Phi)^{\natural}F-2\pi\nu_mi\,\overline{F}\,\vec e_z=0 .
-$$
-
-The derivative part acts from the left, the mass part from the right through $\vec e_z$, and the bar is the componentwise complex conjugation. One operator, three kinds of action: that mixture is what *two-sided* names. The mass is a conjugation together with a direction, not a scalar multiple of the field, and the equation is therefore not of the form $\tilde\nabla_\Phi\tilde{Ξ}=\mu\tilde{Ξ}$ for any linear mass term of the algebra. The chiral pair and $\mathcal N$ are related by the dictionary, and they are not the same operator: the pair is the corpus's own equation, and $\mathcal N$ is the source's. The dictionary, the signs of $A$ and the line-by-line comparison of the two equations are set out in *The Dirac Equation in Biquaternionic Form*; what the bag adds is the boundary.
+What follows is a **report of a published reduction**, not a second formulation of the equation. The bag model is posed on a four-component field, and its reduction carries that field onto the algebra through a real-linear change of variable; the framework's part in it is the function theory and the boundary-value criterion, and the equation the framework uses remains the pair above.
 
 ### The Linear Bag Model
 
@@ -309,7 +283,7 @@ $$
 Ξ(r'_t,\vec q)=Ξ_\omega(\vec q)\,e^{i\theta_{\mathrm{pwt}}},
 $$
 
-obeying the massive Dirac equation in a bounded domain $\Omega$, with $\partial\Omega$ a closed Liapunov surface. The source writes that equation in its own frame; in the conventions it is the two-sided $\mathcal NF=0$ of the previous subsection, and its derivative part is the gradient alone. The source's time term, with its two imaginary factors, is the $e_t$ term of $\tilde\nabla_\Phi$ read on the material sector, where the time derivative carries the $i$, so $i\partial/\partial r'_t=-\partial/\partial R_t$ and the free part is $-(\tilde\nabla_\Phi)^{\natural}$. The spatial derivative is the sum $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial R_{\imath}$ that $\tilde\nabla_\Phi$ carries, acting from the left. The mass is the conjugation together with the direction $-\vec e_z$, and it does not commute with the phase, $\overline{Ξ_\omega e^{i\theta_{\mathrm{pwt}}}}=\overline{Ξ_\omega}\,e^{-i\theta_{\mathrm{pwt}}}$. The amplitude is therefore taken on the complex-linear operator that the reduction below produces, and not on $\mathcal N$ directly; that is why the source reduces before he applies the ansatz.
+obeying the massive Dirac equation in a bounded domain $\Omega$, with $\partial\Omega$ a closed Liapunov surface. The source writes that equation in its own frame, and its derivative part is the gradient alone. The source's time term, with its two imaginary factors, is the $e_t$ term of $\tilde\nabla_\Phi$ read on the material sector, where the time derivative carries the $i$, so $i\partial/\partial r'_t=-\partial/\partial R_t$ and the free part is $-(\tilde\nabla_\Phi)^{\natural}$. The spatial derivative is the sum $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial R_{\imath}$ that $\tilde\nabla_\Phi$ carries, acting from the left., and it does not commute with the phase, $\overline{Ξ_\omega e^{i\theta_{\mathrm{pwt}}}}=\overline{Ξ_\omega}\,e^{-i\theta_{\mathrm{pwt}}}$. The amplitude is therefore taken on the complex-linear operator that the reduction below produces, and not on $\mathcal N$ directly; that is why the source reduces before he applies the ansatz.
 
 The angle is $\theta_{\mathrm{pwt}}=\omega r'_t$: a real frequency times a real interval, so the angle is real.
 
@@ -425,7 +399,7 @@ That is the shape of the result: a linear bag model becomes a **boundary singula
 - Companion article *Chiral Fermions in the Biquaternion Framework*, for the chiral structure of the module and the vector-like character of the framework's symmetry group.
 - Companion article *Redundancy and the Information in the Orbit in Biquaternionic Form*, for the redundancy case against which this article's loss is defined.
 - Companion article *The Higgs Mechanism as an Erasure of Information in Biquaternionic Form*, for the relocation case against which this article's loss is defined.
-- Companion article *The Dirac Equation in Biquaternionic Form*, for the spin–biquaternion dictionary of the bag model, and in particular for the distinction between the componentwise complex conjugation $\overline{\cdot}$ that the mass term carries and the algebra's real structure $\flat$.
+- Companion article *The Dirac Equation in Biquaternionic Form*, for the chiral pair the bag confines and for the distinction between the componentwise complex conjugation $\overline{\cdot}$ that a conjugated mass term would carry and the algebra's real structure $\flat$.
 - Companion article *Biquaternion Regular Functions*, for the shifted operator $D_\alpha$, the boundary-value criterion $P_\alpha f = f$, and the function theory the bag reduction uses.
 - Companion article *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The Zero Divisors*, for the zero-divisor set $\mathcal Z$ and the fact that the bag's parameter $\alpha$ lies in it exactly on the mass shell.
 - Companion article *Electromagnetism in Media: The Local Complex Structure at Work*, for the scalar Helmholtz shift $D_{3,\alpha}=D_3+M_\alpha$, of which the bag's $D_\alpha$ is the non-scalar case.
@@ -460,7 +434,7 @@ What the framework cannot supply is the strong-interaction theory itself. The co
 
 The two confinement pictures must be kept apart, and the framework houses one of them. The non-perturbative picture is the one the QCD article rules out: a loop expectation value, an area law, a string tension and a mass gap, none of which the framework can derive.
 
-The **bag** picture is different in kind. Two Dirac equations are kept apart there: the one-sided chiral pair, whose subscripts $L$ and $R$ are the two values of the chirality and whose mass is the off-diagonal pairing, and the two-sided operator $\mathcal N$, whose mass term is a complex conjugation together with a direction. The picture is a bounded region and a **linear boundary condition**, $\bigl(\sum_{\imath\in\{x,y,z\}} u_{\imath}\vec e_{\imath}\bigr)Ξ_\omega = iΞ_\omega$ on the surface, which bans the flow of the field out of the region.
+The **bag** picture is different in kind: it is a bounded region with a **linear boundary condition** on the confined field, $\bigl(\sum_{\imath\in\{x,y,z\}} u_{\imath}\vec e_{\imath}\bigr)Ξ_\omega = iΞ_\omega$ on the surface, which bans the flow of the field out of the region.
 
 That condition is a boundary-value problem, and it was reduced to the algebra by Kravchenko (1995). A real-linear bijection carries the source's four-component field to a biquaternion; the mass term carries the componentwise complex conjugation $\overline{\cdot}$; factoring the equation removes it; the time-harmonic amplitude obeys $D_\alpha\tilde{p}=0$ with $\alpha = -(i\omega \vec e_x + m \vec e_y)$; the bag condition becomes the boundary condition $S_{-}\tilde{p}=0$; and the boundary-value criterion for $D_\alpha$ turns the model into the single boundary equation $\tilde{p} = P_\alpha\tilde{p} = S_{+}\tilde{p}$ on $\partial\Omega$.
 
@@ -515,7 +489,7 @@ What the framework supplies here is the function theory, the reduction and the F
 - Kenneth G. Wilson, "Confinement of Quarks," *Physical Review D* **10** (1974) 2445–2459, for the Wilson loop, the area law, and confinement as a criterion.
 
 The angle is $\theta_{\mathrm{cph}}$, the integrated phase function: the charge and the potential are real, so the angle is real.
-- V. V. Kravchenko, "On a Biquaternionic Bag Model," *Zeitschrift für Analysis und ihre Anwendungen* **14** (1995), no. 1, 3–14, DOI 10.4171/ZAA/658, for the real-linear dictionary from the source's four-component fields to biquaternions, the removal of the conjugation operator in the mass term, the reduction of the linear bag model to the boundary equation $\tilde{p} = P_\alpha\tilde{p} = S_{+}\tilde{p}$, and the invertibility and Fredholm questions for the shifted operator $D_\alpha$.
+- V. V. Kravchenko, "On a Biquaternionic Bag Model," *Zeitschrift für Analysis und ihre Anwendungen* **14** (1995), no. 1, 3–14, DOI 10.4171/ZAA/658, for the reported reduction of the bag model, whose real-linear change of variable from the source's four-component fields to biquaternions, the removal of the conjugation operator in the mass term, the reduction of the linear bag model to the boundary equation $\tilde{p} = P_\alpha\tilde{p} = S_{+}\tilde{p}$, and the invertibility and Fredholm questions for the shifted operator $D_\alpha$.
 - V. V. Kravchenko and M. V. Shapiro, *Integral Representations for Spatial Models of Mathematical Physics* (Pitman Research Notes in Mathematics 351, Addison-Wesley Longman, 1996), for the Teodorescu transform, the Cauchy-type operator and the operator of singular integration with a biquaternionic parameter, and the boundary-value criteria the bag reduction uses.
 - A. W. Thomas, "Chiral Symmetry and the Bag Model: A New Starting Point for Nuclear Physics," *Advances in Nuclear Physics* **13** (1984) 1–137, for the bag model itself, the confining region and its linear boundary condition.
 - John B. Kogut, "An Introduction to Lattice Gauge Theory and Spin Systems," *Reviews of Modern Physics* **51** (1979) 659–713, for the lattice formulation and the strong-coupling derivation of the area law.

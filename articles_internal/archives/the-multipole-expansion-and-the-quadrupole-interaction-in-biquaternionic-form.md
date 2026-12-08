@@ -36,7 +36,7 @@ The article's thesis can be stated at once. The biquaternion algebra, regarded a
 Let a charge distribution of density $\rho(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)$ be confined to a bounded region around the origin. Its electrostatic potential at a field point $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ is the Coulomb integral
 
 $$
-Ξ(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi\epsilon_0}\int \frac{\rho(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)}{|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - (r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)|}\,d^3r_2 .
+Ξ(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi}\int \frac{\rho(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)}{|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - (r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)|}\,d^3r_2 .
 $$
 
 The kernel is expanded by the standard Legendre expansion. Writing $r = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|$, $r_2 = |r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z|$, $\vec u = (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/r$, $\vec u_2 = (r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)/r_2$, and $\cos\gamma = \vec u\cdot\vec u_2$, the expansion is
@@ -52,7 +52,7 @@ where $r_>$ is the larger and $r_<$ the smaller of $r$ and $r_2$, and $P_l$ is t
 Inserting the Legendre expansion and using the addition theorem for spherical harmonics gives the **spherical multipole expansion**
 
 $$
-\boxed{\;Ξ(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi\epsilon_0}\sum_{l=0}^{\infty}\frac{4\pi}{2l+1}\,\frac{1}{r^{l+1}}\sum_{n_{\mathrm{mag}}=-l}^{l} \mathcal{Q}_{l\,n_{\mathrm{mag}}}\,Y_{l\,n_{\mathrm{mag}}}(\theta,\theta_{\mathrm{azm}})\;},
+\boxed{\;Ξ(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi}\sum_{l=0}^{\infty}\frac{4\pi}{2l+1}\,\frac{1}{r^{l+1}}\sum_{n_{\mathrm{mag}}=-l}^{l} \mathcal{Q}_{l\,n_{\mathrm{mag}}}\,Y_{l\,n_{\mathrm{mag}}}(\theta,\theta_{\mathrm{azm}})\;},
 $$
 
 with the **spherical multipole moments**
@@ -73,7 +73,7 @@ $$
 ϙ = \int \rho(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)\,d^3r_2 ,
 $$
 
-and the monopole potential is $Ξ_{mon} = ϙ/(4\pi\epsilon_0 r)$.
+and the monopole potential is $Ξ_{mon} = ϙ/(4\pi r)$.
 
 **Dipole ($l = 1$).** The three moments are the components of the **dipole moment vector**
 
@@ -84,7 +84,7 @@ $$
 and the dipole potential is
 
 $$
-Ξ_{dip}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi\epsilon_0}\,\frac{\vec p\cdot\vec u}{r^2}.
+Ξ_{dip}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi}\,\frac{\vec p\cdot\vec u}{r^2}.
 $$
 
 **Quadrupole ($l = 2$).** The five independent moments are those of the **quadrupole tensor**
@@ -96,10 +96,10 @@ $$
 which is symmetric, $\mathcal{Q}_{ij} = \mathcal{Q}_{ji}$, and traceless, $\mathcal{Q}_{ii} = 0$; those two conditions reduce the nine Cartesian entries to five. The quadrupole potential is
 
 $$
-Ξ_{quad}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi\epsilon_0}\,\frac{1}{2r^3}\,\mathcal{Q}_{ij}\,\vec u_i\vec u_j .
+Ξ_{quad}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi}\,\frac{1}{2r^3}\,\mathcal{Q}_{ij}\,\vec u_i\vec u_j .
 $$
 
-The tracelessness is not an extra assumption: the term proportional to $\delta_{ij}$ in $\mathcal{Q}_{ij}$ would contribute $\vec u_i\vec u_i = 1$ and hence a spherically symmetric $1/r^3$ term, which is not a pure $l=2$ object; removing the trace makes the quadrupole the pure $l = 2$ object. The relation of the Cartesian form to the spherical form is exact, and it has been checked directly: for a point charge, $\frac{1}{4\pi\epsilon_0}\frac{1}{2r^3}\mathcal{Q}_{ij}\vec u_i\vec u_j$ reproduces the $l = 2$ Legendre term $\frac{1}{4\pi\epsilon_0}\frac{r_2^{\,2}}{r^3}P_2(\cos\gamma)$ term by term.
+The tracelessness is not an extra assumption: the term proportional to $\delta_{ij}$ in $\mathcal{Q}_{ij}$ would contribute $\vec u_i\vec u_i = 1$ and hence a spherically symmetric $1/r^3$ term, which is not a pure $l=2$ object; removing the trace makes the quadrupole the pure $l = 2$ object. The relation of the Cartesian form to the spherical form is exact, and it has been checked directly: for a point charge, $\frac{1}{4\pi}\frac{1}{2r^3}\mathcal{Q}_{ij}\vec u_i\vec u_j$ reproduces the $l = 2$ Legendre term $\frac{1}{4\pi}\frac{r_2^{\,2}}{r^3}P_2(\cos\gamma)$ term by term.
 
 ### The Tower and Its Ordering
 
@@ -203,7 +203,7 @@ a pure real quaternion with $\tilde{p}^{\natural} = -\tilde{p}$. Its representat
 **The dipole potential.** With the unit radial quaternion $\vec u = (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/r$, satisfying $\vec u^2 = -e_t$, the dipole potential is
 
 $$
-Ξ_{dip} = -\frac{1}{4\pi\epsilon_0}\,\frac{\mathrm{Sc}\!\left(\tilde{p}\,\vec u\right)}{r^2},
+Ξ_{dip} = -\frac{1}{4\pi}\,\frac{\mathrm{Sc}\!\left(\tilde{p}\,\vec u\right)}{r^2},
 $$
 
 because $\mathrm{Sc}(\tilde{p}\vec u) = -\vec p\cdot\vec u$ for pure real vectors.
@@ -235,7 +235,7 @@ with five independent components. It is the representation $D^{(2)}$ of the rota
 The potential of a quadrupole is the $l = 2$ term of the expansion,
 
 $$
-\boxed{\;Ξ_{quad}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi\epsilon_0}\,\frac{1}{2r^3}\,\mathcal{Q}_{ij}\,\vec u_i\vec u_j\;},
+\boxed{\;Ξ_{quad}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi}\,\frac{1}{2r^3}\,\mathcal{Q}_{ij}\,\vec u_i\vec u_j\;},
 $$
 
 and it agrees exactly with the $l = 2$ Legendre term of the Coulomb kernel, as noted above. The fall-off is $r^{-3}$, one power faster than the dipole and two faster than the monopole.

@@ -181,13 +181,15 @@ $$
 
 The first acts on the right-handed half, the second on the left-handed one, and the second is the quaternion conjugate of the first. The massless case is $\tilde\nabla_\Phi\tilde{Ξ} = 0$, which is the right-handed member alone; the full massless field is the pair, not either member.
 
-**The two-sided reading.** The pair is also the corpus's two-sided structure. For a scalar mass the siding is invisible — $\nu_m$ is central, so $\nu_m\tilde{Ξ}_{L}=\tilde{Ξ}_{L}\,\nu_m$ and the mass term may be read as a left or as a right multiplication — but the siding becomes visible as soon as the mass term carries a direction and a conjugation, which is exactly what the dictionary's form of the equation does. With $r'_t$ the imaginary time and $D_3=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial R_{\imath}$ the three-dimensional Cauchy–Riemann operator, Kravchenko's form of the equation on $F\in\mathbb{B}$ reads
+**The two-sided reading.** The pair is also the corpus's two-sided structure. For a scalar mass the siding is invisible — $\nu_m$ is central, so $\nu_m\tilde{Ξ}_{L}=\tilde{Ξ}_{L}\,\nu_m$ and the mass term may be read as a left or as a right multiplication — but the siding becomes visible as soon as the mass term carries a direction. Written with the mass as a right multiplication by $i\vec v$, a unit real vector perpendicular to the declared axis,
 
 $$
-(i\partial/\partial r'_t + D_3)F - mi\,\bar{F}\,\vec e_z = 0 ,
+\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\,\tilde{Ξ}_{L}\,i\vec v,
+\qquad
+(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\,\tilde{Ξ}_{R}\,i\vec v,
 $$
 
-a left multiplication by the derivative, an antilinear coefficient conjugation $\bar{\cdot}$ with no side, and a right multiplication by the spatial unit $\vec e_z$. There the mass term is a right multiplication *followed by* a conjugation, and it is not a single basis operator. The two readings are related by the dictionary and are not the same equation — their mass terms are of different kinds, a scalar in one and a right multiplication with a conjugation in the other. What they share is the structural reason the second side is needed at all: the Dirac mass is what couples one value to the other, and left multiplication alone preserves the value.
+each line lands inside one value on both sides, the mass carrying the exchange, and the square is unchanged because $(i\vec v)^2=+1$. The mass term is then a direction and not a scalar, and the side it multiplies from is visible. What the two readings share is the structural reason a second side is needed at all: the Dirac mass is what couples one value to the other, and left multiplication alone preserves the value.
 
 Applying $\tilde\nabla_\Phi$ from the left to the second member and substituting the first, with $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \Box_\Phi$, gives the Klein–Gordon equation for each part,
 
