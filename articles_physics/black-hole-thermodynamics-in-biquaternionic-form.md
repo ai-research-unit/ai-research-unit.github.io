@@ -30,7 +30,7 @@ with $\kappa$ the surface gravity of the horizon. This article takes that result
 Three traps organise the treatment, and one prohibition closes it.
 
 1. The entropy is the area, and the area — not a volume — is the surprising fact. Section "The Entropy Is the Horizon Area" gives the reasons it is the area, and they are not a coincidence: the horizon's intrinsic geometry is two-dimensional; the first law's geometric conjugate to $\kappa$ is $\delta A$; dimensional analysis leaves the area in Planck areas as the only dimensionless combination; and the Euclidean section localises the entropy at the codimension-two locus where the time circle shrinks. The interior "volume" is not even a state function — it depends on the slicing and grows with the age of the hole.
-2. The first law must be checked term by term. Its coefficient $\kappa/(8\pi)$ and the signs of the angular-momentum and charge terms are fixed by the sign conventions of the horizon's angular velocity and potential. Section "The First Law, Term by Term" verifies all three terms for the general Kerr–Newman horizon, symbolically and numerically, and then on each specialisation separately.
+2. The first law must be checked term by term. Its coefficient $\kappa/(8\pi G)$ and the signs of the angular-momentum and charge terms are fixed by the sign conventions of the horizon's angular velocity and potential. Section "The First Law, Term by Term" verifies all three terms for the general Kerr–Newman horizon, symbolically and numerically, and then on each specialisation separately.
 3. The Smarr relation is a scaling statement. It is the Euler relation for a weighted-homogeneous mass, and Section "The Smarr Relation, by Scaling" derives it by scaling the black-hole family rather than quoting it. Its weights are $(2,2,1)$ for $(S,J,Ϙ)$, and they are exactly the scaling weights of the area, the angular momentum, and the charge under $g_{\imath\jmath}\to\digamma_{\mathrm{cfm}}^2 g_{\imath\jmath}$. Where an extra dimensionful parameter is present — a cosmological constant — the scaling argument acquires a correction, given in Section "Beyond the Asymptotically Flat Case".
 
 The prohibition is that no microscopic counting is claimed. The entropy $S=A/4$ is a thermodynamic and geometric statement here. The biquaternion framework supplies no microstate count and no horizon Hilbert space; a claim that the entropy has been *counted* would be a defect, and none is made. The framework's informational sector carries a von Neumann entropy functional on its own states, but that is a different object, and it is not the black-hole entropy.
@@ -60,7 +60,7 @@ S=\frac{A}{4G},
 \qquad
 T=\frac{\kappa}{2\pi},
 \qquad
-dM=\frac{\kappa}{8\pi}\,dA+\Omega\,dJ+Ξ\,dϘ,
+dM=\frac{\kappa}{8\pi G}\,dA+\Omega\,dJ+Ξ\,dϘ,
 \qquad
 M=\frac{\kappa A}{4\pi G}+2\Omega J+Ξ Ϙ .
 $$
@@ -78,7 +78,7 @@ The four laws of black hole mechanics were formulated by Bardeen, Carter, and Ha
 | Thermodynamics | Black-hole mechanics (geometric) |
 |---|---|
 | Zeroth: the temperature is uniform in equilibrium | the surface gravity $\kappa$ is constant over the horizon |
-| First: $dE=T\,dS+\text{work}$ | $dM=\dfrac{\kappa}{8\pi}\,dA+\Omega\,dJ+Ξ\,dϘ$ |
+| First: $dE=T\,dS+\text{work}$ | $dM=\dfrac{\kappa}{8\pi G}\,dA+\Omega\,dJ+Ξ\,dϘ$ |
 | Second: $\delta S\ge 0$ | the horizon area is non-decreasing, $\delta A\ge 0$ |
 | Third: $T=0$ is unattainable | $\kappa=0$ (the extremal limit) is unattainable |
 
@@ -90,7 +90,7 @@ $$
 S=\frac{A}{4G}\;},
 $$
 
-the second being the Bekenstein–Hawking entropy (in the Planck ratios of the Conventions; the full restoration is there). With it, the geometric first law becomes the thermodynamic one, $dM=T\,dS+\Omega\,dJ+Ξ\,dϘ$, provided the coefficient in the area term is $1/(8\pi)$ and the entropy is the area over $4G$. This is the sense in which the four laws "are" thermodynamics: the dictionary is fixed by the temperature, and the first law then determines the entropy's conjugate coefficient.
+the second being the Bekenstein–Hawking entropy (in the Planck ratios of the Conventions; the full restoration is there). With it, the geometric first law becomes the thermodynamic one, $dM=T\,dS+\Omega\,dJ+Ξ\,dϘ$, provided the coefficient in the area term is $1/(8\pi G)$ and the entropy is the area over $4G$. This is the sense in which the four laws "are" thermodynamics: the dictionary is fixed by the temperature, and the first law then determines the entropy's conjugate coefficient.
 
 Why the horizon is a thermodynamic system at all. A thermodynamic system is specified by a small number of state variables, with an entropy and a temperature that are functions of them. The **no-hair theorem** — the uniqueness of the Kerr–Newman family among stationary, asymptotically flat electrovacuum black holes (Israel, Carter, Robinson, with later completions) — is what makes the horizon such a system: its state is $(M,J,Ϙ)$ and nothing else. There are no additional "hair" variables on which the area, the surface gravity, or the potentials could depend. The thermodynamic functions $A(M,J,Ϙ)$, $\kappa(M,J,Ϙ)$, $\Omega(M,J,Ϙ)$, and $Ξ(M,J,Ϙ)$ are therefore functions on a three-dimensional state space, and the first law is a one-form identity on that space, checked in Section "The First Law, Term by Term".
 
@@ -110,7 +110,7 @@ $$
 and for the Schwarzschild horizon, with $\kappa=1/(4GM)$ and $r_s=2GM$,
 
 $$
-T_{\mathrm H}=\frac{1}{8\pi M}.
+T_{\mathrm H}=\frac{1}{8\pi G M}.
 $$
 
 Two features of the parent's result are used below and are not re-established here. First, $\kappa$ is the **redshifted** surface gravity — finite at the horizon, the limit of $a(r)\sqrt f$ for the static observer, not the divergent proper acceleration $a(r)$ — so the temperature is the same function of the state regardless of the observer. Second, the parent identified the inverse temperature with the Euclidean period, $\beta=2\pi/\kappa=8\pi GM$, which is the length of the compact imaginary-time circle. That identification is the operational meaning of the imaginary time of $\mathbb{B}_{\Phi}$ and is the reason the thermodynamics below can be read as a statement about the horizon's own geometry rather than about a distant observer's detector.
@@ -125,7 +125,7 @@ $$
 \boxed{\;S=\frac{A}{4G}\;},
 $$
 
-and in the Planck ratios simply $S=A/4$, with $A$ the area of the horizon cross-section. For Schwarzschild, $A=16\pi^2M^2$ and $S=4\pi GM^2$; for Kerr–Newman,
+and in the Planck ratios simply $S=A/4$, with $A$ the area of the horizon cross-section. For Schwarzschild, $A=16\pi G^2M^2$ and $S=4\pi GM^2$; for Kerr–Newman,
 
 $$
 A=4\pi\left(r_+^2+a^2\right),
@@ -143,7 +143,7 @@ The interior of a black hole has a perfectly good coordinate volume on any given
 
 1. A state function must be determined by the state. The no-hair theorem fixes the state to $(M,J,Ϙ)$, and the horizon area $A(M,J,Ϙ)=4\pi(r_+^2+a^2)$ is a function of exactly those parameters. The interior has no such status. Inside the horizon the radial coordinate is time-like, so a "slice" is not a moment of time in the ordinary sense; different slicings of the same hole give different interior volumes, and on the maximal slices usually chosen the volume grows with the age of the hole. It is therefore not a function of $(M,J,Ϙ)$ at all, and cannot be a thermodynamic state function. The area is also the intrinsically defined quantity: it is the area of the horizon cross-section, independent of any slicing.
 
-2. The first law's geometric conjugate to $\kappa$ is $\delta A$. The intensive quantity the horizon carries is the surface gravity $\kappa$, and the first law pairs it with the variation of the area, $(\kappa/8\pi)\,\delta A$. There is no $\kappa\,\delta V$ term. The first law therefore singles out the area as the geometric variable conjugate to the horizon's temperature, and the entropy is the accumulation of that conjugate: $dS=(\delta A)/(4G)$ follows from $T\,dS=(\kappa/8\pi)\,dA$ together with $T=\kappa/2\pi$.
+2. The first law's geometric conjugate to $\kappa$ is $\delta A$. The intensive quantity the horizon carries is the surface gravity $\kappa$, and the first law pairs it with the variation of the area, $(\kappa/8\pi G)\,\delta A$. There is no $\kappa\,\delta V$ term. The first law therefore singles out the area as the geometric variable conjugate to the horizon's temperature, and the entropy is the accumulation of that conjugate: $dS=(\delta A)/(4G)$ follows from $T\,dS=(\kappa/8\pi G)\,dA$ together with $T=\kappa/2\pi$.
 
 3. Dimensions leave no other choice. With $G$ and the action constant all one, the only dimensionless combination linear in the horizon's own geometry is the area itself, $A$. A dimensionless entropy assembled from the horizon data must therefore be $S=\alpha\,A$ for a pure number $\alpha$, and the number is fixed to $1/4$ by reason 2. There is no corresponding dimensionless "volume per Planck volume" that is a state function, by reason 1.
 
@@ -204,7 +204,7 @@ $$
 
 and the coefficient $1/4$ is fixed by the Euclidean action, not by the collapse.
 
-**The reading.** The polar word explains why the entropy is an area: the collapse is codimension two, so the locus that carries the boundary datum is a surface, not a volume. It does not explain why the coefficient is $1/4$, and it does not count microstates. The area law is the measure of the collapse; the collapse is the algebra's contribution, and the measure is the geometry's. The area term of the first law, $(\kappa/8\pi)\,\delta A$, is the variation of this datum: $\kappa$ is the rate, $\delta A$ the variation of the measure, and the product is the heat term $T\,\delta S$.
+**The reading.** The polar word explains why the entropy is an area: the collapse is codimension two, so the locus that carries the boundary datum is a surface, not a volume. It does not explain why the coefficient is $1/4$, and it does not count microstates. The area law is the measure of the collapse; the collapse is the algebra's contribution, and the measure is the geometry's. The area term of the first law, $(\kappa/8\pi G)\,\delta A$, is the variation of this datum: $\kappa$ is the rate, $\delta A$ the variation of the measure, and the product is the heat term $T\,\delta S$.
 
 **The boundary.** The horizon is not an element of $\mathbb{B}$. The algebra contains the boost at every finite rapidity and the null idempotent as a boundary value; it does not contain the horizon's metric, its area, or its Euclidean action. The Cartan amplitude of the horizon flow is the boost factor, not a density matrix, and reading $S=A/4G$ as the von Neumann entropy of a horizon state would require a state the framework does not supply. The entropy here remains geometric, as the preceding section argues in detail.
 
@@ -213,12 +213,12 @@ and the coefficient $1/4$ is fixed by the Euclidean action, not by the collapse.
 The first law of black hole mechanics is
 
 $$
-\boxed{\;dM=\frac{\kappa}{8\pi}\,dA+\Omega\,dJ+Ξ\,dϘ
+\boxed{\;dM=\frac{\kappa}{8\pi G}\,dA+\Omega\,dJ+Ξ\,dϘ
 \qquad\longleftrightarrow\qquad
 dM=T\,dS+\Omega\,dJ+Ξ\,dϘ\;},
 $$
 
-in the Planck ratios, with the dictionary of the Conventions. In the explicit checks below $G$ is divided out as well — equivalently, it is absorbed into the normalization of the mass and the area — so that the coefficient in the area term is $\kappa/8\pi$. Everything on the right is a function of the state $(M,J,Ϙ)$, and the statement is an identity among one-forms on that three-dimensional space. The coefficients are not free: the $\kappa/(8\pi)$ multiplies $\delta A$, and $\Omega$ and $Ξ$ are the horizon's angular velocity and electric potential. This section checks all three terms on the general Kerr–Newman horizon.
+in the Planck ratios, with the dictionary of the Conventions. In the explicit checks below $G$ is divided out as well — equivalently, it is absorbed into the normalization of the mass and the area — so that the coefficient in the area term is $\kappa/8\pi$. Everything on the right is a function of the state $(M,J,Ϙ)$, and the statement is an identity among one-forms on that three-dimensional space. The coefficients are not free: the $\kappa/(8\pi G)$ multiplies $\delta A$, and $\Omega$ and $Ξ$ are the horizon's angular velocity and electric potential. This section checks all three terms on the general Kerr–Newman horizon.
 
 ### The Kerr–Newman Horizon
 
@@ -370,7 +370,7 @@ The scaling derivation of the previous section is not a general theorem about an
 The scaling argument can be repaired by promoting the cosmological constant to a thermodynamic variable. Writing the pressure
 
 $$
-P=-\frac{\Lambda}{8\pi},
+P=-\frac{\Lambda}{8\pi G},
 $$
 
 and letting $V$ be its conjugate, the **extended first law** is
@@ -411,7 +411,7 @@ Substituting these, $M-2TS+2PV$ reduces identically to zero; and independently, 
 
 **Established (physics).**
 
-- The four laws of black hole mechanics: the constancy of $\kappa$ over a Killing horizon, the first law $dM=(\kappa/8\pi)\,dA+\Omega\,dJ+Ξ\,dϘ$, the area theorem $\delta A\ge0$ under the dominant energy condition, and the unattainability of $\kappa=0$.
+- The four laws of black hole mechanics: the constancy of $\kappa$ over a Killing horizon, the first law $dM=(\kappa/8\pi G)\,dA+\Omega\,dJ+Ξ\,dϘ$, the area theorem $\delta A\ge0$ under the dominant energy condition, and the unattainability of $\kappa=0$.
 - The no-hair theorem: a stationary, asymptotically flat electrovacuum black hole is a member of the Kerr–Newman family and its state is $(M,J,Ϙ)$.
 - The Hawking temperature $T=\kappa/2\pi$ (the parent's result), including the Euclidean period $\beta=2\pi/\kappa$.
 - The Bekenstein–Hawking entropy $S=A/(4G)$, from the Euclidean action and Bekenstein's argument.
@@ -461,9 +461,9 @@ Substituting these, $M-2TS+2PV$ reduces identically to zero; and independently, 
 
 The four laws of black hole mechanics are the ordinary laws of thermodynamics applied to the horizon, through the dictionary $T=\kappa/2\pi$, $S=A/(4G)$ in the Planck ratios (with $G$ kept explicit). The temperature is the parent's result $T=\kappa/2\pi$, taken as input: $\kappa$ is the redshifted surface gravity, constant over the horizon, and the inverse temperature is the Euclidean period $2\pi/\kappa$. The no-hair theorem gives the horizon a three-parameter state $(M,J,Ϙ)$, which is what makes the thermodynamic description possible.
 
-The entropy is the **Bekenstein–Hawking entropy** $S=A/(4G)$. It is the **area**, not a volume, and this is forced rather than coincidental: the area is a state function of $(M,J,Ϙ)$ while the interior volume is slicing-dependent; the first law's geometric conjugate to $\kappa$ is $\delta A$; dimensional analysis leaves the area in Planck areas as the only dimensionless combination; the Euclidean section localises the entropy at the codimension-two locus where the time circle shrinks; and the area is the monotone quantity of Bekenstein's second-law argument. The coefficient $1/4$ is fixed by $T\,dS=(\kappa/2\pi)(dA/4G)=\kappa\,dA/(8\pi)$. The entropy is thermodynamic and geometric; it is not a count of microstates, and no such count is claimed.
+The entropy is the **Bekenstein–Hawking entropy** $S=A/(4G)$. It is the **area**, not a volume, and this is forced rather than coincidental: the area is a state function of $(M,J,Ϙ)$ while the interior volume is slicing-dependent; the first law's geometric conjugate to $\kappa$ is $\delta A$; dimensional analysis leaves the area in Planck areas as the only dimensionless combination; the Euclidean section localises the entropy at the codimension-two locus where the time circle shrinks; and the area is the monotone quantity of Bekenstein's second-law argument. The coefficient $1/4$ is fixed by $T\,dS=(\kappa/2\pi)(dA/4G)=\kappa\,dA/(8\pi G)$. The entropy is thermodynamic and geometric; it is not a count of microstates, and no such count is claimed.
 
-The **first law** $dM=(\kappa/8\pi)\,dA+\Omega\,dJ+Ξ\,dϘ=T\,dS+\Omega\,dJ+Ξ\,dϘ$ was checked term by term for the general Kerr–Newman horizon, with the area's derivatives in mass, angular momentum, and charge matching the conjugate quantities in magnitude and sign, and separately on the Schwarzschild, Reissner–Nordström, and Kerr specialisations and at a numerical point with both rotation and charge.
+The **first law** $dM=(\kappa/8\pi G)\,dA+\Omega\,dJ+Ξ\,dϘ=T\,dS+\Omega\,dJ+Ξ\,dϘ$ was checked term by term for the general Kerr–Newman horizon, with the area's derivatives in mass, angular momentum, and charge matching the conjugate quantities in magnitude and sign, and separately on the Schwarzschild, Reissner–Nordström, and Kerr specialisations and at a numerical point with both rotation and charge.
 
 The **Smarr relation** $M=2TS+2\Omega J+Ξ Ϙ=\kappa A/(4\pi G)+2\Omega J+Ξ Ϙ$ was derived by scaling: the Kerr–Newman family satisfies $(M,J,Ϙ)\to(\digamma_{\mathrm{cfm}} M,\digamma_{\mathrm{cfm}}^2J,\digamma_{\mathrm{cfm}} Ϙ)$ under $g_{\imath\jmath}\to\digamma_{\mathrm{cfm}}^2g_{\imath\jmath}$, so $M$ is weighted-homogeneous of weights $(2,2,1)$ and Euler's theorem gives the relation with the first law's conjugates. With the parent's temperature it fixes the entropy to $S=A/4$ for Schwarzschild, so the temperature, the first law, and the scaling homogeneity close the thermodynamics. A cosmological constant breaks the scaling and the relation acquires the correction $-2PV$, verified for Schwarzschild–AdS.
 
@@ -493,9 +493,9 @@ The biquaternion framework houses the thermodynamics — the material sector $\m
 | $S=A/(4G)$ | Bekenstein–Hawking entropy |
 | $\beta=1/T=2\pi/\kappa$ | Inverse temperature, Euclidean period |
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_\zeta)$, $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})=e^{\theta_{\mathrm{rpd}}/2}\tilde\Pi_{\mathrm{id},+} + e^{-\tilde{Ξ}/2}\tilde\Pi_{\mathrm{id},-}$ | Idempotents of the boost axis and the boost rotor; the horizon limit of the renormalised rotor is $\tilde\Pi_{\mathrm{id},+}$ |
-| $dM=(\kappa/8\pi)\,dA+\Omega\,dJ+Ξ\,dϘ$ | First law (Planck ratios) |
+| $dM=(\kappa/8\pi G)\,dA+\Omega\,dJ+Ξ\,dϘ$ | First law (Planck ratios) |
 | $M=2TS+2\Omega J+Ξ Ϙ$ | Smarr relation |
-| $\Lambda$, $P=-\Lambda/(8\pi)$, $V$ | Cosmological constant, pressure, thermodynamic volume |
+| $\Lambda$, $P=-\Lambda/(8\pi G)$, $V$ | Cosmological constant, pressure, thermodynamic volume |
 | $M=2TS+2\Omega J+Ξ Ϙ-2PV$ | Smarr relation with a cosmological constant |
 | $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$ | Modular Hamiltonian (Hermitian, in $\mathbb{B}_{\Psi}$) |
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_\zeta)$ | Idempotents of the horizon-generating boost; the renormalised rotor tends to $\tilde\Pi_{\mathrm{id},+}$ |

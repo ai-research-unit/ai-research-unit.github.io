@@ -274,7 +274,7 @@ The framework's statement about the graviton is therefore the same as its statem
 | Symbol | Meaning |
 |---|---|
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The unit metric on the four $Q_{\imath}$: diagonal, all four coefficients $+1$ |
-| $g_{\imath\jmath}=\delta_{\imath\jmath}+h_{\imath\jmath}$, $\kappa^2=16\pi$ | Metric perturbation and the coupling of its source |
+| $g_{\imath\jmath}=\delta_{\imath\jmath}+h_{\imath\jmath}$, $\kappa^2=16\pi G$ | Metric perturbation and the coupling of its source |
 | $h=\sum_{\imath,\jmath}\delta_{\imath\jmath}h_{\imath\jmath}$, $\bar{h}_{\imath\jmath}=h_{\imath\jmath}-\tfrac12\delta_{\imath\jmath}h$ | Trace and trace-reversed field |
 | $h_{\imath\jmath}\mapsto h_{\imath\jmath}+\partial/\partial R_{\imath}\,\zeta_{\jmath}+\partial/\partial R_{\jmath}\,\zeta_{\imath}$ | Linearized local symmetry |
 | $\mathrm{Riem}_{\imath\jmath\rho\sigma}$ | Linearized Riemann tensor; invariant field strength |

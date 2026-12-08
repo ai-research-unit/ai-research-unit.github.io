@@ -16,7 +16,7 @@ $$
 where $\kappa$ is the **surface gravity** of the horizon and the action of one radian of phase is $\frac{1}{2\pi}$; Boltzmann\'s constant is one. For the Schwarzschild horizon $\kappa=1/(4GM)$, so
 
 $$
-T_{\mathrm H} =\frac{1}{8\pi M},
+T_{\mathrm H} =\frac{1}{8\pi G M},
 $$
 
 inversely proportional to the mass. This article develops that statement in the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, in the notation of the companion articles, and states precisely its relation to the Unruh effect.
@@ -127,7 +127,7 @@ $$
 which is the finite limit of $a(r)\sqrt f$ found above, and has the dimensions of an acceleration. The temperature formula of the Introduction uses this normalization,
 
 $$
-T =\frac{\kappa}{2\pi} =\frac{1}{8\pi M},
+T =\frac{\kappa}{2\pi} =\frac{1}{8\pi G M},
 $$
 
 while in the frequency normalization the same temperature reads $T=\frac{\kappa_\omega}{2\pi}$. The two normalizations are the only place a velocity factor can enter, and the article states which one is in use whenever $\kappa$ appears.
@@ -423,7 +423,7 @@ $$
 and for Schwarzschild
 
 $$
-\boxed{\;T_{\mathrm H}=\frac{1}{8\pi M}\;}.
+\boxed{\;T_{\mathrm H}=\frac{1}{8\pi G M}\;}.
 $$
 
 ### Independent Check: the Euclidean Period
@@ -449,7 +449,7 @@ $$
 and then the Euclidean section is a smooth manifold with a compact imaginary-time direction of circumference $\beta=8\pi GM$. The corresponding temperature is
 
 $$
-T=\frac{1}{\beta}=\frac{1}{8\pi M},
+T=\frac{1}{\beta}=\frac{1}{8\pi G M},
 $$
 
 in agreement with the surface-gravity route. The two computations are independent: one differentiates the metric function on the horizon, the other asks for the periodicity of the Euclidean section; that they agree is a check on the whole construction and not a restatement.
@@ -482,7 +482,7 @@ The framework reproduces $T_{\mathrm H}$ and supplies no correction to it. There
 
 **Established (physics).**
 
-- The Hawking temperature $T=\frac{\kappa}{2\pi}$, with $\kappa$ the surface gravity of the horizon; for Schwarzschild $\kappa=1/(4GM)$ and $T=\frac{1}{8\pi M}$.
+- The Hawking temperature $T=\frac{\kappa}{2\pi}$, with $\kappa$ the surface gravity of the horizon; for Schwarzschild $\kappa=1/(4GM)$ and $T=\frac{1}{8\pi G M}$.
 - The near-horizon geometry of a non-extremal horizon is Rindler with acceleration equal to the surface gravity, and the Hawking temperature is the near-horizon Unruh temperature redshifted to infinity.
 - The Bogoliubov transformation between in and out modes, its consistency relations, and the particle number $\sum_i|\beta_{ji}|^2$ in the in-vacuum.
 - The exponential ratio $|\beta/\alpha|=\exp(-\pi\omega/\kappa)$ from the analyticity of the horizon modes, and the resulting Planck distribution; the Bose–Einstein and Fermi–Dirac forms at the same temperature.
@@ -527,7 +527,7 @@ The framework reproduces $T_{\mathrm H}$ and supplies no correction to it. There
 
 ## Summary
 
-A black hole formed by collapse radiates thermally at the Hawking temperature $T=\frac{\kappa}{2\pi}$, where $\kappa$ is the surface gravity of the horizon; for Schwarzschild, $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ and $T=\frac{1}{8\pi M}$, inversely proportional to the mass.
+A black hole formed by collapse radiates thermally at the Hawking temperature $T=\frac{\kappa}{2\pi}$, where $\kappa$ is the surface gravity of the horizon; for Schwarzschild, $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ and $T=\frac{1}{8\pi G M}$, inversely proportional to the mass.
 
 The Unruh effect and Hawking radiation are the **same KMS statement seen in different coordinates**, not analogous phenomena. The Minkowski vacuum restricted to a Rindler wedge is KMS with respect to the boost flow at inverse temperature $2\pi/a$; the vacuum of a collapsing background restricted to the exterior of a horizon is KMS with respect to the horizon-generating Killing flow at inverse temperature $2\pi/\kappa$. The near-horizon region of a non-extremal horizon is a Rindler wedge with acceleration equal to the surface gravity, so Hawking radiation is the Unruh effect at the horizon's surface gravity, redshifted to infinity.
 

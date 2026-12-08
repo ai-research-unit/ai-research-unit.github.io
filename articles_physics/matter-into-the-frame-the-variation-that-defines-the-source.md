@@ -67,7 +67,7 @@ A correction to the parent article's display. *Curved Spacetime and the Biquater
 The field equation of general relativity is usually written with a source on the right and a geometric object on the left,
 
 $$
-\mathcal G_{\imath\jmath}=8\pi T_{\imath\jmath},
+\mathcal G_{\imath\jmath}=8\pi G T_{\imath\jmath},
 $$
 
 and the two sides read as if two different sorts of thing were being equated. In a frame formulation that reading is wrong, and the correction is not a matter of taste.
@@ -216,7 +216,7 @@ Two things the absence does not touch. It does not touch the source: the diction
 
 A constant of proportionality between $\mathcal G_{\imath\jmath}$ and $\Theta_{\imath\jmath}$ is not supplied by the algebra, and it is worth being clear that it need not be. Once the response of a frame to a source is fixed to be the Einstein tensor, the constant is calibrated by one observation, and the calibration is the Newtonian limit: a static weak source produces $\xi_{\mathrm{grv}}=-GM/r$ with the measured $G$, and no other constant does.
 
-That calibration is the subject of the companion article *The Newtonian Limit: Closing the Chain*, which carries the chain from a density $\rho$ through $\bar h_{00}=4GM/(r)$ to $g_{00}=-(1-r_{s}/r)$ and reads $G$ off the result. The point belongs here in one sentence: the framework's silence about the magnitude of $G$ is not a gap in the source side. A theory that fixes the *form* of the response and leaves its normalisation to one measurement is in exactly the position general relativity is in, and it is the position the corpus's transcribed $8\pi$ already occupies.
+That calibration is the subject of the companion article *The Newtonian Limit: Closing the Chain*, which carries the chain from a density $\rho$ through $\bar h_{00}=4GM/(r)$ to $g_{00}=-(1-r_{s}/r)$ and reads $G$ off the result. The point belongs here in one sentence: the framework's silence about the magnitude of $G$ is not a gap in the source side. A theory that fixes the *form* of the response and leaves its normalisation to one measurement is in exactly the position general relativity is in, and it is the position the corpus's transcribed $8\pi G$ already occupies.
 
 ## What This Article Establishes and What It Leaves
 

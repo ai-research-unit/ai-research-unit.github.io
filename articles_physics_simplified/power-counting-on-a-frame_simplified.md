@@ -32,7 +32,7 @@ Derivative order is not an algebraic property: no algebra counts derivatives —
 
 ### 4. What the coefficients cost
 
-Lovelock's theorem leaves two constants at second order and the two curvature squares at fourth, so the framework's gravitational action is $S=\int d^{4}x\sqrt{|\det G|}[(1/16\pi)(R-2\Lambda)+\alpha R^{2}+\beta R_{\imath\jmath}R^{\imath\jmath}]$, with three numbers the corpus does not fix: $\Lambda$, $\alpha$ and $\beta$. One is calibrated: the Newtonian limit fixes $16\pi$ uniquely, and the article that does it records the coefficient as calibrated rather than chosen — the strongest statement the corpus can make about a coefficient. Two are not: $\Lambda$ is measured and enters as an additive number, and $\alpha$ and $\beta$ are either zero by fiat or measured, with no observation in the corpus's own articles constraining them. The consequence for the claim that the action is "Einstein's": if $\alpha=\beta=0$ the action is the Hilbert one, and the corpus's choice is a choice — nothing in the framework selects it.
+Lovelock's theorem leaves two constants at second order and the two curvature squares at fourth, so the framework's gravitational action is $S=\int d^{4}x\sqrt{|\det G|}[(1/16\pi G)(R-2\Lambda)+\alpha R^{2}+\beta R_{\imath\jmath}R^{\imath\jmath}]$, with three numbers the corpus does not fix: $\Lambda$, $\alpha$ and $\beta$. One is calibrated: the Newtonian limit fixes $16\pi G$ uniquely, and the article that does it records the coefficient as calibrated rather than chosen — the strongest statement the corpus can make about a coefficient. Two are not: $\Lambda$ is measured and enters as an additive number, and $\alpha$ and $\beta$ are either zero by fiat or measured, with no observation in the corpus's own articles constraining them. The consequence for the claim that the action is "Einstein's": if $\alpha=\beta=0$ the action is the Hilbert one, and the corpus's choice is a choice — nothing in the framework selects it.
 
 ### 5. Observability, and why the corpus can postpone the choice
 
@@ -47,7 +47,7 @@ It does not claim the algebra counts derivatives: no algebra does, and the count
 1. A dimensionless frame makes the dimension-four operator menu finite: thirteen entries for the corpus's field content.
 2. The trace decomposition plus squaring gives the Gauss–Bonnet identity, verified exactly on Schwarzschild–de Sitter with four closed-form invariants.
 3. Because Gauss–Bonnet is a total derivative in four dimensions, only $R^{2}$ and the Ricci square carry dynamics.
-4. The algebra can write every entry but counts no derivatives, so the menu is a coefficient-matching problem, and only $16\pi$ is calibrated.
+4. The algebra can write every entry but counts no derivatives, so the menu is a coefficient-matching problem, and only $16\pi G$ is calibrated.
 5. Below $M_{\mathrm{VR}}$ the curvature squares are suppressed by $(E/M_{\mathrm{VR}})^{2}$, so the corpus may set them to zero at the cost of two observables.
 
 ## One-Sentence Version

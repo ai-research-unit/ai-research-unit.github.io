@@ -35,14 +35,14 @@ The exponents close: $L$ as $-1+4=3$, $T$ as $-2$, $M$ as one, and $ML^{3}T^{-2}
 
 ### 4. The ledger is a dimension table
 
-Because the measure contributes nothing, every coefficient's dimension is the operator's dimension and nothing else. With $[R]=L^{-2}$: $\Lambda$ is an energy density; $1/16\pi$ is $ML^{-3}T^{2}$, which is $L^{-2}$, the inverse length squared that $R$ carries; $\xi$ is dimensionless; $\xi_{R}$ has dimension one and is therefore the *only* relevant matter–curvature coupling; the two $\xi R\operatorname{tr}\Xi^{2}$ channels and the curvature squares are four; $RF^{2}$ is six. Had $\sqrt{|g|}$ carried a dimension, all nine would shift together and "only one is relevant" would be an accident of the shift rather than a fact. The Einstein equation inherits the check: $[8\pi\Theta]=L^{-2}=[\mathcal G]$.
+Because the measure contributes nothing, every coefficient's dimension is the operator's dimension and nothing else. With $[R]=L^{-2}$: $\Lambda$ is an energy density; $1/16\pi G$ is $ML^{-3}T^{2}$, which is $L^{-2}$, the inverse length squared that $R$ carries; $\xi$ is dimensionless; $\xi_{R}$ has dimension one and is therefore the *only* relevant matter–curvature coupling; the two $\xi R\operatorname{tr}\Xi^{2}$ channels and the curvature squares are four; $RF^{2}$ is six. Had $\sqrt{|g|}$ carried a dimension, all nine would shift together and "only one is relevant" would be an accident of the shift rather than a fact. The Einstein equation inherits the check: $[8\pi G\Theta]=L^{-2}=[\mathcal G]$.
 
 ### 5. The frame makes the boundary compulsory
 
 In flat space the boundary terms may fall off. On a frame $R$ carries second derivatives of the Gram matrix, so its variation produces a surface term identically, and a principle that is to give $\mathcal G_{\imath\jmath}$ must cancel it:
 
 $$
-S_{\mathrm{GHY}}=\frac{1}{8\pi}\int_{\partial\Omega}d^{3}r_{\Phi}\;\sqrt{|h|}\,K ,
+S_{\mathrm{GHY}}=\frac{1}{8\pi G}\int_{\partial\Omega}d^{3}r_{\Phi}\;\sqrt{|h|}\,K ,
 \qquad
 [S_{\mathrm{GHY}}]=L^{-2}\cdot L^{-1}\cdot L^{3}=1.
 $$
@@ -62,14 +62,14 @@ Every term carries $\sqrt{|g|}$ except $\theta$'s: $\mathcal L_{\theta}=\theta_{
 Flat: $\mathcal L\to\mathcal L-\Lambda$ changes $S$ by a constant times the volume and changes no equation. Frame: the same shift is $\Lambda\sqrt{|g|}$, which has a metric in it, so it enters $\Theta$ as $-\Lambda g_{\imath\jmath}$ and gravitates:
 
 $$
-\mathcal G_{\imath\jmath}+8\pi\,\Lambda\,g_{\imath\jmath}=8\pi\,\Theta^{(\mathrm{matter})}_{\imath\jmath}.
+\mathcal G_{\imath\jmath}+8\pi G\,\Lambda\,g_{\imath\jmath}=8\pi G\,\Theta^{(\mathrm{matter})}_{\imath\jmath}.
 $$
 
 **The freedom to shift a density by a constant is the freedom to choose $\Lambda$, and a frame turns a convention into a measurement.** Three corpus results become one sentence under it: $\Lambda$ is entry one of every menu because it is the only entry flat space cannot see; the primordial phase has $V(0)=0$ so its classical $\Lambda$ is exactly zero and wholly quantum; the broken phase has $V_{\min}<0$ so its classical $\Lambda$ is a definite negative number. The one-loop vacuum energies of the two companion articles are computations of $\Lambda$'s quantum part.
 
 ### 9. The two divergences land on the two coefficients
 
-Because the measure is neutral, the frame's two divergent loop integrals have nowhere to go but the two terms that can absorb them, and which is which is a dimension statement. The quartic divergence is dimensionless times $\Lambda$, which is the density's own dimension; the quadratic one is a curvature, so it lands on $1/16\pi$ and renormalises $1/G$. A third, logarithmic divergence lands on $\xi$, which is dimensionless and therefore marginal. Nothing else in the ledger can absorb anything, and that is why the two one-loop companions' vacuum energies are computations of $\Lambda$ and of the running of $1/G$ and of nothing else.
+Because the measure is neutral, the frame's two divergent loop integrals have nowhere to go but the two terms that can absorb them, and which is which is a dimension statement. The quartic divergence is dimensionless times $\Lambda$, which is the density's own dimension; the quadratic one is a curvature, so it lands on $1/16\pi G$ and renormalises $1/G$. A third, logarithmic divergence lands on $\xi$, which is dimensionless and therefore marginal. Nothing else in the ledger can absorb anything, and that is why the two one-loop companions' vacuum energies are computations of $\Lambda$ and of the running of $1/G$ and of nothing else.
 
 ### 10. What each of the four instances takes from this article
 
@@ -84,7 +84,7 @@ It does not vary the frame: the functional whose frame variation is $\mathcal G_
 1. $\sqrt{|\det\digamma_{\mathrm{met}}|}=1$: the frame action reduces to the flat one exactly.
 2. $ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2}$, an action times a velocity with the velocity one.
 3. $[1/G]=L^{-2}$, and $\times L^{-2}$ gives the density's dimension.
-4. $[8\pi]=L^{2}$, and $\times$ an energy density gives $L^{-2}$.
+4. $[8\pi G]=L^{2}$, and $\times$ an energy density gives $L^{-2}$.
 5. $S_{\mathrm{GHY}}$ has the action's dimension and half the bulk's coefficient.
 6. $d^{4}r_{\Phi}\cdot\varepsilon$ is invariant, so no $\sqrt{|g|}$ on the $\theta$ term.
 7. Shifting $\mathcal L$ by $-\Lambda$ adds $-\Lambda g_{\imath\jmath}$ to $\Theta$: the cosmological term.

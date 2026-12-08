@@ -10,7 +10,7 @@
 The answer, in one line. Minimal coupling is a substitution and nothing else:
 
 $$
-\boxed{\;S=\int d^{4}x\,\sqrt{|g|}\left[\frac{1}{16\pi}R+\mathcal L_{\mathrm{SM}}\right],\qquad
+\boxed{\;S=\int d^{4}x\,\sqrt{|g|}\left[\frac{1}{16\pi G}R+\mathcal L_{\mathrm{SM}}\right],\qquad
 \partial_{\imath}\to D_{\imath},\qquad
 \digamma_{\mathrm{met}}\to G_{\imath\jmath}\ (\text{in every contraction}),\qquad
 1\to\sqrt{|g|}\ (\text{on the measure})\;}
@@ -76,14 +76,14 @@ The fermion row is the expensive one, and it is the only expedient the standard 
 
 ## The Total Action
 
-**The gravitational term, transcribed.** $S_{\mathrm{grav}}=\frac{1}{16\pi}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric. This is transcription and the section says so: the functional whose frame variation *is* $\mathcal G_{\imath\jmath}$ is absent from the corpus, and *The Exact Gravitational Action* states the absence at length. Nothing below depends on that gap.
+**The gravitational term, transcribed.** $S_{\mathrm{grav}}=\frac{1}{16\pi G}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric. This is transcription and the section says so: the functional whose frame variation *is* $\mathcal G_{\imath\jmath}$ is absent from the corpus, and *The Exact Gravitational Action* states the absence at length. Nothing below depends on that gap.
 
 The matter term, written out.
 
 $$
 \mathcal L_{\mathrm{SM}}=
 \underbrace{-\tfrac14\sum G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn}}_{\text{gauge}}
-\underbrace{-\sum_{f}\sum_{\imath}i\bar{\tilde\Xi}_{f}\,\vec e_{\imath}\,(D_{\imath}\tilde\Xi_{f})\,\vec e_{\mathrm{spt}(\imath)}}_{\text{fermion}}
+\underbrace{-\sum_{f}\sum_{\imath}i\bar{\tilde\Xi}_{f}\,\vec e_{\imath}\,(D_{\imath}\tilde\Xi_{f})\,\vec e_{\tau(\imath)}}_{\text{fermion}}
 \underbrace{-\tfrac12\sum G_{\imath\jmath}(D_{\imath}\Xi_{\mathrm{Hig}})^{\dagger}(D_{\jmath}\Xi_{\mathrm{Hig}})-V(\Xi_{\mathrm{Hig}})}_{\text{Higgs}}
 \underbrace{-\left(Y_{fg}\,\bar{\tilde\Xi}_{f}\Xi_{\mathrm{Hig}}\tilde\Xi_{g}+\text{h.c.}\right)}_{\text{Yukawa}}
 +\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{1,\mathrm{top}}

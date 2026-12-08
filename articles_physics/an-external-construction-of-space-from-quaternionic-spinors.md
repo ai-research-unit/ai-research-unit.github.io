@@ -106,7 +106,7 @@ One restriction is independent of the normalisation. Over complex coefficients t
 
 ## The Composite Geometry and the Constrained Action
 
-The heart of the construction is the source's Section 4. With $\kappa\equiv8\pi$ the source defines three bilinear composites,
+The heart of the construction is the source's Section 4. With $\kappa\equiv8\pi G$ the source defines three bilinear composites,
 $$
 e_{a,\imath}=\kappa^{-1}\,\mathrm{ReTr}\bigl\langle\tilde{Ξ},\,C_a\,\partial \tilde{Ξ}/\partial x_{\imath}\bigr\rangle,\qquad
 T_\rho{}_{\imath\jmath}=\kappa\,\mathrm{ReTr}\bigl\langle\tilde{Ξ},\,\tfrac12[q_{\imath},q_{\jmath}]\,q_\rho\,\tilde{Ξ}\bigr\rangle,\qquad
@@ -157,7 +157,7 @@ verified exactly on random fields: three of the twenty-four independent componen
 
 The object the same section matches it to, $\Sigma_{\rho\imath\jmath}$ of the display above, is *totally antisymmetric* and carries four independent components, nonzero on the time–space triples where Eq. (5) is zero. The two therefore have disjoint support, and it is the matching that carries the claim that the source reproduces Einstein–Cartan.
 
-**The couplings do not close dimensionally.** The source gives the tetrad a factor $\kappa^{-1}$ and the contorsion a factor $\kappa$ while setting both couplings to the same $\kappa=8\pi$; its Section 6 "Coupling Constant Verification" prints $\kappa_e=\kappa_K=8\pi=8\pi$, a chain whose last two entries are the same number. The two bullets that follow restate which coupling multiplies which field rather than checking either. With the canonical dimension $[\tilde{Ξ}]=M^{3/2}$ and $[G]=M^{-2}$, the tetrad composite has dimension
+**The couplings do not close dimensionally.** The source gives the tetrad a factor $\kappa^{-1}$ and the contorsion a factor $\kappa$ while setting both couplings to the same $\kappa=8\pi G$; its Section 6 "Coupling Constant Verification" prints $\kappa_e=\kappa_K=8\pi G=8\pi G$, a chain whose last two entries are the same number. The two bullets that follow restate which coupling multiplies which field rather than checking either. With the canonical dimension $[\tilde{Ξ}]=M^{3/2}$ and $[G]=M^{-2}$, the tetrad composite has dimension
 $$
 [\kappa^{-1}\langle\tilde{Ξ},\partial_{\imath}\tilde{Ξ}\rangle]=M^{+2}\,M^{3/2}\,M\,M^{3/2}=M^{6},
 $$
@@ -165,7 +165,7 @@ where a tetrad must be dimensionless, and the contorsion composite has dimension
 $$
 [\kappa\,\langle\tilde{Ξ},\partial_{\imath}\tilde{Ξ}\rangle]=M^{-2}\,M^{3/2}\,M\,M^{3/2}=M^{2},
 $$
-where a contorsion must have dimension $M$, the dimension of an inverse length. No single dimension for $\tilde{Ξ}$ repairs this: a dimensionless tetrad needs $[\tilde{Ξ}]=M^{-3/2}$ and a contorsion of dimension $M$ needs $[\tilde{Ξ}]=M^{+1}$, and the paper assigns one $\tilde{Ξ}$. The torsion fares the same way against itself. Eq. (5) defines it with $\kappa$ in the numerator. Section 11 step 2 defines the same quantity from the same bilinear with $\kappa^{-1}$ in the denominator and without the factor $\tfrac12$, so the paper's own two definitions differ by $2\kappa^{-2}=2/(8\pi)^2$. Appendix B.2 defines it a third time from the axial bilinear $\langle\tilde{Ξ},\mathsf{V}_{\mathrm{vol}} C_\rho\tilde{Ξ}\rangle$, again with $\kappa^{-1}$.
+where a contorsion must have dimension $M$, the dimension of an inverse length. No single dimension for $\tilde{Ξ}$ repairs this: a dimensionless tetrad needs $[\tilde{Ξ}]=M^{-3/2}$ and a contorsion of dimension $M$ needs $[\tilde{Ξ}]=M^{+1}$, and the paper assigns one $\tilde{Ξ}$. The torsion fares the same way against itself. Eq. (5) defines it with $\kappa$ in the numerator. Section 11 step 2 defines the same quantity from the same bilinear with $\kappa^{-1}$ in the denominator and without the factor $\tfrac12$, so the paper's own two definitions differ by $2\kappa^{-2}=2/(8\pi G)^2$. Appendix B.2 defines it a third time from the axial bilinear $\langle\tilde{Ξ},\mathsf{V}_{\mathrm{vol}} C_\rho\tilde{Ξ}\rangle$, again with $\kappa^{-1}$.
 
 **The constrained action does not constrain.** The master action of Section 5 is
 $$
@@ -222,7 +222,7 @@ The difference is one line, and it is a difference in side. The letter of an ele
 $$
 G_{\imath a}=2\kappa\bigl(T_{\imath a}-\digamma_{\mathrm{lgr},\imath a}\bigr) ,
 $$
-a coefficient $2\kappa=16\pi$ where the printed target $G_{\imath\jmath}=8\pi T_{\imath\jmath}$ needs $\kappa=8\pi$. The two agree only if $\digamma_{\mathrm{lgr},\imath a}=\tfrac12T_{\imath a}$, a specific value and not a vanishing one — or if the stress tensor is defined here with one factor of two fewer than the target uses. The source says that "when constraints hold, $\digamma_{\mathrm{lgr},\imath a}$ becomes auxiliary and we recover $G_{\imath\jmath}=8\pi T_{\imath\jmath}$", but variation with respect to the multiplier returns the definition of the composite and fixes nothing about $\digamma_{\mathrm{lgr}}$. Einstein's equation therefore does not follow from the action as printed.
+a coefficient $2\kappa=16\pi G$ where the printed target $G_{\imath\jmath}=8\pi G T_{\imath\jmath}$ needs $\kappa=8\pi G$. The two agree only if $\digamma_{\mathrm{lgr},\imath a}=\tfrac12T_{\imath a}$, a specific value and not a vanishing one — or if the stress tensor is defined here with one factor of two fewer than the target uses. The source says that "when constraints hold, $\digamma_{\mathrm{lgr},\imath a}$ becomes auxiliary and we recover $G_{\imath\jmath}=8\pi G T_{\imath\jmath}$", but variation with respect to the multiplier returns the definition of the composite and fixes nothing about $\digamma_{\mathrm{lgr}}$. Einstein's equation therefore does not follow from the action as printed.
 
 ## The Teleparallel Sector
 
@@ -324,7 +324,7 @@ Section 11 derives a wave equation for the torsion, $\Box_\Phi T_{k\imath\jmath}
 $$
 J_{S\imath}=\alpha\,\epsilon_{\imath\jmath\rho\sigma}T_{\jmath\rho\sigma},
 \qquad
-\alpha=\frac{1}{3\cdot8\pi} ,
+\alpha=\frac{1}{3\cdot8\pi G} ,
 $$
 written here with every index low; the sign that a raising of the free index would cost is the product of the four weights, $\prod_{\imath}\varepsilon_{\imath}=-1$. The source states that "the wave equation for $T$ together with antisymmetry of $\epsilon_{\imath\jmath\rho\sigma}$ implies $\partial/\partial x_{\imath} J_{S\imath}=0$", reading the conservation as "the field-theoretic avatar of the second law of thermodynamics".
 
@@ -390,7 +390,7 @@ A_\rho=\bigl\langle\tilde{Ξ},\mathsf{V}_{\mathrm{vol}}\,C_\rho\,\tilde{Ξ}\bigr
 $$
 with $\epsilon_{0123}=+1$ and every index low. The source's reading of its factor-2 display as a definition of the torsion,
 $$
-T_{k\imath\jmath}=\frac{1}{8\pi}\,\epsilon_\rho{}_{k\imath\jmath}\,A_\rho ,
+T_{k\imath\jmath}=\frac{1}{8\pi G}\,\epsilon_\rho{}_{k\imath\jmath}\,A_\rho ,
 $$
 carries $1/\kappa$ where the matching $T=\kappa\Sigma$ requires $\kappa$, and it drops both the unit $i$ and the weight $\varepsilon_\rho$ that the antisymmetrised display carries. The two displays agree with each other because each is the inverse of the other, and both are the inverse of the Einstein–Cartan relation: $\Sigma=2\kappa T$ inverted gives $T=\Sigma/2\kappa$, and the second display's $1/\kappa$ is the reciprocal of the first's $\kappa$, so the pair looks self-consistent while sitting on the wrong side of the coupling throughout. The factor $2$ in that display is the one the appendix attributes to the normalisation of $C_{\imath\jmath}=\tfrac12[C_{\imath},C_{\jmath}]$, and Section 11 carries the note "verifying the factor 2 matches your normalization in (App. B)", which addresses a reader and survived proof-reading.
 
@@ -409,7 +409,7 @@ with $\delta s_z$ the difference of the two spin projections, B minus A, and $Ξ
 
 Their arithmetic is also worth one line, because it can be checked from the printed page alone. The worked example after Eq. (27) evaluates the phase as $\frac{2\pi \ell}{v}$ times a potential of order $10^{-30}$ and prints the answer as $10^{-3}$ radians; the prefactor the source writes for its own denominator makes that product of order ten, not $10^{-3}$. The printed line is off by four orders of magnitude from the product printed beside it. The potential inserted in it, $2.039\times10^{-40}$, is quoted rather than computed: with $\beta=\frac{1}{32\pi^{2}\nu_m}$ from Eq. (26) and the caesium mass that section's clock reference implies, $\beta\,\lvert T\rvert^2$ for the paper's own $\lvert T\rvert\simeq1.215\times10^{-66}$ is of order $2.039\times10^{-117}$, so the estimate's input is as unsourced as its arithmetic.
 
-Two smaller items belong in the record. Section 13.2's torsion-free limit displays $\sqrt{-g}\,\tfrac{1}{2\cdot8\pi}R$, which is $\tfrac{1}{16\pi}R$ and agrees with Eq. (15) — the one place the paper's coupling arithmetic closes, and it closes only when the $2$ is read as multiplying $8\pi$; and Section 13.2's claim that "setting $T_{\imath\jmath}{}_\rho=0$ forces $[q_{\imath},q_{\jmath}]=0$" is false, since the commutator of distinct quaternion units never vanishes — only a bilinear of it can. Sections 5.6 and 11 contain editorial remnants ("your normalization", "Palatini variation sign convention consistency verification"), which together indicate a manuscript that did not pass a proof-reading stage.
+Two smaller items belong in the record. Section 13.2's torsion-free limit displays $\sqrt{-g}\,\tfrac{1}{2\cdot8\pi G}R$, which is $\tfrac{1}{16\pi G}R$ and agrees with Eq. (15) — the one place the paper's coupling arithmetic closes, and it closes only when the $2$ is read as multiplying $8\pi G$; and Section 13.2's claim that "setting $T_{\imath\jmath}{}_\rho=0$ forces $[q_{\imath},q_{\jmath}]=0$" is false, since the commutator of distinct quaternion units never vanishes — only a bilinear of it can. Sections 5.6 and 11 contain editorial remnants ("your normalization", "Palatini variation sign convention consistency verification"), which together indicate a manuscript that did not pass a proof-reading stage.
 
 Finally, Section 13.1's Table 1 asserts $w_2(TM)=0$ for the spin structure and $w_4(TM)=0$ for "quaternionic triviality" and global $\mathbb{H}$-sections. The first is the standard spin condition; the second is presented in the table as a check although the paper calls it an assumption elsewhere, and either way it is a global topological statement that no pointwise algebra can supply. The corpus's position on exactly this point is stated in *Curved Spacetime and the Biquaternion Framework* and is not softened by the source: whether the fields exist on the manifold at all is a topological question, and a bilinear construction at each point cannot answer it.
 
@@ -459,7 +459,7 @@ What the source does supply is a reminder, in a form the corpus's own articles s
 | $D_{\imath}$ | the source's covariant derivative, a derivative and not an action: it carries the spin connection and is never a basis operator |
 | $\operatorname{Alt}$ | the normalised antisymmetrisation, the average over the six permutations with signs |
 | $\varepsilon_{\imath}$ | the sign vector $\varepsilon_t=+1$, $\varepsilon_{\imath}=-1$, which writes a raised index low |
-| $\kappa=8\pi$ | the source's single coupling, used both as $\kappa$ and as $\kappa^{-1}$ |
+| $\kappa=8\pi G$ | the source's single coupling, used both as $\kappa$ and as $\kappa^{-1}$ |
 | $\mathrm{ReTr}(X)$ | the real part of the trace of $X$, which is $n$ times its central coefficient: $n=2$ for $\mathrm{Tr}_{\mathbb H}$ and $n=4$ for the four-dimensional trace of Eqs. (4)–(6) |
 | $\exp(a){}_{\imath}$ | the source's tetrad $e_{a,\imath}$, Eq. (4) |
 | $T_\rho{}_{\imath\jmath}$ | the source's composite torsion, Eq. (5) |

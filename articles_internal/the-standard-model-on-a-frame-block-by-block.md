@@ -20,7 +20,7 @@ Putting a density on a frame is four moves.
 
 **Derivative.** A gauge-charged derivative keeps its gauge connection and, if the field is also a spinor, gains the spin connection. Nothing else is added.
 
-**Gravity's own term.** $S_{\mathrm{grav}}=\frac{1}{16\pi}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric.
+**Gravity's own term.** $S_{\mathrm{grav}}=\frac{1}{16\pi G}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric.
 
 The fourth move is not part of minimal coupling. Minimal coupling is a rule for matter: it says how to place a matter Lagrangian on a frame that is given, and it says nothing about the frame's own dynamics. The Einstein–Hilbert term is added because the frame is now a dynamical variable, and its coefficient is Newton's constant, not anything in the Standard Model. Merging the four moves into one sentence produces the false conclusion that minimal coupling predicts gravity.
 
@@ -229,7 +229,7 @@ which is identically zero for a pure quartic and $-m^{2}\phi^{2}$ for a mass. So
 $$
 \boxed{
 \begin{aligned}
-S_{\downarrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{1}{16\pi}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R^{\imath\jmath}\\
+S_{\downarrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{1}{16\pi G}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R^{\imath\jmath}\\
 &+\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}+\xi R\,H^{\dagger}H\Big],
 \end{aligned}}
 $$

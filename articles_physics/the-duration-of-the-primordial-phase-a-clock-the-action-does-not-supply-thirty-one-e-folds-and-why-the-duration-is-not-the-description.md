@@ -44,7 +44,7 @@ $$
 
 **Import one: a bath.** The phase must be given a temperature $T$, and the corpus is explicit that this is an addition rather than a consequence: $\rho_{k}$ is an amplitude, an occupation is a number, and only the chemical potential crosses from the action to the thermal state. Every use of $T$ below is a use of this import.
 
-**Import two: radiation domination.** Given a bath, the expansion rate is Friedmann's, $H^{2}=8\pi\rho/3$, with $\rho=g_{*}\,aT^{4}/2$ for a relativistic bath. Written with the Planck mass,
+**Import two: radiation domination.** Given a bath, the expansion rate is Friedmann's, $H^{2}=8\pi G\rho/3$, with $\rho=g_{*}\,aT^{4}/2$ for a relativistic bath. Written with the Planck mass,
 
 $$
 H=1.66\,\sqrt{g_{*}}\,\frac{T^{2}}{M_{\mathrm{P}}},

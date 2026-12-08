@@ -88,7 +88,7 @@ The exponent of $L$ closes as $-1+4=3$, the exponent of $T$ as $-2$, and the exp
 | operator | dimension | why | coefficient's dimension |
 | --- | --- | --- | --- |
 | $\sqrt{|g|}$ | $L^{0}$ | a determinant of a dimensionless array | — |
-| $R$ | $L^{-2}$ | $\Gamma$ carries $L^{-1}$, so $\partial\Gamma$ and $\Gamma^{2}$ do | $1/16\pi$, i.e. $ML^{-3}T^{2}$, which is $L^{-2}$ |
+| $R$ | $L^{-2}$ | $\Gamma$ carries $L^{-1}$, so $\partial\Gamma$ and $\Gamma^{2}$ do | $1/16\pi G$, i.e. $ML^{-3}T^{2}$, which is $L^{-2}$ |
 | $\Lambda$ | — | the constant itself | $ML^{-1}T^{-2}$, an energy density |
 | $R\operatorname{tr}\Xi^{2}$ | $L^{-4}$ | $R$ (two derivatives) times $\operatorname{tr}\Xi^{2}$ (two) | $\xi_{1}$, dimensionless |
 | $R\operatorname{tr}\Xi$ | $L^{-3}$ | $R$ times $\operatorname{tr}\Xi$ (one derivative) | $\xi_{R}$, of dimension one |
@@ -100,13 +100,13 @@ $$
 \left[\frac{1}{G}\right]=ML^{-3}T^{2}=L^{-2},
 $$
 
-and $L^{-2}\cdot L^{-2}=L^{-4}$, an energy density, which is what multiplying $\mathcal L$ requires. The Einstein equation inherits the check: $[\mathcal G]=L^{-2}$ and $[8\pi]=L^{2}$, so $[8\pi\Theta]=L^{-2}$ for $\Theta$ of dimension energy density, exactly. One convention is worth naming here, because the corpus writes the same coefficient twice. [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html) writes the bulk as $\frac{1}{16\pi}\int d^{4}x\sqrt{|g|}R$ and its boundary term as $\frac{1}{8\pi}\int d^{3}x\sqrt{|\det h|}K$: one coefficient, in two places, differing by the factor two the boundary requires and by nothing else. The bulk term is $\int d^{4}r_{\Phi}\sqrt{|g|}\,\frac{1}{16\pi}R$, which is the same statement and the one this article uses.
+and $L^{-2}\cdot L^{-2}=L^{-4}$, an energy density, which is what multiplying $\mathcal L$ requires. The Einstein equation inherits the check: $[\mathcal G]=L^{-2}$ and $[8\pi G]=L^{2}$, so $[8\pi G\Theta]=L^{-2}$ for $\Theta$ of dimension energy density, exactly. One convention is worth naming here, because the corpus writes the same coefficient twice. [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html) writes the bulk as $\frac{1}{16\pi G}\int d^{4}x\sqrt{|g|}R$ and its boundary term as $\frac{1}{8\pi G}\int d^{3}x\sqrt{|\det h|}K$: one coefficient, in two places, differing by the factor two the boundary requires and by nothing else. The bulk term is $\int d^{4}r_{\Phi}\sqrt{|g|}\,\frac{1}{16\pi G}R$, which is the same statement and the one this article uses.
 
 **What the check says about the ledger.** The companion articles' table of nine additions on a frame is a table of dimensions and not a list of options, and its integers are this table's powers at two derivatives to the $L^{-2}$: $\Lambda$ is dimension zero in the power-counting sense and one in the parameter count; $R$ is two; $\xi_{R}R\operatorname{tr}\Xi$ is three, and it is the only relevant one; the two $\xi R\operatorname{tr}\Xi^{2}$ channels are four; $R\bar\xi\xi$ is five; $RF^{2}$ is six; the two curvature squares are four. Each dimension follows from $[R]=L^{-2}$ and from nothing else, and the statement that $\xi_{R}$ is the *only* relevant matter–curvature coupling is the statement that it is the only one whose dimension is below four. That is a fact about the measure's neutrality: if $\sqrt{|g|}$ carried a dimension, all nine would shift together and the "only relevant one" would be an accident of the shift.
 
 **The gauge kinetic term, unchanged.** $\sum_{\imath m}G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn}$ has the dimension of $\mathcal L$'s gauge row with no factor from the measure, which is why the gauge coupling $g_{4}$ is dimensionless above $M_{\mathrm{VR}}$ and why the running is logarithmic. On a frame the $G$'s are dimensionless and the antisymmetrised derivative needs no Christoffel symbol, so nothing moves.
 
-**The divergences, and where they land.** The table has a consequence that the one-loop articles spend: a loop's divergences must be absorbed by terms of the density, and which term absorbs which divergence is a dimension statement and not a choice. The quartic divergence is a pure number times the measure, so it lands on $\Lambda$; the quadratic one is a curvature, so it lands on $1/16\pi$ and renormalises $1/G$; the logarithmic ones land on the marginal coefficients, $\xi$ among them. Nothing else in the ledger can absorb anything — a term of dimension six is not available to a quadratic divergence — and that is why the two companions' vacuum energies are computations of $\Lambda$ and of the running of $1/G$ and of nothing else.
+**The divergences, and where they land.** The table has a consequence that the one-loop articles spend: a loop's divergences must be absorbed by terms of the density, and which term absorbs which divergence is a dimension statement and not a choice. The quartic divergence is a pure number times the measure, so it lands on $\Lambda$; the quadratic one is a curvature, so it lands on $1/16\pi G$ and renormalises $1/G$; the logarithmic ones land on the marginal coefficients, $\xi$ among them. Nothing else in the ledger can absorb anything — a term of dimension six is not available to a quadratic divergence — and that is why the two companions' vacuum energies are computations of $\Lambda$ and of the running of $1/G$ and of nothing else.
 
 ## What the Integral Adds, on a Frame
 
@@ -115,14 +115,14 @@ and $L^{-2}\cdot L^{-2}=L^{-4}$, an energy density, which is what multiplying $\
 **The sixth, which the frame forces.** The flat article can write the variation and let the boundary terms fall off, because its densities carry first derivatives and the surface terms are one integration by parts away. The frame's gravitational term does not have that option. $R$ carries second derivatives of the Gram matrix, so its variation produces a surface term identically — the normal-derivative piece of $\delta g$ — and a variational principle that is to give $\mathcal G_{\imath\jmath}$ must cancel it. The term that cancels it is the Gibbons–Hawking–York one, and it is not optional:
 
 $$
-S_{\mathrm{GHY}}=\frac{1}{8\pi}\int_{\partial\Omega}d^{3}r_{\Phi}\;\sqrt{|h|}\,K ,
+S_{\mathrm{GHY}}=\frac{1}{8\pi G}\int_{\partial\Omega}d^{3}r_{\Phi}\;\sqrt{|h|}\,K ,
 \qquad
 [S_{\mathrm{GHY}}]=1,
 $$
 
 with $h_{ab}$ the induced Gram matrix of the boundary's three-frame and $K$ the trace of the extrinsic curvature.
 
-**Three things about that display.** Its coefficient is $1/8\pi$ where the bulk's is $1/16\pi$, and the factor two is exact: the boundary term must supply exactly half of what the bulk's variation produces, and the half is the one the second-derivative structure fixes. Its dimension is the action's, by the same two-way count, with $[K]=L^{-1}$ and $[d^{3}r_{\Phi}]=L^{3}$. And its sign is the one that makes the variation vanish rather than double, which is the statement [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html) records along with the corpus's admission that the functional whose frame variation *is* $\mathcal G_{\imath\jmath}$ is absent.
+**Three things about that display.** Its coefficient is $1/8\pi G$ where the bulk's is $1/16\pi G$, and the factor two is exact: the boundary term must supply exactly half of what the bulk's variation produces, and the half is the one the second-derivative structure fixes. Its dimension is the action's, by the same two-way count, with $[K]=L^{-1}$ and $[d^{3}r_{\Phi}]=L^{3}$. And its sign is the one that makes the variation vanish rather than double, which is the statement [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html) records along with the corpus's admission that the functional whose frame variation *is* $\mathcal G_{\imath\jmath}$ is absent.
 
 **The boundary's own frame.** A frame's boundary is not a set of points with a normal; it is a three-frame, with its own Gram matrix $h_{ab}=\langle\tilde E_{\Phi,a},\tilde E_{\Phi,b}\rangle_{\natural}$ for $a,b$ running over the three directions tangent to $\partial\Omega$. So the boundary data the integral requires are richer on a frame than in flat space: a metric, an extrinsic curvature, and — for a matter sector — the pullback of the frame's legs. The flat article's "boundary data" is one item; here it is a three-frame, and the reason is the same one that made the measure vary.
 
@@ -177,9 +177,9 @@ because a constant has no field in it. On a flat arena with fall-off, the added 
 $$
 \Theta_{\imath\jmath}\supset-\Lambda\,g_{\imath\jmath},
 \qquad
-\mathcal G_{\imath\jmath}=8\pi\,\Theta_{\imath\jmath}
+\mathcal G_{\imath\jmath}=8\pi G\,\Theta_{\imath\jmath}
 \;\Longrightarrow\;
-\mathcal G_{\imath\jmath}+8\pi\,\Lambda\,g_{\imath\jmath}=8\pi\,\Theta^{(\mathrm{matter})}_{\imath\jmath},
+\mathcal G_{\imath\jmath}+8\pi G\,\Lambda\,g_{\imath\jmath}=8\pi G\,\Theta^{(\mathrm{matter})}_{\imath\jmath},
 $$
 
 and the "constant" is the cosmological term. The two statements are one statement read on two arenas: **the freedom to shift the density by a constant is the freedom to choose $\Lambda$, and a frame is what turns a convention into a measurement.**
@@ -197,9 +197,9 @@ and the "constant" is the cosmological term. The two statements are one statemen
 | the density | $\mathcal L$, energy per volume, one real scalar | $\sqrt{|g|}\mathcal L$, weight one, one factor |
 | the integral | $\int_{\Omega}d^{4}r_{\Phi}\mathcal L$ | $\int_{\Omega}d^{4}r_{\Phi}\sqrt{|g|}\mathcal L$ |
 | the dimension | $ML^{3}T^{-2}=1$, fixed twice | the same, and $\sqrt{|g|}$ contributes nothing |
-| the boundary | fall-off, or kept | compulsory: GHY at $1/8\pi$, on a three-frame $h_{ab}$ |
+| the boundary | fall-off, or kept | compulsory: GHY at $1/8\pi G$, on a three-frame $h_{ab}$ |
 | the zero | a convention | $\Lambda$, measured |
-| the variation | the Euler–Lagrange equation | $\mathcal G_{\imath\jmath}=8\pi\Theta_{\imath\jmath}$, with the surface term cancelled |
+| the variation | the Euler–Lagrange equation | $\mathcal G_{\imath\jmath}=8\pi G\Theta_{\imath\jmath}$, with the surface term cancelled |
 
 **The four instances.** This article is the general case of four, and each takes one thing from it.
 
@@ -218,7 +218,7 @@ and the "constant" is the cosmological term. The two statements are one statemen
 1. **The reduction**: $\sqrt{|\det\digamma_{\mathrm{met}}|}=\sqrt{|-1\cdot1\cdot1\cdot1|}=1$, so $S|_{g=\digamma_{\mathrm{met}}}=\int d^{4}r_{\Phi}\mathcal L$ exactly. $\checkmark$
 2. **The dimension, two ways**: $ML^{-1}T^{-2}\cdot L^{4}\cdot1=ML^{3}T^{-2}$, an action times a velocity with the velocity one, so the product is $1$. $\checkmark$
 3. **The Einstein–Hilbert normalisation**: $[1/G]=ML^{-3}T^{2}=L^{-2}$, and $L^{-2}\cdot L^{-2}=L^{-4}$, an energy density. $\checkmark$
-4. **The Einstein equation's dimensions**: $[8\pi]=L^{2}$, times an energy density gives $L^{-2}=[\mathcal G]$. $\checkmark$
+4. **The Einstein equation's dimensions**: $[8\pi G]=L^{2}$, times an energy density gives $L^{-2}=[\mathcal G]$. $\checkmark$
 5. **The GHY term**: $L^{-2}\cdot L^{-1}\cdot L^{3}=1$, an action, and its coefficient is half the bulk's. $\checkmark$
 6. **The $\theta$ term's weight**: $d^{4}r_{\Phi}$ and $\varepsilon$ carry inverse Jacobians, so their product is invariant and no $\sqrt{|g|}$ enters; inserting one would break coordinate invariance. $\checkmark$
 7. **The zero of the action**: shifting $\mathcal L$ by $-\Lambda$ leaves $\delta S/\delta\tilde\Xi$ unchanged and adds $-\Lambda g_{\imath\jmath}$ to $\Theta$, which is the cosmological term. $\checkmark$
@@ -242,7 +242,7 @@ And the last result is the one that could not be stated flat: the freedom to add
 | $\sqrt{\lvert g\rvert}$ | the volume density; dimensionless; $1$ at $\digamma_{\mathrm{met}}$ |
 | $\tilde E_{\Phi,\imath}$, $g_{\imath\jmath}$, $G_{\imath\jmath}$ | frame, Gram matrix, inverse Gram matrix |
 | $h_{ab}$, $K$ | the boundary's induced Gram matrix and the trace of its extrinsic curvature |
-| $S_{\mathrm{GHY}}$ | $\frac{1}{8\pi}\int_{\partial\Omega}d^{3}r_{\Phi}\sqrt{\lvert h\rvert}K$ |
+| $S_{\mathrm{GHY}}$ | $\frac{1}{8\pi G}\int_{\partial\Omega}d^{3}r_{\Phi}\sqrt{\lvert h\rvert}K$ |
 | $\Lambda$ | a constant of dimension energy density; the shift of the density, on a frame |
 | $\theta_{4}$, $\theta_{\mathrm{QCD}}$ | the $\theta$ coefficients; weight one without $\sqrt{\lvert g\rvert}$ |
 | $\varepsilon^{\imath\jmath mn}$ | the alternating symbol; supplies the $\theta$ term's weight |

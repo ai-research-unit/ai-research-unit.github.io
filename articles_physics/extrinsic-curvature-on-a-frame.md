@@ -128,7 +128,7 @@ Why this deserves its own paragraph. The action article's boundary section write
 The boundary term is
 
 $$
-S_{\mathrm{GHY}}=\frac{1}{8\pi}\int_{\partial}\sqrt{|\det h|}\,\epsilon\,K,
+S_{\mathrm{GHY}}=\frac{1}{8\pi G}\int_{\partial}\sqrt{|\det h|}\,\epsilon\,K,
 $$
 
 and the determinant under the square root is that of the *induced* metric on the boundary, $h_{\imath\jmath}=\sum_{k,l}\varepsilon_{k}\varepsilon_{l}\Theta_{\imath k}\Theta_{\jmath l}g_{kl}$, three-dimensional for a four-dimensional region. It is not $\det G$, which is four-dimensional.
