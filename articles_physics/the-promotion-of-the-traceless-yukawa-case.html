@@ -98,12 +98,12 @@ $$</p>
 <p><strong>The case's.</strong> Setting $y'=0$ and keeping the projector,</p>
 <p>$$
 S_{F}^{-1}(p)=-\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+y\,\Xi_{0}
-=\bigl(iD\!\!\!/\,\big|_{\text{free}}\bigr)+y\,\Xi_{0}.
+=\bigl(\mathbf{D}\big|_{\text{free}}\bigr)+y\,\Xi_{0}.
 $$</p>
 <p>One structure, traceless.</p>
 <p><strong>What the number of insertions means.</strong> A two-point function with two structures can mix them: the trace piece and the traceless piece enter with independent coefficients, and the propagator's mass eigenvalues depend on both. With one structure there is nothing to mix, and the eigenvalues are those of $y\Xi_{0}$ alone — on the reference direction, $-3yv$ and $+yv$ three times.</p>
 <p><strong>What it does not mean.</strong> It does not mean the propagator is simpler in momentum space; the momentum dependence is the parent's. It means the mass matrix is a projector times one number, and the projector's properties — tracelessness, invariance under the trace shift — pass to the propagator unchanged.</p>
-<p><strong>Above the symmetric point.</strong> At $\Xi=0$ both the parent's and the case's inverse propagators are $iD\!\!\!/$ and the eight Weyl fields are massless. The difference appears only at $\Xi\neq0$, where the case's mass term is the traceless part.</p>
+<p><strong>Above the symmetric point.</strong> At $\Xi=0$ both the parent's and the case's inverse propagators are $\mathbf{D}$ and the eight Weyl fields are massless. The difference appears only at $\Xi\neq0$, where the case's mass term is the traceless part.</p>
 <h2 id="carrier-by-carrier">Carrier by Carrier</h2>
 <p><strong>The promotion is four canonical quantisations, and none of them sees the Yukawa block.</strong></p>
 <p><strong>The connections.</strong> The conjugate momentum to $A_{a,\imath}$ is $E_{a,\imath}=F_{a,t\imath}$, and the bracket is the canonical one. The commutator is non-abelian: $[A_{a,\imath}(x),E_{b,\jmath}(y)]=i\delta_{ab}\delta_{\imath\jmath}\delta^{3}(x-y)$ with the labels not mixing at the level of the bracket, but the Hamiltonian carries $f_{abc}$ through the curvature, so the algebra of the fields is the parent's.</p>
@@ -169,17 +169,17 @@ $$</p>
 <h2 id="the-fermion-propagator-written">The Fermion Propagator, Written</h2>
 <p><strong>The inversion, done once.</strong> With $D$ replaced by $\partial$ in the free theory,</p>
 <p>$$
-S_{F}(p)=\bigl(p\!\!\!/\,+y\Xi_{0}\bigr)^{-1}=\frac{-p\!\!\!/\,+y\Xi_{0}}{p^{2}+\mathbb M^{2}},
+S_{F}(p)=\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+y\Xi_{0}\bigr)^{-1}=\frac{-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+y\Xi_{0}}{p^{2}+\mathbb M^{2}},
 \qquad \mathbb M=y\Xi_{0},
 $$</p>
-<p>because $\mathbb M$ commutes with $p\!\!\!/$ — the mass matrix acts on flavour and the momentum on spin. The denominator is a matrix in flavour, and the propagator is its inverse there.</p>
+<p>because $\mathbb M$ commutes with $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ — the mass matrix acts on flavour and the momentum on spin. The denominator is a matrix in flavour, and the propagator is its inverse there.</p>
 <p><strong>The spectral form.</strong> In the flavour basis where $\Xi_{0}$ is diagonal, the propagator is diagonal too:</p>
 <p>$$
-S_{F}(p)=\sum_{i=1}^{4}\frac{-p\!\!\!/\,+m_{i}}{p^{2}+m_{i}^{2}}\;P_{i},
+S_{F}(p)=\sum_{i=1}^{4}\frac{-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_{i}}{p^{2}+m_{i}^{2}}\;P_{i},
 \qquad P_{i}=\lvert i\rangle\langle i\rvert,
 $$</p>
 <p>with $m_{i}$ the eigenvalues. So the case's propagator is a sum of four free propagators with four masses and four projectors, and the projectors are the flavour lines'. On $D$: one at $m=-3yv$, three at $m=+yv$.</p>
-<p><strong>Why the residues are positive.</strong> The denominator's pole is at $p^{2}=-m_{i}^{2}$, and the residue is $-p\!\!\!/\,+m_{i}$ projected; the norms are positive because $\mathbb M$ is Hermitian. A reader who worries that a negative eigenvalue could produce a ghost should see that the sign of $m_{i}$ is not the sign of the residue's norm — the norm depends on $m_{i}^{2}$ and on the projector, both of which are positive.</p>
+<p><strong>Why the residues are positive.</strong> The denominator's pole is at $p^{2}=-m_{i}^{2}$, and the residue is $-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_{i}$ projected; the norms are positive because $\mathbb M$ is Hermitian. A reader who worries that a negative eigenvalue could produce a ghost should see that the sign of $m_{i}$ is not the sign of the residue's norm — the norm depends on $m_{i}^{2}$ and on the projector, both of which are positive.</p>
 <p><strong>What the trace does here.</strong> Nothing: $t$ does not appear in the denominator or in the projectors, because $\mathbb M$ does not. The propagator is the promotion's one changed object, and its change is one rule — $\Xi\to\Xi_{0}$ in the mass slot — with no kinematic consequence.</p>
 <p><strong>The compare with the parent.</strong> The parent's propagator has a denominator $p^{2}+(y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1)^{2}$, whose square mixes the trace and the traceless structures. In the case there is nothing to mix, and the four projectors are the eigenvalues' alone.</p>
 <h2 id="what-the-promotion-does-not-do">What the Promotion Does Not Do</h2>

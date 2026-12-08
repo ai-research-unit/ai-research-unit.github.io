@@ -88,7 +88,7 @@ measurable $1.470\times10^{-33}$ and not a convention.</p>
 \boxed{\;
 [D_\mu,D_\nu]=-ieF_{\mu\nu},
 \qquad
-\left(i\not D\right)^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
+\mathcal{D}^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
 \qquad
 \frac{g-1}{2}=\frac12
 \;}
@@ -102,27 +102,27 @@ used are $\alpha=0.007297$, $m_e=1.670\times10^{-23}$ and the gyromagnetic ratio
 the hydrogen fine-structure splitting $1.473\times10^{-33}$, which is $1.470\times10^{-33}$.</p>
 <h2 id="squaring-the-dirac-operator">Squaring the Dirac Operator</h2>
 <p>The Dirac equation is first order, and its square is second order. The square is where the spin term appears.</p>
-<p><strong>The equation.</strong> For a charged fermion in a background field,
-$(i\not D-m)\psi=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(i\not D+m)$ gives</p>
+<p><strong>The equation.</strong> The slash is not used; the Dirac operator is $\mathcal{D}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}$, and every $\mathbf{D}$ of the legacy writing below is this operator. For a charged fermion in a background field,
+$(\mathcal{D}-m)\psi=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(\mathcal{D}+m)$ gives</p>
 <p>$$
-\left(i\not D+m\right)\left(i\not D-m\right)\psi
-=-\left(\not D^{2}+m^{2}\right)\psi=0.
+\left(\mathcal{D}+m\right)\left(\mathcal{D}-m\right)\psi
+=\left(\mathcal{D}^{2}-m^{2}\right)\psi=0.
 $$</p>
 <p><strong>The identity.</strong> The square of the slashed covariant derivative is</p>
 <p>$$
-\not D^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
+\mathcal{D}^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
 \qquad
-\sigma^{\mu\nu}=\frac{i}{2}[\gamma^{\mu},\gamma^{\nu}].
+\sigma^{\mu\nu}=\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr].
 $$</p>
 <p>The second term is the spin coupling, and its coefficient is $\tfrac12$ relative to the orbital coupling in $D^{2}$.</p>
 <p><strong>Where the commutator enters.</strong> The identity follows from
 $[D_\mu,D_\nu]=-ieF_{\mu\nu}$, which is the statement that the covariant derivatives do not commute. The spin term is
 the commutator, and the commutator is the field strength. There is no other source for it.</p>
 <p><strong>The half.</strong> The $\tfrac12$ in front of $\sigma^{\mu\nu}F_{\mu\nu}$ is not put in by hand. It comes from the
-antisymmetrisation of $\gamma^\mu\gamma^\nu$, which is the only Lorentz-invariant way to pair the indices. The
+antisymmetrisation of $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}$, which is the only Lorentz-invariant way to pair the indices. The
 coefficient of the spin coupling is therefore fixed once the Dirac equation is fixed.</p>
 <p><strong>Why the square is not the same equation twice.</strong> The product
-$(i\not D+m)(i\not D-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
+$(\mathcal{D}+m)(\mathcal{D}-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
 branches. In a free theory the two branches have the same dispersion relation, $p^{2}=m^{2}$, and the square is
 degenerate. The field strength lifts the degeneracy: the commutator term adds $+e\sigma^{\mu\nu}F_{\mu\nu}/2$ to one
 branch and the same term with the opposite sign to the other, because the charge enters the covariant derivative with
@@ -130,7 +130,7 @@ opposite sign. The two forms in the next section are that statement written in t
 <h2 id="the-two-forms">The Two Forms</h2>
 <p>The double cut is the projection onto two-component spinors, and it can be done in two orders. The two orders give
 two second-order equations.</p>
-<p><strong>The projectors.</strong> Write $P_\pm=\tfrac12(1\pm\gamma^{0})$. The large and small components are $\psi_\pm=P_\pm\psi$.
+<p><strong>The projectors.</strong> Write $P_\pm=\tfrac12(1\pm iL_{e_t}R_{\vec e_x})$. The large and small components are $\psi_\pm=P_\pm\psi$.
 Applying the projectors to the squared equation gives two equations for $\psi_+$ and $\psi_-$.</p>
 <p><strong>The two orders.</strong> Eliminating $\psi_-$ first gives the equation for $\psi_+$; eliminating $\psi_+$ first gives the
 equation for $\psi_-$. The two equations have the same structure and opposite signs in front of the spin term,
@@ -151,7 +151,7 @@ antiparticle with the same $\tfrac12$. The two forms are one equation in two pro
 The spin–orbit coupling is proportional to $(g-1)/2$, because the Thomas precession removes the $g=1$ part. At $g=2$
 this is $\tfrac12$.</p>
 <p><strong>Reading two: the commutator.</strong> The spin term is the commutator $[D_\mu,D_\nu]$, and the orbital term is $D^{2}$.
-The ratio of their coefficients is $\tfrac12$ because the antisymmetrised product $\gamma^{[\mu}\gamma^{\nu]}$ carries
+The ratio of their coefficients is $\tfrac12$ because the antisymmetrised product $\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$ carries
 a factor $\tfrac12$ relative to the symmetric product.</p>
 <p><strong>Reading three: the Thomas precession.</strong> The comoving frame rotates as the velocity turns, and the rotation rate is
 half the naive rate for a circular orbit. The spin–orbit term is the naive term minus the Thomas term, and the
@@ -271,7 +271,7 @@ thing this article adds is that ratio and that exclusion.</p>
 </tr>
 <tr>
 <td>$\sigma^{\mu\nu}$</td>
-<td>$\tfrac{i}{2}[\gamma^\mu,\gamma^\nu]$</td>
+<td>$\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$</td>
 </tr>
 <tr>
 <td>$g$</td>

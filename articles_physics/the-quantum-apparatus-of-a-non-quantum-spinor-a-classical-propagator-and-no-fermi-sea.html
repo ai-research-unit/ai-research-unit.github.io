@@ -87,12 +87,12 @@ $$</p>
 <h2 id="the-classical-greens-function">The Classical Green's Function</h2>
 <p>The Dirac equation is</p>
 <p>$$
-\left(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}-k_m\right)\tilde\Xi_{\mathrm{sp}}=0,
+\left(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}-k_m\right)\tilde\Xi_{\mathrm{sp}}=0,
 $$</p>
 <p>and its Green's function is the inverse of the first-order operator,</p>
 <p>$$
 S(x-y)=\int\frac{d^{4}k}{(2\pi)^{4}}\,
-\frac{i\left(k_m-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}k_{\imath}\right)}{k^{2}-k_m^{2}}\,
+\frac{i\left(k_m-i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}k_{\imath}\right)}{k^{2}-k_m^{2}}\,
 e^{ik(x-y)},
 $$</p>
 <p>with a contour chosen by the boundary condition. The numerator is the operator's adjugate and carries the spin sum; the pole is the mass shell; the matrix structure is the spinor's.</p>
@@ -143,8 +143,8 @@ $$</p>
 <td>the classical spinor Green's function</td>
 </tr>
 <tr>
-<td>$\gamma_{\imath}$</td>
-<td>the Dirac matrices</td>
+<td>$iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$</td>
+<td>the frame basis operator</td>
 </tr>
 <tr>
 <td>$\tilde\Xi_{\mathrm{sp}}$</td>

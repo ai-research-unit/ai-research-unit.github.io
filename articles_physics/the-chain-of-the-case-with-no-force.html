@@ -78,7 +78,7 @@
 <p><strong>The question.</strong> The generating functional of the parent collects every carrier into one integral. What does that integral become at $g_{4}=0$?</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;Z=\bigl[Z_{\mathrm{conn}}\bigr]^{15}\;Z_{\mathrm{ghost}}^{15}\int\mathcal D\Xi\;e^{\,i\!\int\mathcal L_{\Xi}}\;\det M(\Xi),\qquad M(\Xi)=i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .\;}
+\boxed{\;Z=\bigl[Z_{\mathrm{conn}}\bigr]^{15}\;Z_{\mathrm{ghost}}^{15}\int\mathcal D\Xi\;e^{\,i\!\int\mathcal L_{\Xi}}\;\det M(\Xi),\qquad M(\Xi)=\mathbf{D}_{\partial}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .\;}
 $$</p>
 <p><strong>Two statements.</strong> The kernel is block diagonal, because no admissible two-point structure pairs two different carriers, so each Gaussian integrates out separately and leaves a constant or a determinant. And the gauge sector leaves <em>only</em> a constant: the connection determinant is transverse-field normalisation and the ghost determinant is $\det\Box$, both field-independent, so neither contributes a functional of $\Xi$.</p>
 <p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_{4}=0$, with sources for the quartet, the eight and the fifteen. The parent's construction is <a href="the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html">the generating-functional article</a>'s; this article performs the three Gaussian integrals and states what survives.</p>
@@ -106,7 +106,7 @@ $$</p>
 </tr>
 <tr>
 <td>eight Weyl fields</td>
-<td>$\bar\xi\,i\partial\!\!\!/\xi+\bar\xi\,\mathbb M(\Xi)\xi$</td>
+<td>$\bar\xi\,\mathbf{D}_{\partial}xi+\bar\xi\,\mathbb M(\Xi)\xi$</td>
 <td>$\det M(\Xi)$</td>
 </tr>
 <tr>
@@ -131,14 +131,14 @@ $$</p>
 <p>The fermion integral is exact, because the fermions appear only quadratically.</p>
 <p>$$
 \int\mathcal D\xi\,\mathcal D\bar\xi\;e^{\,i\!\int\bar\xi\,M(\Xi)\xi}=\det M(\Xi),
-\qquad M(\Xi)=i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .
+\qquad M(\Xi)=\mathbf{D}_{\partial}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .
 $$</p>
 <p><strong>Four properties of $M(\Xi)$, and each is a statement about the case.</strong></p>
 <ul>
 <li><strong>It is linear in $\Xi$</strong> and has no constant part. There is no bare mass, so $M$ vanishes at $\Xi=0$ and the fermions are massless in the vacuum.</li>
 <li><strong>It splits $15+1$ exactly</strong>, because $\Xi=\Xi_{0}+\tfrac14(\operatorname{tr}\Xi)\mathbb{1}$ and the two Yukawa structures are one on the traceless part and one on the trace. That split is why the block carries two constants and not one.</li>
 <li><strong>It closes only for constant backgrounds.</strong> A background $\Xi(x)$ makes $M$ a differential operator whose determinant is not the exponential of a local functional without the derivative expansion; the exact statement is the fermion determinant as a whole.</li>
-<li><strong>Its $\gamma$-trace structure is the corpus's</strong>, and the $i\partial\!\!\!/$ part contributes the free Weyl determinant that the case's fermion sector would have had with $y=y'=0$.</li>
+<li><strong>Its $\gamma$-trace structure is the corpus's</strong>, and the $\mathbf{D}_{\partial}$ part contributes the free Weyl determinant that the case's fermion sector would have had with $y=y'=0$.</li>
 </ul>
 <p><strong>Why this is the one object the chain does not reduce.</strong> Every other carrier's integral has produced a constant. The Yukawa determinant cannot: it depends on $\Xi$, and it is the whole of the coupling between the fermions and the scalar. It is the case's only nontrivial functional and the subject of the next three articles.</p>
 <p><strong>The exactness claim, and its limit.</strong> The fermion integral is exact <em>for a prescribed $\Xi$</em>. It is not a solution of the coupled problem: the $\Xi$ integral that remains has the determinant as its weight, and integrating $\Xi$ exactly is not possible. What is exact is the reduction, not the answer.</p>
@@ -207,8 +207,8 @@ $$</p>
 <p><strong>What the expansion is not.</strong> It is not exact. For a varying $\Xi$ the series is asymptotic, and $\ln\det M$ is not the integral of a local density. The exact statement is the determinant; the series is how its divergences and its leading field dependence are read. The article states the determinant exactly and the series as the reading, and keeps the two apart.</p>
 <h2 id="the-three-limits-of-the-determinant">The Three Limits of the Determinant</h2>
 <p>The determinant behaves differently in three regimes, and the article's later sections use all three.</p>
-<p><strong>The vacuum, $\Xi=0$.</strong> $M(0)=i\partial\!\!\!/$, so $\det M(0)$ is the free Weyl determinant for sixteen states. This is the limit in which the fermions are massless and the case has no Yukawa physics at all: the determinant is a constant times the free one.</p>
-<p><strong>A constant background, $\Xi=\Xi_{0}$.</strong> $M$ is a constant matrix plus $i\partial\!\!\!/$, and the determinant is computable by the constant-field methods — the eigenvalues of $M$ give the masses. This is the limit the effective potential uses, and it is exact for the potential because the potential is defined on constant backgrounds.</p>
+<p><strong>The vacuum, $\Xi=0$.</strong> $M(0)=\mathbf{D}_{\partial}$, so $\det M(0)$ is the free Weyl determinant for sixteen states. This is the limit in which the fermions are massless and the case has no Yukawa physics at all: the determinant is a constant times the free one.</p>
+<p><strong>A constant background, $\Xi=\Xi_{0}$.</strong> $M$ is a constant matrix plus $\mathbf{D}_{\partial}$, and the determinant is computable by the constant-field methods — the eigenvalues of $M$ give the masses. This is the limit the effective potential uses, and it is exact for the potential because the potential is defined on constant backgrounds.</p>
 <p><strong>A slowly varying background.</strong> The derivative expansion applies, the leading term is the constant-background result, and the corrections are the Seeley–DeWitt coefficients with derivatives. This is the limit in which the effective action's tower above dimension four appears.</p>
 <p><strong>What the three limits share.</strong> All three are the same determinant, and none of them is an approximation of the others: the vacuum and the constant background are exact evaluations, and the derivative expansion is a truncation of the third. A reader who takes the potential for the whole determinant has confused the second limit with the object.</p>
 <h2 id="what-the-chain-does-not-integrate">What the Chain Does Not Integrate</h2>
@@ -250,7 +250,7 @@ $$</p>
 </tr>
 <tr>
 <td>$M(\Xi)$</td>
-<td>$i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$, the fermion operator</td>
+<td>$\mathbf{D}_{\partial}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$, the fermion operator</td>
 </tr>
 <tr>
 <td>$\det M(\Xi)$</td>

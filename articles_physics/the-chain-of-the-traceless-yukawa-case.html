@@ -78,7 +78,7 @@
 <p><strong>The question.</strong> The chain goes from the action to the generating functional to the connected functional to the cross section. The fermion integral produces a determinant. What does that determinant depend on in the case, and what does the dependence cost?</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\det\bigl(iD\!\!\!/\,+y\,\Xi_{0}\bigr)\text{ depends on }\Xi_{0}\text{ only, hence on fifteen components and not on the trace: the trace direction carries no fermion and the fermionic part of the functional is trace-blind.}\;}
+\boxed{\;\det\bigl(\mathbf{D}+y\,\Xi_{0}\bigr)\text{ depends on }\Xi_{0}\text{ only, hence on fifteen components and not on the trace: the trace direction carries no fermion and the fermionic part of the functional is trace-blind.}\;}
 $$</p>
 <p><strong>The two statements.</strong> First, the determinant is a function of $\Xi_{0}$ alone. It is not approximately trace-independent and it is not trace-independent after a truncation: $\Xi_{0}$ is the only place $y$ enters the quadratic form, and $\Xi_{0}$ is annihilated by the trace shift. Second, this does not factorise the whole functional. The scalar potential does depend on $t$, so the trace direction contributes a weight to every $\Xi_{0}$-configuration and not a separate integral.</p>
 <p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$. The generating functional, the measures, the sources and the connected functional are the parent's. None is re-derived.</p>
@@ -92,10 +92,10 @@ $$</p>
 <p>The six measures, the source roster and the Faddeev–Popov insertion are the parent's. The action is the case's ten rows.</p>
 <p><strong>The fermion integral.</strong> The eight Weyl fields enter quadratically, so the integral is a determinant:</p>
 <p>$$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
-=\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(\mathbf{D}+y\Xi_{0}\bigr)\xi\Bigr)
+=\det\bigl(\mathbf{D}+y\Xi_{0}\bigr).
 $$</p>
-<p><strong>The determinant's argument.</strong> The operator is the parent's with the mass insertion $y\Xi_{0}$. The parent's is $iD\!\!\!/\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$; the two differ by the trace term, which the case does not have.</p>
+<p><strong>The determinant's argument.</strong> The operator is the parent's with the mass insertion $y\Xi_{0}$. The parent's is $\mathbf{D}+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$; the two differ by the trace term, which the case does not have.</p>
 <h2 id="why-the-determinant-is-trace-blind">Why the Determinant Is Trace-Blind</h2>
 <p><strong>The shift.</strong> Replace $\Xi$ by $\Xi+c\,\mathbb 1$. Then $\operatorname{tr}(\Xi+c\mathbb 1)=4c+\operatorname{tr}\Xi$, so</p>
 <p>$$
@@ -119,7 +119,7 @@ $$</p>
 $$</p>
 <p><strong>The determinant's factorisation.</strong> Because $M$ is diagonal on $D$ with one entry $-3yv$ and three $+yv$, the one-loop determinant is a product:</p>
 <p>$$
-\det\bigl(i\partial\!\!\!/\,+yvD\bigr)
+\det\bigl(\mathbf{D}_{\partial}+yvD\bigr)
 =\prod_{p}\bigl(p^{2}+9y^{2}v^{2}\bigr)\bigl(p^{2}+y^{2}v^{2}\bigr)^{3},
 $$</p>
 <p>one heavy factor and three light ones. The product is not one factor repeated four times, and it is not a constant: it depends on $v$ through both masses.</p>
@@ -147,12 +147,12 @@ $$</p>
 <p><strong>The honest name.</strong> The menu calls the split one of carriers, and that is the correct name. The trace direction's factor is free of fermions; it is not free of $\Xi_{0}$.</p>
 <h2 id="the-connected-functional">The Connected Functional</h2>
 <p><strong>The definition.</strong> $W=-\frac{i}{2\pi}\ln Z$, and the classical limit is the action at its stationary point. Nothing in the definition changes.</p>
-<p><strong>What the case adds.</strong> The fermion determinant's contribution to $W$ is $\operatorname{tr}\ln(iD\!\!\!/\,+y\Xi_{0})$, which is $t$-independent. So the trace direction's contribution to $W$ is the potential's alone, and the fermionic contribution is a function of $\Xi_{0}$.</p>
+<p><strong>What the case adds.</strong> The fermion determinant's contribution to $W$ is $\operatorname{tr}\ln(\mathbf{D}+y\Xi_{0})$, which is $t$-independent. So the trace direction's contribution to $W$ is the potential's alone, and the fermionic contribution is a function of $\Xi_{0}$.</p>
 <p><strong>The cross section's route.</strong> The chain ends at the cross section through the amputated Green functions. Since every fermion line carries $\Xi_{0}$, the case's amplitudes are the parent's with $\Xi_{0}$ for $\Xi$ — the statement <a href="the-applications-of-the-traceless-yukawa-case.html">the applications article</a> makes at the level of processes.</p>
 <h2 id="the-determinant-evaluated">The Determinant, Evaluated</h2>
 <p><strong>The Gaussian is done; what is left is the logarithm.</strong> Writing the determinant's contribution to the connected functional,</p>
 <p>$$
-\Gamma_{\mathrm{f}}=-\,\frac{i}{2\pi}\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)
+\Gamma_{\mathrm{f}}=-\,\frac{i}{2\pi}\,\operatorname{tr}\ln\bigl(\mathbf{D}+y\Xi_{0}\bigr)
 =-\frac{i}{4\pi}\operatorname{tr}\ln\Bigl(\Box+\mathbb M^{2}+\tfrac{i}{2}\sigma_{\mu\nu}F_{\mu\nu}\Bigr),
 $$</p>
 <p>the squaring is exact for a constant background and the last term is the spin's coupling to the curvature. The case's insertion enters only through $\mathbb M^{2}=y^{2}\Xi_{0}^{2}$, and $\Xi_{0}^{2}$ is trace-blind for the trivial reason that $\Xi_{0}$ is.</p>
@@ -189,7 +189,7 @@ $$</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The fermion integral is a determinant because the eight Weyl fields enter quadratically.</li>
-<li>The determinant's argument is $iD\!\!\!/\,+y\Xi_{0}$; the parent's is $iD\!\!\!/\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$.</li>
+<li>The determinant's argument is $\mathbf{D}+y\Xi_{0}$; the parent's is $\mathbf{D}+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$.</li>
 <li>$\Xi_{0}$ is invariant under $\Xi\to\Xi+c\mathbb 1$ for every $c$, so the determinant is trace-blind.</li>
 <li>$\Xi$ has sixteen real components and $\Xi_{0}$ fifteen; the determinant sees fifteen.</li>
 <li>On $D$, $\operatorname{tr}M^{2}=12y^{2}v^{2}$, $\operatorname{tr}M^{4}=84y^{4}v^{4}$ and $\det M=-3y^{4}v^{4}$.</li>
@@ -200,7 +200,7 @@ $$</p>
 <li>The trace direction's factor is free of fermions but not of $\Xi_{0}$.</li>
 </ol>
 <h2 id="summary">Summary</h2>
-<p>The case's fermion determinant is $\det(iD\!\!\!/\,+y\Xi_{0})$. It depends on $\Xi_{0}$ only, so it is independent of the trace: fifteen components and not sixteen, and the trace shift leaves it unchanged. On the reference direction it is one heavy factor and three light ones, with $\operatorname{tr}M^{2}=12y^{2}v^{2}$, $\operatorname{tr}M^{4}=84y^{4}v^{4}$ and $\det M=-3y^{4}v^{4}$. The gauge sector is trace-blind for the same reason. The scalar potential is not: it depends on $t$ through $t^{2}$, $t^{4}$ and a linear term in $t$ proportional to $\operatorname{tr}\Xi_{0}^{3}$, so the split the case has is a split of carriers — fermions and gauge free of the trace, the potential not — and not a factorisation of the integral.</p>
+<p>The case's fermion determinant is $\det(\mathbf{D}+y\Xi_{0})$. It depends on $\Xi_{0}$ only, so it is independent of the trace: fifteen components and not sixteen, and the trace shift leaves it unchanged. On the reference direction it is one heavy factor and three light ones, with $\operatorname{tr}M^{2}=12y^{2}v^{2}$, $\operatorname{tr}M^{4}=84y^{4}v^{4}$ and $\det M=-3y^{4}v^{4}$. The gauge sector is trace-blind for the same reason. The scalar potential is not: it depends on $t$ through $t^{2}$, $t^{4}$ and a linear term in $t$ proportional to $\operatorname{tr}\Xi_{0}^{3}$, so the split the case has is a split of carriers — fermions and gauge free of the trace, the potential not — and not a factorisation of the integral.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -215,7 +215,7 @@ $$</p>
 <td>the generating and connected functionals</td>
 </tr>
 <tr>
-<td>$\det(iD\!\!\!/\,+y\Xi_{0})$</td>
+<td>$\det(\mathbf{D}+y\Xi_{0})$</td>
 <td>the fermion determinant after the Gaussian</td>
 </tr>
 <tr>

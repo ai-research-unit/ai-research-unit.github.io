@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon — Biquaternion Universe</title>
-  <meta name="description" content="The question. The Density article gives the action and names the four equations the variation produces. What are those equations, what are their…">
+  <meta name="description" content="The question. The free density is a sum of four lines, and its variation produces four equations. What are they, once written in the algebra rather than…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -75,217 +75,318 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 <h2 id="introduction">Introduction</h2>
-<p><strong>The question.</strong> The Density article gives the action and names the four equations the variation produces. What are
-those equations, what are their solutions, what do their limits look like, and why does each carry exactly one mass
-as its only parameter? The question has a structural answer: the four equations are the four block types of the case,
-and the one mass is the block's only parameter.</p>
+<p><strong>The question.</strong> The free density is a sum of four lines, and its variation produces four equations. What are they,
+once written in the algebra rather than in indices? What do they share, and what actually distinguishes them? The
+second half of the question is the one worth asking, because the index notation makes four unrelated equations where
+the algebra makes one operator read on four carriers.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
-\partial_\mu F_{\mu\nu}+m^2A_\nu=0,\qquad
-\partial_\mu F_{\mu\nu}=0,\qquad
-(i\gamma_\mu\partial_\mu-m)\psi=0,\qquad
-(\Box-m^2)h=0 .\;}
-$$</p>
-<p>The four equations are Proca, Maxwell, Dirac and Klein–Gordon. Each has one mass; each has the shell
-(E^2=p^{2}+m^{2}) (with (m=0) for Maxwell); each has a massless, a non-relativistic and a static limit.</p>
-<p><strong>Where the result sits.</strong>
-This is the fourth rung. <a href="the-density-and-the-action-of-the-free-layer.html">The Density article</a> assembles the
-action; this article varies it and solves the result; <a href="the-force-free-trajectory-the-guidance-equation-with-no-connection.html">the Force
-article</a> reads the solutions as
-trajectories; <a href="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">the Promotion
-article</a> quantises them.
-The four equations are the four leaves of the case tree written as equations.</p>
-<p><strong>What the article does not do.</strong> It does not add a source, a vertex or a self-interaction. The equations are linear
-because the density is quadratic, and the linearity is exact.</p>
-<h2 id="proca">Proca</h2>
-<p>The massive vector equation is</p>
-<p>$$
-\partial_\mu F_{\mu\nu}+m^2A_\nu=0,
+\tilde\nabla_\Phi\tilde F=4\pi^{2}\nu_m^{2}\,\tilde A_\Phi,
 \qquad
-F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu .
-$$</p>
-<p>It follows from the variation of the gauge line with the mass term. Taking the divergence gives</p>
-<p>$$
-\partial_\nu\partial_\mu F_{\mu\nu}+m^2\partial_\nu A_\nu=0 .
-$$</p>
-<p>The first term vanishes because $F_{\mu\nu}$ is antisymmetric and the partial derivatives commute:
-$\partial_\nu\partial_\mu F_{\mu\nu}=0$. Therefore</p>
-<p>$$
-m^2\partial_\nu A_\nu=0,
-$$</p>
-<p>and for (m\neq0) the divergence condition $\partial_\mu A_\mu=0$ is a consequence of the equation, not an
-independent choice. The condition removes one of the four components, leaving three.</p>
-<p>The three components are the two transverse polarisations and one longitudinal polarisation. The longitudinal one is
-the direction the mass adds; in the massless limit it is the direction the gauge invariance removes. The counting is
-the reason the massive vector has three polarisations and the massless one has two, and it is the same counting as the
-Goldstone mechanism read backwards: the Goldstone that the display eats becomes the longitudinal polarisation that
-the free layer keeps.</p>
-<p>The plane-wave solutions are</p>
-<p>$$
-A_\mu(x)=\epsilon_\mu(k)e^{ikx},
+\tilde\nabla_\Phi\tilde F=0,
 \qquad
-k^2=m^2,
+\begin{aligned}
+\tilde\nabla_\Phi\tilde\Xi_R&amp;=2\pi\nu_m\,\tilde\Xi_L,\\
+(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L&amp;=2\pi\nu_m\,\tilde\Xi_R,
+\end{aligned}
 \qquad
-k_\mu\epsilon_\mu=0 .
+\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi=0\;.\;}
 $$</p>
-<p>The polarisation vector is transverse to the momentum, and the three solutions are the two transverse polarisations
-and the longitudinal one. The dispersion is</p>
+<p>The four are Proca, Maxwell, the Dirac pair and Klein–Gordon. One gradient, one mass wave number, four carriers: a
+four-vector of the material sector, a pure vector of the algebra, a general element carrying two components, and the
+centre. The mass coefficient is $2\pi\nu_m$ where the gradient is applied once and $4\pi^{2}\nu_m^{2}$ where it is
+applied twice, and the second is the square of the first because it is the first applied to itself.</p>
+<p><strong>Where the result sits.</strong> This is the fourth rung of the free layer. <a href="the-density-and-the-action-of-the-free-layer.html">The Density and the
+Action</a> assembles the action and names the four equations; this
+article writes them, states the condition each carries, and separates what they share from what they do not. <a href="the-force-free-trajectory-the-guidance-equation-with-no-connection.html">The
+Force-Free Trajectory</a> reads the solutions as
+trajectories, and <a href="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">The Promotion</a>
+quantises them.</p>
+<p><strong>What this article is not, and the boundary it keeps.</strong> The ledger of the four leaves — each one's density, equation,
+propagator, row count and parameter count — is <a href="the-free-components-maxwell-proca-dirac-and-klein-gordon.html">The Free
+Components</a>, and it is not repeated here. The
+derivations are in the four spines: <a href="the-free-proca-equation-in-biquaternionic-form.html">The Free Proca
+Equation</a> derives the massive vector equation from the gradient
+and does not quote it; <a href="maxwells-equations-in-the-biquaternionic-formulation.html">Maxwell's Equations</a> supplies the
+massless equation, the field strength and the medium; <a href="the-free-dirac-equation-in-biquaternionic-form.html">The Free Dirac
+Equation</a> derives the chiral pair and the value test; and <a href="the-free-klein-gordon-equation-in-biquaternionic-form.html">The
+Free Klein–Gordon Equation</a> derives the scalar operator,
+its two branches and its two defects. This article re-derives none of that. What it does is the thing none of the four
+does: it puts the four side by side in one notation and asks what the comparison says.</p>
+<p><strong>What the article does not do.</strong> It adds no source, no vertex and no self-interaction; the equations are linear
+because the density is quadratic, and the linearity is exact. It makes no quantum statement: the propagators, the
+constraint algebra and the second quantisation belong to the promotion rung.</p>
+<p><strong>Conventions.</strong> The speed of light is one, $c=1$, as in the original Planck units of <em>Physics Units and Common
+Elements Conventions</em>, so a time and a length carry one dimension and no $c$ appears below. The mass wave number is
+$\nu_m=m$, the mass length is $1/(2\pi\nu_m)$, and the rest frequency is $\omega_m=2\pi\nu_m$. A plane wave is fixed by
+the wave-number element $\tilde\Upsilon_\Phi=i(\omega/2\pi)e_t+\vec\nu_\Phi\in\mathbb{B}_\Phi$, with
+$\omega=2\pi\nu_t'$ and $k_\Phi=2\pi\nu_\Phi=\lvert2\pi\vec\nu_\Phi\rvert$, so that</p>
 <p>$$
-E^2=p^{2}+m^{2} .
+k^{2}\equiv\omega^{2}-k_\Phi^{2}=4\pi^{2}\bigl(\nu_t'^{2}-\nu_\Phi^{2}\bigr)
 $$</p>
-<p>The static limit is the Yukawa potential. For a static source, the equation becomes
-$(\nabla^2-m^2)A_0=0$, and the solution is</p>
+<p>is the wave number squared in the units of the algebra. The potential is $\tilde A_\Phi=i\,a'<em>t\,e_t+\vec A\in
+\mathbb{B}</em>\Phi$; the field strength is $\tilde F=i\vec E-\vec B\in\mathbb{B}<em>V$ with $\vec B=\mu\vec H$; the gradient
+is $\tilde\nabla_\Phi$ of <em>Operator and Calculus Conventions</em>, with the quaternion conjugate
+$(\tilde\nabla_\Phi)^{\natural}$ and $\Box</em>\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^{2}/
+\partial{r_t'}^{2}$; and $\mathrm{Sc}$ is the scalar part.</p>
+<h2 id="one-operator-four-carriers">One Operator, Four Carriers</h2>
+<p><strong>The grammar.</strong> Every equation above says the same sentence: <em>the gradient applied to the field is the mass
+coefficient times a field of the same kind</em>. Proca applies it once, to the field strength, and equates the result to
+the potential; Maxwell applies it once with the right side zero; Dirac applies it once to each of two components and
+equates the result to the other; Klein–Gordon applies it twice. The sentence is one sentence, and the four equations
+are four readings of it.</p>
+<p><strong>The one thing the grammar cannot do, and the reason for the two coefficients.</strong> A left multiplication keeps the
+value of what it meets — a product takes the value of its right factor, so $(\tilde a\tilde X)\vec e_z=\tilde
+a(\tilde X\vec e_z)$ (<em>Matrix Representations Conventions</em>), and the gradient is a left multiplier. So in a
+<strong>first-order</strong> equation nothing written on the left can carry one value into another: a pair whose two letters name
+values must put the mass on the right, $\tilde\Xi_L\,i\vec v$, and a pair with a central coefficient on the left has
+its letters name components and is a factorisation. Either way the fermion's mass is <strong>off-diagonal</strong> — it relates two
+components — and it carries one power of $\nu_m$. In the <strong>second-order</strong> equation the operator is central and scalar,
+$\Box_\Phi$ multiplies each coefficient and mixes no two, so the mass is diagonal and needs no value to cross; it
+carries $\nu_m^{2}$. Applying the conjugate gradient to the pair is what
+converts one into the other,</p>
 <p>$$
-A_0(r)\propto\frac{e^{-mr}}{r},
+(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\,(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L
+=\tilde\Xi_R\,\bigl(2\pi\nu_m\bigr)^{2},
 $$</p>
-<p>with range (1/m). The range is the mass's inverse, and it is the reason the weak force is short-ranged.</p>
-<h2 id="maxwell">Maxwell</h2>
-<p>The massless limit of Proca is Maxwell:</p>
-<p>$$
-\partial_\mu F_{\mu\nu}=0 .
-$$</p>
-<p>The divergence condition is no longer a consequence; it is a gauge choice. The gauge invariance is</p>
-<p>$$
-A_\mu\to A_\mu+\partial_\mu\alpha,
-$$</p>
-<p>and it removes the longitudinal polarisation. The field has two transverse polarisations.</p>
-<p>The plane-wave solutions are</p>
-<p>$$
-A_\mu(x)=\epsilon_\mu(k)e^{ikx},
-\qquad
-k^2=0,
-\qquad
-k_\mu\epsilon_\mu=0,
-$$</p>
-<p>with the two transverse polarisations. The dispersion is (E=|p|). The static limit is the Coulomb potential,
-$A_0(r)\propto1/r$.</p>
-<p>Maxwell is the spin-1 leaf of the free layer and the photon-kinetic part of Electrodynamics. The same row is
-reached from two directions, and the two ledgers agree: the photon kinetic term is one row in both.</p>
-<h2 id="dirac">Dirac</h2>
-<p>The fermion equation is</p>
-<p>$$
-(i\gamma_\mu\partial_\mu-m)\psi=0 .
-$$</p>
-<p>The mass couples the two chiralities. At (m=0) the equation splits into two Weyl equations,</p>
-<p>$$
-i\bar\sigma_\mu\partial_\mu\psi_R=0,
-\qquad
-i\sigma_\mu\partial_\mu\psi_L=0,
-$$</p>
-<p>and the two chiralities decouple. The split is the massless limit of the Dirac equation, and it is the reason the
-Weyl fields are the massless leaves of the spin-1/2 block.</p>
-<p>The plane-wave solutions are</p>
-<p>$$
-\psi(x)=u(p,s)e^{ipx},
-\qquad
-(\gamma p-m)u=0,
-$$</p>
-<p>with two spin states for the particle and two for the antiparticle. The dispersion is again
-(E^2=p^{2}+m^{2}).</p>
-<p>The non-relativistic limit is the Pauli equation. Write $\psi=e^{-2\pi imt}(\varphi,\chi)$ and keep the large
-component $\varphi$; the Dirac equation becomes</p>
-<p>$$
-i\partial_t\varphi=\pi\frac{(\sigma\cdot p)^2}{m}\varphi,
-$$</p>
-<p>which is the free Pauli equation. The coupling terms of the full Pauli equation, $eA_0$ and $-e\sigma\cdot B/2m$, are
-vertices, and the free layer has none; the layer keeps the magnetic moment's operator and drops its coupling. The
-further limit, replacing $(\sigma\cdot p)^2$ by $p^2$, is the Schrödinger equation.</p>
-<h2 id="kleingordon">Klein–Gordon</h2>
-<p>The scalar equation is</p>
-<p>$$
-(\Box-m^2)h=0 .
-$$</p>
-<p>It follows from the variation of the scalar line. The plane-wave solutions are</p>
-<p>$$
-h(x)=e^{ikx},
-\qquad
-k^2=m^2,
-$$</p>
-<p>and the dispersion has two frequency branches:</p>
-<p>$$
-E=\pm\sqrt{p^{2}+m^{2}}.
-$$</p>
-<p>The negative branch is the antiparticle's. For a complex scalar the two branches are independent, because there is no
-vertex that could pair them. The free layer's scalar is real, so the two branches are the two halves of one real
-field: the <em>same</em> operator multiplies $e^{ikx}$ and $e^{-ikx}$, and the count of degrees of freedom stays one.</p>
-<p>The static limit is the Yukawa potential, with range (1/m). The non-relativistic limit is the Schrödinger
-equation: writing $h=e^{-2\pi imt}\eta$ and keeping the slowly varying $\eta$ gives</p>
-<p>$$
-i\partial_t\eta=-\frac{1}{4\pi m}\nabla^2\eta .
-$$</p>
-<p>The scalar is the radial mode of the display's doublet. The three Goldstones are not separate fields in the free
-layer; they are the longitudinal polarisations of (W^\pm) and (Z). The counting is</p>
-<p>$$
-4=1+3,
-$$</p>
-<p>and it is the same counting as the Proca polarisation count, read from the scalar side.</p>
-<h2 id="the-biquaternion-forms">The Biquaternion Forms</h2>
-<p>In the biquaternion notation of the corpus the four equations are</p>
-<p>$$
-\tilde\nabla_\Phi\tilde F=4\pi^2\nu_m^2\tilde A_\Phi,
-\qquad
-\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L,
-\qquad
-(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0 .
-$$</p>
-<p>The first is Proca, the second is the first-order Dirac form and the third is Klein–Gordon. The mass enters as the
-wave number</p>
-<p>$$
-\nu_m=m,
-$$</p>
-<p>and the factor (4\pi^2\nu_m^2) is the mass squared in the units of the algebra. The factor is not a new parameter;
-it is the same mass written as a wave number.</p>
-<p>The forms are the same equations in the algebra's language. They are printed because the later rungs use them, not
-because they add a term. The algebra's derivative is the same derivative; the mass term is the same mass term; the
-only change is the notation.</p>
-<h2 id="the-shells">The Shells</h2>
-<p>Each equation has one shell:</p>
+<p>so $4\pi^{2}\nu_m^{2}$ is not a second convention for the same number: it is $(2\pi\nu_m)^{2}$, the coefficient of the
+first-order equation squared by the operation that produces the second-order one. The two coefficients are one
+parameter, and the order of the equation is what decides which power appears.</p>
+<p><strong>The four carriers, and why the comparison is not free.</strong> The equations do not act on four interchangeable objects.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>equation</th>
-<th>the shell</th>
+<th>carrier</th>
+<th>what the carrier is</th>
+<th>where it is fixed</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Proca</td>
-<td>$k^2=m^2$</td>
+<td>$\tilde A_\Phi\in\mathbb{B}_{\Phi}$</td>
+<td>the four-vector: imaginary scalar and real vector</td>
+<td><em>The Spin-One Anti-Hermitian Subspace</em></td>
 </tr>
 <tr>
 <td>Maxwell</td>
-<td>$k^2=0$</td>
+<td>$\tilde F\in\mathbb{B}_{V}$</td>
+<td>the field strength: complex vector, no scalar</td>
+<td><em>The Spin-One Anti-Hermitian Subspace</em></td>
 </tr>
 <tr>
 <td>Dirac</td>
-<td>$\gamma p=m$</td>
+<td>$\tilde\Xi\in\mathbb{B}$</td>
+<td>one general element, carrying two components</td>
+<td><em>The Spin-Half Bispinor Spaces</em></td>
 </tr>
 <tr>
 <td>Klein–Gordon</td>
-<td>$k^2=m^2$</td>
+<td>$\tilde\Xi\in\mathbb{B}_{C}$</td>
+<td>the centre: one complex number</td>
+<td><em>The Spin-Zero Centre Subspace</em></td>
 </tr>
 </tbody>
 </table></div>
-<p>The shell is the support of the propagator. The next rung inverts the equations, and the inverse is the propagator
-with the shell as its pole. The pole is the on-shell condition; the residue is the polarisation sum.</p>
-<p>The shells are the same for Proca and Klein–Gordon, because both have the same dispersion. The Dirac shell is the
-matrix equation $\gamma p=m$, whose square is $k^2=m^2$; the matrix structure is the spin, and the scalar shell is the
-dispersion.</p>
-<h2 id="a-mass-can-be-topological">A Mass Can Be Topological</h2>
-<p><strong>The claim.</strong> A massive spin-one field can acquire its mass in two ways. The <strong>Proca</strong> mass is second order and scalar: a term $\mu^{2}\sum_{\imath}\varepsilon_{\imath}A_{\imath}A_{\imath}$ in the Lagrangian and a Klein–Gordon factor in the propagator. A <strong>topological</strong> mass is first order: one derivative, one power of $m$, and a Levi-Civita symbol. The two are dual descriptions of one set of propagating modes, and a single parent action contains both.</p>
-<p><strong>The parent.</strong> Written in the s-vector variables, a first-order action has two reductions. Eliminating the auxiliary potential returns the Dirac Lagrangian; eliminating the Dirac field returns a second-order Lagrangian whose mass term is first order. In four dimensions that term is the cubic form; on the three-dimensional spin manifold, sliced by the embedding vector $j$, it is exactly Maxwell plus Chern–Simons — the topologically massive connection of Deser, Jackiw and Templeton.</p>
-<p><strong>Why the mass is topological.</strong> Because the term carrying it has one derivative and no metric. A Proca mass needs a metric to contract $A$ with itself; a Chern–Simons mass does not, so it survives on any manifold. The self-dual field strength is where the difference shows: the topological branch propagates a <em>self-dual</em> field, the Proca branch a field with both helicities.</p>
-<p><strong>What the duality does and does not say.</strong> It says the two Lagrangians describe the same modes classically and that the map between them is an elimination, not an approximation. It does not say they are the same quantum theory: the measures differ, and the quantum statement carries the usual caveats about the determinant's sign.</p>
-<p><strong>Why it belongs in this layer.</strong> It is the first place where the claim that a mass is a term in an action and not a property of a field becomes checkable. Two masses, one parent action, two eliminations: the mass's location is a choice of variable, and what the choice leaves behind is the field's degrees of freedom.</p>
-<h2 id="the-limits">The Limits</h2>
+<p>The Proca line is a statement about the potential and the Maxwell line about the field strength, which is why the two
+are comparable at all: $\tilde F$ is a function of $\tilde A_\Phi$ and of nothing else. The Dirac line is on the whole
+algebra and the Klein–Gordon line on the smallest subspace of it, and those two are not comparable in the same way —
+the comparison between them is the subject of the section on Klein–Gordon, and its answer is negative.</p>
+<h2 id="proca-the-equation-and-the-condition-it-carries">Proca: the Equation and the Condition It Carries</h2>
+<p><strong>The equation.</strong> For $\tilde A_\Phi\in\mathbb{B}_\Phi$ and</p>
+<p>$$
+\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr),
+$$</p>
+<p>the Proca equation is $\tilde\nabla_\Phi\tilde F=4\pi^{2}\nu_m^{2}\tilde A_\Phi$. The subtraction is what makes the
+field strength a pure vector: the conjugate gradient of a four-vector has a scalar part and a vector part, and only the
+vector part is $\tilde F$.</p>
+<p><strong>The condition, in three lines.</strong> Apply $(\tilde\nabla_\Phi)^{\natural}$ to the equation and take the scalar part. The
+left side is $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde F\bigr)=\Box_\Phi
+\mathrm{Sc}(\tilde F)$, which vanishes because $\Box_\Phi$ is central and scalar and $\tilde F$ has no scalar part. The
+right side is $4\pi^{2}\nu_m^{2}\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$. Hence</p>
+<p>$$
+4\pi^{2}\nu_m^{2}\,S=0,
+\qquad
+S\equiv\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)=\langle\tilde\nabla_\Phi,\tilde A_\Phi\rangle_{\natural},
+$$</p>
+<p>and for $\nu_m\neq0$ the Lorenz condition $S=0$ follows from the equation of motion. <strong>This is the whole difference
+between a constraint and a choice</strong>, and it is a single scalar component of a single biquaternion product.</p>
+<p><strong>What the condition buys.</strong> With $S=0$ the subtraction in $\tilde F$ is empty, $\tilde F=(\tilde\nabla_\Phi)^{\natural}
+\tilde A_\Phi$, and the equation becomes</p>
+<p>$$
+\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi=4\pi^{2}\nu_m^{2}\tilde A_\Phi,
+\qquad\text{that is}\qquad
+\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde A_\Phi=0,
+$$</p>
+<p>one Klein–Gordon equation per component. Conversely the Klein–Gordon equation together with $S=0$ returns Proca. So the
+pair — Klein–Gordon and Lorenz — is equivalent to the one equation, and neither half alone is: Klein–Gordon without
+the condition admits four independent components, of which one is not a physical state.</p>
+<p><strong>What the condition is not.</strong> It is not a gauge fixing, and there is no gauge to fix. The mass term is the only term
+in the density built from the potential alone, and the local shift</p>
+<p>$$
+\tilde A_\Phi\longrightarrow\tilde A_\Phi-\tilde\nabla_\Phi\Gamma
+$$</p>
+<p>leaves $\tilde F$ unchanged, because the vector part of $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\Gamma=\Box_\Phi
+\Gamma$ vanishes, but it sends the mass term to $4\pi^{2}\nu_m^{2}(\tilde A_\Phi-\tilde\nabla_\Phi\Gamma)$. The
+equation is preserved only for constant $\Gamma$, so the shift is not a symmetry and there is no orbit to quotient by.
+The Proca field has three states because nothing removes one, not because a condition leaves three behind.</p>
+<h2 id="maxwell-the-same-equation-at-zero-mass-and-what-changes">Maxwell: the Same Equation at Zero Mass, and What Changes</h2>
+<p><strong>The equation.</strong> At $\nu_m=0$ the Proca equation is $\tilde\nabla_\Phi\tilde F=0$, the vacuum case of
+$\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$. The left side is unchanged and the right side is gone: the mass term was
+the only term the potential carried, so deleting it deletes every appearance of $\tilde A_\Phi$ from the equation.</p>
+<p><strong>The same computation, and the opposite conclusion.</strong> The three lines above go through with $\nu_m=0$, and the third
+line reads $0=0$. The divergence of the equation is an identity and implies nothing about $S$. The condition is now
+<strong>available and not required</strong>, and the difference from Proca is not a matter of emphasis: in one case $S$ is forced
+to vanish by the equation, in the other $S$ is free data that the equation does not see.</p>
+<p><strong>Why the freedom is a redundancy and not a fifth state.</strong> The shift above is now a symmetry for every $\Gamma$, since
+the mass term that refused it is gone, and it moves the scalar part by exactly the d'Alembertian,</p>
+<p>$$
+S\longrightarrow S-\Box_\Phi\Gamma .
+$$</p>
+<p>The shift therefore reaches every value of $S$: any representative can be brought to $S=0$, and the Lorenz condition is
+a choice of representative. What the redundancy acts on is the longitudinal direction, and the removal is the same
+statement as the freedom: the component that the mass term made physical is now the component a shift can delete.</p>
+<p><strong>The identity of form with the fermion's massless member.</strong> The massless Dirac equation,
+$\tilde\nabla_\Phi\tilde\Xi_R=0$, is the same display. The operator is shared and the object is not: $\tilde F$ is a
+pure vector, spin one, and $\tilde\Xi_R$ is a general element carrying a value, spin one half. The mass term is what
+the Maxwell equation has no slot for, and that is the precise sense in which the two equations are one equation with
+two carriers.</p>
+<h2 id="dirac-the-same-operator-on-a-field-that-carries-a-value">Dirac: the Same Operator on a Field That Carries a Value</h2>
+<p><strong>The pair.</strong> For one element $\tilde\Xi=\tilde\Xi_R+\tilde\Xi_L$ the equation is the boxed pair. It is linear in the
+field, off-diagonal in the component, and diagonal in the value, because each line applies a left multiplication to one
+component and equates the result to a multiple of the other, and a left multiplication keeps the value.</p>
+<p><strong>The letters name components, not values.</strong> This is the point at which the display is most often misread, and the
+misreading is fatal: read as values, the first line equates a value-$R$ element with a value-$L$ one, and the two
+halves meet only at zero. Read as components, the pair is exact, and in momentum space the second component is the
+first multiplied on the left,</p>
+<p>$$
+\tilde\Xi_L=\frac{i}{2\pi\nu_m}\tilde\Upsilon_\Phi\tilde\Xi_R ,
+$$</p>
+<p>so the pair is one element's worth of data and the coefficient $\nu_m$ is the exchange rate between the components. What
+does exchange two <em>values</em> is a right multiplication by $i\vec v$ with $\vec v$ perpendicular to the declared axis, and
+that is where the letters name values; the boxed pair leaves that right factor implicit.</p>
+<p><strong>At zero mass the pair decouples, and each member is a Maxwell display.</strong> At $\nu_m=0$ the two lines become
+$\tilde\nabla_\Phi\tilde\Xi_R=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=0$, one for each component. Each member
+is first order, and the member written $R$ is identical in form to the source-free Maxwell equation. The difference is
+the object and nothing else.</p>
+<p><strong>The value is the helicity in the aligned frame, and that is derived.</strong> At $\nu_m=0$ a plane wave of the $R$ member
+satisfies $\tilde\nabla_\Phi\tilde\Xi_R=2\pi i\tilde\Upsilon_\Phi\tilde\Xi_R=0$. On the light cone with
+$\vec\nu_\Phi\parallel\vec e_z$ the wave-number element is proportional to a frame idempotent,
+$\tilde\Upsilon_\Phi=2i\nu_t'\tilde\Pi_{\mathrm{id},-}$, so the equation is $\tilde\Pi_{\mathrm{id},-}\tilde\Xi_R=0$,
+whose kernel is the right ideal $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$ — a two-component carrier of definite value. The
+coincidence of value with helicity is therefore a computation and not an assumption, and it holds for one plane wave in
+one frame: a superposition carries modes of different momenta, no single axis is aligned with all of them, and the two
+components of a general massless field then have no definite value.</p>
+<p><strong>The square is the scalar equation.</strong> Applying $(\tilde\nabla_\Phi)^{\natural}$ to the first line and substituting the
+second gives $\Box_\Phi\tilde\Xi_R=4\pi^{2}\nu_m^{2}\tilde\Xi_R$, and likewise for $\tilde\Xi_L$. Each component obeys
+the Klein–Gordon equation, which is the statement that this equation and the last one in the box are the same operator
+at one order and at two.</p>
+<h2 id="kleingordon-the-square-and-the-carrier-that-holds-one-number">Klein–Gordon: the Square, and the Carrier That Holds One Number</h2>
+<p><strong>The operator is a norm.</strong> $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is the biquaternion norm of the
+gradient element, exactly as $\tilde Q\tilde Q^{\natural}=\sum_\imath Q_\imath^{2}$ is the norm of $\tilde Q$: the
+mixed products cancel in pairs, by anticommutation in the two spatial slots and by sign in a mixed slot. This is the
+one place where the writing is more than a relabelling, and it is the subject of <em>What the Algebra Adds</em> below.</p>
+<p><strong>The carrier is the smallest one, and the equation's reach is the largest.</strong> The spin-zero field's value is one
+complex number, $\tilde\Xi=\xi e_t$ with $\xi$ complex, living on the centre $\mathbb{B}_C$. The operator, however, is
+central and scalar, so read on a general element it is four decoupled copies,</p>
+<p>$$
+\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\Xi_\imath=0,
+\qquad \imath\in\{t,x,y,z\},
+$$</p>
+<p>which is the theory of four scalar fields and not one. The restriction to the centre costs nothing in the equation and
+adds nothing to it; what it costs is the interpretation, and <em>The Spin-Zero Centre Subspace</em> prices it.</p>
+<p><strong>Second order means two data, and the doubling is not the sector split.</strong> The operator has no first-order scalar
+square root inside the algebra: any factorisation leaves a cross term $4\pi\nu_m\vec\nabla_\Phi$, and removing it would
+need an element anticommuting with all three spatial units, which vanishes. The consequence is the conjugate pair:
+because $\Box_\Phi$ is real, $\tilde\Xi$ and $\tilde\Xi^{*}$ are independent data and neither is a function of the
+other. It is worth separating three operations that are easy to conflate here, because the framework's own vocabulary
+invites the conflation. Multiplication by $i$ is central and exchanges the sectors, $i\mathbb{B}_\Psi=\mathbb{B}_\Phi$.
+Complex conjugation acts on the coefficients and <strong>preserves</strong> each sector. Hermitian conjugation is the map whose
+eigenspaces define the sectors in the first place. So the doubling the equation needs is not
+$\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$: that split gives two $i$-related copies of one real solution space. What the
+second-order structure needs is the Hamiltonian pair (field, rate) or the spinor-module doubling, and both live
+elsewhere.</p>
+<p><strong>The density is not a probability.</strong> For a positive-frequency plane wave the conserved density is
+$\rho=(\nu_t'/\nu_m)\lvert N\rvert^{2}$, positive; the negative-frequency branch carries the same magnitude with the
+opposite sign. The current is conserved, its time component is not positive definite, and the sign follows the branch.
+The equation is therefore a field equation and not a one-particle wave equation, and the biquaternion form neither
+causes nor removes either defect.</p>
+<h2 id="the-dispersion-relation-is-one-relation">The Dispersion Relation Is One Relation</h2>
+<p><strong>One locus, four ways of naming it.</strong> Every equation in the box is satisfied on shell by the same condition,</p>
+<p>$$
+k^{2}=4\pi^{2}\nu_m^{2}
+\qquad\Longleftrightarrow\qquad
+\omega^{2}=k_\Phi^{2}+\omega_m^{2}
+\qquad\Longleftrightarrow\qquad
+\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2},
+$$</p>
+<p>the third form being the mass shell as the biquaternion norm of the wave-number element, which is the same object as
+the operator of the Klein–Gordon equation evaluated on a plane wave. There is one dispersion relation in this layer
+and not four. The Proca symbol is $(k^{2}-4\pi^{2}\nu_m^{2})\delta-k\,k$, with $k\,k$ the rank-one piece along the
+wavevector; its determinant is a simple factor $-4\pi^{2}\nu_m^{2}$ times the cube
+$(k^{2}-4\pi^{2}\nu_m^{2})^{3}$ (<em>The Fourier Transform and the Proca Equation</em>), and its only zero at nonzero $\nu_m$
+is the shell. The Dirac pair's two lines compose to the same condition, and the scalar equation is the condition with
+nothing else attached.</p>
+<p><strong>The gap is the mass.</strong> At $\vec\nu_\Phi=0$ the relation gives $\omega=\pm2\pi\nu_m$: the rest frequency is the
+bottom of the spectrum, and no solution oscillates more slowly. The mass is therefore not a parameter of the
+dispersion relation but its value at zero momentum, which is why the same $\nu_m$ sets the range of the static
+solution and the size of every deviation from the light cone.</p>
+<p><strong>Two roots, one equation.</strong> Both signs of $\omega$ solve the one equation, and no choice of $\vec\nu_\Phi$ or
+$\nu_m$ makes the negative root disappear. The two roots are the two branches, they are not two equations, and the
+question of what the negative branch means is a question about the carrier, answered differently by the two
+second-order carriers above.</p>
+<p><strong>The approach to the cone is the same parameter as the split's.</strong> With
+$\beta=k_\Phi/\omega=1/\sqrt{1+\omega_m^{2}/k_\Phi^{2}}$, the deviation from the light cone is
+$1-\beta\simeq\omega_m^{2}/2k_\Phi^{2}$ at large wave number. That $\beta$ is the quantity the massive field strength's
+self-dual weights are written in, $1\pm\beta$, and its reciprocal ratio is the Doppler factor of the frame in which the
+mode moves: the mass and the wavevector fix the impurity of a massive mode, and nothing else does.</p>
+<h2 id="the-counts-and-what-each-count-counts">The Counts, and What Each Count Counts</h2>
+<p><strong>The numbers are three, two, four and one, and they are not the same kind of number.</strong> Two of them are dimensions of
+a kernel; two are dimensions of a carrier. Reading them as one list is the error the index notation encourages.</p>
+<p><strong>Three, for Proca, and two, for Maxwell, out of one kernel.</strong> The Proca symbol is
+$(k^{2}-4\pi^{2}\nu_m^{2})\delta-k\,k$, and its eigenvalues are the cube's and the single one: $k^{2}-4\pi^{2}\nu_m^{2}$
+on the three directions with $k\cdot a=0$, and $-4\pi^{2}\nu_m^{2}$ along $k$. On shell the cube vanishes and the single
+factor does not, so the equation excludes the direction along $k$ and admits the other three; that exclusion <strong>is</strong> the
+Lorenz condition, read on the symbol rather than on the components. At $\nu_m=0$ the single factor vanishes too, and
+$a=\lambda k$ becomes a null direction of the symbol for <strong>every</strong> wavevector, not only on shell — which is what gauge
+invariance is when it is read on the symbol and not on the Lagrangian. On shell the kernel is three again, but one of
+the three is that orbit, so two are physical. <strong>The kernel is three in both cases; the count differs because at zero
+mass one of the three is a redundancy and at nonzero mass none is.</strong> That is the exact content of "three = two + one",
+and the third is physical exactly when nothing removes it.</p>
+<p><strong>Four, for Dirac, and the split of the four depends on what is being counted.</strong> The carrier is one general element,
+four complex coefficients, which is the count of the four-component column of the matrix formulation. On shell the
+pair is determined by one member, $\tilde\Xi_L=(i/2\pi\nu_m)\tilde\Upsilon_\Phi\tilde\Xi_R$, so the solution space at
+a fixed momentum is that of one element. At $\nu_m=0$ the pair splits into two one-sided members of two coefficients
+each — one member per helicity in the aligned frame — and in the particle–antiparticle reading the same four are two
+spin states of the particle and two of the antiparticle. Both readings total four and they are different splits: the
+massless one is the decoupling of the pair, the other is the spinor-module doubling.</p>
+<p><strong>One, for Klein–Gordon, and the one is complex.</strong> The centre holds one complex number, an amplitude and a phase, so
+two real data at each event; and the two frequency branches are two solutions of the one equation, not two components
+of one carrier. The count of "degrees of freedom" is one complex, and it does not become two because the equation has
+two branches.</p>
+<p><strong>The third state, in the split's terms.</strong> The massive vector's three states are often read as two transverse plus one
+that a split should also carry. It should not: the split acts on the field strength and resolves the two circular
+directions, and the longitudinal state's field strength is $\vec E\propto\vec u_{\nu,\Phi}$ with $\vec B=0$, so both
+chiral coordinates coincide and neither projector has an image along it. The third state is the potential's scalar
+admixture made physical by the mass, its field strength carries the factor $\nu_m^{2}/\omega$, and it lives on
+$\mathbb{B}_\Phi$ and not on $\mathbb{B}_V$. The count of three is a count on the potential; the split's two are a
+count on the field strength; and that is why the two counts cannot be added. The development is <a href="the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html">The Third
+Polarization and the Self-Dual
+Split</a>.</p>
+<h2 id="the-limits-as-deletions">The Limits, as Deletions</h2>
+<p><strong>Three kinds of limit, and only two of them are exact.</strong> A limit that sets a coefficient to zero is an exact
+reduction of the equation; a limit that truncates an expansion is an approximation with a small parameter, and the
+difference matters when the limit is quoted as if it were a theorem.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>limit</th>
 <th>from</th>
 <th>to</th>
-<th>the deleted term</th>
+<th>what is deleted</th>
+<th>what changes</th>
 </tr>
 </thead>
 <tbody>
@@ -293,61 +394,216 @@ dispersion.</p>
 <td>massless</td>
 <td>Proca</td>
 <td>Maxwell</td>
-<td>the mass</td>
+<td>the mass term</td>
+<td>the condition: consequence becomes choice; three becomes two; the shift becomes a symmetry</td>
 </tr>
 <tr>
 <td>massless</td>
 <td>Dirac</td>
-<td>Weyl</td>
+<td>two one-sided members</td>
 <td>the mass coupling</td>
-</tr>
-<tr>
-<td>non-relativistic</td>
-<td>Dirac</td>
-<td>Pauli, then Schrödinger</td>
-<td>the small component</td>
+<td>one element becomes two, one per value</td>
 </tr>
 <tr>
 <td>non-relativistic</td>
 <td>Klein–Gordon</td>
 <td>Schrödinger</td>
-<td>the antiparticle branch</td>
+<td>the $\Omega^{2}$ of the dispersion</td>
+<td>the order falls from two to one; the small parameter is $\Omega/(2\nu_m)$</td>
+</tr>
+<tr>
+<td>non-relativistic</td>
+<td>Dirac</td>
+<td>Pauli</td>
+<td>the small component</td>
+<td>the magnetic moment's operator survives, its coupling does not</td>
 </tr>
 <tr>
 <td>static</td>
 <td>Proca</td>
 <td>Yukawa</td>
-<td>the retardation</td>
+<td>the time derivatives</td>
+<td>the range, $1/(2\pi\nu_m)$</td>
 </tr>
 <tr>
 <td>static</td>
 <td>Maxwell</td>
 <td>Coulomb</td>
-<td>the retardation</td>
+<td>the time derivatives</td>
+<td>the range, infinite</td>
 </tr>
 </tbody>
 </table></div>
-<p>The limits are the case tree's lower branches. Each deletes one term, and each is exact in its own regime. The
-massless limit of Proca is not the massless limit of the display: the display's massless limit sends the mass to zero
-by sending the coupling to zero, and the free layer's massless limit deletes the mass term while keeping the field.
-The distinction is the ray's, and it is why the free layer's Maxwell leaf is a leaf of the free layer and not the
-display's massless limit.</p>
+<p><strong>The massless limit of Proca is exact, and the limit of its solutions is not.</strong> The equation at $\nu_m=0$ is the
+Maxwell equation, and the density at $\nu_m=0$ is the Maxwell density: the reduction is exact. But a sequence of Proca
+solutions does not converge to a Maxwell solution, because the solution spaces have different dimensions — three
+against two — and something must happen to the third. The Stueckelberg form says what: the longitudinal mode is carried
+by a scalar that decouples as $\nu_m\to0$, so the discontinuity is in the parametrisation and not in the equation.</p>
+<p><strong>The non-relativistic limit is a truncation, and the scalar case states it cleanly.</strong> Dividing out the rest phase
+$\exp(-i\theta_{\mathrm{rst}})$ with $\theta_{\mathrm{rst}}=2\pi\nu_m r_t'$ is exact — the mass term cancels against
+the second derivative of the phase, and nothing is lost, since the phase has unit modulus. What remains still carries
+a second derivative in $r_t'$. The limit proper is the truncation of the excess,
+$\Omega=\sqrt{\nu_\Phi^{2}+\nu_m^{2}}-\nu_m=\nu_\Phi^{2}/2\nu_m+\cdots$, and the operator statement follows by
+$\nu_\Phi^{2}\to-\Delta_\Phi/(4\pi^{2})$,</p>
+<p>$$
+i\,\frac{\partial\chi}{\partial r_t'}=-\frac{1}{4\pi\nu_m}\,\Delta_\Phi\chi .
+$$</p>
+<p>Dropping $\Omega^{2}$ and lowering the order are one operation, because the order of the equation is the degree of its
+symbol in the excess.</p>
+<p><strong>The static limits are exact and the mass is their range.</strong> With the time derivatives deleted the Proca equation's
+temporal component is $(\Delta_\Phi-4\pi^{2}\nu_m^{2})A_0=0$, whose admissible solution is
+$A_0\propto e^{-2\pi\nu_m r}/r$: the range is the mass length $1/(2\pi\nu_m)$ and the exponential is the mass. At
+$\nu_m=0$ the same equation is harmonic and the solution is $1/r$. The pair of ranges is the cleanest classical
+statement of what a mass term does.</p>
+<h2 id="a-mass-can-be-topological">A Mass Can Be Topological</h2>
+<p><strong>Two ways for a mass term to exist, and the difference is the number of derivatives.</strong> A <strong>Proca</strong> mass is second
+order and scalar: a term $2\pi^{2}\nu_m^{2}\langle\tilde A_\Phi\rangle_{\natural}$ in the density, one Klein–Gordon
+factor in the propagator, and a metric needed to contract the potential with itself. A <strong>topological</strong> mass is first
+order: one derivative, one power of $\nu_m$, a Levi-Civita symbol, and no metric — which is why it survives on a
+manifold where the Proca term has nothing to contract with.</p>
+<p><strong>The parent is one system and the two masses are two eliminations of it.</strong> Lanczos's pair
+$\tilde\nabla_\Phi\tilde Q_1=2\pi\nu_m\tilde Q_2$, $\tilde\nabla_\Phi\tilde Q_2=2\pi\nu_m\tilde Q_1$ is first order,
+and its mass is the strength of the feedback: one power of $\nu_m$, one derivative, no metric. Eliminating one of the
+two fields returns the second-order equation with $4\pi^{2}\nu_m^{2}$, which is the Proca mass; keeping the pair and
+superposing it returns the Dirac equation. The two descriptions carry the same modes, and which one is "the" mass is a
+choice of variable rather than a fact about the field.</p>
+<p><strong>The three-dimensional case is the standard illustration, and it is imported.</strong> On a three-dimensional manifold the
+first-order mass term is the Chern–Simons term, and Maxwell plus Chern–Simons is the topologically massive connection
+of Deser, Jackiw and Templeton: a massive mode with one degree of freedom, of definite helicity. The Proca branch in
+the same dimension carries both helicities and two degrees of freedom. The corpus records the contrast and does not
+develop the three-dimensional theory; what it takes from it is the structural point, which is dimension-independent:
+<strong>the location of the mass in the action — a term in the density or a coefficient in a first-order system — is a
+choice of variable, and what the choice leaves behind is the field's degrees of freedom.</strong></p>
+<p><strong>What the duality does not say.</strong> It does not say the two are the same quantum theory. The measures differ, the
+determinants differ in sign, and every quantum statement about either carries that caveat. What it does say is that
+the claim "a mass is a term in an action and not a property of a field" is checkable here for the first time in the
+layer, and that it survives the check.</p>
+<h2 id="where-the-mass-comes-from-the-petiau-closure">Where the Mass Comes From: the Petiau Closure</h2>
+<p><strong>The layer's own answer is that it does not know.</strong> $\nu_m$ is an input of every equation above; the algebra is
+scale-free and fixes no value for it, and the standard-model ledger is unchanged by anything in this article. What the
+corpus does carry is a line of work in which the mass parameter is treated as a <strong>field</strong> and the equations for it are
+<strong>closed on themselves</strong>, and it belongs here because it answers the question the four equations leave open.</p>
+<p><strong>The mass as a field.</strong> Promoting the scalar $\nu_m$ to a biquaternion $\tilde m_{\mathrm{fld}}$ turns Lanczos's pair
+into $\tilde\nabla_\Phi\tilde Q_1=\tilde Q_2\tilde m_{\mathrm{fld}}^{*}$, $\tilde\nabla_\Phi\tilde
+Q_2=\tilde Q_1\tilde m_{\mathrm{fld}}$, and applying the conjugate gradient gives</p>
+<p>$$
+\Box_\Phi\tilde Q_1=\tilde Q_1\bigl(\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}\bigr),
+\qquad
+\Box_\Phi\tilde Q_2=\tilde Q_2\bigl(\tilde m_{\mathrm{fld}}^{*}\tilde m_{\mathrm{fld}}\bigr).
+$$</p>
+<p>The mass is now an operator acting on the field from the right, and the two masses of a doublet are the two
+eigenvalues of $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}$. The kind of biquaternion decides the spectrum:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\tilde m_{\mathrm{fld}}$</th>
+<th>eigenvalues</th>
+<th>the doublet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>real scalar $s e_t$</td>
+<td>$s^{2},s^{2}$</td>
+<td>degenerate</td>
+</tr>
+<tr>
+<td>Hermitian idempotent</td>
+<td>$1,0$</td>
+<td>split: one massive, one massless</td>
+</tr>
+<tr>
+<td>singular, $\langle\tilde m_{\mathrm{fld}}\rangle_{\natural}=0$</td>
+<td>$\eta,0$</td>
+<td>always one massless mode</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The closure.</strong> Petiau's step is to give the mass field an equation of its own, by adding a spin-zero field
+$\tilde Q_3$ and writing $\tilde\nabla_\Phi\tilde Q_1=\tilde Q_2\tilde Q_3$, $\tilde\nabla_\Phi\tilde
+Q_2=\tilde Q_1\tilde Q_3$, $\tilde\nabla_\Phi\tilde Q_3=\tilde Q_1\tilde Q_2$. Every field on the right is one of the
+three, so no external parameter is left — and the price is that the system is nonlinear, with products on the right.
+For a constant $\tilde Q_3$ the first two lines are Lanczos's pair exactly, and the third forbids the constancy in the
+presence of nontrivial $\tilde Q_1\tilde Q_2$: the closure is a genuine constraint and not a rewriting.</p>
+<p><strong>What the closure produces, and its status.</strong> The solutions are double-periodic rather than trigonometric, built from
+elliptic functions with a modulus $k$; at $k=0$ they are de Broglie plane waves and at $k=1$ localised solitons, so
+the modulus interpolates the two faces of wave–particle duality. The Hamiltonian is quartic in the proper mass,
+$H=C_0\mu^{4}k^{2}$, and the closure quantises the amplitude and $\mu$ — the free parameters of a linear theory become
+a discrete set. The status of each statement is kept apart: the reduction to Lanczos is algebra and is checked; the
+elliptic waves, the quartic Hamiltonian and the quantisation of $\mu$ are <strong>transcribed</strong> from Petiau through the
+review of Gsponer and Hurni and are not re-derived; Barut's leptonic formula and the moduli ratio $7.464$ are
+<strong>empirical</strong>, a fit and a numerical resemblance respectively; and no mass value is <strong>derived</strong> from $\mathbb{B}$.</p>
+<p><strong>The honest division.</strong> The algebra supplies the carrier; the quantisation of the mass is a property of a dynamics
+the carrier does not determine. That is the sharpest statement the layer can make about its own only parameter, and
+it is a negative one. The construction is developed in <a href="the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form.html">The Petiau System and the Quantisation of
+Mass</a>.</p>
+<h2 id="what-the-algebra-adds-and-what-it-only-relabels">What the Algebra Adds and What It Only Relabels</h2>
+<p><strong>The relabelling, stated first.</strong> For each equation taken alone the biquaternion form adds no prediction. The
+dispersion relation is the textbook one, the counts are the textbook counts, the currents are the textbook currents,
+and no measurement distinguishes the two writings. The four spines say so each in its own case, and this article does
+not contradict them.</p>
+<p><strong>Five things that are rearranged rather than renamed.</strong></p>
+<ol>
+<li><strong>The operator is a norm.</strong> $\Box_\Phi$ is the biquaternion norm of the gradient, and the mass shell is the same
+   norm on the wave-number element. The equation of motion and its on-shell condition are two evaluations of one
+   object, and the "mass-shell condition" is therefore not an extra equation imposed from outside.</li>
+<li><strong>The constraint is one scalar component.</strong> $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ is a
+   single number, and the Lorenz condition is $S=0$. The index-notation derivation is a divergence argument with an
+   antisymmetry; here it is the statement that a central scalar operator cannot produce a vector.</li>
+<li><strong>The field strength is the vector part of a conjugate gradient.</strong> $\tilde F$ is defined by one subtraction, and
+   the self-dual split is a property of the algebra's complex structure acting on $\mathbb{B}_V$. The purity of that
+   split is a massless property, and the mass is its measure — a statement that has no compact index form.</li>
+<li><strong>One operator, four carriers.</strong> The four equations are one family, and the family has a parent: Lanczos's pair,
+   whose descendants are Dirac by superposition, Proca by the reversal-even combination, Maxwell as Proca's massless
+   limit, and Klein–Gordon by the scalar restriction. Gürsey's classification is the general statement of the family.
+   Index notation writes four unrelated equations; the algebra writes one system and four readings of it.</li>
+<li><strong>The bookkeeping of the coefficient is visible.</strong> One power of $\nu_m$ per power of the gradient, so $2\pi\nu_m$
+   first order and $4\pi^{2}\nu_m^{2}$ second order, and the passage between them is the application of the conjugate
+   gradient. There is no second parameter and no convention to remember.</li>
+</ol>
+<p><strong>Two negative results, which are results.</strong> The second-order scalar equation does <strong>not</strong> organise itself by
+$\mathbb{B}_\Psi/\mathbb{B}_\Phi$: the sectors host two $i$-related copies of one real solution space, and the doubling
+the equation needs is elsewhere. And the Dirac pair's letters name <strong>components, not values</strong>: a reading that takes
+them for values finds only the zero solution, and the value is recovered by a right multiplication that the boxed form
+leaves implicit. Both are corrections of a natural first reading, and both are why the article states the carriers in
+a table before it states anything else.</p>
 <h2 id="five-checks">Five Checks</h2>
-<p><strong>The dispersion check.</strong> Every equation has the shell (E^2=p^{2}+m^{2}), with (m=0) for Maxwell. The check
-is the plane-wave solution.</p>
-<p><strong>The polarisation check.</strong> Proca has three, Maxwell two, Dirac four states and Klein–Gordon two branches. The counts
-are the degrees of freedom the fields carry.</p>
-<p><strong>The limit check.</strong> Each limit deletes one term and is exact in its regime. The massless, non-relativistic and static
-limits are the ones the case tree uses.</p>
-<p><strong>The gauge check.</strong> Maxwell is invariant under (A_\mu\to A_\mu+\partial_\mu\alpha); Proca is not, because the mass
-term breaks the invariance. The check is the divergence condition.</p>
-<p><strong>The biquaternion check.</strong> The three biquaternion forms reproduce the three equations, with the mass as the wave
-number (\nu_m=m). The check is the factor (4\pi^2\nu_m^2).</p>
+<p><strong>The coefficient check.</strong> $4\pi^{2}\nu_m^{2}=(2\pi\nu_m)^{2}$, and the left side is what the conjugate gradient
+returns from the right side of the first-order pair. Checked by the two-line computation in <em>One Operator, Four
+Carriers</em>; a discrepancy of $2\pi$ anywhere in the layer is a symptom of mixing the two orders.</p>
+<p><strong>The constraint check.</strong> $4\pi^{2}\nu_m^{2}S=0$ with $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$.
+At $\nu_m\neq0$ it forces $S=0$; at $\nu_m=0$ it is vacuous. Both cases are read off the same three lines, and the
+difference between "implied" and "chosen" is the value of one coefficient.</p>
+<p><strong>The shell check.</strong> $k^{2}=\omega^{2}-k_\Phi^{2}=4\pi^{2}\nu_m^{2}$, equivalently $\omega^{2}=k_\Phi^{2}+\omega_m^{2}$,
+equivalently $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2}$. At $\omega_m=0$ the locus is the light cone; at
+$\vec\nu_\Phi=0$ it is the rest frequency. One relation, four namings.</p>
+<p><strong>The carrier check.</strong> $\tilde A_\Phi\in\mathbb{B}_\Phi$ has a scalar and a vector part; $\tilde F\in\mathbb{B}_V$ has
+none of the scalar; $\tilde\Xi$ of the Dirac equation ranges over $\mathbb{B}$ and carries two components; the scalar
+ranges over $\mathbb{B}_C$ and has one coefficient. Each count in the previous section is a dimension of one of these
+four spaces or of a kernel acting on it, and none is a dimension of a different one.</p>
+<p><strong>The limit check.</strong> The massless limits are exact and change a count; the non-relativistic limits are truncations and
+change an order; the static limits are exact and change a range. No limit is quoted as exact unless a coefficient is
+set to zero.</p>
 <h2 id="summary">Summary</h2>
-<p>The free layer has four equations. Proca carries a mass and three polarisations; Maxwell is its massless limit and
-carries two; Dirac carries a mass and two chiralities; Klein–Gordon carries a mass and two branches. Each has the
-shell (E^2=p^{2}+m^{2}), and each has a massless, a non-relativistic and a static limit. The biquaternion forms
-are the same equations in the algebra's notation.</p>
+<p>The free layer's four equations are one operator on four carriers. Proca is
+$\tilde\nabla_\Phi\tilde F=4\pi^{2}\nu_m^{2}\tilde A_\Phi$ with $\tilde F$ the vector part of the conjugate gradient,
+and its divergence forces the Lorenz condition because the d'Alembertian is central and scalar and cannot produce a
+vector; Maxwell is the same equation with the mass term deleted, and the same computation becomes an identity, so the
+condition changes from a consequence into a choice of representative; the Dirac pair is the same gradient applied to a
+general element and equated, component to component, to the mass coefficient times the other component, with the mass
+off-diagonal because a left multiplication cannot cross a value; Klein–Gordon is the square, and its carrier is the one
+complex number of the centre.</p>
+<p>Three consequences are worth the article. The coefficient of the second-order equation is the square of the
+first-order one, $4\pi^{2}\nu_m^{2}=(2\pi\nu_m)^{2}$, because the second-order equation is the first with the conjugate
+gradient applied. There is one dispersion relation, $k^{2}=4\pi^{2}\nu_m^{2}$, which is the light cone with a gap whose
+size is the rest frequency, and the same $\nu_m$ sets the static range $1/(2\pi\nu_m)$ and the departure of the
+self-dual weights from purity. And the four counts — three, two, four, one — are not one list: three and two are
+dimensions of a symbol's kernel, which is three in both cases and differs only in whether one direction is a
+redundancy; four and one are dimensions of a carrier.</p>
+<p>Where the mass itself comes from the layer does not say. The mass field of Einstein and Mayer and the closed system of
+Petiau turn the parameter into an eigenvalue problem and a nonlinear dynamics, and the quantisation of the mass is then
+a property of that dynamics and not of the algebra. What the algebra supplies is the carrier, the operator and the
+family; what it does not supply is a scale.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -358,41 +614,91 @@ are the same equations in the algebra's notation.</p>
 </thead>
 <tbody>
 <tr>
-<td>$A_\mu$</td>
-<td>the vector potential</td>
+<td>$\tilde\nabla_\Phi,(\tilde\nabla_\Phi)^{\natural}$</td>
+<td>biquaternionic gradient and quaternion conjugate</td>
 </tr>
 <tr>
-<td>$F_{\mu\nu}$</td>
-<td>the field strength</td>
+<td>$\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$</td>
+<td>the d'Alembertian, the biquaternion norm of the gradient</td>
 </tr>
 <tr>
-<td>$\psi$</td>
-<td>the Dirac field</td>
+<td>$\nu_m=m$</td>
+<td>mass wave number; mass length $1/(2\pi\nu_m)$; rest frequency $\omega_m=2\pi\nu_m$</td>
 </tr>
 <tr>
-<td>$h$</td>
-<td>the scalar</td>
+<td>$\nu_t'=\omega/2\pi$</td>
+<td>frequency wave number (energy length)</td>
 </tr>
 <tr>
-<td>$m$</td>
-<td>the mass</td>
+<td>$\vec\nu_\Phi$, $\nu_\Phi$, $k_\Phi=2\pi\nu_\Phi$</td>
+<td>spatial wave number, its magnitude, and $2\pi$ times it</td>
 </tr>
 <tr>
-<td>$\nu_m$</td>
-<td>the mass wave number, $m$</td>
+<td>$\tilde\Upsilon_\Phi=i(\omega/2\pi)e_t+\vec\nu_\Phi$</td>
+<td>the wave-number element, $\in\mathbb{B}_\Phi$</td>
 </tr>
 <tr>
-<td>$\tilde\nabla_\Phi,\Box_\Phi$</td>
-<td>the biquaternion gradient and d'Alembertian</td>
+<td>$k^{2}=\omega^{2}-k_\Phi^{2}=4\pi^{2}(\nu_t'^{2}-\nu_\Phi^{2})$</td>
+<td>wave number squared in the algebra's units</td>
+</tr>
+<tr>
+<td>$\tilde A_\Phi=i a'_t\,e_t+\vec A$</td>
+<td>the four-potential, $\in\mathbb{B}_\Phi$ (anti-Hermitian)</td>
+</tr>
+<tr>
+<td>$\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}(\cdot)$</td>
+<td>the field strength, $\in\mathbb{B}_V$ (pure vector)</td>
+</tr>
+<tr>
+<td>$\tilde F=i\vec E-\vec B$, $\vec B=\mu\vec H$</td>
+<td>the field strength in field letters, $c=1$</td>
+</tr>
+<tr>
+<td>$S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$</td>
+<td>the Lorenz scalar; $S=0$ is the Lorenz condition</td>
+</tr>
+<tr>
+<td>$\tilde\Xi_R,\tilde\Xi_L$</td>
+<td>the two components of the Dirac element</td>
+</tr>
+<tr>
+<td>$\tilde\Xi=\xi e_t\in\mathbb{B}_C$</td>
+<td>the spin-zero field, one complex number</td>
+</tr>
+<tr>
+<td>$\tilde m_{\mathrm{fld}}$</td>
+<td>the Einstein–Mayer mass field, a general element</td>
+</tr>
+<tr>
+<td>$\langle\cdot\rangle_{\natural}$</td>
+<td>the biquaternion norm, $\mathrm{Sc}(\tilde Q\tilde Q^{\natural})$</td>
+</tr>
+<tr>
+<td>$\beta=k_\Phi/\omega$</td>
+<td>the mode's speed; the self-dual weights are $1\pm\beta$</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the Proca, Dirac and Klein–Gordon equations.</li>
-<li>Steven Weinberg, <em>The Quantum Theory of Fields</em>, vol. I (Cambridge University Press, 1995), for the Proca equation and the Goldstone mechanism.</li>
-<li>Matthew D. Schwartz, <em>Quantum Field Theory and the Standard Model</em> (Cambridge University Press, 2014), for the free equations and their non-relativistic limits.</li>
-<li>Alexandre Proca, “Sur la théorie ondulatoire des électrons positifs et négatifs,” <em>Journal de Physique et le Radium</em> 7 (1936), for the massive vector equation.</li>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the
+  Proca, Dirac and Klein–Gordon equations, the Lorenz condition and the counting of polarisations.</li>
+<li>Steven Weinberg, <em>The Quantum Theory of Fields</em>, vol. I (Cambridge, 1995), for the massive vector field, its
+  constraint and the Goldstone reading of the longitudinal mode.</li>
+<li>Matthew D. Schwartz, <em>Quantum Field Theory and the Standard Model</em> (Cambridge, 2014), for the free equations and
+  their non-relativistic limits.</li>
+<li>Alexandre Proca, "Sur la théorie ondulatoire des électrons positifs et négatifs," <em>Journal de Physique et le
+  Radium</em> 7 (1936) 347–353, for the original massive vector equation.</li>
+<li>C. Lanczos, "Die tensoranalytischen Beziehungen der Diracschen Gleichung," <em>Zeitschrift für Physik</em> 57 (1929)
+  447–493, for the coupled first-order system from which the four equations descend.</li>
+<li>F. Gürsey, "Applications of quaternions to field equations," PhD thesis, University of London, 1950, for the
+  classification of the scalar, vector, pseudoscalar and pseudovector equations as cases of that system.</li>
+<li>A. Einstein and W. Mayer, "Die Diracgleichung für Semivektoren," <em>Proceedings of the Royal Academy of Amsterdam</em> 36
+  (1933) 497–516, 615–619, for the mass promoted to a biquaternion.</li>
+<li>G. Petiau, "Sur les théories quantiques des champs associés à des modèles simples d'équations d'ondes non linéaires,"
+  <em>Il Nuovo Cimento</em> 40 (1965) 84–101, for the closed nonlinear system and the quartic Hamiltonian.</li>
+<li>S. Deser, R. Jackiw and S. Templeton, "Topologically massive gauge theories," <em>Annals of Physics</em> 140 (1982) 372–411,
+  for the first-order mass and the single-helicity mode.</li>
 </ul>
       </div>
     </main>
