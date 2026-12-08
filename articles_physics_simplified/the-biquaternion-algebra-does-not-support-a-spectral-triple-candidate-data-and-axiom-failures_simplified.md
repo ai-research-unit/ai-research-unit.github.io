@@ -1,4 +1,4 @@
-# __The Biquaternion Algebra Does Not Support a Spectral Triple (simplified)__
+# __The Biquaternion Algebra Does Not Support a Spectral Triple: Candidate Data and Axiom Failures (simplified)__
 
 ----> <a href="../articles_physics/the-biquaternion-algebra-does-not-support-a-spectral-triple-candidate-data-and-axiom-failures.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

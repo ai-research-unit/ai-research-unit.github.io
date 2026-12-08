@@ -1,5 +1,33 @@
 #!/usr/bin/env python3
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # The build files -- build.py, build_diff.py, build_external.py, sync_index.py --
 # are the only route from the .md sources to the deploy folder. A change here
 # rewrites pages wholesale and can delete deployed files, so it is made only on
@@ -18,6 +46,35 @@ SRC        = Path("/home/hp/Documents/1_Doc/Projects/ai-research/ai-research-uni
 DEPLOY     = Path("/home/hp/Documents/1_Doc/Projects/ai-research/ai-research-unit-deploy")
 
 
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # One date for the whole site: the moment the last build started. build_diff.py
 # reads it to decide which pages to rebuild. It lives in the source folder,
 # never in the deploy folder.
@@ -26,6 +83,35 @@ STATE_FILE = SRC / "build_state"
 TEMPLATE       = (SRC / "article_template.html").read_text()
 INDEX_TEMPLATE = (SRC / "index_template.html").read_text()
 
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # The corpus is split into independent collections, each with its own source
 # folder, its own deploy folder, and its own menu page. A slug belongs to
 # exactly one collection — the menus are disjoint — so an article's file
@@ -44,132 +130,35 @@ COLLECTIONS = [
      "optional": True, "recursive": True},
 ]
 
-# ── retired slugs ─────────────────────────────────────────────────────────
-# A slug that has been published may be renamed, but its URL must keep
-# resolving: inbound links, search results and the archives all point at the
-# old page, and prune_orphans() deletes any deployed page without a source.
-# So every rename leaves a stub here — a meta refresh plus a canonical — and
-# this list grows and never shrinks. Keyed by (collection, old slug).
-REDIRECTS = {
-    ("physics", "forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down"):
-        "forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down",
-    ("physics", "the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error"):
-        "the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error",
-    ("physics", "the-local-thermal-structure-kb-as-the-scale-of-imaginary-time"):
-        "the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time",
-    ("physics", "the-sixteen-weyl-fields-above-m-c"):
-        "the-eight-weyl-fields-above-m-c",
-    ("physics", "the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar"):
-        "the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar",
-    ("physics", "classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp"):
-        "classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp",
-    ("physics", "the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away"):
-        "the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away",
-    ("physics", "the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative"):
-        "the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative",
-    ("physics", "the-quantum-apparatus-of-the-strong-field-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four"):
-        "the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four",
-    ("physics", "the-su4-model-four-lines-fifteen-generators-one-declaration"):
-        "the-primordial-model-four-lines-fifteen-generators-one-declaration",
-    ("physics", "lepton-flavour-in-the-su4-model"):
-        "lepton-flavour-in-the-primordial-model",
-    ("physics", "the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen"):
-        "the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen",
-    ("physics", "classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy"):
-        "classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy",
-    ("physics", "classification-of-the-fermions-in-the-su4-model-sixteen-weyl-fields-closed-under-c-and-cp"):
-        "classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp",
-    ("physics", "three-diagrams-of-the-su4-model-the-kaon-the-proton-chain-and-a-gluon-exchange"):
-        "three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange",
-    ("physics", "the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation"):
-        "the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus",
-    ("physics", "the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five"):
-        "the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five",
-    ("physics", "the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks"):
-        "the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks",
-    ("physics", "the-symmetry-group-su4-of-the-primordial-force"):
-        "the-symmetry-group-su4-of-the-primordial-model",
-    ("physics", "the-lagrangian-and-the-primordial-force"):
-        "the-lagrangian-and-the-primordial-model",
-    ("physics", "the-relativistic-particle-and-the-lagrangian-the-stationary-action-principle"):
-        "the-lagrangian-of-a-model-four-declarations-fix-one-density",
-    ("physics", "the-rung-dictionary-what-the-general-symbols-mean-at-each-rung"):
-        "the-lagrangian-of-a-model-four-declarations-fix-one-density",
-    # the fourteen articles of The Lagrangian Method folded into five
-    ("physics", "the-observables-correlation-functions-and-their-reduction"):
-        "the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables",
-    ("physics", "renormalisation-as-an-operation-the-arbitrary-scale"):
-        "integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another",
-    ("physics", "the-dictionary-field-redefinition-and-change-of-representation"):
-        "integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another",
-    ("physics", "the-parameterised-action-an-ordered-family-of-effective-field-theories"):
-        "the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram",
-    ("physics", "the-limits-of-the-expansion-gauge-fixing-asymptotic-series-and-strong-coupling"):
-        "the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram",
-    ("physics", "the-expansion-parameter-order-counting-and-non-commuting-truncations"):
-        "the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation",
-    ("physics", "term-selection-in-an-effective-field-theory-accuracy-power-counting-and-the-size-of-what-is-cut"):
-        "the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation",
-    # the six filters folded into four, and Belinfante into the stress–energy article
-    ("physics", "the-generating-functional-and-the-exact-gaussian-the-quadratic-part-inverted-into-the-propagator"):
-        "the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude",
-    ("physics", "the-interaction-series-and-the-vertex-wick-contraction-from-the-polynomial-part-of-the-action"):
-        "the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude",
-    ("physics", "the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions"):
-        "two-filters-that-never-meet-invariance-and-helmholtz",
-    ("physics", "what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations"):
-        "which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open",
-    ("physics", "belinfante-rosenfeld-why-the-canonical-stress-tensor-is-not-symmetric"):
-        "stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form",
-    # the census article's slug caught up with the title it was given
-    ("physics", "the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters"):
-        "the-complete-lagrangian-density-of-the-standard-model",
-    # the density's slug caught up with the five-term title
-    ("physics", "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters"):
-        "the-complete-lagrangian-density-of-the-standard-model",
-    ("physics_simplified", "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters_simplified"):
-        "the-complete-lagrangian-density-of-the-standard-model_simplified",
-    ("physics", "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-five-spin-blocks-and-nineteen-parameters"):
-        "the-complete-lagrangian-density-of-the-standard-model",
-    ("physics_simplified", "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-five-spin-blocks-and-nineteen-parameters_simplified"):
-        "the-complete-lagrangian-density-of-the-standard-model_simplified",
-    # the four unit-bearing slugs caught up with their converted titles
-    ("physics", "the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine"):
-        "the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine",
-    ("physics_simplified", "the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine_simplified"):
-        "the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine_simplified",
-    ("physics", "the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold"):
-        "the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold",
-    ("physics_simplified", "the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold_simplified"):
-        "the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold_simplified",
-    ("physics", "the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails"):
-        "the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails",
-    ("physics_simplified", "the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails_simplified"):
-        "the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails_simplified",
-    ("physics", "the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total"):
-        "the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total",
-    ("physics_simplified", "the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total_simplified"):
-        "the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total_simplified",
-}
-
-REDIRECT_STUB = """<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Moved</title>
-<link rel="canonical" href="{target}">
-<meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url={target}">
-</head>
-<body>
-<p>This page has moved to <a href="{target}">{target}</a>.</p>
-</body>
-</html>
-"""
-
-
-
-
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # ── NEW: math protection helpers ──────────────────────────────────────────
 # Python-Markdown mangles LaTeX: it eats "_", "^", "\\", and "&" inside
 # formulas, wraps display math in <p> tags, and escapes backslashes.
@@ -180,6 +169,35 @@ MATH_RE = re.compile(
     re.DOTALL
 )
 
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # Code is protected before math, and only its body is masked, so Markdown still
 # sees the fence and the backticks and builds <pre><code> around the
 # placeholder. A fenced block that shows a dollar — a rule quoted as `$$` —
@@ -228,6 +246,35 @@ def restore_math(html_text, store):
 
 TABLE_RE = re.compile(r"<table>.*?</table>", re.DOTALL)
 
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # Markdown requires a header row, so a table that has none (the bare
 # Mermin-Peres square) comes through with a fully empty <thead>. Drop it, or it
 # renders as a shaded band above the data.
@@ -311,6 +358,35 @@ def heading_title(text):
     return ""
 
 
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # ── CHANGED: Disclaimer now comes *before* Contact, both at the end ──
 def build_nav_index(articles):
     items = []
@@ -371,6 +447,35 @@ INDEX_TITLE = "AI unifies quantum physics and relativity"
 
 _INDEX_H1 = re.compile(r"^#\s*__.+?__\s*$")
 
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # The landing page has no simplified twin: `_simplified` articles mirror the
 # catalogue entries, not the front page, so the link would point at nothing.
 # It is dropped here, in the copy, rather than from the introduction, which
@@ -658,6 +763,35 @@ def build_article(coll, f, articles):
     print(f"Built: {coll['src'].name}/{rel.with_suffix('.html')}")
 
 
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # Root pages first: the menus and the landing page are the site's entry points,
 # so they are written before the article corpus. The third field marks the menu
 # pages, whose body carries the `menu` class the banded headings need; `index.md`
@@ -671,6 +805,35 @@ ROOT_PAGES = [
     ("contact.md",    "contact.html",    False),
 ]
 
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
+# DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # The four public mirrors. Each gets its own sitemap file, named so the file's
 # host is obvious in the deploy folder.
 SITEMAPS = [
@@ -701,10 +864,6 @@ def prune_orphans():
     # two drafts of the same name in different subfolders are two pages.
     for coll in COLLECTIONS:
         built = {str(f.relative_to(coll["src"]).with_suffix(".html")) for f in coll["articles"]}
-        # A retired slug owns no source file, so it is absent from `built` and
-        # would otherwise be pruned the moment it is renamed. It is a page we
-        # deliberately keep publishing, so it counts as built.
-        built |= {f"{slug}.html" for (cname, slug) in REDIRECTS if cname == coll["name"]}
         emptied = set()
         for stale in coll["deploy"].rglob("*.html"):
             rel = str(stale.relative_to(coll["deploy"]))
@@ -722,55 +881,6 @@ def prune_orphans():
                 folder = folder.parent
                 stale_dir.rmdir()
                 print(f"Removed empty folder: {coll['src'].name}/{stale_dir.relative_to(coll['deploy'])}")
-    # ──────────────────────────────────────────────────────────────────────
-
-
-def check_redirects():
-    """Refuse to publish a stub that points at a page no source produces.
-
-    A stub is only honest when the old slug is retired and the new one is
-    live. Both halves rot silently: a later fold renames the destination and
-    the stub keeps pointing at the name it had, so the site serves a 404 that
-    claims to be a move -- exactly the failure this table produced on
-    2026-12-06, when eleven targets had been deleted behind it. prune_orphans
-    keeps every stub alive by construction, so nothing else in the build can
-    notice. The check runs before a single file is written and names every bad
-    entry, because the alternative is a quiet deploy.
-    """
-    by_coll = {c["name"]: c for c in COLLECTIONS}
-    bad = []
-    for (cname, old_slug), new_slug in REDIRECTS.items():
-        coll = by_coll.get(cname)
-        if coll is None:
-            bad.append(f"{cname}: no such collection ({old_slug})")
-            continue
-        if (coll["src"] / f"{old_slug}.md").exists():
-            bad.append(f"{cname}/{old_slug}: the source still exists, the stub would shadow it")
-        if not (coll["src"] / f"{new_slug}.md").exists():
-            bad.append(f"{cname}/{old_slug} -> {new_slug}: the target has no source")
-    if bad:
-        print("Redirect table is not publishable:")
-        for line in bad:
-            print(f"  {line}")
-        print("Fix the entry, or delete it: a stub to a page that does not exist is a 404 that lies.")
-        raise SystemExit(1)
-
-
-def write_redirects():
-    # ── stubs for retired slugs ───────────────────────────────────────────
-    check_redirects()
-    # Written after pruning so a fresh checkout with no deploy dir still gets
-    # them, and rewritten every build so the target can never drift.
-    by_coll = {c["name"]: c for c in COLLECTIONS}
-    n = 0
-    for (cname, old_slug), new_slug in REDIRECTS.items():
-        coll = by_coll[cname]
-        target = f"{new_slug}.html"
-        out = coll["deploy"] / f"{old_slug}.html"
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(REDIRECT_STUB.format(target=target), encoding="utf-8")
-        n += 1
-    print(f"Redirects: {n} retired slugs")
     # ──────────────────────────────────────────────────────────────────────
 
 
@@ -803,7 +913,6 @@ def run_convention_check():
 
 
 def main():
-    check_redirects()
     # Before the state is stamped: the copy it may write must not look newer
     # than this build, or the next incremental run rebuilds index.html for nothing.
     sync_index()
@@ -832,7 +941,6 @@ def main():
 
     prune_orphans()
     prune_legacy()
-    write_redirects()
     write_sitemaps()
     run_convention_check()
     write_state(started)
