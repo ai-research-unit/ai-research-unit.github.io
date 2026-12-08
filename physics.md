@@ -5898,8 +5898,8 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html">The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon</a>
 <!-- the four free equations and their one mass: Proca with the divergence condition and three polarisations; Maxwell as the massless limit with two; Dirac with the two chiralities and the Weyl split; Klein–Gordon with the two branches; the biquaternion forms; the shells $k^2=m^2$, $k^2=0$ and $\gamma p=m$; and the massless, non-relativistic and static limits tabled with the term each deletes. -->
 
-<a href="articles_physics/the-dirac-equation-in-biquaternionic-form.html">The Dirac Equation in Biquaternionic Form</a>
-<!-- the equation derived and not quoted: the gradient and its conjugate, the two readings of the letters and why the factor reading is the one with solutions; the mass as a right multiplier; the massless member's identity with the Maxwell kernel; parity and the pairing; the letters not defined by idempotents; the approaches the equation does not need; the older display kept in its tagged section. -->
+<a href="articles_physics/the-free-dirac-equation-in-biquaternionic-form.html">The Free Dirac Equation in Biquaternionic Form</a>
+<!-- the free equation derived and not quoted, with the potentials left to their own articles: the gradient and its conjugate, the two readings of the letters and why the factor reading is the one with solutions; the mass as a right multiplier; the massless member's identity with the Maxwell kernel; parity and the pairing; the letters not defined by idempotents; the approaches the equation does not need; the older display kept in its tagged section. -->
 
 ### The Solutions
 

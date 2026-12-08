@@ -41,7 +41,7 @@ gives the canonical pion kinetic term $\tfrac12\sum_{\imath\in\{x,y,z\}}\big((\p
 - Companion article *Chiral Fermions in the Biquaternion Framework*, for the chiral obstruction and the matter representation.
 - Companion article *The Proton in Biquaternionic Form*, for the nucleon couplings that the Goldberger–Treiman relation relates to $f_\pi$.
 - Companion article *The Neutron in Biquaternionic Form*, for the same couplings in the neutral channel.
-- Companion article *The Dirac Equation in Biquaternionic Form*, for the fermion context of the axial current.
+- Companion article *The Free Dirac Equation in Biquaternionic Form*, for the fermion context of the axial current.
 
 ## Chiral Symmetry and Its Breaking
 

@@ -19,7 +19,7 @@ The third is that at $\nu_m=0$ the two lines of the pair decouple, and every non
 
 ## The Equation and the Field
 
-The equation is the chiral pair of *The Dirac Equation in Biquaternionic Form*,
+The equation is the chiral pair of *The Free Dirac Equation in Biquaternionic Form*,
 
 $$
 \boxed{\;
@@ -426,7 +426,7 @@ The letters $L$ and $R$ are the pair's two components and are fixed by the equat
 
 ## Further Reading
 
-- *The Dirac Equation in Biquaternionic Form*, for the chiral pair, the one-sided and two-sided forms, and the argument that the pair's letters name two components and not two values. This article takes the equation from there and adds no term to it.
+- *The Free Dirac Equation in Biquaternionic Form*, for the chiral pair, the one-sided and two-sided forms, and the argument that the pair's letters name two components and not two values. This article takes the equation from there and adds no term to it.
 - *The Dirac Equation in Biquaternionic Polar Variables*, for the word whose domain this article leaves, and for the two families of fields on the cone, the parts of definite value and the one-sided plane waves.
 - *The Meaning of N Regularity and Degeneracy*, for the cone, its two strata, its two sectors, and the component forms of $\Sigma_{01}$ and $\Sigma_{00}$ that this article restates.
 - *Operator Chirality on the Biquaternion Algebra*, for the operator label, for the decomposition by a declared scalar-free unit, and for the list of objects that are offered as a home for chirality and are not one.

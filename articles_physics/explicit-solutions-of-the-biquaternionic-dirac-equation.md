@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** *The Dirac Equation in Biquaternionic Form* states the equation, its two components and the value of an element, and derives the Klein–Gordon equation for each half. It solves nothing. This article solves it: plane waves in the massless and in the massive case, the completion that turns harmonic scalars into solutions, the spherical and cylindrical families that follow from it, and the reading of the field itself as the gradient of a scalar potential, with its shifted operator, its nullness on the shifted cone and the constrained shift of the potential that leaves the field unchanged.
+**The question.** *The Free Dirac Equation in Biquaternionic Form* states the equation, its two components and the value of an element, and derives the Klein–Gordon equation for each half. It solves nothing. This article solves it: plane waves in the massless and in the massive case, the completion that turns harmonic scalars into solutions, the spherical and cylindrical families that follow from it, and the reading of the field itself as the gradient of a scalar potential, with its shifted operator, its nullness on the shifted cone and the constrained shift of the potential that leaves the field unchanged.
 
 **What is used.** The boxed pair of that article,
 
@@ -78,7 +78,7 @@ so a nonzero solution requires the **mass-shell condition**
 $$\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2},
 $$
 
-i.e., $-\nu_t^{\prime\,2} + \|\vec\nu_\Phi\|^2 = -\nu_m^{2}$, which is the standard mass-shell relation $\nu_t^{\prime\,2} = \|\vec\nu_\Phi\|^2 + \nu_m^{2}$ (with $2\pi\nu_t^{\prime}=\omega$ and $E=\frac{1}{2\pi}\,2\pi\nu_t^{\prime}$). This is the biquaternion form of the standard relativistic energy-momentum relation $E^2 = \vec p^{2} +m^{2}$ (with $\vec p =h\,\vec\nu_\Phi$), the same shell as the four-momentum kinematics of *The Dirac Equation in Biquaternionic Form*. The two signs of $\nu_t^{\prime}$ are the two frequency branches — the particle and the antiparticle — and with the two spin states they give the four solutions that the field carries.
+i.e., $-\nu_t^{\prime\,2} + \|\vec\nu_\Phi\|^2 = -\nu_m^{2}$, which is the standard mass-shell relation $\nu_t^{\prime\,2} = \|\vec\nu_\Phi\|^2 + \nu_m^{2}$ (with $2\pi\nu_t^{\prime}=\omega$ and $E=\frac{1}{2\pi}\,2\pi\nu_t^{\prime}$). This is the biquaternion form of the standard relativistic energy-momentum relation $E^2 = \vec p^{2} +m^{2}$ (with $\vec p =h\,\vec\nu_\Phi$), the same shell as the four-momentum kinematics of *The Free Dirac Equation in Biquaternionic Form*. The two signs of $\nu_t^{\prime}$ are the two frequency branches — the particle and the antiparticle — and with the two spin states they give the four solutions that the field carries.
 
 ## The Field as the Gradient of a Scalar Potential
 
@@ -168,7 +168,7 @@ Cylindrical solutions are similarly constructed from cylindrical harmonics by th
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}$ | The biquaternion algebra, $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ |
-| $\tilde{Ξ}$, $\tilde{Ξ}_{L,R}$ | The field and its two components, as in *The Dirac Equation in Biquaternionic Form* |
+| $\tilde{Ξ}$, $\tilde{Ξ}_{L,R}$ | The field and its two components, as in *The Free Dirac Equation in Biquaternionic Form* |
 | $\tilde\Upsilon_\Phi=i \nu_t^{\prime}e_t+\vec\nu_\Phi=\tilde P_\Phi$ | The wave biquaternion; $2\pi\nu_t^{\prime}=\omega$ |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ | The four-position biquaternion |
 | $\nu_m=m$ | The mass wave number, the coefficient of the mass term |
@@ -181,7 +181,7 @@ Cylindrical solutions are similarly constructed from cylindrical harmonics by th
 
 ## Further Reading
 
-- [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html), for the chiral pair, the value of an element and the two-sided dictionary that these solutions obey.
+- [The Free Dirac Equation in Biquaternionic Form](the-free-dirac-equation-in-biquaternionic-form.html), for the chiral pair, the value of an element and the two-sided dictionary that these solutions obey.
 - [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), for $\nu_m$, $\nu_{\Phi}$ and $\nu_t^{\prime}$ and the unit argument that fixes the coefficient of the mass term.
 - [The Biquaternion D'Alembertian and Its Green's Functions](the-biquaternion-dalembertian-and-its-greens-functions.html), for the shifted operator $\tilde\nabla_\Phi+\kappa$ and its symbol.
 - *Klein–Gordon from the Dirac Square in Biquaternionic Form*, for the consistency condition that makes the two halves of the massive pair one field.

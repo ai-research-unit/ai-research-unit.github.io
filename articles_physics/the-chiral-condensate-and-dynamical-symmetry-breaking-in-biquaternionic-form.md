@@ -111,7 +111,7 @@ the four factors of $i$ multiplying to $i^{4}=+1$. The composite is $-R_{\vec e_
 The framework results used here are those of the companion articles:
 
 - Companion article *Chiral Fermions in the Biquaternion Framework*, for the chiral classification and the two parts named by the subscript.
-- Companion article *The Dirac Equation in Biquaternionic Form*, for the massless equation, its chiral solutions and the fermion bilinears.
+- Companion article *The Free Dirac Equation in Biquaternionic Form*, for the massless equation, its chiral solutions and the fermion bilinears.
 - Companion article *Noether's Theorem in Biquaternionic Form*, for the axial current and its conservation law.
 - Companion article *Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form*, for the separation of the linear chiral pair from the real structure $\flat$.
 - Companion article *Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated*, for the status of the strong group and the strong dynamics that a condensate requires.

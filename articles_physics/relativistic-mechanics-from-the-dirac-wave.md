@@ -15,7 +15,7 @@ The parameter is the companion's. With $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{
 
 What this is not. It is not the $\beta\ll1$ limit of *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*, which subtracts the rest phase and yields a non-relativistic wave; this yields a relativistic flow. The two compose, as §*Where the Two Limits Meet* says.
 
-What is not new. The chiral pair is *The Dirac Equation in Biquaternionic Form*; the criterion, the companion *The Non-Quantum Limit of the Biquaternion Model*. Added here: the eikonal of the coupled pair, its gradient as the Lorentz force, and the observation that the leading eikonal is central and so cannot see a spinor.
+What is not new. The chiral pair is *The Free Dirac Equation in Biquaternionic Form*; the criterion, the companion *The Non-Quantum Limit of the Biquaternion Model*. Added here: the eikonal of the coupled pair, its gradient as the Lorentz force, and the observation that the leading eikonal is central and so cannot see a spinor.
 
 ## The Wave and the Expansion
 

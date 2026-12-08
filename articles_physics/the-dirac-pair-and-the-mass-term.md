@@ -99,7 +99,7 @@ The converse is the reason a *single* Weyl spinor cannot have a Dirac mass: ther
 
 The mass is the term that converts one chirality into the other: an equation for one half carries the other half on its right-hand side, and the coefficient is the same in both lines. The two halves decouple exactly when that coefficient vanishes, which is the massless case.
 
-The two first-order lines that express this, with the gradient acting on each half and the mass multiplying the other, are written in *The Dirac Equation in Biquaternionic Form*, where the coefficient is fixed. This article states the pairing, which is algebraic, and leaves the equation, which is dynamics, to the free layer.
+The two first-order lines that express this, with the gradient acting on each half and the mass multiplying the other, are written in *The Free Dirac Equation in Biquaternionic Form*, where the coefficient is fixed. This article states the pairing, which is algebraic, and leaves the equation, which is dynamics, to the free layer.
 
 ### The Mass as a Coefficient
 

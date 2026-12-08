@@ -327,7 +327,7 @@ The rule of the series is that a coefficient of a differential operator is an in
 | the temporal phase of a plane wave | $\nu_t^{\prime}$ | the energy |
 | the plane-wave exponent | $2\pi\,\mathrm{S}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})$ | the three together |
 
-The identity behind the middle rows. The harmonic parameter of *The Dirac Equation in Biquaternionic Form* is
+The identity behind the middle rows. The harmonic parameter of *The Free Dirac Equation in Biquaternionic Form* is
 
 $$
 \alpha = -\left(i\,\nu_t^{\prime}\,\vec e_x + \nu_m\,\vec e_y\right),

@@ -28,7 +28,7 @@ The article is organised as follows. The gradient and the d'Alembertian are esta
 - Companion article *Algebra and Element Conventions*, for the series d'Alembertian, the metric (its three levels are ruled on in *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*), and the d'Alembertian convention.
 - Companion article *Exercise: The Retarded Potentials and the Green's Function*, for the retarded kernel and boundary condition specialised to the electromagnetic potential.
 - Companion article *The Klein–Gordon Equation in Biquaternionic Form*, for the second-order equation the operator carries.
-- Companion article *The Dirac Equation in Biquaternionic Form*, for the first-order equation built from the gradient and the spinor on which it acts.
+- Companion article *The Free Dirac Equation in Biquaternionic Form*, for the first-order equation built from the gradient and the spinor on which it acts.
 - Companion article *Bispinor Fields and the Fundamental Solution of the Generalized Maxwell–Dirac Equation*, for the solution theory of the shifted operator: its fundamental solution on the light cone, the general solution of the inhomogeneous equation, the harmonic bispinors, and the class in which the homogeneous equation has only the trivial solution.
 - Companion article *Matrix Representations Conventions*, §*The Clifford Structure*, for the reversal and the pairing formula used in the kernel identities.
 - Companion article *Interpretation of the Wick Rotation in the Biquaternion Universe*, for the rotation relating the causal and invariant kernels.
@@ -302,7 +302,7 @@ $$
 $$
 in contrast with $G_{\Box,\Phi}$. The scalar kernel may be moved through any algebraic factor; the first-order kernel may not, and its order relative to a field is part of the equation.
 
-**The massless first-order equation is the conjugation-invariant one.** The homogeneous first-order equation $\tilde\nabla_\Phi\tilde{Ξ} = 0$ is the massless Dirac equation on the spinor module and the source-free Maxwell equation on the field strength, and its kernel theory is the theory of the functions annihilated by $(\tilde\nabla_\Phi)^{\natural}$. The massive first-order operator requires the chirality-off-diagonal mass term of the companion *The Dirac Equation in Biquaternionic Form* and is treated in the spin-$1/2$ articles; the massless kernel above is the common structure those articles specialise.
+**The massless first-order equation is the conjugation-invariant one.** The homogeneous first-order equation $\tilde\nabla_\Phi\tilde{Ξ} = 0$ is the massless Dirac equation on the spinor module and the source-free Maxwell equation on the field strength, and its kernel theory is the theory of the functions annihilated by $(\tilde\nabla_\Phi)^{\natural}$. The massive first-order operator requires the chirality-off-diagonal mass term of the companion *The Free Dirac Equation in Biquaternionic Form* and is treated in the spin-$1/2$ articles; the massless kernel above is the common structure those articles specialise.
 
 ## The Shifted Gradient and the Generalized Maxwell–Dirac Equation
 

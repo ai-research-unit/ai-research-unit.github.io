@@ -99,7 +99,7 @@ The Dirac equation's operator, pair, mass-term shape, solutions and minimal coup
 
 ## Further Reading
 
-- *The Dirac Equation in Biquaternionic Form* — the equation derived, with the operator, the pair and the mass term.
+- *The Free Dirac Equation in Biquaternionic Form* — the equation derived, with the operator, the pair and the mass term.
 - *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit* — the dispersion, the spin sums, the normalisation and the Pauli limit.
 - *The Electron in Biquaternionic Form* — the same accounting for the particle, with the derived, represented and outside columns.
 - *The Classical Origin of $g=2$ in Biquaternionic Form* — the convective theorem and the algebraic factor two.

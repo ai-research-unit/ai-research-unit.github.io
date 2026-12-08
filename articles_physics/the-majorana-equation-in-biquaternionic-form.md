@@ -144,7 +144,7 @@ so $e^{i\theta_{\mathrm{cen}}}\tilde{Ξ}$ lies in the fixed space only when $\th
 
 ## Solutions and the Counting of States
 
-**A single plane wave is never a solution.** The corpus's ansatz is $\tilde{Ξ}=\tilde{Ξ}_{0}\exp(i\theta_{\mathrm{cen}})$ with $\theta_{\mathrm{cen}}=\mathrm{Sc}(\tilde P_{\Phi}\tilde Q^{\natural})$ and $\tilde P_{\Phi}=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$ (*The Dirac Equation in Biquaternionic Form*). On it the derivative of the display is the left multiplication by the element $\nu_t^{\prime}e_t+i\vec\nu_\Phi$, and the coefficient conjugation conjugates the phase, so the two sides of an antilinear equation carry $\exp(+i\theta_{\mathrm{cen}})$ and $\exp(-i\theta_{\mathrm{cen}})$ and cannot match. The solutions are therefore two-frequency superpositions,
+**A single plane wave is never a solution.** The corpus's ansatz is $\tilde{Ξ}=\tilde{Ξ}_{0}\exp(i\theta_{\mathrm{cen}})$ with $\theta_{\mathrm{cen}}=\mathrm{Sc}(\tilde P_{\Phi}\tilde Q^{\natural})$ and $\tilde P_{\Phi}=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$ (*The Free Dirac Equation in Biquaternionic Form*). On it the derivative of the display is the left multiplication by the element $\nu_t^{\prime}e_t+i\vec\nu_\Phi$, and the coefficient conjugation conjugates the phase, so the two sides of an antilinear equation carry $\exp(+i\theta_{\mathrm{cen}})$ and $\exp(-i\theta_{\mathrm{cen}})$ and cannot match. The solutions are therefore two-frequency superpositions,
 
 Here $\theta_{\mathrm{cen}}$ is the central phase: it is the argument of a unit complex number, so it is real.
 

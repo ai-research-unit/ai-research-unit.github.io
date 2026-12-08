@@ -826,8 +826,8 @@
 <a href="articles_physics_simplified/particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order_simplified.html">Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order (simplified)</a>
 <!-- the three carriers and the criterion of cost; the real vector part as the seat of the algebra's non-commutativity, with the commutator closing on it and the product failing, and its adjoint rotation of weights $+1$, $0$, $-1$; the ideal as a frame, irreducible, four real dimensions, and moved by conjugation to a distinct ideal; the centre as the commutant, fixed pointwise; **And before the order: spin is the Casimir label with the arrow as a coherent-state shadow — $\hbar s$ against $\hbar\sqrt{s(s+1)}$, ratios $0.577$, $0.707$, $0.816$ at $s=\tfrac12,1,2$, faithful only as $s\gg1$; and two lists rather than one because $1+2+3=6>4$** then the same order read on the particles, bosons on the vector part, fermions on the ideal, scalars as an invariant or a rotor, with the third polarization, the count $4=4$ and the graviton's symmetric square; and the limits, including the menu's $67$, $115$, $78$ and $15$ entries. **And the count of carriers, which is the order's other half: $V$ is one, the centre is one, the ideal is a sphere of frames — what costs nothing is unique, what costs a frame comes in copies, so a spin-one field needs no axis and a spinor does** -->
 
-<a href="articles_physics_simplified/the-dirac-equation-in-biquaternionic-form_simplified.html">The Dirac Equation in Biquaternionic Form (simplified)</a>
-<!-- the equation without matrices: the gradient, the pair, the mass as the one right multiplier, the two readings of the letters, and the older display kept apart. -->
+<a href="articles_physics_simplified/the-free-dirac-equation-in-biquaternionic-form_simplified.html">The Free Dirac Equation in Biquaternionic Form (simplified)</a>
+<!-- the free equation without matrices, with the potentials left to their own articles: the gradient, the pair, the mass as the one right multiplier, the two readings of the letters, and the older display kept apart. -->
 
 ### The Solutions
 

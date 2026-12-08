@@ -1,6 +1,6 @@
-# __The Dirac Equation in Biquaternionic Form (simplified)__
+# __The Free Dirac Equation in Biquaternionic Form (simplified)__
 
-----> <a href="../articles_physics/the-dirac-equation-in-biquaternionic-form.html">Full version of this article</a>
+----> <a href="../articles_physics/the-free-dirac-equation-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** In the biquaternion algebra the Dirac equation needs no matrices: the field is one element $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ of $\mathbb{B}$, the operator is the element $\tilde\nabla_\Phi$ multiplying it on the left, and the mass is the single central coefficient tying the two parts together in the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$.

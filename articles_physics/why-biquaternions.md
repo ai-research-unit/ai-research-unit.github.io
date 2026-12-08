@@ -192,7 +192,7 @@ $$
 (\tilde\nabla_{\Phi})^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R},
 $$
 
-as the corpus writes it (The Dirac Equation in Biquaternionic Form). The derivative multiplies on the left, and a product takes the value — the side — of its right factor, so a left multiplier keeps the value of what it multiplies. The derivative therefore cannot carry one part of the field into the other, and read as two equations for two independent fields the pair forces both to vanish. The catalogue records the reason as obstruction O22: multiplication is chirality-blind ([What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html)).
+as the corpus writes it (The Free Dirac Equation in Biquaternionic Form). The derivative multiplies on the left, and a product takes the value — the side — of its right factor, so a left multiplier keeps the value of what it multiplies. The derivative therefore cannot carry one part of the field into the other, and read as two equations for two independent fields the pair forces both to vanish. The catalogue records the reason as obstruction O22: multiplication is chirality-blind ([What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html)).
 
 The pair is a factorisation of one equation, and the Dirac article draws the consequence. In momentum space the second part is the first multiplied on the left, $\tilde\Xi_{L}=(i/\nu_m)\tilde\Upsilon_{\Phi}\tilde\Xi_{R}$, and the product of the operator with its conjugate returns the wave operator. The two letters name the two factors of one equation.
 

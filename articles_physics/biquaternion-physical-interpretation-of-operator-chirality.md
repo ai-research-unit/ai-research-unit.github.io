@@ -28,7 +28,7 @@ The order of the article. §*Operator Chirality in One Page* gives the definitio
 | The list of eleven objects the notion does not need, the basis operator among them | same |
 | The swap $\sigma(L_aR_b)=L_bR_a$ and the conjugation $\mathsf C\,L(a^{\natural})\,\mathsf C=R(a)$ | same |
 | The basis operators as a basis, the coefficient matrix and the length | [$M_4(\mathbb{C})$ Axis-Free Representation : Operators](../articles_maths/m4c-axis-free-representation-operators.html) |
-| The free field equation of a massive field, in its one-sided pair and its two-sided variant | The Dirac Equation in Biquaternionic Form |
+| The free field equation of a massive field, in its one-sided pair and its two-sided variant | The Free Dirac Equation in Biquaternionic Form |
 | The mass as a breaking: a right multiplication by an element that anticommutes with $u$, not a left multiplication | [What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html) |
 | The two statements kept apart: the mass shell belongs to the gradient equation, the chirality to the right multiplication | [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) |
 | The two forms of the equation on the algebra, and the statement that the pair needs no carrier beyond the algebra | [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html) |

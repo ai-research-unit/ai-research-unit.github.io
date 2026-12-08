@@ -22,7 +22,7 @@ The framework results used here are those of the companion articles:
 - Companion article *The Neutrino and Majorana Fermions in Biquaternionic Form*, for the lepton mixing that parallels the quark mixing.
 - Companion article *Chiral Fermions in the Biquaternion Framework*, for the label $L$ and the mass selection rule.
 - Companion article *The Spinor Module in Biquaternionic Form and Its Lorentz Action*, for the field as an element of the algebra and for the generation factor.
-- Companion article *The Dirac Equation in Biquaternionic Form*, for the free field in its two forms — the one-sided chiral pair and the two-sided operator equation — and for its mass terms and bilinears.
+- Companion article *The Free Dirac Equation in Biquaternionic Form*, for the free field in its two forms — the one-sided chiral pair and the two-sided operator equation — and for its mass terms and bilinears.
 
 ## The CKM Matrix as a Flavour-Factor Operator
 

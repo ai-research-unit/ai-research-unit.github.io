@@ -19,7 +19,7 @@ Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The framework carries two equations called the Dirac equation, and they must not be read as one. The pair displayed above is the first: it is the definition. The gradient acts by left multiplication, the field is the element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, and the mass is the off-diagonal pairing of the two parts named by the subscript, $L$ and $R$ (*Special Element Conventions*, §*The Chirality Convention*).
 
-The second is the **two-sided** form of *The Dirac Equation in Biquaternionic Form*, a single equation on $\mathbb{B}$,
+The second is the **two-sided** form of *The Free Dirac Equation in Biquaternionic Form*, a single equation on $\mathbb{B}$,
 
 $$
 \mathcal{N}F=\Big(i\frac{\partial}{\partial r'_t}+D_3\Big)F-2\pi\nu_mi\,\overline{F}\,\vec e_z=0,
@@ -439,7 +439,7 @@ and the prescription is a deformation of the mass-shell scalar. The added term $
 | $\tilde\nabla_\Phi$ | Biquaternionic gradient (*Operator and Calculus Conventions*); $Q_t$ is the time coordinate, $i r'_t$ on $\mathbb{B}_{\Phi}$ |
 | $\Box_\Phi$ | The d'Alembertian, the gradient squared through its conjugate (*Operator and Calculus Conventions*) |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | The pair, as two first-order lines; each line composed with its partner is $\Box_\Phi$ |
-| $\mathcal{N}=-(\tilde\nabla_\Phi)^{\natural}-2\pi\nu_mi\,\overline{\,\cdot}\,\vec e_z$ | Two-sided Dirac operator of *The Dirac Equation in Biquaternionic Form* |
+| $\mathcal{N}=-(\tilde\nabla_\Phi)^{\natural}-2\pi\nu_mi\,\overline{\,\cdot}\,\vec e_z$ | Two-sided Dirac operator of *The Free Dirac Equation in Biquaternionic Form* |
 | $D_3$ | Its spatial part, defined in that article |
 | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | The biquaternion Dirac field, an element of $\mathbb{B}$, split into the two parts named by the subscript |
 | $\tilde{Ξ}^*$, $\tilde{Ξ}^*i\vec e_x$ | The Hermitian conjugate of the field, and the adjoint it forms with the fixed timelike basis operator |

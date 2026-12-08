@@ -63,7 +63,7 @@ The first and the sixth rows own the section. The first defines the operator and
 
 **The characteristic set.** The symbol of the gradient is $S(\xi)=\sum_{\imath}\xi_{\imath}\mathsf M_2(e_{\imath})$, and $\det S(\xi)=\sum_{\imath}\xi_{\imath}^{2}=N(\xi)$. The characteristic set is the zero-divisor cone, so the operator is elliptic at a real covector exactly when the covector is not null.
 
-**The root.** $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ has no first-order root by left multiplication alone. The root exists in the operator algebra of the regular module, $\mathsf D^{2}=\Box_\Phi I$, and a shift by the pseudoscalar gives $\mathsf D_{\imath}=\mathsf D+c\gamma_5$ with $c^{2}=-\eta$ and $\det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2}$.
+**The root.** $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ has no first-order root by left multiplication alone. The root exists in the operator algebra of the regular module, $\mathsf D^{2}=\Box_\Phi I$, and a shift by the pseudoscalar gives $\mathsf D_{\imath}=\mathsf D+\varkappa\gamma_5$ with $\varkappa^{2}=-\eta$ and $\det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2}$.
 
 **The regular field.** $\tilde\nabla_\Phi\tilde\Xi=0$ is four equations in the four components. Left and right regularity differ only in the sign of the curl term. Every regular field is harmonic, hence real-analytic, and satisfies the mean value property.
 
@@ -146,15 +146,15 @@ satisfy the Clifford relation. The resulting operator $\mathsf D$ is two-sided, 
 The shift, and the mass. A parameter is introduced by adding the pseudoscalar,
 
 $$
-\mathsf D_{\imath}=\mathsf D+c\gamma_5,\qquad c^{2}=-\eta,\qquad
+\mathsf D_{\imath}=\mathsf D+\varkappa\gamma_5,\qquad \varkappa^{2}=-\eta,\qquad
 \det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2},
 $$
 
-and the equation $\mathsf D_{\imath}Ξ_{\mathrm{wfn}}=0$ has the chiral form: two first-order equations in two components, each coupling one chiral half to the other through the constant $c$. The scalar shift and the factorisation $(\mathsf D-\kappa)(\mathsf D+\kappa)=\Box_\Phi-\kappa^{2}$ give the same statement with a real parameter.
+and the equation $\mathsf D_{\imath}Ξ_{\mathrm{wfn}}=0$ has the chiral form: two first-order equations in two components, each coupling one chiral half to the other through the constant $\varkappa$. The scalar shift and the factorisation $(\mathsf D-\kappa)(\mathsf D+\kappa)=\Box_\Phi-\kappa^{2}$ give the same statement with a real parameter.
 
 **The reading.** The root is the propagation. A second-order wave equation says that a disturbance propagates at a speed fixed by the symbol; a first-order root says the same thing as a transport, with the two chiralities transported independently and the shift coupling them. The two halves are the two minimal left ideals $S_{\pm}$, and the coupling constant is the shift, so the algebra states in one place why a massless field has two decoupled chiral halves and a massive one has two coupled halves. The corpus's Dirac equation has exactly this structure, and its mass term is the one place where the field is multiplied on the right rather than on the left: the derivative acts on one side, the mass on the other, and the algebra's two-sidedness is what makes a mass term possible at all.
 
-What the reading does not say. It does not identify $c$ with a mass, and it does not supply the constant that relates the shift to an energy. The root's parameter is a parameter of an operator; the identification of the root's parameter with a mass is an input of the corpus and is recorded as imported, not derived.
+What the reading does not say. It does not identify $\varkappa$ with a mass, and it does not supply the constant that relates the shift to an energy. The root's parameter is a parameter of an operator; the identification of the root's parameter with a mass is an input of the corpus and is recorded as imported, not derived.
 
 ## The Regular Field
 
@@ -375,7 +375,7 @@ with the parity-matched lattice $\ker\exp\cap\mathbb{C}[\tilde Q]=\{\pi im\,e_t+
 
 ### III.1.c — The Root Is the Propagation
 
-**The object.** A first-order operator $\mathsf D$ with $\mathsf D^{2}=\Box_\Phi I$, and its shifted form $\mathsf D_{\imath}=\mathsf D+c\gamma_5$ with $\det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2}$.
+**The object.** A first-order operator $\mathsf D$ with $\mathsf D^{2}=\Box_\Phi I$, and its shifted form $\mathsf D_{\imath}=\mathsf D+\varkappa\gamma_5$ with $\det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2}$.
 
 **The warrant.** No root exists by left multiplication alone, because a minimal left ideal has complex dimension two and the Clifford relation needs four. The root exists in the operator algebra of the regular module, built from the two ideals, the exchange $u$ and the grading $G$, and its shifted form has the chiral rows $D_+Ξ_{\mathrm{wfn},+}=cΞ_{\mathrm{wfn},-}$ and $D_-Ξ_{\mathrm{wfn},-}=-cΞ_{\mathrm{wfn},+}$.
 
@@ -517,7 +517,7 @@ The elementary functions are the flows written out. Every direct function lies i
 | the Cauchy formula | $\tilde\Xi(\tilde R_0)$ | boundary integral minus volume integral against $G_{\mathrm{fn}}$ |
 | the residue | $\mathrm{Res}$ | the boundary integral at an isolated singularity |
 | the first-order root | $\mathsf D$ | two-sided, with $\mathsf D^{2}=\Box_\Phi I$ |
-| the shift | $c$ | $\mathsf D_{\imath}=\mathsf D+c\gamma_5$, $c^{2}=-\eta$ |
+| the shift | $\varkappa$ | $\mathsf D_{\imath}=\mathsf D+\varkappa\gamma_5$, $\varkappa^{2}=-\eta$ |
 | the pseudoscalar | $\gamma_5$ | the two-sided generator of the chirality |
 | the chiral halves | $Ξ_{\mathrm{wfn},\pm}$ | the two minimal left ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ |
 | the group of invertibles | $\mathbb{B}^{\times}$ | real dimension $8$ |

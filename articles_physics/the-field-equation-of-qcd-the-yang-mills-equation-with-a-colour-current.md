@@ -13,7 +13,7 @@ articles that derive them.
 **Why a short article.** Because the derivation is generic. The variation of a curvature square is
 [The Yang–Mills Equation in Biquaternionic Form](the-yang-mills-equation-in-biquaternionic-form.html), and the
 variation of a covariant Dirac term is
-The Dirac Equation in Biquaternionic Form; this category's
+The Free Dirac Equation in Biquaternionic Form; this category's
 contribution is the colour index on the source and the statement of what that index does to the conservation law.
 
 **The one-line statement.** $D_{\jmath} G_{a,\imath\jmath}=g_sj_{a,\imath}$, with $j$ built from the triplet, and the

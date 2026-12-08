@@ -27,7 +27,7 @@ The corpus is not uniform about what it postulates, and the distinction between 
 | The interval and the four-vectors of relativity | derived from $\mathbb{B}_{\Phi}$ | *Four-Vectors and the Interval* |
 | The Lorentz group and its action | derived as the norm-one group | *The Lorentz Group as Biquaternion Norm Automorphisms* |
 | The state space and the Born form | derived from $\mathbb{B}_{\Psi}$ | *States, Observables and the Born Weight* |
-| The Dirac equation | transcribed into the algebra | *The Dirac Equation in Biquaternionic Form* |
+| The Dirac equation | transcribed into the algebra | *The Free Dirac Equation in Biquaternionic Form* |
 | The Maxwell equations | transcribed, or obtained from a biquaternion wave equation | *Nonlinear Maxwell Equations in Biquaternionic Form* |
 | The coupling of a field to a potential | postulated, with a ceiling on the group | *The Minimal Coupling in Biquaternionic Form* |
 | $\frac{1}{2\pi}$ | imported, nowhere derived | — |
