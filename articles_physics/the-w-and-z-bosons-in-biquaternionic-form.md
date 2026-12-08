@@ -22,7 +22,7 @@ Spacetime indices are written low and every contraction is an explicit sum, in t
 
 - Companion article *Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall*, for the boundary statement and the list of open problems.
 - Companion article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, for the placement of the electroweak sector in the larger structure.
-- Companion article *The Proca Equation: Massive Spin 1 in Biquaternionic Form*, for the massive spin-one field equation and the Lorenz condition.
+- Companion article *The Free Proca Equation in Biquaternionic Form*, for the massive spin-one field equation and the Lorenz condition.
 - Companion article *Canonical Quantization of the Biquaternion Proca Field*, for the three polarizations, the constraint structure and the propagator.
 - Companion article *The Higgs Mechanism in Biquaternionic Form*, for the abelian Higgs mechanism in the algebra and the central scalar.
 - Companion article *Goldstone's Theorem in Biquaternionic Form*, for the would-be Goldstone mode and its removal.

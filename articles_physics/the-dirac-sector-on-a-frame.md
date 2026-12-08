@@ -27,18 +27,18 @@ $$
 
 with $\tilde F_{\Phi,\imath}$ the dual frame and $\vec\Gamma_{\imath}$ the spin connection valued in the six-dimensional Lie subspace. **This is the third route**: the dual frame's presence is the frame entering through the inverse metric, and $\vec\Gamma_{\imath}$'s presence is the frame entering through a connection that $g_{\imath\jmath}$ alone does not determine.
 
-The comparison, transcribed into the corpus's display. The check is a transcription and not a change of content: $\eta_{ab}=\varepsilon_{a}\delta_{ab}$ with $\varepsilon=(1,-1,-1,-1)$, every index low, and every contraction a sum with the weight. The Clifford algebra is then $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$; a plane wave is $\tilde\Xi=u\,e^{-ik\cdot x}$ with $\left(\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}k_{\imath}-m\right)u=0$; the canonical stress is
+The comparison, transcribed into the corpus's display. The check is a transcription and not a change of content: $\eta_{ab}=\varepsilon_{a}\delta_{ab}$ with $\varepsilon=(1,-1,-1,-1)$, every index low, and every contraction a sum with the weight. The Clifford algebra is then $\{iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$; a plane wave is $\tilde\Xi=u\,e^{-ik\cdot x}$ with $\left(i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}k_{\imath}-m\right)u=0$; the canonical stress is
 
 $$
-T_{\mathrm{can},\imath\jmath}=\tfrac{i}{2}\bar{\tilde\Xi}\gamma_{\imath}\partial_{\jmath}\tilde\Xi-\tfrac{i}{2}\left(\partial_{\jmath}\bar{\tilde\Xi}\right)\gamma_{\imath}\tilde\Xi,
+T_{\mathrm{can},\imath\jmath}=-\tfrac12\bar{\tilde\Xi}\,\vec e_{\imath}(\partial_{\jmath}\tilde\Xi)\vec e_{\mathrm{spt}(\imath)}+\tfrac12\left(\partial_{\jmath}\bar{\tilde\Xi}\right)\vec e_{\imath}\tilde\Xi\,\vec e_{\mathrm{spt}(\imath)},
 $$
 
 and the spin tensor and its generator are
 
 $$
-S_{c\imath\jmath}=\bar{\tilde\Xi}\,\gamma_{c}\,\Sigma_{\imath\jmath}\,\tilde\Xi,
+S_{c\imath\jmath}=\bar{\tilde\Xi}\,iL_{e_{c}}R_{\vec e_{\mathrm{spt}(c)}}\,\Sigma_{\imath\jmath}\,\tilde\Xi,
 \qquad
-\Sigma_{\imath\jmath}=\tfrac{i}{2}\left[\gamma_{\imath},\gamma_{\jmath}\right].
+\Sigma_{\imath\jmath}=\tfrac{i}{2}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr].
 $$
 
 The Belinfante relation asserted by the corpus is
@@ -152,8 +152,8 @@ The sector's gap is the connection. The form of the antisymmetric part is comput
 | $\tilde F_{\Phi,\imath}D_{\imath}$ | frame's first-order operator, dual frame times covariant derivative |
 | $\vec\Gamma_{\imath},\ \vec\Omega_{\imath}$ | spin connection and rotor logarithmic derivative |
 | $T_{\mathrm{can},\imath\jmath}$ | canonical energy–momentum tensor |
-| $S_{c\imath\jmath}=\bar{\tilde\Xi}\gamma_{c}\Sigma_{\imath\jmath}\tilde\Xi$ | spin current |
-| $\Sigma_{\imath\jmath}=\tfrac{i}{2}[\gamma_{\imath},\gamma_{\jmath}]$ | Lorentz generator |
+| $S_{c\imath\jmath}=\bar{\tilde\Xi}\,iL_{e_{c}}R_{\vec e_{\mathrm{spt}(c)}}\Sigma_{\imath\jmath}\tilde\Xi$ | spin current |
+| $\Sigma_{\imath\jmath}=\tfrac{i}{2}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr]$ | Lorentz generator |
 | $\Theta_{\mathrm{sym}},\ \Xi$ | symmetric and antisymmetric parts of the frame variation |
 | $S_{k\imath\jmath}$ | the corpus's spin tensor, twenty-four components, twelve after Frenkel |
 

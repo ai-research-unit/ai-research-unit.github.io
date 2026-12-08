@@ -5,12 +5,12 @@
 
 ## Introduction
 
-**The question.** Row $2$ is $\bar\xi\,\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi$ for eight Weyl fields. What interaction does it produce, how many group components does that interaction have, and what does it leave alone?
+**The question.** Row $2$ is $\bar\xi\,\bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\bigr)\xi$ for eight Weyl fields. What interaction does it produce, how many group components does that interaction have, and what does it leave alone?
 
 **The answer.** One Lorentz structure, two representation blocks, and no index beyond the quartet.
 
 $$
-\boxed{\;\bar\xi A\xi:\ \text{one }\gamma_{\imath},\ 15\ \text{generators},\ \text{two blocks},\ \text{one index}.\;}
+\boxed{\;\bar\xi A\xi:\ \text{one frame basis operator},\ 15\ \text{generators},\ \text{two blocks},\ \text{one index}.\;}
 $$
 
 The vertex is fixed by the representation and carries no free number. Its strength is $g_{4}$, which is row $1$'s constant, **and not a second coupling.**
@@ -31,28 +31,28 @@ The same $g_{4}$ in both blocks is the statement that this is one force. A theor
 
 ## One Lorentz Structure
 
-At dimension four the fermion bilinear has exactly one gamma structure.
+At dimension four the fermion bilinear has exactly one frame-basis-operator structure.
 
 | candidate | verdict | reason |
 |---|---|---|
-| $\gamma_{\imath}$ | admitted | vector, dimension four |
-| $\sigma_{\imath\jmath}=\tfrac{i}{2}[\gamma_{\imath},\gamma_{\jmath}]$ | excluded | the Pauli term is dimension five |
-| $\gamma_{\imath}\gamma_{5}$ | excluded | parity-odd and equivalent to the vector up to a total derivative, or axial with no partner |
+| $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ | admitted | vector, dimension four |
+| $\sigma_{\imath\jmath}=\tfrac{i}{2}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr]$ | excluded | the Pauli term is dimension five |
+| $L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}\vec e_z}$ | excluded | parity-odd and equivalent to the vector up to a total derivative, or axial with no partner |
 | $\mathbb 1$ | excluded | would be a scalar density with a fermion bilinear and no derivative, dimension four but not a current |
 
-So the vertex is one shape and not four. The axial current is a member of the same $\gamma_{\imath}$ structure for a massless field, and the corpus does not write it separately because for a Weyl field the vector and axial combinations are the same bilinear.
+So the vertex is one shape and not four. The axial current is a member of the same $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ structure for a massless field, and the corpus does not write it separately because for a Weyl field the vector and axial combinations are the same bilinear.
 
 ## The Two Blocks and One Hundred and Twenty-Eight Entries
 
-Each block is a $4\times4$ matrix of gamma structures times a $4\times4$ matrix of generators.
+Each block is a $4\times4$ matrix of frame-basis-operator structures times a $4\times4$ matrix of generators.
 
 $$
 \text{entries per block}=4\times4\times4\times2=128,
 $$
 
-counting the four gamma components, the four-by-four generator matrix, and the two chiralities of the Weyl field. Two blocks give a doubled structure, and the doubling is the representation's and not a second vertex.
+counting the four frame components, the four-by-four generator matrix, and the two chiralities of the Weyl field. Two blocks give a doubled structure, and the doubling is the representation's and not a second vertex.
 
-The fifteen generators act on each field and there is no second index to appear. The vertex is $\bar\xi_{\alpha}\gamma_{\imath}t_{a}\xi_{\alpha}$, **with $\alpha$ summed and nothing else left over**: the quartet index is the whole carrier, and [the count article](the-scalars-two-indices-and-the-count-sixteen.html) shows that a commutant would need a second label the algebra does not have.
+The fifteen generators act on each field and there is no second index to appear. The vertex is $\bar\xi_{\alpha}\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\xi_{\alpha}$, **with $\alpha$ summed and nothing else left over**: the quartet index is the whole carrier, and [the count article](the-scalars-two-indices-and-the-count-sixteen.html) shows that a commutant would need a second label the algebra does not have.
 
 ## No Index Beyond the Quartet, and Why That Matters
 
@@ -69,7 +69,7 @@ Third, no basis rotation is available. A matrix on a label would bring a $\mathr
 ## The Current and Its Divergence
 
 $$
-j_{\xi,a,\imath}=\sum_{\alpha}\bar\xi_{\alpha}\gamma_{\imath}t_{a}\xi_{\alpha},
+j_{\xi,a,\imath}=\sum_{\alpha}\bar\xi_{\alpha}\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\xi_{\alpha},
 \qquad
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\neq0,
 \qquad

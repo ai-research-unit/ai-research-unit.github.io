@@ -123,7 +123,7 @@ One warning, and it is why the rank is computed on the vector part. The rank of 
 
 ### Why the vector part is the carrier
 
-Three reasons, and they agree. The field strength of the corpus is a pure vector by construction. The amplitudes of *The Proca Equation: Massive Spin 1 in Biquaternionic Form* are the three real components of a spatial vector, which is the material form of a pure element. And the vector part is the carrier of the spin-one representation, which *Helicity in Biquaternionic Form* names: spin one is the adjoint action on the imaginary quaternions, and only the carrier changes from the fundamental module. The vector part is therefore a carrier of a representation and not a module over the algebra, and that distinction is what makes this article's map possible: left multiplication by an element does not preserve the vector part, so the symbol can carry a direction out of it. A module would have trapped every direction inside.
+Three reasons, and they agree. The field strength of the corpus is a pure vector by construction. The amplitudes of *The Free Proca Equation in Biquaternionic Form* are the three real components of a spatial vector, which is the material form of a pure element. And the vector part is the carrier of the spin-one representation, which *Helicity in Biquaternionic Form* names: spin one is the adjoint action on the imaginary quaternions, and only the carrier changes from the fundamental module. The vector part is therefore a carrier of a representation and not a module over the algebra, and that distinction is what makes this article's map possible: left multiplication by an element does not preserve the vector part, so the symbol can carry a direction out of it. A module would have trapped every direction inside.
 
 What the carrier is not. The state module of the quantum articles is not the carrier here. States lie on the zero-divisor cone of the algebra; a field strength lies in the vector part. This article counts field amplitudes, and the count of states is *Wave–Particle Duality and the Fourier Transform*, §*Where the Duality Lands*.
 
@@ -346,7 +346,7 @@ What is not derived. Local invariance, the value of a mass, the mechanism of the
 - *The Three Wavenumbers of a Particle*, for $\nu_t^{\prime}$, $\nu_{\Phi}$ and $\nu_m$ and the right triangle they form.
 - *The Photon in Biquaternionic Form*, for the circular basis, the $\mp i$ eigenvalue relation, the action of $i\vec u_\Phi$ on the vector part, and the helicity spectrum.
 - *Helicity in Biquaternionic Form*, for the helicity operator, its two-valued label, and the self-dual split of the field strength.
-- *The Proca Equation: Massive Spin 1 in Biquaternionic Form*, for the count of three amplitudes and the constraint that fixes the time component.
+- *The Free Proca Equation in Biquaternionic Form*, for the count of three amplitudes and the constraint that fixes the time component.
 - *Maxwell's Equations in the Biquaternionic Formulation*, for the field strength as a pure vector and the scalar part as the Lorenz condition.
 - *Canonical Quantization of the Biquaternion Graviton Field*, for the transverse-traceless count of two on the symmetric square.
 - *The First-Order Root of the Biquaternion Klein–Gordon Operator*, for the block determinant that is one number to the fourth power.

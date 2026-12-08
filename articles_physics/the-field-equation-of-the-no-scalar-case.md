@@ -13,9 +13,9 @@ version of this article</a>
 
 $$
 \boxed{\;\sum_{\imath}D_{\imath}F_{a,\imath\jmath}
-=g_{4}\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f},
+=g_{4}i\sum_{f}\bar\xi_{f}\,\vec e_{\jmath}t_{a}\xi_{f}\,\vec e_{\mathrm{spt}(\jmath)},
 \qquad
--i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\xi_{f}=0,
+\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\xi_{f}=0,
 \qquad
 \sum_{[\imath}D_{\jmath}F_{a,\kappa\lambda]}=0.\;}
 $$
@@ -38,14 +38,14 @@ the solutions to *The Solutions* and the identities to *The Gauge Identity, the 
 **The variation.** Varying $\mathcal L_{1}$ with respect to $A_{a,\jmath}$ gives $\sum_{\imath}D_{\imath} F_{a,\imath\jmath}$,
 the covariant divergence of the curvature, with no scalar contribution because
 $\mathcal L_{1}$ contains no scalar. Varying $\mathcal L_{2}$ gives the current: the fermion bilinear
-$\bar\xi\gamma_{\jmath}t_{a}\xi$, multiplied by $g_{4}$ from the vertex.
+$i\bar\xi\,\vec e_{\jmath}t_{a}\xi\,\vec e_{\mathrm{spt}(\jmath)}$, multiplied by $g_{4}$ from the vertex.
 
 **The equation.**
 
 $$
 \sum_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}j_{a,\jmath},
 \qquad
-j_{a,\jmath}=\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}.
+j_{a,\jmath}=i\sum_{f}\bar\xi_{f}\,\vec e_{\jmath}t_{a}\xi_{f}\,\vec e_{\mathrm{spt}(\jmath)}.
 $$
 
 The left side is the parent's: the same covariant divergence, the same fifteen components, the same eighty
@@ -98,7 +98,7 @@ background.
 
 ## The Current
 
-**What the current is.** $j_{a,\jmath}=\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}$ is the fermion's
+**What the current is.** $j_{a,\jmath}=i\sum_{f}\bar\xi_{f}\,\vec e_{\jmath}t_{a}\xi_{f}\,\vec e_{\mathrm{spt}(\jmath)}$ is the fermion's
 colour current in the adjoint. The fifteen components are the fifteen generators' read on the eight Weyl
 fields; the sum over $f$ runs over the eight, and the sixteen states enter through the bilinear.
 
@@ -116,11 +116,11 @@ adjoint. The article states the current here and does not differentiate it.
 
 ## The Energy-Momentum's Conservation
 
-**The tensor.** $\Theta_{\imath\jmath}=F_{a,\imath\kappa}F_{a,\jmath}^{\ \ \kappa}-\tfrac14g_{\imath\jmath} F_{a,\kappa\lambda}F_{a}^{\ \kappa\lambda}+\tfrac{i}{2}\bar\xi\gamma_{(\imath} \overleftrightarrow{D}_{\jmath)}\xi$, the gauge and fermion parts and no scalar part.
+**The tensor.** $\Theta_{\imath\jmath}=F_{a,\imath\kappa}F_{a,\jmath}^{\ \ \kappa}-\tfrac14g_{\imath\jmath} F_{a,\kappa\lambda}F_{a}^{\ \kappa\lambda}+\tfrac{i}{2}\bar\xi\,\vec e_{(\imath}\overleftrightarrow{D}_{\jmath)}\xi\,\vec e_{\mathrm{spt}(\jmath)}$, the gauge and fermion parts and no scalar part.
 
 **The divergence.** $\sum_{\jmath}\partial_{\jmath}\Theta_{\imath\jmath}=0$ on shell: the gauge part's
 divergence is the connection equation contracted with $F$, and the fermion part's is the Dirac equation
-contracted with $\gamma$. The two cancel because the current is the source of the first and the bilinear of the
+contracted with $\vec e_{(\imath}\overleftrightarrow{D}_{\jmath)}\vec e_{\mathrm{spt}(\jmath)}$. The two cancel because the current is the source of the first and the bilinear of the
 second.
 
 **The trace.** Vanishes at tree level: the gauge part's trace is $(1-\tfrac44)F^{2}=0$ in four dimensions, and
@@ -158,10 +158,10 @@ anomaly. The list is short, exact and the parent's.
 **The equation.**
 
 $$
--i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\xi_{f}=0 .
+\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\xi_{f}=0 .
 $$
 
-It is the massless Dirac equation in the corpus's convention: the $\varepsilon$-weighted gamma contraction, the
+It is the massless Dirac equation in the corpus's convention: the $\varepsilon$-weighted frame-basis-operator contraction, the
 covariant derivative with $t_{a}$ on the fundamental, and no mass term. The masslessness is a value and not a
 protection: the mass structure exists and its coefficient is the declared zero.
 
@@ -238,7 +238,7 @@ Force on a Trajectory*'s.
 
 1. The connection equation is sourced by the fermion current alone.
 2. One coupling: $g_{4}$ multiplies both the current and the covariant derivative.
-3. The current is fifteen-dimensional, $\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}$.
+3. The current is fifteen-dimensional, $i\sum_{f}\bar\xi_{f}\,\vec e_{\jmath}t_{a}\xi_{f}\,\vec e_{\mathrm{spt}(\jmath)}$.
 4. The left side is identically divergenceless by the Bianchi identity.
 5. The current is covariantly conserved, $\sum_{\jmath}D_{\jmath}j_{a,\jmath}=0$, by the equation of motion.
 6. The fermion equation is the massless Dirac equation; no mass term, no Yukawa mixing.
@@ -262,8 +262,8 @@ exact.
 | symbol | meaning |
 | --- | --- |
 | $D_{\imath}F_{a,\imath\jmath}$ | the covariant divergence of the curvature |
-| $j_{a,\jmath}$ | $\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}$, the fermion current |
-| $\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$ | the corpus's massless Dirac operator |
+| $j_{a,\jmath}$ | $i\sum_{f}\bar\xi_{f}\,\vec e_{\jmath}t_{a}\xi_{f}\,\vec e_{\mathrm{spt}(\jmath)}$, the fermion current |
+| $\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}$ | the corpus's massless Dirac operator |
 | $\sum_{[\imath}D_{\jmath}F_{\kappa\lambda]}$ | the Bianchi identity |
 | $\mathcal Y$ | the parent's Yukawa source, absent here |
 

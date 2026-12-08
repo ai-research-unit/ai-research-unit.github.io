@@ -22,7 +22,7 @@ $$
 \boxed{\;
 [D_\mu,D_\nu]=-ieF_{\mu\nu},
 \qquad
-\left(i\not D\right)^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
+\mathcal{D}^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
 \qquad
 \frac{g-1}{2}=\frac12
 \;}
@@ -41,8 +41,8 @@ the hydrogen fine-structure splitting $1.473\times10^{-33}$, which is $1.470\tim
 
 The Dirac equation is first order, and its square is second order. The square is where the spin term appears.
 
-**The equation.** For a charged fermion in a background field,
-$(i\not D-m)\psi=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(i\not D+m)$ gives
+**The equation.** The slashed operator is not written; the Dirac operator is $\mathcal{D}\equiv i\not D=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}$, and every occurrence of $i\not D$ below is that operator. For a charged fermion in a background field,
+$(\mathcal{D}-m)\psi=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(\mathcal{D}+m)$ gives
 
 $$
 \left(i\not D+m\right)\left(i\not D-m\right)\psi
@@ -52,9 +52,9 @@ $$
 **The identity.** The square of the slashed covariant derivative is
 
 $$
-\not D^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
+\mathcal{D}^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
 \qquad
-\sigma^{\mu\nu}=\frac{i}{2}[\gamma^{\mu},\gamma^{\nu}].
+\sigma^{\mu\nu}=\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr].
 $$
 
 The second term is the spin coupling, and its coefficient is $\tfrac12$ relative to the orbital coupling in $D^{2}$.
@@ -68,7 +68,7 @@ antisymmetrisation of $\gamma^\mu\gamma^\nu$, which is the only Lorentz-invarian
 coefficient of the spin coupling is therefore fixed once the Dirac equation is fixed.
 
 **Why the square is not the same equation twice.** The product
-$(i\not D+m)(i\not D-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
+$(\mathcal{D}+m)(\mathcal{D}-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
 branches. In a free theory the two branches have the same dispersion relation, $p^{2}=m^{2}$, and the square is
 degenerate. The field strength lifts the degeneracy: the commutator term adds $+e\sigma^{\mu\nu}F_{\mu\nu}/2$ to one
 branch and the same term with the opposite sign to the other, because the charge enters the covariant derivative with
