@@ -110,7 +110,7 @@ $$</p>
 $$</p>
 <p>The current is the proper density times the four-velocity, and the charge density is its temporal component. <strong>The charge density's sign is the energy's sign</strong>, which is the parent's recorded defect of the equation: the amplitude carries neither sign, and the two sheets differ in the sign of $E$.</p>
 <h2 id="the-two-parameters">The Two Parameters</h2>
-<p>The first parameter is the semiclassical one. $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$, and it compares one derivative of the scale with one derivative of the phase.</p>
+<p>The first parameter is the semiclassical one. $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$, and it compares one derivative of the scale with one derivative of the phase. With a connection the comparison must be made against the mechanical wave number $\nu_{\pi}=\lvert\vec\pi\rvert$, because the canonical one is not invariant under a local phase translation; §<em>The Coupled Limit</em> reads the criterion there, and the definition above is its $ϙ=0$ case.</p>
 <p>The second is the one-particle one. $\delta=1/(2\pi\nu_mL)$, and it compares the amplitude's length with the Compton wavelength. It is the size of the quantum potential against the rest energy, and its smallness is what makes a one-particle reading possible: a region smaller than the Compton wavelength cannot be described by a single particle's wave function.</p>
 <p>The order table, with the two columns that matter.</p>
 <div class="table-scroll"><table>
@@ -201,19 +201,14 @@ $$</p>
 \qquad
 \kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\piϙA_{\imath},
 $$</p>
-<p>so the connection is one central scalar per slot, and the pair is the free pair read on the two mechanical variables,</p>
-<p>$$
-\mathcal E=-\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}-ϙ\,a'_{t}\Bigr),
-\qquad
-\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A .
-$$</p>
+<p>so the connection is one central scalar per slot, and the pair is the free pair read on the two mechanical variables $\mathcal E=-(\partial S_{\tilde\Xi}/\partial r'_{t}-ϙ\,a'_{t})$ and $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A$:</p>
 <p>$$
 \mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
 \qquad
 \vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\pi\bigr)+\frac{\partial}{\partial r'_{t}}\bigl(\rho_{\mathrm{num}}\mathcal E\bigr)=0 .
 $$</p>
 <p>At $ϙ=0$ these are §<em>The Word, the Pair, and the Norm</em>'s two boxed lines term for term, so the coupling is a substitution and not a modification. The letter carries a sign worth stating once: $ϙ$ is the coupling and $-ϙ$ the electric charge, as in the charged companion's fluid article, while <em>Relativistic Mechanics from the Dirac Wave</em> writes the same eikonal with the letter relabelled to the charge and records the relabelling in §<em>The Connection, and the Lorentz Force</em>.</p>
-<p><strong>The criterion is read on the mechanical momentum.</strong> The rule stated with the two parameters was that a coupled family measures the scale's gradient against what the covariant derivative differentiates, which is now $\vec\pi$ and not $\vec\nabla_\Phi S_{\tilde\Xi}$:</p>
+<p><strong>The criterion is read on the mechanical momentum.</strong> §<em>The Two Parameters</em> measures one derivative of the scale against one derivative of the phase; in a coupled family the wave number the field carries is $\lvert\vec\pi\rvert$ and not $\lvert\vec\nabla_\Phi S_{\tilde\Xi}\rvert$:</p>
 <p>$$
 \epsilon=\frac{1}{2\pi\nu_{\pi}L},
 \qquad
@@ -222,7 +217,7 @@ $$</p>
 L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert .
 $$</p>
 <p>The reason is one line. Under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piϙ\Gamma$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ the canonical gradient shifts by $ϙ\vec\nabla_\Phi\Gamma$ and $\vec\pi$ does not, so a smallness defined on $\vec\nabla_\Phi S_{\tilde\Xi}$ changes value under a local transformation and the limit would be a statement about the chart. <strong>The second parameter does not move at all</strong>: $\delta=1/(2\pi\nu_mL)$ is built from the mass wave number, the Compton wavelength is the field's and not the potential's, and $\delta=\epsilon\gamma\beta$ survives with the same $\gamma\beta$.</p>
-<p>The potential can sharpen the first parameter and cannot touch the second. A large potential raises $\lvert\vec\pi\rvert$ and lowers $\epsilon$, so the coupling costs no accuracy and can buy some, and the price is a hypothesis this article states and does not meet: the potential must vary slowly on the length $L$. A potential varying as fast as the phase would make the leading term vary as fast as the scale, and the expansion would be in the wrong quantity.</p>
+<p>The potential can sharpen the first parameter and cannot touch the second. A large potential raises $\lvert\vec\pi\rvert$ and lowers $\epsilon$, so the coupling costs no accuracy and can buy some, and the price is a hypothesis the article names and does not check: the potential must vary slowly on the length $L$. A potential varying as fast as the phase would make the leading term vary as fast as the scale, and the expansion would be in the wrong quantity.</p>
 <p><strong>The vorticity splits in two.</strong> With $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ and $\vec V=\vec\pi/m$ the current velocity's curl is the field's exactly,</p>
 <p>$$
 \vec\nabla_\Phi\times\vec V=\frac{1}{m}\vec\nabla_\Phi\times\bigl(\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A\bigr)=\frac{ϙ}{m}\vec B ,
@@ -245,16 +240,10 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\mathcal E$, $\vec\pi$</td>
+<td>$\mathcal E^{2}-\lvert\vec\pi\rvert^{2}$</td>
 <td>$0$</td>
 <td>$1$</td>
 <td>yes</td>
-</tr>
-<tr>
-<td>$\frac{1}{2\pi}\vec\nabla_\Phi\ln \varrho$</td>
-<td>$1$</td>
-<td>—</td>
-<td>no</td>
 </tr>
 <tr>
 <td>$\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$</td>
@@ -265,7 +254,7 @@ $$</p>
 </tbody>
 </table></div>
 <p><strong>The coupling changes the value of every leading term and the accuracy of none.</strong> A large potential moves the leading terms and creates no parameter, so it cannot spoil the expansion it does not enter.</p>
-<p>What is not re-derived. The mass shell, the flow $\vec v=\vec\pi/\mathcal E$ and the Lorentz force $\mathrm{d}\vec\pi/\mathrm{d}t'=-ϙ(\vec E+\vec v\times\vec B)$ are §<em>The Connection, and the Lorentz Force</em> of <em>Relativistic Mechanics from the Dirac Wave</em>'s: the order-zero algebra is one gradient's norm, the same algebra here, and a second copy would differ in the carrier and in nothing else. What this article adds is the ordering of that shell against the scale's parameter, which that article does not carry.</p>
+<p>What is not re-derived. The mass shell, the flow $\vec v=\vec\pi/\mathcal E$ and the Lorentz force $\mathrm{d}\vec\pi/\mathrm{d}t'=-ϙ(\vec E+\vec v\times\vec B)$ are those of §<em>The Connection, and the Lorentz Force</em> in <em>Relativistic Mechanics from the Dirac Wave</em>: the order-zero algebra is one gradient's norm, the same algebra here, and a second copy would differ in the carrier and in nothing else. What this article adds is the ordering of that shell against the scale's parameter, which that article does not carry.</p>
 <h2 id="verification">Verification</h2>
 <p>The parent's pair was checked against the equation. With $\tilde\Xi=\varrho\exp(2\pi iS)$, a real $\varrho&gt;0$ and a real $S$, the residual of $\Box_\Phi\tilde\Xi-4\pi^{2}\nu_m^{2}\tilde\Xi$, divided by the exponential, is</p>
 <p>$$
@@ -333,8 +322,8 @@ $$</p>
 <td>The charge density</td>
 </tr>
 <tr>
-<td>$\epsilon=1/(2\pi\nu_{\Phi}L)=1/(2\pi\nu_{\pi}L)$</td>
-<td>The semiclassical parameter; $\nu_{\pi}=\lvert\vec\pi\rvert$ in a coupled family</td>
+<td>$\epsilon=1/(2\pi\nu L)$, with $\nu=\nu_{\Phi}=\lvert\vec p\rvert$ free and $\nu=\nu_{\pi}=\lvert\vec\pi\rvert$ coupled</td>
+<td>The semiclassical parameter</td>
 </tr>
 <tr>
 <td>$\delta=1/(2\pi\nu_mL)=\epsilon\gamma\beta$</td>

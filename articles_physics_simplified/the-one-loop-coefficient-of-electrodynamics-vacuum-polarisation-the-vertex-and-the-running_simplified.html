@@ -117,9 +117,9 @@ $$</p>
 <p>The one-loop photon self-energy is the fermion bubble,</p>
 <p>$$
 \Pi_{\mu\nu}(k)=-ϙ^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
-\mathrm{tr}\bigl[\gamma_\mu S(p)\gamma_\nu S(p-k)\bigr],
+\mathrm{tr}\bigl[\mathbf{g}_\mu S(p)\mathbf{g}_\nu S(p-k)\bigr],
 $$</p>
-<p>and the trace leaves a transverse tensor times a scalar. With $S(p)=i(\gamma\cdot p+m)/(p^{2}-m^{2})$ the trace is $4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$, and the $p_\mu p_\nu$ term carries the divergence while the rest reorganises, after the shift, into the transverse projector times a scalar; the projector is the only rank-two tensor available that vanishes at $k=0$, so no separate cancellation is needed. Combining the denominators with a parameter $x$, shifting $p\mapsto p+xk$ and dropping the odd term leaves one dimension:</p>
+<p>and the trace leaves a transverse tensor times a scalar. With $S(p)=i(\mathbf{g}_\mu p_\mu+m)/(p^{2}-m^{2})$ the trace is $4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$, and the $p_\mu p_\nu$ term carries the divergence while the rest reorganises, after the shift, into the transverse projector times a scalar; the projector is the only rank-two tensor available that vanishes at $k=0$, so no separate cancellation is needed. Combining the denominators with a parameter $x$, shifting $p\mapsto p+xk$ and dropping the odd term leaves one dimension:</p>
 <p>$$
 \Pi(k^{2})=\frac{2\alpha}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
 \ln\frac{m^{2}}{m^{2}-k^{2}x(1-x)}.
@@ -139,10 +139,10 @@ $$</p>
 <h3 id="3-the-vertex">3. The vertex</h3>
 <p>The vertex correction is</p>
 <p>$$
-\Gamma_\mu(p,p')=\gamma_\mu F_1(q^{2})+\frac{i\sigma_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
+\Gamma_\mu(p,p')=\mathbf{g}_\mu F_1(q^{2})+\frac{iS_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
 \qquad q=p'-p,
 $$</p>
-<p>with $F_1(0)=1+\frac{\alpha}{3\pi}(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots)$ and $F_2(0)=\frac{\alpha}{2\pi}$. $F_1$ multiplies the structure the tree vertex already has, so it is the charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation, tied to $Z_2$; $F_2$ multiplies $\sigma_{\mu\nu}q_\nu$, a structure the tree vertex does not have, so its value at $q^{2}=0$ is a new number — which is why the moment is the cleaner test. It is $a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$, with the two-loop term $-0.328\,478\,965(\alpha/\pi)^{2}$ smaller by $\alpha/\pi\approx2.3\times10^{-3}$ and the three-loop term smaller again. The infrared logarithm in $F_1$ cancels against bremsstrahlung's when the two are added, by Bloch–Nordsieck, and only the sum has a limit as $\mu_{\mathrm{IR}}\to0$.</p>
+<p>with $F_1(0)=1+\frac{\alpha}{3\pi}(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots)$ and $F_2(0)=\frac{\alpha}{2\pi}$. $F_1$ multiplies the structure the tree vertex already has, so it is the charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation, tied to $Z_2$; $F_2$ multiplies $S_{\mu\nu}q_\nu$, a structure the tree vertex does not have, so its value at $q^{2}=0$ is a new number — which is why the moment is the cleaner test. It is $a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$, with the two-loop term $-0.328\,478\,965(\alpha/\pi)^{2}$ smaller by $\alpha/\pi\approx2.3\times10^{-3}$ and the three-loop term smaller again. The infrared logarithm in $F_1$ cancels against bremsstrahlung's when the two are added, by Bloch–Nordsieck, and only the sum has a limit as $\mu_{\mathrm{IR}}\to0$.</p>
 <h3 id="4-three-structures-three-sectors">4. Three structures, three sectors</h3>
 <p>The division of labour has a reason in the algebra, and it is not a convention. A vertex is built from the product of two directions, and that product splits <strong>exactly</strong>, with no third term, into a symmetric part (the metric — the <strong>convection</strong> term, which the charge multiplies) and an antisymmetric part (the <strong>bivector</strong> — which the moment multiplies). The Gordon identity is that split written on an on-shell pair.</p>
 <p>The bivectors then split by type, and the star sorts them: a rotation-type bivector is a left multiplication by $i\vec e_m$, which the star fixes, so it is Hermitian and lives in the <strong>informational</strong> sector $\mathbb{B}_{\Psi}$; a boost-type bivector is two-sided, $i\vec e_{\imath}(\cdot)\vec e_z$, and the star reverses the order and conjugates each factor — with $\vec e_z^{*}=-\vec e_z$ the classes are opposite, so it is anti-Hermitian and lives in the <strong>material</strong> sector $\mathbb{B}_{\Phi}$. The convection term is central, in neither.</p>
@@ -152,7 +152,7 @@ $$</p>
 <h3 id="5-the-self-energy">5. The self-energy</h3>
 <p>The self-energy corrects the propagator,</p>
 <p>$$
-S'(p)=\frac{i}{\gamma_\mu p_\mu-m-\Sigma(p)},
+S'(p)=\frac{i}{\mathbf{g}_\mu p_\mu-m-\Sigma(p)},
 $$</p>
 <p>and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is the mass's scale dependence: writing $\mathrm dm/\mathrm d\ln\mu=-\gamma_m m$, the one-loop value is $\gamma_m=3\alpha/(2\pi)=3.48\times10^{-3}$, small enough that the electron's mass is nearly scale-independent between atomic and $Z$ scales, but not zero. Its proportionality to $m$ is the statement that the correction vanishes in the chiral limit: no mass is generated for a massless fermion in the abelian sector at one loop, and this is the one place where the category's masslessness is protected by a symmetry rather than a tuning.</p>
 <h3 id="6-the-cancellation-and-the-running">6. The cancellation and the running</h3>
