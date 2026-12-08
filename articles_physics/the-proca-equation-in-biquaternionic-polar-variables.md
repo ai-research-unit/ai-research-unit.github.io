@@ -312,10 +312,74 @@ so the boost is fixed by the amplitude and the whole spacetime dependence sits i
 
 **The distinction that matters.** The spinor polar form is a chart on an eight-parameter group of invertibles, and its four brackets are four transport laws. The material polar form is a chart on a four-parameter set, and its two brackets are one transport law and one scale. The difference in the number of brackets is the difference between a complex field and a real one, and it is not a convention.
 
+## The Coupled Word
+
+**The obstruction was the carrier, not the chart.** §*Why the Four-Factor Word Does Not Apply* shows that the free material field's chart has two factors and cannot have four: a central phase factor maps $\mathbb{B}_\Phi$ off itself, and a real field's frame has only a boost in it, so the rotor has nothing to rotate. Both obstructions are statements about the *real* carrier. On the complex carrier both are gone, and the four-factor word applies,
+
+$$
+\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\,
+\tilde U_{\Psi,\mathrm b}\bigl(\theta_{\mathrm{rpd}},\vec u_{\mathrm b}\bigr)\,
+\tilde u_{\mathrm r}\bigl(\theta_{\mathrm{axr}},\vec u_{\mathrm r}\bigr),
+$$
+
+eight real components and eight parameters, with the norm $\langle\tilde A\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ exactly for every value of the other six angles. **The N-regular set is $\varrho>0$ and nothing else**, and the two branches collapse: the free chart's split is the sign of a real norm, and a complex norm has no sign. The zero-divisor cone, which the free chart reached along a lightlike four-vector, is now only the origin of the chart.
+
+**The phase is the argument of the norm, and that is why the charge exists.** For a real field the norm is real and its argument is a sign, the free chart's $\varepsilon$; for a complex field the argument is $2\theta_{\mathrm{pha}}$, a continuous coordinate. The free field's discrete sign and the coupled field's continuous phase are the same slot of the same word, and the charge is what the slot becomes when it can move.
+
+**The covariant logarithmic derivative, and which brackets the connection reaches.** Differentiating the word and dividing by it,
+
+$$
+\tilde A^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde A
+=\frac{\partial_{\imath}\varrho}{\varrho}
++i\frac{\partial_{\imath}\theta_{\mathrm{pha}}}{\partial R_{\imath}}
++\tilde u^{-1}\Gamma_{\imath}\tilde u+\rho_{\imath}
++2\pi i\,ϙA_{\imath},
+\qquad
+\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U,\quad
+\rho_{\imath}=\tilde u^{-1}\partial_{\imath}\tilde u .
+$$
+
+The four terms before the connection have four different algebraic types — a real central scalar, a central imaginary number, a Hermitian vector conjugated by the rotor, a real vector part — and they are the four brackets. The connection's term is separable: it is one central scalar per component, added after the differentiation, with no factor of $\tilde A$ attached to it. That separability is exact and follows from $\tilde A_\Phi$ having central coefficients; it fails as soon as the connection's coefficients are elements.
+
+The type statement then locates the coupling. The temporal slot is $2\pi iϙA_t=-2\piϙa'_t$ for a material connection $A_t=ia'_t$, a *real* central number; the spatial slots are $2\pi iϙA_{\imath}$, central imaginary numbers. So the connection merges with the scale bracket and the phase bracket and with nothing else: it cannot produce a Hermitian vector, so it cannot reach the boost, and it cannot produce a real vector part, so it cannot reach the rotor. **The two brackets the free chart has are exactly the two the connection reaches**, which is the polar form of the statement that the coupling is a shift of the four-momentum and nothing more at this order.
+
+The reading, slot by slot:
+
+$$
+\frac{1}{2\pi}\kappa_t=E+ϙa'_t,
+\qquad
+\frac{1}{2\pi}\vec\kappa=\vec p-ϙ\vec A,
+\qquad
+E=-\frac{1}{2\pi}\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_t},\quad
+\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}} .
+$$
+
+The scalar and vector potentials are the two slots of one element, so the two classical substitutions are one substitution, and **no relative sign between them can be chosen**. That is the element form's §*The Coupling Prescription* read in the chart.
+
+**The local transformation is a phase translation, exactly.** A constant central unit $\digamma_{\mathrm{cph}}$ passes to the left through the whole word and multiplies the leftmost factor, which is the phase factor, so
+
+$$
+\digamma_{\mathrm{cph}}\tilde A=\varrho\,e^{i(\theta_{\mathrm{pha}}+\vartheta_{\mathrm{cph}})}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},
+$$
+
+the phase translated and the other seven parameters fixed, exact to $10^{-16}$. For a pure connection $A_{\imath}=\partial_{\imath}\Lambda$ the added term is a derivative of $2\piϙ\Lambda$, so the whole effect is a reparameterisation of one coordinate. The one caveat is the chart's: for a finite shift the translated angle may leave the normal-form interval, and the excess is absorbed by the other factors, so the field is closed under the symmetry and the chart is not.
+
+**The equation in the chart, and the constraint.** The second-order operator becomes the first-order brackets contracted with the units as the field's own frame sees them, $\tilde A^{-1}e_{\imath}^{\natural}\tilde A$ — a contraction with a *field-dependent* frame, which is the chart's real content: the equation is the free one written in the field's frame, with the connection shifted. The trace is the constraint, one real equation among the eight:
+
+$$
+\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=0,
+$$
+
+the covariant Lorenz condition, built from the scale and phase brackets and the connection's temporal slot, with the frame's brackets absent from it — because the curvature is traceless and the trace is blind to the frame. The element form computes it; the chart shows why it is blind.
+
+The mass term's frame factor is where the chart is sharper than anything in the element form: with the rotor trivial the invariant length is $\varrho^{2}$ to $10^{-14}$ for every rapidity, and with the rotor engaged and collinear with the boost the ratio $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})/\varrho^{2}$ is independent of the rapidity — $0.7648$ at rapidities $0$, $2$ and $5$ alike for $\theta_{\mathrm{axr}}=0.7$ — while with the two axes perpendicular the same angle gives $0.7648$, $0.7010$ and $0.4401$ at rapidities $0$, $1$ and $2$. **The mass term is the one object in the action that sees the frame's non-Lorentz part, and it sees it only through the angle between the rotor's axis and the boost's.** The coupling does not change that sentence, because the connection cannot reach either angle.
+
+**The honest ledger for the coupled chart.** It shows the count and the phase as one coordinate, the connection's location as two central slots with the temporal one real and the spatial ones imaginary, the local transformation as one coordinate's translation, and the mass term's dependence on the frame's non-Lorentz part. It hides the constraint structure — the field is second order and no momentum vanishes identically — the field strength, whose bilinear dependence on the connection the chart makes longer and not clearer, and the current. So the chart is *sharper about the coupling* and the element form is *sharper about the algebra*, and the coupled band needs both: §*Why the Four-Factor Word Does Not Apply* is a statement about the free carrier, and the four-factor word's home is here.
+
 ## Open Questions
 
 1. **The spacelike transport equation.** The explicit form of the traceless equation on the locked branch is not displayed here. It matters because the branch is the one where the field is a spacelike four-vector and the boost axis and the direction coincide; whether the transport preserves the locking, or whether the locking is compatible only with a subclass of solutions, is not settled.
-2. **The crossing set.** The chart fails where the local four-vector is lightlike. What is the correct continuation across it, and does the continuation preserve the Lorentz condition? The analogous question for the scalar case is answered by the phase's winding; here there is no phase to wind.
+2. **The crossing set.** The chart fails where the local four-vector is lightlike. What is the correct continuation across it, and does the continuation preserve the Lorentz condition? The analogous question for the scalar case is answered by the phase's winding; here there is no phase to wind. §*The Coupled Word* answers both halves: on the complex carrier the lightlike failure is only the origin of the chart, and the phase is available.
 3. **The spacelike branch's fluid reading.** The timelike branch's flow, its Euler equation and its equation of state are *The Spin-One Fluid*. A spacelike four-potential has no timelike direction to normalise into a velocity, so no fluid reading of the second branch is offered there; whether one exists at all, for instance as a flow of a surface rather than of a medium, is open.
 
 4. **The operator setting.** This article treats the equation with a constant mass and uses the componentwise Klein–Gordon reduction, which is the operator statement. Whether the polar chart survives quantization, and how it composes with the polarization projector of the canonical quantization article, is not attempted.
@@ -364,6 +428,7 @@ with the second in the traceless part; for a fixed axis they reduce to a massive
 - [The Klein–Gordon Equation in Biquaternionic Polar Variables](the-klein-gordon-equation-in-biquaternionic-polar-variables.html), for the scalar case and the Madelung pair that this sector does not have.
 - *Canonical Quantization of the Biquaternion Proca Field*, for the constraint structure and the polarization projector.
 - [The Lagrangian and the Proca Equation in Polar Variables](the-lagrangian-and-the-proca-equation-in-polar-variables.html), for the action in these variables.
+- [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html), for the carrier that makes the four-factor word available, and for the element form of every statement in §*The Coupled Word*.
 - [The Third Polarization and the Self-Dual Split of the Massive Field Strength](the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html), for the third state and its place in the split.
 - Alexandre Proca, "Sur la théorie ondulatoire des électrons positifs et négatifs", *Journal de Physique et le Radium* **7** (1936) 347–353, for the original massive vector equation.
 - Erwin Madelung, "Quantentheorie in hydrodynamischer Form", *Zeitschrift für Physik* **40** (1927) 322–326, for the scalar pair that has no analogue here.

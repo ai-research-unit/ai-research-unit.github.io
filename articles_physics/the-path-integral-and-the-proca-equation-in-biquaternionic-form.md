@@ -212,11 +212,11 @@ Adds, third, the statement that the Proca integral needs no fixing the represent
 
 Does not supply the measure, and does not decide the statistics. The continuum measure over four real components per point is formal, as it is for every field in the corpus. The field is commuting and bosonic, and no Grassmann structure is needed or used — in this the article is the opposite of the Dirac companion, where the statistics had to be addressed explicitly.
 
-Does not treat a dynamical connection. The connection in the coupled companion is external, which is what keeps the integral Gaussian. A dynamical connection brings the Faddeev–Popov construction back, and that is where the connection article resumes.
+Does not treat a dynamical connection. The connection in [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html) is external, which is what keeps the integral Gaussian. A dynamical connection brings the Faddeev–Popov construction back, and that is where the connection article resumes.
 
 ## Open Questions
 
-1. Is the ghost's phase observable in a background? In the free theory the ghost is a constant. In a background the longitudinal eigenvalue is still $-\nu_m^{2}$ only if the covariant Lorenz condition survives, and the coupled article shows that it does. Whether the ghost's phase then acquires a dependence on the background's topology is not known, and the corpus's anomaly articles are where such questions are asked.
+1. Is the ghost's phase observable in a background? In the free theory the ghost is a constant. In a background the longitudinal eigenvalue is still $-\nu_m^{2}$ only if the covariant Lorenz condition survives, and [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html) shows that it does: the curvature term of the covariant d'Alembertian is traceless, so the longitudinal eigenvalue is the free one at the mechanical momentum. Whether the ghost's phase then acquires a dependence on the background's topology is not known, and the corpus's anomaly articles are where such questions are asked.
 
 2. What is the Proca determinant on a curved or bounded background? The factorisation uses only $D\tilde\nabla_\Phi=\Box_\Phi$, which is a statement about the algebra's own operators. Whether the same factorisation survives a boundary, where the divergence and the gradient do not compose to the d'Alembertian without a surface term, is not settled here.
 

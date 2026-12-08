@@ -100,7 +100,7 @@ The mechanism, in three steps.
 
 The angle enters only as a total derivative, $\theta_{4}\operatorname{tr}(F\wedge F)=\theta_{4}\,\mathrm{d}\,\mathrm{CS}(A)$, so it changes no equation of motion. Its only effect is a weight $e^{in\theta_{4}}$ per winding sector, i.e. a relative phase between the $|n\rangle$.
 
-A chiral rotation of the eight Weyl fields shifts it. Under $\xi_{f}\to e^{i\alpha\gamma_{5}}\xi_{f}$ the measure shifts by the anomaly, $\theta_{4}\to\theta_{4}-2\alpha\,c_{4}$ with $c_{4}$ the anomaly coefficient, and the action is invariant under the rotation because every fermion is massless — there is no $\bar\xi\xi$ to break it.
+A chiral rotation of the eight Weyl fields shifts it. Under $\xi_{f}\to e^{i\alpha\mathsf{V}_{\mathrm{vol}}}\xi_{f}$, with $\mathsf{V}_{\mathrm{vol}}\equiv-iR_{\vec e_z}$ the chirality operator, the measure shifts by the anomaly, $\theta_{4}\to\theta_{4}-2\alpha\,c_{4}$ with $c_{4}$ the anomaly coefficient, and the action is invariant under the rotation because every fermion is massless — there is no $\bar\xi\xi$ to break it.
 
 So the angle can be set to zero by choosing $\alpha$, and it carries no physics. The statement is exact above $M_{\mathrm{VR}}$ and it fails below, where the fermions acquire masses and the rotation is no longer a symmetry.
 

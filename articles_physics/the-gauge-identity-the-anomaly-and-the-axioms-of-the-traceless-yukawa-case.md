@@ -58,7 +58,7 @@ with $S_{F}^{-1}(p)=y\Xi_{0}-\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}
 **The axial current.** Its divergence has the standard form
 
 $$
-\partial_{\mu}j^{\mu}_{5}=2i\,\bar\xi\,M\,\gamma_{5}\,\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon^{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
+\partial_{\mu}j^{\mu}_{5}=2i\,\bar\xi\,M\,\mathsf{V}_{\mathrm{vol}}\,\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon^{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
 $$
 
 with $M=y\Xi_{0}$. The mass term is traceless, so the trace direction contributes nothing to the axial divergence. In the parent the trace piece $y'(\operatorname{tr}\Xi)\left(-i\bar\xi\,\xi\,\vec e_z\right)$ was present; the case removes it.
@@ -93,7 +93,7 @@ and in the case each piece is the parent's: the first because the gauge sector i
 
 ## The Axial Rotation, Worked
 
-**One coefficient's phase is unphysical.** The rotation $\xi\to e^{i\alpha\gamma_{5}}\xi$ multiplies every Yukawa insertion by $e^{-2i\alpha}$. So a single complex coefficient's phase can be removed by choosing $\alpha=\tfrac12\arg y$, and the physical Yukawa data is $|y|$ alone.
+**One coefficient's phase is unphysical.** The rotation $\xi\to e^{i\alpha\mathsf{V}_{\mathrm{vol}}}\xi$, with $\mathsf{V}_{\mathrm{vol}}\equiv-iR_{\vec e_z}$ the chirality operator, multiplies every Yukawa insertion by $e^{-2i\alpha}$. So a single complex coefficient's phase can be removed by choosing $\alpha=\tfrac12\arg y$, and the physical Yukawa data is $|y|$ alone.
 
 **Two coefficients leave one invariant.** With $y$ and $y'$ both present, the rotation multiplies both by the same factor, so the ratio $y'/y$ is invariant and its phase $\arg(y'/y)$ is a physical parameter. The parent has one such invariant; the case, having one coefficient, has none.
 

@@ -61,7 +61,7 @@ $\partial\mathcal{Q}/\partial A_{\jmath}=-(\sigma A)_{\jmath}$ with $(\sigma A)_
 
 ### The Constant-Coefficient Licence
 
-The form is a form at one wave number only where the coefficients are constant. With a connection there is a form at a mode only for a constant connection, and the coupled companion treats that case.
+The form is a form at one wave number only where the coefficients are constant. With a connection there is a form at a mode only for a constant connection, and §*The Symbol With a Connection* of [The Fourier Transform and the Proca Equation in Biquaternionic Form](the-fourier-transform-and-the-proca-equation-in-biquaternionic-form.html) writes that case: the Hessian gains the traceless curvature term and the longitudinal coefficient is untouched.
 
 The parent sets the Palatini form aside and the article follows it. A first-order form would have eight amplitudes and a pair of equations, and none of the coefficients above would be the coefficients of that form.
 
@@ -153,7 +153,7 @@ so the temporal coefficient is $\tfrac12(\vec\nu_\Phi^{2}+\nu_m^{2})$ and the th
 
 A coefficient with no $\omega^{2}$ is a constraint. The Hessian's temporal entry is a number, so the equation for $A_0$ is algebraic in the frequency and can be solved and substituted; that is exactly the parent's remark that the second-order form carries a primary constraint, and it is why the count is four minus one. The absent power is the constraint, and the article's contribution is to say that it is absent rather than small.
 
-$F_{0k}=\partial_0A_{\imath}-\partial_{\imath} A_0$ contains no $\partial_0A_0$, so no amount of minimal coupling can put an $\omega^{2}$ on $A_0$. The variational coupled companion makes the same statement with the connection present, and the two agree because the reason is the antisymmetry of the field strength and not the absence of a potential.
+$F_{0k}=\partial_0A_{\imath}-\partial_{\imath} A_0$ contains no $\partial_0A_0$, so no amount of minimal coupling can put an $\omega^{2}$ on $A_0$. The variational coupled action of [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html) makes the same statement with the connection present, and the two agree because the reason is the antisymmetry of the field strength and not the absence of a potential.
 
 The three spatial coefficients move because they are the propagating ones. Their frequency dependence is the dispersion relation's, read as a coefficient: on the shell the transverse coefficient vanishes, which is the symbol's rank drop. The temporal coefficient never vanishes for a massive field, which is why the primary constraint is not a dynamical equation at any frequency.
 
@@ -249,7 +249,7 @@ The form degenerates exactly where the symbol is singular and where the propagat
 - *The Fourier Transform and the Proca Equation in Biquaternionic Form*, for the symbol's determinant, rank and kernel.
 - *The Fourier Transform and the Proca Equation in Biquaternionic Polar Variables*, for the chart reading of the same field.
 - *The Lagrangian and the Dirac Equation in Momentum Space*, for the zero–pole relation and the momentum-space action of a first-order theory.
-- *The Lagrangian and the Coupled Proca Equation in Momentum Space*, for the same form with a connection.
+- [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html), for the carrier, the covariant field strength and the covariant constraint, of which the same form with a connection is the momentum-space Hessian.
 - *The Free Proca Equation in Biquaternionic Form*, for the plane waves and the polarisation count.
 - *Derivatives, Fields and Transforms*, for the symbol rule.
 - *Norm and Pairing Conventions*, for the material form's indefiniteness and the Hermitian pairing.

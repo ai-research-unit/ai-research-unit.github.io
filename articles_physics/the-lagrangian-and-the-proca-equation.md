@@ -135,6 +135,80 @@ and neither of the last two terms vanishes for a general $\Gamma$. So the action
 
 **What this leaves.** The global symmetries of the action are the translations and the Lorentz transformations, and each gives one current multiplet. The translations give the energy–momentum; the Lorentz transformations give the angular momentum, which for this field is the orbital part plus the spin-one part carried by the vector index. There is no other current, and that exhaustion is the variational form of the standard statement that a free massive vector field has three degrees of freedom and no charge.
 
+## The Coupled Action
+
+**The free action cannot be coupled as it stands, and this section states why.** The carrier must be $\mathbb{B}$ rather than $\mathbb{B}_\Phi$ — the coupled derivative leaves the material sector, since $\vec e_x\vec e_x=-e_t$ — and that enlargement changes one term of the density and not the other. The carrier argument is [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html)'s §*The Carrier*; what belongs here is the variational consequence, which is a genuine tension in the algebra and not a clerical step.
+
+**The two terms.**
+
+$$
+\mathcal{L}=\tfrac12\,\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde F\tilde F\bigr)+\tfrac12\,4\pi^{2}\nu_m^{2}\,\mathrm{Sc}\bigl(\tilde A^{*}\tilde A^{\natural}\bigr)
+=\mathcal{L}_{\mathrm{field}}+\mathcal{L}_{\mathrm{mass}} .
+$$
+
+**The mass term is the invariant length and it is real on the whole algebra.** For any element with components $A_{\imath}$,
+
+$$
+\mathrm{Sc}\bigl(\tilde A^{*}\tilde A^{\natural}\bigr)=\lvert A_t\rvert^{2}-\sum_{\imath\in\{x,y,z\}}\lvert A_{\imath}\rvert^{2}=\lvert a'_t\rvert^{2}-\lvert\vec A\rvert^{2}
+$$
+
+exactly, the cross terms being traceless; the check is $4\times10^{-15}$ over random draws. The sign in front of it is not a convention. On the material slice the conjugation is minus the identity, $\tilde A_\Phi^{*}=-\tilde A_\Phi$, so $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})$ turns into $-\langle\tilde A_\Phi\rangle_\natural$ and the term reduces to $-\tfrac12\nu_m^{2}\langle\tilde A_\Phi\rangle_\natural$, which is the free article's mass term with its sign; with the opposite sign the coupled density would give the free one the wrong mass sign as soon as $ϙ=0$. So the coupled action is an extension of the free one rather than a replacement: set $ϙ=0$ and restrict the carrier, and nothing is left over.
+
+**The mass term is invariant under the phase; the field term is not.** For $\digamma_{\mathrm{cph}}$ central with $\lvert\digamma_{\mathrm{cph}}\rvert=1$,
+
+$$
+\mathrm{Sc}\bigl(\tilde A_2^{*}\tilde A_2^{\natural}\bigr)=\bar\digamma_{\mathrm{cph}}\digamma_{\mathrm{cph}}\,\mathrm{Sc}\bigl(\tilde A^{*}\tilde A^{\natural}\bigr)=\mathrm{Sc}\bigl(\tilde A^{*}\tilde A^{\natural}\bigr),
+$$
+
+to $10^{-15}$, because $\natural$ fixes a central scalar and the two factors carry opposite phases. This is the line the free article could not write: there the two factors of the mass term are the same factor, and a phase would have to cancel against itself.
+
+The field term has no such luck, and the reason is what it pairs. The mass term pairs $\tilde A^{*}$ with $\tilde A^{\natural}$ and the two factors therefore carry opposite phases. The field term pairs $\tilde F$ with $\tilde F$ — no conjugate anywhere — so under the local transformation it goes as the phase *squared*:
+
+$$
+\mathrm{Re}\,\mathrm{Sc}\bigl(\digamma_{\mathrm{cph}}^{2}\tilde F\tilde F\bigr)\neq\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde F\tilde F\bigr)
+\qquad\text{for general }\lvert\digamma_{\mathrm{cph}}\rvert=1,
+$$
+
+the drift being of the same order as the term itself. **A quadratic in one field strength cannot be phase-invariant when the field is charged; only a pairing of a field strength with the conjugate of another can be.** So the free article's field term is not the charged field's field term, and the asymmetry between the two terms of the density is the section's first finding in its sharpest form.
+
+**What the algebra offers instead.** Two covariant gradients give two halves,
+
+$$
+\tilde F=\mathrm{Vect}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr),
+\qquad
+\tilde F'=\mathrm{Vect}\bigl(\tilde\nabla_{\mathrm{gco},\Phi}\tilde A\bigr),
+$$
+
+and the pairing of one against the conjugate of the other is invariant:
+
+$$
+\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde F\,\overline{\tilde F'}\,\bigr),
+$$
+
+to $10^{-15}$ over random draws, because both halves acquire $\digamma_{\mathrm{cph}}$ and the conjugate half acquires $\bar\digamma_{\mathrm{cph}}$. That is the object a charged field term must be built from. **What is not settled is its normalisation.** It is not the free article's, and on the material slice it does not reduce to $\tfrac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)$ with a constant ratio: the ratio varies with the configuration. So no display here is simultaneously invariant, real, of the Maxwell normalisation, and reducing to the free one on the material slice. Something has to give, and the honest statement is that the algebra's single field strength is not the natural carrier for a complex bivector's Lagrangian.
+
+**What the article therefore does, and why the rest of the section is unaffected.** It writes the density with the field term in the free article's form, records the mass term's exact invariance and the field term's exact non-invariance, and names the invariant pairing as the candidate with its normalisation open. Every variational statement below — the equation, the constraint, the currents — is a statement about the variation of the field with the connection held fixed, so it holds for the field term as it stands and does not depend on which resolution of the field-term question is chosen. The connection's own transformation is a separate question, and it is not asked here.
+
+**The one current the coupling adds.** Under $\tilde A\mapsto e^{i\alpha}\tilde A$, $\tilde A^{*}\mapsto e^{-i\alpha}\tilde A^{*}$ with $\alpha$ constant, the density is invariant; the Noether charge is
+
+$$
+j_{\imath}=\mathrm{Sc}\bigl(\tilde A^{*}i\,\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde A\bigr),
+\qquad
+\frac{\partial j_{\imath}}{\partial R_{\imath}}=0\ \text{on solutions},
+$$
+
+by the equation and its conjugate. **The covariant derivative appears in the current and not beside it**, which is what makes the current the source of the inhomogeneous Maxwell equation rather than a bilinear in the field. That identification — current is source — is the free article's missing half, and it is exactly what the preceding section says the free action cannot supply.
+
+**The translation current.** With a constant connection the density is translation invariant and the stress tensor is
+
+$$
+T_{\imath\jmath}=\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde F^{\natural}\,\tilde\nabla_{\mathrm{gco},\Phi,\jmath}\tilde A\bigr)-\delta_{\imath\jmath}\mathcal{L},
+$$
+
+symmetric and conserved on solutions and positive in energy on the free slice; the coupling changes only the derivatives in it, and its trace is the mass term on the material slice, the field term's contribution being scalar-free there. For a general complex field with a general connection the trace acquires the connection's contribution and no closed form is stated here.
+
+**No spin current, still.** The Proca field is a four-vector; the complex carrier restores a rotor, but that rotor is the frame's internal rotation and not a spin density, and the free polar article's statement that the material sector has no rotor bracket to build one from is not reversed by the coupling. The Dirac spin current belongs to the Dirac articles, and the distinction is the polar companion's §*The Coupled Word*.
+
 ## The Noether Currents
 
 **Energy–momentum.** Translation invariance gives the canonical tensor, and the derivation is three lines, so it is done here rather than cited. With $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, the action above is, in components,

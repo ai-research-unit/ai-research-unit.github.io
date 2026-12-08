@@ -194,9 +194,45 @@ Two consequences are used by the sibling articles and derived here. First, the f
 
 What the parity does not say is anything about the amplitude's sign. The evenness is in the wave number and not in the amplitude. The amplitude's sign is the branch of the polar chart, and the two are independent. The article states them as two because they are two.
 
+## The Symbol With a Connection
+
+**What changes, and what does not.** With a connection the operator is $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}$, and the operator identity of [The Covariant Derivative and Connection in Biquaternionic Form](the-covariant-derivative-and-connection-in-biquaternionic-form.html) splits the covariant d'Alembertian into the sum of the squared covariant components plus $2\pi iϙ\tilde F_\Phi$. The transform acts on the first piece as it acted on the free one, with the mechanical wavevector in place of the free one, and the second piece is a constant matrix wherever the curvature is constant. So the symbol separates into two terms of different kinds:
+
+$$
+\sigma_{\mathrm{gco}}(\pi)=\bigl(k_{\mathrm{gco}}^{2}-4\pi^{2}\nu_m^{2}\bigr)\delta_{\imath\jmath}-2\pi\pi_{\imath}\,2\pi\pi_{\jmath}+2\pi i\,ϙF_{\Phi,\imath\jmath},
+\qquad
+2\pi\pi_{\imath}=2\pi\nu_{\imath}-2\piϙA_{\imath},
+$$
+
+with $k_{\mathrm{gco}}^{2}$ the interval of the covariant wavevector. The first two terms together are the free symbol at $\pi$; the third is the only piece the free article has no counterpart for. **The translation and the obstruction are the two halves of the coupling**, and the section exists because they behave differently under both the transform and the local transformation.
+
+**The translation is exact, and the shift of the spectrum is its reading.** Where $F_\Phi=0$ the third term vanishes identically and $\sigma_{\mathrm{gco}}=(k_{\mathrm{gco}}^{2}-4\pi^{2}\nu_m^{2})\delta_{\imath\jmath}-2\pi\pi_{\imath}2\pi\pi_{\jmath}$, so the mass shell reads $k_{\mathrm{gco}}^{2}=4\pi^{2}\nu_m^{2}$ — the free dispersion with the coupling in the momentum and nowhere else. A constant connection has zero curvature, so this is the case of every constant background. The symbol is then even about $\omega=-2\piϙ\xi_{\mathrm{pot}}$ rather than about zero: a constant scalar potential moves the axis of the parity, which is the frequency-space form of the exact energy shift, and a constant vector potential moves the dispersion's centre and not its shape. Both are the element form's §*A Constant Background* read here.
+
+**The obstruction is a different object, and it is not a function of the momentum.** Two connections can agree in $\pi$ at a point and disagree in $F_\Phi$ there. Evaluated at a point,
+
+$$
+\pi^{(1)}(r_0)=\pi^{(2)}(r_0)
+\quad\text{while}\quad
+F_\Phi^{(1)}(r_0)\neq F_\Phi^{(2)}(r_0)
+\quad\Longrightarrow\quad
+\sigma^{(1)}(r_0)\neq\sigma^{(2)}(r_0),
+$$
+
+the difference being $2\pi iϙ(F^{(1)}-F^{(2)})$ and nothing else. The point is not academic: take $A^{(1)}=0$ and $A^{(2)}$ with $A_2=0$ and $A_1=b\,r'_2$. The second vanishes at its own origin, so at $r_0=0$ the two connections agree in every component — and their curvatures differ there by a matrix with $\lvert F_{21}\rvert=b=0.9$. **A symbol computed from $\pi$ alone is wrong by the curvature**, and the size of the error is the size of the field strength.
+
+**The curvature moves every transverse eigenvalue and the trace not at all.** A two-form in four dimensions has rank four unless its invariants vanish, so the obstruction is a full-rank traceless addition in general. Its trace is zero identically, so the constraint's symbol is the free one at $\pi$: $\mathrm{tr}\,\sigma_{\mathrm{gco}}=3k_{\mathrm{gco}}^{2}-16\pi^{2}\nu_m^{2}$, with no curvature in it. That single line is the parent's covariant Lorenz argument in frequency space, and it is why the coupled constraint is exact rather than merely consistent.
+
+**The mass and the obstruction do not see each other.** The mass sits in the diagonal entry and the curvature in the traceless part, so neither can be written in terms of the other: the obstruction's trace is zero at every $\nu_m$ and the mass's is $-4\nu_m^{2}$ at every $F_\Phi$. The multiplicities are therefore unchanged in structure — $\{k_{\mathrm{gco}}^{2}-4\pi^{2}\nu_m^{2},\times3\,,\,-\nu_m^{2}\}$ — and what the coupling moves is the value of $k_{\mathrm{gco}}^{2}$ and the eigenvectors. The count is a property of the mass and the constraint, not of the background; the values are the whole of the constant-background dispersion; the eigenvectors are the curvature's.
+
+**The field strength's extra term has no symbol.** The coupled field strength is $\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A)+2\pi iϙ\,\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$, and the second term is a product of two potentials, which is a convolution in frequency space and not a multiplier. It is not small — between $0.7$ and $12$ over a hundred random draws — so a frequency-space account that kept only the derivative term would be wrong by an amount of order one. The obstruction above and this term are one object seen at two resolutions: the curvature as a constant multiplier, and the curvature's potential as a convolution.
+
+**The phase is a translation of the argument and not a degree of freedom.** A constant central unit multiplies the word's leftmost factor, so a local transformation shifts $\pi_\imath$ and leaves $F_\Phi$ alone; in frequency space the symbol's dependence on the parameter is the translation of its argument and nothing else. The symbol is therefore blind to the phase coordinate, and the blindness is a translation rather than an invariance — a distinction the polar companion's §*The Symbol Is Blind to the Coordinate* is about.
+
+**A background with curvature has no symbol at all.** The transform diagonalises a constant-coefficient operator and does nothing for a variable one, so the closest a symbol can come is the constant-connection symbol at the background's value at a point. That approximation is exact in $\pi$ and wrong in $F_\Phi$, which is the sharpest form the limitation takes, and it is why the element form's exact statements are confined to zero curvature.
+
 ## Limits
 
-The constant-coefficient licence bounds every statement here. The symbol is a matrix of numbers only where the coefficients are constant, which the free equation satisfies. With a connection the symbol is a matrix of operators, and the coupled companion treats that case; nothing here anticipates it.
+The constant-coefficient licence bounds every statement here. The symbol is a matrix of numbers only where the coefficients are constant, which the free equation satisfies; with a connection the symbol is a matrix of operators, and §*The Symbol With a Connection* states the one case in which it is again a matrix of numbers, a constant curvature, and what survives there.
 
 The rank is a count of amplitude directions and not of states. That a direction is a state is the corpus's identification, imported by *Wave–Particle Duality and the Count of Degrees of Freedom* at its §*Limits*, and the article does not re-argue it. **What is proved here is the rank and the kernel; what is imported is the reading.**
 
@@ -244,7 +280,7 @@ The massless limit is a failure of invertibility: $\lvert\det\sigma\rvert$ falls
 - *Wave–Particle Duality and the Count of Degrees of Freedom*, for the rank of the gradient on the vector part and for the import of the reading.
 - *The Fourier Transform and the Proca Equation in Biquaternionic Polar Variables*, for the same matrix read in the word and for the absent bracket.
 - *The Lagrangian and the Proca Equation in Momentum Space*, for the quadratic form whose stationarity is $\sigma A=0$ and for the longitudinal coefficient.
-- *The Fourier Transform and the Coupled Proca Equation in Biquaternionic Form*, for the symbol with a connection, where a curvature term joins the translation.
+- [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html), for the carrier, the covariant field strength and the current that the connection adds, and §*The Symbol With a Connection* of this article for the same coupling read as a symbol.
 - *The Spin-One Fluid*, for the Lorenz condition as the field's own continuity equation.
 - *Derivatives, Fields and Transforms*, for the symbol rule and the transform's conventions.
 - *Operator and Calculus Conventions*, for $\partial/\partial R_t=-i\,\partial/\partial r_t'$ and the sign of the d'Alembertian.

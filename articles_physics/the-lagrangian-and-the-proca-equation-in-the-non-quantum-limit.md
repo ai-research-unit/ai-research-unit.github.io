@@ -173,6 +173,62 @@ Does not add.
 *No ray.* There is no phase to vary into a guidance equation.
 
 *No estimate.* With no small parameter there is nothing to estimate, and no claim is made.
+
+## The Coupled Limit
+
+**The same deletion, a different carrier, and the opposite verdict.** The section exists because every negative statement above is a statement about the *real* word, and the coupled field's word is complex. The action with the complex word substituted,
+
+$$
+S=\int\mathrm{d}^{4}\varrho\;\Bigl\{\tfrac12\sum_{\imath}\varepsilon_{\imath}\bigl(\partial_{\imath}\varrho\bigr)^{2}
++\tfrac12\varrho^{2}\sum_{\imath}\varepsilon_{\imath}\bigl(\kappa_{\mathrm{kin},\imath}\bigr)^{2}
+-\tfrac12 4\pi^{2}\nu_m^{2}\varrho^{2}\mathcal{V}
++\text{(the frame's terms)}\Bigr\},
+\qquad
+\kappa_{\mathrm{kin},\imath}=\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+2\piϙA_{\imath},
+$$
+
+with $\mathcal V$ the invariant length's frame factor, is the free action plus one block and one substitution. The block ledger is the section's content:
+
+| block | derivative count | order |
+|---|---|---|
+| $\tfrac12\sum_{\imath}\varepsilon_{\imath}(\partial_{\imath}\varrho)^{2}$ | two on the amplitude | $2$ |
+| $\tfrac12\varrho^{2}\sum_{\imath}\varepsilon_{\imath}(\kappa_{\mathrm{kin},\imath})^{2}$ | two on the phase | $0$ |
+| $-\tfrac12 4\pi^{2}\nu_m^{2}\varrho^{2}\mathcal{V}$ | none, but depends on the frame | $0$ |
+| the frame's terms | two on the frame's connections | $2$ |
+
+**The deletion is across two orders, so it is controlled.** The amplitude's block is order two; the mass block and the phase block are order zero; and the deletion of the first against the second is a deletion of $\epsilon^{2}$ with $\epsilon=1/(\pi_\Phi L)$. That is the whole difference from the free case, and it is a difference of carrier and not of action: a complex word's phase absorbs the oscillation, so the amplitude's gradient is a slow gradient, while a real word has no phase and its amplitude's gradient is the oscillation itself.
+
+**One block, two verdicts.** The ledger across the two Proca articles:
+
+| action | carrier | deleted block | ratio to the kept blocks | exact on |
+|---|---|---|---|---|
+| free Proca | real | $\tfrac12(\partial\varrho)^{2}$ | order one | nothing |
+| coupled Proca | complex | $\tfrac12(\partial\varrho)^{2}$ | $\epsilon^{2}$ | constant envelopes |
+
+For $\tilde A=A_0e^{i(2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t)}\tilde U$ with constant $A_0$ and $\tilde U$, the amplitude's kinetic term vanishes identically, so the truncated action reproduces every constant-envelope plane wave exactly and its corrections are what a varying envelope costs. The limit's error is exactly the envelope's curvature and nothing else, which is the strongest statement available in the family. **A reader who carries the free article's verdict across to the coupled field will be wrong, and the error is the word's second factor.**
+
+**The three variations, and which are constraints.** Varying the phase returns the covariant transport,
+
+$$
+\partial_{r'_t}\bigl(\rho_{\mathrm{num}}\mathcal E\bigr)+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\pi\bigr)=0,
+\qquad
+\vec\pi=\frac{1}{2\pi}\vec\kappa_{\mathrm{kin}},
+$$
+
+the continuity equation for the charge density and the mechanical current — exact in the pair and unchanged by the deletion, because the deleted block carries no phase. Varying the amplitude with the block deleted gives the mass shell as a constraint,
+
+$$
+\sum_{\imath}\varepsilon_{\imath}\bigl(\kappa_{\mathrm{kin},\imath}\bigr)^{2}+4\pi^{2}\nu_m^{2}\mathcal V=0
+\qquad\Longleftrightarrow\qquad
+\mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}\mathcal V ,
+$$
+
+and keeping the block would add $\Box_\Phi\varrho/\varrho$, the quantum potential, to the right. Varying the frame gives the polarisation's transport, exact as an Euler–Lagrange system and not as a formula, since the invariant length is not displayed in closed form in the six angles. **The amplitude's equation is the constraint because no term of the truncated density carries a time derivative of $\varrho$**; at $\nu_m=0$ that right side vanishes and $\varrho$ propagates, which is the massless chart's different count.
+
+**The coupling reaches the constraint and not the mass.** Two brackets out of four: the potential is central with a temporal and a spatial slot, so it enters the phase's bracket and the frame's transport through the covariant derivative, and it enters neither the mass block nor the rotor. The structural ledger is three statements, each exact: the Lorenz condition is covariantised, because it is the scalar part of a covariant divergence; the mass shell is not, because the mass term is unchanged; and the spin direction is not, because the connection cannot reach it. Set the connection to a pure gradient, $\tilde A_\Phi=\partial\Lambda$: the covariant derivative shifts by a central element, the curvature is unchanged, the constraint's scalar part is unchanged because the extra term is a divergence, and the mass block never sees it. So the orbit is a direction in which only the phase moves, and the three-way split is visible in one choice.
+
+**What this section adds, and what it still does not.** It adds the phase's guidance equation, which the free rung does not have — the "no ray" of the section above becomes a ray here — and it adds the controlled limit, which the free rung does not have. It does not add a closed mass term in the six angles, a constraint algebra, or a derivation of the force; the frame's variation stays formal, and the Lorentz force is read from the shell's gradient as before. The coupled field's equation still does not descend from a variational principle in the chart alone — it descends from the element form's action, which is [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html)'s, and the chart reads it.
+
 ## Summary
 With the real word substituted, the Proca action's amplitude sector is $\tfrac12(\partial \varrho)^{2}-\tfrac12\nu_m^{2}\varrho^{2}$ plus the frame's terms, and both amplitude blocks carry two derivatives and a factor $\nu_m^{2}$.
 
@@ -194,6 +250,7 @@ The comparison with the other families is the ledger: the Klein–Gordon and Dir
 | $\omega$ | The real plane wave's frequency, $\omega^{2}-\lvert2\pi\vec\nu_{\Phi}\rvert^{2}=4\pi^{2}\nu_m^{2}$ |
 ## Further Reading
 - [The Free Proca Equation in Biquaternionic Form](the-free-proca-equation-in-biquaternionic-form.html), the element parent.
+- [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html), for the complex carrier, the covariant field strength and the charge that the coupled chart's phase bracket carries.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.
 ## Verification
 The derivative counts were checked from the display. The amplitude's kinetic term carries two derivatives on $\varrho$; the mass term carries none; the frame's terms carry two on the connection. The counts are an inspection and they are exact.

@@ -83,7 +83,7 @@ $$
 
 **Physical.** The masses are the absolute values of the eigenvalues, $3\lvert y\rvert v$ and $\lvert y\rvert v$, so the physical-mass ratio is $3$.
 
-**Which one is the statement.** The sign of the lepton entry is a phase of the Dirac pair. A chiral rotation of the lepton field, $\xi_{\ell}\to e^{i\alpha\gamma_{5}}\xi_{\ell}$, flips the sign of its mass term and leaves every other term of the action invariant, because the kinetic row is chiral and the gauge row is vector-like. So the signed ratio $-3$ and the physical ratio $3$ carry the same information, and the physical form is the one a measurement compares against. The article writes the signed ratio where it is doing linear algebra and the physical ratio where it is doing physics.
+**Which one is the statement.** The sign of the lepton entry is a phase of the Dirac pair. A chiral rotation of the lepton field, $\xi_{\ell}\to e^{i\alpha\mathsf{V}_{\mathrm{vol}}}\xi_{\ell}$ with $\mathsf{V}_{\mathrm{vol}}\equiv-iR_{\vec e_z}$ the chirality operator, flips the sign of its mass term and leaves every other term of the action invariant, because the kinetic row is chiral and the gauge row is vector-like. So the signed ratio $-3$ and the physical ratio $3$ carry the same information, and the physical form is the one a measurement compares against. The article writes the signed ratio where it is doing linear algebra and the physical ratio where it is doing physics.
 
 **Why neither ratio moves with $t$.** $\Xi_{0}$ is a projector on the traceless part: the trace coordinate cancels in the subtraction. There is no expansion in $t/v$ and no remainder.
 
@@ -184,7 +184,7 @@ The first is independent of $\tau$; the second is not. They agree at $\tau=0$ an
 
 **Under the trace shift it is invariant, and this is the definition.** $\Xi\to\Xi+\mathbb 1$ leaves $\Xi_{0}$ fixed, so it leaves the mass matrix fixed and the ratio fixed. A reader who wants a one-line proof of the case's central claim can take this one: the ratio cannot depend on $t$ because the mass matrix does not.
 
-**Under the chiral rotation the sign flips.** $\xi_{\ell}\to e^{i\alpha\gamma_{5}}\xi_{\ell}$ flips the lepton entry's sign and leaves the three quark entries' signs alone, because only the lepton field is rotated. So $-3\mapsto+3$ and the physical ratio is unchanged. The symmetry is what makes "signed" and "physical" two names for one number.
+**Under the chiral rotation the sign flips.** $\xi_{\ell}\to e^{i\alpha\mathsf{V}_{\mathrm{vol}}}\xi_{\ell}$ flips the lepton entry's sign and leaves the three quark entries' signs alone, because only the lepton field is rotated. So $-3\mapsto+3$ and the physical ratio is unchanged. The symmetry is what makes "signed" and "physical" two names for one number.
 
 **Under $CP$ the same thing happens.** The mass matrix's phases are the $CP$-odd data, and a single matrix with a real spectrum has none: $\mathbb M=yvD$ is real, so $CP$ acts on it as complex conjugation and leaves it fixed. The sign of the lepton entry is a convention fixed by the chiral rotation and not a $CP$ phase — which is why the case has no matter $CP$ violation, as the gauge-identity article states.
 

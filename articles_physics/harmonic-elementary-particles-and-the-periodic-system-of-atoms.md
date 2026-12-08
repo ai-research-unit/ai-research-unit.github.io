@@ -301,9 +301,9 @@ $$
 and each successive octave doubles the previous one, so that the frequency of the $k$-th tone in the $n$-th octave is
 
 $$
-\omega_{n\imath} = 2^n\gamma_{\imath}\,\omega,
+\omega_{n\imath} = 2^n\varrho_{\imath}\,\omega,
 \qquad
-\gamma_{\imath} \in \left\{1, \tfrac98, \tfrac54, \tfrac43, \tfrac32, \tfrac53, \tfrac{15}{8}, 2\right\},
+\varrho_{\imath} \in \left\{1, \tfrac98, \tfrac54, \tfrac43, \tfrac32, \tfrac53, \tfrac{15}{8}, 2\right\},
 $$
 
 where $\omega$ is the fundamental. The hydrogen atom is the tone *do* of the first octave. All the ratios were verified as stated: they are the classical just scale, they are rational, and consecutive octaves differ by the factor $2$.
@@ -312,10 +312,10 @@ The argument for a *pure* scale rather than the familiar twelve-tone equal tempe
 
 Two limits on the argument must be stated with it. First, the reasoning is about **commensurability**, which is a statement about superposition, not about atoms; nothing in the model couples an atom to another atom's tone, so the harmony that the argument establishes has nothing to act on. Second, the mapping from tones to elements is never fixed. The paper says only that the frequency, and hence the mass, increases with the tone, that the number of tones in an octave can grow with the octave, and that the previous octave's tones must be present. That leaves the assignment of an element to a tone free, and it does not touch the actual row lengths of the periodic table — $2, 8, 8, 18, 18, 32, 32$ — which the just scale's eight tones per octave do not produce.
 
-Since the one quantitative prediction the programme makes is that atomic masses stand in the ratios $2^n\gamma_{\imath}$, it is worth testing. It fails as stated, and it fails in the two ways such tests usually fail.
+Since the one quantitative prediction the programme makes is that atomic masses stand in the ratios $2^n\varrho_{\imath}$, it is worth testing. It fails as stated, and it fails in the two ways such tests usually fail.
 
 - **Read in mass order, it is wrong immediately.** With the lightest atoms assigned to the tones of the first octave in order, the mass of helium should be $\tfrac98$ of hydrogen's, whereas the measured ratio is about $3.97$.
-- **Read with a free octave for each element, it is vacuous.** If each element may sit on any tone of any octave, then all but lithium and nitrogen among the eight lightest atomic weights lie within about one per cent of some $2^n\gamma_{\imath}$ — but so they must, because the scale's ratios are ratios of small integers and atomic weights are close to integers, the mass number dominating the atomic weight. The test is not whether a weight is near a simple rational, which is nearly always true, but whether the simple rational is *predicted*; and the counterexample is lithium, whose weight ratio $6.885$ is not near any $2^n\gamma_{\imath}$ while being within $1.6$ per cent of the plain integer $7$, which is not in the scale at all.
+- **Read with a free octave for each element, it is vacuous.** If each element may sit on any tone of any octave, then all but lithium and nitrogen among the eight lightest atomic weights lie within about one per cent of some $2^n\varrho_{\imath}$ — but so they must, because the scale's ratios are ratios of small integers and atomic weights are close to integers, the mass number dominating the atomic weight. The test is not whether a weight is near a simple rational, which is nearly always true, but whether the simple rational is *predicted*; and the counterexample is lithium, whose weight ratio $6.885$ is not near any $2^n\varrho_{\imath}$ while being within $1.6$ per cent of the plain integer $7$, which is not in the scale at all.
 
 The programme's own admission is worth recording in its own words: it says that its model is "completely different, deterministic, based on the definition of real physical characteristics of elementary particles and atoms, not probabilistic". That is a statement of what the author intends the model to be. It is not an argument against the quantum theory, because it does not engage with the reasons that theory is probabilistic — the violation of the Bell inequalities, which the corpus treats in its own articles — and a deterministic model that reproduces no quantum number cannot displace a stochastic one that reproduces millions of them.
 
@@ -356,8 +356,8 @@ Not established, and not derivable from the algebra.
 10. **The spinor density.** $\sum_{\imath}r_{,\imath}^2=1$ makes the weights $r_{,1}^2$ and $r_{,2}^2+r_{,3}^2$ complete, so $W_{00}^{\,1}=\tfrac12\omega^2(j_0^2+j_1^2)$, the pulsar's density.
 11. **The dichotomy.** The central scalar part is $\omega$ for the spherical pulsar and $0$ for every spinor and every pulsar with $n\geq1$: one heavy particle and an unlimited light family.
 12. **The convolution.** $D(S_{\vec s}f)=S_{\vec s}(Df)$ because a shift commutes with a derivative, so $K=\sum_{l,m,n}a_{lmn}\delta(r_x-lh_l)\delta(r_y-mh_m)\delta(r_z-nh_n)$ gives a lattice of shifted particles that is again a monochromatic solution.
-13. **The scale.** Ratios $1,\tfrac98,\tfrac54,\tfrac43,\tfrac32,\tfrac53,\tfrac{15}8,2$ with $\omega_{n\imath}=2^n\gamma_{\imath}\omega$: eight tones per octave and consecutive octaves differing by the factor $2$.
-14. **The mass test.** Helium at $\tfrac98$ of hydrogen against the measured $3.97$; lithium at $6.885$ within $1.6\%$ of $7$, and $7$ is not one of the $2^n\gamma_{\imath}$.
+13. **The scale.** Ratios $1,\tfrac98,\tfrac54,\tfrac43,\tfrac32,\tfrac53,\tfrac{15}8,2$ with $\omega_{n\imath}=2^n\varrho_{\imath}\omega$: eight tones per octave and consecutive octaves differing by the factor $2$.
+14. **The mass test.** Helium at $\tfrac98$ of hydrogen against the measured $3.97$; lithium at $6.885$ within $1.6\%$ of $7$, and $7$ is not one of the $2^n\varrho_{\imath}$.
 
 ## Summary
 
@@ -367,7 +367,7 @@ The spherically symmetric pulsar is $\omega(j_0(\omega r) + j_1(\omega r)\vec u_
 
 The one construction in the paper that the corpus did not already have is the **convolution**: since a constant-coefficient differential operator commutes with convolution, convolving any monochromatic solution with an arbitrary structural biquaternion $K(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ yields another solution, and choosing $K$ to be an inhomogeneous lattice of shifted $\delta$-functions produces a lattice of shifted harmonic pulsars — the paper's crystal, body, tissue and filament construction. This part is algebra and it was verified; the naming of the products as crystals is interpretation, and the lattice steps, weights and frequencies are free parameters, as everything else discrete in the programme is.
 
-What the algebra does not supply is everything the particle interpretation needs. The Helmholtz equation carries no boundary condition, so no frequency is selected and there is no spectrum; the identification of frequency with mass carries no constant, so no mass is predicted; the algebra has no spin or statistics, so the quantum names are labels on a heavy/light split; and the "hydrogen atom" shares nothing with the corpus's hydrogen articles but the spherical harmonics. The periodic system is placed on the just-intonation scale by hand, and its one testable consequence — that atomic masses stand in the ratios $2^n\gamma_{\imath}$ — fails in mass order (helium would be $\tfrac98$ of hydrogen, and is $3.97$ times it) and is vacuous when the octave is free, since the scale's ratios are simple rationals and atomic weights are near integers. The argument that the pure scale is required for commensurability is correct in itself and has nothing in the model to act on.
+What the algebra does not supply is everything the particle interpretation needs. The Helmholtz equation carries no boundary condition, so no frequency is selected and there is no spectrum; the identification of frequency with mass carries no constant, so no mass is predicted; the algebra has no spin or statistics, so the quantum names are labels on a heavy/light split; and the "hydrogen atom" shares nothing with the corpus's hydrogen articles but the spherical harmonics. The periodic system is placed on the just-intonation scale by hand, and its one testable consequence — that atomic masses stand in the ratios $2^n\varrho_{\imath}$ — fails in mass order (helium would be $\tfrac98$ of hydrogen, and is $3.97$ times it) and is vacuous when the octave is free, since the scale's ratios are simple rationals and atomic weights are near integers. The argument that the pure scale is required for commensurability is correct in itself and has nothing in the model to act on.
 
 The corpus's relation to this part of the programme is therefore the same as to the rest of it, and the same verdict applies with less to be said in praise of the additions: the monochromatic algebra — the factorisation, the Helmholtz correspondence, the pulsar and spinor closed forms, and the convolution that builds periodic structures from a single solution — is a genuine and reusable piece of the biquaternion formalism, and the particle, atom, crystal and periodic-system interpretations built on it are choices, none of which is forced by that algebra.
 
@@ -402,8 +402,8 @@ The corpus's relation to this part of the programme is therefore the same as to 
 | $W = \tfrac12(|s|^2 + \|\vec V\|^2)$ | Energy density (scalar part of $\tilde{\Sigma}_{\Psi}$) |
 | $\vec P$ | Poynting analogue (vector part of $\tilde{\Sigma}_{\Psi}$) |
 | $\omega_0$ | Frequency of the "elementary hydrogen atom" |
-| $\gamma_{\imath}$ | Just-scale ratios $\{1,\tfrac98,\tfrac54,\tfrac43,\tfrac32,\tfrac53,\tfrac{15}{8},2\}$ |
-| $\omega_{n\imath} = 2^n\gamma_{\imath}\omega$ | Frequency of tone $k$ in octave $n$ |
+| $\varrho_{\imath}$ | Just-scale ratios $\{1,\tfrac98,\tfrac54,\tfrac43,\tfrac32,\tfrac53,\tfrac{15}{8},2\}$ |
+| $\omega_{n\imath} = 2^n\varrho_{\imath}\omega$ | Frequency of tone $k$ in octave $n$ |
 
 ## Further Reading
 
