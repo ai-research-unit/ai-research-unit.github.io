@@ -18,7 +18,7 @@ The equation. The coupled Klein–Gordon equation is the free one with covariant
 $$
 (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi,
 \qquad
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+iϙ\tilde A_\Phi,
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi,
 \qquad
 \tilde A_\Phi=i\,a'_t\,e_t+\vec A,
 $$
@@ -60,7 +60,7 @@ and the four terms are the free article's four brackets with the connection's sh
 | $\tilde u_{\mathrm r}^{-1}(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm b})\tilde u_{\mathrm r}$ | Hermitian | none |
 | $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}$ | real vector part | none |
 
-The third and fourth rows are rows of zeros on the central field, and that is why the scalar case is the clean one. The boost has no rapidity to carry and the rotor no axis, so both frame brackets vanish identically and the connection has only the two central brackets to reach. On the central field the coupling is therefore a shift of both central brackets and of nothing else, and the two shifts are one substitution: the real one enters the mass shell as the potential's share of the energy, the imaginary one as its share of the momentum. **A table that assigns the connection to the phase bracket alone is right for the three spatial slots and wrong for the temporal one**, and the rest of this article reads the two together.
+The third and fourth rows are rows of zeros on the central field, and that is why the scalar case is the clean one. The boost has no rapidity to carry and the rotor no axis, so both frame brackets vanish identically and the connection has only the two central brackets to reach. On the central field the coupling is therefore a shift of both central brackets and of nothing else, and the two shifts are one substitution: the real one enters the mass shell as the potential's share of the energy, the imaginary one as its share of the momentum. The rest of this article reads the two together.
 
 What that says in the fluid's letters. The two central brackets name the energy and the momentum, so the two shifts are one shift of the four-momentum and hence of the velocity:
 
@@ -219,7 +219,7 @@ A reader's objection, and the answer. The objection is that the mechanical veloc
 Twelve statements, each one line, and each with its reason. This is what the charged scalar fluid is.
 
 1. The word is unchanged and the coupling is a shift, not a parameter. The scale, the angle and the branch; the connection enters the two central brackets and neither frame bracket, and the count of the field's data is the free article's.
-2. The marker density is $\varrho^{2}$ and the conserved density is the mechanical phase rate times it. $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙca'_t)/m$, and it is invariant, which the free one was not.
+2. The marker density is $\varrho^{2}$ and the conserved density is the mechanical phase rate times it. $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙa'_t)/m$, and it is invariant, which the free one was not.
 3. The velocity is the mechanical momentum over the mass, and it is the only velocity the fluid has. It is invertible exactly where $Q_{\mathrm{qnt}}$ vanishes, as before.
 4. The flow is irrotational exactly where the field strength vanishes. $\omega=ϙF/m$, exact, with no quantum correction.
 5. The vorticity's rank is the field strength's: $0$, $2$ or $4$, and $4$ exactly where $\vec E\cdot\vec B\ne0$. No free fluid of the block reaches rank four with its vorticity proper.
@@ -228,7 +228,7 @@ Twelve statements, each one line, and each with its reason. This is what the cha
 8. The force is the Lorentz force plus the free quantum gradient, and the free acceleration law is the $ϙ=0$ case of the coupled one, term for term.
 9. There is no new stress. The quantum stress is the free article's Korteweg stress, unchanged, and the field's stress is the field's.
 10. There is still no equation of state. $Q_{\mathrm{qnt}}$ carries two derivatives of $\ln \varrho$, and no function of the density's value produces it.
-11. The charge density's sign can change on a fixed branch, at $|ϙca'_t|=|E|$, and the number density's cannot: the boundary moves and does not vanish.
+11. The charge density's sign can change on a fixed branch, at $|ϙa'_t|=|E|$, and the number density's cannot: the boundary moves and does not vanish.
 12. The degenerate set is unchanged. $\varrho=0$, codimension two, and the connection cannot reach it because the connection cannot reach the scale.
 
 ## The Three Charged Fluids
@@ -295,7 +295,7 @@ The vorticity is $ϙF/m$ exactly, so the fluid is irrotational exactly where the
 
 The force is the Lorentz force plus the free quantum gradient, $\mathrm{d}\vec p_{\mathrm{mech}}/\mathrm{d}t=-ϙ(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, and it comes from the one gradient of the coupled mass shell. The quantum potential, the Korteweg stress and the absence of an equation of state are untouched, because the field is external and the amplitude is untouched.
 
-The charge-sign boundary moves with the potential at $|ϙca'_t|=|E|$ and is invariant, and the number density's sign never moves. The degenerate set is $\varrho=0$, as it was. The reverse map's domain is now a set of triples — density, action, connection — and it is well defined on orbits rather than on triples.
+The charge-sign boundary moves with the potential at $|ϙa'_t|=|E|$ and is invariant, and the number density's sign never moves. The degenerate set is $\varrho=0$, as it was. The reverse map's domain is now a set of triples — density, action, connection — and it is well defined on orbits rather than on triples.
 
 ## Summary of Notation
 
@@ -312,7 +312,7 @@ The charge-sign boundary moves with the potential at $|ϙca'_t|=|E|$ and is inva
 | $\tilde P_\Phi=iE e_t+\vec p$ | The canonical momentum; $E=-\frac{1}{2\pi}\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ |
 | $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$ | The mechanical momentum; invariant |
 | $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-1-2Q_{\mathrm{qnt}}/m$ |
-| $\rho_{\mathrm{chg}}$ | The conserved density; $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙca'_t)/m$ |
+| $\rho_{\mathrm{chg}}$ | The charge density; $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙa'_t)/m$ |
 | $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ | The field strength; $\det F$ is $(\vec E\cdot\vec B)^{2}$ up to a factor |
 | $\omega_{\imath\jmath}$ | The vorticity; $\omega=ϙF/m$ |
 | $\digamma_{\mathrm{flx}}$ | The flux through a loop; $\oint\vec A\cdot\mathrm{d}\vec l$ |
