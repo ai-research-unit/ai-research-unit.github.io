@@ -139,7 +139,7 @@ $$
 
 the scalar, the vacuum expectation value and the connection sharing one dimension because each is fixed by a kinetic row of one shape, and the spinor carrying the normalization that its own kinetic row fixes. These are the dimensions of the physical identification and not of the algebraic element, which carries no unit until it is identified, and the identification is what a density makes.
 
-**The curvature block.** The connection of the display is the SI four-potential divided by $\sqrt{\mu_0}$ — a normalization of the field and not a choice of units — and that normalization is $1$ here. The term $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is the number $1$: the two curvatures are inverse lengths, the measure supplies the four-volume, and the quarter is a pure coefficient.
+**The curvature block.** The connection of the display is the four-potential with the SI normalization divided out — a normalization of the field and not a choice of units — and that normalization is $1$ here. The term $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is the number $1$: the two curvatures are inverse lengths, the measure supplies the four-volume, and the quarter is a pure coefficient.
 
 **The scalar kinetic block.** $\tfrac12\sum_{\mu}\varepsilon_{\mu}\frac{\partial h}{\partial r_{\mu}}\frac{\partial h}{\partial r_{\mu}}$ is $1$. The derivative is taken against a length; written against the time, the same term is $\frac{1}{2}\bigl(\frac{\partial h}{\partial t'}\bigr)^{2}-\frac12\lvert\nabla h\rvert^{2}$, with $c=1$ so that no $1$ appears and one length per coordinate is all the measure carries.
 
@@ -315,7 +315,6 @@ The density is the integrand and the action is the integral, and the difference 
 | $n$ | the instanton number, the integer that counts quanta of action in the integral of the topological density, $\int d^{4}r_{\Phi}\,\frac{g_s^{2}}{32\pi^{2}}\sum\varepsilon\varepsilon G\tilde G=\frac{n}{2\pi}$ |
 | $\Gamma$ | the effective action, $S+\frac{1}{2\pi}\Gamma_1+\cdots$ |
 | $h$, $\frac{1}{2\pi}$ | the constant of action is $1$; the factor $\frac{1}{2\pi}$ is what the reduced constant leaves behind when a radian is meant |
-| $\mu_0=1/\epsilon_0$, $\epsilon_0$ | the SI constants of the field; the connection of the display is $A^{\mathrm{SI}}/\sqrt{\mu_0}$, so the speed of light of the curvature term stands in $\mu_0$ |
 | $\nu_m=m$ | the wave number a quadratic term carries, an inverse length; the inverse Compton length, and never the mass itself |
 | $g$ | a coupling of the display, a pure number |
 

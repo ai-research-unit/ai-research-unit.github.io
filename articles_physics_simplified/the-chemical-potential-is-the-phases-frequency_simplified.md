@@ -31,7 +31,7 @@ The chemical potential is the fourth component of the same gradient whose spatia
 | flow | $\vec\nabla_\Phi S$ | $1/m$, the mass | the momentum |
 | energy per particle | $-\partial_{t'}S$ | none; already an energy | the time |
 | phase frequency | $-\partial_{t'}\theta_{\mathrm{pha}}$ | $\frac{1}{2\pi}$ | the phase's shift |
-| temperature | the period $\beta$ | $k_B$ | the entropy |
+| temperature | the period $\beta$ | none; the temperature is the scale | the entropy |
 
 The fourth row is the article's claim, the fifth its context — the row the reverse map does not display, because that map is written at fixed time.
 
@@ -47,7 +47,7 @@ The count is the scalar column's. The identification is general — a word with 
 
 ### 3. The twist: $\mu$ is the holonomy of the thermal circle
 
-At temperature $T$ the imaginary-time direction is a circle of circumference $\beta=\frac{1}{2\pi T}$ ($k_B$ Boltzmann's constant). Transport the phase once around that circle and it does not return to itself:
+At temperature $T$ the imaginary-time direction is a circle of circumference $\beta=\frac{1}{2\pi T}$ . Transport the phase once around that circle and it does not return to itself:
 
 $$
 \theta_{\mathrm{pha}}(\tau+\beta)-\theta_{\mathrm{pha}}(\tau)=-2\pi\beta\mu_{\mathrm{chm}}=-\beta\omega_\mu ,

@@ -211,7 +211,7 @@ $$
 $$
 
 $$
-\Xi=\frac{1}{4\pi\epsilon_0}\Bigl[\frac{ϙ}{r}+\frac{\vec p\!\cdot\!\vec u}{r^{2}}+\frac{1}{2r^{3}}\mathcal Q_{ij}\vec u_i\vec u_j+\cdots\Bigr].
+\Xi=\frac{1}{4\pi}\Bigl[\frac{ϙ}{r}+\frac{\vec p\!\cdot\!\vec u}{r^{2}}+\frac{1}{2r^{3}}\mathcal Q_{ij}\vec u_i\vec u_j+\cdots\Bigr].
 $$
 
 **The non-trivial claim.** The algebra $\mathbb{B}=\mathbb{B}_C\oplus\mathbb{B}_V=D^{(0)}\oplus D^{(1)}$ carries only the monopole and the dipole. The quadrupole is the symmetric traceless square of the vector, and it is therefore the first multipole that the algebra does **not** carry as a subspace. This is the content of `multipole-moments-at-every-order-the-biquaternion-algebra-cannot-index-the-tower`.

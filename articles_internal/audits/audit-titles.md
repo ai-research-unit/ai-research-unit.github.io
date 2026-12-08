@@ -308,7 +308,7 @@ One article was in no menu: `articles_maths/the-spin-group-unit-elements-rotors-
 | physics | `the-bell-basis-as-the-idempotent-basis-of-b-tensor-b` | The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$ | rendering | tensor | — |
 | physics | `the-biquaternion-dalembertian-and-its-greens-functions` | The Biquaternion D'Alembertian and Its Green's Functions | rendering | dalembertian | — |
 | physics | `the-classical-coulomb-problem-and-its-hidden-so4-symmetry-in-biquaternionic-form` | The Classical Coulomb Problem and Its Hidden SO(4) Symmetry in Biquaternionic Form | rendering | so4 | — |
-| physics | `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` | The Local Thermal Structure: k_B as the Scale of Imaginary Time | rendering | kb | — |
+| physics | `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` | The Local Thermal Structure: the Temperature as the Scale of Imaginary Time | rendering | kb | — |
 | physics | `the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate` | The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate | rendering | so4 | — |
 | physics | `the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form` | The Spin–Charge Hilbert Space and the SU(3) Supermultiplets in Biquaternionic Form | rendering | su3 | — |
 | physics | `the-spin-half-bispinor-spaces` | Introduction to the Spin-Half Bispinors Spaces | rendering | — | — |

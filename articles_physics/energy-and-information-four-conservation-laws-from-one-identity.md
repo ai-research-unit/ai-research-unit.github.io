@@ -737,7 +737,7 @@ The corpus contains three constants and one unit, and none of them is an informa
 | --- | --- | --- |
 | the cone scale | unity here; the null cone is at $\lvert\vec p\rvert=E$ | with the invertibles |
 | $\frac{1}{2\pi}$ | the phase $\exp(i\theta_{\mathrm{act}})$ and the spin generators | imported |
-| $k_B$ | the thermodynamic entropy, $S_{\mathrm{th}}=k_BS$ | imported |
+| the thermal scale $T$ | the thermodynamic entropy, the same number as the material one | imported |
 | the bit | $\log2$, the capacity of the two-dimensional carrier | algebraic, from $\dim S=2$ |
 
 The bit is the only informational unit the algebra supplies. The carrier is the defining module of $\mathbb{B}\cong M_2(\mathbb{C})$, of complex dimension two, so at most two orthogonal states fit and the maximum entropy is $\log2$. That number is independent of $\frac{1}{2\pi}$. The Born rule contains no $\frac{1}{2\pi}$, and the state space contains no action. The material side carries $\frac{1}{2\pi}$ in its phase; the informational side does not.
@@ -757,7 +757,7 @@ The first two are conventions: they join the phase unit to the information unit 
 
 ### The Verdict
 
-The corpus has no $h_0$. The algebra fixes the cone scale and the bit, and it imports $\frac{1}{2\pi}$ and $k_B$. A universal constant converting energy into information would be a new postulate, and the article records it as a proposal rather than a result.
+The corpus has no $h_0$. The algebra fixes the cone scale and the bit, and it imports $\frac{1}{2\pi}$ and the thermal scale. A universal constant converting energy into information would be a new postulate, and the article records it as a proposal rather than a result.
 
 The slot that a naive $h_0$ would occupy is already occupied twice, by two different rates. In mechanics the rate is unity, and it is exact: $E=m$ for a system at rest, and $E=m\cosh\theta_{\mathrm{rpd}}$ for a particle in motion. In thermodynamics the rate is $T$, and it is a state variable: $Q_{\min}=T\log2$ per bit erased. The two rates are not independent, because the thermal energy of a body contributes to its rest mass, and that is the double-counting objection of the previous section. A single $h_0$ would have to replace both, and the corpus gives no equation in which it would sit without changing one of them.
 
@@ -820,7 +820,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 - The two freedoms are of different kinds. On $\mathbb{B}_{\Phi}$ the free number is a frame label, and the Lorentz group moves it. On $\mathbb{B}_{\Psi}$ the reversible group fixes both numbers, and the norm moves only under a loss of information.
 - The doubled scalar part identifies nothing on either side. An electron and a proton at $3.27\times10^{-20}$ share it, and so do a pure and a maximally mixed state. The norm is the identifying number of both ledgers.
 - The two sectors are separated by the sign of the discriminant: non-positive for the four-momentum, non-negative for the state.
-- There is no $h_0$ in the corpus. The algebra supplies the cone scale and the bit, and imports $\frac{1}{2\pi}$ and $k_B$. The two exchange rates the corpus does have are unity (mechanics) and $T$ (thermodynamics).
+- There is no $h_0$ in the corpus. The algebra supplies the cone scale and the bit, and imports $\frac{1}{2\pi}$ and the thermal scale. The two exchange rates the corpus does have are unity (mechanics) and $T$ (thermodynamics).
 - The slogan "energy equals mass plus information" is exact as a duality of readings, and false as an additive decomposition. The exact additive split is rest energy plus kinetic energy, $E=m+T$.
 
 ## Summary of Notation
@@ -843,7 +843,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 | $\tilde\Gamma$ | the Hermitian width element, $\tilde\Gamma=\tilde\Gamma^{*}\ge0$, of the eliminated channel |
 | $\tilde H_{\Psi,\mathrm{eff}}=\tilde H_\Psi-\frac{i}{2}\tilde\Gamma$ | the effective Hamiltonian of the reduced slot, a shorthand, not an element of the algebra |
 | $G=-i\tilde H_{\Psi,\mathrm{eff}}$ | the derivative-form generator, $G=-\frac12\tilde\Gamma-i\tilde H_\Psi$ |
-| the cone scale, $\frac{1}{2\pi}$, $k_B$ | unity, the imported action, the imported entropy unit |
+| the cone scale, $\frac{1}{2\pi}$, $T$ | unity, the imported action, the imported entropy unit |
 
 ## Further Reading
 

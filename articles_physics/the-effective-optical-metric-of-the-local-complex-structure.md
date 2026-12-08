@@ -90,7 +90,7 @@ The conversion of the local complex structure is $c^2=1/(\epsilon\mu)$, and its 
 | Transparent dielectric | $>0$ | $>0$ | one minus on $t'{}^2$; spatial part positive | $(3,1)$ |
 | Plasma or metal below cutoff | $<0$ | $<0$ | no minus, all four terms positive | $(4,0)$ |
 
-In an ideal plasma with $\epsilon(\omega)=\epsilon_0(1-\omega_p^2/\omega^2)$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon=-1$ exactly. There $c^2<0$, the index $n=1/c$ is imaginary, the wave is evanescent, and the interval has **inertia** $(4,0)$: there is no real null cone, which is the geometric statement that no propagating wave exists below cutoff.
+In an ideal plasma with $\epsilon(\omega)=1-\omega_p^2/\omega^2$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon=-1$ exactly. There $c^2<0$, the index $n=1/c$ is imaginary, the wave is evanescent, and the interval has **inertia** $(4,0)$: there is no real null cone, which is the geometric statement that no propagating wave exists below cutoff.
 
 The interpretive content is exact. With $c$ purely imaginary, $c=i\lvert c\rvert$, the temporal coordinate of the material sector becomes
 $$
@@ -148,7 +148,7 @@ The interpretation adds no prediction and no gravity. It is a repackaging of Gor
 | $\delta_{\imath\jmath}=(1,1,1,1)$, $Q_t=i q'_t$ | The one metric; the framework's interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
 | $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$, $\sum_{\imath} v_{\imath} v_{\imath}=-1$ | Gordon's optical metric |
 | $g_{\mathrm{J},ti}$ | Drag terms; zero for a static medium, nonzero for a moving one |
-| $\epsilon(\omega)=\epsilon_0(1-\omega_p^2/\omega^2)$ | Ideal plasma permittivity; negative below $\omega_p$ |
+| $\epsilon(\omega)=1-\omega_p^2/\omega^2$ | Ideal plasma permittivity; negative below $\omega_p$ |
 | $\epsilon\mu<0$, $g_{\mathrm J}$ of inertia $(4,0)$ | Euclidean phase; $c$ imaginary, imaginary time real |
 | $n_\pm(\omega)$ | Two indices of a chiral (birefringent) medium |
 

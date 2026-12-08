@@ -260,7 +260,7 @@ The ledger's three columns are the deliverable. Established: the kinematical fib
 | $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t$ | Gibbs-state modular Hamiltonian |
 | $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ | Boost generator; $G_1^2=e_t$ |
 | $\tilde H_{\Psi,\mathrm{modular},W}=2\pi G_1$ | Wedge modular Hamiltonian (Bisognano–Wichmann) |
-| $\kappa$, $T=\frac{\kappa}{4\pi^{2}\,k_{B}}$ | Surface gravity and Hawking temperature (imported geometry) |
+| $\kappa$, $T=\frac{\kappa}{4\pi^{2}}$ | Surface gravity and Hawking temperature (imported geometry) |
 | $A$, $S=A/4G$ | Horizon area and Bekenstein–Hawking entropy |
 
 ## Further Reading

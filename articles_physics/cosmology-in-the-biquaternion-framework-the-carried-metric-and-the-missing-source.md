@@ -31,9 +31,9 @@ with a function and a parameter: the **scale factor** $a(r'_t)$, which carries t
 
 The Friedmann equations, and what closes them. Evaluating the Einstein equations on that metric gives
 
-$$\boxed{\;H^2 \equiv \left(\frac{da/dt'}{a}\right)^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2} + \frac{\Lambda c^2}{3},
+$$\boxed{\;H^2 \equiv \left(\frac{da/dt'}{a}\right)^2 = \frac{8\pi}{3}\rho - \frac{k}{a^2} + \frac{\Lambda}{3},
 \qquad
-\frac{d^2a/dt'{}^2}{a} = -\frac{4\pi G}{3}\left(\rho + 3p\right) + \frac{\Lambda c^2}{3}\;},$$
+\frac{d^2a/dt'{}^2}{a} = -\frac{4\pi}{3}\left(\rho + 3p\right) + \frac{\Lambda}{3}\;},$$
 
 where $\rho$ and $p$ are the energy density and pressure of the cosmic source. These are the Einstein equations on a homogeneous and isotropic ansatz; they inherit whatever status the Einstein equations have in the framework, no more and no less. Two of the three functions $a$, $\rho$, $p$ are fixed by them, and the system is **closed by an equation of state**, usually $p = w\rho$, together with the conservation law $\sum_{\imath}\nabla_{\imath} T_{\imath\jmath} = 0$. The source is the perfect-fluid stress–energy tensor
 
@@ -178,7 +178,7 @@ The rank-two limitation is worth stating in its full generality, because it is t
 
 Standard cosmology treats $\Lambda$ in two ways, and the distinction matters because an article that blurred them would be making a claim the evidence does not support.
 
-- As a parameter. $\Lambda$ is a term in the field equation, $G_{\imath\jmath} + \Lambda g_{\imath\jmath} = \tfrac{8\pi G}{c^4}T_{\imath\jmath}$, with a value fixed by observation. In this interpretation it is an input, not a prediction.
+- As a parameter. $\Lambda$ is a term in the field equation, $G_{\imath\jmath} + \Lambda g_{\imath\jmath} = 8\pi\,T_{\imath\jmath}$, with a value fixed by observation. In this interpretation it is an input, not a prediction.
 - As a constant of integration. In the trace-free (unimodular) formulation, the trace-free part of the field equations does not involve $\Lambda$ at all; $\Lambda$ is an integration constant of the remaining trace equation, and its value is not determined by the local dynamics. In this interpretation $g_{\imath\jmath}$ and $\Lambda$ are unchanged by a shift of the source's trace, which is the standard route by which the "cosmological-constant problem" is reformulated as a problem of initial data rather than of vacuum energy.
 
 The framework has **neither interpretation available**, and this is a statement about what is built, not a judgement about which interpretation is right.

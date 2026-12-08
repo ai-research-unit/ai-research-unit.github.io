@@ -362,14 +362,14 @@ $$
 so the potential of the gravitational field obeys Poisson's equation and the field $\vec H = -\mathrm{grad}\,\xi_{\mathrm{scp}}$ points towards its source: for a positive mass density the static field is **attractive**. At this point the identification $\rho_H \leftrightarrow \rho_{\text{mass}}$ becomes quantitative, because the strength of the Poisson equation fixes the field constant of the medium. The source states the choice,
 
 $$
-\mu = \frac{1}{4\pi G},
+\mu = \frac{1}{4\pi},
 $$
 
-with $G$ the gravitational constant (the source writes $\gamma$ for it), which is the ordinary Poisson equation $\Delta_\Phi\xi_{\mathrm{scp}} = 4\pi G\,\rho_{\text{mass}}$.
+the ordinary Poisson equation $\Delta_\Phi\xi_{\mathrm{scp}} = 4\pi\rho_{\text{mass}}$, whose $4\pi$ is the source\'s normalisation and not the constant.
 
 This closes a gap the corpus had recorded. The identification of magnetic charge with mass is a choice, but once it is made the constant $\mu$ of the field is no longer free: reading $\rho_H$ as the mass density and demanding the Poisson limit ties $\mu$ to Newton's constant and fixes the sign of the static force as attraction. What it does **not** do is predict gravity. The value of $G$ enters by hand through $\mu$, exactly as the electric charge enters by hand through $\rho_E$; no relation in the model determines the strength of the gravitational coupling from the algebra. The revision fixes the identification and the sign, not the number.
 
-For a Gaussian mass density of unit total mass, the Newtonian potential $\xi_{\mathrm{scp}}(r) = -(G M/r)\,\mathrm{erf}\big(r/(\sqrt2\,\sigma)\big)$ satisfies $\Delta_\Phi\xi_{\mathrm{scp}} = 4\pi G\rho$ to the finite-difference floor, and with $\mu = 1/(4\pi G)$ and $\vec H = -\mathrm{grad}\,\xi_{\mathrm{scp}}$ the static field satisfies $\mu\,\mathrm{div}\,\vec H = -\rho_H$ to $10^{-8}$.
+For a Gaussian mass density of unit total mass, the Newtonian potential $\xi_{\mathrm{scp}}(r) = -(M/r)\,\mathrm{erf}\big(r/(\sqrt2\,\sigma)\big)$ satisfies $\Delta_\Phi\xi_{\mathrm{scp}} = 4\pi\rho$ to the finite-difference floor, and with $\mu = 1/(4\pi G)$ and $\vec H = -\mathrm{grad}\,\xi_{\mathrm{scp}}$ the static field satisfies $\mu\,\mathrm{div}\,\vec H = -\rho_H$ to $10^{-8}$.
 
 ## The Unified Field and the Interaction Energy
 
@@ -615,7 +615,7 @@ The programme's later formulation goes further and reads the **monochromatic** s
 9. **The half-rapidity.** $\cosh2\theta=\gamma$, $\sinh2\theta=\gamma v$ and $\theta=\tfrac12\mathrm{artanh}\,v$ are what make $U$ reproduce $M_2=\gamma(M-v\,\vec u\cdot\vec F)$ and $\vec F_2=\vec F_\perp+\gamma(\vec F_\parallel-vM\vec u)$; read as a full rapidity the same formulas fail.
 10. **The open source.** A four-vector with $M=0$ and $\vec F\neq0$ has $M_2=-\gamma v\,\vec u\cdot\vec F$, nonzero unless $\vec F\perp\vec u$; $M=0$ is therefore not a Lorentz-invariant condition.
 11. **The integrability.** With the scalar part retained, $Z\,\mathrm{Sc}((\tilde\nabla_\Phi)^\natural\tilde J_\Phi)=-\Box_\Phi(ia)$, hence $\Box_\Phi a\propto M$; the only two scalar terms available are $\mathrm{grad}\,a$ and $-\partial_\tau a$.
-12. **The static limit.** $\mu\,\mathrm{div}\vec H=-\rho_H$ with $\vec H=-\mathrm{grad}\,\xi_{\mathrm{scp}}$ gives $\Delta_\Phi\xi_{\mathrm{scp}}=\rho_H/\mu=4\pi G\rho_{\mathrm{mass}}$ at $\mu=1/(4\pi G)$; the Gaussian $\xi_{\mathrm{scp}}=-(GM/r)\mathrm{erf}(r/\sqrt2\,\sigma)$ satisfies it, and the field law holds to $10^{-8}$.
+12. **The static limit.** $\mu\,\mathrm{div}\vec H=-\rho_H$ with $\vec H=-\mathrm{grad}\,\xi_{\mathrm{scp}}$ gives $\Delta_\Phi\xi_{\mathrm{scp}}=\rho_H/\mu=4\pi\rho_{\mathrm{mass}}$ at $\mu=1/(4\pi)$; the Gaussian $\xi_{\mathrm{scp}}=-(M/r)\mathrm{erf}(r/\sqrt2\,\sigma)$ satisfies it, and the field law holds to $10^{-8}$.
 13. **The pair interaction.** For purely electric sources the general pair term collapses to $\tilde\Sigma_{\Psi,kl}=\rho_k\rho_l-(\vec J_k,\vec J_l)$, the $(+,-,-,-)$ Minkowski pairing, with the vector part vanishing identically; with magnetic charge present the cancellation fails.
 14. **The front jumps.** $[\rho]=(\vec m,[\vec J])$ and $[\vec J]=\vec m[\rho]-i\,\vec m\times[\vec J]$; dotting the second with $\vec m$ returns the first, so $(\vec m,[\vec J])=[\rho]$ and the shocks are transverse only when the charge jump vanishes.
 

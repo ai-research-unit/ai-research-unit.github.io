@@ -199,7 +199,7 @@ whose action integral over a closed path is exactly $\frac{1}{2\pi}\,\theta_{\ma
 Take a line charge of linear density $\digamma_{\mathrm{chg}}$ along the $\vec u_z$ axis, producing the radial field
 
 $$
-\vec E = \frac{\digamma_{\mathrm{chg}}}{2\pi\epsilon_0 r}\,\vec{u_r}.
+\vec E = \frac{\digamma_{\mathrm{chg}}}{2\pi r}\,\vec{u_r}.
 $$
 
 Let a magnetic dipole of moment $\vec\mu = \mu_z\vec u_z$ travel once around a circle of radius $R$ in the plane $z = \mathrm{const}$. Along the path $\vec E$ is radial and $d\vec r = R\,d\theta_{\mathrm{azm}}\,\vec u_{\mathrm{azm}}$ is tangential, so, using $\vec u_r\times\vec u_z = -\vec u_{\mathrm{azm}}$,
@@ -213,10 +213,10 @@ and the AC phase is independent of $R$:
 
 $$
 \boxed{\;\theta_{\mathrm{pha},AC} = -2\pi\cdot 2\pi R E\,\mu_z
-= -\frac{2\pi \digamma_{\mathrm{chg}}\,\mu_{z}}{\,\epsilon_{0}}\;}
+= -2\pi \digamma_{\mathrm{chg}}\,\mu_{z}\;}
 $$
 
-for the counterclockwise traversal, using $2\pi R E = \digamma_{\mathrm{chg}}/\epsilon_0$. The magnitude depends on the enclosed line charge and on the axial component of the dipole moment, and not on the radius or the speed; the sign is reversed by reversing the traversal. This is the cleanest closed-form instance of the effect, and it is the exact electric dual of the AB phase of a charge encircling a flux line.
+for the counterclockwise traversal, using $2\pi R E = \digamma_{\mathrm{chg}}$. The magnitude depends on the enclosed line charge and on the axial component of the dipole moment, and not on the radius or the speed; the sign is reversed by reversing the traversal. This is the cleanest closed-form instance of the effect, and it is the exact electric dual of the AB phase of a charge encircling a flux line.
 
 ### Orders of Magnitude
 
@@ -224,7 +224,7 @@ In the Planck units:
 
 - **Neutron.** $\mu_n \approx 1.913\,\mu_N \approx 1.6925\times10^{17}$. For a path of length $L=2.468\times10^{33}$ with $\vec E\perp d\vec r$ and $E=3.884\times10^{-55}$, the phase is $\theta_{\mathrm{pha},AC} =2\pi \mu_n E L \approx  1.02\times10^{-3}\,\mathrm{rad}$, a milliradian-scale phase readily measured by interferometry.
 - **Electron.** $\mu_e \approx 1.6246\times10^{20}$, giving $\theta_{\mathrm{pha},AC} \approx 0.98\,\mathrm{rad}$ for the same field and path — the effect is roughly a thousand times larger for the electron because of the mass ratio in the Bohr magneton.
-- **Line charge.** For $\digamma_{\mathrm{chg}}=8.618\times10^{-26}$ and the neutron moment, $\theta_{\mathrm{pha},AC} =\frac{2\pi \digamma_{\mathrm{chg}}\mu_n}{\,\epsilon_{0}} \approx  1.15\times10^{-6}\,\mathrm{rad}$; the smallness reflects the small enclosed charge.
+- **Line charge.** For $\digamma_{\mathrm{chg}}=8.618\times10^{-26}$ and the neutron moment, $\theta_{\mathrm{pha},AC} =2\pi \digamma_{\mathrm{chg}}\mu_n \approx  1.15\times10^{-6}\,\mathrm{rad}$; the smallness reflects the small enclosed charge.
 
 These are order-of-magnitude estimates; the point is that the phase is linear in the field, the moment and the path length, so it can be tuned into the detectable range.
 
@@ -293,7 +293,7 @@ $$
 
 for a spin-1/2 of magnetic moment $\vec\mu = \gamma\vec S$, with the phase given by the Hermitian form of the state, read through the trace. In the adiabatic limit it reduces to the solid-angle phase $-\tfrac12\Omega_{\mathrm{sgn}}$ of non-relativistic spin.
 
-The AC effect is the electric dual of the Aharonov–Bohm effect and the magnetic-field dual of the He–McKellar–Wilkens effect: charge is dual to flux, the magnetic dipole to the electric field, and the electric dipole to the magnetic field. For a dipole encircling a line charge of density $\digamma_{\mathrm{chg}}$, the phase is $\theta_{\mathrm{pha},AC} = -\frac{2\pi \digamma_{\mathrm{chg}}\mu_z}{\,\epsilon_{0}}$ for counterclockwise traversal, independent of radius and speed. For a neutron over $2.468\times10^{33}$ in a field of $3.884\times10^{-55}$ the magnitude of the phase is $\approx 1.0\times10^{-3}\,\mathrm{rad}$; for an electron it is $\approx 0.98\,\mathrm{rad}$. The phase has been measured by neutron, atom and electron interferometry, and the framework reproduces the standard result without modification.
+The AC effect is the electric dual of the Aharonov–Bohm effect and the magnetic-field dual of the He–McKellar–Wilkens effect: charge is dual to flux, the magnetic dipole to the electric field, and the electric dipole to the magnetic field. For a dipole encircling a line charge of density $\digamma_{\mathrm{chg}}$, the phase is $\theta_{\mathrm{pha},AC} = -2\pi \digamma_{\mathrm{chg}}\mu_z$ for counterclockwise traversal, independent of radius and speed. For a neutron over $2.468\times10^{33}$ in a field of $3.884\times10^{-55}$ the magnitude of the phase is $\approx 1.0\times10^{-3}\,\mathrm{rad}$; for an electron it is $\approx 0.98\,\mathrm{rad}$. The phase has been measured by neutron, atom and electron interferometry, and the framework reproduces the standard result without modification.
 
 ## Summary of Notation
 

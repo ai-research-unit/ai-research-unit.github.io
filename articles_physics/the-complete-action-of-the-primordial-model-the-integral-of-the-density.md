@@ -113,7 +113,7 @@ $$
 
 the scalar and the connection sharing one dimension because each is fixed by a kinetic row of one shape, and the spinor carrying the normalization that its kinetic row fixes.
 
-**The curvature.** $[F_{a,\imath\jmath}]=[A]L^{-1}=M^{1/2}L^{-1/2}T^{-1}$, so the weighted square is $ML^{-1}T^{-2}=1$. The older writing divided the connection by $\sqrt{\mu_0}$ — a normalization of the field and not a choice of units — and $\mu_0$ and $\epsilon_0$ are one here, so that normalization is the identity and the row is the weighted square alone.
+**The curvature.** $[F_{a,\imath\jmath}]=[A]L^{-1}=M^{1/2}L^{-1/2}T^{-1}$, so the weighted square is $ML^{-1}T^{-2}=1$. The older writing divided the connection by the square root of the vacuum permeability — a normalization of the field and not a choice of units — and that root is one here, so the normalization is the identity and the row is the weighted square alone.
 
 **The scalar kinetic row.** $[D_{\imath}Ξ]^{2}=ML^{-1}T^{-2}=1$. The derivative is against the length, so no unit speed stands in the row; written against the time, each temporal derivative brings one factor of it, and the factor is one.
 

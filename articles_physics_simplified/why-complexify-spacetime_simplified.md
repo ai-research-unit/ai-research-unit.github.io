@@ -11,7 +11,7 @@ The article's motivations are structural hints, not proofs: reasons to suspect t
 
 ### 1. Minkowski wrote the interval with an imaginary time
 
-The standard mostly-plus interval is $ds^{2}=-d{r'_{t}}^{2}+dr_x^{2}+dr_y^{2}+dr_z^{2}$, with the minus sign sitting explicitly in the metric. That is a later convention, clean and generalisable to curved spacetime. Minkowski himself, and most physicists before the 1960s, wrote
+The standard mostly-plus interval is $ds^{2}=-d{r'_{t}}^{2}+dr_x^{2}+dr_y^{2}+dr_z^{2}$, with the minus sign sitting explicitly in the metric. That is a later convention, clean and generalisable to curved spacetime. Minkowski himself, and most physicists before 1960, wrote
 
 $$
 ds^{2}=(i\,dr'_t)^{2}+dr_x^{2}+dr_y^{2}+dr_z^{2},
@@ -40,7 +40,7 @@ These are real problems, but they are technical, not physical. The physical cont
 
 ### 4. The complex structure should be local
 
-As usually written, the convention uses the vacuum speed of light $c_0$, which makes the complex structure global. But in a medium with permittivity $\epsilon$ and permeability $\mu$ the speed of light is $c=1/\sqrt{\epsilon\mu}$, which differs from $c_0=1/\sqrt{\epsilon_0\mu_0}$. If the complex structure is determined by the local electromagnetic properties, the correct time coefficient is the local one, and the $i r'_t$ convention becomes the vacuum limit of a more general local structure — just as special relativity is the local limit of general relativity.
+As usually written, the convention uses the vacuum speed of light $c_0$, which makes the complex structure global. But in a medium with permittivity $\epsilon$ and permeability $\mu$ the speed of light is $c=1/\sqrt{\epsilon\mu}$, which is the vacuum value $1$ only when $\epsilon$ and $\mu$ are one. If the complex structure is determined by the local electromagnetic properties, the correct time coefficient is the local one, and the $i r'_t$ convention becomes the vacuum limit of a more general local structure — just as special relativity is the local limit of general relativity.
 
 The wave operator supports this: in a medium with speed $c$, $\Box_{\Phi}=-\frac{\partial^{2}}{\partial {r'_{t}}^{2}}+\Delta_{\Phi}$ becomes the Euclidean Laplacian in four dimensions when written in terms of the local complex coordinate, so the Euclidean form is preserved in any medium, not only in vacuum. The structure repeats: in the metric convention the sign pattern is an input and the global $i r'_t$ convention makes the complex structure an input; in the local version both are derived from the local electromagnetic properties.
 

@@ -9,7 +9,7 @@
 
 ### 1. Statement of the condition
 
-For a quantum system at inverse temperature $\beta=\frac{1}{2\pi T}$ ($k_B$ Boltzmann's constant, $T$ the temperature), a state $\omega_\beta$ (a positive linear functional, $\omega_\beta(e_t)=1$, with $e_t$ the algebra's unit) and time translations $\alpha_{t'}$ (the Heisenberg evolution, with $t'=r'_t$), the thermal correlation function is
+For a quantum system at inverse temperature $\beta=\frac{1}{2\pi T}$ ($T$ the temperature), a state $\omega_\beta$ (a positive linear functional, $\omega_\beta(e_t)=1$, with $e_t$ the algebra's unit) and time translations $\alpha_{t'}$ (the Heisenberg evolution, with $t'=r'_t$), the thermal correlation function is
 
 $$
 F_{AB}(t')=\omega_\beta\bigl(A\,\alpha_{t'}(B)\bigr),

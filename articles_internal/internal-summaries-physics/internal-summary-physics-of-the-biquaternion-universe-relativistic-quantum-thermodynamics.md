@@ -18,7 +18,7 @@
 | Block | Settles |
 |---|---|
 | Temperature and the state | Wigner function, partition function, quantum thermodynamics, Matsubara, moving frame, Schwinger–Keldysh |
-| Locality and the modular structure | KMS, $k_B$ as the scale of imaginary time, Tomita–Takesaki, modular Hamiltonian, thermal time, curved KMS, Tolman |
+| Locality and the modular structure | KMS, the temperature as the scale of imaginary time, Tomita–Takesaki, modular Hamiltonian, thermal time, curved KMS, Tolman |
 | The fluid at a point, and transport | local thermal state, equation of state, entropy current, two-fluid, spin fluid physics, Frenkel, causal dissipation |
 | The ledger | the status of the derivation |
 
@@ -89,7 +89,7 @@ $$
 
 **The non-trivial claim.** KMS is an analyticity statement in the *imaginary part of the temporal coordinate*, and the temporal coordinate is the one whose unit is $i$. The strip $0<\mathrm{Im}\,r'_t<\beta$ is therefore a strip in the direction the algebra already marks: $\beta$ is measured along the same axis that gives the Lorentzian sign.
 
-**$k_B$ as the scale of imaginary time.**
+**The temperature as the scale of imaginary time.**
 
 $$
 \beta=\frac{1}{2\pi TT},\qquad \boxed{\;c\beta=\frac{1}{2\pi TT}\;}
@@ -111,9 +111,9 @@ $$
 T\sqrt{-g_{tt}}=\mathrm{const}\qquad\text{(the Tolman relation)},
 $$
 
-which in the corpus's letters is $T\,c=\mathrm{const}$ since $c$ is the local light speed read from the norm. **The non-trivial claim.** The Tolman relation and the $k_B$-as-imaginary-time statement are the same equation: a gravitational redshift of the period is a redshift of the temperature.
+which in the corpus's letters is $T\,c=\mathrm{const}$ since $c$ is the local light speed read from the norm. **The non-trivial claim.** The Tolman relation and the temperature-as-imaginary-time statement are the same equation: a gravitational redshift of the period is a redshift of the temperature.
 
-**Two members without a block.** `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` fixes $k_B$ as the scale of the imaginary period, and `the-modular-hamiltonian-in-biquaternionic-form` writes the modular generator on the algebra. Both are reachable and neither is cited by name in the blocks above, so they are listed.
+**Two members without a block.** `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` fixes the temperature as the scale of the imaginary period, and `the-modular-hamiltonian-in-biquaternionic-form` writes the modular generator on the algebra. Both are reachable and neither is cited by name in the blocks above, so they are listed.
 
 **Source.** `articles_physics/the-kms-condition-and-the-biquaternion-framework.md`, `articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.md`, `articles_physics/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework.md`, `articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.md`, `articles_physics/curved-spacetime-kms-and-modular-flow.md`, `articles_physics/covariant-local-equilibrium-and-tolman-temperature.md`.
 

@@ -234,14 +234,14 @@ $$
 \tag{13}
 $$
 
-This is the corpus's single equation, and the identification is exact. The corpus's field-strength biquaternion is $\tilde{F} = i\vec E - c\vec B$, and in vacuum, with the magnetic field quoted in units of $\vec E/c_0$, a change of unit for one quantity and not a setting of $c_0$, it reads $\tilde{F} = i(\vec E + i\vec B)$. The corpus's dual field strength (*Maxwell's Equations in the Biquaternionic Formulation*, Summary of Notation) is therefore $-i\tilde{F} = \vec E + i\vec B$, and the source's $\vec{\xi} = \kappa\,(\vec E + i\vec B)$, with $\kappa^{2}=\epsilon_0$, is that dual field strength up to the constant $\kappa$, which drops out of the comparison of (13) and (14). With $\tilde\nabla_\Phi = D - i\partial/\partial r'_t$ and the source quoted as $Z\,\tilde{J}_{\Phi} = i\rho/\epsilon_0 + \vec j$ in vacuum, the corpus's equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ becomes
+This is the corpus's single equation, and the identification is exact. The corpus's field-strength biquaternion is $\tilde{F} = i\vec E - c\vec B$, and in vacuum, with the magnetic field quoted in units of $\vec E/c_0$, a change of unit for one quantity and not a setting of $c_0$, it reads $\tilde{F} = i(\vec E + i\vec B)$. The corpus's dual field strength (*Maxwell's Equations in the Biquaternionic Formulation*, Summary of Notation) is therefore $-i\tilde{F} = \vec E + i\vec B$, and the source's $\vec{\xi} = \kappa\,(\vec E + i\vec B)$, with $\kappa^{2}$ the source\'s vacuum permittivity, one here, is that dual field strength up to the constant $\kappa$, which drops out of the comparison of (13) and (14). With $\tilde\nabla_\Phi = D - i\partial/\partial r'_t$ and the source quoted as $Z\,\tilde{J}_{\Phi} = i\rho + \vec j$ in vacuum, the corpus's equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ becomes
 
 $$
--i\,\tilde\nabla_\Phi\tilde F = -(\rho/\epsilon_0 - i\vec j), \qquad \text{that is} \qquad (D - i\partial/\partial r'_t)\tilde F = -i(\rho - i\vec j).
+-i\,\tilde\nabla_\Phi\tilde F = -(\rho - i\vec j), \qquad \text{that is} \qquad (D - i\partial/\partial r'_t)\tilde F = -i(\rho - i\vec j).
 \tag{14}
 $$
 
-Comparison of (13) and (14) shows that the source's Proposition 12 and the corpus's single equation are the same statement; the only differences are the factor $4\pi$ and the explicit $\epsilon_0$, which are the differences between the **Gaussian** and the **Heaviside–Lorentz-like** source normalisation of the corpus. The reformulation therefore adds nothing to the corpus's Maxwell content; what it adds is the operator theory that surrounds it.
+Comparison of (13) and (14) shows that the source's Proposition 12 and the corpus's single equation are the same statement; the only difference is the factor $4\pi$, the **Gaussian** against the **Heaviside–Lorentz-like** source normalisation of the corpus, since the source\'s permittivity is one here. The reformulation therefore adds nothing to the corpus's Maxwell content; what it adds is the operator theory that surrounds it.
 
 ### The Purely Vectorial Solution
 
@@ -301,7 +301,7 @@ reduced to a single equation of the form $(D - i\partial/\partial r'_t)Ξ = -\ti
 10. **The closed form.** $\exp(\mp2\pi\vec\nu_\Phi r'_t)=\cos(2\pi|\vec\nu_\Phi|r'_t)\mp\frac{\vec\nu_\Phi}{|\vec\nu_\Phi|}\sin(2\pi|\vec\nu_\Phi|r'_t)$ satisfies $\partial_{r'_t}G=\mp2\pi\vec\nu_\Phi G$ to $4\times10^{-15}$, with modulus exactly $1$.
 11. **The right inverse.** The symbol computation gives $\partial_{r'_t}L_{\mathcal{C}}R_\pm[w]=w\pm iD L_{\mathcal{C}}R_\pm[w]$, hence $(D\pm i\partial_{r'_t})L_{\mathcal{C}}R_\pm[w]=\pm iw$ and so $(D\pm i\partial_{r'_t})L_{\mathcal{C}}R_\pm[\mp iw]=w$.
 12. **The double ordering.** $(-\Delta_\Phi+\partial^2/\partial{r'_t}^2)L_{\mathcal{C}}R_\pm[\mp iw]=(D\mp i\partial_{r'_t})w$, so the scalar part solves the homogeneous wave equation exactly when $\mathrm{div}\,\vec w\pm i\partial_{r'_t}w_0=0$.
-13. **The Maxwell identification.** $(D-i\partial_{r'_t})\vec\xi=-4\pi(\rho-i\vec j)$ with $\vec\xi=\vec E+i\vec B$ is the corpus's $(D-i\partial_{r'_t})\tilde F=-i(\rho-i\vec j)$, the two differing by the $4\pi$ of Gaussian units and the explicit $\epsilon_0$.
+13. **The Maxwell identification.** $(D-i\partial_{r'_t})\vec\xi=-4\pi(\rho-i\vec j)$ with $\vec\xi=\vec E+i\vec B$ is the corpus's $(D-i\partial_{r'_t})\tilde F=-i(\rho-i\vec j)$, the two differing by the $4\pi$ of Gaussian units, the source\'s permittivity being one here.
 14. **The purely vectorial solution.** $\vec\xi=\mathrm{Vec}\,L_{\mathcal{C}}R_-[{-}4\pi i(\rho-i\vec j)]+\mathcal{V}[g_0]$, where $g_0$ solves the wave equation by the double-ordering identity and $g_0-\mathcal{V}[g_0]$ lies in $\ker(D-i\partial_{r'_t})$, so the scalar part is cancelled and the solution is purely vectorial.
 
 ## Summary

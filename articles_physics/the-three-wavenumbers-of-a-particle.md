@@ -493,13 +493,13 @@ The cross-section falls at the same wave number. Below $\lambda_C$ the Klein–N
 
 ### The Atomic Comparison
 
-A hydrogen atom is $21.8$ mass wavelengths across. The Bohr radius is $a_0=\frac{\epsilon_{0}}{\pi\,e^{2}\,\nu_{m_e}}$ and the mass wave number of the electron is $\nu_{m_e}=m_e$. Their product needs no numerical input:
+A hydrogen atom is $21.8$ mass wavelengths across. The Bohr radius is $a_0=\frac{1}{\pi\,e^{2}\,\nu_{m_e}}$ and the mass wave number of the electron is $\nu_{m_e}=m_e$. Their product needs no numerical input:
 
 $$
-a_0\,\nu_{m_e} =\frac{\epsilon_{0}}{\pi e^{2}} = \frac{1}{2\pi\alpha} = 21.81,
+a_0\,\nu_{m_e} =\frac{1}{\pi e^{2}} = \frac{1}{2\pi\alpha} = 21.81,
 $$
 
-with the fine-structure constant $\alpha=e^{2}/(2\epsilon_{0})$. The agreement with the directly computed $1.3057\times10^{24}\times1.6698\times10^{-23}=21.80$ is the check.
+with the fine-structure constant $\alpha=e^{2}/2$. The agreement with the directly computed $1.3057\times10^{24}\times1.6698\times10^{-23}=21.80$ is the check.
 
 **That ratio is the whole of the non-relativistic approximation.** The electron's speed in the ground state is $\alpha$, so $v=\alpha$ and $\gamma-1\simeq\tfrac12\alpha^{2}$. Every relativistic correction to a hydrogen level is smaller than the level itself by a power of $\alpha$, and the power is set by $a_0\nu_{m_e}$.
 
@@ -800,7 +800,7 @@ Why name it anyway. Because the same number appears in four unrelated places —
 
 ## The Ladder
 
-**One column, three names.** With $k_B=1$ a temperature is an energy, and with the two constants of the notation at one an energy is a wave number; the ladder is therefore one column, and each entry is read as an energy, as a temperature and as a wave number at once.
+**One column, three names.** A temperature is an energy, and with the two constants of the notation at one an energy is a wave number; the ladder is therefore one column, and each entry is read as an energy, as a temperature and as a wave number at once.
 
 | $E=T=\nu_t^{\prime}$ | the scale it marks |
 |---|---|

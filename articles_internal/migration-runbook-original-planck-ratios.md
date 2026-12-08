@@ -4793,14 +4793,64 @@ corpus:
 5. **The status block at the top of the note is the pre-conversion state.** `2232 / 0 / 0` is the sweep's shape gate,
    which no `k_B` ever entered; it does not describe the letters.
 
-### 4. What remains
+### 4. What remains (read after the sixth pass, below)
 
-1. **The two held pairs** (69 `k_B` sites, plus `c`): a thesis rewrite, author's call.
-2. **`\epsilon_0`, 167 sites**, chiefly `debye-screening-...` (20), `maxwells-equations-in-the-biquaternionic-formulation`
-   (18), `the-plasma-frequency-...` (14), `ampere-without-maxwells-addition-...` (13). The Deliberate-SI asides on the
-   Maxwell page mean each site needs the same reading, not a product rule.
-3. **`G`, 16 sites; `\mu_0`, 12.** Both are quantities the corpus uses in formulas rather than names, so a product rule
-   should fit `G` where it multiplies a mass; count first.
-4. **Four stale slugs** (`forty-six-...`, `the-darwin-lagrangian-...`, both twins), pending a stub mechanism.
+1. **`k_B`: 97 → 0.** The queue is empty; the sixth pass took it, including the two held pairs and their twins.
+2. **`\epsilon_0` 9 and `\mu_0` 6, in four files, and every one is a read rather than a rewrite**: the Maxwell page's
+   Deliberate-SI section (7 + 6, of which one `\epsilon_0` is `declared`), `curved-spacetime-and-the-biquaternion-framework`
+   (2, `declared`: the C-space sign vector `\epsilon_0=1, \epsilon_{\imath}=-1`, not a permittivity),
+   `the-field-strength-biquaternion-and-its-invariants` (2, `declared`: "in vacuum `\epsilon_0=\mu_0=1`"), and
+   `articles_internal/vacuum-value-normalization-...` (1). Deleting them would delete the sentences that explain why
+   they are gone; the residue is the price of the explanation.
+3. **`G`: 0.**
+4. **Five stale slugs** now: the four named before, plus `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time`,
+   whose H1 and every link text now read *the Temperature as the Scale of Imaginary Time* while the address keeps the
+   constant's name. No stub mechanism exists (item 3 of the section above), so the address is kept and the mismatch is
+   named here rather than half-fixed.
 5. **The `c` census** as the fourth pass left it: 711 open files, 1 435 work sites; 140 medium files, 3 612 sites.
 6. **Deploy**: unchanged; the `.md` sources are ahead of the built pages.
+
+## The sixth pass — `k_B` to zero, 2026-12-07
+
+`migration_constants_scan.py --all` now reads **525 files, `k_B` 0, `\epsilon_0` 9, `\mu_0` 6, `G` 0**; `\hbar` 0 in
+scope and `h?` 3 241 as a read. The units gate is untouched by this pass and still reads 2 232 files, 0 failing.
+
+**What was done, per page class.** `k_B T` and `k_BT` became `T` wherever the product was a temperature times an
+entropy or a heat; `\beta=h/(2\pi k_BT)` became `\beta=1/(2\pi T)`, the substitution the fifth pass already made in
+the formulas, applied now to the prose; `S_{\mathrm{th}}=k_B S` became `S_{\mathrm{th}}=S`; `kT` on the Debye page
+became `T` (23 sites, the page wrote the constant as a bare `k`); and every notation row that existed only to name the
+constant was dropped. The Landauer pair took 18 + 12 sites; the local-thermal-structure pair took 40 + 15; the rest
+were one to four per page across sixteen pages.
+
+**The two held pairs, rewritten as §E specified and not exempted.** The thermal pair's thesis survives the deletion
+because the thesis was never about a dimensionful constant: `\beta=1/(2\pi T)` still attaches a real, positive, local
+scale to the same algebraic imaginary-time direction, and still is not required by the algebra. The page now says
+*temperature* where it said `k_B`, in the H1, the claim, the five-row table, the notation table and the closing
+sentences. The two displays that carried `G` were re-derived at `G=1`:
+`T=a/(4\pi^{2}c)` (Unruh, `\hbar=1/2\pi`) and `T_H=c^{3}/(16\pi^{2}M)` (Hawking). The Landauer pair lost `k_B` from
+the bound, the worked compression, the symbol list and the notation table.
+
+**Two defects found in the prose while converting it, both pre-existing and both about verification claims.**
+
+1. **A tautological check presented as a numerical verification.** The thermal page printed
+   `c\beta=c/(2\pi k_BT)`, then said the ratio was one "to twelve decimal places" for three temperatures. The
+   identity is true by the definition of `\beta` two paragraphs earlier: the check compared a number with itself.
+   The three temperatures are now used for what they can be checked against, their periods
+   (`\beta=2.074\times10^{31}`, `1.885\times10^{29}`, `5.652\times10^{28}`, each the reciprocal of `2\pi T`), and the
+   claim of a numerical check is withdrawn. The Tolman illustration on the same page (8.447 → 5.632 at `c=1` → `1.5`)
+   is real arithmetic and was kept.
+2. **The Maxwell page's SI section is the one place in physics scope where the constants are still named, and it says
+   so in the sentence that matters**: "In these units `\epsilon_0` and `\mu_0` are both one, so the identity reads
+   `1\cdot1=1` and constrains nothing: the question it settles in SI does not arise here, and the paragraph below is
+   about the SI." That is the deliberate-SI aside §E allows, four sentences long; the census counts its 13 hits, and
+   the count is the explanation rather than a queue.
+
+**One defect of the pass's own making, caught by the gate.** A batch substitution of `16\pi\epsilon_0 E` emitted
+`16\piE`, a control word swallowing the following letter — the same class of failure this note records at §*the
+action constant*, now on `\pi` with a capital `E`. `migration_gate.py` shape 6 caught it on the Coulomb pair; the
+repair is one thin space. Two other gate hits from the same batch were false positives of shape 6 (`kT/(ne^{2})`,
+`2EL^{2}/(m\kappa^{2})`) and were rewritten as `\frac` displays so the instrument stops asking.
+
+**One gate hit is left open on purpose.** `the-mass-shell-operator-the-map-and-its-work` fails shape 6 at
+`\mathcal{M}/(m^{2})`, a correct dimensionless off-shellness the page has carried since before the migration. The line
+was not touched by this pass and is not a unit defect; the gate is a question and the answer is no.

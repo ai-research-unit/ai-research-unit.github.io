@@ -17,7 +17,7 @@ $$
 \beta=\frac{m}{2\pi\nu_mT},
 $$
 
-with $\beta$ the imaginary-time circumference, a length in these letters, $m$ the mass, $\nu_m$ the mass frequency, $k_B$ Boltzmann's constant, $T$ the temperature. The only use made of it here is that $\beta$ is a *period* and not a number: a length measured along a direction, and the direction is what the boost acts on. In the rest frame the thermal displacement is
+with $\beta$ the imaginary-time circumference, a length in these letters, $m$ the mass, $\nu_m$ the mass frequency, $T$ the temperature. The only use made of it here is that $\beta$ is a *period* and not a number: a length measured along a direction, and the direction is what the boost acts on. In the rest frame the thermal displacement is
 
 $$
 \tilde\beta_{\Phi,0}=\beta\,ie_t,\qquad \langle\tilde\beta_{\Phi,0}\rangle_{\natural}=-\beta^{2},

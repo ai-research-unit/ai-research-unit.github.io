@@ -212,13 +212,13 @@ Shock electromagnetic waves **do** occur in nonlinear media. The mechanism is th
 In a nonlinear optical medium, the constitutive relations are modified:
 
 $$
-\vec D = \epsilon_0\vec E + \vec P(\vec E), \qquad \vec B = \mu_0\vec H + \mu_0\vec M(\vec H),
+\vec D = \vec E + \vec P(\vec E), \qquad \vec B = \vec H + \vec M(\vec H),
 $$
 
 where $\vec P$ and $\vec M$ are the nonlinear polarization and magnetization. For a Kerr medium, the leading nonlinearity is
 
 $$
-\vec P = \epsilon_0(\xi^{(1)}\vec E + \xi^{(3)}|\vec E|^2\vec E),
+\vec P = \xi^{(1)}\vec E + \xi^{(3)}|\vec E|^2\vec E,
 $$
 
 where $\xi^{(1)}$ is the linear susceptibility and $\xi^{(3)}$ is the third-order nonlinear susceptibility.

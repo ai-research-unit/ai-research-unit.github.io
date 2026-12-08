@@ -291,7 +291,7 @@ with equality for the perfect demon, which breaks even at $T\log2$ extracted and
 | $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = h(|\vec s_{\Psi}|)$ | Entropy functional (nats) |
 | $h(x) = -\tfrac{1+x}{2}\log\tfrac{1+x}{2} - \tfrac{1-x}{2}\log\tfrac{1-x}{2} = H_2\!\left(\tfrac{1-x}{2}\right)$ | Binary entropy, bias argument: $h(0)=\log 2$, $h(1)=0$ |
 | $\tilde{P}_{\Phi} = iE e_t + \vec p$ | Material four-momentum (gas, bath) |
-| $\mathcal{Q}$, $T$, $k_B$ | Heat, temperature, Boltzmann constant |
+| $\mathcal{Q}$, $T$ | Heat and temperature; the thermal constant is one |
 | $\tilde u$, $\tilde u\tilde u^{*} = e_t$ | Rotor (algebraic representative of the reversible steps) |
 | $Ξ_{\vec u}$ | Idempotent projection onto the pointer basis (registration) |
 | $\mathcal{E}_{\vec u} : \tilde{Ϛ}_{\Psi,D}\mapsto\tilde\Pi_{\mathrm{id},1}(\vec u)$ | Erasure (non-unital reset) |

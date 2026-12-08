@@ -576,7 +576,7 @@ $$
 S_{\mathrm{vN}}=\log 2+\log\cosh x-x\tanh x\;\sim\;2x\,e^{-2x},
 $$
 
-so the entropy and every derivative of it vanish at $T=0$: the state arrives at the boundary flat to all orders. The specific heat $C=k_Bx^{2}\mathrm{sech}^{2}x$ vanishes at both ends, with the Schottky maximum $0.439\,k_B$ at $x=1.1997$ — the corpus article's numbers, quoted and not recomputed here.
+so the entropy and every derivative of it vanish at $T=0$: the state arrives at the boundary flat to all orders. The specific heat $C=x^{2}\mathrm{sech}^{2}x$ vanishes at both ends, with the Schottky maximum $0.439$ at $x=1.1997$ — the corpus article's numbers, quoted and not recomputed here.
 
 **Read with §*The Ideal Boundary*, cooling is a motion toward the boundary that stops strictly short of it.** Purity and absolute zero are one limit, and the reason no preparation reaches the one is the reason no boost reaches the unit speed.
 

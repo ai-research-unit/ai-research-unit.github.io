@@ -286,7 +286,7 @@ $$
 
 with $\theta_{\mathrm{evo}}=\mathrm{Sc}(\tilde H_\Psi)4\pi^{2} \,r'_t$ and $\vec A=\vec\alpha(0)-\vec p/H$. Because $\{\alpha_k,H\}=2p_k\,\mathrm{id}$, the velocity splits exactly into a drift and a trembling term, and the trembling frequency is $2\pi 2E$. The non-trivial point is that the frequency is twice the energy over $\frac{1}{2\pi}$: the interference is between the two branches.
 
-**The hydrogen atom.** The Dirac equation with the Coulomb potential $V(r)=-\kappa/r$, $\kappa=\mathfrak{Z}e^{2}/(4\pi\epsilon_0)$, gives the exact fine structure. The spin–orbit coupling is written with the spin generator
+**The hydrogen atom.** The Dirac equation with the Coulomb potential $V(r)=-\kappa/r$, $\kappa=\mathfrak{Z}e^{2}/(4\pi)$, gives the exact fine structure. The spin–orbit coupling is written with the spin generator
 
 $$
 \tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_k,

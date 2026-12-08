@@ -7,9 +7,9 @@
 
 $$
 \boxed{\;
-\nabla\!\cdot\!\mathbf E=\frac{\rho}{\epsilon_0},
+\nabla\!\cdot\!\mathbf E=\rho,
 \qquad
-\nabla\times\mathbf B=\mu_0\mathbf j,
+\nabla\times\mathbf B=\mathbf j,
 \qquad
 \nabla\!\cdot\!\mathbf B=0,
 \qquad
@@ -30,16 +30,16 @@ $\varepsilon_{\mathrm{cls}}\to0$ changes the matter's currents and not the field
 ### 2. The equation that changes
 
 $$
-\nabla\!\cdot\!(\nabla\times\mathbf B)=0=\mu_0\nabla\!\cdot\!\mathbf j
+\nabla\!\cdot\!(\nabla\times\mathbf B)=0=\nabla\!\cdot\!\mathbf j
 \quad\Longrightarrow\quad
 \partial_t\rho+\nabla\!\cdot\!\mathbf j=0\ \text{only if}\ \partial_t\rho=0.
 $$
 
-The corner's Ampère law does not approximate Maxwell's; it *asserts* that the current is divergenceless. The continuity equation is the equation it changes, and the displacement current is the term that restores it, since $\nabla\!\cdot\!\epsilon_0\partial_t\mathbf E=\partial_t\rho$.
+The corner's Ampère law does not approximate Maxwell's; it *asserts* that the current is divergenceless. The continuity equation is the equation it changes, and the displacement current is the term that restores it, since $\nabla\!\cdot\!\partial_t\mathbf E=\partial_t\rho$.
 
 ### 3. Infinite signal speed, no waves
 
-The equations are elliptic: $\nabla^{2}\phi=-\rho/\epsilon_0$ has no $\partial_t^{2}$ term and no propagating solutions. The Coulomb and Biot–Savart fields respond instantaneously, and the Liénard–Wiechert retardation, the $t-r$ argument, becomes $t$. The limit of infinite signal speed is singular: hyperbolic becomes elliptic.
+The equations are elliptic: $\nabla^{2}\phi=-\rho$ has no $\partial_t^{2}$ term and no propagating solutions. The Coulomb and Biot–Savart fields respond instantaneously, and the Liénard–Wiechert retardation, the $t-r$ argument, becomes $t$. The limit of infinite signal speed is singular: hyperbolic becomes elliptic.
 
 ### 4. Where it is exact, and where it fails
 
@@ -64,8 +64,8 @@ The corner's field sector is not Maxwell's with a small correction; it is a diff
 
 | equation | corner's form | consequence |
 |---|---|---|
-| Gauss | $\nabla\cdot\mathbf E=\rho/\epsilon_0$ | unchanged |
-| Ampère | $\nabla\times\mathbf B=\mu_0\mathbf j$ | no displacement current |
+| Gauss | $\nabla\cdot\mathbf E=\rho$ | unchanged |
+| Ampère | $\nabla\times\mathbf B=\mathbf j$ | no displacement current |
 | continuity | $\nabla\cdot\mathbf j=0$ | steady currents only |
 | wave equation | Poisson's | no signal speed |
 

@@ -173,7 +173,7 @@ $$
 **The multipole expansion.** The potential of a charge distribution is
 
 $$
-\Xi=\frac{1}{4\pi\epsilon_0}\Bigl[\frac{ϙ}{r}+\frac{\vec p\!\cdot\!\vec u}{r^{2}}+\frac{1}{2r^{3}}\mathcal Q_{ij}\vec u_i\vec u_j+\cdots\Bigr],
+\Xi=\frac{1}{4\pi}\Bigl[\frac{ϙ}{r}+\frac{\vec p\!\cdot\!\vec u}{r^{2}}+\frac{1}{2r^{3}}\mathcal Q_{ij}\vec u_i\vec u_j+\cdots\Bigr],
 $$
 
 and the terms are the symmetric traceless tensors of rank $0,1,2,\dots$.

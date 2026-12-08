@@ -5,11 +5,11 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The corner has one collective mode, the longitudinal, gapped plasma oscillation at $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$, and it cannot radiate because the transverse modes have decoupled in the double limit. The corner has an oscillator and no antenna.
+**Claim.** The corner has one collective mode, the longitudinal, gapped plasma oscillation at $\omega_p=\sqrt{ne^{2}/m_e}$, and it cannot radiate because the transverse modes have decoupled in the double limit. The corner has an oscillator and no antenna.
 
 $$
 \boxed{\;
-\omega_p=\sqrt{\frac{ne^{2}}{\epsilon_0m_e}}=1.892\times10^{-27}
+\omega_p=\sqrt{\frac{ne^{2}}{m_e}}=1.892\times10^{-27}
 \quad(n=3.990\times10^{-75}),
 \qquad
 \omega^{2}=\omega_p^{2}\ \text{at}\ k\to0,
@@ -22,7 +22,7 @@ $$
 
 ### 1. The mechanism in one line
 
-Displace the electron gas by $\delta x$: a surface charge appears, the field inside is $E=ne\delta x/\epsilon_0$, and Newton's law gives $m_e\delta\ddot x=-ne^{2}\delta x/\epsilon_0$. The frequency is $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$. The ions are fixed at the corner's order, heavier by the mass ratio.
+Displace the electron gas by $\delta x$: a surface charge appears, the field inside is $E=ne\delta x$, and Newton's law gives $m_e\delta\ddot x=-ne^{2}\delta x$. The frequency is $\omega_p=\sqrt{ne^{2}/m_e}$. The ions are fixed at the corner's order, heavier by the mass ratio.
 
 ### 2. The mode's character and numbers
 
@@ -44,7 +44,7 @@ Keeping the pressure gives the Bohm–Gross dispersion $\omega^{2}=\omega_p^{2}+
 
 ### 4. The silence
 
-Maxwell requires $\nabla\times\mathbf B=\mu_0\mathbf j+\mu_0\epsilon_0\partial_t\mathbf E$; the oscillating current supplies exactly the curl that the oscillating field needs. The corner's equations have no $\mathbf B$ in them, so the mode is self-consistent but not electromagnetic. In the full theory the same mode is still longitudinal and still non-radiating — a plasma oscillation is not a light wave in either theory — but the full theory can in principle couple it to transverse fields at finite $k$, and the corner cannot.
+Maxwell requires $\nabla\times\mathbf B=\mathbf j+\partial_t\mathbf E$; the oscillating current supplies exactly the curl that the oscillating field needs. The corner's equations have no $\mathbf B$ in them, so the mode is self-consistent but not electromagnetic. In the full theory the same mode is still longitudinal and still non-radiating — a plasma oscillation is not a light wave in either theory — but the full theory can in principle couple it to transverse fields at finite $k$, and the corner cannot.
 
 ### 5. The decoupled transverse sector
 
@@ -58,7 +58,7 @@ Below $\omega_p$ a plasma screens and reflects; above it transmits. Metals refle
 
 | quantity | content |
 |---|---|
-| frequency | $\omega_p=(ne^{2}/\epsilon_0m_e)^{1/2}$ |
+| frequency | $\omega_p=(ne^{2}/m_e)^{1/2}$ |
 | character | longitudinal, no magnetic field |
 | dispersion | $\omega=\omega_p$ at $k=0$ |
 | metal's value | $1.892\times10^{-27}$ |
@@ -82,7 +82,7 @@ The oscillation's energy is kinetic plus electrostatic and it diverges when summ
 
 ## Five-Sentence Summary
 
-1. The corner's one collective mode is the plasma oscillation at $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$, gapped and longitudinal.
+1. The corner's one collective mode is the plasma oscillation at $\omega_p=\sqrt{ne^{2}/m_e}$, gapped and longitudinal.
 2. At a metal's density it is $1.892\times10^{-27}$, $2.974\times10^{-28}$, a $3.332\times10^{27}$ free-space wavelength.
 3. Its dispersion is the pressure's, $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$, gapped at $k\to0$.
 4. It is self-consistent in the elliptic field sector and is not a light wave in any theory.

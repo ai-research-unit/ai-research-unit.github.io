@@ -26,7 +26,7 @@ First, the moving medium. Gordon's metric for a medium in motion has off-diagona
 | transparent dielectric | $>0$ | $>0$ | one minus on $t^{\prime 2}$, spatial part positive | $(3,1)$ |
 | plasma or metal below cutoff | $<0$ | $<0$ | no minus, all four terms positive | $(4,0)$ |
 
-In an ideal plasma with $\epsilon(\omega)=\epsilon_0(1-\omega_p^2/\omega^2)$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon=-1$ exactly; there $c^2<0$, the index $n=1/c$ is imaginary, and the wave is evanescent. With $c=i|c|$, the temporal coordinate of the material sector becomes $ir_t^{\prime}=ict^{\prime}=i(i|c|)t^{\prime}=-|c|t^{\prime}$, which is real: the imaginary time direction turns into a real one, exactly what a Wick rotation does — the framework's Euclidean continuation is the transfer from $\mathbb B_\Phi$ to the real-quaternion subspace $\mathbb B_H$.
+In an ideal plasma with $\epsilon(\omega)=1-\omega_p^2/\omega^2$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon=-1$ exactly; there $c^2<0$, the index $n=1/c$ is imaginary, and the wave is evanescent. With $c=i|c|$, the temporal coordinate of the material sector becomes $ir_t^{\prime}=ict^{\prime}=i(i|c|)t^{\prime}=-|c|t^{\prime}$, which is real: the imaginary time direction turns into a real one, exactly what a Wick rotation does — the framework's Euclidean continuation is the transfer from $\mathbb B_\Phi$ to the real-quaternion subspace $\mathbb B_H$.
 
 ### 4. What the reading adds, and what it does not
 

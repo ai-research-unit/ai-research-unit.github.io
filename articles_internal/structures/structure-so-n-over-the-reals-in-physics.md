@@ -116,7 +116,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The symmetry is this rung.** The Runge–Lenz vector
 
 $$
-\mathbf A=\frac{1}{2m}\bigl(\mathbf p\times\mathbf L-\mathbf L\times\mathbf p\bigr)-\frac{e^{2}}{4\pi\epsilon_{0}}\frac{\mathbf r}{r}
+\mathbf A=\frac{1}{2m}\bigl(\mathbf p\times\mathbf L-\mathbf L\times\mathbf p\bigr)-\frac{e^{2}}{4\pi}\frac{\mathbf r}{r}
 $$
 
 is conserved, and together with $\mathbf L$ it closes the algebra of $\mathrm{SO}(4)$ on a fixed energy shell. The level $n$ is one irreducible representation of this rung, of dimension $n^{2}$, with the identification

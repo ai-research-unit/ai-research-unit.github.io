@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-The hydrogen atom is the Coulomb problem: a particle of mass $m$ bound by the central potential $V(r)=-\kappa/r$, where $\kappa = Ze^2/(4\pi\epsilon_0)$ for a nucleus of charge $Ze$. In the standard non-relativistic treatment the problem is solved by separating the Laplacian in spherical coordinates, reducing it to a radial equation. The bound-state energies are
+The hydrogen atom is the Coulomb problem: a particle of mass $m$ bound by the central potential $V(r)=-\kappa/r$, where $\kappa = Ze^2/(4\pi)$ for a nucleus of charge $Ze$. In the standard non-relativistic treatment the problem is solved by separating the Laplacian in spherical coordinates, reducing it to a radial equation. The bound-state energies are
 
 $$
 E_n = -\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}},
@@ -63,7 +63,7 @@ The explicit minus sign is not decoration. The quaternion square of a pure vecto
 The Coulomb potential is the central scalar
 
 $$
-\tilde{Ξ} = V(r)\,e_t, \qquad V(r) = -\frac{\kappa}{r}, \qquad \kappa = \frac{Ze^2}{4\pi\epsilon_0} .
+\tilde{Ξ} = V(r)\,e_t, \qquad V(r) = -\frac{\kappa}{r}, \qquad \kappa = \frac{Ze^2}{4\pi} .
 $$
 
 It lies in $\mathbb{B}_{\Psi}$, and in fact in the centre $\mathbb{B}_{C}$. Two honest remarks belong here. First, the $1/r$ form is put in by hand: the framework's Maxwell equation does produce the field of a point charge as an imaginary vector in $\mathbb{B}_{\Psi}$, but the point-charge source is input, not derived. Second, the potential is a scalar and carries no vector part, so the framework's sector structure is not used by it; a vector-valued or spin-dependent coupling would be a different problem, and none is introduced here.
@@ -286,7 +286,7 @@ and the relevant basis is the coupled one, $|n,l,s_{\mathrm{tot}},s_{\mathrm{tot
 
 **The good quantum numbers change.** In the non-relativistic problem the level depends on $n$ alone and $l,l_z,s_z$ are all good. Relativistically the level depends on $n$ and $s_{\mathrm{tot}}$, not on $l$: the $l$-degeneracy at fixed $n$ is lifted, and what survives is a degeneracy between the two $l=s_{\mathrm{tot}}\pm\tfrac12$ states at the same $s_{\mathrm{tot}}$ (with no partner for the extreme $s_{\mathrm{tot}}=n-\tfrac12$).
 
-**The spectrum is the Sommerfeld/Dirac form.** Writing $\alpha=e^{2}/(2\,\epsilon_{0})$ for the fine-structure constant, the exact bound-state energies are
+**The spectrum is the Sommerfeld/Dirac form.** Writing $\alpha=e^{2}/2$ for the fine-structure constant, the exact bound-state energies are
 
 $$
 E_{n s_{\mathrm{tot}}} = m\left[1+\frac{(Z\alpha)^2}{\bigl(n-\delta_{s_{\mathrm{tot}}}\bigr)^2}\right]^{-1/2},
@@ -341,7 +341,7 @@ The framework's contribution is therefore structural, not spectral. It identifie
 | $T=-\tilde p^{\,2}/(2m)$ | Kinetic energy |
 | $H=h_t\,e_t$, $h_t=-\frac{1}{8\pi^{2}m}\Delta_\Phi-\frac{\kappa}{r}$ | Coulomb Hamiltonian, central, in $\mathbb{B}_{\Psi}$ |
 | $-2\pi i\,H \in \mathbb{B}_{\Phi}$ | Time-translation generator, $H$ read through $i$ |
-| $\kappa=Ze^2/(4\pi\epsilon_0)$ | Coulomb coupling |
+| $\kappa=Ze^2/(4\pi)$ | Coulomb coupling |
 | $a_0=\frac{1}{(2\pi)^{2} m\,\kappa}$ | Bohr radius |
 | $L_{\mathrm{orb},k} e_t$, $L^2e_t$ | Orbital operators, scalar slot |
 | $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$ | Spin operators, vector slots |

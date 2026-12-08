@@ -624,7 +624,7 @@ $$
 $$
 
 With $\eta=Z_{1}Z_{2}\alpha/\beta$ and $\alpha=2\pi e^{2}$ this is the Rutherford angle
-$2Z_{1}Z_{2}e^{2}/\left(4\pi\epsilon_{0}m v^{2}b\right)$, which is the check that the stationary phase of the eikonal
+$2Z_{1}Z_{2}e^{2}/\left(4\pi m v^{2}b\right)$, which is the check that the stationary phase of the eikonal
 reproduces the classical orbit.
 
 **The parameter is $\eta$, and it is small exactly when the eikonal is good.** At $Z=1$, $\beta=0.5$,

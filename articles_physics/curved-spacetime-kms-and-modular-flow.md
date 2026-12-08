@@ -46,7 +46,7 @@ T(x)=\frac{T_H}{\ell(x)},
 \beta(x)=\beta_H\,\ell(x).
 $$
 
-The two displays are one statement and it is Tolman's law, quoted from [The Local Thermal Structure: k_B as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html) in the form $Tc=\text{const}$ and read here with the lapse in place of the light speed. In a medium the varying scale is $c$; on a horizon it is $\ell$. The structure of the statement is the same, which is the reason the two articles can share the letters.
+The two displays are one statement and it is Tolman's law, quoted from [The Local Thermal Structure: the Temperature as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html) in the form $Tc=\text{const}$ and read here with the lapse in place of the light speed. In a medium the varying scale is $c$; on a horizon it is $\ell$. The structure of the statement is the same, which is the reason the two articles can share the letters.
 
 ### The lapse, and what it is not
 
@@ -62,7 +62,7 @@ $$
 
 The corpus writes its metric as $\delta_{\imath\jmath}$ with every coefficient $+1$, and a horizon is not a coefficient of that metric: it is a surface on which the imported geometry's lapse vanishes. So the lapse enters this article as an imported scalar — a number attached to each event by the geometry that the corpus imports — and the algebra carries only the local tangent structure at each point, which is the zero-divisor cone. [Hawking Radiation in Biquaternionic Form](hawking-radiation-in-biquaternionic-form.html) states that division of labour and this article adopts it.
 
-Why the lapse and not the light speed. In a medium the local complex structure supplies the scale $c$ and Tolman's law ties the temperature to it. On a horizon the light speed is the vacuum's and it is constant; the scale that varies is the lapse, and Tolman's law ties the temperature to that instead. The two cases are the same law with different varying scales, which is why a reader who has understood [The Local Thermal Structure: $k_B$ as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html) can read this one directly.
+Why the lapse and not the light speed. In a medium the local complex structure supplies the scale $c$ and Tolman's law ties the temperature to it. On a horizon the light speed is the vacuum's and it is constant; the scale that varies is the lapse, and Tolman's law ties the temperature to that instead. The two cases are the same law with different varying scales, which is why a reader who has understood [The Local Thermal Structure: the Temperature as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html) can read this one directly.
 
 ## The Modular Flow on a Horizon
 
@@ -253,7 +253,7 @@ This is standard relativistic thermodynamics in the corpus's letters, with no fr
 | $a$ | Proper acceleration of a uniformly accelerated observer |
 | $r_s=2GM$ | Schwarzschild radius |
 | $G,\ M$ | Gravitational constant and mass |
-| $k_B$, $\nu_m=m$ | Boltzmann's constant and mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $c$ | Speed of light |
 | $\delta_{\imath\jmath}$ | The one metric of the corpus, all coefficients $+1$ |
 
@@ -266,4 +266,4 @@ This is standard relativistic thermodynamics in the corpus's letters, with no fr
 - R. Haag, *Local Quantum Physics* (Springer, 1996), Chapter V, for the KMS condition and its characterization of thermal equilibrium.
 - R. M. Wald, *Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics* (University of Chicago Press, 1994), for the covariant KMS statement and the horizon normalisation.
 - W. Israel, "Thermo-field dynamics of black holes," *Physics Letters A* 57 (1976) 107–110, for the horizon state as a thermal state in the field algebra.
-- The companion articles: [The Bisognano–Wichmann Theorem under the Biquaternion Framework](the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html), [The Unruh Effect in Biquaternionic Form](the-unruh-effect-in-biquaternionic-form.html), [Hawking Radiation in Biquaternionic Form](hawking-radiation-in-biquaternionic-form.html), [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html), and [The Local Thermal Structure: k_B as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html).
+- The companion articles: [The Bisognano–Wichmann Theorem under the Biquaternion Framework](the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html), [The Unruh Effect in Biquaternionic Form](the-unruh-effect-in-biquaternionic-form.html), [Hawking Radiation in Biquaternionic Form](hawking-radiation-in-biquaternionic-form.html), [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html), and [The Local Thermal Structure: the Temperature as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html).

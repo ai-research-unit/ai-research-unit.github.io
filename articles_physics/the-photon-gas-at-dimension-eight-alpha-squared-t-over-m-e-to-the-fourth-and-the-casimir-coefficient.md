@@ -36,8 +36,8 @@ honestly.
 
 **Standing.** The temperature is $T$, the plate separation $d$, the coefficient
 $c_1=\alpha^{2}/(90m_e^{4})=2\alpha^{2}/(180m_e^{4})$, and $\alpha^{2}=5.325\times10^{-5}$. The Stefan–Boltzmann
-density is $\pi^{2}T^{4}/15$ and the Casimir pressure $\pi^{2}/(240d^{4})$; both are quoted in units with
-$c=k_B=1$.
+density is $\pi^{2}T^{4}/15$ and the Casimir pressure $\pi^{2}/(240d^{4})$; both are quoted as ratios, with the speed of light and the
+thermal constant at one.
 
 ## The Effective Theory
 

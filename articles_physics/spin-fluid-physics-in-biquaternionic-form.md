@@ -267,7 +267,7 @@ The caution is the article's centre: $\partial p_{\mathrm{th}}/\partial\omega_{k
 | $\sigma_{\mathrm{ent}}$, $\sigma_{\mathrm{ent,spn}}$ | Entropy production, its spin part |
 | $\tilde\Sigma_{\Psi,\mathrm{spn}}$ | Spin contribution to the stress |
 | $v_{\Phi,\jmath}$ | Components of the flow element |
-| $k_B$, $c$ | Boltzmann constant, speed of light |
+| $c$ | Speed of light |
 
 ## Further Reading
 

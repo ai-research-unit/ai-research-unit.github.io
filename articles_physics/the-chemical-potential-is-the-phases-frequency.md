@@ -49,7 +49,7 @@ The constants, one per slot, which is the corpus's habit.
 | flow | $\vec\nabla_\Phi S$ | $1/m$, the mass | the momentum |
 | energy per particle | $-\partial_{t'}S$ | none; already an energy | the time |
 | phase frequency | $-\partial_{t'}\theta_{\mathrm{pha}}$ | $\frac{1}{2\pi}$ | the phase's shift |
-| temperature | the period $\beta$ | $k_B$ | the entropy |
+| temperature | the period $\beta$ | none; the temperature is the scale | the entropy |
 
 The table's fourth row is the article's claim and the fifth is its context. The corpus's other article on which constant each field carries makes the same point for the reverse map; this one makes it for the phase's *rate*, which is the row the reverse map does not display because the map is written at fixed time.
 

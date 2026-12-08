@@ -283,7 +283,7 @@ $5.135\times10^{-29}$.
 | proton | $5.652\times10^{-75}$ | $+1$ | $1836\,m_e$ | $1.312\times10^{-30}$ |
 
 **The neutrality and the screening length.** The constraint $\sum_fQ_fn_f=0$ is exact on scales longer than the Debye
-length, $\lambda_D=\sqrt{\epsilon_0kT/(nϙ^{2})}$, which for $T=2.816\times10^{-29}$ and
+length, $\lambda_D=\sqrt{T/(nϙ^{2})}$, which for $T=2.816\times10^{-29}$ and
 $n=6.650\times10^{-84}$ is $1.703\times10^{28}$. Below that scale the constraint is violated by thermal
 fluctuations and the multi-fluid description must keep the field's longitudinal mode.
 

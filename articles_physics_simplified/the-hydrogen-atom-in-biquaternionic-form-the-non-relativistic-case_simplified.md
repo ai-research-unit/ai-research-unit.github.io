@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** The non-relativistic Coulomb Hamiltonian $H=[-\frac{1}{8\pi^2 m}\Delta_\Phi-\frac{\kappa}{r}]e_t=h_te_t$ is a central scalar with vanishing vector part, so the spin is a spectator and the biquaternion equation reduces componentwise to two identical copies of the standard Coulomb Schrödinger equation — the spectrum $E_n=-\frac{m\kappa^{2}}{2\frac{1}{4\pi^{2}}n^{2}}$ is transcribed exactly and nothing beyond it is predicted.
 
-**Symbols:** $m$ the mass; $\kappa=\frac{Ze^{2}}{4\pi\epsilon_0}$ the Coulomb strength; $r$ the radius; $\nu_m=m$ the mass wave number; $\tilde p=-i\frac{1}{2\pi}\vec\nabla_\Phi$ the Hermitian momentum; $h_t$ the scalar part; $L_{\mathrm{orb},k}$ the orbital operators; $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_\imath$ the spin operators; $\xi_{s_z}$ the spinor; $a_0=\frac{1}{4\pi^2m\kappa}$ the Bohr radius; $n$, $l$, $l_z$, $s_z$ the quantum numbers.
+**Symbols:** $m$ the mass; $\kappa=\frac{Ze^{2}}{4\pi}$ the Coulomb strength; $r$ the radius; $\nu_m=m$ the mass wave number; $\tilde p=-i\frac{1}{2\pi}\vec\nabla_\Phi$ the Hermitian momentum; $h_t$ the scalar part; $L_{\mathrm{orb},k}$ the orbital operators; $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_\imath$ the spin operators; $\xi_{s_z}$ the spinor; $a_0=\frac{1}{4\pi^2m\kappa}$ the Bohr radius; $n$, $l$, $l_z$, $s_z$ the quantum numbers.
 
 ## The Load-Bearing Ideas
 

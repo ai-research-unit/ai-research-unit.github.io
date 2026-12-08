@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Temperature enters the informational sector as a parameter with the dimensions of an inverse energy, and multiplied by $\frac{1}{2\pi}$ (with $h$ the Planck constant) an inverse energy is a time — and the statement is structural, not merely dimensional: $\beta$ (the inverse temperature, $\beta=1/T$ with $k_B$ the Boltzmann constant) is the circumference of a circle, and that circle is an orbit of the algebra's compact flow, the imaginary-time continuation of the Boltzmann factor.
+**Claim.** Temperature enters the informational sector as a parameter with the dimensions of an inverse energy, and multiplied by $\frac{1}{2\pi}$ (with $h$ the Planck constant) an inverse energy is a time — and the statement is structural, not merely dimensional: $\beta$ (the inverse temperature, $\beta=1/T$) is the circumference of a circle, and that circle is an orbit of the algebra's compact flow, the imaginary-time continuation of the Boltzmann factor.
 
 ## The Load-Bearing Ideas
 
