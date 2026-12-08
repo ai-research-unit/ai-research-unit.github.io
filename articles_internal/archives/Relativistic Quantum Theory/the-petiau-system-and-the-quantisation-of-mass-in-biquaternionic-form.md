@@ -168,7 +168,7 @@ $$
 
 where $\alpha$ is the fine-structure constant, $M_e$ the electron mass, and $N=0,1,2,\dots$ a new quantum number counting the leptons of the chain $e,\mu,\tau,\dots$. The increment from one lepton to the next is a quantised self-energy of magnitude $\tfrac{3}{2}\alpha^{-1}M_e c^2 N^4$, proportional to the **fourth power** of the quantum number — the same fourth power that the Petiau Hamiltonian carries. Read against the data, the formula gives the following.
 
-| $N$ | lepton | Barut's formula $(\mathrm{kg})$ | measured $(\mathrm{kg})$ |
+| $N$ | lepton | Barut's formula | measured |
 |---|---|---|---|
 | 0 | $e$ | $9.109\times10^{-31}$ | $9.109\times10^{-31}$ |
 | 1 | $\mu$ | $1.882\times10^{-28}$ | $1.884\times10^{-28}$ |

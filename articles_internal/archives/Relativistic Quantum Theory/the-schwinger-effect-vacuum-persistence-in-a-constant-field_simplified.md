@@ -37,7 +37,7 @@ Because a scalar has no exclusion principle: there is no alternating sign. Its s
 
 ### 7. The critical field
 
-$E_c=m^{2}c^{3}/(q\frac{1}{2\pi})\approx1.3\times10^{18}$ V/m: the scale at which the exponent is of order one. Below it the effect is exponentially suppressed.
+$E_c=m^{2}/(q\frac{1}{2\pi})\approx5.1\times10^{-44}$: the scale at which the exponent is of order one. Below it the effect is exponentially suppressed.
 
 ### 8. The connection to the effective action
 

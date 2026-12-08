@@ -174,7 +174,7 @@ This is the Casimir energy per unit area of a **single** massless scalar degree 
 
 The second route uses the heat kernel rather than the mode sum directly, and it is independent of the first: it evaluates a convergent integral and uses $\zeta(4)=\pi^{4}/90$, not $\zeta(-3)$.
 
-**The heat kernel.** The integration variable is the heat-kernel proper time $\tau_{\mathrm{hk}}$, a squared length with $[\tau_{\mathrm{hk}}]=\mathrm{m^{2}}$ and not the temporal coordinate $r'_t$ of the rest of the corpus; the exponent $\tau_{\mathrm{hk}}(4\pi^{2}\vec\nu_\perp^{2}+(\pi n/a)^{2})$ must be a number, and with a length in that slot it is not. For the Dirichlet-type problem the heat kernel per unit area is
+**The heat kernel.** The integration variable is the heat-kernel proper time $\tau_{\mathrm{hk}}$, a squared length and not the temporal coordinate $r'_t$ of the rest of the corpus; the exponent $\tau_{\mathrm{hk}}(4\pi^{2}\vec\nu_\perp^{2}+(\pi n/a)^{2})$ must be a number, and with a length in that slot it is not. For the Dirichlet-type problem the heat kernel per unit area is
 $$
 G_{\mathrm{prop}}(\tau_{\mathrm{hk}})=\sum_{n=1}^{\infty}\int\!d^{2}\nu_\perp\,
 \exp(-\tau_{\mathrm{hk}}(4\pi^{2}\vec\nu_\perp^{2}+(\pi n/a)^{2}))

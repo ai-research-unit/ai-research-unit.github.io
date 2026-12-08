@@ -5270,7 +5270,58 @@ a limit, nothing tends to zero, and the same holds for `G\to0` and for `v/c` onc
 shape the sweep reads, and they are not migrated in any sense that matters: a corner has to be re-described (a large
 action against `h`, a mass large against the Planck mass, a velocity that is a fraction of one) before the collection
 is coherent. That is an editorial decision about a coordinate system rather than a substitution, so it is left whole
-rather than half-done, and it is not counted in the 18 files below.
+rather than half-done, and it is not counted among the sweep's failures.
+
+## The eleventh pass — the residual units closed, and a tool that refuses half a file, 2026-12-08
+
+**The gate first.** The eighteen failing files were the *What remains* list of the tenth pass, and they are now
+zero. The Pauli exercise's table was the largest: its columns *were* SI dimensions (`(\mathrm{kg\,m\,s^{-1}})^2`,
+`\mathrm{kg\,m^2\,s^{-2}}`), so no substitution could reach it — in Planck units every entry is `1`, and the table's
+argument, that the coefficients carry different powers of the constant, has to be restated. It is now a sentence:
+every term is a number, the coefficients carry powers of `\frac{1}{2\pi}`, and the relativistic order is the velocity
+count `v^{0}` against `v^{2}`, which is the only small parameter the removal leaves. The Petiau table kept its rows
+and lost its header `(\mathrm{kg})`: the rows are Planck-mass ratios already. Three annotations went
+(`\mathrm{kg\,m\,s^{-1}}` beside a momentum, `\mathrm{rad\,s^{-1}}` beside a frequency, `\mathrm{m^{-2}}` beside a
+density — that last one declared a dimension the page's `\nu_\Phi` did not have), and five prose hits became the
+plain noun (`per metre`, `in metres` twice, `in seconds`). The sweep now reads `token 0, bare 0, hybrid 0, word 8,
+header 0, symbol 0, quotient 0, hbar 0, action 0, markup 0`, `failing 0`, and the eight word hits are all inside the
+thirty-four marked records, where the word is the subject.
+
+**The letter `c` needed a tool, not another reading.** The ninth pass finished the live corpus by reading, because
+its queue measured as names. The archives' queue does not: a sample of the largest files shows `1/c`,
+`c\,\partial F/\partial r'_t`, `O=c\vec p`, `\dfrac{\omega\,2\pi\nu_m}{c}` — the constant, multiplying or dividing
+a quantity that has a dimension. Writing those by hand over 355 files is the same job 355 times, so the rules were
+written once, as whole expressions, in `articles_internal/migration_c_apply.py`: a mass times the speed through any
+power, a mass shell, `v/c`, a number times the speed, the clock `ct`, the declaration `c=1`, `c` before a
+differential operator, a number over the speed, a dimensional quantity over the speed.
+
+**The failure that decided the acceptance rule.** A first draft wrote the power as `c\s*\^\s*\{?\s*2\s*\}?`, whose
+trailing optional brace is greedy for a *structural* brace: inside `{mc^{2}}` it consumed the group's own `}`, and
+`\frac{\rho_{\mathrm{num}}E}{mc^{2}}` became `\frac{\rho_{\mathrm{num}}E}{m$`. No census could see this — the letter
+is gone, which is exactly what the census asks — and it was caught by counting braces in every math span of the
+diff: one span out of 1 200, in one page, now repaired. The power is written `(?:\{\s*2\s*\}|2(?!\d))`, and the
+brace count is part of the pass.
+
+**The acceptance rule is atomic.** A page is written only if, after the rules, the census finds no working site
+left in it; a page with one unread `c` anywhere is left exactly as it was. That is the whole safety argument, and it
+is why the pass can be trusted without a reading of every diff: a file is either converted or untouched, never half
+converted with the remainder hidden. The tool prints the other side too — `--queue` lists the 256 pages the rules
+have something to say about and cannot finish, with counts.
+
+**What ran.** Fifty-four pages and 169 occurrences of the letter. Forty-five pages (149 sites) took the batch rules
+atomically; eight more (24 sites) took them after the second tier — a number over the speed, a dimensional quantity
+over the speed, `c` before a derivative — and one page took a conversion of its own. That page is the rigid body,
+whose entire `c` is the conversion from material length to time: `c\,d\vec L/dr'_t`, `\frac{1}{c}\vec\omega\times`,
+`\omega r'_t/c`, 47 substitutions in one pass. It is worth recording that the residual-fix step had already
+rewritten that page's clock paragraph to `r'_t=t` while its equations kept the letter — half a page, invisible to
+every instrument, which is the same defect class as the doubled token of the eighth pass.
+
+**The queue after the pass.** `open 355 files / 4 113 sites`: `mc` 876, `c^2` 771, `quotient` 339, `ct` 27, `bare`
+2 100. The census's working total moved from 4 378 to 4 113 and the open file count from 395 to 355, and the
+difference is smaller than the 169 removed occurrences because a third of them sat in spans the role regex had
+already filed under `medium` or `name`. The remaining 2 100 bare hits are the reading job: a bare `c` that the
+rules do not touch can be a coefficient, a subscript that leaked out of a brace, or the constant in a form this
+pass did not state, and no shape separates them.
 
 ## What remains — the whole list
 
@@ -5279,22 +5330,24 @@ the constant of action, `k_B`, `G` and the dimensioned `c` are gone from `articl
 `articles_physics_simplified` and `articles_internal` proper. What the removal of the directory exclusion exposed is
 that `articles_internal/archives` (610 articles) and `articles_internal/audits` (61 notes) build the same body of text
 with the same defects — unpublished, since the deploy repository ignores `/articles_internal/`, but built on every
-run — and that the archives have never been through the `c` pass at all.
+run — and that the archives have never been through the `c` pass at all. The eleventh pass gave them the mechanical
+half of it; the reading half is item 1.
 
-1. **The `c` pass over the archives — the largest open job.** 7 629 sites in 510 files, re-measured after the `h`
-   pass (which turned `hc` into `c` and so raised the count from 7 345). The method is the seventh and ninth pass
-   again, with one instrument missing: no archive has a live or simplified twin — measured, `0 of 610` — so
-   `migration_c_twin_diff.py` has nothing to compare and the reading has to be done on the census columns alone.
-2. **The 18 residual files, in four classes.** (a) The Pauli exercise, 17 rows in one table whose columns *are* SI
-   dimensions (`(\mathrm{kg\,m\,s^{-1}})^2`, `\mathrm{kg\,m^2\,s^{-2}}`, `\mathrm V\,m^{-1}`): in Planck units
-   every entry is `1`, so the table's argument — that the coefficients carry different powers of `h` — has to be
-   restated, not substituted; its simplified twin carries one row of the same kind. (b) The Petiau masses, a table
-   headed `Barut's formula (\mathrm{kg})` / `measured (\mathrm{kg})`: the rows are Planck mass ratios already, and
-   the header is the whole defect. (c) Single annotations on a number: `\mathrm{kg\,m\,s^{-1}}` beside a momentum
-   in the plane-wave exercise, `\mathrm{rad\,s^{-1}}` beside a frequency in the polar-variables page, the
-   `\mathrm{m^{-2}}` in the Klein–Gordon case (whose `\nu_\Phi` vector was already dimensionless: the token was a
-   leftover declaration). (d) Five prose word hits — `per metre`, `in metres` (twice), `in seconds` — each of which
-   names the dimension of a quantity the surrounding sentence already defines.
+1. **The `c` pass over the archives — the largest open job.** `open 355 files / 4 113 sites` after the eleventh
+   pass: `mc` 876, `c^2` 771, `quotient` 339, `ct` 27, `bare` 2 100. The mechanical part is now a tool
+   (`migration_c_apply.py --dry | --queue | --apply`) that converts a page atomically or not at all, and its queue
+   prints the 256 pages the rules reach and cannot finish. What is left is the bare letter, and a bare `c` in these
+   pages is the constant in a form the rules did not state — measured on a sample of the largest files, not asserted.
+   No archive has a live or simplified twin (`0 of 610`), so `migration_c_twin_diff.py` has nothing to compare and
+   the reading has to be done on the census columns alone.
+2. **The approximation corner labels — an editorial decision, not a substitution.** The `Approximations` collection
+   writes its limits as coordinates: `$h\to0$` (83 sites), `$m\to0$`, `$G\to0$`, and 9 sentences that define an
+   action *modulo* `$h$`. With `h=1` nothing tends to zero, so a corner has to be re-described — a large action
+   against `h`, a mass large against the Planck mass — before the collection is coherent. The eleventh pass removed
+   the `v/c` form of the same label (`v/c\to0` now reads `v\to0`, which is right, since `c` is one and the velocity is
+   already a fraction), so the lattice is now half renamed: the velocity axis reads as a limit of a dimensionless
+   quantity and the other two do not. Either the labels are rewritten or the collection keeps a coordinate that no
+   longer exists in its own units.
 3. **Publish the deploy folder — the one open decision.** The build is rebuilt and current on
    `../ai-research-unit-deploy`, branch `pages`: 194 modified pages, the three renamed slugs retired with redirects,
    four sitemaps rewritten at 4 743 URLs. `git -C ../ai-research-unit-deploy add -A && git commit` there is the

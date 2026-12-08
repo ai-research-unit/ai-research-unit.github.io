@@ -26,7 +26,7 @@ $$
 \qquad
 \pi_{\imath}=\nu_{\imath}-q A_{\imath} ,
 \qquad
-2\pi\nu_t'=\frac{\omega}{c} ,
+2\pi\nu_t'=\omega ,
 \qquad
 k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}.
 $$

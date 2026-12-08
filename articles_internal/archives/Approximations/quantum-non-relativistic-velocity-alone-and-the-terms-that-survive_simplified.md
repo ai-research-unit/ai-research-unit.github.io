@@ -1,4 +1,4 @@
-# __Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive (simplified)__
+# __Quantum Non-Relativistic: $v\to0$ Alone, and the Terms That Survive (simplified)__
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -13,14 +13,14 @@ $$
 
 with $D_0=\partial_0+ieA_0$, $\mathbf{D}=\nabla-ie\mathbf{A}$, and the coefficients $c_F,c_D,\dots$ fixed by matching to QED at the electron mass. It is the corner in which the most precisely verified predictions in physics live.
 
-Why it is not the previous corner: that one also sends $v/c\to0$ but sends $h\to0$ first, and the difference is decisive — there the spin–orbit coefficient was a classical kinematic fact, here the $c_F$ multiplying the magnetic moment is $1+\alpha/\pi+\cdots$ and the entire Lamb shift is a loop that survives the velocity limit.
+Why it is not the previous corner: that one also sends $v\to0$ but sends $h\to0$ first, and the difference is decisive — there the spin–orbit coefficient was a classical kinematic fact, here the $c_F$ multiplying the magnetic moment is $1+\alpha/\pi+\cdots$ and the entire Lamb shift is a loop that survives the velocity limit.
 
 ## The Load-Bearing Ideas
 
 ### 1. The limit, applied to two rows, with the antiparticle put inside the coefficients
 
 $$
-\sum_f\bar{\tilde{\Xi}}_f\bigl(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m_f\bigr)\tilde{\Xi}_f-\tfrac14\sum_{\mu\nu}\varepsilon_\mu\varepsilon_\nu F_{\mu\nu}F_{\mu\nu}\;\xrightarrow{\ v/c\to0\ }\;\mathcal{L}_{\mathrm{NRQED}},
+\sum_f\bar{\tilde{\Xi}}_f\bigl(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m_f\bigr)\tilde{\Xi}_f-\tfrac14\sum_{\mu\nu}\varepsilon_\mu\varepsilon_\nu F_{\mu\nu}F_{\mu\nu}\;\xrightarrow{\ v\to0\ }\;\mathcal{L}_{\mathrm{NRQED}},
 $$
 
 with the antiparticle integrated out rather than dropped, so that it reappears in the coefficients.
@@ -68,7 +68,7 @@ The reason the corner beats its own expansion parameter is the exponential: the 
 
 ## Five-Sentence Summary
 
-1. Taking $v/c\to0$ while keeping the loop gives NRQED, whose operators carry coefficients fixed by matching rather than new parameters.
+1. Taking $v\to0$ while keeping the loop gives NRQED, whose operators carry coefficients fixed by matching rather than new parameters.
 2. The antiparticle is integrated out and reappears inside $c_F=1+\alpha/\pi+\cdots$, which is why the Lamb shift survives here and not in the previous corner.
 3. Foldy–Wouthuysen, integrating out the antiparticle, and matching all agree on the operator list and on coefficients that are functions of $\alpha$ and $\log(m/\mu)$.
 4. The corner reproduces the Lamb shift at $1.4295\times10^{-34}$, the hyperfine splitting at $1.9194\times10^{-34}$, $a_e$ to twelve digits and the $1s$–$2s$ transition to $10^{-15}$.
@@ -76,7 +76,7 @@ The reason the corner beats its own expansion parameter is the exponential: the 
 
 ## One-Sentence Version
 
-Sending $v/c\to0$ without touching the loop yields NRQED, whose matched coefficients hide the integrated-out positron and whose exponential suppression makes it the most accurate corner of the section.
+Sending $v\to0$ without touching the loop yields NRQED, whose matched coefficients hide the integrated-out positron and whose exponential suppression makes it the most accurate corner of the section.
 
 ## What This Simplification Omits
 

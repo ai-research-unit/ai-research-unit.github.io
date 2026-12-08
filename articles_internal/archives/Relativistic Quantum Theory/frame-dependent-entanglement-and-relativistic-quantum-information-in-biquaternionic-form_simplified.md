@@ -13,7 +13,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. At sharp momenta the spin entanglement is invariant
 
-A boost acts on a definite-momentum product state by the little-group rotations $\tilde U_{\mathrm{Wig},1}\otimes\tilde U_{\mathrm{Wig},2}$, each $*$-unitary, so the spin state is rotated locally and its entanglement is unchanged. Worked instance: particle $A$ at speed $0.5c$ with momentum direction at $\theta=0.8$ to the boost axis $\vec u_z$, particle $B$ along $\vec u_z$ so $\tilde U_{\mathrm{Wig},B}=e_t$, and a boost of rapidity $\theta_{\mathrm{rpd}}=1$ give $\tilde U_{\mathrm{Wig},A}=\cos\frac{\theta_{\mathrm{wgn}}}{2}e_t+\sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_y=0.995308e_t+0.096756\vec u_y$ with $\theta_{\mathrm{wgn}}=0.193815$ rad $=11.1048^\circ$, a rotation about $\vec u_y\propto\vec u_z\times\vec u_p$ as the geometry requires. For $\lvert\xi\rangle=(\lvert\uparrow\uparrow\rangle+\lvert\downarrow\downarrow\rangle)/\sqrt2$ the concurrence is $1.00000000$, and the reduced state of $A$ is a rotated maximally mixed state, hence unchanged.
+A boost acts on a definite-momentum product state by the little-group rotations $\tilde U_{\mathrm{Wig},1}\otimes\tilde U_{\mathrm{Wig},2}$, each $*$-unitary, so the spin state is rotated locally and its entanglement is unchanged. Worked instance: particle $A$ at speed $0.5$ with momentum direction at $\theta=0.8$ to the boost axis $\vec u_z$, particle $B$ along $\vec u_z$ so $\tilde U_{\mathrm{Wig},B}=e_t$, and a boost of rapidity $\theta_{\mathrm{rpd}}=1$ give $\tilde U_{\mathrm{Wig},A}=\cos\frac{\theta_{\mathrm{wgn}}}{2}e_t+\sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_y=0.995308e_t+0.096756\vec u_y$ with $\theta_{\mathrm{wgn}}=0.193815$ rad $=11.1048^\circ$, a rotation about $\vec u_y\propto\vec u_z\times\vec u_p$ as the geometry requires. For $\lvert\xi\rangle=(\lvert\uparrow\uparrow\rangle+\lvert\downarrow\downarrow\rangle)/\sqrt2$ the concurrence is $1.00000000$, and the reduced state of $A$ is a rotated maximally mixed state, hence unchanged.
 
 ### 2. The boost is a momentum-controlled rotation
 
@@ -25,7 +25,7 @@ With $A$ in a symmetric superposition of two directions at angles $\pm\theta$ an
 
 ### 4. The explicit frame dependence of the concurrence
 
-For the maximally entangled spin state with $A$ superposed at $\theta=0.8$ and speed $0.5c$ and $B$ sharp along the boost axis, the spin state after tracing the momentum gives $\lvert\xi\rangle=\frac{1}{\sqrt2}(\lvert\uparrow\uparrow\rangle+\lvert\downarrow\downarrow\rangle)$ evolved to:
+For the maximally entangled spin state with $A$ superposed at $\theta=0.8$ and speed $0.5$ and $B$ sharp along the boost axis, the spin state after tracing the momentum gives $\lvert\xi\rangle=\frac{1}{\sqrt2}(\lvert\uparrow\uparrow\rangle+\lvert\downarrow\downarrow\rangle)$ evolved to:
 
 | $\theta_{\mathrm{rpd}}$ | $C(\tilde\varpi_{\Psi,\mathrm{spin}})$ | $S(\tilde\varpi_{\Psi,\mathrm{spin}})$ |
 | ---: | ---: | ---: |
@@ -35,7 +35,7 @@ For the maximally entangled spin state with $A$ superposed at $\theta=0.8$ and s
 | $1.5$ | $0.96235320$ | $0.134782$ |
 | $2.5$ | $0.92765115$ | $0.224468$ |
 
-The concurrence is exactly $\cos\theta_{\mathrm{wgn}}$ in this configuration, decreasing monotonically while the entropy rises from zero, because the boost has turned the pure spin state into an equal mixture of two differently rotated copies. If both particles carry superpositions, $A$ at $\theta_A=0.8$ in the boost-$x$ plane and $B$ at $\theta_B=2.0$ in the boost-$y$ plane at speed $0.5c$, the effect is larger: at rapidity $1$, $C=0.95881842$ and $S=0.166051$; at rapidity $2$, $C=0.88816953$ and $S=0.372196$. The lesson is that what matters is neither the boost alone nor the spread alone but the mismatch between the Wigner rotations of the branches traced over. The effect is invisible in the marginals, which stay maximally mixed because the channel is unital.
+The concurrence is exactly $\cos\theta_{\mathrm{wgn}}$ in this configuration, decreasing monotonically while the entropy rises from zero, because the boost has turned the pure spin state into an equal mixture of two differently rotated copies. If both particles carry superpositions, $A$ at $\theta_A=0.8$ in the boost-$x$ plane and $B$ at $\theta_B=2.0$ in the boost-$y$ plane at speed $0.5$, the effect is larger: at rapidity $1$, $C=0.95881842$ and $S=0.166051$; at rapidity $2$, $C=0.88816953$ and $S=0.372196$. The lesson is that what matters is neither the boost alone nor the spread alone but the mismatch between the Wigner rotations of the branches traced over. The effect is invisible in the marginals, which stay maximally mixed because the channel is unital.
 
 ### 5. The invariant is a spinor bilinear, and gravity drives the same channel
 

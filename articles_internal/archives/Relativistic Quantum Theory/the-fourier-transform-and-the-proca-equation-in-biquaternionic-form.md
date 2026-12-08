@@ -30,7 +30,7 @@ $$
 \qquad
 \tilde\Upsilon_\Phi=2\pi i\nu_t'e_t+2\pi\vec\nu_\Phi ,
 \qquad
-2\pi\nu_t'=\frac{\omega}{c},
+2\pi\nu_t'=\omega,
 \qquad
 k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}.
 $$
@@ -41,7 +41,7 @@ $$
 [kA]:=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a ,
 $$
 
-the material contraction of the four-wave-number with the amplitude, so that $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ has symbol $-i[kA]$ on a mode. $[kA]$ is the Lorenz form of the amplitude, and the sign is the one the parent's plane-wave section fixes: it finds $\mathrm{Sc}(i\tilde P_\Phi^{\natural}\tilde A_{\Phi,0})=-\frac{\omega}{c}A_t+2\pi i\vec\nu_\Phi\cdot\vec a$, which is $i[kA]$ with $A_t=i a_t'$.
+the material contraction of the four-wave-number with the amplitude, so that $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ has symbol $-i[kA]$ on a mode. $[kA]$ is the Lorenz form of the amplitude, and the sign is the one the parent's plane-wave section fixes: it finds $\mathrm{Sc}(i\tilde P_\Phi^{\natural}\tilde A_{\Phi,0})=-\omegaA_t+2\pi i\vec\nu_\Phi\cdot\vec a$, which is $i[kA]$ with $A_t=i a_t'$.
 
 The symbol of the Proca operator, in the four-component reading. The parent's component equation is $\partial_{\imath} F_{\imath\jmath}=-4\pi^{2}\nu_m^{2}A_{\jmath}$ with $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, and its symbol is the matrix
 
@@ -131,7 +131,7 @@ $$
 [kA]=+3.08\times10^{-17},\qquad -1.72\times10^{-17},\qquad +2.88\times10^{-17},
 $$
 
-each of unit length and each annihilated to $9\times10^{-17}$. The kernel is the Lorenz plane, and it is the same plane that the parent's §*The Lorenz Condition on a Plane Wave* identifies by fixing $A_t=i(c/\omega)2\pi\vec\nu_\Phi\cdot\vec a$.
+each of unit length and each annihilated to $9\times10^{-17}$. The kernel is the Lorenz plane, and it is the same plane that the parent's §*The Lorenz Condition on a Plane Wave* identifies by fixing $A_t=i(1/\omega)2\pi\vec\nu_\Phi\cdot\vec a$.
 
 The two derivations of the plane are independent and they coincide. The parent differentiates the equation, takes the scalar part, and finds $\nu_m^{2}S=0$. The transform reads the symbol's kernel and finds the same plane. One is a divergence and the other is a null space, and their agreement is the reason the constraint is not an extra condition imposed on the amplitude: it is the set of directions the operator does not see.
 
@@ -214,7 +214,7 @@ The spin-one content is not located in the symbol. The angular-momentum current'
 
 ## Summary
 
-The Proca operator's symbol, in the four-component reading, is $\sigma_{\imath\jmath}=(k^{2}-4\pi^{2}\nu_m^{2})\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$ with $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ and $2\pi\nu_t'=\omega/c$. Its eigenvalues are $\{k^{2}-\nu_m^{2},k^{2}-\nu_m^{2},k^{2}-\nu_m^{2},-\nu_m^{2}\}$ and its determinant is $-\nu_m^{2}(k^{2}-\nu_m^{2})^{3}$, verified against direct evaluation at $2\pi\nu_t'=0.5$, $\sqrt{0.63}$ and $1.6$ with $2\pi\nu_m=0.7$.
+The Proca operator's symbol, in the four-component reading, is $\sigma_{\imath\jmath}=(k^{2}-4\pi^{2}\nu_m^{2})\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$ with $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ and $2\pi\nu_t'=\omega$. Its eigenvalues are $\{k^{2}-\nu_m^{2},k^{2}-\nu_m^{2},k^{2}-\nu_m^{2},-\nu_m^{2}\}$ and its determinant is $-\nu_m^{2}(k^{2}-\nu_m^{2})^{3}$, verified against direct evaluation at $2\pi\nu_t'=0.5$, $\sqrt{0.63}$ and $1.6$ with $2\pi\nu_m=0.7$.
 
 Off the mass shell the rank is four, the kernel is empty, and the symbol is invertible with smallest singular value $0.191$. On the shell the rank is one, the kernel is three-dimensional, and it is the Lorenz plane: the three null vectors satisfy $[kA]=0$ to $3\times10^{-17}$. The wave number itself is an eigenvector with eigenvalue $-\nu_m^{2}$, verified to $1.1\times10^{-16}$, so the longitudinal amplitude is multiplied rather than annihilated. That is why the massive field has three polarisations and not two.
 
@@ -226,9 +226,9 @@ The massless limit is a failure of invertibility: $\lvert\det\sigma\rvert$ falls
 
 | Symbol | Meaning |
 | --- | --- |
-| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega/c$ |
+| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega$ |
 | $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The interval in wave numbers; the Klein–Gordon symbol |
-| $\nu_m=mc$ | The mass wave number; $4\pi^{2}\nu_m^{2}=0.49$ at $2\pi\nu_m=0.7$ |
+| $\nu_m=m$ | The mass wave number; $4\pi^{2}\nu_m^{2}=0.49$ at $2\pi\nu_m=0.7$ |
 | $\tilde A_\Phi=i\,a_t'e_t+\vec A$ | The potential; $(a_t',\vec a)$ its four-vector amplitude |
 | $[kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a$ | The Lorenz form of the amplitude; symbol of $S$ up to $-i$ |
 | $\sigma_{\imath\jmath}=(k^{2}-4\pi^{2}\nu_m^{2})\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$ | The Proca symbol |

@@ -220,7 +220,7 @@ $$
 \tilde{S}_{\Psi,k}B_{\imath} =\frac{1}{4\pi}\,i\vec B \in  \mathbb{B}_{\Psi} ,
 $$
 
-the Hermitian element that the companion article on the Dirac non-relativistic limit identifies with the Pauli spin term $-\tfrac{ϙ c/\nu_m}{2}\boldsymbol{\sigma}\cdot\vec B$. Writing it as $-\vec\mu\cdot\vec B$ with $\vec\mu = (ϙ/m)\vec S$ gives the intrinsic gyromagnetic ratio $ϙ/m$, and the factor two relative to the convective ratio $ϙ/2m$ is the same half-weight of the spin: the field couples to the full vector slot $i\vec e_{\imath}$ with weight one, while the angular momentum of the spin is generated through the half-unit $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$. The mismatch of the whole against the half is the factor two.
+the Hermitian element that the companion article on the Dirac non-relativistic limit identifies with the Pauli spin term $-\tfrac{ϙ/\nu_m}{2}\boldsymbol{\sigma}\cdot\vec B$. Writing it as $-\vec\mu\cdot\vec B$ with $\vec\mu = (ϙ/m)\vec S$ gives the intrinsic gyromagnetic ratio $ϙ/m$, and the factor two relative to the convective ratio $ϙ/2m$ is the same half-weight of the spin: the field couples to the full vector slot $i\vec e_{\imath}$ with weight one, while the angular momentum of the spin is generated through the half-unit $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$. The mismatch of the whole against the half is the factor two.
 
 ### Why the Ratio, and Not the Scale
 
@@ -260,7 +260,7 @@ $$
 -\frac{ϙ}{4\pi \,m}\,i\vec B \in \mathbb{B}_{\Psi} ,
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 whose comparison with $-\vec\mu\cdot\vec B$ gives $\vec\mu = (ϙ/m)\vec S$ and hence $g=2$. The coefficient $1/2m$ is produced by the elimination and is not inserted. The computation is performed in the companion articles *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit* and *The Electron in Biquaternionic Form*, and it is the standard Dirac result; it is cited here as the standard dynamical account, not rederived.
 

@@ -1,4 +1,4 @@
-# __Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive__
+# __Quantum Non-Relativistic: $v\to0$ Alone, and the Terms That Survive__
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -17,7 +17,7 @@ $$
 
 with $D_0=\partial_0+ieA_0$, $\mathbf D=\nabla-ie\mathbf A$, and the coefficients $c_F,c_D,\dots$ fixed by matching to QED at the electron mass.
 
-Why this corner is not the previous one. [Classical Non-Relativistic](classical-non-relativistic-planck-first-then-velocity.html) also sends $v/c\to0$, but it sends $h\to0$ first, and the difference is decisive: there the spin–orbit coefficient was a classical kinematic fact, here the $c_F$ that multiplies the magnetic moment is $1+\alpha/\pi+\cdots$ and the entire Lamb shift is a loop that survives the velocity limit. Same coordinate, different order, different theory.
+Why this corner is not the previous one. [Classical Non-Relativistic](classical-non-relativistic-planck-first-then-velocity.html) also sends $v\to0$, but it sends $h\to0$ first, and the difference is decisive: there the spin–orbit coefficient was a classical kinematic fact, here the $c_F$ that multiplies the magnetic moment is $1+\alpha/\pi+\cdots$ and the entire Lamb shift is a loop that survives the velocity limit. Same coordinate, different order, different theory.
 
 ## The Lagrangian of the Corner
 
@@ -25,7 +25,7 @@ One limit, applied to the fermion row and to the field row, and the result is NR
 
 $$
 \sum_f\bar{\tilde\Xi}_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)\tilde\Xi_f-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}
-\;\xrightarrow{\ v/c\to0\ }\;
+\;\xrightarrow{\ v\to0\ }\;
 \mathcal L_{\mathrm{NRQED}},
 $$
 
@@ -33,7 +33,7 @@ with the antiparticle integrated out rather than dropped, so that it reappears i
 
 $$
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
-\;\xrightarrow{\ v/c\to0\ }\;
+\;\xrightarrow{\ v\to0\ }\;
 \tilde\Xi^\dagger\Bigl(iD_0+\frac{\mathbf D^2}{2m}+\frac{\mathbf D^4}{8m^3}
 +c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
 +c_D\frac{e}{8m^2}\nabla\cdot\mathbf E\Bigr)\tilde\Xi .
@@ -98,7 +98,7 @@ The reason the corner beats its expansion parameter is the exponential. The dele
 
 ## Checks
 
-1. The move. $v/c\to0$ alone, with the loop kept.
+1. The move. $v\to0$ alone, with the loop kept.
 2. The operator list. Four leading operators, with coefficients fixed by matching.
 3. The three routes. Foldy–Wouthuysen, elimination, matching, and they agree.
 4. The Lamb shift. $1.4295\times10^{-34}$, reproduced, and impossible in the previous corner.
@@ -111,7 +111,7 @@ The reason the corner beats its expansion parameter is the exponential. The dele
 
 ## Summary
 
-Sending $v/c\to0$ while keeping the loop gives non-relativistic QED: electrons, photons and nuclei, with the positron integrated out and its effects compressed into matched coefficients.
+Sending $v\to0$ while keeping the loop gives non-relativistic QED: electrons, photons and nuclei, with the positron integrated out and its effects compressed into matched coefficients.
 
 The corner reproduces the Lamb shift, the hyperfine splitting, and the anomalous magnetic moment to twelve digits, and it does so because the deleted field costs an exponential rather than a power. It cannot produce a pair, a positronium state, or the running above the electron mass, and its sharpest prediction is limited by the proton radius, which is a matching coefficient from below rather than an object of the theory.
 
@@ -130,7 +130,7 @@ The corner's lesson for the lattice is that the size of an error is not the size
 ## Further Reading
 
 - [Non Relativistic Approximation of Quantum Theory as a Particular Case of the SMEFT Lagrangian](relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html). The same corner carried across the category's Generalities: the tower that grows, deletion as compression, and the error below its expansion parameter.
-- [Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same coordinate in the other order.
+- [Classical Non-Relativistic: $h\to0$ First, Then $v\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same coordinate in the other order.
 - [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). The other corner that works by deleting a field.
 - [Exercise: The Non-Relativistic Limit and the Pauli Equation](../Relativistic%20Quantum%20Theory/exercise-the-non-relativistic-limit-and-the-pauli-equation.html). The leading order of the arrow.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). Why the exponential changes the error budget.

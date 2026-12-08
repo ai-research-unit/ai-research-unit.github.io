@@ -5,7 +5,7 @@
 
 **Claim.** The Proca field is $A_\imath=ru_\imath$ — a magnitude and a direction, hence a density and a velocity — so the spin-one fluid is the field's own parameterisation, and in it one term does two things: the mass term $\frac{\nu_m^2}{2}r^2$ removes the redundancy and supplies the Lorenz condition, which in these variables is the continuity equation $\sum_\imath\varepsilon_\imath\partial_\imath(ru_\imath)=0$.
 
-**Symbols:** $A_\imath$ the Proca potential; $r>0$ the magnitude (density); $u_\imath$ the direction (velocity) with $\sum_\imath\varepsilon_\imath u_\imath u_\imath=-1$; $\varepsilon_\imath$ the metric signs; $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ the field strength; $\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath$ the vorticity; $\nu_m=mc$ the mass wave number; $\Gamma$ a scalar shift; $a_\imath$ the acceleration.
+**Symbols:** $A_\imath$ the Proca potential; $r>0$ the magnitude (density); $u_\imath$ the direction (velocity) with $\sum_\imath\varepsilon_\imath u_\imath u_\imath=-1$; $\varepsilon_\imath$ the metric signs; $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ the field strength; $\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath$ the vorticity; $\nu_m=m$ the mass wave number; $\Gamma$ a scalar shift; $a_\imath$ the acceleration.
 
 ## The Load-Bearing Ideas
 

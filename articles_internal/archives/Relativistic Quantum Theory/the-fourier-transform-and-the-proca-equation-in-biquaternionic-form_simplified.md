@@ -5,7 +5,7 @@
 
 **Claim.** A Fourier transform turns the Proca operator into a constant matrix $\sigma_{\imath\jmath}=(k^2-4\pi^2\nu_m^2)\delta_{\imath\jmath}-2\pi\nu_\imath 2\pi\nu_\jmath$ whose determinant is exactly $-4\pi^2\nu_m^2(k^2-4\pi^2\nu_m^2)^3$: the cubic factor is the three polarisations, the linear factor is the longitudinal direction, the rank is four off the mass shell and one on it, and at $\nu_m=0$ the determinant vanishes everywhere, so the symbol becomes invertible nowhere at once.
 
-**Symbols:** $\tilde\Upsilon_\Phi=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega/c$; $k^2=4\pi^2\nu_t^{\prime2}-4\pi^2\nu_\Phi^2$; $\nu_m=mc$; $m^2:=k^2-4\pi^2\nu_m^2$ the repeated eigenvalue; $\sigma$ the Proca symbol; $[kA]:=2\pi\nu_t^{\prime}a_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec a$ the Lorenz form of the amplitude $(a_t^{\prime},\vec a)$; $\nu_\imath$ the four-wave-number; $\ker\sigma$ the kernel.
+**Symbols:** $\tilde\Upsilon_\Phi=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega$; $k^2=4\pi^2\nu_t^{\prime2}-4\pi^2\nu_\Phi^2$; $\nu_m=m$; $m^2:=k^2-4\pi^2\nu_m^2$ the repeated eigenvalue; $\sigma$ the Proca symbol; $[kA]:=2\pi\nu_t^{\prime}a_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec a$ the Lorenz form of the amplitude $(a_t^{\prime},\vec a)$; $\nu_\imath$ the four-wave-number; $\ker\sigma$ the kernel.
 
 ## The Load-Bearing Ideas
 
@@ -41,7 +41,7 @@ Off the shell nothing propagates, and that is the same statement as the dispersi
 
 ### 4. The kernel is the Lorenz plane
 
-At $2\pi\nu_t^{\prime}=\sqrt{0.63}$ the three null vectors of the symbol give $[kA]=+3.08\times10^{-17}$, $-1.72\times10^{-17}$ and $+2.88\times10^{-17}$, each of unit length and each annihilated to $9\times10^{-17}$. So the kernel is the Lorenz plane — the same plane the parent identifies by fixing $A_t=i(c/\omega)2\pi\vec\nu_\Phi\cdot\vec a$; the two derivations are independent and coincide: one is a divergence, the other a kernel.
+At $2\pi\nu_t^{\prime}=\sqrt{0.63}$ the three null vectors of the symbol give $[kA]=+3.08\times10^{-17}$, $-1.72\times10^{-17}$ and $+2.88\times10^{-17}$, each of unit length and each annihilated to $9\times10^{-17}$. So the kernel is the Lorenz plane — the same plane the parent identifies by fixing $A_t=i(1/\omega)2\pi\vec\nu_\Phi\cdot\vec a$; the two derivations are independent and coincide: one is a divergence, the other a kernel.
 
 The fourth direction is not annihilated, and its eigenvalue is the mass: the wave number is an eigenvector with eigenvalue $-\nu_m^2$, verified to $1.1\times10^{-16}$. The polarisation count is read off the kernel and not off the rank: three annihilated directions and one amplified, the amplified one being the direction whose removal would leave two.
 

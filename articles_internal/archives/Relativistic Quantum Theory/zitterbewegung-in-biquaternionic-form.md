@@ -146,7 +146,7 @@ $$
 
 Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_ec}$ is the electron mass length.
 
-which is the standard value. On a relativistic case chosen independently, with Lorentz factor $2$ so $E = 2mc^2$, the formula gives $2c\,2\pi\nu_t^{\prime} = 4c\,2\pi\nu_m = 3.10538\times10^{21}\ \text{rad s}^{-1}$ — twice the rest value, as the formula requires and as the rest case alone would not reveal. The oscillation amplitude is $\dfrac{1}{4\pi\nu_m}$, which for the electron is $4.7663\times10^{21}$, half of one radian of the mass phase, $9.5326\times10^{21}$. Both the frequency and the amplitude are the standard ones; the biquaternion notation reproduces them without alteration.
+which is the standard value. On a relativistic case chosen independently, with Lorentz factor $2$ so $E = 2m$, the formula gives $2\cdot2\pi\nu_t^{\prime} = 4\cdot2\pi\nu_m = 4.196\times10^{-22}$ — twice the rest value, as the formula requires and as the rest case alone would not reveal. The oscillation amplitude is $\dfrac{1}{4\pi\nu_m}$, which for the electron is $4.7663\times10^{21}$, half of one radian of the mass phase, $9.5326\times10^{21}$. Both the frequency and the amplitude are the standard ones; the biquaternion notation reproduces them without alteration.
 
 It should be said clearly that this derivation uses the map $\beta$ of *The Standard Picture*, which multiplies the field on the right, and that no left multiplication by an element of $\mathbb{B}$ does the same. That will matter in the test that follows.
 

@@ -76,7 +76,7 @@ No statement about the vacuum's energy. The zero-point sum is a loop, so the cor
 
 ## The Scalar Sector Alone, and Why the Non-Relativistic Corner Is Not Available
 
-The non-relativistic corner needs a mass, and above VR only the scalars have one. The count is $62$ degrees of freedom: $15\times2$ for the connections, $8\times2$ for the Weyl fields and $16$ for the scalars. **Forty-six of the sixty-two are massless**, so $v/c$ equals one for them and the velocity coordinate is undefined.
+The non-relativistic corner needs a mass, and above VR only the scalars have one. The count is $62$ degrees of freedom: $15\times2$ for the connections, $8\times2$ for the Weyl fields and $16$ for the scalars. **Forty-six of the sixty-two are massless**, so $v$ equals one for them and the velocity coordinate is undefined.
 
 The scalar sub-case exists and is a different article. Sixteen massive scalars admit a non-relativistic reading, and at $\mu_{\Xi}$ that reading has an expansion parameter set by the scalar mass against the momentum. What it does not have is a spin, so the Thomas half — the whole content of [the classical non-relativistic corner](classical-non-relativistic-planck-first-then-velocity.html) — has no carrier: a scalar has no spin–orbit coupling, and a massless fermion has no rest frame in which to precess.
 

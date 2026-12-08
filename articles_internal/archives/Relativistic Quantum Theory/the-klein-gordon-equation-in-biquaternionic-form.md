@@ -195,7 +195,7 @@ $$
 \qquad \nu_t^{\prime}=\frac{\omega}{2\pi c} ,
 $$
 
-which is real. A plane wave of positive frequency is $\tilde\Xi = \tilde\Xi_0\,\exp(-i\theta_{\mathrm{pwp}})$ with $\omega>0$; the exponent is a purely imaginary central element, so the exponential is central and commutes with everything, and no $h$ is left in it, because the division by $h$ is the whole of $\tilde\Upsilon_{\Phi}$; the factor $2\pi$ that turns a count of waves per metre into a phase per metre is written once, in $\theta_{\mathrm{pwp}}$. With the exponential central, differentiation is elementary: $\partial/\partial r'_t\tilde\Xi = -2\pi i\nu_t^{\prime}\,\tilde\Xi$ and $\partial/\partial r_j\,\tilde\Xi = 2\pi i\nu_{\Phi,j}\,\tilde\Xi$, so
+which is real. A plane wave of positive frequency is $\tilde\Xi = \tilde\Xi_0\,\exp(-i\theta_{\mathrm{pwp}})$ with $\omega>0$; the exponent is a purely imaginary central element, so the exponential is central and commutes with everything, and no $h$ is left in it, because the division by $h$ is the whole of $\tilde\Upsilon_{\Phi}$; the factor $2\pi$ that turns a count of waves into a phase is written once, in $\theta_{\mathrm{pwp}}$. With the exponential central, differentiation is elementary: $\partial/\partial r'_t\tilde\Xi = -2\pi i\nu_t^{\prime}\,\tilde\Xi$ and $\partial/\partial r_j\,\tilde\Xi = 2\pi i\nu_{\Phi,j}\,\tilde\Xi$, so
 
 $$
 \Box_\Phi\tilde\Xi = 4\pi^{2}\left(\nu_t^{\prime\,2} - \nu_{\Phi}^{2}\right)\tilde\Xi.
@@ -225,7 +225,7 @@ $$
 
 are the two frequency branches. They are the same dispersion relation with opposite signs, not two different equations, and no choice of $\vec\nu_\Phi$ or $m$ makes the negative root disappear. Here $\nu_{\Phi}=p$ is the momentum wave number.
 
-**A case with both signs.** Take $c/c_0=2$, $\nu_m=5.6719\times10^{-35}$ and $\vec\nu_\Phi=(0.9,-0.5,0.3)$. Then $c^{2}\nu_{\Phi}^{2}=4(1.15)\,c_0^{2}\,\mathrm{m^{-2}}$ and $c^{2}\nu_m^{2}=4(1.96)\,c_0^{2}\,\mathrm{m^{-2}}$, so $c^{2}\left(\nu_{\Phi}^{2}+\nu_m^{2}\right)=12.44\,c_0^{2}\,\mathrm{m^{-2}}$ and $\omega=2\pi c\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}\approx22.16\,c_0$. Only the product $\nu_m c=mc^{2}$ enters, so the mass is not needed as a number. Substituting a cosine of each sign of $\omega$ into $\Box_\Phi\tilde\Xi-4\pi^{2}\nu_m^{2}\tilde\Xi$ leaves a residual of the order of the discretisation error for **both** branches, which is the point: the two roots solve one equation, and the check was made away from $\vec\nu_\Phi=0$, where a sign error would hide.
+**A case with both signs.** Take $c/c_0=2$, $\nu_m=5.6719\times10^{-35}$ and $\vec\nu_\Phi=(0.9,-0.5,0.3)$. Then $c^{2}\nu_{\Phi}^{2}=4(1.15)$ and $c^{2}\nu_m^{2}=4(1.96)$, so $c^{2}\left(\nu_{\Phi}^{2}+\nu_m^{2}\right)=12.44$ and $\omega=2\pi c\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}\approx22.16$. Only the product $\nu_m c=mc^{2}$ enters, so the mass is not needed as a number. Substituting a cosine of each sign of $\omega$ into $\Box_\Phi\tilde\Xi-4\pi^{2}\nu_m^{2}\tilde\Xi$ leaves a residual of the order of the discretisation error for **both** branches, which is the point: the two roots solve one equation, and the check was made away from $\vec\nu_\Phi=0$, where a sign error would hide.
 
 ## The Conserved Current and the Two Defects
 

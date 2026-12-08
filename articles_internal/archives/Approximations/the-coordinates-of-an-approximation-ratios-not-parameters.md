@@ -18,7 +18,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | coordinate | the ratio | small means | what the corner keeps |
 |---|---|---|---|
 | the action quantum | $\frac{1}{2\pi}$ over the action of the configuration | many action quanta per classical trajectory | the classical path, with a phase |
-| the velocity | $v/c$ | slow compared with the signal speed | the leading order in $v/c$, with spin |
+| the velocity | $v$ | slow compared with the signal speed | the leading order in $v$, with spin |
 | the momentum | $p/\Lambda$ | soft compared with the cut-off | a truncated display of bounded dimension |
 | the coupling | $\alpha$, and $\alpha_s$ separately | weak compared with $1$ | the loop expansion, term by term |
 | the multiplicity | $1/N$ with the gradient ratio $\ell/L$ | many constituents, slowly varying | a mean field, with a finite gradient correction |
@@ -32,7 +32,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Why the Coordinates Are Not One Parameter
 
-**A fast particle at macroscopic action.** An object with $v/c=0.999$ can have an action of many quanta, so the velocity coordinate and the action-quantum coordinate are independent, and a corner may sit deep in one and at the origin of the other. That is not a defect of the list; it is the reason the list has six entries and not one.
+**A fast particle at macroscopic action.** An object with $v=0.999$ can have an action of many quanta, so the velocity coordinate and the action-quantum coordinate are independent, and a corner may sit deep in one and at the origin of the other. That is not a defect of the list; it is the reason the list has six entries and not one.
 
 **The general statement.** The coordinates are six independent dials, and a corner is a point in the six-dimensional space, not a place on a line. Ordering the corners by "how approximate" they are is therefore meaningless: two corners can be incomparable, each deep in a different coordinate.
 
@@ -40,7 +40,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **What non-commutation means here, and why it is the article's payoff.** Two limits that do not commute give different answers depending on their order, so a corner is a *path* and not a point, and the path is part of the result. The corpus has two such pairs, and both differences are computable.
 
-**The first pair: the action quantum against the velocity.** Taking $\frac{1}{2\pi}\to0$ first and then $v/c\to0$ gives a classical spinning particle with a spin–orbit coupling of one half — the Thomas half, which exists only in this order. Taking the limits the other way gives no precession at all and no half to find. The difference is not an error bar; it is a term one order produces and the other does not.
+**The first pair: the action quantum against the velocity.** Taking $\frac{1}{2\pi}\to0$ first and then $v\to0$ gives a classical spinning particle with a spin–orbit coupling of one half — the Thomas half, which exists only in this order. Taking the limits the other way gives no precession at all and no half to find. The difference is not an error bar; it is a term one order produces and the other does not.
 
 **The second pair: the action quantum against the momentum.** Taking the loop sum first and then the derivative cut gives $g=2\left(1+\alpha/2\pi+\cdots\right)$; taking the cut first gives $g=2$ exactly, because the cut deletes the very loop that supplies the correction. The anomalous moment is therefore a statement about the order of the two limits and not about either one alone.
 
@@ -62,7 +62,7 @@ The coordinates of an approximation are ratios, not parameters. Six of them are 
 
 | Symbol | Meaning |
 |---|---|
-| $v/c$ | the velocity coordinate; slow against the signal speed |
+| $v$ | the velocity coordinate; slow against the signal speed |
 | $p/\Lambda$ | the momentum over the cut-off; soft against the truncation |
 | $\alpha$, $\alpha_s$ | the two coupling coordinates, kept apart |
 | $1/N$, $\ell/L$ | the multiplicity and the gradient ratio; both required for mean field |
@@ -72,7 +72,7 @@ The coordinates of an approximation are ratios, not parameters. Six of them are 
 ## Further Reading
 
 - [The Approximation Lattice: Six Coordinates, Eight Corners](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html), the same coordinates worked into eight corners for one model.
-- [Classical Non-Relativistic: $\frac{1}{2\pi}\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html), the first non-commuting pair performed in the order that keeps the Thomas half.
+- [Classical Non-Relativistic: $\frac{1}{2\pi}\to0$ First, Then $v\to0$](classical-non-relativistic-planck-first-then-velocity.html), the first non-commuting pair performed in the order that keeps the Thomas half.
 - [The Eight Corners in One Table](the-eight-corners-in-one-table.html), the worked example that supplies the anomalous moment.
 - [The Ledger of a Case](../../../articles_physics/the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes.html), where the fifth column these coordinates fill is defined.
 - [When a Limit Is Not a Corner](when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed.html), the four ways a coordinate can fail to define a corner.

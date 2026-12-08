@@ -146,4 +146,4 @@ The corner reproduces the muon lifetime, the whole charged-current phenomenology
 - [The Completeness of the List](../../../articles_physics/the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html). Why the tower is excluded by dimension.
 - [The Loop-Induced Pieces](../../../articles_physics/the-loop-induced-pieces-the-tree-level-census-omits.html). The three $d=5$ operators the cut removes and the loops regenerate.
 - [What the List Omits](../../../articles_physics/what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html). The omissions that are not the tower.
-- [Quantum Non-Relativistic: $v/c\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The other corner that works by deleting a field.
+- [Quantum Non-Relativistic: $v\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The other corner that works by deleting a field.

@@ -18,7 +18,7 @@ What is not new. The relativistic Madelung action, the Lagrange-multiplier form 
 
 The restriction is the parent's. The central field is $\theta_{\mathrm{rpd}}=0$ with the rotor a sign, and the parent proves that class is invariant only under a central Hamiltonian. The limit is defined there, as in the other families.
 ## Conventions
-The conventions are restated here so that every sign below is checkable from this page alone. Those of the variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ with $\varrho>0$; $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ on the material sector with $r'_{t}=ct'$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\nu_m=mc$; $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$.
+The conventions are restated here so that every sign below is checkable from this page alone. Those of the variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ with $\varrho>0$; $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ on the material sector with $r'_{t}=t'$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\nu_m=m$; $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$.
 ## The Action in the Non-Quantum Limit: The Three Blocks
 The parent's central action.
 
@@ -36,7 +36,7 @@ The blocks and their orders.
 | $\varrho^{2}\bigl((\partial_{r'_{t}}\theta_{\mathrm{pha}})^{2}-\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2}\bigr)$ | scale squared, two derivatives of the phase | $0$ |
 | $-\nu_m^{2}\varrho^{2}$ | scale squared, no derivative | $0$ |
 
-The first block is one object and not two. $\partial_{r'_{t}}$ and $\vec\nabla_\Phi$ carry the same power, because the scale varies on a length $L$ in space and on the length $L$ in the material time $r'_{t}=ct'$. The block is $(\partial \varrho)^{2}$ and the metric structure of the material sector is what makes its two halves one term, so the order $2$ is assigned to the block and not to a spatial piece of it.
+The first block is one object and not two. $\partial_{r'_{t}}$ and $\vec\nabla_\Phi$ carry the same power, because the scale varies on a length $L$ in space and on the length $L$ in the material time $r'_{t}=t'$. The block is $(\partial \varrho)^{2}$ and the metric structure of the material sector is what makes its two halves one term, so the order $2$ is assigned to the block and not to a spatial piece of it.
 
 The second block is the mass shell before it is a shell. Its bracket is $\lvert\partial\theta_{\mathrm{pha}}\rvert^{2}$ with the material signs, so the truncated action is the statement that this bracket equals $\nu_m^{2}$ — and that is the mass shell with $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$.
 
@@ -63,7 +63,7 @@ The deletion is Lorentz invariant, and this is the family's theorem. $(\partial_
 
 The contrast with the first-order family is one sentence. There the deleted term is $\lvert\vec\nabla_\Phi \varrho\rvert^{2}$, which a boost does not preserve, so the limit there is a statement in a chosen frame; here the limit is a statement on the manifold, and a reader who wants the covariant form of the non-quantum limit must take it from this equation.
 
-What is not deleted, and it matters. The phase's block keeps both signs of the material signs, so the truncated action is not a Euclidean or a static object: it carries $(\partial_{r'_{t}}\theta)^{2}$ and $-\lvert\vec\nabla_\Phi\theta\rvert^{2}$ and its Euler–Lagrange equations are the relativistic ones. **The limit is not the non-relativistic reduction**; the second truncation, in $\beta=v/c$, is a different operation performed on the truncated theory.
+What is not deleted, and it matters. The phase's block keeps both signs of the material signs, so the truncated action is not a Euclidean or a static object: it carries $(\partial_{r'_{t}}\theta)^{2}$ and $-\lvert\vec\nabla_\Phi\theta\rvert^{2}$ and its Euler–Lagrange equations are the relativistic ones. **The limit is not the non-relativistic reduction**; the second truncation, in $\beta=v$, is a different operation performed on the truncated theory.
 
 ### The Limits and the Truncation’s Error
 
@@ -104,7 +104,7 @@ $$
 \boxed{\ \bigl(\partial_{r'_{t}}\theta_{\mathrm{pha}}\bigr)^{2}-\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2}=4\pi^{2}\nu_m^{2}\ }
 $$
 
-which with $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ is $\left(\partial_{r'_{t}}S\right)^{2}-\lvert\vec\nabla_\Phi S\rvert^{2}=m^{2}c^{2}$, the mass shell.
+which with $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ is $\left(\partial_{r'_{t}}S\right)^{2}-\lvert\vec\nabla_\Phi S\rvert^{2}=m^{2}$, the mass shell.
 
 On the full action the same variation carries the quantum potential. Keeping the scale's block, $\partial L/\partial(\partial_{\imath} \varrho)$ is nonzero and the Euler–Lagrange equation gains the divergence:
 
@@ -112,7 +112,7 @@ $$
 2\varrho\Bigl[\bigl(\partial\theta_{\mathrm{pha}}\bigr)^{2}-4\pi^{2}\nu_m^{2}\Bigr]-2\Box_\Phi \varrho=0 ,
 $$
 
-which divided by $2\varrho$ is $\left(\partial\theta_{\mathrm{pha}}\right)^{2}-4\pi^{2}\nu_m^{2}=\Box_\Phi \varrho/\varrho$, that is the parent's amplitude line $\left(\partial S\right)^{2}-m^{2}c^{2}=\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$. The two equations differ by the deleted block and by nothing else, and the sign is the one the metric of the material sector supplies.
+which divided by $2\varrho$ is $\left(\partial\theta_{\mathrm{pha}}\right)^{2}-4\pi^{2}\nu_m^{2}=\Box_\Phi \varrho/\varrho$, that is the parent's amplitude line $\left(\partial S\right)^{2}-m^{2}=\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$. The two equations differ by the deleted block and by nothing else, and the sign is the one the metric of the material sector supplies.
 
 The scale is a Lagrange multiplier, and the constraint is the mass shell. In the truncated action $\varrho^{2}$ multiplies the bracket, so a variation of $\varrho$ imposes the bracket's vanishing and a variation of anything else is weighted by it. The equation of motion of the classical theory is the constraint, and that is the covariant form of the statement the first-order companion makes when it calls the scale a multiplier.
 
@@ -141,7 +141,7 @@ It is identical on the full action, because the deleted block has no $\theta_{\m
 
 The current follows from the same variation. Differentiating $\varrho^{2}(\partial\theta)^{2}$ with respect to $\partial_{\imath}\theta$ returns $2\varrho^{2}\partial_{\imath}\theta$, so the current is $\rho_{\mathrm{num}}\partial_{\imath} S$, which is the parent's $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde P_\Phi/m$ up to the mass factor. The truncated action already knows the current, and the transport equation is its conservation.
 
-The pair the limit produces, in the parent's words. Relativistic irrotational dust: a pressureless flow along the phase gradient, with the density carried by the flow and the four-velocity normalised to $mc$. The parent states that with the quantum term the fluid is not dust, and that without it the pair is dust. This article supplies the action of the dust and nothing more.
+The pair the limit produces, in the parent's words. Relativistic irrotational dust: a pressureless flow along the phase gradient, with the density carried by the flow and the four-velocity normalised to $m$. The parent states that with the quantum term the fluid is not dust, and that without it the pair is dust. This article supplies the action of the dust and nothing more.
 ## The Noether Currents: Density, Charge and Energy
 The current is the density times the transport velocity, and the limit makes that literal. The phase's momentum is the density,
 $$
@@ -163,7 +163,7 @@ Three things, and the first is this family's own.
 
 What it does not add, and the list has three items.
 
-*The second parameter.* $\delta=1/(2\pi\nu_mL)$ does not appear in the term count, because both blocks carry two derivatives and the count cannot see the mass scale. The one-particle condition is invisible to the action route and has to be argued from the discarded term's size against $m^{2}c^{2}$, which is the equation-route companion's business.
+*The second parameter.* $\delta=1/(2\pi\nu_mL)$ does not appear in the term count, because both blocks carry two derivatives and the count cannot see the mass scale. The one-particle condition is invisible to the action route and has to be argued from the discarded term's size against $m^{2}$, which is the equation-route companion's business.
 
 *The boundary terms.* Deleting $(\partial \varrho)^{2}$ changes the natural boundary condition on the scale: the full action needs a Neumann datum on it at the boundary and the truncated one does not. The corpus states the limit on the whole of space and does not examine the boundary.
 
@@ -184,8 +184,8 @@ The variational route's gain here is the covariance of the deletion and the visi
 | $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The action |
 | $\partial^{2}$ | The material sector's invariant contraction of one gradient |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ | The d'Alembertian of the material sector |
-| $r'_{t}=ct'$ | The material length |
-| $\nu_m=mc$ | The mass wave number |
+| $r'_{t}=t'$ | The material length |
+| $\nu_m=m$ | The mass wave number |
 | $S_{\mathrm{central}}$, $S_{\mathrm{cl}}$ | The parent's action; the truncated one |
 | $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The parameter; one power per derivative of the scale |
 | $g_{ab}$ | The metric on the parameter space of the general element |

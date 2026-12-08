@@ -153,7 +153,7 @@ Across the eight Fourier articles the invisible object is always either a produc
 | $\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The eight-parameter word |
 | $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ | The covariant derivative |
 | $\tilde F$ | The field strength, built from covariant gradients |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A)=-(2\pi iϙ)\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ | The ordinary divergence; the amplitude |
 | $\mathrm{Sc}((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A)=0$ | The covariant constraint; a multiplier |
 | $\tilde\Upsilon_\Phi$ | The label, the transform's variable |

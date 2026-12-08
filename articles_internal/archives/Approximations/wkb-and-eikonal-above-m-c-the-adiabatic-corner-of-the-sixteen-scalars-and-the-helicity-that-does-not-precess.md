@@ -83,10 +83,10 @@ $$
 \varepsilon=\frac{\lambda\lvert\partial^{2}S\rvert}{\lvert\partial S\rvert^{2}}=\frac{\lambda}{L},
 $$
 
-and $L$ is the quantity the phase does not fix. For a massive scalar whose only scale is its own Compton wavelength, $L=\frac{1}{2\pi mc}$ and
+and $L$ is the quantity the phase does not fix. For a massive scalar whose only scale is its own Compton wavelength, $L=\frac{1}{2\pi m}$ and
 
 $$
-\varepsilon=2\pi\lambda\,m c=\frac{mc}{p}=\frac{1}{\gamma\beta},
+\varepsilon=2\pi\lambda\,m=\frac{m}{p}=\frac{1}{\gamma\beta},
 $$
 
 which is the inverse of the velocity coordinate. So for the scalars the corner's error bar is the non-relativistic expansion's error bar, read backwards: the corner is good when the scalar is fast, and the velocity corner is good when it is slow. The two are not independent, and a reader who quotes both as separate errors has counted one number twice.

@@ -18,7 +18,7 @@ A coupling of $0.3$ is neither small nor large until compared with $1$ or with a
 | coordinate | the ratio | small means |
 |---|---|---|
 | action quantum | $\frac{1}{2\pi}$ over the action | many quanta per trajectory |
-| velocity | $v/c$ | slow against the signal speed |
+| velocity | $v$ | slow against the signal speed |
 | momentum | $p/\Lambda$ | soft against the cut-off |
 | coupling | $\alpha$, and $\alpha_s$ separately | weak against $1$ |
 | multiplicity | $1/N$ with $\ell/L$ | many constituents, slowly varying |
@@ -28,11 +28,11 @@ The coupling column must be split: $\alpha$ is small and $\alpha_s$ is not, so "
 
 ### 3. The coordinates are independent dials
 
-A particle can be fast ($v/c=0.999$) at macroscopic action, so a corner may sit deep in one coordinate and at the origin of another. Ordering corners by "how approximate" they are is therefore meaningless.
+A particle can be fast ($v=0.999$) at macroscopic action, so a corner may sit deep in one coordinate and at the origin of another. Ordering corners by "how approximate" they are is therefore meaningless.
 
 ### 4. Two pairs do not commute, and both differences are computable
 
-- **action quantum against velocity**: $\frac{1}{2\pi}\to0$ then $v/c\to0$ gives the spin–orbit coupling of one half, the Thomas half; the other order gives no precession and no half.
+- **action quantum against velocity**: $\frac{1}{2\pi}\to0$ then $v\to0$ gives the spin–orbit coupling of one half, the Thomas half; the other order gives no precession and no half.
 - **action quantum against momentum**: loops first give $g=2(1+\alpha/2\pi+\cdots)$; the cut first gives $g=2$ exactly.
 
 **A corner is a path, and the path is part of the result.** Naming only the endpoint leaves the answer undetermined.

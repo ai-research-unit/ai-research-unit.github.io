@@ -25,7 +25,7 @@ What the article does not do it says at once. It does not build a second integra
 
 The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$, $\vec e_{\imath}^{2}=-e_t$, $i$ central, $\mathrm{Sc}$ the coefficient of $e_t$. The conjugations are $*$ and $\natural$, and the pairing is the Hermitian $\mathrm{Sc}(\cdot^{*}\cdot)$, as in both Lagrangian articles. The word and its ranges are those of *The Dirac Equation in Biquaternionic Polar Variables*, §*The Word*, and none of their theory is repeated here: $\varrho>0$; $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$; $\theta_{\mathrm{rpd}}\ge0$; $\theta_{\mathrm{axr}}\in[0,2\pi]$; $\vec u_{\mathrm b}$ and $\vec u_{\mathrm r}$ real unit vectors; $\rho_{\mathrm{num}}=\varrho^{2}$; $\gamma=\cosh\theta_{\mathrm{rpd}}$; $\varrho\,e^{i\theta_{\mathrm{pha}}}$ the principal root of the quaternionic norm $N(\tilde\Xi)=\langle\tilde\Xi\rangle_{\natural}$; $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$. The word exists exactly on the $N$-regular elements, that is on $N\neq0$.
 
-The kernel is the companion's. The dynamics is the pair $\tilde\nabla_\Phi\tilde\Xi_{R}=2\pi\nu_m\tilde\Xi_{L}$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R}$ with $\nu_m=mc$, and its Green kernel in momentum space has the two components
+The kernel is the companion's. The dynamics is the pair $\tilde\nabla_\Phi\tilde\Xi_{R}=2\pi\nu_m\tilde\Xi_{L}$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R}$ with $\nu_m=m$, and its Green kernel in momentum space has the two components
 
 $$
 \mathcal S_L=\frac{\tilde\Upsilon_{\Phi}-2\pi i\nu_m}{4\pi^{2}\nu_m^{2}+\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}},
@@ -106,7 +106,7 @@ The second row is the sharpest difference from the Schrödinger kernel's word, a
 
 On the mass shell $\tilde\Upsilon_{\Phi}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$, and the numerator factors exactly.
 
-*Proposition.* On the mass shell, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$ and $N=-m^{2}c^{2}$,
+*Proposition.* On the mass shell, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$ and $N=-m^{2}$,
 
 $$
 \tilde\Upsilon_{\Phi}-i\nu_m
@@ -295,7 +295,7 @@ None of this is a new integral. It is the companion's integral read in the coord
 | $N(\tilde X)=\langle\tilde X\rangle_{\natural}=\tilde X\tilde X^{\natural}$ | Quaternionic norm; the word exists exactly when $N\neq0$ |
 | $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ | Frame factor; a four-vector carries $\mathcal B_{\Psi}$ |
 | $\tilde\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$ | Gradient and its quaternion conjugate |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=i\nu'_{t}e_t+\vec\nu_{\Phi}$ | Wave biquaternion |
 | $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=N/\frac{1}{4\pi^{2}}$ | Mass-shell scalar |
 | $\mathcal S_L$, $\mathcal S_R$ | The two components of the Dirac propagator |

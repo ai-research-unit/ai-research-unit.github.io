@@ -33,7 +33,7 @@ Each line is suppressed by its own carrier's mass to the fourth power. The sum i
 
 ### 6. The critical field
 
-$E_c=m^{2}c^{3}/(q\frac{1}{2\pi})$, about $1.3\times10^{18}$ V/m for the electron. The expansion's parameter is $E/E_c$, and at $E_c$ the effective action fails.
+$E_c=m^{2}/(q\frac{1}{2\pi})$, about $5.1\times10^{-44}$ for the electron. The expansion's parameter is $E/E_c$, and at $E_c$ the effective action fails.
 
 ### 7. The three predictions
 

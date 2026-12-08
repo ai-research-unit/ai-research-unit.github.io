@@ -34,7 +34,7 @@ The same integral in the other coordinates is the polar companion. *The Path Int
 
 ## Conventions
 
-The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$, $\vec e_{\imath}^{2}=-e_t$, $i$ central, $\mathrm{Sc}$ the coefficient of $e_t$. The pairing is the Hermitian $\mathrm{Sc}(\cdot^{*}\cdot)$. The material position is $\tilde R_\Phi=ir'_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$, with $\langle\tilde R_\Phi\rangle_{\natural}=-{r'_t}^{2}+|\vec r|^{2}$. The mass parameter is $\nu_m=mc$. The worldline parameter is $\tau$ and the proper time $T$.
+The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$, $\vec e_{\imath}^{2}=-e_t$, $i$ central, $\mathrm{Sc}$ the coefficient of $e_t$. The pairing is the Hermitian $\mathrm{Sc}(\cdot^{*}\cdot)$. The material position is $\tilde R_\Phi=ir'_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$, with $\langle\tilde R_\Phi\rangle_{\natural}=-{r'_t}^{2}+|\vec r|^{2}$. The mass parameter is $\nu_m=m$. The worldline parameter is $\tau$ and the proper time $T$.
 
 The one-form of the connection. The potential is written $\tilde A_\Phi=A_te_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ with real coefficients in the abelian case. Its pairing with the worldline tangent is the **real** pairing
 
@@ -273,7 +273,7 @@ The curvature reaches the spin, and the semiclassical evaluation places it there
 | $\theta_{\mathrm{cph}}=2\pi ϙ\Gamma$ | Connection angle |
 | $\delta_{\imath\jmath}$ | The metric on the four slots, used in the Lorentz equation and in the kinetic normalisation |
 | $T$ | Proper time; $x(\tau)$ the worldline |
-| $\nu_m=mc$ | Mass parameter |
+| $\nu_m=m$ | Mass parameter |
 
 ## Further Reading
 

@@ -5,7 +5,7 @@
 
 **Claim.** The free Proca integral is an ordinary Gaussian — no insertion, no orbit, no compensating determinant — because the mass term removes the obstruction the massless integral has, and the operator splits exactly as $P=(\Box_\Phi-4\pi^2\nu_m^2)P_T-4\pi^2\nu_m^2P_L$ with $P_L$ of rank one, so $\det P=-4\pi^2\nu_m^2(k^2-4\pi^2\nu_m^2)^3$ and the one-loop effective action is exactly three times a scalar's.
 
-**Symbols:** $\tilde A_\Phi=i a_t^{\prime}e_t+\vec A$ the anti-Hermitian potential (four real components); $\tilde F$ the field strength; $\nu_m=mc$; $P$ the Proca operator; $D\tilde A_\Phi=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $P_L=\tilde\nabla_\Phi\Box_\Phi^{-1}D$ the longitudinal projector and $P_T=1-P_L$ its complement; $k^2$ the symbol of $\Box_\Phi$; $\tilde J_\Phi$ the material source; $h$ Planck's constant; $\xi$ the Maxwell fixing parameter.
+**Symbols:** $\tilde A_\Phi=i a_t^{\prime}e_t+\vec A$ the anti-Hermitian potential (four real components); $\tilde F$ the field strength; $\nu_m=m$; $P$ the Proca operator; $D\tilde A_\Phi=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $P_L=\tilde\nabla_\Phi\Box_\Phi^{-1}D$ the longitudinal projector and $P_T=1-P_L$ its complement; $k^2$ the symbol of $\Box_\Phi$; $\tilde J_\Phi$ the material source; $h$ Planck's constant; $\xi$ the Maxwell fixing parameter.
 
 ## The Load-Bearing Ideas
 

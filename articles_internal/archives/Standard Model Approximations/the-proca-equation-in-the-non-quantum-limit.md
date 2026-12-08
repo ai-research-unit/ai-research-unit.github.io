@@ -45,7 +45,7 @@ What is not new. The frame decomposition of a real massive vector field, the two
 
 The restriction. The word is defined where $\varrho>0$ and on one branch at a time; the boundary is the cone $\langle\tilde A_\Phi\rangle_\natural=0$, which for a four-vector is the lightlike set.
 
-Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; $\tilde A_\Phi=a'_{t}e_{t}+\vec A$ real; $\tilde U_{\Psi,\mathrm b}$ the boost; $\Gamma_{\imath}=\tilde A_\Phi^{-1}\partial_{\imath}\tilde A_\Phi$ the frame's connection; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\nu_m=mc$; $\epsilon=1/(2\pi\nu_{\Phi}L)$ is *not* available here and its unavailability is the finding.
+Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; $\tilde A_\Phi=a'_{t}e_{t}+\vec A$ real; $\tilde U_{\Psi,\mathrm b}$ the boost; $\Gamma_{\imath}=\tilde A_\Phi^{-1}\partial_{\imath}\tilde A_\Phi$ the frame's connection; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\nu_m=m$; $\epsilon=1/(2\pi\nu_{\Phi}L)$ is *not* available here and its unavailability is the finding.
 
 ## The Word and the Two Brackets
 
@@ -166,7 +166,7 @@ The complex carrier of the coupled article restores the phase, and with it the e
 | $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ | The boost's rapidity and axis |
 | $\Gamma_{\imath}=\tilde A_\Phi^{-1}\partial_{\imath}\tilde A_\Phi-\partial_{\imath}\ln \varrho$ | The frame's connection |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ | The d'Alembertian of the material sector |
-| $\nu_m=mc$ | The mass wave number; the frequency of the amplitude's oscillation |
+| $\nu_m=m$ | The mass wave number; the frequency of the amplitude's oscillation |
 | $\epsilon=1/(2\pi\nu_{\Phi}L)$ | Not available in this chart; its unavailability is the finding |
 
 ## Further Reading

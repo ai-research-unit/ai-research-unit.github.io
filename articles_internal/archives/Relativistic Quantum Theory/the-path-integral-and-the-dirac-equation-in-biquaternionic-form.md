@@ -99,7 +99,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\mathcal S_L-2\pi\nu_m\mathcal S_R=i\,\delta^{(4)}\!\left(\tilde R_\Phi-\tilde R_{\Phi,2}\right),
 $$
 
-the two lines with a source of unit strength. Each term carries the dimension of a wave number, the gradients and $\nu_m$ alike, so the two terms of a line add without a dimensional mismatch; the $\delta^{(4)}$ is the four-dimensional delta of the material four-position measured in metres, and the Fourier measure $d^4p$ of the display below is its matching transform, so the powers close on both sides. The powers, written out once: $\mathcal G_F$ carries $L^{-2}$, the bracket $\tilde\nabla_\Phi+2\pi\nu_m$ carries $L^{-1}$, so $\mathcal S_L$ and $\mathcal S_R$ carry $L^{-3}$, and a second application of the bracket carries $L^{-4}$, the dimension of the $\delta^{(4)}$ on the right-hand side. Each line composed with the conjugate of the other is scalar,
+the two lines with a source of unit strength. Each term carries the dimension of a wave number, the gradients and $\nu_m$ alike, so the two terms of a line add without a dimensional mismatch; the $\delta^{(4)}$ is the four-dimensional delta of the material four-position, and the Fourier measure $d^4p$ of the display below is its matching transform, so the powers close on both sides. The powers, written out once: $\mathcal G_F$ carries $L^{-2}$, the bracket $\tilde\nabla_\Phi+2\pi\nu_m$ carries $L^{-1}$, so $\mathcal S_L$ and $\mathcal S_R$ carry $L^{-3}$, and a second application of the bracket carries $L^{-4}$, the dimension of the $\delta^{(4)}$ on the right-hand side. Each line composed with the conjugate of the other is scalar,
 
 $$
 (\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\mathcal S_R = \Box_\Phi\,\mathcal S_R,

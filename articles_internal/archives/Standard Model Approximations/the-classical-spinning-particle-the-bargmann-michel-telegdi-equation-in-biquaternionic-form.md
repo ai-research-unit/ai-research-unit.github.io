@@ -66,7 +66,7 @@ $$
 
 and the charge contraction is $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=ϙ\,\mathrm{F}(\tilde{V}_{\Phi})$, the biquaternion form of the Lorentz force of Companion article *The Lorentz Force in Biquaternion Form*, for the four-force as an anti-Hermitian projection.
 
-Here $\tau$ is proper time, $r'_t=c\,t'$ the temporal coefficient of the four-position, a length in metres, so the laboratory clock is $t'=r'_t/c$ and $d/d\tau\to d/dt'=c\,d/dr'_t$ in the limit taken below, $\vec v$ the velocity, $\gamma$ the Lorentz factor, $\vec E$ and $\vec B$ the electric field and magnetic induction, and $ϙ,m,g$ the charge, mass, and gyromagnetic factor. The projection is $P_{\mathbb{B}_{\Phi}}(\tilde{Q})=\tfrac12(\tilde{Q}-\tilde{Q}^{*})$, and the Hermitian form on $\mathbb{B}_{\Psi}$, read through the scalar part, is $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$.
+Here $\tau$ is proper time, $r'_t=c\,t'$ the temporal coefficient of the four-position, a length, so the laboratory clock is $t'=r'_t/c$ and $d/d\tau\to d/dt'=c\,d/dr'_t$ in the limit taken below, $\vec v$ the velocity, $\gamma$ the Lorentz factor, $\vec E$ and $\vec B$ the electric field and magnetic induction, and $ϙ,m,g$ the charge, mass, and gyromagnetic factor. The projection is $P_{\mathbb{B}_{\Phi}}(\tilde{Q})=\tfrac12(\tilde{Q}-\tilde{Q}^{*})$, and the Hermitian form on $\mathbb{B}_{\Psi}$, read through the scalar part, is $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$.
 
 ## The Spin Four-Vector
 

@@ -118,7 +118,7 @@ Its error is the curvature of the action relative to its gradient, of order $Z\a
 ## Further Reading
 
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). The exact classical limit that this corner approximates by one path.
-- [Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The other corner where the Thomas term appears.
+- [Classical Non-Relativistic: $h\to0$ First, Then $v\to0$](classical-non-relativistic-planck-first-then-velocity.html). The other corner where the Thomas term appears.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements, applied here to an asymptotic series.
 - [Thomas Precession as a Biquaternion Rotor Effect](../Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). The spin transport, computed.
 - [The Eight Corners in One Table](the-eight-corners-in-one-table.html). Where this corner sits between the exact classical limit and the non-relativistic one.

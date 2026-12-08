@@ -28,7 +28,7 @@ $$
 \qquad
 \tilde\Upsilon_\Phi=2\pi i\nu_t'e_t+2\pi\vec\nu_\Phi ,
 \qquad
-2\pi\nu_t'=\frac{\omega}{c},
+2\pi\nu_t'=\omega,
 \qquad
 k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}.
 $$
@@ -232,9 +232,9 @@ The form degenerates exactly where the symbol is singular and where the propagat
 
 | Symbol | Meaning |
 | --- | --- |
-| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega/c$ |
+| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega$ |
 | $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The interval in wave numbers |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | $[kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a$ | The Lorenz form of the amplitude; the parent's $S$ up to $-i$ |
 | $\mathcal{Q}(A)=\tfrac12\{[kA]^{2}-(k^{2}-4\pi^{2}\nu_m^{2})A\!\cdot\!A\}$ | The momentum-space quadratic form |
 | $\partial\mathcal{Q}/\partial A=-\digamma_{\mathrm{frm}}\,\sigma A$ | The stationarity; the Proca symbol's vanishing |

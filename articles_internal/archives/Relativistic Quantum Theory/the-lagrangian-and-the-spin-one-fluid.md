@@ -17,7 +17,7 @@ Position in the block. This is the variational companion of [The Spin-One Fluid]
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. $A_{\imath}=r\,u_{\imath}$ with $r>0$ and $\sum_{\imath}\varepsilon_{\imath} u_{\imath} u_{\imath}=-1$; the temporal slot carries the $i$, so $\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}=-r^{2}$. No index is raised: a contraction names its summed index, weighted by $\varepsilon_{\imath}$ wherever a value is displayed. $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$; $\nu_m=mc$; $\mathcal L=-\frac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}$ in the corpus's signs, whose Euler–Lagrange equation is $\sum_{\jmath}\partial_{\jmath} F_{\jmath\imath}=4\pi^{2}\nu_m^{2}A_{\imath}$. The transverse derivative is $\nabla_{\imath}=\sum_{\jmath}\mathsf{P}_{\imath\jmath}\partial_{\jmath}$ with $\mathsf{P}_{\imath\jmath}=g_{\imath\jmath}+u_{\imath} u_{\jmath}$.
+The conventions are restated here so that every sign below is checkable from this page alone. $A_{\imath}=r\,u_{\imath}$ with $r>0$ and $\sum_{\imath}\varepsilon_{\imath} u_{\imath} u_{\imath}=-1$; the temporal slot carries the $i$, so $\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}=-r^{2}$. No index is raised: a contraction names its summed index, weighted by $\varepsilon_{\imath}$ wherever a value is displayed. $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$; $\nu_m=m$; $\mathcal L=-\frac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}$ in the corpus's signs, whose Euler–Lagrange equation is $\sum_{\jmath}\partial_{\jmath} F_{\jmath\imath}=4\pi^{2}\nu_m^{2}A_{\imath}$. The transverse derivative is $\nabla_{\imath}=\sum_{\jmath}\mathsf{P}_{\imath\jmath}\partial_{\jmath}$ with $\mathsf{P}_{\imath\jmath}=g_{\imath\jmath}+u_{\imath} u_{\jmath}$.
 
 ## The Action in the Field's Own Variables
 
@@ -168,7 +168,7 @@ The quantum sector. Absent: no $\frac{1}{2\pi}$ in the derivative terms, no quan
 | $u_{\imath}$, $\sum_{\imath}\varepsilon_{\imath} u_{\imath} u_{\imath}=-1$ | Unit four-velocity; three functions and one constraint |
 | $\omega_{\imath\jmath}=\partial_{\imath} u_{\jmath}-\partial_{\jmath} u_{\imath}$ | The raw curl, whose contraction with $u$ is $-a_{\imath}$; its projection $\omega^{\perp}$ is the vorticity and is rank two |
 | $F_{\imath\jmath}=r\omega_{\imath\jmath}+\partial_{\imath} r\,u_{\jmath}-\partial_{\jmath} r\,u_{\imath}$ | The field strength; vorticity plus density gradient |
-| $\nu_m=mc$ | Mass wave number; the only place $\frac{1}{2\pi}$ appears |
+| $\nu_m=m$ | Mass wave number; the only place $\frac{1}{2\pi}$ appears |
 | $\nabla_{\imath}=\sum_{\jmath}\mathsf{P}_{\imath\jmath}\partial_{\jmath}$ | Transverse derivative; $\mathsf{P}_{\imath\jmath}=g_{\imath\jmath}+u_{\imath} u_{\jmath}$ |
 | $\digamma_{\mathrm{lgr}}$ | Multiplier of the unit condition; a pressure |
 | $E_{\imath}=\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}u_{\jmath}$ | The electric part along the flow |
