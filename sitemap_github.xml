@@ -61,10 +61,6 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-spectral-triple-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -478,11 +474,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-thomas-precession.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-relativistic-doppler-effect.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/exercise-four-momentum-conservation-in-a-collision.html</loc>
@@ -4337,6 +4333,10 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-biquaternion-algebra-does-not-support-a-spectral-triple-candidate-data-and-axiom-failures.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/introduction-to-the-biquaternion-universe_simplified.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -4383,10 +4383,6 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-mass-shell-and-the-scalar-part_simplified.html</loc>
     <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-spectral-triple-of-the-biquaternion-algebra_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom_simplified.html</loc>
@@ -4806,7 +4802,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-the-relativistic-doppler-effect_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-four-momentum-conservation-in-a-collision_simplified.html</loc>
@@ -8650,6 +8646,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-biquaternion-algebra-does-not-support-a-spectral-triple-candidate-data-and-axiom-failures_simplified.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
