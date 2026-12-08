@@ -62,7 +62,7 @@ The expansion. Squaring the shifted bracket gives three terms,
 $$
 \varrho^{2}\Bigl[\bigl(\partial_{r'_t}\theta_{\mathrm{pha}}\bigr)^{2}-\lvert\nabla\theta_{\mathrm{pha}}\rvert^{2}\Bigr]
 -2\pi 2ϛ \varrho^{2}\Bigl(\partial_{r'_t}\theta_{\mathrm{pha}}\,a'_t+\vec\nabla_\Phi\theta_{\mathrm{pha}}\cdot\vec A\Bigr)
-+\frac{(2\pi)^{2} ϛ^{2}\varrho^{2}}{h^{2}}\Bigl(\bigl(a'_t\bigr)^{2}-\lvert\vec A\rvert^{2}\Bigr),
++(2\pi)^{2} ϛ^{2}\varrho^{2}\Bigl(\bigl(a'_t\bigr)^{2}-\lvert\vec A\rvert^{2}\Bigr),
 $$
 
 which is the free phase term, a term linear in the potential, and a term quadratic in it. The element companion's three-term split is the expansion of this one square, and the correspondence is term by term.
@@ -170,7 +170,7 @@ The chart carries the action's reading of the covariant square and cannot carry 
 | $\prod_x \varrho\,\mathrm{d}\varrho\,\mathrm{d}\theta_{\mathrm{pha}}$ | The polar measure; unchanged by a local transformation |
 | $2c_{\imath}\varrho^{2}\partial_{\imath}\theta_{\mathrm{pha}}$ | The linear interaction term; the current's slot |
 | $c_{\imath}^{2}\varrho^{2}$ | The quadratic interaction term; no derivative |
-| $\frac{(2\pi)^{2} ϛ^{2}\varrho^{2}}{h^{2}}\bigl((a'_t)^{2}-\lvert\vec A\rvert^{2}\bigr)$ | The quadratic term in the material slots; the relative sign is the metric's |
+| $(2\pi)^{2} ϛ^{2}\varrho^{2}\bigl((a'_t)^{2}-\lvert\vec A\rvert^{2}\bigr)$ | The quadratic term in the material slots; the relative sign is the metric's |
 | $\kappa_{\mathrm{kin}}\!\cdot\kappa_{\mathrm{kin}}=4\pi^{2}\nu_m^{2}-\Box_\Phi \varrho/\varrho$ | The amplitude equation; the scale's saddle |
 | $\sum_{\imath}\partial_{\imath}\bigl(\varrho^{2}\kappa_{\mathrm{kin},\imath}\bigr)=0$ | The mechanical transport equation; the angle's saddle |
 | $-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ | The quantum potential; independent of the connection |

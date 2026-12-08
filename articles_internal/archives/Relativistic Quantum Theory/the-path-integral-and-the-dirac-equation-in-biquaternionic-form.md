@@ -20,7 +20,7 @@ The dynamics is the chiral pair.
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}, \qquad
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}, \qquad
-\nu_m=mc,
+\nu_m=m,
 $$
 
 with massless limit $\tilde\nabla_\Phi\tilde{Ξ} = 0$. Both lines act from the left, the conjugation $\natural$ separates them, and no glyph names a side (*Operator and Calculus Conventions*, §*The Two Sides and the Renaming Theorem*). Every coordinate form of the pair is the standard Dirac equation and is not a second dynamics. The field is one element of $\mathbb{B}$ with two parts, one for each letter of the pair, and the mass is the central coefficient that relates them; it takes no part into the other, since a coefficient multiplying on the left keeps the value.
@@ -35,7 +35,7 @@ The same integral in the other coordinates is the companion article. *The Path I
 
 The object the path integral must compute is the Feynman propagator of the pair. Its two components are the amplitudes for the two letters of the pair, and each component is an element of the algebra: no array enters, and the pair is what the algebra's own product acts on.
 
-The two symbols. A plane wave of the pair is $\tilde{Ξ}(x) = \tilde{Ξ}_{\mathrm{amp}}\exp(-i\theta_{\mathrm{pwp}})=\tilde{Ξ}_{\mathrm{amp}}\exp\!\big(i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})\big)$, with $p\cdot x = p_0x_0 - \vec p\cdot\vec r$, $p_0 = E/c$ and $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$; the two exponents are one number, since $p\cdot x=-\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})$. The momentum element is $\tilde{P}_{\Phi}$, and its norm is the mass-shell scalar,
+The two symbols. A plane wave of the pair is $\tilde{Ξ}(x) = \tilde{Ξ}_{\mathrm{amp}}\exp(-i\theta_{\mathrm{pwp}})=\tilde{Ξ}_{\mathrm{amp}}\exp\!\big(i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})\big)$, with $p\cdot x = p_0x_0 - \vec p\cdot\vec r$, $p_0 = E$ and $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$; the two exponents are one number, since $p\cdot x=-\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})$. The momentum element is $\tilde{P}_{\Phi}$, and its norm is the mass-shell scalar,
 
 $$
 \langle\tilde{P}_{\Phi}\rangle_{\natural} = \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = N,
@@ -53,10 +53,10 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\,e^{-i\theta_{\mathrm{pwp}}} = 2\pi i\tilde\Upsilon_{\Phi}^{\natural}\,e^{-i\theta_{\mathrm{pwp}}},
 $$
 
-a derived form: the time derivative of the phase is $-ik_{t}^{\prime}$ and the spatial derivative $+ik_{\imath}$, the two coordinates of $\tilde\Upsilon_{\Phi}$ and nothing else, with $\nu_t^{\prime}=p_0=\frac{E}{c}$ and $\nu_{\Phi k}=p_{\imath}$; on the material sector the time derivative of the gradient is read with $\partial/\partial R_t = -i\,\partial/\partial x_0$ (*Operator and Calculus Conventions*, §*The Gradient*). The product of the two symbols is the symbol of the d'Alembertian,
+a derived form: the time derivative of the phase is $-ik_{t}^{\prime}$ and the spatial derivative $+ik_{\imath}$, the two coordinates of $\tilde\Upsilon_{\Phi}$ and nothing else, with $\nu_t^{\prime}=p_0=E$ and $\nu_{\Phi k}=p_{\imath}$; on the material sector the time derivative of the gradient is read with $\partial/\partial R_t = -i\,\partial/\partial x_0$ (*Operator and Calculus Conventions*, §*The Gradient*). The product of the two symbols is the symbol of the d'Alembertian,
 
 $$
-2\pi i\tilde\Upsilon_{\Phi}\,2\pi i\tilde\Upsilon_{\Phi}^{\natural} = -\langle\tilde\Upsilon_{\Phi}\rangle_{\natural} = -\frac{(2\pi)^{2} N}{h^{2}} .
+2\pi i\tilde\Upsilon_{\Phi}\,2\pi i\tilde\Upsilon_{\Phi}^{\natural} = -\langle\tilde\Upsilon_{\Phi}\rangle_{\natural} = -(2\pi)^{2} N .
 $$
 
 The sign bookkeeping is the whole of that line. The two factors of $i$ multiply to $-1$ and the norm is $N$, so the product of the two symbols is the mass-shell scalar itself. Either order gives the same product, because the norm of an element is central: the sign with which the momentum is contracted is a labelling convention and not something the square can see.
@@ -69,7 +69,7 @@ $$
 2\pi i\tilde\Upsilon_{\Phi}^{\natural}\,\tilde{Ξ}_{\mathrm{amp},L} = 2\pi\nu_m\tilde{Ξ}_{\mathrm{amp},R} ,
 $$
 
-and eliminating one part returns the mass shell, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, that is $N=-m^{2}c^{2}$, since $\tilde\Upsilon_{\Phi}^{\natural}\tilde\Upsilon_{\Phi} = \langle\tilde\Upsilon_{\Phi}\rangle_{\natural}$.
+and eliminating one part returns the mass shell, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, that is $N=-m^{2}$, since $\tilde\Upsilon_{\Phi}^{\natural}\tilde\Upsilon_{\Phi} = \langle\tilde\Upsilon_{\Phi}\rangle_{\natural}$.
 
 The propagator. The Green kernel of the pair solves the two lines with a source, and on a plane wave its two components are
 
@@ -87,7 +87,7 @@ $$
 2\pi i\tilde\Upsilon_{\Phi}^{\natural}\,\mathcal S_L - 2\pi\nu_m\mathcal S_R = i .
 $$
 
-Each line is verified in one step: $2\pi i\tilde\Upsilon_{\Phi}(\tilde\Upsilon_{\Phi}^{\natural}-2\pi i\nu_m) = i\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}+2\pi\nu_m\tilde\Upsilon_{\Phi}$ and $\nu_m(\tilde\Upsilon_{\Phi}-i\nu_m)=\nu_m\tilde\Upsilon_{\Phi}-i\nu_m^{2}$, so the difference is $i(\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}+\nu_m^{2})$ over the same denominator, which is $i$. The form written is $\frac{1}{2\pi}$ times the momentum-space expression $(\tilde P_{\Phi}-imc)/(N+m^{2}c^{2})$, since $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$ and $N+m^{2}c^{2}=\frac{1}{4\pi^{2}}(4\pi^{2}\nu_m^{2}+\langle\tilde\Upsilon_{\Phi}\rangle_{\natural})$: the two differ by the constant $\frac{1}{2\pi}$ of the wave-number normalisation and by nothing else, and they have the same pole.
+Each line is verified in one step: $2\pi i\tilde\Upsilon_{\Phi}(\tilde\Upsilon_{\Phi}^{\natural}-2\pi i\nu_m) = i\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}+2\pi\nu_m\tilde\Upsilon_{\Phi}$ and $\nu_m(\tilde\Upsilon_{\Phi}-i\nu_m)=\nu_m\tilde\Upsilon_{\Phi}-i\nu_m^{2}$, so the difference is $i(\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}+\nu_m^{2})$ over the same denominator, which is $i$. The form written is $\frac{1}{2\pi}$ times the momentum-space expression $(\tilde P_{\Phi}-im)/(N+m^{2})$, since $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$ and $N+m^{2}c^{2}=\frac{1}{4\pi^{2}}(4\pi^{2}\nu_m^{2}+\langle\tilde\Upsilon_{\Phi}\rangle_{\natural})$: the two differ by the constant $\frac{1}{2\pi}$ of the wave-number normalisation and by nothing else, and they have the same pole.
 
 Two factors of $i$ do different work and neither is redundant. The $i$ of the numerator is the normalisation of the Green's function, fixed by the right-hand side. The $i$ inside each symbol fixes the sign of the squared operator: the symbols are $2\pi i\tilde\Upsilon_{\Phi}$ and $2\pi i\tilde\Upsilon_{\Phi}^{\natural}$, their product is $-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-N/\frac{1}{4\pi^{2}}$, and without the two factors of $i$ the product would be the norm $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=N/\frac{1}{4\pi^{2}}$ and the denominator would have the wrong sign.
 
@@ -114,8 +114,8 @@ This is standard relativistic quantum physics (see the Further Reading); the com
 The propagator is the scalar kernel acted on by the first-order operator. Write
 
 $$
-\mathcal{G}_F(x-x_2) = \int\frac{d^4p}{h^{4}}\,
--\frac{i\,h^{2}}{(2\pi)^{2} N + m^{2}c^{2} - i\epsilon}\,
+\mathcal{G}_F(x-x_2) = \int d^4p\,
+-\frac{i}{(2\pi)^{2} N + m^{2} - i\epsilon}\,
 \exp(-i(p\cdot(x-x_2))2\pi),
 \qquad
 \left(\Box_\Phi - 4\pi^{2}\nu_m^{2}\right)\mathcal{G}_F = i\,\delta^{(4)},
@@ -142,8 +142,8 @@ the two mass-gradient terms cancelling because each of them carries the same gra
 The propagator is not one path integral with one phase. The worldline proper-time representation makes the same point in a Lorentz-invariant way. Since
 
 $$
-\frac{-i}{N + m^{2}c^{2} - i\epsilon}
-= \int_0^\infty dT\,\exp\left(iT\left(-\bigl(N + m^{2}c^{2}\bigr) + i\epsilon\right)2\pi\right),
+\frac{-i}{N + m^{2} - i\epsilon}
+= \int_0^\infty dT\,\exp\left(iT\left(-\bigl(N + m^{2}\bigr) + i\epsilon\right)2\pi\right),
 $$
 
 the scalar propagator is the integral over a proper time $T$ of a kernel $\langle x_2|\exp(i \frac{1}{2\pi} T(\Box_\Phi - 4\pi^{2}\nu_m^{2}))|x\rangle$, and that kernel is a sum over worldlines,
@@ -152,8 +152,8 @@ $$
 \mathcal{G}_F(x,x_2) = \int_0^\infty dT\int_{x(0)=x}^{x(T)=x_2}\mathcal{D}x(\tau)\;
 \exp(i\theta_{\mathrm{act}}),
 \qquad
-S_0[x] = \int_0^T d\tau\left(\frac{1}{4}\sum_{\imath}\frac{dR_{\imath}}{d\tau}\frac{dR_{\imath}}{d\tau} - h^{2}\nu_m^{2}\right),
-\qquad  h^{2}\nu_m^{2}=m^{2}c^{2},
+S_0[x] = \int_0^T d\tau\left(\frac{1}{4}\sum_{\imath}\frac{dR_{\imath}}{d\tau}\frac{dR_{\imath}}{d\tau} - \nu_m^{2}\right),
+\qquad  \nu_m^{2}=m^{2},
 $$
 
 up to the standard normalisation of the measure and the einbein choice of representative. The tangent is read in the complex coordinate, $Q_t=i q'_t$ and $Q_{\imath}=q_{\imath}$, so that for a straight worldline
@@ -177,20 +177,20 @@ The deficiency of this representation is that the spin is nowhere to be seen unt
 It is worth evaluating the scalar worldline kernel in the free case, because the calculation is the whole content of the proper-time method and fixes the sense in which a first-order object is a square root. The proper-time kernel is the Fourier transform
 
 $$
-\mathcal{G}_F(x,x_2) = \int_0^\infty dT\int\frac{d^4p}{h^{4}}\,
-\exp\left(iT\left(-\bigl(N + m^{2}c^{2}\bigr) + i\epsilon\right)2\pi\right)\,\exp(-i(p\cdot(x-x_2))2\pi),
+\mathcal{G}_F(x,x_2) = \int_0^\infty dT\int d^4p\,
+\exp\left(iT\left(-\bigl(N + m^{2}\bigr) + i\epsilon\right)2\pi\right)\,\exp(-i(p\cdot(x-x_2))2\pi),
 $$
 
 where the $i\epsilon$ prescription makes the $T$-integral converge at large $T$. The $p$-integral is a Gaussian: completing the square in each of the four components gives the standard free kernel
 
 $$
 \mathcal{G}_F(x,x_2) = \int_0^\infty dT\;\mathcal{N}(T)\;
-\exp\left(-i\left[\frac{(x-x_2)^2}{4T} + h^{2}\nu_m^{2} T\right]\right),
+\exp\left(-i\left[\frac{(x-x_2)^2}{4T} + \nu_m^{2} T\right]\right),
 $$
 
 with $\mathcal{N}(T)$ the standard Gaussian normalisation $\propto T^{-2}$, whose precise constant depends on the measure convention and is not needed below. Three features of this expression carry the physics.
 
-- The proper time $T$ is the Schwinger parameter, and the exponent is the classical action of a relativistic free particle, $\frac{(x-x_2)^2}{4T}$ being the kinetic term and $h^{2}\nu_m^{2}T=m^{2}c^{2}T$ the mass term, both in units of action; the path integral over $x(\tau)$ is the statement that the exponent is extremised by a straight line, with the fluctuations around it producing the prefactor.
+- The proper time $T$ is the Schwinger parameter, and the exponent is the classical action of a relativistic free particle, $\frac{(x-x_2)^2}{4T}$ being the kinetic term and $\nu_m^{2}T=m^{2}T$ the mass term, both in units of action; the path integral over $x(\tau)$ is the statement that the exponent is extremised by a straight line, with the fluctuations around it producing the prefactor.
 - The mass is a constant in the exponent. There is no spin and no algebra-valued weight: $\mathcal{G}_F$ is a scalar, and it obeys $(\Box_\Phi - 4\pi^{2}\nu_m^{2})\mathcal{G}_F = i\delta^{(4)}$ up to the measure convention.
 - The first-order structure enters only through the differential prefactor. The Dirac propagator is obtained by applying $\left(\tilde\nabla_\Phi + 2\pi\nu_m\right)$ to $\mathcal{G}_F$, which is why the spin is invisible until that operation is performed.
 
@@ -365,7 +365,7 @@ $$
 depends on the worldline only through its image, the auxiliary field $e(\tau)$ (the einbein) transforming as a density; the parameter $\tau$ has no physical meaning. In the path integral one does not fix $e$ but integrates over it, and the integral over the constant modes of $e$ is precisely the proper-time integral: writing $e(\tau) = T$ for the constant mode, the other modes can be set to zero by a choice of representative and divide out the volume of the reparametrisation group, and the action becomes
 
 $$
-S = \frac{1}{4T}\int_0^1 \sum_{\imath}\frac{dR_{\imath}}{d\tau}\frac{dR_{\imath}}{d\tau}\,d\tau - h^{2}\nu_m^{2} T ,
+S = \frac{1}{4T}\int_0^1 \sum_{\imath}\frac{dR_{\imath}}{d\tau}\frac{dR_{\imath}}{d\tau}\,d\tau - \nu_m^{2} T ,
 $$
 
 which is the proper-time exponent of the previous sections, with $T$ identified as the total proper time. The fluctuations of the material trajectory about the straight line — equivalently, in the Fourier form used above, the four-dimensional Gaussian integral over $p$ — produce the $T^{-2}$ prefactor $\mathcal{N}(T)$ of the free kernel.
@@ -476,7 +476,7 @@ The display. Every array printed in this section is given twice: in the Peirce d
 
 The Dirac path integral is the sum over worldlines that computes the propagator, the pair of element-valued kernels $\mathcal S_L$, $\mathcal S_R$ satisfying $\tilde\nabla_\Phi\mathcal S_R-2\pi\nu_m\mathcal S_L=i\delta^{(4)}$ and $(\tilde\nabla_\Phi)^{\natural}\mathcal S_L-2\pi\nu_m\mathcal S_R=i\delta^{(4)}$. Because the Dirac operator is first order, the path integral is organised in one of two standard ways. In the proper-time way, the scalar Klein–Gordon kernel is written as a worldline sum over material curves in $\mathbb{B}_{\Phi}$ with central phase $S_0$, and the Dirac propagator is obtained by applying the conjugate first-order operators: $\mathcal S_L = \left(\tilde\nabla_\Phi + 2\pi\nu_m\right)\mathcal{G}_F$ and $\mathcal S_R = \left((\tilde\nabla_\Phi)^{\natural}+ 2\pi\nu_m\right)\mathcal{G}_F$, the identity following because each line composed with the conjugate of the other is $\Box_\Phi$. In the spinning-worldline way, an odd Grassmann variable $\tilde{Ξ}_{\imath}$ is added at each point with kinetic term $\frac{i}{2}\sum_{\imath}\tilde{Ξ}_{\imath}\frac{d\tilde{Ξ}_{\imath}}{d\tau}$; a pair of odd variables is an element of the algebra with $\tilde{Ξ}_{\imath}\tilde{Ξ}_{\jmath} + \tilde{Ξ}_{\jmath}\tilde{Ξ}_{\imath} = -\frac12\varepsilon_{\imath}\delta_{\imath\jmath}e_t$; the path integral over $\tilde{Ξ}$ is the algebra-valued spin factor $\mathcal{F}[x]$; and the full worldline integral reproduces the propagator (Berezin–Marinov, Brink–Di Vecchia–Howe).
 
-In the biquaternion framework, a single odd variable is not an element of the algebra and a pair is, because every product of two units is invertible up to sign; the spin factor is the path-ordered product of those elements, and squaring the first-order operator returns the central Klein–Gordon operator. In momentum space the two components of the propagator are $\mathcal S_L = (\tilde{P}_{\Phi}-i\,mc)/(N+m^{2}c^{2})$ and $\mathcal S_R = (\tilde{P}_{\Phi}^{\natural}-i\,mc)/(N+m^{2}c^{2})$, and the identity that the two lines compose to $\Box_\Phi-4\pi^{2}\nu_m^{2}$ is the whole of the square. The scalar path integral of the companion subcategory is the kernel that the first-order factor acts on, a consequence of this identity rather than an independent construction. Feynman's checkerboard is the discrete realisation of the same structure in 1+1 dimensions: the two directions are the two components of the pair, the corners carry the weight $i\epsilon\,\nu_m$ and are the mass insertions that join them, and the continuum limit is the two-dimensional propagator.
+In the biquaternion framework, a single odd variable is not an element of the algebra and a pair is, because every product of two units is invertible up to sign; the spin factor is the path-ordered product of those elements, and squaring the first-order operator returns the central Klein–Gordon operator. In momentum space the two components of the propagator are $\mathcal S_L = (\tilde{P}_{\Phi}-i\,m)/(N+m^{2})$ and $\mathcal S_R = (\tilde{P}_{\Phi}^{\natural}-i\,m)/(N+m^{2})$, and the identity that the two lines compose to $\Box_\Phi-4\pi^{2}\nu_m^{2}$ is the whole of the square. The scalar path integral of the companion subcategory is the kernel that the first-order factor acts on, a consequence of this identity rather than an independent construction. Feynman's checkerboard is the discrete realisation of the same structure in 1+1 dimensions: the two directions are the two components of the pair, the corners carry the weight $i\epsilon\,\nu_m$ and are the mass insertions that join them, and the continuum limit is the two-dimensional propagator.
 
 ## Summary of Notation
 
@@ -492,9 +492,9 @@ In the biquaternion framework, a single odd variable is not an element of the al
 | $\varepsilon=(1,-1,-1,-1)$ | Plain weight, the sign of each squared unit: positive on the time slot, negative on the three spatial ones |
 | $x_{\imath}$ | Real coordinates of the material sector, $x_0 = r'_{t}$ |
 | $\tilde{P}_{\Phi} = ip_0e_t+\vec p$ | Four-momentum element, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = N$ |
-| $N = -p_0^{2}+p_1^{2}+p_2^{2}+p_3^{2}$ | Mass-shell scalar of the momentum, with $p_0 = E/c$ |
+| $N = -p_0^{2}+p_1^{2}+p_2^{2}+p_3^{2}$ | Mass-shell scalar of the momentum, with $p_0 = E$ |
 | $i\tilde{P}_{\Phi}$, $i\tilde{P}_{\Phi}^{\natural}$ | Symbols of $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ on a plane wave |
-| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $\nu_m=mc$ is the mass parameter |
+| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $\nu_m=m$ is the mass parameter |
 | $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The field and its two parts, one per letter of the pair |
 | $\mathcal S_L$, $\mathcal S_R$ | Dirac propagator and its two components, the two lines with a source |
 | $\mathcal{G}_F(x-x_2)$ | Scalar (Klein–Gordon) Feynman propagator, $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\mathcal{G}_F = i\delta^{(4)}$ |

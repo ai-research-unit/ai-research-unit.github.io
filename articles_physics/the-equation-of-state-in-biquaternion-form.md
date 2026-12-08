@@ -120,7 +120,7 @@ The first is the definition and it is the one that connects to the mass shell th
 $$
 p_{\mathrm{qnt}}\sim\frac{c}{(2\pi)^{2}\nu_m}\frac{\rho_{\mathrm{num}}}{L^{2}},
 \qquad
-\frac{p_{\mathrm{qnt}}}{w_{\mathrm{fl}}}\sim\frac{1}{(2\pi)^{2} m^{2}c^{2}L^{2}}=\frac{1}{4\pi^{2}\nu_m^{2}L^{2}},
+\frac{p_{\mathrm{qnt}}}{w_{\mathrm{fl}}}\sim\frac{1}{(2\pi)^{2} m^{2}L^{2}}=\frac{1}{4\pi^{2}\nu_m^{2}L^{2}},
 $$
 
 where the second step uses $w_{\mathrm{fl}}\sim\rho_{\mathrm{num}}m$ for a fluid at rest and $\frac{1}{2\pi\nu_m}$ for the field's own length. The ratio is the square of the field's length $1/\nu_m$ to the density's length — the corpus's only dimensionless small parameter in this sector — and it is the expansion parameter of every gradient correction in the category.

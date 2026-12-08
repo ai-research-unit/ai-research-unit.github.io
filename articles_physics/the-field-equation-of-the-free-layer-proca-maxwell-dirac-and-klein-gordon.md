@@ -64,11 +64,9 @@ $$
 k^{2}\equiv\omega^{2}-k_\Phi^{2}=4\pi^{2}\bigl(\nu_t'^{2}-\nu_\Phi^{2}\bigr)
 $$
 
-is the wave number squared in the units of the algebra. The potential is $\tilde A_\Phi=i\,a'_t\,e_t+\vec A\in
-\mathbb{B}_\Phi$; the field strength is $\tilde F=i\vec E-\vec B\in\mathbb{B}_V$ with $\vec B=\mu\vec H$; the gradient
+is the wave number squared in the units of the algebra. The potential is $\tilde A_\Phi=i\,a'_t\,e_t+\vec A\in \mathbb{B}_\Phi$; the field strength is $\tilde F=i\vec E-\vec B\in\mathbb{B}_V$ with $\vec B=\mu\vec H$; the gradient
 is $\tilde\nabla_\Phi$ of *Operator and Calculus Conventions*, with the quaternion conjugate
-$(\tilde\nabla_\Phi)^{\natural}$ and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^{2}/
-\partial{r_t'}^{2}$; and $\mathrm{Sc}$ is the scalar part.
+$(\tilde\nabla_\Phi)^{\natural}$ and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^{2}/ \partial{r_t'}^{2}$; and $\mathrm{Sc}$ is the scalar part.
 
 ## One Operator, Four Carriers
 
@@ -79,8 +77,7 @@ equates the result to the other; Klein–Gordon applies it twice. The sentence i
 are four readings of it.
 
 **The one thing the grammar cannot do, and the reason for the two coefficients.** A left multiplication keeps the
-value of what it meets — a product takes the value of its right factor, so $(\tilde a\tilde X)\vec e_z=\tilde
-a(\tilde X\vec e_z)$ (*Matrix Representations Conventions*), and the gradient is a left multiplier. So in a
+value of what it meets — a product takes the value of its right factor, so $(\tilde a\tilde X)\vec e_z=\tilde a(\tilde X\vec e_z)$ (*Matrix Representations Conventions*), and the gradient is a left multiplier. So in a
 **first-order** equation nothing written on the left can carry one value into another: a pair whose two letters name
 values must put the mass on the right, $\tilde\Xi_L\,i\vec v$, and a pair with a central coefficient on the left has
 its letters name components and is a factorisation. Either way the fermion's mass is **off-diagonal** — it relates two
@@ -125,8 +122,7 @@ field strength a pure vector: the conjugate gradient of a four-vector has a scal
 vector part is $\tilde F$.
 
 **The condition, in three lines.** Apply $(\tilde\nabla_\Phi)^{\natural}$ to the equation and take the scalar part. The
-left side is $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde F\bigr)=\Box_\Phi
-\mathrm{Sc}(\tilde F)$, which vanishes because $\Box_\Phi$ is central and scalar and $\tilde F$ has no scalar part. The
+left side is $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde F\bigr)=\Box_\Phi \mathrm{Sc}(\tilde F)$, which vanishes because $\Box_\Phi$ is central and scalar and $\tilde F$ has no scalar part. The
 right side is $4\pi^{2}\nu_m^{2}\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$. Hence
 
 $$
@@ -138,8 +134,7 @@ $$
 and for $\nu_m\neq0$ the Lorenz condition $S=0$ follows from the equation of motion. **This is the whole difference
 between a constraint and a choice**, and it is a single scalar component of a single biquaternion product.
 
-**What the condition buys.** With $S=0$ the subtraction in $\tilde F$ is empty, $\tilde F=(\tilde\nabla_\Phi)^{\natural}
-\tilde A_\Phi$, and the equation becomes
+**What the condition buys.** With $S=0$ the subtraction in $\tilde F$ is empty, $\tilde F=(\tilde\nabla_\Phi)^{\natural} \tilde A_\Phi$, and the equation becomes
 
 $$
 \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi=4\pi^{2}\nu_m^{2}\tilde A_\Phi,
@@ -158,8 +153,7 @@ $$
 \tilde A_\Phi\longrightarrow\tilde A_\Phi-\tilde\nabla_\Phi\Gamma
 $$
 
-leaves $\tilde F$ unchanged, because the vector part of $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\Gamma=\Box_\Phi
-\Gamma$ vanishes, but it sends the mass term to $4\pi^{2}\nu_m^{2}(\tilde A_\Phi-\tilde\nabla_\Phi\Gamma)$. The
+leaves $\tilde F$ unchanged, because the vector part of $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\Gamma=\Box_\Phi \Gamma$ vanishes, but it sends the mass term to $4\pi^{2}\nu_m^{2}(\tilde A_\Phi-\tilde\nabla_\Phi\Gamma)$. The
 equation is preserved only for constant $\Gamma$, so the shift is not a symmetry and there is no orbit to quotient by.
 The Proca field has three states because nothing removes one, not because a condition leaves three behind.
 
@@ -418,8 +412,7 @@ corpus does carry is a line of work in which the mass parameter is treated as a 
 **closed on themselves**, and it belongs here because it answers the question the four equations leave open.
 
 **The mass as a field.** Promoting the scalar $\nu_m$ to a biquaternion $\tilde m_{\mathrm{fld}}$ turns Lanczos's pair
-into $\tilde\nabla_\Phi\tilde Q_1=\tilde Q_2\tilde m_{\mathrm{fld}}^{*}$, $\tilde\nabla_\Phi\tilde
-Q_2=\tilde Q_1\tilde m_{\mathrm{fld}}$, and applying the conjugate gradient gives
+into $\tilde\nabla_\Phi\tilde Q_1=\tilde Q_2\tilde m_{\mathrm{fld}}^{*}$, $\tilde\nabla_\Phi\tilde Q_2=\tilde Q_1\tilde m_{\mathrm{fld}}$, and applying the conjugate gradient gives
 
 $$
 \Box_\Phi\tilde Q_1=\tilde Q_1\bigl(\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}\bigr),
@@ -437,8 +430,7 @@ eigenvalues of $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}$. The kind of
 | singular, $\langle\tilde m_{\mathrm{fld}}\rangle_{\natural}=0$ | $\eta,0$ | always one massless mode |
 
 **The closure.** Petiau's step is to give the mass field an equation of its own, by adding a spin-zero field
-$\tilde Q_3$ and writing $\tilde\nabla_\Phi\tilde Q_1=\tilde Q_2\tilde Q_3$, $\tilde\nabla_\Phi\tilde
-Q_2=\tilde Q_1\tilde Q_3$, $\tilde\nabla_\Phi\tilde Q_3=\tilde Q_1\tilde Q_2$. Every field on the right is one of the
+$\tilde Q_3$ and writing $\tilde\nabla_\Phi\tilde Q_1=\tilde Q_2\tilde Q_3$, $\tilde\nabla_\Phi\tilde Q_2=\tilde Q_1\tilde Q_3$, $\tilde\nabla_\Phi\tilde Q_3=\tilde Q_1\tilde Q_2$. Every field on the right is one of the
 three, so no external parameter is left — and the price is that the system is nonlinear, with products on the right.
 For a constant $\tilde Q_3$ the first two lines are Lanczos's pair exactly, and the third forbids the constancy in the
 presence of nontrivial $\tilde Q_1\tilde Q_2$: the closure is a genuine constraint and not a rewriting.

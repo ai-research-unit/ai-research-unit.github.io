@@ -21,7 +21,7 @@ $$
 
 ### 1. The velocity is the parameter
 
-A Coulomb bound state has $v=Z\alpha c$, so in hydrogen $v=7.3\times10^{-3}$ and $(v)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2\alpha^2m_e/2$, so the corner's small number and the bound state's binding are one number seen twice.
+A Coulomb bound state has $v=Z\alpha$, so in hydrogen $v=7.3\times10^{-3}$ and $(v)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2\alpha^2m_e/2$, so the corner's small number and the bound state's binding are one number seen twice.
 
 ### 2. The corner is tested at its second order
 
@@ -29,7 +29,7 @@ Hydrogen keeps the Coulomb potential, the Schrödinger equation and the spin as 
 
 ### 3. The number is about a solution
 
-$(Z\alpha)^2$ is the square of the electron's orbital velocity over $c$, and the orbital velocity is set by the proton's charge. The density supplies the electron, the photon, $e$ and $m_e$; it does not supply a proton field. The number is a property of a solution, not of the rows.
+$(Z\alpha)^2$ is the square of the electron's orbital velocity, and the orbital velocity is set by the proton's charge. The density supplies the electron, the photon, $e$ and $m_e$; it does not supply a proton field. The number is a property of a solution, not of the rows.
 
 ### 4. The two small numbers
 

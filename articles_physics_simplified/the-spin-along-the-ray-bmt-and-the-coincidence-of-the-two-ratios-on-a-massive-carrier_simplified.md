@@ -49,7 +49,7 @@ A stored muon precesses at the anomalous rate $a_\mu eB/m_\mu$, and the frequenc
 
 ### 6. The velocity coincidence
 
-On a massive carrier $\lambda=2\pi/(\gamma mv)$, so $\varepsilon=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\gamma v)=Z\alpha\,1/(\gamma v)$ for a Coulomb centre. At $\gamma=1$ the eikonal parameter exceeds $Z\alpha$; it falls below only as $\gamma v$ exceeds $c$. The short-wavelength parameter is therefore a velocity parameter, and on a massless carrier the two collapse into $v=1$.
+On a massive carrier $\lambda=2\pi/(\gamma mv)$, so $\varepsilon=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\gamma v)=Z\alpha\,1/(\gamma v)$ for a Coulomb centre. At $\gamma=1$ the eikonal parameter exceeds $Z\alpha$; it falls below only as $\gamma v$ exceeds $1$. The short-wavelength parameter is therefore a velocity parameter, and on a massless carrier the two collapse into $v=1$.
 
 ### 7. The spin's place in the corner
 

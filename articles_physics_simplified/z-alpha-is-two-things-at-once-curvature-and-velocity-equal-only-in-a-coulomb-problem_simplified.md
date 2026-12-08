@@ -19,12 +19,12 @@ $$
 
 ### 1. One symbol, three readings
 
-$Z\alpha$ is the Coulomb vertex strength, it is $v$ for the ground-state orbit, and it is the short-wavelength parameter $|\nabla S|/(m_ec)$ at that orbit. The first is a coupling, the second a kinematic ratio, the third a gradient.
+$Z\alpha$ is the Coulomb vertex strength, it is $v$ for the ground-state orbit, and it is the short-wavelength parameter $|\nabla S|/(m_e)$ at that orbit. The first is a coupling, the second a kinematic ratio, the third a gradient.
 
 ### 2. The action's gradient is the momentum
 
 For a stationary state $S=-Et+W(\mathbf x)$ and $\nabla W=\mathbf p$. The short-wavelength parameter is
-$\varepsilon(r)=p(r)/(m_ec)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha/(2\pi r)$, so
+$\varepsilon(r)=p(r)/(m_e)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha/(2\pi r)$, so
 $\varepsilon=\sqrt{Z\alpha\lambda_C/r}$. The gradient is local and state-dependent, while the coupling is
 global and the same for every state: one is a function of position, the other a property of the vertex.
 
@@ -70,7 +70,7 @@ The corner refuses "$Z\alpha$ is always $v$", refuses "the short-wavelength corn
 ## Five-Sentence Summary
 
 1. $Z\alpha$ is a coupling, a velocity ratio and an eikonal parameter at once.
-2. The action's gradient is the momentum, so the eikonal parameter is $p/(m_ec)$.
+2. The action's gradient is the momentum, so the eikonal parameter is $p/(m_e)$.
 3. In Coulomb the virial theorem fixes $p$ at radius $r$, and $a_0$ fixes the radius at which the ratio is $Z\alpha$.
 4. The equality fails for $n=2$, for the harmonic oscillator and for a constant field.
 5. The running coupling splits the two readings even in Coulomb once two scales are compared.

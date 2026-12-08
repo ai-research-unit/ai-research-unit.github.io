@@ -50,13 +50,13 @@ Forty-six of 62 components are massless, and the sixteen massive ones are neglig
 
 ### 5. One count, two consequences
 
-The same $46$-of-$62$ count that refuses $v\to0$ — a massless population moves at $c$ — is the reason the phase screens well: the massless carriers are hard to slow and easy to polarise. One count, two consequences.
+The same $46$-of-$62$ count that refuses $v\to0$ — a massless population moves at the top speed — is the reason the phase screens well: the massless carriers are hard to slow and easy to polarise. One count, two consequences.
 
 ### 6. Two lengths that move oppositely
 
 | length | formula | as $T$ rises |
 |---|---|---|
-| Compton | $1/(2\pi\mu_\Xi c)$ | fixed |
+| Compton | $1/(2\pi\mu_\Xi)$ | fixed |
 | Debye | $\sim1/(g_4T)$ | falls as $1/T$ |
 
 They cross at $T\sim\mu_\Xi$, which is exactly the corner's consistency condition $T\gg\mu_\Xi$. The phase has one intrinsic length and one thermal length, and no third.

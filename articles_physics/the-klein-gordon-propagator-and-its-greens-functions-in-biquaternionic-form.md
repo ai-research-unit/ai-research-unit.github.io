@@ -272,7 +272,7 @@ $$
 \frac{1}{2\pi}\delta(r_x^2)=\frac{1}{4\pi r}\delta(r'_t-r).
 $$
 
-The coefficient was checked numerically to twelve digits, and it is the Jacobian of the c-explicit electromagnetism exercise, read in the same coordinate $r'_t$. This is the step at which a derivation of the retarded kernel most often goes wrong: dropping the factor $2r$ gives a kernel whose coefficient has the wrong power of $r$, and the kernel then fails to reduce to the Newton kernel in the static limit. The invariant form and the radial form are used interchangeably below.
+The coefficient was checked numerically to twelve digits, and it is the Jacobian of the electromagnetism exercise, read in the same coordinate $r'_t$. This is the step at which a derivation of the retarded kernel most often goes wrong: dropping the factor $2r$ gives a kernel whose coefficient has the wrong power of $r$, and the kernel then fails to reduce to the Newton kernel in the static limit. The invariant form and the radial form are used interchangeably below.
 
 ## The Advanced Kernel and the Boundary Condition
 
@@ -413,7 +413,7 @@ The derivation of the retarded kernel given above is a transcription of the stan
 
 4. **The Euclidean kernel and the informational sector.** The Wick rotation identifies the material sector with the quaternion subspace, on which the biquaternion norm is positive definite. The Euclidean kernel $G_E$ is therefore a function on $\mathbb{B}_{H}$, and its Yukawa form is the standard one. Whether the informational sector's operators act on $G_E$ in a way that reproduces the Euclidean path-integral measure is a question for the path-integral article and for the informational articles.
 
-5. **The propagator on a non-constant background.** The closed forms above hold for constant $\epsilon,\mu$ and hence constant $c$. In a medium whose parameters vary, or in a background field, the operator has variable coefficients and these free kernels are only the leading geometric-optics approximation. The framework's local complex structure makes $c$ a field, and the form of the kernel in that setting is not settled here.
+5. **The propagator on a non-constant background.** The closed forms above hold for constant $\epsilon,\mu$, hence a constant wave speed. In a medium whose parameters vary, or in a background field, the operator has variable coefficients and these free kernels are only the leading geometric-optics approximation. The framework's local complex structure makes that wave speed a field, and the form of the kernel in that setting is not settled here.
 
 6. **The composite scalar's kernel.** The structural article records that a scalar can also be built as a pairing of two module elements, through the symplectic form $\varepsilon(\tilde{Ξ},\xi)$ or the mixed pairing $\mathfrak{b}(\tilde{Ξ},\xi)$. The Green's function of a composite scalar is not the free kernel of this article, and whether the composite propagator inherits the free kernel's cone structure or acquires a different one is not considered here.
 

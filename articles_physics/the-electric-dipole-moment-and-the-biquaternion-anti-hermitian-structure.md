@@ -87,7 +87,7 @@ the left multiplication by the element $-d\sum_{\imath\in\{x,y,z\}} E_{\imath}\,
 **The dimension and the size.** The EDM has the dimensions of electric charge times length. Every bound is quoted as the ratio $d/e$, in Planck lengths, as the Introduction says. For a fermion of mass $m_f$ and a new-physics scale $\Lambda$, the standard dimensional estimate of a CP-violating contribution is
 
 $$
-d \sim e\,\frac{m_fc^{2}}{\Lambda^{2}}\,\frac{c}{2\pi}\,\sin\theta_{\mathrm{pha}} ,
+d \sim e\,\frac{m_f}{\Lambda^{2}}\,\frac{1}{2\pi}\,\sin\theta_{\mathrm{pha}} ,
 $$
 
 where $\theta_{\mathrm{pha}}$ is the CP-odd phase. The estimate is the one that governs the reach of the experiments: the smaller the bound, the larger the scale probed, and the heavier the fermion, the larger the contribution. The numbers are used in the last section.
@@ -293,7 +293,7 @@ H_{\mathrm{NR}} = -\,\mu\sum_{\imath\in\{x,y,z\}} B_{\imath}\,i\vec e_{\imath} -
 $$
 
 $$
-\mu = \frac{e\,c}{4\pi\nu_m}\big(1+F_2(0)\big),\qquad d = \frac{e\,c}{4\pi\nu_m}F_3(0),
+\mu = \frac{e}{4\pi\nu_m}\big(1+F_2(0)\big),\qquad d = \frac{e}{4\pi\nu_m}F_3(0),
 $$
 
 so that the two coefficients are the form factors at zero momentum transfer, multiplied by the same dimensionful factor and distinguished by the chirality basis operator. The magnetic moment is the Hermitian member of the pair; the EDM is the anti-Hermitian member; and the two are Hodge duals of each other. This is the standard form-factor decomposition, and it is the reason the EDM is called the "dual" of the anomalous magnetic moment.
@@ -335,16 +335,16 @@ so that the two coefficients are the form factors at zero momentum transfer, mul
 
 The bounds have improved by many orders of magnitude over the decades and are the tightest CP-odd constraints in particle physics. The values are those of the standard reviews.
 
-**The scales they probe.** The dimensional estimate $d\sim e\,(m_fc^{2}/\Lambda^{2})\,(c/2\pi)\sin\theta_{\mathrm{pha}}$ converts the bounds into a reach. Since every bound is quoted as $d/e$, the charge is already factored out and the estimate is used in the form
+**The scales they probe.** The dimensional estimate $d\sim e\,(m_f/\Lambda^{2})\,(1/2\pi)\sin\theta_{\mathrm{pha}}$ converts the bounds into a reach. Since every bound is quoted as $d/e$, the charge is already factored out and the estimate is used in the form
 
 $$
-\frac{d}{e} \sim \frac{m_fc^{2}}{\Lambda^{2}}\,\frac{c}{2\pi}\,\sin\theta_{\mathrm{pha}} .
+\frac{d}{e} \sim \frac{m_f}{\Lambda^{2}}\,\frac{1}{2\pi}\,\sin\theta_{\mathrm{pha}} .
 $$
 
 For the electron, $m_e=1.670\times10^{-23}$, and the numbers were recomputed,
 
 $$
-\frac{m_e}{(3.268\times10^{-17})^{2}}\,\frac{c}{2\pi} = 2.469\times10^{9},
+\frac{m_e}{(3.268\times10^{-17})^{2}}\,\frac{1}{2\pi} = 2.469\times10^{9},
 $$
 
 where the length is the number of Planck lengths that the bound quotes. A new-physics scale of $3.268\times10^{-17}$ with an order-one CP phase would give an electron EDM some six orders of magnitude above the present bound. Reproducing the bound $2.77\times10^{3}$ requires the scale to be larger by the square root of the ratio, $\sqrt{9\times10^{5}}\simeq950$, i.e.
@@ -355,7 +355,7 @@ $$
 
 for an order-one phase and no loop suppression. This is the standard statement that the electron EDM probes scales up to a few times $2.04\times10^{-14}$, which is why it is a leading constraint on new physics and why it is the target of the next generation of experiments. The neutron and proton bounds probe their own combinations of quark and gluon CP-odd operators, and the framework's proton and neutron articles state that no value is predicted.
 
-**The magnetic moment for comparison.** The anomalous magnetic moment of the muon is measured to a precision of about half a part per million and its theoretical uncertainty is dominated by hadronic effects; the companion article treats it. The EDM bounds are in a different regime: the electron EDM bound corresponds to a dipole moment about $5.7\times10^{-19}$ of the electron's magnetic moment, since $\mu_e/e=\frac{1}{2\pi (2m_e c)}=4.76\times10^{21}$ and $d_e/e\lesssim2.72\times10^{3}$. The two observables are the Hermitian and anti-Hermitian members of the same dimension-five pair, and the framework places them in the informational and material sectors respectively.
+**The magnetic moment for comparison.** The anomalous magnetic moment of the muon is measured to a precision of about half a part per million and its theoretical uncertainty is dominated by hadronic effects; the companion article treats it. The EDM bounds are in a different regime: the electron EDM bound corresponds to a dipole moment about $5.7\times10^{-19}$ of the electron's magnetic moment, since $\mu_e/e=\frac{1}{2\pi (2m_e)}=4.76\times10^{21}$ and $d_e/e\lesssim2.72\times10^{3}$. The two observables are the Hermitian and anti-Hermitian members of the same dimension-five pair, and the framework places them in the informational and material sectors respectively.
 
 ## What the Framework Supplies, Transcribes, and Does Not Supply
 

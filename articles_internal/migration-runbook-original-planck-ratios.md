@@ -34,8 +34,8 @@ because the letters are the evidence it classifies a page by.
 
 | # | remaining | size today | what it needs |
 |---|---|---|---|
-| 1 | **the letter $c$, page by page** | 141 open files / 460 working sites (2026-12-08, digest `2c5dcd49340e`); the five archive drafts that carried a printed $c$ are converted and were never *in* this queue | a sentence per page: the letter is the vacuum anchor and goes, or it is a name and is named where it is used. No rule reaches the `$c=1$` pages or the symbol-table cells. The archive drafts were read outside the queue because the $c(M)$ appendix classifies each of them `name` — a page is filed by one letter of its appendix, and the queue could not have found them |
-| 2 | **the mass shell and the action constant still printed** | 12 mass-shell sites in 5 files, every one read and kept: 4 on the units note that quotes what it argues against, 4 on the medium page, 3 on the Maxwell dispersion box, 1 on the one-electron transcription (2026-12-08, the same five shapes as the count above); 5 archive drafts converted on the pass | a read of the file, because **no instrument sees it** (§*The residual no instrument reads*). The shape `mc^2` is invisible to a scan that excludes a `c` preceded by a letter — the same blind spot as `\textmu`, found again |
+| 1 | **the letter $c$, page by page** | 142 open files / 461 working sites (2026-12-08, digest `2662b905239a`; one file of the count was written into the tree during the pass); the five archive drafts that carried a printed $c$ are converted and were never *in* this queue | a sentence per page: the letter is the vacuum anchor and goes, or it is a name and is named where it is used. No rule reaches the `$c=1$` pages or the symbol-table cells. The archive drafts were read outside the queue because the $c(M)$ appendix classifies each of them `name` — a page is filed by one letter of its appendix, and the queue could not have found them |
+| 2 | **the mass shell and the action constant still printed** | 12 mass-shell sites in 5 files, every one read and kept: 4 on the units note that quotes what it argues against, 4 on the medium page, 3 on the Maxwell dispersion box, 1 on the one-electron transcription (2026-12-08, the same five shapes as the count above); 5 archive drafts converted across this pass and the one before | a read of the file, because **no instrument sees it** (§*The residual no instrument reads*). The shape `mc^2` is invisible to a scan that excludes a `c` preceded by a letter — the same blind spot as `\textmu`, found again |
 | 3 | **the `mixed` rows** | 609, review-level | a reader's pass, last and not first. `mixed` fires on every table of exponents; it is where a surviving count of an old unit hides |
 | 4 | **the tooling and the reports** | `migration_convert.py`, `migration-reports/` | a decision, not a task: `git add -f` them, or accept that a clone cannot reproduce these numbers (§*Commit*) |
 | — | ~~the three subject pairs~~ | closed 2026-12-07 | all six files pass the sweep; the open question is whether the author accepts the rewritten theses (§*Three pairs that are not migration work*) |
@@ -1038,12 +1038,14 @@ pattern that reads $m\,c$ also reads $m_h\,c$, and a pattern that reads $h^{2}$ 
 mass. What closed the eight pages was a reader with the page open, which is the only method this file has ever
 recorded as working.
 
-**Corpus state at this audit** (2026-12-08, digest `2c5dcd49340e`): 2 892 pages, 34 exempt, `word` 8, `mixed` 592,
-`angle` 77, and **two pages failing on `markup` alone** — `the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon`
-and its `_simplified` twin, 16 and 8 hard hits, odd `$` in prose. Broken delimiters from an edit in the tree, not from
-either class here; left alone because the file was being written while it was read. The census reads 141 `open` files /
-460 working sites, `medium` 218, `name` 539, `ghost` 58, `field` 45, `record` 41 — and the eight conversions of this
-pass moved letters between those buckets without moving `open` by one, which is the census's own warning about itself.
+**Corpus state at this audit** (2026-12-08, digest `2662b905239a`): 2 893 pages, 34 exempt, `word` 8, `mixed` 592,
+`angle` 77, `hbar` 1, and **three pages failing on `markup` alone** —
+`the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon` and its `_simplified` twin, 16 and 8 hard hits,
+odd `$` in prose, and `articles_internal/dirac-transition.md`, 2 hard hits and the one `hbar`. The first two are broken
+delimiters from an edit in the tree; the third was created at 18:22, mid-pass, and all three were left alone because the
+file was being written while it was read. The census reads 142 `open` files / 461 working sites, `medium` 218, `name` 539,
+`ghost` 58, `field` 45, `record` 41 — and the conversions of this pass moved letters between those buckets without moving
+`open` at all: its one added site is the page that appeared while the pass ran.
 
 ## The nine defects, and none of them was visible to an instrument
 

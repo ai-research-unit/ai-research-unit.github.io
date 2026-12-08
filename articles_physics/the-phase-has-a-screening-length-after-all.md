@@ -120,7 +120,7 @@ limit $T\gg\mu_\Xi$ makes negligible. So at the corner every component of the ph
 built from the entire content.
 
 **The contrast with the corpus's other count.** The same 46-of-62 count appears in the refusal of $v\to0$: a
-massless population moves at $c$ and has nothing to slow down. Here the same count does the opposite work: a massless
+massless population moves at the top speed and has nothing to slow down. Here the same count does the opposite work: a massless
 population screens, and the more of it there is the shorter the screening length. One count, two consequences, and
 neither is a coincidence. The massless carriers are the reason the phase is hard to slow *and* the reason it screens
 well.
@@ -135,7 +135,7 @@ The phase has two lengths at the corner, and they behave oppositely.
 
 | length | formula | depends on | as $T$ rises |
 |---|---|---|---|
-| Compton | $\bar\lambda_C=1/(2\pi\mu_\Xi c)$ | the mass alone | fixed |
+| Compton | $\bar\lambda_C=1/(2\pi\mu_\Xi)$ | the mass alone | fixed |
 | Debye | $\lambda_D\sim1/(g_4T)$ | the temperature and the coupling | falls as $1/T$ |
 
 **Where they cross.** Set $\lambda_D=\bar\lambda_C$:

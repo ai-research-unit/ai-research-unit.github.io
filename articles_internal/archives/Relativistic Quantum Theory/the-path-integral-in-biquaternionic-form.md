@@ -43,7 +43,7 @@ The result for the phase follows when the two sets are the configurations at two
 
 ## The Sum over Paths
 
-For a non-relativistic particle of mass $m$ in a potential $V$, the path integral is the continuum limit of a product of short-time kernels. Over a stretch $T=r'_{t,f}-r'_{t,i}$ of the material coordinate, divided into $N$ steps of length $\varepsilon=T/N$ — the step is a length along $r'_t$, so the corresponding duration is $\varepsilon/c$ —
+For a non-relativistic particle of mass $m$ in a potential $V$, the path integral is the continuum limit of a product of short-time kernels. Over a stretch $T=r'_{t,f}-r'_{t,i}$ of the material coordinate, divided into $N$ steps of length $\varepsilon=T/N$ — the step is a length along $r'_t$ and is its own duration —
 
 $$
 G_{\mathrm{prop}}(x_f,r'_{t,f};x_i,r'_{t,i})
@@ -54,10 +54,10 @@ with the single-step kernel
 
 $$
 G_{\mathrm{prop},\varepsilon}(x_{\mathrm f},x)=\Big(\frac{2\pi\nu_m}{2\pi i\varepsilon}\Big)^{1/2}
-\exp\Big[\,i\,2\pi\nu_m\Big(\frac{(x_{\mathrm f}-x)^2}{2\varepsilon}-\frac{\varepsilon\,V(x)}{m\,c^{2}}\Big)\Big]+O(\varepsilon^2).
+\exp\Big[\,i\,2\pi\nu_m\Big(\frac{(x_{\mathrm f}-x)^2}{2\varepsilon}-\frac{\varepsilon\,V(x)}{m}\Big)\Big]+O(\varepsilon^2).
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length. The step variables $\varepsilon$ and $T$ are lengths along the material coordinate $r'_t$, so the corresponding duration is $\varepsilon/c$; and $\mathrm{Lag}$ is the Lagrangian per unit $r'_t$, that is $L/c$ with $L$ the Lagrangian per unit time $t'=r'_t/c$, so that $\int\mathrm{Lag}\,dr'_t$ is the action in its usual units.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length. The step variables $\varepsilon$ and $T$ are lengths along the material coordinate $r'_t$, so the corresponding duration is $\varepsilon$ itself; and $\mathrm{Lag}$ is the Lagrangian per unit $r'_t$, that is $L$ with $L$ the Lagrangian per unit time $t'=r'_t$, so that $\int\mathrm{Lag}\,dr'_t$ is the action in its usual units.
 
 Two structural properties follow directly from this definition and are the ones the biquaternion interpretation has to respect.
 
@@ -96,7 +96,7 @@ S=\int_{r'_{t,i}}^{r'_{t,f}}\mathrm{Sc}\!\left(\tilde\Upsilon_{\Phi}\,d\tilde R_
 \tilde\Upsilon_{\Phi}=\tilde P_{\Phi},
 $$
 
-because $h\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\,d\tilde R_{\Phi}^{\natural})=h\left(-\nu_t^{\prime}\,dr'_t+\vec\nu_\Phi\cdot d\vec r\right)=-E\,dr'_t/c+\vec p\cdot d\vec r=\vec p\cdot d\vec r-E\,dt$, which is the Lagrangian reading of the action. One step of the path therefore contributes $\exp\!\big(i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\,\delta\tilde R_{\Phi}^{\natural})\big)$, the same central phase the plane-wave articles write, and the division by $\frac{1}{2\pi}$ is spent once — in the definition of $\tilde\Upsilon_{\Phi}$ — so no $\frac{1}{2\pi}$ survives in the exponent.
+because $\mathrm{Sc}(\tilde\Upsilon_{\Phi}\,d\tilde R_{\Phi}^{\natural})=-\nu_t^{\prime}\,dr'_t+\vec\nu_\Phi\cdot d\vec r=\vec p\cdot d\vec r-E\,dr'_t$, which is the Lagrangian reading of the action. One step of the path therefore contributes $\exp\!\big(i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\,\delta\tilde R_{\Phi}^{\natural})\big)$, the same central phase the plane-wave articles write, and the division by $\frac{1}{2\pi}$ is spent once — in the definition of $\tilde\Upsilon_{\Phi}$ — so no $\frac{1}{2\pi}$ survives in the exponent.
 
 It lies along the imaginary-scalar direction that the framework writes as $i r'_t$. This is the same direction in which the companion article on the Feynman propagator locates the deformation $-i\epsilon\,e_t$, and it is the direction the companion article on the Wick rotation relabels as real. The three are the same algebraic object seen in three problems.
 
@@ -199,20 +199,20 @@ The distance between this and a genuinely biquaternionic path integral should be
 
 The phase's exponent lies along the $i r'_t$ direction of $\mathbb{B}_{\Phi}$. The Wick rotation is precisely the operation that turns that direction real, and this is the sense in which it is the bridge between the oscillatory and the decaying forms of the path integral.
 
-Perform the substitution $r'_t\mapsto-i\,c\tau$ in the action, the one the Wick-rotation article writes as $i r'_t\mapsto c\tau$; here $\tau$ is the real time and $c\tau$ the real material coefficient. With $dr'_t=-i\,c\,d\tau$ and $dr_x/dr'_t=\frac{i}{c}\,dr_x/d\tau$, the kinetic term becomes
+Perform the substitution $r'_t\mapsto-i\tau$ in the action, the one the Wick-rotation article writes as $i r'_t\mapsto\tau$; here $\tau$ is the real time and $\tau$ the real material coefficient. With $dr'_t=-i\,d\tau$ and $dr_x/dr'_t=i\,dr_x/d\tau$, the kinetic term becomes
 
 $$
-\frac{m}{2}\left(dr_x/dr'_t\right)^{2}=\frac{m}{2}\Big(\frac{i}{c}\frac{dr_x}{d\tau}\Big)^2=-\frac{m}{2\,c^{2}}\Big(\frac{dr_x}{d\tau}\Big)^2,
+\frac{m}{2}\left(dr_x/dr'_t\right)^{2}=\frac{m}{2}\Big(i\frac{dr_x}{d\tau}\Big)^2=-\frac{m}{2}\Big(\frac{dr_x}{d\tau}\Big)^2,
 $$
 
-so the Lagrangian per unit $r'_t$ becomes $\mathrm{Lag}=-\frac{m}{2\,c}\big(dr_x/d\tau\big)^2-\frac{V}{c}$, and
+so the Lagrangian per unit $r'_t$ becomes $\mathrm{Lag}=-\frac{m}{2}\big(dr_x/d\tau\big)^2-V$, and
 
 $$
-S=\int dr'_t\,\mathrm{Lag}=\int(-i\,c\,d\tau)\Big[-\frac{m}{2\,c}\Big(\frac{dx}{d\tau}\Big)^2-\frac{V}{c}\Big]
+S=\int dr'_t\,\mathrm{Lag}=\int(-i\,d\tau)\Big[-\frac{m}{2}\Big(\frac{dx}{d\tau}\Big)^2-V\Big]
 =i\int d\tau\Big[\tfrac12 m\Big(\frac{dx}{d\tau}\Big)^2+V\Big]=i\,S_E,
 $$
 
-with $S_E$ the Euclidean action in the real time $\tau$; the two factors of $c$, one from the measure and one from the Lagrangian, cancel, and the surviving $i$ is the central one. The phase therefore becomes
+with $S_E$ the Euclidean action in the real time $\tau$; the $-i$ of the measure and the $i$ of the rotation cancel into the real weight, and the surviving $i$ of the phase is the central one. The phase therefore becomes
 
 $$
 \boxed{\;\exp(i\theta_{\mathrm{act}})=\exp(2\pi i\,iS_{E})=\exp(-2\pi S_{E})\;},
@@ -285,7 +285,7 @@ $$
 \qquad
 \frac{1}{\varepsilon}\big\langle x_j(x_j-x_{j-1})\big\rangle=1/\nu_m,
 $$
-so the forward and backward derivatives of the two-point function differ by the **contact term** $\frac{1}{\nu_m}$, which is $\frac{c}{2\pi\nu_m}$ multiplied by the one factor of $c$ that turns the duration into the length. This is the statement that the fluctuation of $r_x\,dr_x/dr'_t$ is a normalised Gaussian process which is $1$ in every expectation value — "equal to 1 as an operator identity" in physics, "weakly convergent to 1" in mathematics — and that its content is the **Itô lemma** of stochastic calculus. Defining the time order to be the operator order converts it to the Euclidean canonical relation, and the extra imaginary unit of the quantum action, $\exp(i\theta_{\mathrm{act}})$ in place of the Euclidean weight, converts that to
+so the forward and backward derivatives of the two-point function differ by the **contact term** $\frac{1}{\nu_m}$, which is $\frac{1}{2\pi\nu_m}$, the mass length, multiplied by the $2\pi$ that turns it into the contact term. This is the statement that the fluctuation of $r_x\,dr_x/dr'_t$ is a normalised Gaussian process which is $1$ in every expectation value — "equal to 1 as an operator identity" in physics, "weakly convergent to 1" in mathematics — and that its content is the **Itô lemma** of stochastic calculus. Defining the time order to be the operator order converts it to the Euclidean canonical relation, and the extra imaginary unit of the quantum action, $\exp(i\theta_{\mathrm{act}})$ in place of the Euclidean weight, converts that to
 $$
 [x,p]=i\,\frac{1}{2\pi}.
 $$
@@ -393,7 +393,7 @@ The canonical commutator is not visible in the commuting sum over paths, but its
 | $S[r_x]=\int \mathrm{Lag}\,dr'_t$ | Action; real scalar |
 | $\exp(i\theta_{\mathrm{act}})$ | Path phase; central $*$-unitary element of $\mathbb{B}_{C}$ |
 | $ie_t$ | Generator of the phase; exchanges the sectors, $i\,\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$ |
-| $G_{\mathrm{prop},\varepsilon}(x_{\mathrm f},x)$ | Single-step kernel; phase $=i\,\nu_m\big(\frac{(x_{\mathrm f}-x)^2}{2\varepsilon}-\frac{\varepsilon V}{m\,c^{2}}\big)$ |
+| $G_{\mathrm{prop},\varepsilon}(x_{\mathrm f},x)$ | Single-step kernel; phase $=i\,\nu_m\big(\frac{(x_{\mathrm f}-x)^2}{2\varepsilon}-\frac{\varepsilon V}{m}\big)$ |
 | $G_{\mathrm{prop},0}$ | Free kernel; $G_{\mathrm{prop},0}=\mathcal{K}_0e_t$, $\lvert\mathcal{K}_0\rvert^2=\frac{2\pi\nu_m}{2\,\pi\,T}$ |
 | $S_{\mathrm{cl}}$ | Classical action; stationary point of $S[x]$; phase of the free kernel |
 | $\delta^2S$ | Second variation (Hessian) of the action about $x_{\mathrm{cl}}$ |

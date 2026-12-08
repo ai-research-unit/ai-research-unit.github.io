@@ -50,10 +50,8 @@ $$
 4\pi^{2}\nu_m^{2}S=0 .
 $$
 
-For $\nu_m\neq0$ the Lorenz condition $S=0$ follows from the equation of motion, and with it $\tilde
-F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi$ and $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde A_\Phi=0$. Proca is equivalent
-to Klein–Gordon plus Lorenz, and neither half alone is. The local shift $\tilde A_\Phi\to\tilde A_\Phi-\tilde\nabla_\Phi
-\Gamma$ leaves $\tilde F$ unchanged but moves the mass term, so it is a symmetry only for constant $\Gamma$: there is
+For $\nu_m\neq0$ the Lorenz condition $S=0$ follows from the equation of motion, and with it $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi$ and $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde A_\Phi=0$. Proca is equivalent
+to Klein–Gordon plus Lorenz, and neither half alone is. The local shift $\tilde A_\Phi\to\tilde A_\Phi-\tilde\nabla_\Phi \Gamma$ leaves $\tilde F$ unchanged but moves the mass term, so it is a symmetry only for constant $\Gamma$: there is
 no gauge to fix, and nothing removes the third state.
 
 ### 4. Maxwell: the condition becomes a choice
@@ -130,10 +128,8 @@ because the measures differ.
 ### 10. Where the mass comes from: the Petiau closure
 
 $\nu_m$ is an input of every equation, and the algebra is scale-free. Promoting it to a biquaternion
-$\tilde m_{\mathrm{fld}}$ makes the two masses of a doublet the eigenvalues of $\tilde m_{\mathrm{fld}}\tilde
-m_{\mathrm{fld}}^{*}$: a real scalar gives a degenerate pair, a Hermitian idempotent gives $1,0$, and a singular mass
-field always leaves one massless mode. Petiau closes the system with a third equation, $\tilde\nabla_\Phi\tilde
-Q_3=\tilde Q_1\tilde Q_2$; the price is nonlinearity, and the output is elliptic double-periodic waves with a modulus
+$\tilde m_{\mathrm{fld}}$ makes the two masses of a doublet the eigenvalues of $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}$: a real scalar gives a degenerate pair, a Hermitian idempotent gives $1,0$, and a singular mass
+field always leaves one massless mode. Petiau closes the system with a third equation, $\tilde\nabla_\Phi\tilde Q_3=\tilde Q_1\tilde Q_2$; the price is nonlinearity, and the output is elliptic double-periodic waves with a modulus
 interpolating plane wave and soliton, the quartic Hamiltonian $H=C_0\mu^{4}k^{2}$, and a quantised amplitude and
 proper mass. The reduction to Lanczos is algebra; the waves, the Hamiltonian and the quantisation are transcribed
 from Petiau; Barut's formula and the moduli ratio $7.464$ are empirical; and no mass value is derived.

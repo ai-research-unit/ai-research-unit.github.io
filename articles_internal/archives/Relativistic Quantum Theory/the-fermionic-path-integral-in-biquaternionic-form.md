@@ -9,7 +9,7 @@ The companion article *The Path Integral in Biquaternionic Form* settles what th
 
 Throughout this article $\theta_{\mathrm{act}}:=2\pi \mathrm{Re}\,S$ is the angle of the action: it is real whenever the action is real, and it is the angle the wave form carries. The weight $\kappa_{\mathrm{act}}:=-2\pi \mathrm{Im}\,S$ accompanies it, zero for a real action and positive for a decaying amplitude, so that $\exp(i\theta_{\mathrm{act}})=\exp(i\theta_{\mathrm{act}})\exp(-\kappa_{\mathrm{act}})$. A complex action carries both factors; a real action carries the angle alone.
 
-**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E$, the mass shell is $E^2=\vec p^{\,2}+m^{2}$, and every mass enters through the mass wave number $\nu_m=mc$.
+**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E$, the mass shell is $E^2=\vec p^{\,2}+m^{2}$, and every mass enters through the mass wave number $\nu_m=m$.
 
 This article applies those findings to the spin-$\tfrac12$ field, where the histories are **anticommuting**. The fermionic path integral differs from the bosonic one in exactly one structural place — the integration variables are odd, so the integral is Berezin's rather than Lebesgue's — and that one difference propagates into every formula. The article establishes:
 
@@ -61,7 +61,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-two equations because the field has two parts. The subscript has two values, and only the zero element is both: $\tilde{Ξ}_{L}$ is the element of value minus one and $\tilde{Ξ}_{R}$ the element of value plus one. The field is their sum, $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$. Both gradients act from the left, and the mass pairs the two parts. The Lagrangian above is the same dynamics, written once, not a second one. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+two equations because the field has two parts. The subscript has two values, and only the zero element is both: $\tilde{Ξ}_{L}$ is the element of value minus one and $\tilde{Ξ}_{R}$ the element of value plus one. The field is their sum, $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$. Both gradients act from the left, and the mass pairs the two parts. The Lagrangian above is the same dynamics, written once, not a second one. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 **Its elimination.** The two equations are one system, and either part can be eliminated. The gradients compose to the d'Alembertian, $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$, so applying $(\tilde\nabla_\Phi)^{\natural}$ to the first and using the second gives
 
@@ -230,7 +230,7 @@ $$
 S_F(p)=-\frac{i\big(\tilde P_{\Phi}\,w_R+im\,w_L,\ \tilde P_{\Phi}^{\natural}w_L+im\,w_R\big)}{N+m^{2}-i\epsilon}.
 $$
 
-The propagator companion writes its own amplitude as $\mathcal{A}_p+mc$ over the same denominator, with $\mathcal{A}_p$ an action whose energy term multiplies $\vec e_x$ on the right and whose momentum terms multiply $\vec e_{\imath}$ on the left and $\vec e_y$ on the right, and the symbol here is the left action of the gradient on each part of the pair. The two are not the same map, and they share the pole set because the square of each is multiplication by $-N$. Written with the invertibles, the numerator has its two imaginary units multiplied to $-1$ and becomes
+The propagator companion writes its own amplitude as $\mathcal{A}_p+m$ over the same denominator, with $\mathcal{A}_p$ an action whose energy term multiplies $\vec e_x$ on the right and whose momentum terms multiply $\vec e_{\imath}$ on the left and $\vec e_y$ on the right, and the symbol here is the left action of the gradient on each part of the pair. The two are not the same map, and they share the pole set because the square of each is multiplication by $-N$. Written with the invertibles, the numerator has its two imaginary units multiplied to $-1$ and becomes
 
 $$
 S_F(p):\ (w_L,w_R)\,\longmapsto\frac{\big(\tilde P_{\Phi}\,w_R-im\,w_L,\ \tilde P_{\Phi}^{\natural}w_L-im\,w_R\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon},
@@ -242,7 +242,7 @@ The determinant is therefore that of the operator whose inverse is $S_F$ up to t
 
 $$
 \det\big(\Box_\Phi-4\pi^{2}\nu_m^{2}\big)=\big(N+m^{2}\big)^4
-=\exp\Big[4\!\int\frac{d^4p}{h^{4}}\,\ln\big(\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon\big)\Big],
+=\exp\Big[4\!\int d^4p\,\ln\big(\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon\big)\Big],
 $$
 
 formally, up to a field-independent constant and with the standard subtractions understood; the fourth power is a count of the four pairs of opposite eigenvalues, not of any decomposition of the field. The generalities companion's finding is inherited: the algebra names the axis of the deformation, the boundary condition chooses its orientation, and the determinant does not distinguish them.

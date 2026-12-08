@@ -5,7 +5,7 @@
 
 **Claim.** The Majorana equation is one element equation with the derivative on the left and the mass on the right, $i\frac{\partial\tilde{\Xi}}{\partial r'_t}+\sum_\imath\vec e_\imath\frac{\partial\tilde{\Xi}}{\partial R_\imath}-2\pi\nu_m i\,\bar{\tilde{\Xi}}\,\vec e_z=0$, and the right-hand slot is forced: only the mass term that ends in a right multiplication has its solutions on the ordinary shell, and the conjugation it carries is a square root of minus one rather than a reality condition, so a Majorana field is a carrier of four real coefficients against the Dirac field's eight.
 
-**Symbols:** $\tilde{\Xi}$ the field, an element of $\mathbb{B}$ with eight real coefficients; $\bar{\cdot}$ the coefficient conjugation (conjugates the four coefficients, fixes the units, an automorphism, antilinear over $\mathbb{C}$); $*$ the Hermitian conjugation (anti-automorphism); $\vec e_z$ the third spatial unit; $\nu_m$ the mass parameter; $r'_t$ the time-times-$c$ coordinate with $Q_t=iq'_t$; the letter of an element is the eigenvalue of $\tilde{\Xi}\mapsto-i\tilde{\Xi}\vec e_z$, with $\tilde{\Xi}_L$ the $-1$ part and $\tilde{\Xi}_R$ the $+1$ part.
+**Symbols:** $\tilde{\Xi}$ the field, an element of $\mathbb{B}$ with eight real coefficients; $\bar{\cdot}$ the coefficient conjugation (conjugates the four coefficients, fixes the units, an automorphism, antilinear over $\mathbb{C}$); $*$ the Hermitian conjugation (anti-automorphism); $\vec e_z$ the third spatial unit; $\nu_m$ the mass parameter; $r'_t$ the material time coordinate with $Q_t=iq'_t$; the letter of an element is the eigenvalue of $\tilde{\Xi}\mapsto-i\tilde{\Xi}\vec e_z$, with $\tilde{\Xi}_L$ the $-1$ part and $\tilde{\Xi}_R$ the $+1$ part.
 
 ## The Load-Bearing Ideas
 

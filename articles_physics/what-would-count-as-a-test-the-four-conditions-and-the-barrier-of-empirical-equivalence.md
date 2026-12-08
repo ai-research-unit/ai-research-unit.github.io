@@ -75,7 +75,7 @@ Each row is a candidate that has been proposed, with its verdict and the conditi
 
 To break equivalence the framework must deploy a structure not already in the pair.
 
-1. **A scale.** A fundamental length or energy, by deforming the algebra or by adding a dimensionful parameter. The bound is severe: a linear dispersion scale must already lie above the Planck scale, and the gravitational-wave and electromagnetic speeds agree to a few parts in $10^{15}$ of $c$.
+1. **A scale.** A fundamental length or energy, by deforming the algebra or by adding a dimensionful parameter. The bound is severe: a linear dispersion scale must already lie above the Planck scale, and the gravitational-wave and electromagnetic speeds agree to a few parts in $10^{15}$.
 2. **A dynamics.** An action coupling $\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi$ beyond the Lorentz rotor. This is the most natural completion of the framework's own hypothesis: write the coupling, quantise it, compute the leading observable.
 3. **A selection principle.** A boundary or quantisation condition, or a symmetry, that singles out one structure among the many the algebra permits. The curved-spacetime construction shows the need: the frame field is inserted by hand and every Lorentzian metric is representable, so the algebra excludes nothing and predicts nothing.
 

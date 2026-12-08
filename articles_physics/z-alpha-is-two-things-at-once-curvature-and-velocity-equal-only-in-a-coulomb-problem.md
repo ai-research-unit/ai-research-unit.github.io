@@ -19,7 +19,7 @@ both is a property of the potential and not of the density.
 
 $$
 \boxed{\;
-\varepsilon=\frac{|\nabla S|}{m_ec}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
+\varepsilon=\frac{|\nabla S|}{m_e}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
 \qquad
 (Z\alpha)^{2}=5.3\times10^{-5}
 \;}
@@ -44,7 +44,7 @@ nucleus.
 **The velocity reading.** $Z\alpha$ is $v$ for the ground-state Coulomb orbit. It appears in the non-relativistic
 expansion, in the fine structure, and in the spin–orbit half. In this reading it is a property of the solution.
 
-**The short-wavelength reading.** The short-wavelength corner expands in $\varepsilon=|\nabla S|/(m_ec)$, the
+**The short-wavelength reading.** The short-wavelength corner expands in $\varepsilon=|\nabla S|/(m_e)$, the
 action's gradient over the carrier's momentum scale. In a Coulomb problem that ratio is $v$ at the orbit, and at
 the Bohr radius it is $Z\alpha$.
 
@@ -54,22 +54,22 @@ what this article explains.
 
 ## The Curvature Reading
 
-The action's gradient is the momentum, and the momentum over $m_ec$ is the short-wavelength corner's parameter.
+The action's gradient is the momentum, and the momentum over $m_e$ is the short-wavelength corner's parameter.
 
 **The action.** For a stationary state $S=-Et+W(\mathbf x)$, and $\nabla W=\mathbf p$. The short-wavelength expansion
-is an expansion in the rate at which $\nabla W$ changes, measured in units of $m_ec$.
+is an expansion in the rate at which $\nabla W$ changes, measured in units of $m_e$.
 
-**The parameter.** Define $\varepsilon(\mathbf x)=|\nabla W(\mathbf x)|/(m_ec)=p(\mathbf x)/(m_ec)$. It is local: it
+**The parameter.** Define $\varepsilon(\mathbf x)=|\nabla W(\mathbf x)|/(m_e)=p(\mathbf x)/(m_e)$. It is local: it
 varies from point to point, and the corner is available where it is small.
 
 **In hydrogen.** The momentum at radius $r$ is $p(r)=\sqrt{2m_e(E-V(r))}$, and for the Coulomb potential the virial
-theorem gives $p^{2}=m_e Z\alpha c/(2\pi r)$. So
+theorem gives $p^{2}=m_e Z\alpha/(2\pi r)$. So
 
 $$
-\varepsilon(r)=\sqrt{\frac{Z\alpha}{2\pi m_ec\,r}}=\sqrt{\frac{Z\alpha\,\lambda_C}{r}},
+\varepsilon(r)=\sqrt{\frac{Z\alpha}{2\pi m_e\,r}}=\sqrt{\frac{Z\alpha\,\lambda_C}{r}},
 $$
 
-with $\lambda_C=1/(2\pi m_ec)$ the reduced Compton wavelength.
+with $\lambda_C=1/(2\pi m_e)$ the reduced Compton wavelength.
 
 **At the Bohr radius.** With $a_0=\lambda_C/(Z\alpha)$, the parameter at $r=a_0/Z$ is $\varepsilon=Z\alpha$. That is
 the ground-state value, and it is the number the corpus quotes.
@@ -77,7 +77,7 @@ the ground-state value, and it is the number the corpus quotes.
 **What the curvature reading measures.** The short-wavelength expansion is an expansion in the curvature of the
 wavefront, not in its position. The relevant dimensionless ratio is the Compton wavelength over the length over which
 the phase changes by one radian, $\varepsilon=\lambda_C\,|\nabla^{2}W|/|\nabla W|$, which for a locally plane wave is
-the same as $|\nabla W|/(m_ec)$. The two expressions agree because the phase is the action and its second derivative
+the same as $|\nabla W|/(m_e)$. The two expressions agree because the phase is the action and its second derivative
 is the rate at which the momentum turns. That is why the corner can be stated either as a momentum ratio or as a
 curvature ratio, and why the two statements are one statement in a Coulomb field.
 
@@ -89,9 +89,9 @@ that only one of the readings survives when the problem changes.
 
 ## The Velocity Reading
 
-The velocity's ratio to $c$ is the same expression, and the equality is the virial theorem.
+The velocity is the same expression, and the equality is the virial theorem.
 
-**The velocity.** For a circular orbit, $m_ev^{2}/r=Z\alpha c/(2\pi r^{2})$, so $v=Z\alpha\,(\lambda_C/r)$. At the
+**The velocity.** For a circular orbit, $m_ev^{2}/r=Z\alpha/(2\pi r^{2})$, so $v=Z\alpha\,(\lambda_C/r)$. At the
 Bohr radius this is $Z\alpha$.
 
 **The equality.** The two readings are equal because $\nabla W=\mathbf p=m_e\mathbf v$ for a non-relativistic
@@ -211,8 +211,8 @@ adds is that split, table and all.
 | symbol | meaning |
 |---|---|
 | $S$ | the action, $W$ its spatial part |
-| $\varepsilon$ | the short-wavelength parameter, $\lvert\nabla W\rvert/(m_ec)$ |
-| $\lambda_C$ | the reduced Compton wavelength, $1/(2\pi m_ec)$ |
+| $\varepsilon$ | the short-wavelength parameter, $\lvert\nabla W\rvert/(m_e)$ |
+| $\lambda_C$ | the reduced Compton wavelength, $1/(2\pi m_e)$ |
 | $a_0$ | the Bohr radius, $\lambda_C/(Z\alpha)$ |
 | $Z\alpha$ | the coupling, and the ground-state velocity ratio |
 
