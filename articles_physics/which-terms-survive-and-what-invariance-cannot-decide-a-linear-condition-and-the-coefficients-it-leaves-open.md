@@ -45,7 +45,7 @@ Why invariance is the right condition, in one line. A local transformation is a 
 
 Every candidate falls in one of three classes, and the corpus has a canonical example of each.
 
-**Admitted.** The curvature's square, $-\tfrac12\operatorname{tr}\sum_{\imath\jmath}F_{\imath\jmath}F_{\imath\jmath}$, is invariant because the trace is cyclic — the hub's one-line computation. The Dirac pair, $-\sum_{\imath}\bar\Xi\,\vec e_{\imath}\,(D_{\imath}\Xi)\,\vec e_{\tau(\imath)} - m\bar\Xi\Xi$, is invariant because $\bar\Xi$ carries the conjugate representation and the two factors' transformations cancel. Both are admitted at unit or at a constant local multiplier, the distinction being [Helmholtz's](two-filters-that-never-meet-invariance-and-helmholtz.html).
+**Admitted.** The curvature's square, $-\tfrac12\operatorname{tr}\sum_{\imath\jmath}F_{\imath\jmath}F_{\imath\jmath}$, is invariant because the trace is cyclic — the hub's one-line computation. The Dirac pair, $-\sum_{\imath}\bar\Xi\,\vec e_{\imath}\,(D_{\imath}\Xi)\,\vec e_{\mathrm{spt}(\imath)} - m\bar\Xi\Xi$, is invariant because $\bar\Xi$ carries the conjugate representation and the two factors' transformations cancel. Both are admitted at unit or at a constant local multiplier, the distinction being [Helmholtz's](two-filters-that-never-meet-invariance-and-helmholtz.html).
 
 **Not admitted.** A mass term for a connection,
 

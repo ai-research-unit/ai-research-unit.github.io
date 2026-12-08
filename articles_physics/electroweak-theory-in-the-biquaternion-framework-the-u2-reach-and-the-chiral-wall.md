@@ -186,12 +186,12 @@ the first carrying the vector part $-2i\nu_t^{\prime}\vec\nu_\Phi$ — $(-4i,-6i
 The axial current. The mass is complex-linear in the field, so the continuous central phase passes through it and the vector $\mathrm{U}(1)$ — fermion number — is conserved for the massive field. What the mass breaks is the axial symmetry. The axial current is
 
 $$
-j_{5\imath}=\tilde{Ξ}^{\dagger}\,i\,e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\tau(\imath)}\,\vec e_x ,
+j_{5\imath}=\tilde{Ξ}^{\dagger}\,i\,e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}\,\vec e_x ,
 \qquad
-\tau(t)=x,\quad \tau(k)=y,\quad e_{\imath}=e_t,\vec e_x,\vec e_y,\vec e_z ,
+\mathrm{spt}(t)=x,\quad \mathrm{spt}(k)=y,\quad e_{\imath}=e_t,\vec e_x,\vec e_y,\vec e_z ,
 $$
 
-three slots and no glyph: the element $i e_{\imath}$ multiplies the field on the left, the field sits in the middle, and the three elements $\vec e_z$, $\vec e_{\tau(\imath)}$, $\vec e_x$ multiply on the right, the last of them being the time-like element the adjoint carries, $\tilde{Ξ}^{\dagger}i\,\cdot\,\vec e_x$. The right factors are written in the order in which they multiply, and that order is part of the formula, because they do not commute: $\vec e_z\vec e_{\tau(\imath)}=-\vec e_{\tau(\imath)}\vec e_z$. One imaginary unit survives, the adjoint's, since the $i$ of the generator and the $-i$ of the chirality are spent as $i(-i)=+1$. Its divergence is the classical identity
+three slots and no glyph: the element $i e_{\imath}$ multiplies the field on the left, the field sits in the middle, and the three elements $\vec e_z$, $\vec e_{\mathrm{spt}(\imath)}$, $\vec e_x$ multiply on the right, the last of them being the time-like element the adjoint carries, $\tilde{Ξ}^{\dagger}i\,\cdot\,\vec e_x$. The right factors are written in the order in which they multiply, and that order is part of the formula, because they do not commute: $\vec e_z\vec e_{\mathrm{spt}(\imath)}=-\vec e_{\mathrm{spt}(\imath)}\vec e_z$. One imaginary unit survives, the adjoint's, since the $i$ of the generator and the $-i$ of the chirality are spent as $i(-i)=+1$. Its divergence is the classical identity
 
 $$
 \sum_{\imath}\frac{\partial}{\partial x_{\imath}}j_{5\imath}
@@ -346,7 +346,7 @@ The two upstream items are a chiral matter representation with a declared carrie
 | $\tilde{Ξ}\in\mathbb{B}$, $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | The field as one element and its two values: $L$ is the minus value, $R$ the plus value, and only the zero element is both |
 | $\tilde{Ξ}\mapsto b\tilde{Ξ}$, $\tilde{Ξ}\mapsto\tilde{Ξ} b$ | Left and right actions of an element; the side is position, and no glyph names one |
 | right multiplication by $\vec e_t$ or $\vec e_z$ keeps the letter; by $\vec e_x$ or $\vec e_y$ exchanges the two; left multiplication keeps it | The two laws of the subscript, and the law of the units |
-| $j_{5\imath}=\tilde{Ξ}^{\dagger}i e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\tau(\imath)}\vec e_x$, $e_{\imath}=e_t,\vec e_x,\vec e_y,\vec e_z$, $\tau(t)=x$, $\tau(k)=y$ | Axial current; its divergence is the plain sum $2im\,\tilde{Ξ}^{\dagger}\tilde{Ξ}\vec e_z\vec e_x$ |
+| $j_{5\imath}=\tilde{Ξ}^{\dagger}i e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\mathrm{spt}(\imath)}\vec e_x$, $e_{\imath}=e_t,\vec e_x,\vec e_y,\vec e_z$, $\mathrm{spt}(t)=x$, $\mathrm{spt}(k)=y$ | Axial current; its divergence is the plain sum $2im\,\tilde{Ξ}^{\dagger}\tilde{Ξ}\vec e_z\vec e_x$ |
 | $\tilde{Ξ}^{\dagger}i\,\cdot\,\vec e_x$ (the adjoint pairing), $B=\mathrm{Sc}(\tilde{Ξ}^{\dagger}i\tilde{Ξ}\vec e_x)$, the charge $\tilde{Ξ}\mapsto\tilde{Ξ} b$, $b=\tfrac{ϙ_L+ϙ_R}{2}e_t-\tfrac{i}{2}(ϙ_R-ϙ_L)\vec e_z$, selection rule $ϙ_L=ϙ_R$ | Dirac adjoint, the chirality-odd mass bilinear, the chiral charge as a single right multiplication |
 | $2$, $\bar{2}$ | The doublet and its conjugate, equivalent for $\mathrm{SU}(2)$ (pseudoreality) |
 | two-sided actions, $Q\mapsto aQb$ | The home a chiral connection would need; not the left multiplications of $\mathbb{B}$ |

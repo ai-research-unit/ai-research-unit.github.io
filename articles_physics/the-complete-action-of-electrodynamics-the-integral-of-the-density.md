@@ -219,7 +219,7 @@ derivative's dependence on $A_{\jmath}$, the current:
 $$
 \delta S_{\text{int}}=-\int\mathrm d^{4}r\,J_{\jmath}\,\delta A_{\jmath} ,
 \qquad
-J_{\jmath}=2\piϙ\sum_f\left(i\bar\psi_f\,\vec e_{\jmath}\,Q_f\,\psi_f\,\vec e_{\tau(\jmath)}\right) ,
+J_{\jmath}=2\piϙ\sum_f\left(i\bar\psi_f\,\vec e_{\jmath}\,Q_f\,\psi_f\,\vec e_{\mathrm{spt}(\jmath)}\right) ,
 $$
 
 so the total variation gives $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$. The sign of the right-hand side is fixed by

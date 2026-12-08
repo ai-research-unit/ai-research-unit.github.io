@@ -74,7 +74,7 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}
-&=-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\tau(\mu)},\\
+&=-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_0
 &=\sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -96,7 +96,7 @@ $$
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
 \mathcal L_{1/2}
-&=-\sum_i\sum_\mu\bar\psi_i\,\vec e_{\mu}\,(D_{\mu}\psi_i)\,\vec e_{\tau(\mu)},\\
+&=-\sum_i\sum_\mu\bar\psi_i\,\vec e_{\mu}\,(D_{\mu}\psi_i)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_0
 &=\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 -\tfrac12m_h^2h^2
@@ -202,7 +202,7 @@ $$
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}\\
 &+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
--\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - \sum_f m_f\bar\psi_f\psi_f
+-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f
 +M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .
 \end{aligned}
 $$
@@ -282,7 +282,7 @@ The case tree below the free layer has four leaves. Each is a further deletion o
 |---|---|---|---|
 | Maxwell | $\mathcal L_1^A$ | every other row | $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ |
 | Proca | free $W_\pm$ kinetic and the $W$ mass | every other row | $-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}+M_W^2W^+_\mu W^-_\mu$ |
-| Dirac | electron kinetic and mass | every other row | $-\sum_{\mu}\bar\psi_e\,\vec e_{\mu}\,(\partial_{\mu}\psi_e)\,\vec e_{\tau(\mu)} - m_e\bar\psi_e\psi_e$ |
+| Dirac | electron kinetic and mass | every other row | $-\sum_{\mu}\bar\psi_e\,\vec e_{\mu}\,(\partial_{\mu}\psi_e)\,\vec e_{\mathrm{spt}(\mu)} - m_e\bar\psi_e\psi_e$ |
 | Klein–Gordon | $h$ kinetic and mass | every other row | $\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2$ |
 
 The four leaves are the four block types, which is why the category has four and not five: the topological block is

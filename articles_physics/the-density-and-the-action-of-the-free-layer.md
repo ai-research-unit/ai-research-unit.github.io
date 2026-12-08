@@ -21,7 +21,7 @@ $$
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
--\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - \sum_f m_f\bar\psi_f\psi_f
+-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f
 +M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .\;}
 $$
 
@@ -63,7 +63,7 @@ normalisation: $W^\pm$ is complex, $Z$ is real.
 **The fermion line.** The fermion line is the sum of the twelve Dirac kinetic terms and masses:
 
 $$
-\mathcal L_{1/2}=-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - \sum_f m_f\bar\psi_f\psi_f .
+\mathcal L_{1/2}=-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f .
 $$
 
 The derivative is ordinary, because the gauge field has been removed from the covariant derivative. The mass term is
@@ -129,7 +129,7 @@ with the mass terms contributing $\eta_{\mu\nu}$ times the mass Lagrangian. The 
 $$
 T^{(\mathrm f)}_{\mu\nu}
 =\tfrac{i}{2}\left(\bar\psi\gamma_\mu\partial_\nu\psi
--\partial_\nu\left(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\tau(\mu)}\right)\right)-\eta_{\mu\nu}\mathcal L_{1/2},
+-\partial_\nu\left(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)}\right)\right)-\eta_{\mu\nu}\mathcal L_{1/2},
 $$
 
 and the scalar line's stress is

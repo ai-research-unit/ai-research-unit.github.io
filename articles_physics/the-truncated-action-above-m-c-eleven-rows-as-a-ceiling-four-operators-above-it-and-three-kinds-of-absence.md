@@ -28,7 +28,7 @@ Eleven rows, and each is a sum of an operator's dimension and its coefficient's.
 | rows | operator | $d_{\mathrm{op}}$ | $d_{\text{coeff}}$ | total |
 |---|---|---|---|---|
 | $1$ | $F_{\imath\jmath}F_{\imath\jmath}$ | $4$ | $0$ | $4$ |
-| $2$ | $+\sum_{\imath}i\bar\xi\,\vec e_{\imath}\,(D_{\imath}\xi)\,\vec e_{\tau(\imath)}$ | $4$ | $0$ | $4$ |
+| $2$ | $+\sum_{\imath}i\bar\xi\,\vec e_{\imath}\,(D_{\imath}\xi)\,\vec e_{\mathrm{spt}(\imath)}$ | $4$ | $0$ | $4$ |
 | $3$ | $(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$ | $4$ | $0$ | $4$ |
 | $4$ | $\operatorname{tr}\Xi^{2}$ | $2$ | $2$ | $4$ |
 | $5$ | $(\operatorname{tr}\Xi)^{2}$ | $2$ | $2$ | $4$ |

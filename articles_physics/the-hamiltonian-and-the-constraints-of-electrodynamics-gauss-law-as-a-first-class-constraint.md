@@ -37,7 +37,7 @@ And it does not treat the fermion's second-class structure beyond the one line i
 
 ## The Canonical Momenta
 
-With the density $\mathcal L=-\tfrac14F^{2}-\sum_{\imath}\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\tau(\imath)} - m\bar\psi\psi$ and the metric
+With the density $\mathcal L=-\tfrac14F^{2}-\sum_{\imath}\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\mathrm{spt}(\imath)} - m\bar\psi\psi$ and the metric
 $\delta_{\imath\jmath}$,
 
 $$
@@ -207,7 +207,7 @@ $\mathcal H=\tfrac12(\vec\Pi^{2}+\vec B^{2})-A_0G$, and on the constraint surfac
 the stress tensor of [The Noether Current and the Traceless Stress Tensor](the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html),
 
 $$
-T_{00}=\tfrac12\bigl(\vec E^{2}+\vec B^{2}\bigr)-\sum_{i}\bar\psi\,\vec e_{i}\,(\partial_{i}\psi)\,\vec e_{\tau(i)} ,
+T_{00}=\tfrac12\bigl(\vec E^{2}+\vec B^{2}\bigr)-\sum_{i}\bar\psi\,\vec e_{i}\,(\partial_{i}\psi)\,\vec e_{\mathrm{spt}(i)} ,
 $$
 
 gives $\mathcal H=T_{00}$ for the Maxwell part once $\Pi_i=E_i$. The identification is not a coincidence of two

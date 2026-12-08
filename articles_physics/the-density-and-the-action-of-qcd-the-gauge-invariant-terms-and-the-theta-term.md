@@ -237,7 +237,7 @@ invariant. The proof uses the cyclicity of the trace and nothing else; in the al
 that the colour trace is a scalar.
 
 **The quark kinetic term.** With $q\mapsto\Omega q$ and $D_{\imath} q\mapsto\Omega D_{\imath} q$, the bilinear
-$+\sum_{\imath}i\bar q\,\vec e_{\imath}\,(D_{\imath}q)\,\vec e_{\tau(\imath)}$ is invariant because $\Omega^{-1}\Omega=1$. The invariance of the vertex is the same
+$+\sum_{\imath}i\bar q\,\vec e_{\imath}\,(D_{\imath}q)\,\vec e_{\mathrm{spt}(\imath)}$ is invariant because $\Omega^{-1}\Omega=1$. The invariance of the vertex is the same
 statement read at first order in the parameter, and it is the reason the vertex's colour matrix is $T_a$ and not some
 other combination.
 

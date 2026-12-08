@@ -165,8 +165,8 @@ is the chart's definition.
 
 ## The Quark Chart, Written
 
-**The currents.** The particle current $j_{\imath}=i\bar q\,\vec e_{\imath}\,q\,\vec e_{\tau(\imath)}$, the axial current
-$j^5_{\imath}=\bar q\,e_{\imath}q\,\vec e_z\vec e_{\tau(\imath)}$, and the energy-momentum tensor
+**The currents.** The particle current $j_{\imath}=i\bar q\,\vec e_{\imath}\,q\,\vec e_{\mathrm{spt}(\imath)}$, the axial current
+$j^5_{\imath}=\bar q\,e_{\imath}q\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$, and the energy-momentum tensor
 $T_{\imath\jmath}=\tfrac{i}{4}\bar q(\gamma_{\imath}\overleftrightarrow{D}_{\jmath}+\gamma_{\jmath} \overleftrightarrow{D}_{\imath})q$.
 
 **The frame.** A Dirac fluid has a four-velocity and a spin, and the spin's transport is governed by the

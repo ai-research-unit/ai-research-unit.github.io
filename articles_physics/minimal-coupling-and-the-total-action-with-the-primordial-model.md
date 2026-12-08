@@ -12,7 +12,7 @@ The domain, first, because every sentence below is a statement about it. $M_{\ma
 The answer, in one line. The substitution is the companion article's, unchanged:
 
 $$
-\boxed{\;S=\int d^{4}x\,\sqrt{|g|}\left[\frac{1}{16\pi G}R+\mathcal L_{\mathrm{primordial}}\right],\qquad
+\boxed{\;S=\int d^{4}x\,\sqrt{|g|}\left[\frac{1}{16\pi}R+\mathcal L_{\mathrm{primordial}}\right],\qquad
 \partial_{\imath}\to D_{\imath},\qquad
 \digamma_{\mathrm{met}}\to G_{\imath\jmath}\ (\text{in every contraction}),\qquad
 1\to\sqrt{|g|}\;}
@@ -96,7 +96,7 @@ The fermion row is the only intrinsic one, and it is the only place the standard
 
 ## The Total Action
 
-**The gravitational term, transcribed.** $S_{\mathrm{grav}}=\frac{1}{16\pi G}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric. The functional whose frame variation *is* $\mathcal G_{\imath\jmath}$ is absent from the corpus and *The Exact Gravitational Action* states the absence; nothing below depends on it.
+**The gravitational term, transcribed.** $S_{\mathrm{grav}}=\frac{1}{16\pi}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric. The functional whose frame variation *is* $\mathcal G_{\imath\jmath}$ is absent from the corpus and *The Exact Gravitational Action* states the absence; nothing below depends on it.
 
 The matter term, which is the census's eleven rows with the two gauge rows and the topological block, written in one display.
 

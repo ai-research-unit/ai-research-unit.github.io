@@ -141,7 +141,7 @@ deleting candidates one reason at a time.
 | Candidate | Lorentz scalar | Gauge invariant | Carriers present | Dimension | Verdict |
 |---|---|---|---|---|---|
 | $G_{a,\imath\jmath}G_{a,\imath\jmath}$ | yes | yes | gluon | 4 | kept |
-| $+\sum_{\imath}i\bar q_f\,\vec e_{\imath}\,(D_{\imath}q_f)\,\vec e_{\tau(\imath)}$ | yes | yes | quark, gluon | 4 | kept |
+| $+\sum_{\imath}i\bar q_f\,\vec e_{\imath}\,(D_{\imath}q_f)\,\vec e_{\mathrm{spt}(\imath)}$ | yes | yes | quark, gluon | 4 | kept |
 | $\bar q_fq_f$ | yes | yes | quark | 3 | kept, six coefficients |
 | $G\tilde G$ | yes | yes | gluon | 4 | kept, one coefficient |
 | $G_{a,\imath}G_{a,\imath}$ | yes | no | gluon | 2 | forbidden |
@@ -210,7 +210,7 @@ three-dimensional representations of $\mathrm{SU}(3)$ at this level. Higher ones
 would be allowed by gauge invariance, and their absence is data about the world's content rather than a theorem of the
 category. The census rule permits them; the carrier list does not contain them.
 
-**Charge conjugation on the gauge field.** The quark bilinear $i\bar q\,\vec e_{\imath}\,T_a\,q\,\vec e_{\tau(\imath)}$ is the colour current, and
+**Charge conjugation on the gauge field.** The quark bilinear $i\bar q\,\vec e_{\imath}\,T_a\,q\,\vec e_{\mathrm{spt}(\imath)}$ is the colour current, and
 under charge conjugation the triplet index is conjugated while the adjoint index is real. The consequence is that the
 current's colour structure is symmetric under $q\leftrightarrow\bar q$ only after the generator is transposed, which is
 why the quark and antiquark contributions to the vacuum polarisation add with the same sign and the same colour weight

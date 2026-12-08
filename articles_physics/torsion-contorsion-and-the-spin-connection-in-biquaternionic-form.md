@@ -213,7 +213,7 @@ and the numerical check reproduced it to a relative error of order $10^{-32}$, t
 The Einstein–Cartan field equations then read, schematically,
 
 $$
-T_{k\imath\jmath} = \kappa\,\Sigma_{k\imath\jmath} , \qquad \kappa = 8\pi G ,
+T_{k\imath\jmath} = \kappa\,\Sigma_{k\imath\jmath} , \qquad \kappa = 8\pi ,
 $$
 
 with $\Sigma$ the density displayed above. Because the torsion appears in the action without derivatives, its field equation is algebraic: it is solved by $T=\kappa\Sigma$ and the solution can be substituted back into the matter equation. The substitution couples the torsion to the axial current, and since the torsion is the dual of that current, the result is a **four-fermion axial–axial contact term** with a coefficient fixed by $G$ and not chosen. The elimination is the step the nonlinear-Dirac article performs; its coefficient, $\tfrac{3\kappa}{16}$ in the Lagrangian and $\tfrac{3\kappa}{8}$ in the equation, is that article's to own, and the factor of two between them is the variation of the square; this article supplies the two geometric identities — duality and the factor six — that make the elimination a two-line algebraic substitution rather than a computation in components. The statement that the torsion–spin relation is algebraic, and therefore that the elimination introduces no new propagating field, is the whole reason the Hehl–Datta term is a contact interaction.
@@ -335,7 +335,7 @@ Two statements bound the article. The commutator of the quaternion units is a co
 | $\Sigma_{k\imath\jmath}$ | spin density of the field, $\operatorname{Sc}(\tilde{Ξ}^*iX_{k\imath\jmath}\vec e_x)$; equal to $-i\sum_\rho\varepsilon_\rho\epsilon_{k\imath\jmath\rho}A_\rho$ |
 | $A_{\imath}$ | axial current, $\operatorname{Sc}(\tilde{Ξ}^*i\,e_{\imath}\tilde{Ξ}\vec e_{\mathrm{spt}(\imath)}\vec e_z\vec e_x)$ |
 | $\varepsilon$, $\varepsilon_{\imath}$ | sign vector, $\varepsilon_t=+1$ and $\varepsilon_{\imath}=-1$; $\varepsilon_{\imath} A_{\imath}$ is the raised $A_{\imath}$ |
-| $\kappa = 8\pi G$ | Einstein gravitational constant |
+| $\kappa = 8\pi$ | Einstein gravitational constant |
 
 ## Further Reading
 

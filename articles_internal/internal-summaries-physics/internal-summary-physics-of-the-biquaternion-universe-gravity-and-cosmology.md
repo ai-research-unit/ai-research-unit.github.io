@@ -150,7 +150,7 @@ $$
 **The wave equation.**
 
 $$
-\boxed{\;\Box_\Phi\bar h_{{\imath}{\jmath}}=-16\pi G\,T_{{\imath}{\jmath}},\qquad\text{and in vacuum}\qquad \Box_\Phi\bar h_{{\imath}{\jmath}}=0\;}
+\boxed{\;\Box_\Phi\bar h_{{\imath}{\jmath}}=-16\pi\,T_{{\imath}{\jmath}},\qquad\text{and in vacuum}\qquad \Box_\Phi\bar h_{{\imath}{\jmath}}=0\;}
 $$
 
 **The residual redundancy.**
@@ -162,7 +162,7 @@ $$
 
 **The non-trivial claim.** The harmonic condition does not exhaust the representative freedom: it leaves four functions, one per coordinate direction, each satisfying the same wave equation. So the physical content is a *quotient*: two metrics are the same state when they differ by a harmonic vector. The count is $10\to6\to2$, and each arrow is justified — the first by the four harmonic conditions, the second by the four residual redundancy functions.
 
-**What the count does and does not give.** The count is recomputed inside the framework, and the two surviving components are the transverse-traceless ones. What is *not* framework content is the reading of those components as helicities $\pm2$, the identification of the polarisation content as physics, and the coupling prefactors $8\pi G$ and $G/5$. Those are transcribed standard theory, and the articles say so one by one.
+**What the count does and does not give.** The count is recomputed inside the framework, and the two surviving components are the transverse-traceless ones. What is *not* framework content is the reading of those components as helicities $\pm2$, the identification of the polarisation content as physics, and the coupling prefactors $8\pi$ and $G/5$. Those are transcribed standard theory, and the articles say so one by one.
 
 **Waves on the frame.** The perturbation of the frame field is
 
@@ -335,7 +335,7 @@ $$
 $$
 \mathrm{diag}\bigl(-N^{2},a^{2},a^{2},a^{2}\bigr),\qquad
 \frac{6k}{a^{2}},\qquad
-\Box_\Phi\bar h_{{\imath}{\jmath}}=-16\pi G\,T_{{\imath}{\jmath}},
+\Box_\Phi\bar h_{{\imath}{\jmath}}=-16\pi\,T_{{\imath}{\jmath}},
 $$
 
 $$

@@ -90,7 +90,7 @@ Each slot is filled by the unique invariant it admits, with the charge matrix in
 indices contracted give a scalar, and the other contraction, $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath} F_{\rho\sigma}$,
 is the total derivative the completeness article removes.
 
-**The fermion's kinetic term.** $+\sum_{\imath}i\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\tau(\imath)}$ with
+**The fermion's kinetic term.** $+\sum_{\imath}i\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\mathrm{spt}(\imath)}$ with
 $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$. The charge enters here, once per species, as an eigenvalue of $Q$ —
 the only place in the list where the matrix is read as a matrix.
 

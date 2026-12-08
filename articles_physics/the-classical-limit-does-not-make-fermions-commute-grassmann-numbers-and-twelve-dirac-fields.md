@@ -28,7 +28,7 @@ $$
 $$
 
 **The four parts.** (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$; the coordinate is the one the commutator carries. (2) The term it
-would have to touch is the fermion row $-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - m_f\bar\psi_f\psi_f$; it touches the row's
+would have to touch is the fermion row $-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar\psi_f\psi_f$; it touches the row's
 normalisation and not its algebra, because the row is even in $\psi$. (3) The number it prints is none: the
 vanishing anticommutator is a zero, and a zero is not a difference between two algebras. (4) What it refuses is a
 commuting classical Dirac field — the one thing a reader expects the corner to produce.
@@ -51,7 +51,7 @@ transition surprises.
 is forty-eight component fields, each of which is odd. The density's fermion row is a bilinear,
 
 $$
--\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - m_f\bar\psi_f\psi_f ,
+-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar\psi_f\psi_f ,
 $$
 
 and a bilinear in odd objects is even. That is why the density itself is a commuting object and why the action is a
@@ -103,7 +103,7 @@ The de-gauging move kept the carriers and deleted the vertices, and it kept the 
 a vertex.
 
 **What the move deleted.** Five couplings to zero, fifty-three vertices to zero. A vertex such as
-$i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\tau(\mu)} A_\mu$ is odd-odd-even, hence even, and its deletion changes no grading. The move had no
+$i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)} A_\mu$ is odd-odd-even, hence even, and its deletion changes no grading. The move had no
 mechanism for changing statistics and did not change it.
 
 **Why the count is thirteen and twelve.** The bosonic count is forced by the gauge content and the scalar: nine

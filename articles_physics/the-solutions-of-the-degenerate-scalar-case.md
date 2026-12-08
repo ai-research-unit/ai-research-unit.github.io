@@ -74,7 +74,7 @@ background, cited and not used.
 **The parent's split.** At $\mu_{s}\neq0$ the quadratic form is
 $\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}(\operatorname{tr}\Xi)^{2}$, whose eigenvalues are $\mu_{\Xi}$ on
 the fifteen traceless directions and $\mu_{\Xi}+4\mu_{s}$ on the trace. The four is $\operatorname{tr}\mathbb 1$:
-$\Xi=c\mathbb 1$ gives $\operatorname{tr}\Xi^{2}=4c^{2}$ and $(\operatorname{tr}\Xi)^{2}=16c^{2}$.
+$\Xi=c\mathbb 1$, with $c$ the trace amplitude, gives $\operatorname{tr}\Xi^{2}=4c^{2}$ and $(\operatorname{tr}\Xi)^{2}=16c^{2}$.
 
 **The parameter.** The split is $4\mu_{s}$, and the dimensionless ratio is $\mu_{s}/\mu_{\Xi}$. That ratio is
 the deformation parameter: it is what distinguishes the parent from the case, it is what no field

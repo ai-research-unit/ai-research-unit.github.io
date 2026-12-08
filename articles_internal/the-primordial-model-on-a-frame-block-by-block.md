@@ -18,7 +18,7 @@ Putting a density on a frame is four moves.
 
 **Derivative.** A gauge-charged derivative keeps its gauge connection and, if the field is also a spinor, gains the spin connection. Nothing else is added.
 
-**Gravity's own term.** $S_{\mathrm{grav}}=\frac{c^{4}}{16\pi G}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric.
+**Gravity's own term.** $S_{\mathrm{grav}}=\frac{c^{4}}{16\pi}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric.
 
 The fourth move is not part of minimal coupling, and the distinction matters for everything below. Minimal coupling is a rule for matter: it says how to place a matter Lagrangian on a frame that is given. It says nothing about the frame's own dynamics. The Einstein–Hilbert term is added because the frame is now a dynamical variable, and its coefficient is fixed by Newton's constant and by nothing in the matter sector. A reader who merges the four moves into one sentence will conclude that minimal coupling predicts gravity, and it does not.
 
@@ -251,7 +251,7 @@ Taking the canonical $-\tfrac12$ for the scalar kinetic term (§4.3), the primor
 $$
 \boxed{
 \begin{aligned}
-S_{\uparrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{c^{4}}{16\pi G}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R^{\imath\jmath}\\
+S_{\uparrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{c^{4}}{16\pi}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R^{\imath\jmath}\\
 &+\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}+\mathcal L_{\mathrm{curv}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}\Big],
 \end{aligned}}
 $$

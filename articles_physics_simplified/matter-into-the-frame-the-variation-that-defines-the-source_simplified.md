@@ -11,7 +11,7 @@
 
 ### 1. One stationary condition, not two
 
-General relativity writes $\mathcal G_{\imath\jmath}=(8\pi G)T_{\imath\jmath}$, which reads as if two different sorts of thing were being equated; in a frame formulation that reading is wrong, because the frame *is* the metric — every metric is the Gram matrix of many frames differing by the pointwise Lorentz group, so the frame field is a parametrisation of the metric with a six-dimensional redundancy at each point. With $S=S_{\mathrm{grav}}[\tilde E_\Phi]+\int d^{4}x\sqrt{|g|}\,\mathcal L(\tilde\Xi,\tilde F_{\Phi,\imath}D_\imath\tilde\Xi)$, stationarity is $\delta S_{\mathrm{grav}}/\delta\tilde E_{\Phi,\imath}+\delta S_{\mathrm{matter}}/\delta\tilde E_{\Phi,\imath}=0$: there is no third object, the source is the second term, and it is not inserted by hand but is what the matter action's dependence on the frame produces.
+General relativity writes $\mathcal G_{\imath\jmath}=(8\pi)T_{\imath\jmath}$, which reads as if two different sorts of thing were being equated; in a frame formulation that reading is wrong, because the frame *is* the metric — every metric is the Gram matrix of many frames differing by the pointwise Lorentz group, so the frame field is a parametrisation of the metric with a six-dimensional redundancy at each point. With $S=S_{\mathrm{grav}}[\tilde E_\Phi]+\int d^{4}x\sqrt{|g|}\,\mathcal L(\tilde\Xi,\tilde F_{\Phi,\imath}D_\imath\tilde\Xi)$, stationarity is $\delta S_{\mathrm{grav}}/\delta\tilde E_{\Phi,\imath}+\delta S_{\mathrm{matter}}/\delta\tilde E_{\Phi,\imath}=0$: there is no third object, the source is the second term, and it is not inserted by hand but is what the matter action's dependence on the frame produces.
 
 ### 2. Where the frame enters, and the dictionary
 

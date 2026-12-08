@@ -19,7 +19,7 @@ together with its conjugate, in a representative where the kinetic term is the P
 
 Three things are established.
 
-*First, the action.* With $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\tau(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\tau(\imath)}igr)$,
+*First, the action.* With $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\mathrm{spt}(\imath)}igr)$,
 
 $$
 S=\int d^4r\;\Bigl[-\tfrac12\sum_{\imath,\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2\sum_{\imath} W_{+,\imath} W_{-,\imath}-\frac{g}{2\sqrt2}\sum_{\imath}\bigl(W_{+,\imath} J_{+,\imath}+W_{-,\imath} J_{-,\imath}\bigr)\Bigr],
@@ -67,7 +67,7 @@ $$
 
 The interaction is a product of a connection and a current and nothing else: no derivative of the $W$, no derivative of the current. That absence is what makes the elimination of the next section so simple.
 
-Why the current carries the $V-A$ structure. In the algebra the projection is the right multiplication by a unit imaginary vector, and the two chiral parts of $\tilde\Xi$ are the two eigenspaces of that insertion. The corpus's Dirac bilinear $\bar{\tilde\Xi}\bigl(i\,e_{\imath}\tilde\Xi\vec e_{\tau(\imath)}-e_{\imath}\tilde\Xi\vec e_z\vec e_{\tau(\imath)}igr)$ is the component form of the object, and the algebraic statement is that the weak vertex selects one of the two chiral halves. The selection is exact: it is a projection in the algebra and not an approximation to one.
+Why the current carries the $V-A$ structure. In the algebra the projection is the right multiplication by a unit imaginary vector, and the two chiral parts of $\tilde\Xi$ are the two eigenspaces of that insertion. The corpus's Dirac bilinear $\bar{\tilde\Xi}\bigl(i\,e_{\imath}\tilde\Xi\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi\vec e_z\vec e_{\mathrm{spt}(\imath)}igr)$ is the component form of the object, and the algebraic statement is that the weak vertex selects one of the two chiral halves. The selection is exact: it is a projection in the algebra and not an approximation to one.
 
 Why the $W$ is charged. $W_{+,\imath}$ carries one unit of electric charge and one unit of the weak ladder; its conjugate carries the opposite. The action is real because the two terms are conjugates of each other, and the factor $1/\sqrt2$ is the normalization of the ladder operators $\tau_{\pm}=(\tau_1\pm i\tau_2)/\sqrt2$.
 
@@ -188,7 +188,7 @@ The three findings. The contact is an exact Gaussian elimination followed by a m
 | Symbol | Meaning |
 |---|---|
 | $\tilde\Xi_{\mathrm u}$, $\tilde\Xi_{\mathrm d}$ | upper and lower doublet fermions |
-| $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\tau(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\tau(\imath)}\bigr)$ | charged current |
+| $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$ | charged current |
 | $W_{\pm,\imath}$ | charged vector fields, mass $M_W$ |
 | $g$ | weak coupling |
 | $G_F$ | Fermi constant, $1.0920\times10^{34}$ |

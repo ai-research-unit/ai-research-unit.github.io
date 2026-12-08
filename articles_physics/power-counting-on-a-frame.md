@@ -96,12 +96,12 @@ So the correct reading of the table is not a list of what is missing. It is a li
 Lovelock's theorem leaves two constants at second order and the two curvature squares at fourth order. Written out, the gravitational action of this framework is
 
 $$
-S=\int d^{4}x\sqrt{|\det G|}\left[\frac{1}{16\pi G}\left(R-2\Lambda\right)+\alpha R^{2}+\beta \sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}\right],
+S=\int d^{4}x\sqrt{|\det G|}\left[\frac{1}{16\pi}\left(R-2\Lambda\right)+\alpha R^{2}+\beta \sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}\right],
 $$
 
 with three numbers that the corpus does not fix: $\Lambda$, $\alpha$, $\beta$.
 
-One of them is calibrated. The Newtonian limit fixes $16\pi G$ uniquely, and the article that does it records the coefficient as calibrated rather than chosen. That is the strongest kind of statement the corpus can make about a coupling, and it makes it exactly once.
+One of them is calibrated. The Newtonian limit fixes $16\pi$ uniquely, and the article that does it records the coefficient as calibrated rather than chosen. That is the strongest kind of statement the corpus can make about a coupling, and it makes it exactly once.
 
 Two are not, and the corpus's position should be stated plainly. $\Lambda$ is measured and enters as an additive number; $\alpha$ and $\beta$ are either zero by fiat or measured, and no observation in the corpus's own articles constrains them. A framework in that position is in general relativity's position, which is a respectable position and not a derivation.
 
@@ -133,5 +133,5 @@ Nothing in the menu is unwritable in the algebra's operations, and nothing in th
 
 - [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html), for Lovelock's theorem, the argument that no algebra counts derivatives, and the ledger of which sectors have an action.
 - [The Variation in Frame Letters](the-variation-in-frame-letters.html), for why the frame variation of $R^{2}$ is further out of reach than the frame variation of $R$.
-- [The Lagrangian and Linearised Gravity](the-lagrangian-and-linearised-gravity.html), for the quadratic action, its surface term, and the coefficient $16\pi G$ calibrated by the Newtonian limit.
+- [The Lagrangian and Linearised Gravity](the-lagrangian-and-linearised-gravity.html), for the quadratic action, its surface term, and the coefficient $16\pi$ calibrated by the Newtonian limit.
 - [The Scalar Sector on a Frame](the-scalar-sector-on-a-frame.html), for the conformal coupling $\xi R\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$ and the frame in which $\rho$ and $p$ are read.

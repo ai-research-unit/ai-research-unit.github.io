@@ -38,8 +38,9 @@ EXEMPT = re.compile(r"<!--\s*migration:\s*dimensional audit\b")
 MANTISSA = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^")
 SUSPECT = [
     # One symbol squared, not a product: `/(m\gamma^{2})` is a quotient by gamma
-    # squared with an m in front, and no factor of c was lost from it.
-    (re.compile(r"/\(\s*(?:[A-Za-z]|\\[A-Za-z]+)\^\{?2\}?\s*\)"), "a quotient by a square: did the base lose a factor?"),
+    # squared with an m in front, and no factor of c was lost from it.  A bracket
+    # before the slash is a quotient ring, \mathbb{C}[\epsilon]/(\epsilon^{2}).
+    (re.compile(r"(?<![\]])\/(\s*)\(\s*(?:[A-Za-z]|\\[A-Za-z]+)\^\{?2\}?\s*\)"), "a quotient by a square: did the base lose a factor?"),
     (re.compile(r"\\hbar"), "\\hbar is banned: the corpus writes h"),
     (re.compile(r"\\frac\{\s*h\s*\}\{\s*\d*\s*\\pi"), "the action constant written as h: h=1, so the h goes and the pi stays"),
     (re.compile(r"(?<![A-Za-z\\])h\s*/\s*\(?2\\pi"), "h/2pi: the reduced constant is not written"),

@@ -42,7 +42,7 @@ and it is a decomposition of the covariant derivative. No Yukawa coefficient ent
 
 **The zeroth moment.** $\xi^{\dagger}\xi$ is the fermion density. It is built from the kinetic row's normalization and contains no $y$.
 
-**The first moment.** $i\bar\xi\,\vec e_{\imath}\,\xi\,\vec e_{\tau(\imath)}$ is the current. The Dirac equation with the mass insertion $y\Xi_{0}$ gives it a mass correction, and the correction is the case's substitution: $\Xi_{0}$ where the parent has $\Xi$.
+**The first moment.** $i\bar\xi\,\vec e_{\imath}\,\xi\,\vec e_{\mathrm{spt}(\imath)}$ is the current. The Dirac equation with the mass insertion $y\Xi_{0}$ gives it a mass correction, and the correction is the case's substitution: $\Xi_{0}$ where the parent has $\Xi$.
 
 **The bilinear that sees the trace.** In the parent, $\bar\xi\xi$ pairs with $y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$; the trace component of the scalar couples to the scalar density. In the case, $\bar\xi\xi$ pairs with $y\Xi_{0}$, and the trace component is absent. So the *only* fluid variable that ever saw the trace is the scalar density $\bar\xi\xi$, and the case removes its trace coupling.
 

@@ -14,7 +14,7 @@ built from the abelian content is one of seven:
 
 $$
 \boxed{\;
-\bigl\{\,F^{2},\ \ F\tilde F,\ \-\sum_{\imath}\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\tau(\imath)},\ \ \bar\psi\psi,\ \
+\bigl\{\,F^{2},\ \ F\tilde F,\ \-\sum_{\imath}\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\mathrm{spt}(\imath)},\ \ \bar\psi\psi,\ \
 (D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi),\ \ \Xi^{\natural}\Xi,\ \ (\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}\,\bigr\}
 \;}
 $$
@@ -108,7 +108,7 @@ the two-derivative sector is two structures and no more.
 
 With $\psi$ and $\bar\psi$ the dimension is three, so exactly one more unit is available.
 
-**One derivative.** $-\sum_{\imath}\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\tau(\imath)}$ — the kinetic term. It is the only one: the derivative
+**One derivative.** $-\sum_{\imath}\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\mathrm{spt}(\imath)}$ — the kinetic term. It is the only one: the derivative
 must be contracted with a gamma matrix to be a Lorentz scalar, and the contraction is unique up to a total derivative
 and the equations of motion.
 
@@ -244,7 +244,7 @@ mistaken for emptiness:
 | dimension | the first structures | coefficient |
 |---|---|---|
 | $5$ | $\bar\psi\sigma_{\imath\jmath}F_{\imath\jmath}\psi$; $(\Xi^{\natural}\Xi)^{2}$ times a derivative | $1/\Lambda$ |
-| $6$ | $(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\tau(\imath)})^{2}$ and its Fierz relatives; $F^{3}$-type | $1/\Lambda^{2}$ |
+| $6$ | $(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\mathrm{spt}(\imath)})^{2}$ and its Fierz relatives; $F^{3}$-type | $1/\Lambda^{2}$ |
 | $8$ | $F^{4}$, $(F\tilde F)^{2}$ | $1/\Lambda^{4}$ |
 
 **Why $F^{3}$ is absent even here.** In four dimensions a wedge product of three two-forms is a six-form, and there

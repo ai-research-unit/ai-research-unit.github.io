@@ -37,7 +37,7 @@ and why the answer is a structural one.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the axial current is
-$j^{\mu}_{5}=\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\tau(\mu)}$. The anomaly's coefficient is $e^{2}/4\pi^{2}=\alpha/\pi$, and the
+$j^{\mu}_{5}=\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. The anomaly's coefficient is $e^{2}/4\pi^{2}=\alpha/\pi$, and the
 anomalous moment is $a_e=F_2(0)=\alpha/2\pi=1.1614\times10^{-3}$. The triangle's three vertices are one axial and two
 vector, or two axial and one vector; both forms carry the same closed fermion line. The normalisation is stated
 once: the coefficient $e^{2}/4\pi^{2}$ is the one belonging to the invariant

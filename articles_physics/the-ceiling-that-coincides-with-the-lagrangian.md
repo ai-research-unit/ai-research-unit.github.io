@@ -41,7 +41,7 @@ Neither has a coefficient with a mass dimension, and neither has an operator dim
 | row | operator | $d_{\mathrm{op}}$ | $d_{\mathrm{coeff}}$ | kind |
 | --- | --- | --- | --- | --- |
 | $1$ | $F_{a,\imath\jmath}F_{a,\imath\jmath}$ | $4$ | $0$ | marginal |
-| $2$ | $+\sum_{\imath}i\bar\xi_{f}\,\vec e_{\imath}\,(D_{\imath}\xi_{f})\,\vec e_{\tau(\imath)}$ | $4$ | $0$ | marginal |
+| $2$ | $+\sum_{\imath}i\bar\xi_{f}\,\vec e_{\imath}\,(D_{\imath}\xi_{f})\,\vec e_{\mathrm{spt}(\imath)}$ | $4$ | $0$ | marginal |
 | — | nothing written above row $2$ | — | — | no row exists |
 
 **What the two rows generate.** Squaring the curvature gives the kinetic term, the $AAA$ structure and the $AAAA$

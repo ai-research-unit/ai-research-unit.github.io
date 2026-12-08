@@ -164,7 +164,7 @@ $s[(\xi'-\xi)\bar cB/2]$, and an $s$-exact insertion has no physical matrix elem
 
 ## The Axial Anomaly
 
-The axial current is $j^{5}_\mu=\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\tau(\mu)}$. Classically it is conserved when $m=0$; quantum
+The axial current is $j^{5}_\mu=\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. Classically it is conserved when $m=0$; quantum
 mechanically it is not:
 
 $$

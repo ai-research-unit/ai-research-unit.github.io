@@ -88,7 +88,7 @@ Two behaviours, and neither is zero.
 *The contact operators pass through untouched.* The four-fermion operator
 
 $$
-\mathcal O_{ll}=\tfrac12\bigl(i\bar\ell\,\vec e_{\mu}\,\ell\,\vec e_{\tau(\mu)}\bigr)\bigl(i\bar\ell\,\vec e_{\mu}\,\ell\,\vec e_{\tau(\mu)}\bigr),
+\mathcal O_{ll}=\tfrac12\bigl(i\bar\ell\,\vec e_{\mu}\,\ell\,\vec e_{\mathrm{spt}(\mu)}\bigr)\bigl(i\bar\ell\,\vec e_{\mu}\,\ell\,\vec e_{\mathrm{spt}(\mu)}\bigr),
 \qquad
 \frac{C_{ll}}{\Lambda^2}\,\mathcal O_{ll},
 $$

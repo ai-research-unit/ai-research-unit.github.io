@@ -27,6 +27,27 @@ The article assumes the base of *Algebra and Element Conventions*, the products 
 
 **The replacement.** The basis operators. $L_aR_b$ writes an operator, $L_{\mathrm{axf}}$ and $R_{\mathrm{axf}}$ write a display in the axis-free frame, and $\mathsf{V}_{\mathrm{vol}}=-iL_{e_t}R_{\vec e_z}$ writes the chirality operator of a frame. Every array the rule forbids has a basis operator that says the same thing and names no axis.
 
+**The five substitutions, written out.** The four images are the four frame basis operators of the coordinate, and the fifth is their product:
+$$
+\gamma_{\imath}\mapsto i\,L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},\qquad
+\gamma_5\mapsto-iR_{\vec e_z},\qquad
+\mathrm{spt}(t)=x,\quad \mathrm{spt}(k)=y\ \ (k=x,y,z).
+$$
+The right multiplier is a spatial unit for every one of the four, because it is the unit whose square supplies the weight: $(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}})^2=-e_{\imath}^2\vec e_{\mathrm{spt}(\imath)}^2=\varepsilon_{\imath}I$. The weight is therefore not an extra datum of the substitution; it follows from the two squares of the units, as $\varepsilon=(1,-1,-1,-1)$ does. The fifth is a single right multiplication because its left factor is $e_t$. The frame label is dropped because a frame basis operator is one operator, and the label belongs to the display that prints its array.
+
+**What a body formula then is.** Substituting the five into a legacy display translates it term by term, and the translation is what the body prints:
+
+| legacy | body |
+|---|---|
+| $\bar S\gamma_{\imath}S'$ | $i\bar S\,e_{\imath}S'\,\vec e_{\mathrm{spt}(\imath)}$ |
+| $\bar S\gamma_5S'$ | $-i\bar S\,S'\vec e_z$ |
+| $\bar S\gamma_{\imath}\gamma_5S'$ | $\bar S\,e_{\imath}S'\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$ |
+| $\bar S\gamma_5\gamma_{\imath}S'$ | $\bar S\,e_{\imath}S'\,\vec e_{\mathrm{spt}(\imath)}\vec e_z$ |
+| $\bar S\gamma_{\imath}(1-\gamma_5)S'$ | $\bar S\bigl(i\,e_{\imath}S'\vec e_{\mathrm{spt}(\imath)}-e_{\imath}S'\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$ |
+| $\sum_{\imath}\varepsilon_{\imath}\bar S\gamma_{\imath}V_{\imath}S$ | $\sum_{\imath}\varepsilon_{\imath}i\bar S\,e_{\imath}S\,\vec e_{\mathrm{spt}(\imath)}V_{\imath}$ |
+
+Each row is the operator identity read on the element that follows the bar: $\gamma_{\imath}$ acts from the left on the right factor, $S'\mapsto i e_{\imath}S'\vec e_{\mathrm{spt}(\imath)}$, and $\bar S$ multiplies the result from the left. A massless row is the same substitution once more, $i\bar S\gamma_{\imath}\partial_{\imath}S\mapsto-\sum_{\imath}\bar S\,e_{\imath}(\partial_{\imath}S)\,\vec e_{\mathrm{spt}(\imath)}$, because the $i$ of the operator and the $i$ of the substitution reduce to $-1$.
+
 **The test.** Open the article at a body section and read the symbols. A sigma or a gamma in a body section is a violation. The display is replaced by its basis operators before the article is published, and the array moves to the legacy section if it is worth keeping.
 
 **Why this is a rule and not a taste.** An array carries a frame, a dimension and a sign pattern inside a symbol, and the sentence that prints it does not say so. A basis operator carries none of the three. That is the defect stated in full in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*, and it is the reason the two formulations are kept as a record and not used as a language.
@@ -846,7 +867,7 @@ so the frame is visible in the formula.
 
 The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_{\imath}^2=-I_4$. The frame belongs to the coordinate, $Q_{\imath}$ or $x_{\imath}$, not to the array. The fifth is written $\gamma_5$ with no bracket and no frame, because it is the product of the four and not the image of a direction.
 
-The gammas are the five frame basis operators of §*The Clifford Structure* written as arrays, and the section writes them in both frames: first the Peirce arrays, which are the ones the gamma literature prints, and then the axis-free ones, which are the display of the body.
+The gammas are the five frame basis operators of §*The Clifford Structure* written as arrays, and the section writes them in both frames: first the Peirce arrays, which are the ones the gamma literature prints, and then the axis-free ones, which are the display of the body. The operator behind each array is the substitution of §*The Rule on Pauli and Gamma Matrices*, $\gamma_{\imath}=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and $\gamma_5=-iR_{\vec e_z}$, and it is the form a body article prints.
 
 **The five gammas.** The five Dirac matrices are two-sided operators of the frame,
 $$

@@ -207,7 +207,7 @@ $$
 
 equals the trace times the unit, so it is blind to the scalar-free part — which is exactly the part that carries the two gravitational-wave polarisations. The frame perturbation splits as $16=10+6$, the six being the infinitesimal local Lorentz transformations. So the metric perturbation is an $\mathbb{B}_{\Phi}$-valued one-form and not one algebra element. That is the exact sense in which gravity is outside the connection sector.
 
-What exists and what does not. The quadratic action exists, as the second variation of the Einstein–Hilbert action; its variation gives the linearised equation; its time–time component is a constraint; its orbit is the linearised diffeomorphism; the count is ten minus four minus four, which is two. What does not exist is the non-linear completion, a derivation of the field equation, a representation of diffeomorphism invariance, and any fixing of $\kappa^{2}=16\pi G$ by the algebra. The wave equation is transcribed.
+What exists and what does not. The quadratic action exists, as the second variation of the Einstein–Hilbert action; its variation gives the linearised equation; its time–time component is a constraint; its orbit is the linearised diffeomorphism; the count is ten minus four minus four, which is two. What does not exist is the non-linear completion, a derivation of the field equation, a representation of diffeomorphism invariance, and any fixing of $\kappa^{2}=16\pi$ by the algebra. The wave equation is transcribed.
 
 **Three objections.**
 

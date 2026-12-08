@@ -151,7 +151,7 @@ L^{e}\cdot L^{\mu}=32\left[\frac{t^{2}}{4}+\frac{u^{2}}{4}\right]=8(t^{2}+u^{2})
 $$
 
 The $1/4$ and the $8$ combine to the $2$ of the displayed square. Finally
-$t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$, because $(1-c)^{2}+(1+c)^{2}=2(1+c^{2})$, which is the second equality.
+$t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$, because $(1-\cos\theta)^{2}+(1+\cos\theta)^{2}=2(1+\cos^{2}\theta)$, which is the second equality.
 
 **The cross section.** With $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and
 $ϙ^{2}=4\pi\alpha$,

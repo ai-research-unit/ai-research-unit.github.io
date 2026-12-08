@@ -275,7 +275,7 @@ $$
 | Addition | The symbol it introduces | The appearance it breaks |
 |---|---|---|
 | a second coupling $ϙ'$ on a second current | $ϙ'$ | none of the three, which is the point: it is a *second* constant and the count goes to two |
-| an axial admixture $ϙ_A\bar\Xi\,e_{\imath}\Xi\vec e_{\tau(\imath)}\vec e_z A^{\imath}$ | $ϙ_A$ | the current's: $J^{t}$ becomes $ϙ\rho_{\mathrm{chg}}$ **plus** an axial piece that survives at $\nu_m=0$ and not for $\nu_m\neq0$, so one $ϙ$ no longer sources the field |
+| an axial admixture $ϙ_A\bar\Xi\,e_{\imath}\Xi\vec e_{\mathrm{spt}(\imath)}\vec e_z A^{\imath}$ | $ϙ_A$ | the current's: $J^{t}$ becomes $ϙ\rho_{\mathrm{chg}}$ **plus** an axial piece that survives at $\nu_m=0$ and not for $\nu_m\neq0$, so one $ϙ$ no longer sources the field |
 | a contact term between the two fields | a length, or a second $ϙ$ | the transformation's: no local phase relates it, so it is a constant with no appearance in the symmetry |
 | a Pauli term $\bar\Xi[\gamma_{\imath},\gamma_{\jmath}]\Xi F^{{\imath\jmath}}$ | a second magnetic coupling | the derivative's: it is not produced by localising the phase, and its coefficient is free |
 

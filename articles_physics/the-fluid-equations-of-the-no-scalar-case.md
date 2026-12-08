@@ -64,7 +64,7 @@ equation.
 
 ## The Fermion Current
 
-**The object.** $j_{a,\imath}=i\bar\xi\,\vec e_{\imath}\,T_{a}\,\xi\,\vec e_{\tau(\imath)}$, the Noether current of the fermion row, in the
+**The object.** $j_{a,\imath}=i\bar\xi\,\vec e_{\imath}\,T_{a}\,\xi\,\vec e_{\mathrm{spt}(\imath)}$, the Noether current of the fermion row, in the
 adjoint because the fermions are in the fundamental and the current carries one generator.
 
 **The role.** It is the fluid's only source: the Gauss law's right-hand side and the vorticity equation's

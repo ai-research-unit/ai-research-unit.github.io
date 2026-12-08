@@ -349,11 +349,11 @@ What the mass breaks is the **axial** symmetry, not the phase. The axial rotatio
 Write $\bar{\tilde{Ξ}}:=\tilde{Ξ}^*i\vec e_x$ for the **Dirac adjoint** of *Chiral Fermions in the Biquaternion Framework* — the Hermitian form, a pairing of two states and not an action on one, to be distinguished from the coefficient conjugation $\bar F$ of the two-sided equation above, and from the quaternionic norm $\tilde{Ξ}^{\natural}\tilde{Ξ}$, which vanishes on the zero-divisor cone and cannot serve as a density. The chirality basis operator acts on the field by $\tilde{Ξ}\mapsto-i\tilde{Ξ}\vec e_z$, so the axial current inserts it,
 
 $$
-j_{5\imath}=\bar{\tilde{Ξ}}\,\bigl(e_{\imath}\,\tilde{Ξ}\,\vec e_z\,\vec e_{\tau(\imath)}\bigr),
-\qquad \tau(t)=x,\quad \tau(k)=y,
+j_{5\imath}=\bar{\tilde{Ξ}}\,\bigl(e_{\imath}\,\tilde{Ξ}\,\vec e_z\,\vec e_{\mathrm{spt}(\imath)}\bigr),
+\qquad \mathrm{spt}(t)=x,\quad \mathrm{spt}(k)=y,
 $$
 
-where the frame basis operator of the coordinate $\mu$ and the chirality basis operator have been applied in that order, and their two factors of $i$ have been reduced by $i(-i)=+1$. The surviving right multiplier is the product $\vec e_z\vec e_{\tau(\imath)}$, in that order: right multipliers compose in the order in which they act. Its divergence is the plain sum over $\mu$, with no metric signs, because the metric is already spent inside the frame basis operators: the basis operator $Q\mapsto ie_{\imath} Q\vec e_{\tau(\imath)}$ applied twice returns $g_{\imath\imath}Q$, so weighting the sum by $g_{\imath\imath}$ a second time would apply the metric twice.
+where the frame basis operator of the coordinate $\mu$ and the chirality basis operator have been applied in that order, and their two factors of $i$ have been reduced by $i(-i)=+1$. The surviving right multiplier is the product $\vec e_z\vec e_{\mathrm{spt}(\imath)}$, in that order: right multipliers compose in the order in which they act. Its divergence is the plain sum over $\mu$, with no metric signs, because the metric is already spent inside the frame basis operators: the basis operator $Q\mapsto ie_{\imath} Q\vec e_{\mathrm{spt}(\imath)}$ applied twice returns $g_{\imath\imath}Q$, so weighting the sum by $g_{\imath\imath}$ a second time would apply the metric twice.
 
 $$
 \sum_{\imath}\partial/\partial R_{\imath}\,j_{5\imath}
@@ -486,7 +486,7 @@ The result connects directly to the two parents. The Maxwell field is the connec
 
 What the transformation leaves is the polar form's statement about what is physical: writing $\tilde\Xi=\varrho\exp(i\theta_{\mathrm{cph}})\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, the local transformation moves the phase and the potential and fixes everything else, the covariant wavevector $\tilde\nabla_\Phi\theta_{\mathrm{cph}}+\kappa\tilde A_\Phi$ is invariant because the two shifts cancel, and the curvature is the invariant of the invariant. **The three frame factors are exactly the invariant part of the decomposition and the phase is exactly the representative-dependent part** — and because the connection is central it cannot reach the rotor's bracket, so the spin's transport stays free and Larmor precession is not a rotor equation in this chart.
 
-Two gaps are left visible. The non-abelian extension needs the algebra's non-commutativity, which is present, but also a reality condition selecting a compact algebra, which is not derived. And the mass term, being linear in the one-sided pair, preserves the continuous phase symmetry, so the minimal coupling as derived applies to the massive sector as well; what the mass breaks is the axial symmetry between the two parts named by the subscript, and whether that can be removed by a choice of representative is left open. The breaking is visible in the current: $j_{5\imath}=\bar{\tilde{Ξ}}\,(e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\tau(\imath)})$ has divergence $2m\,\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z$, which is the mass times a non-zero bilinear. The two-sided form of the same mass is recorded only for the chirality link: its mass term is a multiplication on the right with a conjugation, and the pair is the representation on which the phase acts linearly.
+Two gaps are left visible. The non-abelian extension needs the algebra's non-commutativity, which is present, but also a reality condition selecting a compact algebra, which is not derived. And the mass term, being linear in the one-sided pair, preserves the continuous phase symmetry, so the minimal coupling as derived applies to the massive sector as well; what the mass breaks is the axial symmetry between the two parts named by the subscript, and whether that can be removed by a choice of representative is left open. The breaking is visible in the current: $j_{5\imath}=\bar{\tilde{Ξ}}\,(e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\mathrm{spt}(\imath)})$ has divergence $2m\,\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z$, which is the mass times a non-zero bilinear. The two-sided form of the same mass is recorded only for the chirality link: its mass term is a multiplication on the right with a conjugation, and the pair is the representation on which the phase acts linearly.
 
 ## Summary of Notation
 
@@ -516,7 +516,7 @@ Two gaps are left visible. The non-abelian extension needs the algebra's non-com
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$ | the one-sided chiral pair; the mass is linear in the field |
 | $(\tilde\nabla_\Phi)^{\natural}F = -im\bar F\vec e_z$ | the two-sided Dirac equation; $\bar F$ the coefficient conjugate, the mass term antilinear |
 | $F$ | the field of the two-sided equation, not the field strength $\tilde F$ |
-| $j_{5\imath} = \bar{\tilde{Ξ}}(e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\tau(\imath)})$ | the axial current; $\tau(t) = x$, $\tau(k) = y$; its divergence is the plain sum |
+| $j_{5\imath} = \bar{\tilde{Ξ}}(e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\mathrm{spt}(\imath)})$ | the axial current; $\tau(t) = x$, $\tau(k) = y$; its divergence is the plain sum |
 | $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$ | the four-current; the source of the Maxwell equation is $Z\,\tilde J_{\Phi}$ |
 | $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ | the biquaternionic Maxwell equation |
 | $c = 1/\sqrt{\epsilon\mu}$ | the speed of light in the medium |

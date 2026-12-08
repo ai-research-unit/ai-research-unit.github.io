@@ -68,7 +68,7 @@ with $\tilde F$ the curvature two-form. It is the exact analogue of the Maxwell 
 Einstein's action is a different functional of different variables,
 
 $$
-S_{\mathrm{EH}}[g]=\frac{1}{16\pi G}\int d^{4}x\,\sqrt{|g|}\,R[g],
+S_{\mathrm{EH}}[g]=\frac{1}{16\pi}\int d^{4}x\,\sqrt{|g|}\,R[g],
 $$
 
 second order in the metric and linear in its second derivatives. Its variation gives second-order equations whose principal symbol is the wave operator on the trace-reversed perturbation — the operator the gravitational-waves article writes down — and not a Laplacian on a connection.
@@ -128,7 +128,7 @@ $$
 because the constant term contributes $\tfrac14R$ on each of the four basis elements and $4\cdot\tfrac14=1$. So the Einstein–Hilbert action can be written without ever naming the Riemann tensor:
 
 $$
-S=\frac{1}{16\pi G}\int d^{4}x\,\sqrt{|\det G|}\;\mathrm{tr}\bigl[(\tilde F D)^{2}+\Box\bigr].
+S=\frac{1}{16\pi}\int d^{4}x\,\sqrt{|\det G|}\;\mathrm{tr}\bigl[(\tilde F D)^{2}+\Box\bigr].
 $$
 
 This is a genuine rewriting and it should not be oversold. It is not a derivation: the right-hand side needs $\Box$, which needs the connection, which is the same datum the left-hand side needs, so the identity expresses $R$ in terms of objects it presupposes. The gain is conceptual rather than computational — the curvature scalar becomes a spectral quantity, a trace of an operator built from the algebra's own Dirac operator, which is the shape a spectral action takes. Whether that shape buys anything depends on whether the trace can be regulated without a background metric, and the corpus has no measure and no regulator.
@@ -181,7 +181,7 @@ The problem in one line. Varying the Hilbert action gives a bulk term and a surf
 
 $$
 \delta S_{\mathrm{EH}}
-=\frac{1}{16\pi G}\int_{\partial M}d^{3}x\,\sqrt{|\det h|}\;\sum_{\imath}\varepsilon_{\imath}n_{\imath}\Bigl(\sum_{\jmath}\varepsilon_{\jmath}\nabla_{\jmath}\,\delta g_{\imath\jmath}-\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}\nabla_{\imath}\,\delta g_{ab}\Bigr)
+=\frac{1}{16\pi}\int_{\partial M}d^{3}x\,\sqrt{|\det h|}\;\sum_{\imath}\varepsilon_{\imath}n_{\imath}\Bigl(\sum_{\jmath}\varepsilon_{\jmath}\nabla_{\jmath}\,\delta g_{\imath\jmath}-\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}\nabla_{\imath}\,\delta g_{ab}\Bigr)
 +\text{(bulk)},
 $$
 
@@ -190,10 +190,10 @@ with $n_{\imath}$ the unit normal and $h$ the induced Gram matrix of the three l
 **The repair.** Add the Gibbons–Hawking–York term,
 
 $$
-S_{\mathrm{GHY}}=\frac{1}{8\pi G}\int_{\partial M}d^{3}x\,\sqrt{|\det h|}\;K,
+S_{\mathrm{GHY}}=\frac{1}{8\pi}\int_{\partial M}d^{3}x\,\sqrt{|\det h|}\;K,
 $$
 
-with $K$ the trace of the extrinsic curvature of the boundary in the ambient metric. Its variation cancels the normal-derivative piece exactly, leaving a surface term that vanishes under $\delta g_{\imath\jmath}\big|_{\partial M}=0$ alone. The coefficient is twice the Hilbert one, $1/8\pi G$ against $1/16\pi G$, with $G$ kept as the remaining constant.
+with $K$ the trace of the extrinsic curvature of the boundary in the ambient metric. Its variation cancels the normal-derivative piece exactly, leaving a surface term that vanishes under $\delta g_{\imath\jmath}\big|_{\partial M}=0$ alone. The coefficient is twice the Hilbert one, $1/8\pi$ against $1/16\pi$, with $G$ kept as the remaining constant.
 
 **The sign.** $K$ changes sign with the orientation of $n_{\imath}$, and the cancellation is exact only when the normal's convention matches the one used in the bulk variation. This is the one place in the construction where a bookkeeping choice fixes a sign, and it is the reason the term is frequently written with the opposite sign in the literature. The corpus's interval has the one minus on the time slot, so its spacelike normal is outward-pointing with $\sum_{\imath}\varepsilon_{\imath}n_{\imath} n_{\imath}=+1$ on a boundary of constant time, and the sign above is the one that cancels.
 
@@ -215,20 +215,20 @@ The problem is not that the algebra is too small. It is not: the connection's ho
 
 Four items are owed. Each can be checked separately. Two of them have an article of their own, and neither article closes the item it addresses — which is the honest report of where the corpus stands.
 
-1. The exact functional in frame letters. $S=\frac{1}{16\pi G}\int d^{4}x\,\sqrt{|\det G|}\,R$, with $R$ the scalar curvature of the Gram metric — written with no tensor named and no object the corpus does not already construct. *The Variation in Frame Letters* states exactly how far this is from being a formality.
+1. The exact functional in frame letters. $S=\frac{1}{16\pi}\int d^{4}x\,\sqrt{|\det G|}\,R$, with $R$ the scalar curvature of the Gram metric — written with no tensor named and no object the corpus does not already construct. *The Variation in Frame Letters* states exactly how far this is from being a formality.
 2. Its variation with respect to the frame, reproducing the Einstein equation with the nonlinear terms intact, and its variation with respect to the connection, reproducing metric compatibility and vanishing torsion — the Palatini structure, for which the corpus is unusually well placed because it already holds both variables as $\mathbb{B}$-valued objects.
 3. The boundary term, written out in the preceding section, with its two missing objects supplied: the induced Gram matrix of the boundary's legs and the extrinsic curvature of its normal. *Extrinsic Curvature on a Frame* builds the second.
 4. The matter part, producing a source that is not traceless. The carrier for such a source is the frame; what the functional must still supply is the dynamics that fixes it.
 
 A third route, recorded and not taken. The obstacle described above is that the algebra carries no derivative. The one external programme that attacks that obstacle directly is the calculus of Jordan differential forms. It keeps the five relations of the exterior algebra — linearity, the Leibniz rule, commutativity with the elements, and antisymmetry of the product of forms — and replaces the sixth, which is implicit in the commutative case and is associativity, by the Jordan relation. The construction is stated and its properties derived in the source cited here, and it has not been carried to a bosonic action; its authors defer the field theory. It therefore settles nothing, and it is recorded for one reason. It locates the missing derivative in the same place this article does, and it says the derivative can be had by changing the algebra of forms rather than the algebra of coordinates.
 
-What is not on the list, and why. The coefficients. Lovelock leaves two constants at two derivatives and four at four, and this article calibrates none of them; the Newtonian limit fixes $\kappa^{2}=16\pi G$ uniquely, and the rest are measured or zero by fiat. A framework that leaves its couplings to measurement is in general relativity's position, and that is a weaker complaint than it sounds, but it is a real one and it belongs on a ledger rather than in a footnote.
+What is not on the list, and why. The coefficients. Lovelock leaves two constants at two derivatives and four at four, and this article calibrates none of them; the Newtonian limit fixes $\kappa^{2}=16\pi$ uniquely, and the rest are measured or zero by fiat. A framework that leaves its couplings to measurement is in general relativity's position, and that is a weaker complaint than it sounds, but it is a real one and it belongs on a ledger rather than in a footnote.
 
 ## Summary
 
 The question is which gravitational action this framework can write, and the answer has three parts rather than one verdict.
 
-The functional is not in doubt. Lovelock's theorem leaves $R$ and $\Lambda$ as the only local, diffeomorphism-invariant, second-order choices in four dimensions, so an author who writes the Hilbert action is not choosing among rivals. The cosmological constant enters as an additive number and costs no new object. The corpus already writes the second-order truncation, varies it, recovers the linearised Einstein tensor with $\kappa^{2}=16\pi G$ calibrated by the Newtonian limit, and sees the Bianchi identity in one line of the variation.
+The functional is not in doubt. Lovelock's theorem leaves $R$ and $\Lambda$ as the only local, diffeomorphism-invariant, second-order choices in four dimensions, so an author who writes the Hilbert action is not choosing among rivals. The cosmological constant enters as an additive number and costs no new object. The corpus already writes the second-order truncation, varies it, recovers the linearised Einstein tensor with $\kappa^{2}=16\pi$ calibrated by the Newtonian limit, and sees the Bianchi identity in one line of the variation.
 
 Three things are missing, and none of them is the functional. The exact functional in frame letters; the boundary term that makes it stationary under Dirichlet conditions, which needs the induced Gram matrix of the boundary's legs and the extrinsic curvature of its normal; and three of the four coefficients Lovelock leaves free. The measure, which is a fourth item, is a matter for quantisation and is handed to the quantum-gravity article, where the conformal-factor problem shows that a measure is not enough even once an action exists.
 

@@ -42,7 +42,7 @@ combination of them is physical.
 **The classical statement.** With $N_f$ massless quarks the density has the chiral symmetry of the previous section's
 effective theory, $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$, and in addition a singlet axial symmetry
 $\mathrm{U}(1)_A$ that rotates all flavours together. The singlet current
-$j^{5}_{\imath}=\sum_f\varepsilon_{\imath}\bar q_f\,e_{\imath}q_f\,\vec e_z\vec e_{\tau(\imath)}$ is conserved classically.
+$j^{5}_{\imath}=\sum_f\varepsilon_{\imath}\bar q_f\,e_{\imath}q_f\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$ is conserved classically.
 
 **The quantum statement.** It is not conserved:
 

@@ -44,7 +44,7 @@ The free layer keeps the display's carriers and deletes the display's vertices. 
 | 1 | gluons $G_a$, $a=1,\dots,8$ | $\mathrm{SU}(3)_c$ | 2 each | 0 | $-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$ |
 | 1 | $W^\pm$ | $\mathrm{SU}(2)_L$ | 3 | $M_W$ | $-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}$ |
 | 1 | $Z$ | $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | 3 | $M_Z$ | $-\tfrac14Z_{\mu\nu}Z_{\mu\nu}$ |
-| 1/2 | twelve Dirac fields $\psi_f$ | colour and flavour | 2 each | $m_f$ | $-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)}$ |
+| 1/2 | twelve Dirac fields $\psi_f$ | colour and flavour | 2 each | $m_f$ | $-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)}$ |
 | 0 | one real scalar $h$ | none | 1 | $m_h$ | $\tfrac12\partial_\mu h\,\partial_\mu h$ |
 
 The twelve Dirac fields are the six quarks and the six leptons of the display, with colour carried as a label. The six
@@ -72,7 +72,7 @@ The free layer's fields sit in Lorentz representations, and the representations 
 and the kinetic term is $-\tfrac14F_{\mu\nu}F_{\mu\nu}$. The mass term is $\tfrac12m^2A_\mu A_\mu$
 for a real vector, or $m^2W^+_\mu W^-_\mu$ for a complex one.
 
-**Spin 1/2.** The Dirac representation. The field is $\psi$, the kinetic term is $-\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(\partial_{\mu}\psi)\,\vec e_{\tau(\mu)}$,
+**Spin 1/2.** The Dirac representation. The field is $\psi$, the kinetic term is $-\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(\partial_{\mu}\psi)\,\vec e_{\mathrm{spt}(\mu)}$,
 and the mass term is $-m\bar\psi\psi$. The representation is reducible into two Weyl representations, and the mass
 couples them.
 
@@ -154,7 +154,7 @@ and carry no derivative.
 **Fermion kinetic and mass.**
 
 $$
--\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - \sum_f m_f\bar\psi_f\psi_f.
+-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f.
 $$
 
 The kinetic term has dimension four; the mass term has dimension three in the field and one in the mass. Both are
@@ -224,8 +224,8 @@ changing the density.
 The fermion line is a sum over the twelve Dirac fields:
 
 $$
--\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - \sum_f m_f\bar\psi_f\psi_f
-=-\sum_{f=1}^{12}\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - \sum_{f=1}^{12} m_f\bar\psi_f\psi_f .
+-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f
+=-\sum_{f=1}^{12}\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_{f=1}^{12} m_f\bar\psi_f\psi_f .
 $$
 
 The sum is complete: the free layer does not restrict the flavour list. The restriction is a different operation, used

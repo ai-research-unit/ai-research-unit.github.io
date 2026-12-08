@@ -30,13 +30,13 @@ with the coupling and the generator normalisation of the factor. The curvature a
 The current is the Noether current of the fermion and scalar fields. For the strong factor it is the quark current,
 
 $$
-J^{\nu}_{a}=g_{s}\left(i\bar q\,\vec e_{\nu}\,T_{a}\,q\,\vec e_{\tau(\nu)}\right),
+J^{\nu}_{a}=g_{s}\left(i\bar q\,\vec e_{\nu}\,T_{a}\,q\,\vec e_{\mathrm{spt}(\nu)}\right),
 $$
 
 and for the electroweak factor it is the sum of the chiral fermion currents and the scalar current,
 
 $$
-J^{\nu}_{a}=g\left(i\bar\psi\,\vec e_{\nu}\,T_{a}\,\psi\,\vec e_{\tau(\nu)}\right)
+J^{\nu}_{a}=g\left(i\bar\psi\,\vec e_{\nu}\,T_{a}\,\psi\,\vec e_{\mathrm{spt}(\nu)}\right)
 +g\,\Bigl(H^{\dagger}T_{a}D^{\nu}H-(D^{\nu}H)^{\dagger}T_{a}H\Bigr),
 \qquad
 J^{\nu}_{Y}=g_{Y}\,\bar\psi\,\gamma^{\nu}Y\psi
