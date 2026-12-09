@@ -86,7 +86,7 @@ What replaces the phase is the frame, and the symbol carries it in its vector pa
 | Proca | $\sigma_{\imath\jmath}$ | even | $\lvert\sigma(-K)-\sigma(K)\rvert=0.00\times10^{0}$ |
 | Klein–Gordon | $k^{2}-4\pi^{2}\nu_m^{2}$ | even | $\lvert\sigma(-K)-\sigma(K)\rvert=0.00\times10^{0}$ |
 | Dirac | $2\pi i\tilde\Upsilon_\Phi-2\pi\nu_m$ | odd part | $\lvert\sigma(-K)+\sigma(K)\rvert=4\pi\nu_m=1.400000$ |
-| Schrödinger | $-f_{\mathrm{frq}}-2\pi E$ | neither | $\lvert\sigma(-\omega)+\sigma(\omega)\rvert=4\pi E=1.000000$ |
+| Schrödinger | $-2\pi f_{\mathrm{frq}}-2\pi E$ | neither | $\lvert\sigma(-\omega)+\sigma(\omega)\rvert=4\pi E=1.000000$ |
 
 **One reflection, two measures, and the table prints the one that does not vanish.** The reflection sends $K\mapsto-K$ and with it $\omega=2\pi\nu_t'\mapsto-\omega$. A symbol with no constant term is cancelled by it, so its odd part is zero and the table prints $\lvert\sigma(-K)-\sigma(K)\rvert=0$. A symbol that carries a constant $c$ has its linear part reversed and its constant left standing, so the sum isolates the constant and the table prints $\lvert\sigma(-K)+\sigma(K)\rvert=2\lvert c\rvert$. The constants are $c=2\pi\nu_m$ for the Dirac symbol and $c=2\pi E$ for the Schrödinger symbol, hence $2\cdot2\pi\nu_m=4\pi\nu_m=1.400000$ and $2\cdot2\pi E=4\pi E=1.000000$ at $2\pi\nu_m=0.7$ and $2\pi E=0.5$. The third column is the symbol's parity in $K$: the last two rows print the same kind of number because both carry a constant, and they are labelled differently because the Dirac symbol is odd in all four components while the Schrödinger symbol is quadratic in the spatial ones.
 
@@ -205,7 +205,7 @@ What the transform does with the piecewiseness is relocate it. A Fourier mode is
 | $\langle A\rangle_\natural=-\lvert a_t'\rvert^{2}+\lvert\vec a\rvert^{2}$ | The invariant; an indefinite quadratic form on the amplitudes |
 | $[kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a$ | The Lorenz form of a mode; the parent's $S$ up to $-i$ |
 | $\sigma_{\imath\jmath}=(k^{2}-4\pi^{2}\nu_m^{2})\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$ | The Proca symbol, quoted from the form companion |
-| $E$, $f_{\mathrm{frq}}$ | The energy and the wave's temporal frequency; with $h=1$, $E=\nu$ and the Schrödinger symbol's constant is $2\pi E$ |
+| $E$, $f_{\mathrm{frq}}$ | The energy and the mode's temporal frequency $\nu_t'$; with $h=1$, $E=\nu$, so the Schrödinger symbol is $-2\pi f_{\mathrm{frq}}-2\pi E$ |
 | $0.00\times10^{0}$ / $1.400000$ / $1.000000$ | The measured parity residuals for the even, the odd and the affine symbol |
 
 ## Further Reading
