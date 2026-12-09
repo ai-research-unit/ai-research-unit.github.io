@@ -18,7 +18,7 @@ with $\Xi$ a complex number at each point of space, $V$ real, and $m$ the mass. 
 
 **What the article adds is a change of coordinates and not a change of equation.** Nothing here predicts anything the parent does not. The gain is that the flow becomes a statement about two real numbers at each point, a modulus and an angle, and about their two rates.
 
-**Two settings, and they are not the same equation.** In the constant setting the operator is a fixed real number $h_t$, the equation is an ordinary differential equation in $t'$, and its solution is a pure phase (§*The Equation in Polar Variables*). In the operator setting the operator is the parenthesis of the display, the equation is a partial differential equation, and its polar form is Madelung's pair (§*The Central Field*). Nothing below transfers a result from one setting to the other.
+**Two settings, and they are not the same equation.** In the constant setting the operator is a fixed real number, the energy $E$ rescaled by $2\pi$, the equation is an ordinary differential equation in $t'$, and its solution is a pure phase (§*The Equation in Polar Variables*). In the operator setting the operator is the parenthesis of the display, the equation is a partial differential equation, and its polar form is Madelung's pair (§*The Central Field*). Nothing below transfers a result from one setting to the other.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are the Hermitian and anti-Hermitian fixed subspaces. The field is central, written $\Xi=\Xi\,e_t$ with $\Xi$ a complex number, and the scalar part of a central element is the element: $\mathrm{Sc}(\Xi e_t)=\Xi$. The asterisk is complex conjugation on the centre. Time is written $t'$ and the parent's material time is $r'_t=t'$, so $\partial/\partial r'_t=\partial/\partial t'$.
 
@@ -58,7 +58,7 @@ with $\varrho=\lvert\Xi\rvert$ and $\theta_{\mathrm{pha}}=\arg\Xi$. The two real
 
 **Proposition.** The word of $\Xi$ exists exactly on the complement of the nodal set $\{\Xi=0\}$, and in the constant setting that set is invariant under the flow.
 
-**Proof of the invariance.** In the constant setting the propagator is a unit complex number, $\Xi(t')=e^{-i2\pi h_t t'}\Xi(0)$, so $\lvert\Xi(t')\rvert=\lvert\Xi(0)\rvert$ and the field vanishes at one time exactly when it vanishes at every time.
+**Proof of the invariance.** In the constant setting the propagator is a unit complex number, $\Xi(t')=e^{-i2\pi E t'}\Xi(0)$, so $\lvert\Xi(t')\rvert=\lvert\Xi(0)\rvert$ and the field vanishes at one time exactly when it vanishes at every time.
 
 **What that means in practice, and where it stops.** In the constant setting a field that is nonzero at $t'=0$ is nonzero for all time, and the word exists everywhere and always. In the operator setting the modulus is not frozen: a node is a point where the phase is undefined and about which the current circulates, and the nodal set moves with the flow. **What fails at a node is the parametrisation and never the equation**: the equation is one complex number multiplied by a real operator, and it makes sense at $\Xi=0$ as well.
 
@@ -84,28 +84,28 @@ and the right-hand side is real, because the operator is real and $\Xi^{-1}=\Xi^
 
 ### The propagator is a pure phase
 
-**For a constant operator the solution is a phase and nothing else.** With $\hat\epsilon=h_t$ a fixed real number,
+**For a constant operator the solution is a phase and nothing else.** With $\hat\epsilon=2\pi E$ a fixed real number,
 
 $$
-\Xi(t')=e^{-i2\pi h_t t'}\,\Xi(0),
+\Xi(t')=e^{-i2\pi E t'}\,\Xi(0),
 \qquad
 \varrho(t')=\varrho(0),
 \qquad
-\theta_{\mathrm{pha}}(t')=\theta_{\mathrm{pha}}(0)-2\pi h_t t',
+\theta_{\mathrm{pha}}(t')=\theta_{\mathrm{pha}}(0)-2\pi E t',
 $$
 
-so the modulus is frozen, the angle runs at $-2\pi h_t$, and the propagator is a unit complex number.
+so the modulus is frozen, the angle runs at $-2\pi E$, and the propagator is a unit complex number.
 
-**The word of the propagator is therefore one factor.** Its amplitude is $1$ and its angle is $-2\pi h_t t'$, and there is no second entry to write. The element-valued article's boxed word for the propagator, a central phase times a rotor, with the scale frozen at $1$ and the rapidity at $0$, collapses here to the phase alone, and the collapse is not a loss of information: a rotor is what a field with a vector part is turned by, and this field has none.
+**The word of the propagator is therefore one factor.** Its amplitude is $1$ and its angle is $-2\pi E t'$, and there is no second entry to write. The element-valued article's boxed word for the propagator, a central phase times a rotor, with the scale frozen at $1$ and the rapidity at $0$, collapses here to the phase alone, and the collapse is not a loss of information: a rotor is what a field with a vector part is turned by, and this field has none.
 
-**The modulus is preserved because the operator is real.** $\lvert\Xi(t')\rvert^{2}=\lvert\Xi(0)\rvert^{2}$ follows from $\lvert e^{-i2\pi h_t t'}\rvert=1$, and the exponent is purely imaginary because $h_t$ is real. A complex $h_t$ would give decay, $\varrho(t')=e^{2\pi\mathrm{Im}(h_t)t'}\varrho(0)$, and that is the one place a non-real operator would show; the corpus takes $h_t$ real.
+**The modulus is preserved because the operator is real.** $\lvert\Xi(t')\rvert^{2}=\lvert\Xi(0)\rvert^{2}$ follows from $\lvert e^{-i2\pi E t'}\rvert=1$, and the exponent is purely imaginary because $E$ is real. A complex $E$ would give decay, $\varrho(t')=e^{2\pi\mathrm{Im}(E)t'}\varrho(0)$, and that is the one place a non-real operator would show; the corpus takes $E$ real.
 
 ### The one rate
 
 **The Hamiltonian supplies one number and the word has one frequency to spend on it.** The phase runs at
 
 $$
-\frac{d\theta_{\mathrm{pha}}}{dt'}=-2\pi h_t ,
+\frac{d\theta_{\mathrm{pha}}}{dt'}=-2\pi E ,
 $$
 
 and that is the whole of the time dependence in the constant setting. The element-valued writing had two rates, the mean of two eigenvalues and half their gap, because a Hermitian element with a vector part has two distinct eigenvalues and the gap drives a precession. A real number has one eigenvalue, the gap is zero, and the precession angle is zero with it. **The single rate is the energy**, and this is where the scalar case is simpler and not poorer.
@@ -120,7 +120,7 @@ so the phase's rate is $2\pi$ times the energy and the parenthesis of the displa
 
 ### What the word of the propagator does not say
 
-**It does not say that the flow is periodic.** It is periodic exactly when $h_t$ is rational in units of $1/t'$; otherwise the phase never returns and the field never repeats.
+**It does not say that the flow is periodic.** It is periodic exactly when $E$ is rational in units of $1/t'$; otherwise the phase never returns and the field never repeats.
 
 **It does not fix the field's amplitude.** The propagator's word is the same for every initial field; the amplitude is read from the initial datum and is then frozen.
 
@@ -216,7 +216,7 @@ and the circulation around any closed loop that encloses no node vanishes. The e
 
 **The word.** $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ with $\varrho>0$: two real functions, a bijection on the punctured plane, defined exactly off the nodal set. It has two factors and not four, because the field has no vector part to be boosted or turned.
 
-**The propagator.** In the constant setting $\Xi(t')=e^{-i2\pi h_t t'}\Xi(0)$: a pure phase, modulus frozen, angle running at $-2\pi h_t$. One rate, the energy, and no gap.
+**The propagator.** In the constant setting $\Xi(t')=e^{-i2\pi E t'}\Xi(0)$: a pure phase, modulus frozen, angle running at $-2\pi E$. One rate, the energy, and no gap.
 
 **The pair.** $\partial_{t'}S+\lvert\vec\nabla_\Phi S\rvert^{2}/2m+V+Q=0$ and $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\cdot(\varrho^{2}\vec\nabla_\Phi S/m)=0$, with $Q=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$: Madelung's pair, exact, and equivalent to the equation off the nodal set.
 
@@ -241,7 +241,7 @@ and the circulation around any closed loop that encloses no node vanishes. The e
 | $m$, $V$ | Mass and real potential |
 | $\Delta_\Phi$ | Spatial Laplacian, $\sum_{k}\partial^{2}_{r_k}$ |
 | $\hbar=1/(2\pi)$ | The corpus setting at $h=1$ |
-| $h_t$ | The operator in the constant setting: a fixed real number |
+| $E$ | the energy, a fixed real number in the constant setting; the operator is $2\pi E$ |
 | $Q=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$ | The quantum potential |
 | $E=k^{2}/(8\pi^{2}m)+V$ | The energy of a plane wave of wave number $k$ |
 

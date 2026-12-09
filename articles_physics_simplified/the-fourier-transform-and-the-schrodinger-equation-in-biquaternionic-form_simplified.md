@@ -3,56 +3,64 @@
 ----> <a href="../articles_physics/the-fourier-transform-and-the-schrodinger-equation-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. With $h=1$ the energy is a frequency, $\hbar=1/(2\pi)$, and the constant-setting operator is $2\pi E$.
 
-**Claim.** The Fourier transform of the constant-setting equation replaces the operator $i\frac{1}{2\pi}\partial_{t'}-\tilde H_\Psi$ by the element $f_{\mathrm{frq}}e_t-\tilde H_\Psi$, which is an element of the algebra and not a number — so its determinant is a perfect square with only two invariants, its zero set is real exactly when $\tilde H_\Psi$ is Hermitian, and a first-order equation has two isolated zeros where a second-order one has a shell.
+**Claim.** The transform of the constant-setting equation replaces the operator $i\partial_{t'}-2\pi E$ by the number $2\pi(f_{\mathrm{frq}}-E)$, with $f_{\mathrm{frq}}=\omega/(2\pi)$. The symbol is a number and not an array, its zero set is one point at $\omega=2\pi E$, the zero is real because the operator is real, and the frequency symmetry is a reflection about $E$ rather than about zero.
 
-**Symbols:** $\tilde\Xi$ the field; $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ the constant Hermitian Hamiltonian; $h_t$ its mean; $\lvert\vec h_\Psi\rvert$ its gap; $\omega$ the frequency; $f_{\mathrm{frq}}$ the frequency with $f_{\mathrm{frq}}$ the energy; $\tilde{Ξ}_{\mathrm{fop}}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\tilde\Xi(t')$; $\sigma(\omega)=f_{\mathrm{frq}}e_t-\tilde H_\Psi$ the symbol; $\tilde Z$ a root of $-e_t$; $\nu_m$ the mass frequency; $h_\perp^{2}=h_x^{2}+h_y^{2}$.
+**Symbols:** $\Xi$ the field, one complex number at each point; $E$ the energy, a real constant in the constant setting; $\omega$ the angular frequency; $f_{\mathrm{frq}}=\omega/(2\pi)$ the frequency, $f_{\mathrm{frq}}=\omega\hbar$ at $\hbar=1/(2\pi)$; $\sigma(\omega)=2\pi(f_{\mathrm{frq}}-E)$ the symbol; $R=\sigma^{-1}$ the frequency-space propagator; $\vec w$ a real vector part, used only in the excluded element-valued case.
 
 ## The Load-Bearing Ideas
 
-### 1. The symbol is an element, and the determinant is a perfect square
+### 1. The symbol is a number, and one condition exhausts it
 
-With $\partial_{t'}\mapsto-i\omega$, the transform of $i\frac{1}{2\pi}\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ is $(f_{\mathrm{frq}}e_t-\tilde H_\Psi)\tilde{Ξ}_{\mathrm{fop}}(\omega)=0$, and the bracket is the symbol. In the scalar theory the symbol multiplies and commutes, so one scalar function of $\omega$ serves all coefficients; here it acts by left multiplication on a four-dimensional complex space, so the four coefficients are coupled and the determinant is a perfect square. The reason is that the array is a tensor product on a four-dimensional carrier, and it would be a different power on a carrier of another dimension. Diagonalising the array is not an operation of the algebra: the change of basis mixes $e_t$ with $\vec e_\imath$ and is not multiplication by an element. Two invariants carry the whole spectrum, because a change of basis preserves trace and determinant: the trace fixes the mean $(f_{\mathrm{frq}}-h_t)$ and the determinant fixes the gap $\lvert\vec h_\Psi\rvert$. The position-space reading matches: the phase runs at the mean and the rotor at the gap.
+With $\partial_{t'}\mapsto-i\omega$, the transform of $i\partial_{t'}\Xi=2\pi E\Xi$ is
 
-### 2. Centrality is what makes the zero set real
+$$
+2\pi\big(f_{\mathrm{frq}}-E\big)\Xi_{\mathrm{fop}}(\omega)=0,\qquad \Xi_{\mathrm{fop}}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\Xi(t'),
+$$
 
-$L_{\tilde H}$ is self-adjoint for the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$ exactly when $\tilde H^{*}=\tilde H$, since $\langle L_{\tilde H}X,Y\rangle=\mathrm{Sc}((\tilde HX)^{*}Y)=\mathrm{Sc}(X^{*}\tilde H^{*}Y)=\langle X,L_{\tilde H}Y\rangle$ and the middle step uses the hypothesis and nothing else; a self-adjoint array has real eigenvalues. So for every Hermitian Hamiltonian the two numbers are real and the zero set is two points of the real axis — the reality of the spectrum is the centrality of the unit, stated as an operator property. Verified over one hundred draws, with $h_t$ and $\vec h_\Psi$ real and the array built from the coefficient basis: every eigenvalue real to $3.1\times10^{-16}$, every sorted list matching $\{h_t-\lvert\vec h_\Psi\rvert,h_t+\lvert\vec h_\Psi\rvert\}$. Centrality does not make the symbol scalar: the vector part survives as the gap, so a Hermitian Hamiltonian with $\vec h_\Psi\ne0$ has two distinct frequencies.
+so the bracket is the symbol and it is a complex number. The count is one condition on one unknown, and no condition is left over to be a shell. **There is no determinant here, and the reason is that a number has no eigenvalues to spread into one.**
 
-### 3. A non-central root gives a Hermitian pencil with complex zeros
+### 2. The zero is real for free
 
-Replacing $i$ by $\tilde Z$ with $\tilde Z^{2}=-e_t$ sends the symbol to $\sigma_{\tilde Z}(\omega)=f_{\mathrm{frq}}(-i\tilde Z)-\tilde H_\Psi$; $-i\tilde Z$ is Hermitian and every root of $-e_t$ is anti-Hermitian, so the symbol is a Hermitian pencil of two Hermitian arrays. But a Hermitian pencil with an indefinite mass term has complex zeros: self-adjointness of each term does not make the zeros real, definiteness does. For $\tilde Z=\vec e_z$, $\det\sigma_{\vec e_z}(\omega)=(h_t^{2}-(f_{\mathrm{frq}}+h_z)^{2}-h_\perp^{2})^{2}$ with $h_\perp^{2}=h_x^{2}+h_y^{2}$, verified over one hundred draws to $1.4\times10^{-14}$; the zeros are $f_{\mathrm{frq}}=-h_z\pm\sqrt{h_t^{2}-h_\perp^{2}}$, real exactly on the cone $h_t^{2}\ge h_x^{2}+h_y^{2}$. Over one hundred draws all four roots were real in $32$ draws for $\vec e_z$, $30$ for $\vec e_x$ and $37$ for $(\vec e_x+\vec e_z)/\sqrt2$, and for $\vec e_z$ the cone condition held in exactly the same $32$. So reality is a cone and not a theorem: for the central unit the cone is everything, for a quaternion root it is a proper subset depending on the root's axis.
+The symbol is real when $E$ is real, so its zero is real. This is not a theorem about a cone but a property of a real number: the operator is real, the coefficient is real, the zero is real. **For a complex $E$ the zero leaves the real axis at $\omega=2\pi E$ with $\mathrm{Im}\,E\neq0$, and that is decay or growth.**
 
-### 4. The zero set is two points, not a shell, and it is even about the mean
+### 3. The zero set is one point, not a shell
 
-A first-order equation has no dispersion surface: the symbol depends on $\omega$ alone, because the constant setting carries no spatial derivative, so its zero set is a subset of the real line. The Klein–Gordon symbol is $\nu_t'^{2}-\nu_\Phi^{2}-\nu_m^{2}$ with $2\pi\nu_t'=\omega$ and its zero set is a two-sheeted hyperboloid; the first-order equation's dispersion relation defines the frequency rather than constraining the field. The count agrees: the symbol is one element times one number, four complex conditions on four complex unknowns, so a fifth condition would have nothing to be.
+A first-order equation carries no spatial derivative in the constant setting, so the symbol depends on $\omega$ alone and its zero set is a subset of the real line. The Klein–Gordon symbol is $\nu_t'^{2}-\nu_\Phi^{2}-\nu_m^{2}$ with $2\pi\nu_t'=\omega$, and its zero set is a two-sheeted hyperboloid. **The first-order equation's dispersion relation defines the frequency; it constrains nothing.** That is why it has one point where the second-order equation has a surface.
+
+### 4. The symmetry is a reflection about the energy
+
+$\sigma(2E-f_{\mathrm{frq}})=-\sigma(f_{\mathrm{frq}})$, so the zero set is invariant under $\omega\mapsto4\pi E-\omega$ and the symbol is odd about $E$ and not about zero. With $E=0.4$ the zero is at $f_{\mathrm{frq}}=0.4$; at $f_{\mathrm{frq}}=0.6$ the symbol is $0.4\pi$ and at $f_{\mathrm{frq}}=0.2$ it is $-0.4\pi$. **The modulus is even about $E$ and the sign flips.**
 
 | Equation | Order in time | Symbol's $\omega$-dependence | Symmetry of the zero set | Partner of a mode at $\omega$ |
 | --- | --- | --- | --- | --- |
-| Schrödinger | first | affine | $\omega\mapsto4\pi h_t-\omega$ | $4\pi h_t-\omega$ |
+| Schrödinger | first | affine | $\omega\mapsto4\pi E-\omega$ | $4\pi E-\omega$ |
 | Klein–Gordon | second | quadratic | $\omega\mapsto-\omega$ | $-\omega$ |
 | Dirac | second | quadratic through the norm | $\omega\mapsto-\omega$ | $-\omega$ |
 
-The determinant is a quadratic in $(f_{\mathrm{frq}}-h_t)^{2}$, so it is even about $\omega=2\pi h_t$ and not about zero, and the symmetry is exact for every Hermitian $\tilde H_\Psi$. With $h_t=0.4$, $\lvert\vec h_\Psi\rvert=0.616441$ and the frequency in units of $\nu_m$, the zeros are at $\omega=-1.3599$ and $\omega=6.3865$; at $\omega=1.2$ the determinant is $0.1131$ and at $\omega=-1.2$ it is $0.0009$. The table is not a statement that negative-frequency solutions of the second-order equations are particles; it is about zero sets. It explains why the Schrödinger equation has no pair creation: the mirror of a solution is not a solution of the same equation unless $\omega$ maps to itself; when $h_t=0$ the symmetry does become $\omega\mapsto-\omega$, the closest the first-order case comes to the second-order one.
+**What the table explains.** The Schrödinger equation has no pair creation, and the reason is one line: the mirror of a solution is a solution of the same equation, but the mirror is $\omega\mapsto4\pi E-\omega$ and not $\omega\mapsto-\omega$. **There is no charge-conjugation symmetry because there is no second time derivative to supply one.** When $E=0$ the symmetry does become $\omega\mapsto-\omega$, the closest the first-order case comes to the second-order one.
 
-### 5. The count of poles, and what the transform does not do
+### 5. The propagator, and what the element-valued writing had
 
-The determinant's zero is double because each eigenvalue is doubly degenerate, but the resolvent $\sigma^{-1}$ has simple poles: for scalar $\vec h_\Psi=0$ there is one distinct zero with multiplicity $4$ and rank $0$ at the zero, the null space being the whole carrier; for general Hermitian $\tilde H_\Psi$ there are two distinct zeros with multiplicity $2$ each and rank $2$ at a zero; the off-shell rank is $4$, which is the statement that the free propagator exists. The transform does not leave the algebra or the sector: every transform acts on a $\mathbb{B}$-valued function and returns one. The symbol is not the spectrum of the operator setting: with $\tilde H_\Psi=He_t$ and $H=-\frac{1}{4\pi^{2}}\Delta_\Phi/(2m)+V$ the frequency-space object is a convolution, and a symbol exists only for constant coefficients. The article does not re-derive the solution: the flow, its $*$-unitarity and its two rates are the parent's, and what is added is the shape of the zero set and the rank of the symbol.
+The propagator is $R=\sigma^{-1}=1/\bigl(2\pi(f_{\mathrm{frq}}-E)\bigr)$: one simple pole at $f_{\mathrm{frq}}=E$ with residue $1/(2\pi)$, and the pole's real part is the energy.
+
+**What the element-valued writing had, and why none of it survives.** There the symbol was a $4\times4$ array acting by left multiplication, its determinant a perfect square, its spectrum two eigenvalues with double degeneracy, its zero set two points even about a mean, and for a non-central root a cone $E^{2}\ge w_x^{2}+w_y^{2}$ of real zeros. **Every one of those numbers was the carrier's dimension**: a four-dimensional carrier has a determinant, a squared one has two eigenvalues, and an indefinite mass term has a cone. The scalar equation has a one-dimensional carrier, so it has one number, one zero and no cone. **The passage from a selection problem to a definition is the whole of what the migration did.**
 
 ## Five-Sentence Summary
 
-1. The transform turns the operator into the element $f_{\mathrm{frq}}e_t-\tilde H_\Psi$, whose determinant is a perfect square fixed by mean and gap.
-2. Hermiticity of the Hamiltonian makes the symbol self-adjoint, and hence makes the zeros real.
-3. A non-central root yields a Hermitian pencil whose zeros are real only on a cone.
-4. The zero set is two points on the real line, even about $h_t$ rather than about zero.
-5. The resolvent has one double pole for a scalar Hamiltonian and two simple poles otherwise, with rank $4$ off shell.
+1. The transform turns the operator $i\partial_{t'}-2\pi E$ into the number $2\pi(f_{\mathrm{frq}}-E)$, and the number is the symbol.
+2. One condition on one unknown, so there is no determinant and nothing to be a shell.
+3. The zero is real because the operator is real, and it is a single point at $\omega=2\pi E$.
+4. The symmetry is a reflection about $E$ rather than about zero, which is the absence of the antiparticle read on the symbol.
+5. The old determinant, its two eigenvalues and its cone were the dimension of a carrier this equation does not have.
 
 ## One-Sentence Version
 
-The biquaternionic Fourier symbol is an element whose four-dimensional determinant is a perfect square vanishing at two real points exactly when the Hamiltonian is Hermitian.
+The transform of the scalar Schrödinger equation replaces one differential operator by one number, whose single real zero at $\omega=2\pi E$ and affine symmetry about $E$ are the whole of the spectrum and the whole of the absence of pair creation.
 
 ## What This Simplification Omits
 
-- The conventions list; the discussion of the parent's theorem restated in frequency space; the open questions; the limits section's detail on non-Hermitian coefficients; the notation table and further reading.
+- The element-valued pencil $\sigma_{Z_{\mathrm{nc}}}=f_{\mathrm{frq}}(-iZ_{\mathrm{nc}})-H_{\mathrm{nc}}$ and its cone count; the finite-difference residual check; the rank table; the limits and open questions; the notation table and further reading.
 
-Kept: the claim; the symbol list; the element-versus-number reading; the self-adjointness proof with its $3.1\times10^{-16}$ verification; the non-central cone with the $1.4\times10^{-14}$ check and the $32$/$30$/$37$ counts; the symmetry table with the numerical example; and the pole counts.
+Kept: the claim; the symbol list; the transform and the count; the reality of the zero; the point-versus-shell contrast; the reflection table with the numbers; the propagator and residue; and the ledger of what the retired carrier supplied.

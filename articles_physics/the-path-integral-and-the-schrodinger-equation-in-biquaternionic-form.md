@@ -20,7 +20,7 @@ This article sums $\exp(2\pi iS)$ over field configurations, computes the genera
 
 **No new prediction, no new solution, no new particle.** The functional integral is the standard one of a non-relativistic scalar field, and the corpus's letters make one thing visible that the standard notation hides: the power of the determinant is the order in time, and it is read off the action without an argument about measures.
 
-**The two settings are kept apart.** In the constant setting the operator is a fixed real number $h_t$; in the operator setting it is the parenthesis of the display. Every closed-form kernel below is a kernel of the operator setting, and no result is transferred from one setting to the other. The constant setting is treated once, in §*The Kernel and Its Centrality*, because its kernel is a pure phase.
+**The two settings are kept apart.** In the constant setting the operator is a fixed real number $2\pi E$; in the operator setting it is the parenthesis of the display. Every closed-form kernel below is a kernel of the operator setting, and no result is transferred from one setting to the other. The constant setting is treated once, in §*The Kernel and Its Centrality*, because its kernel is a pure phase.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre, and the field is central, $\Xi=\Xi\,e_t$ with $\Xi$ a complex number. The asterisk is the complex conjugate on the centre, and $\mathrm{Sc}$ is the coefficient of $e_t$, so $\mathrm{Sc}(\Xi e_t)=\Xi$. The variable is $r'_t=t'$, and $\hbar=1/(2\pi)$. The density is $\rho=\lvert\Xi\rvert^{2}$, and the parent's $2\,\mathrm{Sc}(\Xi^{\star}\Xi)$ is this, the count of the eight real components having been the element-valued convention and not a factor. The step variables are lengths along $r'_t$, and $\mathrm{Lag}$ is the Lagrangian per unit $r'_t$.
 
@@ -107,7 +107,7 @@ $$
 
 **The kernel is central because the operator is real, and here the reason is the shortest one.** A complex number is central in $\mathbb{B}$ by definition, so the kernel commutes with everything and the flow is multiplication by a number at each point. In the element-valued writing the same statement needed an argument about the Hamiltonian's being central and about the state module's factor being a spectator; with a scalar field there is no module factor and no argument.
 
-**The constant setting is the case where the kernel is a pure phase.** For a fixed real $h_t$ the evolution operator is $e^{-i2\pi h_t r'_t}$, of modulus $1$, and the kernel is that number. The element-valued article's rotor, which rode along with a central scalar kernel, has no counterpart here: a field without a vector part is not turned.
+**The constant setting is the case where the kernel is a pure phase.** For a fixed real $E$ the evolution operator is $e^{-i2\pi E r'_t}$, of modulus $1$, and the kernel is that number. The element-valued article's rotor, which rode along with a central scalar kernel, has no counterpart here: a field without a vector part is not turned.
 
 **The free kernel, exactly.** For $H=-\frac{1}{4\pi m}\Delta_\Phi$ the kernel is the free propagator,
 

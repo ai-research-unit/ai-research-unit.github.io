@@ -3,58 +3,75 @@
 ----> <a href="../articles_physics/the-schrodinger-equation-in-biquaternionic-polar-variables.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. With $h=1$ the energy is a frequency and $\hbar=1/(2\pi)$.
 
-**Claim.** Substituting the polar word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ into $i\frac{1}{2\pi}\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ turns the equation into four brackets equated to the conjugated Hamiltonian, and the propagator's own word has only two running parameters — so the field's scale and rapidity are constants of the motion, its phase runs at the mean of the two eigenvalues and every direction it carries runs at their gap.
+**Claim.** Substituting the polar form $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ of one complex number into $i\,\partial_{r'_t}\Xi=\hat\epsilon\,\Xi$ turns the equation into two real brackets equated to the conjugated operator, and in the constant setting the propagator is a pure phase whose rate is the energy. The field has one amplitude, one phase, one rate, and an exact Madelung pair follows from the same substitution with nothing dropped.
 
-**Symbols:** $\varrho>0$ the scale; $\theta_{\mathrm{pha}}$ the phase; $\theta_{\mathrm{rpd}}$ the rapidity; $\vec u_{\mathrm b}$ the boost axis; $\theta_{\mathrm{axr}}$ the rotor's angle; $\vec u_{\mathrm r}$ the rotor's axis; $\tilde U_{\Psi,\mathrm b}=\exp(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})$; $\tilde u_{\mathrm r}=\exp(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$; $\tilde H_\Psi=h_te_t+i\vec h_\Psi$; $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$; $\tilde Q$ the propagator; $S$ the action variable; $Q$ the quantum potential; $\nu_m$ the mass frequency.
+**Symbols:** $\varrho>0$ the amplitude; $\theta_{\mathrm{pha}}$ the phase; $S=\theta_{\mathrm{pha}}/(2\pi)$ the action variable; $\hat\epsilon$ the real operator, $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ in the operator setting and $2\pi E$ in the constant setting; $E$ the energy, a real constant; $V$ the real potential; $m$ the mass; $Q$ the quantum potential; $\vec j$ the current; $\nu_m$ the mass frequency.
 
 ## The Load-Bearing Ideas
 
-### 1. The equation in polar variables is four brackets, exactly
+### 1. The equation in polar variables is two brackets, exactly
 
-Differentiating the word once gives $\partial_{t'}\tilde\Xi=\tilde\Xi[\frac12\partial_{t'}\ln\varrho^{2}+i\partial_{t'}\theta_{\mathrm{pha}}+\tilde u_{\mathrm r}^{-1}(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{t'}\tilde U_{\Psi,\mathrm b})\tilde u_{\mathrm r}+\tilde u_{\mathrm r}^{-1}\partial_{t'}\tilde u_{\mathrm r}]$, so the equation becomes $i\frac{1}{2\pi}$ times that bracket equals $\tilde\Xi^{-1}\tilde H_\Psi\tilde\Xi$. The four brackets are a real scale term, a central imaginary phase term, a Hermitian boost connection and a real-vector rotor connection, and the right-hand side is the Hamiltonian conjugated by the field: the identity is exact and no term is dropped. On a central field the third and fourth brackets vanish and the first two remain; on a general field all four are present.
+Differentiating the form once gives $\partial_{r'_t}\Xi=\Xi\left(\partial_{r'_t}\ln\varrho+i\,\partial_{r'_t}\theta_{\mathrm{pha}}\right)$, so the equation becomes
 
-### 2. The propagator's word: two parameters frozen, six moving
+$$
+i\left(\partial_{r'_t}\ln\varrho+i\,\partial_{r'_t}\theta_{\mathrm{pha}}\right)=\Xi^{-1}\hat\epsilon\,\Xi ,
+$$
 
-Since the scalar and vector parts commute, $\tilde Q(t')=\exp(-i2\pi \tilde H_\Psi t')=\exp(-i2\pi h_tt')(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi)$ with $\theta=2\pi \lvert\vec h_\Psi\rvert t'$; the constant is $\frac{1}{2\pi}$ alone because the variable is the time $t'$ and not the material length $t'$. Its word is:
+and the right-hand side is real because the operator is real. **One bracket is real and one is imaginary**: the first fixes the rate of the amplitude and the second the rate of the phase. The element-valued writing had four brackets, and the two it had besides these were a boost connection and a rotor connection, which a field with no vector part does not carry. There is no third bracket because there is nothing else in the field.
 
-| Parameter | Value in the propagator's word |
-| --- | --- |
-| scale $\varrho_Q$ | $1$ |
-| rapidity $\theta_{\mathrm{rpd},Q}$ | $0$ |
-| boost $\tilde U_{\Psi,\mathrm b,Q}$ | $e_t$ |
-| phase $\theta_{\mathrm{pha},Q}$ | $-2\pi h_tt'$ |
-| rotor angle $\theta_{\mathrm{axr},Q}$ | $4\pi\lvert\vec h_\Psi\rvert t'$ |
+### 2. The propagator is one phase and one rate
 
-The factor of two is the word's and not the parent's: the parent's quaternion is a rotation through $2\theta$ about $\vec u_\Psi$, so its rotor angle is twice $\theta$, and the half-angle runs at half the gap. Left multiplication gives $\tilde Q\tilde\Xi=\varrho\,e^{i(\theta_{\mathrm{pha}}+\theta_{\mathrm{pha},Q})}(\tilde u_Q\tilde U_{\Psi,\mathrm b}\tilde u_Q^{\natural})(\tilde u_Q\tilde u_{\mathrm r})$, and the rotor does not pass through the boost, since a real rotor and a Hermitian boost commute only when their axes are parallel or one vanishes. Hence $\varrho$ is constant and $\theta_{\mathrm{rpd}}$ is constant — conjugation preserves the $e_t$ coefficient — but the boost's axis is not: $\frac{d\vec u_{\mathrm b}}{dt'}=4\pi\vec h_\Psi\times\vec u_{\mathrm b}$, and the rotor is carried by left multiplication, $\tilde u_{\mathrm r}(t')=\tilde u_Q(t')\tilde u_{\mathrm r}(0)$. Two of the eight parameters are frozen and six move: the scale and rapidity stay, the phase, both angles and both axes move.
+**For a constant operator $\hat\epsilon=2\pi E$ the solution is a phase and nothing else.**
 
-### 3. The two rates are the mean and the gap, and there are no others
+$$
+\Xi(t')=e^{-i2\pi E t'}\,\Xi(0),\qquad \varrho(t')=\varrho(0),\qquad \theta_{\mathrm{pha}}(t')=\theta_{\mathrm{pha}}(0)-2\pi E t'.
+$$
 
-The symbol's eigenvalues are $h_t-\lvert\vec h_\Psi\rvert$ and $h_t+\lvert\vec h_\Psi\rvert$, each twice; the phase advances at minus the mean, $\frac{d\theta_{\mathrm{pha}}}{dt'}=-2\pi h_t$. Every carried direction obeys $\frac{d\vec u_s}{dt'}=4\pi\vec h_\Psi\times\vec u_s$: angular velocity $2\lvert\vec h_\Psi\rvert2\pi $, the gap and not half of it, because a direction turns at twice the half-angle; in the word's own parameter the half-angle runs at half the gap. So the Hamiltonian supplies two numbers, mean and gap, and the word has exactly two frequencies to spend them on. At $\theta=\pi$, that is $\lvert\vec h_\Psi\rvert t'=\frac{1}{2}$, the rotor is $-e_t$ and $\tilde\Xi(t')=-\exp(-i2\pi h_tt')\tilde\Xi(0)$: the field returns to minus itself up to the central phase, the sign from the rotor and the phase from the centre. Not said: the flow need not be periodic — only when $h_t/\lvert\vec h_\Psi\rvert$ is rational — and the propagator's word does not fix the field's own rotor.
+The amplitude is frozen, the phase runs at $-2\pi E$, and the propagator is a unit complex number. **That one rate is the whole of the time dependence**, and it is the energy: a real operator has one eigenvalue, so there is no gap to drive a second rate.
 
-### 4. The central field: the exact Madelung pair
+### 3. The energy is read off the phase, and it is a definition
 
-For $\tilde\Xi=\Xi_te_t$ the word degenerates, $\varrho=\lvert\Xi_t\rvert$, $\tilde U_{\Psi,\mathrm b}=e_t$, $\tilde u_{\mathrm r}=\varepsilon e_t$ with $\varepsilon=\pm1$, where $\varrho e^{i\theta_{\mathrm{pha}}}$ is the principal square root of $N=\Xi_t^{2}$ and $\varepsilon$ its branch, so the half-turn branch is carried by the sign and not by a free angle. The class is not invariant under a general Hamiltonian: if $\vec h_\Psi\ne0$ then $\tilde H_\Psi\tilde\Xi$ has a vector part and a central field leaves the centre at once; invariance holds exactly when the Hamiltonian is central. The word's two real functions satisfy an exact pair, $\frac{\partial S}{\partial t'}+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V+Q=0$ and $\frac{\partial\varrho^{2}}{\partial t'}+\vec\nabla_\Phi\cdot(\varrho^{2}\frac{\vec\nabla_\Phi S}{m})=0$, with $Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$ — a Hamilton–Jacobi equation with one extra term and a continuity equation, neither an approximation, and the second derivative in $Q$ is spatial because the temporal one never enters. The current is $\vec j=\varrho^{2}\frac{\vec\nabla_\Phi S}{m}=\rho_{\mathrm{num}}\vec v$ with $\rho_{\mathrm{num}}=\varrho^{2}$; the flow is irrotational, $\vec\nabla_\Phi\times\vec v=0$, and the circulation vanishes around any loop not enclosing a node. There is no mass shell: a first-order equation has no second time derivative to constrain, so the dispersion relation defines the frequency instead of restricting the field, and the exact pair replaces the shell.
+For a plane wave $\Xi=\Xi_{0}e^{i(\vec k\cdot\vec r-\omega t')}$ the operator setting gives $\omega=2\pi\left(\frac{k^{2}}{8\pi^{2}m}+V\right)=2\pi E$. **The relation defines the frequency; it does not constrain the field**, which is the difference between a first-order equation and a mass shell.
 
-### 5. What the polar word adds and does not add
+### 4. The central field gives the exact Madelung pair
 
-It adds coordinates, not predictions: the flow becomes a statement about two numbers and their two rates. It settles the domain: the word exists exactly on the invertibles, which are generic, and the flow preserves them; the excluded set is the cone, a real set of measure zero, and not the nodal set. The frozen parameters are the statement of unitarity: of the propagator's four factors the scale and the boost are frozen, and the two that remain are the two a unitary element can carry when the Hamiltonian is fixed.
+Put $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ with $S=\theta_{\mathrm{pha}}/(2\pi)$ and separate real and imaginary parts:
+
+$$
+\frac{\partial S}{\partial t'}+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V+Q=0,\qquad
+\frac{\partial \varrho^{2}}{\partial t'}+\vec\nabla_\Phi\cdot\Bigl(\varrho^{2}\frac{\vec\nabla_\Phi S}{m}\Bigr)=0,
+\qquad Q=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi \varrho}{\varrho}.
+$$
+
+The first is a Hamilton–Jacobi equation with one extra term, the second a continuity equation for $\rho=\varrho^{2}$, and **neither is an approximation**: no small parameter is expanded and the only place the pair fails is the nodal set, where $\varrho$ vanishes and $Q$ is undefined. The second derivative in $Q$ is spatial and not temporal because the equation is first order in time and second order in space, which is a fact about the equation and not a choice of notation.
+
+### 5. The current, the irrotational flow, and what is absent
+
+$$
+\rho=\lvert\Xi\rvert^{2}=\varrho^{2},\qquad
+\vec j=\frac{1}{4\pi m\,i}\left(\Xi^{\star}\vec\nabla_\Phi\Xi-\Xi\,\vec\nabla_\Phi\Xi^{\star}\right)=\varrho^{2}\frac{\vec\nabla_\Phi S}{m}=\rho\,\vec v ,
+\qquad
+\frac{\partial\rho}{\partial t'}+\vec\nabla_\Phi\cdot\vec j=0 .
+$$
+
+The flow is irrotational, $\vec\nabla_\Phi\times\vec v=0$, and the circulation vanishes around any loop not enclosing a node. **There is no spin density and no spin current**: the field is a scalar, the only bilinear available is $\lvert\Xi\rvert^{2}$, and a multiplying scalar carries no direction. The absence is a statement about the field and not a defect of the writing.
 
 ## Five-Sentence Summary
 
-1. One differentiation puts the polar word into the equation as four brackets equated to the conjugated Hamiltonian, exactly and with nothing dropped.
-2. The propagator's word freezes the scale at $1$ and the rapidity at $0$, leaving the phase and the rotor's angle to run.
-3. The field's scale and rapidity are therefore constants of the motion, its boost's axis precesses, and its rotor is carried by left multiplication.
-4. The phase runs at the mean $-2\pi h_t$ and every carried direction at the gap $4\pi\lvert\vec h_\Psi\rvert$.
-5. On a central field the same word gives the exact Madelung pair with quantum potential $Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$ and no mass shell.
+1. One differentiation puts the polar form into the equation as two brackets, a real amplitude rate and an imaginary phase rate, exactly and with nothing dropped.
+2. In the constant setting the propagator is a pure phase $e^{-i2\pi Et'}$: the amplitude is frozen and the energy is the one rate.
+3. The plane-wave frequency is $2\pi E$, so the dispersion relation defines the frequency rather than constraining the field.
+4. The operator setting gives the exact Madelung pair, a quantum Hamilton–Jacobi equation and a continuity equation, with a spatial quantum potential $Q=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi\varrho}{\varrho}$.
+5. The current is $\varrho^{2}\vec\nabla_\Phi S/m$, the flow is irrotational, and a scalar field carries no spin density to be conserved.
 
 ## One-Sentence Version
 
-In polar variables the Schrödinger equation is four brackets, two of which the propagator freezes, and the two that run are the mean phase rate and the gap angular velocity.
+In polar variables the scalar Schrödinger equation is one real and one imaginary bracket, its propagator is a single phase running at the energy, and the same substitution gives the exact Madelung pair with no spin current.
 
 ## What This Simplification Omits
 
-- The introduction's room-by-room roadmap; the detailed differentiation of each factor; the domain discussion; the current's probability reading; the discussion of why the word is not a carrier; the open questions; the notation table and further reading.
+- The room-by-room roadmap; the differentiation of each factor in the element-valued word; the domain discussion of the invertibles; the Gaussian-packet numerical check; the periodicity and node discussion; the open questions; the notation table and further reading.
 
-Kept: the claim; the symbol list; the four brackets; the propagator's word with its table; the constants of motion and the precessing axis; the two rates and the half turn; the central-field pair, current and irrotationality; and the added/settled ledger.
+Kept: the claim; the symbol list; the two brackets; the propagator's phase and its one rate; the plane-wave reading; the exact pair with the quantum potential; the current and its irrotationality; and the absence of a spin current.

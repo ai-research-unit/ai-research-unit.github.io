@@ -46,15 +46,15 @@ $$
 
 ## The Operator Is Real, and That Is Not a Restriction
 
-**A non-central Hermitian element does not act on a scalar field, it destroys it.** Let an operator be Hermitian with scalar part $h_t$ and vector part $\vec h\neq0$, and let $\Xi$ be central. Then
+**A non-central Hermitian element does not act on a scalar field, it destroys it.** Let the operator be $\tilde H=E\,e_t+i\vec w$, Hermitian with $E\in\mathbb{R}$ and $\vec w\in\mathbb{R}^{3}$ a nonzero real vector, and let $\Xi$ be central. Then
 
 $$
-\left(h_t\,e_t+\vec h\right)\Xi=h_t\,\Xi\,e_t+\Xi\,\vec h ,
+\left(E\,e_t+i\vec w\right)\Xi=E\,\Xi\,e_t+i\,\Xi\,\vec w ,
 $$
 
-whose vector part is $\Xi\vec h$, nonzero whenever the field is. So a Hermitian operator with a vector part maps the centre into its complement: it has no eigenvector in the centre and defines no scalar dynamics. The check is immediate on the operator $\vec e_x$ and the field $\Xi=\Xi_t e_t$, where the product is $\Xi_t\vec e_x$, a pure vector.
+whose vector part is $i\,\Xi\vec w$, nonzero whenever the field is and $\vec w\neq0$. So a Hermitian operator with a vector part maps the centre into its complement: it has no eigenvector in the centre and defines no scalar dynamics. The check is immediate on the operator $\vec e_x$ and the field $\Xi=\Xi_t e_t$, where the product is $\Xi_t\vec e_x$, a pure vector.
 
-**Therefore the Hamiltonian of a spin-zero system is real, and there are two cases.** Either it is a real number, $h_t\in\mathbb{R}$, and the equation is an ordinary differential equation in $r'_t$ for a finite-dimensional system; or it is the real differential operator $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ of the display, and the equation is the wave equation of a scalar field. In both cases the operator lies in the centre, and the difference between them is the difference between a number and a differential operator and nothing else.
+**Therefore the Hamiltonian of a spin-zero system is real, and there are two cases.** Either it is a real number, $E\in\mathbb{R}$, and the equation is an ordinary differential equation in $r'_t$ for a finite-dimensional system; or it is the real differential operator $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ of the display, and the equation is the wave equation of a scalar field. In both cases the operator lies in the centre, and the difference between them is the difference between a number and a differential operator and nothing else.
 
 **This corrects the old argument about the carrier.** The element-valued writing justified the carrier $\mathbb{B}$ by closure: the field is multiplied on the left by every Hermitian element, because the Hamiltonian is arbitrary. A spin-zero Hamiltonian is not arbitrary in that way. It is real, so the field is multiplied by a real number or differentiated by a real operator, and the centre is closed under both. Closure under all of $\mathbb{B}$ is the carrier condition for a field that carries a vector part, which is the two-component case, and not for this one.
 
@@ -82,7 +82,7 @@ $$
 
 on a plane wave of wave number $k$. The energy is one real rescaling away from the parenthesis, and the rescaling is the same $2\pi$ that $\hbar^{-1}$ supplies.
 
-**The constant case is a phase and only a phase.** If the operator is $2\pi h_t$ with $h_t$ a real number, the equation is $i\,\partial_{r'_t}\Xi=2\pi h_t\Xi$ and the solution is $\Xi(r'_t)=\Xi(0)\,e^{-2\pi i h_t r'_t}$, of constant modulus and rotating phase. The number $h_t$ is the energy, and the $2\pi$ is the same $\hbar^{-1}$ that multiplies the potential in the display. There is no second angle, no rotor and no axis, because there is nothing for a rotor to turn.
+**The constant case is a phase and only a phase.** If the operator is $2\pi E$ with $E$ a real number, the equation is $i\,\partial_{r'_t}\Xi=2\pi E\,\Xi$ and the solution is $\Xi(r'_t)=\Xi(0)\,e^{-2\pi i E r'_t}$, of constant modulus and rotating phase. The number $E$ is the energy, and the $2\pi$ is the same $\hbar^{-1}$ that multiplies the potential in the display: with $h=1$ the energy is a frequency, $E=\nu$, and $2\pi E$ is the angular frequency. There is no second angle, no rotor and no axis, because there is nothing for a rotor to turn.
 
 ## The Unit Is the Central Root
 
@@ -103,12 +103,12 @@ and the two signs differ by the direction of the phase.
 **The rotor solution needs a vector part in the operator, and a scalar field cannot carry one.** The element-valued writing had the solution
 
 $$
-Q(r'_t)=\exp\!\left(-2\pi i\left(h_t\,e_t+\vec h\right)r'_t\right)=\exp(-i\theta_{\mathrm{evo}})\left(\cos\theta\,e_t+\sin\theta\,\vec u\right),
+Q(r'_t)=\exp\!\left(-2\pi i\left(E\,e_t+i\vec w\right)r'_t\right)=\exp(-i\theta_{\mathrm{evo}})\left(\cos\theta\,e_t+\sin\theta\,\vec u\right),
 \qquad
-\theta=2\pi\lvert\vec h\rvert r'_t ,
+\theta_{\mathrm{evo}}=2\pi E\,r'_t,\quad \theta=2\pi\lvert\vec w\rvert r'_t ,
 $$
 
-with $\vec u=\vec h/\lvert\vec h\rvert$. That object is a unit element of the algebra and it is $*$-unitary, and it is not a scalar: it has a vector part as soon as $\vec h\neq0$, and its action on a central field produces a non-central field. It solves the element-valued equation with a non-central Hermitian operator, which is the equation of a two-component system.
+with $\vec u=\vec w/\lvert\vec w\rvert$. That object is a unit element of the algebra and it is $*$-unitary, and it is not a scalar: it has a vector part as soon as $\vec w\neq0$, and its action on a central field produces a non-central field. It solves the element-valued equation with a non-central Hermitian operator, which is the equation of a two-component system.
 
 **Stated with the two roles separated.** The rotor is the statement that a field carrying a vector part can be turned; the phase is the statement that a scalar field can be multiplied by a number. The Schrödinger equation of a spin-zero field has the second and not the first, and the article that reads the rotors, *The Schrödinger Equation in Biquaternionic Polar Variables*, reads them on a field that carries a vector part by construction and says so.
 
@@ -121,17 +121,17 @@ with $\vec u=\vec h/\lvert\vec h\rvert$. That object is a unit element of the al
 $$
 \partial_{r'_t}\rho=\Xi^{\star}\,\partial_{r'_t}\Xi+\Xi\,\partial_{r'_t}\Xi^{\star}
 =\frac{i}{4\pi m}\left(\Xi^{\star}\Delta_\Phi\Xi-\Xi\,\Delta_\Phi\Xi^{\star}\right)
-=-\vec\nabla_\Phi_\Phi\cdot\vec j ,
+=-\vec\nabla_\Phi\cdot\vec j ,
 $$
 
 with
 
 $$
-\vec j=\frac{1}{4\pi m\,i}\left(\Xi^{\star}\vec\nabla_\Phi_\Phi\Xi-\Xi\,\vec\nabla_\Phi_\Phi\Xi^{\star}\right)
-=\frac{\hbar}{2mi}\left(\Xi^{\star}\vec\nabla_\Phi_\Phi\Xi-\Xi\,\vec\nabla_\Phi_\Phi\Xi^{\star}\right),
+\vec j=\frac{1}{4\pi m\,i}\left(\Xi^{\star}\vec\nabla_\Phi\Xi-\Xi\,\vec\nabla_\Phi\Xi^{\star}\right)
+=\frac{\hbar}{2mi}\left(\Xi^{\star}\vec\nabla_\Phi\Xi-\Xi\,\vec\nabla_\Phi\Xi^{\star}\right),
 $$
 
-the ordinary current, and the equality of the two expressions for it is the corpus normalisation $\hbar=1/(2\pi)$ read off in one line. The continuity equation was checked on a Gaussian packet by finite differences: norm conserved to $10^{-12}$, and the residual of $\partial_{r'_t}\rho+\vec\nabla_\Phi_\Phi\cdot\vec j$ three orders of magnitude below its own terms.
+the ordinary current, and the equality of the two expressions for it is the corpus normalisation $\hbar=1/(2\pi)$ read off in one line. The continuity equation was checked on a Gaussian packet by finite differences: norm conserved to $10^{-12}$, and the residual of $\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec j$ three orders of magnitude below its own terms.
 
 **The spin density is absent, and its absence is a theorem.** The bilinear object that the element-valued writing used as a density matrix, $\Xi\Xi^{\star}/\mathrm{Sc}(\Xi\Xi^{\star})$, collapses on a central field to
 
@@ -188,9 +188,11 @@ the identity of the algebra. the identity of the algebra. A spin-zero state has 
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | the biquaternion algebra, $e_t=1$, $\vec e_{\imath}^{2}=-e_t$ |
 | $i$ | the scalar imaginary, central, $i^{2}=-e_t$ |
 | $\mathbb{B}_{C}$ | the centre, $\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ |
+| $E$ | the energy, the real scalar part of a Hermitian operator; with $h=1$ it is a frequency, $E=\nu$, and the operator is $2\pi E$ |
+| $\vec w$ | a real vector part, used only in the excluded case of a non-central operator: $\tilde H=E\,e_t+i\vec w$ |
 | $\mathbb{B}_{\Psi}$ | the informational sector, fixed by the involution: Hermitian elements |
 | $\mathbb{B}_{\Phi}$ | the material sector, anti-Hermitian elements: where the generator lives |
-| $\rho$, $\vec j$ | $\lvert\Xi\rvert^{2}$ and the current $\frac{1}{4\pi m i}(\Xi^{\star}\vec\nabla_\Phi_\Phi\Xi-\Xi\vec\nabla_\Phi_\Phi\Xi^{\star})$ |
+| $\rho$, $\vec j$ | $\lvert\Xi\rvert^{2}$ and the current $\frac{1}{4\pi m i}(\Xi^{\star}\vec\nabla_\Phi\Xi-\Xi\vec\nabla_\Phi\Xi^{\star})$ |
 
 **On the subscripts.** The operator carries the subscript $\Phi$ that *Operator and Calculus Conventions* requires of every derivative glyph, and the field carries no tilde, because it is central. The two marks are on two different objects: the subscript names the sector of the calculus, and the tilde names the vector part of a field. A scalar field has the second and not the first.
 

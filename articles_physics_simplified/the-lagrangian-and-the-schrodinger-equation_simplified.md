@@ -21,11 +21,11 @@ Treating $\Xi$ and $\Xi^{\star}$ as independent, varying $\Xi^{\star}$ doubles t
 
 ### 3. Two settings, and no transfer between them
 
-In the constant setting the energy is a fixed real number $\epsilon$ and the operator is $2\pi\epsilon$, so the equation is $i\,\partial_{r'_t}\Xi=2\pi\epsilon\,\Xi$, an ordinary differential equation whose solution is the pure phase $\Xi(0)e^{-2\pi i\epsilon r'_t}$. In the operator setting the operator is $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ and the equation is a partial differential equation. No transfer: the conserved energy is a number in the first setting and a density in the second, and a pure phase is not a general solution.
+In the constant setting the energy is a fixed real number $E$ and the operator is $2\pi E$, so the equation is $i\,\partial_{r'_t}\Xi=2\pi E\,\Xi$, an ordinary differential equation whose solution is the pure phase $\Xi(0)e^{-2\pi iE r'_t}$. In the operator setting the operator is $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ and the equation is a partial differential equation. No transfer: the conserved energy is a number in the first setting and a density in the second, and a pure phase is not a general solution.
 
 ### 4. The root is central because the field is a scalar
 
-Left multiplication by $\tilde Z$ preserves the centre exactly when $\tilde Z$ is central, since the vector part of $\tilde Z\Xi$ is $\Xi\vec Z$; so a scalar equation forces a central root, and the central roots of $-e_t$ are $\pm i$. **The four-requirement ladder of the general case survives as a table, with its last row turned into a premise.**
+Left multiplication by $Z_{\mathrm{nc}}$ preserves the centre exactly when $Z_{\mathrm{nc}}$ is central, since the vector part of $Z_{\mathrm{nc}}\Xi$ is $\Xi\vec Z$; so a scalar equation forces a central root, and the central roots of $-e_t$ are $\pm i$. **The four-requirement ladder of the general case survives as a table, with its last row turned into a premise.**
 
 | requirement | what it needs of the root | what fails without it |
 | --- | --- | --- |
@@ -34,11 +34,11 @@ Left multiplication by $\tilde Z$ preserves the centre exactly when $\tilde Z$ i
 | unitarity of the flow | the same, for every operator | the norm is not preserved |
 | the field is a scalar | the root central | the product leaves the centre |
 
-A root that is not central does not merely fail a requirement: it annihilates the kinetic term, because $\Xi^{\star}\partial\Xi-(\partial\Xi^{\star})\Xi$ is a purely imaginary number and a root with zero scalar part multiplies it to zero. Not claimed: no Dirac bracket is built, and the first-order pair is not claimed to be the whole canonical structure — only one primary constraint per component, second class.
+A root that is not central does not merely fail a requirement: it annihilates the kinetic term, because $\Xi^{\star}\partial\Xi-(\partial\Xi^{\star})\Xi$ is a purely imaginary number and a root with zero scalar part multiplies it to zero. Not claimed: no Dirac bracket is built, and the first-order pair is not claimed to be the whole canonical structure: only one primary constraint per component, second class.
 
 ### 5. The two Noether currents, and what is absent
 
-Under $\Xi\mapsto e^{i\alpha}\Xi$ the Lagrangian is invariant because $i$ is central; the charge is $N=\lvert\Xi\rvert^{2}$, and it is the density, because the factor of two of the element-valued writing was the count of the eight real components. Conservation is one line: $\partial N=-2\pi i\Xi^{\star}\epsilon\Xi+2\pi i\Xi^{\star}\epsilon\Xi=0$. Under $r'_t\mapsto r'_t+\varepsilon$ with constant operator the canonical energy is $E=\epsilon\lvert\Xi\rvert^{2}$, the two kinetic pieces cancelling and the potential surviving with its sign flipped; $\partial E=0$ likewise, and the conservation is a statement about the constant setting only. **There is no spin current, and here the reason is stronger than before:** the bilinear that a spin density would be is $\lvert\Xi\rvert^{2}e_t$, a multiple of the identity, so no direction can be read from it. What the principle adds is compactness and the variational reading of why $i$ stands on the derivative; it relabels and predicts nothing new.
+Under $\Xi\mapsto e^{i\alpha}\Xi$ the Lagrangian is invariant because $i$ is central; the charge is $N=\lvert\Xi\rvert^{2}$, and it is the density, because the factor of two of the element-valued writing was the count of the eight real components. Conservation is one line: $\partial N=-2\pi i\Xi^{\star}E\Xi+2\pi i\Xi^{\star}E\Xi=0$. Under $r'_t\mapsto r'_t+\varepsilon$ with constant operator the canonical energy is $\mathcal{E}=E\lvert\Xi\rvert^{2}$, the two kinetic pieces cancelling and the potential surviving with its sign flipped; $\partial\mathcal{E}=0$ likewise, and the conservation is a statement about the constant setting only. **There is no spin current, and here the reason is stronger than before:** the bilinear that a spin density would be is $\lvert\Xi\rvert^{2}e_t$, a multiple of the identity, so no direction can be read from it. What the principle adds is compactness and the variational reading of why $i$ stands on the derivative; it relabels and predicts nothing new.
 
 ## Five-Sentence Summary
 
@@ -46,7 +46,7 @@ Under $\Xi\mapsto e^{i\alpha}\Xi$ the Lagrangian is invariant because $i$ is cen
 2. Its variation doubles the coefficient by parts and then needs one multiplication by $2\pi$, which is the only arithmetic in the article.
 3. The constant and operator settings are different equations, with no transfer of statements between them.
 4. A scalar field forces a central root before the action is written, and the central roots of $-e_t$ are $\pm i$.
-5. The phase rotation gives $N=\lvert\Xi\rvert^{2}$, time translation gives $E=\epsilon\lvert\Xi\rvert^{2}$, and there is no spin current at all.
+5. The phase rotation gives $N=\lvert\Xi\rvert^{2}$, time translation gives $\mathcal{E}=E\lvert\Xi\rvert^{2}$, and there is no spin current at all.
 
 ## One-Sentence Version
 
