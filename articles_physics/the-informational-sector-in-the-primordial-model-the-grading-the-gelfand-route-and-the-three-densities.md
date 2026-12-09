@@ -25,7 +25,7 @@ $$
 \mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=\pm\tilde Q\},
 $$
 
-and a general element splits as $\tilde Q=\tilde H_\Psi+\tilde R_\Phi$: $\mathbb{B}_{\Phi}$ carries the four-vectors, the interval and the configuration data, $\mathbb{B}_{\Psi}$ carries the states, the effects and the observables as the Hermitian representatives $iA$ of the material elements.
+and a general element splits as $\tilde Q=\tilde Q_\Psi+\tilde Q_\Phi$: $\mathbb{B}_{\Phi}$ carries the four-vectors, the interval and the configuration data, $\mathbb{B}_{\Psi}$ carries the states, the effects and the observables as the Hermitian representatives $iA$ of the material elements.
 
 **What the split supplies, in the weak sense.**
 

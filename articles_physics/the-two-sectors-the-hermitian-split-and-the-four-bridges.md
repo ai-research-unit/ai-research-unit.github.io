@@ -35,9 +35,9 @@ The article is a catalogue in the genre of the subspace and obstruction catalogu
 Every biquaternion decomposes uniquely into a Hermitian and an anti-Hermitian part:
 
 $$
-\tilde Q=\tilde H_\Psi+\tilde R_\Phi,\qquad
-\tilde H_\Psi=\tfrac12(\tilde Q+\tilde Q^{*})\in\mathbb{B}_{\Psi},\qquad
-\tilde R_\Phi=\tfrac12(\tilde Q-\tilde Q^{*})\in\mathbb{B}_{\Phi} .
+\tilde Q=\tilde Q_\Psi+\tilde Q_\Phi,\qquad
+\tilde Q_\Psi=\tfrac12(\tilde Q+\tilde Q^{*})\in\mathbb{B}_{\Psi},\qquad
+\tilde Q_\Phi=\tfrac12(\tilde Q-\tilde Q^{*})\in\mathbb{B}_{\Phi} .
 $$
 
 With $\tilde Q=z_0e_t+z_1\vec e_x+z_2\vec e_y+z_3\vec e_z$, the condition $\tilde Q^{*}=\tilde Q$ reads $z_0=\bar z_0$ and $z_{\imath}=-\bar z_{\imath}$: a real scalar and three imaginary vector coefficients. The informational sector therefore has the real basis $\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$, and the material sector, with the opposite signs, has $\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$. Each is four-real-dimensional.
@@ -95,7 +95,7 @@ $$
 \langle\tilde Q\rangle_{\natural}=\sum_{\imath}Q_{\imath}^{2}\;}.
 $$
 
-For a material element $\tilde R=\tilde R_\Phi=i r'_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ the value is
+For the material coordinate $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ the value is
 
 $$
 \langle\tilde R_\Phi\rangle_{\natural}=-{r'_{t}}^2+r_x^2+r_y^2+r_z^2,
@@ -228,8 +228,8 @@ The algebra splits into the material and the informational sectors, the eigenspa
 | $\mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=\pm\tilde Q\}$ | The material ($-$) and informational ($+$) sectors |
 | ${}^{\natural}$, $\bar{\cdot}$, $\flat=-{}^{*}$ | Quaternion conjugation, coefficient conjugation and the real structure |
 | $\langle\tilde Q\rangle_{\natural}=\sum_{\imath} Q_{\imath}^{2}$ | The biquaternion norm |
-| $\tilde R=\tilde R_\Phi=i r'_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ | A material element, the anti-Hermitian part |
-| $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ | An informational element, the Hermitian part |
+| $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ | The material coordinate, an anti-Hermitian element |
+| $\tilde Q_\Psi=q_t\,e_t+i\vec Q_\Psi$ | An observable, a general Hermitian element; the Hamiltonian $\tilde H_\Psi$ is the same object when it generates the evolution |
 | $\operatorname{Sc}$ | The scalar part of a biquaternion |
 
 ## Further Reading

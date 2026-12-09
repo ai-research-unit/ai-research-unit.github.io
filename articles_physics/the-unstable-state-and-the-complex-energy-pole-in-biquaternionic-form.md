@@ -75,7 +75,7 @@ The odd powers are absent: at order $r'_t$ the two linear terms of $A(r'_t)$ and
 
 The consequences are worth stating together.
 
-- **The exact law is quadratic at the origin.** For every state with $(\delta\tilde H_\Psi)^2>0$ the decay must begin as $1-O({r'_{t}}^2)$.
+- **The exact law is quadratic at the origin.** For every state with $(\delta\tilde Q_\Psi)^2>0$ the decay must begin as $1-O({r'_{t}}^2)$.
 - **The exponential is an intermediate-time approximation.** A decay law of the form $\exp(-2\pi \Gamma\,r'_{t})$ can hold only for times long compared with the inverse spectral width of the continuum and short compared with the onset of the long-time deviations, and it is the approximation, not the exact law.
 - **The two statements do not conflict.** The measured exponential of an unstable state is a fit over an intermediate window; the quadratic start and the power-law tail are outside that window.
 

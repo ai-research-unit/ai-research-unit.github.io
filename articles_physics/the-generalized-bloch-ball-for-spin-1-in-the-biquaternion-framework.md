@@ -23,13 +23,13 @@ Throughout, the geometric formulae measure the spin in units of $\frac{1}{2\pi}$
 
 ## The Qubit Bloch Ball as the Reference Point
 
-It is worth stating the reference result in the form that will be generalised. In $\mathbb{B}_{\Psi}$, an element is written $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t\in\mathbb{R}$ and $\vec h_\Psi\in\mathbb{R}^3$; its biquaternion norm is
+It is worth stating the reference result in the form that will be generalised. In $\mathbb{B}_{\Psi}$, an element is written $\tilde Q_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t\in\mathbb{R}$ and $\vec h_\Psi\in\mathbb{R}^3$; its biquaternion norm is
 
 $$
 \langle\tilde H_\Psi\rangle_{\natural}=h_t^2-|\vec h_\Psi|^2 ,
 $$
 
-of inertia $(1,3)$, and the positive elements of $\mathbb{B}_{\Psi}$ are exactly the elements of the closed future cone, $\langle\tilde H_\Psi\rangle_{\natural}\ge0$ with $h_t\ge0$. The normalisation hyperplane is $\mathrm{Sc}(\tilde H_\Psi)=\tfrac12$ — the trace-one hyperplane in the $2\times2$ image — and the states are the intersection of that hyperplane with the cone,
+of inertia $(1,3)$, and the positive elements of $\mathbb{B}_{\Psi}$ are exactly the elements of the closed future cone, $\langle\tilde Q_\Psi\rangle_{\natural}\ge0$ with $h_t\ge0$. The normalisation hyperplane is $\mathrm{Sc}(\tilde H_\Psi)=\tfrac12$ — the trace-one hyperplane in the $2\times2$ image — and the states are the intersection of that hyperplane with the cone,
 
 $$
 \tilde{Ϛ}_{\Psi}=\tfrac{1}{2}\left(e_t+i\vec s_{\Psi}\right),\qquad \vec s_{\Psi}=2\vec h_\Psi,\qquad |\vec s_{\Psi}|^2\le1 ,
@@ -293,7 +293,7 @@ The article established the following.
 |---|---|
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra |
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace; positive cone $=$ future cone of the biquaternion norm |
-| $\langle\tilde H_\Psi\rangle_{\natural}=h_t^2-\lvert\vec h_\Psi\rvert^2$ | Biquaternion norm, inertia $(1,3)$ |
+| $\langle\tilde Q_\Psi\rangle_{\natural}=h_t^2-\lvert\vec h_\Psi\rvert^2$ | Biquaternion norm, inertia $(1,3)$ |
 | $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | Qubit state, Bloch ball $\lvert\vec s_{\Psi}\rvert\le1$ |
 | $\tilde\Pi_{\mathrm{id,sym}},\tilde\Pi_{\mathrm{id,asym}}$ | Triplet and singlet idempotents of $\mathbb{B}\otimes\mathbb{B}$ |
 | $F_{\imath}$ | Spin-$1$ operators, $[F_i,F_j]=i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,F_{\imath}$ |

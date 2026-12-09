@@ -390,10 +390,10 @@ which vanishes identically when $G^{*}+G=0$. **The generator is anti-Hermitian, 
 
 ### The theorem that forces $i$ into the centre
 
-**Statement.** The norm $2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is preserved for **every** Hermitian $\tilde H_\Psi$ exactly when $G$ is anti-Hermitian, and with $G=-\tilde Z\tilde H_\Psi$ this is exactly
+**Statement.** The norm $2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is preserved for **every** $\tilde Q_\Psi\in\mathbb{B}_{\Psi}$ exactly when $G$ is anti-Hermitian, and with $G=-\tilde Z\tilde Q_\Psi$ this is exactly
 
 $$
-\tilde H_\Psi\tilde Z=\tilde Z\tilde H_\Psi\qquad\text{for every }\tilde H_\Psi\in\mathbb{B}_{\Psi},
+\tilde Q_\Psi\tilde Z=\tilde Z\tilde Q_\Psi\qquad\text{for every }\tilde Q_\Psi\in\mathbb{B}_{\Psi},
 $$
 
 that is, $\tilde Z$ commutes with the whole sector, hence with the algebra the sector generates together with $i$ — that is, with $\mathbb{B}$ — so $\tilde Z$ lies in the centre $\mathbb{C}$, and with $\tilde Z^{2}=-e_t$ this gives $\tilde Z=\pm i$.

@@ -35,7 +35,7 @@ $$
 \vec r_\Phi=r_x\vec e_x+r_y\vec e_y+r_z\vec e_z ,
 $$
 
-and each of the four is a length, a count of Planck lengths. **The subscript is the sector's.** $\Phi$ stands on the measure as it stands on $\tilde\nabla_\Phi$ and $\lambda_\Phi$, because the measure is a carrier read on the material sector: it multiplies the coordinates of $\tilde R_\Phi$ and nothing else, and the informational part $\tilde H_\Psi$ is not integrated here. The temporal coordinate is the length $r'_{t}=t'$, the same number as the time, so the measure carries $L^{4}$ and the seconds are already inside it: $S=\int d^{4}r_{\Phi}\,\mathcal L$. The imaginary temporal slot $i r'_{t}$ is a convention on the components *inside* $\mathcal L$ and is not a factor in the measure: the measure multiplies four real lengths.
+and each of the four is a length, a count of Planck lengths. **The subscript is the sector's.** $\Phi$ stands on the measure as it stands on $\tilde\nabla_\Phi$ and $\lambda_\Phi$, because the measure is a carrier read on the material sector: it multiplies the four material coordinates of $\tilde R_\Phi$ and nothing else, and the four informational coordinates of the same point are not integrated here. The temporal coordinate is the length $r'_{t}=t'$, the same number as the time, so the measure carries $L^{4}$ and the seconds are already inside it: $S=\int d^{4}r_{\Phi}\,\mathcal L$. The imaginary temporal slot $i r'_{t}$ is a convention on the components *inside* $\mathcal L$ and is not a factor in the measure: the measure multiplies four real lengths.
 
 **The point.** The fields are read at the point $r$ — the four material coordinates $r'_{t},r_{x},r_{y},r_{z}$ that the measure integrates — so a density is $\mathcal L(r)$ and a functional derivative is taken at $r$. The corpus writes no $x$ for this point: $x$ names one space coordinate, and a four-slot label written $x$ would read as the space coordinate of that name, while the fourth slot is $r'_{t}$ and is never written $x^{0}$.
 
@@ -273,7 +273,7 @@ $S_{\mathrm{PMEFT}}$ is the leading term of an effective action and not the whol
 
 $$
 S_{\mathrm{PMEFT}}=\int d^{4}r_{\Phi}\left[\mathcal L_{\mathrm{PMEFT}}^{(4)}
-+\sum_{d\ge5}\sum_{\imath\frac{C_i}{\Lambda^{d-4}}\,\mathcal O_i^{(d)}\right].
++\sum_{d\ge5}\sum_{\imath}\frac{C_{\imath}}{\Lambda^{d-4}}\,\mathcal O_{\imath}^{(d)}\right].
 $$
 
 The first four excluded operators, and each is one a reader of the broken phase recognises.

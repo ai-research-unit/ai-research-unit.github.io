@@ -246,7 +246,7 @@ $$
 \tilde H_\Psi = \sum_{\imath,\jmath=0}^{3} h_{\imath\jmath}\,\varepsilon_{\imath}\varepsilon_{\jmath}^{\natural} .
 $$
 
-For symmetric $h_{\imath\jmath}$ this element is Hermitian, $\tilde H_\Psi^{*} = \tilde H_\Psi$, and so lies in the informational sector $\mathbb{B}_{\Psi}$ rather than the material sector $\mathbb{B}_{\Phi}$. More importantly, it is not faithful. Computing the products $\varepsilon_{\imath}\varepsilon_{\jmath}^{\natural}$ from the multiplication rules gives
+For symmetric $h_{\imath\jmath}$ this element is Hermitian, $\tilde Q_\Psi^{*} = \tilde Q_\Psi$, and so lies in the informational sector $\mathbb{B}_{\Psi}$ rather than the material sector $\mathbb{B}_{\Phi}$. More importantly, it is not faithful. Computing the products $\varepsilon_{\imath}\varepsilon_{\jmath}^{\natural}$ from the multiplication rules gives
 
 $$
 \boxed{\;\tilde H_\Psi = h\,e_t\;},

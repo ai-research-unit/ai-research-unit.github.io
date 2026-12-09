@@ -22,7 +22,7 @@ The cone is self-dual with respect to the Hermitian form (the matrix trace of th
 
 ### Positivity as the biquaternion norm
 
-Let $\tilde H_\Psi = h_t\,e_t + i\vec h_\Psi$ be a general Hermitian element, with $h_t\in\mathbb{R}$ and $\vec h_\Psi\in\mathbb{R}^3$. Its matrix image is $h_t\,I_2 + \vec h_\Psi\cdot\boldsymbol{\sigma}$, whose eigenvalues are $h_t\pm|\vec h_\Psi|$. Hence
+Let $\tilde Q_\Psi= q_t\,e_t + i\vec Q_\Psi$ be a general Hermitian element, with $q_t\in\mathbb{R}$ and $\vec Q_\Psi\in\mathbb{R}^3$. Its matrix image is $q_t\,I_2 + \vec Q_\Psi\cdot\boldsymbol{\sigma}$, whose eigenvalues are $q_t\pm|\vec Q_\Psi|$. Hence
 
 $$
 \tilde H_\Psi\geq0 \quad\Longleftrightarrow\quad h_t \geq |\vec h_\Psi| ,
@@ -34,8 +34,7 @@ $$
 \langle\tilde H_\Psi\rangle_{\natural} = \langle\tilde H_\Psi,\tilde H_\Psi\rangle_{\natural} = \tilde H_\Psi\tilde H_\Psi^{\natural} = h_t^2 - |\vec h_\Psi|^2 = \det M(\tilde H_\Psi),
 $$
 
-a real scalar. The two conditions $\langle\tilde H_\Psi\rangle_{\natural}\geq0$ and $h_t\geq0$ are together equivalent to $h_t\geq|\vec h_\Psi|$, so the set of positive elements is the future light cone of the biquaternion norm:
-
+a real scalar.  The two conditions $\langle\tilde Q_\Psi\rangle_{\natural}\geq0$ and $h_t\geq0$ are together equivalent to $h_t\geq|\vec h_\Psi|$, so the set of positive elements is the future light cone of the biquaternion norm:
 $$
 C_+ = \bigl\{h_t\,e_t + i\vec h_\Psi\in\mathbb{B}_{\Psi} : h_t \geq |\vec h_\Psi|\bigr\} .
 $$

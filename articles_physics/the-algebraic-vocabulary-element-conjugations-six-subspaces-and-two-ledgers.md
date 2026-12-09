@@ -163,26 +163,26 @@ The boundary. The identification of one time with $h_t$ and the other with $r'_t
 
 ### I.1.b — One Element, Two Ledgers
 
-Read: every element is a spacetime event and a state-side label at the same time. The material coordinate is
+Read: every element is a spacetime event and a state-side label at the same time. The material part is
 
 $$
-\tilde R_\Phi=i r'_t\,e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z ,
+\tilde Q_\Phi=i q'_t\,e_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z ,
 $$
 
-an imaginary time and a real space. The informational element is
+an imaginary time and a real space. The informational part is
 
 $$
-\tilde H_\Psi=h_t\,e_t+i\bigl(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z\bigr) ,
+\tilde Q_\Psi=q_t\,e_t+i\bigl(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z\bigr) ,
 $$
 
-a real time and an imaginary space. The element is their sum, $\tilde Q=\tilde H_\Psi+\tilde R_\Phi$, and each part is the other's label.
+a real time and an imaginary space. The element is their sum, $\tilde Q=\tilde Q_\Psi+\tilde Q_\Phi$, and each part is the other's label. The material coordinate $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ and the observable $\tilde Q_\Psi=q_t\,e_t+i\vec Q_\Psi$ are two particular elements of the two sectors, read in these slots; they are not the parts of a general element.
 
 **The two ledgers are the two projections of one element, not two elements.** The split is the Hermitian split, so it is exact and linear: the projections $\tfrac12(\tilde Q\pm\tilde Q^{*})$ recover the two parts, and no information is lost in either direction. A reader who reads the element as an event does not discard the state label; he reads one projection and calls the other the label of the event.
 
 The boundary. The two ledgers do not split the norm. The quadratic form is complex bilinear, so
 
 $$
-N(\tilde H_\Psi+\tilde R_\Phi)=N(\tilde H_\Psi)+N(\tilde R_\Phi)+2i\bigl(h_tr'_t+\vec h'\cdot\vec r\bigr) ,
+N(\tilde Q_\Psi+\tilde Q_\Phi)=N(\tilde Q_\Psi)+N(\tilde Q_\Phi)+2i\bigl(q_tq'_t+\vec q'\cdot\vec q\bigr) ,
 $$
 
 and the cross term is generally non-zero. The interval of an element is not the sum of the intervals of its two parts, and an argument that treats the two ledgers as independent contributions to one invariant is wrong.
@@ -403,7 +403,7 @@ The physical names are those of the corpus's conventions. The choice of the anti
 | $A_1,A_2,B_1,B_2$ | the four coordinate blocks: informational time, material time, material space, informational space |
 | $\mathbb{B}_{C},\mathbb{B}_{V},\mathbb{B}_{H},\mathbb{B}_{iH},\mathbb{B}_{\Psi},\mathbb{B}_{\Phi}$ | the six remarkable subspaces |
 | $\tilde R_\Phi=ir'_te_t+\vec r$ | the material coordinate |
-| $\tilde H_\Psi=h_te_t+i\vec h'$ | the informational element |
+| $\tilde Q_\Psi=q_te_t+i\vec Q_\Psi$ | an observable, a Hermitian element |
 
 ## Further Reading
 

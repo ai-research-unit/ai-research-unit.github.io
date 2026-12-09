@@ -353,7 +353,7 @@ One many-qubit case belongs here because a source overstates it. The singlet $\l
 | $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ | State with Bloch vector $\vec s_{\Psi}$, $\lvert\vec s_{\Psi}\rvert\leq1$ |
 | $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t \pm i\vec u)$ | Pointer idempotents (pure states along $\vec u$) |
 | $2\,\mathrm{Sc}(\tilde Q)$ | Twice the scalar part, the number the old trace symbol carried |
-| $2\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*} = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)$ | Born weight of $\tilde\Pi_{\mathrm{id}}$ in the state $\tilde H_\Psi$ |
+| $2\langle\tilde\Pi_{\mathrm{id}},\tilde Q_\Psi\rangle_{*} = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi)$ | Born weight of $\tilde\Pi_{\mathrm{id}}$ in the state $\tilde Q_\Psi$ |
 | $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^2) = \tfrac12(1 + \lvert\vec s_{\Psi}\rvert^2)$ | Purity |
 | $\tilde{Ϛ}_{\Psi}^2 - \tilde{Ϛ}_{\Psi} = \tfrac14(\lvert\vec s_{\Psi}\rvert^2-1)e_t$ | Deviation from idempotency (mixedness) |
 | $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac14(1-\lvert\vec s_{\Psi}\rvert^2)e_t$ | Biquaternion norm (positivity condition) |

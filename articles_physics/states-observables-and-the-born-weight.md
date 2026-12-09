@@ -366,7 +366,7 @@ The direction does not appear. Two states of equal radius have equal entropy, wh
 
 ## The Born Weight
 
-The weight is the Hermitian pairing divided by the scalar part of the state. For a state $\tilde{Ϛ}_\Psi$ and an observable $\tilde H_\Psi$ the Born weight is
+The weight is the Hermitian pairing divided by the scalar part of the state. For a state $\tilde{Ϛ}_\Psi$ and an observable $\tilde Q_\Psi$ the Born weight is
 
 $$
 \langle\tilde H_\Psi\rangle_{\tilde{Ϛ}_\Psi}
@@ -416,7 +416,7 @@ The three properties that make the pairing a probability are algebraic. Reality,
 - Positivity. If $\tilde{\mathcal E}\ge0$ and $\tilde{Ϛ}_\Psi\ge0$ then $2\,\mathrm{Sc}(\tilde{\mathcal E}\tilde{Ϛ}_\Psi)\ge0$. The product of two positive elements need not be Hermitian, but its scalar part is real and non-negative, and the reason is the spectral decomposition: writing both in the same idempotent family reduces the scalar part to a sum of products of non-negative numbers.
 - Normalisation. The unit is the sum of the two idempotents of any axis, so a two-outcome measurement sums to one, and the general case sums to one because a resolution of the unit sums to $e_t$ and the pairing is linear.
 
-The observable has two readings, and the algebra names both. Every Hermitian element is $\tilde H_\Psi=iA$ for a unique anti-Hermitian $A\in\mathbb{B}_{\Phi}$, because multiplication by the central $i$ exchanges the sectors. The weight can therefore be written against a material element,
+The observable has two readings, and the algebra names both. Every Hermitian element is $\tilde Q_\Psi=iA$ for a unique anti-Hermitian $A\in\mathbb{B}_{\Phi}$, because multiplication by the central $i$ exchanges the sectors. The weight can therefore be written against a material element,
 
 $$
 \langle iA\rangle_{\tilde{Ϛ}_\Psi}
@@ -617,11 +617,11 @@ i\,\frac{\partial}{\partial r'_t}\tilde{Ξ}=\tilde Z\,\tilde H_\Psi\tilde{Ξ},
 \tilde H_\Psi\in\mathbb{B}_{\Psi},
 $$
 
-with the solution $\tilde{Ξ}(r'_t)=\exp(Gr'_t)\tilde{Ξ}(0)$ and $G=-\tilde Z\tilde H_\Psi$. The norm $2\,\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})$ is preserved for every $\tilde H_\Psi$ exactly when $G$ is anti-Hermitian, and the condition becomes
+with the solution $\tilde{Ξ}(r'_t)=\exp(Gr'_t)\tilde{Ξ}(0)$ and $G=-\tilde Z\tilde H_\Psi$. The norm $2\,\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})$ is preserved for every Hamiltonian $\tilde H_\Psi$ exactly when $G$ is anti-Hermitian, and for a general element of the sector the condition becomes
 
 $$
-\tilde H_\Psi\tilde Z=\tilde Z\tilde H_\Psi
-\qquad\text{for every Hermitian }\tilde H_\Psi .
+\tilde Q_\Psi\tilde Z=\tilde Z\tilde Q_\Psi
+\qquad\text{for every }\tilde Q_\Psi\in\mathbb{B}_{\Psi} .
 $$
 
 The Hermitian elements span the sector, so this is the statement that $\tilde Z$ commutes with the whole sector, hence with the algebra it generates together with $i$. The centre contains exactly the two roots $\pm i$, and the unit is forced to be one of them.
@@ -772,7 +772,7 @@ Boundary. This is the algebraic analogue of the Malus law, not a derivation of t
 
 ### I.12.r — The Observable and the State Are One Space
 
-Read: both objects as elements of $\mathbb{B}_{\Psi}$, the symmetric pairing, and the identity $\tilde H_\Psi=iA$.
+Read: both objects as elements of $\mathbb{B}_{\Psi}$, the symmetric pairing, and the identity $\tilde Q_\Psi=iA$.
 
 There is one space and two roles, and the roles are fixed by normalisation and by the cone. The pairing takes two elements of the sector and returns a number, and it does not care which is which. A state is an element of the cone at unit weight; an observable is an element of the sector with no normalisation. The symmetry of the pairing is therefore exact, and the asymmetry of the roles is the asymmetry of the conditions, not of the objects.
 
@@ -913,7 +913,7 @@ The two entries of this section are one statement about one cone. A particle of 
 | object | notation | content |
 | --- | --- | --- |
 | the sector | $\mathbb{B}_{\Psi}$ | the Hermitian half, $\mathrm{span}_{\mathbb{R}}\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$ |
-| the observable | $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ | real weight, real direction |
+| the observable | $\tilde Q_\Psi=q_t\,e_t+i\vec Q_\Psi$ | real weight, real direction |
 | the spectrum | $\eta_{\pm}$ | $h_t\pm\lvert\vec h_\Psi\rvert$ |
 | the axis | $\vec u_\Psi$ | $\vec h_\Psi/\lvert\vec h_\Psi\rvert$ |
 | the idempotent | $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$ | $\tfrac12(e_t\pm i\vec u)$, pure state on the axis $\vec u$ |
@@ -925,7 +925,7 @@ The two entries of this section are one statement about one cone. A particle of 
 | the von Neumann entropy | $S(\tilde{Ϛ}_\Psi)$ | $-\sum_\pm\tfrac12(1\pm r)\log\tfrac12(1\pm r)$ |
 | the Hermitian pairing | $\langle\cdot,\cdot\rangle_{*}$ | $\mathrm{Sc}$ of the product with the starred second factor |
 | the scalar part | $\mathrm{Sc}\tilde Q=Q_t$ | the coefficient of $e_t$, the functional the weight is built on |
-| the Born weight | $\langle\tilde H_\Psi\rangle_{\tilde{Ϛ}_\Psi}$ | $h_t+\vec s_{\Psi}\cdot\vec h_\Psi$ |
+| the Born weight | $\langle\tilde Q_\Psi\rangle_{\tilde{Ϛ}_\Psi}$ | $h_t+\vec s_{\Psi}\cdot\vec h_\Psi$ |
 | the weight of a projector | $p_\pm$ | $\tfrac12(1\pm\vec u\cdot\vec s_{\Psi})$ |
 | the variance | $\bigl\langle\tilde H_\Psi^{2}\bigr\rangle-\bigl\langle\tilde H_\Psi\bigr\rangle^{2}$ | $\lvert\vec h_\Psi\rvert^{2}(1-r^{2}\cos^{2}\theta)$ |
 | the effect | $\tilde{\mathcal E}_{\Psi}=a\,e_t+i\vec w$ | $0\le a\le1$, $\lvert\vec w\rvert\le\min(a,1-a)$ |

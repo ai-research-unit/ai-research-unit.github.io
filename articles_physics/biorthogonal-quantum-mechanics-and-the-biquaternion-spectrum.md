@@ -199,7 +199,7 @@ The contrast is the conceptual content of the article. The spectral decompositio
 | Case | Element | Metric | Weights |
 | --- | --- | --- | --- |
 | quantum state | $\tilde{Ϛ}_{\Psi}$ Hermitian, positive, trace one | $\digamma_{\mathrm{ifm}}=I$ | $p_\pm=2\operatorname{Sc}(\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},\pm})$ |
-| normal observable | $\tilde H_\Psi$ normal, distinct spectrum | $\digamma_{\mathrm{ifm}}=I$ on the eigenbasis | $p_\pm=\lvert c_\pm\rvert^{2}$ |
+| normal observable | $\tilde Q_\Psi$ normal, distinct spectrum | $\digamma_{\mathrm{ifm}}=I$ on the eigenbasis | $p_\pm=\lvert c_\pm\rvert^{2}$ |
 | non-normal operator | $\tilde Q$ with $B\neq0$ | $\digamma_{\mathrm{ifm}}=\ell_+\ell_+^{\dagger}+\ell_-\ell_-^{\dagger}$ | $p_\pm=\lvert c_\pm\rvert^{2}/\langle\tilde{Ξ},\digamma_{\mathrm{ifm}}\tilde{Ξ}\rangle$ |
 | exceptional point | $B=0$, $\vec Q\neq0$ | no eigenbasis | no rule |
 

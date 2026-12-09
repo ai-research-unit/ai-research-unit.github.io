@@ -77,7 +77,7 @@ The reason minimality matters physically is the third face of the definition in 
 $$
 \omega_{\tilde\Pi_{\mathrm{id}}}(\tilde Q_3) \;=\; 2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id}}\tilde Q_3\big),
 $$
-which on an **observable** $\tilde H_\Psi\in\mathbb{B}_{\Psi}$ takes the real value $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*}) = 2\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}$. A pure state is exactly what a vacuum is. A rank-two state with $2\,\mathrm{Sc}=1$ would be the maximally mixed state $\tfrac12 e_t$, and a general element of the Bloch ball is neither.
+which on an **observable** $\tilde Q_\Psi\in\mathbb{B}_{\Psi}$ takes the real value $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*}) = 2\langle\tilde\Pi_{\mathrm{id}},\tilde Q_\Psi\rangle_{*}$. A pure state is exactly what a vacuum is. A rank-two state with $2\,\mathrm{Sc}=1$ would be the maximally mixed state $\tfrac12 e_t$, and a general element of the Bloch ball is neither.
 
 ## The One-Mode Vacuum
 

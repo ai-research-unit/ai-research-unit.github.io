@@ -290,20 +290,20 @@ $$
 the Hermitian subspace with the anti-Hermitian one; without qualification, *the sectors* in this series are these two, and the relativistic articles are written in terms of this split. The element splits a second time, across the coefficient slots,
 
 $$
-\tilde Q = \tilde H_\Psi + \tilde R_\Phi,\qquad
-\tilde H_\Psi = q_t\,e_t + i\bigl(q'_x\vec e_x + q'_y\vec e_y + q'_z\vec e_z\bigr),\qquad
-\tilde R_\Phi = i q'_t\,e_t + q_x\vec e_x + q_y\vec e_y + q_z\vec e_z.
+\tilde Q = \tilde Q_\Psi + \tilde Q_\Phi,\qquad
+\tilde Q_\Psi = q_t\,e_t + i\bigl(q'_x\vec e_x + q'_y\vec e_y + q'_z\vec e_z\bigr),\qquad
+\tilde Q_\Phi = i q'_t\,e_t + q_x\vec e_x + q_y\vec e_y + q_z\vec e_z.
 $$
 
-$\tilde H_\Psi$ is the **informational part**: it takes the real scalar slot with the imaginary vector slots. $\tilde R_\Phi$ is the **material part**: the imaginary scalar slot with the real vector slots. The primed set therefore holds the material time $q'_t=r'_t$ and the three informational spaces $q'_{\imath}=h'_{\imath}$; the unprimed set holds the informational time $q_t=h_t$ and the three material spaces $q_{\imath}=r_{\imath}$.
+$\tilde Q_\Psi$ is the **informational part**: it takes the real scalar slot with the imaginary vector slots. $\tilde Q_\Phi$ is the **material part**: the imaginary scalar slot with the real vector slots. The primed set therefore holds the material time $q'_t$ and the three informational spaces $q'_{\imath}$; the unprimed set holds the informational time $q_t$ and the three material spaces $q_{\imath}$. The halves are the halves of a general element and carry no physical name of their own; the letters of the physical objects are in §*Three letters for three objects*.
 
-The two letters are reserved for the two sectors. $\Phi$ marks the material sector and $\Psi$ the informational one, and each letter serves twice: as the subscript of the sector itself, $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, and as the sector label of every glyph whose sector is fixed. No other object in the series may take either letter for any other purpose. Each subscript is the label of the sector its element lives in, since $\tilde R_\Phi\in\mathbb{B}_{\Phi}$ and $\tilde H_\Psi\in\mathbb{B}_{\Psi}$, so the subscript and the sector cannot drift apart. The capitals are held free for exactly this use, and the rest of the Greek set is in service, so a half named with any other letter would collide with a symbol already in use.
+The two letters are reserved for the two sectors. $\Phi$ marks the material sector and $\Psi$ the informational one, and each letter serves twice: as the subscript of the sector itself, $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, and as the sector label of every glyph whose sector is fixed. No other object in the series may take either letter for any other purpose. Each subscript is the label of the sector its element lives in, since $\tilde R_\Phi\in\mathbb{B}_{\Phi}$ and $\tilde Q_\Psi\in\mathbb{B}_{\Psi}$, so the subscript and the sector cannot drift apart. The capitals are held free for exactly this use, and the rest of the Greek set is in service, so a half named with any other letter would collide with a symbol already in use.
 
 A glyph with a fixed sector carries it first. The sector is the coarsest label, so it stands before the role and the index: $\tilde S_{\Psi,\mathrm{tot},k}$ reads sector, role, index, and $\tilde\Lambda_{\Phi,\mathrm{ret}}$ reads sector, role. The label does not pass into the coefficients, for the reason given below for $\tilde H_\Psi$ and $\tilde R_\Phi$: $\tilde J_\Phi$ keeps the components $J_{\jmath}$. The label is idempotent — for an element already in a sector, $\tfrac12(\tilde Q\pm\tilde Q^{*})$ returns the element itself, so $\tilde P_\Phi=\tilde P$ is a theorem and not a new axiom. A glyph whose sector depends on its value takes no label: $\tilde Q$, $\tilde U$ and $\tilde F$ carry none, and the reader computes the sector from that same line. The mnemonic survives the capital: $\Phi$ opens the word *physics* and $\Psi$ is the letter a quantum state is written with. **The definitions are the authority**: the halves are the $\pm1$ eigenspaces of the Hermitian conjugation,
 
 $$
-\tilde H_\Psi = \tfrac12\bigl(\tilde Q + \tilde{Q}^{*}\bigr) \in \mathbb{B}_{\Psi},\qquad
-\tilde R_\Phi = \tfrac12\bigl(\tilde Q - \tilde{Q}^{*}\bigr) \in \mathbb{B}_{\Phi},
+\tilde Q_\Psi = \tfrac12\bigl(\tilde Q + \tilde{Q}^{*}\bigr) \in \mathbb{B}_{\Psi},\qquad
+\tilde Q_\Phi = \tfrac12\bigl(\tilde Q - \tilde{Q}^{*}\bigr) \in \mathbb{B}_{\Phi},
 $$
 
 and a reader who does not know the letters computes either half from that line.
@@ -334,7 +334,7 @@ The multiplication acts on the whole element. It is never applied to one coeffic
 
 The direction of the multiplication is a convention. Multiplication by $+i$ and by $-i$ give the same pair of readings with the labels exchanged, and the series uses $-i$ for the direction from an object to its observable, the sign that makes the scalar part of a four-momentum positive. The comparison with the Wick coefficient map is in *Interpretation of the Wick Rotation in the Biquaternion Universe*; the gradient and its slices are in *Operator and Calculus Conventions*.
 
-The glyph of the observable. The informational half is $\tilde H_\Psi$, and its coefficients are the informational letters,
+The glyph of the observable. The observable is $\tilde Q_\Psi$, one element of $\mathbb{B}_{\Psi}$ and not the generic half of anything, and its coefficients are the informational letters,
 
 $$
 \tilde H_\Psi = h_t\,e_t + i\vec h_\Psi, \qquad \vec h_\Psi = h'_x\vec e_x + h'_y\vec e_y + h'_z\vec e_z ,
@@ -344,7 +344,7 @@ with $r'_t$ and $h_t$ the material and informational temporal coordinates, both 
 
 The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
-Three letters for three objects. The general biquaternion is $\tilde Q$. Its material half is $\tilde R$, the anti-Hermitian coordinate $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$, and its informational half is $\tilde H_\Psi$, the Hermitian element that the physics reads as the observable. The subscript carries the sector and the letter the glyph: $q$ for $\tilde Q$, $r$ for $\tilde R_\Phi$, $h$ for $\tilde H_\Psi$. The four numbers of the informational half are therefore written $h_t\,e_t+i\vec h_\Psi$, and the same four numbers, read as coefficients of the general element, are $q_t$ and $q'_{\imath}$, with $q'_t=r'_t$, $q_{\imath}=r_{\imath}$, $h_t=q_t$ and $h'_{\imath}=q'_{\imath}$. A bare $h$ without a subscript remains the Planck constant, and $\vec h_\Psi$ stays distinct from the Bloch vector $\vec s_{\Psi}$ of the state $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$.
+Four letters, and two objects beside the halves. The general biquaternion is $\tilde Q$, and its halves are $\tilde Q_\Psi$ and $\tilde Q_\Phi$. Two particular elements take letters of their own: the material coordinate $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$, one element of $\mathbb{B}_{\Phi}$, and the observable $\tilde Q_\Psi=q_t\,e_t+i\vec Q_\Psi$, one element of $\mathbb{B}_{\Psi}$. Neither is the generic half of the other, and neither is added to the other to make a general element. The subscript carries the sector and the letter the glyph: $q$ for $\tilde Q$, $r$ for $\tilde R_\Phi$, $h$ for $\tilde H_\Psi$. Reading a particular element in the generic slots is a dictionary and not an identity: when the element is the coordinate, $q'_t=r'_t$ and $q_{\imath}=r_{\imath}$; when it is the observable, $q_t=q_t$ and $q'_{\imath}=h'_{\imath}$. A bare $h$ without a subscript remains the Planck constant, and $\vec Q_\Psi$ stays distinct from the Bloch vector $\vec s_{\Psi}$ of the state $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$.
 
 ## The Conjugations
 

@@ -345,7 +345,7 @@ The norm used in this section is the Hermitian norm $\langle\cdot\rangle_*$, the
 
 | object | sector | property | dynamical role |
 | --- | --- | --- | --- |
-| Hamiltonian $\tilde H_\Psi$ | $\mathbb{B}_{\Psi}$ | Hermitian | the observable; reversible through $-i\tilde H_\Psi$ |
+| Hamiltonian $\tilde H_\Psi$ | $\mathbb{B}_{\Psi}$ | Hermitian | the energy; reversible through $-i\tilde H_\Psi$; a general observable is written $\tilde Q_\Psi$ |
 | generator $-i\tilde H_\Psi$ | $\mathbb{B}_{\Phi}$ | anti-Hermitian | unitary, norm-preserving flow |
 | width $\Gamma$ | centre (a number) | $\Gamma\ge0$ | decay rate of the eliminated channel |
 | pole $z_\star$ | centre (a number) | second sheet | fixes the decay law over its window |
@@ -779,7 +779,7 @@ What would fix $h_0$ is a derivation of $\frac{1}{2\pi}$ from the algebra. The c
 | the norm of the exponential is fixed by three numbers | established | the law of *Relations between the Biquaternion Exponential and the Fourier Kernel*; checked to $1.4\times10^{-15}$ |
 | the two sectors meet the discriminant locus only diabolically | corpus result | $B^2=\sum_{\imath\in\{x,y,z\}} Q_{\imath}^2\ge0$ for a real vector part, $-\sum_{\imath\in\{x,y,z\}} q_{\imath}^2\le0$ for a Hermitian element; 100 draws, $\operatorname{Im}B^2=0$ |
 | a survival probability can fall while the total is conserved | established | band model, 2000 levels: $P_0$ falls $1\to0.135$, total norm $1.000000000$; checked |
-| the survival probability leaves one quadratically | corpus result | $P=1-(2\pi)^{2} \delta^{2}\,\tilde{H}_{\Psi}^{2}\,{r'_{t}}^{2}+O(r'{}^4_t)$; band model $(1-P)/r_t^{\prime 2}=0.800$ vs $g^2N=0.8$ |
+| the survival probability leaves one quadratically | corpus result | $P=1-(2\pi)^{2} \delta^{2}\,\tilde{ Q}_{\Psi}^{2}\,{r'_{t}}^{2}+O(r'{}^4_t)$; band model $(1-P)/r_t^{\prime 2}=0.800$ vs $g^2N=0.8$ |
 | the exponential is an intermediate-time fit, not the law | corpus result | quadratic start, power-law tail; deficit ratio $6287$ at $r'_t=10^{-4}$ |
 | the width is the imaginary part of the central self-energy | corpus result | *The Unstable State and the Complex Energy Pole* |
 | in the effective description the damping is the Hermitian part of $G$ | established | $G=-i\tilde H_{\Psi,\mathrm{eff}}=-\frac12\tilde\Gamma-i\tilde H_\Psi$; checked |
@@ -839,7 +839,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 | $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | the state, $\lvert\vec s_{\Psi}\rvert\le1$ |
 | $S(\tilde{Ϛ}_{\Psi})=h((1+\lvert\vec s_{\Psi}\rvert)/2)$ | the von Neumann entropy |
 | $P=2\langle\tilde{Ϛ}_{\Psi},\tilde{Ϛ}_{\Psi}\rangle_*$ | the purity, $P+2\langle\tilde{Ϛ}_{\Psi}\rangle_\natural=1$ |
-| $\tilde H_\Psi$ | the Hermitian Hamiltonian or observable, $\tilde H_\Psi=\tilde H_\Psi^{*}$ |
+| $\tilde H_\Psi$ | the Hermitian Hamiltonian, $\tilde H_\Psi=\tilde H_\Psi^{*}$; a general Hermitian observable is $\tilde Q_\Psi$ |
 | $\tilde\Gamma$ | the Hermitian width element, $\tilde\Gamma=\tilde\Gamma^{*}\ge0$, of the eliminated channel |
 | $\tilde H_{\Psi,\mathrm{eff}}=\tilde H_\Psi-\frac{i}{2}\tilde\Gamma$ | the effective Hamiltonian of the reduced slot, a shorthand, not an element of the algebra |
 | $G=-i\tilde H_{\Psi,\mathrm{eff}}$ | the derivative-form generator, $G=-\frac12\tilde\Gamma-i\tilde H_\Psi$ |

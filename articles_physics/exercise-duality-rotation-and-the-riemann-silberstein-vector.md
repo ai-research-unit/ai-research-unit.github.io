@@ -399,7 +399,7 @@ One defect in the parent is recorded, and one earlier reading of it is withdrawn
 | $\tilde F\tilde F^{*} = \frac{2W}{\epsilon}e_t + \frac{2i}{c\epsilon}\vec S$ | Hermitian form (in $\mathbb{B}_{\Psi}$) |
 | $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$ | Electric four-current; enters as $Z\,\tilde J_{\Phi}$, $Z=\sqrt{\mu/\epsilon}$ |
 | $\tilde\nabla_\Phi\tilde F = -Z\,\tilde J_{\Phi}$ | Biquaternionic Maxwell equation |
-| $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)=2\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*} = 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
+| $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi)=2\langle\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\rangle_{*} = 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 

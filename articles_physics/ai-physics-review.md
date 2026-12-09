@@ -82,7 +82,7 @@ It is positive definite on the whole algebra, $\langle\tilde Q,\tilde Q\rangle_{
 
 The scalar part. $\mathrm{Sc}$ is the coefficient of $e_t$. It is defined on $\mathbb{B}$ before any matrix is chosen, and it turns the product into a number. No representation enters.
 
-The restriction to $\mathbb{B}_{\Psi}$. An element of the sector is $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t,\vec h_\Psi$ real, so $\tilde H_\Psi^{*}=\tilde H_\Psi$. The Hermitian form therefore equals the plain form there,
+The restriction to $\mathbb{B}_{\Psi}$. An element of the sector is $\tilde Q_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t,\vec h_\Psi$ real, so $\tilde Q_\Psi^{*}=\tilde Q_\Psi$. The Hermitian form therefore equals the plain form there,
 
 $$
 \langle\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2}\rangle_{*}=\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2})=h_{t,1}h_{t,2}+\vec h_{\Psi,1}\cdot\vec h_{\Psi,2} ,
@@ -108,7 +108,7 @@ p=\frac{\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}}{\langle\tilde{Ϛ}_{\P
 =h_t+\vec s_{\Psi}\cdot\vec h_\Psi.
 $$
 
-The star is the Hermitian conjugation; it is inert here because $\tilde{Ϛ}_{\Psi}$ and $\tilde H_\Psi$ are Hermitian, and it is kept because $\langle\cdot,\cdot\rangle_{*}$ is the form that is positive definite on the whole algebra. For $\tilde H_\Psi=\tilde\Pi_{\mathrm{id}}(\vec u)$ this is $\tfrac12(1+\vec s_{\Psi}\cdot\vec u)$, which lies in $[0,1]$ when $|\vec s_{\Psi}|\le1$, and the weights of the two outcomes $\tilde\Pi_{\mathrm{id}}$ and $e_t-\tilde\Pi_{\mathrm{id}}$ sum to one. This is the Born rule on the sector, and it is complete before any matrix is chosen.
+The star is the Hermitian conjugation; it is inert here because $\tilde{Ϛ}_{\Psi}$ and $\tilde Q_\Psi$ are Hermitian, and it is kept because $\langle\cdot,\cdot\rangle_{*}$ is the form that is positive definite on the whole algebra. For $\tilde H_\Psi=\tilde\Pi_{\mathrm{id}}(\vec u)$ this is $\tfrac12(1+\vec s_{\Psi}\cdot\vec u)$, which lies in $[0,1]$ when $|\vec s_{\Psi}|\le1$, and the weights of the two outcomes $\tilde\Pi_{\mathrm{id}}$ and $e_t-\tilde\Pi_{\mathrm{id}}$ sum to one. This is the Born rule on the sector, and it is complete before any matrix is chosen.
 
 #### The quaternionic form: the interval
 
@@ -162,7 +162,7 @@ $$
 
 This is the Hermitian form, not a fifth form. It is used only at normalisation; the Born weight itself is stated in the quantum section as the normalised Hermitian form.
 
-What the matrix trace does not supply. It is not defined on $\mathbb{B}$ before a representation is chosen; $\mathrm{Sc}$ is. Its factor is the dimension of the representation, while $\mathrm{Sc}$ and the Hermitian form do not depend on it. The matrix trace of a positive product is the Hilbert–Schmidt inner product, and on the algebra it reads $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^{1/2}\tilde H_\Psi\tilde{Ϛ}_{\Psi}^{1/2})\ge0$ for $\tilde{Ϛ}_{\Psi},\tilde H_\Psi\ge0$; that non-negativity is the reason the star belongs in the probability reading.
+What the matrix trace does not supply. It is not defined on $\mathbb{B}$ before a representation is chosen; $\mathrm{Sc}$ is. Its factor is the dimension of the representation, while $\mathrm{Sc}$ and the Hermitian form do not depend on it. The matrix trace of a positive product is the Hilbert–Schmidt inner product, and on the algebra it reads $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^{1/2}\tilde Q_\Psi\tilde{Ϛ}_{\Psi}^{1/2})\ge0$ for $\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\ge0$; that non-negativity is the reason the star belongs in the probability reading.
 
 ### One operation, three uses
 

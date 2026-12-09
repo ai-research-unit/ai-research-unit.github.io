@@ -464,7 +464,7 @@ So the plain form is a flag and not a metric. It says which half an element belo
 The pairing also crosses the split. For one element of each sector the scalar part is purely imaginary,
 
 $$
-\mathrm{Sc}(\tilde R_\Phi\tilde H_\Psi)=i\bigl(q'_tq_t-(\vec q,\vec q')\bigr),
+\mathrm{Sc}(\tilde Q_\Phi\tilde Q_\Psi)=i\bigl(q'_tq_t-(\vec q,\vec q')\bigr),
 $$
 
 the Minkowski pairing of the two four-vectors multiplied by $i$, with $\vec q$ and $\vec q'$ the spatial parts of the two elements. The quaternionic form of the same two elements is $i\bigl(q'_tq_t+(\vec q,\vec q')\bigr)$, and the difference is the sign of the spatial term, which is the first slot.
@@ -689,7 +689,7 @@ The four cuts are four and not one. A degenerate biquaternion is not the same ob
 | $O_4(\mathbb{C})$, $\mathrm{U}(4)$, $\mathrm{U}(1,3)$ | the isometry groups, of real dimensions $12$, $16$ and $16$ |
 | $\omega(\tilde X,\tilde Y)$ | the alternating companion, $\operatorname{Im}H$, of ranks $2$ and $6$ on the complex subspaces and $0$ on the four real-type ones |
 | $z_\pm=e_t\pm i\vec e_x$ | the pair of zero divisors, $z_+z_-=0$ |
-| $\tilde R_\Phi$, $\tilde H_\Psi$ | a material element, $i q'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, and an informational element, $q_te_t+i(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z)$ |
+| $\tilde Q_\Phi$, $\tilde Q_\Psi$ | the material part, $i q'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, and the informational part, $q_te_t+i(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z)$ |
 | $\lVert\tilde Q\rVert$ | the topological norm, $H(\tilde Q)^{1/2}$ |
 | $\mathcal Z$ | the zero divisors; $\{N=0\}=\{0\}\cup\mathcal Z$ |
 

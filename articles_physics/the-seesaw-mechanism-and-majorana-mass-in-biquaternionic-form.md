@@ -184,19 +184,19 @@ The relation between the two descriptions. The effective operator and the seesaw
 **The tree-level matching.** The light mass can be derived rather than diagonalised. Take the renormalisable Lagrangian of one generation with a singlet $N_R$,
 
 $$
-\mathcal{L} = y\,\bar{L}\tilde H_\Psi N_R + \text{h.c.} + \frac{M_R}{2}\,\overline{N_{R,c}}N_R + \cdots ,
+\mathcal{L} = y\,\bar{L}\tilde H_{\mathrm{hgs}} N_R + \text{h.c.} + \frac{M_R}{2}\,\overline{N_{R,c}}N_R + \cdots ,
 $$
 
-where $y$ is the Yukawa coupling, $\tilde H_\Psi=i\sigma_2 H^{*}$ the charge-conjugate doublet, and $L$ the lepton doublet. The field $N_R$ is heavy and has no kinetic term in the low-energy description; its classical equation of motion is
+where $y$ is the Yukawa coupling, $\tilde H_{\mathrm{hgs}}=i\sigma_2 H_{\mathrm{hgs}}^{*}$ the charge-conjugate doublet of the Higgs, $H_{\mathrm{hgs}}$, and $L$ the lepton doublet. The subscript names the object and the tilde marks its conjugate; this is not the Hermitian element of the biquaternion algebra. The field $N_R$ is heavy and has no kinetic term in the low-energy description; its classical equation of motion is
 
 $$
-\overline{N_{R,c}} = -\frac{y}{M_R}\,\bar{L}\tilde H_\Psi ,
+\overline{N_{R,c}} = -\frac{y}{M_R}\,\bar{L}\tilde H_{\mathrm{hgs}} ,
 $$
 
 which is algebraic, so the heavy field can be eliminated exactly at tree level. Substituting it back gives a dimension-five operator among the light fields alone,
 
 $$
-\mathcal{L}_5 = -\frac{y^2}{M_R}\,(\bar{L}\tilde H_\Psi)(\tilde H_\Psi^{T}L^{c}) + \text{h.c.},
+\mathcal{L}_5 = -\frac{y^2}{M_R}\,(\bar{L}\tilde H_{\mathrm{hgs}})(\tilde H_{\mathrm{hgs}}^{T}L^{c}) + \text{h.c.},
 $$
 
 the Weinberg operator, with coefficient $c_5/\Lambda = y^2/M_R$. After electroweak symmetry breaking the operator generates the light Majorana mass

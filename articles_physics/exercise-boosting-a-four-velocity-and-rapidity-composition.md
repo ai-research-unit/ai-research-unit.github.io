@@ -149,7 +149,7 @@ P P^\dagger = \left(a^2 + |\vec q|^2 + |\vec w|^2\right) + 2i\left(a\vec w + \ve
 \equiv \Sigma + i\vec T.
 \tag{7}
 $$
-The element $PP^\dagger$ is Hermitian and positive (it is $\tilde{H}_\Psi^2$ for the required boost), so it has a unique positive Hermitian square root
+The element $PP^\dagger$ is Hermitian and positive (it is $\tilde{ Q}_\Psi^2$ for the required boost), so it has a unique positive Hermitian square root
 $$
 \tilde H_\Psi = \sqrt{PP^\dagger} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_4,
 \qquad
@@ -343,7 +343,7 @@ The following are left to the reader; they extend the same tools and use the sam
 
 5. **Boost in a medium.** Redo Problems 1–3 with the local speed of light $c = 1/\sqrt{\epsilon\mu}$ in place of the vacuum speed, treating $c$ as a fixed local constant. Which of the results (1)–(12) change, and which are invariant? Discuss the sense in which the rotor becomes a field when $\epsilon$ and $\mu$ vary from point to point.
 
-6. **A single four-velocity cannot see a rotation.** For a general unit-norm $P = \tilde H_\Psi\tilde u_{\mathrm r}$ show that the four-velocity of the frame reached from rest is $i\,P^{-1}(P^{-1})^{*} = i\,\tilde u_{\mathrm r}^{-1}(\tilde H_\Psi^{\natural})^2\tilde u_{\mathrm r}$, and that $\tilde H_\Psi$ alone (a boost) gives a different four-velocity unless $\tilde u_{\mathrm r}$ commutes with $(\tilde H_\Psi^{\natural})^2$. Reconcile this with Problem 4(d).
+6. **A single four-velocity cannot see a rotation** For a general unit-norm $P = \tilde Q_\Psi\tilde u_{\mathrm r}$ show that the four-velocity of the frame reached from rest is $i\,P^{-1}(P^{-1})^{*} = i\,\tilde u_{\mathrm r}^{-1}(\tilde Q_\Psi^{\natural})^2\tilde u_{\mathrm r}$, and that $\tilde Q_\Psi$ alone (a boost) gives a different four-velocity unless $\tilde u_{\mathrm r}$ commutes with $(\tilde Q_\Psi^{\natural})^2$.. Reconcile this with Problem 4(d).
 
 ## Summary
 

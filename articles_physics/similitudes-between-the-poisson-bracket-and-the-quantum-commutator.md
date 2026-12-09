@@ -365,7 +365,7 @@ In the biquaternion framework, the observables are the Hermitian elements of $\m
 | $e_t,\vec e_x,\vec e_y,\vec e_z$; $i$ | Quaternion basis ($\vec e_{\imath}^2=-e_t$); scalar imaginary ($i^2=-1$) |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | Hermitian (observables) and anti-Hermitian (generators) subspaces |
 | $\mathbb{B}_{H}$ | Real-quaternion subspace |
-| $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ | Hermitian observable |
+| $\tilde Q_\Psi=q_t\,e_t+i\vec Q_\Psi$ | Hermitian observable |
 | $[\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2}]=-2(\vec h_{\Psi,1}\times\vec h_{\Psi,2})$ | Biquaternion commutator, no action constant |
 | $\tilde S_{\Psi,k}=(\frac{1}{4\pi})i\vec e_{\imath}$ | Spin-$\tfrac12$ observables |
 | $2\,\mathrm{Sc}(\tilde Q\tilde H_\Psi)$ | Pairing formula |
