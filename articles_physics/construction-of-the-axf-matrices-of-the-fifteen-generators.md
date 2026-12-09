@@ -124,7 +124,7 @@ The doublet reading, three sentences, and then dropped. The same abstract genera
 
 ## Part II. The Fifteen of $\mathfrak{su}(4)$ in Three Steps
 
-The construction is the one of Building the Two Bases of $\mathfrak{su}(4)$ from the Axis-Free Left and Right Matrices, and it has three steps. Step 1 names the raw material; Step 2 makes the sixteen words and deletes the trace; Step 3 sums and subtracts the six pairs. Steps 1 and 2 are forced. Step 3 is one choice, and it is the choice that puts one plane in one array. The choice is not arbitrary even so: §*The Unique Property of the Physics Base* of that article proves the pair resolution is the only basis of the fifteen that a diagonal adjoint $M^2$ admits, with "one plane", "eigenline of the pair" and "diagonal mass matrix" three names for one condition.
+The construction has three steps. Step 1 names the raw material; Step 2 makes the sixteen words and deletes the trace; Step 3 sums and subtracts the six pairs. Steps 1 and 2 are forced. Step 3 is one choice, and it is the choice that puts one plane in one array. The choice is not arbitrary even so: the pair resolution is the only basis of the fifteen that a diagonal adjoint $M^2$ admits, with "one plane", "eigenline of the pair" and "diagonal mass matrix" three names for one condition.
 
 ### Step 1. Eight Arrays, Two of Them the Identity
 
@@ -336,7 +336,9 @@ $$
 $$
 **At $\theta=0.4$ the first gives $(0.921061,\,-0.389418,\,0,\,0)$**, and $\exp(\theta A_{tx})$ fixes $e_y$ and $e_z$. The half-angle in the second is the half in the definition of $T_{L,x}$ and nothing else. $T_{L,x}$ turns both its planes by $\tfrac{\theta}{2}$ in the same sense; $T_{R,x}$ turns $\{t,x\}$ by $\tfrac{\theta}{2}$ and $\{y,z\}$ by $-\tfrac{\theta}{2}$.
 
-The Gram, and the three entries that are not orthogonal. The fifteen are pairwise orthogonal in the trace form except the three of the frame,
+### The Gram, and the Three Entries That Are Not Orthogonal
+
+The fifteen are pairwise orthogonal in the trace form except the three of the frame,
 $$
 \operatorname{tr}\bigl(M_jM_k\bigr)=2\delta_{jk}+\bigl(1-\delta_{jk}\bigr),\qquad \operatorname{tr}\bigl(t_jt_k\bigr)=\tfrac12\delta_{jk}+\tfrac14\bigl(1-\delta_{jk}\bigr),
 $$

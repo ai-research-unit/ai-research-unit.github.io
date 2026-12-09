@@ -331,7 +331,7 @@ e^{-\theta_{\mathrm{rpd}}/2}\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})\l
 \qquad \theta_{\mathrm{rpd}}\to\infty,
 $$
 
-with the error $e^{-\theta_{\mathrm{rpd}}}/2$ on each coefficient. The limit is a Hermitian idempotent and therefore a null element, $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural}=0$. This is the boundary value computed in *The Massless Limit as a Boundary Value of the Polar Word*, §*The Limit at Infinite Rapidity*: the scale $\varrho=e^{-\theta_{\mathrm{rpd}}/2}$ collapses, the rapidity diverges, and the direction $e_t+i\vec e_x$ survives.
+with the error $e^{-\theta_{\mathrm{rpd}}}/2$ on each coefficient. The limit is a Hermitian idempotent and therefore a null element, $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural}=0$. This is the boundary value computed at infinite rapidity: the scale $\varrho=e^{-\theta_{\mathrm{rpd}}/2}$ collapses, the rapidity diverges, and the direction $e_t+i\vec e_x$ survives.
 
 **The rate.** The rapidity is not a free parameter along the orbit; it is the Rindler time. On the orbit $\rho=\text{const}$ the proper time is $\tau=\rho\upsilon_{\mathrm{rnd}}$, and a boost by $\theta_{\mathrm{rpd}}$ advances $\upsilon_{\mathrm{rnd}}$ by $\theta_{\mathrm{rpd}}$, so
 

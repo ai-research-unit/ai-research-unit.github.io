@@ -192,7 +192,7 @@ the vector units on the right being those of $\mathbb{H}$, and the scalar imagin
 $$
 \tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad Q_{\imath}=q_{\imath}+iq'_{\imath},
 $$
-the developed form of *Algebra and Element Conventions*, §*The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. This basis is called the **coefficient basis**, because its four coordinates are the coefficients of the developed form, and it is called **axis-free**, because no one of the three vector directions enters by a rule of its own.
+the developed form of *Algebra and Element Conventions*, §*The Elements and their Coefficients*. This basis is called the **coefficient basis**, because its four coordinates are the coefficients of the developed form, and it is called **axis-free**, because no one of the three vector directions enters by a rule of its own.
 
 **The multiplication table.** Every matrix below is read from this table and from nothing else:
 
@@ -911,7 +911,7 @@ $$
 $$
 The identity uses $\operatorname{Tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}(\tilde Q)$, which is the reduction formula of §*The Isomorphism*. Both were checked on a general element with complex coefficients.
 
-**A matrix frame is a coordinate, not an object.** The Dirac, Weyl and Majorana matrices are three bases of the same algebra, related by $\mathsf X\,(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}})\,\mathsf X^{-1}$ with $\mathsf X$ invertible. A change of frame is a change of basis, and the normal forms are those of §*The Operator $L_{\tilde Q}R_{\tilde P,\Phi}$* in *Operators Acting on Two Sides*. No statement of the corpus depends on the basis written.
+**A matrix frame is a coordinate, not an object.** The Dirac, Weyl and Majorana matrices are three bases of the same algebra, related by $\mathsf X\,(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}})\,\mathsf X^{-1}$ with $\mathsf X$ invertible. A change of frame is a change of basis, and the normal forms are those of the sector-labelled operator $L_{\tilde Q}R_{\tilde P,\Phi}$, §*The Operator $L_{\tilde Q}R_{\tilde Q_2}$* of *Operators Acting on Two Sides*. No statement of the corpus depends on the basis written.
 
 **The presentation is the stronger one for the corpus's purpose.** Four things are carried by the algebra and not by a chosen matrix frame. The state is an element of $\mathbb{B}$, and the left regular module is the Dirac spinor space, so no column and no minimal left ideal has to be chosen. The pairing $\operatorname{Tr}\mathsf M_2(\tilde Q_1\tilde Q_2^{*})$ and the three involutions are fixed by the algebra, whereas the Dirac adjoint needs a chosen time generator. The two real sectors $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ and the $i r'_t$ metric are part of the data. The frame is internal: it is a set of basis operators, not an array of matrices carried from outside. The Clifford algebra is recovered from these data; the data are not recovered from the algebra.
 

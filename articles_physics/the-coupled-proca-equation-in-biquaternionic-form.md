@@ -256,7 +256,7 @@ so the shift is one number in the frequency and $2\pi$ times it in the angular f
 
 **The vector potential is not a shift.** For a purely magnetic constant potential, $\tilde C$ is a pure vector and does not commute with the units; the determinant is no longer a function of $\omega^2$, the two transverse roots separate, and the longitudinal root is the one the constraint fixes. The article records the structure and not a closed formula: the roots are the zeros of a $4\times4$ determinant and this article does not solve it in general.
 
-What a constant potential is. It has zero curvature, so it is pure representative up to a constant, so its whole effect is the reparameterisation of the phase. That is why the scalar case is an exact shift and why the vector case is a change of basis rather than a change of spectrum. The statement is the polar companion's §*The Local Transformation Is a Phase Translation*, read in the element form, and it is the frequency-space half of the symbol's split between a translation and an obstruction, which is §*The Symbol With a Connection* of the Fourier article.
+What a constant potential is. It has zero curvature, so it is pure representative up to a constant, so its whole effect is the reparameterisation of the phase. That is why the scalar case is an exact shift and why the vector case is a change of basis rather than a change of spectrum. The statement is the polar companion's, read in the element form, and it is the frequency-space half of the symbol's split between a translation and an obstruction, which is §*The Symbol With a Connection* of the Fourier article.
 
 ## The Current
 

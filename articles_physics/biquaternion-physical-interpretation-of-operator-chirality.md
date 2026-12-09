@@ -49,7 +49,7 @@ The order of the article. §*Operator Chirality in One Page* gives the definitio
 
 **What this buys physically.** The object that the older routes obtained after adjoining a root and complexifying the algebra is here one operator, reached without adjoining anything. Any scalar-free $u$ with $u^2=-e_t$ produces it: the basis operator $-iR_u$ squares to the identity, has trace zero, and has spectrum $\pm1$ with two eigenvalues of each sign. Its side is not chosen but read, because the basis operator is a right multiplier by construction. Nothing is adjoined, no root is chosen, no module is declared, and no direction of space is named.
 
-**What it costs.** Nothing is said about states. The slot is a property of an operator, and §*The Dirac Equation Reads the Sides* shows how that property reaches the equation.
+**What it costs.** Nothing is said about states. The slot is a property of an operator, and §*How the Sides Read a Field Equation* shows how that property reaches the equation.
 
 ## The Operator That Realises the Split
 The object. Take a single element $u$ of the algebra, scalar-free and with $u^2=-e_t$. The basis operator is
