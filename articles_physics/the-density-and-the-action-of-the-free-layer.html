@@ -89,7 +89,7 @@ whole content and the reason the integral adds nothing to the count.</p>
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
--\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f
+-\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
 +M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .\;}
 $$</p>
 <p>Every term is quadratic; every coefficient is a mass or a normalisation; no coupling appears. The four lines are the
@@ -121,7 +121,7 @@ normalisation. The mass terms carry $M_W^2$ and $\tfrac12M_Z^2$, and the relativ
 normalisation: $W^\pm$ is complex, $Z$ is real.</p>
 <p><strong>The fermion line.</strong> The fermion line is the sum of the twelve Dirac kinetic terms and masses:</p>
 <p>$$
-\mathcal L_{1/2}=-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f .
+\mathcal L_{1/2}=-\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f .
 $$</p>
 <p>The derivative is ordinary, because the gauge field has been removed from the covariant derivative. The mass term is
 the only place the Yukawa block survives: the $h\bar ff$ coupling is deleted, and the mass is kept.</p>
@@ -168,8 +168,8 @@ $$</p>
 <p>with the mass terms contributing $\eta_{\mu\nu}$ times the mass Lagrangian. The fermion line's stress is</p>
 <p>$$
 T^{(\mathrm f)}_{\mu\nu}
-=\tfrac{i}{2}\left(i\bar\psi\,\vec e_{\mu}(\partial_\nu\psi)\,\vec e_{\mathrm{spt}(\mu)}
--\partial_\nu\left(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)}\right)\right)-\eta_{\mu\nu}\mathcal L_{1/2},
+=\tfrac{i}{2}\left(i\bar{\tilde{Ξ}}\,\vec e_{\mu}(\partial_\nu\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)}
+-\partial_\nu\left(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)}\right)\right)-\eta_{\mu\nu}\mathcal L_{1/2},
 $$</p>
 <p>and the scalar line's stress is</p>
 <p>$$
@@ -195,12 +195,12 @@ independent because the lines are independent.</p>
 $$</p>
 <p>which is the Proca equation for the massive vectors and Maxwell's equation for the massless ones. The relative sign of
 the two terms is the one that makes the dispersion $k^2=m^2$ and the energy positive.</p>
-<p><strong>The fermion.</strong> Varying $\bar\psi_f$ gives the Dirac equation:</p>
+<p><strong>The fermion.</strong> Varying $\bar{\tilde{Ξ}}_f$ gives the Dirac equation:</p>
 <p>$$
-\frac{\delta S}{\delta\bar\psi_f}
-=\left(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f\right)\psi_f=0 .
+\frac{\delta S}{\delta\bar{\tilde{Ξ}}_f}
+=\left(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f\right)\tilde{Ξ}_f=0 .
 $$</p>
-<p>The variation with respect to $\psi_f$ gives the conjugate equation.</p>
+<p>The variation with respect to $\tilde{Ξ}_f$ gives the conjugate equation.</p>
 <p><strong>The scalar.</strong> Varying $h$ gives the Klein–Gordon equation:</p>
 <p>$$
 \frac{\delta S}{\delta h}
@@ -235,7 +235,7 @@ nonlinear term to iterate and no perturbative expansion to truncate.</p>
 </tr>
 <tr>
 <td>fermions</td>
-<td>$(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_f=0$</td>
+<td>$(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_f=0$</td>
 </tr>
 <tr>
 <td>scalar</td>

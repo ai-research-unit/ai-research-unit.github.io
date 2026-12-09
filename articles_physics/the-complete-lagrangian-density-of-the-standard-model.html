@@ -86,6 +86,9 @@
 +\mathcal L_{1,\mathrm{top}}.
 $$</p>
 <p>The five terms are the five blocks. $\mathcal L_{1}$ is the spin-1 term; $\mathcal L_{1/2}$ the spin-1/2 term; $\mathcal L_{0}$ the spin-0 term; $\mathcal L_{1/2\otimes0}$ the spin-1/2–spin-0 interaction term; and $\mathcal L_{1,\mathrm{top}}$ the spin-1 topological term. The first four are the spin blocks; the fifth is the topological term.</p>
+<p><strong>The writing without a field strength.</strong> One of the writings below is not in the usual list: the density with
+every curvature replaced by the connection that defines it. Two of the five blocks change under it and three do not, and
+§<em>The Writing Without Field Strengths</em> states what the replacement shows and what it costs.</p>
 <p><strong>The question.</strong> The writings below are not rival theories. They are the same density in different variables, different gauges and different groupings. No one of them is more correct than another. The question is what each one makes visible.</p>
 <p><strong>The domain.</strong> The Standard Model exists below $M_{\mathrm{VR}}$, the energy of the vacuum restructuring. Above it the group is $\mathrm{SU}(4)$ and the fifteen directions are massless; below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, and the five terms below are the theory. Every term here is a below-VR object.</p>
 <p>"Complete" means complete at dimension four, with the field content of the minimal Standard Model. The tower above dimension four, and the covariant-gauge form with its ghosts, lie outside this article. The first is a different truncation; the second is the same theory in another gauge.</p>
@@ -210,7 +213,7 @@ with
 $$
 \begin{aligned}
 \mathcal L_{1}&amp;=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
-\mathcal L_{1/2}&amp;=-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+\mathcal L_{1/2}&amp;=-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&amp;=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
@@ -218,7 +221,17 @@ $$
 \mathcal L_{1,\mathrm{top}}&amp;=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
 $$</p>
-<p>One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields, and
+<p>One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields. It is the curvature of the connection it belongs to,
+$$
+F_{a,\mu\nu}=\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}+g\,f_{abc}A_{b,\mu}A_{c,\nu},
+$$
+with $(A_{a,\mu},g,f_{abc})$ equal to $(G_{a,\mu},g_s,f^{\mathrm{SU}(3)}_{abc})$ in the colour factor,
+$(W_{a,\mu},g,\varepsilon_{abc})$ in the weak factor and $(B_\mu,g_Y,0)$ in the hypercharge factor. The last has no
+commutator term, because $\mathrm U(1)_Y$ is Abelian; the first two have the triple and quartic self-couplings that the
+commutator produces, and those are the vertices of $\mathcal L_1$ that are not written separately. The sign of the
+commutator term is the convention tied to the sign of $ig$ in $D_\mu$, and nothing in this article depends on it,
+because only $F_{a,\mu\nu}F_{a,\mu\nu}$ and $G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ appear.</p>
+<p>The covariant derivative is
 $$
 D_\mu=\partial_\mu+ig_s\sum_aT_aG_{a,\mu}+ig\sum_a\tau_aW_{a,\mu}+ig_YYB_\mu,
 $$
@@ -228,7 +241,7 @@ $$
 \mathcal L_{1/2}^{\mathrm{gi}}
 =\mathcal L_{1/2}(D)
 -\mathcal L_{1/2}(\partial)
-=-\sum_f\sum_\mui\bar\psi_f\,\vec e_{\mu}\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f\,\vec e_{\mathrm{spt}(\mu)}.
+=-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}.
 $$
 Here $\mathcal L_{1/2}(\partial)$ is the same block with $D_\mu$ replaced by $\partial_\mu$. It is the same term written as vertices. Using $D_\mu$ shows that the split between the fermion kinetic term and the gauge interaction is artificial: the gauge interaction is already inside $D_\mu$. The five-block table therefore places the gauge interaction inside the spin-1/2 term.</p>
 <p>This writing shows the five terms and the symmetry content in one display. It hides the separation of the three gauge factors, the physical vector masses and the individual vertices.</p>
@@ -240,7 +253,7 @@ Here $\mathcal L_{1/2}(\partial)$ is the same block with $D_\mu$ replaced by $\p
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&amp;
--\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}={}&amp;
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -277,14 +290,14 @@ $$</p>
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&amp;
--\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}={}&amp;
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu\tfrac{g^2}{8}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
 +\sum_\mu\tfrac18(v+h)^2\left(gW_{3,\mu}-g_YB_\mu\right)^2\\
 &amp;-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&amp;
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+-\sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f-\sum_f\tfrac{m_f}{v}h\,\bar{\tilde{Ξ}}_f\tilde{Ξ}_f,\\
 \mathcal L_{1,\mathrm{top}}={}&amp;
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -307,7 +320,7 @@ $$</p>
 \mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&amp;
--\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}={}&amp;
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -336,7 +349,242 @@ $$
 &amp;-\tfrac{g_s^2}{4}\sum_{a,b,c,d,e}\sum_{\mu\nu}f_{abc}f_{ade}G_{b,\mu}G_{c,\nu}G_{d,\mu}G_{e,\nu},
 \end{aligned}
 $$
-and $\mathcal L_W^{\mathrm{exp}}$ the same expression with $W_{a,\mu}$, $g$ and the $\mathrm{SU}(2)$ structure constants. This is the full unbroken-basis writing with every gauge vertex visible. It shows the triple and quartic vertices one by one; it hides the compactness of the curvature.</p>
+and
+$$
+\begin{aligned}
+\mathcal L_W^{\mathrm{exp}}={}&amp;
+-\tfrac14\sum_a\sum_{\mu\nu}(\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu})^2\\
+&amp;-\tfrac{g}{2}\sum_{a,b,c}\sum_{\mu\nu}\varepsilon_{abc}(\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu})W_{b,\mu}W_{c,\nu}\\
+&amp;-\tfrac{g^2}{4}\sum_{a,b,c,d,e}\sum_{\mu\nu}\varepsilon_{abc}\varepsilon_{ade}W_{b,\mu}W_{c,\nu}W_{d,\mu}W_{e,\nu},
+\end{aligned}
+$$
+with the coupling $g$ and the weak structure constants $\varepsilon_{abc}$ standing where $g_s$ and $f_{abc}$ stand,
+and
+$$
+\mathcal L_B^{\mathrm{exp}}
+=-\tfrac12\sum_{\mu\nu}(\partial_\mu B_\nu)(\partial_\mu B_\nu)
+ +\tfrac12\sum_{\mu\nu}(\partial_\mu B_\nu)(\partial_\nu B_\mu),
+$$
+the Abelian square split into its two contractions, whose derivation is §<em>The Writing Without Field Strengths</em>. This
+is the full unbroken-basis writing with every gauge vertex visible. It shows the triple and quartic vertices one by one; it hides the compactness of the curvature.</p>
+<h2 id="the-writing-without-field-strengths">The Writing Without Field Strengths</h2>
+<p><strong>The question.</strong> The field strength is not an independent field. It is a definition applied to the connection,</p>
+<p>$$
+F_{a,\mu\nu}=\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}+g\,f_{abc}A_{b,\mu}A_{c,\nu},
+$$</p>
+<p>so a density written with curvatures is a density in which that definition has been left unexpanded. Insert it
+everywhere and what remains is built from connections, fermions and the scalar, and from nothing else. The question is
+what the resulting writing shows that the curvature writing does not, and what it costs.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>contains a field strength</th>
+<th>which one</th>
+<th>what the elimination produces</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{1}$</td>
+<td>yes</td>
+<td>$G_{a,\mu\nu}$, $W_{a,\mu\nu}$, $B_{\mu\nu}$</td>
+<td>kinetic, cubic and quartic pieces per non-Abelian factor; two first-derivative terms for the Abelian factor</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2}$</td>
+<td>no</td>
+<td>—</td>
+<td>nothing; $D_\mu$ holds connections and no curvature</td>
+</tr>
+<tr>
+<td>$\mathcal L_{0}$</td>
+<td>no</td>
+<td>—</td>
+<td>nothing; $g$ and $g_Y$ stand in $D_\mu H$ and reappear as $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_Y^2}\,v/2$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>no</td>
+<td>—</td>
+<td>nothing; the block carries no derivative</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1,\mathrm{top}}$</td>
+<td>yes</td>
+<td>$G_{a,\mu\nu}$ and its dual</td>
+<td>a divergence, the Chern–Simons form</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count is two of five.</strong> The two blocks that carry a curvature are the two whose terms are built from one. The
+other three are built from a connection, from a scalar, or from neither, and they are already written in the form the
+substitution produces. So the writing without field strengths is a rewriting of two blocks and not of the density as a
+whole; three of the five blocks are the same display in both writings, and that fact is itself a statement about
+where the gauge field enters the theory.</p>
+<p><strong>Three levels, and they are three different statements.</strong> <em>Substitution.</em> Replace $F$ by the definition wherever it
+stands. Nothing is dropped, nothing is integrated, no boundary term appears; the expression is the same expression in
+other letters, and calling it "the density without a field strength" is exact at this level and says nothing more.
+<em>Expansion.</em> Multiply out. For a non-Abelian factor the square produces three pieces — quadratic in the derivatives of
+the connection, cubic in the connection, quartic in the connection — and at this level the identity is exact
+pointwise, with no total derivative and no boundary condition. For the Abelian factor the cubic and quartic pieces are
+absent, because the commutator vanishes, and the quadratic part splits into two contractions. This is the level of
+§<em>The Gauge Vertices Expanded</em>. <em>Integration by parts.</em> Integrate the quadratic piece by parts and obtain a quadratic
+form in the connection alone, $B\,\mathcal K\,B$. This level is exact only in the action: the difference from the
+expansion is a total derivative, which the density does not annihilate and the integral does. It is the level at which
+the operator, its kernel and the count of states become visible, and
+<a href="the-complete-action-of-the-standard-model-the-integral-of-the-density.html">the action article</a> carries that step.
+Mixing the three levels is the usual source of error: the expansion is the honest pointwise writing, the quadratic
+form is the honest writing of the action, and the substitution is a change of letters that proves nothing.</p>
+<h3 id="the-abelian-factor">The Abelian factor</h3>
+<p>$$
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu}
+=-\tfrac12\sum_{\mu\nu}(\partial_\mu B_\nu)(\partial_\mu B_\nu)
+ +\tfrac12\sum_{\mu\nu}(\partial_\mu B_\nu)(\partial_\nu B_\mu).
+$$</p>
+<p>The right side is built from the gradient of the connection and from nothing else, and the identity is exact
+pointwise. The two terms are the two contractions a two-index object admits, the direct one and the transposed one,
+and their difference is the square of the antisymmetric part: this is what the field strength is, written out. The
+first term is the one the propagator is built from and the second is the one that makes the quadratic form
+transverse, and both are needed — either alone is not the density.</p>
+<p><strong>What the factor loses and what it keeps.</strong> The curvature $B_{\mu\nu}$ is gauge invariant; neither term on the right
+is, and only their combination is. So the Abelian block is the case in which the invariance is a cancellation between
+two terms of the same order, and the cancellation is the whole content of the statement $\mathrm U(1)_Y$ is a gauge
+theory. In the curvature writing that fact is invisible, because a gauge-invariant object was used to write it.</p>
+<h3 id="the-non-abelian-factors">The non-Abelian factors</h3>
+<p>The three pieces are written out in §<em>The Gauge Vertices Expanded</em>, for the colour factor and for the weak factor
+separately. Read as a table of coefficients, one non-Abelian factor contributes</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>piece</th>
+<th>coefficient</th>
+<th>powers of the connection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>kinetic</td>
+<td>$-\tfrac14$</td>
+<td>two, both differentiated</td>
+</tr>
+<tr>
+<td>cubic</td>
+<td>$-\tfrac{g}{2}$</td>
+<td>three, one differentiated</td>
+</tr>
+<tr>
+<td>quartic</td>
+<td>$-\tfrac{g^2}{4}$</td>
+<td>four, none differentiated</td>
+</tr>
+</tbody>
+</table></div>
+<p>and the three readings that follow are the reason the writing is worth having.</p>
+<p><strong>The interaction is the non-quadraticity.</strong> In the curvature writing the gauge self-interaction is inside one symbol
+and the block has one term per factor. In the expanded writing the same factor has three terms, and the two extra ones
+are the interaction. There is no separate interaction term and no potential: the cubic and quartic vertices are what
+the square of a connection-dependent object does when it is multiplied out, and the only reason they are absent in the
+Abelian case is that the commutator is zero there.</p>
+<p><strong>The coupling becomes a coefficient, not a letter inside a symbol.</strong> In $-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu}$
+the number $g$ stands inside the symbol $F$; from the printed density alone a reader cannot see that the theory has a
+coupling, nor how the three pieces of the square weigh against one another. In the expansion the coupling is a
+coefficient, and one number produces three coefficients in the fixed ratio $1:g:g^2$. That ratio is what "the gauge
+group has a single coupling" means, and §<em>Counting Conventions</em> states why this article keeps $g$ in $F$ and in
+$D_\mu$ rather than rescaling it away.</p>
+<p><strong>Gauge invariance becomes a cancellation.</strong> None of the three pieces is separately invariant. The kinetic piece
+alone is not, the cubic piece is not, the quartic piece is not; only the sum is, and the invariance of the sum is the
+cancellation among the three. In the curvature writing the same cancellation is invisible, because the curvature
+transforms homogeneously and its square is invariant on the nose. This is the practical danger of the expanded
+writing: a truncation that keeps some pieces and drops others destroys the symmetry, and the dropped piece does not
+look like a symmetry-restoring term. The symmetry is a property of the sum and of nothing smaller.</p>
+<p><strong>The Abelian factor is the exception, and only at the level of the action.</strong> For $\mathrm U(1)_Y$ the two writings
+differ by a total derivative and the two actions are literally equal, because there are no cubic or quartic pieces to
+differ about. For $\mathrm{SU}(3)_c$ and $\mathrm{SU}(2)_L$ the difference between the curvature writing and the
+expanded writing is not a total derivative, since the cubic and quartic pieces are not total derivatives. So "the field
+strength can be replaced" is true of all three factors as an identity of the density, and the difference it makes is
+of a different kind in the two cases.</p>
+<h3 id="the-complete-density-with-no-field-strength">The complete density with no field strength</h3>
+<p>$$
+\mathcal L=\mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}+\mathcal L_B^{\mathrm{exp}}
++\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}^{\mathrm{CS}},
+$$</p>
+<p>with the three expanded gauge blocks as written out in §<em>The Gauge Vertices Expanded</em>, and with the three blocks that
+carry no curvature restated here so that the display is one object:</p>
+<p>$$
+\begin{aligned}
+\mathcal L_{1/2}&amp;=-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+\mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1/2\otimes0}&amp;=
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},
+\end{aligned}
+$$</p>
+<p>and with $\mathcal L_{1,\mathrm{top}}^{\mathrm{CS}}$ the divergence form of the next paragraph. This is the complete
+Standard Model density at dimension four with no field strength anywhere in it. The field content, the gauge group,
+the representations, the parameters, the dimension of every operator and the on-shell amplitudes are those of the
+density of §<em>The Unbroken Gauge Basis</em>; the difference is which quantity is named.</p>
+<h3 id="the-topological-block-as-a-divergence">The topological block as a divergence</h3>
+<p>This block needs a statement of its own, because its elimination is not a substitution but an identity of a different
+kind. With the dual</p>
+<p>$$
+\tilde G_{a,\mu\nu}=\tfrac12\sum_{\rho\sigma}\varepsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}
+$$</p>
+<p>and the Chern–Simons current</p>
+<p>$$
+K_{a,\mu}=2\sum_{\nu\rho\sigma}\varepsilon_{\mu\nu\rho\sigma}
+\left(G_{a,\nu}\partial_\rho G_{a,\sigma}
++\tfrac{g_s}{3}f_{abc}G_{a,\nu}G_{b,\rho}G_{c,\sigma}\right),
+$$</p>
+<p>one has</p>
+<p>$$
+\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\sum_a\sum_\mu\partial_\mu K_{a,\mu}.
+$$</p>
+<p>The identity is exact pointwise, the weight cancels in the pair of indices it multiplies, and the right side contains
+no field strength — only connections and their gradients. The density is therefore a total derivative in both
+writings; the elimination is what makes the fact visible, because in the curvature writing the left side looks like a
+density of the same kind as the others.</p>
+<p><strong>What follows, and what does not.</strong> Because the density is a total derivative, $\theta$ multiplies a surface term and
+has no effect on the classical equations of motion in the interior. It does not follow that $\theta$ is unobservable:
+the integral of the density over a configuration with a non-trivial bundle is a count of quanta of action, the
+instanton number, so the parameter weights sectors and not field values. The distinction is exactly the distinction
+between a total derivative and a vanishing integral, and
+<a href="the-complete-action-of-the-standard-model-the-integral-of-the-density.html">the action article</a> draws it.</p>
+<p><strong>One caution.</strong> The current $K_{a,\mu}$ is not gauge invariant, so the divergence form of the block is gauge
+invariant only as a whole — which is the status the curvature form has as well, and neither writing is more local than
+the other in this block.</p>
+<h2 id="what-that-writing-shows-and-what-it-costs">What That Writing Shows, and What It Costs</h2>
+<p><strong>It shows five things that the curvature writing hides.</strong></p>
+<ol>
+<li><strong>The vertices.</strong> The cubic and quartic gauge couplings are lines of the expansion, with coefficients $-g_s/2$ and
+   $-g_s^2/4$ fixed by the structure constants. They are not separate terms added to a free theory; they are the
+   non-quadraticity of one object.</li>
+<li><strong>The coupling.</strong> One number produces three coefficients in the fixed ratio $1:g:g^2$, which is what a single gauge
+   coupling means and what a rescaled connection would hide behind one $1/g^2$.</li>
+<li><strong>The mechanism of invariance.</strong> Gauge invariance of $\mathcal L_1$ is a cancellation among three pieces, none of
+   which is invariant. This is why the covariant-gauge form of the theory is always written with the curvature: the
+   invariance is then manifest and the cancellation need not be tracked.</li>
+<li><strong>The degeneracy of the quadratic form, and with it the count.</strong> The operator $\mathcal K$ of the Abelian factor is
+   singular, its kernel is the pure-gauge direction, and gauge fixing is the choice of a complement. The count of
+   $2$ for the massless vector and $3$ for the massive one follows from one matrix, as the action article shows.</li>
+<li><strong>The boundary character of $\theta$.</strong> The parameter multiplies a divergence, so it acts through the global
+   sectors and not through field values. The curvature writing, with $\tilde G$ in it, does not display this.</li>
+</ol>
+<p><strong>It costs four things.</strong></p>
+<ol>
+<li><strong>The homogeneous transformation law.</strong> In the curvature writing $F\mapsto UFU^\dagger$ and the invariance of the
+   density is one line. In the connection writing $A\mapsto UAU^\dagger+\tfrac{i}{g}U\partial U^\dagger$: the
+   connection transforms inhomogeneously and the invariance has to be verified term by term. The one-line proof that
+   a gauge theory is renormalisable is a proof in the curvature writing.</li>
+<li><strong>The Lorentz representation content.</strong> $F_{\mu\nu}$ is the $(1,0)\oplus(0,1)$ of the Lorentz group and carries six
+   real numbers, the electric and magnetic amplitudes; $A_\mu$ is the $(\tfrac12,\tfrac12)$ and carries four. The
+   curvature writing makes the spin content manifest and is the writing in which "spin one" is read off.</li>
+<li><strong>The action of the symmetry without derivatives.</strong> In the curvature writing the symmetry acts on $F$ with no
+   derivative at all; in the connection writing every gauge transformation carries one. Ward identities, the Noether
+   current and the Slavnov–Taylor identities are simpler statements about the curvature.</li>
+<li><strong>Nothing else — but the qualification matters.</strong> The Bianchi identity is a definition in this second-order theory
+   and an equation of motion only in a first-order one, so no identity is lost here. What is lost is the manifest
+   transformation law, the manifest spin content and the derivative-free symmetry, and no physics is lost with them.</li>
+</ol>
 <h2 id="the-mass-eigenbasis">The Mass Eigenbasis</h2>
 <p>This is the mass basis for gauge bosons and fermions, with the Higgs in unitary gauge.</p>
 <p>$$
@@ -347,7 +595,7 @@ and $\mathcal L_W^{\mathrm{exp}}$ the same expression with $W_{a,\mu}$, $g$ and 
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
 \mathcal L_{1/2}={}&amp;
--\sum_i\sum_\mu\bar\psi_i\,\vec e_{\mu}\,(D_{\mu}\psi_i)\,\vec e_{\mathrm{spt}(\mu)},\\
+-\sum_{f}\sum_\mu\bar{\tilde{Ξ}}_{f}\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_{f})\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}={}&amp;
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu M_W^2W^+_\mu W^-_\mu
@@ -358,7 +606,7 @@ and $\mathcal L_W^{\mathrm{exp}}$ the same expression with $W_{a,\mu}$, $g$ and 
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
 &amp;-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&amp;
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+-\sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f-\sum_f\frac{m_f}{v}h\,\bar{\tilde{Ξ}}_f\tilde{Ξ}_f,\\
 \mathcal L_{1,\mathrm{top}}={}&amp;
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -397,13 +645,21 @@ The fermion covariant derivative contains $G,A,Z,W_\pm$; the charged current con
 <ul>
 <li><strong>field basis:</strong> $B,W_a$ versus $A,Z,W_\pm$; flavour versus mass; Higgs doublet versus $h$ and Goldstones;</li>
 <li><strong>gauge choice:</strong> unitary versus $R_\xi$; ghosts and Goldstones appear or disappear;</li>
-<li><strong>grouping:</strong> a sum versus explicit terms; a curvature versus expanded vertices; a covariant derivative versus separate vertices;</li>
+<li><strong>grouping:</strong> a sum versus explicit terms; a curvature versus expanded vertices; a curvature versus the connection alone; a covariant derivative versus separate vertices;</li>
 <li><strong>total derivative:</strong> the $\theta$ term;</li>
 <li><strong>integration by parts and field redefinitions:</strong> the same $S$-matrix and a different density.</li>
 </ul>
 <h2 id="what-is-not-a-rewriting">What Is Not a Rewriting</h2>
 <p>Adding right-handed neutrinos, a second Higgs doublet, a dark sector, or higher-dimension operators changes the field content or the dimension of the theory. Those are different models, not different writings of this density. The same applies to a different gauge group or a different representation assignment.</p>
 <h2 id="counting-conventions">Counting Conventions</h2>
+<p><strong>Where the couplings stand.</strong> The three gauge couplings are written into the definitions: $g_s$ into $G_{a,\mu\nu}$
+and $D_\mu$, $g$ into $W_{a,\mu\nu}$ and $D_\mu$, $g_Y$ into $B_{\mu\nu}$ and $D_\mu$, once per factor. They are
+numbers and not fields, and they are not absorbed into rescaled connections. A rescaled $A/g$ would put one $1/g^2$ in
+front of a block and hide the ratio $1:g:g^2$ that the expanded writing displays in
+§<em>The Writing Without Field Strengths</em>. The group data are separate from the numbers: $f_{abc}$ and
+$\varepsilon_{abc}$ are structure constants fixed by the group, $T_a$ and $\tau_a$ are its generators on the
+multiplets they act on, and no coupling appears in any of them. So "the coupling is one number" is a statement about
+three coefficients of one block, and not about the algebra that multiplies them.</p>
 <p>A parameter is a number that multiplies a term, except $\theta_{\mathrm{QCD}}$, which is counted separately. The nine fermion masses and the four CKM numbers are parameters; the vector masses are images of $g,g_Y,v$ and are not. The number of blocks is five.</p>
 <h2 id="summary">Summary</h2>
 <div class="table-scroll"><table>
@@ -413,6 +669,7 @@ The fermion covariant derivative contains $G,A,Z,W_\pm$; the charged current con
 <th>Name</th>
 <th>Compact writing</th>
 <th>Expanded writing</th>
+<th>Writing without field strengths</th>
 </tr>
 </thead>
 <tbody>
@@ -421,30 +678,35 @@ The fermion covariant derivative contains $G,A,Z,W_\pm$; the charged current con
 <td>spin-1 term</td>
 <td>$-\tfrac14\sum F^2$</td>
 <td>mass eigenstates or expanded vertices</td>
+<td>$\mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}+\mathcal L_B^{\mathrm{exp}}$</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1/2}$</td>
 <td>spin-1/2 term</td>
-<td>$-\sum_f\sum_\mu\bar\psi\,\vec e_{\mu}\,(D_{\mu}\psi)\,\vec e_{\mathrm{spt}(\mu)}$</td>
+<td>$-\sum_f\sum_\mu\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)}$</td>
 <td>twelve explicit fields</td>
+<td>unchanged</td>
 </tr>
 <tr>
 <td>$\mathcal L_{0}$</td>
 <td>spin-0 term</td>
 <td>$\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$</td>
 <td>$h$ kinetic, $hVV$, $hhVV$, $M_V^2VV$, $h$ mass, $h^3$, $h^4$</td>
+<td>unchanged</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1/2\otimes0}$</td>
 <td>spin-1/2–spin-0 interaction term</td>
 <td>explicit chiral Yukawa</td>
 <td>masses and $h\bar ff$</td>
+<td>unchanged</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1,\mathrm{top}}$</td>
 <td>spin-1 topological term</td>
 <td>$\frac{\theta g_s^2}{32\pi^2}G\tilde G$</td>
 <td>explicit $G\tilde G$</td>
+<td>$\tfrac{\theta g_s^2}{32\pi^2}\sum_a\sum_\mu\partial_\mu K_{a,\mu}$</td>
 </tr>
 </tbody>
 </table></div>

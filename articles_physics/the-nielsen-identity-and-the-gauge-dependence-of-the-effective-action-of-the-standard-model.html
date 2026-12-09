@@ -78,9 +78,9 @@
 <p><strong>The question.</strong> $\Gamma$ is gauge-dependent. At the broken vacuum the gauge dependence has four parameters to depend on, and the minimum it locates is the vacuum. Why is the vacuum's <em>value</em> not gauge-dependent, and what is?</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\zeta\frac{\partial\Gamma}{\partial\zeta}=\mathcal{F}[\phi_{c}]\,\frac{\delta\Gamma}{\delta\phi_{c}},
+\boxed{\;\zeta\frac{\partial\Gamma}{\partial\zeta}=\mathcal{F}[\xi_{c}]\,\frac{\delta\Gamma}{\delta\xi_{c}},
 \qquad\text{so}\qquad
-\frac{d\,\Gamma|_{\mathrm{stat}}}{d\zeta}=0\ \text{ while }\ \frac{d\,\phi_{c}|_{\mathrm{stat}}}{d\zeta}\neq0;\;}
+\frac{d\,\Gamma|_{\mathrm{stat}}}{d\zeta}=0\ \text{ while }\ \frac{d\,\xi_{c}|_{\mathrm{stat}}}{d\zeta}\neq0;\;}
 $$</p>
 <p>the value at the stationary point is gauge-independent and the location is not.</p>
 <p><strong>Three statements.</strong> The identity is a Ward identity of the gauge-fixed functional: the derivative with respect to the gauge parameter is proportional to the equation of motion, with a coefficient that is a functional of the classical field. At a stationary point the right side vanishes, so the effective potential's value at its minimum is invariant while the field value at which it is attained moves. And the physical parameters do not inherit the dependence because they are read from observables — poles and residues and cross sections — and not from the potential's coefficients; the cost is that the only gauge-invariant reading of the potential is its value at the minimum.</p>
@@ -94,12 +94,12 @@ $$</p>
 <p><strong>The form.</strong> For a gauge-fixed functional with a parameter $\zeta$ and a condition $G_{a}$,</p>
 <p>$$
 \zeta\frac{\partial\Gamma}{\partial\zeta}
-=\mathcal{F}[\phi_{c}]\,\frac{\delta\Gamma}{\delta\phi_{c}},
+=\mathcal{F}[\xi_{c}]\,\frac{\delta\Gamma}{\delta\xi_{c}},
 $$</p>
 <p>where $\mathcal{F}$ is the variation of the gauge-fixing and ghost sector under the parameter's change, contracted with the field's variation. The right side is proportional to the classical equation of motion, which is the whole content: <strong>the gauge dependence is confined to the directions in which the action is not stationary.</strong></p>
 <p><strong>Why this is a Ward identity and not a new theorem.</strong> It follows from the same source as the Slavnov–Taylor identity — the invariance of the measure under a change of the gauge-fixing functional — with the parameter's derivative as the variation. <a href="the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.html">The Schwinger–Dyson article</a> supplies the general identity; the Nielsen form is its derivative with respect to $\zeta$.</p>
-<p><strong>What the identity says at the stationary point.</strong> If $\delta\Gamma/\delta\phi_{c}=0$ then $\partial\Gamma/\partial\zeta=0$ <em>along the solution</em>, and the derivative of the value is the value of the derivative: the potential's depth at its minimum does not depend on the gauge. That is the theorem the article exists for.</p>
-<p><strong>What it does not say.</strong> It does not say that $\Gamma$ is gauge-independent. It does not say that the location is gauge-independent — the total derivative of the location is not zero, because the equation $\delta\Gamma/\delta\phi_{c}=0$ depends on $\zeta$ through $\Gamma$'s second derivative. And it does not say that a truncated $\Gamma$ satisfies it: a truncation that drops a term which is not proportional to the equation of motion breaks the identity at the truncation order.</p>
+<p><strong>What the identity says at the stationary point.</strong> If $\delta\Gamma/\delta\xi_{c}=0$ then $\partial\Gamma/\partial\zeta=0$ <em>along the solution</em>, and the derivative of the value is the value of the derivative: the potential's depth at its minimum does not depend on the gauge. That is the theorem the article exists for.</p>
+<p><strong>What it does not say.</strong> It does not say that $\Gamma$ is gauge-independent. It does not say that the location is gauge-independent — the total derivative of the location is not zero, because the equation $\delta\Gamma/\delta\xi_{c}=0$ depends on $\zeta$ through $\Gamma$'s second derivative. And it does not say that a truncated $\Gamma$ satisfies it: a truncation that drops a term which is not proportional to the equation of motion breaks the identity at the truncation order.</p>
 <p><strong>The immediate corollary, and its cost.</strong> The minimum's location — the number a reader calls $v$ — is gauge-dependent, and the curvature at the minimum is too. So a computation of $v$ or of $m_{h}$ from a truncated potential inherits the gauge dependence at the truncation order, and the dependence is a diagnostic: a result that moves when $\zeta$ moves by an amount larger than the truncation error is a result the truncation does not support.</p>
 <h2 id="the-four-parameters">The Four Parameters</h2>
 <p><strong>Why there are four and not one.</strong> The fixing of the full group has one parameter per simple or Abelian factor, and the electroweak factor's mixing means the neutral sector can be given its own. The corpus's apparatus article counts four gauge parameters or one common $\zeta$; the difference is whether one varies along the diagonal of a four-dimensional space or along a general direction.</p>
@@ -111,21 +111,21 @@ $$</p>
 </ul>
 <p><strong>What the four do to the determinants.</strong> The Goldstone and ghost masses are $\zeta M^{2}$, one $\zeta$ per factor; the vector propagators' longitudinal parts carry the same $\zeta$; and the physical scalar's mass carries none. So the $\zeta$-dependence of $V_{\mathrm{eff}}$ is a sum of terms, one per factor, each proportional to the corresponding equation of motion.</p>
 <h2 id="the-value-against-the-location">The Value against the Location</h2>
-<p><strong>The theorem, restated with its objects.</strong> Write $V_{\mathrm{eff}}(\phi_{c};\zeta)$ for the potential and $\phi_{*}(\zeta)$ for its minimum. Then</p>
+<p><strong>The theorem, restated with its objects.</strong> Write $V_{\mathrm{eff}}(\xi_{c};\zeta)$ for the potential and $\xi_{*}(\zeta)$ for its minimum. Then</p>
 <p>$$
-\frac{d}{d\zeta}V_{\mathrm{eff}}\bigl(\phi_{*}(\zeta);\zeta\bigr)
-=\frac{\partial V_{\mathrm{eff}}}{\partial\zeta}\Big|_{\phi_{*}}
-+\frac{\partial V_{\mathrm{eff}}}{\partial\phi_{c}}\Big|_{\phi_{*}}\frac{d\phi_{*}}{d\zeta}
+\frac{d}{d\zeta}V_{\mathrm{eff}}\bigl(\xi_{*}(\zeta);\zeta\bigr)
+=\frac{\partial V_{\mathrm{eff}}}{\partial\zeta}\Big|_{\xi_{*}}
++\frac{\partial V_{\mathrm{eff}}}{\partial\xi_{c}}\Big|_{\xi_{*}}\frac{d\xi_{*}}{d\zeta}
 =0+0,
 $$</p>
 <p>the first term by the identity and the second by stationarity. The value is invariant and the location is not, and the second zero is the one that makes the first visible.</p>
 <p><strong>Three consequences, in the order a computation meets them.</strong></p>
 <ul>
 <li><strong>The vacuum energy is a physical number.</strong> A cosmological-constant computation in this phase must produce a gauge-independent number, and the identity is the reason it can: the depth of the minimum is invariant even though the potential is not.</li>
-<li><strong>The order parameter is not.</strong> $v$ is $\phi_{*}$, and a computation that reports $v$ from a truncated potential must report the $\zeta$ at which it was computed and the size of the $\zeta$-variation as an error bar.</li>
-<li><strong>The curvature inherits the location's dependence.</strong> $m_{h}^{2}=V_{\mathrm{eff}}''(\phi_{*})$ is a second derivative at a moving point, and its gauge dependence is the location's plus the second derivative's. The pole mass is not: it is read from the propagator, which is where the physical mass lives.</li>
+<li><strong>The order parameter is not.</strong> $v$ is $\xi_{*}$, and a computation that reports $v$ from a truncated potential must report the $\zeta$ at which it was computed and the size of the $\zeta$-variation as an error bar.</li>
+<li><strong>The curvature inherits the location's dependence.</strong> $m_{h}^{2}=V_{\mathrm{eff}}''(\xi_{*})$ is a second derivative at a moving point, and its gauge dependence is the location's plus the second derivative's. The pole mass is not: it is read from the propagator, which is where the physical mass lives.</li>
 </ul>
-<p><strong>Why the pair is not a paradox.</strong> A function can have a stationary value that does not move while the point where it is stationary does: the family $V(\phi;\zeta)=\tfrac12(\phi-\zeta)^{2}$ has value zero at every $\zeta$ and location $\zeta$. The gauge-dependent potential is the same phenomenon with a physical meaning attached to the value and none to the location.</p>
+<p><strong>Why the pair is not a paradox.</strong> A function can have a stationary value that does not move while the point where it is stationary does: the family $V(\xi;\zeta)=\tfrac12(\xi-\zeta)^{2}$ has value zero at every $\zeta$ and location $\zeta$. The gauge-dependent potential is the same phenomenon with a physical meaning attached to the value and none to the location.</p>
 <h2 id="the-identitys-mechanism-at-one-loop">The Identity's Mechanism at One Loop</h2>
 <p><strong>Why the identity holds, seen from the potential.</strong> At one loop $V_{\mathrm{eff}}$ is a sum over the spectrum's masses, and of the five types only three depend on $\zeta$: the Goldstone's and the ghost's masses are $\zeta M^{2}$, and the vector's longitudinal part carries the same $\zeta$. So</p>
 <p>$$
@@ -134,7 +134,7 @@ $$</p>
 \qquad
 \frac{\partial m_{\xi}^{2}}{\partial\zeta}=\frac{\partial m_{c}^{2}}{\partial\zeta}=M^{2},
 $$</p>
-<p>and the sum is over the three fields whose masses the fixing moves. Two of the three enter with opposite signs — the ghost's loop carries a minus from the Berezin measure — and the vector's longitudinal part enters with the coefficient that makes the three combine. The identity's content is that this sum equals $\mathcal{F}\,\partial V_{1}/\partial\phi_{c}$, and the nontrivial part is the cancellation of the logarithms.</p>
+<p>and the sum is over the three fields whose masses the fixing moves. Two of the three enter with opposite signs — the ghost's loop carries a minus from the Berezin measure — and the vector's longitudinal part enters with the coefficient that makes the three combine. The identity's content is that this sum equals $\mathcal{F}\,\partial V_{1}/\partial\xi_{c}$, and the nontrivial part is the cancellation of the logarithms.</p>
 <p><strong>What the cancellation requires.</strong> The three masses are not equal — the Goldstone's and the ghost's are $\zeta M^{2}$, the vector's transverse part is $M^{2}$ — so the logarithms do not cancel term by term. They cancel after the sum is rewritten as a derivative with respect to the field, because each $m_{i}^{2}$ is proportional to $h^{2}$ and the $\zeta$-derivative is proportional to the same $h^{2}$. That is the mechanism: <strong>the $\zeta$-dependence is a function of the field's value and not of the field's configuration</strong>, and a function of $h^{2}$ can always be written as $\partial V/\partial h$ times a coefficient.</p>
 <p><strong>Where the mechanism fails, and why the failure is informative.</strong></p>
 <ul>
@@ -191,7 +191,7 @@ $$</p>
 </table></div>
 <p><strong>Why this article does not declare a winner.</strong> The two are tools with different invariances. A computation of the vacuum's depth uses the ordinary $\Gamma$ and the Nielsen identity; a computation of the running uses the background-field $\Gamma$ and the Ward identity. The mistake the article exists to prevent is using one and quoting the other's invariance.</p>
 <h2 id="the-truncations-error-bar-made-concrete">The Truncation's Error Bar, Made Concrete</h2>
-<p><strong>The recipe.</strong> Take a one-loop potential $V_{\mathrm{eff}}(\phi;\zeta)$, find its minimum $\phi_{*}(\zeta)$, compute the physical mass from the propagator at that point, and vary $\zeta$ over a range where the truncation is claimed to hold. The variation of the <em>mass</em> is the error bar; the variation of $\phi_{*}$ is not, because $\phi_{*}$ is gauge-dependent by construction and the identity says so.</p>
+<p><strong>The recipe.</strong> Take a one-loop potential $V_{\mathrm{eff}}(\xi;\zeta)$, find its minimum $\xi_{*}(\zeta)$, compute the physical mass from the propagator at that point, and vary $\zeta$ over a range where the truncation is claimed to hold. The variation of the <em>mass</em> is the error bar; the variation of $\xi_{*}$ is not, because $\xi_{*}$ is gauge-dependent by construction and the identity says so.</p>
 <p><strong>A number to calibrate against.</strong> The expected size is the truncation's own small parameter: at one loop the two-loop correction is of order $\alpha/(4\pi)$ times the one-loop term, so a $\zeta$-variation larger than that is a failure of the truncation rather than a physical effect. At this rung $\alpha_{s}(M_{Z})\approx0.118$ gives $\alpha_{s}/\pi\approx0.038$: a $\zeta$-variation of the Higgs mass beyond a few per cent at one loop is a signal that the potential at that order does not support the number.</p>
 <p><strong>Three readings of the same recipe.</strong></p>
 <ul>
@@ -203,8 +203,8 @@ $$</p>
 <p><strong>The one place the bound bites hardest in this phase.</strong> The triple-Higgs coupling, because it is a coefficient of the potential rather than a pole: the coupling extracted from $V_{\mathrm{eff}}$ at a truncated order inherits the gauge dependence directly, and the observable that measures it — the double-Higgs production cross section — does not. The cross section is the invariant, and the coupling is the bookkeeping.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li><strong>The identity is an equation of motion.</strong> $\zeta\,\partial_{\zeta}\Gamma=\mathcal{F}\,\delta\Gamma/\delta\phi_{c}$; at a stationary point the right side is zero. $\checkmark$</li>
-<li><strong>The value is invariant and the location is not.</strong> The total derivative splits into the partial and the stationary term; the first vanishes by the identity and the second by stationarity, while $d\phi_{*}/d\zeta\neq0$. $\checkmark$</li>
+<li><strong>The identity is an equation of motion.</strong> $\zeta\,\partial_{\zeta}\Gamma=\mathcal{F}\,\delta\Gamma/\delta\xi_{c}$; at a stationary point the right side is zero. $\checkmark$</li>
+<li><strong>The value is invariant and the location is not.</strong> The total derivative splits into the partial and the stationary term; the first vanishes by the identity and the second by stationarity, while $d\xi_{*}/d\zeta\neq0$. $\checkmark$</li>
 <li><strong>The four parameters.</strong> One per factor, the identity in each direction, the common $\zeta$ a curve through the four-dimensional space. $\checkmark$</li>
 <li><strong>The pole is physical.</strong> The mass is read from the propagator; the potential's second derivative at a moving point is not the mass. $\checkmark$</li>
 <li><strong>The background field trades one invariance for another.</strong> $\Gamma[A]$ invariant, $Z_{g}=Z_{B}^{-1/2}$ at one loop, and the potential best computed the ordinary way. $\checkmark$</li>
@@ -225,11 +225,11 @@ $$</p>
 <td>the four gauge parameters, or one common $\zeta$</td>
 </tr>
 <tr>
-<td>$\mathcal{F}[\phi_{c}]$</td>
+<td>$\mathcal{F}[\xi_{c}]$</td>
 <td>the fixing sector's variation, contracted with the field</td>
 </tr>
 <tr>
-<td>$\phi_{*}(\zeta)$</td>
+<td>$\xi_{*}(\zeta)$</td>
 <td>the minimum's location</td>
 </tr>
 <tr>

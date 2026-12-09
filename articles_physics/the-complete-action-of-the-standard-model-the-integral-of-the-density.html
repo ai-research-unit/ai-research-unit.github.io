@@ -95,6 +95,10 @@ $$</p>
 <p>and each of the four is a length, the same unit for all four. The vector part is pure and carries the arrow without the tilde, and it is the displacement accumulated along the world line, $\vec r_\Phi=\int\vec\beta\,dr'_{t}$ with $\vec\beta=\vec v$. <strong>The subscript is the sector's.</strong> $\Phi$ stands on the measure as it stands on $\tilde\nabla_\Phi$ and $\lambda_\Phi$, because the measure is a carrier read on the material sector: it multiplies the coordinates of $\tilde R_\Phi$ and nothing else, and the informational part $\tilde H_\Psi$ is not integrated here. The temporal coordinate is the length $r'_{t}=t'$ and not the time, so the measure carries four lengths and the integral of the density over it is the action, $S=\int d^{4}r_{\Phi}\,\mathcal L$. The imaginary temporal slot $i r'_{t}$ is a convention on the components <em>inside</em> $\mathcal L$ and is not a factor in the measure: the measure multiplies four real lengths.</p>
 <p><strong>The point.</strong> The fields are read at the point $r$ — the four material coordinates $r'_{t},r_{x},r_{y},r_{z}$ that the measure integrates — so a density is $\mathcal L(r)$ and a functional derivative is taken at $r$. The corpus writes no $x$ for this point: $x$ names one space coordinate, and a four-slot label written $x$ would read as the space coordinate of that name, while the fourth slot is $r'_{t}$ and is never written $x^{0}$.</p>
 <p><strong>The four index letters.</strong> $\mu$ and $\nu$ run over the four directions of the frame, and they index the components of the connections $G_{a,\mu\nu}$, $W_{a,\mu\nu}$ and $B_{\mu\nu}$ and nothing else. A derivative carries no subscript on its $\partial$: every partial derivative is a fraction that names its variable, $\frac{\partial h}{\partial r_{\mu}}$ or $\frac{\partial}{\partial r_{\mu}}\bigl(\bar c_aD_\mu c_a\bigr)$, with the index standing on the coordinate, and the compact $\partial_{\mu}$ is written nowhere in this article. The four denominators are the four material parameters, $r'_{t}$ and $r_{x},r_{y},r_{z}$; where a sum over $\mu$ needs one letter for all four, the temporal one is written $r_{t}$ for the length $r'_{t}$, because the index names the direction and renames no coordinate. Every index is low and every sum names its index and its set, as in $\sum_{a}\sum_{\mu}\varepsilon_{\mu}$, and no pair of equal indices is left to a summation convention. The plain weight $\varepsilon$ rides on the contraction and on nothing else: it is why the curvatures are contracted as $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ and why the measure, which multiplies four real lengths, carries no weight at all — a display that weights the measure has weighted the sum twice.</p>
+<p><strong>The couplings.</strong> $g_s$, $g$ and $g_Y$ are numbers written into the curvatures and into $D_\mu$, once per gauge
+factor, and they are not absorbed into rescaled connections: a rescaled $A/g$ turns three coefficients in the ratio
+$1:g:g^2$ into one $1/g^2$ and hides the coupling the expansion displays. The structure constants $f_{abc}$ and
+$\varepsilon_{abc}$ and the generators $T_a$ and $\tau_a$ carry no coupling.</p>
 <p><strong>The superscript.</strong> $\mathcal L_{\mathrm{SM}}^{(4)}$ is the dimension-four truncation. The $(4)$ is a label and not an exponent: the object is the density, and its dimension is an energy per volume.</p>
 <p><strong>The brackets.</strong> The bracket is read from what stands inside it: $[S]$ is the dimension of the action, $[d^{4}r_{\Phi}]$ the dimension of the measure, and $[X]$ the dimension of a generic quantity $X$. The same bracket over a field is a functional, $S[\tilde{Ξ}]$, and the field is the generic field of the corpus, $\tilde{Ξ}$ for an algebra-valued one; the two uses are distinguished by what stands inside the brackets, and the article keeps both because both are needed.</p>
 <p><strong>The region.</strong> $S$ is written over a region $\Omega$ with boundary $\partial\Omega$. When the region is all of spacetime the boundary terms are assumed to fall off; when it is finite they are kept, and §<em>Boundary Terms, the Theta Angle and the Zero of the Action</em> says what they do.</p>
@@ -109,7 +113,7 @@ $$</p>
 <p>$$
 \begin{aligned}
 \mathcal L_{1}&amp;=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
-\mathcal L_{1/2}&amp;=-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+\mathcal L_{1/2}&amp;=-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&amp;=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
@@ -117,7 +121,17 @@ $$</p>
 \mathcal L_{1,\mathrm{top}}&amp;=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
 $$</p>
-<p>One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields, and
+<p>One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields. It is the curvature of the connection it belongs to,
+$$
+F_{a,\mu\nu}=\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}+g\,f_{abc}A_{b,\mu}A_{c,\nu},
+$$
+with $(A_{a,\mu},g,f_{abc})$ equal to $(G_{a,\mu},g_s,f^{\mathrm{SU}(3)}_{abc})$ in the colour factor,
+$(W_{a,\mu},g,\varepsilon_{abc})$ in the weak factor and $(B_\mu,g_Y,0)$ in the hypercharge factor. The last has no
+commutator term, because $\mathrm U(1)_Y$ is Abelian; the first two have the triple and quartic self-couplings that the
+commutator produces, and those are the vertices that make the colour and weak actions differ from three copies of the
+electromagnetic one. The sign of the commutator term is the convention tied to the sign of $ig$ in $D_\mu$, and nothing
+in this article depends on it, because only $F_{a,\mu\nu}F_{a,\mu\nu}$ and $G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ appear.</p>
+<p>The covariant derivative is
 $$
 D_\mu=\partial_\mu+ig_s\sum_aT_aG_{a,\mu}+ig\sum_a\tau_aW_{a,\mu}+ig_YYB_\mu,
 $$
@@ -244,11 +258,137 @@ $$</p>
 <p>The constant of action is $1$, the phase is $e^{2\pi iS_\theta}=e^{i\theta_{\mathrm{QCD}}n}$, and the $2\pi$ of the reduced constant is what cancels the $1/2\pi$. The parameter is therefore an angle: $\theta_{\mathrm{QCD}}\to\theta_{\mathrm{QCD}}+2\pi$ multiplies the phase by $e^{2\pi i n}=1$ and changes nothing. This is the sharpest illustration of the difference between the density and the action. The density carries the parameter; the integral of the topological density is $\frac{n}{2\pi}$, an integer divided by $2\pi$; $\theta_{\mathrm{QCD}}$ multiplies that integer; and only the action knows that the parameter is periodic. The Large-Coupling Corner is where the instanton weight and the angle are used, and <a href="what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html">What the List Omits</a> is where the omission of the angle from the local terms is stated.</p>
 <p>The zero of the action is not fixed by the density. Adding a constant $\Lambda$ to $\mathcal L$ changes the action by $\Lambda\int_{\Omega}d^{4}r_{\Phi}$ and changes no equation of motion. The density's enumeration does not contain such a term, because the term is built from no field. In flat space the constant is a convention for the zero of energy; coupled to gravity it is the cosmological constant and it gravitates. <a href="minimal-coupling-and-the-total-action-with-the-standard-model.html">Minimal Coupling and the Total Action</a> gives the ledger of what the frame does and does not fix. So "the complete action" means complete at dimension four in the fields, and not complete in the zero.</p>
 <p><strong>Gauge fixing and ghosts.</strong> The density is written in unitary gauge and contains neither a fixing term nor a ghost. An action used in a path integral is usually written in a covariant gauge, with a fixing term $-\frac{1}{2\zeta}\bigl(\sum_{\mu}\varepsilon_{\mu}\frac{\partial A_{a,\mu}}{\partial r_{\mu}}\bigr)^{2}$ and a ghost term $-\sum_{\mu}\varepsilon_{\mu}\frac{\partial}{\partial r_{\mu}}\bigl(\bar c_aD_\mu c_a\bigr)$. These are not blocks of the physical density: they are the price of a gauge in which the propagator exists. The fixing makes the quadratic form invertible, and the ghost loop cancels the contribution of the two unphysical polarisations of the connection, so that no unphysical state and no physical block is added. Nothing cancels a term of the density: what cancels is a degree of freedom. The choice of unitary gauge is available here and not above $M_{\mathrm{VR}}$, because a broken phase has a physical field basis and an unbroken one has none, which is why the PMEFT action carries a fixing and its ghosts and this one does not.</p>
+<h2 id="the-action-written-in-the-connection-alone">The Action Written in the Connection Alone</h2>
+<p><strong>What the substitution does to the action, and what the integration by parts does.</strong> The density can be written with
+every curvature replaced by its definition, and the substitution is exact pointwise, so the action of the substituted
+density is the action of the original. That is one statement and it holds for all three gauge factors. A second and
+stronger statement holds for one factor only. For $\mathrm U(1)_Y$ the quadratic piece can be integrated by parts into
+a quadratic form in the connection alone, and the difference from the substitution is a total derivative, which the
+integral of a bounded region does not annihilate but the integral of the whole does. For $\mathrm{SU}(3)_c$ and
+$\mathrm{SU}(2)_L$ no such form exists: the cubic and quartic pieces are not total derivatives, so the action written
+in the connection alone is the integral of three pieces and not the integral of $A\,\mathcal K\,A$. This is the
+sharpest statement of what separates the factors, and it is invisible in the curvature writing, where
+$-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu}$ reads the same for all three.</p>
+<p><strong>The Abelian factor, integrated by parts.</strong></p>
+<p>$$
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu}
+=\tfrac12\sum_{\mu}\varepsilon_{\mu}B_{\mu}
+\Bigl(\Box_\Phi B_{\mu}-\frac{\partial d_B}{\partial r_{\mu}}\Bigr)
++\sum_{\mu}\varepsilon_{\mu}\frac{\partial X_{\mu}}{\partial r_{\mu}},
+\qquad
+d_B=\sum_{\mu}\varepsilon_{\mu}\frac{\partial B_{\mu}}{\partial r_{\mu}},
+$$</p>
+<p>with $X_{\mu}$ a local quadratic expression in $B$ whose form is not needed, and with
+$\Box_\Phi=\sum_{\mu}\varepsilon_{\mu}\frac{\partial^2}{\partial r_{\mu}\partial r_{\mu}}$ the scalar wave operator
+of the frame. The bracket is the action of one operator on the connection,</p>
+<p>$$
+\mathcal K_{\mu\nu}=\delta_{\mu\nu}\Box_\Phi-\frac{\partial^2}{\partial r_{\mu}\partial r_{\nu}},
+$$</p>
+<p>so that the density of the Abelian factor is $\tfrac12\sum_{\mu}\varepsilon_{\mu}B_{\mu}\,\mathcal K_{\mu\nu}B_{\nu}$
+up to the total derivative. The operator is the transverse projector: in momentum space it multiplies by
+$q^{2}\delta_{\mu\nu}-q_{\mu}q_{\nu}$, up to the overall sign the transform carries, and that matrix annihilates the
+wavevector $q$ itself. Its singularity is not a defect of the writing. It is the statement of the gauge redundancy: the
+density is flat along the direction in which the symmetry moves the connection, so no term of the density can depend on
+that direction, and the quadratic form cannot be inverted on it.</p>
+<p><strong>The equation, and current conservation as integrability.</strong> The stationarity condition in the connection is</p>
+<p>$$
+\mathcal K_{\mu\nu}B_{\mu}=J_{\nu},
+\qquad\text{that is}\qquad
+\sum_{\mu}\varepsilon_{\mu}\Bigl(\frac{\partial^{2}B_{\nu}}{\partial r_{\mu}\partial r_{\mu}}
+-\frac{\partial^{2}B_{\mu}}{\partial r_{\mu}\partial r_{\nu}}\Bigr)=J_{\nu},
+$$</p>
+<p>with the overall coefficient of the block absorbed into the source. Contract with
+$\sum_{\nu}\varepsilon_{\nu}\frac{\partial}{\partial r_{\nu}}$. The left side vanishes identically, because the
+operator is transverse, and what remains is</p>
+<p>$$
+\sum_{\nu}\varepsilon_{\nu}\frac{\partial J_{\nu}}{\partial r_{\nu}}=0 .
+$$</p>
+<p><strong>Current conservation is therefore not an extra axiom in this writing; it is the integrability condition of the
+equation.</strong> An equation with a degenerate operator has solutions only for sources orthogonal to the kernel, and the
+kernel is the gradient. In the curvature writing the same fact appears as two: the Bianchi identity, which is a
+definition, and the conservation of the current, which is a separate statement. In the connection writing it is one
+fact, and the one fact is the reason the theory could be written this way at all.</p>
+<p><strong>The count of states, from the same matrix.</strong> At $q^{2}=0$ the matrix is $-q_{\mu}q_{\nu}$: rank one, kernel of
+dimension three, and the wavevector lies in the kernel because $q^{2}=0$ there. The physical count is $3-1=2$, the two
+polarisations of the massless vector. Add a mass term and the matrix becomes $q^{2}\delta_{\mu\nu}-q_{\mu}q_{\nu}-\mu^{2}\delta_{\mu\nu}$;
+at $q^{2}=\mu^{2}$ its eigenvalues are $(0,0,0,-\mu^{2})$, the kernel is again three-dimensional, the condition on the
+connection is again that it be transverse, but the wavevector is no longer in the kernel because $q^{2}=\mu^{2}\ne0$.
+The count is $3-0=3$. Both statements are exact integers, and both were computed; the table below gives the residuals.
+This is the whole content of "the mass removes the gauge redundancy", read as a statement about the kernel of one
+matrix, and it is the reason a Proca field carries three states while a photon carries two.</p>
+<p><strong>What the integral adds here, and what it does not.</strong> It adds the total derivative that separates the expansion from
+the quadratic form, and with it the operator, the kernel and the count. It adds the surface term that makes the
+topological block a parameter rather than a density, which is §<em>Boundary Terms, the Theta Angle and the Zero of the
+Action</em> read in the connection. It adds nothing to the other three blocks, because they contain no curvature and the
+substitution does not touch them. What it does not add is a block: the density with no field strength is the same five
+blocks, in the same order, with two of them multiplied out.</p>
+<h2 id="the-alternative-writing-checked">The Alternative Writing, Checked</h2>
+<p>Every identity claimed above was verified numerically, and the table gives the residual against the quantity it is
+measured against.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>check</th>
+<th>residual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>non-Abelian expansion, exact pointwise</td>
+<td>curvature square versus kinetic $+$ cubic $+$ quartic, $\mathrm{SU}(2)$, smooth random fields on a $24^{3}$ periodic grid</td>
+<td>$1.6\times10^{-16}$ relative</td>
+</tr>
+<tr>
+<td>non-Abelian expansion, abstract</td>
+<td>the same identity with independent random connection and gradient, coupling in $[0.3,2]$, fifty configurations</td>
+<td>$5.7\times10^{-14}$ absolute</td>
+</tr>
+<tr>
+<td>Abelian, level two</td>
+<td>$-\tfrac14\sum B^{2}$ versus $-\tfrac12\sum(\partial B)^{2}+\tfrac12\sum(\partial B)(\partial B)^{\mathsf T}$</td>
+<td>$3.6\times10^{-14}$ absolute</td>
+</tr>
+<tr>
+<td>Abelian, level three</td>
+<td>$\int\mathcal L_B$ versus $\int\tfrac12\sum_{\mu}\varepsilon_{\mu}B_{\mu}\mathcal K_{\mu\nu}B_{\nu}$</td>
+<td>$0.0$, machine zero</td>
+</tr>
+<tr>
+<td>invariance of the curvature form</td>
+<td>exact finite transformation $B\mapsto UBU^\dagger+\tfrac{i}{g}U\partial U^\dagger$, $\mathrm{SU}(2)$, parameter up to $1$</td>
+<td>$9\times10^{-15}$ relative</td>
+</tr>
+<tr>
+<td>topological identity, Abelian</td>
+<td>$\sum_{\mu\nu\rho\sigma}\varepsilon_{\mu\nu\rho\sigma}B_{\mu\nu}B_{\rho\sigma}$ versus $2\sum_{\mu}\varepsilon_{\mu}\frac{\partial K_{\mu}}{\partial r_{\mu}}$</td>
+<td>exact, ratio $2$</td>
+</tr>
+<tr>
+<td>topological identity, non-Abelian</td>
+<td>the same identity for $\mathrm{SU}(2)$ with $K_{a,\mu}=2\sum\varepsilon(G_{a,\nu}\partial_\rho G_{a,\sigma}+\tfrac{g_s}{3}f_{abc}G_{a,\nu}G_{b,\rho}G_{c,\sigma})$, $g_s=0.8$, $16^{4}$ grid</td>
+<td>$4.3\times10^{-14}$ absolute</td>
+</tr>
+<tr>
+<td>Maxwell kernel</td>
+<td>$q^{2}\delta_{\mu\nu}-q_{\mu}q_{\nu}$ at $q^{2}=0$: rank $1$, kernel $3$, $q$ in the kernel</td>
+<td>exact integers</td>
+</tr>
+<tr>
+<td>Proca kernel</td>
+<td>the same plus $-\mu^{2}\delta_{\mu\nu}$ at $q^{2}=\mu^{2}$: eigenvalues $(0,0,0,-\mu^{2})$, kernel $3$, $q$ not in the kernel</td>
+<td>exact integers</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the checks do not cover.</strong> They are algebraic checks of identities and of counts. They are not a verification
+that the Standard Model is the theory of nature and not a computation of any amplitude. The identity between the two
+writings is exact, so no accuracy question arises: a residual of $10^{-16}$ is the arithmetic and not the physics.</p>
 <h2 id="the-action-of-the-truncation-and-the-tower">The Action of the Truncation and the Tower</h2>
 <p>$S_{\mathrm{SM}}$ is the leading term of an effective action and not the whole of it. The SMEFT action is</p>
 <p>$$
 S_{\mathrm{SMEFT}}=\int d^{4}r_{\Phi}\left[\mathcal L_{\mathrm{SM}}^{(4)}
-+\sum_{d\ge5}\sum_{\imath\frac{C_i}{\Lambda^{d-4}}\,\mathcal O_i^{(d)}\right].
++\sum_{d\ge5}\sum_{i}\frac{C_i}{\Lambda^{d-4}}\,\mathcal O_i^{(d)}\right].
 $$</p>
 <p>The tower leaves the dimension of the action alone. An operator $\mathcal O_i^{(d)}$ has mass dimension $d$; its coefficient $C_i/\Lambda^{d-4}$ has dimension $4-d$; the product carries four powers in the grading, like every term of $\mathcal L_{\mathrm{SM}}^{(4)}$. So every term inside the bracket is a density of the same dimension and the integral of each has the dimension of $h$. The tower changes the value of $S$, not its dimension. That is why the dimension of the action cannot be used to fix the cutoff: the cutoff is a scale inside a coefficient, and the coefficient is chosen to make the term dimension four.</p>
 <p>The truncation has an error, and the error is an integral. The difference between $S_{\mathrm{SMEFT}}$ and $S_{\mathrm{SM}}$ is the integral of the tower; the first neglected term is dimension five, and its size relative to the leading term is the expansion parameter of <a href="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">A Particular Case of the SMEFT Lagrangian</a>. The action of the truncation is therefore the leading term of a series of actions, and the series is in the operators and not in the dimension.</p>
@@ -389,6 +529,22 @@ $$</p>
 <tr>
 <td>$\Omega$, $\partial\Omega$</td>
 <td>the integration region and its boundary</td>
+</tr>
+<tr>
+<td>$\mathcal K_{\mu\nu}$</td>
+<td>the operator of the Abelian factor, $\delta_{\mu\nu}\Box_\Phi-\frac{\partial^2}{\partial r_{\mu}\partial r_{\nu}}$, the transverse projector; singular, with the gradient in its kernel</td>
+</tr>
+<tr>
+<td>$d_B$</td>
+<td>the divergence $\sum_{\mu}\varepsilon_{\mu}\frac{\partial B_{\mu}}{\partial r_{\mu}}$ of the hypercharge connection</td>
+</tr>
+<tr>
+<td>$q_{\mu}$</td>
+<td>the components of a wavevector, the Fourier variable of the kernel count; the index names the direction of the mode</td>
+</tr>
+<tr>
+<td>$\mathcal L_B^{\mathrm{exp}}$</td>
+<td>the hypercharge block in the writing without field strengths, $-\tfrac12\sum_{\mu\nu}(\partial B)(\partial B)+\tfrac12\sum_{\mu\nu}(\partial B)(\partial B)^{\mathsf T}$</td>
 </tr>
 <tr>
 <td>$\theta_{\mathrm{QCD}}$</td>

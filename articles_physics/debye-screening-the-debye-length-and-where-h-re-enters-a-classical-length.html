@@ -104,11 +104,11 @@ $k_s^{2}=\lambda_s^{-2}$.</p>
 <p>The screened potential is the corner's solution, and its length comes from the charge's response.</p>
 <p><strong>The mechanism.</strong> Place a test charge in the electron gas. The gas redistributes: electrons are attracted, the
 potential is screened, and the screened potential is
-$\phi=\frac{q}{4\pi r}e^{-r/\lambda_D}$. The length $\lambda_D$ is where the exponential has fallen by
+$\xi_{\mathrm{pot}}=\frac{q}{4\pi r}e^{-r/\lambda_D}$. The length $\lambda_D$ is where the exponential has fallen by
 $1/e$.</p>
 <p><strong>The derivation.</strong> Poisson's equation with the linearised Boltzmann response,
-$\delta n=n(e\phi/T)$, gives
-$\nabla^{2}\phi-\lambda_D^{-2}\phi=-q\delta^{3}(\mathbf r)$, and the solution is the screened Coulomb
+$\delta n=n(e\xi_{\mathrm{pot}}/T)$, gives
+$\nabla^{2}\xi_{\mathrm{pot}}-\lambda_D^{-2}\xi_{\mathrm{pot}}=-q\delta^{3}(\mathbf r)$, and the solution is the screened Coulomb
 potential. The derivation uses the classical distribution, and that is where the classicality enters: the
 Boltzmann factor is the $\varepsilon_{\mathrm{cls}}\to0$ limit of the Fermi distribution.</p>
 <p><strong>The length's content.</strong> $\lambda_D$ is the distance over which the gas can rearrange its charge. It grows with the
@@ -127,14 +127,14 @@ $\frac32n/E_F$ degenerate. The formula is the corner's, and the constant enters 
 <h2 id="the-field-equation">The Field Equation</h2>
 <p>The screening is a solution of the corner's field equation with a constitutive response, and the response is where
 the two regimes differ.</p>
-<p><strong>The corner's equation.</strong> $\nabla^{2}\phi=-\rho$ with $\rho=-e\,\delta n$ and $\delta n$ the gas's
+<p><strong>The corner's equation.</strong> $\nabla^{2}\xi_{\mathrm{pot}}=-\rho$ with $\rho=-e\,\delta n$ and $\delta n$ the gas's
 response. The equation is the elliptic one of the previous articles, and the screening is its Green function's
 long-distance behaviour.</p>
 <p><strong>The linear response.</strong> The response's coefficient is the compressibility, and the compressibility is a
 thermodynamic quantity. The corner's thermodynamics supplies it: the ideal gas's $n/T$ in the classical regime, the
 degenerate gas's $\frac32n/E_F$ in the quantum regime. The field equation is the same; the constitutive relation
 changes.</p>
-<p><strong>The screening's self-consistency.</strong> The linearised response is valid when $e\phi\ll T$ or $E_F$, and the
+<p><strong>The screening's self-consistency.</strong> The linearised response is valid when $e\xi_{\mathrm{pot}}\ll T$ or $E_F$, and the
 screening length is then independent of the test charge. For a strong test charge the response is nonlinear and the
 screening length becomes charge-dependent; the corner's linear theory is the weak-field limit, and the article
 states the condition.</p>
@@ -202,21 +202,21 @@ difference between the last and the first two.</p>
 <p><strong>The plasma parameter.</strong> The number of electrons in a Debye sphere, $N_D=n\lambda_D^{3}$, must be large for the
 screening picture to hold, and its inverse is the plasma's coupling. The corner's linearisation is the statement
 $N_D\gg1$, and the condition is the same one that makes the fluid description legitimate.</p>
-<p><strong>The screening's potential.</strong> The screened potential is $\phi=(q/4\pi r)e^{-r/\lambda_D}$, and its range is
+<p><strong>The screening's potential.</strong> The screened potential is $\xi_{\mathrm{pot}}=(q/4\pi r)e^{-r/\lambda_D}$, and its range is
 the length. The exponential is the linearised Boltzmann response's, and its derivation needs the potential's energy
 to be small compared with $T$, which is the linearisation's other half.</p>
 <p><strong>The length's divergence at $T\to0$.</strong> As $T\to0$ the classical $\lambda_D$ diverges, and the divergence is the
 signal that the Boltzmann response has failed: the gas has become degenerate and the Fermi response replaces it. The
 quantum length that results is finite at $T=0$, and the contrast is the article's re-entry point read as a limit.</p>
-<p><strong>The response's linearity.</strong> The linearised response is valid when $e\phi\ll T$, so the screening length is a
+<p><strong>The response's linearity.</strong> The linearised response is valid when $e\xi_{\mathrm{pot}}\ll T$, so the screening length is a
 property of the linear regime and not of a strong field. At a strong field the response saturates at the nonlinear
 Debye–Hückel or the fully nonlinear Poisson–Boltzmann solution, and the length becomes an amplitude-dependent
 concept.</p>
 <p><strong>What the length is not.</strong> It is not a screening <em>time</em>: the length is static and says nothing about how fast the gas
 rearranges. The dynamical screening's time scale is $1/\omega_p$, which is the plasma article's mode, and the two
 articles are the static and dynamic faces of one response.</p>
-<p><strong>The derivation's two lines.</strong> Gauss's law gives $\nabla^{2}\phi=-\rho$, the Boltzmann response gives
-$\rho=-e^{2}n\phi/(T)$, and the two together give $\nabla^{2}\phi=\phi/\lambda_D^{2}$ with
+<p><strong>The derivation's two lines.</strong> Gauss's law gives $\nabla^{2}\xi_{\mathrm{pot}}=-\rho$, the Boltzmann response gives
+$\rho=-e^{2}n\xi_{\mathrm{pot}}/(T)$, and the two together give $\nabla^{2}\xi_{\mathrm{pot}}=\xi_{\mathrm{pot}}/\lambda_D^{2}$ with
 $\lambda_D^{2}=\frac{T}{ne^{2}}$. The derivation is two lines and neither uses the action constant.</p>
 <p><strong>The re-entry's precise point.</strong> The Fermi energy's density dependence is the whole quantum content, and it enters through the
 compressibility $\partial n/\partial\mu$ rather than through the field equation. The Debye length is therefore a
@@ -226,7 +226,7 @@ classical length whose quantum replacement shares its structure and differs in o
 <li>The Debye length. $\lambda_D=\sqrt{T/ne^{2}}$.</li>
 <li>The value. $1.70\times10^{28}$ at $n=6.65\times10^{-84}$, $T=2.82\times10^{-29}$.</li>
 <li>The screened potential. $\frac{q}{4\pi r}e^{-r/\lambda_D}$.</li>
-<li>The response. $\delta n=n\,e\phi/T$, the Boltzmann limit.</li>
+<li>The response. $\delta n=n\,e\xi_{\mathrm{pot}}/T$, the Boltzmann limit.</li>
 <li>The Thomas–Fermi length. $\sqrt{E_F/ne^{2}}=2.47\times10^{24}$ at $n=6.65\times10^{-76}$.</li>
 <li>The Fermi energy. $E_F=(\frac{1}{2m_e})(3n/8\pi)^{2/3}=5.88\times10^{-29}$.</li>
 <li>The degenerate response. $\delta n=\frac32n\,\delta\mu/E_F$.</li>
@@ -234,7 +234,7 @@ classical length whose quantum replacement shares its structure and differs in o
 <li>The action constant's entry. Through $E_F\propto n^{2/3}/m_e$.</li>
 <li>The scaling. $\lambda_{TF}\propto n^{-1/6}/\sqrt{m_ee^{2}}$.</li>
 <li>The crossover. $T\sim E_F$.</li>
-<li>The linearity condition. $e\phi\ll T$ or $E_F$.</li>
+<li>The linearity condition. $e\xi_{\mathrm{pot}}\ll T$ or $E_F$.</li>
 <li>The plasma parameter. The electrons per Debye sphere.</li>
 <li>The electrolyte. The Debye–Hückel length, the same formula.</li>
 <li>The corner's status. Static, classical, with the constant in the equation of state.</li>

@@ -86,7 +86,7 @@ therefore exactly zero. The corner's remainder is not a correction to a row, a m
 number added to the action, and the only way to see that number is to compare two boundary conditions.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\frac{1}{2\pi}\,(\text{constant})+0+\cdots\;}
+\boxed{\;\Gamma[\xi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\xi_{\mathrm{cl}}]+\frac{1}{2\pi}\,(\text{constant})+0+\cdots\;}
 $$</p>
 <p><strong>The four parts.</strong> (1) The corner is the classical limit, $\varepsilon_{\mathrm{cls}}\to0$, and the coordinate it moves is the one the
 loop expansion counts in. (2) The term it <em>exploits</em> is the Gaussian determinant $\det K^{-1/2}$; the term it would
@@ -100,13 +100,13 @@ difference. Both are stated in <a href="../articles_physics/the-free-regulator-t
 <h2 id="origin-of-the-model">Origin of the Model</h2>
 <p>The loop expansion is a bookkeeping of powers of the loop count, and in a theory with no vertex the bookkeeping stops after
 one line.</p>
-<p><strong>The expansion.</strong> For a field $\phi$ with action $S$, the generating functional is</p>
+<p><strong>The expansion.</strong> For a field $\xi$ with action $S$, the generating functional is</p>
 <p>$$
-Z[J]=\int\mathcal D\phi\;\exp\left(2\pi i\left(S[\phi]+\int J\phi\right)\right).
+Z[J]=\int\mathcal D\xi\;\exp\left(2\pi i\left(S[\xi]+\int J\xi\right)\right).
 $$</p>
-<p>Expanding around the saddle $\phi_{\mathrm{cl}}$ and keeping the quadratic term gives</p>
+<p>Expanding around the saddle $\xi_{\mathrm{cl}}$ and keeping the quadratic term gives</p>
 <p>$$
-Z[J]=e^{2\pi iS[\phi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+\mathcal O(\text{one loop})\right),
+Z[J]=e^{2\pi iS[\xi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+\mathcal O(\text{one loop})\right),
 $$</p>
 <p>where $K$ is the second variation of the action at the saddle. The determinant is the one-loop term; the
 $\mathcal O(\text{one loop})$ is the first term that a vertex could correct.</p>
@@ -114,7 +114,7 @@ $\mathcal O(\text{one loop})$ is the first term that a vertex could correct.</p>
 vertex, the next order a sum over two, and the expansion is asymptotic. In this layer every vertex is deleted, so
 every bracket beyond the determinant is the empty sum:</p>
 <p>$$
-Z[J]=e^{2\pi iS[\phi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+0+0+\cdots\right).
+Z[J]=e^{2\pi iS[\xi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+0+0+\cdots\right).
 $$</p>
 <p>The series does not fail to converge. It terminates, at the second term, for want of objects to sum.</p>
 <p><strong>What the two terms are.</strong> The first is the classical action, which carries the ten masses and nothing else. The
@@ -202,11 +202,11 @@ corner's only contribution is the last link, and that link is a constant.</p>
 <h2 id="the-effective-theory">The Effective Theory</h2>
 <p>The effective action is the natural home of the loop expansion, and in this layer it is the classical action plus a
 constant.</p>
-<p><strong>The definition.</strong> The effective action $\Gamma[\phi_{\mathrm{cl}}]$ is the Legendre transform of the generating
+<p><strong>The definition.</strong> The effective action $\Gamma[\xi_{\mathrm{cl}}]$ is the Legendre transform of the generating
 functional; its derivative gives the one-particle-irreducible vertices. In an interacting theory it is the sum of all
 one-particle-irreducible diagrams. In this layer there are no such diagrams beyond the determinant, so</p>
 <p>$$
-\Gamma[\phi_{\mathrm{cl}}]=S[\phi_{\mathrm{cl}}]+\frac{1}{4\pi}\mathrm{Tr}\ln K.
+\Gamma[\xi_{\mathrm{cl}}]=S[\xi_{\mathrm{cl}}]+\frac{1}{4\pi}\mathrm{Tr}\ln K.
 $$</p>
 <p><strong>The comparison with the display.</strong> The display's effective action begins with the classical action, continues with
 the one-loop Coleman–Weinberg term, and then with the two-loop and higher terms. The Coleman–Weinberg term is not a
@@ -224,9 +224,9 @@ the exact sense in which the corner is invisible in the layer and visible in the
 <h2 id="the-solutions">The Solutions</h2>
 <p>The corner's order-zero object is a solution, and in a Gaussian theory the solution is not an approximation to
 anything.</p>
-<p><strong>What the exponent exponentiates.</strong> The exponential in the formula above carries $S[\phi_{\mathrm{cl}}]$, so the
+<p><strong>What the exponent exponentiates.</strong> The exponential in the formula above carries $S[\xi_{\mathrm{cl}}]$, so the
 classical solution is the argument of the phase and not the first term of a series. With a source the solution is
-$K\phi=J$, and the action on it is $-\tfrac12\int J K^{-1}J$: quadratic in the source, which is the algebraic reason
+$K\xi=J$, and the action on it is $-\tfrac12\int J K^{-1}J$: quadratic in the source, which is the algebraic reason
 the saddle is exact. A quadratic exponent is a Gaussian, and a Gaussian's saddle-point formula <em>is</em> the integral. A
 theory with a vertex breaks the statement at both ends at once, because there the saddle is only the first term of
 one series and the determinant only the first term of another.</p>
@@ -347,7 +347,7 @@ and the number is a zero.</p>
 </tr>
 <tr>
 <td>$S_{\mathrm{cl}}[J]$</td>
-<td>the classical action on the solution of $K\phi=J$</td>
+<td>the classical action on the solution of $K\xi=J$</td>
 </tr>
 <tr>
 <td>$Z[J]$</td>

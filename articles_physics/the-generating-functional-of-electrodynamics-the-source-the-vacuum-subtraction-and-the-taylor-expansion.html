@@ -86,8 +86,8 @@ correlators. In the free case the integral is Gaussian and the result is the exp
 quadratic forms.</p>
 <p>$$
 \boxed{\;
-Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\psi\,\mathcal D\bar\psi\;
-\exp\Bigl(2\pi i\bigl[S+\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\bigr]\Bigr)
+Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\tilde{Ξ}\,\mathcal D\bar{\tilde{Ξ}}\;
+\exp\Bigl(2\pi i\bigl[S+\langle J,A\rangle+\langle\bar\eta,\tilde{Ξ}\rangle+\langle\bar{\tilde{Ξ}},\eta\rangle\bigr]\Bigr)
 \;}
 $$</p>
 <p>with $Z_0[J,\bar\eta,\eta]=\exp\bigl[-\tfrac{i}{2}\langle J,DJ\rangle-i\langle\bar\eta,S\eta\rangle\bigr]$ in the free
@@ -114,7 +114,7 @@ free case needs the gauge fixing of
 <a href="the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse.html">The Two Propagators</a>.</p>
 <p><strong>The Grassmann signs.</strong> The fermionic source terms are bilinear in the Grassmann variables, and their order matters.
 The convention is fixed by the derivative's action: the left derivative with respect to $\eta$ brings down
-$-\bar\psi$, and the sign is carried through the expansion.</p>
+$-\bar{\tilde{Ξ}}$, and the sign is carried through the expansion.</p>
 <p><strong>The measure's constant.</strong> The constant in front of the integral is fixed once, by $Z_0[0]=1$ for the free field at
 zero source; every correlator is a ratio and the constant cancels out of it. With that choice $Z[0]$ of the
 interacting theory is the vacuum persistence amplitude, and $\lvert Z[0]\rvert^{2}$ is the probability that the
@@ -138,17 +138,17 @@ no-external-point piece only; the products that survive are the logarithm's busi
 <p>$$
 \frac{\delta}{\delta J_\mu(x)}Z=2\pi i\langle A_\mu(x)\rangle Z,
 \qquad
-\frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar\psi(x)\rangle Z .
+\frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar{\tilde{Ξ}}(x)\rangle Z .
 $$</p>
 <p>The $n$-th derivative at zero source is the $n$-point correlator times $(2\pi i)^{n}$, and the correlators are the
 Taylor coefficients:</p>
 <p>$$
-\langle\phi(x_1)\cdots\phi(x_n)\rangle
+\langle\xi(x_1)\cdots\xi(x_n)\rangle
 =\Bigl(\frac{1}{2\pi i}\Bigr)^{n}
 \frac{1}{Z[0]}\,
 \frac{\delta^{n}Z}{\delta J(x_1)\cdots\delta J(x_n)}\Bigr|_{J=0},
 $$</p>
-<p>with $J$ standing for whichever source couples to $\phi$.</p>
+<p>with $J$ standing for whichever source couples to $\xi$.</p>
 <p><strong>What each order is.</strong></p>
 <div class="table-scroll"><table>
 <thead>
@@ -163,7 +163,7 @@ $$</p>
 <tr>
 <td>$1$</td>
 <td>one source</td>
-<td>$\langle\phi\rangle=0$</td>
+<td>$\langle\xi\rangle=0$</td>
 <td>the tadpole, removed by normal ordering</td>
 </tr>
 <tr>
@@ -224,16 +224,16 @@ previous section costs one vertex.</p>
 <p>The Legendre transform of $W$ with respect to the source is the effective action $\Gamma$, and its derivatives are the
 one-particle-irreducible correlators. The transform is the chain's fourth rung.</p>
 <p>$$
-\varphi(x)=\frac{\delta W}{\delta J(x)},
+\xi(x)=\frac{\delta W}{\delta J(x)},
 \qquad
-\Gamma[\varphi]=\langle J,\varphi\rangle-W[J],
+\Gamma[\xi]=\langle J,\xi\rangle-W[J],
 \qquad
-\frac{\delta\Gamma}{\delta\varphi(x)}=J(x).
+\frac{\delta\Gamma}{\delta\xi(x)}=J(x).
 $$</p>
 <p>The third relation inverts the first, and differentiating it once more gives</p>
 <p>$$
 \int\mathrm d^4z\;
-\frac{\delta^{2}\Gamma}{\delta\varphi(x)\,\delta\varphi(z)}
+\frac{\delta^{2}\Gamma}{\delta\xi(x)\,\delta\xi(z)}
 \frac{\delta^{2}W}{\delta J(z)\,\delta J(y)}
 =\delta^{4}(x-y),
 $$</p>
@@ -242,7 +242,7 @@ $$</p>
 returns the quadratic form and the quadratic form is the free action. The first correction is the functional
 determinant,</p>
 <p>$$
-\Gamma[\varphi]=S[\varphi]+\frac{1}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\varphi]+\cdots,
+\Gamma[\xi]=S[\xi]+\frac{1}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\xi]+\cdots,
 $$</p>
 <p>with $1/4\pi$ the product of the bosonic $\tfrac12$ and the inverse of the angle's $2\pi$.
 <a href="the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html">The Effective Action</a>
@@ -267,7 +267,7 @@ $$</p>
 operators, and the exponential's exponent is the sum of the two.</p>
 <p><strong>Why the formula is exact.</strong> The Gaussian integral's value is the inverse of the quadratic form's matrix, and the
 free action is quadratic. The photon's quadratic form is $D^{-1}$, the fermion's is $S^{-1}$, and the integral gives
-their inverses. Completing the square shifts $A$ by the kernel acting on $J$, and $\psi$ by $S\eta$; the shift is a
+their inverses. Completing the square shifts $A$ by the kernel acting on $J$, and $\tilde{Ξ}$ by $S\eta$; the shift is a
 change of integration variable, so the measure is unchanged and what remains is the source-free integral times the
 exponent above.</p>
 <p><strong>The photon's determinant needs the gauge.</strong> The unfixed operator $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$ has one zero
@@ -354,7 +354,7 @@ term are fixed.</p>
 <td>the effective action, the Legendre transform of $W$</td>
 </tr>
 <tr>
-<td>$\varphi$</td>
+<td>$\xi$</td>
 <td>the classical field, $\delta W/\delta J$</td>
 </tr>
 <tr>

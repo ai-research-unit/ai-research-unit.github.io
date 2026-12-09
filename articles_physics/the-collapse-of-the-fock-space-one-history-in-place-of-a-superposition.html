@@ -85,8 +85,8 @@ propagator can be read on
 both sides of the corner and the cross section cannot.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;G_2=\underbrace{\tfrac12\langle\{\phi(x),\phi(y)\}\rangle}_{\text{survives, a Green's function}}
-+\underbrace{\tfrac12\langle[\phi(x),\phi(y)]\rangle}_{\text{vanishes with}\ \frac{1}{2\pi},\ \text{the amplitude}}.\;}
+\boxed{\;G_2=\underbrace{\tfrac12\langle\{\xi(x),\xi(y)\}\rangle}_{\text{survives, a Green's function}}
++\underbrace{\tfrac12\langle[\xi(x),\xi(y)]\rangle}_{\text{vanishes with}\ \frac{1}{2\pi},\ \text{the amplitude}}.\;}
 $$</p>
 <p><strong>The four parts.</strong> (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$; the coordinate is the one the commutator carries. (2) The term
 it deletes is the antisymmetric part of the two-point function, not a row of the density. (3) The number it prints is
@@ -103,7 +103,7 @@ article is the corner's version of all three: what the three objects become when
 <p>The promotion is a substitution, and the substitution has a parameter in it.</p>
 <p><strong>The mode expansion.</strong> A free field is written</p>
 <p>$$
-\phi(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
+\xi(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
 \left(a_p e^{-ip\cdot x}+a^{\dagger}_p e^{ip\cdot x}\right),
 $$</p>
 <p>with $[a_p,a_q^{\dagger}]=\frac{1}{2\pi}\,(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q)$ for a boson and the anticommutator for a
@@ -115,7 +115,7 @@ every mode has a definite amplitude. That is one history — one classical field
 superposition of occupation numbers.</p>
 <p><strong>The coherent-state reading.</strong> A coherent state $|\alpha\rangle$ with $a|\alpha\rangle=\alpha|\alpha\rangle$ has
 width $\sqrt{\frac{1}{2\pi}}$ in the field; as $\varepsilon_{\mathrm{cls}}\to0$ it becomes a delta function on the classical configuration
-$\phi_{\mathrm{cl}}$. The classical limit is the statement that the state becomes an eigenstate of the field with
+$\xi_{\mathrm{cl}}$. The classical limit is the statement that the state becomes an eigenstate of the field with
 zero spread, and the eigenstate is the history.</p>
 <p><strong>What the collapse is not.</strong> It is not decoherence. Decoherence selects one branch of a superposition and leaves
 the others as an environment; the corner removes the other branches altogether, because it removes the algebra that
@@ -124,15 +124,15 @@ made them distinct. A superposition of one particle and two is not selected agai
 <p>The two-point function is the object the chain computes, and it splits into two pieces with different limits.</p>
 <p><strong>The decomposition.</strong> For any field,</p>
 <p>$$
-\langle\phi(x)\phi(y)\rangle
-=\tfrac12\langle\{\phi(x),\phi(y)\}\rangle+\tfrac12\langle[\phi(x),\phi(y)]\rangle .
+\langle\xi(x)\xi(y)\rangle
+=\tfrac12\langle\{\xi(x),\xi(y)\}\rangle+\tfrac12\langle[\xi(x),\xi(y)]\rangle .
 $$</p>
 <p>The first term is the Hadamard function, symmetric under $x\leftrightarrow y$; the second is the commutator function,
 antisymmetric. In the free theory the second is a $c$-number multiple of the identity, proportional to $\frac{1}{2\pi}$; the
 first is the sum of the vacuum fluctuation and the classical correlation.</p>
 <p><strong>The commutator function.</strong> Explicitly,</p>
 <p>$$
-[\phi(x),\phi(y)]=\frac{1}{2\pi}\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
+[\xi(x),\xi(y)]=\frac{1}{2\pi}\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
 \left(e^{-ip\cdot(x-y)}-e^{ip\cdot(x-y)}\right),
 $$</p>
 <p>and the right-hand side is $\frac{1}{2\pi}$ times a $\frac{1}{2\pi}$-independent distribution. So the antisymmetric part is the one
@@ -150,7 +150,7 @@ explains every "readable on both sides" statement in the plan.</p>
 <h2 id="the-solutions">The Solutions</h2>
 <p>The classical solutions are the configurations the collapsed state is peaked on, and their Green's function is what
 survives.</p>
-<p><strong>The equation.</strong> The classical field solves $K\phi=J$, where $K$ is the quadratic operator of the density. The
+<p><strong>The equation.</strong> The classical field solves $K\xi=J$, where $K$ is the quadratic operator of the density. The
 Green's function is its inverse, $KG=\delta$. The inverse is a property of the operator, not of a state, so it is the
 same object before and after the promotion's inverse.</p>
 <p><strong>The boundary conditions.</strong> The retarded, advanced and Feynman Green's functions differ by solutions of the
@@ -167,7 +167,7 @@ the difference is the whole of the corner's content.</p>
 <h2 id="neighbouring-objects">Neighbouring Objects</h2>
 <p>The propagator and the cross section sit next to each other in every textbook and behave completely differently at
 the corner.</p>
-<p><strong>The propagator.</strong> It is an inverse. It appears in the classical response $\phi=GJ$ and in the quantum two-point
+<p><strong>The propagator.</strong> It is an inverse. It appears in the classical response $\xi=GJ$ and in the quantum two-point
 function, and the two appearances are the same formula because the symmetric part of the two-point function is the
 inverse. Nothing about the inverse needs an amplitude.</p>
 <p><strong>The cross section.</strong> It is a ratio of a rate to a flux, and the rate is a squared matrix element. The matrix
@@ -217,10 +217,10 @@ boxed equation of the introduction makes in the language of the two-point functi
    commutative at $\varepsilon_{\mathrm{cls}}=0$.</li>
 <li>The number operator. $[N,a_p]=-\frac{1}{2\pi} a_p\to0$, so $N$ becomes a $c$-number and the tower of $n$-particle states
    collapses to one label.</li>
-<li>The split. $G_2=\tfrac12\langle\{\phi\phi\}\rangle+\tfrac12\langle[\phi\phi]\rangle$; the second term is
+<li>The split. $G_2=\tfrac12\langle\{\xi\xi\}\rangle+\tfrac12\langle[\xi\xi]\rangle$; the second term is
    $\frac{1}{2\pi}$ times a fixed distribution.</li>
 <li>The massless Green's function. $G(x)=1/(4\pi^{2}(x^{2}-i\epsilon))$, with no $\frac{1}{2\pi}$ in it.</li>
-<li>The ratio. $|[\phi,\phi]|/|\{\phi,\phi\}|=\mathcal O(\frac{1}{2\pi})$, so the deleted part is a fraction $\frac{1}{2\pi}$ of the
+<li>The ratio. $|[\xi,\xi]|/|\{\xi,\xi\}|=\mathcal O(\frac{1}{2\pi})$, so the deleted part is a fraction $\frac{1}{2\pi}$ of the
    kept part — and the fraction is what a cross section measures.</li>
 <li>The rate. $S=1$ gives $\mathcal M=0$; $|\mathcal M|^{2}=0$ and the flux is nonzero, so the cross section is
    $0/0$ rather than a number.</li>
@@ -256,11 +256,11 @@ gone with the algebra.</p>
 <td>the two-point function</td>
 </tr>
 <tr>
-<td>$[\phi,\phi]$</td>
+<td>$[\xi,\xi]$</td>
 <td>the commutator function, the antisymmetric part</td>
 </tr>
 <tr>
-<td>$\{\phi,\phi\}$</td>
+<td>$\{\xi,\xi\}$</td>
 <td>the Hadamard function, the symmetric part</td>
 </tr>
 <tr>

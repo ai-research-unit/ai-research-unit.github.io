@@ -93,7 +93,7 @@ polar chart writes the charge density as the density's amplitude squared.</p>
 [j_0(\vec x),j_k(\vec y)]=i\partial_k\delta^{3}(\vec x-\vec y)
 +\text{the Schwinger term},
 \qquad
-\rho_Q=ϙ\,\psi^{\natural}\psi
+\rho_Q=ϙ\,\tilde{Ξ}^{\natural}\tilde{Ξ}
 \;}
 $$</p>
 <p><strong>What it does not do.</strong> It does not construct the non-abelian algebra, and it does not break the symmetry
@@ -166,14 +166,14 @@ fixed charge, and the Hilbert space decomposes into sectors that no local operat
 charge's conservation in its strongest form: not a conserved matrix element, but a block-diagonal Hamiltonian.</p>
 <p><strong>The charge's expression.</strong> Read the density slot as an operator:</p>
 <p>$$
-Q=2\piϙ\sum_f Q_f\int\mathrm d^{3}x\,\psi_f^{\dagger}\psi_f ,
+Q=2\piϙ\sum_f Q_f\int\mathrm d^{3}x\,\tilde{Ξ}_f^{\dagger}\tilde{Ξ}_f ,
 $$</p>
 <p>the number operator weighted by the charges. The factor $2\pi$ is the one-quantum conversion: the phase
 $\theta=2\pi S$ is a pure number, its conjugate is the number, and one quantum of action is one unit of the count. The
 eigenvalues are therefore integer multiples of $ϙ Q_f$, and the charge is quantised because the number is.</p>
 <p><strong>A worked density.</strong> For copper the conduction-electron density is $n=5.65\times10^{-75}$, so the charge
 density is $\rho_Q=en=3.41\times10^{-2}\times5.65\times10^{-75}=1.93\times10^{-76}$. The number
-density is the amplitude squared, $\psi^{\natural}\psi=n$, and the charge density is that number times the one charge
+density is the amplitude squared, $\tilde{Ξ}^{\natural}\tilde{Ξ}=n$, and the charge density is that number times the one charge
 $ϙ$. Nothing in the multiplication knows about the phase, which is why the density and the current are independent
 data at this level.</p>
 <h2 id="the-vector-current">The Vector Current</h2>
@@ -241,7 +241,7 @@ simplification, stated as a number and not as a hope.</p>
 <h2 id="the-axial-current">The Axial Current</h2>
 <p>The axial current obeys the same equal-time algebra, with the same Schwinger term, and its divergence is the anomaly:</p>
 <p>$$
-\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+2m\left(\bar\psi\,\psi\,\vec e_z\right) .
+\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+2m\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$</p>
 <p><strong>The divergence's coefficient, in numbers.</strong> With $ϙ^{2}=4\pi\alpha$ the anomaly coefficient is</p>
 <p>$$
@@ -254,8 +254,8 @@ $2m_e=2\times1.670\times10^{-23}=3.34\times10^{-23}$,
 which is $2m$ with the constant of action at one. The mass term is what breaks the axial symmetry explicitly; the anomaly is
 what breaks it after the mass is taken to zero.</p>
 <p><strong>The algebra's role.</strong> The axial charge's commutator with the pseudoscalar density is the chiral rotation's. Writing
-$P=\bar\psi\,\psi\,\vec e_z$ and rotating $\psi\mapsto\psi\,e^{\alpha\vec e_z}$, the bilinear moves by
-$\delta P=2i\alpha\,\bar\psi\psi$, so $[Q_5,P]=2i\,\bar\psi\psi$ at equal times. The algebra therefore ties the
+$P=\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z$ and rotating $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{\alpha\vec e_z}$, the bilinear moves by
+$\delta P=2i\alpha\,\bar{\tilde{Ξ}}\tilde{Ξ}$, so $[Q_5,P]=2i\,\bar{\tilde{Ξ}}\tilde{Ξ}$ at equal times. The algebra therefore ties the
 pseudoscalar to the scalar condensate, and the anomaly makes the axial charge non-conserved. The
 Goldberger–Treiman relation is the algebra's textbook consequence: $g_Am_N=f_\pi g_{\pi NN}$, and the numbers
 $1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}=1.298\times10^{-42}$ agree to about two per cent. The
@@ -285,13 +285,13 @@ $$</p>
 <p>That is worth stating in an article about current algebra because it is a statement about the currents' <em>structure</em>, not about their coupling: the vector and axial currents differ in the Gordon split by which momentum multiplies which slot, and the difference is fixed by the algebra's weight/bivector grading rather than by a choice.</p>
 <h2 id="the-polar-chart">The Polar Chart</h2>
 <p>$$
-\rho_Q=ϙ\,\psi^{\natural}\psi=ϙ\,n,
+\rho_Q=ϙ\,\tilde{Ξ}^{\natural}\tilde{Ξ}=ϙ\,n,
 \qquad
 \vec j_Q=ϙ\,n\,\vec v,
 \qquad
 \vec v=\frac{\nabla\varsigma-ϙ\vec A}{m}.
 $$</p>
-<p><strong>The density as an amplitude.</strong> Write the field as $\psi=\sqrt{n}\,U$ with $U$ a unit element of the group: in the
+<p><strong>The density as an amplitude.</strong> Write the field as $\tilde{Ξ}=\sqrt{n}\,U$ with $U$ a unit element of the group: in the
 abelian case $U=e^{2\pi i\varsigma}$, and in the corpus's algebra $U$ carries the phase, the boost and the rotor. The
 charge density is the amplitude squared: the charge is the number, and the number is the amplitude's modulus squared.</p>
 <p><strong>The current as a flow.</strong> The current is the density times the velocity, and the velocity is the gauge-invariant phase
@@ -330,7 +330,7 @@ at this density.</p>
 <p><strong>The claim.</strong> The trembling motion is the interference of the positive- and negative-frequency branches, its frequency is twice the rest-energy phase's rate, and the algebra's sector split does <strong>not</strong> explain it.</p>
 <p><strong>The standard picture.</strong> The velocity operator has eigenvalues $\pm1$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the trembling frequency is $2\nu_m=2m=3.34\times10^{-23}$ for the electron, and the amplitude is $\lambda_m/4\pi=1/(4\pi m)=4.77\times10^{21}$.</p>
 <p><strong>Why the frequency doubles.</strong> With $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$ the free-evolution phase is $\exp(-i\theta_{\mathrm{rst}})=\cos\theta_{\mathrm{rst}}\,e_t-\sin\theta_{\mathrm{rst}}\,(ie_t)$. The trembling phase is the <strong>square</strong> of that phase, since it is an interference of a branch with its conjugate, so its frequency is twice the sector-rotation frequency. The relation is one of scale and phase, not of identity: the mass sets both rates.</p>
-<p><strong>What the Gordon split says about it.</strong> The spin term of the Gordon decomposition — the divergence of $\bar\psiS^{\mu\nu}\psi$ — is the current the trembling contributes; the convection term is the mean motion. The split of the current into mean and spin parts and the split of the position into mean and trembling part are the same separation read at two levels, which is why the spin term is the place the trembling is visible in an observable.</p>
+<p><strong>What the Gordon split says about it.</strong> The spin term of the Gordon decomposition — the divergence of $\bar{\tilde{Ξ}}S^{\mu\nu}\tilde{Ξ}$ — is the current the trembling contributes; the convection term is the mean motion. The split of the current into mean and spin parts and the split of the position into mean and trembling part are the same separation read at two levels, which is why the spin term is the place the trembling is visible in an observable.</p>
 <p><strong>What does not survive.</strong> The tempting identification $\pm$-energy parts $=$ the two sectors $\mathbb{B}_{\Phi}/\mathbb{B}_{\Psi}$ is <strong>false</strong>. The energy sign is fixed by a map that multiplies on the right; the sector is fixed by a conjugation of the value. The two decompositions cut the same space along different planes, and the interference is between energy branches, which are not the sectors. So the split does no work beyond relabelling the Hermitian decomposition <em>here</em>, and this is a place where the framework's structure is present without being explanatory.</p>
 <p><strong>What survives.</strong> A relation of scale and phase: the mass term and the two sectors are simultaneously visible, the trembling frequency is twice the sector rotation, and the amplitude is the Compton wavelength over $4\pi$. That is a legitimate point of contact between the Dirac solutions and the sector decomposition, and it is not an identity.</p>
 <h2 id="what-it-does-not-do">What It Does Not Do</h2>
@@ -358,7 +358,7 @@ non-abelian coefficient to the loop articles.</p>
 <li>The mass term. The coefficient is
     $3.34\times10^{-23}$ for the electron, twice its mass.</li>
 <li>The vector-axial bracket. $[Q,j^{5}_\mu]=0$ at equal time.</li>
-<li>The polar density. $\rho_Q=ϙ n$ with $n=\psi^{\natural}\psi$.</li>
+<li>The polar density. $\rho_Q=ϙ n$ with $n=\tilde{Ξ}^{\natural}\tilde{Ξ}$.</li>
 <li>The phase bracket. $[\varsigma,n]=\frac{i}{2\pi}\delta^{3}$; $[Q,\varsigma]=-iϙ$.</li>
 <li>The London depth. $\lambda=1/\omega_p=4.44\times10^{26}$ at $n=5.65\times10^{-75}$.</li>
 </ol>
@@ -399,7 +399,7 @@ is one.</p>
 </tr>
 <tr>
 <td>$n$</td>
-<td>$\psi^{\natural}\psi$, the number density</td>
+<td>$\tilde{Ξ}^{\natural}\tilde{Ξ}$, the number density</td>
 </tr>
 <tr>
 <td>$\varsigma$</td>
