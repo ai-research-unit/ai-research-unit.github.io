@@ -261,7 +261,7 @@ $$
 r^2=x_4^2+x_1^2+x_2^2+x_3^2\;},
 $$
 
-where $\varsigma_{\mathrm{thf},\imath\jmath a}$ are the self-dual 't Hooft symbols ($\\varsigma_{\mathrm{thf},jka}=\epsilon_{ajk}$ for spatial indices, $\varsigma_{\mathrm{thf},4ka}=\delta_{ak}$, $\varsigma_{\mathrm{thf},k4a}=-\delta_{ak}$), $\rho>0$ is the instanton radius, and $x_4=\tau$ is the Euclidean time. Replacing $\varsigma_{\mathrm{thf}}$ by the anti-self-dual symbols $\bar{\varsigma_{\mathrm{thf}}}$ ($\bar{\varsigma}_{\mathrm{thf},jka}=\epsilon_{ajk}$, $\bar{\varsigma}_{\mathrm{thf},4ka}=-\delta_{ak}$, $\bar{\varsigma_{\mathrm{thf}}}_{k 4a}=\delta_{ak}$) gives the anti-instanton.
+where $\varsigma_{\mathrm{thf},\imath\jmath a}$ are the self-dual 't Hooft symbols ($\varsigma_{\mathrm{thf},jka}=\epsilon_{ajk}$ for spatial indices, $\varsigma_{\mathrm{thf},4ka}=\delta_{ak}$, $\varsigma_{\mathrm{thf},k4a}=-\delta_{ak}$), $\rho>0$ is the instanton radius, and $x_4=\tau$ is the Euclidean time. Replacing $\varsigma_{\mathrm{thf}}$ by the anti-self-dual symbols $\bar{\varsigma_{\mathrm{thf}}}$ ($\bar{\varsigma}_{\mathrm{thf},jka}=\epsilon_{ajk}$, $\bar{\varsigma}_{\mathrm{thf},4ka}=-\delta_{ak}$, $\bar{\varsigma_{\mathrm{thf}}}_{k 4a}=\delta_{ak}$) gives the anti-instanton.
 
 The configuration was checked by substitution, not quoted. At a generic point $x=(0.4,-1.2,0.7,1.5)$ with $\rho=0.6$, the curvature was formed by central finite differences and contracted with the epsilon symbol. The results are:
 

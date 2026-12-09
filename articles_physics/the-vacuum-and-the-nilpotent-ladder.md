@@ -578,7 +578,7 @@ $$
 
 A definite form has no non-zero isotropic vector, and that is the whole proof. One hundred random material elements gave none in the stratum, and the only material elements with $B^{2}=0$ are on the scalar line, where the norm vanishes only at the origin.
 
-So no four-momentum is a nilpotent, and the ladder is a statement about a carrier and not about a momentum. The archive article already carries this in its §*The Material Case*; what its title still obscures is that the region meets the material chart at the apex and at no other point.
+So no four-momentum is a nilpotent, and the ladder is a statement about a carrier and not about a momentum. The archive article already carries this in its §*The Material Part*; what its title still obscures is that the region meets the material chart at the apex and at no other point.
 
 The centre contributes the apex and nothing else, and so does the informational sector.
 
@@ -807,7 +807,7 @@ The boundary. The reading is a statement about carriers. *A null field is spin o
 
 Read: $\Sigma_{00}\cap\mathbb{B}_{\Phi}=\{0\}$ and $\Sigma_{00}\cap\mathbb{B}_{\Psi}=\{0\}$, with $B^{2}$ definite on both.
 
-The correction the entry exists to make is this one line. The archive article's title pairs the vacuum with the ladder, and its §*The Material Case* already says that the region's material content is the apex. What the pairing obscures is that the ladder is not a material object at all: no four-momentum is a nilpotent, and the stratum's real four dimensions are reached by the field chart and by nothing else.
+The correction the entry exists to make is this one line. The archive article's title pairs the vacuum with the ladder, and its §*The Material Part* already says that the region's material content is the apex. What the pairing obscures is that the ladder is not a material object at all: no four-momentum is a nilpotent, and the stratum's real four dimensions are reached by the field chart and by nothing else.
 
 The reading is that the section's four strata do not all meet the material chart in the same way. The open stratum is the material bulk, the rest frame is a material wall, the light ray is a material cone, and this stratum is a single material point. The point is where all four touch, and it is the only material object the stratum contains.
 

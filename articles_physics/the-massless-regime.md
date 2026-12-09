@@ -264,7 +264,7 @@ $$
 [\tilde Q]\longmapsto\frac{\tilde Q}{2Q_t}
 $$
 
-sends a null line to its unique idempotent. It is a section because each line contains exactly one idempotent, and it is canonical because $Q_t$ is determined by the element and not chosen. This is the geometric content of §*Normalise by the Trace*: the stratum normalises itself by its own trace, because no modulus is available.
+sends a null line to its unique idempotent. It is a section because each line contains exactly one idempotent, and it is canonical because $Q_t$ is determined by the element and not chosen. This is the geometric content of §*Normalise by the Weight*: the stratum normalises itself by its own trace, because no modulus is available.
 
 ### The Cone, Its Closure and Its Boundary
 

@@ -393,7 +393,7 @@ On the two sectors the pair degenerates to a single axis, and the degeneration e
 
 The restriction of the K norm to each of the six remarkable subspaces has a definite inertia, and the inertias decide the algebraic status of the null elements.
 
-| subspace | real dimension | inertia of $\\mathrm{Kr}$ | non-zero null elements | algebraic status |
+| subspace | real dimension | inertia of $\mathrm{Kr}$ | non-zero null elements | algebraic status |
 | --- | --- | --- | --- | --- |
 | the centre $\mathbb{B}_{C}$ | $2$ | $(2,0)$ | none | — |
 | the vector subspace $\mathbb{B}_{V}$ | $6$ | $(0,6)$ | none | — |

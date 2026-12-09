@@ -172,7 +172,7 @@ The first two are a consequence of the third. The symmetric half of each of the 
 
 The scalar part of a product is a form on the pair, and the four forms have four different inertias on the two sectors.
 
-| product | form | inertia on $\mathbb{B}_{\Phi}$ | inertia on $\\mathbb{B}_{\\Psi}$ |
+| product | form | inertia on $\mathbb{B}_{\Phi}$ | inertia on $\mathbb{B}_{\Psi}$ |
 | --- | --- | --- | --- |
 | $\tilde Q_1\tilde Q_2$ | $\langle\cdot,\cdot\rangle$ | $(0,4)$ | $(4,0)$ |
 | $\tilde Q_1^{\natural}\tilde Q_2$ | $\langle\cdot,\cdot\rangle_{\natural}$ | $(3,1)$ | $(1,3)$ |

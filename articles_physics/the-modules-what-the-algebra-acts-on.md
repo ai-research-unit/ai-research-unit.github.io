@@ -270,7 +270,7 @@ Read: the two slots of the display are $S_+$ and $S_-$, both copies of $S$, whil
 
 The distinguishing property is the isomorphism over $\mathbb{R}$. $S_+$ and $S_-$ are isomorphic as left modules, so over $\mathbb{C}$ they are the same object. $S$ and $S_{\mathrm{c}}$ are isomorphic over $\mathbb{C}$ as well, but not over $\mathbb{R}$: the quaternionic module and its conjugate are genuinely different real objects. A label that survives a change of frame must be carried by a structure that no frame can move, and only the real structure qualifies.
 
-The algebra says this twice, independently. It says it in the no-go theorem: no element of $\mathbb{B}$ acts as the central sign $\chi$, so the grading cannot be an element and must be an operator. And it says it in the parity of §*The Category of Modules in the Biquaternion Algebra*: a module descends to a quaternionic module exactly when it is free, that is when $k$ is even, so a single copy of $S$ has no real structure at all.
+The algebra says this twice, independently. It says it in the no-go theorem: no element of $\mathbb{B}$ acts as the central sign $\chi$, so the grading cannot be an element and must be an operator. And it says it in the parity of *The Category of Modules in the Biquaternion Algebra*: a module descends to a quaternionic module exactly when it is free, that is when $k$ is even, so a single copy of $S$ has no real structure at all.
 
 The physical reading is that chirality is Lorentz-invariant and a polarization is not. A Lorentz transformation is an automorphism of the algebra, and it moves the pairs of points of the projective line; it does not move the real structure. That is why a chirality is a physical label and a spin-frame component is not.
 

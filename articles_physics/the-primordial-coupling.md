@@ -106,7 +106,7 @@ the same convention QCD's article uses, so that the number $\tfrac{34}{3}$ below
 
 **The energy scale.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$, and $M_X\gtrsim7.52\times10^{-15}$; the scale is used once, here. **Every number below uses $M_X=7.61\times10^{-15}$**, the row of the coupling article's table that sits at the $K_L\to\mu e$ limit, and the choice is the conservative one: a larger $M_X$ gives a smaller $\alpha_4$ and a weaker phase.
 
-**The scale above.** $M_{P}=0.3987$ is used only as a far end at which to evaluate the solution. No claim is made that the primordial phase survives to it, and §*The Pole Below the Transition* says what would end it.
+**The scale above.** $M_{P}=0.3987$ is used only as a far end at which to evaluate the solution. No claim is made that the primordial phase survives to it, and §*The Pole Below the Restructuring* says what would end it.
 
 ## Where the Two Numbers Come From
 
