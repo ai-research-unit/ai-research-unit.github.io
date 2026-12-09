@@ -40,7 +40,7 @@ statement of what the radius costs the corner's precision, and why the cost is n
 length is one radian of the Compton wavelength, $\lambda_{m_e}/(2\pi)=9.533\times10^{21}$, so the ratio is
 $r_p/(\lambda_{m_e}/(2\pi))=2.18\times10^{-3}$ and its square is $4.73\times10^{-6}$. The fine-structure scale is
 $(Z\alpha)^{4}m_e=4.738\times10^{-32}$, and the Lamb splitting is $1.429\times10^{-34}$. The coefficient's $1/n^{3}$
-scaling is the density at the origin, $|\psi_{nS}(0)|^{2}=(Z\alpha m_e)^{3}/(\pi n^{3})$: the $2S$ level sees one
+scaling is the density at the origin, $|\tilde{Ξ}_{nS}(0)|^{2}=(Z\alpha m_e)^{3}/(\pi n^{3})$: the $2S$ level sees one
 eighth of the $1S$ shift.
 
 ## The Chain
@@ -139,7 +139,7 @@ as the neighbouring object and not as a corner.
 ## The Solutions
 
 **The point-source solutions.** The Coulomb problem's solutions for a point nucleus are exact, and their $s$-states
-have a wavefunction at the origin that does not vanish: $|\psi(0)|^{2}=(Z\alpha m_e)^{3}/\pi$. That value is what
+have a wavefunction at the origin that does not vanish: $|\tilde{Ξ}(0)|^{2}=(Z\alpha m_e)^{3}/\pi$. That value is what
 converts a short-range potential into a level shift, and it is the reason only $s$-states feel the proton's size at
 leading order.
 
@@ -206,7 +206,7 @@ The limitation is $5.3\times10^{-5}$ of the binding and it is the article's ceil
 6. The fraction of the Lamb splitting. $1.892\times10^{-38}/1.429\times10^{-34}=0.013$ per cent.
 7. The radius's $1$ per cent. $3.784\times10^{-40}$ on the $2S$–$2P$ difference, $2.973\times10^{-39}$ on $1S$.
 8. The potential's correction. $-\frac{e^{2}r_p^{2}}{6}\delta^{3}(\mathbf r)$.
-9. The $s$-state selectivity. $\psi(0)\neq0$; the $p$-states see nothing at leading order.
+9. The $s$-state selectivity. $\tilde{Ξ}(0)\neq0$; the $p$-states see nothing at leading order.
 10. The scaling. $Z^{4}\alpha^{4}m_e^{3}r_p^{2}$, i.e. $(r_p m_ec)^{2}$ times the fine-structure scale.
 11. The corner's bar. $(Z\alpha)^{2}=5.3\times10^{-5}$ of the binding, i.e. $2.297\times10^{-29}$.
 12. The cancellation. Dirac degeneracy removes the $(Z\alpha)^{2}$ and $(Z\alpha)^{4}$ terms from the difference.

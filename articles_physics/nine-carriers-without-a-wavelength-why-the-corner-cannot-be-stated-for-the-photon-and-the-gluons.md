@@ -44,7 +44,7 @@ The coordinate is a ratio, and a ratio needs two lengths; one of them has to com
 $\lambda_m$:
 
 $$
-\phi(x)=A(x)\,e^{iS(x)/\varepsilon_{\mathrm{ad}}},
+\xi(x)=A(x)\,e^{iS(x)/\varepsilon_{\mathrm{ad}}},
 \qquad
 \varepsilon_{\mathrm{ad}}=\frac{\lambda_m}{2\pi L}=\frac{1}{2\pi m L}.
 $$
@@ -207,7 +207,7 @@ expansion parameter is the apparatus's, not the layer's.
 | $\lambda_m$ | $1/(2\pi m)$, the carrier's Compton wavelength |
 | $L$ | the apparatus's length |
 | $m$ | the carrier mass, absent for the nine massless vectors |
-| $\phi,A,S$ | the field, its envelope and its phase |
+| $\xi,A,S$ | the field, its envelope and its phase |
 | $\Delta(k)$ | the propagator of one carrier |
 | $16$ of $25$ | the carriers that carry a mass and so a length |
 | $9$ | the photon and the eight gluons |

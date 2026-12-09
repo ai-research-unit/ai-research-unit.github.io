@@ -68,10 +68,10 @@ Each discard is a projection, and a projection loses information that the rung a
 The $n$-point correlator is
 
 $$
-G_n(x_1,\dots,x_n)=\langle 0|T\bigl(\phi(x_1)\cdots\phi(x_n)\bigr)|0\rangle ,
+G_n(x_1,\dots,x_n)=\langle 0|T\bigl(\xi(x_1)\cdots\xi(x_n)\bigr)|0\rangle ,
 $$
 
-with $T$ the time ordering and $\phi$ standing for any of the category's fields. At $n=2$ it is the propagator; at
+with $T$ the time ordering and $\xi$ standing for any of the category's fields. At $n=2$ it is the propagator; at
 $n=3$ it vanishes in the free theory and is the vertex in the interacting one; at $n=4$ it contains the first
 scattering.
 
@@ -89,12 +89,12 @@ states the object once for the corpus.
 
 $$
 Z[J,\bar\eta,\eta]
-=\int\mathcal D A\,\mathcal D\psi\,\mathcal D\bar\psi\;
+=\int\mathcal D A\,\mathcal D\tilde{Ξ}\,\mathcal D\bar{\tilde{Ξ}}\;
 \exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\Bigr),
 \qquad
 \theta_{\mathrm{act}}=2\pi S,
 \qquad
-\theta_{\mathrm{src}}=2\pi\Bigl(\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\Bigr).
+\theta_{\mathrm{src}}=2\pi\Bigl(\langle J,A\rangle+\langle\bar\eta,\tilde{Ξ}\rangle+\langle\bar{\tilde{Ξ}},\eta\rangle\Bigr).
 $$
 
 **The two sources.** $J$ couples to the photon and the Grassmann pair $\bar\eta,\eta$ to the fermion. The sources are
@@ -122,7 +122,7 @@ The interaction is one vertex, and the expansion in its power contracts the fiel
 fields is the propagator, and a contraction of two fermion fields brings the anticommutator's sign. The theorem is
 
 $$
-T\bigl(\phi(x_1)\cdots\phi(x_n)\bigr)
+T\bigl(\xi(x_1)\cdots\xi(x_n)\bigr)
 =\text{the sum over pairings of the products of propagators},
 $$
 
@@ -130,7 +130,7 @@ with the fermionic signs. For the abelian sector the sum has two kinds of line a
 counted by the number of photon lines, the number of fermion lines and the number of vertices.
 
 **The contraction.** The two-point contraction is the propagator,
-$\langle 0|T\,\phi(x)\phi(y)|0\rangle=D(x-y)$, and the theorem is the statement that every higher correlator is a sum
+$\langle 0|T\,\xi(x)\xi(y)|0\rangle=D(x-y)$, and the theorem is the statement that every higher correlator is a sum
 of products of that one object. The number of pairings of $2n$ fields is $(2n-1)!!$: one for two fields, three for
 four, fifteen for six. The count is the free theory's, and the interacting theory corrects it by replacing bare
 propagators with dressed ones and by adding the vertices.

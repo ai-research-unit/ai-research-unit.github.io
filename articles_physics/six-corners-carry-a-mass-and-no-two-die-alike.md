@@ -73,7 +73,7 @@ $T$ and needs no scalar mass.
 
 **One mechanism, two instances.** Both corners work by being in a regime defined by a ratio to a mass; once the mass is
 gone, the ratio is a statement about the model. The difference is that corner $8$'s mass *is* the constant, so the
-evaporation is total, while corner $2$'s mass is the constant at the symmetric point and $h_{i}\phi^{2}$ off it, so the
+evaporation is total, while corner $2$'s mass is the constant at the symmetric point and $h_{i}\xi^{2}$ off it, so the
 evaporation is confined to the point where the case computes — the qualification §4 needs, and why (ii) and (v) sit
 together.
 
@@ -120,19 +120,19 @@ in fifteen directions: it is not defined.
 
 | background | the fifteen traceless masses | the trace mass | $\partial^{2}/m^{2}$ |
 | --- | --- | --- | --- |
-| the symmetric point, $\phi=0$ | $0$ | $4\mu_{s}$ | undefined in fifteen of sixteen |
-| a displaced background, $\phi\neq0$ | $h_{i}\phi^{2}$ | $4\mu_{s}$ | finite |
-| the parent, $\phi=0$ | $\mu_{\Xi}$ | $\mu_{\Xi}+4\mu_{s}$ | finite |
+| the symmetric point, $\xi=0$ | $0$ | $4\mu_{s}$ | undefined in fifteen of sixteen |
+| a displaced background, $\xi\neq0$ | $h_{i}\xi^{2}$ | $4\mu_{s}$ | finite |
+| the parent, $\xi=0$ | $\mu_{\Xi}$ | $\mu_{\Xi}+4\mu_{s}$ | finite |
 
 **Where it is restored.** The origin article's sentence, which reads as though it were about something else, is the
-restoration: "At a displaced background the fifteen's masses are $h_{i}\phi^{2}$, which vanish only at $\phi=0$. So the
+restoration: "At a displaced background the fifteen's masses are $h_{i}\xi^{2}$, which vanish only at $\xi=0$. So the
 masslessness is a property of the symmetric point." Substituted into the parameter, $\partial^{2}/m^{2}$ is finite at
-any $\phi\neq0$ and infinite at $\phi=0$.
+any $\xi\neq0$ and infinite at $\xi=0$.
 
 **The formulated consequence.** Corner $9$ is **undefined precisely where the case is defined and finite everywhere the
 case is displaced.** The category computes at the symmetric point, and the one approximation licensing the result has, at
 that point, no small parameter. The number survives, because it is a coefficient of $\rho^{4}\ln\rho^{2}$, a statement
-about $\phi\neq0$; what does not survive is the claim that the corner is an approximation *at* $\phi=0$.
+about $\xi\neq0$; what does not survive is the claim that the corner is an approximation *at* $\xi=0$.
 
 **Why (ii) and (v) are adjacent, and how they differ.** Corner $2$ shares the structure: a field-dependent mass, an
 evaporation at the symmetric point, a restoration off it. But corner $2$'s object is a kinematic ratio a solution
@@ -146,7 +146,7 @@ costs the licence for $0.0570\lambda_{1}^{2}$.
 | the absence | what it is about | what it does not cover |
 | --- | --- | --- |
 | the case owes no error bar | the *deletion*: no observable is held fixed while $\mu_{\Xi}$ moves | the corners, each of which is a ratio with a parameter |
-| corner $9$ has no small parameter at $\phi=0$ | the *corner*: a truncation undefined at the point of use | the deletion, which is exact and owes nothing |
+| corner $9$ has no small parameter at $\xi=0$ | the *corner*: a truncation undefined at the point of use | the deletion, which is exact and owes nothing |
 
 **State them as different.** The first is a fact about what kind of object the case is: a coefficient owns a row, the
 row is deleted, and no correction of order $\mu_{\Xi}$ survives. The second is a fact about a limit: at the point where
@@ -154,7 +154,7 @@ the category computes, one of its nine corners divides by zero. "The case owes n
 conflates the exactness of a deletion with the failure of a limit.
 
 **What corner $9$'s absence does and does not cost.** It does not withdraw the number: the coefficient is computed at
-$\phi\neq0$ and is finite there. It does not withdraw the corner's use: off the origin the corner is a controlled
+$\xi\neq0$ and is finite there. It does not withdraw the corner's use: off the origin the corner is a controlled
 truncation. It costs the sentence "this is an approximation at the symmetric point", leaving the number standing on a
 background the case displaces to rather than on the point the case identifies with.
 
@@ -170,7 +170,7 @@ article's clearest instance of a corner losing a statement rather than an accura
 
 **Corner $9$ placed where it belongs.** The corner the case's one number rests on is undefined at the point where the
 case computes and finite wherever the case is displaced. The number survives because $\rho^{4}\ln\rho^{2}$ concerns
-$\phi\neq0$; the corner's licence at $\phi=0$ does not.
+$\xi\neq0$; the corner's licence at $\xi=0$ does not.
 
 **The guard, stated once and plainly.** The case's point-not-limit rule governs the deletion and not the corners.
 Corner $9$'s missing small parameter is a different absence from the case's missing error bar, and the two must not be
@@ -191,7 +191,7 @@ merged.
 
 - [Three Corners Never Mention a Mass: Why a Deletion Can Be Audited by Reading](three-corners-never-mention-a-mass.html). The occurrence rule and corner $1$'s arithmetic.
 - [The Effective Theory of the Massless-Traceless Case](the-effective-theory-of-the-massless-traceless-case.html). The Hessian, $\operatorname{tr}H^{2}$ and $0.0570\lambda_{1}^{2}$, which corner $9$ licenses.
-- [Origin of the Model: The Massless-Traceless Value](origin-of-the-model-the-massless-traceless-value.html). $h_{i}\phi^{2}$, the displaced background, and the sentence that masslessness is a property of the symmetric point.
+- [Origin of the Model: The Massless-Traceless Value](origin-of-the-model-the-massless-traceless-value.html). $h_{i}\xi^{2}$, the displaced background, and the sentence that masslessness is a property of the symmetric point.
 - [The Particular Cases of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule](the-particular-cases-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule.html). The rule about the deletion that §5 keeps apart from the corners.
 - [Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$](two-thresholds-in-one-row-the-decoupling-limit-above-m-vr.html). Corner $6$'s parent statement, which the deletion halves.
 - [The Phase Has a Screening Length After All](the-phase-has-a-screening-length-after-all.html). Corner $8$'s screening length, which survives while its regime does not.

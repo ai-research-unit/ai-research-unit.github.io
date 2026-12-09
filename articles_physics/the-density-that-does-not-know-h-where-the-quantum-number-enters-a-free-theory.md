@@ -48,7 +48,7 @@ $$
 \mathcal L_{\mathrm{free}}=-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}-\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}-\tfrac14Z_{\mu\nu}Z_{\mu\nu}
 +M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu
--\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f
+-\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2 .
 $$
 
@@ -182,7 +182,7 @@ changes is the dictionary between the two.
 $$
 \partial_\mu G^a_{\mu\nu}=0,\qquad
 \partial_\mu F_{\mu\nu}=0,\qquad
-(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_f=0,\qquad
+(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_f=0,\qquad
 (\Box+m_h^2)h=0,
 $$
 
@@ -192,7 +192,7 @@ constant: every coefficient is a mass, a derivative or a pure number.
 $$
 \partial_\mu G^a_{\mu\nu}=0,\qquad
 \partial_\mu F_{\mu\nu}=0,\qquad
-(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_f=0,\qquad
+(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_f=0,\qquad
 (\Box+m_h^2)h=0,
 $$
 

@@ -129,7 +129,7 @@ removed.
 
 ## Why There Are No Clebsch Variables
 
-**The parent's pair.** The Clebsch representation writes a velocity as $\nabla\phi+\alpha\nabla\beta$, and the
+**The parent's pair.** The Clebsch representation writes a velocity as $\nabla\xi_{\mathrm{pot}}+\alpha\nabla\beta$, and the
 parent's fluid admits it because its vorticity is a curl of a potential and the potential's gradient is the
 frame.
 

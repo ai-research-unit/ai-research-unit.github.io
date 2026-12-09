@@ -24,11 +24,11 @@ content.
 
 $$
 \boxed{\;U(x_\perp)=\mathcal P\exp\!\left(ig_s\int_{-\infty}^{\infty}dx^+\,A^-(x^+,x_\perp)\right)\in\mathrm{SU}(3),
-\qquad \mathrm{tr}\,U=\sum_{\imath=1}^{3}e^{i\varphi_i},\qquad \lvert\mathrm{tr}\,U\rvert\le3\;}
+\qquad \mathrm{tr}\,U=\sum_{\imath=1}^{3}e^{i\theta_{\mathrm{pha},i}},\qquad \lvert\mathrm{tr}\,U\rvert\le3\;}
 $$
 
 **Standing.** $N_c=3$ imported; $A^-=A^a_-T^a$ in the fundamental; the path is the light-like line at fixed
-$x_\perp$. The three phases $\varphi_i$ are the eigenvalues' phases.
+$x_\perp$. The three phases $\theta_{\mathrm{pha},i}$ are the eigenvalues' phases.
 
 ## The Chain
 
@@ -63,7 +63,7 @@ term, and not negligible.
 exponentiates; the article on colour transparency is where that is used. The octet does not, and the difference is the
 $f^{ab}$ term.
 
-**The eigenvalues' picture.** $\mathrm{tr}\,U=\sum_ie^{i\varphi_i}$ with three phases. A measurement of the trace's
+**The eigenvalues' picture.** $\mathrm{tr}\,U=\sum_ie^{i\theta_{\mathrm{pha},i}}$ with three phases. A measurement of the trace's
 modulus is a measurement of the phases' spread, and the spread is the colour rotation the target imposed.
 
 **What the solutions refuse.** They refuse a single number for the phase, refuse the one-scattering truncation at these
@@ -71,13 +71,13 @@ couplings, and refuse the identification of the trace with a probability without
 
 
 **The trace and its bound.** The Wilson line is an element of $\mathrm{SU}(3)$, so its eigenvalues are three phases
-$\varphi_i$ summing to zero modulo $2\pi$, and $\mathrm{tr}\,U=\sum_ie^{i\varphi_i}$ is bounded by $3$ in magnitude.
+$\theta_{\mathrm{pha},i}$ summing to zero modulo $2\pi$, and $\mathrm{tr}\,U=\sum_ie^{i\theta_{\mathrm{pha},i}}$ is bounded by $3$ in magnitude.
 That bound is the corner's most robust statement: however strong the field, the phase cannot accumulate without bound in
 the trace, because the trace is a unitary matrix's.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**The phase's size.** A single line through a field of strength $A$ and length $L$ accumulates $\varphi\sim g_sAL$, and
+**The phase's size.** A single line through a field of strength $A$ and length $L$ accumulates $\theta_{\mathrm{pha}}\sim g_sAL$, and
 at $g_s=1.5$, $A\sim T^2=4.27\times10^{-41}$ and $L=1.23\times10^{20}$ the phase is $1.5$ — of
 order one. So the eikonal phase is not a small expansion parameter at hadronic lengths, and the exponentiation is what
 keeps the answer bounded.
@@ -105,8 +105,8 @@ which of the two numbers is exact and which is approximate.
 ## The Applications
 
 **The phase in the S-matrix.** A scattering amplitude in the eikonal approximation is the Wilson line's matrix element,
-so the cross section is $|1-\mathrm{tr}\,U/3|^2$ for a single-line probe. With $\mathrm{tr}\,U=3e^{i\varphi}$ that is
-$2-2\cos\varphi=4\sin^2(\varphi/2)$, which at $\varphi=\pi/2$ is $2$: the phase's size sets the cross section's
+so the cross section is $|1-\mathrm{tr}\,U/3|^2$ for a single-line probe. With $\mathrm{tr}\,U=3e^{i\theta_{\mathrm{pha}}}$ that is
+$2-2\cos\theta_{\mathrm{pha}}=4\sin^2(\theta_{\mathrm{pha}}/2)$, which at $\theta_{\mathrm{pha}}=\pi/2$ is $2$: the phase's size sets the cross section's
 interference.
 
 **What the application measures.** The phase is not an observable; the interference is. So the corner's content is that
@@ -119,7 +119,7 @@ one — which is true only when all three phases are small, and at $1.23\times10
 
 ## The Particular Cases
 
-**The abelian case.** $U=e^{i\varphi}$ with one phase: the trace is a number of modulus one and the commutator is zero.
+**The abelian case.** $U=e^{i\theta_{\mathrm{pha}}}$ with one phase: the trace is a number of modulus one and the commutator is zero.
 The case is the eikonal of QED, and the difference is the whole non-abelian content.
 
 **The pure-gauge case.** The Wilson line is still defined, but there is no parton to multiply it by. The case isolates
@@ -160,7 +160,7 @@ invariance on its own. The line is covariant along a path, and the path is the e
 | $U(x_\perp)$ | the Wilson line at transverse position $x_\perp$ |
 | $A^-$ | the light-cone component of the field, $A^a_-T^a$ |
 | $\mathcal P$ | path ordering |
-| $\varphi_i$ | the three eigenvalue phases |
+| $\theta_{\mathrm{pha},i}$ | the three eigenvalue phases |
 | $N_c$ | $3$ |
 | $\alpha_s$ | $0.2672$ |
 

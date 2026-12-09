@@ -115,13 +115,13 @@ different. A ratio needs a numerator and a denominator that are not both zero, a
 
 ## The Loop's Resolution, Not a Refutation
 
-**What the loop does.** At one loop the potential has a minimum at $\phi_{*}\mathsf U_{\mathrm{dir},*}$ and the sixteen masses are the
+**What the loop does.** At one loop the potential has a minimum at $\xi_{*}\mathsf U_{\mathrm{dir},*}$ and the sixteen masses are the
 eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ there. The one-loop logarithm adds a common $2A$ to the diagonal and the
 direction dependence of $c$ adds off-diagonal structure, so the exact degeneracy of the tree is lifted.
 
 **Where it is lifted, and where it is not.** On the cone's edges the tree is degenerate and the one-loop potential
 lifts only the *radial* direction: fifteen modes remain massless at leading log, and the vacuum is the whole orbit at
-$\phi_{*}$. So the resolution is partial and structured: one direction acquires a curvature, fifteen do not.
+$\xi_{*}$. So the resolution is partial and structured: one direction acquires a curvature, fifteen do not.
 
 **Why that is a resolution and not a refutation.** The indeterminacy was the statement that the corner has no
 separation to work with at tree level. The loop supplies one — along the radial direction — so the Born–Oppenheimer
@@ -178,7 +178,7 @@ is a different sentence about a different case.
 | $\Xi_{0}$ | the traceless part, fifteen components |
 | $m^{2}_{15},\ m^{2}_{\text{trace}}$ | $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$ |
 | $4\mu_{s}$ | the split the corner expands in |
-| $\phi_{*}$ | the generated amplitude at one loop |
+| $\xi_{*}$ | the generated amplitude at one loop |
 
 ## Further Reading
 

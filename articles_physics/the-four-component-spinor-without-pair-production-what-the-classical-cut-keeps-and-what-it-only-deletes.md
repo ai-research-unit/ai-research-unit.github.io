@@ -22,12 +22,12 @@ classical corner is not the Dirac theory with the loop switched off; it is the D
 
 $$
 \boxed{\;
-\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}+i e\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}-m\bigr)\psi=0
-\ \text{with}\ \psi\in\mathbb{C}^{4},
+\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}+i e\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}-m\bigr)\tilde{Ξ}=0
+\ \text{with}\ \tilde{Ξ}\in\mathbb{C}^{4},
 \qquad
 \sigma_{\mathrm{pair}}\propto\alpha^{2}\ \text{deleted},
 \qquad
-\psi\ \text{and}\ C\bar\psi^{\mathrm T}\ \text{both kept}
+\tilde{Ξ}\ \text{and}\ C\bar{\tilde{Ξ}}^{\mathrm T}\ \text{both kept}
 \;}
 $$
 
@@ -45,10 +45,10 @@ fast is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, or $E_{\mathrm c}=B_{\math
 ## Fields, Representations and Admissible Terms
 
 The representation is fixed before the limit is taken. The spinor is the direct sum of two Weyl spinors,
-$\psi=\psi_{\mathrm L}\oplus\psi_{\mathrm R}$, each in the $(1/2,0)$ or $(0,1/2)$ of the Lorentz group, and the
+$\tilde{Ξ}=\tilde{Ξ}_{\mathrm L}\oplus\tilde{Ξ}_{\mathrm R}$, each in the $(1/2,0)$ or $(0,1/2)$ of the Lorentz group, and the
 mass term couples them. The Dirac matrices act on the four components; the algebra is $\mathrm{Cl}(1,3)$, and the
-only admissible bilinears at dimension four are $\bar\psi\psi$, $i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)}$ and
-$\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$ with their antisymmetric partners.
+only admissible bilinears at dimension four are $\bar{\tilde{Ξ}}\tilde{Ξ}$, $i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)}$ and
+$\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$ with their antisymmetric partners.
 
 **What the corner keeps.** Every one of these structures. The limit $\varepsilon_{\mathrm{cls}}\to0$ does not change the
 representation, does not project onto a chiral half, and does not remove the mass term. The four components are
@@ -71,7 +71,7 @@ classical spinor is two-component, which it is not.
 The action is the Dirac action with the external field fixed,
 
 $$
-S_{\mathrm D}=\int\mathrm d^{4}x-\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(D_{\mu}\psi)\,\vec e_{\mathrm{spt}(\mu)} - m\bar\psi\psi ,
+S_{\mathrm D}=\int\mathrm d^{4}x-\sum_{\mu}\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)} - m\bar{\tilde{Ξ}}\tilde{Ξ} ,
 $$
 
 and it is real for the Hermitian $\gamma$ convention. Its variation gives the field equation, and its
@@ -98,21 +98,21 @@ resolution is the promotion's.
 The field equation is the Dirac equation in the fixed external field,
 
 $$
-\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}+i e\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}-m\bigr)\psi=0 ,
+\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}+i e\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}-m\bigr)\tilde{Ξ}=0 ,
 $$
 
 and it is first order, so the initial data are four complex functions on a spacelike surface, subject to no
-constraint in the massive case. The equation is $C$-invariant: if $\psi$ solves it in the potential $A$, then
-$C\bar\psi^{\mathrm T}$ solves it in $-A$. Charge conjugation is therefore a symmetry of the corner's equation,
+constraint in the massive case. The equation is $C$-invariant: if $\tilde{Ξ}$ solves it in the potential $A$, then
+$C\bar{\tilde{Ξ}}^{\mathrm T}$ solves it in $-A$. Charge conjugation is therefore a symmetry of the corner's equation,
 which is the precise sense in which the antiparticle survives as a solution while its production does not.
 
-**The chiral decomposition.** Writing $\psi=\psi_{\mathrm L}\oplus\psi_{\mathrm R}$ turns the equation into two
+**The chiral decomposition.** Writing $\tilde{Ξ}=\tilde{Ξ}_{\mathrm L}\oplus\tilde{Ξ}_{\mathrm R}$ turns the equation into two
 coupled first-order equations, the coupling being $m_f$. In the massless case the two decouple and each chiral
-current is conserved; with mass the axial current is not conserved, and its divergence is $2im\left(-i\bar\psi\,\psi\,\vec e_z\right)$.
+current is conserved; with mass the axial current is not conserved, and its divergence is $2im\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$.
 The corner keeps that identity, because it is an identity of the classical equation and carries no loop.
 
 **The second-order form.** Squaring the equation gives
-$\bigl(D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}\bigr)\psi=0$, the Pauli–Dirac equation. The
+$\bigl(D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}\bigr)\tilde{Ξ}=0$, the Pauli–Dirac equation. The
 $S_{\mu\nu}F_{\mu\nu}$ term is the magnetic moment at tree level, $g=2$, and it is present at $\varepsilon_{\mathrm{cls}}=0$. The
 corner's moment is exactly two, with no anomaly, because the anomaly is the loop correction the corner deletes.
 
@@ -213,9 +213,9 @@ spinor.
 2. The branches. Two, $E=\pm\sqrt{\mathbf p^{2}+m^{2}}$, both retained as solutions.
 3. The pair threshold. $2m_e=3.340\times10^{-23}$.
 4. The deleted object. The transition amplitude between branches, of order $\alpha$, not the states.
-5. The $C$-invariance. $C\bar\psi^{\mathrm T}$ solves the equation in $-A$; the antiparticle survives as a solution.
+5. The $C$-invariance. $C\bar{\tilde{Ξ}}^{\mathrm T}$ solves the equation in $-A$; the antiparticle survives as a solution.
 6. The squared equation. $D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}=0$, with $g=2$ at tree level.
-7. The axial divergence. $2im\left(-i\bar\psi\,\psi\,\vec e_z\right)$, a classical identity, no loop.
+7. The axial divergence. $2im\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$, a classical identity, no loop.
 8. The critical field. $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, $E_{\mathrm c}=B_{\mathrm c}=5.12\times10^{-44}$.
 9. The Klein step. Height $V_{0}>3.340\times10^{-23}$ over a Compton wavelength $5.988\times10^{22}$.
 10. The Coulomb breakdown. $Z\alpha>1$ loses self-adjointness; the classical shadow of the pair channel.
@@ -247,8 +247,8 @@ and a $C$-symmetric one, and the promotion is what resolves the split.
 
 | symbol | meaning |
 |---|---|
-| $\psi$ | the four-component Dirac spinor |
-| $\psi_{\mathrm L},\psi_{\mathrm R}$ | the two chiral halves |
+| $\tilde{Ξ}$ | the four-component Dirac spinor |
+| $\tilde{Ξ}_{\mathrm L},\tilde{Ξ}_{\mathrm R}$ | the two chiral halves |
 | $C$ | the charge-conjugation matrix |
 | $D_\mu$ | $\partial_\mu+ieA_\mu Q_f$ |
 | $B_{\mathrm c}$ | $m_e^{2}/e=5.12\times10^{-44}$ |

@@ -20,8 +20,8 @@ scalars, sixteen fermion states — and the count is $60$ at every temperature a
 sibling's $60$ above its trace's gap and $59$ below it. The number is the parent's because no field moved:
 $30+16+14=60$. Second, with no mass anywhere at tree level the equation of state is exactly radiation,
 $p=\rho/3$, with no crossover and no suppressed species — the case has a *single* bath, not two. Third, the
-one-loop masses $h_{i}\phi_{*}^{2}$ and the condensate are what turn the radiation-like phase into a massive one,
-and the transition happens at the generated scale $\phi_{*}$, not at a temperature the action supplies.
+one-loop masses $h_{i}\xi_{*}^{2}$ and the condensate are what turn the radiation-like phase into a massive one,
+and the transition happens at the generated scale $\xi_{*}$, not at a temperature the action supplies.
 
 **What is sharper here than in the sibling case.** The sibling's thermodynamics was a one-parameter family in
 $m/T$ with $m=2\sqrt{\mu_{s}}$: a definite crossover, at a temperature the action supplied, with a width of one
@@ -44,8 +44,8 @@ condensate's numbers to the effective-theory article.
 | species | states | statistics | mass at tree level | mass at the minimum |
 | --- | --- | --- | --- | --- |
 | fifteen connections | $30$ | Bose | $0$ | $0$ at the identity, $g_{4}v$ otherwise |
-| sixteen scalars | $16$ | Bose | $0$ | $\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$ |
-| eight Weyl fields | $16$ | Fermi | $0$ | $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$ |
+| sixteen scalars | $16$ | Bose | $0$ | $\sqrt{h_{i}^{\mathrm{eff}}}\,\xi_{*}$ |
+| eight Weyl fields | $16$ | Fermi | $0$ | $\xi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$ |
 
 **The count.** With the standard weights,
 
@@ -78,13 +78,13 @@ suppression, because there is no mass: the sixteen scatter off each other at a r
 the standard radiation-bath rate. So the case's bath equilibrates as fast as a gauge theory's, and the
 one-temperature description is exact in the free-gas limit and corrected only by the couplings.
 
-**Below the condensation.** Once the one-loop potential selects $\phi_{*}\mathsf U_{\mathrm{dir},*}$, the sixteen acquire masses and
+**Below the condensation.** Once the one-loop potential selects $\xi_{*}\mathsf U_{\mathrm{dir},*}$, the sixteen acquire masses and
 the single bath becomes a massive bath with sixteen thresholds. That is the *other* thermodynamic phase, and it is
 reached by condensation rather than by cooling through a pre-existing gap. The article states both phases and the
 event between them.
 
 **The one structural subtlety.** The condensate's formation is not a phase transition in the thermodynamic sense
-unless the potential's curvature at $\phi=0$ is negative; at tree level it is zero, and at one loop it is positive
+unless the potential's curvature at $\xi=0$ is negative; at tree level it is zero, and at one loop it is positive
 (the symmetric point is a local maximum of $V_{\mathrm{eff}}$ when $A>0$). So the transition is a *spinodal*
 crossing of a radiatively generated barrier-less potential: the order parameter moves continuously, and there is no
 latent heat at leading order. A reader looking for a first-order transition with a critical temperature will not
@@ -115,11 +115,11 @@ with $g_{*}=60$. The equation of state is *exactly* radiation, not asymptoticall
 no Bessel function to approximate.
 
 **The vacuum energy.** The thermodynamic zero of energy is the one the effective potential supplies:
-$V_{\mathrm{eff}}(\phi_{*})=-\tfrac12A\phi_{*}^{4}$. So the bath sits on a vacuum energy that is negative and
+$V_{\mathrm{eff}}(\xi_{*})=-\tfrac12A\xi_{*}^{4}$. So the bath sits on a vacuum energy that is negative and
 loop-generated. A thermodynamic treatment that set the vacuum energy to zero by hand would discard the case's own
 scale; the parent's vacuum energy is the tree's, and the case has no tree value.
 
-**What the EOS does not do.** It does not choose the condensate's amplitude. The pressure's dependence on $\phi$ is
+**What the EOS does not do.** It does not choose the condensate's amplitude. The pressure's dependence on $\xi$ is
 a dependence on a background the thermodynamic state does not fix; the amplitude is the effective potential's, as
 everywhere else in the category.
 
@@ -139,30 +139,30 @@ $$
 
 with $f$ the standard freeze-out function, $f\to1$ for $T\gg m$ and $f\simeq(m/T)^{2}e^{-m/T}$ for $T\ll m$. So the
 case's thermodynamics is a one-parameter family after all — but the parameter is not a mass the action supplies,
-it is $\phi_{*}/T$, and $\phi_{*}$ is the loop's output.
+it is $\xi_{*}/T$, and $\xi_{*}$ is the loop's output.
 
-**The crossover's width.** With sixteen masses $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$ spread over the Hessian's
+**The crossover's width.** With sixteen masses $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\xi_{*}$ spread over the Hessian's
 spectrum, the crossover is a *staircase*: sixteen thresholds, spread over the range of $\sqrt{h_{i}}$, each with the
 width of one e-fold. That is the case's own signature, and it is sharper than the sibling's single step: the
 sibling had one threshold and called it a step; the case has sixteen and calls it a staircase whose treads are the
 Hessian's eigenvalues.
 
-**The energy budget.** The condensate's formation releases $|V_{\mathrm{eff}}(\phi_{*})|=\tfrac12A\phi_{*}^{4}$ per
-unit volume, which is of order the bath's energy density at $T\sim\phi_{*}$:
+**The energy budget.** The condensate's formation releases $|V_{\mathrm{eff}}(\xi_{*})|=\tfrac12A\xi_{*}^{4}$ per
+unit volume, which is of order the bath's energy density at $T\sim\xi_{*}$:
 
 $$
-\frac{\tfrac12A\phi_{*}^{4}}{\tfrac{\pi^{2}}{30}\cdot60\,\phi_{*}^{4}}=\frac{15A}{\pi^{2}}\approx0.15
+\frac{\tfrac12A\xi_{*}^{4}}{\tfrac{\pi^{2}}{30}\cdot60\,\xi_{*}^{4}}=\frac{15A}{\pi^{2}}\approx0.15
 $$
 
 for $A=0.1$. So the transition is not a small perturbation of the bath: it changes the bath's energy by a fraction
 of order the coupling, which is the statement that the scale and the bath are the same order at the crossover.
 
 **What a reader should not conclude.** That there is a critical temperature to be computed from the action: there is
-none, because the action has no scale. The crossover happens when $T\sim\phi_{*}$, and $\phi_{*}$ is the
+none, because the action has no scale. The crossover happens when $T\sim\xi_{*}$, and $\xi_{*}$ is the
 transmutation's output. A thermodynamic treatment that treats $T_{c}$ as an input has imported the scale the case
 exists to generate.
 
-**The number the article will not quote.** $T_{c}$ as a number. It is $\phi_{*}$, and $\phi_{*}$ is the couplings'.
+**The number the article will not quote.** $T_{c}$ as a number. It is $\xi_{*}$, and $\xi_{*}$ is the couplings'.
 
 ## What the Article Does Not Do
 
@@ -177,10 +177,10 @@ gauge-boson bath, which belongs below $M_{\mathrm{VR}}$.
    an erratum.
 2. All sixteen scalars have $\omega=\lvert\mathbf k\rvert$: a single bath, no inter-bath equilibration.
 3. $p=\rho/3$ exactly, and $\rho-3p=0$ at tree level — the finite-temperature form of the vanishing trace.
-4. The vacuum energy is $-\tfrac12A\phi_{*}^{4}$, negative and loop-generated.
-5. At the minimum there are sixteen thresholds $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$: a staircase, not a step.
+4. The vacuum energy is $-\tfrac12A\xi_{*}^{4}$, negative and loop-generated.
+5. At the minimum there are sixteen thresholds $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\xi_{*}$: a staircase, not a step.
 6. The condensation changes the bath's energy by a fraction $\approx15A/\pi^{2}$.
-7. There is no $T_{c}$ from the action; the crossover is at $T\sim\phi_{*}$.
+7. There is no $T_{c}$ from the action; the crossover is at $T\sim\xi_{*}$.
 
 ## Five-Sentence Summary
 
@@ -189,7 +189,7 @@ gauge-boson bath, which belongs below $M_{\mathrm{VR}}$.
 2. With no mass anywhere at tree level the phase is a single bath with $w=\tfrac13$ exactly and $\rho-3p=0$.
 3. The sibling's Boltzmann-suppressed trace is gone: the sixteen are degenerate and there is nothing to equilibrate
    against anything.
-4. The one-loop masses make sixteen thresholds, so the condensation is a staircase at $T\sim\phi_{*}$ rather than a
+4. The one-loop masses make sixteen thresholds, so the condensation is a staircase at $T\sim\xi_{*}$ rather than a
    step at a mass the action supplies.
 5. The vacuum energy is negative and loop-generated, and the article refuses to quote a $T_{c}$ the action does not
    contain.
@@ -205,13 +205,13 @@ scale arrives and turns it into a sixteen-tread staircase.
 | --- | --- |
 | $g_{*}$ | the effective relativistic count, $60$ |
 | $f(x)$ | the single-species freeze-out function |
-| $\phi_{*}$ | the condensation scale, $v$ |
+| $\xi_{*}$ | the condensation scale, $v$ |
 | $h_{i}^{\mathrm{eff}}$ | the Hessian eigenvalues at the minimum |
 
 ## Further Reading
 
 - [The Thermodynamics of the Primordial Fluid Above $M_{\mathrm{VR}}$: Four Label Potentials, One Trace and the Temperature the Action Does Not Supply](the-primordial-fluid-thermodynamics-above-m-c-four-label-pressures-one-trace-and-the-temperature-the-action-does-not-supply.html). The closure.
 - [The Fluid Equations of the Massless-Scalar Case](the-fluid-equations-of-the-massless-scalar-case.html). The pressure before the bath.
-- [The Effective Theory of the Massless-Scalar Case](the-effective-theory-of-the-massless-scalar-case.html). $\phi_{*}$ and the masses.
+- [The Effective Theory of the Massless-Scalar Case](the-effective-theory-of-the-massless-scalar-case.html). $\xi_{*}$ and the masses.
 - [The One-Loop Coefficient of the Massless-Scalar Case](the-one-loop-coefficient-of-the-massless-scalar-case.html). $A$ and the betas.
 - [Biquaternion Universe Primordial Model Massless-Scalar](../physics.html). The category.

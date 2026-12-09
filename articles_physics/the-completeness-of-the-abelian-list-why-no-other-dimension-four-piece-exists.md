@@ -14,7 +14,7 @@ built from the abelian content is one of seven:
 
 $$
 \boxed{\;
-\bigl\{\,F^{2},\ \ F\tilde F,\ \-\sum_{\imath}\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\mathrm{spt}(\imath)},\ \ \bar\psi\psi,\ \
+\bigl\{\,F^{2},\ \ F\tilde F,\ \-\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)},\ \ \bar{\tilde{Ξ}}\tilde{Ξ},\ \
 (D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi),\ \ \Xi^{\natural}\Xi,\ \ (\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}\,\bigr\}
 \;}
 $$
@@ -39,16 +39,16 @@ survived the filters.
 
 ## The Strategy
 
-**The blocks.** $A_{\imath}$, $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, $\psi_f$,
-$\bar\psi_f$, $\Xi$, $\Xi^{\natural}$, $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, the constants, and the
+**The blocks.** $A_{\imath}$, $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, $\tilde{Ξ}_f$,
+$\bar{\tilde{Ξ}}_f$, $\Xi$, $\Xi^{\natural}$, $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, the constants, and the
 algebra's own objects: the product, the conjugation $\natural$, the scalar part $\mathrm{Sc}$, and the norm. A
 structure is a polynomial in the blocks with constant coefficients.
 
 **The four constraints.** *Locality*: a polynomial in the fields and finitely many of their derivatives, evaluated at
-one point. *Gauge invariance*: invariant under $\psi\mapsto e^{iϙ Q\alpha}\psi$,
+one point. *Gauge invariance*: invariant under $\tilde{Ξ}\mapsto e^{iϙ Q\alpha}\tilde{Ξ}$,
 $\Xi\mapsto e^{iϙ\alpha}\Xi$, $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\alpha$. *Lorentz invariance*: a scalar
 under the algebra's action, which for the four-vector means every free index contracted. *Dimension*: four, counting
-$[A]=[\Xi]=1$, $[\psi]=\tfrac32$, $[\partial]=1$.
+$[A]=[\Xi]=1$, $[\tilde{Ξ}]=\tfrac32$, $[\partial]=1$.
 
 **Why these four and not more.** They are the requirements a term must meet to be integrated into the action of a
 local theory whose invariance group is the abelian phase and whose arena is the four-dimensional frame. A term that
@@ -106,27 +106,27 @@ the two-derivative sector is two structures and no more.
 
 ### Two fermions
 
-With $\psi$ and $\bar\psi$ the dimension is three, so exactly one more unit is available.
+With $\tilde{Ξ}$ and $\bar{\tilde{Ξ}}$ the dimension is three, so exactly one more unit is available.
 
-**One derivative.** $-\sum_{\imath}\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\mathrm{spt}(\imath)}$ — the kinetic term. It is the only one: the derivative
+**One derivative.** $-\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$ — the kinetic term. It is the only one: the derivative
 must be contracted with a gamma matrix to be a Lorentz scalar, and the contraction is unique up to a total derivative
 and the equations of motion.
 
-**No derivative.** $\bar\psi\psi$ with coefficient $m$ — the mass. The second bilinear, $-i\bar\psi\,\psi\,\vec e_z$, is
-not independent: a chiral rotation $\psi\mapsto\psi\,e^{\beta\vec e_z}$ changes it by a total derivative and leaves
+**No derivative.** $\bar{\tilde{Ξ}}\tilde{Ξ}$ with coefficient $m$ — the mass. The second bilinear, $-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z$, is
+not independent: a chiral rotation $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{\beta\vec e_z}$ changes it by a total derivative and leaves
 the kinetic term invariant, so it is a field redefinition. In the massless case it is a genuine symmetry and forbids
 the mass; in the massive case it removes the pseudoscalar from the parameter list.
 
-**Two derivatives.** $\bar\psi\,\Box\psi$ is dimension five and is removed by the equations of motion (it is
-$\bar\psi m^{2}\psi$ on shell). $\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$ is dimension five and is the
+**Two derivatives.** $\bar{\tilde{Ξ}}\,\Box\tilde{Ξ}$ is dimension five and is removed by the equations of motion (it is
+$\bar{\tilde{Ξ}} m^{2}\tilde{Ξ}$ on shell). $\bar{\tilde{Ξ}}S_{\imath\jmath}F_{\imath\jmath}\tilde{Ξ}$ is dimension five and is the
 magnetic-moment operator — the first row of the tower, not of this list.
 
-**With the field strength, no derivative.** $\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$ again: dimension
+**With the field strength, no derivative.** $\bar{\tilde{Ξ}}S_{\imath\jmath}F_{\imath\jmath}\tilde{Ξ}$ again: dimension
 $\tfrac32+\tfrac32+2=5$. Nothing at four.
 
 ### Four fermions
 
-$(\bar\psi\psi)^{2}$ has dimension six. Nothing at four, and the Fierz identities are not needed because there is
+$(\bar{\tilde{Ξ}}\tilde{Ξ})^{2}$ has dimension six. Nothing at four, and the Fierz identities are not needed because there is
 nothing to reduce.
 
 ### The scalar
@@ -145,13 +145,13 @@ $\mathrm{Sc}\,\Xi^{3}$ is not gauge invariant.
 
 ### The mixed terms
 
-**Fermion and scalar.** $\bar\psi\psi\,\Xi$ has dimension four and is the Yukawa term — and it is gauge-forbidden for
-a charged $\Xi$, because $\bar\psi\psi$ carries charge $-Q_f$ and $\Xi$ carries $+1$, and the two vanish only if
-$Q_f=-1$ for every species. $\bar\psi\psi\,\Xi^{\natural}\Xi$ has dimension five. So the charged singlet's Yukawa is
+**Fermion and scalar.** $\bar{\tilde{Ξ}}\tilde{Ξ}\,\Xi$ has dimension four and is the Yukawa term — and it is gauge-forbidden for
+a charged $\Xi$, because $\bar{\tilde{Ξ}}\tilde{Ξ}$ carries charge $-Q_f$ and $\Xi$ carries $+1$, and the two vanish only if
+$Q_f=-1$ for every species. $\bar{\tilde{Ξ}}\tilde{Ξ}\,\Xi^{\natural}\Xi$ has dimension five. So the charged singlet's Yukawa is
 absent, and that absence is the projection's: in the full display the Higgs is a doublet and the Yukawa is a
 different structure.
 
-**Fermion and field strength.** $\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$ — dimension five, again.
+**Fermion and field strength.** $\bar{\tilde{Ξ}}S_{\imath\jmath}F_{\imath\jmath}\tilde{Ξ}$ — dimension five, again.
 
 **Scalar and field strength.** $(\Xi^{\natural}\Xi)F_{\imath\jmath}$ is dimension four and has a free index pair, so
 it is not a scalar; contracting it with itself gives $(\Xi^{\natural}\Xi)^{2}F^{2}$, dimension six. Nothing at four.
@@ -182,7 +182,7 @@ is symmetric, against $\epsilon^{\imath\jmath\rho\sigma}$, which is antisymmetri
 derivative contributes nothing to the variation with the fields fixed on the boundary, so its coefficient is
 unobservable in perturbation theory and is a boundary datum — the $\theta$ angle, and the projection omits it.
 
-**The equations of motion.** $D_{\imath} F_{\imath\jmath}=j_{\jmath}$ and $-\sum_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}\psi=m\psi$ remove the
+**The equations of motion.** $D_{\imath} F_{\imath\jmath}=j_{\jmath}$ and $-\sum_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}\tilde{Ξ}=m\tilde{Ξ}$ remove the
 structures that vanish on shell. The count that matters is the on-shell one: two structures differing by a term
 proportional to a field equation describe the same physics, and a complete list is a list of *inequivalent* rows.
 
@@ -199,8 +199,8 @@ only to mark where the method changes.
 Suppose a structure $O$ of dimension four, local, gauge invariant, Lorentz invariant, not one of the seven. Then $O$
 is a monomial in the blocks with total dimension four and total charge zero.
 
-*Charge.* The abelian charge of a monomial is the sum of its constituents' charges: $A$ carries none, $\psi_f$
-carries $Q_f$, $\bar\psi_f$ carries $-Q_f$, $\Xi$ carries $+1$, $\Xi^{\natural}$ carries $-1$. So the monomial must
+*Charge.* The abelian charge of a monomial is the sum of its constituents' charges: $A$ carries none, $\tilde{Ξ}_f$
+carries $Q_f$, $\bar{\tilde{Ξ}}_f$ carries $-Q_f$, $\Xi$ carries $+1$, $\Xi^{\natural}$ carries $-1$. So the monomial must
 have as many $\Xi$ as $\Xi^{\natural}$, and its fermions must pair with opposite charges. That restricts the shape to
 the five families enumerated above.
 
@@ -243,8 +243,8 @@ mistaken for emptiness:
 
 | dimension | the first structures | coefficient |
 |---|---|---|
-| $5$ | $\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$; $(\Xi^{\natural}\Xi)^{2}$ times a derivative | $1/\Lambda$ |
-| $6$ | $(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\mathrm{spt}(\imath)})^{2}$ and its Fierz relatives; $F^{3}$-type | $1/\Lambda^{2}$ |
+| $5$ | $\bar{\tilde{Ξ}}S_{\imath\jmath}F_{\imath\jmath}\tilde{Ξ}$; $(\Xi^{\natural}\Xi)^{2}$ times a derivative | $1/\Lambda$ |
+| $6$ | $(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)})^{2}$ and its Fierz relatives; $F^{3}$-type | $1/\Lambda^{2}$ |
 | $8$ | $F^{4}$, $(F\tilde F)^{2}$ | $1/\Lambda^{4}$ |
 
 **Why $F^{3}$ is absent even here.** In four dimensions a wedge product of three two-forms is a six-form, and there
@@ -261,7 +261,7 @@ choice statable — one can say exactly what is being dropped.
 1. The structures. Seven; six are the list, $F\tilde F$ the total derivative.
 2. The total derivative. $F\tilde F=\partial_{\imath} K^{\imath}$ with $K^{\imath}=4\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$.
 3. The gauge-forbidden. $A^{2}$ (mass), $A^{4}$ (shift), the cubic scalar.
-4. The dimension-five. $\bar\psi\sigma F\psi$; $(\Xi^{\natural}\Xi)$ times a derivative.
+4. The dimension-five. $\bar{\tilde{Ξ}}\sigma F\tilde{Ξ}$; $(\Xi^{\natural}\Xi)$ times a derivative.
 5. The dimension-six. The four-fermion operators.
 6. The scalar's quartic. One structure, not two.
 7. The redundant operators. Removed by the equations of motion.

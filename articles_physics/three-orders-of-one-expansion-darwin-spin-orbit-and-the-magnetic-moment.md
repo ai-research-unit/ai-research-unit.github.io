@@ -95,10 +95,10 @@ says which one is the corner's bar.
 The field equation is the Schrödinger–Pauli equation with the three orders:
 
 $$
-i\partial_0\psi=\Bigl[-\frac{\mathbf D^{2}}{2m}-\frac{\mathbf D^{4}}{8m^{3}}
+i\partial_0\tilde{Ξ}_{\mathrm{sp}}=\Bigl[-\frac{\mathbf D^{2}}{2m}-\frac{\mathbf D^{4}}{8m^{3}}
 -c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
 -c_D\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E
--c_S\frac{e}{4m^{2}}\boldsymbol\sigma\cdot(\mathbf E\times\mathbf D)\Bigr]\psi .
+-c_S\frac{e}{4m^{2}}\boldsymbol\sigma\cdot(\mathbf E\times\mathbf D)\Bigr]\tilde{Ξ}_{\mathrm{sp}} .
 $$
 
 **What each order does to a level.** The $p^{4}$ term shifts every level by an amount of order $(Z\alpha)^{4}m_e$

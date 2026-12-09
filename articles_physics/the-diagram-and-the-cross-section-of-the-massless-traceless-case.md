@@ -123,12 +123,12 @@ counting: the contact amplitude sees $\lambda_{1}$ and $\lambda_{2}$ and **not**
 direction dependence of the theory is invisible in the symmetric-point amplitude and appears only when a
 background is turned on, because $\det\mathsf U_{\mathrm{dir}}$ is a property of the background and not of the fluctuations.
 
-**The massless exchange.** At a displaced background $\bar\Xi=\phi\mathsf U_{\mathrm{dir}}$ the $t$-channel exchange of a
-fifteen with mass $h_{i}\phi^{2}$ gives
+**The massless exchange.** At a displaced background $\bar\Xi=\xi\mathsf U_{\mathrm{dir}}$ the $t$-channel exchange of a
+fifteen with mass $h_{i}\xi^{2}$ gives
 
 $$
-i\mathcal M_{t}\sim\frac{g_{\text{eff}}^{2}}{t-h_{i}^{2}\phi^{2}}\ \longrightarrow\
-\frac{g_{\text{eff}}^{2}}{t}\ \text{as}\ \phi\to0 ,
+i\mathcal M_{t}\sim\frac{g_{\text{eff}}^{2}}{t-h_{i}^{2}\xi^{2}}\ \longrightarrow\
+\frac{g_{\text{eff}}^{2}}{t}\ \text{as}\ \xi\to0 ,
 $$
 
 a pole at $t=0$. The pole is the massless exchange, and it is the difference between the case and the parent: in
@@ -152,7 +152,7 @@ $$
 and the integral over $t$ runs from $-s$ to $0$. With a massless $t$-channel the integrand behaves as $1/t^{2}$
 at small $\lvert t\rvert$, and the integral is logarithmically divergent at both ends of the physical region. The
 divergences are the collinear ones, and they are regulated by whatever cuts off the collinear region: in
-practice the loop-generated mass $h_{i}\phi_{*}^{2}$, in a regulated computation an infrared mass $\epsilon$.
+practice the loop-generated mass $h_{i}\xi_{*}^{2}$, in a regulated computation an infrared mass $\epsilon$.
 
 **The logarithm's coefficient.** Cutting the $t$-integral at $\lvert t\rvert_{\min}=m_{\text{IR}}^{2}$ gives
 
@@ -168,7 +168,7 @@ the case's only consistency condition between its amplitude article and its coef
 **The resummation.** The logarithm is large when $s\gg m_{\text{IR}}^{2}$, and the resummation is the standard
 one: the cross section is the exponential of the integrated anomalous dimension, $\sigma\sim\sigma_{0} (s/m_{\text{IR}}^{2})^{\gamma}$
 with $\gamma=g_{\text{eff}}^{2}/16\pi^{2}$. In the case $m_{\text{IR}}$ is not a
-parameter but the curvature at the minimum, so the resummed cross section is a function of $\phi_{*}$ and
+parameter but the curvature at the minimum, so the resummed cross section is a function of $\xi_{*}$ and
 therefore of the direction — the one place where a cross section knows about the condensate.
 
 ## What the Article Does Not Do

@@ -176,7 +176,7 @@ $\omega^{2}=\mathbf k^{2}+h_{i}$.
 | background | $H$'s spectrum | dispersion |
 | --- | --- | --- |
 | $\bar\Xi=0$ | sixteen at $0$ | $\omega=\lvert\mathbf k\rvert$, sixteen times |
-| $\bar\Xi=\phi\mathsf U_{\mathrm{dir}}$ inside the cone | sixteen values, four blocks at the reference directions | gapped where $h_{i}>0$, gapless where $h_{i}=0$ |
+| $\bar\Xi=\xi\mathsf U_{\mathrm{dir}}$ inside the cone | sixteen values, four blocks at the reference directions | gapped where $h_{i}>0$, gapless where $h_{i}=0$ |
 | $\bar\Xi$ on the cone's edge | zero on a subspace | gapless on that subspace |
 
 The middle row is the one that matters for the loop: the eigenvalues of $H(\mathsf U_{\mathrm{dir}})$ are what the coefficient
@@ -196,7 +196,7 @@ solution in the interior is $\Xi=0$** — not "none found", none — and the tre
 is one line and it does not depend on which quartics are present.
 
 **The constrained problem.** What survives is the question of which *directions* are stationary at fixed
-amplitude. On $\operatorname{tr}\Xi^{2}=\phi^{2}$ the condition is $\partial V/\partial\Xi=\nu\Xi$, i.e.
+amplitude. On $\operatorname{tr}\Xi^{2}=\xi^{2}$ the condition is $\partial V/\partial\Xi=\nu\Xi$, i.e.
 
 $$
 4\lambda_{1}\Xi^{3}+\Bigl(4\lambda_{2}\operatorname{tr}\Xi^{2}+2\lambda_{3}(\operatorname{tr}\Xi)^{2}-\nu\Bigr)\Xi
@@ -210,7 +210,7 @@ that family: $D$ and $E$ with two values, the identity and the rank-one directio
 algebraic consequence of the equation and not a numerical finding; a reader can check it by multiplying the
 display by an eigenvector.
 
-**The amplitude, at fixed direction.** Along a ray the potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$, stationary at $\phi=0$
+**The amplitude, at fixed direction.** Along a ray the potential is $\xi^{4}f(\mathsf U_{\mathrm{dir}})$, stationary at $\xi=0$
 or where $f$ vanishes. Combining the two statements: the equation's constant solutions are $\Xi=0$ inside the
 cone and the flat manifolds $\{\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$ on its edges.
 
@@ -241,7 +241,7 @@ the chosen one.
 4. The fermion mass matrix vanishes at $\Xi=0$ and equals $yvD+4y't\,\mathbb 1$ at $t\mathbb 1+vD$.
 5. The fifteen-component equation is homogeneous; the trace equation's only inhomogeneous term is the cubic
    source $2\lambda_{1}\operatorname{tr}\Xi^{3}$.
-6. Homogeneity gives $\Xi\cdot\partial V/\partial\Xi=4V$, so no constant solution with $\phi\neq0$ exists inside
+6. Homogeneity gives $\Xi\cdot\partial V/\partial\Xi=4V$, so no constant solution with $\xi\neq0$ exists inside
    the cone.
 7. The constrained stationarity condition is a cubic matrix equation, so every stationary direction has at most
    three distinct eigenvalues.
@@ -256,7 +256,7 @@ the chosen one.
    gap and no $15+1$ split.
 3. The connection and fermion equations are the parent's, and the fermion mass matrix vanishes at the symmetric
    point.
-4. Homogeneity of the quartic forbids any constant solution with $\phi\neq0$ inside the cone, so the tree has no
+4. Homogeneity of the quartic forbids any constant solution with $\xi\neq0$ inside the cone, so the tree has no
    condensate, and the constrained stationarity condition is a cubic matrix equation admitting at most three
    distinct eigenvalues per direction.
 5. The equation is dilatation covariant, so its solutions form a one-parameter family and the amplitude must

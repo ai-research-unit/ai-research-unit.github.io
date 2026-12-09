@@ -20,7 +20,7 @@ $$
 \boxed{\;
 c_F-1=\frac{\alpha}{2\pi}\ \text{is the positron's trace},
 \qquad
-\mathcal L_{\mathrm{contact}}=\frac{c_{4}}{m^{2}}(\psi^{\dagger}\psi)^{2},
+\mathcal L_{\mathrm{contact}}=\frac{c_{4}}{m^{2}}(\tilde{Ξ}_{\mathrm{sp}}^{\dagger}\tilde{Ξ}_{\mathrm{sp}})^{2},
 \qquad
 c_{4}=\mathcal O(\alpha),
 \qquad
@@ -44,10 +44,10 @@ operator in units of $1/m^{2}$.
 
 The reduction happens in two steps, and only the second is a deletion.
 
-**The first step is algebra.** Write the Dirac spinor as $(\phi,\chi)$ with $\phi$ the large and $\chi$ the small
-component. The Dirac equation's lower row expresses $\chi$ in terms of $\phi$ and its derivatives:
-$\chi=\frac{\boldsymbol\sigma\cdot\mathbf D}{2m}\phi+\cdots$. Substituting into the upper row gives an equation for
-$\phi$ alone, exact to the order kept. At tree level this is a rearrangement, not an integration-out: no state has
+**The first step is algebra.** Write the Dirac spinor as $(\tilde{Ξ}_{\mathrm{sp,up}},\chi)$ with $\tilde{Ξ}_{\mathrm{sp,up}}$ the large and $\chi$ the small
+component. The Dirac equation's lower row expresses $\chi$ in terms of $\tilde{Ξ}_{\mathrm{sp,up}}$ and its derivatives:
+$\chi=\frac{\boldsymbol\sigma\cdot\mathbf D}{2m}\tilde{Ξ}_{\mathrm{sp,up}}+\cdots$. Substituting into the upper row gives an equation for
+$\tilde{Ξ}_{\mathrm{sp,up}}$ alone, exact to the order kept. At tree level this is a rearrangement, not an integration-out: no state has
 been removed, and the coefficients that emerge are $c_F=c_D=c_S=1$.
 
 **The second step is a deletion.** The two-component theory's Hilbert space has no negative-energy states. The
@@ -242,7 +242,7 @@ are empty. That is why the commerce is this corner's alone: the price is a loop,
 
 | symbol | meaning |
 |---|---|
-| $\phi,\chi$ | the large and small components of the Dirac spinor |
+| $\tilde{Ξ}_{\mathrm{sp,up}},\chi$ | the large and small components of the Dirac spinor |
 | $c_F,c_D,c_S$ | the three $1/m$ coefficients |
 | $c_{4}$ | the contact coefficient in units of $1/m^{2}$ |
 | $\mu$ | the matching scale, $m_e$ |

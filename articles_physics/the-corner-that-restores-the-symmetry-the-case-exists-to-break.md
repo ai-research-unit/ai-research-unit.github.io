@@ -69,12 +69,12 @@ have to be broken for a scale to appear is intact.
 | the dilatation | exact | every surviving coefficient is dimensionless |
 | the running | gone | $b_{0}=34/3$ is a one-loop coefficient |
 | the anomalous trace | gone | it is the beta functions read on a background |
-| the condensate $\phi_{*}$ | gone | fixed by $\partial_{\phi}V_{\mathrm{eff}}=0$ |
+| the condensate $\xi_{*}$ | gone | fixed by $\partial_{\xi}V_{\mathrm{eff}}=0$ |
 | the direction $\mathsf U_{\mathrm{dir},*}$ | gone | fixed by minimising $f/A+c-\ln A$ |
 | the sixteen masses | zero | curvatures of $V_{\mathrm{eff}}$, not of $V_{0}$ |
 
 **The table is one deletion read six ways.** Each entry is a loop object. The classical limit does not make them
-small; it makes them undefined, because there is no classical equation for them to solve. $\phi_{*}$ is not
+small; it makes them undefined, because there is no classical equation for them to solve. $\xi_{*}$ is not
 "approximately zero" at $\varepsilon_{\mathrm{cls}}\to0$: the equation that determines it does not exist there.
 
 **The mechanism has one moving part.** The case's chain is a classical symmetry, an anomaly that makes the scale
@@ -136,7 +136,7 @@ potential is homogeneous of degree four. The number is unchanged and its role is
 | a remainder | a classical term that answers the question | the loop moves the answer by $1.85\%$ |
 | the whole effect | no classical term at all | the mechanism producing the answer is $1.85\%$-sized |
 
-**Why the second row is not rhetoric.** The exponent $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ is built from $A$, and
+**Why the second row is not rhetoric.** The exponent $\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ is built from $A$, and
 $A$ is the same order as the loop term the remainder measures. So the size of the effect and the size of the
 remainder are the same number for a structural reason: both are $A$'s. The article that owns that reading is
 [One Point Eight Five Per Cent of Nothing](one-point-eight-five-per-cent-of-nothing.html); this one only needs the
@@ -179,10 +179,10 @@ object.
 | $\Xi$ | the scalar matrix, $\Xi=t\mathbb{1}+\Xi_{0}$, $t=\tfrac14\operatorname{tr}\Xi$ |
 | $\mu_{\Xi},\ \mu_{s}$ | the two scalar masses, both zero here |
 | $\omega$ | the dilatation parameter, a real number |
-| $f(\mathsf U_{\mathrm{dir}})$ | the quartic evaluated on the direction $\mathsf U_{\mathrm{dir}}$, $\phi^{2}=\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$ |
+| $f(\mathsf U_{\mathrm{dir}})$ | the quartic evaluated on the direction $\mathsf U_{\mathrm{dir}}$, $\xi^{2}=\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$ |
 | $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient over $64\pi^{2}$ |
 | $c$ | the weighted mean of $\ln k_{i}$, $B=Ac$ |
-| $\phi_{*}$ | the generated amplitude, $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ |
+| $\xi_{*}$ | the generated amplitude, $\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ |
 | $\alpha_{4}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$ |
 
 ## Further Reading

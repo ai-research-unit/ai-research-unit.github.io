@@ -99,7 +99,7 @@ and $\operatorname{tr}\mathbb M^{2}=12y^{2}v^{2}$ on $D$. The leading term is th
 **The classical identity.** For a theory with a scalar potential and mass terms,
 
 $$
-T^{\mu}_{\ \ \mu}=4V-\sum_{\phi}\phi\frac{\partial V}{\partial\phi}+\text{mass terms},
+T^{\mu}_{\ \ \mu}=4V-\sum_{\xi}\xi\frac{\partial V}{\partial\xi}+\text{mass terms},
 $$
 
 and for the case the sum runs over the scalar's components and the fermion's mass term. The fermion's contribution is $\bar\xi\mathbb M\xi$, which is the same bilinear the fluid article writes.

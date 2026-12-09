@@ -69,11 +69,11 @@ V_{0}(\Xi)=\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr
 +\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}.
 $$
 
-Every term is homogeneous of degree four. On a normalised direction $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with
+Every term is homogeneous of degree four. On a normalised direction $\Xi=\xi\mathsf U_{\mathrm{dir}}$ with
 $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$,
 
 $$
-V_{0}=\phi^{4}f(\mathsf U_{\mathrm{dir}}),\qquad
+V_{0}=\xi^{4}f(\mathsf U_{\mathrm{dir}}),\qquad
 f(\mathsf U_{\mathrm{dir}})=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}
 +\lambda_{3}\bigl(\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{2}
 +\lambda_{4}\bigl(\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{4},
@@ -174,14 +174,14 @@ than an input one. The distinction is the subject of *What the Coefficient Is Fo
 
 ## What the Quartic Does and Does Not Do
 
-**It stabilises.** Away from the origin the quartic grows as $\phi^{4}$ in every direction inside the
+**It stabilises.** Away from the origin the quartic grows as $\xi^{4}$ in every direction inside the
 boundedness cone, so the potential is bounded below and the sixteen are confined to a compact region at any
 finite energy. Masslessness at the origin is not flatness at infinity.
 
 **It does not choose a scale.** A homogeneous quartic has no dimensionful parameter, so its stationary points
 are either the origin or, on the boundary of the cone, whole rays. In the interior of the cone the only
-stationary point is $\Xi=0$, and at that point the potential is scale invariant — every $\phi$ is equivalent
-because there is no $\phi$ to compare with.
+stationary point is $\Xi=0$, and at that point the potential is scale invariant — every $\xi$ is equivalent
+because there is no $\xi$ to compare with.
 
 **It does not choose a direction, except on the cone's boundary.** Inside the cone $\mathsf U_{\mathrm{dir}}$ is selected only if
 $f$ is degenerate on the sphere, which requires a relation among the four quartics. On the boundary $f$ has

@@ -64,13 +64,13 @@ spectrum, and the state is read as a measure there.
 $\operatorname{tr}\Xi^{3}$, $\operatorname{tr}\Xi^{4}$ — unchanged, because the case deletes a coefficient and not an
 invariant. So the Gelfand space and the support of the measure are the parent's.
 
-**Where the amplitude sits.** $\operatorname{tr}\Xi^{2}=\phi^{2}$ is one of the four coordinates, and the case's
+**Where the amplitude sits.** $\operatorname{tr}\Xi^{2}=\xi^{2}$ is one of the four coordinates, and the case's
 degeneracy is the statement that the measure has support on every value of it, not just one. In the parent the
 measure was concentrated at the vacuum's amplitude; here it is spread along the radial coordinate up to the quartic's
 cutoff, which is the Gelfand-space picture of the flat direction.
 
 **The state's normalisability.** The flat measure on $\mathbb R^{16}$ in polar coordinates is
-$\phi^{15}d\phi\,d\Omega_{15}$, and it diverges at large $\phi$. So the state on the Gelfand space is not
+$\xi^{15}d\xi\,d\Omega_{15}$, and it diverges at large $\xi$. So the state on the Gelfand space is not
 normalisable without a cutoff, and the cutoff is the one-loop potential's: the quartic's boundedness cone gives the
 divergence a scale, and the one-loop minimum gives the measure its peak. That is the informational version of the
 promotion article's "the free Fock space is not the physical one".
@@ -120,7 +120,7 @@ action — not merely under the subgroup that preserves a background, as in the 
 with the trace treated separately, as in the sibling.
 
 **The support's two regimes.** At tree level the support is $\mathcal M$ times the Fock vacuum of the fluctuations.
-Once the one-loop potential selects $\phi_{*}\mathsf U_{\mathrm{dir},*}$, the support collapses to a neighbourhood of that point
+Once the one-loop potential selects $\xi_{*}\mathsf U_{\mathrm{dir},*}$, the support collapses to a neighbourhood of that point
 whose width is the fluctuation's, and the state becomes the ordinary vacuum of a massive theory. So the support's
 change *is* the condensation, stated informationally.
 
@@ -154,7 +154,7 @@ manifold; the densities say the entropy of the choice is the manifold's logarith
 which is why the article can claim the informational sector and the effective theory are the same statement in two
 languages.
 
-**What the minimum does to all three.** At $\phi_{*}\mathsf U_{\mathrm{dir},*}$ the grading still does not select a direction — the
+**What the minimum does to all three.** At $\xi_{*}\mathsf U_{\mathrm{dir},*}$ the grading still does not select a direction — the
 algebra is the same — but the *state* does: the support collapses, the entanglement's maximal mixing costs the
 masses, and the entropy of the choice becomes zero up to the fluctuations. So the condensation is the event that
 turns "information the theory cannot supply" into "information the theory has supplied", and the amount supplied is
@@ -171,7 +171,7 @@ which belongs below $M_{\mathrm{VR}}$.
 
 1. The grading is defined on the algebra and the deletion removes no generator.
 2. The four Gelfand invariants are the parent's; only the measure's support moves.
-3. The flat measure is $\phi^{15}d\phi\,d\Omega_{15}$ and diverges at large $\phi$; the quartic and the loop cut it.
+3. The flat measure is $\xi^{15}d\xi\,d\Omega_{15}$ and diverges at large $\xi$; the quartic and the loop cut it.
 4. All sixteen directions are degenerate, so the entanglement entropy can saturate at zero energy cost.
 5. The entropy's leading coefficient is unchanged, because no field moved.
 6. The tree-level vacuum is $\mathbb R_{+}\times S^{15}$; the one-loop vacuum is a point.
@@ -187,7 +187,7 @@ which belongs below $M_{\mathrm{VR}}$.
    approximate.
 4. The entropy of "which vacuum" is the logarithm of the manifold's volume, divergent and cut off by the one-loop
    scale; that is the informational form of the transmutation.
-5. The condensation collapses the support to a neighbourhood of $\phi_{*}\mathsf U_{\mathrm{dir},*}$, turning information the theory
+5. The condensation collapses the support to a neighbourhood of $\xi_{*}\mathsf U_{\mathrm{dir},*}$, turning information the theory
    could not supply into information it has supplied.
 
 ## One-Sentence Version
@@ -200,7 +200,7 @@ manifold, so that the choice of vacuum — not any excitation — is the phase's
 | symbol | meaning |
 | --- | --- |
 | $\mathcal M$ | the moduli space $\mathbb R_{+}\times S^{15}$ |
-| $\phi^{15}d\phi\,d\Omega_{15}$ | the flat measure in polar coordinates |
+| $\xi^{15}d\xi\,d\Omega_{15}$ | the flat measure in polar coordinates |
 | $f(x)$ | the single-species freeze-out function |
 
 ## Further Reading

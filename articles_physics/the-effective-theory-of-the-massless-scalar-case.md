@@ -11,16 +11,16 @@ can supply both. Which direction does it choose, and where does the scale come f
 **The answer.**
 
 $$
-\boxed{\;V_{\mathrm{eff}}=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],\quad
-\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,\quad
+\boxed{\;V_{\mathrm{eff}}=\xi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\xi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],\quad
+\ln\frac{\xi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,\quad
 \mathsf U_{\mathrm{dir},*}\ \text{minimises}\ \frac{f}{A}+c-\ln A.\;}
 $$
 
 **The three statements.** First, the one-loop potential is a sum of four determinants — sixteen scalars, fifteen
 connections with ghosts, eight Weyl fields — and in a background it depends on the direction through the
 Hessian's spectrum, the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$ and the fermion masses. Second, the direction and the
-scale are chosen by one competition, $\phi^{4}f$ against $\phi^{4}A\ln\phi^{2}$, and the outcome is that the
-vacuum sits at $\phi_{*}$ exponentially below $\mu$ and at the direction that minimises $f/A+c-\ln A$. Third, and
+scale are chosen by one competition, $\xi^{4}f$ against $\xi^{4}A\ln\xi^{2}$, and the outcome is that the
+vacuum sits at $\xi_{*}$ exponentially below $\mu$ and at the direction that minimises $f/A+c-\ln A$. Third, and
 this is the case's own structural novelty, the identity $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ is a candidate direction that
 generates a scale **without breaking the gauge group**: at the identity $\mathrm{ad}(\mathsf U_{\mathrm{dir}})=0$, so no connection
 acquires a mass and $v\neq0$ with $\mathrm{SU}(4)$ intact.
@@ -38,7 +38,7 @@ it among its limits; *The Neighbouring Objects* says what it is not.
 | --- | --- | --- | --- | --- |
 | sixteen scalars | $\det(-D^{2}+H)^{-1/2}$ | $+1$ | $\tfrac32$ | $+\operatorname{tr}H^{2}$ |
 | fifteen connections + fixing + ghosts | $\det(\Delta_{1})^{-1/2}\det(\Delta_{\mathrm{gh}})$ | $+3$ | $\tfrac56$ | $+3g_{4}^{4}\sum_{a}w_{a}^{2}$ |
-| eight Weyl fields | $\det(\mathbf{D}+M)^{+1}$ | $-4$ | $\tfrac32$ | $-4\sum_{\imath}(\text{mass}_{i}/\phi)^{4}$ |
+| eight Weyl fields | $\det(\mathbf{D}+M)^{+1}$ | $-4$ | $\tfrac32$ | $-4\sum_{\imath}(\text{mass}_{i}/\xi)^{4}$ |
 
 **The scalar's sixteen.** The determinant is over all sixteen real components, the trace included: there is no
 massive spectator to set aside, and the trace's Hessian eigenvalue is as dynamical as the other fifteen. This is
@@ -50,7 +50,7 @@ longitudinal one, leaving three with the constant $\tfrac56$. A reader who uses 
 constant gets the gauge term wrong by $\tfrac43$ and the constant by $\tfrac95$.
 
 **The fermion masses.** $\mathbb M=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1=y\Xi+(y'-\tfrac14y)(\operatorname{tr}\Xi)\mathbb 1$,
-so at $\Xi=\phi\mathsf U_{\mathrm{dir}}$ the four eigenvalues are $\phi\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)$
+so at $\Xi=\xi\mathsf U_{\mathrm{dir}}$ the four eigenvalues are $\xi\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)$
 and the fourth powers enter with the minus sign of the fermion loop. **Both the $y$ and the $y'$ structure appear
 here**, because the trace is part of the sixteen: in the traceless sibling only $y\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$
 survived.
@@ -65,7 +65,7 @@ B=Ac,
 $$
 
 with $c(\mathsf U_{\mathrm{dir}})=A^{-1}\sum_{\imath}n_{i}k_{i}^{2}(\ln k_{i}-c_{i})/64\pi^{2}$ a weighted mean of $\ln k_{i}$, and
-$k_{i}$ the mass-squared matrix divided by $\phi^{2}$.
+$k_{i}$ the mass-squared matrix divided by $\xi^{2}$.
 
 **The scalar piece at the four directions,** computed exactly from $V_{0}$ in the sixteen canonical components:
 
@@ -113,12 +113,12 @@ $-256y'^{4}$ at $I$.
 
 ## The Rule
 
-**The minimisation.** For fixed $\mathsf U_{\mathrm{dir}}$, $\partial V_{\mathrm{eff}}/\partial\phi=0$ gives
+**The minimisation.** For fixed $\mathsf U_{\mathrm{dir}}$, $\partial V_{\mathrm{eff}}/\partial\xi=0$ gives
 
 $$
-\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f+B}{A}=-\frac12-\frac{f}{A}-c,
+\ln\frac{\xi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f+B}{A}=-\frac12-\frac{f}{A}-c,
 \qquad
-V_{\mathrm{eff}}\big|_{\phi_{*}}=-\frac{A}{2}\phi_{*}^{4}
+V_{\mathrm{eff}}\big|_{\xi_{*}}=-\frac{A}{2}\xi_{*}^{4}
 =-\frac{A\mu^{4}}{2}\,e^{-1-2(f/A+c)}.
 $$
 
@@ -178,8 +178,8 @@ $18g_{4}^{4}$ against $E$'s $24g_{4}^{4}$. It is the direction that reaches the 
 ($\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=1$), so it is where the quartic can vanish and the vacuum become degenerate; it is
 not a generic interior minimum.
 
-**What the comparison is not.** It is not a comparison of $A$'s at the same $\phi$: each direction has its own
-$\phi_{*}$ and the exponential carries the difference. Nor is it a comparison of $f$'s alone: the loop's
+**What the comparison is not.** It is not a comparison of $A$'s at the same $\xi$: each direction has its own
+$\xi_{*}$ and the exponential carries the difference. Nor is it a comparison of $f$'s alone: the loop's
 $-\ln A$ term and the direction dependence of $c$ are the same order as small tree differences whenever the
 $\ln k_{i}$ spread is not small.
 
@@ -189,7 +189,7 @@ $\ln k_{i}$ spread is not small.
 $\mathrm{SU}(4)$ and **no connection acquires a mass**. The phase would have $v\neq0$ and an unbroken gauge group:
 a scale, not a breaking.
 
-**Why.** The connection masses are $g_{4}^{2}\phi^{2}w_{a}$ with $w_{a}$ the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$; the
+**Why.** The connection masses are $g_{4}^{2}\xi^{2}w_{a}$ with $w_{a}$ the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$; the
 identity commutes with every generator, so every $w_{a}=0$ and the whole gauge determinant is
 field-independent. The gauge bosons are massless at such a minimum **because $\mathrm{ad}(\mathsf U_{\mathrm{dir}})=0$ there, not
 because $g_{4}=0$**: the coupling is untouched, the eighty brackets are there, and the theory is still the
@@ -214,13 +214,13 @@ $S(U(1)\times U(3))$ — and that is physical: the four patterns have different 
 **The point on the orbit is not chosen.** $V_{\mathrm{eff}}(U\Xi U^{\dagger})=V_{\mathrm{eff}}(\Xi)$, so every
 point of an orbit has the same energy. Naming a matrix rather than its orbit is naming a gauge choice.
 
-**The radial scale is chosen.** $\phi_{*}$ is fixed by the competition of $f$ and $A\ln$, and it is the one number
-the classical theory could not supply: $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$, an exponential of a ratio of
+**The radial scale is chosen.** $\xi_{*}$ is fixed by the competition of $f$ and $A\ln$, and it is the one number
+the classical theory could not supply: $\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$, an exponential of a ratio of
 couplings. That is dimensional transmutation in its purest form — the theory had no input scale at all, so the
 only scale in the phase is the one the running generated.
 
 **What happens on the cone's edge.** There $f$ vanishes on an orbit, the tree is degenerate, and at leading log
-the one-loop potential lifts only the radial direction: the vacuum is the whole orbit at $\phi_{*}$. The orbit is
+the one-loop potential lifts only the radial direction: the vacuum is the whole orbit at $\xi_{*}$. The orbit is
 separated only by moving off the edge or by two-loop and derivative terms, which are not computed here.
 
 ## The Generated Spectrum
@@ -228,7 +228,7 @@ separated only by moving off the edge or by two-loop and derivative terms, which
 **Gauge bosons.** $g_{4}v$ for every generator outside the stabiliser of $\mathsf U_{\mathrm{dir},*}$ — six at $D$, eight at
 $E$, six at $P$ — and **zero at the identity**, for the reason above.
 
-**Fermions.** $\phi_{*}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*}\bigr)$; at the identity this is
+**Fermions.** $\xi_{*}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*}\bigr)$; at the identity this is
 $2y'v$ for all four Dirac fields, four equal masses and no splitting. On $D$ the ratio is the traceless-Yukawa
 $-3/+3$; off the traceless directions the ratio is a function of the direction through $\operatorname{tr}\mathsf U_{\mathrm{dir}}$
 and the eigenvalues, and the case predicts no fixed number. That is a structural difference from the
@@ -248,8 +248,8 @@ trace-anomaly relation of a different model.
 ## Validity
 
 **The conditions.** The one-loop potential is trustworthy when the quartics are small ($\lambda_{i}\ll1$), the
-minimum is at $\phi_{*}\ll\mu$, and the leading logarithm is the dominant term — i.e. when
-$\lvert\ln(\phi_{*}^{2}/\mu^{2})\rvert\gg1$, which the transmutation formula delivers automatically when $f/A$ is
+minimum is at $\xi_{*}\ll\mu$, and the leading logarithm is the dominant term — i.e. when
+$\lvert\ln(\xi_{*}^{2}/\mu^{2})\rvert\gg1$, which the transmutation formula delivers automatically when $f/A$ is
 large. The couplings must also lie inside the boundedness cone, whose sufficient condition is the copositivity
 property the density article states as an object rather than a result.
 
@@ -270,7 +270,7 @@ another. The article names all three and says why.
 
 **One: the identity-background coefficient $0.0570\lambda_{1}^{2}$** of *The One-Loop Effective Potential of the
 Scalar Matrix at Sixteen Real Components*. That computation sits at $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ on the
-$\lambda_{2}=0$ slice, in the same normalisation as this article ($\phi^{2}=\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$), so it
+$\lambda_{2}=0$ slice, in the same normalisation as this article ($\xi^{2}=\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$), so it
 may be quoted as it stands. It is one entry of $A(\mathsf U_{\mathrm{dir}})$, not $A$ itself, and it is *not* this case's
 computation: it does not minimise, it does not include the trace quartics, and it does not produce a $v$.
 
@@ -280,7 +280,7 @@ of those three ingredients is absent here: $\mu_{\Xi}=0$, so there is no $v^{2}$
 is declared zero; and $\mu_{s}=0$. Its spectrum is not this case's spectrum, and its $v$ is not this case's $v$.
 
 **Three: this article's own computation** — the all-massless sixteen-direction potential, both masses zero, a
-generated $v$, and the direction chosen by the competition of $f$ and $A\ln\phi^{2}$. It is the only one of the
+generated $v$, and the direction chosen by the competition of $f$ and $A\ln\xi^{2}$. It is the only one of the
 three that belongs to *Biquaternion Universe Primordial Model Massless-Scalar*.
 
 **The guardrail.** A reader who takes a number from one of the first two and inserts it here will get a
@@ -300,28 +300,28 @@ present, and whether a background is being minimised over.
    contribution.
 6. At $\lambda_{3}=\lambda_{4}=0$, $f(I)=f(E)$ and the loop separates them by $16\lambda_{1}^{2}-24g_{4}^{4}-256y'^{4}$.
 7. The gauge weights vanish at the identity, so no connection acquires a mass there.
-8. $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$ and $V_{\mathrm{eff}}(\phi_{*})=-\tfrac{A}{2}\phi_{*}^{4}$: the
+8. $\ln(\xi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$ and $V_{\mathrm{eff}}(\xi_{*})=-\tfrac{A}{2}\xi_{*}^{4}$: the
    two formulas are consistent, one being the logarithm of the other's scale.
 9. $c(I)=\ln(\tfrac32\lambda_{1})-\tfrac32$ on the $\lambda_{2}=\lambda_{3}=\lambda_{4}=0$ slice, scalars only.
 10. The dilaton mass is not computed, and the article does not quote one.
 
 ## Five-Sentence Summary
 
-1. The one-loop potential is $\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$ over four determinants, with the trace of the
+1. The one-loop potential is $\xi^{4}[f+A\ln(\xi^{2}/\mu^{2})+B]$ over four determinants, with the trace of the
    scalar included among the sixteen.
-2. The minimisation gives $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$ and selects the direction minimising
+2. The minimisation gives $\ln(\xi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$ and selects the direction minimising
    $f/A+c-\ln A$.
 3. The identity $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ is a candidate that generates $v\neq0$ with the gauge group unbroken,
    because $\mathrm{ad}(\mathsf U_{\mathrm{dir}})=0$ there — a scale, not a breaking.
 4. The identity is penalised by the loop ($16\lambda_{1}^{2}-24g_{4}^{4}-256y'^{4}$ at $\lambda_{3}=\lambda_{4}=0$)
    and can only win when the tree strongly prefers it, so it is a candidate and not a conclusion.
 5. The generated spectrum has gauge masses $g_{4}v$ except at the identity, fermion masses
-   $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$, scalar masses from the Hessian of
+   $\xi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$, scalar masses from the Hessian of
    $V_{\mathrm{eff}}$, and a dilaton mass this article does not compute.
 
 ## One-Sentence Version
 
-A pure quartic theory with no scale generates one at $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ in the direction that
+A pure quartic theory with no scale generates one at $\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ in the direction that
 minimises $f/A+c-\ln A$ — possibly the identity, where the scale appears without breaking the gauge group — and
 every mass in the phase is a curvature of that one-loop potential.
 
@@ -332,9 +332,9 @@ every mass in the phase is a curvature of that one-loop potential.
 | $f(\mathsf U_{\mathrm{dir}})$ | the tree quartic shape, $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4}$ |
 | $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient, the sum of the three determinant contributions |
 | $B$, $c$ | $B=Ac$, $c$ the weighted mean of $\ln k_{i}$ |
-| $h_{i}$, $k_{i}$ | Hessian eigenvalues at $\phi=1$; $k_{i}$ the mass-squared matrix divided by $\phi^{2}$ |
-| $w_{a}$ | the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$, the connection masses in units of $g_{4}^{2}\phi^{2}$ |
-| $\phi_{*}$ | the generated amplitude, $v$ |
+| $h_{i}$, $k_{i}$ | Hessian eigenvalues at $\xi=1$; $k_{i}$ the mass-squared matrix divided by $\xi^{2}$ |
+| $w_{a}$ | the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$, the connection masses in units of $g_{4}^{2}\xi^{2}$ |
+| $\xi_{*}$ | the generated amplitude, $v$ |
 
 ## Further Reading
 

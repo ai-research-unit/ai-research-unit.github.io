@@ -67,7 +67,7 @@ are absent, and a computation that keeps $m^{2}\ln m^{2}$ has kept a term the ca
 agree numerically and differ in what they claim, and the case claims the exact one.
 
 **Where a limit does appear.** The *physical* statement "both masses are negligible compared with the quartic's
-scale" is a regime, not the case, and it carries an error bar of order $m^{2}/(\lambda\phi^{2})$. A reader who wants
+scale" is a regime, not the case, and it carries an error bar of order $m^{2}/(\lambda\xi^{2})$. A reader who wants
 the regime should say so; the category is the point.
 
 **The one place the distinction bites hardest.** The effective potential. In the limit reading the sixteen's masses
@@ -82,7 +82,7 @@ constants, and $A$ loses its gauge term. The scalar sector is unchanged — sixt
 category.
 
 **With $y'=0$.** The traceless-Yukawa corner: row $11$ deleted, eight rows, one Yukawa structure, and the fermion
-masses are $\phi y\,u_{\mathrm{eig},i}$ with no trace term. Also a composition.
+masses are $\xi y\,u_{\mathrm{eig},i}$ with no trace term. Also a composition.
 
 **With $y=0$.** The trace-Yukawa corner: row $10$ deleted, the fermions couple only through
 $(y'-\tfrac14 y)\operatorname{tr}\mathsf U_{\mathrm{dir}}$, i.e. $\mathsf U_{\mathrm{dir}}$'s trace alone. The direction rule becomes blind to

@@ -205,7 +205,7 @@ of what survives is short.
 
 **In the action.** Put $\partial_{0}\to0$ term by term. The gauge field's electric part $F_{0i}^{2}$ goes, its magnetic
 part $F_{ij}^{2}$ stays. The scalar's time-kinetic term $(\partial_{0}\Xi)^{2}$ goes, its gradient
-$(\partial_{i}\Xi)^{2}$ stays, and the potential stays untouched. The fermion's term $-\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(\partial_{\mu}\psi)\,\vec e_{\mathrm{spt}(\mu)}$
+$(\partial_{i}\Xi)^{2}$ stays, and the potential stays untouched. The fermion's term $-\sum_{\mu}\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)}$
 keeps only its spatial part.
 
 | term in the action | under $\partial_{0}\to0$ | why |
@@ -215,7 +215,7 @@ keeps only its spatial part.
 | $(\partial_{0}\Xi)^{2}$ | removed | no motion in the background |
 | $(\partial_{i}\Xi)^{2}$ | kept | a gradient costs energy even at rest |
 | $V(\Xi)$ | kept | no derivative at all |
-| $-\sum_{0}\bar\psi\,\vec e_{0}\,(\partial_{0}\psi)\,\vec e_{\mathrm{spt}(0)}$ | removed | the term that carries the fermion's energy |
+| $-\sum_{0}\bar{\tilde{Ξ}}\,\vec e_{0}\,(\partial_{0}\tilde{Ξ})\,\vec e_{\mathrm{spt}(0)}$ | removed | the term that carries the fermion's energy |
 
 **What that says about the fermions.** The removed term is the one that makes the Dirac equation an equation of motion:
 a first-order time derivative is what propagates a fermion. Setting it to zero leaves a constraint, not a solution, so
@@ -252,7 +252,7 @@ is the same 16 that the previous section's inventory left standing.
 | sector | mass | contribution to $\rho-3p$ at $\Xi\neq0$ |
 |---|---|---|
 | fifteen scalars, traceless directions | $\mu_\Xi$ | $2\mu_\Xi\sum_{a}\tilde\Xi_{a}^{2}$ |
-| one scalar, trace direction | $\mu_\Xi+4\mu_s$ | $2(\mu_\Xi+4\mu_s)\varphi^{2}/4$ |
+| one scalar, trace direction | $\mu_\Xi+4\mu_s$ | $2(\mu_\Xi+4\mu_s)\xi^{2}/4$ |
 | fifteen connections | $0$ | none |
 | eight Weyl fields | $0$ | none |
 

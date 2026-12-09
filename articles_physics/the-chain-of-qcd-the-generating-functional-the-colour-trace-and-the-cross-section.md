@@ -105,11 +105,11 @@ experiment; the process enters when the sources are chosen and the LSZ reduction
 $G^{(n)}_{\text{conn}}(x_1,\dots,x_n)=\dfrac{\delta^nW}{\delta J(x_1)\dots\delta J(x_n)}$. The logarithm is what
 removes the disconnected pieces, and the removal is exact rather than order by order.
 
-**The classical field.** $\phi_{a,\imath}=\dfrac{\delta W}{\delta J_{a,\imath}}$ is the expectation of the gluon field
+**The classical field.** $\xi_{a,\imath}=\dfrac{\delta W}{\delta J_{a,\imath}}$ is the expectation of the gluon field
 in the presence of the source. It is the variable in which the effective action is expressed, and it is the closest
 thing to a classical configuration the quantum theory has.
 
-**The effective action.** $\Gamma[\phi]=W[J]-\int J\phi$ with $J$ eliminated in favour of $\phi$. Its derivatives are
+**The effective action.** $\Gamma[\xi]=W[J]-\int J\xi$ with $J$ eliminated in favour of $\xi$. Its derivatives are
 the one-particle-irreducible vertices — the diagrams that cannot be cut in two by cutting one internal line — and the
 sum of those diagrams is the object the Feynman-rules article's tables feed.
 
@@ -235,7 +235,7 @@ article's computation therefore agree by construction, and the agreement is the 
 | $Z[J,\bar\eta,\eta]$ | generating functional |
 | $W$ | connected functional, $-i\ln Z$ |
 | $\Gamma$ | effective action, the Legendre transform |
-| $\phi_{a,\imath}$ | the classical gluon field |
+| $\xi_{a,\imath}$ | the classical gluon field |
 | $J_{a,\imath}$, $\eta$ | sources |
 | $T_a$, $f_{abc}$ | generators and structure constants |
 | $C_F$, $C_A$, $T_R$ | Casimirs and trace normalisation |

@@ -176,7 +176,7 @@ parameter is the smallest of the three numbers, which is the precise sense in wh
 the most dependent on what the density does not contain.
 
 **The finite-size shift in numbers.** The charge radius gives a level shift of
-$(2/3)\pi Z\alpha\,|\psi(0)|^{2}r_p^{2}$, which for the $1S$ state is $1.503\times10^{-36}$. That is two orders
+$(2/3)\pi Z\alpha\,|\tilde{Ξ}(0)|^{2}r_p^{2}$, which for the $1S$ state is $1.503\times10^{-36}$. That is two orders
 below the corner's fine structure and seven below the reduced-mass shift. The proton's size is therefore the smallest
 of the three imports in hydrogen, and the largest in muonic hydrogen, where the muon's Bohr radius is $207$ times
 smaller and the same radius shifts the levels by $5$ meV. One import, two atoms, two completely different

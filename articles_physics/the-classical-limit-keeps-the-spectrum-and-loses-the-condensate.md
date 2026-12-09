@@ -12,14 +12,14 @@ category's model?
 **The answer.**
 
 $$
-\boxed{\;\text{at }\varepsilon_{\mathrm{cls}}\to0:\quad \Xi=0,\quad 15\ \text{at }k^{2}=0,\quad 1\ \text{at }k^{2}+4\mu_{s}=0,\quad \text{and no }\phi_{*},\ \text{no orbit},\ \text{no condensate.}\;}
+\boxed{\;\text{at }\varepsilon_{\mathrm{cls}}\to0:\quad \Xi=0,\quad 15\ \text{at }k^{2}=0,\quad 1\ \text{at }k^{2}+4\mu_{s}=0,\quad \text{and no }\xi_{*},\ \text{no orbit},\ \text{no condensate.}\;}
 $$
 
 **The claim.** The classical limit leaves a consistent model — the symmetric vacuum, fifteen massless scalars and one
 at $4\mu_{s}$ — and it is not this category's model. The case's central question is which orbit the vacuum takes, and
-that question presupposes an amplitude $\phi_{*}\neq0$. The amplitude exists only through the one-loop potential:
-$\partial_{\phi}V_{\text{eff}}=0$ gives $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$. At tree level the potential is
-homogeneous in $\phi$, so $\partial_{\phi}V_{\text{tree}}=0$ holds identically on the zero set and the amplitude is
+that question presupposes an amplitude $\xi_{*}\neq0$. The amplitude exists only through the one-loop potential:
+$\partial_{\xi}V_{\text{eff}}=0$ gives $\xi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$. At tree level the potential is
+homogeneous in $\xi$, so $\partial_{\xi}V_{\text{tree}}=0$ holds identically on the zero set and the amplitude is
 undetermined. The corner therefore keeps every formula it touches and removes the only object the category is about.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, in the tree approximation to the case's own ten-row
@@ -41,15 +41,15 @@ why its ledger is trivial to state and its content is not.
 | object | at one loop | at $\varepsilon_{\mathrm{cls}}\to0$ |
 |---|---|---|
 | the running of $g_{4}$ with $b_{0}=34/3$ | present | absent |
-| the potential on $\phi^{4}\ln(\phi^{2}/\mu^{2})$ | present | absent |
+| the potential on $\xi^{4}\ln(\xi^{2}/\mu^{2})$ | present | absent |
 | the trace anomaly | present | absent |
 | the spectrum at $\Xi=0$ | fifteen at $0$, one at $4\mu_{s}$ | fifteen at $0$, one at $4\mu_{s}$ |
-| the vacuum | $\phi_{*}$ on a selected orbit | $\Xi=0$, no condensate |
+| the vacuum | $\xi_{*}$ on a selected orbit | $\Xi=0$, no condensate |
 | the eighty nonzero brackets | present | present |
 
 **Two rows sit still and one moves.** The spectrum is untouched because it was already the tree spectrum; the single
 massive mode at $4\mu_{s}$ is a tree mass and owes nothing to the loop. What the corner removes is every object
-whose value is a logarithm: the running, the potential's curvature in $\ln\phi$, and the anomaly. A reader who
+whose value is a logarithm: the running, the potential's curvature in $\ln\xi$, and the anomaly. A reader who
 expects the classical corner to simplify the spectrum has misread which quantities are quantum here.
 
 **The parameter is not in the action.** $\frac{1}{2\pi}$ is not a coupling of the density and occurs in no coefficient. That
@@ -62,25 +62,25 @@ formula the classical limit cannot reach either.
 
 **The guard, first.** The tree theory has a vacuum. The solutions article's box lists it among the solutions:
 fifteen plane waves at $k^{2}=0$, one at $k^{2}+4\mu_{s}=0$, and one classical vacuum $\Xi=0$. Inside the bounded
-cone the only constant solution of the potential is the origin, $V_{0}=\phi^{4}f(\mathsf U_{\mathrm{dir}})=0$ if and only if
-$\phi=0$, so the symmetry is unbroken there. What the tree theory lacks is not a vacuum but a **condensate**: a
+cone the only constant solution of the potential is the origin, $V_{0}=\xi^{4}f(\mathsf U_{\mathrm{dir}})=0$ if and only if
+$\xi=0$, so the symmetry is unbroken there. What the tree theory lacks is not a vacuum but a **condensate**: a
 nonzero amplitude, a selected direction, and a scale at which the symmetry is realized differently.
 
-**Why the tree cannot choose an amplitude.** Write the tree potential as $V_{\text{tree}}=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ with
-$f=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$ and $\phi$ the amplitude. Along a fixed direction the
+**Why the tree cannot choose an amplitude.** Write the tree potential as $V_{\text{tree}}=\xi^{4}f(\mathsf U_{\mathrm{dir}})$ with
+$f=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$ and $\xi$ the amplitude. Along a fixed direction the
 potential is a pure quartic, so
 
 $$
-\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\mathsf U_{\mathrm{dir}}),
+\partial_{\xi}V_{\text{tree}}=4\xi^{3}f(\mathsf U_{\mathrm{dir}}),
 $$
 
-which vanishes at $\phi=0$ for every direction and vanishes nowhere else inside the cone. The stationarity condition
-therefore holds identically on the whole zero set and carries no information about $\phi$. A potential that is
+which vanishes at $\xi=0$ for every direction and vanishes nowhere else inside the cone. The stationarity condition
+therefore holds identically on the whole zero set and carries no information about $\xi$. A potential that is
 homogeneous of degree four in the amplitude cannot fix the amplitude; that is dimensional analysis, not a defect of
 the computation. The tree theory's vacuum is a point because the potential is lowest there, and the point carries
-$\phi=0$, which is the one amplitude at which every scalar mass vanishes.
+$\xi=0$, which is the one amplitude at which every scalar mass vanishes.
 
-**Why the tree cannot choose a direction either.** Every direction $\mathsf U_{\mathrm{dir}}$ costs the same at $\phi=0$, because
+**Why the tree cannot choose a direction either.** Every direction $\mathsf U_{\mathrm{dir}}$ costs the same at $\xi=0$, because
 every direction costs zero. The statement is stronger than degeneracy: at the origin the potential has no direction
 dependence at all, so the question "which direction" has no referent. The tree Hessian in the fifteen traceless
 directions is zero, and the zero is what the homogeneous limit will later find undefined.
@@ -98,40 +98,40 @@ who calls them loop objects has attributed to the logarithm what belongs to a tu
 | fifteen massless directions at $\Xi=0$ | yes | generic |
 | one mode at $4\mu_{s}$ | yes | generic |
 | a flat manifold on a cone edge | yes | tuned, on the boundary |
-| a condensate $\phi_{*}\neq0$ | no | requires the loop |
+| a condensate $\xi_{*}\neq0$ | no | requires the loop |
 
 ## Where the Amplitude Comes From
 
 **The one-loop potential.** The effective theory's formula is
 
 $$
-V_{\text{eff}}(\phi\mathsf U_{\mathrm{dir}})=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],
+V_{\text{eff}}(\xi\mathsf U_{\mathrm{dir}})=\xi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\xi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],
 $$
 
 with $A$ the sum of the four determinants' coefficients and $B$ its finite partner. The logarithm is what breaks the
-homogeneity: $\phi^{4}\ln\phi^{2}$ is not a pure quartic, and its derivative has a term $\phi^{3}\ln\phi^{2}$ that
+homogeneity: $\xi^{4}\ln\xi^{2}$ is not a pure quartic, and its derivative has a term $\xi^{3}\ln\xi^{2}$ that
 can vanish away from the origin.
 
 **The stationarity condition.** For fixed direction,
 
 $$
-\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac{f+B}{A}-\frac12,
+\ln\frac{\xi_{*}^{2}}{\mu^{2}}=-\frac{f+B}{A}-\frac12,
 \qquad
-\phi_{*}^{4}=\mu^{4}\exp\!\Bigl(-\frac{2(f+B)}{A}-1\Bigr),
+\xi_{*}^{4}=\mu^{4}\exp\!\Bigl(-\frac{2(f+B)}{A}-1\Bigr),
 \qquad
-V_{\text{eff}}\big|_{\phi_{*}}=-\frac{A}{2}\phi_{*}^{4}.
+V_{\text{eff}}\big|_{\xi_{*}}=-\frac{A}{2}\xi_{*}^{4}.
 $$
 
 The amplitude is an exponential of a ratio of couplings. That is the object the classical limit deletes, and it is
-not a small correction to anything classical: at tree level there is no equation for $\phi$ to correct.
+not a small correction to anything classical: at tree level there is no equation for $\xi$ to correct.
 
 **The selection in two steps.** The orbit is chosen by maximising $A(\mathsf U_{\mathrm{dir}})e^{-2(f(\mathsf U_{\mathrm{dir}})+B(\mathsf U_{\mathrm{dir}}))/A(\mathsf U_{\mathrm{dir}})}$;
 the point on the orbit is not chosen at all, because $V_{\text{eff}}$ is $\mathrm{SU}(4)$-invariant and every point
 of an orbit is the same physics rotated. Both steps are loop statements. At tree level the first reduces to
 minimising $f$, which at the origin is a comparison of zeros, and the second has no orbit to be a point of.
 
-**The scale comes with the amplitude.** $\phi_{*}$ is the only scale the case generates, and it is exponentially
-below $\mu$. The classical corner retains $\mu$, which is an input, and loses $\phi_{*}$, which is the output. A
+**The scale comes with the amplitude.** $\xi_{*}$ is the only scale the case generates, and it is exponentially
+below $\mu$. The classical corner retains $\mu$, which is an input, and loses $\xi_{*}$, which is the output. A
 model with an input scale and no condensate is a perfectly good model; it is the parent's structure with the mass
 removed, and the parent's central question removed with it.
 
@@ -158,8 +158,8 @@ not change. Its address does.
 connections, the eight Weyl fields, the sixteen scalars, the ten constants with row $4$ deleted, the eighty nonzero
 brackets, the ratio $g_{AAAA}=g_{AAA}^{2}$ that is this phase's analogue of $g=2$, and the tree spectrum.
 
-**What it does not leave.** The orbit, the direction, the amplitude $\phi_{*}$, the selection rule, the depth
-$-\tfrac12A\phi_{*}^{4}$, the comparison of $A$'s and $f$'s, the vacuum energy (which in this case is entirely the
+**What it does not leave.** The orbit, the direction, the amplitude $\xi_{*}$, the selection rule, the depth
+$-\tfrac12A\xi_{*}^{4}$, the comparison of $A$'s and $f$'s, the vacuum energy (which in this case is entirely the
 loop's and in the parent is the tree's), and the whole effective theory. Every one of those is a function of the
 logarithm.
 
@@ -207,16 +207,16 @@ the loop condensate. It adds no number, because the corner has none.
 
 | symbol | meaning |
 |---|---|
-| $\Xi=t\mathbb 1+\Xi_{0}$; $\phi$, $\mathsf U_{\mathrm{dir}}$ | the scalar; the amplitude and direction, $\Xi=\phi\mathsf U_{\mathrm{dir}}$ |
+| $\Xi=t\mathbb 1+\Xi_{0}$; $\xi$, $\mathsf U_{\mathrm{dir}}$ | the scalar; the amplitude and direction, $\Xi=\xi\mathsf U_{\mathrm{dir}}$ |
 | $\mu_{\Xi}$, $\mu_{s}$ | the deleted scalar mass, zero here; the trace mass, $4\mu_{s}$ at the trace |
 | $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$, the quartic shape |
 | $A$, $B$ | the one-loop coefficient and finite part |
-| $\phi_{*}$ | the loop-selected amplitude, $\phi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$ |
+| $\xi_{*}$ | the loop-selected amplitude, $\xi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$ |
 | $\alpha_{4}$, $b_{0}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$; $34/3$ |
 
 ## Further Reading
 
 - [The Error Bar Is the Loop's, Not the Deletion's](the-error-bar-is-the-loops-not-the-deletions.html). What the case owes once the condensate is a loop object.
 - [A Remainder Becomes a Cause](a-remainder-becomes-a-cause.html). The same $\alpha_{4}/\pi$ in its second role.
-- [The Effective Theory of the Massless-Traceless Case](the-effective-theory-of-the-massless-traceless-case.html). $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$ and the orbit selected by maximising $Ae^{-2(f+B)/A}$.
+- [The Effective Theory of the Massless-Traceless Case](the-effective-theory-of-the-massless-traceless-case.html). $\xi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$ and the orbit selected by maximising $Ae^{-2(f+B)/A}$.
 - [The Solutions of the Massless-Traceless Case](the-solutions-of-the-massless-traceless-case.html). The box: fifteen at $k^{2}=0$, one at $k^{2}+4\mu_{s}=0$, the vacuum $\Xi=0$, and the flat manifolds on the cone's edges.

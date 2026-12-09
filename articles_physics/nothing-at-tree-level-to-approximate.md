@@ -11,14 +11,14 @@ tree level, and if none does, what exactly does the classical limit leave behind
 **The answer.**
 
 $$
-\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir},*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }\varepsilon_{\mathrm{cls}}=0.\;}
+\boxed{\;\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir},*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }\varepsilon_{\mathrm{cls}}=0.\;}
 $$
 
 **The claim.** Three objects exist only at one loop, and the classical limit deletes all three together: the
-condensate amplitude, fixed by $\partial_{\phi}V_{\mathrm{eff}}=0$; the selected direction, fixed by minimising
+condensate amplitude, fixed by $\partial_{\xi}V_{\mathrm{eff}}=0$; the selected direction, fixed by minimising
 $f/A+c-\ln A$; and the sixteen masses, which are the eigenvalues of the Hessian of $V_{\mathrm{eff}}$ and are
 explicitly *not* proportional to the tree $h_{i}$. At tree level the potential is homogeneous of degree four,
-$\partial_{\phi}V_{0}=0$ holds identically on the zero set, the amplitude is undetermined, no direction is preferred,
+$\partial_{\xi}V_{0}=0$ holds identically on the zero set, the amplitude is undetermined, no direction is preferred,
 and the spectrum is sixteen at zero.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, one loop and leading log. The case is a point and
@@ -40,7 +40,7 @@ what the tree says about each.
 **The one-loop potential.** The whole inventory comes from a single expression,
 
 $$
-V_{\mathrm{eff}}=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],
+V_{\mathrm{eff}}=\xi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\xi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],
 \qquad B=Ac,
 $$
 
@@ -49,26 +49,26 @@ a weighted mean of $\ln k_{i}$. Everything the case computes is a derivative or 
 
 | object | its defining equation | its kind | exists at tree level? |
 | --- | --- | --- | --- |
-| $\phi_{*}$ | $\partial_{\phi}V_{\mathrm{eff}}=0$, giving $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ | a scale | no |
+| $\xi_{*}$ | $\partial_{\xi}V_{\mathrm{eff}}=0$, giving $\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ | a scale | no |
 | $\mathsf U_{\mathrm{dir},*}$ | minimises $f/A+c-\ln A$ | a direction | no |
-| $m_{i}^{2}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir},*}$ | a spectrum | no |
-| $V_{\mathrm{eff}}(\phi_{*})$ | $-\tfrac12A\phi_{*}^{4}$ | a depth | no |
+| $m_{i}^{2}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\xi_{*}\mathsf U_{\mathrm{dir},*}$ | a spectrum | no |
+| $V_{\mathrm{eff}}(\xi_{*})$ | $-\tfrac12A\xi_{*}^{4}$ | a depth | no |
 
 **Why all four fail together.** They are not four computations. They are one function and three readings of it: the
-stationary point in $\phi$, the stationary point in $\mathsf U_{\mathrm{dir}}$, and the curvature at the pair. If the function has no
+stationary point in $\xi$, the stationary point in $\mathsf U_{\mathrm{dir}}$, and the curvature at the pair. If the function has no
 stationary point away from the origin, none of the three readings exists. That is the sense in which the inventory is
 one object and not a list.
 
 ## The Amplitude
 
-**The equation.** The derivative is $\partial_{\phi}V_{\mathrm{eff}}=\phi^{3}[4(f+A\ln(\phi^{2}/\mu^{2}))+2A]$,
-because $\ln$ brings a factor of two and the prefactor $\phi^{4}$ brings a factor of four. Setting it to zero on the
-branch $\phi\neq0$ gives
+**The equation.** The derivative is $\partial_{\xi}V_{\mathrm{eff}}=\xi^{3}[4(f+A\ln(\xi^{2}/\mu^{2}))+2A]$,
+because $\ln$ brings a factor of two and the prefactor $\xi^{4}$ brings a factor of four. Setting it to zero on the
+branch $\xi\neq0$ gives
 
 $$
-\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,
+\ln\frac{\xi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,
 \qquad
-\phi_{*}^{4}=\mu^{4}\exp\Bigl(-1-2\Bigl(\frac{f}{A}+c\Bigr)\Bigr).
+\xi_{*}^{4}=\mu^{4}\exp\Bigl(-1-2\Bigl(\frac{f}{A}+c\Bigr)\Bigr).
 $$
 
 **What the formula contains.** A ratio of a quartic to a coupling-squared, $f/A$, of order $1/\lambda$; a logarithm
@@ -76,12 +76,12 @@ of a coupling, $c$; the regulators' scale $\mu$; and two pure numbers, $-1$ and 
 amplitude is dimensionful because $\mu$ is, and $\mu$ is a subtraction point and not a mass of the case.
 
 **Why the exponent is a fourth power.** The potential is quartic, so the stationary condition is homogeneous of
-degree four. A reader who quotes $\phi_{*}\propto\mu e^{-f/(4A)}$ has taken a fourth root and dropped the $-1$ and
+degree four. A reader who quotes $\xi_{*}\propto\mu e^{-f/(4A)}$ has taken a fourth root and dropped the $-1$ and
 the $-2c$ with it; the corpus's formula is the fourth power and the exponent is $-\tfrac12-f/A-c$.
 
-**What the tree says here.** $V_{0}=\phi^{4}f(\mathsf U_{\mathrm{dir}})$, so $\partial_{\phi}V_{0}=4\phi^{3}f(\mathsf U_{\mathrm{dir}})$. On the zero
-set inside the boundedness cone $f>0$, so the derivative vanishes only at $\phi=0$ — and at $\phi=0$ the equation
-$\partial_{\phi}V_{0}=0$ is satisfied for *every* $\mathsf U_{\mathrm{dir}}$. The amplitude is not approximately free; it is
+**What the tree says here.** $V_{0}=\xi^{4}f(\mathsf U_{\mathrm{dir}})$, so $\partial_{\xi}V_{0}=4\xi^{3}f(\mathsf U_{\mathrm{dir}})$. On the zero
+set inside the boundedness cone $f>0$, so the derivative vanishes only at $\xi=0$ — and at $\xi=0$ the equation
+$\partial_{\xi}V_{0}=0$ is satisfied for *every* $\mathsf U_{\mathrm{dir}}$. The amplitude is not approximately free; it is
 undetermined, because the condition that would fix it is satisfied identically.
 
 ## The Direction
@@ -106,12 +106,12 @@ $f/A+c-\ln A$, an object in which $A$ appears twice.
 
 **Why the direction is a loop object even where $f$ decides.** The exponential converts a tree difference in $f$ into
 a depth difference only through $A$. Without $A$ there is no depth to compare, because every direction has
-$V_{0}=0$ at $\phi=0$ and no direction has a stationary $\phi$ away from zero. The tree ranks; only the loop chooses.
+$V_{0}=0$ at $\xi=0$ and no direction has a stationary $\xi$ away from zero. The tree ranks; only the loop chooses.
 
 ## The Sixteen Masses
 
 **The definition.** The masses at the minimum are the eigenvalues of the Hessian of $V_{\mathrm{eff}}$ at
-$\phi_{*}\mathsf U_{\mathrm{dir},*}$, and the article's sharpest statement is that these are **not** proportional to the tree $h_{i}$.
+$\xi_{*}\mathsf U_{\mathrm{dir},*}$, and the article's sharpest statement is that these are **not** proportional to the tree $h_{i}$.
 
 **Why not.** At leading log the one-loop logarithm adds $2A$ to every diagonal entry of the scalar Hessian, a common
 shift, and the direction dependence of $c$ adds off-diagonal structure through $\partial^{2}c$. Neither term is in
@@ -149,14 +149,14 @@ missing from it, not about what is there.
 **One loop, leading log, all three.** The three objects are readings of one potential, computed at one loop with the
 logarithm's constant absorbed into $B=Ac$. All three inherit that truncation, and none is more precise than it.
 
-**What the truncation costs.** Set $A\to0$ and the stationary set of $\phi^{4}f(\mathsf U_{\mathrm{dir}})$ is $\phi=0$ with the cone
+**What the truncation costs.** Set $A\to0$ and the stationary set of $\xi^{4}f(\mathsf U_{\mathrm{dir}})$ is $\xi=0$ with the cone
 $f=0$: the amplitude returns zero, the direction no minimiser, the masses sixteen zeroes.
 
 | object | tree level | one loop, leading log | two loops |
 | --- | --- | --- | --- |
-| $\phi_{*}$ | $0$ | $\mu e^{-\frac14-\frac12(f/A+c)}$ | not computed |
+| $\xi_{*}$ | $0$ | $\mu e^{-\frac14-\frac12(f/A+c)}$ | not computed |
 | $\mathsf U_{\mathrm{dir},*}$ | any direction with $f=0$ | the minimiser of $f/A+c-\ln A$ | not computed |
-| $m_{i}^{2}$ | sixteen zeroes | eigenvalues at $\phi_{*}\mathsf U_{\mathrm{dir},*}$ | not computed |
+| $m_{i}^{2}$ | sixteen zeroes | eigenvalues at $\xi_{*}\mathsf U_{\mathrm{dir},*}$ | not computed |
 
 **The sentence the table earns.** The inventory lists one-loop quantities; its precision is the potential's.
 
@@ -176,12 +176,12 @@ $\partial^{2}c$ mixing explicitly, because that is the technical reason the spec
 
 | symbol | meaning |
 | --- | --- |
-| $\phi^{2}$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$, the radial coordinate |
+| $\xi^{2}$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$, the radial coordinate |
 | $f(\mathsf U_{\mathrm{dir}})$ | the quartic shape on the direction |
 | $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient, $(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4\sum_{\imath}m_{F,i}^{4})/64\pi^{2}$ |
 | $c$ | the weighted mean of $\ln k_{i}$ |
 | $h_{15},\ h_{1}$ | the identity's tree Hessian eigenvalues, fifteen and one |
-| $H$ | the tree scalar Hessian at $\phi=1$ |
+| $H$ | the tree scalar Hessian at $\xi=1$ |
 | $D,E,I,P$ | the even split, the one-against-three, the identity, the rank-one directions |
 
 ## Further Reading

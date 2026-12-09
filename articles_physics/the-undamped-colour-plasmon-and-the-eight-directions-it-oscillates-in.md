@@ -57,7 +57,7 @@ first correction and not part of its leading number.
 
 ## The Solutions
 
-**The uniform mode.** $A^a_\mu(t)=A^a_\mu(0)\cos(\omega_pt+\varphi^a)$, with eight independent phases. The phases are
+**The uniform mode.** $A^a_\mu(t)=A^a_\mu(0)\cos(\omega_pt+\theta_{\mathrm{pha}}^a)$, with eight independent phases. The phases are
 independent at this order and the amplitude's direction is fixed; at cubic order the direction precesses, which is the
 colour charge's precession appearing in the field.
 

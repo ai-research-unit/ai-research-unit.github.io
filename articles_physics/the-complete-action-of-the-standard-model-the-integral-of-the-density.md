@@ -61,7 +61,7 @@ The integrand is the compact five-block writing of the density article, reproduc
 $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
-\mathcal L_{1/2}&=-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+\mathcal L_{1/2}&=-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
@@ -70,7 +70,18 @@ $$
 \end{aligned}
 $$
 
-One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields, and
+One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields. It is the curvature of the connection it belongs to,
+$$
+F_{a,\mu\nu}=\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}+g\,f_{abc}A_{b,\mu}A_{c,\nu},
+$$
+with $(A_{a,\mu},g,f_{abc})$ equal to $(G_{a,\mu},g_s,f^{\mathrm{SU}(3)}_{abc})$ in the colour factor,
+$(W_{a,\mu},g,\varepsilon_{abc})$ in the weak factor and $(B_\mu,g_Y,0)$ in the hypercharge factor. The last has no
+commutator term, because $\mathrm U(1)_Y$ is Abelian; the first two have the triple and quartic self-couplings that the
+commutator produces, and those are the vertices that make the colour and weak actions differ from three copies of the
+electromagnetic one. The sign of the commutator term is the convention tied to the sign of $ig$ in $D_\mu$, and nothing
+in this article depends on it, because only $F_{a,\mu\nu}F_{a,\mu\nu}$ and $G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ appear.
+
+The covariant derivative is
 $$
 D_\mu=\partial_\mu+ig_s\sum_aT_aG_{a,\mu}+ig\sum_a\tau_aW_{a,\mu}+ig_YYB_\mu,
 $$

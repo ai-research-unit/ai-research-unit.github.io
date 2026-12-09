@@ -37,7 +37,7 @@ And it does not treat the fermion's second-class structure beyond the one line i
 
 ## The Canonical Momenta
 
-With the density $\mathcal L=-\tfrac14F^{2}-\sum_{\imath}\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\mathrm{spt}(\imath)} - m\bar\psi\psi$ and the metric
+With the density $\mathcal L=-\tfrac14F^{2}-\sum_{\imath}\bar{\tilde{Ξ}}_{\mathrm{sp}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_{\mathrm{sp}})\,\vec e_{\mathrm{spt}(\imath)} - m\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde{Ξ}_{\mathrm{sp}}$ and the metric
 $\delta_{\imath\jmath}$,
 
 $$
@@ -70,8 +70,8 @@ $$
 
 and varying with respect to $A_0$ gives $G=0$.
 
-**The fermion's momenta.** For the Dirac field the density is first order in $\partial_0\psi$, so
-$\Pi_\psi=i\psi^{\dagger}$ — the momentum is not independent of the field. That relation is a primary constraint of
+**The fermion's momenta.** For the Dirac field the density is first order in $\partial_0\tilde{Ξ}_{\mathrm{sp}}$, so
+$\Pi_\tilde{Ξ}_{\mathrm{sp}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$ — the momentum is not independent of the field. That relation is a primary constraint of
 the fermionic sector, and it is second class: it can be solved, and solving it turns the Poisson bracket into the
 Dirac bracket, which is the anticommutator. The article records the structure and leaves the algebra to the
 promotion slot.
@@ -207,7 +207,7 @@ $\mathcal H=\tfrac12(\vec\Pi^{2}+\vec B^{2})-A_0G$, and on the constraint surfac
 the stress tensor of [The Noether Current and the Traceless Stress Tensor](the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html),
 
 $$
-T_{00}=\tfrac12\bigl(\vec E^{2}+\vec B^{2}\bigr)-\sum_{\imath}\bar\psi\,\vec e_{i}\,(\partial_{i}\psi)\,\vec e_{\mathrm{spt}(i)} ,
+T_{00}=\tfrac12\bigl(\vec E^{2}+\vec B^{2}\bigr)-\sum_{\imath}\bar{\tilde{Ξ}}_{\mathrm{sp}}\,\vec e_{i}\,(\partial_{i}\tilde{Ξ}_{\mathrm{sp}})\,\vec e_{\mathrm{spt}(i)} ,
 $$
 
 gives $\mathcal H=T_{00}$ for the Maxwell part once $\Pi_i=E_i$. The identification is not a coincidence of two
@@ -278,7 +278,7 @@ the transverse ones, and the two that do not are the scalar and the longitudinal
 8. The quantum condition. $(\partial_i\Pi_i-j_0)\lvert\text{phys}\rangle=0$.
 9. The Coulomb gauge. $\nabla^{2}A_0=-j_0$; instantaneous potential.
 10. The Hamiltonian. Transverse radiation plus Coulomb energy.
-11. The fermion. $\Pi_\psi=i\psi^{\dagger}$; second class; Dirac bracket gives the anticommutator.
+11. The fermion. $\Pi_\tilde{Ξ}_{\mathrm{sp}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$; second class; Dirac bracket gives the anticommutator.
 12. The gauge fixing. A further choice; not physical.
 13. The energy. $\mathcal H=T_{00}$ on the surface; Maxwell part positive.
 14. The three gauges. Coulomb, Lorenz, axial: all give two.

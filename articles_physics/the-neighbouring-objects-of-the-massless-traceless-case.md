@@ -90,7 +90,7 @@ tuning and is lifted at one loop. It is not this case because the loop does some
 
 **Why the distinction is not academic.** A reader who reads "fifteen massless scalars" as "a symmetry" will
 predict a massless Goldstone multiplet in the low-energy theory and will be wrong: the loop gives all fifteen a
-mass of order $A\phi_{*}^{2}$, and the would-be Goldstones of the broken phase below $M_{\mathrm{VR}}$ are a
+mass of order $A\xi_{*}^{2}$, and the would-be Goldstones of the broken phase below $M_{\mathrm{VR}}$ are a
 different set — six of them, eaten by six connections.
 
 ## Not Neighbours
@@ -184,7 +184,7 @@ The case's neighbours are its four sibling leaves, its broken phase, the constra
 the standard literature: the Coleman–Weinberg model, which shares the mechanism, the Standard Model's Higgs,
 which supplies the comparison number, and the chiral condensate, which shares the structure and not the coupling
 strength. The distinction that organises the list is flat-by-tuning against flat-by-symmetry: this case's fifteen
-are lifted by their own quartics at one loop, and that lifting — $A$, $B$, $\phi_{*}$ and the orbit rule — is the
+are lifted by their own quartics at one loop, and that lifting — $A$, $B$, $\xi_{*}$ and the orbit rule — is the
 category's whole content.
 
 ## Summary of Notation

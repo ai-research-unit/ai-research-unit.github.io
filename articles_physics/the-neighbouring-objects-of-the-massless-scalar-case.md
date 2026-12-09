@@ -64,7 +64,7 @@ because a free theory has no anomaly-driven generation and no direction to choos
 **The force-free case.** $g_{4}=0$: the full potential, the quartics, the Yukawas, and no gauge interaction. It is
 not this case because $A$ loses its gauge term and the direction rule is purely scalar-plus-Yukawa.
 
-**The traceless-Yukawa case.** $y'=0$: the trace row absent, the fermion masses $\phi y\,u_{\mathrm{eig},i}$. It is not this
+**The traceless-Yukawa case.** $y'=0$: the trace row absent, the fermion masses $\xi y\,u_{\mathrm{eig},i}$. It is not this
 case because the fermion sector's trace contribution to $A$ is gone.
 
 **The broken vacuum, below $M_{\mathrm{VR}}$.** $\langle\Xi\rangle=vD$ and a mass spectrum, with $v$ an input. It is
@@ -126,7 +126,7 @@ which is exactly the case's definition.
 
 **Why the distinction is not academic.** A reader who reads "sixteen massless scalars" as "a symmetry" will predict a
 massless Goldstone multiplet in the low-energy theory and will be wrong: the loop gives all sixteen a mass of order
-$\sqrt{A}\,\phi_{*}$, and the would-be Goldstones of the broken phase below $M_{\mathrm{VR}}$ are a different set —
+$\sqrt{A}\,\xi_{*}$, and the would-be Goldstones of the broken phase below $M_{\mathrm{VR}}$ are a different set —
 six of them, eaten by six connections.
 
 **The one naming that survives.** "Radiative symmetry breaking" is the literature's name for the mechanism and it
@@ -142,7 +142,7 @@ structural: no scalar matrix, no flat direction, no sixteen.
 by a symmetry-breaking source, the case's by a loop, and the magnet's order parameter has a tree-level scale.
 
 **The cosmological constant.** Shares "a vacuum energy with no tree value" and nothing else: the case's vacuum energy
-is negative and of order $A\phi_{*}^{4}$, not a fine-tuned small number, and the case makes no claim about its
+is negative and of order $A\xi_{*}^{4}$, not a fine-tuned small number, and the case makes no claim about its
 smallness.
 
 **A technicolour condensate.** Shares "a scalar sector generates a scale by its own dynamics" and differs in the
@@ -155,7 +155,7 @@ line each rather than elaborating: a shared phrase is not a shared mechanism.
 
 **What the case does not answer.** Which direction the one-loop potential selects, and at what scale, is the
 effective-theory article's computation: it requires evaluating $f(\mathsf U_{\mathrm{dir}})$, $A(\mathsf U_{\mathrm{dir}})$ and $B(\mathsf U_{\mathrm{dir}})$ on the
-bounded cone and comparing $A\phi_{*}^{4}$. The case's deletions do not determine the answer, and the article says
+bounded cone and comparing $A\xi_{*}^{4}$. The case's deletions do not determine the answer, and the article says
 so rather than implying a preferred direction.
 
 **Why this is the right open question.** The case's two deletions buy a symmetry the group does not supply — the

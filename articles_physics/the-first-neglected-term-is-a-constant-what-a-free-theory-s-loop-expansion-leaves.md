@@ -20,7 +20,7 @@ number added to the action, and the only way to see that number is to compare tw
 **The answer.**
 
 $$
-\boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\frac{1}{2\pi}\,(\text{constant})+0+\cdots\;}
+\boxed{\;\Gamma[\xi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\xi_{\mathrm{cl}}]+\frac{1}{2\pi}\,(\text{constant})+0+\cdots\;}
 $$
 
 **The four parts.** (1) The corner is the classical limit, $\varepsilon_{\mathrm{cls}}\to0$, and the coordinate it moves is the one the
@@ -39,16 +39,16 @@ difference. Both are stated in [the Regulator article](../articles_physics/the-f
 The loop expansion is a bookkeeping of powers of the loop count, and in a theory with no vertex the bookkeeping stops after
 one line.
 
-**The expansion.** For a field $\phi$ with action $S$, the generating functional is
+**The expansion.** For a field $\xi$ with action $S$, the generating functional is
 
 $$
-Z[J]=\int\mathcal D\phi\;\exp\left(2\pi i\left(S[\phi]+\int J\phi\right)\right).
+Z[J]=\int\mathcal D\xi\;\exp\left(2\pi i\left(S[\xi]+\int J\xi\right)\right).
 $$
 
-Expanding around the saddle $\phi_{\mathrm{cl}}$ and keeping the quadratic term gives
+Expanding around the saddle $\xi_{\mathrm{cl}}$ and keeping the quadratic term gives
 
 $$
-Z[J]=e^{2\pi iS[\phi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+\mathcal O(\text{one loop})\right),
+Z[J]=e^{2\pi iS[\xi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+\mathcal O(\text{one loop})\right),
 $$
 
 where $K$ is the second variation of the action at the saddle. The determinant is the one-loop term; the
@@ -59,7 +59,7 @@ vertex, the next order a sum over two, and the expansion is asymptotic. In this 
 every bracket beyond the determinant is the empty sum:
 
 $$
-Z[J]=e^{2\pi iS[\phi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+0+0+\cdots\right).
+Z[J]=e^{2\pi iS[\xi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+0+0+\cdots\right).
 $$
 
 The series does not fail to converge. It terminates, at the second term, for want of objects to sum.
@@ -150,12 +150,12 @@ corner's only contribution is the last link, and that link is a constant.
 The effective action is the natural home of the loop expansion, and in this layer it is the classical action plus a
 constant.
 
-**The definition.** The effective action $\Gamma[\phi_{\mathrm{cl}}]$ is the Legendre transform of the generating
+**The definition.** The effective action $\Gamma[\xi_{\mathrm{cl}}]$ is the Legendre transform of the generating
 functional; its derivative gives the one-particle-irreducible vertices. In an interacting theory it is the sum of all
 one-particle-irreducible diagrams. In this layer there are no such diagrams beyond the determinant, so
 
 $$
-\Gamma[\phi_{\mathrm{cl}}]=S[\phi_{\mathrm{cl}}]+\frac{1}{4\pi}\mathrm{Tr}\ln K.
+\Gamma[\xi_{\mathrm{cl}}]=S[\xi_{\mathrm{cl}}]+\frac{1}{4\pi}\mathrm{Tr}\ln K.
 $$
 
 **The comparison with the display.** The display's effective action begins with the classical action, continues with
@@ -179,9 +179,9 @@ the exact sense in which the corner is invisible in the layer and visible in the
 The corner's order-zero object is a solution, and in a Gaussian theory the solution is not an approximation to
 anything.
 
-**What the exponent exponentiates.** The exponential in the formula above carries $S[\phi_{\mathrm{cl}}]$, so the
+**What the exponent exponentiates.** The exponential in the formula above carries $S[\xi_{\mathrm{cl}}]$, so the
 classical solution is the argument of the phase and not the first term of a series. With a source the solution is
-$K\phi=J$, and the action on it is $-\tfrac12\int J K^{-1}J$: quadratic in the source, which is the algebraic reason
+$K\xi=J$, and the action on it is $-\tfrac12\int J K^{-1}J$: quadratic in the source, which is the algebraic reason
 the saddle is exact. A quadratic exponent is a Gaussian, and a Gaussian's saddle-point formula *is* the integral. A
 theory with a vertex breaks the statement at both ends at once, because there the saddle is only the first term of
 one series and the determinant only the first term of another.
@@ -253,7 +253,7 @@ and the number is a zero.
 | $L$ | the plate separation in the Casimir comparison |
 | $\frac{1}{2\pi}$ | the quantum of action, the corner's coordinate |
 | $K$ | the fluctuation operator, field-independent here |
-| $S_{\mathrm{cl}}[J]$ | the classical action on the solution of $K\phi=J$ |
+| $S_{\mathrm{cl}}[J]$ | the classical action on the solution of $K\xi=J$ |
 | $Z[J]$ | the generating functional, a Gaussian in $J$ |
 
 ## Further Reading

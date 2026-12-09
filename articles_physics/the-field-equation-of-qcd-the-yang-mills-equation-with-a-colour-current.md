@@ -180,7 +180,7 @@ neither exchange is zero.
 The timelike component is a constraint, and the constraint has a solution that is worth writing because it is the
 non-abelian analogue of Coulomb's law and it is *not* Coulomb's law.
 
-**The abelian solution.** $\nabla\cdot\vec E=\rho$ gives $\vec E=\nabla\phi$ with $\nabla^2\phi=\rho$, so the field of
+**The abelian solution.** $\nabla\cdot\vec E=\rho$ gives $\vec E=\nabla\xi_{\mathrm{pot}}$ with $\nabla^2\xi_{\mathrm{pot}}=\rho$, so the field of
 a point charge falls as $1/r^2$ and the potential as $1/r$.
 
 **The non-abelian statement.** $\sum_iD_iG_{a,0i}=g_sj_{a,0}$ with $D_i$ containing $g_sf_{abc}G_{b,i}$. The

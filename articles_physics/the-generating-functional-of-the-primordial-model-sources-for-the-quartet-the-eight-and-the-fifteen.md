@@ -52,15 +52,15 @@ which is the form the effective action is convex in. The source term is $\langle
 
 ## What a Source Probes, and What No Source Probes
 
-**The three responses, one per derivative.** The functional carries the sources in $\theta_{\mathrm{src}}=2\pi\langle \tilde J,\phi\rangle$, so its derivatives are the correlators:
+**The three responses, one per derivative.** The functional carries the sources in $\theta_{\mathrm{src}}=2\pi\langle \tilde J,\xi\rangle$, so its derivatives are the correlators:
 
 $$
-\frac{\delta\ln Z}{\delta \tilde J}=2\pi\langle\phi\rangle_{\tilde J},
+\frac{\delta\ln Z}{\delta \tilde J}=2\pi\langle\xi\rangle_{\tilde J},
 \qquad
 \frac{\delta^{2}\ln Z}{\delta \tilde J\,\delta \tilde J}
-=\Bigl(2\pi\Bigr)^{2}\Bigl[\langle\phi\phi\rangle-\langle\phi\rangle\langle\phi\rangle\Bigr],
+=\Bigl(2\pi\Bigr)^{2}\Bigl[\langle\xi\xi\rangle-\langle\xi\rangle\langle\xi\rangle\Bigr],
 \qquad
-\frac{\delta\Gamma}{\delta\langle\phi\rangle}=-\tilde J .
+\frac{\delta\Gamma}{\delta\langle\xi\rangle}=-\tilde J .
 $$
 
 The first line is the one-point function, the second the connected two-point function, and the third the Legendre pair's defining relation. Nothing else is available: a source is a linear probe, and every statement it makes is a derivative at $\tilde J=0$ of one of these three.

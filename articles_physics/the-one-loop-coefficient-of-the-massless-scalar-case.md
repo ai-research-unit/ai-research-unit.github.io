@@ -67,7 +67,7 @@ A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\mat
 -4\sum_{\imath=1}^{4}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{4}\Bigr),
 $$
 
-with $H$ the Hessian of $V_{0}$ in canonical components divided by $\phi^{2}$, $w_{a}$ the weights of
+with $H$ the Hessian of $V_{0}$ in canonical components divided by $\xi^{2}$, $w_{a}$ the weights of
 $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$, and $u_{\mathrm{eig},i}$ the eigenvalues of $\mathsf U_{\mathrm{dir}}$.
 
 **The scalar piece at the four directions.** Computed from $V_{0}$ in the sixteen canonical components, exactly,
@@ -117,10 +117,10 @@ $$
 A=\frac{36\lambda_{1}^{2}}{64\pi^{2}}=\frac{9\lambda_{1}^{2}}{16\pi^{2}}=0.0570\,\lambda_{1}^{2}.
 $$
 
-**The normalisation, stated once.** $\phi^{2}=\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+\tfrac14 s^{2}$
+**The normalisation, stated once.** $\xi^{2}=\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+\tfrac14 s^{2}$
 in this article, so $0.0570$ is already in the $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ chart and may be quoted as it
 stands. A number computed in the generator normalisation $\operatorname{tr}T^{2}=\tfrac12$ with
-$\phi_{\mathrm{gen}}=\sqrt2\,\phi$ would need multiplying by four; the factor four is that conversion and nothing
+$\xi_{\mathrm{gen}}=\sqrt2\,\xi$ would need multiplying by four; the factor four is that conversion and nothing
 else. A reader who multiplies $0.0570$ by four has applied the conversion twice.
 
 **Keeping $\lambda_{2}$.** The corpus's number is the $\lambda_{2}=0$ slice of
@@ -141,7 +141,7 @@ is the parent's exactly — which is what makes the case's central computation a
 the quartics run, the scale is produced, and no mass parameter was ever there.
 
 **The scalar anomalous dimension.** Also the parent's at one loop; it enters the wave-function renormalisation
-and hence the relation between the bare and renormalised $\phi$, and it does not change the sign or the size of
+and hence the relation between the bare and renormalised $\xi$, and it does not change the sign or the size of
 $A$.
 
 ## The Mass Coefficients Do Not Run at the Origin
@@ -152,7 +152,7 @@ and the sixteen stay massless there at every scale.
 
 **What that is not.** It is not a statement that masses are never generated. It is a statement that they are not
 generated *at the symmetric point*: the curvature that appears at a nonzero background is the second derivative
-of the effective potential and is $\phi$-dependent, and it is that curvature — not a running coefficient — that
+of the effective potential and is $\xi$-dependent, and it is that curvature — not a running coefficient — that
 the case calls a mass. The two phrases "a running coefficient" and "a mass" are kept apart everywhere in the
 category.
 
@@ -161,7 +161,7 @@ category.
 - It is not a new gauge coefficient. The case adds nothing to $b_{0}=\tfrac{34}{3}$, and an article that quoted a
   different number would have changed $N_{f}$ or $T_{S}$.
 - It is not the identity value. $0.0570\lambda_{1}^{2}$ is one entry of $A(\mathsf U_{\mathrm{dir}})$, not $A$ itself.
-- It is not a mass. Its dimensions are those of a quartic coupling squared; the masses are $\phi^{2}h_{i}$.
+- It is not a mass. Its dimensions are those of a quartic coupling squared; the masses are $\xi^{2}h_{i}$.
 - It is not the broken-phase $D$-vacuum coefficient. That computation uses $v^{2}=\mu_{\Xi}/(14\lambda_{1}+24\lambda_{2})$,
   $\lambda_{5}=-\lambda_{1}$ and $\mu_{s}\neq0$, and none of those three ingredients exists here.
 

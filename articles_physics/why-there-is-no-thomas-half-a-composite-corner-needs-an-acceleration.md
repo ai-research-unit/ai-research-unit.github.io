@@ -79,16 +79,16 @@ $$
 
 and the composition is symmetric in the two. The order does not matter, and there is no rotation.
 
-**Non-collinear boosts.** Two boosts of rapidities $\theta_1,\theta_2$ whose directions meet at an angle $\phi$
+**Non-collinear boosts.** Two boosts of rapidities $\theta_1,\theta_2$ whose directions meet at an angle $\theta_{\mathrm{sep}}$
 compose to a boost plus a rotation about the axis $\vec u_{n,1}\times\vec u_{n,2}$: the axis is perpendicular to both boost
 directions, so the rotation is a rotation of the spatial frame and not a further boost. The angle is zero if and only
-if $\phi=0$ or $\theta_1=0$ or $\theta_2=0$; a collinear pair and a single boost are the two ways to have no
+if $\theta_{\mathrm{sep}}=0$ or $\theta_1=0$ or $\theta_2=0$; a collinear pair and a single boost are the two ways to have no
 rotation.
 
 For small rapidities the angle has the closed form
 
 $$
-\Omega\approx\tfrac12\,\theta_1\theta_2\sin\phi ,
+\Omega\approx\tfrac12\,\theta_1\theta_2\sin\theta_{\mathrm{sep}} ,
 $$
 
 which is the composite corner's $\tfrac12$ at leading order in the rapidities. The general angle has no polynomial
@@ -105,7 +105,7 @@ exactly. The composite degenerates to the intersection.
 
 The density is where the acceleration's absence is decided, and it is decided by the absence of a force term.
 
-**The rows.** The free density has no row that couples a carrier to a background: no $e\left(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)}\right) A_\mu$,
+**The rows.** The free density has no row that couples a carrier to a background: no $e\left(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)}\right) A_\mu$,
 no Yukawa, no quartic. The Euler–Lagrange equation for a carrier is therefore the free equation, and its solution is
 a straight line.
 
@@ -168,8 +168,8 @@ velocity has turned into. The turn is supplied by an acceleration, so the second
 $\dot K\propto a$. The commutator is then $[K,\dot K]$, and it is a rotation about $\vec u_v\times\mathbf a$.
 With no force there is no acceleration, $\dot K=0$, the commutator vanishes, and the BCH series is $A+B$ exactly.
 
-**The size.** For two small boosts of rapidities $\theta_1,\theta_2$ at angle $\phi$ the rotation angle is
-$\Omega\approx\tfrac12\theta_1\theta_2\sin\phi$. At $\theta_1=\theta_2=0.1$ and $\phi=\pi/2$ this is
+**The size.** For two small boosts of rapidities $\theta_1,\theta_2$ at angle $\theta_{\mathrm{sep}}$ the rotation angle is
+$\Omega\approx\tfrac12\theta_1\theta_2\sin\theta_{\mathrm{sep}}$. At $\theta_1=\theta_2=0.1$ and $\theta_{\mathrm{sep}}=\pi/2$ this is
 $\Omega=5.0\times10^{-3}=0.29°$. The layer's value is zero, and the gap is the whole content of the missing
 half.
 
@@ -187,7 +187,7 @@ layer's count is four on four for that reason and not for a reason of taste.
 
 1. The commutator. $[K_i,K_j]=-i\epsilon_{ijk}J_k$, so two non-collinear boosts close onto a rotation.
 2. The Thomas rate. $\Omega=\tfrac12\mathbf a\times\mathbf v=0$ when $\mathbf a=0$.
-3. The small-rapidity rotation. $\Omega\approx\tfrac12\theta_1\theta_2\sin\phi$, zero when either rapidity is zero.
+3. The small-rapidity rotation. $\Omega\approx\tfrac12\theta_1\theta_2\sin\theta_{\mathrm{sep}}$, zero when either rapidity is zero.
 4. The collinear case. Two boosts along one direction commute exactly; the composition is symmetric.
 5. The counts. $7-6=1$, $5-4=1$, $6-5=1$, $4-4=0$.
 6. The coefficient. The $\tfrac12$ is the BCH second-order coefficient, and $\tfrac12\times0=0$.

@@ -59,9 +59,9 @@ $$
 \mathcal L_{\mathrm{em}}=\mathcal L_{\mathrm{free}}+\mathcal L_{\mathrm{int}},
 \qquad
 \mathcal L_{\mathrm{free}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}
--\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(\partial_{\mu}\psi)\,\vec e_{\mathrm{spt}(\mu)} - m\bar\psi\psi ,
+-\sum_{\mu}\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)} - m\bar{\tilde{Ξ}}\tilde{Ξ} ,
 \qquad
-\mathcal L_{\mathrm{int}}=-ϙi\bar\psi\,\vec e_{\mu}\,A_\mu Q\psi\,\vec e_{\mathrm{spt}(\mu)} .
+\mathcal L_{\mathrm{int}}=-ϙi\bar{\tilde{Ξ}}\,\vec e_{\mu}\,A_\mu Q\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)} .
 $$
 
 The split is the truncation's: the fields slot kept dimension four, so the quadratic part is the two kinetic terms and
@@ -159,7 +159,7 @@ factor's partner.
 **What the vertex predicts at tree.** The vertex is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and nothing else: there is no
 $S_{\mu\nu}q_\nu$ term, so the tree-level magnetic moment is the Dirac one, $g=2$. A form factor
 $F_2(q^{2})$ would be a second structure, and at dimension four the list has none: the Pauli term
-$\bar\psiS_{\mu\nu}F_{\mu\nu}\psi$ is dimension five, with a coefficient of inverse mass, and
+$\bar{\tilde{Ξ}}S_{\mu\nu}F_{\mu\nu}\tilde{Ξ}$ is dimension five, with a coefficient of inverse mass, and
 [The Census Rule](the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list.html) puts it in the
 tower. The one-loop correction generates it anyway, $F_2(0)=\alpha/2\pi$, so
 $g-2=\alpha/\pi=0.0023193$; that number is not in this table, and

@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\text{two runnings, one scale: }b_{0}=\tfrac{34}{3}\text{ runs }\alpha_{4}\text{ and changes nothing else; the quartics run }A\text{, and }A\text{ converts dimensionless couplings into }\phi_{*};\ \text{there is no input scale to convert.}\;}
+\boxed{\;\text{two runnings, one scale: }b_{0}=\tfrac{34}{3}\text{ runs }\alpha_{4}\text{ and changes nothing else; the quartics run }A\text{, and }A\text{ converts dimensionless couplings into }\xi_{*};\ \text{there is no input scale to convert.}\;}
 $$
 
 **The three statements.** First, the gauge coefficient does what it does in the parent: it makes $\alpha_{4}$ fall,
@@ -38,7 +38,7 @@ is *for*, without repeating either computation.
 **The classical statement.** The potential is homogeneous of degree four,
 $V_{0}(\kappa\Xi)=\kappa^{4}V_{0}(\Xi)$, and the kinetic term is homogeneous of degree two in the derivative and
 the field together. So the classical action has no dimensionful coupling at all, and a classical solution comes in
-a one-parameter family with a free amplitude: $\phi\mathsf U_{\mathrm{dir}}$ is a solution for every $\phi$ whenever $\mathsf U_{\mathrm{dir}}$ is a
+a one-parameter family with a free amplitude: $\xi\mathsf U_{\mathrm{dir}}$ is a solution for every $\xi$ whenever $\mathsf U_{\mathrm{dir}}$ is a
 stationary direction.
 
 **The inventory of dimensionful objects.** There are exactly three candidates in the parent: $\mu_{\Xi}$, $\mu_{s}$
@@ -69,23 +69,23 @@ The identity behind it is that the running coupling depends on $\mu$ only throug
 $\mu$ can be absorbed into a change of $\Lambda$. Nothing in the argument refers to a mass; the scale appears
 because the theory's only dimensionful bookkeeping object, $\mu$, cannot drop out of a running coupling.
 
-**The case's version.** With the one-loop potential $V_{\mathrm{eff}}=\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$, the
+**The case's version.** With the one-loop potential $V_{\mathrm{eff}}=\xi^{4}[f+A\ln(\xi^{2}/\mu^{2})+B]$, the
 stationary point is
 
 $$
-\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,
+\ln\frac{\xi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,
 \qquad
-\phi_{*}^{4}=\mu^{4}\exp\Bigl(-1-2\Bigl(\frac{f}{A}+c\Bigr)\Bigr),
+\xi_{*}^{4}=\mu^{4}\exp\Bigl(-1-2\Bigl(\frac{f}{A}+c\Bigr)\Bigr),
 \qquad
-V_{\mathrm{eff}}(\phi_{*})=-\frac{A}{2}\phi_{*}^{4},
+V_{\mathrm{eff}}(\xi_{*})=-\frac{A}{2}\xi_{*}^{4},
 $$
 
 with $B=Ac$. The coefficient $A$ plays the rôle $b_{0}$ plays in QCD: it is the denominator of the exponent, and
 it is itself a sum of couplings over $64\pi^{2}$.
 
-**The check.** $\partial_{\phi}V_{\mathrm{eff}}=\phi^{3}[4(f+A\ln)+2A]=0$ gives the displayed logarithm, and the
-second derivative at the point is $8A\phi_{*}^{2}>0$ for $A>0$. So the stationary point is a minimum, its depth is
-$-\tfrac12A\phi_{*}^{4}<0$, and the vacuum has been lowered below the symmetric point by a loop effect — the case's
+**The check.** $\partial_{\xi}V_{\mathrm{eff}}=\xi^{3}[4(f+A\ln)+2A]=0$ gives the displayed logarithm, and the
+second derivative at the point is $8A\xi_{*}^{2}>0$ for $A>0$. So the stationary point is a minimum, its depth is
+$-\tfrac12A\xi_{*}^{4}<0$, and the vacuum has been lowered below the symmetric point by a loop effect — the case's
 version of "the loop generated the vacuum", not "the loop corrected it".
 
 **The exponent's two parts.** $f/A$ is a ratio of a quartic to a coupling-squared, of order $1/\lambda$; $c$ is a
@@ -93,9 +93,9 @@ weighted mean of $\ln k_{i}$, of order the logarithm of a coupling. So the expon
 carries a logarithmic correction from $c$ — which is why dropping $c$ is a stated approximation and not a
 simplification. The article never writes $e^{-f/A}$ without saying that it has dropped $c$.
 
-**Why the exponent is a fourth power.** $\phi_{*}^{4}$, not $\phi_{*}$, because the potential is quartic: the
-one-loop logarithm's coefficient carries dimensions of $\phi^{4}$, and the stationary condition is homogeneous of
-degree four. A reader who quotes $\phi_{*}\propto\mu e^{-f/(4A)}$ has taken a fourth root of the displayed formula
+**Why the exponent is a fourth power.** $\xi_{*}^{4}$, not $\xi_{*}$, because the potential is quartic: the
+one-loop logarithm's coefficient carries dimensions of $\xi^{4}$, and the stationary condition is homogeneous of
+degree four. A reader who quotes $\xi_{*}\propto\mu e^{-f/(4A)}$ has taken a fourth root of the displayed formula
 and must remember the $-1$ and the $-2c$ in the exponent.
 
 ## The Running Face
@@ -113,10 +113,10 @@ coefficient did not.
 **The quartic running.** The four $\beta_{\lambda_{i}}$ are the parent's, and their one-loop form is a sum of
 squares of quartics and Yukawas minus the gauge contribution. Their sum at a direction is what $A(\mathsf U_{\mathrm{dir}})$
 measures, so the running of the quartics and the coefficient of the potential are the same object read at fixed
-$\phi$ and at fixed $\mu$.
+$\xi$ and at fixed $\mu$.
 
-**The two faces of one logarithm.** $\ln(\phi^{2}/\mu^{2})$ is read two ways: at fixed $\phi$ as $\mu$ varies, it
-is the running that makes the coupling a function of scale; at fixed $\mu$ as $\phi$ varies, it is the potential
+**The two faces of one logarithm.** $\ln(\xi^{2}/\mu^{2})$ is read two ways: at fixed $\xi$ as $\mu$ varies, it
+is the running that makes the coupling a function of scale; at fixed $\mu$ as $\xi$ varies, it is the potential
 that makes the amplitude a function of coupling. The case's central sentence is that these are one logarithm, and
 therefore that the running and the vacuum are one computation.
 
@@ -127,7 +127,7 @@ exponential of the couplings, and the couplings are inputs. The case predicts a 
 ## The Size of the Effect
 
 **The exponent's order of magnitude.** With $A$ of order $10^{-2}$ and $f$ of order $10^{-1}$ to $1$, $f/A$ is of
-order $10$ to $10^{2}$, so $\phi_{*}/\mu$ is between $e^{-3}$ and $e^{-25}$. The hierarchy is large for small
+order $10$ to $10^{2}$, so $\xi_{*}/\mu$ is between $e^{-3}$ and $e^{-25}$. The hierarchy is large for small
 quartics and modest for larger ones, and the case quotes no number because the number is the couplings'.
 
 **The comparison with QCD.** QCD's $\Lambda=\mu\exp(-8\pi^{2}/b_{0}g^{2})$ is an exponential in $1/\alpha$; this
@@ -147,27 +147,27 @@ article refuses that name explicitly, and this article does not use it.
 
 ## Dimensional Transmutation, Step by Step
 
-**Step one: the classical flatness.** $V_{0}$ is homogeneous of degree four, so $\phi=0$ is stationary for every
+**Step one: the classical flatness.** $V_{0}$ is homogeneous of degree four, so $\xi=0$ is stationary for every
 $\mathsf U_{\mathrm{dir}}$ and every amplitude is degenerate. There is no classical scale.
 
-**Step two: the loop's logarithm.** The one-loop potential adds $\phi^{4}A\ln(\phi^{2}/\mu^{2})$, which breaks the
-degeneracy in $\phi$: the logarithm is not homogeneous, because $\mu$ is in it.
+**Step two: the loop's logarithm.** The one-loop potential adds $\xi^{4}A\ln(\xi^{2}/\mu^{2})$, which breaks the
+degeneracy in $\xi$: the logarithm is not homogeneous, because $\mu$ is in it.
 
-**Step three: the stationary point.** $\partial_{\phi}V_{\mathrm{eff}}=0$ gives
-$\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$. The amplitude is now fixed *relative to $\mu$*, i.e. the classical
+**Step three: the stationary point.** $\partial_{\xi}V_{\mathrm{eff}}=0$ gives
+$\ln(\xi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$. The amplitude is now fixed *relative to $\mu$*, i.e. the classical
 degeneracy is broken by the regulator's scale.
 
 **Step four: the trade.** The dependence on $\mu$ is unphysical, so it must cancel against the $\mu$ dependence of
-the couplings. That cancellation is the renormalisation-group invariance of $\phi_{*}$, and it is what makes
-$\phi_{*}$ a physical scale rather than a bookkeeping artefact.
+the couplings. That cancellation is the renormalisation-group invariance of $\xi_{*}$, and it is what makes
+$\xi_{*}$ a physical scale rather than a bookkeeping artefact.
 
-**Step five: the direction.** At fixed $\phi_{*}$ the depth is $-\tfrac{A}{2}\phi_{*}^{4}$, so the direction is
-chosen by maximising $A\phi_{*}^{4}$, i.e. by the rule of the effective-theory article. The scale and the shape are
+**Step five: the direction.** At fixed $\xi_{*}$ the depth is $-\tfrac{A}{2}\xi_{*}^{4}$, so the direction is
+chosen by maximising $A\xi_{*}^{4}$, i.e. by the rule of the effective-theory article. The scale and the shape are
 chosen by the same coefficient at the same order, which is why the case cannot separate them.
 
-**Step six: the spectrum.** Every mass is a curvature of $V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir},*}$: gauge
-$g_{4}\phi_{*}$, fermion $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$, scalar
-$\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$. So every mass in the phase is a multiple of the one transmuted scale, and
+**Step six: the spectrum.** Every mass is a curvature of $V_{\mathrm{eff}}$ at $\xi_{*}\mathsf U_{\mathrm{dir},*}$: gauge
+$g_{4}\xi_{*}$, fermion $\xi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$, scalar
+$\sqrt{h_{i}^{\mathrm{eff}}}\,\xi_{*}$. So every mass in the phase is a multiple of the one transmuted scale, and
 the ratios are the coefficients'.
 
 **The summary of the six steps.** No input scale; a logarithm; a stationary point; a trade of $\mu$ for the
@@ -177,7 +177,7 @@ effective-theory article is the category's centre.
 
 ## The Two Things the Coefficient Is Not
 
-**It is not a mass.** $A$ has dimensions of a coupling squared; a mass is $\sqrt{h}\phi_{*}$. The distinction
+**It is not a mass.** $A$ has dimensions of a coupling squared; a mass is $\sqrt{h}\xi_{*}$. The distinction
 matters because $A$ appears in the exponent that produces the mass, and a reader who treats $A$ as a mass term
 will mis-scale every formula by $16\pi^{2}$.
 
@@ -196,12 +196,12 @@ a $\mu_{\Xi}$ this case does not have.
 
 1. Three dimensionful candidates in the parent — $\mu_{\Xi}$, $\mu_{s}$, $\mu$ — and the case sets the first two to
    zero.
-2. $V_{0}$ is homogeneous of degree four; $\phi\mathsf U_{\mathrm{dir}}$ is a solution for every $\phi$ when $\mathsf U_{\mathrm{dir}}$ is stationary.
-3. $\partial_{\phi}V_{\mathrm{eff}}=0$ gives $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, and the second derivative
-   is $8A\phi_{*}^{2}>0$ for $A>0$.
-4. $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$; a reader who quotes $e^{-f/(4A)}$ has dropped the $-1$ and the $-2c$.
+2. $V_{0}$ is homogeneous of degree four; $\xi\mathsf U_{\mathrm{dir}}$ is a solution for every $\xi$ when $\mathsf U_{\mathrm{dir}}$ is stationary.
+3. $\partial_{\xi}V_{\mathrm{eff}}=0$ gives $\ln(\xi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, and the second derivative
+   is $8A\xi_{*}^{2}>0$ for $A>0$.
+4. $\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$; a reader who quotes $e^{-f/(4A)}$ has dropped the $-1$ and the $-2c$.
 5. $b_{0}=\tfrac{34}{3}$ is the parent's and the quartic betas are the parent's.
-6. Every mass in the phase is a curvature of $V_{\mathrm{eff}}$ times $\phi_{*}$.
+6. Every mass in the phase is a curvature of $V_{\mathrm{eff}}$ times $\xi_{*}$.
 7. $A$ is not a mass and not a prediction.
 
 ## Five-Sentence Summary
@@ -209,8 +209,8 @@ a $\mu_{\Xi}$ this case does not have.
 1. The case has no dimensionful parameter: $\mu_{\Xi}=\mu_{s}=0$ and $\mu$ is a regulator's bookkeeping, so every
    scale must come from the loop.
 2. The quartic coefficient $A$ is the denominator of the transmutation exponent,
-   $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, and $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$.
-3. The stationary point is a minimum with depth $-\tfrac12A\phi_{*}^{4}$ when $A>0$, so the loop generated the
+   $\ln(\xi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, and $\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$.
+3. The stationary point is a minimum with depth $-\tfrac12A\xi_{*}^{4}$ when $A>0$, so the loop generated the
    vacuum rather than corrected it.
 4. The gauge running $b_{0}=\tfrac{34}{3}$ is the parent's and buys nine e-folds; the quartic running buys the
    scale, and the two runnings are one logarithm read two ways.
@@ -228,7 +228,7 @@ mass in the phase is a curvature of the one-loop potential times the scale so ma
 | --- | --- |
 | $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient, $(\operatorname{tr}H^{2}+3g_{4}^{4}\sum w^{2}-4\sum m_{F}^{4})/64\pi^{2}$ |
 | $c(\mathsf U_{\mathrm{dir}})$ | $B/A$, the weighted mean of $\ln k_{i}$ |
-| $\phi_{*}$ | the generated amplitude, $v$ |
+| $\xi_{*}$ | the generated amplitude, $v$ |
 | $\mu$ | the renormalisation scale, not a physical input |
 
 ## Further Reading

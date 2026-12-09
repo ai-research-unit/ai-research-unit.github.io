@@ -73,13 +73,13 @@ Dirac is the spin-1/2 leaf. Its density is
 
 $$
 \mathcal L_{\mathrm{Dirac}}
-=-\sum_{\mu}\bar\psi_e\,\vec e_{\mu}\,(\partial_{\mu}\psi_e)\,\vec e_{\mathrm{spt}(\mu)} - m_e\bar\psi_e\psi_e .
+=-\sum_{\mu}\bar{\tilde{Ξ}}_e\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_e)\,\vec e_{\mathrm{spt}(\mu)} - m_e\bar{\tilde{Ξ}}_e\tilde{Ξ}_e .
 $$
 
 Its equation is
 
 $$
-(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_e)\psi_e=0,
+(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_e)\tilde{Ξ}_e=0,
 $$
 
 with the chiral split at $m_e=0$. Its propagator is $i/(\mathbf{g}_\mu p_\mu-m_e+i\epsilon)$. Its ledger is two rows (the kinetic
@@ -149,7 +149,7 @@ The chain is the case tree's spine, and the four leaves are its floor.
 |---|---|---|---|---|---|
 | Maxwell | $-\tfrac14F^2$ | $\partial_\mu F_{\mu\nu}=0$ | transverse $/k^2$ | 1 | 0 |
 | Proca | $-\tfrac12W^2+M_W^2W^2$ | $\partial_\mu F_{\mu\nu}+M_W^2W_\nu=0$ | transverse $/(k^2-M_W^2)$ | 2 | 1 |
-| Dirac | $\bar\psi(\mathbf{D}_{\partial}-m)\psi$ | $(\mathbf{D}_{\partial}-m)\psi=0$ | $i/(\mathbf{g}_\mu p_\mu-m)$ | 2 | 1 |
+| Dirac | $\bar{\tilde{Ξ}}(\mathbf{D}_{\partial}-m)\tilde{Ξ}$ | $(\mathbf{D}_{\partial}-m)\tilde{Ξ}=0$ | $i/(\mathbf{g}_\mu p_\mu-m)$ | 2 | 1 |
 | Klein–Gordon | $\tfrac12(\partial h)^2-\tfrac12m_h^2h^2$ | $(\Box-m_h^2)h=0$ | $i/(k^2-m_h^2)$ | 2 | 1 |
 
 The ledger is the case tree's floor. Every leaf has zero vertices; only Maxwell has zero parameters.

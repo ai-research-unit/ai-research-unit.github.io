@@ -114,7 +114,7 @@ simply not in the answer.
 connections" needs a fifteen with a mass above the two-connection threshold. In the case the fifteen has no
 mass, so the process has no threshold to be above: the two-body decay of a massless particle into two massless
 particles is kinematically forbidden, and it is forbidden at every order at which the fifteen stays massless.
-At one loop the fifteen acquires a mass $h_{i}\phi_{*}^{2}$, and the decay channel opens — which is why the
+At one loop the fifteen acquires a mass $h_{i}\xi_{*}^{2}$, and the decay channel opens — which is why the
 case's "absent" processes are absent *at the symmetric point* and are present in the broken phase, a statement
 that belongs to the restructuring and not to this shelf.
 
@@ -126,19 +126,19 @@ by the cross-section article when it counts the channels that survive.
 
 **What comes back.** Every process made absent by the deletion comes back at one loop, with a coefficient that
 is a product of quartic couplings and a logarithm. The reason is structural: the loop's internal lines are
-fifteen, whose mass at a displaced background is $h_{i}\phi^{2}$, so a diagram with two quartic vertices and
+fifteen, whose mass at a displaced background is $h_{i}\xi^{2}$, so a diagram with two quartic vertices and
 one internal fifteen reproduces the topology of the deleted mass insertion with $\mu_{\Xi}$ replaced by
-$h_{i}\phi^{2}$.
+$h_{i}\xi^{2}$.
 
 **The size.** The replacement is the case's whole quantitative content. A parent amplitude proportional to
-$\mu_{\Xi}$ becomes a case amplitude proportional to $\lambda\phi^{2}/16\pi^{2}$ times a logarithm; with
-$\lambda\sim10^{-2}$ and $\phi_{*}$ near $\mu$ the return is two to three orders of magnitude below the parent's
+$\mu_{\Xi}$ becomes a case amplitude proportional to $\lambda\xi^{2}/16\pi^{2}$ times a logarithm; with
+$\lambda\sim10^{-2}$ and $\xi_{*}$ near $\mu$ the return is two to three orders of magnitude below the parent's
 term at the same nominal scale. So "absent" and "small" are not in conflict: the term is absent from the
 Lagrangian and its replacement is loop-suppressed, and the two statements are made at different orders.
 
 **The shape.** The return carries the logarithm of the ratio of the fifteen's mass to the renormalisation
-scale, $\ln(h_{i}\phi^{2}/\mu^{2})$, so it is not a constant: it grows with $\phi$ and it changes sign at
-$\phi^{2}=\mu^{2}/h_{i}$. A reader who wants a number should take the coefficient from the effective-theory
+scale, $\ln(h_{i}\xi^{2}/\mu^{2})$, so it is not a constant: it grows with $\xi$ and it changes sign at
+$\xi^{2}=\mu^{2}/h_{i}$. A reader who wants a number should take the coefficient from the effective-theory
 article, which is the same logarithm organised by direction, and not from a fixed-order computation at a single
 scale.
 

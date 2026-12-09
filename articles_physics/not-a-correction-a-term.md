@@ -114,7 +114,7 @@ all."
 potential and the masses, of the form
 
 $$
-T^{\mu}_{\ \ \mu}=4V-\sum_{\phi}\phi\frac{\partial V}{\partial\phi}+\text{mass terms}.
+T^{\mu}_{\ \ \mu}=4V-\sum_{\xi}\xi\frac{\partial V}{\partial\xi}+\text{mass terms}.
 $$
 
 Its *form* holds term by term: whatever the mass matrix, the trace is the potential's departure from scale invariance plus

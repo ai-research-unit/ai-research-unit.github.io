@@ -154,7 +154,7 @@ $$
 =\bigl(4\pi^{2}\nu_m^{2}+\varpi_{\mathrm{cpl}}N\bigr)\tilde\Xi_{0},
 $$
 
-so that the coefficient in the mass's place has become $4\pi^{2}\nu_m^{2}+\varpi_{\mathrm{cpl}}N$ — **a constant made into a function of the density the mode itself contributes.** The interaction is not a potential energy between particles; there are no particles here, there is one field. It is the statement that **a denser field is a heavier field**, and a reader who has only met the quartic as a $\lambda\phi^{4}$ vertex has not been told what it does to the propagation.
+so that the coefficient in the mass's place has become $4\pi^{2}\nu_m^{2}+\varpi_{\mathrm{cpl}}N$ — **a constant made into a function of the density the mode itself contributes.** The interaction is not a potential energy between particles; there are no particles here, there is one field. It is the statement that **a denser field is a heavier field**, and a reader who has only met the quartic as a $\lambda\xi^{4}$ vertex has not been told what it does to the propagation.
 
 **The sign of the coupling is a stability statement that needs no quantisation.** For $\varpi_{\mathrm{cpl}}>0$ the shift is positive and a denser wave is stiffer. For $\varpi_{\mathrm{cpl}}<0$ the coefficient goes negative once
 

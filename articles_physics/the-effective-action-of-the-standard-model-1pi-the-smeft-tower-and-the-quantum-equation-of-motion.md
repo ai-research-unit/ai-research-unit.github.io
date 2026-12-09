@@ -144,10 +144,10 @@ with the top's term the negative one and the gauge terms positive but smaller. T
 **The condition, in one line.** At $\mu=M_{\mathrm{VR}}$,
 
 $$
-\Gamma_{\mathrm{PMEFT}}[\phi;\mu]=\Gamma_{\mathrm{SM}}[\phi;\mu]\Big|_{\phi=\phi(\Xi)},
+\Gamma_{\mathrm{PMEFT}}[\xi;\mu]=\Gamma_{\mathrm{SM}}[\xi;\mu]\Big|_{\xi=\xi(\Xi)},
 $$
 
-with $\phi(\Xi)$ the map from the primordial sixteen to the broken phase's fields. The equality is not an identity — the two sides are functionals of different fields — and it is imposed on the physical amplitudes, which is the only place the two functionals can be compared.
+with $\xi(\Xi)$ the map from the primordial sixteen to the broken phase's fields. The equality is not an identity — the two sides are functionals of different fields — and it is imposed on the physical amplitudes, which is the only place the two functionals can be compared.
 
 **What is matched, and what is not.**
 

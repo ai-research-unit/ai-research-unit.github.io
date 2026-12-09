@@ -17,7 +17,7 @@ $$
 **The claim.** The corner keeps the potential $V(\rho)$ to all orders and drops only $Z(\rho)$, the field-dependence
 of the kinetic normalisation; its parameter is $\partial^{2}/m^{2}$. At $\Xi=0$ the fifteen traceless directions have
 $m=0$, so the denominator is zero and the parameter is undefined. At every displaced background the fifteen's masses
-are $h_{i}\phi^{2}$, which vanish only at $\phi=0$, so the parameter is finite and the corner applies. The number the
+are $h_{i}\xi^{2}$, which vanish only at $\xi=0$, so the parameter is finite and the corner applies. The number the
 corner licenses, $0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$, is a constant-background result: a Hessian at
 constant $\Xi$, with gauge and ghost determinants field-independent because the identity commutes with all fifteen
 generators. So the corner is not a small-correction statement at the vacuum and is a good statement everywhere the
@@ -65,30 +65,30 @@ corner does, and to the fifteen it does not.
 | background | the fifteen's $m^{2}$ | $\partial^{2}/m^{2}$ | the corner |
 |---|---|---|---|
 | $\Xi=0$ | $0$ | undefined | inapplicable on fifteen directions |
-| $\rho\neq0$, generic | $h_{i}\phi^{2}>0$ | finite | applicable |
-| at the condensate $\phi_{*}$ | $\sim A\phi_{*}^{2}$ | finite | applicable |
+| $\rho\neq0$, generic | $h_{i}\xi^{2}>0$ | finite | applicable |
+| at the condensate $\xi_{*}$ | $\sim A\xi_{*}^{2}$ | finite | applicable |
 | on the trace at $\Xi=0$ | $4\mu_{s}$ | finite | applicable on one direction |
 
-**Why the denominator vanishes only at the symmetric point.** The masses are $h_{i}\phi^{2}$, proportional to the
-amplitude squared. They vanish at $\phi=0$ and nowhere else. That is the corpus's sentence — the masslessness is a
+**Why the denominator vanishes only at the symmetric point.** The masses are $h_{i}\xi^{2}$, proportional to the
+amplitude squared. They vanish at $\xi=0$ and nowhere else. That is the corpus's sentence — the masslessness is a
 property of the symmetric point — read as a statement about this corner's denominator.
 
 **A temptation to refuse.** One might say the corner is "undefined precisely where the case is defined". It is not.
 The case is defined above $M_{\mathrm{VR}}$ with vacuum $\Xi=0$, but its numbers are computed at $\rho\neq0$: the
-coefficient $0.0570\lambda_{1}^{2}$ is a constant-background result, the condensate is at $\phi_{*}$, and the
+coefficient $0.0570\lambda_{1}^{2}$ is a constant-background result, the condensate is at $\xi_{*}$, and the
 effective theory's comparison is at displaced backgrounds. The correct statement is the one the table makes: the
 corner is inapplicable at the vacuum and applicable everywhere the case computes.
 
 ## The Number It Licenses
 
 **The coefficient.** $0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$. It comes from the sixteen scalars' one-loop
-sum at a constant background: with all sixteen masses equal to $\tfrac32\lambda_{1}\phi^{2}$,
-$\sum m^{4}=36\lambda_{1}^{2}\phi^{4}$, and the coefficient is $36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$.
+sum at a constant background: with all sixteen masses equal to $\tfrac32\lambda_{1}\xi^{2}$,
+$\sum m^{4}=36\lambda_{1}^{2}\xi^{4}$, and the coefficient is $36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$.
 
 | step | value |
 |---|---|
-| the sixteen masses at the identity background | $\tfrac32\lambda_{1}\phi^{2}$ each |
-| $\sum m^{4}$ | $36\lambda_{1}^{2}\phi^{4}$ |
+| the sixteen masses at the identity background | $\tfrac32\lambda_{1}\xi^{2}$ each |
+| $\sum m^{4}$ | $36\lambda_{1}^{2}\xi^{4}$ |
 | the one-loop coefficient | $36\lambda_{1}^{2}/64\pi^{2}$ |
 | in the corpus's form | $9\lambda_{1}^{2}/16\pi^{2}=0.0570\lambda_{1}^{2}$ |
 
@@ -135,8 +135,8 @@ homogeneous corner's error in $Z$ is nowhere stated. Both debts are recorded in 
 
 ## Where the Case Computes
 
-**The rule.** The case computes at displaced backgrounds. The condensate is $\phi_{*}\neq0$; the identity-background
-coefficient is at $\phi\neq0$ with $\mathsf U_{\mathrm{dir}}=\mathbb 1$; the matching statements are at the trace's threshold. Every one
+**The rule.** The case computes at displaced backgrounds. The condensate is $\xi_{*}\neq0$; the identity-background
+coefficient is at $\xi\neq0$ with $\mathsf U_{\mathrm{dir}}=\mathbb 1$; the matching statements are at the trace's threshold. Every one
 of those is a $\rho\neq0$ statement, and at every one of them the fifteen's masses are nonzero.
 
 **So the corner applies where the numbers are.** This is not a coincidence: the corner's premise is that the
@@ -146,7 +146,7 @@ when the background is displaced. The corner and the computation share their dom
 | where the case computes | $\rho$ | is the corner available? |
 |---|---|---|
 | the identity-background coefficient | $\neq0$ | yes |
-| the condensate $\phi_{*}$ | $\neq0$ | yes |
+| the condensate $\xi_{*}$ | $\neq0$ | yes |
 | the effective potential's comparison | $\neq0$ | yes |
 | the vacuum $\Xi=0$ | $0$ | no, on fifteen directions |
 
@@ -192,7 +192,7 @@ error in view without pretending to compute it.
 | $\rho$ | the amplitude, the norm of $\Xi$ |
 | $\partial^{2}/m^{2}$ | the corner's small parameter |
 | $Z(\rho)$ | the field-dependence of the kinetic normalisation |
-| $h_{i}$ | the fifteen's mass coefficients at $\phi=1$, masses $h_{i}\phi^{2}$ |
+| $h_{i}$ | the fifteen's mass coefficients at $\xi=1$, masses $h_{i}\xi^{2}$ |
 | $0.0570\lambda_{1}^{2}$ | $9\lambda_{1}^{2}/16\pi^{2}$, the identity-background coefficient |
 | $\mu_{s}$ | the trace mass parameter; the trace is at $4\mu_{s}$ |
 
@@ -202,4 +202,4 @@ error in view without pretending to compute it.
 - [The Effective Theory of the Massless-Traceless Case](the-effective-theory-of-the-massless-traceless-case.html). The condensate at which the case computes.
 - [The One-Loop Coefficient of the Massless-Traceless Case](the-one-loop-coefficient-of-the-massless-traceless-case.html). $0.0570\lambda_{1}^{2}$ as a ceiling, not as $A(\mathsf U_{\mathrm{dir}})$.
 - [The Solutions of the Massless-Traceless Case](the-solutions-of-the-massless-traceless-case.html). The fifteen zero modes whose Hessian this corner divides by.
-- [Origin of the Model: The Massless-Traceless Value](origin-of-the-model-the-massless-traceless-value.html). The count $\sum m^{4}=36\lambda_{1}^{2}\phi^{4}$.
+- [Origin of the Model: The Massless-Traceless Value](origin-of-the-model-the-massless-traceless-value.html). The count $\sum m^{4}=36\lambda_{1}^{2}\xi^{4}$.

@@ -19,10 +19,10 @@ content *is* these four numbers, and $c_F$ is the only one of them that is itsel
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{NR}}=\psi^{\dagger}\Bigl[iD_0+\frac{\mathbf D^{2}}{2m}
+\mathcal L_{\mathrm{NR}}=\tilde{Ξ}_{\mathrm{sp}}^{\dagger}\Bigl[iD_0+\frac{\mathbf D^{2}}{2m}
 +c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
 +c_D\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E
-+c_S\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)\Bigr]\psi
++c_S\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)\Bigr]\tilde{Ξ}_{\mathrm{sp}}
 +\mathcal L_{\mathrm{contact}},
 \quad c_F=1+\frac{\alpha}{2\pi},\quad g-2=2(c_F-1)=\frac{\alpha}{\pi}
 \;}
@@ -46,7 +46,7 @@ truncation error is $(Z\alpha)^{2}=5.3\times10^{-5}$.
 
 ## Fields, Representations and Admissible Terms
 
-The field is a two-component Pauli spinor $\psi$, the large component of the Dirac field after the Foldy–Wouthuysen
+The field is a two-component Pauli spinor $\tilde{Ξ}_{\mathrm{sp}}$, the large component of the Dirac field after the Foldy–Wouthuysen
 transformation. The gauge field is the same $A_\mu$; the covariant derivative is $D_\mu=\partial_\mu+ieA_\mu Q$; the
 electric and magnetic fields are the same $F_{\mu\nu}$.
 
@@ -59,7 +59,7 @@ and each coefficient is fixed by that reduction at tree level:
 | $c_F$ | $\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B$ | $1$ | $1+\alpha/2\pi$ | $a_e$ |
 | $c_D$ | $\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E$ | $1$ | $1+\mathcal O(\alpha\ln(m_e/\mu))$ | the Lamb shift |
 | $c_S$ | $\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)$ | $1$ | $1+\mathcal O(\alpha\ln(m_e/\mu))$ | the fine structure |
-| contact | $\frac{1}{m^{2}}(\psi^{\dagger}\psi)^{2}$ and the spin partners | $0$ at dimension four | $\mathcal O(\alpha/m^{2})$ | scattering |
+| contact | $\frac{1}{m^{2}}(\tilde{Ξ}_{\mathrm{sp}}^{\dagger}\tilde{Ξ}_{\mathrm{sp}})^{2}$ and the spin partners | $0$ at dimension four | $\mathcal O(\alpha/m^{2})$ | scattering |
 
 **Why four and not fewer.** The kinetic term is fixed by the Schrödinger action; the three coefficients are independent
 because they multiply three independent operators, and no symmetry of the non-relativistic theory relates them. The
@@ -98,10 +98,10 @@ four are known to that relative accuracy at the atomic scale, and none is known 
 Varying the two-component field gives the Pauli equation with the four coefficients,
 
 $$
-i\partial_0\psi=\Bigl[-\frac{\mathbf D^{2}}{2m}
+i\partial_0\tilde{Ξ}_{\mathrm{sp}}=\Bigl[-\frac{\mathbf D^{2}}{2m}
 -c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
 -c_D\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E
--c_S\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)\Bigr]\psi
+-c_S\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)\Bigr]\tilde{Ξ}_{\mathrm{sp}}
 +\text{contact},
 $$
 
@@ -188,7 +188,7 @@ subtraction is performed, and only their logarithms, $\alpha\ln(m_e/\mu)$, are p
 the constants and leaves the observables alone, because the observables are the sum of the coefficients and their
 matrix elements.
 
-**$c_F$ is the exception.** The magnetic operator $\bar\psiS_{\mu\nu}\psi F^{\mu\nu}$ has vanishing anomalous
+**$c_F$ is the exception.** The magnetic operator $\bar{\tilde{Ξ}}_{\mathrm{sp}}S_{\mu\nu}\tilde{Ξ}_{\mathrm{sp}} F^{\mu\nu}$ has vanishing anomalous
 dimension, because it flips chirality and the massless loop cannot generate it. Its coefficient is therefore
 scale-independent, and $a_e$ is the same number at the electron mass and at any other scale — the one coefficient of
 the four that a comparison of two different experiments can test without a scheme's help.
@@ -236,7 +236,7 @@ coefficient's.
 
 | symbol | meaning |
 |---|---|
-| $\psi$ | the two-component Pauli spinor |
+| $\tilde{Ξ}_{\mathrm{sp}}$ | the two-component Pauli spinor |
 | $c_F$ | the magnetic coefficient, $1+\alpha/2\pi$ |
 | $c_D$ | the Darwin coefficient |
 | $c_S$ | the spin–orbit coefficient |

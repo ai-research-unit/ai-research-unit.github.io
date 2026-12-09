@@ -158,7 +158,7 @@ constant sits in a Green's function should be pointed at the prefactor and not a
 **The path integral's phase.** A propagator is
 
 $$
-K(x,x')=\int\mathcal D\phi\ \exp\!\left(iS[\phi]\right),
+K(x,x')=\int\mathcal D\xi\ \exp\!\left(iS[\xi]\right),
 $$
 
 and the stationary-phase evaluation gives $\exp(iS_{\mathrm{cl}})$ times a determinant. For a quadratic action

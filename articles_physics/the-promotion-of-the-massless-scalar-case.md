@@ -18,10 +18,10 @@ $$
 sectors; what changes is that all sixteen scalar oscillators have frequency $\lvert\mathbf k\rvert$, so the
 scalar sector has no gap at all. Second, the constant mode cannot be promoted as an oscillator: at
 $\mathbf k=0$ its frequency is zero, its "ground state" is infinitely degenerate, and the correct treatment is as
-a collective coordinate — an amplitude $\phi\ge0$ and a direction $\mathsf U_{\mathrm{dir}}\in S^{15}$, the moduli space being
+a collective coordinate — an amplitude $\xi\ge0$ and a direction $\mathsf U_{\mathrm{dir}}\in S^{15}$, the moduli space being
 $\mathbb R_{+}\times S^{15}$. Third, because there is no gap, the Fock space built over $\Xi=0$ is not the
 physical Hilbert space: the physical one is built about the one-loop minimum, where the sixteen have masses
-$h_{i}\phi_{*}^{2}$. The promotion at the symmetric point is *formal*, and the article says so in the box.
+$h_{i}\xi_{*}^{2}$. The promotion at the symmetric point is *formal*, and the article says so in the box.
 
 **What is sharper here than in the sibling case.** The massless-traceless case had one massive direction, so its
 Fock space had a gap, however small, and its zero-mode discussion could lean on the trace's mass. This case has no
@@ -94,15 +94,15 @@ this: no field was removed, so no anomaly coefficient moved.
 is a free particle, not a harmonic one: its "ground state" is a plane wave of infinite norm, and its energy is
 zero for every amplitude. The promotion must therefore separate it.
 
-**The collective coordinate.** Write $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\phi=\sqrt{\operatorname{tr}\Xi^{2}}\ge0$ and
+**The collective coordinate.** Write $\Xi=\xi\mathsf U_{\mathrm{dir}}$ with $\xi=\sqrt{\operatorname{tr}\Xi^{2}}\ge0$ and
 $\mathsf U_{\mathrm{dir}}\in S^{15}$. Then the constant mode is a point of
 
 $$
 \mathcal M=\mathbb R_{+}\times S^{15},
 $$
 
-with $\phi$ the amplitude and $\mathsf U_{\mathrm{dir}}$ the direction. The measure on $\mathcal M$ is $\phi^{15}d\phi\,d\Omega_{15}$
-— the flat measure on $\mathbb R^{16}$ written in polar coordinates — and the $\phi^{15}$ is not optional: it is
+with $\xi$ the amplitude and $\mathsf U_{\mathrm{dir}}$ the direction. The measure on $\mathcal M$ is $\xi^{15}d\xi\,d\Omega_{15}$
+— the flat measure on $\mathbb R^{16}$ written in polar coordinates — and the $\xi^{15}$ is not optional: it is
 what makes the constant-mode integral the sixteen-dimensional one.
 
 **The sixteen zero modes are the tangent space of $\mathcal M$.** A constant shift of the sixteen components moves
@@ -132,13 +132,13 @@ $\langle s_{a}(x)s_{b}(0)\rangle=\delta_{ab}/(4\pi^{2}x^{2})$ and does not fall 
 consequences for the promotion are three, and they are not technicalities:
 
 - **The free vacuum is not normalisable in infinite volume.** The constant mode's wave function spreads over all of
-  $\mathcal M$, and the $\phi^{15}$ measure diverges at large $\phi$. Any state that is sharp in $\phi$ costs
+  $\mathcal M$, and the $\xi^{15}$ measure diverges at large $\xi$. Any state that is sharp in $\xi$ costs
   infinite energy relative to the free vacuum.
 - **The interacting vacuum is not in the free Fock space.** A massless scalar's infrared fluctuations destroy the
   overlap between the free and interacting vacua, so the free Fock space built at $\Xi=0$ is not the representation
   space of the interacting algebra. This is the precise sense in which the promotion is *formal*.
 - **The physical Fock space is built about the minimum.** Once the one-loop potential gives the sixteen masses
-  $h_{i}\phi_{*}^{2}$ and the vacuum sits at $\phi_{*}\mathsf U_{\mathrm{dir},*}$, the fluctuations have a gap, the vacuum is
+  $h_{i}\xi_{*}^{2}$ and the vacuum sits at $\xi_{*}\mathsf U_{\mathrm{dir},*}$, the fluctuations have a gap, the vacuum is
   normalisable, and the Fock space is the ordinary massive one. The promotion at $\Xi=0$ is the formal step that
   the physical spectrum replaces.
 
@@ -159,7 +159,7 @@ different low-temperature behaviour — which is the thermodynamics article's su
 
 **The zero mode's contribution, counted correctly.** A naive oscillator count would give the constant mode a
 factor $(1-e^{0})^{-1}=\infty$; the collective-coordinate treatment replaces it with the finite-volume integral
-$\int_{\mathcal M}\phi^{15}d\phi\,d\Omega_{15}$, which is still divergent at large $\phi$ at tree level and is
+$\int_{\mathcal M}\xi^{15}d\xi\,d\Omega_{15}$, which is still divergent at large $\xi$ at tree level and is
 cut by the quartic. The article states both and says which is the correct one.
 
 ## What the Article Does Not Do
@@ -175,12 +175,12 @@ that the tree-level moduli space survives the loop.
 1. Sixteen scalars at $\omega_{\mathbf k}=\lvert\mathbf k\rvert$; no sector has a gap.
 2. Bosonic $16+30=46$, fermionic $16$, both the parent's; no count moves.
 3. The constant mode is a collective coordinate on $\mathbb R_{+}\times S^{15}$ with measure
-   $\phi^{15}d\phi\,d\Omega_{15}$.
+   $\xi^{15}d\xi\,d\Omega_{15}$.
 4. The sixteen zero modes are the tangent space of $\mathcal M$.
 5. The tree-level vacuum manifold is all of $\mathcal M$, retracting onto $S^{15}$.
 6. The free two-point function is $1/(4\pi^{2}x^{2})$, with no exponential falloff.
-7. The free Fock space is not the physical one; the physical one is built about $\phi_{*}$ with masses
-   $h_{i}\phi_{*}^{2}$.
+7. The free Fock space is not the physical one; the physical one is built about $\xi_{*}$ with masses
+   $h_{i}\xi_{*}^{2}$.
 8. The gauge anomaly balance is the parent's, because no field was removed.
 
 ## Five-Sentence Summary
@@ -189,7 +189,7 @@ that the tree-level moduli space survives the loop.
 2. All sixteen scalars have $\omega_{\mathbf k}=\lvert\mathbf k\rvert$, so there is no gap in any scalar direction
    and the trace is not a massive spectator.
 3. The constant mode is a collective coordinate on $\mathbb R_{+}\times S^{15}$ with measure
-   $\phi^{15}d\phi\,d\Omega_{15}$, and its sixteen motions are exactly the sixteen zero modes.
+   $\xi^{15}d\xi\,d\Omega_{15}$, and its sixteen motions are exactly the sixteen zero modes.
 4. Bosonic $46$ and fermionic $16$ are unchanged, so the anomaly balance and the field content are the parent's.
 5. With no gap the free Fock space at $\Xi=0$ is not the physical one; the physical space is built about the
    one-loop minimum.
@@ -204,9 +204,9 @@ than an oscillator, and a free Fock space with no gap — formal, and replaced b
 | symbol | meaning |
 | --- | --- |
 | $s_{a}$ | the sixteen real components, $\operatorname{tr}\Xi^{2}=\sum s_{a}^{2}$ |
-| $\phi$, $\mathsf U_{\mathrm{dir}}$ | amplitude $\sqrt{\operatorname{tr}\Xi^{2}}$ and direction on $S^{15}$ |
+| $\xi$, $\mathsf U_{\mathrm{dir}}$ | amplitude $\sqrt{\operatorname{tr}\Xi^{2}}$ and direction on $S^{15}$ |
 | $\mathcal M$ | the moduli space of the constant mode, $\mathbb R_{+}\times S^{15}$ |
-| $h_{i}$ | Hessian eigenvalues at $\phi=1$ |
+| $h_{i}$ | Hessian eigenvalues at $\xi=1$ |
 
 ## Further Reading
 

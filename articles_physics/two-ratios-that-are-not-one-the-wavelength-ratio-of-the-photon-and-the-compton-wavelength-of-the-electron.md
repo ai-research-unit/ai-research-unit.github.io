@@ -109,7 +109,7 @@ The eikonal is a solution of the Dirac equation in a background field, and the t
 Compton wavelength through the mass term, and the potential's scale through the field's extent. The eikonal keeps
 the first small and the second fixed.
 
-**The WKB limit.** Writing $\psi=e^{iS}\chi$ and expanding in $1/(2\pi)$ gives the eikonal's phase and the spin's
+**The WKB limit.** Writing $\tilde{Ξ}=e^{iS}\chi$ and expanding in $1/(2\pi)$ gives the eikonal's phase and the spin's
 transport equation. The expansion's parameter is the gradient of the phase over the mass, which is
 $\lambda_\gamma/L$: the phase varies on the potential's scale and the amplitude on the same scale, while the
 Compton wavelength is the scale of the spinor's internal structure.

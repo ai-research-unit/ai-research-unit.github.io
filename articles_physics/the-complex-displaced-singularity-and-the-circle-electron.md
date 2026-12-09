@@ -249,7 +249,7 @@ Both are classical models in which the electron is a ring rather than a point, a
 9. **The residues.** $\frac{\varepsilon+\rho_{\mathrm{dsp}}u}{u(\varepsilon+2\rho_{\mathrm{dsp}}u)^2}$ has residue $+1/\varepsilon$ at the simple pole $u=0$ and $-1/\varepsilon$ at the double pole $u=-\varepsilon/(2\rho_{\mathrm{dsp}})$, both inside the unit circle for $\varepsilon<2\rho_{\mathrm{dsp}}$, and the two cancel.
 10. **The oblate identity.** $\rho^2=(r^2+a^2)\sin^2\theta$ with $r_z=r\cos\theta$ gives $\rho^2+(r_z+ia)^2=r^2-a^2\cos^2\theta+2iar\cos\theta=(r+ia\cos\theta)^2$.
 11. **The Kerr ring.** $r=0$, $\cos\theta=0$ gives $r_z=0$ and $\rho^2=a^2$: the circle electron at $\rho_{\mathrm{dsp}}=a$, with $\Sigma=|r+ia\cos\theta|^2=r^2+a^2\cos^2\theta$.
-12. **The null circle.** With $g^{tt}=1$ and $g^{\varphi\varphi}=-a^{-2}$ the covector $k=dt-a\,d\theta_{\mathrm{azm}}$ has norm $1-a^2/a^2=0$, so $\partial/\partial h_t+a^{-1}\partial/\partial\theta_{\mathrm{azm}}$ is lightlike.
+12. **The null circle.** With $g^{tt}=1$ and $g^{\theta_{\mathrm{azm}}\theta_{\mathrm{azm}}}=-a^{-2}$ the covector $k=dt-a\,d\theta_{\mathrm{azm}}$ has norm $1-a^2/a^2=0$, so $\partial/\partial h_t+a^{-1}\partial/\partial\theta_{\mathrm{azm}}$ is lightlike.
 13. **The static spinor.** At $v=0$ and $a\to0$, $r_b\to r$, and $g=(1+iv)(r_x+ir_y)/((r_z-r_{0z})\pm r_b)$ becomes $(r_x+ir_y)/(r_z\pm r)$.
 
 ## Summary

@@ -87,7 +87,7 @@ the interval $(0,1)$, and it says so.
 
 **What $r\to0$ means.** The trace direction becomes infinitely heavy relative to the fifteen traceless directions. An
 infinitely heavy direction does not fluctuate: it sits at the minimum of its own potential, which at $\Xi=0$ is
-$\varphi=0$. So the matrix is constrained to be traceless, and fifteen real components remain.
+$\Xi_{\mathrm{scl}}=0$. So the matrix is constrained to be traceless, and fifteen real components remain.
 
 **What $r=1$ means.** The shift $4\mu_s$ vanishes, the two eigenvalues coincide, and all sixteen components have the
 same mass. Nothing is frozen and nothing is heavy.
@@ -97,13 +97,13 @@ same mass. Nothing is frozen and nothing is heavy.
 The limit is a Born–Oppenheimer split, and the analogy is exact enough to be worth stating.
 
 **The split.** In the Born–Oppenheimer approximation a molecule's heavy nuclei are fixed while the light electrons
-adjust. Here the heavy coordinate is $\varphi=\tfrac12\operatorname{tr}\Xi$ and the light coordinates are the fifteen
+adjust. Here the heavy coordinate is $\Xi_{\mathrm{scl}}=\tfrac12\operatorname{tr}\Xi$ and the light coordinates are the fifteen
 traceless components. As $r\to0$ the heavy coordinate's mass goes to infinity, so its kinetic and fluctuation terms
 are suppressed by $1/(\mu_\Xi+4\mu_s)$, and it is pinned at its minimum while the fifteen adjust to the pinned value.
 
-**What the light fields see.** The potential's quartic terms, evaluated at $\varphi=0$, become a potential on the
-traceless matrix alone. The quartics do not delete: $\operatorname{tr}\Xi^{4}$ at $\varphi=0$ is
-$\operatorname{tr}\Xi_{0}^{4}$, and the trace-dependent quartics $\lambda_3$ and $\lambda_4$ vanish at $\varphi=0$
+**What the light fields see.** The potential's quartic terms, evaluated at $\Xi_{\mathrm{scl}}=0$, become a potential on the
+traceless matrix alone. The quartics do not delete: $\operatorname{tr}\Xi^{4}$ at $\Xi_{\mathrm{scl}}=0$ is
+$\operatorname{tr}\Xi_{0}^{4}$, and the trace-dependent quartics $\lambda_3$ and $\lambda_4$ vanish at $\Xi_{\mathrm{scl}}=0$
 because they carry a factor of $\operatorname{tr}\Xi$. So the effective potential is the traceless part of the same
 potential, not a new one.
 
@@ -111,7 +111,7 @@ potential, not a new one.
 |---|---|---|
 | fluctuating components | $16$ | $15$ |
 | frozen components | $0$ | $1$ (the trace) |
-| quadratic term | $\mu_\Xi\operatorname{tr}\Xi_{0}^{2}+(\mu_\Xi+4\mu_s)\varphi^{2}$ | $\mu_\Xi\operatorname{tr}\Xi_{0}^{2}$ |
+| quadratic term | $\mu_\Xi\operatorname{tr}\Xi_{0}^{2}+(\mu_\Xi+4\mu_s)\Xi_{\mathrm{scl}}^{2}$ | $\mu_\Xi\operatorname{tr}\Xi_{0}^{2}$ |
 | quartic terms | four invariants | $\lambda_1\operatorname{tr}\Xi_{0}^{4}+\lambda_2(\operatorname{tr}\Xi_{0}^{2})^{2}$ |
 | symmetry | $\mathrm{SU}(4)$ acting by conjugation | $\mathrm{SU}(4)$ acting on the traceless part |
 
@@ -183,7 +183,7 @@ a slot for a hierarchy and no mechanism that fills it. The article's claim is ab
 The ratio is not an analogy to a spectrum. It is the spectrum's own ratio, written in the two coefficients the density
 happens to use.
 
-**The two eigenvalues.** Write the matrix as $\Xi=\tilde\Xi+(\varphi/2)\mathbb{1}$ with $\tilde\Xi$ traceless. The mass
+**The two eigenvalues.** Write the matrix as $\Xi=\tilde\Xi+(\Xi_{\mathrm{scl}}/2)\mathbb{1}$ with $\tilde\Xi$ traceless. The mass
 term is $\mu_\Xi\operatorname{tr}\Xi^{2}+\mu_s(\operatorname{tr}\Xi)^{2}$, and on the two directions it gives
 
 $$
@@ -221,13 +221,13 @@ as $\mu_s\to+\infty$.
 A Born–Oppenheimer split is never free. The heavy coordinate is not frozen; it is *fast*, and its fluctuation corrects
 what the light fields see.
 
-**The size of the correction.** Integrate out $\varphi$ at one loop and the light fields' potential acquires a term
+**The size of the correction.** Integrate out $\Xi_{\mathrm{scl}}$ at one loop and the light fields' potential acquires a term
 proportional to $\ln(m_{1}^{2}/\mu^{2})$ multiplied by the heavy mass squared — a constant, since $m_{1}$ does not
 depend on the light fields at this order. The first *field-dependent* correction is suppressed by $1/m_{1}^{2}$, which
 is $r/m_{15}^{2}$: one power of the ratio, not two.
 
 **Why one power and not two.** The frozen coordinate's fluctuation is Gaussian with width $1/m_{1}$, and its coupling
-to the light fields is a cubic vertex of strength $\lambda\varphi\operatorname{tr}\tilde\Xi^{2}$. A single exchange
+to the light fields is a cubic vertex of strength $\lambda\Xi_{\mathrm{scl}}\operatorname{tr}\tilde\Xi^{2}$. A single exchange
 therefore costs one propagator, $1/m_{1}^{2}$, and no loop. That is the same tree-level matching that generates the
 tower of the decoupling article, and it is the honest price of the split.
 
@@ -314,7 +314,7 @@ whose coordinate the density supplies.
 | $r$ | $\mu_\Xi/(\mu_\Xi+4\mu_s)$, the phase's only internal mass ratio |
 | $\mu_\Xi$ | the common scalar mass, on the fifteen traceless directions |
 | $\mu_s$ | the trace-direction mass shift; no value and no sign in the corpus |
-| $\varphi$ | the trace direction, $\operatorname{tr}\Xi=2\varphi$ |
+| $\Xi_{\mathrm{scl}}$ | the trace direction, $\operatorname{tr}\Xi=2\Xi_{\mathrm{scl}}$ |
 | $\Xi_{0}$ | the traceless part of the Hermitian scalar |
 | $\mathrm{O}(16)$ | the accidental symmetry of the quadratic sector at $\mu_s=0$ |
 

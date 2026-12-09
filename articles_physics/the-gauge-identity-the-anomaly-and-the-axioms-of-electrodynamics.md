@@ -133,15 +133,15 @@ one of "the three anomalies".
 The abelian BRST operator is
 
 $$
-sA_\mu=\partial_\mu c,\qquad s\psi=-iϙ c\,\psi,\qquad s\bar c=B,\qquad sB=0,
+sA_\mu=\partial_\mu c,\qquad s\tilde{Ξ}=-iϙ c\,\tilde{Ξ},\qquad s\bar c=B,\qquad sB=0,
 $$
 
 with $c$ the ghost, $\bar c$ the antighost and $B$ the auxiliary field. The operator is nilpotent, $s^{2}=0$, and the
 physical states are its cohomology at ghost number zero.
 
 **Nilpotency, checked.** Applying $s$ twice, $s^{2}A_\mu=\partial_\mu(sc)=0$, and
-$s^{2}\bar c=sB=0=s^{2}B$. On the fermion, $s(c\psi)=(sc)\psi-c(s\psi)=iϙc^{2}\psi=0$ because $c$ is Grassmann and
-$c^{2}=0$, so $s^{2}\psi=-iϙ\,s(c\psi)=0$. Nilpotency is what makes $\ker s/\operatorname{im}s$ a complex.
+$s^{2}\bar c=sB=0=s^{2}B$. On the fermion, $s(c\tilde{Ξ})=(sc)\tilde{Ξ}-c(s\tilde{Ξ})=iϙc^{2}\tilde{Ξ}=0$ because $c$ is Grassmann and
+$c^{2}=0$, so $s^{2}\tilde{Ξ}=-iϙ\,s(c\tilde{Ξ})=0$. Nilpotency is what makes $\ker s/\operatorname{im}s$ a complex.
 
 **What the abelian case simplifies.** The ghost is free: it has no self-interaction and no coupling to the gauge field
 beyond the derivative, because the structure constants vanish. The BRST cohomology is therefore the same as the
@@ -164,12 +164,12 @@ $s[(\xi'-\xi)\bar cB/2]$, and an $s$-exact insertion has no physical matrix elem
 
 ## The Axial Anomaly
 
-The axial current is $j^{5}_\mu=\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. Classically it is conserved when $m=0$; quantum
+The axial current is $j^{5}_\mu=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. Classically it is conserved when $m=0$; quantum
 mechanically it is not:
 
 $$
 \partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
-+2m\left(\bar\psi\,\psi\,\vec e_z\right) .
++2m\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$
 
 **The triangle.** The divergence is the triangle diagram's, and the diagram is the only one that contributes. The
@@ -233,7 +233,7 @@ $$
 \theta\,\frac{ϙ^{2}}{16\pi^{2}}\,\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}
 $$
 
-in the functional, with $\theta$ a parameter, and the axial anomaly above carry the **same coefficient**, and the reason is not a coincidence of normalisation: an axial rotation $\psi\mapsto\psi\,e^{\alpha\vec e_z}$ **shifts** $\theta$ by $2\alpha$. The anomaly is the statement that the axial rotation is not a symmetry because it **moves a parameter**; the $\theta$ term is the statement that the parameter it moves is **observable**. **One structure, seen from its two sides** — from the transformation, and from the functional.
+in the functional, with $\theta$ a parameter, and the axial anomaly above carry the **same coefficient**, and the reason is not a coincidence of normalisation: an axial rotation $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{\alpha\vec e_z}$ **shifts** $\theta$ by $2\alpha$. The anomaly is the statement that the axial rotation is not a symmetry because it **moves a parameter**; the $\theta$ term is the statement that the parameter it moves is **observable**. **One structure, seen from its two sides** — from the transformation, and from the functional.
 
 **Why a total derivative is not invisible.** The anomaly density is a total derivative, so it cannot appear in the local equations of motion; a reader who concludes that it therefore does nothing is half right. It is invisible in the **equations** and visible in the **measure** — that is exactly what Fujikawa's Jacobian says — so the physics it changes is the physics of boundary data: the transported axial charge, the instanton number, the vacuum's $\theta$ dependence. **A total derivative can be a parameter and not an effect**, and the anomaly is the proof.
 

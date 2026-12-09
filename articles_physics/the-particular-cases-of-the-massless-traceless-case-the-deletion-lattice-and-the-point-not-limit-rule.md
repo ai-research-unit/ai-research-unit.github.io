@@ -64,7 +64,7 @@ have. The two readings agree numerically for small $\mu_{\Xi}$ and differ in wha
 the exact one.
 
 **Where a limit does appear.** The *physical* statement "$\mu_{\Xi}$ is negligible compared with the quartic's
-scale" is a regime, not the case, and it carries an error bar of order $\mu_{\Xi}/(\lambda\phi^{2})$. A reader who
+scale" is a regime, not the case, and it carries an error bar of order $\mu_{\Xi}/(\lambda\xi^{2})$. A reader who
 wants the regime should say so; the category is the point.
 
 **The one place the distinction bites.** The effective potential. In the limit reading the fifteen's masses are

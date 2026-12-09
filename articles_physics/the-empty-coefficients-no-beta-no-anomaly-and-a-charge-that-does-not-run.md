@@ -72,14 +72,14 @@ article's main structural point.
 The anomaly is the place where the corner's emptiness is most informative, because the anomaly is the one
 one-loop number that is exact.
 
-**What the anomaly is.** The axial current $j^{\mu}_{5}=\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$ is conserved at the
-classical level when $m_f=0$, and its divergence is $2im_f\left(-i\bar\psi\,\psi\,\vec e_z\right)$. The triangle diagram adds a term
+**What the anomaly is.** The axial current $j^{\mu}_{5}=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$ is conserved at the
+classical level when $m_f=0$, and its divergence is $2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$. The triangle diagram adds a term
 proportional to $F\tilde F$ whose coefficient is fixed by the fermion's charge and multiplicity and by nothing
 else:
 
 $$
 \partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
-+2im_f\left(-i\bar\psi\,\psi\,\vec e_z\right) .
++2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$
 
 The coefficient $e^{2}/4\pi^{2}$ is not a correction to a tree term; it is the whole of the anomaly, and it is
@@ -139,7 +139,7 @@ even in principle. The running is not a small effect that happens to be zero; it
 scale to run with, and the corner's scale is the mass, which is fixed.
 
 **The trace of the stress tensor.** The classical Maxwell stress tensor is traceless, and the Dirac stress tensor's
-trace is $m\bar\psi\psi$. The trace anomaly — the $F^{2}$ term in $\langle T^{\mu}_{\ \mu}\rangle$ — is loop-induced
+trace is $m\bar{\tilde{Ξ}}\tilde{Ξ}$. The trace anomaly — the $F^{2}$ term in $\langle T^{\mu}_{\ \mu}\rangle$ — is loop-induced
 and absent. The corner's conformal symmetry in the massless limit is exact, and its breaking is the mass term and
 nothing else. That is the fourth empty slot, and the article records it beside the other three.
 

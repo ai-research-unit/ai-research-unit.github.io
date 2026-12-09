@@ -48,10 +48,10 @@ five types, one table, and a tree-level part that is the sourced field equations
 **The identity, in its general form.** The gauge invariance of the measure and of the action gives
 
 $$
-0=\int\mathcal{D}\phi\;\frac{\delta}{\delta\phi}\Bigl[\mathcal{O}[\phi]\,e^{i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}}\Bigr],
+0=\int\mathcal{D}\xi\;\frac{\delta}{\delta\xi}\Bigl[\mathcal{O}[\xi]\,e^{i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}}\Bigr],
 $$
 
-for any operator $\mathcal{O}$ and any field $\phi$ along a gauge direction. With $\mathcal{O}=1$ and $\phi$ the gauge field, the identity says that the divergence of the current is a contact term; with $\mathcal{O}$ a product of fields it relates an $n$-point function to an $(n-1)$-point one. That is [the Schwinger–Dyson article](the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.html)'s statement, and it is about $Z$.
+for any operator $\mathcal{O}$ and any field $\xi$ along a gauge direction. With $\mathcal{O}=1$ and $\xi$ the gauge field, the identity says that the divergence of the current is a contact term; with $\mathcal{O}$ a product of fields it relates an $n$-point function to an $(n-1)$-point one. That is [the Schwinger–Dyson article](the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.html)'s statement, and it is about $Z$.
 
 **Why it is not $W$'s invariance.** $W=-i\ln Z$ up to the $\frac{1}{2\pi}$, so a relation that is linear in $Z$ becomes a relation among $W$'s derivatives with an extra term from the logarithm. In practice: $Z$ is invariant under a gauge transformation only when the source is transformed too, and $W$ inherits that transformation and not an invariance. A reader who writes "$W$ is gauge-invariant" has dropped the transformation of the source, and the dropped term is exactly the one the Goldstone equivalence theorem is about.
 
@@ -87,7 +87,7 @@ with $\Gamma$ the one-particle-irreducible vertex and $\Gamma_{\xi\nu}$ the Gold
 
 ## $W$ at Tree Level, and the Sourced Field Equations
 
-**The transform, as in the primordial rung and with one difference.** At order zero $W_{\mathrm{tree}}=S[\phi_{\mathrm{cl}}]+\langle J,\phi_{\mathrm{cl}}\rangle$, where $\phi_{\mathrm{cl}}$ solves the sourced equations. The difference from the primordial rung is that the expansion point is nonzero: $\phi_{\mathrm{cl}}$ at $\tilde J=0$ is $H=v/\sqrt2$ and not zero, so the sourced equations are the equations for a fluctuation about a vacuum and the tree-level $W$ carries $v$ in its coefficients.
+**The transform, as in the primordial rung and with one difference.** At order zero $W_{\mathrm{tree}}=S[\xi_{\mathrm{cl}}]+\langle J,\xi_{\mathrm{cl}}\rangle$, where $\xi_{\mathrm{cl}}$ solves the sourced equations. The difference from the primordial rung is that the expansion point is nonzero: $\xi_{\mathrm{cl}}$ at $\tilde J=0$ is $H=v/\sqrt2$ and not zero, so the sourced equations are the equations for a fluctuation about a vacuum and the tree-level $W$ carries $v$ in its coefficients.
 
 **The equations, in the broken phase's form.** The gauge field's equation is the Yang–Mills equation with the massive term $M^{2}A$ and the currents of the fermions and of the scalar; the scalar's is the Higgs equation with the potential's cubic and quartic; the fermions' are the Dirac equations with $m_{f}=y_{f}v/\sqrt2$. The three are coupled, and the coupling is what makes a tree amplitude more than a product of propagators when a loop is closed — at tree level it is a product, and that is the whole simplification.
 

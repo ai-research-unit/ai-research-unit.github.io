@@ -24,13 +24,13 @@ being a single Casimir.
 **The answer.**
 
 $$
-\boxed{\;\mathcal L_{\mathrm{NR}}=\psi^\dagger\Big(iD_0+\frac{\vec D^{\,2}}{2m}\Big)\psi
-+\frac{c_F}{2m}\psi^\dagger\,\vec\sigma\cdot g_s\vec B\,\psi
-+\frac{c_D}{8m^2}\psi^\dagger\,g_s\vec\nabla\cdot\vec E\,\psi
-+\frac{f_1}{m^2}\,(\psi^\dagger\psi)^2+\frac{f_2}{m^2}\,(\psi^\dagger\vec\sigma\psi)^2\;}
+\boxed{\;\mathcal L_{\mathrm{NR}}=\tilde{Ξ}_{\mathrm{sp}}^\dagger\Big(iD_0+\frac{\vec D^{\,2}}{2m}\Big)\tilde{Ξ}_{\mathrm{sp}}
++\frac{c_F}{2m}\tilde{Ξ}_{\mathrm{sp}}^\dagger\,\vec\sigma\cdot g_s\vec B\,\tilde{Ξ}_{\mathrm{sp}}
++\frac{c_D}{8m^2}\tilde{Ξ}_{\mathrm{sp}}^\dagger\,g_s\vec\nabla\cdot\vec E\,\tilde{Ξ}_{\mathrm{sp}}
++\frac{f_1}{m^2}\,(\tilde{Ξ}_{\mathrm{sp}}^\dagger\tilde{Ξ}_{\mathrm{sp}})^2+\frac{f_2}{m^2}\,(\tilde{Ξ}_{\mathrm{sp}}^\dagger\vec\sigma\tilde{Ξ}_{\mathrm{sp}})^2\;}
 $$
 
-**Standing.** $\psi$ is the two-component coloured spinor; $\vec B$ and $\vec E$ are the chromomagnetic and
+**Standing.** $\tilde{Ξ}_{\mathrm{sp}}$ is the two-component coloured spinor; $\vec B$ and $\vec E$ are the chromomagnetic and
 chromoelectric fields, $B^\imath=\tfrac12\epsilon^{\imath jk}G^{jk}$; every colour index is imported. The four
 coefficients are $c_F$, $c_D$, $f_1$, $f_2$; at tree level $c_F=c_D=1$ and the $f$'s are zero.
 
@@ -41,18 +41,18 @@ the Dirac field's four. The reduction from four to two is the corner's content: 
 independent degree of freedom, so no operator may contain it.
 
 **The admissible bilinears.** Gauge invariance requires the bilinears to be colour singlets, and Lorentz invariance in
-the non-relativistic limit requires them to be built from $\psi^\dagger$, $\psi$ and the fields with the correct
+the non-relativistic limit requires them to be built from $\tilde{Ξ}_{\mathrm{sp}}^\dagger$, $\tilde{Ξ}_{\mathrm{sp}}$ and the fields with the correct
 rotation properties. The list at dimension six (order $1/m^2$ relative to the kinetic term) is short and closed: two
 bilinears with a field strength and two with four spinors.
 
-**Why the octet bilinear is absent.** A colour-octet bilinear $\psi^\dagger T^a\psi$ is not gauge invariant, and the
+**Why the octet bilinear is absent.** A colour-octet bilinear $\tilde{Ξ}_{\mathrm{sp}}^\dagger T^a\tilde{Ξ}_{\mathrm{sp}}$ is not gauge invariant, and the
 corner has no operator that carries it. So the effective theory's fields are colour singlets, and the coloured
 carrier's colour appears only through the Casimir in the coefficients and through the potential that the matching
 supplies.
 
 **The counting, and its reason.** Four operators because the rotation group's representations at this order give
-four invariant contractions: $\vec\sigma\cdot\vec B$, $\vec\nabla\cdot\vec E$, $(\psi^\dagger\psi)^2$ and
-$(\psi^\dagger\vec\sigma\psi)^2$. There is no fifth, and the absence is a statement about the rotation group and the
+four invariant contractions: $\vec\sigma\cdot\vec B$, $\vec\nabla\cdot\vec E$, $(\tilde{Ξ}_{\mathrm{sp}}^\dagger\tilde{Ξ}_{\mathrm{sp}})^2$ and
+$(\tilde{Ξ}_{\mathrm{sp}}^\dagger\vec\sigma\tilde{Ξ}_{\mathrm{sp}})^2$. There is no fifth, and the absence is a statement about the rotation group and the
 gauge group together.
 
 **One Casimir, four coefficients.** Each of the four carries $C_F$ from its colour contraction, so the colour
@@ -169,7 +169,7 @@ The first two are algebra, the third is confinement arriving as a boundary condi
 
 | Symbol | Meaning |
 |---|---|
-| $\psi$ | the two-component coloured spinor |
+| $\tilde{Ξ}_{\mathrm{sp}}$ | the two-component coloured spinor |
 | $c_F$ | the magnetic moment coefficient, $1$ at tree level |
 | $c_D$ | the Darwin coefficient, $1$ at tree level |
 | $f_1$, $f_2$ | the annihilation coefficients, $\mathcal O(\alpha_s^2)$ |

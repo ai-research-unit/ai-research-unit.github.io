@@ -109,7 +109,7 @@ wave packet's centre, applies the Ehrenfest theorem to the position and the spin
 trajectory, and its right-hand side is built from $F$.
 
 **Why it vanishes here.** The derivation's right-hand side is the commutator of the spin with the interaction
-Hamiltonian, and the interaction Hamiltonian is $e\left(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)}\right) A_\mu$, a vertex. With the vertex deleted,
+Hamiltonian, and the interaction Hamiltonian is $e\left(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)}\right) A_\mu$, a vertex. With the vertex deleted,
 the spin commutes with the free Hamiltonian, and a conserved operator's expectation value is constant. The BMT
 equation is the display's statement of that commutator; here the commutator is zero.
 

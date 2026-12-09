@@ -12,7 +12,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The answer.**
 
 $$
-\boxed{\;Z[\tilde J]=\int\mathcal{D}A\,\mathcal{D}H\,\mathcal{D}\psi\,\mathcal{D}\bar\psi\,\mathcal{D}c\,\mathcal{D}\bar c\;
+\boxed{\;Z[\tilde J]=\int\mathcal{D}A\,\mathcal{D}H\,\mathcal{D}\tilde{Ξ}\,\mathcal{D}\bar{\tilde{Ξ}}\,\mathcal{D}c\,\mathcal{D}\bar c\;
 \exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}+i\theta_{\mathrm{QCD}}\Bigr),
 \qquad \theta_{\mathrm{act}}=2\pi\,\mathrm{Re}\,S,\qquad
 \theta_{\mathrm{QCD}}=\theta\,n;\;}
@@ -34,7 +34,7 @@ one integral, four carriers, and a source on each; a fixing with one parameter o
 |---|---|---|---:|---|
 | $J_{A}$ | the twelve gauge fields | even | $12\times4=48$ components | $\langle A\rangle_{\tilde J}$ |
 | $J_{H}$ | the scalar doublet $H$ | even | $4$ real components | $\langle H\rangle_{\tilde J}$, the order parameter’s response, and the Goldstones’ |
-| $J_{\psi},\bar J_{\bar\psi}$ | the twenty-four chiral slots | odd | $24$ species slots | the fermion bilinears and the chiral correlators |
+| $J_{\tilde{Ξ}},\bar J_{\bar{\tilde{Ξ}}}$ | the twenty-four chiral slots | odd | $24$ species slots | the fermion bilinears and the chiral correlators |
 | $J_{c},\bar J_{\bar c}$ | the twelve ghosts | odd | $12$ pairs | the ghost correlators, and no shift of the vacuum |
 
 **Four real components and not one, because the integral is written in $R_\xi$.** The density’s unitary-gauge form has one real scalar; the covariant form the integral uses has the doublet’s four — the physical $H$ and the three Goldstones that the fixing keeps and that the longitudinal vectors absorb only in the unitary limit. A roster written with one scalar slot would lose the three fields that carry the $\zeta$-dependence, and with them the Ward identity the rest of the article uses. The gauge fields are counted at four components for the same reason: in unitary gauge they would be twelve vectors of three components plus the eaten Goldstones, which is the same content counted twice.
@@ -173,8 +173,8 @@ is invariant. That is the physical angle: the strong $CP$ parameter is not $\the
 **The fermion's does.** The twenty-four chiral slots are not a vector-like set: left-handed and right-handed slots transform in conjugate representations, and the measure that is invariant under one rotation is not invariant under the other. The invariant object is the product of the two measures with a phase, and the phase is the Jacobian of the rotation:
 
 $$
-\mathcal{D}\psi\,\mathcal{D}\bar\psi\;\longrightarrow\;
-\mathcal{D}\psi\,\mathcal{D}\bar\psi\;\exp\Bigl(i\,2\pi\,\mathcal{A}[\alpha,A]\Bigr),
+\mathcal{D}\tilde{Ξ}\,\mathcal{D}\bar{\tilde{Ξ}}\;\longrightarrow\;
+\mathcal{D}\tilde{Ξ}\,\mathcal{D}\bar{\tilde{Ξ}}\;\exp\Bigl(i\,2\pi\,\mathcal{A}[\alpha,A]\Bigr),
 \qquad
 \mathcal{A}[\alpha,A]=\frac{1}{2\pi}\cdot\frac{1}{16\pi^{2}}\int\alpha\,\mathrm{Tr}\bigl[F\tilde F\bigr]+\cdots,
 $$
@@ -203,7 +203,7 @@ The Standard Model's generating functional is one integral over four carriers, w
 
 | symbol | meaning |
 |---|---|
-| $J_{A},J_{H},J_{\psi},J_{c}$ | the four sources, on the gauge fields, the scalar, the chiral slots and the ghosts |
+| $J_{A},J_{H},J_{\tilde{Ξ}},J_{c}$ | the four sources, on the gauge fields, the scalar, the chiral slots and the ghosts |
 | $\zeta$ (or $\zeta_{W},\zeta_{Z},\zeta_{A},\zeta_{g}$) | the gauge parameter or parameters of the fixing |
 | $\theta$ | the strong $CP$ angle, the nineteenth parameter |
 | $n$ | the winding number, $\frac{g_{s}^{2}}{32\pi^{2}}\int F\tilde F$ |

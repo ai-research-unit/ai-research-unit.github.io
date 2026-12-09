@@ -86,7 +86,7 @@ The admissible terms are the census's output, and the census's output is the row
 the Proca masses $M_W^{2}W^{2}$, $M_Z^{2}Z^{2}$ have dimension two; the twelve Dirac rows have dimension four; the
 scalar's kinetic term has dimension four and its mass term dimension two. Every row is $d\le4$.
 
-**What the census excludes.** The operator $h^{6}$ has dimension six, and so does $(\bar\psi\psi)^{2}$; their
+**What the census excludes.** The operator $h^{6}$ has dimension six, and so does $(\bar{\tilde{Ξ}}\tilde{Ξ})^{2}$; their
 terms with $1/\Lambda^{2}$ are the ones the census removes. None of them is in the twenty-nine.
 
 **Why the couplings are irrelevant to the exclusion.** The census is a dimension test. It would exclude
@@ -101,7 +101,7 @@ The counting is the same and the notation differs.
 
 The field equation is where the census's load-bearing role becomes a statement about linearity.
 
-**The equations.** Varying the twenty-nine rows gives $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_f=0$ for the twelve Dirac
+**The equations.** Varying the twenty-nine rows gives $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_f=0$ for the twelve Dirac
 rows, $\partial_\mu G^{a}_{\mu\nu}=0$ and its Abelian counterparts for the four curvature rows, the Proca equations
 $(\Box+M^{2})W=0$, and $(\Box+m_h^{2})h=0$ for the scalar. Every equation is linear.
 

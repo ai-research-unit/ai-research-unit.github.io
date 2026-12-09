@@ -76,13 +76,13 @@ where $\Xi_{\mathrm{cl}}$ solves $\delta S+\langle J,\delta\Xi\rangle=0$. The tw
 $$
 W[J]=\tfrac12\langle J,K^{-1}J\rangle
 \quad\Longrightarrow\quad
-\phi_{\mathrm{cl}}=K^{-1}J,\qquad
-\Gamma[\phi_{\mathrm{cl}}]=\langle J,\phi_{\mathrm{cl}}\rangle-\tfrac12\langle J,K^{-1}J\rangle=\tfrac12\langle \phi_{\mathrm{cl}},K\phi_{\mathrm{cl}}\rangle .
+\xi_{\mathrm{cl}}=K^{-1}J,\qquad
+\Gamma[\xi_{\mathrm{cl}}]=\langle J,\xi_{\mathrm{cl}}\rangle-\tfrac12\langle J,K^{-1}J\rangle=\tfrac12\langle \xi_{\mathrm{cl}},K\xi_{\mathrm{cl}}\rangle .
 $$
 
 The transform is a difference of two bilinears and returns one half of the first: the two functionals are one quadratic form read in two variables, and the second derivatives are $\Gamma^{(2)}=K$ and $W^{(2)}=K^{-1}$, which is the involution stated in derivatives. This is the exact content of the sentence $\Gamma_{\mathrm{tree}}=S$, at the order where the action *is* its quadratic part.
 
-**Where the two differ off the Gaussian, and by how much.** Beyond the quadratic term the transform is implicit: $\phi_{\mathrm{cl}}$ solves $\phi+\partial V/\partial\phi=J$ rather than $\phi=K^{-1}J$, and the transform's value is no longer one half of a bilinear. The difference is the interaction's, and it is not small in this model — $\lambda_{1}$ is not a perturbation parameter — which is why the corpus writes the classical limit as a saddle and not as a series.
+**Where the two differ off the Gaussian, and by how much.** Beyond the quadratic term the transform is implicit: $\xi_{\mathrm{cl}}$ solves $\xi+\partial V/\partial\xi=J$ rather than $\xi=K^{-1}J$, and the transform's value is no longer one half of a bilinear. The difference is the interaction's, and it is not small in this model — $\lambda_{1}$ is not a perturbation parameter — which is why the corpus writes the classical limit as a saddle and not as a series.
 
 **Three readings of the pair, each used later in the pack.**
 

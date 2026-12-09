@@ -19,8 +19,8 @@ the short list is the category's content.
 $$
 \boxed{\;
 \mathcal L^{(4)}=-\tfrac14 F_{\mu\nu}F_{\mu\nu}
-+\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)}
--\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f
++\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
+-\sum_{f\in\mathrm{ch}}m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
 +\bigl[(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]
 \;}
@@ -36,7 +36,7 @@ density slot does both. This article states what may appear and why nothing else
 | field | spin | mass | charge | on-shell states |
 |---|---|---|---|---|
 | photon $A_\mu$ | $1$ | $0$ | $0$ | two, transverse |
-| fermion $\psi_f$ | $\tfrac12$ | $m_f$ | $ϙQ_f$ | two, the two helicities |
+| fermion $\tilde{Ξ}_f$ | $\tfrac12$ | $m_f$ | $ϙQ_f$ | two, the two helicities |
 | scalar $\Xi$ (optional) | $0$ | $m_0$ | $ϙ$ | two, particle and antiparticle |
 
 The photon is the Maxwell field and not the Proca field: no $A_\mu A_\mu$ term is admitted, so the masslessness is the
@@ -55,7 +55,7 @@ what they may write.
 
 The group is $U(1)_{\mathrm{em}}$. Its irreducible representations are one-dimensional, and a representation is a
 single rational number in units of the charge quantum: the field of charge $Q_f$ transforms as
-$\psi_f\mapsto e^{2\pi iQ_f\theta}\psi_f$ under the phase $e^{2\pi i\theta}$. There is no multiplet, no
+$\tilde{Ξ}_f\mapsto e^{2\pi iQ_f\theta}\tilde{Ξ}_f$ under the phase $e^{2\pi i\theta}$. There is no multiplet, no
 off-diagonal generator and no mixing of species.
 
 **Three consequences, once.** The structure constants vanish, so there is no adjoint representation and no adjoint
@@ -78,20 +78,20 @@ Six structures, counted once each.
 so it carries no parameter: the residue of the field rescaling is the charge, and the charge is counted at the vertex.
 The $-$ sign in front is the choice that makes the energy positive.
 
-**The fermion kinetic term.** $-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)}$ is one structure per species, and the derivative
-contains the charge. Its coefficient is fixed by the normalisation of $\psi_f$. Expanding the derivative separates
+**The fermion kinetic term.** $-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}$ is one structure per species, and the derivative
+contains the charge. Its coefficient is fixed by the normalisation of $\tilde{Ξ}_f$. Expanding the derivative separates
 the free kinetic term from the vertex,
 $$
--\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)}
-=-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)}
--2\pi ϙi\bar\psi_f\,\vec e_{\mu}\,A_\mu Q_f\psi_f\,\vec e_{\mathrm{spt}(\mu)} ,
+-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
+=-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
+-2\pi ϙi\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)} ,
 $$
 and the second term is the whole interaction of the category. The equality of the charge in the derivative and the
 charge in the vertex is not an assumption: it is what one derivative with one coefficient means, and
 [The Density and the Action of Electrodynamics](the-density-and-the-action-of-electrodynamics.html) states it as the
 minimal-coupling theorem.
 
-**The fermion mass.** $\bar\psi_f\psi_f$ is one structure per species, with coefficient $m_f$. Nine charged species
+**The fermion mass.** $\bar{\tilde{Ξ}}_f\tilde{Ξ}_f$ is one structure per species, with coefficient $m_f$. Nine charged species
 give nine masses. The mass is the only term that pairs the two chiralities, and it is the reason the free fermion's
 two helicities are not separately conserved.
 
@@ -147,7 +147,7 @@ The terms the category cannot write, with the reason for each. The distinction b
   [The Electrodynamic Effective Theory](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html)
   computes their coefficients.
 - **The four-fermion operators.** Dimension six.
-- **$\bar\psiS_{\mu\nu}F_{\mu\nu}\psi$.** Dimension five; it is the anomalous magnetic moment's operator and its
+- **$\bar{\tilde{Ξ}}S_{\mu\nu}F_{\mu\nu}\tilde{Ξ}$.** Dimension five; it is the anomalous magnetic moment's operator and its
   coefficient is a loop effect.
 - **The scalar's $\Xi^{6}$ and $|\Xi|^{6}$.** Dimension six.
 
@@ -185,14 +185,14 @@ census rule reads, and it is worth seeing once in the category itself.
 | object | dimension | consequence |
 |---|---|---|
 | $A_{\imath}$ | $1$ | only $F^{2}$ reaches four; $A^{2}$ is two, $A^{4}$ is four but not invariant |
-| $\psi_f$ | $\tfrac32$ | a bilinear is three, so exactly one derivative or one mass is available |
+| $\tilde{Ξ}_f$ | $\tfrac32$ | a bilinear is three, so exactly one derivative or one mass is available |
 | $\Xi$ | $1$ | a bilinear is two, so two derivatives or a squared mass; a quartic is four |
 | $\partial_{\imath}$ | $1$ | each derivative spends one unit |
 | $F_{\imath\jmath}$ | $2$ | two of them make four, and no more fit |
 
 **Why the fermion is the awkward one.** Its dimension is a half-integer, so no product of fermion bilinears alone can
-reach four: $(\bar\psi\psi)^{2}$ is six and $(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\mathrm{spt}(\imath)})^{2}$ is six. The fermion can only appear in
-pairs $\bar\psi\ldots\psi$, and the ellipsis must have dimension one — one derivative, one mass, or one power of a
+reach four: $(\bar{\tilde{Ξ}}\tilde{Ξ})^{2}$ is six and $(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)})^{2}$ is six. The fermion can only appear in
+pairs $\bar{\tilde{Ξ}}\ldots\tilde{Ξ}$, and the ellipsis must have dimension one — one derivative, one mass, or one power of a
 scalar. That is the structural reason the fermion's list is two rows long and not more, and the reason the four-fermion
 operators sit at dimension six rather than four.
 
@@ -216,9 +216,9 @@ second expansion is the seagull and the seagull is where a naive count goes wron
 **The first expansion.** With $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and the charge matrix inserted,
 
 $$
--\sum_{\imath}\bar\psi_f\,\vec e_{\imath}\,(D_{\imath}\psi_f)\,\vec e_{\mathrm{spt}(\imath)}
-=-\sum_{\imath}\bar\psi_f\,\vec e_{\imath}\,(\partial_{\imath}\psi_f)\,\vec e_{\mathrm{spt}(\imath)}
--2\piϙi\bar\psi_f\,\vec e_{\imath}\,A_{\imath} Q_f\psi_f\,\vec e_{\mathrm{spt}(\imath)} ,
+-\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
+=-\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
+-2\piϙi\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,A_{\imath} Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)} ,
 $$
 
 so the vertex's coefficient is $2\piϙQ_f$, and its sign is fixed by the sign inside the derivative. The
@@ -243,7 +243,7 @@ vertex's: there is no independent parameter. A reader who counts it as a separat
 has counted the Taylor series' second term as a new function.
 
 **Why the fermion has no seagull.** The fermion's vertex carries no momentum factor, so the second-order term is
-$\bar\psi\mathbf{g}_\mu A_\mu\mathbf{g}_\nu A_\nu\psi$, which is dimension six and is not part of the dimension-four list. The asymmetry
+$\bar{\tilde{Ξ}}\mathbf{g}_\mu A_\mu\mathbf{g}_\nu A_\nu\tilde{Ξ}$, which is dimension six and is not part of the dimension-four list. The asymmetry
 between the two matter carriers is the same asymmetry that gave the scalar three slots and the fermion two.
 
 ## The Composites
@@ -336,7 +336,7 @@ states the complementarity: the two layers' row sets are disjoint in content and
 10. The vertex. One, from expanding the one derivative.
 11. $F\tilde F$. Dimension four, a total derivative, coefficient $\theta$ omitted.
 12. The ledger. Twenty rows, $1+9+1+9$.
-13. The dimensions. $[A]=1$, $[\psi]=\tfrac32$, $[\Xi]=1$, $[F]=2$; every row totals four.
+13. The dimensions. $[A]=1$, $[\tilde{Ξ}]=\tfrac32$, $[\Xi]=1$, $[F]=2$; every row totals four.
 14. The seagull. Coefficient $(2\piϙ)^{2}$, fixed by the vertex's; no independent parameter.
 15. The composites. $uud\to+1$, $udd\to0$, $\Delta^{++}\to+2$, $u\bar d\to+1$.
 16. The free layer. $ϙ=0$ deletes every $ϙ$-odd row and keeps the twenty-row skeleton's free half.
@@ -361,7 +361,7 @@ belong to the effective theory. Twenty rows of the display survive, and every ab
 |---|---|
 | $A_\mu$ | the photon, the connection of $U(1)_{\mathrm{em}}$ |
 | $F_{\mu\nu}$ | $\partial_\mu A_\nu-\partial_\nu A_\mu$, the abelian curvature |
-| $\psi_f$ | the Dirac field of charged species $f$ |
+| $\tilde{Ξ}_f$ | the Dirac field of charged species $f$ |
 | $\Xi$ | the optional charged complex scalar |
 | $Q_f$ | the charge of species $f$ in units of $ϙ$ |
 | $ϙ$ | the one charge; $ϙ=-e$ for the electron |

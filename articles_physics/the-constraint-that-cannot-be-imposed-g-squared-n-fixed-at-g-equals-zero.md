@@ -139,7 +139,7 @@ the whole of the article.
 The polar form of the field equation is where the quantum potential appears, and it is also where the mean field's
 meaning is clearest.
 
-**The polar substitution.** Write $\psi=\sqrt{\rho}\,e^{2\pi iS}$. The free equation becomes two real ones: the
+**The polar substitution.** Write $\tilde{Ξ}=\sqrt{\rho}\,e^{2\pi iS}$. The free equation becomes two real ones: the
 continuity equation and the Hamilton–Jacobi equation
 
 $$

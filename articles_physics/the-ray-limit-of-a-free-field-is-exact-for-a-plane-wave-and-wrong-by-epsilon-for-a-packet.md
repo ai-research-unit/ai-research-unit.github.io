@@ -42,10 +42,10 @@ The eikonal substitution produces two equations, and in a free theory the second
 **The substitution.** Write
 
 $$
-\phi(x)=A(x)\,e^{iS(x)/\varepsilon_{\mathrm{ad}}},
+\xi(x)=A(x)\,e^{iS(x)/\varepsilon_{\mathrm{ad}}},
 $$
 
-with $A$ a slowly varying amplitude and $S$ a fast phase. The wave operator acting on $\phi$ gives, order by order
+with $A$ a slowly varying amplitude and $S$ a fast phase. The wave operator acting on $\xi$ gives, order by order
 in $\varepsilon_{\mathrm{ad}}$,
 
 $$

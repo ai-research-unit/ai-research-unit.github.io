@@ -139,7 +139,7 @@ $$
 
 and the trace-channel conditions are the parent's. The first is positivity along the rank-one directions; the
 second is positivity along the identity direction of the quartic's own variables. Without them the potential
-falls as $\phi^{4}$ along a ray, and the finite-amplitude statements of the later articles would have no
+falls as $\xi^{4}$ along a ray, and the finite-amplitude statements of the later articles would have no
 ground.
 
 **Where $\mu_{s}=0$ sits.** The cone is a condition on the quartics. $\mu_{s}$ is not in it, so setting

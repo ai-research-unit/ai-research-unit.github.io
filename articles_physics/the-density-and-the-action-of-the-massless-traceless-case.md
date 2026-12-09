@@ -78,10 +78,10 @@ $$
 two quartics, no quadratic, no cubic — and therefore no dimensionful coefficient and no scale.
 
 **Boundedness, stated correctly.** The quartic is not the traceless one: the trace direction is a field and the
-condition must hold on the whole space. Writing $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$, the
+condition must hold on the whole space. Writing $\Xi=\xi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$, the
 invariant $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ ranges over $[\tfrac14,1]$ — the minimum at the identity-type directions
 such as the even split $\operatorname{diag}(1,1,-1,-1)/2$, the maximum at the rank-one directions
-$|\psi\rangle\langle\psi|$. So boundedness below requires $\lambda_{1}t+\lambda_{2}\ge0$ for every
+$|\tilde{Ξ}\rangle\langle\tilde{Ξ}|$. So boundedness below requires $\lambda_{1}t+\lambda_{2}\ge0$ for every
 $t\in[\tfrac14,1]$, i.e.
 
 $$
@@ -206,8 +206,8 @@ V_{\text{eff}}\supset-\frac{\lambda_{1}^{2}\bigl(\operatorname{tr}\Xi_{0}^{3}\bi
 $$
 
 a sextic in the adjoint suppressed by the trace's mass. So the trace's two jobs are now explicit: it shifts the
-vacuum by an amount of order $\lambda_{1}\phi^{3}/\mu_{s}$ in the $s$-direction, and it induces a
-$(\operatorname{tr}\Xi_{0}^{3})^{2}$ interaction of order $\phi^{6}/\mu_{s}$. Note what the induced operator
+vacuum by an amount of order $\lambda_{1}\xi^{3}/\mu_{s}$ in the $s$-direction, and it induces a
+$(\operatorname{tr}\Xi_{0}^{3})^{2}$ interaction of order $\xi^{6}/\mu_{s}$. Note what the induced operator
 does *not* contain: no $\operatorname{tr}\Xi_{0}^{2}$ term, so the radial stiffness is untouched at tree level,
 and no determinant, so the shape is untouched. The trace renormalises the cubic invariant and nothing else.
 
@@ -241,7 +241,7 @@ entries, because each entry's normalisation depends on the basis convention and 
 $\operatorname{tr}H^{2}$ are convention-free.
 
 **Why the normalisation matters.** Three numbers in the corpus look inconsistent until the normalisation is
-fixed: the fifteen's masses at the identity ($\tfrac32\lambda_{1}\phi^{2}$), the coefficient
+fixed: the fifteen's masses at the identity ($\tfrac32\lambda_{1}\xi^{2}$), the coefficient
 $9\lambda_{1}^{2}/16\pi^{2}$, and the sextic $\operatorname{tr}H^{2}=36\lambda_{1}^{2}$. All three are the
 *canonical* ones, i.e. the ones in which $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ and
 $\operatorname{tr}(\partial\Xi)^{2}=\tfrac12(\partial\chi)^{2}+\tfrac14(\partial s)^{2}$. In the other common

@@ -63,11 +63,11 @@ term the case does not have.
 ## The Constant Solutions
 
 **Inside the bounded region.** Take $\Xi$ constant and traceless. The potential is
-$V_{0}=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ with $f=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$, and $f>0$ everywhere on
+$V_{0}=\xi^{4}f(\mathsf U_{\mathrm{dir}})$ with $f=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$, and $f>0$ everywhere on
 the cone when $\lambda_{2}$ exceeds the bound. So
 
 $$
-V_{0}=0\iff\phi=0\iff\Xi=0 .
+V_{0}=0\iff\xi=0\iff\Xi=0 .
 $$
 
 The classical vacuum is a single point, the symmetry is unbroken, and no direction in field space is
@@ -80,7 +80,7 @@ sits at the origin because that is where its potential is lowest, and its mass t
 
 ## The Two Edges of the Bounded Cone and the Flat Manifolds
 
-**The cone.** $V_{0}=\phi^{4}(\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2})$ with
+**The cone.** $V_{0}=\xi^{4}(\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2})$ with
 $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\in[\tfrac14,1]$, so it is bounded below exactly on
 $\lambda_{1}+4\lambda_{2}\ge0$ and $\lambda_{1}+\lambda_{2}\ge0$. On an edge it is non-negative and vanishes on a
 manifold: that manifold is the case's flat direction, and it exists only on the edge.
@@ -88,14 +88,14 @@ manifold: that manifold is the case's flat direction, and it exists only on the 
 **The negative edge.** Let $\lambda_{1}<0$ and $\lambda_{2}=\lvert\lambda_{1}\rvert$. Then
 
 $$
-V_{0}=\lvert\lambda_{1}\rvert\,\phi^{4}\bigl(1-\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\bigr)\ge0,
+V_{0}=\lvert\lambda_{1}\rvert\,\xi^{4}\bigl(1-\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\bigr)\ge0,
 $$
 
-with equality exactly when $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=1$, i.e. for the rank-one directions $\mathsf U_{\mathrm{dir}}=\lvert\psi\rangle\langle\psi\rvert$.
+with equality exactly when $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=1$, i.e. for the rank-one directions $\mathsf U_{\mathrm{dir}}=\lvert\tilde{Ξ}\rangle\langle\tilde{Ξ}\rvert$.
 So the zero set is the product of the rank-one orbit with the scale:
 
 $$
-\mathcal M_{1}=\bigl\{\,c\,\lvert\psi\rangle\langle\psi\rvert\;:\;c\ge0,\ \lvert\psi\rangle\in\mathbb C^{4}\,\bigr\},
+\mathcal M_{1}=\bigl\{\,c\,\lvert\tilde{Ξ}\rangle\langle\tilde{Ξ}\rvert\;:\;c\ge0,\ \lvert\tilde{Ξ}\rangle\in\mathbb C^{4}\,\bigr\},
 \qquad
 \dim\mathcal M_{1}=1+\dim\mathbb{CP}^{3}=1+6=7,
 $$
@@ -110,7 +110,7 @@ manifold that is flat by tuning and not by symmetry.
 **The positive edge.** Let $\lambda_{1}>0$ and $\lambda_{2}=-\tfrac14\lambda_{1}$. Then
 
 $$
-V_{0}=\lambda_{1}\phi^{4}\Bigl(\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}-\tfrac14\Bigr)\ge0,
+V_{0}=\lambda_{1}\xi^{4}\Bigl(\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}-\tfrac14\Bigr)\ge0,
 $$
 
 with equality at $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=\tfrac14$, i.e. at the even splits — the orbit of $E$ — so
@@ -184,8 +184,8 @@ the infrared sensitivity the applications article describes.
 the only candidate is $\mu_{\Xi}\Xi$. Every quartic term is at least cubic in the fluctuation at $\Xi=0$, so no
 quartic can produce a gap at the symmetric point — it can only produce one at a *displaced* point, which is
 exactly what the one-loop potential does. So the case's spectrum has a gap if and only if the loop generates a
-condensate, and the size of the gap is the curvature of $V_{\text{eff}}$ at $\phi_{*}$,
-$h_{i}\phi_{*}^{2}\sim A\phi_{*}^{2}$ — a number the classical theory cannot supply.
+condensate, and the size of the gap is the curvature of $V_{\text{eff}}$ at $\xi_{*}$,
+$h_{i}\xi_{*}^{2}\sim A\xi_{*}^{2}$ — a number the classical theory cannot supply.
 
 **The trace's dispersion.** $\omega^{2}=\mathbf k^{2}+4\mu_{s}$ with $4\mu_{s}$ the coefficient of
 $\tfrac12 s^{2}$ past the canonical rescaling. In the non-relativistic limit $\omega\simeq2\sqrt{\mu_{s}} +\mathbf k^{2}/(4\sqrt{\mu_{s}})$,
@@ -198,7 +198,7 @@ massless direction, and the crossover is at $\lvert\mathbf k\rvert\sim2\sqrt{\mu
 
 **The theorem.** Section *The Equation at a Constant Configuration* of the field-equation article proves that
 every stationary *direction* has at most two distinct eigenvalues. The proof is worth having in one place:
-stationarity on the sphere $\operatorname{tr}\Xi_{0}^{2}=\phi^{2}$ reads
+stationarity on the sphere $\operatorname{tr}\Xi_{0}^{2}=\xi^{2}$ reads
 $4\lambda_{1}\Xi_{0}^{3}+(4\lambda_{2}\operatorname{tr}\Xi_{0}^{2}-\mu)\Xi_{0}=\nu\mathbb 1$, and multiplying by
 $\Xi_{0}$ exhibits $\Xi_{0}^{4}$ as a combination of $\Xi_{0}^{2}$ and $\Xi_{0}$ — so the minimal polynomial has
 degree at most two and the eigenvalues take at most two values. There are then exactly two patterns,
@@ -211,10 +211,10 @@ distinguished by their multiplicities:
 
 Both are stationary for every $(\lambda_{1},\lambda_{2})$ — the stationarity is the algebra, the choice is the
 couplings — and the amplitude is a separate question, settled by homogeneity: away from the edges there is no
-constant solution with $\phi\neq0$ at all.
+constant solution with $\xi\neq0$ at all.
 
 **Which pattern is a minimum.** On the hyperplane the potential is
-$(\tfrac{\lambda_{1}}{2}+\lambda_{2})\phi^{4}-4\lambda_{1}\phi^{4}\det\mathsf U_{\mathrm{dir}}$, so the direction is decided by
+$(\tfrac{\lambda_{1}}{2}+\lambda_{2})\xi^{4}-4\lambda_{1}\xi^{4}\det\mathsf U_{\mathrm{dir}}$, so the direction is decided by
 the single term $-4\lambda_{1}\det\mathsf U_{\mathrm{dir}}$. The determinant is $-\tfrac{1}{48}$ at $D$ and $+\tfrac{1}{16}$ at
 $E$, so the term is *lowered* at $E$ when $\lambda_{1}>0$ and at $D$ when $\lambda_{1}<0$: the tree prefers the
 two-against-two for a positive quartic and the one-against-three for a negative one. Both patterns are
@@ -222,9 +222,9 @@ stationary for every $(\lambda_{1},\lambda_{2})$ — the stationarity is the ide
 and that is why the corpus can say "the two endpoints" without saying "the two minima".
 
 **The amplitude is a separate question.** Stationarity in the *direction* does not imply stationarity in the
-*amplitude*: along the ray $\phi\mathsf U_{\mathrm{dir}}$ the potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$, whose derivative is
-$4\phi^{3}f$ — zero at $\phi=0$ and, away from it, only where $f$ vanishes. So a constant solution with
-$\phi\neq0$ exists only on the edge of the cone, and elsewhere the only constant solution is $\Xi=0$. That is
+*amplitude*: along the ray $\xi\mathsf U_{\mathrm{dir}}$ the potential is $\xi^{4}f(\mathsf U_{\mathrm{dir}})$, whose derivative is
+$4\xi^{3}f$ — zero at $\xi=0$ and, away from it, only where $f$ vanishes. So a constant solution with
+$\xi\neq0$ exists only on the edge of the cone, and elsewhere the only constant solution is $\Xi=0$. That is
 the precise content of "the tree potential has no condensate in the interior", and it is the reason the case's
 vacuum, if it has one, is a loop effect.
 
@@ -276,7 +276,7 @@ one-loop potential exists to address.
 
 | symbol | meaning |
 | --- | --- |
-| $\mathcal M_{1}$, $\mathcal M_{E}$ | the flat manifolds on the cone's edges, $\{c\lvert\psi\rangle\langle\psi\rvert\}$ and $\{cUEU^{\dagger}\}$ |
+| $\mathcal M_{1}$, $\mathcal M_{E}$ | the flat manifolds on the cone's edges, $\{c\lvert\tilde{Ξ}\rangle\langle\tilde{Ξ}\rvert\}$ and $\{cUEU^{\dagger}\}$ |
 | $t(\mathsf U_{\mathrm{dir}})$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ on $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
 | $7$, $9$ | $1+\dim(\text{orbit})$ at $D$ and at $E$ |
 

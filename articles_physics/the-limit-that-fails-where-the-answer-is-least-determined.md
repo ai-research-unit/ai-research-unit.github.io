@@ -12,12 +12,12 @@ already chosen a vacuum. Where, then, is the corner available?
 **The answer.**
 
 $$
-\boxed{\;\frac{\partial^{2}}{m^{2}}\ \text{exists at the one-loop minimum and nowhere on the flat directions, where fifteen modes stay massless and the vacuum is the whole orbit at } \phi_{*};\ \text{one point, many directions.}\;}
+\boxed{\;\frac{\partial^{2}}{m^{2}}\ \text{exists at the one-loop minimum and nowhere on the flat directions, where fifteen modes stay massless and the vacuum is the whole orbit at } \xi_{*};\ \text{one point, many directions.}\;}
 $$
 
 **The claim.** $\partial^{2}/m^{2}$ needs a mass. At the one-loop minimum the sixteen have generated masses and the
 ratio exists. On the cone's edges the tree is degenerate and the one-loop potential lifts only the *radial*
-direction, so fifteen modes remain massless at leading log and the vacuum is the whole orbit at $\phi_{*}$. So the
+direction, so fifteen modes remain massless at leading log and the vacuum is the whole orbit at $\xi_{*}$. So the
 parameter is defined at one point and undefined on a family — which inverts the corner's usual address. It is not a
 small parameter that fails at a special point; it is one that fails on a family and works at a single point.
 
@@ -60,12 +60,12 @@ is what allows them to be the whole answer.
 
 ## The Parameter at the Minimum
 
-**What exists there.** At $\phi_{*}\mathsf U_{\mathrm{dir},*}$ the sixteen masses are the eigenvalues of $\partial^{2}V_{\mathrm{eff}}$,
+**What exists there.** At $\xi_{*}\mathsf U_{\mathrm{dir},*}$ the sixteen masses are the eigenvalues of $\partial^{2}V_{\mathrm{eff}}$,
 and they are non-zero: the one-loop logarithm adds $2A$ to every diagonal entry and the direction dependence of $c$
 adds off-diagonal structure, so the exact degeneracy of the tree is lifted. The ratio exists, and the corner can be
 applied.
 
-**Why the point is not "where the case is defined".** The case's numbers — $\phi_{*}$, $\mathsf U_{\mathrm{dir},*}$, the spectrum —
+**Why the point is not "where the case is defined".** The case's numbers — $\xi_{*}$, $\mathsf U_{\mathrm{dir},*}$, the spectrum —
 are computed at $\rho\neq0$, at the minimum. The article's guard is that the flat directions are not the case's
 definition; they are the tree's degeneracy, and the case's answer lives away from them.
 
@@ -81,7 +81,7 @@ computation it was supposed to simplify.
 ## The Parameter on the Flat Directions
 
 **The tree's degeneracy.** On the cone's edges $f$ vanishes on an orbit, the tree is degenerate, and every direction in
-the orbit has the same energy. The vacuum is the whole orbit at $\phi_{*}$.
+the orbit has the same energy. The vacuum is the whole orbit at $\xi_{*}$.
 
 **What the loop lifts.** At leading log the one-loop potential lifts only the radial direction. The fifteen
 transverse modes stay massless, so the Hessian at the vacuum has one non-zero eigenvalue and fifteen zeroes. The
@@ -89,7 +89,7 @@ corner's parameter is therefore undefined on fifteen of sixteen directions — o
 
 | locus | the spectrum | $\partial^{2}/m^{2}$ |
 | --- | --- | --- |
-| the one-loop minimum, $\rho=\phi_{*}\neq0$ | sixteen generated masses | defined |
+| the one-loop minimum, $\rho=\xi_{*}\neq0$ | sixteen generated masses | defined |
 | the tree at the symmetric point | sixteen at zero | undefined |
 | the cone's edge, one loop, leading log | one radial lifted, fifteen massless | undefined on the fifteen |
 
@@ -181,7 +181,7 @@ constant-background coefficient is exactly the kind of object the corner is need
 | $\partial^{2}$ | the background's second derivative |
 | $m^{2}$ | a mass squared of the spectrum, the ratio's denominator |
 | $V(\rho)$, $Z(\rho)$ | the potential and the coefficient of $(\partial\rho)^{2}$ |
-| $H$ | the tree scalar Hessian at $\phi=1$ |
+| $H$ | the tree scalar Hessian at $\xi=1$ |
 | $\mathsf U_{\mathrm{dir},*}$ | the selected direction at the one-loop minimum |
 | $A$ | the one-loop coefficient over $64\pi^{2}$ |
 

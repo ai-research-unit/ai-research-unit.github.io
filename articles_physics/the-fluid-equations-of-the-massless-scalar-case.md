@@ -76,7 +76,7 @@ inherits the identity and the reason for it.
 four densities are on an equal footing at tree level here, because the potential is symmetric under the full
 $\mathrm{SU}(4)$ and there is no mass term to distinguish the trace combination. A reader of the parent's chart who
 looks for the privileged diagonal direction will not find it; it appears at one loop, when the Hessian at
-$\phi_{*}\mathsf U_{\mathrm{dir},*}$ distinguishes directions.
+$\xi_{*}\mathsf U_{\mathrm{dir},*}$ distinguishes directions.
 
 ## What Loses Its Linear Term, All Sixteen Times
 
@@ -126,89 +126,89 @@ differ in what they claim, exactly as the particular-cases article's point-not-l
 
 ## The Densities in the Polar Chart
 
-**The chart.** Writing $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$, the four densities of the fluid
-description are the amplitude $\phi$, the energy density, the momentum density along the orbit, and the adjoint
+**The chart.** Writing $\Xi=\xi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$, the four densities of the fluid
+description are the amplitude $\xi$, the energy density, the momentum density along the orbit, and the adjoint
 charge $\rho_{a}$ of the $\mathrm{SU}(4)$ current:
 
 $$
-\varepsilon=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}+V(\phi\mathsf U_{\mathrm{dir}}),
+\varepsilon=\tfrac12\dot\xi^{2}+\tfrac12\xi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}+V(\xi\mathsf U_{\mathrm{dir}}),
 \qquad
-p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}-V,
+p=\tfrac12\dot\xi^{2}+\tfrac12\xi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}-V,
 $$
 
 $$
-\rho_{a}=\phi^{2}\operatorname{tr}\bigl(\mathsf U_{\mathrm{dir}}[t_{a},\dot{\mathsf U_{\mathrm{dir}}}]\bigr).
+\rho_{a}=\xi^{2}\operatorname{tr}\bigl(\mathsf U_{\mathrm{dir}}[t_{a},\dot{\mathsf U_{\mathrm{dir}}}]\bigr).
 $$
 
 The amplitude and the direction carry separate kinetic energies, and the charge is the direction's angular
 momentum. The four equations are the conservation of $\varepsilon$, of the momentum, of $\rho_{a}$, and the Euler
-equation for $\phi$.
+equation for $\xi$.
 
-**What is removed.** The Euler equation for $\phi$ contains $\partial V/\partial\phi$, which in the parent has the
-linear term $2\mu_{\Xi}\phi$. Its absence is the article's boxed claim: the radial equation loses its linear term
-and becomes purely quartic, so $\phi=0$ is a solution for every direction and every amplitude of the other fields.
+**What is removed.** The Euler equation for $\xi$ contains $\partial V/\partial\xi$, which in the parent has the
+linear term $2\mu_{\Xi}\xi$. Its absence is the article's boxed claim: the radial equation loses its linear term
+and becomes purely quartic, so $\xi=0$ is a solution for every direction and every amplitude of the other fields.
 
-**The radial equation, written.** With $V=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ at tree level and the kinetic term
-$\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}$,
+**The radial equation, written.** With $V=\xi^{4}f(\mathsf U_{\mathrm{dir}})$ at tree level and the kinetic term
+$\tfrac12\dot\xi^{2}+\tfrac12\xi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}$,
 
 $$
-\ddot\phi-\phi\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}+4f(\mathsf U_{\mathrm{dir}})\phi^{3}=0
+\ddot\xi-\xi\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}+4f(\mathsf U_{\mathrm{dir}})\xi^{3}=0
 $$
 
-on a homogeneous background, and the last term is the whole force: cubic in $\phi$, with no linear piece. The middle
+on a homogeneous background, and the last term is the whole force: cubic in $\xi$, with no linear piece. The middle
 term is the centrifugal one — the shape's rotation pulls the amplitude outward — and it is why a spinning
 configuration's amplitude does not sit where a static one's does. With the shape at rest the equation is
-$\ddot\phi=-4f\phi^{3}$, whose solutions are not harmonic.
+$\ddot\xi=-4f\xi^{3}$, whose solutions are not harmonic.
 
 **The charge's equation is untouched.** $\dot\rho_{a}=0$ follows from the $\mathrm{SU}(4)$ invariance of the
 potential, and no coefficient in it carries a mass. So the case's fluid has the same conserved charges as the
 parent's and a different radial dynamics — the reason the result can be stated as one sentence about one term.
 
-**The dilaton.** The radial coordinate $\phi$ is the dilaton of the identity article, and its equation is the one
-just written. At one loop the term $4f\phi^{3}$ becomes $4\phi^{3}(f+A\ln(\phi^{2}/\mu^{2})+A/2)$, whose zero is
+**The dilaton.** The radial coordinate $\xi$ is the dilaton of the identity article, and its equation is the one
+just written. At one loop the term $4f\xi^{3}$ becomes $4\xi^{3}(f+A\ln(\xi^{2}/\mu^{2})+A/2)$, whose zero is
 the minimum and whose slope there is the dilaton's mass squared. So the fluid's radial equation and the
 transmutation article's stationary point are the same equation.
 
 ## The Frequency at Small Amplitude
 
-**The oscillator's frequency.** Linearising the radial equation about a small amplitude $\phi_{0}$ in a fixed
-direction, the restoring term is $12f\phi_{0}^{2}$, so
+**The oscillator's frequency.** Linearising the radial equation about a small amplitude $\xi_{0}$ in a fixed
+direction, the restoring term is $12f\xi_{0}^{2}$, so
 
 $$
-\omega^{2}=12f(\mathsf U_{\mathrm{dir}})\,\phi_{0}^{2},
+\omega^{2}=12f(\mathsf U_{\mathrm{dir}})\,\xi_{0}^{2},
 $$
 
 which vanishes with the amplitude: there is no frequency at zero amplitude, and the "oscillation" about $\Xi=0$ is
 not an oscillation at all but a coast. That is the fluid's version of "the Hessian vanishes on the sixteen".
 
-**The approach to $\Xi=0$.** A trajectory released at rest at $\phi_{0}$ reaches $\phi=0$ in a finite time
-$\propto1/\sqrt{f}\phi_{0}$, because the force is cubic and the equation is $\ddot\phi\propto-\phi^{3}$ — the
+**The approach to $\Xi=0$.** A trajectory released at rest at $\xi_{0}$ reaches $\xi=0$ in a finite time
+$\propto1/\sqrt{f}\xi_{0}$, because the force is cubic and the equation is $\ddot\xi\propto-\xi^{3}$ — the
 Euler-elastica time, not a sine. A reader expecting exponential approach has used the parent's linear term.
 
-**The one-loop frequency.** At the minimum the curvature is $8A\phi_{*}^{2}$ in the radial direction and
-$2h_{i}\phi_{*}^{2}$ in the shape directions, so the fluid has one dilaton frequency $\sqrt{8A}\,\phi_{*}$ and
-fifteen shape frequencies $\sqrt{2h_{i}}\,\phi_{*}$. The ratios are the coefficients', and the common factor is the
+**The one-loop frequency.** At the minimum the curvature is $8A\xi_{*}^{2}$ in the radial direction and
+$2h_{i}\xi_{*}^{2}$ in the shape directions, so the fluid has one dilaton frequency $\sqrt{8A}\,\xi_{*}$ and
+fifteen shape frequencies $\sqrt{2h_{i}}\,\xi_{*}$. The ratios are the coefficients', and the common factor is the
 transmuted scale.
 
 ## The One-Loop Insertion
 
 **What it adds.** The effective potential's quadratic term in the fluctuation is an effective mass
-$m_{i}^{2}=h_{i}^{\mathrm{eff}}\phi^{2}$, so the fluid's pressure acquires a term that is not quartic:
+$m_{i}^{2}=h_{i}^{\mathrm{eff}}\xi^{2}$, so the fluid's pressure acquires a term that is not quartic:
 
 $$
-p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}-V_{0}-V_{1},
+p=\tfrac12\dot\xi^{2}+\tfrac12\xi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}-V_{0}-V_{1},
 \qquad
-V_{1}=\phi^{4}\bigl[A\ln(\phi^{2}/\mu^{2})+B\bigr],
+V_{1}=\xi^{4}\bigl[A\ln(\xi^{2}/\mu^{2})+B\bigr],
 $$
 
-and the radial equation gains the logarithm's derivative, $4A\phi^{3}(\ln+1/2)$. That is a *cubic* modification, not
+and the radial equation gains the logarithm's derivative, $4A\xi^{3}(\ln+1/2)$. That is a *cubic* modification, not
 a linear one: the one-loop potential is still homogeneous of degree four up to the logarithm, so the fluid remains
 stiffness-free except through the logarithm's scale.
 
 **Why this is the right way to say it.** The fluid does not acquire a mass term from the loop; it acquires a
 preferred amplitude and, about that amplitude, a curvature. The distinction is the same as in the identity
 article: the loop breaks the dilatation, it does not add a mass parameter to the action. A fluid article that
-inserted "$+\mu^{2}\phi^{2}$" would have written the parent's term, which is the one thing the case does not have.
+inserted "$+\mu^{2}\xi^{2}$" would have written the parent's term, which is the one thing the case does not have.
 
 **What the insertion does to the EOS.** At tree level $p=\rho/3$ only in the radiation sense of a homogeneous
 oscillating scalar; for a condensate at rest $p=-V$ and $w=-1$. The one-loop potential's negative value at the
@@ -225,27 +225,27 @@ inhomogeneous configurations, where the gradient terms make the fluid's vorticit
 ## Checks
 
 1. The chart and the fifteen vorticities contain no coefficient; continuity is an identity.
-2. At $\mu_{\Xi}=0$ every density's force is a cubic polynomial and $\omega^{2}=12f\phi_{0}^{2}$ vanishes with the
+2. At $\mu_{\Xi}=0$ every density's force is a cubic polynomial and $\omega^{2}=12f\xi_{0}^{2}$ vanishes with the
    amplitude.
 3. The trace combination has no $4\mu_{s}$ either; the trace direction is distinguished by its coupling, not its
    mass.
-4. The radial equation's force term is $4f\phi^{3}$, cubic, with no linear piece.
+4. The radial equation's force term is $4f\xi^{3}$, cubic, with no linear piece.
 5. $\dot\rho_{a}=0$ is untouched by the deletions.
 6. The one-loop insertion is a cubic modification plus the logarithm, not a mass term.
-7. At the minimum: one dilaton frequency $\sqrt{8A}\,\phi_{*}$ and fifteen $\sqrt{2h_{i}}\,\phi_{*}$.
+7. At the minimum: one dilaton frequency $\sqrt{8A}\,\xi_{*}$ and fifteen $\sqrt{2h_{i}}\,\xi_{*}$.
 
 ## Five-Sentence Summary
 
 1. The polar chart, the fifteen vorticities and the continuity identity are inherited whole, because they contain
    no coefficient.
-2. All sixteen densities lose their linear term, so the small-amplitude frequency is $\omega^{2}=12f\phi_{0}^{2}$ and
+2. All sixteen densities lose their linear term, so the small-amplitude frequency is $\omega^{2}=12f\xi_{0}^{2}$ and
    vanishes with the amplitude.
 3. The radial Euler equation becomes purely quartic, so the fluid's pressure vanishes with the density and supplies
    no stiffness: it cannot choose its own density.
 4. The conserved adjoint charges are untouched; the dilaton is the radial coordinate and its equation is the
    transmutation article's stationary condition.
 5. The one-loop potential inserts a cubic modification and a logarithm, not a mass term, and at the minimum the
-   fluid has one dilaton and fifteen shape frequencies, all proportional to $\phi_{*}$.
+   fluid has one dilaton and fifteen shape frequencies, all proportional to $\xi_{*}$.
 
 ## One-Sentence Version
 
@@ -258,8 +258,8 @@ frequency exists only because the loop made one.
 | --- | --- |
 | $\rho_{k}$ | the four diagonal densities |
 | $\Omega_{\imath,kl}$ | the fifteen vorticities |
-| $\phi$, $\mathsf U_{\mathrm{dir}}$ | the dilaton and the shape |
-| $f(\mathsf U_{\mathrm{dir}})$ | the tree potential's shape function, $V_{0}=\phi^{4}f$ |
+| $\xi$, $\mathsf U_{\mathrm{dir}}$ | the dilaton and the shape |
+| $f(\mathsf U_{\mathrm{dir}})$ | the tree potential's shape function, $V_{0}=\xi^{4}f$ |
 
 ## Further Reading
 

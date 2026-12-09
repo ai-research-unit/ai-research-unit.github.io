@@ -38,7 +38,7 @@ protects.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with four
 $+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and the quantum is $2\pi$
-throughout. The coupling is $2\piϙ$, so the interaction term is $-(2\piϙ)\bar\psi\tilde A_\Phi\psi$ and the vertex
+throughout. The coupling is $2\piϙ$, so the interaction term is $-(2\piϙ)\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde A_\Phi\tilde{Ξ}_{\mathrm{sp}}$ and the vertex
 is $ϙL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ once the $2\pi$ is absorbed into the charge's definition.
 
 ## The Substitution
@@ -64,7 +64,7 @@ Two even fields give $AB-BA$, the commutator; two odd fields give $AB+BA$, the a
 field give the commutator again. A fermion bilinear is even, so the two sectors commute and the Fock space is their
 tensor product. The statistics is the parity's, and the bracket is one bracket with the sign the parity supplies.
 
-**The coupling is not promoted.** The interaction term is $-(2\piϙ)\bar\psi\tilde A_\Phi\psi$, and the promotion
+**The coupling is not promoted.** The interaction term is $-(2\piϙ)\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde A_\Phi\tilde{Ξ}_{\mathrm{sp}}$, and the promotion
 changes the fields in it, not its coefficient. The $2\pi$ in the coupling and the $2\pi$ in the bracket are the
 same constant in two places, and they are not multiplied: a vertex is an operator insertion and a bracket is a
 commutator. This is why the promoted vertex is the classical one, $ϙL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$: the promotion adds no vertex of
@@ -235,7 +235,7 @@ and the fermion obeys the Dirac equation, now for the operator field. The Hamilt
 same density, normal-ordered, and it generates the promoted time evolution:
 
 $$
-H=\int\mathrm d^{3}r\;\bigl(\Pi_\mu\partial_0A_\mu+\pi_\psi\partial_0\psi-\mathcal L\bigr)_{\text{normal-ordered}} .
+H=\int\mathrm d^{3}r\;\bigl(\Pi_\mu\partial_0A_\mu+\pi_\tilde{Ξ}_{\mathrm{sp}}\partial_0\tilde{Ξ}_{\mathrm{sp}}-\mathcal L\bigr)_{\text{normal-ordered}} .
 $$
 
 **The normal ordering.** It moves the annihilation operators to the right and sets the vacuum energy to zero. It is

@@ -43,7 +43,7 @@ $$
 The trace is written as a path integral over imaginary time:
 
 $$
-Z=\int\mathcal D\phi\,e^{-S_E[\phi]},
+Z=\int\mathcal D\xi\,e^{-S_E[\xi]},
 \qquad
 S_E=\int_0^\beta\mathrm d\tau\int\mathrm d^3x\,\mathcal L_E .
 $$
@@ -59,8 +59,8 @@ at the end; the imaginary-time computation is the one that factorises over the m
 The compact imaginary time admits a Fourier series:
 
 $$
-\phi(\tau,\mathbf x)=\frac{1}{\beta}\sum_n\int\frac{\mathrm d^3k}{(2\pi)^3}
-e^{i(\omega_n\tau+\mathbf k\cdot\mathbf x)}\tilde\phi_n(\mathbf k).
+\xi(\tau,\mathbf x)=\frac{1}{\beta}\sum_n\int\frac{\mathrm d^3k}{(2\pi)^3}
+e^{i(\omega_n\tau+\mathbf k\cdot\mathbf x)}\tilde\xi_n(\mathbf k).
 $$
 
 The frequencies are the Matsubara frequencies:

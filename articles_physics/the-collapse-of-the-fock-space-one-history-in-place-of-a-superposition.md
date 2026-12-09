@@ -18,8 +18,8 @@ both sides of the corner and the cross section cannot.
 **The answer.**
 
 $$
-\boxed{\;G_2=\underbrace{\tfrac12\langle\{\phi(x),\phi(y)\}\rangle}_{\text{survives, a Green's function}}
-+\underbrace{\tfrac12\langle[\phi(x),\phi(y)]\rangle}_{\text{vanishes with}\ \frac{1}{2\pi},\ \text{the amplitude}}.\;}
+\boxed{\;G_2=\underbrace{\tfrac12\langle\{\xi(x),\xi(y)\}\rangle}_{\text{survives, a Green's function}}
++\underbrace{\tfrac12\langle[\xi(x),\xi(y)]\rangle}_{\text{vanishes with}\ \frac{1}{2\pi},\ \text{the amplitude}}.\;}
 $$
 
 **The four parts.** (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$; the coordinate is the one the commutator carries. (2) The term
@@ -42,7 +42,7 @@ The promotion is a substitution, and the substitution has a parameter in it.
 **The mode expansion.** A free field is written
 
 $$
-\phi(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
+\xi(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
 \left(a_p e^{-ip\cdot x}+a^{\dagger}_p e^{ip\cdot x}\right),
 $$
 
@@ -57,7 +57,7 @@ superposition of occupation numbers.
 
 **The coherent-state reading.** A coherent state $|\alpha\rangle$ with $a|\alpha\rangle=\alpha|\alpha\rangle$ has
 width $\sqrt{\frac{1}{2\pi}}$ in the field; as $\varepsilon_{\mathrm{cls}}\to0$ it becomes a delta function on the classical configuration
-$\phi_{\mathrm{cl}}$. The classical limit is the statement that the state becomes an eigenstate of the field with
+$\xi_{\mathrm{cl}}$. The classical limit is the statement that the state becomes an eigenstate of the field with
 zero spread, and the eigenstate is the history.
 
 **What the collapse is not.** It is not decoherence. Decoherence selects one branch of a superposition and leaves
@@ -71,8 +71,8 @@ The two-point function is the object the chain computes, and it splits into two 
 **The decomposition.** For any field,
 
 $$
-\langle\phi(x)\phi(y)\rangle
-=\tfrac12\langle\{\phi(x),\phi(y)\}\rangle+\tfrac12\langle[\phi(x),\phi(y)]\rangle .
+\langle\xi(x)\xi(y)\rangle
+=\tfrac12\langle\{\xi(x),\xi(y)\}\rangle+\tfrac12\langle[\xi(x),\xi(y)]\rangle .
 $$
 
 The first term is the Hadamard function, symmetric under $x\leftrightarrow y$; the second is the commutator function,
@@ -82,7 +82,7 @@ first is the sum of the vacuum fluctuation and the classical correlation.
 **The commutator function.** Explicitly,
 
 $$
-[\phi(x),\phi(y)]=\frac{1}{2\pi}\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
+[\xi(x),\xi(y)]=\frac{1}{2\pi}\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
 \left(e^{-ip\cdot(x-y)}-e^{ip\cdot(x-y)}\right),
 $$
 
@@ -108,7 +108,7 @@ explains every "readable on both sides" statement in the plan.
 The classical solutions are the configurations the collapsed state is peaked on, and their Green's function is what
 survives.
 
-**The equation.** The classical field solves $K\phi=J$, where $K$ is the quadratic operator of the density. The
+**The equation.** The classical field solves $K\xi=J$, where $K$ is the quadratic operator of the density. The
 Green's function is its inverse, $KG=\delta$. The inverse is a property of the operator, not of a state, so it is the
 same object before and after the promotion's inverse.
 
@@ -131,7 +131,7 @@ the difference is the whole of the corner's content.
 The propagator and the cross section sit next to each other in every textbook and behave completely differently at
 the corner.
 
-**The propagator.** It is an inverse. It appears in the classical response $\phi=GJ$ and in the quantum two-point
+**The propagator.** It is an inverse. It appears in the classical response $\xi=GJ$ and in the quantum two-point
 function, and the two appearances are the same formula because the symmetric part of the two-point function is the
 inverse. Nothing about the inverse needs an amplitude.
 
@@ -195,10 +195,10 @@ boxed equation of the introduction makes in the language of the two-point functi
    commutative at $\varepsilon_{\mathrm{cls}}=0$.
 2. The number operator. $[N,a_p]=-\frac{1}{2\pi} a_p\to0$, so $N$ becomes a $c$-number and the tower of $n$-particle states
    collapses to one label.
-3. The split. $G_2=\tfrac12\langle\{\phi\phi\}\rangle+\tfrac12\langle[\phi\phi]\rangle$; the second term is
+3. The split. $G_2=\tfrac12\langle\{\xi\xi\}\rangle+\tfrac12\langle[\xi\xi]\rangle$; the second term is
    $\frac{1}{2\pi}$ times a fixed distribution.
 4. The massless Green's function. $G(x)=1/(4\pi^{2}(x^{2}-i\epsilon))$, with no $\frac{1}{2\pi}$ in it.
-5. The ratio. $|[\phi,\phi]|/|\{\phi,\phi\}|=\mathcal O(\frac{1}{2\pi})$, so the deleted part is a fraction $\frac{1}{2\pi}$ of the
+5. The ratio. $|[\xi,\xi]|/|\{\xi,\xi\}|=\mathcal O(\frac{1}{2\pi})$, so the deleted part is a fraction $\frac{1}{2\pi}$ of the
    kept part — and the fraction is what a cross section measures.
 6. The rate. $S=1$ gives $\mathcal M=0$; $|\mathcal M|^{2}=0$ and the flux is nonzero, so the cross section is
    $0/0$ rather than a number.
@@ -223,8 +223,8 @@ gone with the algebra.
 | $a_p,a_p^{\dagger}$ | the mode amplitudes |
 | $N$ | the number operator $a^{\dagger}a$ |
 | $G_2$ | the two-point function |
-| $[\phi,\phi]$ | the commutator function, the antisymmetric part |
-| $\{\phi,\phi\}$ | the Hadamard function, the symmetric part |
+| $[\xi,\xi]$ | the commutator function, the antisymmetric part |
+| $\{\xi,\xi\}$ | the Hadamard function, the symmetric part |
 | $G(x-y)$ | the classical Green's function |
 | $N$ | the number operator |
 | $a$, $a^{\dagger}$ | the annihilation and creation operators of one mode |

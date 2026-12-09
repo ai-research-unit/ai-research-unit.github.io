@@ -42,7 +42,7 @@ The Darwin term is what the interaction's $v^{2}$ coefficient is, and the coeffi
 about the expansion.
 
 **The starting point.** The interaction of two charges is
-$L_{\mathrm{int}}=-\rho\varphi+\mathbf j\cdot\mathbf A$ with the Liénard–Wiechert potentials. Expanding the potentials
+$L_{\mathrm{int}}=-\rho\omicron_{\mathrm{pot}}+\mathbf j\cdot\mathbf A$ with the Liénard–Wiechert potentials. Expanding the potentials
 in $v$ and keeping the terms that contribute at order $v^{2}$ to the Lagrangian gives the Darwin term.
 
 **What "exact at its order" means.** At order $v^{2}$ the coefficient is fixed by the charge density and the

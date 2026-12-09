@@ -20,7 +20,7 @@ J_{\imath}=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}},
 T_{\imath\jmath}=F_{\imath\alpha}F_{\jmath\alpha}-\tfrac14\delta_{\imath\jmath}F^{2}
 +T^{\text{matter}}_{\imath\jmath},
 \qquad
-T_{\imath\imath}=0\ \text{(Maxwell)},\qquad m_f\bar\psi_f\psi_f\ \text{(Dirac)} .
+T_{\imath\imath}=0\ \text{(Maxwell)},\qquad m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f\ \text{(Dirac)} .
 \;}
 $$
 
@@ -34,18 +34,18 @@ not solve the conservation laws. It derives the two currents, performs the impro
 
 ## The Phase Current
 
-**The derivation.** The density is invariant under the global phase $\psi_f\mapsto e^{2\pi iϙQ_f\theta}\psi_f$,
+**The derivation.** The density is invariant under the global phase $\tilde{Ξ}_f\mapsto e^{2\pi iϙQ_f\theta}\tilde{Ξ}_f$,
 $\Xi\mapsto e^{2\pi iϙ\theta}\Xi$. The Noether current of a symmetry acting on the matter fields, written in terms
 of the connection it couples to, is
 
 $$
 J_{\imath}=\frac{\partial\mathcal L_{\mathrm{em}}}{\partial(\partial_{\imath}\varsigma)}\,\delta\varsigma
 =-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}}
-=2\piϙ\sum_f\left(i\bar\psi_f\,\vec e_{\imath}\,Q_f\,\psi_f\,\vec e_{\mathrm{spt}(\imath)}\right) ,
+=2\piϙ\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}\right) ,
 $$
 
 the last equality because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, so
-$\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-2\piϙQ\left(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\mathrm{spt}(\imath)}\right)$, the $i$ of the
+$\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-2\piϙQ\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\right)$, the $i$ of the
 kinetic term cancelling the $i$ inside the covariant derivative. The scalar, when present, adds its own term,
 $ϙ\,\Xi^{\natural}i\overleftrightarrow{\partial} _{\imath}\Xi$.
 
@@ -68,7 +68,7 @@ statements agree on shell, and the second is stronger: it says the current's con
 Maxwell's equation but of the structure that makes Maxwell's equation gauge invariant.
 
 **The charge.** $Q_{\text{tot}}=\int\mathrm d^{3}r\,J_0$ is the total charge, and its conservation is the integrated
-form. In the corpus's units $J_0=2\piϙ\sum_f\psi_f^{\dagger}Q_f\psi_f$ is the charge density, and the electron's
+form. In the corpus's units $J_0=2\piϙ\sum_f\tilde{Ξ}_f^{\dagger}Q_f\tilde{Ξ}_f$ is the charge density, and the electron's
 $ϙ=-e$ gives the sign that makes the electron's charge negative and the proton's positive.
 
 ## The Canonical Stress Tensor
@@ -77,10 +77,10 @@ $ϙ=-e$ gives the sign that makes the electron's charge negative and the proton'
 
 $$
 T^{\text{can}}_{\imath\jmath}
-=\frac{\partial\mathcal L}{\partial(\partial_{\imath}\phi)}\,\partial_{\jmath}\phi-\delta_{\imath\jmath}\mathcal L ,
+=\frac{\partial\mathcal L}{\partial(\partial_{\imath}\xi)}\,\partial_{\jmath}\xi-\delta_{\imath\jmath}\mathcal L ,
 $$
 
-summed over every field $\phi$. For the Maxwell field alone,
+summed over every field $\xi$. For the Maxwell field alone,
 
 $$
 T^{\text{can}}_{\imath\jmath}=-F_{\imath\alpha}\partial_{\jmath} A_\alpha+\tfrac14\delta_{\imath\jmath}F^{2}.
@@ -172,7 +172,7 @@ $$
 The vanishing is exact, classical, and independent of the field's value: it is a consequence of the dimension and of
 the coefficient $\tfrac14$, which is the coefficient that makes the energy positive. The two facts are the same fact.
 
-**Dirac: the mass.** For a free Dirac field the improved tensor's trace is $m_f\bar\psi_f\psi_f$: the mass is the only
+**Dirac: the mass.** For a free Dirac field the improved tensor's trace is $m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f$: the mass is the only
 dimensionful parameter, and the trace is its response to a rescaling. A massless fermion has a traceless tensor
 classically, and the trace reappears at one loop — that is the anomaly.
 
@@ -196,10 +196,10 @@ a consistency condition and not a coincidence, and it is checked by computing bo
 
 ## The Matter's Stress
 
-**The fermion's canonical tensor.** $T^{\text{can}}_{\imath\jmath}=\tfrac{i}{2}\bigl(\bar\psiiL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} \partial_{\jmath}\psi-\partial_{\jmath}\left(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\mathrm{spt}(\imath)}\right)\bigr)-\delta_{\imath\jmath}\mathcal L$
+**The fermion's canonical tensor.** $T^{\text{can}}_{\imath\jmath}=\tfrac{i}{2}\bigl(\bar{\tilde{Ξ}}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} \partial_{\jmath}\tilde{Ξ}-\partial_{\jmath}\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\right)\bigr)-\delta_{\imath\jmath}\mathcal L$
 is not
 symmetric either; the Belinfante improvement with the spin current of the spinor makes it symmetric, and the result is
-the standard symmetric tensor whose $T_{00}$ is $\psi^{\dagger}H\psi$.
+the standard symmetric tensor whose $T_{00}$ is $\tilde{Ξ}^{\dagger}H\tilde{Ξ}$.
 
 **The fluid's reading.** The same $T_{\imath\jmath}$ is what the fluid slot decomposes into an energy density, a
 pressure and a shear. A spin fluid adds a couple stress, and the Frenkel condition is the statement that the spin
@@ -220,7 +220,7 @@ Noether current of a symmetry, and each fails in a different way.
 | current | symmetry | classical conservation | quantum fate |
 |---|---|---|---|
 | $J_{\imath}$ | local phase | $\partial_{\imath} J_{\imath}=0$, identically | exact |
-| $J^{5}_{\imath}$ | chiral phase, $m_f=0$ | $\partial_{\imath} J^{5}_{\imath}=2m_f\left(\bar\psi\,\psi\,\vec e_z\right)$ | anomalous: $+ϙ^{2}F\tilde F/(16\pi^{2})$ |
+| $J^{5}_{\imath}$ | chiral phase, $m_f=0$ | $\partial_{\imath} J^{5}_{\imath}=2m_f\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$ | anomalous: $+ϙ^{2}F\tilde F/(16\pi^{2})$ |
 | $T_{\imath\jmath}$ | translations | $\partial_{\jmath} T_{\imath\jmath}=0$ | exact |
 | $D_{\imath}=x_{\jmath} T_{\jmath\imath}$ | dilations, $m_f=0$ | $\partial_{\imath} D_{\imath}=T_{\mu\mu}=0$ | anomalous: $+\beta F^{2}/(2ϙ)$ |
 
@@ -245,7 +245,7 @@ category would have no charge to call its own.
 
 ## Checks
 
-1. The phase current. $J_{\imath}=-\partial\mathcal L/\partial A_{\imath}=2\piϙ\sum_f\left(i\bar\psi_f\,\vec e_{\imath}\,Q_f\,\psi_f\,\vec e_{\mathrm{spt}(\imath)}\right)$.
+1. The phase current. $J_{\imath}=-\partial\mathcal L/\partial A_{\imath}=2\piϙ\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}\right)$.
 2. The source. $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the theorem's current is Maxwell's right-hand side.
 3. Conservation, two ways. Field equation plus antisymmetry; second Noether off shell.
 4. The canonical tensor. Asymmetric, gauge-dependent; the change is a total derivative plus a field-equation term.
@@ -255,7 +255,7 @@ category would have no charge to call its own.
 8. The energy. $T_{00}=\tfrac12(E^{2}+B^{2})$, checked from $F^{2}=2(B^{2}-E^{2})$.
 9. The momentum. $T_{0i}=(\vec E\times\vec B)_i$, checked on the components.
 10. The trace. $\delta_{\imath\imath}=4$ gives $F^{2}-F^{2}=0$.
-11. The fermion's trace. $m_f\bar\psi_f\psi_f$; zero for $m_f=0$ classically.
+11. The fermion's trace. $m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f$; zero for $m_f=0$ classically.
 12. The quantum trace. $\beta/(2ϙ)F^{2}$, coefficient $\alpha/(6\pi)$ per species.
 13. The balance. $\partial_{\jmath} T_{\imath\jmath}=-F_{\imath\alpha}J_\alpha$; total conserved.
 14. The freedom. A conformal superpotential survives; for Maxwell none exists.

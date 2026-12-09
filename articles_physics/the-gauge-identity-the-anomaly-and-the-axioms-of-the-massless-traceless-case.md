@@ -80,7 +80,7 @@ coefficient, or a case that deleted a fermion. None of those is this case.
 **The classical trace.** For a four-dimensional theory with a potential, the stress tensor's trace is
 
 $$
-T^{\mu}_{\ \mu}=4V-\sum_{\imath}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}
+T^{\mu}_{\ \mu}=4V-\sum_{\imath}\xi_{i}\frac{\partial V}{\partial\xi_{i}}
 $$
 
 on a constant background. For the case's potential, on the traceless hyperplane $s=0$,
@@ -139,7 +139,7 @@ connection stays massless at every order. The case's gauge group is $\mathrm{SU}
 the identity is the parent's word for word: no coefficient in it carries $\mu_{\Xi}$, because $\mu_{\Xi}$ is a
 scalar mass and the identity is a consequence of the gauge symmetry alone.
 
-**What a scalar background would do.** At $\Xi=\phi\mathsf U_{\mathrm{dir}}\neq0$ the identity changes character: the fifteen
+**What a scalar background would do.** At $\Xi=\xi\mathsf U_{\mathrm{dir}}\neq0$ the identity changes character: the fifteen
 connections split into the unbroken ones and the broken ones, and for the broken ones the transverse projector
 is replaced by $k_{\mu}k_{\nu}/k^{2}-g_{\mu\nu}$ plus a longitudinal piece proportional to the would-be
 Goldstone's coupling. That is the standard Higgs mechanism and it is the parent's, not the case's — the case's
@@ -188,7 +188,7 @@ that it does not.
 
 1. The BRST transformations and the identities contain no $\mu_{\Xi}$.
 2. The gauge anomaly cancels by the quartet–conjugate pair, as in the parent.
-3. $T^{\mu}_{\ \mu}=4V-\sum\varphi\partial_{\varphi}V$ vanishes on $s=0$ for the two-quartic potential.
+3. $T^{\mu}_{\ \mu}=4V-\sum\xi\partial_{\xi}V$ vanishes on $s=0$ for the two-quartic potential.
 4. Off the hyperplane the classical trace is $2\mu_{s}s^{2}$.
 5. The one-loop trace is the sum of the beta functions' terms and the anomalous dimension's.
 6. The case's classical trace vanishes identically, so the anomaly is the entire trace.

@@ -86,13 +86,13 @@ diverge logarithmically and the divergence is physical: it is the statement that
 - **The fictitious mass.** Give each of the fifteen a mass $\epsilon$, compute, and check that the
   $\epsilon$-dependence cancels in every renormalised quantity. This is the standard device and it is legitimate
   as long as the quantity computed is infrared-safe.
-- **Differentiation in the background.** Compute the potential's derivatives with respect to $\phi$ rather than
+- **Differentiation in the background.** Compute the potential's derivatives with respect to $\xi$ rather than
   the potential itself. Each derivative lowers the degree of infrared sensitivity by one power of the
   propagator, and the direction-dependent coefficient $A(\mathsf U_{\mathrm{dir}})$ — a sum of mass-squared eigenvalues squared —
-  is finite in the infrared because it is a difference of logarithms at fixed $\phi$.
+  is finite in the infrared because it is a difference of logarithms at fixed $\xi$.
 
 **The statement the case needs.** The object the case computes is not the potential's absolute value, which is
-infrared-divergent and scheme-dependent, but its *shape*: the coefficient of $\ln(\phi^{2}/\mu^{2})$ and the
+infrared-divergent and scheme-dependent, but its *shape*: the coefficient of $\ln(\xi^{2}/\mu^{2})$ and the
 finite part beside it. Both are infrared-finite, and neither depends on which of the two devices is used.
 
 **What the infrared does to the subtraction.** Nothing in the ultraviolet roster. The infrared divergence is
@@ -102,16 +102,16 @@ infrared-safe observables.
 
 ## The Finite Part
 
-**The form.** In the background $\Xi=\phi\mathsf U_{\mathrm{dir}}$ the one-loop potential's logarithm has a coefficient and a
+**The form.** In the background $\Xi=\xi\mathsf U_{\mathrm{dir}}$ the one-loop potential's logarithm has a coefficient and a
 constant,
 
 $$
-V_{\text{one loop}}=\phi^{4}\Bigl[A(\mathsf U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],
+V_{\text{one loop}}=\xi^{4}\Bigl[A(\mathsf U_{\mathrm{dir}})\ln\frac{\xi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],
 \qquad
 B(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\sum_{\imath n_ik_i^{2}\bigl(\ln k_i-c_i\bigr),
 $$
 
-where $k_i$ are the mass-squared eigenvalues in units of $\phi^{2}$ and $c_i$ are the scheme's constants
+where $k_i$ are the mass-squared eigenvalues in units of $\xi^{2}$ and $c_i$ are the scheme's constants
 ($\tfrac32$ for scalars and fermions, $\tfrac56$ for connections). The two functions are the case's central
 objects, and §*The Effective Theory* states them; the regulator's job is to say that both are scheme-finite and
 that their difference across directions is regulator-independent.
@@ -162,9 +162,9 @@ $A$ as not.
 
 **The order of limits.** The case has three scales — the ultraviolet cutoff, the renormalisation scale $\mu$, and
 the infrared regulator $\epsilon$ — and the limits do not commute. Taking $\epsilon\to0$ before $\mu$ is fixed
-gives logarithms of $\epsilon/\mu$; taking $\mu$ to the infrared first gives logarithms of $\phi/\epsilon$. The
+gives logarithms of $\epsilon/\mu$; taking $\mu$ to the infrared first gives logarithms of $\xi/\epsilon$. The
 physical statement is the one in which the infrared regulator is replaced by the loop-generated mass
-$h_{i}\phi_{*}^{2}$, because that is what actually cuts the region off in the broken phase; the article states
+$h_{i}\xi_{*}^{2}$, because that is what actually cuts the region off in the broken phase; the article states
 the regulated result and the replacement, and it does not pretend the two are the same computation.
 
 ## What the Regulator Does Not Do
@@ -181,7 +181,7 @@ parent's.
 3. $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$, so $\mu_{\Xi}=0$ is radiatively stable.
 4. $b_0=\tfrac{44}{3}-\tfrac{8}{3}-\tfrac23=\tfrac{34}{3}$ from the unchanged content.
 5. The infrared needs a regulator because fifteen masses are zero; the fictitious mass and the
-   differentiation-in-$\phi$ devices agree.
+   differentiation-in-$\xi$ devices agree.
 6. $A(\mathsf U_{\mathrm{dir}})$ and $B(\mathsf U_{\mathrm{dir}})$ are infrared-finite; the absolute value of $V$ is not.
 7. No counterterm removes the finite part or the direction dependence.
 
@@ -200,7 +200,7 @@ two objects the effective theory is built from.
 | --- | --- |
 | $\epsilon$ | $4-d$ in $d=4-2\epsilon$ |
 | $\delta\mu_{\Xi}$ | the counterterm the case does not have |
-| $k_i$ | mass-squared eigenvalues in units of $\phi^{2}$ |
+| $k_i$ | mass-squared eigenvalues in units of $\xi^{2}$ |
 | $c_i$ | $\tfrac32$ (scalars, fermions), $\tfrac56$ (connections) |
 | $A(\mathsf U_{\mathrm{dir}})$, $B(\mathsf U_{\mathrm{dir}})$ | the logarithm's coefficient and the finite part |
 

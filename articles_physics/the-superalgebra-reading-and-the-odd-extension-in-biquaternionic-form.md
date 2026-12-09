@@ -250,7 +250,7 @@ the third step using $u^{2}=q(u)e_t$, which is central and may be moved past $s$
 
 **The partner potentials.** With $A=\tfrac{1}{\sqrt2}(p+iW)$ the potentials are $V_\pm=W^{2}\mp W'$, $W$ the superpotential. The two are the two values of one Hermitian element, and the statement that their spectra agree above zero is a statement about that element, not about two unrelated problems.
 
-**Unbroken supersymmetry.** A zero-energy state exists exactly when $A\psi=0$ has a normalisable solution, which is exactly when $\int W$ is bounded at both ends. The zero mode is the ground state, and its existence is the criterion that the supersymmetry is unbroken — a spectral statement, not a symmetry-breaking parameter.
+**Unbroken supersymmetry.** A zero-energy state exists exactly when $A\tilde{Ξ}=0$ has a normalisable solution, which is exactly when $\int W$ is bounded at both ends. The zero mode is the ground state, and its existence is the criterion that the supersymmetry is unbroken — a spectral statement, not a symmetry-breaking parameter.
 
 **The Witten index.** $\mathrm{Tr}(-1)^{F}=n_{B}^{0}-n_{F}^{0}$ counts the imbalance of zero modes between the sectors and is invariant under deformations that close no gap. That is why it can be computed in a free limit and trusted in the interacting case.
 

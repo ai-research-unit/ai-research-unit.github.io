@@ -8,7 +8,7 @@
 **The corner.** Corner 3, the composite. Its field equation is the Dirac equation reduced twice, and this article asks
 what survives of the Dirac equation's most famous number, the factor of two.
 
-**The term it exploits.** The magnetic moment coupling $\tfrac{c_F}{2m}\psi^\dagger\vec\sigma\cdot g_s\vec B\psi$. The
+**The term it exploits.** The magnetic moment coupling $\tfrac{c_F}{2m}\tilde{Ξ}_{\mathrm{sp}}^\dagger\vec\sigma\cdot g_s\vec B\tilde{Ξ}_{\mathrm{sp}}$. The
 $\tfrac12$ in front of it is the factor of two that the Dirac equation predicts, and the coefficient that follows it is
 the coupling.
 

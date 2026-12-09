@@ -40,7 +40,7 @@ vector ($W$ and $Z$). The parameter used is $\varepsilon_{\mathrm{ad}}=\lambda/(
 
 The eikonal ansatz is the same for all four carriers, and so is the equation the phase obeys.
 
-**The ansatz.** Write each field as $\phi(x)=a(x)e^{2\pi iS(x)}$, with $a$ slowly varying and $S$ rapidly varying.
+**The ansatz.** Write each field as $\xi(x)=a(x)e^{2\pi iS(x)}$, with $a$ slowly varying and $S$ rapidly varying.
 The gradient of the phase is the momentum: $\partial_\mu S=p_\mu$.
 
 **The phase equation.** In the eikonal limit, every carrier's field equation reduces to the same

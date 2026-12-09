@@ -85,7 +85,7 @@ equation is elliptic.
 **The Biot–Savart solution.** $\mathbf B=\frac{1}{4\pi}\int\frac{\mathbf j\times\vec u_r}{r^{2}}\,\mathrm d^{3}r'$
 for a steady current. It too is instantaneous: changing the current changes the field everywhere at once.
 
-**No wave.** The wave equation for the potentials becomes Poisson's equation, $\nabla^{2}\phi=-\rho$ with
+**No wave.** The wave equation for the potentials becomes Poisson's equation, $\nabla^{2}\xi_{\mathrm{pot}}=-\rho$ with
 no $\partial_t^{2}$ term. A Poisson equation has no propagating solutions, so the corner has no light. That is the
 sharpest statement of the corner's field sector: it is a theory of fields without waves.
 
@@ -202,7 +202,7 @@ order $10^{-3}$ at the scale of a bench circuit, which is why the corner's circu
 3. The divergence of Ampère. $0=\nabla\!\cdot\!\mathbf j$.
 4. The continuity equation. $\partial_t\rho+\nabla\!\cdot\!\mathbf j=0$, so $\partial_t\rho=0$ is required.
 5. The signal speed. Infinite; the equations are elliptic.
-6. The wave equation. Poisson's, $\nabla^{2}\phi=-\rho$.
+6. The wave equation. Poisson's, $\nabla^{2}\xi_{\mathrm{pot}}=-\rho$.
 7. The induced electric field. Order $(v)^{2}$; $\nabla\times\mathbf E=0$ at leading order.
 8. The displacement current's order. $(v)^{2}$ times the conduction current.
 9. The circuit's drift velocity. Of order $3.3\times10^{-12}$, so $(v)^{2}\sim10^{-23}$.

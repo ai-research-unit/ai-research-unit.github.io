@@ -50,7 +50,7 @@ The corner is reached by sending $\varepsilon_{\mathrm{cls}}\to0$ inside the fix
 
 $$
 \mathcal L_{\mathrm{em}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}
--\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f,
+-\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f,
 \qquad D_\mu=\partial_\mu+ieA_\mu Q_f ,
 $$
 

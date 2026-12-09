@@ -158,7 +158,7 @@ $$
 $$
 
 A displaced background adds $s$-, $t$- and $u$-channel exchanges of the background's quanta, each with a
-propagator $1/(k^{2}-h_{j}\phi^{2})$ where $h_{j}\phi^{2}$ is the exchanged mode's mass. At $\Xi=0$ all three
+propagator $1/(k^{2}-h_{j}\xi^{2})$ where $h_{j}\xi^{2}$ is the exchanged mode's mass. At $\Xi=0$ all three
 exchanges are absent, because the cubic vertex that would attach them is proportional to the background.
 
 **The index structure.** The contact term's four index structures are those of $\operatorname{tr}\Xi^{4}$,
@@ -182,13 +182,13 @@ angle from the index contractions. It is finite at tree level and has no scale i
 number times $1/s$.
 
 **At one loop.** The correction is $\lvert\mathcal M_{0}\rvert^{2}\cdot(\alpha_{i}/4\pi)\bigl(c\ln(s/\mu^{2})+d\bigr)$ with $c$ the coefficient of the quartic's anomalous dimension in that channel. The
-logarithm is large when $s\gg\mu^{2}$ — which, since the only other scale is $\phi_{*}\ll\mu$, is the generic
+logarithm is large when $s\gg\mu^{2}$ — which, since the only other scale is $\xi_{*}\ll\mu$, is the generic
 regime — and it must be resummed.
 
 **The resummed form.** Substituting the running couplings at the scale $\sqrt{s}$ sums the leading logs; the result
-is the tree cross section with $\lambda_{i}(\sqrt{s})$ in place of $\lambda_{i}(\mu)$. At $\sqrt{s}\sim\phi_{*}$,
+is the tree cross section with $\lambda_{i}(\sqrt{s})$ in place of $\lambda_{i}(\mu)$. At $\sqrt{s}\sim\xi_{*}$,
 where the running couplings are evaluated at the generated scale, the logarithm is of order
-$\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, which is the transmutation exponent. **The cross section's logarithm
+$\ln(\xi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, which is the transmutation exponent. **The cross section's logarithm
 and the condensate's scale are the same number**, and that is the article's sharpest statement.
 
 **What the cross section cannot be.** It cannot be a partonic cross section with an isolated massless scalar in the
@@ -197,7 +197,7 @@ final state must be defined with a resolution. It cannot be a resonance scan: th
 and at one loop the "resonance" is a curvature, not a pole of fixed width.
 
 **What it would take to make it an observable.** A jet definition, or the inclusive sum over the degenerate
-sixteen, or the evaluation in the broken phase where the masses $h_{i}\phi_{*}^{2}$ provide the cutoff. All three
+sixteen, or the evaluation in the broken phase where the masses $h_{i}\xi_{*}^{2}$ provide the cutoff. All three
 are the same physics in different language, and none is computed here.
 
 ## What the Article Does Not Do
@@ -205,7 +205,7 @@ are the same physics in different language, and none is computed here.
 It does not compute a cross section to a number, a Wilson coefficient or a splitting function. It does not perform
 the resummation, which is the effective-theory article's in its leading-log form. It does not construct the
 infrared-safe observable, which would need a jet definition the corpus does not supply. It does not use a mass as
-an infrared regulator: the only mass in the phase is $\phi_{*}$, and it is an output.
+an infrared regulator: the only mass in the phase is $\xi_{*}$, and it is an output.
 
 ## Checks
 
@@ -217,7 +217,7 @@ an infrared regulator: the only mass in the phase is $\phi_{*}$, and it is an ou
 6. No mass is generated at $\Xi=0$; the mass is the curvature at the minimum.
 7. The soft and collinear poles add across the sixteen, with nothing to cancel them.
 8. At the identity minimum the gauge infrared survives, because $g_{4}v=0$ there.
-9. The one-loop logarithm at $\sqrt{s}\sim\phi_{*}$ equals the transmutation exponent.
+9. The one-loop logarithm at $\sqrt{s}\sim\xi_{*}$ equals the transmutation exponent.
 
 ## Five-Sentence Summary
 
@@ -227,7 +227,7 @@ an infrared regulator: the only mass in the phase is $\phi_{*}$, and it is an ou
 4. The one-loop self-energy's quadratic divergence is absent by $\operatorname{STr}M^{2}=0$, so the case needs no
    mass counterterm and generates no mass at the symmetric point.
 5. The $2\to2$ cross section is a pure number over $s$ at tree level, gains $\ln(s/\mu^{2})$ at one loop, and its
-   resummation at $\sqrt{s}\sim\phi_{*}$ is the transmutation exponent itself.
+   resummation at $\sqrt{s}\sim\xi_{*}$ is the transmutation exponent itself.
 
 ## One-Sentence Version
 
@@ -241,7 +241,7 @@ whose logarithm is the condensate's transmutation exponent.
 | $s_{a}$ | the sixteen canonically normalised real components |
 | $\mathcal M_{0}$ | the tree $2\to2$ amplitude, the four quartics' contact terms |
 | $\Pi_{ab}(p)$ | the one-loop scalar self-energy |
-| $h_{j}\phi^{2}$ | the exchanged mode's mass at a displaced background |
+| $h_{j}\xi^{2}$ | the exchanged mode's mass at a displaced background |
 
 ## Further Reading
 

@@ -104,22 +104,22 @@ fluid's way of saying that the $\mathbf{15}\oplus\mathbf{1}$ split is a represen
 split.
 
 **The amplitude correction.** The quartic terms make the frequency amplitude-dependent. Along a direction
-$\mathsf U_{\mathrm{dir}}$ the potential is $V=\tfrac12\mu_{\Xi}\phi^{2}+f(\mathsf U_{\mathrm{dir}})\phi^{4}$ with $f$ the bracket of *The Field
-Equation*, so the curvature at amplitude $\phi_{0}$ is
+$\mathsf U_{\mathrm{dir}}$ the potential is $V=\tfrac12\mu_{\Xi}\xi^{2}+f(\mathsf U_{\mathrm{dir}})\xi^{4}$ with $f$ the bracket of *The Field
+Equation*, so the curvature at amplitude $\xi_{0}$ is
 
 $$
-\omega^{2}(\phi_{0})=\mu_{\Xi}+12f(\mathsf U_{\mathrm{dir}})\,\phi_{0}^{2},
+\omega^{2}(\xi_{0})=\mu_{\Xi}+12f(\mathsf U_{\mathrm{dir}})\,\xi_{0}^{2},
 $$
 
 a coefficient that is a quartic polynomial in the direction and vanishes nowhere on the boundedness cone. So
 the degeneracy is exact only at zero amplitude: at
 finite amplitude the sixteen frequencies spread, and the spread is a quartic effect of order
-$\lambda\phi_{0}^{2}/\mu_{\Xi}$. That is the fluid statement of the density article's "the quadratic form is
+$\lambda\xi_{0}^{2}/\mu_{\Xi}$. That is the fluid statement of the density article's "the quadratic form is
 $\mathrm{O}(16)$-symmetric and the quartics are $\mathrm{U}(4)$-invariant".
 
 **What a measurement would see.** A fluid at rest with a small displacement oscillates at one frequency to
 leading order. Probing it harder, the sixteen split into the two $\mathrm{U}(4)$ blocks with a difference of
-order $\lambda\phi_{0}^{2}$ — the same two blocks that the loop separates at order $\mu_{\Xi}\lambda/16\pi^{2}$,
+order $\lambda\xi_{0}^{2}$ — the same two blocks that the loop separates at order $\mu_{\Xi}\lambda/16\pi^{2}$,
 but here a classical and amplitude-dependent effect. The two effects have the same symmetry and different
 origins, and neither is the other.
 
@@ -130,12 +130,12 @@ the only difference is numerical: one frequency instead of two. This is the regi
 most nearly the parent's, and the near-agreement is a statement about the quadratic term and not about the
 model.
 
-**Large amplitude.** The quartics dominate and the mass term is negligible: at $\phi\gg\mu_{\Xi}$ the case's
+**Large amplitude.** The quartics dominate and the mass term is negligible: at $\xi\gg\mu_{\Xi}$ the case's
 fluid and the parent's converge, in the same way that the solutions article's deformation becomes invisible at
 large amplitude. The case differs from the parent in the infrared of the field amplitude, not in the
 ultraviolet.
 
-**Where the two limits meet.** The crossover is at $\phi\sim\sqrt{\mu_{\Xi}/\lambda}$, which is the same scale
+**Where the two limits meet.** The crossover is at $\xi\sim\sqrt{\mu_{\Xi}/\lambda}$, which is the same scale
 at which the tree potential's quartic equals its quadratic term. Below it the fluid is harmonic, above it
 quartic; the case's whole departure from the parent lives below the crossover.
 
@@ -160,13 +160,13 @@ identically zero — which is worth stating, because a general scalar potential 
 makes the symmetric point's fluid linear to second order in the amplitude.
 
 **What follows for the modes.** The three-point vertex at $\Xi=0$ vanishes, so the sixteen modes do not scatter
-off one another at order $\phi^{2}$: the first nonlinear effect is the four-point vertex and it is of order
-$\phi^{3}$ in the amplitude. A fluid displaced by $\phi_{0}$ and released therefore oscillates at
-$\omega^{2}=\mu_{\Xi}+O(\phi_{0}^{2})$ with no $O(\phi_{0})$ correction in the frequency.
+off one another at order $\xi^{2}$: the first nonlinear effect is the four-point vertex and it is of order
+$\xi^{3}$ in the amplitude. A fluid displaced by $\xi_{0}$ and released therefore oscillates at
+$\omega^{2}=\mu_{\Xi}+O(\xi_{0}^{2})$ with no $O(\xi_{0})$ correction in the frequency.
 
-**Why this is a check on the frequency formula.** The curvature at amplitude $\phi_{0}$ is
-$\mu_{\Xi}+12f(\mathsf U_{\mathrm{dir}})\phi_{0}^{2}$, and the absence of a linear term is the same statement as the absence of
-the cubic vertex. A reader who computed a term linear in $\phi_{0}$ would have found either an odd term in the
+**Why this is a check on the frequency formula.** The curvature at amplitude $\xi_{0}$ is
+$\mu_{\Xi}+12f(\mathsf U_{\mathrm{dir}})\xi_{0}^{2}$, and the absence of a linear term is the same statement as the absence of
+the cubic vertex. A reader who computed a term linear in $\xi_{0}$ would have found either an odd term in the
 potential or an error.
 
 **What the fluid is not.** It is not a fluid of interacting modes at leading order: the pressure and the energy

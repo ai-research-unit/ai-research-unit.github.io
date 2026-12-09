@@ -34,7 +34,7 @@ free equations; the Field Equation rung does. It writes the three charts and the
 The polar chart is the decomposition of a field into a density and a velocity:
 
 $$
-\phi=\sqrt{\rho}\,e^{2\pi\,iS},
+\xi=\sqrt{\rho}\,e^{2\pi\,iS},
 \qquad
 u_\mu=\frac{\partial_\mu S}{m}.
 $$
@@ -64,7 +64,7 @@ where $Q$ is the quantum potential. For a plane wave $Q=0$, and the Euler equati
 **The Dirac chart.** The Dirac field is written as a density times a frame:
 
 $$
-\psi=\sqrt{\rho}\,U\,\chi .
+\tilde{Ξ}=\sqrt{\rho}\,U\,\chi .
 $$
 
 The velocity is the frame's time direction, $u_\mu=ic\,U^{-2}$. The continuity equation is the conservation of the
@@ -88,7 +88,7 @@ Each chart has a conserved current.
 **The scalar.** The current is
 
 $$
-j_\mu=\rho u_\mu=\frac{i}{2m}\left(\phi^*\partial_\mu\phi-\phi\partial_\mu\phi^*\right),
+j_\mu=\rho u_\mu=\frac{i}{2m}\left(\xi^*\partial_\mu\xi-\xi\partial_\mu\xi^*\right),
 $$
 
 and it is conserved by the Klein–Gordon equation.
@@ -96,7 +96,7 @@ and it is conserved by the Klein–Gordon equation.
 **The Dirac.** The current is
 
 $$
-j_\mu=i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)},
+j_\mu=i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)},
 $$
 
 and it is conserved by the Dirac equation.

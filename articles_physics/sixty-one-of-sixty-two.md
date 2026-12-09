@@ -152,7 +152,7 @@ could: $\mu_{\Xi}$, for the scalars. In the case that row is absent.
 inequality. With the row deleted, both uses vanish, and the refusal's two clauses become one: there is nothing to
 slow because sixty-one of sixty-two components have no rest frame.
 
-**What a condensate would do.** At $\rho\neq0$ the fifteen acquire masses $h_{i}\phi^{2}$, and the count changes. But
+**What a condensate would do.** At $\rho\neq0$ the fifteen acquire masses $h_{i}\xi^{2}$, and the count changes. But
 that is not a constant's doing and not a temperature's: it is a displaced background, and the phase's vacuum is
 $\Xi=0$. The corpus states this as the shape of the corpus's other cases, not as a repair available here.
 

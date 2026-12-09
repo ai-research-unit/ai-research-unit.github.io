@@ -61,17 +61,17 @@ and the factor between the corner's output and Schrödinger's input is exactly t
 
 The solutions show the algebra at work, and the dispersion is the cleanest place to see it.
 
-**The plane waves.** Write the Dirac spinor as $\psi=e^{-2\pi imt}(\varphi,\chi)$ and insert it into the free
+**The plane waves.** Write the Dirac spinor as $\tilde{Ξ}=e^{-2\pi imt}(\tilde{Ξ}_{\mathrm{sp,up}},\chi)$ and insert it into the free
 equation. The time derivative of $\chi$ is of order $v^{2}$ relative to the mass term, so at leading order
 
 $$
-\chi=\frac{\boldsymbol\sigma\cdot\mathbf p}{2m}\varphi ,
+\chi=\frac{\boldsymbol\sigma\cdot\mathbf p}{2m}\tilde{Ξ}_{\mathrm{sp,up}} ,
 $$
 
-an algebraic relation. Substituting back gives the Schrödinger equation for $\varphi$,
+an algebraic relation. Substituting back gives the Schrödinger equation for $\tilde{Ξ}_{\mathrm{sp,up}}$,
 
 $$
-\frac{i}{2\pi}\frac{\partial\varphi}{\partial t}=-\frac{1}{8\pi^{2}m}\nabla^{2}\varphi ,
+\frac{i}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{sp,up}}}{\partial t}=-\frac{1}{8\pi^{2}m}\nabla^{2}\tilde{Ξ}_{\mathrm{sp,up}} ,
 $$
 
 and the constraint for $\chi$. The two together are four components and a first-order system.
@@ -104,14 +104,14 @@ The Lévy–Leblond equation has a Lagrangian, and the Lagrangian's structure is
 eliminate $\chi$, the large component's Lagrangian is the Schrödinger one,
 
 $$
-\mathcal L_{\mathrm{Sch}}=\varphi^{\dagger}\left(\frac{i}{2\pi}\partial_t+\frac{1}{8\pi^{2}m}\nabla^{2}\right)\varphi ,
+\mathcal L_{\mathrm{Sch}}=\tilde{Ξ}_{\mathrm{sp,up}}^{\dagger}\left(\frac{i}{2\pi}\partial_t+\frac{1}{8\pi^{2}m}\nabla^{2}\right)\tilde{Ξ}_{\mathrm{sp,up}} ,
 $$
 
 and the four-component Lévy–Leblond Lagrangian is its lift, with the constrained component entering without a time
 derivative. The canonical momenta are not all independent: the conjugate to the constrained component vanishes,
 which is the Lagrangian's statement that the component is not dynamical.
 
-**What the layer's density becomes.** The Dirac row $-\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(\partial_{\mu}\psi)\,\vec e_{\mathrm{spt}(\mu)} - m\bar\psi\psi$, with the rest-energy
+**What the layer's density becomes.** The Dirac row $-\sum_{\mu}\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)} - m\bar{\tilde{Ξ}}\tilde{Ξ}$, with the rest-energy
 phase removed and the terms of first order in $v$ kept to leading order, becomes the Lévy–Leblond Lagrangian. The mass appears as the
 coefficient of the constraint, not as a term of the dispersion; the dispersion is $p^{2}/2m$ and the mass is what
 multiplies it.
@@ -164,9 +164,9 @@ equation; it adds a selection rule.
 
 **The equation.** Lévy–Leblond's equation is first order in $\partial_{t}$ and first order in $\partial_{i}$, has four
 components, and is Galilean covariant. Eliminating the two small components with
-$\chi=(\boldsymbol\sigma\cdot\nabla/2m)\varphi$ leaves the two-component Schrödinger equation. The elimination is
+$\chi=(\boldsymbol\sigma\cdot\nabla/2m)\tilde{Ξ}_{\mathrm{sp,up}}$ leaves the two-component Schrödinger equation. The elimination is
 algebraic and exact, and the ratio of the components is the corner's own small parameter,
-$\chi/\varphi\sim v/2=9.9\times10^{-4}$ for the electron at $3.268\times10^{-29}$.
+$\chi/\tilde{Ξ}_{\mathrm{sp,up}}\sim v/2=9.9\times10^{-4}$ for the electron at $3.268\times10^{-29}$.
 
 **Why Schrödinger is not the limit.** The limit of the *equation* is four-component; the limit of the *solution
 space* after elimination is two-component. The two statements differ by the elimination, which is a choice of
@@ -181,7 +181,7 @@ antiparticles, which is the content of the next section.
 ## Checks
 
 1. The component count. Dirac $4$, Lévy–Leblond $4$, Schrödinger $2$; the factor between the last two is $2$.
-2. The small component. $\chi/\varphi\sim v/2=9.9\times10^{-4}$ for the electron at $3.268\times10^{-29}$.
+2. The small component. $\chi/\tilde{Ξ}_{\mathrm{sp,up}}\sim v/2=9.9\times10^{-4}$ for the electron at $3.268\times10^{-29}$.
 3. The many-carrier count. $12\times4=48$ and $12\times2=24$.
 4. The dispersion. $E-m=p^{2}/2m$ exactly in the Lévy–Leblond equation. The $p^{4}/8m^{3}$ tower of [the
    Foldy–Wouthuysen article](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html)
@@ -207,14 +207,14 @@ count is part of its identity.
 
 | symbol | meaning |
 |---|---|
-| $\psi$ | the four-component Dirac or Lévy–Leblond field |
-| $\varphi,\chi$ | the large and small two-component parts |
+| $\tilde{Ξ}$ | the four-component Dirac or Lévy–Leblond field |
+| $\tilde{Ξ}_{\mathrm{sp,up}},\chi$ | the large and small two-component parts |
 | $\boldsymbol\sigma$ | the Pauli matrices |
 | $m$ | the carrier mass |
 | $E$ | the energy with the rest energy removed |
 | $\mathcal L_{\mathrm{Sch}}$ | the reduced Schrödinger Lagrangian |
 | $\mathcal L_{\mathrm{LL}}$ | its four-component Lévy–Leblond lift |
-| $\varphi$, $\chi$ | the large and small two-component pieces |
+| $\tilde{Ξ}_{\mathrm{sp,up}}$, $\chi$ | the large and small two-component pieces |
 | $K_{i}$ | the Galilean boost generator |
 | $M$ | the mass, a central charge of the Galilean algebra |
 

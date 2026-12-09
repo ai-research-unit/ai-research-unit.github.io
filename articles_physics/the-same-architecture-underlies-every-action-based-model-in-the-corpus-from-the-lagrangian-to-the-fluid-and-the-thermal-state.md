@@ -91,9 +91,9 @@ The table is schematic and is here to show the use of the fixed/supplied table, 
 | slot | real scalar | Dirac spinor |
 |---|---|---|
 | carrier | scalar, dimension $1$ | spinor, dimension $2$ |
-| density | a kinetic term and a potential, $\tfrac12\partial\phi\,\partial\phi-V(\phi)$ | the Dirac density, $\bar\psi(\mathbf{D}_{\partial}-m)\psi$ |
+| density | a kinetic term and a potential, $\tfrac12\partial\xi\,\partial\xi-V(\xi)$ | the Dirac density, $\bar{\tilde{Ξ}}(\mathbf{D}_{\partial}-m)\tilde{Ξ}$ |
 | field equation | Klein–Gordon | Dirac |
-| current | the shift current, $\partial\phi$ | the vector current, $\bar\psi\gamma\psi$ |
+| current | the shift current, $\partial\xi$ | the vector current, $\bar{\tilde{Ξ}}\gamma\tilde{Ξ}$ |
 | promotion | commutator; spin $0$, Bose statistics | anticommutator; spin $\tfrac12$, Fermi statistics |
 | fluid variable | density and flow from the polar chart of the scalar | density and flow from the polar chart of the spinor |
 | thermal state | KMS/Gibbs, periodic Matsubara modes | KMS/Gibbs, antiperiodic Matsubara modes |

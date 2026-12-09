@@ -75,9 +75,9 @@ of that equation.
 $$
 \partial_t\delta n+n\nabla\!\cdot\!\delta\mathbf v=0,
 \qquad
-m_e\partial_t\delta\mathbf v=-e\nabla\delta\phi,
+m_e\partial_t\delta\mathbf v=-e\nabla\delta\xi_{\mathrm{pot}},
 \qquad
-\nabla^{2}\delta\phi=-e\,\delta n.
+\nabla^{2}\delta\xi_{\mathrm{pot}}=-e\,\delta n.
 $$
 
 The system is closed and gives the plasma frequency. Its three equations are the corner's: the continuity equation

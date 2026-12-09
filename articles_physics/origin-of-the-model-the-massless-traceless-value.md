@@ -142,19 +142,19 @@ not talk to each other through the quadratic form. Below $4\mu_{s}$ the trace de
 heavy field whose only rôle is to be integrated out.
 
 **The flat directions, stated precisely.** The fifteen zeros are zero *curvature at the origin*, not a flat
-potential everywhere. Along a ray $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ and
+potential everywhere. Along a ray $\Xi=\xi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ and
 $\operatorname{tr}\mathsf U_{\mathrm{dir}}=0$ the tree potential is
 
 $$
-V_{0}=\phi^{4}\Bigl(\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}\Bigr)\equiv\phi^{4}f(\mathsf U_{\mathrm{dir}}),
+V_{0}=\xi^{4}\Bigl(\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}\Bigr)\equiv\xi^{4}f(\mathsf U_{\mathrm{dir}}),
 $$
 
-which grows as $\phi^{4}$ whenever $f>0$. What is flat is the direction of the gradient at the origin: the
+which grows as $\xi^{4}$ whenever $f>0$. What is flat is the direction of the gradient at the origin: the
 potential has a degenerate stationary point of order four in fifteen directions, and the classical vacuum is
 the single point $\Xi=0$.
 
 **The tree spectrum at a direction.** The Hessian of $V_{0}$ on the traceless hyperplane, at
-$\Xi=\phi\mathsf U_{\mathrm{dir}}$, is $\phi^{2}$ times a fifteen-by-fifteen matrix whose eigenvalues depend on $\mathsf U_{\mathrm{dir}}$ through
+$\Xi=\xi\mathsf U_{\mathrm{dir}}$, is $\xi^{2}$ times a fifteen-by-fifteen matrix whose eigenvalues depend on $\mathsf U_{\mathrm{dir}}$ through
 two invariants only. At the two ends of the range $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$ it
 diagonalises:
 
@@ -209,8 +209,8 @@ the category's later articles use them.
   contribution to the fifteen's mass of order $\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$ — finite, calculable, and
   absent from the dim-reg counterterm structure. So "$\mu_{\Xi}=0$" is exact in the ultraviolet and approximate
   in the infrared, with the error bar set by $\mu_{s}^{2}/16\pi^{2}$ times couplings.
-- **The loop's own scale.** At a displaced background the fifteen's masses are $h_{i}\phi^{2}$, which vanish
-  only at $\phi=0$. So the masslessness is a property of the symmetric point, and the loop's condensate is what
+- **The loop's own scale.** At a displaced background the fifteen's masses are $h_{i}\xi^{2}$, which vanish
+  only at $\xi=0$. So the masslessness is a property of the symmetric point, and the loop's condensate is what
   makes the fifteen massive — the case's central mechanism, and not a violation of the deletion.
 
 **What the deletion is not.** It is not the statement "the scalar sector is conformal". The trace has a mass
@@ -224,7 +224,7 @@ the trace sector, which is a different case in the corpus's lattice.
 because the parent's formulas are known and the substitution is one line. It is wrong for a reason worth
 stating precisely, because the same reason governs every article in the category.
 
-**The two things that fail.** First, the parent's vacuum is at $\phi\neq0$ with $\phi$ fixed by $\mu_{\Xi}$; in
+**The two things that fail.** First, the parent's vacuum is at $\xi\neq0$ with $\xi$ fixed by $\mu_{\Xi}$; in
 the limit the vacuum moves to the origin and every mass that was $\propto\mu_{\Xi}$ becomes zero, but the
 *corrections* to those masses — the ones proportional to $\lambda\mu_{\Xi}\ln$ — do not vanish with the masses,
 they vanish faster. A limit that keeps a first-order correction has kept a term that is not in the case.
@@ -234,10 +234,10 @@ $m_{15}^{2}/m_{s}^{2}$ — the decoupling of the trace, the matching at $\mu_{s}
 no limit at all, only a limiting *statement* about which term dominates.
 
 **The number that shows the difference.** In the parent at the symmetric point the fifteen's masses are
-$m^{2}=\mu_{\Xi}+\tfrac32\lambda_{1}\phi^{2}$, so the one-loop sum $\sum m^{4}\ln(m^{2}/\mu^{2})$ contains a
-$\mu_{\Xi}^{4}$ piece (the vacuum energy), a $\mu_{\Xi}^{2}\phi^{2}$ piece (a mass correction for the fifteen) and
-a $\phi^{4}$ piece (the running of the quartic). The case keeps only the third: with $\mu_{\Xi}=0$ the sixteen
-masses are all $\tfrac32\lambda_{1}\phi^{2}$, $\sum m^{4}=36\lambda_{1}^{2}\phi^{4}$, and the coefficient is
+$m^{2}=\mu_{\Xi}+\tfrac32\lambda_{1}\xi^{2}$, so the one-loop sum $\sum m^{4}\ln(m^{2}/\mu^{2})$ contains a
+$\mu_{\Xi}^{4}$ piece (the vacuum energy), a $\mu_{\Xi}^{2}\xi^{2}$ piece (a mass correction for the fifteen) and
+a $\xi^{4}$ piece (the running of the quartic). The case keeps only the third: with $\mu_{\Xi}=0$ the sixteen
+masses are all $\tfrac32\lambda_{1}\xi^{2}$, $\sum m^{4}=36\lambda_{1}^{2}\xi^{4}$, and the coefficient is
 $36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$ — no vacuum energy, no mass correction, one number. So
 the limit and the case agree at leading order in $\lambda$ and differ in *which* terms exist at the order where
 the mass enters, and that is the order the case exists to study.
@@ -298,7 +298,7 @@ that is still a massless fifteen plus a trace.
 4. The blocks stay at $4$; the ledger is $14=9+5$, and the five doubling numbers are untouched.
 5. The Hessian at the origin is $0$ on the fifteen and $4\mu_{s}$ on the trace; the two blocks do not mix,
    because $\operatorname{tr}\Xi_{0}=0$.
-6. On $\Xi=\phi\mathsf U_{\mathrm{dir}}$ the tree potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$ with $f=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$;
+6. On $\Xi=\xi\mathsf U_{\mathrm{dir}}$ the tree potential is $\xi^{4}f(\mathsf U_{\mathrm{dir}})$ with $f=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$;
    it is homogeneous of degree four, so the classical theory has no dimensionful parameter.
 7. $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$ on the traceless hyperplane, with the ends at $E$
    and $D$; $f(D)-f(E)=\lambda_{1}/3$.
@@ -334,7 +334,7 @@ becomes flat. That is why the one-loop potential is this category's central obje
 | $D$, $E$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{12}$ and $\operatorname{diag}(1,1,-1,-1)/2$, both with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
 | $\mathsf U_{\mathrm{dir}}$ | a direction on the traceless hyperplane, $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
 | $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$, the shape of the tree potential |
-| $\phi$ | the radial coordinate, $\Xi=\phi\mathsf U_{\mathrm{dir}}$ |
+| $\xi$ | the radial coordinate, $\Xi=\xi\mathsf U_{\mathrm{dir}}$ |
 
 ## Further Reading
 

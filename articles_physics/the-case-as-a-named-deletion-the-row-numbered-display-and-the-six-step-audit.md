@@ -22,10 +22,10 @@ $$
 A model's complete density is written once, as a sum of parts, with the count printed under each part:
 
 $$
-\mathcal{L}=\underbrace{\tfrac12\partial_\mu\phi\,\partial_\mu\phi}_{(1)}
-\underbrace{{}-\tfrac12 m^{2}\phi^{2}}_{(2)}
-\underbrace{{}-\frac{\lambda}{4!}\phi^{4}}_{(3)}
-\underbrace{{}+J\phi}_{(4)}
+\mathcal{L}=\underbrace{\tfrac12\partial_\mu\xi\,\partial_\mu\xi}_{(1)}
+\underbrace{{}-\tfrac12 m^{2}\xi^{2}}_{(2)}
+\underbrace{{}-\frac{\lambda}{4!}\xi^{4}}_{(3)}
+\underbrace{{}+J\xi}_{(4)}
 \underbrace{{}+\partial_\mu K_\mu}_{(5)} .
 $$
 

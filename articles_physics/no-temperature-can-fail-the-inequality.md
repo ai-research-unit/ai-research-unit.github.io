@@ -18,7 +18,7 @@ $$
 selects nothing. The bath it is supposed to be comparing against is a single radiation-like sixteen: $g_{*}=60$ at
 every temperature above the condensation, $w=\tfrac13$ exactly, no gap, no crossover and no Boltzmann-suppressed
 spectator — unlike the sibling massless-traceless case, which has $60$ above its trace's gap and $59$ below it. And the
-scale that could make the inequality fail is $\phi_{*}$, which is not the corner's parameter: the corner compares a
+scale that could make the inequality fail is $\xi_{*}$, which is not the corner's parameter: the corner compares a
 temperature to a mass that is zero, and is blind to the only scale the case has.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, a free-gas treatment with the one-loop masses named
@@ -105,29 +105,29 @@ never needed for the formulae.
 | $p$ | $\rho/3$ | exact, hence $w=\tfrac13$ |
 | $s$ | $\tfrac{2\pi^{2}}{45}g_{*}T^{3}$ | exact at tree level |
 
-**The qualification.** Exact at tree level only: the one-loop potential adds a constant, $\tfrac12A\phi_{*}^{4}$, whose
-ratio to the bath's energy at $T=\phi_{*}$ is the thermodynamics article's estimate $15A/\pi^{2}$.
+**The qualification.** Exact at tree level only: the one-loop potential adds a constant, $\tfrac12A\xi_{*}^{4}$, whose
+ratio to the bath's energy at $T=\xi_{*}$ is the thermodynamics article's estimate $15A/\pi^{2}$.
 
 ## The Scale That Could Fail the Inequality
 
-**The only scale in the case.** $\phi_{*}$, the generated amplitude, $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$. It is
+**The only scale in the case.** $\xi_{*}$, the generated amplitude, $\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$. It is
 produced at one loop, it is the size of every mass in the broken phase, and it is the temperature at which the
 radiation-like phase ends.
 
-**Why the corner cannot see it.** The corner's parameter is $\mu_{\Xi}/T$. $\phi_{*}$ occurs nowhere in it — not in the
+**Why the corner cannot see it.** The corner's parameter is $\mu_{\Xi}/T$. $\xi_{*}$ occurs nowhere in it — not in the
 numerator, not in the denominator, not in the comparison. So the inequality can be satisfied while the theory is
 already in its broken phase, which is the corner's real failure: not that the inequality is wrong, but that the
 quantity which would make it informative is absent from it.
 
-**What the real condition would be.** $T\gg\phi_{*}$, with $\phi_{*}$ the condensation scale. That condition selects a
-regime, has a boundary at $T\sim\phi_{*}$, and is the one the thermodynamics article's crossover is written against. It
+**What the real condition would be.** $T\gg\xi_{*}$, with $\xi_{*}$ the condensation scale. That condition selects a
+regime, has a boundary at $T\sim\xi_{*}$, and is the one the thermodynamics article's crossover is written against. It
 is not one of the nine corners, because its small parameter is the case's output and not a mass the Lagrangian carries.
 
 **The comparison in one sentence.** The corner compares a temperature to a mass that is zero and is blind to the only
-scale the case has; the informative comparison is to $\phi_{*}$, and $\phi_{*}$ is not a parameter the corner names.
+scale the case has; the informative comparison is to $\xi_{*}$, and $\xi_{*}$ is not a parameter the corner names.
 
 **What the loop does to the inequality.** After condensation the sixteen acquire masses, so $\mu_{\Xi}/T$ would be
-replaced by $m_{i}/T$ — but $m_{i}$ are curvatures at $\phi_{*}$, not the $\mu_{\Xi}$ the corner was written with. The
+replaced by $m_{i}/T$ — but $m_{i}$ are curvatures at $\xi_{*}$, not the $\mu_{\Xi}$ the corner was written with. The
 inequality's content returns in the broken phase under a different name, which is another way of saying the corner is
 about the symmetric point and about nothing else.
 
@@ -150,7 +150,7 @@ sibling's corner had a screening length to be about, and this one has none.
 
 **The sentence a reader should keep.** At every temperature the case's bath is one radiation-like sixteen with
 $g_{*}=60$; the corner that would have told us when that stops being true is comparing a temperature to zero, and the
-scale that would answer the question is $\phi_{*}$, which the corner never mentions.
+scale that would answer the question is $\xi_{*}$, which the corner never mentions.
 
 ## The Count Is a Census, Not a Prediction
 
@@ -164,7 +164,7 @@ from a different content. The one place the case's parameters enter is $A$ at th
 | --- | --- | --- |
 | $g_{*}=60$ | the census of fields | no |
 | $w=\tfrac13$ | the absence of a tree mass | no |
-| the ratio at $T=\phi_{*}$ | $A$, hence the quartics | yes |
+| the ratio at $T=\xi_{*}$ | $A$, hence the quartics | yes |
 
 ## What This Article Adds
 
@@ -182,7 +182,7 @@ empty condition.
 | $T$ | the bath's temperature |
 | $g_{*}$ | $30+16+\tfrac78\cdot16=60$ above the condensation |
 | $w=p/\rho$ | the equation-of-state parameter, $\tfrac13$ exactly |
-| $\phi_{*}$ | the generated amplitude, the only scale in the case |
+| $\xi_{*}$ | the generated amplitude, the only scale in the case |
 | $m_{i}$ | the one-loop masses in the broken phase |
 
 ## Further Reading

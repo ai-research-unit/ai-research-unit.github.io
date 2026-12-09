@@ -23,7 +23,7 @@ $$
 \boxed{\;
 v_\mu=\frac{1}{m}\bigl(\partial_\mu\varsigma-ϙ A_\mu\bigr),
 \qquad
-j_\mu=ϙ\,\psi^{\natural}\psi\,v_\mu,
+j_\mu=ϙ\,\tilde{Ξ}^{\natural}\tilde{Ξ}\,v_\mu,
 \qquad
 \partial_\mu j_\mu=0,
 \qquad
@@ -62,7 +62,7 @@ the simplicity of one identity for the content of the fluid.
 **The map between them.** The Eulerian density is the polar amplitude squared,
 
 $$
-n=\psi^{\natural}\psi ,
+n=\tilde{Ξ}^{\natural}\tilde{Ξ} ,
 $$
 
 so the amplitude is $\sqrt{n}$ and the density is a modulus, not a signed quantity. The Eulerian velocity is the polar
@@ -71,9 +71,9 @@ $\vec v=(\nabla\varsigma-ϙ\vec A)/m$; and the Lagrangian labels are the integra
 $\mathrm dX^{i}/\mathrm dt=v^{i}$. The map is a change of variables and not a physical statement, and the article uses
 whichever chart makes the identity visible.
 
-**Why the amplitude carries the density.** In the polar word $\psi=\sqrt{n}\,U$ the modulus is $\sqrt{n}$ and the unit
+**Why the amplitude carries the density.** In the polar word $\tilde{Ξ}=\sqrt{n}\,U$ the modulus is $\sqrt{n}$ and the unit
 element $U$ carries the phase. Squaring the modulus gives the number density; the phase drops out of the product
-$\psi^{\natural}\psi$ because $U^{\natural}U=1$. That is the algebraic reason the density is phase-blind and the reason
+$\tilde{Ξ}^{\natural}\tilde{Ξ}$ because $U^{\natural}U=1$. That is the algebraic reason the density is phase-blind and the reason
 the charge density can be written before any current is defined.
 
 **The labels and the flow.** A Lagrangian label is constant along a trajectory, $v_\mu\partial_\mu X^{i}=0$, and the
@@ -86,13 +86,13 @@ Lagrangian one. Nothing in the physics changes at the fold; the chart does.
 The polar chart writes the field as
 
 $$
-\psi=\sqrt{n}\,e^{2\pi i\varsigma},
+\tilde{Ξ}=\sqrt{n}\,e^{2\pi i\varsigma},
 $$
 
 and the covariant derivative becomes
 
 $$
-D_\mu\psi=e^{2\pi i\varsigma}\Bigl(\partial_\mu\sqrt{n}
+D_\mu\tilde{Ξ}=e^{2\pi i\varsigma}\Bigl(\partial_\mu\sqrt{n}
 +2\pi i\bigl(\partial_\mu\varsigma-ϙ A_\mu\bigr)\sqrt{n}\Bigr).
 $$
 
@@ -310,7 +310,7 @@ two phases of one field, and the corpus's two-fluid model is two fields.
 ## Checks
 
 1. The charts. Three, one fluid: Eulerian, Lagrangian, polar.
-2. The density. $n=\psi^{\natural}\psi$; the amplitude is $\sqrt{n}$.
+2. The density. $n=\tilde{Ξ}^{\natural}\tilde{Ξ}$; the amplitude is $\sqrt{n}$.
 3. The velocity. $(\partial\varsigma-ϙ A)/m$, gauge invariant under $\varsigma\mapsto\varsigma+ϙ\chi$.
 4. The current. $j_\mu=ϙ nv_\mu$, conserved by the phase's Noether identity.
 5. The copper density. $n=5.652\times10^{-75}$, $ϙ n=1.924\times10^{-76}$.
@@ -340,7 +340,7 @@ two-field model.
 
 | symbol | meaning |
 |---|---|
-| $n$ | the number density, $\psi^{\natural}\psi$ |
+| $n$ | the number density, $\tilde{Ξ}^{\natural}\tilde{Ξ}$ |
 | $v_\mu$ | the fluid velocity, dimensionless in these units |
 | $\varsigma$ | the phase, the velocity's potential |
 | $j_\mu$ | the current, $ϙ nv_\mu$ |

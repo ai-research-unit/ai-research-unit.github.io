@@ -12,7 +12,7 @@ density: it needs a wavefunction, and the wavefunction needs the corner's potent
 the article's claim is that it is also the number that shows the corner's scaling failing.
 
 **The term it exploits.** The magnetic moment operator $c_F$, whose spin–spin part produces the singlet–triplet gap.
-Its coefficient is $1$ at tree level and its matrix element is $\lvert\psi(0)\rvert^2$, so the gap measures the
+Its coefficient is $1$ at tree level and its matrix element is $\lvert\tilde{Ξ}(0)\rvert^2$, so the gap measures the
 operator and the wavefunction together.
 
 **The number it prints.** $3.692\times10^{-21}$ for charm and $1.961\times10^{-21}$ for bottom, a ratio ${1.9}$. The naive $1/m^2$ scaling
@@ -26,12 +26,12 @@ precision quantity, because the fourth power and the Coulombic wavefunction cap 
 **The answer.**
 
 $$
-\boxed{\;\Delta M=\frac{32\pi}{9}\frac{\alpha_s}{m_c^2}\lvert\psi(0)\rvert^2
+\boxed{\;\Delta M=\frac{32\pi}{9}\frac{\alpha_s}{m_c^2}\lvert\tilde{Ξ}(0)\rvert^2
 =\frac49m_cC_F^3\alpha_s^4=1.0535\,m_c\alpha_s^4
 \;\Rightarrow\;\alpha_s=\left(\frac{0.113}{1.0535\times1.27}\right)^{1/4}=0.539\;}
 $$
 
-**Standing.** $m_c=4.150\times10^{-20}$; the Coulombic contact density is $\lvert\psi(0)\rvert^2=(m_cC_F\alpha_s)^3/(8\pi)$; the
+**Standing.** $m_c=4.150\times10^{-20}$; the Coulombic contact density is $\lvert\tilde{Ξ}(0)\rvert^2=(m_cC_F\alpha_s)^3/(8\pi)$; the
 measured gaps are $3.692\times10^{-21}$ and $1.961\times10^{-21}$. No lepton appears: the article never uses a leptonic width, and the density
 has no leptonic coupling.
 
@@ -41,7 +41,7 @@ has no leptonic coupling.
 the potential there are no states; without $v\to0$ there is no two-state description. So the number is a property of
 the corner's model and not of the density, and that is why it is quoted in this slot.
 
-**The gap's two factors.** It is proportional to $\alpha_s$ from the operator and to $\lvert\psi(0)\rvert^2$ from the
+**The gap's two factors.** It is proportional to $\alpha_s$ from the operator and to $\lvert\tilde{Ξ}(0)\rvert^2$ from the
 wavefunction; in the Coulombic wavefunction the second is $\propto(m_c\alpha_s)^3$, so the gap is a fourth-power meter.
 
 **The price of the fourth power.** A ten per cent error in $\alpha_s$ moves the gap forty per cent; a ten per cent error
@@ -77,11 +77,11 @@ running that the category's own coefficient supplies, and the consistency is the
 ## The Field Equation
 
 **The operator the splitting comes from.** The spin-spin term is the contact piece of the magnetic-moment operator
-$c_F$, and its coefficient is proportional to $|\psi(0)|^2/m^2$ times the spin factor $\tfrac23$ for a triplet against
+$c_F$, and its coefficient is proportional to $|\tilde{Ξ}(0)|^2/m^2$ times the spin factor $\tfrac23$ for a triplet against
 a singlet. So the splitting is a matrix element of the wavefunction at the origin, and the corner's job is to supply
 that wavefunction.
 
-**The Coulombic wavefunction's number.** For a $1/r$ potential $|\psi(0)|^2=(C_F\alpha_sm/2)^3/\pi$. With
+**The Coulombic wavefunction's number.** For a $1/r$ potential $|\tilde{Ξ}(0)|^2=(C_F\alpha_sm/2)^3/\pi$. With
 $C_F\alpha_s=0.356$ and $m_c=4.150\times10^{-20}$ the bracket is $7.385\times10^{-21}$, so the density is $4.012\times10^{-61}/\pi=1.280\times10^{-61}$. That is the corner's input to the splitting, and it is the only place the corner enters.
 
 **What the equation refuses.** A splitting computed from the potential alone. The contact term needs the wavefunction
@@ -90,7 +90,7 @@ confinement the potential lacks — which is why the corner prints the scaling a
 
 ## The Applications
 
-**Where the number is used.** The $J/\psi$–$\eta_c$ and $\Upsilon$–$\eta_b$ splittings are the cleanest measurements of
+**Where the number is used.** The $J/\tilde{Ξ}$–$\eta_c$ and $\Upsilon$–$\eta_b$ splittings are the cleanest measurements of
 the spin-spin operator: two states of the same orbital angular momentum, split only by the contact term. So the ratio
 $113/60=1.9$ is a direct reading of the operator at two scales, and its disagreement with the $1/m^2$ prediction of
 $10.8$ is a direct reading of the running inside the wavefunction.
@@ -107,7 +107,7 @@ measurement of a coupling.
 ## The Chain
 
 **The chain from the operator to the number.** The contact operator gives a splitting proportional to
-$\alpha_s|\psi(0)|^2/m^2$. The Coulombic wavefunction gives $|\psi(0)|^2\propto(m\alpha_s)^3$, so the splitting scales
+$\alpha_s|\tilde{Ξ}(0)|^2/m^2$. The Coulombic wavefunction gives $|\tilde{Ξ}(0)|^2\propto(m\alpha_s)^3$, so the splitting scales
 as $m\alpha_s^4$: four powers of the coupling, one from the operator and three from the wavefunction.
 
 **The chain's numbers.** For charm the scaling gives $3.692\times10^{-21}$ and for bottom $1.961\times10^{-21}$, a ratio ${1.9}$. The resolved
@@ -120,7 +120,7 @@ that number and not another.
 
 ## The Particular Cases
 
-**The $\eta_c$ and $J/\psi$ case.** Singlet and triplet of one spatial level: the cleanest gap, and the meter's first
+**The $\eta_c$ and $J/\tilde{Ξ}$ case.** Singlet and triplet of one spatial level: the cleanest gap, and the meter's first
 reading.
 
 **The $\Upsilon$ and $\eta_b$ case.** The same at $m_b$: the second reading, and the one that exposes the scaling.
@@ -160,7 +160,7 @@ meter reads the coupling at the state's scale, and the reading is capped at twen
 | $\Delta M$ | the hyperfine gap, $3.692\times10^{-21}$ and $1.961\times10^{-21}$ |
 | $m_c$, $m_b$ | $4.150\times10^{-20}$ and $1.366\times10^{-19}$ |
 | $c_F$ | the magnetic moment coefficient |
-| $\lvert\psi(0)\rvert^2$ | the contact density |
+| $\lvert\tilde{Ξ}(0)\rvert^2$ | the contact density |
 | $\alpha_c$, $\alpha_b$ | $0.539$ and $0.342$ |
 | $b_0/2\pi$ | $1.432$, the running's slope |
 

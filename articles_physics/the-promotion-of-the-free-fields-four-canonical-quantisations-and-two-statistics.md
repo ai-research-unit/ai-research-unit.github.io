@@ -55,7 +55,7 @@ real (the $h$ of the Density article) and carries one.
 **The Dirac field.**
 
 $$
-\psi(x)=\int\frac{\mathrm d^3p}{(2\pi)^3}\frac{1}{\sqrt{2E_p}}
+\tilde{Ξ}_{\mathrm{sp}}(x)=\int\frac{\mathrm d^3p}{(2\pi)^3}\frac{1}{\sqrt{2E_p}}
 \sum_s\left(a_{p,s}u_{p,s}e^{ipx}+b_{p,s}^\dagger v_{p,s}e^{-ipx}\right),
 \qquad
 E_p=\sqrt{p^2+m^2}.
@@ -103,7 +103,7 @@ $$
 [a_k,a_{k'}^\dagger]=(2\pi)^3\delta^3(k-k').
 $$
 
-For the Dirac field, the conjugate momentum is $i\psi^\dagger$, and the bracket gives the anticommutator. For the
+For the Dirac field, the conjugate momentum is $i\tilde{Ξ}_{\mathrm{sp}}^\dagger$, and the bracket gives the anticommutator. For the
 vector, the conjugate momentum is the electric field, and the bracket gives the commutator with the polarisation
 sum.
 

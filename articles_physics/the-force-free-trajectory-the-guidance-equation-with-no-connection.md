@@ -66,7 +66,7 @@ over the mass, and the continuity equation is the conservation of the density cu
 **The Dirac field.** Write the spinor as a density times a frame:
 
 $$
-\psi=\sqrt{\rho}\,U\,\chi,
+\tilde{Ξ}=\sqrt{\rho}\,U\,\chi,
 $$
 
 where $U$ is a Lorentz transformation and $\chi$ is a fixed spinor. The free Dirac equation becomes a transport

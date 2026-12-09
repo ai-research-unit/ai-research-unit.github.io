@@ -82,10 +82,10 @@ scale, as this case does, and the sentence's subject disappears while its number
 
 ## The Role It Plays Here
 
-**The classical answer is empty.** At $\mu_{\Xi}=0$ the tree potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$; its only zero inside
-the cone is $\phi=0$; the amplitude is undetermined because $\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\mathsf U_{\mathrm{dir}})$
+**The classical answer is empty.** At $\mu_{\Xi}=0$ the tree potential is $\xi^{4}f(\mathsf U_{\mathrm{dir}})$; its only zero inside
+the cone is $\xi=0$; the amplitude is undetermined because $\partial_{\xi}V_{\text{tree}}=4\xi^{3}f(\mathsf U_{\mathrm{dir}})$
 vanishes identically on the zero set. There is no classical amplitude for a loop to correct. The one-loop potential
-supplies the amplitude, $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$, and the direction, by maximising
+supplies the amplitude, $\xi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$, and the direction, by maximising
 $Ae^{-2(f+B)/A}$.
 
 **So the same number measures the cause.** The exponent is a ratio of the quartic shape to the one-loop coefficient,
@@ -193,7 +193,7 @@ identity of the two roles can be checked rather than asserted.
 | $C_{A}$, $T_{R}$, $T_{S}$ | the adjoint, fermion and scalar representation data |
 | $N_{f}$, $n_{s}$ | four Dirac fields; the scalar multiplicity |
 | $A$, $B$, $f$ | the one-loop coefficient, finite part and quartic shape |
-| $\phi_{*}$ | $\mu\exp(-(f+B)/(2A)-\tfrac14)$, the loop-selected amplitude |
+| $\xi_{*}$ | $\mu\exp(-(f+B)/(2A)-\tfrac14)$, the loop-selected amplitude |
 
 ## Further Reading
 

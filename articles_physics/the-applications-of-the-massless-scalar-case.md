@@ -85,7 +85,7 @@ scale, and the phrase "mass-suppressed contribution" has no referent in this cat
 
 **Why the third row is occupied at tree level and empties at one loop.** A two-body decay of a massless particle
 into two massless particles is kinematically forbidden, and it is forbidden at every order at which the decaying
-particle stays massless. At one loop the sixteen acquire masses $h_{i}\phi_{*}^{2}$, the decay opens, and the
+particle stays massless. At one loop the sixteen acquire masses $h_{i}\xi_{*}^{2}$, the decay opens, and the
 channel belongs to the broken phase. So the case's "closed" channels are closed at the symmetric point only.
 
 **The identity's exception.** If the one-loop vacuum sits at $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the gauge group is
@@ -141,8 +141,8 @@ whether the identity is stationary.
 
 **What comes back.** Every process made absent by the deletion comes back at one loop with a coefficient that is a
 product of quartic couplings and a logarithm. The reason is structural: the loop's internal scalar at a displaced
-background has mass $h_{i}\phi^{2}$, so a diagram with two quartic vertices and one internal scalar reproduces
-the topology of the deleted mass insertion with $\mu_{\Xi}$ replaced by $h_{i}\phi^{2}$.
+background has mass $h_{i}\xi^{2}$, so a diagram with two quartic vertices and one internal scalar reproduces
+the topology of the deleted mass insertion with $\mu_{\Xi}$ replaced by $h_{i}\xi^{2}$.
 
 **What it means for a cross section.** The one-loop return is not a small correction to a zero: it is the whole
 answer, because there was no tree term to correct. A process that in the parent was "tree plus small loop" is
@@ -195,7 +195,7 @@ process infrared-singular, and every threshold moved to one loop.
 | symbol | meaning |
 | --- | --- |
 | the seven types | $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$, $\Xi\Xi\Xi\Xi$, $\bar\xi\xi\Xi$ |
-| $h_{i}$ | the Hessian eigenvalues at $\phi=1$, the one-loop masses in units of $\phi^{2}$ |
+| $h_{i}$ | the Hessian eigenvalues at $\xi=1$, the one-loop masses in units of $\xi^{2}$ |
 | $y$, $y'$ | the two Yukawa numbers, both present |
 | the identity | $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$, the direction that generates $v$ without breaking $\mathrm{SU}(4)$ |
 

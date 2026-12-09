@@ -13,23 +13,23 @@ thirteen bosonic carriers and its twelve fermionic ones? The naive answer is: no
 everything that is discrete.
 
 **The claim.** The anticommutator and the commutator both vanish, but the classical limit of a Dirac field is a
-**Grassmann-valued** field, not a commuting one. The vanishing of $\{\psi,\psi^{\dagger}\}=\frac{1}{2\pi}\delta$ removes the
+**Grassmann-valued** field, not a commuting one. The vanishing of $\{\tilde{Ξ}_{\mathrm{sp}},\tilde{Ξ}_{\mathrm{sp}}^{\dagger}\}=\frac{1}{2\pi}\delta$ removes the
 c-number, not the grading. Spin–statistics survives the corner intact, and it is the one structural difference
 between the thirteen bosonic and the twelve fermionic carriers that the corner does not erase.
 
 **The answer.**
 
 $$
-\boxed{\;\lim_{\varepsilon_{\mathrm{cls}}\to0}\{\psi_a(x),\psi_b^{\dagger}(y)\}=0,
+\boxed{\;\lim_{\varepsilon_{\mathrm{cls}}\to0}\{\tilde{Ξ}_{\mathrm{sp},a}(x),\tilde{Ξ}_{\mathrm{sp},b}^{\dagger}(y)\}=0,
 \qquad
-\psi_a\psi_b=-\psi_b\psi_a\ \text{at every}\ h,
+\tilde{Ξ}_{\mathrm{sp},a}\tilde{Ξ}_{\mathrm{sp},b}=-\tilde{Ξ}_{\mathrm{sp},b}\tilde{Ξ}_{\mathrm{sp},a}\ \text{at every}\ h,
 \qquad
 13\ \text{bosonic}\neq12\ \text{fermionic}.\;}
 $$
 
 **The four parts.** (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$; the coordinate is the one the commutator carries. (2) The term it
-would have to touch is the fermion row $-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar\psi_f\psi_f$; it touches the row's
-normalisation and not its algebra, because the row is even in $\psi$. (3) The number it prints is none: the
+would have to touch is the fermion row $-\sum_{\mu}\bar{\tilde{Ξ}}_{\mathrm{sp}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_{\mathrm{sp},f})\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar{\tilde{Ξ}}_{\mathrm{sp}}_f\tilde{Ξ}_{\mathrm{sp},f}$; it touches the row's
+normalisation and not its algebra, because the row is even in $\tilde{Ξ}_{\mathrm{sp}}$. (3) The number it prints is none: the
 vanishing anticommutator is a zero, and a zero is not a difference between two algebras. (4) What it refuses is a
 commuting classical Dirac field — the one thing a reader expects the corner to produce.
 
@@ -51,7 +51,7 @@ transition surprises.
 is forty-eight component fields, each of which is odd. The density's fermion row is a bilinear,
 
 $$
--\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar\psi_f\psi_f ,
+-\sum_{\mu}\bar{\tilde{Ξ}}_{\mathrm{sp}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_{\mathrm{sp},f})\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar{\tilde{Ξ}}_{\mathrm{sp}}_f\tilde{Ξ}_{\mathrm{sp},f} ,
 $$
 
 and a bilinear in odd objects is even. That is why the density itself is a commuting object and why the action is a
@@ -72,9 +72,9 @@ The promotion is where the algebra is written down, and the writing shows exactl
 **The equal-time algebra.** For a Dirac field the canonical anticommutator is
 
 $$
-\{\psi_a(\mathbf x),\psi_b^{\dagger}(\mathbf y)\}=\frac{1}{2\pi}\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
+\{\tilde{Ξ}_{\mathrm{sp},a}(\mathbf x),\tilde{Ξ}_{\mathrm{sp},b}^{\dagger}(\mathbf y)\}=\frac{1}{2\pi}\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
 \qquad
-\{\psi_a,\psi_b\}=0 .
+\{\tilde{Ξ}_{\mathrm{sp},a},\tilde{Ξ}_{\mathrm{sp},b}\}=0 .
 $$
 
 The right-hand side of the first line carries the action quantum; the right-hand side of the second is zero and carries nothing.
@@ -103,7 +103,7 @@ The de-gauging move kept the carriers and deleted the vertices, and it kept the 
 a vertex.
 
 **What the move deleted.** Five couplings to zero, fifty-three vertices to zero. A vertex such as
-$i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)} A_\mu$ is odd-odd-even, hence even, and its deletion changes no grading. The move had no
+$i\bar{\tilde{Ξ}}_{\mathrm{sp}}\,\vec e_{\mu}\,\tilde{Ξ}_{\mathrm{sp}}\,\vec e_{\mathrm{spt}(\mu)} A_\mu$ is odd-odd-even, hence even, and its deletion changes no grading. The move had no
 mechanism for changing statistics and did not change it.
 
 **Why the count is thirteen and twelve.** The bosonic count is forced by the gauge content and the scalar: nine
@@ -130,7 +130,7 @@ phrase is usually left unanalysed.
 **The expansion.** A solution of the free Dirac equation is
 
 $$
-\psi_f(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
+\tilde{Ξ}_{\mathrm{sp},f}(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
 \sum_{s}\left(b_{p,s}u_{p,s}e^{-ip\cdot x}+d^{\dagger}_{p,s}v_{p,s}e^{ip\cdot x}\right),
 $$
 
@@ -196,11 +196,11 @@ a coarser resolution.
 2. The fermionic count. $6$ quarks $+6$ leptons $=12$; the component count is $12\times4=48$.
 3. The total. $13+12=25$ carriers; the short-wavelength corner's domain is $16$, the sixteen massive or fermionic
    ones.
-4. The anticommutator. $\{\psi_a,\psi_b^{\dagger}\}=\frac{1}{2\pi}\delta_{ab}\delta^{3}(0)\to0$, while
-   $\psi_a\psi_b=-\psi_b\psi_a$ at every value of the action quantum.
-5. The nilpotency. $\psi_a^{2}=0$ for each of the four components, so the mode's occupation is $0$ or $1$ and
+4. The anticommutator. $\{\tilde{Ξ}_{\mathrm{sp},a},\tilde{Ξ}_{\mathrm{sp},b}^{\dagger}\}=\frac{1}{2\pi}\delta_{ab}\delta^{3}(0)\to0$, while
+   $\tilde{Ξ}_{\mathrm{sp},a}\tilde{Ξ}_{\mathrm{sp},b}=-\tilde{Ξ}_{\mathrm{sp},b}\tilde{Ξ}_{\mathrm{sp},a}$ at every value of the action quantum.
+5. The nilpotency. $\tilde{Ξ}_{\mathrm{sp},a}^{2}=0$ for each of the four components, so the mode's occupation is $0$ or $1$ and
    $N^{2}=N$.
-6. The evenness of the density. $\bar\psi\psi$ has two odd factors, so it commutes with every other bilinear; the
+6. The evenness of the density. $\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde{Ξ}_{\mathrm{sp}}$ has two odd factors, so it commutes with every other bilinear; the
    action is a number.
 
 ## Summary
@@ -220,7 +220,7 @@ cannot take a limit of a grading.
 
 | symbol | meaning |
 |---|---|
-| $\psi_f$ | one of the twelve Dirac fields |
+| $\tilde{Ξ}_{\mathrm{sp},f}$ | one of the twelve Dirac fields |
 | $b_{p,s},d^{\dagger}_{p,s}$ | the Grassmann mode amplitudes |
 | $\{\cdot,\cdot\}$ | the anticommutator |
 | $\delta_{ab}$ | the component delta |

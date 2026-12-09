@@ -121,11 +121,11 @@ question: the counting counts copies.
 
 The field equation of the layer is one equation written three times, and the writing is the counting.
 
-**The equation.** For each colour $i=1,2,3$ the Dirac row reads $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_{f,i}=0$, with
+**The equation.** For each colour $i=1,2,3$ the Dirac row reads $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_{f,i}=0$, with
 the same mass and the same row. The equation has an index and no colour matrix: the three copies do not mix.
 
-**The solution space.** A solution is a triple $(\psi_1,\psi_2,\psi_3)$. The singlet bilinear is
-$\bar\psi_i\Gamma\psi_i$ summed over $i$, so a singlet observable is a sum of three one-colour observables. The
+**The solution space.** A solution is a triple $(\tilde{Ξ}_1,\tilde{Ξ}_2,\tilde{Ξ}_3)$. The singlet bilinear is
+$\bar{\tilde{Ξ}}_i\Gamma\tilde{Ξ}_i$ summed over $i$, so a singlet observable is a sum of three one-colour observables. The
 solution space's dimension is three times the one-colour dimension, and the observable's value is three times the
 one-colour value.
 

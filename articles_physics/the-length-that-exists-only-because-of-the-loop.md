@@ -107,7 +107,7 @@ case has no mass to put in it.
 ## The Numerator at the Minimum
 
 **The masses come back.** At the one-loop minimum the sixteen masses are the eigenvalues of the Hessian of
-$V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir},*}$, and they are proportional to $\phi_{*}$, the generated scale. So
+$V_{\mathrm{eff}}$ at $\xi_{*}\mathsf U_{\mathrm{dir},*}$, and they are proportional to $\xi_{*}$, the generated scale. So
 $\bar\lambda_{C}$ exists for every component, and $\varepsilon_{\mathrm{ad}}$ is a number again: $\frac{1}{4\pi^{2}m_{i}\lambda}$ for the
 mode $i$.
 
@@ -124,7 +124,7 @@ the dynamics are solved; here it cannot, because there is no mass until the dyna
 | question | a theory with an input mass | this case |
 | --- | --- | --- |
 | when does $\varepsilon_{\mathrm{ad}}$ exist? | before any loop is computed | only after the one-loop minimum is found |
-| what fixes the numerator? | the Lagrangian's mass parameter | the curvature of $V_{\mathrm{eff}}$ at $\phi_{*}$ |
+| what fixes the numerator? | the Lagrangian's mass parameter | the curvature of $V_{\mathrm{eff}}$ at $\xi_{*}$ |
 | what does the corner simplify? | the amplitude, at fixed $m$ | the amplitude, at a mass it did not supply |
 
 **The ordering statement, once.** A small parameter is a tool for organising a calculation. A parameter whose value is
@@ -158,7 +158,7 @@ did not supply: the sixteen masses exist, $\varepsilon_{\mathrm{ad}}$ is a numbe
 the ordinary one.
 
 **What the corner still cannot do there.** It cannot be used to argue that the mass is negligible relative to the
-probe, because the mass is $\phi_{*}$-sized and $\phi_{*}$ is the case's only scale. A reader who applies the corner
+probe, because the mass is $\xi_{*}$-sized and $\xi_{*}$ is the case's only scale. A reader who applies the corner
 to drop the mass terms in the broken phase has dropped the condensate along with them.
 
 **What the corner is in this case, in one sentence.** A ratio of two lengths in which the theory's length is a
@@ -181,8 +181,8 @@ fixes the comparison with the massless-traceless sibling, where exactly one comp
 | $\bar\lambda_{C}$ | $1/4\pi^{2}m$, the reduced Compton wavelength |
 | $\lambda$ | the probe's wavelength, the process's |
 | $\gamma,\beta$ | the boost data of a mode with a rest frame |
-| $m_{i}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir},*}$ |
-| $\phi_{*}$ | the generated amplitude, the only scale in the phase |
+| $m_{i}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\xi_{*}\mathsf U_{\mathrm{dir},*}$ |
+| $\xi_{*}$ | the generated amplitude, the only scale in the phase |
 
 ## Further Reading
 

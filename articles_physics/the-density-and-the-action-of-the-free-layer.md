@@ -21,7 +21,7 @@ $$
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
--\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f
+-\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
 +M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .\;}
 $$
 
@@ -63,7 +63,7 @@ normalisation: $W^\pm$ is complex, $Z$ is real.
 **The fermion line.** The fermion line is the sum of the twelve Dirac kinetic terms and masses:
 
 $$
-\mathcal L_{1/2}=-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar\psi_f\psi_f .
+\mathcal L_{1/2}=-\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f .
 $$
 
 The derivative is ordinary, because the gauge field has been removed from the covariant derivative. The mass term is
@@ -128,8 +128,8 @@ with the mass terms contributing $\eta_{\mu\nu}$ times the mass Lagrangian. The 
 
 $$
 T^{(\mathrm f)}_{\mu\nu}
-=\tfrac{i}{2}\left(i\bar\psi\,\vec e_{\mu}(\partial_\nu\psi)\,\vec e_{\mathrm{spt}(\mu)}
--\partial_\nu\left(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)}\right)\right)-\eta_{\mu\nu}\mathcal L_{1/2},
+=\tfrac{i}{2}\left(i\bar{\tilde{Ξ}}\,\vec e_{\mu}(\partial_\nu\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)}
+-\partial_\nu\left(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)}\right)\right)-\eta_{\mu\nu}\mathcal L_{1/2},
 $$
 
 and the scalar line's stress is
@@ -165,14 +165,14 @@ $$
 which is the Proca equation for the massive vectors and Maxwell's equation for the massless ones. The relative sign of
 the two terms is the one that makes the dispersion $k^2=m^2$ and the energy positive.
 
-**The fermion.** Varying $\bar\psi_f$ gives the Dirac equation:
+**The fermion.** Varying $\bar{\tilde{Ξ}}_f$ gives the Dirac equation:
 
 $$
-\frac{\delta S}{\delta\bar\psi_f}
-=\left(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f\right)\psi_f=0 .
+\frac{\delta S}{\delta\bar{\tilde{Ξ}}_f}
+=\left(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f\right)\tilde{Ξ}_f=0 .
 $$
 
-The variation with respect to $\psi_f$ gives the conjugate equation.
+The variation with respect to $\tilde{Ξ}_f$ gives the conjugate equation.
 
 **The scalar.** Varying $h$ gives the Klein–Gordon equation:
 
@@ -201,7 +201,7 @@ The four equations are:
 |---|---|
 | photon, gluons | $\partial_\mu F_{\mu\nu}=0$ |
 | $W^\pm$, $Z$ | $\partial_\mu F_{\mu\nu}+M^2A_\nu=0$ |
-| fermions | $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_f=0$ |
+| fermions | $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_f=0$ |
 | scalar | $(\Box-m_h^2)h=0$ |
 
 The equations are the content the next rung solves. The density article states them because the variation is the

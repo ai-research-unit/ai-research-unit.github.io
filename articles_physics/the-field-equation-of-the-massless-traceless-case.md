@@ -175,7 +175,7 @@ $\omega^{2}=\mathbf k^{2}+h_{i}$ with $h_{i}$ the eigenvalues of $H$.
 
 **Three backgrounds, three symbols.** At $\bar\Xi=0$ the mass matrix vanishes and the symbol is $k^{2}$ on all
 sixteen components: the dispersion is $\omega=\lvert\mathbf k\rvert$ fifteen times and $\omega=\sqrt{\mathbf k^{2}+4\mu_{s}}$
-once. At $\bar\Xi=\phi D$ the symbol is $k^{2}+H(D)$, whose fifteen eigenvalues are the pattern
+once. At $\bar\Xi=\xi D$ the symbol is $k^{2}+H(D)$, whose fifteen eigenvalues are the pattern
 of the solutions article; the modes with $h_{i}>0$ have a gap and the ones with $h_{i}=0$ do not. At a
 background on an edge of the bounded cone the gap closes on a whole subspace, and $\omega=\lvert\mathbf k\rvert$ on it
 — the massless directions are not a point but a manifold, and the fluctuation operator's kernel
@@ -192,12 +192,12 @@ diagonalisation.
 **Homogeneity kills the interior.** The potential is a homogeneous quartic in $\Xi$, so
 $\Xi\cdot\partial V/\partial\Xi=4V$ identically. A constant solution with $\partial V/\partial\Xi=0$ therefore
 has $V=0$, and $V=0$ happens only on the edges of the bounded cone. There is consequently **no constant solution
-with $\phi\neq0$ in the interior of the cone** — not "none found", none — and the only interior constant
+with $\xi\neq0$ in the interior of the cone** — not "none found", none — and the only interior constant
 solution is $\Xi=0$. This is the sharpest form of the statement that the tree has no condensate, and it is a
 one-line consequence of homogeneity rather than a computation.
 
 **The directions, at fixed amplitude.** What survives is the *constrained* problem: which directions are
-stationary on the sphere $\operatorname{tr}\Xi^{2}=\phi^{2}$? There the constraint relaxes the condition to
+stationary on the sphere $\operatorname{tr}\Xi^{2}=\xi^{2}$? There the constraint relaxes the condition to
 $\partial V/\partial\Xi\propto\Xi$ plus a multiple of $\mathbb 1$ over the traceless part, i.e.
 
 $$
@@ -210,8 +210,8 @@ eigenvalues**. The condition is satisfied by both two-value patterns for every $
 stationarity of the direction is generic and the *choice* among the stationary directions is what the couplings
 decide.
 
-**The amplitude, at fixed direction.** Along the ray the potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$, whose derivative is
-$4\phi^{3}f$; so the amplitude is stationary at $\phi=0$ or where $f$ vanishes. Combining the two statements:
+**The amplitude, at fixed direction.** Along the ray the potential is $\xi^{4}f(\mathsf U_{\mathrm{dir}})$, whose derivative is
+$4\xi^{3}f$; so the amplitude is stationary at $\xi=0$ or where $f$ vanishes. Combining the two statements:
 the equation's constant solutions are $\Xi=0$ everywhere in the interior, and the flat manifolds
 $\{\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$ on the edges.
 
@@ -225,7 +225,7 @@ both statements are true and they are not the same statement. The distinction ma
 where the potential is flat but the Hessian is not semidefinite in every direction.
 
 **The amplitude directions.** What the orbit argument does not give is flatness in the amplitude. Along the ray
-$\phi\mapsto\phi\mathsf U_{\mathrm{dir}}$ the potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$, whose second derivative is $12f(\mathsf U_{\mathrm{dir}})\phi^{2}$:
+$\xi\mapsto\xi\mathsf U_{\mathrm{dir}}$ the potential is $\xi^{4}f(\mathsf U_{\mathrm{dir}})$, whose second derivative is $12f(\mathsf U_{\mathrm{dir}})\xi^{2}$:
 flat in amplitude exactly where $f$ vanishes, i.e. on the edges. So the zero set of the equation at a constant
 configuration is "orbit times amplitude" on the edges and "a point times an amplitude" elsewhere, and the
 constant solutions of the case are classified by which of the two they are.

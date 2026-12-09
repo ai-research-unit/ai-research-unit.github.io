@@ -44,7 +44,7 @@ The action is one integral, and four things stand in it.
 
 | the piece | what it is | where it is fixed |
 |---|---|---|
-| $\mathcal L_{\mathrm{em}}$ | one real scalar density, an energy per volume | the fields slot; $\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}+\bar\psi(\mathbf{D}-m)\psi+\cdots$ |
+| $\mathcal L_{\mathrm{em}}$ | one real scalar density, an energy per volume | the fields slot; $\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}+\bar{\tilde{Ξ}}(\mathbf{D}-m)\tilde{Ξ}+\cdots$ |
 | $\mathrm d^{4}r_{\Phi}$ | the volume element, four lengths | this article, §*The Two Frames* |
 | $1$ | the conversion of a temporal length into a time, which is one | this article, §*The Dimension* |
 | $\Omega$ | the region, with boundary $\partial\Omega$ | this article, §*The Boundary* |
@@ -170,8 +170,8 @@ identically positive.
 The variation of the action is a bulk term plus a surface term:
 
 $$
-\delta S=\int_\Omega\mathrm d^{4}r\;(\text{the field equations})\,\delta\phi
-+\oint_{\partial\Omega}\mathrm d\Sigma_{\imath}\,(\text{the boundary current})\,\delta\phi .
+\delta S=\int_\Omega\mathrm d^{4}r\;(\text{the field equations})\,\delta\xi
++\oint_{\partial\Omega}\mathrm d\Sigma_{\imath}\,(\text{the boundary current})\,\delta\xi .
 $$
 
 The surface term is removed by the boundary condition that the variation vanishes there. The condition is the
@@ -219,7 +219,7 @@ derivative's dependence on $A_{\jmath}$, the current:
 $$
 \delta S_{\text{int}}=-\int\mathrm d^{4}r\,J_{\jmath}\,\delta A_{\jmath} ,
 \qquad
-J_{\jmath}=2\piϙ\sum_f\left(i\bar\psi_f\,\vec e_{\jmath}\,Q_f\,\psi_f\,\vec e_{\mathrm{spt}(\jmath)}\right) ,
+J_{\jmath}=2\piϙ\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\jmath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\jmath)}\right) ,
 $$
 
 so the total variation gives $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$. The sign of the right-hand side is fixed by
@@ -228,7 +228,7 @@ $D_{\imath}=\partial_{\imath}+\kappa A_{\imath}$ to $\partial_{\imath}-\kappa A_
 the current and leaves Maxwell's equation
 unchanged.
 
-**The sign check.** With the density $-\tfrac14F^{2}$ and the source term $-\kappa\bar\psi\mathbf{g}_\mu A_\mu\psi$, the variation
+**The sign check.** With the density $-\tfrac14F^{2}$ and the source term $-\kappa\bar{\tilde{Ξ}}\mathbf{g}_\mu A_\mu\tilde{Ξ}$, the variation
 gives $\partial F=+J$, which is the inhomogeneous Maxwell equation in the corpus's weight convention. A reader who
 gets $\partial F=-J$ has used the opposite sign in the covariant derivative and must flip the vertex with it.
 
@@ -265,8 +265,8 @@ and the infinite-volume limit is taken after the variation rather than before it
 ## Why the Action
 
 **Variation.** The field equations are the stationarity conditions of the functional, and a functional is what has
-stationarity conditions. Setting $\delta S=0$ for every $\delta\phi$ vanishing on $\partial\Omega$ gives
-$\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(-\sum_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}-m)\psi=0$.
+stationarity conditions. Setting $\delta S=0$ for every $\delta\xi$ vanishing on $\partial\Omega$ gives
+$\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(-\sum_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}-m)\tilde{Ξ}=0$.
 
 **The path integral.** The quantum weight is $\exp(i\theta)=\exp(2\pi iS)$, so the action is the exponent's
 argument. The generating functional is an integral over configurations weighted by it, and no weight can be written

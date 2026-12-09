@@ -48,19 +48,19 @@ The two invariants are not independent on a Hermitian matrix, because the trace 
 under the trace inner product. Write
 
 $$
-\Xi=\Xi_{0}+\frac{\varphi}{2}\mathbb{1},
+\Xi=\Xi_{0}+\frac{\xi}{2}\mathbb{1},
 \qquad
 \operatorname{tr}\Xi_{0}=0,
 \qquad
-\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+\varphi^{2},
+\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+\xi^{2},
 \qquad
-\bigl(\operatorname{tr}\Xi\bigr)^{2}=4\varphi^{2}.
+\bigl(\operatorname{tr}\Xi\bigr)^{2}=4\xi^{2}.
 $$
 
 Substituting gives the potential as a sum of two independent quadratics.
 
 $$
-V_{2}=\mu_\Xi\operatorname{tr}\Xi_{0}^{2}+\bigl(\mu_\Xi+4\mu_s\bigr)\varphi^{2}.
+V_{2}=\mu_\Xi\operatorname{tr}\Xi_{0}^{2}+\bigl(\mu_\Xi+4\mu_s\bigr)\xi^{2}.
 $$
 
 That is the whole content of the title. The traceless block is fifteen real components at one mass; the trace
@@ -70,7 +70,7 @@ four dimensions is four and the square of the trace is sixteen, four of which ar
 | direction | real components | coefficient in $V_{2}$ | eigenvalue |
 |---|---|---|---|
 | traceless, $\Xi_{0}$ | $15$ | $\mu_\Xi$ | $\mu_\Xi$ |
-| trace, $\varphi$ | $1$ | $\mu_\Xi+4\mu_s$ | $\mu_\Xi+4\mu_s$ |
+| trace, $\xi$ | $1$ | $\mu_\Xi+4\mu_s$ | $\mu_\Xi+4\mu_s$ |
 | total | $16$ | — | two values |
 
 **The count closes.** Fifteen and one is sixteen, and the potential has no other quadratic invariant. So the
@@ -201,11 +201,11 @@ density that used the matrix still exists.
 covariant derivative is ordinary, because the connection is traceless and commutes with the identity:
 
 $$
-D_{\mu}\left(\frac{\varphi}{2}\mathbb{1}\right)=\frac{\partial_{\mu}\varphi}{2}\mathbb{1},
+D_{\mu}\left(\frac{\xi}{2}\mathbb{1}\right)=\frac{\partial_{\mu}\xi}{2}\mathbb{1},
 $$
 
 so the surviving scalar is gauge-neutral. It keeps a quartic coupling, from $\mathrm{Tr}\,\Xi^{4}$ evaluated at
-$\Xi=(\varphi/2)\mathbb{1}$, which is $\varphi^{4}/4$, and it has no gauge vertex at all.
+$\Xi=(\xi/2)\mathbb{1}$, which is $\xi^{4}/4$, and it has no gauge vertex at all.
 
 | intermediate theory | light scalars | symmetry of the constraint | charged under $\mathrm{SU}(4)$? | gauge vertices left |
 |---|---|---|---|---|
@@ -265,20 +265,20 @@ If the sign of $\mu_s$ is unknown, the operator list is unknown in a way that is
 steps.
 
 **The insertions differ.** In the traceless sequence, the heavy field that is integrated out is the trace mode
-$\varphi$, and it couples to the light fields only through $\mathrm{Tr}\,\Xi^{2}=\varphi^{2}/4+\mathrm{Tr}\,\tilde\Xi^{2}$.
+$\xi$, and it couples to the light fields only through $\mathrm{Tr}\,\Xi^{2}=\xi^{2}/4+\mathrm{Tr}\,\tilde\Xi^{2}$.
 So the induced operators carry $\mathrm{Tr}\,\tilde\Xi^{2}$ insertions — gauge-invariant, but built from the traceless
 matrix. In the singlet sequence, the heavy fields are the fifteen, and what is integrated out is a matrix-valued field,
 so the induced operators carry $\mathrm{Tr}\,(\cdots\tilde\Xi)$ structures with colour indices contracted in the
 adjoint.
 
 **A concrete difference.** The operator $(\bar\xi\xi)\,\mathrm{Tr}\,\Xi^{2}$ exists in both sequences. Its coefficient
-is $y\lambda/m_{\varphi}^{2}$ in the first and $y\lambda/m_{15}^{2}$ in the second, and the two masses are different
+is $y\lambda/m_{\xi}^{2}$ in the first and $y\lambda/m_{15}^{2}$ in the second, and the two masses are different
 numbers. So the *same* operator arrives with a different coefficient, and the difference is not a correction: it is
 the whole coefficient, because there is no leading term to correct.
 
 **A difference that is not a coefficient.** In the traceless sequence the induced $(\partial\Xi)^{2}\mathrm{Tr}\,\Xi^{2}$
 carries derivatives of the fifteen light scalars; in the singlet sequence the analogous term is
-$(\partial\varphi)^{2}\varphi^{2}$, which involves a single field and therefore reduces, after the equation of motion, to
+$(\partial\xi)^{2}\xi^{2}$, which involves a single field and therefore reduces, after the equation of motion, to
 a renormalisation of the singlet's own kinetic and quartic terms. So one sequence's operator couples two different
 sectors and the other's does not. The lists are not the same list with different numbers in it.
 
@@ -332,7 +332,7 @@ limit is for.
 | $\mu_\Xi$ | the common scalar mass, on the fifteen traceless directions |
 | $\mu_s$ | the trace-direction mass shift, entering as $\mu_\Xi+4\mu_s$; no value in the corpus |
 | $\Xi_{0}$ | the traceless part of the Hermitian scalar |
-| $\varphi$ | the trace direction, $\operatorname{tr}\Xi=2\varphi$ |
+| $\xi$ | the trace direction, $\operatorname{tr}\Xi=2\xi$ |
 | $E$ | the energy of the process being decoupled |
 | tower | the dimension-six operators induced by integrating out the scalars |
 

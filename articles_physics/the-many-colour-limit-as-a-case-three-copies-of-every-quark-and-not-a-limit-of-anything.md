@@ -134,7 +134,7 @@ fluid-level statement of the article's claim, and it is why the corner is a case
 The field equation makes the printing explicit: it is the same equation, written with an index the physics never
 uses.
 
-**The index.** $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_{f,i}=0$ for $i=1,2,3$. The index labels the solution and is not
+**The index.** $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_{f,i}=0$ for $i=1,2,3$. The index labels the solution and is not
 a variable of the equation: no term couples two values of $i$.
 
 **The component count.** Six quark fields, four spinor components each, three colours each: $6\times4\times3=72$

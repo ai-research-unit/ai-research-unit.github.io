@@ -59,13 +59,13 @@ dimensions of the fields:
 | field | engineering dimension | the slots at dimension four |
 |---|---|---|
 | $A_{\imath}$, the connection | $1$ | one: $F^{2}$, built from two derivatives of $A$ |
-| $\psi$, Dirac | $\tfrac32$ | two: $-i\bar\psi\,\mathbf{D}_{\partial}\psi$, and $\bar\psi\psi$ with a coefficient of dimension one |
+| $\tilde{Ξ}$, Dirac | $\tfrac32$ | two: $-i\bar{\tilde{Ξ}}\,\mathbf{D}_{\partial}\tilde{Ξ}$, and $\bar{\tilde{Ξ}}\tilde{Ξ}$ with a coefficient of dimension one |
 | $\Xi$, scalar | $1$ | three: $(D\Xi)^{\natural}(D\Xi)$, $\Xi^{\natural}\Xi$ with a squared coefficient, $(\Xi^{\natural}\Xi)^{2}$ |
 
 The counting is arithmetic. A term of dimension four is a product of fields and derivatives whose dimensions sum to
 four, a derivative carrying one. For the connection, $A$ has dimension one, so $A^{2}$ has dimension two and $A^{4}$
 dimension four; $F^{2}$ has dimension four because $F=\partial A-\partial A$ and each derivative contributes one. For
-the fermion, $\psi$ has dimension $\tfrac32$, so a bilinear is dimension three and needs exactly one derivative — or
+the fermion, $\tilde{Ξ}$ has dimension $\tfrac32$, so a bilinear is dimension three and needs exactly one derivative — or
 one mass — to reach four. For the scalar, $\Xi$ has dimension one, so a bilinear is dimension two and needs two
 derivatives or two masses, and a quartic is dimension four with no derivative at all.
 
@@ -90,12 +90,12 @@ Each slot is filled by the unique invariant it admits, with the charge matrix in
 indices contracted give a scalar, and the other contraction, $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath} F_{\rho\sigma}$,
 is the total derivative the completeness article removes.
 
-**The fermion's kinetic term.** $+\sum_{\imath}i\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\mathrm{spt}(\imath)}$ with
+**The fermion's kinetic term.** $+\sum_{\imath}i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$ with
 $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$. The charge enters here, once per species, as an eigenvalue of $Q$ —
 the only place in the list where the matrix is read as a matrix.
 
-**The fermion's mass.** $\bar\psi\psi$, coefficient $m_fc$. There is one such structure per species, because the other
-bilinear, $-i\bar\psi\,\psi\,\vec e_z$, is removed by a chiral rotation: multiplying the left and right halves by opposite
+**The fermion's mass.** $\bar{\tilde{Ξ}}\tilde{Ξ}$, coefficient $m_fc$. There is one such structure per species, because the other
+bilinear, $-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z$, is removed by a chiral rotation: multiplying the left and right halves by opposite
 phases changes it by a total derivative and leaves the kinetic term invariant, so it is a field redefinition and not a
 parameter.
 
@@ -231,7 +231,7 @@ diagonal matrix commutes with the propagator it multiplies.
 for it, and the nothing is exact — not a small coupling, a zero.
 
 **The tower.** The rule is dimension four. At dimension five the magnetic-moment operator
-$\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$ appears with a coefficient of inverse mass, and at dimension six
+$\bar{\tilde{Ξ}}S_{\imath\jmath}F_{\imath\jmath}\tilde{Ξ}$ appears with a coefficient of inverse mass, and at dimension six
 the four-fermion operators appear. The effective theory counts them with the same four steps at higher dimension, and
 the truncation is a choice of where to stop.
 

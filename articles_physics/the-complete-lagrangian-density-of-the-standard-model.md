@@ -80,7 +80,7 @@ with
 $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
-\mathcal L_{1/2}&=-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+\mathcal L_{1/2}&=-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
@@ -89,7 +89,18 @@ $$
 \end{aligned}
 $$
 
-One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields, and
+One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields. It is the curvature of the connection it belongs to,
+$$
+F_{a,\mu\nu}=\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}+g\,f_{abc}A_{b,\mu}A_{c,\nu},
+$$
+with $(A_{a,\mu},g,f_{abc})$ equal to $(G_{a,\mu},g_s,f^{\mathrm{SU}(3)}_{abc})$ in the colour factor,
+$(W_{a,\mu},g,\varepsilon_{abc})$ in the weak factor and $(B_\mu,g_Y,0)$ in the hypercharge factor. The last has no
+commutator term, because $\mathrm U(1)_Y$ is Abelian; the first two have the triple and quartic self-couplings that the
+commutator produces, and those are the vertices of $\mathcal L_1$ that are not written separately. The sign of the
+commutator term is the convention tied to the sign of $ig$ in $D_\mu$, and nothing in this article depends on it,
+because only $F_{a,\mu\nu}F_{a,\mu\nu}$ and $G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ appear.
+
+The covariant derivative is
 $$
 D_\mu=\partial_\mu+ig_s\sum_aT_aG_{a,\mu}+ig\sum_a\tau_aW_{a,\mu}+ig_YYB_\mu,
 $$
@@ -100,7 +111,7 @@ $$
 \mathcal L_{1/2}^{\mathrm{gi}}
 =\mathcal L_{1/2}(D)
 -\mathcal L_{1/2}(\partial)
-=-\sum_f\sum_\mui\bar\psi_f\,\vec e_{\mu}\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f\,\vec e_{\mathrm{spt}(\mu)}.
+=-\sum_f\sum_\mui\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}.
 $$
 Here $\mathcal L_{1/2}(\partial)$ is the same block with $D_\mu$ replaced by $\partial_\mu$. It is the same term written as vertices. Using $D_\mu$ shows that the split between the fermion kinetic term and the gauge interaction is artificial: the gauge interaction is already inside $D_\mu$. The five-block table therefore places the gauge interaction inside the spin-1/2 term.
 
@@ -115,7 +126,7 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
--\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}={}&
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -156,14 +167,14 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
--\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu\tfrac{g^2}{8}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
 +\sum_\mu\tfrac18(v+h)^2\left(gW_{3,\mu}-g_YB_\mu\right)^2\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+-\sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f-\sum_f\tfrac{m_f}{v}h\,\bar{\tilde{Ξ}}_f\tilde{Ξ}_f,\\
 \mathcal L_{1,\mathrm{top}}={}&
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -190,7 +201,7 @@ $$
 \mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
--\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}={}&
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -233,7 +244,7 @@ $$
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
 \mathcal L_{1/2}={}&
--\sum_i\sum_\mu\bar\psi_i\,\vec e_{\mu}\,(D_{\mu}\psi_i)\,\vec e_{\mathrm{spt}(\mu)},\\
+-\sum_{f}\sum_\mu\bar{\tilde{Ξ}}_{f}\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_{f})\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu M_W^2W^+_\mu W^-_\mu
@@ -244,7 +255,7 @@ $$
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+-\sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f-\sum_f\frac{m_f}{v}h\,\bar{\tilde{Ξ}}_f\tilde{Ξ}_f,\\
 \mathcal L_{1,\mathrm{top}}={}&
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -302,7 +313,7 @@ A parameter is a number that multiplies a term, except $\theta_{\mathrm{QCD}}$, 
 | Block | Name | Compact writing | Expanded writing |
 |---|---|---|---|
 | $\mathcal L_{1}$ | spin-1 term | $-\tfrac14\sum F^2$ | mass eigenstates or expanded vertices |
-| $\mathcal L_{1/2}$ | spin-1/2 term | $-\sum_f\sum_\mu\bar\psi\,\vec e_{\mu}\,(D_{\mu}\psi)\,\vec e_{\mathrm{spt}(\mu)}$ | twelve explicit fields |
+| $\mathcal L_{1/2}$ | spin-1/2 term | $-\sum_f\sum_\mu\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)}$ | twelve explicit fields |
 | $\mathcal L_{0}$ | spin-0 term | $\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$ | $h$ kinetic, $hVV$, $hhVV$, $M_V^2VV$, $h$ mass, $h^3$, $h^4$ |
 | $\mathcal L_{1/2\otimes0}$ | spin-1/2–spin-0 interaction term | explicit chiral Yukawa | masses and $h\bar ff$ |
 | $\mathcal L_{1,\mathrm{top}}$ | spin-1 topological term | $\frac{\theta g_s^2}{32\pi^2}G\tilde G$ | explicit $G\tilde G$ |

@@ -21,9 +21,9 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{em}}
 =-\tfrac14 F_{\mu\nu}F_{\mu\nu}
-+\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)}
--2\pi ϙ\sum_{f\in\mathrm{ch}}\left(i\bar\psi_f\,\vec e_{\mu}\,A_\mu Q_f\psi_f\,\vec e_{\mathrm{spt}(\mu)}\right)
--\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f
++\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
+-2\pi ϙ\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)
+-\sum_{f\in\mathrm{ch}}m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
 +\mathcal L_{\mathrm{scalar}}\;,\qquad
 \mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}
@@ -42,14 +42,14 @@ index low, $F_{\mu\nu}F_{\mu\nu}=2(\vec B\cdot\vec B-\vec E\cdot\vec E)$ in the 
 makes the field's energy $\tfrac12(\vec E^2+\vec B^2)$ positive. The coefficient is not free: rescaling $A_\mu$
 moves it, and the rescaling is fixed by the normalisation of the charge in the covariant derivative.
 
-**The Dirac term.** $-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)}$ is the free kinetic term, and the interaction is written
+**The Dirac term.** $-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}$ is the free kinetic term, and the interaction is written
 separately as the vertex. Written with the covariant derivative the two are one line, which is the form the fields
 slot prints. The split form is the one the diagram slot uses, because the quadratic part and the interaction part must
 be separated before a propagator and a vertex can be read off.
 [The Action as Input](the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html) states the
 split once for the whole corpus.
 
-**The mass term.** $-\sum_f m_f\bar\psi_f\psi_f$ pairs the two chiralities. It is the only term in the density that
+**The mass term.** $-\sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f$ pairs the two chiralities. It is the only term in the density that
 does, which is why the massive theory has no separate chiral conservation law and the massless one does.
 
 **The scalar line.** The three scalar structures have the coefficients $1$, $-m_0^2$ and $-\varpi_{\mathrm{cpl}}/4$,
@@ -110,14 +110,14 @@ most useful single object, because most confusions about the category come from 
 | coefficient | value | status | why |
 |---|---|---|---|
 | the curvature's, $-\tfrac14$ | fixed | normalisation | the residue of rescaling $A_{\imath}$, fixed by the positivity of the energy |
-| the kinetic terms' | fixed | normalisation | the residue of rescaling $\psi_f$, fixed by the canonical anticommutator |
+| the kinetic terms' | fixed | normalisation | the residue of rescaling $\tilde{Ξ}_f$, fixed by the canonical anticommutator |
 | $m_f$ | measured | parameter | nine numbers, one per charged species |
 | $ϙ$ | measured | parameter | one number; primitive in this category, derived in the display |
 | $m_0$, $\varpi_{\mathrm{cpl}}$ | optional | parameter | present only if the scalar is kept |
 | $\theta$ | omitted | boundary datum | a total derivative; unobservable in perturbation theory |
 
 **Why the normalisations are not parameters.** A coefficient fixed by a normalisation is fixed by a statement about
-what the field *is*: the canonical momentum of $A_{\imath}$ is $\vec E$, and the canonical anticommutator of $\psi_f$ is
+what the field *is*: the canonical momentum of $A_{\imath}$ is $\vec E$, and the canonical anticommutator of $\tilde{Ξ}_f$ is
 $1/(2\pi)$ times a delta function. Change the normalisation and the coefficient changes and the physics does not,
 which is the definition of a convention. The $\tfrac14$ is the one that looks like a parameter and is not.
 
@@ -159,9 +159,9 @@ the charge is quoted, and not choosing a coupling: a reader who sets $a=2$ and h
 This is why the table above calls the $-\tfrac14$ a normalisation. The only genuine parameter of the gauge sector is
 $\kappa$, and it is measured.
 
-**The same argument for the matter fields.** A rescaling $\psi_f\mapsto\mu\psi_f$ moves the kinetic term by $\mu^{2}$
+**The same argument for the matter fields.** A rescaling $\tilde{Ξ}_f\mapsto\mu\tilde{Ξ}_f$ moves the kinetic term by $\mu^{2}$
 and the mass term by $\mu^{2}$, so it moves both together and changes no ratio. Fixing the kinetic coefficient fixes
-the normalisation of $\psi_f$ and hence the units of $\bar\psi\psi$; the masses are then ratios of coefficients and
+the normalisation of $\tilde{Ξ}_f$ and hence the units of $\bar{\tilde{Ξ}}\tilde{Ξ}$; the masses are then ratios of coefficients and
 are physical. Two normalisations, two units, and the nine mass ratios are what the content supplies.
 
 **What would break the argument.** A term that mixed the two rescalings — a coupling constant that was not absorbed
@@ -213,7 +213,7 @@ the total derivatives live.
 
 ## Minimal Coupling Is Forced
 
-Replace the phase of the field by a local one, $\psi_f\mapsto e^{2\pi iQ_f\Lambda}\psi_f$. The kinetic term shifts
+Replace the phase of the field by a local one, $\tilde{Ξ}_f\mapsto e^{2\pi iQ_f\Lambda}\tilde{Ξ}_f$. The kinetic term shifts
 by a term in $\partial_\mu\Lambda$, and the shift is cancelled exactly by
 
 $$
@@ -241,14 +241,14 @@ The same $ϙ$ appears three times.
 
 $$
 J_\mu=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\mu}
-=2\pi ϙ\sum_{f\in\mathrm{ch}}\left(i\bar\psi_f\,\vec e_{\mu}\,Q_f\,\psi_f\,\vec e_{\mathrm{spt}(\mu)}\right)
+=2\pi ϙ\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)
 +\text{the scalar's two-derivative piece},
 $$
 
 and in the units where the action is measured in units of $1/(2\pi)$ the prefactor is one and $J_\mu$ takes the form
-$ϙ\sum_f\left(i\bar\psi_f\,\vec e_{\mu}\,Q_f\,\psi_f\,\vec e_{\mathrm{spt}(\mu)}\right)$ that the rest of the category prints.
+$ϙ\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)$ that the rest of the category prints.
 
-**In the vertex.** Expanding the derivative gives $-2\pi ϙi\bar\psi_f\,\vec e_{\mu}\,A_\mu Q_f\psi_f\,\vec e_{\mathrm{spt}(\mu)}$, whose
+**In the vertex.** Expanding the derivative gives $-2\pi ϙi\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}$, whose
 coefficient is the same number.
 
 **Why the three are one.** The equality is the Ward identity at tree level, and the identity is exact in the abelian
@@ -271,7 +271,7 @@ same conservation law read as a compatibility condition.
 
 **The stress is the sum of three.** The Maxwell stress, the Dirac stress and the scalar stress add, and each is
 positive for the physical sign of its mass term. The Maxwell stress is traceless in four dimensions, which is the
-classical statement that the free field has no scale; the Dirac stress has a trace $m_f\bar\psi_f\psi_f$; the scalar's
+classical statement that the free field has no scale; the Dirac stress has a trace $m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f$; the scalar's
 quartic contributes positively when $\varpi_{\mathrm{cpl}}>0$. [The Noether Current and the Traceless Stress Tensor](the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html)
 derives the three and states the improvement that makes the total symmetric.
 

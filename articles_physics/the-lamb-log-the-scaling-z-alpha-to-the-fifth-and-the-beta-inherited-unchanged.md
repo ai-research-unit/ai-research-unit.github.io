@@ -184,7 +184,7 @@ first article computes. The two corners share the coefficient $b$ and differ in 
 the measurement.
 
 **The number of powers, counted twice.** $(Z\alpha)^{5}$ counts one power of $\alpha$ for the loop's vertex and four for
-the Coulomb wavefunction's normalisation, $|\psi(0)|^{2}\propto(Z\alpha)^{3}$ and one more for the electric field or
+the Coulomb wavefunction's normalisation, $|\tilde{Ξ}(0)|^{2}\propto(Z\alpha)^{3}$ and one more for the electric field or
 the energy's scale. The count is a bookkeeping device and it agrees with the direct reading of the diagrams, which is
 the reason the scaling is quoted as a power of $Z\alpha$ and not as a power of $\alpha$ alone.
 

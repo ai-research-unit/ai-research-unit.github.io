@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The question.** Two exponentials stand in this corpus: the instanton weight
 $e^{-8\pi^{2}/g_{4}^{2}}=9.0\times10^{-48}$ at $M_{X}$, and the transmuted amplitude
-$\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$. Both are exponentials of a small number's reciprocal, and both are called
+$\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$. Both are exponentials of a small number's reciprocal, and both are called
 "the scale". Are they the same mechanism?
 
 **The answer.**
@@ -77,10 +77,10 @@ $$
 
 **The three sectors, additively.** $\operatorname{tr}H^{2}$ is the scalar Hessian's spectrum in the background;
 $3g_{4}^{4}\sum_{a}w_{a}^{2}$ is the connection determinant with the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$; the last term is
-the Yukawa determinant with the four fermion masses in units of $\phi$. Every sector the case has contributes, and
+the Yukawa determinant with the four fermion masses in units of $\xi$. Every sector the case has contributes, and
 they contribute with different signs.
 
-**The ratio.** The amplitude is $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$, so the exponent's argument is $f/A$: the tree
+**The ratio.** The amplitude is $\xi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$, so the exponent's argument is $f/A$: the tree
 quartic form over the sum of the three determinants. The quartics sit on top and the whole content sits underneath.
 
 | the exponent | its numerator | its denominator |
@@ -182,10 +182,10 @@ wrong kind of object — rather than being dismissed as a confusion.
 | $g_{4}$ | the gauge coupling, $0.854$ at $M_{X}$ |
 | $\alpha_{4}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$ |
 | $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient over $64\pi^{2}$ |
-| $f(\mathsf U_{\mathrm{dir}})$ | the tree quartic form on the direction, $\phi^{2}=\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$ |
+| $f(\mathsf U_{\mathrm{dir}})$ | the tree quartic form on the direction, $\xi^{2}=\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$ |
 | $c$ | the weighted mean of $\ln k_{i}$, $B=Ac$ |
 | $w_{a}$ | the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$ |
-| $\phi_{*}$ | the generated amplitude, $\mu e^{-\frac14-\frac12(f/A+c)}$ |
+| $\xi_{*}$ | the generated amplitude, $\mu e^{-\frac14-\frac12(f/A+c)}$ |
 
 ## Further Reading
 

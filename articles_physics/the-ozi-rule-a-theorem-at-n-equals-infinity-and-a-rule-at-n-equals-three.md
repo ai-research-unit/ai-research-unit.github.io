@@ -90,22 +90,22 @@ but a counting statement, and its violations are the diagrams with the extra loo
 
 **What the cross section does.** The allowed diagrams have the quarks flowing through, and their rate is of order one in
 $N$; the forbidden ones have the quarks annihilating and their rate is $1/N^2$. The ratio is $N^2=9$, which is the
-factor by which an OZI-allowed decay is faster than an OZI-forbidden one at $N=3$ — and the observed $J/\psi$'s narrow
+factor by which an OZI-allowed decay is faster than an OZI-forbidden one at $N=3$ — and the observed $J/\tilde{Ξ}$'s narrow
 width, $\Gamma/M\approx3\times10^{-5}$, is the extreme case where the factor is much larger than $9$.
 
 **What the diagram refuses.** An exact rule. The counting gives a factor, not a zero, and the corpus prints the factor.
-The $J/\psi$'s width is the case where the factor is anomalously large, and the article marks it as the rule's
+The $J/\tilde{Ξ}$'s width is the case where the factor is anomalously large, and the article marks it as the rule's
 exception rather than its confirmation.
 
 ## The Applications
 
 **Where the rule is applied.** The rule suppresses the decays of quarkonium into hadrons that do not share its flavour,
-and it is why the $J/\psi$ is narrow: $\Gamma/M\approx3\times10^{-5}$ against the $\rho$'s $0.19$. The ratio of the two
+and it is why the $J/\tilde{Ξ}$ is narrow: $\Gamma/M\approx3\times10^{-5}$ against the $\rho$'s $0.19$. The ratio of the two
 widths is $6\times10^{3}$, and the rule's factor $N^2=9$ is the perturbative part of it.
 
 **What the applications buy.** A selection rule that is a counting and not a symmetry, so it can be quantified: the
 violation is $1/N^2=0.111$, and a decay that is larger than that is telling the reader that something other than the
-counting is at work. The $J/\psi$'s width is the case where the something is the OZI rule's own kinematics.
+counting is at work. The $J/\tilde{Ξ}$'s width is the case where the something is the OZI rule's own kinematics.
 
 **What the applications refuse.** An exact selection rule. The counting gives a factor, the data give a range, and the
 corpus prints both. A rule that were exact would be a symmetry, and the OZI rule is not one.

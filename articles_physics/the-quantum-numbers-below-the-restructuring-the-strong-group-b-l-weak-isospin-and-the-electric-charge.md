@@ -38,9 +38,9 @@ What the article does not establish. No dynamics and no decay rate. The proton's
 
 One condition, four equivalent statements, one proof.
 
-**1.1 The statement.** Let $Q$ be a symmetry generator and $\Xi_0$ the vacuum. For the matrix field, which transforms in the adjoint, $Q$ generates a symmetry of the vacuum if and only if $[Q,\Xi_0]=0$. For a field in a fundamental representation, the same statement is $Q\phi_0=0$. The two forms are one criterion written for the object that carries the vacuum.
+**1.1 The statement.** Let $Q$ be a symmetry generator and $\Xi_0$ the vacuum. For the matrix field, which transforms in the adjoint, $Q$ generates a symmetry of the vacuum if and only if $[Q,\Xi_0]=0$. For a field in a fundamental representation, the same statement is $Q\omicron_{\mathrm{hgs},0}=0$. The two forms are one criterion written for the object that carries the vacuum.
 
-**1.2 The proof.** A matrix field transforms as $\Xi\mapsto e^{i\theta Q}\Xi e^{-i\theta Q}$, so for infinitesimal $\theta$ the change is $i\theta[Q,\Xi_0]$; the vacuum is invariant if and only if $[Q,\Xi_0]=0$. A vector transforms as $\phi\mapsto e^{i\theta Q}\phi$, so its condition is $Q\phi_0=0$.
+**1.2 The proof.** A matrix field transforms as $\Xi\mapsto e^{i\theta Q}\Xi e^{-i\theta Q}$, so for infinitesimal $\theta$ the change is $i\theta[Q,\Xi_0]$; the vacuum is invariant if and only if $[Q,\Xi_0]=0$. A vector transforms as $\omicron_{\mathrm{hgs}}\mapsto e^{i\theta Q}\omicron_{\mathrm{hgs}}$, so its condition is $Q\omicron_{\mathrm{hgs},0}=0$.
 
 1.3 The equivalence with masslessness. The mass matrix is $M^{2}_{XY}=\operatorname{tr}([X,\Xi_0]^\dagger[Y,\Xi_0])$, so $[Q,\Xi_0]=0$ is exactly the vanishing of the row and column of $Q$. Same equation, two readings: a conserved charge and a massless boson.
 

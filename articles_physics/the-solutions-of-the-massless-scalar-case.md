@@ -63,7 +63,7 @@ the category's central computation has to work with: there is no scale in the sp
 ## The Classical Vacuum Is a Point
 
 **The minimum.** Inside the boundedness cone the quartic is strictly positive on the unit sphere, so
-$V=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ is non-negative and vanishes only at $\phi=0$. The minimum is therefore the single point
+$V=\xi^{4}f(\mathsf U_{\mathrm{dir}})$ is non-negative and vanishes only at $\xi=0$. The minimum is therefore the single point
 $\Xi=0$, and its value is $V=0$.
 
 **Degenerate curvature is not a valley.** At $\Xi=0$ the Hessian is the zero matrix — sixteen zero eigenvalues —
@@ -100,7 +100,7 @@ that preserve the symmetry, and they are not. The loop's corrections act on all 
 ## The Directions at Fixed Amplitude
 
 The vacuum is a point, but the *shape* of the potential still has an opinion about directions, and the category
-uses it. On the sphere $\operatorname{tr}\Xi^{2}=\phi^{2}$ the stationarity condition is
+uses it. On the sphere $\operatorname{tr}\Xi^{2}=\xi^{2}$ the stationarity condition is
 
 $$
 4\lambda_{1}\Xi^{3}+\Bigl(4\lambda_{2}\operatorname{tr}\Xi^{2}+2\lambda_{3}(\operatorname{tr}\Xi)^{2}-\nu\Bigr)\Xi
@@ -129,7 +129,7 @@ therefore the number of eigenvalue patterns, which the cubic relation caps at th
 ## The Edges of the Cone
 
 **When $f$ has a zero.** If the couplings sit on the boundary of the boundedness cone, $f$ vanishes at some
-direction $\mathsf U_{\mathrm{dir},0}$. Then the potential vanishes along the whole ray $\phi\mathsf U_{\mathrm{dir},0}$ and along its orbit,
+direction $\mathsf U_{\mathrm{dir},0}$. Then the potential vanishes along the whole ray $\xi\mathsf U_{\mathrm{dir},0}$ and along its orbit,
 and the minimum set is no longer a point: it is the manifold $\{\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$.
 
 **What that would mean.** A manifold of minima is a genuine degenerate vacuum, and then the would-be Goldstones
@@ -154,12 +154,12 @@ integral with a scalar leg is infrared sensitive at $k\to0$.
 expansion parameter is the coupling times a logarithm of the ratio of two scales. With no scale in the
 spectrum, there is no ratio, and the loop integrals have nothing to cut them off at small momentum. The
 resolution is not a mass inserted by hand; it is that the one-loop potential is not expanded about $\Xi=0$ at
-all when there is a condensate. The background $\phi$ does two things at once: it provides the scale that the
-logarithms need, and it gives the modes a mass $\sqrt{k_{i}}\,\phi$.
+all when there is a condensate. The background $\xi$ does two things at once: it provides the scale that the
+logarithms need, and it gives the modes a mass $\sqrt{k_{i}}\,\xi$.
 
 **Where the resolution lives.** In the effective-theory article, which computes
-$V_{\mathrm{eff}}=\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$ on the full sixteen and shows that the competition
-between $f$ and $A\ln\phi^{2}$ fixes $\phi=v$. The present article's contribution is the statement of the
+$V_{\mathrm{eff}}=\xi^{4}[f+A\ln(\xi^{2}/\mu^{2})+B]$ on the full sixteen and shows that the competition
+between $f$ and $A\ln\xi^{2}$ fixes $\xi=v$. The present article's contribution is the statement of the
 problem: sixteen zero modes, no gap, and no scale to organise the expansion. A category that had a tree mass
 somewhere would not have this problem; this one has nothing else.
 
@@ -202,8 +202,8 @@ a scale-free spectrum that only the loop can organise.
 | $\mathsf U_{\mathrm{dir}}$ | a direction on the sphere $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
 | $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4}$ |
 | $D$, $E$, $I$, $P$ | the four reference directions of the table |
-| $\phi$ | the radial coordinate, $\Xi=\phi\mathsf U_{\mathrm{dir}}$ |
-| $c_{i}$ | the coefficients $h_{i}$ of the Hessian's eigenvalues at a background, $H=\phi^{2}\operatorname{diag}(c_{i})$ |
+| $\xi$ | the radial coordinate, $\Xi=\xi\mathsf U_{\mathrm{dir}}$ |
+| $c_{i}$ | the coefficients $h_{i}$ of the Hessian's eigenvalues at a background, $H=\xi^{2}\operatorname{diag}(c_{i})$ |
 
 ## What This Article Does Not Do
 

@@ -150,7 +150,7 @@ with $\gamma$ the field's anomalous dimension — the residue of the wavefunctio
 
 **The definition.** The renormalised correlator is the bare one, computed with the regulator, with the wavefunction constants divided out of each leg and the counterterm added:
 $$
-G_n^{\mathrm{ren}}(x_1,\ldots,x_n;g,\mu)=Z_{\phi}^{-n/2}\,G_n^{\mathrm{bare}}(x_1,\ldots,x_n;g_{0};\Lambda)\Big|_{\text{+ counterterm}},
+G_n^{\mathrm{ren}}(x_1,\ldots,x_n;g,\mu)=Z_{\xi}^{-n/2}\,G_n^{\mathrm{bare}}(x_1,\ldots,x_n;g_{0};\Lambda)\Big|_{\text{+ counterterm}},
 $$
 and the finite limit as $\Lambda\to\infty$ (or $\epsilon\to0$) exists by construction, because the counterterm was chosen to cancel the divergence exactly. Three statements about this definition matter and the article states them in order.
 
@@ -158,7 +158,7 @@ and the finite limit as $\Lambda\to\infty$ (or $\epsilon\to0$) exists by constru
 
 *It is not unique.* A different scheme is a different finite part of the same counterterm, and therefore a different $G_n^{\mathrm{ren}}$ at the same $(g,\mu)$. The difference is a local term multiplied by a power of the coupling, and it vanishes at the order at which the scheme's first difference appears. **The non-uniqueness is a statement about the finite part and not about the divergence**, which remains the same object in every scheme once the regulator is fixed.
 
-*It is the object the amplitude was already using.* The chain's rung 6 amputation divides out the external propagators, and those propagators are $G_2^{\mathrm{ren}}$: the wavefunction constant $Z_{\phi}$ is exactly what amputation's residue removes, which is why [The Expectation Value and the Correlation Function](the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n.html) records that the residue at the pole is $\sqrt{\mathcal Z}$ per leg and that the amplitude does not depend on it. **The article's contribution here is the identification: the $\mathcal Z$ that LSZ divides out and the $Z_{\phi}$ that the subtraction fixes are one constant**, and the amplitude's independence of the scheme is the statement that the two cancel.
+*It is the object the amplitude was already using.* The chain's rung 6 amputation divides out the external propagators, and those propagators are $G_2^{\mathrm{ren}}$: the wavefunction constant $Z_{\xi}$ is exactly what amputation's residue removes, which is why [The Expectation Value and the Correlation Function](the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n.html) records that the residue at the pole is $\sqrt{\mathcal Z}$ per leg and that the amplitude does not depend on it. **The article's contribution here is the identification: the $\mathcal Z$ that LSZ divides out and the $Z_{\xi}$ that the subtraction fixes are one constant**, and the amplitude's independence of the scheme is the statement that the two cancel.
 
 **What "finite" does not mean.** A finite correlator is finite at each order in the loop expansion and at each order in the momentum. It is not finite as a function of momentum — it has poles and cuts, and the poles are the particles — and it is not finite uniformly in $n$, since the loop expansion is asymptotic. The corpus's articles use "finite" in the first sense, and the article says which sense is meant because the three are routinely confused. **A renormalised theory is a theory whose perturbative coefficients are finite**, and the statement says nothing about the convergence of the series they form.
 
@@ -192,7 +192,7 @@ The equation has one free constant, and the constant is $\alpha(\mu_0)$ — one 
 
 ## What Is Established and What Is Interpretation
 
-**Established.** The reading of a divergence as a property of the counting, with its degree and its locality; the Seeley–DeWitt coefficient $a_{d/2}$ as the divergence's address in the term list; the emptiness of the intersection of the regulators' preserved sets, and the anomaly as its residue; the centrality of the corpus's cutoff and its preservation of the sector split; the counterterm's satisfaction of the four declarations with a computed coefficient; the finiteness of the renormalised correlator and its non-uniqueness in the finite part; the identification of LSZ's $\mathcal Z$ with the subtraction's $Z_{\phi}$; and the one-loop integrated running, with $b_0$'s three purchases and its one non-purchase.
+**Established.** The reading of a divergence as a property of the counting, with its degree and its locality; the Seeley–DeWitt coefficient $a_{d/2}$ as the divergence's address in the term list; the emptiness of the intersection of the regulators' preserved sets, and the anomaly as its residue; the centrality of the corpus's cutoff and its preservation of the sector split; the counterterm's satisfaction of the four declarations with a computed coefficient; the finiteness of the renormalised correlator and its non-uniqueness in the finite part; the identification of LSZ's $\mathcal Z$ with the subtraction's $Z_{\xi}$; and the one-loop integrated running, with $b_0$'s three purchases and its one non-purchase.
 
 **Standard, transcribed.** The four regulators and their properties; the Seeley–DeWitt expansion; the zeta function's definition; the Callan–Symanzik equation; the scheme-independence of the first two coefficients; and the induction that makes the renormalised correlators finite. The corpus imports all six and the article names them as imports.
 
@@ -211,9 +211,9 @@ A divergence is the count of modes exceeding the count the geometry allows: each
 | $\Lambda$ | the regulator's scale; $\Lambda/b$ the inner edge of a shell |
 | $a_{n}$ | the Seeley–DeWitt coefficients of $S^{(2)}$; $a_{d/2}$ carries the $d=4$ divergence |
 | $\mu$ | the subtraction point |
-| $Z_{\phi}$, $\mathcal Z$ | the wavefunction constant of the subtraction, and the residue LSZ divides out — one constant |
+| $Z_{\xi}$, $\mathcal Z$ | the wavefunction constant of the subtraction, and the residue LSZ divides out — one constant |
 | $\beta_{g}$ | $\mu\,dg/d\mu$, the beta function |
-| $\gamma$ | the anomalous dimension, the residue of $Z_{\phi}$ |
+| $\gamma$ | the anomalous dimension, the residue of $Z_{\xi}$ |
 | $b_0,b_1$ | the first two beta-function coefficients, scheme-independent |
 | $G_n^{\mathrm{ren}}$ | the renormalised correlator |
 

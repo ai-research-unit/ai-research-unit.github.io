@@ -17,7 +17,7 @@ $$
 
 **The three statements.** First, the BRST complex, the fifteen ghosts, the Slavnov–Taylor identities and the
 cancellation of the gauge anomaly are unchanged, because no field, no generator and no representation moved: a
-mass coefficient is not a gauge charge. Second, the classical stress tensor's trace is $4V-\sum\varphi\partial V/\partial\varphi$,
+mass coefficient is not a gauge charge. Second, the classical stress tensor's trace is $4V-\sum\xi\partial V/\partial\xi$,
 and for a homogeneous quartic potential that is zero *identically* — not only on a hyperplane, as in the sibling,
 but on every one of the sixteen directions. Third, the one-loop trace is therefore the whole trace: the anomaly has
 nothing to correct, and the mode it acts on is the radial one, the dilaton.
@@ -105,11 +105,11 @@ decides whether the vacuum stays traceless, is not such a change: it is a scalar
 **The classical trace, computed once.** For a four-dimensional theory with a potential, on a constant background,
 
 $$
-T^{\mu}_{\ \mu}=4V-\sum_{\imath}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}.
+T^{\mu}_{\ \mu}=4V-\sum_{\imath}\xi_{i}\frac{\partial V}{\partial\xi_{i}}.
 $$
 
 For a potential homogeneous of degree four in the fields, Euler's theorem gives
-$\sum_{\imath}\varphi_{i}\partial V/\partial\varphi_{i}=4V$ term by term, so the trace vanishes. The case's potential is
+$\sum_{\imath}\xi_{i}\partial V/\partial\xi_{i}=4V$ term by term, so the trace vanishes. The case's potential is
 $\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}+\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}+\lambda_{4}(\operatorname{tr}\Xi)^{4}$,
 every
 monomial of degree four, so
@@ -133,7 +133,7 @@ property of a surface.
 - **The amplitude is a modulus.** A classical solution's amplitude can be changed by a dilatation without changing
   the energy, which is the field-theoretic form of the flat direction.
 - **The direction is not a dilatation.** $\mathsf U_{\mathrm{dir}}$ is not scaled by a dilatation, so the classical symmetry acts on
-  $\phi$ and not on the shape. The shape's degeneracy is a separate, non-symmetry accident — the tuning the
+  $\xi$ and not on the shape. The shape's degeneracy is a separate, non-symmetry accident — the tuning the
   neighbouring-objects article insists on.
 
 **The anomaly.** At one loop the trace is nonzero:
@@ -155,18 +155,18 @@ computation that found a nonzero classical trace would have found a dimensionful
 none.
 
 **The check.** The one-loop trace's coefficient must reproduce $\partial V_{\mathrm{eff}}/\partial\ln\mu$ at fixed
-fields: differentiating $V_{\mathrm{eff}}=\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$ with respect to $\ln\mu$ gives
-$-2A\phi^{4}$, and the anomaly's scalar term is $-2A\phi^{4}$ at the direction where $A$ is evaluated. So the
+fields: differentiating $V_{\mathrm{eff}}=\xi^{4}[f+A\ln(\xi^{2}/\mu^{2})+B]$ with respect to $\ln\mu$ gives
+$-2A\xi^{4}$, and the anomaly's scalar term is $-2A\xi^{4}$ at the direction where $A$ is evaluated. So the
 anomaly and the potential's scale dependence are one number, which is the article's consistency requirement.
 
 ## The Dilaton
 
-**The identification.** The radial mode $\phi$ is the dilaton: it is the field the classical dilatation scales, its
-potential is flat at tree level, and its mass is a loop effect. In the chart $\Xi=\phi\mathsf U_{\mathrm{dir}}$ it is the coordinate
+**The identification.** The radial mode $\xi$ is the dilaton: it is the field the classical dilatation scales, its
+potential is flat at tree level, and its mass is a loop effect. In the chart $\Xi=\xi\mathsf U_{\mathrm{dir}}$ it is the coordinate
 along $\mathbb R_{+}$, and the fifteen $\mathsf U_{\mathrm{dir}}$ coordinates are the shape.
 
 **What the anomaly does to it.** The anomaly gives the dilaton a potential, hence a mass of order
-$\sqrt{A}\,\phi_{*}$, and a coupling to $F\tilde F$-like operators through the beta functions. The article states
+$\sqrt{A}\,\xi_{*}$, and a coupling to $F\tilde F$-like operators through the beta functions. The article states
 the scaling and does not compute the coefficient: the mass is a curvature of the one-loop potential, and the
 curvature is the effective-theory article's.
 
@@ -209,10 +209,10 @@ identities, which belong below $M_{\mathrm{VR}}$.
 
 1. The four BRST transformations contain neither $\mu_{\Xi}$ nor $\mu_{s}$; nilpotency is the parent's.
 2. The fifteen ghosts and the gauge-anomaly cancellation are the parent's, because no field moved.
-3. $4V-\sum\varphi\partial V/\partial\varphi=0$ identically for a quartic potential: the classical trace vanishes on
+3. $4V-\sum\xi\partial V/\partial\xi=0$ identically for a quartic potential: the classical trace vanishes on
    all sixteen directions.
 4. The sibling's classical trace was $2\mu_{s}s^{2}$ off its hyperplane; the case's is zero everywhere.
-5. The one-loop trace is the whole trace, and its scalar term $-2A\phi^{4}$ equals
+5. The one-loop trace is the whole trace, and its scalar term $-2A\xi^{4}$ equals
    $\partial V_{\mathrm{eff}}/\partial\ln\mu$.
 6. The dilaton is the radial mode of the sixteen, not an extra field, and it is massive because the anomaly is
    nonzero.
@@ -223,7 +223,7 @@ identities, which belong below $M_{\mathrm{VR}}$.
 
 1. The BRST complex, the fifteen ghosts, the Slavnov–Taylor identities and the gauge-anomaly cancellation are the
    parent's, because a mass coefficient is not a gauge charge.
-2. The classical trace $4V-\sum\varphi\partial V/\partial\varphi$ vanishes identically for a homogeneous quartic, so
+2. The classical trace $4V-\sum\xi\partial V/\partial\xi$ vanishes identically for a homogeneous quartic, so
    the case's classical scale invariance holds on all sixteen directions.
 3. The sibling's invariance was a surface statement and the parent's trace had mass terms; the case's is exact
    everywhere, which makes the one-loop trace the whole trace.
@@ -243,7 +243,7 @@ dilaton whose mass is the anomaly's.
 | --- | --- |
 | $T^{\mu}_{\ \mu}$ | the stress tensor's trace |
 | $\beta_{g}$, $\beta_{\lambda_{i}}$, $\gamma_{\Xi}$ | the beta functions and the scalar's anomalous dimension |
-| $\phi$, $\mathsf U_{\mathrm{dir}}$ | the dilaton and the fifteen shape coordinates |
+| $\xi$, $\mathsf U_{\mathrm{dir}}$ | the dilaton and the fifteen shape coordinates |
 
 ## Further Reading
 

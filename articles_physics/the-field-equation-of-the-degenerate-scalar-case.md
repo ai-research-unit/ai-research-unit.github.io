@@ -135,21 +135,21 @@ interaction regenerates a mass difference, and that is a computation, not a read
 
 ## The Potential Along a Ray
 
-**One function of one variable.** Writing $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=\tfrac12$, the
+**One function of one variable.** Writing $\Xi=\xi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=\tfrac12$, the
 potential along the ray through $\mathsf U_{\mathrm{dir}}$ is
 
 $$
-V(\phi\mathsf U_{\mathrm{dir}})=\frac{\mu_{\Xi}}{2}\phi^{2}+\phi^{4}\Bigl[\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\frac{\lambda_{2}}{4}+\frac{\lambda_{3}}{2}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4}\Bigr],
+V(\xi\mathsf U_{\mathrm{dir}})=\frac{\mu_{\Xi}}{2}\xi^{2}+\xi^{4}\Bigl[\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\frac{\lambda_{2}}{4}+\frac{\lambda_{3}}{2}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4}\Bigr],
 $$
 
 so every statement about the scalar equation's radial content is a statement about one quartic polynomial per
 direction. For $\mathsf U_{\mathrm{dir}}$ the normalised identity direction the bracket is
 $(\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4})/16$, which is the trace line's quartic coefficient.
 
-**The static equation along the ray.** $\mathrm dV/\mathrm d\phi=0$ gives
+**The static equation along the ray.** $\mathrm dV/\mathrm d\xi=0$ gives
 
 $$
-\phi\Bigl[\mu_{\Xi}+4f(\mathsf U_{\mathrm{dir}})\phi^{2}\Bigr]=0,
+\xi\Bigl[\mu_{\Xi}+4f(\mathsf U_{\mathrm{dir}})\xi^{2}\Bigr]=0,
 \qquad
 f=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\frac{\lambda_{2}}{4}+\frac{\lambda_{3}}{2}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4},
 $$
@@ -160,7 +160,7 @@ outside the cone or absent, and the origin is the only static homogeneous soluti
 
 **Why the identity is worth writing.** It turns "the potential has one minimum" into an algebraic statement
 about one bracket, and it shows that the deletion's effect is entirely in the quadratic term: $\mu_{s}$ would
-have added $2\mu_{s}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}\phi^{2}$ to the first bracket, changing the mass along the
+have added $2\mu_{s}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}\xi^{2}$ to the first bracket, changing the mass along the
 ray and not the quartic at all. A reader who wants to see the deletion in one formula has it here.
 
 **The convention-free check.** The two statements — the trace line's quartic coefficient and the identity

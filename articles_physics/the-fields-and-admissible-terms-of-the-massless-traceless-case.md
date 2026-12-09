@@ -197,7 +197,7 @@ $$
 Hence $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=\tfrac12-4\det\mathsf U_{\mathrm{dir}}\in[\tfrac14,\tfrac{7}{12}]$, with $\tfrac{7}{12}$ at $D$
 and $\tfrac14$ at $E$ — the range the corpus quotes, now derived rather than asserted. Off the hyperplane the
 range widens to $[ \tfrac14,1]$: the maximum $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=1$ is attained at the rank-one
-directions $\mathsf U_{\mathrm{dir}}=\lvert\psi\rangle\langle\psi\rvert$, whose determinant vanishes and whose trace does not. The
+directions $\mathsf U_{\mathrm{dir}}=\lvert\tilde{Ξ}\rangle\langle\tilde{Ξ}\rvert$, whose determinant vanishes and whose trace does not. The
 difference between the two ranges is exactly the difference between the two edges of the bounded cone, and it is
 the subject of the solutions article.
 
@@ -224,13 +224,13 @@ not there. The case does neither: it keeps the row list and uses the identity wh
 
 | quantity | what it depends on | its role |
 | --- | --- | --- |
-| $\operatorname{tr}\Xi_{0}^{2}$ | radius only | sets $\phi$ |
+| $\operatorname{tr}\Xi_{0}^{2}$ | radius only | sets $\xi$ |
 | $\det\Xi_{0}$ | the orbit | the only direction dependence |
 | $\operatorname{tr}\Xi_{0}^{3}$ | the orbit | enters only through the trace's mixing |
 | $\operatorname{tr}\Xi_{0}^{4}$ | radius and $\det$ | eliminated by Cayley–Hamilton |
 
 A reader who wants a single sentence: *on the traceless hyperplane the classical potential is
-$(\tfrac{\lambda_{1}}{2}+\lambda_{2})\phi^{4}-4\lambda_{1}\phi^{4}\det\mathsf U_{\mathrm{dir}}$, and every question about the
+$(\tfrac{\lambda_{1}}{2}+\lambda_{2})\xi^{4}-4\lambda_{1}\xi^{4}\det\mathsf U_{\mathrm{dir}}$, and every question about the
 direction is a question about the determinant of a traceless Hermitian matrix on the unit sphere.*
 
 ## What a Deletion Cannot Do

@@ -78,8 +78,8 @@ dimension to run with, and a quantity that does not run has no scale dependence 
 because they are the honest qualifications of "exact". The trace is heavy at $4\mu_{s}$, so integrating it out at one
 loop shifts the fifteen's masses by a finite amount of order $\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$: exact in the
 ultraviolet, approximate in the infrared, with a threshold correction that is computed and not an error on
-$\mu_{\Xi}=0$. And at a displaced background the fifteen's masses are $h_{i}\phi^{2}$, which vanish only at
-$\phi=0$, so the masslessness is a property of the symmetric point. Neither qualification makes the deletion
+$\mu_{\Xi}=0$. And at a displaced background the fifteen's masses are $h_{i}\xi^{2}$, which vanish only at
+$\xi=0$, so the masslessness is a property of the symmetric point. Neither qualification makes the deletion
 approximate. Both make the case's *spectrum* background-dependent, which is a different statement.
 
 | statement | exact? | why |
@@ -87,19 +87,19 @@ approximate. Both make the case's *spectrum* background-dependent, which is a di
 | $\mu_{\Xi}=0$ at every scale | yes | fixed line, $d\mu_{\Xi}/d\ln\mu\propto\mu_{\Xi}$ |
 | no mass counterterm for the fifteen | yes | no invariant of the right dimension |
 | the fifteen are massless at $\Xi=0$ | yes | the tree mass is absent |
-| the fifteen are massless at $\phi\neq0$ | no | their masses are $h_{i}\phi^{2}$ |
+| the fifteen are massless at $\xi\neq0$ | no | their masses are $h_{i}\xi^{2}$ |
 | the fifteen's mass after integrating out the trace | shifted by $\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$ | a finite threshold, not an error |
 
 ## The Condensate Inherits the Loop's Remainder
 
-**The object.** The amplitude is the solution of $\partial_{\phi}V_{\text{eff}}=0$,
+**The object.** The amplitude is the solution of $\partial_{\xi}V_{\text{eff}}=0$,
 
 $$
-\phi_{*}^{4}=\mu^{4}\exp\!\Bigl(-\frac{2(f+B)}{A}-1\Bigr),
+\xi_{*}^{4}=\mu^{4}\exp\!\Bigl(-\frac{2(f+B)}{A}-1\Bigr),
 $$
 
 with $A$ the one-loop coefficient and $B$ its finite part. Nothing in this formula is a tree quantity. Remove the
-logarithm and the equation has no solution away from $\phi=0$; the amplitude is not a classical number with a loop
+logarithm and the equation has no solution away from $\xi=0$; the amplitude is not a classical number with a loop
 correction, it is a loop number.
 
 **Why the remainder attaches.** An object computed at one loop in an expansion in couplings over $16\pi^{2}$ carries,
@@ -123,7 +123,7 @@ arbitrariness. Both are owed, and neither belongs to the deletion.
 | the object | what would be owed | its size | status in the corpus |
 |---|---|---|---|
 | the deletion $\mu_{\Xi}=0$ | nothing | none | exact, fixed line, no counterterm |
-| the condensate $\phi_{*}$ | the two-loop term of the loop expansion | a few per cent of the one-loop term | declared, not computed |
+| the condensate $\xi_{*}$ | the two-loop term of the loop expansion | a few per cent of the one-loop term | declared, not computed |
 | the orbit selection | two-loop and derivative terms | not stated | declared, not computed |
 
 **Why the three must not be merged.** The first row is a statement about a coefficient. The second and third are
@@ -147,11 +147,11 @@ still say what shape the debt has, because the debt's shape follows from the one
 |---|---|---|
 | the coefficient | $A$ | $A$ with a two-loop addition, in $A^{2}$ |
 | the finite part | $B$ | $B$ with a two-loop addition, scheme-dependent |
-| the amplitude | $\phi_{*}=\mu e^{-(f+B)/(2A)-1/4}$ | the same expression with both replaced |
+| the amplitude | $\xi_{*}=\mu e^{-(f+B)/(2A)-1/4}$ | the same expression with both replaced |
 | the exponent's error | none declared | of order the two-loop addition over $A$ |
 
 **Why the amplitude's error is the exponent's error.** Write the exponent as $X=-(f+B)/(2A)-\tfrac14$. An error
-$\Delta X$ in it changes $\phi_{*}$ by a relative $\Delta X$ and $\phi_{*}^{4}$ by a relative $4\Delta X$, so the
+$\Delta X$ in it changes $\xi_{*}$ by a relative $\Delta X$ and $\xi_{*}^{4}$ by a relative $4\Delta X$, so the
 propagation is linear for the amplitude and fourfold for its fourth power. The corpus's "a few per cent of the
 one-loop term" is a statement about the exponent's terms, and it becomes a statement about the amplitude once
 multiplied by one or by four.
@@ -179,7 +179,7 @@ couplings, and setting $\mu_{\Xi}$ to zero does not truncate it.
 **A test that separates the two axes.** Ask of an object: does it vanish when the loop is removed? If yes, its error
 is the loop's, because the object is a loop effect and the next order is its remainder. If no, ask whether it depends
 on the deleted coefficient; if it does not, it owes nothing to the deletion. The condensate passes the first test —
-set $A\to0$ and $\phi_{*}$ has no nonzero solution — and the deletion passes the second. Two axes, two verdicts, one
+set $A\to0$ and $\xi_{*}$ has no nonzero solution — and the deletion passes the second. Two axes, two verdicts, one
 object each.
 
 | axis | question | the deletion | the condensate |
@@ -213,14 +213,14 @@ being mistaken for an error on $\mu_{\Xi}$.
 | $\mu_{s}$ | the trace mass; the trace sits at $4\mu_{s}$ |
 | $A$, $B$ | the one-loop coefficient and finite part of $V_{\text{eff}}$ |
 | $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$ |
-| $\phi_{*}$ | the loop-selected amplitude |
+| $\xi_{*}$ | the loop-selected amplitude |
 | $\alpha_{4}$, $b_{0}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$; $34/3$ |
 
 ## Further Reading
 
 - [The Classical Limit Keeps the Spectrum and Loses the Condensate](the-classical-limit-keeps-the-spectrum-and-loses-the-condensate.html). Why the condensate is a loop object and the tree theory has none.
 - [A Remainder Becomes a Cause](a-remainder-becomes-a-cause.html). The same loop number in its second role.
-- [The Effective Theory of the Massless-Traceless Case](the-effective-theory-of-the-massless-traceless-case.html). $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$ and the sentence "a few per cent of the one-loop term".
+- [The Effective Theory of the Massless-Traceless Case](the-effective-theory-of-the-massless-traceless-case.html). $\xi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$ and the sentence "a few per cent of the one-loop term".
 - [What the Coefficient Is For in the Massless-Traceless Case](what-the-coefficient-is-for-in-the-massless-traceless-case.html). The transmutation formula and the only scale in the phase.
 - [The Particular Cases of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule](the-particular-cases-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule.html). The rule this article applies and limits.
 - [Origin of the Model: The Massless-Traceless Value](origin-of-the-model-the-massless-traceless-value.html). The fixed line and the finite threshold that qualifies it in the infrared.

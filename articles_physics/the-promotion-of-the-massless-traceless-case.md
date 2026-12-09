@@ -84,7 +84,7 @@ region, and every point of it is a candidate vacuum.
 
 **The consequent obligation.** Something must choose. In the parent the quadratic term chose, because the
 potential had a single minimum and a curvature. Here the choice is made by the one-loop potential, which lifts
-the flat direction by an amount $\propto A\ln(\varphi^{2}/\mu^{2})$ and produces both a scale and a curvature.
+the flat direction by an amount $\propto A\ln(\xi^{2}/\mu^{2})$ and produces both a scale and a curvature.
 The promotion article states the obligation; §*The Effective Theory* discharges it.
 
 ## The Ultraviolet and the Infrared
@@ -137,11 +137,11 @@ coordinate (the amplitude and the direction) rather than as an oscillator. That 
 in the case the constant mode is the *whole* content of the vacuum problem, because the potential's flatness
 lives entirely in the constant mode.
 
-**The vacuum's two parts.** With the constant mode separated, the vacuum is a choice of $(\phi,\mathsf U_{\mathrm{dir}})$ times the
-Fock vacuum of the fluctuations. The Fock vacuum is unique once $(\phi,\mathsf U_{\mathrm{dir}})$ is fixed; the choice of
-$(\phi,\mathsf U_{\mathrm{dir}})$ is the case's problem. So the promotion article's statement "the map is the parent's" is a
+**The vacuum's two parts.** With the constant mode separated, the vacuum is a choice of $(\xi,\mathsf U_{\mathrm{dir}})$ times the
+Fock vacuum of the fluctuations. The Fock vacuum is unique once $(\xi,\mathsf U_{\mathrm{dir}})$ is fixed; the choice of
+$(\xi,\mathsf U_{\mathrm{dir}})$ is the case's problem. So the promotion article's statement "the map is the parent's" is a
 statement about the fluctuations, and the case's novelty is entirely in the zero mode — a cleaner division of
-labour than the parent's, where the zero mode's mass made the choice of $\phi$ a classical problem.
+labour than the parent's, where the zero mode's mass made the choice of $\xi$ a classical problem.
 
 **The infrared and the zero mode.** A massless zero mode makes the $\mathbf k\to0$ limit of every correlator
 singular, and the promotion's normalisation is what fixes the singularity's form. For the fifteen,

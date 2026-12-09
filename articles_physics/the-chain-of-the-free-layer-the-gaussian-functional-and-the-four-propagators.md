@@ -40,7 +40,7 @@ statement.
 The generating functional is the integral of the exponential of the action with a source:
 
 $$
-Z[J]=\int\mathcal D\phi\,\exp\left(2\pi i\int\left(\mathcal L_0+J\phi\right)\right).
+Z[J]=\int\mathcal D\xi\,\exp\left(2\pi i\int\left(\mathcal L_0+J\xi\right)\right).
 $$
 
 For a quadratic action, the integral is Gaussian. Completing the square gives
@@ -57,8 +57,8 @@ approximation is involved.
 For the fermion, the source is Grassmann and the integral gives the determinant and the inverse Dirac operator:
 
 $$
-Z[\bar\eta,\eta]=\int\mathcal D\bar\psi\mathcal D\psi\,
-\exp\left(2\pi i\int\left(\bar\psi(\mathbf{D}_{\partial}-m)\psi+\bar\eta\psi+\bar\psi\eta\right)\right)
+Z[\bar\eta,\eta]=\int\mathcal D\bar{\tilde{Ξ}}\mathcal D\tilde{Ξ}\,
+\exp\left(2\pi i\int\left(\bar{\tilde{Ξ}}(\mathbf{D}_{\partial}-m)\tilde{Ξ}+\bar\eta\tilde{Ξ}+\bar{\tilde{Ξ}}\eta\right)\right)
 =\det(\mathbf{D}_{\partial}-m)\exp\left(-2\pi i\bar\eta\Delta_D\eta\right).
 $$
 
@@ -109,11 +109,11 @@ The correlators are the Gaussian moments. The theorem is the statement that ever
 pairings of propagators:
 
 $$
-\langle\phi(x_1)\cdots\phi(x_{2n})\rangle
+\langle\xi(x_1)\cdots\xi(x_{2n})\rangle
 =\sum_{\text{pairings}}\Delta(x_{i_1}-x_{j_1})\cdots\Delta(x_{i_n}-x_{j_n}).
 $$
 
-**The two-point function.** $\langle\phi(x)\phi(y)\rangle=\Delta(x-y)$.
+**The two-point function.** $\langle\xi(x)\xi(y)\rangle=\Delta(x-y)$.
 
 **The four-point function.** The sum of the three pairings.
 
@@ -140,15 +140,15 @@ no cross section.
 The effective action is the Legendre transform of the generating functional:
 
 $$
-\Gamma[\phi]=\int J\phi-\ln Z[J],
+\Gamma[\xi]=\int J\xi-\ln Z[J],
 \qquad
-\phi=\frac{\delta\ln Z}{\delta J}.
+\xi=\frac{\delta\ln Z}{\delta J}.
 $$
 
 For the free layer the effective action is the classical action:
 
 $$
-\Gamma[\phi]=S_0[\phi].
+\Gamma[\xi]=S_0[\xi].
 $$
 
 The equality is exact because the Gaussian integral has no quantum correction beyond the determinant, and the
@@ -206,7 +206,7 @@ identity and the effective action is the classical action.
 | $J$ | the source |
 | $\Delta$ | the propagator |
 | $K$ | the kinetic operator |
-| $\Gamma[\phi]$ | the effective action |
+| $\Gamma[\xi]$ | the effective action |
 
 ## Further Reading
 

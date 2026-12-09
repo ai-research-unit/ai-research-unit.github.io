@@ -42,11 +42,11 @@ the hydrogen fine-structure splitting $1.473\times10^{-33}$, which is $1.470\tim
 The Dirac equation is first order, and its square is second order. The square is where the spin term appears.
 
 **The equation.** The slash is not used; the Dirac operator is $\mathbf{D}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}$, the operator named once in *Matrix Representations Conventions*, and its free field is $\mathbf{D}_{\partial}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}$ For a charged fermion in a background field,
-$(\mathbf{D}-m)\psi=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(\mathbf{D}+m)$ gives
+$(\mathbf{D}-m)\tilde{Ξ}=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(\mathbf{D}+m)$ gives
 
 $$
-\left(\mathbf{D}+m\right)\left(\mathbf{D}-m\right)\psi
-=\left(\mathbf{D}^{2}-m^{2}\right)\psi=0.
+\left(\mathbf{D}+m\right)\left(\mathbf{D}-m\right)\tilde{Ξ}
+=\left(\mathbf{D}^{2}-m^{2}\right)\tilde{Ξ}=0.
 $$
 
 **The identity.** The square of the slashed covariant derivative is
@@ -79,25 +79,25 @@ opposite sign. The two forms in the next section are that statement written in t
 The double cut is the projection onto two-component spinors, and it can be done in two orders. The two orders give
 two second-order equations.
 
-**The projectors.** Write $P_\pm=\tfrac12(1\pm iL_{e_t}R_{\vec e_x})$. The large and small components are $\psi_\pm=P_\pm\psi$.
-Applying the projectors to the squared equation gives two equations for $\psi_+$ and $\psi_-$.
+**The projectors.** Write $P_\pm=\tfrac12(1\pm iL_{e_t}R_{\vec e_x})$. The large and small components are $\tilde{Ξ}_\pm=P_\pm\tilde{Ξ}$.
+Applying the projectors to the squared equation gives two equations for $\tilde{Ξ}_+$ and $\tilde{Ξ}_-$.
 
-**The two orders.** Eliminating $\psi_-$ first gives the equation for $\psi_+$; eliminating $\psi_+$ first gives the
-equation for $\psi_-$. The two equations have the same structure and opposite signs in front of the spin term,
+**The two orders.** Eliminating $\tilde{Ξ}_-$ first gives the equation for $\tilde{Ξ}_+$; eliminating $\tilde{Ξ}_+$ first gives the
+equation for $\tilde{Ξ}_-$. The two equations have the same structure and opposite signs in front of the spin term,
 because the mass term changes sign between the particle and the antiparticle.
 
-**The particle form.** For $\psi_+$ the result is the Pauli equation,
+**The particle form.** For $\tilde{Ξ}_+$ the result is the Pauli equation,
 
 $$
-i\partial_t\psi_+=\left[\frac{(\mathbf p+e\mathbf A)^{2}}{2m}
+i\partial_t\tilde{Ξ}_+=\left[\frac{(\mathbf p+e\mathbf A)^{2}}{2m}
 -\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
-+eA_0-\frac{e}{2m^{2}}\frac{1}{r}\frac{dV}{dr}\mathbf S\cdot\mathbf L\right]\psi_+,
++eA_0-\frac{e}{2m^{2}}\frac{1}{r}\frac{dV}{dr}\mathbf S\cdot\mathbf L\right]\tilde{Ξ}_+,
 $$
 
 to leading order in $1/m$. The third term is the spin–orbit coupling, and its coefficient contains the same
 $\tfrac12$.
 
-**The antiparticle form.** For $\psi_-$ the signs of the mass and spin terms flip, and the equation describes the
+**The antiparticle form.** For $\tilde{Ξ}_-$ the signs of the mass and spin terms flip, and the equation describes the
 antiparticle with the same $\tfrac12$. The two forms are one equation in two projections, not two theories.
 
 ## Where the Half Comes From

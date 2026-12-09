@@ -5,8 +5,8 @@
 
 ## Introduction
 
-**The question.** The one-loop potential in a background $\Xi=\phi\mathsf U_{\mathrm{dir}}$ has the form
-$\phi^{4}[A(\mathsf U_{\mathrm{dir}})\ln(\phi^{2}/\mu^{2})+B(\mathsf U_{\mathrm{dir}})]$. What is $A(\mathsf U_{\mathrm{dir}})$, what does it depend on, and what is
+**The question.** The one-loop potential in a background $\Xi=\xi\mathsf U_{\mathrm{dir}}$ has the form
+$\xi^{4}[A(\mathsf U_{\mathrm{dir}})\ln(\xi^{2}/\mu^{2})+B(\mathsf U_{\mathrm{dir}})]$. What is $A(\mathsf U_{\mathrm{dir}})$, what does it depend on, and what is
 it not?
 
 **The answer.**
@@ -15,8 +15,8 @@ $$
 \boxed{\;A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\Bigr),\;}
 $$
 
-with $H$ the mass-squared matrix of the fifteen at $\phi=1$, $w_{a}$ the connection mass eigenvalues in units of
-$g_{4}^{2}\phi^{2}$, and the three terms the scalar, connection and fermion sectors.
+with $H$ the mass-squared matrix of the fifteen at $\xi=1$, $w_{a}$ the connection mass eigenvalues in units of
+$g_{4}^{2}\xi^{2}$, and the three terms the scalar, connection and fermion sectors.
 
 **The three statements.** First, the coefficient is a sum of three positive-definite-or-not contributions, each
 the fourth power of a mass, and the only direction-dependent inputs are the Hessian's spectrum and
@@ -34,11 +34,11 @@ same name; the minimisation is §*The Effective Theory*'s.
 ## The Three Sectors
 
 The one-loop potential's logarithm is a sum over every field of $\pm\tfrac14 m^{4}\ln(m^{2}/\mu^{2})$, rewritten
-in the background $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $m^{2}=\phi^{2}k$:
+in the background $\Xi=\xi\mathsf U_{\mathrm{dir}}$ with $m^{2}=\xi^{2}k$:
 
 $$
-V_{\text{loop}}=\frac{\phi^{4}}{64\pi^{2}}\sum_{\imath}n_{i}k_{i}^{2}\Bigl(\ln\frac{\phi^{2}k_{i}}{\mu^{2}}-c_{i}\Bigr)
-=\phi^{4}\Bigl[A\ln\frac{\phi^{2}}{\mu^{2}}+B\Bigr],
+V_{\text{loop}}=\frac{\xi^{4}}{64\pi^{2}}\sum_{\imath}n_{i}k_{i}^{2}\Bigl(\ln\frac{\xi^{2}k_{i}}{\mu^{2}}-c_{i}\Bigr)
+=\xi^{4}\Bigl[A\ln\frac{\xi^{2}}{\mu^{2}}+B\Bigr],
 $$
 
 with $n_{i}=+1$ for a real scalar, $+3$ for a connection, $-4$ for a Dirac fermion, and $c_{i}=\tfrac32$ for
@@ -47,12 +47,12 @@ scalars and fermions, $\tfrac56$ for connections.
 | sector | multiplicity | $k_{i}$ | its term in $A$ |
 | --- | --- | --- | --- |
 | fifteen scalars | $15$ | eigenvalues $h_{i}$ of $H$ | $+\operatorname{tr}H^{2}/64\pi^{2}$ |
-| one trace | $1$ | $4\mu_{s}/\phi^{2}$ | included in $\operatorname{tr}H^{2}$ |
+| one trace | $1$ | $4\mu_{s}/\xi^{2}$ | included in $\operatorname{tr}H^{2}$ |
 | fifteen connections | $15$ | $g_{4}^{2}w_{a}$ | $+3g_{4}^{4}\sum w_{a}^{2}/64\pi^{2}$ |
 | eight Weyl = four Dirac | $4$ | $y^{2}\lambda_{i}^{2}$ | $-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}/64\pi^{2}$ |
 
 **The scalar term.** $\operatorname{tr}H^{2}$ is the sum of the fourth powers of the tree masses at
-$\phi=1$. The counting needs one sentence of care, because the trace is a sixteenth scalar with a mass of its
+$\xi=1$. The counting needs one sentence of care, because the trace is a sixteenth scalar with a mass of its
 own. In the normalisation $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$, which is the one that makes
 $\operatorname{tr}(\partial\Xi)^{2}=\tfrac12\sum(\partial\chi_{a})^{2}+\tfrac14(\partial s)^{2}$, the
 fifteen's masses at $\lambda_{2}=0$ are
@@ -63,7 +63,7 @@ fifteen's masses at $\lambda_{2}=0$ are
 | $E$ | $8\times\tfrac12\lambda_{1}$, $7\times\tfrac32\lambda_{1}$ | $\tfrac32\lambda_{1}$ |
 | $\mathbb 1$ | $15\times\tfrac32\lambda_{1}$ | $\tfrac32\lambda_{1}$ |
 
-At the identity all sixteen masses coincide at $\tfrac32\lambda_{1}\phi^{2}$, which is the corpus's
+At the identity all sixteen masses coincide at $\tfrac32\lambda_{1}\xi^{2}$, which is the corpus's
 $36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$; the fifteen's share is $\tfrac{135}{4}\lambda_{1}^{2}$
 and the trace's is $\tfrac94\lambda_{1}^{2}$. Including the trace at its quartic mass — the $\mu_{s}=0$
 reading, which is the one the identity number uses — the three sums are
@@ -91,7 +91,7 @@ scalar determinant **always prefers the direction the tree disprefers** — $D$ 
 split when $\lambda_{1}<0$. That is the first of the three sectors' statements, and it is the one a reader is
 most likely to get backwards.
 
-**The connection term.** The masses are $g_{4}^{2}\phi^{2}w_{a}$ with $w_{a}$ the eigenvalues of
+**The connection term.** The masses are $g_{4}^{2}\xi^{2}w_{a}$ with $w_{a}$ the eigenvalues of
 $-\bigl(2\operatorname{tr}([t_{a},\mathsf U_{\mathrm{dir}}][t_{b},\mathsf U_{\mathrm{dir}}])\bigr)$ in the same normalisation. At $D$ six
 eigenvalues equal $\tfrac43$ and nine vanish; at $E$ eight equal $1$ and seven vanish. So
 
@@ -112,8 +112,8 @@ eigenvalues are, and it is four times larger at $D$ than at $E$ per broken gener
 prefers $D$, and the identity point — where the gauge determinant contributes nothing at all — is the worst
 of the three.
 
-**The fermion term.** The four Dirac masses are $y\phi\lambda_{i}$ with $\lambda_{i}$ the eigenvalues of
-$\mathsf U_{\mathrm{dir}}$, so $\sum m^{4}=y^{4}\phi^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ and the term is $-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$.
+**The fermion term.** The four Dirac masses are $y\xi\lambda_{i}$ with $\lambda_{i}$ the eigenvalues of
+$\mathsf U_{\mathrm{dir}}$, so $\sum m^{4}=y^{4}\xi^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ and the term is $-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$.
 It is negative, it is smallest in magnitude at $E$ ($\operatorname{tr}E^{4}=\tfrac14$) and largest at $D$
 ($\tfrac{7}{12}$), so it prefers $E$ — the one sector that does on every branch.
 
@@ -152,7 +152,7 @@ $\lvert\lambda_{1}\rvert\approx0.5$ for $y\approx1$.
 
 **The statement that survives every choice.** $A>0$ in the phase for every bounded quartic set with a
 non-fermion-dominated spectrum, and $A>0$ is what makes the one-loop potential bounded below in the
-$\phi\to\infty$ direction at fixed $\mathsf U_{\mathrm{dir}}$. What does *not* survive is a single preferred direction: $A(D)$ and
+$\xi\to\infty$ direction at fixed $\mathsf U_{\mathrm{dir}}$. What does *not* survive is a single preferred direction: $A(D)$ and
 $A(E)$ are within a few per cent of each other, their ordering is one power of the couplings, and the case's
 whole difficulty is that the exponent's coefficient and the tree's energy are of the same order.
 
@@ -160,26 +160,26 @@ whole difficulty is that the exponent's coefficient and the tree's energy are of
 
 **The identity-background number.** $0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$ is $A$ at
 $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$, i.e. along the trace direction, where the sixteen masses are all
-$\tfrac32\lambda_{1}\phi^{2}$ and the connection term vanishes because the identity commutes with everything. It
+$\tfrac32\lambda_{1}\xi^{2}$ and the connection term vanishes because the identity commutes with everything. It
 is the right number for the question "how large is the scalar sector's contribution at equal coupling", and it
 is three times a doublet's $3\lambda^{2}/16\pi^{2}$. It is **not** the case's coefficient: at the identity
 background there is no direction to choose and no $\lambda_{2}$ dependence, and the number is a ceiling for the
 fifteen-direction case, as the parent's article says.
 
 **The direction rule.** The second computation is $A(\mathsf U_{\mathrm{dir}})$ minimised together with $f(\mathsf U_{\mathrm{dir}})$: the vacuum's
-energy is $-\tfrac12A(\mathsf U_{\mathrm{dir}})\phi_{*}^{4}$ with $\phi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$, so the direction is
+energy is $-\tfrac12A(\mathsf U_{\mathrm{dir}})\xi_{*}^{4}$ with $\xi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$, so the direction is
 chosen by maximising $A e^{-2(f+B)/A}$. This is the case's own computation and it is neither the identity
 number nor the spectrum.
 
 **The spectrum shift.** The third computation is the second derivative of $V_{\text{eff}}$ at the minimum,
-which gives the physical masses of the fifteen — a loop-induced mass matrix, of order $A\phi_{*}^{2}$ in size,
+which gives the physical masses of the fifteen — a loop-induced mass matrix, of order $A\xi_{*}^{2}$ in size,
 with its own eigenvalues. A reader who quotes "the mass" of a fifteen from $A$ has conflated a coefficient of a
-logarithm with a curvature. The three numbers differ by powers of $\phi_{*}^{2}$ and by logarithms, and the
+logarithm with a curvature. The three numbers differ by powers of $\xi_{*}^{2}$ and by logarithms, and the
 article's job is to keep them apart.
 
 ## What the Coefficient Is Not
 
-**Not a mass.** It has mass dimension zero — it multiplies $\phi^{4}\ln$ and is made of dimensionless couplings.
+**Not a mass.** It has mass dimension zero — it multiplies $\xi^{4}\ln$ and is made of dimensionless couplings.
 
 **Not a spectrum.** Its inputs are fourth powers of masses, so two spectra with the same $\operatorname{tr}H^{2}$
 have the same $A$ and different physics.
@@ -223,9 +223,9 @@ minimum. Three computations, three different objects, and the case needs all thr
 
 | symbol | meaning |
 | --- | --- |
-| $H$ | the fifteen's mass-squared matrix at $\phi=1$ |
-| $w_{a}$ | connection mass eigenvalues in units of $g_{4}^{2}\phi^{2}$ |
-| $k_{i}$ | the general mass-squared eigenvalue in units of $\phi^{2}$ |
+| $H$ | the fifteen's mass-squared matrix at $\xi=1$ |
+| $w_{a}$ | connection mass eigenvalues in units of $g_{4}^{2}\xi^{2}$ |
+| $k_{i}$ | the general mass-squared eigenvalue in units of $\xi^{2}$ |
 | $A(\mathsf U_{\mathrm{dir}})$, $B(\mathsf U_{\mathrm{dir}})$ | the logarithm's coefficient and the finite part |
 
 ## Further Reading

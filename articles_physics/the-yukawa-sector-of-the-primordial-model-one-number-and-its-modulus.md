@@ -43,7 +43,7 @@ The number $y$ multiplies that contraction and carries nothing else. It cannot c
 | rephasing $\xi$ and $\bar\xi$ | $-1$ | one relative phase between the two halves |
 | physical | $\mathbf 1$ | the modulus, $\lverty\rvert$ |
 
-The count is $2-1=1$, and the removed phase is not approximate: a common rotation of $\xi$ and the opposite rotation of $\bar\xi$ moves $y\to e^{i\varphi}y$, which no vertex can see because no vertex compares the two halves' phases.
+The count is $2-1=1$, and the removed phase is not approximate: a common rotation of $\xi$ and the opposite rotation of $\bar\xi$ moves $y\to e^{i\xi}y$, which no vertex can see because no vertex compares the two halves' phases.
 
 That one number is a mass and nothing else. A mixing angle would need a second number to mix with, and there is none.
 
@@ -76,8 +76,8 @@ Four Dirac fermions, two distinct values, one parameter, and a ratio of three fi
 There is nothing to diagonalise: $M$ is already diagonal, and its only freedom is the modulus of one complex number.
 
 $$
-y=|y|\,e^{i\varphi},
-\qquad e^{i\varphi}\ \text{removable by rephasing},
+y=|y|\,e^{i\xi},
+\qquad e^{i\xi}\ \text{removable by rephasing},
 $$
 
 **so the sector is one real number.** No unitary factor survives, because there is no basis to rotate and no vertex that could see one.

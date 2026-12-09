@@ -19,8 +19,8 @@ quadratic forms.
 
 $$
 \boxed{\;
-Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\psi\,\mathcal D\bar\psi\;
-\exp\Bigl(2\pi i\bigl[S+\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\bigr]\Bigr)
+Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\tilde{Ξ}\,\mathcal D\bar{\tilde{Ξ}}\;
+\exp\Bigl(2\pi i\bigl[S+\langle J,A\rangle+\langle\bar\eta,\tilde{Ξ}\rangle+\langle\bar{\tilde{Ξ}},\eta\rangle\bigr]\Bigr)
 \;}
 $$
 
@@ -55,7 +55,7 @@ free case needs the gauge fixing of
 
 **The Grassmann signs.** The fermionic source terms are bilinear in the Grassmann variables, and their order matters.
 The convention is fixed by the derivative's action: the left derivative with respect to $\eta$ brings down
-$-\bar\psi$, and the sign is carried through the expansion.
+$-\bar{\tilde{Ξ}}$, and the sign is carried through the expansion.
 
 **The measure's constant.** The constant in front of the integral is fixed once, by $Z_0[0]=1$ for the free field at
 zero source; every correlator is a ratio and the constant cancels out of it. With that choice $Z[0]$ of the
@@ -89,26 +89,26 @@ The functional derivatives bring down the fields:
 $$
 \frac{\delta}{\delta J_\mu(x)}Z=2\pi i\langle A_\mu(x)\rangle Z,
 \qquad
-\frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar\psi(x)\rangle Z .
+\frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar{\tilde{Ξ}}(x)\rangle Z .
 $$
 
 The $n$-th derivative at zero source is the $n$-point correlator times $(2\pi i)^{n}$, and the correlators are the
 Taylor coefficients:
 
 $$
-\langle\phi(x_1)\cdots\phi(x_n)\rangle
+\langle\xi(x_1)\cdots\xi(x_n)\rangle
 =\Bigl(\frac{1}{2\pi i}\Bigr)^{n}
 \frac{1}{Z[0]}\,
 \frac{\delta^{n}Z}{\delta J(x_1)\cdots\delta J(x_n)}\Bigr|_{J=0},
 $$
 
-with $J$ standing for whichever source couples to $\phi$.
+with $J$ standing for whichever source couples to $\xi$.
 
 **What each order is.**
 
 | $n$ | the derivative | free theory | interacting theory |
 |---|---|---|---|
-| $1$ | one source | $\langle\phi\rangle=0$ | the tadpole, removed by normal ordering |
+| $1$ | one source | $\langle\xi\rangle=0$ | the tadpole, removed by normal ordering |
 | $2$ | two sources | the propagator | the dressed propagator |
 | $3$ | three sources | $0$ | the vertex |
 | $4$ | four sources | three pairings | three pairings and the first connected scattering |
@@ -165,18 +165,18 @@ The Legendre transform of $W$ with respect to the source is the effective action
 one-particle-irreducible correlators. The transform is the chain's fourth rung.
 
 $$
-\varphi(x)=\frac{\delta W}{\delta J(x)},
+\xi(x)=\frac{\delta W}{\delta J(x)},
 \qquad
-\Gamma[\varphi]=\langle J,\varphi\rangle-W[J],
+\Gamma[\xi]=\langle J,\xi\rangle-W[J],
 \qquad
-\frac{\delta\Gamma}{\delta\varphi(x)}=J(x).
+\frac{\delta\Gamma}{\delta\xi(x)}=J(x).
 $$
 
 The third relation inverts the first, and differentiating it once more gives
 
 $$
 \int\mathrm d^4z\;
-\frac{\delta^{2}\Gamma}{\delta\varphi(x)\,\delta\varphi(z)}
+\frac{\delta^{2}\Gamma}{\delta\xi(x)\,\delta\xi(z)}
 \frac{\delta^{2}W}{\delta J(z)\,\delta J(y)}
 =\delta^{4}(x-y),
 $$
@@ -188,7 +188,7 @@ returns the quadratic form and the quadratic form is the free action. The first 
 determinant,
 
 $$
-\Gamma[\varphi]=S[\varphi]+\frac{1}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\varphi]+\cdots,
+\Gamma[\xi]=S[\xi]+\frac{1}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\xi]+\cdots,
 $$
 
 with $1/4\pi$ the product of the bosonic $\tfrac12$ and the inverse of the angle's $2\pi$.
@@ -221,7 +221,7 @@ operators, and the exponential's exponent is the sum of the two.
 
 **Why the formula is exact.** The Gaussian integral's value is the inverse of the quadratic form's matrix, and the
 free action is quadratic. The photon's quadratic form is $D^{-1}$, the fermion's is $S^{-1}$, and the integral gives
-their inverses. Completing the square shifts $A$ by the kernel acting on $J$, and $\psi$ by $S\eta$; the shift is a
+their inverses. Completing the square shifts $A$ by the kernel acting on $J$, and $\tilde{Ξ}$ by $S\eta$; the shift is a
 change of integration variable, so the measure is unchanged and what remains is the source-free integral times the
 exponent above.
 
@@ -296,7 +296,7 @@ term are fixed.
 | $Z[0]$ | the vacuum amplitude |
 | $W$ | the connected functional, $-i\ln(Z/Z[0])$ |
 | $\Gamma$ | the effective action, the Legendre transform of $W$ |
-| $\varphi$ | the classical field, $\delta W/\delta J$ |
+| $\xi$ | the classical field, $\delta W/\delta J$ |
 | $D,S$ | the two propagators |
 | $K_B,K_F$ | the bosonic and fermionic quadratic operators |
 

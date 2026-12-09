@@ -152,7 +152,7 @@ $\langle T^{\mu}_{\ \mu}\rangle_{\mathrm{cl}}\propto\mu_{\Xi}^{2}\langle\Xi^{2}\
 for all sixteen components. It is a positive multiple of the sixteen's common condensate and not a sum of two
 different masses.
 
-**The anomalous part.** At one loop the trace acquires the anomalous pieces, $\langle T^{\mu}_{\ \mu}\rangle\supset(\beta_{4}/2g_{4})\langle F^{2}\rangle+\sum_{\imath}(1+\gamma_{i})m_{i}^{2}\langle\varphi_{i}^{2}\rangle$.
+**The anomalous part.** At one loop the trace acquires the anomalous pieces, $\langle T^{\mu}_{\ \mu}\rangle\supset(\beta_{4}/2g_{4})\langle F^{2}\rangle+\sum_{\imath}(1+\gamma_{i})m_{i}^{2}\langle\xi_{i}^{2}\rangle$.
 The scalar sum has one mass and
 sixteen $\gamma$'s that coincide at tree level and differ at one loop by the split. So the trace anomaly's
 scalar part is the case's own version of the degeneracy: one mass, sixteen anomalous dimensions that agree to

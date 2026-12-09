@@ -8,7 +8,7 @@
 
 ## Status
 
-**The repair is closed. Six of the seven phases are closed, and only the encoding pass remains.**
+**The repair closed at zero and regressed; phase 7 is open. Six of the seven phases below are closed, the encoding pass and the 2026-12 regression are not.**
 
 | phase | scope | state |
 |---|---|---|
@@ -19,6 +19,7 @@
 | 4 | the `\Xi` to `Ξ` encoding, 7 226 sites | **not started**, waits on nothing now |
 | 5 | the internal articles, 290 sites in 51 files | **done**, zero |
 | 6 | the two root digests, 234 sites in 2 files | **done 2026-11-30**, zero |
+| 7 | the 2026-12 regression, 1 772 lower-case sites in 156 files | **open**, see §*Phase 7* |
 
 **What a reader should conclude.** Every block reads zero. The scanner prints `base=0 lower=0 sub=45 975` for the whole corpus on 2026-11-30, against 3 338 base and 453 lowercase at the start: 3 338 base sites and 453 lowercase sites are gone, no article and no digest carries one, and the 105 base and 32 lowercase letters the scanner still finds are the whitelisted rule statements and sector nouns. The articles were reopened once by their own growth — §*The batch after the close* records the sixty articles written after this table and the 205 sites they carried — and the digests were reopened by the same growth, from 221 sites to 234. The blocks were closed in the order the plan fixed — physics, mathematics, internal, digests — and §*The digest batch* records the last one. What remains is the encoding pass of phase 4, which changes no letter but its encoding.
 
@@ -433,6 +434,97 @@ python3 _reserve/py/fix-phi-psi.py FILE --lower-phi S --lower-varphi S --lower-p
 **A regeneration is better than a repair if the generator exists.** The digests contain, for each article, a title and a comment; both are derivable from the article's front matter. **No generator is in `_reserve/py` today**, so the repair was manual and line-keyed; if one is written, it is written to produce the substituted form directly, and the 234 sites disappear with the regeneration rather than being edited twice.
 
 **What `_reserve/py` does have is a reader's aid, and it is not a patcher.** `align-digest-sites.py` prints, for every math span of a digest line that still carries a letter, the closest span of the article behind it, with the similarity score. `python3 _reserve/py/align-digest-sites.py maths.md --min 0.45` is the first call of every batch. It writes nothing, and the score is a hint: 1.00 means the comment quotes the article and the repair is a copy; 0.7 with the letter in the same place means the article renamed the object and the digest must rename too (`\Gamma_{\Phi}` against `\Gamma_R`, `\psi\mapsto R\psi` against `v\mapsto RvR^{-1}`); below 0.45 the comment is a paraphrase and the line is read in the article, not aligned.
+
+## Phase 7, open: the 2026-12 regression, 1 772 lower-case sites
+
+**The audit closed at zero on 2026-11-30 and the corpus regressed to 1 772.** `_reserve/py/audit-p.py` prints `glyph 1 772 sites in 156 files` for the lower-case letters alone; the base sites are still zero. The count is 1 772 and not 1 773 because the summation family was re-closed in the same pass.
+
+### The invariant
+
+**The upper case is not in scope and is never touched.**
+
+| glyph | role | rule |
+|---|---|---|
+| `\Phi` | the material sector | never edited, in any position — bare, as a subscript `\mathbb{B}_{\Phi}`, `\tilde Q_{\Phi}`, `P_{\Phi}`, `\nu_{\Phi}`, in a compound label `_{\Phi,\Psi}`, `_{\Phi}^{\natural}` |
+| `\Psi` | the informational sector | the same, `\mathbb{B}_{\Psi}`, `\tilde\Xi_{\Psi}`, `\mathcal S_{\Psi}` |
+| `\Xi`, `\tilde{Ξ}` | the generic field, and the Dirac field | never edited, and never renamed by this pass |
+| `\varphi` inside `\mathrm{…}`/`\text{…}` | a label fragment | not a site |
+
+**Measured on entry and on exit:** `\Phi` 19 923, `\Psi` 10 130, `\Xi` 9 968, all three **± 0** against the committed baseline. A batch that moves any of these three counts is reverted.
+
+### The measurement
+
+One site is one occurrence of `\phi`, `\varphi` or `\psi` inside a math span, matched as `\phi(?![A-Za-z])`. A `*conventions.md` file is exempt: it must print the letters it forbids. 21 such sites sit in three conventions documents and are outside the 1 772.
+
+**The seven buckets.** The classifier reads the span the site stands in; the buckets sum to 1 772 exactly.
+
+| bucket | sites | files | the object | target |
+|---|---:|---:|---|---|
+| **A** | 522 | 56 | the amplitude of the sector element — `\phi_{*}\mathsf U_{\mathrm{dir}}`, `\phi^{4}`, `V_{\mathrm{eff}}(\phi)` | `\xi` |
+| **E** | 448 | 50 | the Dirac field — `\bar\psi\psi`, `\psi^{\dagger}`, `D_\mu\psi` | `\tilde{Ξ}` |
+| **B** | 46 | 10 | the functional dummy — `\mathcal D\phi`, `\phi_{\mathrm{cl}}`, `\Gamma[\phi]`, `J\phi` | `\xi` |
+| **G** | 99 | 17 | `\varphi`, four objects: a phase difference, an azimuth, a scalar potential, a field mode | by sense |
+| **C** | 19 | 9 | a quoted mainstream formula — `\nabla^{2}\phi=-\rho`, `\phi=(q/4\pi r)e^{-r/\lambda_{D}}`, `\vec E=\nabla\phi`, `\phi=\sqrt{\rho}\,e^{2\pi iS}` | by sense, formula kept |
+| **F** | 177 | 42 | the NRQCD Pauli spinor — `\psi^{\dagger}(iD_{0}+…)\psi`, `\{\psi_{a},\psi_{b}^{\dagger}\}=0` | `\tilde{Ξ}_{\mathrm{sp}}` |
+| **H** | 461 | 80 | residual `\phi`: `\dot\phi` in the cosmology action, `e\phi\ll T`, `h_{i}\phi^{2}`, `\phi=0` | by sense, mostly A or C |
+
+### The glyph each object takes
+
+A target is taken from a sense that already has one. Where no sense exists, the letter is a rare one with a long subscript, never a reserved letter rented for a second use.
+
+| object | target | precedent |
+|---|---|---|
+| the real scalar field, the amplitude, the functional dummy | `\xi`, `\xi_{*}` | 380 × `\xi_{\mathrm{scl}}`, the conventions' generic field |
+| the Dirac field | `\tilde{Ξ}` | 5 507 × `\tilde{Ξ}` in the corpus |
+| the Pauli or NRQCD spinor | `\tilde{Ξ}_{\mathrm{sp}}` | phase 0 of this audit, "the Dirac and Pauli spinor ψ → `\tilde\Xi_{\mathrm{sp}}`" |
+| a phase difference | `\Delta\theta_{\mathrm{pha}}`, `\cos\theta_{\mathrm{pha}}` | 846 × `\theta_{\mathrm{pha}}`; the angle is `\theta` with a sense label |
+| an azimuth | `\theta_{\mathrm{azm}}` | 214 × `\theta_{\mathrm{azm}}` |
+| an electrostatic or scalar potential | `\omicron_{\mathrm{pot}}` | this audit, "the electric scalar potential $q\varphi$ → `q\,\omicron_{\mathrm{pot}}`" |
+| a potential read as a field | `\xi_{\mathrm{pot}}` | 198 × `\xi_{\mathrm{pot}}` |
+| an order parameter, a condensate component, a mode | `\Xi_{\mathrm{wfn}}`, `\Xi_{\mathrm{mdl}}`, `\Xi_{i}` | phase 0 of this audit |
+
+**A quoted formula is rewritten, not exempted, and the formula is kept.** `\nabla^{2}\phi=-\rho` becomes `\nabla^{2}\xi_{\mathrm{pot}}=-\rho`: the equation is the same equation, the letter is the corpus's, and the passage still reports the mainstream result. What a quotation may not do is spend a sector letter.
+
+**One label per sense, and the sense is checked in the file.** A file that already writes `\tilde{Ξ}` for its Dirac field takes `\tilde{Ξ}` and not `\tilde{Ξ}_{\mathrm{sp}}`; a file that writes `\xi_{\mathrm{pot}}` takes `\xi_{\mathrm{pot}}` and not `\xi`. The file is read before it is edited, and no two files take the same label without the same object behind it.
+
+### The rules applied
+
+**One row per file, 177 rows, twelve rules, 1 772 sites.** The rows are the decisions; the rules are what they reduce to. A bucket is not a rule: buckets A, B and H all end in `\xi`, and the same file can carry two buckets in two rows.
+
+| rule | target | sites | files |
+|---|---|---:|---:|
+| `phi2xi` | `\xi` — the real scalar field, the amplitude, the functional dummy | 1 010 | 87 |
+| `psi2dirac` | `\tilde{Ξ}` — the Dirac field | 533 | 55 |
+| `psi2pauli` | `\tilde{Ξ}_{\mathrm{sp}}` — the NRQCD and Pauli spinor | 92 | 10 |
+| `varphi2xi` | `\xi` — a field mode | 53 | 10 |
+| `phi2pot` | `\xi_{\mathrm{pot}}` — a potential | 21 | 5 |
+| `varphi2phase` | `\theta_{\mathrm{pha}}` — a phase or a phase difference | 20 | 3 |
+| `varphi2spup` | `\tilde{Ξ}_{\mathrm{sp,up}}` — the upper component of a spinor | 12 | 1 |
+| `varphi2scl` | `\Xi_{\mathrm{scl}}` — the trace part of the field | 11 | 1 |
+| `phi2ang` | `\theta_{\mathrm{sep}}` — the angle between two directions | 7 | 1 |
+| `phi2spup` | `\tilde{Ξ}_{\mathrm{sp,up}}` — the upper component of a spinor | 6 | 1 |
+| `phi2hgs` | `\omicron_{\mathrm{hgs}}` — the scalar doublet | 4 | 1 |
+| `varphi2azm` | `\theta_{\mathrm{azm}}` — an azimuth | 2 | 1 |
+| `varphi2pot` | `\omicron_{\mathrm{pot}}` — the electrostatic potential | 1 | 1 |
+
+**The pass is closed on 2026-12-08, and the scanner prints `glyph 0 sites in 0 files`.** The rows were applied as one table rather than six sweeps, because every row is a decision about an object and the objects do not group by glyph.
+
+**What moved and what did not.** `\Phi` 19 923 → 19 923, `\Psi` 10 130 → 10 130, `\Xi` 9 968 → 9 979, the glyph `Ξ` 7 041 → 7 695. The eleven added `\Xi` are the trace part of the field in *The Only Ratio the Phase Owns*, eleven sites that became `\Xi_{\mathrm{scl}}`; the 654 added glyphs are the Dirac target. The frozen check is what proves the negative: a rule that removes one `\Phi`, `\Psi`, `\Xi` or `Ξ` is refused before the write, and no rule fired.
+
+**Two defects the batch found, and what they are.**
+
+- **`\bar\psiiL` is a site the scanner cannot see.** *The Noether Current and the Traceless Stress Tensor of Electrodynamics* writes `\bar\psiiL_{e_{\imath}}` once, which is `\bar\psi` followed by `iL` in one token. The token test `\psi(?![A-Za-z])` passes it, because the next character is a letter. The repair matches `\bar\psi` with no lookahead and writes `\bar{\tilde{Ξ}}`, so the site is gone; a scanner that only tests the token will keep missing the family.
+- **`\mathrm{pot}` is a sense, not a pattern.** Eight of the eleven files the pattern called a potential carry an integrated field and not a potential — `\phi(x)=A e^{iS}` in the path-integral files, `\langle\tilde J,\phi\rangle` in the primordial generating functional. They take `\xi`, and only five files keep `\xi_{\mathrm{pot}}`. The rule was reassigned after reading the file, which is the whole reason the table is per file and not per pattern.
+
+### The tool
+
+`_reserve/py/fix-lower.py` applies the rows of `lower-map.tsv` (`file`, `rule`, `note`) and nothing else. Three things it does that a substitution does not:
+
+- **A labelled target merges the site's own subscript.** `\phi_{\mathrm{clb}}` under `phi2pot` becomes `\xi_{\mathrm{pot},\mathrm{clb}}`, never `\xi_{\mathrm{pot}}_{\mathrm{clb}}`; the merge is what keeps the display renderable.
+- **The barred field takes braces.** `\bar\psi` becomes `\bar{\tilde{Ξ}}` and not `\bar\tilde{Ξ}`, because the second form leaves the bar's argument ambiguous.
+- **A frozen letter is checked before the write.** `\Phi`, `\Psi` and the glyphs `Φ`, `Ψ` must be equal before and after; `\Xi` and `Ξ` may grow, since they are the Dirac target, and may never shrink.
+
+It skips a `*conventions.md` file, prints the sites it would change, and is idempotent: a second run prints zero.
 
 ## The hazards
 

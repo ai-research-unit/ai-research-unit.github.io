@@ -33,7 +33,7 @@ The identity is the local phase's conservation written between two fermion state
 and the article states the shortest.
 
 **The path integral's route.** Change the integration variables by a local phase,
-$\psi\to e^{2\pi iϙ\alpha}\psi$, $A_\mu\to A_\mu-\partial_\mu\alpha$. The measure is invariant, the action is
+$\tilde{Ξ}\to e^{2\pi iϙ\alpha}\tilde{Ξ}$, $A_\mu\to A_\mu-\partial_\mu\alpha$. The measure is invariant, the action is
 invariant, and the identity follows from the invariance of the integral and the variation of the source terms. The
 variation of the source terms gives the difference of the two fermion propagators, with the delta functions at the two
 fermion positions.
@@ -51,9 +51,9 @@ measure, of the equations and of the diagrams.
 **The coordinate form.** In position space the identity is the conservation of the current at an insertion,
 
 $$
-\partial_\mu^{(x)}\bigl\langle T\,J_\mu(x)\,\psi(x_1)\bar\psi(x_2)\bigr\rangle
+\partial_\mu^{(x)}\bigl\langle T\,J_\mu(x)\,\tilde{Ξ}(x_1)\bar{\tilde{Ξ}}(x_2)\bigr\rangle
 =-iϙ\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]
-\bigl\langle T\,\psi(x_1)\bar\psi(x_2)\bigr\rangle ,
+\bigl\langle T\,\tilde{Ξ}(x_1)\bar{\tilde{Ξ}}(x_2)\bigr\rangle ,
 $$
 
 and Fourier transforming the two delta functions gives the momentum-space identity above. The right-hand side is not
@@ -179,7 +179,7 @@ The vector identity is exact; the axial one is not. For the axial vertex $\Gamma
 divergence and the vertex identity read
 
 $$
-\partial_\mu J^{5}_\mu=2m\left(-i\bar\psi\,\psi\,\vec e_z\right)
+\partial_\mu J^{5}_\mu=2m\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)
 +\frac{\alpha}{4\pi}Q^{2}F_{\mu\nu}\tilde F_{\mu\nu},
 \qquad
 k_\mu\Gamma^{5}_\mu(p,p-k)

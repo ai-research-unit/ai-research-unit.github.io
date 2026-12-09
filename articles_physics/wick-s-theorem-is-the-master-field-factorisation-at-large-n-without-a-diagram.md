@@ -17,10 +17,10 @@ QCD reaches only asymptotically is an identity here.
 **The answer.**
 
 $$
-\boxed{\;\langle\phi_1\phi_2\phi_3\phi_4\rangle
-=\langle\phi_1\phi_2\rangle\langle\phi_3\phi_4\rangle
-+\langle\phi_1\phi_3\rangle\langle\phi_2\phi_4\rangle
-+\langle\phi_1\phi_4\rangle\langle\phi_2\phi_3\rangle
+\boxed{\;\langle\xi_1\xi_2\xi_3\xi_4\rangle
+=\langle\xi_1\xi_2\rangle\langle\xi_3\xi_4\rangle
++\langle\xi_1\xi_3\rangle\langle\xi_2\xi_4\rangle
++\langle\xi_1\xi_4\rangle\langle\xi_2\xi_3\rangle
 \quad\text{exactly, at every}\ N_c.\;}
 $$
 
@@ -92,7 +92,7 @@ The field equation is the inverse of the two-point function, and the inverse is 
 **With a source.** Varying the action with a source gives
 
 $$
-G^{-1}\phi=J,\qquad \phi=G\,J ,
+G^{-1}\xi=J,\qquad \xi=G\,J ,
 $$
 
 so the field is a linear functional of the source and the measure is Gaussian by construction. The two-point
@@ -106,7 +106,7 @@ blocks' inverses: the singlet's two-point function is three times the one-colour
 each Dirac row. The inverse is diagonal in mode number, so factorisation is the statement that distinct modes do not
 mix. The operator that would mix them is a vertex.
 
-**What the corner refuses.** A non-linear term would make $G^{-1}$ depend on $\phi$, and the inverse would no longer
+**What the corner refuses.** A non-linear term would make $G^{-1}$ depend on $\xi$, and the inverse would no longer
 be block-diagonal. Factorisation would then hold only at leading order in $1/N$ — the strong sector's situation. The
 free layer's field equation is linear, and linearity is the whole difference.
 

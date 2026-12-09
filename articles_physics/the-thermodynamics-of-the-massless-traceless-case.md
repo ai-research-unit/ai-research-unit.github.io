@@ -86,13 +86,13 @@ $m=2\sqrt{\mu_{s}}$. So the equation of state is radiation-like with a small cor
 the gap.
 
 **The vacuum energy.** The thermodynamic zero of energy is the one the effective potential supplies:
-$V_{\text{eff}}(\phi_{*})=-\tfrac12A\phi_{*}^{4}$. So the case's bath sits on a vacuum energy that is *negative*
+$V_{\text{eff}}(\xi_{*})=-\tfrac12A\xi_{*}^{4}$. So the case's bath sits on a vacuum energy that is *negative*
 and loop-generated, and a thermodynamic treatment that set the vacuum energy to zero by hand would be discarding
 the case's own scale. The parent's vacuum energy is the tree's; the case has no tree value and its vacuum energy
 is entirely the loop's.
 
 **What the equation of state does not do.** It does not choose the condensate's amplitude. The pressure's
-dependence on $\phi$ is a dependence on a background that the thermodynamic state does not fix; the amplitude is
+dependence on $\xi$ is a dependence on a background that the thermodynamic state does not fix; the amplitude is
 the effective potential's, as everywhere else in the category.
 
 ## The Trace Identity
@@ -183,7 +183,7 @@ decoupled: they are coupled by $\lambda_{3}$ and by the loop, and the article sa
 3. The fifteen are radiation-like: $p=\rho/3$, $\rho\propto T^{4}$ per degree of freedom.
 4. The trace is suppressed by $e^{-2\sqrt{\mu_{s}}/T}$ below its gap.
 5. The two baths interact only through $\lambda_{3}$ and the loop.
-6. The vacuum energy is $-\tfrac12A\phi_{*}^{4}$, loop-generated and negative.
+6. The vacuum energy is $-\tfrac12A\xi_{*}^{4}$, loop-generated and negative.
 7. The classical trace is zero on the traceless surface and $2\mu_{s}s^{2}$ off it.
 
 ## Summary

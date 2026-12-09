@@ -165,7 +165,7 @@ still unbounded below on a mixed direction. The sufficient condition needs a cop
 quartic form, which the action article carries; no article in the category may present the four inequalities as
 if they were the cone.
 
-**Masslessness is not a loss of boundedness.** The quartic still grows as $\phi^{4}$ away from the origin, so
+**Masslessness is not a loss of boundedness.** The quartic still grows as $\xi^{4}$ away from the origin, so
 the sixteen are stabilised at large field even though none of them has a mass at zero field. The two statements
 are about different regimes and the article keeps them apart.
 

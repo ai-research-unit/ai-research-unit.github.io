@@ -36,10 +36,10 @@ $$
 and for the electroweak factor it is the sum of the chiral fermion currents and the scalar current,
 
 $$
-J^{\nu}_{a}=g\left(i\bar\psi\,\vec e_{\nu}\,T_{a}\,\psi\,\vec e_{\mathrm{spt}(\nu)}\right)
+J^{\nu}_{a}=g\left(i\bar{\tilde{Ξ}}\,\vec e_{\nu}\,T_{a}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\nu)}\right)
 +g\,\Bigl(H^{\dagger}T_{a}D^{\nu}H-(D^{\nu}H)^{\dagger}T_{a}H\Bigr),
 \qquad
-J^{\nu}_{Y}=g_{Y}\,\bar\psi\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}Y\psi
+J^{\nu}_{Y}=g_{Y}\,\bar{\tilde{Ξ}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}Y\tilde{Ξ}
 +g_{Y}\Bigl(H^{\dagger}YD^{\nu}H-(D^{\nu}H)^{\dagger}YH\Bigr).
 $$
 
@@ -52,7 +52,7 @@ The scalar current is the part the pure gauge theory does not have. It is the re
 The fermion sector is twelve species — six quarks and six leptons — in twenty-four fields once colour and chirality are counted. Each species obeys
 
 $$
-\boxed{\;(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-M_{f})\psi_{f}=0,\;}
+\boxed{\;(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-M_{f})\tilde{Ξ}_{f}=0,\;}
 $$
 
 where $D_{\mu}$ contains the gluon, the weak and the hypercharge connections in the representation of the field, and $M_{f}$ is the mass matrix produced by the Yukawa block. For a single species the matrix is the number $y_{f}v/\sqrt2$; for the quarks it is the matrix that the CKM rotation diagonalises, and for the leptons the matrix that the PMNS rotation diagonalises.
@@ -125,7 +125,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | $F_{\imath\jmath}$ | the curvature, $[D_{\imath},D_{\jmath}]$ |
 | $D_{\imath}$ | the covariant derivative, $\partial_{\imath}+i\kappa A_{\imath}$ |
 | $J_{\jmath}$ | the total current, fermion plus scalar |
-| $\psi_{f}$ | a fermion field of species $f$ |
+| $\tilde{Ξ}_{f}$ | a fermion field of species $f$ |
 | $M_{f}$ | the Yukawa mass matrix at the vacuum, $y_{f}v/\sqrt2$ |
 | $H$ | the Higgs doublet |
 | $V(H)$ | the scalar potential, $-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}$ |

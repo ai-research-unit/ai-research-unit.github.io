@@ -111,7 +111,7 @@ rows, and the thirtieth would be the one carrying $\Lambda$.
 not a cut's. The heaviest is the top's $5.65\times10^{-18}$; the lightest non-zero is the electron's $1.67\times10^{-23}$. The ratio
 is $3.4\times10^{5}$, and it is a fact about the roster.
 
-**The variation.** $\delta S/\delta\phi=0$ gives equations with masses in them and no $\Lambda$. A solution's
+**The variation.** $\delta S/\delta\xi=0$ gives equations with masses in them and no $\Lambda$. A solution's
 momentum $p$ is arbitrary, and the ratio $p/\Lambda$ cannot be formed because the denominator is not in the theory.
 
 **What the action refuses.** A matching. A matching compares one action's coefficients at one scale with another
