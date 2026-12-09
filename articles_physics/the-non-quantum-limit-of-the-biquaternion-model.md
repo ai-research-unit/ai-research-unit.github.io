@@ -67,7 +67,7 @@ The mass is not the quantum either. Setting $\nu_m=0$ gives $\nu_t^{\prime}=\nu_
 
 Two words, and they answer different questions. The limit says which equations survive as $\epsilon$ goes to zero. The approximation says how much of the discarded term is put back, and what the putting back costs.
 
-**The limit is a passage, not a truncation.** It acts on a family of solutions that share one phase and one amplitude, and it is formal, because the algebra puts no topology on its solution space and no sequence converges. What it delivers is a pair of equations, and both are exact statements about $S_{\tilde\Xi}$ and $A$.
+**The limit is a passage, not a truncation.** It acts on a family of solutions that share one phase and one amplitude, and it is formal, because the algebra puts no topology on its solution space and no sequence converges. What it delivers is a pair of equations, and both are exact statements about $S$ and $A$.
 
 The approximation is that passage stopped at a stated order. It keeps the terms up to a chosen order, drops the rest, and states two things the limit never needs: the order kept, and the region where the remainder stays below the stated size.
 
@@ -94,7 +94,7 @@ Three terms, and the criterion sizes them. In the momentum, the real part is the
 
 | term | size | who retains it |
 |---|---|---|
-| $\vec\nabla_\Phi S_{\tilde\Xi}$ | $1$ | the limit, and every order above it |
+| $\vec\nabla_\Phi S$ | $1$ | the limit, and every order above it |
 | $\frac{1}{2\pi}\,\vec\nabla_\Phi\ln A$ | $\epsilon$ | the first correction to the momentum |
 | $\frac{1}{4\pi^{2}}\,\Delta_\Phi A/A$ | $\epsilon^{2}$ | the exact rewriting; the limit drops it |
 
@@ -104,10 +104,10 @@ The order is a number the author states, and the error is what the number buys. 
 
 ## The Rule
 
-Write the state and apply the momentum. Take $\tilde{Ξ}=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$ with $A>0$ real and central, $S_{\tilde\Xi}$ real and central, and $\xi$ constant. The action carries the subscript of the field it belongs to, the spelling the companion limit article uses, so that the two articles of the pair write one symbol. Then
+Write the state and apply the momentum. Take $\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)$ with $A>0$ real and $S$ real, so that the gradient is $\vec\nabla_\Phi\Xi=(\vec\nabla_\Phi\ln A+i\vec\nabla_\Phi\theta_{\mathrm{phs}})\Xi$. With $\hbar=1/(2\pi)$ the momentum $\vec p=-i\hbar\vec\nabla_\Phi$ acts as
 
 $$
-\tilde p\,\tilde{Ξ}=\left(\vec\nabla_\Phi S_{\tilde\Xi}-i\,\frac{1}{2\pi}\vec\nabla_\Phi\ln A\right)\tilde{Ξ} .
+\vec p\,\Xi=\left(\vec\nabla_\Phi S-i\,\frac{1}{2\pi}\vec\nabla_\Phi\ln A\right)\Xi .
 $$
 
 The real part keeps its leading term and the imaginary part carries the first correction. The two ratios are
@@ -126,8 +126,8 @@ The rule is written for the scalar problem; the criterion does not depend on tha
 
 | | the $\beta$ limit | this limit |
 |---|---|---|
-| the object limited | the element $\tilde V_{\Phi}$ | the solution $\tilde{Ξ}$ |
-| the parts compared | $\gamma$ against $\gamma\vec v$ | $\vec\nabla_\Phi S_{\tilde\Xi}$ against $\frac{1}{2\pi}\vec\nabla_\Phi\ln A$ |
+| the object limited | the element $\tilde V_{\Phi}$ | the solution $\Xi$ |
+| the parts compared | $\gamma$ against $\gamma\vec v$ | $\vec\nabla_\Phi S$ against $\frac{1}{2\pi}\vec\nabla_\Phi\ln A$ |
 | the parameter | internal to the element | external to the algebra |
 | the dropped pieces | $\frac{3}{8}\beta^{4}$ temporal, $\frac{1}{2}\beta^{2}$ vector | order $\epsilon^{2}$ in the amplitude |
 | the error | a number, in closed form | an operator, with changing sign |
@@ -161,37 +161,43 @@ Four sectors, and the free Proca field is the one that refuses. The limit needs 
 
 ## The Classical Equations
 
-Start from the Schrödinger equation. In the corpus's biquaternionic form it is $i\,\frac{1}{2\pi}\,\partial_{h_t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$, which with $h_t'=t$ reads $i \frac{1}{2\pi}\,\partial_tΞ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$. Take the scalar case $H=\frac{\vec p^{\,2}}{2m}+V$, so that
+Start from the Schrödinger equation. In the corpus's form it is
 
 $$
-i \frac{1}{2\pi}\,\partial_tΞ_{\mathrm{wfn}}=-\frac{1}{8\pi^{2}m}\Delta_\PhiΞ_{\mathrm{wfn}}+VΞ_{\mathrm{wfn}} .
+i\,\partial_{r'_t}\Xi=\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi,\qquad \Delta_\Phi=\sum_{k\in\{x,y,z\}}\partial^2_{r_k},
 $$
 
-Substitute the amplitude and the phase, $\tilde{Ξ}=Ae^{i\theta_{\mathrm{phs}}}\xi$ with $A>0$ and $S_{\tilde\Xi}$ real. Two real equations follow, and neither is an approximation:
-
-Throughout, $\theta_{\mathrm{phs}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
+with the potential $V(\vec r)$ real, so that
 
 $$
-\partial_t S_{\tilde\Xi}+\frac{\lvert\vec\nabla_\Phi S_{\tilde\Xi}\rvert^{2}}{2m}+V-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi A}{A}=0 ,
+i\,\partial_t\Xi=-\frac{1}{4\pi m}\Delta_\Phi\Xi+2\pi V\Xi .
+$$
+
+Substitute the amplitude and the phase, $\Xi=Ae^{i\theta_{\mathrm{phs}}}$ with $A>0$ and $S$ real. Two real equations follow, and neither is an approximation:
+
+Throughout, $\theta_{\mathrm{phs}}:=2\pi S$ is the phase, a real angle: the polar form separates the amplitude $\lvert\Xi\rvert=A$ from the phase, so $S$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
+
+$$
+\partial_t S+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi A}{A}=0 ,
 \qquad
-\partial_t A^{2}+\vec\nabla_\Phi\cdot\left(\frac{A^{2}\vec\nabla_\Phi S_{\tilde\Xi}}{m}\right)=0 .
+\partial_t A^{2}+\vec\nabla_\Phi\cdot\left(\frac{A^{2}\vec\nabla_\Phi S}{m}\right)=0 .
 $$
 
 Drop the third term of the first. It is the quantum potential $Q$, and its size against the kinetic term is the criterion:
 
 $$
-\frac{\lvert Q\rvert}{\lvert\vec\nabla_\Phi S_{\tilde\Xi}\rvert^{2}/2m}=\frac{1}{(2\pi)^{2} p^{2}L^{2}}=\epsilon^{2} .
+\frac{\lvert Q\rvert}{\lvert\vec\nabla_\Phi S\rvert^{2}/2m}=\frac{1}{(2\pi)^{2} p^{2}L^{2}}=\epsilon^{2} .
 $$
 
 When it is small the phase equation is Hamilton–Jacobi and the continuity equation is untouched, because it never contained $Q$:
 
 $$
-\partial_t S_{\tilde\Xi}+\frac{\lvert\vec\nabla_\Phi S_{\tilde\Xi}\rvert^{2}}{2m}+V=0 ,
+\partial_t S+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V=0 ,
 \qquad
-\partial_t A^{2}+\vec\nabla_\Phi\cdot\left(\frac{A^{2}\vec\nabla_\Phi S_{\tilde\Xi}}{m}\right)=0 .
+\partial_t A^{2}+\vec\nabla_\Phi\cdot\left(\frac{A^{2}\vec\nabla_\Phi S}{m}\right)=0 .
 $$
 
-Read off the equations of motion. Put $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $\vec v=\vec p/m$. The gradient of the first equation gives
+Read off the equations of motion. Put $\vec p=\vec\nabla_\Phi S$ and $\vec v=\vec p/m$. The gradient of the first equation gives
 
 $$
 \partial_t\vec p+(\vec v\cdot\vec\nabla_\Phi)\vec p=-\vec\nabla_\Phi V ,
@@ -203,7 +209,7 @@ $$
 \frac{d\vec r}{dt}=\frac{\vec p}{m},\qquad \frac{d\vec p}{dt}=-\vec\nabla_\Phi V,\qquad m\frac{d^{2}\vec r}{dt^{2}}=-\vec\nabla_\Phi V .
 $$
 
-The force is the gradient of the same $V$ that stood in the Hamiltonian, and the energy is not a parameter of the limit: it is $E=-\partial_t S_{\tilde\Xi}$, read off the phase.
+The force is the gradient of the same $V$ that stood in the Hamiltonian, and the energy is not a parameter of the limit: it is $E=-\partial_t S$, read off the phase.
 
 Two qualifications, both structural. The continuity equation was never approximated, so the limit delivers a flow and its density rather than one trajectory; a trajectory is a single characteristic of that flow. And the derivation holds while $A$ stays finite. At a caustic $A$ diverges, $\epsilon$ is not small, and the ray picture ends.
 
@@ -230,7 +236,7 @@ It does not act on the algebra. No contraction is taken and no basis preferred. 
 **It does not commute with superposition.** Two plane waves of wave numbers $\nu_{\Phi}$ and $\nu_{\Phi}+\delta k$ are each semiclassical exactly. Their sum has envelope wave number $\delta k$, so parameter $\frac{1}{\delta k\,L}$, large when the waves are close. So
 
 $$
-\lim\left(\tilde{Ξ}_{1}+\tilde{Ξ}_{2}\right)\neq\lim\tilde{Ξ}_{1}+\lim\tilde{Ξ}_{2} ,
+\lim\left(\Xi_{1}+\Xi_{2}\right)\neq\lim\Xi_{1}+\lim\Xi_{2} ,
 $$
 
 and the difference is the interference term. Read against the count, that is the sharp statement: the second partition is removed for one ray and restored by the sum, so the removal belongs to the propagation and not to the description. The limit is not a map on the state space. It does not remove the phase; it drops the amplitude's second derivative, and it does not give a state: a ray and a density are not vectors of the module.
@@ -255,7 +261,7 @@ The non-quantum limit cannot truncate an element, because the algebra holds no a
 
 The limit and the approximation are two objects and one number. The limit is the formal passage, and it yields two equations with no error. The approximation is the passage stopped at a stated order, and it yields an error that is a function of position and a region where the error is small. The third term of the expansion, the quantum potential, is order $\epsilon^{2}$ against the kinetic term, so the limit drops it and the second-order approximation puts it back.
 
-What remains is one external number, $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$. When it is small the phase obeys Hamilton–Jacobi and the amplitude obeys transport, so $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$, $\vec v=\vec p/m$ and $m\ddot{\vec r}=-\vec\nabla_\Phi V$. The error is an operator that changes sign, so the limit acts on solutions: it does not commute with superposition, does not select a subalgebra and does not produce a state. Those three refusals are one, since it takes a wave to its rays and the second partition with it, and that is why it needs no new constant.
+What remains is one external number, $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$. When it is small the phase obeys Hamilton–Jacobi and the amplitude obeys transport, so $\vec p=\vec\nabla_\Phi S$, $\vec v=\vec p/m$ and $m\ddot{\vec r}=-\vec\nabla_\Phi V$. The error is an operator that changes sign, so the limit acts on solutions: it does not commute with superposition, does not select a subalgebra and does not produce a state. Those three refusals are one, since it takes a wave to its rays and the second partition with it, and that is why it needs no new constant.
 
 ## Summary of Notation
 
@@ -263,7 +269,7 @@ What remains is one external number, $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$. When 
 |---|---|
 | $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$ | The parameter of the limit; the only dimensionless combination the model offers |
 | $L$ | The length over which the amplitude varies; supplied by the problem |
-| $\tilde{Ξ}=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$ | The state in amplitude and phase; $A>0$ real and central, $S_{\tilde\Xi}$ the action of the state, real and central |
+| $\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)$ | The state in amplitude and phase; $A>0$ real and central, $S$ the action of the state, real and central |
 | $\rho=\frac{1}{4\pi^{2}\nu_{\Phi}^{2}}\left\lvert\frac{\Delta_\Phi A}{A}\right\rvert$ | The quantum potential over the kinetic energy; the error of the limit |
 | $N$ | The order kept by the approximation; the limit keeps order $0$ in the phase equation and all orders in the continuity equation |
 | $\epsilon^{N+1}$ | The size of the remainder the approximation drops |

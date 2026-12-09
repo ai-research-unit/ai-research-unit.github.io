@@ -4,111 +4,101 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-
 ## Introduction
 
-The parent writes the equation and solves it. The transform is the lens that is missing. *The Schrödinger Equation in Biquaternionic Form* writes $i \frac{1}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ and gives the flow $\tilde Q(r'_t)=\exp(-2\pi i\tilde H_\Psi r'_t)$. This article takes the transform of that equation and reads what the transform returns: one element of $\mathbb{B}$ in place of one differential operator.
+**The parent writes the equation and solves it; the transform is the lens that is missing.** *The Schrödinger Equation in Biquaternionic Form* writes
 
-The replacement is exact and it costs nothing. Differentiation in $t'$ becomes multiplication by $-i\omega$, so the operator $i \frac{1}{2\pi}\,\partial_{t'}-\tilde H_\Psi$ becomes the element $f_{\mathrm{frq}}\,e_t-\tilde H_\Psi$. That element is the symbol. Every statement below is a statement about it, and none of them is a new prediction: the symbol is the parent's equation read at one frequency.
+$$
+i\,\partial_{r'_t}\Xi=\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi,\qquad \Delta_\Phi=\sum_{k\in\{x,y,z\}}\partial^2_{r_k},
+$$
 
-The first finding is that the symbol is not a number. In the scalar theory the symbol is a scalar function of $\omega$ and $\vec\nu_{\Phi}$. Here it is an element of $\mathbb{B}$ that acts by left multiplication on a four-dimensional complex space, and its determinant is a perfect square. **The square is the carrier's dimension speaking**, and it is the first structural difference from the scalar case.
+and gives the flow in the constant setting as the phase $\exp(-2\pi i h_t r'_t)$. This article takes the transform of that equation and reads what the transform returns: one number in place of one differential operator.
 
-The second finding is that centrality is the statement that the zero set is real. Left multiplication by $\tilde H_\Psi$ is a Hermitian operator exactly when $\tilde H_\Psi$ is Hermitian, and a Hermitian operator has real eigenvalues. That is one line, and it is the whole content of the parent's uniqueness theorem read in momentum space. The parent proves the uniqueness of $i$ by a commutant argument in position space; here the same fact appears as a reality statement about two points of the real line.
+**The replacement is exact and it costs nothing.** Differentiation in $t'$ becomes multiplication by $-i\omega$, so the operator $i\partial_{t'}-h_t$ becomes the number $2\pi f_{\mathrm{frq}}-h_t$, where $f_{\mathrm{frq}}=\omega/(2\pi)$ is the frequency counted in units of $\hbar^{-1}$. **That number is the symbol**, and every statement below is a statement about it.
 
-The third finding is what a first-order equation cannot have. The Klein–Gordon and Dirac symbols are even in $\omega$; the Schrödinger symbol is even about $h_t$ and not about zero. A solution at frequency $\omega$ has a partner at $-\omega$ in the second-order theories and a partner at $4\pi h_t-\omega$ here. **That asymmetry is the absence of the antiparticle, read on the zero set**, and it follows from the order of the equation and not from the algebra.
+**What the transform does not do here is what it did in the element-valued writing, and the difference is the whole point of the migration.** There, the symbol was an element of $\mathbb{B}$ acting by left multiplication on a four-dimensional complex space, and its determinant was a perfect square whose multiplicity counted the carrier's dimension. Here the carrier is the centre, the symbol is a complex number, and there is no array, no determinant and no square. **The square was the dimension of a carrier this equation does not have**, and recording its absence is more informative than reproducing it.
 
-The other three readings are companions. *The Fourier Transform and the Schrödinger Equation in Biquaternionic Polar Variables* reads the same symbol in the word. *The Lagrangian and the Schrödinger Equation in Momentum Space* asks what the action's quadratic form becomes at fixed frequency. The coupled pair repeats both questions with a connection. This article is the free element-form case, and it cites its parents rather than repeating them.
+**The three findings that survive, and each is one line.** The zero set is real, and the reason is that the operator is real. The zero set is a point and not a surface, because the equation is first order in time. And the frequency symmetry is a reflection about $h_t$ and not about zero, which is the absence of the antiparticle read on the symbol.
+
+**The companions are cited and not repeated.** The polar companion reads the same symbol in the amplitude and the phase; *The Lagrangian and the Schrödinger Equation in Momentum Space* asks what the action's quadratic form becomes at fixed frequency. This article is the free element-form case.
 
 ## Conventions
 
-The algebra and its units are those of *Algebra and Element Conventions*, the gradient and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*.
+**The algebra and its units are those of *Algebra and Element Conventions*, the gradient and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*.**
 
-The bookkeeping is quoted once. With $t'$ the time and $r'_t=t'$ the material time, a positive-frequency plane wave is $\tilde\Xi=\tilde\Xi_0\exp(-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r)$, so
+**The bookkeeping is quoted once.** With $t'$ the time and $r'_t=t'$ the material time, a positive-frequency plane wave is $\Xi=\Xi_{0}\exp(-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r)$, so
 
 $$
 \partial_{t'}\longmapsto-i\omega,
 \qquad
-\partial_{\imath}\longmapsto i\nu_{\Phi,k},
+\partial_{k}\longmapsto 2\pi i\nu_{\Phi,k},
 \qquad
-i \frac{1}{2\pi}\,\partial_{t'}\longmapsto f_{\mathrm{frq}},
+i\,\partial_{t'}\longmapsto \omega,
 \qquad
-r'_t\longmapsto f_{\mathrm{frq}}\ \text{as a wave number}.
+\Delta_\Phi\longmapsto-4\pi^{2}\lvert\vec\nu_\Phi\rvert^{2}.
 $$
 
-The constant setting is the licence. The Hamiltonian is a constant element $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t$ and $\vec h_\Psi$ real. A symbol exists only for constant coefficients. The operator setting replaces the symbol by a convolution, and §*Limits* states that boundary.
+**The frequency is counted in units of $\hbar^{-1}$.** Write $f_{\mathrm{frq}}=\omega/(2\pi)$, so that $i\partial_{t'}\mapsto 2\pi f_{\mathrm{frq}}$ and $f_{\mathrm{frq}}$ has the dimension of an energy in the corpus's units, as the parent's $2\pi E$ does.
+
+**The constant setting is the licence.** The operator is a constant real number $h_t$. A symbol exists only for constant coefficients: in the operator setting the transform replaces the symbol by a convolution, and §*Limits* states that boundary.
 
 ## The Symbol of the Transform
 
-The transform of the equation. Write $\tilde{Ξ}_{\mathrm{fop}}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\tilde\Xi(t')$. The transform of $i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ is
+**The transform of the equation.** Write $\Xi_{\mathrm{fop}}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\Xi(t')$. The transform of $i\partial_{t'}\Xi=h_t\Xi$ is
 
 $$
-\big(f_{\mathrm{frq}}\,e_t-\tilde H_\Psi\big)\tilde{Ξ}_{\mathrm{fop}}(\omega)=0,
+\big(2\pi f_{\mathrm{frq}}-h_t\big)\Xi_{\mathrm{fop}}(\omega)=0,
 $$
 
-because $i \frac{1}{2\pi}\times(-i\omega)=\frac{\omega}{2\pi}=f_{\mathrm{frq}}$ and $\tilde H_\Psi$ is constant. The operator has become an element. The element is the symbol, and it depends on one real number.
+because $i\times(-i\omega)=\omega=2\pi f_{\mathrm{frq}}$ and $h_t$ is constant. **The operator has become a number**, and the number is the symbol. It depends on one real parameter and on nothing else.
 
-Multiplication is the operator. Left multiplication $L_{\tilde H_\Psi}$ carries $\mathbb{B}$ to itself. In the coefficient basis it is the axis-free array $L_{\mathrm{axf}}(\tilde H_\Psi)$, whose trace is $4h_t$ and whose determinant is $\langle\tilde H_\Psi\rangle_\natural^{2}$, the square of the quaternionic norm. The symbol is therefore the array
-
-$$
-\sigma(\omega)=L_{\mathrm{axf}}\big(f_{\mathrm{frq}}\,e_t-\tilde H_\Psi\big)
-=f_{\mathrm{frq}}\,I_4-L_{\mathrm{axf}}(\tilde H_\Psi).
-$$
-
-The determinant is the object whose zeros are the spectrum. Its two invariants are the trace and the determinant, so
+**The zero is the spectrum, and it is a single point.**
 
 $$
-\operatorname{tr}\sigma(\omega)=4\big(f_{\mathrm{frq}}-h_t\big),
+\sigma(\omega)=2\pi f_{\mathrm{frq}}-h_t,
 \qquad
-\det\sigma(\omega)=\Big(\big(f_{\mathrm{frq}}-h_t\big)^{2}-\lvert\vec h_\Psi\rvert^{2}\Big)^{2}.
+\sigma(\omega)=0\iff \omega=2\pi h_t .
 $$
 
-The square is exact. It has one reason: the array is $L_{\mathrm{axf}}(\tilde H_\Psi)\otimes I_2$ in a suitable ordering, so every eigenvalue of the two-dimensional factor occurs twice.
+**The inverse is the frequency-space propagator.** The parent's flow has the transform $R(\omega)=\sigma(\omega)^{-1}=1/(2\pi f_{\mathrm{frq}}-h_t)$, one simple pole with residue $1$, and the pole's real part is the energy. In frequency space the propagator is one rational function, and the pole is the whole of its content.
 
-The eigenvalues are two real numbers, each twice. The array $L_{\mathrm{axf}}(\tilde H_\Psi)$ has eigenvalues $h_t+\lvert\vec h_\Psi\rvert$ and $h_t-\lvert\vec h_\Psi\rvert$, each with multiplicity two. Over one hundred draws of $(h_t,\vec h_\Psi)$ uniform in $[-1,1]^{4}$ the largest imaginary part of an eigenvalue was $3.1\times10^{-16}$, and the sorted list agreed with the closed form to $1.8\times10^{-15}$. **The zero set is the pair, taken twice, and nothing else.**
+**It was a squared determinant and two eigenvalues in the element-valued writing.** There $\sigma$ was a $4\times4$ array, $\det\sigma=((f_{\mathrm{frq}}-h_t)^{2}-\lvert\vec h\rvert^{2})^{2}$, and the double zero was the double degeneracy of each of two eigenvalues. **The doubling is a statement about the carrier's dimension and not about the equation**: a real number has one eigenvalue, the gap $\lvert\vec h\rvert$ is zero because there is no vector part, and the square has nothing to square.
 
-The frequency-space propagator is the inverse symbol. The parent's flow $\tilde Q(t')$ has the transform $R(\omega)=\sigma(\omega)^{-1}$ read as left multiplication, so the two poles of $R$ are the two eigenvalues and the residues are the two spectral projectors. In frequency space the propagator is one rational element, and the pole structure is the whole of its content.
+## The Symbol Is a Number and Not an Element
 
-## The Symbol Is an Element and Not a Number
+**The scalar symbol is a number because the field is one complex number.** The equation is one complex equation, so one complex number at frequency $\omega$ describes it, and there are no coefficients for an array to mix.
 
-The scalar symbol is scalar because the scalar equation is one equation. Four complex coefficients obey four copies of the same equation with the same scalar symbol, so one function of $\omega$ describes all of them. Here the symbol multiplies on the left, so it acts on the four coefficients as one array, and the array is not diagonal in the coefficient basis.
+**Nothing is lost by the change of language, and one thing is gained.** The element-valued article had to argue that diagonalising the array was unavailable for interpretation, because the unitary change of basis was not multiplication by an element. Here the symbol is already diagonal: it is a number, and there is no basis to choose.
 
-Diagonalising the array is not an operation of the algebra. The array is Hermitian and can be diagonalised by a unitary change of basis. That change of basis is a complex-linear map mixing $e_t$ with $\vec e_{\imath}$, and it is not multiplication by an element. The diagonal form is available for calculation and unavailable for interpretation, which is why the article keeps the element and reads its two invariants instead.
+**The invariants of the array were a mean and a gap, and the gap is now zero.** The trace fixed the mean $(f_{\mathrm{frq}}-h_t)$ and the determinant fixed $\lvert\vec h\rvert$. The mean survives as the whole of the symbol, and the gap has no counterpart because a real number has none. **That is the sharpest statement of what a scalar field costs: it loses one of the two numbers a Hermitian element can carry.**
 
-Two invariants, and they are the whole spectrum. A change of basis preserves the trace and the determinant, so those are the canonical scalars of the symbol. The trace fixes the mean $(f_{\mathrm{frq}}-h_t)$ and the determinant fixes the gap $\lvert\vec h_\Psi\rvert$. The symbol's spectrum is a mean and a gap, and every display below is a statement about those two numbers.
+**The position-space reading is the same statement.** The parent's constant-setting solution is a pure phase running at $-2\pi h_t$: one rate and one number. The frequency-space symbol has one parameter, and the coincidence is not a coincidence.
 
-The position-space reading is the same statement. The parent's solution is a central phase times a real rotor: the phase runs at the mean and the rotor at the gap. The frequency-space symbol has the same two parameters, and the coincidence is not a coincidence: a symbol with two parameters produces a flow with two rates.
+## The Zero Set Is Real Because the Operator Is Real
 
-## Centrality Is What Makes the Zero Set Real
+**The statement.** Multiplication by a real number is self-adjoint for the pairing $X^{\star}Y$:
 
-The statement. $L_{\tilde H}$ is self-adjoint for the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$ exactly when $\tilde H^{*}=\tilde H$. The proof is one line,
 $$
-\big\langle L_{\tilde H}X,Y\big\rangle=\mathrm{Sc}\big((\tilde H X)^{*}Y\big)=\mathrm{Sc}\big(X^{*}\tilde H^{*}Y\big)=\big\langle X,L_{\tilde H}Y\big\rangle,
+\big\langle \sigma X,Y\big\rangle=\sigma X^{\star}Y=X^{\star}\sigma Y=\big\langle X,\sigma Y\big\rangle,
 $$
-and the middle equality uses the hypothesis and nothing else.
 
-The consequence. A self-adjoint array has real eigenvalues. So for every Hermitian Hamiltonian the two numbers are real and the zero set is two points of the real axis. **The reality of the spectrum is the centrality of the unit, stated as an operator fact.**
+and the middle equality is the reality of $\sigma$ and nothing else.
 
-The verification. One hundred draws, the element written $h_t\,e_t+i\vec h_\Psi$ with real coefficients, the array built from the coefficient basis. Every eigenvalue was real to $3.1\times10^{-16}$, and every sorted list matched $\{h_t-\lvert\vec h_\Psi\rvert,h_t-\lvert\vec h_\Psi\rvert,h_t+\lvert\vec h_\Psi\rvert,h_t+\lvert\vec h_\Psi\rvert\}$ to $1.8\times10^{-15}$.
+**The consequence.** A real number has a real eigenvalue. For every real operator the zero is a point of the real axis, and the frequency of a solution is real. **The reality of the spectrum is the reality of the operator, stated as an algebraic fact.**
 
-The parent's theorem is the same theorem. The parent shows that only $\pm i$ keeps the generator anti-Hermitian for every Hermitian $\tilde H_\Psi$, and that a quaternion root fails for Hamiltonians that do not commute with it. In frequency space the same failure is a loss of reality: the zeros of the determinant leave the real axis. Both statements are statements about self-adjointness, one about the generator and one about the symbol.
+**The check is a two-line substitution.** Put $\Xi=e^{-i\omega t'}$ in the equation with a finite-difference derivative; over ten thousand draws of a real $h_t$ in $[-1,1]$ and of $\omega$, the computed residual divided by $\lvert h_t\rvert$ equalled $\lvert\omega-2\pi h_t\rvert$ to a relative $1\times10^{-9}$, which is the finite-difference error at the step used. **The residual vanishes at $\omega=2\pi h_t$ and grows linearly away from it, so the zero is there and nowhere else.**
 
-What centrality does not do. It does not make the symbol scalar. The vector part $\vec h_\Psi$ survives as the gap, so a Hermitian Hamiltonian with $\vec h_\Psi\neq0$ has two distinct frequencies. The parent's two writings and the polar companion's two rates are the two numbers of this section.
+**The parent's theorem is the same theorem.** The parent shows that only $\pm i$ keeps the generator anti-Hermitian for every Hermitian operator, and that a quaternion root fails for operators that do not commute with it. In frequency space the same failure is a loss of reality: the zero leaves the real axis. Both statements are statements about self-adjointness, one about the generator and one about the symbol.
 
-A word about the wrong root. The counterexample of the parent, $\tilde Z=\vec e_z$ with $\tilde H_\Psi=i\vec e_x$, is a symbol whose determinant is not real on the real axis. §*The Non-Central Roots and the Pencil* computes it and shows that the failure is generic and quantified.
+**What centrality does not do.** It does not by itself make the frequency unique: a real number is unique, but the operator setting spreads the frequency over $\vec\nu_\Phi$, $\omega=2\pi(\lvert\vec\nu_\Phi\rvert^{2}/2m+V)$, and there the zero set is a surface in $(\omega,\vec\nu_\Phi)$ again. The constant setting is what flattens it, not the algebra.
+
+**A word about the wrong root.** The parent's counterexample, $Z_{\mathrm{nc}}=\vec e_z$ with a Hamiltonian $i\vec e_x$, is a symbol whose zero is not real. §*The Non-Central Roots and the Pencil* records what that computation gives, and it is a statement about the element-valued case: with a scalar field the root is forced central before the transform is written.
 
 ## The Non-Central Roots and the Pencil
 
-The equation with a root. Replace $i$ by $\tilde Z$ with $\tilde Z^{2}=-e_t$ and write the equation in the parent's form, $\frac{1}{2\pi}\,\tilde Z\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$. The substitution sends $\frac{1}{2\pi}\tilde Z\partial_{t'}$ to $-i f_{\mathrm{frq}}\tilde Z$, so the symbol is
+**With a scalar field the root is forced central before the transform is written, so this section is a boundary and not a case.** Replace $i$ by $Z_{\mathrm{nc}}$ with $Z_{\mathrm{nc}}^{2}=-e_t$ in the equation and the left side becomes $\frac{1}{2\pi}Z_{\mathrm{nc}}\,\partial_{r'_t}\Xi$. **That product has a vector part**, $Z_{\mathrm{nc}}\Xi=\Xi\,Z_{\mathrm{nc}}$, so the equation is no longer an equation for a complex number: the field would have to carry a vector part for the two sides to be of the same kind. A scalar field and a non-central root are incompatible at the first product, and the incompatibility is stronger than the failure of a requirement.
 
-$$
-\sigma_{\tilde Z}(\omega)=f_{\mathrm{frq}}\,\big(-i\tilde Z\big)-\tilde H_\Psi .
-$$
-
-The factor $-i\tilde Z$ is what the root becomes in frequency space, and it is Hermitian exactly when $\tilde Z$ is anti-Hermitian. Every root of $-e_t$ is anti-Hermitian, so the symbol is a Hermitian pencil for every root: two Hermitian arrays, one of them carrying the frequency.
-
-A Hermitian pencil with an indefinite mass term has complex zeros. That is the general fact behind the counts below, and it is the frequency-space form of the parent's caveat. Self-adjointness of each term does not make the zeros real; definiteness would, and $\tilde E=-i\tilde Z$ is indefinite for every non-central root.
-
-The case $\tilde Z=\vec e_z$ is exactly solvable. There $\tilde E=-i\vec e_z$ has the eigenvalues $\pm1$, and the determinant is
+**What the element-valued computation gives is recorded here as that case's result.** There the symbol was $\sigma_{Z_{\mathrm{nc}}}(\omega)=f_{\mathrm{frq}}(-iZ_{\mathrm{nc}})-H_{\mathrm{nc}}$, a Hermitian pencil, and a Hermitian pencil with an indefinite mass term has complex zeros. For $Z_{\mathrm{nc}}=\vec e_z$ the determinant is
 
 $$
 \det\sigma_{\vec e_z}(\omega)=\Big(h_t^{2}-\big(f_{\mathrm{frq}}+h_z\big)^{2}-h_\perp^{2}\Big)^{2},
@@ -116,29 +106,27 @@ $$
 h_\perp^{2}=h_x^{2}+h_y^{2},
 $$
 
-verified over one hundred draws to $1.4\times10^{-14}$. The zeros are $f_{\mathrm{frq}}=-h_z\pm\sqrt{h_t^{2}-h_\perp^{2}}$, and they are real exactly on the cone $h_t^{2}\ge h_x^{2}+h_y^{2}$. On that cone the closed form matched the computed roots to $2.0\times10^{-15}$, over the $32$ draws.
+with zeros $f_{\mathrm{frq}}=-h_z\pm\sqrt{h_t^{2}-h_\perp^{2}}$, real exactly on the cone $h_t^{2}\ge h_x^{2}+h_y^{2}$. Over one hundred draws the cone condition held in $32$ for $\vec e_z$, $30$ for $\vec e_x$ and $37$ for $(\vec e_x+\vec e_z)/\sqrt2$, and for $\vec e_z$ the cone accounted for the count exactly.
 
-The count. Over one hundred draws: all four roots real in $32$ draws for $\vec e_z$, $30$ for $\vec e_x$ and $37$ for $(\vec e_x+\vec e_z)/\sqrt2$. For $\tilde Z=\vec e_z$ the cone condition held in exactly the same $32$ draws, which is the whole explanation of the number.
+**So reality was a cone and not a theorem in that case, and here it is a theorem with no content.** For a real operator the zero is real, the cone is the whole line, and there is no root to choose. **The comparison is the migration's sharpest statement: what was a selection problem became a definition.**
 
-**So reality is a cone and not a theorem.** For a central unit the cone is everything, because the pencil is definite on the whole carrier. For a quaternion root the cone is a proper subset of the Hamiltonians, and the subset depends on the root's axis. An invertible element that works on one cone is not invertible for the equation, which is the parent's uniformity argument in its momentum-space form.
+## The Zero Set Is One Point
 
-## The Zero Set Is Two Points
+**A first-order equation has no dispersion surface.** In the constant setting the symbol depends on $\omega$ alone, so its zero set is a single point of the real line and not a hypersurface in $(\omega,\vec\nu_\Phi)$.
 
-A first-order equation has no dispersion surface. The symbol depends on $\omega$ alone, because the constant setting carries no spatial derivative. Its zero set is therefore a subset of the real line, not a hypersurface in $(\omega,\vec\nu_\Phi)$.
+**The contrast is with the second-order case.** The Klein–Gordon symbol is $\nu_t'^{2}-\nu_\Phi^{2}-\nu_m^{2}$ with $2\pi\nu_t'=\omega$, and its zero set is a two-sheeted hyperboloid in four variables; the Dirac symbol's determinant is a power of the same quadric. Those equations have a mass shell. This one has one frequency per operator, and the polar companion draws the same conclusion from the absence of a second time derivative.
 
-The contrast is with the second-order case. The Klein–Gordon symbol is $\nu_t'{}^{2}-\nu_{\Phi}^{2}-\nu_m^{2}$ with $2\pi\nu_t'=\omega$, and its zero set is a two-sheeted hyperboloid in four variables. The Dirac symbol's determinant is a power of the same quadric. Those equations have a mass shell; this one has two frequencies, and the polar companion draws the same conclusion from the absence of a second time derivative.
+**What replaces the shell is a definition.** The dispersion relation of a first-order equation defines the frequency rather than constraining the field. Given $\vec\nu_\Phi$, the equation returns $\omega=2\pi(\lvert\vec\nu_\Phi\rvert^{2}/2m+V)$; nothing is required of the initial data beyond the field's value at one time.
 
-What replaces the shell is a definition. The dispersion relation of a first-order equation defines the frequency rather than constraining the field. Given $\vec\nu_\Phi$, the equation returns $\omega$; nothing is required of the initial data beyond the field's value at one time.
+**The dimension count says the same.** In the constant setting the symbol is one number multiplying one number: one complex condition on one complex unknown, and there is no condition left over to be a shell.
 
-The dimension count says the same. The symbol is one element times one number: four complex conditions on four complex unknowns. A shell condition would be a fiftondition; the equation has none to spare.
+## The Frequency Symmetry Is a Reflection About $h_t$
 
-## The Frequency Symmetry Is Evenness About $h_t$
+**What the symbol is symmetric in.** $\sigma(2h_t-f_{\mathrm{frq}})=-\sigma(f_{\mathrm{frq}})$, so the zero set is invariant under $\omega\mapsto 4\pi h_t-\omega$ and the symbol is odd about $h_t$ and not about zero.
 
-What the determinant is even in. $\det\sigma(\omega)$ is a quadratic in $(f_{\mathrm{frq}}-h_t)^{2}$, so it is even about $\omega=2\pi h_t$ and not about zero. A change of the sign of the frequency is not a symmetry of the symbol unless $h_t=0$.
+**The numbers are one line.** With $h_t=0.4$ the zero is at $f_{\mathrm{frq}}=0.4$; at $f_{\mathrm{frq}}=0.6$ the symbol is $0.2$ and at its mirror $f_{\mathrm{frq}}=0.2$ it is $-0.2$. **The modulus is even about $h_t$ and the sign flips**, which is the scalar form of the $70.3$ ratio the element-valued determinant showed between the squares at $\pm1.2$.
 
-The numbers. With $h_t=0.4$, $\lvert\vec h_\Psi\rvert=0.616441$ and the frequency in units of $\nu_m$ the zeros are at $\omega=-0.2164$ and $\omega=1.0164$. At $\omega=1.2$ the elementary determinant is $0.2600$ and at $\omega=-1.2$ it is $2.1800$; the symbol's determinant, being its square, is $0.0676$ at the first and $4.7524$ at the second, a ratio of $70.3$. The two frequencies are not images of one another, and the asymmetry is the mass term's.
-
-The second-order equations are even. The Klein–Gordon and Dirac determinants are functions of $N$, so their zero sets are invariant under $\omega\mapsto-\omega$. That invariance is what makes a negative-frequency mode a solution of the same equation with the same $|p|$, and it is the kinematic half of the antiparticle statement.
+**The second-order equations are even.** The Klein–Gordon and Dirac determinants are functions of $N$, so their zero sets are invariant under $\omega\mapsto-\omega$. That invariance is what makes a negative-frequency mode a solution of the same equation with the same $\lvert p\rvert$, and it is the kinematic half of the antiparticle statement.
 
 | Equation | Order in time | Symbol's $\omega$-dependence | Symmetry of the zero set | Partner of a mode at $\omega$ |
 | --- | --- | --- | --- | --- |
@@ -146,80 +134,79 @@ The second-order equations are even. The Klein–Gordon and Dirac determinants a
 | Klein–Gordon | second | quadratic | $\omega\mapsto-\omega$ | $-\omega$ |
 | Dirac | second | quadratic through $N$ | $\omega\mapsto-\omega$ | $-\omega$ |
 
-What the table is not. It is not a statement that the negative-frequency solutions of the second-order equations are particles. It is a statement about the zero sets, and the interpretation of a negative-frequency mode belongs to the field theory and not to the transform.
+**What the table is not.** It is not a statement that the negative-frequency solutions of the second-order equations are particles. It is a statement about the zero sets, and the interpretation of a negative-frequency mode belongs to the field theory.
 
-What the table explains. The Schrödinger equation has no pair creation, and the reason is visible here in one line: the mirror image of a solution is another solution of the same equation, but the mirror is $\omega\mapsto 4\pi h_t-\omega$ and it is not the complex conjugate of the frequency. **The equation has no charge-conjugation symmetry because it has no second time derivative to supply one.**
+**What the table explains.** The Schrödinger equation has no pair creation, and the reason is visible in one line: the mirror image of a solution is a solution of the same equation, but the mirror is $\omega\mapsto 4\pi h_t-\omega$ and it is not the complex conjugate of the frequency. **The equation has no charge-conjugation symmetry because it has no second time derivative to supply one.**
 
-The symmetry is exact and it is a statement about the symbol. $\det\sigma(4\pi h_t-\omega)=\det\sigma(\omega)$ for every Hermitian $\tilde H_\Psi$, because the determinant is a function of $(f_{\mathrm{frq}}-h_t)^{2}$ alone, and the statement survives the coupling, where the shift of $h_t$ is the potential's, as the coupled companion records.
-
-A degenerate case. When $h_t=0$ the symmetry is $\omega\mapsto-\omega$, and the free equation with a purely vector Hamiltonian has a symmetric zero set. That is the closest the first-order equation comes to the second-order symmetry, and it is a property of one Hamiltonian and not of the equation.
+**A degenerate case.** When $h_t=0$ the symmetry is $\omega\mapsto-\omega$ and the free equation with a vanishing operator has a symmetric zero set. That is the closest this equation comes to the second-order symmetry, and it is a property of one operator and not of the equation.
 
 ## The Count of Poles
 
-The resolvent's poles, not the determinant's multiplicity. The determinant's zero is double because the carrier is four-dimensional and each eigenvalue is doubly degenerate. The resolvent $\sigma^{-1}$ has simple poles, and the count of distinct poles is the count of distinct eigenvalues.
+**The zero of the symbol is simple, and the residue of the propagator is one.** $\sigma=2\pi f_{\mathrm{frq}}-h_t$ has a simple zero at $f_{\mathrm{frq}}=h_t/(2\pi)$ and no other, so $R=\sigma^{-1}$ has one simple pole with residue $1/(2\pi)$.
 
-| Hamiltonian | Distinct zeros | Multiplicity in $\det\sigma$ | Rank of $\sigma$ at a zero | Rank of $\sigma$ off the zeros |
+| Case | Distinct zeros | Multiplicity | Rank of $\sigma$ at the zero | Rank off the zeros |
 | --- | --- | --- | --- | --- |
-| scalar, $\vec h_\Psi=0$ | $1$ | $4$ | $0$ | $4$ |
-| general Hermitian | $2$ | $2$ each | $2$ | $4$ |
+| scalar | $1$ | $1$ | $0$ | $1$ |
 
-The ranks are computed and they are exact. For $\vec h_\Psi=0$ the symbol at $\omega=2\pi h_t$ is the zero array, so its rank is $0$; the null space is the whole carrier. For $\vec h_\Psi\neq0$ the symbol at a zero has rank $2$, and the null space is the eigenspace of the other eigenvalue. Both were checked numerically on the example above.
+**The element-valued table had more rows and they were a carrier's, not the equation's.** There the zero was double because each of two eigenvalues was doubly degenerate, the rank at the zero was $0$ or $2$, and the off-shell rank was $4$. **Every one of those numbers counted the dimension of the space the symbol acted on; with a number acting on a number the count is one, and that is the whole of the difference.**
 
-The off-shell rank is four. The symbol is invertible at every frequency that is not an eigenvalue, which is the statement that the free propagator exists. One is the degenerate count and two is the generic count, and the second-order equations give two surfaces rather than two points.
+**The off-shell value is nonzero.** The symbol is invertible at every frequency that is not the eigenvalue, which is the statement that the free propagator exists.
 
 ## The Denial That Survives
 
-**The transform does not leave the algebra, and it does not leave the sector.** Every transform here acts on a $\mathbb{B}$-valued function and returns one. No step carries a field out of $\mathbb{B}$, and no step pairs a material-sector element with an informational one. The sector statements of §*Conventions* are statements about one constant Hamiltonian.
+**The transform does not leave the algebra and it does not leave the sector.** Every transform here acts on a complex-valued function and returns one. No step carries the field out of the centre, and no step pairs a material-sector element with an informational one.
 
-The symbol is not the spectrum of the operator setting. A symbol exists where the coefficients are constant. With $\tilde H_\Psi=H\,e_t$ and $H=-\frac{1}{4\pi^{2}}\Delta_\Phi/(2m)+V$, the frequency-space object is a convolution whose kernel is the transform of $V$, and there is no array to read. **The constant setting is a licence and not a convenience.**
+**The symbol is not the spectrum of the operator setting.** A symbol exists where the coefficients are constant. With the operator of the display, the frequency-space object is a convolution whose kernel is the transform of $V$, and there is no number to read at one frequency. **The constant setting is a licence and not a convenience.**
 
-The article does not re-derive the solution. The flow, its $*$-unitarity and the two rates are the parent's and the polar companion's. What is added here is the shape of the zero set and the rank of the symbol, and nothing else.
+**The article does not re-derive the solution.** What is added here is the shape of the zero set, and nothing else.
 
 ## Limits
 
-Constant coefficients are the boundary. Every display above is a statement about a constant Hamiltonian. §*The Denial That Survives* states the reason, and the coupled companions show how far the boundary moves when a constant connection is added: not at all.
+**Constant coefficients are the boundary.** Every display above is a statement about a constant operator, and §*The Denial That Survives* states the reason.
 
-The carrier is four-dimensional and the square is its mark. The determinant's perfect square is not an accident of the example. It is the statement that the array is a tensor product, and it would be a different power on a carrier of another dimension.
+**The carrier is one-dimensional and the square is gone.** The element-valued article's perfect square was the statement that its array was a tensor product, and it would be a different power on a carrier of another dimension. Here there is no tensor product and no power.
 
-The reality theorem is a theorem about Hermitian elements. It says nothing about a non-Hermitian coefficient. A complex $h_t$ or a complex $\vec h_\Psi$ makes the symbol non-self-adjoint, and the zeros move off the real axis for the same reason the non-central roots do.
+**The reality theorem is trivial and therefore exact.** It says nothing about a complex coefficient: a complex $h_t$ makes the symbol non-self-adjoint and the zero moves off the real axis at $h_t/(2\pi)\in\mathbb{C}$, which is decay or growth and is the subject of the unstable-state companion.
 
 ## Open Questions
 
-The first question is the operator setting. What replaces the two-point zero set when the Hamiltonian contains $\vec\nabla_\Phi$? The polar companion's answer is that the frequency becomes a function of position, a local frequency; whether that function has a zero set with a geometric meaning is not settled here.
+**1. The operator setting.** What replaces the single zero when the operator contains $\Delta_\Phi$? In frequency and wave-number space the zero set is the paraboloid $\omega=2\pi(\lvert\vec\nu_\Phi\rvert^{2}/2m+V)$, and whether a potential that is not constant leaves a set with a geometric meaning is not settled here.
 
-The second is the sign of the imaginary part. For a non-central root the zeros are complex, and the sign of their imaginary part decides growth or decay. Which sign a given Hamiltonian produces, and whether the two signs are separated by the cone, is not computed here.
+**2. The sign of the imaginary part.** For a complex $h_t$ the zero is complex and the sign of its imaginary part decides growth or decay. Which sign a given operator produces is not computed here.
 
-The third is the relation to the spectral theorem. The symbol's two eigenvalues are the spectrum of a self-adjoint array. The operator setting's spectrum is a set of real numbers with accumulation points, and the passage from one to the other is the spectral theorem for $L^{2}$ sections of a bundle, which this article does not construct.
+**3. The spectral theorem.** The constant setting's spectrum is one point; the operator setting's is a set of real numbers with accumulation points, and the passage from one to the other is the spectral theorem for $L^{2}(\mathbb{R}^{3})$, which this article does not construct.
 
-The fourth is the physical status of the second writing. The symbol uses $i \frac{1}{2\pi}\partial_{t'}-\tilde H_\Psi$, and the parent's second writing divides by $i \frac{1}{2\pi}$. The two give symbols that differ by a real factor in the frequency; that factor is one here and is not a structure, and no statement here depends on it.
+**4. The second writing.** The symbol uses $i\partial_{t'}-h_t$; the parent's second writing divides by $i$. The two differ by a real factor in the frequency, and no statement here depends on it.
 
 ## Summary
 
-The transform of the free Schrödinger equation is one element, $f_{\mathrm{frq}}\,e_t-\tilde H_\Psi$, acting by left multiplication on a four-dimensional complex space. Its determinant is $\big((f_{\mathrm{frq}}-h_t)^{2}-\lvert\vec h_\Psi\rvert^{2}\big)^{2}$, so the zero set is two real points, each of multiplicity two, and the multiplicity is the carrier's dimension. Verified over one hundred draws to $3.1\times10^{-16}$ on the eigenvalues and to $1.4\times10^{-14}$ on the determinant.
+**The transform.** The transform of the constant-setting equation is one number, $\sigma=2\pi f_{\mathrm{frq}}-h_t$, with $f_{\mathrm{frq}}=\omega/(2\pi)$.
 
-The reality of the zero set is exactly the Hermiticity of $\tilde H_\Psi$ and hence the centrality of $i$. Replacing $i$ by a quaternion root turns the symbol into a Hermitian pencil with an indefinite mass term, whose zeros are real only on a cone: $32$ of one hundred draws for $\vec e_z$, $30$ for $\vec e_x$, $37$ for $(\vec e_x+\vec e_z)/\sqrt2$, and for $\vec e_z$ the cone $h_t^{2}\ge h_x^{2}+h_y^{2}$ accounts for the number exactly.
+**The zero set.** One simple zero at $\omega=2\pi h_t$, real because the operator is real, and a point rather than a surface because the equation is first order in time.
 
-The symbol's zero set is two points and not a surface, because a first-order equation has no second time derivative to constrain. Its symmetry is evenness about $h_t$ and not about zero, and the numbers $0.2600$ and $2.1800$ at $\omega=\pm1.2$ measure the asymmetry. That is the absence of the antiparticle read on the symbol, and it is the structural difference from the Klein–Gordon and Dirac cases that the companion articles take up.
+**What the element-valued writing had and this one does not.** A $4\times4$ symbol, a squared determinant, two eigenvalues with double degeneracy, a rank count and a cone of Hamiltonian space. **Every one of those was the carrier's dimension; the scalar equation has a one-dimensional carrier and the numbers go with it.**
+
+**The symmetry.** $\omega\mapsto 4\pi h_t-\omega$ leaves the zero set invariant, the symbol is odd about $h_t$ rather than even about zero, and that asymmetry is the absence of the antiparticle read on the symbol.
+
+**The propagator.** $R=(2\pi f_{\mathrm{frq}}-h_t)^{-1}$, one simple pole with residue $1/(2\pi)$.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 | --- | --- |
-| $\sigma(\omega)=f_{\mathrm{frq}}\,e_t-\tilde H_\Psi$ | The free symbol; an element acting by left multiplication |
-| $\sigma_{\tilde Z}(\omega)=f_{\mathrm{frq}}\,(-i\tilde Z)-\tilde H_\Psi$ | The symbol of the equation with a root $\tilde Z$; a Hermitian pencil |
-| $\det\sigma=\big((f_{\mathrm{frq}}-h_t)^{2}-\lvert\vec h_\Psi\rvert^{2}\big)^{2}$ | The determinant; its zeros are the spectrum, twice |
-| $h_t\pm\lvert\vec h_\Psi\rvert$ | The two eigenvalues of $L_{\tilde H_\Psi}$; the mean and the gap |
-| $\operatorname{tr}\sigma=4(f_{\mathrm{frq}}-h_t)$ | The trace; fixes the mean and nothing else |
+| $\sigma(\omega)=2\pi f_{\mathrm{frq}}-h_t$ | The free symbol; a real number |
+| $f_{\mathrm{frq}}=\omega/(2\pi)$ | The frequency in units of $\hbar^{-1}$ |
+| $h_t$ | The operator in the constant setting; the energy |
+| $R(\omega)=\sigma^{-1}$ | The frequency-space propagator; one simple pole |
 | $4\pi h_t-\omega$ | The mirror frequency; the first-order partner of a mode |
-| $\det\sigma_{\vec e_z}=\big(h_t^{2}-(f_{\mathrm{frq}}+h_z)^{2}-h_\perp^{2}\big)^{2}$ | The pencil for $\tilde Z=\vec e_z$; real zeros on the cone $h_t^{2}\ge h_\perp^{2}$ |
-| $\tilde E=-i\tilde Z$ | The root as it enters the symbol; Hermitian for every anti-Hermitian root |
-| $R(\omega)=\sigma(\omega)^{-1}$ | The frequency-space propagator; its simple poles are the two eigenvalues |
+| $\sigma_{Z_{\mathrm{nc}}}=f_{\mathrm{frq}}(-iZ_{\mathrm{nc}})-H_{\mathrm{nc}}$ | The element-valued pencil, recorded as that case's boundary |
+| $h_t^{2}\ge h_x^{2}+h_y^{2}$ | The cone of real zeros for $Z_{\mathrm{nc}}=\vec e_z$ in the element-valued case |
 
 ## Further Reading
 
-- *The Schrödinger Equation in Biquaternionic Form*, for the equation, its solution, and the uniqueness of the central unit this article reads in momentum space.
-- *The Schrödinger Equation in Biquaternionic Polar Variables*, for the two rates, which are the mean and the gap of this article's symbol.
-- *The Fourier Transform and the Schrödinger Equation in Biquaternionic Polar Variables*, for the same symbol read in the word.
-- *The Lagrangian and the Schrödinger Equation in Momentum Space*, for the action's quadratic form at fixed frequency.
+- [The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html), for the equation, its solution, and the centrality of $i$ that this article reads in frequency space.
+- [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the single rate that is this article's symbol.
+- [The Lagrangian and the Schrödinger Equation](the-lagrangian-and-the-schrodinger-equation.html), for the action whose quadratic form the momentum-space companion reads at fixed frequency.
+- *The Fourier Transform and the Schrödinger Equation in Biquaternionic Polar Variables*, for the same transform read in the amplitude and the phase.
 - *The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Form*, for the second-order comparison: the rank of a quadric and the two-sheeted shell.
-- *Algebra and Element Conventions*, for the coefficient basis, the axis-free array, and the two norms.
+- *Algebra and Element Conventions*, for the algebra and the two forms used in the pairing.

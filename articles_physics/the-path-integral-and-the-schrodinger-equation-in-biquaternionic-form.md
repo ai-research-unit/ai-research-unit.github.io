@@ -4,72 +4,78 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-
 ## Introduction
 
-The path integral is the third formulation of the same quantum dynamics, and for a field it is a functional integral rather than a sum over trajectories. *The Lagrangian and the Schrödinger Equation* gives the action of the biquaternionic Schrödinger field. This article sums $\exp(2\pi iS)$ over field configurations, computes the generating functional, identifies the free two-point function with the propagator, and evaluates the two kernels that can be computed exactly: the free particle and the harmonic oscillator.
+**The path integral is the third formulation of the same quantum dynamics, and for a scalar field it is a functional integral over one complex number at each point.** *The Lagrangian and the Schrödinger Equation* gives the action of the biquaternionic Schrödinger field, and the field it varies is central: $\Xi$ is a complex number at each point, and the equation it obeys is
 
-The division of labour with the three companions is fixed at the start. *The Path Integral and the Schrödinger Equation in Biquaternionic Polar Variables* reads the same integral in the word and adds nothing to its value. *The Path Integral and the Coupled Schrödinger Equation in Biquaternionic Form* puts the electromagnetic connection into this integral, and its polar companion reads that. This article is the free element-form integral: the action, the measure, the determinant, the two-point function and the semiclassical form. No connection, no word.
+$$
+i\,\partial_{r'_t}\Xi=\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi,\qquad \Delta_\Phi=\sum_{k\in\{x,y,z\}}\partial^2_{r_k}.
+$$
 
-The action is first order in time, and that fixes the shape of the whole integral. Four consequences follow and each is developed below. The weight is linear in $\partial_{t'}$ and not quadratic, so the integral is not a Gaussian in the usual sense; it is the first-order integral whose value is an operator inverse rather than a fluctuation determinant. The determinant enters to the first power and not to the half power, and the power is a count of the time derivatives. The stationary field is fixed by the source and not by two boundary data, which is the opposite of the Klein–Gordon case. And the short-time product is finite at every slice, so the one object that can be built exactly — the single-particle kernel — is exact.
+This article sums $\exp(2\pi iS)$ over field configurations, computes the generating functional, identifies the free two-point function with the propagator, and evaluates the two kernels that can be computed exactly: the free particle and the harmonic oscillator.
 
-No new prediction, no new solution, no new particle. The functional integral is the standard one of a non-relativistic scalar field, written in the algebra's letters. What the algebra contributes is the centrality of the kernel, the scalar reduction of the integral on the state module, and the identity of the determinant's power with the order in time. Each is stated where it is used.
+**The division of labour with the companions is fixed at the start.** The polar companion reads the same integral in the amplitude and the phase and adds nothing to its value. *The Path Integral and the Coupled Schrödinger Equation in Biquaternionic Form* puts the electromagnetic connection into this integral. This article is the free integral: the action, the measure, the determinant, the two-point function and the semiclassical form. No connection and no polar chart.
 
-The two settings are kept apart. The parent distinguishes a constant-element setting, in which the Hamiltonian is a fixed element $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$, from an operator setting, in which it is $\tilde H_\Psi=H\,e_t$ with $H=-\frac{1}{4\pi^{2}}\Delta_\Phi/2m+V$. The integral below is written in both, but every closed-form kernel is a kernel of the operator setting, where the Hamiltonian is central, and no result is transferred from one setting to the other. The general constant element is treated once, in §*The Kernel and Its Centrality*, because its kernel is the central kernel times a rotor and that exception states the rule.
+**The action is first order in time, and that fixes the shape of the whole integral.** Four consequences follow and each is developed below. The weight is linear in $\partial_{r'_t}$ and not quadratic, so the integral is not a Gaussian in the usual sense; it is the first-order integral whose value is an operator inverse rather than a fluctuation determinant. The determinant enters to the first power and not to the half power, and the power is a count of the time derivatives. The stationary field is fixed by the source and not by two boundary data, which is the opposite of the Klein–Gordon case. And the short-time product is finite at every slice, so the one object that can be built exactly, the single-particle kernel, is exact.
 
-Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$. $\mathbb{B}_{C}=\mathrm{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the Hermitian and anti-Hermitian fixed subspaces. The asterisk is Hermitian conjugation, $\natural$ quaternion conjugation, $\mathrm{Sc}$ the coefficient of $e_t$, $2\,\mathrm{Sc}(\tilde Q)=2Q_t$. The variable is $r'_t=t'$, and $i \frac{1}{2\pi}\,\partial_{r'_t}=i \frac{1}{2\pi}\,\partial_{t'}$; $\nu_m=m$ is the mass wave number, the inverse of the mass length. The density is $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$, and the parent's $\rho=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2n$ is twice it. The step variables are lengths along $r'_t$, and $\mathrm{Lag}$ is the Lagrangian per unit $r'_t$, that is $L$.
+**No new prediction, no new solution, no new particle.** The functional integral is the standard one of a non-relativistic scalar field, and the corpus's letters make one thing visible that the standard notation hides: the power of the determinant is the order in time, and it is read off the action without an argument about measures.
+
+**The two settings are kept apart.** In the constant setting the operator is a fixed real number $h_t$; in the operator setting it is the parenthesis of the display. Every closed-form kernel below is a kernel of the operator setting, and no result is transferred from one setting to the other. The constant setting is treated once, in §*The Kernel and Its Centrality*, because its kernel is a pure phase.
+
+**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre, and the field is central, $\Xi=\Xi\,e_t$ with $\Xi$ a complex number. The asterisk is the complex conjugate on the centre, and $\mathrm{Sc}$ is the coefficient of $e_t$, so $\mathrm{Sc}(\Xi e_t)=\Xi$. The variable is $r'_t=t'$, and $\hbar=1/(2\pi)$. The density is $\rho=\lvert\Xi\rvert^{2}$, and the parent's $2\,\mathrm{Sc}(\Xi^{\star}\Xi)$ is this, the count of the eight real components having been the element-valued convention and not a factor. The step variables are lengths along $r'_t$, and $\mathrm{Lag}$ is the Lagrangian per unit $r'_t$.
 
 ## The Integral and Its Weight
 
-The action is the variational companion's, cited and not re-derived. In the operator setting it is
+**The action is the variational companion's, cited and not re-derived.** In the operator setting it is
 
 $$
-S[\tilde\Xi,\tilde\Xi^{*}]=\int dt'\,d^{3}x\;\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\tilde\Xi)^{*}(\partial_{\imath}\tilde\Xi)-V(\vec x)\,\tilde\Xi^{*}\tilde\Xi\Bigr],
+S[\Xi,\Xi^{\star}]=\int dr'_t\,d^{3}r\;\Bigl[\frac{i}{4\pi}\bigl(\Xi^{\star}\partial_{r'_t}\Xi-(\partial_{r'_t}\Xi^{\star})\Xi\bigr)-\frac{1}{8\pi^{2}m}\sum_{k\in\{x,y,z\}}(\partial_{r_k}\Xi)^{\star}(\partial_{r_k}\Xi)-V(\vec r)\,\Xi^{\star}\Xi\Bigr].
 $$
 
-and in the constant setting the two spatial terms collapse into $-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi$ with $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$. The antisymmetrised kinetic term is the point: $\partial_{t'}$ alone would give a complex density, and the half-difference of the two orderings is what makes the term Hermitian. That is the variational companion's first check, and it is what the exponent below inherits.
+**The antisymmetrised kinetic term is the point.** $\partial_{r'_t}$ alone would give a complex density, and the half-difference of the two orderings is what makes the term real: $\frac{i}{4\pi}(\Xi^{\star}\partial\Xi-(\partial\Xi^{\star})\Xi)=\frac{1}{2\pi}\mathrm{Im}(\Xi^{\star}\partial\Xi)$. That is the variational companion's first check, and it is what the exponent below inherits.
 
-The integral is over one element and its conjugate, point by point. Write
+**The integral is over one complex number and its conjugate, point by point.**
 
 $$
-Z=\int\mathcal{D}\tilde\Xi\,\mathcal{D}\tilde\Xi^{*}\;\exp\Bigl(2\pi iS[\tilde\Xi,\tilde\Xi^{*}]\Bigr),
+Z=\int\mathcal{D}\Xi\,\mathcal{D}\Xi^{\star}\;\exp\Bigl(2\pi iS[\Xi,\Xi^{\star}]\Bigr),
 $$
 
-with $\mathcal{D}\tilde\Xi\,\mathcal{D}\tilde\Xi^{*}$ the flat product over the eight real coordinates of the element at each point. The measure is flat in the coordinates and not in the word, which is the point the polar companion takes up; here it is the product of the eight real differentials at each point of spacetime.
+with $\mathcal{D}\Xi\,\mathcal{D}\Xi^{\star}$ the flat product over the two real coordinates of $\Xi$ at each point. **The measure is flat in the coordinates and not in the polar chart**, which is the point the polar companion takes up; here it is the product of two real differentials at each point of spacetime.
 
-The field is a commuting element, and here that costs nothing. The biquaternion $\tilde\Xi$ multiplies as an algebra element and its components commute as numbers, so the integral is a bosonic integral: no Grassmann variable, no Berezin rule, no sign from reordering. For the Dirac field the same fact is a limitation, because the standard Dirac field integral is fermionic and the commuting integral is a different object. For the Schrödinger field there is no such gap: the non-relativistic scalar field is a commuting field at the level of the single-particle theory, and the many-body statistics is imposed at second quantisation by the choice of the Fock space, not by the path integral. The distinction is recorded because the Dirac companion records the opposite, and the two articles should be read against one another.
+**The field is commuting, and here that costs nothing.** Complex numbers commute, so the integral is a bosonic integral: no Grassmann variable, no Berezin rule, no sign from reordering. For the Dirac field the same fact is a limitation, because the standard Dirac field integral is fermionic; for the Schrödinger field there is no gap, and the many-body statistics is imposed at second quantisation by the choice of Fock space and not by the path integral.
 
-The weight is a central phase of scale one. The integrand is $\exp(2\pi iS)$ and nothing else, so the weight of one configuration carries no scale and no rotor: its word is $r=1$, $\theta_{\mathrm{pha}}=2\pi S$, $\tilde U_{\Psi,\mathrm b}=e_t$, $\tilde u_{\mathrm r}=\pm e_t$. The whole of the amplitude is in the sum over configurations and not in any one of them, and the polar companion makes that its first finding.
+**The weight is a phase of modulus one.** The integrand is $\exp(2\pi iS)$ and nothing else, so no single configuration carries an amplitude: the whole of the amplitude is in the sum over configurations, and the polar companion makes that its first finding.
 
-The convergence factor is the centre's. The integral is oscillatory, and it is defined by the usual device: $V\to V-i\epsilon$, or the equivalent rotation of the contour, which gives $i \frac{1}{2\pi}\partial_{t'}\to i \frac{1}{2\pi}\partial_{t'}+i\epsilon$ in the operator. The factor is central, real and small, and it is the only place where the integral's definition uses something outside the action. Every closed form below is stated with the prescription understood and dropped from the display.
+**The convergence factor is real and central.** The integral is oscillatory and is defined by $V\to V-i\epsilon$, or the equivalent contour rotation, which gives $i\partial_{r'_t}\to i\partial_{r'_t}+i\epsilon$ in the operator. The factor is real, central and small, and it is the only place where the integral's definition uses something outside the action. Every closed form below is stated with the prescription understood and dropped from the display.
 
 ## Why the Integral Is Not a Gaussian
 
-**A Gaussian integral needs a symmetric bilinear, and this action is not one.** A Gaussian over a field pairs the field with itself, $\exp(i\pi\tilde\Xi^{*}M\tilde\Xi)$, and its value is a determinant to the half power. The Schrödinger action pairs the field with itself once but carries one time derivative, so its quadratic form is
+**A Gaussian integral needs a symmetric bilinear, and this action is not one.** Integrate the gradient term by parts and the action is a first-order quadratic form,
 
 $$
-S=\int dt'\,d^{3}x\;\tilde\Xi^{*}A\tilde\Xi,
+S=\frac{1}{2\pi}\int dr'_t\,d^{3}r\;\Xi^{\star}A\Xi,
 \qquad
-A=i \frac{1}{2\pi}\,\partial_{t'}-H,
+A=i\,\partial_{r'_t}-H,
+\qquad
+H=-\frac{1}{4\pi m}\Delta_\Phi+2\pi V,
 $$
 
-with $H=-\frac{1}{8\pi^{2}\nu_m}\Delta_\Phi+V$ central. The operator $A$ is first order in the time derivative and second order in the space derivatives, and it is self-adjoint for the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$ because the kinetic term was antisymmetrised. This is a first-order quadratic form, and the name for its integral is the first-order or Feynman-type integral, not the Gaussian.
+with $H$ real. The operator $A$ is first order in the time derivative and second order in the space derivatives, and it is self-adjoint for the pairing $\Xi^{\star}\Xi$ because the kinetic term was antisymmetrised. This is a first-order quadratic form, and the name for its integral is the first-order or Feynman-type integral, not the Gaussian.
 
-Its value is the inverse operator, and that is the exact statement. Completing the square in the field at fixed source gives the saddle $\tilde\Xi_{\mathrm{cl}}=-GJ$ and
+**Its value is the inverse operator, and that is the exact statement.** Completing the square in the field at fixed source gives the saddle $\Xi_{\mathrm{cl}}=-GJ$ and
 
 $$
-\boxed{\;Z[J]=\det(A)^{-1}\exp\Bigl(-2\pi i\int dt'\,d^{3}x\;J^{*}G\,J\Bigr),\qquad G=A^{-1}=\bigl(i \frac{1}{2\pi}\partial_{t'}-H+i\epsilon\bigr)^{-1},\;}
+\boxed{\;Z[J]=\det(A)^{-1}\exp\Bigl(-2\pi i\int dr'_t\,d^{3}r\;J^{\star}G\,J\Bigr),\qquad G=A^{-1}=\bigl(i\,\partial_{r'_t}-H+i\epsilon\bigr)^{-1},\;}
 $$
 
-with $J$ a complex source and the sign of the exponent fixed by the same $i\epsilon$ that defines $G$. The Gaussian's fluctuation factor is absent and its place is taken by the inverse operator: the integral does not produce $\det^{-1/2}$ times a kernel, it produces $\det^{-1}$ times the kernel itself.
+with $J$ a complex source and the sign of the exponent fixed by the same $i\epsilon$ that defines $G$. **The Gaussian's fluctuation factor is absent and its place is taken by the inverse operator**: the integral does not produce $\det^{-1/2}$ times a kernel, it produces $\det^{-1}$ times the kernel itself.
 
-The zero-dimensional case verifies the sign and the normalisation. Take one point, one real frequency $w>0$ and one source, and integrate $\exp[-\mathrm{Sc}(w\tilde\Xi^{*}\tilde\Xi+J^{*}\tilde\Xi+\tilde\Xi^{*}J)]$ over the two real coordinates of $\tilde\Xi$, which is the Euclidean rotation of the one-point integral above. The value is $\frac{\pi}{w}\exp(|J|^{2}/w)$, and a two-dimensional quadrature of the same integrand on a $1601^{2}$ grid reproduces it to a relative $8.0\times10^{-15}$. The exponent's sign, the determinant's power and the source's normalisation are all in that identity, and all three are checked.
+**The zero-dimensional case verifies the sign and the normalisation.** Take one point, one real frequency $w>0$ and one source, and integrate $\exp[-(w\Xi^{\star}\Xi+J^{\star}\Xi+\Xi^{\star}J)]$ over the two real coordinates of $\Xi$, which is the Euclidean rotation of the one-point integral above. The value is $\frac{\pi}{w}\exp(\lvert J\rvert^{2}/w)$, and a two-dimensional quadrature of the same integrand on a $1601^{2}$ grid reproduces it to a relative $6\times10^{-16}$.
 
-The Euclidean rotation turns it into a Gaussian without changing the order. With $t'\to-i\tau$, $A\to \frac{1}{2\pi}\partial_\tau-H$, which is positive for a confining $H$, and the integral is a genuine Gaussian of a first-order operator, $\det(\frac{1}{2\pi}\partial_\tau-H)^{-1}$. The Matsubara sum of the propagator is this determinant's logarithm, the free case being $\sum_{\omega_n}\ln(f_{\mathrm{frq},n}+\vec p^{2}/2m)$ with no fermionic shift, because the field is bosonic. The rotation is a computation device and it does not make the action second order: the operator stays first order in the rotated time too.
-
+**The Euclidean rotation turns it into a Gaussian without changing the order.** With $r'_t\to-i\tau$, $A\to\frac{1}{2\pi}\partial_\tau-H$, which is positive for a confining $H$, and the integral is a Gaussian of a first-order operator, $\det(\frac{1}{2\pi}\partial_\tau-H)^{-1}$. The Matsubara sum of the propagator is this determinant's logarithm, with no fermionic shift, because the field is bosonic. The rotation is a computation device and it does not make the action second order.
 ## The Power of the Determinant Counts the Order in Time
 
-**The exponent of the determinant is the number of time derivatives in the quadratic form, with the sign from the statistics.** The three theories of this corpus put the rule on display, and the comparison is worth one table.
+**The exponent of the determinant is the number of time derivatives in the quadratic form, with the sign from the statistics.** The three theories of this corpus put the rule on display.
 
 | Theory | Order in time | Statistics | Determinant |
 | --- | --- | --- | --- |
@@ -77,111 +83,104 @@ The Euclidean rotation turns it into a Gaussian without changing the order. With
 | Schrödinger | first | bosonic | $\det^{-1}$ |
 | Dirac | first | fermionic | $\det^{+1}$ |
 
-The magnitude counts the derivatives and the sign counts the statistics. A quadratic form with two time derivatives is bilinear twice, and the Gaussian over it gives the half power; one time derivative gives the first power; and a fermionic integral gives the inverse power of the bosonic integral of the same order, $\det$ instead of $\det^{-1}$, because the Berezin integral's sign is the opposite of the Fresnel integral's. The Schrödinger field sits between the other two: half the Klein–Gordon power, and the bosonic sign.
+**The magnitude counts the derivatives and the sign counts the statistics.** A quadratic form with two time derivatives is bilinear twice and the Gaussian over it gives the half power; one time derivative gives the first power; and a fermionic integral gives the inverse power of the bosonic integral of the same order, because the Berezin integral's sign is the opposite of the Fresnel integral's.
 
-The factor of two is the two real components. The Klein–Gordon half exponent is the statement that a complex field with two real components is counted twice, while the Schrödinger field's pair of real components is counted once because the first-order form already pairs them. This is the functional-integral shadow of the parent's remark that the Schrödinger field is the square root of the Klein–Gordon field, and it is the only place in the four articles of this set where that relation becomes a numerical coefficient.
+**The factor of two is the two real components.** The Klein–Gordon half exponent is the statement that a complex field with two real components is counted twice in the Gaussian, while the Schrödinger field's pair is counted once because the first-order form already pairs them. This is the functional-integral shadow of the parent's remark that the Schrödinger field is the square root of the Klein–Gordon field, and it is the only place in this set where that relation becomes a numerical coefficient.
 
-The vacuum energies of the two theories differ by the factor of two between $\frac{1}{4\pi}2\,\mathrm{Sc}\ln$ and $\frac{1}{2\pi}\,2\,\mathrm{Sc}\ln$, and the Casimir-type sums inherit it. Nothing below needs the statement, and it is recorded because it is the cheapest test of the rule and the easiest to get wrong.
+**The vacuum energies differ by the factor of two** between $\frac{1}{4\pi}\ln$ and $\frac{1}{2\pi}\ln$ per mode, and the Casimir-type sums inherit it. Nothing below needs the statement, and it is recorded because it is the cheapest test of the rule and the easiest to get wrong.
 
 ## The Measure
 
-**The field measure is formal in four dimensions, and the article says so once.** The product of the flat differentials at each point of a continuum does not exist as a countably additive object; the determinants above are formal, the momentum integrals need their prescriptions, and no non-perturbative statement is made. This is the same gap as in the Klein–Gordon companion, and the algebra does not repair it: the algebra supplies the coordinates of the element, not the topology of the space of configurations.
+**The field measure is formal in four dimensions, and the article says so once.** The product of flat differentials at each point of a continuum does not exist as a countably additive object; the determinants above are formal, the momentum integrals need their prescriptions, and no non-perturbative statement is made. This is the same gap as in the Klein–Gordon companion, and the algebra does not repair it: the algebra supplies the coordinates of the field, not the topology of the space of configurations.
 
-What is well defined is the short-time product. Cut the interval into $N$ steps of length $\varepsilon$ in $r'_t$, insert a resolution of the identity at each intermediate time, and take $N\to\infty$: the resulting object is the single-particle kernel, a limit of finite-dimensional Fresnel integrals, and it converges in the standard sense. The field measure is the shadow of that construction, and where the two differ the kernel is the one that carries the meaning.
+**What is well defined is the short-time product.** Cut the interval into $N$ steps of length $\varepsilon$ in $r'_t$, insert a resolution of the identity at each intermediate time, and take $N\to\infty$: the result is the single-particle kernel, a limit of finite-dimensional Fresnel integrals, and it converges in the standard sense. The field measure is the shadow of that construction, and where the two differ the kernel is the one that carries the meaning.
 
-The measure is flat in the coordinates of the element and not in the word. The eight real coordinates of $\tilde\Xi$ carry the flat measure; the eight parameters of the polar word carry it with a Jacobian. That is the whole content of the polar companion's section on the measure, and it is why the chart has to be discussed separately at all.
+**The measure is flat in the coordinates of the field and not in the polar chart.** The two real coordinates of $\Xi$ carry the flat measure; the two parameters $\varrho$ and $\theta_{\mathrm{pha}}$ carry it with a Jacobian. That is the whole content of the polar companion's section on the measure.
 
 ## The Kernel and Its Centrality
 
-**The single-particle kernel is the two-point function read in the position representation.** With $H$ central the operator $A$ is central, its inverse is central, and the two-point function is a complex scalar times $e_t$:
+**The single-particle kernel is the two-point function read in the position representation.** With $H$ real the operator $A$ is real, its inverse is real, and the two-point function is a complex number:
 
 $$
-G_{\mathrm{prop}}(\vec r_f,r'_{t,f};\vec r_i,r'_{t,i})=\langle \vec r_f|\,\tilde Q(r'_{t,f}-r'_{t,i})\,|\vec r_i\rangle=K\,e_t,
-\qquad
-\tilde Q(r'_t)=\exp\Bigl(-2\pi i\tilde H_\Psi r'_t\Bigr).
+G_{\mathrm{prop}}(\vec r_f,r'_{t,f};\vec r_i,r'_{t,i})=\langle \vec r_f|\,\exp\bigl(-i(r'_{t,f}-r'_{t,i})H\bigr)\,|\vec r_i\rangle=K .
 $$
 
-The kernel is central because the Hamiltonian is, and the reason is structural. A central element commutes with everything, so its exponential does too, and a central operator has central matrix elements. The content for the module is immediate: left multiplication by a central element is scalar multiplication, so the integral propagates the state module's factor unchanged and acts on the scalar envelope alone. Whatever orientation the initial module carries, it arrives at the final time unchanged.
+**The kernel is central because the operator is real, and here the reason is the shortest one.** A complex number is central in $\mathbb{B}$ by definition, so the kernel commutes with everything and the flow is multiplication by a number at each point. In the element-valued writing the same statement needed an argument about the Hamiltonian's being central and about the state module's factor being a spectator; with a scalar field there is no module factor and no argument.
 
-The general constant element is the exception that states the rule. For $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $\vec h_\Psi\neq0$ the evolution operator is not central: the polar companion reads it as
+**The constant setting is the case where the kernel is a pure phase.** For a fixed real $h_t$ the evolution operator is $e^{-i2\pi h_t r'_t}$, of modulus $1$, and the kernel is that number. The element-valued article's rotor, which rode along with a central scalar kernel, has no counterpart here: a field without a vector part is not turned.
 
-$$
-\tilde Q(t')=\exp\Bigl(-i2\pi h_t t'\Bigr)\Bigl(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi\Bigr),
-\qquad
-\theta=2\pi |\vec h_\Psi|t',
-$$
-
-a central phase times a real rotor. The kernel is then $K\,\tilde Q$ with $K$ the central scalar kernel: the rotor is position-independent and rides along, and the position integral is untouched. Centrality of the kernel is therefore exactly centrality of the Hamiltonian, no more and no less, and for the Dirac field neither holds.
-
-The free kernel, exactly. For $H=-\frac{1}{8\pi^{2}\nu_m}\Delta_\Phi$ the kernel is the free propagator,
+**The free kernel, exactly.** For $H=-\frac{1}{4\pi m}\Delta_\Phi$ the kernel is the free propagator,
 
 $$
-\boxed{\;K_0(\vec r,r'_t)=\Bigl(\frac{2\pi\nu_m}{2\pi i\,r'_t}\Bigr)^{3/2}\exp\Bigl(\frac{i\,2\pi\nu_m|\vec r|^{2}}{2\,r'_t}\Bigr),\qquad \vec r=\vec r_f-\vec r_i,\;}
+\boxed{\;K_0(\vec r,r'_t)=\Bigl(\frac{m}{i\,r'_t}\Bigr)^{3/2}\exp\Bigl(\frac{i\,\pi m\lvert\vec r\rvert^{2}}{r'_t}\Bigr),\qquad \vec r=\vec r_f-\vec r_i,\;}
 $$
 
-with the one-dimensional case the square root of the same expression with one power of the prefactor. Its composition law is exact, and a Euclidean quadrature of the composition of two factors on a $400001$-point grid reproduces the single factor to a relative $2.3\times10^{-12}$. The Maslov phases are the phases of the square root of the central $i$: the prefactor is $(2\pi i\,r'_t)^{-3/2}$ and the root is taken in the centre, where $i$ has two branches and the choice of branch is the choice of the kernel's overall phase.
+with the one-dimensional case the square root of the same expression. **Its composition law is exact and the check is one Fresnel integral**: the product of two free kernels integrates in closed form, $\int dr\,\exp\bigl(iA(r-r_{1})^{2}+iB(r-r_{2})^{2}\bigr)=\sqrt{\pi/(-i(A+B))}\,\exp\bigl(iAB(r_{1}-r_{2})^{2}/(A+B)\bigr)$ with $A=\pi m/t$ and $B=\pi m/s$, and the two prefactors combine to $(m/i(t+s))^{1/2}$ with no leftover phase, and a Euclidean quadrature of the composition on a $2\times10^{5}$-point grid reproduces the single factor to a relative $6\times10^{-14}$. The Maslov phases are the branches of that square root: $i$ has two in the centre, and the choice of branch is the choice of the kernel's overall phase.
 
-The oscillator kernel, exactly. For $H=-\frac{1}{8\pi^{2}\nu_m}\Delta_\Phi+\frac{m\omega^{2}}{2}|\vec r|^{2}$ the kernel is
-
-$$
-K_{\mathrm{osc}}=\Bigl(\frac{m\omega}{i\sin(\omega r'_t)}\Bigr)^{3/2}\exp\Bigl[\frac{i\,m\omega\pi}{\sin(\omega r'_t)}\bigl((|\vec r_f|^{2}+|\vec r_i|^{2})\cos(\omega r'_t)-2\vec r_f\cdot\vec r_i\bigr)\Bigr],
-$$
-
-with caustic poles where $\omega r'_t=n\pi$. Its composition was verified to a relative $3.3\times10^{-11}$ in the Euclidean chart, its free limit falls back on $K_0$ as $\omega\to0$, and after the rotation $r'_t\to-i\tau$ it becomes the Mehler kernel. Both kernels are central, and both are closed forms of one construction: the short-time kernel's Fresnel integral, iterated.
-
-The kernel reproduces the equation, and that is the equivalence of the two formulations. Expanding the free kernel at a step $\varepsilon$,
+**The oscillator kernel, exactly.** For $H=-\frac{1}{4\pi m}\Delta_\Phi+\frac{m\omega^{2}}{2}\lvert\vec r\rvert^{2}$ the kernel is the standard closed form
 
 $$
-\tilde\Xi(\vec r,r'_t+\varepsilon)=\tilde\Xi-i\varepsilon V\tilde\Xi+\frac{i\,\varepsilon}{4\pi\nu_m}\Delta_\Phi\tilde\Xi+O(\varepsilon^{2}),
+K_{\mathrm{osc}}=\Bigl(\frac{m\omega}{i\sin(\omega r'_t)}\Bigr)^{3/2}\exp\Bigl[\frac{i\,m\omega\pi}{\sin(\omega r'_t)}\bigl((\lvert\vec r_f\rvert^{2}+\lvert\vec r_i\rvert^{2})\cos(\omega r'_t)-2\vec r_f\cdot\vec r_i\bigr)\Bigr],
 $$
 
-which is the parent's equation rearranged, with the module factor untouched on both sides. The path integral and the state-vector equation are the same statement for a central Hamiltonian, and the equivalence is a statement about the scalar envelope alone.
+with caustic poles where $\omega r'_t=n\pi$. Its free limit falls back on $K_0$ as $\omega\to0$, and after the rotation $r'_t\to-i\tau$ it becomes the Mehler kernel.
 
+**The kernel reproduces the equation, and that is the equivalence of the two formulations.** Expanding the free kernel at a step $\varepsilon$,
+
+$$
+\Xi(\vec r,r'_t+\varepsilon)=\Xi-2\pi i\varepsilon\Bigl(V-\frac{1}{8\pi^{2}m}\Delta_\Phi\Bigr)\Xi+O(\varepsilon^{2}),
+$$
+
+which is the display rearranged, term by term. **The factor $2\pi$ is on the outside of both terms**, because the coupling in the action is the energy and the equation's parenthesis is $2\pi$ times it; a reader who puts the equation's operator into the action is wrong by $2\pi$ on every term.
 ## The Semiclassical Expansion
 
-**The saddle of the field integral is source-fixed and not boundary-fixed.** Varying the exponent in the field gives $A\tilde\Xi_{\mathrm{cl}}=-J$: the stationary field solves the equation with the source, on the whole of spacetime, and there is no pair of boundary data to impose. The Klein–Gordon companion's saddle is a boundary-value problem, and the difference is the order in time: a second-order equation needs two data, a first-order one needs one, and the source supplies it.
+**The saddle of the field integral is source-fixed and not boundary-fixed.** Varying the exponent in the field gives $A\Xi_{\mathrm{cl}}=-J$: the stationary field solves the equation with the source on the whole of spacetime, and there is no pair of boundary data to impose. The Klein–Gordon companion's saddle is a boundary-value problem, and the difference is the order in time.
 
-The single-particle saddle is the classical path. Reading the same integral in the position representation turns the source-fixed problem into a boundary-value one, and the stationary point of the action between two endpoints is the classical trajectory. Expanding about it leaves a quadratic fluctuation integral, and for a central Hamiltonian that integral is a Gaussian with the van Vleck determinant:
+**The single-particle saddle is the classical path.** Reading the same integral in the position representation turns the source-fixed problem into a boundary-value one, and the stationary point of the action between two endpoints is the classical trajectory. Expanding about it leaves a quadratic fluctuation integral, which is a Gaussian with the van Vleck determinant:
 
 $$
-K(\vec r_f,r'_{t,f};\vec r_i,r'_{t,i})\approx\Bigl(\frac{1}{i}\Bigr)^{3/2}\Bigl|\det\frac{\partial^{2}S_{\mathrm{cl}}}{\partial x_{i,\imath}\,\partial x_{f,l}}\Bigr|^{1/2}\exp\Bigl(2\pi iS_{\mathrm{cl}}\Bigr)=A_{\mathrm{wkb}}\exp\Bigl(2\pi iS_{\mathrm{cl}}\Bigr).
+K(\vec r_f,r'_{t,f};\vec r_i,r'_{t,i})\approx\Bigl(\frac{1}{i}\Bigr)^{3/2}\Bigl\lvert\det\frac{\partial^{2}S_{\mathrm{cl}}}{\partial x_{i,k}\,\partial x_{f,l}}\Bigr\rvert^{1/2}\exp\bigl(2\pi iS_{\mathrm{cl}}\bigr)=A_{\mathrm{wkb}}\exp\bigl(2\pi iS_{\mathrm{cl}}\bigr).
 $$
 
-The determinant is real and the prefactor is central, so the semiclassical kernel is central too. The action is a real scalar, the determinant is real, and $(i)^{-3/2}$ is central; the choice of branch is the Maslov phase, and it changes by $\pi/2$ per caustic crossed in three dimensions. The free kernel is exact at all times, and the oscillator kernel is exact away from its poles, which is why the two exact cases are the test of the semiclassical form rather than an illustration of it.
-
-The first-order structure survives the semiclassical limit. The determinant is the fluctuation of the field, of a first-order operator, and it enters the kernel's amplitude to the first power; the van Vleck form above is the position-space reading of that determinant, not a second object. The two statements agree because for a first-order operator $\det(A)^{-1}$ and the inverse's matrix elements carry the same information.
+**The determinant is real and the prefactor is a phase of modulus one.** The action is a real number, the determinant is real, and $i^{-3/2}$ has unit modulus; the choice of branch is the Maslov phase, and it changes by $\pi/2$ per caustic crossed in three dimensions. The free kernel is exact at all times and the oscillator kernel is exact away from its poles, which is why the two exact cases are the test of the semiclassical form rather than an illustration of it.
 
 ## What the Form Adds and What It Does Not Add
 
-Adds, first, the centrality of the kernel as a theorem rather than a convenience. The kernel is $K e_t$ because the Hamiltonian is central, the integral acts on the state module as scalar multiplication, and the module factor is a spectator. That is a statement the standard formalism can only make by choosing a representation.
+**Adds, first, the count of the determinant's power as a reading of the action.** The $\det^{-1/2}$ of Klein–Gordon, the $\det^{-1}$ of Schrödinger and the $\det^{+1}$ of Dirac are one rule read three times: the power is the number of time derivatives, and the sign is the statistics.
 
-Adds, second, the identification of the determinant's power with the order in time. The $\det^{-1/2}$ of Klein–Gordon, the $\det^{-1}$ of Schrödinger and the $\det^{+1}$ of Dirac are one rule read three times, and the rule is a count of time derivatives plus a sign from the statistics.
+**Adds, second, the location of the convergence factor.** The $i\epsilon$ is real, central and small, and it is the only object in the definition that is not in the action.
 
-Adds, third, the location of the convergence factor. The $i\epsilon$ is central, real and small, and it is the only object in the definition that is not in the action. In the algebra's terms the integral is defined by moving the contour in the centre, which is where the kernel's branch also lives.
+**Adds, third, the sharp statement of what centrality means for a scalar field: nothing, because a complex number is central already.** The element-valued article had to prove that the kernel commutes with a module; here the statement has no content, and recording that is the honest outcome of the migration.
 
-**Does not add a value, a prediction or a spectrum.** The integral is the standard one, its free and oscillator values are the standard kernels, and the semiclassical form is van Vleck's. The framework supplies the letters, the centrality and the count of derivatives, and it supplies no number that the standard formalism does not.
+**Does not add a value, a prediction or a spectrum.** The integral is the standard one, its free and oscillator values are the standard kernels, and the semiclassical form is van Vleck's.
 
-The continuum field measure is formal, and the algebra does not change that. The defence is the short-time product, which is well defined and which is where every number in this article comes from.
+**The continuum field measure is formal, and the algebra does not change that.** The defence is the short-time product, which is well defined and which is where every number in this article comes from.
 
 ## Open Questions
 
-1. Can the field measure be built from the algebra's own structure? The element's eight real coordinates carry a flat measure, and the centre carries a two-dimensional one. Whether the zero-divisor cone of $\mathbb{B}_{\Phi}$, which is the light cone of the material sector, supports a distinguished measure for the integral is open. The Schrödinger equation has no light cone of its own, so the question enters here only through the relativistic parent.
+**1. Can the field measure be built from the algebra's own structure?** The field is one complex number per point and the centre carries a two-dimensional real measure. Whether the relativistic parent's light cone supports a distinguished measure for this integral is open; this equation has no light cone of its own, so the question enters only through that parent.
 
-2. Does the first-order determinant admit a biquaternionic regulator? The determinant of $i \frac{1}{2\pi}\partial_{t'}-H$ is a formal object, and the algebra offers a natural cutoff in the finite number of coordinates of the element. Whether that number can be used as a regulator, rather than as a fact about each point, is not known.
+**2. Does the first-order determinant admit a biquaternionic regulator?** The determinant of $i\partial_{r'_t}-H$ is formal, and the algebra offers a cutoff in the finite number of coordinates of an element. Whether that number can serve as a regulator is not known.
 
-3. What is the second-quantised statement? The integral here is over a commuting field with no many-body content. The Fock-space structure and the choice of statistics belong to a second quantisation that the corpus has not written for the Schrödinger field, and the Dirac companion's limitation is the same gap seen from the other side.
+**3. What is the second-quantised statement?** The integral here is over a commuting field with no many-body content, and the Fock-space structure belongs to a second quantisation the corpus has not written for this field.
 
-4. Is there an obstruction to a non-central source? The source is taken central, so the saddle and the two-point function are central. A non-central source would couple to the module, and whether the integral remains defined is open.
+**4. Is there an obstruction to a complex source?** The source enters as $V$ does, as a real weight. A source with a phase would couple to the conjugate density, and whether the integral stays defined is open.
 
-5. Empirical content. Nothing in this reformulation distinguishes it from scalar non-relativistic quantum field theory.
+**5. Empirical content.** Nothing in this reformulation distinguishes it from scalar non-relativistic quantum field theory.
 
 ## Summary
 
-The Schrödinger field's functional integral is the sum of $\exp(2\pi iS)$ over the elements of $\mathbb{B}$, with the variational companion's first-order action. Because the action carries one time derivative the integral is not a Gaussian: its value is $\det(A)^{-1}\exp(-2\pi i\int J^{*}GJ)$ with $A=i \frac{1}{2\pi}\partial_{t'}-H$ and $G=A^{-1}$, so the determinant enters to the first power and the kernel is the inverse operator itself. The power counts the time derivatives and the sign counts the statistics, which places Schrödinger's $\det^{-1}$ between Klein–Gordon's $\det^{-1/2}$ and Dirac's $\det^{+1}$.
+**The integral.** $Z=\int\mathcal{D}\Xi\,\mathcal{D}\Xi^{\star}\exp(2\pi iS)$ with the variational companion's first-order action, over one complex number per point.
 
-The kernel is central whenever the Hamiltonian is, and only then: for the operator setting it is $K e_t$ and the integral acts on the state module as scalar multiplication; for a general constant element it is the central kernel times the parent's rotor. The free kernel is $K_0=(2\pi\nu_m/2\pi i r'_t)^{3/2}\exp(2\pi i\nu_m|\vec r|^{2}/2r'_t)$, exact, with its composition verified to $2.3\times10^{-12}$; the oscillator kernel is the standard closed form with caustics at $\omega r'_t=n\pi$, its composition verified to $3.3\times10^{-11}$. The semiclassical form is van Vleck's determinant times the phase of the classical action, central for the same reason as the exact kernel, with the Maslov phases read off the central square root of $i$.
+**The value.** Because the action carries one time derivative the integral is not a Gaussian: $Z[J]=\det(A)^{-1}\exp(-2\pi i\int J^{\star}GJ)$ with $A=i\partial_{r'_t}-H$ and $G=A^{-1}$, so the determinant enters to the first power and the kernel is the inverse operator itself.
 
-The saddle of the field integral is source-fixed rather than boundary-fixed, which is the first-order structure seen in the variation, and the single-particle kernel recovers the parent's equation in the infinitesimal step. The measure is formal and the short-time product is the well-defined object. Nothing here predicts anything the standard formalism does not.
+**The rule.** The power of the determinant counts the time derivatives and the sign counts the statistics, which places $\det^{-1}$ between $\det^{-1/2}$ and $\det^{+1}$.
+
+**The kernels.** $K_0=(m/(ir'_t))^{3/2}\exp(i\pi m\lvert\vec r\rvert^{2}/r'_t)$, exact, with the composition law verified in closed form by one Fresnel integral; the oscillator kernel in closed form with caustics at $\omega r'_t=n\pi$.
+
+**The semiclassical form.** Van Vleck's determinant times the phase of the classical action, with the Maslov phases read off the branches of the central square root of $i$.
+
+**The consistency check.** The short-time expansion reproduces the display with $2\pi i\varepsilon$ outside both terms, which is the one arithmetic relation between the action and the equation.
 
 ## Summary of Notation
 
@@ -190,26 +189,26 @@ The saddle of the field integral is source-fixed rather than boundary-fixed, whi
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | Biquaternion algebra |
 | $e_t=1,\ \vec e_{\imath}^{2}=-e_t$ | Quaternion units |
 | $i$ | Central scalar imaginary |
-| $\mathbb{B}_{C},\ \mathbb{B}_{\Psi},\ \mathbb{B}_{\Phi}$ | Centre, Hermitian sector, anti-Hermitian sector |
-| $\tilde\Xi$ | The Schrödinger field, one element of $\mathbb{B}$ |
-| $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$, $\rho=2n$ | Density, and the parent's normalisation |
-| $S[\tilde\Xi,\tilde\Xi^{*}]$ | The first-order action; $\mathrm{Lag}$ per unit $r'_t$ |
-| $A=i \frac{1}{2\pi}\partial_{t'}-H$ | The first-order quadratic form's operator |
+| $\Xi$ | The Schrödinger field, one complex number per point |
+| $\rho=\lvert\Xi\rvert^{2}$ | The density |
+| $S[\Xi,\Xi^{\star}]$ | The first-order action; $\mathrm{Lag}$ per unit $r'_t$ |
+| $A=i\partial_{r'_t}-H$ | The first-order quadratic form's operator |
+| $H=-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ | The energy operator |
 | $G=A^{-1}$ | The free two-point function; the propagator |
-| $Z[J]=\det(A)^{-1}\exp(-2\pi i\int J^{*}GJ)$ | Generating functional |
-| $K e_t$ | The position kernel; central when the Hamiltonian is |
-| $K_0=(2\pi\nu_m/2\pi i r'_t)^{3/2}\exp(2\pi i\nu_m\lvert\vec r\rvert^{2}/2r'_t)$ | Free kernel |
+| $Z[J]=\det(A)^{-1}\exp(-2\pi i\int J^{\star}GJ)$ | Generating functional |
+| $K$ | The position kernel |
+| $K_0=(m/ir'_t)^{3/2}\exp(i\pi m\lvert\vec r\rvert^{2}/r'_t)$ | Free kernel |
 | $K_{\mathrm{osc}}$ | Oscillator kernel; poles at $\omega r'_t=n\pi$ |
 | $A_{\mathrm{wkb}}$ | Van Vleck amplitude, $\lvert\det\partial^{2}S_{\mathrm{cl}}/\partial x_i\partial x_f\rvert^{1/2}$ |
 | $\det^{-1/2},\ \det^{-1},\ \det^{+1}$ | Klein–Gordon, Schrödinger, Dirac determinants |
-| $i\epsilon$ | The central convergence factor |
+| $i\epsilon$ | The convergence factor |
 
 ## Further Reading
 
-- *The Lagrangian and the Schrödinger Equation*, for the action integrated here and for its four reality checks.
-- *The Path Integral and the Schrödinger Equation in Biquaternionic Polar Variables*, for the same integral read in the word.
-- *The Path Integral and the Coupled Schrödinger Equation in Biquaternionic Form*, for the connection inside this integral.
+- [The Lagrangian and the Schrödinger Equation](the-lagrangian-and-the-schrodinger-equation.html), for the action integrated here and for its checks.
+- [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the same integral read in the amplitude and the phase.
 - *The Path Integral and the Klein–Gordon Equation in Biquaternionic Form*, for the second-order integral whose determinant is the half power of this one.
+- *The Path Integral and the Coupled Schrödinger Equation in Biquaternionic Form*, for the connection inside this integral.
 - *The Free Particle and Wave Packets in Biquaternionic Form*, for the free propagator and its packet algebra.
 - *The Unstable State and the Complex Energy Pole in Biquaternionic Form*, for the $i\epsilon$ and the pole's movement off the real axis.
 - R. P. Feynman, "Space-Time Approach to Non-Relativistic Quantum Mechanics," *Reviews of Modern Physics* **20** (1948) 367–387, for the sum over paths.
@@ -218,5 +217,3 @@ The saddle of the field integral is source-fixed rather than boundary-fixed, whi
 - H. Kleinert, *Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets* (World Scientific, 2009), for the oscillator and the Mehler kernel.
 - J. H. Van Vleck, "The Correspondence Principle in the Statistical Interpretation of Quantum Mechanics," *PNAS* **14** (1928) 178–188, for the fluctuation determinant.
 - L. D. Faddeev and A. A. Slavnov, *Gauge Fields: An Introduction to Quantum Theory* (Benjamin, 1980), for the first-order functional integral and its determinant.
-- M. Reed and B. Simon, *Methods of Modern Mathematical Physics I* (Academic Press, 1972), for the Trotter product.
-- P. Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for the algebra and its conjugations.
