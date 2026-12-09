@@ -345,10 +345,10 @@ E = \vec p\cdot\vec v - \mathrm{Lag} = \gamma m,
 $$</p>
 <p>and combining them into the four-momentum,</p>
 <p>$$
-\boxed{\ \tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\frac{E}{c}\,e_t + \vec p\ }
+\boxed{\ \tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\frac{E}{c}\,e_t + \vec p_\Phi\ }
 \qquad (\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)).
 $$</p>
-<p>The mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$ follows, since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-E^2+\vec p^{\,2}$ and $E^2=\vec p^{\,2}+m^2$. Translation invariance is thus the symmetry whose Noether charge is the four-momentum; the four-momentum is conserved for a free particle, $d\tilde{P}_{\Phi}/d\tau = 0$, because $\mathrm{Lag}$ has no explicit $\tilde{Q}$-dependence. As an independent check, a particle with the momentum in units of $m$ and the energy in units of $m$, $\vec p = (0.6,0,0)$ and $E = \sqrt{1.36}$ was boosted by the rotor $\tilde U = \cosh(\theta_{\mathrm{rpd}}/2) + i\sinh(\theta_{\mathrm{rpd}}/2)\vec e_x$ with $\theta_{\mathrm{rpd}} = 1.2$, the conjugation being $\tilde U\tilde P_{\Phi}\tilde U^{*}$: the result is $E' = 1.206$ and $p'_x = -0.674$, which are the component formulas $E'=\cosh\theta_{\mathrm{rpd}}\,E-\sinh\theta_{\mathrm{rpd}}\,p_x$ and $p'_x=\cosh\theta_{\mathrm{rpd}}\,p_x-\sinh\theta_{\mathrm{rpd}}\,E$, and the biquaternion norm is $-1$ in both frames, confirming that the Noether charge transforms as a four-vector.</p>
+<p>The mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$ follows, since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-E^2+\vec p_\Phi^{\,2}$ and $E^2=\vec p^{\,2}+m^2$. Translation invariance is thus the symmetry whose Noether charge is the four-momentum; the four-momentum is conserved for a free particle, $d\tilde{P}_{\Phi}/d\tau = 0$, because $\mathrm{Lag}$ has no explicit $\tilde{Q}$-dependence. As an independent check, a particle with the momentum in units of $m$ and the energy in units of $m$, $\vec p = (0.6,0,0)$ and $E = \sqrt{1.36}$ was boosted by the rotor $\tilde U = \cosh(\theta_{\mathrm{rpd}}/2) + i\sinh(\theta_{\mathrm{rpd}}/2)\vec e_x$ with $\theta_{\mathrm{rpd}} = 1.2$, the conjugation being $\tilde U\tilde P_{\Phi}\tilde U^{*}$: the result is $E' = 1.206$ and $p'_x = -0.674$, which are the component formulas $E'=\cosh\theta_{\mathrm{rpd}}\,E-\sinh\theta_{\mathrm{rpd}}\,p_x$ and $p'_x=\cosh\theta_{\mathrm{rpd}}\,p_x-\sinh\theta_{\mathrm{rpd}}\,E$, and the biquaternion norm is $-1$ in both frames, confirming that the Noether charge transforms as a four-vector.</p>
 <h3 id="the-conservation-law-for-a-system-stated-correctly">The Conservation Law for a System, Stated Correctly</h3>
 <p>For an isolated system of bodies $a$ the conserved object is the <strong>total</strong> four-momentum, and the correct statement is</p>
 <p>$$
@@ -445,7 +445,7 @@ $$</p>
 </tr>
 <tr>
 <td>result</td>
-<td>$\bigl|-\partial_0T_{0\jmath}+\sum_k\partial_kT_{k\jmath}\bigr|&lt;2\times10^{-6}$ for all four $\jmath$</td>
+<td>$\bigl\lvert-\partial_0T_{0\jmath}+\sum_k\partial_kT_{k\jmath}\bigr\rvert&lt;2\times10^{-6}$ for all four $\jmath$</td>
 </tr>
 <tr>
 <td>result</td>
@@ -587,8 +587,8 @@ $$</p>
 <p>The same phase acts on the Dirac field — on both chiral parts alike, which is why it survives the mass — whose dynamics is the chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$, equivalently the one equation on the algebra $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}=-mi\bar{\tilde{Ξ}}\vec e_z$. The vector current has the components $j_{\imath}=\mathrm{Sc}(\tilde{Ξ}^*e_{\imath}\tilde{Ξ}\,b_{\imath})$, with $b_t=e_t$ and $b_{\imath}=\vec e_z$, conserved at every $m$; the axial current carries the unit $\vec e_z$ inside the product and obeys $\sum_{\imath}\partial j_{5\imath}/\partial R_{\imath} = 2im\,\mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ}\vec e_y)$, vanishing only at $m=0$. The mass therefore breaks the axial rotation and not the phase.</p>
 <p>For a <strong>spacetime</strong> symmetry, translation invariance gives the four-momentum</p>
 <p>$$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\frac{E}{c}e_t + \vec p,
-\qquad E = \gamma m,\quad \vec p = \gamma m\vec v,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\frac{E}{c}e_t + \vec p_\Phi,
+\qquad E = \gamma m,\quad \vec p_\Phi = \gamma m\vec v,
 $$</p>
 <p>as the Noether charge, conserved for a free particle. The conservation law for a system is the vanishing of the <strong>coordinate</strong>-time derivative of the total, $d\tilde{P}_{\Phi,\mathrm{tot}}/dt' = c\,d\tilde{P}_{\Phi,\mathrm{tot}}/dr'_t = 0$; the parent's proper-time four-force cannot be summed across bodies, and the correct form is $\sum_a\tilde{\mathcal F}_{\mathrm{frc},a}/(c\gamma_a) = 0$, or the integrated $\sum_{\mathrm{in}}\tilde{P}_{\Phi} = \sum_{\mathrm{out}}\tilde{P}_{\Phi}$. A translation acts on a plane wave by the central unit-modulus phase $\exp(-i\theta_{\mathrm{pwp}})$, with $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec R_0-\omega r'_{t,0}/c$.</p>
 <p>The field translation current is the canonical energy–momentum, $-\partial T_{0\jmath}/\partial x_0+\sum_{\imath\in\{x,y,z\}}\partial T_{k\jmath}/\partial r_{\imath} = 0$ on shell in the real coordinates, with positive energy density $T_{00} = |\partial\xi_{\mathrm{scl}}/\partial r'_t|^2 + |\vec\nabla_\Phi\xi_{\mathrm{scl}}|^2 + 4\pi^{2}\nu_m^{2}\lvert\xi_{\mathrm{scl}}\rvert^2$. Rank two cannot be one biquaternion, so the framework packages it bilinearly; the Maxwell object $\tilde\Sigma_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*}$ is its time row, and $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}) = \frac{i}{c}\vec J\cdot\vec E$ is the energy law it carries. Lorentz invariance gives the angular-momentum bivector $\tilde L = \tfrac12\sum L_{\imath\jmath}\,e^{\natural}_{\imath} e_{\jmath}$, with the rank-three field current reduced to the rank-two particle bivector only when the spin term vanishes. The theorem is standard; the algebra supplies the home of each conserved object and the compact form of its divergence, and it supplies no conservation law the symmetries did not already give.</p>
@@ -654,7 +654,7 @@ $$</p>
 <td>Four-velocity, $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -c^2$</td>
 </tr>
 <tr>
-<td>$\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p$</td>
+<td>$\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p_\Phi$</td>
 <td>Four-momentum, Noether charge of translation; real energy and momentum, so in $\mathbb{B}_{\Phi}$</td>
 </tr>
 <tr>

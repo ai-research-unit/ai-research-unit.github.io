@@ -92,7 +92,7 @@ $$</p>
 <p>Let phase space be $\mathbb{R}^{2n}$ with canonical coordinates $(q_1,\dots,q_n)$ and conjugate momenta $(p_1,\dots,p_n)$. A classical <strong>observable</strong> is a smooth real function $f(q,p)$.</p>
 <p><strong>Definition.</strong> The <strong>Poisson bracket</strong> of two observables is</p>
 <p>$$
-\{f,g\} = \sum_{i=1}^{n}\left(\frac{\partial f}{\partial q_i}\frac{\partial g}{\partial p_i} - \frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q_i}\right).
+\{f,g\} = \sum_{\imath=1}^{n}\left(\frac{\partial f}{\partial q_i}\frac{\partial g}{\partial p_i} - \frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q_i}\right).
 $$</p>
 <p>Direct computation from the definition gives the three defining properties.</p>
 <ul>
@@ -262,7 +262,7 @@ The right side is the Weyl image of $4qp$, since $\operatorname{weyl}(4qp)=4\cdo
 $$
 f\star  g = \exp\!\left(\frac{i}{4\pi}\Lambda\right) fg,
 \qquad
-\Lambda[f,g] = \sum_{i}\left(\frac{\partial f}{\partial q_i}\frac{\partial g}{\partial p_i} - \frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q_i}\right),
+\Lambda[f,g] = \sum_{\imath}\left(\frac{\partial f}{\partial q_i}\frac{\partial g}{\partial p_i} - \frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q_i}\right),
 $$
 where $\Lambda$ is written as a bidifferential operator: it takes two functions and differentiates the first in one slot and the second in the other, so no mark of a side is needed — the arguments say which factor each derivative acts on. Equivalently, on a product with $\Lambda$ written between the two factors, $\Lambda$ carries the derivative of each slot with it, and the two slots are named by the arguments rather than by an arrow. The star product is associative and noncommutative, and to first order in $\frac{1}{2\pi}$ it is
 $$
@@ -299,9 +299,9 @@ L_{\mathrm{orb},z}\star  L_{\mathrm{orb},z} = \big(L_{\mathrm{orb},z}\big)^2 +\f
 $$
 The first-order term vanishes because $\{L_{\mathrm{orb},z},L_{\mathrm{orb},z}\}=0$. The series stops at the second order because each application of $\Lambda$ differentiates each slot once and a quadratic survives only two. The second-order coefficient is $-\frac{1}{32\pi^{2}}$, and $\Lambda^2(L_{\mathrm{orb},z},L_{\mathrm{orb},z})=4$, so the term is $-\frac{1}{8\pi^{2}}$. Summing the three components,
 $$
-\sum_i\big(\operatorname{weyl}(L_{\mathrm{orb},i})\big)^2 = \operatorname{weyl}(L^2) - \tfrac{3}{2}\frac{1}{4\pi^{2}},
+\sum_{\imath\big(\operatorname{weyl}(L_{\mathrm{orb},i})\big)^2 = \operatorname{weyl}(L^2) - \tfrac{3}{2}\frac{1}{4\pi^{2}},
 $$
-where the subtracted term is the constant $\tfrac32\frac{1}{4\pi^{2}}$ times the identity operator and $L^2=\sum_i(L_{\mathrm{orb},i})^2$. The sum of the three operator squares is therefore not the Weyl image of the classical $L^2$; it is that image shifted by $-\tfrac32\frac{1}{4\pi^{2}}$. No bracket sees the shift, because a constant has zero Poisson bracket with everything: $\{L^2-\tfrac32\frac{1}{4\pi^{2}},\cdot\}=\{L^2,\cdot\}$. The shift is invisible to the two exact checks above and to every other bracket, and it is visible only in the product of two images. That is the article's thesis in its smallest instance: on quadratic observables the bracket correspondence holds, and the product correspondence already fails. Groenewold's theorem excludes an exact bracket correspondence over all polynomials; this offset shows that even where the correspondence holds, the product does not follow the bracket.</p>
+where the subtracted term is the constant $\tfrac32\frac{1}{4\pi^{2}}$ times the identity operator and $L^2=\sum_{\imath(L_{\mathrm{orb},i})^2$. The sum of the three operator squares is therefore not the Weyl image of the classical $L^2$; it is that image shifted by $-\tfrac32\frac{1}{4\pi^{2}}$. No bracket sees the shift, because a constant has zero Poisson bracket with everything: $\{L^2-\tfrac32\frac{1}{4\pi^{2}},\cdot\}=\{L^2,\cdot\}$. The shift is invisible to the two exact checks above and to every other bracket, and it is visible only in the product of two images. That is the article's thesis in its smallest instance: on quadratic observables the bracket correspondence holds, and the product correspondence already fails. Groenewold's theorem excludes an exact bracket correspondence over all polynomials; this offset shows that even where the correspondence holds, the product does not follow the bracket.</p>
 <p><strong>What the deformation is and is not.</strong> The star product is an associative product on the same vector space of functions, deforming the pointwise product. The passage
 $$
 \text{commutative pointwise product} \;\longrightarrow\; \text{star product}
@@ -413,7 +413,7 @@ so that the sum over the three components lies $\tfrac32\frac{1}{4\pi^{2}}$ belo
 <td>Classical angular-momentum Poisson algebra</td>
 </tr>
 <tr>
-<td>$L^2=\sum_i(L_{\mathrm{orb},i})^2$</td>
+<td>$L^2=\sum_{\imath(L_{\mathrm{orb},i})^2$</td>
 <td>Squared orbital angular momentum</td>
 </tr>
 <tr>
@@ -421,7 +421,7 @@ so that the sum over the three components lies $\tfrac32\frac{1}{4\pi^{2}}$ belo
 <td>Star product (deformation of the pointwise product)</td>
 </tr>
 <tr>
-<td>$\Lambda[f,g]=\sum_i(\partial f/\partial q_i\,\partial g/\partial p_i-\partial f/\partial p_i\,\partial g/\partial q_i)$</td>
+<td>$\Lambda[f,g]=\sum_{\imath(\partial f/\partial q_i\,\partial g/\partial p_i-\partial f/\partial p_i\,\partial g/\partial q_i)$</td>
 <td>Bidifferential operator of the star product, applied slot by slot</td>
 </tr>
 <tr>

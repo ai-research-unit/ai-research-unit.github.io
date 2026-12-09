@@ -141,7 +141,7 @@ $$</p>
 $$</p>
 <p>which is the ordinary Lorentzian wave operator. The wave operator has the same form as in standard relativistic physics, but the imaginary time is now an algebraic feature of the framework, not a computational device.</p>
 <h2 id="the-kms-condition-in-the-biquaternion-framework">The KMS Condition in the Biquaternion Framework</h2>
-<h3 id="statement_1">Statement</h3>
+<h3 id="statement-in-the-biquaternion-framework">Statement in the Biquaternion Framework</h3>
 <p>Let $\tilde Q_1$ and $\tilde Q_2$ be elements of the biquaternion algebra $\mathbb{B}$ (interpreted as observables), and let $\omega_\beta$ be a thermal state on the algebra, i.e., a positive linear functional $\omega_\beta : \mathbb{B} \to \mathbb{C}$ with $\omega_\beta(e_t) = 1$. Define the thermal correlation function</p>
 <p>$$
 F_{\tilde Q_1\tilde Q_2}(t') = \omega_\beta\big(\tilde Q_1\, \alpha_{t'}(\tilde Q_2)\big),
@@ -179,9 +179,9 @@ $$</p>
 <p><strong>The standard route, quoted.</strong> The usual treatment continues the real time, $\tau = it'$ with $t' = -i\tau$: the material-time coefficient $i t'$ becomes the real $\tau$, the $i t'$ metric becomes the Euclidean metric, and the wave biquaternion is read on the real scalar axis, where its biquaternion norm is definite. This is correct, and it is what the literature does (<em>Interpretation of the Wick Rotation in the Biquaternion Universe</em>).</p>
 <p><strong>The alternative route, which needs no rotation.</strong> The imaginary direction is already in the material sector, so the thermal construction can stay there. The wave biquaternion is kept as the material element
 $$
-\tilde{P}_{\Phi,E} = i\omega_n e_t + \vec p \in \mathbb{B}_{\Phi} ,
+\tilde{P}_{\Phi,E} = i\omega_n e_t + \vec p_\Phi \in \mathbb{B}_{\Phi} ,
 $$
-and its positivity is carried by the <strong>Hermitian form</strong>, $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = \omega_n^2 + \vec p^2 = k_{\mathrm{eu}}^2 \ge 0$, a real scalar by construction; the biquaternion norm of the same element, $\langle\tilde{P}_{\Phi,E}\rangle_{\natural} = -\omega_n^2+\vec p^2$, is indefinite and cannot serve. The two routes agree by the identity $\langle i\omega_n e_t+\vec p,\,i\omega_n e_t+\vec p\rangle_{*} = \langle -\omega_n e_t+\vec p\rangle_{\natural}$, so they give the same propagator and the same frequencies; the alternative is developed in <em>The Matsubara Thermal Formalism in Biquaternionic Form</em>.</p>
+and its positivity is carried by the <strong>Hermitian form</strong>, $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = \omega_n^2 + \vec p_\Phi^2 = k_{\mathrm{eu}}^2 \ge 0$, a real scalar by construction; the biquaternion norm of the same element, $\langle\tilde{P}_{\Phi,E}\rangle_{\natural} = -\omega_n^2+\vec p_\Phi^2$, is indefinite and cannot serve. The two routes agree by the identity $\langle i\omega_n e_t+\vec p,\,i\omega_n e_t+\vec p\rangle_{*} = \langle -\omega_n e_t+\vec p\rangle_{\natural}$, so they give the same propagator and the same frequencies; the alternative is developed in <em>The Matsubara Thermal Formalism in Biquaternionic Form</em>.</p>
 <p><strong>Where the positivity comes from.</strong> The thermal correlator's positivity is not an extra assumption of the thermal theory: it is the central-root case of the Bochner theorem for the biquaternion transform. The kernel $\exp(i\theta_{\mathrm{mat}})$ is the exponential of the central root $\rho = i$, which is anti-self-adjoint, $\rho^{*}=-\rho$, and degenerate, and anti-self-adjointness is exactly the criterion under which the theorem holds — the central imaginary and the real roots being the roots for which the transform of a positive measure is positive definite, <em>The Bochner Theorem for the Biquaternion Transform: the Hermitian Form and the Root</em>.</p>
 <p>The angle is $\theta_{\mathrm{mat}}=\omega_n\tau$: the Matsubara frequency $\omega_n=2\pi n/\mathcal B$ is real and the interval $\tau$ is real, so the angle is real.</p>
 <h3 id="the-fermionic-case-and-the-structure-of-the-algebra">The Fermionic Case and the Structure of the Algebra</h3>
@@ -274,7 +274,7 @@ and its positivity is carried by the <strong>Hermitian form</strong>, $\langle\t
 | $\alpha_{t'}$ | Heisenberg evolution |
 | $F_{AB}(t')$ | Thermal correlation function (complex-valued) |
 | $F_{AB}(t' + i\beta) = F_{BA}(-t')$ | KMS condition |
-| $\tilde{P}_{\Phi,E} = i\omega_n e_t+\vec p \in \mathbb{B}_{\Phi}$ | Euclidean wave biquaternion of the material (no-rotation) route |
+| $\tilde{P}_{\Phi,E} = i\omega_n e_t+\vec p_\Phi \in \mathbb{B}_{\Phi}$ | Euclidean wave biquaternion of the material (no-rotation) route |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*} = \mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*}) = \sum_{\imath} Q_{1\imath}\overline{Q_{2\imath}}$ | Hermitian form; carries the thermal positivity without a rotation |
 | $H_{\mathrm{modular}}=-\log\rho$ | Modular Hamiltonian (Hermitian, in $\mathbb{B}_{\Psi}$) |
 | $\omega_n = 2\pi n/\beta$ | Bosonic Matsubara frequencies |

@@ -79,7 +79,7 @@
 <p>The model in which the collective coupling is cleanest is the <strong>Tavis–Cummings model</strong>: $N$ two-level systems (the spins) coupled with a common strength $g$ to a single bosonic mode. It is the $N$-atom generalisation of the Jaynes–Cummings model, and it exhibits the collective enhancement $g\sqrt{N}$ that underlies superradiance and the collective Rabi splitting. It is a driven multi-spin-1/2 system, and it is the subject of this article, in the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ of the read-list articles.</p>
 <p>The article establishes:</p>
 <ol>
-<li><strong>The collective spin.</strong> The operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{i=1}^N\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ on the $N$-spin space; the symmetric states are the Dicke states, and the collective coherent state is the highest-weight state of a rotor.</li>
+<li><strong>The collective spin.</strong> The operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath=1}^N\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ on the $N$-spin space; the symmetric states are the Dicke states, and the collective coherent state is the highest-weight state of a rotor.</li>
 <li><strong>The Tavis–Cummings Hamiltonian and its collective coupling.</strong> In the rotating-wave approximation the interaction is $g(a^\dagger \tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+})$, and in the single-excitation sector the collective coupling is $\frac{1}{2\pi}\,g\sqrt{N}$, giving the collective Rabi splitting $2\,\frac{1}{2\pi}\,g\sqrt{N}$. Both statements are verified below.</li>
 <li><strong>Spin squeezing.</strong> The Wineland parameter $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2/|\langle\vec S_{\mathrm{tot}}\rangle|^2$ defines the noise relative to the standard quantum limit; the one-axis twisting Hamiltonian $2\pi\xi\tilde S_{\Psi,\mathrm{tot},3}^2$ drives $\zeta_R^2$ below $1$. The exact diagonalisation in the Dicke basis gives $\zeta^2_{\min}$ decreasing with $N$, consistent with the standard $N^{-2/3}$ scaling.</li>
 <li><strong>The algebra's interpretation.</strong> The collective observables are elements of $\mathbb{B}_{\Psi}$, the mean spin and the covariance are readings of the Hermitian form, the squeezing ellipsoid is the image of the coherent-state noise ball under the non-uniform rotor that implements the twist — a shear, not a rigid rotation — and the Tavis–Cummings interaction is an $\mathbb{B}_{\Psi}$ coupling between the spin and the mode.</li>
@@ -98,7 +98,7 @@
 $$</p>
 <p>with $[\tilde{S}_{\Psi,\alpha}^{(i)},\tilde{S}_{\Psi,\beta}^{(j)}] =i\,\frac{1}{2\pi}\,\delta_{ij}\,\epsilon_{\alpha\beta\gamma}\,\tilde{S}_{\Psi,\gamma(i)}$. The <strong>collective spin</strong> is the sum over the particles,</p>
 <p>$$
-\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{i=1}^N \tilde{S}_{\Psi,\alpha}^{(i)},
+\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath=1}^N \tilde{S}_{\Psi,\alpha}^{(i)},
 $$</p>
 <p>so that $\tilde S_{\Psi,\mathrm{tot},\alpha}$ is again an element of $\mathbb{B}_{\Psi}$ and the collective algebra is the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The raising and lowering combinations $\tilde S_{\Psi,\mathrm{tot},\pm} = \tilde S_{\Psi,\mathrm{tot},1}\pm i\tilde S_{\Psi,\mathrm{tot},2}$ shift the collective magnetic quantum number by $\pm1$. These are the standard collective operators of the Dicke model; the representation theory of the resulting total angular momentum $s_{\mathrm{tot}} = N/2$ is treated in the companion article <em>Angular Momentum and Spin in Biquaternionic Form</em>, and here the emphasis is on the spin-1/2 constituents and their collective noise.</p>
 <h3 id="the-dicke-states">The Dicke States</h3>
@@ -264,7 +264,7 @@ $$</p>
 </li>
 </ol>
 <h2 id="summary">Summary</h2>
-<p>For $N$ spin-1/2 particles the collective operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_i\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ obeying the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The symmetric states are the Dicke states $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, and the collective coherent state is the product of $N$ identical coherent states with mean spin $\frac{N}{4\pi}\vec u$ and transverse variance $\frac{N}{16\pi^{2}}$ — the standard quantum limit.</p>
+<p>For $N$ spin-1/2 particles the collective operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ obeying the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The symmetric states are the Dicke states $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, and the collective coherent state is the product of $N$ identical coherent states with mean spin $\frac{N}{4\pi}\vec u$ and transverse variance $\frac{N}{16\pi^{2}}$ — the standard quantum limit.</p>
 <p>The <strong>Tavis–Cummings model</strong>,</p>
 <p>$$
 \tilde H_\Psi =f_{\mathrm{frq}}\,a^{\dagger}\,a+ \omega_a\,\tilde S_{\Psi,\mathrm{tot},3} + g\left(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+}\right),
@@ -314,7 +314,7 @@ $$</p>
 <td>Spin operator of particle $i$</td>
 </tr>
 <tr>
-<td>$\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_i\tilde{S}_{\Psi,\alpha}^{(i)}$</td>
+<td>$\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath\tilde{S}_{\Psi,\alpha}^{(i)}$</td>
 <td>Collective spin</td>
 </tr>
 <tr>
@@ -322,7 +322,7 @@ $$</p>
 <td>Collective raising/lowering operators</td>
 </tr>
 <tr>
-<td>$|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, $s_{\mathrm{tot}} = N/2$</td>
+<td>$\lverts_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, $s_{\mathrm{tot}} = N/2$</td>
 <td>Dicke states</td>
 </tr>
 <tr>
@@ -350,7 +350,7 @@ $$</p>
 <td>Collective Rabi splitting</td>
 </tr>
 <tr>
-<td>$\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2_{\min}/|\langle\vec S_{\mathrm{tot}}\rangle|^2$</td>
+<td>$\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2_{\min}/\lvert\langle\vec S_{\mathrm{tot}}\rangle\rvert^2$</td>
 <td>Wineland squeezing parameter</td>
 </tr>
 <tr>

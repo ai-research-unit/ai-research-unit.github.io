@@ -125,7 +125,7 @@ $$</p>
 <h3 id="the-material-ledger">The Material Ledger</h3>
 <p>The material sector carries energy and momentum. Its four-vector is</p>
 <p>$$
-\tilde{P}_{\Phi} = iE\,e_t + \vec p, \qquad \vec p = p_1\vec e_x + p_2\vec e_y + p_3\vec e_z ,
+\tilde{P}_{\Phi} = iE\,e_t + \vec p_\Phi, \qquad \vec p_\Phi = p_1\vec e_x + p_2\vec e_y + p_3\vec e_z ,
 $$</p>
 <p>an element of $\mathbb{B}_{\Phi}$: an imaginary scalar component $iE$ and a real vector component. The energy is the timelike component, $E = -i\,\mathrm{Sc}(\tilde{P}_{\Phi})$, and heat is a change of it. The material ledger of a thermodynamic process is the energy account</p>
 <p>$$
@@ -254,7 +254,7 @@ $$</p>
 <p><strong>Imported from standard thermodynamics.</strong> Landauer's principle and its derivation from the second law; the tightness of the bound and the refinements for correlated memories; the Clausius relation and the ideal-gas isothermal work; and the ideal-gas equation of state. These are copied from the standard literature.</p>
 <p><strong>Not supplied.</strong> The framework does not produce the value $T\log2$, does not select a physical implementation of erasure, and does not derive the temperature of the environment. It predicts no departure from the standard Landauer accounting; it reorganises that accounting into the two sectors of the algebra.</p>
 <h2 id="summary">Summary</h2>
-<p>The informational and material sectors of the framework are the two ledgers of Landauer's principle. A classical bit is a state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},1}(\vec u) + p_-\tilde\Pi_{\mathrm{id},2}(\vec u)$ of the informational sector, with entropy $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = h(|p_+ - p_-|)$ equal to the Shannon entropy of its pointer distribution. Energy and heat are carried by the material sector as the four-vector $\tilde{P}_{\Phi} = iEe_t + \vec p$.</p>
+<p>The informational and material sectors of the framework are the two ledgers of Landauer's principle. A classical bit is a state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},1}(\vec u) + p_-\tilde\Pi_{\mathrm{id},2}(\vec u)$ of the informational sector, with entropy $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = h(|p_+ - p_-|)$ equal to the Shannon entropy of its pointer distribution. Energy and heat are carried by the material sector as the four-vector $\tilde{P}_{\Phi} = iEe_t + \vec p_\Phi$.</p>
 <p><strong>Erasure</strong> is the reset $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id},1}(\vec u)$, a rank-two completely positive trace-preserving map and the extreme case of the irreversible class. Its entropy debit is</p>
 <p>$$
 \delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi}) \qquad (\text{a full bit: } -\log 2),
@@ -315,7 +315,7 @@ $$</p>
 <td>Sector exchange of the quadratic form</td>
 </tr>
 <tr>
-<td>$\mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = h(|\vec s_{\Psi}|)$</td>
+<td>$\mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = h(\lvert\vec s_{\Psi}\rvert)$</td>
 <td>Entropy functional (nats)</td>
 </tr>
 <tr>
@@ -335,7 +335,7 @@ $$</p>
 <td>Entropy debit of erasure</td>
 </tr>
 <tr>
-<td>$\tilde{P}_{\Phi} = iEe_t + \vec p$</td>
+<td>$\tilde{P}_{\Phi} = iEe_t + \vec p_\Phi$</td>
 <td>Material four-momentum (energy-momentum)</td>
 </tr>
 <tr>
