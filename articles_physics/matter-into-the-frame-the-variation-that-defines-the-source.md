@@ -152,7 +152,7 @@ Two independent frames were used, both non-diagonal and both away from the flat 
 
 | quantity | case one | case two |
 | --- | --- | --- |
-| relative error of $\delta S/\delta E_{\imath a}=\sqrt{|g|}\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ | $1.1\times10^{-10}$ | $8.2\times10^{-11}$ |
+| relative error of $\delta S/\delta E_{\imath a}=\sqrt{\lvertg\rvert}\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ | $1.1\times10^{-10}$ | $8.2\times10^{-11}$ |
 | relative error of the inversion back to $\Theta$ | $1.2\times10^{-10}$ | $6.9\times10^{-11}$ |
 | largest antisymmetric entry of $\Theta$ | $1.4\times10^{-17}$ | $0$ |
 | norm of the traceless part, as a fraction of $\|\Theta\|$ | $1.22$ | $0.70$ |
@@ -258,9 +258,9 @@ The half that is absent is the other term of the stationary condition: a functio
 | $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ | the interval's array |
 | $G_{\imath\jmath}$ | matrix inverse of $g_{\imath\jmath}$ |
 | $\tilde F_{\Phi,\imath}=G_{\imath\jmath}\tilde E_{\Phi,\jmath}$ | dual frame |
-| $\sqrt{|g|}$ | volume density |
+| $\sqrt{\lvertg\rvert}$ | volume density |
 | $\mathcal L$ | matter Lagrangian density before the volume factor |
-| $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$ | the source, equal to $2\delta S_{\mathrm{matter}}/(\sqrt{|g|}\delta g_{\imath\jmath})$ |
+| $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$ | the source, equal to $2\delta S_{\mathrm{matter}}/(\sqrt{\lvertg\rvert}\delta g_{\imath\jmath})$ |
 | $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$ | six-dimensional Lie subspace of $\mathbb{B}$; the redundancy's algebra |
 
 ## Further Reading

@@ -479,7 +479,7 @@ is central, is a complex scalar times $e_t$, and satisfies the composition law, 
 | $Ξ(r_x,r'_t)$ | Scalar envelope; module factor frozen |
 | $s_0$, $s(r'_t) = s_0\sqrt{1+(\frac{r'_{t}}{4\pi \,m\,s_{0}^{2}})^2}$ | Initial and time-dependent density width |
 | $\tau = 2s_0^2\nu_m$ | Spreading time |
-| $G_{\mathrm{prop},0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = (\frac{m}{i\,r'_{t}})^{3/2}\exp(im|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|^\frac{2\pi }{r'_{t}})$ | Free propagator; central |
+| $G_{\mathrm{prop},0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = (\frac{m}{i\,r'_{t}})^{3/2}\exp(im\lvertr_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\rvert^\frac{2\pi }{r'_{t}})$ | Free propagator; central |
 | $\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}})$ | Free evolution; central $*$-unitary |
 | $2\,\mathrm{Sc}(\tilde H_\Psi)$ | Doubled scalar part |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |

@@ -60,7 +60,7 @@ $$
 **The pressure is a sum over the mass eigenvalues, and the sum is the case's whole content.** For a fermion line with two helicities and mass $m_{i}$,
 
 $$
-p_{\xi}=T\sum_{i=1}^{4}2\int\frac{d^{3}k}{(2\pi)^{3}}\;\ln\Bigl(1+e^{-\beta\sqrt{k^{2}+m_{i}^{2}}}\Bigr),
+p_{\xi}=T\sum_{\imath=1}^{4}2\int\frac{d^{3}k}{(2\pi)^{3}}\;\ln\Bigl(1+e^{-\beta\sqrt{k^{2}+m_{i}^{2}}}\Bigr),
 \qquad \beta=\frac{1}{T},
 $$
 
@@ -69,13 +69,13 @@ with $m_{i}$ the eigenvalues of $y\Xi_{0}$. The four-term sum is one heavy term 
 **The relativistic limit.** For $m_{i}\ll T$ the logarithm expands to $\frac{7\pi^{2}}{360}T^{4}$ per helicity plus $-\frac{m_{i}^{2}T^{2}}{24}$, so the pressure is
 
 $$
-p_{\xi}\;\simeq\;\frac{7\pi^{2}}{45}T^{4}-\frac{2T^{2}}{24}\sum_{i}m_{i}^{2}
+p_{\xi}\;\simeq\;\frac{7\pi^{2}}{45}T^{4}-\frac{2T^{2}}{24}\sum_{\imath}m_{i}^{2}
 =\frac{7\pi^{2}}{45}T^{4}-\frac{T^{2}}{12}\operatorname{tr}\mathbb M^{2},
 $$
 
 and $\operatorname{tr}\mathbb M^{2}=12y^{2}v^{2}$ on $D$. The leading term is the count of eight states; the correction is the mass matrix's second invariant, which is the same object the one-loop potential's divergent part carries.
 
-**The non-relativistic limit.** For $m_{i}\gg T$ the pressure is Boltzmann-suppressed, $p_{\xi}\propto T^{4}\sum_{i}d_{i}(m_{i}/T)^{2}K_{2}(m_{i}/T)$, and the heavy line's term carries $e^{-3yv/T}$ against the light lines' $e^{-yv/T}$. The ratio of the two exponentials is $e^{-2yv/T}$ — the mass *difference*, not the mass ratio, because a Boltzmann factor is exponential in the mass and not in a power of it.
+**The non-relativistic limit.** For $m_{i}\gg T$ the pressure is Boltzmann-suppressed, $p_{\xi}\propto T^{4}\sum_{\imath}d_{i}(m_{i}/T)^{2}K_{2}(m_{i}/T)$, and the heavy line's term carries $e^{-3yv/T}$ against the light lines' $e^{-yv/T}$. The ratio of the two exponentials is $e^{-2yv/T}$ — the mass *difference*, not the mass ratio, because a Boltzmann factor is exponential in the mass and not in a power of it.
 
 **Why the exponents matter for the case's number.** The number $3$ is a ratio of masses; $27$ is a ratio of fourth powers; and $e^{-2yv/T}$ is neither. A reader who finds a $27$ in a Boltzmann suppression has confused the quartic invariant with the exponential. The case's arithmetic appears in three different shapes at three different places, and they are all the same $3$ at bottom.
 

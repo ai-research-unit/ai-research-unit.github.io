@@ -120,9 +120,9 @@ The absence of a lepton–lepton vertex. No operator built from the fifteen join
 | group factor | one line, diagonal propagator | $1$ |
 | $M_X^{2}$ | adjoint mass matrix, then the physical normalisation | $32v^{2}=16g_4^{2}v_C^{2}$ |
 | $\Delta F=0$ shift | $(v/M_X)^{2}$, $v$ the array value | $1/32$ |
-| $K_L\to\mu e$ at $|U|=1$ | $g_4^{4}f_K^{2}m_\mu^{2}m_K/128\pi M_X^{4}$ | $3.5\times10^{-12}$ |
+| $K_L\to\mu e$ at $\lvertU\rvert=1$ | $g_4^{4}f_K^{2}m_\mu^{2}m_K/128\pi M_X^{4}$ | $3.5\times10^{-12}$ |
 | the measured limit | experiment | $4.7\times10^{-12}$ |
-| $K_S$ suppression | $|\epsilon_K|^{2}$ | $\sim10^{-20}$ |
+| $K_S$ suppression | $\lvert\epsilon_K\rvert^{2}$ | $\sim10^{-20}$ |
 | the model's own mixing | one matrix, aligned with itself | $\mathbb 1$ |
 | the model's own mass ratio, traceless vacuum | $m_{\ell}=3m_{q}$ | falsified by $27$ |
 

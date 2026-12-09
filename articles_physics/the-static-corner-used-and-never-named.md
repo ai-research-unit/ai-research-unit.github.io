@@ -11,7 +11,7 @@ static limit, $v\to0$ on a configuration, is exact above $M_{\mathrm{VR}}$, it i
 identity, and no article counts it as a corner. Why not?
 
 **The claim.** $v\to0$ on a configuration is available above $M_{\mathrm{VR}}$ because the phase's backgrounds are
-static, and it is already inside the mean-field trace identity $\rho-3p=2\sum_i m_i^{2}\Xi_i^{2}$. What the corner
+static, and it is already inside the mean-field trace identity $\rho-3p=2\sum_{\imath m_i^{2}\Xi_i^{2}$. What the corner
 lacks is not a formula but an observable. A static configuration produces an isotropic stress, so it has no shear, no
 transport coefficient and no response function; Thomas precession, the obvious probe, needs a spin, and the phase's
 fermions are massless. The corner is exact, free, and therefore invisible: it pays nothing, and the ledger lists only
@@ -20,7 +20,7 @@ what is owed.
 **The answer.**
 
 $$
-\boxed{\;\rho-3p=2\sum_i m_i^{2}\Xi_i^{2},
+\boxed{\;\rho-3p=2\sum_{\imath m_i^{2}\Xi_i^{2},
 \qquad
 v\to0\ \text{on a configuration is exact above }M_{\mathrm{VR}}\ \text{and appears in no ledger}\;}
 $$
@@ -71,7 +71,7 @@ move.
 **The identity.** At the mean-field level,
 
 $$
-\rho-3p=2\sum_i m_i^{2}\Xi_i^{2},
+\rho-3p=2\sum_{\imath m_i^{2}\Xi_i^{2},
 $$
 
 where the sum runs over the fields' masses and their background values. The left side is the trace of the stress
@@ -240,7 +240,7 @@ Read as a sum over modes, the same limit says something the algebra does not.
 amplitude squared, and the identity
 
 $$
-\rho-3p=2\sum_i m_i^{2}\Xi_i^{2}
+\rho-3p=2\sum_{\imath m_i^{2}\Xi_i^{2}
 $$
 
 is that sum written once. The factor two is the scalar's, and the sum runs over the sixteen components with their

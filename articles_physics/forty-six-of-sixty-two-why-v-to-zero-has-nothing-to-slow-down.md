@@ -314,7 +314,7 @@ density, and a row is a new constant. So the limit cannot be bought inside the p
 by changing the content.
 
 **What the phase gets instead.** The static corner, which is $v\to0$ on a configuration and is available; the
-mean-field trace identity $\rho-3p=2\sum_{i}m_{i}^{2}\Xi_{i}^{2}$, which is the static statement written
+mean-field trace identity $\rho-3p=2\sum_{\imath}m_{i}^{2}\Xi_{i}^{2}$, which is the static statement written
 thermodynamically; and the sixteen scalars' Compton wavelength, which is the only rest-frame length the phase has.
 Those are the near-misses, and they are the subject of the neighbouring articles.
 

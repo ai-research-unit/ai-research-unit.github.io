@@ -284,7 +284,7 @@ The speculations are labelled as such. One sector sourcing the other at cosmolog
 | $H = \left(da/dt'\right)/a = c\left(da/dr'_t\right)/a$, $\rho$, $p$, $w$, $\Lambda$ | Hubble rate, density, pressure, equation-of-state parameter, cosmological constant — standard cosmology, no framework interpretation | standard notation |
 | $U(\phi,H)$, $X \equiv H^{-1}\partial U/\partial H$ | Wilsonian effective potential coarse-grained at the Hubble scale, and its dimensionless running — the third reading of $\Lambda$; neither has a carrier here | arXiv:2608.23676 |
 | $\sum_{\imath\jmath}T_{\imath\jmath}\varepsilon_{\imath}\bar{\varepsilon}_{\jmath}=(\sum_{\imath}T_{\imath\imath})e_t$ | the bilinear collapses a rank-two tensor to its trace | recomputed here from an inherited identity |
-| $Z = 2\exp(-\beta h_t)\cosh(\beta|\vec h_\Psi|)$ | qubit partition function; entropy bounded by $\log 2$ | inherited from the partition-function article |
+| $Z = 2\exp(-\beta h_t)\cosh(\beta\lvert\vec h_\Psi\rvert)$ | qubit partition function; entropy bounded by $\log 2$ | inherited from the partition-function article |
 | $c = 1/\sqrt{\epsilon\mu}$ | local scale of the imaginary time axis, Reading B of the local-scale route | inherited |
 
 ## Further Reading

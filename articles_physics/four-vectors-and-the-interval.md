@@ -89,7 +89,7 @@ with no temporal part and no dependence on $r'_{1t}$ or $r'_{2t}$. The temporal 
 
 **The Lorentz action is a congruence by an invertible element, and the invertible need not be in the sector.** For any invertible $\tilde U$ the map $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ carries $\mathbb{B}_{\Phi}$ into itself, since $(\tilde U\tilde Q\tilde U^{*})^{*}=\tilde U\tilde Q^{*}\tilde U^{*}=-\tilde U\tilde Q\tilde U^{*}$. The norm scales by $\lvert N(\tilde U)\rvert^{2}$, so the action is by isometries exactly on the elements with $\lvert N(\tilde U)\rvert=1$, a set of real dimension $7$ strictly larger than the norm-one group.
 
-For a momentum $\tilde P_{\Phi}=iEe_t+\vec p$ the eigenvalues are $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$, the two frequencies are $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rpd}}}$ for a massive momentum, and the product is the mass squared.
+For a momentum $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ the eigenvalues are $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$, the two frequencies are $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rpd}}}$ for a massive momentum, and the product is the mass squared.
 
 The eigenprojectors lie in the other sector. They are $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\mp i\vec u_p)$, Hermitian idempotents, so $\tilde\Pi_{\mathrm{id},\pm}\in\mathbb{B}_{\Psi}$ although $\tilde P_{\Phi}\in\mathbb{B}_{\Phi}$. The decomposition of a material element is written with informational idempotents.
 
@@ -352,7 +352,7 @@ A Lorentz transformation is the congruence by an invertible element; the unit is
 
 ## The Spectrum
 
-For $\tilde P_{\Phi}=iEe_t+\vec p$ with $B=\lvert\vec p\rvert$ the characteristic equation is $\eta^{2}-2Q_t\eta+N=0$ with $Q_t=iE$ and $N=-E^{2}+B^{2}$, so
+For $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ with $B=\lvert\vec p\rvert$ the characteristic equation is $\eta^{2}-2Q_t\eta+N=0$ with $Q_t=iE$ and $N=-E^{2}+B^{2}$, so
 
 $$
 \eta_{\pm}=i\left(E\pm B\right),
@@ -428,7 +428,7 @@ The sector carries the standard four-vectors, and each one is a different invari
 | --- | --- | --- | --- | --- |
 | four-position | $\tilde R=i r'_t e_t+\vec r$ | $(r'_t,r_x,r_y,r_z)$ | $-r_t'{}^{2}+\lvert\vec r\rvert^{2}$ | the squared interval |
 | four-velocity | $\tilde V_{\Phi}=i\gamma e_t+\gamma\vec v$ | $(\gamma,\gamma\vec v)$ | $-1$ | the normalisation |
-| four-momentum | $\tilde P_{\Phi}=iEe_t+\vec p$ | $(E,\vec p)$ | $-m^{2}$ | the mass shell |
+| four-momentum | $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ | $(E,\vec p)$ | $-m^{2}$ | the mass shell |
 | four-wavevector | $\tilde\Upsilon_{\Phi}=i\omega e_t+2\pi\vec\nu_\Phi$ | $(\omega,\vec\nu_\Phi)$ | $0$ for light | the dispersion relation |
 | four-potential | $\tilde A_{\Phi}=i a'_t e_t+\vec A$ | $(a'_t,\vec A)$ | representative-dependent | not an invariant |
 | four-current | $\tilde J_{\Phi}=i\rho e_t+\vec j$ | $(\rho,\vec j)$ | not fixed | not an invariant |

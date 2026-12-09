@@ -67,7 +67,7 @@ The conclusion for the framework is structural: the obstruction cannot be exhibi
 **Kochen–Specker theorem.** Let $\mathcal{H}$ be a Hilbert space of dimension $d\geq3$. There is no function $v$ from the rank-one projectors of $\mathcal{H}$ to $\{0,1\}$ that is noncontextual and consistent on every orthogonal resolution of the identity:
 
 $$
-\boxed{\;v(P)\in\{0,1\}, \qquad \sum_{i}P_i = I \ \Longrightarrow\ \sum_i v(P_i) = 1\;}.
+\boxed{\;v(P)\in\{0,1\}, \qquad \sum_{\imath}P_i = I \ \Longrightarrow\ \sum_{\imath v(P_i) = 1\;}.
 $$
 
 Equivalently, no noncontextual deterministic hidden-variable model reproduces the predictions of quantum physics for a system of dimension at least three. The theorem is state-independent: it concerns the structure of observables, not any particular state.

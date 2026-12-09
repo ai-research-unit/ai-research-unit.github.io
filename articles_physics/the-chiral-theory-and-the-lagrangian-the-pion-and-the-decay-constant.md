@@ -446,7 +446,7 @@ The framework supplies the pion's adjoint isovector assignment, the geometric ch
 | $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5k}\rangle_{\natural} = f_\pi\,m_\pi^2\pi_{\imath}$ | PCAC |
 | $g_Am_N = f_\pi\,g_{\pi\,NN}$ | Goldberger–Treiman relation (spin-$\tfrac12$ companion) |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The metric, used for index contractions; the $\gamma$ identities of *The Legacy Pauli Gamma Formulation* use the weight with the opposite sign, $-\varepsilon_{\imath}\delta_{\imath\jmath}$ |
-| $\mathrm{Tr}$ | The trace of the algebra, used in $2\,\mathrm{Sc}(T_jT_{\imath})=\tfrac12\delta_{j\imath}$ (§*Norm and Pairing Conventions*) |
+| $\mathrm{Tr}$ | The trace of the algebra, used in $2\,\mathrm{Sc}(T_jT_{\imath})=\tfrac12\delta_{j\imath}$ (*Norm and Pairing Conventions*) |
 | $j,k,l$ | Triplet indices, written low; every contraction over them is an explicit sum |
 
 ## Further Reading

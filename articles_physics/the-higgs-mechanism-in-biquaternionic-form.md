@@ -84,18 +84,18 @@ Two features of this minimum are the whole content of "spontaneous" symmetry bre
 2. The vacuum is a scalar with a constant magnitude. Write
 
 $$
-\xi(\tilde{Q}) = \frac{1}{\sqrt{2}}\bigl(v + h(\tilde{Q})\bigr)\,\exp(\,i\theta_{\mathrm{gld}}(\tilde{Q})),\qquad \theta_{\mathrm{gld}}:=\vartheta_{\mathrm{fld}}/v,
+\xi(\tilde{Q}) = \frac{1}{\sqrt{2}}\bigl(v + h(\tilde{Q})\bigr)\,\exp(\,i\theta_{\mathrm{gld}}(\tilde{Q})),\qquad \theta_{\mathrm{gld}}:=\theta_{\mathrm{fld}}/v,
 $$
 
-with $h$ and $\vartheta_{\mathrm{fld}}$ real. Here $h$ is the radial fluctuation away from the minimum and $\vartheta_{\mathrm{fld}}$ is the angular fluctuation along it. The angle the exponential carries is $\theta_{\mathrm{gld}}$, real because the field and the vacuum value are both real with $v>0$, and dimensionless because the two have the same dimension. The potential depends on $|\xi| = \frac{1}{\sqrt{2}}|v+h|$ alone, so it is independent of $\vartheta_{\mathrm{fld}}$: expanding, $V = \beta v^2h^2 + O(h^3)$, giving the radial mode the mass
+with $h$ and $\theta_{\mathrm{fld}}$ real. Here $h$ is the radial fluctuation away from the minimum and $\theta_{\mathrm{fld}}$ is the angular fluctuation along it. The angle the exponential carries is $\theta_{\mathrm{gld}}$, real because the field and the vacuum value are both real with $v>0$, and dimensionless because the two have the same dimension. The potential depends on $|\xi| = \frac{1}{\sqrt{2}}|v+h|$ alone, so it is independent of $\theta_{\mathrm{fld}}$: expanding, $V = \beta v^2h^2 + O(h^3)$, giving the radial mode the mass
 
 $$
 \boxed{\;m_h^2 = 2\beta v^2\;}
 $$
 
-The angular field $\vartheta_{\mathrm{fld}}$ has **no potential at all**. It is the massless mode that the vacuum's degeneracy makes inevitable — the **would-be Goldstone boson**. Its value is a coordinate on the circle of minima, and a change of $\vartheta_{\mathrm{fld}}$ is a local transformation, which is why it cannot carry a physical mass of its own. The next two sections show that it does not disappear; it is absorbed.
+The angular field $\theta_{\mathrm{fld}}$ has **no potential at all**. It is the massless mode that the vacuum's degeneracy makes inevitable — the **would-be Goldstone boson**. Its value is a coordinate on the circle of minima, and a change of $\theta_{\mathrm{fld}}$ is a local transformation, which is why it cannot carry a physical mass of its own. The next two sections show that it does not disappear; it is absorbed.
 
-The two real fields $h$ and $\vartheta_{\mathrm{fld}}$ are the two real degrees of freedom of the complex scalar $\xi$. Before any connection is considered, the scalar alone contributes $2$ real degrees of freedom, and the vacuum leaves one massive ($h$) and one massless ($\vartheta_{\mathrm{fld}}$).
+The two real fields $h$ and $\theta_{\mathrm{fld}}$ are the two real degrees of freedom of the complex scalar $\xi$. Before any connection is considered, the scalar alone contributes $2$ real degrees of freedom, and the vacuum leaves one massive ($h$) and one massless ($\theta_{\mathrm{fld}}$).
 
 ## The Mass from the Scalar Kinetic Term
 
@@ -160,23 +160,23 @@ the middle expression being the $i r'_t$ form of the biquaternion norm and the l
 
 ## The Would-Be Goldstone Mode and the Count
 
-The mass term above was obtained in the condition in which $\xi$ is real and constant — the tree-level vacuum. In a generic fixing condition the scalar still has its angular mode $\vartheta_{\mathrm{fld}}$, and it is worth seeing where it goes. The answer is the second half of the mechanism.
+The mass term above was obtained in the condition in which $\xi$ is real and constant — the tree-level vacuum. In a generic fixing condition the scalar still has its angular mode $\theta_{\mathrm{fld}}$, and it is worth seeing where it goes. The answer is the second half of the mechanism.
 
 The phase is a redundant direction. The parametrization $\xi = \frac{1}{\sqrt{2}}(v+h)\exp(i\theta_{\mathrm{gld}})$ exhibits the phase as a field. But a phase rotation is precisely a local transformation: choosing
 
 $$
-\Gamma(\tilde{Q}) = -\,\frac{1}{2\pi ϙ\,v}\,\vartheta_{\mathrm{fld}}(\tilde{Q})
+\Gamma(\tilde{Q}) = -\,\frac{1}{2\pi ϙ\,v}\,\theta_{\mathrm{fld}}(\tilde{Q})
 $$
 
 gives $\xi\mapsto  \exp(i\theta_{\mathrm{cph}})\xi = \exp(-i\theta_{\mathrm{gld}})\xi = \frac{1}{\sqrt{2}}(v+h)$, which is real — the angular field is removed. This choice is the unitary fixing condition for this abelian model. In it the scalar is a single real field $h$, and the potential gives it the mass $m_h^2 = 2\beta v^2$.
 
-Where the phase went. The local transformation that removes $\vartheta_{\mathrm{fld}}$ also shifts the connection,
+Where the phase went. The local transformation that removes $\theta_{\mathrm{fld}}$ also shifts the connection,
 
 $$
-A_{2,\imath} = A_{\imath} - \partial/\partial R_{\imath}\,\Gamma = A_{\imath} +\frac{1}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}} ,
+A_{2,\imath} = A_{\imath} - \partial/\partial R_{\imath}\,\Gamma = A_{\imath} +\frac{1}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\theta_{\mathrm{fld}} ,
 $$
 
-so the combination $A_{\imath} +\frac{1}{2\pi ϙ\,v}\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}$ is invariant and the mass term depends on it, not on $A_{\imath}$ alone. The two terms are not separately physical: what the connection gained as a mass is exactly the longitudinal component it did not have as a massless field, and $\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}$ is that component. The would-be Goldstone boson is absorbed by the connection, which is why it does not appear in the physical spectrum, and why the counting below balances.
+so the combination $A_{\imath} +\frac{1}{2\pi ϙ\,v}\partial/\partial R_{\imath}\,\theta_{\mathrm{fld}}$ is invariant and the mass term depends on it, not on $A_{\imath}$ alone. The two terms are not separately physical: what the connection gained as a mass is exactly the longitudinal component it did not have as a massless field, and $\partial/\partial R_{\imath}\,\theta_{\mathrm{fld}}$ is that component. The would-be Goldstone boson is absorbed by the connection, which is why it does not appear in the physical spectrum, and why the counting below balances.
 
 **The degree-of-freedom count.** Count the real, physical, on-shell degrees of freedom before and after the breaking, in four dimensions.
 
@@ -189,7 +189,7 @@ so the combination $A_{\imath} +\frac{1}{2\pi ϙ\,v}\partial/\partial R_{\imath}
 *After (broken phase, $\langle|\xi|\rangle = v/\sqrt{2}$):*
 
 - The scalar has $1$ real physical component, the radial mode $h$, which is massive.
-- The phase mode $\vartheta_{\mathrm{fld}}$ is not an independent physical field; it is the longitudinal polarization of the connection.
+- The phase mode $\theta_{\mathrm{fld}}$ is not an independent physical field; it is the longitudinal polarization of the connection.
 - The connection is massive. A massive vector has no residual local symmetry, so its $4$ components are all physical up to the equation of motion, giving $3$ polarizations: $2$ transverse and $1$ longitudinal.
 - Total: $1 + 3 = 4$.
 
@@ -312,15 +312,15 @@ One gap is left visible and is not closed. The framework's scalar lies in the ce
 | $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ | Local transformation of the connection |
 | $D_{\imath} = \partial/\partial R_{\imath} + i\kappa A_{\imath}$ | Covariant derivative |
 | $\tilde{Ξ} = \xi\,e_t \in \mathbb{B}_{C}$ | Complex central scalar field |
-| $\xi$ | Complex scalar amplitude; $|\xi| = v/\sqrt{2}$ at the vacuum |
-| $v$ | Vacuum expectation value parameter (so $\langle|\xi|\rangle = v/\sqrt{2}$) |
+| $\xi$ | Complex scalar amplitude; $\lvert\xi\rvert = v/\sqrt{2}$ at the vacuum |
+| $v$ | Vacuum expectation value parameter (so $\langle\lvert\xi\rvert\rangle = v/\sqrt{2}$) |
 | $V(\xi^*\xi) = \beta(\xi^*\xi - v^2/2)^2$ | Scalar potential; $\beta > 0$ is the quartic coupling |
 | $\beta$ | Quartic self-coupling of the scalar (distinct from the phase $\digamma_{\mathrm{cph}}$) |
 | $h$ | Radial (Higgs) mode, $m_h^2 = 2\beta v^2$ |
-| $\vartheta_{\mathrm{fld}}$ | Angular (would-be Goldstone) mode, the phase $\vartheta_{\mathrm{fld}}/v$ |
+| $\theta_{\mathrm{fld}}$ | Angular (would-be Goldstone) mode, the phase $\theta_{\mathrm{fld}}/v$ |
 | $\varepsilon=(1,-1,-1,-1)$ | coordinate signs for contractions |
 | $\mathcal{L}_\text{scalar} = -\sum_{\imath,\jmath}g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi) - V$ | Invariant scalar Lagrangian |
-| $-\sum_{\imath,\jmath} g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\big|_\text{vac} = -\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi})_{\natural}$ | Kinetic term at the vacuum = mass term |
+| $-\sum_{\imath,\jmath} g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\bigr\lvert_\text{vac} = -\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi})_{\natural}$ | Kinetic term at the vacuum = mass term |
 | $M_A^2 =(2\pi)^{2} ϙ^{2}\,v^{2}$ | Connection mass-squared from the kinetic term |
 | $\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}) = \sum_{\imath} A_{\imath}^2$ | Biquaternion norm of the connection in $\mathbb{B}_{\Phi}$ |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*}) = 2\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}$ | Inherited state-pairing reading |

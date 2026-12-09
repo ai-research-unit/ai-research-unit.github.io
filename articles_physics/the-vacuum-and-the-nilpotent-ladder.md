@@ -48,7 +48,7 @@ The first row owns everything structural. The remaining rows supply what the ent
 
 ## The Results in Brief
 
-### The Sector
+### The Sector, in Brief
 
 **The stratum is the intersection of the two cones, and it has three descriptions that coincide.**
 
@@ -71,7 +71,7 @@ The origin is the only element that is square zero without being a nilpotent of 
 | fibre | $\mathbb{C}^{\times}$ |
 | elements | the origin, and the non-zero nilpotents of index two |
 
-### The Element
+### The Element, in Brief
 
 Off the origin the element is a pure isotropic vector, and it is defective.
 
@@ -91,7 +91,7 @@ $$
 
 so its only idempotents are $0$ and $e_t$, and no non-trivial idempotent commutes with the element. That is the sharpest single contrast with the massless stratum, where the centraliser was $\mathbb{C}\oplus\mathbb{C}$ and carried four idempotents.
 
-### The Operator
+### The Operator, in Brief
 
 Both one-sided multiplications are square zero of rank two, and the image equals the kernel.
 
@@ -118,7 +118,7 @@ The origin is scalar, central, semisimple and of rank zero. Its minimal polynomi
 
 It lies in the closure of every stratum. Every stratum is invariant under $\tilde Q\mapsto\digamma_{\mathrm{scl}}\tilde Q$ for $\digamma_{\mathrm{scl}}\neq0$, so every punctured neighbourhood of the origin meets all four. The origin is the point at which the four regimes touch.
 
-### The Flow
+### The Flow, in Brief
 
 The exponential truncates after one term.
 
@@ -144,7 +144,7 @@ $$
 
 The product is zero exactly when the two isotropic vectors are proportional, and otherwise it is a light-ray element. The scalar part is the negative of the bilinear pairing, and the vector square of the product is the negative square of that same pairing. So the product of two nilpotents is null in every case and spectrally degenerate in none but the proportional case.
 
-### The Ladder
+### The Ladder, in Brief
 
 The physical reading of the nilpotent needs a pair.
 

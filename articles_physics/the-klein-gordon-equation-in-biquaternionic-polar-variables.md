@@ -123,7 +123,7 @@ The first is the amplitude equation and the second is the transport equation. To
 
 ### The amplitude equation
 
-Read the phase gradient as the four-momentum. The corpus's momentum is $\tilde P_{\Phi}=i(E)e_t+\vec p$, with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and
+Read the phase gradient as the four-momentum. The corpus's momentum is $\tilde P_{\Phi}=i(E)e_t+\vec p_\Phi$, with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and
 
 $$
 E=-\frac{\partial S_{\tilde\Xi}}{\partial r'_t},
@@ -187,7 +187,7 @@ $$
 \tilde\nabla_\Phi S_{\tilde\Xi}
 =e_t\,\frac{\partial S_{\tilde\Xi}}{\partial R_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\frac{\partial S_{\tilde\Xi}}{\partial R_{\imath}}
 =-i\frac{\partial S_{\tilde\Xi}}{\partial r'_t}e_t+\vec\nabla_\Phi S_{\tilde\Xi}
-=iEe_t+\vec p
+=iEe_t+\vec p_\Phi
 =\tilde P_{\Phi}.
 $$
 
@@ -611,7 +611,7 @@ The algebra's polar word degenerates on a central field: the scale is the amplit
 | $\lvert\Xi_{\imath}\rvert,\ S_{\imath}$ | Amplitude and action of a general coefficient |
 | $\theta_{\mathrm{pha}}=2\pi S_{\tilde\Xi}$ | The phase angle, a pure number modulo $2\pi$ |
 | $\vec p=\vec\nabla_\Phi S_{\tilde\Xi},\ E=\partial S_{\tilde\Xi}/\partial r'_t$ | Momentum and energy of the action |
-| $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p$ | Four-momentum as the gradient of the action |
+| $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p_\Phi$ | Four-momentum as the gradient of the action |
 | $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}$ | Four-wavevector |
 | $\nu_m=m$ | Mass wave number |
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | Covariant derivative; $ϙ$ the coupling, $-ϙ$ the electric charge |

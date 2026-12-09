@@ -78,7 +78,7 @@ $$
 \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m_p^2,
 $$
 
-in the corpus's four-momentum convention $\tilde{P}_{\Phi}=iE\,e_t+\vec p$, where the product is $-E^2+|\vec p|^2$ and the relation is $E^2=|\vec p|^2+m_p^2$: the *form* of the mass shell is structural, the number in it is an import.
+in the corpus's four-momentum convention $\tilde{P}_{\Phi}=iE\,e_t+\vec p_\Phi$, where the product is $-E^2+|\vec p|^2$ and the relation is $E^2=|\vec p|^2+m_p^2$: the *form* of the mass shell is structural, the number in it is an import.
 
 **The free equation contains no charge.** Neither the one-sided pair nor its reading on one element contains a coupling. The mass length $1/\nu_{m_p}$ is the only parameter, and it is central.
 
@@ -359,7 +359,7 @@ What the framework does not supply is everything that makes the proton a proton.
 | $ϙ_L, ϙ_R$ | Chiral couplings (real parameters); a massive field forces $ϙ_L=ϙ_R$ |
 | $Ϙ=ϙ\,e_t$, $ϙ_p=+1$ | Vector-like charge element; the proton's value (inserted, not derived) |
 | $m_p$ | Proton mass (a parameter) |
-| $\tilde{P}_{\Phi}=iE\,e_t+\vec p$ | Four-momentum; the mass shell is $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m_p^2$, that is $E^2=\lvert\vec p\rvert^2+m_p^2$ |
+| $\tilde{P}_{\Phi}=iE\,e_t+\vec p_\Phi$ | Four-momentum; the mass shell is $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m_p^2$, that is $E^2=\lvert\vec p\rvert^2+m_p^2$ |
 | $\tilde\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$ | The two gradients of the pair; $(\tilde\nabla_\Phi)^{\natural}$ carries the L value to the R and $\tilde\nabla_\Phi$ the R to the L, and each line composed with the other returns $\Box_\Phi$ |
 | $\Gamma=-iR_{\vec e_z}$ | The chirality basis operator, the basis operator that reads the two values; the legacy section writes it $\gamma_5$ |
 | $\tilde J_{\Phi}=i[\tilde{Ξ}^*(\tilde\nabla_\Phi\tilde{Ξ})-(\tilde\nabla_\Phi\tilde{Ξ}^*)\tilde{Ξ}]$ | The sesquilinear current of the field, an element of $\mathbb{B}_{\Phi}$ (*Product and Form Conventions*) |

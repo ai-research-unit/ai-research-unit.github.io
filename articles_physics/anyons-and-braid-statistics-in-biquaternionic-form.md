@@ -268,7 +268,7 @@ In the biquaternion framework the braiding phase is a holonomy and the exchange 
 | Symbol | Meaning |
 |---|---|
 | $B_n$, $\sigma_i$ | Braid group and its elementary generators |
-| $\sigma_i\sigma_{i+1}\sigma_i=\sigma_{i+1}\sigma_i\sigma_{i+1}$, $\sigma_i\sigma_j=\sigma_j\sigma_i$ ($|i-j|\ge2$) | Braid relations |
+| $\sigma_i\sigma_{i+1}\sigma_i=\sigma_{i+1}\sigma_i\sigma_{i+1}$, $\sigma_i\sigma_j=\sigma_j\sigma_i$ ($\lverti-j\rvert\ge2$) | Braid relations |
 | $S_n=B_n/\langle\sigma_i^2=e\rangle$ | Symmetric group as the quotient |
 | $\sigma_i\mapsto \exp(i\theta_{\mathrm{any}})$ | One-dimensional representation; anyons |
 | $B_{\mathrm{ab},n}\cong\mathbb{Z}$ | Abelianization of the braid group; the 1D representations factor through it |
@@ -281,7 +281,7 @@ In the biquaternion framework the braiding phase is a holonomy and the exchange 
 | $W_R(C)=\mathrm{Tr}_R\,\mathcal{P}\exp(i\theta_{\mathrm{cph}})$ | Wilson loop; the observable of the topological theory |
 | $\langle W_{ϙ_1}(C_1)W_{ϙ_2}(C_2)\rangle=\exp(2\pi i\frac{ϙ_1ϙ_2}{k}\mathrm{Lk})$ | Loop correlator; exponential of the linking number |
 | $\theta_{\mathrm{any}}=\pi ϙ^2/k$, $s=ϙ^2/2k$ | Statistics angle and parameter of the charge-$ϙ$ anyon at level $k$ |
-| $\mathrm{Lk}=\frac{1}{4\pi}\oint\oint\frac{(x_1\,\vec e_x+y_1\,\vec e_y+z_1\,\vec e_z-(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z))\cdot(d(x_1\,\vec e_x+y_1\,\vec e_y+z_1\,\vec e_z)\times d(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z))}{|x_1\,\vec e_x+y_1\,\vec e_y+z_1\,\vec e_z-(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)|^3}$ | Gauss linking integral; $=\pm1$ for the Hopf link (verified) |
+| $\mathrm{Lk}=\frac{1}{4\pi}\oint\oint\frac{(x_1\,\vec e_x+y_1\,\vec e_y+z_1\,\vec e_z-(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z))\cdot(d(x_1\,\vec e_x+y_1\,\vec e_y+z_1\,\vec e_z)\times d(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z))}{\lvertx_1\,\vec e_x+y_1\,\vec e_y+z_1\,\vec e_z-(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)\rvert^3}$ | Gauss linking integral; $=\pm1$ for the Hopf link (verified) |
 | $a\times b=\sum_c N_{abc} c$ | Fusion rules; multiplicities from tensor products |
 | $d_a$ | Quantum dimension |
 | $\mathrm{TL}_n(d)$, $d=2\cos\frac{\pi}{k+2}$ | Temperley–Lieb algebra; level dependence of the braid representation |

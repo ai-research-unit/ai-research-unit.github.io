@@ -198,9 +198,9 @@ The saddle of the field integral is source-fixed rather than boundary-fixed, whi
 | $G=A^{-1}$ | The free two-point function; the propagator |
 | $Z[J]=\det(A)^{-1}\exp(-2\pi i\int J^{*}GJ)$ | Generating functional |
 | $K e_t$ | The position kernel; central when the Hamiltonian is |
-| $K_0=(2\pi\nu_m/2\pi i r'_t)^{3/2}\exp(2\pi i\nu_m|\vec r|^{2}/2r'_t)$ | Free kernel |
+| $K_0=(2\pi\nu_m/2\pi i r'_t)^{3/2}\exp(2\pi i\nu_m\lvert\vec r\rvert^{2}/2r'_t)$ | Free kernel |
 | $K_{\mathrm{osc}}$ | Oscillator kernel; poles at $\omega r'_t=n\pi$ |
-| $A_{\mathrm{wkb}}$ | Van Vleck amplitude, $|\det\partial^{2}S_{\mathrm{cl}}/\partial x_i\partial x_f|^{1/2}$ |
+| $A_{\mathrm{wkb}}$ | Van Vleck amplitude, $\lvert\det\partial^{2}S_{\mathrm{cl}}/\partial x_i\partial x_f\rvert^{1/2}$ |
 | $\det^{-1/2},\ \det^{-1},\ \det^{+1}$ | Klein–Gordon, Schrödinger, Dirac determinants |
 | $i\epsilon$ | The central convergence factor |
 

@@ -78,7 +78,7 @@ that is, if and only if the radical $\mathcal{N}_{\tilde{Ϛ}_{\Psi}}$ is trivial
 
 > **Proposition.** For a state $\tilde{Ϛ}_{\Psi}$ of $\mathbb{B}$, the GNS vector $\Omega_{\tilde{Ϛ}_{\Psi}}$ is separating for $\pi_{\tilde{Ϛ}_{\Psi}}(\mathbb{B})$ if and only if $\tilde{Ϛ}_{\Psi}$ is faithful, that is, if and only if $\tilde{Ϛ}_{\Psi}$ has full rank.
 
-The proof is the dimension count of the Hermitian GNS companion article. Writing $\tilde{Ϛ}_{\Psi}=\sum_i\eta_i\tilde\Pi_{\mathrm{id},i}$ in its spectral projectors, the radical is
+The proof is the dimension count of the Hermitian GNS companion article. Writing $\tilde{Ϛ}_{\Psi}=\sum_{\imath\eta_i\tilde\Pi_{\mathrm{id},i}$ in its spectral projectors, the radical is
 $$
 \boxed{\;\mathcal{N}_{\tilde{Ϛ}_{\Psi}}=\big\{\tilde Q_3:\tilde Q_3\,\tilde{Ϛ}_{\Psi}=0\big\}
 =\big\{\tilde Q_3:\tilde Q_3\,\mathrm{range}(\tilde{Ϛ}_{\Psi})=0\big\}\;},

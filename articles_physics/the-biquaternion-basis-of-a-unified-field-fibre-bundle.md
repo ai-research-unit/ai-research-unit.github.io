@@ -55,7 +55,7 @@ $$
 
 of inertia $(1,3)$. The sign is worth naming, because it is the place where this article's conventions are easiest to misread: the coefficient of $e_t$ enters with a plus and the three spatial ones with a minus, because the $i$ sits in the spatial coordinates and is squared, $Q_{\imath}^2=(iq_{\imath})^2=-q_{\imath}^2$; $\natural$ reverses the vector part, so only the squares survive. The mass shell is the level set $\langle\tilde Q\rangle_{\natural}=1$.
 
-The corpus's own material four-momentum $\tilde P_{\Phi} = ip_0e_t + \vec p\!\cdot\!\mathbf e$ carries the same physics in the other sector, $\mathbb{B}_{\Phi}$, where the norm is negative; the exact dictionary between the two descriptions is one central factor and one conjugation,
+The corpus's own material four-momentum $\tilde P_{\Phi} = ip_0e_t + \vec p_\Phi\!\cdot\!\mathbf e$ carries the same physics in the other sector, $\mathbb{B}_{\Phi}$, where the norm is negative; the exact dictionary between the two descriptions is one central factor and one conjugation,
 
 $$
 \tilde Q = \frac{-i\,\tilde P_{\Phi}^{\natural}}{m},

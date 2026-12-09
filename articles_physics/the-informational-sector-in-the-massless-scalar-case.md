@@ -129,7 +129,7 @@ the staircase below it,
 
 $$
 \rho(T)=\frac{\pi^{2}}{30}g_{*}(T)T^{4},\qquad
-g_{*}(T)=60-\sum_{i}\bigl(1-f(m_{i}/T)\bigr),
+g_{*}(T)=60-\sum_{\imath}\bigl(1-f(m_{i}/T)\bigr),
 $$
 
 the informational content of the phase is entirely in $g_{*}(T)$'s falls: sixteen of them, one per Hessian

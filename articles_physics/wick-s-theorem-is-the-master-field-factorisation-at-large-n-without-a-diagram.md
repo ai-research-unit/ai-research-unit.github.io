@@ -155,7 +155,7 @@ The chain from the element to the fluid is one computation, and the computation 
 reaches. It is further than a slogan and shorter than a theorem.
 
 **The single-trace operator.** Take one quark flavour and the colour-singlet bilinear
-$\mathcal O(x)=\sum_{i}\bar q_i(x)q_i(x)$, with the Gaussian two-point function
+$\mathcal O(x)=\sum_{\imath}\bar q_i(x)q_i(x)$, with the Gaussian two-point function
 $\langle\bar q_i(x)q_j(y)\rangle=\delta_{ij}G(x-y)$. Wick's theorem gives two pairings:
 
 $$

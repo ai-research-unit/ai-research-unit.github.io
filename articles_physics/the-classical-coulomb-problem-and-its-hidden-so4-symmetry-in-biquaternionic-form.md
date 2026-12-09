@@ -334,14 +334,14 @@ The framework supplies the real three-space in which all six generators take the
 | $H = p^2/(2m) - \kappa/r$ | Hamiltonian |
 | $\vec L = \vec r\times\vec p = \tfrac12[\vec r,\vec p]$ | Angular momentum; vector part of $\vec r\vec p$ |
 | $\vec A = \vec p\times\vec L - m\kappa\vec u_r$ | Runge–Lenz vector |
-| $|\vec A| = m|\kappa|e$; $\vec A\cdot\vec L = 0$ | Magnitude and orthogonality |
-| $|\vec A|^2 = m^2\kappa^2 + 2mEL^2$ | Magnitude identity |
+| $\lvert\vec A\rvert = m\lvert\kappa\rverte$; $\vec A\cdot\vec L = 0$ | Magnitude and orthogonality |
+| $\lvert\vec A\rvert^2 = m^2\kappa^2 + 2mEL^2$ | Magnitude identity |
 | $\{L_{\mathrm{orb},i},L_{\mathrm{orb},j}\}=\epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$ | Angular-momentum bracket |
 | $\{L_{\mathrm{orb},i},A_j\}=\epsilon_{\imath\jmath\ell}A_{\imath}$ | Vector transformation of $\vec A$ |
 | $\{A_i,A_j\}=-2mE\,\epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$ | Energy-dependent bracket |
 | $\vec D = \vec A/\sqrt{-2mE}$ $(E<0)$ | Rescaled generator |
 | $\vec S_{\pm,\mathrm{tot}} = \tfrac12(\vec L\pm\vec D)$ | $\mathrm{SU}(2)\oplus\mathrm{SU}(2)$ generators |
-| $(\vec S_{\pm,\mathrm{tot}})^2 = m\kappa^2/(8|E|)$ | Equal Casimirs |
+| $(\vec S_{\pm,\mathrm{tot}})^2 = m\kappa^2/(8\lvertE\rvert)$ | Equal Casimirs |
 | $E<0$ / $E=0$ / $E>0$ | $\mathrm{SO}(4)$ / $\mathrm{E}(3)$ / $\mathrm{SO}(3,1)$ |
 | $p = L^2/(m\kappa)$, $a = -\kappa/(2E)$ | Semi-latus rectum, semi-major axis |
 | $e = \sqrt{1 + \frac{2EL^{2}}{m\kappa^{2}}}$ | Eccentricity |

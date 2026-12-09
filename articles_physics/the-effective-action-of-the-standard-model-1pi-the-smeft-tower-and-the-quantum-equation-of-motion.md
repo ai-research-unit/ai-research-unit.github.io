@@ -118,7 +118,7 @@ The first includes every loop and every tower term; the second is its leading te
 
 $$
 V(h)=\frac{\mu^{2}}{2}h^{2}+\frac{\lambda}{4}h^{4}
-+\frac{1}{64\pi^{2}}\Bigl[\sum_{i} n_{i}\,m_{i}^{4}(h)\Bigl(\ln\frac{m_{i}^{2}(h)}{\mu_{*}^{2}}-c_{i}\Bigr)\Bigr],
++\frac{1}{64\pi^{2}}\Bigl[\sum_{\imath} n_{i}\,m_{i}^{4}(h)\Bigl(\ln\frac{m_{i}^{2}(h)}{\mu_{*}^{2}}-c_{i}\Bigr)\Bigr],
 $$
 
 with $n_{i}$ the degrees of freedom — six for the $W$ pair, three for the $Z$, twelve for the top's colour and spin, one for the scalar — and $c_{i}$ a scheme-dependent constant whose value is not the statement: the coefficient of the logarithm is scheme-independent, the constant is not, and the two are separated for that reason. The two regimes are the two signs of the bracket: **at small $h$ the top's $-12\,m_{t}^{4}$ dominates and the potential is pushed down, at large $h$ the scalar's $+m_{h}^{4}$ and the logarithm dominate and it is pushed up, and in between it can do either** depending on the running couplings.

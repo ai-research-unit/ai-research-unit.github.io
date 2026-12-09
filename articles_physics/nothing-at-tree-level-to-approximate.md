@@ -178,7 +178,7 @@ $\partial^{2}c$ mixing explicitly, because that is the technical reason the spec
 | --- | --- |
 | $\phi^{2}$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$, the radial coordinate |
 | $f(\mathsf U_{\mathrm{dir}})$ | the quartic shape on the direction |
-| $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient, $(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4\sum_{i}m_{F,i}^{4})/64\pi^{2}$ |
+| $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient, $(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4\sum_{\imath}m_{F,i}^{4})/64\pi^{2}$ |
 | $c$ | the weighted mean of $\ln k_{i}$ |
 | $h_{15},\ h_{1}$ | the identity's tree Hessian eigenvalues, fifteen and one |
 | $H$ | the tree scalar Hessian at $\phi=1$ |

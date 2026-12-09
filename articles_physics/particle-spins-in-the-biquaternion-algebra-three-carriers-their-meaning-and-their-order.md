@@ -131,7 +131,7 @@ $$
 
 so the expectation is a vector of length $\frac{1}{2\pi}s$ while the Casimir's length is $\frac{1}{2\pi}\sqrt{s(s+1)}$. **The two agree only as $s\gg1$**, and the disagreement is largest where the corpus works:
 
-| $s$ | $\langle|\vec S|\rangle$ | Casimir $|\vec S|$ | ratio |
+| $s$ | $\langle\lvert\vec S\rvert\rangle$ | Casimir $\lvert\vec S\rvert$ | ratio |
 |---|---|---|---|
 | $\tfrac12$ | $0.500\,\frac{1}{2\pi}$ | $0.866\,\frac{1}{2\pi}$ | $0.577$ |
 | $1$ | $1.000$ | $1.414$ | $0.707$ |

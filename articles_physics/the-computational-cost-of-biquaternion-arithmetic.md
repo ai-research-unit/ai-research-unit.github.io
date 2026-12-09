@@ -261,7 +261,7 @@ The split the arithmetic respects is $\mathbb{B} = \mathbb{B}_{H}\oplus \mathbb{
 | $M=I_n\otimes\mathsf{M}_2(Q_t)+\sum_{\imath\in\{x,y,z\}}\mathsf{M}_2(\vec e_{\imath})\otimes Q_{\imath}$ | The complex image, size $2n\times2m$ |
 | $M_{+}=\begin{pmatrix}A&B\\-B^{*}&A^{*}\end{pmatrix}$ | Image block of a real-quaternion array |
 | $M_{-}=\begin{pmatrix}G&H\\H^{*}&-G^{*}\end{pmatrix}$ | Image block of an antiquaternion array |
-| $U_\alpha=\frac{1}{\sqrt2}\begin{pmatrix}I&I\alpha I&-\alpha I\end{pmatrix}$ | Hadamard-type $*$-unitary, $|\alpha|=1$, $M$ block anti-diagonal |
+| $U_\alpha=\frac{1}{\sqrt2}\begin{pmatrix}I&I\alpha I&-\alpha I\end{pmatrix}$ | Hadamard-type $*$-unitary, $\lvert\alpha\rvert=1$, $M$ block anti-diagonal |
 | $\alpha^{*}B=\alpha A$ | The condition for $U_\alpha^{\dagger}MU_\alpha$ to be block diagonal |
 | $G=VU^{\dagger}$ | The completing matrix from the SVD $A=U\Sigma V^{\dagger}$ |
 

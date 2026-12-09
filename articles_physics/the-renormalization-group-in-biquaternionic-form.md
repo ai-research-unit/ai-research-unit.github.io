@@ -13,7 +13,7 @@ The question is a fair one to ask of this framework, because the three read-list
 
 The finding is stated at the outset, and it has the same shape as the parents'.
 
-- **What the algebra supplies.** A canonical home for the regulator. The **wave biquaternion** $\tilde{P}_{\Phi} = iE\,e_t + \vec p$ of the propagator article has the **biquaternion norm** $\langle\tilde{P}_{\Phi}\rangle_{\natural} = \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -E^{2} + \vec p^2 = N$, which is a *central* element of $\mathbb{B}$ — a complex scalar times $e_t$ — and which becomes the Euclidean momentum squared $\nu_{\mathrm{eu}}^2 \ge 0$ under the Wick rotation of the path-integral article. A cutoff is therefore naturally a condition on a central scalar, $|\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}| \le \Lambda^2$, which in the Euclidean case is the real scalar $\nu_{\mathrm{eu}}^2 \le \Lambda^2$. The positivity of that scalar is carried by the **Hermitian form** of the same material element, $4\pi^{2}\nu_{\mathrm{eu}}^2 = \langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*}$ with $\tilde{P}_{\Phi,E} = 2\pi i\nu_{\mathrm{eu},0}\,e_t+\vec p\in\mathbb{B}_{\Phi}$ (elsewhere abbreviated $ik_{\mathrm{eu},0}e_t+\vec p$, with $k_{\mathrm{eu},0}=2\pi\nu_{\mathrm{eu},0}$), and the rotation is not needed for it: the form is definite, and the article uses it for the cutoff. Because the value is a *real* central scalar — an element of $\mathbb{R}e_t$, the only central direction that commutes with the projections onto $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ (the imaginary central direction $ie_t$ instead exchanges the sectors, $i\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$, $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$) — the natural regulator is **sector-blind** and does not mix the two sectors. The RG scale, the couplings, and the beta functions are likewise central scalars, and the whole flow is a flow of central elements.
+- **What the algebra supplies.** A canonical home for the regulator. The **wave biquaternion** $\tilde{P}_{\Phi} = iE\,e_t + \vec p_\Phi$ of the propagator article has the **biquaternion norm** $\langle\tilde{P}_{\Phi}\rangle_{\natural} = \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -E^{2} + \vec p_\Phi^2 = N$, which is a *central* element of $\mathbb{B}$ — a complex scalar times $e_t$ — and which becomes the Euclidean momentum squared $\nu_{\mathrm{eu}}^2 \ge 0$ under the Wick rotation of the path-integral article. A cutoff is therefore naturally a condition on a central scalar, $|\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}| \le \Lambda^2$, which in the Euclidean case is the real scalar $\nu_{\mathrm{eu}}^2 \le \Lambda^2$. The positivity of that scalar is carried by the **Hermitian form** of the same material element, $4\pi^{2}\nu_{\mathrm{eu}}^2 = \langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*}$ with $\tilde{P}_{\Phi,E} = 2\pi i\nu_{\mathrm{eu},0}\,e_t+\vec p_\Phi\in\mathbb{B}_{\Phi}$ (elsewhere abbreviated $ik_{\mathrm{eu},0}e_t+\vec p$, with $k_{\mathrm{eu},0}=2\pi\nu_{\mathrm{eu},0}$), and the rotation is not needed for it: the form is definite, and the article uses it for the cutoff. Because the value is a *real* central scalar — an element of $\mathbb{R}e_t$, the only central direction that commutes with the projections onto $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ (the imaginary central direction $ie_t$ instead exchanges the sectors, $i\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$, $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$) — the natural regulator is **sector-blind** and does not mix the two sectors. The RG scale, the couplings, and the beta functions are likewise central scalars, and the whole flow is a flow of central elements.
 - **What it does not supply, and what is therefore transcribed.** The effective action itself. None of the read-list articles supplies a biquaternionic action, a biquaternionic measure, or a biquaternionic regulator; the path-integral article says explicitly that the measure is an analytic construction outside the finite-dimensional algebra. The shell integration, the regularisation scheme, the one-loop coefficients, and the fixed points developed below are standard field theory, written in the biquaternion notation. They are **not** derived from $\mathbb{B}$.
 - **The gap, left visible.** Whether the framework's regulator *respects* the two-sector structure is a framework-specific question with no inherited answer. The honest answer is partial: the central biquaternion-norm cutoff is diagonal in the two sectors and so does not mix them, which is one sense of respect; but it cannot assign the sectors different scales, and it is a sharp cutoff, which breaks local invariance. The symmetry-safe regulator — dimensional regularisation — is not a four-dimensional biquaternion construct at all. The two requirements are met by two different regulators, and no regulator supplied by the algebra meets both. This is stated as a gap, not smoothed over.
 
@@ -44,7 +44,7 @@ which increases as the cutoff is lowered, so that a shell step is $\delta\ell = 
 If $\Gamma_{\imath}$ is expanded in a basis of local operators with couplings $g_i(k)$,
 
 $$
-\Gamma_{\imath}[\xi] = \int d^4r \sum_i g_i(k)\, \mathcal{O}_i[\xi],
+\Gamma_{\imath}[\xi] = \int d^4r \sum_{\imath g_i(k)\, \mathcal{O}_i[\xi],
 $$
 
 then the flow equation is equivalent to a set of ordinary differential equations,
@@ -61,10 +61,10 @@ for the **beta functions**, where $\mu$ is the renormalization scale. A **fixed 
 
 ### The shell in the biquaternion norm: the standard route
 
-The propagation of a biquaternion field is organized by the wave biquaternion $\tilde{P}_{\Phi} = iE\,e_t + \vec p$ and its **biquaternion norm**
+The propagation of a biquaternion field is organized by the wave biquaternion $\tilde{P}_{\Phi} = iE\,e_t + \vec p_\Phi$ and its **biquaternion norm**
 
 $$
-\langle\tilde{P}_{\Phi}\rangle_{\natural} = \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = (iE)^2 + \vec p^2 = -E^{2} + \vec p^{\,2} = N .
+\langle\tilde{P}_{\Phi}\rangle_{\natural} = \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = (iE)^2 + \vec p_\Phi^2 = -E^{2} + \vec p_\Phi^{\,2} = N .
 $$
 
 This is the object on which the mass shell is the single condition $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$, as the propagator article records. It has a property that matters here and is verified in the companion: for a general biquaternion $\tilde{Q} = 2\pi\nu_t^{\prime}e_t + 2\pi\nu_{\Phi x}\vec e_x + 2\pi\nu_{\Phi y}\vec e_y + 2\pi\nu_{\Phi z}\vec e_z$ with complex coefficients, the product $\tilde{Q}\tilde{Q}^{\natural} = 4\pi^{2}\nu_t^{\prime\,2} + k_1^2 + k_2^2 + k_3^2$ is a **complex scalar times $e_t$** — it has no vector part — and therefore lies in the centre and commutes with every element of $\mathbb{B}$. The biquaternion norm is central. The sum carries plus signs because each coefficient is squared, not because the norm is non-negative: for the physical wave biquaternion, $q_0 = iE$, so the norm is $-E^{2} + \vec p^{\,2}$ and is negative for timelike momenta. The continuation that makes it positive is the Euclidean rotation of the next subsection, and the Hermitian form is the alternative that makes it positive without one.
@@ -72,7 +72,7 @@ This is the object on which the mass shell is the single condition $\tilde{P}_{\
 **The standard route: the Wick rotation, quoted.** Under the Wick rotation $E \to i \nu_{\mathrm{eu},0}$ (equivalently the identification $\mathbb{B}_{\Phi} \to \mathbb{B}_{H}$ of the companion article), the biquaternion norm becomes
 
 $$
-\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} \;\longrightarrow\; (2\pi\nu_{\mathrm{eu},0})^2 + \vec p^2 = 4\pi^{2}\nu_{\mathrm{eu}}^2 \;\ge\; 0 .
+\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} \;\longrightarrow\; (2\pi\nu_{\mathrm{eu},0})^2 + \vec p_\Phi^2 = 4\pi^{2}\nu_{\mathrm{eu}}^2 \;\ge\; 0 .
 $$
 
 A **sharp cutoff** at scale $\Lambda$ is therefore naturally written as the algebraic condition
@@ -94,11 +94,11 @@ where $b > 1$ is the shell ratio and $\delta\ell$ is the RG step. This is the bi
 
 The rotation is not what makes the cutoff positive. The material wave biquaternion of the Euclidean shell is the same element read with its imaginary coefficient,
 $$
-\tilde{P}_{\Phi,E} = 2\pi i\nu_{\mathrm{eu},0}\,e_t + \vec p \in \mathbb{B}_{\Phi} ,
+\tilde{P}_{\Phi,E} = 2\pi i\nu_{\mathrm{eu},0}\,e_t + \vec p_\Phi \in \mathbb{B}_{\Phi} ,
 $$
 and its **Hermitian form** is
 $$
-\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = \lvert 2\pi i\nu_{\mathrm{eu},0}\rvert^{2} + \lvert\vec p\rvert^{2} = (2\pi\nu_{\mathrm{eu},0})^2 + \vec p^2 = 4\pi^{2}\nu_{\mathrm{eu}}^2 \;\ge\; 0 ,
+\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = \lvert 2\pi i\nu_{\mathrm{eu},0}\rvert^{2} + \lvert\vec p_\Phi\rvert^{2} = (2\pi\nu_{\mathrm{eu},0})^2 + \vec p_\Phi^2 = 4\pi^{2}\nu_{\mathrm{eu}}^2 \;\ge\; 0 ,
 $$
 positive because the form is definite and not because a metric was rotated. The two routes agree by an identity,
 $$
@@ -335,7 +335,7 @@ There is one further framework-specific remark worth recording as a question rat
 
 ## Summary
 
-The renormalization group describes how the effective action depends on scale. Integrating out a shell of modes, $\Lambda/b < \sqrt{\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*}} < \Lambda$, produces a flow in the couplings, $\mu\,dg_i/d\mu = \beta_i(g)$, whose zeros are the fixed points. In the biquaternion framework the **wave biquaternion** $\tilde{P}_{\Phi} = iE\,e_t + \vec p$ has biquaternion norm $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = N$, which is central; its Hermitian form, $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = 4\pi^{2}\nu_{\mathrm{eu}}^2 \ge 0$ on the material element $\tilde{P}_{\Phi,E} = ik_{\mathrm{eu},0}\,e_t+\vec p$, is the Euclidean momentum squared and is positive without a rotation. The standard route to it is the Wick rotation, the alternative the Hermitian form, and the two agree by the identity $\langle 2\pi i\nu_{\mathrm{eu},0}\,e_t+\vec p,\,2\pi i\nu_{\mathrm{eu},0}\,e_t+\vec p\rangle_{*} = \langle -2\pi\nu_{\mathrm{eu},0}\,e_t+\vec p\rangle_{\natural}$. The natural regulator is therefore the condition $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} \le \Lambda^2$ on the form, equivalently the central condition $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} \le \Lambda^2$ on the norm; and because the value is a real central scalar the regulator is diagonal in the two-sector decomposition $\mathbb{B} = \mathbb{B}_{\Psi} \oplus \mathbb{B}_{\Phi}$: it is **sector-blind**, respects the decomposition in the minimal sense of not mixing the sectors, but cannot assign them different scales.
+The renormalization group describes how the effective action depends on scale. Integrating out a shell of modes, $\Lambda/b < \sqrt{\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*}} < \Lambda$, produces a flow in the couplings, $\mu\,dg_i/d\mu = \beta_i(g)$, whose zeros are the fixed points. In the biquaternion framework the **wave biquaternion** $\tilde{P}_{\Phi} = iE\,e_t + \vec p_\Phi$ has biquaternion norm $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = N$, which is central; its Hermitian form, $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = 4\pi^{2}\nu_{\mathrm{eu}}^2 \ge 0$ on the material element $\tilde{P}_{\Phi,E} = ik_{\mathrm{eu},0}\,e_t+\vec p_\Phi$, is the Euclidean momentum squared and is positive without a rotation. The standard route to it is the Wick rotation, the alternative the Hermitian form, and the two agree by the identity $\langle 2\pi i\nu_{\mathrm{eu},0}\,e_t+\vec p,\,2\pi i\nu_{\mathrm{eu},0}\,e_t+\vec p\rangle_{*} = \langle -2\pi\nu_{\mathrm{eu},0}\,e_t+\vec p\rangle_{\natural}$. The natural regulator is therefore the condition $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} \le \Lambda^2$ on the form, equivalently the central condition $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} \le \Lambda^2$ on the norm; and because the value is a real central scalar the regulator is diagonal in the two-sector decomposition $\mathbb{B} = \mathbb{B}_{\Psi} \oplus \mathbb{B}_{\Phi}$: it is **sector-blind**, respects the decomposition in the minimal sense of not mixing the sectors, but cannot assign them different scales.
 
 The beta functions are standard, and their signs are checked on independent cases. For the scalar quartic coupling, the explicit shell integration gives
 
@@ -369,11 +369,11 @@ Three gaps are left visible. First, the framework supplies no action, so the bet
 | $\mathbb{B}_{\Phi}, \mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\mathbb{B}_{C} = \mathrm{span}_{\mathbb{R}}\{e_t, ie_t\}$ | Centre of the algebra; home of the scale, couplings, and beta functions |
 | $\mathbb{B}_{H}$ | Real-quaternion subspace; image of the standard (Wick) route |
-| $\tilde{P}_{\Phi} = iE\,e_t + \vec p$ | Wave biquaternion; material for real $E$ |
-| $\tilde{P}_{\Phi,E} = 2\pi i\nu_{\mathrm{eu},0}\,e_t + \vec p \in \mathbb{B}_{\Phi}$ | Euclidean wave biquaternion of the form route; $k_{\mathrm{eu},0}=2\pi\nu_{\mathrm{eu},0}$ |
+| $\tilde{P}_{\Phi} = iE\,e_t + \vec p_\Phi$ | Wave biquaternion; material for real $E$ |
+| $\tilde{P}_{\Phi,E} = 2\pi i\nu_{\mathrm{eu},0}\,e_t + \vec p_\Phi \in \mathbb{B}_{\Phi}$ | Euclidean wave biquaternion of the form route; $k_{\mathrm{eu},0}=2\pi\nu_{\mathrm{eu},0}$ |
 | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = N$ | Biquaternion norm; central; cutoff invariant |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*} = \mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*}) = \sum_{\imath} Q_{1,\imath}\,\overline{Q_{2,\imath}}$ | Hermitian form; $\mathrm{Sc}$ is half the $2\times2$ image trace; real and positive definite; carries the positivity of the cutoff |
-| $4\pi^{2}\nu_{\mathrm{eu}}^2 = \langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = \langle -2\pi\nu_{\mathrm{eu},0}\,e_t+\vec p\rangle_{\natural}$ (Euclidean) | Euclidean momentum squared; the two routes agree |
+| $4\pi^{2}\nu_{\mathrm{eu}}^2 = \langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = \langle -2\pi\nu_{\mathrm{eu},0}\,e_t+\vec p_\Phi\rangle_{\natural}$ (Euclidean) | Euclidean momentum squared; the two routes agree |
 | $\Lambda$, $b$, $\delta\ell = \log b$ | Cutoff, shell ratio, RG step toward the IR |
 | $\mu$ | Renormalization scale |
 | $\Gamma_{\imath}[\xi]$, $\Gamma_{\imath}^{(2)}$ | Wilsonian effective action and its second functional derivative |

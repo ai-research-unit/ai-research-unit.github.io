@@ -141,7 +141,7 @@ The QED row is the one that shows why the truncation is a stage. The classical a
 The three lists above are cut, and the cut needs a number that orders what is left; that number is the grading. A grading assigns to each coupling a power of the ordering parameter, and to each diagram the sum of its vertices' powers.
 
 $$
-\text{order of a diagram}=\sum_i \nu_i V_i ,
+\text{order of a diagram}=\sum_{\imath \nu_i V_i ,
 \qquad \nu_i \text{ the power carried by } g_i .
 $$
 
@@ -365,7 +365,7 @@ Two senses of relevant must be kept apart: the operator that grows as the scale 
 | $\nu_i$ | the power of $\varepsilon$ carried by the coupling $g_i$ |
 | $V_i$ | the number of vertices of type $i$ |
 | $T^{(n)}$ | the truncation operator that keeps orders up to $n$ |
-| $p$ | the total order of a diagram, $\sum_i\nu_iV_i$ |
+| $p$ | the total order of a diagram, $\sum_{\imath\nu_iV_i$ |
 | $Q$ | the scale of the observable, whose ratio to $\Lambda$ grades the list |
 | $\epsilon$ | the accuracy required of the answer |
 | $\mathcal O_i$, $d_i$ | an operator and its mass degree |

@@ -161,7 +161,7 @@ using $I(A:B) = 2 - S(\tilde{Ϛ}_{\Psi,AB})$. For this family the minimum of the
 
 The following table gives, for four Bell-diagonal states, the separability indicator $\sum_j|c_j|$ (the state is separable if and only if this is at most one), the bipartite entropy, the quantum mutual information $I(A:B)$, the classical mutual information $J(A|B)$ optimized over the three coordinate measurements, and the discord $D(A|B)$, all in bits. All entries were computed by explicit construction of the $4\times4$ state and evaluation of the entropies.
 
-| $(c_1,c_2,c_3)$ | $\sum_j|c_j|$ | $S(\tilde{Ϛ}_{\Psi,AB})$ | $I(A:B)$ | $J(A|B)$ | $D(A|B)$ |
+| $(c_1,c_2,c_3)$ | $\sum_j\lvertc_j\rvert$ | $S(\tilde{Ϛ}_{\Psi,AB})$ | $I(A:B)$ | $J(A\lvertB)$ | $D(A\lvertB)$ |
 |---|---|---|---|---|---|
 | $(0.3,\ 0,\ 0)$ | $0.30$ | $1.9341$ | $0.0659$ | $0.0659$ | $0.0000$ |
 | $(0.5,\ 0.3,\ 0.1)$ | $0.90$ | $1.6689$ | $0.3311$ | $0.1887$ | $0.1424$ |
@@ -274,12 +274,12 @@ with marginals $\tilde{Ϛ}_{\Psi,A} = \tilde{Ϛ}_{\Psi,B} = \tfrac12 e_t$ and en
 | $S(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\log_2\tilde{Ϛ}_{\Psi})$ | Von Neumann entropy (bits) |
 | $I(A:B) = S(\tilde{Ϛ}_{\Psi,A})+S(\tilde{Ϛ}_{\Psi,B})-S(\tilde{Ϛ}_{\Psi,AB})$ | Quantum mutual information |
 | $\tilde\Pi_{\mathrm{id},1,2} = \tfrac12(e_t\pm i\vec u)$ | Projective measurement on $B$ |
-| $J(A|B) = S(\tilde{Ϛ}_{\Psi,A})-S(A|\{\tilde\Pi_{\mathrm{id}}\})$ | Classical mutual information |
-| $D(A|B) = I(A:B)-\max J(A|B)$ | Quantum discord |
+| $J(A\lvertB) = S(\tilde{Ϛ}_{\Psi,A})-S(A\rvert\{\tilde\Pi_{\mathrm{id}}\})$ | Classical mutual information |
+| $D(A\lvertB) = I(A:B)-\max J(A\rvertB)$ | Quantum discord |
 | $c_j = 4\,\mathrm{S}(\tilde{Ϛ}_{\Psi,AB}\tilde{H}_{\Psi,j}^{*})$ | Correlation coefficients |
 | $\tilde{H}_{\Psi,j} = -\vec e_j\otimes\vec e_j$ | Tensor-product observables |
 | $\tilde{Ϛ}_{\Psi,AB} = \tfrac14(e_t\otimes e_t+\sum_j c_j(i\vec e_j)\otimes(i\vec e_j))$ | Bell-diagonal state |
-| $\sum_j|c_j|\leq1$ | Separability criterion (Bell-diagonal) |
+| $\sum_j\lvertc_j\rvert\leq1$ | Separability criterion (Bell-diagonal) |
 
 ## Further Reading
 

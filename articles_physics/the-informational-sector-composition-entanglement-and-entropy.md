@@ -237,7 +237,7 @@ and the deficit is $\log2$: **strong subadditivity is strict by a full bit on GH
 
 **The entropy of a part.** $S_A=-2\,\mathrm{Sc}(\rho_A\log\rho_A)$ with $\rho_A=2\,\mathrm{Sc}_B\,\rho_{AB}$.
 
-**The moments are explicit.** $Z_n=2\,\mathrm{Sc}\,\rho_A^n=\sum_i\eta_i^n$, the power sums of the reduced eigenvalues, and the replica identity is
+**The moments are explicit.** $Z_n=2\,\mathrm{Sc}\,\rho_A^n=\sum_{\imath\eta_i^n$, the power sums of the reduced eigenvalues, and the replica identity is
 
 $$
 Z_n=2^{n}\,\mathrm{Sc}\Bigl[(\rho_{AB})^{\otimes n}\,\mathsf C_n\Bigr],
@@ -297,7 +297,7 @@ $$\mathbb{C}e_t=\{Q:[Q,X]=0\ \forall X\}=\{Q:\text{fixed by every inner automorp
 
 - **The construction is finite-dimensional and non-relativistic in its composition rule.** The tensor product is the non-relativistic composition; the relativistic instance replaces it with the field algebra and the reduction with a partial trace over a type-III algebra, where the reduced state does not exist as a density matrix. The relativistic qubit's frame dependence is treated at the instance, not here.
 - **The area law's coefficient is imported.** No geometry, no cutoff and no dimension appear in this construction.
-- **The superselection reading is a grading, not a sector structure.** In the finite algebra the material/informational split is the $\pm1$ eigenspace decomposition of a real-structure involution; the centre is $\mathbb{C}\mathrm I$, so the only central projections are $0$ and $\mathrm I$ (from $c^{2}=c$) and there is no strict superselection — §*The Centre Is Picked Out Five Times* gives the five independent selections and the idempotent count. A genuine sector structure needs the infinite-volume limit, where characters replace central projections and disjointness replaces centrality — and there the two orderings of the limits fail to commute: in the mean-field magnet at $T=0.8$ the one-sided limits are $\pm0.7104118$ and the state at zero field is the symmetric mixture between them.
+- **The superselection reading is a grading, not a sector structure.** In the finite algebra the material/informational split is the $\pm1$ eigenspace decomposition of a real-structure involution; the centre is $\mathbb{C}\mathrm I$, so the only central projections are $0$ and $\mathrm I$ (from $c^{2}=c$) and there is no strict superselection — §*The Centre Is Picked Out Five Times, and That Is Why It Is *the* Classical* gives the five independent selections and the idempotent count. A genuine sector structure needs the infinite-volume limit, where characters replace central projections and disjointness replaces centrality — and there the two orderings of the limits fail to commute: in the mean-field magnet at $T=0.8$ the one-sided limits are $\pm0.7104118$ and the state at zero field is the symmetric mixture between them.
 - **Nothing here is a new inequality.** Every inequality quoted is standard and holds for density matrices; the contribution is the closed form and the reading.
 
 ## Summary
@@ -323,7 +323,7 @@ $$\mathbb{C}e_t=\{Q:[Q,X]=0\ \forall X\}=\{Q:\text{fixed by every inner automorp
 | $\mathbb{B}_\Psi,\mathbb{B}_\Phi$ | Hermitian and anti-Hermitian slices |
 | $S=\mathbb{C}^2$ | the defining module, the one-qubit carrier |
 | $e_t,\vec e_x,\vec e_y,\vec e_z$ | the units, $\vec e_{\imath}^2=-e_t$ |
-| $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ | a state, $|\vec s_\Psi|\le1$ |
+| $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ | a state, $\lvert\vec s_\Psi\rvert\le1$ |
 | $\tilde\Pi_\epsilon$ | the diagonal two-qubit candidate, $\epsilon\in\{\pm1\}^3$ |
 | $\omega$ | the alternating form of the one-qubit space |
 | $\mathsf J=i\otimes i$ | the central involution |

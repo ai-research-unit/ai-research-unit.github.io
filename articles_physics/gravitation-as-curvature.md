@@ -43,7 +43,7 @@ $$
 
 The magnitude is Newton's acceleration with one factor, and the factor is exactly $1/\sqrt{f}$. At $r=3M$ that factor is $\sqrt{3}$ and at $r=4M$ it is $\sqrt{2}$, both exact; at large $r$ it tends to one.
 
-| $r$ | $|a|$ with $M=1$ | $M/r^{2}$ | ratio |
+| $r$ | $\lverta\rvert$ with $M=1$ | $M/r^{2}$ | ratio |
 | --- | --- | --- | --- |
 | $3M$ | $0.1924500897$ | $0.1111111111$ | $\sqrt{3}$ |
 | $4M$ | $0.0883883476$ | $0.0625000000$ | $\sqrt{2}$ |

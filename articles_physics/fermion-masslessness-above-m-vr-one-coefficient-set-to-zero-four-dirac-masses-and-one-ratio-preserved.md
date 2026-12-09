@@ -153,7 +153,7 @@ This section is a boundary statement and not a claim of the phase, and it is her
 | stage | fermion mass | what sets it |
 | --- | --- | --- |
 | above $M_{\mathrm{VR}}$ | $0$ | $m=0$ and $\langle\Xi\rangle=0$ |
-| below $M_{\mathrm{VR}}$ | $3v|y|$ and $v|y|$ | $\langle\Xi\rangle=v\operatorname{diag}(-3,1,1,1)$ |
+| below $M_{\mathrm{VR}}$ | $3v\lverty\rvert$ and $v\lverty\rvert$ | $\langle\Xi\rangle=v\operatorname{diag}(-3,1,1,1)$ |
 
 So the phase's masslessness is not a property the fermions keep. The restructuring makes the mass, from the same coupling that was inert above it, and the four masses arrive in the ratio the zero was protecting. The sector's one quantitative statement, $m_{\ell}=3m_{q}$, is then falsified by the measurement: $m_{e}/m_{d}=0.109$ against a predicted $3$, a factor of about $27$.
 
@@ -206,7 +206,7 @@ What it buys is one exact ratio and one parameter. What it costs is that the pha
 | $m$ | the coefficient of the Dirac bilinear, set to zero; one real modulus after rephasing |
 | $\Xi$ | the Hermitian $4\times4$ scalar, $\mathbf{15}\oplus\mathbf1$ |
 | $D$ | $\operatorname{diag}(-3,1,1,1)$, the direction of the restructuring's vacuum |
-| $y$ | the single Yukawa number, one complex entry reduced to $|y|$ |
+| $y$ | the single Yukawa number, one complex entry reduced to $\lverty\rvert$ |
 | $\gamma_{m}$ | the anomalous dimension of $\bar\xi\xi$, a function of $g_{4}$ and $y$ |
 | $M_{\mathrm{VR}}$ | the restructuring scale, bounded below, not fixed |
 

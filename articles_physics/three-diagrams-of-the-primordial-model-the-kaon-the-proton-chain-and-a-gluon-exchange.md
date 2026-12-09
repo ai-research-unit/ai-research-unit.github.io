@@ -137,7 +137,7 @@ The comparison that the three diagrams make together.
 
 | diagram | vertices | propagators | group factor | the number it produces |
 | --- | --- | --- | --- | --- |
-| $K_L\to\mu e$ | $2$ leptoquark | $1$ heavy, same line | $1$ | $3.5\times10^{-12}$ at $|U|=1$ |
+| $K_L\to\mu e$ | $2$ leptoquark | $1$ heavy, same line | $1$ | $3.5\times10^{-12}$ at $\lvertU\rvert=1$ |
 | proton chain | $3$ leptoquark | $2$ heavy, three lines | $\epsilon_{abc}$ contraction | $M_X^{-10}$ |
 | gluon exchange | $2$ gluon | $1$ massless | $C_F=\tfrac43$ | a Casimir, not a rate |
 
@@ -157,11 +157,11 @@ And they do not close the loop. Every one is tree level. The muon channels need 
 
 | check | computation | result |
 | --- | --- | --- |
-| the kaon rate at $M_X=8.169\times10^{-15}$, $|U|=1$ | $g_4^{4}f_K^{2}m_\mu^{2}m_K/(128\pi M_X^{4})$ | $3.5\times10^{-12}$ |
+| the kaon rate at $M_X=8.169\times10^{-15}$, $\lvertU\rvert=1$ | $g_4^{4}f_K^{2}m_\mu^{2}m_K/(128\pi M_X^{4})$ | $3.5\times10^{-12}$ |
 | the measured limit | experiment | $4.7\times10^{-12}$ |
 | the group factor of the kaon diagram | two vertices on one line, diagonal propagator | $1$ |
 | the kaon channel selected | odd under $K^{0}\leftrightarrow\bar K^{0}$ | $K_L$ |
-| the $K_S$ residue | $|\epsilon_K|^{2}$ | $\sim10^{-20}$ |
+| the $K_S$ residue | $\lvert\epsilon_K\rvert^{2}$ | $\sim10^{-20}$ |
 | the proton's vertex count | one quark converted per vertex | $3$ |
 | the proton rate's power | dimension-nine operator, $m_p^{2d-7}/\Lambda^{2d-8}$ | $M_X^{-10}$ |
 | the dimension-six comparison | $d=6$ in the same formula | $M_X^{-4}$ |

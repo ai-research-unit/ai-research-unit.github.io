@@ -37,7 +37,7 @@ The one-loop potential's logarithm is a sum over every field of $\pm\tfrac14 m^{
 in the background $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $m^{2}=\phi^{2}k$:
 
 $$
-V_{\text{loop}}=\frac{\phi^{4}}{64\pi^{2}}\sum_{i}n_{i}k_{i}^{2}\Bigl(\ln\frac{\phi^{2}k_{i}}{\mu^{2}}-c_{i}\Bigr)
+V_{\text{loop}}=\frac{\phi^{4}}{64\pi^{2}}\sum_{\imath}n_{i}k_{i}^{2}\Bigl(\ln\frac{\phi^{2}k_{i}}{\mu^{2}}-c_{i}\Bigr)
 =\phi^{4}\Bigl[A\ln\frac{\phi^{2}}{\mu^{2}}+B\Bigr],
 $$
 
@@ -105,7 +105,7 @@ $$
 
 The sum rule is worth a line because it separates the two kinds of direction dependence. Writing
 $[t_{a},\mathsf U_{\mathrm{dir}}]$ in the basis and taking the trace gives
-$\sum_{a}w_{a}=2\sum_{i<j}(u_{i}-u_{j})^{2}=2\bigl(4\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}-(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}\bigr)$,
+$\sum_{a}w_{a}=2\sum_{\imath<j}(u_{i}-u_{j})^{2}=2\bigl(4\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}-(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}\bigr)$,
 which is direction-blind on the hyperplane and vanishes at the identity, where no generator is broken. The
 *sum of squares* is not direction-blind: it counts the broken generators weighted by how far apart the
 eigenvalues are, and it is four times larger at $D$ than at $E$ per broken generator. So the gauge sector

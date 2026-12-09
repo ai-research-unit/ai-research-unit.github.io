@@ -29,7 +29,7 @@ leading-log; the two-loop and the orbit-dependent corrections are stated as the 
 performed.
 
 **Position.** The central article of *Biquaternion Universe Primordial Model Massless-Traceless*. It assembles
-the coefficient, the rule and the direction comparison; §*The Particular Cases and Approximations* places it
+the coefficient, the rule and the direction comparison; *The Particular Cases and Approximations* places it
 among its limits, and §*The Neighbouring Objects* says what it is not.
 
 ## The Four Determinants
@@ -60,7 +60,7 @@ A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\mat
 $$
 
 $$
-B(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\sum_{i}h_{i}^{2}\ln h_{i}
+B(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\sum_{\imath}h_{i}^{2}\ln h_{i}
 +3g_{4}^{4}\sum_{a}w_{a}^{2}\ln\bigl(g_{4}^{2}w_{a}\bigr)
 -4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\ln\bigl(y^{2}\lambda^{2}\bigr)\Bigr)-\frac{3}{2}A,
 $$

@@ -298,9 +298,9 @@ The article established the following.
 | $\mathrm{ad}_{\tilde S_{\Psi,i}}(x)=[\tilde S_{\Psi,i},x]$ | Adjoint action (a derivation) |
 | $\tilde U_{\mathrm{gen},k}=i\vec e_{\imath}$ | The algebra's rank-$1$ tensor operator |
 | $(\tilde U_{\mathrm{gen}})^{(1)}_{\pm1}=\mp2\pi \sqrt2\tilde S_{\Psi,\pm}$ | Its spherical components |
-| $\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ | Matrix element |
+| $\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}\lvertT_{k,\imath}\rverts_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ | Matrix element |
 | $\langle s_{\mathrm{fin}}\|T^{(k)}\|s_{\mathrm{tot}}\rangle$ | Reduced matrix element |
-| $\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle$ | Clebsch–Gordan coefficient (Condon–Shortley) |
+| $\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu\lverts_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle$ | Clebsch–Gordan coefficient (Condon–Shortley) |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)=2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
 
 ## Further Reading

@@ -7,7 +7,7 @@
 
 Two orthonormal bases of a $d$-dimensional complex vector space are **mutually unbiased** when every vector of one has the same squared overlap, $1/d$, with every vector of the other. In this case a measurement in one basis yields no information whatever about a measurement in the other: the outcome distributions are as far from correlated as the formalism permits. Mutually unbiased bases are the extreme case of incompatible measurements, they underpin quantum key distribution, and a complete set of them permits the reconstruction of a state from the outcome probabilities of $d+1$ measurements.
 
-In the biquaternion framework the bases of the defining module are the idempotent bases of the Hermitian subspace. A basis of rays is a complete family of orthogonal rank-one idempotents, $\{\tilde\Pi_{\mathrm{id},i}\}$ with $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$ and $\sum_i\tilde\Pi_{\mathrm{id},i} = e_t$, and the Hilbert-space overlap between two rays is the normalised Hermitian form of their idempotents, read as the scalar pairing,
+In the biquaternion framework the bases of the defining module are the idempotent bases of the Hermitian subspace. A basis of rays is a complete family of orthogonal rank-one idempotents, $\{\tilde\Pi_{\mathrm{id},i}\}$ with $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$ and $\sum_{\imath\tilde\Pi_{\mathrm{id},i} = e_t$, and the Hilbert-space overlap between two rays is the normalised Hermitian form of their idempotents, read as the scalar pairing,
 
 $$
 \bigl|\langle \tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr).
@@ -148,7 +148,7 @@ The pattern — identity blocks on the diagonal, constant blocks off it — is t
 Let $\mathcal{B}_1,\dots,\mathcal{B}_{d+1}$ be a complete set of mutually unbiased bases of a state space of dimension $d$, with idempotents $\tilde\Pi_{\mathrm{id},i}^{(b)}$ and outcome probabilities $p_i^{(b)}=\langle\tilde{Ϛ}_{\Psi},\tilde\Pi_{\mathrm{id},i}^{(b)}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde{Ϛ}_{\Psi}{\tilde\Pi_{\mathrm{id},i}^{(b)}}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, whose reading at normalisation is $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}{\tilde\Pi_{\mathrm{id},i}^{(b)}}^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}{\tilde\Pi_{\mathrm{id},i}^{(b)}})$, the star being inert on $\mathbb{B}_{\Psi}$ and the unstarred value real and non-negative. Then
 
 $$
-\boxed{\;\tilde{Ϛ}_{\Psi} = \sum_{b=1}^{d+1}\sum_{i=1}^{d} p_i^{(b)}\,\tilde\Pi_{\mathrm{id},i}^{(b)} - e_t\;},
+\boxed{\;\tilde{Ϛ}_{\Psi} = \sum_{b=1}^{d+1}\sum_{\imath=1}^{d} p_i^{(b)}\,\tilde\Pi_{\mathrm{id},i}^{(b)} - e_t\;},
 $$
 
 for a state of unit trace (the matrix normalisation; for the qubit this is $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$), so the $d(d+1)$ probabilities determine the state linearly. For the qubit this is the statement that three measurements, each with two outcomes, fix the three Bloch components: the six probabilities determine $\tilde{Ϛ}_{\Psi}$, and the formula above reconstructs it.
@@ -197,7 +197,7 @@ $$
 \sum_{\imath\in\{x,y,z\}}\sum_{s=\pm}\frac{1}{3}\tilde\Pi_{\mathrm{id},s}(\vec u_{\imath}) = e_t ,
 $$
 
-and in general a complete set of $d+1$ mutually unbiased bases satisfies $\sum_{b=1}^{d+1}\sum_{i=1}^{d}\tilde\Pi_{\mathrm{id},i}^{(b)} = (d+1)e_t$, with uniform weight $1/(d+1)$. The identity was verified by explicit computation for the qubit. It is the operator statement that the six coordinate idempotents form a tight frame; the weight $1/(d+1)$ is not the same as the overlap $1/d$, and the difference between the two numbers is the reason the reconstruction formula above is an affine rather than a linear combination of the outcome probabilities.
+and in general a complete set of $d+1$ mutually unbiased bases satisfies $\sum_{b=1}^{d+1}\sum_{\imath=1}^{d}\tilde\Pi_{\mathrm{id},i}^{(b)} = (d+1)e_t$, with uniform weight $1/(d+1)$. The identity was verified by explicit computation for the qubit. It is the operator statement that the six coordinate idempotents form a tight frame; the weight $1/(d+1)$ is not the same as the overlap $1/d$, and the difference between the two numbers is the reason the reconstruction formula above is an affine rather than a linear combination of the outcome probabilities.
 
 ## The Two-Qubit Case
 
@@ -229,10 +229,10 @@ not $\tfrac14$. For example $|\langleΞ^{+}|\tilde{Ξ}\rangle\otimes|\tilde{Ξ}\
 
 **What it does.**
 
-- It identifies a basis of the defining module with an idempotent basis $\{\tilde\Pi_{\mathrm{id},i}\}$, $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$, $\sum_i\tilde\Pi_{\mathrm{id},i} = e_t$, and the overlap between rays with the normalised Hermitian form of idempotents, read as the scalar pairing.
+- It identifies a basis of the defining module with an idempotent basis $\{\tilde\Pi_{\mathrm{id},i}\}$, $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$, $\sum_{\imath\tilde\Pi_{\mathrm{id},i} = e_t$, and the overlap between rays with the normalised Hermitian form of idempotents, read as the scalar pairing.
 - It derives mutual unbiasedness of the three qubit bases directly from the pairwise orthogonality of the imaginary units, giving $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},s}(\vec u_j)\tilde\Pi_{\mathrm{id},s_2}(\vec u_{\imath})^{*}) = \tfrac12$ for $j\neq k$.
 - It exhibits the maximal set: three bases for the qubit, with the explicit block-form overlap matrix.
-- It gives the reconstruction formula $\tilde{Ϛ}_{\Psi} = \sum_b\sum_i p_i^{(b)}\tilde\Pi_{\mathrm{id},i}^{(b)} - e_t$ and verifies it for the qubit.
+- It gives the reconstruction formula $\tilde{Ϛ}_{\Psi} = \sum_b\sum_{\imath p_i^{(b)}\tilde\Pi_{\mathrm{id},i}^{(b)} - e_t$ and verifies it for the qubit.
 - It shows that the tensor product does not preserve maximality of MUB sets, and that the Bell basis is not unbiased with respect to the product basis.
 
 **What it does not.**
@@ -256,7 +256,7 @@ not $\tfrac14$. For example $|\langleΞ^{+}|\tilde{Ξ}\rangle\otimes|\tilde{Ξ}\
 
 ## Summary
 
-A basis of the defining module is an idempotent basis of $\mathbb{B}_{\Psi}$: a complete orthogonal family of rank-one idempotents, $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$ and $\sum_i\tilde\Pi_{\mathrm{id},i} = e_t$. Two bases are mutually unbiased when the normalised Hermitian form of any idempotent of one with any idempotent of the other equals $1/d$; equivalently, when every ray of one has squared overlap $1/d$ with every ray of the other. For the native qubit the maximum number of mutually unbiased bases is $d+1 = 3$, and they are the eigenbases of the three imaginary units:
+A basis of the defining module is an idempotent basis of $\mathbb{B}_{\Psi}$: a complete orthogonal family of rank-one idempotents, $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$ and $\sum_{\imath\tilde\Pi_{\mathrm{id},i} = e_t$. Two bases are mutually unbiased when the normalised Hermitian form of any idempotent of one with any idempotent of the other equals $1/d$; equivalently, when every ray of one has squared overlap $1/d$ with every ray of the other. For the native qubit the maximum number of mutually unbiased bases is $d+1 = 3$, and they are the eigenbases of the three imaginary units:
 
 $$
 \mathcal{B}_{\imath} = \bigl\{\tfrac12(e_t+i\vec u_{\imath}),\ \tfrac12(e_t-i\vec u_{\imath})\bigr\}, \qquad k=1,2,3 .
@@ -279,13 +279,13 @@ The overlap matrix of the six pure states has identity blocks on the diagonal an
 | $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion units, $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Central scalar imaginary |
 | $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$ | Rank-one idempotents along $\vec u$ |
-| $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$, $\sum_i\tilde\Pi_{\mathrm{id},i} = e_t$ | Idempotent basis |
+| $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$, $\sum_{\imath\tilde\Pi_{\mathrm{id},i} = e_t$ | Idempotent basis |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id},2}^{*})$ | Overlap of two idempotents, read in the Hermitian form |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},i}^{(b)}\tilde\Pi_{\mathrm{id},j}^{(b_2)}) = 1/d$ for $b\neq b_2$ | Mutual unbiasedness |
 | $\mathcal{B}_{\imath} = \{\tilde\Pi_{\mathrm{id},1,2}(\vec u_{\imath})\}$ | The three coordinate bases |
 | $\tilde Q_x=i\vec e_x,\ \tilde Q_y=i\vec e_y,\ \tilde Q_z=i\vec e_z$ | Hermitian involutions defining the bases |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},s}(\vec u_j)\tilde\Pi_{\mathrm{id},s_2}(\vec u_{\imath})^{*}) = \tfrac12$ ($j\neq k$) | Unbiasedness of the coordinate bases |
-| $\tilde{Ϛ}_{\Psi} = \sum_b\sum_i p_i^{(b)}\tilde\Pi_{\mathrm{id},i}^{(b)} - e_t$ | Reconstruction from a complete MUB set |
+| $\tilde{Ϛ}_{\Psi} = \sum_b\sum_{\imath p_i^{(b)}\tilde\Pi_{\mathrm{id},i}^{(b)} - e_t$ | Reconstruction from a complete MUB set |
 | $\tilde\Pi_{\mathrm{id},\epsilon}$ | Bell idempotents (maximally entangled basis) |
 | $4\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\epsilon} \tilde\Pi_{\mathrm{id,prod}}) = \tfrac12$ | Bell basis is biased relative to the product basis |
 

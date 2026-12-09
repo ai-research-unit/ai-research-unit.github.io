@@ -35,7 +35,7 @@ The distinction between the first list and the second is the distinction between
 The four-momentum of a particle of rest mass $m$ and velocity $\vec v$ is the element of the material sector $\mathbb{B}_{\Phi}$
 
 $$
-\tilde{P}_{\Phi} \;=\; m\tilde{V}_{\Phi} \;=\; \gamma m\left(i\,e_t + \vec v\right) \;=\; i\,E\,e_t + \vec p,
+\tilde{P}_{\Phi} \;=\; m\tilde{V}_{\Phi} \;=\; \gamma m\left(i\,e_t + \vec v\right) \;=\; i\,E\,e_t + \vec p_\Phi,
 $$
 
 with $\gamma = (1-\vec v^{2})^{-1/2}$, $E=\gamma m$ the relativistic energy and $\vec p=\gamma m\vec v$ the three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is purely imaginary and the vector part is real, which is exactly the defining shape of the material sector; the same holds for the four-velocity $\tilde{V}_{\Phi}$. The four-velocity is the four-momentum divided by one number, $m$, and that single number is where the mass enters.
@@ -45,7 +45,7 @@ with $\gamma = (1-\vec v^{2})^{-1/2}$, $E=\gamma m$ the relativistic energy and 
 Because the biquaternion norm of a four-vector of the material sector is $\langle\tilde R_\Phi\rangle_{\natural} = -{r'_{t}}^2 +r_x^2+r_y^2+r_z^2$ for $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$, the norm of the four-momentum is
 
 $$
-\langle\tilde{P}_{\Phi}\rangle_{\natural} \;=\; -E^2 + \vec p^2 \;=\; -m^2,
+\langle\tilde{P}_{\Phi}\rangle_{\natural} \;=\; -E^2 + \vec p_\Phi^2 \;=\; -m^2,
 $$
 
 the last equality being the ordinary mass-shell relation $E^2=\vec p^2+m^2$. The four-velocity carries the same norm for every particle, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$, and the two statements are the same statement multiplied by $m^2$:
@@ -108,7 +108,7 @@ $$
 
 At $m=0$ the expression is exactly $1$ for every $|\vec p|$, with no limiting procedure: the null shell is $E=|\vec p|$ at every momentum, so the speed is $1$ at every momentum. For $m>0$ the speed increases monotonically towards the unit speed as $m\to0$ but never reaches it, as the table shows at fixed $|\vec p|$ with $m/|\vec p|$ the ratio that varies.
 
-| $m/|\vec p|$ | $E/|\vec p|$ | $v$ | $\langle\tilde{P}_{\Phi}\rangle_{\natural}/|\vec p|^{2}$ |
+| $m/\lvert\vec p\rvert$ | $E/\lvert\vec p\rvert$ | $v$ | $\langle\tilde{P}_{\Phi}\rangle_{\natural}/\lvert\vec p_\Phi\rvert^{2}$ |
 |---|---|---|---|
 | $1$ | $1.414214$ | $0.707107$ | $-1.000000$ |
 | $0.5$ | $1.118034$ | $0.894427$ | $-0.250000$ |
@@ -121,7 +121,7 @@ At $m=0$ the expression is exactly $1$ for every $|\vec p|$, with no limiting pr
 
 ### Mass is a value, not a structure
 
-Every statement in the previous section is a statement about the *shape* of the theory: which locus is special, which quantity is invariant, which configurations are forbidden. None of them is a statement about the *value* of $m$. The mass enters the four-momentum as a single free real multiplicative constant on the four-velocity, $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}$, and the algebra treats every value alike. A massive four-momentum is exactly as native to $\mathbb{B}_{\Phi}$ as a null one: the check above confirmed that $\tilde{P}_{\Phi}=iEe_t+\vec p$ lies in the material sector for every $m$, null or not, with $N=-m^2$ in every case.
+Every statement in the previous section is a statement about the *shape* of the theory: which locus is special, which quantity is invariant, which configurations are forbidden. None of them is a statement about the *value* of $m$. The mass enters the four-momentum as a single free real multiplicative constant on the four-velocity, $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}$, and the algebra treats every value alike. A massive four-momentum is exactly as native to $\mathbb{B}_{\Phi}$ as a null one: the check above confirmed that $\tilde{P}_{\Phi}=iEe_t+\vec p_\Phi$ lies in the material sector for every $m$, null or not, with $N=-m^2$ in every case.
 
 The cone marks the value $m=0$ and only that value. Distinguishing a value is not supplying it. The cone tells us that if a particle is massless its four-momentum is a zero divisor; it does not tell us that any particle is massless.
 
@@ -151,7 +151,7 @@ A separate input, often blurred with masslessness, is the transversality of the 
 
 ### The null momentum is an idempotent multiple
 
-The null element has a second face, and it is the one that connects the material and informational sectors. For a null four-momentum $\tilde{P}_{\Phi}=iEe_t+\vec p$ with $\vec u=\vec p/|\vec p|$,
+The null element has a second face, and it is the one that connects the material and informational sectors. For a null four-momentum $\tilde{P}_{\Phi}=iEe_t+\vec p_\Phi$ with $\vec u=\vec p/|\vec p|$,
 
 $$
 \boxed{\ \tilde{P}_{\Phi} \;=\; 2i\,E\,\tilde\Pi_{\mathrm{id}}(-\vec u)\ },
@@ -187,7 +187,7 @@ The division of the article, in one table. Each row is a statement about the pho
 | The propagation speed is $1$ | Given | the cone article's $\Box_\Phi$ computation |
 | The speed is frame-independent | Derived | multiplicativity of the norm; verified on 100 rotors |
 | A null four-momentum has no rest frame | Derived | invariance of $\langle\cdot\rangle_{\natural}$ and the sign of $\langle\cdot\rangle_{\natural}$ at rest; verified |
-| The massless particle moves at the unit speed for every $|\vec p|$ | Derived | the null shell; verified on 100 momenta |
+| The massless particle moves at the unit speed for every $\lvert\vec p\rvert$ | Derived | the null shell; verified on 100 momenta |
 | The null momentum is a scaled idempotent of $\mathbb{B}_{\Psi}$ | Derived | the idempotent form of the real cone; verified |
 | The value $m=0$ | Inserted | the field equation; not fixed by the algebra |
 | Any mass scale at all | Inserted | the algebra is scale-invariant; no scale is native |
@@ -205,7 +205,7 @@ The division of the article, in one table. Each row is a statement about the pho
 
 ## Summary
 
-The four-momentum of a particle is $\tilde{P}_{\Phi}=iEe_t+\vec p$, an element of the material sector whose biquaternion norm is $-m^2$; mass is the value of the invariant, and for a massless particle the shell is the level set $N=0$, which is the zero-divisor cone. The cone derives, without further input, that the massless shell is the only level set that is a cone, that the propagation speed is $1$ and is the same in every frame by the multiplicativity of the norm, that a null four-momentum has no rest frame, and that a massless particle moves at the unit speed for every momentum. The null four-momentum is moreover a scaled idempotent of the informational sector, so the cone of the material sector is the scaled image of the idempotent sphere, and the lightlike momentum and a rank-one pure state are one element read in two sectors.
+The four-momentum of a particle is $\tilde{P}_{\Phi}=iEe_t+\vec p_\Phi$, an element of the material sector whose biquaternion norm is $-m^2$; mass is the value of the invariant, and for a massless particle the shell is the level set $N=0$, which is the zero-divisor cone. The cone derives, without further input, that the massless shell is the only level set that is a cone, that the propagation speed is $1$ and is the same in every frame by the multiplicativity of the norm, that a null four-momentum has no rest frame, and that a massless particle moves at the unit speed for every momentum. The null four-momentum is moreover a scaled idempotent of the informational sector, so the cone of the material sector is the scaled image of the idempotent sphere, and the lightlike momentum and a rank-one pure state are one element read in two sectors.
 
 The cone does not derive masslessness. The mass enters as a single free real scale on the four-velocity, $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}$, and the algebra treats every value alike; there is a structural reason, namely that the norm is homogeneous and the cone is scale-invariant, so the algebra contains no preferred scale and cannot manufacture one. The mass term is a term in the dynamics, and the massless and massive cases are the Maxwell and Proca alternatives, equally writable. The cone **marks** the massless case — sharply, uniquely, and non-trivially — and does not **choose** it. The correct statement is a conditional whose antecedent is empirical: if the field is massless, then the cone is its shell and all the derived consequences follow.
 
@@ -220,9 +220,9 @@ The cone does not derive masslessness. The mass enters as a single free real sca
 | $\mathbb{B}_{\Psi} = \mathrm{span}_\mathbb{R}\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$ | Informational (Hermitian) sector |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material coordinate; $\langle\tilde R_\Phi\rangle_{\natural}=-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
 | $\langle\tilde R_\Phi\rangle_{\natural}=0$ | The light cone; the material part of the zero-divisor set $\mathcal{Z}$ |
-| $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iEe_t+\vec p$ | Four-momentum, in $\mathbb{B}_{\Phi}$; $E=\gamma m$, $\vec p=\gamma m\vec v$ |
+| $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iEe_t+\vec p_\Phi$ | Four-momentum, in $\mathbb{B}_{\Phi}$; $E=\gamma m$, $\vec p=\gamma m\vec v$ |
 | $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ | Four-velocity, in $\mathbb{B}_{\Phi}$; $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ |
-| $\langle\tilde{P}_{\Phi}\rangle_{\natural}=-E^2+\vec p^2=-m^2$ | Mass shell as a norm condition |
+| $\langle\tilde{P}_{\Phi}\rangle_{\natural}=-E^2+\vec p_\Phi^2=-m^2$ | Mass shell as a norm condition |
 | $m^2=-\langle\tilde{P}_{\Phi}\rangle_{\natural}$ | Mass as the value of the invariant |
 | $E=\lvert\vec p\rvert$ | The null shell, $m=0$; equivalently $\langle\tilde{P}_{\Phi}\rangle_{\natural}=0$ |
 | $v=\lvert\vec p\rvert/E$ | Speed from the shell; $v=1$ exactly at $m=0$ |

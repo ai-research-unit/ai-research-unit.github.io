@@ -127,7 +127,7 @@ because $\mathbb M$ commutes with $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\math
 **The spectral form.** In the flavour basis where $\Xi_{0}$ is diagonal, the propagator is diagonal too:
 
 $$
-S_{F}(p)=\sum_{i=1}^{4}\frac{-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_{i}}{p^{2}+m_{i}^{2}}\;P_{i},
+S_{F}(p)=\sum_{\imath=1}^{4}\frac{-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_{i}}{p^{2}+m_{i}^{2}}\;P_{i},
 \qquad P_{i}=\lvert i\rangle\langle i\rvert,
 $$
 

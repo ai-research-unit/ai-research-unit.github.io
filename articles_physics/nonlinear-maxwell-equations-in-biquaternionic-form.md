@@ -279,7 +279,7 @@ $$
 so the quadratic form is concentrated on the singularity, and for $n$ singularities the general equation is its (14.22),
 
 $$
-\tfrac{1}{2}\bigl(F^{*}DF\bigr) = \sum_{i=1}^{n}\frac{dP_i}{dr'_t}\,\delta(\vec r - \vec r_i(r'_t)).
+\tfrac{1}{2}\bigl(F^{*}DF\bigr) = \sum_{\imath=1}^{n}\frac{dP_i}{dr'_t}\,\delta(\vec r - \vec r_i(r'_t)).
 \tag{14.22}
 $$
 

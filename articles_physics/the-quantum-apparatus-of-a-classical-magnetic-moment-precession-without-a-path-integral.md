@@ -97,7 +97,7 @@ The classical magnetic moment has a rotor and no path integral. The Larmor equat
 | --- | --- |
 | $\vec\mu$ | the classical magnetic moment |
 | $\gamma$ | the gyromagnetic ratio |
-| $\omega_L=|\gamma|B$ | the Larmor frequency |
+| $\omega_L=\lvert\gamma\rvertB$ | the Larmor frequency |
 | $R_{\vec B}(-\gamma Bt)$ | the rotor solution |
 
 ## Further Reading

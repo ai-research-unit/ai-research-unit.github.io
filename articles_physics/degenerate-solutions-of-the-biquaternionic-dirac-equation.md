@@ -259,7 +259,7 @@ The sector keeps a direction and a weight and has no frame. That is what makes i
 
 ## The Sector $\Sigma_{00}$: a Nilpotent
 
-### The Condition and Its Form
+### The Condition and Its Form for $\Sigma_{00}$
 
 The second sector is $\Sigma_{00}=\{\tilde\Xi^{2}=0,\ \tilde\Xi\neq0\}$. Its only eigenvalue is $0$, its minimal polynomial is $X^{2}$ off the apex, and it has no spectral decomposition at all: no non-trivial idempotent commutes with a non-zero nilpotent.
 
@@ -279,7 +279,7 @@ Written in real coordinates $\vec Q=\vec\rho+i\vec\rho'$ the two equations are $
 
 **In the matrix model.** The sector is the set of rank-one matrices with zero trace, and Cayley–Hamilton reads $M^{2}=0$ directly.
 
-### The Split of a Degenerate Field in This Sector
+### The Split of a Degenerate Field in $\Sigma_{00}$
 
 With the same momentum, the polarization $\tilde\Xi_{0}=\vec e_x+i\vec e_y$ gives
 
@@ -301,7 +301,7 @@ the cross terms cancelling because the quaternion units anticommute.
 
 **The image is the kernel.** In the matrix model the image of left multiplication is the set of elements whose columns lie in the image of $\tilde\Xi$, and the kernel is the set whose columns lie in the kernel of $\tilde\Xi$. Both are of complex dimension two, and the image lies inside the kernel because $\tilde\Xi^{2}=0$. The element sends the algebra onto the plane it kills, and a nilpotent of index two is a shift.
 
-### The Physical Interpretation
+### The Physical Interpretation of $\Sigma_{00}$
 
 The element is pure, and a nilpotent is neither Hermitian nor anti-Hermitian, so it lies in neither $\mathbb{B}_\Phi$ nor $\mathbb{B}_\Psi$. A physical four-momentum has a non-zero scalar part, so no momentum is a nilpotent and this sector carries no momentum of its own.
 

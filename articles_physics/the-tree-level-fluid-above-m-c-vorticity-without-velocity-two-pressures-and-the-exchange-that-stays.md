@@ -132,7 +132,7 @@ The quartic contributes nothing at the vacuum, and this is the exact statement o
 The trace identity holds and is trivial at the vacuum.
 
 $$
-\rho-3p=4V-\sum_{i}\dot\Xi_{i}^{2}.
+\rho-3p=4V-\sum_{\imath}\dot\Xi_{i}^{2}.
 $$
 
 At $\rho=0$ both sides vanish, so the identity is satisfied by the empty state and carries no information there. What it carries is the statement that only the scalar sector fills the trace, which is a property of the stress tensor and not of the state, and which the mean-field article turns into a thermometer.

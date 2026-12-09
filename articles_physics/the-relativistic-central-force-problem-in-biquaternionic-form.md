@@ -83,7 +83,7 @@ with the proper time or the coordinate time giving the same vanishing because th
 
 ### The Mass-Shell Relation and the Radial Momentum
 
-The relativistic content enters through the mass-shell relation for the four-momentum. With $\tilde{P}_{\Phi}=iE\,e_t+\vec p$ and the biquaternion norm $\langle\tilde{P}_{\Phi}\rangle_{\natural}=\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-E^2+\vec p^2$, the on-shell condition with the potential included is
+The relativistic content enters through the mass-shell relation for the four-momentum. With $\tilde{P}_{\Phi}=iE\,e_t+\vec p_\Phi$ and the biquaternion norm $\langle\tilde{P}_{\Phi}\rangle_{\natural}=\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-E^2+\vec p_\Phi^2$, the on-shell condition with the potential included is
 
 $$
 (E-V)^2=\vec p^2+m^2 .
@@ -376,7 +376,7 @@ In the limit $v\to0$ the frequency tends to unity, the orbit becomes the conic o
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra; $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$; central $i$ |
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\vec r,\vec p,\vec v,\vec F$ | Position, momentum, velocity, force: real vectors in $\operatorname{span}\{\vec e_x,\vec e_y,\vec e_z\}$ |
-| $\vec L=\vec r\times\vec p=\tfrac12[\vec r,\vec p]$, $L=|\vec L|$ | Angular momentum and its magnitude; vector part of $\vec r\vec p$ |
+| $\vec L=\vec r\times\vec p=\tfrac12[\vec r,\vec p]$, $L=\lvert\vec L\rvert$ | Angular momentum and its magnitude; vector part of $\vec r\vec p$ |
 | $V(r)$, $F(r)=-dV/dr$ | Central potential energy; radial force component |
 | $\kappa$ | Inverse-square coupling; $\kappa>0$ attractive; $\kappa=GMm$ for gravity |
 | $E=\gamma m+V(r)$ | Conserved total energy, including the rest energy |

@@ -11,7 +11,7 @@
 
 The answer, in one table. The sections below unpack these seven rows; each carries its own two-column table, so the substitution can be read down one side of the page.
 
-Two rows carry a caveat that is stated in full later and should not be lost here. *Continuity* and *charges* are exact for the **condensate**; for the **source** they hold only as far as the Yukawa is flavour-blind (§*The Charge That Returns*). The table states the condensate's case, which is unconditional.
+Two rows carry a caveat that is stated in full later and should not be lost here. *Continuity* and *charges* are exact for the **condensate**; for the **source** they hold only as far as the Yukawa is flavour-blind (§*The Charge That Returns, and the Source That Decides*). The table states the condensate's case, which is unconditional.
 
 | | parent, $g_{4}\ne0$ | this case, $g_{4}=0$ |
 |---|---|---|
@@ -461,7 +461,7 @@ The five strongest objections, with their short answers; the arguments follow.
 
 "If nothing is charged under the fifteen, the charges are unobservable and the result is empty." Correct on the first half, and it is the content rather than an objection to it. The parent's claim is that above VR there is a current and no charge; this article supplies the complementary half — charges exist, and nothing gauges them. Observability is a below-VR question, and everything here is above VR only.
 
-"$U(4)$ has sixteen generators, so the count should be sixteen." The centre acts trivially on $\Xi$, since $e^{i\alpha}\Xi e^{-i\alpha}=\Xi$, so the faithful group is $\mathrm{PU}(4)$; and the sixteenth current vanishes identically for any Hermitian $\Xi$. Fifteen is the count of what a Hermitian matrix can be charged under, not the dimension of $U(4)$ — §*The Charge That Returns* computes the vanishing.
+"$U(4)$ has sixteen generators, so the count should be sixteen." The centre acts trivially on $\Xi$, since $e^{i\alpha}\Xi e^{-i\alpha}=\Xi$, so the faithful group is $\mathrm{PU}(4)$; and the sixteenth current vanishes identically for any Hermitian $\Xi$. Fifteen is the count of what a Hermitian matrix can be charged under, not the dimension of $U(4)$ — §*The Charge That Returns, and the Source That Decides* computes the vanishing.
 
 "A zero coupling is a degenerate point, so this is the theory's limit and not a theory." [The action article](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html) answers this and the answer is not repeated here: at the value the gauge transformations commute and no power series in $g_{4}$ reproduces that, since every finite order still carries the non-abelian structure. That argument is what files this as a case; this article only adds that the fluid's exhibits — passive vorticity, fifteen inert charges — are the same fact seen from the chart.
 

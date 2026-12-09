@@ -72,7 +72,7 @@ $$
 
 The partition is by truth values, so it is exhaustive by construction and needs no theorem. What needs a theorem is that the four truth values are four degeneration patterns of one quadratic, and that the two cones have the arrangement stated.
 
-### The Four Regimes
+### The Four Regimes, in Brief
 
 The characteristic polynomial reads both predicates at once.
 
@@ -91,7 +91,7 @@ The norm is the constant term and the vector square is the discriminant. So $N=0
 
 The last column is the interpretation and the first four columns are algebra. The entry argues the passage from one to the other and does not assume it.
 
-### Independence
+### Independence, in Brief
 
 Neither cone contains the other, and two witnesses settle it.
 
@@ -122,7 +122,7 @@ On that set, and only there, the two gradients are equal. The cones are therefor
 
 The coincidence is exact and not an accident. A square-zero element has $Q_t=0$, so the scalar coordinate is absent from both invariants, and the two invariants become the same function of the vector part.
 
-### The Chain of Invariants
+### The Chain of Invariants, in Brief
 
 Three invariants separate three different numbers of types.
 
@@ -136,7 +136,7 @@ The count is of degeneration patterns and not of values. The norm forgets the tr
 
 The six strata are the four regimes with two of them split. The regime $\Sigma_{10}$ splits into the punctured scalar line and the Jordan part, and the regime $\Sigma_{00}$ splits into the origin and the non-zero nilpotents.
 
-### The Two Decompositions
+### The Two Decompositions, in Brief
 
 One decomposition follows the discriminant and the other follows the norm.
 
@@ -151,7 +151,7 @@ One decomposition follows the discriminant and the other follows the norm.
 
 The two failures sit in opposite mixed regimes. The Jordan part is invertible with no eigenbasis. A null element with two modes is a zero divisor with no polar decomposition. Neither failure implies the other.
 
-### The Two Operators
+### The Two Operators, in Brief
 
 Two operators attached to one element have their singular loci exactly on the two cones.
 
@@ -169,7 +169,7 @@ $$
 
 **The sandwich is singular exactly on the norm cone and the derivation is nilpotent exactly on the discriminant cone.** Each operator therefore measures one predicate and is blind to the other, and the pair of them is a second reading of the partition.
 
-### Two Unipotent Motions
+### Two Unipotent Motions, in Brief
 
 The product of two unipotents leaves its regime, and its type is decided by one number.
 

@@ -116,7 +116,7 @@ $$
 
 A printed list that takes $iD$ as a member gives $24+4+4=32$ instead, and its extra $4$ belongs to a sum: $iD$'s four entries sit on the same four diagonal cells that the three frame directions already occupy. The count of vertex positions is therefore a basis statement; the selection rule below is not.
 
-The second $30$ is the conjugate half, where the vertex is $-t_{a}^{T}$ and every entry is reversed with a minus. The two halves have the same count and the opposite sign, which is the statement §*The Conjugate Half* makes precise.
+The second $30$ is the conjugate half, where the vertex is $-t_{a}^{T}$ and every entry is reversed with a minus. The two halves have the same count and the opposite sign, which is the statement §*The Conjugate Half, and Where the Minus Actually Sits* makes precise.
 
 What the first row forbids is lepton flavour. No generator has an entry joining the lepton line to itself except the diagonal weight on it, so no connection vertex can turn one lepton into another. That is [the lepton-flavour article](lepton-flavour-in-the-primordial-model.html)'s structural result, and here it is one row of a table.
 

@@ -387,7 +387,7 @@ and the framework's contribution is to name the two sides: the fermion is an ele
 | $\epsilon_{\imath\jmath}$ | Antisymmetric symbol, $\epsilon_{01}=+1$ |
 | $\xi_{\mathrm{scl}}$ | The real boson field, central |
 | $\alpha$ | Short-distance cutoff in the dictionary |
-| $\theta_{\mathrm{cen}}$ | Phase of the mass, $m=|m|e^{i\theta_{\mathrm{cen}}}$; also the $\theta_{\mathrm{vac}}$-vacuum angle |
+| $\theta_{\mathrm{cen}}$ | Phase of the mass, $m=\lvertm\rverte^{i\theta_{\mathrm{cen}}}$; also the $\theta_{\mathrm{vac}}$-vacuum angle |
 | $\Box_\Phi$ | The d'Alembertian (*Operator and Calculus Conventions*); the boson's free equation is $\Box_\Phi\xi_{\mathrm{scl}}=0$ |
 | $\beta=2\sqrt\pi$ | Sine-Gordon coupling |
 | $:\!\exp(i\theta_{\mathrm{cen}}\xi_{\mathrm{scl}})\!:$ | Vertex operator; dimension $\theta_{\mathrm{cen}}^2/4\pi$ on the full field and $\theta_{\mathrm{cen}}^2/8\pi$ on one half |

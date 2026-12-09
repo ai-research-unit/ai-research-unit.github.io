@@ -69,11 +69,11 @@ Why wave numbers rather than wavelengths. A derivative carries an inverse length
 Conservation is a sum, and that settles it. Energies and momenta add, so the coefficients add, and the element adds:
 
 $$
-\tilde\Upsilon_{\Phi}=\sum_i\tilde\Upsilon_{\Phi,i},
+\tilde\Upsilon_{\Phi}=\sum_{\imath\tilde\Upsilon_{\Phi,i},
 \qquad
-\nu_t^{\prime}=\sum_i \nu_{t,i}^{\prime},
+\nu_t^{\prime}=\sum_{\imath \nu_{t,i}^{\prime},
 \qquad
-\vec\nu_{\Phi}=\sum_i\vec\nu_{\Phi,i},
+\vec\nu_{\Phi}=\sum_{\imath\vec\nu_{\Phi,i},
 $$
 
 for the parts of a state and for the products of a collision. One sum replaces three, because the three coefficients travel in one element. Wavelengths do not add: the wavelength of a sum is the reciprocal of a sum of reciprocals. A conservation law written in wavelengths is a statement about harmonics, and a conservation law written in wave numbers is a statement about addition. That is the whole reason a quantum field is discussed in wave numbers.
@@ -355,7 +355,7 @@ It is the wave number at which the one-particle description ends. A probe must c
 
 The number itself says four things at once. It is the wave number of the field in its own rest frame; it is the mass measured in quanta of action, $\nu_m=m$; it is the coefficient the mass term of every operator in the series carries; and it is the fixed side of the triangle, the one the state cannot move. The four are one number, and the sections below take them in that order.
 
-### The Distance It Inverts To
+### The Mass Length
 
 One radian of the rest-frame phase. The field at rest oscillates as $e^{-2\pi i \nu_m t}$, and the distance light covers in the time $t$ is $L=t$, so the phase as a function of that distance is $-2\pi\nu_mL$. It turns by one radian over
 
@@ -550,7 +550,7 @@ The state is a clock and a ruler at once. The temporal part of the same phase is
 
 A change of momentum is a change of the winding. Multiply the momentum by two and the wave number doubles. There is no other content in the definition, which is why the momentum wave number is the easiest of the three to change and the hardest to mistake for a property of the particle.
 
-### The Distance It Inverts To
+### The Momentum Length
 
 One radian of the spatial phase. The distance over which the phase of the state turns by one radian is
 
@@ -726,7 +726,7 @@ A wave whose spatial entry is $\vec\nu_{\Phi}$ and whose temporal entry is $\nu_
 
 The clock of any process. A reaction whose energy changes by $\delta E$ has a phase that turns at $2\pi\delta E=2\pi\delta\nu_t^{\prime}$, and the inverse of that wave number is the distance light covers in the corresponding time. Every oscillation, every beat and every interference term in the series can be read as a wave number this way, and the reading is exact: the energy wave number of the difference is the wave number of the beat.
 
-### The Distance It Inverts To
+### The Energy Length
 
 One radian of the temporal phase, measured in light travel. Since $\nu_t^{\prime}=\omega/(2\pi)$, the phase of a plane wave read along the path of a light ray is $-2\pi\nu_t^{\prime} L$ with $L=t$, so the phase turns by one radian over
 

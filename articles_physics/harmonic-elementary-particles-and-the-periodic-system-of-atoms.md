@@ -399,7 +399,7 @@ The corpus's relation to this part of the programme is therefore the same as to 
 | $r_{,\imath} = r_{\imath}/r$ | Direction cosines; $\sum_{\imath\in\{x,y,z\}} r_{,\imath}^2 = 1$ |
 | $\tilde{\Sigma}_{\Psi} = \tfrac12\tilde J_{\Phi,\mathrm{eg}}\circ\tilde J_{\Phi,\mathrm{eg}}^{*}$ | Energy–momentum biquaternion |
 | $\tilde J_{\Phi,\mathrm{eg}}^{*} = \bar s - \bar{\vec V}$ | Vector-negating, coefficient-conjugating conjugation |
-| $W = \tfrac12(|s|^2 + \|\vec V\|^2)$ | Energy density (scalar part of $\tilde{\Sigma}_{\Psi}$) |
+| $W = \tfrac12(\lverts\rvert^2 + \|\vec V\|^2)$ | Energy density (scalar part of $\tilde{\Sigma}_{\Psi}$) |
 | $\vec P$ | Poynting analogue (vector part of $\tilde{\Sigma}_{\Psi}$) |
 | $\omega_0$ | Frequency of the "elementary hydrogen atom" |
 | $\varrho_{\imath}$ | Just-scale ratios $\{1,\tfrac98,\tfrac54,\tfrac43,\tfrac32,\tfrac53,\tfrac{15}{8},2\}$ |

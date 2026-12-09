@@ -289,7 +289,7 @@ For a field the vacuum is a state in a module and not an element of the algebra:
 | $2\langle\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2}\rangle_{*}=2\,\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2}^{*})$, $2\,\mathrm{Sc}(e_t)=2$ | Scalar-part reading of the Hermitian form |
 | $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$, $\mathsf{M}_2(i)=iI_2$ | Matrix isomorphism |
 | $\tilde\Pi_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$, $\vec u\in S^2$ | Minimal idempotents; vacuum idempotents |
-| $|0\rangle\langle 0|=\tilde\Pi_{\mathrm{id},+}$ | One-mode vacuum idempotent |
+| $\lvert0\rangle\langle 0\rvert=\tilde\Pi_{\mathrm{id},+}$ | One-mode vacuum idempotent |
 | $\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}$ | Number operator (occupied idempotent) |
 | $\vec\Pi_{\mathrm{nil},x}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},y}=\tfrac12(i\vec e_x+\vec e_y)$ | Single-mode ladder |
 | $(-1)^F=i\vec e_z=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$ | Fermion-parity grading |

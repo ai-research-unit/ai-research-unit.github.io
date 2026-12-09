@@ -25,7 +25,7 @@ s=(p_1+p_2)^{2},\qquad t=(p_1-p_3)^{2},\qquad u=(p_1-p_4)^{2},
 $$
 with the identity
 $$
-s+t+u=\sum_{i}m_{i}^{2},
+s+t+u=\sum_{\imath}m_{i}^{2},
 $$
 which in the massless limit is $s+t+u=0$. The three are not independent, and the reason to use three anyway is that the amplitude is symmetric under relabelling the legs, and the relabelling is a permutation of $(s,t,u)$. **With two variables the symmetry is invisible; with three it is a permutation group**, and crossing is a member of that group.
 

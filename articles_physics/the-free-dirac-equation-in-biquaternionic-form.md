@@ -181,7 +181,7 @@ This is the biquaternion form of the standard relativistic normalization $\sum_{
 The **four-momentum biquaternion** is
 
 $$
-\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi} =m\,\gamma\left(i\,e_t + \vec v\right) = iE\, e_t + \vec p,
+\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi} =m\,\gamma\left(i\,e_t + \vec v\right) = iE\, e_t + \vec p_\Phi,
 $$
 
 which is $m\tilde{V}_{\Phi}$; here $E =m\,\gamma$ is the relativistic energy and $\vec p =m\,\gamma\,\vec v$ is the relativistic three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is $iE$, and the vector part is $\vec p$.

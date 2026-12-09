@@ -152,8 +152,8 @@ The rest of the article is the second level, where helicity is a weight. It begi
 A nonzero biquaternion is a zero divisor if and only if its biquaternion norm vanishes, $\langle\tilde Q\rangle_{\natural}=0$ (*N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The Zero Divisors*); since the norm is the determinant of the matrix realisation, the nonzero zero divisors are exactly the rank-one elements of $\mathsf{M}_2(\mathbb{C})$. The four-momentum is
 
 $$
-\tilde P_{\Phi}=iE\,e_t+\vec p\in\mathbb{B}_{\Phi},\qquad
-\langle\tilde P_{\Phi}\rangle_{\natural}=-E^2+\vec p^{\,2}=-m^2 .
+\tilde P_{\Phi}=iE\,e_t+\vec p_\Phi\in\mathbb{B}_{\Phi},\qquad
+\langle\tilde P_{\Phi}\rangle_{\natural}=-E^2+\vec p_\Phi^{\,2}=-m^2 .
 $$
 
 **At $m=0$ it is a zero divisor.** Then $E=\lvert\vec p\rvert$, the norm vanishes, and $\tilde P_{\Phi}\neq0$ whenever $E\neq0$. The light cone of $\mathbb{B}_{\Phi}$ *is* the zero-divisor cone (*Four-Vectors and the Interval*). The divisor is of the **non-pure** kind, its scalar part $iE$ being nonzero, so it obeys $\tilde P_{\Phi}^2=2P_t\tilde P_{\Phi}$, the square relation of the non-pure family.
@@ -163,7 +163,7 @@ $$
 **Rank one.** At $m=0$, $\det\mathsf{M}_2(\tilde P_{\Phi})=0$ and $\mathsf{M}_2(\tilde P_{\Phi})\neq0$, hence
 
 $$
-\mathsf{M}_2(\tilde P_{\Phi})=i\left(E\,I_2-\vec p\cdot\boldsymbol\sigma\right),
+\mathsf{M}_2(\tilde P_{\Phi})=i\left(E\,I_2-\vec p_\Phi\cdot\boldsymbol\sigma\right),
 $$
 
 of rank exactly one. The matrix in parentheses, $p_{\alpha\bar\beta}=E\,\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$, is the standard spinor-helicity bispinor, Hermitian, of determinant $E^2-\vec p^{\,2}=m^2$, and rank one exactly at $m=0$. The factor $i$ is the framework's $i r'_t$ convention; with $\tilde H_\Psi=-i\tilde P_{\Phi}\in\mathbb{B}_{\Psi}$ one has $\mathsf{M}_2(\tilde H_\Psi)=p_{\alpha\bar\beta}$ exactly.
@@ -301,7 +301,7 @@ At $m=0$ a second description opens. The null momentum is a zero divisor, hence 
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)=\tfrac12(e_t\pm i\vec u_p)$ | The idempotents at the momentum axis; $\tilde\Pi_{\mathrm{id},+}$ is the vector of the value $+\frac{1}{4\pi}$ in $S_+(\vec u_p)$ |
 | $S_\pm(\vec u_p)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)$ | The minimal left ideals at the axis; an elementary spinor is an element of one of them |
 | $\tilde{Ζ}=i\vec u_p$ | The root of $+1$ on the fundamental carrier; $\digamma_{\mathrm{hlc}}=\frac{1}{4\pi}\tilde{Ζ}$ |
-| $\tilde P_{\Phi}=iEe_t+\vec p$ | The four-momentum, null when $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ |
+| $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ | The four-momentum, null when $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ |
 | $\varpi_{\mathrm{twz}},\ \bar\varpi_{\mathrm{twz}}$ | In the factorisation sections only: the two spinors with $\mathsf{M}_2(\tilde P_{\Phi})=\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^{T}$; not the operator |
 | $\langle ij\rangle,\ [ij]$ | The brackets, the symplectic pairing on $S$ and on $\bar S$ |
 | $r'_t$ | The little-group scaling, $\varpi_{\mathrm{twz}}\mapsto r'_t\varpi_{\mathrm{twz}}$, $\bar\varpi_{\mathrm{twz}}\mapsto {r'_{t}}^{-1}\bar\varpi_{\mathrm{twz}}$; $\lvert r'_t\rvert=1$ for a real momentum |

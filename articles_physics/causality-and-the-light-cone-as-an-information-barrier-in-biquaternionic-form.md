@@ -425,7 +425,7 @@ The information-theoretic interpretation is that $J_{+}(p)$ is the set of events
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=e_t$ | Boost rotor (unit-norm biquaternion) |
 | $\tilde R_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ | Four-velocity |
-| $\beta = |\vec v|$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
+| $\beta = \lvert\vec v\rvert$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
 | $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=\beta$ | Rapidity |
 | $\gamma_{\mathrm{rel}} = \gamma_1\gamma_2(1-\beta_1\beta_2\cos\theta)$ | Relative Lorentz factor, $= -\mathrm{Sc}(\tilde{V}_{\Phi,1}\tilde{V}_{\Phi,2}^{\natural})$ |
 | $\tilde\nabla_\Phi, (\tilde\nabla_\Phi)^{\natural}$ | Biquaternionic gradient and its conjugate |

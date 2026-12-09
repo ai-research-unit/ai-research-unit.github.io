@@ -29,7 +29,7 @@ The findings are these.
 $$
 \boxed{\;\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}\;}
 \qquad
-\mathcal{M}(\tilde Q_{\Phi})=0\iff N(\tilde Q_{\Phi})=-m^{2}\,\iff\,E_{\vec p}^{2}=\vec p^{\,2}+m^{2},
+\mathcal{M}(\tilde Q_{\Phi})=0\iff N(\tilde Q_{\Phi})=-m^{2}\,\iff\,E_{\vec p_\Phi}^{2}=\vec p_\Phi^{\,2}+m^{2},
 $$
 with the free argument $\tilde Q_{\Phi}=iE e_t+\vec p$ and its quaternion conjugate $\tilde Q_{\Phi}^{\natural}=iE e_t-\vec p$, and with the particle's own momentum $\tilde P_{\Phi}=m\tilde V_{\Phi}$ held fixed, $N(\tilde P_{\Phi})=-m^{2}$. The sign comes from the central unit, $(iE)^2=i^2E^2=-E^2$, and $\vec p^{\,2}=p_x^2+p_y^2+p_z^2$ is the Euclidean square: the quaternion square is $\vec p\,\vec p=-\vec p^{\,2}$, which is why the product reads $-E^2+\vec p^{\,2}$ and not $-E^2-\vec p^{\,2}$. The product is central, $\tilde Q_{\Phi}\tilde Q_{\Phi}^{\natural}=(-E^2+\vec p^{\,2})e_t=N(\tilde Q_{\Phi})\,e_t$, so the mass shell is a **level set of the biquaternion norm**.
 - **The mass is fixed and the argument is free.** $m$ is an inserted constant of the species, the scale in $\tilde P_{\Phi}=m\tilde V_{\Phi}$, and the algebra derives no scale. The shell equation $N(\tilde Q_{\Phi})=-m^{2}$ is a condition on the free argument and never a definition of $m$. Read as a definition of $m$ it gives $m^{2}=-N(\tilde Q_{\Phi})$ at whatever momentum is in hand, and the substitution into $\mathcal{M}$ returns $N(\tilde Q_{\Phi})-N(\tilde Q_{\Phi})=0$ identically, an empty equation. That reading is excluded here: $\tilde Q_{\Phi}$ ranges over all of $\mathbb{B}_{\Phi}$, $\tilde P_{\Phi}$ stays fixed, and $\mathcal{M}$ vanishes exactly on the three-dimensional level set $N(\tilde Q_{\Phi})=-m^{2}$ and nowhere else.
@@ -98,7 +98,7 @@ the twist of $\flat$ cancelling $\mathcal{M}^{\flat}=-\bar{\mathcal{M}}$ on a ce
 
 **The pole set is a biquaternion-norm level set.** The mass shell $\mathcal{M}(\tilde Q_{\Phi})=0$ is the statement $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$, a level set of the biquaternion norm. For $m=0$ it is the zero set of the biquaternion norm, i.e. the zero-divisor cone, the light cone of *Four-Vectors and the Interval*. The reduction formula thus places the external legs on a level set of the same biquaternion norm that determines the algebra's singular elements, the metric, and the zero-divisor cone; the mass shell and the light cone are the $m\ne0$ and $m=0$ members of one family. A numerical check with $m=0.7$ and $\vec p=(0.3,-0.9,1.1)$ gives $\vec p^{\,2}=2.11$ and $E_{\vec p}^2=2.60$, hence
 $$
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = (iE)^2+\vec p^{\,2} = -2.60+2.11 = -0.490000 = -m^2 ,
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = (iE)^2+\vec p_\Phi^{\,2} = -2.60+2.11 = -0.490000 = -m^2 ,
 $$
 agreeing with $-m^2=-0.49$ to machine precision. The on-shell condition and the biquaternion-norm statement are thus the same equation, checked at the corpus's test point, $m=0.7$ and $\vec p=(0.3,-0.9,1.1)$, which no other result of this article uses.
 
@@ -280,7 +280,7 @@ so that the one-particle term reproduces $D_F=Z/(N(\tilde Q_{\Phi})+m^{2}-i\epsi
 ## What Is Established and What Is Interpretation
 
 **Established (algebra).**
-- The mass shell is the biquaternion-norm level set $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$, equivalently $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})+m^{2}=0$, with $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(iE)^2+\vec p^{\,2}$ and $(iE)^2=-E^{2}$; checked numerically ($-0.490000$ versus $-m^2=-0.49$, both in units of $m^2$).
+- The mass shell is the biquaternion-norm level set $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$, equivalently $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})+m^{2}=0$, with $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(iE)^2+\vec p_\Phi^{\,2}$ and $(iE)^2=-E^{2}$; checked numerically ($-0.490000$ versus $-m^2=-0.49$, both in units of $m^2$).
 - Amputation is multiplication by the inverse propagator: the real central scalar $\mathcal{M}(\tilde Q_{\Phi})$ for a scalar field, the action $\mathcal{A}_p-m$ for a field with spin, with $D_F=1/(\mathcal{M}-i\epsilon)$ in the scalar case; the two conventions differ by a factor $-1$ per leg.
 - The wave-function renormalization is the residue at the biquaternion-norm pole; checked for a model propagator ($Z=2.3$ recovered from both sides) and for the free field ($Z=1$, amputated two-point function $1$).
 - For a scalar field the reduction is component-wise, with one real central scalar multiplying all four complex components; the sector split is preserved by that scalar and exchanged by the central $i$.
@@ -341,7 +341,7 @@ The LSZ reduction in biquaternionic form is the standard reduction with the fram
 $$
 \tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,\Longleftrightarrow\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})+m^{2}=0 ,
 \qquad
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(iE)^2+\vec p^{\,2}=(-E^{2}+\vec p^{\,2})e_t=-m^{2}e_t ,
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(iE)^2+\vec p_\Phi^{\,2}=(-E^{2}+\vec p_\Phi^{\,2})e_t=-m^{2}e_t ,
 $$
 verified as $-0.490000=-m^2$ in units of $m^2$, for $m=0.7$, $\vec p=(0.3,-0.9,1.1)$, the sign being the central unit's, $(iE)^2=-E^{2}$. Amputation is multiplication by the real central mass-shell operator $\mathcal{M}(\tilde Q_{\Phi})$, the inverse of the propagator $D_F=1/(\mathcal{M}-i\epsilon)$; the wave-function renormalization is the residue at the biquaternion-norm pole, checked to give $Z=2.3$ for a model propagator and $Z=1$ for the free field, where the amputated two-point function is exactly $1$. For a scalar biquaternion field the reduction is one real central scalar multiplying the four complex components, so it is component-wise and preserves each sector. For a field with spin the amputation is the action $\mathcal{A}_p-m$ on the element: the pole remains the central scalar $N(\tilde Q_{\Phi})=-m^{2}$, the residue, on the shell, is the rank-two action $\mathcal{A}_p+m=\sum_r \tilde w^{(r)}\bar{\tilde w}^{(r)}$, so a leg is a sum of two spin-state reductions, and the momentum action exchanges the two values of the chirality while the mass keeps each of them. The one-mode truncation gives the exact free result $Z=1$.
 
@@ -354,9 +354,9 @@ The reduction theorem itself — the asymptotic conditions, the adiabatic switch
 | $\mathbb{B}$ | The biquaternion algebra (*Algebra and Element Conventions*) |
 | $e_t$ | The unit of the algebra |
 | $i$ | The central scalar imaginary unit; it carries the sign of every $E^2$ and of every term of the momentum action |
-| $\tilde P_{\Phi}=iE e_t+\vec p$, $\tilde P_{\Phi}^{\natural}=iE e_t-\vec p$ | Wave biquaternion and its quaternion conjugate |
+| $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$, $\tilde P_{\Phi}^{\natural}=iE e_t-\vec p_\Phi$ | Wave biquaternion and its quaternion conjugate |
 | $\vec p^{\,2}$ | Euclidean square of the vector part |
-| $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(-E^2+\vec p^{\,2})e_t=N e_t$ | Central biquaternion norm; $N=-p_0^2+\vec p^{\,2}$ |
+| $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(-E^2+\vec p_\Phi^{\,2})e_t=N e_t$ | Central biquaternion norm; $N=-p_0^2+\vec p^{\,2}$ |
 | $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}$ | Mass-shell operator, the inverse propagator; real central on real momenta |
 | $\mathcal{M}(\tilde Q_{\Phi})=0\iff N(\tilde Q_{\Phi})=-m^{2}\iff E_{\vec p}^2=\vec p^{\,2}+m^{2}$ | Mass shell, a biquaternion-norm level set |
 | $\Box_\Phi$ | The d'Alembertian in the material reading (*Operator and Calculus Conventions*), with symbol $-N$ |

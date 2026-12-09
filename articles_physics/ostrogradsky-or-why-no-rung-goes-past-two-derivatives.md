@@ -137,7 +137,7 @@ Two escapes are available and the corpus uses both: degeneracy, which removes th
 | $2N$ | The canonical data of a density of order $N$; a ghost per pair beyond the first |
 | $\mathrm{Sc}(\tilde\Sigma_\Psi)=\mathcal H$ | The energy as the scalar part; the display in which a ghost's sign is read |
 | $p_{\mathrm{qnt}}\propto\frac{1}{4\pi^{2}}\frac{\nabla^{2}\varrho}{\varrho}$ | The quantum pressure; second order in the equation, first order in the density |
-| $\mathcal E_{\mathrm{grad}}\propto|\vec\nabla_\Phi\varrho|^{2}$ | The gradient energy behind it; the third row of the ladder |
+| $\mathcal E_{\mathrm{grad}}\propto\lvert\vec\nabla_\Phi\varrho\rvert^{2}$ | The gradient energy behind it; the third row of the ladder |
 | $\frac{1}{4\pi^{2}}$ | The expansion parameter of the gradient corrections; the cutoff's bookkeeping |
 | $f(R)$ | The degenerate higher-derivative case, a scalar-tensor theory with no extra state |
 

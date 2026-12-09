@@ -27,7 +27,7 @@ $$
 \tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\vec u\ \ (\langle\tilde A_\Phi\rangle_\natural>0),
 $$
 
-with $\varrho>0$, $\varepsilon=\pm1$, $\tilde U_{\Psi,\mathrm b}=\cosh u+i\sinh u\,\vec u_{\mathrm b}$ the boost of rapidity $2u$ about the unit axis $\vec u_{\mathrm b}$, and $\vec u$ a real unit vector. The parameters are $(\varrho,u,\vartheta_1,\vartheta_2)$ on each branch: four for four components. The chart's statements and its two branches are the polar equation article's, and this article cites them rather than deriving them.
+with $\varrho>0$, $\varepsilon=\pm1$, $\tilde U_{\Psi,\mathrm b}=\cosh u+i\sinh u\,\vec u_{\mathrm b}$ the boost of rapidity $2u$ about the unit axis $\vec u_{\mathrm b}$, and $\vec u$ a real unit vector. The parameters are $(\varrho,u,\theta_1,\theta_2)$ on each branch: four for four components. The chart's statements and its two branches are the polar equation article's, and this article cites them rather than deriving them.
 
 ## The Word of a Value
 
@@ -71,7 +71,7 @@ $$
 
 with $\mathrm{d}\Omega_2$ the measure on the axis's sphere and $\mathrm{d}^{4}A=\mathrm{d}a'_t\,\mathrm{d}A_x\,\mathrm{d}A_y\,\mathrm{d}A_z$.
 
-The $\varrho^{3}$ was checked pointwise and the checks are exact. The $4\times4$ Jacobian of the timelike chart at three random parameter points matched $\varrho^{3}\sinh^{2}u\,\sin\vartheta$ to a relative $5.6\times10^{-10}$, the residual being the finite difference's step. **Three powers of $\varrho$ against four components: the radial power is the carrier's dimension less one**, because the scale is a radial coordinate and the other three parameters are angles.
+The $\varrho^{3}$ was checked pointwise and the checks are exact. The $4\times4$ Jacobian of the timelike chart at three random parameter points matched $\varrho^{3}\sinh^{2}u\,\sin\theta_{\mathrm{cen}}$ to a relative $5.6\times10^{-10}$, the residual being the finite difference's step. **Three powers of $\varrho$ against four components: the radial power is the carrier's dimension less one**, because the scale is a radial coordinate and the other three parameters are angles.
 
 The four pieces sum to the Cartesian integral, and the sum was checked twice. In two dimensions, where the chart is the hyperbolic analogue of polar coordinates and the axis is a point, the four pieces — timelike with $\varepsilon=\pm1$, spacelike with $\vec u=\pm\vec e_z$ — reproduce $\pi=\int\!\!\int e^{-(a^{2}+b^{2})}\mathrm{d}a\,\mathrm{d}b$ to a relative $7.5\times10^{-11}$. In four dimensions the two branches reproduce $\pi^{2}/a^{2}=\int\mathrm{d}^{4}A\,e^{-a(a_t'^{2}+\vec A^{2})}$ to $1.6\times10^{-9}$, with the timelike part contributing $1.061070739$ and the spacelike part $4.778931874$ of the total $5.840002613$.
 

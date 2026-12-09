@@ -94,7 +94,7 @@ $\Xi_{0}$ and nothing else; the trace coordinate $t$ is not in it, because $\Xi_
 projector removes exactly the direction $t$ points along. So the one-loop fermion term,
 
 $$
-V_{1}^{\xi}=-\frac{1}{16\pi^{2}}\sum_{i=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr),
+V_{1}^{\xi}=-\frac{1}{16\pi^{2}}\sum_{\imath=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr),
 \qquad
 m_{i}\in\{-3yv,\,yv,\,yv,\,yv\},
 $$
@@ -146,8 +146,8 @@ $$
 the chain rule collapses the sum:
 
 $$
-\partial_{t}V_{1}^{\xi,\mathrm{parent}}=(y+4y')\sum_{i}\frac{\partial V_{1}}{\partial m_{i}}
-=(y+4y')\sum_{i}\frac{m_{i}^{3}}{4\pi^{2}}\Bigl(1-\ln\frac{m_{i}^{2}}{\mu^{2}}\Bigr),
+\partial_{t}V_{1}^{\xi,\mathrm{parent}}=(y+4y')\sum_{\imath}\frac{\partial V_{1}}{\partial m_{i}}
+=(y+4y')\sum_{\imath}\frac{m_{i}^{3}}{4\pi^{2}}\Bigl(1-\ln\frac{m_{i}^{2}}{\mu^{2}}\Bigr),
 $$
 
 which does not vanish: it is a sum of four terms of the same order as the loop itself, and its overall factor is the

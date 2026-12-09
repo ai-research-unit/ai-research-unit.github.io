@@ -253,7 +253,7 @@ The mechanism is that the modular energy is linear in the state while the relati
 | $\mathcal{M}_\sigma=S^*S$ | Modular operator of the state $\sigma$ |
 | $H_{\mathrm{modular},\sigma}=-\log\mathcal{M}_\sigma$ | Modular Hamiltonian |
 | $H_{\mathrm{modular},0}=-\log\tilde{Ϛ}_{\Psi,0}$ | Modular Hamiltonian of a biquaternion state $\in\mathbb{B}_{\Psi}$ |
-| $r_0=|\vec r_0|$, $b=\mathrm{artanh}(r_0)$, $\gamma_0=\vec {u_r}_0\cdot\mathbf e$ | Reference-state data |
+| $r_0=\lvert\vec r_0\rvert$, $b=\mathrm{artanh}(r_0)$, $\gamma_0=\vec {u_r}_0\cdot\mathbf e$ | Reference-state data |
 | $\langle H_{\mathrm{modular},0}\rangle_{\tilde{Ϛ}_{\Psi}}=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi} H_{\mathrm{modular},0}^{*})$ | Modular energy of $\tilde{Ϛ}_{\Psi}$ |
 | $\delta S=S(\tilde{Ϛ}_{\Psi})-S(\tilde{Ϛ}_{\Psi,0})$ | Entropy change |
 | $\delta\langle H_{\mathrm{modular},0}\rangle=2\,\mathrm{Sc}((\tilde{Ϛ}_{\Psi}-\tilde{Ϛ}_{\Psi,0})H_{\mathrm{modular},0}^{*})$ | Modular-energy change |

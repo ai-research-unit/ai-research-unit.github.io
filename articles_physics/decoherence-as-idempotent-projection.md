@@ -350,13 +350,13 @@ One many-qubit case belongs here because a source overstates it. The singlet $\l
 | $\mathbb{B}_{\Phi}$ | Anti-Hermitian subspace (generators of reversible evolution) |
 | $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Scalar imaginary, $i^2 = -1$ |
-| $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ | State with Bloch vector $\vec s_{\Psi}$, $|\vec s_{\Psi}|\leq1$ |
+| $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ | State with Bloch vector $\vec s_{\Psi}$, $\lvert\vec s_{\Psi}\rvert\leq1$ |
 | $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t \pm i\vec u)$ | Pointer idempotents (pure states along $\vec u$) |
 | $2\,\mathrm{Sc}(\tilde Q)$ | Twice the scalar part, the number the old trace symbol carried |
 | $2\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*} = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)$ | Born weight of $\tilde\Pi_{\mathrm{id}}$ in the state $\tilde H_\Psi$ |
-| $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^2) = \tfrac12(1 + |\vec s_{\Psi}|^2)$ | Purity |
-| $\tilde{Ϛ}_{\Psi}^2 - \tilde{Ϛ}_{\Psi} = \tfrac14(|\vec s_{\Psi}|^2-1)e_t$ | Deviation from idempotency (mixedness) |
-| $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac14(1-|\vec s_{\Psi}|^2)e_t$ | Biquaternion norm (positivity condition) |
+| $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^2) = \tfrac12(1 + \lvert\vec s_{\Psi}\rvert^2)$ | Purity |
+| $\tilde{Ϛ}_{\Psi}^2 - \tilde{Ϛ}_{\Psi} = \tfrac14(\lvert\vec s_{\Psi}\rvert^2-1)e_t$ | Deviation from idempotency (mixedness) |
+| $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac14(1-\lvert\vec s_{\Psi}\rvert^2)e_t$ | Biquaternion norm (positivity condition) |
 | $Ξ_{\mathrm{deph},p}$ | Dephasing channel of strength $p \in [0,1]$ along $\vec u$ |
 | $Ξ_{\mathrm{deph},p}(\tilde{Ϛ}_{\Psi}) = (1-p)\tilde{Ϛ}_{\Psi} + p(\tilde\Pi_{\mathrm{id},1}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},2})$ | Dephasing action on states |
 | $\tilde M_{\mathrm{kraus},0} = \sqrt{1-p}\,e_t,\ \tilde M_{\mathrm{kraus},1,2} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},1,2}$ | Kraus operators of dephasing |
@@ -366,7 +366,7 @@ One many-qubit case belongs here because a source overstates it. The singlet $\l
 | $\alpha\otimes e_t+e_t\otimes\alpha$ | Collective dephasing generator (total spin) |
 | $\lvert\tilde{Ξ}_\rangle = \tfrac{1}{\sqrt2}(\lvert01\rangle-\lvert10\rangle)$ | Singlet; decoherence-free for collective dephasing |
 | $A = \mathbb{C}\tilde\Pi_{\mathrm{id},1} \oplus \mathbb{C}\tilde\Pi_{\mathrm{id},2}$ | Pointer (commutative) subalgebra |
-| $S(\tilde{Ϛ}_{\Psi}) = -\eta_{+}\log\eta_{+} - \eta_{-}\log\eta_{-}$ | Von Neumann entropy, $\eta_{\pm} = \tfrac12(1\pm|\vec s_{\Psi}|)$ |
+| $S(\tilde{Ϛ}_{\Psi}) = -\eta_{+}\log\eta_{+} - \eta_{-}\log\eta_{-}$ | Von Neumann entropy, $\eta_{\pm} = \tfrac12(1\pm\lvert\vec s_{\Psi}\rvert)$ |
 | $Ξ(\tilde{Ϛ}_{\Psi}) = \sum_l \tilde M_{\mathrm{kraus},l}\tilde{Ϛ}_{\Psi}\tilde M_{\mathrm{kraus},l}^{*}$ | Kraus representation of a channel |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

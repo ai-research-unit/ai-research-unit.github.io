@@ -260,7 +260,7 @@ Approximate cloning quantifies the failure. The optimal universal qubit cloner �
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace (states) |
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$; $i$ | Quaternion units; central imaginary |
 | $\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})$ | Rank-one idempotent of a pure state |
-| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = |\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle|^2$ | The Hermitian form, read in the scalar part (distinguishability) |
+| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = \lvert\langle\tilde{Ξ}\rvert\xi_{\mathrm{alt}}\rangle\lvert^2$ | The Hermitian form, read in the scalar part (distinguishability) |
 | $\tilde Q$ | Cloning $*$-unitary, $\tilde Q\tilde Q^{*} = e_t\otimes e_t$ |
 | $Ξ$ | Cloning channel, completely positive and scalar-part preserving |
 | $Ξ(\tilde{Ϛ}_{\Psi}\otimes\tilde{Ϛ}_{\Psi,0}) = \tilde{Ϛ}_{\Psi}\otimes\tilde{Ϛ}_{\Psi}$ | Cloning requirement |
@@ -268,7 +268,7 @@ Approximate cloning quantifies the failure. The optimal universal qubit cloner �
 | $F = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde{Ϛ}_{\Psi,\text{out}}^{*})$ | Cloning fidelity |
 | $F = 5/6$ | Bužek–Hillery optimal universal fidelity |
 | $F = 2/3$ | Measurement-and-preparation fidelity |
-| $|\tilde{Ξ}(\theta,\theta_{\mathrm{azm}})\rangle$ | Test superposition family |
+| $\lvert\tilde{Ξ}(\theta,\theta_{\mathrm{azm}})\rangle$ | Test superposition family |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

@@ -339,7 +339,7 @@ agree.
 | $G_{a,\imath\jmath}$, $\tilde G_{a,\imath\jmath}$ | curvature and dual |
 | $\rho$ | instanton size |
 | $\eta_{a\imath\jmath}$ | 't Hooft symbol |
-| $|\theta\rangle$ | the theta vacuum |
+| $\lvert\theta\rangle$ | the theta vacuum |
 | $\chi_t$ | topological susceptibility |
 | $f_a$, $m_a$ | axion decay constant and mass |
 | $U$ | chiral field of the sigma model |

@@ -29,7 +29,7 @@ Why one article and not four references. Four steps are used by more than one ar
 **What is assumed and not derived.** That the fifteen arrays exist, that the group is $\mathrm{SU}(4)$, that the content is the eight Weyl fields and the Hermitian matrix $\Xi$, and that the sector carries one coupling $g_{4}$. The arrays are the boson block's subject; this article takes them as the representation it is handed.
 
 
-**The ceiling, stated at the door.** Only the first step needs a representation the algebra does not contain: the trace runs on $\mathbb{C}^{4}$ while $\mathbb{B}\cong M_{2}(\mathbb{C})$ holds $\mathbb{C}^{2}$, so the density is transcribed in a precise sense. The other three steps are theorems about any connection or any first-class algebra and do not inherit the ceiling. §*The Ceiling* separates the two cases and says what the difference costs.
+**The ceiling, stated at the door.** Only the first step needs a representation the algebra does not contain: the trace runs on $\mathbb{C}^{4}$ while $\mathbb{B}\cong M_{2}(\mathbb{C})$ holds $\mathbb{C}^{2}$, so the density is transcribed in a precise sense. The other three steps are theorems about any connection or any first-class algebra and do not inherit the ceiling. §*The Ceiling, Restated for the Machinery* separates the two cases and says what the difference costs.
 
 
 ## The Trace, and the Factor of Four
@@ -451,7 +451,7 @@ The fermion determinant does not drop out, because the Yukawa gives one mass $y\
 
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The display these four steps support, and the article whose assumptions are discharged here.
 
-- [The Yang–Mills Equation in Biquaternionic Form](the-yang-mills-equation-in-biquaternionic-form.html). The $\mathrm{SU}(2)$ action written in the algebra, against which the transcription of §*The Ceiling* is measured.
+- [The Yang–Mills Equation in Biquaternionic Form](the-yang-mills-equation-in-biquaternionic-form.html). The $\mathrm{SU}(2)$ action written in the algebra, against which the transcription of §*The Ceiling, Restated for the Machinery* is measured.
 
 - [The One-Loop Effective Potential of the Scalar Matrix](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html). The Hessian and the coefficient this article supplies the fermionic half of.
 

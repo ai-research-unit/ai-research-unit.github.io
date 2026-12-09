@@ -203,7 +203,7 @@ The fourth factor of the word, $\tilde u_{\mathrm r}$, is a rotation and not a b
 
 ### The Four-Momentum
 
-Let $\tilde P_{\Phi}=i(E)e_t+\vec p$ with $E=m\cosh\theta_{\mathrm{rpd}}$ and $\vec p=m\sinh\theta_{\mathrm{rpd}}\,\vec u_p$, so that $\theta_{\mathrm{rpd}}$ is the kinematic rapidity. Then
+Let $\tilde P_{\Phi}=i(E)e_t+\vec p_\Phi$ with $E=m\cosh\theta_{\mathrm{rpd}}$ and $\vec p=m\sinh\theta_{\mathrm{rpd}}\,\vec u_p$, so that $\theta_{\mathrm{rpd}}$ is the kinematic rapidity. Then
 
 $$
 \tilde P_{\Phi}=im\,\mathcal B_{\Psi},\qquad \mathcal B_{\Psi}=e^{-i\theta_{\mathrm{rpd}}\vec u_p},\qquad \varrho\,e^{i\theta_{\mathrm{pha}}}=im,\qquad \Theta=-i\theta_{\mathrm{rpd}},\qquad \vec U=\vec u_p,

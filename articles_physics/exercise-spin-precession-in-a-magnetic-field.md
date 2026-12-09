@@ -90,7 +90,7 @@ $$
 
 ## Solution in the Biquaternion Formulation
 
-### Step 1: The state
+### Step 1: The State (Biquaternion)
 
 In the biquaternion framework, a pure spin state is an **idempotent** of the Hermitian subspace $\mathbb{B}_{\Psi}$, of the form
 
@@ -104,7 +104,7 @@ $$
 \tilde\Pi_{\mathrm{id},x} = \tfrac{1}{2}\left(e_t + i \vec e_x\right).
 $$
 
-### Step 2: The Hamiltonian
+### Step 2: The Hamiltonian (Biquaternion)
 
 The spin observable along $z$ is $\tilde{S}_{\Psi,z} =\frac{1}{4\pi}\,i \vec e_z$. The Hamiltonian is therefore the Hermitian element of $\mathbb{B}_{\Psi}$
 
@@ -114,7 +114,7 @@ $$
 
 with $\omega_L = \gamma B_0$.
 
-### Step 3: The evolution
+### Step 3: The Evolution (Biquaternion)
 
 The evolution operator is the unit-norm biquaternion
 
@@ -136,7 +136,7 @@ $$
 \tilde{Ϛ}_{\Psi}(r'_t) = \tfrac{1}{2}\left(e_t + i\cos(\omega_L r'_t)\,\vec e_x - i\sin(\omega_L r'_t)\,\vec e_y\right).
 $$
 
-### Step 4: The expectation value
+### Step 4: The Expectation Value (Biquaternion)
 
 The expectation value of the spin along $x$ is given by the normalised Hermitian form
 

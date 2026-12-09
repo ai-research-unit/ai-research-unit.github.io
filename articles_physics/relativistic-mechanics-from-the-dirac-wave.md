@@ -63,7 +63,7 @@ $$
 \boxed{\;E^{2}-\lvert\vec p\rvert^{2}=m^{2}\;}
 $$
 
-which is the mass shell and the relativistic Hamilton–Jacobi equation: the phase is a complete integral and its gradient the four-momentum. **The limit discards the quantum potential; the $\epsilon$ line is not an error but the next order's equation**, as §*Order One* shows. The relative error is $\epsilon^{2}$.
+which is the mass shell and the relativistic Hamilton–Jacobi equation: the phase is a complete integral and its gradient the four-momentum. **The limit discards the quantum potential; the $\epsilon$ line is not an error but the next order's equation**, as §*Order One: the Transport Equation, and the Spin* shows. The relative error is $\epsilon^{2}$.
 
 The mass is recovered, not derived. The first line carries $m$ because $\nu_m$ did; the expansion adds only $E=-\partial_{t}S_{\tilde\Xi}$, $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$.
 
@@ -157,7 +157,7 @@ The electron at $\beta=0.01$. $2\pi\nu_m=1.049\times10^{-22}$, $\frac{1}{2\pi\nu
 
 The first row is exact at every $\beta$, since $\vec p/E=\gamma m\vec v/(\gamma m)=\vec v$. The second is exact as a ratio, $\frac{\lvert\vec p\rvert^{2}/2m}{E-m}=\frac{\gamma+1}{2}$, and the Newtonian value is high by $\frac{\gamma-1}{2}=2.5\times10^{-5}$.
 
-The checks. The identity of §*Order Zero* was tested at five hundred values of $(x,t)$: its real line to $4.3\times10^{-14}$, its imaginary line to $3.6\times10^{-15}$, the latter equal to the continuity equation to $2.7\times10^{-15}$. The Lorentz force was derived symbolically for arbitrary $S_{\tilde\Xi}$, $\xi_{\mathrm{pot}}$, $\vec A$, with zero residual.
+The checks. The identity of §*Order Zero: the Mass Shell* was tested at five hundred values of $(x,t)$: its real line to $4.3\times10^{-14}$, its imaginary line to $3.6\times10^{-15}$, the latter equal to the continuity equation to $2.7\times10^{-15}$. The Lorentz force was derived symbolically for arbitrary $S_{\tilde\Xi}$, $\xi_{\mathrm{pot}}$, $\vec A$, with zero residual.
 
 A plane wave is already there. For $\tilde\Xi=\xi e^{-i\theta_{\mathrm{pwp}}}$ the amplitude is constant and $\epsilon=0$, so the eikonal is the dispersion relation $\omega^{2}-\lvert2\pi\vec\nu_\Phi\rvert^{2}=4\pi^{2}\nu_m^{2}$ exactly. At the other end a caustic makes $A$ diverge, $\epsilon$ large, the expansion void.
 

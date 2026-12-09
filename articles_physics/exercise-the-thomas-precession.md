@@ -9,7 +9,7 @@ This is one of the worked exercises in the relativity series. It applies the boo
 
 The discrete Thomas–Wigner rotation is already in the corpus: the product of two non-collinear boost rotors is a boost times a rotation, and its angle is known. This exercise takes only the distinct part of the subject — the **continuous limit**. A particle that is accelerated has a different instantaneous rest frame at every instant. Two rest frames a lab-time interval $dr'_t$ apart are related by a Wigner rotation, and the limit $dr'_t\to0$ defines an angular velocity, the **Thomas precession** $\vec\omega_T$. The exercise derives that rate, fixes its direction by a computation on a geometry that can actually see the direction, and connects it to the factor $\tfrac12$ in the spin–orbit coupling.
 
-**What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the pairing formula are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here; no object of the informational sector arises below, so the trace reading is recorded and not used. The four-velocity $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ and $\gamma=(1-\vec v^{2})^{-1/2}$, the four-momentum $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p$, and the four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau \in \mathbb{B}_{\Phi}$. The boost biquaternion
+**What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the pairing formula are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here; no object of the informational sector arises below, so the trace reading is recorded and not used. The four-velocity $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ and $\gamma=(1-\vec v^{2})^{-1/2}$, the four-momentum $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p_\Phi$, and the four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau \in \mathbb{B}_{\Phi}$. The boost biquaternion
 $$
 \tilde U_{\vec v_b}=\cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u,
 \qquad \tanh\theta_{\mathrm{rpd},b}=v_b,
@@ -302,7 +302,7 @@ along $\vec a\times\vec v$, and the non-relativistic limit $\vec\omega_T\approx\
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
 | $\tilde{Q}^{\natural}$, $\tilde{Q}^{*}=\overline{\tilde{Q}^{\natural}}$ | Quaternion conjugate, Hermitian conjugate |
 | $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ |
-| $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p$ | Four-momentum |
+| $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p_\Phi$ | Four-momentum |
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau$ | Four-force, in $\mathbb{B}_{\Phi}$ |
 | $\gamma=(1-\vec v^{2})^{-1/2}$ | Lorentz factor |
 | $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v$ | Rapidity; $v=\lvert\vec v\rvert$, $\vec u_v=\vec v/v$ |

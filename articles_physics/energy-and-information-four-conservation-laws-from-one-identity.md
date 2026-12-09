@@ -363,7 +363,7 @@ The ledger is unaffected, and its vocabulary is now fixed. Energy is twice the s
 The four-momentum of a particle of mass $m$ is the material element
 
 $$
-\tilde P_{\Phi}=iE\,e_t+\vec p,\qquad \vec p=p_x\vec e_x+p_y\vec e_y+p_z\vec e_z .
+\tilde P_{\Phi}=iE\,e_t+\vec p_\Phi,\qquad \vec p_\Phi=p_x\vec e_x+p_y\vec e_y+p_z\vec e_z .
 $$
 
 Twice its scalar part is
@@ -389,7 +389,7 @@ the two light-cone combinations. Their sum is $2iE$ and their difference is $2i\
 The quaternionic norm of the same element is
 
 $$
-\langle\tilde P_{\Phi}\rangle_\natural=-E^2+\lvert\vec p\rvert^2=-m^2 .
+\langle\tilde P_{\Phi}\rangle_\natural=-E^2+\lvert\vec p_\Phi\rvert^2=-m^2 .
 $$
 
 Mass is the norm, and the mass shell is the level set of the norm. The eigenvalues are the two branches of the square root,
@@ -833,7 +833,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 | $\langle\tilde Q\rangle_\natural=\tilde Q\tilde Q^\natural$ | the quaternionic norm, the interval |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_\natural=\mathrm{Sc}(\tilde Q_1^\natural\tilde Q_2)$ | the quaternionic form |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_*=\mathrm{Sc}(\tilde Q_1\tilde Q_2^*)$ | the Hermitian form |
-| $\tilde P_{\Phi}=iE e_t+\vec p$ | the four-momentum |
+| $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$ | the four-momentum |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$ | the mass modulus, the central scalar of the material side |
 | $\theta_{\mathrm{rpd}}$ | the rapidity, $\cosh\theta_{\mathrm{rpd}}=E/m$, $\sinh\theta_{\mathrm{rpd}}=\lvert\vec p\rvert/(m)$ |
 | $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | the state, $\lvert\vec s_{\Psi}\rvert\le1$ |

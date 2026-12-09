@@ -13,7 +13,7 @@ The findings are stated in advance.
 
 1. **The Wigner rotation is the compact part of a composed boost.** For unit-norm boost rotors $\tilde U_{\Psi,\mathrm b,1},\tilde U_{\Psi,\mathrm b,2}$ the product $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is again unit-norm, but it is Hermitian only when the two boost directions commute; in general it factors as $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1} = \tilde U_{\Psi,\mathrm b}\tilde U_{\mathrm{Wig}}$ with $\tilde U_{\mathrm{Wig}}$ a unit real quaternion, i.e. a rotation.
 2. **It is a cocycle.** The Wigner rotation satisfies $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi}) = \tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2},\tilde U_{\Psi,\mathrm b,1}\tilde{V}_{\Phi})\,\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi})$, the cocycle condition of a little-group bundle; a boost is a connection on that bundle and the rotation is its parallel transport.
-3. **A boost is a controlled rotation.** On a momentum superposition the boost acts as $\sum_i\lvert p_{i,2}\rangle\langle p_i\rvert\otimes\tilde U_{\mathrm{Wig},i}$, a momentum-controlled $*$-unitary on the spin; it cannot be written as a momentum operation times a momentum-independent spin operation, and this is exactly why it can change spin entanglement while remaining globally $*$-unitary.
+3. **A boost is a controlled rotation.** On a momentum superposition the boost acts as $\sum_{\imath\lvert p_{i,2}\rangle\langle p_i\rvert\otimes\tilde U_{\mathrm{Wig},i}$, a momentum-controlled $*$-unitary on the spin; it cannot be written as a momentum operation times a momentum-independent spin operation, and this is exactly why it can change spin entanglement while remaining globally $*$-unitary.
 4. **The information content is a rotation angle.** Everything a boost can do to a spin is summarised by the pair (angle, axis) of its Wigner rotation; the angle vanishes for collinear boosts and is maximal for transverse ones, and the entropy it can imprint on a transverse spin is $h((1+\cos\theta_{\mathrm{wgn}})/2)$.
 5. **A closed loop of boosts leaves a rotation.** The product of boosts around a closed path in velocity space is a pure rotation about the normal to the path, with an angle that grows with the area; this is the Thomas–Wigner holonomy, the curvature of the boost connection, and the relativistic content of Thomas precession.
 
@@ -175,14 +175,14 @@ The cocycle is the source of the momentum dependence, and therefore of every fra
 
 On a state with definite momentum, the boost acts on the spin by the single $*$-unitary $\tilde U_{\mathrm{Wig}}$. On a superposition of momentum eigenstates it acts by a rotation on each branch,
 $$
-\boxed{\ |\tilde{Ξ}\rangle = \sum_i\sqrt{w_i}\,|p_i\rangle\otimes|\xi_i\rangle
+\boxed{\ |\tilde{Ξ}\rangle = \sum_{\imath\sqrt{w_i}\,|p_i\rangle\otimes|\xi_i\rangle
 \ \longmapsto\
-\sum_i\sqrt{w_i}\,|p_{i,2}\rangle\otimes\bigl(\tilde U_{\mathrm{Wig},i}|\xi_i\rangle\bigr)\ },
+\sum_{\imath\sqrt{w_i}\,|p_{i,2}\rangle\otimes\bigl(\tilde U_{\mathrm{Wig},i}|\xi_i\rangle\bigr)\ },
 \qquad \tilde U_{\mathrm{Wig},i} = \tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b},\tilde{V}_{\Phi,i}),
 $$
 which is a **controlled $*$-unitary** in the standard sense of quantum information: the momentum plays the role of the control and the spin of the target, and the operation on the target is the branch-dependent Wigner rotation. When the branch momenta are orthogonal, the spin channel obtained by tracing the momentum is
 $$
-\tilde{Ϛ}_{\Psi}\ \longmapsto\ \sum_i w_i\,\tilde U_{\mathrm{Wig},i}\,\tilde{Ϛ}_{\Psi}\,\tilde U_{\mathrm{Wig},i}^{*} ,
+\tilde{Ϛ}_{\Psi}\ \longmapsto\ \sum_{\imath w_i\,\tilde U_{\mathrm{Wig},i}\,\tilde{Ϛ}_{\Psi}\,\tilde U_{\mathrm{Wig},i}^{*} ,
 $$
 a mixed-$*$-unitary channel whose Kraus operators are the branch rotations.
 
@@ -299,7 +299,7 @@ $$
 $$
 obeying the cocycle condition $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi}) = \tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2},\tilde U_{\Psi,\mathrm b,1}\tilde{V}_{\Phi})\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi})$. For a boost along $x$ of rapidity $1$ followed by one along $y$ of rapidity $0.5$, the rotation is $0.99366\,e_t+0.11246\,\vec e_z$, an angle of $12.9146^\circ$ about $\vec u_z$.
 
-Operationally the boost is a **controlled rotation**: on a momentum superposition it acts as $\sum_i\lvert p_{i,2}\rangle\langle p_i\rvert\otimes\tilde U_{\mathrm{Wig},i}$, with the momentum as control and the branch-dependent Wigner rotation as the operation on the target. The factorisation into a momentum operation times a spin operation is forbidden by the bracket $[\tfrac12 i\vec e_j,\tfrac12 i\vec e_{\imath}] = -\epsilon_{j\imath l}\tfrac12\vec e_l$, and the Wigner rotation is the obstruction. The angle is zero for collinear boosts and exact for transverse ones, $\tan\theta_{\mathrm{wgn}} = \sinh\theta_{\mathrm{rpd}}\sinh\xi/(\cosh\theta_{\mathrm{rpd}}+\cosh\xi)$; it grows with the rapidity towards $\arctan(\sinh\xi)$, so the entropy imprinted on a transverse spin, $h((1+\cos\theta_{\mathrm{wgn}})/2)$, approaches $h((1+1/\cosh\xi)/2)$ and reaches one bit only in the ultrarelativistic limit, while for small rapidities $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rpd}}\xi\sin\theta$. The information a boost carries is the pair (angle, axis) of its Wigner rotation, and a spin collinear with the boost carries none of it.
+Operationally the boost is a **controlled rotation**: on a momentum superposition it acts as $\sum_{\imath\lvert p_{i,2}\rangle\langle p_i\rvert\otimes\tilde U_{\mathrm{Wig},i}$, with the momentum as control and the branch-dependent Wigner rotation as the operation on the target. The factorisation into a momentum operation times a spin operation is forbidden by the bracket $[\tfrac12 i\vec e_j,\tfrac12 i\vec e_{\imath}] = -\epsilon_{j\imath l}\tfrac12\vec e_l$, and the Wigner rotation is the obstruction. The angle is zero for collinear boosts and exact for transverse ones, $\tan\theta_{\mathrm{wgn}} = \sinh\theta_{\mathrm{rpd}}\sinh\xi/(\cosh\theta_{\mathrm{rpd}}+\cosh\xi)$; it grows with the rapidity towards $\arctan(\sinh\xi)$, so the entropy imprinted on a transverse spin, $h((1+\cos\theta_{\mathrm{wgn}})/2)$, approaches $h((1+1/\cosh\xi)/2)$ and reaches one bit only in the ultrarelativistic limit, while for small rapidities $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rpd}}\xi\sin\theta$. The information a boost carries is the pair (angle, axis) of its Wigner rotation, and a spin collinear with the boost carries none of it.
 
 Because the boost parameter space is curved, a closed path of boosts that returns the four-velocity to its starting value returns the spin only up to a rotation. For the loop $0\to\vec v_1\to\vec v_2\to0$ with a boost along $x$ of rapidity $a$ and one along $y$ of rapidity $b$, the holonomy is a rotation about $\vec u_z$ by $6.86557^\circ$, $12.91464^\circ$, $24.10915^\circ$, and $32.71532^\circ$ for $(a,b) = (0.5,0.5)$, $(1,0.5)$, $(1,1)$, $(1.5,1)$. This is the Thomas–Wigner holonomy, and its rate form is Thomas precession; it is the information a path of boosts carries beyond the information in its endpoints.
 
@@ -321,7 +321,7 @@ Because the boost parameter space is curved, a closed path of boosts that return
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=e_t$, $\vec U=i\vec u_{\mathrm b}$, $\Theta=\theta_{\mathrm{rpd}}/2$ | Hamilton data of a boost on the Hermitian axis |
 | $\frac12[\tilde{H}_{\Psi,2},\tilde{H}_{\Psi,1}]=\frac{\theta_{\mathrm{rpd},1}\theta_{\mathrm{rpd},2}}{4}\vec u_1\times\vec u_2$ | First BCH defect of two boosts; the leading Wigner rotation generator |
 | $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi}) = \tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2},\tilde U_{\Psi,\mathrm b,1}\tilde{V}_{\Phi})\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi})$ | Cocycle condition |
-| $\sum_i\lvert p_{i,2}\rangle\langle p_i\rvert\otimes\tilde U_{\mathrm{Wig},i}$ | Boost as a controlled rotation |
+| $\sum_{\imath\lvert p_{i,2}\rangle\langle p_i\rvert\otimes\tilde U_{\mathrm{Wig},i}$ | Boost as a controlled rotation |
 | $\tan\theta_{\mathrm{wgn}} = \sinh\theta_{\mathrm{rpd}}\sinh\xi/(\cosh\theta_{\mathrm{rpd}}+\cosh\xi)$ | Exact angle at $\theta = \pi/2$ |
 | $h\!\left(\frac{1+\cos\theta_{\mathrm{wgn}}}{2}\right)$ | Spin entropy imprinted on a transverse spin |
 | $\tilde{P}_{\Phi} = \tilde U_{\vec v_2}\tilde U_{\Psi,\mathrm b,y}(b)\tilde U_{\Psi,\mathrm b,x}(a)$ | Holonomy of a closed velocity loop |

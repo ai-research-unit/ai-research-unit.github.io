@@ -129,7 +129,7 @@ $M^{2}_{ab}=\partial_{a}\partial_{b}V(\Xi_{b})$, a $16\times16$ symmetric matrix
 background and on the four quartics. The one-loop effective potential is the trace of its logarithm,
 
 $$
-V_{1}=\frac{1}{64\pi^{2}}\sum_{i=1}^{16}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr),
+V_{1}=\frac{1}{64\pi^{2}}\sum_{\imath=1}^{16}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr),
 $$
 
 with $m_{i}^{2}$ the eigenvalues of $M^{2}$, so everything the chain computes at one loop is a statement about

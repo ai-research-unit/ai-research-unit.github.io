@@ -339,7 +339,7 @@ What the framework establishes is that the two pairings which survive the theore
 | $\theta_{\mathrm{pwp}}=\vec p\cdot\vec r_{12}$, $\vec r_{12}=X-Y$, $X=r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Phase and spatial separation in the equal-time brackets |
 | $\{\tilde{Ξ}_{\mathrm{fop},\imath},\tilde{Ξ}_{\mathrm{fop},\jmath}^{\dagger}\}=\delta_{\imath\jmath}\delta^{(3)}(\vec r_{12})$ | Local equal-time anticommutator |
 | $[\tilde{Ξ}_{\mathrm{fop}},\tilde{Ξ}_{\mathrm{fop}}^{\dagger}]\,\tilde{Ξ}=i\,mF\,\tilde{Ξ}\vec e_x-i\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\tilde{Ξ}\vec e_z\,\nabla_{\imath} F$ | Nonlocal equal-time commutator acting on a test element $\tilde{Ξ}$ |
-| $F(\vec r_{12})=\frac{m}{2\pi^2|\vec r_{12}|}\mathrm{Ki}_{1}(m|\vec r_{12}|)$ | Surviving commutator kernel ($m>0$) |
+| $F(\vec r_{12})=\frac{m}{2\pi^2\lvert\vec r_{12}\rvert}\mathrm{Ki}_{1}(m\lvert\vec r_{12}\rvert)$ | Surviving commutator kernel ($m>0$) |
 | $\mathcal{G}_{\mathrm A}(x-y)$, $G_{\mathrm{S}}(x-y)$ | Antisymmetric (Pauli–Jordan-type) and symmetric two-point kernels |
 | $H=\sum_r\int\frac{d^3p}{h^{3}}E_{\vec p}(a_{\mathrm{fop},r}^{\dagger}a_{\mathrm{fop},r}+b_{\mathrm{fop},r}^{\dagger}b_{\mathrm{fop},r})+E_0$ | Normal-ordered Hamiltonian (Fermi choice) |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

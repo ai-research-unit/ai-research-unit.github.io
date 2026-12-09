@@ -256,7 +256,7 @@ both strictly between zero and one for $0 < \alpha < 1$. The step becomes more t
 
 The resolution of the apparent paradox is a matter of particle number, not of the algebra. A current conservation law with the transmitted current carried by a state of negative frequency relative to the far side means that the far side is not reached by the incident electron alone; the potential step, if steep enough over a Compton wavelength, creates electron–positron pairs, and the transmitted current is a positron current flowing away from the step. The one-particle calculation above is a bookkeeping of a current, not a history of one particle, and it is exactly consistent once pair creation is allowed. In a quantized field the step is a source of pairs, and the reflection coefficient computed in the single-particle theory is the elastic amplitude in the presence of that source.
 
-### The Biquaternion Reading
+### The Biquaternion Reading of the Step
 
 #### The potential acts on the centre, the mass on the chiralities
 
@@ -337,7 +337,7 @@ The formulas were checked on cases chosen here rather than on the step that moti
 
 The reflection **decreases** as the step rises, from $0.177$ at $V_0 = 5m$ to $0.072$ in the infinite-step limit, instead of approaching one. For $m = 0$ the same computation gives $\alpha = \beta = 1$, $r = 0$, $R = 0$, $T = 1$ exactly, independent of $V_0$: perfect transmission. Both statements are the standard ones, reproduced in the framework's notation.
 
-### Open Questions
+### Open Questions on the Step
 
 1. **The biquaternion form of the pair-creation source.** The resolution of the paradox is that the step creates pairs. The scalar analogue is treated in the companion article on scalar pair creation; the fermionic biquaternion treatment of a step as a pair source, with the anomalous occupation of the two mass-shell roots, is not yet written. The bounded case is the one place where the question is reduced to a single number rather than to a flux: *Pair Creation in a Bounded Region in Biquaternionic Form* computes the depth at which the level crosses into the lower continuum, and what remains is the occupation of that level, which is still a second-quantized datum.
 

@@ -26,7 +26,7 @@ to a single eigenvalue.
 mass counterterm, and that counterterm is what makes the renormalised mass a free parameter. Here there is no
 mass to renormalise, so there is no counterterm to absorb the quadratic divergence, and the quadratic divergence
 must be *absent* rather than subtracted. It is absent: the one-loop potential's quadratic divergence is
-proportional to $\sum_{i}n_{i}m_{i}^{2}=\operatorname{STr}M^{2}$, and that supertrace vanishes in a
+proportional to $\sum_{\imath}n_{i}m_{i}^{2}=\operatorname{STr}M^{2}$, and that supertrace vanishes in a
 gauge-invariant regulator. The check is printed below.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, one loop, in minimal subtraction.
@@ -60,7 +60,7 @@ V_{1}^{\mathrm{div}}=-\frac{\Gamma(1-d/2)}{(4\pi)^{d/2}}\operatorname{STr}M^{2}
 $$
 
 with
-$\operatorname{STr}M^{2}=\sum_{i}n_{i}m_{i}^{2}=\operatorname{tr}H+3g_{4}^{2}\sum_{a}w_{a}-4\operatorname{tr}M_{F}^{2}$. In a gauge-invariant scheme this supertrace vanishes at a constant background —
+$\operatorname{STr}M^{2}=\sum_{\imath}n_{i}m_{i}^{2}=\operatorname{tr}H+3g_{4}^{2}\sum_{a}w_{a}-4\operatorname{tr}M_{F}^{2}$. In a gauge-invariant scheme this supertrace vanishes at a constant background —
 the scalar trace against the gauge and fermion traces — so **no mass counterterm is generated**. In the case
 there is nothing for one to renormalise in any event: $\mu_{\Xi}=\mu_{s}=0$ is exact, and the mass beta functions
 $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$, $\beta_{\mu_{s}}\propto\mu_{s}$ vanish at the origin.
@@ -115,7 +115,7 @@ the $\phi^{4}\ln\phi^{2}$ vanishes faster than it diverges.
 **The regulator, specified.** Write the one-loop sum as
 
 $$
-\mathcal V_{1}(\epsilon)=\frac{1}{64\pi^{2}}\sum_{i}n_{i}\bigl(m_{i}^{2}+\epsilon\bigr)^{2}
+\mathcal V_{1}(\epsilon)=\frac{1}{64\pi^{2}}\sum_{\imath}n_{i}\bigl(m_{i}^{2}+\epsilon\bigr)^{2}
 \Bigl(\ln\frac{m_{i}^{2}+\epsilon}{\mu^{2}}-c_{i}\Bigr),
 $$
 
@@ -203,7 +203,7 @@ and one common infrared shift inside the supertrace: that is the whole regulator
 | --- | --- |
 | $\varepsilon$ | the dimensional-regularisation parameter, $d=4-2\varepsilon$ |
 | $\epsilon$ | the infrared shift, a common additive constant on $m^{2}$ |
-| $\operatorname{STr}$ | the supertrace, $\sum_{i}(-1)^{2s_{i}}n_{i}(\cdot)$ over all modes |
+| $\operatorname{STr}$ | the supertrace, $\sum_{\imath}(-1)^{2s_{i}}n_{i}(\cdot)$ over all modes |
 | $\zeta$ | the gauge-fixing parameter, kept until the cancellation is exhibited |
 | $c_{i}$ | $\tfrac32$ for scalars and fermions, $\tfrac56$ for connections |
 

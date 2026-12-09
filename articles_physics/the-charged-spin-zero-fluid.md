@@ -67,7 +67,7 @@ What that says in the fluid's letters. The two central brackets name the energy 
 $$
 \tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi,
 \qquad
-\tilde P_\Phi=iE e_t+\vec p,
+\tilde P_\Phi=iE e_t+\vec p_\Phi,
 $$
 
 with $E=-\frac{1}{2\pi}\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. Slot by slot the shift is $E\mapsto E+ϙ\,a'_t$ and $\vec p\mapsto\vec p+ϙ\vec A$ — one substitution in one element, with the two signs the metric's and not a convention.
@@ -309,7 +309,7 @@ The charge-sign boundary moves with the potential at $|ϙa'_t|=|E|$ and is invar
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The covariant derivative; central per component |
 | $ϙ$ | The coupling |
 | $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The action |
-| $\tilde P_\Phi=iE e_t+\vec p$ | The canonical momentum; $E=-\frac{1}{2\pi}\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ |
+| $\tilde P_\Phi=iE e_t+\vec p_\Phi$ | The canonical momentum; $E=-\frac{1}{2\pi}\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ |
 | $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$ | The mechanical momentum; invariant |
 | $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-1-2Q_{\mathrm{qnt}}/m$ |
 | $\rho_{\mathrm{chg}}$ | The charge density; $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙa'_t)/m$ |

@@ -19,7 +19,7 @@ The findings are stated in advance.
 4. Two metrics live on the ball and only one belongs to the group. The Klein metric is preserved to $1.7\times10^{-15}$ over a hundred draws; the Bures metric changes under a boost, by $0.224$ on the sample pair given below. The polar split $U=LR$ says why: $R$ is a Bures isometry and $L$ is not.
 5. The Wigner angle is one number read twice. It is the rotational part of a product of two boosts, it is the residual rotation of the ball, and it is relational: no single state registers it.
 
-The notation is that of the foundational articles. A Hermitian element is $\tilde H_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=iE e_t+\vec p$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert<1$. The rapidity is written $\theta_{\mathrm{rpd}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{rpd}}/2)e_t+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u$, Hermitian of unit norm.
+The notation is that of the foundational articles. A Hermitian element is $\tilde H_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert<1$. The rapidity is written $\theta_{\mathrm{rpd}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{rpd}}/2)e_t+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u$, Hermitian of unit norm.
 
 The companion articles supply the pieces:
 
@@ -45,9 +45,9 @@ The state is one particular element of it. Every state of the sector is $\tilde{
 
 ### The anti-Hermitian plane
 
-The material sector is a real four-plane with the opposite signature. An element is $\tilde P_{\Phi}=iE e_t+\vec p$ with $E$ and $\vec p$ real, and the norm is
+The material sector is a real four-plane with the opposite signature. An element is $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$ with $E$ and $\vec p$ real, and the norm is
 $$
-N(\tilde P_{\Phi})=(iE)^2+\lvert\vec p\rvert^2=-E^2+\lvert\vec p\rvert^2 .
+N(\tilde P_{\Phi})=(iE)^2+\lvert\vec p_\Phi\rvert^2=-E^2+\lvert\vec p_\Phi\rvert^2 .
 $$
 The form is negative on the temporal axis $ie_t$ and positive on the three spatial directions $\vec e_{\imath}$. This is the sector of four-momenta, of currents and of the field strengths.
 

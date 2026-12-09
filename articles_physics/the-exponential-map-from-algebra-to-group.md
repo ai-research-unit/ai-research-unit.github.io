@@ -75,16 +75,16 @@ This is the rotation family: $X_{\mathrm{uni}}$ is a real unit vector $\vec u_{\
 
 ### The Split Case
 
-When $\Rho$ is imaginary, write $\Rho=i\vartheta$ with $\vartheta$ real and $\tilde X=\vartheta\,X_{\mathrm{uni}}$ with $X_{\mathrm{uni}}^{2}=+e_t$. Then
+When $\Rho$ is imaginary, write $\Rho=i\theta_{\mathrm{rpd}}$ with $\theta_{\mathrm{rpd}}$ real and $\tilde X=\theta_{\mathrm{rpd}}\,X_{\mathrm{uni}}$ with $X_{\mathrm{uni}}^{2}=+e_t$. Then
 
 $$
-\exp(\tilde X)=\cosh\vartheta+\sinh\vartheta\,X_{\mathrm{uni}},
-\qquad \tilde X^{2}=+\vartheta^{2},\quad X_{\mathrm{uni}}^{2}=+e_t .
+\exp(\tilde X)=\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,X_{\mathrm{uni}},
+\qquad \tilde X^{2}=+\theta_{\mathrm{rpd}}^{2},\quad X_{\mathrm{uni}}^{2}=+e_t .
 $$
 
-This is the boost family: $X_{\mathrm{uni}}=i\vec u_{\mathrm b}$ and $\vartheta=\tfrac12\theta_{\mathrm{rpd}}$, so the formula is $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$.
+This is the boost family: $X_{\mathrm{uni}}=i\vec u_{\mathrm b}$ and $\theta_{\mathrm{rpd}}=\tfrac12\theta_{\mathrm{rpd}}$, so the formula is $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$.
 
-The menu writes the split case with the letter $\Rho$ for what is $\vartheta$ here and the compact case with the same letter for the real $\Rho$. Both are the same complex modulus evaluated on two different ranges of the complex plane, and the one formula above covers both.
+The menu writes the split case with the letter $\Rho$ for what is $\theta_{\mathrm{rpd}}$ here and the compact case with the same letter for the real $\Rho$. Both are the same complex modulus evaluated on two different ranges of the complex plane, and the one formula above covers both.
 
 ### One Formula, Two Ranges
 
@@ -93,7 +93,7 @@ The statements of the two subsections are the statement of the single formula, r
 | range of $\Rho$ | generator | exponential | group element |
 |---|---|---|---|
 | $\Rho$ real | $\Rho\vec u_{\mathrm r}$, $\vec u_{\mathrm r}^{2}=-e_t$ | $\cos\Rho+\sin\Rho\,\vec u_{\mathrm r}$ | rotation by $2\Rho$ |
-| $\Rho=i\vartheta$ | $i\vartheta\vec u_{\mathrm b}$, $\vec u_{\mathrm b}^{2}=-e_t$ | $\cosh\vartheta+\sinh\vartheta\,\vec u_{\mathrm b}$ | boost by $2\vartheta$ |
+| $\Rho=i\theta_{\mathrm{rpd}}$ | $i\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, $\vec u_{\mathrm b}^{2}=-e_t$ | $\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ | boost by $2\theta_{\mathrm{rpd}}$ |
 | $\Rho=0$ | nilpotent | $e_t+\tilde X$ | a wall element |
 
 The third row is the degenerate case: a nonzero scalar-free nilpotent is exactly the sort of element whose $\Rho$ vanishes, because $\langle\tilde X\rangle_{\natural}=0$.

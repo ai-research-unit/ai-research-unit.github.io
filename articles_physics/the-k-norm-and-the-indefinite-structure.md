@@ -68,7 +68,7 @@ The first row owns the partition. The other rows supply what the entry uses and 
 - The two regions are open and dense, and the null set is their common boundary; both regions are cones with the apex deleted, and neither is convex.
 - The Krein cone $P_K=\{\mathrm{Kr}\ge0\}$ is closed and star-shaped but neither convex nor pointed.
 
-### The Null Set
+### The Null Set, in Brief
 
 - $\mathcal K=\{\mathrm{Kr}=0\}=\mathbb{C}^{\times}\cdot(e_t+S^{5})$, of real dimension seven, smooth off the origin, homotopy equivalent to $S^{1}\times S^{5}$.
 - Every non-zero null element has $Q_t\neq0$; the null set meets the group of invertibles and the zero-divisor set, and its own origin is neither.
@@ -76,7 +76,7 @@ The first row owns the partition. The other rows supply what the entry uses and 
 - The null set splits into the doubly null set $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N=\mathbb{C}^{\times}\cdot(e_t+iS^{2})$, of real dimension four, and the isotropic units $\mathcal K_{\mathrm u}$, its open dense complement of real dimension seven.
 - The doubly null set off the origin is exactly the union of the Peirce lines $\mathbb{C}(e_t+i\vec u)$, and every point of it is spectrally regular, with $B^{2}=-Q_t^{2}\neq0$.
 
-### The Two Partitions
+### The Two Partitions, in Brief
 
 - Positive implies unit: no positive element is a zero divisor. Every zero divisor has non-positive value, and the equality case is the doubly null set.
 - The converses fail: $e_t+2\vec e_x$ is a negative unit, $e_t+\vec e_x$ is a null unit, $\vec e_x+i\vec e_y$ is a negative zero divisor, $e_t+i\vec e_x$ is a null zero divisor.
@@ -89,7 +89,7 @@ The first row owns the partition. The other rows supply what the entry uses and 
 - Every K stratum meets both spectral types, and the doubly null set off the origin is entirely spectrally regular.
 - The refinement that exists pairs the K value with the algebraic norm $N$, not with the discriminant; on the two sectors that pair degenerates, because $\mathrm{Kr}=-N$ on matter and $\mathrm{Kr}=+N$ on information.
 
-### The Operators
+### The Operators, in Brief
 
 - The rank of left multiplication follows the algebraic norm: four on the units, two on the zero divisors off the origin, zero at the origin.
 - The two-sided operator $\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*}$ is invertible on the invertibles and of rank one on the null cone off the origin.

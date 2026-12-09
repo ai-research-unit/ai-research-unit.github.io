@@ -459,21 +459,21 @@ The fine-grained value is also the minimum over all preparations of the state, $
 | $i$ | Central scalar imaginary, $i^2 = -1$ |
 | $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ | State of the informational sector, Bloch vector $\vec s_{\Psi}$ |
 | $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac{1}{2}(e_t \pm i\vec u)$ | Idempotent (pure state, rank one) |
-| $\eta_{\pm} = \tfrac{1}{2}(1\pm|\vec s_{\Psi}|)$ | Eigenvalues (pointer probabilities) of the state |
+| $\eta_{\pm} = \tfrac{1}{2}(1\pm\lvert\vec s_{\Psi}\rvert)$ | Eigenvalues (pointer probabilities) of the state |
 | $2\,\mathrm{Sc}(\tilde{Q})$, $2\,\mathrm{Sc}(e_t)=2$ | Doubled scalar part |
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_{\imath} Q_{\imath}^2$ | Biquaternion norm |
-| $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac{1}{4}(1-|\vec s_{\Psi}|^2)e_t$ | Biquaternion norm of a state |
-| $\tilde{Ϛ}_{\Psi}^2 - \tilde{Ϛ}_{\Psi} = \tfrac{1}{4}(|\vec s_{\Psi}|^2-1)e_t$ | Deviation from idempotency (mixedness) |
-| $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^2) = \tfrac{1}{2}(1+|\vec s_{\Psi}|^2)$ | Purity |
-| $\log\tilde{Ϛ}_{\Psi} = (\log\eta_{+})\tilde\Pi_{\mathrm{id},1}(\vec u_s) + (\log\eta_{-})\tilde\Pi_{\mathrm{id},2}(\vec u_s)$ | Logarithm of a state, $|\vec s_{\Psi}|<1$ |
-| $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = h(|\vec s_{\Psi}|)$ | Biquaternion entropy functional |
+| $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac{1}{4}(1-\lvert\vec s_{\Psi}\rvert^2)e_t$ | Biquaternion norm of a state |
+| $\tilde{Ϛ}_{\Psi}^2 - \tilde{Ϛ}_{\Psi} = \tfrac{1}{4}(\lvert\vec s_{\Psi}\rvert^2-1)e_t$ | Deviation from idempotency (mixedness) |
+| $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^2) = \tfrac{1}{2}(1+\lvert\vec s_{\Psi}\rvert^2)$ | Purity |
+| $\log\tilde{Ϛ}_{\Psi} = (\log\eta_{+})\tilde\Pi_{\mathrm{id},1}(\vec u_s) + (\log\eta_{-})\tilde\Pi_{\mathrm{id},2}(\vec u_s)$ | Logarithm of a state, $\lvert\vec s_{\Psi}\rvert<1$ |
+| $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = h(\lvert\vec s_{\Psi}\rvert)$ | Biquaternion entropy functional |
 | $h(x) = -\tfrac{1+x}{2}\log\tfrac{1+x}{2} - \tfrac{1-x}{2}\log\tfrac{1-x}{2}$ | Binary entropy function |
 | $\mathcal{S} = h\!\left(\sqrt{1-4\,\mathrm{Sc}\,\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}}\right)$ | Entropy as a function of the biquaternion norm |
 | $Ξ$ | Coarse-graining (conditional expectation) |
 | $Ξ_{\vec u}(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},1}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},2}$ | Pointer coarse-graining along $\vec u$ |
 | $\vec s_{\Psi}\mapsto(\vec u\cdot\vec s_{\Psi})\vec u$ | Action of the pointer coarse-graining |
 | $\mathcal{S}_{\rm cg}[\tilde{Ϛ}_{\Psi};Ξ] = \mathcal{S}(Ξ(\tilde{Ϛ}_{\Psi}))$ | Coarse-grained entropy |
-| $\mathcal{S}_{\rm cg} = h(|\vec u\cdot\vec s_{\Psi}|)$ | Coarse-grained entropy, pointer basis |
+| $\mathcal{S}_{\rm cg} = h(\lvert\vec u\cdot\vec s_{\Psi}\rvert)$ | Coarse-grained entropy, pointer basis |
 | $s_\parallel = \vec u\cdot\vec s_{\Psi}$, $s_\perp(r'_t) = \exp(-\Gamma r'_t)s_\perp(0)$, $s(r'_t)^2 = s_\parallel^2 + s_\perp(r'_t)^2$ | Axial and instantaneous transverse components of the dephasing flow |
 | $\vec s_{\Psi}\mapsto(1-p)\vec s_{\Psi} + p(\vec u\cdot\vec s_{\Psi})\vec u$ | Dephasing at strength $p\in[0,1]$ |
 | $d\mathcal{S}/dr'_t = \Gamma (s_\perp(r'_t)^2/s(r'_t))\,\mathrm{artanh}\,s(r'_t)$ | Entropy production rate of continuous dephasing (instantaneous $s_\perp$) |

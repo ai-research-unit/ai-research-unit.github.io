@@ -26,7 +26,7 @@ The findings are the following.
 
 - **Established, and recomputed below.** The quaternion-valued scalar $\tilde Q\in\mathbb{B}_{H}$ carries the left–right action $\tilde Q\mapsto g_L\tilde Q g_R^{*}$ of $SU(2)_L\times SU(2)_R$, and a central $\langle\tilde Q\rangle = \frac{v}{\sqrt2}e_t$ is invariant under the diagonal $SU(2)_V = \{g_L = g_R\}$. With the hypercharge coupling set to zero the two connection mass matrices are proportional to the identity in the custodial basis, so $M_W = M_Z\cos\theta_W$ and $\rho = 1$ at tree level. The general multiplet formula
 $$
-\rho = \frac{\sum_i v_i^2\left[T_i(T_i+1)-T_{3i}^2\right]}{\sum_i 2v_i^2\,T_{3i}^2}
+\rho = \frac{\sum_{\imath v_i^2\left[T_i(T_i+1)-T_{3i}^2\right]}{\sum_{\imath 2v_i^2\,T_{3i}^2}
 $$
 gives $\rho = 1$ for the doublet, $\rho > 1$ for a $T = 1$, $T_3 = 0$ triplet admixture and $\rho = \tfrac12$ for a $T = 1$, $T_3 = 1$ one; all of these were recomputed.
 - **Interpretation.** Identifying the custodial group with the diagonal of the framework's left–right multiplication, and the vacuum expectation value with a central element invariant under conjugation, is the interpretive link. The identification is exact at the level of the algebra and is labelled where the Standard Model's quantum numbers are involved.
@@ -223,7 +223,7 @@ using $\cos^2\theta_W = g^2/(g^2+g_{\mathrm Y}^2)$. The zero eigenvalue is the p
 **Departures from custodial symmetry.** The relation $\rho = 1$ holds when the scalar sector consists of any number of $SU(2)$ doublets with $Y = \pm\tfrac12$ and vanishing relative hypercharge, because each doublet contributes equally to the charged and neutral matrices in the custodial limit. It fails when the scalar sector contains a multiplet of higher isospin with nonvanishing vacuum expectation value, and the general formula is
 
 $$
-\boxed{\;\rho = \frac{\sum_i v_i^2\left[T_i\left(T_i+1\right)-T_{3i}^2\right]}{\sum_i 2\,v_i^2\,T_{3i}^2}\;}
+\boxed{\;\rho = \frac{\sum_{\imath v_i^2\left[T_i\left(T_i+1\right)-T_{3i}^2\right]}{\sum_{\imath 2\,v_i^2\,T_{3i}^2}\;}
 $$
 
 where the sum runs over the components that acquire vacuum expectation values, with isospin $T_i$ and third component $T_{3i}$. The electroweak $\mathrm{U}(1)_Y$ breaks custodial symmetry explicitly, so the formula is exact only at tree level in the limit $g_{\mathrm Y}\to0$; the hypercharge and the multiplet splittings generate corrections at higher order.
@@ -273,7 +273,7 @@ The $\rho$ parameter is measured to be one within about a part in a thousand by 
 The $\rho$ parameter is the measure of custodial symmetry, the approximate global $SU(2)_V$ that survives the breaking of $SU(2)_L\times \mathrm{U}(1)_Y$ when the scalar vacuum is a custodial singlet. In the Standard Model the vacuum is $\langle H\rangle = \frac{v}{\sqrt2}I_2$, a matrix proportional to the identity, which is invariant under the diagonal of the $SU(2)_L\times SU(2)_R$ acting on the scalar, and the connection mass matrices in the custodial limit are proportional to the identity, giving $M_W = M_Z\cos\theta_W$ and $\rho = 1$. The general multiplet formula is
 
 $$
-\boxed{\;\rho = \frac{\sum_i v_i^2\left[T_i(T_i+1)-T_{3i}^2\right]}{\sum_i 2\,v_i^2\,T_{3i}^2}\;}
+\boxed{\;\rho = \frac{\sum_{\imath v_i^2\left[T_i(T_i+1)-T_{3i}^2\right]}{\sum_{\imath 2\,v_i^2\,T_{3i}^2}\;}
 $$
 
 which was recomputed: it gives $\rho = 1$ for one or several doublets, $\rho > 1$ (here $1.16$) for a doublet with a $T = 1$, $T_3 = 0$ triplet admixture, and $\rho = \tfrac12$ for a $T = 1$, $T_3 = 1$ multiplet.
@@ -308,7 +308,7 @@ with the diagonal $g_L = g_R$ the unbroken $SU(2)_V$ and the central vacuum $\la
 | $M_Z^2 = (g^2+g_{\mathrm Y}^2)v^2/4$ | Neutral weak-boson mass (standard) |
 | $\cos^2\theta_W = g^2/(g^2+g_{\mathrm Y}^2)$ | Weak mixing angle (standard) |
 | $\rho = M_W^2/(M_Z^2\cos^2\theta_W)$ | $\rho$ parameter |
-| $\rho = \frac{\sum_i v_i^2[T_i(T_i+1)-T_{3i}^2]}{\sum_i 2v_i^2T_{3i}^2}$ | General multiplet formula |
+| $\rho = \frac{\sum_{\imath v_i^2[T_i(T_i+1)-T_{3i}^2]}{\sum_{\imath 2v_i^2T_{3i}^2}$ | General multiplet formula |
 | $g, g_{\mathrm Y}$ | Weak and hypercharge couplings (standard notation; framework couplings are $\kappa$ and $ϙ$) |
 | $T, T_3, Y$ | Isospin, third component, hypercharge (standard; not framework objects) |
 | $a$ | weak-isospin index, written low; the sum over it is explicit |

@@ -323,7 +323,7 @@ The transform is the same operation as the passage from a Lagrangian to a Hamilt
 | $V_{\mathrm{eff}}(\tilde{Ξ}_{\mathrm{cl}})=-\Gamma/\text{vol}$ | Effective potential |
 | $\delta V_{\mathrm{eff}}/\delta\tilde{Ξ}_{\mathrm{cl}}=0$, $\delta^2V_{\mathrm{eff}}/\delta\tilde{Ξ}^{2}_{\mathrm{cl}}\ge0$ | Vacuum condition; stability (convexity) |
 | $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$, $\Box_\Phi=\partial^2/\partial R_t^2+\Delta_\Phi$ | Central kinetic operator |
-| $\tilde P_{\Phi}=iE e_t+\vec p$, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ | Wave biquaternion |
+| $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ | Wave biquaternion |
 
 ## Further Reading
 

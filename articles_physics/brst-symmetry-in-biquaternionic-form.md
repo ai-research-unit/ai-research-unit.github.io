@@ -295,7 +295,7 @@ What the framework does not supply is the Grassmann envelope itself. The algebra
 | $\tilde{Ξ}=\sum_a\bar{c}_a(\sum_{\imath}\partial A_{\imath a}/\partial R_{\imath}+\tfrac{\zeta}{2}B_a)$ | Fixing the representative fermion, $\mathcal{L}=\mathcal{L}_{\mathrm{con}}+s\tilde{Ξ}$ |
 | $\mathrm{gh}(\tilde{A}_{\Phi})=0$, $\mathrm{gh}(c)=+1$, $\mathrm{gh}(\bar{c})=-1$, $\mathrm{gh}(B)=0$ | Ghost number |
 | $\mathcal{Q}$, $\mathcal{Q}^2=0$, $s\tilde{Q}_1=[i\mathcal{Q},\tilde{Q}_1]_\pm$ | BRST charge |
-| $\mathcal{H}_{\mathrm{phys}}=\ker \mathcal{Q}/\mathrm{im}\,\mathcal{Q}\big|_{\mathrm{gh}=0}$ | Physical states as BRST cohomology |
+| $\mathcal{H}_{\mathrm{phys}}=\ker \mathcal{Q}/\mathrm{im}\,\mathcal{Q}\bigr\lvert_{\mathrm{gh}=0}$ | Physical states as BRST cohomology |
 | Kugo–Ojima quartet | $(A_t,A_z,c,\bar{c})$ zero-norm pairs removed by the cohomology |
 
 ## Further Reading

@@ -85,7 +85,7 @@ The effective potential is a restriction of the effective action, and the restri
 
 $$
 \mathcal{V}_{1\text{-loop}} = \frac{1}{2}\,\mathrm{Tr}\ln\!\left(\frac{\delta^2 S}{\delta\xi^2}\Big|_{\xi_c}\right)
-= \frac{1}{64\pi^2}\sum_i n_i\,m_i^4(\xi_c)\left(\ln\frac{m_i^2(\xi_c)}{\mu^2}-c_i\right),
+= \frac{1}{64\pi^2}\sum_{\imath n_i\,m_i^4(\xi_c)\left(\ln\frac{m_i^2(\xi_c)}{\mu^2}-c_i\right),
 $$
 
 for a field of mass $m^2(\xi_c)$ in four dimensions, with $c=\tfrac32$ for a real scalar. The correction is fixed by the **fourth power** of the fluctuation mass and by the logarithm of its ratio to the renormalisation scale; the sign is positive for a bosonic loop and negative for a fermionic one, so the counting of degrees of freedom enters only through the signed multiplicity $n_i$ of each mass. The conventions are those of the companion article on the generating functional and the effective action, and the classical field is written $\tilde{Ξ}_{\mathrm{cl}}$. The one structural fact that is not general, and is imported from that companion, is that a central action has a **central** second variation: the fluctuation operator of a central background has coefficients that commute with the central phase and mixes neither the material nor the informational sector, so its logarithm depends on the background only through the invariant $\rho$, and the one-loop term is the sum of the contributions of the two real components, one from each sector, each with its own field-dependent mass.
@@ -123,7 +123,7 @@ S^{(2)}[\xi_c] = -\,\Box_\Phi + \mathcal{H}(\rho_c),
 \begin{pmatrix} 3\rho_c - v_0^2 & 0 \\ 0 & \rho_c - v_0^2 \end{pmatrix},
 $$
 
-acting as a central scalar; the eigenvalues of $\mathcal{H}$ are the field-dependent masses of the two real components of the fluctuation in the background, and the Hessian is written at the background $\xi_2 = 0$. Evaluating $\Gamma_1$ on a constant background and dividing by the volume gives the Coleman–Weinberg form of the machinery, $\mathcal{V}_1(\rho)=\frac{1}{64\pi^2}\sum_i n_i m_i^4(\rho)[\ln(m_i^2(\rho)/\mu^2)-c_i]$, with $n_i$ the signed number of real degrees of freedom, $\mu$ the renormalization scale and $c_i$ a scheme constant ($c=\tfrac32$ for a real scalar, $c=\tfrac56$ for a connection in the Landau fixing condition). **The framework fixes the field content, and hence the list of masses that enter the sum; that list is the whole of the sector's contribution.**
+acting as a central scalar; the eigenvalues of $\mathcal{H}$ are the field-dependent masses of the two real components of the fluctuation in the background, and the Hessian is written at the background $\xi_2 = 0$. Evaluating $\Gamma_1$ on a constant background and dividing by the volume gives the Coleman–Weinberg form of the machinery, $\mathcal{V}_1(\rho)=\frac{1}{64\pi^2}\sum_{\imath n_i m_i^4(\rho)[\ln(m_i^2(\rho)/\mu^2)-c_i]$, with $n_i$ the signed number of real degrees of freedom, $\mu$ the renormalization scale and $c_i$ a scheme constant ($c=\tfrac32$ for a real scalar, $c=\tfrac56$ for a connection in the Landau fixing condition). **The framework fixes the field content, and hence the list of masses that enter the sum; that list is the whole of the sector's contribution.**
 
 For the framework's central scalar the field content is the scalar itself and the central connection, and the two field-dependent masses are read off from the tree potential and from the Higgs mechanism of the companion article.
 
@@ -290,7 +290,7 @@ The loop integral, its regularization and its renormalization are standard and a
 | $\Gamma_1 = \tfrac12\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | One-loop effective action (determinant) |
 | $V_\text{eff} = -\Gamma/\text{vol}$, $\mathcal{V}_\text{eff}(\rho)$ | Effective potential; its restriction to the invariant |
 | $S^{(2)}[\xi_c] = -\Box_\Phi + \mathcal{H}(\rho_c)$ | Central fluctuation operator; $\mathcal{H}$ the scalar Hessian |
-| $\mathcal{V}_1(\rho) = \frac{1}{64\pi^2}\sum_i n_i m_i^4[\ln(m_i^2/\mu^2) - c_i]$ | One-loop effective potential (Coleman–Weinberg form) |
+| $\mathcal{V}_1(\rho) = \frac{1}{64\pi^2}\sum_{\imath n_i m_i^4[\ln(m_i^2/\mu^2) - c_i]$ | One-loop effective potential (Coleman–Weinberg form) |
 | $m_1^2(\rho) = \frac{\varpi_{\mathrm{cpl}}}{2}(3\rho - v_0^2)$, $m_2^2(\rho) = \frac{\varpi_{\mathrm{cpl}}}{2}(\rho - v_0^2)$ | Field-dependent masses of the two real scalar modes |
 | $m_1^2 = \frac32\varpi_{\mathrm{cpl}} \rho$, $m_2^2 = \frac{\varpi_{\mathrm{cpl}}}{2}\rho$ ($v_0 = 0$); $m_A^2(\rho) = 2ϙ^2\rho$ | Scale-invariant scalar masses; connection mass; $n_A = 3$ |
 | $B = (12ϙ^4 + \tfrac52\varpi_{\mathrm{cpl}}^2)/(64\pi^2)$ | One-loop coefficient of $\rho^2\ln(\rho/\mu^2)$ |

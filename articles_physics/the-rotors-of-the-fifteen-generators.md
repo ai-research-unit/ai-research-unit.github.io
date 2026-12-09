@@ -239,7 +239,7 @@ The four statements the ledger supports.
 
 ## What the Article Does Not Claim
 
-It does not identify the carrier's space with spacetime. The model's quartet is a formal copy. The proof is in [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), §*The Carrier Is a Copy*: if $\mathrm{SU}(4)$ acted on the same four dimensions as the Lorentz action, it would sit in that action's commutant, and the compact part of the commutant is $\mathfrak{su}(2)$ of dimension three, not fifteen. So a rotor of the carrier's three-space is a rotor of the carrier's three-space, and the identification of that space with laboratory space is a separate claim that this frame refuses.
+It does not identify the carrier's space with spacetime. The model's quartet is a formal copy. The proof is in [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), §*The Carrier Is a Copy, and Here Is the Theorem*: if $\mathrm{SU}(4)$ acted on the same four dimensions as the Lorentz action, it would sit in that action's commutant, and the compact part of the commutant is $\mathfrak{su}(2)$ of dimension three, not fifteen. So a rotor of the carrier's three-space is a rotor of the carrier's three-space, and the identification of that space with laboratory space is a separate claim that this frame refuses.
 
 It does not claim that the frame derives the Lorentz group. The Lorentz group is derived in the corpus, as the automorphism group of the algebra's norm on the real slice. It is a different group on a different form, acting on a different module. The frame and the Lorentz group meet in the rotations of a four-dimensional Euclidean space, and that intersection is the theorem of §*The Two Forms on the Carrier*.
 
@@ -255,7 +255,7 @@ Fifteen recomputations on the coefficient frame, the quartet ordered $(t,x,y,z)$
 |---|---|
 | fifteen generators of $\mathfrak{su}(4)$ anti-Hermitian and traceless | $15/15$ |
 | forty-five exponentials unitary, determinant one, eigenvalues of modulus one | $0$ failures |
-| the six $\mathfrak{so}(4)$ arrays inside the fifteen | coordinates, and rank of the fifteen with the six | $15$ |
+| the six $\mathfrak{so}(4)$ arrays inside the fifteen | coordinates, and rank of the fifteen with the six, $15$ |
 | $\operatorname{tr}X^{2}=-\lVert X\rVert^{2}$ on twenty random elements | largest deviation $1.4\times10^{-14}$ |
 | the boost: $\operatorname{tr}K^{2}$, Hermitian, in the algebra | $+2$, yes, no |
 | the boost's exponential: preserves $\eta_{\mathrm{M}}$, unitary | yes, no |

@@ -105,11 +105,11 @@ decides whether the vacuum stays traceless, is not such a change: it is a scalar
 **The classical trace, computed once.** For a four-dimensional theory with a potential, on a constant background,
 
 $$
-T^{\mu}_{\ \mu}=4V-\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}.
+T^{\mu}_{\ \mu}=4V-\sum_{\imath}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}.
 $$
 
 For a potential homogeneous of degree four in the fields, Euler's theorem gives
-$\sum_{i}\varphi_{i}\partial V/\partial\varphi_{i}=4V$ term by term, so the trace vanishes. The case's potential is
+$\sum_{\imath}\varphi_{i}\partial V/\partial\varphi_{i}=4V$ term by term, so the trace vanishes. The case's potential is
 $\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}+\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}+\lambda_{4}(\operatorname{tr}\Xi)^{4}$,
 every
 monomial of degree four, so
@@ -140,7 +140,7 @@ property of a surface.
 
 $$
 T^{\mu}_{\ \mu}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
-+\sum_{i=1}^{4}\beta_{\lambda_{i}}\,\mathcal O_{\lambda_{i}}
++\sum_{\imath=1}^{4}\beta_{\lambda_{i}}\,\mathcal O_{\lambda_{i}}
 +\gamma_{\Xi}\,\operatorname{tr}\bigl(\Xi D^{2}\Xi\bigr)+\dots
 $$
 

@@ -34,7 +34,7 @@ $$
 **The general form.** For a Hermitian mass matrix $M=y\Xi_{0}$ with eigenvalues $m_{i}$,
 
 $$
-V_{1}^{\xi}=-\frac{1}{16\pi^{2}}\sum_{i=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr).
+V_{1}^{\xi}=-\frac{1}{16\pi^{2}}\sum_{\imath=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr).
 $$
 
 The sign is negative, as a fermion loop's is, and the fourth power is the reason the term is the one that competes with $\lambda_{1}$ in the scalar running.
@@ -135,7 +135,7 @@ $$
 1. The tree potential is the parent's and contains no $y'$.
 2. The scalar loop depends on $t$ through the trace direction's mass and through the quartics' mixing.
 3. The gauge loop is $t$-free, because $[t_{a},\mathbb 1]=0$ makes the connection mass matrix depend on $\Xi_{0}$ only.
-4. The fermion loop is $-1/16\pi^{2}\sum_{i}m_{i}^{4}(\ln(m_{i}^{2}/\mu^{2})-3/2)$.
+4. The fermion loop is $-1/16\pi^{2}\sum_{\imath}m_{i}^{4}(\ln(m_{i}^{2}/\mu^{2})-3/2)$.
 5. On $D$ the fourth powers are $81y^{4}v^{4}$ and $3y^{4}v^{4}$.
 6. The bracket is $81\ln(9y^{2}v^{2}/\mu^{2})+3\ln(y^{2}v^{2}/\mu^{2})-126$, since $81+3=84$ and $84\cdot\tfrac32=126$.
 7. $\partial_{t}V_{1}^{\xi}=0$, so the fermion loop does not act on the trace direction.

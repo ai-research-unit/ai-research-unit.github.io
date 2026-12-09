@@ -116,8 +116,7 @@ The thermal state is the congruence of the centre by $e^{-\beta\tilde H/2}$, so 
 
 | symbol | meaning |
 | --- | --- |
-| $\beta$
-| the inverse temperature; $\beta \frac{1}{2\pi}$ is the circumference |
+| $\beta$ | the inverse temperature; $\beta \frac{1}{2\pi}$ is the circumference |
 | $\tilde H$ | the Hermitian Hamiltonian of the informational sector |
 | $\eta_1\ge\eta_2$, $\omega=\eta_1-\eta_2$ | the two energies and their gap |
 | $Z=\operatorname{tr}e^{-\beta\tilde H}=2\cosh\frac{\beta\omega}{2}$ | the partition function |

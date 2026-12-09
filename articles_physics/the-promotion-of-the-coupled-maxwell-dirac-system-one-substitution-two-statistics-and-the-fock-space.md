@@ -30,7 +30,7 @@ states the rule, applies it to the two carriers of the category, and computes th
 
 **The count it also settles, and why it belongs here.** The promotion is the one move in the category that changes the
 fields' nature and no number, so the article is the natural place to say **how many numbers there are and how a reader
-knows**. §*What the Promotion Leaves Alone* counts the coupling's appearances — **three**, in the covariant
+knows**. §*What the Promotion Leaves Alone: One Coupling, Three Appearances, and the Terms Each Appearance Forbids* counts the coupling's appearances — **three**, in the covariant
 derivative, the current and the local transformation — and shows that two of them are algebra and one is physics, so
 that "one constant" is a statement about a coincidence and not a tautology. It also corrects the slogan: the theory
 has **two** parameters, not one, and the mass's single appearance is the fingerprint of a constant no symmetry
@@ -351,7 +351,7 @@ motion, the parameters and the vertex are unchanged.
 | $[\,,\,]_{\mathrm{gr}}$ | the graded bracket, $AB-(-1)^{\lvert A\rvert\lvert B\rvert}BA$ |
 | $\lvert A\rvert$ | Grassmann parity: $0$ Bose, $1$ Fermi |
 | $L$ | plate separation in the Casimir energy |
-| $|0\rangle$ | the vacuum, annihilated by every $a_r$ and $b_r$ |
+| $\lvert0\rangle$ | the vacuum, annihilated by every $a_r$ and $b_r$ |
 | $\tilde\Xi_{\mathrm{fop}}$ | the promoted Dirac field |
 | $ϙ$ | the coupling, appearing in the covariant derivative, the current and the local transformation |
 | $\nu_m$ | the mass frequency, the mass's single appearance in the equation |

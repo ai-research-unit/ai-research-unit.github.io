@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\varepsilon-3p=4V-\sum_{i}\dot\Xi_{i}^{2},\qquad \text{a gas of quanta: } p=\frac{\varepsilon}{3},\qquad g_{*}=30+16+\tfrac{7}{8}\cdot16=60,\qquad \frac{1}{N}=25\%.\;}
+\boxed{\;\varepsilon-3p=4V-\sum_{\imath}\dot\Xi_{i}^{2},\qquad \text{a gas of quanta: } p=\frac{\varepsilon}{3},\qquad g_{*}=30+16+\tfrac{7}{8}\cdot16=60,\qquad \frac{1}{N}=25\%.\;}
 $$
 
 Three statements of three different kinds. The **identity** is exact and holds for any configuration of the scalar sector. The **equation of state** is exact for one distribution — a thermal bath — and it is not a function of the state's density alone. **The counting** is arithmetic and it separates the phase's $62$ degrees of freedom from its thermal weight $60$.
@@ -30,12 +30,12 @@ The received letters, recorded once. The literature writes the sixteen scalar co
 The identity, for the scalar sector, in the homogeneous case.
 
 $$
-\varepsilon=\tfrac12\sum_{i}\dot\Xi_{i}^{2}+V,
+\varepsilon=\tfrac12\sum_{\imath}\dot\Xi_{i}^{2}+V,
 \qquad
-p=\tfrac12\sum_{i}\dot\Xi_{i}^{2}-V,
+p=\tfrac12\sum_{\imath}\dot\Xi_{i}^{2}-V,
 \qquad
 \Longrightarrow\qquad
-\varepsilon-3p=4V-\sum_{i}\dot\Xi_{i}^{2}.
+\varepsilon-3p=4V-\sum_{\imath}\dot\Xi_{i}^{2}.
 $$
 
 The computation is two lines and it is worth doing, because the corpus quotes the result: $\varepsilon-3p=(\tfrac12\dot\Xi^{2}+V)-3(\tfrac12\dot\Xi^{2}-V)=4V-\dot\Xi^{2}$ for one field. The four is the number of dimensions and not a normalisation: the trace of $\mathrm{diag}(1,1,1,-1)$ contracted with a stress whose spatial part is $p$ and temporal part $\varepsilon$ is $\varepsilon-3p$.

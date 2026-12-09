@@ -5,9 +5,9 @@
 
 ## Introduction
 
-Everything on this page is built from six arrays. The six are the axis-free arrays of left and right multiplication by the three vector units $\vec e_x,\vec e_y,\vec e_z$. With the two identities of the scalar unit they are eight arrays, and every one of the fifteen generators is one of three operations applied to them: **halve one array**, **multiply one array by $i$**, or **add and subtract two arrays** (two, once, for each diagonal). No array below is chosen, and no array below is a Pauli array or a gamma array. The six halved arrays are printed here too, and they are not generators: they are the six planes of $\mathfrak{so}(4)$, a real subalgebra of the fifteen, and §*Part I* states exactly what they are.
+Everything on this page is built from six arrays. The six are the axis-free arrays of left and right multiplication by the three vector units $\vec e_x,\vec e_y,\vec e_z$. With the two identities of the scalar unit they are eight arrays, and every one of the fifteen generators is one of three operations applied to them: **halve one array**, **multiply one array by $i$**, or **add and subtract two arrays** (two, once, for each diagonal). No array below is chosen, and no array below is a Pauli array or a gamma array. The six halved arrays are printed here too, and they are not generators: they are the six planes of $\mathfrak{so}(4)$, a real subalgebra of the fifteen, and §*Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays* states exactly what they are.
 
-The order of the article is the order of the construction. §*Part I* prints the six arrays of $\mathfrak{so}(4)$, which are the raw arrays halved. §*Part II* builds the fifteen of $\mathfrak{su}(4)$ in three steps: the eight arrays, the sixteen words, the six pairs. §*Part III* reads the result back: one table of properties, one boson per array, and the mass each one gets.
+The order of the article is the order of the construction. §*Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays* prints the six arrays of $\mathfrak{so}(4)$, which are the raw arrays halved. §*Part II. The Fifteen of $\mathfrak{su}(4)$ in Three Steps* builds the fifteen of $\mathfrak{su}(4)$ in three steps: the eight arrays, the sixteen words, the six pairs. §*Part III. The Properties of the Fifteen, and the Boson in Each* reads the result back: one table of properties, one boson per array, and the mass each one gets.
 
 The counts, in one display.
 $$
@@ -34,7 +34,7 @@ $$
 T_{L,a}:=\tfrac12\,L_{\mathrm{axf}}(\vec e_a),\qquad
 T_{R,a}:=\tfrac12\,R_{\mathrm{axf}}(\vec e_a),\qquad a=x,y,z .
 $$
-These six are not generators of the model. They are the six planes of $\mathfrak{so}(4)$, a real six-dimensional subalgebra of the fifteen with rank two, and they add no direction to it. They are printed first because they are the input of Part II: the raw arrays $\ell_a,r_a$ are twice them, and the pair resolution of §*Step 3* is written in terms of them. What they are, and what they are not, is settled in §*The Fifteen, Counted*.
+These six are not generators of the model. They are the six planes of $\mathfrak{so}(4)$, a real six-dimensional subalgebra of the fifteen with rank two, and they add no direction to it. They are printed first because they are the input of Part II: the raw arrays $\ell_a,r_a$ are twice them, and the pair resolution of §*Step 3. The Six Pairs, Sum and Difference* is written in terms of them. What they are, and what they are not, is settled in §*The Fifteen, Counted*.
 
 **The three left arrays.** Each is a signed permutation, read by columns: the $j$-th column is $\vec e_a e_j$.
 
@@ -116,7 +116,7 @@ Then, for every one of the six,
 $$
 \star\,\omega(T_{L,a})=+\omega(T_{L,a}),\qquad \star\,\omega(T_{R,a})=-\omega(T_{R,a}),
 $$
-six checks and six hits. So the left triple spans the self-dual three-space of $\Lambda^{2}\mathbb{R}^{4}$, the right triple the anti-self-dual one, and $\mathfrak{so}(4)=\mathfrak{su}(2)_{+}\oplus\mathfrak{su}(2)_{-}$ is this display read as a statement about algebras. For $a=x$ the coefficients are $\omega_{tx}=\omega_{yz}=-\tfrac12$ on the left and $\omega_{tx}=-\tfrac12$, $\omega_{yz}=+\tfrac12$ on the right: the same number on the plane $\{t,x\}$ and opposite numbers on $\{y,z\}$. The same split is visible in the three brackets of §*Part I* with no star at all: the left triple closes with $+\epsilon_{abc}$ and the right with $-\epsilon_{abc}$, and that sign is what distinguishes the two eigenspaces.
+six checks and six hits. So the left triple spans the self-dual three-space of $\Lambda^{2}\mathbb{R}^{4}$, the right triple the anti-self-dual one, and $\mathfrak{so}(4)=\mathfrak{su}(2)_{+}\oplus\mathfrak{su}(2)_{-}$ is this display read as a statement about algebras. For $a=x$ the coefficients are $\omega_{tx}=\omega_{yz}=-\tfrac12$ on the left and $\omega_{tx}=-\tfrac12$, $\omega_{yz}=+\tfrac12$ on the right: the same number on the plane $\{t,x\}$ and opposite numbers on $\{y,z\}$. The same split is visible in the three brackets of §*Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays* with no star at all: the left triple closes with $+\epsilon_{abc}$ and the right with $-\epsilon_{abc}$, and that sign is what distinguishes the two eigenspaces.
 
 The properties of the six, in one line each. Anti-Hermitian, because they are real and antisymmetric. Traceless. $\operatorname{tr}(X^{\dagger}X)=1$. Spectrum $\pm\tfrac i2$, each twice. Four cells. No array of the six is one cell wide, and that is already the reason the fifteen are built in pairs.
 
@@ -136,7 +136,7 @@ are the whole input. **Six are distinct and two coincide**, because the scalar u
 $$
 L_{\mathrm{axf}}(e_t)=R_{\mathrm{axf}}(e_t)=\mathrm I_4 .
 $$
-The six distinct ones are $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$, printed in §*Part I*. Each is a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\mu t}$. $\mathrm I_4$ is the degenerate member of the same family, one signed permutation with no transpositions; the count of eight is a count of signed permutations, and the six distinct ones are the ones worth printing.
+The six distinct ones are $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$, printed in §*Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays*. Each is a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\mu t}$. $\mathrm I_4$ is the degenerate member of the same family, one signed permutation with no transpositions; the count of eight is a count of signed permutations, and the six distinct ones are the ones worth printing.
 
 Nothing here is a frame chosen for the occasion. The eight arrays are the multiplication table of the algebra read twice, once from each side. A reader who wants to know where $\ell_x$ comes from is answered by four words: left multiplication by $\vec e_x$.
 
@@ -210,7 +210,7 @@ $$
 P_{+,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}+W_{\nu\mu}\bigr),\qquad
 P_{-,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}-W_{\nu\mu}\bigr).
 $$
-Why it works is the structural fact of §*Part I*, used six times. The two words of a pair are the same signed permutation and differ only in the signs of one of the two planes they move. So the sum keeps the plane on which they agree, the difference keeps the plane on which they disagree, and both results are supported on a single plane. Two four-cell words give two two-cell arrays.
+Why it works is the structural fact of §*Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays*, used six times. The two words of a pair are the same signed permutation and differ only in the signs of one of the two planes they move. So the sum keeps the plane on which they agree, the difference keeps the plane on which they disagree, and both results are supported on a single plane. Two four-cell words give two two-cell arrays.
 
 The six pairs and their twelve outputs. The sign of a half-difference is the orientation sign of the four indices $(\mu,\nu,\mu',\nu')$ against $(t,x,y,z)$, with $\{\mu',\nu'\}$ the complementary pair written in ascending order.
 
@@ -421,7 +421,7 @@ The matrix has its own article. [The Restructuring of the Primordial Model](the-
 
 **They do not boost.** No exponential of the fifteen is a Lorentz boost. The generator of the boost in a plane is the Hermitian $-i$ times the cell, and it is not in the algebra; [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) proves it three ways.
 
-They do not identify the carrier with spacetime. The quartet is a formal copy of the carrier, and a rotor of its three-space is a rotor of that three-space. The theorem and its consequence are in [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), §*The Carrier Is a Copy*.
+They do not identify the carrier with spacetime. The quartet is a formal copy of the carrier, and a rotor of its three-space is a rotor of that three-space. The theorem and its consequence are in [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), §*The Carrier Is a Copy, and Here Is the Theorem*.
 
 They do not fix a coupling. The model's one coupling is symbolic, so the numbers in the mass column are coefficients of $v^{2}$ and not measured masses. [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html) records what the model does and does not supply.
 

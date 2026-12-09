@@ -400,7 +400,7 @@ The exercise confirms the parent's field formulas on accelerated worldlines and 
 | $\vec H = \vec B/\mu$ | Magnetic field; $\vec B$ the magnetic induction |
 | $ϙ$, $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$, $\vec v(t')$ | Charge, worldline, coordinate velocity |
 | $t'_{\mathrm{ret}} = t' - R/c$ | Retarded time (implicit) |
-| $\vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}})$, $R = |\vec R|$, $\vec u_R = \vec R/R$ | Retarded separation, its length and direction |
+| $\vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}})$, $R = \lvert\vec R\rvert$, $\vec u_R = \vec R/R$ | Retarded separation, its length and direction |
 | $\vec\beta = \vec v$ | Retarded coordinate velocity over $c$ |
 | $d\vec\beta/dt'_{\mathrm{ret}}$ | Retarded-time acceleration (derivative $d/dt'_{\mathrm{ret}}$ throughout) |
 | $\gamma = (1-\beta^2)^{-1/2}$ | Lorentz factor of the retarded velocity |

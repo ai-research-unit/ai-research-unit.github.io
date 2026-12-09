@@ -314,7 +314,7 @@ coefficient agree, and the agreement is exact at one loop.
 | $f_{abc}$, $d_{abc}$ | structure constants and symmetric tensor |
 | $C_F$, $C_A$, $T_R$ | Casimirs and trace normalisation |
 | $s$, $t$, $u$ | Mandelstam variables |
-| $\overline{|\mathcal M|^2}$ | colour- and spin-averaged squared amplitude |
+| $\overline{\lvert\mathcal M\rvert^2}$ | colour- and spin-averaged squared amplitude |
 
 ## Summary
 

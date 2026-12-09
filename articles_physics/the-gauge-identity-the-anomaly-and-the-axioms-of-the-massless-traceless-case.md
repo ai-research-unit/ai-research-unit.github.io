@@ -80,7 +80,7 @@ coefficient, or a case that deleted a fermion. None of those is this case.
 **The classical trace.** For a four-dimensional theory with a potential, the stress tensor's trace is
 
 $$
-T^{\mu}_{\ \mu}=4V-\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}
+T^{\mu}_{\ \mu}=4V-\sum_{\imath}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}
 $$
 
 on a constant background. For the case's potential, on the traceless hyperplane $s=0$,
@@ -99,7 +99,7 @@ it vanishes with $s$.
 
 $$
 T^{\mu}_{\ \mu}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
-+\sum_{i}\beta_{\lambda_{i}}\mathcal O_{\lambda_{i}}
++\sum_{\imath}\beta_{\lambda_{i}}\mathcal O_{\lambda_{i}}
 +\gamma_{\Xi}\,\operatorname{tr}\bigl(\Xi D^{2}\Xi\bigr)+\dots
 $$
 

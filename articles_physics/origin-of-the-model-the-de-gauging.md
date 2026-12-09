@@ -96,7 +96,7 @@ $$
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
 \mathcal L_{1/2}
-&=-\sum_i\sum_\mu\bar\psi_i\,\vec e_{\mu}\,(D_{\mu}\psi_i)\,\vec e_{\mathrm{spt}(\mu)},\\
+&=-\sum_{\imath\sum_\mu\bar\psi_i\,\vec e_{\mu}\,(D_{\mu}\psi_i)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_0
 &=\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 -\tfrac12m_h^2h^2
@@ -107,7 +107,7 @@ $$
 +\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu+\cdots,\\
 \mathcal L_{1/2\otimes0}
-&=-\sum_i m_i\bar\psi_i\psi_i-\sum_i\frac{m_i}{v}h\bar\psi_i\psi_i,\\
+&=-\sum_{\imath m_i\bar\psi_i\psi_i-\sum_{\imath\frac{m_i}{v}h\bar\psi_i\psi_i,\\
 \mathcal L_{1,\mathrm{top}}
 &=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}

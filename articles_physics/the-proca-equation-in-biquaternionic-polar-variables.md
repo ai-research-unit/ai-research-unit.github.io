@@ -359,7 +359,7 @@ The scalar and vector potentials are the two slots of one element, so the two cl
 **The local transformation is a phase translation, exactly.** A constant central unit $\digamma_{\mathrm{cph}}$ passes to the left through the whole word and multiplies the leftmost factor, which is the phase factor, so
 
 $$
-\digamma_{\mathrm{cph}}\tilde A=\varrho\,e^{i(\theta_{\mathrm{pha}}+\vartheta_{\mathrm{cph}})}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},
+\digamma_{\mathrm{cph}}\tilde A=\varrho\,e^{i(\theta_{\mathrm{pha}}+\theta_{\mathrm{cph}})}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},
 $$
 
 the phase translated and the other seven parameters fixed, exact to $10^{-16}$. For a pure connection $A_{\imath}=\partial_{\imath}\Lambda$ the added term is a derivative of $2\piϙ\Lambda$, so the whole effect is a reparameterisation of one coordinate. The one caveat is the chart's: for a finite shift the translated angle may leave the normal-form interval, and the excess is absorbed by the other factors, so the field is closed under the symmetry and the chart is not.

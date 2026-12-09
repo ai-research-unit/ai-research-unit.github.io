@@ -48,7 +48,7 @@ The first row owns everything structural. This entry does not reprove the sector
 
 ## The Results in Brief
 
-### The Sector
+### The Sector, in Brief
 
 The stratum is the spectral cone minus the null cone.
 
@@ -339,7 +339,7 @@ A rest momentum is the scalar line at an imaginary point.
 
 $$
 \tilde P_\Phi=iE e_t=i\,m\,e_t,\qquad
-\vec p=0,\qquad
+\vec p_\Phi=0,\qquad
 B^{2}=0,\qquad
 N=-m^{2},\qquad
 Q_t=im .
@@ -542,7 +542,7 @@ $$
 
 with $\lvert B^{2}(\tilde Q^{-1})\rvert<3\times10^{-17}$, $\lvert N(\tilde Q^{-1})N(\tilde Q)-1\rvert=2.2\times10^{-16}$, and the formula agreeing with the computed inverse to $1.1\times10^{-16}$.
 
-**A single pole is what a projector gives and a double pole is what a defect gives.** That sentence is the whole of §*I.10.af* below, and it is the reason the inverse is stated here rather than with the powers.
+**A single pole is what a projector gives and a double pole is what a defect gives.** That sentence is the whole of §*I.10.af — The Double Pole Is the Defective Response* below, and it is the reason the inverse is stated here rather than with the powers.
 
 ### Squaring and Products
 
@@ -636,9 +636,9 @@ A reader who knows only the first kind will misread the second. A growing norm i
 On the material sector the vector square is a sum of three real squares.
 
 $$
-\tilde P_\Phi=iE e_t+\vec p,\qquad
-E\in\mathbb{R},\ \vec p\in\mathbb{R}^{3},\qquad
-B^{2}=\lvert\vec p\rvert^{2}\ge0 .
+\tilde P_\Phi=iE e_t+\vec p_\Phi,\qquad
+E\in\mathbb{R},\ \vec p_\Phi\in\mathbb{R}^{3},\qquad
+B^{2}=\lvert\vec p_\Phi\rvert^{2}\ge0 .
 $$
 
 A definite form has no non-zero isotropic vector. So $B^{2}=0$ forces $\vec p=0$, and the intersection of the stratum with the material sector is
@@ -664,7 +664,7 @@ The stratum loses five of its six real dimensions when the element is required t
 The timelike branch of the open stratum is a hyperboloid and its vertex is on this stratum.
 
 $$
-\overline{\bigl\{\tilde P_\Phi\in\Sigma_{11}:\ \lvert\vec p\rvert<\lvert E\rvert\bigr\}}\cap\Sigma_{10}
+\overline{\bigl\{\tilde P_\Phi\in\Sigma_{11}:\ \lvert\vec p_\Phi\rvert<\lvert E\rvert\bigr\}}\cap\Sigma_{10}
 =\bigl\{\pm im\,e_t\bigr\}.
 $$
 
@@ -921,7 +921,7 @@ The rest frame is a scalar operator, so the frame is not a function of the momen
 | $\tilde Q^{-1}=Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$ | the inverse, with a double pole |
 | $\langle\tilde X\rangle_{*}=\operatorname{S}(\tilde X\tilde X^{*})$ | the Hermitian norm |
 | $\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}=\sum_{\imath\in\{x,y,z\}}\lvert\Pi_{\mathrm{nil},k}\rvert^{2}$ | the size of the defect in the Hermitian norm |
-| $\tilde P_\Phi=iE e_t+\vec p$ | a material four-momentum, $B^{2}=\lvert\vec p\rvert^{2}$ |
+| $\tilde P_\Phi=iE e_t+\vec p_\Phi$ | a material four-momentum, $B^{2}=\lvert\vec p\rvert^{2}$ |
 | $i\,m\,e_t$ | the rest frame, $Q_t=\pm im$ on the mass shell |
 
 ## Further Reading

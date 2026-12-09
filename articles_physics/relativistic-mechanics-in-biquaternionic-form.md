@@ -91,7 +91,7 @@ which is the biquaternion form of the standard relativistic normalization $v_{\i
 The **four-momentum biquaternion** is
 
 $$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = \gamma m\left(i\,e_t + \vec v\right) = iE\,e_t + \vec p,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = \gamma m\left(i\,e_t + \vec v\right) = iE\,e_t + \vec p_\Phi,
 $$
 
 where $m$ is the rest mass, $E = \gamma m$ is the relativistic energy, and $\vec p = \gamma m\vec v$ is the relativistic three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is $iE$ and the vector part is $\vec p$, so $\tilde{P}_{\Phi}$ also lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$.
@@ -107,7 +107,7 @@ $$
 Expanding in components,
 
 $$
-\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = \left(iE\right)^2 + \vec p^2 = -E^{2} + \vec p^2 = -m^{2},
+\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = \left(iE\right)^2 + \vec p_\Phi^2 = -E^{2} + \vec p_\Phi^2 = -m^{2},
 $$
 
 which is the standard relativistic energy–momentum relation

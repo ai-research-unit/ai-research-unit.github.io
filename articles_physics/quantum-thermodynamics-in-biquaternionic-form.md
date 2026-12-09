@@ -217,9 +217,9 @@ The internal energy tends to the arithmetic mean $h_t$ of the two levels, which 
 | Quantity | $\beta\to\infty$ ($T\to0$) | $\beta\to0$ ($T\to\infty$) |
 |---|---|---|
 | $\tilde{Ϛ}_{\Psi}$ | $\tilde\Pi_{\mathrm{id}}(-\vec u_\Psi)$ (pure) | $\tfrac12 e_t$ (maximally mixed) |
-| $E$ | $h_t-|\vec h_\Psi|$ | $h_t$ |
+| $E$ | $h_t-\lvert\vec h_\Psi\rvert$ | $h_t$ |
 | $S$ | $0$ | $\log 2$ |
-| $F$ | $h_t-|\vec h_\Psi|$ | $-\infty$ |
+| $F$ | $h_t-\lvert\vec h_\Psi\rvert$ | $-\infty$ |
 | $C$ | $0$ | $0$ |
 
 The high-temperature limit is exactly where the convergence condition of the second section acts. The qubit's $Z\to2$ is finite, so the limit exists and gives $S\to\log2$. For the harmonic oscillator, $Z\to\infty$ as $\beta\to0^+$, so no state at $\beta=0$ exists and the entropy has no finite high-temperature limit. That difference is invisible in the finite-level formulas alone; it is a property of the spectrum, and it is why the convergence of $Z$ was treated above as content.
@@ -327,10 +327,10 @@ The framework reproduces standard thermodynamics and claims no new law. Its addi
 | $\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2}^{*})$ | Scalar part of a product (computational spine) |
 | $Z=2\,\mathrm{Sc}(\exp(-\beta H))$ | Partition function |
 | $\tilde{Ϛ}_{\Psi,\beta}=\exp(-\beta H)/Z=\tfrac12(e_t+i\vec s_{\Psi})$ | Gibbs state |
-| $\vec s_{\Psi}=-\tanh(\beta|\vec h_\Psi|)\vec u_\Psi$ | Bloch vector of the Gibbs state |
-| $r_x=\beta|\vec h_\Psi|$ | Thermal parameter |
-| $N=\tfrac14(1-|\vec s_{\Psi}|^{2})=\tfrac14\operatorname{sech}^{2}x$ | Quaternionic norm of the state; $N=0$ at the pure states, $N=\tfrac14$ at the centre |
-| $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=h_t-|\vec h_\Psi|\tanh r_x$ | Internal energy |
+| $\vec s_{\Psi}=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ | Bloch vector of the Gibbs state |
+| $r_x=\beta\lvert\vec h_\Psi\rvert$ | Thermal parameter |
+| $N=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})=\tfrac14\operatorname{sech}^{2}x$ | Quaternionic norm of the state; $N=0$ at the pure states, $N=\tfrac14$ at the centre |
+| $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=h_t-\lvert\vec h_\Psi\rvert\tanh r_x$ | Internal energy |
 | $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=\log2+\log\cosh x-x\tanh x$ | Entropy |
 | $F=E-S/\beta=h_t-(\log2+\log\cosh x)/\beta$ | Free energy |
 | $C=\partial E/\partial T=\beta^2\mathrm{Var}(\tilde H_\Psi)=r_x^2\mathrm{sech}^2x$ | Heat capacity (Schottky form) |

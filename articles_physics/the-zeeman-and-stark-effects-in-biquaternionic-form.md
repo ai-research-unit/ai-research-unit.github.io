@@ -280,7 +280,7 @@ The two effects differ because a spin-1/2 carries a permanent magnetic dipole an
 | $\tilde{S}_{\Psi}(\vec u) =\frac{1}{4\pi}i\vec u$ | Spin observable along $\vec u$ |
 | $\tilde{H}_{\Psi,Z} = -\gamma B\tilde{S}_{\Psi}(\vec u) = -\frac{f_{\mathrm{frq},L}}{2}i\vec u$ | Zeeman coupling |
 | $\omega_L = \gamma B$ | Larmor frequency |
-| $\delta E_{\mathrm{Zeeman}} =\frac{1}{2\pi}|\omega_L| =\frac{1}{2\pi}|\gamma|B$ | Zeeman splitting |
+| $\delta E_{\mathrm{Zeeman}} =\frac{1}{2\pi}\lvert\omega_L\rvert =\frac{1}{2\pi}\lvert\gamma\rvertB$ | Zeeman splitting |
 | $\tilde{H}_{\Psi,S} = -E(d_1i\vec e_x+d_2i\vec e_y)$ | Stark coupling (two-level truncation) |
 | $d$ | Electric dipole matrix element between the two levels |
 | $E_\pm = \pm Ed$ | Linear Stark splitting (degenerate pair) |

@@ -118,10 +118,10 @@ $$
 \frac{d}{dt'}\frac{\partial \mathrm{Lag}}{\partial\left(dq_{i}/dt'\right)}-\frac{\partial \mathrm{Lag}}{\partial q_i}=-\frac{\partial F}{\partial\left(dq_{i}/dt'\right)},
 $$
 
-with **Rayleigh's dissipation function** $F=\tfrac12\sum_{ij}b_{ij}\,dq_i/dt'\,dq_j/dt'$, the quadratic form whose gradient is the viscous force. For a single coordinate and the mechanical Lagrangian this is the damped oscillator $m\,d^2q/d{t'}^2+b\,dq/dt'+dV/dq=0$. The energy $E=\sum_i dq_i/dt'\,\partial \mathrm{Lag}/\partial\left(dq_i/dt'\right)-\mathrm{Lag}$ is no longer conserved; it decreases at the rate
+with **Rayleigh's dissipation function** $F=\tfrac12\sum_{ij}b_{ij}\,dq_i/dt'\,dq_j/dt'$, the quadratic form whose gradient is the viscous force. For a single coordinate and the mechanical Lagrangian this is the damped oscillator $m\,d^2q/d{t'}^2+b\,dq/dt'+dV/dq=0$. The energy $E=\sum_{\imath dq_i/dt'\,\partial \mathrm{Lag}/\partial\left(dq_i/dt'\right)-\mathrm{Lag}$ is no longer conserved; it decreases at the rate
 
 $$
-\frac{dE}{dt'}=-\sum_i dq_i/dt'\,\frac{\partial F}{\partial\left(dq_i/dt'\right)}=-2F,
+\frac{dE}{dt'}=-\sum_{\imath dq_i/dt'\,\frac{\partial F}{\partial\left(dq_i/dt'\right)}=-2F,
 $$
 
 the last equality because $F$ is homogeneous of degree two in the velocities. The dissipation function is therefore half the rate at which the energy falls, and it vanishes only at rest.

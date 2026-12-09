@@ -22,10 +22,10 @@ The conventions are those of the companion articles. The algebra is $\mathbb{B} 
 The Proca field is a real four-vector $A_{\imath}$ with the Lagrangian density
 
 $$
-\mathcal{L} = -\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath} + 2\pi^{2}\nu_m^{2}\sum_{\imath} A_{\imath} A_{\imath}, \qquad F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath},
+\mathcal{L} = -\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath} - 2\pi^{2}\nu_m^{2}\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}, \qquad F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath},
 $$
 
-where $1/(2\pi\nu_m)$ is the mass length and $\nu_m=m$ is its reciprocal, and the sign of the mass term is the one that makes the energy positive. Variation with respect to $A_{\jmath}$ gives the **Proca equation**
+where $1/(2\pi\nu_m)$ is the mass length and $\nu_m=m$ is its reciprocal, $\varepsilon_t=-1$ and $\varepsilon_{x}=\varepsilon_{y}=\varepsilon_{z}=+1$ are the weights of the sums, and the sign of the mass term is the one that makes the energy positive: with $\sum_{\imath}\varepsilon_{\imath}A_{\imath}A_{\imath}=-a_t^{\prime\,2}+\vec A^{\,2}$ the density is $-\tfrac12\mu^{2}\langle\tilde A_\Phi\rangle_\natural$, which is the display of *The Lagrangian and the Proca Equation*. The opposite sign $\sum_{\imath}A_{\imath}A_{\imath}$ without the weight is not the invariant length, and with it the Euler–Lagrange equation is not the equation printed below. Variation with respect to $A_{\jmath}$ gives the **Proca equation**
 
 $$
 \tilde\nabla_\Phi\tilde F-4\pi^{2}\nu_m^{2}\tilde A_{\Phi}=0 .
@@ -143,7 +143,7 @@ No approximation enters any of the three: setting a parameter to zero deletes a 
 The Proca density for a real four-vector with $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ is
 
 $$
-\mathcal{L}_{P}[A]=-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}+2\pi^{2}\nu_m^{2}\sum_{\imath} A_{\imath} A_{\imath} ,
+\mathcal{L}_{P}[A]=-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}-2\pi^{2}\nu_m^{2}\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath} ,
 \qquad \nu_m=m.
 $$
 
@@ -159,7 +159,7 @@ Two things are worth naming. The mass term is the only term in the density that 
 
 ### The equation of motion
 
-Varying the density with respect to $A_{\jmath}$ gives $\partial\mathcal{L}_P/\partial A_{\jmath}=4\pi^{2}\nu_m^{2}A_{\jmath}$ and $\partial\mathcal{L}_P/\partial(\partial_{\imath} A_{\jmath})=-F_{\imath\jmath}$, so the Euler–Lagrange equation is
+Varying the density with respect to $A_{\jmath}$ gives $\partial\mathcal{L}_P/\partial A_{\jmath}=-4\pi^{2}\nu_m^{2}A_{\jmath}$ and $\partial\mathcal{L}_P/\partial(\partial_{\imath} A_{\jmath})=-\varepsilon_{\imath}F_{\imath\jmath}$, so the Euler–Lagrange equation is
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath} F_{\imath\jmath}+4\pi^{2}\nu_m^{2}A_{\jmath}=0 .
@@ -191,7 +191,7 @@ which is the source-free biquaternion Maxwell equation of the companion article,
 
 **The reduction is exact here for a structural reason.** The field strength is defined by the same formula in both articles, so the left-hand side of the equation is one expression and not two, and only the right-hand side loses its shift. Nothing about the algebra changes at $\nu_m=0$: the operator is the same operator, acting on the same carrier, and the equation it satisfies loses its potential term.
 
-The algebra also states the constraint of §*What is discontinuous, first* once, in a form that costs no indices. Since $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Box_\Phi$ is central and scalar and $\mathrm{Sc}(\tilde{F})=0$ for a pure vector, $\mathrm{Sc}(\Box_\Phi\tilde{F})=0$ identically — checked exactly on one hundred random pure-vector fields — and applying $(\tilde\nabla_\Phi)^{\natural}$ to the equation and taking the scalar part gives
+The algebra also states the constraint of §*What is discontinuous, first: the constraint changes status* once, in a form that costs no indices. Since $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Box_\Phi$ is central and scalar and $\mathrm{Sc}(\tilde{F})=0$ for a pure vector, $\mathrm{Sc}(\Box_\Phi\tilde{F})=0$ identically — checked exactly on one hundred random pure-vector fields — and applying $(\tilde\nabla_\Phi)^{\natural}$ to the equation and taking the scalar part gives
 
 $$
 0=4\pi^{2}\nu_m^{2}\,\mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}\right)=4\pi^{2}\nu_m^{2}S .
@@ -427,7 +427,7 @@ The source adds one further statement, which the corpus records without re-deriv
 
 ## The Lanczos Parent and the Two Reversal Combinations
 
-Proca is one descendant of Lanczos's first-order pair $\tilde\nabla_\Phi\tilde Q_1=m\tilde Q_2$, $\tilde\nabla_\Phi\tilde Q_2=m\tilde Q_1$, reached by combining the second equation with its order reverse under the assumption that the potential is ordinal invariant, $\tilde A_\Phi=+\tilde A_\Phi^{\sim}$. The observation is Gsponer and Hurni's, and Gürsey's theorem is its general form: the wave equations of all scalar, vector, pseudoscalar and pseudovector particles are degenerate cases of the one system. The reversal split, the second massive particle that the odd potential gives, and what the parent does and does not explain are in *The Lagrangian and the Proca Equation in the Non-Quantum Limit* §*Four Equations from One System*; the parent itself, as the topological mass, is in *The Field Equation of the Free Layer* §*A Mass Can Be Topological*.
+Proca is one descendant of Lanczos's first-order pair $\tilde\nabla_\Phi\tilde Q_1=m\tilde Q_2$, $\tilde\nabla_\Phi\tilde Q_2=m\tilde Q_1$, reached by combining the second equation with its order reverse under the assumption that the potential is ordinal invariant, $\tilde A_\Phi=+\tilde A_\Phi^{\sim}$. The observation is Gsponer and Hurni's, and Gürsey's theorem is its general form: the wave equations of all scalar, vector, pseudoscalar and pseudovector particles are degenerate cases of the one system. The reversal split, the second massive particle that the odd potential gives, and what the parent does and does not explain are in *The Lagrangian and the Proca Equation in the Non-Quantum Limit* §*Four Equations from One System: The Reversal Parities*; the parent itself, as the topological mass, is in *The Field Equation of the Free Layer* §*A Mass Can Be Topological*.
 
 ## Where the Mass Comes From
 

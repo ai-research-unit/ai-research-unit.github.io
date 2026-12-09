@@ -61,7 +61,7 @@ The first is the amplitude equation and the second is the transport equation. Th
 
 ### The amplitude equation is the mass shell with a curvature term
 
-Write the momentum as the algebra writes it, $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p$, with $E=-\partial S_{\tilde\Xi}/\partial r'_t$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$. Then the amplitude equation is
+Write the momentum as the algebra writes it, $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p_\Phi$, with $E=-\partial S_{\tilde\Xi}/\partial r'_t$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$. Then the amplitude equation is
 
 $$
 E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}},
@@ -385,7 +385,7 @@ With $V=0$ the reverse map's output is linear, and it is $(\Box_\Phi-4\pi^{2}\nu
 | $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ | Branch of the modulus; $\pm1$ because the centre lies on $\Sigma_{10}$; $\varrho\,e^{i\theta_{\mathrm{pha}}}=\varrho e^{i\theta_{\mathrm{pha}}}$ |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial{r'_{t}}^{2}$ | Central d'Alembertian on the material sector |
 | $r'_t=ct$ | Material time coordinate, a length |
-| $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p$ | Four-momentum |
+| $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p_\Phi$ | Four-momentum |
 | $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ | Four-velocity, with $v_{\Phi,\imath}$ its components |
 | $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ | Three-momentum; also $\gamma m\vec v$ |
 | $\vec v=\vec p/(m\gamma)$ | Three-velocity |

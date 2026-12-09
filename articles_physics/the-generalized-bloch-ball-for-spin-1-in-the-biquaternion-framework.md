@@ -258,7 +258,7 @@ This **polarization ball** is a three-ball, but it is not the state space and no
 
 | Ball | Definition | What it is |
 |---|---|---|
-| Generalized Bloch ball | inscribed ball $|\vec b|\le\tfrac12$ in the $8$-dimensional Bloch space | a genuine set of states, the largest ball of states |
+| Generalized Bloch ball | inscribed ball $\lvert\vec b\rvert\le\tfrac12$ in the $8$-dimensional Bloch space | a genuine set of states, the largest ball of states |
 | Polarization ball | image of the state space under $\rho\mapsto\langle\vec F\rangle$ | a three-ball of expectation values, not a set of states |
 
 For the qubit the two coincide, because the Bloch ball is at once the state space, the inscribed ball and the image of the spin directions. For spin $1$ they separate, and this separation is the clearest single statement of what changes between spin $\tfrac12$ and spin $1$.

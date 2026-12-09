@@ -83,7 +83,7 @@ $$
 and the fifteen's factor is the *massless* determinant: fifteen copies of $\det(-D^{2})$.
 
 **Why that determinant is both divergent and trivial.** $\det(-D^{2})$ is infrared-divergent at zero momentum
-and carries no scale: $-\ln\det(-D^{2})=\tfrac12\sum_{i}\int\ln k^{2}$ is a field-independent constant that the
+and carries no scale: $-\ln\det(-D^{2})=\tfrac12\sum_{\imath}\int\ln k^{2}$ is a field-independent constant that the
 regularisation removes and that cannot depend on any mass, because there is no mass in it. So the free scalar
 step contributes nothing to any physical quantity, and its divergence is a bookkeeping artefact of the
 Gaussian — not a statement about the phase.

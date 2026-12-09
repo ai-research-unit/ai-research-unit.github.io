@@ -16,7 +16,7 @@ What this article is not. The hub's [why the quadratic and nothing else](the-inv
 **Dimension.** With the speed one and the action carrying no dimension, a derivative has dimension one, a vector field one, a scalar one, a fermion $\tfrac32$, and the density must have dimension four. A term's dimension is the sum over its factors, so
 
 $$
-d=k+\sum_i p_i\,\delta_i ,
+d=k+\sum_{\imath p_i\,\delta_i ,
 $$
 
 with $k$ the derivative count, $p_i$ the number of fields of type $i$, and $\delta_i$ their dimensions. Since $d=4$ and every $\delta_i>0$, the number of fields is bounded above, and with it the number of derivatives. That is the closure, and it is arithmetic.

@@ -24,7 +24,7 @@ content.
 
 $$
 \boxed{\;U(x_\perp)=\mathcal P\exp\!\left(ig_s\int_{-\infty}^{\infty}dx^+\,A^-(x^+,x_\perp)\right)\in\mathrm{SU}(3),
-\qquad \mathrm{tr}\,U=\sum_{i=1}^{3}e^{i\varphi_i},\qquad \lvert\mathrm{tr}\,U\rvert\le3\;}
+\qquad \mathrm{tr}\,U=\sum_{\imath=1}^{3}e^{i\varphi_i},\qquad \lvert\mathrm{tr}\,U\rvert\le3\;}
 $$
 
 **Standing.** $N_c=3$ imported; $A^-=A^a_-T^a$ in the fundamental; the path is the light-like line at fixed

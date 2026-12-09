@@ -173,7 +173,7 @@ Why the two charged directions carry the same coefficient. The vacuum is neutral
 
 ## The Mass Matrix
 
-The matrix. Writing $\mathcal{L}_{\mathrm{mass}}=-\tfrac12\sum_{i,j}M^2_{ij}A_iA_j$ on the vector $A=(W_1,W_2,W_3,B)$,
+The matrix. Writing $\mathcal{L}_{\mathrm{mass}}=-\tfrac12\sum_{\imath,j}M^2_{ij}A_iA_j$ on the vector $A=(W_1,W_2,W_3,B)$,
 
 $$
 M^2=\frac{v^2}{4}
@@ -448,7 +448,7 @@ With the tree-level masses and $\cos^2\theta_W=g^2/(g^2+g_{\mathrm Y}^2)$, the n
 The general formula. For a scalar sector of several multiplets, each with weak isospin $T_i$ and vacuum expectation value $v_i$ in the component of third component $T_{3i}$,
 
 $$
-\rho=\frac{\sum_i v_i^2\left[T_i(T_i+1)-T_{3i}^2\right]}{\sum_i 2\,v_i^2\,T_{3i}^2} .
+\rho=\frac{\sum_{\imath v_i^2\left[T_i(T_i+1)-T_{3i}^2\right]}{\sum_{\imath 2\,v_i^2\,T_{3i}^2} .
 $$
 
 For one doublet with $T=\tfrac12$ and $T_3=-\tfrac12$ the numerator is $v^2\left(\tfrac34-\tfrac14\right)=\tfrac12v^2$ and the denominator is $2v^2\tfrac14=\tfrac12v^2$, giving one. For one triplet with $T=1$ and $T_3=-1$ the numerator is $v^2(2-1)=v^2$ and the denominator $2v^2$, giving one half. A triplet therefore pulls $\rho$ below one, and the measurement bounds its vacuum expectation value.

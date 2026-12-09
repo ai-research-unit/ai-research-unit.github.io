@@ -99,26 +99,26 @@ Expand about the chosen minimum in the two real fields,
 $$
 \xi_1(x)=\sqrt2\,v+h(x),
 \qquad
-\xi_2(x)=\vartheta_{\mathrm{fld}}(x),
+\xi_2(x)=\theta_{\mathrm{fld}}(x),
 $$
 
-so that $h$ is the radial (Higgs) fluctuation and $\vartheta_{\mathrm{fld}}$ the angular one. The kinetic term is exactly diagonal and canonical,
+so that $h$ is the radial (Higgs) fluctuation and $\theta_{\mathrm{fld}}$ the angular one. The kinetic term is exactly diagonal and canonical,
 
 $$
-\mathcal{L}_{\mathrm{kin}}=\frac{1}{2}\left[(\partial h)^2+(\partial\vartheta_{\mathrm{fld}})^2\right],
+\mathcal{L}_{\mathrm{kin}}=\frac{1}{2}\left[(\partial h)^2+(\partial\theta_{\mathrm{fld}})^2\right],
 $$
 
 and the potential becomes
 
 $$
-V=\frac{\digamma_{\mathrm{qtc}}}{4}\left(\frac{(\sqrt2 v+h)^2+{\vartheta_{\mathrm{fld}}}^2}{2}-v^2\right)^2
-=\frac{\digamma_{\mathrm{qtc}}}{4}\left(\sqrt2\,v\,h+\frac{h^2}{2}+\frac{{\vartheta_{\mathrm{fld}}}^2}{2}\right)^2 .
+V=\frac{\digamma_{\mathrm{qtc}}}{4}\left(\frac{(\sqrt2 v+h)^2+{\theta_{\mathrm{fld}}}^2}{2}-v^2\right)^2
+=\frac{\digamma_{\mathrm{qtc}}}{4}\left(\sqrt2\,v\,h+\frac{h^2}{2}+\frac{{\theta_{\mathrm{fld}}}^2}{2}\right)^2 .
 $$
 
 Expanding to second order in the fluctuations,
 
 $$
-\boxed{\;V=\frac{\digamma_{\mathrm{qtc}}}{2}\,v^2 h^2+O(h^3,h{\vartheta_{\mathrm{fld}}}^2,\dots)
+\boxed{\;V=\frac{\digamma_{\mathrm{qtc}}}{2}\,v^2 h^2+O(h^3,h{\theta_{\mathrm{fld}}}^2,\dots)
 \qquad\Longrightarrow\qquad
 m_h^2=\digamma_{\mathrm{qtc}} v^2 ,
 \qquad
@@ -127,9 +127,9 @@ $$
 
 where the masses are read from $\mathcal L\supset-\frac12 m^2(\text{field})^2$. The **mass matrix** is diagonal with entries $(m_h^2,0)$: the radial mode is massive, with a mass that is nonzero for every $\digamma_{\mathrm{qtc}}>0$ and every $v\ne0$, and the angular mode is **exactly massless**.
 
-The masslessness has a structural reason that the expansion makes visible. The potential depends on the fields only through $\xi_1^2+\xi_2^2$, so its restriction to the circle of minima is constant; the angular direction is a direction of exact flatness, not merely of small curvature. The angular fluctuation $\vartheta_{\mathrm{fld}}$ moves along the symmetry orbit, and the potential cannot give it a mass because the symmetry relates all points of the orbit. Equivalently, the $\vartheta_{\mathrm{fld}}$-dependence of $V$ enters only through the invariant, and at a point where the invariant is stationary in $\vartheta_{\mathrm{fld}}$, every $\vartheta_{\mathrm{fld}}$ derivative of $V$ vanishes. The field $\vartheta_{\mathrm{fld}}$ is the **Goldstone (Nambu–Goldstone) boson** of the broken $\mathrm{U}(1)$; it is a scalar, and in this framework it is central-valued like the field it comes from.
+The masslessness has a structural reason that the expansion makes visible. The potential depends on the fields only through $\xi_1^2+\xi_2^2$, so its restriction to the circle of minima is constant; the angular direction is a direction of exact flatness, not merely of small curvature. The angular fluctuation $\theta_{\mathrm{fld}}$ moves along the symmetry orbit, and the potential cannot give it a mass because the symmetry relates all points of the orbit. Equivalently, the $\theta_{\mathrm{fld}}$-dependence of $V$ enters only through the invariant, and at a point where the invariant is stationary in $\theta_{\mathrm{fld}}$, every $\theta_{\mathrm{fld}}$ derivative of $V$ vanishes. The field $\theta_{\mathrm{fld}}$ is the **Goldstone (Nambu–Goldstone) boson** of the broken $\mathrm{U}(1)$; it is a scalar, and in this framework it is central-valued like the field it comes from.
 
-The Goldstone field's low-energy interactions are of the derivative type. The potential's expansion contains no term linear in $\vartheta_{\mathrm{fld}}$ and no term $\propto{\vartheta_{\mathrm{fld}}}^2$; the first $\vartheta_{\mathrm{fld}}$-dependent terms are of the form $h{\vartheta_{\mathrm{fld}}}^2$ and ${\vartheta_{\mathrm{fld}}}^4$. The derivative couplings that suppress the Goldstone boson at low energy come from the kinetic term, where the shift symmetry acts nonlinearly, and are visible in the current below.
+The Goldstone field's low-energy interactions are of the derivative type. The potential's expansion contains no term linear in $\theta_{\mathrm{fld}}$ and no term $\propto{\theta_{\mathrm{fld}}}^2$; the first $\theta_{\mathrm{fld}}$-dependent terms are of the form $h{\theta_{\mathrm{fld}}}^2$ and ${\theta_{\mathrm{fld}}}^4$. The derivative couplings that suppress the Goldstone boson at low energy come from the kinetic term, where the shift symmetry acts nonlinearly, and are visible in the current below.
 
 ## The Goldstone Current and the Decay Constant
 
@@ -146,21 +146,21 @@ which in the real components is
 $$
 \tilde J_{\Phi}=-\left(\xi_1\tilde\nabla_\Phi\xi_2-\xi_2\tilde\nabla_\Phi\xi_1\right)
 \;\xrightarrow{\ \text{expansion}\ } \;
-\tilde J_{\Phi}=-\sqrt2\,v\,\tilde\nabla_\Phi\vartheta_{\mathrm{fld}}+\vartheta_{\mathrm{fld}}\,\tilde\nabla_\Phi h-h\,\tilde\nabla_\Phi\vartheta_{\mathrm{fld}} ,
+\tilde J_{\Phi}=-\sqrt2\,v\,\tilde\nabla_\Phi\theta_{\mathrm{fld}}+\theta_{\mathrm{fld}}\,\tilde\nabla_\Phi h-h\,\tilde\nabla_\Phi\theta_{\mathrm{fld}} ,
 $$
 
-where the second line is the expansion about the minimum with $\xi_1=\sqrt2v+h$, $\xi_2=\vartheta_{\mathrm{fld}}$. To leading order in the fluctuations,
+where the second line is the expansion about the minimum with $\xi_1=\sqrt2v+h$, $\xi_2=\theta_{\mathrm{fld}}$. To leading order in the fluctuations,
 
 $$
-\boxed{\;\tilde J_{\Phi}=-f\,\tilde\nabla_\Phi\vartheta_{\mathrm{fld}}+O(\text{two fields}),
+\boxed{\;\tilde J_{\Phi}=-f\,\tilde\nabla_\Phi\theta_{\mathrm{fld}}+O(\text{two fields}),
 \qquad
 f=\sqrt2\,v\;},
 $$
 
-so the current is the derivative of the Goldstone field times the **decay constant** $f$. The charge is the spatial integral, $Ϙ=-f\int d^3r\,d\vartheta_{\mathrm{fld}}/dt' = -f\int d^3r\,d\vartheta_{\mathrm{fld}}/dr'_t$ to leading order, the clock being $t'=r'_t$, and it is conserved because the current is. The algebraic identity below is homogeneous in the parameter, so it holds verbatim with either $d/dr'_t$ or $d/dt'$. The matrix element that defines $f$ is the standard one,
+so the current is the derivative of the Goldstone field times the **decay constant** $f$. The charge is the spatial integral, $Ϙ=-f\int d^3r\,d\theta_{\mathrm{fld}}/dt' = -f\int d^3r\,d\theta_{\mathrm{fld}}/dr'_t$ to leading order, the clock being $t'=r'_t$, and it is conserved because the current is. The algebraic identity below is homogeneous in the parameter, so it holds verbatim with either $d/dr'_t$ or $d/dt'$. The matrix element that defines $f$ is the standard one,
 
 $$
-\boxed{\;\langle0|\tilde J_{\Phi}(0)|\vartheta_{\mathrm{fld}}(p)\rangle=i f\,p_{\imath}\;},
+\boxed{\;\langle0|\tilde J_{\Phi}(0)|\theta_{\mathrm{fld}}(p)\rangle=i f\,p_{\imath}\;},
 $$
 
 which is the statement that the current interpolates the Goldstone boson with strength $f$ and that no massive state contributes at zero momentum.
@@ -168,15 +168,15 @@ which is the statement that the current interpolates the Goldstone boson with st
 The framework's contribution to these expressions is only that the current lies in the material sector, $\tilde J_{\Phi}\in\mathbb{B}_{\Phi}$, as the companion Noether article records, and that both the order parameter and the Goldstone field are central-valued. The normalization of $f$ depends on the normalization of the order parameter and is fixed once the potential's normalization is fixed; the physical statement is that $f$ is nonzero whenever the symmetry is broken, $f\propto\langle\xi_{\mathrm{fop}}\rangle$, and that it vanishes continuously as the order parameter is turned off. The decay constant is thus the order parameter in the invertibles fixed by the kinetic term, and the Goldstone boson's couplings are all proportional to derivatives divided by $f$.
 
 $$
--(\xi_1d\xi_{2}/dr'_t-\xi_2d\xi_{1}/dr'_t)=-fd\vartheta_{\mathrm{fld}}/dr'_t-\big(h\,d\vartheta_{\mathrm{fld}}/dr'_t-\vartheta_{\mathrm{fld}}\,dh/dr'_t\big),
+-(\xi_1d\xi_{2}/dr'_t-\xi_2d\xi_{1}/dr'_t)=-fd\theta_{\mathrm{fld}}/dr'_t-\big(h\,d\theta_{\mathrm{fld}}/dr'_t-\theta_{\mathrm{fld}}\,dh/dr'_t\big),
 \qquad
 f=\sqrt2\,v,
 $$
-so the leading term is $-fd\vartheta_{\mathrm{fld}}/dr'_t$ and the remainder is the two-field term $-(hd\vartheta_{\mathrm{fld}}/dr'_t-\vartheta_{\mathrm{fld}}\,dh/dr'_t)$, which vanishes identically when the radial field is at its vacuum value $h\equiv0$. This was checked on a superposition of fluctuating modes — $h(r'_t)$ and $\vartheta_{\mathrm{fld}}(r'_t)$ each a sum of two harmonics, $\xi_1=\sqrt2v+h$, $\xi_2=\vartheta_{\mathrm{fld}}$ — where the exact current $J_0=-(\xi_1d\xi_{2}/dr'_t-\xi_2d\xi_{1}/dr'_t)$ agreed with $-fd\vartheta_{\mathrm{fld}}/dr'_t-(hd\vartheta_{\mathrm{fld}}/dr'_t-\vartheta_{\mathrm{fld}}\,dh/dr'_t)$ to machine precision at every sample time. The kinetic identity $\mathcal{L}_{\mathrm{kin}}=\frac12[(\partial h)^2+(\partial\vartheta_{\mathrm{fld}})^2]$ is exact because the shift is constant, and it held to $5.6\times10^{-11}$, the finite-difference error.
+so the leading term is $-fd\theta_{\mathrm{fld}}/dr'_t$ and the remainder is the two-field term $-(hd\theta_{\mathrm{fld}}/dr'_t-\theta_{\mathrm{fld}}\,dh/dr'_t)$, which vanishes identically when the radial field is at its vacuum value $h\equiv0$. This was checked on a superposition of fluctuating modes — $h(r'_t)$ and $\theta_{\mathrm{fld}}(r'_t)$ each a sum of two harmonics, $\xi_1=\sqrt2v+h$, $\xi_2=\theta_{\mathrm{fld}}$ — where the exact current $J_0=-(\xi_1d\xi_{2}/dr'_t-\xi_2d\xi_{1}/dr'_t)$ agreed with $-fd\theta_{\mathrm{fld}}/dr'_t-(hd\theta_{\mathrm{fld}}/dr'_t-\theta_{\mathrm{fld}}\,dh/dr'_t)$ to machine precision at every sample time. The kinetic identity $\mathcal{L}_{\mathrm{kin}}=\frac12[(\partial h)^2+(\partial\theta_{\mathrm{fld}})^2]$ is exact because the shift is constant, and it held to $5.6\times10^{-11}$, the finite-difference error.
 
 ## The Theorem and Its Proof
 
-Goldstone's theorem states: **if a continuous global symmetry is spontaneously broken, then for each generator of the broken symmetry there is a massless scalar particle.** For the $\mathrm{U}(1)$ of this article there is one generator $Ϙ_{\mathrm{fop}}$ and one Goldstone boson $\vartheta_{\mathrm{fld}}$. The proof has two standard forms, and both are worth stating because the framework's version uses both.
+Goldstone's theorem states: **if a continuous global symmetry is spontaneously broken, then for each generator of the broken symmetry there is a massless scalar particle.** For the $\mathrm{U}(1)$ of this article there is one generator $Ϙ_{\mathrm{fop}}$ and one Goldstone boson $\theta_{\mathrm{fld}}$. The proof has two standard forms, and both are worth stating because the framework's version uses both.
 
 **The current form.** If the symmetry is broken, the order parameter is nonzero, equivalently the charge does not annihilate the vacuum in the finite-volume sense discussed above, $Ϙ_{\mathrm{fop}}|0\rangle\ne0$, so
 
@@ -190,7 +190,7 @@ $$
 F(x-y)=\langle0|\big[\tilde J_{\Phi}(x),\xi_{\mathrm{fop}}(y)\big]|0\rangle ,
 $$
 
-which by translation invariance depends on the difference, and by Lorentz covariance is a sum of terms proportional to $p_{\imath}$ with Lorentz-invariant coefficients. Its Fourier transform carries a spectral weight $\rho(N)$, and the conservation of the current, $\sum_{\imath}\partial F_{\imath}/\partial R_{\imath}=0$, requires $N\rho(N)=0$: the spectral weight is supported at $N=0$, that is, on the massless shell. A massive intermediate state would give a pole at $N=-m^{2}\ne0$, which conservation forbids; only a massless state can saturate the non-vanishing commutator. The particle so forced into the spectrum is the Goldstone boson, and it couples to the current with the strength measured by the matrix element $\langle0|J_{\imath}(0)|\vartheta_{\mathrm{fld}}(p)\rangle=ifp_{\imath}$ discussed below. This is the standard spectral argument and is transcribed rather than re-derived.
+which by translation invariance depends on the difference, and by Lorentz covariance is a sum of terms proportional to $p_{\imath}$ with Lorentz-invariant coefficients. Its Fourier transform carries a spectral weight $\rho(N)$, and the conservation of the current, $\sum_{\imath}\partial F_{\imath}/\partial R_{\imath}=0$, requires $N\rho(N)=0$: the spectral weight is supported at $N=0$, that is, on the massless shell. A massive intermediate state would give a pole at $N=-m^{2}\ne0$, which conservation forbids; only a massless state can saturate the non-vanishing commutator. The particle so forced into the spectrum is the Goldstone boson, and it couples to the current with the strength measured by the matrix element $\langle0|J_{\imath}(0)|\theta_{\mathrm{fld}}(p)\rangle=ifp_{\imath}$ discussed below. This is the standard spectral argument and is transcribed rather than re-derived.
 
 **The effective-potential form.** If the symmetry is broken, the order parameter is a nonzero minimum of the effective potential. The effective potential is a function of the fields invariant under the symmetry, hence of $|\xi|^2$ alone at the renormalizable level; along the symmetry orbit it is constant, so the second derivative along the orbit vanishes. The second derivative of the effective potential is the mass-squared matrix at zero momentum, so the mode along the orbit has zero mass. This is the version verified numerically above, and it is the version that the framework's central-valued potential most directly supports: the potential is a function of the central invariant $\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})$, the orbit is the central circle of phases, and the flatness is exact.
 
@@ -220,17 +220,17 @@ Below the radial mass the massive mode can be integrated out, and the Goldstone 
 
 The derivative structure has a sharp consequence, the **soft limit**. The amplitude for a process with an additional Goldstone boson of momentum $\nu_{\Phi}$ is proportional to $\nu_{\Phi}$ at small momentum; in the limit $k\to0$ the amplitude with the extra Goldstone vanishes. The reason is visible in the effective Lagrangian: every Goldstone leg carries a derivative, so a leg with vanishing momentum contributes nothing, and the remaining amplitude is the amplitude without that leg. This "Adler zero" is the standard statement that softly emitted Goldstone bosons decouple, and it is why a broken continuous symmetry's low-energy theory is weakly coupled at low energy even when the underlying coupling is strong.
 
-At the level of the field algebra the breaking is expressed by the charge's action on the Goldstone field. In components the charge acts as $[Ϙ_{\mathrm{fop}},\xi_{\mathrm{fop},1}]=-i\xi_{\mathrm{fop},2}$ and $[Ϙ_{\mathrm{fop}},\xi_{\mathrm{fop},2}]=+i\xi_{\mathrm{fop},1}$, so for the fluctuation fields $h$ and ${\vartheta_{\mathrm{fld}}}_{\mathrm{fop}}$ defined about the minimum,
+At the level of the field algebra the breaking is expressed by the charge's action on the Goldstone field. In components the charge acts as $[Ϙ_{\mathrm{fop}},\xi_{\mathrm{fop},1}]=-i\xi_{\mathrm{fop},2}$ and $[Ϙ_{\mathrm{fop}},\xi_{\mathrm{fop},2}]=+i\xi_{\mathrm{fop},1}$, so for the fluctuation fields $h$ and ${\theta_{\mathrm{fld}}}_{\mathrm{fop}}$ defined about the minimum,
 
 $$
-\big[Ϙ_{\mathrm{fop}},h\big]=-i{\vartheta_{\mathrm{fld}}}_{\mathrm{fop}} ,
+\big[Ϙ_{\mathrm{fop}},h\big]=-i{\theta_{\mathrm{fld}}}_{\mathrm{fop}} ,
 \qquad
-\langle0|\big[Ϙ_{\mathrm{fop}},{\vartheta_{\mathrm{fld}}}_{\mathrm{fop}}(0)\big]|0\rangle=i f ,
+\langle0|\big[Ϙ_{\mathrm{fop}},{\theta_{\mathrm{fld}}}_{\mathrm{fop}}(0)\big]|0\rangle=i f ,
 \qquad
 f=\sqrt2\,v ,
 $$
 
-the second relation being a statement about the vacuum expectation value, since the full commutator is $[Ϙ_{\mathrm{fop}},{\vartheta_{\mathrm{fld}}}_{\mathrm{fop}}]=i(\sqrt2 v+h)$ and the fluctuation has vanishing expectation. The generator thus shifts the Goldstone field by a constant, which is the non-linear realization of the broken symmetry; $f$ is the order parameter in the normalization of the kinetic term. In the framework's terms the charge is the central $\mathrm{U}(1)$ generator of the companion articles, the Goldstone field is central-valued, and the c-number $if$ multiplies the central unit $e_t$; the non-linear realization and the soft limit are standard and are imported with the rest of the broken-symmetry apparatus.
+the second relation being a statement about the vacuum expectation value, since the full commutator is $[Ϙ_{\mathrm{fop}},{\theta_{\mathrm{fld}}}_{\mathrm{fop}}]=i(\sqrt2 v+h)$ and the fluctuation has vanishing expectation. The generator thus shifts the Goldstone field by a constant, which is the non-linear realization of the broken symmetry; $f$ is the order parameter in the normalization of the kinetic term. In the framework's terms the charge is the central $\mathrm{U}(1)$ generator of the companion articles, the Goldstone field is central-valued, and the c-number $if$ multiplies the central unit $e_t$; the non-linear realization and the soft limit are standard and are imported with the rest of the broken-symmetry apparatus.
 
 ## The Biquaternion Reading
 
@@ -248,7 +248,7 @@ The discrete case is worth one remark for contrast. A $\mathbb{Z}/2$ symmetry ca
 
 ## What Is Standard and What Is Open
 
-**Standard, and imported.** The definition of spontaneous symmetry breaking and the order parameter; the vacuum manifold and its degeneracy; the expansion about the minimum, the diagonal mass matrix, the massive radial mode and the massless angular mode; the derivative couplings of the Goldstone field, the non-linear realization, the effective Lagrangian $\frac{f^2}{2}(\partial\vartheta_{\mathrm{fld}})^2+\cdots$ and the soft limit; the Noether current, the charge and the decay constant with the matrix element $ifp_{\imath}$ and the charge–field commutators $[Ϙ_{\mathrm{fop}},h]=-i{\vartheta_{\mathrm{fld}}}_{\mathrm{fop}}$, $\langle0|[Ϙ_{\mathrm{fop}},{\vartheta_{\mathrm{fld}}}_{\mathrm{fop}}]|0\rangle=if$; the non-implementation of a broken generator by a $*$-unitary operator on the Hilbert space; Goldstone's theorem in both its current and effective-potential forms; the counting rule $\dim(G/H)$ and the cases $\mathrm{U}(1)\to\{1\}$, $\mathrm{U}(1)\to \mathrm{U}(1)$ and $O(N)\to O(N-1)$. None of this is re-derived here, and none of it depends on the biquaternion structure beyond the kinematical conventions.
+**Standard, and imported.** The definition of spontaneous symmetry breaking and the order parameter; the vacuum manifold and its degeneracy; the expansion about the minimum, the diagonal mass matrix, the massive radial mode and the massless angular mode; the derivative couplings of the Goldstone field, the non-linear realization, the effective Lagrangian $\frac{f^2}{2}(\partial\theta_{\mathrm{fld}})^2+\cdots$ and the soft limit; the Noether current, the charge and the decay constant with the matrix element $ifp_{\imath}$ and the charge–field commutators $[Ϙ_{\mathrm{fop}},h]=-i{\theta_{\mathrm{fld}}}_{\mathrm{fop}}$, $\langle0|[Ϙ_{\mathrm{fop}},{\theta_{\mathrm{fld}}}_{\mathrm{fop}}]|0\rangle=if$; the non-implementation of a broken generator by a $*$-unitary operator on the Hilbert space; Goldstone's theorem in both its current and effective-potential forms; the counting rule $\dim(G/H)$ and the cases $\mathrm{U}(1)\to\{1\}$, $\mathrm{U}(1)\to \mathrm{U}(1)$ and $O(N)\to O(N-1)$. None of this is re-derived here, and none of it depends on the biquaternion structure beyond the kinematical conventions.
 
 **Open in the biquaternion framework.**
 
@@ -260,9 +260,9 @@ The discrete case is worth one remark for contrast. A $\mathbb{Z}/2$ symmetry ca
 
 ## Summary
 
-The scalar sector's canonical continuous symmetry is the central phase $\mathrm{U}(1)$ generated by the Noether charge of the current $\tilde J_{\Phi}\in\mathbb{B}_{\Phi}$, acting on the central-valued field by $\xi_{\mathrm{fop}}\to \exp(-i\theta_{\mathrm{cen}})\xi_{\mathrm{fop}}$. Taking the renormalizable invariant potential $V=\frac{\digamma_{\mathrm{qtc}}}{4}(\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})-v^2)^2$, the vacuum manifold is the circle $\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})=v^2$, the order parameter $\langle\tilde{Ξ}_{\mathrm{fop}}\rangle=v\exp(i\theta_{\mathrm{cen},0})e_t$ is a central condensate, and the symmetry breaks as $\mathrm{U}(1)\to\{1\}$. Expanding in the two real components, $\xi_1=\sqrt2v+h$ and $\xi_2=\vartheta_{\mathrm{fld}}$, the kinetic term is canonical, the mass matrix is diagonal with entries $(m_h^2,m_G^2)=(\digamma_{\mathrm{qtc}} v^2,0)$, and the Goldstone boson $\vartheta_{\mathrm{fld}}$ is exactly massless: the potential depends only on the modulus, so the angular direction is exactly flat. The values were verified numerically — radial curvature $\digamma_{\mathrm{qtc}} v^2$ in the modulus coordinate, angular curvature the numerical zero of a second difference, mixed derivative identically zero.
+The scalar sector's canonical continuous symmetry is the central phase $\mathrm{U}(1)$ generated by the Noether charge of the current $\tilde J_{\Phi}\in\mathbb{B}_{\Phi}$, acting on the central-valued field by $\xi_{\mathrm{fop}}\to \exp(-i\theta_{\mathrm{cen}})\xi_{\mathrm{fop}}$. Taking the renormalizable invariant potential $V=\frac{\digamma_{\mathrm{qtc}}}{4}(\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})-v^2)^2$, the vacuum manifold is the circle $\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})=v^2$, the order parameter $\langle\tilde{Ξ}_{\mathrm{fop}}\rangle=v\exp(i\theta_{\mathrm{cen},0})e_t$ is a central condensate, and the symmetry breaks as $\mathrm{U}(1)\to\{1\}$. Expanding in the two real components, $\xi_1=\sqrt2v+h$ and $\xi_2=\theta_{\mathrm{fld}}$, the kinetic term is canonical, the mass matrix is diagonal with entries $(m_h^2,m_G^2)=(\digamma_{\mathrm{qtc}} v^2,0)$, and the Goldstone boson $\theta_{\mathrm{fld}}$ is exactly massless: the potential depends only on the modulus, so the angular direction is exactly flat. The values were verified numerically — radial curvature $\digamma_{\mathrm{qtc}} v^2$ in the modulus coordinate, angular curvature the numerical zero of a second difference, mixed derivative identically zero.
 
-The Goldstone field's current is $\tilde J_{\Phi}=-f\tilde\nabla_\Phi\vartheta_{\mathrm{fld}}+O(\text{two fields})$ with decay constant $f=\sqrt2v\propto\langle\xi_{\mathrm{fop}}\rangle$, and its defining matrix element is $\langle0|\tilde J_{\Phi}(0)|\vartheta_{\mathrm{fld}}(p)\rangle=ifp_{\imath}$; the low-energy couplings of $\vartheta_{\mathrm{fld}}$ are of derivative type. Goldstone's theorem — one massless scalar per broken generator — holds, with the spectral proof and the effective-potential proof both applying, and the counting rule $n_{\mathrm{NG}}=\dim(G/H)$ giving one for $\mathrm{U}(1)\to\{1\}$, none for $\mathrm{U}(1)\to \mathrm{U}(1)$, and $N-1$ for $O(N)\to O(N-1)$. The framework's contribution is the centrality of the symmetry, the order parameter and the Goldstone mode, and the biquaternion-norm geometry of the invariant potential; the theorem and its consequences are standard, and the scalar sector supplies no new mechanism, as its absence of a native ladder in $\mathbb{B}$ requires.
+The Goldstone field's current is $\tilde J_{\Phi}=-f\tilde\nabla_\Phi\theta_{\mathrm{fld}}+O(\text{two fields})$ with decay constant $f=\sqrt2v\propto\langle\xi_{\mathrm{fop}}\rangle$, and its defining matrix element is $\langle0|\tilde J_{\Phi}(0)|\theta_{\mathrm{fld}}(p)\rangle=ifp_{\imath}$; the low-energy couplings of $\theta_{\mathrm{fld}}$ are of derivative type. Goldstone's theorem — one massless scalar per broken generator — holds, with the spectral proof and the effective-potential proof both applying, and the counting rule $n_{\mathrm{NG}}=\dim(G/H)$ giving one for $\mathrm{U}(1)\to\{1\}$, none for $\mathrm{U}(1)\to \mathrm{U}(1)$, and $N-1$ for $O(N)\to O(N-1)$. The framework's contribution is the centrality of the symmetry, the order parameter and the Goldstone mode, and the biquaternion-norm geometry of the invariant potential; the theorem and its consequences are standard, and the scalar sector supplies no new mechanism, as its absence of a native ladder in $\mathbb{B}$ requires.
 
 ## Summary of Notation
 
@@ -276,11 +276,11 @@ The Goldstone field's current is $\tilde J_{\Phi}=-f\tilde\nabla_\Phi\vartheta_{
 | $V=\frac{\digamma_{\mathrm{qtc}}}{4}(\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})-v^2)^2$ | Invariant potential |
 | $\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})=v^2$ | Vacuum manifold ($\mathbb{S}^1$) |
 | $\langle\tilde{Ξ}_{\mathrm{fop}}\rangle=v\exp(i\theta_{\mathrm{cen},0})e_t$ | Order parameter (central condensate; modulus $v$) |
-| $\xi_1=\sqrt2v+h$, $\xi_2=\vartheta_{\mathrm{fld}}$ | Radial (Higgs) and angular (Goldstone) fields |
+| $\xi_1=\sqrt2v+h$, $\xi_2=\theta_{\mathrm{fld}}$ | Radial (Higgs) and angular (Goldstone) fields |
 | $m_h^2=\digamma_{\mathrm{qtc}} v^2$, $m_G^2=0$ | Mass matrix entries; Goldstone exactly massless |
 | $\tilde J_{\Phi}\in\mathbb{B}_{\Phi}$, $\tilde J_{\Phi}=i(\xi^*\tilde\nabla_\Phi\xi-\xi\tilde\nabla_\Phi\xi^*)$ | Noether current, in the material sector |
-| $\tilde J_{\Phi}=-f\tilde\nabla_\Phi\vartheta_{\mathrm{fld}}+\ldots$, $f=\sqrt2v$ | Current and decay constant |
-| $\langle0\vert\tilde J_{\Phi}(0)\vert\vartheta_{\mathrm{fld}}(p)\rangle=ifp_{\imath}$ | Defining matrix element of the decay constant |
+| $\tilde J_{\Phi}=-f\tilde\nabla_\Phi\theta_{\mathrm{fld}}+\ldots$, $f=\sqrt2v$ | Current and decay constant |
+| $\langle0\vert\tilde J_{\Phi}(0)\vert\theta_{\mathrm{fld}}(p)\rangle=ifp_{\imath}$ | Defining matrix element of the decay constant |
 | $U_{\mathrm{fop},\theta_{\mathrm{cen}}}=\exp(i\theta_{\mathrm{cen}} Ϙ_{\mathrm{fop}})$, $\xi_{\mathrm{fop}}\to \exp(-i\theta_{\mathrm{cen}})\xi_{\mathrm{fop}}$ | Central $\mathrm{U}(1)$ phase |
 | $n_{\mathrm{NG}}=\dim G-\dim H$ | Goldstone counting rule |
 | $\mathrm{U}(1)\to\{1\}$; $O(N)\to O(N-1)$ | One Goldstone; $N-1$ Goldstones |

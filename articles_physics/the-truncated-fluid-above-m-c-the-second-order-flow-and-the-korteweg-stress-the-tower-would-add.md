@@ -43,7 +43,7 @@ The three terms of the label's equation are the fluid's three objects, and the c
 |---|---|---|
 | $\partial^{2}\rho_{k}$ | the density's inertia | $2$ |
 | $-\tfrac12\partial V/\partial\rho_{k}$ | the label's pressure force | $0$ in derivatives |
-| $2(\rho_{k}-\rho_{l})|\Omega_{kl}|^{2}$ | the centrifugal drive of the frame's rotation | $0$ in derivatives |
+| $2(\rho_{k}-\rho_{l})\lvert\Omega_{kl}\rvert^{2}$ | the centrifugal drive of the frame's rotation | $0$ in derivatives |
 
 The second row is the statement that the fluid is barotropic: the pressure force is a gradient in the label coordinates and carries no derivative at all. The third row is the statement that the flow can stratify: a rotating frame pushes labels apart where they differ.
 

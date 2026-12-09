@@ -168,7 +168,7 @@ $$
 \tilde J_\Phi=i\gamma\rho_{\mathrm{num}}\,e_t+\rho_{\mathrm{num}}\gamma\vec v .
 $$
 
-The scalar part carries the $i$, and the $i$ is the corpus's, not a slip. The time component of the corpus's four-vectors is written with an imaginary coefficient, $\tilde P_\Phi=iE\,e_t+\vec p$ [Four-Vectors and the Interval](four-vectors-and-the-interval.html), so the coefficient of $e_t$ in a current is $i$ times the physical time component. Hence
+The scalar part carries the $i$, and the $i$ is the corpus's, not a slip. The time component of the corpus's four-vectors is written with an imaginary coefficient, $\tilde P_\Phi=iE\,e_t+\vec p_\Phi$ [Four-Vectors and the Interval](four-vectors-and-the-interval.html), so the coefficient of $e_t$ in a current is $i$ times the physical time component. Hence
 
 $$
 \mathrm{S}(\tilde J_\Phi)=i\,\gamma\rho_{\mathrm{num}}=i\,\langle\tilde\Xi\rangle_{*},
@@ -416,7 +416,7 @@ Adding the $\cos^{2}\chi$ and $\sin^{2}\chi$ terms, the first and third pieces g
 
 Claim. $\mathrm{S}(\tilde J_\Phi)=i\,\gamma\rho_{\mathrm{num}}=i\langle\tilde\Xi\rangle_{*}$.
 
-*Proof.* $\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rpd}}-i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, so $i\tilde U_{\Psi,\mathrm b}^{-2}=i\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, whose scalar part is $i\cosh\theta_{\mathrm{rpd}}$ and whose vector part is real. Multiplying by the central scalar $\rho_{\mathrm{num}}$ leaves the scalar part $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}$. By the polar ratio, $\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}=\langle\tilde\Xi\rangle_{*}$. The $i$ is the corpus's convention that the time coefficient of a four-vector is imaginary, as at $\tilde P_\Phi=iE\,e_t+\vec p$; the real time component is therefore $j_0=\mathrm{Im}\,\mathrm{S}(\tilde J_\Phi)=\langle\tilde\Xi\rangle_{*}$.
+*Proof.* $\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rpd}}-i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, so $i\tilde U_{\Psi,\mathrm b}^{-2}=i\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, whose scalar part is $i\cosh\theta_{\mathrm{rpd}}$ and whose vector part is real. Multiplying by the central scalar $\rho_{\mathrm{num}}$ leaves the scalar part $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}$. By the polar ratio, $\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}=\langle\tilde\Xi\rangle_{*}$. The $i$ is the corpus's convention that the time coefficient of a four-vector is imaginary, as at $\tilde P_\Phi=iE\,e_t+\vec p_\Phi$; the real time component is therefore $j_0=\mathrm{Im}\,\mathrm{S}(\tilde J_\Phi)=\langle\tilde\Xi\rangle_{*}$.
 
 ### The Numerical Checks
 

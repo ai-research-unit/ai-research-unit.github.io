@@ -201,7 +201,7 @@ The interpretation closes no empirical gap and claims no global structure. Its c
 | $J_{\mathbb{B}}:\tilde{Q}\mapsto i\tilde{Q}$ | Complex structure of the algebra |
 | $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position of the material sector |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The one metric, on the four $Q_{\imath}$ |
-| $ds^2=\sum_{\imath,\jmath}\delta_{\imath\jmath}dR_{\imath} dQ_{\jmath}=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$ | Interval in the length coordinate; null cone $|d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t|=1$ |
+| $ds^2=\sum_{\imath,\jmath}\delta_{\imath\jmath}dR_{\imath} dQ_{\jmath}=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$ | Interval in the length coordinate; null cone $\lvertd(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t\rvert=1$ |
 | $t'=r'_t/c$, $g_{tt}=-c^2$ | The temporal slot read as a time; the interval there is $-c^2dt'{}^2+d\vec r^2$ |
 | $c=1/\sqrt{\epsilon\mu}$, $c_0=1$ | Medium speed (the local temporal conversion), vacuum speed |
 | $\tilde\nabla_\Phi=e_t\partial/\partial R_t+\vec\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$ | Biquaternionic gradient and its quaternion conjugate |

@@ -309,7 +309,7 @@ $$
 
 The momentum conjugate to $\tilde R_\Phi$ is $\tilde{P}_{\Phi} = \partial \mathrm{Lag}/\partial\left(d\tilde R_\Phi/d\tau\right) = m\tilde{V}_{\Phi}$, so that
 $$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = m\gamma\bigl(i\,e_t + \vec v\bigr) = i\,E\,e_t + \vec p ,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = m\gamma\bigl(i\,e_t + \vec v\bigr) = i\,E\,e_t + \vec p_\Phi ,
 \qquad
 \langle\tilde{P}_{\Phi}\rangle_{\natural} = \gamma^2\bigl(-m^2 + m^2\vec v^2\bigr) = -m^2 .
 $$

@@ -232,7 +232,7 @@ chosen — in the parent, and independently of the derivation here — to lie ne
 | $\tilde H_{\Psi,\mathrm{modular}}$ Hermitian, components real | $a_0=0.864392$, $\vec a=(-0.335401,-0.447202,0.223601)$ |
 | $a_0=-\tfrac12\log\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}$, $\vec a=-\tfrac12\log(\eta_{+}/\eta_{-})\vec u_s$ | agreement to $10^{-15}$ |
 | $\sigma_{r'_{t}}(\tilde Q_3)=\tilde{Ϛ}_{\Psi}^{ir'_t}\tilde Q_3\tilde{Ϛ}_{\Psi}^{-ir'_t}$ equals $\exp(-i\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{modular}})\tilde Q_3 \exp(i\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{modular}})$, 12 random $(\tilde Q_3,r'_t)$ | max error $0$ |
-| $\frac{d}{dr'_t}\sigma_{r'_{t}}(\tilde Q_3)|_{r'_t=0}=-i[\tilde H_{\Psi,\mathrm{modular}},\tilde Q_3]$ (central difference, $h=10^{-6}$) | max error $2.4\times10^{-13}$ |
+| $\frac{d}{dr'_t}\sigma_{r'_{t}}(\tilde Q_3)\lvert_{r'_t=0}=-i[\tilde H_{\Psi,\mathrm{modular}},\tilde Q_3]$ (central difference, $h=10^{-6}$) | max error $2.4\times10^{-13}$ |
 | $2\,\mathrm{Sc}(\exp(-\tilde H_{\Psi,\mathrm{modular}}))=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$ | $1.0$ to $10^{-39}$ |
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -436,12 +436,12 @@ The one structural question the finite-dimensional model cannot settle is locali
 | $\mathcal{M}_{\mathrm{mod}}=S^*S\ge0$ | Modular operator; $\mathcal{M}_{\mathrm{mod}}>0$ iff the state is faithful |
 | $\tilde H_{\Psi,\mathrm{modular}}=-\log\mathcal{M}_{\mathrm{mod}}$ | Modular Hamiltonian; $\mathcal{M}_{\mathrm{mod}}=\exp(-\tilde H_{\Psi,\mathrm{modular}})$ |
 | $\sigma_{r'_{t}}(\tilde Q_3)=\mathcal{M}_{\mathrm{mod}}^{ir'_t}\tilde Q_3\mathcal{M}_{\mathrm{mod}}^{-ir'_t}=\exp(-i\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{modular}})\tilde Q_3 \exp(i\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{modular}})$ | Modular flow |
-| $d\sigma_{r'_{t}}/dr'_t|_{r'_t=0}=-i[\tilde H_{\Psi,\mathrm{modular}},\tilde Q_3]$ | Generator identity (sign convention fixed here) |
+| $d\sigma_{r'_{t}}/dr'_t\lvert_{r'_t=0}=-i[\tilde H_{\Psi,\mathrm{modular}},\tilde Q_3]$ | Generator identity (sign convention fixed here) |
 | $\tilde{Ϛ}_{\Psi}\in\mathbb{B}_{\Psi}$ | Faithful state, positive definite, normalised |
 | $\tilde Q_{\mathrm n}=\tilde{Ϛ}_{\Psi}^{1/2}$ | Bracket-normalised Cartan amplitude of the state, $\langle\tilde Q_{\mathrm n},\tilde Q_{\mathrm n}\rangle_*=\tfrac12$ |
 | $\tilde H_{\Psi,\mathrm{modular}}=-2\log\tilde Q_{\mathrm n}$ | Modular Hamiltonian from the amplitude; $\tilde H_{\Psi,\mathrm{modular}}=-2\log\tilde Q_H+\log(2\langle\tilde Q_H,\tilde Q_H\rangle_*)e_t$ for an unnormalised $\tilde Q_H$ |
 | $\tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}\in\mathbb{B}_{\Psi}$ | Modular Hamiltonian in the finite-dimensional model |
-| $\eta_{\pm}=\tfrac12(1\pm|\vec s_{\Psi}|)$ | Eigenvalues of $\tilde{Ϛ}_{\Psi}$ |
+| $\eta_{\pm}=\tfrac12(1\pm\lvert\vec s_{\Psi}\rvert)$ | Eigenvalues of $\tilde{Ϛ}_{\Psi}$ |
 | $a_0=-\tfrac12\log\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}$ | Scalar part of $\tilde H_{\Psi,\mathrm{modular}}$ |
 | $\vec a=-\tfrac12\log(\eta_{+}/\eta_{-})\vec u_s$ | Vector part of $\tilde H_{\Psi,\mathrm{modular}}$ |
 | $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t$ | Gibbs-state modular Hamiltonian |

@@ -82,7 +82,7 @@ That last sentence is the sharpest statement this article can make, and it is wo
 | $\theta_{(l)}=0$ at a point | algebra, pointwise | reachable |
 | Raychaudhuri along a congruence | algebra, pointwise, given a connection | reachable |
 | the horizon as the locus $\{\mathrm{Re}\,\rho=0\}$ | frame field on a manifold | reachable, not unique |
-| the area $\int\sqrt{|\det\gamma|}$ | frame field on a manifold | reachable |
+| the area $\int\sqrt{\lvert\det\gamma\rvert}$ | frame field on a manifold | reachable |
 | surface gravity $\kappa$ | needs a Killing field | not reachable |
 | $T=\kappa/2\pi$ | quantum input | transcribed |
 | $S=A/4$ | quantum input plus an integral | transcribed |

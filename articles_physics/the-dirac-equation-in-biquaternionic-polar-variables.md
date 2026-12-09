@@ -226,7 +226,7 @@ $$
 \tilde\nabla_\Phi\theta_{\mathrm{pha}}
 =e_t\frac{\partial\theta_{\mathrm{pha}}}{\partial R_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}
 =-i\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_t}e_t+\vec\nabla_\Phi\theta_{\mathrm{pha}}
-=iE\,e_t+\vec p
+=iE\,e_t+\vec p_\Phi
 =\tilde\Upsilon_{\Phi},
 $$
 

@@ -133,7 +133,7 @@ The fixed ceiling is the centre as the limit of contraction: every unital channe
 
 The dimensional ceiling is the Stinespring staircase: a channel of Choi rank $k$ requires an environment of dimension $k$, so the algebra that carries it is $\mathbb{B}\otimes M_{\imath}$, and the rank is the count of how much multiplicativity was abandoned. This is a statement about structure, and it is a corollary of §*Simplicity* rather than an independent fact — dimensions follow from rank, and rank follows from the loss of the product.
 
-The same staircase is the corpus's dimensional ceiling read on another carrier. *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, §*The Unified Rungs* passes that ceiling by moving from $\mathbb{B}$ to the matrix algebra over it, and the move here is the same enlargement: the matrix factor is the environment and its size is the Choi rank. The two share the shape of the enlargement and not the subject — one counts the factors a symmetry group needs, the other the dimensions a discarded system needs.
+The same staircase is the corpus's dimensional ceiling read on another carrier. *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, §*The Unified Rungs: Which $n$ Each Group Needs* passes that ceiling by moving from $\mathbb{B}$ to the matrix algebra over it, and the move here is the same enlargement: the matrix factor is the environment and its size is the Choi rank. The two share the shape of the enlargement and not the subject — one counts the factors a symmetry group needs, the other the dimensions a discarded system needs.
 
 The two are related by one sentence. The centre is where a contractive channel stops, and the rank is what the channel had to leave the algebra to do; a channel that stopped nowhere would have rank $1$ and be a rotation.
 
@@ -179,7 +179,7 @@ The Choi rank is the price: $1$ for a conjugation and $8$ real dimensions, $2$ f
 ## Further Reading
 
 - M.-D. Choi, *Completely positive linear maps on complex matrices*, Linear Algebra Appl. 10, 285 (1975), for the Choi matrix and the equivalence of complete positivity with its positivity.
-- A. Fujiwara and P. Algoet, *One-to-one parametrization of quantum channels*, Phys. Rev. A 59, 3290 (1999), for the affine parametrisation of qubit channels used in §*Admission*.
+- A. Fujiwara and P. Algoet, *One-to-one parametrization of quantum channels*, Phys. Rev. A 59, 3290 (1999), for the affine parametrisation of qubit channels used in §*Admission Is Not the Question*.
 - W. F. Stinespring, *Positive functions on $C^{*}$-algebras*, Proc. Amer. Math. Soc. 6, 211 (1955), for the dilation whose environment dimension is the Choi rank.
 - I. Bengtsson and K. Życzkowski, *Geometry of Quantum States* (Cambridge, 2006), for the Bloch ball, the affine action of channels on it, and the contraction of its radius.
 - M. A. Nielsen and I. L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for the Kraus representation and the canonical channels used as examples.

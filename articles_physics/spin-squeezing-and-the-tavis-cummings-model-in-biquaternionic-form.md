@@ -11,7 +11,7 @@ The model in which the collective coupling is cleanest is the **Tavis–Cummings
 
 The article establishes:
 
-1. **The collective spin.** The operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{i=1}^N\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ on the $N$-spin space; the symmetric states are the Dicke states, and the collective coherent state is the highest-weight state of a rotor.
+1. **The collective spin.** The operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath=1}^N\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ on the $N$-spin space; the symmetric states are the Dicke states, and the collective coherent state is the highest-weight state of a rotor.
 2. **The Tavis–Cummings Hamiltonian and its collective coupling.** In the rotating-wave approximation the interaction is $g(a^\dagger \tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+})$, and in the single-excitation sector the collective coupling is $\frac{1}{2\pi}\,g\sqrt{N}$, giving the collective Rabi splitting $2\,\frac{1}{2\pi}\,g\sqrt{N}$. Both statements are verified below.
 3. **Spin squeezing.** The Wineland parameter $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2/|\langle\vec S_{\mathrm{tot}}\rangle|^2$ defines the noise relative to the standard quantum limit; the one-axis twisting Hamiltonian $2\pi\xi\tilde S_{\Psi,\mathrm{tot},3}^2$ drives $\zeta_R^2$ below $1$. The exact diagonalisation in the Dicke basis gives $\zeta^2_{\min}$ decreasing with $N$, consistent with the standard $N^{-2/3}$ scaling.
 4. **The algebra's interpretation.** The collective observables are elements of $\mathbb{B}_{\Psi}$, the mean spin and the covariance are readings of the Hermitian form, the squeezing ellipsoid is the image of the coherent-state noise ball under the non-uniform rotor that implements the twist — a shear, not a rigid rotation — and the Tavis–Cummings interaction is an $\mathbb{B}_{\Psi}$ coupling between the spin and the mode.
@@ -37,7 +37,7 @@ $$
 with $[\tilde{S}_{\Psi,\alpha}^{(i)},\tilde{S}_{\Psi,\beta}^{(j)}] =i\,\frac{1}{2\pi}\,\delta_{ij}\,\epsilon_{\alpha\beta\gamma}\,\tilde{S}_{\Psi,\gamma(i)}$. The **collective spin** is the sum over the particles,
 
 $$
-\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{i=1}^N \tilde{S}_{\Psi,\alpha}^{(i)},
+\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath=1}^N \tilde{S}_{\Psi,\alpha}^{(i)},
 $$
 
 so that $\tilde S_{\Psi,\mathrm{tot},\alpha}$ is again an element of $\mathbb{B}_{\Psi}$ and the collective algebra is the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The raising and lowering combinations $\tilde S_{\Psi,\mathrm{tot},\pm} = \tilde S_{\Psi,\mathrm{tot},1}\pm i\tilde S_{\Psi,\mathrm{tot},2}$ shift the collective magnetic quantum number by $\pm1$. These are the standard collective operators of the Dicke model; the representation theory of the resulting total angular momentum $s_{\mathrm{tot}} = N/2$ is treated in the companion article *Angular Momentum and Spin in Biquaternionic Form*, and here the emphasis is on the spin-1/2 constituents and their collective noise.
@@ -247,7 +247,7 @@ The interaction term $g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Ps
 
 ## Summary
 
-For $N$ spin-1/2 particles the collective operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_i\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ obeying the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The symmetric states are the Dicke states $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, and the collective coherent state is the product of $N$ identical coherent states with mean spin $\frac{N}{4\pi}\vec u$ and transverse variance $\frac{N}{16\pi^{2}}$ — the standard quantum limit.
+For $N$ spin-1/2 particles the collective operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ obeying the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The symmetric states are the Dicke states $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, and the collective coherent state is the product of $N$ identical coherent states with mean spin $\frac{N}{4\pi}\vec u$ and transverse variance $\frac{N}{16\pi^{2}}$ — the standard quantum limit.
 
 The **Tavis–Cummings model**,
 
@@ -283,16 +283,16 @@ In the algebra the mean spin is a linear reading of the plain form $2\,\mathrm{S
 | $\mathbb{B}_{\Psi}$ | Hermitian (informational) subspace |
 | $\mathbb{B}_{H}$ | Unit real quaternions; rigid rotations |
 | $\tilde{S}_{\Psi,\alpha}^{(i)} =\frac{1}{4\pi}ie_\alpha^{(i)}$ | Spin operator of particle $i$ |
-| $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_i\tilde{S}_{\Psi,\alpha}^{(i)}$ | Collective spin |
+| $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath\tilde{S}_{\Psi,\alpha}^{(i)}$ | Collective spin |
 | $\tilde S_{\Psi,\mathrm{tot},\pm} = \tilde S_{\Psi,\mathrm{tot},1}\pm i\tilde S_{\Psi,\mathrm{tot},2}$ | Collective raising/lowering operators |
-| $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, $s_{\mathrm{tot}} = N/2$ | Dicke states |
+| $\lverts_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, $s_{\mathrm{tot}} = N/2$ | Dicke states |
 | $\vec u(\theta,\theta_{\mathrm{azm}})$ | Direction of the collective mean spin |
 | $a, a^\dagger$ | Bosonic mode operators |
 | $g$ | Single-spin coupling to the mode |
 | $\tilde H_\Psi =f_{\mathrm{frq}}\,a^{\dagger}\,a+ \omega_a\tilde S_{\Psi,\mathrm{tot},3} + g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-}+a\tilde S_{\Psi,\mathrm{tot},+})$ | Tavis–Cummings Hamiltonian |
 | $a^\dagger a +2\pi \tilde{S}_{\Psi,\mathrm{tot},3}+ N/2$ | Conserved excitation number |
 | $\delta E =2\,\frac{1}{2\pi}\,g\sqrt{N}$ | Collective Rabi splitting |
-| $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2_{\min}/|\langle\vec S_{\mathrm{tot}}\rangle|^2$ | Wineland squeezing parameter |
+| $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2_{\min}/\lvert\langle\vec S_{\mathrm{tot}}\rangle\rvert^2$ | Wineland squeezing parameter |
 | $\tilde{H}_{\Psi,OAT} =2\pi\xi\tilde S_{\Psi,\mathrm{tot},3}^2$ | One-axis twisting Hamiltonian |
 | $\mathrm{Cov}(\tilde S_{\Psi,\mathrm{tot},\alpha},\tilde S_{\Psi,\mathrm{tot},\beta})$ | Collective covariance; the squeezing ellipse |
 

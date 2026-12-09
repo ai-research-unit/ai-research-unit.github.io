@@ -208,7 +208,7 @@ Supplied by the algebra, and verified here. The Lanczos feedback system and its 
 
 Empirical, and not a framework result. Barut's leptonic formula and its quark extension, and the moduli ratio $7.464$ that the source proposes as their explanation. The formula fits the three known charged leptons well and extrapolates to a fourth that does not exist; the ratio is exact arithmetic offered as a plausible coincidence.
 
-**Not supplied.** The framework derives no mass value. The algebra is scale-free — the companion article *Physics Units and Common Elements Conventions* records in §*Physical Units* that it fixes no scale — so a construction built on $\mathbb{B}$ cannot by itself produce the electron mass or any other. The construction's value is structural: it shows that the algebra can carry a mass that is a field with its own equation, whose eigenvalues are the masses of a doublet, and it makes the mass spectrum a question about a nonlinear system rather than about free Yukawa couplings. That reframing is the article's result; the mass values remain outside the framework, exactly as the standard-model article's ledger has it.
+**Not supplied.** The framework derives no mass value. The algebra is scale-free — the companion article *Physics Units and Common Elements Conventions* records in §*The Physics Dimensions* that it fixes no scale — so a construction built on $\mathbb{B}$ cannot by itself produce the electron mass or any other. The construction's value is structural: it shows that the algebra can carry a mass that is a field with its own equation, whose eigenvalues are the masses of a doublet, and it makes the mass spectrum a question about a nonlinear system rather than about free Yukawa couplings. That reframing is the article's result; the mass values remain outside the framework, exactly as the standard-model article's ledger has it.
 
 ## Open Questions
 
@@ -244,7 +244,7 @@ The empirical side is kept separate: **Barut's** formula $M(N)=M_e\bigl(1+\tfrac
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}=\sum_{\imath} Q_{\imath}^2$ | Biquaternion norm; $N=0$ defines the singular elements |
 | $\tilde{Q}^{*}=\overline{\tilde{Q}^{\natural}}$ | Hermitian conjugation (the source's biconjugation) |
 | $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*},\ \tilde m_{\mathrm{fld}}^{*}\tilde m_{\mathrm{fld}}$ | Mass-squared operators of $\tilde Q_1$ and $\tilde Q_2$ |
-| $\det\mathsf{M}_2(\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*})=|\langle\tilde m_{\mathrm{fld}}\rangle_{\natural}|^2$ | Determinant identity; vanishing forces a massless mode |
+| $\det\mathsf{M}_2(\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*})=\lvert\langle\tilde m_{\mathrm{fld}}\rangle_{\natural}\rvert^2$ | Determinant identity; vanishing forces a massless mode |
 | $\sigma=\tfrac12(e_t+i\vec u_{\jmath})$ | Idempotent (nullquat), $\sigma^2=\sigma$, $\langle \sigma\rangle_{\natural}=0$ |
 | $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\tfrac12(e_t\pm i\vec u)$ | Hermitian idempotents; mass eigenvalues $1,0$ |
 | $\vec e_x+i\vec e_y$ | Singular mass field; mass-squareds $4,0$ |

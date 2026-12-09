@@ -274,7 +274,7 @@ is conserved, points along the perihelion direction, and makes the momentum hodo
 | $\kappa$ | Inverse-square coupling; $\kappa = GMm$ for gravity |
 | $V(r) = -\kappa/r$ | Kepler potential; central scalar $\tilde{Ξ} = V(r)e_t$ |
 | $\vec L = \vec r\times\vec p = \tfrac12[\vec r,\vec p]$ | Angular momentum; vector part of $\vec r\vec p$ |
-| $r, \theta$; $\vec u_r = \vec r/|\vec r|$ | Polar coordinates; radial unit vector |
+| $r, \theta$; $\vec u_r = \vec r/\lvert\vec r\rvert$ | Polar coordinates; radial unit vector |
 | $h = L/m$ | Areal constant |
 | $V_{\text{eff}} = -\kappa/r + L^2/(2mr^2)$ | Effective potential |
 | $u = 1/r$ | Binet variable |
@@ -284,9 +284,9 @@ is conserved, points along the perihelion direction, and makes the momentum hodo
 | $r = p/(1 + e\cos(\theta-\theta_0))$ | Conic orbit |
 | $a = -\kappa/(2E)$, $b = \sqrt{L^2a/(m\kappa)}$ | Semi-major and semi-minor axes |
 | $T = 2\pi\sqrt{ma^3/\kappa}$ | Kepler's third law |
-| $\vec A = \vec p\times\vec L - m\kappa\vec u_r$ | Runge–Lenz vector; $|\vec A| = m\kappa e$ |
-| $|\vec A|^2 = m^2\kappa^2 + 2mEL^2$ | Magnitude identity |
-| $|\vec p\times\vec L| = L|\vec p|$ | Hodograph identity |
+| $\vec A = \vec p\times\vec L - m\kappa\vec u_r$ | Runge–Lenz vector; $\lvert\vec A\rvert = m\kappa e$ |
+| $\lvert\vec A\rvert^2 = m^2\kappa^2 + 2mEL^2$ | Magnitude identity |
+| $\lvert\vec p\times\vec L\rvert = L\lvert\vec p\rvert$ | Hodograph identity |
 
 ## Further Reading
 

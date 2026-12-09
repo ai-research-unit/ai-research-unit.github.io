@@ -253,7 +253,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Hermitian Pair of Operators Acting on One Side](../articles_maths/the-hermitian-pair-of-operators-acting-on-one-side.html)
 - [The Hermitian Pair of Operators Acting on Two Sides](../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides.html)
 
-##### Matrix Operator Representations
+##### Matrix Operator Representations of the Biquaternion Algebra
 
 - [$M_4(\mathbb{C})$ Axis-Free Representation : Operators](../articles_maths/m4c-axis-free-representation-operators.html)
 - [$M_4(\mathbb{C})$ Pauli Representation : Operators](../articles_maths/m4c-pauli-representation-operators.html)

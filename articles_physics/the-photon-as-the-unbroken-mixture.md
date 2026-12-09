@@ -58,7 +58,7 @@ Three routes, and they agree. Each is a computation on the same three-dimensiona
 2.1 From the mass matrix's null vector. The neutral mass matrix is a sum of two rank-one terms, one per vacuum:
 
 $$
-\mathcal M^2=\sum_{i=1,2}v_i^{2}\,a_ia_i^{\mathsf T},
+\mathcal M^2=\sum_{\imath=1,2}v_i^{2}\,a_ia_i^{\mathsf T},
 \qquad
 a_1=\bigl(0,\tfrac12,-\sqrt{\tfrac38}\bigr)v_C,
 \qquad
@@ -93,7 +93,7 @@ a_1\cdot d=0+\tfrac12-\sqrt{\tfrac38}\cdot\sqrt{\tfrac23}=\tfrac12-\tfrac12=0,
 a_2\cdot d=-\tfrac12+0+\sqrt{\tfrac38}\cdot\sqrt{\tfrac23}=-\tfrac12+\tfrac12=0 .
 $$
 
-So $\mathcal M^2d=\sum_i v_i^2a_i(a_i\cdot d)=0$ identically, for every pair of vevs, at every ratio. The photon is massless, and the reason is not a cancellation among numbers. A null direction of the neutral mass matrix is a direction on which no vacuum carries charge, and $d$ is the vector whose dot product with a state's eigenvalues is that state's charge. The mixture is unbroken because it is the charge.
+So $\mathcal M^2d=\sum_{\imath v_i^2a_i(a_i\cdot d)=0$ identically, for every pair of vevs, at every ratio. The photon is massless, and the reason is not a cancellation among numbers. A null direction of the neutral mass matrix is a direction on which no vacuum carries charge, and $d$ is the vector whose dot product with a state's eigenvalues is that state's charge. The mixture is unbroken because it is the charge.
 
 2.3 From the two neutral lines that take vevs. Take the two states the frame declares neutral before it declares any charge: the right-handed neutrino of the $\bar{\mathbf4}$, and the lower component of the electroweak doublet $H$. In the basis $(T_{3L},T_{3R},T^{15})$ their eigenvalues are
 
@@ -198,7 +198,7 @@ One article and one completed sentence, and nothing else.
 | the left-handed neutrino | $(\tfrac12,-\tfrac12,0)\cdot d$ | $0$ |
 | the three routes | null vector, charge vector, two lepton lines | one direction |
 | the rank | two vacua in three dimensions | $2$, one null direction |
-| the first vacuum's norm | $|a_1|^{2}=\tfrac14+\tfrac38$ | $\tfrac58=0.625$ |
+| the first vacuum's norm | $\lverta_1\rvert^{2}=\tfrac14+\tfrac38$ | $\tfrac58=0.625$ |
 | nullness for every vev | $\mathcal M^{2}d=\sum v_i^{2}a_i(a_i\cdot d)$ | $0$, identically |
 | the mixture's field strength | constant coefficients | $F=\mathrm dA$, no extra term |
 | observability | partners far above the electroweak scale | none |
@@ -228,7 +228,7 @@ Three neutral connections are not three scalars. All three are connections, and 
 5. **Neutrality on the first vacuum.** $a_1\cdot d=0+\tfrac12-\sqrt{\tfrac38}\sqrt{\tfrac23}=\tfrac12-\tfrac12=0$.
 6. **Neutrality on the second vacuum.** $a_2\cdot d=-\tfrac12+0+\sqrt{\tfrac38}\sqrt{\tfrac23}=-\tfrac12+\tfrac12=0$.
 7. **The cancellation.** $\sqrt{\tfrac38}\cdot\sqrt{\tfrac23}=\sqrt{\tfrac14}=\tfrac12$ exactly, which is why both neutrality tests close.
-8. **Nullness for every vev.** $\mathcal{M}^2d=\sum_i v_i^2a_i(a_i\cdot d)=0$ identically, for every pair of vevs and every ratio.
+8. **Nullness for every vev.** $\mathcal{M}^2d=\sum_{\imath v_i^2a_i(a_i\cdot d)=0$ identically, for every pair of vevs and every ratio.
 9. **The first vacuum's norm.** $|a_1|^2=\tfrac14+\tfrac38=\tfrac58=0.625$.
 10. **The rank.** Two rank-one terms $v_i^2a_ia_i^{\mathsf T}$ in three dimensions give rank $2$, hence one null direction.
 11. **The two conditions.** $\tfrac12b-\sqrt{\tfrac38}c=0$ and $-\tfrac12a+\sqrt{\tfrac38}c=0$ give $a=b=2\sqrt{\tfrac38}c$, whose ratios are $(1,1,\sqrt{2/3})$.

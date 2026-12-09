@@ -308,16 +308,16 @@ its proof being the data-processing inequality applied to the measurement channe
 | $\tilde{Ϛ}_{\Psi,x} = \tfrac12(e_t + i\vec s_{\Psi},x)$ | Ensemble state |
 | $\tilde{Ϛ}_{\Psi}^{\natural} = \sum_x p_x\tilde{Ϛ}_{\Psi,x}$ | Average state |
 | $\tilde{\mathcal E}_{\Psi,y} \geq 0$, $\sum_y\tilde{\mathcal E}_{\Psi,y} = e_t$ | POVM (effects) |
-| $p(y|x) = 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,x}\tilde{\mathcal E}_{\Psi,y}^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,x}\tilde{\mathcal E}_{\Psi,y}) = 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,x}\tilde{\mathcal E}_{\Psi,y}^{*})$ | Outcome probability (Born rule) |
+| $p(y\lvertx) = 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,x}\tilde{\mathcal E}_{\Psi,y}^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,x}\tilde{\mathcal E}_{\Psi,y}) = 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,x}\tilde{\mathcal E}_{\Psi,y}^{*})$ | Outcome probability (Born rule) |
 | $I_{\mathrm{acc}} = \max_{\{\tilde{\mathcal E}_{\Psi,y}\}} I(X:Y)$ | Accessible information |
 | $\xi = S(\tilde{Ϛ}_{\Psi}^{\natural}) - \sum_x p_x S(\tilde{Ϛ}_{\Psi,x})$ | Holevo quantity |
-| $S(\tilde{Ϛ}_{\Psi}) = h\!\left(\tfrac{1+|\vec s_{\Psi}|}{2}\right)$ | Von Neumann entropy of a qubit state |
+| $S(\tilde{Ϛ}_{\Psi}) = h\!\left(\tfrac{1+\lvert\vec s_{\Psi}\rvert}{2}\right)$ | Von Neumann entropy of a qubit state |
 | $H(N) = h\!\left(\tfrac{1+\sqrt{1-4N}}{2}\right)$ | Entropy as a function of the biquaternion norm |
-| $\langle\tilde{Ϛ}_{\Psi}^{\natural}\rangle_{\natural} = \tfrac14(1-|\bar{\vec s}_{\Psi}|^2)e_t$ | Biquaternion norm of the average state |
+| $\langle\tilde{Ϛ}_{\Psi}^{\natural}\rangle_{\natural} = \tfrac14(1-\lvert\bar{\vec s}_{\Psi}\rvert^2)e_t$ | Biquaternion norm of the average state |
 | $\xi = H(\langle\tilde{Ϛ}_{\Psi}^{\natural}\rangle_{\natural})$ (pure ensemble) | Holevo quantity as a biquaternion-norm function |
-| $\rho_{XQ} = \sum_x p_x|x\rangle_{*}\langle x|\otimes\tilde{Ϛ}_{\Psi,x}$ | Classical-quantum state, $I(X:Q)=\xi$ |
+| $\rho_{XQ} = \sum_x p_x\lvertx\rangle_{*}\langle x\rvert\otimes\tilde{Ϛ}_{\Psi,x}$ | Classical-quantum state, $I(X:Q)=\xi$ |
 | $I(X:Y)\leq\xi\leq\log2$ | Holevo bound and qubit ceiling |
-| $c = |\langle\tilde{Ξ}_{0}|\tilde{Ξ}_{1}\rangle_{*}|$ | Overlap of two pure states |
+| $c = \lvert\langle\tilde{Ξ}_{0}\rvert\tilde{Ξ}_{1}\rangle_{*}\lvert$ | Overlap of two pure states |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 
 ## Further Reading

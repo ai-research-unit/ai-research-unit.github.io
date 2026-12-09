@@ -15,9 +15,9 @@ $$
 $$
 which is symmetric, real-valued on $\mathbb{B}_{\Phi}$, and reproduces the biquaternion norm on the diagonal. The four-position $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$, the four-velocity $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, and the four-momentum
 $$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi,
 \qquad \langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2,
-\qquad E = \gamma m,\quad \vec p = \gamma m\vec v.
+\qquad E = \gamma m,\quad \vec p_\Phi = \gamma m\vec v.
 $$
 The boost biquaternion $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$, a Lorentz rotor, with $\tanh\theta_{\mathrm{rpd}} = v_b$ and $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural} = e_t$, and the rotor conjugation $\tilde R_\Phi \mapsto \tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}^{*}$; the Poincaré pair $(\tilde U_{\Psi,\mathrm b},\tilde{R}_{\Phi,0})$ acting by $\tilde R_\Phi\mapsto\tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}^{*}+\tilde{R}_{\Phi,0}$. The plain form is the pairing formula of *Norm and Pairing Conventions*, and it is inherited unchanged.
 

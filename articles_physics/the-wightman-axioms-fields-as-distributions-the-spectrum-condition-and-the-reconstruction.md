@@ -52,7 +52,7 @@ with a minus sign when both fields are odd. The axiom is **microcausality**: fie
 
 **W4 — positivity.** For any finite family of test functions $f_1,\ldots,f_m$, each of some arity $n_i$, and any coefficients,
 $$
-\sum_{i,j}\big\langle f_i,\,W_{n_i+n_j}\,f_j\big\rangle\;\ge\;0 .
+\sum_{\imath,j}\big\langle f_i,\,W_{n_i+n_j}\,f_j\big\rangle\;\ge\;0 .
 $$
 This is the axiom with content: it says the sesquilinear form that the $W_n$ define on the space of smeared field products is positive semidefinite, and a positive semidefinite form is a Hilbert space's inner product once its null space is quotiented out. **Without W4 the $W_n$ would be a family of numbers satisfying W0–W3 and nothing more** — a formal perturbation series, for instance, satisfies the other four and fails this one, which is the reason the axioms are stated at all.
 

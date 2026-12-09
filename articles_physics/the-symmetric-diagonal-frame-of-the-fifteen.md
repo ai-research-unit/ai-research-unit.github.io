@@ -299,7 +299,7 @@ Every number in this article was recomputed exactly, in integer and rational ari
 | Gram of $A$ | exact | $4\delta_{jk}$ |
 | orthogonal triple, both families | factorisation $(v_t-3\beta)(v_t+\beta)=0$ | holds |
 | traceless minus fourth line, rank | exact | $2$ |
-| characters on the eight and the fifteen | $|\operatorname{tr}g|^2-1$ | $(8,0,-1)$, $(15,3,0)$ |
+| characters on the eight and the fifteen | $\lvert\operatorname{tr}g\rvert^2-1$ | $(8,0,-1)$, $(15,3,0)$ |
 | multiplicities | exact linear system | $(1,1,3)$, $(4,1,5)$ |
 | invariant subspace dims | exact nullspace of commutator conditions | $1$, $4$ |
 | $A_{bc}\mapsto-A_{bc}$ under transposition | conjugation | holds |

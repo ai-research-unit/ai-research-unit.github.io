@@ -133,7 +133,7 @@ Where the computation is. The refusal is computed, with the assignment table and
   localisation ceiling. Owner: *The Physical Interpretation of the 12 Products*.
 - Non-centrality is non-locality's algebraic price. The interpretation is that a local symmetry costs a
   non-central generator, so the framework's globality is the price it pays for having a scalar centre, and
-  the enlargement is the price it would pay to escape. Owners: *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators* and *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, §*The Unified Rungs*.
+  the enlargement is the price it would pay to escape. Owners: *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators* and *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, §*The Unified Rungs: Which $n$ Each Group Needs*.
 
 ## Summary
 

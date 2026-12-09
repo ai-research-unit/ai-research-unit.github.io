@@ -109,7 +109,7 @@ $$
 
 four real components, the time slot imaginary and the three space slots real. The imaginary time slot is not a convention: it is what anti-Hermiticity forces, $\tilde\Xi_\Phi^{*}=-\tilde\Xi_\Phi$, and it is the single real dimension that the closure adds to the triple.
 
-The two kinds of component. The triple is the spatial part $\vec v$ and the time slot is the scalar the closure supplies, so the field is a three-vector together with one number and not a four-vector with four equal slots. The invariant length is $N=-a^{2}+\lvert\vec v\rvert^{2}$, which splits the sector into a timelike region, a spacelike region and the cone between them; §*The Two Namings* states why the same four components are counted as three when the count is a count of spin states.
+The two kinds of component. The triple is the spatial part $\vec v$ and the time slot is the scalar the closure supplies, so the field is a three-vector together with one number and not a four-vector with four equal slots. The invariant length is $N=-a^{2}+\lvert\vec v\rvert^{2}$, which splits the sector into a timelike region, a spacelike region and the cone between them; §*The Two Namings: Three Dimensions and Four* states why the same four components are counted as three when the count is a count of spin states.
 
 ## The Action and the Weight Basis
 

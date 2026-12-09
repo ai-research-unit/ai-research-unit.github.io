@@ -42,14 +42,14 @@ $$
 Every point of the circle minimizes $V$, and no point is preferred by the action, which is invariant under the central phase $\xi\mapsto \exp(i\theta_{\mathrm{cen}})\xi$. The vacuum is therefore a member of a **degenerate family** parametrized by the phase. Writing
 
 $$
-\xi(\tilde{Q}) = \frac{1}{\sqrt{2}}\bigl(v + h(\tilde{Q})\bigr)\exp(\,i\theta_{\mathrm{gld}}(\tilde{Q})),\qquad \theta_{\mathrm{gld}}:=\vartheta_{\mathrm{fld}}/v,
+\xi(\tilde{Q}) = \frac{1}{\sqrt{2}}\bigl(v + h(\tilde{Q})\bigr)\exp(\,i\theta_{\mathrm{gld}}(\tilde{Q})),\qquad \theta_{\mathrm{gld}}:=\theta_{\mathrm{fld}}/v,
 $$
 
-with $h$ and $\vartheta_{\mathrm{fld}}$ real, exhibits the two real fields: $h$ the radial fluctuation, with mass $m_h^2 = 2\beta v^2$ from the curvature of the potential, and $\vartheta_{\mathrm{fld}}$ the angular fluctuation, with no potential term at all. The angle $\theta_{\mathrm{gld}}$ is real because the field and the vacuum value are both real with $v>0$, and it is dimensionless because the two have the same dimension.
+with $h$ and $\theta_{\mathrm{fld}}$ real, exhibits the two real fields: $h$ the radial fluctuation, with mass $m_h^2 = 2\beta v^2$ from the curvature of the potential, and $\theta_{\mathrm{fld}}$ the angular fluctuation, with no potential term at all. The angle $\theta_{\mathrm{gld}}$ is real because the field and the vacuum value are both real with $v>0$, and it is dimensionless because the two have the same dimension.
 
 ### The Informational Status of the Phase
 
-Considered as a classical label, the phase is a continuum: the vacuum family is a circle at every point of spacetime, and a description that resolved $\vartheta_{\mathrm{fld}}(\tilde{Q})$ point by point would carry the classical information of a function space — a continuum rather than a finite string of bits. If the phase were a physical observable, the choice of one vacuum would **erase** all of it, and the erasure would be a loss of a continuum and not of a record: a field with values on a circle, one at each point of spacetime, reduced to a single number, with no way to recover it from the broken phase.
+Considered as a classical label, the phase is a continuum: the vacuum family is a circle at every point of spacetime, and a description that resolved $\theta_{\mathrm{fld}}(\tilde{Q})$ point by point would carry the classical information of a function space — a continuum rather than a finite string of bits. If the phase were a physical observable, the choice of one vacuum would **erase** all of it, and the erasure would be a loss of a continuum and not of a record: a field with values on a circle, one at each point of spacetime, reduced to a single number, with no way to recover it from the broken phase.
 
 Two facts of the framework make the actual situation different, and they are the reason the title's word needs the qualification this section supplies.
 
@@ -74,20 +74,20 @@ V = \beta\left(\tfrac{1}{2}(v+h)^2 - \tfrac{v^2}{2}\right)^2
 = \frac{\beta}{4}h^2(2v+h)^2 .
 $$
 
-The potential is a function of $h$ alone; the phase $\vartheta_{\mathrm{fld}}$ does not appear in it. Expanding about the minimum,
+The potential is a function of $h$ alone; the phase $\theta_{\mathrm{fld}}$ does not appear in it. Expanding about the minimum,
 
 $$
 V(h) = \beta v^2h^2 + \beta v\,h^3 + \frac{\beta}{4}h^4 ,
 $$
 
-so the Hessian at the minimum, in the coordinates $(h,\vartheta_{\mathrm{fld}})$, is
+so the Hessian at the minimum, in the coordinates $(h,\theta_{\mathrm{fld}})$, is
 
 $$
-\boxed{\;H = \begin{pmatrix} \partial^2V/\partial h^2 & \partial^2V/\partial h\partial\vartheta_{\mathrm{fld}} \\[2pt] \partial^2V/\partial\vartheta_{\mathrm{fld}}\partial h & \partial^2V/\partial{\vartheta_{\mathrm{fld}}}^2 \end{pmatrix}_{h=\vartheta_{\mathrm{fld}}=0}
+\boxed{\;H = \begin{pmatrix} \partial^2V/\partial h^2 & \partial^2V/\partial h\partial\theta_{\mathrm{fld}} \\[2pt] \partial^2V/\partial\theta_{\mathrm{fld}}\partial h & \partial^2V/\partial{\theta_{\mathrm{fld}}}^2 \end{pmatrix}_{h=\theta_{\mathrm{fld}}=0}
 = \begin{pmatrix} 2\beta v^2 & 0 \\ 0 & 0 \end{pmatrix}\;}.
 $$
 
-The Hessian has rank one. The **massive direction** is the radial one, with $m_h^2 = 2\beta v^2$; the **flat direction** is the phase, with zero curvature. This was recomputed by finite differences: at $\beta = 1$ and $v = 1.3$, the second derivative of $V$ along $h$ came out as $3.38000000$ against the prediction $2\beta v^2 = 3.38000000$, while the curvature along $\vartheta_{\mathrm{fld}}$ is identically zero for every value of $\vartheta_{\mathrm{fld}}$, because $V$ does not depend on it.
+The Hessian has rank one. The **massive direction** is the radial one, with $m_h^2 = 2\beta v^2$; the **flat direction** is the phase, with zero curvature. This was recomputed by finite differences: at $\beta = 1$ and $v = 1.3$, the second derivative of $V$ along $h$ came out as $3.38000000$ against the prediction $2\beta v^2 = 3.38000000$, while the curvature along $\theta_{\mathrm{fld}}$ is identically zero for every value of $\theta_{\mathrm{fld}}$, because $V$ does not depend on it.
 
 ### The Count of Records and the Count of Erased Labels
 
@@ -107,7 +107,7 @@ The important point for the erasure interpretation is that the flat direction is
 The elimination of the phase is an explicit local transformation. With the parametrization above, choose
 
 $$
-\Gamma(\tilde{Q}) = -\,\frac{1}{2\pi ϙ\,v}\,\vartheta_{\mathrm{fld}}(\tilde{Q}),
+\Gamma(\tilde{Q}) = -\,\frac{1}{2\pi ϙ\,v}\,\theta_{\mathrm{fld}}(\tilde{Q}),
 $$
 
 so that the covariant phase factor is $\exp(i\theta_{\mathrm{cph}}) = \exp(-i\theta_{\mathrm{gld}})$ and
@@ -118,23 +118,23 @@ $$
 
 Here $\theta_{\mathrm{cph}}:=ϙ\,2\pi\Gamma$ is the connection angle: the charge $ϙ$ and the phase function $\Gamma$ are real, so the exponent is $i$ times a real number and the link is a phase of modulus one.
 
-real. This is the **unitary fixing condition** of the abelian model. In it the scalar is a single real field $h$, and the angular field $\vartheta_{\mathrm{fld}}$ has been removed from the scalar. The removal is effected entirely by a local transformation, which is what makes the erased object a redundant label: it is the coordinate along the orbit of the vacuum, and the orbit's information content was fixed in the companion article to be nil.
+real. This is the **unitary fixing condition** of the abelian model. In it the scalar is a single real field $h$, and the angular field $\theta_{\mathrm{fld}}$ has been removed from the scalar. The removal is effected entirely by a local transformation, which is what makes the erased object a redundant label: it is the coordinate along the orbit of the vacuum, and the orbit's information content was fixed in the companion article to be nil.
 
 ### What the Transformation Does to the Connection
 
 The same local transformation shifts the connection,
 
 $$
-A_{2,\imath} = A_{\imath} - \partial/\partial R_{\imath}\,\Gamma = A_{\imath} +\frac{1}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}} ,
+A_{2,\imath} = A_{\imath} - \partial/\partial R_{\imath}\,\Gamma = A_{\imath} +\frac{1}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\theta_{\mathrm{fld}} ,
 $$
 
 so that the combination
 
 $$
-\mathcal{A}_{\imath} := A_{\imath} +\frac{1}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}
+\mathcal{A}_{\imath} := A_{\imath} +\frac{1}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\theta_{\mathrm{fld}}
 $$
 
-is invariant, and the mass term of the next section depends on it rather than on $A_{\imath}$ alone. The two terms are not separately physical. What appears as the removal of one field and the shift of another is a single local transformation; the erasure of $\vartheta_{\mathrm{fld}}$ and the modification of $A_{\imath}$ are the same operation seen from the two ends.
+is invariant, and the mass term of the next section depends on it rather than on $A_{\imath}$ alone. The two terms are not separately physical. What appears as the removal of one field and the shift of another is a single local transformation; the erasure of $\theta_{\mathrm{fld}}$ and the modification of $A_{\imath}$ are the same operation seen from the two ends.
 
 This is the precise sense in which the Higgs mechanism **uses** the redundancy rather than suffering it. In the companion article on the orbit the redundancy was an inert overcompleteness: many descriptions, one configuration, no physical consequence. Here the redundancy is exploited: the phase is a coordinate along the orbit, the transformation that removes it shifts the connection by a gradient, and the shifted connection is the one whose kinetic term produces a mass. The erasure is the act of spending the redundancy.
 
@@ -147,7 +147,7 @@ The accounting is a count of real, on-shell degrees of freedom in four dimension
 | Phase | Scalar | Connection | Total |
 |---|---|---|---|
 | Symmetric, $\langle\tilde{Ξ}\rangle = 0$ | $2$ real, massless | $2$ transverse (massless) | $4$ |
-| Broken, $\langle|\xi|\rangle = v/\sqrt{2}$ | $1$ real (radial $h$), massive | $3$ ($2$ transverse $+1$ longitudinal) | $4$ |
+| Broken, $\langle\lvert\xi\rvert\rangle = v/\sqrt{2}$ | $1$ real (radial $h$), massive | $3$ ($2$ transverse $+1$ longitudinal) | $4$ |
 
 The balance $2+2 = 1+3$ is the conservation statement. One scalar mode ceased to be an independent physical field, and one longitudinal polarisation was gained, and the two events are the same event. Nothing was created and nothing destroyed: the Goldstone mode was **moved**, and it moved into the connection as the longitudinal polarization. In information-theoretic terms the balance is a conservation of the number of local physical degrees of freedom, and it is the reason the article says "relocation" rather than "loss".
 
@@ -183,7 +183,7 @@ The informational interpretation is that the mass is the **record** of the break
 
 ### $*$-Unitary on the Full Degrees of Freedom
 
-On the full degrees of freedom the passage from the symmetric to the broken description is reversible. The local transformation that eliminates $\vartheta_{\mathrm{fld}}$ is implemented by a $*$-unitary (the central phase $\exp(i\theta_{\mathrm{cph}})$), and on the state space of the combined scalar-and-representative system it acts by conjugation. Relative entropy is invariant under such a map,
+On the full degrees of freedom the passage from the symmetric to the broken description is reversible. The local transformation that eliminates $\theta_{\mathrm{fld}}$ is implemented by a $*$-unitary (the central phase $\exp(i\theta_{\mathrm{cph}})$), and on the state space of the combined scalar-and-representative system it acts by conjugation. Relative entropy is invariant under such a map,
 
 $$
 \boxed{\;S\bigl(U\tilde{Ϛ}_{\Psi,1}\,U^\dagger \,\big\|\, U\tilde{Ϛ}_{\Psi,2}\,U^\dagger\bigr) = S(\tilde{Ϛ}_{\Psi,1}\|\tilde{Ϛ}_{\Psi,2})\;},
@@ -211,7 +211,7 @@ The test that separates relocation from loss is whether the erasure leaves an in
 
 ### Einselection and the Pointer Variable
 
-The broken vacuum is a **stable record**: a definite value of $|\xi|$, a definite mass spectrum, and a definite set of invariant observables. The phase and the radial field together form the two real variables of the scalar; the vacuum makes one of them ($h$) massive and the other ($\vartheta_{\mathrm{fld}}$) a redundant coordinate. The massive variable is the one whose measurement is stable; the redundant coordinate is the one that no measurement distinguishes. This is the structure of **einselection**: a preferred, stable set of variables — the pointer variables — emerges, and the complementary variables lose their sharpness. The closest written model in the corpus is the article on decoherence as idempotent projection, and the analogy is worth stating carefully.
+The broken vacuum is a **stable record**: a definite value of $|\xi|$, a definite mass spectrum, and a definite set of invariant observables. The phase and the radial field together form the two real variables of the scalar; the vacuum makes one of them ($h$) massive and the other ($\theta_{\mathrm{fld}}$) a redundant coordinate. The massive variable is the one whose measurement is stable; the redundant coordinate is the one that no measurement distinguishes. This is the structure of **einselection**: a preferred, stable set of variables — the pointer variables — emerges, and the complementary variables lose their sharpness. The closest written model in the corpus is the article on decoherence as idempotent projection, and the analogy is worth stating carefully.
 
 - In decoherence, the pointer basis is selected by the interaction with an environment, and the off-diagonal coherences decay because the environment records them.
 - Here, the stable variables are selected by the structure and the potential: the radial mode is stable because it is massive and invariant, and the phase is not a variable at all because it is representative. No environment is involved; the selection is by the vacuum.
@@ -264,7 +264,7 @@ One consequence is worth recording as a caution. If the phase were a *physical* 
 
 The Higgs mechanism hides a local symmetry in the vacuum, gives the connection the mass $M_A =2\pi\,ϙ\,v$, and absorbs the would-be Goldstone mode as the longitudinal polarization. Read information-theoretically, it is an **erasure** of a redundant label and a **relocation** of physical content, not a loss.
 
-The erased object is the phase of the scalar. It is a coordinate on the circle of degenerate vacua, $|\xi| = v/\sqrt{2}$, but it is a **representative** coordinate: the central phase acts trivially on the informational sector, so no Hermitian observable is conjugate to it, and the invariant content of the vacuum is the single number $|\xi| = v/\sqrt{2}$, checked to be independent of the phase. A local transformation removes the phase from the scalar and shifts the connection by a gradient, and the combination $A_{\imath} + (\frac{1}{2\pi ϙ\,v})\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}$ is what the mass term depends on. The erasure of the phase and the shift of the connection are one operation, which is why the mechanism is best described as *using* the redundancy rather than suffering it.
+The erased object is the phase of the scalar. It is a coordinate on the circle of degenerate vacua, $|\xi| = v/\sqrt{2}$, but it is a **representative** coordinate: the central phase acts trivially on the informational sector, so no Hermitian observable is conjugate to it, and the invariant content of the vacuum is the single number $|\xi| = v/\sqrt{2}$, checked to be independent of the phase. A local transformation removes the phase from the scalar and shifts the connection by a gradient, and the combination $A_{\imath} + (\frac{1}{2\pi ϙ\,v})\partial/\partial R_{\imath}\,\theta_{\mathrm{fld}}$ is what the mass term depends on. The erasure of the phase and the shift of the connection are one operation, which is why the mechanism is best described as *using* the redundancy rather than suffering it.
 
 The relocated content is the longitudinal mode, and the record is the mass. The degree-of-freedom count balances, $2+2 = 1+3$: one scalar mode became the third longitudinal polarisation, and nothing was created or destroyed. The mass $M_A^2 =(2\pi)^{2} ϙ^{2}\,v^{2}$ was recomputed on a generic connection and a generic parameter set, and the relative entropy was shown to be invariant under the $*$-unitary re-encoding. On the full degrees of freedom the symmetry-breaking map is $*$-unitary and information-preserving; on the invariant observables it is many-to-one, with the fibre being the orbit — whose information content is zero. The erasure is the quotient map, and its kernel is an orbit.
 
@@ -280,21 +280,21 @@ This distinguishes the mechanism from the two neighbours. Unlike confinement, wh
 | $\mathbb{B}_{\Phi}, \mathbb{B}_{\Psi}$ | Material and informational sectors |
 | $\mathbb{B}_{C} = \mathrm{span}_\mathbb{R}\{e_t, ie_t\}$ | Centre; the complex scalar subspace |
 | $\tilde{Ξ} = \xi\,e_t \in \mathbb{B}_{C}$ | Complex central scalar |
-| $\xi^*\xi = \mathrm{Sc}[\tilde{Ξ}^{*}\tilde{Ξ}] = |\xi|^2$ | Invariant content of the scalar |
-| $V = \beta(\xi^*\xi - v^2/2)^2$ | Potential; minimum the circle $|\xi| = v/\sqrt{2}$ |
+| $\xi^*\xi = \mathrm{Sc}[\tilde{Ξ}^{*}\tilde{Ξ}] = \lvert\xi\rvert^2$ | Invariant content of the scalar |
+| $V = \beta(\xi^*\xi - v^2/2)^2$ | Potential; minimum the circle $\lvert\xi\rvert = v/\sqrt{2}$ |
 | $v$ | Vacuum expectation value; the invariant record of the breaking |
-| $h,\ \vartheta_{\mathrm{fld}}$ | Radial and angular (would-be Goldstone) fields |
+| $h,\ \theta_{\mathrm{fld}}$ | Radial and angular (would-be Goldstone) fields |
 | $m_h^2 = 2\beta v^2$ | Radial-mode mass |
 | $\tilde{A}_{\Phi}\in\mathbb{B}_{\Phi}$, $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ | Connection and transformation law |
 | $D_{\imath} = \partial/\partial R_{\imath} + i\kappa A_{\imath}$, $\kappa =2\pi\,ϙ$ | Covariant derivative and coupling |
 | $\varepsilon=(1,-1,-1,-1)$ | Coordinate signs for contractions |
-| $\Gamma = -(\frac{1}{2\pi ϙ\,v})\vartheta_{\mathrm{fld}}$ | Phase function of the unitary fixing condition |
-| $\mathcal{A}_{\imath} = A_{\imath} + (\frac{1}{2\pi ϙ\,v})\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}$ | Invariant combination carrying the mass |
+| $\Gamma = -(\frac{1}{2\pi ϙ\,v})\theta_{\mathrm{fld}}$ | Phase function of the unitary fixing condition |
+| $\mathcal{A}_{\imath} = A_{\imath} + (\frac{1}{2\pi ϙ\,v})\partial/\partial R_{\imath}\,\theta_{\mathrm{fld}}$ | Invariant combination carrying the mass |
 | $M_A^2 =(2\pi)^{2} ϙ^{2}\,v^{2}$, $M_A =2\pi\,ϙ\,v$ | Connection (Proca) mass; the record |
 | $-\tfrac12 M_A^2\,\langle\tilde{A}_{\Phi}\rangle_{\natural}$ | Proca mass term |
 | $2+2 = 1+3$ | Degree-of-freedom balance; conservation |
 | $S(\tilde{Ϛ}_{\Psi,1}\|\tilde{Ϛ}_{\Psi,2})$ | Relative entropy; invariant under the re-encoding |
-| $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$, $|\vec s_{\Psi}|\leq1$ | State of the informational sector (Bloch ball) |
+| $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$, $\lvert\vec s_{\Psi}\rvert\leq1$ | State of the informational sector (Bloch ball) |
 | $T\ln2$ | Landauer cost of erasing a physical bit (not incurred here) |
 | $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*}) = 2\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}$ | Trace reading of the Hermitian form; $2\,\mathrm{Sc}(e_t) = 2$ |
 | $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |

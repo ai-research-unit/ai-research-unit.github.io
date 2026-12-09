@@ -243,7 +243,7 @@ The framework thus realizes thermal time in its inner, trivial case exactly, wit
 | $\mathbb{B}_{\Psi},\mathbb{B}_{\Phi}$ | Informational (Hermitian) and material (anti-Hermitian) subspaces |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Scalar-part reading of the plain form; $2\,\mathrm{Sc}(e_t)=2$ |
 | $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi}\cdot\mathbf e)$ | State; Bloch vector $\vec s_{\Psi}$ |
-| $r=|\vec s_{\Psi}|$, $\vec u_s=\vec s_{\Psi}/r$, $\gamma=\vec u_s\cdot\mathbf e$ | State axis and its algebra direction |
+| $r=\lvert\vec s_{\Psi}\rvert$, $\vec u_s=\vec s_{\Psi}/r$, $\gamma=\vec u_s\cdot\mathbf e$ | State axis and its algebra direction |
 | $b=\mathrm{artanh}(s)$ | Flow rate (rapidity) |
 | $b_0=\tfrac12\log\frac{1-s^2}{4}$ | Scalar part of $\log\tilde{Ϛ}_{\Psi}$ |
 | $\mathcal{M}_{\mathrm{mod}}=S^*S$ | Modular operator |

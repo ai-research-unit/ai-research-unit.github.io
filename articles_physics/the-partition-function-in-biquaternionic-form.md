@@ -269,8 +269,8 @@ The algebra does not force a modification. A genuine modification appears only i
 | $2\,\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2}^{*})=2(h_{t,1}h_{t,2}+\vec h_{\Psi,1}\cdot\vec h_{\Psi,2})$ | Doubled scalar-part formula on $\mathbb{B}_{\Psi}$ |
 | $Z=2\,\mathrm{Sc}(\exp(-\beta H))$ | Partition function |
 | $\tilde{Ϛ}_{\Psi}=\exp(-\beta H)/Z$ | Thermal state |
-| $\exp(-\beta H)=\exp(-\beta h_t)\big(\cosh(\beta|\vec h_\Psi|)e_t-i\sinh(\beta|\vec h_\Psi|)\vec u_\Psi\big)$ | Thermal operator |
-| $\vec s_{\Psi}=-\tanh(\beta|\vec h_\Psi|)\vec u_\Psi$ | Bloch vector of the thermal state |
+| $\exp(-\beta H)=\exp(-\beta h_t)\big(\cosh(\beta\lvert\vec h_\Psi\rvert)e_t-i\sinh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi\big)$ | Thermal operator |
+| $\vec s_{\Psi}=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ | Bloch vector of the thermal state |
 | $F=-\beta^{-1}\log Z$, $E=-\partial/\partial \beta\log Z$ | Free energy, internal energy |
 | $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\beta\tilde H_\Psi+(\log Z)e_t$ | Modular Hamiltonian (in $\mathbb{B}_{\Psi}$) |
 | $\langle\tilde Q\rangle_{\natural} = \langle\tilde Q,\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | Biquaternion norm |

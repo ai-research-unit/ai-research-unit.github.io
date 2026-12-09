@@ -276,7 +276,7 @@ one-loop potential exists to address.
 
 | symbol | meaning |
 | --- | --- |
-| $\mathcal M_{1}$, $\mathcal M_{E}$ | the flat manifolds on the cone's edges, $\{c|\psi\rangle\langle\psi|\}$ and $\{cUEU^{\dagger}\}$ |
+| $\mathcal M_{1}$, $\mathcal M_{E}$ | the flat manifolds on the cone's edges, $\{c\lvert\psi\rangle\langle\psi\rvert\}$ and $\{cUEU^{\dagger}\}$ |
 | $t(\mathsf U_{\mathrm{dir}})$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ on $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
 | $7$, $9$ | $1+\dim(\text{orbit})$ at $D$ and at $E$ |
 

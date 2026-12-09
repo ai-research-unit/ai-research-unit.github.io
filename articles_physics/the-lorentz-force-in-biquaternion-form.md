@@ -319,7 +319,7 @@ The four-velocity and four-momentum are
 $$
 \tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v\right),
 \qquad
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\,\frac{E}{c}\,e_t + \vec p,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\,\frac{E}{c}\,e_t + \vec p_\Phi,
 $$
 
 with $E = \gamma m$ and $\vec p = \gamma m\vec v$, and they satisfy the normalization and mass-shell conditions

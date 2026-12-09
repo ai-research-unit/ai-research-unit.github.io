@@ -345,8 +345,8 @@ The response is written as a sum over the diagonal of the matrix of components o
 | $g_{\imath\jmath}$ | The arena's metric, declared once in this article; carried by the transcribed formulas and by nothing else |
 | $\sigma$ | The local parameter of a rescaling, $g_{\imath\jmath}\to\exp(2\sigma)g_{\imath\jmath}$ |
 | $\mathcal{A}_{\mathrm{cfa}}$ | The conformal response, the coefficient of $\sigma$ in the variation of the action |
-| $T_{\imath\jmath}=\frac{2}{\sqrt{|g|}}\frac{\delta S}{\delta g_{\imath\jmath}}$ | Stress tensor, both indices low |
-| $\mathcal{A}_{\mathrm{cfa}}\big|_{\text{class}}=\sum_{\imath,\jmath}g_{\imath\jmath}T_{\imath\jmath}$ | The classical response, the diagonal sum of the matrix of components |
+| $T_{\imath\jmath}=\frac{2}{\sqrt{\lvertg\rvert}}\frac{\delta S}{\delta g_{\imath\jmath}}$ | Stress tensor, both indices low |
+| $\mathcal{A}_{\mathrm{cfa}}\bigr\lvert_{\text{class}}=\sum_{\imath,\jmath}g_{\imath\jmath}T_{\imath\jmath}$ | The classical response, the diagonal sum of the matrix of components |
 | $\Gamma_1=\tfrac12\log\det S^{(2)}$ | One-loop effective action whose variation is the anomaly |
 | $\eta$ | An eigenvalue of $S^{(2)}$ on the field space, counted with its multiplicity |
 | $\sum_{\imath}\mathrm{e}^{-\tau\eta}$ | The heat kernel of $S^{(2)}$, as a sum over the spectrum |

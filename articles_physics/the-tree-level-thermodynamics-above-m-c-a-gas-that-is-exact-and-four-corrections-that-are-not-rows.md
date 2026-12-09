@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;F(T)=T\sum_{i}\int\!\frac{\mathrm{d}^{3}p}{(2\pi)^{3}}\ln\!\bigl(1\mp e^{-\beta\omega_{i}}\bigr),\qquad \frac{F}{V}=-p,\qquad p=\sum_{i}p_{i}(T,m_{i}),\qquad m_{15}=\mu_{\Xi},\quad m_{\mathrm{tr}}=\sqrt{\mu_{\Xi}+4\mu_{s}}.\;}
+\boxed{\;F(T)=T\sum_{\imath}\int\!\frac{\mathrm{d}^{3}p}{(2\pi)^{3}}\ln\!\bigl(1\mp e^{-\beta\omega_{i}}\bigr),\qquad \frac{F}{V}=-p,\qquad p=\sum_{\imath}p_{i}(T,m_{i}),\qquad m_{15}=\mu_{\Xi},\quad m_{\mathrm{tr}}=\sqrt{\mu_{\Xi}+4\mu_{s}}.\;}
 $$
 
 Three statements, and the first is the corner's whole thermal content. The free energy is a sum of free gases, one per tree mass, because no interaction correction to the occupation exists at this order — the first such correction is the $\alpha_{4}/\pi$ the corner quotes. The equation of state is the two-mass gas's: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_{s}}$. **The error is $\alpha_{4}/\pi$**, and it enters a thermodynamic quantity only through the four corrections the corner names and refuses.
@@ -26,7 +26,7 @@ Three statements, and the first is the corner's whole thermal content. The free 
 One product, because a tree diagram is one line.
 
 $$
-\ln Z=-\sum_{i}\frac{V}{2}\int\!\frac{\mathrm{d}^{3}p}{(2\pi)^{3}}\,\beta\omega_{i}-V\sum_{i}\int\!\frac{\mathrm{d}^{3}p}{(2\pi)^{3}}\ln\!\bigl(1\mp e^{-\beta\omega_{i}}\bigr).
+\ln Z=-\sum_{\imath}\frac{V}{2}\int\!\frac{\mathrm{d}^{3}p}{(2\pi)^{3}}\,\beta\omega_{i}-V\sum_{\imath}\int\!\frac{\mathrm{d}^{3}p}{(2\pi)^{3}}\ln\!\bigl(1\mp e^{-\beta\omega_{i}}\bigr).
 $$
 
 The first term is the zero-point sum and the corner refuses it, which is [the action article](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html)'s "no vacuum energy" stated in the partition function. **The second term is the gas**, and it is the corner's whole state: no vertex corrects an occupation at this order.
@@ -38,7 +38,7 @@ And the corner's free energy has no $T=0$ piece at all. That is not a shortcut b
 The pressure is a sum of one-dimensional integrals and the thermodynamics is otherwise standard. $s=\partial p/\partial T$, $\varepsilon=T\partial p/\partial T-p$, and the trace
 
 $$
-\varepsilon-3p=\sum_{i}\frac{m_{i}^{2}}{2\pi^{2}}\int\!\mathrm{d}p\,\frac{p^{2}}{\omega_{i}}f_{i}\ \longrightarrow\ \text{the mass terms' contribution alone},\qquad f_{i}=\bigl(e^{\beta\omega_{i}}\mp1\bigr)^{-1},
+\varepsilon-3p=\sum_{\imath}\frac{m_{i}^{2}}{2\pi^{2}}\int\!\mathrm{d}p\,\frac{p^{2}}{\omega_{i}}f_{i}\ \longrightarrow\ \text{the mass terms' contribution alone},\qquad f_{i}=\bigl(e^{\beta\omega_{i}}\mp1\bigr)^{-1},
 $$
 
 which is the same sentence as the fluid slot's: the trace is filled by masses, and the tree spectrum gives fifteen equal masses and one different.

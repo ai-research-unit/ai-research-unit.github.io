@@ -38,7 +38,7 @@ it among its limits; *The Neighbouring Objects* says what it is not.
 | --- | --- | --- | --- | --- |
 | sixteen scalars | $\det(-D^{2}+H)^{-1/2}$ | $+1$ | $\tfrac32$ | $+\operatorname{tr}H^{2}$ |
 | fifteen connections + fixing + ghosts | $\det(\Delta_{1})^{-1/2}\det(\Delta_{\mathrm{gh}})$ | $+3$ | $\tfrac56$ | $+3g_{4}^{4}\sum_{a}w_{a}^{2}$ |
-| eight Weyl fields | $\det(\mathbf{D}+M)^{+1}$ | $-4$ | $\tfrac32$ | $-4\sum_{i}(\text{mass}_{i}/\phi)^{4}$ |
+| eight Weyl fields | $\det(\mathbf{D}+M)^{+1}$ | $-4$ | $\tfrac32$ | $-4\sum_{\imath}(\text{mass}_{i}/\phi)^{4}$ |
 
 **The scalar's sixteen.** The determinant is over all sixteen real components, the trace included: there is no
 massive spectator to set aside, and the trace's Hessian eigenvalue is as dynamical as the other fifteen. This is
@@ -59,12 +59,12 @@ survived.
 
 $$
 A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\mathsf U_{\mathrm{dir}})+3g_{4}^{4}\sum_{a}w_{a}^{2}(\mathsf U_{\mathrm{dir}})
--4\sum_{i=1}^{4}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{4}\Bigr),
+-4\sum_{\imath=1}^{4}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{4}\Bigr),
 \qquad
 B=Ac,
 $$
 
-with $c(\mathsf U_{\mathrm{dir}})=A^{-1}\sum_{i}n_{i}k_{i}^{2}(\ln k_{i}-c_{i})/64\pi^{2}$ a weighted mean of $\ln k_{i}$, and
+with $c(\mathsf U_{\mathrm{dir}})=A^{-1}\sum_{\imath}n_{i}k_{i}^{2}(\ln k_{i}-c_{i})/64\pi^{2}$ a weighted mean of $\ln k_{i}$, and
 $k_{i}$ the mass-squared matrix divided by $\phi^{2}$.
 
 **The scalar piece at the four directions,** computed exactly from $V_{0}$ in the sixteen canonical components:

@@ -273,7 +273,7 @@ $S_{\mathrm{PMEFT}}$ is the leading term of an effective action and not the whol
 
 $$
 S_{\mathrm{PMEFT}}=\int d^{4}r_{\Phi}\left[\mathcal L_{\mathrm{PMEFT}}^{(4)}
-+\sum_{d\ge5}\sum_i\frac{C_i}{\Lambda^{d-4}}\,\mathcal O_i^{(d)}\right].
++\sum_{d\ge5}\sum_{\imath\frac{C_i}{\Lambda^{d-4}}\,\mathcal O_i^{(d)}\right].
 $$
 
 The first four excluded operators, and each is one a reader of the broken phase recognises.

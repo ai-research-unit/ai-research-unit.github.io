@@ -15,7 +15,7 @@ $$
 
 **The claim.** The fifteen carry exactly five orbits of three directions each. A group of bosons that is stable under the permutation of $x,y,z$ is a union of those orbits, hence has size $0,3,6,9,12$ or $15$. A census of the fifteen that contains a group of size $1$, $2$, $4$ or $8$ is not a census of the fifteen. The split $1+2+4+8$ fails four times over, and one of the failures is fatal on its own.
 
-The scope, stated at the outset. The fifteen are counted as **directions**, one representative per pair $\pm A_{jk}$, because that is what a boson census counts: a direction of the algebra, not a vector in a module. The rule below is a rule about partitions of the fifteen directions into named groups. It is not a claim that the representation has no one- or two-dimensional invariant subspaces — it has both, and §*Two Notions* separates the two statements so that neither is mistaken for the other.
+The scope, stated at the outset. The fifteen are counted as **directions**, one representative per pair $\pm A_{jk}$, because that is what a boson census counts: a direction of the algebra, not a vector in a module. The rule below is a rule about partitions of the fifteen directions into named groups. It is not a claim that the representation has no one- or two-dimensional invariant subspaces — it has both, and §*Two Notions, Kept Apart* separates the two statements so that neither is mistaken for the other.
 
 ## The Action
 

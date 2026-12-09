@@ -131,7 +131,7 @@ The moduli number sixteen, four translations, one scale and eleven orientations,
 
 | symbol | meaning |
 |---|---|
-| $S_{E}$ | the Euclidean action; $\ge(8\pi^{2}/g_{4}^{2})|n|$ |
+| $S_{E}$ | the Euclidean action; $\ge(8\pi^{2}/g_{4}^{2})\lvertn\rvert$ |
 | $n$ | the winding number, $\int\operatorname{tr}(F\wedge F)/16\pi^{2}\in\mathbb{Z}$ |
 | $e^{-2\pi/\alpha_{4}}$ | the weight; $9.0\times10^{-48}$ and $3.7\times10^{-203}$ |
 | $(2\pi/\alpha_{4})^{2N}$ | the one-instanton prefactor; power eight for $\mathrm{SU}(4)$ |

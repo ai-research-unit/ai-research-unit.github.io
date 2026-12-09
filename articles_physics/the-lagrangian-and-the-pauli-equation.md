@@ -44,7 +44,7 @@ What is kept. Terms of order $\nu_m$ — the mass term and the cross term betwee
 
 What is dropped. Three things, and each is named because a limit that does not name its error is not a limit. The second time derivative of the residual field: order $1/m$. The negative-energy branch: it is not expanded, it is discarded, and its discarding is the content of "one particle". And the field's own back-reaction on the connection: the limit treats $\tilde A_\Phi$ as fixed, so it is a limit of the matter action at fixed field.
 
-The bookkeeping, in one line. The two-component structure survives because the rest phase does not mix the chiral parts: the projection onto the large component is the projection onto the fixed spin direction, and the small component is eliminated by its own equation of motion rather than set to zero. That elimination is what produces the magnetic moment, and it is the computation of §*The Structural Consequence*.
+The bookkeeping, in one line. The two-component structure survives because the rest phase does not mix the chiral parts: the projection onto the large component is the projection onto the fixed spin direction, and the small component is eliminated by its own equation of motion rather than set to zero. That elimination is what produces the magnetic moment, and it is the computation of §*The Structural Consequence: $g=2$ Is Not a Parameter of the Limit*.
 
 ### The Limits and the Truncation’s Error
 

@@ -7,7 +7,7 @@
 
 The companion article *The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics* quantizes the biquaternion Dirac field: it promotes the field to an operator-valued distribution, imposes the equal-time anticommutators, expands the field in its plane-wave solutions, and builds the Fock space. It closes with an explicit accounting of what is standard and what remains open, and it concludes that the construction is a transcription of ordinary canonical quantization rather than a derivation from the algebra $\mathbb{B}$.
 
-The four-momentum is $\tilde P_{\Phi}=iE\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^\natural= -m^{2}$ on the mass shell with $\nu_m=m$ the mass wave number.
+The four-momentum is $\tilde P_{\Phi}=iE\,e_t+\vec p_\Phi$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^\natural= -m^{2}$ on the mass shell with $\nu_m=m$ the mass wave number.
 
 The dynamics is the one-sided chiral pair
 
@@ -263,10 +263,10 @@ This is the physical content of the $i\epsilon$, and it is exactly the content t
 
 ## The Biquaternion Form of the Prescription
 
-The Feynman denominator has a compact biquaternion form. With the four-momentum biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p$, where $E$ is the energy and $p_0=E$ is the variable the contour integral runs over, the quaternion conjugate is $\tilde P_{\Phi}^{\natural}=iE\,e_t-\vec p$, and the quaternion product is
+The Feynman denominator has a compact biquaternion form. With the four-momentum biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p_\Phi$, where $E$ is the energy and $p_0=E$ is the variable the contour integral runs over, the quaternion conjugate is $\tilde P_{\Phi}^{\natural}=iE\,e_t-\vec p_\Phi$, and the quaternion product is
 
 $$
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(iE)^2+\vec p^2=-E^{2}+\vec p^{\,2}=N .
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(iE)^2+\vec p_\Phi^2=-E^{2}+\vec p_\Phi^{\,2}=N .
 $$
 
 Two signs enter, and they come from two different places. The scalar one is $i^2=-1$, which takes $(iE)^2$ to $-E^2$. The vector one is a **plus**: the vector part multiplies $-\vec p$, and $\vec p\,(-\vec p)=+\vec p^2$, because the quaternion square of a vector is $\vec p\,\vec p=-\vec p^2$ with $\vec p^2=p_x^2+p_y^2+p_z^2$ the Euclidean square. The last step is $N=-E^{2}+\vec p^{\,2}$.
@@ -274,9 +274,9 @@ Two signs enter, and they come from two different places. The scalar one is $i^2
 The mass shell is then the single algebraic condition
 
 $$
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,\Longleftrightarrow\,-E^2+\vec p^{\,2}=-m^{2}
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,\Longleftrightarrow\,-E^2+\vec p_\Phi^{\,2}=-m^{2}
 \;\Longleftrightarrow\;
-E^{2}=\vec p^{\,2}+m^{2},
+E^{2}=\vec p_\Phi^{\,2}+m^{2},
 $$
 
 whose two frequency branches $E=\pm E_{\vec p}$ are the two poles $p_\pm$ of section *The Pole Structure and the Contour*. Substituting $N(\tilde Q_{\Phi})=\tilde Q_{\Phi}\tilde Q_{\Phi}^{\natural}$ in the amplitude gives the biquaternion form,
@@ -415,7 +415,7 @@ $$
 
 The $p_0$ integral has poles at $p_0=\pm\big(E_{\vec p}-i\epsilon/2E_{\vec p}\big)$: the positive pole below the real axis and the negative pole above it. Closing below for $x_0-y_0>0$ and above for $x_0-y_0<0$ gives the two branches with the same positive weight $1/(2E_{\vec p})$, the sign of the half-plane cancelling the sign inside the residue and the $2\pi$ cancelling the measure; the fermionic relative minus is carried by the numerator: after $\vec p\to-\vec p$ the negative-frequency numerator obeys $\mathcal{A}_{(-E_{\vec p},-\vec p)}(\tilde Q)+m\tilde Q=-(\mathcal{A}_{(E_{\vec p},\vec p)}(\tilde Q)-m\tilde Q)$, which is the two-point form of the anticommutation.
 
-Writing the four-momentum biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, the propagator amplitude becomes
+Writing the four-momentum biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p_\Phi$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, the propagator amplitude becomes
 
 $$
 S_F(p):\ \tilde Q\longmapsto-\frac{i\big(\mathcal{A}_p(\tilde Q)+m\tilde Q\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon},
@@ -449,7 +449,7 @@ and the prescription is a deformation of the mass-shell scalar. The added term $
 | $\tilde{Ξ}_{\mathrm{fop}}$, $a_{\mathrm{fop},r}(\vec p)$, $b_{\mathrm{fop},r}(\vec p)$ | Quantized field; particle and antiparticle modes |
 | $W_\pm(x-y)$ | Positive- and negative-frequency two-point actions |
 | $S_F(x-y)$ | Feynman propagator, an action on $\mathbb{B}$ |
-| $\tilde P_{\Phi}=iE\,e_t+\vec p$ | Four-momentum biquaternion, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ |
+| $\tilde P_{\Phi}=iE\,e_t+\vec p_\Phi$ | Four-momentum biquaternion, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ |
 | $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$ | Biquaternion mass-shell condition |
 | $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}$ | Mass-shell operator; Feynman shift $\mathcal{M}(\tilde Q_{\Phi})-i\epsilon\,e_t$ |
 | $\beta=1/(T)$, $\omega_\beta$, $\alpha_{t'}$ | Inverse temperature, thermal state, Heisenberg evolution |

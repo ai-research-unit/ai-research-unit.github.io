@@ -49,7 +49,7 @@ The remaining rows supply what the entry uses and does not build: the eigenbasis
 
 ## The Results in Brief
 
-### The Sector
+### The Sector, in Brief
 
 The stratum is the null cone minus the spectral cone.
 
@@ -66,7 +66,7 @@ The dimension is three complex and six real, the same as the spectral stratum an
 
 Over sixty random null elements, built as $Q_t(e_t+\vec\zeta)$ with $\vec\zeta^{2}=e_t$, the norm vanished to $5.2\times10^{-14}$ and the idempotent $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ satisfied $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ to $2.0\times10^{-15}$.
 
-### The Idempotent
+### The Idempotent, in Brief
 
 The element is a scale times a primitive idempotent, and both factors are determined by the element.
 
@@ -88,7 +88,7 @@ $$
 
 Each null line contains exactly one idempotent. On the line $\mathbb{C}\tilde\Pi_{\mathrm{id}}$ the equation $(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}})^{2}=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ reduces to $\digamma_{\mathrm{scl}}^{2}=\digamma_{\mathrm{scl}}$, whose solutions are $0$ and $1$. Computed: $\digamma_{\mathrm{scl}}=2$ misses idempotence by $1.55$ and $\digamma_{\mathrm{scl}}=i$ by $1.10$.
 
-### The Description That Survives
+### The Description That Survives, in Brief
 
 The spectrum is $\{\kappa,0\}$ with distinct roots, so every spectral object exists and is unique.
 
@@ -109,7 +109,7 @@ $$
 
 checked at $\kappa^{6}$ for $n=7$ to $1.9\times10^{-10}$ and at $n=2$ to $8.9\times10^{-15}$.
 
-### The Description That Fails
+### The Description That Fails, in Brief
 
 The modulus is zero and the unit factor diverges.
 
@@ -165,14 +165,14 @@ L_{\tilde Q}/\kappa=\operatorname{diag}(1,1,0,0),\qquad
 R_{\tilde Q}/\kappa=\operatorname{diag}(1,0,1,0).
 $$
 
-### The Material Part
+### The Material Part, in Brief
 
 On the material sector the norm is one real equation and the stratum is the light cone.
 
 $$
-\tilde P_\Phi=iEe_t+\vec p,\qquad
-N=-E^{2}+\lvert\vec p\rvert^{2},\qquad
-B^{2}=\lvert\vec p\rvert^{2},
+\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
+N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
+B^{2}=\lvert\vec p_\Phi\rvert^{2},
 $$
 
 so
@@ -638,9 +638,9 @@ So multiplication and addition behave in opposite ways here. The product of two 
 On the material slice the norm is the interval and the vector square is the momentum squared.
 
 $$
-\tilde P_\Phi=iEe_t+\vec p,\qquad
-N=-E^{2}+\lvert\vec p\rvert^{2},\qquad
-B^{2}=\lvert\vec p\rvert^{2}\ge0 .
+\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
+N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
+B^{2}=\lvert\vec p_\Phi\rvert^{2}\ge0 .
 $$
 
 The stratum is one real equation and one inequality.
@@ -961,7 +961,7 @@ The two mixed strata fail in opposite descriptions. The previous one keeps the m
 | $\vec U=\vec Q/B$ | the axis of the flow, $\vec U^{2}=e_t$ |
 | $\langle\tilde X\rangle_{*}=\operatorname{Sc}(\tilde X\tilde X^{*})$ | the Hermitian norm |
 | $\lVert\vec U\rVert^{2}=\sum_{\imath\in\{x,y,z\}}\lvert U_{\imath}\rvert^{2}$ | the size of the axis, one on the material slice |
-| $\tilde P_\Phi=iEe_t+\vec p$ | a material momentum, null when $\lvert\vec p\rvert=\lvert E\rvert$ |
+| $\tilde P_\Phi=iEe_t+\vec p_\Phi$ | a material momentum, null when $\lvert\vec p\rvert=\lvert E\rvert$ |
 | $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$ | the material idempotent, Hermitian, along the direction $\vec n$ |
 
 ## Further Reading

@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\delta\mathcal{L}=\sum_{i=1}^{49}Z_{i}\,\mathcal{O}_{i}-\mathcal{L},
+\boxed{\;\delta\mathcal{L}=\sum_{\imath=1}^{49}Z_{i}\,\mathcal{O}_{i}-\mathcal{L},
 \qquad
 \text{nineteen at every scale, and no twentieth structure — the divergence is absorbed, not added.}\;}
 $$

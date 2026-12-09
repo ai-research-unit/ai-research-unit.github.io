@@ -168,7 +168,7 @@ four real dimensions and complex dimension two. The idempotent sits on the right
 
 On the carrier and on the closure. The carrier holds the elements $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}$ with $\digamma_{\mathrm{scl}}$ complex, a complex line of two real dimensions. The closure holds that line together with its image under the transverse axis, four real dimensions, so a field is a pair of complex numbers in the ideal's basis $\{\tilde\Pi_{\mathrm{id},+},\vec u_2\tilde\Pi_{\mathrm{id},+}\}$. The carrier is the state and the closure is the field, and §*The Plane Read as a State* keeps the two apart.
 
-Why the pair and not one number. The second complex number is not an extra amplitude: it is the transverse direction that the plane does not contain, and §*The First Closure* shows that no real two-dimensional subspace of the algebra is invariant under the whole rotation group. A field that took values in the carrier alone would have to choose an axis and keep it, and the axis is a frame and not a datum.
+Why the pair and not one number. The second complex number is not an extra amplitude: it is the transverse direction that the plane does not contain, and §*The First Closure: The Spinor Space* shows that no real two-dimensional subspace of the algebra is invariant under the whole rotation group. A field that took values in the carrier alone would have to choose an axis and keep it, and the axis is a frame and not a datum.
 
 ## Why the Plane Is Not a Carrier for the Group
 

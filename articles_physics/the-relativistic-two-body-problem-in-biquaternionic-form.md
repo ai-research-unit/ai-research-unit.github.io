@@ -111,7 +111,7 @@ $$
 
 The mixed term is the whole content of the two-body problem: it is the invariant that knows about the relative motion.
 
-### The Invariant Mass of the Pair
+### Where the Invariant Mass Is Defined
 
 The **invariant mass** $M$ of the pair is defined, exactly as for a single body, by the biquaternion norm of the total four-momentum:
 
@@ -205,9 +205,9 @@ Its rapidity $\theta_{\mathrm{rpd}}$ satisfies $\cosh\theta_{\mathrm{rpd}} = E_{
 In the COM frame the two four-momenta are
 
 $$
-\tilde{P}_{\Phi,1,\rm CM} = iE_1^*\,e_t + \vec p^*,
+\tilde{P}_{\Phi,1,\rm CM} = iE_1^*\,e_t + \vec p_\Phi^*,
 \qquad
-\tilde{P}_{\Phi,2,\rm CM} = iE_2^*\,e_t - \vec p^*,
+\tilde{P}_{\Phi,2,\rm CM} = iE_2^*\,e_t - \vec p_\Phi^*,
 $$
 
 with $\vec p^* = \vec p_1^* = -\vec p_2^*$. Summing and comparing with $\tilde{P}_{\Phi,\rm CM} = iM\,e_t$ gives
@@ -447,7 +447,7 @@ the light daughter carrying the larger share. The conservation law $\tilde{P}_{\
 
 Everything above is kinematic. The first systematic dynamics of two interacting relativistic spin-$\tfrac12$ particles is the **Breit equation** (Breit 1929), also called the **Dirac–Coulomb–Breit equation**. For $N$ particles it reads
 
-$$i\frac{\partial\theta_{\mathrm{rpd}}}{\partial  r'_t} = \left(\sum_i  H_{\mathrm D}(i) + \sum_{i>j}\frac{ϙ_iϙ_j}{r_{ij}} + \sum_{i>j} B_{ij}\right)\theta_{\mathrm{rpd}} ,
+$$i\frac{\partial\theta_{\mathrm{rpd}}}{\partial  r'_t} = \left(\sum_{\imath  H_{\mathrm D}(i) + \sum_{\imath>j}\frac{ϙ_iϙ_j}{r_{ij}} + \sum_{\imath>j} B_{ij}\right)\theta_{\mathrm{rpd}} ,
 $$
 
 where $H_{\mathrm D}(i)$ is the one-particle Dirac Hamiltonian of particle $i$, the Coulomb term is instantaneous, and the **Breit operator**

@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic kinematics of a two-body decay, using the framework and the notation of the companion article *The Relativistic Two-Body Problem in Biquaternionic Form*. That article is the parent of this exercise: it sets up the kinematics, and what follows applies it. Nothing new is introduced, and every result below is obtained from the tools already defined there.
 
-**What is assumed.** The algebra, the sectors, the conjugations and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and the relative rapidity is $\theta_{\mathrm{rpd},\rm rel}$ with $\cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$. The units are the Original Planck Units, so the speed one and no speed of light appears in the displays that follow.
+**What is assumed.** The algebra, the sectors, the conjugations and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and the relative rapidity is $\theta_{\mathrm{rpd},\rm rel}$ with $\cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$. The units are the Original Planck Units, so the speed one and no speed of light appears in the displays that follow.
 
 **What is to be shown.** The problems are: (1) the daughter energies and momentum in the centre-of-momentum frame of a parent at rest; (2) the general case of a moving parent, through the boost biquaternion the parent constructs; (3) the invariant mass of each pair in a three-body decay; (4) the threshold and the opening-angle conditions; (5) a numerical instance, checked to several digits; (6) the non-relativistic limit. Each problem is stated and then solved in full; the value of an exercise article is in the solutions.
 
@@ -165,7 +165,7 @@ $$
 $$
 N\!\left(\tilde{P}_{\Phi,i} + \tilde{P}_{\Phi,j}\right) = -M_{ij}^2, \qquad M_{ij} \ge 0 .
 $$
-(a) Express $M_{ij}$ through the invariant pairing. (b) Show that $M_{12}^2 = (M - E_3^*)^2 - p_3^{*2}$. (c) Find the range of $M_{12}$. (d) Establish the sum rule $\sum_{i<j} M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.
+(a) Express $M_{ij}$ through the invariant pairing. (b) Show that $M_{12}^2 = (M - E_3^*)^2 - p_3^{*2}$. (c) Find the range of $M_{12}$. (d) Establish the sum rule $\sum_{\imath<j} M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.
 
 **Solution (a).** Because $\langle\cdot\rangle_{\natural}$ is a quadratic form with polarization $\langle \cdot, \cdot\rangle$,
 $$
@@ -203,24 +203,24 @@ so that $(m_1+m_2) \le M_{12} \le M - m_3$, with the cyclic permutations for the
 
 **Solution (d).** Summing the squared pair masses and using part (a),
 $$
-\sum_{i<j} M_{ij}^2 = 2\sum_i m_i^2 - 2\sum_{i<j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle .
+\sum_{\imath<j} M_{ij}^2 = 2\sum_{\imath m_i^2 - 2\sum_{\imath<j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle .
 $$
 The bilinearity of the pairing gives
 $$
-\sum_{i<j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle
-= \tfrac12\left(\left\langle \sum_i \tilde{P}_{\Phi,i}, \sum_j \tilde{P}_{\Phi,j}\right\rangle - \sum_i \langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,i}\rangle\right)
-= \tfrac12\left(\langle\tilde{P}_{\Phi,A}\rangle_{\natural} - \sum_i \langle\tilde{P}_{\Phi,i}\rangle_{\natural}\right)
-= \tfrac12\left(-M^2 + \sum_i m_i^2\right),
+\sum_{\imath<j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle
+= \tfrac12\left(\left\langle \sum_{\imath \tilde{P}_{\Phi,i}, \sum_j \tilde{P}_{\Phi,j}\right\rangle - \sum_{\imath \langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,i}\rangle\right)
+= \tfrac12\left(\langle\tilde{P}_{\Phi,A}\rangle_{\natural} - \sum_{\imath \langle\tilde{P}_{\Phi,i}\rangle_{\natural}\right)
+= \tfrac12\left(-M^2 + \sum_{\imath m_i^2\right),
 $$
-where $\sum_i \tilde{P}_{\Phi,i} = \tilde{P}_{\Phi,A}$ and the pairing is evaluated by polarization at the total four-momentum. Substituting,
+where $\sum_{\imath \tilde{P}_{\Phi,i} = \tilde{P}_{\Phi,A}$ and the pairing is evaluated by polarization at the total four-momentum. Substituting,
 $$
-\sum_{i<j} M_{ij}^2 = 2\sum_i m_i^2 + M^2 - \sum_i m_i^2
-= M^2 + \sum_i m_i^2,
+\sum_{\imath<j} M_{ij}^2 = 2\sum_{\imath m_i^2 + M^2 - \sum_{\imath m_i^2
+= M^2 + \sum_{\imath m_i^2,
 $$
 that is,
 $$
 \boxed{\;
-\sum_{i<j} M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2\;}.
+\sum_{\imath<j} M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2\;}.
 $$
 As a check, for $M = 100$, $(m_1,m_2,m_3) = (20,30,40)$ the right-hand side is $12900$; a direct evaluation of the three pair masses at a sample configuration (for instance the configuration with $\vec p_3^* = 0$, where $M_{12} = 60$) reproduces the same total.
 
@@ -403,7 +403,7 @@ We have worked the relativistic kinematics of a two-body decay as an application
 
 2. **Moving parent.** The parent constructs $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V$, which carries the lab to the COM frame; the inverse rotation, which carries the COM daughters to the lab, is generated by the quaternion conjugate $\tilde U^{\natural}_{\rm CM}$. It gives $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$ and the standard momentum formula, with the lab energy of each daughter confined to $\gamma E_a^*(1 \pm Vv_a^*)$.
 
-3. **Three-body decay.** The pair mass is $M_{ij}^2 = m_i^2 + m_j^2 - 2\langle\tilde{P}_{\Phi,i},\tilde{P}_{\Phi,j}\rangle$; equivalently $M_{12}^2 = (M - E_3^*)^2 - p_3^{*2}$, with $(m_1+m_2) \le M_{12} \le M - m_3$ and $\sum_{i<j}M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.
+3. **Three-body decay.** The pair mass is $M_{ij}^2 = m_i^2 + m_j^2 - 2\langle\tilde{P}_{\Phi,i},\tilde{P}_{\Phi,j}\rangle$; equivalently $M_{12}^2 = (M - E_3^*)^2 - p_3^{*2}$, with $(m_1+m_2) \le M_{12} \le M - m_3$ and $\sum_{\imath<j}M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.
 
 4. **Threshold and opening angle.** The threshold is $M \ge m_1+m_2$; in the COM frame the opening angle is $\pi$, and for two massless daughters the lab opening angle has minimum $\theta_{\min} = \arccos(1 - 2/\gamma^2) \approx 2/\gamma$ at symmetric emission.
 
@@ -422,7 +422,7 @@ We have worked the relativistic kinematics of a two-body decay as an application
 | $i$ | Scalar imaginary, $i^2 = -1$ |
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
 | $\langle\tilde Q_2,\tilde{Q}_1\rangle = \mathrm{Sc}(\tilde Q_2\tilde{Q}_1^{\natural})$ | Invariant pairing on $\mathbb{B}_{\Phi}$ |
-| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$ | Four-momentum, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ |
+| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ | Four-momentum, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ |
 | $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)}$ | Boost biquaternion, lab to COM frame |
 | $\tilde U^{\natural}_{\rm CM}$ | Quaternion conjugate, COM to lab |
 | $\theta_{\mathrm{rpd}}$ | COM rapidity, $\tanh\theta_{\mathrm{rpd}} = V$ |

@@ -67,7 +67,7 @@ which is the biquaternion form of the relativistic normalization $\sum_{\imath}\
 The four-momentum is the mass times the four-velocity,
 
 $$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p, \qquad E = \gamma m, \qquad \vec p = \gamma m\vec v,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi, \qquad E = \gamma m, \qquad \vec p_\Phi = \gamma m\vec v,
 $$
 
 and it too lies in $\mathbb{B}_{\Phi}$. Its biquaternion norm is the mass-shell relation,
@@ -258,7 +258,7 @@ The transcription is transparent under the isomorphism $\mathsf{M}_2$ of the alg
 | Interval $\sum_{\imath}\varepsilon_{\imath} dx_{\imath} dx_{\imath}$ | $\langle d\tilde R_\Phi\rangle_{\natural} = d\tilde R_\Phi(d\tilde R_\Phi)^{\natural}$ | biquaternion norm on $\mathbb{B}_{\Phi}$ |
 | Four-velocity $v_{\imath}$ | $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | $\mathbb{B}_{\Phi}$ |
 | Mass shell $\sum_{\imath}\varepsilon_{\imath} v_{\imath} v_{\imath} = -1$ | $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -1$ | constraint in $\mathbb{B}_{\Phi}$ |
-| Four-momentum $p_{\imath} = (E, \vec p)$ | $\tilde{P}_{\Phi} = iE\,e_t + \vec p$ | $\mathbb{B}_{\Phi}$ |
+| Four-momentum $p_{\imath} = (E, \vec p)$ | $\tilde{P}_{\Phi} = iE\,e_t + \vec p_\Phi$ | $\mathbb{B}_{\Phi}$ |
 | Four-force $f_{\imath}$ | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$ | $\mathbb{B}_{\Phi}$ |
 | Lorentz transformation $\Lambda_{\imath\jmath}$ | rotor conjugation $\tilde U_{\mathrm{lor}}(\cdot)\tilde U_{\mathrm{lor}}{}^{*}$ | rotor in $\mathbb{B}$ |
 | Boost | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | $\mathbb{B}_{\Psi}$ |
@@ -275,7 +275,7 @@ $$
 \tilde R_\Phi(r'_t) = i r'_{t}\,e_t + r_{0x}\,\vec e_x+r_{0y}\,\vec e_y+r_{0z}\,\vec e_z + \vec v\,r'_t \in \mathbb{B}_{\Phi} ,
 $$
 
-with four-velocity $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ and four-momentum $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$, both in $\mathbb{B}_{\Phi}$, and constrained by the mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$. The free particle satisfies $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau = 0$, which is Newton's first law.
+with four-velocity $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ and four-momentum $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$, both in $\mathbb{B}_{\Phi}$, and constrained by the mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$. The free particle satisfies $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau = 0$, which is Newton's first law.
 
 Inertial frames are the unit-norm biquaternions $\tilde U_{\mathrm{lor}} \in SL(2,\mathbb{C})$, acting on the material sector by rotor conjugation $\tilde R_\Phi \mapsto \tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$. The action is linear, preserves $\mathbb{B}_{\Phi}$ and preserves the biquaternion norm, and it commutes with the proper-time derivative, so the free-particle equation is form-invariant: this is the relativity principle. Compositions of frames compose as rotor products.
 
@@ -297,7 +297,7 @@ The free particle occupies only the material sector, carries no internal vector,
 | $\tau$, $\gamma$ | Proper time; Lorentz factor $1/\sqrt{1-\vec v^{2}}$ |
 | $\vec v$, $\vec V$ | Particle velocity; frame velocity |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity, in $\mathbb{B}_{\Phi}$; $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -1$ |
-| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$ | Four-momentum; $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$ |
+| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ | Four-momentum; $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$ |
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$ | Four-force; $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = 0$ for the free particle |
 | $\tilde U_{\mathrm{lor}} \in \mathbb{B}$, $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t$ | Lorentz rotor; frame transformation |
 | $\tilde R_\Phi \mapsto \tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation (frame change) |

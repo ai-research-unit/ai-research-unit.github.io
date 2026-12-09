@@ -143,7 +143,7 @@ $$
 
 so the fermion's contribution to the counterterms is a function of $\operatorname{tr}\mathbb M^{4}=y^{4}\operatorname{tr}\Xi_{0}^{4}$ and of $\operatorname{tr}\mathbb M^{2}=y^{2}\operatorname{tr}\Xi_{0}^{2}$ — two invariants, both traceless, and no third.
 
-**The finite part.** On a constant background the trace is a momentum integral, $\Gamma_{\mathrm{f}}=-\frac{1}{16\pi^{2}}\sum_{i}m_{i}^{4}\bigl(\ln(m_{i}^{2}/\mu^{2})-\tfrac32\bigr)$ with $m_{i}$ the four eigenvalues, and on $D$ the sum is $81y^{4}v^{4}(\ln(9y^{2}v^{2}/\mu^{2})-\tfrac32)+3y^{4}v^{4}(\ln(y^{2}v^{2}/\mu^{2})-\tfrac32)$. The two masses appear with different logarithms and different weights, and their sum is not the logarithm of a single mass.
+**The finite part.** On a constant background the trace is a momentum integral, $\Gamma_{\mathrm{f}}=-\frac{1}{16\pi^{2}}\sum_{\imath}m_{i}^{4}\bigl(\ln(m_{i}^{2}/\mu^{2})-\tfrac32\bigr)$ with $m_{i}$ the four eigenvalues, and on $D$ the sum is $81y^{4}v^{4}(\ln(9y^{2}v^{2}/\mu^{2})-\tfrac32)+3y^{4}v^{4}(\ln(y^{2}v^{2}/\mu^{2})-\tfrac32)$. The two masses appear with different logarithms and different weights, and their sum is not the logarithm of a single mass.
 
 **What the evaluation shows.** The determinant is a function of $v$ and not of $t$, and its dependence is the four eigenvalues' — one heavy, three light, weights $1$ and $3$. A reader who wants the effective-potential coefficient reads the $84$ off the $\ln$'s $\tfrac32$: $81+3=84$, and $84\times\tfrac32=126$.
 

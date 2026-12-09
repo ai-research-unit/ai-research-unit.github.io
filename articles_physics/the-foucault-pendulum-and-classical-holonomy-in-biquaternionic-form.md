@@ -307,7 +307,7 @@ The effect is the purely geometric end of the spin-zero subcategory: it involves
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | Material (anti-Hermitian), informational (Hermitian) sectors |
 | $\mathbb{B}_{H}$ | Real-quaternion subalgebra (rotation rotors) |
 | $\vec\Omega$ | Angular velocity of the rotating frame; real vector |
-| $\Omega = |\vec\Omega|$, $\vec u = \vec\Omega/\Omega$ | Angular speed; rotation axis |
+| $\Omega = \lvert\vec\Omega\rvert$, $\vec u = \vec\Omega/\Omega$ | Angular speed; rotation axis |
 | $R(r'_t) = \cos\frac{\theta_{\mathrm{rat}}}{2} + \sin\frac{\theta_{\mathrm{rat}}}{2}\vec u$ | Frame rotor; $\vec a_{\text{rot}} = R^{*}\vec a_{\text{in}}R$ |
 | $\vec a_{\text{in}}$, $\vec a_{\text{rot}}$ | Inertial and rotating-frame components of a vector |
 | $[\vec a,\vec b] = 2\vec a\times\vec b$ | Commutator of two real vectors |

@@ -249,7 +249,7 @@ The claim must not be overread, and the following are not asserted.
 | $\delta A=A-\langle A\rangle$, $(\delta A)^2=\langle\delta A^2\rangle$ | centred observable and its variance in a state |
 | $(\delta A)^2(\delta B)^2\ge\tfrac14\lvert\langle[A,B]\rangle\rvert^2+\tfrac14\lvert\langle\{\delta A,\delta B\}\rangle\rvert^2$ | Robertson–Schrödinger inequality |
 | $s$, $m$, $\frac{1}{4\pi^{2}}\,s\,(s+1)$ | spin label, magnetic label, and the value of the Casimir $\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2+\tilde S_{\Psi,3}^2$ |
-| $|x\rangle$, $\langle x|x_2\rangle=\delta(x-x_2)$ | Position eigenstate; not a vector of $L^2(\mathbb{R})$ |
+| $\lvertx\rangle$, $\langle x\lvertx_2\rangle=\delta(x-x_2)$ | Position eigenstate; not a vector of $L^2(\mathbb{R})$ |
 | $\tilde{S}_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ | Spin (rotation) generators in $\mathbb{B}_{\Psi}$ |
 | $[\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}]=i\,\frac{1}{2\pi}\sum_{\imath\in\{x,y,z\}}\epsilon_{\imath\jmath\ell}\tilde{S}_{\Psi,k}$ | Angular-momentum bracket |
 | $X=\mathrm{diag}(1,\omega,\dots,\omega^{N-1})$, $\omega=\exp(2\pi i/N)$ | Clock of the finite Weyl pair |
@@ -257,7 +257,7 @@ The claim must not be overread, and the following are not asserted.
 | $XZ=\omega ZX$ | Weyl (clock-and-shift) relation; phase in place of $i\,\frac{1}{2\pi}$ |
 | $X^jZ^k=\omega_{jk}Z^kX^j$ | the $\mathbb{Z}/N$ Weyl relation, of which the pair above is the case $j=k=1$ |
 | $\mathsf{M}_2(e_t)=I_2$, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$ | Matrix model of $\mathbb{B}$ |
-| $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, $|\vec s_{\Psi}|\leq1$ | State, the Bloch ball |
+| $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, $\lvert\vec s_{\Psi}\rvert\leq1$ | State, the Bloch ball |
 
 ## Further Reading
 

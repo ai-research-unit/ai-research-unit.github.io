@@ -209,7 +209,7 @@ and the charge are the free layer's conserved operators, and the statistics is t
 | $f$ | the test function |
 | $a_{\mathrm{fop},k}$ | the annihilation operator |
 | $b_{\mathrm{fop},k}$ | the second annihilation operator, for a complex scalar |
-| $|0\rangle$ | the vacuum |
+| $\lvert0\rangle$ | the vacuum |
 | $\mathcal F$ | the Fock space |
 
 ## Further Reading

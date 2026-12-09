@@ -451,10 +451,10 @@ The biquaternion content is that the potential couples only to the scalar slot, 
 | $\nu_{\Phi,j} = \sqrt{2m(E-V_j)}$ | Wave vector in region $j$; imaginary when $E<V_j$ |
 | $\nu_{\Phi,\mathrm{ev},j} = \sqrt{2m(V_j-E)}$ | Decay constant in a forbidden region |
 | $J =\frac{1}{4\pi i\nu_m}2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\frac{d\tilde{Ξ}}{dx} - \left(\frac{d\tilde{Ξ}}{dx}\right)^\dagger\tilde{Ξ})$ | One-dimensional current |
-| $J = \nu_{\Phi}/\nu_m(|A|^2-|B|^2)$ | Current for a two-exponential superposition |
-| $\rho = 2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ}) = |\xi_{\mathrm{scl}}|^2$ | Density |
+| $J = \nu_{\Phi}/\nu_m(\lvertA\rvert^2-\lvertB\rvert^2)$ | Current for a two-exponential superposition |
+| $\rho = 2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ}) = \lvert\xi_{\mathrm{scl}}\rvert^2$ | Density |
 | $S = \begin{pmatrix} t & r_2 \\ r & t_2\end{pmatrix}$ | Scattering matrix; $*$-unitary, $S^{*} S = I_2$ |
-| $R = |r|^2$, $T = |t|^2$ | Flux reflection and transmission |
+| $R = \lvertr\rvert^2$, $T = \lvertt\rvert^2$ | Flux reflection and transmission |
 | $\beta =\frac{2\pi m\,\digamma_{\mathrm{pot}}}{h^{2}\,\nu_{\Phi}}$ | Dimensionless delta-potential coupling |
 | $E_b = -\frac{m\,\digamma_{\mathrm{pot}}^{2}}{2\,\frac{1}{4\pi^{2}}}$ | Bound state of the attractive delta |
 | $M$ | Transfer matrix; preserves the flux form |

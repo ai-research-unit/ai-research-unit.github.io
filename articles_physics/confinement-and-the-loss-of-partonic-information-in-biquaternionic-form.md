@@ -458,7 +458,7 @@ What the framework supplies here is the function theory, the reduction and the F
 | $\mu_{\mathrm{prm}}$ | Perimeter coefficient |
 | $\sigma$ | String tension |
 | $C_{L\times T}$, $V(L)$ | Rectangular loop; static potential; $\langle W\rangle\sim \exp(-iTV(L))$ |
-| $I(C) = -\log|\langle W(C)\rangle|$ | Information cost of the loop |
+| $I(C) = -\log\lvert\langle W(C)\rangle\rvert$ | Information cost of the loop |
 | $\tilde{Ϛ}_{\Psi}$, $\vec s_{\Psi}$ | State of the informational sector and its Bloch vector, *Algebra and Element Conventions* |
 | $\vec s_{\Psi}\cdot\vec u$ | Component along the charge axis; accessible content |
 | $\vec u\cdot\vec S$, $U$ | Charge along the axis $\vec u$ and its rotation rotor, $U^{*}=U^{-1}$ |

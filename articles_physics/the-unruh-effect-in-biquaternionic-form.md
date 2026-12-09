@@ -428,7 +428,7 @@ The framework supplies the algebraic home: the horizon as the zero-divisor cone,
 | $\mathbb{B}_{H}$ | Real-quaternion subspace |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material-sector coordinate $\in\mathbb{B}_{\Phi}$ |
 | $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}$ | Biquaternion norm, inertia $(3,1)$ on $\mathbb{B}_{\Phi}$ |
-| $R=\{x>|r'_{t}|\}$ | Right Rindler wedge; $L$ its mirror |
+| $R=\{x>\lvertr'_{t}\rvert\}$ | Right Rindler wedge; $L$ its mirror |
 | $\rho,\upsilon_{\mathrm{rnd}}$ | Rindler radius and Rindler time, $x=\rho\cosh\upsilon_{\mathrm{rnd}}$, $r'_{t}=\rho\sinh\upsilon_{\mathrm{rnd}}$ |
 | $\tau$ | Proper time along the accelerated orbit, $d\tau=\rho\,d\upsilon_{\mathrm{rnd}}$ |
 | $a=1/\rho$ | Proper acceleration of the orbit |

@@ -68,7 +68,7 @@ The diagonal cells do not move a line. They weight it. Four cells, $r\bar r$, $g
 Four cells, three directions, and the missing one is the definition of the group. The sum of the four is the identity,
 
 $$
-\sum_{i}i\bar i=\mathbb 1 ,
+\sum_{\imath}i\bar i=\mathbb 1 ,
 $$
 
 and $\mathfrak{su}(4)$ is traceless, so the identity direction is not a generator. The trace-free combinations that remain are three. That is the whole content of "one fewer on the diagonal": the count is $4^{2}-1$, and the removed direction is the one the $S$ in $\mathrm{SU}$ removes.

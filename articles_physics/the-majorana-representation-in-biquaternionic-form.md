@@ -133,7 +133,7 @@ The natural extension of the construction is to $N$ spin-1/2 particles in the **
 ### Examples
 
 - **Coherent (product) states.** All $N$ stars coincide at one point; the state is the product of $N$ identical spin-1/2 coherent states. The constellation is a single point of multiplicity $N$.
-- **The $W$ state.** The symmetric state with a single minority spin, $|W\rangle = \frac{1}{\sqrt{N}}\sum_i|\!\uparrow\cdots\downarrow_i\cdots\uparrow\rangle$, is the Dicke state $|s_{\mathrm{tot}} = N/2,\,s_{\mathrm{tot},z} = N/2-1\rangle$. Its polynomial is proportional to $z^{N-1}$, so its constellation is $N-1$ stars at the north pole and one star at the south pole.
+- **The $W$ state.** The symmetric state with a single minority spin, $|W\rangle = \frac{1}{\sqrt{N}}\sum_{\imath|\!\uparrow\cdots\downarrow_i\cdots\uparrow\rangle$, is the Dicke state $|s_{\mathrm{tot}} = N/2,\,s_{\mathrm{tot},z} = N/2-1\rangle$. Its polynomial is proportional to $z^{N-1}$, so its constellation is $N-1$ stars at the north pole and one star at the south pole.
 - **The Dicke states.** In general $|s_{\mathrm{tot}} = N/2,\,s_{\mathrm{tot},z}\rangle$ has polynomial proportional to $z^{\,s+s_z}$, so its constellation is $s+s_z$ stars at the north pole and $s-s_z$ stars at the south pole. The equatorial case $m = 0$ has $s$ stars at each pole, not a spread about the equator.
 
 The point of the constellation for many spins is that a rotationally covariant question about a symmetric state becomes a geometric question about $N$ points. This is the standard use of the Majorana representation in the study of symmetric multi-qubit states, and the algebra supplies the sphere and the rotor on which the picture rests.
@@ -286,7 +286,7 @@ For $N$ spin-1/2 particles in the symmetric subspace the constellation has $N$ s
 | $\varkappa_{\mathrm{stg}}\mapsto\dfrac{a^*\varkappa_{\mathrm{stg}}-b^*}{b\varkappa_{\mathrm{stg}}+a}$ | Möbius action on the star |
 | $\mathcal{A} = -\sin^2\tfrac{\theta}{2}\,d\theta_{\mathrm{azm}}$ | Berry connection in stereographic coordinates |
 | $-\tfrac12\Omega_{\mathrm{sgn}}$ | Geometric phase discarded by the star map |
-| $|W\rangle$, $|s,s_z\rangle$ | Symmetric multi-spin-1/2 states and Dicke states |
+| $\lvertW\rangle$, $\lverts,s_z\rangle$ | Symmetric multi-spin-1/2 states and Dicke states |
 
 ## Further Reading
 

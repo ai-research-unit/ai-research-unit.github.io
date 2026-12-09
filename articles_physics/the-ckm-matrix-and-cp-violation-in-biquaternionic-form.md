@@ -377,7 +377,7 @@ The framework's definite structural contribution is the location of the phase. T
 | $J=c_{12}c_{23}c_{13}^2s_{12}s_{23}s_{13}\sin\delta$ | Jarlskog invariant, three-angle form |
 | $\digamma_{\mathrm{ckm},12},A,\bar\rho,\bar\digamma_{\mathrm{wlf}}$ | Wolfenstein parameters (barred values) |
 | $\alpha,\beta,\gamma$ | Unitarity-triangle angles |
-| $A_\triangle=\tfrac12|J|$ | Unitarity-triangle area |
+| $A_\triangle=\tfrac12\lvertJ\rvert$ | Unitarity-triangle area |
 | $X_{\mathrm{PMNS}}$, $\delta_{\mathrm{CP}}$, $J_{\mathrm{CP}}$ | Leptonic mixing matrix, phase, invariant |
 | $J=3.00\times10^{-5}$; $A^2\digamma_{\mathrm{ckm},12}^6\bar\digamma_{\mathrm{wlf}}=3.08\times10^{-5}$ | Recomputed invariant; its leading-order form |
 | $\sin2\beta=0.707$, $\gamma\simeq65.4^\cir$ | Recomputed CP observables |

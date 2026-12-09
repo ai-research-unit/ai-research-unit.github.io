@@ -271,7 +271,7 @@ The framework does **not** make the geometric boost an inner automorphism of the
 | $\mathbb{B}_{H}$ | Real-quaternion subspace |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material-sector coordinate, $\in\mathbb{B}_{\Phi}$ |
 | $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}=-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ | Biquaternion norm |
-| $W_R=\{x:x_1>|x_0|\}$, $W_L$ | Right wedge and its mirror (causal complement) |
+| $W_R=\{x:x_1>\lvertx_0\rvert\}$, $W_L$ | Right wedge and its mirror (causal complement) |
 | $\rho,\upsilon_{\mathrm{rnd}}$ | Rindler radius and time, $x=\rho\cosh\upsilon_{\mathrm{rnd}}$, $r'_{t}=\rho\sinh\upsilon_{\mathrm{rnd}}$ |
 | $\zeta=r_x\partial/\partial r'_t+r'_t\partial/\partial R_x=\partial/\partial\upsilon_{\mathrm{rnd}}$ | Boost Killing vector |
 | $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ | Boost generator (Hermitian, $G_1^2=e_t$) |

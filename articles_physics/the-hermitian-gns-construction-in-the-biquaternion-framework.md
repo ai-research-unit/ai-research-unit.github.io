@@ -134,7 +134,7 @@ the **regular representation**, of complex dimension four. The Gram matrix of th
 
 **The general state.** For $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $0<|\vec s_{\Psi}|<1$ the state has full rank, $\mathrm{rank}\,\tilde{Ϛ}_{\Psi}=2$, so the radical is trivial and the GNS space has dimension four, exactly as for the trace state. There is no intermediate value: writing $\mathcal{H}_{\tilde{Ϛ}_{\Psi}}\cong\mathbb{B}/\mathcal{N}_{\tilde{Ϛ}_{\Psi}}$ and using the eigenvectors of $\tilde{Ϛ}_{\Psi}$,
 $$
-2\,\mathrm{S}\big(\tilde{Ϛ}_{\Psi}\,\tilde Q_3^{*}\tilde Q_3\big) = \sum_i \eta_i\,\big\|\tilde Q_3 e_i\big\|^2 ,
+2\,\mathrm{S}\big(\tilde{Ϛ}_{\Psi}\,\tilde Q_3^{*}\tilde Q_3\big) = \sum_{\imath \eta_i\,\big\|\tilde Q_3 e_i\big\|^2 ,
 $$
 which vanishes if and only if $\tilde Q_3$ annihilates the range of $\tilde{Ϛ}_{\Psi}$. The radical therefore has dimension $2(2-\mathrm{rank}\,\tilde{Ϛ}_{\Psi})$ and
 $$
@@ -332,7 +332,7 @@ The Hermitian GNS construction supplies the bridge from the vacuum state of *The
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material and informational sectors |
 | $\omega(\tilde Q_3)=2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\tilde Q_3)$ | State: Hermitian pairing with a density matrix |
 | $\xi_{\mathrm{scl}}$, $\mu$ | Continuous normalised positive-definite function on an abelian group, and the probability measure of Bochner's theorem with $\xi_{\mathrm{scl}}=\int\xi\,d\mu$; the state $\omega_{\mathrm{scl},\xi}(f)=\int f\xi_{\mathrm{scl}}$ on the convolution algebra has GNS space $L^2(G^{\vee},\mu)$ |
-| $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | Density matrix of a state; $|\vec s_{\Psi}|\le1$ |
+| $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | Density matrix of a state; $\lvert\vec s_{\Psi}\rvert\le1$ |
 | $\tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$ | Pure state (minimal idempotent, Bloch sphere) |
 | $\tau(\tilde Q_3)=\mathrm{S}(\tilde Q_3)$ | Trace state; unique tracial state; Bloch centre |
 | $\langle\tilde Q_3,\tilde Q_1\rangle_\omega=\omega(\tilde Q_3^{*}\tilde Q_1)$ | GNS inner product |

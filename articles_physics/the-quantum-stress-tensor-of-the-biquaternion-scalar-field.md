@@ -369,7 +369,7 @@ The quantum stress is not a thermal pressure. It does not depend on the temperat
 | $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ | Proper density |
 | $S_{\tilde\Xi}$ | Action of the field |
 | $\theta_{\mathrm{phs}}=2\pi S_{\tilde\Xi}$ | Phase angle |
-| $\tilde P_{\Phi}=iEe_t+\vec p$ | Four-momentum, the gradient of the action |
+| $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ | Four-momentum, the gradient of the action |
 | $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ | Four-velocity of the fluid |
 | $E,\ \vec p$ | Energy and momentum of the flow |
 | $m$ | Mass of the field quantum |

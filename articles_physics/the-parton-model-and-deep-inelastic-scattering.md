@@ -120,7 +120,7 @@ The three assumptions, named. The parton model is not a theory; it is a truncati
 The cross section as a convolution. With $f_i(\xi)$ the probability density for parton $i$ to carry fraction $\xi$,
 
 $$
-F_2(x,Q^2)=\sum_i e_i^2\,x\,f_i(x)\quad\text{at leading order,}
+F_2(x,Q^2)=\sum_{\imath e_i^2\,x\,f_i(x)\quad\text{at leading order,}
 $$
 
 and the reason the struck parton's fraction equals $x$ is the elastic condition computed above: only a parton with $\xi=x$ can absorb the photon and remain on shell. The delta function $\delta(\xi-x)$ that the convolution would carry is what collapses the integral to a point, and that collapse is the origin of scaling.
@@ -341,7 +341,7 @@ What the residual is. The $F_3$ moments are measured down to $Q^2\approx1.388\ti
 **The theorem, stated and not proved.** The cross section factorises:
 
 $$
-F_2(x,Q^2)=\sum_i C_i\!\left(x,\frac{Q^2}{\mu_F^2},\alpha_s(\mu_R)\right)\otimes f_i\!\left(x,\mu_F^2\right) ,
+F_2(x,Q^2)=\sum_{\imath C_i\!\left(x,\frac{Q^2}{\mu_F^2},\alpha_s(\mu_R)\right)\otimes f_i\!\left(x,\mu_F^2\right) ,
 $$
 
 a convolution of a hard coefficient, computable in perturbation theory, with a density, which is not. The two scales $\mu_R$ and $\mu_F$ are the renormalisation and factorisation scales, both arbitrary, and the statement of the theorem is that the dependence cancels order by order.

@@ -386,7 +386,7 @@ so the product of the images is $i$ times the image of the product. **No scalar 
 
 ## Further Reading
 
-- [Matrix Representations Conventions](matrix-representations-conventions.html), §*The Four Unit Images*, for the realization used in §*One Concrete Realization*, in which the sectors are the Hermitian and anti-Hermitian matrices.
+- [Matrix Representations Conventions](matrix-representations-conventions.html), §*The Four Unit Images*, for the realization used in §*One Concrete Realization, and the Three Index Conventions*, in which the sectors are the Hermitian and anti-Hermitian matrices.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), §*The Hermitian and Anti-Hermitian Subspaces*, for the switch, its four numbers and its non-multiplicativity.
 - [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html), for the catalogue of the operations that cross the split; this article is the corner-level companion.
 - [Relational Time from the Sector Exchange: The Material and Informational Clocks](relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html), for the quarter-turn reading of the same map on the central plane.

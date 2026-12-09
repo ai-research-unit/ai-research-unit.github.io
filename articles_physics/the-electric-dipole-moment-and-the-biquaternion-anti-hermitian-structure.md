@@ -61,7 +61,7 @@ and the two displays are two equations, not one. Each is one-sided — the algeb
 The framework results used here are those of the companion articles:
 
 - Companion article *The Spinor Module in Biquaternionic Form and Its Lorentz Action*, for the Dirac field and the bilinears built on it.
-- Companion article *Matrix Representations Conventions*, §*The Clifford Structure and the Frame*, for the array display of the insertions.
+- Companion article *Matrix Representations Conventions*, §*The Clifford Structure*, for the array display of the insertions.
 - Companion article *Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form*, for the mass-term conventions and the real structure $\flat$.
 - Companion article *The Proton in Biquaternionic Form*, for the composite EDM and the framework's silence on its value.
 - Companion article *The Neutron in Biquaternionic Form*, for the composite EDM and the framework's silence on its value.

@@ -85,7 +85,7 @@ The fermions do not shift. The Yukawa carries no curvature coupling at dimension
 **The display.** With the two masses as functions of $R$, the one-loop potential is the flat one at shifted masses:
 
 $$
-V_{1}(\rho;R)=\frac{1}{64\pi^{2}}\sum_{i}n_{i}\,m_{i}^{4}(\rho,R)\left(\ln\frac{m_{i}^{2}(\rho,R)}{\mu^{2}}-\frac32\right),
+V_{1}(\rho;R)=\frac{1}{64\pi^{2}}\sum_{\imath}n_{i}\,m_{i}^{4}(\rho,R)\left(\ln\frac{m_{i}^{2}(\rho,R)}{\mu^{2}}-\frac32\right),
 \qquad
 n_{15}=15,\quad n_{1}=1,\quad n_{f}=4\times4,
 $$
@@ -95,7 +95,7 @@ with the fermionic term carrying the minus and the four of the Dirac trace. It i
 **The leading curvature correction, in one line.** Differentiating $m^{4}(\ln(m^{2}/\mu^{2})-\frac32)$ with respect to $m^{2}$ gives $2m^{2}(\ln(m^{2}/\mu^{2})-1)$, so
 
 $$
-\delta V_{1}=\frac{R}{32\pi^{2}}\sum_{i}n_{i}\,\xi_{i}\,m_{i}^{2}\left(\ln\frac{m_{i}^{2}}{\mu^{2}}-1\right)+\mathcal{O}\bigl(R^{2}\bigr),
+\delta V_{1}=\frac{R}{32\pi^{2}}\sum_{\imath}n_{i}\,\xi_{i}\,m_{i}^{2}\left(\ln\frac{m_{i}^{2}}{\mu^{2}}-1\right)+\mathcal{O}\bigl(R^{2}\bigr),
 $$
 
 with $\xi_{i}=\xi_{1}$ on the fifteen and $\xi_{\mathrm{eff}}$ on the trace, and the fermion's $\xi_{i}=0$. The identity is exact and verified symbolically. What it says is that the curvature correction is the flat potential's own response to a shift of every mass by $\xi_{i}R$ — so a reader who knows the flat potential knows this one at leading order in $R$, and the correction's sign is the sign of the $\xi$'s and of $\ln(m^{2}/\mu^{2})-1$ and not a new fact about gravity.
@@ -156,7 +156,7 @@ The *three* flows are not independent. $\xi_{1}$ and $\xi_{\mathrm{eff}}$ run wi
 
 | term | what it is | coefficient | where it lives |
 |---|---|---|---|
-| $-\left(6\xi_{1}-1\right)\sum_{i}\left(\partial\Xi_{i}\right)^{2}-4V-2\sum_{i}m^{2}\Xi_{i}^{2}$ | the classical scalar trace | $\xi_{1}$, the potential's | flat, and on a frame unchanged |
+| $-\left(6\xi_{1}-1\right)\sum_{\imath}\left(\partial\Xi_{i}\right)^{2}-4V-2\sum_{\imath}m^{2}\Xi_{i}^{2}$ | the classical scalar trace | $\xi_{1}$, the potential's | flat, and on a frame unchanged |
 | $-\frac{b_{0}g_{4}^{2}}{32\pi^{2}}F^{2}$ | the gauge anomaly | $b_{0}=\frac{34}{3}$, $g_{4}^{2}(M_{X})=0.730$ | $0.1048$ of the gauge density |
 | $\frac{1}{(4\pi)^{2}}\left(c\,W^{2}-a\,E_{4}\right)$ | the Weyl anomaly | $a=11$, $c=\frac{11}{6}$ | purely geometric |
 | $\beta_{\xi_{1}}R\operatorname{tr}\Xi^{2}+\beta_{\xi_{2}}R(\operatorname{tr}\Xi)^{2}+\beta_{\xi_{R}}R\operatorname{tr}\Xi$ | the curvature couplings' own flow | the betas above | on a frame only |
@@ -204,7 +204,7 @@ $$
 **The curvature-dependent part, and why it is not a constant.** The $R$-dependence of the same sum is the leading correction computed earlier,
 
 $$
-\delta\rho_{\Lambda}(R)=\frac{R}{32\pi^{2}}\sum_{i}n_{i}\xi_{i}m_{i}^{2}\left(\ln\frac{m_{i}^{2}}{\mu^{2}}-1\right),
+\delta\rho_{\Lambda}(R)=\frac{R}{32\pi^{2}}\sum_{\imath}n_{i}\xi_{i}m_{i}^{2}\left(\ln\frac{m_{i}^{2}}{\mu^{2}}-1\right),
 $$
 
 so on a frame the vacuum energy is a function of the local curvature and not a constant. The constant part is the cosmological constant problem; the $R$-dependent part is a running of $1/G$ and of the curvature squares, because a term linear in $R$ in the effective action *is* a correction to $1/G$ and a term quadratic in $R$ is a correction to the curvature-square coefficients. That is the bridge to the next section, and it is why the two numbers $\Lambda$ and $\xi$ meet: $\Lambda$ is the constant part of a function whose slope is $\xi$'s.

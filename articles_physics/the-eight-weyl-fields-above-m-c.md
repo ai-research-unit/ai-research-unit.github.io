@@ -160,7 +160,7 @@ What the ledger is not. It is not a criticism of the model. What the ledger esta
 | the cubic index on the $\mathbf4$ and the $\bar{\mathbf4}$ | $+1$, $-1$ |
 | the $\mathrm{SU}(4)^{3}$ coefficient | $1(+1)+1(-1)=0$ |
 | the mixed coefficients | none, one factor |
-| the global anomaly | $\pi_{4}(\mathrm{SU}(4))=0$ | absent, and not by the count |
+| the global anomaly | $\pi_{4}(\mathrm{SU}(4))=0$: absent, and not by the count |
 | the states as four massive Dirac fields | $4\times4=16$ |
 | $g_{*}$ of the phase, representative $15\times2$ and fermion $16\times\tfrac78$ | $30+14=44$ |
 | the mass channel | the singlet of $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$ |
@@ -195,6 +195,6 @@ The state count is sixteen either way. Eight massless Weyl fields and four massi
 
 - [Classification of the Fermions in the Primordial Model](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). The count, the $B-L$ assignment and the conjugation as a permutation.
 - [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The declaration of the content and the anomaly count that this article reads as a phase statement.
-- [The Chiral Wall](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). §*The Chiral Wall* of the declaration article: why the model is not chiral where the symmetry acts.
+- [The Chiral Wall](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). §*The Chiral Wall, Which Is Now a Theorem* of the declaration article: why the model is not chiral where the symmetry acts.
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The normalisation of the coupling and the kinetic term this article takes as given.
 - [Fermion Masslessness Above $M_{\mathrm{VR}}$](fermion-masslessness-above-m-vr-one-coefficient-set-to-zero-four-dirac-masses-and-one-ratio-preserved.html). The zero taken apart: the singlet, the uniqueness of the dimension-three bilinear, the fixed point, and the ratio it buys.

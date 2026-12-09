@@ -122,8 +122,8 @@ The ratio is $33.8$, so the two oscillation lengths differ by a factor of thirty
 The statement. A neutrino produced in a flavour eigenstate is a superposition of mass eigenstates. Each mass eigenstate accumulates a phase $e^{-iE_it}$ at its own rate, so the superposition's flavour content changes with distance:
 
 $$
-P(\jmath_\alpha\to\jmath_\beta)=\delta_{\alpha\beta}-4\sum_{i>j}\mathrm{Re}\left(U_{\alpha i}U^{*}_{\beta i}U^{*}_{\alpha j}U_{\beta j}\right)\sin^2\frac{\delta m^2_{ij}L}{4E}
-+2\sum_{i>j}\mathrm{Im}\left(\dots\right)\sin\frac{\delta m^2_{ij}L}{2E} .
+P(\jmath_\alpha\to\jmath_\beta)=\delta_{\alpha\beta}-4\sum_{\imath>j}\mathrm{Re}\left(U_{\alpha i}U^{*}_{\beta i}U^{*}_{\alpha j}U_{\beta j}\right)\sin^2\frac{\delta m^2_{ij}L}{4E}
++2\sum_{\imath>j}\mathrm{Im}\left(\dots\right)\sin\frac{\delta m^2_{ij}L}{2E} .
 $$
 
 The $\sin^2$ term is CP-conserving, the $\sin$ term is not, and the coefficient of the latter is the Jarlskog invariant up to signs.
@@ -254,7 +254,7 @@ The check. Recomputing the matrix with $\theta_{\mathrm{mjr},21}=180^\cir$ and $
 Where they are visible. In any amplitude that is not of the form $UU^{\dagger}$, and the canonical one is neutrinoless double beta decay, whose rate is proportional to
 
 $$
-\lvert m_{\beta\beta}\rvert=\left\lvert\sum_i U_{ei}^2\,m_i\right\rvert ,
+\lvert m_{\beta\beta}\rvert=\left\lvert\sum_{\imath U_{ei}^2\,m_i\right\rvert ,
 $$
 
 with the squares. The squares do not cancel the column phases; they add them, so the rate depends on $\theta_{\mathrm{mjr},21}$ and $\theta_{\mathrm{mjr},31}$ through interference between the three terms.

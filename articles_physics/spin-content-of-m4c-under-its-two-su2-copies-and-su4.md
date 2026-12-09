@@ -37,7 +37,7 @@ Two three-dimensional subalgebras, and the whole group, act on the same sixteen 
 
 **The definition.** The principal copy is the image of $\operatorname{Sym}^{3}$ of the defining two-dimensional module, so its matrices are the spin-$\tfrac32$ matrices on $\mathbb{C}^4$. In its weight basis the diagonal generator is $\operatorname{diag}(\tfrac32,\tfrac12,-\tfrac12,-\tfrac32)$, and the module is $\mathbb{C}^4=V_{3/2}$, of complex dimension $4=2\cdot\tfrac32+1$.
 
-What it gives on the operator algebra. Acting by conjugation, $X\mapsto gXg^{-1}$, it cuts the sixteen dimensions into four pieces. The Casimir $\sum_i\mathrm{ad}_{J_i}^{2}$ has the spectrum $0$, $2$, $6$, $12$ with multiplicities $1$, $3$, $5$, $7$, that is $j(j+1)$ at $j=0,1,2,3$ in dimensions $2j+1$. The decomposition is $7+5+3+1=16$, and the four summands are $V_3,V_2,V_1,V_0$.
+What it gives on the operator algebra. Acting by conjugation, $X\mapsto gXg^{-1}$, it cuts the sixteen dimensions into four pieces. The Casimir $\sum_{\imath\mathrm{ad}_{J_i}^{2}$ has the spectrum $0$, $2$, $6$, $12$ with multiplicities $1$, $3$, $5$, $7$, that is $j(j+1)$ at $j=0,1,2,3$ in dimensions $2j+1$. The decomposition is $7+5+3+1=16$, and the four summands are $V_3,V_2,V_1,V_0$.
 
 It is a subalgebra of the gauge algebra. The three generators $iJ_x,iJ_y,iJ_z$ are anti-Hermitian and traceless, so the principal copy lies inside $\mathfrak{su}(4)$. This is why the question is sharp: the copy that produces the label $\tfrac32$ is not outside the gauge group, it is a three-dimensional subalgebra of it.
 

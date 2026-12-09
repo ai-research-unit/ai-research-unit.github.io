@@ -258,13 +258,13 @@ For a central fluctuation operator the determinant on one minimal left ideal is 
 | $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | Fluctuation operator on the field's fibre, the algebra |
 | $\delta\tilde{Ξ}$ | Fluctuation about the classical field, $\tilde{Ξ}_{\mathrm{cl}}+\delta\tilde{Ξ}$ |
 | $\det S^{(2)}$, $\mathrm{Tr}\log S^{(2)}$ | Functional determinant; one-loop action |
-| $\det(\kappa e_t)|_{\text{ideal}}=\kappa^{2}$, $\det(\kappa e_t)|_{\mathbb{B}}=\kappa^{4}$ | Central operator's determinant on one ideal and on the field's fibre; the Gaussian power is $\kappa^{-4}$ |
+| $\det(\kappa e_t)\lvert_{\text{ideal}}=\kappa^{2}$, $\det(\kappa e_t)\lvert_{\mathbb{B}}=\kappa^{4}$ | Central operator's determinant on one ideal and on the field's fibre; the Gaussian power is $\kappa^{-4}$ |
 | $(\det W_{\mathrm{kinetic}})^{-1/2}$ | Gaussian normalization |
-| $\zeta_{S^{(2)}}(s)=\mathrm{Tr}(S^{(2)})^{-s}$, $\log\det S^{(2)}=-\left.\frac{d\zeta}{ds}\right|_{s=0}$ | Zeta-function regularization |
+| $\zeta_{S^{(2)}}(s)=\mathrm{Tr}(S^{(2)})^{-s}$, $\log\det S^{(2)}=-\left.\frac{d\zeta}{ds}\right\lvert_{s=0}$ | Zeta-function regularization |
 | $G_{\mathrm{prop}}(r'_t)=\mathrm{Tr}\,\exp(-r'_t S^{(2)})$, $K\sim(4\pi r'_t)^{-d/2}\sum a_n {r'_{t}}^n$ | Heat kernel; Seeley–DeWitt coefficients |
 | $a_{d/2}$ | Coefficient controlling the divergence / conformal anomaly |
 | $\mathcal{F}=\begin{pmatrix}-2\pi\nu_m&\mathcal{F}_R\\ \mathcal{F}_L&-2\pi\nu_m\end{pmatrix}$ | Fermionic fluctuation operator in the chirality basis; $\mathcal{F}_R,\mathcal{F}_L$ are the derivative blocks $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ between the two minimal left ideals, and $-2\pi\nu_m$ the mass on the diagonal |
-| $\det\mathcal{F}=|\det\mathcal{F}|\exp(i\theta_{\mathrm{pha},\mathcal{F}})$ | Complex (chiral) fermion determinant |
+| $\det\mathcal{F}=\lvert\det\mathcal{F}\rvert\exp(i\theta_{\mathrm{pha},\mathcal{F}})$ | Complex (chiral) fermion determinant |
 | $\digamma_{\mathrm{fac}}(\mathcal{F})$ | Eta invariant; spectral asymmetry of the phase |
 
 ## Further Reading

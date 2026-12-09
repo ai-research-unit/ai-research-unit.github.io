@@ -87,7 +87,7 @@ The exponent of $L$ closes as $-1+4=3$, the exponent of $T$ as $-2$, and the exp
 
 | operator | dimension | why | coefficient's dimension |
 | --- | --- | --- | --- |
-| $\sqrt{|g|}$ | $L^{0}$ | a determinant of a dimensionless array | — |
+| $\sqrt{\lvertg\rvert}$ | $L^{0}$ | a determinant of a dimensionless array | — |
 | $R$ | $L^{-2}$ | $\Gamma$ carries $L^{-1}$, so $\partial\Gamma$ and $\Gamma^{2}$ do | $1/16\pi G$, i.e. $ML^{-3}T^{2}$, which is $L^{-2}$ |
 | $\Lambda$ | — | the constant itself | $ML^{-1}T^{-2}$, an energy density |
 | $R\operatorname{tr}\Xi^{2}$ | $L^{-4}$ | $R$ (two derivatives) times $\operatorname{tr}\Xi^{2}$ (two) | $\xi_{1}$, dimensionless |
@@ -194,9 +194,9 @@ and the "constant" is the cosmological term. The two statements are one statemen
 
 | step | flat arena | frame |
 | --- | --- | --- |
-| the density | $\mathcal L$, energy per volume, one real scalar | $\sqrt{|g|}\mathcal L$, weight one, one factor |
-| the integral | $\int_{\Omega}d^{4}r_{\Phi}\mathcal L$ | $\int_{\Omega}d^{4}r_{\Phi}\sqrt{|g|}\mathcal L$ |
-| the dimension | $ML^{3}T^{-2}=1$, fixed twice | the same, and $\sqrt{|g|}$ contributes nothing |
+| the density | $\mathcal L$, energy per volume, one real scalar | $\sqrt{\lvertg\rvert}\mathcal L$, weight one, one factor |
+| the integral | $\int_{\Omega}d^{4}r_{\Phi}\mathcal L$ | $\int_{\Omega}d^{4}r_{\Phi}\sqrt{\lvertg\rvert}\mathcal L$ |
+| the dimension | $ML^{3}T^{-2}=1$, fixed twice | the same, and $\sqrt{\lvertg\rvert}$ contributes nothing |
 | the boundary | fall-off, or kept | compulsory: GHY at $1/8\pi G$, on a three-frame $h_{ab}$ |
 | the zero | a convention | $\Lambda$, measured |
 | the variation | the Euler–Lagrange equation | $\mathcal G_{\imath\jmath}=8\pi G\Theta_{\imath\jmath}$, with the surface term cancelled |

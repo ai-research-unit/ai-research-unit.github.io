@@ -127,7 +127,7 @@ and the last equality holds when the heavy scale is the cutoff, $\Lambda=M$. **E
 
 **The deflationary reading, and its limit.** One may go further and say that a Wilsonian effective theory is a one-parameter family of parametrisations of the same physics, that every point on the trajectory predicts identically, and that asking which point is the fundamental one is asking which coordinate system is true. On that reading "the bare mass is tuned to one part in $10^{32}$" describes a relation between coordinates and says nothing about the world. The reading is coherent, and this article records it as a reading and not as a result, for a reason that is worth stating: it is a statement about correlation functions, and the corpus's objects are states and operators. Nothing in the argument reaches a state. It is also a statement about a family of schemes, and a theory described in one scheme has no such family; in a single scheme every quantity is trivially invariant and the argument has nothing to bite on. **The derivative survives that objection; the deflationary reading does not.**
 
-**What dimensional regularisation did to the number.** The paragraph of §*The Divergence Is a Convention* that says the two schemes describe the same physics is correct, and it does not follow that the tuning is an artefact of the cutoff scheme. In dimensional regularisation there is no threshold to cross and no comparison of a high-scale and a low-scale mass, so the derivative above is never evaluated. The tuning has not been removed; it has been moved into the matching step and left uncomputed. A scheme that never asks the question cannot report the answer, and a calculation that reports no tuning is not evidence that there is none.
+**What dimensional regularisation did to the number.** The paragraph of §*The Divergence Is a Convention; the Sensitivity Is Not* that says the two schemes describe the same physics is correct, and it does not follow that the tuning is an artefact of the cutoff scheme. In dimensional regularisation there is no threshold to cross and no comparison of a high-scale and a low-scale mass, so the derivative above is never evaluated. The tuning has not been removed; it has been moved into the matching step and left uncomputed. A scheme that never asks the question cannot report the answer, and a calculation that reports no tuning is not evidence that there is none.
 
 **What no reading of the number can escape.** If a Wilsonian action is presented as having no quadratic sensitivity, then one of two things is true: the regulator is not unitary, in which case the two-point function must oscillate, or the theory contains fields beyond those written down. There is no third option. This is the sharpest constraint available on any proposal to dissolve the tuning by choosing a better regularisation, and it is worth stating in the form that makes it a dilemma rather than an opinion: **the tuning can be moved, and if it is moved out of the mass it reappears either in the unitarity of the regulator or in the field content.**
 
@@ -266,7 +266,7 @@ If the sum of the coefficients of the quadratic divergences vanishes, the quadra
 The condition is one equation on the measured couplings:
 
 $$
-\sum_i c_i=0 ,
+\sum_{\imath c_i=0 ,
 $$
 
 and from the table above the sum is $2.489$, which is not zero. The condition would be satisfied if the top's contribution were opposite and equal to the rest, which requires

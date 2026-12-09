@@ -26,7 +26,7 @@ The article answers the first three, and the answers are consistent: the algebra
 - The mathematics articles *Biquaternion Rotations and Lorentz Transformations* and *Biquaternion Versors and the Orthogonal Group*, for the representation theory of the algebra and for its spinor and Clifford realizations.
 - The mathematics article *The Biquaternion Group of Invertibles as a Topological Group*, for the topological obstructions.
 - Companion article *The Hopf Fibration and the Biquaternion Bundle*, for the intrinsic $\mathrm{U}(2)$ as a structure group.
-- Companion article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, §*The Unified Rungs*, for the consequence for unification.
+- Companion article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, §*The Unified Rungs: Which $n$ Each Group Needs*, for the consequence for unification.
 
 ## The Algebra's Own Compact Structure
 
@@ -179,7 +179,7 @@ $$
 $$
 of complex dimension $64$. It is a Clifford algebra, hence associative, and its commutator is a genuine Lie bracket; it carries an intrinsic $SU(3)$ as the stabiliser of a maximal totally isotropic subspace, equivalently of an invertible element $e_7$ inside $G_2=\mathrm{Aut}(\mathbb O)$. The strong group here is the algebra's own and not an import, so within this carrier the ceiling does not apply — the carrier is not $\mathbb B$ and the modules are not $\mathbb B$-modules, and the three-dimensional triplet has a home as a minimal left ideal. What it costs is the change of carrier, which is a real cost: $SU(3)$ is *the algebra's own* only after the algebra has been replaced by one of complex dimension $64$. The structural statement below therefore stands as a statement about $\mathbb B$ — the group ceases to be the algebra's own as soon as the carrier changes — with the correction that associativity, at least, need not be the casualty.
 
-**The structural statement.** Within the associative four-dimensional complex algebra, the symmetry group is $\mathrm{U}(2)$ and no more. $SU(3)$ is reachable only by enlarging the carrier, and every enlargement pays in canonicity: the group ceases to be the algebra's own. This is the sense in which the ceiling is a sharp result about the algebra rather than a limitation of effort. It also connects directly to the last article of this group, *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, §*The Unified Rungs*, where the same count is used to determine how far a unification based on the algebra can go.
+**The structural statement.** Within the associative four-dimensional complex algebra, the symmetry group is $\mathrm{U}(2)$ and no more. $SU(3)$ is reachable only by enlarging the carrier, and every enlargement pays in canonicity: the group ceases to be the algebra's own. This is the sense in which the ceiling is a sharp result about the algebra rather than a limitation of effort. It also connects directly to the last article of this group, *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, §*The Unified Rungs: Which $n$ Each Group Needs*, where the same count is used to determine how far a unification based on the algebra can go.
 
 ### The Unified Rungs: Which $n$ Each Group Needs
 

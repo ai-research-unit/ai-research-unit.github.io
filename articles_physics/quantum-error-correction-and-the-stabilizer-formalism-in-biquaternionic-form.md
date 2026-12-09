@@ -154,7 +154,7 @@ where the syndrome bit $s_{g}$ is $0$ if the error commutes with the generator $
 
 ## The Five-Qubit Perfect Code
 
-### The code
+### The Code (Five-Qubit)
 
 The smallest code that corrects an arbitrary single-qubit error is the five-qubit code, with stabilizer generators
 
@@ -172,7 +172,7 @@ $$
 = \frac{1}{16}\sum_{\tilde U\in S}\tilde U .
 $$
 
-### Verification
+### Verification (Five-Qubit)
 
 The following were verified by explicit computation with the $32\times32$ matrices.
 

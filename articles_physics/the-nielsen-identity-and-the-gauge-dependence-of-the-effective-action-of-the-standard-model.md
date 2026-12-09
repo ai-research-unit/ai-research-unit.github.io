@@ -89,7 +89,7 @@ the first term by the identity and the second by stationarity. The value is inva
 
 $$
 \frac{\partial V_{1}}{\partial\zeta}
-=\sum_{i\in\{\xi,c,W_{L}\}} n_{i}\,\frac{\partial m_{i}^{2}}{\partial\zeta}\,\frac{m_{i}^{2}}{32\pi^{2}}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-1\Bigr),
+=\sum_{\imath\in\{\xi,c,W_{L}\}} n_{i}\,\frac{\partial m_{i}^{2}}{\partial\zeta}\,\frac{m_{i}^{2}}{32\pi^{2}}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-1\Bigr),
 \qquad
 \frac{\partial m_{\xi}^{2}}{\partial\zeta}=\frac{\partial m_{c}^{2}}{\partial\zeta}=M^{2},
 $$

@@ -212,7 +212,7 @@ One operation, three objects. Each of the three results is the transform of the 
 
 | the set | its indicator | the transform | the number |
 |---|---|---|---|
-| the shell $\nu_t^{\prime}=\kappa$ | $\delta\bigl(\nu_t^{\prime}(\vec\nu_\Phi)-\kappa\bigr)$ | the weight $1/\bigl|\partial \nu_t^{\prime}/\partial\vec\nu_\Phi\bigr|$ | a density of labels per unit energy |
+| the shell $\nu_t^{\prime}=\kappa$ | $\delta\bigl(\nu_t^{\prime}(\vec\nu_\Phi)-\kappa\bigr)$ | the weight $1/\bigl\lvert\partial \nu_t^{\prime}/\partial\vec\nu_\Phi\bigr\rvert$ | a density of labels per unit energy |
 | a ball of radius $R$ | the indicator of the ball | a function of exponential type $R$ | the reach of the state |
 | a band $[-B,B]$ | the multiplier's symbol | $\sin(Bx)/(\pi x)$ | the range of the projection |
 
@@ -291,7 +291,7 @@ The count is the level set plus the weight, and that is where the two arms meet.
 | $\sigma_{\mathrm{s}}$ | the affine symbol, $\nu_{\mathrm{s}}-\nu_{\Phi}^{2}/(2\nu_m)$ |
 | $\nu_{\mathrm{s}}$ | the energy above rest, $\nu_t^{\prime}-\nu_m$ |
 | $\rho(\kappa)$ | the weight on the shell, the density of labels per unit energy |
-| $\bigl|\partial \nu_t^{\prime}/\partial\vec\nu_\Phi\bigr|$ | the modulus of the derivative of the dispersion in wave-number space |
+| $\bigl\lvert\partial \nu_t^{\prime}/\partial\vec\nu_\Phi\bigr\rvert$ | the modulus of the derivative of the dispersion in wave-number space |
 | $R$ | the radius of a support, equal to the exponential type of the transform |
 | $b$ | the imaginary wave number $i\zeta=ib$ at which the type is estimated |
 | $\chi$ | the symbol of a multiplier, whose idempotence is $P^{2}=P$ |

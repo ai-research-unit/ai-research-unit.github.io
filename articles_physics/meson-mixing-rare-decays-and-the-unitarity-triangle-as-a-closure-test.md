@@ -88,7 +88,7 @@ One sentence on the rotor, and it is a negative one. The closure test is a state
 The amplitude. $M_{12}$ for a neutral meson comes from a box with two $W$ bosons and two internal quarks:
 
 $$
-M_{12}\propto\sum_{i,j}V_{id}V^{*}_{is}V_{jd}V^{*}_{js}\,
+M_{12}\propto\sum_{\imath,j}V_{id}V^{*}_{is}V_{jd}V^{*}_{js}\,
 S\!\left(\frac{m_i^2}{m_W^2},\frac{m_j^2}{m_W^2}\right),
 $$
 
@@ -97,7 +97,7 @@ with $S$ the Inami–Lim function, which grows like $m^2/m_W^2$ for a heavy inte
 **GIM, stated as an identity.** Expand $S$ in the degenerate limit. The leading term is a constant, and its coefficient is
 
 $$
-\sum_{i,j}V_{id}V^{*}_{is}V_{jd}V^{*}_{js}
+\sum_{\imath,j}V_{id}V^{*}_{is}V_{jd}V^{*}_{js}
 =\left(VV^{\dagger}\right)_{ds}\left(VV^{\dagger}\right)_{ds}=0
 \quad\text{for }d\neq s .
 $$
@@ -105,7 +105,7 @@ $$
 So the constant cancels exactly, whatever the masses are, and the first surviving term is proportional to the mass splitting:
 
 $$
-M_{12}\propto\sum_{i,j}V_{id}V^{*}_{is}V_{jd}V^{*}_{js}\,
+M_{12}\propto\sum_{\imath,j}V_{id}V^{*}_{is}V_{jd}V^{*}_{js}\,
 \frac{m_i^2-m_j^2}{m_W^2}\times(\text{logarithm}) .
 $$
 

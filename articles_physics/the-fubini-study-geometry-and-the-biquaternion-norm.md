@@ -368,8 +368,8 @@ The interior of the ball carries the standard Bures metric, whose boundary restr
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace, $\mathrm{span}_\mathbb{R}\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$ |
 | $\mathbb{B}_{\Phi}$ | Anti-Hermitian subspace, $\mathrm{span}_\mathbb{R}\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$ |
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
-| $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | State, $|\vec s_{\Psi}|\leq1$ |
-| $\tilde\Pi_{\mathrm{id}}(\vec{u})=\tfrac12(e_t+i\vec{u})$ | Pure state (idempotent), $|\vec{u}|=1$ |
+| $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | State, $\lvert\vec s_{\Psi}\rvert\leq1$ |
+| $\tilde\Pi_{\mathrm{id}}(\vec{u})=\tfrac12(e_t+i\vec{u})$ | Pure state (idempotent), $\lvert\vec{u}\rvert=1$ |
 | $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$ | State module, $\cong\mathbb{C}^2$ |
 | $\tilde{Ξ}$, $\lvert\tilde{Ξ}\rangle_{*}$ | Spinor in the state module |
 | $2\langle\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}\rangle_{*}$ | Transition probability of two pure states |
@@ -379,7 +379,7 @@ The interior of the ball carries the standard Bures metric, whose boundary restr
 | $J(v)=\vec{u}\times v$ | Complex structure on the boundary |
 | $\omega=\tfrac14\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$ | Symplectic (Kähler) form |
 | $w=\tan(\theta/2)\exp(i\theta_{\mathrm{azm}})$ | Stereographic (affine) coordinate |
-| $K=\log(1+|w|^2)$ | Kähler potential; $ds^2=g_{w\bar{w}}\,dw\,d\bar{w}$, $g_{w\bar{w}}=1/(1+|w|^2)^2$ |
+| $K=\log(1+\lvertw\rvert^2)$ | Kähler potential; $ds^2=g_{w\bar{w}}\,dw\,d\bar{w}$, $g_{w\bar{w}}=1/(1+\lvertw\rvert^2)^2$ |
 | $D=\sin(\theta/2)$ | Trace distance of two pure states |
 | $ds^2_{\mathrm{Bures}}$ | Bures metric of the ball (standard import) |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

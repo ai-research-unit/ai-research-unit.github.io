@@ -171,7 +171,7 @@ $$
 S_E[\xi] = \int d^4r_E\;\tfrac12\Big(\partial_{\imath}\xi\,\partial_{\imath}\xi + 4\pi^{2}\nu_m^{2}\xi^2\Big)
 = \tfrac12\int d^4r_E\;\xi\big(-\Box_\Phi + 4\pi^{2}\nu_m^{2}\big)\xi ,
 $$
-with $\Box_\Phi$ the Euclidean Laplacian, and in wave-number space the kinetic operator is $4\pi^{2}\nu_{\mathrm{eu}}^{2}+4\pi^{2}\nu_m^{2}$. In the biquaternion framework the field is scalar-valued for the example and the kinetic operator is the central $-\Box_\Phi+4\pi^{2}\nu_m^{2}$ continued to the Euclidean case, with $\Box_\Phi=\sum_{\imath}\partial^2/\partial R_{\imath}^2$; the wave biquaternion $\tilde P_{\Phi}=i(E)e_t+\vec p$ has biquaternion norm $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, which becomes $4\pi^{2}\nu_{\mathrm{eu}}^{2}$ after the Wick rotation, so that the Euclidean kinetic operator reads $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+4\pi^{2}\nu_m^{2}=4\pi^{2}\big(\nu_{\mathrm{eu}}^{2}+\nu_m^{2}\big)$ on a mode. The mass enters only through the wave number $\nu_m=m$; the corpus keeps $h$ explicit, so no $m^{2}$ stands beside a wave number.
+with $\Box_\Phi$ the Euclidean Laplacian, and in wave-number space the kinetic operator is $4\pi^{2}\nu_{\mathrm{eu}}^{2}+4\pi^{2}\nu_m^{2}$. In the biquaternion framework the field is scalar-valued for the example and the kinetic operator is the central $-\Box_\Phi+4\pi^{2}\nu_m^{2}$ continued to the Euclidean case, with $\Box_\Phi=\sum_{\imath}\partial^2/\partial R_{\imath}^2$; the wave biquaternion $\tilde P_{\Phi}=i(E)e_t+\vec p_\Phi$ has biquaternion norm $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, which becomes $4\pi^{2}\nu_{\mathrm{eu}}^{2}$ after the Wick rotation, so that the Euclidean kinetic operator reads $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+4\pi^{2}\nu_m^{2}=4\pi^{2}\big(\nu_{\mathrm{eu}}^{2}+\nu_m^{2}\big)$ on a mode. The mass enters only through the wave number $\nu_m=m$; the corpus keeps $h$ explicit, so no $m^{2}$ stands beside a wave number.
 
 **The Gaussian result.** The free generating functional is
 $$
@@ -298,7 +298,7 @@ The **measure**, the **space of field configurations**, and the **interaction** 
 | $\mathrm{Sc}(\tilde{Q})=Q_t$ (complex scalar part) | Scalar extraction; the scalar part converts a biquaternion into a number |
 | $\langle\tilde{Q},\tilde{Q}_1\rangle_{\mathbb{R}}=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Q}^{*}\tilde{Q}_1)$ | Real bilinear form of the action, twice the real part of the Hermitian form; sector-orthogonal |
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\sum_{\imath}\partial^2/\partial R_{\imath}^2$ | d'Alembertian, series convention |
-| $\tilde P_{\Phi}=i(E)e_t+\vec p$, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ | Wave biquaternion; Euclidean $4\pi^{2}\nu_{\mathrm{eu}}^2$ |
+| $\tilde P_{\Phi}=i(E)e_t+\vec p_\Phi$, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ | Wave biquaternion; Euclidean $4\pi^{2}\nu_{\mathrm{eu}}^2$ |
 | $S[\tilde{Ξ}]=\tfrac12\int d^4r\,\langle\tilde{Ξ},W_{\mathrm{kinetic}}\tilde{Ξ}\rangle_{\mathbb{R}}=\int d^4r\,\mathrm{Sc}(\tilde{Ξ}^{*}W_{\mathrm{kinetic}}\tilde{Ξ})$ | Quadratic biquaternion action; $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$ |
 | $A_{\mathrm{cph}}$ | The matrix of the quadratic form in a real basis; for the field, $W_{\mathrm{kinetic}}$ on the eight real components |
 | $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde{Ξ}\,\exp\big(-\tfrac12\langle\tilde{Ξ},W_{\mathrm{kinetic}}\tilde{Ξ}\rangle_{\mathbb{R}}+\langle\tilde J_{\Phi},\tilde{Ξ}\rangle_{\mathbb{R}}\big)$ | Functional integral with source |

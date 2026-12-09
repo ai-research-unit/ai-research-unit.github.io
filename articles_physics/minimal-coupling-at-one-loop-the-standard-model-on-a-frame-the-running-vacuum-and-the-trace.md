@@ -91,7 +91,7 @@ at which point the electroweak symmetry is restored by the curvature alone. For 
 **The one-loop potential.** With the spectrum at $v(R)$ and the $a_{2}$ terms local,
 
 $$
-V_{1}(h;R)=\frac{1}{64\pi^{2}}\sum_{i}n_{i}\,m_{i}^{4}(h,R)\left(\ln\frac{m_{i}^{2}(h,R)}{\mu^{2}}-c_{i}\right)
+V_{1}(h;R)=\frac{1}{64\pi^{2}}\sum_{\imath}n_{i}\,m_{i}^{4}(h,R)\left(\ln\frac{m_{i}^{2}(h,R)}{\mu^{2}}-c_{i}\right)
 +\frac{1}{(4\pi)^{2}}\left(\text{local curvature terms}\right),
 $$
 
@@ -163,7 +163,7 @@ The last row is the phase distinction read at one loop, and it sharpens the pare
 **What the determinant gives instead.** With the quartic divergence absorbed by $\Lambda$ and the quadratic one by $1/G$ — the same two absorptions the primordial article records — the finite remainder is
 
 $$
-\rho_{\Lambda}^{(1)}=\frac{1}{64\pi^{2}}\sum_{i}n_{i}\,E_{i}^{4}\left(\ln\frac{E_{i}^{2}}{\mu^{2}}-c_{i}\right),
+\rho_{\Lambda}^{(1)}=\frac{1}{64\pi^{2}}\sum_{\imath}n_{i}\,E_{i}^{4}\left(\ln\frac{E_{i}^{2}}{\mu^{2}}-c_{i}\right),
 $$
 
 with $E_{i}=m_{i}$ the rest energy of field $i$, the same number as its mass. Every factor inside the bracket and every power of the prefactor is then an energy, which is what the display needs.

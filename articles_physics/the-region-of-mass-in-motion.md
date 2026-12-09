@@ -48,7 +48,7 @@ The first row owns everything structural. The region is a particularisation of t
 
 ## The Results in Brief
 
-### The Region
+### The Region, in Brief
 
 The region is the complement of the union of two cones.
 
@@ -64,7 +64,7 @@ A hundred random draws with complex normal coefficients gave a hundred elements 
 
 The identity is not in the region. $e_t$ has $B^{2}=0$, so it lies on the spectral wall. **The region contains no subgroup, because every subgroup contains the identity.** It is a symmetric subset of the group of invertibles and not a subgroup.
 
-### The Spectrum and the Two Terms
+### The Spectrum and the Two Terms, in Brief
 
 The characteristic polynomial is squarefree on the region.
 
@@ -92,7 +92,7 @@ $$
 
 So the two invariants are the two elementary symmetric functions of the pair: the product and minus a quarter of the squared difference. Both terms $\eta_{\pm} e_\pm$ are null, because $N(e_\pm)=0$, and neither is zero.
 
-### The Eigenbasis
+### The Eigenbasis, in Brief
 
 Every element of the region carries a Peirce basis in which its own left multiplication is diagonal. With a fixed square root $B$ of $B^{2}$,
 
@@ -124,7 +124,7 @@ so the matrix of left multiplication is $\operatorname{diag}(\eta_{+},\eta_{+},\
 
 The basis depends on the element. Its root $\vec{Ζ}$ is built from $\vec Q$, and the corners and the ideals move with it. The pair of nilpotents is unique up to the reciprocal rescaling $\vec\Pi_{\mathrm{nil},+}\mapsto\mu\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-}$, and a normalisation removes that freedom.
 
-### The Two Spinor Spaces
+### The Two Spinor Spaces, in Brief
 
 The two minimal left ideals are the two spinor spaces, and each carries both eigenvalues.
 
@@ -172,14 +172,14 @@ $$
 
 **So the region is inverse-closed and not product-closed, and it is not a subgroup.**
 
-### The Material Face
+### The Material Face, in Brief
 
 On the material sector the chart is a four-momentum.
 
 $$
-\tilde P_\Phi=iEe_t+\vec p,\qquad
-N=-E^{2}+\lvert\vec p\rvert^{2},\qquad
-B^{2}=\lvert\vec p\rvert^{2}.
+\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
+N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
+B^{2}=\lvert\vec p_\Phi\rvert^{2}.
 $$
 
 The material part of the region is $\{\vec r\neq0,\ \lvert\vec r\rvert\neq\lvert q'_t\rvert\}$ in the coordinates $\tilde Q=iq'_te_t+\vec r$, and the spectrum is
@@ -590,8 +590,8 @@ The region is symmetric and not a subgroup. It is closed under inversion, it exc
 The material sector is the chart in which the region reads as kinematics. With
 
 $$
-\tilde P_\Phi=iEe_t+\vec p,\qquad
-E\in\mathbb{R},\quad\vec p\in\mathbb{R}^{3},
+\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
+E\in\mathbb{R},\quad\vec p_\Phi\in\mathbb{R}^{3},
 $$
 
 the two invariants are
@@ -979,7 +979,7 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 | $\vec\Pi_{\mathrm{nil},\pm}$ | the two corner nilpotents, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ |
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, the spinor spaces |
 | $\mathsf M_2^{Q}$ | the matrix of an element in the eigenbasis |
-| $\tilde P_\Phi=iEe_t+\vec p$ | a material four-momentum |
+| $\tilde P_\Phi=iEe_t+\vec p_\Phi$ | a material four-momentum |
 | $\theta_{\mathrm{rpd}}$ | the rapidity, $\cosh\theta_{\mathrm{rpd}}=E/(m)$ |
 | $\theta_{\mathrm{rest}}$ | the rapidity that carries the momentum to rest |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$, $\varrho=\lvert N\rvert^{1/2}$ | the modulus of the polar word |

@@ -71,7 +71,7 @@ $$
 \tilde A_\Phi=A_te_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath},
 $$
 
-acting from the left. The sign pair is the minimal coupling's: $\tilde A_{\Phi,2}=\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ with $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ and $\vartheta_{\mathrm{cph}}=2\piϙ\Gamma$, so that the two shifts cancel in the covariant derivative of the field. The pair is derived in [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html) from the localization of the central phase and is not re-derived here; what is new below is its action on a carrier that is a four-vector rather than a pair of spinors.
+acting from the left. The sign pair is the minimal coupling's: $\tilde A_{\Phi,2}=\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ with $\digamma_{\mathrm{cph}}=\exp(i\theta_{\mathrm{cph}})$ and $\theta_{\mathrm{cph}}=2\piϙ\Gamma$, so that the two shifts cancel in the covariant derivative of the field. The pair is derived in [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html) from the localization of the central phase and is not re-derived here; what is new below is its action on a carrier that is a four-vector rather than a pair of spinors.
 
 The connection is central per component in the abelian case. With $A_{\imath}$ scalar coefficients that commute with the units and with one another, the covariant derivative separates:
 
@@ -112,7 +112,7 @@ $$
 \qquad
 \tilde A_{\Phi,2}=\tilde A_\Phi-\tilde\nabla_\Phi\Gamma,
 \qquad
-\digamma_{\mathrm{cph}}=\exp\bigl(i\vartheta_{\mathrm{cph}}\bigr),
+\digamma_{\mathrm{cph}}=\exp\bigl(i\theta_{\mathrm{cph}}\bigr),
 \qquad
 \Gamma\ \text{real},
 $$
@@ -191,7 +191,7 @@ What the extra term is. It is the antisymmetrised product of the connection with
 
 The Bianchi identity is not available in the same form. For a neutral field strength the antisymmetric part of the gradient of the field strength vanishes identically, because partial derivatives commute. With the connection the corresponding statement carries the curvature, and this article does not need it: the Proca equation is first order in $\tilde F$ and does not use a Bianchi identity. The identity itself, and why it is the Jacobi identity in this algebra, is [Connection Curvature and the Bianchi Identity in Biquaternionic Form](connection-curvature-and-the-bianchi-identity-in-biquaternionic-form.html)'s.
 
-What the free article's $\tilde F$ was. It was the same expression with the connection set to zero, and in that limit the extra term vanishes and the two terms of the display collapse. The free field strength is the $\vartheta_{\mathrm{cph}}=0$ slice of the coupled one, exactly as the free field is the real slice of the coupled one.
+What the free article's $\tilde F$ was. It was the same expression with the connection set to zero, and in that limit the extra term vanishes and the two terms of the display collapse. The free field strength is the $\theta_{\mathrm{cph}}=0$ slice of the coupled one, exactly as the free field is the real slice of the coupled one.
 
 ## The Lorenz Condition and Its Source
 
@@ -234,7 +234,7 @@ What the free article's constraint was. The free condition $\mathrm{Sc}((\tilde\
 
 ## A Constant Background
 
-The symbol. For a plane wave $\tilde A=\tilde A_0\exp(-i\vartheta)$ in a constant connection, every derivative is a multiplication and the equation becomes an algebraic system:
+The symbol. For a plane wave $\tilde A=\tilde A_0\exp(-i\theta)$ in a constant connection, every derivative is a multiplication and the equation becomes an algebraic system:
 
 $$
 \bigl(2\pi i\tilde\Upsilon_\Phi+\tilde C\bigr)\,\mathrm{Vect}\bigl((2\pi i\tilde\Upsilon_\Phi^{\natural}+\tilde C^{\natural})\tilde A_0\bigr)=4\pi^{2}\nu_m^2\tilde A_0,
@@ -260,7 +260,7 @@ What a constant potential is. It has zero curvature, so it is pure representativ
 
 ## The Current
 
-The phase symmetry exists now. The free article's §*No Second Current* argues that $\tilde A_\Phi\mapsto e^{i\alpha}\tilde A_\Phi$ leaves the material sector, since $i$ times an anti-Hermitian element is Hermitian. On the complex carrier the rotation is a symmetry of the equation: the mass term is invariant, the field strength is covariant with $\digamma_{\mathrm{cph}}$ constant, and the derivative is untouched.
+The phase symmetry exists now. The free article's §*The Noether Currents: No Second Current* argues that $\tilde A_\Phi\mapsto e^{i\alpha}\tilde A_\Phi$ leaves the material sector, since $i$ times an anti-Hermitian element is Hermitian. On the complex carrier the rotation is a symmetry of the equation: the mass term is invariant, the field strength is covariant with $\digamma_{\mathrm{cph}}$ constant, and the derivative is untouched.
 
 The Noether current.
 
@@ -339,7 +339,7 @@ The equation is standard. The algebra's contribution is the closure argument, th
 | $\tilde\Upsilon_\Phi$ | Wavevector biquaternion |
 | $\nu_m=m$ | Mass wave number |
 | $ϙ$ | Charge; a parameter of the framework |
-| $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$, $\vartheta_{\mathrm{cph}}=2\pi ϙ\Gamma$ | Central phase; $\Gamma$ real |
+| $\digamma_{\mathrm{cph}}=\exp(i\theta_{\mathrm{cph}})$, $\theta_{\mathrm{cph}}=2\pi ϙ\Gamma$ | Central phase; $\Gamma$ real |
 | $j_{\imath}=\mathrm{Sc}(\tilde A^{*}i\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde A)$ | The charge current |
 
 ## Verification

@@ -203,7 +203,7 @@ $$
 
 which is the matrix *The Yukawa Sector* diagonalises, and which gives $m_\ell=3m_q$ within a copy. A reader who takes "only the trace part contributes" literally gets $\operatorname{tr}D=0$ and therefore massless fermions, which is the one reading of this section that the arithmetic forbids.
 
-What a quartet would have given. Nothing: $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$, and neither term contains a $\bar{\mathbf4}$, so the product $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has no singlet. The table in §*The Scalar Content* is the whole argument, and it is the reason the matrix reading is the model's.
+What a quartet would have given. Nothing: $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$, and neither term contains a $\bar{\mathbf4}$, so the product $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has no singlet. The table in *The Scalar Content* is the whole argument, and it is the reason the matrix reading is the model's.
 
 What the one number adds. $y$ multiplies the contraction and nothing else, so the Yukawa does not mix the four lines and the sector's whole content is the modulus $|y|$. One number, and the diagonal entries $(-3v,+v,+v,+v)$ multiplying it, which is the arithmetic of the mass relation and belongs to the article that computes it.
 
@@ -415,5 +415,5 @@ Six things are deliberately absent: a mass for the fifteen, the potential's coef
 - [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html). The census that counts the sixteen and refuses the potential this article writes.
 - [The Fermion–Connection Vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The block rule that §*The Display* recovers from the algebra.
 - [The Restructuring of the Primordial Model and the Mass of the Six Leptoquarks](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The other sign of $\mu_{\Xi}$, where the potential's minimum moves off the origin.
-- [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html). The dimension bound that makes §*The Ceiling* a statement about the algebra.
+- [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html). The dimension bound that makes §*The Ceiling: Transcription and Not Derivation* a statement about the algebra.
 - [The Lagrangian and the Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html). The same construction for three lines, transcribed as this one is, with the $R$ ratio and the group factors that the primordial block has no analogue of.
