@@ -489,7 +489,7 @@ A target is taken from a sense that already has one. Where no sense exists, the 
 
 ### The rules applied
 
-**One row per file, 177 rows, twelve rules, 1 772 sites.** The rows are the decisions; the rules are what they reduce to. A bucket is not a rule: buckets A, B and H all end in `\xi`, and the same file can carry two buckets in two rows.
+**1 772 sites in 156 files, 177 rows, thirteen rules.** A row is a file-and-rule pair, so the rows outnumber the files: 136 files needed one rule, 19 needed two, one needed three, and 136 + 38 + 3 = 177. The rows are the decisions; the rules are what they reduce to. A bucket is not a rule: buckets A, B and H all end in `\xi`, and the same file can carry two buckets in two rows. **The 1 772 and the 156 are the corpus measurement; the 177 is bookkeeping, and confusing the two is the error this paragraph exists to prevent.**
 
 | rule | target | sites | files |
 |---|---|---:|---:|
@@ -508,6 +508,8 @@ A target is taken from a sense that already has one. Where no sense exists, the 
 | `varphi2pot` | `\omicron_{\mathrm{pot}}` — the electrostatic potential | 1 | 1 |
 
 **The pass is closed on 2026-12-08, and the scanner prints `glyph 0 sites in 0 files`.** The rows were applied as one table rather than six sweeps, because every row is a decision about an object and the objects do not group by glyph.
+
+**Three sites came back, from outside this pass.** *The Complete Lagrangian Density of the Standard Model* and *The Complete Action of the Standard Model* were rewritten in the working tree by another draft — 346 added lines — and the rewrite carried the old `\bar\psi_f`, `(D_{\mu}\psi_f)` and `\sum_{i}` back. The same three tokens were repaired again and the scanner reads zero. This is the reason the close condition is a re-run and not a commit: a file rewritten after the batch is not covered by the batch, and only the scanner says so.
 
 **What moved and what did not.** `\Phi` 19 923 → 19 923, `\Psi` 10 130 → 10 130, `\Xi` 9 968 → 9 979, the glyph `Ξ` 7 041 → 7 695. The eleven added `\Xi` are the trace part of the field in *The Only Ratio the Phase Owns*, eleven sites that became `\Xi_{\mathrm{scl}}`; the 654 added glyphs are the Dirac target. The frozen check is what proves the negative: a rule that removes one `\Phi`, `\Psi`, `\Xi` or `Ξ` is refused before the write, and no rule fired.
 

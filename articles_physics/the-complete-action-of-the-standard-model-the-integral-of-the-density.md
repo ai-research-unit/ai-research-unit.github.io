@@ -343,7 +343,7 @@ $S_{\mathrm{SM}}$ is the leading term of an effective action and not the whole o
 
 $$
 S_{\mathrm{SMEFT}}=\int d^{4}r_{\Phi}\left[\mathcal L_{\mathrm{SM}}^{(4)}
-+\sum_{d\ge5}\sum_{i}\frac{C_i}{\Lambda^{d-4}}\,\mathcal O_i^{(d)}\right].
++\sum_{d\ge5}\sum_{\imath}\frac{C_i}{\Lambda^{d-4}}\,\mathcal O_i^{(d)}\right].
 $$
 
 The tower leaves the dimension of the action alone. An operator $\mathcal O_i^{(d)}$ has mass dimension $d$; its coefficient $C_i/\Lambda^{d-4}$ has dimension $4-d$; the product carries four powers in the grading, like every term of $\mathcal L_{\mathrm{SM}}^{(4)}$. So every term inside the bracket is a density of the same dimension and the integral of each has the dimension of $h$. The tower changes the value of $S$, not its dimension. That is why the dimension of the action cannot be used to fix the cutoff: the cutoff is a scale inside a coefficient, and the coefficient is chosen to make the term dimension four.
