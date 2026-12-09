@@ -15,13 +15,13 @@ This article varies that action and reads the fluid equations off the variations
 
 That is the difference the two routes make at this rung, and it is a difference in status and not in content.
 
-What the coupling does not do. It does not touch the scale's gradient energy, so Madelung's quantum potential is unchanged. It does not touch the four vanishing momenta, so the constraint structure is unchanged. It does not touch the cross term between the rotor's rate and the boost axis, so the frame's canonical structure is unchanged. The polar companion states all three, and this article reads each of them as a statement about the fluid.
+What the coupling does not do. It does not touch the scale's gradient energy, so Madelung's quantum potential is unchanged. It does not touch the single vanishing momentum, so the constraint structure is unchanged. And it enters the potential and the flow and nothing else, so the pair keeps its form. The polar companion states each of these, and this article reads each of them as a statement about the fluid.
 
 **Position in the block.** This is the variational companion of the equation-first *The Charged Schrödinger Fluid* and the coupled member of the pair whose free member is [Schrödinger Fluid Equations from the Polar Action](schrodinger-fluid-equations-from-the-polar-action.html). Its action is the polar companion's and its word is the free article's.
 
 ## Conventions
 
-The conventions are the free polar companion's, restated for the coupled article. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ central; $^{*}$ Hermitian and $^{\natural}$ quaternionic conjugation; $\mathrm{Sc}$ the coefficient of $e_t$; the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$. The word is $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with the free ranges, and $\rho_{\mathrm{num}}=\varrho^{2}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$.
+The conventions are the free polar companion's, restated for the coupled article. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ central; $^{*}$ Hermitian and $^{\natural}$ quaternionic conjugation; $\mathrm{Sc}$ the coefficient of $e_t$; the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$. The word is $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$, the free field's, with $\rho=\varrho^{2}$ the density; the proper and charge densities coincide.
 
 The connection. $\tilde A_\Phi=i\omicron_{\mathrm{pot}}e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling is $ϙ$ with $q=-ϙ$, and the covariant derivative is
 
@@ -42,9 +42,9 @@ The two settings. In the **constant setting** the connection's coefficients are 
 The action. The polar companion's functional is
 
 $$
-S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)
--\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\tilde\Xi\bigr)^{*}\bigl(D_{\imath}\tilde\Xi\bigr)
-+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Bigr],
+S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\Xi^{*}\partial_{t'}\Xi-(\partial_{t'}\Xi^{*})\Xi\bigr)
+-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\Xi\bigr)^{*}\bigl(D_{\imath}\Xi\bigr)
++ϙ\omicron_{\mathrm{pot}}\,\Xi^{*}\Xi\Bigr],
 $$
 
 and the connection enters in two places, both of them covariant derivatives or algebraic.
@@ -52,20 +52,20 @@ and the connection enters in two places, both of them covariant derivatives or a
 The bracket, and the one place the connection can go. Because the word is invertible,
 
 $$
-\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+2\pi i\,ϙA_{\imath},
+\mathcal A_{\mathrm{gco},\imath}=\Xi^{-1}D_{\imath}\Xi=\mathcal A_{\imath}+2\pi i\,ϙA_{\imath},
 $$
 
-and the addition is a **central imaginary number**. The bracket decomposes into a real scalar, a central imaginary, a Hermitian part and a real vector, and a central imaginary addition has one place to go. It joins the phase rate and it reaches neither the scale, nor the boost, nor the rotor. The polar companion's sentence is that the connection is a shift and not a factor, and here it is the statement that fixes everything below.
+and the addition is a **central imaginary number**. The bracket is one complex number, and a central imaginary addition has one place to go: it joins the phase gradient and reaches neither the scale nor the amplitude. The polar companion's sentence is that the connection is a shift and not a factor, and here it is the statement that fixes everything below.
 
-The consequence for the metric. The kinetic term is $\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco},\imath}(\mathcal A_{\mathrm{gco},\imath})^{*})$ summed over the slots with the metric signs. The weight $\tilde\Xi^{*}\tilde\Xi=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ is built from the frame and the scale, and the connection is central, so the shift cannot change the weight and cannot change the metric. What it changes is one term linear in $A$ and one quadratic. The quadratic term is what makes the action invariant, and it is the term a presentation writing the interaction as "current times potential" does not display.
+The consequence for the metric. The kinetic term is $\mathrm{Sc}(\Xi^{*}\Xi\,\mathcal A_{\mathrm{gco},\imath}(\mathcal A_{\mathrm{gco},\imath})^{*})$ summed over the slots with the metric signs. The weight $\Xi^{\star}\Xi=\varrho^{2}$ is the density, and the connection is central, so the shift cannot change the weight and cannot change the metric. What it changes is one term linear in $A$ and one quadratic. The quadratic term is what makes the action invariant, and it is the term a presentation writing the interaction as "current times potential" does not display.
 
 The constant setting's closed form. When the coefficients are constants the whole coupling is one substitution in the potential,
 
 $$
-V_{\mathrm{gco}}=(h_t-q\omicron_{\mathrm{pot}})\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,\bigl((\vec h_\Psi-q\vec A)\cdot\vec u_{\mathrm b}\bigr),
+V_{\mathrm{gco}}=V+q\,\omicron_{\mathrm{pot}}=V-\varkappa\,\omicron_{\mathrm{pot}},
 $$
 
-and every other term of the Lagrangian is the free one letter for letter. The phase coefficient $-\frac{1}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ is untouched, the cross term $\frac{1}{4\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}(\vec\Omega\cdot\vec u_{\mathrm b})$ is untouched, and the four vanishing momenta stay vanishing.
+the potential energy of the charge in the scalar potential entering with the sign the action's $+\varkappa\omicron_{\mathrm{pot}}\Xi^{\star}\Xi$ term gives it. Every other term of the Lagrangian is the free one letter for letter: the phase coefficient $-\frac{1}{2\pi}\varrho^{2}$ is untouched, and the one vanishing momentum stays vanishing.
 
 ## The Variation: The Phase Equation Is the Covariant Continuity
 
@@ -76,12 +76,12 @@ D_{t'}\frac{\partial\mathcal L}{\partial(D_{t'}\theta_{\mathrm{pha}})}
 +\sum_{\imath}D_{\imath}\frac{\partial\mathcal L}{\partial(D_{\imath}\theta_{\mathrm{pha}})}=0 .
 $$
 
-On the central class the coefficients are $-\rho_{\mathrm{num}}$ and $-\rho_{\mathrm{num}}\vec\pi/m$, and the equation is
+The coefficients are $-\rho$ and $-\rho\vec\pi/m$, and the equation is
 
 $$
-\partial_{t'}\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec v\bigr)=0,
+\partial_{t'}\rho+\vec\nabla_\Phi\cdot\bigl(\rho\vec v\bigr)=0,
 \qquad
-\vec v=\frac{\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A}{m}=\frac{\vec\pi}{m},
+\vec v=\frac{\vec\nabla_\Phi S-q\vec A}{m}=\frac{\vec\pi}{m},
 $$
 
 which is the charged fluid's continuity equation. The form is the free one and the velocity is the mechanical one.
@@ -99,24 +99,24 @@ Three statements, and each is a warrant.
 Varying $\varrho$ gives the covariant Hamilton–Jacobi equation, and the article's sharpest statement is about what does **not** change.
 
 $$
-\mathcal E+\frac{\vec\pi^{2}}{2m}+V+Q=0,
+\partial_{t'}S+\frac{\vec\pi^{2}}{2m}+V+q\,\omicron_{\mathrm{pot}}+Q=0,
 \qquad
 Q=-\frac{1}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho},
 $$
 
-with $\mathcal E$ and $\vec\pi$ the mechanical energy and momentum and $V$ the potential. $Q$ is Madelung's, letter for letter.
+with $\vec\pi=\vec\nabla_\Phi S-q\vec A$ the mechanical momentum and $V$ the potential. For a stationary state $S=-Et+\dots$ the line reads $\mathcal E=\vec\pi^{2}/2m+V+Q$ with $\mathcal E=E-q\omicron_{\mathrm{pot}}$ the mechanical energy. $Q$ is Madelung's, letter for letter.
 
-Why the quantum potential is charge-blind. The gradient energy is $\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)$, and on the central class its $\varrho$-dependent part is $\frac{1}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}$ with no $A$ in it. The covariant derivative acts on the phase and on the scale separately, and the connection is central, so it cannot enter the scale's term. The quantum potential is the variation of a term the connection never sees.
+Why the quantum potential is charge-blind. The gradient energy is $\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(D_{\imath}\Xi)^{*}(D_{\imath}\Xi)$, and its $\varrho$-dependent part is $\frac{1}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}$ with no $A$ in it. The covariant derivative acts on the phase and on the scale separately, and the connection is central, so it cannot enter the scale's term. The quantum potential is the variation of a term the connection never sees.
 
 **The objection.** A reader will object that a covariant derivative acting on $\varrho e^{i\theta}$ produces a term in $\varrho\vec A$ and therefore a coupling of the connection to the density. That is correct and it is the quadratic term of the action, not the gradient energy's $\varrho$-curvature. The two are different objects: the first is a term in $\varrho^{2}\lvert A\rvert^{2}$ and $\varrho^{2}\vec A\cdot\vec\nabla\theta$, which are the interaction; the second is $\lvert\vec\nabla\varrho\rvert^{2}$, which is the quantum potential's source. The connection reaches the first and not the second, and the quantum potential is the second.
 
 What the coupling does to the guidance. It shifts the velocity. The guidance equation says the flow is the mechanical momentum over the mass, and the mechanical momentum is the canonical one minus $q\vec A$. So the coupling bends the flow and leaves the quantum force alone. The fluid article states this as "the quantum force stays charge-blind", and the action route states it as the type of the addition.
 
-## The Frame's Equations: Unchanged, and the Vorticity Reads the Connection
+## The Pair Is Unchanged, and the Vorticity Reads the Connection
 
-**The frame is untouched.** The four vanishing momenta are the free article's four, because the phase coefficient they are read from is untouched. The frame's equations therefore have the free form with $V$ replaced by $V_{\mathrm{gco}}$.
+**The pair is untouched.** The one vanishing momentum is the free article's, because the phase coefficient it is read from is untouched. The two equations therefore have the free form with $V$ replaced by $V_{\mathrm{gco}}$, and there is no frame equation to carry.
 
-The vorticity, and this is the article's one genuinely new derivation. The velocity is a shifted gradient, $\vec v=\vec\nabla_\Phi S_{\tilde\Xi}/m-q\vec A/m$. Taking the curl,
+The vorticity, and this is the article's one genuinely new derivation. The velocity is a shifted gradient, $\vec v=\vec\nabla_\Phi S/m-q\vec A/m$. Taking the curl,
 
 $$
 \vec\nabla_\Phi\times\vec v=-\frac{q}{m}\vec\nabla_\Phi\times\vec A=\frac{\varkappa}{m}\vec B,
@@ -153,12 +153,12 @@ which is **Faraday's law and contains no velocity**. The Helmholtz vorticity equ
 **Around a loop linking a nodal line**, with $\digamma_{\mathrm{flx}}=\oint\vec A\cdot\mathrm d\vec l=\int_\Sigma\vec B\cdot\mathrm d\vec S$,
 
 $$
-\oint\vec v\cdot\mathrm d\vec l=\frac{h\,n+\varkappa\,\digamma_{\mathrm{flx}}}{m}.
+\oint\vec v\cdot\mathrm d\vec l=\frac{n+\varkappa\,\digamma_{\mathrm{flx}}}{m}.
 $$
 
-**The derivation is one line and needs nothing else**: $\vec v=(\vec\nabla_\Phi S-q\vec A)/m$; the phase is single valued on the field so its gradient integrates to $hn$; the potential integrates to the flux. With $\varkappa=-q$ this is $(hn-q\digamma_{\mathrm{flx}})/m$.
+**The derivation is one line and needs nothing else**: $\vec v=(\vec\nabla_\Phi S-q\vec A)/m$; the phase is single valued on the field and $S$ is defined modulo $1$, so its gradient integrates to the winding number $n$; the potential integrates to the flux. With $\varkappa=-q$ this is $(n-q\digamma_{\mathrm{flx}})/m$.
 
-**The logical content is an asymmetry.** The **canonical** circulation is quantised **always** — it is $hn$, whatever the field does. The **kinetic** circulation is a multiple of $h/m$ **only where the flux vanishes on a spanning surface**, and otherwise it takes the flux's value and is a multiple of nothing. So **the flux shifts the circulation and does not quantise it**, and the common statement that "circulation in a magnetic field is quantised" is true only of the canonical object or of a flux that happens to be an integer multiple of the unit.
+**The logical content is an asymmetry.** The **canonical** circulation is quantised **always**: it is the integer $n$, whatever the field does. The **kinetic** circulation is a multiple of $1/m$ **only where the flux vanishes on a spanning surface**, and otherwise it takes the flux's value and is a multiple of nothing. So **the flux shifts the circulation and does not quantise it**, and the common statement that "circulation in a magnetic field is quantised" is true only of the canonical object or of a flux that happens to be an integer multiple of the unit.
 
 **What the argument does not require.** Not a weak connection, not a slow flow, not a field-free region, and not a condensate. **The single-particle fluid's circulation is quantised for the same reason a superfluid's is**, and the reason is the single-valuedness of one phase — which is a statement about the field's topology and not about its dynamics.
 
@@ -182,39 +182,37 @@ $$
 
 ## The Constraints and the Redundant Direction
 
-**The constraints survive.** Four momenta vanish identically, the Hessian is degenerate in four directions, and the four frame equations are constraints rather than evolutions. The coupling changes none of the count, because the phase coefficient it would have to change is not changed.
+**The constraint survives.** One momentum vanishes identically, $p_{\varrho}=\partial\mathcal L/\partial\dot\varrho=0$, the Hessian is degenerate in one direction, and the scale's equation is a constraint rather than an evolution. The coupling changes none of the count, because the phase coefficient it would have to change is not changed.
 
-A fifth direction appears, and it is the phase. The local transformation translates $\theta_{\mathrm{pha}}$ and leaves the other seven parameters alone, so the coupled chart has a direction along which field and connection together are unchanged. The free chart has no such direction: all eight parameters are physical.
+A second direction appears, and it is the phase. The local transformation translates $\theta_{\mathrm{pha}}$ and leaves the scale alone, so the coupled chart has a direction along which field and connection together are unchanged. The free chart has no such direction: its two parameters are both physical.
 
-The two statements are one. The momentum conjugate to the redundant direction is $-\frac{1}{2\pi}\rho_{\mathrm{chg}}$, and the charge is the source the connection's own equation needs. So the redundant direction of the chart is the charge, and the Noether current of the phase shift is the current that sources the field. The action route displays this in one line; the equation route needs the equation and its conjugate.
+The two statements are one. The momentum conjugate to the redundant direction is $-\frac{1}{2\pi}\rho$, and the charge is the source the connection's own equation needs. So the redundant direction of the chart is the charge, and the Noether current of the phase shift is the current that sources the field. The action route displays this in one line; the equation route needs the equation and its conjugate.
 
-**The count, honestly.** The free system has four constraints and no redundancy. The coupled system has four constraints and one redundancy. The difference is one, and it is the phase, and the phase is where the connection sits.
+**The count, honestly.** The free system has one constraint and no redundancy. The coupled system has one constraint and one redundancy. The difference is one, and it is the phase, and the phase is where the connection sits.
 
 ## The Noether Currents: Charge, Energy and No Spin
 
-The phase shift gives the charge current, and it is the current continuity conserves, $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde\pi/m$ on the central class. It is conserved by the phase's equation, which is the statement that continuity and charge conservation are one equation and not two.
+The phase shift gives the charge current, and it is the current continuity conserves, $\vec j=\rho\vec\pi/m$. It is conserved by the phase's equation, which is the statement that continuity and charge conservation are one equation and not two.
 
 Translation gives the stress. The coupling changes it in two ways: the mechanical momentum replaces the canonical one in the dust term, and the quadratic term in $A$ contributes. The polar companion's remark that the quadratic term is what makes the action invariant is also the remark that it is what makes the stress gauge-invariant.
 
-There is no spin current. The rotor's momentum vanishes, as in the free case, and the coupling does not change a momentum that is zero. The charged Schrödinger fluid is a charged fluid without spin, and the action says so by the vanishing of one derivative.
+There is no spin current, and the reason is not a vanishing momentum but an absent coordinate: the field is a scalar, so no bilinear of it carries a direction and there is no spin density for the action to conserve. The charged Schrödinger fluid is a charged fluid without spin, and the reason is the field and not the coupling.
 
 ## What the Alternative Route Adds and What It Relabels
 
 **Adds.** The status of the vorticity identity as an identity of the chart rather than a consequence of the equation. The exact statement that the quantum potential is charge-blind because the connection is central, which the equation route states as an observation about a formula and the action route states as a statement about a term. The location of the interaction in the quadratic term. And the identification of the chart's redundant direction with the charge.
 
-**Does not add.** No new equation. The four fluid equations — continuity, guidance, vorticity and the frame's transport — are the fluid article's, and the polar companion's closure argument is repeated with covariant letters. The free article's open item, the explicit frame gradients in the operator setting, remains open here for the same reason.
+**Does not add.** No new equation. The two fluid equations, continuity and guidance, are the fluid article's with covariant letters, and the vorticity identity is a third statement about the velocity's definition rather than a third equation. The free article's open item, the connection's back-reaction, is the one below.
 
 **Relabels.** The phrase "the vorticity is the magnetic field". On the equation route it is a theorem about solutions. On the action route it is a statement about the velocity's definition, and the theorem about solutions is its corollary.
 
 ## Open Questions
 
-The frame's gradients under coupling. Whether the operator-setting gradient terms in the frame's angles acquire a connection term of their own is not settled here. The type argument says they cannot, because the connection is central, and a computation would confirm it.
-
 **The connection's back-reaction.** The connection is external throughout. Whether the functional's variation with respect to $\tilde A_\Phi$ reproduces the Maxwell equation with the phase current as source is the polar companion's question, and the answer would close the loop between the two Noether currents.
 
 ## Summary
 
-The coupled polar action of the Schrödinger field varies into the charged fluid's equations. The connection is a central imaginary addition to the bracket, so it joins the phase and reaches nothing else: continuity survives with the mechanical momentum as the velocity, the quantum potential keeps Madelung's form, and the four vanishing momenta stay vanishing. The vorticity identity is obtained without the equation, because the velocity is a shifted gradient and the curl of a gradient is zero. The coupling adds one thing the free chart does not have, a redundant direction, and the direction is the phase, whose conjugate momentum is the charge. Nothing in the fluid's equations changes except the velocity, and that is the exact content of the polar companion's sentence that the connection is a shift and not a factor.
+The coupled polar action of the Schrödinger field varies into the charged fluid's equations. The connection is a central imaginary addition to the bracket, so it joins the phase and reaches nothing else: continuity survives with the mechanical momentum as the velocity, the quantum potential keeps Madelung's form, and the single vanishing momentum stays vanishing. The vorticity identity is obtained without the equation, because the velocity is a shifted gradient and the curl of a gradient is zero. The coupling adds one thing the free chart does not have, a redundant direction, and the direction is the phase, whose conjugate momentum is the charge. Nothing in the fluid's equations changes except the velocity, and that is the exact content of the polar companion's sentence that the connection is a shift and not a factor.
 
 ## Summary of Notation
 
@@ -224,7 +222,7 @@ The coupled polar action of the Schrödinger field varies into the charged fluid
 | $ϙ$, $q=-ϙ$ | coupling; $q$ the electric charge of the older convention |
 | $D_{\imath}$, $D_{t'}$ | covariant derivatives |
 | $\vec\pi=\vec p-q\vec A$ | mechanical momentum; the velocity is $\vec\pi/m$ |
-| $\mathcal A_{\mathrm{gco},\imath}$ | $\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+2\pi iϙA_{\imath}$ |
+| $\mathcal A_{\mathrm{gco},\imath}$ | $\Xi^{-1}D_{\imath}\Xi=\mathcal A_{\imath}+2\pi iϙA_{\imath}$ |
 | $V_{\mathrm{gco}}$ | shifted potential |
 | $\varkappa=-q$ | coupling in the fluid's letters |
 | $\vec\omega=\vec\nabla_\Phi\times\vec v$ | vorticity; equals $\varkappa\vec B/m$ identically |

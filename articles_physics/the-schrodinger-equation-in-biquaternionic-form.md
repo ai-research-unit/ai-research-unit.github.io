@@ -110,7 +110,7 @@ $$
 
 with $\vec u=\vec w/\lvert\vec w\rvert$. That object is a unit element of the algebra and it is $*$-unitary, and it is not a scalar: it has a vector part as soon as $\vec w\neq0$, and its action on a central field produces a non-central field. It solves the element-valued equation with a non-central Hermitian operator, which is the equation of a two-component system.
 
-**Stated with the two roles separated.** The rotor is the statement that a field carrying a vector part can be turned; the phase is the statement that a scalar field can be multiplied by a number. The Schrödinger equation of a spin-zero field has the second and not the first, and the article that reads the rotors, *The Schrödinger Equation in Biquaternionic Polar Variables*, reads them on a field that carries a vector part by construction and says so.
+**Stated with the two roles separated.** The rotor is the statement that a field carrying a vector part can be turned; the phase is the statement that a scalar field can be multiplied by a number. The Schrödinger equation of a spin-zero field has the second and not the first, and *The Schrödinger Equation in Biquaternionic Polar Variables* reads this field in amplitude and phase, with two factors and no rotor, for the same reason.
 
 **A check that costs one multiplication.** With the operator $\vec e_x$ and the field $\Xi=\Xi_t e_t$, the product is $\Xi_t\vec e_x$, a pure vector, so no central field is an eigenvector and the constant-coefficient equation has no nonzero scalar solution when the operator has a vector part. The element-valued solution exists; the scalar one does not; and the two statements are about different fields.
 

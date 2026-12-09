@@ -5,9 +5,9 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. With $h=1$ the energy is a frequency and $\hbar=1/(2\pi)$.
 
-**Claim.** Substituting the polar form $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ of one complex number into $i\,\partial_{r'_t}\Xi=\hat\epsilon\,\Xi$ turns the equation into two real brackets equated to the conjugated operator, and in the constant setting the propagator is a pure phase whose rate is the energy. The field has one amplitude, one phase, one rate, and an exact Madelung pair follows from the same substitution with nothing dropped.
+**Claim.** Substituting the polar form $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ of one complex number into $i\,\partial_{r'_t}\Xi=\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi$ turns the equation into two real brackets equated to the conjugated operator, and in the constant setting the propagator is a pure phase whose rate is the energy. The field has one amplitude, one phase, one rate, and an exact Madelung pair follows from the same substitution with nothing dropped.
 
-**Symbols:** $\varrho>0$ the amplitude; $\theta_{\mathrm{pha}}$ the phase; $S=\theta_{\mathrm{pha}}/(2\pi)$ the action variable; $\hat\epsilon$ the real operator, $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ in the operator setting and $2\pi E$ in the constant setting; $E$ the energy, a real constant; $V$ the real potential; $m$ the mass; $Q$ the quantum potential; $\vec j$ the current; $\nu_m$ the mass frequency.
+**Symbols:** $\varrho>0$ the amplitude; $\theta_{\mathrm{pha}}$ the phase; $S=\theta_{\mathrm{pha}}/(2\pi)$ the action variable; $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ the real operator in the operator setting and $2\pi E$ in the constant setting; $E$ the energy, a real constant; $V$ the real potential; $m$ the mass; $Q$ the quantum potential; $\vec j$ the current; $\nu_m$ the mass frequency.
 
 ## The Load-Bearing Ideas
 
@@ -16,14 +16,14 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 Differentiating the form once gives $\partial_{r'_t}\Xi=\Xi\left(\partial_{r'_t}\ln\varrho+i\,\partial_{r'_t}\theta_{\mathrm{pha}}\right)$, so the equation becomes
 
 $$
-i\left(\partial_{r'_t}\ln\varrho+i\,\partial_{r'_t}\theta_{\mathrm{pha}}\right)=\Xi^{-1}\hat\epsilon\,\Xi ,
+i\left(\partial_{r'_t}\ln\varrho+i\,\partial_{r'_t}\theta_{\mathrm{pha}}\right)=\Xi^{-1}\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi ,
 $$
 
 and the right-hand side is real because the operator is real. **One bracket is real and one is imaginary**: the first fixes the rate of the amplitude and the second the rate of the phase. The element-valued writing had four brackets, and the two it had besides these were a boost connection and a rotor connection, which a field with no vector part does not carry. There is no third bracket because there is nothing else in the field.
 
 ### 2. The propagator is one phase and one rate
 
-**For a constant operator $\hat\epsilon=2\pi E$ the solution is a phase and nothing else.**
+**For the constant operator $2\pi E$ the solution is a phase and nothing else.**
 
 $$
 \Xi(t')=e^{-i2\pi E t'}\,\Xi(0),\qquad \varrho(t')=\varrho(0),\qquad \theta_{\mathrm{pha}}(t')=\theta_{\mathrm{pha}}(0)-2\pi E t'.

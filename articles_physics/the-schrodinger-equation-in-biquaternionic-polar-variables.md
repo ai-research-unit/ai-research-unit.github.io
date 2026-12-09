@@ -72,10 +72,10 @@ $$
 \partial_{r'_t}\Xi=\Xi\left(\partial_{r'_t}\ln\varrho+i\,\partial_{r'_t}\theta_{\mathrm{pha}}\right),
 $$
 
-so the equation $i\,\partial_{r'_t}\Xi=\hat\epsilon\,\Xi$, with $\hat\epsilon$ the real operator of the display, becomes
+so the equation of the display, whose parenthesis is the real operator, becomes
 
 $$
-i\left(\partial_{r'_t}\ln\varrho+i\,\partial_{r'_t}\theta_{\mathrm{pha}}\right)=\Xi^{-1}\,\hat\epsilon\,\Xi ,
+i\left(\partial_{r'_t}\ln\varrho+i\,\partial_{r'_t}\theta_{\mathrm{pha}}\right)=\Xi^{-1}\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi ,
 $$
 
 and the right-hand side is real, because the operator is real and $\Xi^{-1}=\Xi^{\star}/\lvert\Xi\rvert^{2}$ is a central element of the same field's algebra. **Two brackets, a real scale term and a central imaginary phase term, and no third**: the element-valued writing had four, and the two it had besides these were the connections of a boost and of a rotor, which a scalar field does not carry.
@@ -84,7 +84,7 @@ and the right-hand side is real, because the operator is real and $\Xi^{-1}=\Xi^
 
 ### The propagator is a pure phase
 
-**For a constant operator the solution is a phase and nothing else.** With $\hat\epsilon=2\pi E$ a fixed real number,
+**For a constant operator the solution is a phase and nothing else.** With the operator the fixed real number $2\pi E$,
 
 $$
 \Xi(t')=e^{-i2\pi E t'}\,\Xi(0),
