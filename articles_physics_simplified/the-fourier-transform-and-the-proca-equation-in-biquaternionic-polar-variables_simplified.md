@@ -19,7 +19,7 @@ The scalar part multiplies every amplitude direction by the same number — what
 
 Measured on the same wave number $2\pi\nu_t^{\prime}=1.2$, with $2\pi\nu_m=0.7$ and $2\pi E=0.5$: for Proca, $|\sigma(-K)-\sigma(K)|=0.00\times10^0$; for Klein–Gordon, $0.00\times10^0$; for Dirac, $|\sigma(-K)+\sigma(K)|=4\pi\nu_m=1.400000$; for the Schrödinger symbol, $|\sigma(-\omega)+\sigma(\omega)|=4\pi E=1.000000$.
 
-So the Proca and Klein–Gordon symbols are even, the Dirac symbol odd, the Schrödinger symbol neither — quadratic, quadratic, linear and affine in $k$ respectively. An even symbol is invariant under $k\mapsto-k$, and a phase bracket is precisely a quantity that changes sign under that reflection, so an even symbol has no room for one. This is why the Dirac chart carries a phase and the Proca chart does not, and the reason is not the spin but the order of the operator: first order admits a central imaginary coefficient, second order does not.
+So the Proca and Klein–Gordon symbols are even and carry no constant, while the Dirac and Schrödinger symbols are affine — an odd linear part plus an even constant that differs only in its letter. An even symbol is invariant under $k\mapsto-k$, and an odd part is what a phase bracket needs. An even symbol is invariant under $k\mapsto-k$, and a phase bracket is precisely a quantity that changes sign under that reflection, so an even symbol has no room for one. This is why the Dirac chart carries a phase and the Proca chart does not, and the reason is not the spin but the order of the operator: first order admits a central imaginary coefficient, second order does not.
 
 ### 3. The branch is not a spectral property
 
