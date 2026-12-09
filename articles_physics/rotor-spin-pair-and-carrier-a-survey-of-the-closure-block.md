@@ -236,6 +236,8 @@ A carrier is a module and a field takes values in a subspace. The passage from o
 | spinor space | $4$ | a bispinor space | $8$ | containing both members of the Peirce pair |
 | vector part | $3$ | material sector $\mathbb{B}_\Phi$ | $4$ | being the whole eigenspace of the conjugation |
 
+**The $8$ in the third row is the algebra itself, and the row is a statement about a set.** A bispinor space contains both members of the pair and adds nothing to them, so as a set it is $\mathbb{B}$: a field valued in it is a general element, $\tilde\Xi\in\mathbb{B}$, four complex coefficients and eight real, with no constraint beyond the equation it satisfies. The closure column therefore ends at the algebra's own dimension, and the two rows of $4$ above and below it are proper subspaces. What the third rule adds is a pairing and not a size, which is why the entry that reads the pair speaks of a splitting where the other rows speak of a subspace.
+
 ### The First Repair: Invariance
 
 The failure. No real subspace of $\mathbb{B}$ of dimension two is invariant under the whole rotation group. The plane is invariant under the rotations about its axis and under no others: the transverse axis is an element whose left multiplication carries $\tilde\Pi_{\mathrm{id},+}(\vec u)$ out of $\Sigma(\vec u)$.
