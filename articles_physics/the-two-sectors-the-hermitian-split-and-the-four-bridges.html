@@ -118,9 +118,9 @@ $$</p>
 <h3 id="the-two-eigenspaces">The Two Eigenspaces</h3>
 <p>Every biquaternion decomposes uniquely into a Hermitian and an anti-Hermitian part:</p>
 <p>$$
-\tilde Q=\tilde H_\Psi+\tilde R_\Phi,\qquad
-\tilde H_\Psi=\tfrac12(\tilde Q+\tilde Q^{*})\in\mathbb{B}_{\Psi},\qquad
-\tilde R_\Phi=\tfrac12(\tilde Q-\tilde Q^{*})\in\mathbb{B}_{\Phi} .
+\tilde Q=\tilde Q_\Psi+\tilde Q_\Phi,\qquad
+\tilde Q_\Psi=\tfrac12(\tilde Q+\tilde Q^{*})\in\mathbb{B}_{\Psi},\qquad
+\tilde Q_\Phi=\tfrac12(\tilde Q-\tilde Q^{*})\in\mathbb{B}_{\Phi} .
 $$</p>
 <p>With $\tilde Q=z_0e_t+z_1\vec e_x+z_2\vec e_y+z_3\vec e_z$, the condition $\tilde Q^{*}=\tilde Q$ reads $z_0=\bar z_0$ and $z_{\imath}=-\bar z_{\imath}$: a real scalar and three imaginary vector coefficients. The informational sector therefore has the real basis $\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$, and the material sector, with the opposite signs, has $\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$. Each is four-real-dimensional.</p>
 <p>Two properties of the split are used throughout.</p>
@@ -156,7 +156,7 @@ $$</p>
 \boxed{\;\tilde Q^{\natural}\tilde Q=\langle\tilde Q\rangle_{\natural}e_t,\qquad
 \langle\tilde Q\rangle_{\natural}=\sum_{\imath}Q_{\imath}^{2}\;}.
 $$</p>
-<p>For a material element $\tilde R=\tilde R_\Phi=i r'_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ the value is</p>
+<p>For the material coordinate $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ the value is</p>
 <p>$$
 \langle\tilde R_\Phi\rangle_{\natural}=-{r'_{t}}^2+r_x^2+r_y^2+r_z^2,
 $$</p>
@@ -293,12 +293,12 @@ $$</p>
 <td>The biquaternion norm</td>
 </tr>
 <tr>
-<td>$\tilde R=\tilde R_\Phi=i r'_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$</td>
-<td>A material element, the anti-Hermitian part</td>
+<td>$\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$</td>
+<td>The material coordinate, an anti-Hermitian element</td>
 </tr>
 <tr>
-<td>$\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$</td>
-<td>An informational element, the Hermitian part</td>
+<td>$\tilde Q_\Psi=q_t\,e_t+i\vec Q_\Psi$</td>
+<td>An observable, a general Hermitian element; the Hamiltonian $\tilde H_\Psi$ is the same object when it generates the evolution</td>
 </tr>
 <tr>
 <td>$\operatorname{Sc}$</td>
