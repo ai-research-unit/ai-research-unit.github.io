@@ -79,10 +79,10 @@
 <p>$$
 i\,\partial_{r'_t}\Xi=\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi,\qquad \Delta_\Phi=\sum_{k\in\{x,y,z\}}\partial^2_{r_k},
 $$</p>
-<p>and gives the flow in the constant setting as the phase $\exp(-2\pi i h_t r'_t)$. This article takes the transform of that equation and reads what the transform returns: one number in place of one differential operator.</p>
-<p><strong>The replacement is exact and it costs nothing.</strong> Differentiation in $t'$ becomes multiplication by $-i\omega$, so the operator $i\partial_{t'}-h_t$ becomes the number $2\pi f_{\mathrm{frq}}-h_t$, where $f_{\mathrm{frq}}=\omega/(2\pi)$ is the frequency counted in units of $\hbar^{-1}$. <strong>That number is the symbol</strong>, and every statement below is a statement about it.</p>
+<p>and gives the flow in the constant setting as the phase $\exp(-2\pi i E r'_t)$. This article takes the transform of that equation and reads what the transform returns: one number in place of one differential operator.</p>
+<p><strong>The replacement is exact and it costs nothing.</strong> Differentiation in $t'$ becomes multiplication by $-i\omega$, so the operator $i\partial_{t'}-2\pi E$ becomes the number $2\pi\left(f_{\mathrm{frq}}-E\right)$, where $f_{\mathrm{frq}}=\omega/(2\pi)$ is the frequency counted in units of $\hbar^{-1}$. <strong>That number is the symbol</strong>, and every statement below is a statement about it.</p>
 <p><strong>What the transform does not do here is what it did in the element-valued writing, and the difference is the whole point of the migration.</strong> There, the symbol was an element of $\mathbb{B}$ acting by left multiplication on a four-dimensional complex space, and its determinant was a perfect square whose multiplicity counted the carrier's dimension. Here the carrier is the centre, the symbol is a complex number, and there is no array, no determinant and no square. <strong>The square was the dimension of a carrier this equation does not have</strong>, and recording its absence is more informative than reproducing it.</p>
-<p><strong>The three findings that survive, and each is one line.</strong> The zero set is real, and the reason is that the operator is real. The zero set is a point and not a surface, because the equation is first order in time. And the frequency symmetry is a reflection about $h_t$ and not about zero, which is the absence of the antiparticle read on the symbol.</p>
+<p><strong>The three findings that survive, and each is one line.</strong> The zero set is real, and the reason is that the operator is real. The zero set is a point and not a surface, because the equation is first order in time. And the frequency symmetry is a reflection about $E$ and not about zero, which is the absence of the antiparticle read on the symbol.</p>
 <p><strong>The companions are cited and not repeated.</strong> The polar companion reads the same symbol in the amplitude and the phase; <em>The Lagrangian and the Schrödinger Equation in Momentum Space</em> asks what the action's quadratic form becomes at fixed frequency. This article is the free element-form case.</p>
 <h2 id="conventions">Conventions</h2>
 <p><strong>The algebra and its units are those of <em>Algebra and Element Conventions</em>, the gradient and the symbol rule those of <em>Operator and Calculus Conventions</em>, the two forms those of <em>Norm and Pairing Conventions</em>, the invertibles and the material time those of <em>Physics Units and Common Elements Conventions</em>.</strong></p>
@@ -97,26 +97,26 @@ i\,\partial_{t'}\longmapsto \omega,
 \Delta_\Phi\longmapsto-4\pi^{2}\lvert\vec\nu_\Phi\rvert^{2}.
 $$</p>
 <p><strong>The frequency is counted in units of $\hbar^{-1}$.</strong> Write $f_{\mathrm{frq}}=\omega/(2\pi)$, so that $i\partial_{t'}\mapsto 2\pi f_{\mathrm{frq}}$ and $f_{\mathrm{frq}}$ has the dimension of an energy in the corpus's units, as the parent's $2\pi E$ does.</p>
-<p><strong>The constant setting is the licence.</strong> The operator is a constant real number $h_t$. A symbol exists only for constant coefficients: in the operator setting the transform replaces the symbol by a convolution, and §<em>Limits</em> states that boundary.</p>
+<p><strong>The constant setting is the licence.</strong> The operator is a constant real number $E$. A symbol exists only for constant coefficients: in the operator setting the transform replaces the symbol by a convolution, and §<em>Limits</em> states that boundary.</p>
 <h2 id="the-symbol-of-the-transform">The Symbol of the Transform</h2>
-<p><strong>The transform of the equation.</strong> Write $\Xi_{\mathrm{fop}}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\Xi(t')$. The transform of $i\partial_{t'}\Xi=h_t\Xi$ is</p>
+<p><strong>The transform of the equation.</strong> Write $\Xi_{\mathrm{fop}}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\Xi(t')$. The transform of $i\partial_{t'}\Xi=2\pi E\Xi$ is</p>
 <p>$$
-\big(2\pi f_{\mathrm{frq}}-h_t\big)\Xi_{\mathrm{fop}}(\omega)=0,
+2\pi\big(f_{\mathrm{frq}}-E\big)\Xi_{\mathrm{fop}}(\omega)=0,
 $$</p>
-<p>because $i\times(-i\omega)=\omega=2\pi f_{\mathrm{frq}}$ and $h_t$ is constant. <strong>The operator has become a number</strong>, and the number is the symbol. It depends on one real parameter and on nothing else.</p>
+<p>because $i\times(-i\omega)=\omega=2\pi f_{\mathrm{frq}}$ and $E$ is constant. <strong>The operator has become a number</strong>, and the number is the symbol. It depends on one real parameter and on nothing else.</p>
 <p><strong>The zero is the spectrum, and it is a single point.</strong></p>
 <p>$$
-\sigma(\omega)=2\pi f_{\mathrm{frq}}-h_t,
+\sigma(\omega)=2\pi\left(f_{\mathrm{frq}}-E\right),
 \qquad
-\sigma(\omega)=0\iff \omega=2\pi h_t .
+\sigma(\omega)=0\iff \omega=2\pi E .
 $$</p>
-<p><strong>The inverse is the frequency-space propagator.</strong> The parent's flow has the transform $R(\omega)=\sigma(\omega)^{-1}=1/(2\pi f_{\mathrm{frq}}-h_t)$, one simple pole with residue $1$, and the pole's real part is the energy. In frequency space the propagator is one rational function, and the pole is the whole of its content.</p>
-<p><strong>It was a squared determinant and two eigenvalues in the element-valued writing.</strong> There $\sigma$ was a $4\times4$ array, $\det\sigma=((f_{\mathrm{frq}}-h_t)^{2}-\lvert\vec h\rvert^{2})^{2}$, and the double zero was the double degeneracy of each of two eigenvalues. <strong>The doubling is a statement about the carrier's dimension and not about the equation</strong>: a real number has one eigenvalue, the gap $\lvert\vec h\rvert$ is zero because there is no vector part, and the square has nothing to square.</p>
+<p><strong>The inverse is the frequency-space propagator.</strong> The parent's flow has the transform $R(\omega)=\sigma(\omega)^{-1}=1/\bigl(2\pi(f_{\mathrm{frq}}-E)\bigr)$, one simple pole with residue $1$, and the pole's real part is the energy. In frequency space the propagator is one rational function, and the pole is the whole of its content.</p>
+<p><strong>It was a squared determinant and two eigenvalues in the element-valued writing.</strong> There $\sigma$ was a $4\times4$ array, $\det\sigma=((f_{\mathrm{frq}}-E)^{2}-\lvert\vec w\rvert^{2})^{2}$, and the double zero was the double degeneracy of each of two eigenvalues. <strong>The doubling is a statement about the carrier's dimension and not about the equation</strong>: a real number has one eigenvalue, the gap $\lvert\vec w\rvert$ is zero because there is no vector part, and the square has nothing to square.</p>
 <h2 id="the-symbol-is-a-number-and-not-an-element">The Symbol Is a Number and Not an Element</h2>
 <p><strong>The scalar symbol is a number because the field is one complex number.</strong> The equation is one complex equation, so one complex number at frequency $\omega$ describes it, and there are no coefficients for an array to mix.</p>
 <p><strong>Nothing is lost by the change of language, and one thing is gained.</strong> The element-valued article had to argue that diagonalising the array was unavailable for interpretation, because the unitary change of basis was not multiplication by an element. Here the symbol is already diagonal: it is a number, and there is no basis to choose.</p>
-<p><strong>The invariants of the array were a mean and a gap, and the gap is now zero.</strong> The trace fixed the mean $(f_{\mathrm{frq}}-h_t)$ and the determinant fixed $\lvert\vec h\rvert$. The mean survives as the whole of the symbol, and the gap has no counterpart because a real number has none. <strong>That is the sharpest statement of what a scalar field costs: it loses one of the two numbers a Hermitian element can carry.</strong></p>
-<p><strong>The position-space reading is the same statement.</strong> The parent's constant-setting solution is a pure phase running at $-2\pi h_t$: one rate and one number. The frequency-space symbol has one parameter, and the coincidence is not a coincidence.</p>
+<p><strong>The invariants of the array were a mean and a gap, and the gap is now zero.</strong> The trace fixed the mean $(f_{\mathrm{frq}}-E)$ and the determinant fixed $\lvert\vec w\rvert$. The mean survives as the whole of the symbol, and the gap has no counterpart because a real number has none. <strong>That is the sharpest statement of what a scalar field costs: it loses one of the two numbers a Hermitian element can carry.</strong></p>
+<p><strong>The position-space reading is the same statement.</strong> The parent's constant-setting solution is a pure phase running at $-2\pi E$: one rate and one number. The frequency-space symbol has one parameter, and the coincidence is not a coincidence.</p>
 <h2 id="the-zero-set-is-real-because-the-operator-is-real">The Zero Set Is Real Because the Operator Is Real</h2>
 <p><strong>The statement.</strong> Multiplication by a real number is self-adjoint for the pairing $X^{\star}Y$:</p>
 <p>$$
@@ -124,7 +124,7 @@ $$</p>
 $$</p>
 <p>and the middle equality is the reality of $\sigma$ and nothing else.</p>
 <p><strong>The consequence.</strong> A real number has a real eigenvalue. For every real operator the zero is a point of the real axis, and the frequency of a solution is real. <strong>The reality of the spectrum is the reality of the operator, stated as an algebraic fact.</strong></p>
-<p><strong>The check is a two-line substitution.</strong> Put $\Xi=e^{-i\omega t'}$ in the equation with a finite-difference derivative; over ten thousand draws of a real $h_t$ in $[-1,1]$ and of $\omega$, the computed residual divided by $\lvert h_t\rvert$ equalled $\lvert\omega-2\pi h_t\rvert$ to a relative $1\times10^{-9}$, which is the finite-difference error at the step used. <strong>The residual vanishes at $\omega=2\pi h_t$ and grows linearly away from it, so the zero is there and nowhere else.</strong></p>
+<p><strong>The check is a two-line substitution.</strong> Put $\Xi=e^{-i\omega t'}$ in the equation with a finite-difference derivative; over ten thousand draws of a real $E$ in $[-1,1]$ and of $\omega$, the computed residual divided by $\lvert E\rvert$ equalled $\lvert\omega-2\pi E\rvert$ to a relative $1\times10^{-9}$, which is the finite-difference error at the step used. <strong>The residual vanishes at $\omega=2\pi E$ and grows linearly away from it, so the zero is there and nowhere else.</strong></p>
 <p><strong>The parent's theorem is the same theorem.</strong> The parent shows that only $\pm i$ keeps the generator anti-Hermitian for every Hermitian operator, and that a quaternion root fails for operators that do not commute with it. In frequency space the same failure is a loss of reality: the zero leaves the real axis. Both statements are statements about self-adjointness, one about the generator and one about the symbol.</p>
 <p><strong>What centrality does not do.</strong> It does not by itself make the frequency unique: a real number is unique, but the operator setting spreads the frequency over $\vec\nu_\Phi$, $\omega=2\pi(\lvert\vec\nu_\Phi\rvert^{2}/2m+V)$, and there the zero set is a surface in $(\omega,\vec\nu_\Phi)$ again. The constant setting is what flattens it, not the algebra.</p>
 <p><strong>A word about the wrong root.</strong> The parent's counterexample, $Z_{\mathrm{nc}}=\vec e_z$ with a Hamiltonian $i\vec e_x$, is a symbol whose zero is not real. §<em>The Non-Central Roots and the Pencil</em> records what that computation gives, and it is a statement about the element-valued case: with a scalar field the root is forced central before the transform is written.</p>
@@ -132,20 +132,20 @@ $$</p>
 <p><strong>With a scalar field the root is forced central before the transform is written, so this section is a boundary and not a case.</strong> Replace $i$ by $Z_{\mathrm{nc}}$ with $Z_{\mathrm{nc}}^{2}=-e_t$ in the equation and the left side becomes $\frac{1}{2\pi}Z_{\mathrm{nc}}\,\partial_{r'_t}\Xi$. <strong>That product has a vector part</strong>, $Z_{\mathrm{nc}}\Xi=\Xi\,Z_{\mathrm{nc}}$, so the equation is no longer an equation for a complex number: the field would have to carry a vector part for the two sides to be of the same kind. A scalar field and a non-central root are incompatible at the first product, and the incompatibility is stronger than the failure of a requirement.</p>
 <p><strong>What the element-valued computation gives is recorded here as that case's result.</strong> There the symbol was $\sigma_{Z_{\mathrm{nc}}}(\omega)=f_{\mathrm{frq}}(-iZ_{\mathrm{nc}})-H_{\mathrm{nc}}$, a Hermitian pencil, and a Hermitian pencil with an indefinite mass term has complex zeros. For $Z_{\mathrm{nc}}=\vec e_z$ the determinant is</p>
 <p>$$
-\det\sigma_{\vec e_z}(\omega)=\Big(h_t^{2}-\big(f_{\mathrm{frq}}+h_z\big)^{2}-h_\perp^{2}\Big)^{2},
+\det\sigma_{\vec e_z}(\omega)=\Big(E^{2}-\big(f_{\mathrm{frq}}+w_z\big)^{2}-w_\perp^{2}\Big)^{2},
 \qquad
-h_\perp^{2}=h_x^{2}+h_y^{2},
+w_\perp^{2}=w_x^{2}+w_y^{2},
 $$</p>
-<p>with zeros $f_{\mathrm{frq}}=-h_z\pm\sqrt{h_t^{2}-h_\perp^{2}}$, real exactly on the cone $h_t^{2}\ge h_x^{2}+h_y^{2}$. Over one hundred draws the cone condition held in $32$ for $\vec e_z$, $30$ for $\vec e_x$ and $37$ for $(\vec e_x+\vec e_z)/\sqrt2$, and for $\vec e_z$ the cone accounted for the count exactly.</p>
+<p>with zeros $f_{\mathrm{frq}}=-w_z\pm\sqrt{E^{2}-w_\perp^{2}}$, real exactly on the cone $E^{2}\ge w_x^{2}+w_y^{2}$. Over one hundred draws the cone condition held in $32$ for $\vec e_z$, $30$ for $\vec e_x$ and $37$ for $(\vec e_x+\vec e_z)/\sqrt2$, and for $\vec e_z$ the cone accounted for the count exactly.</p>
 <p><strong>So reality was a cone and not a theorem in that case, and here it is a theorem with no content.</strong> For a real operator the zero is real, the cone is the whole line, and there is no root to choose. <strong>The comparison is the migration's sharpest statement: what was a selection problem became a definition.</strong></p>
 <h2 id="the-zero-set-is-one-point">The Zero Set Is One Point</h2>
 <p><strong>A first-order equation has no dispersion surface.</strong> In the constant setting the symbol depends on $\omega$ alone, so its zero set is a single point of the real line and not a hypersurface in $(\omega,\vec\nu_\Phi)$.</p>
 <p><strong>The contrast is with the second-order case.</strong> The Klein–Gordon symbol is $\nu_t'^{2}-\nu_\Phi^{2}-\nu_m^{2}$ with $2\pi\nu_t'=\omega$, and its zero set is a two-sheeted hyperboloid in four variables; the Dirac symbol's determinant is a power of the same quadric. Those equations have a mass shell. This one has one frequency per operator, and the polar companion draws the same conclusion from the absence of a second time derivative.</p>
 <p><strong>What replaces the shell is a definition.</strong> The dispersion relation of a first-order equation defines the frequency rather than constraining the field. Given $\vec\nu_\Phi$, the equation returns $\omega=2\pi(\lvert\vec\nu_\Phi\rvert^{2}/2m+V)$; nothing is required of the initial data beyond the field's value at one time.</p>
 <p><strong>The dimension count says the same.</strong> In the constant setting the symbol is one number multiplying one number: one complex condition on one complex unknown, and there is no condition left over to be a shell.</p>
-<h2 id="the-frequency-symmetry-is-a-reflection-about-math76">The Frequency Symmetry Is a Reflection About $h_t$</h2>
-<p><strong>What the symbol is symmetric in.</strong> $\sigma(2h_t-f_{\mathrm{frq}})=-\sigma(f_{\mathrm{frq}})$, so the zero set is invariant under $\omega\mapsto 4\pi h_t-\omega$ and the symbol is odd about $h_t$ and not about zero.</p>
-<p><strong>The numbers are one line.</strong> With $h_t=0.4$ the zero is at $f_{\mathrm{frq}}=0.4$; at $f_{\mathrm{frq}}=0.6$ the symbol is $0.2$ and at its mirror $f_{\mathrm{frq}}=0.2$ it is $-0.2$. <strong>The modulus is even about $h_t$ and the sign flips</strong>, which is the scalar form of the $70.3$ ratio the element-valued determinant showed between the squares at $\pm1.2$.</p>
+<h2 id="the-frequency-symmetry-is-a-reflection-about-math76">The Frequency Symmetry Is a Reflection About $E$</h2>
+<p><strong>What the symbol is symmetric in.</strong> $\sigma(2E-f_{\mathrm{frq}})=-\sigma(f_{\mathrm{frq}})$, so the zero set is invariant under $\omega\mapsto 4\pi E-\omega$ and the symbol is odd about $E$ and not about zero.</p>
+<p><strong>The numbers are one line.</strong> With $E=0.4$ the zero is at $f_{\mathrm{frq}}=0.4$; at $f_{\mathrm{frq}}=0.6$ the symbol is $0.4\pi$ and at its mirror $f_{\mathrm{frq}}=0.2$ it is $-0.4\pi$. <strong>The modulus is even about $E$ and the sign flips</strong>, which is the scalar form of the $70.3$ ratio the element-valued determinant showed between the squares at $\pm1.2$.</p>
 <p><strong>The second-order equations are even.</strong> The Klein–Gordon and Dirac determinants are functions of $N$, so their zero sets are invariant under $\omega\mapsto-\omega$. That invariance is what makes a negative-frequency mode a solution of the same equation with the same $\lvert p\rvert$, and it is the kinematic half of the antiparticle statement.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -162,8 +162,8 @@ $$</p>
 <td>Schrödinger</td>
 <td>first</td>
 <td>affine</td>
-<td>$\omega\mapsto 4\pi h_t-\omega$</td>
-<td>$4\pi h_t-\omega$</td>
+<td>$\omega\mapsto 4\pi E-\omega$</td>
+<td>$4\pi E-\omega$</td>
 </tr>
 <tr>
 <td>Klein–Gordon</td>
@@ -182,10 +182,10 @@ $$</p>
 </tbody>
 </table></div>
 <p><strong>What the table is not.</strong> It is not a statement that the negative-frequency solutions of the second-order equations are particles. It is a statement about the zero sets, and the interpretation of a negative-frequency mode belongs to the field theory.</p>
-<p><strong>What the table explains.</strong> The Schrödinger equation has no pair creation, and the reason is visible in one line: the mirror image of a solution is a solution of the same equation, but the mirror is $\omega\mapsto 4\pi h_t-\omega$ and it is not the complex conjugate of the frequency. <strong>The equation has no charge-conjugation symmetry because it has no second time derivative to supply one.</strong></p>
-<p><strong>A degenerate case.</strong> When $h_t=0$ the symmetry is $\omega\mapsto-\omega$ and the free equation with a vanishing operator has a symmetric zero set. That is the closest this equation comes to the second-order symmetry, and it is a property of one operator and not of the equation.</p>
+<p><strong>What the table explains.</strong> The Schrödinger equation has no pair creation, and the reason is visible in one line: the mirror image of a solution is a solution of the same equation, but the mirror is $\omega\mapsto 4\pi E-\omega$ and it is not the complex conjugate of the frequency. <strong>The equation has no charge-conjugation symmetry because it has no second time derivative to supply one.</strong></p>
+<p><strong>A degenerate case.</strong> When $E=0$ the symmetry is $\omega\mapsto-\omega$ and the free equation with a vanishing operator has a symmetric zero set. That is the closest this equation comes to the second-order symmetry, and it is a property of one operator and not of the equation.</p>
 <h2 id="the-count-of-poles">The Count of Poles</h2>
-<p><strong>The zero of the symbol is simple, and the residue of the propagator is one.</strong> $\sigma=2\pi f_{\mathrm{frq}}-h_t$ has a simple zero at $f_{\mathrm{frq}}=h_t/(2\pi)$ and no other, so $R=\sigma^{-1}$ has one simple pole with residue $1/(2\pi)$.</p>
+<p><strong>The zero of the symbol is simple, and the residue of the propagator is one.</strong> $\sigma=2\pi\left(f_{\mathrm{frq}}-E\right)$ has a simple zero at $f_{\mathrm{frq}}=E$ and no other, so $R=\sigma^{-1}$ has one simple pole with residue $1/(2\pi)$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -215,18 +215,18 @@ $$</p>
 <h2 id="limits">Limits</h2>
 <p><strong>Constant coefficients are the boundary.</strong> Every display above is a statement about a constant operator, and §<em>The Denial That Survives</em> states the reason.</p>
 <p><strong>The carrier is one-dimensional and the square is gone.</strong> The element-valued article's perfect square was the statement that its array was a tensor product, and it would be a different power on a carrier of another dimension. Here there is no tensor product and no power.</p>
-<p><strong>The reality theorem is trivial and therefore exact.</strong> It says nothing about a complex coefficient: a complex $h_t$ makes the symbol non-self-adjoint and the zero moves off the real axis at $h_t/(2\pi)\in\mathbb{C}$, which is decay or growth and is the subject of the unstable-state companion.</p>
+<p><strong>The reality theorem is trivial and therefore exact.</strong> It says nothing about a complex coefficient: a complex $E$ makes the symbol non-self-adjoint and the zero moves off the real axis at $E\in\mathbb{C}$, which is decay or growth and is the subject of the unstable-state companion.</p>
 <h2 id="open-questions">Open Questions</h2>
 <p><strong>1. The operator setting.</strong> What replaces the single zero when the operator contains $\Delta_\Phi$? In frequency and wave-number space the zero set is the paraboloid $\omega=2\pi(\lvert\vec\nu_\Phi\rvert^{2}/2m+V)$, and whether a potential that is not constant leaves a set with a geometric meaning is not settled here.</p>
-<p><strong>2. The sign of the imaginary part.</strong> For a complex $h_t$ the zero is complex and the sign of its imaginary part decides growth or decay. Which sign a given operator produces is not computed here.</p>
+<p><strong>2. The sign of the imaginary part.</strong> For a complex $E$ the zero is complex and the sign of its imaginary part decides growth or decay. Which sign a given operator produces is not computed here.</p>
 <p><strong>3. The spectral theorem.</strong> The constant setting's spectrum is one point; the operator setting's is a set of real numbers with accumulation points, and the passage from one to the other is the spectral theorem for $L^{2}(\mathbb{R}^{3})$, which this article does not construct.</p>
-<p><strong>4. The second writing.</strong> The symbol uses $i\partial_{t'}-h_t$; the parent's second writing divides by $i$. The two differ by a real factor in the frequency, and no statement here depends on it.</p>
+<p><strong>4. The second writing.</strong> The symbol uses $i\partial_{t'}-2\pi E$; the parent's second writing divides by $i$. The two differ by a real factor in the frequency, and no statement here depends on it.</p>
 <h2 id="summary">Summary</h2>
-<p><strong>The transform.</strong> The transform of the constant-setting equation is one number, $\sigma=2\pi f_{\mathrm{frq}}-h_t$, with $f_{\mathrm{frq}}=\omega/(2\pi)$.</p>
-<p><strong>The zero set.</strong> One simple zero at $\omega=2\pi h_t$, real because the operator is real, and a point rather than a surface because the equation is first order in time.</p>
+<p><strong>The transform.</strong> The transform of the constant-setting equation is one number, $\sigma=2\pi\left(f_{\mathrm{frq}}-E\right)$, with $f_{\mathrm{frq}}=\omega/(2\pi)$.</p>
+<p><strong>The zero set.</strong> One simple zero at $\omega=2\pi E$, real because the operator is real, and a point rather than a surface because the equation is first order in time.</p>
 <p><strong>What the element-valued writing had and this one does not.</strong> A $4\times4$ symbol, a squared determinant, two eigenvalues with double degeneracy, a rank count and a cone of Hamiltonian space. <strong>Every one of those was the carrier's dimension; the scalar equation has a one-dimensional carrier and the numbers go with it.</strong></p>
-<p><strong>The symmetry.</strong> $\omega\mapsto 4\pi h_t-\omega$ leaves the zero set invariant, the symbol is odd about $h_t$ rather than even about zero, and that asymmetry is the absence of the antiparticle read on the symbol.</p>
-<p><strong>The propagator.</strong> $R=(2\pi f_{\mathrm{frq}}-h_t)^{-1}$, one simple pole with residue $1/(2\pi)$.</p>
+<p><strong>The symmetry.</strong> $\omega\mapsto 4\pi E-\omega$ leaves the zero set invariant, the symbol is odd about $E$ rather than even about zero, and that asymmetry is the absence of the antiparticle read on the symbol.</p>
+<p><strong>The propagator.</strong> $R=\bigl(2\pi(f_{\mathrm{frq}}-E)\bigr)^{-1}$, one simple pole with residue $1/(2\pi)$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -237,7 +237,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\sigma(\omega)=2\pi f_{\mathrm{frq}}-h_t$</td>
+<td>$\sigma(\omega)=2\pi\left(f_{\mathrm{frq}}-E\right)$</td>
 <td>The free symbol; a real number</td>
 </tr>
 <tr>
@@ -245,15 +245,19 @@ $$</p>
 <td>The frequency in units of $\hbar^{-1}$</td>
 </tr>
 <tr>
-<td>$h_t$</td>
-<td>The operator in the constant setting; the energy</td>
+<td>$E$</td>
+<td>the energy; the operator in the constant setting is $2\pi E$</td>
+</tr>
+<tr>
+<td>$\vec w$</td>
+<td>a real vector part, used only for the element-valued cone: $E^{2}\ge w_x^{2}+w_y^{2}$</td>
 </tr>
 <tr>
 <td>$R(\omega)=\sigma^{-1}$</td>
 <td>The frequency-space propagator; one simple pole</td>
 </tr>
 <tr>
-<td>$4\pi h_t-\omega$</td>
+<td>$4\pi E-\omega$</td>
 <td>The mirror frequency; the first-order partner of a mode</td>
 </tr>
 <tr>
@@ -261,7 +265,7 @@ $$</p>
 <td>The element-valued pencil, recorded as that case's boundary</td>
 </tr>
 <tr>
-<td>$h_t^{2}\ge h_x^{2}+h_y^{2}$</td>
+<td>$E^{2}\ge w_x^{2}+w_y^{2}$</td>
 <td>The cone of real zeros for $Z_{\mathrm{nc}}=\vec e_z$ in the element-valued case</td>
 </tr>
 </tbody>

@@ -125,7 +125,7 @@ $$</p>
 <p><strong>Why the kinetic term is antisymmetrized.</strong> The symmetric combination $\mathrm{Sc}(\Xi^{\star}\partial\Xi)=\Xi^{\star}\partial\Xi$ is complex. Its real part is a total derivative, $\mathrm{Re}(\Xi^{\star}\partial\Xi)=\tfrac12\partial\lvert\Xi\rvert^{2}$, and its imaginary part is the whole of the kinetic Lagrangian. The antisymmetrization keeps the imaginary part and discards the total derivative, which is the standard device in $\int\bigl[(i\frac{1}{4\pi})(\Xi^{\star}\dot\Xi-\dot\Xi^{\star}\Xi)-\Xi^{\star}\left(-\frac{1}{8\pi^{2}m}\Delta_\Phi+2\pi V\right)\Xi\bigr]$.</p>
 <h3 id="the-two-settings">The Two Settings</h3>
 <p><strong>The two settings are different equations, and the variational principle inherits the distinction.</strong></p>
-<p><strong>The constant setting.</strong> The coupling is a real number $\epsilon$, fixed, and it is the energy. The equation is $i\,\partial_{r'_t}\Xi=2\pi\epsilon\,\Xi$, so the operator is $2\pi\epsilon$ and the $2\pi$ is $\hbar^{-1}$; it is an ordinary differential equation in $r'_t$, the action is an integral over that one variable, and its Euler–Lagrange equation is the equation. The solution is the pure phase $\Xi(r'_t)=\Xi(0)\,e^{-2\pi i\epsilon r'_t}$, and along it the two currents of the next section are conserved. Everything in this article about solutions is about this setting.</p>
+<p><strong>The constant setting.</strong> The coupling is a real number $E$, fixed, and it is the energy. The equation is $i\,\partial_{r'_t}\Xi=2\pi E\,\Xi$, so the operator is $2\pi E$ and the $2\pi$ is $\hbar^{-1}$; it is an ordinary differential equation in $r'_t$, the action is an integral over that one variable, and its Euler–Lagrange equation is the equation. The solution is the pure phase $\Xi(r'_t)=\Xi(0)\,e^{-2\pi iE r'_t}$, and along it the two currents of the next section are conserved. Everything in this article about solutions is about this setting.</p>
 <p><strong>The operator setting.</strong> The operator is $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ with $V$ real and $m$ the mass. The equation is the ordinary Schrödinger equation, a partial differential equation. The action is the same expression with the operator in the coupling and an integral over $r'_t$ and the three space coordinates, and its Euler–Lagrange equation is the same equation, now a field equation. Its solution is not a pure phase, and the closed form of the constant setting does not apply.</p>
 <p><strong>No transfer.</strong> A statement about the constant setting is not a statement about the operator setting. The conserved energy of the next section is a number in the first and a density in the second. The pure phase of the first has no counterpart in the second. The working out of the operator setting belongs to <em>The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case</em> and to the companion article's Madelung section.</p>
 <h2 id="the-variation-one-functional-not-two">The Variation: One Functional, Not Two</h2>
@@ -216,19 +216,19 @@ $$</p>
 <p><strong>Its conservation is one line from the equation and its conjugate.</strong> The equation gives $\partial\Xi=-2\pi i\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi$, and its conjugate gives $\partial\Xi^{\star}=2\pi i\,\Xi^{\star}\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)$, the operator being real and self-adjoint. Hence, for the constant setting,</p>
 <p>$$
 \partial N=\Xi^{\star}\,\partial\Xi+(\partial\Xi^{\star})\,\Xi
-=-2\pi i\,\Xi^{\star}\epsilon\,\Xi+2\pi i\,\Xi^{\star}\epsilon\,\Xi=0 .
+=-2\pi i\,\Xi^{\star}E\,\Xi+2\pi i\,\Xi^{\star}E\,\Xi=0 .
 $$</p>
 <p><strong>The factor of two is a count and it is now gone.</strong> The element-valued writing had $\rho=2\,\mathrm{Sc}(\Xi^{\star}\Xi)=2\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$, because it was summing the squares of eight real components. On one complex number the count is one, so $\rho=\lvert\Xi\rvert^{2}=N$: the charge and the density are the same object, and there is no normalisation to state twice. In the polar parametrisation $\Xi=\varrho e^{i\theta}$ this is $N=\varrho^{2}$, and the phase rotation leaves $\varrho$ alone, as it must.</p>
 <h3 id="time-translation">Time translation</h3>
 <p><strong>Let $r'_t\mapsto r'_t+\varepsilon$ and let the operator be constant</strong>, which is the setting of the parent's constant case. The Lagrangian has no explicit dependence on $r'_t$, so the canonical energy is conserved, and it is</p>
 <p>$$
-E=\frac{i}{4\pi}\Xi^{\star}\partial\Xi-\frac{i}{4\pi}(\partial\Xi^{\star})\Xi-\left(\frac{i}{4\pi}\left(\Xi^{\star}\partial\Xi-(\partial\Xi^{\star})\Xi\right)-\Xi^{\star}\epsilon\,\Xi\right)
-=\epsilon\left|\Xi\right|^{2},
+\mathcal{E}=\frac{i}{4\pi}\Xi^{\star}\partial\Xi-\frac{i}{4\pi}(\partial\Xi^{\star})\Xi-\left(\frac{i}{4\pi}\left(\Xi^{\star}\partial\Xi-(\partial\Xi^{\star})\Xi\right)-\Xi^{\star}E\,\Xi\right)
+=E\left|\Xi\right|^{2},
 $$</p>
 <p>the two kinetic pieces cancelling and the potential term surviving with its sign flipped. <strong>There is no outer scalar part and no residue:</strong> the four terms are numbers, and the cancellation is the cancellation of two equal numbers.</p>
-<p><strong>Conservation is one line, and it is the same line as before.</strong> With $\partial\Xi=-2\pi i\epsilon\,\Xi$,</p>
+<p><strong>Conservation is one line, and it is the same line as before.</strong> With $\partial\Xi=-2\pi iE\,\Xi$,</p>
 <p>$$
-\partial E=2\pi i\,\Xi^{\star}\epsilon^{2}\Xi-2\pi i\,\Xi^{\star}\epsilon^{2}\Xi=0 .
+\partial\mathcal{E}=2\pi i\,\Xi^{\star}E^{2}\Xi-2\pi i\,\Xi^{\star}E^{2}\Xi=0 .
 $$</p>
 <p><strong>The conservation is a statement about the constant setting only.</strong> It is the variational shadow of the constancy of the operator; in the operator setting the same computation gives the continuity equation of the local energy density, $\partial_{r'_t}\left(\Xi^{\star}\left(-\frac{1}{8\pi^{2}m}\Delta_\Phi+V\right)\Xi\right)+\vec\nabla_\Phi\cdot\vec j_{E}=0$, instead of one conserved number.</p>
 <h3 id="the-stress-tensor-and-the-operator-setting">The stress tensor, and the operator setting</h3>
@@ -252,7 +252,7 @@ $$</p>
 <p>with $\Xi$ a complex number and $V$ real. It is real because each term is real: the kinetic term is a difference of two conjugates and the coupling is a real self-adjoint operator.</p>
 <p><strong>The variation.</strong> $\delta S=\int\delta\Xi^{\star}\left(\frac{i}{2\pi}\partial\Xi-\left(-\frac{1}{8\pi^{2}m}\Delta_\Phi+V\right)\Xi\right)$, and its vanishing, multiplied by $2\pi$ and by $-i$, is $i\,\partial_{r'_t}\Xi=\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi$. The $2\pi$ between the coupling and the equation is the whole of the arithmetic.</p>
 <p><strong>The two writings.</strong> One functional. Reality puts $i$ on the derivative and forces a real coupling; the generator writing is the same term with $i$ moved in front, and the centrality of $i$ is what makes the two readings coincide.</p>
-<p><strong>The two currents.</strong> The phase rotation gives $N=\lvert\Xi\rvert^{2}$, the parent's density. Time translation, in the constant setting, gives $E=\epsilon\lvert\Xi\rvert^{2}$, the parent's energy. Each conservation is one line from the equation and its conjugate.</p>
+<p><strong>The two currents.</strong> The phase rotation gives $N=\lvert\Xi\rvert^{2}$, the parent's density. Time translation, in the constant setting, gives $\mathcal{E}=E\lvert\Xi\rvert^{2}$, the parent's energy. Each conservation is one line from the equation and its conjugate.</p>
 <p><strong>The ledger.</strong> The article adds a compact statement, one derivation of the two currents, and a variational reading of why $i$ stands on the derivative. It adds no prediction and no solution. The polar variational principle is the companion article, and it is a change of variables of this action.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -300,8 +300,8 @@ $$</p>
 <td>Material time; the variable of the constant setting</td>
 </tr>
 <tr>
-<td>$\epsilon$</td>
-<td>The energy in the constant setting: a fixed real number; the operator is $2\pi\epsilon$</td>
+<td>$E$</td>
+<td>the energy in the constant setting: a fixed real number; the operator is $2\pi E$</td>
 </tr>
 <tr>
 <td>$-\frac{1}{8\pi^{2}m}\Delta_\Phi+V$</td>
@@ -328,8 +328,8 @@ $$</p>
 <td>Phase Noether charge, equal to the density $\rho$</td>
 </tr>
 <tr>
-<td>$E=\epsilon\lvert\Xi\rvert^{2}$</td>
-<td>Energy in the constant setting; the time-translation charge</td>
+<td>$\mathcal{E}=E\lvert\Xi\rvert^{2}$</td>
+<td>the energy in the constant setting; the time-translation charge</td>
 </tr>
 </tbody>
 </table></div>

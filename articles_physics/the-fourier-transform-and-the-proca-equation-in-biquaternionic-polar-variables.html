@@ -76,7 +76,7 @@
 
 <h2 id="introduction">Introduction</h2>
 <p>The Proca word has four parameters and two brackets, and one of its four bracket slots is empty. <em>The Proca Equation in Biquaternionic Polar Variables</em> decomposes the potential as $\tilde A_\Phi=\varepsilon i\,\varrho\,\tilde U$ on the timelike branch and as $\tilde A_\Phi=\varrho\,\tilde U\,\vec u$ on the spacelike one, computes the logarithmic derivative, and tabulates four bracket slots: the scale, which is real central; the phase, which vanishes identically on both branches; the frame's rapidity, which is a Hermitian vector; and the frame's axis, which is a real vector. It then says the sentence that organises everything: in the material sector there is no central bracket, so there is no phase gradient, no guidance equation, and no Madelung pair.</p>
-<p>In frequency space that empty slot has a name, and the name is parity. The Proca symbol is even in the four-wave-number; the Dirac symbol is odd; the Klein–Gordon scalar is even; the Schrödinger symbol is neither. An odd symbol is what a phase bracket can live in and an even one has no room for it, and that is the article's first finding. The parent's bracket table and the symbol's parity table are one table read in two registers.</p>
+<p>In frequency space that empty slot has a name, and the name is parity. The Proca symbol is even in the four-wave-number; the Dirac symbol is odd in all four components; the Klein–Gordon scalar is even; the Schrödinger symbol is neither. An odd symbol is what a phase bracket can live in and an even one has no room for it, and that is the article's first finding. The parent's bracket table and the symbol's parity table are one table read in two registers.</p>
 <p>The sign of $\langle\tilde A_\Phi\rangle_\natural$ is an indefinite quadratic form on the amplitudes, not a linear functional of the mode coefficients. Two lightlike modes can sum to a timelike one; the invariant of a sum is not the sum of the invariants. So no function of the spectrum determines which branch a field is on, and the chart's piecewiseness cannot be read off the transform's support.</p>
 <p>The parent shows that the word is piecewise in spacetime, because the sign of the invariant varies from event to event. Mode by mode it is not: a Fourier mode is a constant frame, so every mode sits strictly inside one branch. The transform does not remove the branch structure; it moves it from spacetime to the space of amplitudes, where its boundary is the cone $\langle A\rangle_\natural=0$.</p>
 <p><em>Degenerate Solutions of the Biquaternionic Proca Equation</em> proves that $\langle\tilde A_\Phi\rangle_\natural=0$ is one real equation on four real parameters on the material sector, and that its solution set is a cone with a sector label $\Sigma_{01}$. The same equation on the amplitudes gives the same cone. The chart's failure set on the field and the branch's boundary on the amplitudes are one variety, and §<em>The Chart's Failure Set Is the Amplitude Cone</em> states the identity.</p>
@@ -174,28 +174,28 @@ $$</p>
 </tr>
 <tr>
 <td>Klein–Gordon</td>
-<td>$k^{2}-\nu_m^{2}$</td>
+<td>$k^{2}-4\pi^{2}\nu_m^{2}$</td>
 <td>even</td>
 <td>$\lvert\sigma(-K)-\sigma(K)\rvert=0.00\times10^{0}$</td>
 </tr>
 <tr>
 <td>Dirac</td>
-<td>$2\pi i\tilde\Upsilon_\Phi-\nu_m$</td>
-<td>odd</td>
+<td>$2\pi i\tilde\Upsilon_\Phi-2\pi\nu_m$</td>
+<td>odd part</td>
 <td>$\lvert\sigma(-K)+\sigma(K)\rvert=4\pi\nu_m=1.400000$</td>
 </tr>
 <tr>
 <td>Schrödinger</td>
-<td>$-f_{\mathrm{frq}}-h_t$</td>
+<td>$-2\pi f_{\mathrm{frq}}-2\pi E$</td>
 <td>neither</td>
-<td>$\lvert\sigma(-\omega)+\sigma(\omega)\rvert=2h_t=1.000000$</td>
+<td>$\lvert\sigma(-\omega)+\sigma(\omega)\rvert=4\pi E=1.000000$</td>
 </tr>
 </tbody>
 </table></div>
-<p>The measure of an odd part is $\lvert\sigma(-K)-\sigma(K)\rvert$, which for the Dirac symbol is $2\nu_m$ and for the Schrödinger symbol $2h_t$: hence $1.400000$ and $1.000000$ at $2\pi\nu_m=0.7$ and $h_t=0.5$. So the table's second and third rows differ from the first two by a factor and not by a principle: an odd symbol's reflection doubles its constant term, and an even symbol's reflection cancels its whole value.</p>
-<p>The Proca and Klein–Gordon symbols are quadratic in $k$; the Dirac symbol is linear; the Schrödinger symbol is affine. An even symbol is invariant under the reflection $k\mapsto-k$, and a phase bracket is precisely a quantity that changes sign under that reflection, so the material sector cannot carry one.</p>
+<p><strong>One reflection, two measures, and the table prints the one that does not vanish.</strong> The reflection sends $K\mapsto-K$ and with it $\omega=2\pi\nu_t'\mapsto-\omega$. A symbol with no constant term is cancelled by it, so its odd part is zero and the table prints $\lvert\sigma(-K)-\sigma(K)\rvert=0$. A symbol that carries a constant $c$ has its linear part reversed and its constant left standing, so the sum isolates the constant and the table prints $\lvert\sigma(-K)+\sigma(K)\rvert=2\lvert c\rvert$. The constants are $c=2\pi\nu_m$ for the Dirac symbol and $c=2\pi E$ for the Schrödinger symbol, hence $2\cdot2\pi\nu_m=4\pi\nu_m=1.400000$ and $2\cdot2\pi E=4\pi E=1.000000$ at $2\pi\nu_m=0.7$ and $2\pi E=0.5$. The third column is the symbol's parity in $K$: the last two rows print the same kind of number because both carry a constant, and they are labelled differently because the Dirac symbol is odd in all four components while the Schrödinger symbol is quadratic in the spatial ones.</p>
+<p>The Proca and Klein–Gordon symbols are quadratic in $K$ and carry no constant. The Dirac symbol is odd in all four components and the Schrödinger symbol is affine in the frequency and quadratic in the wave number; both carry a constant beside their linear frequency term, and those two constants differ by a letter and not by the structure. An even symbol is invariant under the reflection $K\mapsto-K$, and a phase bracket is precisely a quantity that changes sign under that reflection, so the material sector has no odd slot to fill.</p>
 <p>The correspondence with the parent's table is exact and it is slot by slot. The parent's phase row is zero on both branches; the symbol's imaginary central slot is zero for every wave number. The parent's frame rows are the vector parts; the symbol's vector part is the rank-one piece. The chart reads the matrix's types; the parity reads the matrix's order; and the two readings agree because a real second-order symbol has no odd slot to fill.</p>
-<p>This is why the Dirac chart carries a phase and the Proca chart does not, and the reason is not the spin. The Dirac operator is first order and its symbol is odd, so a central imaginary coefficient is available and the guidance equation follows from it. The Proca operator is second order and its symbol is even, so no such coefficient exists and no guidance equation can be written. The difference between the two charts is the order of the operator and not the representation that carries it, and the article says so because the parent's contrast is sometimes read as a statement about spin.</p>
+<p>This is why the Dirac chart carries a phase and the Proca chart does not, and the reason is not the spin. The Dirac operator is first order and its symbol has an odd part, so a central imaginary coefficient is available and the guidance equation follows from it. The Proca operator is second order and its symbol is even, so no such coefficient exists and no guidance equation can be written. The difference between the two charts is the order of the operator and not the representation that carries it, and the article says so because the parent's contrast is sometimes read as a statement about spin.</p>
 <h2 id="the-branch-is-not-a-spectral-property">The Branch Is Not a Spectral Property</h2>
 <p><strong>The branch label is an indefinite quadratic form on the amplitudes, and a quadratic form is not a linear functional.</strong> The invariant $\langle A\rangle_\natural=-\lvert a_t'\rvert^{2}+\lvert\vec a\rvert^{2}$ is homogeneous of degree two in the amplitude, so it does not distribute over a superposition:</p>
 <p>$$
@@ -292,8 +292,12 @@ $$</p>
 <td>The Proca symbol, quoted from the form companion</td>
 </tr>
 <tr>
-<td>$0.00\times10^{0}$ / $1.400000$</td>
-<td>The measured parity residuals for the even and the odd symbol</td>
+<td>$E$, $f_{\mathrm{frq}}$</td>
+<td>The energy and the mode's temporal frequency $\nu_t'$; with $h=1$, $E=\nu$, so the Schrödinger symbol is $-2\pi f_{\mathrm{frq}}-2\pi E$</td>
+</tr>
+<tr>
+<td>$0.00\times10^{0}$ / $1.400000$ / $1.000000$</td>
+<td>The measured parity residuals for the even, the odd and the affine symbol</td>
 </tr>
 </tbody>
 </table></div>

@@ -90,7 +90,7 @@
 <p>A dimensionless entry is not an empty one: the rotors, the idempotents, the states, the effects and the Kraus operators are dimensionless because their formulas fix no unit, and a rotor that carried a dimension would not rotate. And a row's dimension is the dimension of the <strong>quantity</strong>, not of the element, so the coefficients of the element share the unit of that quantity — the rule of <em>The coefficients of one element share one unit</em>, which is what makes the biquaternion norm a sum of like terms. An operator's entry is read against the coordinate displayed in its own formula, which is the length coordinate of §<em>The Physics Dimensions</em>: in the time writing of the temporal slot the derivative carries $\mathrm{T}^{-1}$ and the coefficient $1/(ic)$, and the operator's dimension is unchanged.</p>
 <h3 id="the-sector-label">The Sector Label</h3>
 <p>A glyph whose element lies in one sector carries that sector as the first element of its subscript: $\tilde P_\Phi$, $\tilde\Upsilon_\Phi$, $\tilde J_\Phi$, $\tilde A_\Phi$, $\tilde\nabla_\Phi$, $\tilde\Xi_\Phi$, $\tilde E_\Phi$, $\tilde{\mathcal L}_\Phi$, $\tilde\Lambda_{\Phi,\mathrm{ret}}$ in the material sector; $\tilde H_\Psi$, $\tilde{Ϛ}_\Psi$, $\tilde S_\Psi$, $\tilde\Sigma_\Psi$, $\tilde{\mathcal E}_{\Psi}$, $\tilde H_{\Psi,\mathrm{modular}}$ in the informational one. The sector precedes the role and the index, so $\tilde S_{\Psi,\mathrm{tot},k}$ and $\tilde J_{\Phi,\jmath}$, and the label does not pass into the coefficients, so $\tilde J_\Phi$ keeps the components $J_{\jmath}$. The rule is in <em>Algebra and Element Conventions</em>, §<em>The Hermitian and Anti-Hermitian Subspaces</em>.</p>
-<p>The label is a theorem and not a new axiom. For an element already in a sector, $\tfrac12(\tilde Q+\tilde Q^{*})$ and $\tfrac12(\tilde Q-\tilde Q^{*})$ return the element itself and the zero, so $\tilde P_\Phi=\tilde P$ and $\tilde S_\Psi=\tilde S$. Three glyphs take no label, and the reason is a property of the letter and not an omission: $\tilde Q$ and $\tilde U$ range over $\mathbb{B}$, so they decompose, $\tilde Q=\tilde R_\Phi+\tilde H_\Psi$, and $\tilde F$ lives in $\mathbb{B}_V$ and splits across both sectors, $i\sqrt\epsilon\,\vec E\in\mathbb{B}_{\Psi}$ with $\sqrt\mu\,\vec H\in\mathbb{B}_{\Phi}$. The same line gives the sector of any of them.</p>
+<p>The label is a theorem and not a new axiom. For an element already in a sector, $\tfrac12(\tilde Q+\tilde Q^{*})$ and $\tfrac12(\tilde Q-\tilde Q^{*})$ return the element itself and the zero, so $\tilde P_\Phi=\tilde P$ and $\tilde S_\Psi=\tilde S$. Three glyphs take no label, and the reason is a property of the letter and not an omission: $\tilde Q$ and $\tilde U$ range over $\mathbb{B}$, so their sector is not fixed by the glyph and the reader takes it from the same line, and $\tilde F$ lives in $\mathbb{B}_V$ and splits across both sectors, $i\sqrt\epsilon\,\vec E\in\mathbb{B}_{\Psi}$ with $\sqrt\mu\,\vec H\in\mathbb{B}_{\Phi}$. The same line gives the sector of any of them.</p>
 <p><strong>A glyph is written once, and its sector letter names the sector of its element.</strong> Every element of the algebra is one element, and the Hermitian decomposition splits it into an anti-Hermitian and a Hermitian part, so it lies in one sector or in neither. A glyph therefore carries a sector subscript when its element lies in a sector, and no second glyph is written for the other sector: the same four real numbers are read once, from the one element. The operator is not doubled: $\tilde\nabla_\Phi$ is the only derivative operator of the corpus, it differentiates the material coordinates and no others, and no derivative carries $\Psi$.</p>
 <p><strong>A shared shape is not a shared element.</strong> $\tilde R_\Phi$, the material position, and $\tilde H_\Psi$, the informational observable, are two elements and not one read twice: they differ in their four numbers, in their sector and in their letter, and no factor carries one into the other. $\tilde E_\Phi$, the frame field, and $\tilde{\mathcal E}_{\Psi}$, the effect, are likewise not two names for one thing: $i\tilde E_\Phi$ is Hermitian, but it is not the effect. The frame is read in the material sector and the effect in the informational one, and $i\tilde E_\Phi$ is not a measurement. They do not share a letter, and the paragraph on the letter $E$ below states why.</p>
 <p><strong>One letter, one object.</strong> When two objects would share a letter inside one article, one of them takes a new letter and a role label, and the label names the object. The scattering element is $\tilde{\mathcal S}_\Psi$, and the spin generators keep $\tilde S_\Psi$. The optical element of a Jones matrix is $\tilde J_{\mathrm{opt}}$, which ranges over $\mathbb{B}$ and so carries no sector label, while the four-current keeps $\tilde J_\Phi$. The Wigner rotation is $\tilde U_{\mathrm{Wig}}$, a gate is $\tilde Q_{\mathrm{gate},i}$, a circuit element is $\tilde Q_{\mathrm{cir}}$, and the amplitude operator is $\tilde Q_{\mathrm{amp}}$; the energy–momentum biquaternion keeps $\tilde\Sigma_\Psi$.</p>
@@ -319,19 +319,11 @@ The two words are the left and the right polar decompositions of the same rotor.
 <tbody>
 <tr>
 <td>$\tilde R_\Phi$</td>
-<td>Material four-position, the material part of $\tilde R$</td>
+<td>Material four-position, the material coordinate biquaternion</td>
 <td>$\tilde R_\Phi=ir'_te_t+\vec r_\Phi=ir'_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z=r'_t(ie_t+\vec\beta)$, with $\vec r_\Phi=\int\vec\beta\,dr'_t$ and $\vec\beta=\vec v$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The material part of the coordinate biquaternion, and the position of a world line; the translation displacement of the causality article is $\tilde{R}_{\Phi,\mathrm d}$ and of the Poincaré and conformal articles is $\tilde{R}_{\Phi,0}$. Its vector part is pure, $\vec r_\Phi=r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$, and carries the arrow without the tilde. Earlier articles wrote the position as $\tilde Q$, which now denotes the general element; the second point of a convolution is $\tilde{R}_{\Phi,2}$</td>
-</tr>
-<tr>
-<td>$\tilde H_\Psi$</td>
-<td>Informational four-position, the informational part of $\tilde R$</td>
-<td>$\tilde H_\Psi=h_te_t+i\vec h_\Psi=h_te_t+i(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z)$, with $h_t$ and $\vec h_\Psi$ real, $\langle\tilde H_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$</td>
-<td>a ratio</td>
-<td>$\mathbb{B}_{\Psi}$</td>
-<td>The informational part of the coordinate biquaternion, the four coordinates $h_t,h'_x,h'_y,h'_z$ and no others: Hermitian, with the temporal coefficient real and the three space coefficients imaginary. It is the complement of the row above and not a second spelling of it. $i\tilde R_\Phi=-r'_te_t+i\vec s_{\Psi,\Phi}$ is also Hermitian, and it carries the four material numbers in the informational slots, whereas this row carries the informational four. The letters are the glyph's own, $h_t$ and $h'_{\imath}$, with no second alphabet for the observable reading. Its discriminant $h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$ is of inertia $(1,3)$ and is not the interval of the material row</td>
 </tr>
 <tr>
 <td>$\tilde P_{\Phi}$</td>
@@ -546,7 +538,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde H_\Psi=h_te_t+i\vec h_\Psi=h_te_t+i(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z)=\tfrac12(\tilde Q+\tilde Q^{*})$, with $h_t,h'_x,h'_y,h'_z\in\mathbb{R}$</td>
 <td>none fixed; a ratio when the element is read as a position</td>
 <td>$\mathbb{B}_{\Psi}$</td>
-<td>The Born pairing is $2\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$-normalised at $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$, read in the $2\times2$ image as $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$; the coefficients are $h_t,h'_x,h'_y,h'_z$, the same four the informational part of $\tilde R$ carries</td>
+<td>The Born pairing is $2\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$-normalised at $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$, read in the $2\times2$ image as $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$; the coefficients are $h_t,h'_x,h'_y,h'_z$, the four of a general Hermitian element</td>
 </tr>
 <tr>
 <td>$-i\tilde H_\Psi$</td>
@@ -615,7 +607,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 </tr>
 <tr>
 <td>$h_t$, $\vec h_\Psi$</td>
-<td>The informational coordinate, the other four of the eight, all four coefficients on the same scale; the two rows together are $\tilde R=\tilde R_\Phi+\tilde H_\Psi$</td>
+<td>The four real coefficients of a general Hermitian element of $\mathbb{B}_{\Psi}$, on one scale; the glyph is a general observable and not a coordinate, and it is not a part of $\tilde R$</td>
 </tr>
 <tr>
 <td>$\epsilon$, $\mu$</td>
