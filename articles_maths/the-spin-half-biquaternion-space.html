@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to the Spin-Half Biquaternion Space — Biquaternion Universe</title>
+  <meta name="description" content="The carrier of spin is a plane, of real dimension, and its closure is not one subspace but a family. This article introduces that family: the plane, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="introduction-to-the-spin-half-biquaternion-space"><strong>Introduction to the Spin-Half Biquaternion Space</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The carrier of spin $\tfrac12$ is a plane, of real dimension $2$, and its closure is not one subspace but a family. This article introduces that family: the plane, the two minimal left ideals that contain it, and the algebra that is their sum.</p>
+<p>The family is infinite, and this is the point of the article. There is a plane for every unit real axis, two minimal left ideals for every axis, and one splitting for every axis up to a sign, so the algebra carries infinitely many spaces of each kind. Nothing singles one of them out. The situation is the one known from the Peirce basis: a basis is a choice, and the algebra has as many bases as it has axes.</p>
+<p><strong>A second construction, in one section.</strong> The same three spaces are built from the oriented orthonormal frame, with no idempotent in the construction, and the two constructions are related by a constant matrix of determinant $-4i$. That is §<em>The Closure Built from the Frame</em>, and it is isolated from the rest of the article: the sections either side use the idempotent only.</p>
+<p><strong>Where the label comes from.</strong> The label $\tfrac12$ is the label of the slot that the Clebsch–Gordan series squares: $\mathbb{B}\cong S\otimes S^{*}$ with $S=V_{1/2}$, and $V_{1/2}\otimes V_{1/2}=V_1\oplus V_0$. The slot is a factor and not a summand, so it is not the image of a projector of the algebra. It is realized by a minimal left ideal, and a minimal left ideal needs an idempotent and an axis. That is why this carrier is a family where the two integer carriers are single subspaces: the axis is the price of realizing a factor inside the algebra, and no projector can pay it.</p>
+<p><strong>The question in one line.</strong> Which real subspaces of $\mathbb{B}$ of dimension $2$, $4$ and $8$ carry the action with weights $\pm\tfrac12$.</p>
+<p><strong>The answer in one line.</strong> The plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, the minimal left ideals $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$, and their sum, the algebra itself.</p>
+<p>Nothing below is a statement of physics. The elements are written $X,Y$; the units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_k^{2}=-e_t$; $*$ is the Hermitian conjugation and ${}^{\natural}$ the natural conjugation; $G=\mathrm{U}(2)$ is the group of unitary elements; and $\vec u_{\mathrm r}$ is a unit real axis, with $\vec u_2,\vec u_3$ an oriented orthonormal pair completing it.</p>
+<h2 id="the-plane">The Plane</h2>
+<p><strong>The idempotent.</strong> For a unit real axis,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),
+\qquad
+\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+} .
+$$</p>
+<p>The element is idempotent because $\vec u_{\mathrm r}^2=-e_t$: the square is $\tfrac14(e_t+2i\vec u_{\mathrm r}-\vec u_{\mathrm r}^2)=\tfrac14(2e_t+2i\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},+}$. The verification is one line and needs no array.</p>
+<p><strong>The plane.</strong> The carrier is the complex line spanned by the idempotent, read as a real plane:</p>
+<p>$$
+\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\mathbb{R}\bigl\{\tilde\Pi_{\mathrm{id},+},\ i\tilde\Pi_{\mathrm{id},+}\bigr\},
+$$</p>
+<p>of real dimension $2$ and complex dimension $1$.</p>
+<p><strong>The action.</strong> Left multiplication. To an element $X$ of the algebra attach the operator $\varrho_{\mathrm{def}}(X)=L_X$, with $L_X(Y)=XY$. The action is one-sided, and this is what separates the carrier from the other two: the line and the vector part are acted on by a two-sided map, and the plane by a one-sided one.</p>
+<p><strong>The half angle.</strong> The key identity is</p>
+<p>$$
+\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\vec u_{\mathrm r}=-i\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
+$$</p>
+<p>which follows in one line from the definition, since $\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=\tfrac12(\vec u_{\mathrm r}+i\vec u_{\mathrm r}^2)=\tfrac12(\vec u_{\mathrm r}-ie_t)=-i\tilde\Pi_{\mathrm{id},+}$. Then for a rotor of angle $\theta$ about the same axis,</p>
+<p>$$
+\tilde u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=\bigl(\cos\tfrac{\theta}{2}-i\sin\tfrac{\theta}{2}\bigr)\tilde\Pi_{\mathrm{id},+}=e^{-i\theta/2}\,\tilde\Pi_{\mathrm{id},+} .
+$$</p>
+<p>The rotor multiplies the plane by the phase $e^{-i\theta/2}$. The half angle is a consequence of the identity, not an insertion.</p>
+<p><strong>The weights.</strong> The generator along the axis is $A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$, and by the identity above it acts on the plane as the complex scalar $-\tfrac i2$. On the two real dimensions the eigenvalues are the scalar and its conjugate, so the spectrum is</p>
+<p>$$
+\{+\tfrac12,-\tfrac12\},
+$$</p>
+<p>and the spin is the largest weight, $s=\tfrac12$. The identity reads $2s+1=2=\dim_\mathbb{R}\Sigma$.</p>
+<p><strong>The full turn.</strong> At $\theta=2\pi$ the phase is $e^{-i\pi}=-1$, so the operator of a full turn is $-\mathrm{id}$ on the plane. The sign is $(-1)^{2s}=-1$, and here it is visible as a half turn of a real plane: a full rotation of space turns the plane by half a turn.</p>
+<h2 id="the-plane-is-not-a-carrier-for-the-whole-group">The Plane Is Not a Carrier for the Whole Group</h2>
+<p><strong>The failure.</strong> The plane is invariant under the rotations about its own axis and under no others. Left multiplication by the transverse axis sends $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ out of the plane:</p>
+<p>$$
+\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\notin\Sigma(\vec u_{\mathrm r}).
+$$</p>
+<p>The product has a component along $\vec u_3\tilde\Pi_{\mathrm{id},+}$, and that component is not a complex multiple of the idempotent.</p>
+<p><strong>What this means.</strong> Read strictly, the plane is a carrier for the circle of rotations about its axis, and not for the group. The defect is repaired by the closure, and the repair is the content of the next two sections. This is the one place among the three carriers where the carrier and the group do not match, and it is why the spin-half case has two closures while the other two have one.</p>
+<h2 id="the-first-closure-the-minimal-left-ideals">The First Closure: The Minimal Left Ideals</h2>
+<p><strong>The step.</strong> The smallest real subspace containing the plane and invariant under the whole group is</p>
+<p>$$
+S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})
+=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec u_2\tilde\Pi_{\mathrm{id},+}\bigr\},
+$$</p>
+<p>of real dimension $4$ and complex dimension $2$. The plane is one complex line of the ideal; the transverse direction gives the second, and the two together are the ideal.</p>
+<p><strong>What the step adds.</strong> The step does not add the complex structure: the plane is a complex line already, and multiplication by $i$ acts inside it. The step adds the transverse direction, which is two real dimensions. The statement is worth the care, because the natural guess is the wrong one.</p>
+<p><strong>The minimality.</strong> $S_+$ is a minimal left ideal: no nonzero left subspace of it is invariant under left multiplication by the whole algebra. The dimension $4$ over $\mathbb{R}$ and $2$ over $\mathbb{C}$ is the smallest that supports the action, and the plane sits inside it as one of its two complex lines.</p>
+<p><strong>The second ideal.</strong> The complementary idempotent</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr)=e_t-\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})
+$$</p>
+<p>gives a second left ideal $S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})$, also of real dimension $4$. The two idempotents satisfy $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, so the sum is direct:</p>
+<p>$$
+S_+(\vec u_{\mathrm r})\cap S_-(\vec u_{\mathrm r})=\{0\},
+\qquad
+\mathbb{B}=S_+(\vec u_{\mathrm r})\oplus S_-(\vec u_{\mathrm r}).
+$$</p>
+<p>Both spaces carry the same weights, $\pm\tfrac12$, and the same spin.</p>
+<h2 id="the-second-closure-the-whole-algebra">The Second Closure: The Whole Algebra</h2>
+<p><strong>The space.</strong> The sum of the two ideals is the whole algebra. The algebra read this way — together with the pair of idempotents and the two ideals they cut out — is <strong>the spin-half biquaternion space</strong>: the algebra with a splitting, and a Peirce basis is what writes the splitting down.</p>
+<p><strong>The two closures are two steps.</strong> The first step goes from the plane, of real dimension $2$, to an ideal, of real dimension $4$, and it adds the transverse direction. The second goes from the ideal to the whole algebra, of real dimension $8$, and it adds the second idempotent. The two steps are different in kind and the article keeps them apart: the first repairs an invariance, the second completes a pair.</p>
+<p><strong>Why one space is a family.</strong> There is one such splitting per Peirce basis, and one Peirce basis per unit real axis. Two axes that differ by a sign give the same unordered pair, since</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},+}\bigl(-\vec u_{\mathrm r}\bigr)=\tilde\Pi_{\mathrm{id},-}\bigl(\vec u_{\mathrm r}\bigr),
+$$</p>
+<p>so the family is indexed by the real projective plane and it is infinite.</p>
+<p><strong>As sets they coincide.</strong> Each member is $\mathbb{B}$, so as sets the family has one member, and the singular in the title is the honest count of sets. What varies is the splitting: the pairs of ideals differ from axis to axis, since each contains its own idempotent. A splitting is not a proper subspace of the algebra; it is the algebra together with a decomposition. The ideals, by contrast, are proper subspaces, and they genuinely differ from axis to axis.</p>
+<p><strong>The corners.</strong> Inside the algebra read at an axis the four Peirce corners $\tilde\Pi_{\mathrm{id},\epsilon}\mathbb{B}\tilde\Pi_{\mathrm{id},\delta}$, with $\epsilon,\delta\in\{+,-\}$, have real dimension $2$ each, and the two ideals are their grouping two by two. The corner count and the ideal count therefore agree in number and not in kind: four corners of dimension $2$, two ideals of dimension $4$.</p>
+<h2 id="the-closure-built-from-the-frame">The Closure Built from the Frame</h2>
+<p><strong>Why a second construction.</strong> The two closures above start from the idempotent: the plane is the complex line through $\tilde\Pi_{\mathrm{id},+}$, and the two minimal left ideals are the ones it cuts out. The same three spaces are built from the oriented orthonormal frame alone, with no idempotent in the construction: the frame supplies one Hermitian axis element, and the three spaces are its eigenspaces under left and right multiplication. This section gives that construction, the matrix between the two coordinate systems, and the reason the corpus writes physics in the frame. It is isolated on purpose: nothing before or after it uses the orthonormal frame as a basis.</p>
+<p><strong>The frame.</strong> Let $\vec u_{\mathrm r}$ be the axis and let $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ be the right-handed pair completing it, $\vec u_{\mathrm r}\times\vec u_{\mathrm r1}=\vec u_{\mathrm r2}$. The pair is written $\vec u_2,\vec u_3$ in <em>The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</em>, §<em>The Basis at an Axis</em>; it is the same pair. The four elements</p>
+<p>$$
+e_t,\qquad i\vec u_{\mathrm r},\qquad i\vec u_{\mathrm r1},\qquad i\vec u_{\mathrm r2}
+$$</p>
+<p>are Hermitian involutions, the last three pairwise anticommuting, and they are a complex basis of $\mathbb{B}$ of determinant $-i$.</p>
+<p><strong>Two commuting involutions.</strong> Put $Z=i\vec u_{\mathrm r}$, so that $Z^{2}=e_t$. Then $L_Z$ and $R_Z$ are involutions of $\mathbb{B}$ and they commute, so $\mathbb{B}$ is their direct sum of four joint eigenspaces. The three spaces of this article are read off at once:</p>
+<p>$$
+\Sigma(\vec u_{\mathrm r})=\ker(L_Z-1)\cap\ker(R_Z-1),\qquad
+S_+=\ker(R_Z-1),\qquad
+S_-=\ker(R_Z+1),\qquad
+\mathbb{B}=S_+\oplus S_- .
+$$</p>
+<p><strong>The plane.</strong> $\ker(L_Z-1)\cap\ker(R_Z-1)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, of real dimension $2$.</p>
+<p><em>Proof.</em> $L_ZX=X$ is $(Z-e_t)X=0$, and $Z-e_t=-2\tilde\Pi_{\mathrm{id},-}$, so the condition is $\tilde\Pi_{\mathrm{id},-}X=0$, that is $X=\tilde\Pi_{\mathrm{id},+}X$: the kernel is the right ideal $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, of real dimension $4$. The same computation on the right gives $\ker(R_Z-1)=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, the left ideal $S_+$, also of real dimension $4$. Both conditions together give $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, of real dimension $2$. $\square$</p>
+<p><strong>The two ideals and the whole algebra.</strong> $\ker(R_Z-1)=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=S_+$ and $\ker(R_Z+1)=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=S_-$, each of real dimension $4$; the two are orthogonal because $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, so their sum is direct and is $\mathbb{B}$. The algebra is therefore the $\pm1$ splitting of one involution, and the two ideals are its halves.</p>
+<p><strong>The corners as joint eigenspaces.</strong> With $\epsilon$ the sign of $L_Z$ and $\delta$ the sign of $R_Z$,</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$R_Z=+1$</th>
+<th>$R_Z=-1$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$L_Z=+1$</td>
+<td>$\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$</td>
+<td>$\mathbb{B}_{+-}$</td>
+</tr>
+<tr>
+<td>$L_Z=-1$</td>
+<td>$\mathbb{B}_{-+}$</td>
+<td>$\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>each of real dimension $2$. The Peirce indices are exactly the two signs, and the plane is the corner of the double $+1$.</p>
+<p><strong>The two closures read in the frame.</strong> The plane is fixed by two conditions, the left ideal by one, the algebra by none: the first closure drops $\ker(L_Z-1)$, and the second drops the sign of $R_Z$ as well. In Peirce language the passage is from a corner to an ideal to the algebra; in frame language it is from two commuting involutions to one to none.</p>
+<p><strong>The base change.</strong> In the orders $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},-})$ and $(e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2})$ the passage is</p>
+<p>$$
+\begin{pmatrix}e_t\\ i\vec u_{\mathrm r}\\ i\vec u_{\mathrm r1}\\ i\vec u_{\mathrm r2}\end{pmatrix}
+=\begin{pmatrix}1&amp;0&amp;0&amp;1\\ 1&amp;0&amp;0&amp;-1\\ 0&amp;i&amp;-i&amp;0\\ 0&amp;1&amp;1&amp;0\end{pmatrix}
+\begin{pmatrix}\tilde\Pi_{\mathrm{id},+}\\ \vec\Pi_{\mathrm{nil},+-}\\ \vec\Pi_{\mathrm{nil},-+}\\ \tilde\Pi_{\mathrm{id},-}\end{pmatrix},
+\qquad \det=-4i,
+$$</p>
+<p>with the inverse</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr).
+$$</p>
+<p>The two nilpotents are the combinations $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$, that is the same formula written with the Hermitian units, since $i\,(i\vec u_{\mathrm r1})=-\vec u_{\mathrm r1}$.</p>
+<p><strong>The correspondence, in one table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>frame object</th>
+<th>Peirce object</th>
+<th>real dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$i\vec u_{\mathrm r}$</td>
+<td>$\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$e_t$</td>
+<td>$\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$i\vec u_{\mathrm r1}$</td>
+<td>$i(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+})$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$i\vec u_{\mathrm r2}$</td>
+<td>$\vec\Pi_{\mathrm{nil},+-}+\vec\Pi_{\mathrm{nil},-+}$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$\Sigma=\{X:L_ZX=R_ZX=X\}$</td>
+<td>$\mathbb{C}\tilde\Pi_{\mathrm{id},+}=\mathbb{B}_{++}$</td>
+<td>2</td>
+</tr>
+<tr>
+<td>$S_+=\{R_Z=1\}$</td>
+<td>$\mathbb{B}\tilde\Pi_{\mathrm{id},+}$</td>
+<td>4</td>
+</tr>
+<tr>
+<td>$S_-=\{R_Z=-1\}$</td>
+<td>$\mathbb{B}\tilde\Pi_{\mathrm{id},-}$</td>
+<td>4</td>
+</tr>
+<tr>
+<td>$\mathbb{B}=S_+\oplus S_-$</td>
+<td>the algebra as the sum of its two halves</td>
+<td>8</td>
+</tr>
+<tr>
+<td>joint eigenspaces of $(L_Z,R_Z)$</td>
+<td>the four corners $\mathbb{B}_{\epsilon\delta}$</td>
+<td>2 each</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The same construction, and the corpus's preference.</strong> Nothing above is an analogy. The space is $\mathbb{B}$ split as $S_+\oplus S_-$, and that split is the $\pm1$ eigendecomposition of $R_Z$; the Peirce corners are the joint eigenspaces of $L_Z$ and $R_Z$; the idempotents are the halvings $\tfrac12(e_t\pm i\vec u_{\mathrm r})$. The split and the Peirce basis therefore name one construction in two coordinate systems, and the matrix above is the whole difference between them.</p>
+<p><strong>Which one is preferred.</strong> The corpus writes the spin-half analysis and the Dirac equation in the frame, not in the Peirce basis, for three reasons. The frame is orthonormal for both scalar forms and Hermitian element by element, so its four coordinates are components along observables, with the mass on the diagonal. The frame is the same triple the Dirac action is built from: its two transverse directions are exactly the elements the two terms multiply by, so the field and the operator are written in one frame. And the frame is fixed by the data of the problem, one axis and one bit of handedness, while the Peirce reading is that same data re-expressed through a halving. The Peirce basis keeps its place: it is the coordinate system in which the two values are addresses and the corners are visible.</p>
+<h2 id="what-the-family-teaches">What the Family Teaches</h2>
+<p><strong>The infinity is not an accident.</strong> The two other carriers also depend on the axis, but their closures do not: the centre and the anti-Hermitian space are the same space at every axis. Only the spin-half closure moves, because only it is built from an idempotent, and an idempotent is a choice.</p>
+<p><strong>There is no canonical member.</strong> Nothing in the algebra singles out an axis, so nothing singles out a plane, an ideal, or a splitting. A statement about one of them is a statement about all of them, and the article writes the axis as a parameter for that reason.</p>
+<p><strong>The count of spaces exceeds the count of carriers.</strong> The algebra has three carriers and infinitely many ideals, because a carrier is a module and a module can be realised in many subspaces. The realisation is not part of the carrier.</p>
+<p><strong>The limits.</strong> This article treats the plane, its two ideals and their sum. It does not treat products of ideals, it does not treat the action of the general invertible elements, and it does not prove that the two ideals are the only minimal left ideals up to the choice of axis.</p>
+<h2 id="summary">Summary</h2>
+<p>The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $2$, with weights $\pm\tfrac12$, spin $\tfrac12$, and a full turn acting as $-1$. The plane is invariant only under the rotations about its own axis. Its first closure is the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, of real dimension $4$, and the second is the algebra itself, $\mathbb{B}=S_+\oplus S_-$, of real dimension $8$. The same three spaces are built from the oriented orthonormal frame, where they are the joint and single eigenspaces of two commuting involutions, $L_Z$ and $R_Z$ with $Z=i\vec u_{\mathrm r}$; that construction and the matrix to this one are §<em>The Closure Built from the Frame</em>. Both closures depend on the axis, so the family is infinite and indexed by the real projective plane. As sets the splittings coincide; as decompositions they differ.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>the biquaternion algebra, real, of dimension $8$</td>
+</tr>
+<tr>
+<td>$\vec u_{\mathrm r}$</td>
+<td>a unit real axis, the parameter of the family</td>
+</tr>
+<tr>
+<td>$\vec u_2,\vec u_3$; $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$</td>
+<td>an oriented orthonormal pair completing the axis, written $\vec u_2,\vec u_3$ in §<em>The Basis at an Axis</em> and $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ where the frame is the subject</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>the rotation angle, twice the rotor angle</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$</td>
+<td>the two idempotents of the axis, a Peirce basis</td>
+</tr>
+<tr>
+<td>$\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$</td>
+<td>the plane, the carrier, $\dim_\mathbb{R}=2$</td>
+</tr>
+<tr>
+<td>$L_Z$, $R_Z$</td>
+<td>left and right multiplication by $Z=i\vec u_{\mathrm r}$, commuting involutions in §<em>The Closure Built from the Frame</em></td>
+</tr>
+<tr>
+<td>$S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$</td>
+<td>the minimal left ideals, $\dim_\mathbb{R}=4$</td>
+</tr>
+<tr>
+<td>$S_+\oplus S_-=\mathbb{B}$</td>
+<td>the algebra with a splitting, $\dim_\mathbb{R}=8$</td>
+</tr>
+<tr>
+<td>$L_X$, $R_X$</td>
+<td>left and right multiplication by $X$</td>
+</tr>
+<tr>
+<td>$\varrho$</td>
+<td>the representation of the action on the carrier</td>
+</tr>
+<tr>
+<td>${}^{\natural}$</td>
+<td>the natural conjugation, exchanging the two idempotents</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html">The Clebsch–Gordan Decomposition of the Biquaternion Algebra</a>, for the series $\mathbb{B}\cong V_1\oplus V_0$, the two projectors and the label of the slot</li>
+<li><a href="the-spin-half-biquaternion-space-and-n-norm-regularity.html">The Spin-Half Biquaternion Space and N Norm Regularity</a>, for the nullity of the plane and of the ideals, and the pairing of the two halves</li>
+<li><a href="the-spin-half-biquaternion-space-and-spectral-regularity.html">The Spin-Half Biquaternion Space and Spectral Regularity</a>, for the spectrum $\{0,\lambda\}$ of the plane and the degenerate plane inside an ideal</li>
+<li><a href="the-carriers-the-representation-the-spin-and-the-closure.html">From the Spin to the Carriers and the Closures</a>, for the three carriers, the spin table and the four closures</li>
+<li><a href="the-minimal-left-ideals-of-the-biquaternion-algebra.html">The Minimal Left Ideals of the Biquaternion Algebra</a>, for the idempotents, the minimality and the splitting of the algebra</li>
+<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of the Biquaternion Algebra</a>, for the basis that parametrises the family</li>
+<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">The Peirce Decomposition of the Biquaternion Algebra</a>, for the four corners and their dimensions</li>
+<li><a href="the-one-sided-action-and-the-spin-representation.html">The One-Sided Action and the Spin Representation</a>, for the left multiplication as a representation</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

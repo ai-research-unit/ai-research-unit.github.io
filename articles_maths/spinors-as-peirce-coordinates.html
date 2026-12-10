@@ -125,6 +125,93 @@ $$</p>
 <p><strong>Remark (the declared direction).</strong> The direction $\vec u$ inside $\tilde\Pi_{\mathrm{id},\pm}$ is the only datum of the second definition, and it is declared, not derived. A change of $\vec u$ changes the decomposition; it changes neither the dimension, nor the spin, nor the number of parts. The definition of the elementary spinor names no direction at all, so the two definitions differ in exactly one respect: the second names the direction that selects its two parts.</p>
 <p><strong>Remark (what the two definitions do not use).</strong> No Clifford relation, no Pauli array, no gamma matrix, no gamma basis operator, no volume element and no second rotation triple. The two parts are the two summands of a decomposition into left ideals, and the summands are isomorphic copies of one module: the index that separates them is a copy index, which is also the multiplicity of the remark above, and it is not a chirality (<em>Operator Chirality on the Biquaternion Algebra</em>, §<em>What Operator Chirality Is Not</em>). A triple cannot separate them, because every left multiplier commutes with every right multiplier and therefore acts on the two summands in the same way. What the operator chirality of that article names is the side on which an operator multiplies, read from the operator and not from this decomposition; the two values of a basis operator are its two eigenspaces on a carrier, and those are not these two copies.</p>
 <p><strong>Remark ($N=4$).</strong> The same two definitions cover the four-dimensional case. There the Peirce carrier is of dimension four and of spin $\tfrac32$ under the chain, while the volume element splits it $2+2$ into two half-spin modules of spin $\tfrac12$ (<em>Spinors as Coordinates in $M_4(\mathbb{C})$</em>, §<em>The Clifford reading</em>). The elementary spinor is the half-spin module of dimension two; the Dirac spinor is the module that splits into the two halves.</p>
+<h2 id="the-two-corners-as-a-qubit">The Two Corners as a Qubit</h2>
+<p><strong>The two Peirce components of a Dirac spinor are the two corners of a two-level system.</strong> With the declared direction $\vec u_{\mathrm r}$ and the oriented pair $\vec u_2,\vec u_3$, the four Peirce elements act on the two components as the four matrix units act on a column; the two diagonal corners carry the weights and the two mixed corners carry the coherences.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>from the corners</th>
+<th>element</th>
+<th>type</th>
+<th>what it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two diagonal corners</td>
+<td>$\tilde\Pi_{\mathrm{id},\pm}$</td>
+<td>Hermitian, idempotent</td>
+<td>the two populations along $\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>the symmetric part of the mixed corners</td>
+<td>$\tfrac12 i\vec u_3$</td>
+<td>Hermitian</td>
+<td>the real part of the coherence</td>
+</tr>
+<tr>
+<td>the antisymmetric part of the mixed corners</td>
+<td>$\tfrac12\vec u_2$</td>
+<td>anti-Hermitian</td>
+<td>the generator that exchanges the two populations</td>
+</tr>
+<tr>
+<td>$i$ times the antisymmetric part</td>
+<td>$\tfrac12 i\vec u_2$</td>
+<td>Hermitian</td>
+<td>the imaginary part of the coherence</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The pure states are the idempotents.</strong> The normalized states are $\tilde\rho=\tfrac12(e_t+i\vec s)$ with $\lvert\vec s\rvert\le1$; purity is $\lvert\vec s\rvert=1$, and then $\tilde\rho=\tfrac12(e_t+i\vec u)=\tilde\Pi_{\mathrm{id},+}(\vec u)$ exactly. So the pure states are the Peirce idempotents, they fill the sphere and not the ball, the axis is the Bloch vector of $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and $\tilde\Pi_{\mathrm{id},-}$ is the antipodal pure state. A Peirce basis is therefore a pair of antipodal pure states together with the two coherences between them, and the family of Peirce bases is indexed by the sphere of axes times the circle of frames.</p>
+<p><strong>The diagonal reads the weight, the off-diagonal reads the phase.</strong> With the expectation $\langle\tilde H\rangle_{\tilde\rho}=\mathrm{Sc}(\tilde\rho\tilde H^{*})/\mathrm{Sc}(\tilde\rho)=h_t+\vec s\cdot\vec h_{\Psi}$ for $\tilde H=h_te_t+i\vec h$, and with $\tilde\rho=\tilde\Pi_{\mathrm{id},\pm}$, where $\vec s=\pm\vec u_{\mathrm r}$,</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>observable</th>
+<th>$\langle\cdot\rangle_{\tilde\Pi_{\mathrm{id},+}}$</th>
+<th>$\langle\cdot\rangle_{\tilde\Pi_{\mathrm{id},-}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e_t$</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$\tfrac12 i\vec u_{\mathrm r}$</td>
+<td>$+\tfrac12$</td>
+<td>$-\tfrac12$</td>
+</tr>
+<tr>
+<td>$\tfrac12 i\vec u_2$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\tfrac12 i\vec u_3$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The axis observable separates the two populations with the values $\pm\tfrac12$, and the two transverse observables are blind to both: their expectation vanishes on either eigenstate, because they are orthogonal to the axis. They are the observables that respond to a superposition and not to a population.</p>
+<p><strong>The coherences are not populations.</strong> $\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\pm}\vec\Pi_{\mathrm{nil},\mp\pm}\bigr)=0$ on both signs, and the mixed elements are never Hermitian, so they are not observables and carry no weight of their own. The two Hermitian combinations of them, $\tfrac12i\vec u_2$ and $\tfrac12i\vec u_3$, do.</p>
+<p><strong>The two transverse observables cannot be sharp together.</strong> With $h_k:=\tfrac12i\vec u_k$ and $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$,</p>
+<p>$$
+h_k^{2}=\tfrac14e_t,\qquad \{h_j,h_k\}=0\ (j\neq k),\qquad [h_1,h_2]=i\,h_3,\quad [h_2,h_3]=i\,h_1,\quad [h_3,h_1]=i\,h_2 ,
+$$</p>
+<p>the relations of $\mathfrak{su}(2)$ with Hermitian generators; the commutator of two Hermitian elements is anti-Hermitian, which is why the right-hand side carries the $i$. The triple is the qubit's three spin directions, and the frame is a choice of all three.</p>
+<p><strong>The ladder moves the label and leaves the state set.</strong> With the value read as the column, left multiplication raises and lowers:</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+-}\,\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},+-},\qquad
+\vec\Pi_{\mathrm{nil},-+}\,\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec\Pi_{\mathrm{nil},\pm\mp}\,\tilde\Pi_{\mathrm{id},\pm}=0 .
+$$</p>
+<p>The raising operator applied to the lower population does not give the upper population: it gives the coherence, which is not a state. So the two nilpotents are the ladder operators of the frame in the raising and lowering of the Peirce index, and the operation that genuinely carries one population to the other is the <em>group</em> element generated by the anti-Hermitian half, not the algebra element itself.</p>
+<p><strong>What is convention here, and what is not.</strong> The choice of the transverse pair is the phase convention of the superposition: the frame circle rephases the two coherences by opposite phases and fixes both populations, exactly as a change of the relative phase of two basis vectors rephases the off-diagonal entries of a matrix and leaves the diagonal ones. No element of the algebra selects a pair, because $SO(2)$ acts transitively on the circle; only a further datum — a second axis, a state off the axis, or the dynamics — can. Nothing is broken by the choice and nothing is gained by fixing it: it is a choice of basis of the algebra, not a symmetry of it.</p>
+<p><strong>Three things this reading is not.</strong> The two transverse observables are not quadratures: a quadrature has continuous spectrum and no element of $\mathbb{B}$ has one. The coherences are not observables: they are not Hermitian. And the frame circle is not a spontaneously broken symmetry: it is the orbit of a change of basis, so no state and no element of the algebra depends on it.</p>
 <h2 id="irreducibility">Irreducibility</h2>
 <p><strong>Proposition.</strong> If $C(e)$ is irreducible under left multiplication, then $e$ is primitive and $D=eAe$ is a division ring.</p>
 <p><em>Proof.</em> If $e=e_1+e_2$ with $e_1,e_2$ nonzero orthogonal idempotents, then $Ae=Ae_1\oplus Ae_2$ is a nontrivial decomposition into left-invariant subspaces, against irreducibility. An $A$-endomorphism $\digamma_{\mathrm{map}}$ of $Ae$ satisfies $\digamma_{\mathrm{map}}(x)=\digamma_{\mathrm{map}}(xe)=x\digamma_{\mathrm{map}}(e)$, with $\digamma_{\mathrm{map}}(e)\in Ae$ and $e\digamma_{\mathrm{map}}(e)=\digamma_{\mathrm{map}}(e)e=\digamma_{\mathrm{map}}(e)$, so $\digamma_{\mathrm{map}}$ is the right multiplication by an element of $D=eAe$; conversely every such right multiplication is $A$-linear. Hence $\operatorname{End}_A(C(e))\cong D_{\mathrm{opp}}$, and the endomorphism ring of an irreducible module is a division ring by Schur's lemma. So $D$ is a division ring.</p>

@@ -87,7 +87,7 @@ $$</p>
 \text{the summand }V_{0}\ \longmapsto\ s=0\ \longmapsto\ \dim_\mathbb{R}=1\ \longmapsto\ \text{fixed line }\mathbb{R}e_t\ \longmapsto\ \text{centre},
 $$</p>
 <p>$$
-\text{the factor }V_{1/2}\ \longmapsto\ s=\tfrac12\ \longmapsto\ \dim_\mathbb{R}=2\ \longmapsto\ \text{spinor plane }\Sigma\ \longmapsto\ \text{spinor space, then bispinor space},
+\text{the factor }V_{1/2}\ \longmapsto\ s=\tfrac12\ \longmapsto\ \dim_\mathbb{R}=2\ \longmapsto\ \text{plane }\Sigma\ \longmapsto\ \text{left ideal, then operator space},
 $$</p>
 <p>$$
 \text{the summand }V_{1}\ \longmapsto\ s=1\ \longmapsto\ \dim_\mathbb{R}=3\ \longmapsto\ \text{vector part }\mathfrak{k}\ \longmapsto\ \text{anti-Hermitian space}.
@@ -194,7 +194,7 @@ $$</p>
 <p><strong>The three actions.</strong> Three representations occur.</p>
 <p>The <strong>trivial action</strong> on a real line, $\varrho_{\mathrm{tr}}(u)=\mathrm{id}$.</p>
 <p>The <strong>adjoint action</strong> on the pure part, $\varrho_{\mathrm{ad}}(u)=\operatorname{Ad}_u$. It preserves $\mathfrak{k}$, because $u\vec vu^{*}$ is again a real pure element for $\vec v\in\mathfrak{k}$ and $u\in G$, and it preserves the form, because the norm is multiplicative, $N(u)N(u^{*})=N(uu^{*})=1$, so $N(u\vec vu^{*})=N(\vec v)$, and the form is recovered from the norm by $(\vec p,\vec q)=\tfrac14\bigl(N(\vec p+\vec q)-N(\vec p-\vec q)\bigr)$. So $\varrho_{\mathrm{ad}}$ is a homomorphism $G\to SO(\mathfrak{k})$.</p>
-<p>The <strong>spinor action</strong> on a real plane, $\varrho_{\mathrm{def}}(X)=L_X$. Unlike the other two it is defined for every element of the algebra and not only for the units, because left multiplication is multiplicative on the whole algebra. The plane it acts on is described in <em>The Carriers</em>.</p>
+<p>The <strong>plane action</strong> on a real plane, $\varrho_{\mathrm{def}}(X)=L_X$. Unlike the other two it is defined for every element of the algebra and not only for the units, because left multiplication is multiplicative on the whole algebra. The plane it acts on is described in <em>The Carriers</em>.</p>
 <p><strong>Definition (carrier).</strong> A <strong>carrier</strong> is a nonzero real subspace of $\mathbb{B}$ that is invariant and irreducible under one of these actions. The action is part of the carrier, because the same subspace can be reducible for one action and irreducible for another. The three carriers are computed in <em>The Carriers</em>, and the list is complete: there are three and no more, which is proved in <em>Three and No More</em> and not assumed.</p>
 <p><strong>How the rotor performs the rotation.</strong> For the rotor of an axis $\vec u_{\mathrm r}$ and an angle $\theta_{\mathrm{axr}}$, the operator $\operatorname{Ad}_{\tilde u_{\mathrm r}}$ on $\mathfrak{k}$ is the rotation about $\vec u_{\mathrm r}$ through $\theta_{\mathrm{axr}}$:</p>
 <p>$$
@@ -220,13 +220,13 @@ $$</p>
 <p><strong>Definition (weights and spectrum).</strong> Let $W$ be a carrier with action $\varrho$ on the real space $V_W$. The <strong>weights</strong> of $W$ are the real numbers $\lambda$ such that $i\lambda$ is an eigenvalue of $\varrho(A(\vec u_{\mathrm r}))$ on $V_W$, each counted with its multiplicity. The <strong>spectrum</strong> is the list of weights.</p>
 <p><strong>Remark (the weights come in pairs).</strong> The operator is real, so its eigenvalues are either real or come in conjugate pairs, and the eigenvalues are purely imaginary on the three carriers. A weight $\lambda\ne0$ therefore occurs together with $-\lambda$ and with the same multiplicity, and $0$ may occur alone. This is why every spectrum below is symmetric about zero, and the symmetry is read off the reality of the operator rather than checked case by case.</p>
 <p><strong>Lemma (the weights are real).</strong> On each of the three carriers the eigenvalues of $\varrho(A(\vec u_{\mathrm r}))$ are purely imaginary, so the weights are real.</p>
-<p><em>Proof.</em> For the trivial action the operator is zero. For the adjoint action the operator is the cross product with the axis, by the second identity, and the cross product annihilates $\vec u_{\mathrm r}$ and turns the perpendicular plane by a quarter turn: with an oriented orthonormal pair $\vec u_2,\vec u_3$ completing the axis so that $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$, it sends $\vec u_2\pm i\vec u_3$ to $\mp i(\vec u_2\pm i\vec u_3)$. The eigenvalues are therefore $0,-i,+i$. For the spinor action the operator acts on the plane as the complex scalar $-\tfrac i2$, by the first identity, so its eigenvalues are that scalar and its conjugate, $-\tfrac i2$ and $+\tfrac i2$. Both operators are real-linear, so both spectra are symmetric under conjugation and both are purely imaginary.</p>
+<p><em>Proof.</em> For the trivial action the operator is zero. For the adjoint action the operator is the cross product with the axis, by the second identity, and the cross product annihilates $\vec u_{\mathrm r}$ and turns the perpendicular plane by a quarter turn: with an oriented orthonormal pair $\vec u_2,\vec u_3$ completing the axis so that $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$, it sends $\vec u_2\pm i\vec u_3$ to $\mp i(\vec u_2\pm i\vec u_3)$. The eigenvalues are therefore $0,-i,+i$. For the plane action the operator acts on the plane as the complex scalar $-\tfrac i2$, by the first identity, so its eigenvalues are that scalar and its conjugate, $-\tfrac i2$ and $+\tfrac i2$. Both operators are real-linear, so both spectra are symmetric under conjugation and both are purely imaginary.</p>
 <p><strong>Lemma (the weights do not depend on the axis).</strong> For two unit real axes $\vec u_{\mathrm r}$ and $\vec u_{\mathrm r}'$ the operators $\varrho(A(\vec u_{\mathrm r}))$ and $\varrho(A(\vec u_{\mathrm r}'))$ are similar, hence have the same spectrum with the same multiplicities.</p>
 <p><em>Proof.</em> Since $Sp(1)\to SO(\mathfrak{k})$ is onto, there is a rotor $\tilde g$ with $\operatorname{Ad}_{\tilde g}\vec u_{\mathrm r}=\vec u_{\mathrm r}'$. The generator is equivariant, $A(\vec u_{\mathrm r}')=\operatorname{Ad}_{\tilde g}\bigl(A(\vec u_{\mathrm r})\bigr)$, because $\operatorname{Ad}$ is real linear and carries the axis to the axis. A representation intertwines the conjugation with itself,</p>
 <p>$$
 \varrho(\operatorname{Ad}_{\tilde g}X)=\varrho(\tilde g)\varrho(X)\varrho(\tilde g)^{-1},
 $$</p>
-<p>for both the spinor and the adjoint action, as checked in the appendix. The two operators are therefore similar.</p>
+<p>for both the plane and the adjoint action, as checked in the appendix. The two operators are therefore similar.</p>
 <p><strong>Definition (spin).</strong> The <strong>spin</strong> of a carrier is</p>
 <p>$$
 s=\max\operatorname{spec}W,
@@ -265,7 +265,7 @@ s(s+1)=\tfrac34\quad\Longrightarrow\quad s=\tfrac12,
 $$</p>
 <p>the other root being $s=-\tfrac32$ and the spin being taken non-negative. ∎</p>
 <p><strong>Remark (the type, not the copy).</strong> The layer of real dimension $4$ is not irreducible: its weight string is $\pm\tfrac12$ each with multiplicity two, so it is two copies of the plane, by the remark on repeated weights in <em>The Criterion</em>. The Casimir does not notice, because it is a sum of squares of operators and acts as one scalar on both copies. What it reads is therefore the type and not the copy, which is exactly what a spin label is.</p>
-<p><strong>Remark (the two readings agree).</strong> The Casimir gives $s=\tfrac12$. The largest weight gives $s=\tfrac12$ as well: on the plane the operator $\varrho\bigl(A(\vec u_{\mathrm r})\bigr)$ is the scalar $-\tfrac i2$, so the weights are $\pm\tfrac12$, as computed in <em>The Spinor Plane</em>. The two readings are of one number, one from a sum of squares and one from a spectrum, and the plane is where the second is read.</p>
+<p><strong>Remark (the two readings agree).</strong> The Casimir gives $s=\tfrac12$. The largest weight gives $s=\tfrac12$ as well: on the plane the operator $\varrho\bigl(A(\vec u_{\mathrm r})\bigr)$ is the scalar $-\tfrac i2$, so the weights are $\pm\tfrac12$, as computed in <em>The Plane</em>. The two readings are of one number, one from a sum of squares and one from a spectrum, and the plane is where the second is read.</p>
 <p><strong>Remark (what the generators do not give).</strong> The three generators $L_k$ act on one carrier, that carrier is of one type, and the type is $\tfrac12$. No other spin is obtained by squaring them, halving them or combining them, because a combination of operators on one carrier is again an operator on that carrier. Another spin needs another carrier, and the next section produces one from a second factor.</p>
 <h2 id="the-product-the-labels-math260-and-math261">The Product: the Labels $0$ and $1$</h2>
 <p>The two integer labels are already placed on subspaces, $\mathbb{R}e_t$ and $\mathfrak{k}$, by the projectors. This section reads them a second time, on a different carrier and from a different operator: the tensor square of two slots, with the total Casimir of a pair acting on two sides. The agreement of the two readings is the check on the series.</p>
@@ -357,7 +357,7 @@ $$</p>
 <p><strong>Remark (a repeated weight is a direct sum).</strong> Under left multiplication on the whole algebra the weights are $\pm\tfrac12$ each with multiplicity two, and $\mathbb{B}=S_+\oplus S_-$ is a sum of two carriers of one type. The repetition is the multiplicity of a type, not a second type, and this is why the criterion is a statement about multiplicities and not only about the set of values.</p>
 <h2 id="the-carriers">The Carriers</h2>
 <p>The series gives two summands of the algebra, and the two summands are complex subspaces already: $P_0\mathbb{B}=\mathbb{C}e_t$ with the label $0$, and $P_1\mathbb{B}=\mathbb{C}\mathfrak{k}$ with the label $1$. The carriers are their real forms, the line $\mathbb{R}e_t$ and the vector part $\mathfrak{k}$. The third carrier is the slot, and a slot is a factor and not a subspace: it has to be realized inside the algebra, and the realization is a minimal left ideal, that is, a complex line built from an idempotent at an axis. So the article lists three carriers where the series gives two summands, and the difference between the two counts is the difference between a summand and a factor.</p>
-<p>Each of the three is a real subspace of $\mathbb{B}$ of dimension $2s+1$, invariant and irreducible under one of the actions: the spin $s=0$ is carried by the fixed line $\mathbb{R}e_t$, the spin $s=\tfrac12$ by the spinor plane $\Sigma$, the spin $s=1$ by the vector part $\mathfrak{k}$. The assignment is forced by the dimension $2s+1$ and by the natural action of $\mathbb{B}$ on itself — trivial, left multiplication, conjugation — and the criterion of the preceding section is what makes each of the three irreducible and not merely of the right size.</p>
+<p>Each of the three is a real subspace of $\mathbb{B}$ of dimension $2s+1$, invariant and irreducible under one of the actions: the spin $s=0$ is carried by the fixed line $\mathbb{R}e_t$, the spin $s=\tfrac12$ by the plane $\Sigma$, the spin $s=1$ by the vector part $\mathfrak{k}$. The assignment is forced by the dimension $2s+1$ and by the natural action of $\mathbb{B}$ on itself — trivial, left multiplication, conjugation — and the criterion of the preceding section is what makes each of the three irreducible and not merely of the right size.</p>
 <p>The three carriers are stated in the order of their spins, $0$, $\tfrac12$, $1$, which is also the order line, plane, vector part: the two summands of the series first, the factor after. Each is described by the same template: the subspace, the action, the operator, the spectrum, the dimension, the spin, and the sign of a full turn.</p>
 <h3 id="the-fixed-line">The Fixed Line</h3>
 <p>This is the carrier of $s=0$.</p>
@@ -366,7 +366,7 @@ $$</p>
 <p><strong>The operator.</strong> $\varrho(A)=0$.</p>
 <p><strong>The spectrum.</strong> $\{0\}$, with multiplicity $1$.</p>
 <p><strong>Dimension, spin, full turn.</strong> $\dim_\mathbb{R}=1$, $s=0$, and $2s+1=1$. The full turn has operator $\varrho(-e_t)=\mathrm{id}$, so the sign is $+1$.</p>
-<h3 id="the-spinor-plane">The Spinor Plane</h3>
+<h3 id="the-plane">The Plane</h3>
 <p>This is the carrier of $s=\tfrac12$. Its weights are $\pm\tfrac12$, matching the Casimir of the slot computed in <em>The Slot</em>.</p>
 <p><strong>The subspace.</strong> Fix a unit real axis $\vec u_{\mathrm r}$ and the idempotent</p>
 <p>$$
@@ -404,7 +404,7 @@ $$</p>
 <p>Two other decompositions of the algebra exist, in two different categories, and neither is the Clebsch–Gordan one.</p>
 <p>From the star, $\mathbb{B}=\mathbb{B}_\Phi\oplus\mathbb{B}_\Psi$, the anti-Hermitian and Hermitian halves, of real dimensions $4+4=8$; the first contains the vector part.</p>
 <p>From the idempotent, $\mathbb{B}=S_+\oplus S_-$ as left modules, where $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, and each summand has real dimension $4$.</p>
-<p>The spinor plane occurs in neither as a summand: it is a complex line inside $S_+$, and not a left module over the whole algebra. The line, the plane and the vector part are three carriers, not three summands.</p>
+<p>The plane occurs in neither as a summand: it is a complex line inside $S_+$, and not a left module over the whole algebra. The line, the plane and the vector part are three carriers, not three summands.</p>
 <h2 id="three-and-no-more">Three and No More</h2>
 <p>The series produces the labels $0$ and $1$ on the two summands, and the slot produces the label $\tfrac12$; the two sections above read the three numbers a second time, from Casimir sums. This section proves that the list is complete: the biquaternion algebra carries no fourth carrier.</p>
 <p>The proof does not use the series, and this is deliberate. It classifies the two actions the algebra has on itself: the multiplication, which gives one simple module, and the conjugation, which gives two. The series and the classification agree, and their agreement is the strongest form of the statement.</p>
@@ -465,7 +465,7 @@ $$</p>
 <td>$+1$</td>
 </tr>
 <tr>
-<td>spinor plane $\Sigma$</td>
+<td>plane $\Sigma$</td>
 <td>$2$</td>
 <td>$L_u$</td>
 <td>the scalar $-\tfrac i2$</td>
@@ -525,9 +525,9 @@ $$</p>
 <p>A carrier carries a spin $s$. The closure places it in a subspace of $\mathbb{B}$. A carrier is a module, the question asks for subspaces, and the two are not the same object: the passage from one to the other is a step of its own. The step is a <strong>closure</strong>: to a carrier, attach a real subspace of $\mathbb{B}$ in which it sits and on which the action is defined.</p>
 <p><strong>Definition (closure).</strong> Let $W$ be a carrier with representation space $V_W$. A <strong>closure</strong> of $W$ is a real subspace $\overline{W}\subseteq\mathbb{B}$ that contains $V_W$, is invariant under the action of $W$, and is the smallest subspace of $\mathbb{B}$ with a further property, named by the rule of the case.</p>
 <p>The definition is deliberately incomplete, and the incompleteness is the content of this section. The further property is not the same in the four cases, and the four rules below are not one rule applied four times.</p>
-<p><strong>The four properties.</strong> For the line the property is being a complex subspace, since the line is real and the algebra has an $i$ to spend. For the plane no further property is needed: invariance under the whole group is the property, and it is the plane that fails to have it, not the definition. For the spinor space the property is containing both members of the Peirce pair. For the vector part the property is being the whole eigenspace of the conjugation.</p>
+<p><strong>The four properties.</strong> For the line the property is being a complex subspace, since the line is real and the algebra has an $i$ to spend. For the plane no further property is needed: invariance under the whole group is the property, and it is the plane that fails to have it, not the definition. For the left ideal the property is containing both members of the Peirce pair. For the vector part the property is being the whole eigenspace of the conjugation.</p>
 <p>The plane needs two steps and the other two need one.</p>
-<p>The closures are read in the order of the spins: the spin $0$ line closes to the centre; the spin $\tfrac12$ plane closes to the spinor space and then, in a second step, to the bispinor space; the spin $1$ vector part closes to the anti-Hermitian space. Four rules, four properties, four subspaces.</p>
+<p>The closures are read in the order of the spins: the spin $0$ line closes to the centre; the spin $\tfrac12$ plane closes to the left ideal and then, in a second step, to the operator space; the spin $1$ vector part closes to the anti-Hermitian space. Four rules, four properties, four subspaces.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -547,16 +547,16 @@ $$</p>
 <td>being a complex subspace</td>
 </tr>
 <tr>
-<td>spinor plane</td>
+<td>plane</td>
 <td>$2$</td>
-<td>spinor space $S_+\cong\mathbb{C}^2$</td>
+<td>left ideal $S_+\cong\mathbb{C}^2$</td>
 <td>$4$</td>
 <td>none: invariance under the whole group</td>
 </tr>
 <tr>
-<td>spinor space</td>
+<td>left ideal</td>
 <td>$4$</td>
-<td>a bispinor space, one per Peirce basis</td>
+<td>a operator space, one per Peirce basis</td>
 <td>$8$</td>
 <td>containing both members of the pair</td>
 </tr>
@@ -573,20 +573,20 @@ $$</p>
 <p><strong>The space.</strong> $\mathbb{C}e_t=\mathbb{R}e_t\oplus\mathbb{R}(ie_t)$, of real dimension $2$.</p>
 <p><strong>Why it is the closure of the line.</strong> The line is fixed pointwise by the conjugation, and the fixed space of the conjugation is exactly the centre: $uXu^{*}=X$ for every invertible $u$ holds only for the central elements. The line is real and the property named for it is being complex, so the closure takes the smallest complex subspace containing it, which is $\mathbb{C}e_t$: the line together with $ie_t$. That the result is the whole fixed space, and not merely a complex line through $e_t$, is a theorem about the conjugation and not a part of the rule.</p>
 <p><strong>The carrier inside.</strong> Every element of the centre is fixed, so the space carries the trivial carrier with multiplicity two: the lines $\mathbb{R}e_t$ and $\mathbb{R}(ie_t)$ are two copies of it, and they are the real and imaginary parts of one complex line. The spin is $s=0$.</p>
-<h3 id="the-bispinor-spaces">The Bispinor Spaces</h3>
+<h3 id="the-carrier-spaces">The Carrier Spaces</h3>
 <p><strong>The first step, and why it is forced.</strong> No real subspace of $\mathbb{B}$ of dimension $2$ is invariant under the whole rotation group. The plane $\Sigma$ is invariant under the rotations about its axis and under no others, and the smallest real subspace containing it and invariant under all of them has dimension $4$, which is $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$.</p>
 <p><em>Proof.</em> The plane is the complex line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$. For an element $X$ whose product $X\tilde\Pi_{\mathrm{id},+}$ is not a complex multiple of $\tilde\Pi_{\mathrm{id},+}$, the space $L_X\Sigma$ is not contained in $\Sigma$, and the transverse axis $\vec u_2$ is such an element. The real span of $\Sigma$ and $L_{\vec u_2}\Sigma$ is $S_+$, of real dimension $4$, and $S_+$ is closed under every $L_X$ and under $L_{iX}$. Hence the smallest invariant real subspace containing the plane is $S_+$.</p>
 <p>So the first closure is not a convenience, and it is not a matter of supplying $i$ either: the plane is a complex line already, and multiplication by $i$ acts inside it. What the plane lacks is the transverse direction. The image of the plane under left multiplication by the transverse axis, $L_{\vec u_2}\Sigma$, is a second complex line, and the real span of the two is $S_+$. The step is a step inside the ideal, from one complex line to two, and it adds two real dimensions.</p>
-<p><strong>The spinor space.</strong> $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec u_2\tilde\Pi_{\mathrm{id},+}\}$, of real dimension $4$ and complex dimension $2$. It is a minimal left ideal: no nonzero left subspace of it is invariant. It carries the spinor carrier, with weights $\pm\tfrac12$ and $s=\tfrac12$.</p>
+<p><strong>The left ideal.</strong> $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec u_2\tilde\Pi_{\mathrm{id},+}\}$, of real dimension $4$ and complex dimension $2$. It is a minimal left ideal: no nonzero left subspace of it is invariant. It carries the carrier of the half, with weights $\pm\tfrac12$ and $s=\tfrac12$.</p>
 <p><strong>The second step.</strong> The complementary idempotent $\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})=\tfrac12(e_t-i\vec u_{\mathrm r})=e_t-\tilde\Pi_{\mathrm{id},+}$ gives a second ideal $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$, also of real dimension $4$, and</p>
 <p>$$
 \mathbb{B}=S_+\oplus S_-,\qquad 4+4=8 .
 $$</p>
-<p>The two idempotents satisfy $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$ and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, so they form a <strong>Peirce basis</strong> and the sum is direct. Each axis therefore produces a <strong>bispinor space</strong>: the algebra $\mathbb{B}$ read through the Peirce basis of that axis, that is, the pair of spinor spaces and their sum.</p>
-<p><strong>The four corners.</strong> Each summand splits further. The four Peirce corners $\tilde\Pi_{\mathrm{id},\epsilon}\mathbb{B}\tilde\Pi_{\mathrm{id},\delta}$ with $\epsilon,\delta\in\{+,-\}$ have real dimension $2$ each, and the two spinor spaces are their grouping two by two.</p>
-<p><strong>The family, and why the plural.</strong> There is one bispinor space per Peirce basis, so there are infinitely many: one for each unit real axis, and two axes that differ by a sign give the same unordered pair, so the family is indexed by the real projective plane. For two distinct axes the spinor spaces differ, since each contains its own idempotent. The sum does not move, $\mathbb{B}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{B}$ for every axis.</p>
-<p>As sets the members of this family coincide, because each of them is $\mathbb{B}$. What varies is the splitting. The family is therefore a family of decompositions of one space and not a family of subspaces of it, and the naming keeps that apart: the spinor spaces are subspaces, and a bispinor space is the whole space together with a Peirce basis. A subspace is a subset, a bispinor space is a subset and a splitting, and the count of the first is two per axis while the count of the second is one per axis.</p>
-<p><strong>The set is the algebra, so a field valued in a bispinor space is a general element.</strong> $\tilde Q\in\mathbb{B}$, four complex coefficients and eight real, with no constraint beyond the equation the field satisfies; the Peirce basis supplies a splitting and not a condition, so no coefficient is set to zero and none is confined to a subspace. This is why the closure of the plane takes two steps and reaches the algebra itself: the first step repairs an invariance and adds the transverse line, the second step adds nothing to the set and only names a pair. The mass is what forces the second step, because $N$ vanishes on each ideal and the only nonzero value is the cross term $N(\tilde Q_++\tilde Q_-)=2B(\tilde Q_+,\tilde Q_-)$, which needs both summands present.</p>
+<p>The two idempotents satisfy $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$ and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, so they form a <strong>Peirce basis</strong> and the sum is direct. Each axis therefore produces a <strong>operator space</strong>: the algebra $\mathbb{B}$ read through the Peirce basis of that axis, that is, the pair of left ideals and their sum.</p>
+<p><strong>The four corners.</strong> Each summand splits further. The four Peirce corners $\tilde\Pi_{\mathrm{id},\epsilon}\mathbb{B}\tilde\Pi_{\mathrm{id},\delta}$ with $\epsilon,\delta\in\{+,-\}$ have real dimension $2$ each, and the two left ideals are their grouping two by two.</p>
+<p><strong>The family, and why the plural.</strong> There is one operator space per Peirce basis, so there are infinitely many: one for each unit real axis, and two axes that differ by a sign give the same unordered pair, so the family is indexed by the real projective plane. For two distinct axes the left ideals differ, since each contains its own idempotent. The sum does not move, $\mathbb{B}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{B}$ for every axis.</p>
+<p>As sets the members of this family coincide, because each of them is $\mathbb{B}$. What varies is the splitting. The family is therefore a family of decompositions of one space and not a family of subspaces of it, and the naming keeps that apart: the left ideals are subspaces, and a operator space is the whole space together with a Peirce basis. A subspace is a subset, a operator space is a subset and a splitting, and the count of the first is two per axis while the count of the second is one per axis.</p>
+<p><strong>The set is the algebra, so a field valued in a operator space is a general element.</strong> $\tilde Q\in\mathbb{B}$, four complex coefficients and eight real, with no constraint beyond the equation the field satisfies; the Peirce basis supplies a splitting and not a condition, so no coefficient is set to zero and none is confined to a subspace. This is why the closure of the plane takes two steps and reaches the algebra itself: the first step repairs an invariance and adds the transverse line, the second step adds nothing to the set and only names a pair. The mass is what forces the second step, because $N$ vanishes on each ideal and the only nonzero value is the cross term $N(\tilde Q_++\tilde Q_-)=2B(\tilde Q_+,\tilde Q_-)$, which needs both summands present.</p>
 <p><strong>The two idempotents and the two conjugations.</strong> The idempotents are exchanged by the natural conjugation, $\tilde\Pi_{\mathrm{id},+}^{\natural}=\tilde\Pi_{\mathrm{id},-}$, and each is fixed by the star, since $(i\vec u_{\mathrm r})^{*}=i\vec u_{\mathrm r}$ at a real axis. The two <strong>ideals</strong> are exchanged by neither, and indeed they cannot be: each is a left ideal, and the natural conjugation carries a left ideal to a right ideal.</p>
 <h3 id="the-anti-hermitian-space">The Anti-Hermitian Space</h3>
 <p><strong>The space.</strong> $\mathbb{B}_\Phi=\{X\in\mathbb{B}:X^{*}=-X\}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$, of real dimension $4$. This is the half the corpus calls the <strong>material part</strong> of an element, the other half $\mathbb{B}_\Psi=\mathbb{R}e_t\oplus i\mathfrak{k}$ being the informational part. It is a real subspace and not a complex one: multiplication by $i$ carries it to $\mathbb{B}_\Psi$.</p>
@@ -614,15 +614,15 @@ $$</p>
 <h3 id="the-spaces-together">The Spaces Together</h3>
 <p><strong>What the closures add.</strong> The centre adds the complex structure to a line. The first closure of the plane adds the transverse direction, which is the second complex line of the ideal; the second adds the second idempotent. The anti-Hermitian space adds the fixed line to the vector part. Four rules, each with its own property, and no two of them the same.</p>
 <p><strong>The dimensions.</strong> The carriers are $1,2,3$; the spaces are $2$, $4$, $8$, and $4$ for the vector part. The two lists are not proportional and no rule turns one into the other: the line doubles, the plane is squared and then doubled, the vector part gains one.</p>
-<p><strong>They are not a decomposition.</strong> One of the four is a bispinor space, and as a set it is the whole algebra; the sum of the four space dimensions is $2+4+8+4=18$, which is not $8$. The sum counts the same algebra several times over. The four spaces are four readings of one algebra, one for each action and one for the second step of the plane, and the decompositions of the algebra itself are three and of three different kinds: the Clebsch–Gordan split $V_1\oplus V_0$ of the complex algebra, the split $\mathbb{B}_\Phi\oplus\mathbb{B}_\Psi$ of the real algebra by the star, and the split $S_+\oplus S_-$ into left ideals by a Peirce basis. None of the four closure spaces is one of these pieces either.</p>
-<p><strong>The overlaps.</strong> The four spaces are not disjoint, and two inclusions say how they meet. The centre and the anti-Hermitian space intersect in the line $\mathbb{R}(ie_t)$. The spinor space lies inside the bispinor space, as one of its two summands. Nothing else overlaps: the plane meets $S_-$ only at the origin, and the vector part meets $\mathbb{B}_\Psi$ only at the origin.</p>
-<p><strong>The order of the steps.</strong> The rotation acts; the action has three carriers; each carrier closes into a space. The first step is a question about the group, the second about the modules, the third about the subspaces. A statement about a carrier and a statement about its closure are different statements, and the two are kept apart by the naming: the line and the centre, the plane and the spinor space, the vector part and the anti-Hermitian space.</p>
+<p><strong>They are not a decomposition.</strong> One of the four is a operator space, and as a set it is the whole algebra; the sum of the four space dimensions is $2+4+8+4=18$, which is not $8$. The sum counts the same algebra several times over. The four spaces are four readings of one algebra, one for each action and one for the second step of the plane, and the decompositions of the algebra itself are three and of three different kinds: the Clebsch–Gordan split $V_1\oplus V_0$ of the complex algebra, the split $\mathbb{B}_\Phi\oplus\mathbb{B}_\Psi$ of the real algebra by the star, and the split $S_+\oplus S_-$ into left ideals by a Peirce basis. None of the four closure spaces is one of these pieces either.</p>
+<p><strong>The overlaps.</strong> The four spaces are not disjoint, and two inclusions say how they meet. The centre and the anti-Hermitian space intersect in the line $\mathbb{R}(ie_t)$. The left ideal lies inside the operator space, as one of its two summands. Nothing else overlaps: the plane meets $S_-$ only at the origin, and the vector part meets $\mathbb{B}_\Psi$ only at the origin.</p>
+<p><strong>The order of the steps.</strong> The rotation acts; the action has three carriers; each carrier closes into a space. The first step is a question about the group, the second about the modules, the third about the subspaces. A statement about a carrier and a statement about its closure are different statements, and the two are kept apart by the naming: the line and the centre, the plane and the left ideal, the vector part and the anti-Hermitian space.</p>
 <h2 id="discussion">Discussion</h2>
 <p><strong>The four steps.</strong> The article proceeds in four steps, and the order is the whole point. <em>The Clebsch–Gordan Decomposition</em> comes first: the algebra is the square of one slot, the series turns that square into two summands, and the two projectors built from the natural conjugation place them as the centre and the vector part, with the labels $0$ and $1$ read at the general axis. <em>The Slot</em> then identifies the label of the factor, $\tfrac12$, from the Casimir of the left-regular generators, and <em>The Product</em> reads the labels $0$ and $1$ a second time, on the tensor square and from the total Casimir. In <em>The Carriers</em> each label is read as a real subspace of $\mathbb{B}$ of dimension $2s+1$, the dimension and the action forcing the assignment, and the one-sided carrier is the slot realized by a minimal left ideal. In <em>The Closure of a Carrier</em> each carrier is placed in a subspace of $\mathbb{B}$ by a rule named for that carrier. <em>Three and No More</em> proves, without the series, that the list is complete, and <em>The Quadratic Element</em> reads the same three values $s(s+1)$ from one central element of the algebra.</p>
-<p><strong>What is established.</strong> The decomposition $\mathbb{B}\cong V_1\oplus V_0$, with the two projectors and their equivariance; three carriers of real dimensions $1$, $2$, $3$; the actions trivial, by left multiplication, and by conjugation; the weights $\{0\}$, $\{\pm\tfrac12\}$ and $\{\pm1,0\}$ obtained from the two identities without any array; the spins $0,\tfrac12,1$; the identity $2s+1=\dim_\mathbb{R}$ checked in the three cases and covering every carrier, because the list is complete and the completeness is proved; the full-turn sign $(-1)^{2s}$, with the $-1$ visible as a half turn of the plane; the quadratic element, whose values on the three carriers are $s(s+1)$; and the closures — the centre, the spinor and bispinor spaces, and the anti-Hermitian space.</p>
+<p><strong>What is established.</strong> The decomposition $\mathbb{B}\cong V_1\oplus V_0$, with the two projectors and their equivariance; three carriers of real dimensions $1$, $2$, $3$; the actions trivial, by left multiplication, and by conjugation; the weights $\{0\}$, $\{\pm\tfrac12\}$ and $\{\pm1,0\}$ obtained from the two identities without any array; the spins $0,\tfrac12,1$; the identity $2s+1=\dim_\mathbb{R}$ checked in the three cases and covering every carrier, because the list is complete and the completeness is proved; the full-turn sign $(-1)^{2s}$, with the $-1$ visible as a half turn of the plane; the quadratic element, whose values on the three carriers are $s(s+1)$; and the closures — the centre, the left ideals and the operator spaces, and the anti-Hermitian space.</p>
 <p><strong>What it means.</strong> The three numbers $1,2,3$ are the real dimensions of three carriers, and the label $s$ is the largest weight of each, so the identity that relates them relates two counts of the same nature. Two of the three labels come from the series and one from the factor that the series squares: the algebra decomposes, and the slot does not. The closure then places each carrier in the algebra, at the cost of one complex structure, one transverse direction, one second idempotent, and one fixed line.</p>
 <p><strong>Limitations.</strong> The article studies the conjugation by the invertibles with $uu^{*}=e_t$. It does not study the conjugation by the general invertible elements, which does not preserve the pure part. It does not study products of carriers, or the bracket as a structure. And it states the closure of the three carriers only.</p>
-<p><strong>Two questions left open.</strong> The first is whether the completeness of the list can be proved without classifying the two actions one at a time, that is, whether the series alone can be shown to exhaust the carriers of the algebra; the quadratic element is a second reading of the three numbers and not such a proof. The second is whether the bispinor family has a canonical member, that is, whether the axis can be fixed by a condition internal to the algebra; on the three carriers the axis is a free parameter, and nothing in the algebra singles one out.</p>
+<p><strong>Two questions left open.</strong> The first is whether the completeness of the list can be proved without classifying the two actions one at a time, that is, whether the series alone can be shown to exhaust the carriers of the algebra; the quadratic element is a second reading of the three numbers and not such a proof. The second is whether the family of operator spaces has a canonical member, that is, whether the axis can be fixed by a condition internal to the algebra; on the three carriers the axis is a free parameter, and nothing in the algebra singles one out.</p>
 <h2 id="appendix">Appendix</h2>
 <h3 id="a1-conventions">A.1 Conventions</h3>
 <div class="table-scroll"><table>
@@ -715,11 +715,11 @@ $$</p>
 </tr>
 <tr>
 <td>$\Sigma=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$</td>
-<td>the spinor plane, dimension $2$ over $\mathbb{R}$</td>
+<td>the plane, dimension $2$ over $\mathbb{R}$</td>
 </tr>
 <tr>
 <td>$S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$</td>
-<td>the spinor spaces, dimension $4$ over $\mathbb{R}$</td>
+<td>the left ideals, dimension $4$ over $\mathbb{R}$</td>
 </tr>
 <tr>
 <td>$\varrho$</td>
@@ -738,16 +738,16 @@ $$</p>
 <li>$\operatorname{ad}_X=L_X-R_X$.</li>
 <li>$\operatorname{Ad}_u=L_uR_{u^{*}}$ for $uu^{*}=e_t$, and there $R_{u^{*}}=R_{u^{-1}}$.</li>
 <li>$\operatorname{Ad}_{uv}=\operatorname{Ad}_u\operatorname{Ad}_v$ and $\operatorname{Ad}_{e_t}=\mathrm{id}$.</li>
-<li>$\varrho(\operatorname{Ad}_uX)=\varrho(u)\varrho(X)\varrho(u)^{-1}$ for the spinor action and for the adjoint action.</li>
+<li>$\varrho(\operatorname{Ad}_uX)=\varrho(u)\varrho(X)\varrho(u)^{-1}$ for the plane action and for the adjoint action.</li>
 <li>$\varrho(\exp X)=\exp\varrho(X)$.</li>
 <li>$\operatorname{Ad}_{\exp X}=\exp(\operatorname{ad}_X)$.</li>
 </ol>
-<p><em>Proof.</em> Items 1 and 2 are the associativity of the product and the definition of the bracket. Item 3 is $uYu^{*}=(uY)u^{*}$. Item 4 is associativity again. Item 5: for the spinor action, $L_{uXu^{*}}=L_uL_XL_{u^{*}}$ by item 1 and $L_{u^{*}}=L_u^{-1}$; for the adjoint action, $\operatorname{ad}_{uXu^{*}}=\operatorname{Ad}_u\operatorname{ad}_X\operatorname{Ad}_u^{-1}$, checked by applying both sides to $Y$ and using item 4. Item 6 is the exponential series, whose terms are the powers of the operator. Item 7 is item 6 applied to the adjoint action, whose derived map is the commutator.</p>
+<p><em>Proof.</em> Items 1 and 2 are the associativity of the product and the definition of the bracket. Item 3 is $uYu^{*}=(uY)u^{*}$. Item 4 is associativity again. Item 5: for the plane action, $L_{uXu^{*}}=L_uL_XL_{u^{*}}$ by item 1 and $L_{u^{*}}=L_u^{-1}$; for the adjoint action, $\operatorname{ad}_{uXu^{*}}=\operatorname{Ad}_u\operatorname{ad}_X\operatorname{Ad}_u^{-1}$, checked by applying both sides to $Y$ and using item 4. Item 6 is the exponential series, whose terms are the powers of the operator. Item 7 is item 6 applied to the adjoint action, whose derived map is the commutator.</p>
 <p><strong>Corollary (the exponential form).</strong> For the rotor $\tilde u_{\mathrm r}$ and the generator $A=A(\vec u_{\mathrm r})$,</p>
 <p>$$
 \varrho(\tilde u_{\mathrm r})=\exp\bigl(\theta_{\mathrm{axr}}\varrho(A)\bigr)
 $$</p>
-<p>for both the spinor and the adjoint action.</p>
+<p>for both the plane and the adjoint action.</p>
 <p><em>Proof.</em> By item 6 it suffices to compute the derived map on $\vec u_{\mathrm r}$, which is $\varrho(\vec u_{\mathrm r})=2\varrho(A)$, and to replace the exponent $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ accordingly.</p>
 <p><strong>Corollary (the eigenvalues of a rotor).</strong> The eigenvalues of $\varrho(\tilde u_{\mathrm r})$ are $e^{i\theta_{\mathrm{axr}}\lambda}$, where $\lambda$ runs over the weights.</p>
 <h3 id="a3-the-three-computations">A.3 The Three Computations</h3>
@@ -788,7 +788,7 @@ $$</p>
 <ul>
 <li><a href="the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html">The Clebsch–Gordan Decomposition of the Biquaternion Algebra</a>, for the series, the two projectors, the Casimir as the projector and the coefficients</li>
 <li><a href="the-spin-zero-centre-subspace.html">Introduction to the Spin-Zero Centre Subspace</a>, for the line and the centre taken on their own, with the proof that the fixed space is exactly the centre and that no other complex line is invariant</li>
-<li><a href="the-spin-half-bispinor-spaces.html">Introduction to the Spin-Half Bispinors Spaces</a>, for the plane, the two spinor spaces and the infinite family of bispinor spaces</li>
+<li><a href="the-spin-half-biquaternion-space.html">Introduction to the Spin-Half Biquaternion Space</a>, for the plane, the two left ideals and the infinite family of operator spaces</li>
 <li><a href="the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>, for the vector part, the cross product operator and the split $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$</li>
 <li><a href="the-minimal-left-ideals-of-the-biquaternion-algebra.html">The Minimal Left Ideals of the Biquaternion Algebra</a>, for the idempotents, the minimality and the splitting of the algebra</li>
 <li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of the Biquaternion Algebra</a>, for the basis, the frame group and the system of Peirce units</li>

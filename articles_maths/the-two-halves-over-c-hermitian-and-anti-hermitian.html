@@ -73,7 +73,7 @@
         <h1 id="the-two-halves-over-math0-hermitian-and-anti-hermitian"><strong>The Two Halves over $\mathbb{C}$: Hermitian and Anti-Hermitian</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p><strong>Over the complex field the conjugate transpose cuts the algebra into the Hermitian matrices and the anti-Hermitian ones, and the cut is even: two real subspaces of the same real dimension $n^{2}$, unlike the unequal halves of the transpose over $\mathbb{R}$.</strong></p>
-<p>The article proves the direct sum, computes the dimensions, identifies the anti-Hermitian half with the Lie algebra $\mathfrak{u}(n)$ and with $i$ times the Hermitian half, and settles the orthogonality question: the two halves are orthogonal for the real part of the trace form and not for the form itself. It computes the inertia of the trace bilinear form on each half, which is $(n^{2},0)$ and $(0,n^{2})$, and it reads the exponentials, which are the unitary group and the positive definite Hermitian matrices. It assumes <em>The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric</em> for the real case and <em>The Involutions over $\mathbb{R}$ and over $\mathbb{C}$</em> for the classification of the conjugate transpose among the involutions. It defers the spectral theorems to <em>The Spectral Theorem: the Hermitian Case</em> and <em>The Spectral Theorem: the Anti-Hermitian Case and the Reality of the Spectrum</em>, and the polar decomposition to <em>The Polar Decomposition from the Two Halves</em>.</p>
+<p>The article proves the direct sum, computes the dimensions, identifies the anti-Hermitian half with the Lie algebra $\mathfrak{u}(n)$ and with $i$ times the Hermitian half, reads one real triple in its two dressings, and settles the orthogonality question: the two halves are orthogonal for the real part of the trace form and not for the form itself. It computes the inertia of the trace bilinear form on each half, which is $(n^{2},0)$ and $(0,n^{2})$, and it reads the exponentials, which are the unitary group and the positive definite Hermitian matrices. It assumes <em>The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric</em> for the real case and <em>The Involutions over $\mathbb{R}$ and over $\mathbb{C}$</em> for the classification of the conjugate transpose among the involutions. It defers the spectral theorems to <em>The Spectral Theorem: the Hermitian Case</em> and <em>The Spectral Theorem: the Anti-Hermitian Case and the Reality of the Spectrum</em>, and the polar decomposition to <em>The Polar Decomposition from the Two Halves</em>.</p>
 <h2 id="the-split">The Split</h2>
 <p><strong>Every complex matrix is Hermitian plus anti-Hermitian, uniquely.</strong> With $A^{*}=\bar A^{\mathsf T}$,</p>
 <p>$$
@@ -118,6 +118,41 @@ $$</p>
 $$</p>
 <p>so the bilinear form $B(A,B)=\operatorname{tr}(AB)$ is positive definite on the Hermitian half of dimension $n^{2}$ and negative definite on the anti-Hermitian half of the same dimension. The total inertia is $(n^{2},n^{2})$, a split form, against the Euclidean form $\operatorname{tr}(A^{*}B)$ which is positive definite on the whole algebra.</p>
 <p><strong>The two forms must not be confused.</strong> The form $\operatorname{tr}(A^{*}B)$ is the Hilbert–Schmidt form, positive definite and used for the metric; the form $\operatorname{tr}(AB)$ is the trace bilinear form, indefinite and used for the adjoints and for the Killing form. On the Hermitian half the first restricts to the second, and on the anti-Hermitian half the two differ by a sign. The article <em>The Hilbert–Schmidt Form</em> keeps the two apart.</p>
+<h2 id="the-triple-of-an-axis-dressed-twice">The Triple of an Axis, Dressed Twice</h2>
+<p><strong>One datum, two elements.</strong> A direction in space is three real numbers. The algebra dresses the triple twice, and the two dresses have opposite squares and fall in opposite halves.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>from the same real triple $(u_x,u_y,u_z)$</th>
+<th>element</th>
+<th>half</th>
+<th>square</th>
+<th>what it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>undressed, $\vec u=u_x\vec e_x+u_y\vec e_y+u_z\vec e_z$</td>
+<td>$\vec u$</td>
+<td>$\mathbb{B}_{\Phi}$, anti-Hermitian</td>
+<td>$-e_t$</td>
+<td>the axis of a rotor: $\exp(\theta\vec u/2)$ is periodic with period $4\pi$ and $R(2\pi)=-1$, the double cover</td>
+</tr>
+<tr>
+<td>dressed by the central $i$, $i\vec u=u_x\,i\vec e_x+u_y\,i\vec e_y+u_z\,i\vec e_z$</td>
+<td>$i\vec u$</td>
+<td>$\mathbb{B}_{\Psi}$, Hermitian</td>
+<td>$+e_t$</td>
+<td>a root of $+1$; its spectral projectors are the two outcomes of a direction</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The exchange is exact, and it is the mirror relation.</strong> The star is antilinear, $(iX)^{*}=-iX^{*}$, so $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$ with no residual. A real vector is anti-Hermitian and its $i$-multiple is Hermitian: the generator of a rotation and the observable of a direction are one real triple, and the central $i$ is what moves the triple across the split. This is the bridge of §<em>The Two Forms</em> read on a single vector.</p>
+<p><strong>Neither dress is optional.</strong> With the real vector alone, $\vec e_z^{\,2}=-e_t$, and</p>
+<p>$$
+\Bigl(\tfrac12(e_t+\vec e_z)\Bigr)^{2}=\tfrac14\bigl(e_t+2\vec e_z+\vec e_z^{\,2}\bigr)=\tfrac12\vec e_z\ \ne\ \tfrac12(e_t+\vec e_z):
+$$</p>
+<p>the element is not idempotent, no Peirce decomposition exists, and the construction returns nothing. A real unit vector is a root of $-1$; the root of $+1$ is its $i$-multiple, and the two are the same three real numbers.</p>
 <h2 id="the-exponential-of-each-half">The Exponential of Each Half</h2>
 <p><strong>The exponential of an anti-Hermitian matrix is unitary.</strong> If $K^{*}=-K$ then</p>
 <p>$$
@@ -130,7 +165,7 @@ e^{iH}\in\mathrm{U}(n),\qquad e^{H}\ \text{Hermitian and positive definite},
 $$</p>
 <p>the second because the eigenvalues of $e^{H}$ are $e^{\lambda_k}&gt;0$ with $\lambda_k$ real. Conversely every positive definite Hermitian matrix is $e^{H}$ for a unique Hermitian $H=\log P$, so $\exp$ is a bijection from the Hermitian half onto the positive cone.</p>
 <p><strong>The two exponentials generate the group and the cone.</strong> The polar decomposition of an invertible element is $A=UP$ with $U$ unitary and $P$ positive definite, and the two factors are the exponentials of the two halves of the polar data. The decomposition is proved in <em>The Polar Decomposition from the Two Halves</em>; the version for the group $GL_n(\mathbb{C})$ is the Cartan decomposition of <em>The Cartan Decomposition of $\mathrm{GL}_n(\mathbb{C})$</em>.</p>
-<h2 id="the-case-math95">The Case $n=2$</h2>
+<h2 id="the-case-math118">The Case $n=2$</h2>
 <p><strong>At $n=2$ the split is $8=4+4$ in real dimensions.</strong> The Hermitian half is spanned over $\mathbb{R}$ by $\mathrm{I},\sigma_1,\sigma_2,\sigma_3$, and the anti-Hermitian half is $i$ times it, spanned by $i\mathrm{I},i\sigma_1,i\sigma_2,i\sigma_3$. This is the cleanest instance of the equal split, and it is the reason the biquaternion algebra is read through the Hermitian and anti-Hermitian halves rather than through the symmetric and antisymmetric ones.</p>
 <p><strong>The two halves are the two sectors of the biquaternion reading.</strong> A Hermitian element of $M_2(\mathbb{C})$ corresponds to a biquaternion whose four coordinates satisfy a reality condition, and an anti-Hermitian element to one with $i$ times that condition. The Peirce idempotents $\tilde\Pi_{\mathrm{id},\pm}$ are Hermitian, so they lie in the first half; the companion nilpotents $\vec\Pi_{\mathrm{nil},+-}$ and $\vec\Pi_{\mathrm{nil},-+}$ are neither Hermitian nor anti-Hermitian, since they satisfy $\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},+-}^{*}$ and their squares vanish. The mixed corners of the Peirce decomposition therefore leave both halves, which is the algebraic reason the Peirce frame is not a Hermitian frame.</p>
 <h2 id="summary">Summary</h2>
