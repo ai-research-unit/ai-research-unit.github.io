@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Connection Is a Derivation (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A one-form defines a product-preserving connection on the algebra bundle if and only if it takes values in the derivations of, which are the inner…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-connection-is-a-derivation-simplified"><strong>The Connection Is a Derivation (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-connection-is-a-derivation.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A one-form defines a product-preserving connection on the algebra bundle if and only if it takes values in the derivations of $\mathbb{B}$, which are the inner ones and form the six-real-dimensional scalar-free subspace $\mathbb{C}\mathfrak{k}$; the corpus's connection already takes values there, so it is already the algebra bundle's connection, and what remains a genuine condition is metric compatibility.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}=\mathsf{M}_{2}(\mathbb{C})$ the biquaternion algebra; $\mathrm{Der}(\mathbb{B})=\mathbb{B}/\mathbb{C}e_t=\mathfrak{sl}(2,\mathbb{C})$ the derivations; $\mathbb{C}\mathfrak{k}$ the scalar-free subspace, the span of $\vec e_{\imath}$ and $i\vec e_{\imath}$; $\vec\Gamma_{\imath}$ the connection one-form; $\omega_{ab\imath}$ the spin connection; $N_{\mathrm{cont},k\imath\jmath}$ the contorsion; $\mathrm{PGL}(2,\mathbb{C})$ the automorphism group.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p>Every derivation of $\mathsf{M}_{2}(\mathbb{C})$ is inner, $Q\mapsto[X,Q]$, with kernel the centre, so $\mathrm{Der}(\mathbb{B})=\mathbb{B}/\mathbb{C}e_t=\mathfrak{sl}(2,\mathbb{C})$: three complex dimensions, six real, the corpus's scalar-free subspace.</p>
+</li>
+<li>
+<p>A transport $Q\mapsto Q+dt\,[X,Q]$ is multiplicative because the commutator obeys the Leibniz rule, $[X,QQ']=[X,Q]Q'+Q[X,Q']$; and differentiating any multiplicative one-parameter family gives a derivation. Hence <strong>product-preserving if and only if derivation-valued</strong>.</p>
+</li>
+<li>
+<p>The scalar direction fails on purpose: transport along $e_t$ is $Q\mapsto(1+\theta\,dt)Q$, a dilation, and $(1+\theta\,dt)(QQ')\neq\bigl((1+\theta\,dt)Q\bigr)\bigl((1+\theta\,dt)Q'\bigr)$ at first order. That is why the condition is <em>traceless</em>, and why $\mathbb{B}/\mathbb{C}e_t$ and not $\mathbb{B}$.</p>
+</li>
+<li>
+<p>Route Three writes $\vec\Gamma_{\imath}$ "in the Lie subspace", and the Lie subspace is $\mathbb{C}\mathfrak{k}=\mathrm{Der}(\mathbb{B})$. So the third clause of the debt sentence — "and its connection" — has been false since that article was written, in the opposite direction to the one assumed: the bundle was missing, the connection was not.</p>
+</li>
+<li>
+<p>Derivation-valuedness is weaker than metric compatibility. Metric compatibility makes $\omega_{ab\imath}$ antisymmetric in the frame pair, which puts it in $\mathfrak{so}(1,3)\cong\mathrm{Der}(\mathbb{B})$; the converse fails, because a contorsion that is not totally antisymmetric gives a derivation-valued connection that is not metric compatible. Metric compatibility cuts the twenty-four contorsion components to four.</p>
+</li>
+<li>
+<p>The holonomy of the connection lies in $\mathrm{Aut}(\mathbb{B})=\mathrm{PGL}(2,\mathbb{C})$, because the path-ordered exponential of a derivation-valued one-form is a product-preserving map. That is the precise sense of the corpus's remark that the holonomy leaves the algebra.</p>
+</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A connection preserves the fibre product exactly when its one-form is a derivation, the derivations are the scalar-free subspace, and the corpus's connection already lives there — so the connection was never missing, only the citation was.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full converse proof by differentiating a one-parameter family; the comparison with the associated-bundle definition; the two worked checks (the flat rigid frame and a metric-compatible tetrad); the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the derivation space and its identification with the scalar-free subspace; the Leibniz proof in both directions; the dilation argument; the corpus sentence and its inversion; the contorsion count; the holonomy statement; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

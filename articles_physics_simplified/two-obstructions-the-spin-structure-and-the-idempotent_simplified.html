@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Obstructions: the Spin Structure and the Idempotent (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The algebra bundle needs no spin structure, but the corpus&#x27;s two sentences about are right: the Dirac field transforms by left multiplication, that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-obstructions-the-spin-structure-and-the-idempotent-simplified"><strong>Two Obstructions: the Spin Structure and the Idempotent (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/two-obstructions-the-spin-structure-and-the-idempotent.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The algebra bundle needs no spin structure, but the corpus's two sentences about $w_{2}$ are right: the Dirac field transforms by left multiplication, that action does not descend to $\mathrm{SO}^{+}(1,3)$, and its bundle exists exactly when $w_{2}(TM)=0$. A chiral field needs one more thing — a chiral axis at each point, equivalently a field of idempotents — obstructed by the Euler class of the spacelike three-plane bundle in $H^{3}$, which vanishes on $\mathbb{R}\times\Sigma$.</p>
+<p><strong>Symbols:</strong> $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ the algebra bundle; $\tilde P$ a lift of $P$ to $\mathrm{SL}(2,\mathbb{C})$; $w_{2}\in H^{2}(M;\mathbb{Z}/2)$; $\tilde\Pi=\tfrac12(e_t+i\vec u)$ the idempotent that cuts out a chiral half, a point of $S^{2}$; $E\subset TM$ the spacelike three-plane bundle; $e(E)\in H^{3}(M;\mathbb{Z})$ its Euler class.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p>The sign argument covers the automorphism action only. $(-\Lambda)Q(-\Lambda)^{-1}=\Lambda Q\Lambda^{-1}$, so the algebra bundle descends to $\mathrm{SO}^{+}(1,3)$ and needs no lift. It says nothing about any field whose gluing is different.</p>
+</li>
+<li>
+<p>The Dirac field is such a field. Its equation is a left multiplication, so its gluing is $\tilde\Xi\mapsto\Lambda\tilde\Xi$; on $\mathsf{M}_{2}(\mathbb{C})$ that acts on the row index and leaves the column index inert, so it is two copies of the defining representation of $\mathrm{SL}(2,\mathbb{C})$, and $-\mathbb{1}$ acts as $-\mathbb{1}$.</p>
+</li>
+<li>
+<p>Therefore the bundle of one-sided fields exists exactly when $P$ lifts to $\mathrm{SL}(2,\mathbb{C})$, which is exactly when $w_{2}(TM)=0$. <strong>The corpus's sentence is confirmed, and its scope is now exact: it is about the one-sided field, not about the algebra.</strong></p>
+</li>
+<li>
+<p>The chiral field needs a second structure: a chiral axis. The half depends on the point through $\vec u\in S^{2}$, so a global chiral half is a unit vector field on $E$ — a section of its unit sphere bundle — which exists iff $E$ has a nowhere-zero section, iff $e(E)=0$, with $e(E)\in H^{3}$ of the base, reducing to $w_{3}$.</p>
+</li>
+</ol>
+<p>One axis is all it needs, and an axis is not a frame: $e(E)=0$ splits $E\cong L\oplus\varepsilon^{1}$ with $L$ rank two, and $E$ is trivial only when the integral lift of $w_{2}$ — $e(L)$ — also vanishes. Neither $e(E)$ nor $w_{2}(E)$ sees that class. The frame the gravity articles posit is stronger than the class and supplies the axis outright.</p>
+<ol>
+<li>
+<p>On $\mathbb{R}\times\Sigma$ with $\Sigma$ closed and $E=T\Sigma$, $e(E)=\chi(\Sigma)[\Sigma]=0$, because the Euler characteristic of a closed odd-dimensional manifold vanishes.</p>
+</li>
+<li>
+<p>Neither class occurs on any base the series names, and this is not luck. A product $\mathbb{R}\times\Sigma$ with $\Sigma$ an orientable three-manifold has $TM\cong\varepsilon^{1}\oplus T\Sigma$ with $T\Sigma$ trivial by Stiefel, so it is parallelisable and a fortiori spin; the stationary exteriors are $\mathbb{R}^{2}\times S^{2}$, where $w_{2}=w_{2}(TS^{2})=c_{1}\bmod 2=0$ because $c_{1}(TS^{2})=\pm2[S^{2}]$. And the corpus's frame field is itself a trivialisation, which forbids every characteristic class outright. The two sentences are therefore true of the boundary of the corpus's model class and of nothing inside it.</p>
+</li>
+<li>
+<p>The two classes are not comparable: $H^{2}(\mathbb{Z}/2)$ against $H^{3}(\mathbb{Z})$. They obstruct different objects — the gluing of the one-sided field, and the existence of the chiral subspace inside a field that already exists.</p>
+</li>
+<li>
+<p>$\mathbb{C}P^{2}$ with a point removed separates the two consequences: the algebra bundle exists, every two-sided field exists, and the Dirac field does not, because $w_{2}\neq0$.</p>
+</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The algebra bundle is unobstructed, the Dirac field is obstructed by $w_{2}$ because its action is one-sided, and the chiral field is additionally obstructed by the Euler class of the spacelike three-plane bundle — which vanishes on $\mathbb{R}\times\Sigma$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The sketch of the lifting obstruction through the connecting map of $1\to\mathbb{Z}/2\to\mathrm{Spin}(1,3)\to\mathrm{SO}^{+}(1,3)\to1$; the remark on the mass term not changing the gluing; the Poincaré–Hopf remark on closed bases; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the sign argument and its scope; the left-regular representation and the visible sign; the $w_{2}$ theorem; the chiral half as a unit vector field, the degree of its class, and the fact that an axis is not a frame; the $\chi(\Sigma)=0$ vanishing; the two theorems that every base the series names is spin, with the table; the independence of the two classes; the $\mathbb{C}P^{2}$ example; the open questions, with the base question marked answered.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

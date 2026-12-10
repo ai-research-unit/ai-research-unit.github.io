@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Algebra Bundle over a Curved Base (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bundle the gravity series records as missing is the bundle associated to the orthonormal frame bundle by the algebra&#x27;s own automorphism group…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-algebra-bundle-over-a-curved-base-simplified"><strong>The Algebra Bundle over a Curved Base (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-algebra-bundle-over-a-curved-base.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bundle the gravity series records as missing is the bundle associated to the orthonormal frame bundle by the algebra's own automorphism group, $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$; its fibres are algebras because the gluing is by inner automorphisms; it needs no spin structure, because $\Lambda$ and $-\Lambda$ induce the same automorphism; and the one-sided Dirac field is a different bundle with a different gluing, which is where $w_{2}$ enters.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ the biquaternion algebra, $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ its material and informational sectors; $P\to M$ the oriented orthonormal frame bundle of $g$ with structure group $\mathrm{SO}^{+}(1,3)$; $g_{\alpha\beta}$ its transition functions and $\Lambda_{\alpha\beta}$ a lift to $\mathrm{SL}(2,\mathbb{C})$; $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ the algebra bundle; $\tilde E_{\Phi,\imath}$ the frame field; $w_{2}$ the second Stiefel–Whitney class; $S_{\pm}$ the two chiral halves.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p>An associated bundle glues by a group that acts on the fibre. When the group acts by algebra automorphisms, the product survives the gluing fibrewise, and that — not the dimension count — is what makes the fibres algebras.</p>
+</li>
+<li>
+<p>Every automorphism of $\mathbb{B}=\mathsf{M}_{2}(\mathbb{C})$ is inner, so $\mathrm{Aut}(\mathbb{B})=\mathrm{PGL}(2,\mathbb{C})\cong\mathrm{SO}^{+}(1,3)$, six real dimensions.</p>
+</li>
+<li>
+<p>$\Lambda$ and $-\Lambda$ induce the same automorphism, so the structure group is $\mathrm{SO}^{+}(1,3)$ and not its double cover: no lift of the transition functions is needed, hence <strong>no spin structure and no condition on $w_{2}$</strong>. The algebra bundle exists over every oriented, time-oriented Lorentzian four-manifold, including $T^{2}\times S^{2}$, which admits no spin structure at all.</p>
+</li>
+<li>
+<p>Two actions of the same group are not interchangeable. The automorphism action $Q\mapsto\Lambda Q\Lambda^{-1}$ preserves the product and descends, and is the gluing of the frame, the connection and the material sector. The left action $Q\mapsto\Lambda Q$ preserves neither and does not descend, and is the gluing of the Dirac and Weyl fields; it is two copies of the Weyl spinor, $-1$ acts as $-1$, and the bundle needs the double cover.</p>
+</li>
+<li>
+<p>$\mathcal{B}\cong(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$: the scalar line and the bivectors, not $TM\oplus TM$. Triviality follows from a trivial $TM$ and not conversely; the criterion the article uses is the existence of a global frame, and $T^{2}\times S^{2}$ is the case where the frame and the spinor bundle both fail and the bundle of algebras exists anyway.</p>
+</li>
+<li>
+<p>The bundle comes with no metric, no selected frame, no connection and no split into chiral halves. The Dirac field being "an element of $\mathbb{B}$" is a statement about the fibre and stays true; the gluing of the Dirac field is not the gluing of the algebra.</p>
+</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The missing bundle is the frame bundle associated to the algebra by its own automorphism group, its fibres are algebras because inner automorphisms preserve the product, and it exists without a spin structure — the double cover is needed by the one-sided field, not by the algebra.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit quotient construction with its cocycle check; the discussion of the norm-preserving two-sided action and why the bundle does not need it; the section-versus-global-frame argument in full; the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the five steps and their costs; the Skolem–Noether descent to $\mathrm{SO}^{+}(1,3)$; the invisible sign and why the <em>algebra</em> bundle needs no spin structure, with the scope stated: the one-sided field does; the two-action table and the reason the left action fails; $\mathcal{B}\cong(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$ and why not $TM\oplus TM$; the four-base table; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

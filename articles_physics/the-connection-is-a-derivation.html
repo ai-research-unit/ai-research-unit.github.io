@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Connection Is a Derivation — Biquaternion Universe</title>
+  <meta name="description" content="The debt sentence of the gravity series has three clauses — &quot;that bundle, its structure group and its connection are not constructed&quot; — and The Algebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-connection-is-a-derivation"><strong>The Connection Is a Derivation</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-connection-is-a-derivation_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p>The debt sentence of the gravity series has three clauses — "that bundle, its structure group and its connection are not constructed" — and <em>The Algebra Bundle over a Curved Base</em> closes the first two. This article closes the third, and it closes it in an unusual way: the connection is not missing, and it has not been missing since Route Three of <em>Curved Spacetime and the Biquaternion Framework</em> was written. What has been missing is the observation that the object already written down is a connection <em>of that bundle</em>, which is a statement about which subspace of the algebra its one-form takes values in.</p>
+<p>The article's content is one equivalence. A connection on a bundle whose fibres are algebras preserves the fibre product if and only if its one-form takes values in the derivations of the algebra, and for $\mathbb{B}=\mathsf{M}_{2}(\mathbb{C})$ those are the traceless elements, $\mathbb{B}/\mathbb{C}e_t=\mathbb{C}\mathfrak{k}$, the six-real-dimensional scalar-free subspace the corpus already uses for its connection. The corpus's connection takes values there, so the corpus's connection is already the algebra bundle's.</p>
+<p>The article states at once what this is not. It is not a derivation of the connection from the algebra, and it is not a selection principle. Every scalar-free one-form is allowed, which is a permission and says nothing about which one the dynamics picks. The corpus's own line — that the algebra "supplies nothing that determines" the connection — remains exactly true, and §<em>What the Proposition Does Not Give</em> restates it so that the equivalence cannot be mistaken for a derivation.</p>
+<h2 id="the-derivations-of-the-algebra">The Derivations of the Algebra</h2>
+<p><strong>All derivations are inner.</strong> $\mathbb{B}=\mathsf{M}_{2}(\mathbb{C})$ is central simple over $\mathbb{C}$, so every derivation is of the form $D_{X}:Q\mapsto[X,Q]$ for some $X\in\mathbb{B}$, and two $X$'s that differ by a central element give the same derivation. Hence</p>
+<p>$$
+\mathrm{Der}(\mathbb{B}) \;=\; \mathbb{B}/\mathbb{C}e_t \;=\; \mathfrak{sl}(2,\mathbb{C}),
+$$</p>
+<p>three complex dimensions, six real, and the six real dimensions are the corpus's scalar-free subspace $\mathbb{C}\mathfrak{k}$: the three rotation generators $\vec e_{\imath}$ and the three boost generators $i\vec e_{\imath}$, which is the same six-dimensional space that <em>Curved Spacetime and the Biquaternion Framework</em> uses for the connection and that <em>Torsion, Contorsion and the Spin Connection in Biquaternionic Form</em> identifies with the six Lorentz bivectors.</p>
+<p><strong>The identification is an isomorphism of Lie algebras and not a coincidence of dimensions.</strong> The map is $X\mapsto[X,\cdot\,]$, with kernel the centre; the six-dimensional image is $\mathfrak{sl}(2,\mathbb{C})\cong\mathfrak{so}(1,3)$, which is the Lie algebra of the structure group $\mathrm{SO}^{+}(1,3)=\mathrm{PGL}(2,\mathbb{C})$ of the algebra bundle. So the space of derivations and the Lie algebra of the gluing group are the same six-dimensional space, and that is why a connection on the bundle has somewhere to live.</p>
+<p><strong>The scalar direction is a dilation, not an automorphism.</strong> If the one-form has a component along $e_t$, the transport generated by it is $Q\mapsto Q+\theta Q\,dt=(1+\theta\,dt)Q$, which is multiplication by a scalar and not a multiplicative map: $(1+\theta\,dt)(QQ')\neq\bigl((1+\theta\,dt)Q\bigr)\bigl((1+\theta\,dt)Q'\bigr)$ at first order in $dt$. The scalar direction therefore fails the product rule by exactly the amount that keeps it out of $\mathrm{Der}(\mathbb{B})$, and this is the concrete content of the word <em>traceless</em> in the identification above.</p>
+<h2 id="compatibility-is-leibniz">Compatibility Is Leibniz</h2>
+<p><strong>The proposition.</strong> A one-form $\Gamma$ on $M$ with values in $\mathbb{B}$ defines a connection on $\mathcal{B}$ whose parallel transport preserves the fibre product if and only if $\Gamma$ takes values in $\mathrm{Der}(\mathbb{B})=\mathbb{C}\mathfrak{k}$.</p>
+<p><em>Proof, the direct direction.</em> Let $\Gamma$ be derivation-valued, $\Gamma_{\imath}=[X_{\imath},\cdot\,]$ for $X_{\imath}\in\mathbb{B}$. The transport over a short step $dt$ along $\partial/\partial x_{\imath}$ is $Q\mapsto Q+dt\,[X_{\imath},Q]$. Then</p>
+<p>$$
+[X_{\imath},QQ'] = [X_{\imath},Q]Q' + Q[X_{\imath},Q'] ,
+$$</p>
+<p>the Leibniz rule of the commutator, so the transport is multiplicative at first order, and since the transport over a finite path is the path-ordered exponential of first-order multiplicative steps, it is multiplicative exactly.</p>
+<p><em>Proof, the converse.</em> Let $\phi_{t}$ be a one-parameter family of product-preserving maps with $\phi_{0}=\mathrm{id}$, and write $\phi_{t}(Q)=Q+t\,\delta Q$. Differentiating $\phi_{t}(QQ')=\phi_{t}(Q)\phi_{t}(Q')$ at $t=0$ gives $\delta(QQ')=\delta Q\,Q'+Q\,\delta Q'$, which is the defining relation of a derivation, so $\delta$ is a derivation, and by the previous section it is inner and traceless. $\square$</p>
+<p><strong>The proposition is the associated-bundle statement read backwards, and that is why it is short.</strong> General theory says a connection on $P\times_{G}F$ is a one-form valued in $\mathfrak{g}$ acting through the representation, and here $\mathfrak{g}=\mathrm{Lie}\,\mathrm{Aut}(\mathbb{B})=\mathrm{Der}(\mathbb{B})$. The proposition's value is not that it is deep but that it is <strong>diagnostic</strong>: it tells you, for any one-form the corpus writes down, whether it is a connection of the algebra bundle, and the answer is a one-line test on which subspace the one-form occupies.</p>
+<h2 id="the-corpuss-connection-already-qualifies">The Corpus's Connection Already Qualifies</h2>
+<p><strong>The sentence, and where it is.</strong> Route Three writes the covariant derivative with $\vec\Gamma_{\imath}$ "in the Lie subspace", and the article's notation table repeats it as "Connection 1-form, valued in the Lie subspace". The Lie subspace is the six-dimensional span of the six bivectors, which is $\mathbb{C}\mathfrak{k}$, which is $\mathrm{Der}(\mathbb{B})$.</p>
+<p><strong>The consequence, stated plainly.</strong> By the proposition, the connection of Route Three is <strong>already</strong> a connection of the algebra bundle. The third clause of the debt sentence has therefore been false since the connection was written, and in the direction opposite to the one the sentence assumed: the bundle was missing, and the connection was not.</p>
+<p><strong>The same object, from the other side.</strong> <em>Torsion, Contorsion and the Spin Connection in Biquaternionic Form</em> builds the frame bundle's spin connection $\Omega_{ab\imath}$ and records that its lowered form $\omega_{ab\imath}$ is antisymmetric in the frame pair exactly in the metric-compatible case. Antisymmetry in a frame pair is membership in $\mathfrak{so}(1,3)$, and $\mathfrak{so}(1,3)\cong\mathrm{Der}(\mathbb{B})$, so the same connection is derivation-valued when read in frame indices and scalar-free when read in algebra indices. The identification of the algebra-valued connection with the spin connection is the corpus's, not this article's.</p>
+<p><strong>What the qualification buys.</strong> One structural statement that the corpus could not previously make: the holonomy of the connection lies in $\mathrm{Aut}(\mathbb{B})=\mathrm{PGL}(2,\mathbb{C})$, because the path-ordered exponential of a derivation-valued one-form is a product-preserving map. That is the precise sense of the corpus's remark that the holonomy "leaves the algebra": it is a group element, an automorphism, and not an element of $\mathbb{B}$.</p>
+<h2 id="the-residual-is-the-contorsion">The Residual Is the Contorsion</h2>
+<p><strong>Two conditions, not one.</strong> Derivation-valuedness is automatic for any connection of $\mathcal{B}$, and it is <em>weaker</em> than metric compatibility. The difference is the contorsion: writing the connection as the Levi-Civita part of the Gram metric plus a remainder, the remainder is derivation-valued for every choice of torsion, while metric compatibility cuts the twenty-four contorsion components to four by requiring the remainder to be totally antisymmetric.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>condition</th>
+<th>what it constrains</th>
+<th>how many components survive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>derivation-valued</td>
+<td>which subspace the one-form occupies</td>
+<td>all of $\mathbb{C}\mathfrak{k}$, six real</td>
+</tr>
+<tr>
+<td>metric compatible</td>
+<td>the antisymmetry of the contorsion</td>
+<td>four, the totally antisymmetric part</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The corpus's boundary sentence, located.</strong> "Metric compatibility and the vanishing of torsion are conditions, not consequences" stays exactly true. What this article adds is <em>which</em> condition is which: derivation-valuedness is not a condition at all but the definition of a connection on $\mathcal{B}$, and metric compatibility is the condition that remains after it. The sentence was never about the algebra failing to supply a connection; it was about the algebra failing to supply a metric, and the two are now separated.</p>
+<h2 id="two-checks">Two Checks</h2>
+<p><strong>The flat case.</strong> On $\mathbb{R}^{4}$ with the rigid frame $ie_t,\vec e_x,\vec e_y,\vec e_z$ the connection vanishes, the transport is the identity, and the identity is an automorphism; the proposition is satisfied trivially and the holonomy is trivial. This is the case in which the bundle is a product, $M\times\mathbb{B}$, and the statement reduces to the corpus's flat limit.</p>
+<p><strong>A metric-compatible frame.</strong> Where $\omega_{ab\imath}$ is antisymmetric in the frame pair, it is in $\mathfrak{so}(1,3)$ and therefore derivation-valued, so a metric-compatible spin connection is automatically a connection of $\mathcal{B}$ — the chain is metric compatibility $\Rightarrow$ antisymmetry $\Rightarrow\mathfrak{so}(1,3)\cong\mathrm{Der}(\mathbb{B})\Rightarrow$ product-preserving transport. The chain does not reverse: a derivation-valued connection whose contorsion is not totally antisymmetric is a perfectly good connection of $\mathcal{B}$ and is not metric compatible, which is why the two rows of the table above are not the same row.</p>
+<h2 id="what-the-proposition-does-not-give">What the Proposition Does Not Give</h2>
+<p><strong>Four things, and the first is the one a reader will look for.</strong></p>
+<ul>
+<li><strong>No selection.</strong> Every scalar-free one-form qualifies, and the proposition does not rank them. Which connection the dynamics chooses is the selection problem of <em>The Einstein Field Equations in the Biquaternion Framework</em>, untouched here.</li>
+<li><strong>No action.</strong> The proposition is about which one-forms are allowed, not about which are stationary. The action for the frame and the connection is on that article's boundary list and stays there.</li>
+<li><strong>No metric.</strong> Derivation-valuedness is a condition on the connection and says nothing about $g$; the metric is the frame's Gram matrix, as the Gram-matrix article has it.</li>
+<li><strong>No claim that the connection is forced by the algebra.</strong> It is not, and the corpus's sentence saying so remains the correct one.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>The derivations of $\mathbb{B}=\mathsf{M}_{2}(\mathbb{C})$ are the inner ones, and they form $\mathbb{B}/\mathbb{C}e_t=\mathfrak{sl}(2,\mathbb{C})=\mathbb{C}\mathfrak{k}$, the six-real-dimensional scalar-free subspace that the corpus's gravity articles already use for the connection. A one-form defines a product-preserving connection on the algebra bundle if and only if it is derivation-valued, the proof being the Leibniz rule of the commutator in one direction and the differentiation of multiplicativity in the other. The scalar direction is excluded for a concrete reason: transport along it is a dilation, and a dilation fails the product rule at first order.</p>
+<p>The corpus's connection is therefore already a connection of the algebra bundle, and the third clause of the debt sentence has been false since Route Three was written. What is genuinely a condition is metric compatibility, which is strictly stronger than derivation-valuedness and cuts the twenty-four contorsion components to four. The holonomy of the corpus's connection lies in $\mathrm{PGL}(2,\mathbb{C})$, which is the precise sense in which it "leaves the algebra".</p>
+<p>None of this selects a connection or an action. The algebra supplies the space the connection lives in and not the element it is, which is what the corpus has said all along.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{Der}(\mathbb{B})$</td>
+<td>the derivations of the algebra, $\{[X,\cdot\,]:X\in\mathbb{B}\}$</td>
+</tr>
+<tr>
+<td>$\mathbb{C}\mathfrak{k}$</td>
+<td>the scalar-free (traceless) subspace, the six-dimensional span of $\vec e_{\imath}$ and $i\vec e_{\imath}$</td>
+</tr>
+<tr>
+<td>$\vec\Gamma_{\imath}$</td>
+<td>the connection one-form, valued in $\mathbb{C}\mathfrak{k}$</td>
+</tr>
+<tr>
+<td>$\omega_{ab\imath}$, $\Omega_{ab\imath}$</td>
+<td>the spin connection in frame indices, and its densitised form</td>
+</tr>
+<tr>
+<td>$N_{\mathrm{cont},k\imath\jmath}$</td>
+<td>the contorsion, the difference between the connection and the Levi-Civita part</td>
+</tr>
+<tr>
+<td>$\mathrm{Aut}(\mathbb{B})=\mathrm{PGL}(2,\mathbb{C})$</td>
+<td>the structure group of the algebra bundle</td>
+</tr>
+<tr>
+<td>path-ordered exponential</td>
+<td>the transport generated by $\vec\Gamma_{\imath}$, an element of $\mathrm{Aut}(\mathbb{B})$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="curved-spacetime-and-the-biquaternion-framework.html">Curved Spacetime and the Biquaternion Framework</a>, Route Three, for the connection "in the Lie subspace" and the covariant derivative this article reads as the algebra bundle's.</li>
+<li><a href="the-algebra-bundle-over-a-curved-base.html">The Algebra Bundle over a Curved Base</a>, for the bundle whose connection this is, its structure group, and the two actions.</li>
+<li><a href="torsion-contorsion-and-the-spin-connection-in-biquaternionic-form.html">Torsion, Contorsion and the Spin Connection in Biquaternionic Form</a>, for the antisymmetry of the lowered spin connection, the contorsion, and the twenty-four to four count.</li>
+<li><a href="the-gram-matrix-as-the-only-metric.html">The Gram Matrix as the Only Metric</a>, for the metric as the frame's Gram matrix, which the connection's compatibility is measured against.</li>
+<li><a href="../articles_maths/bundles-of-algebras.html">Bundles of Algebras</a>, for the general statement that a connection on a bundle of algebras is derivation-valued.</li>
+<li><a href="two-obstructions-the-spin-structure-and-the-idempotent.html">Two Obstructions: the Spin Structure and the Idempotent</a>, for the fields whose connection is not this one, because their action is one-sided.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

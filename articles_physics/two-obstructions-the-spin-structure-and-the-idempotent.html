@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Obstructions: the Spin Structure and the Idempotent — Biquaternion Universe</title>
+  <meta name="description" content="Two articles of the gravity series name a topological obstruction, and they name the same one. Horizons Without a Global Structure says &quot;the existence of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-obstructions-the-spin-structure-and-the-idempotent"><strong>Two Obstructions: the Spin Structure and the Idempotent</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/two-obstructions-the-spin-structure-and-the-idempotent_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p>Two articles of the gravity series name a topological obstruction, and they name the same one. <em>Horizons Without a Global Structure</em> says "the existence of the spinor field on a manifold is obstructed by the second Stiefel–Whitney class", and <em>Curved Spacetime and the Biquaternion Framework</em> says "even the existence of the field on a manifold is a topological condition — the vanishing of the second Stiefel–Whitney class — that the copy cannot see". Both sentences are in a paragraph whose next clause is that the copies "globalise to a bundle of algebras" and that the bundle is not constructed.</p>
+<p><em>The Algebra Bundle over a Curved Base</em> constructs that bundle and shows that it needs no spin structure at all. So the two sentences appear to be in conflict with the construction, and this article is about the resolution. It is not a refutation: <strong>the corpus's sentences are right, and they are about a different object than the one they sit next to.</strong> The algebra bundle is unobstructed; the <em>one-sided</em> field is obstructed, by exactly $w_{2}$; and the chiral <em>half</em> the Weyl field occupies is obstructed, if at all, by an Euler class in a different degree.</p>
+<p>The article therefore has two halves and one table. §<em>The Two Gluing Actions</em> recalls why the algebra has no obstruction. §<em>The One-Sided Field Needs a Double Cover</em> states and proves the $w_{2}$ theorem for the Dirac field, which confirms the corpus's sentence. §<em>The Chiral Half Needs an Axis</em> states the second obstruction and shows it vanishing on the corpus's standing setting. §<em>The Two Classes Are Independent</em> separates them, and §<em>Which Field Needs What</em> is the table.</p>
+<p>What the article does not do is decide any physics. It does not say whether the corpus's chiral content needs a chiral half at all, or only a projection applied to the equation, and it does not construct a field on a base where either obstruction is non-zero. Those are open and §<em>What Remains</em> says so.</p>
+<h2 id="the-two-gluing-actions">The Two Gluing Actions</h2>
+<p><strong>The result of the construction, in one line.</strong> The algebra bundle $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ glues by $Q\mapsto\Lambda Q\Lambda^{-1}$, and $\Lambda$ and $-\Lambda$ induce the same automorphism, so the structure group is $\mathrm{SO}^{+}(1,3)$ and not its double cover. No lift of the transition functions is needed, no spin structure is used, and $w_{2}$ does not appear. The proof is the sign computation $(-\Lambda)Q(-\Lambda)^{-1}=\Lambda Q\Lambda^{-1}$ and nothing else.</p>
+<p><strong>What that covers, and it is easy to over-read.</strong> It covers every field whose gluing is by an automorphism: the frame, the connection, the material sector, the scalar, the vector. It does <strong>not</strong> cover the Dirac or Weyl field, because their action is not an automorphism. A reader who stops at the sign argument concludes that the framework is free of topological obstruction, and the next two sections are why that conclusion is wrong.</p>
+<h2 id="the-one-sided-field-needs-a-double-cover">The One-Sided Field Needs a Double Cover</h2>
+<p><strong>The action, and the representation it is.</strong> The Dirac field transforms by left multiplication, $\tilde\Xi\mapsto\Lambda\tilde\Xi$, because its field equation is a left multiplication: the corpus's one-sided derivative is one-sided for exactly this reason, and the corpus's account of chirality as "the side on which an operator multiplies" is the same fact in another form. On $\mathbb{B}=\mathsf{M}_{2}(\mathbb{C})$, left multiplication acts on the row index and leaves the column index inert, so as a representation of $\mathrm{SL}(2,\mathbb{C})$ it is two copies of the defining two-dimensional representation — two copies of the Weyl spinor, carried on the two columns.</p>
+<p><strong>The sign is visible here.</strong> On the defining representation, $-\Lambda$ acts as $-\mathbb{1}$. So the left action is not a representation of $\mathrm{SO}^{+}(1,3)$, where $-\mathbb{1}$ is the identity, and a bundle with fibre $\mathbb{B}$ glued by it requires a lift of the $\mathrm{SO}^{+}(1,3)$ transition functions to $\mathrm{SL}(2,\mathbb{C})$.</p>
+<p><strong>The theorem.</strong> Such a lift exists if and only if $w_{2}(TM)=0$. <em>Sketch.</em> A lift of the structure group of $P$ from $\mathrm{SO}^{+}(1,3)$ to its double cover $\mathrm{SL}(2,\mathbb{C})$ is a principal $\mathrm{SL}(2,\mathbb{C})$ bundle $\tilde P$ with $\tilde P/\{\pm1\}=P$; the obstruction to its existence is the second Stiefel–Whitney class, which is the image of the extension class in $H^{2}(M;\mathbb{Z}/2)$ under the connecting map of the sequence $1\to\mathbb{Z}/2\to\mathrm{Spin}(1,3)\to\mathrm{SO}^{+}(1,3)\to1$. Where it vanishes, the associated bundle $\tilde P\times_{\mathrm{SL}(2,\mathbb{C})}\mathbb{B}$ exists and its sections are the Dirac fields. $\square$</p>
+<p><strong>So the corpus's sentence is confirmed, and its scope is now exact.</strong> The sentence is about the one-sided field. It is not about the algebra, and the algebra's freedom from $w_{2}$ does not transfer to it. That is the whole content of the section: the same group, two actions, opposite answers.</p>
+<p><strong>Why the mass term does not change the gluing.</strong> The corpus's mass couples the two parts of the field, and a coupling is a second structure on the fibre and not a change of which representation glues the bundle. A field with a mass term is still a section of the same associated bundle, so the obstruction is the same.</p>
+<h2 id="the-chiral-half-needs-an-axis">The Chiral Half Needs an Axis</h2>
+<p><strong>Chirality, said as a choice of direction.</strong> The corpus's chiral field keeps one of the two Weyl halves of the Dirac field. Said algebraically the Dirac field is a $2\times2$ matrix whose two columns are the two halves; said geometrically, keeping one half cuts the four-complex-dimensional fibre to a two-complex-dimensional piece. The pieces the corpus uses are not arbitrary: each is the image of $\tilde\Pi=\tfrac12(e_{t}+i\vec u)$ with $\vec u$ a unit spacelike vector, so the choice at a point is a <strong>unit spacelike direction</strong>, and the whole family of choices is the unit sphere of the spacelike three-plane.</p>
+<p><strong>The family is two-dimensional and the direction is its parameter.</strong> An arbitrary two-complex-dimensional subspace of a four-dimensional space has four real parameters; the chiral halves the corpus uses have two, because the direction fixes the half. So a chiral half is a point of $S^{2}$ and not a point of a Grassmannian, and a <strong>global</strong> chiral half is a unit vector field on the spacelike three-plane bundle $E\subset TM$ — the orthogonal complement of the time direction, an oriented Euclidean rank-three bundle. With the frame in place the gluing of $E$'s sphere bundle is the frame's $\mathrm{SO}(3)$ and not the full Lorentz group, because $E$ is what the frame defines; without a frame the same family of chiral halves is a $\mathbb{C}P^{1}$-bundle associated by the Möbius action, and the two agree only after the reduction.</p>
+<p><strong>The obstruction, and its degree.</strong> A unit vector field on $E$ exists if and only if $E$ has a nowhere-zero section, which is the vanishing of the Euler class $e(E)$. For an oriented rank-three bundle that class lies in $H^{3}(M;\mathbb{Z})$, and its mod-two reduction is $w_{3}(E)$ — degree three, the rank of the fibre and not the dimension of the base. That is why it is not the class the corpus's sentence names, and why the two obstructions cannot be the same one.</p>
+<p><strong>On the corpus's standing setting it vanishes identically.</strong> Take $M\cong\mathbb{R}\times\Sigma$ with $\Sigma$ a closed three-manifold and the spacelike distribution equal to $\Sigma$'s own tangent bundle. Then $e(E)=\chi(\Sigma)\,[\Sigma]$, and $\chi(\Sigma)=0$ for every closed manifold of odd dimension, by Poincaré duality. So the chiral half is unobstructed on that entire family, and a global Weyl field exists there. The obstruction is not empty in general — a base whose spacelike distribution is not a slice's tangent bundle could in principle carry it — but this article exhibits no such base and knows of none in the corpus.</p>
+<p><strong>A second vanishing, independent of the first.</strong> On a closed base a Lorentzian metric already forces $\chi(M)=0$, because the timelike direction is a nowhere-zero vector field and Poincaré–Hopf applies. That does not by itself say anything about $e(E)$ for a general rank-three $E$, but it removes the Euler class of $TM$ from every closed case, which is the invariant an unfamiliar reader would reach for first.</p>
+<p><strong>The frame the gravity series posits hands the axis over for free.</strong> The gravity articles do not merely allow a frame; they <em>posit</em> one, an orthonormal field identifying each tangent space with $\mathbb{B}_{\Phi}$. A frame contains a unit spacelike leg, so it produces the chiral axis with no further condition at all. The only freedom left is which leg to call the third, and that is a discrete relabelling and not a class. This is the article's account of why the second obstruction never appears in the series: not that the class vanishes by luck, but that the hypothesis the series already makes is stronger than the class and forbids it.</p>
+<p><strong>What an axis is not, and the trap in reading it as a frame.</strong> The converse is where a careless reader goes wrong: $e(E)=0$ gives <strong>one</strong> vector per point and not three, so it does not give a frame. If $e(E)=0$ there is a nowhere-zero section $s$, and $E\cong L\oplus\varepsilon^{1}$ with $L=s^{\perp}$ a rank-two oriented bundle; then $E$ is trivial exactly when $L$ is, which is the vanishing of $e(L)\in H^{2}(M;\mathbb{Z})$, and $w_{2}(E)=w_{2}(L)\equiv e(L)\bmod 2$. So the <strong>integral lift</strong> of $w_{2}$ is invisible to both $e(E)$ and $w_{2}(E)$, and no combination of those two classes detects it. A base can hand the chiral half its axis and still refuse the frame — the same warning <em>The Algebra Bundle over a Curved Base</em> gives in another key: a class belongs to the bundle it is computed from, not to the one next door.</p>
+<p><strong>The four bases, worked.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>base</th>
+<th>$w_{2}(TM)$</th>
+<th>$e(E)$ with $E$ the slice's tangent</th>
+<th>Dirac field</th>
+<th>chiral half</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{R}\times S^{3}$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>exists</td>
+<td>exists</td>
+</tr>
+<tr>
+<td>Schwarzschild exterior, $\mathbb{R}^{2}\times S^{2}$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>exists</td>
+<td>exists</td>
+</tr>
+<tr>
+<td>$T^{2}\times S^{2}$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>exists</td>
+<td>exists</td>
+</tr>
+<tr>
+<td>$\mathbb{C}P^{2}$ with a point removed</td>
+<td>$\neq0$</td>
+<td>—</td>
+<td><strong>does not exist</strong></td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The fourth row is the one that separates the sections.</strong> $\mathbb{C}P^{2}$ is not spin, and removing a point leaves the class non-zero on the interior while making the manifold open and therefore Lorentzian. There the algebra bundle exists, the frame exists locally, every two-sided field exists, and the Dirac field does not. That is the sharpest single statement of the article: <strong>a base on which the framework's algebra bundle is fine and its Dirac field cannot be written.</strong></p>
+<h2 id="the-two-classes-are-independent">The Two Classes Are Independent</h2>
+<p><strong>Different degrees, different coefficients, no implication.</strong> $w_{2}(P)\in H^{2}(M;\mathbb{Z}/2)$ and $e(E)\in H^{3}(M;\mathbb{Z})$. Neither implies the other on a general base, and no sentence that calls one "weaker" or "stronger" than the other is available without naming the base. What can be said is structural and is enough: they obstruct different objects. $w_{2}$ obstructs the gluing of the one-sided field; $e(E)$ obstructs the existence of the chiral subspace inside a field that already exists.</p>
+<p><strong>Why both are needed and neither subsumes the other.</strong> A Dirac field on a spin base exists as a section of $\tilde P\times_{\mathrm{SL}(2,\mathbb{C})}\mathbb{B}$ and needs no axis: it is the whole algebra, both columns. A Weyl field is cut to one column, so it needs the axis on top of the spin structure. The chain is therefore: algebra always; Dirac field iff $w_{2}=0$; Weyl field iff $w_{2}=0$ and $e(E)=0$.</p>
+<h2 id="which-field-needs-what">Which Field Needs What</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>action</th>
+<th>gluing</th>
+<th>obstruction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>frame, connection, material sector, scalar</td>
+<td>automorphism</td>
+<td>$\mathrm{SO}^{+}(1,3)$, no lift</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>left regular</td>
+<td>$\mathrm{SL}(2,\mathbb{C})$, a lift</td>
+<td>$w_{2}(TM)=0$</td>
+</tr>
+<tr>
+<td>Weyl, chiral</td>
+<td>left regular, cut to a chiral half</td>
+<td>a lift and a chiral axis</td>
+<td>$w_{2}(TM)=0$ and $e(E)=0$, the second automatic on $\mathbb{R}\times\Sigma$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading of the table.</strong> The corpus's two sentences are the second row, and they are correct. The construction of the algebra bundle is the first row. The third row is the corpus's chiral content and it has two conditions, one of which is vacuous on every base the corpus uses — §<em>Every Base the Corpus Uses Is Spin</em> says why that is structural and not a coincidence.</p>
+<h2 id="every-base-the-corpus-uses-is-spin">Every Base the Corpus Uses Is Spin</h2>
+<p><strong>The carrier table leaves a question it should answer rather than pose.</strong> Its third row carries two classes, and if no base the series names has either, the row is decoration. This section answers it: none does, and not by luck.</p>
+<p><strong>[Theorem] A globally hyperbolic product is spin.</strong> Let $M=\mathbb{R}\times\Sigma$ with $\Sigma$ an orientable three-manifold. Then $TM\cong\varepsilon^{1}\oplus T\Sigma$, and $T\Sigma$ is <strong>trivial</strong> by Stiefel's theorem, so $TM\cong\varepsilon^{4}$ and $\Sigma$ carries three everywhere independent vector fields. The conclusion is much stronger than the vanishing of $w_{2}$, and the strength is the point: on this family a global frame is not an extra hypothesis to be granted, it is a consequence of the topology.</p>
+<p><strong>[Theorem] The stationary exterior is spin.</strong> For $M=\mathbb{R}^{2}\times S^{2}$, $w_{2}(TM)=w_{2}(TS^{2})$, and $TS^{2}$ is a complex line bundle with $c_{1}=\pm2[S^{2}]$, so $w_{2}=c_{1}\bmod 2=0$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>base the series uses</th>
+<th>type</th>
+<th>global frame</th>
+<th>$w_{2}$</th>
+<th>$e(E)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minkowski $\mathbb{R}^{4}$</td>
+<td>product, $\Sigma=\mathbb{R}^{3}$</td>
+<td>yes</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>de Sitter, $\mathbb{R}\times S^{3}$</td>
+<td>product, $\Sigma=S^{3}$</td>
+<td>yes</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>FLRW with closed spatial section</td>
+<td>product, $\Sigma=S^{3}/\Gamma$</td>
+<td>yes</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>anti-de Sitter, $\cong\mathbb{R}^{4}$</td>
+<td>product</td>
+<td>yes</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>Schwarzschild, Reissner–Nordström, Kerr exteriors</td>
+<td>$\mathbb{R}^{2}\times S^{2}$</td>
+<td>no</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The corpus is not lucky, and the reason is stronger than the two theorems.</strong> A global frame is a trivialisation of $TM$, and a trivialisation forces every characteristic class to vanish, so on the five bases of the first four rows both obstructions are absent because the hypothesis that removes them is already in force. The fifth row is the only one where the frame is merely local, and there the two theorems do the work. What remains is the corpus's <em>silence</em>: the series works on a chart whenever it does not name a base, and a chart trivialises, so the obstructions cannot appear in the sense the articles are written in.</p>
+<p><strong>What this does to the two corpus sentences.</strong> They are true, and they are true of nothing the series describes. That is not a defect in them — a statement about fields on manifolds should be stated for manifolds and not for the models — but it fixes their status: they are statements about the boundary of the corpus's model class, not about its interior. A reader who meets "$w_{2}$ may obstruct the spinor field" in <em>Horizons Without a Global Structure</em> should read it as a condition on leaving that class, and the class is left in one place only: the Euclidean sector, where the metric is positive definite, $M$ need not be a product, and $\mathbb{C}P^{2}$ becomes available.</p>
+<h2 id="what-remains">What Remains</h2>
+<p><strong>Two questions remain and one has been answered.</strong></p>
+<ul>
+<li><strong>Does the corpus's chiral content need a chiral half at all?</strong> This one decides how much of the article matters. If every chiral statement can be made with the Dirac field and a projection applied at the level of the <em>equation</em> rather than of the <em>bundle</em>, then the third row collapses into the second and $e(E)$ never enters. The corpus's own chirality language — the side on which an operator multiplies — is exactly that reading, and it suggests the answer is yes, no bundle-level half is needed; but the chiral action it writes is a restriction of the value to one column, and the question is which of the two is the operative one. What is no longer in question is the <em>cost</em> of the bundle-level reading: one axis, and on the corpus's setting the frame hands it over.</li>
+<li><strong>Would the programme ever want a base outside its model class?</strong> <em>Answered:</em> no base the series names is non-spin or carries a non-zero $e(E)$ — §<em>Every Base the Corpus Uses Is Spin</em> proves it for both families and shows the frame hypothesis already forbids both classes. The question that survives is the opposite one: the Euclidean sector leaves the class, and if the programme develops one, $\mathbb{C}P^{2}$ or $K3$ become live and both obstructions with them. Until then $w_{2}$ and $e(E)$ are conditions on a door the corpus has not opened.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>The algebra bundle is unobstructed because its gluing is by inner automorphisms and $\Lambda$, $-\Lambda$ induce the same one. The corpus's two sentences about the second Stiefel–Whitney class are not in conflict with that construction, because they are about the one-sided field: the Dirac field transforms by left multiplication, the left regular action is two copies of the defining representation of $\mathrm{SL}(2,\mathbb{C})$, $-\mathbb{1}$ acts as $-\mathbb{1}$ there, and the bundle therefore needs a lift of the structure group, which exists exactly when $w_{2}(TM)=0$. The chiral field needs a second thing on top of that — a chiral axis at each point, a unit vector field on the spacelike three-plane bundle — obstructed by the Euler class in $H^{3}(M;\mathbb{Z})$, which vanishes identically on $\mathbb{R}\times\Sigma$ with $\Sigma$ closed because $\chi(\Sigma)=0$. An axis is not a frame, and the gap between them is the integral lift of $w_{2}$, which neither class sees.</p>
+<p>Neither obstruction occurs on any base the series names, and the reason is structural: the corpus's bases are globally hyperbolic products, which are spin and in fact parallelisable, and stationary exteriors $\mathbb{R}^{2}\times S^{2}$, where $c_{1}(TS^{2})=\pm2$ makes $w_{2}$ vanish; and the frame field the gravity articles posit is itself a trivialisation, which forbids every characteristic class. So the article's content is a statement about the <strong>boundary</strong> of the corpus's model class. $\mathbb{C}P^{2}$ with a point removed shows the boundary is real: the algebra bundle exists there and the Dirac field does not. What the article does not decide is whether the corpus's chiral content needs a bundle-level chiral half at all, and that question is what would make the second obstruction anything other than a condition on a door the corpus has not opened.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$</td>
+<td>the algebra bundle, gluing by $Q\mapsto\Lambda Q\Lambda^{-1}$</td>
+</tr>
+<tr>
+<td>$\tilde P\times_{\mathrm{SL}(2,\mathbb{C})}\mathbb{B}$</td>
+<td>the bundle of one-sided fields, gluing by $Q\mapsto\Lambda Q$</td>
+</tr>
+<tr>
+<td>$w_{2}(TM)\in H^{2}(M;\mathbb{Z}/2)$</td>
+<td>the obstruction to a spin structure, hence to the one-sided field</td>
+</tr>
+<tr>
+<td>$\tilde\Pi(x)$</td>
+<td>the chiral projector, a point of the fibre's $S^{2}$ at each $x$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi=\tfrac12(e_t+i\vec u)$</td>
+<td>the idempotent, a point of $S^{2}$</td>
+</tr>
+<tr>
+<td>$\mathcal{S}^{2}=P\times_{\mathrm{SO}^{+}(1,3)}S^{2}$</td>
+<td>the bundle of chiral axes, the unit sphere bundle of $E$</td>
+</tr>
+<tr>
+<td>$E\subset TM$</td>
+<td>the spacelike three-plane bundle, the orthogonal complement of the time direction</td>
+</tr>
+<tr>
+<td>$e(E)\in H^{3}(M;\mathbb{Z})$</td>
+<td>the Euler class, the obstruction to a nowhere-zero section of $E$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-algebra-bundle-over-a-curved-base.html">The Algebra Bundle over a Curved Base</a>, for the construction, the two actions and the sign argument this article takes as given.</li>
+<li><a href="horizons-without-a-global-structure.html">Horizons Without a Global Structure</a>, for the sentence about the second Stiefel–Whitney class that this article confirms and locates.</li>
+<li><a href="curved-spacetime-and-the-biquaternion-framework.html">Curved Spacetime and the Biquaternion Framework</a>, for the same sentence in the boundary list, and for the pointwise algebra that cannot see it.</li>
+<li><a href="../articles_maths/the-hopf-fibration-and-the-biquaternion-bundle.html">The Hopf Fibration and the Biquaternion Bundle</a>, for the idempotents as $S^{2}$, the compact factor as $S^{3}$, and the principal bundle inside the algebra.</li>
+<li><a href="../articles_maths/bundles-of-algebras.html">Bundles of Algebras</a>, for the general statement about which actions descend and which need a lift.</li>
+<li><a href="the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html">The Spinor Module in Biquaternionic Form and Its Lorentz Action</a>, for the module structure of the one-sided field at a point.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
