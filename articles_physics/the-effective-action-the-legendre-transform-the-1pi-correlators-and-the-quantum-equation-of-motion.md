@@ -157,7 +157,7 @@ $$
 $$
 At one loop the same statement holds with $\Gamma_{1,\pm}=\tfrac12\mathrm{Tr}\log S_\pm^{(2)}$, and the determinant factorizes, $\det S^{(2)}=\det S_-^{(2)}\det S_+^{(2)}$.
 
-**What breaks the factorization.** Any term that is not sector-diagonal. The three candidates, in order of importance, are: an interaction that couples the sectors, such as a term built from $\mathrm{Sc}(\tilde{Ξ}\tilde{Ξ}^{\natural}\tilde{Ξ}\tilde{Ξ}^{\natural})$ with a non-central contraction; a kinetic operator that is not central; and the chirality-mixing Dirac mass. A central scalar theory factorizes at all loops.
+**What breaks the factorization.** Any term that is not sector-diagonal — that is, one that carries each of $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ into itself. The three candidates, in order of importance, are: an interaction that couples the sectors, such as a term built from $\mathrm{Sc}(\tilde{Ξ}\tilde{Ξ}^{\natural}\tilde{Ξ}\tilde{Ξ}^{\natural})$ with a non-central contraction; a kinetic operator that is not central; and the chirality-mixing Dirac mass. A central scalar theory factorizes at all loops.
 
 **The factorized one-loop structure.** For the free biquaternion scalar the one-loop effective action is the sum
 $$

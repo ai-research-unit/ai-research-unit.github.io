@@ -19,7 +19,7 @@ The five steps, stated before they are argued.
 | --- | --- | --- |
 | S1 | the action is a pairing of logarithmic derivatives against itself, plus one algebraic term | the two terms every slot is read from |
 | S2 | the polar word factorises the field into real parameters, and the factorisation is a bijection on the invertibles | the coordinates |
-| S3 | the parts of the logarithmic derivative have distinct algebraic types, and the pairing is diagonal on them; one variation per coordinate then fills one slot per type | the slots |
+| S3 | the parts of the logarithmic derivative have distinct algebraic types, and the pairing is orthogonal across them; one variation per coordinate then fills one slot per type | the slots |
 | S4 | the phase and the frame enter only through their derivatives, so their equations are one order lower and leave a derivative available; the acceleration law is manufactured from them and never varied | the force term |
 | S5 | whether the fluid's velocity is a section of the base's tangent bundle decides whether S4 yields a force law or a momentum balance | the sorting |
 
@@ -114,7 +114,7 @@ $$
 
 The four terms are not four approximations to one object. They lie in four invariant subspaces of the algebra, and each is closed under the operations the other three are built from.
 
-The scalar pairing is diagonal on those subspaces, so the kinetic term is a sum of four squares with no cross term. This is the step that is usually compressed into "substitute and expand". It is not an algebraic accident: the pairing returns a central element, the four types are distinct subspaces of the algebra, and a scalar pairing of two elements of different types vanishes identically. The kinetic term is therefore four independent squares, and the action is four theories that share a field. The corpus states it once for the collapse — "the two squares are separate because the bracket's real and imaginary parts are of different types and do not mix under the scalar pairing" — and the statement is the general one.
+The scalar pairing is orthogonal across those subspaces, so the kinetic term is a sum of four squares with no cross term. This is the step that is usually compressed into "substitute and expand". It is not an algebraic accident: the pairing returns a central element, the four types are distinct subspaces of the algebra, and a scalar pairing of two elements of different types vanishes identically. The kinetic term is therefore four independent squares, and the action is four theories that share a field. The corpus states it once for the collapse — "the two squares are separate because the bracket's real and imaginary parts are of different types and do not mix under the scalar pairing" — and the statement is the general one.
 
 What S3a buys, and what its failure would cost. Because the squares do not mix, each coordinate's equation is a statement about one type and can be read alone. A pairing that mixed types would produce cross terms, and a cross term is a coupling in the *kinetic* term — a kinetic mixing that turns two coordinates' equations into one system and destroys the slot assignment of S3b. The corpus has a worked example of the failure: the matrix rung's trace pairing mixes nothing, but the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ is not cyclic and would cost the invariance of the Yang–Mills action, which [The Yang–Mills Equation](the-yang-mills-equation-in-biquaternionic-form.html) states as the reason the trace is used there.
 

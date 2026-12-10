@@ -34,34 +34,34 @@ The nesting is containment, not analogy: $\mathrm{SU}(n)\subset\mathrm{SU}(n+1)$
 
 $\mathrm{SU}(1)$ is the unique minimal element of the chain and is reached from $\mathrm{SU}(2)$ by the same containment that reaches $\mathrm{SU}(2)$ from $\mathrm{SU}(3)$: a subgroup of $\mathrm{SU}(1)$ is $\mathrm{SU}(1)$ itself, so the free layer is the bottom rung and not a rung beside the ladder. Continuity is the requirement and it is met exactly — a group "out of nowhere" would sit off the chain or at a position inconsistent with the category's generator count, and $\mathrm{SU}(1)$ does neither.
 
-### 4. The norm's unit group is the arena, not the rung
+### 4. The norm's unit group is the stage, not the rung
 
 $\mathrm{U}(1)\cdot SL(2,\mathbb{C})=\{\tilde Q:|\langle\tilde Q\rangle_{\natural}|=1\}$ preserves the biquaternion norm, but the norm is a property of the algebra alone — $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\det\mathsf{M}_2(\tilde Q)$ depends on no coupling, no connection and no category — so the isometry group of the norm is rung-independent.
 
-An answer of the form "the free layer's group is $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$" assigns to one rung a group shared by all rungs, leaving the free rung distinguished by nothing and the series' four categories told apart by nothing. The correction does not delete that group, it relocates it: it is the arena — the kinematic and norm-preserving structure every category carries — whose kinematic factor is the Lorentz group $SO^+(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$.
+An answer of the form "the free layer's group is $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$" assigns to one rung a group shared by all rungs, leaving the free rung distinguished by nothing and the series' four categories told apart by nothing. The correction does not delete that group, it relocates it: it is the kinematic stage — the norm-preserving structure every category carries — whose kinematic factor is the Lorentz group $SO^+(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$.
 
 ### 5. What the trivial rung still asserts
 
 De-gauging has this category as its fixed point: setting the coupling to zero in any category lands on $\mathrm{SU}(1)$, independent of the starting point, because at $\kappa=0$ the connection decouples and the covariant derivative becomes the plain gradient everywhere.
 
-So the free layer is the series' zero, not its exception — the common limit of the other three, and the rung whose count $0$ makes $3$, $8$ and $15$ counts rather than labels. "Trivial" does not mean empty of structure: the four free equations exist, the norm exists, the mass shell exists, and the arena's group acts on all of them; it means the category gauges no generator.
+So the free layer is the series' zero, not its exception — the common limit of the other three, and the rung whose count $0$ makes $3$, $8$ and $15$ counts rather than labels. "Trivial" does not mean empty of structure: the four free equations exist, the norm exists, the mass shell exists, and the stage's group acts on all of them; it means the category gauges no generator.
 
-What the category does not supply, stated as boundaries: a generator to gauge (the absence is the answer, not a gap); a value (no mass, no coupling, no constant is fixed — the count is a dimension, not a number); the upper rungs (their generators belong to the articles that own them); and a different arena (the arena is the same at every rung).
+What the category does not supply, stated as boundaries: a generator to gauge (the absence is the answer, not a gap); a value (no mass, no coupling, no constant is fixed — the count is a dimension, not a number); the upper rungs (their generators belong to the articles that own them); and a different stage (the stage is the same at every rung).
 
 ## Five-Sentence Summary
 
 1. A force group is the internal group whose generators a category gauges, and its count is the dimension of that group's algebra.
 2. The free layer sets every coupling to zero, so its connection is absent, its count is zero, and its group is $\mathrm{SU}(1)=\{e\}$ with $\dim\mathfrak{su}(1)=1^2-1=0$.
 3. That places it at the bottom of the nested ladder $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$, whose increments $3+5+7=15$ are measured from it.
-4. The norm-preserving group $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$ cannot be the rung because it is the same at every rung; it is the arena, and relocating it removes the discontinuity the first drafts produced.
-5. The trivial rung is the fixed point of de-gauging and the series' zero, asserting no generator, no value, no upper rungs and no new arena.
+4. The norm-preserving group $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$ cannot be the rung because it is the same at every rung; it is the stage, and relocating it removes the discontinuity the first drafts produced.
+5. The trivial rung is the fixed point of de-gauging and the series' zero, asserting no generator, no value, no upper rungs and no new stage.
 
 ## One-Sentence Version
 
-The force-free category gauges no generator, so its force group is $\mathrm{SU}(1)=\{e\}$ with zero generators — the bottom rung of the $\mathrm{SU}(n)$ ladder, whose count of zero is what makes the counts above it counts, and whose norm-preserving structure is the shared arena rather than a group of its own.
+The force-free category gauges no generator, so its force group is $\mathrm{SU}(1)=\{e\}$ with zero generators — the bottom rung of the $\mathrm{SU}(n)$ ladder, whose count of zero is what makes the counts above it counts, and whose norm-preserving structure is the shared stage rather than a group of its own.
 
 ## What This Simplification Omits
 
-- The introduction's account of the category's contents, the first-draft correction narrative in full, the algebraic verification of the corollary, the remark on why the arena is not seven-dimensional in the equations, the detailed proofs of the containment and fixed-point propositions, the summary, the notation table and the further reading.
+- The introduction's account of the category's contents, the first-draft correction narrative in full, the algebraic verification of the corollary, the remark on why the stage is not seven-dimensional in the equations, the detailed proofs of the containment and fixed-point propositions, the summary, the notation table and the further reading.
 
-Kept: the claim; the symbol list; the definition of the force group with the covariant derivative and the count; the vanishing coupling and the trivial-group corollary; the ladder table; the containment and increment arithmetic; the minimal-element and continuity arguments; the norm's rung-independence and the discontinuity it produced; the arena relocation with the Lorentz group; the de-gauging fixed point; the "zero not exception" corollary; the "trivial does not mean empty" clarification; and the four stated boundaries.
+Kept: the claim; the symbol list; the definition of the force group with the covariant derivative and the count; the vanishing coupling and the trivial-group corollary; the ladder table; the containment and increment arithmetic; the minimal-element and continuity arguments; the norm's rung-independence and the discontinuity it produced; the stage relocation with the Lorentz group; the de-gauging fixed point; the "zero not exception" corollary; the "trivial does not mean empty" clarification; and the four stated boundaries.

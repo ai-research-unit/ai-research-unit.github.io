@@ -421,7 +421,7 @@ This is the point of §*The Peirce-Diagonal Reading*: the idempotent systems mus
 
 The Peirce decomposition and the factorization have different boundaries, and they must not be conflated.
 
-**The Peirce side has no boundary.** A root always produces the idempotents $\tilde\Pi_{\mathrm{id},\pm}$, the four corners, the Peirce basis and the expansion of any element in it. The decomposition exists for every root and every element, and the basis is unique up to the frame group. Nothing degenerates.
+**The Peirce side has no boundary inside this article's root set.** A root here is pure and Hermitian, and purity excludes the two central elements $\pm e_t$; those two are the ones whose pair is degenerate, one idempotent vanishing and the two mixed corners with it, so no Peirce basis exists at them. Every other root produces the idempotents $\tilde\Pi_{\mathrm{id},\pm}$, the four corners, the Peirce basis and the expansion of any element in it. The decomposition exists for every such root and every element, and the basis is unique up to the frame group. Nothing degenerates inside the set.
 
 **The factorization always exists and its uniqueness degenerates.** The scalars $r$ and $s$ are always defined, and the unitaries always exist, by the theorem. The ambiguity of the pair $(\tilde U,\tilde V)$ grows on two loci, and the two are different.
 

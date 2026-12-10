@@ -124,7 +124,7 @@ The doublet reading, three sentences, and then dropped. The same abstract genera
 
 ## Part II. The Fifteen of $\mathfrak{su}(4)$ in Three Steps
 
-The construction has three steps. Step 1 names the raw material; Step 2 makes the sixteen words and deletes the trace; Step 3 sums and subtracts the six pairs. Steps 1 and 2 are forced. Step 3 is one choice, and it is the choice that puts one plane in one array. The choice is not arbitrary even so: the pair resolution is the only basis of the fifteen that a diagonal adjoint $M^2$ admits, with "one plane", "eigenline of the pair" and "diagonal mass matrix" three names for one condition.
+The construction has three steps. Step 1 names the raw material; Step 2 makes the sixteen words and deletes the trace; Step 3 sums and subtracts the six pairs. Steps 1 and 2 are forced. Step 3 is one choice, and it is the choice that puts one plane in one array. The choice is not arbitrary even so: the pair resolution is the only basis of the fifteen, up to permutation and rescaling, in which the adjoint $M^2$ is diagonal, with "one plane", "eigenline of the pair" and "the mass matrix as six entries" three names for one condition.
 
 ### Step 1. Eight Arrays, Two of Them the Identity
 
@@ -346,7 +346,7 @@ which is the array form of the statement that a basis on the spatial block is a 
 $$
 A_j=W_{jj}=\sum_kM_k-2M_j,\qquad \operatorname{tr}\bigl(A_jA_k\bigr)=4\delta_{jk},\qquad \operatorname{tr}\bigl(-\tfrac{A_j}{\sqrt8}\,,\,-\tfrac{A_k}{\sqrt8}\bigr)=\tfrac12\delta_{jk},
 $$
-so the trace form is diagonal on $A$ and sheared on $M$, and the passage from one to the other is $J-2\mathbb 1$, which is invertible. The six halves are not orthogonal to the fifteen, and cannot be: they are sums of them. Their overlap is exactly the two planes they are made of,
+so the $A$'s are pairwise orthogonal for the trace form and the $M$'s are not, and the passage from one set to the other is $J-2\mathbb 1$, which is invertible. The six halves are not orthogonal to the fifteen, and cannot be: they are sums of them. Their overlap is exactly the two planes they are made of,
 $$
 \operatorname{tr}\bigl(T_{L,a}A_{ta}\bigr)=1,\qquad \operatorname{tr}\bigl(T_{L,a}A_{bc}\bigr)=\epsilon_{abc},
 $$

@@ -72,17 +72,17 @@ The counts add to nineteen, and the classification is exhaustive: a number in a 
 
 The kinds matter more than the sectors. The sector split is about physics; the kind split is about what would have to be built. A group coordinate needs a group and a selection principle; a connection normalisation needs a connection and a normalisation principle; a central phase needs a topology and a value; an eigenvalue needs an operator and a spectral principle; a scale needs a mechanism that breaks dilatation invariance. Those are five different machines, and the framework has some of them and not others.
 
-## Eight With an Arena, Nine With an Eigenvalue, Two With Nothing
+## Eight With a Setting, Nine With an Eigenvalue, Two With Nothing
 
 The same nineteen, cut by what the framework can *represent* rather than by what the number is.
 
 | Group | Entries | Count | What the framework has |
 |---|---|---|---|
-| Arena | mixing, couplings, vacuum angle | $8$ | The group, the connection, the phase: represented, value free |
+| Setting | mixing, couplings, vacuum angle | $8$ | The group, the connection, the phase: represented, value free |
 | Eigenvalue only | the nine fermion masses | $9$ | A mass term, but no spectral principle |
 | Nothing | $v$, $M_H$ | $2$ | No scale mechanism, no scalar mass principle |
 
-The shares are $42.1\%$, $47.4\%$ and $10.5\%$. One entry is in two groups, and the reason is exact: $M_H$ is an eigenvalue by kind and belongs to "nothing" by arena, because the operator it is a spectrum of sits in a scalar sector the framework does not host. For the nine fermion masses the framework does host the operator — the Dirac mass term and the Yukawa matrices — and lacks only the principle that picks the eigenvalues. The kind and the arena are two different questions, and $M_H$ is the one entry where the answers differ.
+The shares are $42.1\%$, $47.4\%$ and $10.5\%$. One entry is in two groups, and the reason is exact: $M_H$ is an eigenvalue by kind and belongs to "nothing" by setting, because the operator it is a spectrum of sits in a scalar sector the framework does not host. For the nine fermion masses the framework does host the operator — the Dirac mass term and the Yukawa matrices — and lacks only the principle that picks the eigenvalues. The kind and the setting are two different questions, and $M_H$ is the one entry where the answers differ.
 
 The framework's own list, counted the same way. Three continuous parameters: $ϙ$, the central charge of the minimal coupling; $m$, the mass of the massive field equation; and $k_m$, the constant of that equation. None is fixed by the algebra, and none overlaps the nineteen. The total is therefore
 

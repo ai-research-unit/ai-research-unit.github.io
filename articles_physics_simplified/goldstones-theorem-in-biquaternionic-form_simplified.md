@@ -59,7 +59,7 @@ $$
 V=\frac{\digamma_{\mathrm{qtc}}}{2}v^2h^2+O\bigl(h^3,h\vartheta_{\mathrm{fld}}^2,\dots\bigr)\ \Longrightarrow\ m_h^2=\digamma_{\mathrm{qtc}}v^2,\quad m_G^2=0,
 $$
 
-with the masses read from $\mathcal{L}\supset-\tfrac12m^2(\text{field})^2$. The mass matrix is diagonal with entries $(m_h^2,0)$: the radial mode is massive, with a mass nonzero for every $\digamma_{\mathrm{qtc}}>0$ and every $v\ne0$, and the angular mode is exactly massless.
+with the masses read from $\mathcal{L}\supset-\tfrac12m^2(\text{field})^2$. The mass matrix is diagonal in the two real components, with entries $(m_h^2,0)$: the radial mode is massive, with a mass nonzero for every $\digamma_{\mathrm{qtc}}>0$ and every $v\ne0$, and the angular mode is exactly massless.
 
 The masslessness has a structural reason the expansion makes visible: the potential depends on the fields only through $\xi_1^2+\xi_2^2$, so its restriction to the circle of minima is constant, and the angular direction is one of exact flatness, not merely of small curvature. The angular fluctuation moves along the symmetry orbit, and the potential cannot give it a mass because the symmetry relates all points of the orbit; equivalently, the $\vartheta_{\mathrm{fld}}$-dependence enters only through the invariant, and at a point where the invariant is stationary every $\vartheta_{\mathrm{fld}}$ derivative of $V$ vanishes. This field is the Goldstone (Nambu–Goldstone) boson of the broken $\mathrm{U}(1)$: a scalar, and central-valued like the field it comes from.
 

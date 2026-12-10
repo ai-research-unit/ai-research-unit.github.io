@@ -62,7 +62,7 @@ Three consequences follow, and they are the article's real content.
 
 First, the Yukawa coupling has nowhere to live but a number. It cannot carry a quartet index (invariance), it cannot carry a momentum (locality), and there is no other label. That is why the Yukawa block is a scalar and not a matrix.
 
-Second, flavour has no gauge quantum number above $M_{\mathrm{VR}}$. The four lines are fixed by the gauge interaction, so the fermion–connection vertex is diagonal in the quartet index and the only place a line's identity enters the mass is the diagonal of $Ξ$.
+Second, flavour has no gauge quantum number above $M_{\mathrm{VR}}$. The four lines are fixed by the gauge interaction, so the fermion–connection vertex is diagonal in the quartet index and the only place a line's identity enters the mass is a diagonal entry of the mass matrix in the quartet basis.
 
 Third, no basis rotation is available. A matrix on a label would bring a $\mathrm{U}(n)$ with it and that rotation would remove parameters; a single number carries only a phase, and [the coefficients article](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html) removes exactly that one.
 

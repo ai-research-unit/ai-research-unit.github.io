@@ -106,7 +106,7 @@ $$
 \rho=\frac{M_W^2}{M_Z^2\cos^2\theta_W}=1\quad\text{at tree level, to a part in a thousand,}
 $$
 
-recomputed in the corpus from a quaternion-valued scalar whose central vacuum is diagonal-invariant. Role four, the only one not realised: the two sides promoted to local symmetries with their own connections — nothing in the data requires it and nothing excludes it above its breaking scale. Three of the four roles are realised, and what the table settles here is narrower and enough: the group is native, and only its use is a choice.
+recomputed in the corpus from a quaternion-valued scalar whose central vacuum is invariant under the diagonal subgroup. Role four, the only one not realised: the two sides promoted to local symmetries with their own connections — nothing in the data requires it and nothing excludes it above its breaking scale. Three of the four roles are realised, and what the table settles here is narrower and enough: the group is native, and only its use is a choice.
 
 ### 6. What the group costs, and what would settle the fourth role
 

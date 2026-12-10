@@ -125,7 +125,7 @@ m_h^2=\digamma_{\mathrm{qtc}} v^2 ,
 m_G^2=0\;},
 $$
 
-where the masses are read from $\mathcal L\supset-\frac12 m^2(\text{field})^2$. The **mass matrix** is diagonal with entries $(m_h^2,0)$: the radial mode is massive, with a mass that is nonzero for every $\digamma_{\mathrm{qtc}}>0$ and every $v\ne0$, and the angular mode is **exactly massless**.
+where the masses are read from $\mathcal L\supset-\frac12 m^2(\text{field})^2$. The **mass matrix** is diagonal in the two real components, with entries $(m_h^2,0)$: the radial mode is massive, with a mass that is nonzero for every $\digamma_{\mathrm{qtc}}>0$ and every $v\ne0$, and the angular mode is **exactly massless**.
 
 The masslessness has a structural reason that the expansion makes visible. The potential depends on the fields only through $\xi_1^2+\xi_2^2$, so its restriction to the circle of minima is constant; the angular direction is a direction of exact flatness, not merely of small curvature. The angular fluctuation $\theta_{\mathrm{fld}}$ moves along the symmetry orbit, and the potential cannot give it a mass because the symmetry relates all points of the orbit. Equivalently, the $\theta_{\mathrm{fld}}$-dependence of $V$ enters only through the invariant, and at a point where the invariant is stationary in $\theta_{\mathrm{fld}}$, every $\theta_{\mathrm{fld}}$ derivative of $V$ vanishes. The field $\theta_{\mathrm{fld}}$ is the **Goldstone (Nambu–Goldstone) boson** of the broken $\mathrm{U}(1)$; it is a scalar, and in this framework it is central-valued like the field it comes from.
 

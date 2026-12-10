@@ -73,7 +73,7 @@ No sector is exchanged. The form is a real number per wave number, the amplitude
 
 At a wave number the action is a quadratic form and nothing more. There is no coupling between different wave numbers in the free case, so the transform does not merely simplify the action; it decomposes it into an independent form at each wave number. The variation is then algebraic at each index, and the Euler–Lagrange equation is the vanishing of one gradient.
 
-The term $[kA]^{2}$ is the field term's longitudinal content: it is quadratic in the Lorenz form and it vanishes on the Lorenz plane. The term $-(k^{2}-\nu_m^{2})A\!\cdot\!A$ is the field term's transverse content together with the mass, and it is diagonal in the amplitude. Their competition is the whole of the Proca system's structure, and the two coefficients are read off below.
+The term $[kA]^{2}$ is the field term's longitudinal content: it is quadratic in the Lorenz form and it vanishes on the Lorenz plane. The term $-(k^{2}-\nu_m^{2})A\!\cdot\!A$ is the field term's transverse content together with the mass, and its coefficient is a scalar multiple of the identity on the four amplitudes. Their competition is the whole of the Proca system's structure, and the two coefficients are read off below.
 
 The action is real, the pairing is $\mathrm{Re}\,\mathrm{Sc}$, and the mass term is the invariant length. At a mode all three are statements about real coefficients of a real form: $\mathcal{Q}$ is real because every coefficient is real. There is no imaginary part to remove and no surface term to drop, which is the same gain that the Dirac variational companion records and for the same reason: a multiplier needs no integration by parts.
 

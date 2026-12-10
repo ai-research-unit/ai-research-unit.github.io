@@ -42,7 +42,7 @@ The derivative carries each value into itself, because $L(a)R(b)=R(b)L(a)$ for a
 | $m\tilde\Xi$ | central scalar | both slots, hence no single side | keeps it |
 | $\tilde\Xi v$, $uv+vu=0$ | right by $v$ | right | exchanges it |
 
-The mass of the pair is a number, and a number has both slots: $m$ is central, a left multiplier and a right multiplier at once, so it holds both slots and has no single side; being in both slots it acts on the two values alike, and a term that acts on them alike does not move a field from one to the other — in the projectors $P_\pm=\tfrac12(\mathrm I\mp iR_u)$ the mass term is diagonal, so no projector of that decomposition carries a field from one value to the other. The mass is the constant of proportionality that lets the pair say each component is the derivative of the other, and a constant of proportionality is not a carrier.
+The mass of the pair is a number, and a number has both slots: $m$ is central, a left multiplier and a right multiplier at once, so it holds both slots and has no single side; being in both slots it acts on the two values alike, and a term that acts on them alike does not move a field from one to the other — in the projectors $P_\pm=\tfrac12(\mathrm I\mp iR_u)$ the mass term, being central, acts as a scalar on each line of that decomposition, so no projector carries a field from one value to the other. The mass is the constant of proportionality that lets the pair say each component is the derivative of the other, and a constant of proportionality is not a carrier.
 
 What carries a field from one value to the other is a right-slot operation whose condition is anticommutation with $u$:
 

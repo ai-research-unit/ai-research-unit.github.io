@@ -151,7 +151,7 @@ $$
 
 The weight of the determinant is $\lambda_1\lambda_3$, not the product $\lambda_1\lambda_2\lambda_3$ of all three. The middle parameter $\lambda_2$ cancels between the two terms. This is the mass-block form of the cocycle.
 
-**The frame group is complex, not $*$-unitary.** The parameters $\lambda_k$ are nonzero complex numbers. The frame group changes the singular values of $M$: for a diagonal mass matrix the two singular values are multiplied by $\lvert\lambda_1\rvert$ and $\lvert\lambda_3\rvert$. The compact subgroup
+**The frame group is complex, not $*$-unitary.** The parameters $\lambda_k$ are nonzero complex numbers. The frame group changes the singular values of $M$: on a mass matrix whose two diagonal entries in the frame's own basis are $a$ and $d$, they are multiplied by $\lvert\lambda_1\rvert$ and $\lvert\lambda_3\rvert$. The compact subgroup
 
 $$
 U(1)^3=\{(\lambda_1,\lambda_2,\lambda_3):\lvert\lambda_k\rvert=1\}

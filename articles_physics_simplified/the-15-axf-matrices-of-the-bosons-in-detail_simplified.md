@@ -52,7 +52,7 @@ $$
 m^2\bigl(T_{L,a}\bigr)=\tfrac12\bigl(32v^2\bigr)+\tfrac12\bigl(0\bigr)=16v^2,
 $$
 
-and $16v^2$ is not a mass, because no term of the mass matrix is diagonal in it. What the six do carry is the real $\mathfrak{so}(4)$ of the quartet: $T_L$ closes with $+\epsilon_{abc}$, $T_R$ with $-\epsilon_{abc}$, and the two triples commute — a true statement about a subalgebra, and not a particle content.
+and $16v^2$ is not a mass, because no diagonal entry of the mass matrix takes that value. What the six do carry is the real $\mathfrak{so}(4)$ of the quartet: $T_L$ closes with $+\epsilon_{abc}$, $T_R$ with $-\epsilon_{abc}$, and the two triples commute — a true statement about a subalgebra, and not a particle content.
 
 ### 3. The corner direction, before the fifteen
 
@@ -115,7 +115,7 @@ and the green and blue versions place the $e^{\theta i}$ on their own lines. The
 1. Fifteen generators are fifteen $4\times4$ arrays — twelve planes $A_{jk}$ and $iS_{jk}$, three frame directions $iM_j$ — and $B'$ is the sum $iD=i(M_x+M_y+M_z)$ with entry $-3i$ and norm $12$.
 2. Every plane array is anti-Hermitian and traceless with norm $2$ and spectrum $0,0,\pm i$; the real array rotates its plane, the imaginary one phases it, and only the real one acts on the real quartet.
 3. Every array has mass $0$ above $M_{\mathrm{VR}}$, because no condensate exists, and the leptoquark planes take $32v^2=2v^2(1-(-3))^2$ below it.
-4. The six $\mathfrak{so}(4)$ arrays get no section: they are sums of two of the fifteen, and $16v^2$ is not a mass since no term of the mass matrix is diagonal in it.
+4. The six $\mathfrak{so}(4)$ arrays get no section: they are sums of two of the fifteen, and $16v^2$ is not a mass since no diagonal entry of the mass matrix takes that value.
 5. $B'$ is blind to which spatial line it weights, which is why the corner entry is $-3$ and why $B-L=\tfrac13D$ reads as $(-1,\tfrac13,\tfrac13,\tfrac13)$.
 
 ## One-Sentence Version

@@ -30,7 +30,7 @@ $$
 
 is the whole input: one equation, true of every particle, containing no mass, no scale and no energy.
 
-**The constraint is conserved, and it is complete.** The norm of $\mathbb{B}$ is multiplicative, $\langle\tilde Q_{1}\tilde Q_{2}\rangle_{\natural}=\langle\tilde Q_{1}\rangle_{\natural}\langle\tilde Q_{2}\rangle_{\natural}$, and a boost multiplies on the two sides by elements of unit norm. Hence $\langle\tilde V_{\Phi}'\rangle_{\natural}=-1$ in every frame and along the worldline: the group preserves the constraint rather than the constraint being imposed after the fact. The element has four real coefficients and the norm is one real condition. The three that remain are the three components of the velocity.
+**The constraint is conserved, and it is complete.** The norm of $\mathbb{B}$ is multiplicative, $\langle\tilde Q_{1}\tilde Q_{2}\rangle_{\natural}=\langle\tilde Q_{1}\rangle_{\natural}\langle\tilde Q_{2}\rangle_{\natural}$, and a boost multiplies on the two sides by elements of unit norm. Hence $\langle\tilde V_{\Phi}'\rangle_{\natural}=-1$ in every frame and along the worldline: the group preserves the constraint rather than the constraint being imposed after the fact. The element of $\mathbb{B}_{\Phi}$ has four real coefficients and the norm is one real condition. The three that remain are the three components of the velocity.
 
 ## One Expansion and One Rule
 

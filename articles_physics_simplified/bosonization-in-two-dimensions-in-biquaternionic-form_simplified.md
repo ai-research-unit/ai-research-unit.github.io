@@ -76,7 +76,7 @@ $$
 (\tilde{\nabla}_{\Phi})^{\natural}\tilde{\Xi}=2\pi\nu_{m}\Gamma\overline{\tilde{\Xi}},\qquad \nu_{m}=m,
 $$
 
-so the mass is the exchange of the two values, scaled by $m$: a central scalar multiplies both values by the same number and stays diagonal, so the scaling cannot supply the exchange — the exchange is a separate structure, shown on the other side. In the arena the chirality is a product of invertibles and the conjugation fixes it, so the exchange must be a right multiplication; of the units left after the chirality's own $\vec e_x$ and $\vec e_z$, $\vec e_y$ exchanges and $\vec e_z$ keeps. Hence
+so the mass is the exchange of the two values, scaled by $m$: a central scalar multiplies both values by the same number and acts alike on both, so the scaling cannot supply the exchange — the exchange is a separate structure, shown on the other side. In the arena the chirality is a product of invertibles and the conjugation fixes it, so the exchange must be a right multiplication; of the units left after the chirality's own $\vec e_x$ and $\vec e_z$, $\vec e_y$ exchanges and $\vec e_z$ keeps. Hence
 
 $$
 (\tilde{\nabla}_{\Phi})^{\natural}\tilde{\Xi}=2\pi\nu_{m}\overline{\tilde{\Xi}}\,\vec e_y:

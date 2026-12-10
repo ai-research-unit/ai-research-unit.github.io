@@ -142,8 +142,7 @@ The count of Weyl fields is therefore the count of the redundancy's size.
 
 **The reading.** The second column is a list of tangent-space properties and the third a list of *no*. The deletion
 removed a field, and a field is not an axiom; the axioms are what the fields are written in. The list
-describes the copy at one point: the base of points is adopted, not derived, and the copies globalise to a
-bundle of algebras whose construction, structure group and connection the series records as missing.
+describes the copy at one point: the base of points is adopted, not derived, and the copies globalise to a bundle of algebras whose construction, structure group and connection are the subject of [The Algebra Bundle over a Curved Base](the-algebra-bundle-over-a-curved-base.html).
 
 **The one axiom the case leans on hardest.** The unit metric. With all indices low and no raised index, the
 two-row density's contractions are unambiguous: $\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ is

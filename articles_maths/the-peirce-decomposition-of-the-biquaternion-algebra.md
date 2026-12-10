@@ -223,6 +223,10 @@ Here $A_{0}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathr
 
 The family gives the four lines and their multiplication. It gives no element of a mixed line, no basis and no frame freedom. The diagonal lines have canonical vectors, the idempotents. The mixed lines do not: each is a complex line with its zero element removed, and the choice of a point in it is an extra datum. That datum, and the freedom that remains after it, are *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*.
 
+**When the family is the pair of a root of $+1$, the extra datum is computed and not chosen.** The root $\tilde{Ζ}$ is the datum: it fixes the two idempotents, and its coefficients fix a pair of elements whose sum and difference are the two mixed units. The basis is then written in closed form, with one form at a purely imaginary root and one at a non-Hermitian root, and the frame group is read off the root. The construction is *The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra*.
+
+**The pair of the two trivial roots is the one family that carries no basis.** At $\tilde{Ζ}=\pm e_t$ one idempotent of the pair is $0$, two of the four lines vanish with it, and the surviving diagonal line is the whole algebra: there is no mixed line to carry an element. The degenerate family is therefore the image of the two central roots, and it is the only one the halving map produces.
+
 ## Example: The Standard Family
 
 The standard family is

@@ -7,7 +7,7 @@
 
 Entanglement is not the whole of quantum correlation. There are separable states — states that can be prepared by local operations and classical communication, with no entanglement at all — whose correlations still cannot be reproduced by any classical probability distribution over local measurement outcomes. The quantity that measures this residual quantumness is the **quantum discord**, defined as the difference between two ways of quantifying the mutual information of a bipartite state: the quantum mutual information, which is symmetric, and the classical mutual information, which requires a measurement and is not. Discord is zero exactly for the states that are classically correlated, and it is positive for many separable states.
 
-This article develops discord in the biquaternion framework. The bipartite arena is the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, whose states are the normalised positive elements of $\mathbb{B}_{\Psi}^{\otimes2}$; the reduction over one factor, the marginal states, and the bipartite entropy are fixed by the companion articles on entanglement in this subcategory. The mutual information is
+This article develops discord in the biquaternion framework. The bipartite setting is the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, whose states are the normalised positive elements of $\mathbb{B}_{\Psi}^{\otimes2}$; the reduction over one factor, the marginal states, and the bipartite entropy are fixed by the companion articles on entanglement in this subcategory. The mutual information is
 
 $$
 I(A:B) = S(\tilde{Ϛ}_{\Psi,A}) + S(\tilde{Ϛ}_{\Psi,B}) - S(\tilde{Ϛ}_{\Psi,AB}),

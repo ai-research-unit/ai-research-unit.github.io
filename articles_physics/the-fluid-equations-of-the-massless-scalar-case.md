@@ -88,9 +88,9 @@ $$
 \omega^{2}\sim\lambda\,\rho^{2}\quad\text{instead of}\quad \mu_{\Xi}+\lambda\rho^{2}.
 $$
 
-**The count of flat densities.** All four per direction, and there are four directions in the diagonal chart, so
-sixteen — but the counting is better done in the canonical basis: the sixteen real components, each with a
-potential whose expansion about zero begins at cubic order. So the fluid's small oscillations about the symmetric
+**The count of flat densities.** All four per direction, and there are four directions, so sixteen — and the count does not depend on
+how the four are written: the sixteen real components of $\Xi$ each carry a potential whose expansion
+about zero begins at cubic order. So the fluid's small oscillations about the symmetric
 point are quartic in all sixteen directions, and the linear-response regime of the parent does not exist here.
 
 **Why the trace is not a spectator.** In the sibling one combination of the densities — the trace — kept $4\mu_{s}$

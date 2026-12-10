@@ -46,9 +46,9 @@ $$
 
 with $\mathsf{M}_2(1)=I_2$ and $\mathsf{M}_2(i)=J$. The four entries of the display are the two coordinates, each appearing twice with a sign.
 
-**The complex structure.** The matrix $J$ is the model's name for $i$: it is the counter-clockwise quarter turn, $J^{2}=-I_2$, and it is the unique member of the image with square $-I_2$. The identity $J^{2}=-I_2$ is the matrix form of $i^{2}=-1$, and it is the only place where the sign of the algebra enters the model.
+**The complex structure.** The matrix $J$ is the model's name for $i$: it is the counter-clockwise quarter turn, $J^{2}=-I_2$, and it is the unique member of the image, up to sign, with square $-I_2$. The identity $J^{2}=-I_2$ is the matrix form of $i^{2}=-1$, and it is the only place where the sign of the algebra enters the model.
 
-**The frame, and the absence of a second.** There is one distinguished basis of the carrier, $(1,i)$, and one distinguished basis of the ambient in the model's own terms, $(I_2,J)$. A different choice of basis of the carrier conjugates the model, $P\mathsf{M}_2(Q)P^{-1}$, and the conjugated family is again a copy of the field; so the model is determined up to conjugacy and no second structure is at stake. This is the sharpest difference from the quaternion category, where the two-sided action produced a second family and a signed transpose $D$ was needed to relate the two.
+**The frame, and the absence of a second.** There is one distinguished basis of the carrier up to the sign of $i$, $(1,\pm i)$, and one distinguished basis of the ambient in the model's own terms, $(I_2,\pm J)$. A different choice of basis of the carrier conjugates the model, $P\mathsf{M}_2(Q)P^{-1}$, and the conjugated family is again a copy of the field; so the model is determined up to conjugacy and no second structure is at stake. This is the sharpest difference from the quaternion category, where the two-sided action produced a second family and a signed transpose $D$ was needed to relate the two.
 
 **Theorem (the image is the centraliser of $J$).** For a real $2\times2$ matrix $M=\begin{pmatrix}p&n\\ s&t\end{pmatrix}$,
 

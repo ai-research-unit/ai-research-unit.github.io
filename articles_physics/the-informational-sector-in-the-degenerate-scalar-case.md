@@ -90,7 +90,7 @@ interaction-degenerate.
 
 ## The One-Loop Basis
 
-**What the split does.** The one-loop mass matrix is block-diagonal with two values, so it distinguishes the
+**What the split does.** The one-loop mass matrix is block-diagonal in the split of the fifteen from the trace, with two values, so it distinguishes the
 fifteen from the trace at the level of the spectrum. A criterion that uses the mass now has an answer: the trace
 is the block with the other value.
 

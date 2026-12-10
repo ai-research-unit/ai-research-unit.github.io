@@ -43,7 +43,7 @@ current by its mean.
 gauge field at zero momentum is a mass $\omega_p$. For the colour field the mass is the same construction applied to
 eight components.
 
-**The colour structure.** The mass term is $\tfrac12\omega_p^2A^a_\mu A^{a\mu}$, and it is diagonal in the adjoint:
+**The colour structure.** The mass term is $\tfrac12\omega_p^2A^a_\mu A^{a\mu}$, and it is a scalar multiple of the identity on the adjoint:
 the eight directions are independent at the quadratic level. The non-commutativity appears only at cubic order, where
 the oscillation's amplitude couples to itself.
 

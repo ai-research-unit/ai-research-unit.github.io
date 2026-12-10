@@ -225,7 +225,7 @@ The rate is $\Omega_{\mathrm{trunc}}-\Omega=-\frac{3}{8}\nu_m\beta^{4}+O\left(\b
 
 ## Appendix E — What Is Not Done
 
-**Spin.** The element has four real coefficients and the equation is scalar. A two-component structure needs the spinor square root of the wave operator, which is a separate construction; the corpus's Foldy–Wouthuysen article shows that the spin terms come from the odd part of the Hamiltonian, which a scalar dispersion relation does not have.
+**Spin.** The element of $\mathbb{B}_{\Phi}$ has four real coefficients and the equation is scalar. A two-component structure needs the spinor square root of the wave operator, which is a separate construction; the corpus's Foldy–Wouthuysen article shows that the spin terms come from the odd part of the Hamiltonian, which a scalar dispersion relation does not have.
 
 **The potential.** A connection field enters by minimal substitution in the gradient, and the symbol is then position dependent and not a polynomial.
 

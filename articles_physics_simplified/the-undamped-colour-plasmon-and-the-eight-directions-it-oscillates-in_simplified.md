@@ -28,7 +28,7 @@ $$
 A polarized medium gives a gauge field a mass at zero momentum, $\omega_p$. For the colour field the construction is applied to eight components.
 
 ### 2. The eight directions
-The mass term is diagonal in the adjoint, so the eight directions are independent at the quadratic level. Non-commutativity appears at cubic order, where the amplitude precesses.
+The mass term is a scalar multiple of the identity on the adjoint, so the eight directions are independent at the quadratic level. Non-commutativity appears at cubic order, where the amplitude precesses.
 
 ### 3. Why it is undamped
 Landau damping needs particles at the wave's phase velocity. At $k=0$ the phase velocity is infinite and nothing matches, so the damping vanishes.

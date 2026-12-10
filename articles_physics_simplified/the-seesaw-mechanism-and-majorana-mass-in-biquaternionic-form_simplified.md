@@ -41,7 +41,7 @@ Two suppressions, not one: the light mass is small because the Dirac mass is at 
 
 ### 3. The biquaternion reading: a mixing, not one equation
 
-The three blocks are three different framework objects: the upper-left zero is the absence of a renormalisable Majorana pairing for $\xi_{\mathrm{neu},L}\in S$; the off-diagonal $m_D$ is the linear chiral pair with the central phase passing through it; and the lower-right $M_R$ is the conjugate self-pairing on the singlet, the object that violates fermion number by two and that the companion articles keep separate from the linear pair.
+The three blocks are three different framework objects: the upper-left zero is the absence of a renormalisable Majorana pairing for $\xi_{\mathrm{neu},L}\in S$; the mixing entry $m_D$ is the linear chiral pair with the central phase passing through it; and the lower-right $M_R$ is the conjugate self-pairing on the singlet, the object that violates fermion number by two and that the companion articles keep separate from the linear pair.
 
 The seesaw is therefore not a single biquaternion equation but a mixing of the two kinds of mass — the framework's separation of them is what makes the mixing expressible, and the light eigenvalue is the double suppression of the linear pairing by the conjugate pairing. The mass eigenstates are then not states of definite fermion number: the Dirac block conserves it and the Majorana block violates it by two units.
 

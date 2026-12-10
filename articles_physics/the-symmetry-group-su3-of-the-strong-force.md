@@ -119,7 +119,7 @@ Remark (the group and the count are not the same object). Eight is the count of 
 - *Confinement.* The mechanism is not derived; the block reads confinement as a loss of partonic information and states that no confinement mechanism is available on the present construction. Above $M_{\mathrm{VR}}$ there is no confinement at all.
 - *Asymptotic freedom.* The beta coefficient is imported as data, not computed from the framework; the one-loop coefficients are transcribed.
 - *A value.* No strong coupling value, no $\Lambda_{\mathrm{QCD}}$. The article fixes the group and its count and no number.
-- *A different arena.* The kinematic group is the same at every rung; this category supplies the strong rung and not a new spacetime.
+- *A different stage.* The kinematic group is the same at every rung; this category supplies the strong rung and not a new spacetime.
 
 ## Summary
 

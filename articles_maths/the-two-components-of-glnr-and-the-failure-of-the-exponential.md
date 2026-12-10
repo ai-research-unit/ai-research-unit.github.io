@@ -158,7 +158,7 @@ The distance is bounded below, as it must be: the quantity $e^{a}$ is positive, 
 
 **The image sits strictly between two extremes.** It contains a neighbourhood of $\mathrm{I}$, because the exponential is a local diffeomorphism at the origin, and it misses an open set, so it is neither a neighbourhood of the whole component nor a thin subset of it.
 
-**What the two components say about the exponential.** The exponential is a map whose image lies in a connected component, misses part of it, and generates it as a group. That is the sharp picture: the local statement is true, the global one is false, and the two components are the exact arena in which the difference is visible.
+**What the two components say about the exponential.** The exponential is a map whose image lies in a connected component, misses part of it, and generates it as a group. That is the sharp picture: the local statement is true, the global one is false, and the two components are the exact setting in which the difference is visible.
 
 ## Summary
 

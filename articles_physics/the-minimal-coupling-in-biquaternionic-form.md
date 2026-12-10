@@ -312,7 +312,7 @@ $$
 \boxed{\;\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},\qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}\;}
 $$
 
-with $\tilde\nabla_\Phi$ the gradient and $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate. The two lines are one equation per value read by the test. Both gradients multiply the field on the left, so the pair is one-sided; at $m=0$ the two lines decouple into the two Weyl equations, and at $m\ne0$ the mass couples them off the diagonal. The mass term of the pair is **linear** in the field.
+with $\tilde\nabla_\Phi$ the gradient and $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate. The two lines are one equation per value read by the test. Both gradients multiply the field on the left, so the pair is one-sided; at $m=0$ the two lines decouple into the two Weyl equations, and at $m\ne0$ the mass pairs them across the two lines. The mass term of the pair is **linear** in the field.
 
 **The two-sided single equation.** Read on the algebra rather than on the pair, the same physics has a one-equation form whose two sides are the two multiplications,
 

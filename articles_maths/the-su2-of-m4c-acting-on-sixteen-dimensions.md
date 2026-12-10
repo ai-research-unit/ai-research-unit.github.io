@@ -62,19 +62,19 @@
 
 ## The Biquaternion Comparison
 
-**Proposition.** The biquaternion algebra $\mathbb{B}$ is four-real-dimensional, and the conjugation action of its copy $SU(2)$ decomposes it as the triplet $V_1$ and the scalars $V_0$, of real dimensions $3+1$.
+**Proposition.** The real quaternion algebra $\mathbb{H}$ — the order-two algebra, whose complexification is $\mathbb{B}$ — is four-real-dimensional, and the conjugation action of its copy $SU(2)$ decomposes it as the triplet $V_1$ and the scalars $V_0$, of real dimensions $3+1$.
 
-*Proof.* $\mathbb{B}\cong\mathbb{C}\otimes\mathbb{H}$ has real dimension four and complex dimension two; under conjugation the imaginary quaternions form a triplet and the scalars a singlet.
+*Proof.* $\mathbb{H}$ has real dimension four and complex dimension two, and its complexification is $\mathbb{C}\otimes\mathbb{H}=\mathbb{B}$; under conjugation the imaginary quaternions form a triplet and the scalars a singlet.
 
-**Corollary.** The biquaternion action is the defining action on the triplet, and the algebra is the sum of the defining module and the trivial one.
+**Corollary.** The conjugation action is the defining action on the triplet, and the algebra is the sum of the defining module and the trivial one.
 
 *Proof.* The conjugation action on $\mathbb{H}$ fixes the real line and rotates the imaginary part.
 
-**Corollary.** The number sixteen is not a dimension at order two: the complex dimension is four and the real dimension is four as well, since the algebra is a real algebra of real dimension four.
+**Corollary.** The number sixteen is not a dimension at order two: the order-two algebra has real dimension four, complex dimension two, and its complexification — which is $\mathbb{B}$ — is what carries the four complex dimensions.
 
-*Proof.* $\mathbb{B}$ is four-real-dimensional, and its complexification is $M_2(\mathbb{C})$.
+*Proof.* $\mathbb{H}$ is four-real-dimensional, and its complexification is $\mathbb{H}\otimes_{\mathbb{R}}\mathbb{C}=\mathbb{B}\cong M_2(\mathbb{C})$.
 
-**The reading.** The two rows share the law $n^{2}$ for the complex dimension and nothing else about the number sixteen; at order two the algebra is four-real-dimensional, and at order four it is thirty-two-real-dimensional.
+**The reading.** The two rows share the law $n^{2}$ for the complex dimension and nothing else about the number sixteen; at order two the algebra is four-real-dimensional, two complex, and at order four it is thirty-two-real and sixteen complex.
 
 ## The Boundary
 
@@ -92,7 +92,7 @@
 
 ## The Note on Order Two
 
-**The lower analogue.** At order two the copy acts on the algebra of four complex dimensions, so the analogue of the sixteen-dimensional space is four-dimensional; the carriers are the scalars and the triplet, and the invariant form is the trace form of the quaternions.
+**The lower analogue.** At order two the copy acts on the quaternion algebra, of four real dimensions, whose complexification $\mathbb{B}$ carries four complex dimensions, so the analogue of the sixteen-dimensional space is four-dimensional; the carriers are the scalars and the triplet, and the invariant form is the trace form of the quaternions.
 
 **The comparison.** The multiplication of the dimensions by four between the two rows is the same factor that takes the module of dimension two to the module of dimension four, and the pattern of the carriers is the same with one term fewer.
 
@@ -110,7 +110,7 @@ The algebra is sixteen-dimensional over $\mathbb{C}$ and thirty-two-dimensional 
 
 Left multiplication and the adjoint action commute and give different decompositions: the first is the defining action on the columns, the second is the carrier decomposition. The adjoint action is the case $B=A^{-1}$ of the two-sided operators.
 
-The biquaternion algebra is four-real-dimensional, and its conjugation action gives the triplet and the scalars, of real dimensions $3+1$; the number sixteen is not a dimension there.
+The quaternion algebra — the order-two algebra, four real dimensions, with $\mathbb{B}$ as its complexification — has a conjugation action giving the triplet and the scalars, of real dimensions $3+1$; the number sixteen is not a dimension there.
 
 ## Summary of Notation
 

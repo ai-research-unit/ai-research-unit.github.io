@@ -197,8 +197,7 @@ $$
 g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural},
 $$
 
-with $\tilde E_{\Phi,\imath}(x)\in\mathbb{B}_{\Phi}$ a frame of four elements. The carrier of gravity is a frame, not an element. The base of points is adopted, not derived, and the copies
-globalise to a bundle of algebras, which the series records as not constructed.
+with $\tilde E_{\Phi,\imath}(x)\in\mathbb{B}_{\Phi}$ a frame of four elements. The carrier of gravity is a frame, not an element. The base of points is adopted, not derived, and the copies globalise to a bundle of algebras, and that bundle is constructed in [The Algebra Bundle over a Curved Base](the-algebra-bundle-over-a-curved-base.html).
 
 Why no single biquaternion can carry the perturbation. A symmetric $h_{\imath\jmath}$ in four dimensions has ten components. A biquaternion has eight real dimensions. The natural single-element carrier,
 

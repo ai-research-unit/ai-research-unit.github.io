@@ -188,8 +188,8 @@ two carriers.
 ## Dirac: the Same Operator on a Field That Carries a Value
 
 **The pair.** For one element $\tilde\Xi=\tilde\Xi_R+\tilde\Xi_L$ the equation is the boxed pair. It is linear in the
-field, off-diagonal in the component, and diagonal in the value, because each line applies a left multiplication to one
-component and equates the result to a multiple of the other, and a left multiplication keeps the value.
+field, it exchanges the two letters, and it keeps the value, because each line applies a left multiplication to one
+letter and equates the result to a multiple of the other, and a left multiplication keeps the value.
 
 **The letters name components, not values.** This is the point at which the display is most often misread, and the
 misreading is fatal: read as values, the first line equates a value-$R$ element with a value-$L$ one, and the two

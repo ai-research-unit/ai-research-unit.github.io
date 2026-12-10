@@ -201,7 +201,7 @@ Both close the route, and the floor is the number quoted above, because the floo
 
 Two things, and both belong in the corpus.
 
-**A bookkeeping identity.** They give the six halves in the basis the mass matrix is diagonal in, which is exactly what a reader needs in order to compute what each half weighs in that basis. **The answer is the mass table**, and the mass table is what shows that the halves are not mass eigenstates.
+**A bookkeeping identity.** They give the six halves in the basis in which the mass matrix is diagonal, which is exactly what a reader needs in order to compute what each half weighs in that basis. **The answer is the mass table**, and the mass table is what shows that the halves are not mass eigenstates.
 
 **A structural identity.** They show that $\mathfrak{so}(4)$ sits inside $\mathfrak{su}(4)$ as a real subalgebra, and they show *how*: by pairing each leptoquark plane with a spatial plane. That pairing is the reason the two readings of the fifteen are so close — the span of the two maximal-rank subgroups is twelve of fifteen, the intersection is four, and the missing three are exactly the directions that the identities cannot reach. The identities are the visible tip of that closeness, and the closeness is what makes the wrong story attractive.
 

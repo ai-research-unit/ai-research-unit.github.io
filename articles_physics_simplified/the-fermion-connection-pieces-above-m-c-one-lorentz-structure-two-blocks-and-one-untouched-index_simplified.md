@@ -32,7 +32,7 @@ Each block is a $4\times4$ matrix of gamma structures times a $4\times4$ matrix 
 
 ### 4. Three consequences of the single index
 
-First, the Yukawa coupling has nowhere to live but a number: it cannot carry a quartet index (invariance), cannot carry a momentum (locality), and there is no other label — which is why the Yukawa block is a scalar and not a $16\times16$ matrix. Second, flavour has no gauge quantum number above $M_{\mathrm{VR}}$: the four lines are fixed by the gauge interaction, so the vertex is diagonal in the quartet index and the only place a line's identity enters the mass is the diagonal of $\Xi$. Third, no basis rotation is available: a matrix on a label would bring a $\mathrm{U}(n)$ that removes parameters, while a single number carries only a phase.
+First, the Yukawa coupling has nowhere to live but a number: it cannot carry a quartet index (invariance), cannot carry a momentum (locality), and there is no other label — which is why the Yukawa block is a scalar and not a $16\times16$ matrix. Second, flavour has no gauge quantum number above $M_{\mathrm{VR}}$: the four lines are fixed by the gauge interaction, so the vertex is diagonal in the quartet index and the only place a line's identity enters the mass is a diagonal entry of the mass matrix in the quartet basis. Third, no basis rotation is available: a matrix on a label would bring a $\mathrm{U}(n)$ that removes parameters, while a single number carries only a phase.
 
 ### 5. The current: covariantly conserved, ordinarily not
 

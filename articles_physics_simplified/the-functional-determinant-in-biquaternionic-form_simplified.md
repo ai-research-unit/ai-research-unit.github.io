@@ -72,7 +72,7 @@ $$
 \mathcal{F}=\begin{pmatrix}-2\pi\nu_{m}&\mathcal{F}_{R}\\ \mathcal{F}_{L}&-2\pi\nu_{m}\end{pmatrix},
 $$
 
-so the mass sits in the diagonal blocks and the derivative terms in the off-diagonal ones and the two chiralities are coupled; for scalar blocks the determinant is the elementary $4\pi^{2}\nu_{m}^{2}-\mathcal{F}_{R}\mathcal{F}_{L}$, checked at $2\pi\nu_{m}=1.3$, $\mathcal{F}_{R}=0.7+0.4i$, $\mathcal{F}_{L}=0.9-0.2i$, giving
+so the mass acts within each block and the derivative terms carry one block into the other and the two chiralities are coupled; for scalar blocks the determinant is the elementary $4\pi^{2}\nu_{m}^{2}-\mathcal{F}_{R}\mathcal{F}_{L}$, checked at $2\pi\nu_{m}=1.3$, $\mathcal{F}_{R}=0.7+0.4i$, $\mathcal{F}_{L}=0.9-0.2i$, giving
 
 $$
 \det\mathcal{F}=0.980000-0.220000\,i=4\pi^{2}\nu_{m}^{2}-\mathcal{F}_{R}\mathcal{F}_{L}.

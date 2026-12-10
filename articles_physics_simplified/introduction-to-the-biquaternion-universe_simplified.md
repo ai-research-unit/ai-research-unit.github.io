@@ -105,7 +105,7 @@ Two readings of the whole are worth separating. Read as invariance, a change of 
 - It does not claim that "informational" means entropy. The name reflects the operator content and nothing more.
 - It does not claim empirical separation from standard physics. Every quantity the algebra fixes is fixed identically by the standard theory; the framework is reproduced by every experiment and tested by none.
 - It does not claim to be finished. Six questions follow, none closed: the physical reality of the structure, the coupling between the sectors, the many-qubit and field-theoretic extension, the relativistic quantum theory for one particle and free field only, the curved-spacetime kinematics without dynamics, and the absent empirical contact.
-- It does not claim that the copies globalise to a bundle. The tangent copies are indexed by points of the base; the bundle of algebras, its structure group and its connection are not constructed.
+- It does not construct the bundle of algebras. The tangent copies are indexed by points of the base, and the bundle, its structure group and its connection are constructed in *The Algebra Bundle over a Curved Base*.
 
 ## Numbers Kept From the Original
 

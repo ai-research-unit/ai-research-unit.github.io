@@ -141,7 +141,7 @@ $$
 \langle K_i,K_j\rangle_{\mathrm{tr}}=+\tfrac12\delta_{ij}.
 $$
 
-So the form is diagonal in this basis with three negative and three positive entries: inertia $(3,3)$. It is invariant because twice the scalar part of a product is invariant under the adjoint action, $2\,\mathrm{S}(\tilde U\tilde X\tilde U^{-1}\tilde Y)=2\,\mathrm{S}(\tilde X\tilde Y)$, which is the invariance computed in *The Two Actions of One Group: Adjoint and Congruence*.
+So the form is diagonal in this basis, with three negative and three positive entries: inertia $(3,3)$, which no change of basis moves. It is invariant because twice the scalar part of a product is invariant under the adjoint action, $2\,\mathrm{S}(\tilde U\tilde X\tilde U^{-1}\tilde Y)=2\,\mathrm{S}(\tilde X\tilde Y)$, which is the invariance computed in *The Two Actions of One Group: Adjoint and Congruence*.
 
 ### The Killing Form
 

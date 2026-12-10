@@ -69,7 +69,7 @@ so the plus of the informational normalisation and the minus of the material one
 
 ## The Two Dirac Equations, the Two-Sided Operator, and Chirality
 
-The source's Section IV prints a Dirac equation, and it prints it as two equations. Its Eqs. (26)–(27) are a pair of four-component equations for two objects, and its own biquaternion form, Eq. (31), is the same pair: one equation carries the biquaternion and the second carries the same biquaternion with its vector part reversed, which is the quaternion sign. The mass couples the two fields off the diagonal. The conjugation is an anti-automorphism, so it reverses the order of the multiplication, and the element form below records that reversal.
+The source's Section IV prints a Dirac equation, and it prints it as two equations. Its Eqs. (26)–(27) are a pair of four-component equations for two objects, and its own biquaternion form, Eq. (31), is the same pair: one equation carries the biquaternion and the second carries the same biquaternion with its vector part reversed, which is the quaternion sign. The mass pairs the two fields across the halves. The conjugation is an anti-automorphism, so it reverses the order of the multiplication, and the element form below records that reversal.
 
 The source's two-component objects are the two halves of one element: the corpus's state is the element itself, and nothing is lost by writing the pair on the algebra. The position-space form of the same pair is
 

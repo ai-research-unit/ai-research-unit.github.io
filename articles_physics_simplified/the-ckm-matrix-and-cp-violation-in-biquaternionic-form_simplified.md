@@ -19,7 +19,7 @@ Why it is a basis change and not a new interaction: the connection interactions 
 
 ### 2. The parameter count, and the phase it leaves
 
-A general $N_g\times N_g$ $*$-unitary matrix has $N_g^2$ real parameters; rephasing the $N_g$ up-type and $N_g$ down-type quarks removes $2N_g$ but one overall phase is unobservable, leaving $(N_g-1)^2$ physical parameters, divided into $\frac{N_g(N_g-1)}{2}$ rotation angles and $\frac{(N_g-1)(N_g-2)}{2}$ CP-violating phases. For $N_g=1$ there is nothing, for $N_g=2$ there is no phase, so $N_g\ge3$ is required for CP violation. The count is a property of $\mathrm{U}(N_g)$, which the framework supplies as the norm-preserving group of the multiplicity factor — the arena, not the values.
+A general $N_g\times N_g$ $*$-unitary matrix has $N_g^2$ real parameters; rephasing the $N_g$ up-type and $N_g$ down-type quarks removes $2N_g$ but one overall phase is unobservable, leaving $(N_g-1)^2$ physical parameters, divided into $\frac{N_g(N_g-1)}{2}$ rotation angles and $\frac{(N_g-1)(N_g-2)}{2}$ CP-violating phases. For $N_g=1$ there is nothing, for $N_g=2$ there is no phase, so $N_g\ge3$ is required for CP violation. The count is a property of $\mathrm{U}(N_g)$, which the framework supplies as the norm-preserving group of the multiplicity factor — the stage, not the values.
 
 ### 3. The phase cannot be central — the framework's one structural contribution
 

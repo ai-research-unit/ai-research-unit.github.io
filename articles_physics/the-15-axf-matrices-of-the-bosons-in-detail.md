@@ -74,7 +74,7 @@ $$
 m^{2}\bigl(T_{L,a}\bigr)=\tfrac12\bigl(32v^{2}\bigr)+\tfrac12\bigl(0\bigr)=16v^{2},
 $$
 
-and $16v^{2}$ is not a mass, because no term of the mass matrix is diagonal in it. That sentence belongs to the broken phase and is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s; above $M_{\mathrm{VR}}$ there is nothing for it to say, since all fifteen are degenerate.
+and $16v^{2}$ is not a mass, because no diagonal entry of the mass matrix takes that value. That sentence belongs to the broken phase and is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s; above $M_{\mathrm{VR}}$ there is nothing for it to say, since all fifteen are degenerate.
 
 What the six do carry, and it is not nothing. They are the arrays in which the real $\mathfrak{so}(4)$ of the quartet is visible: $T_{L}$ closes with $+\epsilon_{abc}$, $T_{R}$ with $-\epsilon_{abc}$, and the two triples commute. That is a true statement about a subalgebra and it is not a particle content. The corpus keeps the computation in [Construction of the AXF Matrices](construction-of-the-axf-matrices-of-the-fifteen-generators.html) and in [The Commutation Table](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html).
 

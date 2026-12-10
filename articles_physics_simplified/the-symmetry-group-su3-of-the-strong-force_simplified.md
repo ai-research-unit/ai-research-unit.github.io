@@ -65,7 +65,7 @@ Not supplied — five boundaries, stated as boundaries:
 | confinement | the mechanism is not derived; confinement is read as a loss of partonic information, and no confinement mechanism is available on the present construction — above $M_{\mathrm{VR}}$ there is no confinement at all |
 | asymptotic freedom | the beta coefficient is imported as data, not computed from the framework; the one-loop coefficients are transcribed |
 | a value | no strong coupling value and no $\Lambda_{\mathrm{QCD}}$: the article fixes the group and its count and no number |
-| a different arena | the kinematic group is the same at every rung; this category supplies the strong rung and not a new spacetime |
+| a different stage | the kinematic group is the same at every rung; this category supplies the strong rung and not a new spacetime |
 
 ## Five-Sentence Summary
 
@@ -73,7 +73,7 @@ Not supplied — five boundaries, stated as boundaries:
 2. The eight split as six off-diagonal unit matrices and two traceless diagonals, $6+2=8=3^2-1$, forming a rank-two maximal torus.
 3. Its generators are not elements of $\mathbb{B}$ but endomorphisms on a formal copy, each a sum of two or three Conway words $e_{\imath}[\,]e_{\jmath}$, and the equality of dimensions with $\mathbb{B}$ is a coincidence, since the compact part is $\mathrm{U}(2)$ of dimension four.
 4. The breaking supplies $\mathfrak{u}(3)$ of dimension nine, the ninth direction being the sum of the three frame diagonals, which is why the rank reads $3\to3$.
-5. What is not supplied is the group from the algebra, confinement, asymptotic freedom, any value, and any new arena.
+5. What is not supplied is the group from the algebra, confinement, asymptotic freedom, any value, and any new stage.
 
 ## One-Sentence Version
 

@@ -154,6 +154,34 @@ $$
 
 equivalently $\vec\zeta\vec\zeta'+\vec\zeta'\vec\zeta=0$. For such a root the imaginary part is automatically nonzero: if $\vec\zeta'=0$ the first equation would give $\zeta_x^2+\zeta_y^2+\zeta_z^2=-1$, impossible, the three squares being non-negative.
 
+#### The Hyperbolic Normal Form
+
+**The form.** The two real vectors of a non-Hermitian root are orthogonal, and the imaginary one is the longer. The root is therefore written with one real number and one orthonormal frame.
+
+**Theorem (the hyperbolic normal form).** Let $\tilde{Ζ}=\vec\zeta+i\vec\zeta'$ be a non-Hermitian root and put
+
+$$
+r=\lvert\vec\zeta\rvert,\quad s=\lvert\vec\zeta'\rvert,\quad
+\vec e_3=\frac{\vec\zeta}{r},\quad \vec e_2=\frac{\vec\zeta'}{s},\quad
+\vec e_1=\vec e_2\times\vec e_3,\quad t=\operatorname{arsinh}r .
+$$
+
+Then $\vec e_1,\vec e_2,\vec e_3$ is a right-handed orthonormal frame, $s=\cosh t=\sqrt{1+r^{2}}$, and
+
+$$
+\boxed{\;\tilde{Ζ}=\sinh t\,\vec e_3+i\cosh t\,\vec e_2\;}.
+$$
+
+**Proof.** The vector $\vec\zeta$ is nonzero by hypothesis, so $r>0$ and $\vec e_3$ is defined; the vector $\vec\zeta'$ is nonzero, so $s>0$ and $\vec e_2$ is defined. The second condition reads $\vec\zeta\cdot\vec\zeta'=0$, so $\vec e_2$ and $\vec e_3$ are orthonormal, and $\vec e_1$ completes a right-handed frame. The first condition reads $s^{2}-r^{2}=1$, so $s=\sqrt{1+r^{2}}=\cosh t$ for $t=\operatorname{arsinh}r$, and $\sinh t=r$. Then $\vec\zeta=r\vec e_3=\sinh t\,\vec e_3$ and $\vec\zeta'=s\vec e_2=\cosh t\,\vec e_2$.
+
+**The parameters.** The rapidity $t\ge0$ is one real parameter, the direction $\vec e_3$ of the real part is two, and the direction $\vec e_2$ of the imaginary part in the circle orthogonal to $\vec e_3$ is one; the total is the four real parameters of the family. The frame is determined by the root, and no frame is chosen in the form. The inverse is immediate: $t=\operatorname{arsinh}\lvert\vec\zeta\rvert=\operatorname{arcosh}\lvert\vec\zeta'\rvert$, $\vec e_3=\vec\zeta/\lvert\vec\zeta\rvert$ and $\vec e_2=\vec\zeta'/\lvert\vec\zeta'\rvert$.
+
+**The imaginary part dominates.** From $s^{2}=1+r^{2}$ the inequality $s>r$ is strict for every non-Hermitian root: the imaginary vector is longer than the real one, and the difference of the two squares is exactly $1$. The relative length is the rapidity, $\lvert\vec\zeta'\rvert/\lvert\vec\zeta\rvert=\coth t$, and the ratio tends to $1$ as $t\to\infty$ and to infinity as $t\to0$.
+
+**The boundary is the purely imaginary family.** As $t\to0$ the real part tends to $0$ and the root tends to $i\vec e_2$, a purely imaginary root. The non-Hermitian family therefore approaches the purely imaginary family along the vanishing real part, and the two frames of the two families meet at the boundary: the direction $\vec e_3$ is lost in the limit, the direction $\vec e_2$ survives as $\pm\vec u$. The non-Hermitian roots are the hyperbolic interior of the complexified family whose boundary is the two-sphere of purely imaginary roots.
+
+**The form in the notation of the transport.** The root is the conjugate of $i\vec e_2$ by $\cosh\tfrac t2-i\sinh\tfrac t2\,\vec e_1$, an element of quaternionic norm one that is not unitary; the conjugation is carried out in *The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra*, §*The Transport*. The argument of *The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Root From Its Coordinates*, reads the two triples of the polar word from this form, $\vec e_2$ being its normal axis.
+
 ### Statement of the Theorem
 
 **Theorem (the roots of $+1$).** The roots of $+1$ in $\mathbb{B}$ are exactly the elements of the three following families.
@@ -282,6 +310,26 @@ The non-trivial roots therefore lie in the six-real-dimensional vector subspace 
 | Zero divisors? | no |
 | Position | the trivial roots in the centre, the non-trivial roots in the pure subspace |
 | Common with the idempotents | only $e_t$ |
+
+### The Matrix Reading of a Root
+
+**A root is a reflection.** In the model $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ the image of a non-trivial root is an involution with eigenvalues $+1$ and $-1$.
+
+**Proposition.** Let $\tilde{Ζ}$ be a root of $+1$ other than $\pm e_t$. Then
+
+$$
+\operatorname{tr}\mathsf M_2(\tilde{Ζ})=0,\qquad \det\mathsf M_2(\tilde{Ζ})=-1,\qquad \mathsf M_2(\tilde{Ζ})^{2}=\mathrm I_2,
+$$
+
+and the eigenvalues of $\mathsf M_2(\tilde{Ζ})$ are $+1$ and $-1$.
+
+**Proof.** The trace is $2Ζ_t=0$, the root being pure. The determinant is the quaternionic norm, $\det\mathsf M_2(\tilde{Ζ})=\langle\tilde{Ζ}\rangle_{\natural}=Ζ_t^{2}+(\vec{Ζ},\vec{Ζ})=0-1=-1$. A $2\times2$ matrix with trace $0$ and determinant $-1$ has characteristic polynomial $\lambda^{2}-1$, hence eigenvalues $\pm1$, and $\mathsf M_2(\tilde{Ζ})^{2}=\mathrm I_2$ by Cayley–Hamilton.
+
+**The two eigenlines are the pair.** Since $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+\tilde{Ζ})$, the image of $\tilde\Pi_{\mathrm{id},+}$ is the $+1$ eigenspace, and the image of $\tilde\Pi_{\mathrm{id},-}$ is the $-1$ eigenspace. The pair of a root is therefore the pair of eigenlines of a reflection, and the two idempotents are the two projections onto them.
+
+**The two families of roots are the two kinds of reflection.** At a purely imaginary root $\mathsf M_2(i\vec u)=\sum_ku_k\sigma_k$ is Hermitian and unitary, so the reflection is unitary and its two eigenlines are orthogonal. At a non-Hermitian root the matrix is neither Hermitian nor unitary, the eigenlines are not orthogonal, and the reflection is diagonalised by a hyperbolic element of $SL_2(\mathbb{C})$ rather than by a unitary; the conjugating element is written in *The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra*, §*The Transport*.
+
+**The trivial roots are the two scalars.** The images of $\pm e_t$ are $\pm\mathrm I_2$, the two central involutions, and the pair they carry is degenerate. The pair $\{\tilde{Ζ},-\tilde{Ζ}\}$ goes to $\{A,-A\}$, and the product of the two matrices is $-\mathrm I_2$.
 
 ## The Idempotents
 

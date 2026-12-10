@@ -40,7 +40,7 @@ A second cut, by kind of mathematical object, which is the one that says what wo
 
 The kinds matter more than the sectors: the sector split is about physics, the kind split about what would have to be built — a group coordinate needs a group and a selection principle, a connection normalisation a connection and a normalisation principle, a central phase a topology and a value, an eigenvalue an operator and a spectral principle, a scale a mechanism that breaks dilatation invariance.
 
-Cut instead by what the framework can represent: eight have an arena — mixing, couplings and vacuum angle, where the group, the connection and the phase are represented but the value is free; nine have an eigenvalue only — the fermion masses, where there is a mass term but no spectral principle; and two have nothing — $v$ and $M_H$, with no scale mechanism and no scalar mass principle.
+Cut instead by what the framework can represent: eight have a setting — mixing, couplings and vacuum angle, where the group, the connection and the phase are represented but the value is free; nine have an eigenvalue only — the fermion masses, where there is a mass term but no spectral principle; and two have nothing — $v$ and $M_H$, with no scale mechanism and no scalar mass principle.
 
 ### 4. The map between the two tables
 
@@ -59,7 +59,7 @@ The structural reason is one sentence: the rotation is an invertible change of b
 1. The symmetric phase writes sixty numbers and the broken phase nineteen, and the equality holds because forty-one of the sixty are flavour-basis freedom that no measurement can see.
 2. The rule is written minus the dimension of the acting group plus the stabiliser, giving $36-27+1=10$ for quarks and $18-18+3=3$ for leptons, and $26+15=41$ removed in all.
 3. The broken phase removes nothing because the mass basis is already chosen, leaving six masses and four mixing parameters in the quark block and three masses in the lepton block.
-4. Cut by kind, the nineteen are four group coordinates, three connection normalisations, one central phase, ten eigenvalues and one scale — and cut by representability, eight have an arena, nine an eigenvalue only, and two nothing.
+4. Cut by kind, the nineteen are four group coordinates, three connection normalisations, one central phase, ten eigenvalues and one scale — and cut by representability, eight have a setting, nine an eigenvalue only, and two nothing.
 5. The flavour map is many-to-one from fifty-four real numbers to thirteen, while the gauge and scalar maps are invertible coordinate changes, so no count can drift and an invertible change of basis cannot alter the number of independent coefficients.
 
 ## One-Sentence Version
@@ -70,4 +70,4 @@ Sixty written numbers reduce to nineteen in the symmetric phase and nineteen sta
 
 - The summary, notation table, further reading, and the nine numbered checks in their original numbering, compressed here to the closing cross-check.
 
-Kept: the claim; the boxed chain $60\to19\equiv19$; the not-obvious argument; the full symmetric table with both group dimensions and the $U(1)_B$ and $U(1)^3$ stabilisers; the rule and the non-fudge remark; the $26$ and $15$ removals summing to $41$; the no-measurement argument; the broken table by sector; the mass-basis argument; the $9-5=4$ mixing count; the empty leptonic matrix argument; the full five-kind typology with counts; the kinds-over-sectors argument and all five requirements; the arena/eigenvalue/nothing cut with $8$, $9$, $2$; the five-row map with all relations; the $54\to13$ many-to-one flavour argument; the invertible gauge and scalar rows; the three failure modes with the $W_+W_-ZZ$ and $\theta_{\mathrm{QCD}}$ cases; the change-of-basis argument; and the $49/29/14/15$ cross-check.
+Kept: the claim; the boxed chain $60\to19\equiv19$; the not-obvious argument; the full symmetric table with both group dimensions and the $U(1)_B$ and $U(1)^3$ stabilisers; the rule and the non-fudge remark; the $26$ and $15$ removals summing to $41$; the no-measurement argument; the broken table by sector; the mass-basis argument; the $9-5=4$ mixing count; the empty leptonic matrix argument; the full five-kind typology with counts; the kinds-over-sectors argument and all five requirements; the setting/eigenvalue/nothing cut with $8$, $9$, $2$; the five-row map with all relations; the $54\to13$ many-to-one flavour argument; the invertible gauge and scalar rows; the three failure modes with the $W_+W_-ZZ$ and $\theta_{\mathrm{QCD}}$ cases; the change-of-basis argument; and the $49/29/14/15$ cross-check.

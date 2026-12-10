@@ -778,7 +778,7 @@ The same rows with the inertias of the Hermitian, the quaternionic and the Krein
 
 **The maximal definite subspaces.** The real part $g_{\mathrm{pl}}$ on the whole algebra has inertia $(4,4)$, so its maximal positive definite and maximal negative definite dimensions are both $4$. The Hermitian subspace $\mathbb{B}_{\Psi}$, of real dimension $4$ and positive definite, is a **maximal positive definite subspace**, and the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ a **maximal negative definite subspace**; neither can be enlarged while remaining definite, and the two are orthogonal complements. The centre is a hyperbolic plane, its inertia $(1,1)$ being neither positive nor negative definite, and the quaternion and vector subspaces carry both signs.
 
-**The three orthogonal splittings.** The form is diagonal in the natural bases, so three pairs of complementary subspaces split the algebra orthogonally, the inertias adding to $(4,4)$ in each:
+**The three orthogonal splittings.** Three pairs of complementary subspaces split the algebra orthogonally, the inertias adding to $(4,4)$ in each:
 
 $$
 \boxed{\;\mathbb{B}=\mathbb{B}_{C}\perp\mathbb{B}_{V},\qquad

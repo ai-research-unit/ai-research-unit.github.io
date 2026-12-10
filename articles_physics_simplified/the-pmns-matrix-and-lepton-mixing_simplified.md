@@ -110,7 +110,7 @@ Lepton CP violation in oscillation is $\delta P=-16J\sin\frac{\delta m^2_{21}L}{
 
 ## One-Sentence Version
 
-The PMNS matrix is the CKM construction applied to leptons with entirely different values — six parameters if Majorana, two of them oscillation-invisible, angles large enough to make $J=-0.0262$, eight hundred and fifty times the quark asymmetry — while the framework supplies only the arena $\mathrm{U}(3)$ and the label, not the point in it.
+The PMNS matrix is the CKM construction applied to leptons with entirely different values — six parameters if Majorana, two of them oscillation-invisible, angles large enough to make $J=-0.0262$, eight hundred and fifty times the quark asymmetry — while the framework supplies only the space $\mathrm{U}(3)$ and the label, not the point in it.
 
 ## What This Simplification Omits
 

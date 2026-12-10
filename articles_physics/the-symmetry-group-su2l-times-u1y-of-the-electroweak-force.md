@@ -79,7 +79,7 @@ Proposition (the three neutral states have three denominators). The three neutra
 - *A value for the mixing angle.* No $\sin^{2}\theta_W$ is computed from the group; the angle is fixed by the measured couplings. The article fixes the relation and not the number.
 - *Chirality where the symmetry acts.* This is the rung where the wall is sharpest: the group is chiral as a Standard Model statement, but the algebra's own left action is vector-like by construction and cannot give the two chiral letters independent charges. The one-sided chiral action remains the open problem and is not solved by this rung.
 - *The weak factors as debris.* They are an index on the condensate and not fragments of the fifteen; a reader who looks for them inside $\mathfrak{su}(4)$ will not find them, because the rank forbids it.
-- *A different arena.* The kinematic group is the same at every rung; this category supplies the electroweak rung and not a new spacetime.
+- *A different stage.* The kinematic group is the same at every rung; this category supplies the electroweak rung and not a new spacetime.
 
 ## Summary
 

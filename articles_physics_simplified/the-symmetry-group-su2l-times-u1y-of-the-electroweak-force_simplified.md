@@ -53,7 +53,7 @@ Not supplied, stated as boundaries:
 - A value for the mixing angle. No $\sin^2\theta_W$ is computed from the group; the angle is fixed by the measured couplings — the article fixes the relation and not the number.
 - Chirality where the symmetry acts. This is where the wall is sharpest: the group is chiral as a Standard Model statement, but the algebra's own left action is vector-like by construction and cannot give the two chiral letters independent charges; the one-sided chiral action remains the open problem and is not solved by this rung.
 - The weak factors as debris. They are an index on the condensate and not fragments of the fifteen; a reader who looks for them inside $\mathfrak{su}(4)$ will not find them, because the rank forbids it.
-- A different arena. The kinematic group is the same at every rung; this category supplies the electroweak rung and not a new spacetime.
+- A different stage. The kinematic group is the same at every rung; this category supplies the electroweak rung and not a new spacetime.
 
 ## Five-Sentence Summary
 
@@ -61,7 +61,7 @@ Not supplied, stated as boundaries:
 2. The rank arithmetic places the rung: the endpoint needs rank five against $\operatorname{rank}\mathfrak{su}(4)=3$, so the weak factors arrive as an index on the condensate rather than as debris, and the ladder's increments $3,5,7$ sum to fifteen while the group counts four.
 3. The pair is the two normalisations of the algebra's $\mathrm{U}(2)$, the quotient by the diagonal central element, and the relation is the parity lock $q\equiv2j\pmod2$ — a relation between labels, not an equality of groups.
 4. On the fields, the charge is $Q=Y+T_3$, the mixing angle satisfies $g\sin\theta_W=g_{\mathrm{Y}}\cos\theta_W$, and the unbroken direction is the photon with the three neutral states split by three denominators.
-5. Five boundaries are named: hypercharge assignment imported from four anomaly conditions left with three rays, no computed $\sin^2\theta_W$, a vector-like left action that cannot give independent chiral charges, the factors not being debris, and no new arena.
+5. Five boundaries are named: hypercharge assignment imported from four anomaly conditions left with three rays, no computed $\sin^2\theta_W$, a vector-like left action that cannot give independent chiral charges, the factors not being debris, and no new stage.
 
 ## One-Sentence Version
 

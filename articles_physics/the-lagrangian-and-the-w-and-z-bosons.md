@@ -96,7 +96,7 @@ A_{\imath}=\sin\theta_W\,W_{3,\imath}+\cos\theta_W\,B_{\imath},
 \tan\theta_W=\frac{g_{\mathrm Y}}{g},
 $$
 
-the mass matrix is diagonal and
+the mass matrix is diagonal in the four fields just defined and
 
 $$
 M_W=\frac{gv}{2},

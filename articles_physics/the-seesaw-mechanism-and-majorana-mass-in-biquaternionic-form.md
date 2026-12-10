@@ -116,7 +116,7 @@ a complex symmetric $3\times3$ matrix whose eigenvalues are the light masses. Th
 The mass matrix in the framework's objects. The three blocks of the seesaw matrix are three different framework objects.
 
 - The upper-left zero is the absence of a renormalisable Majorana pairing for $\xi_{\mathrm{neu},L}\in S$; the module's symmetry quantum numbers forbid it at the renormalisable level.
-- The off-diagonal $m_D$ is the linear chiral pair, the coefficient of $\tilde\nabla_\Phi\tilde{Ξ}_{R}=\lambda_{m_D}^{-1}\tilde{Ξ}_{L}$, with the central phase passing through it.
+- The mixing entry $m_D$ is the linear chiral pair, the coefficient of $\tilde\nabla_\Phi\tilde{Ξ}_{R}=\lambda_{m_D}^{-1}\tilde{Ξ}_{L}$, with the central phase passing through it.
 - The lower-right $M_R$ is the conjugate self-pairing on the singlet, the Majorana mass built on the real structure; it is the object that violates fermion number by two and that the companion articles keep separate from the linear pair.
 
 The seesaw is therefore not a single biquaternion equation but a mixing of the two kinds of mass; the framework's separation of the two is what makes the mixing expressible. The light eigenvalue is the double suppression of the linear pairing by the conjugate pairing.
@@ -232,7 +232,7 @@ Which of the three is the framework-native one. Read in the algebra's carriers, 
 
 | Item | Status |
 |---|---|
-| The Dirac mass as the linear chiral pair | Supplied; the off-diagonal block of the seesaw matrix |
+| The Dirac mass as the linear chiral pair | Supplied; the mixing block of the seesaw matrix |
 | The Majorana mass as the self-conjugate pairing on the module's real structure | Supplied; the heavy block; distinct from the linear pair |
 | The charge-conjugation real structure $\mathcal{C}^2=1$ on $\mathcal{S}_{\mathrm{rep}}$ | Supplied; from the companion article on the neutrino |
 | The absence of a renormalisable mass for $\xi_{\mathrm{neu},L}\in S$ | Standard (symmetry quantum numbers); transcribed |

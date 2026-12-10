@@ -196,7 +196,7 @@ $$
 \rho=\frac{M_W^{2}}{M_Z^{2}\cos^{2}\theta_W}=1\quad\text{at tree level, to a part in a thousand.}
 $$
 
-The corpus recomputes it: the quaternion-valued scalar admits $\tilde Q\mapsto g_L\tilde Qg_R^{*}$, a central vacuum is diagonal-invariant, and the two mass matrices come out proportional. The detail is in [Custodial Symmetry and the $\rho$ Parameter](custodial-symmetry-and-the-rho-parameter.html).
+The corpus recomputes it: the quaternion-valued scalar admits $\tilde Q\mapsto g_L\tilde Qg_R^{*}$, a central vacuum is invariant under the diagonal subgroup, and the two mass matrices come out proportional. The detail is in [Custodial Symmetry and the $\rho$ Parameter](custodial-symmetry-and-the-rho-parameter.html).
 
 Role four, the local symmetry. The only role not realised: the two sides promoted to local symmetries with their own connections. Nothing in the data requires it, and nothing excludes it above its breaking scale. Why the observed theory stops at one factor is a question about hypercharge and the multiplet assignment, and it is answered in [Electroweak Theory in the Biquaternion Framework](electroweak-theory-in-the-biquaternion-framework-the-u2-reach-and-the-chiral-wall.html), §*Weak Hypercharge: Nothing Derives It*.
 

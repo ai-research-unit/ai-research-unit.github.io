@@ -268,7 +268,7 @@ The boundary of the reading. The two Peirce ideals are copies of one module, and
 
 ### What Is Not Repaired
 
-**The vanishing is not a symptom.** A reader may expect the closure to restore the norm of the value, since it restores invariance. It does not, and the mathematics says why in the same breath: the norm on the bispinor space is off-diagonal. The diagonal is zero on each summand, and the closure adds the second summand and the pairing between them, not a modulus on either.
+**The vanishing is not a symptom.** A reader may expect the closure to restore the norm of the value, since it restores invariance. It does not, and the mathematics says why in the same breath: the norm on the bispinor space pairs the two halves. It is zero on each half, and the closure adds the second half and the pairing between them, not a modulus on either.
 
 The contrast with the other two carriers. On the centre the norm is the square of a complex number, real and positive on the real axis and real and negative on the imaginary one, so the modulus exists on the two copies of the carrier and not on the complex plane they span. On the material sector the norm is real and indefinite, so a vector field has a modulus that can have either sign. On the ideals the norm is zero, and the field has a modulus only through a pair. The three carriers therefore behave in three different ways under the one operation that a field theory needs most, and the difference is a property of the carrier and not of the field.
 

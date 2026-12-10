@@ -134,7 +134,7 @@ Same solutions, different warrant, smaller domain — and a derivation confusing
 
 1. The action is a pairing of logarithmic derivatives plus one algebraic term, and the logarithm is what makes the internal frame a coordinate the fluid carries.
 2. The polar word is a bijection on the invertibles with $1+1+3+3=8$ parameters, and its three singular loci — cone, node, crossing — are one phenomenon.
-3. The pairing is diagonal on four distinct types, so the kinetic term is four squares, and the type of a term decides which slot its equation fills.
+3. The pairing is orthogonal across the four distinct types, so the kinetic term is four squares, and the type of a term decides which slot its equation fills.
 4. The phase and frame equations are one order lower, so a derivative is available and the acceleration law is manufactured from it — differentiated, projected or derived from an algebraic relation — never varied.
 5. Whether the velocity is a section of the base sorts a force law from a momentum balance, and the three equivalences are separate: same solutions, different warrant, smaller domain.
 
