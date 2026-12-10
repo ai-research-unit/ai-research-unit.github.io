@@ -265,7 +265,7 @@ $$
 \mathbb{B}=S_+\oplus S_-,\qquad S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm} .
 $$
 
-Each ideal is closed under left multiplication and irreducible under it. That is what makes it a carrier: an element acting on it cannot produce a smaller invariant subspace. In the matrix model the two ideals are the two columns, so the carrier is literally the space of spinors of one handedness.
+Each ideal is closed under left multiplication and irreducible under it. That is what makes it a module: an element acting on it cannot produce a smaller invariant subspace. In the matrix model the two ideals are the two columns, so the module is literally the space of spinors of one handedness.
 
 The two ideals are isomorphic and distinct. A nonzero map of simple modules is an isomorphism, and right multiplication by the companion nilpotent provides one. So the two chiralities carry the same representation and are not the same subspace. This is why a chirality is a position in the algebra and not a label on a spinor.
 
@@ -401,7 +401,7 @@ Two readings are labelled and not proved. The identification of the Hermitian id
 - There are three families of idempotents: the trivial pair, the Hermitian ones over $S^{2}$, and a four-real-parameter non-Hermitian family.
 - A nilpotent is pure and isotropic, of index two, and the nilpotents form a real four-dimensional cone.
 - An idempotent generates a minimal left ideal of complex dimension two, and the algebra is the direct sum of the two ideals at an axis.
-- The algebra is simple, so every carrier is a minimal left ideal and the algebra itself is never a carrier.
+- The algebra is simple, so every module is a minimal left ideal and the algebra itself is never a module.
 - The axis is a parameter, not a datum: all minimal left ideals have one type and the unit real quaternions are transitive on them.
 - The Peirce corners are four complex lines obeying $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$, and they are graded by parity.
 - The Peirce functional $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$ is linear and not multiplicative, and its failure is the simplicity of the algebra.

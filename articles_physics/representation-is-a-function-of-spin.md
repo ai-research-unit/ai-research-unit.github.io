@@ -89,7 +89,7 @@ What survives. The abelian mechanism is untouched, because a central field can c
 
 ## The Fermion Row: Why There Is No Chiral Action
 
-The carrier is the ideal $S_+$, and it is one module, not two. The two chiral halves are the values of one operator — the letter law of [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), where $L$ and $R$ are the two values of the right multiplication by $\vec e_z$, not two separate spaces.
+The carrier's closure is the ideal $S_+$, and it is one module, not two. The two chiral halves are the values of one operator — the letter law of [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), where $L$ and $R$ are the two values of the right multiplication by $\vec e_z$, not two separate spaces.
 
 The connection action is left multiplication, and left multiplication does not read the letter. A left multiplication $(aQ)\vec e_z=a(Q\vec e_z)$ keeps the letter of its argument and applies the same element to both values. So a non-abelian local transformation acts on $L$ and $R$ with the same matrix, which is the definition of a vector-like coupling.
 

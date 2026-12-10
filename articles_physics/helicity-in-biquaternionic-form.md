@@ -68,7 +68,7 @@ $$
 \digamma_{\mathrm{hlc}}=\frac{1}{4\pi}\,i\vec u_p\in\mathbb{B}_{\Psi} .
 $$
 
-The carrier is a minimal left ideal, and the two helicity values are its two weights. The vectors that carry them are named by the idempotents at the axis.
+The carrier's first closure is a minimal left ideal, and the two helicity values are its two weights. The vectors that carry them are named by the idempotents at the axis.
 
 **Proposition (the two weights and their vectors).** In the carrier $S_+(\vec u_p)=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_p)$, with $\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)=\tfrac12(e_t\pm i\vec u_p)$, the operator has the two values $\pm\frac{1}{4\pi}$, once each. The vector of the value $+\frac{1}{4\pi}$ is $\tilde\Pi_{\mathrm{id},+}(\vec u_p)$; the vector of $-\frac{1}{4\pi}$ is the companion corner $\tilde\Pi_{\mathrm{id},-}(\vec u_p)\,\mathbb{B}\,\tilde\Pi_{\mathrm{id},+}(\vec u_p)$, which is one-dimensional and nilpotent.
 
@@ -95,7 +95,7 @@ The values $\pm1$ of $\tilde{Ζ}$ are therefore the helicity values in units of 
 
 ## The Higher Carriers
 
-The fundamental carrier is a minimal left ideal. The integer carriers are not: spin one is the adjoint action on the imaginary quaternions, and spin two is the symmetric traceless square of that space. The rule for the operator is the same on each, and only the carrier changes.
+The fundamental carrier's closure is a minimal left ideal. The integer carriers are not: spin one is the adjoint action on the imaginary quaternions, and spin two is the symmetric traceless square of that space. The rule for the operator is the same on each, and only the carrier changes.
 
 **Spin one.** In the adjoint action, with $\vec u_p$ the axis,
 

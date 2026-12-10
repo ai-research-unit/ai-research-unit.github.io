@@ -284,7 +284,6 @@ The article's result is that this basis operator is **nilpotent exactly at** $|g
 - [Twistor Theory and Biquaternions](../articles_physics/twistor-theory-and-biquaternions.html): the two reasons for the pair, the non-isomorphism of the three four-dimensional modules, the character count.
 - [Exercise: Chirality and the Weyl Spinors](../articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html): the two values and the Weyl system.
 - [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html): the vector-like limit in the language of the Standard Model.
-- [Left–Right Symmetric Fermions from Complex Split Biquaternions and Bioctonions](left-right-symmetric-fermions-from-complex-split-biquaternions-and-bioctonions.html): what a construction outside the algebra buys, and what it costs.
 
 ### 14. Lattice Fermions
 

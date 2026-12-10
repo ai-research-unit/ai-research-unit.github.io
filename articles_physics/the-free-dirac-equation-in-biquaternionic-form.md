@@ -100,9 +100,44 @@ so the wave equation is $\tilde\Pi_{\mathrm{id},-}\tilde\Xi_R=0$. The annihilato
 
 **What the coincidence does not say.** A superposition carries modes of different momenta, so no single $\vec e_z$ is aligned with all of them and the two parts of a general massless field have no definite value. The identification is a statement about one plane wave in one frame. It is used in that form in *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*; in any other frame the value and the helicity are two readings of the one field, and neither defines the other.
 
-**A limit, stated once.** Left multiplication cannot tell the two components apart. A left multiplier keeps every value, so it acts on the two components in the same way, and the two components are two copies of one object. The inequivalence of a left-handed field and its conjugate is a fact about a larger object and not about this algebra, and nothing in this article asserts it.
+**A limit, stated once.** Left multiplication cannot tell the two components apart. A left multiplier keeps every value, so it acts on the two components in the same way, and the two components are two copies of one object. The inequivalence of a left-handed field and its conjugate is a fact about a larger object and not about this algebra, and nothing in this article asserts it. §*The Two Values Are Two Copies of One Spinor* states the same fact as a module isomorphism and draws its consequence.
 
 **The letters of the pair, and the values the basis operator returns.** The two subscripts of the chiral pair name two components. They are not the two values that the basis operator returns, and the difference is not cosmetic. The basis operator multiplies on the right and the gradient on the left, and a left multiplier and a right multiplier commute, $\tilde a(\tilde X\tilde b)=(\tilde a\tilde X)\tilde b$ by associativity, so left multiplication keeps the value: $\tilde\nabla_\Phi\tilde X$ carries the value of $\tilde X$ for every element $\tilde X$. A pair whose two lines equated a value-$L$ part with a value-$R$ part would therefore have only the zero solution. What the pair does is relate two components by a coefficient, and the coefficient is central.
+
+### The Two Values Are Two Copies of One Spinor
+
+**The count.** As a left module over itself, $\mathbb B\cong\mathsf M_2(\mathbb C)$ is $\mathbb B=S_+\oplus S_-$ with $S_\pm=\mathbb B\tilde\Pi_{\mathrm{id},\pm}$ of complex dimension two, and the two summands are *isomorphic*: right multiplication by $\vec e_x$ carries $S_+$ onto $S_-$,
+$$
+\tilde X\tilde\Pi_{\mathrm{id},+}\vec e_x=\tilde X\vec e_x\tilde\Pi_{\mathrm{id},-},
+$$
+and being a right multiplication it commutes with every left multiplier. The two values are therefore two copies of **one** spinor. What separates them is not the algebra's action on the field but the right multiplication by the declared axis — which is the split itself.
+
+**A chirality is a grading, and every complex grading of this algebra is Peirce.** A $\mathbb Z_2$-grading of $\mathbb B$ is a decomposition $\mathbb B=\mathbb B_0\oplus\mathbb B_1$ with $\mathbb B_i\mathbb B_j\subset\mathbb B_{i+j}$, and its chirality operator is $+1$ on $\mathbb B_0$ and $-1$ on $\mathbb B_1$. Every grading of $\mathsf M_2(\mathbb C)$ *as a complex algebra* is the grading of a rank-one idempotent $P$,
+$$
+\mathbb B_0=P\mathbb B P\oplus(1-P)\mathbb B(1-P),\qquad
+\mathbb B_1=P\mathbb B(1-P)\oplus(1-P)\mathbb B P,
+$$
+with operator $2R_P-\mathrm{id}$. The rank-one idempotents here are $P=\tfrac12(e_t+i\vec u)$ for a unit $\vec u$, so the gradings are a **two-sphere**, and the one this article uses is
+$$
+\gamma_5=-iR_{\vec e_z}=1-2R_{\tilde\Pi_{\mathrm{id},+}}=2R_{\tilde\Pi_{\mathrm{id},-}}-1 ,
+$$
+the grading of the frame's own idempotent. That identity is the whole content of "the field has two chiral halves": the halves of a grading are the object the grading was built from.
+
+**Nothing in the algebra supplies a second one.** The operators on $\mathbb B$ fixed by the algebra's own automorphisms are the projection onto the centre, of rank one, and the projection onto the traceless part, of rank three. There is no frame-free projection of rank two, hence no frame-free 2+2. What is frame-free is listed once:
+
+| structure | dimensions | frame-free | what it is |
+|---|---|---|---|
+| side: $L(\mathbb B)$, $R(\mathbb B)$ | $4+4$, sharing the line $\mathbb C\mathrm I$; nine operators in neither | yes | a grading of *operators*, not of the field |
+| swap $\sigma:L_aR_b\mapsto L_bR_a$ | $10+6$ | yes | an anti-automorphism of $\mathrm{End}(\mathbb B)$ |
+| centre and traceless part | $1+3$ | yes | the two invariant projections |
+| quaternionic real form $H=\mathrm{span}_\mathbb R\{e_t,\vec e_x,\vec e_y,\vec e_z\}$ | $4$ real, a subalgebra, and $\mathbb B=H\oplus iH$ is a $\mathbb Z_2$-grading over $\mathbb R$ | yes | the real form; not complex-linear, so it cuts no complex field in two, and it is not the star's sector split |
+| the two values $V_\pm$ | $2+2$ | **no**: one per point of a two-sphere | the grading, and the frame it needs |
+
+**What the side gives, and it is the whole of what survives.** The definitions are in §*The Letters Are Not Defined by Idempotents*; what the table adds is the verdict. The side, the swap, the centre and the traceless part, and the real form are all fixed before a frame is chosen, and the gradient uses the first of them: it multiplies on the left, while the mass can be written on the right. That labels *terms* and never cuts the field. What the side does not give is a left-handed field: the two sides meet only on the central scalars, $L_a=R_a$ exactly when $a\in\mathbb C$.
+
+**Where a frame-free chirality does exist, and why not here.** In $\mathrm{Cl}_{1,3}$ the fifth element is the volume element: $\gamma_5$ is $\gamma_0\gamma_1\gamma_2\gamma_3$ up to the scalar that the convention fixes, and in either normalisation it anticommutes with the four vectors and therefore commutes with the whole even part. What matters here is the consequence: it is a **central** element of $\mathrm{Cl}_{1,3}^{\mathrm{even}}$, and its square is a scalar, so the two elements $\tfrac12(1\pm\gamma_5)$ are central idempotents that split that algebra into two simple algebras of four real dimensions each. That split is canonical and frame-free, and it is what a chirality is. In $\mathbb B$ the corresponding product is the three-dimensional volume element $\vec e_x\vec e_y\vec e_z=-e_t$, which is central and therefore splits nothing. The difference is the carrier: $\mathbb B=\mathbb C\otimes\mathbb H\cong\operatorname{End}(W)$ is the algebra of one Weyl copy, while the Dirac spinor space is $W\oplus W^{\ast}$. $\operatorname{End}(W)=W\otimes W^{\ast}$ acquires a 2+2 only when a vector of $W$ is chosen, and a vector of $W$ up to scale is a point of the projective line — that is, the axis.
+
+**What it costs.** A frame-free left-handed field does not exist in $\mathbb B$. What exists is helicity in a declared frame, which is the coincidence of §*Chirality*, and the side of the operators, which is the statement above. A theory that needs the former must take the Dirac carrier $W\oplus W^{\ast}$ or move to $\mathrm{Cl}_{1,3}$, where the two chiral halves are subalgebras rather than two independent complex fields.
 
 ### The Value Is a Rule
 
