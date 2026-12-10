@@ -11,7 +11,7 @@ This article asks what the Reeh–Schlieder theorem is in the biquaternion frame
 
 1. **The theorem is standard and its consequences are inherited.** For a Wightman field the theorem holds for the local algebras of any region whose causal complement has nonempty interior, and its consequences — that the vacuum is entangled across any region partition, that no local operator has the vacuum as an eigenstate, that a local operation cannot prepare the vacuum exactly — are standard.
 
-2. **The framework realizes the cyclic half exactly and the separating half only for faithful states.** The GNS cyclic vector of any biquaternion state is cyclic for the algebra by construction. It is separating exactly when the state is faithful, that is, in the interior of the Bloch ball. The vacuum $\tilde\Pi_{\mathrm{id},+}$ is pure; its GNS radical is nontrivial; and the single-mode ladder annihilates it. In the finite four-dimensional algebra the vacuum is therefore cyclic but not separating.
+2. **The framework realizes the cyclic half exactly and the separating half only for faithful states.** The GNS cyclic vector of any biquaternion state is cyclic for the algebra by construction. It is separating exactly when the state is faithful, that is, in the interior of the Bloch ball. The vacuum idempotent $\tfrac12(e_t+i\vec e_z)$ is pure; its GNS radical is nontrivial; and the single-mode ladder annihilates it. In the finite four-dimensional algebra the vacuum is therefore cyclic but not separating.
 
 3. **The separating half is an infinite-dimensional and spectral phenomenon.** The field-theoretic proof of separating uses the spectrum condition — the positivity of the energy — and the resulting analyticity of the vacuum correlation functions, which the finite-dimensional algebra does not carry. The framework houses the theorem's algebraic content in the GNS representation and its field content in the CAR algebra built on the biquaternion one-particle module, which is infinite-dimensional and of type III; there the vacuum is cyclic and separating, and the finite truncation cannot reproduce it.
 
@@ -91,7 +91,7 @@ The two halves therefore have sharply different finite-dimensional characters: c
 
 ### The Vacuum Module Is Cyclically Generated
 
-Take the vacuum state $\tilde{Ϛ}_{\Psi}=\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$. Here $i\vec e_z$ is a root of $+1$, $(i\vec e_z)^2=e_t$, and $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are its two associated idempotents. Its GNS space is the Peirce carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, the minimal left ideal here,
+Take the vacuum state $\tilde{Ϛ}_{\Psi}=\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$. Here $i\vec e_z$ is a root of $+1$, $(i\vec e_z)^2=e_t$, and $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are its two associated idempotents. Its GNS space is the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$,
 $$
 \mathcal H_{\tilde\Pi_{\mathrm{id},+}}\cong\mathbb{B}\,\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}^2,
 $$
@@ -221,6 +221,8 @@ The proof in the free case is the standard free-field proof: the vacuum two-poin
 **Interpretation.** That the framework's finite truncation is read as exhibiting the algebraic content of Reeh–Schlieder cyclicity in the vacuum module and the field-theoretic separating property in the infinite-dimensional CAR algebra over the module, with the finite witness interpreted as the reason the single-mode vacuum cannot separate.
 
 **Gaps, left visible.** The finite algebra cannot be separating for a pure state; the field-theoretic theorem needs the infinite-dimensional module algebra and the spectrum condition. The framework supplies no spectrum condition, no Hamiltonian, and no dynamics, and the theorem's field content is imported. No empirical consequence is derived.
+
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ## Open Questions
 

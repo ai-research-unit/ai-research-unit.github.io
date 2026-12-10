@@ -240,6 +240,8 @@ The four-component reading is a reading. The Proca equation is one biquaternion 
 
 No sector is exchanged at any step. The symbol is a matrix multiplying an amplitude, the kernel is a subspace of amplitudes, and the count is a dimension. None of the three is a statement about $\mathbb{B}_\Phi$ and $\mathbb{B}_\Psi$.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Open Questions
 
 Whether the cubic multiplicity has a reading that is not the imported one is open. The cubic factor counts the directions the symbol scales equally, and the corpus reads those as the three polarisations. Whether the multiplicity can be identified with the count *without* the identification of a direction with a state — that is, whether the algebra alone supplies the reading — is not settled here, and the article records the import rather than hiding it.

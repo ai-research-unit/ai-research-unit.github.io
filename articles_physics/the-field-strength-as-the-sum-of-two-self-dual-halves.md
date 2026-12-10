@@ -81,7 +81,7 @@ $$
 \star\tilde F=-i\,\tilde F ,
 $$
 
-which is the identity the corpus's split article proves. So the two halves are the two eigenspaces of the *left multiplication* by $i$ on the complexified vector part, and the split is an algebraic operation on the element rather than a tensor operation on the components.
+which is the identity the corpus's split article proves. So the two halves are the two eigenspaces of the *left multiplication* by $i$ on the complexified vector part, and the split is an algebraic operation on the element rather than a tensor operation on the components. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ### Why the Two Descriptions Agree
 

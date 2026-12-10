@@ -13,7 +13,7 @@ $$
 
 Both predicates are false, and this is the only stratum of which that is true. The element has no inverse: it is a zero divisor of the plain product. The two eigenvalues coincide: they are equal and they are both zero. The first section of the series separated the two questions — can the element be inverted, can its two eigenvalues be told apart? — and this is the single stratum on which the two answers are the same answer.
 
-The first claim is that the failure is total and simultaneous. Invertibility, the eigenbasis, the Peirce decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail here, and they fail for one reason: the element is square zero. Nothing about this stratum is a partial failure, and nothing about it is a failure of the algebra. The algebra keeps working; it is the element that has collapsed.
+The first claim is that the failure is total and simultaneous. Invertibility, the eigenbasis, the corner decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail here, and they fail for one reason: the element is square zero. Nothing about this stratum is a partial failure, and nothing about it is a failure of the algebra. The algebra keeps working; it is the element that has collapsed.
 
 The second claim is that the collapse is not an absence of structure. A square-zero element still carries a flag $0\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, still has a Jordan block, still generates a flow, and still has a left and a right annihilator. The structure is thinner than on the other three strata and it is not empty. What is lost is the spectrum, not the geometry.
 
@@ -33,18 +33,18 @@ The readings are readings and not a model. The stratum is cut on the algebra by 
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the sector, its three descriptions, the geometry, the elements, the annihilators, the Peirce data, the origin and the products | [The N-Degenerate, Spectrally Degenerate Sector](../articles_maths/the-n-degenerate-spectrally-degenerate-sector.html) |
+| the sector, its three descriptions, the geometry, the elements, the annihilators, the corner data, the origin and the products | [The N-Degenerate, Spectrally Degenerate Sector](../articles_maths/the-n-degenerate-spectrally-degenerate-sector.html) |
 | the canonical Jordan basis of a defective element, and the pair selected by the Hermitian form | [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html) |
 | the characteristic polynomial, the two eigenvalues and the discriminant | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the two predicates, the independence of the cones and the single point where both degenerations coincide | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
-| the corner rule, the off-diagonal nilpotents and the dimensions of the four corners | [The Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
+| the corner rule, the off-diagonal nilpotents and the dimensions of the four corners | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
 | the quaternionic norm, the null cone, its pure stratum and the group of invertibles | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
 | the minimal left and right ideals, the idempotents and the projective structure of the module | [The Polarized Module of the Biquaternion Algebra](../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html) |
 | the exponential, its degenerate boundary and the truncation of the series | [Biquaternion Elementary Functions](../articles_maths/biquaternion-elementary-functions.html) |
 | the place of $B^{2}$ outside the four norms, and the multiplicativity of the quaternionic one | [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
 | the rank of the two one-sided multiplications, the annihilators and the two-sided operator | [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html) |
 
-The first row owns everything structural. The remaining rows supply what the entry uses and does not build: the Jordan basis, the spectral criterion, the Peirce corners, the ideal calculus of the module, and the exponential with its truncated boundary.
+The first row owns everything structural. The remaining rows supply what the entry uses and does not build: the Jordan basis, the spectral criterion, the corners, the ideal calculus of the module, and the exponential with its truncated boundary.
 
 ## The Results in Brief
 
@@ -263,7 +263,7 @@ $$
 
 And it holds no idempotent but the two trivial ones. Solving $a^{2}=a$ and $2ab=b$ gives $(a,b)=(0,0)$ and $(a,b)=(1,0)$. So the centraliser's idempotents are $0$ and $e_t$, and the element commutes with no rung. Computed: no random element in one hundred draws commuted with a nilpotent, and no primitive idempotent in fifty draws did.
 
-The Peirce form exists relative to an adapted idempotent and is purely off-diagonal.
+The diagonal form exists relative to an adapted idempotent and is purely off-diagonal.
 
 $$
 e=\tfrac12\bigl(e_t+i\vec e_z\bigr),\qquad
@@ -278,7 +278,7 @@ f\tilde Qe=0,\qquad
 f\tilde Qf=0 .
 $$
 
-The element lies wholly in the mixed corner. In the basis $(e,\tilde Q,\vec X,f)$ the Peirce matrix is the single nilpotent block
+The element lies wholly in the mixed corner. In the basis $(e,\tilde Q,\vec X,f)$ the diagonal matrix is the single nilpotent block
 
 $$
 \mathsf M_2(\tilde Q)=\begin{pmatrix}0&1\\0&0\end{pmatrix}=J_2(0),
@@ -286,7 +286,7 @@ $$
 
 and the four corner identities together with $\vec X^{2}=0$ held with residuals of order $10^{-16}$ or exactly zero.
 
-**No Peirce decomposition relative to the element itself can exist.** Such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$, and the mixed-corner computation says it is nowhere else. The Peirce data therefore survive only as a decomposition of the algebra relative to somebody else's idempotent, and that idempotent is a representative and not a function of the element.
+**No corner decomposition relative to the element itself can exist.** Such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$, and the mixed-corner computation says it is nowhere else. The Corner data therefore survive only as a decomposition of the algebra relative to somebody else's idempotent, and that idempotent is a representative and not a function of the element.
 
 The eigenbasis fails for a reason that is visible in one formula.
 
@@ -345,7 +345,7 @@ $$
 L_{\tilde Q}\sim J_2(0)\oplus J_2(0).
 $$
 
-So the element is one block and the operator is two. The number of blocks of size two is the drop in rank from $L$ to $L^{2}$, which is two; the element itself, read in its own Peirce basis, is one block of size two. The doubling is the same doubling that appeared on the massless stratum as a rank that doubled on each side: multiplication acts on a four-dimensional space, the element lives in a two-dimensional one, and every rank and block count doubles when the element is turned into an operator.
+So the element is one block and the operator is two. The number of blocks of size two is the drop in rank from $L$ to $L^{2}$, which is two; the element itself, read in its own idempotent basis, is one block of size two. The doubling is the same doubling that appeared on the massless stratum as a rank that doubled on each side: multiplication acts on a four-dimensional space, the element lives in a two-dimensional one, and every rank and block count doubles when the element is turned into an operator.
 
 The trace and the determinant of both operators vanish. That is the operator form of the same statement: the spectrum is $\{0\}$ with multiplicity four and the characteristic polynomial is $X^{4}$. There is no trace to normalise by, which is one more reason the stratum has no invariant of modulus type.
 
@@ -543,7 +543,7 @@ The two sides of the multiplication sort the pair differently.
 | $\vec\Pi_{\mathrm{nil},x}\tilde\Pi_{\mathrm{id},-}$ | $\vec\Pi_{\mathrm{nil},x}$ | $\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},x}$ | $0$ |
 | $\vec\Pi_{\mathrm{nil},y}\tilde\Pi_{\mathrm{id},-}$ | $0$ | $\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},y}$ | $\vec\Pi_{\mathrm{nil},y}$ |
 
-Right multiplication by a rung returns one nilpotent and kills the other; left multiplication returns the other and kills the first. The two readings of the same rung are therefore opposite, and the exactness of the eight products is what makes the pair a ladder rather than two unrelated operators.
+Right multiplication by a rung returns one nilpotent and kills the other; left multiplication returns the other and kills the first. The two readings of the same rung are therefore opposite, and the exactness of the eight products is what makes the pair a ladder rather than two unrelated operators. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **There are two rungs and no third.**
 
@@ -843,7 +843,7 @@ The four strata are strata of one algebra and not four algebras. The partition i
 | the two cones | tangent along the whole stratum, $\vec\nabla_\Phi N=\vec\nabla_\Phi B^{2}$; ideal generated by two squares |
 | the element | a pure isotropic vector; spectrum $\{0\}$; minimal polynomial $X^{2}$; every power from the second vanishes |
 | the centraliser | the dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^{2})$; no idempotent beyond $0$ and $e_t$ |
-| the Peirce data | adapted idempotent $e$, the element in the mixed corner, block $J_2(0)$; no Peirce data relative to the element |
+| the corner data | adapted idempotent $e$, the element in the mixed corner, block $J_2(0)$; no corner data relative to the element |
 | the eigenbasis | both normalisations undefined, $Q_t=0$ and $B=0$; no eigenbasis |
 | the flag | $0\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, of length two |
 | the operator | $L^{2}=R^{2}=0$, rank $2$, two blocks $J_2(0)$, trace and determinant zero |

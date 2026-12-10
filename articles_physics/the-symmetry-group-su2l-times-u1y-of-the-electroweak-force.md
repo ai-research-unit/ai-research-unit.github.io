@@ -81,6 +81,8 @@ Proposition (the three neutral states have three denominators). The three neutra
 - *The weak factors as debris.* They are an index on the condensate and not fragments of the fifteen; a reader who looks for them inside $\mathfrak{su}(4)$ will not find them, because the rank forbids it.
 - *A different stage.* The kinematic group is the same at every rung; this category supplies the electroweak rung and not a new spacetime.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The category carries the electroweak pair, $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$.

@@ -64,7 +64,7 @@ flavour, with $D$ in the triplet. Expanding $D$ gives the free Dirac term plus t
 second term to add, which is the content of the statement that the gauge principle fixes minimal coupling.
 
 **The quark mass term.** $-\sum_f m_f\bar q_f q_f$. It is allowed here because the quark is vector-like after the
-projection: both chiralities sit in the same $\mathrm{SU}(3)$ representation, so a bilinear that couples them is
+projection: both values sit in the same $\mathrm{SU}(3)$ representation, so a bilinear that couples them is
 invariant. The six masses are parameters of this category and inputs from the parent's Yukawa sector.
 
 **The theta term.** $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)\sum G\tilde G$, with

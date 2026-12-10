@@ -71,6 +71,8 @@ It decides acceptance and admission, and nothing about values. Four statements i
 
 What it does decide, and this is the article's one structural claim. The sector menus' three filled bands and one named-only band are this filter's output read as a layout. Three carriers, four groups, and the pattern of which cell is filled is the acceptance table — which is why the pattern differs per sector and the roster does not.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 A carrier becomes a field only when the force's group has a representation of the carrier's dimension and reality type. The algebra supplies three carriers — dimension $1$, $2$, $3$ — and the group can only decline. That asymmetry is what makes a sector's spin content a subset of three rather than an open list.

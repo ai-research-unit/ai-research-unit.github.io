@@ -65,7 +65,7 @@ These two facts are the whole geometry of the orbit: it is a flat affine space m
 
 ### The Orbit in Fourier Space
 
-The local structure is read off mode by mode. Let a single Fourier mode of the connection carry wavevector $k = (2\pi\nu_t^{\prime},k_1,k_2,k_3)$ on the $i r'_t$ coordinates, so that a gradient acts as left multiplication by $iK$ with
+The local structure is read off mode by mode. Let a single Fourier mode of the connection carry wavevector $k = (2\pi\nu_t^{\prime},k_1,k_2,k_3)$ on the $i r'_t$ coordinates, so that a gradient acts as left multiplication by $iK$ with  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 K = \sum_{\imath\in\{t,x,y,z\}}2\pi\nu_{\Phi,\imath} e_{\imath} .

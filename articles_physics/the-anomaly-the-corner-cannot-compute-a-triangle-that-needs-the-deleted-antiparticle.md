@@ -185,7 +185,7 @@ number the corner cannot produce. The corner's axiom list therefore contains a s
 conserved, and the non-conservation is a theorem rather than a choice.
 
 **The chain's one legitimate shortcut.** The anomaly can be obtained from the index of the Dirac operator in the
-background field, which counts the difference between the numbers of zero modes of the two chiralities. The count is
+background field, which counts the difference between the numbers of zero modes of the two values. The count is
 a property of the deleted branch's spectrum, so the shortcut changes the method and not the price.
 
 ## The Applications

@@ -153,6 +153,8 @@ the identity of the algebra. the identity of the algebra. A spin-zero state has 
 
 **The third is the boundary of the case.** The roots of $-e_t$ that are not $\pm i$ are the axes of rotors, and they are exactly what the two-component articles use. The algebra therefore says where this article stops: the scalar equation is the central case, and everything that needs an axis is the other one.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Open Questions
 
 **The non-relativistic limit.** Whether the display is the precise non-relativistic limit of the biquaternionic Dirac equation, or only an independent equation with the same symbol, is not settled here. The limit is a statement about a two-component field, so the question belongs with the spin articles and not with this one.

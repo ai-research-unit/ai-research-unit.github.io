@@ -110,3 +110,5 @@ Dirac matter transcribes exactly into the framework's massless Dirac operator an
 - The introduction's roadmap; the honeycomb tight-binding derivation; the detailed Peirce-carrier discussion; the open questions; the notation table and further reading.
 
 Kept: the claim; the symbol list; the cone and its parameters; the isospin-versus-ideal caution with the component count; the gap mechanisms; the topological-insulator structure; and the transcription table with what is added and not supplied.
+
+*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

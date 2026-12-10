@@ -35,7 +35,7 @@ $$
 -\frac{g}{\sqrt2}\left(i\bar\nu_{L}\,\vec e_{\mu}\,e_{L}\,\vec e_{\mathrm{spt}(\mu)}\right)W_{+,\mu}+\mathrm{h.c.}
 $$
 
-The coupling, and where each factor comes from. The $W$ field is the combination $W_{\pm}=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per chirality is therefore $g/(2\sqrt2)$, and since $i\bar u_L\,\vec e_{\mu}\,d_L\,\vec e_{\mathrm{spt}(\mu)}=\tfrac12\left(\bar u\bigl(i\,e_{\mu}d\vec e_{\mathrm{spt}(\mu)}-e_{\mu}d\vec e_z\vec e_{\mathrm{spt}(\mu)}\bigr)\right)$, the left-handed form carries $g/\sqrt2$.
+The coupling, and where each factor comes from. The $W$ field is the combination $W_{\pm}=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per value is therefore $g/(2\sqrt2)$, and since $i\bar u_L\,\vec e_{\mu}\,d_L\,\vec e_{\mathrm{spt}(\mu)}=\tfrac12\left(\bar u\bigl(i\,e_{\mu}d\vec e_{\mathrm{spt}(\mu)}-e_{\mu}d\vec e_z\vec e_{\mathrm{spt}(\mu)}\bigr)\right)$, the left-handed form carries $g/\sqrt2$.
 
 **The $V-A$ structure.** Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $i\bar{\tilde\Xi}_L\,\vec e_{\mu}\,\tilde\Xi_L\,\vec e_{\mathrm{spt}(\mu)}$ and that its conjugate is $i\bar{\tilde\Xi}_R\,\vec e_{\mu}\,\tilde\Xi_R\,\vec e_{\mathrm{spt}(\mu)}$. A vector current would be the sum of the two; the weak current is one of them.
 
@@ -60,7 +60,7 @@ Why the split is by colour and not by generation. The colour is a property of th
 ## Checks
 
 1. The count. Two rows, the twenty-seventh and twenty-eighth of the forty-seven.
-2. The coupling. $g/(2\sqrt2)$ per chirality in the projector form, which is $g/\sqrt2$ on the left-handed fields because $i\bar u_L\,\vec e_{\mu}\,d_L\,\vec e_{\mathrm{spt}(\mu)}=\tfrac12\left(\bar u\bigl(i\,e_{\mu}d\vec e_{\mathrm{spt}(\mu)}-e_{\mu}d\vec e_z\vec e_{\mathrm{spt}(\mu)}\bigr)\right)$.
+2. The coupling. $g/(2\sqrt2)$ per value in the projector form, which is $g/\sqrt2$ on the left-handed fields because $i\bar u_L\,\vec e_{\mu}\,d_L\,\vec e_{\mathrm{spt}(\mu)}=\tfrac12\left(\bar u\bigl(i\,e_{\mu}d\vec e_{\mathrm{spt}(\mu)}-e_{\mu}d\vec e_z\vec e_{\mathrm{spt}(\mu)}\bigr)\right)$.
 3. The dimension. $i\bar{\tilde\Xi}\,\vec e_{\mu}\,\tilde\Xi\,\vec e_{\mathrm{spt}(\mu)} W_\mu$ has dimension four.
 4. The chirality. Left-handed fields only, and the conjugate couples right-handed ones.
 5. The mixing. $V_{\mathrm{CKM}}$ in the quark piece and the identity in the lepton piece.

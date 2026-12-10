@@ -89,6 +89,8 @@ Remark (what survives is $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$). The kern
 - *An instanton inside the algebra.* The $\mathrm{SU}(4)$ instanton is a matrix transcription outside the algebra; the group's topological sectors are reached on the formal copy and not on $\mathbb{B}$.
 - *A value.* No mass, no coupling value, no mixing angle. The article is a statement of the group and its count, and it fixes no number.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The category carries $\mathrm{SU}(4)$, the top rung of the ladder, with fifteen generators and rank three.

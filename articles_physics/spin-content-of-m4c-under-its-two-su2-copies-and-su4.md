@@ -45,7 +45,7 @@ It is a subalgebra of the gauge algebra. The three generators $iJ_x,iJ_y,iJ_z$ a
 
 **The definition.** Left multiplication by the unit elements of $\mathbb{B}$ generates a second copy. The algebra splits into its two minimal left ideals, $\mathbb{B}=S_+\oplus S_-$, each of two complex dimensions, and left multiplication preserves each. In a basis adapted to the two ideals the copy acts as $\operatorname{diag}(u,u)$ with $u\in\mathrm{SU}(2)$.
 
-The splitting is a frame and the module is not. The minimal left ideals of $\mathbb{B}\cong M_2(\mathbb{C})$ form a projective line's worth, $\mathbb{CP}^1$, and the axis $\vec u$ selects one orthogonal pair $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ out of it. So the pair $S_+\oplus S_-=\mathbb{B}$ depends on the axis, while the module type $V_{1/2}\oplus V_{1/2}$ under left multiplication does not. Everything below that speaks of *the* two ideals means that selected pair.
+The splitting is a frame and the module is not. The minimal left ideals of $\mathbb{B}\cong M_2(\mathbb{C})$ form a projective line's worth, $\mathbb{CP}^1$, and the axis $\vec u$ selects one orthogonal pair $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ out of it. So the pair $S_+\oplus S_-=\mathbb{B}$ depends on the axis, while the module type $V_{1/2}\oplus V_{1/2}$ under left multiplication does not. Everything below that speaks of *the* two ideals means that selected pair. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 What it gives on the module. Each ideal is the defining two-dimensional module, so the four dimensions carry $V_{1/2}\oplus V_{1/2}$. The Casimir has the eigenvalue $\tfrac34=j(j+1)$ at $j=\tfrac12$ on all four states, which is two copies of the spin-$\tfrac12$ module. The two ideals are the closures of the plane, and the module of this copy is the union of two such closures.
 
@@ -210,7 +210,7 @@ Where the answer would change, stated so that the boundary is visible. The answe
 
 ## Summary
 
-Three physical spins, and the numbers of $M_4(\mathbb{C})$ do not add a fourth. The carriers of $\mathbb{B}$ are the line, the plane and the vector part, of real dimensions $1$, $2$ and $3$, and their closures are the centre, the two Peirce ideals and the traceless part, of complex dimensions $1$, $2$ and $3$; their spins are $0$, $\tfrac12$ and $1$, and the roster is fixed by the algebra before a group is named. A spin is a pair, a group and a space, and the carriers are carried by $\mathbb{B}$ under the two actions of the unit quaternions on $\mathbb{B}$ itself.
+Three physical spins, and the numbers of $M_4(\mathbb{C})$ do not add a fourth. The carriers of $\mathbb{B}$ are the line, the plane and the vector part, of real dimensions $1$, $2$ and $3$, and their closures are the centre, the two plane closures and the traceless part, of complex dimensions $1$, $2$ and $3$; their spins are $0$, $\tfrac12$ and $1$, and the roster is fixed by the algebra before a group is named. A spin is a pair, a group and a space, and the carriers are carried by $\mathbb{B}$ under the two actions of the unit quaternions on $\mathbb{B}$ itself.
 
 The labels $0,1,2,3$ and the module label $\tfrac32$ belong to the principal copy, and this corpus does not gauge it. Two three-dimensional subalgebras of $\mathfrak{su}(4)$, and the group itself, give three different lists on the same sixteen dimensions: the principal copy gives $7+5+3+1$ and the module $V_{3/2}$; the rotor copy gives $\tfrac12\oplus\tfrac12$ on the same module and $4V_1\oplus4V_0$ on the operators; the group gives $1+15$. The module is one space and its spin depends on which copy reads it, and the corpus's carriers come from the rotor row.
 
@@ -236,7 +236,7 @@ The numeral four is four unrelated things, and the two false sentences that merg
 | $s$, $s_z$ | the physical spin and its projection |
 | carrier | the state space of a spin, of real dimension $2s+1$: $\mathbb{R}e_t$, $\Sigma(\vec u)$, $\mathfrak{k}$ |
 | closure | the smallest invariant subspace containing a carrier, of complex dimension $2s+1$: $\mathbb{C}e_t$, $S_\pm$, $\ker\operatorname{tr}$ |
-| $\tilde\Pi_{\mathrm{id},\pm}$ | the two Peirce idempotents, $\tfrac12(e_t\pm i\vec u)$ for a unit $\vec u\in\mathfrak{k}$, with $i$ the complex unit commuting with $\mathbb{H}$; $\tilde\Pi_++\tilde\Pi_-=e_t$ and $\tilde\Pi_+\tilde\Pi_-=0$ |
+| $\tilde\Pi_{\mathrm{id},\pm}$ | the two idempotents, $\tfrac12(e_t\pm i\vec u)$ for a unit $\vec u\in\mathfrak{k}$, with $i$ the complex unit commuting with $\mathbb{H}$; $\tilde\Pi_++\tilde\Pi_-=e_t$ and $\tilde\Pi_+\tilde\Pi_-=0$ |
 | $Z=\mathbb{C}e_t$, $\ker\operatorname{tr}$ | the centre and the traceless part, the two pieces of the conjugation action, complex dimensions $1$ and $3$ |
 | $V_{3/2}$ | the module of the principal copy, $\mathbb{C}^4$, complex dimension $4$ |
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ | the two minimal left ideals of $\mathbb{B}$ closing the plane, each of complex dimension $2$; the pair is selected by the axis $\vec u$ |
@@ -255,7 +255,7 @@ The decomposition, from the mathematical corpus.
 - [Two Numbers and Two Readings: $\tfrac32$ for the Module, $3$ for the Largest Carrier](../articles_maths/two-numbers-and-two-readings.html) — the element row against the operator row, which is the rule this article applies.
 - [The Slot and the Summand: $\tfrac12$ in $\mathbb{B}$ and $\tfrac32$ in $M_4(\mathbb{C})$](../articles_maths/the-slot-and-the-summand.html) — the two rows side by side.
 - [Integer Labels on the Algebra, a Half-Integer on the Module](../articles_maths/integer-labels-on-the-algebra-a-half-integer-on-the-module.html) and [No Half-Integer Summand at $n=4$](../articles_maths/no-half-integer-summand-at-n-4.html) — why the half-integer is a weight and not a label.
-- [Introduction to the Spin-$\tfrac32$ Carrier at $n=4$](../articles_maths/introduction-to-the-spin-three-halves-carrier-at-n-4.html) — the module, the bispinors, and $V_{3/2}\otimes V_{3/2}^{*}\cong M_4(\mathbb{C})$, which is why the principal list is the bispinor decomposition.
+- [Introduction to the Spin-$\tfrac32$ Carrier at $n=4$](../articles_maths/introduction-to-the-spin-three-halves-carrier-at-n-4.html) — the module, the decomposition, and $V_{3/2}\otimes V_{3/2}^{*}\cong M_4(\mathbb{C})$, which is why the principal list is the bispinor decomposition.
 - [The Anti-Hermitian Derivations of $M_4(\mathbb{C})$ as $\mathfrak{su}(4)$](../articles_maths/the-anti-hermitian-derivations-of-m4c-as-su4.html) — the fifteen, and the derivation used above.
 
 The physics, from this corpus.

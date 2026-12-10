@@ -62,7 +62,7 @@ The phase is not a massless phase. It has no vector mass and no fermion mass, an
 
 The three counts add to sixty-two. $30+16+16$. The vectors are massless because a mass term for a connection is not invariant, not because the vacuum is far away: $m^{2}A_{\imath}A_{\imath}$ fails the invariance condition here exactly as it fails it below $M_{\mathrm{VR}}$.
 
-One fermion kinetic structure and not two, and the reason is chirality and not a coefficient. A kinetic term with $L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}\vec e_z}$ differs from the vector one by $-iR_{\vec e_z}$, which acts as $\pm1$ on a Weyl field; so the two are the same row up to a sign on each chirality, and the row counts once.
+One fermion kinetic structure and not two, and the reason is value and not a coefficient. A kinetic term with $L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}\vec e_z}$ differs from the vector one by $-iR_{\vec e_z}$, which acts as $\pm1$ on a Weyl field; so the two are the same row up to a sign on each value, and the row counts once.
 
 ## The Lagrangian
 

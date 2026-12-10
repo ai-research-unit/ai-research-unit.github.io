@@ -153,7 +153,7 @@ The chain from the density to a measured number passes through the reduced const
 conversions.
 
 **The first passage.** A mass becomes a length: $\frac{1}{2\pi m}$. That is the reduced Compton wavelength, and it is
-the theory-side length of [the short-wavelength corner](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html).
+the theory-side length of [Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html).
 The conversion is a multiplication by the reduced constant and a division by the mass; no measurement of the
 constant alone occurs.
 

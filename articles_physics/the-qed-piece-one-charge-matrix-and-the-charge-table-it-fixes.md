@@ -46,7 +46,7 @@ Why the matrix is diagonal. The photon couples to the charge and the charge is a
 
 The charges of the composite states. A proton is $uud$, so its charge is $\tfrac23+\tfrac23-\tfrac13=+1$; a neutron is $udd$, so $\tfrac23-\tfrac13-\tfrac13=0$. The neutrality of the hydrogen atom is then the statement that the electron's $-1$ cancels the proton's $+1$, and it follows from the same table.
 
-**The anomaly conditions.** The sum of the charges over a generation, weighted by colour and by chirality, vanishes. The table is not arbitrary: a different assignment would produce a triangle anomaly and the theory would not be renormalisable. The condition is a constraint on the content and not a piece of the list.
+**The anomaly conditions.** The sum of the charges over a generation, weighted by colour and by value, vanishes. The table is not arbitrary: a different assignment would produce a triangle anomaly and the theory would not be renormalisable. The condition is a constraint on the content and not a piece of the list.
 
 The relation to the weak couplings. $e=g\sin\theta_W$. The QED coupling is not independent of the two unbroken ones; it is the combination that survives the rotation, which is why the row costs one constant and not a new pair. [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) places $e$ among the eighteen.
 

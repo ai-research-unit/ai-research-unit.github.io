@@ -200,7 +200,7 @@ The tensor display makes the doubling visible as a block structure. $L=\mathrm I
 
 The consequences are bookkeeping and they are not optional. The trace doubles because there are two blocks. The determinant squares because it is multiplicative over the blocks. The spectrum repeats because each block has the same two eigenvalues. The rank doubles because both blocks have the same rank. None of these is a physical multiplicity.
 
-The boundary. The column index is not a chirality, not a generation and not a particle label. The two columns are the dimensions of the module, and the two minimal left ideals they correspond to are isomorphic, so nothing in the algebra distinguishes them. A reading that treats the two columns as two species is reading the display and not the algebra.
+The boundary. The column index is not a value, not a generation and not a particle label. The two columns are the dimensions of the module, and the two minimal left ideals they correspond to are isomorphic, so nothing in the algebra distinguishes them. A reading that treats the two columns as two species is reading the display and not the algebra.
 
 ### I.2.j — The Qubit Is the $2\times2$ Image, and It Has One Side
 

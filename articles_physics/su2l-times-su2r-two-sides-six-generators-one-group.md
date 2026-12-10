@@ -280,7 +280,7 @@ Where the fourth role is decided. Not here. Whether nature makes the local group
 
 **The cost.** Two $\mathrm{SU}(2)$'s and a circle are free, because the alphabet is $\mathrm{SU}(2)$; the spatial block costs a layer; a group needing a separate $\mathrm{SU}(3)$ with a commuting $\mathrm{SU}(2)$ is over budget.
 
-What is missing, and it is one thing. The tie between the operator side and the spinor letter. With it the two factors become the two chiralities, and the group becomes a chiral symmetry group in the algebra's own terms.
+What is missing, and it is one thing. The tie between the operator side and the spinor letter. With it the two factors become the two values, and the group becomes a chiral symmetry group in the algebra's own terms.
 
 ## Summary of Notation
 

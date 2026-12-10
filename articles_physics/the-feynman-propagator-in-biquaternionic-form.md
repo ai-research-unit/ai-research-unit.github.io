@@ -17,7 +17,7 @@ $$
 
 Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
-The framework carries two equations called the Dirac equation, and they must not be read as one. The pair displayed above is the first: it is the definition. The gradient acts by left multiplication, the field is the element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, and the mass is the pairing of the two parts named by the subscript, $L$ and $R$ (*Special Element Conventions*, §*The Chirality Convention*).
+The framework carries two equations called the Dirac equation, and they must not be read as one. The pair displayed above is the first: it is the definition. The gradient acts by left multiplication, the field is the element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, and the mass is the pairing of the two parts named by the subscript, $L$ and $R$ (*Special Element Conventions*, §*The Value Convention*). **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 The second is the **two-sided** form of *The Free Dirac Equation in Biquaternionic Form*, a single equation on $\mathbb{B}$,
 

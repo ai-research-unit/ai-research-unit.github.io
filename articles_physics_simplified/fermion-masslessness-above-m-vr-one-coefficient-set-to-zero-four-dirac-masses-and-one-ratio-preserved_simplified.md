@@ -45,7 +45,7 @@ $$
 \bar\xi_\alpha\xi^\alpha\mapsto\bar\xi_\alpha\bigl(U^{\dagger}U\bigr)^{\alpha}{}_{\beta}\xi^{\beta}=\bar\xi_\alpha\xi^\alpha ,
 $$
 
-so the term is invariant under the group and under its local version. A chiral theory would forbid it outright, the two chiralities sitting in inequivalent representations with no invariant contraction; here the content is four copies of $\mathbf4\oplus\bar{\mathbf4}$, vector-like, so each $\mathbf4$ has its $\bar{\mathbf4}$ beside it.
+so the term is invariant under the group and under its local version. A chiral theory would forbid it outright, the left-handed and right-handed fields sitting in inequivalent representations with no invariant contraction; here the content is four copies of $\mathbf4\oplus\bar{\mathbf4}$, vector-like, so each $\mathbf4$ has its $\bar{\mathbf4}$ beside it.
 
 The contrast with the connections is the whole difference of kinds. The vector mass is also a group singlet, and it dies because the local shift contributes a term linear in $A_{a,\imath}$ that no quadratic cancels. A fermion transforms homogeneously, so there is no shift and no obstruction. **Nothing in $\mathrm{SU}(4)$ forbids the fermion mass, and nothing in the phase requires it**: the zero is a declaration of the ledger.
 

@@ -168,6 +168,8 @@ with zeros $f_{\mathrm{frq}}=-w_z\pm\sqrt{E^{2}-w_\perp^{2}}$, real exactly on t
 
 **The reality theorem is trivial and therefore exact.** It says nothing about a complex coefficient: a complex $E$ makes the symbol non-self-adjoint and the zero moves off the real axis at $E\in\mathbb{C}$, which is decay or growth and is the subject of the unstable-state companion.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Open Questions
 
 **1. The operator setting.** What replaces the single zero when the operator contains $\Delta_\Phi$? In frequency and wave-number space the zero set is the paraboloid $\omega=2\pi(\lvert\vec\nu_\Phi\rvert^{2}/2m+V)$, and whether a potential that is not constant leaves a set with a geometric meaning is not settled here.

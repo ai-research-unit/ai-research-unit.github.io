@@ -91,7 +91,7 @@ $$
 
 Three neutral states from one channel. The weak pair needs four charged and two neutral; the channel supplies zero charged and three neutral.
 
-Do it twice, once per chirality. Two chiralities give six neutral vectors and no charged one. Six for six, and the six are all neutral. That is the exact opposite of the required content, and it is the sharpest single line in the article: the count matches, the charge is inverted.
+Do it twice, once per value. two values give six neutral vectors and no charged one. Six for six, and the six are all neutral. That is the exact opposite of the required content, and it is the sharpest single line in the article: the count matches, the charge is inverted.
 
 Why no other channel helps. A singlet needs equal numbers of $\mathbf3$ and $\bar{\mathbf3}$ in triality, hence $n-m\in3\mathbb Z$, hence charge $2k$ by the theorem. Every channel is closed by the same argument, at once. There is no cleverer combination to find.
 
@@ -217,7 +217,7 @@ And one thing they are not good for. They are not a mechanism. Every statement a
 | the pair channel | $\mathbf3\otimes\bar{\mathbf3}$ | $\mathbf1_0\oplus\mathbf8_0$ |
 | the singlet's charge | $\frac43-\frac43$ | $0$ |
 | the singlet's spin content | $J=1$ | three states, all $Q=0$ |
-| two chiralities | $2\times3$ | six neutral, zero charged |
+| two values | $2\times3$ | six neutral, zero charged |
 | each half's two terms | one $A_{ta}$, one $A_{jk}$ | $32v^{2}$ and $0$ |
 | the block in the pair basis | $32v^{2}[[1,1],[1,1]]$ | eigenvalues $64v^{2},0$ |
 | the identity's angle | equal coefficients | $45^\circ$, $\sin^{2}=0.5$ |
@@ -242,7 +242,7 @@ Six for six is a coincidence of dimension. It says nothing about charge, spin, t
 
 **The charge theorem.** Every sextet member has $Q=\pm\tfrac23$; singlet neutrality forces $n-m\in3\mathbb Z$; therefore every singlet state built from sextets has $Q\in2\mathbb Z$, and $Q=\pm1$ is unavailable. **A count, true at every coupling.**
 
-**The channel.** $\mathbf3_{+4/3}\otimes\bar{\mathbf3}_{-4/3}=\mathbf1_0\oplus\mathbf8_0$; the singlet is neutral identically; $J=1$ gives three neutral states per chirality, six in all, and no charged state. The count matches and the charge is inverted.
+**The channel.** $\mathbf3_{+4/3}\otimes\bar{\mathbf3}_{-4/3}=\mathbf1_0\oplus\mathbf8_0$; the singlet is neutral identically; $J=1$ gives three neutral states per value, six in all, and no charged state. The count matches and the charge is inverted.
 
 **The identities.** Exact, and they show that the six halves are half leptoquark and half spatial. The mass table shows why they are not particles: $32v^{2}$ against $0$, a coherence and not an eigenstate.
 

@@ -25,7 +25,7 @@ The next section sets up the naive discretization, its propagator and its double
 
 ## Naive Discretization
 
-### The field, the chirality and the lattice
+### The field, the value and the lattice
 
 **The field.** The field is the biquaternion $\tilde{Ξ}$, an element of $\mathbb{B}$; $\tilde{Ξ}$ is its four-component coordinate column where a column is needed. Its coordinates are the four coordinates of the $\mathbb{B}$ frame, $Q_t,Q_x,Q_y,Q_z$, which on the material sector read $Q_t=i q'_t$ and $Q_{\imath}=q_{\imath}$ (*Frame and Metric Conventions*). Here $i$ is the scalar imaginary, $i^2=-1$.
 
@@ -37,9 +37,9 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-with massless limit $\tilde\nabla_\Phi\tilde{Ξ}=0$; the subscript is the chirality label. The free equation is first order and one field. The massive equation is not: $\tilde\nabla_\Phi^2$ is not scalar, because the time unit commutes with the three space units, so the mixed terms survive the sum: $\tilde\nabla_\Phi^2=\partial^2/\partial R_t^2-\Delta_\Phi+2\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial^2/\partial R_t\partial R_{\imath}$, which is not scalar — verified on a polynomial element, where the vector part of $\tilde\nabla_\Phi^2\tilde{Ξ}$ is nonzero. There is therefore no one-field, first-order massive equation in this algebra. The pair is the whole of the massive dynamics, and no letter is introduced to make it look like one equation. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
+with massless limit $\tilde\nabla_\Phi\tilde{Ξ}=0$; the subscript is the value label. The free equation is first order and one field. The massive equation is not: $\tilde\nabla_\Phi^2$ is not scalar, because the time unit commutes with the three space units, so the mixed terms survive the sum: $\tilde\nabla_\Phi^2=\partial^2/\partial R_t^2-\Delta_\Phi+2\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial^2/\partial R_t\partial R_{\imath}$, which is not scalar — verified on a polynomial element, where the vector part of $\tilde\nabla_\Phi^2\tilde{Ξ}$ is nonzero. There is therefore no one-field, first-order massive equation in this algebra. The pair is the whole of the massive dynamics, and no letter is introduced to make it look like one equation. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
-The chirality is a right action. $\xi\tilde Q=-i\tilde Q\vec e_z$, of spectrum $+1,+1,-1,-1$ and of the two values $L$ and $R$ (*Special Element Conventions*, §*The Chirality Convention*). The side is part of the definition: the left action $\tilde Q\mapsto-i\vec e_z\tilde Q$ is a different operator — the two differ by conjugation by $\vec e_z$ — and it is not the chirality. Neither operator is two-sided; each is a single multiplication, written out.
+The chirality is a right action. $\xi\tilde Q=-i\tilde Q\vec e_z$, of spectrum $+1,+1,-1,-1$ and of the two values $L$ and $R$ (*Special Element Conventions*, §*The Value Convention*). The side is part of the definition: the left action $\tilde Q\mapsto-i\vec e_z\tilde Q$ is a different operator — the two differ by conjugation by $\vec e_z$ — and it is not the chirality. Neither operator is two-sided; each is a single multiplication, written out. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **The lattice.** A lattice of spacing $a$ has sites indexed by integer vectors $n=(n_1,n_2,n_3,n_4)$, and $\vec u_{\imath}$ is the unit lattice vector in the direction $\mu$. The index $\mu=1,\dots,4$ labels the four coordinate directions. The field becomes a Grassmann-valued element $\tilde{Ξ}_{n}$ at each site, with $\tilde{Ξ}_{n}^*$ an independent Grassmann variable and not its conjugate, and each coordinate derivative is replaced by the **symmetric difference**
 
@@ -219,7 +219,7 @@ The framework supplies a continuum equation and a multivector structure whose na
 
 3. Anomaly matching. The general Nielsen–Ninomiya statement involves the correct chiral anomaly. The framework's anomaly treatment — does it have one, and is it the standard bilinear one? — is not in the corpus and is the sharpest open point.
 
-4. Odd dimensions. The theorem is vacuous in odd dimensions. Does the framework's dimension-independence (the algebra is defined for any $d$) have anything to say about the chirality-free odd-dimensional case, or is that a pure lattice statement?
+4. Odd dimensions. The theorem is vacuous in odd dimensions. Does the framework's dimension-independence (the algebra is defined for any $d$) have anything to say about the value-free odd-dimensional case, or is that a pure lattice statement?
 
 5. Symmetric mass generation. This resolution evades the bilinear assumption by interactions. Whether the framework's sector structure can express the gapping of mirror fermions is open.
 

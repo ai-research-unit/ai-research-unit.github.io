@@ -11,7 +11,7 @@ A fluid can also carry an orientation, and that is a second and independent gene
 
 The article separates two questions that the word "rotational" runs together. One is whether the velocity carries a potential representation, and that is a question about the *rank* of the vorticity two-form. The other is whether the medium carries an orientation, and that is a question about the *degrees of freedom* at a point. The two are independent: a rotational flow is rank two and carries no orientation, and a medium can carry an orientation while its velocity is a gradient.
 
-Both generalisations are classical, and both are older than the field theory that needs them. Clebsch wrote the potential representation of a rotational velocity in 1857, the Cosserats wrote the medium with an independent triad in 1909, and Eringen gave the micropolar fluid its modern form. The field reading of the sections that follow is where the two meet: a bispinor has an orientation among its data, and its velocity is not a gradient, so its fluid is the case that both generalisations describe at once.
+Both generalisations are classical, and both are older than the field theory that needs them. Clebsch wrote the potential representation of a rotational velocity in 1857, the Cosserats wrote the medium with an independent triad in 1909, and Eringen gave the micropolar fluid its modern form. The field reading of the sections that follow is where the two meet: the field has an orientation among its data, and its velocity is not a gradient, so its fluid is the case that both generalisations describe at once.
 
 ## What Actually Fails
 

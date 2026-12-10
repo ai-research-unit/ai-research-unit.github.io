@@ -514,7 +514,7 @@ vector; Maxwell is the same equation with the mass term deleted, and the same co
 condition changes from a consequence into a choice of representative; the Dirac pair is the same gradient applied to a
 general element and equated, part to part, to the mass coefficient times the other part, the mass pairing the two
 values because a left multiplication cannot cross a value; Klein–Gordon is the square, and its carrier is the one
-complex number of the centre.
+complex number of the centre. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 Three consequences are worth the article. The coefficient of the second-order equation is the square of the
 first-order one, $4\pi^{2}\nu_m^{2}=(2\pi\nu_m)^{2}$, because the second-order equation is the first with the conjugate

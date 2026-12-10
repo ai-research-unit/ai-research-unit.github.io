@@ -7,7 +7,7 @@
 
 This entry reads the fourth section of the mathematical category: the module structure of the algebra, that is, the algebra acting on a space rather than on itself. Five mathematics articles establish it.
 
-The section changes the question. The first three sections ask what an element is, what its matrix image is, and how one element cuts the algebra. This one asks what the algebra *does*: it fixes a space, lets every element act on it by left multiplication, and classifies the spaces on which that action can live.
+The section changes the question. The first three sections ask what an element is, what its matrix image is, and how one element cuts the algebra. This one asks what the algebra *does*: it fixes a space, lets every element act on it by left multiplication, and classifies the spaces on which that action can live. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 
 
@@ -24,7 +24,7 @@ The single idea is that a splitting of the carrier is a choice and not a structu
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | ideals, the two-sided ideals, Artinian and semisimple, length two, the radical, the three regular modules, the submodules are the ideals, the endomorphisms of the regular object | [The Regular Module](../articles_maths/the-regular-module-in-the-biquaternion-algebra.html) |
-| the two minimal left ideals, all minimal left ideals, the simple module, the two spinor spaces, the canonical splitting, the ladder, the representative, the invariants of a single spinor, the Peirce index, right multiplication, what the spinor is not | [The Polarized Module of the Biquaternion Algebra](../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html) |
+| the two minimal left ideals, all minimal left ideals, the simple module, the two spinor spaces, the canonical splitting, the ladder, the representative, the invariants of a single spinor, the value index, right multiplication, what the spinor is not | [The Polarized Module of the Biquaternion Algebra](../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html) |
 | the root and the frame, the display polarizes for free, what the display is not | [The Pauli Module of the Biquaternion Algebra](../articles_maths/the-pauli-module-of-the-biquaternion-algebra.html) |
 | representations and modules, the category of left modules, projectivity and the parity of freeness, the standard bimodule, Morita equivalence, torsion, real structures, the lattice of left ideals, the projective line and the Möbius action | [The Category of Modules](../articles_maths/the-category-of-modules-in-the-biquaternion-algebra.html) |
 | the module and the two actions, the names of the elements, a splitting is a pair of points, the polarizations of the corpus, the axis-free frame, the swap, what the module carries instead, the conjugate pair, what the absence costs | [The Unpolarized Module of the Biquaternion Algebra](../articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html) |
@@ -152,7 +152,7 @@ $$
 
 Right multiplication is the other action, and it does not respect the split. Right multiplication by $\tilde Q$ preserves $S_+$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$; the two mixed units exchange $S_+$ and $S_-$, each being square-zero and the two being inverse to one another.
 
-**The star does not exchange the two spinor spaces.** If the family is Hermitian then $S_+^{*}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, the right Peirce row, which is not $S_-$. Chirality belongs to the left grouping; the star groups by the right index.
+**The star does not exchange the two spinor spaces.** If the family is Hermitian then $S_+^{*}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, the right row, which is not $S_-$. The value belongs to the left grouping; the star groups by the right index.
 
 ### The Pauli Module
 
@@ -164,7 +164,7 @@ $$
 
 The carrier arrives already split. The matrix acts on the second tensor factor only, so $V=(\mathbb{C}e_1\otimes\mathbb{C}^2)\oplus(\mathbb{C}e_2\otimes\mathbb{C}^2)$ is a splitting that no left multiplication can see.
 
-**That invisibility is the source of the illusion.** A splitting invisible to the action looks like a property of the algebra. It is a property of the display: the first tensor factor is the Peirce index of the root $\vec Z=i\vec e_z$.
+**That invisibility is the source of the illusion.** A splitting invisible to the action looks like a property of the algebra. It is a property of the display: the first tensor factor is the value index of the root $\vec Z=i\vec e_z$.
 
 The two slots are copies and not chiralities. The two summands are $S_+$ and $S_-$, both copies of $S$. Chirality is the pair graded by the basis operator
 
@@ -174,7 +174,7 @@ $$
 
 whose eigenspaces are $S$ and $S_{\mathrm{c}}$, and those two are not isomorphic over $\mathbb{R}$.
 
-Replace $\vec e_z$ by a general real unit $\vec n$ and read the statement again. A statement about the Peirce index survives with $\vec n$ in place of $\vec e_z$; a statement about chirality does not change at all, because the grading is built from a right multiplier and anticommutes with the frame.
+Replace $\vec e_z$ by a general real unit $\vec n$ and read the statement again. A statement about the value index survives with $\vec n$ in place of $\vec e_z$; a statement about value does not change at all, because the grading is built from a right multiplier and anticommutes with the frame.
 
 ### The Unpolarized Module
 
@@ -194,7 +194,7 @@ $$
 
 a complex surface, and the ideal $\mathbb{B}\Pi_u$ depends only on the kernel line of $\Pi_u$. Two idempotents with distinct kernels give complementary ideals, so a splitting is an unordered pair of distinct points of $\mathbb{P}^{1}$.
 
-**No splitting is canonical.** The automorphisms of the module are the right multiplications by invertibles, and they move the pairs of points transitively. The Peirce pair and the tensor split of the Pauli display are the same splitting, written twice.
+**No splitting is canonical.** The automorphisms of the module are the right multiplications by invertibles, and they move the pairs of points transitively. The idempotent pair and the tensor split of the Pauli display are the same splitting, written twice.
 
 The module carries a form and a swap instead.
 
@@ -236,7 +236,7 @@ Read: the carrier of the action is the algebra. A field is an element, an operat
 
 This is not a stylistic choice and it has a price. In the standard formulation a state is a vector in a Hilbert space and an observable is an operator on that space; the two objects belong to different types, and the space is external to the algebra of observables. Here the algebra acts on itself by left multiplication, so the carrier and the algebra are one set with two structures on it: the algebra structure, which supplies the product, and the module structure, which supplies the action.
 
-The archive states the consequence and this entry gives the reason. A spinor is not a vector in an external space; its coordinates are the Peirce coordinates in an adapted basis, and when a Hermitian form is used, that form is a form on the algebra. The reason is module-theoretic: the regular module is faithful, so every element of the algebra is a distinct operator on the carrier, and every element of the carrier is a vector on which the algebra acts. There is nowhere else for either to live.
+The archive states the consequence and this entry gives the reason. A spinor is not a vector in an external space; its coordinates are the corner coordinates in an adapted basis, and when a Hermitian form is used, that form is a form on the algebra. The reason is module-theoretic: the regular module is faithful, so every element of the algebra is a distinct operator on the carrier, and every element of the carrier is a vector on which the algebra acts. There is nowhere else for either to live.
 
 Fock space, the multi-particle space and the infinite-dimensional Hilbert space of a quantum field are not this carrier. The regular module is finite and eight-real-dimensional. An entry that needs infinitely many modes needs an infinite direct sum of copies of the carrier, and that construction is not in this section.
 
@@ -248,7 +248,7 @@ This is the exact content of the "two components" of the spinor folklore. An ele
 
 Why the count two appears everywhere. Trace doubles, determinant squares, the spectrum repeats, and the semisimple length is two — those are the phenomena of I.2, and this is their module-theoretic source. A multiplicity-two module has twice the dimension and one isomorphism type.
 
-The physical reading is a degeneracy and not a symmetry. Two copies of the same module can be exchanged by an isomorphism, so nothing in the module forbids the exchange; but the exchange is not an automorphism of the algebra and it changes no physics. The multiplicity is bookkeeping, and the multiplicity of the regular module is exactly the number of Peirce columns, which is two because the matrix algebra is $2\times2$.
+The physical reading is a degeneracy and not a symmetry. Two copies of the same module can be exchanged by an isomorphism, so nothing in the module forbids the exchange; but the exchange is not an automorphism of the algebra and it changes no physics. The multiplicity is bookkeeping, and the multiplicity of the regular module is exactly the number of columns, which is two because the matrix algebra is $2\times2$.
 
 The Dirac module $\Delta_\Phi=S\oplus S_{\mathrm{c}}$ is not this sum. There the two summands are related by a real structure and are not isomorphic over $\mathbb{R}$, so the sum is a genuine pair and not a multiplicity. The two-looking notations must not be identified, and the section is explicit about which is which.
 
@@ -258,11 +258,11 @@ Read: the Pauli display shows the carrier as $\mathbb{C}^2\otimes\mathbb{C}^2$ w
 
 The illusion has a precise shape. A left action of the form $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ is blind to the first factor, so the two blocks of the display are invariant under every element. Invariance under the whole algebra is the definition of a canonical splitting, and the display appears to satisfy it. It does not: the invariance is invariance under $\mathrm I_2\otimes\mathsf M_2(\mathbb{B})$, which is the algebra as *written in that frame*, and the frame itself was built from the root $i\vec e_z$.
 
-The mechanical test. Replace $\vec e_z$ by a general real unit $\vec n$. A statement about the Peirce index survives and becomes a statement about $\vec n$; a statement about chirality does not change at all. A statement that silently changes its meaning is a statement about the frame.
+The mechanical test. Replace $\vec e_z$ by a general real unit $\vec n$. A statement about the value index survives and becomes a statement about $\vec n$; a statement about value does not change at all. A statement that silently changes its meaning is a statement about the frame.
 
 The physical reading is that a spin direction named in the algebra is a choice of frame. The algebra has a sphere of roots and $\mathrm{SU}(2)$ acts transitively on it, so the frame that writes $\vec e_z$ is one of a sphere of equally good frames. A computation done in that frame is correct; a law derived in that frame and not tested for invariance is a convention.
 
-The display is exact and it is used throughout the corpus; the mistake it invites is in the reading and not in the display. The statement is not that the Pauli frame is wrong but that one particular promotion of it is: reading the copy index as a chirality.
+The display is exact and it is used throughout the corpus; the mistake it invites is in the reading and not in the display. The statement is not that the Pauli frame is wrong but that one particular promotion of it is: reading the copy index as a value.
 
 ### I.4.d — Chirality Is a Real Structure and Not a Slot
 
@@ -272,11 +272,11 @@ The distinguishing property is the isomorphism over $\mathbb{R}$. $S_+$ and $S_-
 
 The algebra says this twice, independently. It says it in the no-go theorem: no element of $\mathbb{B}$ acts as the central sign $\chi$, so the grading cannot be an element and must be an operator. And it says it in the parity of *The Category of Modules in the Biquaternion Algebra*: a module descends to a quaternionic module exactly when it is free, that is when $k$ is even, so a single copy of $S$ has no real structure at all.
 
-The physical reading is that chirality is Lorentz-invariant and a polarization is not. A Lorentz transformation is an automorphism of the algebra, and it moves the pairs of points of the projective line; it does not move the real structure. That is why a chirality is a physical label and a spin-frame component is not.
+The physical reading is that the value is Lorentz-invariant and a polarization is not. A Lorentz transformation is an automorphism of the algebra, and it moves the pairs of points of the projective line; it does not move the real structure. That is why a grading is a physical label and a spin-frame component is not.
 
 The grading operator on the Dirac module is $\mathsf V_{\mathrm{vol}}=-iR_{\vec e_z}$, and it is built from a right multiplier and a named frame. The label is invariant; the operator that realises it is written in a frame. A computation may use either, provided it does not claim that the operator is canonical.
 
-### I.4.e — A Single Chirality Has No Real Structure, and That Is the Parity
+### I.4.e — A Single Value Has No Real Structure, and That Is the Parity
 
 Read: the module $S$ is projective and not free, and the same parity that obstructs freeness obstructs the descent to the quaternion algebra.
 
@@ -288,7 +288,7 @@ The smallest object with a real structure is two copies. One copy is defined ove
 
 The physical reading is the pairing that a mass needs. The Dirac carrier of the corpus is one element multiplying another on the left, and its two values live in the two ideals; the massive field is the pair, and the field confined to one ideal is a two-component Weyl field. The parity says the same thing from the module side: the minimal object that can be read over the real quaternion algebra is the pair, not the single chirality.
 
-The no-fixed-point statement is the same fact a third time. Coefficient conjugation acts on the projective line by $t\mapsto-1/\bar t$, with no fixed point, so no minimal left ideal is stable under the real structure. There is therefore no chirality that conjugation leaves alone, and a "real chirality" is not an object of this algebra.
+The no-fixed-point statement is the same fact a third time. Coefficient conjugation acts on the projective line by $t\mapsto-1/\bar t$, with no fixed point, so no minimal left ideal is stable under the real structure. There is therefore no value that conjugation leaves alone, and a "real value" is not an object of this algebra.
 
 This is a statement about the module category and not about masses. It says that the minimal real object is a pair; it does not say that the pair has a mass, and it does not give the value. The mass is a norm condition, and the norm is the subject of a later entry.
 
@@ -414,7 +414,7 @@ The carrier of the module is not yet a field. A field is an element of the carri
 - Every module is projective; $S^{\oplus k}$ is free exactly when $k$ is even, and the same parity is the obstruction to a real structure.
 - The module category of the algebra is the category of complex vector spaces, with every dimension doubled.
 - A splitting of the regular module is an unordered pair of distinct points of a projective line, and no pair is canonical.
-- The Peirce pair and the tensor split of the Pauli display are one splitting, written as ideals and as a tensor index.
+- The idempotent pair and the tensor split of the Pauli display are one splitting, written as ideals and as a tensor index.
 - The two slots of the display are copies of $S$; chirality is the pair $(S,S_{\mathrm{c}})$, graded by $\mathsf V_{\mathrm{vol}}=-iR_{\vec e_z}$, and it is a real structure.
 - The star does not exchange the two spinor spaces: it maps $S_+$ to the right row $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$.
 - A spinor has an intrinsic diagonal coefficient and an intrinsic nilpotent part; the mixed coordinate is representative-dependent.
@@ -435,8 +435,8 @@ The carrier of the module is not yet a field. A field is an element of the carri
 | $L(\tilde Q)$, $R(\tilde Q)$ | left and right multiplication by $\tilde Q$ |
 | $\Pi_u=\tfrac12(e_t+iu\cdot\vec e)$ | the rank-one idempotent at $u\in\mathbb{C}^{3}$, $u\cdot u=1$ |
 | $Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},++}\jmath_+$ | the intrinsic form of a positive spinor |
-| $a,c,b,d$ | Peirce coordinates of the two spinors |
-| $t\in\mathbb{C}^{\times}$ | the parameter of a Peirce basis |
+| $a,c,b,d$ | corner coordinates of the two spinors |
+| $t\in\mathbb{C}^{\times}$ | the parameter of a idempotent basis |
 | $\beta(\tilde X,\tilde Y)=\operatorname{Sc}(\tilde X\tilde Y)$ | the trace form on the carrier |
 | $\sigma(L_aR_b)=L_bR_a$ | the swap |
 | $\mathsf V_{\mathrm{vol}}=-iR_{\vec e_z}$ | the chirality basis operator |

@@ -449,6 +449,8 @@ The conventions are those of three companion articles:
 - Companion article *Maxwell's Equations in the Biquaternionic Formulation*, for the massless equation, the potential and field-strength biquaternions, and the structure.
 - Companion article *The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane*, for the Hodge dual and the split of the field strength on the vector part of the algebra.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The Proca equation for a massive spin-one field is written in the biquaternion framework as the single equation

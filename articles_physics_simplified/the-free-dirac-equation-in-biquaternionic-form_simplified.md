@@ -33,7 +33,7 @@ A limit stated once: left multiplication cannot tell the two components apart, b
 
 ### 4. The objects the equation does not need
 
-The objects the equation does not need: a column of four numbers (the field is the element itself, and a column is the element read in a basis and multiplied from outside), four anticommuting arrays (the anticommutation is a product of the algebra's units), a separate state space (the algebra acts on itself by left multiplication), a Peirce decomposition (the value is a letter returned by a test), a chiral projector (the test returns the value, and a projector is derived from the basis operator when wanted), a Clifford algebra (the sign is the side on which an operator multiplies), and a second-order equation (it follows from the gradient being an element).
+The objects the equation does not need (the article collects them in its residual block, a reading in the older coordinates that no result above depends on): a column of four numbers (the field is the element itself, and a column is the element read in a basis and multiplied from outside), four anticommuting arrays (the anticommutation is a product of the algebra's units), a separate state space (the algebra acts on itself by left multiplication), a Peirce decomposition (the value is a letter returned by a test), a chiral projector (the test returns the value, and a projector is derived from the basis operator when wanted), a Clifford algebra (the sign is the side on which an operator multiplies), and a second-order equation (it follows from the gradient being an element).
 
 ### 5. The mass is not the algebra's real structure
 

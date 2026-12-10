@@ -40,7 +40,7 @@ $$
 \qquad T_a = \tfrac12 e_a,\quad [T_a,T_b] = \varepsilon_{abc}T_c,\quad 2\,\mathrm{Sc}(T_aT_b) = -\tfrac12\delta_{ab}.
 $$
 
-The symmetry group is the unit real quaternions, $SU(2) = \{\tilde U \in \mathbb{B}_{H} : \tilde U\bar{\tilde U} = e_t\}$, acting on a matter field by left multiplication. A local transformation $\tilde U(\tilde{Q})$ forces the connection
+The symmetry group is the unit real quaternions, $SU(2) = \{\tilde U \in \mathbb{B}_{H} : \tilde U\bar{\tilde U} = e_t\}$, acting on a matter field by left multiplication. A local transformation $\tilde U(\tilde{Q})$ forces the connection  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 \mathcal{A}_{2,\imath} = \tilde U\,\mathcal{A}_{\imath}\,\tilde U^{-1} + \frac{i}{\kappa}\,(\partial/\partial R_{\imath} \tilde U)\,\tilde U^{-1},
@@ -94,7 +94,7 @@ $$
 \tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R},
 $$
 
-the $L$ part of value $-1$ and the $R$ part of value $+1$ under the frame's chirality basis operator (*Special Element Conventions*, §*The Chirality Convention*), and only the zero element has both parts zero. The value is a subscript of the element: a general element, a product, an invertible element and a field all carry it. Left multiplication keeps the value, and a product takes the value of its right factor. A Lorentz action multiplies on the left, so it preserves both values.
+the $L$ part of value $-1$ and the $R$ part of value $+1$ under the frame's chirality basis operator (*Special Element Conventions*, §*The Value Convention*), and only the zero element has both parts zero. The value is a subscript of the element: a general element, a product, an invertible element and a field all carry it. Left multiplication keeps the value, and a product takes the value of its right factor. A Lorentz action multiplies on the left, so it preserves both values.
 
 The two Dirac equations. The dynamics is the chiral pair
 
@@ -140,7 +140,7 @@ Two further results of that article are the ones that bear on QCD.
 
     a plain sum, because the signs are carried by the units inside the bilinears and not by the sum. The insertion is $\vec e_y$ where the mass bilinear carries $i\vec e_x$. The density $\mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ}\vec e_y)$ is imaginary, so the $i$ of the coefficient makes the product real. It vanishes only at $m=0$. A genuinely antilinear Majorana-type pairing lives instead on the algebra's real structure $\tilde{Ξ}^{\flat} = -\tilde{Ξ}^*$ and on the separate single-field equation built on it, whose plane waves lie on the spacelike locus.
 
-The anomaly, finally, is where QCD's chirality is physically indispensable; the series' position on it is recorded in §"The Chiral-Fermion Issue and the Quark Couplings".
+The anomaly, finally, is where QCD's value is physically indispensable; the series' position on it is recorded in §"The Chiral-Fermion Issue and the Quark Couplings".
 
 ### The reach of the renormalization group
 
@@ -201,7 +201,7 @@ The question for this article is how much of that is a *QCD* obstacle. The answe
 
 What does bear on QCD is the missing representation of the strong group of the quark. The chiral-fermion article constructs its chiral covariant derivative for an *abelian* phase, with a charge element $Ϙ$ of values $ϙ_L$ and $ϙ_R$. The non-abelian article constructs a connection with values in $\mathrm{SU}(2)$ but explicitly leaves the matter representation open: its open question 3 states that for a non-abelian connection the left and right actions differ and the representation carried by the matter field must be specified, and that the non-abelian charge operator is not constructed. QCD needs the quark in the fundamental of the strong group, with the covariant derivative acting on the index. By the ceiling of §"The Strong Group", a triplet is not a $\mathbb{B}$-module, so this representation must live on an enlarged carrier. The matter representation and the strong group therefore share a single settling object: a construction, on whatever carrier is justified, of a field transforming in the fundamental of the strong group with the connection acting on the internal index.
 
-The global chiral sector of QCD is a further, distinct obstacle. Beyond the symmetry representation, the quarks carry an approximate global chiral symmetry $SU(N_f)_L\times SU(N_f)_R$ (for the light flavours), which is spontaneously broken and whose consequences — light Goldstone pions, the $\digamma_{\mathrm{mes,s}}$ mass, the axial anomaly, the $\theta$-vacuum — are central to QCD. The framework supplies the two values, so a chiral global action is available on the field: every element of $\mathbb{B}$ splits into $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$. It also records the price: the value is a subscript of the element and not a central charge of $\mathbb{B}$, so its central form exists only in the complexification (*Special Element Conventions*, §*The Chirality Convention*).
+The global chiral sector of QCD is a further, distinct obstacle. Beyond the symmetry representation, the quarks carry an approximate global chiral symmetry $SU(N_f)_L\times SU(N_f)_R$ (for the light flavours), which is spontaneously broken and whose consequences — light Goldstone pions, the $\digamma_{\mathrm{mes,s}}$ mass, the axial anomaly, the $\theta$-vacuum — are central to QCD. The framework supplies the two values, so a chiral global action is available on the field: every element of $\mathbb{B}$ splits into $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$. It also records the price: the value is a subscript of the element and not a central charge of $\mathbb{B}$, so its central form exists only in the complexification (*Special Element Conventions*, §*The Value Convention*).
 
 The anomaly is now partly supplied, and the position has to be stated carefully because it has moved. The chiral-fermion article attempted no biquaternion formulation of it; the companion *Anomalies and Anomaly Cancellation: Four Conditions Become None* does. It writes the Adler–Bell–Jackiw divergence in the framework's own objects,
 
@@ -250,7 +250,7 @@ The table collects the items of the article and sorts each into the three-way cl
 | Running coupling and asymptotic freedom beyond transcription | Known route, blocked on inputs | Fix $C_2(G)$ and $T(r)$ from the framework's own group and matter; supply the action, measure, and regulator |
 | Axial anomaly of one abelian current: divergence identity, density $=I_2$, 't Hooft vertex, Standard Model cancellation conditions | Established as a formulation; the coefficient is quoted, not derived | A framework derivation of the coefficient |
 | Triplet-dressed anomaly, flavour-singlet $\mathrm{U}(1)_A$ at $N_f$, $\theta$-vacuum, strong $CP$ | Known route, blocked on the triplet carrier | The triangle coefficient $\mathrm{Tr}_R[T_a\{T_b,T_c\}]$ on a charge-carrying module; $\theta$ and strong $CP$ lie outside the anomaly article by its own statement |
-| The framework's mass term: linear chirality-mixing coupling (vector $\mathrm{U}(1)$ exact, axial broken) | Established | The linear chiral pair; the separate $\flat$-pairing on the single-field equation is a distinct, still-open interpretation |
+| The framework's mass term: linear value-mixing coupling (vector $\mathrm{U}(1)$ exact, axial broken) | Established | The linear chiral pair; the separate $\flat$-pairing on the single-field equation is a distinct, still-open interpretation |
 | Empirical contact: a prediction distinguishing the framework from standard QCD | **No route yet** | Any observable the two theories compute differently; none is proposed |
 
 ## The Object Each Row Needs

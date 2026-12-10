@@ -143,7 +143,7 @@ $$
 
 **Charge conjugation is the same pairing.** $\mathcal{C}\otimes\mathcal{C}$ is the bilinear pairing on the two factors, so the operation that the corpus uses to relate a state to its conjugate is the same instrument as the one that measures entanglement. That is not a coincidence of notation: both are the alternating form, read once as a reality condition and once as a determinant.
 
-**Two traps, named.** First, the **Peirce doubling** of an algebra is a *copy index* and not a second qubit: two Peirce components of one algebra are not two systems, and reading them as such reintroduces the per-subsystem label that §*The Antilinear Obstruction* removes. Second, the **conjugation trap**: the two conjugations $\sigma$ and $\kappa$ of the one-qubit space act differently on the forms, and an identity computed with one and stated with the other is off by a sign. Both traps are cheap to fall into and both are settled by evaluating on $Q=(1,i)$.
+**Two traps, named.** First, the **two copies** of an algebra are a *copy index* and not a second qubit: two components of one algebra are not two systems, and reading them as such reintroduces the per-subsystem label that §*The Antilinear Obstruction* removes. Second, the **conjugation trap**: the two conjugations $\sigma$ and $\kappa$ of the one-qubit space act differently on the forms, and an identity computed with one and stated with the other is off by a sign. Both traps are cheap to fall into and both are settled by evaluating on $Q=(1,i)$.
 
 ## Teleportation as a Test of the Reduction
 

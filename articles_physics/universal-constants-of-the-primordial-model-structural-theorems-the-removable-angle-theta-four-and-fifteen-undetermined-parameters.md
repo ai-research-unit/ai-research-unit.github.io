@@ -148,7 +148,7 @@ $$
 \frac{g_{4}^{2}}{16\pi^{2}}\operatorname{tr}\bigl(F\tilde F\bigr)\sum_{f}2T(R_{f}),
 $$
 
-and every term in that sum is positive — the two chiralities of a Dirac field add here instead of cancelling, so the coefficient is eight times that of a single fundamental Dirac field. The axial anomaly is what licenses the rotation that removes the angle.
+and every term in that sum is positive — the two values of a Dirac field add here instead of cancelling, so the coefficient is eight times that of a single fundamental Dirac field. The axial anomaly is what licenses the rotation that removes the angle.
 
 So the corpus's own conclusion is the one to adopt: above $M_{\mathrm{VR}}$, $\theta_{4}$ is a coefficient of the Lagrangian and not a parameter of the phase. The invariant is
 

@@ -19,7 +19,7 @@ The framework's contribution is structural, and is stated at the outset.
 
 **The order of the article.** A section states the anomaly as a quantum failure of a classical symmetry and fixes what the framework contributes to it and what it transcribes. A section gives the axial anomaly, its current, its density, and the identification of the density with $I_2$. A section sets out the triangle coefficient and computes the group factors. A section states the local cancellation conditions and verifies them on the Standard Model spectrum. A section proves the framework's own structure anomaly-free. A section treats the anomaly as a topological density, a section the non-abelian consistency conditions, and a section the 't Hooft vertex. A section separates the two traces the article uses from the one it does not. A table collects what the framework supplies, transcribes, and does not supply; the closing sections are the Summary, the Summary of Notation, and Further Reading.
 
-**The objects, cited and not defined.** The state is an element of $\mathbb{B}$, written $\tilde{Ξ}$. The four frame basis operators of the coordinates and the one basis operator that carries the split are the five basis operators of *Matrix Representations Conventions*; the basis operator is the one of *Special Element Conventions*, §*The Chirality Convention*, written $\mathsf{V}_{\mathrm{vol}}$, a pure right multiplier and hence an example of the right slot, and the two parts named by the subscript of the element are read from it, $\tilde{Ξ}_{L}$ for the value $-1$ and $\tilde{Ξ}_{R}$ for the value $+1$.
+**The objects, cited and not defined.** The state is an element of $\mathbb{B}$, written $\tilde{Ξ}$. The four frame basis operators of the coordinates and the one basis operator that carries the split are the five basis operators of *Matrix Representations Conventions*; the basis operator is the one of *Special Element Conventions*, §*The Value Convention*, written $\mathsf{V}_{\mathrm{vol}}$, a pure right multiplier and hence an example of the right slot, and the two parts named by the subscript of the element are read from it, $\tilde{Ξ}_{L}$ for the value $-1$ and $\tilde{Ξ}_{R}$ for the value $+1$.
 
 **The one symbol kept.** The **Dirac adjoint** $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}$ is a pairing of two states and not a basis operator of the frame; it is the one operator symbol the displays keep, and it is kept because a pairing has no action form.
 
@@ -29,7 +29,7 @@ The framework's contribution is structural, and is stated at the outset.
 $$
 Q\ \xrightarrow{\ z\ }\ i\,e_zQ\,\vec e_y\ \xrightarrow{\ y\ }\ \vec e_xQ\ \xrightarrow{\ x\ }\ -i\,Q\,\vec e_y\ \xrightarrow{\ t\ }\ -Q\,\vec e_z ,
 $$
-the arrow labelled by a coordinate being the frame basis operator of that coordinate. The composite collapses to a single right multiplication, $Q\mapsto-Q\vec e_z$, and the basis operator multiplies on the right by $-i\vec e_z$. So the basis operator is $i$ times the fifth basis operator, which is how the corpus states it (*Special Element Conventions*, §*The Chirality Convention*). That relation is what places the anomaly's density inside the framework rather than beside it.
+the arrow labelled by a coordinate being the frame basis operator of that coordinate. The composite collapses to a single right multiplication, $Q\mapsto-Q\vec e_z$, and the basis operator multiplies on the right by $-i\vec e_z$. So the basis operator is $i$ times the fifth basis operator, which is how the corpus states it (*Special Element Conventions*, §*The Value Convention*). That relation is what places the anomaly's density inside the framework rather than beside it.
 
 **The field strength, in components.** For the abelian anomaly the field strength is $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_{\Phi}$ with the relative medium factors of *The Field-Strength Biquaternion and Its Invariants* equal to one. The alternating symbol has $\epsilon_{0123}=+1$, and in the real-time indices $r'_t,r_x,r_y,r_z$ the components are
 
@@ -96,7 +96,7 @@ $$
 
 Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
-and each equation is identical in form to the source-free Maxwell equation; the mass is what ties the two chiralities together, and it is the only term that does.
+and each equation is identical in form to the source-free Maxwell equation; the mass is what ties the two values together, and it is the only term that does.
 
 **The two-sided form, and why it is not a second dynamics.** The same physics has a two-sided representation, a single equation on the algebra,
 
@@ -104,7 +104,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}F=-i\,m\,\bar{F}\,\vec e_z ,
 $$
 
-for a biquaternion field $F$ — the two-sided Dirac field, not the component field strength $F_{\imath\jmath}$ — with $\bar{F}$ its coefficient conjugate. The derivative acts on the left, the mass term is the basis operator applied to $\bar{F}$, $m\,\mathsf{V}_{\mathrm{vol}}\bar{F}=-im\bar{F}\vec e_z$, and the conjugation supplies the antilinear part. The one-sided pair is the definition; the two-sided form is the representation in which the mass is a right multiplication, and the two are related by the dictionary of *The Free Dirac Equation in Biquaternionic Form* but are different operators: the pair is linear in the field, the two-sided equation is antilinear in its mass term. The anomaly below is read from the one-sided pair, because the axial current is a bilinear of the state and the measure is the measure of that state. What the two-sided form adds is the structural identity behind the current: the basis operator $\mathsf{V}_{\mathrm{vol}}$ that the mass applies is the basis operator the axial current inserts, so the mass term and the axial current are the two places where chirality enters.
+for a biquaternion field $F$ — the two-sided Dirac field, not the component field strength $F_{\imath\jmath}$ — with $\bar{F}$ its coefficient conjugate. The derivative acts on the left, the mass term is the basis operator applied to $\bar{F}$, $m\,\mathsf{V}_{\mathrm{vol}}\bar{F}=-im\bar{F}\vec e_z$, and the conjugation supplies the antilinear part. The one-sided pair is the definition; the two-sided form is the representation in which the mass is a right multiplication, and the two are related by the dictionary of *The Free Dirac Equation in Biquaternionic Form* but are different operators: the pair is linear in the field, the two-sided equation is antilinear in its mass term. The anomaly below is read from the one-sided pair, because the axial current is a bilinear of the state and the measure is the measure of that state. What the two-sided form adds is the structural identity behind the current: the basis operator $\mathsf{V}_{\mathrm{vol}}$ that the mass applies is the basis operator the axial current inserts, so the mass term and the axial current are the two places where chirality enters. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **The currents.** For the one-sided pair, the common phase is a symmetry at every $m$, because the mass is central and passes through it, so the vector current
 
@@ -112,7 +112,7 @@ $$
 j_{\imath}=\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\,\bigl(i\,e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\bigr)
 $$
 
-is conserved at every $m$. An axial rotation assigns opposite phases to the two chiralities, so the mass term, which pairs them, is not invariant under it; the axial current therefore carries the basis operator,
+is conserved at every $m$. An axial rotation assigns opposite phases to the two values, so the mass term, which pairs them, is not invariant under it; the axial current therefore carries the basis operator,
 
 $$
 j_{5\imath}=\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\,\bigl(e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr),
@@ -216,7 +216,7 @@ The same conclusion in the rotor's own terms. $SU(2)$ is $\mathrm{SU}(2)=\mathrm
 
 The same conclusion holds for every $SU(2)$ representation: each is real or pseudoreal, the cubic invariant does not exist, and the triangle coefficient vanishes — verified on the spins $\tfrac12$, $1$, $\tfrac32$ and $2$. The step that makes this useful is the sign rule: because a left-handed doublet and a right-handed doublet contribute with opposite signs, and because each is separately anomalous only through a coefficient that is already zero, **$SU(2)$ is anomaly-free whatever its fermion content.** This is a property of the group, not of the model.
 
-**The abelian factor.** For the central $\mathrm{U}(1)$ the coefficient is the cubic charge sum. The framework's own central phase acts as a **scalar** on the algebra: multiplication by $\exp(i\theta_{\mathrm{cen}})$ multiplies every coefficient of a state by the same factor, so a state and its partner of the opposite chirality carry the *same* charge $ϙ$. The two contributions to the cubic sum are therefore $+ϙ^3$ and $-ϙ^3$, the sign being the left-minus-right rule and not a difference of charges,
+**The abelian factor.** For the central $\mathrm{U}(1)$ the coefficient is the cubic charge sum. The framework's own central phase acts as a **scalar** on the algebra: multiplication by $\exp(i\theta_{\mathrm{cen}})$ multiplies every coefficient of a state by the same factor, so a state and its partner of the opposite value carry the *same* charge $ϙ$. The two contributions to the cubic sum are therefore $+ϙ^3$ and $-ϙ^3$, the sign being the left-minus-right rule and not a difference of charges,
 
 Here $\theta_{\mathrm{cen}}$ is the central phase: it is the argument of a unit complex number, so it is real.
 
@@ -246,7 +246,7 @@ The doublet sum carries the triplet multiplicity of each doublet and the sum ove
 
 **The spectrum.** One generation, with hypercharge $Y=ϙ-T_3$:
 
-| field | $SU(3)_c$ | $SU(2)_L$ | $Y$ | chirality |
+| field | $SU(3)_c$ | $SU(2)_L$ | $Y$ | value |
 |---|---|---|---|---|
 | $Q_L=(u_L,d_L)$ | $3$ | $2$ | $1/6$ | L |
 | $u_R$ | $3$ | $1$ | $2/3$ | R |
@@ -314,7 +314,7 @@ $$
 \mathrm{ind}(D)=n_R-n_L ,
 $$
 
-where $D$ is the massless Dirac operator of the pair above, the representative of $\tilde\nabla_\Phi$ on the state, taken on the Euclidean continuation so that the index is defined on a compact manifold, and $n_R$ and $n_L$ are the numbers of right- and left-handed zero modes of $D$ in the background. The general statement is the Atiyah–Singer theorem, and the zero-mode count and the index theorem belong to the corpus's general connection apparatus rather than to the fermion sector. The two facts the fermion sector uses are immediate consequences and are all that is needed here: the **integrated** anomaly is an integer, which is why the coefficient cannot be renormalised — no continuous parameter interpolates between integers. The integer is the charge normalised with the coupling, $N=\frac{e^2}{32\pi^2}\int d^4r\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, which is what charge quantisation makes integral; the unnormalised Chern–Simons number above is related to it by $N=\frac{e^2}{16\pi^2}N_{\mathrm{CS}}$. The boxed coefficient then reads $\delta Q_5=-2\delta N$, so a unit of topological charge violates the axial charge by **two** units per fermion flavour — the factor two being the two chiralities the index counts as $n_R-n_L$. The divergence identity, the density, and the integer are one statement.
+where $D$ is the massless Dirac operator of the pair above, the representative of $\tilde\nabla_\Phi$ on the state, taken on the Euclidean continuation so that the index is defined on a compact manifold, and $n_R$ and $n_L$ are the numbers of right- and left-handed zero modes of $D$ in the background. The general statement is the Atiyah–Singer theorem, and the zero-mode count and the index theorem belong to the corpus's general connection apparatus rather than to the fermion sector. The two facts the fermion sector uses are immediate consequences and are all that is needed here: the **integrated** anomaly is an integer, which is why the coefficient cannot be renormalised — no continuous parameter interpolates between integers. The integer is the charge normalised with the coupling, $N=\frac{e^2}{32\pi^2}\int d^4r\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, which is what charge quantisation makes integral; the unnormalised Chern–Simons number above is related to it by $N=\frac{e^2}{16\pi^2}N_{\mathrm{CS}}$. The boxed coefficient then reads $\delta Q_5=-2\delta N$, so a unit of topological charge violates the axial charge by **two** units per fermion flavour — the factor two being the two values the index counts as $n_R-n_L$. The divergence identity, the density, and the integer are one statement.
 
 **The consistency of the picture.** The three interpretations of the anomaly — the triangle diagram with its trace, the Chern–Simons divergence with its boundary charge, and the index of the Dirac operator — are three faces of one object. The triangle gives the coefficient; the total-derivative form gives its topological character; the index gives its integrality. In the framework the coefficient is the standard spinor trace weighted by the basis operator, the density is a field invariant ($I_2$), and the integral is a winding number of the material-sector connection. The article has stated the weight and the density and referred the integral to the general apparatus.
 
@@ -348,7 +348,7 @@ $$
 \mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0 ,
 $$
 
-the identity that keeps the chirality-weighted trace free of an identity term, so that the anomaly is a total derivative rather than a shift of the vacuum energy.
+the identity that keeps the grading-weighted trace free of an identity term, so that the anomaly is a total derivative rather than a shift of the vacuum energy.
 
 **The object that is not involved.** The framework's state pairing, $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, is the pairing of the Hermitian sector $\mathbb{B}_{\Psi}$: it is the scalar part of a product, doubled by the dimension of the $2\times2$ image. It is **not** the object that computes an anomaly. The anomaly reads two matrices, the $4\times4$ array of the algebra's regular representation and the array of the symmetry representation; neither is the scalar-part pairing, and substituting one for the other would be a category error. The pairing of $\mathbb{B}_{\Psi}$ is used in the companion articles for expectation values of observables. The distinction is stated here because older places in the series call both "the trace".
 
@@ -357,7 +357,7 @@ the identity that keeps the chirality-weighted trace free of an identity term, s
 | Item | Status |
 |---|---|
 | The $\epsilon_{\imath\jmath\rho\sigma}$ of the anomaly | **Transcribed** from the standard spinor trace; written out under its gamma names in the legacy section, not re-derived |
-| The anomaly's chiral weight as an element of the algebra: $\mathsf{V}_{\mathrm{vol}}$, the basis operator the mass applies and $i$ times the fifth basis operator, with $\mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0$ | **Supplied** by the corpus's own display (*Special Element Conventions*, §*The Chirality Convention*); chirality is not an extra ingredient, and the vanishing trace is what makes the anomaly a total derivative |
+| The anomaly's chiral weight as an element of the algebra: $\mathsf{V}_{\mathrm{vol}}$, the basis operator the mass applies and $i$ times the fifth basis operator, with $\mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0$ | **Supplied** by the corpus's own display (*Special Element Conventions*, §*The Value Convention*); chirality is not an extra ingredient, and the vanishing trace is what makes the anomaly a total derivative |
 | The axial anomaly density as a multiple of the framework's invariant $I_2=\vec E\cdot\vec B$ | **Supplied** (with the instanton article's normalization); the coefficient is standard, the density being $-\frac{e^2}{2\pi^2}I_2$ |
 | The exactness of the anomaly coefficient (Adler–Bardeen) | **Transcribed**; the index-theoretic reason belongs to the general connection apparatus |
 | The Standard Model's cancellation conditions and their verification | **Transcribed** and recomputed exactly |
@@ -376,7 +376,7 @@ $$
 
 where the two imaginary units of the mass term have been reduced by $i(-i)=+1$. The contraction in it evaluates to $+8\,\vec E\cdot\vec B$ all-low, so the anomaly density is $-\frac{e^2}{2\pi^2}\,I_2$, the textbook value, a fixed multiple of the framework's second field invariant $I_2=\vec E\cdot\vec B$: the anomaly's pseudoscalar density is the biquaternion field's own pseudoscalar invariant. The $\epsilon$ tensor of the anomaly is the standard spinor trace and is transcribed, not re-derived. What the framework supplies is the chirality of the algebra as the anomaly's chiral weight, $\mathsf{V}_{\mathrm{vol}}$ being the basis operator the mass applies and $i$ times the fifth basis operator, so that the anomaly's pseudoscalar density is the algebra's own invariant $I_2$.
 
-The anomaly is the triangle coefficient $\mathrm{Tr}_R[T_a\{T_b,T_c\}]$, and its vanishing is a consistency condition on the chiral spectrum. The article verified the Standard Model's four conditions — $\sum Y=0$, $\sum Y^3=0$, $\sum YT_3^2=0$, and the sum over the triplet index — exactly, for one generation, with a left-minus-right sign convention; the cubic sum does not vanish on either chirality alone — the raw sums are $-2/9$ for the left-handed content and $-2/9$ for the right-handed content — so it cancels only when the left-minus-right sign rule is applied.
+The anomaly is the triangle coefficient $\mathrm{Tr}_R[T_a\{T_b,T_c\}]$, and its vanishing is a consistency condition on the chiral spectrum. The article verified the Standard Model's four conditions — $\sum Y=0$, $\sum Y^3=0$, $\sum YT_3^2=0$, and the sum over the triplet index — exactly, for one generation, with a left-minus-right sign convention; the cubic sum does not vanish on either value alone — the raw sums are $-2/9$ for the left-handed content and $-2/9$ for the right-handed content — so it cancels only when the left-minus-right sign rule is applied.
 
 The framework's **own** structure is anomaly-free identically: the central $\mathrm{U}(1)$ is vector-like, so its cubic charge sum vanishes, and $\mathrm{SU}(2)\subset\mathbb{B}_{\Phi}$ has no cubic Casimir, so its triangle coefficient vanishes for every representation. A anomaly is therefore a failure mode the framework does not have — for the structural reason that the framework is not chiral where it fixing conditions. The Standard Model's chiral spectrum, on which cancellation is nontrivial, is an input the framework hosts and constrains but does not select.
 
@@ -390,7 +390,7 @@ The framework's **own** structure is anomaly-free identically: the central $\mat
 | $\tilde\nabla_\Phi$, $\Box_\Phi$ | Gradient and d'Alembertian in the material reading; the symbols are the conventions' (*Algebra and Element Conventions*, *Operator and Calculus Conventions*) |
 | $L_{a}R_{b}$ | The two-sided basis operator, named only where the operator itself is the subject (*Operator Family Conventions*) |
 | $Q\mapsto ie_{\imath} Q\vec e_{\mathrm{spt}(\imath)}$ | The frame basis operator of the coordinate $x_{\imath}$ by what it does; the basis operator is *Matrix Representations Conventions* |
-| $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The state and its two values under $\mathsf{V}_{\mathrm{vol}}$; *Special Element Conventions*, §*The Chirality Convention* |
+| $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The state and its two values under $\mathsf{V}_{\mathrm{vol}}$; *Special Element Conventions*, §*The Value Convention* |
 | $\mathsf{V}_{\mathrm{vol}}:\ Q\mapsto-iQ\vec e_z$ | The basis operator; $i$ times the fifth basis operator |
 | $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}$ | Dirac adjoint; a pairing of two states, not an action |
 | $\mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0$ | The chirality-weighted trace of the identity vanishes |

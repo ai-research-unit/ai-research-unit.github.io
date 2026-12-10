@@ -418,7 +418,7 @@ and the interpolation of the two imaginary eigenvalues returns $\frac12(e_t\mp i
 
 The spectral decomposition is the one operation of this entry that leaves the sector and re-enters it. The element is material, the projectors are informational, the eigenvalues are imaginary scalars, and the reconstruction is a sum of informational elements with imaginary coefficients whose result is material. That is the algebra's version of the statement that a mode decomposition is a change of description and not a change of object.
 
-The eigenprojectors are also the idempotents of the Peirce decomposition of the momentum. The pair $\{\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\}$ is a complete set of orthogonal idempotents, so it defines a Peirce decomposition of the algebra relative to the momentum, with $\tilde P_{\Phi}$ acting as $\eta_{+}$ on the first Peirce space and $\eta_{-}$ on the second. The statement and its proofs are *The Biquaternion Eigenvalue Decomposition*; the entry uses only the pair and the two eigenvalues.
+The eigenprojectors are also the idempotents of the decomposition of the momentum. The pair $\{\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\}$ is a complete set of orthogonal idempotents, so it defines a decomposition of the algebra relative to the momentum, with $\tilde P_{\Phi}$ acting as $\eta_{+}$ on the first space and $\eta_{-}$ on the second. The statement and its proofs are *The Biquaternion Eigenvalue Decomposition*; the entry uses only the pair and the two eigenvalues.
 
 ## The Seven Four-Vectors
 

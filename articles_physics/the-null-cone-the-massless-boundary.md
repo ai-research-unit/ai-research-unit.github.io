@@ -98,7 +98,7 @@ $$
 \{\tilde X\in\mathbb{CP}^{3}:N(\tilde X)=0\}\cong\mathbb{CP}^{1}\times\mathbb{CP}^{1},
 $$
 
-the Klein quadric. The two factors are the two spinor chiralities, and the isomorphism is the statement that a complex null direction is a pair of projective spinors, one of each chirality.
+the Klein quadric. The two factors are the two spinor values, and the isomorphism is the statement that a complex null direction is a pair of projective spinors, one of each value.
 
 That is the same two-factor structure that *The Two Commuting Complex Triples* finds in the algebra and that *The Self-Dual and Anti-Self-Dual Split* finds in the field strength. It is worth naming once: the complex null cone's projectivisation is a product, and the product's two factors are the self-dual and anti-self-dual halves.
 
@@ -156,7 +156,7 @@ The mass shell's two Casimirs, $N=-m^{2}$ and the Pauli–Lubanski scalar, are i
 
 ### The Two Halves Separate
 
-The massless limit is where the two chiral halves of the fermion carrier stop talking to each other. On the cone the Pauli–Lubanski vector is proportional to the momentum, $W_{\imath}=hP_{\imath}$, so the helicity is Lorentz invariant; and because the two chiral projectors both reduce to the helicity projectors, chirality and helicity coincide. A mass term is the only term in the Dirac equation that couples the two halves, so at $m=0$ the pair $(\tfrac12,0)\oplus(0,\tfrac12)$ degenerates into two independent carriers, one per helicity.
+The massless limit is where the two values of the fermion carrier stop talking to each other. On the cone the Pauli–Lubanski vector is proportional to the momentum, $W_{\imath}=hP_{\imath}$, so the helicity is Lorentz invariant; and because the two chiral projectors both reduce to the helicity projectors, chirality and helicity coincide. A mass term is the only term in the Dirac equation that couples the two halves, so at $m=0$ the pair $(\tfrac12,0)\oplus(0,\tfrac12)$ degenerates into two independent carriers, one per helicity.
 
 That is the representation-theoretic content of "the two halves separate", and it is why the massless fermion's two helicities may be described by separate Weyl fields while the massive one may not: the coupling that would have to be removed is exactly the mass. *The Dirac Pair and the Mass Term* proves the corresponding statement for $m\neq0$.
 
@@ -192,7 +192,7 @@ The null cone is the boundary of the mass shell, the sky is its projectivisation
 
 ## Summary
 
-The null cone is the determinant-zero quadric: complex dimension three over $\mathbb{C}$, a two-component light cone in the real slice. Its projectivisation is the Klein quadric $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$, whose factors are the two chiralities; the real sky is the diagonal, a two-sphere. Null directions come from spinors up to phase, and that phase is the sign that the double cover acts on. The mass shell's boundary is the cone, reached at infinite rapidity, and the little group *grows* there from $SU(2)$ to $E(2)$, which is why the massless representations are not the term-by-term limit of the massive ones. The Lorentz group acts on the sky by Möbius transformations, so the sky's conformal group is the projective biquaternion group, and the four-dimensional conformal group is larger and not contained in the algebra's group.
+The null cone is the determinant-zero quadric: complex dimension three over $\mathbb{C}$, a two-component light cone in the real slice. Its projectivisation is the Klein quadric $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$, whose factors are the two values; the real sky is the diagonal, a two-sphere. Null directions come from spinors up to phase, and that phase is the sign that the double cover acts on. The mass shell's boundary is the cone, reached at infinite rapidity, and the little group *grows* there from $SU(2)$ to $E(2)$, which is why the massless representations are not the term-by-term limit of the massive ones. The Lorentz group acts on the sky by Möbius transformations, so the sky's conformal group is the projective biquaternion group, and the four-dimensional conformal group is larger and not contained in the algebra's group.
 
 ## Summary of Notation
 

@@ -588,7 +588,7 @@ so the algebra acts on each Peirce component by the same $2\times2$ matrix, and 
 
 **The zero block is the point.** Every entry linking an index in $\{1,2\}$ to one in $\{3,4\}$ vanishes for every element. The Peirce frame does not block an arbitrary operator; it blocks the left copy $\mathbb{B}_L$, and the vanishing is the statement that left multiplication preserves the two Peirce components.
 
-### The Sixteen Basis Operators in the Peirce Frame
+### The Sixteen Basis Operators in the Idempotent Frame
 **The sixteen basis operators, entry by entry.** The basis operators multiply left multipliers with left multipliers and right with right,
 $$
 L_{\mathrm{pau},e_{\imath}}R_{\mathrm{pau},e_{\jmath}}\,L_{\mathrm{pau},e_\rho}R_{\mathrm{pau},e_\sigma}
@@ -1059,6 +1059,8 @@ $$
 so the axis-free display is the conjugated block. The $2\times2$ image $\mathsf{M}_2(\tilde Q)$ is untouched by $C_{\Pi}$: a change of frame conjugates the $4\times4$ displays and leaves the $2\times2$ display alone.
 
 **The determinant squares, the trace doubles.** From the block form, $\det L(\tilde Q)=\det\mathsf{M}_2(\tilde Q)^2=\langle\tilde Q\rangle_{\natural}^2$ and $\operatorname{tr}L(\tilde Q)=2\operatorname{Tr}\mathsf{M}_2(\tilde Q)=4Q_t$, in either frame. The two invariants of the operator are the invariants of the element, counted twice.
+
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ## Summary
 

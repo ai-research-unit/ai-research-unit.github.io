@@ -81,8 +81,7 @@ The neighbouring objects are the other categories, and the table is the comparis
 
 **The display.** Seven corners on six coordinates. The six are the display's own coordinates, counted in its
 approximation note; the seventh is the composite of the non-relativistic corner with the acceleration of a charged
-carrier. The composite prints $(Z\alpha)^{2}$, the number [the corner-with-no-number
-article](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html)
+carrier. The composite prints $(Z\alpha)^{2}$, the number [The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html)
 compares with $v^{2}/4$.
 
 **Electrodynamics.** Five on four. The composite is the same Thomas structure, with the acceleration supplied by the
@@ -214,7 +213,7 @@ category uses to justify its extra corner.
 
 - [Why There Is No Thomas Half: A Composite Corner Needs an Acceleration](../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html). The composite's vanishing.
 - [The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves](../articles_physics/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves.html). The action corner.
-- [The Corner With No Theory-Side Number: $v^{2}/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The speed corner.
+- [The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The speed corner.
 - [Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html). The length corner.
 - [The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$](../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html). The multiplicity corner.
-- [The Exact Corners: Every Model Has Force-Free, Massless and the Closure That Adds No Row](../articles_physics/the-exact-corners-every-model-has-force-free-massless-and-the-closure-that-adds-no-row.html). The other corner-counting article of the corpus.
+- [The Exact Corners Every Model Has: Force-Free, Massless and the Closure That Adds No Row](../articles_physics/the-exact-corners-every-model-has-force-free-massless-and-the-closure-that-adds-no-row.html). The other corner-counting article of the corpus.

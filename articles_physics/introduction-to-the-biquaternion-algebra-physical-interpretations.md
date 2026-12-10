@@ -78,7 +78,7 @@ Twenty-three subsections in four parts. The middle column gives the mathematics 
 | --- | --- | --- |
 | I.1 | The Algebra of Biquaternions, $8$ | The Algebraic Vocabulary: Element, Conjugations, Six Subspaces and Two Ledgers |
 | I.2 | Matrix Representations, $4$ | The AXF Matrices: Axis-Free, Integer Entries; *The Pauli Pair and the Gamma Frame: Which Statements Survive Conjugation*, a companion |
-| I.3 | The Idempotents, the Ideals and the Peirce Decomposition, $7$ | Idempotents, Ideals and Observables |
+| I.3 | The Idempotents, the Ideals and the Decomposition, $7$ | Idempotents, Ideals and Observables |
 | I.4 | The Modules, $5$ | The Modules: What the Algebra Acts On |
 | I.5 | The Spectral Theory, $6$ | The Spectrum and the Two Modes |
 | I.6 | The Four General Products, $3$ | The Four Products: Composition, Probability, Causality and the Indefinite Form |
@@ -90,7 +90,7 @@ Twenty-three subsections in four parts. The middle column gives the mathematics 
 | I.12 | Remarkable Subspaces and the Forms, $2$ | The Two Sectors: The Hermitian Split and the Four Bridges; Four-Vectors and the Interval; States, Observables and the Born Weight; *The Fubini–Study Geometry and the Biquaternion Norm*, a companion |
 | I.13 | Operators, $29$ | The Operators of the Algebra; *Biquaternion Physical Interpretation of Operator Chirality*, a companion |
 
-I.2 is two entries, I.10 is five and I.12 is four. The two entries of I.2 split the section by display and not by size: the axis-free entry reads the frame that chooses no direction, and the companion reads the Peirce frame, the compression at size two and the gamma set, with the readings numbered continuously from I.2.a to I.2.q across the pair.  The partition entry states the three-level theorem — the partition of the algebra, the characterisation of each stratum by a geometric condition on an element, and the sectors as the strata particularised to the material closure — and then one entry to each regime. I.12 states the two sectors as two geometries, then the four-vector with its interval and its Lorentz action, then the state space with its observables and its Born weight, and the Fubini–Study entry alongside it reads the metric that the state space carries.
+I.2 is two entries, I.10 is five and I.12 is four. The two entries of I.2 split the section by display and not by size: the axis-free entry reads the frame that chooses no direction, and the companion reads the idempotent frame, the compression at size two and the gamma set, with the readings numbered continuously from I.2.a to I.2.q across the pair.  The partition entry states the three-level theorem — the partition of the algebra, the characterisation of each stratum by a geometric condition on an element, and the sectors as the strata particularised to the material closure — and then one entry to each regime. I.12 states the two sectors as two geometries, then the four-vector with its interval and its Lorentz action, then the state space with its observables and its Born weight, and the Fubini–Study entry alongside it reads the metric that the state space carries.
 
 One of the four regime entries is filed elsewhere in the menu. *The Rest Frame and the Exceptional Point* carries I.10.y to I.10.ah and is listed with the relativity articles, because its subject is a frame and a change of frame. It belongs to I.10 all the same, and the entry that precedes it, *Mass in Motion*, hands over to it by label.
 
@@ -150,7 +150,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [$M_4(\mathbb{C})$ Pauli Representation](../articles_maths/m4c-pauli-representation.html)
 - [$M_2(\mathbb{C})$ Pauli Representation](../articles_maths/m2c-pauli-representation.html)
 
-#### The Idempotents, the Ideals and the Peirce Decomposition
+#### The Idempotents, the Ideals and the Decomposition
 
 - [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html)
 - [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html)

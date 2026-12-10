@@ -75,7 +75,7 @@ The $-i$ and the weight are not decoration. They are [the Dirac operator](index-
 
 The eight are $\mathbf4\oplus\bar{\mathbf4}$, and the covariant derivative is block-diagonal on that split. The quartet half carries $t_{a}$ and the conjugate half carries $-t_{a}^{T}$; **the minus is not a convention** — a $\bar{\mathbf4}$ transforms with the transpose-inverse, and a vertex that forgot it would give the $\mathrm{SU}(4)^{3}$ index $+4$ instead of $0$. The algebra acts on the quartet index and on nothing else, and that is the one structural statement the row makes.
 
-What the row does not carry. No mass, no chirality projection, no second structure of any kind. A mass is $m\bar\xi\xi$, it is invariant because the content is vector-like, and it is row $12$ with a zero coefficient — [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) prices the decline. A kinetic term is not allowed to supply what a mass supplies, and a reader who expects the free parts to fix the fermion masses will find them in the Yukawa block instead, one scale later.
+What the row does not carry. No mass, no value projection, no second structure of any kind. A mass is $m\bar\xi\xi$, it is invariant because the content is vector-like, and it is row $12$ with a zero coefficient — [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) prices the decline. A kinetic term is not allowed to supply what a mass supplies, and a reader who expects the free parts to fix the fermion masses will find them in the Yukawa block instead, one scale later.
 
 ## Row 3: The Scalar, and the Half the Trace Supplies
 

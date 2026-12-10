@@ -380,6 +380,8 @@ The right-hand side is the divergence of a vector field and integrates to a boun
 
 **The fifth trap: the arrow can be dropped when it is obvious.** It cannot, because the plain product is the operator that differentiates the other factor. The corpus keeps a second name, $\nabla^{R}$, for the case where the position alone is ambiguous, and using it consistently is cheaper than deciding case by case whether the reader will guess the same side.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 **An element generates two operators.** $L_a$ and $R_b$ act from the two sides and the side is position. The gradient is an element with derivative coefficients, so it generates both readings, and the two are told apart by the long arrow or by the name $\nabla^{R}$.

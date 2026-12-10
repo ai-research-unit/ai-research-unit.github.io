@@ -45,7 +45,7 @@ is a total derivative and contributes nothing to any perturbative amplitude; it 
 
 Why the choice of representative and ghost terms are not optional. The quadratic kernel of the connection alone is not invertible, because the orbit is a flat direction of $-\frac14\sum GG$; the choice of representative term lifts it, and the ghost term restores the local invariance that the fixing broke. That mechanism is the subject of [Fixing the Representative in the Electroweak Theory](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html), and its structure in QCD is identical with one difference that matters: the ghost of QCD is in the adjoint, so it carries a index and couples through $f_{abc}$ rather than through a generator matrix.
 
-**The mass term is allowed here and forbidden there.** A term $m\barΞ_{\mathrm{wfn}}Ξ_{\mathrm{wfn}}$ is invariant under $SU(3)$, so QCD admits quark masses; the same term is forbidden in the electroweak theory because the two chiralities carry different $SU(2)$ representations. The quark mass in the display above is therefore a genuine parameter of the strong sector, generated elsewhere — by the Yukawa sector — and carried here as an input.
+**The mass term is allowed here and forbidden there.** A term $m\barΞ_{\mathrm{wfn}}Ξ_{\mathrm{wfn}}$ is invariant under $SU(3)$, so QCD admits quark masses; the same term is forbidden in the electroweak theory because the two values carry different $SU(2)$ representations. The quark mass in the display above is therefore a genuine parameter of the strong sector, generated elsewhere — by the Yukawa sector — and carried here as an input.
 
 ### Why Three Lines
 

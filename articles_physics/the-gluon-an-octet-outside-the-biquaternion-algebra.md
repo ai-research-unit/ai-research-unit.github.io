@@ -244,6 +244,8 @@ The interpretation of the strong-sector results is not this article's. Confineme
 
 **Not supplied.** The strong group, the octet, the triplet, the symmetric invariant, the group factors, the running of the strong coupling and the confinement dynamics. The framework reaches the electroweak factor of the Standard Model symmetry group and not the group factor. As everywhere in the series, no empirical content is added.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The gluon is the massless spin-one connection of $SU(3)$, eightfold degenerate in the adjoint representation, with the action

@@ -17,7 +17,7 @@ The first claim is that invertibility and spectral separation are independent. A
 
 The second claim is that this stratum has two faces and the predicates cannot see the difference. The scalar line $\tilde Q=Q_te_t$ is semisimple: the eigenvalue is repeated and the element is diagonalisable. The Jordan part $\tilde Q=Q_te_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$ is defective: the eigenvalue is repeated and the element is a single Jordan block. Both satisfy $N\neq0$ and $B^{2}=0$. The split is by the minimal polynomial, and it is the one place in the arrangement where a sector's own interior matters more than its boundary.
 
-The third claim is that the scalar line is exactly the centre of the algebra. The semisimple face of the stratum is the centre minus the origin, and not a slice chosen inside it. The consequence is sharp: on the scalar line left multiplication is a scalar operator with a four-dimensional eigenspace, so no basis is preferred, and the frame is not a function of the element.
+The third claim is that the scalar line is exactly the centre of the algebra. The semisimple face of the stratum is the centre minus the origin, and not a slice chosen inside it. The consequence is sharp: on the scalar line left multiplication is a scalar operator with a four-dimensional eigenspace, so no basis is preferred, and the frame is not a function of the element. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 The fourth claim is that the Jordan part is the exceptional point, and that its three symptoms are three theorems. The eigenvalues have coalesced, the eigenbasis has gone, and what survives in its place is a flag. The inverse has a double pole, the exponential is truncated to a term linear in the parameter, and the defect is a direction rather than a magnitude.
 
@@ -33,18 +33,18 @@ Nothing below is a model of a particle. The stratum is cut on the algebra by two
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the definition, the five descriptions, the geometry, the two regimes, the centraliser, the Peirce data, the multiplication and inversion, the relation to the two cones | [The N-Regular, Spectrally Degenerate Sector](../articles_maths/the-n-regular-spectrally-degenerate-sector.html) |
+| the definition, the five descriptions, the geometry, the two regimes, the centraliser, the corner data, the multiplication and inversion, the relation to the two cones | [The N-Regular, Spectrally Degenerate Sector](../articles_maths/the-n-regular-spectrally-degenerate-sector.html) |
 | the Jordan basis, the canonical flag and the equation of the sector | [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html) |
 | the characteristic polynomial, the repeated eigenvalue and the discriminant | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the two predicates, the independence of the cones and the chain of invariants | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
-| the Peirce corners, the corner rule and the off-diagonal nilpotents | [The Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
+| the corners, the corner rule and the off-diagonal nilpotents | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
 | the modulus, the unit factor and the polar word on the whole N-regular part | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
 | the multiplicative norm, the group of invertibles and the null cone | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
 | the rank of left and right multiplication, the annihilators and the two-sided operator | [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html) |
 | the exponential and the logarithm in the degenerate regimes | [Biquaternion Elementary Functions](../articles_maths/biquaternion-elementary-functions.html) |
 | the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow | [Relations between the Biquaternion Exponential and the Fourier Kernel](../articles_maths/relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html) |
 
-The first row owns everything structural. This entry does not reprove the sector theorems: it states them, verifies the witnesses numerically, and reads them. The remaining rows supply the four things the entry uses and does not build — the Jordan basis and its flag, the Peirce corners, the polar word, and the exponential with its Hermitian norm.
+The first row owns everything structural. This entry does not reprove the sector theorems: it states them, verifies the witnesses numerically, and reads them. The remaining rows supply the four things the entry uses and does not build — the Jordan basis and its flag, the corners, the polar word, and the exponential with its Hermitian norm.
 
 ## The Results in Brief
 
@@ -100,7 +100,7 @@ $$
 
 The identification is two-sided. Every non-zero central element has $B^{2}=0$ and $N=Q_t^{2}\neq0$, so every one of them is in the stratum; and every element of the scalar line is central. The Jordan part is disjoint from the centre because $\vec\Pi_{\mathrm{nil}}\neq0$ is not central. So the stratum's two faces separate along the carrier, and the carrier holds the semisimple face and none of the defective one.
 
-Left multiplication on the centre is a scalar operator. For $\tilde Q=Q_te_t$ the operator $L_{\tilde Q}$ is $Q_t$ times the identity on a four-dimensional space, so its eigenspace is the whole algebra. In any Peirce basis the matrix is $Q_tI$, so $L_{\tilde Q}-Q_tI$ has rank zero and its kernel is the whole algebra.
+Left multiplication on the centre is a scalar operator. For $\tilde Q=Q_te_t$ the operator $L_{\tilde Q}$ is $Q_t$ times the identity on a four-dimensional space, so its eigenspace is the whole algebra. In any idempotent basis the matrix is $Q_tI$, so $L_{\tilde Q}-Q_tI$ has rank zero and its kernel is the whole algebra.
 
 ### The Centraliser Is the Dual Numbers
 
@@ -115,9 +115,9 @@ The plane contains two idempotents and no more. From $a^{2}=a$ and $2ab=b$ one g
 
 Over 120 parallel tests the commutator vanished and over 60 non-parallel tests it did not, the vector part of the test element being drawn at random.
 
-### The Peirce Form Is One Block
+### The Corner Form Is One Block
 
-A chosen idempotent gives a Peirce form and a block.
+A chosen idempotent gives a diagonal form and a block.
 
 $$
 e\tilde Qe=Q_te,\qquad
@@ -126,7 +126,7 @@ f\tilde Qe=0,\qquad
 f\tilde Qf=Q_tf,\qquad f=e_t-e,
 $$
 
-so in the Peirce coordinates of the pair the element is
+so in the corner coordinates of the pair the element is
 
 $$
 \mathsf M^{Q}=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
@@ -134,7 +134,7 @@ $$
 
 The $1$ is a normalisation, not an eigenvalue. It is the coefficient of $\vec\Pi_{\mathrm{nil}}$ in the sum $\tilde Q=Q_te+1\cdot\vec\Pi_{\mathrm{nil}}+0\cdot\vec X+Q_tf$, and it can be changed by rescaling the corner generator while the element stays fixed.
 
-The form is invariant and the fixing condition is real. The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$; the four products above are. Over forty random conjugations by invertibles of norm one, the transported Peirce form closed to $5.1\times10^{-14}$.
+The form is invariant and the fixing condition is real. The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$; the four products above are. Over forty random conjugations by invertibles of norm one, the transported diagonal form closed to $5.1\times10^{-14}$.
 
 ### The Powers, the Inverse and the Flow
 
@@ -252,8 +252,8 @@ The two faces are separated by the minimal polynomial and by nothing else.
 | minimal polynomial | $X-Q_t$ | $(X-Q_t)^{2}$ |
 | diagonalisable | yes | no |
 | idempotents in the centraliser | all of them | $0$ and $e_t$ only |
-| Peirce matrix | $Q_tI$ | $J_2(Q_t)$ |
-| what survives instead | every Peirce pair | one flag |
+| diagonal matrix | $Q_tI$ | $J_2(Q_t)$ |
+| what survives instead | every idempotent pair | one flag |
 | dimension | $1$ complex | $3$ complex, open dense |
 
 The pair of numbers $(N\neq0,\,B^{2}=0)$ is the same in both columns. The chain of invariants runs from the element to its spectrum and stops: the predicates see the eigenvalue and not the multiplicity of the minimal polynomial. This is the sharpest sense in which the partition entry's four names are coarse: the fourth name in the table is not one behaviour but two.
@@ -313,11 +313,11 @@ $$
 \tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2}=0,
 $$
 
-and the pair is not determined by $\tilde Q$. The canonical Peirce decomposition attached to the element has one term, $\tilde Q=Q_te_t$; every two-term refinement is a choice.
+and the pair is not determined by $\tilde Q$. The canonical corner decomposition attached to the element has one term, $\tilde Q=Q_te_t$; every two-term refinement is a choice.
 
 This is the sharpest warning in the arrangement. On the open stratum the two-term writing is unique; on the massless stratum it is unique with one coefficient zero. Here it exists, it is not unique, and both coefficients are the same number. The non-uniqueness is not a defect of the construction: it is what a repeated coefficient means.
 
-A random idempotent $e$, its complement $f=e_t-e$, and the sum $Q_t(e+f)=Q_te_t$ agree to machine precision; the Peirce matrix of $L_{\tilde Q}$ in the basis $(e,\vec X,\vec Y,f)$ is $Q_tI$ with zero remainder, and the rank of $L_{\tilde Q}-Q_tI$ is zero.
+A random idempotent $e$, its complement $f=e_t-e$, and the sum $Q_t(e+f)=Q_te_t$ agree to machine precision; the diagonal matrix of $L_{\tilde Q}$ in the basis $(e,\vec X,\vec Y,f)$ is $Q_tI$ with zero remainder, and the rank of $L_{\tilde Q}-Q_tI$ is zero.
 
 ### The Operator Is a Scalar
 
@@ -393,13 +393,13 @@ $$
 
 so $X$ commutes with $\tilde Q$ exactly when $\vec x$ is a multiple of $\vec\Pi_{\mathrm{nil}}$. The centraliser is two-dimensional over $\mathbb{C}$ instead of four.
 
-A dual-number algebra has two idempotents. Solving $a^{2}=a$ and $2ab=b$ gives $(0,0)$ and $(1,0)$: the zero and the unit. There is no non-trivial idempotent in the centraliser, so there is no non-trivial Peirce decomposition attached to the element, and there is no spectral decomposition. This is the failure, stated exactly: the decomposition needs two idempotents that commute with the element, and the supply is exhausted by $0$ and $e_t$.
+A dual-number algebra has two idempotents. Solving $a^{2}=a$ and $2ab=b$ gives $(0,0)$ and $(1,0)$: the zero and the unit. There is no non-trivial idempotent in the centraliser, so there is no non-trivial corner decomposition attached to the element, and there is no spectral decomposition. This is the failure, stated exactly: the decomposition needs two idempotents that commute with the element, and the supply is exhausted by $0$ and $e_t$.
 
 The nilpotent is carried by the vector part, and the vector part is what the stratum constrains. $\vec\Pi_{\mathrm{nil}}$ is a pure vector with $\vec\Pi_{\mathrm{nil}}^{2}=0$, so it is a nilpotent of index two; its direction is a point of the punctured isotropic cone, which is the second factor of the parameter space in §*Five Descriptions of One Condition*.
 
-### The Peirce Form and the Block
+### The Corner Form and the Block
 
-A Peirce decomposition still exists; it is only not attached to the element.
+A corner decomposition still exists; it is only not attached to the element.
 
 $$
 e\tilde Qe=Q_te,\qquad
@@ -439,7 +439,7 @@ $$
 
 with $\vec\Pi_{\mathrm{nil}}$ spanning the line and the kernel a plane. The line is invariant under the flow, the plane is invariant, and there is no canonical complement of the line inside the plane.
 
-The flag is the invariant and the splitting of the flag is a choice. A Peirce pair $(e,f)$ chooses a complement of the line, and a change of pair changes the complement; the flag itself does not depend on the choice. This is the exact replacement for the eigenbasis: one nested pair of subspaces instead of four independent eigenvectors.
+The flag is the invariant and the splitting of the flag is a choice. A idempotent pair $(e,f)$ chooses a complement of the line, and a change of pair changes the complement; the flag itself does not depend on the choice. This is the exact replacement for the eigenbasis: one nested pair of subspaces instead of four independent eigenvectors.
 
 The reading is that a defective element retains a nested structure and loses an unordered one. An eigenbasis is a set; a flag is a chain. A set can be permuted and a chain cannot, and the loss of the permutation is the loss of the second eigenvalue.
 
@@ -722,7 +722,7 @@ What fails is the spectral word.
 | modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ | exists | exists | does not exist |
 | two-term spectral writing | unique | one term, non-unique refinement; none on the Jordan part | unique, with a zero coefficient |
 | eigenbasis | exists | does not exist | exists |
-| canonical Peirce decomposition attached to $\tilde Q$ | exists | does not exist off the scalar line | exists |
+| canonical corner decomposition attached to $\tilde Q$ | exists | does not exist off the scalar line | exists |
 
 **The two mixed strata are the two ways for a description to fail, and they fail in opposite descriptions.** The massless stratum has the eigenbasis and not the modulus; this stratum has the modulus and not the eigenbasis. Neither failure is a subset of the other, which is the independence of the two predicates at the level of the descriptions rather than at the level of the element.
 
@@ -782,7 +782,7 @@ The boundary. The statement is about the element. A module can carry a two-dimen
 
 Read: $\vec\Pi_{\mathrm{nil}}^{2}=0$, $\vec\Pi_{\mathrm{nil}}\neq0$, and the eigenspaces $\ker L_{\vec\Pi_{\mathrm{nil}}}$ of dimension two with a one-dimensional intersection.
 
-The minimal polynomial is a square; the centraliser is the dual numbers; the two eigenspaces of the one-sided actions have dimension two each and intersect in one line; the Peirce matrix is a single block.
+The minimal polynomial is a square; the centraliser is the dual numbers; the two eigenspaces of the one-sided actions have dimension two each and intersect in one line; the diagonal matrix is a single block.
 
 The operational mark is the splitting law.
 
@@ -883,8 +883,8 @@ The numerical checks are checks of identities, not of the reading. Every identit
 - Its elements are exactly the invertibles with a repeated eigenvalue $Q_t$, and on the cone $N=Q_t^{2}$, $\Delta_\Phi=-4B^{2}$.
 - The stratum splits into the semisimple scalar line $\Sigma_{\mathrm{s},10}$ and the defective Jordan part $\Sigma_{\mathrm{J},10}$; the split is by the minimal polynomial and is invisible to the two predicates.
 - The scalar line is exactly the centre minus the origin: $L_{\tilde Q}=R_{\tilde Q}=Q_t\mathrm{id}$, the eigenspace is the whole algebra, and every two-term writing is non-unique.
-- On the Jordan part the centraliser is the dual numbers, its only idempotents are $0$ and $e_t$, and no non-trivial Peirce decomposition is attached to the element.
-- A chosen idempotent gives the Peirce block $J_2(Q_t)$; the flag is the invariant and the splitting of the flag is the representative.
+- On the Jordan part the centraliser is the dual numbers, its only idempotents are $0$ and $e_t$, and no non-trivial corner decomposition is attached to the element.
+- A chosen idempotent gives the corner block $J_2(Q_t)$; the flag is the invariant and the splitting of the flag is the representative.
 - The one-sided eigenspaces have dimension two each and their joint eigenspace is the line $\mathbb{C}\vec\Pi_{\mathrm{nil}}$: no joint eigenbasis exists.
 - The powers are $Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}}$, the inverse is $Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$, and the inverse has a double pole in the scalar part.
 - The flow stays in the stratum for every parameter and is $e^{\theta Q_t}(e_t+\theta\vec\Pi_{\mathrm{nil}})$; the Hermitian norm is $\lvert e^{\theta Q_t}\rvert^{2}(1+\lvert\theta\rvert^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2})$.
@@ -914,8 +914,8 @@ The rest frame is a scalar operator, so the frame is not a function of the momen
 | $u=e_t+\vec\Pi_{\mathrm{nil}}$ | the unipotent element, $(u-e_t)^{2}=0$ |
 | $N=Q_t^{2}$ | the norm on the stratum |
 | $\Delta_\Phi=-4B^{2}$ | the discriminant of the characteristic polynomial |
-| $e,f=e_t-e$ | a Peirce pair adapted to the defect |
-| $\mathsf M^{Q}=J_2(Q_t)$ | the Peirce block of the element |
+| $e,f=e_t-e$ | a idempotent pair adapted to the defect |
+| $\mathsf M^{Q}=J_2(Q_t)$ | the corner block of the element |
 | $\mathbb{C}[\tilde Q]\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ | the dual-number centraliser |
 | $\tilde Q^{n}=Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}}$ | the powers |
 | $\tilde Q^{-1}=Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$ | the inverse, with a double pole |

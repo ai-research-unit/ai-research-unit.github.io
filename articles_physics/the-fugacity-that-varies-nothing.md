@@ -25,8 +25,7 @@ free connection gas. The value is a value: not a limit along a trajectory, not a
 is held fixed, because above $M_{\mathrm{VR}}$ no mass is built from a coupling.
 
 **Position.** The approximations shelf of *Biquaternion Universe Primordial Model Force-Free*, in the
-Applications slot. Its companion among the five is [The Corner That Was Made of the
-Coupling](the-corner-that-was-made-of-the-coupling.html): that article takes the length the value deletes, this one
+Applications slot. Its companion among the five is [The Corner That Was Made of the Coupling: No Debye Length and Fourteen Charges Nothing Carries](the-corner-that-was-made-of-the-coupling.html): that article takes the length the value deletes, this one
 takes the variables the value adds, and together they are the corner.
 
 ## What the Value Does to the Charges

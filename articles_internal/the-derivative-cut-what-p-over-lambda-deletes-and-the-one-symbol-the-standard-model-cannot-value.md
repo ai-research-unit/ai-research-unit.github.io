@@ -637,4 +637,4 @@ One measurement would fill the blank, turn R6 into a pass, and change nothing el
 - [Local and Low Energy: The Derivative Cut and the Fermi Theory](Archives/Approximations/local-and-low-energy-the-derivative-cut.html). The one-page statement of this corner, with the arrow and the exact islands.
 - [The Approximations of the Standard Model](approximations-of-the-standard-model.html). The seven corners, of which this is row 5, and the budget in §6.
 - [The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The same corner above $M_{VR}$, where the cut is the display's premise and not a further assumption.
-- [The Adiabatic Corner: What One Wavelength Over One Scale Measures](the-adiabatic-corner-what-one-wavelength-over-one-scale-measures-in-fifteen-worked-examples.html). Row 4, and the same warning about a ratio written in the wrong units.
+- [The Adiabatic Corner: What One Wavelength Over One Scale Measures, in Fifteen Worked Examples](the-adiabatic-corner-what-one-wavelength-over-one-scale-measures-in-fifteen-worked-examples.html). Row 4, and the same warning about a ratio written in the wrong units.

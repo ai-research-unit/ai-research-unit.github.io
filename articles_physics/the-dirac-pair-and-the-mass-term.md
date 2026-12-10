@@ -5,9 +5,9 @@
 
 ## Introduction
 
-A single Weyl spinor is a spin-$\tfrac12$ field of one chirality. It cannot carry a mass, because a mass term pairs the field with a second field and a single spinor has no second field to pair with. The Dirac spinor is that second field added: the direct sum of the two inequivalent spinor representations, of complex dimension four, and the mass is the bilinear that couples the two halves.
+A single Weyl spinor is a spin-$\tfrac12$ field of one value. It cannot carry a mass, because a mass term pairs the field with a second field and a single spinor has no second field to pair with. The Dirac spinor is that second field added: the direct sum of the two inequivalent spinor representations, of complex dimension four, and the mass is the bilinear that couples the two halves.
 
-This article states the two Weyl spinors and their actions, forms the Dirac pair, shows why the mass term couples the halves and why the coupling is a parity-respecting bilinear, fixes the chirality grading and its relation to helicity, and states the Majorana option and the sense in which it is a different pairing.
+This article states the two Weyl spinors and their actions, forms the Dirac pair, shows why the mass term couples the halves and why the coupling is a parity-respecting bilinear, fixes the value grading and its relation to helicity, and states the Majorana option and the sense in which it is a different pairing.
 
 The article assumes *The Two Commuting Complex Triples* and *P, T and the Representation Labels* for the representation labels, *The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group* for the algebra acting on a spinor, and the corpus's field articles for the equations. It does not restate the corpus's conventions for the spinor module, which are fixed in *The Spinor Module in Biquaternionic Form and Its Lorentz Action*; the mass's algebraic shape is settled in *Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form*, and this article defers to it.
 
@@ -25,9 +25,9 @@ both of complex dimension two, and they are **inequivalent**: no change of basis
 
 ### The Two Actions
 
-On the first, the generators act by left multiplication in the corpus's matrix model, $\vec e_{\imath}\mapsto-i\sigma_{\imath}$ for the rotations and $i\vec e_{\imath}\mapsto\sigma_{\imath}$ for the boosts, as *The Spinor Representation of the Lorentz Group in Biquaternionic Form* fixes them; multiplied by $\tfrac{i}{2}$ the same two read $\tfrac12\sigma_{\imath}$ and $\tfrac{i}{2}\sigma_{\imath}$, the normalisation in which the rotation generator is Hermitian and the boost generator carries the $i$. On the second the sign of the boost part is reversed relative to the rotation part. So the two spinors differ by the sign of the boost, which is the statement that they are conjugate representations and not equivalent ones.
+On the first, the generators act by left multiplication in the corpus's matrix model, $\vec e_{\imath}\mapsto-i\sigma_{\imath}$ for the rotations and $i\vec e_{\imath}\mapsto\sigma_{\imath}$ for the boosts, as *The Spinor Representation of the Lorentz Group in Biquaternionic Form* fixes them; multiplied by $\tfrac{i}{2}$ the same two read $\tfrac12\sigma_{\imath}$ and $\tfrac{i}{2}\sigma_{\imath}$, the normalisation in which the rotation generator is Hermitian and the boost generator carries the $i$. On the second the sign of the boost part is reversed relative to the rotation part. So the two spinors differ by the sign of the boost, which is the statement that they are conjugate representations and not equivalent ones. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
-In the algebra, the first is the defining module $V_{1/2}=\mathbb{C}^{2}$ and the second is its conjugate $\overline{V_{1/2}}$. The algebra acts on the first by left multiplication, and the second is reached by complex conjugation. The corpus reserves the bar for complex conjugation and the star for the Hermitian conjugation built from it, and the exchange of the two chiralities on the module is what the corpus calls charge conjugation there; this article keeps the names apart and writes "complex conjugation" when it means the bar.
+In the algebra, the first is the defining module $V_{1/2}=\mathbb{C}^{2}$ and the second is its conjugate $\overline{V_{1/2}}$. The algebra acts on the first by left multiplication, and the second is reached by complex conjugation. The corpus reserves the bar for complex conjugation and the star for the Hermitian conjugation built from it, and the exchange of the two values on the module is what the corpus calls charge conjugation there; this article keeps the names apart and writes "complex conjugation" when it means the bar.
 
 ### Why Two and Not One
 
@@ -35,7 +35,7 @@ A single Weyl spinor is a perfectly good representation. What it is not is a rep
 
 ### The Corpus's Statement
 
-The survey states the point in one sentence: the framework carries a Dirac pair rather than a single Weyl spinor, and the mass term couples the two chiralities. This article is the working out of that sentence.
+The survey states the point in one sentence: the framework carries a Dirac pair rather than a single Weyl spinor, and the mass term couples the two values. This article is the working out of that sentence.
 
 ## The Dirac Spinor as a Pair
 
@@ -47,7 +47,7 @@ $$
 \xi\in(\tfrac12,0),\quad \upsilon_{\mathrm{spr}}\in(0,\tfrac12),
 $$
 
-of complex dimension $2+2=4$. The direct sum is a representation, and it is the smallest representation that contains both chiralities.
+of complex dimension $2+2=4$. The direct sum is a representation, and it is the smallest representation that contains both values.
 
 ### The Algebra's Version
 
@@ -57,7 +57,7 @@ $$
 \mathbb{B}\cong M_2(\mathbb{C})\cong\mathbb{C}^{2}\otimes\mathbb{C}^{2*}\cong\mathbb{C}^{4},
 $$
 
-so the four complex dimensions of the algebra are the four of the Dirac spinor. In that reading $\xi$ is the column index and $\upsilon_{\mathrm{spr}}$ the row index, and the two chiralities are the two tensor factors' transformations. That is why the algebra's regular representation is Dirac and not Weyl.
+so the four complex dimensions of the algebra are the four of the Dirac spinor. In that reading $\xi$ is the column index and $\upsilon_{\mathrm{spr}}$ the row index, and the two values are the two tensor factors' transformations. That is why the algebra's regular representation is Dirac and not Weyl.
 
 ### The Matrix Realisation
 
@@ -97,9 +97,9 @@ says that the norm of a general element is exactly the cross-term between the ha
 
 ### Why Parity Allows It
 
-Parity exchanges the two chiralities, so a bilinear that pairs them is parity-invariant, while a bilinear that paired one with itself would not be. That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, and it is built from one field of each chirality.
+Parity exchanges the two values, so a bilinear that pairs them is parity-invariant, while a bilinear that paired one with itself would not be. That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, and it is built from one field of each chirality.
 
-The converse is the reason a *single* Weyl spinor cannot have a Dirac mass: there is no second chirality in the field content to pair with, and the only available self-pairing is the antilinear one of the Majorana option.
+The converse is the reason a *single* Weyl spinor cannot have a Dirac mass: there is no second value in the field content to pair with, and the only available self-pairing is the antilinear one of the Majorana option.
 
 ### The Coupled Pair
 
@@ -115,7 +115,7 @@ The mass is not a coupling constant in the usual sense but the *coefficient that
 
 It is not a deformation of either half and it is not a fifth component. It is a bilinear in the pair, and its value is empirical: the framework does not derive it, as the corpus's article on the two kinds of mass states plainly.
 
-## Chirality
+## The Value
 
 ### The Projectors
 
@@ -139,7 +139,7 @@ in the convention above. The projectors are the eigenspace projectors of the chi
 
 Chirality is a property of the representation; helicity is the projection of the spin on the momentum. For a **massless** particle they coincide, because the momentum is null and the little group's rotation is the same as the chirality's generator. For a **massive** particle they do not: a boost can overtake the spin, and the helicity flips while the chirality does not.
 
-That is why the two words must not be used interchangeably, and why the block's statement "the mass couples the two chiralities" is stronger than "the mass couples the two helicities".
+That is why the two words must not be used interchangeably, and why the block's statement "the mass couples the two values" is stronger than "the mass couples the two helicities".
 
 ### The Massless Limit
 
@@ -147,7 +147,7 @@ As $m\to0$ the two members of the pair decouple, and each half is separately a g
 
 ### The Particle Content
 
-A Dirac field describes two spin states of a particle and two of its antiparticle, and the mass does not change that count. What the mass changes is the *identity* of the states: a massive particle's spin can be oriented either way about its momentum, while a massless one's cannot be flipped without changing its chirality. So the count of states is the same at every mass and the labels of the states are not.
+A Dirac field describes two spin states of a particle and two of its antiparticle, and the mass does not change that count. What the mass changes is the *identity* of the states: a massive particle's spin can be oriented either way about its momentum, while a massless one's cannot be flipped without changing its value. So the count of states is the same at every mass and the labels of the states are not.
 
 ## The Majorana Option
 
@@ -191,9 +191,9 @@ A Weyl spinor is one chirality; the Dirac spinor is the direct sum of the two in
 |---|---|
 | $\xi\in(\tfrac12,0)$, $\upsilon_{\mathrm{spr}}\in(0,\tfrac12)$ | the two Weyl spinors |
 | $\Xi_{\mathrm{sp}}=(\xi,\upsilon_{\mathrm{spr}})$ | the Dirac pair |
-| $\Xi_{\mathrm{sp}}$ | the chirality grading, $\mathrm{diag}(-1,-1,+1,+1)$ |
+| $\Xi_{\mathrm{sp}}$ | the value grading, $\mathrm{diag}(-1,-1,+1,+1)$ |
 | $P_{\pm}=\tfrac12(1\pm\Xi_{\mathrm{sp}})$ | the chirality projectors |
-| $m$ | the mass, the coefficient that pairs the two chiralities |
+| $m$ | the mass, the coefficient that pairs the two values |
 | $\Xi_{\mathrm{sp},c}$ | the charge conjugate |
 
 ## Further Reading

@@ -50,7 +50,7 @@ $$
 \text{entries per block}=4\times4\times4\times2=128,
 $$
 
-counting the four frame components, the four-by-four generator matrix, and the two chiralities of the Weyl field. Two blocks give a doubled structure, and the doubling is the representation's and not a second vertex.
+counting the four frame components, the four-by-four generator matrix, and the two values of the Weyl field. Two blocks give a doubled structure, and the doubling is the representation's and not a second vertex.
 
 The fifteen generators act on each field and there is no second index to appear. The vertex is $\bar\xi_{\alpha}\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\xi_{\alpha}$, **with $\alpha$ summed and nothing else left over**: the quartet index is the whole carrier, and [the count article](the-scalars-two-indices-and-the-count-sixteen.html) shows that a commutant would need a second label the algebra does not have.
 

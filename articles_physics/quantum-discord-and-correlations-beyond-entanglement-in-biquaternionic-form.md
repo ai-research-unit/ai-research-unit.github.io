@@ -17,17 +17,12 @@ $$
 and the classical mutual information is
 
 $$
-J(A|B) = S(\tilde{Ϛ}_{\Psi,A}) - S\bigl(\tilde{Ϛ}_{\Psi,A|\{\tilde\Pi_{\mathrm{id},k}\}}\bigr),
+J(A|B) = S(\tilde{Ϛ}_{\Psi,A}) - S\bigl(\tilde{Ϛ}_{\Psi,A|k}\bigr),
 $$
 
 where the conditional entropy is that of the post-measurement state of $A$ after a projective measurement on $B$; the **discord** is $D(A|B) = I(A:B)-J(A|B)$, maximized over measurements in the definition of $J$.
 
-The framework's most useful contribution here is a compact parametrization. The states diagonal in the Bell idempotent basis,
-
-$$
-\tilde{Ϛ}_{\Psi,AB} = \sum_\epsilon p_\epsilon\,\tilde\Pi_{\mathrm{id},\epsilon} ,
-\qquad p_\epsilon\geq0, \quad \sum_\epsilon p_\epsilon = 1,
-$$
+The framework's most useful contribution here is a compact parametrization: the states diagonal in the Bell basis, whose four weights are non-negative and sum to one. §*The Bell-diagonal family* writes the family and fixes the four basis elements it is written in.
 
 are exactly the states whose correlation structure is controlled by three real numbers $c_j = 4\,\mathrm{S}(\tilde{Ϛ}_{\Psi,AB}\tilde{H}_{\Psi,j}^{*})$ with $\tilde{H}_{\Psi,j} = -\vec e_j\otimes\vec e_j \in \mathbb{B}_{\Psi}^{\otimes 2}$. These are the readings of the plain form that pair the state with the three tensor-product observables built from the imaginary units. The entanglement, the entropy, the mutual information, and the discord of the whole family are functions of the triple $(c_1,c_2,c_3)$ only. The article computes the discord for this family explicitly and exhibits a separable state with positive discord, verifying every number by recomputation. Logarithms in this article are base two, so entropies are in bits.
 

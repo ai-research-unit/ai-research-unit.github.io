@@ -284,6 +284,8 @@ calculation of the same kind or an input from a category the projection deleted,
 13. The mass. $\gamma_m=3\alpha/(2\pi)=3.48\times10^{-3}$, proportional to $m$.
 14. The running. $\alpha_0/(1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0))$; the electron alone moves $137.036\to134.47$.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 Three one-loop objects, two independent constants. The bubble gives the running and the Uehling potential; the triangle

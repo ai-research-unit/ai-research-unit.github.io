@@ -256,7 +256,7 @@ $$
 \qquad
 \vec D=\epsilon\left(\vec E+\beta\,\mathrm{rot}\,\vec E\right),
 $$
-where $\beta$ is the **chirality measure** of the medium, a real scalar of the dimension of a length, and $\epsilon,\mu,\beta$ are constants. At $\beta=0$ these are the relations of the preceding sections. The magnetoelectric coupling is what makes the reduction below a different problem rather than a relabelling of the same one.
+where $\beta$ is the **chiral parameter** of the medium, a real scalar of the dimension of a length, and $\epsilon,\mu,\beta$ are constants. At $\beta=0$ these are the relations of the preceding sections. The magnetoelectric coupling is what makes the reduction below a different problem rather than a relabelling of the same one.
 
 **A name collision.** Everywhere else in this framework the same word labels the two halves of a Dirac field: the element carries the subscript $L$ or $R$, that label takes those two values and no third, and it is read off the element rather than computed; for that sense see *Chiral Fermions in the Biquaternion Framework*. "Chiral medium" is the older use of the same word for an optically active material. The two senses are unrelated and are distinguished by context alone; the medium sense occurs only in this section and its two companions below. The physical motivation for the medium sense — organic molecules such as DNA at some frequencies, the pupil of the eye, and manufactured chiral materials — is recorded by the authors of the time-harmonic treatment cited below.
 
@@ -1011,7 +1011,7 @@ The equation that the reduction produces has a solution theory of its own, and i
 | $\vec\nu_\Phi,\nu_{\Phi},\omega$ | Wavevector, its modulus and the angular frequency; $2\pi\nu_{\Phi}=\omega/c(\omega)$ is the wave number in the medium |
 | $\nu_{\Phi,\tau}=\nu_{\Phi}/(1-\tau \nu_{\Phi}\beta)$, $\tau=\pm1$ | The two chiral wave numbers, one per circular polarisation |
 | $\vec u_{\imath}=2\pi\vec\nu_\Phi/\lvert2\pi\vec\nu_\Phi\rvert$ | Unit wavevector |
-| $\beta$ | Chirality measure of a Drude–Born–Fedorov medium (a length) |
+| $\beta$ | chiral parameter of a Drude–Born–Fedorov medium (a length) |
 | $D=\vec e_x\,\partial/\partial R_x+\vec e_y\,\partial/\partial R_y+\vec e_z\,\partial/\partial R_z$ | Moisil–Teodoresco operator, $D^2=-\Delta_\Phi$, the spatial part of $\tilde\nabla_\Phi$; used in every section from the chiral one onward |
 | $\mathcal{D}_{\vec{\alpha}}$ | Operator $g\mapsto Dg+g\,\vec{\alpha}$, the coefficient multiplying on the right |
 | $\mathcal{M}=\beta\sqrt{\epsilon\mu}\,\partial/\partial t'\,D+\sqrt{\epsilon\mu}\,\partial/\partial t'-iD$ | Quaternionic operator of the chiral Maxwell system, written in the clock $t'$, where $\sqrt{\epsilon\mu}\,\partial/\partial t'=\partial/\partial r'_t$ |

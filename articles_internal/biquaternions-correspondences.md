@@ -275,7 +275,7 @@ the rotations, of real dimension $3$. The name "the unitary group of the biquate
 | $\mathbb{C}^{+}$ | the complex Jordan algebra | $\operatorname{span}\{e_t,\vec e_y\}$ under $\circ$, with $\vec e_y\circ\vec e_y=-e_t$ | $2$ |
 | $\mathbb{R}\oplus\mathbb{R}$ | the split algebra | $\operatorname{span}\{e_t,i\vec e_x\}$ under $\circ$ | $2$ |
 | $\mathbb{R}[\epsilon]/\epsilon^{2}$ | the dual numbers | $\operatorname{span}\{e_t,\vec e_y+i\vec e_x\}$ under $\circ$ | $2$ |
-| — | the Peirce idempotents | $\tfrac12(e_t\pm i\vec u)$ with $\lvert\vec u\rvert=1$; $P\circ P=P$, $P\circ(1-P)=0$ | $S^{2}$ |
+| — | the idempotents | $\tfrac12(e_t\pm i\vec u)$ with $\lvert\vec u\rvert=1$; $P\circ P=P$, $P\circ(1-P)=0$ | $S^{2}$ |
 
 The Jordan product and the bracket divide the two Hermitian halves between them, and the division is exact. $\mathbb{B}_{\Xi_{\mathrm{nps}}}$ is closed under $\circ$ and not under $\wedge$. $\mathbb{B}_{\Phi}$ is closed under $\wedge$ and not under $\circ$: the Jordan product of two anti-Hermitian elements has a real scalar part. Neither half is a subalgebra of the associative algebra, and each is a subalgebra of exactly one of the two derived structures.
 
@@ -359,7 +359,7 @@ The tables above say where each group and each subspace sits in the algebra. Thi
 | Theory or sector | Symbols in play | What they do there | Biquaternion interpretation |
 |---|---|---|---|
 | **Foundations** — special relativity | $SO^{+}(1,3)$, $SL(2,\mathbb{C})$ | boost and rotate a four-momentum | $\mathrm{Hp}_{\tilde U}$ on $\mathbb{B}_{\Xi_{\mathrm{nps}}}$, with $\tilde U\in\mathbb{B}^{\times}_1$ |
-| — relativistic quantum mechanics, Dirac equation | Dirac gammas, chiral projectors | the first-order wave equation of a four-component spinor | the four $\gamma$'s are the four units $e_t,i\vec e_x,i\vec e_y,i\vec e_z$; the two chiral halves are the two columns of the left-regular copy; a Dirac spinor is a pair of them |
+| — relativistic quantum mechanics, Dirac equation | Dirac gammas, chiral projectors | the first-order wave equation of a four-component spinor | the four $\gamma$'s are the four units $e_t,i\vec e_x,i\vec e_y,i\vec e_z$; the two values are the two columns of the left-regular copy; a Dirac spinor is a pair of them |
 | — Weyl and Majorana spinors | Pauli matrices, charge conjugation | the two inequivalent two-dimensional representations and charge conjugation | left and right are the module and its conjugate; the conjugation matrix is the unit $\vec e_y$, and $\sigma_{\mathrm{tr}}=\operatorname{Ad}_{\vec e_y}\circ\natural$ is the transpose that builds it |
 | — massless little group, helicity | $U(1)$ | the phase of a circular polarization | the stabiliser of a null ray is the central circle; it fixes every ray of the null cone of $\mathbb{B}_{\Xi_{\mathrm{nps}}}$ |
 | — massive little group, spin | $SU(2)$ | the spin of a massive particle | $\mathbb{B}_H\cap\mathbb{B}^{\times}_1$, the stabiliser of $e_t$ in $G$ |

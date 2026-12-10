@@ -26,13 +26,13 @@ $$
 \det\big(L_{\tilde Q}\big) = \det\big(R_{\tilde Q}\big) = \langle\tilde Q\rangle_{\natural}^2 .
 $$
 This is the framework's algebraic determinant; it is checked below and it is the reason the biquaternion norm, and not an auxiliary object, is the determinant of an algebra element.
-- **Established (algebra): the determinant on an ideal is a square, and on the field's fibre a fourth power.** A biquaternion field's fluctuation operator acts on the algebra's four complex dimensions — eight real — per mode, and the algebra is the direct sum of two minimal left ideals, each $\mathbb{B}\tilde\Pi_{\mathrm{id}}(\vec u)\cong\mathbb{C}^{2}$. For a central operator $S^{(2)}=\kappa e_t$ the determinant on one ideal is the square of the operator's value on a single complex dimension, and the determinant on the field's fibre is the product over the two ideals,
+- **Established (algebra): the determinant on an ideal is a square, and on the field's fibre a fourth power.** A biquaternion field's fluctuation operator acts on the algebra's four complex dimensions — eight real — per mode, and the algebra is the direct sum of two closed subspaces, each of complex dimension two. For a central operator $S^{(2)}=\kappa e_t$ the determinant on one ideal is the square of the operator's value on a single complex dimension, and the determinant on the field's fibre is the product over the two ideals,
 $$
 \det\big(S^{(2)}\big)\Big|_{\text{ideal}} = \kappa^2 ,
 \qquad
 \det\big(S^{(2)}\big)\Big|_{\mathbb{B}} = \kappa^4 ,
 $$
-the exponents being the complex dimensions, two and four. The real form then enters with the dimension eight, and the Gaussian power is the fourth. When $S^{(2)}$ is not central — the chirality-mixing Dirac mass is the example — the two chiralities mix and the determinant does not factor.
+the exponents being the complex dimensions, two and four. The real form then enters with the dimension eight, and the Gaussian power is the fourth. When $S^{(2)}$ is not central — the value-mixing Dirac mass is the example — the two values mix and the determinant does not factor.
 - **Standard, and transcribed.** The zeta-function regularization
 $$
 \log\det S^{(2)} = -\left.\frac{d\zeta_{S^{(2)}}}{ds}\right|_{s=0},
@@ -62,7 +62,7 @@ $$
 $$
 The factor $\kappa^2$ is the ideal's two complex dimensions and $\kappa^4$ the field's four; equivalently, the central eigenvalue contributes once per complex dimension, and the second ideal doubles the count. The framework's determinant is defined once the fibre is chosen, and the fibre is the algebra on which the field takes its values.
 
-**The non-central case.** If $S^{(2)}$ is not central, it mixes the two chiralities (the minimal left ideals) and the determinant does not factor. The mass term's right-multiplication form is the standard instance: the Dirac operator
+**The non-central case.** If $S^{(2)}$ is not central, it mixes the two values (the minimal left ideals) and the determinant does not factor. The mass term's right-multiplication form is the standard instance: the Dirac operator
 $$
 \mathcal{F} = \tilde\nabla_\Phi + 2\pi\nu_m ,
 $$
@@ -188,7 +188,7 @@ $$
 $$
 which is standard. In the framework the spinor field is carried by the spinor module and the mass term is the chirality-mixing, right-multiplication operator of the conventions article; the determinant is therefore that of a module operator whose chiral structure is nontrivial. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
-**The chiral block structure.** In the chirality basis of that array the blocks act between the two minimal left ideals. The mass acts within each block and the derivative terms carry one block into the other, so the two chiralities are coupled. In the simplified case where the blocks are scalars the determinant is the elementary $\nu_m^{2}-\mathcal{F}_R\mathcal{F}_L$, checked numerically: for $2\pi\nu_m=1.3$, $\mathcal{F}_R=0.7+0.4i$, $\mathcal{F}_L=0.9-0.2i$, $\det\mathcal{F}=0.980000-0.220000i=4\pi^{2}\nu_m^{2}-\mathcal{F}_R\mathcal{F}_L$. In general the mass couples the two chiralities and the determinant is a **product over the chiralities** modified by the mass: $\det\mathcal{F}=\det(\mathcal{F}_L\mathcal{F}_R-4\pi^{2}\nu_m^{2})$ up to a sign fixed by the dimension. For the pure off-diagonal (massless) case the block determinant formula gives $\det\begin{pmatrix}0&A\\B&0\end{pmatrix}=(-1)^n\det A\det B$, checked at $n=2$ with $A=\begin{pmatrix}1&2i\\0.5&3\end{pmatrix}$, $B=\begin{pmatrix}2&0.1\\0.3&i\end{pmatrix}$, giving $1.91000+6.03000i=\det A\det B$. The determinant therefore factorizes over the chiralities only in the massless case; the mass term, being the right-multiplication operator that relates the ideals, is exactly what spoils the factorization. This is the same non-centrality that broke the sector factorization of the effective action.
+**The chiral block structure.** In the chirality basis of that array the blocks act between the two minimal left ideals. The mass acts within each block and the derivative terms carry one block into the other, so the two values are coupled. In the simplified case where the blocks are scalars the determinant is the elementary $\nu_m^{2}-\mathcal{F}_R\mathcal{F}_L$, checked numerically: for $2\pi\nu_m=1.3$, $\mathcal{F}_R=0.7+0.4i$, $\mathcal{F}_L=0.9-0.2i$, $\det\mathcal{F}=0.980000-0.220000i=4\pi^{2}\nu_m^{2}-\mathcal{F}_R\mathcal{F}_L$. In general the mass couples the two values and the determinant is a **product over the chiralities** modified by the mass: $\det\mathcal{F}=\det(\mathcal{F}_L\mathcal{F}_R-4\pi^{2}\nu_m^{2})$ up to a sign fixed by the dimension. For the pure off-diagonal (massless) case the block determinant formula gives $\det\begin{pmatrix}0&A\\B&0\end{pmatrix}=(-1)^n\det A\det B$, checked at $n=2$ with $A=\begin{pmatrix}1&2i\\0.5&3\end{pmatrix}$, $B=\begin{pmatrix}2&0.1\\0.3&i\end{pmatrix}$, giving $1.91000+6.03000i=\det A\det B$. The determinant therefore factorizes over the chiralities only in the massless case; the mass term, being the right-multiplication operator that relates the ideals, is exactly what spoils the factorization. This is the same non-centrality that broke the sector factorization of the effective action.
 
 **Hermiticity and phase.** If $\mathcal{F}$ is Hermitian its determinant is real and its sign is physical (the fermion sign problem). If $\mathcal{F}$ is not Hermitian — which is generic for a chiral or a $\theta$-dependent operator — its determinant is complex, and
 $$
@@ -230,6 +230,8 @@ the trace of the energy-momentum tensor being the conformal variation of the one
 **Open.**
 - The framework has no independent normalization of the determinant; statements are scheme-independent only as ratios on a fixed fibre, where the fibre's dimension cancels.
 - Whether the fibre's dimension and the sector structure produce anomaly coefficients differing from those of a complex scalar is a normalization question that the spin-0 and spin-1/2 articles must fix; this article does not.
+
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ## Summary
 

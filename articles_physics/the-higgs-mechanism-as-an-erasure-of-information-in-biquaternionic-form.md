@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The Higgs mechanism is the statement that a local symmetry which is exact in the action can be hidden by the vacuum, and that the hiding is not free. The scalar acquires a vacuum expectation value $\langle|\xi|\rangle = v/\sqrt{2}$; the would-be Goldstone mode of the scalar, which the vacuum makes massless, is absorbed into the connection as its longitudinal polarization; and the connection acquires the mass $M_A =2\pi\,ϙ\,v$. The two events are one event, and the degree-of-freedom count records it: the symmetric phase has $2$ real scalar degrees of freedom and $2$ transverse longitudinal polarisations, the broken phase has $1$ real scalar and $3$ longitudinal polarisations, and $2+2 = 1+3$.
+The Higgs mechanism is the statement that a local symmetry which is exact in the action can be hidden by the vacuum, and that the hiding is not free. The scalar acquires a vacuum expectation value $\langle|\xi|\rangle = v/\sqrt{2}$; the would-be Goldstone mode of the scalar, which the vacuum makes massless, is absorbed into the connection as its longitudinal polarization; and the connection acquires the mass $M_A =2\pi\,ϙ\,v$. The two events are one event, and the degree-of-freedom count records it: the symmetric phase has $2$ real scalar degrees of freedom and $2$ transverse longitudinal polarisations, the broken phase has $1$ real scalar and $3$ longitudinal polarisations, and the four degrees of freedom are counted the same on both sides.
 
 This article reads that mechanism information-theoretically. The word the title uses is **erasure**, and the article's central claim is that the word is exact in one sense and misleading in another, with the distinction being the whole content.
 
@@ -240,7 +240,7 @@ One consequence is worth recording as a caution. If the phase were a *physical* 
 - Companion article *The Minimal Coupling in Biquaternionic Form*, for the central complex scalar, the local central phase, and the connection.
 - Companion article *The Covariant Derivative and Connection in Biquaternionic Form*, for the covariant derivative at the vacuum and the covariant square.
 - Companion article *Non-Abelian Connections in Biquaternionic Form*, for the $\mathrm{SU}(2)$ factor, the adjoint law, and the reality-condition gap.
-- Companion article *Chiral Fermions in the Biquaternion Framework*, for the chirality selection rule and the unconstructed Yukawa coupling.
+- Companion article *Chiral Fermions in the Biquaternion Framework*, for the value selection rule and the unconstructed Yukawa coupling.
 - Companion article *Decoherence as Idempotent Projection*, for the idempotent-projection model of a stable preferred description.
 - Companion article *Relative Entropy and the Biquaternion Framework*, for the relative entropy and its invariance under $*$-unitary re-encoding.
 - Companion article *Redundancy and the Information in the Orbit in Biquaternionic Form*, for the redundancy that this article's mechanism exploits.

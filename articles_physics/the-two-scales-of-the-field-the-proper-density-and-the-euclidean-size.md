@@ -259,7 +259,7 @@ so the modulus is the mass and the density is the mass, $\varrho^{2}=m^{2}$, whi
 
 ### The Factor of Two, and the Two Carriers
 
-One boost, two angles, and the difference is how the carrier transforms. A spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{rpd}}$ enters the element at half the rapidity. A four-vector transforms by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at the full rapidity. Hence
+One boost, two angles, and the difference is how the carrier transforms. A spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{rpd}}$ enters the element at half the rapidity. A four-vector transforms by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at the full rapidity. Hence  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 \langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}

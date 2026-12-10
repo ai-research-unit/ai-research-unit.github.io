@@ -7,19 +7,7 @@
 
 The no-cloning theorem states that an unknown quantum state cannot be copied: there is no physical process that takes one copy of an arbitrary state and produces two, each identical to the original. The theorem is the reason quantum information is not merely classical information carried by quantum systems, and it is the origin of quantum key distribution, of the security of quantum money, and of the impossibility of amplifying a quantum signal by copying it.
 
-The theorem is usually proved by an inner-product argument: a cloning transformation that worked for all states would have to be $*$-unitary, unitarity preserves inner products, but the inner product of two cloned outputs is the square of the input inner product, and a number equals its own square only when it is zero or one. This article presents the theorem in the biquaternion framework and isolates the operational meaning of "inner product" there. In the algebra the inner product of two rays is carried by the **normalised Hermitian form of their idempotents**, read in the scalar part,
-
-$$
-\bigl|\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr) \in [0,1],
-$$
-
-whose endpoints are the orthogonal and coincident cases. A cloning transformation must preserve this pairing, because it is an overlap and overlaps are preserved by the $*$-unitary evolution of the algebra; and it must simultaneously replace the pairing by its square, because two independent copies have an overlap that is the product of the two single-copy overlaps. The obstruction is therefore
-
-$$
-2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr) = \Bigl(2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\Bigr)^{2},
-$$
-
-which forces the pairing to be $0$ or $1$: **cloning is possible exactly for sets of mutually orthogonal states, and for no others.** The two states are then perfectly distinguishable, and copying them is a classical operation.
+The theorem is usually proved by an inner-product argument: a cloning transformation that worked for all states would have to be $*$-unitary, unitarity preserves inner products, but the inner product of two cloned outputs is the square of the input inner product, and a number equals its own square only when it is zero or one. This article presents the theorem in the biquaternion framework and isolates the operational meaning of "inner product" there. In the algebra the inner product of two rays is carried by the **normalised Hermitian form of their idempotents**, read in the scalar part: an overlap of the two, a real number in $[0,1]$ whose endpoints are the orthogonal and coincident cases. A cloning transformation must preserve this pairing, because it is an overlap and overlaps are preserved by the $*$-unitary evolution of the algebra; and it must simultaneously replace the pairing by its square, because two independent copies have an overlap that is the product of the two single-copy overlaps. The two requirements together force the pairing to be $0$ or $1$: **cloning is possible exactly for sets of mutually orthogonal states, and for no others.** The two states are then perfectly distinguishable, and copying them is a classical operation. §*Overlaps are squared* writes both requirements as one equation and solves it.
 
 A second, equivalent interpretation is that the cloning map on states is quadratic, $\tilde{Ϛ}_{\Psi}\mapsto\tilde{Ϛ}_{\Psi}\otimes\tilde{Ϛ}_{\Psi}$, while every physical evolution is affine on the state space. This is the algebraic statement that the obstruction is the linearity of quantum dynamics, and it is the version that extends to mixed states and to channels.
 

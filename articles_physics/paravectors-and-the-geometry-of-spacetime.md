@@ -181,7 +181,7 @@ p_\parallel\longmapsto\tilde V_{\Phi,\mathrm p}\,p_\parallel ,
 p_\perp\longmapsto p_\perp ,
 $$
 
-so one two-sided action on the paravector space is a left multiplication on one part and no multiplication at all on the other: the proper velocity multiplies the coplanar part, and the orthogonal part is fixed. That is the operator content of the rule, and the reason a boost of a plane wave is a pair of one-sided operations rather than a conjugation.
+so one two-sided action on the paravector space is a left multiplication on one part and no multiplication at all on the other: the proper velocity multiplies the coplanar part, and the orthogonal part is fixed. That is the operator content of the rule, and the reason a boost of a plane wave is a pair of one-sided operations rather than a conjugation. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **What was gained.** The rule multiplies only the coplanar part and leaves the orthogonal part fixed. Against the two-sided operator it needs one factor instead of two; against a matrix it needs no basis in which the boost is aligned. The source uses it for the standard kinematical statements — the composition of velocities, the contraction of a moving rod, the relativity of simultaneity, the transformation of the field — and each becomes a one-line computation.
 

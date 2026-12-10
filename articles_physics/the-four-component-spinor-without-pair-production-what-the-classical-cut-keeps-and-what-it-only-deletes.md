@@ -51,8 +51,8 @@ only admissible bilinears at dimension four are $\bar{\tilde{Ξ}}\tilde{Ξ}$, $i
 $\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$ with their antisymmetric partners.
 
 **What the corner keeps.** Every one of these structures. The limit $\varepsilon_{\mathrm{cls}}\to0$ does not change the
-representation, does not project onto a chiral half, and does not remove the mass term. The four components are
-still four, and the two chiral halves are still coupled by $m_f$. The measure of the path integral is what loses
+representation, does not project onto a value, and does not remove the mass term. The four components are
+still four, and the two values are still coupled by $m_f$. The measure of the path integral is what loses
 its $1/(2\pi)$, not the field's index structure.
 
 **What the corner deletes.** The pair channel, and only the pair channel. A pair is a transition from a
@@ -248,7 +248,7 @@ and a $C$-symmetric one, and the promotion is what resolves the split.
 | symbol | meaning |
 |---|---|
 | $\tilde{Ξ}$ | the four-component Dirac spinor |
-| $\tilde{Ξ}_{\mathrm L},\tilde{Ξ}_{\mathrm R}$ | the two chiral halves |
+| $\tilde{Ξ}_{\mathrm L},\tilde{Ξ}_{\mathrm R}$ | the two values |
 | $C$ | the charge-conjugation matrix |
 | $D_\mu$ | $\partial_\mu+ieA_\mu Q_f$ |
 | $B_{\mathrm c}$ | $m_e^{2}/e=5.12\times10^{-44}$ |

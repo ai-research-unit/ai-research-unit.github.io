@@ -30,7 +30,7 @@ The received letters, recorded once. The literature writes the canonical scalar 
 | $1$ | $-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ | $A$ | $4$ | propagator, $AAA$, $AAAA$ |
 | $2$ | $\sum_{f}\bar\xi_{f}\bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\bigr)\xi_{f}$ | $\xi$ | $4$ | propagator, $\bar\xi A\xi$ |
 | $3$ | $\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)$ | $\Xi$ | $4$ | propagator, $A\Xi\Xi$, $AA\Xi\Xi$ |
-| $4$ | $-\mu_{\Xi}\operatorname{tr}\Xi^{2}$ | $\Xi$ | $2+2$ | mass, traceless block |
+| $4$ | $-\mu_{\Xi}\operatorname{tr}\Xi^{2}$ | $\Xi$ | two and two | mass, traceless block |
 | $5$ | $-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}$ | $\Xi$ | $2+2$ | mass, trace direction |
 | $6$–$9$ | $-\lambda_{1}\operatorname{tr}\Xi^{4}$, $-\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$, $-\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$, $-\lambda_{4}(\operatorname{tr}\Xi)^{4}$ | $\Xi$ | $4$ | one four-point vertex |
 | $10$ | $y_{\alpha\beta}\bar\xi_{\alpha}\Xi_{0}\xi_{\beta}+\text{h.c.}$ | $\xi,\Xi$ | $4$ | $\bar\xi\xi\Xi$, traceless |

@@ -181,6 +181,8 @@ The alternative proposal that a commutative connection suffices has a defensible
 
 **Why the proposal keeps recurring.** The commutator form is shorter to write, it is the standard expression in the connection theory literature for a field in the adjoint representation, and it agrees with the two-sided form on every example in which only rotations are varied. A summary written from the compact case generalises it, and the generalisation is wrong by exactly the boost half. That is the diagnosis, and it is a diagnosis of a generalisation and not of an arithmetic slip.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The two-sided derivative is forced by the conjugacy of the rotor action: the infinitesimal generator is $\vec G\tilde Q+\tilde Q\vec G^{*}$, so a connection must compensate on both sides, and no left connection can absorb the right product.

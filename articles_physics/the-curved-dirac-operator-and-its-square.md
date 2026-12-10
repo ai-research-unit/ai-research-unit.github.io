@@ -27,7 +27,7 @@ with $\mathrm{Ric}$ the scalar curvature of the Gram metric. The coefficient $\t
 
 Three things have to be said at once, because each is a place where a summary of this result goes wrong.
 
-The field's derivative is one-sided, and that is not an inconsistency with the frame's. The frame is a four-vector and transforms by rotor conjugation, so its derivative compensates on both sides. The Dirac field transforms by left multiplication alone, so its derivative compensates once. Conflating the two is the commonest error in second-hand accounts, in both directions: calling the one-sided derivative a defect, or transferring the two-sided form onto the field.
+The field's derivative is one-sided, and that is not an inconsistency with the frame's. The frame is a four-vector and transforms by rotor conjugation, so its derivative compensates on both sides. The Dirac field transforms by left multiplication alone, so its derivative compensates once. Conflating the two is the commonest error in second-hand accounts, in both directions: calling the one-sided derivative a defect, or transferring the two-sided form onto the field. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 The square is the square of a basis operator, not of an algebra element. Squaring the algebra element $\tilde F_{\imath} D_{\imath}$ does not produce a scalar, because the algebra product carries a vector remainder. The Lichnerowicz identity is a statement about the operator acting on $\mathbb{B}$ read as a four-dimensional complex vector space, that is, about its left-regular representation. This distinction is not pedantry; it is the difference between a true identity and a false one.
 
@@ -101,7 +101,7 @@ $$
 
 The second line needs the conjugate operator: ${}^{\natural}$ is an anti-automorphism, so it reverses the order of the factors, and the conjugate frame and the conjugate connection appear in the opposite order. It reduces to $(\tilde\nabla_\Phi)^{\natural}$ when the frame is rigid and the connection vanishes.
 
-Why the mass is a chiral pair and not a right multiplication. A right multiplication by a fixed algebra element acts within each chiral half, whereas the mass term must exchange the two halves. The exchange is what the pair above does. This article therefore constructs the one-sided pair only.
+Why the mass is a chiral pair and not a right multiplication. A right multiplication by a fixed algebra element acts within each value, whereas the mass term must exchange the two halves. The exchange is what the pair above does. This article therefore constructs the one-sided pair only.
 
 ## The Flat Limit Is Exact
 
@@ -254,7 +254,7 @@ Minimal electromagnetic coupling adds a field-strength–spin term with the same
 | $\langle\tilde Q\rangle_{\natural}$, $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}$ | the biquaternion norm; the bilinear form on $\mathbb{B}_{\Phi}$ |
 | $\tilde E_{\Phi,\imath}\in\mathbb{B}_{\Phi}$ | frame field; transforms $\tilde E\mapsto\tilde U\tilde E\tilde U^{*}$ |
 | $\tilde F_{\imath}=g_{\imath\jmath}\tilde E_{\Phi,\jmath}$ | dual frame; $\langle\tilde F_{\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}=\delta_{\imath\jmath}$ |
-| $\tilde\Xi$, $\tilde\Xi_R$, $\tilde\Xi_L$ | the Dirac field and its two chiral halves; $\tilde\Xi\mapsto\tilde U\tilde\Xi$ |
+| $\tilde\Xi$, $\tilde\Xi_R$, $\tilde\Xi_L$ | the Dirac field and its the two values; $\tilde\Xi\mapsto\tilde U\tilde\Xi$ |
 | $\vec\Gamma_{\imath}\in\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$ | connection, scalar-free; law $\tilde U\vec\Gamma_{\imath}\tilde U^{-1}-(\partial_{\imath}\tilde U)\tilde U^{-1}$ |
 | $D_{\imath}\tilde\Xi=\partial_{\imath}\tilde\Xi+\vec\Gamma_{\imath}\tilde\Xi$ | one-sided covariant derivative of the field |
 | $D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+\vec\Gamma_{\imath}\tilde Q+\tilde Q\vec\Gamma_{\imath}^{*}$ | two-sided covariant derivative of a vector |

@@ -62,7 +62,7 @@ $$
 \mathrm{ad}_{\tilde S_{\Psi,i}}(x)=[\tilde S_{\Psi,i},x]=\frac{1}{4\pi}\left[i \vec e_i,x\right],
 $$
 
-is a derivation of $\mathbb{B}$: $\mathrm{ad}_{\tilde S_{\Psi,i}}(xy)=[\tilde S_{\Psi,i},x]y+x[\tilde S_{\Psi,i},y]$. It is not a left multiplication, and this is the structural difference between the adjoint action and the module action: the algebra acts on its own elements as infinitesimal rotations, not as matrix multiplication on a column.
+is a derivation of $\mathbb{B}$: $\mathrm{ad}_{\tilde S_{\Psi,i}}(xy)=[\tilde S_{\Psi,i},x]y+x[\tilde S_{\Psi,i},y]$. It is not a left multiplication, and this is the structural difference between the adjoint action and the module action: the algebra acts on its own elements as infinitesimal rotations, not as matrix multiplication on a column. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 On the quaternion units the derivation is computed once and for all. Using $[\vec e_i,\vec e_{\imath}]=2\epsilon_{i\imath l}\vec e_l$,
 

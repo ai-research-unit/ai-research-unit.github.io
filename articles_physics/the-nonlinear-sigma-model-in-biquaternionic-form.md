@@ -270,7 +270,7 @@ The functional whose expansion this is, the variation that gives the field equat
 
 **The group element is a rotor.** A unit real quaternion is the framework's rotation element, and the nonlinear sigma model's field is therefore a spacetime-dependent rotor. The transformation $\tilde U\mapsto g_L\tilde U g_R^{*}$ is the composition of a left and a right rotation, i.e. the rotor conjugation that the framework's Lorentz and connection articles use; the diagonal subgroup is the unbroken rotation, and the coset directions are the Goldstone rotations. This is the geometric interpretation of the construction, and it is where the framework's algebra and the sigma model coincide.
 
-**The anomaly and the Wess–Zumino–Witten term are not supplied.** The four-dimensional sigma model on a group manifold admits a topological term — the Wess–Zumino–Witten term, a five-dimensional integral whose variation is a four-dimensional total derivative — whose coefficient is quantised and whose presence is tied to the anomaly of the underlying fermions. The framework's centre is vector-like and its group manifold carries no chirality, so the anomaly that fixes the Wess–Zumino–Witten level is not produced here; it belongs to the spinor and anomaly articles. The nonlinear sigma model on the framework's target is thus geometrically complete and anomalous-complete only as far as the framework's field content reaches.
+**The anomaly and the Wess–Zumino–Witten term are not supplied.** The four-dimensional sigma model on a group manifold admits a topological term — the Wess–Zumino–Witten term, a five-dimensional integral whose variation is a four-dimensional total derivative — whose coefficient is quantised and whose presence is tied to the anomaly of the underlying fermions. The framework's centre is vector-like and its group manifold carries no value, so the anomaly that fixes the Wess–Zumino–Witten level is not produced here; it belongs to the spinor and anomaly articles. The nonlinear sigma model on the framework's target is thus geometrically complete and anomalous-complete only as far as the framework's field content reaches.
 
 ## Open Questions
 
@@ -278,7 +278,7 @@ The functional whose expansion this is, the variation that gives the field equat
 
 2. **Is the unit quaternion the only non-abelian target available?** The framework's compact group is $SU(2)$; whether higher-rank targets can be built inside $\mathbb{B}$ or one of its modules — and hence whether an $SU(3)$ flavour sigma model is available — is not settled. The Standard Model article's flavour discussion bears on this.
 
-3. **The Wess–Zumino–Witten level.** Whether the framework's spinor sector, once its chirality is fixed, supplies the anomaly coefficient that quantises the Wess–Zumino–Witten level is the question that would promote the geometric sigma model to an anomalous one. It is not answered here.
+3. **The Wess–Zumino–Witten level.** Whether the framework's spinor sector, once its value is fixed, supplies the anomaly coefficient that quantises the Wess–Zumino–Witten level is the question that would promote the geometric sigma model to an anomalous one. It is not answered here.
 
 4. **The Skyrme term's coefficient.** The four-derivative stabilising term is treated in the companion Skyrme article; whether the framework's biquaternion norm fixes its coefficient relative to $f$, or leaves it a free parameter, is the same quantisation question in a different guise.
 

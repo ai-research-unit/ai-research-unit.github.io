@@ -202,7 +202,7 @@ $$
 
 the plain form read at two equal arguments. It is complex-valued and $\mathbb{C}$-quadratic, its values on the basis are the signs $\mathrm E$, and its realification is of inertia $(4,4)$.
 
-Its null set is the complex cone, of real dimension six. It is not multiplicative, and it decides no invertibility: the unit $e_t+\vec e_x$ has norm zero and the zero divisor $e_t+i\vec e_x$ has norm $2$. The square, its idempotents, its Peirce decomposition, its roots and its cone are properties of the product, which comes before the form.
+Its null set is the complex cone, of real dimension six. It is not multiplicative, and it decides no invertibility: the unit $e_t+\vec e_x$ has norm zero and the zero divisor $e_t+i\vec e_x$ has norm $2$. The square, its idempotents, its corner decomposition, its roots and its cone are properties of the product, which comes before the form.
 
 ### The Quaternionic Norm
 

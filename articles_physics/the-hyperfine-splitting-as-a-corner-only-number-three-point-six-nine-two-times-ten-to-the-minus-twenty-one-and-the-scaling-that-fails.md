@@ -166,7 +166,7 @@ meter reads the coupling at the state's scale, and the reading is capped at twen
 
 ## Further Reading
 
-- [The Corner Whose Expansion Parameter Is Another Corner's](../articles_physics/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s.html). Where the fourth power's $\alpha_s$ comes from.
+- [The Corner Whose Expansion Parameter Is Another Corner's: $v$ Against $\alpha_s$](../articles_physics/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s.html). Where the fourth power's $\alpha_s$ comes from.
 - [Four Coefficients and One Casimir](../articles_physics/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier.html). $c_F$ in the table.
 - [Colour–Coulomb](../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html). The potential that makes the wavefunction.
 - [Why the Top Quark Has No Velocity Limit](../articles_physics/why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy.html). The case with no state.

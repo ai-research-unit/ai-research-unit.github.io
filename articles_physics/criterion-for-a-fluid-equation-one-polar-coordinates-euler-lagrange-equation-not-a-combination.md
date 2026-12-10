@@ -150,10 +150,10 @@ The base is the material sector at every rung, and that is what the $\Phi$ means
 | Schrödinger | $\mathbb{B}_\Phi$: one complex scalar | $\vec\nabla_\Phi S/m$ | in |
 | Klein–Gordon | $\mathbb{B}_\Phi$ | $\partial_{\imath}S/m$ | in |
 | Proca | $\mathbb{B}_\Phi$: four real | $A_{\imath}/\varrho$ | in |
-| Dirac | the bispinor ideal, eight real | $i\tilde U_{\Psi,\mathrm b}^{-2}$ | in — the *variables* are, though the fibre is not $\mathbb{B}_\Phi$ |
+| Dirac | the field's value, eight real | $i\tilde U_{\Psi,\mathrm b}^{-2}$ | in — the *variables* are, though the fibre is not $\mathbb{B}_\Phi$ |
 | $\mathrm{SU}(4)$ | $\mathrm{Herm}(4)$: sixteen real | $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}\in\mathfrak{u}(4)$ | on |
 
-The test is one line: is the fluid's velocity a section of the base's own tangent bundle — an element of $\mathbb{B}_\Phi$ at each point? At the four lower rungs it is: Proca's velocity is the field's own direction, Dirac's is a $\mathbb{B}_\Phi$ element with a $\mathbb{B}_\Phi$-valued current even though the field is a bispinor, and the scalars' are the gradient's vector part. At the primordial rung it is not. $\Omega_{\imath}$ is $\mathfrak{u}(4)$-valued, and no map carries it into $\mathbb{B}_\Phi$: the fibre is $\mathrm{Herm}(4)$, sixteen real, twice the algebra's eight and not a sector of it.
+The test is one line: is the fluid's velocity a section of the base's own tangent bundle — an element of $\mathbb{B}_\Phi$ at each point? At the four lower rungs it is: Proca's velocity is the field's own direction, Dirac's is a $\mathbb{B}_\Phi$ element with a $\mathbb{B}_\Phi$-valued current even though the field is eight real, and the scalars' are the gradient's vector part. At the primordial rung it is not. $\Omega_{\imath}$ is $\mathfrak{u}(4)$-valued, and no map carries it into $\mathbb{B}_\Phi$: the fibre is $\mathrm{Herm}(4)$, sixteen real, twice the algebra's eight and not a sector of it.
 
 So the top rung is a fluid *on* the material sector and not *in* it, and that is not a demotion. Its densities are scalars on the base with a base equation, $\Box_\Phi\rho_{k}$ sourced by the frame; its vorticity is a curvature of the internal frame; what is not a base vector is the flow, and the flow is what distinguishes a fluid from four scalar fields. The eight lower rungs are fluids of the base's own vector type; the top rung is a stratification of the base whose internal rotation is the flow.
 
@@ -389,7 +389,7 @@ The primordial rung is the strong case because it is the same decomposition at $
 | $U_{\mathrm{frm}}$ | the polar frame of $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, twelve physical parameters; a decomposition and not a symmetry, absent from $D_{\imath}$ |
 | $U_{\mathrm{gau}}(x)$ | the local gauge transformation, fifteen generators; the object $D_{\imath}$ covariantises against |
 | the base | $\mathbb{B}_{\Phi}$ at every rung: the events the field is a section over |
-| the fibre | where the field's value lives — $\mathbb{B}_{\Phi}$, a bispinor ideal, or $\mathrm{Herm}(4)$ |
+| the fibre | where the field's value lives — $\mathbb{B}_{\Phi}$, a plane of two complex dimensions, or $\mathrm{Herm}(4)$ |
 | $\Omega_{\imath}$ | $U^{\dagger}D_{\imath}U$, the covariant frame derivative; the fluid's velocity at the primordial rung |
 | $\Xi$ | the $4\times4$ Hermitian scalar of the primordial rung — a different object from $\tilde\Xi$, and the tilde is the whole of the distinction |
 | $P$ | $\mathrm{diag}(\rho_{1},\dots,\rho_{4})$, the eigenvalues of $\Xi$; the four densities |

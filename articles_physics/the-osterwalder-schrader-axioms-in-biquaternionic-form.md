@@ -149,7 +149,7 @@ $$
 \big(A,B\big)_{\mathrm{rfl}}=\big\langle\mathrm{J}_{\mathrm{rfl}} A,B\big\rangle ,
 $$
 
-which is positive semidefinite by E3. Quotient by the null space and complete; the result is a Hilbert space $\mathcal{H}$. The class of the identity is the vacuum $\Omega$, and the fields act on the dense subspace of classes of words by left multiplication.
+which is positive semidefinite by E3. Quotient by the null space and complete; the result is a Hilbert space $\mathcal{H}$. The class of the identity is the vacuum $\Omega$, and the fields act on the dense subspace of classes of words by left multiplication. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **The Hamiltonian.** Time translation on the lattice becomes a self-adjoint operator $H\ge0$ on $\mathcal{H}$, and the vacuum is its kernel. Positivity of $H$ is the spectral condition, and it is the same statement as the positivity of the transfer matrix: the transfer matrix is $\exp(-aH)$ and its positivity is the positivity of the spectrum.
 

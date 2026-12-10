@@ -148,7 +148,7 @@ The instanton's most consequential property is not its action but its effect on 
 effect is a count of zero modes.
 
 **The index.** In a background of topological charge $Q$, the Dirac operator has $|Q|$ normalisable zero modes per
-flavour of one chirality and none of the other. The statement is the Atiyah–Singer index theorem specialised to the
+flavour of one value and none of the other. The statement is the Atiyah–Singer index theorem specialised to the
 fundamental representation, and its content for the category is that the instanton is not invisible to quarks.
 
 **The 't Hooft vertex.** With $N_f$ flavours, a charge-one instanton absorbs one left-handed quark of every flavour and

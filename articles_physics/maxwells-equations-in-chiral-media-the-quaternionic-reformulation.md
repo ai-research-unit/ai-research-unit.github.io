@@ -33,7 +33,7 @@ $$
 \vec B=\mu\bigl(\vec H+\beta\,\mathrm{rot}\,\vec H\bigr),
 $$
 
-where $\epsilon$ and $\mu$ are the ordinary permittivity and permeability and $\beta$ is the **chirality measure** of the medium, the Pasteur parameter. The parameter $\beta$ has the dimension of a length; the combination $\nu_{\Phi}\beta$ that will appear below is dimensionless. Two limiting cases bracket the class: $\beta=0$ is the ordinary isotropic medium of the companion article, and the relations then return $\vec D=\epsilon\vec E$, $\vec B=\mu\vec H$.
+where $\epsilon$ and $\mu$ are the ordinary permittivity and permeability and $\beta$ is the **chiral parameter** of the medium, the Pasteur parameter. The parameter $\beta$ has the dimension of a length; the combination $\nu_{\Phi}\beta$ that will appear below is dimensionless. Two limiting cases bracket the class: $\beta=0$ is the ordinary isotropic medium of the companion article, and the relations then return $\vec D=\epsilon\vec E$, $\vec B=\mu\vec H$.
 
 Three consequences are worth stating, because they are what a reader who has not met a chiral medium needs.
 
@@ -87,7 +87,7 @@ $$
 \tag{14}
 $$
 
-inverse to $\vec{\mathcal E}=\tfrac12(Ξ+\tilde{Ξ})$, $\vec{\mathcal H}=\tfrac12(Ξ-\tilde{Ξ})/i$. For real fields the two are complex conjugates, $\tilde{Ξ}=Ξ^{*}$; they are the *left-* and *right-handed* halves of the field in the sense of circular polarisation, not the chiral halves of a spinor of the companion article on chiral fermions. Applying $D_3=\sum_{\imath}\vec e_{\imath}\partial/\partial R_{\imath}$ and using $D_3f=-\mathrm{div}\,\vec f+\mathrm{rot}\,\vec f$ on a pure vector, the cross terms close and the equations $(12)$ become
+inverse to $\vec{\mathcal E}=\tfrac12(Ξ+\tilde{Ξ})$, $\vec{\mathcal H}=\tfrac12(Ξ-\tilde{Ξ})/i$. For real fields the two are complex conjugates, $\tilde{Ξ}=Ξ^{*}$; they are the *left-* and *right-handed* halves of the field in the sense of circular polarisation, not the values of a spinor of the companion article on chiral fermions. Applying $D_3=\sum_{\imath}\vec e_{\imath}\partial/\partial R_{\imath}$ and using $D_3f=-\mathrm{div}\,\vec f+\mathrm{rot}\,\vec f$ on a pure vector, the cross terms close and the equations $(12)$ become
 
 $$
 \Bigl(D_3-2\pi\nu_{\Phi}^-\Bigr)Ξ=\frac{i}{2\pi\nu_{\Phi}}\bigl(2\pi\nu_{\Phi}^-\,\vec j_{\mathrm n}+\mathrm{div}\,\vec j_{\mathrm n}\bigr),
@@ -161,7 +161,7 @@ $$
 \boxed{\;\delta\theta=\tfrac12(2\pi\nu_{\Phi}^--2\pi\nu_{\Phi}^+)L=\frac{4\pi^{2}\nu_{\Phi}^2\beta}{1-4\pi^{2}\nu_{\Phi}^2\beta^2}\,L \;\xrightarrow{\;\beta\ \text{small}\;}\; 4\pi^{2}\nu_{\Phi}^2\beta\,L\;},
 $$
 
-the standard law of optical activity. This is the quantity a measurement of the rotation angle determines. It also fixes the domain of the linearised Drude–Born–Fedorov description: the denominators $1-\nu_{\Phi}^2\beta^2$ show that the description is a low-chirality expansion, valid for $\nu_{\Phi}|\beta|<1$.
+the standard law of optical activity. This is the quantity a measurement of the rotation angle determines. It also fixes the domain of the linearised Drude–Born–Fedorov description: the denominators $1-\nu_{\Phi}^2\beta^2$ show that the description is a low-value expansion, valid for $\nu_{\Phi}|\beta|<1$.
 
 ## The Quaternionic Analysis Behind the Reformulation
 
@@ -312,7 +312,7 @@ $$
 
 **The obstruction the primary paper names.** For the unshifted case $\alpha=0$ the analogous completeness is not new: it is in Gürlebeck and Sprößig [1997, p. 284], for harmonic functions. What the primary paper records about it is a statement about the algebra rather than about the method, and it is the remark of the paper most worth carrying. That classical proof does not transfer to complex-quaternion-valued functions, because it requires an $L^2$ space "which would correspond to the complex quaternionic multiplication" — an inner product on the algebra under which the multiplication is well behaved — and there is none, the algebra's own norm $\langle a\rangle_{\natural}=\sum_{\imath} a_{\imath}^2$ being isotropic. The remedy the paper takes is to run the $L^2$ argument where an inner product does exist, on the scalar Helmholtz operator with its ordinary $L^2(\Omega;\mathbb C)$ pairing, and to bring the quaternionic multiplication in afterwards through the algebraic decomposition, so that it never has to be positive definite. The corpus's account of the absent positivity is in *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The Zero Divisors* and *Zero Divisors as a Physical Locus in Biquaternionic Form*; the remark is the first concrete cost of it recorded in this literature — a classical proof that works for real harmonic functions and fails for complex-quaternionic ones for want of an inner product, not for want of an argument.
 
-**The primary paper's own test.** The same method is reported on a different target. The scatterer is a **unit sphere**, the exact solution is again the magnetic dipole field, the auxiliary surface is the concentric sphere of radius $0.15$, the error is measured on the concentric sphere of radius $5$, and the chirality is switched off, $\beta=0$, so that $\nu_{\Phi}^+=\nu_{\Phi}^-$; the wave number of the run is not stated with the table. The table is
+**The primary paper's own test.** The same method is reported on a different target. The scatterer is a **unit sphere**, the exact solution is again the magnetic dipole field, the auxiliary surface is the concentric sphere of radius $0.15$, the error is measured on the concentric sphere of radius $5$, and the value is switched off, $\beta=0$, so that $\nu_{\Phi}^+=\nu_{\Phi}^-$; the wave number of the run is not stated with the table. The table is
 
 | $N$ | error in $\vec{\mathcal E}$ | error in $\vec{\mathcal H}$ |
 |---|---|---|
@@ -435,7 +435,7 @@ with the coefficient on the right: the Dirac equation with a **scalar** potentia
 
 The reformulation and the diagonalisation $(18)$–$(20)$ are recomputed and exact. The energy balance $(24)$ is the authors' identity; the two differential identities $(26,27)$ on which it rests are recomputed and exact, and the boundary-integral identity itself is recorded as attributed rather than re-derived. The extendability theorem is recorded as the authors' result under its stated hypotheses — a Liapunov boundary and Hölder data — and the interpretation of the two integral conditions as the classical Stratton–Chu condition plus a quaternionic scalar completion is the authors' Remark 11. The numerical method of the section *A Numerical Method from the Fundamental Solutions* is recorded from the primary paper, together with its completeness theorems, its collocation scheme and the classical Kupradze theorem they rest on: the completeness proof is summarised here and not reproduced, and the two convergence tables are quoted as their own reported data — the survey's ellipsoid run and the primary paper's sphere run. Neither computation is repeated.
 
-Two restrictions bound the scope. The chirality parameter is taken real and the medium lossless; the absorbing case, in which $\beta$ is complex and the two circular polarisations are absorbed differently — circular dichroism — is not treated, in parallel with the absorbing case declined in *Electromagnetism in Media*. And the explicit solutions $(43,44)$ are one-dimensional in the medium variation: $\alpha$ depends on the single coordinate $x_1$, so the construction describes a stratified rather than a fully inhomogeneous medium, the general slowly changing case being reached only to leading order.
+Two restrictions bound the scope. The activity parameter is taken real and the medium lossless; the absorbing case, in which $\beta$ is complex and the two circular polarisations are absorbed differently — circular dichroism — is not treated, in parallel with the absorbing case declined in *Electromagnetism in Media*. And the explicit solutions $(43,44)$ are one-dimensional in the medium variation: $\alpha$ depends on the single coordinate $x_1$, so the construction describes a stratified rather than a fully inhomogeneous medium, the general slowly changing case being reached only to leading order.
 
 ## Checks
 

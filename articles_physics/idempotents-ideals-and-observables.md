@@ -5,19 +5,15 @@
 
 ## Introduction
 
-This entry reads the third section of the mathematical category: the roots of $+1$ and of $0$, the idempotents, the nilpotents, the minimal left ideals and the Peirce decomposition. Seven mathematics articles establish those objects.
+This entry reads the third section of the mathematical category: the roots of $+1$ and of $0$, the idempotents, the nilpotents, the two closed subspaces and the corner decomposition. Seven mathematics articles establish those objects.
 
 The section is where the algebra stops being a space and becomes a collection of subspaces with a product. Everything before it describes one element; everything in this section describes a cut of the whole algebra by one element. The cut is made by an idempotent, and the pieces it produces are the pieces a measurement has.
 
-Two equations govern the section and they are the same equation with a different constant.
-
-$$
-\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}},\qquad \tilde\Pi_{\mathrm{nil}}^{2}=0 .
-$$
+Two equations govern the section and they are the same equation with a different constant. The first is written in §*The Roots of One and the Idempotents*, the second in §*The Roots of Zero and the Nilpotents*.
 
 The first says an element is unchanged by being applied twice; the second says it is annihilated by being applied to itself. In matrix language the first is a projector and the second is a step down. Everything in this entry is a consequence of one of the two.
 
-The single idea is that a measurement is a cut of the algebra and not an operator on a state. An idempotent splits the algebra into two ideals, the ideals are the two chiralities, the Peirce corners are the four blocks of the reading, and the nilpotents are what completes the cut into a basis. The entry states the mathematics of that cut and then reads it.
+The single idea is that a measurement is a cut of the algebra and not an operator on a state. An idempotent splits the algebra into two ideals, the ideals are the two values, the corners are the four blocks of the reading, and the nilpotents are what completes the cut into a basis. The entry states the mathematics of that cut and then reads it.
 
 ## The Source Table
 
@@ -26,10 +22,10 @@ The single idea is that a measurement is a cut of the algebra and not an operato
 | the roots of zero, the reduction, the null cone, the nilpotents, the criterion, the nilpotent cone, index two, the conjugations, the matrix model | [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html) |
 | the roots of one, the trivial and non-trivial roots, the roots of minus one, the idempotents and their classification, the halving map, the families, the idempotents in the six subspaces | [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html) |
 | the idempotents at an axis, the two ideals, minimality, the decomposition of the algebra, the lattice of left ideals, simplicity, the sphere of axes | [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html) |
-| the Peirce decompositions, the biquaternion case, the corner rule, the two indices, the mixed components, the grading | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
-| the definition of a Peirce basis, its existence, its coordinates, the representative, the dimensions | [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html) |
-| the companion corner, the two nilpotents at an axis, the multiplication table of the four corners, the Peirce coordinates, the Peirce functional | [The Companion Nilpotents of the Biquaternion Algebra](../articles_maths/the-companion-nilpotents-of-the-biquaternion-algebra.html) |
-| the Peirce data of a root, the factorization theorem, its proof and uniqueness, the Peirce-diagonal reading, what is intrinsic and what is a choice | [The Special Decomposition of a Biquaternion under a Peirce Basis](../articles_maths/the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html) |
+| the corner decompositions, the biquaternion case, the corner rule, the two indices, the mixed components, the grading | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
+| the definition of a idempotent basis, its existence, its coordinates, the representative, the dimensions | [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html) |
+| the companion corner, the two nilpotents at an axis, the multiplication table of the four corners, the corner coordinates, the diagonal functional | [The Companion Nilpotents of the Biquaternion Algebra](../articles_maths/the-companion-nilpotents-of-the-biquaternion-algebra.html) |
+| the corner data of a root, the factorization theorem, its proof and uniqueness, the diagonal reading, what is intrinsic and what is a choice | [The Special Decomposition of a Biquaternion under a Peirce Basis](../articles_maths/the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html) |
 
 The rows are the entry's order. The two equations come first, then the ideals they cut, then the four-corner reading, then the basis that completes the reading, then the theorem that puts an arbitrary element into that basis.
 
@@ -105,7 +101,7 @@ The lattice of left ideals is the lattice of subspaces of $\mathbb{C}^{2}$: $0$,
 
 All minimal left ideals have one type. The unit real quaternions act transitively on the axes, so the axis is a parameter of the family and not a datum of the algebra.
 
-### The Peirce Decomposition
+### The Corner Decomposition
 
 A complete orthogonal pair cuts the algebra into four corners.
 
@@ -133,7 +129,7 @@ and $A_0$ is the commutative algebra $\mathbb{C}\times\mathbb{C}$ with unit $e_t
 
 The decomposition gives the lines and nothing else. It gives no element of a mixed line, no basis, no representative and no spinor.
 
-### The Peirce Basis
+### The Idempotent Basis
 
 One point in each mixed line completes the cut to a basis.
 
@@ -149,7 +145,7 @@ $$
 \vec\Pi_{\mathrm{nil},-+}^{2}=\vec\Pi_{\mathrm{nil},+-}^{2}=0,\qquad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},-},\qquad \vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+} .
 $$
 
-The whole basis has vanishing norm. All four elements are rank-one in the matrix model, the norm is the determinant, so the Peirce basis lies entirely on the isotropic cone.
+The whole basis has vanishing norm. All four elements are rank-one in the matrix model, the norm is the determinant, so the idempotent basis lies entirely on the isotropic cone.
 
 The bases of one family form a torsor under a one-parameter complex representative.
 
@@ -159,9 +155,9 @@ $$
 
 two real parameters, and no basis of the family is distinguished.
 
-### The Peirce Coordinates and the Functional
+### The Corner Coordinates and the Functional
 
-Every element has a unique Peirce expansion. At the axis $\vec e_z$,
+Every element has a unique corner expansion. At the axis $\vec e_z$,
 
 $$
 \tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-+}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+-}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
@@ -169,7 +165,7 @@ $$
 
 The diagonal corners see the scalar part and the axial component; the mixed corners see the two transverse components.
 
-**The Peirce functional is the diagonal coefficient.**
+**The diagonal functional is the diagonal coefficient.**
 
 $$
 \tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}=\varsigma_{\mathrm{prc}}(\tilde Q)\,\tilde\Pi_{\mathrm{id},+},\qquad \varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z .
@@ -197,9 +193,9 @@ $$
 \boxed{\;\tilde Q=\tilde U\,\bigl(r e_t+s\tilde Z\bigr)\,\tilde V^{*},\qquad \tilde U,\tilde V\in\mathrm{U}(\mathbb{B}),\qquad r\ge s\ge0\;}
 $$
 
-The middle factor is diagonal in the Peirce basis of the root, with coefficients $r+s$ and $r-s$, which are the two singular values of $\tilde Q$.
+The middle factor is diagonal in the idempotent basis of the root, with coefficients $r+s$ and $r-s$, which are the two singular values of $\tilde Q$.
 
-The numbers are intrinsic and the presentation is a choice. For $r>s>0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},++e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s>0$ the freedom is larger. The root, the Peirce basis and its representative are all presentation.
+The numbers are intrinsic and the presentation is a choice. For $r>s>0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},++e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s>0$ the freedom is larger. The root, the idempotent basis and its representative are all presentation.
 
 ## The Interpretations
 
@@ -209,7 +205,7 @@ Read: $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ says that applying t
 
 In the matrix image the reading is exact. An idempotent is a rank-one projection, so it is a pure state and a projector of that state at once. The two roles are not analogous; they are the same element seen from the two sides of the module.
 
-The three faces of minimality are one face. A rank-one matrix, a minimal left ideal, and a Peirce decomposition with four lines of dimension one are three descriptions of the same cut. A reader who needs one of them can use whichever is convenient, and the entry does not choose between them.
+The three faces of minimality are one face. A rank-one matrix, a minimal left ideal, and a corner decomposition with four lines of dimension one are three descriptions of the same cut. A reader who needs one of them can use whichever is convenient, and the entry does not choose between them.
 
 The boundary. The equation $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ is relative to the plain product. With another of the four general products the same equation has a different solution set, and its idempotents are other objects. The entry uses the plain product throughout and says so where it matters.
 
@@ -265,9 +261,9 @@ $$
 \mathbb{B}=S_+\oplus S_-,\qquad S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm} .
 $$
 
-Each ideal is closed under left multiplication and irreducible under it. That is what makes it a module: an element acting on it cannot produce a smaller invariant subspace. In the matrix model the two ideals are the two columns, so the module is literally the space of spinors of one handedness.
+Each ideal is closed under left multiplication and irreducible under it. That is what makes it a module: an element acting on it cannot produce a smaller invariant subspace. In the matrix model the two ideals are the two columns, so the module is literally the space of spinors of one handedness. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
-The two ideals are isomorphic and distinct. A nonzero map of simple modules is an isomorphism, and right multiplication by the companion nilpotent provides one. So the two ideals carry the same representation and are not the same subspace. This is why a chirality is a position in the algebra and not a label on a spinor.
+The two ideals are isomorphic and distinct. A nonzero map of simple modules is an isomorphism, and right multiplication by the companion nilpotent provides one. So the two ideals carry the same representation and are not the same subspace. This is why a grading is a position in the algebra and not a label on a spinor.
 
 **The algebra is simple, so there is no two-sided carrier.** Its only two-sided ideals are $0$ and $\mathbb{B}$, and $\mathbb{B}$ is reducible. Hence every carrier of the multiplication is a minimal left ideal, and the algebra is the sum of its carriers and is never one of them.
 
@@ -285,7 +281,7 @@ The physical reading is that a quantisation axis is a choice of frame and not a 
 
 The boundary. The transitivity is the transitivity of the *unit real* quaternions, so it is a statement about rotations of the axis and not about all units. And the axis does affect the weight string of a generator, which is a statement about the matrix in a basis and not about the ideal.
 
-### I.3.g — The Peirce Corners Are the Four Blocks of a Reading
+### I.3.g — The Corners Are the Four Blocks of a Reading
 
 Read: cutting by one idempotent splits the algebra into two sides, and cutting by the pair splits it into four blocks: two diagonal and two mixed.
 
@@ -298,13 +294,13 @@ Read: cutting by one idempotent splits the algebra into two sides, and cutting b
 
 The two indices are the two answers. The left index says which side the element is on when it acts; the right index says which side it is on when it is acted upon. An element of a diagonal corner has the same answer twice; an element of a mixed corner has two different answers.
 
-The corner rule is the arithmetic of that. A product is non-zero only when the right index of the first factor matches the left index of the second, which is the statement that the two answers must agree before the two elements can be composed. In the matrix image it is the rule that a row index must meet a column index.
+The Corner rule is the arithmetic of that. A product is non-zero only when the right index of the first factor matches the left index of the second, which is the statement that the two answers must agree before the two elements can be composed. In the matrix image it is the rule that a row index must meet a column index.
 
 The physical reading is the population-and-coherence split. The diagonal corners are the populations and the mixed corners the coherences. Multiplying two coherences gives a population; multiplying a population by a coherence gives a coherence; multiplying two populations of different index gives zero. That is the arithmetic of interference, and the algebra imposes it with no extra input.
 
 The boundary. The four corners are four complex lines of the algebra and not four numbers of a particular state. The names population and coherence belong to the reading of one element in one basis, and a change of root mixes them.
 
-### I.3.h — The Corner Algebra Is Degenerate, and That Is Why a Chirality Has No Invertible
+### I.3.h — The Corner Algebra Is Degenerate, and That Is Why a Value Has No Invertible
 
 Read: inside one ideal the product collapses to a scalar.
 
@@ -312,15 +308,15 @@ $$
 a\tilde\Pi_{\mathrm{id}}\cdot b\tilde\Pi_{\mathrm{id}}=\varsigma_{\mathrm{prc}}(b)\,a\tilde\Pi_{\mathrm{id}},\qquad \varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z .
 $$
 
-So the ideal is not a subalgebra and has no invertible element of its own. The unit of the algebra does not lie in either ideal; the closest thing is the idempotent, which is invertible only for the elements already in the ideal's own corner. Composing two elements of one chirality does not produce a third element of that chirality in any general way: it produces a multiple of the first, with the multiple fixed by the second.
+So the ideal is not a subalgebra and has no invertible element of its own. The unit of the algebra does not lie in either ideal; the closest thing is the idempotent, which is invertible only for the elements already in the ideal's own corner. Composing two elements of one value does not produce a third element of that chirality in any general way: it produces a multiple of the first, with the multiple fixed by the second.
 
 The functional $\varsigma_{\mathrm{prc}}$ is the trace-like object of the cut and it is not multiplicative. $\varsigma_{\mathrm{prc}}(\vec e_x\vec e_y)=-i$ while $\varsigma_{\mathrm{prc}}(\vec e_x)\varsigma_{\mathrm{prc}}(\vec e_y)=0$. The failure is not an accident of the choice of axis: a multiplicative functional onto $\mathbb{C}$ would have a nontrivial two-sided ideal as its kernel, and the algebra has none.
 
-The physical reading is that a chirality carries no multiplicative charge. A one-dimensional representation of the algebra would be the algebraic form of an additive label that multiplies when two objects compose. There is none, so no such label exists on a chirality; the algebra's simplicity forbids it. Whatever additive quantum numbers the physics carries are therefore not representations of this algebra on a line.
+The physical reading is that a value carries no multiplicative charge. A one-dimensional representation of the algebra would be the algebraic form of an additive label that multiplies when two objects compose. There is none, so no such label exists on a value; the algebra's simplicity forbids it. Whatever additive quantum numbers the physics carries are therefore not representations of this algebra on a line.
 
 The boundary. $\varsigma_{\mathrm{prc}}$ is complex-linear and it is a legitimate linear functional; only multiplicativity fails. A computation may use it freely as a linear map, and must not use it as a homomorphism. The trace of the matrix image is the same kind of object, and it fails in the same way.
 
-### I.3.i — The Redundancy of a Peirce Basis Is the Phase of the State Vector
+### I.3.i — The Redundancy of a Idempotent Basis Is the Phase of the State Vector
 
 Read: completing the cut to a basis needs one point in each mixed line, and the choice is free up to a complex parameter.
 
@@ -342,7 +338,7 @@ Read: a nilpotent is pure and isotropic, so it has no scalar part and no length.
 
 The two real parts are orthogonal and of equal length. That is the whole geometry: a nilpotent is a pair of real vectors of the same length at right angles, $\tilde\Pi_{\mathrm{nil}}=r(\vec u_p+i\vec u_{p'})$. Such a pair has no invariant direction singled out, and the isotropic condition is exactly the statement that no rest frame can be erected on it.
 
-The physical reading is the massless mode. A nilpotent squares to zero, so it is annihilated by its own action; it cannot mediate a mass, because a mass is a bijection between the two chiralities and a nilpotent is a one-way map. The mode is the object that a mass term is not.
+The physical reading is the massless mode. A nilpotent squares to zero, so it is annihilated by its own action; it cannot mediate a mass, because a mass is a bijection between the two values and a nilpotent is a one-way map. The mode is the object that a mass term is not.
 
 The null four-momentum is on the cone and is not a nilpotent. A material element $\tilde R_\Phi=ir'_te_t+\vec r$ has $N=-(r'_t)^2+\lvert\vec r\rvert^2$, so the null momenta have vanishing norm and are zero divisors. A nilpotent needs $Q_t=0$ as well, that is $r'_t=0$, and then nullness forces $\vec r=0$: the only nilpotent of the material sector is zero. Every non-zero null momentum therefore lies in the zero-divisor set and outside the nilpotent cone, and a computation that identifies the two sets is wrong.
 
@@ -350,9 +346,9 @@ The null four-momentum is on the cone and is not a nilpotent. A material element
 
 The boundary. The mode reading gives the nilpotent no dynamics. It says that a square-zero element is a one-way step; it does not say what steps, and the differential, the supercharge and the lattice of rungs are the subject of the entry on the modules and of the archive article that treats them.
 
-### I.3.k — The Peirce Basis Is Lightlike Throughout
+### I.3.k — The Idempotent Basis Is Lightlike Throughout
 
-Read: all four elements of a Peirce basis have vanishing norm.
+Read: all four elements of a idempotent basis have vanishing norm.
 
 $$
 N(\tilde\Pi_{\mathrm{id},+})=N(\tilde\Pi_{\mathrm{id},-})=N(\vec\Pi_{\mathrm{nil},-+})=N(\vec\Pi_{\mathrm{nil},+-})=0 .
@@ -376,7 +372,7 @@ $$
 
 The two numbers do not depend on the root. This is the theorem: $r$ and $s$ are the singular values, and every root gives the same pair. So the intrinsic data of the element is a pair of non-negative numbers with $r\ge s$, exactly as a two-level state has two eigenvalues and a matrix has two singular values.
 
-The root, the Peirce basis and its representative are all presentation. They do not enter the numbers, they enter only the way the middle factor is displayed. This is the cleanest statement in the category of what an element *is* and what is a choice of frame.
+The root, the idempotent basis and its representative are all presentation. They do not enter the numbers, they enter only the way the middle factor is displayed. This is the cleanest statement in the category of what an element *is* and what is a choice of frame.
 
 The physical reading is a Schmidt decomposition. A pair $(r,s)$ with $r\ge s\ge0$ is a pair of amplitudes; their ratio is a population ratio; their normalisation is a scale. The unitaries are the two changes of frame, and the root labels the basis in which the off-diagonal entries vanish.
 
@@ -403,10 +399,10 @@ Two readings are labelled and not proved. The identification of the Hermitian id
 - An idempotent generates a minimal left ideal of complex dimension two, and the algebra is the direct sum of the two ideals at an axis.
 - The algebra is simple, so every module is a minimal left ideal and the algebra itself is never a module.
 - The axis is a parameter, not a datum: all minimal left ideals have one type and the unit real quaternions are transitive on them.
-- The Peirce corners are four complex lines obeying $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$, and they are graded by parity.
-- The Peirce functional $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$ is linear and not multiplicative, and its failure is the simplicity of the algebra.
-- The whole Peirce basis lies on the isotropic cone.
-- A Peirce basis is fixed up to a one-parameter complex representative, and the fixing condition is the ray freedom of the state vector.
+- The corners are four complex lines obeying $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$, and they are graded by parity.
+- The diagonal functional $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$ is linear and not multiplicative, and its failure is the simplicity of the algebra.
+- The whole idempotent basis lies on the isotropic cone.
+- A idempotent basis is fixed up to a one-parameter complex representative, and the fixing condition is the ray freedom of the state vector.
 - Every element factorises as $\tilde U(re_t+s\tilde Z)\tilde V^{*}$ with $r,s$ its singular values, independent of the root.
 - The two-outcome observables are the Hermitian roots; the pure states are the Hermitian idempotents; the mixed states are neither.
 
@@ -421,9 +417,9 @@ Two readings are labelled and not proved. The identification of the Hermitian id
 | $\vec u,\vec a,\vec b$ | real unit vectors, with $\vec u$ the axis and $\vec a,\vec b$ completing it |
 | $\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec a+\vec b)$, $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec a-\vec b)$ | the companion nilpotents |
 | $S_{\pm}(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ | the minimal left ideals at the axis |
-| $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ | the four Peirce corners |
-| $\mathcal{B}(\vec u)$ | the Peirce basis at the axis |
-| $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$ | the Peirce functional |
+| $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ | the four corners |
+| $\mathcal{B}(\vec u)$ | the idempotent basis at the axis |
+| $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$ | the diagonal functional |
 | $A_0,A_1$ | the diagonal and mixed parts of the graded decomposition |
 | $r\ge s\ge0$ | the two numbers of the special decomposition; $r+s$, $r-s$ are the singular values |
 

@@ -87,7 +87,7 @@ because setting a coupling to zero moves no dimension.
 
 **Which one the article compares.** The loop part. Both rows of the comparison are one-loop coefficients at the same
 field, so the cut cancels out of the ratio and the article does not have to price it. A reader who wants the cut's
-price has it in [the static corner](the-static-corner-used-and-never-named.html), whose table prices every cut of the
+price has it in [The Static Corner, Used and Never Named](the-static-corner-used-and-never-named.html), whose table prices every cut of the
 corner and marks the derivative cut as the dimension-four truncation; the value does not move that price.
 
 **Why the case can still have an error bar at all.** Because it is exact in the gauge sector and truncated in the

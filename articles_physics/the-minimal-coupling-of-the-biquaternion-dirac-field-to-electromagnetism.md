@@ -55,7 +55,7 @@ $$
 \tilde{Ξ} = \tilde{Ξ}_{L} + \tilde{Ξ}_{R} .
 $$
 
-The subscript names one of two components and no more. It belongs to the element and not to the equation: a general element, a product, an invertible element and a field all carry it. The two components are exactly two, and only the zero element carries both values. The value is read from the chirality basis operator of the declared frame (*Special Element Conventions*, §*The Chirality Convention*); the article writes the value and never computes it.
+The subscript names one of two components and no more. It belongs to the element and not to the equation: a general element, a product, an invertible element and a field all carry it. The two components are exactly two, and only the zero element carries both values. The value is read from the chirality basis operator of the declared frame (*Special Element Conventions*, §*The Value Convention*); the article writes the value and never computes it.
 
 Three facts about the letters are used below. The first two are the convention's own statement, and the third follows from the first.
 
@@ -108,7 +108,7 @@ $$
 \tilde{Ξ} \;\longmapsto\; \tilde\nabla_\Phi\tilde{Ξ} +2\pi i\,ϙ\,\tilde{A}_{\Phi}\,\tilde{Ξ},
 $$
 
-that is, $\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi}$ acting by **left multiplication**. Applied to the free Dirac equation in its linear form, the prescription gives the **minimally coupled biquaternion Dirac equation**
+that is, $\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi}$ acting by **left multiplication**. Applied to the free Dirac equation in its linear form, the prescription gives the **minimally coupled biquaternion Dirac equation**  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 \boxed{\ \tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 2\pi\nu_m\,\tilde{Ξ}_{L}, \qquad (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\,\tilde{Ξ}_{R}\ }

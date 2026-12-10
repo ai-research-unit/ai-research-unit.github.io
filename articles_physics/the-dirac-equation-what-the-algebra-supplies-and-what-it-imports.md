@@ -11,7 +11,7 @@ This article separates the three. It takes the equation apart into the ingredien
 
 The discipline is the corpus's: a claim of derivation is a claim that the entry can be recomputed from the definitions in this article's references, on an element and not on a family of elements. An entry that cannot be recomputed that way is not derived, however natural its notation makes it look.
 
-**The answer, stated at the outset.** The operator is derived. The pair is derived. The mass term's **shape** is derived, its **value** is imported. The carrier is derived up to the choice of one minimal left ideal, which is represented. The dispersion and the spin sums are derived; the normalisation is chosen. The minimal coupling is derived; the charge is imported. The tree-level $g=2$ is derived; the anomaly is outside. The promotion to a quantum field is transcribed rather than derived. The number of generations is imported. The equation is therefore neither a derivation of the Standard Model nor a redescription of it: it is a derivation of the equation's grammar with the Standard Model's numbers left where they were found.
+**The answer, stated at the outset.** The operator is derived. The pair is derived. The mass term's **shape** is derived, its **value** is imported. The carrier is derived up to the choice of one closed subspace, which is represented. The dispersion and the spin sums are derived; the normalisation is chosen. The minimal coupling is derived; the charge is imported. The tree-level $g=2$ is derived; the anomaly is outside. The promotion to a quantum field is transcribed rather than derived. The number of generations is imported. The equation is therefore neither a derivation of the Standard Model nor a redescription of it: it is a derivation of the equation's grammar with the Standard Model's numbers left where they were found.
 
 ## The Operator
 
@@ -79,6 +79,8 @@ The discipline is the corpus's: a claim of derivation is a claim that the entry 
 ## What Would Move an Entry
 
 An entry moves from imported to derived only when a computation in the algebra returns its value and not merely its shape. Three would be decisive, and none is available: a derivation of a mass ratio, which would turn the mass column into a prediction; a derivation of the charge quantum, which would fix the coupling rather than its form; and a derivation of the generation count, which would need a structure the algebra does not have — the ceiling named in *What the Biquaternion Algebra Cannot Do*. Until one of them exists, the honest description of the corpus is the one this table gives: the equation's grammar is derived, the Standard Model's numbers are imported, and the difference between the two columns is the difference between a reformulation and a theory of the values.
+
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ## Summary
 

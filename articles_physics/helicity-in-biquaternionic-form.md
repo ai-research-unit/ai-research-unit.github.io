@@ -39,7 +39,7 @@ and the **helicity** of a state is its eigenvalue $\frac{1}{2\pi}\,h$, in units 
 
 Two consequences are worth naming. **Spin is a property of the carrier; helicity is a property of the state.** The carrier fixes the list, the axis orders it, the state selects a member. **The list is the same at every axis**, so a rotation cannot change the values available, only which of them a given state carries; that is the content of the rotation law below.
 
-$\digamma_{\mathrm{hlc}}$ is an observable and not a generator: its action on an element of the carrier is a left multiplication, and that is the sense in which the algebra supplies it as an element rather than as a matrix.
+$\digamma_{\mathrm{hlc}}$ is an observable and not a generator: its action on an element of the carrier is a left multiplication, and that is the sense in which the algebra supplies it as an element rather than as a matrix. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **Two collisions of the letter.**
 
@@ -166,7 +166,7 @@ $$
 \mathsf{M}_2(\tilde P_{\Phi})=i\left(E\,I_2-\vec p_\Phi\cdot\boldsymbol\sigma\right),
 $$
 
-of rank exactly one. The matrix in parentheses, $p_{\alpha\bar\beta}=E\,\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$, is the standard spinor-helicity bispinor, Hermitian, of determinant $E^2-\vec p^{\,2}=m^2$, and rank one exactly at $m=0$. The factor $i$ is the framework's $i r'_t$ convention; with $\tilde H_\Psi=-i\tilde P_{\Phi}\in\mathbb{B}_{\Psi}$ one has $\mathsf{M}_2(\tilde H_\Psi)=p_{\alpha\bar\beta}$ exactly.
+of rank exactly one. The matrix in parentheses, $p_{\alpha\bar\beta}=E\,\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$, is the standard spinor-helicity matrix, Hermitian, of determinant $E^2-\vec p^{\,2}=m^2$, and rank one exactly at $m=0$. The factor $i$ is the framework's $i r'_t$ convention; with $\tilde H_\Psi=-i\tilde P_{\Phi}\in\mathbb{B}_{\Psi}$ one has $\mathsf{M}_2(\tilde H_\Psi)=p_{\alpha\bar\beta}$ exactly.
 
 ## Rank One Is Factorisability
 
@@ -231,7 +231,7 @@ Two qualifications are kept explicit. The full little group of a massless partic
 
 It is tempting to say that the massive case follows from the massless one by continuity. It does not, and the algebra shows why in one line.
 
-For $m\neq0$ the matrix $\mathsf{M}_2(\tilde P_{\Phi})$ is invertible and of rank two, so there is no one-term factorisation; the massive bispinor needs two,
+For $m\neq0$ the matrix $\mathsf{M}_2(\tilde P_{\Phi})$ is invertible and of rank two, so there is no one-term factorisation; the massive case needs two,
 
 $$
 p_{\alpha\bar\beta}=\varpi_{\mathrm{twz},\alpha}\bar\varpi_{\mathrm{twz},\bar\beta}+\mu_\alpha\bar\mu_{\bar\beta},
@@ -282,7 +282,7 @@ In the algebra the mass is the pair that exchanges the two chiral parts, central
 - **The doubling.** Whether both helicities are present is a property of the field.
 - **The choice of carrier.** Which particle uses which carrier — the electron the fundamental module, the photon the adjoint — is physics and not algebra.
 - **The amplitude calculus.** The Parke–Taylor formula, the group structure and the momentum-conservation constraints are transcribed, not derived.
-- **A massive spinor-helicity extension.** The two-term bispinor and its $SU(2)$ little group are not developed.
+- **A massive spinor-helicity extension.** The two-term factorisation and its $SU(2)$ little group are not developed.
 
 ## Summary
 

@@ -248,6 +248,6 @@ renormalisation group, and its largest visible error is the whole measured runni
 - [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html). The slot this article leaves empty.
 - [The Regulator and the Subtraction](the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html). The counterterms the corner does not need.
 - [The Gauge Identity, the Anomaly and the Axioms of Electrodynamics](the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics.html). The triangle in full.
-- [The Anomaly the Corner Cannot Compute](the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html). The same slot in the corner where the loop survives.
+- [The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle](the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html). The same slot in the corner where the loop survives.
 - [The Tree Amplitudes of QED](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The cross sections that remain.
 - [The Direction the Remainder Grows](the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html). The sign of the coefficient that is zero here.

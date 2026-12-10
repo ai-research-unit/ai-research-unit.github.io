@@ -31,7 +31,7 @@ $$
 \qquad
 (\tilde\nabla_\Phi)^{\natural}=e_t\frac{\partial}{\partial R_t}-\vec e_x\frac{\partial}{\partial R_x}-\vec e_y\frac{\partial}{\partial R_y}-\vec e_z\frac{\partial}{\partial R_z},
 $$
-and on $\mathbb{B}_{\Phi}$ the time derivative reads $\partial/\partial R_t=-i\partial/\partial r'_t$ (*Operator and Calculus Conventions*, §*The Gradient*). The d'Alembertian is the quaternionic norm of the gradient, $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$, which on $\mathbb{B}_{\Phi}$ is $\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$. The pseudoscalar is $\omega=-\vec e_z$, with $\omega^2=-e_t$; it anticommutes with $\vec e_x$ and $\vec e_y$ and commutes with $\vec e_z$ (*Special Element Conventions*, §*The Chirality Convention*). A contraction of the derivative with a field is the quaternionic form $\langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural}=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi})$, an explicit sum over the four coordinates. The chiral pair is written as two first-order equations,
+and on $\mathbb{B}_{\Phi}$ the time derivative reads $\partial/\partial R_t=-i\partial/\partial r'_t$ (*Operator and Calculus Conventions*, §*The Gradient*). The d'Alembertian is the quaternionic norm of the gradient, $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$, which on $\mathbb{B}_{\Phi}$ is $\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$. The pseudoscalar is $\omega=-\vec e_z$, with $\omega^2=-e_t$; it anticommutes with $\vec e_x$ and $\vec e_y$ and commutes with $\vec e_z$ (*Special Element Conventions*, §*The Value Convention*). A contraction of the derivative with a field is the quaternionic form $\langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural}=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi})$, an explicit sum over the four coordinates. The chiral pair is written as two first-order equations,
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},
 \qquad
@@ -77,7 +77,7 @@ $$
 $$
 Each member acts by left multiplication, and the mass pairs the two values. Applied twice, the pair gives the scalar equation $\Box_\Phi\tilde{Ξ}=4\pi^{2}\nu_m^{2}\tilde{Ξ}$ on each value, because $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$. That is the whole of the mass, and it is why the article never writes a one-field first-order equation with a mass: in this algebra there is none. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
-**The pseudoscalar.** The chirality of the frame is the element
+**The pseudoscalar.** The value of the frame is the element
 $$
 \omega=-\vec e_z,\qquad \omega^2=-e_t,\qquad \omega\omega^{\natural}=-e_t ,
 $$
@@ -148,7 +148,7 @@ $$
 \qquad
 \tilde J_{\Phi,5}\ \text{the axial current},
 $$
-because the derivative of the rotation at $\alpha=0$ puts $\omega$ on the right of each of the four components of $\tilde\nabla_\Phi\alpha$. The pseudoscalar therefore stands on the right of the field, exactly where the chirality belongs, and the contraction is the explicit sum $\langle\tilde\nabla_\Phi\alpha,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}(\partial\alpha/\partial R_{\imath})J_{5\imath}$, per the corpus's rule that a contraction names its index. Under the *global* rotation the term is absent, which is the classical statement. A mass term is not invariant,
+because the derivative of the rotation at $\alpha=0$ puts $\omega$ on the right of each of the four components of $\tilde\nabla_\Phi\alpha$. The pseudoscalar therefore stands on the right of the field, exactly where the value belongs, and the contraction is the explicit sum $\langle\tilde\nabla_\Phi\alpha,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}(\partial\alpha/\partial R_{\imath})J_{5\imath}$, per the corpus's rule that a contraction names its index. Under the *global* rotation the term is absent, which is the classical statement. A mass term is not invariant,
 $$
 \tilde{Ξ}_{2}^{\dagger}\,\nu_m\,\tilde{Ξ}_{2}=\nu_m\,\tilde{Ξ}^{\dagger}\tilde{Ξ}\,e^{2\alpha\omega}
 =\nu_m\,\tilde{Ξ}^{\dagger}\bigl(\cos2\alpha\,\mathbb 1+\sin2\alpha\,\omega\bigr)\tilde{Ξ},
@@ -196,7 +196,7 @@ whose scalar part is $-\Box_\Phi$ and whose remaining part is a bivector built f
 
 ## Why the Symbol Is Not an Algebra Trace
 
-**The theorem.** For every element $h$ of the algebra, the trace of a left multiplication composed with the chirality insertion vanishes:
+**The theorem.** For every element $h$ of the algebra, the trace of a left multiplication composed with the value insertion vanishes:
 $$
 \mathrm{tr}\bigl(\ell_h\,\rho_\omega\bigr)=0\qquad\text{for every }h\in\mathbb{B},
 $$
@@ -208,9 +208,9 @@ $$
 $$
 which is zero only when $\omega h$ has no scalar part: at $h=\vec e_z$ the product is $\omega\vec e_z=e_t$ and the trace is $4$. Recomputed, the right-inserted trace is exactly $0$ for $h$ equal to $e_t$, $\vec e_x$, $\vec e_y$ or $\vec e_z$, and the left-inserted one is $0$ at the first three and $4$ at $h=\vec e_z$. The rotation of this article multiplies the field on the right, so $\rho_\omega$ is the insertion the anomaly would need, and it is the one that vanishes.
 
-**The check, on the powers that matter.** The identity was recomputed in the forms in which the heat-kernel expansion would use it. All $24$ orders of the four distinct units give exactly $0$; the products of one, two and three units give exactly $0$; the four basis elements give exactly $0$; and the field-strength element $V=\sum_{\imath<\jmath}e_{\imath} e_{\jmath} F_{\imath\jmath}$, together with its square $V^2$, gives exactly $0$. No polynomial in the units and the field strength can produce a non-zero chirality-weighted trace, and the count is the same for the left insertion on every product of three or four units, which is the form the four-index symbol takes.
+**The check, on the powers that matter.** The identity was recomputed in the forms in which the heat-kernel expansion would use it. All $24$ orders of the four distinct units give exactly $0$; the products of one, two and three units give exactly $0$; the four basis elements give exactly $0$; and the field-strength element $V=\sum_{\imath<\jmath}e_{\imath} e_{\jmath} F_{\imath\jmath}$, together with its square $V^2$, gives exactly $0$. No polynomial in the units and the field strength can produce a non-zero grading-weighted trace, and the count is the same for the left insertion on every product of three or four units, which is the form the four-index symbol takes.
 
-**Why the frame object was needed, and what its retirement costs.** The four-index symbol is antisymmetric in four indices, so it needs four independent directions that a trace can see. In the algebra the product of four distinct units is $\pm e_t$ or $\pm\vec e_{\imath}$ and never a multiple of the pseudoscalar, so the pseudoscalar has no coefficient in it and the chirality-weighted trace is blind to it. What the source used to see it was an operator that multiplies on both sides at once, so that four directions and the chirality could meet in one product of operators. That object is a frame object and not an element of the algebra; the migration retires it, and with it goes the ability to read the four-index symbol off a trace. The corpus states the same limitation from the element side: an element has one slot, its position in the product, and the chirality operator of a frame is an operator of that frame and not an element at all (*Special Element Conventions*, §*The Chirality Convention*).
+**Why the frame object was needed, and what its retirement costs.** The four-index symbol is antisymmetric in four indices, so it needs four independent directions that a trace can see. In the algebra the product of four distinct units is $\pm e_t$ or $\pm\vec e_{\imath}$ and never a multiple of the pseudoscalar, so the pseudoscalar has no coefficient in it and the chirality-weighted trace is blind to it. What the source used to see it was an operator that multiplies on both sides at once, so that four directions and the chirality could meet in one product of operators. That object is a frame object and not an element of the algebra; the migration retires it, and with it goes the ability to read the four-index symbol off a trace. The corpus states the same limitation from the element side: an element has one slot, its position in the product, and the chirality operator of a frame is an operator of that frame and not an element at all (*Special Element Conventions*, §*The Value Convention*).
 
 **What follows.** The coefficient of the anomaly is *transcribed*, not computed from an algebra trace. The value of the regulated trace in the four-dimensional fermion module is the standard one,
 $$
@@ -296,7 +296,7 @@ $$
 \frac{1}{2!\,M^4}\ \text{for the two insertions},\qquad
 \frac{M^4}{16\pi^2}\ \text{for the coincidence kernel},
 $$
-and the two combine to $\tfrac12\cdot M^{-4}\cdot M^4/16\pi^2=1/32\pi^2$. Two insertions bring four units, and in the standard four-component module the trace over them is the four-index contraction above: $V^2$ carries $(-\tfrac{iϙ}{2})^2=-\tfrac{ϙ^2}{4}$, and the two imaginary units of the measure's exponent and of that square combine into a real density. The $M^4$ of the Gaussian and the two $M^{-2}$ of the insertions balance exactly; that balance is why the anomaly is finite and regulator independent, while a term with a different number of insertions would leave a power of $M$ behind and vanish or diverge. The same Gaussian appears in the Seeley–DeWitt expansion of the covariant sum of squares, where the coefficient is the second Seeley–DeWitt term; the anomaly uses only the field-strength part of that term. In $\mathbb{B}$ the last step is the one that fails, and not the Gaussian: the four-index contraction is what the standard module's trace supplies, and §*Why the Symbol Is Not an Algebra Trace* shows that the chirality-weighted trace of the algebra is zero for every element. The coefficient is transcribed for that reason and for no other.
+and the two combine to $\tfrac12\cdot M^{-4}\cdot M^4/16\pi^2=1/32\pi^2$. Two insertions bring four units, and in the standard four-component module the trace over them is the four-index contraction above: $V^2$ carries $(-\tfrac{iϙ}{2})^2=-\tfrac{ϙ^2}{4}$, and the two imaginary units of the measure's exponent and of that square combine into a real density. The $M^4$ of the Gaussian and the two $M^{-2}$ of the insertions balance exactly; that balance is why the anomaly is finite and regulator independent, while a term with a different number of insertions would leave a power of $M$ behind and vanish or diverge. The same Gaussian appears in the Seeley–DeWitt expansion of the covariant sum of squares, where the coefficient is the second Seeley–DeWitt term; the anomaly uses only the field-strength part of that term. In $\mathbb{B}$ the last step is the one that fails, and not the Gaussian: the four-index contraction is what the standard module's trace supplies, and §*Why the Symbol Is Not an Algebra Trace* shows that the grading-weighted trace of the algebra is zero for every element. The coefficient is transcribed for that reason and for no other.
 
 ## The Integrated Form and the Index
 
@@ -341,7 +341,7 @@ so the axial charge transported in a background is twice the index, the minus be
 | The symbol $-2\pi i\tilde\Upsilon_{\Phi}=2\pi\nu_t^{\prime}-2\pi i\vec\nu_\Phi$, with $(-2\pi i\tilde\Upsilon_{\Phi})^{\natural}(-2\pi i\tilde\Upsilon_{\Phi})=4\pi^{2}\nu_t^{\prime\,2}-\lvert2\pi\vec\nu_\Phi\rvert^2$ and $\det \ell_{-2\pi i\tilde\Upsilon_{\Phi}}=(4\pi^{2}\nu_t^{\prime\,2}-\lvert2\pi\vec\nu_\Phi\rvert^2)^2$ | **Supplied**; recomputed |
 | Rank four and kernel two on the six bivectors, with $f^2=0$ on the kernel, for null $k$ | **Supplied**, recomputed over five null wave vectors |
 | The anomaly density, proportional to the framework's invariant $I_2$ | **Supplied** through the contraction $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=+8\vec E\cdot\vec B$; the coefficient is standard |
-| The four-index symbol as a trace of the algebra | **Not supplied, and proved absent**: the chirality-weighted trace vanishes for every element |
+| The four-index symbol as a trace of the algebra | **Not supplied, and proved absent**: the grading-weighted trace vanishes for every element |
 | The functional measure $\mathcal{D}\tilde{Ξ}\,\mathcal{D}\tilde{Ξ}^{\dagger}$ and the determinant | **Not supplied**; the fermionic path-integral apparatus, cited |
 | The Fujikawa coefficient, the Seeley–DeWitt expansion, and the index relation | **Transcribed**; standard |
 | The index theorem and the zero-mode count | **Outside**; the general connection apparatus |

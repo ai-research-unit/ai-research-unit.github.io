@@ -87,7 +87,7 @@ linear divergence is absent in the gauge-invariant regulator; the surviving loga
 $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$ and splits between $Z_2$ and $\delta m$. The vertex has $D=0$ and one logarithm, and the Ward
 identity is the statement that the two logarithms are equal.
 
-**What the divergence is not.** It is not a fermion mass divergence: the fermion mass is protected by chirality at one
+**What the divergence is not.** It is not a fermion mass divergence: the fermion mass is protected by value at one
 loop only in the sense that it is proportional to $m_f$, and the proportionality is the statement that the massless
 theory stays massless. It is not a coupling divergence of the vertex alone: the vertex diverges, and its divergence
 cancels against the fermion self-energy's by the Ward identity.

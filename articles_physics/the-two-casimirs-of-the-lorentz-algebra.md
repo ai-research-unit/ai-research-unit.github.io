@@ -7,7 +7,7 @@
 
 A Casimir operator is an element of the universal enveloping algebra that commutes with every generator. Its value is therefore constant on an irreducible representation, and a complete set of Casimirs is a set of numbers that names the representation. For the Lorentz algebra there are exactly two, and this article fixes them, normalises them once, computes their eigenvalues on the $(m,n)$ carrier, and shows what the pair decides that either one alone does not.
 
-The two numbers are $m(m+1)+n(n+1)$ and $m(m+1)-n(n+1)$. The first is symmetric in the two labels and therefore cannot tell $(m,n)$ from $(n,m)$. The second is antisymmetric, and its sign is the chirality. Together they name the representation, which is what makes the $(m,n)$ table a classification rather than a list.
+The two numbers are $m(m+1)+n(n+1)$ and $m(m+1)-n(n+1)$. The first is symmetric in the two labels and therefore cannot tell $(m,n)$ from $(n,m)$. The second is antisymmetric, and its sign is the value. Together they name the representation, which is what makes the $(m,n)$ table a classification rather than a list.
 
 The article assumes *The Six Generators and Their Commutators* for the table and the first Casimir's normalisation, *The Two Commuting Complex Triples* for the split into two summands, and *The Isomorphisms and Their Dimensions* for the rank. It contrasts the two labels with the Poincaré labels of *Wigner's Classification: Two Casimirs, Three Orbits*.
 
@@ -125,7 +125,7 @@ The minus sign in the first line is not a mistake and it is worth stating in wor
 
 ### Why the Form Matters
 
-Any statement about $\mathcal{C}_1$ and $\mathcal{C}_2$ can be read as a statement about the two summands. "The pair labels the representation" becomes "one label for each summand". "The second Casimir is the chirality" becomes "the difference of the two spins". The rewriting is not decoration: it is what makes the next article's table a table of two independent half-integers.
+Any statement about $\mathcal{C}_1$ and $\mathcal{C}_2$ can be read as a statement about the two summands. "The pair labels the representation" becomes "one label for each summand". "The second Casimir is the value" becomes "the difference of the two spins". The rewriting is not decoration: it is what makes the next article's table a table of two independent half-integers.
 
 ## The Eigenvalues on $(m,n)$
 
@@ -176,7 +176,7 @@ $$
 \mathcal{C}_1(\tfrac32,\tfrac12)=\mathcal{C}_1(\tfrac12,\tfrac32),
 $$
 
-and in general every carrier is degenerate with its mirror image. A classification by $\mathcal{C}_1$ alone therefore names representations only up to parity of the labels, and that parity is exactly the chirality a physicist wants to know.
+and in general every carrier is degenerate with its mirror image. A classification by $\mathcal{C}_1$ alone therefore names representations only up to parity of the labels, and that parity is exactly the value a physicist wants to know.
 
 ### The Pair Does
 
@@ -188,7 +188,7 @@ $$
 
 and each quadratic determines its non-negative half-integer. So the map from carriers to pairs of numbers is injective, and the Casimirs are a complete set of labels.
 
-### The Sign of the Second Casimir Is the Chirality
+### The Sign of the Second Casimir Is the Value
 
 The two spinors are told apart by one sign:
 
@@ -197,7 +197,7 @@ $$
 (0,\tfrac12):\ (\mathcal{C}_1,\mathcal{C}_2)=(\tfrac34,-\tfrac34).
 $$
 
-The first is the left-handed Weyl spinor and the second the right-handed one, in the convention where $(\tfrac12,0)$ is carried by left multiplication on the spinor module. *The Spinor Representation of the Lorentz Group in Biquaternionic Form* fixes that convention and *The Spinor Module in Biquaternionic Form and Its Lorentz Action* proves which side is which; the point here is only that the distinction is a **sign** and that a single Casimir cannot carry it.
+The first is the left-handed Weyl spinor and the second the right-handed one, in the convention where $(\tfrac12,0)$ is carried by left multiplication on the spinor module. *The Spinor Representation of the Lorentz Group in Biquaternionic Form* fixes that convention and *The Spinor Module in Biquaternionic Form and Its Lorentz Action* proves which side is which; the point here is only that the distinction is a **sign** and that a single Casimir cannot carry it. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ### A Worked Check
 
@@ -224,7 +224,7 @@ The Poincaré Casimirs cannot be built from the Lorentz generators alone, becaus
 | built from | $J,K$ only | $P$ and $M$, with $W$ |
 | eigenvalues | a pair of half-integers $(m,n)$ | a mass and a spin $(m,s)$ |
 | carrier | finite-dimensional | infinite-dimensional, unitary |
-| names | the field's chirality content | the particle |
+| names | the field's value content | the particle |
 
 ### What Each Label Means
 

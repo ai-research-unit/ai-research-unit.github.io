@@ -147,7 +147,7 @@ $$
 \text{(complex dimension 3 + 3 = 6).}
 $$
 
-The two factors are the two chiral halves of the complexified rotation group; in the algebra they correspond to left and right multiplication. This is the complex group of the biquaternion norm. It is not the Lorentz group: it acts on the complexified four-vector space, and its two $SL(2,\mathbb{C})$ factors are independent.
+The two factors are the two values of the complexified rotation group; in the algebra they correspond to left and right multiplication. This is the complex group of the biquaternion norm. It is not the Lorentz group: it acts on the complexified four-vector space, and its two $SL(2,\mathbb{C})$ factors are independent.
 
 ## The Real Slice and the Minkowski Form
 

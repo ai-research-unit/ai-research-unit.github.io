@@ -2,7 +2,7 @@
 
 ## Introduction
 
-One operator is written in nine shapes in this corpus, across thirty-four articles. The shapes are not spellings of one array. They differ in what the connection is (a central scalar, an algebra element, a matrix, a link variable), in which side the field is multiplied from, and in whether the derivative is taken before or after the field is split into two chiral halves. Two articles on the same subject can be written in two different shapes, and a reader who takes the letter for the object will substitute one for the other and be wrong.
+One operator is written in nine shapes in this corpus, across thirty-four articles. The shapes are not spellings of one array. They differ in what the connection is (a central scalar, an algebra element, a matrix, a link variable), in which side the field is multiplied from, and in whether the derivative is taken before or after the field is split into the two values. Two articles on the same subject can be written in two different shapes, and a reader who takes the letter for the object will substitute one for the other and be wrong.
 
 The object itself is fixed. The covariant derivative is the gradient with the connection added, and the reason it exists is stated in *The Minimal Coupling in Biquaternionic Form*: requiring $D_2(\lambda\tilde{Ξ}^{\mathrm{sp}})=\lambda D\tilde{Ξ}^{\mathrm{sp}}$ for a central phase forces $\tilde A_2=\tilde A-\tilde\nabla\Gamma$, and the connection is the price of that requirement. Everything else in this inventory is a variation on where the connection sits and on which side the multiplication acts.
 
@@ -202,6 +202,8 @@ Seven objects carry one of the letters, and none is the covariant derivative. Ea
 **The last row is the one that matters most for a search.** The glyph $\tilde D$ occurs in ten physics articles as the locally covariant derivative, in eight mathematics articles as the convective derivative, and in two more mathematics articles as a generic element. The tilde and the position are the same in all three. The mathematics articles use $\bar s_{\imath}$ and the unbarred $s$ for the multipliers, so the object is a directional derivative in the direction of an element, not a connection. Anything counted by glyph alone will add the two together.
 
 **The measure is the easiest collision to avoid, because the letter is calligraphic and the covariant derivative is not.** The corpus writes $\mathcal{D}$ for the measure and $D$ or $\tilde D$ for the operator, and it keeps the two apart everywhere except in the Fujikawa display, where both occur in one equation and the context separates them.
+
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ## Summary
 

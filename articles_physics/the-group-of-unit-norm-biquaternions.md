@@ -112,7 +112,7 @@ The three descriptions are one element read three ways:
 |---|---|---|
 | unit norm | one complex equation on eight real coordinates | the set, with no frame |
 | Hermitian pair of factors | a positive Hermitian factor and a unitary factor | the boost and the rotation, and the Cartan word |
-| Hermitian pair of spinors | two columns with pairing one | the module and its two chiral halves |
+| Hermitian pair of spinors | two columns with pairing one | the module and its the two values |
 
 ## The Dimension Count
 

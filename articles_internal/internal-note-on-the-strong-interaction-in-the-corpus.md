@@ -286,7 +286,7 @@ and its conservation is an identity, not an equation of motion. Baryon number is
 
 **13. The Lagrangian and the Axion..** Kinetic term, periodic potential, and $aF\tilde F/f_a$ as a total derivative; the variation as $\Box_\Phi a+V'(a)=g_s^{2}F\tilde F/(32\pi^{2}f_a)$; periodicity consistent with the anomaly because the topological charge is an integer. (the CP-odd sector's action)
 
-**14. The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form..** The chirality-odd bilinear; the massless equation's two phases; the identification $m\leftrightarrow-2G\langle\tilde\Xi^*iR_{\mathrm{axf},\vec e_x}\tilde\Xi\rangle$; and the gap left visible — no colour, so no account of why the condensate forms. (what the condensate is, given that it forms)
+**14. The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form..** The value-odd bilinear; the massless equation's two phases; the identification $m\leftrightarrow-2G\langle\tilde\Xi^*iR_{\mathrm{axf},\vec e_x}\tilde\Xi\rangle$; and the gap left visible — no colour, so no account of why the condensate forms. (what the condensate is, given that it forms)
 
 **15. The Neutron in Biquaternionic Form..** The neutral spin-$\tfrac12$ field with zero charge operator; the magnetic moment as a neutral field's normalisation; and the boundary — a representation and not a composite of three coloured constituents. (the neutral hadron as a field)
 

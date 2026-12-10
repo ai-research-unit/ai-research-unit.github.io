@@ -165,8 +165,8 @@ conserve them in the combination the little-group scaling allows. The scalar, ha
 supplied a third, zero-helicity external state and would have made the all-plus amplitudes nonzero at tree level
 through $\Xi$-exchange. The case's cleaner helicity structure is the scalar's absence read in the amplitudes.
 
-**The fermion's part.** The massless fermion's two helicities are the two chiralities, and the vertex
-$L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$ preserves the chirality in the massless limit. The case's four Dirac fields therefore
+**The fermion's part.** The massless fermion's two helicities are the two values, and the vertex
+$L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$ preserves the value in the massless limit. The case's four Dirac fields therefore
 contribute four independent helicity pairs and no chirality mixing.
 
 **The check the structure permits.** A helicity amplitude is a function of the spinor products $\langle ij\rangle$

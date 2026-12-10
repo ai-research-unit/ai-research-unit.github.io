@@ -218,7 +218,7 @@ and each triple closes as a complex rotation algebra while commuting with the ot
 
 An irreducible finite-dimensional representation of the complexified algebra is a tensor product of one representation of the first summand with one of the second, and each summand's irreducible representations are labelled by a half-integer. The label is therefore a pair $(m,n)$, and that pair is the whole classification. *The Finite-Dimensional Representations and Their Unitarity Defect* gives the dimensions and the tensor products; *The Two Casimirs of the Lorentz Algebra* gives the two numbers that name the pair.
 
-The summands are also what the two chiralities mean. The first summand's fundamental representation is $(\tfrac12,0)$ and the second's is $(0,\tfrac12)$, and those two are the two Weyl spinors. The pair $(m,n)$ is not a pair of spins of one object; it is one label for each of the two independent complex algebras.
+The summands are also what the two values mean. The first summand's fundamental representation is $(\tfrac12,0)$ and the second's is $(0,\tfrac12)$, and those two are the two Weyl spinors. The pair $(m,n)$ is not a pair of spins of one object; it is one label for each of the two independent complex algebras.
 
 ## Why No Physical Prediction Depends on the Pauli Convention
 

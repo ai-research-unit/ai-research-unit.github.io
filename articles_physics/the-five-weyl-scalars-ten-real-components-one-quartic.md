@@ -11,7 +11,7 @@ This article does four things with the five scalars, and separates them. It comp
 
 The separation that governs the article is stated once and holds to the end. The algebra hosts $\mathrm{sym}^4 S$, because it hosts $S$. It does not determine which element of $\mathrm{sym}^4 S$ a given spacetime produces. Everything below that is representation theory is therefore independent of that gap; everything that classifies a particular spacetime is not.
 
-The tetrad is the one of the companion article, $l=\sigma\tilde\Pi_{\mathrm{id},1}$, $n=\sigma\tilde\Pi_{\mathrm{id},2}$, $m=\sigma x$, $\bar m=\sigma y$ with $\sigma=\sqrt2\,i$, normalized so that $l\cdot n=-1$ and $m\cdot\bar m=+1$ with all other inner products zero. The dyad behind it is $\{o,o'\}$, with $o$ the first and $o'$ the second element.
+The tetrad is the one of the companion article, $l=\sigma P_1$, $n=\sigma P_2$, $m=\sigma x$, $\bar m=\sigma y$ with $\sigma=\sqrt2\,i$, normalized so that $l\cdot n=-1$ and $m\cdot\bar m=+1$ with all other inner products zero. The dyad behind it is $\{o,o'\}$, with $o$ the first and $o'$ the second element; $P_{1,2}=\tfrac12(e_t\pm i\vec u)$ are the two value projectors.
 
 ## The Weyl Scalars
 

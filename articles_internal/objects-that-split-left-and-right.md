@@ -76,7 +76,7 @@ $$
 - [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html): the classification, and the limit of the two copies.
 - [Exercise: Chirality and the Weyl Spinors](../articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html): the two values computed on worked examples.
 - [Canonical Quantization of the Biquaternion Dirac Field](../articles_physics/the-spin-statistics-theorem-in-biquaternionic-form.html): the field as an element in its two halves, the anticommutators.
-- [Special Element Conventions](../articles_physics/special-element-conventions.html), §*The Chirality Convention*: the definition the corpus writes by default.
+- [Special Element Conventions](../articles_physics/special-element-conventions.html), §*The Value Convention*: the definition the corpus writes by default.
 - [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html): the mathematics, including the congruence $\mathsf C L(a^{\natural})\mathsf C=R(a)$.
 
 ### 2. The Operator Algebra Itself
@@ -277,7 +277,7 @@ The article's result is that this basis operator is **nilpotent exactly at** $|g
 
 **The split.** $S=(\tfrac12,0)$ and $\bar S=(0,\tfrac12)$ are the two inequivalent conjugate representations of the Lorentz group, and a twistor is a pair, one spinor of each chirality. The article separates the two reasons a pair appears: **parity**, which makes a single Weyl spinor a complete but parity-violating theory, and **incidence**, which makes the second spinor the dual of the first rather than a second field.
 
-**Relation to the Dirac case.** The split is the Dirac one, and the entry is here for its **limit**: the spinor halves are inequivalent as well, and it is the reason $SU(2)_L\times SU(2)_R$ cannot be read off the Dirac field. The algebra's two chiral halves are copies of $S$; the inequivalent partner is the conjugate module, a different object.
+**Relation to the Dirac case.** The split is the Dirac one, and the entry is here for its **limit**: the spinor halves are inequivalent as well, and it is the reason $SU(2)_L\times SU(2)_R$ cannot be read off the Dirac field. The algebra's the two values are copies of $S$; the inequivalent partner is the conjugate module, a different object.
 
 **Corpus.**
 

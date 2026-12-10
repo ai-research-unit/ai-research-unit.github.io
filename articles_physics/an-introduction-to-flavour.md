@@ -15,7 +15,7 @@ A warning before the reader starts, because the vocabulary is the weak sector's.
 
 This article is about that second copy and the third. It asks what distinguishes a generation from its neighbours, and it gets exactly three answers. Charge, the triplet index, weak isospin and $B-L$ are the same in all three columns, so they cannot distinguish anything. Mass differs, lifetime differs, and the decay pattern differs. Those three differences are the whole of flavour, and the first task is to show that they are not three independent things.
 
-The order of the article follows the order of the argument. *Three Words, Used Precisely* fixes the vocabulary. *Why the Index Is Inert* shows why no symmetry measurement can see the generation index at all, which is the structural fact the rest depends on. *The Sixteen Rows* and 4 draw the table and separate the six independent masses from the eighteen entries that the triplet index and chirality multiply them into. *Mass: the Column the Model Does Not Compute*, 6 and 7 take the three handles one at a time. *How Each Handle Is Seen* says what each handle looks like in a detector. *The One Sharp Prediction: Sameness* and 10 record the one sharp prediction the model makes in this sector and the one place where a flavour label is measured to change.
+The order of the article follows the order of the argument. *Three Words, Used Precisely* fixes the vocabulary. *Why the Index Is Inert* shows why no symmetry measurement can see the generation index at all, which is the structural fact the rest depends on. *The Sixteen Rows* and 4 draw the table and separate the six independent masses from the eighteen entries that the triplet index and value multiply them into. *Mass: the Column the Model Does Not Compute*, 6 and 7 take the three handles one at a time. *How Each Handle Is Seen* says what each handle looks like in a detector. *The One Sharp Prediction: Sameness* and 10 record the one sharp prediction the model makes in this sector and the one place where a flavour label is measured to change.
 
 A companion article, [The Excitation Ladder Theory of Flavour](the-excitation-ladder-theory-of-flavour.html), takes the same three handles and asks whether the columns are levels of one tower. That question is deliberately absent here. This article is the introduction, and an introduction should leave the reader with the phenomena and no theory of them.
 
@@ -94,7 +94,7 @@ The charge column does not change across a row. That is *Why the Index Is Inert*
 
 The name, mass and lifetime columns do not change between a row and its copies. Rows 3, 5, 7 carry one number three times, because the strong group is unbroken and the three lines are one particle.
 
-The same columns do not change between a chiral pair. Rows 2 and 10 carry one number twice, because a mass is a property of the Dirac particle and not of a chirality.
+The same columns do not change between a chiral pair. Rows 2 and 10 carry one number twice, because a mass is a property of the Dirac particle and not of a value.
 
 So the sixteen rows carry four distinct masses per generation, and twelve distinct masses in the whole table: nine electrically charged fermion masses and three neutrino masses. That is the entire flavour content of the measured table, and it is what the three handles below have to explain. This model supplies none of the twelve numbers, and the one it does supply, $m_{\ell}=3m_{q}$ at the traceless point, is wrong by a factor $27$ in [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html).
 
@@ -271,7 +271,7 @@ Every number below was recomputed from the values in *The Sixteen Rows* before i
 |---|---|---|
 | one charge across a row | $Q$ column, rows $e$ and $u$ | equal |
 | one mass across three lines | the three copies of $u$ | one number |
-| one mass across two chiralities | $e_L$ and $e_R$ | one number |
+| one mass across two values | $e_L$ and $e_R$ | one number |
 | the muon-to-electron mass ratio | $105.66/0.511$ | $206.77$ |
 | the tau-to-electron mass ratio | $1776.9/0.511$ | $3477.2$ |
 | the tau-to-muon mass ratio | $1776.9/105.66$ | $16.82$ |

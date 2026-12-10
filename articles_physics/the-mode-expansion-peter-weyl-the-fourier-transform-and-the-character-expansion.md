@@ -91,7 +91,7 @@ $$
 W(t,\omega)=e^{-2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},+}+e^{+2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},-},
 $$
 
-and the transform of an algebra-valued function is a pair of ordinary complex transforms on the two Peirce ideals. The factorization is the abelian case of Peter–Weyl read in the coordinates the root supplies — one character per one-dimensional summand, two summands, two scalars.
+and the transform of an algebra-valued function is a pair of ordinary complex transforms on the two plane closures. The factorization is the abelian case of Peter–Weyl read in the coordinates the root supplies — one character per one-dimensional summand, two summands, two scalars.
 
 What the transform does to the equation. Differentiation becomes multiplication, and the multiplier is a biquaternion:
 
@@ -192,7 +192,7 @@ It gives the basis the quantisation consumes. The Fock space is built on the one
 
 ## Limits
 
-The biquaternion transform is not an isometry for every root. Plancherel holds for the kernel exactly when the root is Hermitian, because the Peirce split is orthogonal for the Euclidean form exactly then. For a general root the transform is not unitary, functions of vanishing norm have transforms that fail to determine them, and the inversion formula has a degenerate set on which it does not apply — the light cone read as a set of frequencies. The abelian theorem quoted above is therefore the Hermitian case of a statement that does not hold in general, and the corpus's transform is a transform of an indefinite theory.
+The biquaternion transform is not an isometry for every root. Plancherel holds for the kernel exactly when the root is Hermitian, because the split into the two values is orthogonal for the Euclidean form exactly then. For a general root the transform is not unitary, functions of vanishing norm have transforms that fail to determine them, and the inversion formula has a degenerate set on which it does not apply — the light cone read as a set of frequencies. The abelian theorem quoted above is therefore the Hermitian case of a statement that does not hold in general, and the corpus's transform is a transform of an indefinite theory.
 
 The character expansion is a strong-coupling expansion and inherits its convergence. The series in $\beta$ is asymptotic, and its truncation is a truncation in the number of plaquettes, not in the number of modes. Nothing here establishes convergence beyond the regime in which the expansion is used, and the corpus's lattice results are stated as strong-coupling results for that reason.
 

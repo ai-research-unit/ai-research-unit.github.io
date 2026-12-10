@@ -62,7 +62,7 @@ $$
 G_{\mathrm{prop}}(\tilde\Upsilon_\Phi)=\frac{1}{\mathcal N(\tilde\Upsilon_\Phi)},\qquad \mathcal N\ \text{central},
 $$
 
-and where the symbol takes values in the algebra there is no reciprocal of an element. The inverse of $L_\Sigma$ is then left multiplication by
+and where the symbol takes values in the algebra there is no reciprocal of an element. The inverse of $L_\Sigma$ is then left multiplication by  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 \Sigma^{-1}=\frac{\overline{\Sigma}}{N(\Sigma)},\qquad N(\Sigma)=\sum_{\imath}\Sigma_{\imath}^{2},

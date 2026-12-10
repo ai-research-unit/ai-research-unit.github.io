@@ -39,13 +39,13 @@ The elimination is not an approximation to the action; it is an exact Gaussian i
 
 *Third, the algebra carries the vertex and not the mass.* The $V-A$ structure is the chiral projection of the algebra's own bilinear, and it is exact; the $W$'s mass is transcribed from the electroweak sector. The article's honesty statement is that boundary.
 
-What is not new. The charged current, its $V-A$ form and every rate in the parent are standard. What the corpus contributes is the identification of the projection with the algebra's chirality and the exactness statement for the contact in the element notation.
+What is not new. The charged current, its $V-A$ form and every rate in the parent are standard. What the corpus contributes is the identification of the projection with the algebra's value and the exactness statement for the contact in the element notation.
 
 ## Conventions
 
 The conventions are restated here so that every sign below is checkable from this page. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the fermions are elements $\tilde\Xi\in\mathbb{B}$ and the bilinear pairing is $\bar{\tilde\Xi}=\tilde\Xi^{\dagger}iC_0$.
 
-The current. $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$, with $\mathrm u$ the upper and $\mathrm d$ the lower member of a doublet; $J_{-,\imath}=(J_{+,\imath})^{\dagger}$. The right multiplication by $\vec e_z$ is the corpus's chirality insertion, and the factor $(1+iR_{\vec e_z})$ is its component form.
+The current. $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$, with $\mathrm u$ the upper and $\mathrm d$ the lower member of a doublet; $J_{-,\imath}=(J_{+,\imath})^{\dagger}$. The right multiplication by $\vec e_z$ is the corpus's value insertion, and the factor $(1+iR_{\vec e_z})$ is its component form.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -67,7 +67,7 @@ $$
 
 The interaction is a product of a connection and a current and nothing else: no derivative of the $W$, no derivative of the current. That absence is what makes the elimination of the next section so simple.
 
-Why the current carries the $V-A$ structure. In the algebra the projection is the right multiplication by a unit imaginary vector, and the two chiral parts of $\tilde\Xi$ are the two eigenspaces of that insertion. The corpus's Dirac bilinear $\bar{\tilde\Xi}\bigl(i\,e_{\imath}\tilde\Xi\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$ is the component form of the object, and the algebraic statement is that the weak vertex selects one of the two chiral halves. The selection is exact: it is a projection in the algebra and not an approximation to one.
+Why the current carries the $V-A$ structure. In the algebra the projection is the right multiplication by a unit imaginary vector, and the two chiral parts of $\tilde\Xi$ are the two eigenspaces of that insertion. The corpus's Dirac bilinear $\bar{\tilde\Xi}\bigl(i\,e_{\imath}\tilde\Xi\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$ is the component form of the object, and the algebraic statement is that the weak vertex selects one of the two values. The selection is exact: it is a projection in the algebra and not an approximation to one.
 
 Why the $W$ is charged. $W_{+,\imath}$ carries one unit of electric charge and one unit of the weak ladder; its conjugate carries the opposite. The action is real because the two terms are conjugates of each other, and the factor $1/\sqrt2$ is the normalization of the ladder operators $\tau_{\pm}=(\tau_1\pm i\tau_2)/\sqrt2$.
 
@@ -81,7 +81,7 @@ The type of the coefficient. One dimensionless coupling and one mass, and their 
 
 What that means for the theory's status. The contact action is non-renormalizable by power counting, because a coupling of dimension minus two requires an infinite tower of counterterms. That is not a defect of the elimination; it is the statement that the $W$ must be restored above the scale where the expansion fails, and the restoration is the electroweak action.
 
-The selection rule. The selection rule is $SU(2)_L$ and it selects one chirality. The current contains $(1+iR_{\vec e_z})$, so only left-handed fermions couple; the right-handed components are singlets and do not. The selection is exact and it is the reason the theory is called chiral, and it is also the reason a fermion mass term is forbidden before breaking: a mass couples left to right.
+The selection rule. The selection rule is $SU(2)_L$ and it selects one value. The current contains $(1+iR_{\vec e_z})$, so only left-handed fermions couple; the right-handed components are singlets and do not. The selection is exact and it is the reason the theory is called chiral, and it is also the reason a fermion mass term is forbidden before breaking: a mass couples left to right.
 
 **What reality does not buy. Reality does not buy a rate, a mass, or a valid high-energy completion.** Three things the reality of the action does not supply:
 
@@ -135,7 +135,7 @@ Why the $W$'s own constraint does not appear. In the unitary fixing condition th
 
 ## The Structural Consequence: The Vertex Is Chiral and the Coefficient Is a Ratio of Two Numbers
 
-The statement. The interaction's structure is fixed by the algebra's chirality projection, and its strength is fixed by the ratio $g^2/M_W^2$. Neither is a new parameter: the vertex is the algebra's, and the strength is the electroweak sector's.
+The statement. The interaction's structure is fixed by the algebra's value projection, and its strength is fixed by the ratio $g^2/M_W^2$. Neither is a new parameter: the vertex is the algebra's, and the strength is the electroweak sector's.
 
 The consequence for the corpus's boundary. This is the one place where a weak-interaction statement is exact in the algebra and not transcribed. The projection is an algebraic operation and the current is an algebra bilinear, so the vertex is carried; the mass and the coupling are not. The article's status is therefore mixed in a precise sense, and the mix is stated rather than hidden.
 
@@ -147,7 +147,7 @@ What the structure predicts. The ratio $\Gamma(\pi\to e\xi_{\mathrm{neu}})/\Gamm
 
 The current's origin. Before breaking, the fermion sector is invariant under global $SU(2)_L$, and the Noether currents are $J_{a,\imath}=i\bar{\tilde\Xi}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\tau_{a}\tilde\Xi$. The ladder combinations $J_{\pm,\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ are the charged currents, and the $W$'s interaction term is the making local of exactly these.
 
-Conservation and its failure. The charged current is conserved in the massless limit and fails to be conserved when the fermions have mass, because a mass term couples the two chiralities and the current is one of them. The divergence is proportional to the mass, and that proportionality is the statement that the axial part alone is the one with the anomaly.
+Conservation and its failure. The charged current is conserved in the massless limit and fails to be conserved when the fermions have mass, because a mass term couples the two values and the current is one of them. The divergence is proportional to the mass, and that proportionality is the statement that the axial part alone is the one with the anomaly.
 
 The anomaly. The axial current's divergence contains the triangle anomaly, which cancels between the doublet's members in the Standard Model; the cancellation is the anomaly article's, and this article's contribution is that the current whose anomaly is at issue is the one the action fixing conditions.
 
@@ -166,20 +166,20 @@ Adds.
 Relabels.
 
 - *Fermi's theory.* It is not a separate theory; it is the low-energy limit of the charged-current action.
-- *The $V-A$ vertex.* It is not an empirical rule; it is the algebra's chirality projection.
+- *The $V-A$ vertex.* It is not an empirical rule; it is the algebra's value projection.
 - *The unitarity bound.* It is not a failure of the model; it is the statement of where the eliminated field must return.
 
 The distinction that matters. The action is local and the effective action is not. The elimination produces a non-local term whose expansion is the contact, and the expansion's scale is the mass that was removed.
 
 ## Open Questions
 
-Is the $(1+iR_{\vec e_z})$ projection derivable from the algebra's structure? The corpus writes it as the right multiplication by $\vec e_z$ and treats the projection as exact. Whether the choice of that unit imaginary vector is fixed by something deeper, or is a convention matching the observed chirality, is not settled.
+Is the $(1+iR_{\vec e_z})$ projection derivable from the algebra's structure? The corpus writes it as the right multiplication by $\vec e_z$ and treats the projection as exact. Whether the choice of that unit imaginary vector is fixed by something deeper, or is a convention matching the observed value, is not settled.
 
 ## Summary
 
 The action. The $W$'s Proca action plus $-\frac{g}{2\sqrt2}(W_{+}J_{+}+W_{-}J_{-})$. Varying $W$ gives its equation with the current as source; solving at low momentum gives the contact $-\frac{G_F}{\sqrt2}J_{+}J_{-}$ with $G_F/\sqrt2=g^2/(8M_W^2)$.
 
-The three findings. The contact is an exact Gaussian elimination followed by a momentum expansion, and the expansion's scale is $M_W$. The $V-A$ structure is the algebra's chirality projection and is exact. The strength is a ratio of the electroweak coupling and mass, so the four-fermion theory has no parameter of its own.
+The three findings. The contact is an exact Gaussian elimination followed by a momentum expansion, and the expansion's scale is $M_W$. The $V-A$ structure is the algebra's value projection and is exact. The strength is a ratio of the electroweak coupling and mass, so the four-fermion theory has no parameter of its own.
 
 **The boundary.** The vertex is the algebra's; the mass, the coupling and the neutral current are not.
 

@@ -44,7 +44,7 @@ The factor $-Z$ is a non-zero real scalar. It multiplies both sides, it moves ne
 
 ### Three dimensions in, four out
 
-The unknown is pure, so the domain is the three-dimensional complex vector part $\mathbb B_V$ of the algebra. The right-hand side lies in the whole algebra, of complex dimension four. The map in question is left multiplication by $2\pi i\tilde\Upsilon_\Phi$ read on $\mathbb B_V$,
+The unknown is pure, so the domain is the three-dimensional complex vector part $\mathbb B_V$ of the algebra. The right-hand side lies in the whole algebra, of complex dimension four. The map in question is left multiplication by $2\pi i\tilde\Upsilon_\Phi$ read on $\mathbb B_V$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 L_{2\pi i\tilde\Upsilon_\Phi}:\mathbb B_V\longrightarrow\mathbb B,\qquad \tilde F\longmapsto 2\pi i\tilde\Upsilon_\Phi\tilde F,

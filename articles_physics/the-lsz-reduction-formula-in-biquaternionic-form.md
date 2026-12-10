@@ -183,7 +183,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} ,
 $$
 
-in which the gradient acts by left multiplication and the mass is the pairing of the two parts. It is the pair whose Green element the propagator article inverts, and whose momentum symbol, in the second writing, is the action $\mathcal{A}_p$. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
+in which the gradient acts by left multiplication and the mass is the pairing of the two parts. It is the pair whose Green element the propagator article inverts, and whose momentum symbol, in the second writing, is the action $\mathcal{A}_p$. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **The pole is central; the residue is an action.** On a central-phase plane wave the four coefficients $p_{\imath}$ are constants, so $\mathcal{A}_p$ is a constant action and $\mathcal{A}_p^2$ is multiplication by $-N$. The equation $\mathcal{A}_p\tilde{Ξ}=m\tilde{Ξ}$ then gives
 $$

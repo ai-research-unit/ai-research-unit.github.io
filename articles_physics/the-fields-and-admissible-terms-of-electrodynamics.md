@@ -92,7 +92,7 @@ charge in the vertex is not an assumption: it is what one derivative with one co
 minimal-coupling theorem.
 
 **The fermion mass.** $\bar{\tilde{Ξ}}_f\tilde{Ξ}_f$ is one structure per species, with coefficient $m_f$. Nine charged species
-give nine masses. The mass is the only term that pairs the two chiralities, and it is the reason the free fermion's
+give nine masses. The mass is the only term that pairs the two values, and it is the reason the free fermion's
 two helicities are not separately conserved.
 
 **The scalar terms.** Three structures: the kinetic $(D_\mu\Xi)^{\natural}(D_\mu\Xi)$, the mass $\Xi^{\natural}\Xi$, and

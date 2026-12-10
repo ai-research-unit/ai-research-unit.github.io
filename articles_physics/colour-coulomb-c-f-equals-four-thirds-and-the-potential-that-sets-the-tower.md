@@ -194,7 +194,7 @@ fundamental. The linearisation's own error is $\alpha_s$, and pricing it is the 
 
 ## Further Reading
 
-- [The Corner Whose Expansion Parameter Is Another Corner's](../articles_physics/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s.html). Where $v^2$ comes from.
+- [The Corner Whose Expansion Parameter Is Another Corner's: $v$ Against $\alpha_s$](../articles_physics/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s.html). Where $v^2$ comes from.
 - [Four Coefficients and One Casimir](../articles_physics/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier.html). The tower counted.
 - [The Octet Is Repulsive](../articles_physics/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds.html). The other channel of the same equation.
 - [The Density and the Action of QCD](../articles_physics/the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html). The two terms whose static limit this is.

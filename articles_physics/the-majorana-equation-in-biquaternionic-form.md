@@ -5,7 +5,7 @@
 
 ## Introduction
 
-A **Majorana fermion** is a fermion that equals its own antiparticle. Two consequences follow at once: the field carries no conserved charge, and it carries half the coefficients of a Dirac field, because equality with its own conjugate is a condition and not a second field. The equation of such a field is the Dirac equation with the mass term pairing the field with its conjugate instead of with the other chiral half.
+A **Majorana fermion** is a fermion that equals its own antiparticle. Two consequences follow at once: the field carries no conserved charge, and it carries half the coefficients of a Dirac field, because equality with its own conjugate is a condition and not a second field. The equation of such a field is the Dirac equation with the mass term pairing the field with its conjugate instead of with the other value.
 
 This article asks what the biquaternion framework supplies for that equation, in the notation of the companion articles. The carrier is the algebra $\mathbb{B}$. The field is an **element** $\tilde{Ξ}$, a general element is written $\tilde Q$, and every statement below is a statement about elements, their products, the gradient and two conjugations. Nothing below is written as a component list, and no product of such a list enters the body.
 
@@ -33,7 +33,7 @@ Every display below is an element, a product of elements, or a conjugation of on
 $$
 \tilde{Ξ}\longmapsto-i\,\tilde{Ξ}\,\vec e_z ,
 $$
-a pure right multiplier that squares to the identity and splits the coefficient space two and two (*Special Element Conventions*, §*The Chirality Convention*). The part of value $-1$ is written $\tilde{Ξ}_{L}$ and the part of value $+1$ is written $\tilde{Ξ}_{R}$; the letters are the Dirac ones, and they are a subscript on an element and not a property of a display. Two rules come with the letters, and the article uses both:
+a pure right multiplier that squares to the identity and splits the coefficient space two and two (*Special Element Conventions*, §*The Value Convention*). The part of value $-1$ is written $\tilde{Ξ}_{L}$ and the part of value $+1$ is written $\tilde{Ξ}_{R}$; the letters are the Dirac ones, and they are a subscript on an element and not a property of a display. Two rules come with the letters, and the article uses both:
 
 - a product takes the letter of its right factor;
 - **left multiplication keeps the letter**, because $(a\tilde{Ξ})\vec e_z=a(\tilde{Ξ}\vec e_z)$ for every element $a$.

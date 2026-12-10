@@ -47,7 +47,7 @@ The metric is symmetric, because the form is symmetric: $\langle\tilde Q_1,\tild
 
 The metric is real, because the form is real on $\mathbb{B}_{\Phi}$, which is the point of the sector. An element of $\mathbb{B}_{\Phi}$ and its conjugate differ by a sign, so the scalar part of a product of two of them is real. This was checked on a hundred random material pairs, with no residual; it is the reason the metric is read from $\mathbb{B}_{\Phi}$ and not from $\mathbb{B}_{\Psi}$.
 
-The metric is a pullback, and this is the sentence that carries the article. The four frame fields are a linear map $E(x):\mathbb{R}^{4}\to\mathbb{B}_{\Phi}$, and $g$ is the form of $\mathbb{B}_{\Phi}$ pulled back along it. Nothing else is used: not the quaternionic multiplication beyond the scalar part of one product, not the two-sector decomposition, not the complex structure, not the Peirce decomposition, not the rotor action. The equation calls on the biquaternion norm and on nothing else.
+The metric is a pullback, and this is the sentence that carries the article. The four frame fields are a linear map $E(x):\mathbb{R}^{4}\to\mathbb{B}_{\Phi}$, and $g$ is the form of $\mathbb{B}_{\Phi}$ pulled back along it. Nothing else is used: not the quaternionic multiplication beyond the scalar part of one product, not the two-sector decomposition, not the complex structure, not the corner decomposition, not the rotor action. The equation calls on the biquaternion norm and on nothing else.
 
 ## Sixteen Functions, Ten Components
 

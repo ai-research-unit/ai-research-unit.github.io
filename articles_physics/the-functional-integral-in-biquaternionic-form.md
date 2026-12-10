@@ -116,7 +116,7 @@ W[J]-W[0]=J^{\dagger}K^{-1}J .
 $$
 The two differ by a factor $2$ in the exponent and a factor $2$ in the power of $2\pi$, the standard real-versus-complex counting. **The biquaternion integral is the real one**, because its quadratic form is built from the real form $\langle\cdot,\cdot\rangle_{\mathbb{R}}$ and not from a complex inner product; the complex display is recorded for comparison, and the two are not to be mixed.
 
-**The biquaternion case.** A field $\tilde{Ξ}$ valued in $\mathbb{B}$ has, at each point, four complex coefficients — eight real components — because the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ and its regular representation is four-complex-dimensional. That count is not the two complex dimensions of the minimal left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id}}(\vec u)\cong\mathbb{C}^{2}$: the ideal is the chiral half of the field, the Weyl spinor, and it is not the field. Since the action is built from $\mathrm{Sc}$, the Gaussian over the field is the real one on the eight real components,
+**The biquaternion case.** A field $\tilde{Ξ}$ valued in $\mathbb{B}$ has, at each point, four complex coefficients — eight real components — because the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ and its regular representation is four-complex-dimensional. That count is not the two complex dimensions of the minimal left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id}}(\vec u)\cong\mathbb{C}^{2}$: the ideal is the value of the field, the Weyl spinor, and it is not the field. Since the action is built from $\mathrm{Sc}$, the Gaussian over the field is the real one on the eight real components,
 $$
 \boxed{\;\int \mathcal{D}\tilde{Ξ}\; \exp\big(-\tfrac12\langle\tilde{Ξ},W_{\mathrm{kinetic}}\tilde{Ξ}\rangle_{\mathbb{R}} + \langle\tilde J_{\Phi},\tilde{Ξ}\rangle_{\mathbb{R}}\big)
 = \big(\det W_{\mathrm{kinetic}}\big)^{-1/2}\, \exp\Big(\tfrac12\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}{}^{-1}\tilde J_{\Phi}\rangle_{\mathbb{R}}\Big)\;},
@@ -267,6 +267,8 @@ with the minus sign of the Grassmann convention $\int d\bar{\tilde\Xi}\,d\tilde\
 **Open.**
 - Whether the sector factorization has consequences for anomaly or theta-vacuum structure — where a non-central operator is essential — is taken up in *The Conformal Anomaly in Biquaternionic Form* and *The Theta Vacuum in Biquaternionic Form*.
 - The determinant is not computed here; its computation and regularization are the subject of *The Functional Determinant in Biquaternionic Form*.
+
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ## Summary
 

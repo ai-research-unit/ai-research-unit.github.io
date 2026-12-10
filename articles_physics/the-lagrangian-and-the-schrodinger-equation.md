@@ -229,6 +229,8 @@ $$
 
 **One claim of the parent is sharpened.** The parent says the second writing is available because $i$ is central. The action says why the centrality is not a convenience: the kinetic term is purely imaginary, so a real functional needs $i$ on the derivative, and the coupling must then be real; the generator writing is the same real term with the $i$ moved in front. A root that is not central would make the kinetic term vanish, so the action does not merely prefer the central root, it cannot be written with another.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Open Questions
 
 **The non-relativistic limit.** Whether the display is the precise non-relativistic limit of the biquaternionic Klein–Gordon equation, or only an independent equation with the same symbol, is not settled here. The passage is from a second-order equation with two branches to a first-order equation with one, and it is the subject of *The Klein–Gordon Equation in the Non-Quantum Limit*.

@@ -40,7 +40,7 @@ Four statements, and the second is the one that needs care.
 | statement | why it holds above $M_{\mathrm{VR}}$ |
 |---|---|
 | every fermion is massless | $\langleΞ\rangle=0$, so the Yukawa contributes nothing |
-| every fermion is in a definite chirality | a Weyl field is, by construction, at every scale |
+| every fermion is in a definite value | a Weyl field is, by construction, at every scale |
 | no fermion mixes with its conjugate | no mass term is written |
 | the quartet and the conjugate carry conjugate generators | $X$ on $\mathbf4$, $\bar X$ on $\bar{\mathbf4}$ |
 
@@ -93,7 +93,7 @@ What the count buys, item by item.
 - *No Green–Schwarz mechanism.* No axion, no Wess–Zumino term, no anomaly inflow. The question does not arise, and its absence is not a gap.
 - *No constraint on the number of generations.* One generation gives $1(+1)+1(-1)=0$; so does any number. The generation count is therefore unexplained by the anomaly, which is the honest statement and the one the corpus makes about flavour generally.
 
-What the count does not buy. It buys nothing for chirality, and the next section is why. The same pairing that cancels the anomaly is the pairing that forbids a chiral connection coupling, and the two statements have one cause: a representation and its conjugate are the same object twice.
+What the count does not buy. It buys nothing for value, and the next section is why. The same pairing that cancels the anomaly is the pairing that forbids a chiral connection coupling, and the two statements have one cause: a representation and its conjugate are the same object twice.
 
 ## The Sixteen States
 
@@ -127,7 +127,7 @@ Five things, and each is a consequence of one fact: the local sector is a module
 - *And the $\theta_4$ term does not reopen it.* $\theta_4\operatorname{tr}(F\tilde F)$ is $P$-odd and $C$-even, so the product argument does not reach it; what removes it is the masslessness. The axial rotation shifts $\theta_4$ and costs nothing above $M_{\mathrm{VR}}$, because no mass term is there to absorb the shift, so the angle is redundant rather than merely suppressed — [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html) carries that argument. The statement is exact, and not an estimate at $e^{-S}$.
 - *No left–right asymmetry in the spectrum.* The four Dirac fields have a common mass — zero — because the only thing that could split them is the mass parameter $m$, and it is zero.
 
-Where the corpus says the same thing more sharply. *The Chiral Wall* states it as a theorem: the model is not chiral where the symmetry acts, because the content is real. This article's contribution is the ledger that goes with it — what the non-chirality forbids, item by item, and why the forbiddance is a property of the phase rather than of the group.
+Where the corpus says the same thing more sharply. *The Chiral Wall* states it as a theorem: the model is not chiral where the symmetry acts, because the content is real. This article's contribution is the ledger that goes with it — what the non-value forbids, item by item, and why the forbiddance is a property of the phase rather than of the group.
 
 ## The Ledger: What It Costs
 
@@ -141,11 +141,11 @@ Three costs, three benefits, and one item that is neither, side by side, so that
 | assumed fermion masslessness | one mass set to zero, not a theorem | cost |
 | the content is minimal | one quartet and one conjugate, nothing added | benefit |
 | masses from one source | one scale, one mechanism, no second source | benefit |
-| chirality absent | the content is real, so no chiral coupling exists at all | cost |
+| value absent | the content is real, so no chiral coupling exists at all | cost |
 
 The generation row is neither because the benefit was never on offer. A chiral theory does not explain three generations either — the Standard Model's anomaly conditions are satisfied generation by generation and fix nothing — so the absence of a constraint is a benefit *not collected* rather than a cost paid, and calling it a cost would overstate what vector-likeness took away.
 
-The last row is the ledger's sum. A phase that is vector-like cannot be the whole theory, because the world is chiral. So the absence of chirality is not an oversight of the article; it is a consequence of the content, and the requirement is quantitative: without a chiral sector the model would be parity-symmetric at every scale and would predict zero for every parity-odd observable.
+The last row is the ledger's sum. A phase that is vector-like cannot be the whole theory, because the world is chiral. So the absence of the value is not an oversight of the article; it is a consequence of the content, and the requirement is quantitative: without a chiral sector the model would be parity-symmetric at every scale and would predict zero for every parity-odd observable.
 
 What the ledger is not. It is not a criticism of the model. What the ledger establishes is which of its statements are theorems and which are choices, so that a reader who wants to attack the model attacks the right ones. The choice is $m=0$, that is one mass set to zero; the theorem is the pairing.
 

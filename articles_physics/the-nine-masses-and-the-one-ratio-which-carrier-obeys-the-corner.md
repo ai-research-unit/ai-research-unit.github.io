@@ -222,9 +222,9 @@ at all.
 
 ## Further Reading
 
-- [The Corner With No Theory-Side Number: $v^{2}/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The correction these speeds multiply.
+- [The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The correction these speeds multiply.
 - [The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field](../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html). What the corner produces.
 - [Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html). The tower the coordinate multiplies.
 - [The Fields and Admissible Terms of the Free Layer](../articles_physics/the-fields-and-admissible-terms-of-the-free-layer.html). The ten parameters, counted.
 - [Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html). The other domain restriction.
-- [The Corner With No Theory-Side Number: $v^{2}/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The same fraction, read as a property of the density rather than of the trajectory.
+- [The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The same fraction, read as a property of the density rather than of the trajectory.

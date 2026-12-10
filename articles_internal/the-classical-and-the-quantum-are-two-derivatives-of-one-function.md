@@ -338,6 +338,8 @@ so the field enters it only through its determinant. The determinant is multipli
 
 ---
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## What comes next
 
 **The answer is complete at Section 5 and the note stops there on purpose.** Three things are left, and none of them qualifies the identity: the **variational** form of the split, which is a statement about how the number moves when the two factors move independently; the reason the primary object is a **line** rather than an operator, the extra datum being exactly a change of basis; and the **price**, that the second factor is a divergent functional determinant which a single proper-time cutoff does not regulate multiplicatively, so the working rule is to regulate the fluctuation only. Each is a section of [the second note](the-line-the-loop-and-the-falsifier-what-the-split-buys-and-costs.html), together with the falsifier and the indexed measurements.

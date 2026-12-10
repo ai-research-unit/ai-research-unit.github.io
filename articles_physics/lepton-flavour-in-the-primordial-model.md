@@ -12,7 +12,7 @@ Two sentences that are easy to confuse, and the article keeps them apart.
 - In this model, nothing turns the lepton. The statement is exact, it is a computation on the fifteen, and it does not depend on any coupling.
 - Below $M_{\mathrm{VR}}$, a matrix decides. The channel $K_L\to\mu e$ needs a vertex that carries a generation index, and this model has no generation index at all: it has one generation, counted twice.
 
-What the model does fix. The six leptoquarks, their charges, their mass, the equality of the two chiralities' coefficients, the group factor of one, the $\Delta F=0$ contact term that certainly exists, the selection rule that picks $K_L$ over $K_S$, and the fourth-power shape of the rate. What it does not fix is whether a lepton can change generation, because it has no generation to change.
+What the model does fix. The six leptoquarks, their charges, their mass, the equality of the two values' coefficients, the group factor of one, the $\Delta F=0$ contact term that certainly exists, the selection rule that picks $K_L$ over $K_S$, and the fourth-power shape of the rate. What it does not fix is whether a lepton can change generation, because it has no generation to change.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -26,7 +26,7 @@ $$
 \frac{g_4^{2}}{2M_X^{2}}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell)(\bar q'\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell')+(L\to R)\Bigr].
 $$
 
-One coupling, so the two chiralities come with equal coefficients, and that equality is exact here: the quartet and the conjugate quartet are made local by the same $g_4$. **There is no $LR$ term**, because an $LR$ term would need a scalar that carries both chiralities, and $Ξ$ couples $\bar\xi\xi$ and not $\bar\xi\xi$ of the same chirality.
+One coupling, so the two values come with equal coefficients, and that equality is exact here: the quartet and the conjugate quartet are made local by the same $g_4$. **There is no $LR$ term**, because an $LR$ term would need a scalar that carries both values, and $Ξ$ couples $\bar\xi\xi$ and not $\bar\xi\xi$ of the same chirality.
 
 The group factor is one. The quark legs sit on one spatial line, the leptoquark propagator is diagonal in the line index, and there is no sum over the triplet index to make. A group factor of three would need the two vertices on different spatial lines, which is a different diagram.
 
@@ -71,7 +71,7 @@ What can be said without inventing anything.
 | statement | status |
 | --- | --- |
 | no connection vertex changes a lepton's generation | exact in this model, by the table above |
-| the leptoquark operator's two chiralities have equal coefficients | exact, one coupling |
+| the leptoquark operator's the two values have equal coefficients | exact, one coupling |
 | the group factor is one | exact, one spatial line |
 | $M_X^{2}=32v^{2}$ | exact, the adjoint mass matrix |
 | whether $K_L\to\mu e$ occurs at all | undecided: it needs a matrix this model does not have |
@@ -130,7 +130,7 @@ The absence of a lepton–lepton vertex. No operator built from the fifteen join
 
 Nothing turns the lepton in this model, and the proof is a count of entries. One generator acts inside the lepton line, six send it into the three lines, eight annihilate it, and none joins the two copies.
 
-The channel $K_L\to\mu e$ needs a matrix the model does not have, because the model has one Yukawa matrix and one generation. The bound on $M_X$ that the literature quotes is a two-generation channel with that matrix set to one, and the model's own contribution is the operator's shape: two chiralities with equal coefficients, group factor one, and $M_X^{-4}$.
+The channel $K_L\to\mu e$ needs a matrix the model does not have, because the model has one Yukawa matrix and one generation. The bound on $M_X$ that the literature quotes is a two-generation channel with that matrix set to one, and the model's own contribution is the operator's shape: the two values with equal coefficients, group factor one, and $M_X^{-4}$.
 
 What the restructuring must supply is named and not invented: a second matrix, a generation index, and a condensate that does not tie the lepton mass to the quark mass by three.
 

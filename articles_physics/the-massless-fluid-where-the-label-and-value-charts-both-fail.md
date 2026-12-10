@@ -183,7 +183,7 @@ This is neither a failure of the reading nor a defect of the algebra. $\rho_{\ma
 
 ## The Label Chart at Zero Mass
 
-At $\nu_m=0$ and on the cone, the first-order symbol is a null element, and left multiplication by a null element is not invertible in a measured way. With $\tilde\Upsilon_\Phi=ik e_t+k\vec u$ for a null label of frequency $k$,
+At $\nu_m=0$ and on the cone, the first-order symbol is a null element, and left multiplication by a null element is not invertible in a measured way. With $\tilde\Upsilon_\Phi=ik e_t+k\vec u$ for a null label of frequency $k$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 N(\tilde\Upsilon_\Phi)=0,\qquad \tilde\Upsilon_\Phi\neq0,\qquad \operatorname{rank}L_{\tilde\Upsilon_\Phi}=4\ \text{of}\ 8,
@@ -304,7 +304,7 @@ The earlier article says "the one-sided wave", and both halves of that phrase ne
 
 At a given null label the solutions are a family, not a single wave. The kernel $\tilde\Pi_{\mathrm{id}}\mathbb{B}$ has four real parameters, so the amplitudes at that label are $\varkappa\tilde\Pi_{\mathrm{id}}\tilde B$ for a fixed projector and an arbitrary right multiplyer; only the scale and phase of $\varkappa$ are visible in the quantities of this article. The corner is one label and a family, and calling it "one wave" is shorthand for "one label".
 
-The chiralities are two waves at two labels. The check is explicit:
+The values are two waves at two labels. The check is explicit:
 
 | label | amplitude | $\tilde\Upsilon_\Phi\tilde\Xi_0$ |
 | --- | --- | --- |

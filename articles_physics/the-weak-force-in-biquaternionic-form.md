@@ -11,7 +11,7 @@ The **weak force** is the interaction that changes flavour. A neutron becomes a 
 
 This article treats the process level, and not the bosons. The companion *The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form* settles what the framework reaches for the carriers — the Proca kinematics, the charges as eigenvalues of the adjoint action, the neutral mixing, the self-couplings — and states plainly that it stops at the chiral coupling. The present article starts there, asks what the framework has for the **current** itself and for the contact built from two of them, and answers in the three categories the corpus uses.
 
-- **Established, and derived below.** On the Dirac module the vector vertex $\Gamma_{\imath}$ and the axial vertex $\Gamma_{\imath}\xi$ are each a single basis operator. Their combination $\Gamma_{\imath}(g_V-g_A\xi)$ is again a single basis operator, with a right multiplier that is the sum of the two, $g_Vi\vec e_x-g_A\vec e_y$ in the time component and $g_Vi\vec e_y+g_A\vec e_x$ in a spatial one, and the square of the whole operator is $(g_V^2-g_A^2)\Gamma_{\imath}^2$. It follows that the chiral vertex is **nilpotent exactly at $|g_A|=|g_V|$**, that is exactly for the two chiral mixtures $V-A$ and $V+A$, and invertible for every other pair of weights; and that at $g_A=+g_V$ and $g_A=-g_V$ the right multiplier is exactly $2\vec\Pi_{\mathrm{nil},1}$ and $2\vec\Pi_{\mathrm{nil},2}$, the two standard Peirce nilpotents of the algebra. The $V-A$ structure, which the Standard Model takes as input, is therefore one of the only two weight assignments that make the weak vertex a **null** element, the other being $V+A$, which differs from it only in the sign of the axial half; and the framework states the same identity that the Dirac matrices satisfy.
+- **Established, and derived below.** On the Dirac module the vector vertex $\Gamma_{\imath}$ and the axial vertex $\Gamma_{\imath}\xi$ are each a single basis operator. Their combination $\Gamma_{\imath}(g_V-g_A\xi)$ is again a single basis operator, with a right multiplier that is the sum of the two, $g_Vi\vec e_x-g_A\vec e_y$ in the time component and $g_Vi\vec e_y+g_A\vec e_x$ in a spatial one, and the square of the whole operator is $(g_V^2-g_A^2)\Gamma_{\imath}^2$. It follows that the chiral vertex is **nilpotent exactly at $|g_A|=|g_V|$**, that is exactly for the two chiral mixtures $V-A$ and $V+A$, and invertible for every other pair of weights; and that at $g_A=+g_V$ and $g_A=-g_V$ the right multiplier is exactly $2\vec\Pi_{\mathrm{nil},1}$ and $2\vec\Pi_{\mathrm{nil},2}$, the two standard nilpotents of the pair of the algebra. The $V-A$ structure, which the Standard Model takes as input, is therefore one of the only two weight assignments that make the weak vertex a **null** element, the other being $V+A$, which differs from it only in the sign of the axial half; and the framework states the same identity that the Dirac matrices satisfy.
 - **Transcribed, and recomputed here.** The contact coefficient, $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$; the contact's accuracy at low momentum transfer; the muon lifetime, $1.6186\times10^{37}$ at the tree level against the measured $1.6257\times10^{37}$; and the ratio of the two pion decay rates, $1.2833\times10^{-4}$ at the tree level against the measured $1.2300\times10^{-4}$, the difference being the radiative correction. These are standard results, and the framework neither improves nor spoils them.
 - **Not supplied, and left visible as a gap.** The framework does not derive the coupling, does not select the left-handed half, has no generation structure and no mixing matrix, and its own symmetry group, the $*$-unitary part of the centre, acts as a scalar and is therefore vector-like on the module, a chiral symmetry group requiring a non-central action that *Chiral Fermions in the Biquaternion Framework* records as the gap. The algebra supplies the *shape* of the vertex and not the *strength* with which nature uses it.
 
@@ -53,7 +53,7 @@ The eliminated propagator was expanded at $q^2/M_W^2$. For a momentum transfer o
 
 ### What the rates say
 
-Two rates are worth recomputing, because between them they exhibit the two faces of the $V-A$ structure at the tree level: its normalization and its chirality flip. The muon lifetime follows from the contact with the electron mass neglected,
+Two rates are worth recomputing, because between them they exhibit the two faces of the $V-A$ structure at the tree level: its normalization and its value flip. The muon lifetime follows from the contact with the electron mass neglected,
 
 $$
 \Gamma(\mu\to e\xi_{\mathrm{neu},e}\bar\xi_{\mathrm{neu},\imath})=\frac{G_{\mathrm F}^2m_\mu^5}{192\pi^3},
@@ -86,11 +86,11 @@ $$
 \Gamma_{\imath}(g_V-g_A\xi)=g_V\Gamma_{\imath}-g_A\,\Gamma_{\imath}\xi ,
 $$
 
-whose two terms share the same left multiplier and differ only in the right one, so that the sum is the single basis operator with the summed right multiplier, $g_Vi\vec e_x-g_A\vec e_y$ in the time component and $g_Vi\vec e_y+g_A\vec e_x$ in a spatial one.
+whose two terms share the same left multiplier and differ only in the right one, so that the sum is the single basis operator with the summed right multiplier, $g_Vi\vec e_x-g_A\vec e_y$ in the time component and $g_Vi\vec e_y+g_A\vec e_x$ in a spatial one. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ### The multiplier table
 
-Normalising the right multiplier to the Peirce element $\vec\Pi_{\mathrm{nil},1}=\tfrac12(i\vec e_x-\vec e_y)$ for the left-handed projector and to $\vec\Pi_{\mathrm{nil},2}=\tfrac12(i\vec e_x+\vec e_y)$ for the right-handed one, the left multipliers come out as the informational-sector frame, with one sign flip between the two chiralities.
+Normalising the right multiplier to the corner element $\vec\Pi_{\mathrm{nil},1}=\tfrac12(i\vec e_x-\vec e_y)$ for the left-handed projector and to $\vec\Pi_{\mathrm{nil},2}=\tfrac12(i\vec e_x+\vec e_y)$ for the right-handed one, the left multipliers come out as the informational-sector frame, with one sign flip between the two values.
 
 | Vertex | Basis operator form | Left multiplier | Right multiplier |
 |---|---|---|---|
@@ -103,7 +103,7 @@ Normalising the right multiplier to the Peirce element $\vec\Pi_{\mathrm{nil},1}
 | $\Gamma_yP_R$ | $L_{+i\vec e_y}R_{\vec\Pi_{\mathrm{nil},2}}$ | $+i\vec e_y$ | $\vec\Pi_{\mathrm{nil},2}$ |
 | $\Gamma_zP_R$ | $L_{+i\vec e_z}R_{\vec\Pi_{\mathrm{nil},2}}$ | $+i\vec e_z$ | $\vec\Pi_{\mathrm{nil},2}$ |
 
-Every left multiplier in the table lies in the informational sector $\mathbb{B}_{\Psi}=\mathrm{span}_\mathbb{R}\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$, and every right multiplier is one of the two Peirce nilpotents, which lie on the null cone and in neither sector. The normalisation is not unique: $(a,b)$ and $(\digamma_{\mathrm{scl}} a,b/\digamma_{\mathrm{scl}})$ give the same basis operator, so the entries are fixed by the stated choice of right multiplier, and a different choice rescales the left column without changing any statement about the right one. What the table says is that the chiral weak vertex is a basis operator of **mixed type** — an element of the informational sector on the left and a null element on the right — and that the two chiralities differ only in the sign of the left multiplier.
+Every left multiplier in the table lies in the informational sector $\mathbb{B}_{\Psi}=\mathrm{span}_\mathbb{R}\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$, and every right multiplier is one of the two nilpotents of the pair, which lie on the null cone and in neither sector. The normalisation is not unique: $(a,b)$ and $(\digamma_{\mathrm{scl}} a,b/\digamma_{\mathrm{scl}})$ give the same basis operator, so the entries are fixed by the stated choice of right multiplier, and a different choice rescales the left column without changing any statement about the right one. What the table says is that the chiral weak vertex is a basis operator of **mixed type** — an element of the informational sector on the left and a null element on the right — and that the two values differ only in the sign of the left multiplier.
 
 ### The square identity
 
@@ -133,7 +133,7 @@ verified for all sixteen pairs $(\imath,\jmath)$ and likewise for $P_R$. The ind
 
 **The identity is Dirac's, and the framework says why.** A reader who knows the Dirac algebra will recognise $(g_V^2-g_A^2)\Gamma_{\imath}^2$ as the statement that the axial matrix anticommutes with the vector one, $\Gamma_{\imath}\xi=-\xi\Gamma_{\imath}$, so that $\Gamma_{\imath}(g_V-g_A\xi)=(g_V+g_A\xi)\Gamma_{\imath}$ and the axial half reverses its sign as the vector passes through it; the square then returns $g_V^2-g_A^2$ times $\Gamma_{\imath}^2$. The framework's version of the reason is arithmetic on the units. The right multipliers of the vector and the axial vertex are $i\vec e_x$ and $\vec e_y$, two orthogonal quaternion units, so the cross terms of the square cancel whatever the weight. The squares themselves are $+1$ and $-1$: the first is positive because the central $i$ contributes $i^2=-1$ against $\vec e_x^2=-1$, and the second is negative because $\vec e_y^2=-1$ stands alone. The two contributions therefore carry opposite signs by construction, and they cancel exactly when the weights are equal in magnitude.
 
-### The Peirce pair closes
+### The idempotent pair closes
 
 The two nilpotents are not independent. Their sum and their product were verified,
 
@@ -157,7 +157,7 @@ and at the measured value of $\sin^2\theta_W$ the bracket is $Q_{W,e}=1-4\sin^2\
 
 This is not a defect of the framework but a statement about the theory, and it has a measured face. The quantity $1-4\sin^2\theta_W$ is the weak charge $Q_W$ of the electron that the parity-violating asymmetry of Møller scattering is proportional to — the relation is written out below; the asymmetry is small because the vector coupling is small, and it vanishes at $\sin^2\theta_W=\tfrac14$, where the vertex is purely axial. That zero is not the null point, and the distinction is worth keeping: the asymmetry vanishes when the two chiral weights stand in the ratio $0:1$, and the vertex is null when they stand in the ratio $1:1$. The criterion and the measurement are two different statements about the same pair of weights; at the physical angle the charged vertex sits exactly on the null point and the neutral one misses it by a factor of $13.3$.
 
-The observation is worth recording because it sharpens what "chiral" means in this algebra. A vertex is null when its two chiral halves carry equal weight. The charged current is null, the neutral current is not, and the difference between them is the mixing angle, which the framework does not derive — it is imported, as the companion article states. Neither is a prediction: the algebra supplies the criterion, and the mixing angle is an input.
+The observation is worth recording because it sharpens what "chiral" means in this algebra. A vertex is null when its the two values carry equal weight. The charged current is null, the neutral current is not, and the difference between them is the mixing angle, which the framework does not derive — it is imported, as the companion article states. Neither is a prediction: the algebra supplies the criterion, and the mixing angle is an input.
 
 ## Parity, the Mass, and the Fermion Line
 
@@ -175,9 +175,9 @@ both verified exactly. Parity **reverses the axial weight**, $g_A\mapsto-g_A$, a
 
 A theory is parity invariant when its vertex is its own image, which requires $g_A=0$: the pure vector, which is Fermi's original coupling. Any $g_A\ne0$ is parity-odd, and **maximal** violation is the weight $|g_A|=|g_V|$, where the two halves enter with equal magnitude and opposite sign, so the parity-odd admixture is as large as the form admits. That weight is also the null one, and the coincidence is one fact rather than two: the squares of the two contributions, $+1$ and $-1$, are what make the magnitudes equal and what make them cancel.
 
-### The mass bilinear is chirality-odd
+### The mass bilinear is value-odd
 
-The Dirac mass term pairs the two chiralities, so it is odd under $\xi$ and vanishes on a field of definite chirality; the companion article derives this and the selection rule that follows, the two chiral charges equal for an invariant bare mass. This article adds only where the two facts meet. Both are properties of the one element $\xi$. The projectors are idempotent, $P_L^2=P_L$, and the adjoint passes through them to the other side, $P_LR_{\vec e_x}=R_{\vec e_x}P_R$, verified, so the bilinear of two left-handed fields is
+The Dirac mass term pairs the two values, so it is odd under $\xi$ and vanishes on a field of definite chirality; the companion article derives this and the selection rule that follows, the two chiral charges equal for an invariant bare mass. This article adds only where the two facts meet. Both are properties of the one element $\xi$. The projectors are idempotent, $P_L^2=P_L$, and the adjoint passes through them to the other side, $P_LR_{\vec e_x}=R_{\vec e_x}P_R$, verified, so the bilinear of two left-handed fields is
 
 $$
 \tilde{Ξ}_{L}^{\dagger}iR_{\vec e_x}\tilde{Ξ}_{L}=\tilde{Ξ}^{\dagger}P_L\,iR_{\vec e_x}P_L\tilde{Ξ}=\tilde{Ξ}^{\dagger}iR_{\vec e_x}P_RP_L\tilde{Ξ}=0 ,
@@ -218,7 +218,7 @@ with $E_{\mathrm{beam}}$ the **laboratory** beam energy and not the centre-of-ma
 
 **The numbers.** Of order $10^{-7}$: $m_eE_{\mathrm{beam}}\sim1.708\times10^{-60}$ against $G_{\mathrm F}/(\sqrt2\pi\alpha)\sim9.366\times10^{55}$ gives a hundred parts per billion. SLAC E158 measured $A_{\mathrm{PV}}=-131\pm14\pm10$ ppb and extracted $\sin^2\theta_{\mathrm W}$; the approved MOLLER experiment at Jefferson Laboratory, at $E_{\mathrm{beam}}=3.5944\times10^{-19}$, targets $A_{\mathrm{PV}}\approx-4\times10^{-8}$, forty parts per billion. The first discussion is Zel'dovich's, 1959.
 
-**What the framework does and does not do here.** It supplies the criterion — parity reverses the axial weight, $g_A\mapsto-g_A$, so the interference term is chirality-odd and the asymmetry measures the axial half — and it does not supply $G_{\mathrm F}$, $M_Z$, or $\sin^2\theta_{\mathrm W}$, which are imported as everywhere else in this article. The asymmetry is the cleanest experimental reason Møller scattering is still studied, and it is a **test of the imported mixing angle** rather than of the algebra.
+**What the framework does and does not do here.** It supplies the criterion — parity reverses the axial weight, $g_A\mapsto-g_A$, so the interference term is value-odd and the asymmetry measures the axial half — and it does not supply $G_{\mathrm F}$, $M_Z$, or $\sin^2\theta_{\mathrm W}$, which are imported as everywhere else in this article. The asymmetry is the cleanest experimental reason Møller scattering is still studied, and it is a **test of the imported mixing angle** rather than of the algebra.
 
 ## What the Framework Supplies and What It Imports
 
@@ -228,7 +228,7 @@ with $E_{\mathrm{beam}}$ the **laboratory** beam energy and not the centre-of-ma
 | The axial vertex as a basis operator | **Supplied.** $\Gamma_{\imath}\xi$, a basis operator with a non-nilpotent multiplier |
 | The chiral vertex as a single basis operator | **Supplied.** The multiplier table, verified exactly |
 | Nilpotency of the chiral vertex | **Supplied.** $(g_V^2-g_A^2)\Gamma_{\imath}^2$, zero at $\lvertg_A\rvert=\lvertg_V\rvert$ only |
-| The Peirce pair as the right multipliers | **Supplied.** $\vec\Pi_{\mathrm{nil},1}$ for $L$, $\vec\Pi_{\mathrm{nil},2}$ for $R$ |
+| The idempotent pair as the right multipliers | **Supplied.** $\vec\Pi_{\mathrm{nil},1}$ for $L$, $\vec\Pi_{\mathrm{nil},2}$ for $R$ |
 | Maximal parity violation | **Supplied.** The null condition is $\lvertg_A\rvert=\lvertg_V\rvert$ |
 | The contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | **Transcribed.** Standard input |
 | The muon lifetime and the pion ratio | **Transcribed and recomputed.** $1.6186\times10^{37}$ and $1.2833\times10^{-4}$ |
@@ -250,9 +250,9 @@ $$
 \big(\Gamma_{\imath}(g_V-g_A\xi)\big)^2=\varepsilon_{\imath}(g_V^2-g_A^2)I_4 ,
 $$
 
-verified to $2.3\times10^{-16}$, so the chiral vertex is nilpotent if and only if $|g_A|=|g_V|$ and invertible otherwise. With the right multiplier normalised to the Peirce pair, the left multipliers are the informational-sector frame, $e_t$ and $-i\vec e_{\imath}$ for $P_L$ against $e_t$ and $+i\vec e_{\imath}$ for $P_R$, and the two chiralities differ only by the sign of that multiplier. The $V-A$ structure, which the Standard Model takes as input, is therefore exactly the condition that the weak vertex be null, and the identity it satisfies is Dirac's, derived here from the nilpotency of the Peirce element.
+verified to $2.3\times10^{-16}$, so the chiral vertex is nilpotent if and only if $|g_A|=|g_V|$ and invertible otherwise. With the right multiplier normalised to the idempotent pair, the left multipliers are the informational-sector frame, $e_t$ and $-i\vec e_{\imath}$ for $P_L$ against $e_t$ and $+i\vec e_{\imath}$ for $P_R$, and the two values differ only by the sign of that multiplier. The $V-A$ structure, which the Standard Model takes as input, is therefore exactly the condition that the weak vertex be null, and the identity it satisfies is Dirac's, derived here from the nilpotency of the corner element.
 
-The neutral current does not sit at the null point: its weight ratio is $(1-4\sin^2\theta_W)^{-1}$, a number near thirteen, and the smallness of the parity-violating asymmetry in Møller scattering — written out below — is the measured face of that distance. Parity reverses the sign of the axial weight, $g_A\mapsto-g_A$, so it exchanges $V-A$ with $V+A$ and leaves only the pure vector self-conjugate; maximal violation is $|g_A|=|g_V|$, where the two halves enter with equal magnitude. The mass bilinear is chirality-odd, and the identity $P_LR_{\vec e_x}=R_{\vec e_x}P_R$ is what makes it vanish on a field of definite chirality. Two adjacent weak vertices on one line annihilate for every pair of indices, and a propagator between them revives the product; that is the chirality flip, and the pion ratio measures the same flip on one decay.
+The neutral current does not sit at the null point: its weight ratio is $(1-4\sin^2\theta_W)^{-1}$, a number near thirteen, and the smallness of the parity-violating asymmetry in Møller scattering — written out below — is the measured face of that distance. Parity reverses the sign of the axial weight, $g_A\mapsto-g_A$, so it exchanges $V-A$ with $V+A$ and leaves only the pure vector self-conjugate; maximal violation is $|g_A|=|g_V|$, where the two halves enter with equal magnitude. The mass bilinear is value-odd, and the identity $P_LR_{\vec e_x}=R_{\vec e_x}P_R$ is what makes it vanish on a field of definite chirality. Two adjacent weak vertices on one line annihilate for every pair of indices, and a propagator between them revives the product; that is the chirality flip, and the pion ratio measures the same flip on one decay.
 
 What the framework does not supply is the coupling, the scale, the selection of the left half, the generations and the mixing. The rates are transcribed: $\tau_{\imath}=1.6186\times10^{37}$ at the tree level against $1.6257\times10^{37}$ measured, and $\Gamma(\pi\to e\xi_{\mathrm{neu},e})/\Gamma(\pi\to\mu\xi_{\mathrm{neu},\imath})=1.2833\times10^{-4}$ against $1.2300\times10^{-4}$ measured. The one construction that would close the gap is the separate making local of the basis operators, which the companion article on the $SO(4)$ route records as a proposal and not as a result. The table above does not supply it: a nilpotent multiplier is not a group element.
 
@@ -268,7 +268,7 @@ What the framework does not supply is the coupling, the scale, the selection of 
 | $\Gamma_t=iR_{\vec e_x}$, $\Gamma_{\imath}=iL_{\vec e_k}R_{\vec e_y}$ | Frame basis operators, $\{\Gamma_{\imath},\Gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ |
 | $\xi=-iR_{\vec e_z}$ | Chirality basis operator, $\xi^2=I_4$, the image of $\mathsf V_{\mathrm{vol}}=-iR_{\vec e_z}$ |
 | $P_L=\tfrac12(I_4-\xi)$, $P_R=\tfrac12(I_4+\xi)$ | Chiral projectors, $P_LP_R=0$ |
-| $\vec\Pi_{\mathrm{nil},1}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},2}=\tfrac12(i\vec e_x+\vec e_y)$ | Peirce nilpotents, $\vec\Pi_{\mathrm{nil},a}^2=0$; they are the canonical frame's $\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},+}$ |
+| $\vec\Pi_{\mathrm{nil},1}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},2}=\tfrac12(i\vec e_x+\vec e_y)$ | nilpotents of the pair, $\vec\Pi_{\mathrm{nil},a}^2=0$; they are the canonical frame's $\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},+}$ |
 | $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)=\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2}$ | Hermitian idempotent of the algebra |
 | $\Gamma_{\imath}(g_V-g_A\xi)$ | Chiral vertex of weights $g_V,g_A$; $g_A=+g_V$ is $V-A$ |
 | $\big(\Gamma_{\imath}(g_V-g_A\xi)\big)^2=\varepsilon_{\imath}(g_V^2-g_A^2)I_4$ | Square identity; nilpotent iff $\lvert g_A\rvert=\lvert g_V\rvert$ |

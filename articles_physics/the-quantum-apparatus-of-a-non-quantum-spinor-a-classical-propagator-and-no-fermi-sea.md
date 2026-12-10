@@ -47,7 +47,7 @@ The contour is not a Fermi sea. A retarded contour gives the classical response;
 
 The action is a one-form plus a potential, so the limit is first order. The amplitude's derivative enters linearly and there is no $(\partial\varrho)^{2}$ group to delete; the limit is a reading of the constraint structure, not a truncation of a kinetic term.
 
-The mass term fixes a transverse direction. Without it the mass bilinear vanishes on the chirality parts, so the polarisation is a requirement and not an assumption. The direction it fixes is the frame's own third direction, and that is why the polarisation is inherited rather than added.
+The mass term fixes a transverse direction. Without it the mass bilinear vanishes on the value parts, so the polarisation is a requirement and not an assumption. The direction it fixes is the frame's own third direction, and that is why the polarisation is inherited rather than added.
 
 There is no multiplier introduced by hand, in contrast with the Takabayasi spin-fluid formulation. **The band's constraint structure is exact**, and the price is that there is nothing to size and no quantum potential, because the action is first order.
 

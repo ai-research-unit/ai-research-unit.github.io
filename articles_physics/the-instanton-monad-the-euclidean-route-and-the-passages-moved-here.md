@@ -49,7 +49,7 @@ The resolution is to lift to projective twistor space, where the two problems so
 
 The unbroken group is again a stabiliser. The source's account of the electroweak breaking is this: "the Higgs picks out a specific $\mathrm{U}(1)$ subgroup of the $\mathrm{U}(2)$ group, the subgroup that leaves the field vector invariant", and the connection theory of that $\mathrm{U}(1)$ is electromagnetism. So both steps of the programme are the same move. The complex structure is a chosen object, and $\mathrm{U}(2)$ is its stabiliser in $\mathrm{SO}(4)$; the imaginary-time vector is a chosen object, and the electromagnetic $\mathrm{U}(1)$ is its stabiliser in that $\mathrm{U}(2)$. Two nested choices of a direction, each leaving a group behind. The corpus makes the first choice once and globally by the coordinate $Q_t=i q'_t$ and never makes the second, which is why the corpus has a $\mathrm{U}(2)$ and no electromagnetism.
 
-This is the division the corpus declines to make. The corpus writes the same two factors, with the diagonal as the symmetry group and the axial combination as a chirality rotation; the programme writes the same two factors with each one local, one of them as gravity.
+This is the division the corpus declines to make. The corpus writes the same two factors, with the diagonal as the symmetry group and the axial combination as a value rotation; the programme writes the same two factors with each one local, one of them as gravity.
 
 Projective twistor space, and the internal groups. Four-dimensional Euclidean space compactifies to $S^4=\mathbb{HP}^1$, and projective twistor space fibres over it,
 

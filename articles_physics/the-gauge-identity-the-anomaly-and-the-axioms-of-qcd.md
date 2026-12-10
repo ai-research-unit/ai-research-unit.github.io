@@ -147,7 +147,7 @@ renormalise the currents but not the anomaly. The statement is the theorem that 
 non-perturbative statement accessible to a one-loop computation.
 
 **The normalisation, and where $16\pi^2$ comes from.** From the trace over the loop momentum and the fermion's two
-chiralities: $1/(4\pi)^2=1/16\pi^2$. The factor $N_f$ is the number of flavours circulating; the factor $g_s^2$ is the
+values: $1/(4\pi)^2=1/16\pi^2$. The factor $N_f$ is the number of flavours circulating; the factor $g_s^2$ is the
 two vertices' coupling.
 
 **Why the vector current is safe.** The triangle with three vector currents vanishes by the antisymmetry of the

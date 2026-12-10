@@ -20,7 +20,7 @@ $$
 
 the matrix whose $\jmath$-th column is the coordinate column $[\tilde Qe_{\jmath}]$. Three facts about it carry the whole article. It is multiplicative and faithful, so a statement about elements is a statement about arrays. Its conjugate transpose is $L(\tilde Q^{*})$, so the star of the algebra is the dagger of the array. Its transpose is $L(\tilde Q^{\natural})$, so the quaternion conjugation is the transpose.
 
-**Boundaries.** The abstract statements belong to *Operators Acting on One Side*, *Operators Acting on Two Sides* and *The Hermitian Pair of Operators Acting on Two Sides*; the frame and its two regular matrices to *$M_4(\mathbb{C})$ Axis-Free Representation*; the transport of the parameter to *The Transposition of the Two Sides*. Nothing here treats the Pauli frame, the Peirce frames or the Lorentz action of the pair.
+**Boundaries.** The abstract statements belong to *Operators Acting on One Side*, *Operators Acting on Two Sides* and *The Hermitian Pair of Operators Acting on Two Sides*; the frame and its two regular matrices to *$M_4(\mathbb{C})$ Axis-Free Representation*; the transport of the parameter to *The Transposition of the Two Sides*. Nothing here treats the Pauli frame, the idempotent frames or the Lorentz action of the pair.
 
 ## The Matrix of the Element
 
@@ -120,7 +120,7 @@ $$
 \tag{6}
 $$
 
-which is $L(\tilde Q\tilde X)$ read on the entries. **The left multiplication is the operator the frame writes with no transport**: the matrix of the operator and the matrix of the parameter are one array, and acting on element matrices is left multiplication by that array.
+which is $L(\tilde Q\tilde X)$ read on the entries. **The left multiplication is the operator the frame writes with no transport**: the matrix of the operator and the matrix of the parameter are one array, and acting on element matrices is left multiplication by that array. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **Two left factors at the same parameter.** Multiplying (1) by itself:
 

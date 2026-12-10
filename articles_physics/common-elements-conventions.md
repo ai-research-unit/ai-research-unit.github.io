@@ -148,6 +148,8 @@ The table lists the fields most often written as biquaternions. A scalar field i
 
 **Two component-wise readings convert it and are not rival definitions.** A display that writes the symbol by components writes $\nu_t^{\prime}-i\vec\nu_\Phi=-i\tilde\Upsilon_{\Phi}$, with $\nu_t^{\prime}=\omega/(2\pi)$ and $\vec\nu_\Phi=\vec p$, both entries inverse lengths, and the norm reads $\nu_t^{\prime\,2}-\lvert\vec\nu_\Phi\rvert^{2}=\nu_m^{2}$; a display that keeps the coefficients momenta writes instead $-p_te_t+i\vec p=+i\,\tilde\Upsilon_{\Phi}$, with $p_t=E$, and its norm reads $p_t^{2}-\lvert\vec p\rvert^{2}=m^{2}=\nu_m^{2}$; the two readings coincide because $\omega/(2\pi)=f=E$ here. The bare letter $\mathrm{Kr}$ is the fourth of the norms, $P$, $N$, $H$ and $\mathrm{Kr}$, the Krein form and its norm of *Norm and Pairing Conventions*; the two are read apart by the tilde, and neither is a generic element.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 **The units are in the companion article.** *Physics Units and the Original Planck Units* fixes the five dimensions, the rule of the display, and the Planck system the corpus declares; this article does not repeat them.

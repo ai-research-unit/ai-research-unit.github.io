@@ -94,19 +94,19 @@ The structural link between the $\theta_{\mathrm{vac}}$ vacuum and the anomaly i
 
 **The link.** For an operator family whose parameter is a background configuration, the phase of the determinant is the weighted count of spectral crossings, and the topological charge is what the phase counts. The $\theta_{\mathrm{vac}}$ angle enters as the coefficient of that phase. The conformal anomaly of the previous article is the *modulus* statement about the same determinant (the conformal variation of $\log|\det|$), and the $\theta_{\mathrm{vac}}$ angle is the *phase* statement about it. This is the article's organising interpretation: one determinant, two anomalous interpretations, one central in character and one a phase.
 
-A toy model exhibiting the phase. The essential mechanism can be exhibited in two complex dimensions, and it was verified explicitly. Take the chirality-mixing family
+A toy model exhibiting the phase. The essential mechanism can be exhibited in two complex dimensions, and it was verified explicitly. Take the value-mixing family
 $$
 \mathcal{D}(\digamma_{\mathrm{mss}}) = \begin{pmatrix}\digamma_{\mathrm{mss}} & m\\ m & -\digamma_{\mathrm{mss}}\end{pmatrix},
 \qquad
 \det\mathcal{D}(\digamma_{\mathrm{mss}}) = -\digamma_{\mathrm{mss}}^2-m^2 ,
 $$
-which has the block structure of a mass term coupling two chiralities. Its determinant is negative real for large real $\digamma_{\mathrm{mss}}$ — its phase is $\pi$, not $0$ — and the phase is stable as $\digamma_{\mathrm{mss}}\to\infty$. By contrast the central family
+which has the block structure of a mass term coupling two values. Its determinant is negative real for large real $\digamma_{\mathrm{mss}}$ — its phase is $\pi$, not $0$ — and the phase is stable as $\digamma_{\mathrm{mss}}\to\infty$. By contrast the central family
 $$
 \mathcal{C}(\digamma_{\mathrm{mss}}) = \begin{pmatrix}\digamma_{\mathrm{mss}} & 0\\ 0 & \digamma_{\mathrm{mss}}\end{pmatrix},
 \qquad
 \det\mathcal{C}(\digamma_{\mathrm{mss}}) = \digamma_{\mathrm{mss}}^2 ,
 $$
-has a strictly positive determinant and no phase. The two are the framework's central and non-central cases in miniature: a determinant phase requires the operator to mix the two chiralities, which is exactly the non-centrality of the mass term. A *varying* phase requires the crossing itself: with the parameter taken through the degeneracy, as in $\mathcal{D}(\mu)=\left(\begin{smallmatrix}\digamma_{\mathrm{mss}} & i\mu\\ i\mu & -\digamma_{\mathrm{mss}}\end{smallmatrix}\right)$ at $\digamma_{\mathrm{mss}}=1$, the determinant vanishes at $\mu=1$ and its phase jumps from $\pi$ to $0$ across it, so the phase counts the crossing rather than merely reporting the sign of the determinant. The verification below records the numbers. The toy model does not compute a $\theta_{\mathrm{vac}}$ angle — that requires the connection family — but it exhibits *which* operators can produce the phase that a $\theta_{\mathrm{vac}}$ angle is.
+has a strictly positive determinant and no phase. The two are the framework's central and non-central cases in miniature: a determinant phase requires the operator to mix the two values, which is exactly the non-centrality of the mass term. A *varying* phase requires the crossing itself: with the parameter taken through the degeneracy, as in $\mathcal{D}(\mu)=\left(\begin{smallmatrix}\digamma_{\mathrm{mss}} & i\mu\\ i\mu & -\digamma_{\mathrm{mss}}\end{smallmatrix}\right)$ at $\digamma_{\mathrm{mss}}=1$, the determinant vanishes at $\mu=1$ and its phase jumps from $\pi$ to $0$ across it, so the phase counts the crossing rather than merely reporting the sign of the determinant. The verification below records the numbers. The toy model does not compute a $\theta_{\mathrm{vac}}$ angle — that requires the connection family — but it exhibits *which* operators can produce the phase that a $\theta_{\mathrm{vac}}$ angle is.
 
 What the phase is not. The phase of the determinant is not the $i\epsilon$ prescription (which fixes a contour, not a topology), not the sign ambiguity of a fermion determinant (which is a boundary condition on the family, not a winding), and not the central phase of the previous section (which weights sectors and is an input to the state). The framework's cleanliness here is that the three are different objects: the central phase lies in the centre, the determinant phase lies in the argument of a complex number computed from a non-central operator, and the $i\epsilon$ lies in the propagator's pole prescription.
 

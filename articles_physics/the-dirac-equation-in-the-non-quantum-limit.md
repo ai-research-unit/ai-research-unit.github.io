@@ -91,7 +91,7 @@ What the ordering does not use. It does not use the potential's strength, becaus
 
 ## Order Zero: the Algebraic Frame and the Mass Shell
 
-Keep the phase bracket alone. Then $\partial_{\imath}\tilde\Xi=i(\partial_{\imath}\theta_{\mathrm{pha}})\tilde\Xi$, the derivative is a left multiplication by the momentum, and the equation becomes algebraic:
+Keep the phase bracket alone. Then $\partial_{\imath}\tilde\Xi=i(\partial_{\imath}\theta_{\mathrm{pha}})\tilde\Xi$, the derivative is a left multiplication by the momentum, and the equation becomes algebraic:  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 2\pi i\tilde\Upsilon_\Phi\tilde\Xi_0^{R}=2\pi\nu_m\tilde\Xi_0^{L},
@@ -103,13 +103,13 @@ $$
 
 The third relation is not independent and the parent says so. With $\tilde\Upsilon_\Phi=i\nu_m\tilde M$ and $N(\tilde M)=1$ the norm follows, and conversely every element of that norm is of that form. The mass shell is the statement that the four-wavevector over $\nu_m$ is invertible, that is the image of the time axis under a Lorentz transformation — and in the word it holds identically, because $\tilde\Upsilon_\Phi=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$.
 
-What order zero therefore contains, stated exactly. One relation among the four components of $\tilde\Upsilon_\Phi$ — the mass shell — and one relation between the two chiral halves that fixes the frame given the momentum,
+What order zero therefore contains, stated exactly. One relation among the four components of $\tilde\Upsilon_\Phi$ — the mass shell — and one relation between the two values that fixes the frame given the momentum,
 
 $$
 \boxed{\ \tilde\Xi_0^{L}=-\mathcal B_\Psi\,\tilde\Xi_0^{R},\qquad \mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}\ }
 $$
 
-The mass term is the four-vector factor, which is the parent's section title and the algebra's own statement: the mass couples the two halves through the boost, and the boost is what the velocity is made of. **A massive field's two chiralities are related by its four-velocity.**
+The mass term is the four-vector factor, which is the parent's section title and the algebra's own statement: the mass couples the two halves through the boost, and the boost is what the velocity is made of. **A massive field's two values are related by its four-velocity.**
 
 The classical content. With $\vec p=\vec\nabla_\Phi S$, the shell is $E^{2}-\lvert\vec p\rvert^{2}=m^{2}$ and the velocity is $\vec v=\vec p/E$, so the rays are the timelike geodesics of flat space. Order zero has produced the motion of a charged-free relativistic particle plus the statement that its spin is a polarisation of the frame.
 

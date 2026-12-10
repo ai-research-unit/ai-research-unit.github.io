@@ -34,8 +34,8 @@ Nothing below is a model of a particle. The region is cut on the algebra by two 
 | the definition, the five descriptions, the geometry, the elements, the eigenbasis and the corners, the spinor spaces, the multiplication and inversion, the relation to the two cones | [The N-Regular, Spectrally Regular Sector](../articles_maths/the-n-regular-spectrally-regular-sector.html) |
 | the characteristic polynomial, the eigenvalues, the spectral idempotents, the two-term writing | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
 | the existence and uniqueness of the eigenbasis, the normalisation, the transverse construction | [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) |
-| the Peirce corners, the special decomposition and the corner generators | [The Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
-| the minimal left ideals, the polarized module, the two Peirce copies | [The Polarized Module of the Biquaternion Algebra](../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html) |
+| the corners, the special decomposition and the corner generators | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
+| the minimal left ideals, the polarized module, the two copies | [The Polarized Module of the Biquaternion Algebra](../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html) |
 | the multiplicative norm, the group of invertibles and the null cone | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
 | the spectral criterion, the eigenvalues and the spectral-degenerate cone | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the two predicates, the independence of the cones, the chain of invariants | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
@@ -94,7 +94,7 @@ So the two invariants are the two elementary symmetric functions of the pair: th
 
 ### The Eigenbasis, in Brief
 
-Every element of the region carries a Peirce basis in which its own left multiplication is diagonal. With a fixed square root $B$ of $B^{2}$,
+Every element of the region carries a idempotent basis in which its own left multiplication is diagonal. With a fixed square root $B$ of $B^{2}$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 \vec U=\frac{\vec Q}{B},\qquad
@@ -134,7 +134,7 @@ S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus
 \mathbb{B}=S_+\oplus S_-.
 $$
 
-Each is a complex plane. On each, left multiplication by $\tilde Q$ is $\operatorname{diag}(\eta_{+},\eta_{-})$: a spinor of either copy carries both modes. The scalar action is on the right: $R_{\tilde Q}$ is $\eta_{+}$ on $S_+$ and $\eta_{-}$ on $S_-$. That right eigenvalue is the Peirce index, and it is what distinguishes the two copies.
+Each is a complex plane. On each, left multiplication by $\tilde Q$ is $\operatorname{diag}(\eta_{+},\eta_{-})$: a spinor of either copy carries both modes. The scalar action is on the right: $R_{\tilde Q}$ is $\eta_{+}$ on $S_+$ and $\eta_{-}$ on $S_-$. That right eigenvalue is the value index, and it is what distinguishes the two copies.
 
 ### Products and Inverses
 
@@ -459,9 +459,9 @@ The eigenbasis data are attached to $\tilde Q$ and are not canonical.
 | the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | yes |
 | the pair $(\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-})$ | yes, through the root; the residual scale is the normalisation |
 | the diagonal values $(\eta_{+},\eta_{-})$ | yes |
-| the Peirce coordinates of a second element | yes |
+| the corner coordinates of a second element | yes |
 
-The eigenbasis coincides with the standard Peirce basis exactly on one locus. The standard pair is the one attached to the fixed root $i\vec e_z$; it agrees with the element's own pair, up to the reciprocal rescaling, exactly when $\vec Q$ is parallel to $\vec e_z$, that is when $Q_x=Q_y=0$. Everywhere else the two bases differ.
+The eigenbasis coincides with the standard idempotent basis exactly on one locus. The standard pair is the one attached to the fixed root $i\vec e_z$; it agrees with the element's own pair, up to the reciprocal rescaling, exactly when $\vec Q$ is parallel to $\vec e_z$, that is when $Q_x=Q_y=0$. Everywhere else the two bases differ.
 
 The dependence is not a defect of the construction. It is the statement that the region has no canonical frame: each element carries its own, and comparing the frames of two elements is a change of basis. §*The Two Spinor Spaces* shows that this change is precisely what the matrix model with respect to the basis does.
 
@@ -492,9 +492,9 @@ $$
 \mathsf M_2^{Q}(\tilde Q)=\begin{pmatrix}\eta_{+}&0\\0&\eta_{-}\end{pmatrix}.
 $$
 
-So a general element is a pair of spinors and not a spinor. Its first column is a spinor of the first Peirce copy, its second column a spinor of the second, and each is a complex plane of two components. The algebra is the direct sum of the two, and no element of the region is confined to one.
+So a general element is a pair of spinors and not a spinor. Its first column is a spinor of the first copy, its second column a spinor of the second, and each is a complex plane of two components. The algebra is the direct sum of the two, and no element of the region is confined to one.
 
-### The Peirce Index
+### The Value Index
 
 Left multiplication carries both eigenvalues on each ideal; right multiplication is scalar on each.
 
@@ -505,7 +505,7 @@ R_{\tilde Q}\big|_{S_+}=\eta_{+},\qquad
 R_{\tilde Q}\big|_{S_-}=\eta_{-} .
 $$
 
-This asymmetry is the whole content of the Peirce index. A spinor of either copy has two components, and the left action mixes neither: it scales the first component by $\eta_{+}$ and the second by $\eta_{-}$. The two ideals are distinguished by the right action alone, which scales each ideal by one eigenvalue.
+This asymmetry is the whole content of the value index. A spinor of either copy has two components, and the left action mixes neither: it scales the first component by $\eta_{+}$ and the second by $\eta_{-}$. The two ideals are distinguished by the right action alone, which scales each ideal by one eigenvalue.
 
 The two ideals are isomorphic as left modules. Right multiplication by $\vec\Pi_{\mathrm{nil},-}$ maps $S_+$ onto $S_-$, with inverse right multiplication by $\vec\Pi_{\mathrm{nil},+}$. So there is one simple module here, and the two copies are two embeddings of it. The label *first* versus *second* is a label of the embedding, fixed by the choice $\tilde\Pi_{\mathrm{id},+}=(e_t+\vec{Ζ})/2$.
 
@@ -864,7 +864,7 @@ The pairing is the mass. The polar form of the norm, evaluated on two null eleme
 
 The boundary. The reading is kinematic. It says what the invariant mass of a sum is; it does not say that the two parts interact, and it supplies no cross-section.
 
-### I.10.t — A Spinor Carries Both Modes and the Peirce Index Is the Right Eigenvalue
+### I.10.t — A Spinor Carries Both Modes and the Value Index Is the Right Eigenvalue
 
 Read: $L_{\tilde Q}$ is $\operatorname{diag}(\eta_{+},\eta_{-})$ on each $S_\pm$, and $R_{\tilde Q}$ is $\eta_{\pm}$ on $S_\pm$.
 
@@ -872,9 +872,9 @@ A spinor is not a mode. Each minimal left ideal is a complex plane, and left mul
 
 The interpretation is that the two-component structure of a spinor is the two-component structure of the mode space, and the ideal label is a right-handed label. **The index is not the eigenvalue; it is the eigenvalue *of the other action*.** This is why two copies of one module can be distinct subspaces of the algebra while being isomorphic as modules.
 
-The two ideals are not chiralities. They are isomorphic as left modules, exchanged by right multiplication by a nilpotent, and the algebra is their direct sum. A chirality would be a pair of inequivalent modules; here there is one simple module and two embeddings of it.
+The two ideals are not values. They are isomorphic as left modules, exchanged by right multiplication by a nilpotent, and the algebra is their direct sum. A value would be a pair of inequivalent modules; here there is one simple module and two embeddings of it.
 
-The boundary. The reading is algebraic. It gives the form of a two-component spinor; it does not give the spin-statistics theorem, and it does not identify the two copies with the two chiral halves of a Dirac field.
+The boundary. The reading is algebraic. It gives the form of a two-component spinor; it does not give the spin-statistics theorem, and it does not identify the two copies with the two values of a Dirac field.
 
 ### I.10.u — A Mode Basis Is Not a Function of the Momentum
 
@@ -932,7 +932,7 @@ The two eigenvalues are not two energies. Their sum is twice the energy and thei
 
 The region contains the spacelike branch. The name describes the timelike branch; a spacelike momentum is in the same region and has an imaginary mass, $m=\sqrt{-N}$. The region is a spectral type, and the causal class is a second invariant read from the same element.
 
-The spinor reading is algebraic. The two minimal ideals are two embeddings of one module and are not the two chiralities. The reading gives the form of a two-component spinor and stops there.
+The spinor reading is algebraic. The two minimal ideals are two embeddings of one module and are not the two values. The reading gives the form of a two-component spinor and stops there.
 
 **No dynamics is supplied.** The entry describes one element at one instant, its spectrum, its frame and the two flows attached to it. **It gives no evolution equation, no mass spectrum and no particle count.**
 
@@ -946,7 +946,7 @@ The numerical checks are checks of identities, not of the reading. Every identit
 - The spectrum fixes the invariants and not the element: the fibre is four-dimensional and carries the direction of $\vec Q$.
 - The eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ makes left multiplication $\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-})$ and right multiplication $\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-})$.
 - The pair of nilpotents needs an auxiliary direction, because no rotation-natural rational formula exists; the pair is unique up to one complex rescaling.
-- Each minimal left ideal carries both eigenvalues under left multiplication; the Peirce index is the right eigenvalue.
+- Each minimal left ideal carries both eigenvalues under left multiplication; the value index is the right eigenvalue.
 - The region is inverse-closed and not product-closed: a product lands in the region or on the wall $B^{2}=0$, and squaring leaves the region exactly when $Q_t=0$.
 - On the material sector the spectrum is the Doppler pair $i\,m\,e^{\pm\theta_{\mathrm{rpd}}}$; sum, difference, product and ratio are energy, momentum, mass and rapidity.
 - A boost preserves $N$ and moves $B^{2}$, and the single rapidity $\operatorname{artanh}(\lvert\vec p\rvert/E)$ lands the element on the wall: the rest frame is the vertex of the mass shell.
@@ -975,7 +975,7 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 | $B$ | a fixed square root of $B^{2}$ |
 | $e_\pm$ | the spectral idempotents |
 | $\vec{Ζ}=-i\vec Q/B$ | the root of $e_t$ carried by the element |
-| $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$ | the same idempotents in Peirce notation |
+| $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$ | the same idempotents in corner notation |
 | $\vec\Pi_{\mathrm{nil},\pm}$ | the two corner nilpotents, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ |
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, the spinor spaces |
 | $\mathsf M_2^{Q}$ | the matrix of an element in the eigenbasis |
@@ -994,6 +994,6 @@ In this category. [The Partition: Two Invariants and Four Regimes](the-partition
 
 The three walls, in the entries that follow. [The Rest Frame and the Exceptional Point](the-rest-frame-and-the-exceptional-point.html) reads the wall $B^{2}=0$. [The Massless Regime](the-massless-regime.html) reads the wall $N=0$, and *The Vacuum and the Nilpotent Ladder* reads their intersection; those two are the entries that follow this one in the menu. They are the complements of this entry, and each of them states as a failure what this entry states as an absence. Until they are written, the archive versions named below carry the same content.
 
-Mathematics. [The N-Regular, Spectrally Regular Sector](../articles_maths/the-n-regular-spectrally-regular-sector.html) is the source; [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) owns the construction and the normalisation of the eigenbasis, and [The Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) owns the corners.
+Mathematics. [The N-Regular, Spectrally Regular Sector](../articles_maths/the-n-regular-spectrally-regular-sector.html) is the source; [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) owns the construction and the normalisation of the eigenbasis, and [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) owns the corners.
 
 The sources of this entry. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) owns the four-momentum chart and the frequency pair. [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html) owns the polar word used in §*The Polar Word and the Flow*. The Rotations, the Boosts and the Groups owns the two-sided operator and the boost rotor. [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html) owns the reach of the three carriers, which §*The Reach of the Three Carriers* summarises. [Norm and Pairing Conventions](norm-and-pairing-conventions.html) fixes the letters and the inertias.

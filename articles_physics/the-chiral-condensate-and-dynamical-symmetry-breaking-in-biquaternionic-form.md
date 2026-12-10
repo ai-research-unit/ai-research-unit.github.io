@@ -7,9 +7,9 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-A **chiral condensate** is a nonzero vacuum expectation value of a fermion bilinear, $\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle\neq0$, in a theory whose Lagrangian contains no such term. It is the order parameter of a symmetry that the Lagrangian respects and the vacuum does not: the fermion field is massless as written, the vacuum pairs its two chiralities, and the fermion propagates with a mass it was never given. The mechanism is **dynamical symmetry breaking**, and it is why the pion is light: the pion is the Goldstone boson of a symmetry that the Lagrangian has and the vacuum does not.
+A **chiral condensate** is a nonzero vacuum expectation value of a fermion bilinear, $\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle\neq0$, in a theory whose Lagrangian contains no such term. It is the order parameter of a symmetry that the Lagrangian respects and the vacuum does not: the fermion field is massless as written, the vacuum pairs its the two values, and the fermion propagates with a mass it was never given. The mechanism is **dynamical symmetry breaking**, and it is why the pion is light: the pion is the Goldstone boson of a symmetry that the Lagrangian has and the vacuum does not.
 
-In the biquaternion framework the fermion is the Dirac field of the companion articles and its mass is the **linear, chirality-mixing pair**
+In the biquaternion framework the fermion is the Dirac field of the companion articles and its mass is the **linear, value-mixing pair**
 
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L} , \qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R} .
@@ -17,7 +17,7 @@ $$
 
 Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
-The framework carries two first-order writings of one mass coupling, and this article keeps them apart from the first line. The **gradient equation** is that pair on the algebra: every derivative acts by left multiplication, the two members are conjugate, and no chirality term is one of its terms, because no right multiplication is one. The **two-sided equation** is $(\mathcal{D}-\nu_m)\tilde{Ξ}=0$, in which every derivative sits between a left multiplier and a right multiplier, and its letter is $\mathcal{D}$ and not a pair glyph, because it is one operator on one element and not a pair; the basis operator that carries it is the frame's fifth basis operator $\xi:\ Q\mapsto-iQ\vec e_z$, and that basis operator multiplies on the **right**, which is where the chirality is: the side, not the basis operator, is the notion. The condensate, its bilinears and the axial rotation are read from the two-sided equation; the gradient equation supplies the mass shell. The section *The Pair, the Two-Sided Equation and the Chirality* states both, and every later section says which one it uses.
+The framework carries two first-order writings of one mass coupling, and this article keeps them apart from the first line. The **gradient equation** is that pair on the algebra: every derivative acts by left multiplication, the two members are conjugate, and no chirality term is one of its terms, because no right multiplication is one. The **two-sided equation** is $(\mathcal{D}-\nu_m)\tilde{Ξ}=0$, in which every derivative sits between a left multiplier and a right multiplier, and its letter is $\mathcal{D}$ and not a pair glyph, because it is one operator on one element and not a pair; the basis operator that carries it is the frame's fifth basis operator $\xi:\ Q\mapsto-iQ\vec e_z$, and that basis operator multiplies on the **right**, which is where the chirality is: the side, not the basis operator, is the notion. The condensate, its bilinears and the axial rotation are read from the two-sided equation; the gradient equation supplies the mass shell. The section *The Pair, the Two-Sided Equation and the Chirality* states both, and every later section says which one it uses. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 This article asks what the framework supplies for the condensate. The answer is a short chain of algebraic facts and one large missing physical input. The categories are the corpus's: **established** (and recomputed here), **transcribed** from the standard literature, and **gap** (left visible).
 
@@ -430,7 +430,7 @@ which is $3$ for $N_f=2$ (the pions) and $8$ for $N_f=3$ (the octet). The Goldst
 
 ## Summary
 
-The chiral condensate in biquaternionic form is the vacuum expectation of the chirality-odd scalar bilinear,
+The chiral condensate in biquaternionic form is the vacuum expectation of the value-odd scalar bilinear,
 
 $$
 \boxed{\;\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle\;} ,

@@ -130,7 +130,7 @@ $$
 \bigl(\Gamma_{\imath}(g_V-g_A\xi)\bigr)^{2}=\varepsilon_{\imath}(g_V^{2}-g_A^{2})I_4 ,
 $$
 
-so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ and nothing else. With the right multiplier normalised to the Peirce pair, the left multipliers are the informational-sector frame, and the two chiralities differ only by a sign. Maximal parity violation is nullity, and that is a theorem.
+so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ and nothing else. With the right multiplier normalised to the idempotent pair, the left multipliers are the informational-sector frame, and the two values differ only by a sign. Maximal parity violation is nullity, and that is a theorem. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 What the algebra does not supply. The coupling, the scale, the selection of the left half, the generations and the mixing matrix.
 
@@ -138,7 +138,7 @@ What the algebra does not supply. The coupling, the scale, the selection of the 
 | --- | --- |
 | the chiral vertex as one basis operator | supplied |
 | nilpotency at $\lvert g_A\rvert=\lvert g_V\rvert$ | supplied |
-| the Peirce pair as right multipliers | supplied |
+| the idempotent pair as right multipliers | supplied |
 | the contact coefficient $G_{\mathrm F}/\sqrt2=g^{2}/(8M_W^{2})$ | transcribed |
 | $g$, $v$, $M_W$ | imported |
 | only the left half couples | not supplied |

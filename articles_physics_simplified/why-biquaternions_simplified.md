@@ -106,3 +106,5 @@ The biquaternion algebra's one product writes relativity as the multiplication t
 - The AXF matrix discussion and the full argument about the gamma display's hidden direction.
 
 The numbers that bear on the retained argument are kept above. What the reader does not get is the derivations, the interpretive boundaries and the bibliographic detail.
+
+*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

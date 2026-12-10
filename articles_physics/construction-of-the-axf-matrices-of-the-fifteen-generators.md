@@ -138,7 +138,7 @@ L_{\mathrm{axf}}(e_t)=R_{\mathrm{axf}}(e_t)=\mathrm I_4 .
 $$
 The six distinct ones are $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$, printed in §*Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays*. Each is a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\mu t}$. $\mathrm I_4$ is the degenerate member of the same family, one signed permutation with no transpositions; the count of eight is a count of signed permutations, and the six distinct ones are the ones worth printing.
 
-Nothing here is a frame chosen for the occasion. The eight arrays are the multiplication table of the algebra read twice, once from each side. A reader who wants to know where $\ell_x$ comes from is answered by four words: left multiplication by $\vec e_x$.
+Nothing here is a frame chosen for the occasion. The eight arrays are the multiplication table of the algebra read twice, once from each side. A reader who wants to know where $\ell_x$ comes from is answered by four words: left multiplication by $\vec e_x$. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ### Step 2. The Sixteen Words, Minus One, Times $i$
 

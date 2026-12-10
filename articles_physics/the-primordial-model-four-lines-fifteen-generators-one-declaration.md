@@ -247,7 +247,7 @@ The one-line reason the group is $\mathrm{SU}(4)$. The full group of a four-dime
 
 A theorem that used to be quoted in support, now recorded and set aside.
 
-**The result.** Boyle and Farnsworth ask which finite algebra carries the Standard-Model group as its inner automorphisms, in an $8\times8$ Hermitian block-diagonal representation commuting with the chirality. **The answer is unique**, and it is a sum of three simple Jordan algebras:
+**The result.** Boyle and Farnsworth ask which finite algebra carries the Standard-Model group as its inner automorphisms, in an $8\times8$ Hermitian block-diagonal representation commuting with the value. **The answer is unique**, and it is a sum of three simple Jordan algebras:
 
 $$
 \mathcal A_F=J_{2,L}(\mathbb C)\oplus J_{2,R}(\mathbb C)\oplus J_4(\mathbb C),
@@ -314,7 +314,7 @@ What a chiral connection theory needs. A connection action that distinguishes a 
 
 What would count as the algebra supplying chirality. A one-sided action of the algebra on a chiral spinor module, so that the coupling sees a module and not its conjugate. That remains the corpus's open problem, unchanged, and it is not solved here.
 
-**What is refused.** Writing the content as a single multiplet of a larger group and calling the chirality derived when the multiplet is real. **A real multiplet cannot be chiral**, and eight states in $\mathbf4\oplus\bar{\mathbf4}$ are as real as a content gets.
+**What is refused.** Writing the content as a single multiplet of a larger group and calling the value derived when the multiplet is real. **A real multiplet cannot be chiral**, and eight states in $\mathbf4\oplus\bar{\mathbf4}$ are as real as a content gets.
 
 ## The Checks
 

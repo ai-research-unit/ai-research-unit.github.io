@@ -37,7 +37,7 @@ The readings are readings. Every physical name below is attached to an algebraic
 | --- | --- |
 | the norm, its homogeneity, its non-multiplicativity, the two sectors, the null set, the two partitions, the six restrictions, and the four reasons against a spectral split | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
 | the positive and the negative regions, their parametrisations, their topologies, their products and their inversion | [The Kr-Regular Sector](../articles_maths/the-kr-regular-sector.html) |
-| the null set, the doubly null Peirce lines, the isotropic units, the Witt index and the products of null elements | [The Kr-Degenerate Sector](../articles_maths/the-kr-degenerate-sector.html) |
+| the null set, the doubly null corner lines, the isotropic units, the Witt index and the products of null elements | [The Kr-Degenerate Sector](../articles_maths/the-kr-degenerate-sector.html) |
 | the four forms, their Gram matrices, their inertia and the four algebraic norms | [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
 | the fundamental symmetry $J={}^{\natural}$ and the bridge to the definite form | [The Fundamental Symmetry of the Form](../articles_maths/the-fundamental-symmetry-of-the-form.html) |
 | the level sets, the complex hyperbolic ball, the real hyperbolic slice and the boundary | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
@@ -45,7 +45,7 @@ The readings are readings. Every physical name below is attached to an algebraic
 | the multiplicative norm, the group of invertibles and the zero-divisor cone | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
 | the rank of the one-sided multiplications, the two-sided operator and the polar decomposition | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
 | the four products and their relations, the annihilators and the two-sided operator | [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html) |
-| the minimal Hermitian idempotents, the Peirce lines and their normal form | [Hermitian Idempotents and the Peirce Decomposition](../articles_maths/hermitian-idempotents-and-the-peirce-decomposition.html) |
+| the minimal Hermitian idempotents, the corner lines and their normal form | [Hermitian Idempotents and the Peirce Decomposition](../articles_maths/hermitian-idempotents-and-the-peirce-decomposition.html) |
 | the modulus, its branch and its failure at the algebraic null cone | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
 
 The first row owns the partition. The other rows supply what the entry uses and does not build: the topology of the two regions, the strata of the null set, the inertia of the form, the bridge to the definite companion, the group that preserves the value, the six restrictions, and the operator theory that follows the algebraic norm instead of the value.
@@ -74,7 +74,7 @@ The first row owns the partition. The other rows supply what the entry uses and 
 - Every non-zero null element has $Q_t\neq0$; the null set meets the group of invertibles and the zero-divisor set, and its own origin is neither.
 - The isometry group $\mathrm{U}(1,3)$ acts transitively on $\mathcal K\setminus\{0\}$, so no continuous invariant survives inside the wall except the value, which is constant there.
 - The null set splits into the doubly null set $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N=\mathbb{C}^{\times}\cdot(e_t+iS^{2})$, of real dimension four, and the isotropic units $\mathcal K_{\mathrm u}$, its open dense complement of real dimension seven.
-- The doubly null set off the origin is exactly the union of the Peirce lines $\mathbb{C}(e_t+i\vec u)$, and every point of it is spectrally regular, with $B^{2}=-Q_t^{2}\neq0$.
+- The doubly null set off the origin is exactly the union of the corner lines $\mathbb{C}(e_t+i\vec u)$, and every point of it is spectrally regular, with $B^{2}=-Q_t^{2}\neq0$.
 
 ### The Two Partitions, in Brief
 
@@ -238,7 +238,7 @@ $$
 \mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}.
 $$
 
-The doubly null stratum is the union of the Peirce lines, and each line carries an idempotent.
+The doubly null stratum is the union of the corner lines, and each line carries an idempotent.
 
 $$
 \mathcal K_{\mathrm d}\setminus\{0\}=\bigcup_{\vec u\in S^{2}}\mathbb{C}(e_t+i\vec u),
@@ -276,7 +276,7 @@ $$
 (e_t+\vec e_x)(e_t+i\vec e_x)=(1-i)e_t+(1+i)\vec e_x\ \ (\mathrm{Kr}=0).
 $$
 
-The maximal totally isotropic subspace is a line over $\mathbb{C}$ and a plane over $\mathbb{R}$. The Witt index is one over $\mathbb{C}$, because a totally isotropic subspace meets the negative-definite vector space only at the origin and therefore injects into a one-dimensional quotient. Over $\mathbb{R}$ the index is two, the extra dimension being the realification of the complex line. A real isotropic plane is never a complex line, so it is never a Peirce line.
+The maximal totally isotropic subspace is a line over $\mathbb{C}$ and a plane over $\mathbb{R}$. The Witt index is one over $\mathbb{C}$, because a totally isotropic subspace meets the negative-definite vector space only at the origin and therefore injects into a one-dimensional quotient. Over $\mathbb{R}$ the index is two, the extra dimension being the realification of the complex line. A real isotropic plane is never a complex line, so it is never a corner line.
 
 ## The Two Partitions
 
@@ -375,7 +375,7 @@ The fourth reason is that every stratum meets both spectral types, and one strat
 | doubly null set off the origin | $4$ | none | $e_t+i\vec e_x$, with $B^{2}=-1$ |
 | isotropic units | $7$ | $e_t+\tfrac{1}{\sqrt2}(\vec e_x+i\vec e_y)$ | $e_t+\vec e_x$, with $B^{2}=1$ |
 
-The third row is decisive. A spectral split would separate the origin from the Peirce lines, although the algebraic partition groups them, both being zero divisors and both being doubly null. It would also cut the null set into two pieces of dimensions five and seven, neither of which is invariant under the isometries. **The plane is definable and it groups the wrong things.**
+The third row is decisive. A spectral split would separate the origin from the corner lines, although the algebraic partition groups them, both being zero divisors and both being doubly null. It would also cut the null set into two pieces of dimensions five and seven, neither of which is invariant under the isometries. **The plane is definable and it groups the wrong things.**
 
 The refinement that does exist pairs the K value with the algebraic norm.
 
@@ -433,7 +433,7 @@ The table records six restrictions and not a cover. A generic null element has a
 | the polar decomposition | $N$ | exists on the units, fails on the cone |
 | the K adjoint | the form | exists everywhere, because the form is non-degenerate |
 
-The rank of left multiplication is the sharpest of the four. It is four on the whole group of invertibles, which includes the positive region, the negative units and the null units; it is two on the whole zero-divisor cone, which includes the negative zero divisors and the doubly null stratum. So the rank does not follow the sign of the value: $e_t+\vec e_x$, of value zero, has rank four, while $\vec e_x+i\vec e_y$, of value $-2$, has rank two.
+The rank of left multiplication is the sharpest of the four. It is four on the whole group of invertibles, which includes the positive region, the negative units and the null units; it is two on the whole zero-divisor cone, which includes the negative zero divisors and the doubly null stratum. So the rank does not follow the sign of the value: $e_t+\vec e_x$, of value zero, has rank four, while $\vec e_x+i\vec e_y$, of value $-2$, has rank two. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 The two-sided operator is the one that sees the algebraic cone, and it sees it as a rank drop.
 
@@ -493,7 +493,7 @@ The boundary. No Hilbert space is constructed here, no inner product is complete
 
 Read: the theorem that a positive element is invertible, its corollary that a zero divisor has non-positive value, and the three witnesses that the converses fail.
 
-The one implication of the partition has a physical form: an element with a positive metric weight is invertible. Nothing with a positive value is a zero divisor, so nothing with a positive value collapses. The collapse cone lies entirely in the closed negative half-space, and it touches the wall only on the Peirce lines.
+The one implication of the partition has a physical form: an element with a positive metric weight is invertible. Nothing with a positive value is a zero divisor, so nothing with a positive value collapses. The collapse cone lies entirely in the closed negative half-space, and it touches the wall only on the corner lines.
 
 The reading is that the interior of the light cone is safe. A four-momentum inside the cone has a positive squared interval and is invertible in the algebra; a four-momentum on the cone is a zero divisor on the material chart; a four-momentum outside the cone is spacelike and has no mass shell. The passage from *unit* to *zero divisor* happens at the wall, and the wall is where the mass vanishes.
 
@@ -557,13 +557,13 @@ In the full algebra the K null set and the zero-divisor set are different object
 
 The reading is that *on the light cone* and *massless* are two different statements, and physics uses them as one because it works on one sector. On the material chart the K norm is minus the algebraic norm, so the two conditions are one equation. On the informational chart the K norm equals the algebraic norm, and the two conditions are again one equation. On the quaternion subspaces they are two equations and the null elements there are massive.
 
-The doubly null stratum is where the two conditions meet, and it is the union of the Peirce lines. Those lines are parameterised by a real unit vector and a complex scale, they are of real dimension four, and each of them carries an idempotent $\tfrac12(e_t+i\vec u)$. The intersection of the two cones is therefore not a generic cone but a cone of idempotent lines.
+The doubly null stratum is where the two conditions meet, and it is the union of the corner lines. Those lines are parameterised by a real unit vector and a complex scale, they are of real dimension four, and each of them carries an idempotent $\tfrac12(e_t+i\vec u)$. The intersection of the two cones is therefore not a generic cone but a cone of idempotent lines.
 
 The boundary. The reading identifies the light cone of physics with the material restriction of the K null set, and that identification is a reading of the chart. The algebra's statement is the pair of dimensions and the two witnesses, and those are exact.
 
 ### I.11.i — The Pure State Is Doubly Null
 
-Read: the coincidence $\mathrm{Kr}=N$ on the informational sector, the determinant form of the value on the unit-weight slice, and the identification of the doubly null set with the Peirce lines.
+Read: the coincidence $\mathrm{Kr}=N$ on the informational sector, the determinant form of the value on the unit-weight slice, and the identification of the doubly null set with the corner lines.
 
 On the informational sector the K value is the algebraic norm, and on the unit-weight slice the algebraic norm is the determinant. For a state $\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert\le1$,
 
@@ -633,7 +633,7 @@ No topology is supplied beyond the homotopy type. The two regions retract onto a
 
 The two sectors are charts and not subalgebras with a physics of their own. The identities $\mathrm{Kr}=-N$ on matter and $\mathrm{Kr}=+N$ on information are exact, and every sector reading in this entry is a reading through one of them. A statement that holds on one chart and fails on the other is a statement about the chart, and the entry says which chart it is using at each place.
 
-**The form is standard and the arrangement is not.** The Krein form, its inertia, its isometry group, its hyperbolic level sets and its indefinite operator theory are classical. What this entry contributes is the placement: the norm inside a four-norm family, the comparison of its partition with the algebraic one, the identification of the doubly null stratum with the Peirce lines, and the refusal of a spectral split with the four reasons for it.
+**The form is standard and the arrangement is not.** The Krein form, its inertia, its isometry group, its hyperbolic level sets and its indefinite operator theory are classical. What this entry contributes is the placement: the norm inside a four-norm family, the comparison of its partition with the algebraic one, the identification of the doubly null stratum with the corner lines, and the refusal of a spectral split with the four reasons for it.
 
 ## Summary
 
@@ -651,7 +651,7 @@ The two sectors are charts and not subalgebras with a physics of their own. The 
 | the parametrisations | $Q_t(e_t+W)$ with $\lVert W\rVert<1$; $r(we_t+W)$ with $\lvert w\rvert<1$ and $\lVert W\rVert=1$ |
 | the cone | $P_K=\{\lvert Q_t\rvert\ge\lVert\vec Q\rVert\}$; closed and star-shaped, neither convex nor pointed |
 | the transitivity | $\mathrm{U}(1,3)$ acts transitively on $\mathcal K\setminus\{0\}$ |
-| the doubly null set | $\mathcal K_{\mathrm d}=\mathbb{C}^{\times}\cdot(e_t+iS^{2})$, dimension $4$, the union of the Peirce lines $\mathbb{C}(e_t+i\vec u)$ |
+| the doubly null set | $\mathcal K_{\mathrm d}=\mathbb{C}^{\times}\cdot(e_t+iS^{2})$, dimension $4$, the union of the corner lines $\mathbb{C}(e_t+i\vec u)$ |
 | the doubly null element | $\tilde\Pi_{\mathrm{id},\vec u}=\tfrac12(e_t+i\vec u)$, an idempotent; spectrally regular, $B^{2}=-Q_t^{2}\neq0$ |
 | the isotropic units | $\mathcal K_{\mathrm u}$, dimension $7$, open and dense in $\mathcal K$; $N$ takes every non-zero value there |
 | positive implies invertible | no positive element is a zero divisor; every zero divisor has $\mathrm{Kr}\le0$, with equality on $\mathcal K_{\mathrm d}$ |
@@ -693,7 +693,7 @@ The two sectors are charts and not subalgebras with a physics of their own. The 
 | the Krein cone | $P_K$ | $\{\mathrm{Kr}\ge0\}$ |
 | the distortion | $W$ | the vector part over the scalar part, of norm $<1$ on the positive region |
 | the rapidity | $\Xi$ | $\lVert W\rVert=\tanh\Xi$ |
-| the Peirce idempotent | $\tilde\Pi_{\mathrm{id},\vec u}$ | $\tfrac12(e_t+i\vec u)$ for a real unit $\vec u$ |
+| the idempotent | $\tilde\Pi_{\mathrm{id},\vec u}$ | $\tfrac12(e_t+i\vec u)$ for a real unit $\vec u$ |
 | the isometry group | $\mathrm{U}(1,3)$ | the group preserving the form, real dimension $16$ |
 | the K adjoint | $T^{\dagger}$ | $JT^{*}J$ |
 | the two-sided operator | $\mathrm{Sd}_{\tilde Q}$ | $\tilde X\mapsto\tilde Q\tilde X\tilde Q^{*}$ |
@@ -701,7 +701,7 @@ The two sectors are charts and not subalgebras with a physics of their own. The 
 
 ## Further Reading
 
-The mathematics of this entry. [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) carries the partition and the four reasons against a spectral split. [The Kr-Regular Sector](../articles_maths/the-kr-regular-sector.html) carries the two non-zero regions with their parametrisations, products and inversion. [The Kr-Degenerate Sector](../articles_maths/the-kr-degenerate-sector.html) carries the wall, its two strata and the Peirce lines.
+The mathematics of this entry. [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) carries the partition and the four reasons against a spectral split. [The Kr-Regular Sector](../articles_maths/the-kr-regular-sector.html) carries the two non-zero regions with their parametrisations, products and inversion. [The Kr-Degenerate Sector](../articles_maths/the-kr-degenerate-sector.html) carries the wall, its two strata and the corner lines.
 
 The form itself. [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) places the K norm among the four. [The Fundamental Symmetry of the Form](../articles_maths/the-fundamental-symmetry-of-the-form.html) carries the operator $J$ and the bridge to the definite form. Remarkable Subspaces under the General Quaternionic Sesqualgebra carries the six restrictions.
 

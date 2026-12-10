@@ -194,6 +194,8 @@ Interpretation. That the defect shows up as a tie between the frame angles. That
 
 Not claimed. It is not claimed that the sector is realised by a solution of the Dirac equation. It is not claimed that the two branches are physically distinct. It is not claimed that $\varepsilon$ is the only invariant that detects the degeneracy; it is the one the word supplies.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The sign $\varepsilon$ is the element's scalar part divided by the modulus of its norm, a complex coordinate of the word and not a label. It is real on the orthogonal locus, complex off it, and it vanishes at a rotor angle of a half turn with orthogonal axes.

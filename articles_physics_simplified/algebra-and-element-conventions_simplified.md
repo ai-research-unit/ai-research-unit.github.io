@@ -99,3 +99,5 @@ The series' base conventions fix one algebra, one basis, eight real parameters w
 - The detailed proofs of the subspace statements and the Summary of Notation.
 
 Kept: the basis relations, the four conjugations and $\flat=-{}^{*}$ with its product rule, the norm, the sector split with the informational and material readings, the unit metric, the eight-dimensionality, the $\mathbb{B}\cong M_2(\mathbb{C})$ identification, and the naming rules.
+
+*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

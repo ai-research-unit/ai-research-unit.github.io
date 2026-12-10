@@ -43,7 +43,7 @@ $$
 E_{\mathrm{zp}}=\sum_{\text{modes}}\frac{1}{4\pi}\omega\ \xrightarrow{\ \varepsilon_{\mathrm{cls}}\to0\ }\ 0 .
 $$
 
-Every mode's zero-point energy is proportional to $h$, so the classical vacuum's energy is exactly zero and no subtraction is needed. The block's other bands either refuse the sum, as [the tree-level corner](the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html) does, or leave it open, as the free bands do; this one has nothing to refuse.
+Every mode's zero-point energy is proportional to $h$, so the classical vacuum's energy is exactly zero and no subtraction is needed. The block's other bands either refuse the sum, as [The Tree-Level Thermodynamics Above $M_{\mathrm{VR}}$: A Gas That Is Exact and Four Corrections That Are Not Rows](the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html) does, or leave it open, as the free bands do; this one has nothing to refuse.
 
 The corollary is worth stating carefully. The classical band's $w=-1$ configuration has $p=-\varepsilon$ with $\varepsilon=V$ and not $\varepsilon=\Lambda$: a potential's energy and a vacuum's are the same equation of state and different origins, and the band separates them by having no constant term at all.
 

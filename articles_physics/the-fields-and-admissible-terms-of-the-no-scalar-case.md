@@ -36,7 +36,7 @@ the parent's, with the parent's $g_{4}$.
 
 **The fermion sector.** Eight Weyl fields $\xi_{f}$, $f=1,\dots,8$, in two copies of
 $\mathbf4\oplus\bar{\mathbf4}$. The count is worth spelling out because three numbers are in play. Eight Weyl
-fields are four Dirac fields, since a Dirac field is a pair of Weyl fields of opposite chirality. Four Dirac
+fields are four Dirac fields, since a Dirac field is a pair of Weyl fields of opposite value. Four Dirac
 fields are sixteen states, since each Dirac field has two spin states and each Weyl field has one helicity
 state doubled by the antiparticle. The row-$2$ summands are eight; the states are sixteen.
 
@@ -123,14 +123,14 @@ zero is as load-bearing as the others.
 $\mathrm{SU}(4)$ of the gauge sector would accept any number of vector-like copies. The case's $N_{f}=4$ is the
 content's and the table is the group's.
 
-## Chiralities and Their Cost
+## The Two Values and Their Cost
 
 **The arrangement.** Eight Weyl fields in two copies of $\mathbf4\oplus\bar{\mathbf4}$: for each of the four
 Dirac fields, one left-handed and one right-handed Weyl field.
 
 **What the arrangement buys.** A Dirac mass is allowed by the group, so the declared zero is a coefficient and
 not a forbidden term. A gauge anomaly cancels pairwise, because the fundamental and the antifundamental
-contribute opposite traces. And the axial symmetry exists classically, because the two chiralities are
+contribute opposite traces. And the axial symmetry exists classically, because the two values are
 independent.
 
 **What it costs.** The axial symmetry is anomalous, so the classical $\mathrm{U}(1)_{A}$ is not a symmetry of
@@ -142,7 +142,7 @@ fundamental and none in the conjugate — would have a nonzero gauge anomaly and
 The vector-like arrangement is not a convenience; it is the only consistent one for this content.
 
 **What the chiralities do in the phase.** Below $M_{\mathrm{VR}}$, the bilinear $\bar\xi\xi$ pairs a left-handed
-with a right-handed field, so the condensate needs both chiralities and breaks the axial symmetry while keeping
+with a right-handed field, so the condensate needs both values and breaks the axial symmetry while keeping
 the vector one. That is *The Effective Theory*'s mechanism, and it begins here with the field list.
 
 ## The Field List, With and Without the Scalar

@@ -49,7 +49,7 @@ be separated before a propagator and a vertex can be read off.
 [The Action as Input](the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html) states the
 split once for the whole corpus.
 
-**The mass term.** $-\sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f$ pairs the two chiralities. It is the only term in the density that
+**The mass term.** $-\sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f$ pairs the two values. It is the only term in the density that
 does, which is why the massive theory has no separate chiral conservation law and the massless one does.
 
 **The scalar line.** The three scalar structures have the coefficients $1$, $-m_0^2$ and $-\varpi_{\mathrm{cpl}}/4$,

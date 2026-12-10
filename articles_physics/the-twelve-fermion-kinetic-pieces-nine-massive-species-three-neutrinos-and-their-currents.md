@@ -29,7 +29,7 @@ $$
 
 **One line, twelve rows.**
 
-| Species | Colour | Chirality | Piece |
+| Species | Colour | Value | Piece |
 |---|---|---|---|
 | $u,t$ | $\mathbf3$ | $L$, $R$ | $-\sum_{\mu}\bar q\,\vec e_{\mu}\,(\partial_{\mu}q)\,\vec e_{\mathrm{spt}(\mu)}$, summed over colour and flavour |
 | $d,s,b$ | $\mathbf3$ | $L$, $R$ | the same, with the down-type flavour sum |

@@ -269,6 +269,8 @@ that is $158.3$ electron masses, or $80.9$ MeV/$c$.
 
 **The relation is coverage, not rivalry.** The corpus describes the trembling as an interference of branches, which is what it is in the Dirac theory. The clock describes it as a path, which is what it would be if the interference term were the shadow of a motion. Both are consistent with every number in the table; they differ in what exists between the averages, and that is a question no measurement of a free electron can settle — which is why a lattice is the only place the article can be caught.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The corpus has the electron's trembling as a frequency, $2\cdot2\pi\nu_t^{\prime}=2.098\times10^{-22}$, an amplitude $1/(4\pi\nu_{m_e})=4.7660\times10^{21}$, and their product one, and it says of that product that the trembling is a motion and not an extent. This article takes the motion literally, as a hypothesis and not as a result: a massless charge on a null helix of radius $1/(4\pi\nu_{m_e})$, at the unit speed, closing once per $1/(2\nu_{m_e})=2.9944\times10^{22}$ Planck times $=4.0466\times10^{-21}$ s, with the Dirac current as the period average and the spin as the angular momentum about the centreline.

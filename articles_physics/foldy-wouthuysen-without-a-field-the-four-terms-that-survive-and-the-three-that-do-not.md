@@ -256,5 +256,5 @@ energy and not of the spin.
 - [The Lagrangian and the Pauli Equation](../articles_physics/the-lagrangian-and-the-pauli-equation.html). The two-component form the reduction produces when a field is present.
 - [The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field](../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html). The same corner stated without eliminating the small component.
 - [The Nine Masses and the One Ratio: Which Carrier Obeys the Corner](../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html). Where the expansion parameter comes from.
-- [The Corner With No Theory-Side Number: $v^{2}/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). What the coefficients can and cannot be priced at.
+- [The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). What the coefficients can and cannot be priced at.
 - [Two Second-Order Forms from One Dirac Equation: Where the Half Comes From](../articles_physics/two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from.html). The same reduction written as a pair of second-order equations.

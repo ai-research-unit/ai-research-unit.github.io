@@ -7,7 +7,7 @@
 
 The claim. In this framework the symmetry group *is* the spin group, and therefore the representation a field carries is fixed by its spin. The two cannot be chosen independently, and no amount of further construction will separate them.
 
-Why it matters. The Standard Model needs the two to be independent. It assigns a spin-zero field to a doublet, a spin-half field to a doublet on one chirality only, and a spin-one field to the adjoint. In a framework where representation is a function of spin, each of those assignments is either forced or forbidden, and nothing in between.
+Why it matters. The Standard Model needs the two to be independent. It assigns a spin-zero field to a doublet, a spin-half field to a doublet on one value only, and a spin-one field to the adjoint. In a framework where representation is a function of spin, each of those assignments is either forced or forbidden, and nothing in between.
 
 What this article is. The statement, the table, and the three-way comparison. It is the single sentence that the obstructions of three separate articles reduce to: the scalar that cannot be a doublet, the fermion that cannot be chiral, and the vector that matches.
 
@@ -59,11 +59,11 @@ Which operator can act on a sector. One line each, and they are the only three f
 Two carriers, one angle. For a unit rotor $\tilde u=\cos\tfrac{\omicron_{\mathrm{ang}}}{2}+\sin\tfrac{\omicron_{\mathrm{ang}}}{2}\vec u$ the same parameter acts differently on the two spin carriers, and the difference is a factor two:
 
 - on the vector part $\mathfrak{k}$, $\mathrm{Sd}_{\tilde u}(\vec v)=\tilde u\vec v\tilde u^{*}$ is the rotation of $\vec v$ about $\vec u$ by the full angle $\omicron_{\mathrm{ang}}$;
-- on the left ideal $S_+$, left multiplication is multiplication by a complex phase in the Peirce basis, $L_{\tilde u}|_{S_+}=\operatorname{diag}(e^{-i\omicron_{\mathrm{ang}}/2},e^{+i\omicron_{\mathrm{ang}}/2})$, the half angle, of determinant one.
+- on the left ideal $S_+$, left multiplication is multiplication by a complex phase in the idempotent basis, $L_{\tilde u}|_{S_+}=\operatorname{diag}(e^{-i\omicron_{\mathrm{ang}}/2},e^{+i\omicron_{\mathrm{ang}}/2})$, the half angle, of determinant one.
 
-Left multiplication does not rotate the vector part: $L_{\tilde u}$ does not map $\mathfrak{k}$ into itself unless $\tilde u$ is real. The two statements are both true of different maps, and an article that names one and writes the other has written a wrong factor.
+Left multiplication does not rotate the vector part: $L_{\tilde u}$ does not map $\mathfrak{k}$ into itself unless $\tilde u$ is real. The two statements are both true of different maps, and an article that names one and writes the other has written a wrong factor. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
-**The ideal is a family, and no result depends on the member.** $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ depends on the axis $\vec u_{\mathrm r}$, and the algebra contains one such ideal for every point of $S^2$. All minimal left ideals of $\mathbb{B}\cong M_2(\mathbb{C})$ are isomorphic as left modules, so a result proved for one holds for all, and every display that writes a Peirce basis declares the axis it used.
+**The ideal is a family, and no result depends on the member.** $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ depends on the axis $\vec u_{\mathrm r}$, and the algebra contains one such ideal for every point of $S^2$. All minimal left ideals of $\mathbb{B}\cong M_2(\mathbb{C})$ are isomorphic as left modules, so a result proved for one holds for all, and every display that writes the idempotents declares the axis it used.
 
 The generators. $T_a=\tfrac12\vec e_a$ with $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$, so $[T_a,T_b]=\varepsilon_{abc}T_c$ and $f_{abc}=2\varepsilon_{abc}$ in the $\vec e_a$ basis. The normalisation is not cosmetic: the factor two is the half-angle of the paragraph above, and it is the constant that appears in the three-boson vertex.
 
@@ -72,7 +72,7 @@ The generators. $T_a=\tfrac12\vec e_a$ with $[\vec e_a,\vec e_b]=2\varepsilon_{a
 | Spin | Carrier in the algebra | Representation of $\mathrm{Spin}(3)$ | What the model needs |
 |---|---|---|---|
 | $0$ | the line $\mathbb{R}e_t$ | trivial | a doublet |
-| $\tfrac12$ | the minimal left ideal $S_+\cong\mathbb{C}^2$ | spinor, both letters alike | a doublet on one chirality only |
+| $\tfrac12$ | the minimal left ideal $S_+\cong\mathbb{C}^2$ | spinor, both letters alike | a doublet on one value only |
 | $1$ | the vector part $\mathfrak{k}$ | adjoint | adjoint |
 
 The third column is not an extra assumption. It is read from the carrier, and the carrier is read from the spin. A reader who wants a different representation for a given spin is asking for a different algebra.
@@ -89,7 +89,7 @@ What survives. The abelian mechanism is untouched, because a central field can c
 
 ## The Fermion Row: Why There Is No Chiral Action
 
-The carrier's closure is the ideal $S_+$, and it is one module, not two. The two chiral halves are the values of one operator — the letter law of [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), where $L$ and $R$ are the two values of the right multiplication by $\vec e_z$, not two separate spaces.
+The carrier's closure is the ideal $S_+$, and it is one module, not two. The two values are the values of one operator — the letter law of [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), where $L$ and $R$ are the two values of the right multiplication by $\vec e_z$, not two separate spaces.
 
 The connection action is left multiplication, and left multiplication does not read the letter. A left multiplication $(aQ)\vec e_z=a(Q\vec e_z)$ keeps the letter of its argument and applies the same element to both values. So a non-abelian local transformation acts on $L$ and $R$ with the same matrix, which is the definition of a vector-like coupling.
 
@@ -132,7 +132,7 @@ The compact group is $\mathrm{Spin}(3)=\mathrm{SU}(2)$, and the representation i
 | $S_+$ | the minimal left ideal carrying the fermion, $\cong\mathbb{C}^2$ |
 | $\mathfrak{k}$ | the vector part of the algebra, the adjoint carrier |
 | $\xi$ | the chirality operator, $-iR_{\mathrm{axf},\vec e_z}$ |
-| $L,R$ | the two values of the letter, the two chiral halves |
+| $L,R$ | the two values of the letter, the two values |
 
 ## Further Reading
 

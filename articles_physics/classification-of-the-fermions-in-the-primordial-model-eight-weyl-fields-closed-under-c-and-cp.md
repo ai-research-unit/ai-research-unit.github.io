@@ -37,7 +37,7 @@ The sum of squares is the wrong operation and it is worth naming why. $4^{2}+4^{
 
 ## The Fermions, on the Same Grid
 
-Four per chirality, and they sit on the quartet's four labels. A $\xi_\alpha$ and a $\bar\xi_\alpha$ on the same label are a particle and its antiparticle — together, one Dirac fermion.
+Four per value, and they sit on the quartet's four labels. A $\xi_\alpha$ and a $\bar\xi_\alpha$ on the same label are a particle and its antiparticle — together, one Dirac fermion.
 
 The quartet $\mathbf4$: the four labels.
 
@@ -59,7 +59,7 @@ The antiquartet $\bar{\mathbf4}$: the same, with every $B-L$ reversed.
 
 Three remarks about the pairing.
 
-- The four labels are the whole index. There is no second label the group does not see, so nothing in the algebra can split a cell; the cell carries one $B-L$ and one field per chirality.
+- The four labels are the whole index. There is no second label the group does not see, so nothing in the algebra can split a cell; the cell carries one $B-L$ and one field per value.
 - A massive fermion needs both halves. $\mathbf4$ and $\bar{\mathbf4}$ are one Dirac field read twice; the lepton is the pair, not either row alone. So a count of fields is eight and a count of particles is four.
 - Three generations multiply the table by three: twenty-four Weyl fields and twelve Dirac fermions. The number of generations is not fixed by the grid.
 

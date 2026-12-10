@@ -285,6 +285,8 @@ The KMS connection does not depend on this. The theorem of the earlier section �
 - The action of $J$ on the sector decomposition and on the fermionic one-mode structure, in particular the parity $(-1)^F=i\vec e_z$, has not been worked out.
 - No empirical consequence is derived.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The Tomita–Takesaki construction turns a cyclic and separating vector on a von Neumann algebra into an anti-linear involution $S$, and its polar decomposition $S=J\mathcal{M}_{\mathrm{mod}}^{1/2}$ into a positive modular operator $\mathcal{M}_{\mathrm{mod}}$, an anti-unitary modular conjugation $J$ with $J^2=1$ and $JMJ=M_{\mathrm c}$, and a modular automorphism group $\sigma_{r'_{t}}(A)=\mathcal{M}_{\mathrm{mod}}^{it'}A\mathcal{M}_{\mathrm{mod}}^{it'*}$.

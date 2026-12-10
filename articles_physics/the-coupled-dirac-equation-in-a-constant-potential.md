@@ -10,7 +10,7 @@ $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi$, ac
 *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* states the resulting pair, proves its
 covariance in the massive case as well as the massless one, and shows that the natural bilinear is not conserved.
 Stating an equation is not solving it, and the coupled pair has no general closed solution. This article solves it in
-the one background where a closed solution exists: a **constant potential**.
+the one background where a closed solution exists: a **constant potential**. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 That background is worth a place of its own, because the two questions a solution is asked to settle — what the
 spectrum does and what it does not do — are both answered by one geometric fact. A constant potential is a pure

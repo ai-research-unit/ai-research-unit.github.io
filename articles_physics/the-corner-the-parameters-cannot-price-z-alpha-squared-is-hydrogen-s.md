@@ -225,6 +225,6 @@ missing object is the proton. The one thing this article adds is that ledger.
 ## Further Reading
 
 - [The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case](../articles_physics/the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case.html). The solution whose parameter this article prices.
-- [Positronium: The Bound State of the Pair, the Corner Integrated Out](../articles_physics/positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html). The bound state the density can state.
+- [Positronium: The Bound State of the Pair the Corner Integrated Out](../articles_physics/positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html). The bound state the density can state.
 - [The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile](../articles_physics/the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html). The other place a length is imported.
 - [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](../articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). The list the proton is not on.

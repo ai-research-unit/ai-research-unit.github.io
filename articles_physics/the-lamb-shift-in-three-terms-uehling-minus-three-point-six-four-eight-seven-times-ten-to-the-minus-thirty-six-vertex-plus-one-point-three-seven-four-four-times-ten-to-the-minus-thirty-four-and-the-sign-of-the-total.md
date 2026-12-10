@@ -248,6 +248,6 @@ of the hadronic input. Neither is an error of the corner's own loop.
 - [The One-Loop Coefficient of Electrodynamics](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The form factors in full.
 - [The Regulator and the Subtraction](the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html). Why the two pieces' divergences cancel.
 - [The Lamb Log](the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged.html). Why the vertex wins.
-- [The Anomaly the Corner Cannot Compute](the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html). The form factor's constant piece.
+- [The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle](the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html). The form factor's constant piece.
 - [The Proton Radius](the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps.html). The input the shift measures.
 - [Three Orders of One Expansion](three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment.html). The Darwin coefficient this shift tests.

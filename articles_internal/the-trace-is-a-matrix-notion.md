@@ -152,6 +152,9 @@ $$
 
 **Traceless is not zero.** It is the kernel of a named trace, and it has codimension one.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
+
 ## Summary
 
 The trace is a sum of diagonal entries, and it is defined on matrices alone. An element of $\mathbb{B}$ is not a matrix, so a trace of an element always names a carrier, and this corpus names the $2\times2$ image. In that carrier the trace is twice the scalar part, and the factor $2$ is the degree of the algebra, not a convention. The migrated articles write $2\,\mathrm{Sc}$ and keep the factor visible. The four forms are the four half-traces of the four products, the four norms are their diagonals, and the count of four comes from the placement of the conjugations and not from the trace. The trace itself is neither positive, nor multiplicative, nor separating, and the places where the symbol remains are the places where a matrix stands in the argument.

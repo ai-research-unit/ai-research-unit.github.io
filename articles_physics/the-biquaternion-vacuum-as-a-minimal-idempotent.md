@@ -9,19 +9,18 @@ The **vacuum state** is the state of lowest energy, the reference state relative
 
 The second question has a sharp answer in the biquaternion framework, and this article is about that answer.
 
-- **Established, and recomputed below.** For a **single fermionic mode** the framework contains the vacuum as a concrete algebraic object: the Hermitian idempotent
+- **Established, and recomputed below.** For a **single fermionic mode** the framework contains the vacuum as a concrete algebraic object: the Hermitian idempotent $\tfrac12\big(e_t+i\vec e_z\big)$
 $$
-\tilde\Pi_{\mathrm{id},+} \;=\; \tfrac12\big(e_t + i\vec e_z\big)
-\;=\; |0\rangle\langle 0| .
+\tfrac12\big(e_t+i\vec e_z\big) \;=\; |0\rangle\langle 0| .
 $$
 
-Here $i\vec e_z$ is a root of $+1$, $(i\vec e_z)^2=e_t$, and $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are its two associated idempotents.
-It is an element of the informational sector $\mathbb{B}_{\Psi}$, it is **minimal** in the sense of the algebra, its doubled scalar part is $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}) = 1$, and it is the projector onto a **minimal left ideal** of $\mathbb{B}$, the two-complex-dimensional one-particle module. The complementary idempotent $\tilde\Pi_{\mathrm{id},-} = \tfrac12(e_t - i\vec e_z)$ is the occupied-state idempotent, and the two form a resolution of the identity, $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-} = 0$. The one-mode vacuum is thus, literally, a minimal idempotent.
-- **Established, and worth separating from the above.** The vacuum idempotent is a **zero divisor**: its biquaternion norm vanishes, $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural} = \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}^{\natural} = 0$, and its matrix representative has vanishing determinant, $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+}) = 0$. The vacuum state lies on the zero-divisor cone — the framework's light cone. This is not a defect of the state; it is the algebra's statement that a rank-one idempotent is not invertible, and it ties the choice of vacuum to the choice of a null direction.
-- **The vacuum manifold.** The construction depends on a unit vector $\vec u\in S^2$ through $\tilde\Pi_{\mathrm{id}}(\vec u) = \tfrac12(e_t + i\vec u)$. Every such idempotent is a legitimate one-mode vacuum, and the family is the two-sphere — the Bloch sphere of the state space. The framework does not single one out; a global $SU(2)$ rotation moves one into another, and the orbit is the vacuum manifold.
+Here $i\vec e_z$ is a root of $+1$, $(i\vec e_z)^2=e_t$, and $\tfrac12(e_t+i\vec e_z)$ and $\tfrac12(e_t-i\vec e_z)$ are its two associated idempotents.
+It is an element of the informational sector $\mathbb{B}_{\Psi}$, it is **minimal** in the sense of the algebra, its doubled scalar part is $2\,\mathrm{Sc}\bigl(\tfrac12(e_t+i\vec e_z)\bigr) = 1$, and it is the projector onto a **closed subspace** of $\mathbb{B}$, the two-complex-dimensional one-particle module. The complementary idempotent $\tfrac12(e_t-i\vec e_z)$ is the occupied-state idempotent, and the two are orthogonal and sum to the identity. The one-mode vacuum is thus, literally, a minimal idempotent.
+- **Established, and worth separating from the above.** The vacuum idempotent is a **zero divisor**: its biquaternion norm vanishes, and its matrix representative has vanishing determinant. The vacuum state lies on the zero-divisor cone — the framework's light cone. This is not a defect of the state; it is the algebra's statement that a rank-one idempotent is not invertible, and it ties the choice of vacuum to the choice of a null direction.
+- **The vacuum manifold.** The construction depends on a unit vector $\vec u\in S^2$ through $\tfrac12(e_t + i\vec u)$. Every such idempotent is a legitimate one-mode vacuum, and the family is the two-sphere — the Bloch sphere of the state space. The framework does not single one out; a global $SU(2)$ rotation moves one into another, and the orbit is the vacuum manifold.
 - **Gap, left visible.** For a **field** the vacuum is not an element of $\mathbb{B}$. The Fock space of a field is a module over the algebra, not a subalgebra of it, and the algebra contains no bosonic ladder at all: no pair $a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}\in\mathbb{B}$ can satisfy $[a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]=e_t$ because a commutator has vanishing scalar part while $2\,\mathrm{Sc}(e_t)=2$. So "the biquaternion vacuum" is not, in general, a biquaternion. It is an idempotent for one fermionic mode and a state in a module for a field.
 
-The article proceeds as follows. The next section recalls the standard vacuum and the sense in which it is a state. The following section fixes the idempotents of $\mathbb{B}$ and the notion of minimality. The next two sections construct the one-mode vacuum and prove that it is a minimal idempotent, and then that it is a zero divisor. The following sections describe the minimal left ideal it defines, the vacuum manifold, and the field case. A section separates what is established from what is interpretation, and the article closes with open questions.
+The article proceeds as follows. The next section recalls the standard vacuum and the sense in which it is a state. The following section fixes the idempotents of $\mathbb{B}$ and the notion of minimality. The next two sections construct the one-mode vacuum and prove that it is a minimal idempotent, and then that it is a zero divisor. The following sections describe the closed subspace it defines, the vacuum manifold, and the field case. A section separates what is established from what is interpretation, and the article closes with open questions.
 
 ## The Vacuum as a State
 
@@ -66,7 +65,7 @@ corresponding to $\tilde\Pi_{\mathrm{id}} = 0$, to a rank-one idempotent, and to
 Minimality has three equivalent faces that will each be used below:
 1. $\mathsf{M}_2(\tilde\Pi_{\mathrm{id}})$ has rank one, equivalently $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id}})=0$ and $\tilde\Pi_{\mathrm{id}}\neq0$;
 2. the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ is **minimal** — it contains no proper nonzero left ideal;
-3. the Peirce decomposition of $\mathbb{B}$ with respect to $\tilde\Pi_{\mathrm{id}}$ has components of dimensions $1,1,1,1$ over $\mathbb{C}$ — that is, $k^2$, $k(n-k)$, $k(n-k)$, $(n-k)^2$ with $n=2$, $k=1$ — so that
+3. the corner decomposition of $\mathbb{B}$ with respect to $\tilde\Pi_{\mathrm{id}}$ has components of dimensions $1,1,1,1$ over $\mathbb{C}$ — that is, $k^2$, $k(n-k)$, $k(n-k)$, $(n-k)^2$ with $n=2$, $k=1$ — so that
 $$
 \mathbb{B} \;=\; \tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}} \;\oplus\; \tilde\Pi_{\mathrm{id}}\mathbb{B}(1-\tilde\Pi_{\mathrm{id}}) \;\oplus\; (1-\tilde\Pi_{\mathrm{id}})\mathbb{B}\tilde\Pi_{\mathrm{id}} \;\oplus\; (1-\tilde\Pi_{\mathrm{id}})\mathbb{B}(1-\tilde\Pi_{\mathrm{id}}),
 \qquad \tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}} \cong \mathbb{C}.
@@ -130,7 +129,7 @@ $$
 \qquad
 \tilde\Pi_{\mathrm{id},+} \tilde\Pi_{\mathrm{id},-} = 0 .
 $$
-The two-dimensional identity is resolved into the empty and occupied idempotents, and the Peirce corner at the vacuum is $\mathbb{C}$. The fermion-parity operator is the difference obtained from the same pair,
+The two-dimensional identity is resolved into the empty and occupied idempotents, and the corner at the vacuum is $\mathbb{C}$. The fermion-parity operator is the difference obtained from the same pair,
 $$
 (-1)^F \;=\; \tilde\Pi_{\mathrm{id},+} - \tilde\Pi_{\mathrm{id},-} \;=\; i\vec e_z,
 $$
@@ -183,7 +182,7 @@ $$
 $$
 a two-complex-dimensional space, because the map $\tilde Q\mapsto\tilde Q \tilde\Pi_{\mathrm{id},+}$ annihilates the rank-one complement and its image is the column space of $\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})$. With $\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+}) = \mathrm{diag}(1,0)$ the image is the space of column vectors with second entry zero, that is, the **fundamental module** of the algebra — the two-component spinor space on which the field's spinors live. So
 
-> the one-mode vacuum idempotent determines the one-particle (spinor) module as the Peirce carrier it generates, a minimal left ideal here.
+> the one-mode vacuum idempotent determines the one-particle (spinor) module as the carrier it generates, a minimal left ideal here.
 
 This is the mechanism by which the vacuum situates the field in the framework: the algebra alone has no distinguished module, and the choice of vacuum idempotent selects one. Conversely the module fixes the idempotent only up to the equivalence $\tilde\Pi_{\mathrm{id}}\mapsto \tilde Q\tilde\Pi_{\mathrm{id}}\tilde Q^{*}$ by $*$-unitary units of the algebra, which is the statement that the module is unique while the vacuum is not.
 
@@ -231,7 +230,7 @@ The minimal-idempotent interpretation is not a diminution of the field vacuum. I
 - The idempotents of $\mathbb{B}$ are classified by rank; the rank-one (minimal) Hermitian idempotents of $\mathbb{B}_{\Psi}$ are exactly $\tilde\Pi_{\mathrm{id}}(\vec u) = \tfrac12(e_t+i\vec u)$ with $|\vec u|=1$.
 - $\tilde\Pi_{\mathrm{id}}(\vec u)$ is Hermitian, idempotent, with $2\,\mathrm{Sc}\,\tilde\Pi_{\mathrm{id}}(\vec u)=1$, and minimal; $\tilde\Pi_{\mathrm{id},-} = e_t-\tilde\Pi_{\mathrm{id},+}$ is its orthogonal complement, and the two resolve the identity.
 - $\langle\tilde\Pi_{\mathrm{id}}(\pm\vec u)\rangle_{\natural} = 0$ and $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id}}(\pm\vec u))=0$: the vacuum is a zero divisor on the light cone.
-- $\mathbb{B}\tilde\Pi_{\mathrm{id}}(\vec u)$ is a Peirce carrier, a minimal left ideal here, isomorphic to $\mathbb{C}^2$, the fundamental (spinor) module.
+- $\mathbb{B}\tilde\Pi_{\mathrm{id}}(\vec u)$ is a carrier, a minimal left ideal here, isomorphic to $\mathbb{C}^2$, the fundamental (spinor) module.
 - The vacuum manifold is $S^2$, on which the unit real quaternions act transitively.
 
 **Established (physics).**
@@ -240,7 +239,7 @@ The minimal-idempotent interpretation is not a diminution of the field vacuum. I
 
 **Interpretation.**
 - Reading the vacuum as a minimal idempotent, and reading the vacuum manifold as the order-parameter space of a spontaneously chosen state, are interpretations of algebraic facts. They are precise; they are not derivations of the field-theoretic vacuum.
-- The identification of the Peirce carrier with the one-particle module, which here is a minimal left ideal, is standard representation theory applied to $\mathbb{B}$; its **physical interpretation** as "the vacuum determines the one-particle space" is the interpretive step.
+- The identification of the carrier with the one-particle module, which here is a minimal left ideal, is standard representation theory applied to $\mathbb{B}$; its **physical interpretation** as "the vacuum determines the one-particle space" is the interpretive step.
 
 **Open.**
 - Whether a dynamics inside the framework selects a particular minimal idempotent, and by what mechanism, is not addressed by the algebra.
@@ -270,7 +269,7 @@ $$
 \qquad
 \tilde\Pi_{\mathrm{id},-} = \tfrac12\big(e_t-i\vec e_z\big) = \mathsf{M}_2^{-1}\begin{pmatrix}0&0\\0&1\end{pmatrix}\;}
 $$
-with $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-} = e_t$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, and $(-1)^F = i\vec e_z = \tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$. Minimality is equivalently rank one, equivalently the one-dimensional Peirce corner $\tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}$, equivalently the minimality of the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$. That ideal is the two-complex-dimensional fundamental module — the one-particle spinor space — so the vacuum idempotent determines the module on which the field lives.
+with $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-} = e_t$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, and $(-1)^F = i\vec e_z = \tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$. Minimality is equivalently rank one, equivalently the one-dimensional corner $\tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}$, equivalently the minimality of the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$. That ideal is the two-complex-dimensional fundamental module — the one-particle spinor space — so the vacuum idempotent determines the module on which the field lives.
 
 The vacuum idempotent is a **zero divisor**: $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural}=0$ and $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=0$. It lies on the zero-divisor cone, and the identity is the sum of two null idempotents. The family of vacua is the two-sphere $\tilde\Pi_{\mathrm{id}}(\vec u)$, $\vec u\in S^2$ — the Bloch sphere of pure states — on which the unit real quaternions act transitively, so the framework fixes the manifold of vacua but not one vacuum.
 
@@ -305,7 +304,7 @@ For a field the vacuum is a state in a module and not an element of the algebra:
 - J. von Neumann, *Mathematical Foundations of Quantum Mechanics* (Princeton, 1955), for the density-matrix classification of states and the geometry of the state space.
 - G. Birkhoff and J. von Neumann, "The logic of quantum mechanics," *Annals of Mathematics* **37** (1936) 823–843, for the lattice of projectors and the algebraic interpretation of the state space.
 - F. J. Murray and J. von Neumann, "On rings of operators," *Annals of Mathematics* **37** (1936) 116–229, for minimal projectors, factors, and the classification of left ideals.
-- R. V. Kadison and J. R. Ringrose, *Fundamentals of the Theory of Operator Algebras*, Vol. I (Academic Press, 1983), for idempotents, Peirce decompositions, and minimal ideals in finite-dimensional algebras.
+- R. V. Kadison and J. R. Ringrose, *Fundamentals of the Theory of Operator Algebras*, Vol. I (Academic Press, 1983), for idempotents, corner decompositions, and minimal ideals in finite-dimensional algebras.
 - F. R. Gantmacher, *The Theory of Matrices*, Vol. I (Chelsea, 1959), for the rank classification of projectors and the determinant as a rank test.
 - P. Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for the matrix representation of biquaternions, idempotents, and the fundamental module.
 - J. C. Várilly and J. M. Gracia-Bondía, "Connes' noncommutative differential geometry and the standard model," *Journal of Geometry and Physics* **12** (1993) 223–301, for minimal left ideals as fermion modules in the algebraic interpretation of particle multiplets.

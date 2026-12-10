@@ -173,7 +173,7 @@ $$
 s_\alpha:(m,n)\longmapsto(-m-1,\,n),\qquad s_\beta:(m,n)\longmapsto(m,\,-n-1),
 $$
 
-the affine action with the shift by $\rho$. On the *Casimir* labels, which are $m(m+1)$ and $n(n+1)$, both reflections act trivially, and that is why the two Casimirs are Weyl invariant. On the chiral label, which is $m(m+1)-n(n+1)$, they also act trivially; the chirality is not a Weyl-group effect.
+the affine action with the shift by $\rho$. On the *Casimir* labels, which are $m(m+1)$ and $n(n+1)$, both reflections act trivially, and that is why the two Casimirs are Weyl invariant. On the chiral label, which is $m(m+1)-n(n+1)$, they also act trivially; the value is not a Weyl-group effect.
 
 ### What the Weyl Group Is Not
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/spin-half-the-plane-carrier-the-idempotent-and-the-ideal.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The spin-half carrier is the plane $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$, of real dimension $2$, acted on by left multiplication by the circle about $\vec u$, with closure the spinor space $S_+=\mathbb{B}\tilde\Pi(\vec u)$, of real dimension $4$, and then the bispinor space, of dimension $8$. The plane is named by an idempotent, and the idempotent carries an axis: the axis is a frame and not a datum. Left multiplication is irreducible on the ideal; the carrier has two states; the ideal is the closure, not the carrier.
+**Claim.** The spin-half carrier is the plane $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$, of real dimension $2$, acted on by left multiplication by the circle about $\vec u$, with closure the spinor space $S_+=\mathbb{B}\tilde\Pi(\vec u)$, of real dimension $4$, and then the algebra itself, of dimension $8$. The plane is named by an idempotent, and the idempotent carries an axis: the axis is a frame and not a datum. Left multiplication is irreducible on the ideal; the carrier has two states; the ideal is the closure, not the carrier. The action's circle is a double cover of the rotation it performs: a rotation by $2\pi$ acts on the plane as $-1$.
 
 ## The Load-Bearing Ideas
 
@@ -13,9 +13,9 @@
 |---|---|---:|---:|---|
 | the carrier | $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$ | $2$ | $\tfrac12$ | left multiplication by the circle about $\vec u$ |
 | its closure | $S_+=\mathbb{B}\tilde\Pi(\vec u)$ | $4$ | — | the spinor space |
-| the next closure | the bispinor space | $8$ | — | the pair of ideals |
+| the next closure | the algebra itself | $8$ | — | the pair of ideals |
 
-The carrier dimension is $2$, and $2s+1=2$ at $s=\tfrac12$. The plane is two real dimensions, the spinor space is four, and the bispinor space is eight. The plane is not the ideal, and a statement about one is not a statement about the other.
+The carrier dimension is $2$, and $2s+1=2$ at $s=\tfrac12$. The plane is two real dimensions, the spinor space is four, and the algebra is eight. The plane is not the ideal, and a statement about one is not a statement about the other.
 
 ### 2. The idempotent costs one axis
 
@@ -47,19 +47,19 @@ The generic model fixes the carrier, its dimension, its action, its closure, the
 
 ## The Strongest Objection
 
-**"Why is the spinor carrier a plane and not the ideal?"** Because the ideal is the closure, not the carrier. The plane is the two-dimensional subspace on which the circle acts; the ideal is the smallest real subspace containing the plane that is closed under left multiplication by the whole algebra. The carrier dimension is $2$, and $2s+1=2$; the closure dimension is $4$, and the bispinor dimension is $8$. The distinction is the roster's, and every later confusion about the spinor is a failure to keep it.
+**"Why is the spinor carrier a plane and not the ideal?"** Because the ideal is the closure, not the carrier. The plane is the two-dimensional subspace on which the circle acts; the ideal is the smallest real subspace containing the plane that is closed under left multiplication by the whole algebra. The carrier dimension is $2$, and $2s+1=2$; the closure dimension is $4$, and the algebra is eight. The distinction is the roster's, and every later confusion about the spinor is a failure to keep it.
 
 ## What the Article Does Not Claim
 
 - It does not choose a group, a mass, a Yukawa matrix, a copy index or a particle content.
 - It does not claim that the ideal is canonical: the ideal costs one idempotent, and the axis is a frame.
-- It does not claim that the bispinor space is a fourth carrier; it is a closure of a closure.
+- It does not claim that the second closure is a fourth carrier; it is a closure of a closure.
 - It does not classify fermions; the Primordial category's classification is the fill.
 
 ## Five-Sentence Summary
 
 1. The spin-half carrier is the plane $\Sigma(\vec u)$, of real dimension $2$, acted on by left multiplication by the circle about $\vec u$.
-2. Its closure is the spinor space $S_+$, of dimension $4$, and then the bispinor space, of dimension $8$.
+2. Its closure is the spinor space $S_+$, of dimension $4$, and then the algebra itself, of dimension $8$.
 3. The plane is named by an idempotent, and the idempotent carries an axis; the axis is a frame and not a datum.
 4. Left multiplication is irreducible on the ideal; the carrier has two states; the ideal is the closure, not the carrier.
 5. The generic model fixes the carrier and not the group, the mass, the Yukawa matrix, the copy index or the particle content.

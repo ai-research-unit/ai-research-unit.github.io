@@ -278,7 +278,7 @@ The overlap matrix of the six pure states has identity blocks on the diagonal an
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace (states and observables) |
 | $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion units, $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Central scalar imaginary |
-| $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$ | Rank-one idempotents along $\vec u$ |
+| the two value projectors $\tfrac12(e_t\pm i\vec u)$ | Rank-one idempotents along $\vec u$ |
 | $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$, $\sum_{\imath\tilde\Pi_{\mathrm{id},i} = e_t$ | Idempotent basis |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id},2}^{*})$ | Overlap of two idempotents, read in the Hermitian form |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},i}^{(b)}\tilde\Pi_{\mathrm{id},j}^{(b_2)}) = 1/d$ for $b\neq b_2$ | Mutual unbiasedness |

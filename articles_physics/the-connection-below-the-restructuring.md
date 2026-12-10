@@ -106,7 +106,7 @@ Three pieces, three modules, and a table that is the whole content. A coupling w
 | weak | $g=g_L$ | $\mathfrak{su}(2)_L$ | the $L$ doublet index, and only on left fields | $\mathbb C^2_L$ |
 | hypercharge | $g_Y$ | $\mathfrak u(1)_Y$ | the number $Y$ of every field | the whole generation |
 
-**3.1 The strong piece.** The gluon piece multiplies nothing but the triplet index: it is blind to flavour, to chirality and to the lepton line. In indices, $(T_{a})_{ij}$ with $i,j\in\{r,g,b\}$ and no other free index.
+**3.1 The strong piece.** The gluon piece multiplies nothing but the triplet index: it is blind to flavour, to value and to the lepton line. In indices, $(T_{a})_{ij}$ with $i,j\in\{r,g,b\}$ and no other free index.
 
 **3.2 The left piece.** The weak piece multiplies the doublet index and is absent on right-handed fields, because the right block has no $L$ index. That absence is what "the weak interaction is chiral" means at the level of the derivative: a right-handed singlet has no $\tau_{a}$ to multiply.
 

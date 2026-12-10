@@ -114,7 +114,7 @@ article states the difference because a reader might expect the radius to be sub
 
 **The check.** The $2S$ shift's magnitude, $1.892\times10^{-38}$ for $r_p=2.073\times10^{19}$, is $0.013$ per cent of the $1.429\times10^{-34}$ Lamb
 splitting, and its $1$ per cent uncertainty is $3.784\times10^{-40}$, of the order of the Lamb measurement's precision at the
-frontier. The $1S$ shift, $1.487\times10^{-37}$ with $2.973\times10^{-39}$ per per cent, is eight times larger and is the number the $1S$–$2S$
+frontier. The $1S$ shift, $1.487\times10^{-37}$ with $2.973\times10^{-39}$ per cent, is eight times larger and is the number the $1S$–$2S$
 transition measures. The numbers are consistent with the radius being the limiting input at the frontier and not
 before.
 

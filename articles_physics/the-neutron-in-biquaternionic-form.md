@@ -21,7 +21,7 @@ $$
 \tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}\in\mathbb{B},
 $$
 
-whose two parts carry the two values of the chirality, $\tilde{Ξ}_{L}$ the value L and $\tilde{Ξ}_{R}$ the value R, at the declared axis $\vec u$ (*Special Element Conventions*, §*The Chirality Convention*); every element of the algebra is such a field, and only the zero element has both parts zero. This article takes the axis $\vec u=\vec e_z$, the unit that the two-sided equation below multiplies the field by on the right. The free propagation of the field is the biquaternion Dirac equation. Two objects carry that name, and the companion article keeps them apart; the neutron uses the first. The **one-sided equation** is the chiral pair
+whose two parts carry the two values of the chirality, $\tilde{Ξ}_{L}$ the value L and $\tilde{Ξ}_{R}$ the value R, at the declared axis $\vec u$ (*Special Element Conventions*, §*The Value Convention*); every element of the algebra is such a field, and only the zero element has both parts zero. This article takes the axis $\vec u=\vec e_z$, the unit that the two-sided equation below multiplies the field by on the right. The free propagation of the field is the biquaternion Dirac equation. Two objects carry that name, and the companion article keeps them apart; the neutron uses the first. The **one-sided equation** is the chiral pair
 
 $$
 \begin{aligned}
@@ -36,7 +36,7 @@ with $m_n$ the neutron mass. The norm-one elements of the algebra, $\langle\tild
 
 **Spin-$\tfrac12$ is represented, not built.** In standard physics the neutron's spin-$\tfrac12$ is not fundamental: it is the total angular momentum of three spin-$\tfrac12$ constituents in a bound singlet state, and the composite nature is what makes the spin assignment non-trivial (the naive three-quark spin coupling gives both $\tfrac12$ and $\tfrac32$; the observed ground state is $\tfrac12$). The algebra carries spin-$\tfrac12$ as a representation, but the framework contains no constituents and no composition rule, so it does **not** derive that the neutron's bound state has spin-$\tfrac12$. It represents the answer rather than producing it.
 
-**The mass is a parameter, and the near-degeneracy with the proton is unexplained.** The free pair contains $m_n$ only as the common coefficient of the two mass terms, one per chirality; the framework is scale-free until that number is supplied, so the neutron mass is an input rather than a consequence. So is the fact that the neutron and proton masses agree to about $0.14\%$ ($m_n-m_p \approx 4.227\times10^{-23}$): in standard physics this near-degeneracy is the isospin symmetry of the strong interaction, an approximate flavour $SU(2)$ acting on the $(p,n)$ doublet. The framework does contain an $SU(2)$ — the span of $\vec e_x,\vec e_y,\vec e_z$ is $\mathfrak{su}(2)$ under the commutator, exponentiating to $\mathrm{SU}(2)$ — but that is the rotation/algebra of the material sector, not flavour isospin, and identifying the two would be an import rather than a derivation. The framework supplies no second fermion with a nearly equal mass.
+**The mass is a parameter, and the near-degeneracy with the proton is unexplained.** The free pair contains $m_n$ only as the common coefficient of the two mass terms, one per value; the framework is scale-free until that number is supplied, so the neutron mass is an input rather than a consequence. So is the fact that the neutron and proton masses agree to about $0.14\%$ ($m_n-m_p \approx 4.227\times10^{-23}$): in standard physics this near-degeneracy is the isospin symmetry of the strong interaction, an approximate flavour $SU(2)$ acting on the $(p,n)$ doublet. The framework does contain an $SU(2)$ — the span of $\vec e_x,\vec e_y,\vec e_z$ is $\mathfrak{su}(2)$ under the commutator, exponentiating to $\mathrm{SU}(2)$ — but that is the rotation/algebra of the material sector, not flavour isospin, and identifying the two would be an import rather than a derivation. The framework supplies no second fermion with a nearly equal mass.
 
 **Where the near-degeneracy does live, and its price.** The single-field equation of this article has no partner inside it. The doubled Lanczos system does. The companion article *The Proton in Biquaternionic Form* records Gürsey's construction in the section *The Isospin Partner, and Why It Is Not in This Equation*: from the Lanczos pair $\tilde\nabla_\Phi\tilde Q_1=m\tilde Q_2$, $\tilde\nabla_\Phi\tilde Q_2=m\tilde Q_1$, one forms the two superpositions
 
@@ -68,7 +68,7 @@ $$
 \tilde{Ξ}_{L}\mapsto ϙ_L\tilde{Ξ}_{L},\qquad \tilde{Ξ}_{R}\mapsto ϙ_R\tilde{Ξ}_{R},
 $$
 
-with independent chirality charges $ϙ_L,ϙ_R$ that the algebra does not fix: they are parameters, and the bare Dirac mass is invariant if and only if $ϙ_L=ϙ_R$.
+with independent value charges $ϙ_L,ϙ_R$ that the algebra does not fix: they are parameters, and the bare Dirac mass is invariant if and only if $ϙ_L=ϙ_R$.
 
 **The two rules are one right multiplication.** The action is $\tilde{Ξ}\mapsto\tilde{Ξ} b$, by the element
 
@@ -76,7 +76,7 @@ $$
 b \;=\; \tfrac{ϙ_L+ϙ_R}{2}\,e_t+\tfrac{i}{2}\left(ϙ_L-ϙ_R\right)\vec e_z \;\in\; \mathbb{B}_{\Psi} ,
 $$
 
-a derived form: $b=ϙ_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+ϙ_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$, the two chirality states at the axis of the previous section. The element $b$ is Hermitian; it is central only in the vector-like case $ϙ_L=ϙ_R$, where the action is also a left multiplication. That is why the parent's left-multiplied connection arises exactly for a vector-like fermion. The covariant derivative and its curvature carry the same element,
+a derived form: $b=ϙ_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+ϙ_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$, the two value states at the axis of the previous section. The element $b$ is Hermitian; it is central only in the vector-like case $ϙ_L=ϙ_R$, where the action is also a left multiplication. That is why the parent's left-multiplied connection arises exactly for a vector-like fermion. The covariant derivative and its curvature carry the same element,
 
 $$
 D_{\imath}\tilde{Ξ}=\frac{\partial\tilde{Ξ}}{\partial R_{\imath}}+2\pi iA_{\imath}\,\tilde{Ξ} b,

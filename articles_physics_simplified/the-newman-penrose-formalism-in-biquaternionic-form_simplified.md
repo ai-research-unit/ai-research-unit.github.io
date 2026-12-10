@@ -50,3 +50,5 @@ The Newman–Penrose tetrad is the algebra's own matrix-unit basis up to $\sqrt2
 - The full ten inner-product recomputation; the idempotent-sphere checks on three directions; the detailed topology derivation; the notation table and further reading; the survey of the five companion articles.
 
 Kept: the claim; the symbol list; the normalisation conventions; the zero-divisor identification and Gram matrix; the multiplication table; the Peirce/block-antidiagonal reason, the trace criterion with the two-thousand check, the $S^{2}\times S^{3}$ link and the sector point; the boost qualification; the completeness relation, the interval and the dyad; every non-claim.
+
+*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

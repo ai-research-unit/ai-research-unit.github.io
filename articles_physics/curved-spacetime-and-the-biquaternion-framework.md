@@ -350,7 +350,7 @@ $$
 
 identical in form to the flat massless equation, the operator multiplying the field from the left like every other element of the algebra. Read as a basis operator — the operator acting on the algebra taken as a four-dimensional complex vector space — its representative is not the coefficient matrix of left multiplication by $\tilde F_{\imath}$: that matrix squares with a vector cross term left over. It is the sum $\sum_{\imath}\sum_a e_{\imath a}\,iL_{\mathrm{axf},e_a}R_{\mathrm{axf},\vec e_{\mathrm{spt}(a)}}\,D_{\imath}$ of the four frame basis operators of *Matrix Representations Conventions*, with $\mathrm{spt}(t)=x$ and $\mathrm{spt}(\varsigma_{\mathrm{spt}})=y$, weighted by the inverse vierbein; the four basis operators close on the plain weight, $\{iL_{\mathrm{axf},e_a}R_{\mathrm{axf},\vec e_{\mathrm{spt}(a)}},iL_{\mathrm{axf},e_b}R_{\mathrm{axf},\vec e_{\mathrm{spt}(b)}}\}=2\varepsilon_a\delta_{ab}I_4$, and their square is the scalar operator below; in the rigid frame the sum is the flat operator built from the same four basis operators.
 
-**The massive pair.** The massive equation is the chiral pair, for the two halves $\tilde{Ξ}_{R}$ and $\tilde{Ξ}_{L}$ of the Dirac field of the parent article. Its two lines are displayed separately because they are the two chiral halves of one field, not one equation written twice:
+**The massive pair.** The massive equation is the chiral pair, for the two halves $\tilde{Ξ}_{R}$ and $\tilde{Ξ}_{L}$ of the Dirac field of the parent article. Its two lines are displayed separately because they are the two values of one field, not one equation written twice:
 
 $$
 \boxed{\;\tilde F_{\imath} D_{\imath}\tilde{Ξ}_{R} =2\pi\nu_m\tilde{Ξ}_{L}}
@@ -362,7 +362,7 @@ $$
 
 where $(\tilde F_{\imath} D_{\imath})^{\natural}$ is the quaternion-conjugate operator: $\natural$ is an anti-automorphism, so it reverses the order of the factors, and the conjugate frame and the conjugate connection appear in the opposite order. It reduces to $(\tilde\nabla_\Phi)^{\natural}$ when the frame is rigid and the connection vanishes. The mass term is unchanged: it couples the two chiral parts and carries no field dependence, and the curvature enters only through the derivative. Here $\frac{1}{2\pi\nu_m}$ is the mass length.
 
-**The mass is a pairing, not a right multiplication.** The pair above multiplies the field from the left, and the mass couples the two chiral parts $\tilde{Ξ}_{R}$ and $\tilde{Ξ}_{L}$, the two parts named by the subscript that *Special Element Conventions*, §*The Chirality Convention*, fixes. A right multiplication would act within each chiral part, whereas the mass exchanges the two, and the exchange is what the pair does. Only the pair is constructed here.
+**The mass is a pairing, not a right multiplication.** The pair above multiplies the field from the left, and the mass couples the two chiral parts $\tilde{Ξ}_{R}$ and $\tilde{Ξ}_{L}$, the two parts named by the subscript that *Special Element Conventions*, §*The Value Convention*, fixes. A right multiplication would act within each chiral part, whereas the mass exchanges the two, and the exchange is what the pair does. Only the pair is constructed here.
 
 ### Flat Limit and the Square
 

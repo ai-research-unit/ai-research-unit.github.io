@@ -25,8 +25,7 @@ is the sharpest, because it is undefined exactly where the case's one computed n
 limit, and no mass is computed in the phase.
 
 **Position.** The applications shelf of *Biquaternion Universe Primordial Model Massless-Traceless*: the taxonomy of the
-six corners that carry a mass. Its companion, [Three Corners Never Mention a
-Mass](three-corners-never-mention-a-mass.html), gives the occurrence rule and corner $1$'s arithmetic; this article
+six corners that carry a mass. Its companion, [Three Corners Never Mention a Mass: Why a Deletion Can Be Audited by Reading](three-corners-never-mention-a-mass.html), gives the occurrence rule and corner $1$'s arithmetic; this article
 cites it for mechanism (i) and does not repeat it.
 
 ## The Taxonomy and Its Rule

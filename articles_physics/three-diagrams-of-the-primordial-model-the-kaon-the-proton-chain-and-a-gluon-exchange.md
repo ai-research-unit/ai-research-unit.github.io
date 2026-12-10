@@ -54,7 +54,7 @@ $$
 i\mathcal{M}=i\,\frac{g_4^{2}}{2M_X^{2}}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell)(\bar q'\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell')+(L\to R)\Bigr],
 $$
 
-with the factor $\tfrac12$ carried in the corpus's operator; it is not a sum over the triplet index, and the sum over the triplet index was disposed of in the paragraph above. The $V-A$ at each vertex is the model's: the left-handed block couples $P_{L}$, the right-handed block $P_{R}$, and both appear because both chiralities of the mixed plane exist. The operator is the one the corpus prints in [the lepton-flavour article](lepton-flavour-in-the-primordial-model.html), and the $L\to R$ line is not an afterthought: it is the second of the two planes of the pair.
+with the factor $\tfrac12$ carried in the corpus's operator; it is not a sum over the triplet index, and the sum over the triplet index was disposed of in the paragraph above. The $V-A$ at each vertex is the model's: the left-handed block couples $P_{L}$, the right-handed block $P_{R}$, and both appear because both values of the mixed plane exist. The operator is the one the corpus prints in [the lepton-flavour article](lepton-flavour-in-the-primordial-model.html), and the $L\to R$ line is not an afterthought: it is the second of the two planes of the pair.
 
 Why $K_L$ and not $K_S$. The kaon is a pseudoscalar, so only the axial part of a $V-A$ current contributes, and the axial matrix element is odd under $K^{0}\leftrightarrow\bar K^{0}$. With $K_S$ the symmetric combination and $K_L$ the odd one, the odd combination survives and the even one cancels: the frame predicts $K_L\to\mu e$ and forbids $K_S\to\mu e$ at leading order, with a residue at the $|\epsilon_K|^{2}$ level near $10^{-20}$. That is a selection rule of the algebra plus one fact about a kaon, and neither is adjustable.
 
@@ -151,7 +151,7 @@ They do not establish a mass. $M_X$ enters every formula as a free parameter, an
 
 They do not establish a hierarchy, because there is none to establish. The three diagrams have three different strong behaviours and one coupling, and a single coupling cannot produce a ratio of couplings: $g_4$, $g_s$ and $g_L$ are one symbol here, and the mismatch they would carry belongs to the spectrum below $M_{\mathrm{VR}}$.
 
-And they do not close the loop. Every one is tree level. The muon channels need a loop, a chirality flip and a GIM sum, and the corpus states the result without computing the coefficient, which is the honest ceiling of the sector at present.
+And they do not close the loop. Every one is tree level. The muon channels need a loop, a value flip and a GIM sum, and the corpus states the result without computing the coefficient, which is the honest ceiling of the sector at present.
 
 ## The Checks
 

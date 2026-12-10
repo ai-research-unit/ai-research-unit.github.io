@@ -20,14 +20,14 @@ The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\ma
 | carrier | subspace | $\dim_\mathbb{R}$ | spin | action | its closure |
 |---|---|---|---|---|---|
 | the line | $\mathbb{R}e_t$ | $1$ | $0$ | trivial | the centre $\mathbb{B}_C=\mathbb{C}e_t$, dim $2$ |
-| the plane | $\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$ | $2$ | $\tfrac12$ | left multiplication by the circle about $\vec u$ | the spinor space $S_+\cong\mathbb{C}^2$, dim $4$; then the bispinor space, dim $8$ |
+| the plane | $\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$ | $2$ | $\tfrac12$ | left multiplication by the circle about $\vec u$ | the spinor space $S_+\cong\mathbb{C}^2$, dim $4$; then the eight-real space, dim $8$ |
 | the vector part | $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$ | $3$ | $1$ | conjugation | the anti-Hermitian space $\mathbb{B}_\Phi$, the material sector, dim $4$ |
 
 The first column names the carrier and the last names its closure, and the two lists are not one list. The carrier dimensions are $1$, $2$, $3$ and the closure dimensions are $2$, $4$, $8$, $4$; the identity $2s+1=\dim_\mathbb{R}$ holds on the **carrier** column. The corpus states the distinction in one sentence and every later confusion about the roster is a failure to keep it: "a statement about a carrier and a statement about its closure are different statements." The centre is not the spin-zero carrier — it is where that carrier closes. The material sector is not the spin-one carrier — $\mathfrak{k}$ is, and $\mathbb{B}_\Phi$ is what it closes into. And $S_+$ is not the spin-half carrier; the **plane** is, and $S_+$ is the smallest real subspace containing it that is invariant under the whole rotation group.
 
-The three actions are three different actions, and that is why the count is three and not one. Trivial on the line, left multiplication on the plane ($\tilde\Xi\mapsto\tilde g\tilde\Xi$), conjugation on the vector part ($\tilde Q\mapsto\tilde g\tilde Q\tilde g^{-1}$). Counted as spaces alone the algebra is one eight-dimensional thing; counted as carriers it is three.
+The three actions are three different actions, and that is why the count is three and not one. Trivial on the line, left multiplication on the plane ($\tilde\Xi\mapsto\tilde g\tilde\Xi$), conjugation on the vector part ($\tilde Q\mapsto\tilde g\tilde Q\tilde g^{-1}$). Counted as spaces alone the algebra is one eight-dimensional thing; counted as carriers it is three. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
-**The $8$ in the second row is the whole algebra, and the entry is read as a set.** The second closure of the spin-half carrier adds no subspace: it is $\mathbb{B}$ read through a Peirce pair, so a field valued in it is a general element, four complex coefficients and eight real, with no constraint beyond the equation it satisfies. The dimension is listed beside $2$ and $4$ because the closure column names the space a field takes values in; the carrier column is the one that obeys $2s+1$, and the $8$ is the algebra's dimension rather than a fourth carrier.
+**The $8$ in the second row is the whole algebra, and the entry is read as a set.** The second closure of the spin-half carrier adds no subspace: it is $\mathbb{B}$ read through a idempotent pair, so a field valued in it is a general element, four complex coefficients and eight real, with no constraint beyond the equation it satisfies. The dimension is listed beside $2$ and $4$ because the closure column names the space a field takes values in; the carrier column is the one that obeys $2s+1$, and the $8$ is the algebra's dimension rather than a fourth carrier.
 
 One caution that belongs at the table and not in a footnote: the plane is a carrier only for the circle about its own axis. Left multiplication by a transverse axis sends $\tilde\Pi_{\mathrm{id},+}(\vec u_r)$ out of $\Sigma(\vec u_r)$, so no real two-dimensional subspace is invariant under the whole rotation group, and the smallest invariant one has dimension four. That is precisely why the closure exists, and it is why the entry describing the ideals says that the axis is a frame and not a datum. The transverse direction is the ideal's own frame — $\{\tilde\Pi_{\mathrm{id},+},\ \vec u_2\tilde\Pi_{\mathrm{id},+}\}$ — and that frame is what the closure adds, not what the carrier is.
 
@@ -82,7 +82,7 @@ What it does fix, and this is the article's one claim about the corpus's structu
 
 ## Summary
 
-The biquaternion algebra carries exactly three carriers, and the names are the corpus's own: the line $\mathbb{R}e_t$, dimension $1$, spin $0$, trivial action; the plane $\Sigma(\vec u)$, dimension $2$, spin $\tfrac12$, left multiplication about its own axis; the vector part $\mathfrak{k}$, dimension $3$, spin $1$, conjugation. Their closures are different objects and a different list — the centre (dim $2$), the spinor space then the bispinor space (dim $4$, then $8$), and the anti-Hermitian space $\mathbb{B}_\Phi$ (dim $4$). The identity $2s+1=\dim_\mathbb{R}$ holds on the carrier column, and only there.
+The biquaternion algebra carries exactly three carriers, and the names are the corpus's own: the line $\mathbb{R}e_t$, dimension $1$, spin $0$, trivial action; the plane $\Sigma(\vec u)$, dimension $2$, spin $\tfrac12$, left multiplication about its own axis; the vector part $\mathfrak{k}$, dimension $3$, spin $1$, conjugation. Their closures are different objects and a different list — the centre (dim $2$), the spinor space then the eight-real space (dim $4$, then $8$), and the anti-Hermitian space $\mathbb{B}_\Phi$ (dim $4$). The identity $2s+1=\dim_\mathbb{R}$ holds on the carrier column, and only there.
 
 The roster is fixed by the algebra before any force is named, it is complete, and no group can extend it. What it does not fix is the derivative: Klein–Gordon, Dirac and Proca all use the one gradient $\tilde\nabla_\Phi$, in the material sector and acting on the left, so the carrier chooses the field's value space and not the operator that acts on it.
 
@@ -100,9 +100,9 @@ The roster is the first filter on an integrand because it is the only one that c
 | $\mathbb{R}e_t$ | The spin-zero carrier: the line, dimension $1$, trivial action |
 | $\Sigma(\vec u)$ | The spin-half carrier: the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$, dimension $2$, left multiplication about $\vec u$ |
 | $\mathfrak{k}$ | The spin-one carrier: the vector part, dimension $3$, conjugation |
-| $\tilde\Pi_{\mathrm{id},\pm}$ | The idempotents of an axis, $\tfrac12(e_t\pm i\vec u)$; the Peirce pair of the plane |
+| $\tilde\Pi_{\mathrm{id},\pm}$ | The idempotents of an axis, $\tfrac12(e_t\pm i\vec u)$; the idempotent pair of the plane |
 | $\mathbb{B}_C$ | The closure of the line: the centre, $\mathbb{C}e_t$, dimension $2$ |
-| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | The closure of the plane: the spinor space, dimension $4$; the bispinor space is its second step, dimension $8$ |
+| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | The closure of the plane: the spinor space, dimension $4$; the eight-real space is its second step, dimension $8$ |
 | $\mathbb{B}_\Psi$ | The informational sector, $\{X^*=X\}$, the pair of left ideals |
 | $\mathbb{B}_\Phi$ | The material sector, anti-Hermitian, dimension $4$; the closure of $\mathfrak{k}$ |
 | $\tilde\nabla_\Phi$ | The gradient: one operator, in $\mathbb{B}_\Phi$, first order, left multiplication; shared by Klein–Gordon, Dirac and Proca |
@@ -116,7 +116,7 @@ The defining articles, in the category that precedes this one. *Biquaternion Uni
 
 - [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html) — the survey of the block, and the source of the three carrier names, the $1,2,3$ dimensions and the *carrier versus closure* distinction used here.
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html) — the line $\mathbb{R}e_t$ and its closure, the centre.
-- [Introduction to the Spin-Half Bispinor Spaces](the-spin-half-spaces.html) — the plane, the two ideals as the two chiralities, and "the axis is a frame and not a datum".
+- [Introduction to the Spin-Half Field Spaces](the-spin-half-spaces.html) — the plane, the two ideals as the two values, and "the axis is a frame and not a datum".
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html) — the vector part $\mathfrak{k}$ and its closure, the material sector.
 
 The roster at this section's level, and the filters that follow.

@@ -17,7 +17,7 @@ The findings are stated here in advance, so that the reader can hold them agains
 4. **The measurement destroys the transverse coherence.** The Stern–Gerlach apparatus entangles the spin with the centre-of-mass coordinate; tracing the position out leaves the spin state with its off-diagonal (transverse) Bloch components erased, $\vec s_{\Psi} = (0,0,r_3)$. The coherence that survives is exactly the component along the field, and the lost components are the ones the apparatus cannot read.
 5. **A rotated apparatus gives the $\cos^2(\theta/2)$ law**, and the rotation that carries one analyser direction into another is a rotor in the real-quaternion subspace $\mathbb{B}_{H}$ acting by conjugation.
 
-The article uses the read-list notation throughout. Throughout, the algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ and $\vec e_{\imath}^2 = -e_t$, the scalar imaginary is $i$, the Hermitian and anti-Hermitian subspaces are $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, the observables are $\tilde Q_\Psi= q_t e_t + i\vec Q_\Psi \in \mathbb{B}_{\Psi}$, the pure states are the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t \pm i\vec u)$ for a unit pure real quaternion $\vec u$, and the Born weight is $2\langle\tilde\Pi_{\mathrm{id}},\tilde Q_\Psi\rangle_{*}=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$, with $2\,\mathrm{Sc}(e_t) = 2$.
+The article uses the read-list notation throughout. Throughout, the algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ and $\vec e_{\imath}^2 = -e_t$, the scalar imaginary is $i$, the Hermitian and anti-Hermitian subspaces are $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, the observables are $\tilde Q_\Psi= q_t e_t + i\vec Q_\Psi \in \mathbb{B}_{\Psi}$, the pure states are the two value projectors $\tfrac12(e_t \pm i\vec u)$ for a unit pure real quaternion $\vec u$, and the Born weight is $2\langle\tilde\Pi_{\mathrm{id}},\tilde Q_\Psi\rangle_{*}=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$, with $2\,\mathrm{Sc}(e_t) = 2$.
 
 The companion articles supply the pieces:
 - Companion article *Spin-1/2 Quantum Physics in Biquaternionic Form*, for the spin operators, the idempotents and the Born rule.
@@ -212,7 +212,7 @@ $$
 \vec u = \sin\theta\, \vec e_x + \cos\theta\, \vec e_z .
 $$
 
-The observable measured by the rotated analyser is $\tilde{S}_{\Psi}(\vec u) = \sum_{\imath\in\{x,y,z\}}  \vec u_{\imath}\tilde{S}_{\Psi,k} =\frac{1}{4\pi} i\vec u$, whose eigenstates are the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t \pm i\vec u)$:
+The observable measured by the rotated analyser is $\tilde{S}_{\Psi}(\vec u) = \sum_{\imath\in\{x,y,z\}}  \vec u_{\imath}\tilde{S}_{\Psi,k} =\frac{1}{4\pi} i\vec u$, whose eigenstates are the two value projectors $\tfrac12(e_t \pm i\vec u)$:
 
 $$
 \tilde{S}_{\Psi}(\vec u)\,\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \pm\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},1,2}(\vec u).

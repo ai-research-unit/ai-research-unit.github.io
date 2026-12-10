@@ -38,7 +38,7 @@ restriction is the selection of the rows that carry a colour index and the delet
 | Higgs doublet | none | deleted, with $v$ and $m_h$ |
 
 **Why the quark is split.** In the parent the left-handed quarks sit in $\mathrm{SU}(2)$ doublets and the right-handed
-ones in singlets, and that is what forbids a bare mass term. With $\mathrm{SU}(2)$ projected away, the two chiralities
+ones in singlets, and that is what forbids a bare mass term. With $\mathrm{SU}(2)$ projected away, the two values
 carry the same $\mathrm{SU}(3)$ representation, so each flavour can be written as one four-component Dirac field and a
 mass term is allowed. This is the only structural change the projection makes to the matter content, and it is the
 reason the child has quark masses as parameters while the parent has Yukawa couplings.

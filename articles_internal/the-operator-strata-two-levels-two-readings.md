@@ -22,6 +22,8 @@ $\langle\tilde Q\rangle_{\natural}$ is the determinant of the multiplication ope
 
 **The operator.** Left multiplication $L_{\tilde Q}:\tilde X\mapsto\tilde Q\tilde X$ is a $4\times4$ complex matrix once four units are fixed as a basis, and $\det L_{\tilde Q}=\langle\tilde Q\rangle_{\natural}^{2}$. Right multiplication has the same determinant, spectrum and Jordan type, so this section speaks of $L_{\tilde Q}$; everything carries to $R_{\tilde Q}$ unchanged. Two facts do all the work: $\det L_{\tilde Q}$ says whether $L_{\tilde Q}$ is invertible, and the minimal polynomial says whether it is diagonalisable.
 
+**The double cover.** A left multiplier is an element of the algebra, and the algebra covers the rotation group it generates twice: a rotation by $2\pi$ is the identity on the group and $-1$ in the algebra, so $U(2\pi)=-1$ acts on the field and $U(4\pi)=+1$ does not.
+
 ### 1.1 N-Regular, Spectrally Regular
 
 **The shape.** $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^{2}\neq0$ together are the generic element: the whole algebra minus two complex hypersurfaces. Write $B=\sqrt{B^{2}}$, one of the two square roots.
@@ -155,7 +157,7 @@ with minimal polynomial $x^{2}$, not $x$. The image lies inside the kernel and t
 
 **The only surviving structure is the pair, and it is rank one.** $\tilde Q\tilde Q^{*}=\langle\tilde Q\rangle_{*}e_{t}+i\vec W$ is still nonzero, because the Hermitian norm $\langle\tilde Q\rangle_{*}$ is not the algebraic norm $\langle\tilde Q\rangle_{\natural}$. So $a=\sqrt{\langle\tilde Q\rangle_{*}/2}>0$, the Hermitian factor $\tilde Q_{H}=ae_{t}+i\vec W/(2a)$ is rank one, and $\tilde Q=\tilde Q_{H}\tilde Q_{0}$ still holds. **The element is its own word**: nothing is factored off it but a positive rank-one Hermitian piece and a phase-free isometry.
 
-**What it costs.** Everything except the element. This is the corpus's "everything fails" sector: invertibility, the Peirce decomposition relative to $\tilde Q$ off the origin, the eigenbasis, the modulus–unit polar form, and the injectivity of both multiplications.
+**What it costs.** Everything except the element. This is the corpus's "everything fails" sector: invertibility, the corner decomposition relative to $\tilde Q$ off the origin, the eigenbasis, the modulus–unit polar form, and the injectivity of both multiplications.
 
 **Its dimension.** Four real. The coordinates are a complex scale and a complex-null direction modulo the rotation the scale performs on it.
 
@@ -421,7 +423,7 @@ No derivatives in this section. Five physical objects, each an element, each in 
 **So the two readings are consistent, and the distinction is sharp.**
 
 - **A stratum constrains the momentum, not the representation.** It fixes $\langle\tilde P\rangle_{\natural}$ and $B^{2}(\tilde P)$; it says nothing about which module the field takes values in.
-- **The three subcarrier spins are a property of $\mathbb{B}$ alone**: three spaces, three strata, one each. And those four dimensions split a second way, $2+2$ as well as $1+3$ (§1.6), so even inside $\mathbb{B}$ the spin content reads two ways.
+- **The three subcarrier spins are a property of $\mathbb{B}$ alone**: three spaces, three strata, one each. And those four dimensions split a second way, two and two as well as one and three (§1.6), so even inside $\mathbb{B}$ the spin content reads two ways.
 
 - **The physics spins are a property of the field content**: on the cone there are as many as the theory supplies.
 
@@ -449,7 +451,7 @@ $$
 \theta_{\mathrm{rpd}}=2\operatorname{artanh}\frac{\lvert\vec p\rvert}{p_{t}},
 $$
 
-and the rotor is $\pm e_{t}$: **the momentum's word is a boost, never a rotation.** The two sides of the pair are the two chiralities; the mass is the coefficient of that pair; the second-order equation on each part is Klein–Gordon.
+and the rotor is $\pm e_{t}$: **the momentum's word is a boost, never a rotation.** The two sides of the pair are the two values; the mass is the coefficient of that pair; the second-order equation on each part is Klein–Gordon.
 
 ### 4.2 N-Regular, Spectrally Degenerate
 
@@ -497,7 +499,7 @@ $$
 
 | stratum | momentum | equation imposed | field spins that can sit on it |
 |---|---|---|---|
-| $\Sigma_{11}$ | massive, moving | $\Box\tilde\Xi=4\pi^{2}\nu_{m}^{2}\tilde\Xi$ on each chirality | $0$, $\tfrac12$, $1$ |
+| $\Sigma_{11}$ | massive, moving | $\Box\tilde\Xi=4\pi^{2}\nu_{m}^{2}\tilde\Xi$ on each value | $0$, $\tfrac12$, $1$ |
 | $\Sigma_{10}$ | massive, at rest | $\Box\tilde\Xi=4\pi^{2}\nu_{m}^{2}\tilde\Xi$ with $\Delta\tilde\Xi=0$ | $0$, $\tfrac12$, $1$ |
 | $\Sigma_{01}$ | null | $\Box\tilde\Xi=0$, kernel of dimension two | $\tfrac12$, $1$, $2$, $\tfrac32$ |
 | $\Sigma_{00}$ | zero | both operators vanish, field constant | any, trivially |

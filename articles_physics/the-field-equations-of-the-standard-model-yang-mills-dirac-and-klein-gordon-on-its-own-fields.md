@@ -11,7 +11,7 @@
 
 **What is new is the content, not the grammar.** The Standard Model supplies twelve connection fields, twelve fermion species and one scalar doublet, and it supplies the couplings and the vacuum that tie them together. The equations themselves are the ones the Generic Model already writes. An article that presented them as a new derivation would be claiming a result the algebra does not give.
 
-**The count, stated once.** Twelve connection fields in three factors — eight gluons, three weak vectors and one hypercharge vector; twelve fermion species in twenty-four fields, with colour and chirality; one complex doublet, four real components. The equations are coupled: the fermion and scalar currents source the connections, the connections enter the covariant derivatives of the fermions and the scalar, and the Yukawa block couples the fermions to the scalar.
+**The count, stated once.** Twelve connection fields in three factors — eight gluons, three weak vectors and one hypercharge vector; twelve fermion species in twenty-four fields, with colour and value; one complex doublet, four real components. The equations are coupled: the fermion and scalar currents source the connections, the connections enter the covariant derivatives of the fermions and the scalar, and the Yukawa block couples the fermions to the scalar.
 
 ## The Connection Sector: Twelve Fields, One Equation
 
@@ -49,7 +49,7 @@ The scalar current is the part the pure gauge theory does not have. It is the re
 
 ## The Fermion Sector: Twelve Species, One Dirac Equation
 
-The fermion sector is twelve species — six quarks and six leptons — in twenty-four fields once colour and chirality are counted. Each species obeys
+The fermion sector is twelve species — six quarks and six leptons — in twenty-four fields once colour and value are counted. Each species obeys
 
 $$
 \boxed{\;(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-M_{f})\tilde{Ξ}_{f}=0,\;}
@@ -59,7 +59,7 @@ where $D_{\mu}$ contains the gluon, the weak and the hypercharge connections in 
 
 **The mass matrix is not an input separate from the Yukawa block.** It is the Yukawa matrix evaluated at the vacuum, $M_{f}=y_{f}v/\sqrt2$. The same object that gives the fermion its mass gives the $h\bar ff$ coupling, because the Yukawa term is linear in the scalar and the vacuum is the constant part. The article that writes the nine masses and the one the minimal model omits is [The Nine Dirac Masses and the Tenth the Minimal Model Omits](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html); the block that produces them is [The $h\bar ff$ Pieces](the-hff-pieces-nine-couplings-fixed-by-nine-masses.html).
 
-**The chiral structure is in the covariant derivative, not in the mass term.** The left-handed fields are doublets of $\mathrm{SU}(2)_L$; the right-handed fields are singlets. The Dirac equation is the same equation for both; what differs is the representation that $D_{\mu}$ acts on. The mass term couples the two, and that coupling is the only place the two chiralities meet.
+**The chiral structure is in the covariant derivative, not in the mass term.** The left-handed fields are doublets of $\mathrm{SU}(2)_L$; the right-handed fields are singlets. The Dirac equation is the same equation for both; what differs is the representation that $D_{\mu}$ acts on. The mass term couples the two, and that coupling is the only place the two values meet.
 
 ## The Scalar Sector: One Doublet, One Klein–Gordon Equation
 

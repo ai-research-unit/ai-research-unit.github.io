@@ -249,7 +249,7 @@ that the difference is the whole anomalous moment and not a correction to it.
 
 ## Further Reading
 
-- [The Anomaly the Corner Cannot Compute](the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html). The exact number this article protects.
+- [The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle](the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html). The exact number this article protects.
 - [Matching the Electron Out](matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html). The matching the order requires.
 - [$\Lambda=m_e$ Against the Projection's $M_W$](lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused.html). The other cut's identity.
 - [The Cutoff at $m_e$](the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html). The matching's scale.

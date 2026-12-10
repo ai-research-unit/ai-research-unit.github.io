@@ -99,7 +99,7 @@ The boundary of the interpretation. Divisibility is a preorder, not a total orde
 
 ### The Monoid of Processes
 
-The partition is a partition of elements. Read on the maps they generate, it is a partition of processes. Left multiplication by $\tilde Q$ is a $\mathbb{C}$-linear map $L_{\tilde Q}$ of the algebra, and the assignment is injective. The maps compose by
+The partition is a partition of elements. Read on the maps they generate, it is a partition of processes. Left multiplication by $\tilde Q$ is a $\mathbb{C}$-linear map $L_{\tilde Q}$ of the algebra, and the assignment is injective. The maps compose by  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 L_{\tilde Q_1}\circ L_{\tilde Q_2}=L_{\tilde Q_1\tilde Q_2},

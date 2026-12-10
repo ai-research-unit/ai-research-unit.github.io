@@ -196,7 +196,7 @@ $$
 \tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=2\pi\nu_{m}\tilde{Ξ}_{\mathrm{sp},R},\qquad \nu_{m}=m,
 $$
 
-with $R$ and $L$ the two chiral halves. Apply $\tilde\nabla^{\natural}$ to the first line and use the second:
+with $R$ and $L$ the two values. Apply $\tilde\nabla^{\natural}$ to the first line and use the second:
 
 $$
 \tilde\nabla^{\natural}\tilde\nabla\tilde{Ξ}_{\mathrm{sp},R}=2\pi\nu_{m}\tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=4\pi^{2}\nu_{m}^{2}\tilde{Ξ}_{\mathrm{sp},R},
@@ -220,7 +220,7 @@ $$
 
 with $A_{\mathrm{mhv}}$, $\theta_{\mathrm{pha}}$ real and central and $\xi$ an element taken locally constant. No further condition is put on $\xi$: its four coefficients are free, and §9.1 shows that the identity never constrains them.
 
-The product rule is legitimate because $\tilde\nabla$ acts on the left and both $A_{\mathrm{mhv}}$ and $e^{i\theta_{\mathrm{pha}}}$ commute with the units: $\tilde\nabla\left(f\tilde X\right)=\left(\tilde\nabla f\right)\tilde X+f\tilde\nabla\tilde X$ holds for central $f$. A non-central amplitude or phase would break the rule and the expansion with it, which is why §1.1 restricts them.
+The product rule is legitimate because $\tilde\nabla$ acts on the left and both $A_{\mathrm{mhv}}$ and $e^{i\theta_{\mathrm{pha}}}$ commute with the units: $\tilde\nabla\left(f\tilde X\right)=\left(\tilde\nabla f\right)\tilde X+f\tilde\nabla\tilde X$ holds for central $f$. A non-central amplitude or phase would break the rule and the expansion with it, which is why §1.1 restricts them. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **What happens to $\xi$, stated exactly.** The corpus's wave is $\tilde{Ξ}_{\mathrm{sp}}=A_{\mathrm{mhv}}e^{i\theta_{\mathrm{pha}}}\xi$ with $\xi$ slowly varying, and a varying $\xi$ contributes $\partial\xi/\partial R_{{\imath}}$, which is of size $1/L$. That term stands beside $\partial\theta_{\mathrm{pha}}/\partial R_{{\imath}}$, of size $1/\frac{\lambda_{\Phi}}{2\pi}$, so its ratio to it is $\varepsilon_{\mathrm{ad}}$: **the derivative of the spinor is an order-$\varepsilon_{\mathrm{ad}}$ effect.** Dropping it is legitimate at orders zero and one and is not legitimate at order two, and §9.1 says what it is that returns there. Until §9.1 the article takes $\xi$ locally constant, which is the restriction that makes every line below an identity in one element rather than in a distribution.
 
@@ -1068,7 +1068,7 @@ It is not the Newtonian force. $m\ddot{\vec r}=ϙ\left(\vec E+\vec v\times\vec B
 
 ## 9. What the Identity Does Not Contain
 
-### 9.1 Spin and Chirality
+### 9.1 Spin and the Value
 
 $\Box$ is scalar and $A_{\mathrm{mhv}}$, $\theta_{\mathrm{pha}}$ are central, so the identity involves no unit but $e_{t}$. Write the spinor as $\xi=\sum_{{\imath}}s_{{\imath}}e_{{\imath}}$. The identity holds for every choice of the four coefficients, because $\xi$ cancelled in §2.2 and no line of §2.3 to §2.5 ever touched it. So order zero does not select a polarisation, does not rotate one, and does not see one. This is exact, not approximate.
 
@@ -1083,7 +1083,7 @@ $$
 \tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=2\pi\nu_{m}\tilde{Ξ}_{\mathrm{sp},R},
 $$
 
-the leading order relates the halves by an invertible momentum-dependent map, $i\tilde\Upsilon_{\Phi}\xi_{R}=2\pi\nu_{m}\xi_{L}$, which acts on the spinor index and is where the chirality lives. Squaring it away is the trade of §2.1.
+the leading order relates the halves by an invertible momentum-dependent map, $i\tilde\Upsilon_{\Phi}\xi_{R}=2\pi\nu_{m}\xi_{L}$, which acts on the spinor index and is where the value lives. Squaring it away is the trade of §2.1.
 
 In the covariant square of §1.6, the two orderings of the components stop commuting, and the failure is exactly the curvature term: $\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde\nabla_{\mathrm{gco}}=\sum_{{\imath}}\left(\tilde\nabla_{\mathrm{gco},{\imath}}\right)^{2}+2\pi i\,ϙ\tilde F$. The identity of §2.5 is the square of the *free* gradient with the potentials promoted into the phase gradient, so it carries the coupling linearly and the commutator does not arise in it at all. That is why $\tilde F$ is declared absent in §1.6 and why the spin cannot be recovered here: the term that carries it is a term of the operator that this article never squares.
 
@@ -1117,7 +1117,7 @@ The mathematics alone does not settle the question, and the article does not pre
 | flow and Lorentz force | yes | yes | real slot, order zero | yes |
 | density and transport | yes | yes | imaginary slot, order one | yes |
 | quantum potential | yes | yes | real slot, order two | yes |
-| chirality, $g=2$ | yes | no | the pair's leading map | no |
+| value, $g=2$ | yes | no | the pair's leading map | no |
 | sign of $E$ | yes | no | the pair | no |
 | curvature coupling $\tilde F$ | yes | only if made local before squaring | the local square | no |
 | the value of $ϙ$ | input | input | the covariant derivative | no |

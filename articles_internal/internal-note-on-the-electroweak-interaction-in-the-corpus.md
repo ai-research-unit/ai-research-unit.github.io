@@ -163,7 +163,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 | Spin | Role | Objects |
 |---|---|---|
 | $1$ | the carriers, so the force itself | $W^+,W^-,Z,\gamma$ |
-| $\tfrac12$ | the matter acted on, and the only place chirality lives | quarks and leptons, doublets and singlets |
+| $\tfrac12$ | the matter acted on, and the only place value lives | quarks and leptons, doublets and singlets |
 | $0$ | neither carrier nor matter: the field whose vacuum value breaks the symmetry and gives the carriers their mass | the Higgs doublet |
 
 **This is why the sector needs four bands and not one.** The menu cuts the category by object first and by spin second. *The Electroweak Interaction* is one of six parts, and inside it the thirty-three articles fall six, six, twelve and nine across the four spin bands: *Generalities*, *spin 0*, *spin 1/2*, *spin 1*. The list below numbers all thirty-three of them, and two outside the part.
@@ -348,7 +348,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 **12. Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$..** The count $8-2-3=3$; transversality as a Ward identity; $\alpha T=\rho-1$, so that entry 11's $\rho$ is this article's numerator; $S$ as the $W^3$–$B$ mixing coefficient; the Veltman bracket and its two limits; and the measurements with their correlation. (the sector as measured)
 
-**13. Chiral Fermions in the Biquaternion Framework..** *Modified: a section now states the letter law as the obstruction — left multiplication keeps the letter and applies one matrix to both values — and names the left action as the spin representation on a minimal left ideal.* The two chiral halves and the projectors; chiral local symmetry on the Dirac module; what the centre supplies, a vector-like abelian sector; the mass term and the real structure; and what the framework supplies, transcribes and does not supply. (matter, and the obstruction that stops the sector)
+**13. Chiral Fermions in the Biquaternion Framework..** *Modified: a section now states the letter law as the obstruction — left multiplication keeps the letter and applies one matrix to both values — and names the left action as the spin representation on a minimal left ideal.* The two values and the projectors; chiral local symmetry on the Dirac module; what the centre supplies, a vector-like abelian sector; the mass term and the real structure; and what the framework supplies, transcribes and does not supply. (matter, and the obstruction that stops the sector)
 
 **14. Anomalies and Anomaly Cancellation: Four Conditions Become None..** The classical symmetry and its quantum failure; the axial anomaly; the triangle coefficient and the group factors; cancellation on the model spectrum; the anomaly as a topological density; the non-abelian anomaly and its consistency condition; and the 't Hooft vertex. (matter, consistency)
 
@@ -362,7 +362,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 **19. The Electric Dipole Moment and the Biquaternion Anti-Hermitian Structure..** The EDM operator and its dimension; the anti-Hermitian structure of the insertion; the nonrelativistic reduction; the discrete symmetries of the insertions; the form factors and the two coefficients; CP violation and the origin of the phase; and the bounds with the scales they probe. (matter, and the sharpest null result)
 
-**20. Left-Right Symmetric Fermions from Complex Split Biquaternions and Bioctonions..** The two algebraic facts; the left-right symmetric interpretation; the two Dirac equations; the two actions and the chirality; the Coxeter element of the right action; the volume element as a Higgs candidate; the sterile neutrino, its mass and the seesaw; and what the construction establishes, interprets and leaves open. (an external construction, filed as material)
+**20. Left-Right Symmetric Fermions from Complex Split Biquaternions and Bioctonions..** The two algebraic facts; the left-right symmetric interpretation; the two Dirac equations; the two actions and the value; the Coxeter element of the right action; the volume element as a Higgs candidate; the sterile neutrino, its mass and the seesaw; and what the construction establishes, interprets and leaves open. (an external construction, filed as material)
 
 **21. The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation..** The four forbidden mass terms and why each fails; the three matrices as $3\times 3$ complex and why three; $M_f=Y^f v/\sqrt 2$ and why it is not Hermitian; the singular-value theorem and why bi-unitary is forced; $V_{\mathrm{CKM}}=W_u^{\dagger}W_d$ with the neutral currents staying diagonal; the count $9-5=4$; and the Jarlskog invariant. (matter, masses and mixing)
 

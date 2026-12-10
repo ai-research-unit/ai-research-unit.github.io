@@ -173,8 +173,8 @@ the system. There is no Yukawa matrix to mix the copies, because there is no sca
 the two are not independent, and the fermion's eight fields are four Dirac fields, each pair closing under
 conjugation.
 
-**The chiral structure.** Each Weyl field has a definite chirality and the massless equation preserves it; the
-two chiralities are coupled only by the mass term, which is zero. So the fermion's chirality is a good quantum
+**The chiral structure.** Each Weyl field has a definite value and the massless equation preserves it; the
+two values are coupled only by the mass term, which is zero. So the fermion's chirality is a good quantum
 number of the equation, and the axial symmetry of the phase is the statement of that.
 
 ## The Bianchi Identity

@@ -62,6 +62,8 @@ Frobenius residuals on the real eight-dimensional form of $\mathbb{B}$ with $\ve
 | the two-sided operator is the composite | $\mathrm{Sd}_{\tilde\Lambda}$ against $L(\tilde\Lambda)R(\tilde\Lambda^{-1})$ | $<10^{-14}$ |
 | a rotation is not one-sided | multipliers $a$ with $aXY=aXaY$ for all $X,Y$ | $a=e_t$ only |
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The chirality of a rotor is the side on which it multiplies: the left for a field, the two-sided for space, the right for a frame datum. Left and right multiplications commute by associativity, they coincide only for a central scalar, and the left side, the right side and their sum have dimensions four, four and seven with the centre as intersection. The polar factors are used as what they are: elements, each with its own two sides, the word decomposing the element and never the slot.

@@ -148,7 +148,7 @@ Four factors, fifteen generators, five Cartans.
 | strong | $\mathrm{SU}(3)_c$ | $8$ | $2$ | the $3\times3$ corner | survives: $[iD,X]=0$ |
 | $B-L$ | $\mathrm{U}(1)_{B-L}$ | $1$ | $1$ | the ninth kernel direction | survives: it commutes with $iD$, and the vacuum lies along it |
 | left weak | $\mathrm{SU}(2)_L$ | $3$ | $1$ | an index on the condensate | arrives |
-| right weak | $\mathrm{SU}(2)_R$ | $3$ | $1$ | the chiral half of that index | arrives |
+| right weak | $\mathrm{SU}(2)_R$ | $3$ | $1$ | the value of that index | arrives |
 | total | | $\mathbf{15}$ | $\mathbf{5}$ | | |
 
 The group is semisimple times abelian, and not simple. Three simple factors and one abelian, pairwise commuting, each closed under brackets. That is what makes the product a group and not a list, and it is the check the construction needs: fifteen generators arranged as $8+1+3+3$ with five commuting directions is a group of dimension fifteen and rank five, and no arrangement of the same fifteen inside one simple algebra has that rank.
@@ -180,7 +180,7 @@ $$
 \qquad 4\cdot2+4\cdot2=16\ \text{Weyl fields},
 $$
 
-which is the primordial sixteen read in the new labels. Above $M_{\mathrm{VR}}$ the copy index is invisible: no gauge factor acts on it, and $\mathrm{SU}(4)$ sees two quartets and two antiquartets. At the stage the same index is a weak slot, one chiral half of it a doublet of $\mathrm{SU}(2)_L$ and the other of $\mathrm{SU}(2)_R$. The field content does not change at the stage; the group acting on it does. That is the cleanest statement of what the arrival is.
+which is the primordial sixteen read in the new labels. Above $M_{\mathrm{VR}}$ the copy index is invisible: no gauge factor acts on it, and $\mathrm{SU}(4)$ sees two quartets and two antiquartets. At the stage the same index is a weak slot, one value of it a doublet of $\mathrm{SU}(2)_L$ and the other of $\mathrm{SU}(2)_R$. The field content does not change at the stage; the group acting on it does. That is the cleanest statement of what the arrival is.
 
 The charge formula, and why it is deferred. At the stage,
 

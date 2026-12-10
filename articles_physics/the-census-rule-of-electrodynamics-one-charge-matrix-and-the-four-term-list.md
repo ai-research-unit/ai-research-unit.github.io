@@ -208,9 +208,9 @@ chosen, and the reason is that the field's normalisation is the definition of th
 is also the vertex's parent. The kinetic term is where the gauge principle enters the matter sector, and the entry is
 one substitution, $\partial\mapsto D$, applied per species.
 
-**Mass.** $N_f$ rows, coefficients $m_fc$. They are the only rows that pair the two chiralities, and that pairing is
+**Mass.** $N_f$ rows, coefficients $m_fc$. They are the only rows that pair the two values, and that pairing is
 why a mass is a parameter of the matter sector and not of the gauge sector: the gauge field couples to the chiral
-current, and a mass mixes the chiralities the field keeps apart.
+current, and a mass mixes the values the field keeps apart.
 
 **Vertex.** One structural row per distinct charge insertion, coefficient the charge. It is the kinetic row's
 expansion, counted separately for the diagram slot's convenience. In the abelian case there is exactly one such

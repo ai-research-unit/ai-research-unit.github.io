@@ -119,7 +119,7 @@ The total number of vector fields therefore **rises** from fifteen to twenty-one
 
 **The couplings.** $\alpha_s(M_{\mathrm{VR}})=0.058$, running down to $\alpha_s(M_Z)=0.1179$ at the $Z$ pole. The strong coupling is the one that grows, and by the bottom of the interval it is the largest coupling in the theory. $\alpha_4$ no longer exists as a separate object: below the restructuring the primordial coupling has been distributed into the three factors.
 
-**The fermions.** Chiral, and this is the interval where chirality has content: left-handed doublets under $\mathrm{SU}(2)_L$, right-handed singlets. Above the point the eight Weyl fields per generation were in $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$ and the group acted on all of them symmetrically; below it the two chiralities carry different quantum numbers.
+**The fermions.** Chiral, and this is the interval where chirality has content: left-handed doublets under $\mathrm{SU}(2)_L$, right-handed singlets. Above the point the eight Weyl fields per generation were in $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$ and the group acted on all of them symmetrically; below it the two values carry different quantum numbers.
 
 **What the interval does not contain.** No leptoquark exchange below $7.6135\times10^{-15}$, so the $K_L\to\mu e$ process that bounds the sextet is a bound on an energy inside this interval and not on the interval's upper end. That distinction is the one the corpus loses when it writes $M_X=M_{\mathrm{VR}}$.
 

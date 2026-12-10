@@ -164,7 +164,7 @@ Why the off-diagonal entries need a rotation and not a rescaling. A norm fixes a
 
 ## When the Local Group Acts on the Left
 
-The trace is invariant under conjugation and not under left multiplication. Two actions of one group element on one element,
+The trace is invariant under conjugation and not under left multiplication. Two actions of one group element on one element,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 X\longmapsto \tilde QX\tilde Q^{-1} \qquad\text{and}\qquad X\longmapsto\tilde QX,

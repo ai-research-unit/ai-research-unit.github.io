@@ -161,7 +161,7 @@ The whole story in one table.
 | $\mathrm{SU}(4)$ condenses along the lepton line | the $\mathrm{SU}(4)$ index of $Ξ$ | $3$ |
 | six leptoquarks eaten, the strong group and $B-L$ survive | the stabiliser of that line | $2+1$ |
 | a two-dimensional internal space appears | the $\mathrm{SU}(2)_R$ index of $\Delta_R$ | $1$ |
-| its chiral half is the second weak factor | the copy structure of the stage doublet | $1$ |
+| its value is the second weak factor | the copy structure of the stage doublet | $1$ |
 | endpoint | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ | $\mathbf{3+1+1=5}$ |
 
 The census makes the split explicit. The matrix supplies $16=6+10$ by itself; adding the four real components of $\Delta_R$ gives $20=9+11$, with nine eaten at $M_{\mathrm{VR}}$ and eleven surviving. Without the doublet the stage has no agent for $\mathrm{SU}(2)_R$; with it the rank-five group is broken at its own scale. The doublet carries an index the group above $M_{\mathrm{VR}}$ does not have, so it is stage content and leaves $b_0=34/3$ unchanged.
@@ -254,7 +254,7 @@ It does not derive the weak force. It derives its *rank* — five, which is a th
 
 It does not touch the electroweak couplings. $g$ is the Standard Model's, and this model does not derive it.
 
-It does not explain chirality. That the copy index splits into two factors rather than one is inherited from the corpus, which has the split as a fact and not as a derivation.
+It does not explain value. That the copy index splits into two factors rather than one is inherited from the corpus, which has the split as a fact and not as a derivation.
 
 It does not fix the order of the two events. Whether the index appears *with* the condensation or is *required by* it is a phrasing the articles must choose once and keep; the two are different claims and mixing them is how a characterisation becomes a pretended derivation.
 

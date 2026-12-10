@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The question is what a single element does when it multiplies. Left multiplication by $\tilde Q$ is a linear operator on the algebra, so it has eigenvalues and eigenspaces; the section computes them, decides when an eigenbasis exists, and classifies the elements for which it does not.
+The question is what a single element does when it multiplies. Left multiplication by $\tilde Q$ is a linear operator on the algebra, so it has eigenvalues and eigenspaces; the section computes them, decides when an eigenbasis exists, and classifies the elements for which it does not. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 The answer has two branches and one number between them.
 
@@ -25,8 +25,8 @@ The single idea is that the spectrum is two numbers and the element is eight par
 | --- | --- |
 | the spectral criterion, eigenvalues and eigenvectors, the characteristic and minimal polynomials, the two cases, the spectral-degenerate cone, the isotropic flag, the similarity classification, the restrictions to the six subspaces | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the centraliser, its three cases, the double centraliser, the uniqueness of the semisimple–nilpotent split | [The Centraliser](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html) |
-| the Jordan–Chevalley decomposition, the four types, the Peirce form, the multiplicative form, the two bases, five worked examples | [The Semisimple–Nilpotent Split](../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html) |
-| the root, the spectral idempotents, the corners, the nilpotent pair, the normalisation, the eigenbasis, the Fourier reading, the four labels, the matrix model, the expansion theorem, the dependence on the line, spinors and the Peirce index | [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) |
+| the Jordan–Chevalley decomposition, the four types, the diagonal form, the multiplicative form, the two bases, five worked examples | [The Semisimple–Nilpotent Split](../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html) |
+| the root, the spectral idempotents, the corners, the nilpotent pair, the normalisation, the eigenbasis, the Fourier reading, the four labels, the matrix model, the expansion theorem, the dependence on the line, spinors and the value index | [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) |
 | eight computed cases, the regimes, the eigenbasis table, the matrix table | [Worked Examples of an Eigenbasis of a Biquaternion](../articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html) |
 | the sector, its three strata, the obstruction, the adapted and canonical frames, the Jordan pair, the Jordan basis, the matrix model, inversion and the truncated exponential, the relation to the regular sector | [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html) |
 
@@ -480,7 +480,7 @@ The physical reading is a measurement with two outcomes and a metric that depend
 
 The boundary. The biorthogonal rule is a rule per observable, not a replacement for a Hilbert space: two observables give two inner products on the same space, and no state has an element-independent norm.
 
-### I.5.i — The Spectrum Is Copy-Blind, So Chirality Is Not a Spectral Label
+### I.5.i — The Spectrum Is Copy-Blind, So the Value Is Not a Spectral Label
 
 Read: left multiplication by $\tilde Q$ acts on each spinor space with the same two eigenvalues, while right multiplication is scalar on each.
 
@@ -497,7 +497,7 @@ $$
 \mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\cap S_t .
 $$
 
-The physical reading is that the Peirce index is a right eigenvalue. Which column a component sits in is the eigenvalue of a right multiplication; which frequency it carries is the eigenvalue of a left multiplication. A chirality label is of the first kind and an energy label of the second, and each column of a Dirac spinor holds both frequencies.
+The physical reading is that the value index is a right eigenvalue. Which column a component sits in is the eigenvalue of a right multiplication; which frequency it carries is the eigenvalue of a left multiplication. A chirality label is of the first kind and an energy label of the second, and each column of a Dirac spinor holds both frequencies.
 
 **The consequence is a prohibition.** No spectral reading can produce a chirality, because the spectrum is copy-blind: knowing the frequency of a component says nothing about its copy, and knowing the copy says nothing about the frequency of the components inside it.
 
@@ -582,7 +582,7 @@ The Jordan frame is chosen. On the cone the two idempotents that split the flag 
 - $B^2\neq0$ is equivalent to distinct eigenvalues, semisimplicity and diagonalisability; $B^2=0$ is the spectral-degenerate cone.
 - The characteristic polynomial has two coefficients and the minimal polynomial separates the four types; two pairs of types share a characteristic polynomial.
 - Off the cone the root $\vec Z=-i\vec Q/B$ exists, the spectral idempotents are the Lagrange idempotents, and each eigenspace is a right ideal of complex dimension two.
-- The eigenbasis is one vector in each of the four Peirce corners, and both the left and the right actions are diagonal in it.
+- The eigenbasis is one vector in each of the four corners, and both the left and the right actions are diagonal in it.
 - The eigenbasis is attached to the direction of the vector part: scaling the element and shifting its scalar part leave the basis unchanged and move the spectrum affinely.
 - The centraliser is $\mathbb{C}[\tilde Q]$ off the centre, of dimension two, and is $\mathbb{C}\times\mathbb{C}$ or the dual numbers according to the discriminant.
 - The semisimple–nilpotent split is unique, and in an adapted frame it is a corner pattern with the nilpotent part in a single mixed corner of index two.

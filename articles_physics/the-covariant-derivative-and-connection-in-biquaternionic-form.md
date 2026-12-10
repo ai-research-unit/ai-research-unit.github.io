@@ -47,7 +47,7 @@ $$
   =: \sum_{\imath\in\{t,x,y,z\}}  e_{\imath}\, \tilde\nabla_{\mathrm{gco},\Phi,\imath},
 $$
 
-where the coordinate is that of the material frame of *Frame and Metric Conventions*, $Q_t=i q'_t$ and $Q_{\imath}=q_{\imath}$. Its action on a biquaternion-valued field $\tilde{Ξ}(\tilde{Q})$ is left multiplication by that operator,
+where the coordinate is that of the material frame of *Frame and Metric Conventions*, $Q_t=i q'_t$ and $Q_{\imath}=q_{\imath}$. Its action on a biquaternion-valued field $\tilde{Ξ}(\tilde{Q})$ is left multiplication by that operator,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ} = \tilde\nabla_\Phi\tilde{Ξ} +i\kappa\tilde{A}_{\Phi}\tilde{Ξ},

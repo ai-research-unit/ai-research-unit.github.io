@@ -117,13 +117,13 @@ The price, in three parts.
 
 ## Two Doublings That Are Not the Same
 
-The corpus doubles in more than one place, and the doublings must not be conflated. The algebra has two sectors; the CTP has two branches; the spinor has two chiralities. **Three doublings, three meanings**, and a table is the shortest way to keep them apart.
+The corpus doubles in more than one place, and the doublings must not be conflated. The algebra has two sectors; the CTP has two branches; the spinor has two values. **Three doublings, three meanings**, and a table is the shortest way to keep them apart.
 
 | doubling | what is doubled | the pairing that relates the copies | what the second copy means | the category error |
 | --- | --- | --- | --- | --- |
 | the sectors | the reality type: $\mathbb{B}_{\Phi}$ anti-Hermitian, $\mathbb{B}_{\Psi}$ Hermitian | the Hermitian form | the informational reading of the same element | reading a sector as a history |
 | the closed time path | the history: forward and backward branches | the final-time identification and the influence functional | the other end of a correlation | reading a branch as a sector |
-| the chirality | the spinor's two hands | the gamma structure | the other half of the representation | reading a chirality as a branch |
+| the value | the spinor's two hands | the gamma structure | the other half of the representation | reading a value as a branch |
 
 Why the warning is needed. The Schwinger–Keldysh article says that the branch doubling is *not* the algebra's doubling, and the sentence is easy to read past. A reader who identifies them will expect the Keldysh component to be a sector projection, which it is not: the Keldysh component is a correlation and the sector split is a reality type. **The test is one line**: a sector split is fixed by the field's Hermiticity and does not depend on the state; a branch split is fixed by the contour and the state's initial condition.
 

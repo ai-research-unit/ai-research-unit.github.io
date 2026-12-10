@@ -394,6 +394,8 @@ The corpus is consistent when the following nine rules are kept. Each rule is a 
 
 **The strongest objection.** A reader may say that these rules are obvious and that the corpus already follows them. The corpus does follow them, and the rules are not the contribution. The contribution is the inventory: the carriers, three linearity properties, the factors $1$, $2$, $4$ and $\dim V$, and four counterexamples that decide real arguments. An article that knows only *the trace* will still be right most of the time; it will be wrong at the anomaly, at the Dirac pair and at the frame classifier, and those are the places where the corpus's own results live.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 The trace is a matrix notion, and every use of it in the corpus is the trace of a named carrier. The carriers are the $2\times2$ isomorphism, the $4\times4$ regular representation, the $4\times4$ real-linear Dirac embedding, a Hilbert space, a representation of a group, a central simple algebra, a field extension, a representative factor and a tangent space. The factor in front of the scalar part is the dimension of the carrier: $2$ for the $2\times2$ image, $4$ for a $4\times4$ carrier, $\dim V$ for a representation, $[L:k]$ for a field extension, and the product for a tensor product.

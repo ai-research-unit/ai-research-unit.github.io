@@ -148,7 +148,7 @@ $$
 \tilde P_\Phi=i\omega e_t+2\pi\vec\nu_\Phi ,
 $$
 
-with $\tilde A_0=i\,a'_t\,e_t+\vec a$ and $a'_t$, $\vec a$ real. The gradient acts as left multiplication by $i\tilde P_\Phi$ and its conjugate by $i\tilde P_\Phi^{\natural}$, so $\tilde F=\tilde F_0\exp(-i\theta_{\mathrm{pwp}})$ with $\tilde F_0=\mathrm{Vect}(i\tilde P_\Phi^{\natural}\tilde A_0)$.
+with $\tilde A_0=i\,a'_t\,e_t+\vec a$ and $a'_t$, $\vec a$ real. The gradient acts as left multiplication by $i\tilde P_\Phi$ and its conjugate by $i\tilde P_\Phi^{\natural}$, so $\tilde F=\tilde F_0\exp(-i\theta_{\mathrm{pwp}})$ with $\tilde F_0=\mathrm{Vect}(i\tilde P_\Phi^{\natural}\tilde A_0)$. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **The two conditions.** The Klein–Gordon reduction gives the dispersion relation
 

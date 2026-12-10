@@ -65,6 +65,8 @@ and this is what makes the two regimes legible. The entropy is a function of the
 - **No claim that entanglement is frame-dependent at sharp momentum.** It is not, and the invariance is the exact statement.
 - **No claim that the QED vacuum's entanglement is computed here.** That is the slot's open work; what is written is the two-carrier kinematics on which it would rest.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary
 
 - The qubit is the defining module, and $SL(2,\mathbb{C})$ acts on it non-$*$-unitarily: only $SU(2)$ preserves the state space, and the pure states are the celestial sphere.

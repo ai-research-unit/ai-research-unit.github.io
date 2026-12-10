@@ -311,7 +311,7 @@ determinant $-36$, hence index $3$. There are therefore three integer triples an
 
 ## What the Arrays Do Not Give
 
-**No chirality.** Every array above is a matrix, and a matrix acts alike on the two chiral components of a Dirac module. The frame article states it and the arrays confirm it: not one of the printed arrays is a projector, since every one is anti-Hermitian with a negative semidefinite square, and none acts on one chirality alone.
+**No chirality.** Every array above is a matrix, and a matrix acts alike on the two chiral components of a Dirac module. The frame article states it and the arrays confirm it: not one of the printed arrays is a projector, since every one is anti-Hermitian with a negative semidefinite square, and none acts on one value alone.
 
 **No factor label.** Stated above and repeated because it is the trap: an array is a direction of a fifteen-dimensional space, and the factor is a name. The six relations make the trap sharper than the rank count alone: $L_{\vec e_x}$ is a sum of one leptoquark direction and one colour direction, so it belongs to two blocks at once and to neither alone.
 
@@ -349,6 +349,8 @@ determinant $-36$, hence index $3$. There are therefore three integer triples an
 | reconstruction of every array from the words | largest entry of the residual | $7\times10^{-16}$ |
 
 **The arithmetic is exact, and the residuals are float noise.** Every array above is an integer array or $i$ times one, every word coefficient lies in $\{0,\pm1,\pm\tfrac12,\pm\tfrac i2,\pm i\}$, and every identity printed is an identity of integer, half-integer or Gaussian-integer arrays. The residuals are quoted because they were computed by least squares in floating point, and they measure the solver and not the algebra.
+
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ## Summary
 

@@ -52,7 +52,7 @@ A second objection is that a decomposition that forgets the phase and the rotati
 - The H-norm is invariant under both-sided $*$-unitary multiplication, and the group of elements that leave it invariant is exactly the $*$-unitary group; $H$ is the only positive definite form with this property, up to a scale.
 - Off the cone the frame has $H(\tilde Q_0)=1$; on the cone it has $H(\tilde Q_0)=\tfrac12$; in general $H(\tilde Q_0)$ is half the rank of the frame.
 - The amplitude is continuous everywhere and the frame is discontinuous on the null cone and at the origin; no choice of Moore–Penrose inverse removes the jump.
-- The amplitude is scale times boost and the frame is central phase times rotor, so the four-factor word splits $2+2$ between the two polar factors.
+- The amplitude is scale times boost and the frame is central phase times rotor, so the four-factor word splits two and two between the two polar factors.
 - Written through the rapidity, $H(\tilde Q)=\lvert N(\tilde Q)\rvert\cosh\Xi$ and the normalised state has Bloch vector of length $\tanh\Xi$.
 - The H-norm is not multiplicative and not submultiplicative: $H(\tilde Q_1\tilde Q_2)\le2H(\tilde Q_1)H(\tilde Q_2)$, and the constant $2$ is attained.
 - The H-norm and the Krein form both add across the two sectors, because both are diagonal sums of squared moduli; the weight is the only additive one that is positive on both.

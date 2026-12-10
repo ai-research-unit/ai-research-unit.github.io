@@ -168,9 +168,9 @@ $$
 
 **The general observable is the same construction with the normalisation released.** For $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ the identical argument gives $\lambda_\pm=h_t\pm\lvert\vec h_\Psi\rvert$ and $\tilde H_\Psi=\lambda_+\tilde\Pi_{\mathrm{id},1}(\vec u_{\vec h})+\lambda_-\tilde\Pi_{\mathrm{id},2}(\vec u_{\vec h})$. A state is that formula at $h_t=\tfrac12$ and $\lvert\vec h_\Psi\rvert=\tfrac12\lvert\vec s_\Psi\rvert$, so the state's spectrum is an observable's spectrum with the sum of the roots pinned to one.
 
-### The Peirce Reading
+### The Reading in the Older Coordinates
 
-**The pair of idempotents cuts the algebra into four corners.** For $s,t\in\{1,2\}$ the **Peirce line** is $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$, and *Peirce Decompositions of the Biquaternion Algebra* proves the direct sum
+**The pair of idempotents cuts the algebra into four corners.** For $s,t\in\{1,2\}$ the **corner line** is $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$, and *Peirce Decompositions of the Biquaternion Algebra* proves the direct sum
 
 $$
 \mathbb{B}=\mathbb{B}_{11}\oplus\mathbb{B}_{12}\oplus\mathbb{B}_{21}\oplus\mathbb{B}_{22},
@@ -186,7 +186,7 @@ $$
 \tilde\Pi_{\mathrm{id},1}\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},2}=0,\qquad \tilde\Pi_{\mathrm{id},2}\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},1}=0 .
 $$
 
-The state's Peirce decomposition is therefore $\tilde{Ϛ}_\Psi=\lambda_+\tilde\Pi_{\mathrm{id},1+}\lambda_-\tilde\Pi_{\mathrm{id},2}$ with the two mixed terms absent, and the two eigenvalues are exactly the two diagonal Peirce coordinates.
+The state's corner decomposition is therefore $\tilde{Ϛ}_\Psi=\lambda_+\tilde\Pi_{\mathrm{id},1+}\lambda_-\tilde\Pi_{\mathrm{id},2}$ with the two mixed terms absent, and the two eigenvalues are exactly the two diagonal coordinates.
 
 **In any other axis the mixed terms are present, and they are nilpotents.** For a second axis $\vec u'$ with its pair $\tilde\Pi_{\mathrm{id}}'{}_{1,2}$, put
 
@@ -810,6 +810,8 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 **The second caution.** The entropy formula $S=h\bigl((1+\sqrt{1-4N})/2\bigr)$ is a function of $N$ alone *on the normalised slice*. Off the slice $N$ carries a scale and the formula needs the ratio of §*Two Traps*.
 
 **The third caution.** The doubled scalar part and the norm are affinely related on the slice and must not be exchanged in words, because one rises with information and the other falls. And the name *impurity* carries a factor that the symbol does not: the literature's impurity is $1-\operatorname{tr}\tilde{Ϛ}_\Psi^{2}=\tfrac12\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr)=2N$, so a reader who takes the word from outside will be out by two unless the article has said which one it means. This article means $N$, and writes $2N$ wherever the linear entropy is the subject.
+
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ## Summary
 

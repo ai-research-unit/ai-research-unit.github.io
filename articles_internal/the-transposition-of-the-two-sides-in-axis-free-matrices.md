@@ -606,6 +606,8 @@ $$
 
 **What the reader should retain.** The identity $R_{\mathrm{axf}}(\tilde Q)=D\,L_{\mathrm{axf}}(\tilde Q^{\natural})\,D$ is the statement that a right multiplication is a left multiplication whose parameter has had its vector part reversed, written in the frame where that reversal is a diagonal sign matrix. Everything else follows from that single line and from $D^{2}=\mathrm I_4$.
 
+**The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
 ## Summary: Claim, Matrix Identity, Proof
 
 | claim | matrix identity | proof |

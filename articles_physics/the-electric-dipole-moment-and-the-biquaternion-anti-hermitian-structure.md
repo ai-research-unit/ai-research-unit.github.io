@@ -54,7 +54,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-and the two displays are two equations, not one. Each is one-sided — the algebra acts by left multiplication on the field — and the pair is the chirality split of a single operator: the left-handed equation and the right-handed equation, coupled by the mass. The second member uses the conjugate gradient $(\tilde\nabla_\Phi)^{\natural}$, a different element of the algebra; it is not the conjugate of the field, and the antilinear real structure $\flat=-{}^{*}$ is a third object, separate from both. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
+and the two displays are two equations, not one. Each is one-sided — the algebra acts by left multiplication on the field — and the pair is the chirality split of a single operator: the left-handed equation and the right-handed equation, coupled by the mass. The second member uses the conjugate gradient $(\tilde\nabla_\Phi)^{\natural}$, a different element of the algebra; it is not the conjugate of the field, and the antilinear real structure $\flat=-{}^{*}$ is a third object, separate from both. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **Units.** The EDM is a charge times a length, and every bound below is quoted as the ratio $d/e$, a length in Planck lengths.
 
@@ -121,7 +121,7 @@ $$
 \mathcal{G}_{ij}:\ Q\longmapsto i\,\vec e_{\imath}\,Q ,
 $$
 
-with $k$ the third spatial unit, complementary to the pair $(i,j)$. Each is $i$ times a left multiplication by a spatial unit, with the chirality factor present for the timelike pair and absent for the spatial pair. The glyph $\mathcal{G}_{\imath\jmath}$ names the bivector of the pair and nothing else, and the two lines above are its definition.
+with $k$ the third spatial unit, complementary to the pair $(i,j)$. Each is $i$ times a left multiplication by a spatial unit, with the value factor present for the timelike pair and absent for the spatial pair. The glyph $\mathcal{G}_{\imath\jmath}$ names the bivector of the pair and nothing else, and the two lines above are its definition.
 
 **The Hodge duality.** The dual is this article's map on the insertions, and it is one line on each family: it exchanges the two members of a pair and it carries the sign of the central $-i$,
 
@@ -174,7 +174,7 @@ $$
 
 so it agrees with the dual on the bare electric family and differs by a sign on the rotations, and it squares to $+1$ where the dual squares to $-1$. The plain contraction is therefore not the duality; the weights are what turn it into one.
 
-**The sector placement.** The four units and the central $i$ generate $\mathbb{B}$, and the insertions are built from them: a bivector adds $i\vec e_{\imath}$ on the left and, for the timelike pair, $\vec e_z$ on the right, and the chirality basis operator adds $\vec e_z$ on the right and the scalar $-i$. The sector split is the Hermiticity split of $\mathbb{B}$: Hermitian elements are the informational sector $\mathbb{B}_{\Psi}$ and anti-Hermitian elements the material sector $\mathbb{B}_{\Phi}$. Complexified, the algebra is $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{C}\cong M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, the two chiral halves, because the chirality basis operator commutes with every bivector and splits the algebra; the sector split is not that split, it is the split by Hermiticity. Applied to the insertions:
+**The sector placement.** The four units and the central $i$ generate $\mathbb{B}$, and the insertions are built from them: a bivector adds $i\vec e_{\imath}$ on the left and, for the timelike pair, $\vec e_z$ on the right, and the chirality basis operator adds $\vec e_z$ on the right and the scalar $-i$. The sector split is the Hermiticity split of $\mathbb{B}$: Hermitian elements are the informational sector $\mathbb{B}_{\Psi}$ and anti-Hermitian elements the material sector $\mathbb{B}_{\Phi}$. Complexified, the algebra is $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{C}\cong M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, the two values, because the chirality basis operator commutes with every bivector and splits the algebra; the sector split is not that split, it is the split by Hermiticity. Applied to the insertions:
 
 | Insertion | Term it carries | Hermiticity | Sector |
 |---|---|---|---|

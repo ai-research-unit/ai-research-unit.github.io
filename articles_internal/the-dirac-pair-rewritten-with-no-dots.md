@@ -18,7 +18,7 @@ $$
 \tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=2\pi\nu_m\,\tilde{Ξ}_{\mathrm{sp},R}.
 $$
 
-The first line applies the gradient on the left. The second applies the conjugate gradient on the left. Both lines are left multiplications, and the two operators differ.
+The first line applies the gradient on the left. The second applies the conjugate gradient on the left. Both lines are left multiplications, and the two operators differ. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 **What a dot is, and what the title removes.** A dot on a field is a placeholder for a conjugation. The corpus writes it $\tilde{Ξ}^{\bullet}$ and defines $\bullet$ as one of the four involutions ${}^{\natural}$, $\bar{\cdot}$, ${}^{*}$ and $\flat$ (*Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form*, §*Why a Mass Is a Pairing with a Conjugate*). A dotted field therefore names a conjugation and does not say which. This article writes no dot: the conjugation is $\natural$ at every occurrence, and the object it acts on is named.
 

@@ -224,4 +224,4 @@ correction.
 - [The Cutoff at $m_e$: The Positron Threshold as the Corner's Own Error Bar](../articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html). The same scale read as an error bar.
 - [The Threshold Scales](../articles_physics/the-threshold-scales.html). The scales at which descriptions change.
 - [The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle](../articles_physics/the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html). The other consequence of deleting the pair.
-- [Positronium: The Bound State of the Pair, the Corner Integrated Out](../articles_physics/positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html). What the deleted state does when it is put back.
+- [Positronium: The Bound State of the Pair the Corner Integrated Out](../articles_physics/positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html). What the deleted state does when it is put back.
