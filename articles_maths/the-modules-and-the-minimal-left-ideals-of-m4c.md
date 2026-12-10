@@ -257,7 +257,7 @@ $$
 C(\Pi)=\Pi M\Pi\oplus\Pi M Q,
 $$
 
-of dimension $4+4=8$. It is the top block-row $\mathcal{A}\oplus\mathcal{B}$, and its dual under the trace pairing is the left block-column $\mathcal{A}\oplus\mathcal{C}$, of dimension $4+4=8$. The rank-one carrier is the column-row pair of the principal $\mathfrak{sl}_2$; the rank-two carrier is the pair of block-row and block-column of the chiral split.
+of dimension $4+4=8$. It is the top block-row $\mathcal{A}\oplus\mathcal{B}$, and its dual under the trace pairing is the left block-column $\mathcal{A}\oplus\mathcal{C}$, of dimension $4+4=8$. The rank-one carrier is the column-row pair of the principal $\mathfrak{sl}_2$; the rank-two carrier is the pair of block-row and block-column of the graded split.
 
 ## The Biquaternion Case
 

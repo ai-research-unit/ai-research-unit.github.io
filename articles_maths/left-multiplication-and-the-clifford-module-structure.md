@@ -6,7 +6,7 @@ A Clifford algebra is a ring as well as a vector space, so it acts on itself, an
 
 The operator calculus of the left and the right multiplications – their composition, their commutation, their images and their mutual commutants – is *One-Sided Operators on a Clifford Algebra* and is not repeated here. What this article adds is the reading of that calculus as **module theory**: the regular module, its decomposition into the simple modules, the minimal left ideals as the irreducible objects, and the single structural fact that decides the shape of the representation, namely that in even dimension the Clifford algebra is simple and therefore has exactly one irreducible module up to isomorphism, while in odd dimension it has two.
 
-The algebra, its grading and its ideal structure are *Clifford Algebras* and *Clifford Algebras in Finite Dimensions*; the primitive idempotents, the minimal left ideals they generate and the spinor module are *Peirce Carriers and Inner Conjugation*, whose constructions are quoted; the complex spin module, its dimension and its chiral splitting are *Spin Representations and Clifford Modules with Inner Conjugation*; the classification of the Clifford algebras, from which the number of simple modules is read, is *The Low-Dimensional Classification* and *Bott Periodicity and the Classification*. The base is a field $F$ of characteristic not $2$ and $m$ is a non-degenerate quadratic form on the finite-dimensional space $V$.
+The algebra, its grading and its ideal structure are *Clifford Algebras* and *Clifford Algebras in Finite Dimensions*; the primitive idempotents, the minimal left ideals they generate and the spinor module are *Peirce Carriers and Inner Conjugation*, whose constructions are quoted; the complex spin module, its dimension and its graded splitting are *Spin Representations and Clifford Modules with Inner Conjugation*; the classification of the Clifford algebras, from which the number of simple modules is read, is *The Low-Dimensional Classification* and *Bott Periodicity and the Classification*. The base is a field $F$ of characteristic not $2$ and $m$ is a non-degenerate quadratic form on the finite-dimensional space $V$.
 
 ## The Left Regular Representation
 
@@ -73,7 +73,7 @@ With $e_1^{2} = 1$, $e_2^{2} = -1$ the algebra is $M_2(\mathbb{R})$, so $k = 2$ 
 
 ### The Odd Case $\mathrm{Cl}_{0,3}(\mathbb{R})$
 
-With $e_j^{2} = -1$ the algebra is $\mathbb{H} \oplus \mathbb{H}$, the centre is $\mathbb{R} \oplus \mathbb{R}\omega$ with $\omega = e_1e_2e_3$ and $\omega^{2} = 1$, so the centre splits and the algebra is a product of two division algebras. It has two simple modules up to isomorphism, each of $\mathbb{R}$-dimension $4$, distinguished by the two eigenvalues $\pm1$ of the action of $\omega$. The regular module is the sum of one copy of each, and this is the algebraic origin of the two chiral halves.
+With $e_j^{2} = -1$ the algebra is $\mathbb{H} \oplus \mathbb{H}$, the centre is $\mathbb{R} \oplus \mathbb{R}\omega$ with $\omega = e_1e_2e_3$ and $\omega^{2} = 1$, so the centre splits and the algebra is a product of two division algebras. It has two simple modules up to isomorphism, each of $\mathbb{R}$-dimension $4$, distinguished by the two eigenvalues $\pm1$ of the action of $\omega$. The regular module is the sum of one copy of each, and this is the algebraic origin of the two graded halves.
 
 ## Summary
 

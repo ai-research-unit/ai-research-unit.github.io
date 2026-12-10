@@ -379,7 +379,7 @@ with the parity-matched lattice $\ker\exp\cap\mathbb{C}[\tilde Q]=\{\pi im\,e_t+
 
 **The warrant.** No root exists by left multiplication alone, because a minimal left ideal has complex dimension two and the Clifford relation needs four. The root exists in the operator algebra of the regular module, built from the two ideals, the exchange $u$ and the grading $G$, and its shifted form has the chiral rows $D_+Ξ_{\mathrm{wfn},+}=cΞ_{\mathrm{wfn},-}$ and $D_-Ξ_{\mathrm{wfn},-}=-cΞ_{\mathrm{wfn},+}$.
 
-**The reading.** A second-order wave is two first-order transports. The two transported objects are the two chiral halves, which are the two minimal left ideals, and the shift is what couples them. A massless field has two decoupled halves and a massive one has two coupled halves, and the algebra says so in one line. The corpus's Dirac equation has the same structure, with the mass as the one term that multiplies on the right.
+**The reading.** A second-order wave is two first-order transports. The two transported objects are the two eigenspaces of the chirality operator, which are the two minimal left ideals, and the shift is what couples them. A massless field has two decoupled halves and a massive one has two coupled halves, and the algebra says so in one line. The corpus's Dirac equation has the same structure, with the mass as the one term that multiplies on the right.
 
 ### III.1.d — The On-Shell Field Is the Regular Field
 
@@ -519,7 +519,7 @@ The elementary functions are the flows written out. Every direct function lies i
 | the first-order root | $\mathsf D$ | two-sided, with $\mathsf D^{2}=\Box_\Phi I$ |
 | the shift | $\varkappa$ | $\mathsf D_{\imath}=\mathsf D+-i\varkappa R_{\vec e_z}$, $\varkappa^{2}=-\eta$ |
 | the pseudoscalar | $-iR_{\vec e_z}$ | the two-sided generator of the chirality |
-| the chiral halves | $Ξ_{\mathrm{wfn},\pm}$ | the two minimal left ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ |
+| the two eigenspaces of the chirality operator | $Ξ_{\mathrm{wfn},\pm}$ | the two minimal left ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ |
 | the group of invertibles | $\mathbb{B}^{\times}$ | real dimension $8$ |
 | the norm-one group | $\mathbb{B}^{\times}_1$ | real dimension $6$, centre $\{\pm e_t\}$ |
 | the unit quaternions | $S^{3}$ | real dimension $3$, the maximal compact subgroup |

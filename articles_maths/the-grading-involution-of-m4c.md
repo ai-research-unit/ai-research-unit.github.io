@@ -1,16 +1,16 @@
-# __The Two Chiralities of $M_4(\mathbb{C})$__
+# __The Grading Involution of $M_4(\mathbb{C})$__
 
 ## Introduction
 
-**The chirality involution $\Gamma=H^2$ splits the carrier $\mathbb{C}^4$ into two planes, and the algebra into two chiral blocks and two mass blocks of dimension four each.** The split is the $2+2$ split: each chirality is a two-dimensional space, and the mass block is the four-dimensional space of maps from one chirality to the other. The involution is the $\mathbb{Z}/2$ quotient of the $\mathbb{Z}/4$ grading of the root.
+**The grading involution $\Gamma=H^2$ splits the carrier $\mathbb{C}^4$ into two planes, and the algebra into two graded blocks and two mass blocks of dimension four each.** The split is the $2+2$ split: each gradedity is a two-dimensional space, and the mass block is the four-dimensional space of maps from one gradedity to the other. The involution is the $\mathbb{Z}/2$ quotient of the $\mathbb{Z}/4$ grading of the root.
 
-The article defines $\Gamma$, proves that it is an involution with the $2+2$ spectrum, identifies the two chiralities, states the block decomposition of the algebra, distinguishes the chirality split of the carrier from the even/odd split of the algebra, and explains why the chiralities are not minimal left ideals. It also compares the Peirce $\mathfrak{sl}_2$, which mixes the chiralities, with the chiral $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$, which preserves them.
+The article defines $\Gamma$, proves that it is an involution with the $2+2$ spectrum, identifies the two graded halves, states the block decomposition of the algebra, distinguishes the gradedity split of the carrier from the even/odd split of the algebra, and explains why the gradedities are not minimal left ideals. It also compares the Peirce $\mathfrak{sl}_2$, which mixes the gradedities, with the grading $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$, which preserves them.
 
-The root is *Roots of Unity and the Lagrange Idempotents of $M_4(\mathbb{C})$*; the Peirce corners are *The Peirce Decomposition of $M_4(\mathbb{C})$*; the rank-two split is *The Rank-Two Split of $M_4(\mathbb{C})$*; the mass block and the polar decomposition are *The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$*; the two $\mathfrak{su}_2$'s are *The Peirce $\mathfrak{su}_2$ and the Chiral $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*.
+The root is *Roots of Unity and the Lagrange Idempotents of $M_4(\mathbb{C})$*; the Peirce corners are *The Peirce Decomposition of $M_4(\mathbb{C})$*; the rank-two split is *The Rank-Two Split of $M_4(\mathbb{C})$*; the mass block and the polar decomposition are *The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$*; the two $\mathfrak{su}_2$'s are *The Peirce $\mathfrak{su}_2$ and the Graded $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*.
 
-## The Chirality Involution
+## The Grading Involution
 
-**Definition.** The **chirality involution** of the root $H$ is
+**Definition.** The **grading involution** of the root $H$ is
 
 $$
 \Gamma=H^2 .
@@ -38,20 +38,20 @@ $$
 
 The matrix is diagonal with two $+1$'s and two $-1$'s. It is not the root: $\Gamma_0^2=I$, while $H_0^4=I$ and $H_0^2=\Gamma_0\ne I$.
 
-**Scope of the word.** The word in this article names a different object. Chirality in the biquaternion algebra is a side: the left slot of an operator, the right slot, both slots at once for the centre, and no single side otherwise, with no root and no carrier in the definition. Here the word names an involution of the carrier, and an involution is a display-level object. The two meet only where one element is used twice, and the meeting is recorded as a coincidence in *Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*.
+**The word.** This article uses no chirality word. $\Gamma$ is an involution of the carrier: a display-level object, with no rotor in it and no slot. The corpus's gradedity is the side on which a rotor multiplies, defined in *Gradedity Is a Side of the Rotor*, and nothing in this article is a gradedity in that sense.
 
-**The chirality is an involution, not a grading by the root.** The root $H$ has order four; $\Gamma$ has order two. The map $H\mapsto\Gamma$ is not injective. It forgets the decomposition of each chiral plane into its two spectral lines: on the $+1$ eigenspace of $\Gamma$ the root restricts with eigenvalues $+1,-1$, and on the $-1$ eigenspace with $i,-i$. The fibre is the product of the two spaces of ordered decompositions, each an open subset of $\mathbb{P}^1\times\mathbb{P}^1$, of complex dimension four (real dimension eight); it is not a finite set. The image has dimension $8$, so the root set has dimension $12$.
+**The gradedity is an involution, not a grading by the root.** The root $H$ has order four; $\Gamma$ has order two. The map $H\mapsto\Gamma$ is not injective. It forgets the decomposition of each graded plane into its two spectral lines: on the $+1$ eigenspace of $\Gamma$ the root restricts with eigenvalues $+1,-1$, and on the $-1$ eigenspace with $i,-i$. The fibre is the product of the two spaces of ordered decompositions, each an open subset of $\mathbb{P}^1\times\mathbb{P}^1$, of complex dimension four (real dimension eight); it is not a finite set. The image has dimension $8$, so the root set has dimension $12$.
 
-## The Two Chiralities
+## The Two Graded Halves
 
-**Definition.** The **chirality projectors** are
+**Definition.** The **grading projectors** are
 
 $$
 P_+=\frac12(I+\Gamma)=P_1+P_3,\qquad
 P_-=\frac12(I-\Gamma)=P_2+P_4 .
 $$
 
-The **two chiralities** are the images
+The **two graded halves** are the images
 
 $$
 \mathbb{C}^2_+=\operatorname{im}P_+=\operatorname{im}P_1\oplus\operatorname{im}P_3,
@@ -75,11 +75,11 @@ and $\Gamma$ acts as $+1$ on $\mathbb{C}^2_+$ and $-1$ on $\mathbb{C}^2_-$.
 
 **Proof.** $P_\pm$ are the spectral projectors of the involution $\Gamma$ for the eigenvalues $\pm1$. The images are the eigenspaces, of dimension $2$ each. The algebraic identities follow from $\Gamma^2=I$.
 
-**The chirality basis.** In the standard frame, the chirality $+$ is spanned by $e_1,e_3$ and the chirality $-$ by $e_2,e_4$. In a general frame, the two planes are the sums of the corresponding spectral lines. The two planes are not orthogonal for the standard Hermitian form unless the spectral projectors are Hermitian, which fails for a general root; they are complementary, and the decomposition $\mathbb{C}^4=\mathbb{C}^2_+\oplus\mathbb{C}^2_-$ is a direct sum, not an orthogonal sum.
+**The gradedity basis.** In the standard frame, the gradedity $+$ is spanned by $e_1,e_3$ and the gradedity $-$ by $e_2,e_4$. In a general frame, the two planes are the sums of the corresponding spectral lines. The two planes are not orthogonal for the standard Hermitian form unless the spectral projectors are Hermitian, which fails for a general root; they are complementary, and the decomposition $\mathbb{C}^4=\mathbb{C}^2_+\oplus\mathbb{C}^2_-$ is a direct sum, not an orthogonal sum.
 
-**The two chiralities are not minimal left ideals.** A minimal left ideal of $M_4(\mathbb{C})$ is a space $M_4P_k$, of dimension $4$. The chirality $\mathbb{C}^2_+$ has dimension $2$ and is a subspace of the carrier. It is not stable under left multiplication by an arbitrary matrix: the left module $M_4\cdot\mathbb{C}^2_+$ is all of $\mathbb{C}^4$, because $M_4$ acts transitively on nonzero vectors. The chirality is a subspace of the carrier, not an ideal of the algebra.
+**The two graded halves are not minimal left ideals.** A minimal left ideal of $M_4(\mathbb{C})$ is a space $M_4P_k$, of dimension $4$. The gradedity $\mathbb{C}^2_+$ has dimension $2$ and is a subspace of the carrier. It is not stable under left multiplication by an arbitrary matrix: the left module $M_4\cdot\mathbb{C}^2_+$ is all of $\mathbb{C}^4$, because $M_4$ acts transitively on nonzero vectors. The gradedity is a subspace of the carrier, not an ideal of the algebra.
 
-## The Chiral Blocks of the Algebra
+## The Graded Blocks of the Algebra
 
 Relative to the decomposition $\mathbb{C}^4=\mathbb{C}^2_+\oplus\mathbb{C}^2_-$, every matrix has a block form
 
@@ -93,7 +93,7 @@ A_{++}\in M_2(\mathbb{C}),\quad
 A_{--}\in M_2(\mathbb{C}),
 $$
 
-with $A_{+-}:\mathbb{C}^2_-\to\mathbb{C}^2_+$ and $A_{-+}:\mathbb{C}^2_+\to\mathbb{C}^2_-$. Define the four **chiral corners**
+with $A_{+-}:\mathbb{C}^2_-\to\mathbb{C}^2_+$ and $A_{-+}:\mathbb{C}^2_+\to\mathbb{C}^2_-$. Define the four **graded corners**
 
 $$
 \mathcal{A}=P_+M_4P_+,\qquad
@@ -154,7 +154,7 @@ $$
 \mathcal{B}=P_+M_4P_-=\operatorname{Hom}(\mathbb{C}^2_-,\mathbb{C}^2_+)
 $$
 
-is the **mass block**. It is four-dimensional, and its elements are the maps from the right chirality to the left chirality. The opposite corner $\mathcal{C}$ is the conjugate mass block. The two together are the off-diagonal part of the algebra, of dimension $8$. The mass block is the subject of *The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$*.
+is the **mass block**. It is four-dimensional, and its elements are the maps from the right gradedity to the left gradedity. The opposite corner $\mathcal{C}$ is the conjugate mass block. The two together are the off-diagonal part of the algebra, of dimension $8$. The mass block is the subject of *The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$*.
 
 **The traces.** The trace of $A$ is the sum of the traces of the diagonal blocks:
 
@@ -172,7 +172,7 @@ The formula shows that the mass block enters the determinant through the combina
 
 ## The Even and Odd Parts
 
-**The chirality involution acts on the algebra by conjugation.** Let
+**The grading involution acts on the algebra by conjugation.** Let
 
 $$
 \operatorname{Ad}_\Gamma(X)=\Gamma X\Gamma^{-1}=\Gamma X\Gamma .
@@ -230,7 +230,7 @@ M_4^{+}=\mathcal{M}^{(0)}\oplus\mathcal{M}^{(2)},
 M_4^{-}=\mathcal{M}^{(1)}\oplus\mathcal{M}^{(3)}.
 $$
 
-The chirality is the $\mathbb{Z}/2$ quotient of the $\mathbb{Z}/4$ grading. The even part is the centraliser of $\Gamma$; the odd part is the mass block and its opposite.
+The gradedity is the $\mathbb{Z}/2$ quotient of the $\mathbb{Z}/4$ grading. The even part is the centraliser of $\Gamma$; the odd part is the mass block and its opposite.
 
 **Two different $2+2$ splits.** The carrier split
 
@@ -244,9 +244,9 @@ $$
 M_4=M_4^{+}\oplus M_4^{-}
 $$
 
-is the decomposition into the eigenspaces of $\operatorname{Ad}_\Gamma$. They are related but not the same: the first splits vectors, the second splits operators. The chiral corners $\mathcal{A},\mathcal{B},\mathcal{C},\mathcal{D}$ refine the second: $\mathcal{A}\oplus\mathcal{D}$ is the even part, $\mathcal{B}\oplus\mathcal{C}$ the odd part, and each of the four corners has dimension four.
+is the decomposition into the eigenspaces of $\operatorname{Ad}_\Gamma$. They are related but not the same: the first splits vectors, the second splits operators. The graded corners $\mathcal{A},\mathcal{B},\mathcal{C},\mathcal{D}$ refine the second: $\mathcal{A}\oplus\mathcal{D}$ is the even part, $\mathcal{B}\oplus\mathcal{C}$ the odd part, and each of the four corners has dimension four.
 
-## The Root and the Chirality
+## The Root and the Gradedity
 
 **The map $H\mapsto\Gamma=H^2$ has complex four-dimensional fibres over its image.** Fix an involution $\Gamma$ with spectrum $(1,1,-1,-1)$. Its $+1$ eigenspace $\mathbb{C}^2_+$ and its $-1$ eigenspace $\mathbb{C}^2_-$ are determined. A root $H$ with $H^2=\Gamma$ must preserve each eigenspace, act on $\mathbb{C}^2_+$ with eigenvalues $+1,-1$ on two lines, and act on $\mathbb{C}^2_-$ with eigenvalues $i,-i$ on two lines. The data are:
 
@@ -271,20 +271,20 @@ $$
 
 which is the count of *Roots of Unity and the Lagrange Idempotents of $M_4(\mathbb{C})$*. For a fixed unordered pair of line decompositions the four eigenvalue assignments are discrete labels; they do not add to the dimension of the fibre.
 
-**The chirality is not the root.** The root has order four and determines $\Gamma$; $\Gamma$ has order two and does not determine the root. The chirality is the invariant that survives the squaring, and the root is a square root of the chirality. The two chiralities are the eigenspaces of the surviving involution; the root is the finer data that splits each chirality into two lines with the eigenvalues $\pm1$ or $\pm i$.
+**The gradedity is not the root.** The root has order four and determines $\Gamma$; $\Gamma$ has order two and does not determine the root. The gradedity is the invariant that survives the squaring, and the root is a square root of the gradedity. The two graded halves are the eigenspaces of the surviving involution; the root is the finer data that splits each gradedity into two lines with the eigenvalues $\pm1$ or $\pm i$.
 
-## The Chiral $\mathfrak{su}_2\times\mathfrak{su}_2$ and the Peirce $\mathfrak{su}_2$
+## The Graded $\mathfrak{su}_2\times\mathfrak{su}_2$ and the Peirce $\mathfrak{su}_2$
 
-**The chiral algebra preserves $\Gamma$.** The block-diagonal traceless endomorphisms
+**The grading algebra preserves $\Gamma$.** The block-diagonal traceless endomorphisms
 
 $$
 \mathfrak{sl}_2(\mathbb{C})_+\oplus\mathfrak{sl}_2(\mathbb{C})_-
 =\left\{\begin{pmatrix}A&0\\0&D\end{pmatrix}:\operatorname{tr}A=\operatorname{tr}D=0\right\}
 $$
 
-act on $\mathbb{C}^2_+$ and $\mathbb{C}^2_-$ separately. They commute with $\Gamma$, they have dimension $3+3=6$, and each chirality is a highest-weight-$\tfrac12$ module for one of the two factors. The compact real form is $\mathfrak{su}_2\oplus\mathfrak{su}_2$.
+act on $\mathbb{C}^2_+$ and $\mathbb{C}^2_-$ separately. They commute with $\Gamma$, they have dimension $3+3=6$, and each gradedity is a highest-weight-$\tfrac12$ module for one of the two factors. The compact real form is $\mathfrak{su}_2\oplus\mathfrak{su}_2$.
 
-**The Peirce algebra mixes the chiralities.** The generators $J_3,J_\pm$ of the principal $\mathfrak{sl}_2$ are
+**The Peirce algebra mixes the gradedities.** The generators $J_3,J_\pm$ of the principal $\mathfrak{sl}_2$ are
 
 $$
 J_3=\operatorname{diag}\left(\frac32,\frac12,-\frac12,-\frac32\right),
@@ -298,15 +298,15 @@ $$
 J_+e_2=\sqrt3e_1,\qquad J_+e_4=\sqrt3e_3,
 $$
 
-and $e_2,e_4$ have chirality $-1$ while $e_1,e_3$ have chirality $+1$. The Peirce $\mathfrak{sl}_2$ is irreducible on $\mathbb{C}^4$, so it has no invariant subspace that is one chirality. It is not contained in the chiral $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$, and the chiral algebra is not contained in it: they are different three- and six-dimensional subalgebras of $\mathfrak{sl}_4$.
+and $e_2,e_4$ have gradedity $-1$ while $e_1,e_3$ have gradedity $+1$. The Peirce $\mathfrak{sl}_2$ is irreducible on $\mathbb{C}^4$, so it has no invariant subspace that is one gradedity. It is not contained in the grading $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$, and the grading algebra is not contained in it: they are different three- and six-dimensional subalgebras of $\mathfrak{sl}_4$.
 
-**The two chains.** The Peirce chain is the weight chain of the highest-weight-$\tfrac32$ module; it runs through both chiralities. The chiral chain is the pair of highest-weight-$\tfrac12$ chains, one in each chirality; it preserves $\Gamma$ and does not mix. The first is the chain of the flag; the second is the chain of the two planes. The comparison, with the branching rules, is *The Peirce $\mathfrak{su}_2$ and the Chiral $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*.
+**The two chains.** The Peirce chain is the weight chain of the highest-weight-$\tfrac32$ module; it runs through both gradedities. The grading chain is the pair of highest-weight-$\tfrac12$ chains, one in each gradedity; it preserves $\Gamma$ and does not mix. The first is the chain of the flag; the second is the chain of the two planes. The comparison, with the branching rules, is *The Peirce $\mathfrak{su}_2$ and the Graded $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*.
 
 ## The Biquaternion Case
 
-**At $n=2$ the matrix-model chirality is the root itself, and it is not the biquaternion chirality.** The biquaternion algebra is $M_2(\mathbb{C})$, the root $H$ has order two, $H^2=I$, and the general formula $\Gamma=H^2$ degenerates: the matrix-model chirality is $\Gamma=H$. This $\Gamma$ grades the carrier into the two eigenspaces of the Peirce root. Those eigenspaces are lines; they are the two weight lines of the frame, and each minimal left ideal, a column, contains one line of each sign. They are not the two Peirce copies. The chirality of the biquaternion Dirac field is the separate central sign $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ of *The Unpolarized Module of the Biquaternion Algebra*, which grades $S$ against $S^{\mathrm{c}}$; it is not an eigenspace of $H$.
+**At $n=2$ the grading involution is the root itself, and it is not a chirality.** The biquaternion algebra is $M_2(\mathbb{C})$, the root $H$ has order two, $H^2=I$, and the general formula $\Gamma=H^2$ degenerates: the matrix-model gradedity is $\Gamma=H$. This $\Gamma$ grades the carrier into the two eigenspaces of the Peirce root. Those eigenspaces are lines; they are the two weight lines of the frame, and each minimal left ideal, a column, contains one line of each sign. They are not the two Peirce copies. The gradedity of the biquaternion Dirac field is the separate central sign $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ of *The Unpolarized Module of the Biquaternion Algebra*, which grades $S$ against $S^{\mathrm{c}}$; it is not an eigenspace of $H$.
 
-The two matrix-model chiralities are the two eigenspaces of $H$, which are lines. The chiral blocks are
+The two matrix-model gradedities are the two eigenspaces of $H$, which are lines. The graded blocks are
 
 $$
 \mathcal{A}=P_+M_2P_+,\quad
@@ -315,20 +315,20 @@ $$
 \mathcal{D}=P_-M_2P_-,
 $$
 
-each of dimension $1$, and the mass block is a line. The chiral algebra is the Cartan of $M_2$, of dimension $1$, not a product of two $\mathfrak{su}_2$'s. The product $\mathfrak{su}_2\times\mathfrak{su}_2$ is a feature of the four-dimensional carrier, where each chirality is a plane.
+each of dimension $1$, and the mass block is a line. The grading algebra is the Cartan of $M_2$, of dimension $1$, not a product of two $\mathfrak{su}_2$'s. The product $\mathfrak{su}_2\times\mathfrak{su}_2$ is a feature of the four-dimensional carrier, where each gradedity is a plane.
 
-**The degeneration.** At $n=2$ the two matrix-model chiralities are lines, and the mass block is a line. At $n=4$ the two chiralities are planes and the mass block is four-dimensional. The passage from $n=2$ to $n=4$ replaces the two lines by two planes and the one mass line by a four-dimensional mass block. The chirality involution survives, but its eigenspaces grow.
+**The degeneration.** At $n=2$ the two matrix-model gradedities are lines, and the mass block is a line. At $n=4$ the two graded halves are planes and the mass block is four-dimensional. The passage from $n=2$ to $n=4$ replaces the two lines by two planes and the one mass line by a four-dimensional mass block. The grading involution survives, but its eigenspaces grow.
 
 ## Summary
 
-The chirality involution is $\Gamma=H^2$, an involution with eigenvalues $+1$ on $V_1\oplus V_3$ and $-1$ on $V_2\oplus V_4$, trace zero, and two eigenspaces of dimension two. The carrier splits as $\mathbb{C}^4=\mathbb{C}^2_+\oplus\mathbb{C}^2_-$, and the algebra splits into four chiral corners of dimension four each:
+The grading involution is $\Gamma=H^2$, an involution with eigenvalues $+1$ on $V_1\oplus V_3$ and $-1$ on $V_2\oplus V_4$, trace zero, and two eigenspaces of dimension two. The carrier splits as $\mathbb{C}^4=\mathbb{C}^2_+\oplus\mathbb{C}^2_-$, and the algebra splits into four graded corners of dimension four each:
 
 $$
 M_4(\mathbb{C})=\mathcal{A}\oplus\mathcal{B}\oplus\mathcal{C}\oplus\mathcal{D},
 \qquad 4+4+4+4=16,
 $$
 
-with $\mathcal{A},\mathcal{D}\cong M_2(\mathbb{C})$ and $\mathcal{B},\mathcal{C}$ the mass blocks. The even part $\mathcal{A}\oplus\mathcal{D}$ is the centraliser of $\Gamma$, of dimension eight; the odd part $\mathcal{B}\oplus\mathcal{C}$ is the mass block and its opposite, of dimension eight. The chirality is the $\mathbb{Z}/2$ quotient of the $\mathbb{Z}/4$ grading. The two chiralities are subspaces of the carrier, not minimal left ideals; the minimal left ideals of $M_4$ are the four-dimensional spaces $M_4P_k$. The chiral $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ preserves $\Gamma$ and acts as highest-weight-$\tfrac12$ on each chirality; the Peirce $\mathfrak{sl}_2$ is irreducible and mixes the chiralities. At $n=2$ the matrix-model chirality is the root itself and its two eigenspaces are lines; the biquaternion chirality is the central sign $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ of *The Unpolarized Module of the Biquaternion Algebra*.
+with $\mathcal{A},\mathcal{D}\cong M_2(\mathbb{C})$ and $\mathcal{B},\mathcal{C}$ the mass blocks. The even part $\mathcal{A}\oplus\mathcal{D}$ is the centraliser of $\Gamma$, of dimension eight; the odd part $\mathcal{B}\oplus\mathcal{C}$ is the mass block and its opposite, of dimension eight. The gradedity is the $\mathbb{Z}/2$ quotient of the $\mathbb{Z}/4$ grading. The two graded halves are subspaces of the carrier, not minimal left ideals; the minimal left ideals of $M_4$ are the four-dimensional spaces $M_4P_k$. The grading $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ preserves $\Gamma$ and acts as highest-weight-$\tfrac12$ on each gradedity; the Peirce $\mathfrak{sl}_2$ is irreducible and mixes the gradedities. At $n=2$ the matrix-model gradedity is the root itself and its two eigenspaces are lines; the biquaternion gradedity is the central sign $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ of *The Unpolarized Module of the Biquaternion Algebra*.
 
 $$
 \boxed{\ \Gamma=H^2,\quad \Gamma^2=I,\quad \operatorname{tr}\Gamma=0,\quad \mathbb{C}^4=\mathbb{C}^2_+\oplus\mathbb{C}^2_-,\quad M_4=\mathcal{A}\oplus\mathcal{B}\oplus\mathcal{C}\oplus\mathcal{D},\quad 4+4+4+4=16.\ }
@@ -336,26 +336,26 @@ $$
 
 | Object | Dimension |
 |---|---|
-| Chirality $+$ | $2$ |
-| Chirality $-$ | $2$ |
-| Chiral corner $\mathcal{A}$ | $4$ |
-| Chiral corner $\mathcal{D}$ | $4$ |
+| Gradedity $+$ | $2$ |
+| Gradedity $-$ | $2$ |
+| Graded corner $\mathcal{A}$ | $4$ |
+| Graded corner $\mathcal{D}$ | $4$ |
 | Mass block $\mathcal{B}$ | $4$ |
 | Mass block $\mathcal{C}$ | $4$ |
 | Even part $\mathcal{A}\oplus\mathcal{D}$ | $8$ |
 | Odd part $\mathcal{B}\oplus\mathcal{C}$ | $8$ |
-| Chiral $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ | $6$ |
+| Graded $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ | $6$ |
 | Peirce $\mathfrak{sl}_2$ | $3$ |
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\Gamma=H^2$ | the chirality involution |
-| $P_\pm=\frac12(I\pm\Gamma)$ | the chirality projectors, rank two |
-| $\mathbb{C}^2_\pm=\operatorname{im}P_\pm$ | the two chiralities |
-| $\mathcal{A}=P_+M_4P_+$ | the left chiral block, $\cong M_2(\mathbb{C})$ |
-| $\mathcal{D}=P_-M_4P_-$ | the right chiral block, $\cong M_2(\mathbb{C})$ |
+| $\Gamma=H^2$ | the grading involution |
+| $P_\pm=\frac12(I\pm\Gamma)$ | the grading projectors, rank two |
+| $\mathbb{C}^2_\pm=\operatorname{im}P_\pm$ | the two graded halves |
+| $\mathcal{A}=P_+M_4P_+$ | the left graded block, $\cong M_2(\mathbb{C})$ |
+| $\mathcal{D}=P_-M_4P_-$ | the right graded block, $\cong M_2(\mathbb{C})$ |
 | $\mathcal{B}=P_+M_4P_-$ | the mass block |
 | $\mathcal{C}=P_-M_4P_+$ | the conjugate mass block |
 | $M_4^{+}$ | the centraliser of $\Gamma$, the even part |
@@ -371,6 +371,6 @@ $$
 - [Roots of Unity and the Lagrange Idempotents of $M_4(\mathbb{C})$](roots-of-unity-and-the-lagrange-idempotents-of-m4c.html), for the root and the involution $\Gamma=H^2$.
 - [The Peirce Decomposition of $M_4(\mathbb{C})$](the-peirce-decomposition-of-m4c.html), for the sixteen corners of the root.
 - [The Rank-Two Split of $M_4(\mathbb{C})$](the-rank-two-split-of-m4c.html), for the corners of the rank-two idempotent $P_+$.
-- [The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-the-chiral-polar-decomposition-of-m4c.html), for the mass block and its polar decomposition.
-- [The Peirce $\mathfrak{su}_2$ and the Chiral $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$](the-peirce-su2-and-the-chiral-su2-su2-of-m4c.html), for the two chains.
+- [The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-its-polar-decomposition-of-m4c.html), for the mass block and its polar decomposition.
+- [The Peirce $\mathfrak{su}_2$ and the Graded $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$](the-peirce-su2-and-the-grading-su2-su2-of-m4c.html), for the two chains.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the biquaternion case $n=2$.

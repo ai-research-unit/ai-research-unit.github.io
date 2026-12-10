@@ -121,7 +121,7 @@ with operator $2R_P-\mathrm{id}$. The rank-one idempotents here are $P=\tfrac12(
 $$
 \gamma_5=-iR_{\vec e_z}=1-2R_{\tilde\Pi_{\mathrm{id},+}}=2R_{\tilde\Pi_{\mathrm{id},-}}-1 ,
 $$
-the grading of the frame's own idempotent. That identity is the whole content of "the field has two chiral halves": the halves of a grading are the object the grading was built from.
+the grading of the frame's own idempotent. That identity is the whole content of "the field has two chiral values": the two eigenspaces of a grading are the object the grading was built from, and the chirality is the side on which that grading multiplies.
 
 **Nothing in the algebra supplies a second one.** The operators on $\mathbb B$ fixed by the algebra's own automorphisms are the projection onto the centre, of rank one, and the projection onto the traceless part, of rank three. There is no frame-free projection of rank two, hence no frame-free 2+2. What is frame-free is listed once:
 

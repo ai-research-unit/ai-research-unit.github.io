@@ -348,7 +348,7 @@ has dimension $1+5=6$; it is the row, the dual of the column. The minimal left i
 ## Further Reading
 
 - [The Peirce Decomposition of $M_6(\mathbb{C})$](the-peirce-decomposition-of-m6c.html), for the corners and the Peirce carrier.
-- [The Two Chiralities of $M_6(\mathbb{C})$](the-two-chiralities-of-m6c.html), for the chiral halves, which are not minimal ideals.
+- [The Grading Involution of $M_6(\mathbb{C})$](the-grading-involution-of-m6c.html), for the graded halves, which are not minimal ideals.
 - [The Matrix Algebra $M_6(\mathbb{C})$](the-matrix-algebra-m6c.html), for the rank-one matrices and the tensor product.
 - [The Category of Modules](the-category-of-modules-in-the-biquaternion-algebra.html), for the rank-one case.
 - [Morita Equivalence](morita-equivalence.html), for the equivalence of the module category with vector spaces.

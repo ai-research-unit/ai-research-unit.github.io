@@ -100,7 +100,7 @@ $$
 
 ## Further Reading
 
-- [The Carrier of the Row and the Two Halves](the-carrier-of-the-row-and-the-two-halves.html), for the sum of a left and a right ideal and the two chiralities
+- [The Carrier of the Row and the Two Halves](the-carrier-of-the-row-and-the-two-halves.html), for the sum of a left and a right ideal and the two graded halves
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the idempotents, the minimality and the two families at the row of the elements
 - [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](the-spin-three-halves-carrier-and-the-minimal-left-ideals.html), for the same family read through the ideals alone
 - [The Carriers, the Representation, the Spin and the Closure](the-carriers-the-representation-the-spin-and-the-closure.html), for the label of a slot and the two kinds of carrier

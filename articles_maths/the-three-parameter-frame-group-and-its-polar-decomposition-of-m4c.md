@@ -1,12 +1,12 @@
-# __The Three-Parameter Frame Group and the Chiral Polar Decomposition of $M_4(\mathbb{C})$__
+# __The Three-Parameter Frame Group and Its Polar Decomposition of $M_4(\mathbb{C})$__
 
 ## Introduction
 
-**The frame carries a three-parameter complex torus, one parameter per simple nilpotent, and the mass block carries a chiral polar decomposition with two singular values; the two are different structures.** The frame group is a complex rescaling of the frame; the polar decomposition is a factorization over the compact $*$-unitary group. The frame group has three complex parameters; the polar decomposition of the mass block has two real singular values and a $*$-unitary mixing, whose determinant contributes one phase. The article compares them and records the degeneration at $n=2$, where the frame group has a single parameter $\lambda$.
+**The frame carries a three-parameter complex torus, one parameter per simple nilpotent, and the mass block carries a polar decomposition with two singular values; the two are different structures.** The frame group is a complex rescaling of the frame; the polar decomposition is a factorization over the compact $*$-unitary group. The frame group has three complex parameters; the polar decomposition of the mass block has two real singular values and a $*$-unitary mixing, whose determinant contributes one phase. The article compares them and records the degeneration at $n=2$, where the frame group has a single parameter $\lambda$.
 
-The article recalls the three-parameter frame group and its action on the mass block, proves the blockwise polar decomposition of a block-diagonal element and the antidiagonal case, states the general $U(4)$ polar factor, and compares the chiral polar decomposition with the single $\lambda$ of the biquaternion algebra.
+The article recalls the three-parameter frame group and its action on the mass block, proves the blockwise polar decomposition of a block-diagonal element and the antidiagonal case, states the general $U(4)$ polar factor, and compares the polar decomposition with the single $\lambda$ of the biquaternion algebra.
 
-The frame and the frame group are *The Frame, the Simple Nilpotents and the Frame Group of $M_4(\mathbb{C})$*; the mass block is *The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$*; the full polar decomposition is *The Polar Decomposition of $M_4(\mathbb{C})$*; the exponential form is *The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates*.
+The frame and the frame group are *The Frame, the Simple Nilpotents and the Frame Group of $M_4(\mathbb{C})$*; the mass block is *The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$*; the full polar decomposition is *The Polar Decomposition of $M_4(\mathbb{C})$*; the exponential form is *The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates*.
 
 ## The Three-Parameter Frame Group
 
@@ -103,7 +103,7 @@ M=aE_{12}+bE_{14}+cE_{32}+dE_{34}
 =\begin{pmatrix}a&b\\c&d\end{pmatrix},
 $$
 
-where the rows are the chirality $+$ indices $1,3$ and the columns are the chirality $-$ indices $2,4$.
+where the rows are the gradedity $+$ indices $1,3$ and the columns are the gradedity $-$ indices $2,4$.
 
 **Proposition.** Under the frame group,
 
@@ -157,7 +157,7 @@ $$
 U(1)^3=\{(\lambda_1,\lambda_2,\lambda_3):\lvert\lambda_k\rvert=1\}
 $$
 
-preserves the singular values and only changes the phases. The full compact chiral group $U(2)_L\times U(2)_R$ is larger; the compact three-parameter torus is a three-dimensional subtorus of it, and the polar decomposition is adapted to the full compact group, not to the complex torus.
+preserves the singular values and only changes the phases. The full compact grading group $U(2)_L\times U(2)_R$ is larger; the compact three-parameter torus is a three-dimensional subtorus of it, and the polar decomposition is adapted to the full compact group, not to the complex torus.
 
 ## The Blockwise Polar Decomposition
 
@@ -167,7 +167,7 @@ $$
 A=\begin{pmatrix}A_+&0\\0&A_-\end{pmatrix}
 $$
 
-be block-diagonal, with $A_+\in M_2(\mathbb{C})$ on the chirality $+$ and $A_-\in M_2(\mathbb{C})$ on the chirality $-$. The polar decompositions of the two blocks are
+be block-diagonal, with $A_+\in M_2(\mathbb{C})$ on the gradedity $+$ and $A_-\in M_2(\mathbb{C})$ on the gradedity $-$. The polar decompositions of the two blocks are
 
 $$
 A_+=U_+P_+,\qquad A_-=U_-P_-,
@@ -182,7 +182,7 @@ U=\begin{pmatrix}U_+&0\\0&U_-\end{pmatrix}\in U(2)\times U(2),
 P=\begin{pmatrix}P_+&0\\0&P_-\end{pmatrix}.
 $$
 
-The polar factor is block-diagonal, and the singular values of $A$ are the four singular values of $A_+$ and $A_-$, two from each block. The chiralities decouple: the polar decomposition is the direct sum of the two chiral polar decompositions.
+The polar factor is block-diagonal, and the singular values of $A$ are the four singular values of $A_+$ and $A_-$, two from each block. The gradedities decouple: the polar decomposition is the direct sum of the two polar decompositions.
 
 **The antidiagonal case.** Let
 
@@ -218,7 +218,7 @@ N\lvert N\rvert^{-1}&0
 \end{pmatrix}.
 $$
 
-The blocks $M\lvert M\rvert^{-1}$ and $N\lvert N\rvert^{-1}$ are the $*$-unitary chiral phases of $M$ and $N$. The full polar decomposition of an antidiagonal matrix is the direct sum of the two chiral polar decompositions, one for each off-diagonal block.
+The blocks $M\lvert M\rvert^{-1}$ and $N\lvert N\rvert^{-1}$ are the $*$-unitary grading phases of $M$ and $N$. The full polar decomposition of an antidiagonal matrix is the direct sum of the two polar decompositions, one for each off-diagonal block.
 
 **The general case.** For a general block matrix
 
@@ -226,7 +226,7 @@ $$
 A=\begin{pmatrix}A_+&M\\N&A_-\end{pmatrix},
 $$
 
-the polar factor $U=A(A^*A)^{-1/2}$ is not block-diagonal and not block-antidiagonal. It mixes the chiralities, and the blockwise decomposition is only the special case in which $M=N=0$. The general $U(4)$ polar factor is the subject of the next section.
+the polar factor $U=A(A^*A)^{-1/2}$ is not block-diagonal and not block-antidiagonal. It mixes the gradedities, and the blockwise decomposition is only the special case in which $M=N=0$. The general $U(4)$ polar factor is the subject of the next section.
 
 ## The General Element and the $U(4)$ Polar Factor
 
@@ -252,11 +252,11 @@ $$
 
 Extend $U$ isometrically from the range of $P$ to its orthogonal complement, which is the kernel of $P$, with values in the kernel of $A^*$. The dimensions agree, because $\operatorname{rank}P=\operatorname{rank}A$, so the extension exists and $U$ is $*$-unitary. Then $A=UP$. Uniqueness on the invertible elements follows because $P$ is determined by $A^*A$ and $U=AP^{-1}$.
 
-**The chiral polar decomposition is different.** The decomposition $M=U\Sigma V^*$ of the mass block uses two unitaries, one on each chirality, and a diagonal map between them. It is the polar decomposition of a map between two different Hilbert spaces, not of an endomorphism of one space. The full $U(4)$ polar factor of the block matrix is an endomorphism of $\mathbb{C}^4$; it mixes the chiralities in general, and it is not the pair $(U_L,U_R)$ of the mass block.
+**The polar decomposition is different.** The decomposition $M=U\Sigma V^*$ of the mass block uses two unitaries, one on each gradedity, and a diagonal map between them. It is the polar decomposition of a map between two different Hilbert spaces, not of an endomorphism of one space. The full $U(4)$ polar factor of the block matrix is an endomorphism of $\mathbb{C}^4$; it mixes the gradedities in general, and it is not the pair $(U_L,U_R)$ of the mass block.
 
-**The relation.** For the antidiagonal block matrix $A=\begin{pmatrix}0&M\\N&0\end{pmatrix}$, the two decompositions agree: the $U(4)$ polar factor is the block-antidiagonal matrix built from the chiral phases of $M$ and $N$, and the positive factor is the block-diagonal matrix of the two mass moduli. For a general block matrix, the two decompositions are different.
+**The relation.** For the antidiagonal block matrix $A=\begin{pmatrix}0&M\\N&0\end{pmatrix}$, the two decompositions agree: the $U(4)$ polar factor is the block-antidiagonal matrix built from the grading phases of $M$ and $N$, and the positive factor is the block-diagonal matrix of the two mass moduli. For a general block matrix, the two decompositions are different.
 
-## The Chiral Polar Decomposition of the Mass Block
+## The Polar Decomposition of the Mass Block
 
 **The decomposition.** Every $M\in\mathcal{B}$ has
 
@@ -267,7 +267,7 @@ U\in U(2)_L,\quad V\in U(2)_R,\quad
 \Sigma=\operatorname{diag}(\sigma_1,\sigma_2),
 $$
 
-with $\sigma_1\ge\sigma_2\ge0$. The **chiral polar decomposition** is
+with $\sigma_1\ge\sigma_2\ge0$. The **polar decomposition** is
 
 $$
 M=WP,\qquad
@@ -275,9 +275,9 @@ W=UV^*:\mathbb{C}^2_-\to\mathbb{C}^2_+,\quad
 P=V\Sigma V^*:\mathbb{C}^2_-\to\mathbb{C}^2_- .
 $$
 
-The factor $W$ is the $*$-unitary phase, and $P$ is the mass modulus. The two singular values $\sigma_1,\sigma_2$ are the invariants of the compact chiral frame group; the phase of $\det M$ is the remaining invariant under the special unitary frame group.
+The factor $W$ is the $*$-unitary phase, and $P$ is the mass modulus. The two singular values $\sigma_1,\sigma_2$ are the invariants of the compact grading frame group; the phase of $\det M$ is the remaining invariant under the special unitary frame group.
 
-**The frame group weights of the polar data.** Under the three-parameter frame group, the mass block transforms by $M\mapsto D_+MD_-^{-1}$ with $D_+=\operatorname{diag}(\lambda_1,\lambda_2^{-1})$ and $D_-=\operatorname{diag}(1,(\lambda_2\lambda_3)^{-1})$. The singular values are invariant exactly when the frame group lies in the compact subgroup $U(1)^3$, that is, when $\lvert\lambda_1\rvert=\lvert\lambda_2\rvert=\lvert\lambda_3\rvert=1$; a complex rescaling changes the moduli. The determinant transforms by $\lambda_1\lambda_3$. The chiral phase transforms by the phase of $\lambda_1\lambda_3$. The two singular values and the phase are therefore **not** the three frame parameters: the frame group is complex, and it changes the moduli.
+**The frame group weights of the polar data.** Under the three-parameter frame group, the mass block transforms by $M\mapsto D_+MD_-^{-1}$ with $D_+=\operatorname{diag}(\lambda_1,\lambda_2^{-1})$ and $D_-=\operatorname{diag}(1,(\lambda_2\lambda_3)^{-1})$. The singular values are invariant exactly when the frame group lies in the compact subgroup $U(1)^3$, that is, when $\lvert\lambda_1\rvert=\lvert\lambda_2\rvert=\lvert\lambda_3\rvert=1$; a complex rescaling changes the moduli. The determinant transforms by $\lambda_1\lambda_3$. The grading phase transforms by the phase of $\lambda_1\lambda_3$. The two singular values and the phase are therefore **not** the three frame parameters: the frame group is complex, and it changes the moduli.
 
 **The invariant count.** The mass block has complex dimension $4$, hence real dimension $8$. The three-parameter frame group has complex dimension $3$, hence real dimension $6$. The quotient has real dimension $2$. On the open dense locus where $bc\ne0$, the quotient is parametrised by one complex invariant, the cross ratio $ad/(bc)$ of the four entries; as two real invariants, it is the modulus and the argument of the cross ratio. The two singular values are two real invariants of the **compact** frame group, but they are not invariant under the complex frame group; the quotient invariants are the combinations that survive the complex rescalings. The phase of $\det M$ is not a quotient invariant.
 
@@ -325,7 +325,7 @@ For $m=1$: one frame parameter, one singular value, one phase. For $m=2$: three 
 
 ## Summary
 
-The frame carries the three-parameter complex torus $(\mathbb{C}^\times)^3$, one parameter $\lambda_k$ per simple nilpotent $E_{k,k+1}$. The mass block $\mathcal{B}$ is spanned by $E_{12},E_{14},E_{32},E_{34}$ with frame group weights $\lambda_1,\lambda_1\lambda_2\lambda_3,\lambda_2^{-1},\lambda_3$; the determinant has weight $\lambda_1\lambda_3$. The blockwise polar decomposition of a block-diagonal element is the direct sum of the two chiral polar decompositions; the antidiagonal case reduces to the chiral phases and moduli of the two off-diagonal blocks; the general element has a $U(4)$ polar factor that mixes the chiralities. The mass block has the chiral polar decomposition $M=U\Sigma V^*=WP$, with two singular values and a chiral phase. The three complex frame parameters are not the two real singular values and the phase: the frame group quotient of the mass block has complex dimension one, while the polar data have three real parameters. At $n=2$ the frame group has a single $\lambda$, the mass block is a line, and the polar decomposition is the polar form of a scalar; the coincidence of counts is the degeneration of the three-parameter case.
+The frame carries the three-parameter complex torus $(\mathbb{C}^\times)^3$, one parameter $\lambda_k$ per simple nilpotent $E_{k,k+1}$. The mass block $\mathcal{B}$ is spanned by $E_{12},E_{14},E_{32},E_{34}$ with frame group weights $\lambda_1,\lambda_1\lambda_2\lambda_3,\lambda_2^{-1},\lambda_3$; the determinant has weight $\lambda_1\lambda_3$. The blockwise polar decomposition of a block-diagonal element is the direct sum of the two polar decompositions; the antidiagonal case reduces to the grading phases and moduli of the two off-diagonal blocks; the general element has a $U(4)$ polar factor that mixes the gradedities. The mass block has the polar decomposition $M=U\Sigma V^*=WP$, with two singular values and a grading phase. The three complex frame parameters are not the two real singular values and the phase: the frame group quotient of the mass block has complex dimension one, while the polar data have three real parameters. At $n=2$ the frame group has a single $\lambda$, the mass block is a line, and the polar decomposition is the polar form of a scalar; the coincidence of counts is the degeneration of the three-parameter case.
 
 $$
 \boxed{\ T=(\mathbb{C}^\times)^3,\quad \det M\mapsto\lambda_1\lambda_3\det M,\quad M=U\Sigma V^*,\quad \sigma_1\ge\sigma_2\ge0,\quad \dim_\mathbb{C}\mathcal{B}=4. }
@@ -337,7 +337,7 @@ $$
 | Mass block $\mathcal{B}$ | $4$ | $8$ |
 | Frame orbit (generic) | $3$ | $6$ |
 | Frame group quotient (generic) | $1$ | $2$ |
-| Chiral polar data | — | $2$ singular values $+1$ phase |
+| Polar data | — | $2$ singular values $+1$ phase |
 | Biquaternion frame group | $1$ | $2$ |
 | Biquaternion mass block | $1$ | $2$ |
 
@@ -349,8 +349,8 @@ $$
 | $T=(\mathbb{C}^\times)^3$ | the frame torus |
 | $D_+=\operatorname{diag}(\lambda_1,\lambda_2^{-1})$ | the left frame matrix on the mass block |
 | $D_-=\operatorname{diag}(1,(\lambda_2\lambda_3)^{-1})$ | the right frame matrix, entering as $D_-^{-1}$ |
-| $M=U\Sigma V^*$ | the chiral singular value decomposition |
-| $W=UV^*$ | the chiral phase |
+| $M=U\Sigma V^*$ | the graded singular value decomposition |
+| $W=UV^*$ | the grading phase |
 | $P=V\Sigma V^*$ | the mass modulus |
 | $\lambda$ | the single frame parameter of $\mathbb{B}$ |
 
@@ -361,7 +361,7 @@ $$
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (Cambridge, 2013), for the polar decomposition, the singular value decomposition and the $*$-unitary group.
 - Brian C. Hall, *Lie Groups, Lie Algebras, and Representations* (Springer, 2015), for $U(4)$, $U(2)\times U(2)$ and the exponential.
 - [The Frame, the Simple Nilpotents and the Frame Group of $M_4(\mathbb{C})$](the-frame-the-simple-nilpotents-and-the-frame-group-of-m4c.html), for the torus and the cocycle.
-- [The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-the-chiral-polar-decomposition-of-m4c.html), for the mass block and its polar decomposition.
+- [The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-its-polar-decomposition-of-m4c.html), for the mass block and its polar decomposition.
 - [The Polar Decomposition of $M_4(\mathbb{C})$](the-polar-decomposition-of-m4c.html), for the full $U(4)$ decomposition.
 - [The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates](the-polar-decomposition-of-m4c-in-exponential-coordinates.html), for the exponential form.
 - [The Frame, the Simple Nilpotents and the Frame Group of $M_4(\mathbb{C})$](the-frame-the-simple-nilpotents-and-the-frame-group-of-m4c.html), for the frame group and its comparison with the biquaternion case.

@@ -4852,11 +4852,11 @@ display with no remainder and no error bar. -->
 
 ##### Spin 1/2: The Content
 
+<a href="articles_physics_simplified/the-chirality-of-a-rotor-in-biquaternionic-form_simplified.html">The Chirality of a Rotor in Biquaternionic Form (simplified)</a>
+<!-- chirality as the side on which the rotor multiplies: the three actions, left for a field, both for the rotation of space and right for a frame datum, left and right agreeing only on a central number, the polar factors and where they belong, the modulus and the phase central, each factor used as an element with two sides, and the chiral gauge wall. -->
+
 <a href="articles_physics_simplified/chiral-fermions-in-the-biquaternion-framework_simplified.html">Chiral Fermions in the Biquaternion Framework (simplified)</a>
 <!-- the two chiral halves and the projectors; chiral local symmetry on the Dirac module; what the centre supplies, a vector-like abelian sector; the mass term and the real structure; an external reading of the Majorana condition and the spacetime signs, the verified real-symmetric transform, the printed slips and the non-Hermitian claim kept in its own (2+2) sector; chirality is not the sector split; what the framework supplies, transcribes and does not supply. **And the invariant form between the values: $\langle X,Y\rangle_{\natural}$ vanishes on same-value pairs and is nondegenerate across them, so the form pairs one chirality with the other and each value is self-dual — which is not self-conjugacy, a different action; the four-vector needs the symmetrisation $H=\tfrac12(wv^{*}+vw^{*})$ because $wv^{*}$ is Hermitian only for proportional $w,v$, a single element gives a null flag direction, and the shared value is what makes the product rank one** -->
-<a href="articles_physics_simplified/the-chirality-of-a-rotor-in-biquaternionic-form_simplified.html">The Chirality of a Rotor in Biquaternionic Form (simplified)</a>
-<!-- the rotor carries both chiralities as $\rho=\tilde U\tilde H$ and $\bar\rho=\tilde U\tilde H^{-1}$, the same rotation and reciprocal stretches, so chirality is a function of the boost and spin of the rotation; the exact equality on the rotations and the relative operator the Hermitian square; the trace failing on a pure boost and one element failing by the Sylvester degeneracy, the inequivalence verified on a generating set; the antilinear $j$ with $j^{2}=-1$ making the halves conjugate rather than contragredient; the two pairings with the second being the mass; the wall restated as $T=L_{\tilde U\cosh\tilde h}+(\tilde U\sinh\tilde h)\Gamma$ with the distance $4\sinh(\eta/2)$; and the gauge conclusion unchanged. -->
-
 
 <a href="articles_physics_simplified/the-neutrino-and-majorana-fermions-in-biquaternionic-form_simplified.html">The Neutrino and Majorana Fermions in Biquaternionic Form (simplified)</a>
 <!-- Dirac, Weyl and Majorana, the three notions; the two Dirac equations, the chiral pair in the algebra and the pair operator on the module, and the separate $\flat$-equation; the cell frame and the signs; charge conjugation as a real structure on the spinor module, its cell, its frame dependence, and the two operator readings of it, commuting on functions and anticommuting on symbols; the Majorana condition and the mass term, the propagated constraint, the self-conjugate field against the non-self-conjugate mode, and the bilinears; which conjugation of the algebra is charge conjugation; whether the material/informational split helps or obstructs; what the framework does and does not derive; the gamma formulation of the frame cells. -->
@@ -6955,6 +6955,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/exercise-the-retarded-potentials-and-the-greens-function_simplified.html">Exercise: The Retarded Potentials and the Green's Function (simplified)</a>
 
 <a href="articles_physics_simplified/the-complex-displaced-singularity-and-the-circle-electron_simplified.html">The Complex-Displaced Singularity and the Circle Electron (simplified)</a>
+<a href="articles_physics_simplified/the-electron-clock-as-a-literal-object_simplified.html">The Electron Clock as a Literal Object: What the Path Supplies and What It Cannot (simplified)</a>
+<!-- the trembling read as a path: a massless charge on a null helix of radius $1/(4\pi\nu_{m_e})$, period $4.0466\times10^{-21}$ s, $h/2$ of action per turn; the Dirac current as the period average; the spin as orbital angular momentum $\hbar/2=1/(4\pi)$; the rest energy as $S\cdot\Omega_\zeta=\nu_{m_e}$, minimal coupling with the rotational momentum; the half-angle agreement with the corpus's factor of two, a consistency check; the null bivector $i(\vec e_x+i\vec e_y)$ and the coupling that denies a null spin a real moment; the moment as $g=1$ by the corpus's convective theorem and $g=2$ as $r_{\mathrm{chg}}=2r_{\mathrm{nrg}}$; the size bound and the fork; the channeling number, its calibration and the second-spacing test; and what is not claimed. -->
+
+
 
 ### Approximations
 

@@ -5,7 +5,7 @@
 
 A Clifford algebra is a $\mathbb{Z}/2$-graded algebra, with the even elements $\mathrm{Cl}^0$ and the odd elements $\mathrm{Cl}^1$, and its modules carry the same grading when the action respects it: a **graded module** is a vector space $S=S^0\oplus S^1$ with a module structure such that $\mathrm{Cl}^i\cdot S^j\subseteq S^{i+j}$. The action is then represented by a map that is **parity-preserving**, $c(\mathrm{Cl}^i)\subseteq\mathrm{End}^i(S)$, so that even elements act by even operators and odd elements by odd ones. This is the sign rule of the category: the same algebra element acts by an operator of a definite parity, the graded commutator replaces the commutator in the relations, and the maps between graded modules must carry the parity factor in the intertwining relation. The article sets out the graded module structure, the compatibility of the action with the grading, and the sign rule that this compatibility imposes.
 
-The geometric reading is the chirality grading. The module grading of a Clifford module is the decomposition of a spinor bundle into its two chiral halves, the parity of the operator $c(v)$ for a vector is the statement that the Clifford multiplication exchanges the halves, and the parity of the Cauchy–Riemann operator is the analytic consequence: $D$ is an odd operator and therefore exchanges the chiral summands. The sign rule is what makes the parity a rule and not a convention, and the two examples that keep the account concrete are the exterior algebra $\Lambda^\bullet V$ with $c(v)=v\wedge-\iota_v$ and the spinor module with the chirality operator.
+The geometric reading is the grading. The module grading of a Clifford module is the decomposition of a spinor bundle into its two graded halves, the parity of the operator $c(v)$ for a vector is the statement that the Clifford multiplication exchanges the halves, and the parity of the Cauchy–Riemann operator is the analytic consequence: $D$ is an odd operator and therefore exchanges the chiral summands. The sign rule is what makes the parity a rule and not a convention, and the two examples that keep the account concrete are the exterior algebra $\Lambda^\bullet V$ with $c(v)=v\wedge-\iota_v$ and the spinor module with the chirality operator.
 
 ## The Graded Module Structure
 
@@ -67,11 +67,11 @@ for homogeneous $a$.
 
 ### Odd Operators and the Chirality
 
-**Proposition.** Let $S=S^0\oplus S^1$ be a graded Clifford module and $D$ an odd operator acting on the sections of $S$ that commutes with the module action; then $D$ maps the sections of $S^0$ to those of $S^1$ and vice versa, and its square is an even operator preserving each summand. For the Cauchy–Riemann operator on a spinor bundle with the chirality grading, $D$ is odd and the chirality decomposition is $D=D^+\oplus D^-$ with $D^\pm:\Gamma(\mathcal{S}^\pm)\to\Gamma(\mathcal{S}^\mp)$.
+**Proposition.** Let $S=S^0\oplus S^1$ be a graded Clifford module and $D$ an odd operator acting on the sections of $S$ that commutes with the module action; then $D$ maps the sections of $S^0$ to those of $S^1$ and vice versa, and its square is an even operator preserving each summand. For the Cauchy–Riemann operator on a spinor bundle with the grading, $D$ is odd and the chirality decomposition is $D=D^+\oplus D^-$ with $D^\pm:\Gamma(\mathcal{S}^\pm)\to\Gamma(\mathcal{S}^\mp)$.
 
 **Proof.** An odd operator exchanges the two summands by definition; the square of an odd operator is even and preserves each summand; the identification of the parity of the Cauchy–Riemann operator with the chirality is *The Spinor Operator*, where $D$ anticommutes with the chirality operator.
 
-**Remark (the parity of the curvature).** The square $D^2$ is even, and its two summands $D^-D^+$ and $D^+D^-$ are the Laplacians of the two chiral halves; the index of the pair is the Fredholm index of $D^+$. This is the analytic form of the chirality grading, and it is the reason the index theorem of *Spin Geometry* is a statement about the odd part of an odd operator.
+**Remark (the parity of the curvature).** The square $D^2$ is even, and its two summands $D^-D^+$ and $D^+D^-$ are the Laplacians of the two graded halves; the index of the pair is the Fredholm index of $D^+$. This is the analytic form of the grading, and it is the reason the index theorem of *Spin Geometry* is a statement about the odd part of an odd operator.
 
 ## Worked Cases
 
@@ -89,7 +89,7 @@ For $\dim V=1$ with $\mathfrak{Q}(u)\ne0$, the module $S=F\oplus F$ with $c(u)$ 
 
 ## Summary
 
-A **graded module** $S=S^0\oplus S^1$ over a Clifford algebra is a module whose multiplication respects the parity, $\mathrm{Cl}^iS^j\subseteq S^{i+j}$; the action is then a parity-preserving algebra homomorphism $c$ with $c(\mathrm{Cl}^i)\subseteq\mathrm{End}^i(S)$, and the Clifford relations hold in the graded form $[c(a),c(b)]=c([a,b])$, which for vectors is the anticommutator $c(u)c(v)+c(v)c(u)=2B(u,v)\operatorname{id}$. The **sign rule** is the compatibility of the grading with the maps: a homogeneous module map of parity $|f|$ satisfies $f(c(a)s)=(-1)^{|f||a|}c(a)f(s)$, the even intertwiners have the ordinary relation and the odd ones carry the Koszul sign; the same sign governs the graded tensor product. The geometric reading is the chirality grading of a spinor bundle: the multiplication by a vector is odd and exchanges the chiral halves, the Cauchy–Riemann operator is odd with $D=D^+\oplus D^-$, and its square is even with the two chiral Laplacians as summands. The twisting of the one-sided operators is *The Graded Multiplication Operators*; the module theory is *Left Multiplication and the Clifford Module Structure*; the chirality in geometry is *Spin Geometry* and *The Spinor Operator*.
+A **graded module** $S=S^0\oplus S^1$ over a Clifford algebra is a module whose multiplication respects the parity, $\mathrm{Cl}^iS^j\subseteq S^{i+j}$; the action is then a parity-preserving algebra homomorphism $c$ with $c(\mathrm{Cl}^i)\subseteq\mathrm{End}^i(S)$, and the Clifford relations hold in the graded form $[c(a),c(b)]=c([a,b])$, which for vectors is the anticommutator $c(u)c(v)+c(v)c(u)=2B(u,v)\operatorname{id}$. The **sign rule** is the compatibility of the grading with the maps: a homogeneous module map of parity $|f|$ satisfies $f(c(a)s)=(-1)^{|f||a|}c(a)f(s)$, the even intertwiners have the ordinary relation and the odd ones carry the Koszul sign; the same sign governs the graded tensor product. The geometric reading is the grading of a spinor bundle: the multiplication by a vector is odd and exchanges the graded halves, the Cauchy–Riemann operator is odd with $D=D^+\oplus D^-$, and its square is even with the two chiral Laplacians as summands. The twisting of the one-sided operators is *The Graded Multiplication Operators*; the module theory is *Left Multiplication and the Clifford Module Structure*; the chirality in geometry is *Spin Geometry* and *The Spinor Operator*.
 
 ## Summary of Notation
 
@@ -107,7 +107,7 @@ A **graded module** $S=S^0\oplus S^1$ over a Clifford algebra is a module whose 
 
 ## Further Reading
 
-- H. Blaine Lawson and Marie-Louise Michelsohn, *Spin Geometry* (Princeton University Press, 1989), for the chirality grading, the parity of the Clifford multiplication and the oddness of the Dirac-type operators.
+- H. Blaine Lawson and Marie-Louise Michelsohn, *Spin Geometry* (Princeton University Press, 1989), for the grading, the parity of the Clifford multiplication and the oddness of the Dirac-type operators.
 - Pierre Deligne and John W. Morgan, "Notes on Supersymmetry", in *Quantum Fields and Strings: A Course for Mathematicians* (American Mathematical Society, 1999), for the sign rule and the supercategory.
 - Charles A. Weibel, *An Introduction to Homological Algebra* (Cambridge University Press, 1994), for graded modules, the Koszul sign and the graded tensor product.
 - Nicole Berline, Ezra Getzler and Michèle Vergne, *Heat Kernels and Dirac Operators* (Springer, 1992), for the supermodule structure of the Clifford bundle and the chirality decomposition.

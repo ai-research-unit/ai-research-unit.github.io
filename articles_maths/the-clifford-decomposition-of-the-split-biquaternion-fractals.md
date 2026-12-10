@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The split-biquaternion algebra is the real Clifford algebra $\mathrm{Cl}(0,3)$, and the two structures of that algebra — the parity grading and the volume element — organise its quadratic dynamics into two decompositions. The parity grading splits the algebra into the even part, which is a copy of the quaternion algebra and a division algebra, and the odd part, which is the module $j\mathbb{H}$; the volume element is central and takes the values $\pm1$ on the two idempotent halves, which are therefore the chiral halves of the algebra. The fractal is the product of two quaternion fractals in the idempotent decomposition and it contains the quaternion fractal as its diagonal in the parity decomposition, and the two pictures are related by the Hadamard change of variables. The article states the grading, the even–odd formula of the map, the two decompositions and their relation, and the symmetry that the parity structure adds.
+The split-biquaternion algebra is the real Clifford algebra $\mathrm{Cl}(0,3)$, and the two structures of that algebra — the parity grading and the volume element — organise its quadratic dynamics into two decompositions. The parity grading splits the algebra into the even part, which is a copy of the quaternion algebra and a division algebra, and the odd part, which is the module $j\mathbb{H}$; the volume element is central and takes the values $\pm1$ on the two idempotent halves, which are therefore the graded halves of the algebra. The fractal is the product of two quaternion fractals in the idempotent decomposition and it contains the quaternion fractal as its diagonal in the parity decomposition, and the two pictures are related by the Hadamard change of variables. The article states the grading, the even–odd formula of the map, the two decompositions and their relation, and the symmetry that the parity structure adds.
 
 The Clifford description of the algebra and of $\mathrm{Cl}(3)$ is *Complex Split-Biquaternions and the Clifford Algebra Cl(3)* and *Split-Biquaternion Algebra*; the idempotents and the product decomposition are *Split-Biquaternion Idempotents and Projections*, *Split-Biquaternion Ideals and Peirce Decomposition* and *The Split-Biquaternion Quadratic Family*; the quaternion factorial theory is *The Quaternion Quadratic Map and Its Julia Sets*; the product fractal is *The Split-Biquaternion Julia Sets*. No physics is invoked.
 
@@ -66,7 +66,7 @@ For an even parameter $\tilde Q_1\in\mathrm{Cl}^0$ one has $\tilde Q_{1+}=\tilde
 
 **Remark (the two decompositions split different things).** The idempotent decomposition splits the algebra into two isomorphic ideals $\mathbb{H}\tilde\Pi_{\mathrm{id},1,2}$, and it is the decomposition that makes the quadratic family a product of two quaternion families. The parity decomposition splits the algebra into the even subalgebra and the odd module, and it is the decomposition that makes the quaternion algebra appear as a subalgebra. **The first decomposes the dynamics, the second locates a division algebra inside it, and the two are Hadamard-equivalent as decompositions of the underlying real space and very different as decompositions of the dynamics.**
 
-## The Volume Element and the Chiral Halves
+## The Volume Element and the Graded Halves
 
 **Proposition (the eigenvalues of the volume element).** The volume element $\omega=E_1E_2E_3=-j$ is central with $\omega^2=e_t$, and it acts on the two idempotents by
 
@@ -74,11 +74,11 @@ $$
 \omega\tilde\Pi_{\mathrm{id},1}=-\tilde\Pi_{\mathrm{id},1}, \qquad \omega\tilde\Pi_{\mathrm{id},2}=+\tilde\Pi_{\mathrm{id},2} .
 $$
 
-So the two ideals $\mathbb{H}\tilde\Pi_{\mathrm{id},1,2}$ are the eigenspaces of the volume element with the eigenvalues $\mp1$, and they are the two chiral halves of the algebra.
+So the two ideals $\mathbb{H}\tilde\Pi_{\mathrm{id},1,2}$ are the eigenspaces of the volume element with the eigenvalues $\mp1$, and they are the two graded halves of the algebra.
 
 **Proof.** $j$ is central and $j^2=e_t$, so $\omega=-j$ is central with $\omega^2=e_t$; the action on the idempotents is $-j\tilde\Pi_{\mathrm{id},1} = -\tfrac12(j+j^2)=-\tfrac12(j+1)=-\tilde\Pi_{\mathrm{id},1}$ and $-j\tilde\Pi_{\mathrm{id},2}=-\tfrac12(j-1)=+\tilde\Pi_{\mathrm{id},2}$.
 
-**Corollary (the complexification and the two chiral summands).** The complexified algebra splits as $\mathrm{Cl}(3)=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{B}_{\mathrm{spl}}\cong\mathbb{B}\oplus\mathbb{B}$, the two summands being the two chiral halves, each isomorphic to the biquaternion algebra; the parity and the chirality together are the two gradings of the complexification.
+**Corollary (the complexification and the two graded summands).** The complexified algebra splits as $\mathrm{Cl}(3)=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{B}_{\mathrm{spl}}\cong\mathbb{B}\oplus\mathbb{B}$, the two summands being the two graded halves, each isomorphic to the biquaternion algebra; the parity and the volume element together are the two gradings of the complexification.
 
 **Theorem (the symmetry by the volume element).** Multiplication by $j$ is an isometry of the Euclidean norm and satisfies
 
@@ -92,13 +92,13 @@ so the orbit of $j\tilde Q$ agrees with the orbit of $\tilde Q$ from the first s
 
 **Proof.** $(j\tilde Q)^2=j^2\tilde Q^2=\tilde Q^2$ because $j$ is central with $j^2=e_t$; the isometry is the norm identity of *The Split-Biquaternion Quadratic Family*. Applying the identity to the iterates gives $F^n(j\tilde Q)=F^n(\tilde Q)$ for $n\ge1$, hence the invariance of the two sets.
 
-**Remark (reconstruction from the two chiral components).** The fractal is reconstructed from its two chiral components as their product: $K_{\tilde Q_1}=K_{\tilde Q_{1+}}\times K_{\tilde Q_{1-}}$ is the set of the pairs, one from each eigenspace of the volume element, and the two components are the two quaternion fractals of the two parameters. The volume element selects the components by the sign of its eigenvalue, so **the two chiral fractals are the two eigenvalues $\mp1$ of $\omega$ read as dynamics, and the split-biquaternion fractal is recovered from them by the product, with no coupling.** The complexification replaces each component by a biquaternion fractal, and the reconstruction is the same product.
+**Remark (reconstruction from the two graded components).** The fractal is reconstructed from its two graded components as their product: $K_{\tilde Q_1}=K_{\tilde Q_{1+}}\times K_{\tilde Q_{1-}}$ is the set of the pairs, one from each eigenspace of the volume element, and the two components are the two quaternion fractals of the two parameters. The volume element selects the components by the sign of its eigenvalue, so **the two graded fractals are the two eigenvalues $\mp1$ of $\omega$ read as dynamics, and the split-biquaternion fractal is recovered from them by the product, with no coupling.** The complexification replaces each component by a biquaternion fractal, and the reconstruction is the same product.
 
-**Remark (the added symmetry and its meaning).** Besides the antipodal symmetry $F(-\tilde Q)=F(\tilde Q)$ of every quadratic family, the split-biquaternion family has the symmetry $j$, which the biquaternion family does not have: the biquaternion algebra has no non-trivial central element of square $+1$ (its centre is $\mathbb{C}$, whose only central elements of square $+1$ are $\pm e_t$) and no parity grading of its square. **The volume-element symmetry is the geometric content of the parity grading: it is an isometry of the fractal that exchanges the two decompositions, and it is the reason the quaternion fractal appears twice, once on each chiral side.**
+**Remark (the added symmetry and its meaning).** Besides the antipodal symmetry $F(-\tilde Q)=F(\tilde Q)$ of every quadratic family, the split-biquaternion family has the symmetry $j$, which the biquaternion family does not have: the biquaternion algebra has no non-trivial central element of square $+1$ (its centre is $\mathbb{C}$, whose only central elements of square $+1$ are $\pm e_t$) and no parity grading of its square. **The volume-element symmetry is the geometric content of the parity grading: it is an isometry of the fractal that exchanges the two decompositions, and it is the reason the quaternion fractal appears twice, once on each graded side.**
 
 ## Summary
 
-The split-biquaternion algebra is the Clifford algebra $\mathrm{Cl}(0,3)$, graded by parity into the even part, a copy of the quaternion division algebra generated by the bivectors, and the odd part $j\mathbb{H}$. The quadratic family in even–odd form has even part $\tilde q^2+\tilde q'{}^2+\tilde q_1$ and odd part $j(\{\tilde q,\tilde q'\}+\tilde q_1')$, so the even part is invariant exactly for an even parameter and then carries the quaternion quadratic family. Under the idempotent identification the even part is the diagonal of the product, and its slice of the fractal is the intersection $K_{\tilde Q_{1+}}\cap K_{\tilde Q_{1-}}$, the whole quaternion filled Julia set for an even parameter. The idempotent and parity decompositions are Hadamard-equivalent as decompositions of the real space and serve different purposes: the first makes the dynamics a product, the second exhibits the quaternion subalgebra. The volume element $\omega=-j$ is central with $\omega^2=e_t$ and acts by $\mp1$ on the two ideals, which are the chiral halves and the two $\mathbb{B}$ summands of the complexification; multiplication by $j$ is an isometric symmetry of the fractal for every parameter, exchanging the even and the odd parts.
+The split-biquaternion algebra is the Clifford algebra $\mathrm{Cl}(0,3)$, graded by parity into the even part, a copy of the quaternion division algebra generated by the bivectors, and the odd part $j\mathbb{H}$. The quadratic family in even–odd form has even part $\tilde q^2+\tilde q'{}^2+\tilde q_1$ and odd part $j(\{\tilde q,\tilde q'\}+\tilde q_1')$, so the even part is invariant exactly for an even parameter and then carries the quaternion quadratic family. Under the idempotent identification the even part is the diagonal of the product, and its slice of the fractal is the intersection $K_{\tilde Q_{1+}}\cap K_{\tilde Q_{1-}}$, the whole quaternion filled Julia set for an even parameter. The idempotent and parity decompositions are Hadamard-equivalent as decompositions of the real space and serve different purposes: the first makes the dynamics a product, the second exhibits the quaternion subalgebra. The volume element $\omega=-j$ is central with $\omega^2=e_t$ and acts by $\mp1$ on the two ideals, which are the graded halves and the two $\mathbb{B}$ summands of the complexification; multiplication by $j$ is an isometric symmetry of the fractal for every parameter, exchanging the even and the odd parts.
 
 ## Summary of Notation
 
@@ -114,11 +114,11 @@ The split-biquaternion algebra is the Clifford algebra $\mathrm{Cl}(0,3)$, grade
 | $\tilde q_1,\ \tilde q_1'$ | its two quaternion halves |
 | $\tilde Q_{1\pm}=\tilde q_1\pm\tilde q_1'$ | the Hadamard components of the parameter |
 | $\tilde Q_\pm=\tilde q\pm\tilde q'$ | the Hadamard transform |
-| $\mathbb{H}\tilde\Pi_{\mathrm{id},1,2}$ | the two chiral halves, of volume eigenvalue $\mp1$ |
+| $\mathbb{H}\tilde\Pi_{\mathrm{id},1,2}$ | the two graded halves, of volume eigenvalue $\mp1$ |
 
 ## Further Reading
 
-- [Complex Split Biquaternions and the Clifford Algebra Cl(3)](complex-split-biquaternions-and-the-clifford-algebra-cl3.html), for the Clifford description of the algebra and the two chiral summands.
+- [Complex Split Biquaternions and the Clifford Algebra Cl(3)](complex-split-biquaternions-and-the-clifford-algebra-cl3.html), for the Clifford description of the algebra and the two graded summands.
 - [Split-Biquaternion Algebra](split-biquaternion-algebra.html) and [Split-Biquaternion Idempotents and Projections](split-biquaternion-idempotents-and-projections.html), for the generators, the idempotents and the volume element.
 - [The Split-Biquaternion Quadratic Family](the-split-biquaternion-quadratic-family.html), for the product decomposition and the Hadamard identification.
 - [The Split-Biquaternion Julia Sets](the-split-biquaternion-julia-sets.html), for the product fractal whose diagonal is described here.

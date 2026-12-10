@@ -267,7 +267,7 @@ $$
 $$
 and the carrier remains $\mathbb{B}$.
 
-**The chirality action.** The operator $A_5=R_{\mathrm{axf},-i \vec e_z}$ commutes with every left multiplication and anticommutes with every $A_\mu$. Its eigenspaces are the two chiral halves of the bimodule; on the left regular module it is a right multiplication, which is the algebraic reason the chirality is not in the left factor.
+**The chirality action.** The operator $A_5=R_{\mathrm{axf},-i \vec e_z}$ commutes with every left multiplication and anticommutes with every $A_\mu$. Its eigenspaces are the two graded halves of the bimodule; on the left regular module it is a right multiplication, which is the algebraic reason the chirality is not in the left factor.
 
 ## The Complex-Linear Dictionary
 

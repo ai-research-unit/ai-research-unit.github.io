@@ -4,7 +4,7 @@
 
 A Peirce basis turns an element of $M_4(\mathbb{C})$ into a $4\times4$ array of coordinates. A **column** of that array is a tuple of $4$ scalars, and this tuple is the **spinor** of the family in the basis. The column is the coordinate form of an element of the left space $M_4P_l\cong\mathbb{C}^{4}$; left multiplication acts on it by the matrix of the element.
 
-The choice of column rather than row is fixed by the action. This article defines the spinor, computes the action of the frame group, gives the projective reading, the Hermitian norm and the chiral split, and states the weight of the chain. It assumes *The Peirce Decomposition of $M_4(\mathbb{C})$* and *The Peirce Basis of $M_4(\mathbb{C})$*.
+The choice of column rather than row is fixed by the action. This article defines the spinor, computes the action of the frame group, gives the projective reading, the Hermitian norm and the graded split, and states the weight of the chain. It assumes *The Peirce Decomposition of $M_4(\mathbb{C})$* and *The Peirce Basis of $M_4(\mathbb{C})$*.
 
 ## The Column
 
@@ -72,7 +72,7 @@ $$
 
 The norm is frame invariant, and the orbit is the set of spinors with the same moduli.
 
-## The Chiral Split
+## The Graded Split
 
 A grading is an algebra automorphism $\Gamma$ with $\Gamma^{2}=1$ that commutes with the family. It preserves each line and acts on $A_{kl}$ by $\varepsilon_k\varepsilon_l$ with $\varepsilon_k=\pm1$, so a column splits into the entries with $\varepsilon_k=+1$ and those with $\varepsilon_k=-1$.
 
@@ -108,7 +108,7 @@ A spinor is not an arbitrary element of $M_4(\mathbb{C})$; it is one column of t
 
 ## Summary
 
-The Peirce coordinates of $X$ are the numbers $X_{kl}$ in $X=\sum X_{kl}E_{kl}$, and a spinor is a column $(X_{1l},\dots,X_{4 l})$ up to scale. The frame group sends $Ξ_{\mathrm{wfn},k}\mapsto t_k^{-1}Ξ_{\mathrm{wfn},k}$, with effective group $(\mathbb{C}^{\times})^{4-1}$; projectively the orbit is fixed by the zero pattern; in the Hermitian frame group the norm is invariant. Under the chain the column is the highest-weight-$\tfrac32$ space, so the number of components is $4=2s+1$. A balanced chiral split exists only for even $n$, and the half-angle is a path-and-lift parameter, not a Peirce object.
+The Peirce coordinates of $X$ are the numbers $X_{kl}$ in $X=\sum X_{kl}E_{kl}$, and a spinor is a column $(X_{1l},\dots,X_{4 l})$ up to scale. The frame group sends $Ξ_{\mathrm{wfn},k}\mapsto t_k^{-1}Ξ_{\mathrm{wfn},k}$, with effective group $(\mathbb{C}^{\times})^{4-1}$; projectively the orbit is fixed by the zero pattern; in the Hermitian frame group the norm is invariant. Under the chain the column is the highest-weight-$\tfrac32$ space, so the number of components is $4=2s+1$. A balanced graded split exists only for even $n$, and the half-angle is a path-and-lift parameter, not a Peirce object.
 
 ## Summary of Notation
 

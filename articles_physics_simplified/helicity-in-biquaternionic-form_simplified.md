@@ -47,7 +47,7 @@ Three things fail to be continuous — the rank drops from two to one, the facto
 
 ### 6. Chirality is not helicity
 
-Chirality is the eigenvalue of $\xi=-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier carrying one chiral half to minus itself and the other to plus itself — a slot, not a central sign. Helicity is the eigenvalue of $\digamma_{\mathrm{hlc}}$, a projection on the momentum, fixed by the little group and dependent on it.
+Chirality is the eigenvalue of $\xi=-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier carrying one eigenspace to minus itself and the other to plus itself — a slot, not a central sign. Helicity is the eigenvalue of $\digamma_{\mathrm{hlc}}$, a projection on the momentum, fixed by the little group and dependent on it.
 
 So they differ in kind: chirality is a fixed side, the same in every frame and for every momentum; helicity needs a momentum to exist. At $m=0$ the two labels agree on a positive-energy state, because the little group is then the $U(1)$ that the chiral basis operator also defines; at $m\neq0$ they part, the mass being the pair that exchanges the two chiral parts, central in coefficient and odd under the basis operator. Helicity is conserved because $\vec J\cdot\vec u_p$ has both factors conserved by free motion, and chirality is not, because the mass term flips it.
 

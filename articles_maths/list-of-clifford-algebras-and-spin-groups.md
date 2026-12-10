@@ -76,14 +76,14 @@ Inside the invertibles of the Clifford algebra sit the Clifford group, the Pin g
 
 ## The Spinor Modules
 
-A Clifford module is a module over the Clifford algebra, and the spinor module is the irreducible one, built explicitly from a maximal isotropic subspace; its parity splitting is the chirality that defines the Weyl spinors.
+A Clifford module is a module over the Clifford algebra, and the spinor module is the irreducible one, built explicitly from a maximal isotropic subspace; its parity splitting is the grading that defines the half-spinors.
 
 | Object or property | The statement | Introduced in |
 |---|---|---|
 | a Clifford module | a left module over $\mathrm{Cl}(V,\mathfrak{Q})$, with the $\mathbb{Z}/2$-grading it inherits | *Spin Representations and Clifford Modules with Inner Conjugation* |
 | the spinor module from a maximal isotropic subspace | $\Delta = \Lambda^\bullet W$ for $V = W \oplus W'$; the Clifford action $c(w + w') = \varepsilon(w) + \iota(w')$ | *Spin Representations and Clifford Modules with Inner Conjugation* |
 | the dimension of $\Delta$ | $2^m$ over $\mathbb{C}$ for $n = 2m$ or $2m+1$; the module is $D^k$ in the real cases | *Spin Representations and Clifford Modules with Inner Conjugation*; *Bott Periodicity and the Classification* |
-| chirality and the half-spin representations | in even dimension $\Delta = \Delta_+ \oplus \Delta_-$ by the volume element; the half-spin representations $\rho_\pm$ | *Spin Representations and Clifford Modules with Inner Conjugation* |
+| the grading and the half-spin representations | in even dimension $\Delta = \Delta_+ \oplus \Delta_-$ by the volume element; the half-spin representations $\rho_\pm$ | *Spin Representations and Clifford Modules with Inner Conjugation* |
 | the infinitesimal spin representation | $d\rho(v \wedge w) = \tfrac14[c(v),c(w)]$ on $\mathrm{SO}(V,\mathfrak{Q}) \cong \Lambda^2V$ | *Spin Representations and Clifford Modules with Inner Conjugation* |
 | the real, complex and quaternionic spinors | the reality structures by $d \bmod 8$; Majorana, Weyl and Majorana–Weyl spinors | *Real Spinors and Reality Conditions with Inner Conjugation* |
 | the biquaternion spinor module | the spinor module of the biquaternion algebra $\mathbb{B} \cong M_2(\mathbb{C})$; its defining module is of complex type | *The Category of Modules in the Biquaternion Algebra*; *Biquaternion Versors and the Orthogonal Group* |
@@ -114,7 +114,7 @@ Objects that a reader may expect in a list of Clifford algebras and spin groups,
 
 ## Summary
 
-This article has listed the Clifford algebras and spin groups of the corpus: the algebra $\mathrm{Cl}(V,\mathfrak{Q})$ with its universal property, parity grading, grade involution, the two anti-involutions and the graded tensor product, the volume element and the bivectors that form $\mathrm{SO}(V,\mathfrak{Q})$; the classification by complex period two and real period eight, with the rank-eight algebra $M_{16}(F)$ and the eightfold table of real, complex and quaternionic spinors; the Clifford, Pin and Spin groups with the signed inner conjugation action, the double covers of the orthogonal groups and the low-dimensional identifications $\mathrm{Spin}(3) \cong Sp(1)$, $\mathrm{Spin}(4) \cong Sp(1) \times Sp(1)$, $\mathrm{Spin}(5) \cong Sp(2)$, $\mathrm{Spin}(6) \cong SU(4)$; and the spinor modules with their chirality splitting and reality conditions. Beside the examples stand the non-examples: the split algebra $F\times F$ with its zero divisors, the degenerate case with its nilpotent radical, the disconnected Pin group, the spin representation that belongs to $\mathrm{Spin}$ and not to $SO$, and the odd-dimensional algebra with two distinct irreducible modules. The list introduces and proves nothing; it is the index of the Clifford layer of the corpus.
+This article has listed the Clifford algebras and spin groups of the corpus: the algebra $\mathrm{Cl}(V,\mathfrak{Q})$ with its universal property, parity grading, grade involution, the two anti-involutions and the graded tensor product, the volume element and the bivectors that form $\mathrm{SO}(V,\mathfrak{Q})$; the classification by complex period two and real period eight, with the rank-eight algebra $M_{16}(F)$ and the eightfold table of real, complex and quaternionic spinors; the Clifford, Pin and Spin groups with the signed inner conjugation action, the double covers of the orthogonal groups and the low-dimensional identifications $\mathrm{Spin}(3) \cong Sp(1)$, $\mathrm{Spin}(4) \cong Sp(1) \times Sp(1)$, $\mathrm{Spin}(5) \cong Sp(2)$, $\mathrm{Spin}(6) \cong SU(4)$; and the spinor modules with their grading splitting and reality conditions. Beside the examples stand the non-examples: the split algebra $F\times F$ with its zero divisors, the degenerate case with its nilpotent radical, the disconnected Pin group, the spin representation that belongs to $\mathrm{Spin}$ and not to $SO$, and the odd-dimensional algebra with two distinct irreducible modules. The list introduces and proves nothing; it is the index of the Clifford layer of the corpus.
 
 ## Summary of Notation
 
@@ -134,7 +134,7 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 | $\Gamma(V,\mathfrak{Q})$, $N(x) = x x^{\natural}$ | the Clifford group and its norm |
 | $\mathrm{Pin}(V,\mathfrak{Q})$, $\mathrm{Spin}(V,\mathfrak{Q})$ | the Pin and Spin groups |
 | $\rho_u$, $\mathrm{Ad}^{\alpha}_x$ | the reflection and the signed inner conjugation action |
-| $\Delta = \Lambda^\bullet W$, $\Delta_\pm$ | the spinor module and its chiral halves |
+| $\Delta = \Lambda^\bullet W$, $\Delta_\pm$ | the spinor module and its graded halves |
 | $c(v)$, $\rho$, $d\rho$ | the Clifford action, the spin representation, its differential |
 | $J$, $J^2 = \pm1$ | the reality structure; real and quaternionic type |
 | $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{H}$, $\mathbb{B}$, $M_k(D)$ | split complex, quaternion, biquaternion algebras; matrix algebras |

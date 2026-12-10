@@ -257,9 +257,9 @@ The same is true of the nilpotents, one level down. A nilpotent is on the cone t
 
 The boundary. Being on the cone is necessary for purity and not sufficient for statehood. Nilpotents and non-Hermitian idempotents are on the cone as well. Purity is the conjunction of three conditions: idempotent, Hermitian, rank one.
 
-### I.3.e — The Two Ideals Are the Two Chiralities
+### I.3.e — The Two Ideals and the Chirality Operator
 
-Read: a minimal left ideal is one chirality, and the pair of them is the algebra.
+Read: a minimal left ideal is an eigenspace of the chirality operator at a chosen axis; the chirality itself is the side on which that operator multiplies, and the pair of ideals is the algebra.
 
 $$
 \mathbb{B}=S_+\oplus S_-,\qquad S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm} .
@@ -267,7 +267,7 @@ $$
 
 Each ideal is closed under left multiplication and irreducible under it. That is what makes it a module: an element acting on it cannot produce a smaller invariant subspace. In the matrix model the two ideals are the two columns, so the module is literally the space of spinors of one handedness.
 
-The two ideals are isomorphic and distinct. A nonzero map of simple modules is an isomorphism, and right multiplication by the companion nilpotent provides one. So the two chiralities carry the same representation and are not the same subspace. This is why a chirality is a position in the algebra and not a label on a spinor.
+The two ideals are isomorphic and distinct. A nonzero map of simple modules is an isomorphism, and right multiplication by the companion nilpotent provides one. So the two ideals carry the same representation and are not the same subspace. This is why a chirality is a position in the algebra and not a label on a spinor.
 
 **The algebra is simple, so there is no two-sided carrier.** Its only two-sided ideals are $0$ and $\mathbb{B}$, and $\mathbb{B}$ is reducible. Hence every carrier of the multiplication is a minimal left ideal, and the algebra is the sum of its carriers and is never one of them.
 

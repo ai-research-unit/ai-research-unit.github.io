@@ -23,7 +23,7 @@ $$
 
 Verified exactly. A state is a projector precisely when its norm vanishes, so the plane consists of pure states and the vanishing norm is not a defect of the carrier but its definition. The spin-zero carrier was null-free because a complex number is not a state; the spin-half carrier is null because a pure state is a projector.
 
-The sixth claim is that the two ideals are the two spinor chiralities. Right multiplication by $-i\vec e_z$ acts as $-1$ on $S_+(\vec e_z)$ and as $+1$ on $S_-(\vec e_z)$, verified to $0$, so the two ideals are the two eigenspaces of the chirality operator when the axis is the frame's third direction. The coefficient conjugation, which sends $i$ to $-i$ and leaves the invertibles alone, is an algebra automorphism and exchanges the two ideals. And because each ideal is null on its own, a field of one chirality has no invariant length: a mass term has to pair the two.
+The sixth claim is that the two ideals are the two eigenspaces of the chirality operator. Right multiplication by $-i\vec e_z$ acts as $-1$ on $S_+(\vec e_z)$ and as $+1$ on $S_-(\vec e_z)$, verified to $0$, so the two ideals are the two eigenspaces of the chirality operator when the axis is the frame's third direction. The coefficient conjugation, which sends $i$ to $-i$ and leaves the invertibles alone, is an algebra automorphism and exchanges the two ideals. And because each ideal is null on its own, a field of one chirality has no invariant length: a mass term has to pair the two.
 
 **The count, stated exactly.** The two summands are isomorphic as left modules: right multiplication by $\vec e_x$ carries $S_+(\vec e_z)$ onto $S_-(\vec e_z)$, since $\tilde\Pi_{\mathrm{id},+}\vec e_x=\vec e_x\tilde\Pi_{\mathrm{id},-}$, and being a right multiplication it commutes with every left multiplier. The two ideals are therefore two copies of one spinor, and what separates them is the right multiplication by the declared axis. The label each carries is the frame's, and the frame-free statement is the isomorphism. §*The Two Values Are Two Copies of One Spinor* of *The Free Dirac Equation in Biquaternionic Form* draws the consequence: a frame-free chirality of the field does not exist in $\mathbb B$, and the handedness that does survive without a frame is which side a multiplier stands on.
 
@@ -78,7 +78,7 @@ The isotropic dimension. Each ideal is a maximal totally isotropic subspace: the
 
 The pairing. $N(X_++X_-)=2B(X_+,X_-)$, and the restriction of $B$ to $S_+\times S_-$ is nondegenerate: the invariant length of a bispinor is the duality pairing of its two halves.
 
-**The two spinor chiralities.** Under the coefficient conjugation the two ideals are exchanged, $\bar\Pi_+=\Pi_-$, and the bar is an automorphism; under right multiplication by $-i\vec e_z$ they are the two eigenspaces, $-1$ and $+1$.
+**The two eigenspaces.** Under the coefficient conjugation the two ideals are exchanged, $\bar\Pi_+=\Pi_-$, and the bar is an automorphism; under right multiplication by $-i\vec e_z$ they are the two eigenspaces, $-1$ and $+1$.
 
 The mixedness. $N\bigl(\tfrac12(e_t+i\vec s_{\Psi})\bigr)=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ and $S^{2}=S-N(S)e_t$: the norm is the failure of a state to be pure, and it vanishes exactly on the idempotents.
 
@@ -362,7 +362,7 @@ The residual table.
 | $B^{2}(Y)=-Q_t(Y)^{2}$ on $S_+$ | $4.6\times10^{-16}$ |
 | $(\vec u_2-i\vec u_3)^{2}=0$ | $0$ |
 
-## The Two Ideals and the Two Chiralities
+## The Two Ideals and the Two Eigenspaces of the Chirality Operator
 
 Two operators, two splits. Two different maps separate the algebra into two halves of complex dimension two, and the entry keeps them apart because physics uses the words for both.
 
@@ -386,7 +386,7 @@ $$
 
 The residuals are $0$ at the axis $\vec e_z$ and $1.1\times10^{-15}$ and $7.1\times10^{-16}$ at two tilted axes, so the identity holds axis by axis and is not an artefact of a frame. The two ideals are exactly the two eigenspaces of $\gamma(\vec u)$, and the splitting by the ideals is exactly the splitting by the chirality.
 
-The relation between the two splits. At the axis $\vec e_z$ the operator $\gamma$ is the one the corpus calls the chirality operator, and its eigenspaces are the two values. So the two ideals *are* the two chiralities at that axis, and at any other axis they are the two chiralities of that axis. What varies is the name and not the object: the axis of the operator is the axis of the ideals, and the value is a frame-dependent label for a member of a family that the algebra already carries. **The coincidence is exact and also tautological.** The operator is the right multiplication that defines the ideals, so its eigenspaces are the ideals by construction and it can return nothing else; what the computation establishes is that the family is one family, not that the label is a chirality of the field. $\gamma$ is the grading operator of the rank-one idempotent $\tilde\Pi_{\mathrm{id},+}$, $\gamma=1-2R_{\tilde\Pi_{\mathrm{id},+}}$, and every complex $\mathbb Z_2$-grading of $\mathbb B$ is of that form, one per point of a two-sphere; *The Free Dirac Equation in Biquaternionic Form* states this as §*The Two Values Are Two Copies of One Spinor*.
+The relation between the two splits. At the axis $\vec e_z$ the operator $\gamma$ is the one the corpus calls the chirality operator, and its eigenspaces are the two values. So the two ideals are the two eigenspaces of the chirality operator at that axis, and at any other axis they are its two eigenspaces there. What varies is the name and not the object: the axis of the operator is the axis of the ideals, and the value is a frame-dependent label for a member of a family that the algebra already carries. **The coincidence is exact and also tautological.** The operator is the right multiplication that defines the ideals, so its eigenspaces are the ideals by construction and it can return nothing else; what the computation establishes is that the family is one family, not that the label is a chirality of the field. $\gamma$ is the grading operator of the rank-one idempotent $\tilde\Pi_{\mathrm{id},+}$, $\gamma=1-2R_{\tilde\Pi_{\mathrm{id},+}}$, and every complex $\mathbb Z_2$-grading of $\mathbb B$ is of that form, one per point of a two-sphere; *The Free Dirac Equation in Biquaternionic Form* states this as §*The Two Values Are Two Copies of One Spinor*.
 
 The projections. The maps $X\mapsto X\tilde\Pi_{\mathrm{id},\pm}$ are projections onto the two ideals. They are idempotent as maps, $\bigl(X\tilde\Pi_{\mathrm{id},\pm}\bigr)\tilde\Pi_{\mathrm{id},\pm}=X\tilde\Pi_{\mathrm{id},\pm}$ to $0$, and they annihilate each other's images, since $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$. The sum of the two projections is the identity map on the algebra. In the physicist's notation these are the chiral projections $Ξ_{\mathrm{wfn}}\mapstoΞ_{\mathrm{wfn}} P_\pm$, and the only difference from the textbook is that the projectors are elements of the algebra and the multiplication is the algebra's own.
 
@@ -483,9 +483,9 @@ The light cone. The degenerate plane of the ideal has a physical name too. Its g
 
 3. The half angle is the fermion sign. The rotor acts as $e^{-i\theta/2}$ and a full turn as $-\mathrm{id}$. Nothing about this is a convention of sign: the factor of two is the map from the group of rotations to the phases on the carrier, and the minus sign at $2\pi$ is its kernel. Every statement about the double cover of the Lorentz group in the corpus is this one line read on a different carrier.
 
-4. The two ideals are the two spinor chiralities. The eigenspaces of $-iR_{\vec u}$ are the two minimal left ideals of the axis, verified to $10^{-15}$ at three axes. A field valued in one ideal is a Weyl field; the projection $Ξ_{\mathrm{wfn}}\mapstoΞ_{\mathrm{wfn}}\tilde\Pi_{\mathrm{id},\pm}$ is the chiral projection; and the fact that the operator is a right multiplication while the action is a left multiplication is why chirality and the action commute.
+4. The two ideals are the two eigenspaces of the chirality operator. The eigenspaces of $-iR_{\vec u}$ are the two minimal left ideals of the axis, verified to $10^{-15}$ at three axes. A field valued in one ideal is a Weyl field; the projection $Ξ_{\mathrm{wfn}}\mapstoΞ_{\mathrm{wfn}}\tilde\Pi_{\mathrm{id},\pm}$ is the chiral projection; and the fact that the operator is a right multiplication while the action is a left multiplication is why chirality and the action commute.
 
-5. Mass is the pairing of the two spinor chiralities. The norm on the bispinor is $2B(X_+,X_-)$ and on a single ideal it is zero. So a mass term has to pair the two, and the archive's Dirac pair, with the mass as the coefficient between the two components, is that pairing written as an equation. A massless field can be one ideal; a massive field cannot.
+5. Mass is the pairing of the two eigenspaces. The norm on the bispinor is $2B(X_+,X_-)$ and on a single ideal it is zero. So a mass term has to pair the two, and the archive's Dirac pair, with the mass as the coefficient between the two components, is that pairing written as an equation. A massless field can be one ideal; a massive field cannot.
 
 6. A mass term ties two charges. A pairing of the two ideals ties their two charges together, which is the archive's selection rule: a bare Dirac mass needs equal charges and a chiral fermion is massless in the unbroken phase. The entry reads the rule as the shape of the pairing and not as a separate postulate.
 
@@ -527,7 +527,7 @@ The norm vanishes on the plane and on each ideal; on the state slice it is $\tfr
 
 Inside one ideal every element is null, $\operatorname{spec}(Y)=\{0,2Q_t(Y)\}$, and the degenerate elements are the square-zero ones: they form the real plane $\mathbb{C}(\vec u_2-i\vec u_3)$, the exceptional locus of the closure and the spinor of a null direction.
 
-The two ideals are the two spinor chiralities: they are the eigenspaces of $-iR_{\vec u}$, and the coefficient conjugation exchanges them and is an automorphism. On the bispinor space the norm becomes the pairing, $N(X_++X_-)=2B(X_+,X_-)$, nondegenerate: the invariant length of a spinor of one chirality is zero, and the mass is the pairing of the two. The carrier is one pure state and its amplitude; the family over all axes is the Bloch sphere; the Peirce pair is a complete exclusive two-outcome analyser; and the weight $\tfrac12(1\pm\vec u\cdot\vec s_{\Psi})$ is the pairing of the state with the analyser's own basis.
+The two ideals are the two eigenspaces of the chirality operator: they are the eigenspaces of $-iR_{\vec u}$, and the coefficient conjugation exchanges them and is an automorphism. On the bispinor space the norm becomes the pairing, $N(X_++X_-)=2B(X_+,X_-)$, nondegenerate: the invariant length of a spinor of one chirality is zero, and the mass is the pairing of the two. The carrier is one pure state and its amplitude; the family over all axes is the Bloch sphere; the Peirce pair is a complete exclusive two-outcome analyser; and the weight $\tfrac12(1\pm\vec u\cdot\vec s_{\Psi})$ is the pairing of the state with the analyser's own basis.
 
 ## Summary of Notation
 

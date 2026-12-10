@@ -32,11 +32,11 @@ The modules over the algebra are [The Category of Modules over the Quaternion Al
 
 ## The Chirality Projector Is Invertible
 
-**Proposition (the projector of the complexified block is, over $\mathbb{R}$, an automorphism).** Let $\tilde u$ be a unit vector and $\tilde e_+=\tfrac12(e_t+\vec u)$ the chirality projector of the biquaternion block. Over $\mathbb{R}$ the element $\tilde e_+$ is invertible, of norm $\tfrac12$, and the left multiplication $L_{\tilde e_+}$ is an isomorphism of $\mathbb{H}$.
+**Proposition (the projector of the complexified block is, over $\mathbb{R}$, an automorphism).** Let $\tilde u$ be a unit vector and $\tilde e_+=\tfrac12(e_t+\vec u)$ the grading projector of the biquaternion block. Over $\mathbb{R}$ the element $\tilde e_+$ is invertible, of norm $\tfrac12$, and the left multiplication $L_{\tilde e_+}$ is an isomorphism of $\mathbb{H}$.
 
 *Proof.* $N(\tilde e_+)=\tfrac14(1+1)=\tfrac12\neq0$, so $\tilde e_+$ is invertible and its left multiplication is invertible with inverse $L_{\tilde e_+^{-1}}$. So the map that cuts a chirality in the complexified block is, over $\mathbb{R}$, an automorphism of the module, with no kernel and no cokernel. Verified numerically: the inverse is $1-\vec u$, of norm two.
 
-**Remark (what the failure means).** The chirality projector fails over $\mathbb{R}$ for the same reason the idempotent fails: an idempotent is a projector, and an invertible element is a projector only when it is the identity. **The two notions coincide only after complexification, where $\tfrac12(1+\vec u)$ satisfies $\tilde e_+^2=\tilde e_+$ because $\vec u^2=-e_t$ is combined with the complex scalar; over $\mathbb{R}$ the same formula is invertible.**
+**Remark (what the failure means).** The grading projector fails over $\mathbb{R}$ for the same reason the idempotent fails: an idempotent is a projector, and an invertible element is a projector only when it is the identity. **The two notions coincide only after complexification, where $\tfrac12(1+\vec u)$ satisfies $\tilde e_+^2=\tilde e_+$ because $\vec u^2=-e_t$ is combined with the complex scalar; over $\mathbb{R}$ the same formula is invertible.**
 
 ## The Carrier the Matrix Model Lends
 
@@ -86,7 +86,7 @@ which satisfies $j^2=-\mathrm{id}$ and commutes with the action of $\mathbb{H}$:
 
 *Proof.* In the model with $\vec u=\vec e_z$ the two carriers are the two coordinate lines of $\mathbb{C}^2$, and $j$ acts on the first basis vector by $j(e_1)=Je_1=e_2$, so it exchanges them; for a general root the pair is the image of the standard pair under a conjugation by a versor, which commutes with $j$, so the exchange is preserved. A subspace stable under both $\mathbb{H}$ and $j$ is a quaternionic subspace, and a complex line is not one, so no single carrier descends. Verified on the standard pair and on the pair of a rotated root.
 
-**Remark (the verdict of the descent).** Two carriers over $\mathbb{C}$, none over $\mathbb{R}$, and the sum in place of the pair. **The descent from the biquaternion block to the quaternion algebra merges the two spinor spaces into one quaternionic line, and the merging is exactly the identification of the two chiralities.**
+**Remark (the verdict of the descent).** Two carriers over $\mathbb{C}$, none over $\mathbb{R}$, and the sum in place of the pair. **The descent from the biquaternion block to the quaternion algebra merges the two spinor spaces into one quaternionic line, and the merging is exactly the identification of the two graded halves.**
 
 ## The Carrier of the Clifford Algebra
 
@@ -102,7 +102,7 @@ which satisfies $j^2=-\mathrm{id}$ and commutes with the action of $\mathbb{H}$:
 
 ## The Weyl Reading
 
-**Remark (the reading).** A Weyl spinor is an element of one of the two carriers, that is a spinor of definite chirality; the chirality projectors are the two idempotents $\tilde e_\pm$. Over $\mathbb{R}$ the projectors are invertible, so the left multiplications that should cut the two chiralities are automorphisms of the module: they do not cut anything, and the two "chiralities" of the algebra are the same module seen twice. **There is no Weyl spinor of the quaternion algebra, and the reason is that the chirality projector is invertible in the algebra.**
+**Remark (the reading).** A Weyl spinor is an element of one of the two carriers, that is a spinor of definite chirality; the grading projectors are the two idempotents $\tilde e_\pm$. Over $\mathbb{R}$ the projectors are invertible, so the left multiplications that should cut the two graded halves are automorphisms of the module: they do not cut anything, and the two "chiralities" of the algebra are the same module seen twice. **There is no Weyl spinor of the quaternion algebra, and the reason is that the grading projector is invertible in the algebra.**
 
 ## The Majorana Reading
 
@@ -122,20 +122,20 @@ A carrier is a minimal left ideal, hence a simple submodule of the regular modul
 
 $\mathbb{H}$ has none: its only left ideals are $0$ and the algebra, the regular module is simple, and the only carrier is the algebra itself, which has no proper part.
 
-The chirality projector $\tfrac12(e_t+\vec u)$ of the complexified block is invertible over $\mathbb{R}$, of norm $\tfrac12$, so it is an automorphism of the module and cuts nothing.
+The grading projector $\tfrac12(e_t+\vec u)$ of the complexified block is invertible over $\mathbb{R}$, of norm $\tfrac12$, so it is an automorphism of the module and cuts nothing.
 
 The matrix model lends the algebra the carrier $\mathbb{C}^2$, a minimal left ideal of $M_2(\mathbb{C})$ and a simple module of real dimension four, which is the regular module; the spinor is a column and the quaternionic structure $j(Ξ_{\mathrm{wfn}})=J\barΞ_{\mathrm{wfn}}$ satisfies $j^2=-1$ and commutes with the action up to the conjugation.
 
 The two carriers $S_\pm(\vec u)$ of the biquaternion block are the two coordinate lines; the quaternionic structure exchanges them, no single one descends, and their sum is the quaternionic line that survives.
 
-The Weyl reading fails because the chirality projector is invertible, and the Majorana reading fails because the anti-linear structure of the module is symplectic; the quaternionic column is the analogue of a conjugate pair of Weyl spinors.
+The Weyl reading fails because the grading projector is invertible, and the Majorana reading fails because the anti-linear structure of the module is symplectic; the quaternionic column is the analogue of a conjugate pair of Weyl spinors.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $S$ | a left ideal, and a carrier when minimal |
-| $\tilde e_\pm=\tfrac12(e_t\pm\vec u)$ | the chirality projectors of the complexified block |
+| $\tilde e_\pm=\tfrac12(e_t\pm\vec u)$ | the grading projectors of the complexified block |
 | $S_\pm(\vec u)$ | the two carriers $B\tilde e_\pm$ |
 | $\mathbb{C}^2$ | the column carrier of the matrix model |
 | $j(Ξ_{\mathrm{wfn}})=J\barΞ_{\mathrm{wfn}}$ | the quaternionic structure, $j^2=-1$ |

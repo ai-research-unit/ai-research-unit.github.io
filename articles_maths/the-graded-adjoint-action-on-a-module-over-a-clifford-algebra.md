@@ -13,7 +13,7 @@ the Koszul sign $(-1)^{\lvert x\rvert\lvert f\rvert}$ being forced by the module
 
 ## Graded Clifford Modules and the Graded Dual
 
-**Definition.** A **graded Clifford module** is a module $M$ over $A=\mathrm{Cl}(V,\mathfrak{Q})$ with a decomposition $M=M^0\oplus M^1$ such that $A^iM^j\subseteq M^{i+j}$; an element of $M^i$ is homogeneous of degree $i$, written $\lvert m\rvert=i$. The **chirality grading** of the spinor module in even dimension, $S=S^+\oplus S^-$, is the fundamental example.
+**Definition.** A **graded Clifford module** is a module $M$ over $A=\mathrm{Cl}(V,\mathfrak{Q})$ with a decomposition $M=M^0\oplus M^1$ such that $A^iM^j\subseteq M^{i+j}$; an element of $M^i$ is homogeneous of degree $i$, written $\lvert m\rvert=i$. The **grading** of the spinor module in even dimension, $S=S^+\oplus S^-$, is the fundamental example.
 
 **Definition.** The **graded dual** $M^{\vee}$ is the graded vector space with $(M^{\vee})^i=(M^i)^{*}$ for each $i$; a functional in $(M^i)^{*}$ has degree $i$.
 
@@ -127,5 +127,5 @@ which is a graded action precisely because of the Koszul sign $(-1)^{\lvert x\rv
 
 - Claude Chevalley, *The Algebraic Theory of Spinors and Clifford Algebras*, Collected Works vol. 2 (Springer, 1997), for the graded structure of the Clifford algebra and the contragredient modules.
 - Nicolas Bourbaki, *Algebra I*, Chapters 1–3 (Springer, 1989), for the sign rule of the graded transpose and the graded modules.
-- H. Blaine Lawson and Marie-Louise Michelsohn, *Spin Geometry* (Princeton University Press, 1989), for the chirality grading of the spinor module and the dual spinor module.
+- H. Blaine Lawson and Marie-Louise Michelsohn, *Spin Geometry* (Princeton University Press, 1989), for the grading of the spinor module and the dual spinor module.
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups*, Cambridge Studies in Advanced Mathematics 50 (Cambridge University Press, 1995), for the invariant forms and the identification of a module with its dual.

@@ -22,7 +22,7 @@ identifies the two coordinates of the two-sided basis that carry them, states th
 $$
 \det\mathsf{M}_4(b)=N(b)\overline{N(b)}=\lvert N(b)\rvert^2 ,
 $$
-which is the same real-linearity seen in a value rather than in a split of the trace. The five frame operators $iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}$ and the pseudoscalar basis operator $-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$, and the $\mathsf{M}_4$ map, are those of *The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$* and *Matrix Representations Conventions*; the two-sided basis is *The Two-Sided Operators Method to Build $M_4(\mathbb{C})$*; the chirality is *The Two Chiralities of $M_4(\mathbb{C})$*.
+which is the same real-linearity seen in a value rather than in a split of the trace. The five frame operators $iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}$ and the pseudoscalar basis operator $-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$, and the $\mathsf{M}_4$ map, are those of *The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$* and *Matrix Representations Conventions*; the two-sided basis is *The Two-Sided Operators Method to Build $M_4(\mathbb{C})$*; the chirality is *The Grading Involution of $M_4(\mathbb{C})$*.
 
 ## The Real-Linear Embedding
 
@@ -239,7 +239,7 @@ the squared modulus of the quaternionic norm, where the complex-linear regular m
 | $\mathbb{B}$ | the biquaternion algebra |
 | $\mathsf{M}_4$ | the real-linear Clifford embedding $\mathbb{B}\to\mathrm{Cl}^{+}(1,3)$ |
 | $L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$ | the two-sided basis operators $L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$; $L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}=I$ and $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$ the pseudoscalar basis operator |
-| $P_\pm$ | the chiral projectors $\tfrac12(I\mp iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})$ |
+| $P_\pm$ | the grading projectors $\tfrac12(I\mp iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})$ |
 | $\operatorname{Tr}_{\Delta}$ | the vector trace $\operatorname{tr}\mathsf{M}_4(\cdot)$ |
 | $\operatorname{Tr}_{\Delta,5}$ | the axial trace $\operatorname{tr}((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(\cdot))$ |
 | $\operatorname{Tr}_{\mathrm{reg}}$ | the regular trace $4b_0$ |
@@ -255,7 +255,7 @@ the squared modulus of the quaternionic norm, where the complex-linear regular m
 - [The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$](the-gamma-frame-and-the-complexified-dirac-algebra-of-m4c.html), for the five frame operators and the Clifford basis.
 - [The Two-Sided Operators Method to Build $M_4(\mathbb{C})$](the-two-sided-operators-method-to-build-m4c.html), for the sixteen $L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$ and their product table.
 - [The $\mathbb{Z}$-Grading and the Odd Slot of $M_4(\mathbb{C})$](the-z-grading-and-the-odd-slot-of-m4c.html), for the table $L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}=I$, the pseudoscalar basis operator $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$ and the grades of the other fourteen.
-- [The Two Chiralities of $M_4(\mathbb{C})$](the-two-chiralities-of-m4c.html), for the projectors $P_\pm$ and the chiral blocks.
+- [The Grading Involution of $M_4(\mathbb{C})$](the-grading-involution-of-m4c.html), for the projectors $P_\pm$ and the chiral blocks.
 - [The Involution and the Hermitian Structure of $M_4(\mathbb{C})$](the-involution-and-the-hermitian-structure-of-m4c.html), for the trace form and the Hermitian structure.
 - [Conventions of the Matrix Models](../articles_physics/matrix-representations-conventions.html), for the real-linear embedding and the explicit matrices, §*The Clifford Structure and the Frame*.
 - [The Star and the Conjugate-Linear Operators of $M_4(\mathbb{C})$](the-star-and-the-conjugate-linear-operators-of-m4c.html), for the bar, the star and the two Clifford dictionaries.

@@ -133,7 +133,7 @@ P_{+}\Xi_{\mathrm{sp}}=\begin{pmatrix}0\\ \upsilon_{\mathrm{spr}}\end{pmatrix},
 P_{-}\Xi_{\mathrm{sp}}=\begin{pmatrix}\xi\\ 0\end{pmatrix}
 $$
 
-in the convention above. The projectors are the chirality projectors, and their eigenvalues $\pm1$ are the chirality.
+in the convention above. The projectors are the eigenspace projectors of the chirality operator; $\pm1$ are its two eigenvalues, and the chirality is the side on which it multiplies.
 
 ### Chirality and Helicity
 

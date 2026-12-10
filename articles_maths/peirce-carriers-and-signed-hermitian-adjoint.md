@@ -53,7 +53,7 @@ and left multiplication by an even element preserves the two summands while left
 
 *Proof.* Immediate from the splitting and the parity of the left multiplication.
 
-**Remark (the Hermitian pairing of the halves).** The Hermitian form of the ideal pairs only elements of the same parity, so $I^0$ and $I^1$ are orthogonal for it; the two summands are orthogonal chiral halves, and the Hermitian form restricts to each of them. This is the ideal-theoretic form of the orthogonality of the chiral summands of a Hermitian Clifford module, recorded in *The Blade Form and the Hermitian Structure with Hermitian Adjoint*.
+**Remark (the Hermitian pairing of the halves).** The Hermitian form of the ideal pairs only elements of the same parity, so $I^0$ and $I^1$ are orthogonal for it; the two summands are orthogonal graded halves, and the Hermitian form restricts to each of them. This is the ideal-theoretic form of the orthogonality of the graded summands of a Hermitian Clifford module, recorded in *The Blade Form and the Hermitian Structure with Hermitian Adjoint*.
 
 ## The Signed Hermitian Pair of Operators on the Ideal
 
@@ -116,18 +116,18 @@ The volume element $\omega=e_1e_2e_3$ of the odd-dimensional algebra is odd, cen
 
 ### The Biquaternion Ideal
 
-For $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ the same construction gives an ideal whose elements are the biquaternion spinors, with the two summands playing the role of the two chiralities and the odd elements of the pin group exchanging them. In the physics corpus the two-sided operator is written $\tilde Q\,x\,\tilde{Q}^{*}$, which is the Hermitian pair of this article read in the biquaternion algebra, and it is an isometry on the slice, the Lorentz group there; the compatibility of the ideal with the Lorentz action is the subject of the applications layer and nothing of it is used here.
+For $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ the same construction gives an ideal whose elements are the biquaternion spinors, with the two summands playing the role of the two graded halves and the odd elements of the pin group exchanging them. In the physics corpus the two-sided operator is written $\tilde Q\,x\,\tilde{Q}^{*}$, which is the Hermitian pair of this article read in the biquaternion algebra, and it is an isometry on the slice, the Lorentz group there; the compatibility of the ideal with the Lorentz action is the subject of the applications layer and nothing of it is used here.
 
 ## Summary
 
-A **Peirce carrier** $I=\mathrm{Cl}(V,\mathfrak{Q})\pi$ is a left ideal and hence a Clifford module on which left multiplication by every element of the algebra is defined; when $\pi$ is primitive it is a minimal left ideal. The whole **pin group** acts on it by left multiplication, spinors are the elements of $I$, and on a simple algebra the action is faithful, with kernel $\mathrm{Pin}\cap(\{1\}\times A')$ over a product. The ideal is not homogeneous: it splits as $I=I^0\oplus I^1$ with $I^i=\mathrm{Cl}^i\pi$, the even elements preserve the two summands and the odd elements interchange them, and the Hermitian form of the ideal pairs only equal parities, so the two chiral halves are Hermitian-orthogonal. The signed Hermitian pair is realised on the carrier by conjugating the Clifford multiplication with two left multiplications,
+A **Peirce carrier** $I=\mathrm{Cl}(V,\mathfrak{Q})\pi$ is a left ideal and hence a Clifford module on which left multiplication by every element of the algebra is defined; when $\pi$ is primitive it is a minimal left ideal. The whole **pin group** acts on it by left multiplication, spinors are the elements of $I$, and on a simple algebra the action is faithful, with kernel $\mathrm{Pin}\cap(\{1\}\times A')$ over a product. The ideal is not homogeneous: it splits as $I=I^0\oplus I^1$ with $I^i=\mathrm{Cl}^i\pi$, the even elements preserve the two summands and the odd elements interchange them, and the Hermitian form of the ideal pairs only equal parities, so the two graded halves are Hermitian-orthogonal. The signed Hermitian pair is realised on the carrier by conjugating the Clifford multiplication with two left multiplications,
 
 $$
 \mathrm{Sd}^{\alpha}_x(v)Ξ_{\mathrm{wfn}}=\rho(\alpha(x))\,\rho(v)\,\rho(x)^{*}Ξ_{\mathrm{wfn}}
 =\rho(\alpha(x))\,\rho(v)\,\rho(x^{\dagger})Ξ_{\mathrm{wfn}} ,
 $$
 
-the left factor being the **signed left multiplication** $\Lambda^{\alpha}_x$ and the right factor being the **adjoint** of the left multiplication of $x$, the Hermitian specificity of the picture; on the unitary slice the adjoint is the inverse and the formula coincides with the inverse formulation, off the slice the defect $\rho(xx^{\dagger})$ measures the failure of the conjugation to be by a unitary. For a slice-normalised vector $u$ the two-sided operator on the ideal is the reflection, $\mathrm{Sd}^{\alpha}_u(v)Ξ_{\mathrm{wfn}}=\rho_u(v)Ξ_{\mathrm{wfn}}$, while the unsigned two-sided operator is its negative; the central volume element of an odd-dimensional algebra acts on the ideal by exchanging the two chiral summands, and the signed Hermitian pair by it acts as $-\mathrm{id}$ where the unsigned one is invisible.
+the left factor being the **signed left multiplication** $\Lambda^{\alpha}_x$ and the right factor being the **adjoint** of the left multiplication of $x$, the Hermitian specificity of the picture; on the unitary slice the adjoint is the inverse and the formula coincides with the inverse formulation, off the slice the defect $\rho(xx^{\dagger})$ measures the failure of the conjugation to be by a unitary. For a slice-normalised vector $u$ the two-sided operator on the ideal is the reflection, $\mathrm{Sd}^{\alpha}_u(v)Ξ_{\mathrm{wfn}}=\rho_u(v)Ξ_{\mathrm{wfn}}$, while the unsigned two-sided operator is its negative; the central volume element of an odd-dimensional algebra acts on the ideal by exchanging the two graded summands, and the signed Hermitian pair by it acts as $-\mathrm{id}$ where the unsigned one is invisible.
 
 ## Summary of Notation
 
@@ -136,7 +136,7 @@ the left factor being the **signed left multiplication** $\Lambda^{\alpha}_x$ an
 | $I=\mathrm{Cl}(V,\mathfrak{Q})\pi$ | Peirce carrier (minimal left ideal here), the spinor module |
 | $\mathrm{Pin}$ acts by $\rho(x)Ξ_{\mathrm{wfn}}=xΞ_{\mathrm{wfn}}$ | Pin action, one-sided, defined for all of $\mathrm{Pin}$ |
 | $I=I^0\oplus I^1$, $I^i=\mathrm{Cl}^i\pi$ | Parity splitting; odd elements exchange the summands |
-| $\langle I^0,I^1\rangle=0$ | Hermitian orthogonality of the chiral halves |
+| $\langle I^0,I^1\rangle=0$ | Hermitian orthogonality of the graded halves |
 | $\mathrm{Sd}^{\alpha}_x(v)Ξ_{\mathrm{wfn}}=\rho(\alpha(x))\rho(v)\rho(x)^{*}Ξ_{\mathrm{wfn}}$ | Signed Hermitian pair on the ideal |
 | $\rho(x)^{*}=\rho(x^{\dagger})=\rho(x)^{-1}$ on $U$ | Adjoint is the inverse on the slice |
 | $\rho(xx^{\dagger})$, the defect | Failure of the conjugation to be unitary off the slice |

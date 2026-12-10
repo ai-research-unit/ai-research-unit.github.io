@@ -4,9 +4,9 @@
 
 **One element of order four with simple spectrum produces the four idempotents of the frame.** The element is a matrix $H\in M_4(\mathbb{C})$ with $H^4=I$ and four distinct eigenvalues; the idempotents are the Lagrange projectors of its spectrum. They are polynomials in $H$, they are orthogonal and complete, and no second element is needed to produce them. This is the root-first construction of the category $M_4(\mathbb{C})$.
 
-The article states the spectral resolution $H=\sum_k\omega_kP_k$, proves the interpolation formula, gives the four explicit polynomials, reads the $\mathbb{Z}/4$ grading that conjugation by $H$ defines, identifies the chirality involution $\Gamma=H^2$, and counts the root set. It specializes the general construction of *Roots of Unity and the Lagrange Idempotents of $M_n(\mathbb{C})$* to $n=4$.
+The article states the spectral resolution $H=\sum_k\omega_kP_k$, proves the interpolation formula, gives the four explicit polynomials, reads the $\mathbb{Z}/4$ grading that conjugation by $H$ defines, identifies the grading involution $\Gamma=H^2$, and counts the root set. It specializes the general construction of *Roots of Unity and the Lagrange Idempotents of $M_n(\mathbb{C})$* to $n=4$.
 
-The Peirce decomposition that the idempotents produce is *The Peirce Decomposition of $M_4(\mathbb{C})$*; the vectors inside the resulting lines and the frame group that acts on them are *The Frame, the Simple Nilpotents and the Frame Group of $M_4(\mathbb{C})$*; the two chiralities are *The Two Chiralities of $M_4(\mathbb{C})$*; the orbit of the root and the flag variety are *The Adjoint Action, the Orbits and the Flag Variety of $M_4(\mathbb{C})$*. The algebra itself is *The Matrix Algebra $M_4(\mathbb{C})$*. No form, no norm and no topology are used.
+The Peirce decomposition that the idempotents produce is *The Peirce Decomposition of $M_4(\mathbb{C})$*; the vectors inside the resulting lines and the frame group that acts on them are *The Frame, the Simple Nilpotents and the Frame Group of $M_4(\mathbb{C})$*; the two graded halves are *The Grading Involution of $M_4(\mathbb{C})$*; the orbit of the root and the flag variety are *The Adjoint Action, the Orbits and the Flag Variety of $M_4(\mathbb{C})$*. The algebra itself is *The Matrix Algebra $M_4(\mathbb{C})$*. No form, no norm and no topology are used.
 
 ## The Fourth Roots of Unity
 
@@ -41,7 +41,7 @@ $$
 | $\omega_3$ | $-1$ | $-1$ | $0$ | $1$ | $-1$ |
 | $\omega_4$ | $-i$ | $0$ | $-1$ | $-1$ | $i$ |
 
-The squaring map $\omega\mapsto\omega^2$ sends the four roots onto $\{1,-1\}$, each value twice: $\omega_1^2=\omega_3^2=1$ and $\omega_2^2=\omega_4^2=-1$. This is the quotient $\mathbb{Z}/4\to\mathbb{Z}/2$ that becomes the chirality in §*The Chirality Involution*. The conjugation $\omega\mapsto\bar\omega$ is the inversion $\omega\mapsto\omega^{-1}$; it fixes $\omega_1=1$ and $\omega_3=-1$ and exchanges $\omega_2\leftrightarrow\omega_4$.
+The squaring map $\omega\mapsto\omega^2$ sends the four roots onto $\{1,-1\}$, each value twice: $\omega_1^2=\omega_3^2=1$ and $\omega_2^2=\omega_4^2=-1$. This is the quotient $\mathbb{Z}/4\to\mathbb{Z}/2$ that becomes the grading in §*The Grading Involution*. The conjugation $\omega\mapsto\bar\omega$ is the inversion $\omega\mapsto\omega^{-1}$; it fixes $\omega_1=1$ and $\omega_3=-1$ and exchanges $\omega_2\leftrightarrow\omega_4$.
 
 ## The Root
 
@@ -199,7 +199,7 @@ $$
 \operatorname{diag}(1,i,-1,-i)=1\,E_{11}+i\,E_{22}-1\,E_{33}-i\,E_{44}.
 $$
 
-The chirality involution is
+The grading involution is
 
 $$
 \Gamma_0=H_0^2=\operatorname{diag}(1,-1,1,-1)=E_{11}-E_{22}+E_{33}-E_{44}.
@@ -361,7 +361,7 @@ $$
 |---|---|---|---|
 | $0$ | $(1,1),(2,2),(3,3),(4,4)$ | $4$ | the centraliser $\mathbb{C}[H]$ |
 | $1$ | $(2,1),(3,2),(4,3),(1,4)$ | $4$ | the cyclic lower block |
-| $2$ | $(3,1),(4,2),(1,3),(2,4)$ | $4$ | the chiral off-diagonal block |
+| $2$ | $(3,1),(4,2),(1,3),(2,4)$ | $4$ | the graded off-diagonal block |
 | $3$ | $(4,1),(1,2),(2,3),(3,4)$ | $4$ | the cyclic upper block |
 
 Each row has four pairs, so each graded piece is four-dimensional. The even part
@@ -382,9 +382,9 @@ is the $-1$ eigenspace of $\operatorname{Ad}_\Gamma$. The even part is the centr
 
 **Proof.** A matrix commuting with $H$ preserves each eigenspace of $H$, because the eigenvalues are distinct; such a matrix is diagonal in the frame, so it is a combination of the $P_k$, hence lies in $\mathbb{C}[H]$. Conversely every polynomial in $H$ commutes with $H$. The dimension is four.
 
-## The Chirality Involution
+## The Grading Involution
 
-**Definition.** The **chirality involution** of the root is
+**Definition.** The **grading involution** of the root is
 
 $$
 \Gamma=H^2 .
@@ -410,9 +410,9 @@ $$
 \mathbb{C}^2_-=\operatorname{im}P_-,\qquad P_-=\frac12(I-\Gamma)=P_2+P_4,
 $$
 
-are the **two chiralities** of the root. Each is a plane. The involution $\Gamma$ is the $\mathbb{Z}/2$ quotient of the $\mathbb{Z}/4$ grading: on $\mathcal{M}^{(r)}$ it acts by $(-1)^r$ under $\operatorname{Ad}_\Gamma$. The two chiralities, the block decomposition and the mass block are *The Two Chiralities of $M_4(\mathbb{C})$* and *The Rank-Two Split of $M_4(\mathbb{C})$*.
+are the **two graded halves** of the root. Each is a plane. The involution $\Gamma$ is the $\mathbb{Z}/2$ quotient of the $\mathbb{Z}/4$ grading: on $\mathcal{M}^{(r)}$ it acts by $(-1)^r$ under $\operatorname{Ad}_\Gamma$. The two graded halves, the block decomposition and the mass block are *The Grading Involution of $M_4(\mathbb{C})$* and *The Rank-Two Split of $M_4(\mathbb{C})$*.
 
-**The root and the chirality.** The map $H\mapsto\Gamma=H^2$ forgets the choice of which line in each chirality carries $+1$ rather than $-1$, or $i$ rather than $-i$: on $\mathbb{C}^2_+$ the root restricts with eigenvalues $+1,-1$ on the two lines, and on $\mathbb{C}^2_-$ with eigenvalues $i,-i$. The fibre of the map is the space of ordered decompositions of the two planes into their spectral lines, of complex dimension four (real dimension eight); the four eigenvalue assignments are the discrete labels attached to the two lines in each plane, and they do not add to the dimension. The image is the conjugacy class of involutions with spectrum $(1,1,-1,-1)$, of complex dimension $8$; the fibre has dimension $4$; the root set has dimension $12$, as §*The Root Set* confirms.
+**The root and the grading.** The map $H\mapsto\Gamma=H^2$ forgets the choice of which line in each graded half carries $+1$ rather than $-1$, or $i$ rather than $-i$: on $\mathbb{C}^2_+$ the root restricts with eigenvalues $+1,-1$ on the two lines, and on $\mathbb{C}^2_-$ with eigenvalues $i,-i$. The fibre of the map is the space of ordered decompositions of the two planes into their spectral lines, of complex dimension four (real dimension eight); the four eigenvalue assignments are the discrete labels attached to the two lines in each plane, and they do not add to the dimension. The image is the conjugacy class of involutions with spectrum $(1,1,-1,-1)$, of complex dimension $8$; the fibre has dimension $4$; the root set has dimension $12$, as §*The Root Set* confirms.
 
 ## The Root of $+1$ as the Order-Two Case
 
@@ -488,7 +488,7 @@ $$
 P_k=\frac14\sum_{m=0}^{3}\omega_k^{-m}H^m .
 $$
 
-Conjugation by $H$ grades the algebra by $\mathbb{Z}/4$, with four graded pieces of dimension four; the even part is the centraliser of $\Gamma=H^2$, of dimension eight, and the odd part is the mass block. The involution $\Gamma=H^2$ is the chirality, with the $2+2$ split of the carrier. The root set is $PGL_4/T$, of complex dimension $12$; the frame group contributes three, and the frame modulo scale has dimension $15$. At $n=2$ the construction is the biquaternion root of $+1$, and the old second root is a point of the frame group, not a second primitive.
+Conjugation by $H$ grades the algebra by $\mathbb{Z}/4$, with four graded pieces of dimension four; the even part is the centraliser of $\Gamma=H^2$, of dimension eight, and the odd part is the mass block. The involution $\Gamma=H^2$ is the grading involution, with the $2+2$ split of the carrier. The root set is $PGL_4/T$, of complex dimension $12$; the frame group contributes three, and the frame modulo scale has dimension $15$. At $n=2$ the construction is the biquaternion root of $+1$, and the old second root is a point of the frame group, not a second primitive.
 
 $$
 \boxed{\ \text{One root } H \text{ of order four with simple spectrum produces all four idempotents, and } H=\sum_k\omega_kP_k. \ }
@@ -499,7 +499,7 @@ $$
 | Roots of $x^4-1$ | $1,i,-1,-i$ |
 | Idempotents | $P_1,P_2,P_3,P_4$, rank $1$, trace $1$ |
 | Spectral resolution | $H=P_1+iP_2-P_3-iP_4$ |
-| Chirality | $\Gamma=H^2=P_1-P_2+P_3-P_4$ |
+| Grading | $\Gamma=H^2=P_1-P_2+P_3-P_4$ |
 | Graded pieces | $\dim_\mathbb{C}\mathcal{M}^{(r)}=4$, $r=0,1,2,3$ |
 | Root set | $PGL_4/T$, $\dim_\mathbb{C}=12$ |
 | Frame group | $(\mathbb{C}^\times)^3$, $\dim_\mathbb{C}=3$ |
@@ -514,7 +514,7 @@ $$
 | $H_0=\operatorname{diag}(1,i,-1,-i)$ | the standard root |
 | $V_k=\ker(H-\omega_kI)$ | the spectral line of $\omega_k$ |
 | $P_k$ | the Lagrange projector of $\omega_k$, $\operatorname{rank}1$, $\operatorname{tr}1$ |
-| $\Gamma=H^2$ | the chirality involution |
+| $\Gamma=H^2$ | the grading involution |
 | $\mathcal{A}_{kl}=P_kM_4P_l$ | the Peirce corner, a line |
 | $\mathcal{M}^{(r)}$ | the graded piece of degree $r\in\mathbb{Z}/4$ |
 | $\mathcal{R}_4$ | the set of roots of order four with simple spectrum |
@@ -536,4 +536,4 @@ $$
 - [The Matrix Algebra $M_4(\mathbb{C})$](the-matrix-algebra-m4c.html), for the algebra of this category.
 - [The Peirce Decomposition of $M_4(\mathbb{C})$](the-peirce-decomposition-of-m4c.html), for the sixteen corners of the frame.
 - [The Frame, the Simple Nilpotents and the Frame Group of $M_4(\mathbb{C})$](the-frame-the-simple-nilpotents-and-the-frame-group-of-m4c.html), for the frame of $M_4(\mathbb{C})$ and its three frame parameters.
-- [The Two Chiralities of $M_4(\mathbb{C})$](the-two-chiralities-of-m4c.html), for the involution $\Gamma$ and the $2+2$ split.
+- [The Grading Involution of $M_4(\mathbb{C})$](the-grading-involution-of-m4c.html), for the involution $\Gamma$ and the $2+2$ split.

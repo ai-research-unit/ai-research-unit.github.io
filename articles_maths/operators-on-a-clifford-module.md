@@ -106,7 +106,7 @@ than of one representation of it: the scalar theory of *Clifford Analysis* is th
 $\mathcal{S}=A$.
 
 **Example (the irreducible spinor module).** For $m$ even and an irreducible complex spinor module
-of dimension $2^{m/2}$ the commutant is $\mathbb{C}$ in the complex category; the chirality grading
+of dimension $2^{m/2}$ the commutant is $\mathbb{C}$ in the complex category; the grading
 of the module, which exposes the multiplication, is the extra structure that makes it a
 $\mathbb{Z}/2$-graded module. The real forms have commutant $\mathbb{R}$, $\mathbb{C}$ or
 $\mathbb{H}$ by Bott periodicity, and the explicit modules and their commutants are Part II's.

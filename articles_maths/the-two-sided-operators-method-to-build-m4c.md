@@ -513,7 +513,7 @@ $$
 2. **The product is closed up to sign.** The thirty-two matrices $\pm L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}$ form a group. Products, inverses and powers stay in a finite set. In the matrix-unit basis the product of two basis elements is either zero or a third, but the coefficients of a general product spread over sixteen terms.
 3. **The coefficients are traces.** Orthogonality gives $c_{\mu\nu}=\tfrac14\operatorname{tr}(L_{\mathrm{axf},e_\mu}{R_{\mathrm{axf},e_\nu}}^{*}A)$ with norm $2$. There is no linear system to solve.
 4. **The coefficient rank is the length.** The least number of products is the rank of a $4\times4$ matrix. This is the natural measure of complexity of an operator, and it is basis-independent.
-5. **The physics matrices are sparse in this basis.** The chirality projectors, the mass bilinear and the Lorentz generators are linear combinations of a few basis operators with coefficients in $\{1,-1,i,-i\}$.
+5. **The physics matrices are sparse in this basis.** The grading projectors, the mass bilinear and the Lorentz generators are linear combinations of a few basis operators with coefficients in $\{1,-1,i,-i\}$.
 6. **The matrix units are the wrong default.** Every $E_{ij}$ has length four. A table in matrix units overstates the number of products by a factor of four in every entry.
 
 **The caveat.** The matrix units remain the canonical basis of the abstract algebra: they are the definition of the product, and the theorems of the category are stated in them. The eigenbasis remains canonical for spectral theory. The Peirce basis remains canonical for the chiral blocks. The sixteen matrices are the default for the operator question, not a replacement for the others.

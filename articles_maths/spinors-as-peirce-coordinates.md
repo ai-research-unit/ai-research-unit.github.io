@@ -203,7 +203,7 @@ $$
 \mathrm{Cl}_{2m+1}(\mathbb{C})\cong M_{2^m}(\mathbb{C})\oplus M_{2^m}(\mathbb{C}),
 $$
 
-with two simple components, the two chiralities; a primitive idempotent of either component has $D\cong\mathbb{C}$, $s=2^m-1$, and carrier dimension $2^m$. In both cases the number of companion nilpotents and the number of spinor coordinates are the same datum:
+with two simple components, the two graded halves; a primitive idempotent of either component has $D\cong\mathbb{C}$, $s=2^m-1$, and carrier dimension $2^m$. In both cases the number of companion nilpotents and the number of spinor coordinates are the same datum:
 
 | $N$ | Clifford algebra | $m$ | $s$ | spinor dimension |
 |---|---|---|---|---|

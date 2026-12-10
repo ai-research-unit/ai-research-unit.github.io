@@ -2,11 +2,11 @@
 
 ## Introduction
 
-**The rank-two idempotent $\Pi=P_+$ cuts $M_4(\mathbb{C})$ into four corners of dimension four each, and the diagonal corners are two copies of $M_2(\mathbb{C})$.** The split is the balanced split $M_4\supset M_2\oplus M_2$; the off-diagonal corners are the two mass blocks, and the block-diagonal subalgebra is not an ideal. The split is the chiral block decomposition of *The Two Chiralities of $M_4(\mathbb{C})$*, read as a Peirce decomposition.
+**The rank-two idempotent $\Pi=P_+$ cuts $M_4(\mathbb{C})$ into four corners of dimension four each, and the diagonal corners are two copies of $M_2(\mathbb{C})$.** The split is the balanced split $M_4\supset M_2\oplus M_2$; the off-diagonal corners are the two mass blocks, and the block-diagonal subalgebra is not an ideal. The split is the graded block decomposition of *The Grading Involution of $M_4(\mathbb{C})$*, read as a Peirce decomposition.
 
 The article states the rank-two idempotent, proves the corner dimensions $4+4+4+4$, identifies the two diagonal corners with $M_2(\mathbb{C})$, describes the two carrier modules and the mass block, gives the two-sided Peirce table and the multiplication table, and explains why the split is a vector-space decomposition and a subalgebra inclusion, not a direct sum of algebras.
 
-The rank-one split is *The Peirce Decomposition of $M_4(\mathbb{C})$*; the chirality is *The Two Chiralities of $M_4(\mathbb{C})$*; the mass block and its polar decomposition are *The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$*; the two $\mathfrak{su}_2$'s are *The Peirce $\mathfrak{su}_2$ and the Chiral $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*. The general recursion is *The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$*.
+The rank-one split is *The Peirce Decomposition of $M_4(\mathbb{C})$*; the grading is *The Grading Involution of $M_4(\mathbb{C})$*; the mass block and its polar decomposition are *The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$*; the two $\mathfrak{su}_2$'s are *The Peirce $\mathfrak{su}_2$ and the Grading $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*. The general recursion is *The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$*.
 
 ## The Rank-Two Idempotent
 
@@ -28,7 +28,7 @@ $$
 \Pi^2=\Pi,\qquad Q^2=Q,\qquad \Pi Q=Q\Pi=0,\qquad \Pi+Q=I.
 $$
 
-Each has rank $2$ and trace $2$. Their images are the two chiralities:
+Each has rank $2$ and trace $2$. Their images are the two graded halves:
 
 $$
 \operatorname{im}\Pi=\mathbb{C}^2_+,\qquad \operatorname{im}Q=\mathbb{C}^2_- .
@@ -44,7 +44,7 @@ $$
 Q_0=\operatorname{diag}(0,1,0,1)=E_{22}+E_{44}.
 $$
 
-In this frame the two chiralities are the coordinate planes $\operatorname{span}\{e_1,e_3\}$ and $\operatorname{span}\{e_2,e_4\}$.
+In this frame the two graded halves are the coordinate planes $\operatorname{span}\{e_1,e_3\}$ and $\operatorname{span}\{e_2,e_4\}$.
 
 ## The Four Corners
 
@@ -79,7 +79,7 @@ $$
 \mathcal{D}\cong M_2(\mathbb{C}),
 $$
 
-and the off-diagonal corners are the spaces of maps between the two chiralities,
+and the off-diagonal corners are the spaces of maps between the two graded halves,
 
 $$
 \mathcal{B}\cong\operatorname{Hom}(\mathbb{C}^2_-,\mathbb{C}^2_+)\cong M_2(\mathbb{C}),
@@ -135,7 +135,7 @@ $$
 L_-=M_4Q=\{XQ:X\in M_4\},
 $$
 
-also of dimension $8$. These are the **two algebraic carrier modules** of the split. The first is the set of matrices that kill the second chirality, equivalently the space of maps $\mathbb{C}^2_+\to\mathbb{C}^4$; the second is the set that kills the first chirality, equivalently the space of maps $\mathbb{C}^2_-\to\mathbb{C}^4$.
+also of dimension $8$. These are the **two algebraic carrier modules** of the split. The first is the set of matrices that kill the second graded half, equivalently the space of maps $\mathbb{C}^2_+\to\mathbb{C}^4$; the second is the set that kills the first graded half, equivalently the space of maps $\mathbb{C}^2_-\to\mathbb{C}^4$.
 
 **Proposition.** As a left module over the block-diagonal algebra $\mathcal{A}\oplus\mathcal{D}$,
 
@@ -146,7 +146,7 @@ $$
 
 **Proof.** A matrix in $L_+$ has zero second block-column; its first block-column has a top part in $\mathcal{A}=\Pi M\Pi$ and a bottom part in $\mathcal{C}=QM\Pi$. The left action of $\mathcal{A}\oplus\mathcal{D}$ preserves the row decomposition and acts on the two parts by $\mathcal{A}$ and $\mathcal{D}$ respectively. The same argument with the second block-column gives $L_-\cong\mathcal{B}\oplus\mathcal{D}$.
 
-**The two carrier spaces of the principal $\mathfrak{sl}_2$.** The principal $\mathfrak{sl}_2$ of the frame has one carrier, $\mathbb{C}^4=\operatorname{sym}^3(\mathbb{C}^2)$. The rank-two split has two carrier spaces, $\mathbb{C}^2_+$ and $\mathbb{C}^2_-$, one per chirality. They are the modules of the two $M_2$ factors:
+**The two carrier spaces of the principal $\mathfrak{sl}_2$.** The principal $\mathfrak{sl}_2$ of the frame has one carrier, $\mathbb{C}^4=\operatorname{sym}^3(\mathbb{C}^2)$. The rank-two split has two carrier spaces, $\mathbb{C}^2_+$ and $\mathbb{C}^2_-$, one per graded half. They are the modules of the two $M_2$ factors:
 
 $$
 \mathcal{A}\ \text{acts on}\ \mathbb{C}^2_+,
@@ -168,7 +168,7 @@ $$
 M:\mathbb{C}^2_-\longrightarrow\mathbb{C}^2_+,
 $$
 
-the mass operator of the split. The opposite corner $\mathcal{C}$ is the conjugate mass block, and the two together form the odd part of the algebra under $\operatorname{Ad}_\Gamma$. The polar decomposition of $M$ is *The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$*.
+the mass operator of the split. The opposite corner $\mathcal{C}$ is the conjugate mass block, and the two together form the odd part of the algebra under $\operatorname{Ad}_\Gamma$. The polar decomposition of $M$ is *The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$*.
 
 ## The Two-Sided Peirce Table
 
@@ -274,7 +274,7 @@ $$
 1+3+3+9\ \longrightarrow\ 4+4+4+4.
 $$
 
-The rank-two split is the balanced split $M_2\oplus M_2$; the rank-one split is the unbalanced split $\mathbb{C}\oplus M_3$. The balanced split is the one adapted to the two chiralities, because both chiralities have the same dimension.
+The rank-two split is the balanced split $M_2\oplus M_2$; the rank-one split is the unbalanced split $\mathbb{C}\oplus M_3$. The balanced split is the one adapted to the two graded halves, because both graded halves have the same dimension.
 
 **The biquaternion case.** For $M_2(\mathbb{C})$, a rank-one idempotent $\Pi$ has complement $Q$ of rank one, and the split is
 
@@ -282,7 +282,7 @@ $$
 1+1+1+1.
 $$
 
-There is no rank-two idempotent other than $I$, whose complement is $0$, so the balanced split $M_1\oplus M_1=\mathbb{C}\oplus\mathbb{C}$ is the only balanced split, and it is degenerate. The rank-two split $M_2\oplus M_2$ is a feature of $M_4$: it is the first case in which both chiralities are planes and both diagonal corners are non-scalar matrix algebras.
+There is no rank-two idempotent other than $I$, whose complement is $0$, so the balanced split $M_1\oplus M_1=\mathbb{C}\oplus\mathbb{C}$ is the only balanced split, and it is degenerate. The rank-two split $M_2\oplus M_2$ is a feature of $M_4$: it is the first case in which both graded halves are planes and both diagonal corners are non-scalar matrix algebras.
 
 **The recursion.** The rank-two split is the case $p=2$ of the corner recursion
 
@@ -326,8 +326,8 @@ $$
 |---|---|
 | $\Pi=P_+$ | the rank-two idempotent, $\frac12(I+\Gamma)$ |
 | $Q=P_-$ | the complement, $\frac12(I-\Gamma)$ |
-| $\mathcal{A}=\Pi M_4\Pi$ | the left chiral corner, $\cong M_2(\mathbb{C})$ |
-| $\mathcal{D}=QM_4Q$ | the right chiral corner, $\cong M_2(\mathbb{C})$ |
+| $\mathcal{A}=\Pi M_4\Pi$ | the left graded corner, $\cong M_2(\mathbb{C})$ |
+| $\mathcal{D}=QM_4Q$ | the right graded corner, $\cong M_2(\mathbb{C})$ |
 | $\mathcal{B}=\Pi M_4Q$ | the mass block |
 | $\mathcal{C}=QM_4\Pi$ | the conjugate mass block |
 | $L_+=M_4\Pi$, $L_-=M_4Q$ | the two algebraic carrier modules |
@@ -341,8 +341,8 @@ $$
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for Peirce decompositions relative to a pair of orthogonal idempotents and for corner algebras.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (Cambridge, 2013), for block matrices, Schur complements and the determinant.
 - [The Peirce Decomposition of $M_4(\mathbb{C})$](the-peirce-decomposition-of-m4c.html), for the rank-one split and the sixteen fine lines.
-- [The Two Chiralities of $M_4(\mathbb{C})$](the-two-chiralities-of-m4c.html), for the involution $\Gamma$ and the chiral blocks.
-- [The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-the-chiral-polar-decomposition-of-m4c.html), for the mass operator and its polar decomposition.
-- [The Peirce $\mathfrak{su}_2$ and the Chiral $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$](the-peirce-su2-and-the-chiral-su2-su2-of-m4c.html), for the two $M_2$ factors and their Lie algebras.
+- [The Grading Involution of $M_4(\mathbb{C})$](the-grading-involution-of-m4c.html), for the involution $\Gamma$ and the graded blocks.
+- [The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-its-polar-decomposition-of-m4c.html), for the mass operator and its polar decomposition.
+- [The Peirce $\mathfrak{su}_2$ and the Grading $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$](the-peirce-su2-and-the-grading-su2-su2-of-m4c.html), for the two $M_2$ factors and their Lie algebras.
 - [The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$](the-peirce-decomposition-and-the-corner-recursion-of-mnc.html), for the general recursion $M_n\supset M_p\oplus M_{n-p}$.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the biquaternion split $1+1+1+1$.

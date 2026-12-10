@@ -691,7 +691,7 @@ is an isomorphism of complex algebras. The sixteen elementary tensors $e_\mu\oti
 - The classification of Clifford frames in $M_4(\mathbb{C})$: is every frame of the normal form above, and what is the stabiliser of the basis operator frame?
 - The choice of frame as a choice of Clifford structure: which gradings the algebra admits, and how they are related.
 - A dictionary, frame by frame, between the explicit matrix frames of the physics articles and the tensor basis. The corpus has many explicit representations, and they need not use the same pair $(\beta,\delta)$.
-- Which physical statements are frame-independent, and which are artefacts of a table. The mass bilinear, the axial current and the chiral projectors are the first candidates.
+- Which physical statements are frame-independent, and which are artefacts of a table. The mass bilinear, the axial current and the grading projectors are the first candidates.
 - The sign of the pseudoscalar basis operator and the choice of the second central root of $-1$; the two conventions must not be mixed inside one computation.
 - The Peirce image of a general frame, and the spinor-basis change that relates two frames.
 - The Segre length in physics: the matrices of length at most $r$ are the locus $\operatorname{rank}c\le r$, cut out by the $(r+1)\times(r+1)$ minors; what is not known is which physical operators have length two or three, and why.
@@ -739,7 +739,7 @@ In one line: every two-sided operator is a single product of one left and one ri
 | $\beta,\delta$ | the two right directions of a frame, $\beta^2=\delta^2=-e_t$, $\beta\delta=-\delta\beta$ |
 | $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\beta\delta}$ | the pseudoscalar basis operator, the fifth generator of the frame |
 | $\Sigma_{\mu\nu}$ | the Lorentz generators, six even basis operators |
-| $P_\pm=L_{e_t/2}R_{e_t\pm i\beta\delta}$ | the chirality projectors |
+| $P_\pm=L_{e_t/2}R_{e_t\pm i\beta\delta}$ | the grading projectors |
 | $C_{\Pi}$ | the Peirce change from the Peirce frame to the coefficient basis |
 | $\mathsf C$ | the matrix of a change of element basis, $f_\alpha=\sum_\mu\mathsf C_{\mu\alpha}e_\mu$; $c'=\mathsf C^{-1}c\,\mathsf C^{-\mathsf T}$ |
 | $E_{ij}$ | the sixteen matrix units of the frame, each of length one |

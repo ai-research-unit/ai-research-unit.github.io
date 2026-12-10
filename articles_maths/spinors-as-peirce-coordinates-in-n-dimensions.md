@@ -4,7 +4,7 @@
 
 A Peirce basis turns an element of $M_{n}(\mathbb{C})$ into an $n\times n$ array of coordinates. A column of that array is an $n$-tuple of scalars, and this tuple is what the corpus calls a **spinor** of the family in the basis. The definition is a definition of coordinates: the spinor is not an element of the algebra, not a line of the decomposition and not an invariant object. It depends on the family, on the basis, and on the frame group.
 
-The article defines the Peirce coordinates and the spinor, computes the action of the frame group on a spinor, gives the projective reading, the Hermitian norm and the condition under which a column splits into two chiralities, and states where a half-angle can enter. It assumes the two preceding articles, *The Peirce Decomposition in $n$ Dimensions* and *The Peirce Basis in $n$ Dimensions*.
+The article defines the Peirce coordinates and the spinor, computes the action of the frame group on a spinor, gives the projective reading, the Hermitian norm and the condition under which a column splits into two graded halves, and states where a half-angle can enter. It assumes the two preceding articles, *The Peirce Decomposition in $n$ Dimensions* and *The Peirce Basis in $n$ Dimensions*.
 
 ## The Coordinates
 
@@ -112,7 +112,7 @@ A spinor is not the whole element of $M_{n}(\mathbb{C})$, not a Peirce line, and
 
 ## Summary
 
-The Peirce coordinates of $X$ are the numbers $X_{kl}$ in $X=\sum X_{kl}E_{kl}$, and a spinor is a column $(X_{1l},\dots,X_{nl})$ up to a common factor. The frame group sends $X_{kl}\mapsto t_{k}^{-1}t_{l}X_{kl}$, so a spinor transforms by $Ξ_{\mathrm{wfn},k}\mapsto t_{k}^{-1}Ξ_{\mathrm{wfn},k}$ up to the overall factor, with effective group $(\mathbb{C}^{\times})^{n-1}$. Projectively, the orbit of a spinor with no zero entry is the whole open set, and the only invariant of a single spinor is its zero pattern; invariant products are cycles of coordinates. In the Hermitian frame group the norm is invariant. A chiral split of a column requires an extra sign function on the lines, balanced only for even $n$.
+The Peirce coordinates of $X$ are the numbers $X_{kl}$ in $X=\sum X_{kl}E_{kl}$, and a spinor is a column $(X_{1l},\dots,X_{nl})$ up to a common factor. The frame group sends $X_{kl}\mapsto t_{k}^{-1}t_{l}X_{kl}$, so a spinor transforms by $Ξ_{\mathrm{wfn},k}\mapsto t_{k}^{-1}Ξ_{\mathrm{wfn},k}$ up to the overall factor, with effective group $(\mathbb{C}^{\times})^{n-1}$. Projectively, the orbit of a spinor with no zero entry is the whole open set, and the only invariant of a single spinor is its zero pattern; invariant products are cycles of coordinates. In the Hermitian frame group the norm is invariant. A graded split of a column requires an extra sign function on the lines, balanced only for even $n$.
 
 ## Summary of Notation
 
@@ -130,4 +130,4 @@ The Peirce coordinates of $X$ are the numbers $X_{kl}$ in $X=\sum X_{kl}E_{kl}$,
 - [The Peirce Decomposition in $n$ Dimensions](the-peirce-decomposition-in-n-dimensions.html), for the lines and the family.
 - [The Peirce Basis in $n$ Dimensions](the-peirce-basis-in-n-dimensions.html), for the choice of the units and the frame group.
 - [The Peirce Coordinates](peirce-coordinates-and-companion-nilpotents.html), for the coordinates in the one-idempotent case.
-- [The Two-Chiralities of $M_4(\mathbb{C})$](the-two-chiralities-of-m4c.html), for the chiral split at $n=4$.
+- [The Grading Involution of $M_4(\mathbb{C})$](the-grading-involution-of-m4c.html), for the graded split at $n=4$.

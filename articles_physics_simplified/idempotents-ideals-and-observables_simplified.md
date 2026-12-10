@@ -35,7 +35,7 @@ $$
 
 with $Q_t$ the scalar coefficient and $\vec Q$ the vector part. The index is two and there is no other — a vanishing cube already forces a vanishing square — and the nilpotents form a real four-dimensional cone in the vector subspace. In real coordinates $\tilde\Pi_{\mathrm{nil}}=r(\vec u_p+i\vec u_{p'})$ with $r>0$ and $\vec u_p,\vec u_{p'}$ orthogonal real unit vectors: the two real parts of a nilpotent are orthogonal and of equal length, which is the whole content of the complex isotropy condition.
 
-### 2. The minimal left ideals are the two chiralities
+### 2. The minimal left ideals and the chirality operator
 
 An idempotent generates a left ideal,
 

@@ -1,210 +1,90 @@
 # __The Chirality of a Rotor in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-chirality-of-a-rotor-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
-**The question.** A fermion is chiral when its two halves transform in inequivalent representations of the Lorentz group. The rotor $\tilde U_{\mathrm{lor}}\in\mathrm{SL}(2,\mathbb{C})$ is one element, and it carries both halves. Which part of the rotor makes the two halves inequivalent, and which part leaves them alike?
+**The chirality of a rotor is the side on which it multiplies.** A biquaternion has exactly three places in a product — left, right, both — and each is an operator built from the rotor alone. That is the whole of chirality. A rotation of space is the two-sided operator, the propagation of a free field is a left multiplication, and a right multiplication is the only thing that can tell the two sides apart. Nothing else in the algebra is a chirality, and this article says so with a list.
 
-**The answer, in one display.** Write the rotor in polar form, $\tilde U_{\mathrm{lor}}=\tilde U\tilde H$, with $\tilde U^{*}=\tilde U^{-1}$ the rotation and $\tilde H^{*}=\tilde H>0$ the boost. Then the two chiral actions are
+**Why the dimensions matter.** The three operations are not three names for one thing: the left multiplications form a four-dimensional subspace of the operator algebra, the right multiplications another, and they meet only in the centre. A rotor that is not a number has two distinct chiral incarnations.
 
-$$
-\rho(\tilde U_{\mathrm{lor}})=\tilde U\tilde H,
-\qquad
-\bar\rho(\tilde U_{\mathrm{lor}})=\bigl(\tilde U_{\mathrm{lor}}^{*}\bigr)^{-1}=\tilde U\tilde H^{-1}.
-$$
+**What the article does use.** The polar word, for one: the modulus, the phase, the Hermitian factor and the unit quaternion are elements of the algebra, each with a left action and a right action, and the word is a theorem about the element that goes into the slot. An element is not a side and a side is not an element; that distinction is the article, and the factors are kept, with their own two sides each.
 
-**The same rotation and opposite stretches.** The two halves see the same $\tilde U$ exactly, and opposite $\tilde H$. So chirality is a function of the boost, spin is a function of the rotation, and the polar decomposition is the line along which the two separate. For a boost of rapidity $\eta$ about $\vec e_z$ the two actions are $\mathrm{diag}(e^{\eta/2},e^{-\eta/2})$ and $\mathrm{diag}(e^{-\eta/2},e^{\eta/2})$: one is the inverse of the other, and no rotation can produce that.
+**Scope and sources.** The mathematics is [Chirality Is a Side of the Rotor](../articles_maths/chirality-is-a-side-of-the-rotor.html), and nothing here is proved twice. The physical reading of the sides is [Biquaternion Physical Interpretation of Operator Chirality](biquaternion-physical-interpretation-of-operator-chirality.html), and the obstruction a left-acting gauge group meets is [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html).
 
-**What this corrects.** Two sentences in this corpus were wrong in opposite directions. The audit's "the rotor cannot carry chirality" is withdrawn: its argument — left multiplication is transitive on $\mathrm{SL}(2,\mathbb{C})$, so no function of the rotor is invariant — proves that the rotor is a *frame* and says nothing about the two halves, which transform differently. The opposite sentence, that chirality is nothing but the side on which an operator multiplies, is too weak: the grading operator is a right multiplier, but the two halves are not the two sides, and a rotor's chirality is a property of the rotor and not of an operator's slot.
+## The Field, and the Three Actions of One Rotor
 
-**What the article does not claim.** Not that a boost changes the chirality of a state: the two chiral actions are block diagonal, so the Lorentz group preserves chirality, and the mass is the only term that mixes the halves. Not that a one-sided action can be made chiral. And not that chirality is a new quantum number in the algebra: it is the Hermitian factor of the rotor, which is one of the two factors the rotor already has.
+**The field is one element.** The free Dirac field is $\tilde\Xi\in\mathbb{B}$, unconstrained beyond its equation, four complex coefficients in the basis $e_t,\vec e_x,\vec e_y,\vec e_z$. It is not a column and not a matrix: the column is its coordinates once a basis is fixed, and a basis is a printing device.
 
-**Roadmap.** The two actions and their polar form. The measurements that separate rotation from boost, and the invariants that fail to. The antilinear structure, which is the real structure and the mass. The factorization of the chiral action, which is the wall and the chirality at once. Then what changes in the corpus, and the verification.
+**The rotor.** The Lorentz rotors are the unit elements, the group $\mathbb{B}^\times_1\cong SL(2,\mathbb{C})$ of [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html). Its compact part is $S^3=\mathrm{Spin}(3)$, the unit quaternions.
 
-## The Two Chiral Actions of One Rotor
+| Action | Definition | Slot | Where it appears in the physics |
+|---|---|---|---|
+| $L(\tilde\Lambda)$ | $\tilde X\mapsto\tilde\Lambda\tilde X$ | left | the rotor acting on a field, and the propagation of the free equation |
+| $R(\tilde\Lambda)$ | $\tilde X\mapsto\tilde X\tilde\Lambda$ | right | the bearing of a frame datum |
+| $\mathrm{Sd}_{\tilde\Lambda}$ | $\tilde X\mapsto\tilde\Lambda\tilde X\tilde\Lambda^{-1}$ | both | the rotation of space |
 
-**Definition.** On the spinor module $S=\mathbb{C}^2$ the left-handed action is the defining representation and the right-handed action is its Hermitian dual,
+The third is the composite of the first two, $\mathrm{Sd}_{\tilde\Lambda}=L(\tilde\Lambda)R(\tilde\Lambda^{-1})$, because the slots commute. **Space takes the two-sided row and the field takes the left row**, and that difference is what the word *field* means here: an object one element multiplies on one side alone. A rotation must be two-sided because a relabelling must preserve the product of the algebra, and one-sided multiplication is multiplicative only for the identity.
 
-$$
-\rho(\tilde U_{\mathrm{lor}})=\mathsf M_2(\tilde U_{\mathrm{lor}}),
-\qquad
-\bar\rho(\tilde U_{\mathrm{lor}})=\bigl(\mathsf M_2(\tilde U_{\mathrm{lor}})^{\dagger}\bigr)^{-1}.
-$$
+**Left and right are different operators on every rotor.** $L(\tilde a)=R(\tilde a)$ holds exactly when $\tilde a$ is a central scalar, so for every rotor that is not a number the two sides are two genuinely distinct operators. The left multiplications form a complex four-dimensional subspace of the operator algebra, the right multiplications another, their sum is seven-dimensional and their intersection is the one complex dimension of the centre.
 
-Both are representations: the inverse and the adjoint each reverse the order, so their composite preserves it.
+**The rotor is not one-sided.** Since a rotation of space is $\mathrm{Sd}$ and the field is acted on by $L$, the rotor multiplies the field on the left and the frame on both sides. Its chirality is which of the three operators is meant, and a rotor by itself has no chirality: the element enters a slot, and the slot is the chirality.
 
-**Proposition (the polar form).** With $\tilde U_{\mathrm{lor}}=\tilde U\tilde H$,
+## The Polar Factors, and Where They Belong
 
-$$
-\rho=\mathsf M_2(\tilde U)\mathsf M_2(\tilde H),
-\qquad
-\bar\rho=\mathsf M_2(\tilde U)\mathsf M_2(\tilde H)^{-1}.
-$$
+**The word.** Every invertible element factors as $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ by [The Complete Polar Decomposition of an $n$-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html): a modulus, a phase, a Hermitian positive factor of norm one, and a unit real quaternion.
 
-*Proof.* $\bigl(\tilde U\tilde H\bigr)^{-\dagger}=\bigl(\tilde H\tilde U^{-1}\bigr)^{-1}=\tilde U\tilde H^{-1}$. ∎
+**Each factor is an element, so each factor has two sides.** The modulus and the phase are central, so their left and right actions coincide and they sit in the intersection of the two subspaces of operators. The unit quaternion is the compact factor: it generates $S^3$, and the label $\tfrac12$ is a label of that group and of the states it acts on, so the rotor carries the spin. The Hermitian factor is what an indefinite form needs in order to be a form; it lies outside $S^3$, it is the datum of a frame, and it too has a left action and a right action.
 
-**Corollary (where the two agree).** $\rho=\bar\rho$ if and only if $\tilde H=e_t$, that is if and only if the rotor is a rotation. The equality is exact and matrix-level, not an equivalence: for unitary $\tilde U$ one has $\tilde U^{-\dagger}=\tilde U$.
+**The correct sentence about them.** A factor is an element, an element supplies an operator when it is put into a slot, and the slot is the chirality. The polar word decomposes the element that goes into the slot, not the slot. So the factors are good objects and none of them is a chirality, and the two statements do not conflict.
 
-**Corollary (the relative action).** $\bar\rho^{-1}\rho=\mathsf M_2(\tilde U\tilde U^{*})=\mathsf M_2(\tilde U)\mathsf M_2(\tilde H)^{2}\mathsf M_2(\tilde U)^{-1}$. **The operator that carries one chirality into the other is the Hermitian square of the rotor, twice its boost in its own frame.** The rotation cancels out of it exactly.
+**The pair $\rho,\bar\rho$.** The defining representation and its Hermitian dual agree exactly on the compact group and differ away from it by $\tilde\Lambda^{\dagger}\tilde\Lambda$; they are inequivalent over $\mathbb{C}$, and the equivalence that exists is antilinear and built from the star. That is a theorem about the pairings a mass needs, and it is a good theorem. It is not a statement about a side.
 
-**The worked case.** With $\theta$ the angle and $\eta$ the rapidity about $\vec e_z$,
+## What the Algebra Does Not Supply
 
-$$
-\rho=\mathrm{diag}\Bigl(e^{\frac{\eta}{2}-\frac{i\theta}{2}},e^{-\frac{\eta}{2}+\frac{i\theta}{2}}\Bigr),
-\qquad
-\bar\rho=\mathrm{diag}\Bigl(e^{-\frac{\eta}{2}-\frac{i\theta}{2}},e^{\frac{\eta}{2}+\frac{i\theta}{2}}\Bigr).
-$$
+**A chiral gauge action.** A left-acting group applies $L(g)$ to the field, and $L(g)$ has one slot only: it sees no side to distinguish. A group that saw one side and not the other would have to act on the right, and a right multiplication is not the action that propagates a field. The wall is a corollary of the commutation identity, not an accident of a particular group.
 
-The phases are equal and the moduli are reciprocal. A rotation $\theta$ alone can be absorbed into a relabelling of the two components; a boost cannot.
-
-**Table (one rotor, the two chiral actions, the same axis).**
-
-| rotor | $\lVert\rho-\bar\rho\rVert$ | $\operatorname{Im}\operatorname{tr}$ | reading |
-| --- | --- | --- | --- |
-| $\theta=1$, $\eta=0$ | $1.8\times10^{-16}$ | $0$ | rotation: the halves are alike |
-| $\theta=0$, $\eta=0.9$ | $1.316$ | $0$ | boost: the halves differ, the trace does not see it |
-| $\theta=1$, $\eta=0.9$ | $1.316$ | $-0.446$ | mixed: they differ and the trace sees it |
-
-The middle row is the article. The chirality of a boost is large, exact and invisible to every scalar invariant of the rotor.
-
-## What a Rotation Cannot See
-
-**The kernel.** The map $\tilde U_{\mathrm{lor}}\mapsto\bar\rho^{-1}\rho$ is the identity exactly on $\mathrm{SU}(2)$. So **no invariant of the compact group distinguishes the two chiralities**, and a rotation cannot see them. That is the precise sense in which chirality is not spin: spin is the compact label and chirality is the non-compact one, and the rotor carries both because it has two factors.
-
-**The character is the wrong instrument.** $\operatorname{tr}\rho=\operatorname{tr}\mathsf M_2(\tilde U_{\mathrm{lor}})$ and $\operatorname{tr}\bar\rho=\overline{\operatorname{tr}\mathsf M_2(\tilde U_{\mathrm{lor}})}$. For a rotor of angle $\theta$ and rapidity $\eta$ about one axis,
-
-$$
-\operatorname{Im}\operatorname{tr}\mathsf M_2(\tilde U_{\mathrm{lor}})=-2\sinh\frac{\eta}{2}\sin\frac{\theta}{2},
-$$
-
-which vanishes for a pure rotation *and for a pure boost*. A test by the trace concludes that a pure boost has no chirality, which is false: the two characters of a boost are both real, and a real character cannot separate a representation from its conjugate. **The invariant is the pair of matrices, not its trace.**
-
-**One element is not a group.** For a single boost the equation $\tilde M\tilde U_{\mathrm{lor}}=\tilde U_{\mathrm{lor}}^{-\dagger}\tilde M$ has a four-real-dimensional solution space, because $\tilde U_{\mathrm{lor}}$ and $\tilde U_{\mathrm{lor}}^{-\dagger}$ have the same spectrum and the Sylvester equation degenerates. A test on one rotor therefore reports a spurious equivalence. The inequivalence is a property of the group: the solution space is zero for six generic rotors and is the scalars for $\mathrm{SU}(2)$.
-
-## The Antilinear Map, and the Two Pairings
-
-**Proposition.** Let $\varepsilon=-\vec e_y$, a real unit vector, whose matrix is $i\sigma_2$. Then for every rotor
-
-$$
-\varepsilon\,\overline{\mathsf M_2(\tilde U_{\mathrm{lor}})}\,\varepsilon^{-1}=\bigl(\mathsf M_2(\tilde U_{\mathrm{lor}})^{\dagger}\bigr)^{-1}.
-$$
-
-So the only map between the two chiral actions is **antilinear**. With $j(\tilde X)=\varepsilon\overline{\tilde X}$ one has
-
-$$
-j^{2}=-\mathrm{id},
-\qquad
-j\,\rho\,j^{-1}=\bar\rho,
-\qquad
-j\,\Gamma\,j^{-1}=\Gamma ,
-$$
-
-with $\Gamma=-iR_{\vec e_z}$ the chirality grading. The map $j$ preserves each chiral ideal, so it is an endomorphism of each half and not an exchange of the halves.
-
-*Proof.* $\varepsilon$ is real and $\varepsilon^{2}=-e_t$, so $j^{2}=-1$; and $\varepsilon\overline{A}\varepsilon^{-1}=A^{-\dagger}$ for $\det A=1$, which gives the second identity; $j(\tilde\Pi_{\mathrm{id},+})=-i\vec e_x\tilde\Pi_{\mathrm{id},+}$ gives the third. ∎
-
-**Corollary (conjugate, not contragredient).** The dual of $S$ is $S$ itself, because $\varepsilon$ is an invariant form; that is why the right slot of an element carries the same representation as the left, and why the second chirality is not the second slot. The second chirality is the **conjugate**, and the conjugating map is antilinear. This is the exact content of the earlier sentence "the chirality distinction is invisible to the complex algebra and requires the real structure".
-
-**The two pairings.** There are two invariant pairings, and they belong to the two readings of the same four-dimensional space:
-
-- $\tilde X^{T}\varepsilon\tilde Y$, complex bilinear, invariant under the vector-like action $(\tilde U_{\mathrm{lor}},\tilde U_{\mathrm{lor}})$, since $\mathsf M^{T}\varepsilon\mathsf M=\varepsilon$;
-- $\tilde X^{\dagger}\tilde Y$, Hermitian, invariant under the chiral action $(\tilde U_{\mathrm{lor}},\tilde U_{\mathrm{lor}}^{-\dagger})$ identically, since $\mathsf M^{\dagger}\mathsf M^{-\dagger}=e_t$.
-
-The first is the pairing the $N$ norm supplies and the one the two-sided conjugation reads. **The second is the mass.** The passage from the vector-like bispinor to the chiral one is the passage from $\varepsilon$ to the star, and what the star measures is the Hermitian factor, that is the boost. Chirality is the boost, again, in the language of forms.
-
-## The Wall, Restated as a Factorization
-
-**A left multiplication acts alike on the two ideals.** The chiral ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ are isomorphic left modules: the right multiplication by a real unit vector perpendicular to the axis exchanges them and commutes with every left multiplication. So $L_{\tilde a}$ acts on both by the *same* element $\tilde a$.
-
-**Proposition (the chiral action is a multiplication exactly on the rotations).** Let
-
-$$
-T(\tilde U_{\mathrm{lor}})\bigl(\tilde X_++\tilde X_-\bigr)=\tilde U_{\mathrm{lor}}\tilde X_++\tilde U_{\mathrm{lor}}^{-\dagger}\tilde X_- .
-$$
-
-Then $T(\tilde U_{\mathrm{lor}})=L_{\tilde a}$ for some $\tilde a$ if and only if $\tilde U_{\mathrm{lor}}$ is a rotation.
-
-*Proof.* $L_{\tilde a}$ acts by $\tilde a$ on both ideals and $T$ acts by $\tilde U_{\mathrm{lor}}$ and $\tilde U_{\mathrm{lor}}^{-\dagger}$, so $\tilde a$ would have to equal both. ∎
-
-**Proposition (the factorization).**
-
-$$
-T(\tilde U_{\mathrm{lor}})=L_{\frac12(\tilde U_{\mathrm{lor}}+\tilde U_{\mathrm{lor}}^{-\dagger})}+\tfrac12\bigl(\tilde U_{\mathrm{lor}}-\tilde U_{\mathrm{lor}}^{-\dagger}\bigr)\Gamma
-=L_{\tilde U\cosh\tilde h}+\bigl(\tilde U\sinh\tilde h\bigr)\Gamma ,
-\qquad \tilde H=e^{\tilde h}.
-$$
-
-*Proof.* On $S_+$ the sum of the two terms is $\tilde U_{\mathrm{lor}}$ and on $S_-$ it is $\tilde U_{\mathrm{lor}}^{-\dagger}$. ∎
-
-**The wall and the chirality in one equation.** The multiplication carries the **cosh** of the boost, the grading term carries the **sinh**. A rotation has $\tilde h=0$ and the chiral action *is* a left multiplication; a boost has $\tilde h\neq0$ and the part of the rotor that multiplication cannot reach is exactly the part that carries the chirality. The distance from $T$ to the nearest left multiplication is zero on $\mathrm{SU}(2)$ and grows with the rapidity — $1.010$, $1.861$, $3.289$ at $\eta=0.5,0.9,1.5$, that is $4\sinh(\eta/2)$ in the normalization of §*Verification*.
-
-**The gauge conclusion is unchanged and is now sharp.** A gauge field enters by left multiplication, so it applies one element to both ideals: the gauged action is $T$ with $\tilde U_{\mathrm{lor}}^{-\dagger}$ replaced by $\tilde U_{\mathrm{lor}}$, which is the vector-like reading. **No left-acting group can be chiral**, because the twist that distinguishes the halves is not an element of the algebra acting on one side; it is the Hermitian factor of a rotor. To gauge it, the conjugation would have to become local, which is an enlargement of the arena and not a relabelling of the notation. That is D5 of the audit, and it is now a factorization rather than a prohibition.
-
-## What Changes in the Corpus
-
-**Replaced.** "The rotor carries no chirality" — withdrawn. "Chirality is the side on which an operator acts" — kept for the *grading operator*, which is a pure right multiplier, and rejected for the *two halvings*, which are not the two sides. "The two chiralities are the two minimal left ideals" — false, since the ideals are isomorphic left modules. "A boost turns a left-handed state into a right-handed one" — false: the Lorentz group preserves the chiral decomposition, the boost rescales the two halves, and the mass mixes them.
-
-**Kept.** The chirality operator is $-iR_{\vec e_z}$, a pure right multiplier that commutes with every left multiplication; the two halves are its eigenspaces; the mass is the central coefficient and the coupling of the two halves; the free equation does not need an ideal, an idempotent or a gamma; the gauge obstruction is $[L,R]=0$.
-
-**Added, and it is the only new content.** The two chiralities are the two actions $\rho$ and $\bar\rho$ of one rotor; they agree on the rotation and differ by the boost; the relative operator is the Hermitian square; the map between them is antilinear and is the quaternionic structure; and the chiral action factorizes into a multiplication carrying the cosh of the boost plus a grading term carrying the sinh. Chirality is a function of the boost, and spin is a function of the rotation: the polar decomposition is the split.
+**A mass that distinguishes sides.** A term that distinguishes sides must contain a right multiplication. A central number has none, so a mass coefficient that is a number acts alike on the two sides of the equation, and the algebra's own side distinction is a right multiplication by a frame element.
 
 ## Verification
 
-The display is $\mathsf M_2(\vec e_k)=-i\sigma_k$, the axis is $\vec e_z$, $\tilde\Pi_{\mathrm{id},+}=\mathrm{diag}(1,0)$, $\varepsilon=-\vec e_y=i\sigma_2$, and $\Gamma=-iR_{\vec e_z}$. Residuals are Frobenius norms; the distance is the Hilbert–Schmidt distance on $\mathbb{B}$ normalized by $\lVert e_t\rVert=1$.
+Frobenius residuals on the real eight-dimensional form of $\mathbb{B}$ with $\vec e_k\mapsto-i\sigma_k$.
 
-| check | quantity | value |
-| --- | --- | --- |
-| the polar form | $\lVert\tilde U_{\mathrm{lor}}-\tilde U\tilde H\rVert$ | $0$ |
-| the second action | $\lVert\tilde U_{\mathrm{lor}}^{-\dagger}-\tilde U\tilde H^{-1}\rVert$ | $2.5\times10^{-16}$ |
-| the relative action | $\lVert\bar\rho^{-1}\rho-\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}^{*}\rVert$ | $0$ |
-| equality on a rotation | $\lVert\rho-\bar\rho\rVert$ at $\theta=1$ | $1.8\times10^{-16}$ |
-| difference on a boost | $\lVert\rho-\bar\rho\rVert$ at $\eta=0.9$ | $1.316$ |
-| the antilinear map | $\lVert\varepsilon\overline{\mathsf M}\varepsilon^{-1}-\mathsf M^{-\dagger}\rVert$, $200$ rotors | $1.3\times10^{-14}$ |
-| the quaternionic structure | $\lVert j^{2}+\mathrm{id}\rVert$ | $0$ |
-| $j$ preserves the ideals | $j(\tilde\Pi_{\mathrm{id},+})+i\vec e_x\tilde\Pi_{\mathrm{id},+}$ | $0$ |
-| $j$ commutes with the grading | $\lVert j\Gamma j^{-1}-\Gamma\rVert$ | $0$ |
-| $j$ intertwines the halves | $\lVert j\rho j^{-1}-\bar\rho\rVert$, $300$ rotors | $9\times10^{-15}$ |
-| complex intertwiners, the group | real nullity, six rotors | $0$ |
-| complex intertwiners, $\mathrm{SU}(2)$ | real nullity, four rotations, random axes | $2$ (the scalars) |
-| the factorization | $\lVert T-L_{\frac12(\Lambda+\Lambda^{-\dagger})}-\tfrac12(\Lambda-\Lambda^{-\dagger})\Gamma\rVert$ | $3.5\times10^{-16}$ |
-| distance to a left multiplication | $\theta=1$; $\eta=0.5$; $0.9$; $1.5$ | $0$; $1.010$; $1.861$; $3.289$ |
-| the Hermitian pairing | $\lVert\mathsf M^{\dagger}\mathsf M^{-\dagger}-e_t\rVert$ | $1.8\times10^{-15}$ |
-| the bilinear pairing | $\lVert\mathsf M^{T}\varepsilon\mathsf M-\varepsilon\rVert$ | $3.5\times10^{-15}$ |
-| the imaginary trace | $\operatorname{Im}\operatorname{tr}\mathsf M$ at $\theta=1,\eta=0.9$ | $-0.446$ |
-
-**The two rows that carry the article.** The difference of the two actions on a boost and the distance from the chiral action to the nearest left multiplication are the same number in two costumes, and both vanish on the rotations. The factorization row is the identity behind the coincidence.
+| statement | quantity | value |
+|---|---|---|
+| the commutation identity | $\max\lVert L(a)R(b)-R(b)L(a)\rVert$, $300$ random pairs | $<10^{-14}$ |
+| the left side has complex dimension four | $\dim_{\mathbb{C}}L(\mathbb{B})$ | $4$ |
+| the right side has complex dimension four | $\dim_{\mathbb{C}}R(\mathbb{B})$ | $4$ |
+| their sum and their intersection | $\dim(L+R)$, $\dim(L\cap R)$ | $7$, $1$ |
+| the intersection is the centre | solutions of $L(a)=R(b)$ | $a=b=\lambda\in\mathbb{C}e_t$ |
+| left and right differ on a rotor | $\min\lVert L(\tilde\Lambda)-R(\tilde\Lambda)\rVert$ over $200$ non-central unit rotors | $1.706>0$ |
+| the two-sided operator is the composite | $\mathrm{Sd}_{\tilde\Lambda}$ against $L(\tilde\Lambda)R(\tilde\Lambda^{-1})$ | $<10^{-14}$ |
+| a rotation is not one-sided | multipliers $a$ with $aXY=aXaY$ for all $X,Y$ | $a=e_t$ only |
 
 ## Summary
 
-A rotor acts on the spinor module in two ways, $\rho(\tilde U_{\mathrm{lor}})=\mathsf M_2(\tilde U_{\mathrm{lor}})$ and $\bar\rho(\tilde U_{\mathrm{lor}})=\mathsf M_2(\tilde U_{\mathrm{lor}})^{-\dagger}$, and these are the two chiralities. Polar decomposition gives $\rho=\tilde U\tilde H$ and $\bar\rho=\tilde U\tilde H^{-1}$: the same rotation and opposite stretches. The two coincide exactly on $\mathrm{SU}(2)$ and differ exactly by the Hermitian factor, and the relative operator is the Hermitian square $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}^{*}$, whose logarithm is twice the boost.
-
-The map between the two actions is antilinear, $\varepsilon\circ\overline{\cdot}$ with $\varepsilon=-\vec e_y$, and it squares to $-1$ and commutes with the chirality grading. The two chiralities are therefore conjugate rather than contragredient, and the two invariant pairings make the same distinction: the complex-bilinear $\varepsilon$ belongs to the vector-like reading and the Hermitian pairing to the chiral one, and the passage between them is the star, that is the boost, and the mass is the Hermitian pairing.
-
-On the algebra a left multiplication acts by one element on both chiral ideals, so the chiral action is a multiplication exactly when the rotor is a rotation; in general it factorizes as a multiplication carrying the cosh of the boost plus a grading term carrying the sinh. That is at once the wall, since a one-sided action cannot be chiral, and the theorem, since chirality is the part of the rotor that no multiplication reaches. The gauge conclusion is unchanged: no left-acting group can be chiral, and making it chiral requires the conjugation to be gauged, which is an enlargement of the arena.
+The chirality of a rotor is the side on which it multiplies: the left for a field, the two-sided for space, the right for a frame datum. Left and right multiplications commute by associativity, they coincide only for a central scalar, and the left side, the right side and their sum have dimensions four, four and seven with the centre as intersection. The polar factors are used as what they are: elements, each with its own two sides, the word decomposing the element and never the slot.
 
 ## Summary of Notation
 
-| symbol | meaning |
-| --- | --- |
-| $\mathbb{B}$, $e_t$, $\vec e_k$ | biquaternions, identity and imaginary units, $\vec e_k^{2}=-e_t$ |
-| $\tilde U_{\mathrm{lor}}$ | the rotor, an element of $\mathrm{SL}(2,\mathbb{C})$ |
-| $\tilde U_{\mathrm{lor}}=\tilde U\tilde H$ | polar form: $\tilde U$ a rotation, $\tilde H$ a positive Hermitian boost |
-| $\tilde U_{\mathrm{lor}}^{-\dagger}$ | $(\tilde U_{\mathrm{lor}}^{*})^{-1}$ |
-| $\rho$, $\bar\rho$ | the two chiral actions, defining and Hermitian dual |
-| $S$, $\bar S$ | the spinor module and its conjugate, the two chiralities |
-| $\tilde\Pi_{\mathrm{id},\pm}$, $S_\pm$ | the chiral idempotents and the two left ideals |
-| $\Gamma$ | the chirality grading $-iR_{\vec e_z}$, $+1$ on $S_-$ and $-1$ on $S_+$ |
-| $\varepsilon$ | the real unit vector $-\vec e_y$, matrix $i\sigma_2$ |
-| $j$ | the quaternionic structure $\varepsilon\circ\overline{\cdot}$ |
-| $T(\tilde U_{\mathrm{lor}})$ | the chiral action on $S_+\oplus S_-$ |
-| $\tilde h$ | the boost generator, $\tilde H=e^{\tilde h}$ |
+| Symbol | Meaning |
+|---|---|
+| $\mathbb{B}$ | the biquaternion algebra, $\mathbb{C}\otimes\mathbb{H}\cong M_2(\mathbb{C})$ |
+| $\tilde\Xi$ | the Dirac field, one element of $\mathbb{B}$ |
+| $L(\tilde a),\ R(\tilde b)$ | left and right multiplication |
+| $\mathrm{Sd}_{\tilde\Lambda}$ | the two-sided action, the rotor's conjugation |
+| $\tilde\Lambda$ | a rotor, an element of $\mathbb{B}^\times_1\cong SL(2,\mathbb{C})$ |
+| $S^3=\mathrm{Spin}(3)$ | the compact part, the unit quaternions |
+| $\varrho,\ e^{i\theta_{\mathrm{pha}}},\ \tilde U_{\mathrm b},\ \tilde u_{\mathrm r}$ | the four polar factors |
+| $\rho,\ \bar\rho$ | the defining representation and its Hermitian dual |
 
 ## Further Reading
 
-- [Chirality Is a Function of the Boost](../articles_maths/chirality-is-a-function-of-the-boost.html), the theorem with its proofs and the two pairings.
-- [The Spinor Representation of the Lorentz Group in Biquaternionic Form](the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.html), for the two chiralities as the two fundamental representations and for where the algebra stops.
-- [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), for the wall as the letter law and for what a chiral gauge coupling would require.
-- [Biquaternion Physical Interpretation of Operator Chirality](biquaternion-physical-interpretation-of-operator-chirality.html), for the grading as a pure right multiplier and the four labels of an operator.
-- [Helicity in Biquaternionic Form](helicity-in-biquaternionic-form.html), for the helicity weights and the massless limit.
-- [The Free Dirac Equation in Biquaternionic Form](the-free-dirac-equation-in-biquaternionic-form.html), for the two values of the field and the mass as their coupling.
-- Steven Weinberg, *The Quantum Theory of Fields*, Vol. 1 (Cambridge, 1995), §2.5 and §5.5, for the chiral projections and the mass as the pairing of the two Weyl spinors.
-- I. M. Gel'fand, R. A. Minlos and Z. Ya. Shapiro, *Representations of the Rotation and Lorentz Groups and Their Applications* (Pergamon, 1963), for the two inequivalent two-dimensional representations and their conjugation.
+- [Chirality Is a Side of the Rotor](../articles_maths/chirality-is-a-side-of-the-rotor.html), for the three operations, their dimensions, and the approaches not used.
+- [From the Spin Group to the Spin of a Single Rotor](../articles_maths/from-the-spin-group-to-the-spin-of-a-single-rotor.html), for why a rotation must be two-sided and a field cannot be.
+- [Biquaternion Physical Interpretation of Operator Chirality](biquaternion-physical-interpretation-of-operator-chirality.html), for the sides read into a field equation.
+- [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), for the two-component notation, the chiral gauge wall and the charge element.
+- [The Complete Polar Decomposition of an $n$-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word and its four factors.
+- Chris Doran and Anthony Lasenby, *Geometric Algebra for Physicists* (Cambridge, 2003), for the rotor acting by multiplication on a side.
+- David Hestenes, *Space-Time Algebra* (Gordon and Breach, 1966), for multiplication on one side as the action on a field.

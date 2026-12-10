@@ -6,7 +6,7 @@
 
 The article proves the polar decomposition, relates it to the right polar decomposition, characterises the normal case, describes the Cartan decomposition and the singular case, and compares it with the chiral decomposition of the mass block.
 
-The right polar decomposition is *The Polar Decomposition of $M_4(\mathbb{C})$*; the exponential is *The Exponential and the Lie Group of $M_4(\mathbb{C})$*; the chiral mass block is *The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$*; the spectral theory is *Spectral Theory and the Spectral Projectors of $M_4(\mathbb{C})$*.
+The right polar decomposition is *The Polar Decomposition of $M_4(\mathbb{C})$*; the exponential is *The Exponential and the Lie Group of $M_4(\mathbb{C})$*; the chiral mass block is *The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$*; the spectral theory is *Spectral Theory and the Spectral Projectors of $M_4(\mathbb{C})$*.
 
 ## The Left Polar Decomposition
 
@@ -208,7 +208,7 @@ $$
 
 with $U_L,U_R\in U(2)$ and $\Sigma$ diagonal nonnegative. This is the singular value decomposition of the block, not the polar decomposition of the full algebra.
 
-**The relation.** The full algebra's polar decomposition applies to the $4\times4$ matrix; the chiral decomposition applies to the $2\times2$ mass block and uses two independent unitaries, one for each chirality. The two decompositions answer different questions: the form in exponential coordinates is the Cartan decomposition of $GL_4$; the chiral polar is the singular value decomposition of a map between the two chiral planes.
+**The relation.** The full algebra's polar decomposition applies to the $4\times4$ matrix; the chiral decomposition applies to the $2\times2$ mass block and uses two independent unitaries, one for each graded half. The two decompositions answer different questions: the form in exponential coordinates is the Cartan decomposition of $GL_4$; the chiral polar is the singular value decomposition of a map between the two chiral planes.
 
 **The exponential form of the mass block.** For invertible $M$, the left polar decomposition is
 
@@ -275,6 +275,6 @@ $$
 - Brian C. Hall, *Lie Groups, Lie Algebras, and Representations* (Springer, 2015), for the exponential and the Cartan decomposition of $GL_4$.
 - [The Polar Decomposition of $M_4(\mathbb{C})$](the-polar-decomposition-of-m4c.html), for the right polar decomposition and the singular value decomposition.
 - [The Exponential and the Lie Group of $M_4(\mathbb{C})$](the-exponential-and-the-lie-group-of-m4c.html), for the matrix exponential and the Lie group structure.
-- [The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-the-chiral-polar-decomposition-of-m4c.html), for the chiral decomposition of the mass block.
+- [The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-its-polar-decomposition-of-m4c.html), for the chiral decomposition of the mass block.
 - [Spectral Theory and the Spectral Projectors of $M_4(\mathbb{C})$](spectral-theory-and-the-spectral-projectors-of-m4c.html), for the normal case and the spectral theorem.
 - [$M_4(\mathbb{C})$ Axis-Free Representation: Operators](m4c-axis-free-representation-operators.html), for the sixteen two-sided operators, orthogonal matrices of finite order, each with an explicit logarithm in $\mathfrak{so}(4)$.

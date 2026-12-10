@@ -110,7 +110,7 @@ The bundle the gravity series records as missing is the bundle associated to the
 
 The distinction that carries the article is between two actions of the same group on the same space. The automorphism action $Q\mapsto\Lambda Q\Lambda^{-1}$ preserves the product, descends to $\mathrm{SO}^{+}(1,3)$, and is the gluing of the frame, the connection, the material sector and every two-sided field. The left action $Q\mapsto\Lambda Q$ preserves neither, does not descend, and is the gluing of the Dirac and Weyl fields, which therefore need the double cover and hence $w_{2}=0$. The corpus's statement that the Dirac field is an element of $\mathbb{B}$ is a statement about the fibre and remains true; the gluing of the Dirac field is not the gluing of the algebra, and that is why the algebra bundle can exist where the spinor bundle cannot.
 
-Boundaries are unchanged. The bundle comes with no metric, no selected frame, no connection and no split into chiral halves; each of those is a separate structure with a separate owner in the corpus.
+Boundaries are unchanged. The bundle comes with no metric, no selected frame, no connection and no split into graded halves; each of those is a separate structure with a separate owner in the corpus.
 
 ## Summary of Notation
 
@@ -126,7 +126,7 @@ Boundaries are unchanged. The bundle comes with no metric, no selected frame, no
 | $\Lambda Q$ | the left regular action; the gluing of one-sided fields |
 | $\tilde E_{\Phi,\imath}$ | the frame field, a section of $P$ where it exists globally |
 | $w_{2}$ | the second Stiefel–Whitney class of $TM$ |
-| $S_{\pm}$ | the two chiral halves of the fibre, the Weyl subspaces |
+| $S_{\pm}$ | the two graded halves of the fibre, the Weyl subspaces |
 
 ## Further Reading
 

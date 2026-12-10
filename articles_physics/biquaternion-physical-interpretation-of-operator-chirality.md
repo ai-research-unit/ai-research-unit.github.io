@@ -231,4 +231,4 @@ The limit is stated once and it is not small: the two values of the basis operat
 - [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html), for the two forms of the equation and the covariance of the pair on the algebra.
 - [The Unpolarized Module of the Biquaternion Algebra](../articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html), for the distinction the limit of this article points to: the left-handed field and its conjugate are not two copies of one thing.
 - [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), for the chiral projectors and the mass selection rule in the physics corpus.
-- [The Two Chiralities of $M_4(\mathbb{C})$](../articles_maths/the-two-chiralities-of-m4c.html), for the comparison with the matrix case.
+- [The Grading Involution of $M_4(\mathbb{C})$](../articles_maths/the-grading-involution-of-m4c.html), for the comparison with the matrix case.

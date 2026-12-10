@@ -6,7 +6,7 @@ A Peirce carrier of a Clifford algebra at a primitive idempotent is a minimal le
 
 Two facts organise the article. First, of the two one-sided families only the left family preserves a left ideal, so the spin representation is intrinsically one-sided: a right multiplication by a rotor does not keep the ideal fixed, and the dual representation requires a minimal right ideal instead. Second, the ideal being simple, the action on it is irreducible and its commutant is a division algebra, so the spin representation has no invariant subspaces and its structure is that of a simple module over a division algebra.
 
-The algebra and the minimal left ideals are *Left Multiplication and the Clifford Module Structure* and *Peirce Carriers and Inner Conjugation*; the operator calculus of the left and the right multiplications is *One-Sided Operators on a Clifford Algebra*; the spinor module and its dimension, the chiral splitting and the complex spin representation are *Spin Representations and Clifford Modules with Inner Conjugation*; the spin group and the double cover are *The Clifford, Pin and Spin Groups with Signed Inner Conjugation* and *The Two-Sided Operators and the Spin Group*. Those constructions are quoted, not repeated; what this article adds is the description of the representation as the one-sided action on the carrier, a minimal left ideal here, with its irreducibility and its commutant. The base is a field $F$ of characteristic not $2$, $m$ is non-degenerate, and the algebra is semisimple.
+The algebra and the minimal left ideals are *Left Multiplication and the Clifford Module Structure* and *Peirce Carriers and Inner Conjugation*; the operator calculus of the left and the right multiplications is *One-Sided Operators on a Clifford Algebra*; the spinor module and its dimension, the graded splitting and the complex spin representation are *Spin Representations and Clifford Modules with Inner Conjugation*; the spin group and the double cover are *The Clifford, Pin and Spin Groups with Signed Inner Conjugation* and *The Two-Sided Operators and the Spin Group*. Those constructions are quoted, not repeated; what this article adds is the description of the representation as the one-sided action on the carrier, a minimal left ideal here, with its irreducibility and its commutant. The base is a field $F$ of characteristic not $2$, $m$ is non-degenerate, and the algebra is semisimple.
 
 ## The One-Sided Action on a Left Ideal
 
@@ -68,7 +68,7 @@ With $e_1^{2} = 1$, $e_2^{2} = -1$ the algebra is $M_2(\mathbb{R})$, the idempot
 
 ### A Minimal Left Ideal in $\mathrm{Cl}_{0,3}(\mathbb{R})$
 
-With $e_j^{2} = -1$ the algebra is $\mathbb{H}\oplus\mathbb{H}$, and a minimal left ideal is four-dimensional over $\mathbb{R}$, carrying one of the two simple modules. The left action is irreducible, the central volume element $\omega$ acts by one of the two scalars $\pm1$, and the spin group acts by left multiplication with kernel $\{\pm1\}$ on this module. The two choices of sign give the two chiral halves.
+With $e_j^{2} = -1$ the algebra is $\mathbb{H}\oplus\mathbb{H}$, and a minimal left ideal is four-dimensional over $\mathbb{R}$, carrying one of the two simple modules. The left action is irreducible, the central volume element $\omega$ acts by one of the two scalars $\pm1$, and the spin group acts by left multiplication with kernel $\{\pm1\}$ on this module. The two choices of sign give the two graded halves.
 
 ### The Rotor and the Two Actions
 

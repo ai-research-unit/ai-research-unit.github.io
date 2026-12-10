@@ -88,7 +88,7 @@ Four groups act naturally on $M_4(\mathbb{C})$ by conjugation, and each gives it
 
 **The irreducibility of the traceless part.** Under $U(4)$ the fifteen traceless dimensions form one carrier. The check is the commutant: the operators commuting with the adjoint action on $\mathfrak{sl}_4$ form a one-dimensional space, so the module is irreducible.
 
-**The two factorised readings.** The factorised copy acts through $\mathbb{C}^4=\mathbb{C}^2\otimes\mathbb{C}^2$, which is the module of the Kronecker factorisation; the block copy acts through $\mathbb{C}^4=S_+\oplus S_-$, which is the splitting into two chiral halves. The first is the reading of the two-sided operators of the biquaternion algebra, one factor for $L$ and one for $R$; the second is the reading of the Peirce corners. They are different actions of different groups and they give different lists.
+**The two factorised readings.** The factorised copy acts through $\mathbb{C}^4=\mathbb{C}^2\otimes\mathbb{C}^2$, which is the module of the Kronecker factorisation; the block copy acts through $\mathbb{C}^4=S_+\oplus S_-$, which is the splitting into two graded halves. The first is the reading of the two-sided operators of the biquaternion algebra, one factor for $L$ and one for $R$; the second is the reading of the Peirce corners. They are different actions of different groups and they give different lists.
 
 ### Which Spin Appears in Which Reading
 
@@ -135,7 +135,7 @@ The four lists were computed as follows. For the principal copy, from the eigenv
 
 Under the principal copy of $SU(2)$, the module $\mathbb{C}^4$ of $M_4(\mathbb{C})$ carries spin $\tfrac32$ and the algebra carries the four integer spins $0,1,2,3$, in dimensions $7+5+3+1$; the traceless part keeps the first three. The top carrier of the algebra has twice the spin of the module, $3$ against $\tfrac32$, as at every $n$.
 
-The algebra admits three further readings. The full unitary group gives two carriers, the scalars and the traceless part. The factorised copy on $\mathbb{C}^2\otimes\mathbb{C}^2$ gives $1+3+3+9$ and reaches spin $2$. The block copy on the two chiral halves gives $8+3+3+2$ and reaches spin $1$, with the only half-integer labels of the algebra in its two off-diagonal corners.
+The algebra admits three further readings. The full unitary group gives two carriers, the scalars and the traceless part. The factorised copy on $\mathbb{C}^2\otimes\mathbb{C}^2$ gives $1+3+3+9$ and reaches spin $2$. The block copy on the two graded halves gives $8+3+3+2$ and reaches spin $1$, with the only half-integer labels of the algebra in its two off-diagonal corners.
 
 **The biquaternion series $0,\tfrac12,1$ is the row $n=2$ of this table**, where the module carries $\tfrac12$ and the algebra carries $0$ and $1$. Raising $n$ to $4$ lengthens the algebra chain to four terms and raises the module to $\tfrac32$; it does not add a single carrier to the biquaternion algebra, which is not a carrier of the principal copy.
 
@@ -146,7 +146,7 @@ The algebra admits three further readings. The full unitary group gives two carr
 | $V_s$ | the carrier of spin $s$, of complex dimension $2s+1$ |
 | $(j_1,j_2)$ | a carrier of $SU(2)\times SU(2)$ |
 | principal copy | the image of $\operatorname{Sym}^3$ in $\mathfrak{gl}_4$ |
-| $S_+,S_-$ | the two chiral halves of $\mathbb{C}^4$ |
+| $S_+,S_-$ | the two graded halves of $\mathbb{C}^4$ |
 | factorised copy | $SU(2)\times SU(2)$ acting on $\mathbb{C}^2\otimes\mathbb{C}^2$ |
 | block copy | $SU(2)\times SU(2)$ acting on $S_+\oplus S_-$ |
 | $\mathfrak{sl}_4(\mathbb{C})$ | the traceless part, of dimension $15$ |

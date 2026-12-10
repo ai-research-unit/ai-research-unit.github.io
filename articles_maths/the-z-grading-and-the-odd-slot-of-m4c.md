@@ -229,5 +229,5 @@ and the five basis operators of the frame are $iL_{\mathrm{pau},e_t}R_{\mathrm{p
 - [Biquaternion Versors and the Orthogonal Group](biquaternion-versors-and-the-orthogonal-group.html), for the even and odd slots of the envelope.
 - [The Vector and the Axial Traces of $M_4(\mathbb{C})$](the-vector-and-the-axial-traces-of-m4c.html), for the two coordinates $L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ and $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$ that the traces read.
 - [The Star and the Conjugate-Linear Operators of $M_4(\mathbb{C})$](the-star-and-the-conjugate-linear-operators-of-m4c.html), for the operation-level form of the odd generators.
-- [The Two Chiralities of $M_4(\mathbb{C})$](the-two-chiralities-of-m4c.html), for the chirality and its relation to the pseudoscalar.
+- [The Grading Involution of $M_4(\mathbb{C})$](the-grading-involution-of-m4c.html), for the chirality and its relation to the pseudoscalar.
 - [Conventions of the Matrix Models](../articles_physics/matrix-representations-conventions.html), for the explicit matrices and the even-part identification, §*The Clifford Structure and the Frame*.

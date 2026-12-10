@@ -338,7 +338,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html</loc>
@@ -2585,11 +2585,11 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/chiral-fermions-in-the-biquaternion-framework.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-chirality-of-a-rotor-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-chirality-of-a-rotor-in-biquaternionic-form.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics/chiral-fermions-in-the-biquaternion-framework.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -2826,6 +2826,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-electron-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-electron-clock-as-a-literal-object.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -4002,7 +4006,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-complex-displaced-singularity-and-the-circle-electron.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html</loc>
@@ -4442,7 +4446,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/special-element-conventions_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/frame-and-metric-conventions_simplified.html</loc>
@@ -6926,11 +6930,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/representation-is-a-function-of-spin_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/electroweak-precision-observables-the-oblique-parameters-s-t-u_simplified.html</loc>
@@ -6949,11 +6953,11 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/chiral-fermions-in-the-biquaternion-framework_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-chirality-of-a-rotor-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-chirality-of-a-rotor-in-biquaternionic-form_simplified.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/chiral-fermions-in-the-biquaternion-framework_simplified.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -8343,6 +8347,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-complex-displaced-singularity-and-the-circle-electron_simplified.html</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-electron-clock-as-a-literal-object_simplified.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z_simplified.html</loc>
@@ -16741,10 +16749,6 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/chirality-is-a-function-of-the-boost.html</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-spin-group-via-4x4-real-matrices.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
@@ -16759,6 +16763,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html</loc>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/chirality-is-a-side-of-the-rotor.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-spin-zero-centre-subspace.html</loc>
@@ -18281,10 +18289,6 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/chirality-is-a-function-of-the-boost-in-m2c.html</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-spin-group-via-4x4-real-matrices-in-m2c.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
@@ -18685,11 +18689,11 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-peirce-su2-and-the-chiral-su2-su2-of-m4c.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-peirce-su2-and-the-grading-su2-su2-of-m4c.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-two-chiralities-of-m4c.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-grading-involution-of-m4c.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
@@ -18745,7 +18749,7 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-three-parameter-frame-group-and-the-chiral-polar-decomposition-of-m4c.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-three-parameter-frame-group-and-its-polar-decomposition-of-m4c.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -18761,7 +18765,7 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-mass-block-and-the-chiral-polar-decomposition-of-m4c.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-mass-block-and-its-polar-decomposition-of-m4c.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
@@ -19185,7 +19189,7 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-two-chiralities-of-m6c.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-grading-involution-of-m6c.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
@@ -19221,7 +19225,7 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-mass-block-and-the-chiral-polar-decomposition-of-m6c.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-mass-block-and-its-polar-decomposition-of-m6c.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>

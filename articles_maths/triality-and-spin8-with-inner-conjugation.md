@@ -7,7 +7,7 @@ For every $n$ the vector representation of the orthogonal group and the two half
 
 This article describes the three eight-dimensional representations, the trilinear form that couples them, the octonionic construction in which the symmetry is visible, the fixed-point subgroup under the automorphism, and the reason the accident is confined to eight dimensions. The last point matters for the rest of the corpus: triality is the origin of many of the exceptional structures attached to the octonions, and it is the reason the octonionic plane and the exceptional groups appear where they do.
 
-The Clifford algebra, the $k$-vectors, the volume element and reversion are from *Clifford Algebras* and *Clifford Algebras in Finite Dimensions*; the spinor module as a minimal left ideal, the chiral splitting and the reality of the spinor module are from *Peirce Carriers and Inner Conjugation* and *Real Spinors and Reality Conditions with Inner Conjugation*; the spinor modules, their weights and the branching rule are from *Spin Representations and Clifford Modules with Inner Conjugation* and *Spin Representations of the Orthogonal Lie Algebra with Inner Conjugation*; the low-dimensional table and the algebra $\mathrm{Cl}_{8,0}\cong M_{16}(\mathbb{R})$ are from *Clifford Algebras in Finite Dimensions* and *The Low-Dimensional Spin Groups and the Exceptional Isomorphisms with Inner Conjugation*; the root systems, the Dynkin diagrams and their automorphisms are from *Root Systems and Classification*. Nothing owned by those entries is re-derived.
+The Clifford algebra, the $k$-vectors, the volume element and reversion are from *Clifford Algebras* and *Clifford Algebras in Finite Dimensions*; the spinor module as a minimal left ideal, the graded splitting and the reality of the spinor module are from *Peirce Carriers and Inner Conjugation* and *Real Spinors and Reality Conditions with Inner Conjugation*; the spinor modules, their weights and the branching rule are from *Spin Representations and Clifford Modules with Inner Conjugation* and *Spin Representations of the Orthogonal Lie Algebra with Inner Conjugation*; the low-dimensional table and the algebra $\mathrm{Cl}_{8,0}\cong M_{16}(\mathbb{R})$ are from *Clifford Algebras in Finite Dimensions* and *The Low-Dimensional Spin Groups and the Exceptional Isomorphisms with Inner Conjugation*; the root systems, the Dynkin diagrams and their automorphisms are from *Root Systems and Classification*. Nothing owned by those entries is re-derived.
 
 ## The Three Representations of Dimension Eight
 
@@ -141,7 +141,7 @@ The other two legs satisfy $m_2(x,y)=m_1(x^{\natural},y)$ and $m_3(x,y)=m_1(x,y^
 
 **Theorem.** The triality automorphism permutes the vector representation and the two half-spinor representations, and therefore:
 
-1. it permutes the two chiralities of the spinor module, so that chirality is not an invariant of the group but of the choice of a leg;
+1. it permutes the two graded halves of the spinor module, so that chirality is not an invariant of the group but of the choice of a leg;
 2. it carries the vector representation of $SO(8)$ to a representation that does not descend to $SO(8)$, namely to a half-spinor representation;
 3. it acts on the centre $\{\pm1\}$ trivially.
 

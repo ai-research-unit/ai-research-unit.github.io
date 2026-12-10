@@ -5,7 +5,7 @@
 
 A spin manifold carries a spinor bundle, and the geometric datum that differentiates its sections is the **spin connection**, the lift of the Levi-Civita connection along the double covering $\operatorname{Spin}(n)\to SO(n)$. This article treats the spin connection as an operator and the first-order operator it defines, the **spinor operator**, whose contraction with the Clifford multiplication is the Cauchy–Riemann operator of the manifold. The distinction from the structure article is deliberate: *Spin Geometry* constructs the spin structure, the spinor bundle and the operator, and the present article separates the two operators that make it up, states their compatibility, and reads the geometry that the chosen metric forces on them.
 
-The spin connection is the unique connection on the spinor bundle that is compatible with the Levi-Civita connection, with the Hermitian form on the spinors and with the Clifford multiplication. Its curvature is the lift of the Riemann curvature to the spin bundle, a two-form with values in the bivectors, and it is the object that the Weitzenböck identity of *Spin Geometry* evaluates on the spinors. The operator it defines is elliptic with symbol the Clifford multiplication, it is formally self-adjoint for a closed manifold, and it is odd for the chirality grading in even dimension. Its square is the connection Laplacian plus a quarter of the scalar curvature, the Lichnerowicz formula, and the formula shows that the operator is a distance-reading: the curvature term is the scalar curvature of the chosen metric, so the whole analytic behaviour of the operator is decided by the metric and not by the topology alone.
+The spin connection is the unique connection on the spinor bundle that is compatible with the Levi-Civita connection, with the Hermitian form on the spinors and with the Clifford multiplication. Its curvature is the lift of the Riemann curvature to the spin bundle, a two-form with values in the bivectors, and it is the object that the Weitzenböck identity of *Spin Geometry* evaluates on the spinors. The operator it defines is elliptic with symbol the Clifford multiplication, it is formally self-adjoint for a closed manifold, and it is odd for the grading in even dimension. Its square is the connection Laplacian plus a quarter of the scalar curvature, the Lichnerowicz formula, and the formula shows that the operator is a distance-reading: the curvature term is the scalar curvature of the chosen metric, so the whole analytic behaviour of the operator is decided by the metric and not by the topology alone.
 
 ## The Spin Connection
 
@@ -91,7 +91,7 @@ the tangent vector being identified with the cotangent vector through $g$. The s
 
 **Proof.** A change of orthonormal frame acts by a pointwise orthogonal transformation $a$, which sends $\sum_ic(e_i)\nabla_{e_i}$ to $\sum_i c(ae_i)\nabla_{ae_i}=\sum_ic(e_i)\nabla_{e_i}$ because the Clifford action is isometric and the connection is the associated one; the symbol is the highest-order part, computed by freezing the coefficients; $c(\zeta)^2=-g(\zeta,\zeta)\operatorname{id}$ is invertible for $\zeta\neq0$; and the square of a first-order operator with invertible symbol is elliptic of order two.
 
-**Proposition (parity).** The operator $D$ is a graded operator of odd parity with respect to the chirality grading: for $n$ even the spinor bundle splits as $\mathcal{S}=\mathcal{S}^+\oplus\mathcal{S}^-$ with $c(v)$ exchanging the summands, and $D$ splits as
+**Proposition (parity).** The operator $D$ is a graded operator of odd parity with respect to the grading: for $n$ even the spinor bundle splits as $\mathcal{S}=\mathcal{S}^+\oplus\mathcal{S}^-$ with $c(v)$ exchanging the summands, and $D$ splits as
 
 $$
 D = \begin{pmatrix} 0 & D^- \\ D^+ & 0\end{pmatrix},
@@ -100,7 +100,7 @@ $$
 
 For $n$ odd there is no such splitting over the Clifford algebra, and $D$ carries the single spinor bundle to itself.
 
-**Proof.** The statement is the module theory of the spin representations of *Spin Geometry*: the chirality operator is central in even dimension and acts on $\Delta_n$ with eigenvalues $\pm1$, and $c(v)$ anticommutes with it, so it exchanges the eigenspaces; in odd dimension $c(v)$ commutes with the volume element, which is then a scalar on the irreducible module and gives no splitting.
+**Proof.** The statement is the module theory of the spin representations of *Spin Geometry*: the grading operator is central in even dimension and acts on $\Delta_n$ with eigenvalues $\pm1$, and $c(v)$ anticommutes with it, so it exchanges the eigenspaces; in odd dimension $c(v)$ commutes with the volume element, which is then a scalar on the irreducible module and gives no splitting.
 
 ### Self-Adjointness and the Square
 
@@ -150,7 +150,7 @@ For $n=2$ the spinor bundle has rank two and splits into two complex line bundle
 
 ## Summary
 
-The **spin connection** $\nabla^{\mathrm{S}}$ is the unique connection on the spinor bundle induced by the Levi-Civita connection through the spin structure; its connection form is $\omega^{\mathrm{S}}=\tfrac14\sum_{i,j}\omega_{ij}c(e_i)c(e_j)$ with values in the bivectors, it is compatible with the Hermitian form and with the Clifford multiplication, and its curvature is the lift $R^{\mathrm{S}}=\tfrac14\sum_{i,j}R_{ij}c(e_i)c(e_j)$ of the Riemann curvature. The **spinor operator** is the contraction $D=c\circ\nabla^{\mathrm{S}}=\sum_ic(e_i)\nabla^{\mathrm{S}}_{e_i}$, a first-order elliptic operator with symbol the Clifford multiplication $c(\zeta)$; it is formally self-adjoint on a closed manifold, and it is odd for the chirality grading in even dimension, splitting into the two chiral operators $D^\pm$. Its square satisfies the **Lichnerowicz formula** $D^2=\nabla^*\nabla+\tfrac14\operatorname{scal}$, so the operator reads the scalar curvature of the chosen metric and a closed spin manifold of positive scalar curvature has no harmonic spinors. The operator is not conformally invariant; under a conformal change it acquires a zeroth-order term, and the conformally invariant operator built from it is the subject of *The Twistor Operator* and *The Penrose Operator*. The analytic theory of the operator and the index of its chiral part belong to Part III and to the index theory of this part, and are cited.
+The **spin connection** $\nabla^{\mathrm{S}}$ is the unique connection on the spinor bundle induced by the Levi-Civita connection through the spin structure; its connection form is $\omega^{\mathrm{S}}=\tfrac14\sum_{i,j}\omega_{ij}c(e_i)c(e_j)$ with values in the bivectors, it is compatible with the Hermitian form and with the Clifford multiplication, and its curvature is the lift $R^{\mathrm{S}}=\tfrac14\sum_{i,j}R_{ij}c(e_i)c(e_j)$ of the Riemann curvature. The **spinor operator** is the contraction $D=c\circ\nabla^{\mathrm{S}}=\sum_ic(e_i)\nabla^{\mathrm{S}}_{e_i}$, a first-order elliptic operator with symbol the Clifford multiplication $c(\zeta)$; it is formally self-adjoint on a closed manifold, and it is odd for the grading in even dimension, splitting into the two graded operators $D^\pm$. Its square satisfies the **Lichnerowicz formula** $D^2=\nabla^*\nabla+\tfrac14\operatorname{scal}$, so the operator reads the scalar curvature of the chosen metric and a closed spin manifold of positive scalar curvature has no harmonic spinors. The operator is not conformally invariant; under a conformal change it acquires a zeroth-order term, and the conformally invariant operator built from it is the subject of *The Twistor Operator* and *The Penrose Operator*. The analytic theory of the operator and the index of its graded part belong to Part III and to the index theory of this part, and are cited.
 
 ## Summary of Notation
 
@@ -158,14 +158,14 @@ The **spin connection** $\nabla^{\mathrm{S}}$ is the unique connection on the sp
 |---|---|
 | $(M,g)$, $n$ | Riemannian spin manifold and its dimension |
 | $P_{\operatorname{Spin}}(M)$, $\mathcal{S}$ | Spin structure and spinor bundle |
-| $\Delta_n$, $\mathcal{S}^\pm$ | Spin module and its chiral halves for $n$ even |
+| $\Delta_n$, $\mathcal{S}^\pm$ | Spin module and its graded halves for $n$ even |
 | $c(v)$ | Clifford multiplication, $c(v)^2=-g(v,v)\operatorname{id}$ |
 | $\nabla$, $\omega_{ij}=g(\nabla e_i,e_j)$ | Levi-Civita connection and its connection form |
 | $\nabla^{\mathrm{S}}$, $\omega^{\mathrm{S}}=\tfrac14\sum\omega_{ij}c(e_i)c(e_j)$ | Spin connection and spin connection form |
 | $R$, $R^{\mathrm{S}}=\tfrac14\sum R_{ij}c(e_i)c(e_j)$ | Riemann curvature and spin curvature |
 | $h$ | Hermitian form on the spinors, $c(v)^*=-c(v)$ |
 | $D=c\circ\nabla^{\mathrm{S}}=\sum_ic(e_i)\nabla^{\mathrm{S}}_{e_i}$ | Spinor operator, the Cauchy–Riemann operator of the manifold |
-| $D^\pm$ | Chiral parts for $n$ even |
+| $D^\pm$ | Graded parts for $n$ even |
 | $\operatorname{scal}$, $\nabla^*\nabla$ | Scalar curvature and connection Laplacian |
 | $\hat g=\Omega^2g$ | Conformal change of the metric |
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The subject.** This article fixes the two objects of its title at the row of the operators. A carrier element of the row is an element of a minimal left ideal of $\operatorname{End}(\mathbb{B})$, with four complex coordinates; a two-half element is an element of the sum of a minimal left ideal and a minimal right ideal, with eight. The two chiralities are the two summands, and the chirality operator is the difference of their projections.
+**The subject.** This article fixes the two objects of its title at the row of the operators. A carrier element of the row is an element of a minimal left ideal of $\operatorname{End}(\mathbb{B})$, with four complex coordinates; a two-half element is an element of the sum of a minimal left ideal and a minimal right ideal, with eight. The two graded halves are the two summands, and the chirality operator is the difference of their projections.
 
 **The order of the article.** *The Carrier of the Row* fixes the carrier element and its four coordinates; *The Two Halves and Their Sum* builds the sum and proves it direct; *The Chirality Operator* defines the difference of the projections and computes its square; *The Action of the Copy* reads the two halves in the weight basis; *The Invariants* treats the forms and their pairing; *The Comparison with the Elements* counts the components.
 
@@ -36,7 +36,7 @@ Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\v
 
 *Proof.* A direct sum gives unique coordinates; the two projections keep one summand and annihilate the other.
 
-**The reading.** The doubling here is not the passage from a complex dimension to a real one. It is the addition of the other side of the algebra, and the two sides are the two chiralities.
+**The reading.** The doubling here is not the passage from a complex dimension to a real one. It is the addition of the other side of the algebra, and the two sides are the two graded halves.
 
 ## The Chirality Operator
 

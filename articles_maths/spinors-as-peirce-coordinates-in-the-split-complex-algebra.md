@@ -38,7 +38,7 @@ equivalently the single nonzero scalar $Q_{+}$ or $Q_{-}$.
 
 ## No Chirality
 
-A chiral split of a column requires two entries of the same column, one for each sign of a grading. Here each column has only one nonzero entry, so there is nothing to split. The two columns belong to the two factors of $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$; they are not two chiralities of one spinor.
+A graded split of a column requires two entries of the same column, one for each sign of a grading. Here each column has only one nonzero entry, so there is nothing to split. The two columns belong to the two factors of $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$; they are not two graded halves of one spinor.
 
 **The element is not a two-component spinor.** The pair $(Q_{+},Q_{-})$ has two components, but it is the element of the algebra, not a column. Calling it a spinor would identify the element with one of its columns, which the decomposition does not do.
 
@@ -52,7 +52,7 @@ A spinor is not an element of $\mathbb{C}_{\mathrm{spl}}$; the element is the pa
 
 ## Summary
 
-The Peirce coordinates of the split-complex algebra are $Q_{\pm}=q\pm q'$, and the two columns are $(Q_{+},0)$ and $(0,Q_{-})$. A spinor is one of these columns, equivalently the single scalar $Q_{+}$ or $Q_{-}$. The basis is canonical, the frame group is trivial, there is no chiral split and no half-angle. The pair $(Q_{+},Q_{-})$ is the element, not a spinor.
+The Peirce coordinates of the split-complex algebra are $Q_{\pm}=q\pm q'$, and the two columns are $(Q_{+},0)$ and $(0,Q_{-})$. A spinor is one of these columns, equivalently the single scalar $Q_{+}$ or $Q_{-}$. The basis is canonical, the frame group is trivial, there is no graded split and no half-angle. The pair $(Q_{+},Q_{-})$ is the element, not a spinor.
 
 ## Summary of Notation
 

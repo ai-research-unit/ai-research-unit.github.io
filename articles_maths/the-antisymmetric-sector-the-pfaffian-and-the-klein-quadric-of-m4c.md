@@ -10,7 +10,7 @@ $$
 
 a quadratic form in the entries with $\mathrm{Pf}(A)^{2}=\det A$. The vanishing of the Pfaffian is the condition for the corresponding two-form to be decomposable, and the six coordinates $p_{ij}$ of a decomposable two-form are the **Plücker coordinates** of a line in $\mathbb{P}^{3}$. The Pfaffian quadric in $\mathbb{P}^{5}$ is therefore the Grassmannian of lines in $\mathbb{P}^{3}$, the **Klein quadric**, a smooth quadric of dimension four with two rulings.
 
-This article states the identification, the Pfaffian and its invariance, the rank criterion, the Hodge star and the self-dual splitting, the Klein quadric and the Plücker relation, and the two rulings. The determinant and the singular set of the full algebra are *The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$*; the two chiral $\mathfrak{su}_2$'s of the frame are *The Peirce $\mathfrak{su}_2$ and the Chiral $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*, and the relation between them and the splitting below is stated, not reproved.
+This article states the identification, the Pfaffian and its invariance, the rank criterion, the Hodge star and the self-dual splitting, the Klein quadric and the Plücker relation, and the two rulings. The determinant and the singular set of the full algebra are *The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$*; the two chiral $\mathfrak{su}_2$'s of the frame are *The Peirce $\mathfrak{su}_2$ and the Grading $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*, and the relation between them and the splitting below is stated, not reproved.
 
 ## The Antisymmetric Sector
 
@@ -163,7 +163,7 @@ so $\operatorname{tr}(A^{2})=-2\sum_{i<j}a_{ij}^{2}$ for $A=\sum a_{ij}e_{i}\wed
 
 **The determinant.** The determinant of an antisymmetric matrix is the square of its Pfaffian, so on the sector the determinant is a perfect square. The singular set of the sector is the Pfaffian quadric, of dimension $4$ in $\mathbb{P}^{5}$, and not a hypersurface of the same type as the singular set $\{\det=0\}$ of the full algebra.
 
-**The chiral reading.** The two three-dimensional halves $\Lambda^{2}_{\pm}$ are the two chiral pieces of the rotation algebra, and each is an $\mathfrak{sl}_2$. The frame of the algebra carries another pair of $\mathfrak{su}_2$'s, the Peirce chain and the chiral pair of *The Peirce $\mathfrak{su}_2$ and the Chiral $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*; the two pairs are different subalgebras. The star splitting is attached to the metric and the antisymmetric sector, the Peirce splitting to the idempotents and the frame.
+**The chiral reading.** The two three-dimensional halves $\Lambda^{2}_{\pm}$ are the two chiral pieces of the rotation algebra, and each is an $\mathfrak{sl}_2$. The frame of the algebra carries another pair of $\mathfrak{su}_2$'s, the Peirce chain and the chiral pair of *The Peirce $\mathfrak{su}_2$ and the Grading $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*; the two pairs are different subalgebras. The star splitting is attached to the metric and the antisymmetric sector, the Peirce splitting to the idempotents and the frame.
 
 **The rank and the idempotents.** An antisymmetric matrix is never an idempotent except zero, and its rank is even; the rank stratification of the sector is $0$, $2$ and $4$, against the five spectral strata of the full algebra. The two stratifications meet at the zero matrix only.
 
@@ -200,7 +200,7 @@ The antisymmetric sector $\Lambda^{2}\mathbb{C}^{4}$ is six-dimensional, is the 
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the coefficient basis, the four left matrices and the transpose as the quaternion conjugation.
 - [$M_4(\mathbb{C})$ Axis-Free Representation: Operators](m4c-axis-free-representation-operators.html), for the sixteen two-sided operators in the coefficient frame, their signs and their composition.
 - [The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$](the-forms-the-norms-and-the-singular-set-of-m4c.html), for the determinant and the singular set of the full algebra.
-- [The Peirce $\mathfrak{su}_2$ and the Chiral $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$](the-peirce-su2-and-the-chiral-su2-su2-of-m4c.html), for the other pair of chiral subalgebras.
+- [The Peirce $\mathfrak{su}_2$ and the Grading $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$](the-peirce-su2-and-the-grading-su2-su2-of-m4c.html), for the other pair of chiral subalgebras.
 - [The Geometry of the Idempotents of $M_4(\mathbb{C})$](the-geometry-of-the-idempotents-of-m4c.html), for the Grassmannians and the flag variety.
 - [The Adjoint Action, the Orbits and the Flag Variety of $M_4(\mathbb{C})$](the-adjoint-action-the-orbits-and-the-flag-variety-of-m4c.html), for the Grassmannians $\operatorname{Gr}(1,4)$ and $\operatorname{Gr}(2,4)$.
 - [The Determinant and Alternating Forms](the-determinant-and-alternating-forms.html), for the determinant and the exterior algebra.

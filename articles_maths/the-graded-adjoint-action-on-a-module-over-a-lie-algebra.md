@@ -127,7 +127,7 @@ Let $V$ be odd and let $M = \Lambda(V)$ be the exterior algebra with its natural
 
 ### The Clifford Module
 
-Let $M$ be a Clifford module with the two chiralities $M^{\pm}$; the parity operator is the chirality operator, the action of the orthogonal Lie algebra is graded, and the graded action is a self-adjoint operator on the odd generators and an anti-self-adjoint operator on the even ones; the sign rule is the one of the Clifford relations of *Spin Representations and Clifford Modules with Inner Conjugation*.
+Let $M$ be a Clifford module with the two graded halves $M^{\pm}$; the parity operator is the chirality operator, the action of the orthogonal Lie algebra is graded, and the graded action is a self-adjoint operator on the odd generators and an anti-self-adjoint operator on the even ones; the sign rule is the one of the Clifford relations of *Spin Representations and Clifford Modules with Inner Conjugation*.
 
 ### The Trivial Grading
 

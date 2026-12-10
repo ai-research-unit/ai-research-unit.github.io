@@ -110,7 +110,7 @@ $$
 P_{\pm}=\tfrac12(I\pm -iR_{\vec e_z})=\tfrac12(I\mp iL_{e_t}R_{\vec e_z})
 $$
 
-are the chiral projectors. The square makes $-iR_{\vec e_z}$ diagonalisable with eigenvalues $\pm1$; the vanishing trace makes the two eigenspaces equal in dimension, so $\operatorname{rank}P_{\pm}=2$. Both facts are algebraic: neither invokes a Hermitian structure, which the frame does not supply. The label $5$ is the historical one; in four dimensions the fifth frame operator is the product of the four vector basis operators, and it is the pseudoscalar of the Clifford algebra, the reference-frame operator of the chirality.
+are the grading projectors. The square makes $-iR_{\vec e_z}$ diagonalisable with eigenvalues $\pm1$; the vanishing trace makes the two eigenspaces equal in dimension, so $\operatorname{rank}P_{\pm}=2$. Both facts are algebraic: neither invokes a Hermitian structure, which the frame does not supply. The label $5$ is the historical one; in four dimensions the fifth frame operator is the product of the four vector basis operators, and it is the pseudoscalar of the Clifford algebra, the reference-frame operator of the chirality.
 
 **The trace orthogonality.** The sixteen two-sided basis operators $L_{e_\mu} R_{e_\nu}$, up to nonzero scalars, are the sixteen graded products: the identity $L_{e_t}R_{e_t}=I$, the four vector operators $iL_{e_\mu}R_{\vec e_{\nu(\mu)}}$, the six bivector products $\tfrac12[iL_{e_\mu}R_{\vec e_{\nu(\mu)}},iL_{e_\nu}R_{\vec e_{\nu(\nu)}}]$, the half-commutator of the $\mu$-th and $\nu$-th generators, the four trivector products $iL_{e_\mu}R_{\vec e_{\nu(\mu)}}\,iL_{e_\nu}R_{\vec e_{\nu(\nu)}}\,iL_{e_\rho}R_{\vec e_{\nu(\rho)}}$, the antisymmetrised triple product of three generators, and the pseudoscalar $-iR_{\vec e_z}$. They satisfy
 
@@ -217,7 +217,7 @@ The Dirac algebra is $\mathrm{Cl}(1,3)$, of real dimension $16$, isomorphic to $
 | $iL_{e_\mu}R_{\vec e_{\nu(\mu)}}$, $-iL_{e_t}R_{\vec e_z}$ | the five frame operators, $iR_{\vec e_x}=iL_{e_t}R_{\vec e_x}$ and $-iR_{\vec e_z}=-iL_{e_t}R_{\vec e_z}$ being the two shorthands; $-iL_{e_t}R_{\vec e_z}=i\,iL_{e_t}R_{\vec e_x}\,iL_{\vec e_x}R_{\vec e_y}\,iL_{\vec e_y}R_{\vec e_y}\,iL_{\vec e_z}R_{\vec e_y}$ is the product of the four; the four obey the anticommutation relation with the signs $\varepsilon=(1,-1,-1,-1)$ |
 | $\tfrac12[iL_{e_\mu}R_{\vec e_{\nu(\mu)}},iL_{e_\nu}R_{\vec e_{\nu(\nu)}}]$ | the six bivector products |
 | $iL_{e_\mu}R_{\vec e_{\nu(\mu)}}\,iL_{e_\nu}R_{\vec e_{\nu(\nu)}}\,iL_{e_\rho}R_{\vec e_{\nu(\rho)}}$ | the four trivector products |
-| $P_{\pm}$ | the chiral projectors $\tfrac12(I\pm -iR_{\vec e_z})=\tfrac12(I\mp iL_{e_t}R_{\vec e_z})$ |
+| $P_{\pm}$ | the grading projectors $\tfrac12(I\pm -iR_{\vec e_z})=\tfrac12(I\mp iL_{e_t}R_{\vec e_z})$ |
 | $\Gamma$ | the Clifford group |
 | $L_{e_\mu} R_{e_\nu}$ | the sixteen two-sided basis operators, whose products up to scalars are the sixteen graded products |
 

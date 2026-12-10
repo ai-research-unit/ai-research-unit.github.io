@@ -38,7 +38,7 @@ equivalently the single nonzero scalar $\breve Q_{+}$ or $\breve Q_{-}$.
 
 ## No Chirality
 
-A chiral split of a column requires two columns of the same row, one for each sign of a grading. Here each row has only one nonzero entry, so there is nothing to split. The two rows belong to the two factors of $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$; they are not two chiralities of one spinor.
+A graded split of a column requires two columns of the same row, one for each sign of a grading. Here each row has only one nonzero entry, so there is nothing to split. The two rows belong to the two factors of $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$; they are not two graded halves of one spinor.
 
 **The element is not a two-component spinor.** The pair $(\breve Q_{+},\breve Q_{-})$ has two components, but it is the element of the algebra, not a column. Calling it a spinor would identify the element with one of its columns, which the decomposition does not do.
 
@@ -52,7 +52,7 @@ A spinor is not an element of $\mathbb{B}_{\mathrm{red}}$; the element is the pa
 
 ## Summary
 
-The Peirce coordinates of the reduced biquaternion algebra are $\breve Q_{\pm}=u\pm v$, and the two columns are $(\breve Q_{+},0)$ and $(0,\breve Q_{-})$. A spinor is one of these columns, equivalently the single complex scalar $\breve Q_{+}$ or $\breve Q_{-}$. The basis is canonical, the frame group is trivial, there is no chiral split and no half-angle. The pair $(\breve Q_{+},\breve Q_{-})$ is the element, not a spinor.
+The Peirce coordinates of the reduced biquaternion algebra are $\breve Q_{\pm}=u\pm v$, and the two columns are $(\breve Q_{+},0)$ and $(0,\breve Q_{-})$. A spinor is one of these columns, equivalently the single complex scalar $\breve Q_{+}$ or $\breve Q_{-}$. The basis is canonical, the frame group is trivial, there is no graded split and no half-angle. The pair $(\breve Q_{+},\breve Q_{-})$ is the element, not a spinor.
 
 ## Summary of Notation
 

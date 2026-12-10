@@ -4,7 +4,7 @@
 
 A single matrix carries the whole frame of $M_6(\mathbb{C})$: a root of unity $H$ with $H^6=I$ and six distinct eigenvalues. Its six eigenspaces are six lines, and the six Lagrange projectors onto them are idempotent, orthogonal and complete. The root is read as the sum $H=\sum_k\omega_kP_k$ of its idempotents with the sixth roots of unity as coefficients; the coefficients grade the algebra by $\mathbb{Z}/6$; and the cube $H^3$ is the chirality involution. **No second object is primitive.** The idempotents are functions of $H$ alone, and the root is the only input.
 
-The article fixes the root, the Lagrange formula, the grading and the root set, in that order. It assumes the algebra $M_6(\mathbb{C})$ — the basis $E_{ij}$, the product rule $E_{ij}E_{kl}=\delta_{jk}E_{il}$, the trace and the determinant — which is *The Matrix Algebra $M_6(\mathbb{C})$*. It uses no form, no norm and no topology. The Peirce decomposition that the six lines induce is *The Peirce Decomposition of $M_6(\mathbb{C})$*; the frame and its frame group are *The Frame, the Simple Nilpotents and the Frame Group of $M_6(\mathbb{C})$*; the two chiralities are *The Two Chiralities of $M_6(\mathbb{C})$*; the spectral theory of an element with repeated eigenvalues, where the Lagrange formula degenerates, is *Spectral Theory and the Spectral Projectors of $M_6(\mathbb{C})$*.
+The article fixes the root, the Lagrange formula, the grading and the root set, in that order. It assumes the algebra $M_6(\mathbb{C})$ — the basis $E_{ij}$, the product rule $E_{ij}E_{kl}=\delta_{jk}E_{il}$, the trace and the determinant — which is *The Matrix Algebra $M_6(\mathbb{C})$*. It uses no form, no norm and no topology. The Peirce decomposition that the six lines induce is *The Peirce Decomposition of $M_6(\mathbb{C})$*; the frame and its frame group are *The Frame, the Simple Nilpotents and the Frame Group of $M_6(\mathbb{C})$*; the two graded halves are *The Grading Involution of $M_6(\mathbb{C})$*; the spectral theory of an element with repeated eigenvalues, where the Lagrange formula degenerates, is *Spectral Theory and the Spectral Projectors of $M_6(\mathbb{C})$*.
 
 The construction is root-first. The biquaternion articles build the frame from two anticommuting roots of $+1$; here one root of order six supplies all six idempotents, and the order-two case is a specialisation, not a second ingredient. That contrast is stated in §*The Order-Two Case*.
 
@@ -289,7 +289,7 @@ $$
 \mathbb{C}^6=V_1\oplus V_3\oplus V_5\oplus V_2\oplus V_4\oplus V_6
 $$
 
-into the **even** and **odd** halves. The odd part consists of the entries that exchange the two halves. This is the $3+3$ split of *The Two Chiralities of $M_6(\mathbb{C})$*.
+into the **even** and **odd** halves. The odd part consists of the entries that exchange the two halves. This is the $3+3$ split of *The Grading Involution of $M_6(\mathbb{C})$*.
 
 **The $\mathbb{Z}/3$ quotient.** Put
 
@@ -455,7 +455,7 @@ The root set is one conjugacy class of $PGL_6$, of complex dimension $30=35-5$; 
 - [The Matrix Algebra $M_6(\mathbb{C})$](the-matrix-algebra-m6c.html), for the product, the trace, the determinant and the group $PGL_6$.
 - [The Peirce Decomposition of $M_6(\mathbb{C})$](the-peirce-decomposition-of-m6c.html), for the decomposition of $M_6$ by the six projectors and the coarse split by one of them.
 - [The Frame, the Simple Nilpotents and the Frame Group of $M_6(\mathbb{C})$](the-frame-the-simple-nilpotents-and-the-frame-group-of-m6c.html), for the nilpotents $E_{12},\dots,E_{56}$ and the five-parameter frame group.
-- [The Two Chiralities of $M_6(\mathbb{C})$](the-two-chiralities-of-m6c.html), for the $3+3$ split and the mass block.
+- [The Grading Involution of $M_6(\mathbb{C})$](the-grading-involution-of-m6c.html), for the $3+3$ split and the mass block.
 - [Primitive Idempotents and Minimal Left Ideals](primitive-idempotents-and-minimal-left-ideals.html), for the general theory of the idempotents and the modules they generate.
 - [Idempotents and Involutions of an Algebra](idempotents-and-involutions-of-an-algebra.html), for the correspondence between idempotents and involutions in the general case.
 - [Complementary Idempotents and the Peirce Decomposition](complementary-idempotents-and-the-peirce-decomposition.html), for the Peirce decomposition relative to a complete orthogonal family.

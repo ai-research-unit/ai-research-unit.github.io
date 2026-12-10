@@ -6,7 +6,7 @@
 
 The article proves the polar decomposition, identifies the singular value decomposition, describes the singular case and the manifold $GL_4/U(4)$, states the exponential form and the Cartan decomposition, and identifies the $*$-unitary factor as the closest $*$-unitary to $A$.
 
-The positive definite form is *The Involution and the Hermitian Structure of $M_4(\mathbb{C})$*; the singular values and the norms are *The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$*; the exponential form is *The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates*; the mass-block version is *The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$*.
+The positive definite form is *The Involution and the Hermitian Structure of $M_4(\mathbb{C})$*; the singular values and the norms are *The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$*; the exponential form is *The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates*; the mass-block version is *The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$*.
 
 ## The Polar Decomposition
 
@@ -323,5 +323,5 @@ $$
 - [The Involution and the Hermitian Structure of $M_4(\mathbb{C})$](the-involution-and-the-hermitian-structure-of-m4c.html), for the positive definite form and the $*$-unitary group.
 - [The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$](the-forms-the-norms-and-the-singular-set-of-m4c.html), for the singular values and the norms.
 - [The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates](the-polar-decomposition-of-m4c-in-exponential-coordinates.html), for the other ordering $e^He^{iK}$.
-- [The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-the-chiral-polar-decomposition-of-m4c.html), for the chiral version.
+- [The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$](the-mass-block-and-its-polar-decomposition-of-m4c.html), for the chiral version.
 - [$M_4(\mathbb{C})$ Axis-Free Representation: Operators](m4c-axis-free-representation-operators.html), for the sixteen two-sided operators, which are signed permutation matrices and therefore orthogonal, so each is its own polar factor.

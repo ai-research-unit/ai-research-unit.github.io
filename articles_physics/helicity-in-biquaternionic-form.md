@@ -251,7 +251,7 @@ The operator, by contrast, is continuous through the limit: it never divides by 
 
 The two words name different things and coincide at one mass.
 
-**Chirality** is the eigenvalue of the chirality basis operator $\xi=-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier that carries one chiral half to minus itself and the other to plus itself. It is not a central sign but a slot: it acts on the right, a product takes the value of its right factor, and a left multiplication keeps the value. It is Lorentz invariant with or without a mass, because it commutes with the six Lorentz basis operators (*Chiral Fermions in the Biquaternion Framework*).
+**Chirality** is the eigenvalue of the chirality basis operator $\xi=-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier that carries one eigenspace to minus itself and the other to plus itself. It is not a central sign but a slot: it acts on the right, a product takes the value of its right factor, and a left multiplication keeps the value. It is Lorentz invariant with or without a mass, because it commutes with the six Lorentz basis operators (*Chiral Fermions in the Biquaternion Framework*).
 
 **Helicity** is the eigenvalue of $\digamma_{\mathrm{hlc}}$, a projection on the momentum, fixed by the little group and dependent on it.
 
