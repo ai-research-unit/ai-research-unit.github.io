@@ -2,7 +2,7 @@
 
 ## Status
 
-Internal working note, 2026-12-05. Companion to [Migration Standard](migration-standard-approximations.html) and [Migration Primordial](migration-primordial-approximations.html), which move articles between places; this note moves prose between kinds. The two are independent: a file can keep its address and change its prose, and a file can be re-parented and keep its prose.
+Internal working note, 2026-12-05. Companion to Migration Standard and Migration Primordial, which move articles between places; this note moves prose between kinds. The two are independent: a file can keep its address and change its prose, and a file can be re-parented and keep its prose.
 
 **Not applied.** No article has been migrated under this style. The note is a specification and a measurement, and its claims are checkable against any single article without touching the corpus.
 
@@ -179,8 +179,8 @@ The markers below are the four strings that identify the accounting classes with
 
 ## Further Reading
 
-[Migration Standard: Where Each Article of the Three Standard Approximation Categories Goes](migration-standard-approximations.html).
-[Migration Primordial: Dissolving the Five Approximation Categories](migration-primordial-approximations.html).
+Migration Standard: Where Each Article of the Three Standard Approximation Categories Goes.
+Migration Primordial: Dissolving the Five Approximation Categories.
 [Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination](../articles_physics/criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html).
 [Five Steps from a Lagrangian to Fluid Equations](../articles_physics/five-steps-from-a-lagrangian-to-fluid-equations.html).
 [The Relativistic Quantum Space as a Fluid](../articles_physics/the-relativistic-quantum-space-as-a-fluid.html).

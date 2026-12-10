@@ -1,6 +1,6 @@
 # __The Third Polarization and the Self-Dual Split of the Massive Field Strength__
 
-----> <a href="the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

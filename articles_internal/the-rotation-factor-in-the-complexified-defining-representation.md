@@ -967,15 +967,15 @@ So the vector display is the spinor display *squared*, in the representation-the
 
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the four-factor word, the rotor and the branch cut.
 - [The Polar Decomposition of a Biquaternion](../articles_maths/the-polar-decomposition-of-a-biquaternion.html), for the Cartan pair without the regular assumption.
-- [The Polar Word and the General Solution in the Biquaternionic Schrödinger Equation](archives/the-polar-word-and-the-general-solution.html), for the same word applied to a field rather than to an element.
+- [The Polar Word and the General Solution in the Biquaternionic Schrödinger Equation](Archives/the-polar-word-and-the-general-solution.html), for the same word applied to a field rather than to an element.
 - [The Quaternion Versors and the Unitary Group](../articles_maths/the-quaternion-versors-and-the-unitary-group.html), for $SU(2)=S^{3}$ and the two double covers.
 - [The Rotor as a Square Root of a Rotation: the Two Signs and the Double Cover](../articles_maths/the-rotor-as-a-square-root-of-a-rotation-the-two-signs-and-the-double-cover.html), for the sign of the rotor.
 - [$M_4(\mathbb{C})$ Axis-Free Representation](../articles_maths/m4c-axis-free-representation.html), for $L_{\mathrm{axf}}$, $R_{\mathrm{axf}}$, the transpose identity and the structure constants.
 - [$M_4(\mathbb{C})$ Pauli Representation](../articles_maths/m4c-pauli-representation.html), for the Peirce frame and the root $\vec Z=i\vec e_z$.
 - [Matrix Representations Conventions](../articles_maths/matrix-representations-conventions.html), for the two frames and the rule on the legacy arrays.
 - [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html), for $U(2)$ as the phase times the rotor.
-- [The Special Unitary Groups: $\mathrm{SU}(1)$, $\mathrm{SU}(2)$, $\mathrm{SU}(3)$, $\mathrm{SU}(4)$, $\mathrm{SU}(5)$, $\mathrm{SU}(6)$, $\mathrm{SU}(7)$, $\mathrm{SU}(8)$, $\mathrm{SU}(n)$](structures/structure-su-n-over-the-complexes.html), for $\mathrm{SU}(3)\cap\mathrm{SO}(3,\mathbb{C})=\mathrm{SO}(3,\mathbb{R})$ and the centraliser $\mathbb{Z}/3$.
-- [The Special Orthogonal Groups over the Reals: $\mathrm{SO}(1)$, $\mathrm{SO}(2)$, $\mathrm{SO}(3)$, $\mathrm{SO}(4)$, $\mathrm{SO}(5)$, $\mathrm{SO}(6)$, $\mathrm{SO}(7)$, $\mathrm{SO}(8)$, $\mathrm{SO}(n)$](structures/structure-so-n-over-the-reals.html), for the ladder and the covering at $n=3$.
+- [The Special Unitary Groups: $\mathrm{SU}(1)$, $\mathrm{SU}(2)$, $\mathrm{SU}(3)$, $\mathrm{SU}(4)$, $\mathrm{SU}(5)$, $\mathrm{SU}(6)$, $\mathrm{SU}(7)$, $\mathrm{SU}(8)$, $\mathrm{SU}(n)$](Structures/structure-su-n-over-the-complexes.html), for $\mathrm{SU}(3)\cap\mathrm{SO}(3,\mathbb{C})=\mathrm{SO}(3,\mathbb{R})$ and the centraliser $\mathbb{Z}/3$.
+- [The Special Orthogonal Groups over the Reals: $\mathrm{SO}(1)$, $\mathrm{SO}(2)$, $\mathrm{SO}(3)$, $\mathrm{SO}(4)$, $\mathrm{SO}(5)$, $\mathrm{SO}(6)$, $\mathrm{SO}(7)$, $\mathrm{SO}(8)$, $\mathrm{SO}(n)$](Structures/structure-so-n-over-the-reals.html), for the ladder and the covering at $n=3$.
 - [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html), for the action of the rotor on the vector part.
 
 ## The Verification

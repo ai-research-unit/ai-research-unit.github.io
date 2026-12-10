@@ -598,8 +598,8 @@ the measure of how little the perturbative machinery can say here.
 
 ## Further Reading
 
-- [The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html). The one-page statement of this corner, with $\theta$, confinement and the three methods.
-- [The Large-Coupling Corner Above $M_{VR}$: The Removable Angle and the Weight](archives/Approximations/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html). The mirror, where the corner is empty.
-- [Mean Field: The Large-$N$ Corner and the Fluid That Comes Out](archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html). The third controlled method, and its $1/3$.
+- [The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](Archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html). The one-page statement of this corner, with $\theta$, confinement and the three methods.
+- [The Large-Coupling Corner Above $M_{VR}$: The Removable Angle and the Weight](Archives/Approximations/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html). The mirror, where the corner is empty.
+- [Mean Field: The Large-$N$ Corner and the Fluid That Comes Out](Archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html). The third controlled method, and its $1/3$.
 - [The Approximations of the Standard Model](approximations-of-the-standard-model.html). The seven corners, of which this is row 7, and the budget in §6.
 - [The Derivative Cut: What $p/\Lambda\to0$ Deletes](the-derivative-cut-what-p-over-lambda-deletes-and-the-one-symbol-the-standard-model-cannot-value.html). The corner that looks up, and the other $\Lambda$.

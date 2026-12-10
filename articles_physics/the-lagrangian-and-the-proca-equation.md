@@ -1,6 +1,6 @@
 # __The Lagrangian and the Proca Equation__
 
-----> <a href="the-lagrangian-and-the-proca-equation_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

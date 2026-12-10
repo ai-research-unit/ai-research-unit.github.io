@@ -218,6 +218,6 @@ A real scalar is central and Hermitian, so it lies in $\mathbb{B}_{\Psi}$. An im
 - [The Unit Metric in the Biquaternion Universe](../articles_physics/the-unit-metric-in-the-biquaternion-universe.html), for the one metric and the sign carried by the coordinate.
 - [The Invariant Measure on the Mass Shell](../articles_physics/the-invariant-measure-on-the-mass-shell.html), for $\delta\big(N(\tilde Q_{\Phi})+m^{2}\big)$.
 - [Conformal Invariance and the Massless Limit in Biquaternionic Form](../articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html), for the dilation that rescales the mass.
-- [Canonical Quantization of the Biquaternion Proca Field](../articles_internal/archives/Charged-Proca/canonical-quantization-of-the-biquaternion-proca-field.html), for the massless limit as the return of the local symmetry.
+- [Canonical Quantization of the Biquaternion Proca Field](Archives/Relativistic Quantum Theory/canonical-quantization-of-the-biquaternion-proca-field.html), for the massless limit as the return of the local symmetry.
 - [The Euler and Continuity Equations in Biquaternionic Form](../articles_physics/the-euler-and-continuity-equations-in-biquaternionic-form.html), for the mass density as a coefficient.
 - [Common Elements Conventions](../articles_physics/common-elements-conventions.html), for the $\tilde P_{\Phi}$ row and its informational reading.

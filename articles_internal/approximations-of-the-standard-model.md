@@ -563,11 +563,11 @@ The origin: eight lines, forty-nine rows.
 [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](../articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html).
 The nineteen, with values, and the thirteen flavour numbers §7 refuses.
 
-[The Approximation Lattice](../articles_internal/archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
+[The Approximation Lattice](../articles_internal/Archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
 The corpus's own statement of the coordinates and the two non-commutations.
 
 [De-Gauging: Nineteen Parameters to Ten](../articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html).
 The ray of §8.
 
-[The Discipline of a Limit](../articles_internal/archives/Approximations/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html).
+[The Discipline of a Limit](../articles_internal/Archives/Approximations/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html).
 Truncation, error bar, arrow and check.

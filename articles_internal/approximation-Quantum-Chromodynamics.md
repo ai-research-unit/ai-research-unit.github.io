@@ -440,9 +440,9 @@ refusals audited in §2 and §3.
 the corner this density loses.
 [The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The same job above
 $M_{\mathrm{VR}}$, where the strong-coupling corner is empty and here it is full.
-[The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
+[The Approximation Lattice](Archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
 The six coordinates and the two non-commutations.
-[The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html).
+[The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](Archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html).
 Corner 6's origin article.
 [Origin of the Model: The Strong Projection and the Colour Wall](../articles_physics/origin-of-the-model-the-strong-projection-and-the-colour-wall.html).
 The two axes, and $C_F$, $C_A$, $T_R$.

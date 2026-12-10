@@ -535,10 +535,10 @@ No dot is needed in either writing. The conjugation is $\natural$ at every occur
 
 ## Further Reading
 
-- [The Dirac Equation in Biquaternionic Form](archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html), for the chiral pair, the two components and the mass as the central coupling.
+- [The Dirac Equation in Biquaternionic Form](../articles_physics/the-free-dirac-equation-in-biquaternionic-form.html), for the chiral pair, the two components and the mass as the central coupling.
 - [Operator and Calculus Conventions](../articles_physics/operator-and-calculus-conventions.html), §*The Two Sides and the Renaming Theorem*, for the identity $R_D=\natural\circ L_{D^{\natural}}\circ\natural$ and the bijection of solution sets.
 - [Algebra and Element Conventions](../articles_physics/algebra-and-element-conventions.html), for the algebra, the coefficient basis and the conjugation $\natural$.
-- [Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form](archives/Relativistic%20Quantum%20Theory/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.html), §*Why a Mass Is a Pairing with a Conjugate*, for the placeholder $\bullet$ and the four involutions it can name.
+- [Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form](../articles_physics/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.html), §*Why a Mass Is a Pairing with a Conjugate*, for the placeholder $\bullet$ and the four involutions it can name.
 - [Left and Right Actions of Operators](left-and-right-actions-of-operators.html), §*The Transposition Through the Conjugation*, for the two readings of the gradient, the long arrow, the difference by a curl and the identity of this article's §*The Transposition of the Gradient* proved at greater length.
 - [The Hermitian Pair in Components: Left, Right, Two Sides](the-hermitian-pair-in-components-left-right-two-sides.html), for the same exchange written in explicit arrays.
 - [The Transposition of the Two Sides in Axis-Free Matrices](the-transposition-of-the-two-sides-in-axis-free-matrices.html), for the transport of the parameter and the matrix form of the congruence.

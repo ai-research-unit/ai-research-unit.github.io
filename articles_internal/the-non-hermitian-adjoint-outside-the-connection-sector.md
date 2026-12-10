@@ -186,10 +186,10 @@ The field strength is a bivector, and its law is $\tilde F_2=\tilde U^{\natural}
 | article | lines |
 |---|---|
 | Conventions in the Biquaternion Universe | 385 |
-| [Higher Multipoles and the Field-Strength Decomposition](archives/higher-multipoles-and-the-field-strength-decomposition-in-biquaternionic-form.html) | 260, 382, 414 |
+| [Higher Multipoles and the Field-Strength Decomposition](Archives/higher-multipoles-and-the-field-strength-decomposition-in-biquaternionic-form.html) | 260, 382, 414 |
 | The Boost of a Plane Wave as a Rotation and a Dilation | 20, 25, 167, 172, 214 |
 | [The Lorentz Force in Biquaternion Form](../articles_physics/the-lorentz-force-in-biquaternion-form.html) | 507, 522, 630 |
-| [The Relativistic Quadrupole](archives/the-relativistic-quadrupole-in-biquaternionic-form.html) | 208, 404 |
+| [The Relativistic Quadrupole](Archives/the-relativistic-quadrupole-in-biquaternionic-form.html) | 208, 404 |
 | [The Relativistic Particle in an External Field](archives/Standard Model Approximations/the-relativistic-particle-in-biquaternionic-form.html) | 296 |
 | [Exercise: The Electromagnetic Field of a Moving Charge](../articles_physics/exercise-the-electromagnetic-field-of-a-moving-charge.html) | 293, 306, 334, 346, 364, 400 |
 
@@ -229,7 +229,7 @@ The Clifford-algebra literature supplies a second interpretation of the same eig
 
 **No action.** Definition and notation. The notation row at line 336 repeats it.
 
-### 8. [Antilinear Structure and the Two Kinds of Mass](archives/Relativistic%20Quantum%20Theory/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.html), line 193
+### 8. [Antilinear Structure and the Two Kinds of Mass](../articles_physics/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.html), line 193
 
 The word "charge conjugation" is used at four levels in the corpus, and the table below fixes which object each level names. The name itself is reserved for **level 3**, the operation on the Dirac module. The levels above it are structures of the pairing, and the level-1 map $\flat$ carries the *shape* of the pairing and not the operation.
 

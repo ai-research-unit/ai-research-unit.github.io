@@ -505,5 +505,5 @@ The derivative expansion the constant-background limit declares.
 [The One-Loop Effective Potential of the Scalar Matrix](../articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html).
 The $0.0570\lambda_1^2$.
 
-[The Discipline of a Limit](../articles_internal/archives/Approximations/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html).
+[The Discipline of a Limit](../articles_internal/Archives/Approximations/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html).
 Truncation, error bar, arrow and check.

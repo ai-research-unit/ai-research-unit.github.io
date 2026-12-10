@@ -71,7 +71,7 @@ $$
 
 **Corpus.**
 
-- [The Dirac Equation in Biquaternionic Form](archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html): the pair, the mass as a pairing, the plane-wave solutions.
+- [The Dirac Equation in Biquaternionic Form](../articles_physics/the-free-dirac-equation-in-biquaternionic-form.html): the pair, the mass as a pairing, the plane-wave solutions.
 - [Biquaternion Physical Interpretation of Operator Chirality](../articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html): the basis operator $\mathsf{V}^{\mathrm{vol}}$, its four properties, and the list of eight objects the notion does not need.
 - [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html): the classification, and the limit of the two copies.
 - [Exercise: Chirality and the Weyl Spinors](../articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html): the two values computed on worked examples.
@@ -143,7 +143,7 @@ Third, **the mass does not couple the halves**. The Proca equation is $\tilde\na
 
 - [The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane](../articles_physics/the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane.html): the dual, the identity $\star=-i$, the projectors, the spin content of each half.
 - [The Photon in Biquaternionic Form](../articles_physics/the-photon-in-biquaternionic-form.html): the two helicities as the two halves, checked on two unrelated directions.
-- [Canonical Quantization of the Biquaternion Proca Field](../articles_internal/archives/Charged-Proca/canonical-quantization-of-the-biquaternion-proca-field.html): the massive case, the three polarizations, and the Lorenz condition as a consequence.
+- [Canonical Quantization of the Biquaternion Proca Field](Archives/Relativistic Quantum Theory/canonical-quantization-of-the-biquaternion-proca-field.html): the massive case, the three polarizations, and the Lorenz condition as a consequence.
 - [Electric–Magnetic Duality and the Modular Group in Biquaternionic Form](../articles_physics/electric-magnetic-duality-and-the-modular-group-in-biquaternionic-form.html): the duality rotation that multiplies the two halves by a complex number, and the theta angle that rotates with it.
 - [Exercise: Duality Rotation and the Riemann–Silberstein Vector](../articles_physics/exercise-duality-rotation-and-the-riemann-silberstein-vector.html): the worked rotation.
 
@@ -179,8 +179,8 @@ with the trace constraint and the divergence constraint on top. The chirality ba
 
 **Corpus.**
 
-- [The Rarita–Schwinger Equation: Spin Three-Halves from the Vector Carrier and the Dirac Field](archives/the-rarita-schwinger-equation-spin-three-halves-from-the-vector-carrier-and-the-dirac-field.html): the chiral pair on each component, the trace constraint, the rest-frame reduction.
-- [Canonical Quantization of the Rarita–Schwinger Field from the Vector Carrier and the Dirac Field](archives/canonical-quantization-of-the-rarita-schwinger-field-from-the-vector-carrier-and-the-dirac-field.html): the mode expansion, the projected anticommutator, the gamma dictionary.
+- [The Rarita–Schwinger Equation: Spin Three-Halves from the Vector Carrier and the Dirac Field](Archives/the-rarita-schwinger-equation-spin-three-halves-from-the-vector-carrier-and-the-dirac-field.html): the chiral pair on each component, the trace constraint, the rest-frame reduction.
+- [Canonical Quantization of the Rarita–Schwinger Field from the Vector Carrier and the Dirac Field](Archives/canonical-quantization-of-the-rarita-schwinger-field-from-the-vector-carrier-and-the-dirac-field.html): the mode expansion, the projected anticommutator, the gamma dictionary.
 
 ### 7. The Graviton
 
@@ -190,7 +190,7 @@ with the trace constraint and the divergence constraint on top. The chirality ba
 
 **Corpus.**
 
-- [Canonical Quantization of the Biquaternion Graviton Field](archives/canonical-quantization-of-the-biquaternion-graviton-field.html): the symmetric trace-free carrier, the helicity count, the transverse-traceless projector.
+- [Canonical Quantization of the Biquaternion Graviton Field](Archives/canonical-quantization-of-the-biquaternion-graviton-field.html): the symmetric trace-free carrier, the helicity count, the transverse-traceless projector.
 - [Linearized Gravity in Biquaternionic Form](../articles_physics/linearized-gravity-in-biquaternionic-form.html): the linearized field, its local symmetry, and the open question of the Weyl tensor in the algebra.
 - [Curved Spacetime and the Biquaternion Framework](../articles_physics/curved-spacetime-and-the-biquaternion-framework.html): the chiral pair in a curved background.
 
@@ -222,7 +222,7 @@ it changes sign under the chirality basis operator, it vanishes on an element of
 
 - [The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form](../articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html): the order parameter, the axial current, the gap equation, the Goldstone count.
 - [The Chiral Theory and the Lagrangian: The Pion and the Decay Constant](../articles_physics/the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html): the Goldstone bosons, and the gap where the axial generator is absent.
-- [Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form](archives/Relativistic%20Quantum%20Theory/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.html): why the condensate is the coefficient of the linear mass and not of the antilinear real structure.
+- [Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form](../articles_physics/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.html): why the condensate is the coefficient of the linear mass and not of the antilinear real structure.
 
 ### 10. Two Dimensions: Left- and Right-Movers
 
@@ -359,7 +359,7 @@ The one hole is the graviton. The corpus carries the helicity $\pm2$ and no invo
 
 ## Further Reading
 
-- [The Dirac Equation in Biquaternionic Form](archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html), for the pair, the two-sided form, and the mass as a non-integrable phase.
+- [The Dirac Equation in Biquaternionic Form](../articles_physics/the-free-dirac-equation-in-biquaternionic-form.html), for the pair, the two-sided form, and the mass as a non-integrable phase.
 - [Biquaternion Physical Interpretation of Operator Chirality](../articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html), for the basis operator, the eight objects the physics does not need, and the vector-like limit.
 - [The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane](../articles_physics/the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane.html), for the only inequivalent pair in the algebra.
 - [Twistor Theory and Biquaternions](../articles_physics/twistor-theory-and-biquaternions.html), for parity and incidence, the two reasons a chiral pair appears.

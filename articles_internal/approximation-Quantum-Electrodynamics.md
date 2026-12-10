@@ -283,7 +283,7 @@ $\mathrm{U}(1)_{\mathrm{em}}$, the decoupling at $M_W$ and the de-gauging to the
 49-row display, of which this note's five survive the restriction to one abelian group.
 [The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The same job above
 $M_{\mathrm{VR}}$, where the corner that fails is $v\to0$.
-[The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
+[The Approximation Lattice](Archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
 The six coordinates and why the limits do not commute.
 [The Electromagnetic Projection](../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html).
 The two axes, and $e\le\min(g,g_{\mathrm Y})$.

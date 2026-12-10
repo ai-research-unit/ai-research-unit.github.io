@@ -1,6 +1,6 @@
 # __Integer-Spin Quantization and the Adjoint Action on the Material Sector in Biquaternionic Form__
 
-----> <a href="integer-spin-quantization-and-the-adjoint-action-on-the-material-sector-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/integer-spin-quantization-and-the-adjoint-action-on-the-material-sector-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

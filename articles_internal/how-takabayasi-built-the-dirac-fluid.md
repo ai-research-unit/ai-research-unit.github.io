@@ -501,6 +501,6 @@ The scale is the density. The boost is the velocity. The rotor is the spin. The 
 - L. Fabbri, "Dirac Theory in Hydrodynamic Form," *Foundations of Physics* 53 (2023), article 54.
 - F. Halbwachs, G. Lochak, and J.-P. Vigier, "Modèle de la théorie causale des micro-objets relativistes de spin quelconque au moyen d'un fluide relativiste doté de moment cinétique interne," *Comptes Rendus de l'Académie des Sciences* 241 (1955) 744–747.
 - P. R. Holland, *The Quantum Theory of Motion*, Cambridge University Press, 1993, chapter 12.
-- [The Spin-Half Fluid and the Takabayasi Correspondence](archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-and-the-takabayasi-correspondence.html)
-- [The Dirac Equation in Biquaternionic Polar Variables](archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-polar-variables.html)
-- [The Gordon Decomposition of the Dirac Current in Biquaternionic Form](archives/Relativistic%20Quantum%20Theory/the-gordon-decomposition-of-the-dirac-current-in-biquaternionic-form.html)
+- [The Spin-Half Fluid and the Takabayasi Correspondence](../articles_physics/the-spin-half-fluid-and-the-takabayasi-correspondence.html)
+- [The Dirac Equation in Biquaternionic Polar Variables](../articles_physics/the-dirac-equation-in-biquaternionic-polar-variables.html)
+- [The Gordon Decomposition of the Dirac Current in Biquaternionic Form](Archives/Relativistic%20Quantum%20Theory/the-gordon-decomposition-of-the-dirac-current-in-biquaternionic-form.html)

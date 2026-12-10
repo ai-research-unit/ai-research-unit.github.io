@@ -378,7 +378,7 @@ whose corner this layer cannot have, and the comparison §13's second line draws
 sibling, and the corner that is undefinable here.
 [The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The same job above
 $M_{\mathrm{VR}}$, where no coupling is small either.
-[The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
+[The Approximation Lattice](Archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
 The six coordinates and the two non-commutations — the second of which this layer does not have.
 [The De-Gauging of the Standard Model Display](../articles_physics/origin-of-the-model-the-de-gauging.html). The
 ray, the counts and the four leaves.

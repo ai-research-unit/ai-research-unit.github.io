@@ -590,8 +590,8 @@ None of the three is an error bar, and the corner should never be quoted as one.
 
 ## Further Reading
 
-- [Mean Field: The Large-$N$ Corner and the Fluid That Comes Out](archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html). The one-page statement of this corner, with the fluid equations and the failures.
-- [Mean Field Above $M_{VR}$: One Quarter, Two Invariants, and the Trace](archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). The mirror, with $N=4$.
-- [Large $N_c$ in QCD: The Worked Counting](archives/Approximations/the-particular-cases-of-qcd--large-n-c-worked.html). The counting, worked through the meson, baryon and glueball sectors.
+- [Mean Field: The Large-$N$ Corner and the Fluid That Comes Out](Archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html). The one-page statement of this corner, with the fluid equations and the failures.
+- [Mean Field Above $M_{VR}$: One Quarter, Two Invariants, and the Trace](Archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). The mirror, with $N=4$.
+- [Large $N_c$ in QCD: The Worked Counting](Archives/Approximations/the-particular-cases-of-qcd--large-n-c-worked.html). The counting, worked through the meson, baryon and glueball sectors.
 - [The Approximations of the Standard Model](approximations-of-the-standard-model.html). The seven corners, of which this is row 6, and the warning in §6.
 - [The Adiabatic Corner: What One Wavelength Over One Scale Measures](the-adiabatic-corner-what-one-wavelength-over-one-scale-measures-in-fifteen-worked-examples.html). Row 4, whose transport equation the fluid reproduces.

@@ -19,7 +19,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Notation
 
-**Scope.** This note is a companion to the corpus and is not self-contained. It uses the corpus's algebra, its two sectors and its norm, and it continues [The Log Is the Classical-Limit Operator](the-log-is-the-classical-limit-operator.html). It names no field with a single-letter Greek glyph; the letters are the corpus's.
+**Scope.** This note is a companion to the corpus and is not self-contained. It uses the corpus's algebra, its two sectors and its norm, and it continues [The Log Is the Classical-Limit Operator](Log/the-log-is-the-classical-limit-operator.html). It names no field with a single-letter Greek glyph; the letters are the corpus's.
 
 | symbol | what it is |
 |---|---|

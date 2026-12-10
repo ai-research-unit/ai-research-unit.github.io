@@ -1,6 +1,6 @@
 # __Spin-One Fluid Equations from the Proca Polar Action: A Divergence, a Projection and a Stiff Equation of State__
 
-----> <a href="spin-one-fluid-equations-from-the-proca-polar-action_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/spin-one-fluid-equations-from-the-proca-polar-action_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

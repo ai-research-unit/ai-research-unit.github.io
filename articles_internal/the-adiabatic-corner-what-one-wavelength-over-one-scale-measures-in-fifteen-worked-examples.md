@@ -827,6 +827,6 @@ distinction is LIGO, where the light is a ray to three parts in a million and th
 ## Further Reading
 
 - [The Eikonal Limit and the Non-Quantum Limit: A Step-by-Step Inventory](the-eikonal-limit-and-the-non-quantum-limit-a-step-by-step-inventory.html). The parent identity, the graded form and the three orders, derived in full.
-- [WKB and Eikonal: The Adiabatic Corner and the Spin That Precesses](archives/Approximations/wkb-and-eikonal-the-adiabatic-corner.html). The archived one-page statement of the corner, including the error bar and the exact islands.
+- [WKB and Eikonal: The Adiabatic Corner and the Spin That Precesses](Archives/Approximations/wkb-and-eikonal-the-adiabatic-corner.html). The archived one-page statement of the corner, including the error bar and the exact islands.
 - [The Approximations of the Standard Model](approximations-of-the-standard-model.html). The seven corners, of which this is row 4.
 - [The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The same corner above $M_{VR}$, where it is row 2.
