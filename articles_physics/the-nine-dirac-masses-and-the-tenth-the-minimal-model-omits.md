@@ -35,7 +35,7 @@ $$
 | $d,s,b$ | the same for the down type | the same |
 | $e,\mu,\tau$ | the same for the charged leptons | the same |
 
-**Where they come from.** The Yukawa terms $-\bar QHY_dd-\bar Q\tilde HY_uu-\bar LHY_ee+\mathrm{h.c.}$ become, at $H=(0,v/\sqrt2)$,
+**Where they come from.** The Yukawa terms $-\bar QHY_dd-\bar Q\tilde\omicron_{\mathrm{hgs}}Y_{uu}-\bar LHY_ee+\mathrm{h.c.}$ become, at $H=(0,v/\sqrt2)$,
 
 $$
 -\bar d_L\frac{vY_d}{\sqrt2}d_R-\bar u_L\frac{vY_u}{\sqrt2}u_R-\bar e_L\frac{vY_e}{\sqrt2}e_R+\mathrm{h.c.},
@@ -51,7 +51,7 @@ and a bi-unitary rotation of each pair of chiral fields brings each matrix to a 
 
 **Two terms, and they fail for different reasons.**
 
-*Dirac.* A term $y_\nu\bar L\tilde H\nu_R$ requires a right-handed neutrino. The content of [The Broken-Phase Content](the-broken-phase-content-twelve-gauge-fields-one-scalar-twelve-species-in-twenty-four-fields.html) has none, so the term is not written. This is an exclusion by content, and it is a modelling choice in the minimal model.
+*Dirac.* A term $y_\nu\bar L\tilde\omicron_{\mathrm{hgs}}\nu_R$ requires a right-handed neutrino. The content of [The Broken-Phase Content](the-broken-phase-content-twelve-gauge-fields-one-scalar-twelve-species-in-twenty-four-fields.html) has none, so the term is not written. This is an exclusion by content, and it is a modelling choice in the minimal model.
 
 *Majorana.* A term $\tfrac12m_\nu\bar\nu^c_L\nu_L$ requires no new field. Its charges are zero under colour and electromagnetism, and its dimension is three. It passes every test of the residual criterion.
 

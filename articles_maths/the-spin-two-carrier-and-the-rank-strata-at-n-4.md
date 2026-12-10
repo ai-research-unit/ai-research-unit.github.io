@@ -92,13 +92,13 @@
 
 ## The Cone and Its Rulings
 
-**The ruling by ideals.** Every rank-two element of the quintet is the sum of two rank-one bispinors, one from each family of minimal left ideals, and the decomposition is not unique; the cone is therefore ruled by the ideals, and the two rulings are the two families of lines on the quadric.
+**The ruling by ideals.** Every rank-two element of the quintet is the sum of two rank-one operators, one from each family of minimal left ideals, and the decomposition is not unique; the cone is therefore ruled by the ideals, and the two rulings are the two families of lines on the quadric.
 
 **The two orbits.** The rank-two elements split into the orbit of the nilpotent of type $[2,2]$ and the orbits obtained from it by the action of the copy; the cone is the closure of a single orbit in the space of the carrier for the smaller group, and several orbits for the larger one.
 
 **The scale.** The cone is invariant under multiplication by scalars, so its projectivisation is a quadric surface in the projective space of dimension four; the quadric has two families of lines, and each family is a ruling by the ideals.
 
-**The reading.** The rank-two stratum of the quintet is the projectivised quadric with its two rulings, and the two rulings are the algebraic trace of the two families of bispinors.
+**The reading.** The rank-two stratum of the quintet is the projectivised quadric with its two rulings, and the two rulings are the algebraic trace of the two families of operators.
 
 ## The Check of the Multiplicities
 

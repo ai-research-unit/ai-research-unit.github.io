@@ -1,22 +1,22 @@
-# __The Spin-$\tfrac32$ Bispinors and the Spectral Strata__
+# __The Spin-$\tfrac32$ Carrier and the Spectral Strata__
 
 ## Introduction
 
-**The subject.** A bispinor names an operator, and the spectrum of that operator refines the rank. This article computes the spectrum, proves that its characteristic polynomial is a square, describes the three strata it cuts, and shows why the stratification by spectrum is finer than the stratification by rank, and where the two agree.
+**The subject.** A carrier element names an operator, and the spectrum of that operator refines the rank. This article computes the spectrum, proves that its characteristic polynomial is a square, describes the three strata it cuts, and shows why the stratification by spectrum is finer than the stratification by rank, and where the two agree.
 
-**The order of the article.** *The Spectrum of a Bispinor* states and proves the square form of the characteristic polynomial. *The Three Strata* names them. *The Discriminant* computes the function that cuts them. *The Degenerate Locus* identifies the operators on the middle stratum. *Finer than the Rank* proves the comparison and locates the agreement.
+**The order of the article.** *The Spectrum of a Carrier Element* states and proves the square form of the characteristic polynomial. *The Three Strata* names them. *The Discriminant* computes the function that cuts them. *The Degenerate Locus* identifies the operators on the middle stratum. *Finer than the Rank* proves the comparison and locates the agreement.
 
-**It assumes** *The Spin-$\tfrac32$ Bispinors and the Rank Strata*, *The Spectrum of a Biquaternion* and *The Spin-$\tfrac32$ Bispinors and the Minimal Left Ideals*. **The row of the elements is** where the same two numbers $a_t$ and $N(a)$ give the spectrum of the element itself, with each value once instead of twice.
+**It assumes** *The Spin-$\tfrac32$ Carrier and the Rank Strata*, *The Spectrum of a Biquaternion* and *The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals*. **The row of the elements is** where the same two numbers $a_t$ and $N(a)$ give the spectrum of the element itself, with each value once instead of twice.
 
-**The result in one line.** The operator of a bispinor has the spectrum of the named element with each value taken twice, so its characteristic polynomial is a square and it has at most two distinct eigenvalues.
+**The result in one line.** The operator of a carrier element has the spectrum of the named element with each value taken twice, so its characteristic polynomial is a square and it has at most two distinct eigenvalues.
 
-**Boundaries.** The rank is *The Spin-$\tfrac32$ Bispinors and the Rank Strata*; the classification of the operators of the whole space, where four distinct eigenvalues do occur, is *The Fierz–Kofink Identities and the Classification of Spinors*; the spectral strata of the carriers are *The Spin-One Carrier and the Spectral Strata*.
+**Boundaries.** The rank is *The Spin-$\tfrac32$ Carrier and the Rank Strata*; the classification of the operators of the whole space, where four distinct eigenvalues do occur, is *The Fierz–Kofink Identities and the Classification of the Operators*; the spectral strata of the carriers are *The Spin-One Carrier and the Spectral Strata*.
 
 Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$ and the products cyclic; $a=a_te_t+a_x\vec e_x+a_y\vec e_y+a_z\vec e_z$ is an element with complex coefficients; $N(a)=a_t^2+B^2(a)$ is the norm, with $B^2(a)=a_x^2+a_y^2+a_z^2$ the square of the vector part; the module of the operators is $V_{3/2}$; and $L_a$, $R_b$ are the one-sided operators.
 
-## The Spectrum of a Bispinor
+## The Spectrum of a Carrier Element
 
-**Definition.** The **operator of a bispinor** is $T_{Ξ_{\mathrm{wfn}}}=L_{a_{Ξ_{\mathrm{wfn}}}}$, the left multiplication by the element of the algebra that the bispinor names under a fixed identification of the module with the algebra. Its **spectrum** is the spectrum of that operator on the four-dimensional algebra, counted with multiplicity.
+**Definition.** The **operator of a carrier element** is $T_{Ξ_{\mathrm{wfn}}}=L_{a_{Ξ_{\mathrm{wfn}}}}$, the left multiplication by the element of the algebra that the carrier element names under a fixed identification of the module with the algebra. Its **spectrum** is the spectrum of that operator on the four-dimensional algebra, counted with multiplicity.
 
 **Proposition.** The characteristic polynomial of $T_{Ξ_{\mathrm{wfn}}}$ is
 
@@ -50,11 +50,11 @@ of complex dimensions $0$, $3$ and $4$, with spectrum $(0,0,0,0)$, $(\lambda,\la
 
 *Proof.* A non-zero polynomial does not vanish on an open dense set, and its zero locus in a four-dimensional space is a hypersurface of dimension three.
 
-**The reading.** The generic bispinor is regular, with two distinct values each twice. The two singular strata are the origin and the cone of elements with an isotropic vector part, and the cone is the spectral-degenerate cone of the row of the elements, seen here through the operator.
+**The reading.** The generic carrier element is regular, with two distinct values each twice. The two singular strata are the origin and the cone of elements with an isotropic vector part, and the cone is the spectral-degenerate cone of the row of the elements, seen here through the operator.
 
 ## The Discriminant
 
-**Definition.** The **discriminant** of the operator of a bispinor is
+**Definition.** The **discriminant** of the operator of a carrier element is
 
 $$
 \Delta(a)=\prod_{i<j}\bigl(\lambda_i-\lambda_j\bigr)^{2},
@@ -116,8 +116,8 @@ It is a non-zero scalar plus a square-zero operator, and it is semisimple only w
 
 ## Further Reading
 
-- [The Spin-$\tfrac32$ Bispinors and the Rank Strata](the-spin-three-halves-bispinors-and-the-rank-strata.html), for the coarser invariant and the two values it takes
+- [The Spin-$\tfrac32$ Carrier and the Rank Strata](the-spin-three-halves-carrier-and-the-rank-strata.html), for the coarser invariant and the two values it takes
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and their coincidences
-- [The Spin-$\tfrac32$ Bispinors and the Minimal Left Ideals](the-spin-three-halves-bispinors-and-the-minimal-left-ideals.html), for the ideals that the strata cut
+- [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](the-spin-three-halves-carrier-and-the-minimal-left-ideals.html), for the ideals that the strata cut
 - [N Regularity and N Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the cone of the degenerate norm
-- [The Fierz–Kofink Identities and the Classification of Spinors](the-fierz-kofink-identities-and-the-classification-of-spinors-of-the-operators.html), for the five classes of the whole operator space
+- [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants](the-fierz-kofink-identities-and-the-classification-of-the-operators.html), for the five classes of the whole operator space

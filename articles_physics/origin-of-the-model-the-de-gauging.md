@@ -79,7 +79,7 @@ $$
 &=\sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}
-&=-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\text{h.c.},\\
+&=-\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\text{h.c.},\\
 \mathcal L_{1,\mathrm{top}}
 &=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}

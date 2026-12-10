@@ -73,8 +73,8 @@ One complex equation, as above. Its advantage is that it uses nothing but the al
 Every element of $G$ is a product of a Hermitian factor and a unitary one,
 
 $$
-\tilde U=\tilde H\tilde\Upsilon,\qquad
-\tilde H=\tilde H^{*},\quad \operatorname{Tr}\mathsf{M}_2(\tilde H)>0,\quad \det\mathsf{M}_2(\tilde H)=1,
+\tilde U=\tilde Q_\Psi\tilde\Upsilon,\qquad
+\tilde Q_\Psi=\tilde Q_\Psi^{*},\quad \operatorname{Tr}\mathsf{M}_2(\tilde Q_\Psi)>0,\quad \det\mathsf{M}_2(\tilde Q_\Psi)=1,
 \qquad \tilde\Upsilon^{*}\tilde\Upsilon=e_t,
 $$
 
@@ -154,7 +154,7 @@ of real dimension three. Because the elements of $K$ have real quaternion coeffi
 The complement of $K$ in the group is where the boosts live. The set of positive Hermitian elements of unit norm,
 
 $$
-P=\{\tilde H\in G:\tilde H^{*}=\tilde H,\ \operatorname{Tr}\mathsf{M}_2(\tilde H)>0\},
+P=\{\tilde Q_\Psi\in G:\tilde Q_\Psi^{*}=\tilde Q_\Psi,\ \operatorname{Tr}\mathsf{M}_2(\tilde Q_\Psi)>0\},
 $$
 
 is a closed submanifold of dimension three, diffeomorphic to $\mathbb{R}^{3}$ through the rapidity vector, and it is not a subgroup: the product of two of its elements is generally not Hermitian. It is the symmetric space $G/K$, and the identification is the polar decomposition.
@@ -221,7 +221,7 @@ The group of unit-norm biquaternions is the set of elements whose quaternionic n
 | $G$ | the unit-norm group, $\cong SL(2,\mathbb{C})$ |
 | $K$ | the maximal compact subgroup, $\cong SU(2)$, the rotations |
 | $P$ | the positive Hermitian elements of unit norm, the boosts |
-| $\tilde H\tilde\Upsilon$ | the polar pair, boost times rotation |
+| $\tilde Q_\Psi\tilde\Upsilon$ | the polar pair, boost times rotation |
 | $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ | rapidity and boost axis |
 | $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | rotation angle and axis |
 

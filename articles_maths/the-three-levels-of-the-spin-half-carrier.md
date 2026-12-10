@@ -1,21 +1,19 @@
-# __Spinors and Dirac Spinors in the Biquaternion Algebra__
+# __The Three Levels of the Spin-Half Carrier__
 
 ## Introduction
 
-The word spinor names three different objects in this algebra, and the three are the three levels of one chain: a carrier, the closure of that
-carrier, and the sum of two copies of the closure. The conventions of this section give each level a name, and the article fixes them.
+The carrier of spin $\tfrac12$ is read at three levels, and they are the levels of one chain: a plane, the closure of that plane, and the sum of two copies of the closure. The conventions of this section give each level a name, and the article fixes them.
 
-A **spinor** is an element of the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $2$. A **spinor
-space** is the first closure $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $4$. A **Dirac spinor** is an
-element of a bispinor space, the second closure $\mathbb{B}=S_+\oplus S_-$, of real dimension $8$. The three levels are nested,
+A **plane element** is an element of $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $2$. The **minimal left ideal** is the first closure $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $4$. An **algebra element** is an
+element of the second closure, the whole algebra $\mathbb{B}=S_+\oplus S_-$, of real dimension $8$. The three levels are nested,
 $\Sigma\subset S_+\subset\mathbb{B}$, and each is the closure of the one before.
 
 Each level answers the two questions of the section. The weight question is answered by the generator $\tfrac12 i\vec u_{\mathrm r}$ and gives the
 string $(\pm\tfrac12)$, of length $2=2s+1$. The sector question is answered by the two predicates $N\neq0$ and $B^{2}\neq0$, and it answers
-differently at each level: a nonzero spinor lies in $\Sigma_{01}$ and the zero spinor in $\Sigma_{00}$, so no spinor lies in a regular sector; a
-spinor-space element obeys the same rule; and a Dirac spinor lies in any of the four. The reason for the difference is one theorem, *a spinor is null*,
+differently at each level: a nonzero element of the plane lies in $\Sigma_{01}$ and the zero element in $\Sigma_{00}$, so no element of the plane lies in a regular sector; an
+element of the ideal obeys the same rule; and an element of the algebra lies in any of the four. The reason for the difference is one theorem, *the plane is null*,
 and its analogue for the ideal: on the plane and on the ideal the norm vanishes everywhere, so the first index of the sector is fixed at zero, and only
-at the bispinor level does the norm become the pairing of two parts and with it a free index.
+at the level of the whole algebra does the norm become the pairing of two parts and with it a free index.
 
 The article also records what the two definitions do not need. They use no array, no second triple of operators, no conjugate module, and no separate
 parameter for the coupling of the two parts: the coupling is a right multiplication, the exchanges between the parts form a single complex line, and
@@ -23,7 +21,7 @@ one complex number times a fixed exchange is the whole datum the pair costs.
 
 The predicates, the sectors and the strata are those of *Relations between the N Norm and Spectral Regularity and Degeneracy*, and they are defined
 again below so that the article stands alone. The carriers are *From the Spin to the Carriers and the Closures*. The levels themselves
-are *Introduction to the Spin-Zero Centre Subspace*, *Introduction to the Spin-Half Bispinors Spaces* and *Introduction to the Spin-One Anti-Hermitian
+are *Introduction to the Spin-Zero Centre Subspace*, *Introduction to the Spin-Half Biquaternion Space* and *Introduction to the Spin-One Anti-Hermitian
 Subspace*.
 
 Nothing below is a statement of physics. The elements are written $X,Y$. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the
@@ -69,7 +67,7 @@ $i,j\in\{0,1\}$ the sector $\Sigma_{ij}$ is the set of elements with $N\neq0$ if
 | $\Sigma_{01}$ | $N=0$, $B^{2}\neq0$ | norm-degenerate, spectrally regular |
 | $\Sigma_{00}$ | $N=0$, $B^{2}=0$ | doubly degenerate |
 
-## The Three Levels of a Spinor
+## The Three Levels of the Carrier
 
 **Definition (the idempotent of the axis).** For a unit real axis $\vec u_{\mathrm r}$,
 
@@ -88,7 +86,7 @@ S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm 
 $$
 
 The plane is the carrier of spin $\tfrac12$. Its first closure is the ideal $S_+(\vec u_{\mathrm r})$, one of the two minimal left ideals of the
-algebra at the axis; its second closure is the sum of the two ideals, a bispinor space, which as a set is the whole algebra.
+algebra at the axis; its second closure is the sum of the two ideals, which as a set is the whole algebra.
 
 **Theorem (the three levels are nested).** $\Sigma(\vec u_{\mathrm r})\subset S_+(\vec u_{\mathrm r})\subset\mathbb{B}$, and the dimensions double
 at each step.
@@ -98,9 +96,9 @@ summands of the direct sum. The dimensions are computed in the table below.
 
 | level | space | $\dim_{\mathbb{R}}$ | $\dim_{\mathbb{C}}$ | generator |
 |---|---|---|---|---|
-| spinor | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | $2$ | $1$ | the idempotent $\tilde\Pi_{\mathrm{id},+}$ |
-| spinor space | $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $4$ | $2$ | $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2\tilde\Pi_{\mathrm{id},+}$ |
-| Dirac spinor | $\mathbb{B}=S_+\oplus S_-$ | $8$ | $4$ | both ideals together |
+| plane element | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | $2$ | $1$ | the idempotent $\tilde\Pi_{\mathrm{id},+}$ |
+| minimal left ideal | $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $4$ | $2$ | $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2\tilde\Pi_{\mathrm{id},+}$ |
+| algebra element | $\mathbb{B}=S_+\oplus S_-$ | $8$ | $4$ | both ideals together |
 
 **Remark (why the plane is the carrier and the ideal is its closure).** The plane is invariant under the rotations about its own axis only, and the
 ideal is invariant under every left multiplication, hence under the whole group. The closure is what makes the object a module of the algebra; the
@@ -148,30 +146,30 @@ $$
 \exp\bigl(\tfrac{\theta}{2}\vec u_{\mathrm r}\bigr)=\cos\tfrac{\theta}{2}\,e_t+\sin\tfrac{\theta}{2}\,\vec u_{\mathrm r},
 $$
 
-which acts on the plane as the scalar $e^{-i\theta/2}$, by the axis identity. At $\theta=2\pi$ the multiplier is $-e_t$ and the spinor returns with
+which acts on the plane as the scalar $e^{-i\theta/2}$, by the axis identity. At $\theta=2\pi$ the multiplier is $-e_t$ and the plane element returns with
 the opposite sign; at $\theta=4\pi$ it returns unchanged. No vector does this: the adjoint action of the same multiplier turns a vector through the
 full angle $\theta$ and returns it to itself at $\theta=2\pi$.
 
-## The Sector of a Spinor
+## The Sector of the Plane
 
-**Theorem (a spinor is null).** For every complex $\lambda$,
+**Theorem (the plane is null).** For every complex $\lambda$,
 
 $$
 N\bigl(\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=0,\qquad B^{2}\bigl(\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=-\tfrac14\lambda^{2}.
 $$
 
-With $Q_t=\lambda/2$ the scalar coordinate of the spinor, the second display reads $B^{2}=-Q_t^{2}$.
+With $Q_t=\lambda/2$ the scalar coordinate of the plane element, the second display reads $B^{2}=-Q_t^{2}$.
 
 *Proof.* The norm is multiplicative and $N(\tilde\Pi_{\mathrm{id},+})=\tfrac14(1-\lvert\vec u_{\mathrm r}\rvert^{2})=0$. For the second display, the eigenvalues
 sum to $2Q_t=\lambda$ and their product is $N=0$, so they are $0$ and $\lambda$; the discriminant identity then reads $\lambda^{2}=-4B^{2}$, whence
 $B^{2}=-\lambda^{2}/4$.
 
-**Theorem (a spinor is neither invertible nor of norm one).** Every nonzero spinor is a zero divisor, so no spinor is norm-regular and no spinor lies in
+**Theorem (the plane is neither invertible nor of norm one).** Every nonzero element of the plane is a zero divisor, so none is norm-regular and none lies in
 $\Sigma_{11}$ or in $\Sigma_{10}$.
 
-*Proof.* An invertible element has $N\neq0$, and a unit element has $N=1$; the norm of a spinor vanishes.
+*Proof.* An invertible element has $N\neq0$, and a unit element has $N=1$; the norm of every element of the plane vanishes.
 
-### The Sector $\Sigma_{01}$
+### The Sector $\Sigma_{01}$ of the Plane
 
 **Theorem.** The punctured plane lies in the sector:
 
@@ -181,10 +179,10 @@ $$
 
 *Proof.* On the plane $N=0$, so the first index is zero, and $B^{2}=-\lambda^{2}/4$ is nonzero exactly for $\lambda\neq0$.
 
-**Corollary (the spectrum of a spinor).** For $\lambda\neq0$ the spectrum is $\{0,\lambda\}$, with distinct eigenvalues, and the eigenvector of the
-eigenvalue $\lambda$ is the spinor itself, since $\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+}$.
+**Corollary (the spectrum of a plane element).** For $\lambda\neq0$ the spectrum is $\{0,\lambda\}$, with distinct eigenvalues, and the eigenvector of the
+eigenvalue $\lambda$ is the element itself, since $\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+}$.
 
-### The Sector $\Sigma_{00}$
+### The Sector $\Sigma_{00}$ of the Plane
 
 **Theorem.** $\Sigma(\vec u_{\mathrm r})\cap\Sigma_{00}=\{0\}$, and the origin is the only point of the plane at which the second predicate fails.
 
@@ -199,14 +197,14 @@ eigenvalue $\lambda$ is the spinor itself, since $\tilde\Pi_{\mathrm{id},+}^{2}=
 | $\Sigma_{01}$ | $\lambda\neq0$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ |
 | $\Sigma_{00}$ | $\lambda=0$ | $\{0\}$ |
 
-**Remark (the spinor against the vector).** A carrier of spin $1$ is the vector part, on which $N=B^{2}=\lvert\vec v\rvert^{2}$ and every nonzero
+**Remark (the plane against the vector).** A carrier of spin $1$ is the vector part, on which $N=B^{2}=\lvert\vec v\rvert^{2}$ and every nonzero
 element is invertible; a carrier of spin $\tfrac12$ is the plane, on which $N=0$ and no nonzero element is invertible. The difference is not an
 accident of the axis: $N(\tilde\Pi_{\mathrm{id},+})=\tfrac14(1-\lvert\vec u_{\mathrm r}\rvert^{2})$ cancels exactly because the axis is a real unit vector, so
 the vanishing is the geometry of the axis and not a coincidence of a frame.
 
-## The Spinor Space and Its Two Planes
+## The Ideal and Its Two Planes
 
-**The coordinates.** In the basis $(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}))$ an element of the spinor space is
+**The coordinates.** In the basis $(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}))$ an element of the ideal is
 
 $$
 Y=\alpha\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})+\beta\,\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
@@ -225,7 +223,7 @@ So the ideal meets $\Sigma_{01}$ where $\alpha\neq0$ and $\Sigma_{00}$ where $\a
 *Proof.* The ideal is $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and the norm is multiplicative, so the norm vanishes. The spectrum of $Y$ is $\{0,2Q_t(Y)\}$ by the
 quadratic relation $Y^{2}-2Q_t(Y)Y+N(Y)e_t=0$ together with $N(Y)=0$, so the difference of the two eigenvalues is $-2Q_t(Y)$ and $B^{2}=-Q_t^{2}$.
 
-### The Sector $\Sigma_{01}$
+### The Sector $\Sigma_{01}$ of the Ideal
 
 **Theorem.** The intersection is the ideal minus a real plane:
 
@@ -235,7 +233,7 @@ $$
 
 *Proof.* On the ideal the first index is zero and the second is decided by $Q_t$, which is nonzero exactly when $\alpha\neq0$.
 
-### The Sector $\Sigma_{00}$
+### The Sector $\Sigma_{00}$ of the Ideal
 
 **Theorem (the doubly degenerate part of the ideal is a real plane).**
 
@@ -261,34 +259,34 @@ $Y=0$; conversely $Q_t(Y)=0$ gives $Y^{2}=0$.
 degenerate plane is generated by a square-zero element and lies entirely in $\Sigma_{00}$. The two meet only at the origin, and the second is the
 part of the ideal that the first does not see.
 
-## The Dirac Spinor Is a Pair
+## An Element of the Algebra Is a Pair
 
-**Definition (Dirac spinor).** A **Dirac spinor** is an element
+**Definition (an algebra element).** An **algebra element** is an element
 
 $$
 X=X_++X_-,\qquad X_\pm\in S_\pm(\vec u_{\mathrm r}),
 $$
 
-of a bispinor space at the declared axis $\vec u_{\mathrm r}$. The two summands are the **parts** of the Dirac spinor, and each part is an element of
-a spinor space.
+of $\mathbb{B}$ at the declared axis $\vec u_{\mathrm r}$. The two summands are the **parts** of an algebra element, and each part is an element of
+a minimal left ideal.
 
-**Theorem (the parts exhaust the algebra).** Every element of $\mathbb{B}$ is a Dirac spinor at every axis, and only the zero element has both parts
+**Theorem (the parts exhaust the algebra).** Every element of $\mathbb{B}$ is an algebra element at every axis, and only the zero element has both parts
 zero. The four complex coordinates of an element are two pairs, one pair per part.
 
 *Proof.* $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are orthogonal idempotents summing to $e_t$, so $\mathbb{B}=S_+\oplus S_-$ and the decomposition is unique.
 The count $4=2+2$ is the sum $\dim_{\mathbb{C}}S_++\dim_{\mathbb{C}}S_-$.
 
-**Theorem (the norm of a Dirac spinor is the pairing of the parts).** $N(X)=2B(X_+,X_-)$.
+**Theorem (the norm of an algebra element is the pairing of the parts).** $N(X)=2B(X_+,X_-)$.
 
-*Proof.* The norm is quadratic with polar form $B$, so $N(X_++X_-)=N(X_+)+N(X_-)+2B(X_+,X_-)$, and the two pure terms vanish because each spinor
-space is null.
+*Proof.* The norm is quadratic with polar form $B$, so $N(X_++X_-)=N(X_+)+N(X_-)+2B(X_+,X_-)$, and the two pure terms vanish because each ideal
+is null.
 
 **Corollary (the weight string of the pair).** On each of the two parts the generator $\tfrac12 i\vec u_{\mathrm r}$ has the weights $+\tfrac12$ and
-$-\tfrac12$ once, so on the Dirac spinor each weight occurs twice.
+$-\tfrac12$ once, so on an algebra element each weight occurs twice.
 
-## The Sector of a Dirac Spinor
+## The Sector of an Algebra Element
 
-**Theorem (the two indices are independent).** The first index of the sector of a Dirac spinor is the vanishing of the pairing of its two parts, and
+**Theorem (the two indices are independent).** The first index of the sector of an algebra element is the vanishing of the pairing of its two parts, and
 the second is the vanishing of $B^{2}$. Neither is a function of the other, and all four combinations occur.
 
 *Proof.* The first index is $N=2B(X_+,X_-)$ by the theorem above and the second is $B^{2}$ by definition; the witnesses below supply one element of
@@ -324,7 +322,7 @@ the criterion of the spectral predicate.
 
 **Witness.** $X=e_t=\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}$ has $N=1$ and $B^{2}=0$, and its two parts pair to $\tfrac12$.
 
-### The Sector $\Sigma_{01}$
+### The Sector $\Sigma_{01}$ of an Element
 
 **Theorem.** The intersection is the null cone without its apex:
 
@@ -338,7 +336,7 @@ of real dimension $6$. It contains the punctured plane of each ideal and the two
 
 **Witness.** $X=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ has $N=0$ and $B^{2}=-\tfrac14$.
 
-### The Sector $\Sigma_{00}$
+### The Sector $\Sigma_{00}$ of an Element
 
 **Theorem.** The intersection is the nilpotent cone:
 
@@ -361,7 +359,7 @@ of real dimension $4$.
 | $\Sigma_{01}$ | $=0$ | $\neq0$ | $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | $6$ |
 | $\Sigma_{00}$ | $=0$ | $=0$ | $\vec u_2-i\vec u_3$ | $4$ |
 
-**Corollary (a Dirac spinor is invertible exactly when its parts pair).** By $N(X)=2B(X_+,X_-)$, the element $X$ is invertible if and only if
+**Corollary (an algebra element is invertible exactly when its parts pair).** By $N(X)=2B(X_+,X_-)$, the element $X$ is invertible if and only if
 $B(X_+,X_-)\neq0$, and in that case both parts are nonzero.
 
 ## The Two Parts Are Exchanged on the Right
@@ -386,8 +384,8 @@ because $\vec v$ is invertible, with $\vec v^{-1}=-\vec v$, and the two ideals h
 $S_-(\vec u_{\mathrm r})$. The same computation at $-\vec u_{\mathrm r}$ gives the other direction. Finally $\vec v^{2}=-e_t$, so
 $(X\vec v)\vec v=-X$, which also proves the two maps inverse to each other.
 
-**Corollary (the pair is one spinor space taken twice).** As a left module $\mathbb{B}\cong S\oplus S$ with $S$ the simple module, and the exchange is
-a left-linear isomorphism of the two summands. So the Dirac spinor is not the carrier of a four-dimensional irreducible module: the left action on it
+**Corollary (the pair is one ideal taken twice).** As a left module $\mathbb{B}\cong S\oplus S$ with $S$ the simple module, and the exchange is
+a left-linear isomorphism of the two summands. So an algebra element is not the carrier of a four-dimensional irreducible module: the left action on it
 is two-dimensional and repeats.
 
 **Theorem (the exchanges form a complex line).** The left-linear maps $S_+(\vec u_{\mathrm r})\to S_-(\vec u_{\mathrm r})$ form a complex vector
@@ -411,7 +409,7 @@ direction of it.
 preserves invertibility and carries the null cone to itself. It does not preserve $B^{2}$, and it is therefore not an automorphism of the sector
 structure. At $\vec u_{\mathrm r}=\vec e_z$ and $\vec v=\vec e_x$ the element $e_t$ has $B^{2}=0$ and its image $\vec e_x$ has $B^{2}=1$, so
 $\Sigma_{10}$ is carried to $\Sigma_{11}$; and $\tilde\Pi_{\mathrm{id},+}(\vec e_z)$ has $B^{2}=-\tfrac14$ and goes to an element with $B^{2}=0$, so
-$\Sigma_{01}$ is carried to $\Sigma_{00}$. The sector of a Dirac spinor is not an invariant of the exchange; only the first index is.
+$\Sigma_{01}$ is carried to $\Sigma_{00}$. The sector of an algebra element is not an invariant of the exchange; only the first index is.
 
 ## The Axis Is a Parameter of the Family
 
@@ -425,7 +423,7 @@ multiplicative and $N(u)N(u^{*})=N(uu^{*})=N(e_t)=1$ at a unitary element, so $N
 $B^{2}=N-Q_t^{2}$ are unchanged.
 
 **Corollary (what the family is indexed by).** The planes and the ideals are indexed by the sphere of unit axes; the unordered pair
-$\{S_+(\vec u_{\mathrm r}),S_-(\vec u_{\mathrm r})\}$, which is a bispinor space, is indexed by the pair $\pm\vec u_{\mathrm r}$, that is by the real
+$\{S_+(\vec u_{\mathrm r}),S_-(\vec u_{\mathrm r})\}$, which is the algebra, is indexed by the pair $\pm\vec u_{\mathrm r}$, that is by the real
 projective plane.
 
 **Remark (the axis is the only datum the definitions cost).** The weight, the dimension, the pairing, the sector of each level and the exchange are
@@ -436,7 +434,7 @@ swaps them, since $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tilde\Pi_{\mat
 
 **No array.** The idempotent, the weights, the plane, the ideals and the pairing are elements and identities of the algebra. No array is needed to
 state them, and none is used above. An array can be written afterwards, as the coordinates of an element in a chosen frame, and then the two parts of a
-Dirac spinor are two columns; the columns are a consequence of the decomposition and not its definition.
+an algebra element are two columns; the columns are a consequence of the decomposition and not its definition.
 
 **No second triple.** The two parts are not distinguished by a second family of operators with opposite signs. The generator
 $\tfrac12 i\vec u_{\mathrm r}$ has the same weights on both parts, and what separates them is the idempotent that generates them, that is a datum
@@ -454,20 +452,20 @@ whole content is carried by the two idempotents, the generator and the two predi
 
 ## Summary
 
-The three levels are the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ of real dimension $2$, the spinor space
-$S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ of real dimension $4$, and the bispinor space $\mathbb{B}=S_+\oplus S_-$ of real
+The three levels are the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ of real dimension $2$, the minimal left ideal
+$S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ of real dimension $4$, and the algebra $\mathbb{B}=S_+\oplus S_-$ of real
 dimension $8$, nested in that order. The generator $\tfrac12 i\vec u_{\mathrm r}$ acts on the plane as $+\tfrac12$ and on the ideal with the two
 weights $\pm\tfrac12$, so $2s+1=2$; the rotation through $\theta$ is the left multiplication by
-$\cos\tfrac{\theta}{2}e_t+\sin\tfrac{\theta}{2}\vec u_{\mathrm r}$, which returns the spinor with the opposite sign at a full turn.
+$\cos\tfrac{\theta}{2}e_t+\sin\tfrac{\theta}{2}\vec u_{\mathrm r}$, which returns the plane element with the opposite sign at a full turn.
 
-The sector question has one answer on the plane and on the ideal and another on the pair. The plane and the ideal are null, so a spinor lies in
+The sector question has one answer on the plane and on the ideal and another on the pair. The plane and the ideal are null, so an element of the plane lies in
 $\Sigma_{01}$ away from the origin and in $\Sigma_{00}$ at it, and the doubly degenerate part of the ideal is the real plane
-$\mathbb{C}(\vec u_2-i\vec u_3)$ of square-zero elements. A Dirac spinor lies in any of the four sectors, because its norm is the pairing of its two
+$\mathbb{C}(\vec u_2-i\vec u_3)$ of square-zero elements. An algebra element lies in any of the four sectors, because its norm is the pairing of its two
 parts, $N(X)=2B(X_+,X_-)$, so the first index asks whether the parts pair and the second whether $B^{2}$ survives; the witnesses are
 $e_t+2\vec e_x$, $e_t$, $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2-i\vec u_3$.
 
 The two parts are exchanged on the right, by a real unit vector perpendicular to the axis, which is left-linear and squares to $-1$; no left
-multiplication crosses. The pair is therefore one spinor space taken twice, the exchanges form a complex line spanned by the corner element of the
+multiplication crosses. The pair is therefore one ideal taken twice, the exchanges form a complex line spanned by the corner element of the
 axis, and the axis is the only datum the definitions cost, with the pair unordered and indexed by the real projective plane. The exchange preserves
 the norm and not $B^{2}$, so it moves elements between sectors.
 
@@ -485,25 +483,25 @@ the norm and not $B^{2}$, so it moves elements between sectors.
 | $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 | $\vec u_{\mathrm r}$, $\vec u_2,\vec u_3$ | a unit real axis and an oriented orthonormal pair completing it |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the idempotents of the axis |
-| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, a spinor, real dimension $2$; the letter takes the axis as argument, while a sector $\Sigma_{ij}$ takes subscripts |
-| $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the spinor spaces, real dimension $4$ |
-| $\mathbb{B}=S_+\oplus S_-$ | a bispinor space, real dimension $8$ |
+| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, real dimension $2$; the letter takes the axis as argument, while a sector $\Sigma_{ij}$ takes subscripts |
+| $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the minimal left ideals, real dimension $4$ |
+| $\mathbb{B}=S_+\oplus S_-$ | the algebra with its splitting, real dimension $8$ |
 | $\tilde S_k=\tfrac12 i\vec e_k$ | the spin generators, $\vec u_{\mathrm r}\cdot\vec S=\tfrac12 i\vec u_{\mathrm r}$ |
 | $\nu(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},-}\vec u_2\tilde\Pi_{\mathrm{id},+}$ | the companion nilpotent, the $-\tfrac12$ vector of the ideal |
 | $\vec u_2-i\vec u_3$ | the square-zero element spanning the doubly degenerate plane of the ideal |
-| $X=X_++X_-$ | a Dirac spinor and its two parts |
-| $Q_t=\tfrac12\lambda$ | the scalar coordinate of a spinor |
+| $X=X_++X_-$ | an algebra element and its two parts |
+| $Q_t=\tfrac12\lambda$ | the scalar coordinate of a plane element |
 
 ## Further Reading
 
-- [Introduction to the Spin-Half Bispinors Spaces](the-spin-half-bispinor-spaces.html), for the plane, the two spinor spaces and the family of bispinor
-spaces.
-- [The Spin-Half Bispinors and N Norm Regularity](the-spin-half-bispinors-and-n-norm-regularity.html), for the nullity of the plane and of
+- [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the plane, the two ideals and the family of
+splittings.
+- [The Spin-Half Biquaternion Space and N Norm Regularity](the-spin-half-biquaternion-space-and-n-norm-regularity.html), for the nullity of the plane and of
 the ideals, and the pairing of the two halves.
-- [The Spin-Half Bispinors and Spectral Regularity](the-spin-half-bispinors-and-spectral-regularity.html), for the spectrum $\{0,\lambda\}$
+- [The Spin-Half Biquaternion Space and Spectral Regularity](the-spin-half-biquaternion-space-and-spectral-regularity.html), for the spectrum $\{0,\lambda\}$
 of the plane and the degenerate plane inside an ideal.
-- [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity](the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity.html),
-for the four intersections of the bispinor space with the sectors, with their dimensions.
+- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity.html),
+for the four intersections of the algebra with the sectors, with their dimensions.
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the definition of
 spin as a maximal weight, the two identities from which the spectra are read, and the double cover.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html),

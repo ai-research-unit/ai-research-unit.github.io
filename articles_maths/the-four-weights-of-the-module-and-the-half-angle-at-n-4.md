@@ -6,7 +6,7 @@
 
 **The order of the article.** The first section writes the weight basis and proves that it is a basis. The second computes the lowering operator and the normalisations. The third draws the two consequences, irreducibility and multiplicity one. The fourth reads the phases of the rotor on each weight. The fifth counts the dimension from the label, and the sixth explains why no smaller faithful module sits inside the module.
 
-**It assumes** *The Spin Group at $n=4$: the Principal Copy, $\operatorname{Sym}^3$ and the Kernel $\{\pm\mathrm I\}$* for the copy, and *From the Spin Group to the Spin of a Single Rotor at $n=4$* for the rotor. The model at order two is *The Spin-Half Bispinor Spaces*, where the weight string has two members.
+**It assumes** *The Spin Group at $n=4$: the Principal Copy, $\operatorname{Sym}^3$ and the Kernel $\{\pm\mathrm I\}$* for the copy, and *From the Spin Group to the Spin of a Single Rotor at $n=4$* for the rotor. The model at order two is *Introduction to the Spin-Half Biquaternion Space*, where the weight string has two members.
 
 **The result in one line.** Four weights, four dimensions, one half angle: the string $\tfrac32,\tfrac12,-\tfrac12,-\tfrac32$ is strictly decreasing with step one, and every weight is a half-integer.
 
@@ -134,5 +134,5 @@ Under the rotor each weight is multiplied by $e^{im\theta}$, and the four phases
 - [The Spin Group at $n=4$: the Principal Copy, $\operatorname{Sym}^3$ and the Kernel $\{\pm\mathrm I\}$](the-spin-group-at-n-4-the-principal-copy-and-its-kernel.html), for the generators and the kernel.
 - [From the Spin Group to the Spin of a Single Rotor at $n=4$](from-the-spin-group-to-the-spin-of-a-single-rotor-at-n-4.html), for the phases after $2\pi$ and $4\pi$.
 - [The Quaternionic Structure of the Module at $n=4$](the-quaternionic-structure-of-the-module-at-n-4.html), for the pairing of opposite weights.
-- [The Spin-Half Bispinor Spaces](the-spin-half-bispinor-spaces.html), for the row at order two.
+- [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the row at order two.
 - [The Spin Decomposition of $M_4(\mathbb{C})$](the-spin-decomposition-of-m4c.html), for the weight multiset of the algebra.

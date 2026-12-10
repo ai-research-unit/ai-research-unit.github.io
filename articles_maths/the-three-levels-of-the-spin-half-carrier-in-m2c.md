@@ -1,10 +1,10 @@
-# __Spinors and Dirac Spinors in the Biquaternion Algebra in $M_2(\mathbb{C})$__
+# __The Three Levels of the Spin-Half Carrier in $M_2(\mathbb{C})$__
 
 ## Introduction
 
 **The question.** The word spinor names three objects: the plane, its first closure, and the sum of two copies of that closure. What are the three in the matrix display, what are their weights, and which sector of the two predicates does each of them meet?
 
-**Why it is the same statement.** This is the in-depth matrix reading of [Spinors and Dirac Spinors in the Biquaternion Algebra](spinors-and-dirac-spinors-in-the-biquaternion-algebra.html). The three levels are
+**Why it is the same statement.** This is the in-depth matrix reading of [The Three Levels of the Spin-Half Carrier](the-three-levels-of-the-spin-half-carrier.html). The three levels are
 $$
 \mathbb{C}P\subset M_2(\mathbb{C})P\subset M_2(\mathbb{C})=M_2P\oplus M_2P_{\perp},
 $$
@@ -12,11 +12,11 @@ of real dimensions $2,4,8$, and the two predicates are $\det A$ and $\Delta=-4B^
 
 **What the article proves.** In this order. The nesting of the three levels with a dimension table. The weight string: $+\tfrac12$ on the plane, and $\pm\tfrac12$ on the ideal, with the companion nilpotent $P_{\perp}E_2P$ as the $-\tfrac12$ vector. That a spinor is null: $\det=0$ and $B^2=-\lambda^2/4$. The sector of a spinor, which is $\Sigma_{01}$ or $\Sigma_{00}$. The Dirac spinor as a pair, with $\det X=2B(X_+,X_-)$ and the sector table. The right multiplication by a transverse axis, which exchanges the two ideals and preserves the determinant but not the discriminant. The axis as a parameter.
 
-**What the article does not do.** It does not treat the Fierz–Kofink identities, which are [The Fierz–Kofink Identities and the Classification of Spinors in $M_2(\mathbb{C})$](the-fierz-kofink-identities-and-the-classification-of-spinors-in-m2c.html); it does not treat the carrier family in full, which is [Introduction to the Spin-Half Bispinors Spaces in $M_2(\mathbb{C})$](the-spin-half-bispinor-spaces-in-m2c.html).
+**What the article does not do.** It does not treat the Fierz–Kofink identities, which are [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants in $M_2(\mathbb{C})$](the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants-in-m2c.html); it does not treat the carrier family in full, which is [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html).
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$; the spin generators are $S_k=\tfrac12 iE_k=\tfrac12\sigma_k$, Hermitian, and the axis generator is $S\cdot n=\tfrac12n\cdot\sigma$. The projection is $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$ and $P_{\perp}=\mathrm I_2-P$. $N=\det$, $B^2=\det-\tfrac14\tau^2$, $\Delta=-4B^2$.
 
-**Boundaries.** The predicates and the sectors are defined in [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html). The carriers are [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The sectors on the ideal are [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The predicates and the sectors are defined in [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html). The carriers are [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The sectors on the ideal are [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $P$ a rank-one projection, $\lambda$ a complex number, $\nu$ the companion nilpotent, $X_\pm$ the two parts of a Dirac spinor, $M$ the multiplier of an exchange.
 
@@ -151,7 +151,7 @@ $$
 
 ## Where $n=2$ Differs
 
-**The number of levels.** At $n=2$ the chain has three levels, of real dimensions $2,4,8$, and it stops. At order $n$ the chain is a line $\subset$ ideal of dimension $n\subset$ algebra of dimension $n^2$, and the bispinor level is a splitting into $n$ ideals and not two.
+**The number of levels.** At $n=2$ the chain has three levels, of real dimensions $2,4,8$, and it stops. At order $n$ the chain is a line $\subset$ ideal of dimension $n\subset$ algebra of dimension $n^2$, and the top level is a splitting into $n$ ideals and not two.
 
 **The weight string.** At $n=2$ the string of the ideal is $(+\tfrac12,-\tfrac12)$. At order $n$ it is $(\tfrac{n-1}{2},\dots,-\tfrac{n-1}{2})$, and the spin is $\tfrac{n-1}{2}$.
 
@@ -178,8 +178,8 @@ Right multiplication by a transverse axis exchanges the two ideals, preserves th
 
 ## Further Reading
 
-- [Spinors and Dirac Spinors in the Biquaternion Algebra](spinors-and-dirac-spinors-in-the-biquaternion-algebra.html), for the source's three levels and its Dirac pairing.
-- [The Fierz–Kofink Identities and the Classification of Spinors in $M_2(\mathbb{C})$](the-fierz-kofink-identities-and-the-classification-of-spinors-in-m2c.html), for the classification of spinors by the invariants.
-- [Introduction to the Spin-Half Bispinors Spaces in $M_2(\mathbb{C})$](the-spin-half-bispinor-spaces-in-m2c.html), for the family of planes and ideals.
-- [The Spin-Half Bispinors and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-spectral-regularity-in-m2c.html), for the eigenvalues of an ideal element.
-- [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the sector table read in full.
+- [The Three Levels of the Spin-Half Carrier](the-three-levels-of-the-spin-half-carrier.html), for the source's three levels and its Dirac pairing.
+- [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants in $M_2(\mathbb{C})$](the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants-in-m2c.html), for the classification of spinors by the invariants.
+- [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html), for the family of planes and ideals.
+- [The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html), for the eigenvalues of an ideal element.
+- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the sector table read in full.

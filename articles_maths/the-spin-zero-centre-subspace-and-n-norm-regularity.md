@@ -120,7 +120,7 @@ and the form is nondegenerate there: if $B(\lambda e_t,\mu e_t)=0$ for every $\m
 
 **The two extremes.** The centre and the plane are the two extremes of the group, and the vector part sits at neither. On the centre the norm separates points; on the plane it separates nothing; on the vector part it separates points and is moreover positive, so the whole of the vector part away from the origin is norm-regular.
 
-**The reason for the contrast.** The norm of an element is the sum of the squares of its four coordinates. On the centre three of the four vanish, so one square remains and it is the square of the coordinate. On the plane the four squares cancel against one another exactly, because the plane is built from an idempotent of norm zero. The cancellation is the subject of *The Spin-Half Bispinors and N Norm Regularity*.
+**The reason for the contrast.** The norm of an element is the sum of the squares of its four coordinates. On the centre three of the four vanish, so one square remains and it is the square of the coordinate. On the plane the four squares cancel against one another exactly, because the plane is built from an idempotent of norm zero. The cancellation is the subject of *The Spin-Half Biquaternion Space and N Norm Regularity*.
 
 ## Summary
 

@@ -37,7 +37,7 @@ Everything with an ancestor comes from one of six terms.
 | B | $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}$ | the electroweak curvatures | $3$ |
 | C | $-\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ | the scalar | $8$ |
 | D | $-\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}\tilde\Xi$ over twelve species | the fermion kinetic term | $17$ |
-| E | $-\bar QHY_dd-\bar Q\tilde HY_uu-\bar LHY_ee+\mathrm{h.c.}$ | the Yukawa term | $18$ |
+| E | $-\bar QHY_dd-\bar Q\tilde\omicron_{\mathrm{hgs}}Y_{uu}-\bar LHY_ee+\mathrm{h.c.}$ | the Yukawa term | $18$ |
 | — | $\theta_{\mathrm{QCD}}G\tilde G$ | the topological term | $0$ |
 
 The six ancestor terms regroup into the five spin blocks:

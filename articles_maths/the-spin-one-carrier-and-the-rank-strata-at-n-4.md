@@ -82,7 +82,7 @@
 
 **Against the trace form article.** The isotropic cone is the cone of the trace form, so the rank-three stratum is the cone of the metric.
 
-**Against the bispinor rank articles.** Those articles stratify the whole algebra; this one stratifies a single carrier.
+**Against the operator rank articles.** Those articles stratify the whole algebra; this one stratifies a single carrier.
 
 ## The Rank as a Function of the Form
 

@@ -12,7 +12,7 @@ is the case $r=2$ of a decomposition indexed by a complete orthogonal family $e_
 
 Three results organise the article. First, the complement $e\mapsto1_A-e$ is a fixed-point-free involution of the set of idempotents, it reverses the natural order, and inside a corner the relevant complement is the relative one $g-e$. Second, a complete orthogonal family gives the Peirce decomposition $A=\bigoplus_{i,j}A_{ij}$ with $A_{ij}=e_iAe_j$ and the multiplication table $A_{ij}A_{kl}\subseteq\delta_{jk}A_{il}$; the algebra is a generalised matrix algebra of corners. Third, splitting a member refines the decomposition, merging a block coarsens it, and a central family is exactly a product decomposition.
 
-**The one-idempotent carrier.** The case $r=2$ is not only the smallest case. Its companion corner $fAe$ is square-zero, and the fixed space $Ae=eAe\oplus fAe$ is the carrier on which a spinor is read as a coordinate vector. The coordinates, the companion count and the frame root are *Peirce Coordinates and Companion Nilpotents*; the definition of a spinor on that carrier is *Spinors as Peirce Coordinates*. The present article supplies the family, the corners and the multiplication table that those articles use.
+**The one-idempotent carrier.** The case $r=2$ is not only the smallest case. Its companion corner $fAe$ is square-zero, and the fixed space $Ae=eAe\oplus fAe$ is the carrier on which an element is read as a coordinate vector. The coordinates, the companion count and the frame root are *Peirce Coordinates and Companion Nilpotents*; the reading of an element of the carrier as a column is *Spinors as Peirce Coordinates*. The present article supplies the family, the corners and the multiplication table that those articles use.
 
 **Terminology.** In this article *complementary* refers to a pair $e,f=1_A-e$, with $ef=fe=0$ and $e+f=1_A$. The same word is used in *Idempotents and Involutions of an Algebra*, §*Complementary Idempotents*, for the involution-relative condition $e^*=1_A-e$. That condition says that the plain complement is also the image under an involution; it is a special case, and no involution is assumed here.
 
@@ -313,7 +313,7 @@ with the entries read as the corresponding corner algebras and bimodules.
 
 ## The Carrier of an Idempotent
 
-The four corners are a decomposition of the algebra. The carrier of a spinor is a smaller object: two of the four corners, taken on the side on which the idempotent acts as the identity.
+The four corners are a decomposition of the algebra. The carrier is a smaller object: two of the four corners, taken on the side on which the idempotent acts as the identity.
 
 **Definition.** Let $e$ be an idempotent and $f=1_A-e$. The **Peirce carrier** of $e$ is $C(e)=Ae$. The **companion corner** is $A_{-+}=fAe$, and a **companion nilpotent** is a nonzero element of it.
 
@@ -333,7 +333,7 @@ and the coordinate vector $(d_0;d_1,\dots,d_s)$ has $1+s$ entries. The number $s
 
 **Remark.** The expansion is a basis exactly when $A_{-+}$ is free over $D$, which holds when $D$ is a division ring, in particular when $A$ is semisimple and $e$ is primitive. In general the same expression is a presentation: the generators exist, but the coefficients are not unique.
 
-**Remark (two corners, not four).** The four-corner decomposition and the two-corner carrier are different objects. The first is two-sided and describes the whole algebra; the second is one-sided and describes the space on which a spinor lives. The relation between them is the product rule: the carrier is the sum of the corners with right index $+$, and left multiplication preserves it because $A_{st}A_{uv}$ vanishes unless $t=u$.
+**Remark (two corners, not four).** The four-corner decomposition and the two-corner carrier are different objects. The first is two-sided and describes the whole algebra; the second is one-sided and describes the module on which the algebra acts by left multiplication. The relation between them is the product rule: the carrier is the sum of the corners with right index $+$, and left multiplication preserves it because $A_{st}A_{uv}$ vanishes unless $t=u$.
 
 ## Summary
 
@@ -374,4 +374,4 @@ Splitting a member refines the decomposition, and the refinement is the relative
 - Tsit-Yuen Lam, *A First Course in Noncommutative Rings* (Springer, 2nd ed. 2001), for the Boolean algebra of central idempotents and the product decompositions.
 - Nicolas Bourbaki, *Algèbre*, Chapitre VII, for the Peirce decomposition and the matrix of corners.
 - The corpus article *Unital Algebras*, §*Idempotents and the Peirce Decomposition*, for the one-idempotent case, and *Off-Diagonal Peirce Components and Noncentral Idempotents*, for the off-diagonal part and its commutator interpretation.
-- The corpus articles *Peirce Coordinates and Companion Nilpotents*, for the carrier, the companion count and the coordinate vector, and *Spinors as Peirce Coordinates*, for the definition of a spinor on the carrier.
+- The corpus articles *Peirce Coordinates and Companion Nilpotents*, for the carrier, the companion count and the coordinate vector, and *Spinors as Peirce Coordinates*, for the reading of an element of the carrier as a column.

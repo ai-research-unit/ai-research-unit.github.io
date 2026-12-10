@@ -12,7 +12,7 @@ and the two-sided action becomes $Y\mapsto UYU^{\dagger}$. The statements are th
 
 **What the article proves.** In this order. The involution $\natural$ as the map $Y\mapsto(\operatorname{tr}Y)\mathrm I_2-Y$, and the two projectors. Their images: $\mathbb{C}\mathrm I_2$ and $\mathfrak{sl}_2$. The equivariance under unitary conjugation. The weights $\{-1,0,+1,0\}$ of the diagonal generator. The Casimir operator $\mathbf H^2_{\mathrm{tot}}=2P_1=\mathrm{id}-\natural$ as the map $Y\mapsto2Y-(\operatorname{tr}Y)\mathrm I_2$. The single-slot value $\tfrac34$. The reason no half-integer summand occurs, and why the slot is a factor and not a summand.
 
-**What the article does not do.** It does not prove the addition rule; it does not resolve the summand into weight vectors, which is the axis-dependent step; and it does not treat the minimal left ideals that realise the slot, which are [Introduction to the Spin-Half Bispinors Spaces in $M_2(\mathbb{C})$](the-spin-half-bispinor-spaces-in-m2c.html).
+**What the article does not do.** It does not prove the addition rule; it does not resolve the summand into weight vectors, which is the axis-dependent step; and it does not treat the minimal left ideals that realise the slot, which are [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html).
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $\operatorname{tr}A=2Q_t$. The coefficient basis is $(\mathrm I_2,-i\sigma_1,-i\sigma_2,-i\sigma_3)$; the coefficient-frame array of an operator is written in that basis. The involution $\natural$ acts on matrices by $A\mapsto\overline{A}$ and on operators by $T\mapsto\natural\circ T\circ\natural$. The inner product is $\langle X,Y\rangle=\tfrac12\operatorname{tr}(X^{\dagger}Y)$.
 
@@ -154,4 +154,4 @@ No half-integer summand occurs, because the split has only integer labels and th
 - [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html), for the three carriers built on this split.
 - [From the Spin Group to the Spin of a Single Rotor in $M_2(\mathbb{C})$](from-the-spin-group-to-the-spin-of-a-single-rotor-in-m2c.html), for the single-slot Casimir $\tfrac34$.
 - [Operators Acting on Two Sides in $M_2(\mathbb{C})$](operators-acting-on-two-sides-in-m2c.html), for the diagonal action whose Casimir this is.
-- [Introduction to the Spin-Half Bispinors Spaces in $M_2(\mathbb{C})$](the-spin-half-bispinor-spaces-in-m2c.html), for the minimal left ideals that realise the factor.
+- [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html), for the minimal left ideals that realise the factor.

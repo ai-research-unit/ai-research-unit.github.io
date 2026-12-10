@@ -1,22 +1,22 @@
-# __The Fierz–Kofink Identities and the Classification of the Spinors of the Operators__
+# __The Fierz–Kofink Identities and the Classification of the Operators__
 
 ## Introduction
 
-**The subject.** A spinor of the operators, paired with the sixteen operators of a basis, produces sixteen numbers. The article proves that the sixteen are not free: they satisfy a system of quadratic relations, the Fierz–Kofink identities, which say that the tuple of numbers is the coefficient tuple of an operator of rank one. It then classifies the operators by the dimension of the ideal they generate and by the multiplicity pattern of their spectrum, and identifies the two lists with the algebraic types.
+**The subject.** A carrier element of the row, paired with the sixteen operators of a basis, produces sixteen numbers. The article proves that the sixteen are not free: they satisfy a system of quadratic relations, the Fierz–Kofink identities, which say that the tuple of numbers is the coefficient tuple of an operator of rank one. It then classifies the operators by the dimension of the ideal they generate and by the multiplicity pattern of their spectrum, and identifies the two lists with the algebraic types.
 
 **The order of the article.** *The Sixteen Bilinears* defines the numbers and the aggregate. *The Identities* proves the relations and reads them as the rank-one condition. *The Five Classes* states the classification by spectral partition and identifies the classes. *Constancy along the Orbit* proves invariance under the group. *The Reading of the Classes* relates the answer to the row of the elements.
 
-**It assumes** *Spinors and Dirac Spinors*, *The Spin-$\tfrac32$ Bispinors and the Minimal Left Ideals* and *The Symmetric and Antisymmetric Parts of the Operator Space*. **The row of the elements is** where the corresponding classification is the list of four real forms of a biquaternion.
+**It assumes** *The Carrier of the Row and the Two Halves*, *The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals* and *The Symmetric and Antisymmetric Parts of the Operator Space*. **The row of the elements is** where the corresponding classification is the list of four real forms of a biquaternion.
 
-**The result in one line.** The sixteen bilinears of a spinor satisfy $Z^2=qZ$ with $Z$ the aggregate and $q$ the norm, and the operators fall into five classes, of dimensions $0,4,8,12,16$ of generated ideal.
+**The result in one line.** The sixteen bilinears of a carrier element satisfy $Z^2=qZ$ with $Z$ the aggregate and $q$ the norm, and the operators fall into five classes, of dimensions $0,4,8,12,16$ of generated ideal.
 
-**Boundaries.** The rank and the spectrum of a single operator are *The Spin-$\tfrac32$ Bispinors and the Rank Strata* and *The Spin-$\tfrac32$ Bispinors and the Spectral Strata*; the bilinears of the row of the elements are *The Fierz–Kofink Identities and the Classification of Spinors*.
+**Boundaries.** The rank and the spectrum of a single operator are *The Spin-$\tfrac32$ Carrier and the Rank Strata* and *The Spin-$\tfrac32$ Carrier and the Spectral Strata*; the bilinears of the row of the elements are *The Fierz–Kofink Identities and the Classification by the Bilinear Covariants*.
 
-Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$; the module of the operators is $V_{3/2}=\operatorname{Sym}^3 S$ of complex dimension four; a spinor is an element of a minimal left ideal $I$ of $\operatorname{End}(\mathbb{B})$; $\langle S,T\rangle=\operatorname{tr}(S^{\star}T)$ is the trace form; and $\operatorname{tr}$ and $\det$ are the trace and the determinant of an operator, read from its spectrum on the algebra.
+Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$; the module of the operators is $V_{3/2}=\operatorname{Sym}^3 S$ of complex dimension four; a carrier element of the row is an element of a minimal left ideal $I$ of $\operatorname{End}(\mathbb{B})$; $\langle S,T\rangle=\operatorname{tr}(S^{\star}T)$ is the trace form; and $\operatorname{tr}$ and $\det$ are the trace and the determinant of an operator, read from its spectrum on the algebra.
 
 ## The Sixteen Bilinears
 
-**Definition.** Fix a basis $E_1,\dots,E_{16}$ of the operator space, self-adjoint for the trace form. For a spinor $Ξ_{\mathrm{wfn}}$ the **bilinear covariants** are the sixteen numbers
+**Definition.** Fix a basis $E_1,\dots,E_{16}$ of the operator space, self-adjoint for the trace form. For a carrier element $Ξ_{\mathrm{wfn}}$ the **bilinear covariants** are the sixteen numbers
 
 $$
 \beta_i(Ξ_{\mathrm{wfn}})=\langleΞ_{\mathrm{wfn}},E_iΞ_{\mathrm{wfn}}\rangle,\qquad i=1,\dots,16,
@@ -28,15 +28,15 @@ and the **aggregate** is the operator $Z(Ξ_{\mathrm{wfn}})=\sum_i\beta_i(Ξ_{\m
 
 *Proof.* The right side is linear in $\eta$ and its value is a multiple of $Ξ_{\mathrm{wfn}}$, so its image is the line of $Ξ_{\mathrm{wfn}}$ and it is of rank one. Composing it with itself multiplies the scalar by $\langleΞ_{\mathrm{wfn}},Ξ_{\mathrm{wfn}}\rangle$, which is $q$. The coefficients of the operator in the dual basis are the values $\langleΞ_{\mathrm{wfn}},E_iΞ_{\mathrm{wfn}}\rangle$ by the definition of the dual basis.
 
-**Corollary.** The sixteen bilinears are the coefficients of an operator of rank one, so they number sixteen but describe a spinor of four coordinates and a phase.
+**Corollary.** The sixteen bilinears are the coefficients of an operator of rank one, so they number sixteen but describe a carrier element of four coordinates and a phase.
 
 *Proof.* A rank-one operator is determined by its line and a functional, which is $3+3=6$ projective parameters against the $16-1=15$ of a general operator.
 
-**The reading.** Completeness is the statement that the sixteen operators are a basis and that the pairing with a fixed spinor reads every one of them. It is the operator-space form of the completeness of a basis of bilinears.
+**The reading.** Completeness is the statement that the sixteen operators are a basis and that the pairing with a fixed carrier element reads every one of them. It is the operator-space form of the completeness of a basis of bilinears.
 
 ## The Identities
 
-**Theorem (Fierz–Kofink).** For every spinor $Ξ_{\mathrm{wfn}}$ the sixteen bilinears satisfy
+**Theorem (Fierz–Kofink).** For every carrier element $Ξ_{\mathrm{wfn}}$ the sixteen bilinears satisfy
 
 $$
 \sum_{ij}\beta_i\beta_j\,E^iE^j=q\sum_i\beta_iE^i,
@@ -50,7 +50,7 @@ and equivalently the quadratic relations $\beta_i\beta_j=\sum_k c_{ij}^{\,k}\bet
 
 *Proof.* $E_iE_j=\sum_kc_{ij}^{\,k}E_k$ is the closure, and substituting it into $Z^2$ gives the relations among the bilinears.
 
-**The reading.** An identity of Fierz–Kofink type is not an accident of a particular frame. It is the associativity of the operator algebra, written in the basis of the bilinears, and it holds for every spinor and every basis.
+**The reading.** An identity of Fierz–Kofink type is not an accident of a particular frame. It is the associativity of the operator algebra, written in the basis of the bilinears, and it holds for every carrier element and every basis.
 
 ## The Five Classes
 
@@ -86,15 +86,15 @@ and they refine the classes at the two ends only.
 
 *Proof.* Conjugation preserves the spectrum with multiplicity, so the partition cannot change along an orbit. Conversely two semisimple operators with the same spectrum are conjugate, since each is conjugate to its diagonal form; the diagonal forms with one multiplicity pattern are conjugate to one another.
 
-**Corollary.** A spinor has a type, the type of the operator its bilinears build, and the type is constant on the orbit of the spinor under the group.
+**Corollary.** A carrier element has a type, the type of the operator its bilinears build, and the type is constant on the orbit of the carrier element under the group.
 
-*Proof.* The aggregate is built from the spinor by a formula invariant under the group, so the group carries the aggregate of $Ξ_{\mathrm{wfn}}$ to the aggregate of $gΞ_{\mathrm{wfn}}$, and the two are conjugate.
+*Proof.* The aggregate is built from the carrier element by a formula invariant under the group, so the group carries the aggregate of $Ξ_{\mathrm{wfn}}$ to the aggregate of $gΞ_{\mathrm{wfn}}$, and the two are conjugate.
 
 **The reading.** The classification is the orbit classification under another name, and the invariants that separate the classes are the coefficients of the characteristic polynomial together with the pattern of coincidences among them.
 
 ## The Reading of the Classes
 
-**Proposition.** At the row of the elements a spinor is classified by the four real forms of a biquaternion, and at the row of the operators by the five spectral partitions. The two lists are indexed by different data: the first by the orbit of the conjugation of the algebra, the second by the multiplicity pattern of the four eigenvalues.
+**Proposition.** At the row of the elements a carrier element is classified by the four real forms of a biquaternion, and at the row of the operators by the five spectral partitions. The two lists are indexed by different data: the first by the orbit of the conjugation of the algebra, the second by the multiplicity pattern of the four eigenvalues.
 
 *Proof.* The real forms are the orbits of the conjugation on the four-dimensional algebra, a list of four. The spectral partitions are the coincidence patterns of four eigenvalues, a list of five. A form does not determine a partition, since a biquaternion of one real form has either two distinct eigenvalues or one repeated, and both patterns occur inside a single form.
 
@@ -106,8 +106,8 @@ and they refine the classes at the two ends only.
 
 ## Further Reading
 
-- [Spinors and Dirac Spinors](spinors-and-dirac-spinors.html), for the spinor, the Dirac spinor and the chirality operator
-- [The Fierz–Kofink Identities and the Classification of Spinors](the-fierz-kofink-identities-and-the-classification-of-spinors.html), for the bilinears of the row of the elements and the four real forms
-- [The Spin-$\tfrac32$ Bispinors and the Spectral Strata](the-spin-three-halves-bispinors-and-the-spectral-strata.html), for the stratum of a single spinor in detail
+- [The Carrier of the Row and the Two Halves](the-carrier-of-the-row-and-the-two-halves.html), for the carrier element, the two-half element and the chirality operator
+- [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants](the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants.html), for the bilinears of the row of the elements and the four real forms
+- [The Spin-$\tfrac32$ Carrier and the Spectral Strata](the-spin-three-halves-carrier-and-the-spectral-strata.html), for the stratum of a single carrier element in detail
 - [The Symmetric and Antisymmetric Parts of the Operator Space](the-symmetric-and-antisymmetric-parts-of-the-biquaternion-operator-space.html), for the trace form and the two squares
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the reading of a spectrum from the coefficients of an element

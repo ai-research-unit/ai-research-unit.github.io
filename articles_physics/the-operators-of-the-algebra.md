@@ -386,12 +386,12 @@ $$
 L_{\tilde Q}L_{\tilde Q^{*}}=L_{\tilde Q\tilde Q^{*}} .
 $$
 
-The product is a left multiplication by $\tilde Q\tilde Q^{*}$, whose scalar part is the amplitude $H(\tilde Q)=\operatorname{Sc}(\tilde Q\tilde Q^{*})\ge0$. The pair is therefore not two independent operators: it is one element and its conjugate, and the nonnegative amplitude is the whole of what their product adds. On a Hermitian parameter the pair coincides, $L_{\tilde H}^{*}=L_{\tilde H}$, and the one-sided family contains self-adjoint operators — but only those.
+The product is a left multiplication by $\tilde Q\tilde Q^{*}$, whose scalar part is the amplitude $H(\tilde Q)=\operatorname{Sc}(\tilde Q\tilde Q^{*})\ge0$. The pair is therefore not two independent operators: it is one element and its conjugate, and the nonnegative amplitude is the whole of what their product adds. On a Hermitian parameter the pair coincides, $L_{\tilde Q_\Psi}^{*}=L_{\tilde Q_\Psi}$, and the one-sided family contains self-adjoint operators — but only those.
 
 Positivity on the one side. A positive Hermitian element defines a positive operator on the algebra, because the Hermitian pairing of the operator reads
 
 $$
-\operatorname{Sc}\bigl(\tilde H\tilde X\tilde X^{*}\bigr)=\operatorname{Sc}\bigl(\tilde X^{*}\tilde H\tilde X\bigr)\ \ge 0 ,
+\operatorname{Sc}\bigl(\tilde Q_\Psi\tilde X\tilde X^{*}\bigr)=\operatorname{Sc}\bigl(\tilde X^{*}\tilde Q_\Psi\tilde X\bigr)\ \ge 0 ,
 $$
 
 the equality of the two writings being a cyclic property of the scalar part and the inequality being the positivity of the state cone. So the cone of states, read as parameters, is the cone of positive one-sided operators.

@@ -1,30 +1,30 @@
-# __The Spin-$\tfrac32$ Bispinors and the Rank Strata__
+# __The Spin-$\tfrac32$ Carrier and the Rank Strata__
 
 ## Introduction
 
-**The subject.** A bispinor of the row names an operator, and the rank of that operator is the first invariant of the bispinor. This article proves that the invariant takes three values, four, two and zero, and that its coarseness is a consequence of the degeneracy of the elements of the biquaternion algebra, which fill a hypersurface. It then shows what the rank fails to see, and which invariant has to replace it.
+**The subject.** A carrier element of the row names an element of the algebra, and the rank of the operator it names is the first invariant of the carrier element. This article proves that the invariant takes three values, four, two and zero, and that its coarseness is a consequence of the degeneracy of the elements of the biquaternion algebra, which fill a hypersurface. It then shows what the rank fails to see, and which invariant has to replace it.
 
-**The order of the article.** *The Operator Named by a Bispinor* defines the correspondence. *Three Values* proves the theorem and describes the three strata. *The Singular Point and the Norm* reads the stratum of rank zero through the norm and the determinant. *What the Rank Fails to See* proves that a second invariant is needed. *The Class of a Spinor* identifies that invariant with the algebraic type.
+**The order of the article.** *The Operator Named by a Carrier Element* defines the correspondence. *Three Values* proves the theorem and describes the three strata. *The Singular Point and the Norm* reads the stratum of rank zero through the norm and the determinant. *What the Rank Fails to See* proves that a second invariant is needed. *The Class of a Carrier Element* identifies that invariant with the algebraic type.
 
-**It assumes** *The Spin-$\tfrac32$ Bispinors and the Minimal Left Ideals*, *Zero Divisors and Invertibles in the Biquaternion Algebra* and *The Four Ranks of the Two-Sided Operators*. **The row of the elements is** where the same argument gives three ranks for an element and its left multiplication.
+**It assumes** *The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals*, *Zero Divisors and Invertibles in the Biquaternion Algebra* and *The Four Ranks of the Two-Sided Operators*. **The row of the elements is** where the same argument gives three ranks for an element and its left multiplication.
 
-**The result in one line.** A bispinor names an operator whose rank is $4$ at an invertible element, $2$ at a nonzero zero divisor and $0$ at the origin, and no other value occurs.
+**The result in one line.** A carrier element names an operator whose rank is $4$ at an invertible element, $2$ at a nonzero zero divisor and $0$ at the origin, and no other value occurs.
 
-**Boundaries.** The spectrum of the same operator is *The Spin-$\tfrac32$ Bispinors and the Spectral Strata*; the classification of spinors by algebraic type is *The Fierz–Kofink Identities and the Classification of Spinors*; the rank strata of the carriers are *The Spin-One Carrier and the Rank Strata*.
+**Boundaries.** The spectrum of the same operator is *The Spin-$\tfrac32$ Carrier and the Spectral Strata*; the classification of the elements of the algebra by algebraic type is *The Fierz–Kofink Identities and the Classification by the Bilinear Covariants*; the rank strata of the carriers are *The Spin-One Carrier and the Rank Strata*.
 
 Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$ and the products cyclic; an element of the algebra is $a=a_te_t+a_x\vec e_x+a_y\vec e_y+a_z\vec e_z$ with complex coefficients; $N(a)=a_t^2+a_x^2+a_y^2+a_z^2$ is the norm; the module of the operators is $V_{3/2}=\operatorname{Sym}^3S$; and $L_a$, $R_b$, $T_{a,b}=L_aR_b$ are the operators.
 
-## The Operator Named by a Bispinor
+## The Operator Named by a Carrier Element
 
-**Definition.** The module of the operators and the algebra have the same complex dimension, four, and an identification of the two is a choice of a linear isomorphism. Fix one. A bispinor $Ξ_{\mathrm{wfn}}$ then names an element $a_{Ξ_{\mathrm{wfn}}}$ of the algebra, and **the operator of the bispinor** is
+**Definition.** The module of the operators and the algebra have the same complex dimension, four, and an identification of the two is a choice of a linear isomorphism. Fix one. A carrier element $Ξ_{\mathrm{wfn}}$ then names an element $a_{Ξ_{\mathrm{wfn}}}$ of the algebra, and **the operator of the carrier element** is
 
 $$
 T_{Ξ_{\mathrm{wfn}}}=L_{a_{Ξ_{\mathrm{wfn}}}},\qquad T_{Ξ_{\mathrm{wfn}}}(X)=a_{Ξ_{\mathrm{wfn}}} X ,
 $$
 
-the left multiplication by the named element. The **rank** of the bispinor is the rank of $T_{Ξ_{\mathrm{wfn}}}$ as a linear map of the algebra.
+the left multiplication by the named element. The **rank** of the carrier element is the rank of $T_{Ξ_{\mathrm{wfn}}}$ as a linear map of the algebra.
 
-**Proposition.** The rank of a bispinor is the complex dimension of the image of $T_{Ξ_{\mathrm{wfn}}}$; it is invariant under the action of the group of the copy, and it is unchanged when the bispinor is multiplied by a non-zero scalar.
+**Proposition.** The rank of a carrier element is the complex dimension of the image of $T_{Ξ_{\mathrm{wfn}}}$; it is invariant under the action of the group of the copy, and it is unchanged when the carrier element is multiplied by a non-zero scalar.
 
 *Proof.* The image of a left multiplication is the left ideal generated by $a_{Ξ_{\mathrm{wfn}}}$, and its dimension is an invariant of the operator. The action of the group carries $a_{Ξ_{\mathrm{wfn}}}$ to $g a_{Ξ_{\mathrm{wfn}}} g^{-1}$, whose left multiplication is a conjugate of $T_{Ξ_{\mathrm{wfn}}}$ and therefore of the same rank. A scalar multiple names a scalar multiple of the element, whose left multiplication has the same image.
 
@@ -32,7 +32,7 @@ the left multiplication by the named element. The **rank** of the bispinor is th
 
 ## Three Values
 
-**Theorem.** The rank of a bispinor is $4$ when the named element is invertible, $2$ when it is a nonzero zero divisor, and $0$ at the origin. The rank strata of the module are therefore the origin, the punctured degeneracy hypersurface, and its complement.
+**Theorem.** The rank of a carrier element is $4$ when the named element is invertible, $2$ when it is a nonzero zero divisor, and $0$ at the origin. The rank strata of the module are therefore the origin, the punctured degeneracy hypersurface, and its complement.
 
 *Proof.* The left multiplication by $a$ is a bijection exactly when $a$ is invertible, which happens exactly when its norm does not vanish; then $L_aL_{a^{-1}}=\mathrm{id}$ and the rank is four. When $a$ is a nonzero zero divisor the annihilator of the left multiplication by $a$ has dimension two, so the image has dimension two and the rank is two. At $a=0$ the image is the origin.
 
@@ -52,7 +52,7 @@ $$
 
 ## The Singular Point and the Norm
 
-**Proposition.** The determinant of the operator of a bispinor is the square of the norm of the named element, $\det T_{Ξ_{\mathrm{wfn}}}=N(a_{Ξ_{\mathrm{wfn}}})^2$, and the trace is four times its scalar part, $\operatorname{tr}T_{Ξ_{\mathrm{wfn}}}=4\,a_t$. The operator is singular exactly on the zero set of the norm.
+**Proposition.** The determinant of the operator of a carrier element is the square of the norm of the named element, $\det T_{Ξ_{\mathrm{wfn}}}=N(a_{Ξ_{\mathrm{wfn}}})^2$, and the trace is four times its scalar part, $\operatorname{tr}T_{Ξ_{\mathrm{wfn}}}=4\,a_t$. The operator is singular exactly on the zero set of the norm.
 
 *Proof.* On a basis of the algebra the left multiplication by $a$ has the determinant $N(a)^2$, by the multiplicativity of the determinant and the identity $L_aL_b=L_{ab}$ together with $\det L_a=N(a)^2$ read at the units. The trace is the sum of the diagonal coefficients, which is four times the coefficient of the identity. The singular set is the zero set of the determinant, which is the zero set of the norm, a hypersurface through the origin.
 
@@ -64,32 +64,32 @@ $$
 
 ## What the Rank Fails to See
 
-**Theorem.** The rank does not separate the points of an ideal: two non-zero bispinors of the same minimal left ideal have the same rank, and they are not the same point.
+**Theorem.** The rank does not separate the points of an ideal: two non-zero carrier elements of the same minimal left ideal have the same rank, and they are not the same point.
 
 *Proof.* Both have rank two by the theorem above, since every non-zero element of a minimal left ideal is a zero divisor with that ideal as its image; the ideal has complex dimension two, so its non-zero points form a projective line that the rank maps to the single value two.
 
-**Corollary.** A second invariant is required, and the natural one is the spectrum of the operator, treated in *The Spin-$\tfrac32$ Bispinors and the Spectral Strata*. The rank is the coarsest invariant of the module; the spectrum is finer.
+**Corollary.** A second invariant is required, and the natural one is the spectrum of the operator, treated in *The Spin-$\tfrac32$ Carrier and the Spectral Strata*. The rank is the coarsest invariant of the module; the spectrum is finer.
 
 *Proof.* The rank arises from a single polynomial, the determinant; the spectrum is the full characteristic polynomial, whose coefficients include the determinant and three others.
 
 **The reading.** A coarse invariant is not a defective one. It answers one question — how large is the image — and it answers it completely, in three cases. The mistake would be to expect it to answer a second question as well.
 
-## The Class of a Spinor
+## The Class of a Carrier Element
 
-**Proposition.** The class of a bispinor is the class of the operator it names, and at this row that class is one of two: the class of the origin and the class of the invertible operators.
+**Proposition.** The class of a carrier element is the class of the operator it names, and at this row that class is one of two: the class of the origin and the class of the invertible operators.
 
 *Proof.* The class is the dimension of the ideal generated, which is four times the rank, and the rank is zero or four by the theorem on two values.
 
-**Corollary.** The finer invariant inside the class of full rank is the multiplicity pattern of the spectrum of the named element, which is the subject of *The Spin-$\tfrac32$ Bispinors and the Spectral Strata*: two distinct values on a regular element and a single value on a degenerate one.
+**Corollary.** The finer invariant inside the class of full rank is the multiplicity pattern of the spectrum of the named element, which is the subject of *The Spin-$\tfrac32$ Carrier and the Spectral Strata*: two distinct values on a regular element and a single value on a degenerate one.
 
 *Proof.* The spectrum of a left multiplication is the spectrum of the named element with each value taken twice, so the pattern is $(2,2)$ unless the two eigenvalues of the element coincide, in which case it is $(4)$.
 
-**The reading.** The rank is the coarsest invariant because it is the vanishing of one coefficient of the characteristic polynomial. The class of the bispinor records the rank, and the finer invariants record the coefficients; the degeneracy is what makes the coarsest invariant take three values only while the finer ones still have work to do.
+**The reading.** The rank is the coarsest invariant because it is the vanishing of one coefficient of the characteristic polynomial. The class of the carrier element records the rank, and the finer invariants record the coefficients; the degeneracy is what makes the coarsest invariant take three values only while the finer ones still have work to do.
 
 ## Further Reading
 
-- [The Spin-$\tfrac32$ Bispinors and the Spectral Strata](the-spin-three-halves-bispinors-and-the-spectral-strata.html), for the finer invariant and the five classes
-- [The Spin-$\tfrac32$ Bispinors and the Minimal Left Ideals](the-spin-three-halves-bispinors-and-the-minimal-left-ideals.html), for the ideals whose points the rank fails to separate
+- [The Spin-$\tfrac32$ Carrier and the Spectral Strata](the-spin-three-halves-carrier-and-the-spectral-strata.html), for the finer invariant and the five classes
+- [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](the-spin-three-halves-carrier-and-the-minimal-left-ideals.html), for the ideals whose points the rank fails to separate
 - [Zero Divisors and Invertibles in the Biquaternion Algebra](zero-divisors-and-invertibles-in-the-biquaternion-algebra.html), for the zero divisors and the norm
 - [The Four Ranks of the Two-Sided Operators](the-four-ranks-of-the-two-sided-operators.html), for the same collapse on the operator space
 - [The Length and the Two Ranks](the-length-and-the-two-ranks.html), for a second invariant of a different kind

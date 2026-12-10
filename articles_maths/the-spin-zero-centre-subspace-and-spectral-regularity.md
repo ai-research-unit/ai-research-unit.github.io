@@ -112,7 +112,7 @@ $$
 
 *Proof.* If the vector part vanishes the element is central and $B^{2}=0$ automatically, which gives the inclusion of the centre in the intersection. Conversely an element of the intersection is central by definition.
 
-**Remark (how much bigger the cone is).** The cone $\mathcal S$ is not a subspace and not a cone over a sphere; it is the set where the three complex numbers $Q_x,Q_y,Q_z$ satisfy one complex equation, and it contains the centre as a thin part. The element $N_{\mathrm d}$ above is the first example, and the degenerate elements of a spinor space, treated in *The Spin-Half Bispinors and Spectral Regularity*, are the members of the cone that lie inside an ideal.
+**Remark (how much bigger the cone is).** The cone $\mathcal S$ is not a subspace and not a cone over a sphere; it is the set where the three complex numbers $Q_x,Q_y,Q_z$ satisfy one complex equation, and it contains the centre as a thin part. The element $N_{\mathrm d}$ above is the first example, and the degenerate elements of a spinor space, treated in *The Spin-Half Biquaternion Space and Spectral Regularity*, are the members of the cone that lie inside an ideal.
 
 ## The Centre Against the Other Carriers
 

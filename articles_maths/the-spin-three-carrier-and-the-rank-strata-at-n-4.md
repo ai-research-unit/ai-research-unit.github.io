@@ -22,11 +22,11 @@
 
 *Proof.* The computation described in the proposition, on several hundred lines through the carrier.
 
-**Corollary.** The minimal rank of the septet is one, so the carrier contains rank-one bispinors, that is pure spinors.
+**Corollary.** The minimal rank of the septet is one, so the carrier contains rank-one operators, that is pure carrier elements.
 
 *Proof.* $E_{03}$ is a rank-one matrix.
 
-**The reading.** The septet reaches the pure bispinors and the rank-three elements, and it is the only carrier that contains a matrix unit.
+**The reading.** The septet reaches the pure operators and the rank-three elements, and it is the only carrier that contains a matrix unit.
 
 ## The Top Weight Vector
 
@@ -42,7 +42,7 @@
 
 *Proof.* The number $4-k$ is the difference between the dimension four of the module and the label.
 
-**The reading.** The law of the top weight vector ties the label to the rank and explains why the largest carrier reaches the pure bispinors.
+**The reading.** The law of the top weight vector ties the label to the rank and explains why the largest carrier reaches the pure operators.
 
 ## The Nilpotent Ranks
 
@@ -90,7 +90,7 @@
 
 *Proof.* The stabiliser of the line of $E_{03}$ in the copy is a maximal torus together with a one-parameter unipotent subgroup, of complex dimension one, and the copy modulo the stabiliser has dimension $3-1=2$; adding the two directions of the projective line of the unit vector gives the projective dimension two plus the scale, hence a cone of complex dimension three in the projective space of the carrier.
 
-**Corollary.** The rank-one elements of the carrier are the pure bispinors of the carrier, and each is the intersection of a minimal left ideal with a minimal right ideal.
+**Corollary.** The rank-one elements of the carrier are the pure operators of the carrier, and each is the intersection of a minimal left ideal with a minimal right ideal.
 
 *Proof.* A rank-one matrix has the form $Ξ_{\mathrm{wfn}}\bar\chi^{\dagger}$ and the two factors fix the ideals.
 
@@ -98,7 +98,7 @@
 
 *Proof.* The determinant vanishes to second order on the rank-one matrices, since two eigenvalues are zero.
 
-**The reading.** The septet is the only carrier that meets the pure bispinors, and it does so along a cone of dimension three up to scale.
+**The reading.** The septet is the only carrier that meets the pure operators, and it does so along a cone of dimension three up to scale.
 
 ## The Check of the Ranks
 
@@ -114,7 +114,7 @@ The septet realises the ranks one, three and four: the matrix unit $E_{03}$ is a
 
 The law of the top weight vector reads: the top weight vector of the carrier of label $k$ has rank $4-k$, which gives three, two and one for the three nontrivial carriers.
 
-**The place in the corpus.** The septet is the carrier that meets the pure bispinors and the nilpotent cone at the same time, and it is the only one whose rank set is complete; the rank strata of the four carriers, read together, are the four possible patterns of realised ranks in a space of operators on four dimensions.
+**The place in the corpus.** The septet is the carrier that meets the pure operators and the nilpotent cone at the same time, and it is the only one whose rank set is complete; the rank strata of the four carriers, read together, are the four possible patterns of realised ranks in a space of operators on four dimensions.
 
 ## Summary of Notation
 

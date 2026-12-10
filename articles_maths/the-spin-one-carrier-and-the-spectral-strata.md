@@ -10,7 +10,7 @@
 
 **The result in one line.** The adjoint action of an element of the triplet has the spectrum $\lambda,0,-\lambda$, and the only degeneracy is $\lambda=0$, the nilpotent cone.
 
-**Boundaries.** The rank strata are *The Spin-One Carrier and the Rank Strata*; the spectrum of an element of the operator carrier is *The Spin-$\tfrac32$ Bispinors and the Spectral Strata*; the spectrum of an element of the whole operator space is *The Fierz–Kofink Identities and the Classification of Spinors*.
+**Boundaries.** The rank strata are *The Spin-One Carrier and the Rank Strata*; the spectrum of an element of the operator carrier is *The Spin-$\tfrac32$ Carrier and the Spectral Strata*; the spectrum of an element of the whole operator space is *The Fierz–Kofink Identities and the Classification by the Bilinear Covariants*.
 
 Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$; the generators of the triplet are $J_k$ and an element is $X=\sum x_kJ_k$; the module of the operators is $V=V_{3/2}$; the star is $\natural$; the trace form is $\langle S,T\rangle=\operatorname{tr}(S^{\natural}T)$; and $\operatorname{tr}$ and $\det$ are read from the spectrum.
 
@@ -108,4 +108,4 @@ $$
 - [The Spin-One Carrier and the Trace Form](the-spin-one-carrier-and-the-trace-form.html), for the invariant form that the parameter of the spectrum is
 - [The Spin-One Carrier and the Rank Strata](the-spin-one-carrier-and-the-rank-strata.html), for the same two strata read through the rank
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the pair of values of an element and its coincidences
-- [The Fierz–Kofink Identities and the Classification of Spinors](the-fierz-kofink-identities-and-the-classification-of-spinors-of-the-operators.html), for the five classes of the whole operator space
+- [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants](the-fierz-kofink-identities-and-the-classification-of-the-operators.html), for the five classes of the whole operator space

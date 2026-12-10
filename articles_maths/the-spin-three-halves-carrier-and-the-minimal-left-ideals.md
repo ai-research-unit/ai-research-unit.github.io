@@ -1,16 +1,16 @@
-# __The Spin-$\tfrac32$ Bispinors and the Minimal Left Ideals__
+# __The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals__
 
 ## Introduction
 
-**The subject.** The minimal left ideals of the operator algebra are the spinor spaces of the row, and they are not one space but a family. This article proves that the family is parametrised by the lines of the spinor plane, that the copy acts on it transitively, and that each member is a copy of the module $V_{3/2}$ of complex dimension four with weight string $\pm\tfrac32,\pm\tfrac12$. It also proves that the third exterior power of the module returns the module, and computes the pairing of a left ideal with a right ideal on the weight vectors.
+**The subject.** The minimal left ideals of the operator algebra are the carrier spaces of the row, and they are not one space but a family. This article proves that the family is parametrised by the lines of the plane $S$, that the copy acts on it transitively, and that each member is a copy of the module $V_{3/2}$ of complex dimension four with weight string $\pm\tfrac32,\pm\tfrac12$. It also proves that the third exterior power of the module returns the module, and computes the pairing of a left ideal with a right ideal on the weight vectors.
 
 **The order of the article.** *The Idempotent of the Row* builds the ideal from a line; *Minimality* proves that nothing lies between the zero and the ideal; *The Family and Its Transitivity* counts the orbit; *The Weight String* reads the four weights; *The Third Exterior Power* proves $\Lambda^3V_{3/2}\cong V_{3/2}$; *The Pairing of the Two Ideals* computes the trace form across the sides.
 
-**It assumes** *Introduction to the Spin-$\tfrac32$ Bispinor Spaces*, *The Minimal Left Ideals of the Biquaternion Algebra* and *$\operatorname{End}(\mathbb{B})$ as an Algebra: the Regular Representation*. **The row of the elements is** where the minimal left ideals are of complex dimension two and are indexed by the same plane.
+**It assumes** *Introduction to the Spin-$\tfrac32$ Carrier*, *The Minimal Left Ideals of the Biquaternion Algebra* and *$\operatorname{End}(\mathbb{B})$ as an Algebra: the Regular Representation*. **The row of the elements is** where the minimal left ideals are of complex dimension two and are indexed by the same plane.
 
 **The result in one line.** The minimal left ideals of the operator algebra form a projective line of copies of $V_{3/2}$, and $\Lambda^3V_{3/2}\cong V_{3/2}$ because the four weights sum to zero.
 
-**Boundaries.** The Dirac spinor and the chirality operator are *Spinors and Dirac Spinors*; the strata inside one ideal are *The Spin-$\tfrac32$ Bispinors and the Rank Strata* and *The Spin-$\tfrac32$ Bispinors and the Spectral Strata*.
+**Boundaries.** The two-half element and the chirality operator are *The Carrier of the Row and the Two Halves*; the strata inside one ideal are *The Spin-$\tfrac32$ Carrier and the Rank Strata* and *The Spin-$\tfrac32$ Carrier and the Spectral Strata*.
 
 Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$; $S=V_{1/2}$ is the minimal left ideal of the algebra, of complex dimension two; the module of the operators is $V=V_{3/2}=\operatorname{Sym}^3S$; the operators are $L_a$, $R_b$ and $T_{a,b}=L_aR_b$; $\star$ is the star; and $\langle S,T\rangle=\operatorname{tr}(S^{\star}T)$ is the trace form.
 
@@ -32,7 +32,7 @@ the operator of left multiplication by $P_\ell$ inside the operator algebra.
 
 *Proof.* $TE_\ell=T$ says that the image of $T$ lies in $\ell$, and an operator with image in $\ell$ is unchanged when followed by the projection onto $\ell$. Minimality is the Theorem below.
 
-**The reading.** The idempotent is built from a line and nothing else, and the four is the dimension of a spinor of the row.
+**The reading.** The idempotent is built from a line and nothing else, and the four is the dimension of a carrier element of the row.
 
 ## Minimality
 
@@ -60,7 +60,7 @@ $$
 
 *Proof.* The primitive idempotents of the algebra are the elements $\tfrac12(e_t+i\vec u_{\mathrm r})$ at the unit real axes, and the axes form a two-sphere, which is $\mathbb{P}(S)$.
 
-**The reading.** The family is one-dimensional, and its parameter is the line of the spinor of the elements. Two different lines give two different ideals, and the copy moves one to any other.
+**The reading.** The family is one-dimensional, and its parameter is the line in the plane of the elements. Two different lines give two different ideals, and the copy moves one to any other.
 
 ## The Weight String
 
@@ -106,8 +106,8 @@ $$
 
 ## Further Reading
 
-- [Introduction to the Spin-$\tfrac32$ Bispinor Spaces](introduction-to-the-spin-three-halves-bispinor-spaces.html), for the module and the label of the row
+- [Introduction to the Spin-$\tfrac32$ Carrier](introduction-to-the-spin-three-halves-carrier.html), for the module and the label of the row
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the same construction at the row of the elements
-- [Spinors and Dirac Spinors](spinors-and-dirac-spinors.html), for the sum of a left and a right ideal
-- [The Spin-$\tfrac32$ Bispinors and the Spectral Strata](the-spin-three-halves-bispinors-and-the-spectral-strata.html), for the spectrum of an element of an ideal
+- [The Carrier of the Row and the Two Halves](the-carrier-of-the-row-and-the-two-halves.html), for the sum of a left and a right ideal
+- [The Spin-$\tfrac32$ Carrier and the Spectral Strata](the-spin-three-halves-carrier-and-the-spectral-strata.html), for the spectrum of an element of an ideal
 - [The Left Ideals and the Image of a Left Multiplication](the-left-ideals-and-the-image-of-a-left-multiplication.html), for the image of a one-sided operator at this algebra

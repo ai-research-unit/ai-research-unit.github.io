@@ -18,7 +18,7 @@ $$
 
 The family is the only input. The signs are labels of the pair. No element of a mixed line is chosen, and no basis is chosen. Each such family gives its own Peirce decomposition, and the algebra carries as many as it carries families; the plural in the title records this, and the article keeps the family as the variable throughout.
 
-The article defines the family and the four lines, proves that each line is one-dimensional and that the lines sum directly, computes their multiplication rule, reads the two indices that the family assigns to each line, identifies the two mixed components, records the parity of the cut, and says what the cut does not give. The choice of an element in each line and its frame group are *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*; the coordinates and the spinors are *The Polarized Module of the Biquaternion Algebra*. An example is given at the end.
+The article defines the family and the four lines, proves that each line is one-dimensional and that the lines sum directly, computes their multiplication rule, reads the two indices that the family assigns to each line, identifies the two mixed components, splits each of them into a Hermitian and an anti-Hermitian half, records the parity of the cut, and says what the cut does not give. The choice of an element in each line and its frame group are *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*; the coordinates and the ideals are *The Polarized Module of the Biquaternion Algebra*. An example is given at the end.
 
 ## The Family
 
@@ -143,6 +143,62 @@ $$
 
 then left multiplication by $\vec\Pi_{\mathrm{nil},-+}$ is the inverse of left multiplication by $\vec\Pi_{\mathrm{nil},+-}$ on $\mathbb{B}_{-+}$, and the two maps are inverse isomorphisms between $\mathbb{B}_{-+}$ and $\mathbb{B}_{++}$. Without the normalization, the pair is defined only up to reciprocal scale, and that scale is the frame group treated in *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. No basis of either line is fixed by the family.
 
+## The Hermitian Halves of a Mixed Corner
+
+**A nilpotent splits into one element of each half.**
+
+$$
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}+\vec\Pi_{\mathrm{nil},-+}\bigr)=\tfrac12\,i\vec u_3\qquad(\text{Hermitian}),\qquad
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr)=\tfrac12\,\vec u_2\qquad(\text{anti-Hermitian}).
+$$
+
+The first is Hermitian because $i\vec u_3$ is a real axis dressed by the central $i$; the second is anti-Hermitian because a real pure element is. This is the mirror relation $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$ inside a single corner: one corner element, two halves, one in each sector. The map is invertible,
+
+$$
+\vec\Pi_{\mathrm{nil},+-}=\Phi_3+\Phi_2,\qquad \vec\Pi_{\mathrm{nil},-+}=\Phi_3-\Phi_2,
+\qquad
+\Phi_3:=\tfrac12\bigl(\vec\Pi_{+-}+\vec\Pi_{-+}\bigr),\quad \Phi_2:=\tfrac12\bigl(\vec\Pi_{+-}-\vec\Pi_{-+}\bigr),
+$$
+
+so the two halves are a change of coordinates on the same two real dimensions: no freedom is removed and none is added. What they change is **type** — $\Phi_3$ is Hermitian and $\Phi_2$ anti-Hermitian — and that is the only reason the pair looks more natural than the nilpotents themselves.
+
+**The anti-Hermitian half exchanges the idempotents.**
+
+$$
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr)\,\tilde\Pi_{\mathrm{id},+}
+=\tilde\Pi_{\mathrm{id},-}\,\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr).
+$$
+
+So the operation that carries one value of an element into the other is the anti-Hermitian half of a nilpotent, and its direction is a real transverse axis: the generator is transverse, the transverse plane is two-dimensional, and every direction in it is an equally good generator. Which one is used is a choice of frame and not a property of the algebra.
+
+**Both halves are transverse.** Neither $\vec u_2$ nor $\vec u_3$ has a component along $\vec u_{\mathrm r}$; both lie in $\vec u_{\mathrm r}^{\perp}$. The nilpotents carry nothing about the axis itself, only about the plane perpendicular to it. The whole of the axis is in the idempotents, which is also why
+
+$$
+\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},\pm}=\tilde\Pi_{\mathrm{id},\pm}\vec u_{\mathrm r}=\mp i\tilde\Pi_{\mathrm{id},\pm},
+$$
+
+so that the idempotents are the eigenlines of the axis.
+
+**Under a rotation of the transverse frame the halves rotate with it.** With $\vec u_2'=\cos\varphi\,\vec u_2+\sin\varphi\,\vec u_3$ and $\vec u_3'=-\sin\varphi\,\vec u_2+\cos\varphi\,\vec u_3$,
+
+$$
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}'+\vec\Pi_{\mathrm{nil},-+}'\bigr)=\tfrac12\,i\vec u_3',
+\qquad
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}'-\vec\Pi_{\mathrm{nil},-+}'\bigr)=\tfrac12\,\vec u_2',
+$$
+
+*Proof.* The primed nilpotents are $e^{\mp i\varphi}\vec\Pi_{\mathrm{nil},\pm\mp}$, so
+
+$$
+\tfrac12\bigl(e^{-i\varphi}\vec\Pi_{+-}+e^{i\varphi}\vec\Pi_{-+}\bigr)
+=\tfrac14\Bigl[\vec u_2\bigl(e^{-i\varphi}-e^{i\varphi}\bigr)+i\vec u_3\bigl(e^{-i\varphi}+e^{i\varphi}\bigr)\Bigr]
+=\tfrac12\bigl(-i\sin\varphi\,\vec u_2+i\cos\varphi\,\vec u_3\bigr)=\tfrac12\,i\vec u_3',
+$$
+
+and the difference gives $\tfrac14\bigl[2\cos\varphi\,\vec u_2+2\sin\varphi\,\vec u_3\bigr]=\tfrac12\vec u_2'$ in the same way. $\square$
+
+So the Hermitian half of the corner is canonical up to a sign of the axis $\vec u_3$, and its direction is a point of the frame circle of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Indefinite Form*: what the frame adds to the axis is exactly the phase that rotates the two halves in the transverse plane.
+
 ## The Decomposition as a Grading
 
 **The diagonal lines form a subalgebra, and the mixed part is stable under it on both sides.** Put
@@ -165,7 +221,7 @@ Here $A_{0}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathr
 
 ## What the Decomposition Does Not Give
 
-The family gives the four lines and their multiplication. It gives no element of a mixed line, no basis, no frame freedom and no spinor. The diagonal lines have canonical vectors, the idempotents. The mixed lines do not: each is a complex line with its zero element removed, and the choice of a point in it is an extra datum. That datum, and the freedom that remains after it, are *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*.
+The family gives the four lines and their multiplication. It gives no element of a mixed line, no basis and no frame freedom. The diagonal lines have canonical vectors, the idempotents. The mixed lines do not: each is a complex line with its zero element removed, and the choice of a point in it is an extra datum. That datum, and the freedom that remains after it, are *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*.
 
 ## Example: The Standard Family
 
@@ -220,6 +276,6 @@ A nondegenerate complete family $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the units, the product table, the centre and simplicity.
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents and the standard pair.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the choice of an element in each line and the frame group.
-- [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the elements of the two spinor spaces; the matrix form of the cut.
+- [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the elements of the two ideals; the matrix form of the cut.
 - [The Peirce Decomposition in $n$ Dimensions](the-peirce-decomposition-in-n-dimensions.html), for the general family.
 - [Complementary Idempotents and the Peirce Decomposition](complementary-idempotents-and-the-peirce-decomposition.html), for the complement and the general corner rule.

@@ -214,4 +214,4 @@ An elementary spinor is an element of a carrier, a minimal left ideal $S_\pm(\ve
 - [The Operators of the Peirce Decomposition of $M_4(\mathbb{C})$](../articles_maths/the-operators-of-the-peirce-decomposition-of-m4c.html), for the Peirce family these elements generate.
 - [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html), for the two one-sided families, the properties of the chirality basis operator, and the objects the notion does not need.
 - [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the rotation algebra, the quadratic element and the definition of spin.
-- [Spinors and Dirac Spinors in the Biquaternion Algebra](../articles_maths/spinors-and-dirac-spinors-in-the-biquaternion-algebra.html), for the two definitions, the weights and the multiplicity of the two parts.
+- [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html), for the two definitions, the weights and the multiplicity of the two parts.

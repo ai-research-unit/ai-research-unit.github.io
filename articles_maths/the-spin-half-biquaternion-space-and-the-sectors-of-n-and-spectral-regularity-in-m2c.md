@@ -1,14 +1,14 @@
-# __The Spin-Half Bispinors and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$__
+# __The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$__
 
 ## Introduction
 
 **The question.** The spin-half family has three levels: the plane, the ideal it generates, and the sum of the two ideals. Which of the four sectors cut by $\det\neq0$ and $\Delta\neq0$ does each level meet?
 
-**Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity](the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity.html). The dictionary is $N=\det A$ and $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$; the three levels are $\mathbb{C}P\subset M_2P\subset M_2$. The statements are the same statements, and only the writing is new.
+**Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity.html). The dictionary is $N=\det A$ and $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$; the three levels are $\mathbb{C}P\subset M_2P\subset M_2$. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. The two predicates and the four sectors in matrix terms. The plane: two sectors, the punctured plane in $\Sigma_{01}$ and the origin in $\Sigma_{00}$. The ideal: the same two sectors, with a real plane of square-zero elements in $\Sigma_{00}$. The bispinor: all four sectors, with explicit matrices and dimensions. That the two indices come from two different places. That the axis is a parameter and the pattern is the same at every axis.
+**What the article proves.** In this order. The two predicates and the four sectors in matrix terms. The plane: two sectors, the punctured plane in $\Sigma_{01}$ and the origin in $\Sigma_{00}$. The ideal: the same two sectors, with a real plane of square-zero elements in $\Sigma_{00}$. The algebra: all four sectors, with explicit matrices and dimensions. That the two indices come from two different places. That the axis is a parameter and the pattern is the same at every axis.
 
-**What the article does not do.** It does not treat the determinant or the discriminant on these spaces one at a time, which are [The Spin-Half Bispinors and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-n-norm-regularity-in-m2c.html) and [The Spin-Half Bispinors and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-spectral-regularity-in-m2c.html); it does not treat the Dirac decomposition of a general element, which is [Spinors and Dirac Spinors in the Biquaternion Algebra in $M_2(\mathbb{C})$](spinors-and-dirac-spinors-in-the-biquaternion-algebra-in-m2c.html).
+**What the article does not do.** It does not treat the determinant or the discriminant on these spaces one at a time, which are [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html) and [The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html); it does not treat the Dirac decomposition of a general element, which is [plane elements and Dirac plane elements in the Biquaternion Algebra in $M_2(\mathbb{C})$](the-three-levels-of-the-spin-half-carrier-in-m2c.html).
 
 **Conventions.** $Q_t=\tfrac12\tau$, $N=\det$, $B^2=\det-\tfrac14\tau^2$, $\Delta=-4B^2$. The sector $\Sigma_{ij}$ has $\det\neq0$ for $i=1$ and $\Delta\neq0$ for $j=1$. The axis is a unit complex vector $n$ and $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$.
 
@@ -83,9 +83,9 @@ $$
 
 **The closure repairs invariance and not invertibility.** The ideal is a left ideal, invariant under every left multiplication; it stays inside the singular locus.
 
-## The Bispinor and the Sectors
+## The Whole Algebra and the Sectors
 
-**The bispinor is the algebra.** $M_2=M_2P\oplus M_2P_{\perp}$, and the determinant is the pairing: $\det X=2B(X_+,X_-)$.
+**The sum is the whole algebra.** $M_2=M_2P\oplus M_2P_{\perp}$, and the determinant is the pairing: $\det X=2B(X_+,X_-)$.
 
 **Witnesses.** Verified:
 
@@ -140,7 +140,7 @@ with $N$ arbitrary of square zero, including $N=0$. The eigenvalues are $\lambda
 
 **The ideal.** $Y=2P+3\nu=\begin{pmatrix}2&0\\3i&0\end{pmatrix}$: $\det=0$, $\tau=2$, sector $\Sigma_{01}$. And $3\nu$: sector $\Sigma_{00}$, $Y^2=0$.
 
-**The bispinor.** $X=\begin{pmatrix}2&1\\0&2\end{pmatrix}$: $\tau=4$, $\det=4$, $\Delta=0$, sector $\Sigma_{10}$, and indeed $X=2(\mathrm I_2+N)$ with $N=\begin{pmatrix}0&1/2\\0&0\end{pmatrix}$, $N^2=0$.
+**An element of the algebra.** $X=\begin{pmatrix}2&1\\0&2\end{pmatrix}$: $\tau=4$, $\det=4$, $\Delta=0$, sector $\Sigma_{10}$, and indeed $X=2(\mathrm I_2+N)$ with $N=\begin{pmatrix}0&1/2\\0&0\end{pmatrix}$, $N^2=0$.
 
 ## Where $n=2$ Differs
 
@@ -152,7 +152,7 @@ with $N$ arbitrary of square zero, including $N=0$. The eigenvalues are $\lambda
 
 ## Summary
 
-The plane meets two sectors: the punctured plane lies in $\Sigma_{01}$ and the origin in $\Sigma_{00}$. The ideal meets the same two, with the degenerate part a real plane $\mathbb{C}E_2P$ that is exactly the square-zero locus, since on the ideal $Y^2=\tau(Y)Y$. The bispinor is the algebra and meets all four, with witnesses $\mathrm I_2+2E_1$, $\mathrm I_2$, $P$ and the nilpotent unit, and real dimensions $8,6,6,4$.
+The plane meets two sectors: the punctured plane lies in $\Sigma_{01}$ and the origin in $\Sigma_{00}$. The ideal meets the same two, with the degenerate part a real plane $\mathbb{C}E_2P$ that is exactly the square-zero locus, since on the ideal $Y^2=\tau(Y)Y$. The algebra meets all four, with witnesses $\mathrm I_2+2E_1$, $\mathrm I_2$, $P$ and the nilpotent unit, and real dimensions $8,6,6,4$.
 
 The first index is the pairing $\det X=2B(X_+,X_-)$ and the second is $\Delta$; the two are independent, and the sector $\Sigma_{10}$ is the set of matrices $\lambda(\mathrm I_2+N)$ with $N^2=0$. Both predicates are invariant under conjugation by a unitary element, so the description is the same at every axis.
 
@@ -168,9 +168,9 @@ The first index is the pairing $\det X=2B(X_+,X_-)$ and the second is $\Delta$; 
 
 ## Further Reading
 
-- [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity](the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity.html), for the source's three-level treatment.
-- [Introduction to the Spin-Half Bispinors Spaces in $M_2(\mathbb{C})$](the-spin-half-bispinor-spaces-in-m2c.html), for the definition of the three levels.
-- [The Spin-Half Bispinors and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-n-norm-regularity-in-m2c.html), for the determinant alone.
-- [The Spin-Half Bispinors and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-spectral-regularity-in-m2c.html), for the discriminant alone.
+- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity.html), for the source's three-level treatment.
+- [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html), for the definition of the three levels.
+- [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html), for the determinant alone.
+- [The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html), for the discriminant alone.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the strata inside the sectors.
 - [The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the same question on the vector part.

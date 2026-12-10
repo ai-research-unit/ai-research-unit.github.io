@@ -53,7 +53,7 @@ The gauge interaction is inside the spin-1/2 term. With $D_\mu$ it is already in
 | $\mathcal L_1$ | $-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ | $-\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu}$ |
 | $\mathcal L_{1/2}$ | quark kinetic with $g_sT_aG_{a,\mu}$ | quark and lepton kinetic with $g\tau_aW_{a,\mu}+g_YYB_\mu$ |
 | $\mathcal L_0$ | none | $\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$ |
-| $\mathcal L_{1/2\otimes0}$ | none at tree level | $-\sum_{u,d,e}(y_u\bar Q_L\tilde H u_R+\dots)+\mathrm{h.c.}$ |
+| $\mathcal L_{1/2\otimes0}$ | none at tree level | $-\sum_{u,d,e}(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+\dots)+\mathrm{h.c.}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | $\frac{\theta g_s^2}{32\pi^2}\sum G\tilde G$ | none, unless electroweak theta terms are added |
 
 **The sum is one density.** Write the strong part $\mathcal L^{s}$ and the electroweak part $\mathcal L^{ew}$. Then
@@ -87,8 +87,8 @@ $$
 \mathcal L_{1/2}&=-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
--\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
-&\quad-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&\quad-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde\omicron_{\mathrm{hgs}}^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
 \mathcal L_{1,\mathrm{top}}&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
 $$
@@ -135,8 +135,8 @@ $$
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}={}&
--\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
-&-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde\omicron_{\mathrm{hgs}}^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
 \mathcal L_{1,\mathrm{top}}={}&
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -210,8 +210,8 @@ $$
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}={}&
--\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
-&-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde\omicron_{\mathrm{hgs}}^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
 \mathcal L_{1,\mathrm{top}}={}&
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -368,7 +368,7 @@ $$
 \mathcal L_{1/2}&=-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
--\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},
 \end{aligned}
 $$
 

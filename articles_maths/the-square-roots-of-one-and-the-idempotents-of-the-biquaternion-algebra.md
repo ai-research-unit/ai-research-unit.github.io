@@ -126,6 +126,8 @@ $$
 
 a **two-real-parameter family**: three real coefficients of $\vec u$ carrying the single condition $u_x^2+u_y^2+u_z^2=1$. Its members are the only roots of $+1$ whose vector part is $i$ times a real vector, and each is Hermitian, $(\tilde{Ζ})^{*}=\tilde{Ζ}$.
 
+**The purely imaginary roots are the unit sphere of the traceless Hermitian plane.** Since $\mathbb{B}_{\Psi}=\{X:X^{*}=X\}$ and $(i\vec u)^{*}=i\vec u$ for real $\vec u$, the family $\{i\vec u:\lvert\vec u\rvert=1\}$ is the unit sphere of the three-dimensional space $\{i\vec h:\vec h\in\mathbb{R}^{3}\}$ under the form $\mathrm{Sc}(X^{*}Y)$; it is the traceless part of $\mathbb{B}_{\Psi}$, not the whole of it, whose unit sphere is a three-sphere in which this two-sphere sits as the set $\mathrm{Sc}\,X=0$. The Hermitian roots are therefore the directions of the Hermitian half, and the non-Hermitian roots of §*The Non-Hermitian Roots* leave that half.
+
 #### The Non-Hermitian Roots
 
 Let now the vector part be genuinely complex, $\vec{Ζ}=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'$ real pure. Then

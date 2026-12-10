@@ -153,9 +153,9 @@ The endpoint $2\pi$ belongs to the range. At $\theta_{\mathrm{axr}}=2\pi$ the ro
 The product is unique. For any $\tilde U\in G$ the Hermitian positive factor is $\tilde U\tilde U^{*}$ square-rooted, and the rotation factor is what is left,
 
 $$
-\tilde H=\bigl(\tilde U\tilde U^{*}\bigr)^{1/2},\qquad
-\tilde\Upsilon=\tilde H^{-1}\tilde U,\qquad
-\tilde U=\tilde H\tilde\Upsilon ,
+\tilde Q_\Psi=\bigl(\tilde U\tilde U^{*}\bigr)^{1/2},\qquad
+\tilde\Upsilon=\tilde Q_\Psi^{-1}\tilde U,\qquad
+\tilde U=\tilde Q_\Psi\tilde\Upsilon ,
 $$
 
 with $\tilde\Upsilon$ a real quaternion, so $\tilde\Upsilon$ fixes the time axis. This is the left polar decomposition of the matrix; the other word exists too, with different factors, and the block's convention is this one, with the boost on the left. Three parameters in each factor, which is the $3+3=6$ of the group.

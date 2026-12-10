@@ -339,11 +339,11 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 ##### The Spin-Half Bispinors Spaces
 
-- [Introduction to the Spin-Half Bispinors Spaces](../articles_maths/the-spin-half-bispinor-spaces.html)
-- [Spinors and Dirac Spinors in the Biquaternion Algebra](../articles_maths/spinors-and-dirac-spinors-in-the-biquaternion-algebra.html)
-- [The Spin-Half Bispinors and N Norm Regularity](../articles_maths/the-spin-half-bispinors-and-n-norm-regularity.html)
-- [The Spin-Half Bispinors and Spectral Regularity](../articles_maths/the-spin-half-bispinors-and-spectral-regularity.html)
-- [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity](../articles_maths/the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity.html)
+- [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html)
+- [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html)
+- [The Spin-Half Biquaternion Space and N Norm Regularity](../articles_maths/the-spin-half-biquaternion-space-and-n-norm-regularity.html)
+- [The Spin-Half Biquaternion Space and Spectral Regularity](../articles_maths/the-spin-half-biquaternion-space-and-spectral-regularity.html)
+- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity](../articles_maths/the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity.html)
 
 ##### The Spin-One Anti-Hermitian Subspace
 

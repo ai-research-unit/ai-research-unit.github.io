@@ -149,7 +149,7 @@ The sign is $(-1)^{2s}=(-1)^{2}=+1$, and the two agree. The case of the vector p
 
 ## The Space Among the Four
 
-**The dimensions.** The four spaces of the algebra are the centre, of real dimension $2$; a spinor space, of real dimension $4$; a bispinor space, of real dimension $8$; and this space, of real dimension $4$.
+**The dimensions.** The four spaces of the algebra are the centre, of real dimension $2$; the ideal, of real dimension $4$; the algebra, of real dimension $8$; and this space, of real dimension $4$.
 
 **The overlaps.** The anti-Hermitian space meets the centre in the line $\mathbb{R}(ie_t)$ and meets the vector part in the whole triple; it meets $\mathbb{B}_\Psi$ only at the origin, since the two halves are the eigenspaces of the star with distinct eigenvalues. The anti-Hermitian space is the only closure that is a Lie algebra under the bracket.
 

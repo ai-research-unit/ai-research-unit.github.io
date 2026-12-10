@@ -69,7 +69,7 @@ present them in the same typeface without saying so.
 
 The single dimension-five operator is the neutrino mass, and it is the tower's first casualty.
 
-**The operator.** $(L^{\dagger}\tilde H)(\tilde H^{\dagger}L)/\Lambda$ is the Weinberg operator. It generates a
+**The operator.** $(L^{\dagger}\tilde\omicron_{\mathrm{hgs}})(\tilde\omicron_{\mathrm{hgs}}^{\dagger}L)/\Lambda$ is the Weinberg operator. It generates a
 Majorana mass for the neutrino after electroweak symmetry breaking.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.

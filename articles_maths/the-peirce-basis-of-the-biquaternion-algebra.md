@@ -6,7 +6,7 @@ A complete orthogonal family of two idempotents $\tilde\Pi_{\mathrm{id},+},\tild
 
 A **Peirce basis** is a choice of one nonzero element in each mixed line, normalized so that the two elements multiply to the two idempotents. The diagonal elements are then forced. The choice of one mixed element determines the other: for every nonzero $u\in\mathbb{B}_{+-}$ there is a unique $v\in\mathbb{B}_{-+}$ with $uv=\tilde\Pi_{\mathrm{id},+}$, and then $vu=\tilde\Pi_{\mathrm{id},-}$. The remaining freedom is a nonzero complex scale, the **frame group**. A basis is therefore a family together with a point of the frame group torsor.
 
-The article defines the basis, proves existence by the nilpotent route, computes the frame group, the coordinates, the product and the determinant, states the torsor and its stabilizer, gives the matrix-unit reading, counts the real dimensions, treats the Hermitian frame group, and gives the standard family as an example.
+The article defines the basis, proves existence by the nilpotent route, writes the basis at an axis by name, computes the frame group, the coordinates, the product and the determinant, states the torsor and its stabilizer, gives the matrix-unit reading, counts the real dimensions, treats the Hermitian frame group, and gives the standard family as an example.
 
 ## Definition
 
@@ -114,6 +114,87 @@ $$
 
 The identity is independent of the basis: a change of basis conjugates the coordinate matrix and leaves its determinant unchanged.
 
+## The Basis at an Axis
+
+**The explicit basis.** Let $\vec u_{\mathrm r}$ be a real unit axis and $\vec u_2,\vec u_3$ an oriented orthonormal pair completing it, $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$. The family of §*Definition* is
+
+$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r}),
+$$
+
+and the Peirce basis of the family is
+
+$$
+\boxed{\;\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r}),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\vec u_2+i\vec u_3),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\vec u_2+i\vec u_3),\qquad
+\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})\;}
+$$
+
+The two idempotents carry the tilde because they have a scalar part; the two nilpotents carry the arrow and no tilde because they are pure. Note the shape of the pair: the two nilpotents **share their imaginary part and carry opposite real parts**, so the pair is not $\tfrac12(\vec u_2\pm i\vec u_3)$.
+
+**The star of a nilpotent is the other nilpotent.** The star is antilinear, reverses the sign of a real pure element and leaves the vector inside the $i$ alone:
+
+$$
+\vec\Pi_{\mathrm{nil},+-}^{*}=\tfrac12(-\vec u_2+i\vec u_3)=\vec\Pi_{\mathrm{nil},-+}.
+$$
+
+This is the Hermitian normalization of §*The Indefinite Form* realized: for a nonzero $u\in\mathbb{B}_{+-}$ the product $uu^{*}$ is a positive multiple of $\tilde\Pi_{\mathrm{id},+}$, and rescaling $u$ so that $uu^{*}=\tilde\Pi_{\mathrm{id},+}$ forces the partner to be $u^{*}$.
+
+| element | form | corner | star |
+|---|---|---|---|
+| $\tilde\Pi_{\mathrm{id},+}$ | $\tfrac12(e_t+i\vec u_{\mathrm r})$ | $\mathbb{B}_{++}$ | fixed |
+| $\vec\Pi_{\mathrm{nil},+-}$ | $\tfrac12(\vec u_2+i\vec u_3)$ | $\mathbb{B}_{+-}$ | $\vec\Pi_{\mathrm{nil},-+}$ |
+| $\vec\Pi_{\mathrm{nil},-+}$ | $\tfrac12(-\vec u_2+i\vec u_3)$ | $\mathbb{B}_{-+}$ | $\vec\Pi_{\mathrm{nil},+-}$ |
+| $\tilde\Pi_{\mathrm{id},-}$ | $\tfrac12(e_t-i\vec u_{\mathrm r})$ | $\mathbb{B}_{--}$ | fixed |
+
+**The multiplication table is the matrix-unit table.**
+
+$$
+\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+},\qquad
+\tilde\Pi_{\mathrm{id},-}^{2}=\tilde\Pi_{\mathrm{id},-},\qquad
+\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,
+$$
+
+$$
+\vec\Pi_{\mathrm{nil},+-}^{2}=0,\qquad
+\vec\Pi_{\mathrm{nil},-+}^{2}=0,\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},-},
+$$
+
+$$
+\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_{\mathrm{id},-},\qquad
+\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},+}.
+$$
+
+The last line is the corner rule read at the two mixed units. Nilpotence is one line: $\vec u_2\vec u_3=\vec u_{\mathrm r}$ and $\vec u_3\vec u_2=-\vec u_{\mathrm r}$, so
+
+$$
+\vec\Pi_{\mathrm{nil},+-}^{2}=\tfrac14\bigl(\vec u_2+i\vec u_3\bigr)^{2}
+=\tfrac14\bigl(\vec u_2^{2}-\vec u_3^{2}+i(\vec u_2\vec u_3+\vec u_3\vec u_2)\bigr)
+=\tfrac14\bigl(-e_t+e_t+i(\vec u_{\mathrm r}-\vec u_{\mathrm r})\bigr)=0 .
+$$
+
+**The four corners are complex lines, of real dimension two.** With $s,t\in\{+,-\}$,
+
+$$
+\mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--},\qquad
+\dim_{\mathbb{R}}\mathbb{B}_{st}=2\ \text{for all four pairs,}
+$$
+
+and the two mixed corners are the two real planes transverse to the axis.
+
+**The basis and the oriented frame determine each other.** Given the frame, the four elements are the ones written above; conversely the four elements return the frame,
+
+$$
+\vec u_{\mathrm r}=-i\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr),\qquad
+\vec u_2=\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec u_3=-i\bigl(\vec\Pi_{\mathrm{nil},+-}+\vec\Pi_{\mathrm{nil},-+}\bigr),
+$$
+
+so an **ordered** Peirce basis of the Hermitian family is the same datum as an oriented orthonormal frame. Without the order, the axis alone is recovered and the pair is free up to the frame group of §*The Indefinite Form*: a Peirce basis is an orbit and not a point.
+
 ## The Indefinite Form
 
 **A change of basis of the same family.** Every other basis of the same family has the form
@@ -190,6 +271,21 @@ The product and the determinant are unchanged: the same element is read in anoth
 - The Hermitian bases are the bases with $\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},+-}^{*}$. Under the frame group, this condition reads $t\vec\Pi_{\mathrm{nil},-+}=\bar t^{-1}\vec\Pi_{\mathrm{nil},-+}$, so $t\bar t=1$. The Hermitian bases are therefore a $U(1)$-torsor, of real dimension one.
 - The Hermitian condition does not fix a basis; a circle of bases remains. A fixing the frame in the Hermitian case is a point of that circle.
 
+### The Ladder of Uniqueness
+
+**The four elements are a basis, but which basis?** The answer is a ladder: the identity is canonical, the two idempotents are canonical once the axis is fixed, and the two nilpotents cost one further real parameter, a phase.
+
+| element | determined by | remaining freedom |
+|---|---|---|
+| $e_t$ | nothing | none |
+| $\tilde\Pi_{\mathrm{id},\pm}$ | the axis $\vec u_{\mathrm r}$ as a unit vector | $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ exchanges the two idempotents |
+| $i\vec u_{\mathrm r}$ | the axis as a unit vector | the same sign choice reverses it |
+| $\vec\Pi_{\mathrm{nil},\pm\mp}$ | the oriented transverse pair | none beyond the pair, once $uu^{*}=\tilde\Pi_{\mathrm{id},+}$ is imposed |
+
+**The parameter count is the point.** The axis is two parameters and the transverse pair adds one, so a Peirce basis is three parameters — exactly $\dim SO(3)$, hence exactly a rotor up to the sign $\pm e_t$. The axis fixes two of the rotor's three parameters and the phase is the third: the basis is what a rotor produces, and the rotor is the change of basis, as *Biquaternion Versors and the Orthogonal Group*, §*The Adjoint Action on the Peirce Data* shows.
+
+**What is canonical is the circle, not a point of it.** Given the axis, $i\vec u$ is Hermitian for every unit $\vec u$ perpendicular to it, so the axis determines a circle of observables; the basis picks an orthonormal pair out of the circle, equivalently a line. No member of the circle is distinguished and none can be: the stabilizer of the axis in the rotor group is the rotation about it, $SO(2)$, and it acts transitively on the circle, so a canonical pair would be a fixed point of a transitive action. What the axis alone gives is the plane $\mathrm{span}(e_t,i\vec u_{\mathrm r})$ — the populations — and the plane $\mathrm{span}(i\vec u_2,i\vec u_3)$ — the phases — as a plane; the basis adds the choice of a point of the circle in the second.
+
 ## Systems of Matrix Units
 
 **Definition.** A **system of $2\times2$ matrix units** in $\mathbb{B}$ is a family
@@ -233,6 +329,19 @@ $$
 $$
 
 The family is the input and the mixed element is the choice.
+
+**Four over $\mathbb{C}$, eight over $\mathbb{R}$, and the difference is the central $i$.** The four elements of a Peirce basis are independent over $\mathbb{C}$, and the same four together with their $i$-multiples are independent over $\mathbb{R}$:
+
+| field | basis | size |
+|---|---|---|
+| $\mathbb{C}$ | $\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},+-},\ \vec\Pi_{\mathrm{nil},-+},\ \tilde\Pi_{\mathrm{id},-}$ | $4$ |
+| $\mathbb{R}$ | the same four, together with $i\tilde\Pi_{\mathrm{id},+},\ i\vec\Pi_{\mathrm{nil},+-},\ i\vec\Pi_{\mathrm{nil},-+},\ i\tilde\Pi_{\mathrm{id},-}$ | $8$ |
+
+Four is exactly $\dim_{\mathbb{C}}\mathbb{B}$ and eight is exactly $\dim_{\mathbb{R}}\mathbb{B}=2\dim_{\mathbb{C}}\mathbb{B}$.
+
+**Why four is not enough over $\mathbb{R}$.** None of the four has a component along the central $i$ alone: in $\tilde\Pi_{\mathrm{id},\pm}$ the $i$ multiplies a vector, and in the two nilpotents it multiplies a vector, so every real combination of the four has zero $i$-scalar part. But $i\tilde\Pi_{\mathrm{id},+}=\tfrac12i-\tfrac12\vec u_{\mathrm r}$ has $i$-scalar part $\tfrac12$, so it lies outside the real span, and four real coefficients cannot reach eight dimensions.
+
+**The four $i$-multiples change sector.** Since the star is antilinear and $\tilde Q^{*}=\tilde Q$ for Hermitian $\tilde Q$, one has $(i\tilde Q)^{*}=-i\tilde Q$: the $i$-multiple of a Hermitian element is anti-Hermitian, and conversely. Each of the four lines therefore contributes one element to each half, and the $\mathbb{R}$-basis holds four Hermitian and four anti-Hermitian elements — but not in a canonical pairing, since $i\vec\Pi_{\mathrm{nil},\pm\mp}$ is neither.
 
 ## Example: The Standard Family and Basis
 
@@ -298,7 +407,7 @@ A Peirce basis of a nondegenerate complete family $\tilde\Pi_{\mathrm{id},+},\ti
 ## Further Reading
 
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the family, the four lines and the product rule.
-- [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the coordinates of the two spinor spaces; the matrix model and the coordinate isomorphism.
+- [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the coordinates of the two ideals; the matrix model and the coordinate isomorphism.
 - [The Peirce Decomposition in $n$ Dimensions](the-peirce-decomposition-in-n-dimensions.html), for the general frame group $(\mathbb{C}^{\times})^{n}/\mathbb{C}^{\times}$.
 - [Biquaternion Automorphisms and Derivations](biquaternion-automorphisms-and-derivations.html), for the inner automorphisms used in §*Systems of Matrix Units*.
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents and the standard pair.

@@ -1,24 +1,24 @@
-# __The Spin-Half Bispinors and the Sectors of N and Spectral Regularity__
+# __The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity__
 
 ## Introduction
 
 The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $2$. Its two closures
-are the spinor spaces $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$, of real dimension $4$, and their sum, a bispinor space,
+are the ideals $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$, of real dimension $4$, and their sum, the algebra,
 which as a set is the whole algebra.
 
 This article places all three levels in the four sectors cut by the two predicates $N\neq0$ and $B^{2}\neq0$. The three levels answer differently,
 and the difference is the content of the article. On the plane the norm vanishes everywhere, so the plane meets $\Sigma_{01}$ away from the origin
-and $\Sigma_{00}$ at the origin, and nothing else. On a spinor space the same holds with one change: the elements whose scalar coordinate vanishes
-form a real plane of square-zero elements, and that plane is the part of $\Sigma_{00}$ the spinor space contains. On a bispinor space all four
-sectors are met, and the reason is that the bispinor space is the algebra.
+and $\Sigma_{00}$ at the origin, and nothing else. On an ideal the same holds with one change: the elements whose scalar coordinate vanishes
+form a real plane of square-zero elements, and that plane is the part of $\Sigma_{00}$ the ideal contains. On the algebra all four
+sectors are met, and the reason is that the algebra is the algebra.
 
-The bispinor case supplies the sharpest statement of the article. Inside a bispinor space the norm is the pairing of the two spinor components,
+The case of the whole algebra supplies the sharpest statement of the article. Inside the algebra the norm is the pairing of the two components,
 $N(X_++X_-)=2B(X_+,X_-)$, so the first index of the sector is decided by whether the two components pair at all, and the second index is decided by
 $B^{2}$ separately. The two indices therefore come from two different places, which is why the four combinations all occur.
 
 The predicates, the sectors and the strata are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*, and the definitions
-are repeated below. The spaces themselves are *Introduction to the Spin-Half Bispinors Spaces*. The two predicates taken one at a time are *The
-Spin-Half Bispinors and N Norm Regularity* and *The Spin-Half Bispinors and Spectral Regularity*.
+are repeated below. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The two predicates taken one at a time are *The
+Spin-Half Biquaternion Space and N Norm Regularity* and *The Spin-Half Biquaternion Space and Spectral Regularity*.
 
 Nothing below is a statement of physics. The elements are written $X,Y$. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the
 basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the identity, $\vec e_k^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, with complex coefficients.
@@ -62,7 +62,7 @@ neither $\Sigma_{11}$ nor $\Sigma_{10}$.
 
 *Proof.* The first index is $0$ at every point of $W$; the second index is free, which leaves the two sectors named.
 
-The lemma settles the plane and the spinor spaces at one stroke, since both lie in $\mathcal N$.
+The lemma settles the plane and the ideals at one stroke, since both lie in $\mathcal N$.
 
 ## The Carrier: The Plane and the Sectors
 
@@ -143,16 +143,16 @@ the spectral-degenerate cone. The two cones meet the plane in a line and in a po
 | $\Sigma_{01}$ | $\lambda\neq0$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},+}$ | $2$ |
 | $\Sigma_{00}$ | $\lambda=0$ | $\{0\}$ | $0$ |
 
-## The First Closure: The Spinor Space and the Sectors
+## The First Closure: The Ideal and the Sectors
 
-**The space and its coordinates.** The spinor space is $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $4$,
+**The space and its coordinates.** The ideal is $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $4$,
 with the complex basis $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2\tilde\Pi_{\mathrm{id},+}$. An element is
 
 $$
 Y=\alpha\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})+\beta\,\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
 $$
 
-with $\alpha,\beta$ complex, and its scalar coordinate is $Q_t(Y)=\alpha/2$. The second spinor space $S_-(\vec u_{\mathrm r})$ is the same space at the
+with $\alpha,\beta$ complex, and its scalar coordinate is $Q_t(Y)=\alpha/2$. The second ideal $S_-(\vec u_{\mathrm r})$ is the same space at the
 complementary idempotent.
 
 **Theorem (the norm vanishes on the ideal).** For every element $Y$ of $S_+(\vec u_{\mathrm r})$,
@@ -165,7 +165,7 @@ $$
 eigenvalues have product $N(Y)=0$ and sum $2Q_t(Y)$, so they are $0$ and $2Q_t(Y)$; the discriminant identity
 $(\lambda_1-\lambda_2)^{2}=-4B^{2}$ then reads $4Q_t(Y)^{2}=-4B^{2}(Y)$, whence $B^{2}=-Q_t^{2}$.
 
-**Corollary (one number decides the sector).** Inside a spinor space the sector of an element is decided by the single complex number $Q_t(Y)$: the
+**Corollary (one number decides the sector).** Inside an ideal the sector of an element is decided by the single complex number $Q_t(Y)$: the
 element lies in $\Sigma_{01}$ when $Q_t(Y)\neq0$ and in $\Sigma_{00}$ when $Q_t(Y)=0$.
 
 ### The Sector $\Sigma_{11}$
@@ -181,7 +181,7 @@ element lies in $\Sigma_{01}$ when $Q_t(Y)\neq0$ and in $\Sigma_{00}$ when $Q_t(
 *Proof.* The norm vanishes on the ideal.
 
 **Remark (the closure repairs invariance and not nullity).** The first closure adds the transverse direction, and it adds it inside the null cone. The
-plane is not invariant under the whole group and the spinor space is, so the closure repairs the invariance; it does not repair the norm, and the
+plane is not invariant under the whole group and the ideal is, so the closure repairs the invariance; it does not repair the norm, and the
 ideal is as null as the plane.
 
 ### The Sector $\Sigma_{01}$
@@ -234,10 +234,10 @@ and no member of one family is a member of the other.
 | $\Sigma_{01}$ | $\alpha\neq0$ | the ideal minus a plane | $4$ |
 | $\Sigma_{00}$ | $\alpha=0$ | $\mathbb{C}(\vec u_2-i\vec u_3)$ | $2$ |
 
-## The Second Closure: The Bispinor Space and the Sectors
+## The Second Closure: The Algebra and the Sectors
 
-**The space.** A bispinor space is the sum $\mathbb{B}=S_+(\vec u_{\mathrm r})\oplus S_-(\vec u_{\mathrm r})$, and as a set it is the whole algebra.
-Since the sectors partition the algebra, a bispinor space meets all four of them. What the spinor coordinates add is a description of each
+**The space.** The algebra is the sum $\mathbb{B}=S_+(\vec u_{\mathrm r})\oplus S_-(\vec u_{\mathrm r})$, and as a set it is the whole algebra.
+Since the sectors partition the algebra, the algebra meets all four of them. What the coordinates add is a description of each
 intersection, and that description is the content of this section.
 
 **Theorem (the norm is the pairing).** Let $X=X_++X_-$ with $X_\pm\in S_\pm(\vec u_{\mathrm r})$. Then
@@ -246,8 +246,8 @@ $$
 N(X)=2B(X_+,X_-).
 $$
 
-*Proof.* The norm is quadratic with polar form $B$, so $N(X_++X_-)=N(X_+)+N(X_-)+2B(X_+,X_-)$, and the two pure terms vanish because each spinor
-space is null.
+*Proof.* The norm is quadratic with polar form $B$, so $N(X_++X_-)=N(X_+)+N(X_-)+2B(X_+,X_-)$, and the two pure terms vanish because each ideal
+is null.
 
 **Corollary (the two indices come from two places).** The first index is decided by the pairing of the two components and the second by $B^{2}$
 alone. Nothing forces the two decisions to agree, and the four combinations all occur.
@@ -314,7 +314,7 @@ generator of the degenerate plane of the ideal and a member of the sector of the
 
 **The intersections in one table.**
 
-| sector | condition in the spinor coordinates | intersection | dimension over $\mathbb{R}$ |
+| sector | condition in the coordinates | intersection | dimension over $\mathbb{R}$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | $B(X_+,X_-)\neq0$, $B^{2}\neq0$ | open dense set | $8$ |
 | $\Sigma_{10}$ | $B(X_+,X_-)\neq0$, $B^{2}=0$ | invertible elements with a repeated eigenvalue | $6$ |
@@ -323,7 +323,7 @@ generator of the degenerate plane of the ideal and a member of the sector of the
 
 ## The Pairing Decides the First Index
 
-**The statement.** The first index of the sector is the vanishing or the non-vanishing of the pairing of the two spinor components, and the second is
+**The statement.** The first index of the sector is the vanishing or the non-vanishing of the pairing of the two components, and the second is
 the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four sectors.
 
 **Why the pairing alone is not enough.** A reader might expect the norm to decide the sector, since it decides invertibility. It decides one of the
@@ -332,7 +332,7 @@ different second indices, $-\tfrac14$ and $0$. The elements $e_t$ and $e_t+2\vec
 second indices, $0$ and $4$. Neither index is a function of the other.
 
 **The pairing at the carrier.** On the plane the two components are $\lambda\tilde\Pi_{\mathrm{id},+}$ and $0$, so the pairing vanishes and the norm vanishes with
-it. The plane is the case in which one of the two components is absent, and the bispinor read is the case in which both are present.
+it. The plane is the case in which one of the two components is absent, and the reading on the whole algebra is the case in which both are present.
 
 ## The Axis Does Not Matter
 
@@ -351,7 +351,7 @@ carries $\vec u_{\mathrm r}$ to $\vec u_{\mathrm r}'$, so it carries the idempot
 invariant under it, by multiplicativity of the norm and invariance of the trace, so the sectors are preserved.
 
 **Corollary.** The number of sectors met, the dimensions of the intersections and the strata they occupy do not depend on the axis. The family of
-bispinor spaces is infinite and its sectorial description is one description.
+splittings of the algebra is infinite and its sectorial description is one description.
 
 **Remark (what the invariance does not say).** The invariance is under conjugation, which is the action of the group on the algebra. It does not say
 that the plane is invariant under the whole group, and it is not: the plane is invariant only under the rotations about its own axis, which is why the
@@ -362,11 +362,11 @@ first closure exists.
 | level | dimension over $\mathbb{R}$ | sectors met | $\Sigma_{11}$ | $\Sigma_{10}$ | $\Sigma_{01}$ | $\Sigma_{00}$ |
 |---|---|---|---|---|---|---|
 | plane $\Sigma$ | $2$ | two | $\varnothing$ | $\varnothing$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},+}$ | $\{0\}$ |
-| spinor space $S_+$ | $4$ | two | $\varnothing$ | $\varnothing$ | $Q_t\neq0$ | $\mathbb{C}(\vec u_2-i\vec u_3)$ |
-| bispinor space $\mathbb{B}$ | $8$ | four | open dense | $B^{2}=0$, pairing nonzero | null minus apex | nilpotent cone |
+| ideal $S_+$ | $4$ | two | $\varnothing$ | $\varnothing$ | $Q_t\neq0$ | $\mathbb{C}(\vec u_2-i\vec u_3)$ |
+| the algebra $\mathbb{B}$ | $8$ | four | open dense | $B^{2}=0$, pairing nonzero | null minus apex | nilpotent cone |
 
-**Remark (the count grows with the level).** The plane meets two sectors, the spinor space meets the same two with a larger doubly degenerate part, and
-the bispinor space meets all four. The growth is not a growth in dimension alone: the first closure keeps the norm vanished and only enlarges the part
+**Remark (the count grows with the level).** The plane meets two sectors, the ideal meets the same two with a larger doubly degenerate part, and
+the algebra meets all four. The growth is not a growth in dimension alone: the first closure keeps the norm vanished and only enlarges the part
 of $\Sigma_{00}$, while the second closure restores the norm and with it the two regular sectors.
 
 **Remark (the degenerate part grows first).** Between the plane and the ideal the doubly degenerate part jumps from a point to a real plane, and the
@@ -376,16 +376,16 @@ sector $\Sigma_{01}$ loses exactly that plane. The ideal is therefore the level 
 
 The spin-half family has three levels, and this article places each in the four sectors. On the plane the norm vanishes identically and the square of
 the vector part is $-Q_t^{2}$, so the punctured plane lies in $\Sigma_{01}$, the origin lies in $\Sigma_{00}$, and the two regular sectors are met
-by nothing. On a spinor space the same two sectors occur, the elements with a vanishing scalar coordinate forming the real plane
-$\mathbb{C}(\vec u_2-i\vec u_3)$, which is exactly the set of square-zero elements of the ideal. On a bispinor space all four sectors are met, because
-the bispinor space is the algebra.
+by nothing. On an ideal the same two sectors occur, the elements with a vanishing scalar coordinate forming the real plane
+$\mathbb{C}(\vec u_2-i\vec u_3)$, which is exactly the set of square-zero elements of the ideal. On the algebra all four sectors are met, because
+the algebra is the algebra.
 
-The bispinor read is what distinguishes the two indices. The norm is the pairing of the two components, $N(X)=2B(X_+,X_-)$, so the first index asks
+The reading on the whole algebra is what distinguishes the two indices. The norm is the pairing of the two components, $N(X)=2B(X_+,X_-)$, so the first index asks
 whether the components pair and the second asks whether $B^{2}$ survives; the four combinations are the four sectors, and the sector $\Sigma_{10}$ is
 the one in which an invertible element has a repeated eigenvalue whose norm survives.
 
 Both predicates are invariant under scaling by a nonzero complex scalar and under conjugation by a unitary element, so the sector belongs to the
-orbit, and a unitary element carrying one axis to another carries the four intersections of one bispinor space to those of the other. The description is therefore the same at every
+orbit, and a unitary element carrying one axis to another carries the four intersections of the algebra at one axis to those at the other. The description is therefore the same at every
 axis.
 
 ## The Boxed Summary
@@ -414,19 +414,19 @@ axis.
 | $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 | $\vec u_{\mathrm r}$, $\vec u_2,\vec u_3$ | a unit real axis and an oriented orthonormal pair completing it |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis |
-| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the spinor plane, the carrier, real dimension $2$ |
-| $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the spinor spaces, real dimension $4$ |
-| $\mathbb{B}=S_+\oplus S_-$ | a bispinor space, real dimension $8$ |
+| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, real dimension $2$ |
+| $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the ideals, real dimension $4$ |
+| $\mathbb{B}=S_+\oplus S_-$ | the algebra, real dimension $8$ |
 | $\vec u_2-i\vec u_3$ | the square-zero element spanning the degenerate plane of the ideal |
 | $\alpha,\beta$ | the coordinates of an element of the ideal |
 
 ## Further Reading
 
-- [Introduction to the Spin-Half Bispinors Spaces](the-spin-half-bispinor-spaces.html), for the plane, the two spinor spaces and the family of
-bispinor spaces.
-- [The Spin-Half Bispinors and N Norm Regularity](the-spin-half-bispinors-and-n-norm-regularity.html), for the nullity of the plane and
+- [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the plane, the two ideals and the family of
+splittings of the algebra.
+- [The Spin-Half Biquaternion Space and N Norm Regularity](the-spin-half-biquaternion-space-and-n-norm-regularity.html), for the nullity of the plane and
 of the ideals, and the pairing of the two halves.
-- [The Spin-Half Bispinors and Spectral Regularity](the-spin-half-bispinors-and-spectral-regularity.html), for the spectrum
+- [The Spin-Half Biquaternion Space and Spectral Regularity](the-spin-half-biquaternion-space-and-spectral-regularity.html), for the spectrum
 $\{0,\lambda\}$ of the plane and the degenerate plane inside an ideal.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html),
 for the two predicates, the four sectors and the strata.

@@ -4,7 +4,7 @@
 
 **The question.** The algebra $M_2(\mathbb{C})$ is four complex dimensional. Which subspaces of it carry which spins, under which action, and how does each carrier close into a subspace of the algebra?
 
-**Why it is the same statement.** This is the in-depth matrix reading of [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html). The source's three carriers are the fixed line $\mathbb{R}e_t$, the spinor plane $\Sigma=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and the vector part $\mathfrak{k}$; under $A=\mathsf M_2(\tilde Q)$ they become
+**Why it is the same statement.** This is the in-depth matrix reading of [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html). The source's three carriers are the fixed line $\mathbb{R}e_t$, the plane $\Sigma=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and the vector part $\mathfrak{k}$; under $A=\mathsf M_2(\tilde Q)$ they become
 $$
 \mathbb{R}\mathrm I_2,\qquad \mathbb{C}P\ (P\ \text{a rank-one projection}),\qquad \mathfrak{su}(2)=\operatorname{span}_\mathbb{R}\{-i\sigma_k\},
 $$
@@ -12,7 +12,7 @@ with closures $\mathbb{C}\mathrm I_2$, the minimal left ideal $M_2(\mathbb{C})P$
 
 **What the article proves.** In this order. The three actions in matrices, and the spins they see. The slot and its Casimir $\tfrac34$. The two integer summands and their Casimir values $0$ and $2$. The three carriers with their weights and dimensions, and the table. The reason the three are not a direct sum. Completeness at $n=2$. The quadratic element $C=\tfrac34\mathrm I_2$ and its three values. The four closures.
 
-**What the article does not do.** It does not prove the addition rule; it does not treat the minimal left ideals as spinor spaces, which is [Introduction to the Spin-Half Bispinors Spaces in $M_2(\mathbb{C})$](the-spin-half-bispinor-spaces-in-m2c.html); and it does not treat the regularity of the elements, which is [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html).
+**What the article does not do.** It does not prove the addition rule; it does not treat the minimal left ideals as left ideals, which is [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html); and it does not treat the regularity of the elements, which is [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html).
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$; the coefficient basis is $(\mathrm I_2,E_x,E_y,E_z)=(\mathrm I_2,-i\sigma_1,-i\sigma_2,-i\sigma_3)$; the real vector part is $\mathfrak{su}(2)=\operatorname{span}_\mathbb{R}\{E_x,E_y,E_z\}$. A rank-one projection is written $P=uu^{\dagger}$. The generator of the axis $n$ is $\tfrac12 n\cdot E=-\tfrac i2 n\cdot\sigma$. The inner product on matrices is $\langle X,Y\rangle=\tfrac12\operatorname{tr}(X^{\dagger}Y)$.
 
@@ -72,7 +72,7 @@ The operator is the cross product on the coefficients, real and antisymmetric, w
 
 **The spectrum.** $\{0\}$, and $s=0$, $2s+1=1$, full turn $+1$.
 
-### The Spinor Plane
+### The Plane
 
 **The subspace.** Fix a unit real $n$ and $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$, a rank-one projection. The plane is
 $$
@@ -156,7 +156,7 @@ The middle value is left multiplication by the central $\tfrac34\mathrm I_2$ on 
 
 **The carrier.** The line $\mathbb{R}\mathrm I_2$, spin $0$. The property is being a complex subspace, and the algebra has an $i$ to spend. The closure is $\mathbb{C}\mathrm I_2$, of real dimension two: the scalar matrices $z\mathrm I_2$, which are exactly the matrices fixed by the adjoint action.
 
-### The Spinor Space, and Then the Bispinor Space
+### The Ideal, and Then the Operator Space
 
 **The first step.** The plane $\mathbb{C}P$ is carried by the rotations about $n$ and by no others: a transverse rotation sends $P$ out of $\mathbb{C}P$. The smallest left ideal containing it is
 $$
@@ -164,7 +164,7 @@ M_2(\mathbb{C})P=\{YP\},\qquad \dim_\mathbb{C}=2,
 $$
 verified: $YP$ is fixed by right multiplication by $P$ to $2\cdot10^{-16}$, and the set $\{Y:YP=Y\}$ has complex dimension two.
 
-**The second step.** The two minimal ideals $M_2P$ and $M_2P_{\perp}$ together span the algebra; their sum is the bispinor space, of complex dimension four, and the Peirce decomposition
+**The second step.** The two minimal ideals $M_2P$ and $M_2P_{\perp}$ together span the algebra; their sum is the operator space, of complex dimension four, and the Peirce decomposition
 $$
 M_2(\mathbb{C})=PM_2P\oplus PM_2P_{\perp}\oplus P_{\perp}M_2P\oplus P_{\perp}M_2P_{\perp}
 $$
@@ -184,13 +184,13 @@ of real dimension four, the skew-Hermitian matrices: $\mathfrak{su}(2)$ plus the
 
 ### The Spaces Together
 
-**The four closures.** $\mathbb{C}\mathrm I_2$ of real dimension two; $M_2P$ of real dimension four; the bispinor space of real dimension eight; $\mathfrak{u}(2)$ of real dimension four. They overlap, and their dimensions sum to more than eight, which is why the closures are not a decomposition.
+**The four closures.** $\mathbb{C}\mathrm I_2$ of real dimension two; $M_2P$ of real dimension four; the algebra, of real dimension eight; $\mathfrak{u}(2)$ of real dimension four. They overlap, and their dimensions sum to more than eight, which is why the closures are not a decomposition.
 
 ## Where $n=2$ Differs
 
 **The carriers.** At $n=2$ there are three carriers and the largest spin is one. At order $n$ the algebra $M_n(\mathbb{C})$ carries the adjoint carrier of dimension $n^2-1$ and spin $n-1$, and its square has a longer chain of labels.
 
-**The planes.** At $n=2$ the spinor plane is a complex line, real dimension two, and it closes to a minimal left ideal of complex dimension two. At order $n$ the minimal left ideal has complex dimension $n$, and the plane is a line inside it.
+**The planes.** At $n=2$ the plane is a complex line, real dimension two, and it closes to a minimal left ideal of complex dimension two. At order $n$ the minimal left ideal has complex dimension $n$, and the plane is a line inside it.
 
 **The quadratic element.** At $n=2$ the element is $\tfrac34\mathrm I_2$ and the value on the adjoint carrier is $2$. At order $n$ the adjoint value is $n$, and the defining value is $\tfrac{n^2-1}{2n}$, which is $\tfrac34$ at $n=2$.
 
@@ -202,14 +202,14 @@ Three actions act on the algebra: the trivial one on $\mathbb{R}\mathrm I_2$, th
 
 The slot carries $\tfrac12$ because the Casimir of the left-regular generators is $\tfrac34$ and because left multiplication by a rotor is the phase $e^{-i\theta/2}$ on $\mathbb{C}P$. The two integer summands carry $0$ and $2$, from the trivial action and from the cross product on the traceless part with weights $\{\pm1,0\}$. The table is $1,2,3$ against $0,\tfrac12,1$, with full turns $+1,-1,+1$.
 
-The three are not a direct sum: two are canonical summands and the third is a factor, realised only as a line inside a minimal left ideal. The closures are $\mathbb{C}\mathrm I_2$, $M_2P$ and then the bispinor space, and $\mathfrak{u}(2)$. The quadratic element is $C=\tfrac34\mathrm I_2$, with values $0,\tfrac34,2$ on the three modules.
+The three are not a direct sum: two are canonical summands and the third is a factor, realised only as a line inside a minimal left ideal. The closures are $\mathbb{C}\mathrm I_2$, $M_2P$ and then the operator space, and $\mathfrak{u}(2)$. The quadratic element is $C=\tfrac34\mathrm I_2$, with values $0,\tfrac34,2$ on the three modules.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$ | rank-one projection at the axis $n$ |
-| $\Sigma(n)=\mathbb{C}P$ | the spinor plane |
+| $\Sigma(n)=\mathbb{C}P$ | the plane |
 | $\mathfrak{su}(2)$ | the real span of $E_k=-i\sigma_k$ |
 | $\varrho$ | an action: trivial, adjoint, one-sided |
 | $\lambda$ | a weight |
@@ -220,6 +220,6 @@ The three are not a direct sum: two are canonical summands and the third is a fa
 
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the source's trichotomy, its no-array rule and its four closure rules.
 - [The Clebsch–Gordan Decomposition of the Biquaternion Algebra in $M_2(\mathbb{C})$](the-clebsch-gordan-decomposition-of-the-biquaternion-algebra-in-m2c.html), for the two canonical summands that this article reads as carriers.
-- [Introduction to the Spin-Half Bispinors Spaces in $M_2(\mathbb{C})$](the-spin-half-bispinor-spaces-in-m2c.html), for the minimal left ideals in full.
+- [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html), for the minimal left ideals in full.
 - [The Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-in-m2c.html), for the third carrier and its sectors.
 - [Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-in-m2c.html), for the first carrier and its regularity.

@@ -111,7 +111,7 @@ The failure is a domain statement and not a pathology. Curie's law is a statemen
 
 ### The central part drops out
 
-The scalar part of the Hamiltonian changes nothing, and this is exact. A Hamiltonian $\tilde H=h_t+\vec h_\Psi$ has eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$, and the Gibbs state depends on the difference alone. On a hundred draws with $h_t$ uniform on $[-3,3]$, $\beta$ on $[0.05,4]$ and $\vec h_\Psi$ random with magnitude on $[0.2,2]$, the state matches $-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ to $1.5\times10^{-15}$.
+The scalar part of the Hamiltonian changes nothing, and this is exact. A Hamiltonian $\tilde H_\Psi=h_t+\vec h_\Psi$ has eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$, and the Gibbs state depends on the difference alone. On a hundred draws with $h_t$ uniform on $[-3,3]$, $\beta$ on $[0.05,4]$ and $\vec h_\Psi$ random with magnitude on $[0.2,2]$, the state matches $-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ to $1.5\times10^{-15}$.
 
 So the Curie constant is set by the vector part and by nothing else. An overall shift of the energy scale is invisible, which is the framework's version of the elementary fact that only differences of energy enter a Gibbs state. The statement is worth making because the corpus writes the Hamiltonian as a full element, and a reader might expect $h_t$ to appear in the thermodynamics. It does not.
 

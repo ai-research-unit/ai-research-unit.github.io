@@ -300,10 +300,10 @@ $$
 
 so **the rotations are the intersection of the quantum group and the Lorentz group, and the boosts lie outside it**.
 
-What the action preserves. Two things survive for every element of either family. The sector survives: the image of a Hermitian element is Hermitian, since $(\tilde U\tilde H\tilde U^{*})^{*}=\tilde U\tilde H^{*}\tilde U^{*}=\tilde U\tilde H\tilde U^{*}$, so a state does not leave $\mathbb{B}_{\Psi}$. And the norm survives: the biquaternion norm is multiplicative and $\langle\tilde U\rangle_{\natural}=1$, so
+What the action preserves. Two things survive for every element of either family. The sector survives: the image of a Hermitian element is Hermitian, since $(\tilde U\tilde Q_\Psi\tilde U^{*})^{*}=\tilde U\tilde Q_\Psi^{*}\tilde U^{*}=\tilde U\tilde Q_\Psi\tilde U^{*}$, so a state does not leave $\mathbb{B}_{\Psi}$. And the norm survives: the biquaternion norm is multiplicative and $\langle\tilde U\rangle_{\natural}=1$, so
 
 $$
-\bigl\langle\tilde U\tilde H\tilde U^{*}\bigr\rangle_{\natural}=\langle\tilde U\rangle_{\natural}\,\langle\tilde H\rangle_{\natural}\,\langle\tilde U^{*}\rangle_{\natural}=\langle\tilde H\rangle_{\natural}.
+\bigl\langle\tilde U\tilde Q_\Psi\tilde U^{*}\bigr\rangle_{\natural}=\langle\tilde U\rangle_{\natural}\,\langle\tilde Q_\Psi\rangle_{\natural}\,\langle\tilde U^{*}\rangle_{\natural}=\langle\tilde Q_\Psi\rangle_{\natural}.
 $$
 
 The zero set of that norm is the cone, and a family connected through the identity maps the future cone into itself; positivity and rank survive because the map is a congruence by an invertible element. Hence a boost preserves Hermiticity, positivity, the cone and the norm — everything except the normalisation. That exception is the whole content of the block.

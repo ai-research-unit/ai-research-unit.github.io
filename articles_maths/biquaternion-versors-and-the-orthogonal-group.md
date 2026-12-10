@@ -4,7 +4,7 @@
 
 The biquaternion algebra is the even part of the Clifford algebra of Lorentzian space, and that one fact decides which isometries of the norm the algebra can carry. Every operator the algebra supplies is built from one element on each side, so it is an even element of the envelope, and an even element composes an even number of reflections. The isometries it realises are therefore the proper orthochronous Lorentz transformations and no others. The reflections are odd. They lie in the odd slot of the Clifford algebra, a second copy of the algebra sitting beside it, which the algebra does not contain. The orthogonal group is an object of the biquaternion vocabulary, read on the Hermitian sector; the Pin group is not, because its elements include the odd ones, and it belongs to the Clifford envelope rather than to the algebra.
 
-This article works the biquaternion case of the Clifford group. It fixes the two slots of the envelope and identifies the odd slot as a copy of the algebra containing the Lorentzian space; it reads the grading of the versors by the parity of their length, which is the reflection count; it tabulates the four components of $O(1,3)$ against the operations that reach them; it identifies the volume element with the central scalar imaginary up to sign and shows that it acts on Lorentzian space as minus the identity through the inner automorphism while acting as the identity through the two-sided operator; and it separates the two involutions in play, the Hermitian dagger of the algebra and the Clifford conjugation of the envelope, which agree on the real-quaternion slice and nowhere else.
+This article works the biquaternion case of the Clifford group. It fixes the two slots of the envelope and identifies the odd slot as a copy of the algebra containing the Lorentzian space; it reads the grading of the versors by the parity of their length, which is the reflection count; it tabulates the four components of $O(1,3)$ against the operations that reach them; it carries the Peirce data along the adjoint action, identifies the volume element with the central scalar imaginary up to sign and shows that it acts on Lorentzian space as minus the identity through the inner automorphism while acting as the identity through the two-sided operator; and it separates the two involutions in play, the Hermitian dagger of the algebra and the Clifford conjugation of the envelope, which agree on the real-quaternion slice and nowhere else.
 
 The general theory is cited and not restated. The Clifford group, its norm, the groups Pin and Spin, the signed inner conjugation $\mathrm{Ad}^{\alpha}_{\tilde U}(\eta)=\alpha(\tilde U)\eta\tilde U^{-1}$, the reflection $\rho_\zeta(\eta)=-\zeta\eta\zeta^{-1}$ and the Cartan–Dieudonné theorem are *The Clifford, Pin and Spin Groups with Signed Inner Conjugation*. The versor, the rotor and the two-sided action in general are *Versors, Rotors and the Two-Sided Action with Signed Inner Conjugation*. The even-part identification $\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$, the volume element and the Clifford dictionary are established in §*The Two Slots of the Envelope* and §*The Volume Element*. The two-sided operator, its kernel, its failure to be an automorphism and the contrast with the inner automorphism are *Two-Sided Operators on the N-Regular Sector*, which owns the two-sided operator. The isometries read on the algebra itself, the rotor and the double covers, are *Biquaternion Rotations and Lorentz Transformations*; the reflections of that article are the reflections of the vector subspace $\mathbb{B}_{V}$, a three-dimensional subspace of the algebra, and the reflections of this article are the Lorentz transformations of Lorentzian space, which are different maps on a different carrier. The group of invertibles read against its matrix images is *$M_2(\mathbb{C})$ Pauli Representation*.
 
@@ -95,6 +95,61 @@ The two operations beyond the two-sided operator are quaternion conjugation of t
 **Remark (verified).**
 
 **Remark (parity and time reversal).** The parity $P$ is the quaternion conjugation of the argument, and the product $PT$ is the negation; the time reversal alone is therefore the composite $P\circ(PT)$, which is the quaternion conjugation followed by the negation. Neither $P$ nor $PT$ is a two-sided operator, since every two-sided operator with $\lvert\langle\tilde Q\rangle_{\natural}\rvert=1$ is proper orthochronous, and neither is the square of the other.
+
+## The Adjoint Action on the Peirce Data
+
+**A rotor, and the conjugation it defines.** Let $\vec n$ be a real unit vector of the vector part, $(\vec n,\vec n)=1$, and let $\theta_{\mathrm{axr}}$ be a real angle. The **rotor** of the axis $\vec n$ and the angle $\theta_{\mathrm{axr}}$ is
+
+$$
+\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec n,\qquad
+\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{*}=e_t ,
+$$
+
+with real coefficients. The angle appears halved because the rotor enters twice in the conjugation, once on each side. The rotors are $Sp(1)\cong SU(2)$, the unit sphere of the quaternion layer, of real dimension three.
+
+**The conjugation** is
+
+$$
+\tilde Q\longmapsto \tilde u_{\mathrm r}\,\tilde Q\,\tilde u_{\mathrm r}^{*}=\tilde u_{\mathrm r}\,\tilde Q\,\tilde u_{\mathrm r}^{-1},
+$$
+
+the two forms agreeing because $\tilde u_{\mathrm r}^{*}=\tilde u_{\mathrm r}^{\natural}=\tilde u_{\mathrm r}^{-1}$ on the rotor sphere; in the notation of §*The Grading of the Versors* it is $\mathrm{Ad}^{+}_{\tilde u_{\mathrm r}}$, the plus sign being the choice of the Hermitian adjoint rather than the quaternion conjugation. On the vector part it is the rotation
+
+$$
+\operatorname{Ad}_{\tilde u_{\mathrm r}}(\vec v)=\vec v_\parallel+\vec v_\perp\cos\theta_{\mathrm{axr}}+(\vec n\times\vec v)\sin\theta_{\mathrm{axr}},
+$$
+
+with $\vec v_\parallel=(\vec n\cdot\vec v)\vec n$ and $\vec v_\perp=\vec v-\vec v_\parallel$: it fixes the axis, turns the plane perpendicular to it, and the map $Sp(1)\to SO(3)$ has kernel $\{\pm e_t\}$, so a rotation has two rotors.
+
+**Why the star survives the move.** The star is an involution, so $(\tilde Q_1\tilde Q_2\tilde Q_3)^{*}=\tilde Q_3^{*}\tilde Q_2^{*}\tilde Q_1^{*}$ and $\tilde u_{\mathrm r}^{**}=\tilde u_{\mathrm r}$. Therefore
+
+$$
+\bigl(\tilde u_{\mathrm r}\tilde Q\tilde u_{\mathrm r}^{*}\bigr)^{*}
+=\tilde u_{\mathrm r}\tilde Q^{*}\tilde u_{\mathrm r}^{*}.
+$$
+
+The conjugation is an automorphism of the involutive algebra: it carries the anti-Hermitian half $\mathbb{B}_{\Phi}$ to itself and the Hermitian half $\mathbb{B}_{\Psi}$ to itself. That single line is why every Hermitian statement transfers to any axis with no further hypothesis, and why Hermiticity is carried by the change of basis rather than assumed again after it.
+
+**The root at the new axis.** Take the rotor whose axis is normal to the plane of $\vec e_z$ and $\vec u_{\mathrm r}$, that is $\vec n=\vec e_z\times\vec u_{\mathrm r}/\lvert\vec e_z\times\vec u_{\mathrm r}\rvert$, with $\theta_{\mathrm{axr}}$ the angle from $\vec e_z$ to $\vec u_{\mathrm r}$. By the rotation formula $\operatorname{Ad}_{\tilde u_{\mathrm r}}(\vec e_z)=\vec u_{\mathrm r}$, and the central $i$ passes through the conjugation untouched because it is central. Hence
+
+$$
+\tilde Z=\tilde u_{\mathrm r}\,(i\vec e_z)\,\tilde u_{\mathrm r}^{*}=i\,\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{*}=i\vec u_{\mathrm r},\qquad
+\tilde Z^{2}=e_t,\qquad \tilde Z^{*}=\tilde Z .
+$$
+
+So the root of the axis is the conjugate of the root of the standard axis, and the axis enters only through the real vector inside the central $i$: $i$ is central with $i^{*}=-i$, a real pure element is anti-Hermitian with $\vec u_{\mathrm r}^{*}=-\vec u_{\mathrm r}$, and the two signs cancel.
+
+**The two projectors travel with the root.** The halving map gives $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde Z)$, that is
+
+$$
+\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr)=\tilde u_{\mathrm r}\,\tilde\Pi_{\mathrm{id},\pm}(\vec e_z)\,\tilde u_{\mathrm r}^{*},
+\qquad
+\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm},\qquad
+\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,\qquad
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t .
+$$
+
+Idempotence is one line, since $\vec u_{\mathrm r}^{2}=-e_t$ makes the square of $\tfrac12(e_t+i\vec u_{\mathrm r})$ equal to $\tfrac14(2e_t+2i\vec u_{\mathrm r})$. The whole Peirce family at an arbitrary axis is therefore the conjugate of the standard family, and the conjugation is the change of basis: a Peirce basis is an orbit of the adjoint action of $Sp(1)$ on the complete orthogonal pairs, and not a single frame.
 
 ## The Volume Element
 

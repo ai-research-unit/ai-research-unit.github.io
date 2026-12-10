@@ -46,7 +46,7 @@ $$
 
 ## The Operator Is Real, and That Is Not a Restriction
 
-**A non-central Hermitian element does not act on a scalar field, it destroys it.** Let the operator be $\tilde H=E\,e_t+i\vec w$, Hermitian with $E\in\mathbb{R}$ and $\vec w\in\mathbb{R}^{3}$ a nonzero real vector, and let $\Xi$ be central. Then
+**A non-central Hermitian element does not act on a scalar field, it destroys it.** Let the operator be $\tilde H_\Psi=E\,e_t+i\vec w$, Hermitian with $E\in\mathbb{R}$ and $\vec w\in\mathbb{R}^{3}$ a nonzero real vector, and let $\Xi$ be central. Then
 
 $$
 \left(E\,e_t+i\vec w\right)\Xi=E\,\Xi\,e_t+i\,\Xi\,\vec w ,
@@ -189,7 +189,7 @@ the identity of the algebra. the identity of the algebra. A spin-zero state has 
 | $i$ | the scalar imaginary, central, $i^{2}=-e_t$ |
 | $\mathbb{B}_{C}$ | the centre, $\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ |
 | $E$ | the energy, the real scalar part of a Hermitian operator; with $h=1$ it is a frequency, $E=\nu$, and the operator is $2\pi E$ |
-| $\vec w$ | a real vector part, used only in the excluded case of a non-central operator: $\tilde H=E\,e_t+i\vec w$ |
+| $\vec w$ | a real vector part, used only in the excluded case of a non-central operator: $\tilde H_\Psi=E\,e_t+i\vec w$ |
 | $\mathbb{B}_{\Psi}$ | the informational sector, fixed by the involution: Hermitian elements |
 | $\mathbb{B}_{\Phi}$ | the material sector, anti-Hermitian elements: where the generator lives |
 | $\rho$, $\vec j$ | $\lvert\Xi\rvert^{2}$ and the current $\frac{1}{4\pi m i}(\Xi^{\star}\vec\nabla_\Phi\Xi-\Xi\vec\nabla_\Phi\Xi^{\star})$ |

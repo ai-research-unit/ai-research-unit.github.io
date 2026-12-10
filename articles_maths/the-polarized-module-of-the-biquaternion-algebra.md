@@ -80,6 +80,21 @@ If $\zeta\in S_{+}\cap S_{-}$, then $\zeta=\eta_{+}\tilde\Pi_{\mathrm{id},+}=\et
 
 **The left action.** Left multiplication by any $\tilde Q\in\mathbb{B}$ preserves each $S_{\pm}$, because $\tilde Q(\zeta\tilde\Pi_{\mathrm{id},\pm})=(\tilde Q\zeta)\tilde\Pi_{\mathrm{id},\pm}$. This is the action of the algebra on the spinor spaces. It is the algebra product.
 
+## The Minimal Left Ideals and the Hermitian Sector
+
+**The two spaces are not nested, and each meets the Hermitian half in one real dimension.** Both $S_{\pm}$ and $\mathbb{B}_{\Psi}$ have real dimension four, and
+
+$$
+S_{\pm}\cap\mathbb{B}_{\Psi}=\mathbb{R}\,\tilde\Pi_{\mathrm{id},\pm},\qquad
+S_{\pm}\cap\mathbb{B}_{\Phi}=\mathbb{R}\,i\tilde\Pi_{\mathrm{id},\pm},
+$$
+
+so the projector itself is the whole Hermitian part of its own spinor space, and the anti-Hermitian part is its $i$-multiple — the same line, moved across the split by the central $i$.
+
+**Proof.** An element of $S_{+}$ is $X=\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec\Pi_{\mathrm{nil},-+}$ with $\alpha,\beta\in\mathbb{C}$. Its star is $X^{*}=\bar\alpha\tilde\Pi_{\mathrm{id},+}+\bar\beta\vec\Pi_{\mathrm{nil},+-}$, since the star fixes the projector and exchanges the two mixed units. The three elements $\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ are independent, so $X^{*}=X$ forces $\beta=0$ and $\bar\alpha=\alpha$, and $X^{*}=-X$ forces $\beta=0$ and $\bar\alpha=-\alpha$. The same argument with the signs exchanged gives $S_{-}$. $\square$
+
+**The consequence for the reading of the algebra.** $\mathbb{B}_{\Psi}$ holds the observables and the generators of the spinor spaces, and the spinor spaces themselves straddle both halves equally. The honest form of the statement is two-part: the idempotents that build $S_{\pm}$ are elements of $\mathbb{B}_{\Psi}$, and the spaces they build are not subspaces of it. Everything a measurement can be is Hermitian; everything a state vector is, is not.
+
 ## The Canonical Splitting
 
 **Proposition.** The family splits each spinor space into a diagonal line and a mixed line:
@@ -283,6 +298,14 @@ $$
 the right Peirce row of $\tilde\Pi_{\mathrm{id},+}$, not $S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$. The two spaces are different subspaces: the row contains $\mathbb{B}_{++}\oplus\mathbb{B}_{+-}$ and $S_{-}$ contains $\mathbb{B}_{+-}\oplus\mathbb{B}_{--}$. They share the mixed line $\mathbb{B}_{+-}$ but are not equal. Chirality belongs to the left grouping, not to the involution.
 
 **The row is the co-spinor space.** The row $\chi\in\tilde\Pi_{\mathrm{id},+}\mathbb{B}$ acts on the spinor $Ξ_{\mathrm{wfn}}\in S_{+}$ by the product $\chiΞ_{\mathrm{wfn}}$, which lands in $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$; the coefficient is a bilinear form with no conjugation, and it is the scalar part of the product in the other order. The products $Ξ_{\mathrm{wfn}}\chi$ in turn fill the null cone, and the two strata of the cone are the two positions of the line $[Ξ_{\mathrm{wfn}}]$ relative to the hyperplane $\ker\chi$. The reading is *The N-Degenerate Sector*, §*Geometry*.
+
+**Left multiplication preserves the second index.** By the corner rule in the other order, $\mathbb{B}_{uv}\mathbb{B}_{st}\subseteq\delta_{vs}\mathbb{B}_{ut}$, so a corner is carried into the two corners of its **column**,
+
+$$
+\tilde P_{uv}\,\tilde Q_{st}\in\delta_{vs}\,\mathbb{B}_{ut},
+$$
+
+and left multiplication by a general element, which carries all four corners, mixes them pairwise along the column and preserves none. In particular it preserves each $S_{\pm}$, as the proof of §*The Two Spinor Spaces* shows, so it cannot move an element from one spinor space to the other: the value-changing terms of any operator are its right multiplications. This is why the split of §*The Canonical Splitting* is read by right multiplication by the projectors and not by left multiplication by anything.
 
 ## What the Spinor Is Not
 

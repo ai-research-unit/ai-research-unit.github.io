@@ -10,7 +10,7 @@
 
 **The result in one line.** On the triplet the rank of the action on the module is four at a regular element, three at a non-zero element of the cone, and zero at the origin.
 
-**Boundaries.** The spectrum is *The Spin-One Carrier and the Spectral Strata*; the form is *The Spin-One Carrier and the Trace Form*; the rank strata of the operator carrier are *The Spin-$\tfrac32$ Bispinors and the Rank Strata*.
+**Boundaries.** The spectrum is *The Spin-One Carrier and the Spectral Strata*; the form is *The Spin-One Carrier and the Trace Form*; the rank strata of the operator carrier are *The Spin-$\tfrac32$ Carrier and the Rank Strata*.
 
 Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$; the generators of the triplet are $J_k=\tfrac12(L_{\vec e_k}-R_{\vec e_k})$; the module of the operators is $V=V_{3/2}$ of complex dimension four; the star is $\natural$; and $\operatorname{tr}$ is the trace of an operator on the module.
 
@@ -70,7 +70,7 @@ $$
 
 *Proof.* Both stratifications put the interior of the cone in one piece, and only the rank has a piece consisting of the vertex alone.
 
-**The reading.** The direction of the refinement is the opposite of the one at the row of the bispinors, and the reason is visible in the display: the adjoint action of a nilpotent annihilates the triplet, so the spectrum of the carrier is blind to the vertex. At the row of the bispinors the operator of the zero element is zero and the operator of a degenerate element is not, so there the spectrum is the finer of the two.
+**The reading.** The direction of the refinement is the opposite of the one at the row of the operators, and the reason is visible in the display: the adjoint action of a nilpotent annihilates the triplet, so the spectrum of the carrier is blind to the vertex. At the row of the operators the operator of the zero element is zero and the operator of a degenerate element is not, so there the spectrum is the finer of the two.
 
 ## The Higher Ranks
 
@@ -102,4 +102,4 @@ $$
 - [The Spin-One Carrier: the Adjoint Triplet](the-spin-one-carrier-the-adjoint-triplet.html), for the generators and the brackets
 - [The Four Ranks of the Two-Sided Operators](the-four-ranks-of-the-two-sided-operators.html), for the rank of a two-sided operator at the row of the elements
 - [The Spin-One Carrier and the Trace Form](the-spin-one-carrier-and-the-trace-form.html), for the invariant form that distinguishes the cone
-- [The Spin-$\tfrac32$ Bispinors and the Rank Strata](the-spin-three-halves-bispinors-and-the-rank-strata.html), for the rank of the operator named by a bispinor
+- [The Spin-$\tfrac32$ Carrier and the Rank Strata](the-spin-three-halves-carrier-and-the-rank-strata.html), for the rank of an operator

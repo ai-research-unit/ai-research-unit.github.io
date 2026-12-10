@@ -6,7 +6,7 @@
 
 **The order of the article.** The first section constructs $T$ and proves the intertwining relation. The second computes $T^{2}$ and the Frobenius–Schur indicator. The third draws the consequences for the half-integer and the integer carriers. The fourth locates the real spaces of dimension four inside the module. The fifth passes to the algebra of order two and explains why the biquaternion row is a real algebra. The sixth separates the two kinds of real structure.
 
-**It assumes** *The Four Weights of the Module and the Half Angle at $n=4$* for the weight basis. The general theory of the indicator is quoted from the representation theory of compact groups; the row at order two is *The Spin-Half Bispinor Spaces*.
+**It assumes** *The Four Weights of the Module and the Half Angle at $n=4$* for the weight basis. The general theory of the indicator is quoted from the representation theory of compact groups; the row at order two is *Introduction to the Spin-Half Biquaternion Space*.
 
 **The result in one line.** $T^{2}=(-1)^{2j}$, so the carriers of half-integer label are quaternionic and the carriers of integer label are real; $V_{3/2}$ is quaternionic, and a quaternionic line inside it has real dimension four.
 
@@ -154,6 +154,6 @@ The distinction between the two kinds of real structure is the sign of $T^{2}$, 
 
 - [The Four Weights of the Module and the Half Angle at $n=4$](the-four-weights-of-the-module-and-the-half-angle-at-n-4.html), for the weight basis used in the definition of $T$.
 - [The Spin Group at $n=4$: the Principal Copy, $\operatorname{Sym}^3$ and the Kernel $\{\pm\mathrm I\}$](the-spin-group-at-n-4-the-principal-copy-and-its-kernel.html), for the action that $T$ intertwines.
-- [The Spin-Half Bispinor Spaces](the-spin-half-bispinor-spaces.html), for the row at order two.
+- [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the row at order two.
 - [The Spin Content of $M_4(\mathbb{C})$](the-spin-content-of-m4c.html), for the four carriers and their labels.
 - [The Two Base Fields $M_4(\mathbb{R})$ inside $M_4(\mathbb{C})$](the-two-base-fields-m4r-inside-m4c.html), for the real slices of the matrix algebra.

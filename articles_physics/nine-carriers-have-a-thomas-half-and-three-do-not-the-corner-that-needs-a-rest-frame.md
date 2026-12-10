@@ -125,7 +125,7 @@ is the case a sterile neutrino would occupy.
 The corner's domain is fixed by a mass the minimal content does not have, and that is the article's sharpest point.
 
 **The dimension-five operator.** Neutrino mass can be written as a dimension-five operator,
-$(L^{\dagger}\tilde H)(\tilde H^{\dagger}L)/\Lambda$, which is the Weinberg operator. It is the one dimension-five
+$(L^{\dagger}\tilde\omicron_{\mathrm{hgs}})(\tilde\omicron_{\mathrm{hgs}}^{\dagger}L)/\Lambda$, which is the Weinberg operator. It is the one dimension-five
 row of the tower, and its coefficient is fixed by the matching, not by a parameter.
 
 **What that does to the domain.** In the minimal content the neutrino mass is zero and the corner is undefined. Once

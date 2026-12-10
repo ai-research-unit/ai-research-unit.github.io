@@ -4,7 +4,7 @@
 
 **Over the complex field the conjugate transpose cuts the algebra into the Hermitian matrices and the anti-Hermitian ones, and the cut is even: two real subspaces of the same real dimension $n^{2}$, unlike the unequal halves of the transpose over $\mathbb{R}$.**
 
-The article proves the direct sum, computes the dimensions, identifies the anti-Hermitian half with the Lie algebra $\mathfrak{u}(n)$ and with $i$ times the Hermitian half, and settles the orthogonality question: the two halves are orthogonal for the real part of the trace form and not for the form itself. It computes the inertia of the trace bilinear form on each half, which is $(n^{2},0)$ and $(0,n^{2})$, and it reads the exponentials, which are the unitary group and the positive definite Hermitian matrices. It assumes *The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric* for the real case and *The Involutions over $\mathbb{R}$ and over $\mathbb{C}$* for the classification of the conjugate transpose among the involutions. It defers the spectral theorems to *The Spectral Theorem: the Hermitian Case* and *The Spectral Theorem: the Anti-Hermitian Case and the Reality of the Spectrum*, and the polar decomposition to *The Polar Decomposition from the Two Halves*.
+The article proves the direct sum, computes the dimensions, identifies the anti-Hermitian half with the Lie algebra $\mathfrak{u}(n)$ and with $i$ times the Hermitian half, reads one real triple in its two dressings, and settles the orthogonality question: the two halves are orthogonal for the real part of the trace form and not for the form itself. It computes the inertia of the trace bilinear form on each half, which is $(n^{2},0)$ and $(0,n^{2})$, and it reads the exponentials, which are the unitary group and the positive definite Hermitian matrices. It assumes *The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric* for the real case and *The Involutions over $\mathbb{R}$ and over $\mathbb{C}$* for the classification of the conjugate transpose among the involutions. It defers the spectral theorems to *The Spectral Theorem: the Hermitian Case* and *The Spectral Theorem: the Anti-Hermitian Case and the Reality of the Spectrum*, and the polar decomposition to *The Polar Decomposition from the Two Halves*.
 
 ## The Split
 
@@ -79,6 +79,25 @@ $$
 so the bilinear form $B(A,B)=\operatorname{tr}(AB)$ is positive definite on the Hermitian half of dimension $n^{2}$ and negative definite on the anti-Hermitian half of the same dimension. The total inertia is $(n^{2},n^{2})$, a split form, against the Euclidean form $\operatorname{tr}(A^{*}B)$ which is positive definite on the whole algebra.
 
 **The two forms must not be confused.** The form $\operatorname{tr}(A^{*}B)$ is the Hilbert–Schmidt form, positive definite and used for the metric; the form $\operatorname{tr}(AB)$ is the trace bilinear form, indefinite and used for the adjoints and for the Killing form. On the Hermitian half the first restricts to the second, and on the anti-Hermitian half the two differ by a sign. The article *The Hilbert–Schmidt Form* keeps the two apart.
+
+## The Triple of an Axis, Dressed Twice
+
+**One datum, two elements.** A direction in space is three real numbers. The algebra dresses the triple twice, and the two dresses have opposite squares and fall in opposite halves.
+
+| from the same real triple $(u_x,u_y,u_z)$ | element | half | square | what it is |
+|---|---|---|---|---|
+| undressed, $\vec u=u_x\vec e_x+u_y\vec e_y+u_z\vec e_z$ | $\vec u$ | $\mathbb{B}_{\Phi}$, anti-Hermitian | $-e_t$ | the axis of a rotor: $\exp(\theta\vec u/2)$ is periodic with period $4\pi$ and $R(2\pi)=-1$, the double cover |
+| dressed by the central $i$, $i\vec u=u_x\,i\vec e_x+u_y\,i\vec e_y+u_z\,i\vec e_z$ | $i\vec u$ | $\mathbb{B}_{\Psi}$, Hermitian | $+e_t$ | a root of $+1$; its spectral projectors are the two outcomes of a direction |
+
+**The exchange is exact, and it is the mirror relation.** The star is antilinear, $(iX)^{*}=-iX^{*}$, so $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$ with no residual. A real vector is anti-Hermitian and its $i$-multiple is Hermitian: the generator of a rotation and the observable of a direction are one real triple, and the central $i$ is what moves the triple across the split. This is the bridge of §*The Two Forms* read on a single vector.
+
+**Neither dress is optional.** With the real vector alone, $\vec e_z^{\,2}=-e_t$, and
+
+$$
+\Bigl(\tfrac12(e_t+\vec e_z)\Bigr)^{2}=\tfrac14\bigl(e_t+2\vec e_z+\vec e_z^{\,2}\bigr)=\tfrac12\vec e_z\ \ne\ \tfrac12(e_t+\vec e_z):
+$$
+
+the element is not idempotent, no Peirce decomposition exists, and the construction returns nothing. A real unit vector is a root of $-1$; the root of $+1$ is its $i$-multiple, and the two are the same three real numbers.
 
 ## The Exponential of Each Half
 

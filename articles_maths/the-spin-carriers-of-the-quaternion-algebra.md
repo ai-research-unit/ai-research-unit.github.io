@@ -146,4 +146,4 @@ The Weyl reading fails because the chirality projector is invertible, and the Ma
 - [The Category of Modules over the Quaternion Algebra](the-category-of-modules-over-the-quaternion-algebra.html) for the module structure that forbids the carrier.
 - [The Peirce Decomposition of the Quaternion Algebra and Its Collapse](the-peirce-decomposition-of-the-quaternion-algebra-and-its-collapse.html) for the idempotents and their absence.
 - [The M2C-H Standard Representation](m2c-h-pauli-representation.html) for the matrix model and the columns.
-- [Spinors and Dirac Spinors in the Biquaternion Algebra](spinors-and-dirac-spinors-in-the-biquaternion-algebra.html) for the carriers of the complexified block and the Dirac reading.
+- [The Three Levels of the Spin-Half Carrier](the-three-levels-of-the-spin-half-carrier.html) for the carriers of the complexified block and the Dirac reading.

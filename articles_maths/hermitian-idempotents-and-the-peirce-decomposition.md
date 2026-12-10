@@ -90,6 +90,191 @@ $$
 
 which is $fAe$ when $e$ is Hermitian, since then $f$ is too, and which need not be $fAe$ for a general idempotent. In $M_2(k)$ with the transpose and the non-symmetric idempotent $e$ above one has $f^{*}Ae^{*} \neq fAe$, so the conjugate of the mixed space $eAf$ is not the other mixed space $fAe$. The Hermitian condition is therefore what makes the involution exchange the two mixed spaces.
 
+## The Projectors of a Hermitian Root
+
+**The notation of this section.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the unit is $e_t$, and the star is the Hermitian adjoint. Take $\tilde Z=i\vec u$ with $\vec u$ a real unit vector, so that $\tilde Z^{2}=e_t$ and $\tilde Z^{*}=\tilde Z$, and set
+
+$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm\tilde Z\bigr)=\tfrac12\bigl(e_t\pm i\vec u\bigr).
+$$
+
+This is the halving map $\tilde Z\mapsto\tfrac12(e_t+\tilde Z)$ of *The Square Roots of One and the Idempotents of the Biquaternion Algebra* read on the Hermitian root; they are the $e$ and $f$ of the previous sections, and $e+f=e_t$.
+
+**The six properties.** Each is a statement about the pair, and each is one line.
+
+| property | identity | why |
+|---|---|---|
+| idempotent | $\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm}$ | $\tfrac14(e_t\pm2\tilde Z+\tilde Z^{2})=\tfrac12(e_t\pm\tilde Z)$ |
+| orthogonal | $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}$ | $\tfrac14(e_t-\tilde Z^{2})=0$ |
+| complete | $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ | the $\tilde Z$ terms cancel |
+| Hermitian | $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ | $\tilde Z^{*}=\tilde Z$ |
+| trace one | $2\,\mathrm{Sc}\,\tilde\Pi_{\mathrm{id},\pm}=1$ | $\mathrm{Sc}\,\tilde Z=0$ |
+| minimal | $\dim_{\mathbb{R}}\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}=4$ | trace one, idempotent, $\mathbb{C}^{2}$ of complex dimension two |
+
+**The Hermitian row is the one that matters here.** Every Hermitian root gives Hermitian projectors, for every point of $S^{2}$ and independently of any frame, so the halving map carries the sphere of imaginary roots onto a family of Hermitian idempotents and nothing has to be checked case by case. Since $\mathbb{B}_{\Psi}$ is by definition the $+1$ eigenspace of the star, both projectors lie in $\mathbb{B}_{\Psi}$, and so does the root they come from.
+
+**The matrix image, and the two angles it prints.** In the standard display $e_t\mapsto\mathrm{I}$ and $i\vec e_{\imath}\mapsto\sigma_{\imath}$, so with $\vec u=(\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$,
+
+$$
+\tilde\Pi_{\mathrm{id},+}\ \mapsto\ \tfrac12
+\begin{pmatrix}
+1+\cos\theta & \sin\theta\,e^{-i\varphi}\\[2pt]
+\sin\theta\,e^{i\varphi} & 1-\cos\theta
+\end{pmatrix},
+$$
+
+the spectral projector of $\vec u\cdot\vec\sigma$. The diagonal split prints the polar angle and the phase of the off-diagonal entry prints the azimuth, so one idempotent carries the whole direction. At the equator $\theta=\pi/2$ the off-diagonal entry has modulus one and the projector is $\tfrac12\begin{pmatrix}1&e^{-i\varphi}\\ e^{i\varphi}&1\end{pmatrix}$, the rank-one projector of a pure state with the phase of $\vec u$ as its interference term.
+
+**The two conjugations act differently.** The star fixes each projector; the quaternion conjugation exchanges them, $\tilde\Pi_{\mathrm{id},+}^{\natural}=\tilde\Pi_{\mathrm{id},-}$, so
+
+$$
+N(\tilde\Pi_{\mathrm{id},\pm})=\tilde\Pi_{\mathrm{id},\pm}\tilde\Pi_{\mathrm{id},\pm}^{\natural}=\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0 .
+$$
+
+The quaternionic norm vanishes on the whole family: the projectors are norm-degenerate, and no statement about them can be a statement about a norm.
+
+## The Mixed Elements of a Hermitian Peirce Basis
+
+**Answer: neither Hermitian nor anti-Hermitian, and never, unless the element vanishes.** The involution of §*The Involution on the Peirce Spaces* exchanges the two mixed spaces; the two propositions below say what that exchange excludes.
+
+**Lemma (the two mixed corners are disjoint).** If $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0= \tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}$, then $\mathbb{B}_{+-}\cap\mathbb{B}_{-+}=\{0\}$.
+
+*Proof.* Let $\tilde Q=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},+}$. Then
+
+$$
+\tilde Q=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}
+=\tilde\Pi_{\mathrm{id},+}\bigl(\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},+}\bigr)\tilde\Pi_{\mathrm{id},-}
+=\bigl(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\bigr)\tilde Q\bigl(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\bigr)=0 .\qquad\square
+$$
+
+**Proposition.** Let $\tilde Z^{2}=e_t$ with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde Z)$ both Hermitian, and let $\tilde Q\in\mathbb{B}_{+-}$ with $\tilde Q\neq0$. Then $\tilde Q^{*}\in\mathbb{B}_{-+}$ and $\tilde Q\neq\tilde Q^{*}$, $\tilde Q\neq-\tilde Q^{*}$.
+
+*Proof.* First $\tilde Q^{2}=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$, using $\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0$: every nonzero element of a mixed corner is a nilpotent. Next, the star reverses products and fixes both projectors, so
+
+$$
+\tilde Q^{*}=\bigl(\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}\bigr)^{*}
+=\tilde\Pi_{\mathrm{id},-}\tilde Q^{*}\tilde\Pi_{\mathrm{id},+}\ \in\ \mathbb{B}_{-+}.
+$$
+
+If $\tilde Q=\tilde Q^{*}$ then $\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and the lemma gives $\tilde Q=0$; if $\tilde Q=-\tilde Q^{*}$ then $-\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and again $\tilde Q=0$. Both contradict $\tilde Q\neq0$. $\square$
+
+**Nothing in the proof depends on the axis.** It uses $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ only: the first holds for every complete orthogonal pair, the second is the Hermiticity of the idempotents. So the conclusion holds at every Hermitian root, not only at the purely imaginary ones, and it is the reason the star-stable normalization $\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},+-}^{*}$ of a Peirce basis cannot be read as a Hermiticity condition on either element.
+
+**What the star does instead: it exchanges the two corners.**
+
+$$
+{}^{*}:\ \mathbb{B}_{+-}\longrightarrow\mathbb{B}_{-+},\qquad
+\vec\Pi_{\mathrm{nil},+-}\longmapsto\vec\Pi_{\mathrm{nil},-+},\qquad\text{and back.}
+$$
+
+The pair is stable under the star, each element of the pair is not, and the two statements are not in tension: it is the pair, not the element, that the conjugation fixes as a set. The reason is structural — a decomposition of a real algebra into two complementary subspaces exchanged by an antilinear involution cannot hold a nonzero fixed element of one of them, since an element of $\mathbb{B}_{+-}$ fixed by the star would lie in $\mathbb{B}_{-+}$ as well.
+
+### Why: Equal Weights in the Two Sectors
+
+**The normal form of a nilpotent.** Write $\tilde Q=Q_te_t+\vec Q$. The square of a pure element is $\vec Q^{2}=-(\vec Q,\vec Q)e_t$ for the complex bilinear form $(\cdot,\cdot)$, so
+
+$$
+\tilde Q^{2}=0\iff Q_t=0\ \text{and}\ (\vec Q,\vec Q)=0 .
+$$
+
+With $\vec Q=\vec u_2+i\vec u_3$ and $\vec u_2,\vec u_3$ real, the second condition is the pair of real equations
+
+$$
+(\vec u_2,\vec u_2)=(\vec u_3,\vec u_3),\qquad (\vec u_2,\vec u_3)=0 .
+$$
+
+So **the real and imaginary parts of a nilpotent are orthogonal real vectors of equal length**, and conversely any such pair gives a nilpotent. Up to scale this is $\tfrac12(\vec u_2+i\vec u_3)$, parametrised by a direction, an orientation in the plane perpendicular to it, and a length; the family is the nilpotent cone of *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*.
+
+**Why equal lengths forbid both.** With $(\vec u_2,\vec u_3)=0$ and $(\vec u_2,\vec u_2)=(\vec u_3,\vec u_3)\neq0$, and with real pure elements anti-Hermitian,
+
+$$
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\vec u_2+i\vec u_3),\qquad
+\vec\Pi_{\mathrm{nil},+-}^{*}=\tfrac12(-\vec u_2+i\vec u_3),
+$$
+
+so
+
+$$
+\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-}^{*}\iff \vec u_2=0\iff\vec\Pi_{\mathrm{nil},+-}=0,
+\qquad
+\vec\Pi_{\mathrm{nil},+-}=-\vec\Pi_{\mathrm{nil},+-}^{*}\iff \vec u_3=0\iff\vec\Pi_{\mathrm{nil},+-}=0 .
+$$
+
+Hermiticity would require the real part to vanish, anti-Hermiticity the imaginary part, and nilpotence says the two parts have equal length: each condition kills the element. **A nilpotent is a mixed-sector element of equal weight in $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$**, and that equal weight is exactly why its square vanishes — the two sectors cancel.
+
+**The shape of the conjugate, since it is easy to get wrong.** The pair of nilpotents of one Peirce basis is not $\tfrac12(\vec u_2\pm i\vec u_3)$. It is
+
+$$
+\tfrac12(\vec u_2+i\vec u_3)\quad\text{and}\quad \tfrac12(-\vec u_2+i\vec u_3),
+$$
+
+that is, the two elements share the imaginary part and carry opposite real parts; the conjugate of the first is the second, and it is the *negative* of the other sign choice.
+
+### The Five Observables of a Frame
+
+**The count is five, the dimension is four.** The Hermitian half is $\mathbb{B}_{\Psi}=\{h_te_t+i\vec h\}$ with $h_t\in\mathbb{R}$ and $\vec h$ real, of real dimension four; the unit and the three axes are a basis of it. The two projectors are *not* two further directions: $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ and $\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=i\vec u$, so
+
+$$
+\operatorname{rank}_{\mathbb{R}}\bigl\{i\vec u,\ \tilde\Pi_{\mathrm{id},+},\ \tilde\Pi_{\mathrm{id},-}\bigr\}=2 .
+$$
+
+With an oriented pair $\vec u_2,\vec u_3$ completing the axis, five Hermitian elements are named by the construction:
+
+| element | spectrum | trace | where it comes from |
+|---|---|---|---|
+| $\tilde\Pi_{\mathrm{id},+}$ | $\{0,1\}$ | $1$ | the diagonal corner $\mathbb{B}_{++}$ |
+| $\tilde\Pi_{\mathrm{id},-}$ | $\{0,1\}$ | $1$ | the diagonal corner $\mathbb{B}_{--}$ |
+| $\tfrac12 i\vec u$ | $\{-\tfrac12,+\tfrac12\}$ | $0$ | the difference of the two projectors |
+| $\tfrac12 i\vec u_2$ | $\{-\tfrac12,+\tfrac12\}$ | $0$ | $i$ times the antisymmetric part of the mixed corners |
+| $\tfrac12 i\vec u_3$ | $\{-\tfrac12,+\tfrac12\}$ | $0$ | the symmetric part of the mixed corners |
+
+The spectra follow from two lines: $\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm}$ with $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm})=\tfrac12$ gives trace $1$ and spectrum $\{0,1\}$, and $\bigl(\tfrac12 i\vec u_k\bigr)^{2}=\tfrac14e_t$ with $\mathrm{Sc}\bigl(\tfrac12i\vec u_k\bigr)=0$ gives trace $0$ and spectrum $\{\mp\tfrac12\}$.
+
+**One relation, and it is the identity.** Since
+
+$$
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad
+\tfrac12 i\vec u=\tfrac12\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr),
+$$
+
+one has
+
+$$
+\operatorname{rank}_{\mathbb{R}}\Bigl\{\tilde\Pi_{\mathrm{id},+},\ \tilde\Pi_{\mathrm{id},-},\ \tfrac12i\vec u,\ \tfrac12i\vec u_2,\ \tfrac12i\vec u_3\Bigr\}=4=\dim_{\mathbb{R}}\mathbb{B}_{\Psi},
+$$
+
+with exactly one relation. **The projectors do not add the axis; they add the identity.** The axis is already among the five, and the two projectors re-express it together with $e_t$. The decomposition is therefore
+
+$$
+\mathbb{B}_{\Psi}=\mathbb{R}e_t\ \oplus\ \mathbb{R}\tfrac12i\vec u\ \oplus\ \mathbb{R}\tfrac12i\vec u_2\ \oplus\ \mathbb{R}\tfrac12i\vec u_3,
+$$
+
+one trace direction and three traceless ones, and the five named observables are those four directions under a redundant presentation.
+
+**The three traceless directions are a Pauli triple.** With $h_k:=\tfrac12i\vec u_k$ and the orientation $\vec u\times\vec u_2=\vec u_3$,
+
+$$
+h_k^{2}=\tfrac14e_t,\qquad \{h_j,h_k\}=0\ (j\neq k),\qquad [h_1,h_2]=i\,h_3,\quad [h_2,h_3]=i\,h_1,\quad [h_3,h_1]=i\,h_2,
+$$
+
+the relations of $\mathfrak{su}(2)$ with Hermitian generators; the right-hand side carries the $i$ because the commutator of two Hermitian elements is anti-Hermitian. No two of the three commute, and no two are jointly diagonal.
+
+**Populations and coherences.** $\tilde\Pi_{\mathrm{id},\pm}$ are the diagonal corners: Hermitian, idempotent, spectrum $\{0,1\}$, exclusive and exhaustive. The mixed corners hold the coherences: off-diagonal, nilpotent, and by the proposition of §*The Mixed Elements of a Hermitian Peirce Basis* never Hermitian, so never observables. The two Hermitian combinations of the mixed corners are $\tfrac12i\vec u_3$ and $\tfrac12i\vec u_2$, and their expectation vanishes on either projector, because
+
+$$
+\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\pm}\vec\Pi_{\mathrm{nil},\mp\pm}\bigr)=0
+$$
+
+on both signs: one of the two corner products vanishes and the other is the nilpotent itself, whose scalar part is zero. So the weight of either coherence in either population vanishes — a coherence is not a population.
+
+**The antisymmetric half generates the exchange.** The anti-Hermitian $\tfrac12\vec u_2$ generates the rotation by $\pi$ about $\vec u_2$, whose conjugation exchanges the two projectors,
+
+$$
+\vec u_2\,\tilde\Pi_{\mathrm{id},\pm}\,\vec u_2^{*}=\tilde\Pi_{\mathrm{id},\mp},
+$$
+
+so the difference of the two nilpotents, read as a generator, is exactly the operation that swaps the two corners; read as an observable after the central $i$, it is the second transverse direction. The passage between the two readings is the bridge $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$ of *The Two Halves over $\mathbb{C}$: Hermitian and Anti-Hermitian*, §*The Triple of an Axis, Dressed Twice*.
+
 ## Orthogonality and the Partial Order
 
 ### Orthogonal Hermitian Idempotents

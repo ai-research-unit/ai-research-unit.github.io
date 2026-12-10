@@ -1,20 +1,20 @@
-# __The Spin-Half Bispinors and Spectral Regularity in $M_2(\mathbb{C})$__
+# __The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$__
 
 ## Introduction
 
 **The question.** The spin-half carrier is a null plane. Is it also spectrally degenerate, and where inside an ideal do the two eigenvalues coincide?
 
-**Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Half Bispinors and Spectral Regularity](the-spin-half-bispinors-and-spectral-regularity.html). The source's second predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; in the display it is $\Delta=\tau^2-4\det=-4B^2\neq0$, and the carrier is $\mathbb{C}P$. The statements are the same statements, and only the writing is new.
+**Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Half Biquaternion Space and Spectral Regularity](the-spin-half-biquaternion-space-and-spectral-regularity.html). The source's second predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; in the display it is $\Delta=\tau^2-4\det=-4B^2\neq0$, and the carrier is $\mathbb{C}P$. The statements are the same statements, and only the writing is new.
 
 **What the article proves.** In this order. That $B^2(\lambda P)=-\lambda^2/4$, so the plane is spectrally regular away from the origin. That the spectrum of $\lambda P$ is $\{0,\lambda\}$ and that of $P$ is $\{0,1\}$. That every element of an ideal has spectrum $\{0,\tau\}$, that the degenerate elements are those of trace zero, that they form a complex line, and that they are exactly the square-zero elements. The comparison with the centre and the vector part.
 
-**What the article does not do.** It does not treat the determinant on the same spaces, which is [The Spin-Half Bispinors and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-n-norm-regularity-in-m2c.html); it does not treat the sector table in full, which is [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html).
+**What the article does not do.** It does not treat the determinant on the same spaces, which is [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html); it does not treat the sector table in full, which is [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html).
 
 **Conventions.** $Q_t=\tfrac12\operatorname{tr}A$, $N=\det A$, $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$, $\Delta=-4B^2$. The eigenvalues are $\lambda_\pm=\tfrac12\tau\pm\tfrac12\sqrt{\Delta}$. The basis of the ideal is $(P,E_2P)$ with $E_2=-i\sigma_2$, and $E_2P$ at the axis $e_3$ is the matrix with the single entry $i$ in position $(2,1)$.
 
 **The trace is the scalar coordinate.** $Q_t(A)=\tfrac12\tau(A)$; the source's "$Q_t=0$" is "$\tau=0$" in the display.
 
-**Boundaries.** The spaces are [Introduction to the Spin-Half Bispinors Spaces in $M_2(\mathbb{C})$](the-spin-half-bispinor-spaces-in-m2c.html). The general spectral theory is [The Spectrum](the-spectrum-of-a-biquaternion.html). The nilpotent classification of matrices is used in [The Spin-Zero Centre Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The spaces are [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html). The general spectral theory is [The Spectrum](the-spectrum-of-a-biquaternion.html). The nilpotent classification of matrices is used in [The Spin-Zero Centre Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $\tau$ the trace, $\Delta$ the discriminant, $Y$ an element of an ideal, $\nu=E_2P$ the square-zero generator.
 
@@ -75,13 +75,13 @@ a real plane, verified: $\tau(\nu)=0$, $\nu^2=0$, $\det\nu=0$.
 
 **One line per axis, two families.** The carriers and the degenerate lines are different families, both indexed by the axis; the generator of the degenerate line is nilpotent and the generator of the carrier is a projection.
 
-## The Bispinor Space
+## The Whole Algebra
 
 **The predicate.** $X$ is spectrally degenerate exactly when $\Delta(X)=0$. This is one complex equation in the four complex coordinates, hence two real equations, and its zero set has real dimension $6$ in the real eight.
 
 **The degenerate set is not small.** It contains both ideals, every element with a vanishing part, and the nilpotent cone. What it does not contain is a generic element of $M_2$.
 
-**The bispinor read is the regular case.** For a generic matrix the two eigenvalues differ, and that is the case the full algebra supplies.
+**The regular case is the whole algebra.** For a generic matrix the two eigenvalues differ, and that is the case the full algebra supplies.
 
 ## The Three Carriers Compared
 
@@ -99,7 +99,7 @@ a real plane, verified: $\tau(\nu)=0$, $\nu^2=0$, $\det\nu=0$.
 
 **The degenerate element.** $Y=3\nu$: $\tau=0$, $\det=0$, spectrum $\{0,0\}$, and $Y^2=0$.
 
-**A bispinor.** $X=\operatorname{diag}(2,3)$: $\tau=5$, $\det=6$, $\Delta=1$, distinct eigenvalues $2$ and $3$.
+**An element of the algebra.** $X=\operatorname{diag}(2,3)$: $\tau=5$, $\det=6$, $\Delta=1$, distinct eigenvalues $2$ and $3$.
 
 ## Where $n=2$ Differs
 
@@ -127,8 +127,8 @@ Inside an ideal every element has spectrum $\{0,\tau\}$; the degenerate elements
 
 ## Further Reading
 
-- [The Spin-Half Bispinors and Spectral Regularity](the-spin-half-bispinors-and-spectral-regularity.html), for the source's eigenvalue computation.
-- [The Spin-Half Bispinors and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-n-norm-regularity-in-m2c.html), for the determinant on the same spaces.
-- [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the sector table.
+- [The Spin-Half Biquaternion Space and Spectral Regularity](the-spin-half-biquaternion-space-and-spectral-regularity.html), for the source's eigenvalue computation.
+- [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html), for the determinant on the same spaces.
+- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the sector table.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the quadratic relation in the biquaternion algebra.
 - [The Spin-Zero Centre Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-spectral-regularity-in-m2c.html), for the opposite extreme, where the whole carrier is degenerate.

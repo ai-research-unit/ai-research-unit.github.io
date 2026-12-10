@@ -10,7 +10,7 @@
 
 **The result in one line.** The minimal left ideals are parametrised by the lines of the module, form one orbit of the copy, each is a copy of $V_{3/2}$ with the weight string $\pm\tfrac32,\pm\tfrac12$, and $\Lambda^{3}V_{3/2}\cong V_{3/2}$.
 
-**Boundaries.** The left ideals of the algebra itself are *The Left Ideals and the Image of a Left Multiplication*; the weights are *The Four Weights of the Module and the Half Angle*; the spinor spaces built on the ideals are *Introduction to the Spin-$\tfrac32$ Bispinor Spaces*.
+**Boundaries.** The left ideals of the algebra itself are *The Left Ideals and the Image of a Left Multiplication*; the weights are *The Four Weights of the Module and the Half Angle*; the spinor spaces built on the ideals are *Introduction to the Spin-$\tfrac32$ Carrier*.
 
 ## The Ideals
 
@@ -109,4 +109,4 @@ the last isomorphism by a volume form.
 - [The Left Ideals and the Image of a Left Multiplication](the-left-ideals-and-the-image-of-a-left-multiplication.html), for the ideals of the algebra.
 - [The Four Weights of the Module and the Half Angle](the-four-weights-of-the-module-and-the-half-angle.html), for the weight string.
 - [The Spin Group: the Principal Copy, $\operatorname{Sym}^{3}$ and the Kernel $\{\pm\mathrm I\}$](the-spin-group-the-principal-copy-and-the-kernel.html), for the action of the copy.
-- [Introduction to the Spin-$\tfrac32$ Bispinor Spaces](introduction-to-the-spin-three-halves-bispinor-spaces.html), for the spinors built on the ideals.
+- [Introduction to the Spin-$\tfrac32$ Carrier](introduction-to-the-spin-three-halves-carrier.html), for the spinors built on the ideals.

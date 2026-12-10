@@ -253,7 +253,7 @@ The decomposition, from the mathematical corpus.
 - [Two Numbers and Two Readings: $\tfrac32$ for the Module, $3$ for the Largest Carrier](../articles_maths/two-numbers-and-two-readings.html) — the element row against the operator row, which is the rule this article applies.
 - [The Slot and the Summand: $\tfrac12$ in $\mathbb{B}$ and $\tfrac32$ in $M_4(\mathbb{C})$](../articles_maths/the-slot-and-the-summand.html) — the two rows side by side.
 - [Integer Labels on the Algebra, a Half-Integer on the Module](../articles_maths/integer-labels-on-the-algebra-a-half-integer-on-the-module.html) and [No Half-Integer Summand at $n=4$](../articles_maths/no-half-integer-summand-at-n-4.html) — why the half-integer is a weight and not a label.
-- [Introduction to the Spin-$\tfrac32$ Bispinor Spaces at $n=4$](../articles_maths/introduction-to-the-spin-three-halves-bispinor-spaces-at-n-4.html) — the module, the bispinors, and $V_{3/2}\otimes V_{3/2}^{*}\cong M_4(\mathbb{C})$, which is why the principal list is the bispinor decomposition.
+- [Introduction to the Spin-$\tfrac32$ Carrier at $n=4$](../articles_maths/introduction-to-the-spin-three-halves-carrier-at-n-4.html) — the module, the bispinors, and $V_{3/2}\otimes V_{3/2}^{*}\cong M_4(\mathbb{C})$, which is why the principal list is the bispinor decomposition.
 - [The Anti-Hermitian Derivations of $M_4(\mathbb{C})$ as $\mathfrak{su}(4)$](../articles_maths/the-anti-hermitian-derivations-of-m4c-as-su4.html) — the fifteen, and the derivation used above.
 
 The physics, from this corpus.

@@ -1,10 +1,10 @@
-# __Introduction to the Spin-Half Bispinors Spaces in $M_2(\mathbb{C})$__
+# __Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$__
 
 ## Introduction
 
 **The question.** Which subspaces of $M_2(\mathbb{C})$ of real dimensions $2$, $4$ and $8$ carry the action with weights $\pm\tfrac12$, and why is the family infinite?
 
-**Why it is the same statement.** This is the in-depth matrix reading of [Introduction to the Spin-Half Bispinors Spaces](the-spin-half-bispinor-spaces.html). The source's plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, its spinor spaces $\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and its bispinor space become
+**Why it is the same statement.** This is the in-depth matrix reading of [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html). The source's plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, its ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and its algebra become
 $$
 \mathbb{C}P\subset M_2(\mathbb{C})P\subset M_2(\mathbb{C})=M_2P\oplus M_2P_{\perp},
 $$
@@ -12,11 +12,11 @@ with $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$ a rank-one projection. The statement
 
 **What the article proves.** In this order. The idempotence of $P$ and the plane. The phase $e^{-i\theta/2}$ and the weights $\pm\tfrac12$. That the plane is invariant under the rotations about $n$ alone. The first closure, the minimal left ideal of complex dimension two, and the second, the Peirce splitting. The index of the family, which in the display is the sphere of axes. The dimensions against the Peirce corners.
 
-**What the article does not do.** It does not treat the determinant or the spectrum on these spaces, which are [The Spin-Half Bispinors and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-n-norm-regularity-in-m2c.html) and [The Spin-Half Bispinors and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-spectral-regularity-in-m2c.html); it does not treat the spinors themselves, which is [Spinors and Dirac Spinors in the Biquaternion Algebra in $M_2(\mathbb{C})$](spinors-and-dirac-spinors-in-the-biquaternion-algebra-in-m2c.html).
+**What the article does not do.** It does not treat the determinant or the spectrum on these spaces, which are [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html) and [The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html); it does not treat the plane elements themselves, which is [plane elements and Dirac plane elements in the Biquaternion Algebra in $M_2(\mathbb{C})$](the-three-levels-of-the-spin-half-carrier-in-m2c.html).
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$; $E_k=-i\sigma_k$; the unit real axis $n$ gives the projection $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$; the rotor is $A=\cos\tfrac\theta2\mathrm I_2-i\sin\tfrac\theta2\,(n\cdot\sigma)=\cos\tfrac\theta2\mathrm I_2+\sin\tfrac\theta2\,(n\cdot E)$. Left multiplication is $L_A(Y)=AY$.
 
-**Boundaries.** The carrier's place among the three is [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The label is [From the Spin Group to the Spin of a Single Rotor in $M_2(\mathbb{C})$](from-the-spin-group-to-the-spin-of-a-single-rotor-in-m2c.html). The sectors are [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The carrier's place among the three is [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The label is [From the Spin Group to the Spin of a Single Rotor in $M_2(\mathbb{C})$](from-the-spin-group-to-the-spin-of-a-single-rotor-in-m2c.html). The sectors are [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $P$ a rank-one projection, $n$ its axis, $P_{\perp}=\mathrm I_2-P$, $\Sigma$ the plane, $S_\pm$ the two left ideals.
 
@@ -73,13 +73,13 @@ $$
 
 **What the first step adds.** Not the complex structure: the plane is already a complex line and $i$ acts inside it. It adds the transverse direction, which is two real dimensions.
 
-## The Second Closure: The Bispinor Space
+## The Second Closure: The Whole Algebra
 
 **The space.** The sum of the two ideals is the whole algebra:
 $$
 M_2(\mathbb{C})=M_2P\oplus M_2P_{\perp}.
 $$
-A bispinor space is the algebra together with a Peirce basis, which is the pair $\{P,P_{\perp}\}$.
+the algebra is the algebra together with a Peirce basis, which is the pair $\{P,P_{\perp}\}$.
 
 **The two steps.** The first goes from real dimension two to four and repairs invariance; the second goes from four to eight and completes the pair. The two are different in kind.
 
@@ -89,13 +89,13 @@ A bispinor space is the algebra together with a Peirce basis, which is the pair 
 
 ## The Index of the Family
 
-**The sign.** $P(-n)=\mathrm I_2-P(n)=P_{\perp}(n)$, verified exactly. So the unordered pair $\{P,P_{\perp}\}$ depends on $n$ up to sign, and the family of bispinor spaces is indexed by the real projective plane.
+**The sign.** $P(-n)=\mathrm I_2-P(n)=P_{\perp}(n)$, verified exactly. So the unordered pair $\{P,P_{\perp}\}$ depends on $n$ up to sign, and the family of splittings of the algebra is indexed by the real projective plane.
 
 **The sphere.** The set of rank-one projections in the display is the sphere: writing $n$ as the unit vector of $\mathbb{R}^3$, the map $n\mapsto P(n)$ is one to one onto $\{P:P^2=P,\ P=P^{\dagger},\ \operatorname{tr}P=1\}$, and $n$ and $-n$ give the complementary pair. So one index set serves both readings, and the display names it as the sphere of axes.
 
-**No canonical member.** Nothing in the algebra singles out an axis, so nothing singles out a plane, an ideal or a bispinor space. A statement about one of them is a statement about all, and the axis is a parameter.
+**No canonical member.** Nothing in the algebra singles out an axis, so nothing singles out a plane, an ideal or the algebra. A statement about one of them is a statement about all, and the axis is a parameter.
 
-**As sets, one space.** Every bispinor space is $M_2(\mathbb{C})$; what varies is the splitting. The ideals, by contrast, are proper subspaces and genuinely differ from axis to axis.
+**As sets, one space.** As a set the space is $M_2(\mathbb{C})$; what varies is the splitting. The ideals, by contrast, are proper subspaces and genuinely differ from axis to axis.
 
 ## What the Family Teaches
 
@@ -121,13 +121,13 @@ The plane is the set of matrices $\begin{pmatrix}\lambda&0\\0&0\end{pmatrix}$.
 
 **The index of the family.** At $n=2$ the family of projections is the sphere $S^2$, indexed by the real projective plane of axes. At order $n$ the family is the complex projective space $\mathbb{CP}^{n-1}$, of real dimension $2n-2$, which is bigger than the space of real axes.
 
-**The bispinor space.** At $n=2$ the splitting into two ideals of equal dimension is a splitting into $2+2$. At order $n$ it is $n+n$, and the Peirce corners number $n^2$.
+**The algebra.** At $n=2$ the splitting into two ideals of equal dimension is a splitting into $2+2$. At order $n$ it is $n+n$, and the Peirce corners number $n^2$.
 
 ## Summary
 
 The spin-half carrier is the plane $\mathbb{C}P$ at a rank-one projection, of real dimension two, with weights $\pm\tfrac12$ and a full turn acting as $-1$. It is invariant under the rotations about $n$ alone, since a transverse multiplication leaves the line.
 
-The first closure is the minimal left ideal $M_2P$, of complex dimension two, closed under left multiplication by every matrix and minimal with that property. The second closure is the Peirce splitting $M_2=M_2P\oplus M_2P_{\perp}$, of complex dimension four: as a set the bispinor space is the algebra, and what varies with the axis is the splitting.
+The first closure is the minimal left ideal $M_2P$, of complex dimension two, closed under left multiplication by every matrix and minimal with that property. The second closure is the Peirce splitting $M_2=M_2P\oplus M_2P_{\perp}$, of complex dimension four: as a set it is the whole algebra, and what varies with the axis is the splitting.
 
 The family is indexed by the sphere of axes, with $n$ and $-n$ giving the complementary pair; there is no canonical member, and the only carrier whose closure moves with the axis is this one.
 
@@ -144,8 +144,8 @@ The family is indexed by the sphere of axes, with $n$ and $-n$ giving the comple
 
 ## Further Reading
 
-- [Introduction to the Spin-Half Bispinors Spaces](the-spin-half-bispinor-spaces.html), for the source's family and its two closures.
-- [The Spin-Half Bispinors and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-n-norm-regularity-in-m2c.html), for the determinant on the ideal.
-- [The Spin-Half Bispinors and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-bispinors-and-spectral-regularity-in-m2c.html), for the spectrum of an element of the ideal.
-- [Spinors and Dirac Spinors in the Biquaternion Algebra in $M_2(\mathbb{C})$](spinors-and-dirac-spinors-in-the-biquaternion-algebra-in-m2c.html), for the elements of these spaces read as spinors.
+- [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the source's family and its two closures.
+- [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html), for the determinant on the ideal.
+- [The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html), for the spectrum of an element of the ideal.
+- [plane elements and Dirac plane elements in the Biquaternion Algebra in $M_2(\mathbb{C})$](the-three-levels-of-the-spin-half-carrier-in-m2c.html), for the elements of these spaces read as plane elements.
 - [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html), for the three carriers and the four closures.

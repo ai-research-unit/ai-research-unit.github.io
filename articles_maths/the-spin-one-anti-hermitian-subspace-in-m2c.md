@@ -88,7 +88,7 @@ which is the cross product with $e_3$ acting on the coordinates: verified exactl
 
 ## Why the Two Spectra Differ by a Factor of Two
 
-**The two operators.** The same generator acts on the carrier by the commutator and on the spinor plane by a single multiplication. The weights are $0,\pm1$ and $\pm\tfrac12$.
+**The two operators.** The same generator acts on the carrier by the commutator and on the plane by a single multiplication. The weights are $0,\pm1$ and $\pm\tfrac12$.
 
 **The reason.** The commutator consumes the axis twice, once on each side, and the single multiplication consumes it once. In the display the two consumptions appear as the cancellation of the $\tfrac12$.
 
@@ -96,7 +96,7 @@ which is the cross product with $e_3$ acting on the coordinates: verified exactl
 
 ## The Space Among the Four
 
-**The dimensions.** Centre: real two. Plane: real two. Ideal: real four. Bispinor: real eight. Skew half: real four.
+**The dimensions.** Centre: real two. Plane: real two. Ideal: real four. Algebra: real eight. Skew half: real four.
 
 **The overlaps.** The skew half meets the centre $\mathbb{C}\mathrm I_2$ in the line $\mathbb{R}(i\mathrm I_2)$ and the Hermitian half only at the origin.
 

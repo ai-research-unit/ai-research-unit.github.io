@@ -310,14 +310,14 @@ vanishes identically, and it is the only one of the three carriers of which that
 
 ## The Closure Meets All Four
 
-**The count.** The three closures of the three carriers are the centre $\mathbb{C}e_t$, the spinor space $S_+$, and the anti-Hermitian space
-$\mathbb{B}_\Phi$; the bispinor space is the algebra itself and meets everything. Of the three proper closures, two meet two sectors each and one meets
+**The count.** The three closures of the three carriers are the centre $\mathbb{C}e_t$, the ideal $S_+$, and the anti-Hermitian space
+$\mathbb{B}_\Phi$; the algebra itself and meets everything. Of the three proper closures, two meet two sectors each and one meets
 four, and the one is the anti-Hermitian space.
 
 | space | dimension over $\mathbb{R}$ | sectors met |
 |---|---|---|
 | centre $\mathbb{C}e_t$ | $2$ | $\Sigma_{10}$, $\Sigma_{00}$ |
-| spinor space $S_+$ | $4$ | $\Sigma_{01}$, $\Sigma_{00}$ |
+| ideal $S_+$ | $4$ | $\Sigma_{01}$, $\Sigma_{00}$ |
 | anti-Hermitian space $\mathbb{B}_\Phi$ | $4$ | $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ |
 
 **Theorem (the closure is the only proper one that meets all four).** The anti-Hermitian space meets each of the four sectors, and no other proper
@@ -325,7 +325,7 @@ subspace among the closures of the three carriers does.
 
 *Proof.* The four intersections are computed above, and each is non-empty: the origin for $\Sigma_{00}$, the punctured line for $\Sigma_{10}$, the
 punctured null cone for $\Sigma_{01}$, and the open rest for $\Sigma_{11}$. The centre lies in the degenerate cone, so it misses $\Sigma_{11}$ and
-$\Sigma_{01}$; the spinor space lies in the null cone, so it misses $\Sigma_{11}$ and $\Sigma_{10}$.
+$\Sigma_{01}$; the ideal lies in the null cone, so it misses $\Sigma_{11}$ and $\Sigma_{10}$.
 
 **Remark (why the closure and not a carrier).** On each carrier the two conditions are not independent: on the centre one of them is identically
 true, on the plane the other is, and on the vector part they coincide. A pair of independent conditions is what produces four cells, and the carrier
@@ -401,5 +401,5 @@ closure.
 $\mathbb{R}(ie_t)$.
 - [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity.html),
 for the same question answered on the centre.
-- [The Spin-Half Bispinors and the Sectors of N and Spectral Regularity](the-spin-half-bispinors-and-the-sectors-of-n-and-spectral-regularity.html),
-for the same question answered on the plane, the spinor spaces and the bispinor space.
+- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity.html),
+for the same question answered on the plane, the ideal and the algebra.

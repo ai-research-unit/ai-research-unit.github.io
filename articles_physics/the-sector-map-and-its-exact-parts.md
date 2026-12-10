@@ -56,7 +56,7 @@ $$
 J:\mathbb{B}_\Phi\longrightarrow\mathbb{B}_\Psi,\qquad J(\tilde Q)=i\tilde Q .
 $$
 
-It is real-linear, injective, and onto: a Hermitian element $\tilde H$ has the anti-Hermitian preimage $-i\tilde H$, and $-i\tilde H$ is anti-Hermitian because $(-i\tilde H)^{*}=i\tilde H^{*}=i\tilde H=-(-i\tilde H)$. Applying $J$ twice gives $-e_t$, so $J$ is a complex structure on the pair, and the pair is one complex vector space of complex dimension four — which is the statement $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ read slice by slice.
+It is real-linear, injective, and onto: a Hermitian element $\tilde Q_\Psi$ has the anti-Hermitian preimage $-i\tilde Q_\Psi$, and $-i\tilde Q_\Psi$ is anti-Hermitian because $(-i\tilde Q_\Psi)^{*}=i\tilde Q_\Psi^{*}=i\tilde Q_\Psi=-(-i\tilde Q_\Psi)$. Applying $J$ twice gives $-e_t$, so $J$ is a complex structure on the pair, and the pair is one complex vector space of complex dimension four — which is the statement $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ read slice by slice.
 
 It commutes with the congruence, and this is the exact part. For $\tilde U$ of unit norm and $\tilde Q\in\mathbb{B}_\Phi$,
 

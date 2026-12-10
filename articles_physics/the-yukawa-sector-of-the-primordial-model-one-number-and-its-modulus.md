@@ -22,7 +22,7 @@ A Dirac mass needs a field and its conjugate of the same charge, and the eight s
 
 The consequence is the one that matters downstream. Every fermion is massless while the scalar vanishes, the mass ratios are set by the diagonal alone, and there is no see-saw within the matrix content, because the matrix gives no gauge-singlet mass to a right-handed neutrino. With the stage doublet $\Delta_R$ the heavy sector's Majorana term exists, and the see-saw is that sector's, not this one's.
 
-What replaces the usual "no mass term" argument. In the Standard Model the mass term is forbidden because $\bar Q_L H d_R$ and $\bar Q_L\tilde H u_R$ are the only renormalisable options. Here the argument is different and weaker: the term is allowed and omitted, and the article says so rather than pretending the group forbids it.
+What replaces the usual "no mass term" argument. In the Standard Model the mass term is forbidden because $\bar Q_L H d_R$ and $\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R$ are the only renormalisable options. Here the argument is different and weaker: the term is allowed and omitted, and the article says so rather than pretending the group forbids it.
 
 ## The One Operator, and Its Parameter Count
 

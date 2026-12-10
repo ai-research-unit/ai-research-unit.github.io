@@ -8,7 +8,7 @@
 
 **Why the article is needed.** This is the point at which $n=2$ habits do the most damage. At $n=2$ the module has label $\tfrac12$, the algebra has labels $0$ and $1$, and the three numbers together look like the spectrum of one object. At $n=4$ the module has label $\tfrac32$ and the algebra has labels $0,1,2,3$; a reader who imports the $n=2$ picture looks for spin $\tfrac32$ inside $M_4$ and does not find it, and then doubts the decomposition.
 
-**Boundaries.** The decomposition is *The Spin Decomposition of $M_n(\mathbb{C})$*; the carrier of spin zero is *The Spin-Zero Carrier of $M_n(\mathbb{C})$*; the carrier of spin one is *The Spin-One Carrier of $M_n(\mathbb{C})$*; the case $n=4$ in four readings is *The Spin Content of $M_4(\mathbb{C})$*. The biquaternion originals are *The Spin-Half Bispinor Spaces* and *From the Spin to the Carriers and the Closures*.
+**Boundaries.** The decomposition is *The Spin Decomposition of $M_n(\mathbb{C})$*; the carrier of spin zero is *The Spin-Zero Carrier of $M_n(\mathbb{C})$*; the carrier of spin one is *The Spin-One Carrier of $M_n(\mathbb{C})$*; the case $n=4$ in four readings is *The Spin Content of $M_4(\mathbb{C})$*. The biquaternion originals are *Introduction to the Spin-Half Biquaternion Space* and *From the Spin to the Carriers and the Closures*.
 
 **Conventions.** $j=\tfrac{n-1}{2}$; the module is $\mathbb{C}^n\cong V_j$; the algebra is $M_n\cong\bigoplus_{k=0}^{n-1}V_k$ under conjugation. $V_s\cong V_t$ if and only if $s=t$.
 
@@ -44,9 +44,9 @@
 
 ## Why the Biquaternion Case Looks Different
 
-**The real form.** At $n=2$ the module is $\mathbb{C}^2=V_{1/2}$, and the algebra is $M_2\cong V_1\oplus V_0$. The biquaternion series reads both through a real structure: the algebra over $\mathbb{R}$ has the four-dimensional space $\mathbb{B}$, and the spinor plane and the bispinor space are real subspaces of it, and they are visible inside the algebra because the algebra is only four-real-dimensional.
+**The real form.** At $n=2$ the module is $\mathbb{C}^2=V_{1/2}$, and the algebra is $M_2\cong V_1\oplus V_0$. The biquaternion series reads both through a real structure: the algebra over $\mathbb{R}$ has the four-dimensional space $\mathbb{B}$, and the plane and the algebra are real subspaces of it, and they are visible inside the algebra because the algebra is only four-real-dimensional.
 
-**Why half-integers appear there.** The real algebra $\mathbb{B}$ acts on itself by left multiplication, and the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ is a real subspace of the algebra isomorphic to the spinor module. So at $n=2$ the module *is* a subspace of the algebra over $\mathbb{R}$: the left ideals are inside the algebra.
+**Why half-integers appear there.** The real algebra $\mathbb{B}$ acts on itself by left multiplication, and the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ is a real subspace of the algebra isomorphic to the module. So at $n=2$ the module *is* a subspace of the algebra over $\mathbb{R}$: the left ideals are inside the algebra.
 
 **The general-$n$ statement.** For $n\ge3$ no left ideal of $M_n$ is a minimal carrier of the principal copy: the minimal left ideals are the spaces $M_nP$ for a rank-one idempotent $P$, of complex dimension $n$, and their module structure is the defining module, not a subspace of the carrier list.
 
@@ -146,7 +146,7 @@ Under the principal copy the algebra carries the integer labels $0$ to $n-1$ at 
 ## Further Reading
 - [The Spin Decomposition of $M_n(\mathbb{C})$: $n$ Carriers, One for Each Spin from $0$ to $n-1$](the-spin-decomposition-of-mnc.html), for the integer labels.
 - [The Spin Content of $M_4(\mathbb{C})$](the-spin-content-of-m4c.html), for the four readings at $n=4$.
-- [The Spin-Half Bispinor Spaces](the-spin-half-bispinor-spaces.html), for the case $n=2$.
+- [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the case $n=2$.
 - [The Spin-Zero Carrier of $M_n(\mathbb{C})$: the Scalars](the-spin-zero-carrier-of-mnc.html), for the label $0$.
 - [The Spin-One Carrier of $M_n(\mathbb{C})$: the Three-Dimensional $V_1$](the-spin-one-carrier-of-mnc.html), for the label $1$.
 - [The Odd Rows: $M_3(\mathbb{C})$ and $M_5(\mathbb{C})$](the-odd-rows-m3-and-m5.html), for the rows with no half-integer at all.
