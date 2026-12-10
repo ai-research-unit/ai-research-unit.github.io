@@ -280,25 +280,6 @@ up to the scalar $i$; its even part is the complexified even Clifford algebra $M
 <p><strong>The canonical part.</strong> The filtration and the parity are canonical: they are defined by the Clifford algebra and the vector space $V$, with no choice of frame. The dimensions $1,4,6,4,1$ are canonical.</p>
 <p><strong>The frame part.</strong> The assignment of a grade to a particular $L_{\mathrm{pau},e_\mu} R_{\mathrm{pau},e_\nu}$ is frame-dependent. A different frame $\tilde v_\mu=Uv_\mu U^{-1}$ gives a different five-element subset of the sixteen two-sided operators and a different staircase of vectors. The grade of the Clifford element is canonical; its expression in the two-sided basis is not.</p>
 <p><strong>The invariant statement.</strong> The correct invariant statement is: the sixteen two-sided operators are a Clifford basis up to scalars; the five basis operators are a frame inside it; the grade table is the matrix of the change of basis between the two-sided basis and the Clifford basis. The table above is one such matrix, for the frame of the corpus.</p>
-<h2 id="the-legacy-pauli-gamma-formulation">The Legacy Pauli Gamma Formulation</h2>
-<p>The Pauli and gamma formulation is legacy: the reasons are explained in the article <em>Why AXF Matrices instead of Pauli and Gamma Matrices</em>. The generators carry no frame label: $\gamma_\mu$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_k^2=-I_4$. The frame belongs to the coordinate, not to the array.</p>
-<p>The gammas are the frame $v_\mu$ of the Clifford algebra written as $4\times4$ matrices; the body writes the basis operators.</p>
-<p>$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad \gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad \gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad \gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad \gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z},
-$$</p>
-<p>with $\gamma_\mu=v_\mu$ and $\gamma_5=i\omega$ in the matrix representation.</p>
-<p>The grade table in the gamma basis is
-$$
-\begin{array}{c|cccc}
- &amp; t &amp; x &amp; y &amp; z\\ \hline
-t &amp; I &amp; -i\gamma_0 &amp; i\gamma_{123} &amp; i\gamma_5\\
-x &amp; \gamma_{23} &amp; -i\gamma_{023} &amp; -i\gamma_1 &amp; \gamma_{01}\\
-y &amp; -\gamma_{13} &amp; i\gamma_{013} &amp; -i\gamma_2 &amp; \gamma_{02}\\
-z &amp; \gamma_{12} &amp; -i\gamma_{012} &amp; -i\gamma_3 &amp; \gamma_{03}
-\end{array}
-$$
-with the correspondence $e_t\mapsto I$, $\vec e_x\mapsto\gamma_2\gamma_3$, $\vec e_y\mapsto\gamma_3\gamma_1$, $\vec e_z\mapsto\gamma_1\gamma_2$ and $i\mapsto i\gamma_5$.</p>
-<p>Over $\mathbb{R}$ the dictionary is complex-linear: the products of the five span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.</p>
 <h2 id="summary">Summary</h2>
 <p>The Clifford algebra of four dimensions is $\mathbb{Z}$-filtered, with associated graded $\Lambda^{\bullet}V$ of dimensions $1,4,6,4,1$; it is $\mathbb{Z}/2$-graded by parity, and that is the only grading on the algebra itself. The even part is $\mathbb{B}$; the odd part is a copy of $\mathbb{B}$ of real dimension eight, split as four vectors plus four trivectors. The split is not a $\mathbb{B}$-submodule split; it is recovered from the frame by Hodge duality. The sixteen two-sided operators are exactly the sixteen Clifford basis elements up to $\pm1,\pm i$, with the grade table
 $$
