@@ -101,6 +101,6 @@ Fermion parity is the $\mathbb{Z}/2$-grading of the ambient Clifford algebra, re
 
 ## What This Simplification Omits
 
-- The introduction's map of the companion articles, the proof texts of the parity-preservation and conjugation propositions, the worked cases (the dagger on the basis, the two slices of the algebra, the norm factor on a boost, two fermionic steps composing to a bosonic one), the section on the legacy Pauli gamma formulation, the summary, the summary of notation, and the further reading.
+- The introduction's map of the companion articles, the proof texts of the parity-preservation and conjugation propositions, the worked cases (the dagger on the basis, the two slices of the algebra, the norm factor on a boost, two fermionic steps composing to a bosonic one), the summary, the summary of notation, and the further reading.
 
 Kept: the parity table and the $\mathbb{B}=\mathrm{Cl}^{0}$ identification; the two-sided operator with the scalar sign, its composition, the generator display and the $i$ counting; the dagger's parity preservation, the counterexample $(i\vec e_{x})(i\vec e_{y})$, the $x^{*}$ formula with its corollary, and the norm scaling with the $*$-unitary slice; the pseudoscalar conjugation with its proof arithmetic and the dictionary $i\mapsto-\Omega$; the odd slot as coset with the form $\langle su,tu\rangle=-q(u)\langle s,t\rangle$ and the false elementwise identity; the vector identity with the two signs; the five-structure table; and the many-mode parity with $\Gamma(-I)$ and the one-mode element.

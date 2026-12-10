@@ -186,22 +186,6 @@ of complex dimension $32$ and with a two-dimensional centre.
 
 The theorem shows that the two-sided structure of the algebra has two rungs. On the biquaternion algebra alone the left and the right actions generate $\mathbb{B}^{\mathrm{e}}\cong\mathrm{Cl}(4)_{\mathbb{C}}$, of dimension $16$; enlarging the left action from $\mathbb{B}$ to $\mathrm{Cl}(3)$ and keeping the right action of $\mathbb{B}$ raises the generated algebra to $\mathrm{Cl}(3)\otimes_{\mathbb{C}}\mathbb{B}_{\mathrm{opp}}\cong\mathrm{Cl}(5)_{\mathbb{C}}$, of dimension $32$. The right action of $\mathbb{B}$ alone is four-dimensional and is the Clifford algebra $\mathrm{Cl}(2)$; it is the pair of actions together that produces the next complex Clifford algebra. Both rungs were recorded by the source of the companion physics article, which writes the first as "the right action of $\mathbb{C}\otimes\mathbb{H}$ on $\mathbb{C}\otimes\mathbb{H}$ gives $\mathrm{Cl}(4)$" and the second as "the right action of $\mathbb{C}\otimes\mathbb{H}$ on $\mathrm{Cl}(3)$ gives $\mathrm{Cl}(5)$"; the source's reading of the second — that the enlargement supplies the parity-reversal operator that $\mathrm{Cl}(3)$ does not contain, and that $\mathrm{Cl}(5)\cong\mathrm{Cl}(6)^+$ is the second of the two complex octonionic chain algebras of the division-algebra approach, one carrying $\mathrm{SO}(4)$ and one carrying $\mathrm{SU}(3)\times\mathrm{U}(1)$ — belongs to the companion physics article and is not an algebraic statement of this one.
 
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *Why AXF Matrices instead of Pauli and Gamma Matrices*. The generators carry no frame label: $\gamma_\mu$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_k^2=-I_4$. The frame belongs to the coordinate, not to the array.
-
-The gammas are a frame of $\mathrm{Cl}(3)=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{B}_{\mathrm{spl}}\cong M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, not a different algebra.
-
-$$
-\gamma_\mu=iE_\mu=i\,j\vec e_\mu,\qquad
-\gamma_\mu\gamma_\nu=-E_\mu E_\nu,\qquad
-\gamma_1\gamma_2\gamma_3=ij .
-$$
-
-The native object is the triple $(\vec e_x,\vec e_y,\vec e_z)$ of quaternion units; a generator is one of them multiplied by $i\,j$, and a product of two is minus a quaternion unit. Each generator acts by left multiplication on the algebra, one basis operator of the two-sided family $L_aR_b$.
-
-The dictionary is complex-linear; over $\mathbb{R}$ the generators $E_\mu=j\vec e_\mu$ span $\mathrm{Cl}_{0,3}(\mathbb{R})\cong\mathbb{H}\oplus\mathbb{H}$.
-
 ## Summary
 
 The complex split biquaternions are the complexification of the split biquaternion algebra,

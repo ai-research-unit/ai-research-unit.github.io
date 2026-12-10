@@ -43,7 +43,7 @@ and the asymptotic field carries $\sqrt Z$ per leg, which is the factor the form
 - **One-mode truncation.** Conditional on the one-mode identification of *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, the LSZ reduction for a single mode closes inside $\mathbb{B}$: the residue is the unit of the algebra times $i$, so $Z=1$ exactly, and the algebra hosts at most that one mode. The field-level reduction is an operation on the Fock space, not an element of $\mathbb{B}$; the same gap that the S-matrix, Fock, Wick, and Bogoliubov articles record.
 - **Standard, and transcribed.** The derivation of LSZ from the asymptotic conditions, the adiabatic switching, the $Z$ factors, the free-field limit, and the momentum-conservation delta functions. The algebra supplies the mass-shell symbol and the plane waves, not the reduction theorem.
 
-The article proceeds as follows. The next section states the formula and sketches its derivation from asymptotic fields. A section identifies the amputation with the inverse mass-shell operator. A section fixes the external wavefunctions as biquaternion plane waves. A section treats the wave-function renormalization as a residue, verified numerically. A section treats the scalar case and the spin case, the latter with the two Dirac equations of the corpus and with the two values of the chirality. A section treats the one-mode truncation and the gap. Two sections treat the reduction from the functional integral and the spectral representation. A section separates what is established from what is interpretation, and the closing section states the Pauli and gamma formulation that the body replaces by elements of $\mathbb{B}$.
+The article proceeds as follows. The next section states the formula and sketches its derivation from asymptotic fields. A section identifies the amputation with the inverse mass-shell operator. A section fixes the external wavefunctions as biquaternion plane waves. A section treats the wave-function renormalization as a residue, verified numerically. A section treats the scalar case and the spin case, the latter with the two Dirac equations of the corpus and with the two values of the chirality. A section treats the one-mode truncation and the gap. Two sections treat the reduction from the functional integral and the spectral representation. A section separates what is established from what is interpretation, and *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* states the Pauli and gamma formulation that the body replaces by elements of $\mathbb{B}$.
 
 ## The LSZ Formula
 
@@ -208,7 +208,7 @@ $$
 $$
 with two independent signs per leg: $s_j=+1$ on an outgoing leg and $-1$ on an incoming one, from the Fourier phase, and $\varepsilon_j=+1$ on a $\tilde{Ξ}$ leg and $-1$ on a $\tilde{Ξ}^{\natural}$ leg, from the numerator the leg carries. The two are unrelated: a $\tilde{Ξ}^{\natural}$ leg may be incoming or outgoing.
 
-**Chirality.** Chirality is the side of the basis operator that assigns the values; a state carries the value $L$ or $R$: $L$ is the minus one, $R$ the plus one, every element is the sum of one of each, and only $0$ is both. The closing section prints the frame basis operator whose two values these are. The momentum action exchanges the two values and the mass keeps each of them, so the equation $\mathcal{A}_p\tilde{Ξ}=m\tilde{Ξ}$ splits into the two lines
+**Chirality.** Chirality is the side of the basis operator that assigns the values; a state carries the value $L$ or $R$: $L$ is the minus one, $R$ the plus one, every element is the sum of one of each, and only $0$ is both. The frame basis operator whose two values these are is printed in *Matrix Representations Conventions*, §*The Clifford Structure*. The momentum action exchanges the two values and the mass keeps each of them, so the equation $\mathcal{A}_p\tilde{Ξ}=m\tilde{Ξ}$ splits into the two lines
 $$
 \mathcal{A}_p\tilde{Ξ}_{R}=m\tilde{Ξ}_{L} ,
 \qquad
@@ -299,42 +299,6 @@ so that the one-particle term reproduces $D_F=Z/(N(\tilde Q_{\Phi})+m^{2}-i\epsi
 - The framework has no independent derivation of the asymptotic conditions; they are assumed as in the standard theory.
 - Whether the component-wise structure of the scalar reduction has observable consequences lies outside this article, which only identifies it.
 
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, and the frame is named on the coordinate.
-
-The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a separate algebra; the body writes the basis operators directly.
-
-Here $L_a\tilde{Ξ}=a\tilde{Ξ}$ and $R_b\tilde{Ξ}=\tilde{Ξ} b$ are the left and right multiplications, and $L_aR_b$ is a basis operator.
-
-$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad \gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad \gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad \gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad \gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}.
-$$
-
-The same in the axis-free display:
-
-$$
-\gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\quad \gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\quad \gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\quad \gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\quad \gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}.
-$$
-
-The frame is the body's basis operators renamed. The momentum basis operator is the contraction
-$$
-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}=\gamma_0p_0-\sum_{\imath\in\{x,y,z\}}\gamma_{\imath} p_{\imath} ,
-\qquad
-(\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath})^2=-N\,\mathbf 1 ,
-$$
-the mass-shell operator is minus the product of the two shifted basis operators,
-$$
-\mathcal{M}(\tilde Q_{\Phi})=-\big(\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}-m\big)\big(\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+m\big)=N(\tilde Q_{\Phi})+m^{2} ,
-$$
-a multiple of the identity basis operator, and the residue of the spinor propagator is the basis operator $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+m$ up to the overall $-i$, which is the spin sum $\sum_r \tilde w^{(r)}\bar{\tilde w}^{(r)}$. The mass is the identity basis operator, not a fifth generator. The frame is consistent in the usual sense, $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}\mathbf 1$ with $\varepsilon=(1,-1,-1,-1)$. Each square is a basis operator sign times the central one: $(\gamma_0)^2=\mathbf 1$, and $(\gamma_{\imath})^2=-\mathbf 1$ for the three spatial basis operators, the two quaternion squares multiplying to $+1$ and the central $i^2=-1$ remaining. Those squares are the weight, $\gamma_{\imath}^2=\varepsilon_{\imath}\mathbf 1$, so the contraction gives $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}^{\,2}=\varepsilon_0p_0^2+\sum_{\imath\in\{x,y,z\}}\varepsilon_{\imath} p_{\imath}^2=p_0^2-\vec p^{\,2}$, which is $-N$, the d'Alembertian's symbol in the $i r'_t$ coordinate, rather than $N$.
-
-$\gamma_5$ is the reference-frame basis operator of the chirality; the central grading $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ is a different object, represented by $\gamma_5$ on the Dirac module. It squares to the identity basis operator, anticommutes with every $\gamma_{\imath}$ and hence with $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}$, and commutes with the mass. The two chiralities are its $\pm1$ eigenspaces, projected by $\tfrac12(\mathbf 1\pm\gamma_5)$; the momentum operator exchanges them and the mass is a scalar coefficient on that exchange, which is the frame's form of the chiral pair of the spinor section.
-
-The dictionary is complex-linear, and the frame carries the central $i$ in each $\gamma_{\imath}$: the four are $i$ times real basis operators, so together with $i$ they span the complex Clifford algebra $\mathrm{Cl}_{1,3}(\mathbb{C})\cong M_4(\mathbb{C})$ of the section's first line. The real basis operators $L_aR_b$ alone, without the $i$, are real matrices and span all of $M_4(\mathbb{R})$; nothing is lost by writing the frame with the $i$ attached.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
-
 ## Summary
 
 The LSZ reduction in biquaternionic form is the standard reduction with the framework's mass-shell symbol. The mass shell is the biquaternion-norm level set
@@ -370,7 +334,7 @@ The reduction theorem itself — the asymptotic conditions, the adiabatic switch
 | $s_j$, $\varepsilon_j$ | The two signs of leg $j$: $s_j=\pm1$ from the Fourier phase (out/in), $\varepsilon_j=\pm1$ from the numerator ($\tilde{Ξ}$/$\tilde{Ξ}^{\natural}$); independent |
 | $\exp(-i\theta_{\mathrm{pwp}})=\exp(-i\theta_{\mathrm{pwp}})$ | Central-phase plane wave (external leg), the positive-frequency mode; complex central, not real |
 | $\tilde Q_{\mathrm{amp}}$ | Constant biquaternion amplitude of the central-phase plane wave; an element of $\mathbb{B}$ bound here, with a complex scalar part, hence the majuscule |
-| $L_a$, $R_b$, $L_aR_b$ | Left multiplication, right multiplication and the basis operator (closing section only) |
+| $L_a$, $R_b$, $L_aR_b$ | Left multiplication, right multiplication and the basis operator |
 | $\mathcal{A}_p\tilde{Ξ}=i p_0\tilde{Ξ}\vec e_x-\sum_{\imath\in\{x,y,z\}} i p_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y$ | Momentum action, the second writing of the momentum symbol of the pair; $\mathcal{A}_p^2\tilde{Ξ}=-N\tilde{Ξ}$ |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | The pair, as two first-order lines; each line composed with its partner is $\Box_\Phi$ |
 | $L$, $R$ | The two values of the chirality subscript; $L$ the minus value, $R$ the plus one |

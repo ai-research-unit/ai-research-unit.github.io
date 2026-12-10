@@ -38,7 +38,7 @@ The angle is the Minkowski pairing of the four-momentum with the position, $\the
 
 **Symbols and signs.** Everything the later sections use is fixed once in §*Conventions* below: the algebra and its four conjugations, the two sectors, the gradient and the d'Alembertian with the imaginary temporal coordinate, the two pairings, the units, the plane-wave angle, and the one overall sign that the Lagrangian, the current and the energy–momentum tensor share.
 
-**The Dirac field, once.** The Dirac content of the later sections is the element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, whose two parts carry the two values: the value of $\tilde{Ξ}_{L}$ is $-1$, the value of $\tilde{Ξ}_{R}$ is $+1$, and only the zero element carries both. A product takes the value of its right factor, and left multiplication keeps the value, so the two parts are stable under multiplication on the left. The adjoint with which the currents are formed is the algebra's own conjugation, $\tilde{Ξ}^*$. The same objects under their legacy names are collected in the closing section *The Legacy Pauli Gamma Formulation*, and none of those names is used before it.
+**The Dirac field, once.** The Dirac content of the later sections is the element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, whose two parts carry the two values: the value of $\tilde{Ξ}_{L}$ is $-1$, the value of $\tilde{Ξ}_{R}$ is $+1$, and only the zero element carries both. A product takes the value of its right factor, and left multiplication keeps the value, so the two parts are stable under multiplication on the left. The adjoint with which the currents are formed is the algebra's own conjugation, $\tilde{Ξ}^*$. The same objects under their legacy names are collected in *The AXF Matrices: Axis-Free, Integer Entries*, §*Migrating from the Pauli Framework*, and none of those names is used in this article.
 
 ## Conventions
 
@@ -541,47 +541,6 @@ expresses the symmetry of the energy–momentum tensor together with the conserv
 5. **The current of the complexified theory.** In the complexified biquaternion theory of the Maxwell article, the source and potential are fully complex. Does the central-phase current acquire components outside $\mathbb{B}_{\Phi}$, and are they conserved?
 
 6. **Empirical content.** As everywhere in the framework, the currents derived here are the standard ones in new notation. Whether the biquaternion packaging imposes any constraint that the four-vector formulation does not is not established here.
-
-## Appendix: The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma arrays are a legacy display of the same algebra, refused as a language for the reasons of *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. They are kept here for one purpose only: a reader who wants to compare the currents above with the Dirac literature has to be able to make the translation, and the translation is four lines long.
-
-**The frame.** The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, and the two-sided operators act on the module by $L_a\tilde\Xi=a\tilde\Xi$ and $R_b\tilde\Xi=\tilde\Xi b$, with $L_aR_bL_cR_d=L_{ac}R_{db}$. The frame is
-
-$$
-\gamma_0=iL_{e_t}R_{\vec e_x},\qquad
-\gamma_1=iL_{\vec e_x}R_{\vec e_y},\qquad
-\gamma_2=iL_{\vec e_y}R_{\vec e_y},\qquad
-\gamma_3=iL_{\vec e_z}R_{\vec e_y},\qquad
-\gamma_5=-iL_{e_t}R_{\vec e_z},
-$$
-
-with the same arrays under the axis-free labels of that article, which differ from these by a change of basis of the module and not by a change of algebra. The display is written once here rather than twice, because nothing below depends on which of the two is used.
-
-**The four identities that carry the dictionary.** Because $L_{e_t}$ is the identity,
-
-$$
-\gamma_5=-iR_{\vec e_z},\qquad
-i\gamma_{\imath}=-L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},\qquad
-\gamma_{\imath}\gamma_5=\bigl(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigl(-iR_{\vec e_z}\bigr)=L_{e_{\imath}}R_{\vec e_z\vec e_{\mathrm{spt}(\imath)}} .
-$$
-
-The first says that the two-valued chirality of the Dirac field is right multiplication by $\vec e_z$: the unit that appears in the two-sided equation and in the axial current is the gamma-five of the literature, with a factor $-i$ that the display absorbs. The second says that $i$ times a gamma is a plain generator basis operator; that is why a product of four gammas carries $i^{4}=+1$ and no residual unit. The third is the one the axial current needs: multiplying the two identities, the $i$ of the generator and the $-i$ of $\gamma_5$ cancel, and what survives is the **ordered** product $\vec e_z\vec e_{\mathrm{spt}(\imath)}$ on the right — the same order that §*The Dirac Field: the Pair, the Two-Sided Form, and the Axial Current* shows cannot be reversed without flipping the sign.
-
-**What that gives for the currents.** Inserting the third identity in $\mathrm{Sc}(\tilde\Xi^{*}e_{\imath}\tilde\Xi\,b_{\imath})$ returns the vector current as $\tilde\Xi^{\dagger}\gamma_{\imath}\tilde\Xi$ up to the right factor $b_{\imath}$, and the axial current as $\tilde\Xi^{\dagger}iR_{\vec e_x}\gamma_{\imath}\gamma_5\tilde\Xi$, the left insertion $iR_{\vec e_x}$ being what the dagger convention of this series carries and the literature does not. And the mass term of the two-sided equation, $-mi\bar{\tilde\Xi}\vec e_z$, is $m\bar{\tilde\Xi}\gamma_5$ in the frame, because $-iR_{\vec e_z}$ is $\gamma_5$: the mass is a gamma-five insertion and nothing else, which is the statement that it is chirality-mixing.
-
-**The Clifford relations.** With $\varepsilon=(1,-1,-1,-1)$,
-
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
-(\gamma_{\imath})^{2}=-I_4,\qquad
-\gamma_5^{2}=I_4,\qquad
-\{\gamma_{\imath},\gamma_5\}=0 ,
-$$
-
-the first being the quaternion multiplication table read in the frame: a generator that pairs $e_t$ with a spatial unit squares to the square of that unit, the central $i$ of each generator flips the sign, so the timelike generator squares to $+I_4$ and the three spatial ones to $-I_4$; and the last being what makes the chirality insertion axial. The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ while the plain basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$, the two Clifford algebras that differ by that relative $i$.
-
-Nothing in the derivation of the currents above uses any of this. The appendix exists so that a reader who knows the gamma formulation can identify the objects, and so that the axial current's right multiplier can be recognized as $\gamma_{\imath}\gamma_5$ rather than accepted on trust.
 
 ## Summary
 

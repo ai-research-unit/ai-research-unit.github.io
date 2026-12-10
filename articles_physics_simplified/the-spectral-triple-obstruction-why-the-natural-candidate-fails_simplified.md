@@ -72,7 +72,7 @@ The biquaternion algebra naturally supplies the data of a candidate spectral tri
 ## What This Simplification Omits
 
 - The full axiom-by-axiom derivation of the four failures, the grading analysis of two-sided actions, the careful operator-theoretic setting, and the treatment of inner fluctuations, the spectral action and the almost-commutative finite geometry.
-- The pseudo-Riemannian variant and its cost, the ledger of established results in full, and the legacy Pauli gamma formulation.
+- The pseudo-Riemannian variant and its cost, the ledger of established results in full.
 - The Summary of Notation and the Further Reading.
 
 Numbers and signs kept: the symbol-check values $2.34$, $1.61$, $2.61$ and $0$ at $\zeta=(0.3,-0.7,1.1,0.4)$; the frame signs $-, -, +, +$; $\flat^{2}=+1$; $(\epsilon,\epsilon'')=(-1,-1)$; the even rows $(+1,+1,+1)$ at $n\equiv0$, $(-1,+1,-1)$ at $n\equiv2$, $(-1,+1,+1)$ at $n\equiv4$, and $(+1,+1,-1)$ at $n\equiv6$, with $(-1,+1,+1)$ for four-dimensional Euclidean geometry and $(+1,+1,-1)$ for the Standard-Model finite geometry; and $d=4$ with $a_2$ the logarithmic coefficient.

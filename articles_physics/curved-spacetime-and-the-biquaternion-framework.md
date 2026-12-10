@@ -550,22 +550,6 @@ This article puts the biquaternion Dirac equation on an imported background $g$.
 
 Read further, the local complex structure is an **emergent metric** in the sense of the analogue-gravity programme — the wave cone is a property of the medium and not of a fixed background — and the construction is a **bundle of algebras** whose typical fibre is the biquaternion algebra, whose local complex structure is a section of the frame bundle and whose medium is a connection on it. The interpretation is labelled and bounded: it is the shape the framework's algebra takes when the complex structure is allowed to vary, and it is offered against the imported $g$, not as a derivation of Einstein's equations. The owner of the local construction is *The Local Complex Structure and the Speed of Light*.
 
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_{\imath}^2=-I_4$. The frame belongs to the coordinate, not to the array.
-
-The five gammas are the five frame basis operators of *Matrix Representations Conventions*, §*The Clifford Structure*, written as arrays. The section prints each of them in both displays: the $\mathrm{pau}$ display first, whose arrays are the ones the literature prints, and the axis-free display after it, labelled $\mathrm{axf}$, whose basis operators are the ones this article writes:
-
-$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad \gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad \gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad \gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad \gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z} .
-$$
-
-$$
-\gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\quad \gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\quad \gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\quad \gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\quad \gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z} .
-$$
-
-The four of them are, as basis operators, the frame basis operators the Dirac operator of this article is built from, and the fifth is $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$, a pure right multiplier that the display writes $\gamma_5$. The anticommutation $\{\gamma_a,\gamma_b\}=2\varepsilon_a\delta_{ab}I_4$ is the weight carried into the Lichnerowicz square of §*Flat Limit and the Square*, and the four compose to the fifth, $\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3$. The traces, the contraction sums and the algebra of the five are those of the conventions article, §*The Legacy Pauli Gamma Formulation*, and are not restated here. Nothing in the body of this article prints an array: the operators it uses are written there as basis operators or as elements.
-
 ## Summary
 
 The read-list machinery is flat and pointwise: one fixed algebra, one copy at each point, one fixed biquaternion norm with constant coefficients, a global chart with a distinguished imaginary time, and a global $SU(2)$. Curvature cannot be made a property of the copy, because a copy sits at one point and the norm has no deformable coefficient; it can only be carried by the frame field that identifies each tangent space with $\mathbb{B}_{\Phi}$, and by the connection.

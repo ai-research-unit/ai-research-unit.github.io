@@ -292,86 +292,6 @@ For **non-collinear** boosts the product $\tilde V_{\Phi,\mathrm p,BA}\tilde V_{
 
 The one genuinely new object in the source's programme is not a change of basis at all: the **electromagnetic plane wave as a rotation and a dilation**, an identity of the null cone treated in its own article (*The Boost of an Electromagnetic Plane Wave as a Rotation and a Dilation*). The paravector reading is what makes that identity one line of algebra.
 
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, and the frame is named on the coordinate.
-
-The gammas of this section are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, and they are **basis operators**, not elements. The section of the same name in *The Number Systems as Clifford Algebras* uses the word for the **elements** $i\vec e_{\imath}$; here it names the basis operators that represent those elements on the Dirac module. The module is what tells the two apart, and the basis operators act on it while the elements are multiplied. In the corpus's notation they are
-
-$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad
-\gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad
-\gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad
-\gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad
-\gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z},
-$$
-
-The same in the axis-free display:
-
-$$
-\gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\quad
-\gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\quad
-\gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\quad
-\gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\quad
-\gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z},
-$$
-
-Their anticommutation relations, their chirality and their volume product are
-
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t},
-\qquad
-\varepsilon=(1,-1,-1,-1),
-\qquad
-\gamma_5^{2}=L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t},
-\qquad
-\{\gamma_{\imath},\gamma_5\}=0,
-\qquad
-\gamma_0\gamma_1\gamma_2\gamma_3=-i\gamma_5=-L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}.
-$$
-
-In the axis-free display:
-
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t},
-\qquad
-\varepsilon=(1,-1,-1,-1),
-\qquad
-\gamma_5^{2}=L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t},
-\qquad
-\{\gamma_{\imath},\gamma_5\}=0,
-\qquad
-\gamma_0\gamma_1\gamma_2\gamma_3=-i\gamma_5=-L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}.
-$$
-
-The signs here are the mostly-minus $\varepsilon=(1,-1,-1,-1)$, in which $\gamma_0^2=L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ and $\gamma_{\imath}^2=-L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$. It is not the interval of the material sector; the two differ by an overall sign, and the sign shows up as the sign of $\gamma_0^2$. A frame whose time basis operator squares to $+1$ carries the weight $\varepsilon$; one whose time basis operator squares to $-1$ carries the interval.
-
-The letter $\gamma$ is also used, in the algebra-of-physical-space literature, for the three **generators** of that algebra. That is a different object: the element
-
-$$
-i\vec e_{\imath},\qquad k=x,y,z,
-$$
-
-generates $\mathrm{Cl}_{3,0}$ inside $\mathbb{B}$, with $(i\vec e_j)(i\vec e_{\imath})+(i\vec e_{\imath})(i\vec e_j)=2\delta_{j\imath}e_t$, $(i\vec e_{\imath})^2=+e_t$ and $(i\vec e_x)(i\vec e_y)(i\vec e_z)=i$. The two uses of the letter are irreconcilable and both are standard, so this article keeps them apart: the four gamma basis operators appear only in this section, and everywhere else the three generators are written $i\vec e_{\imath}$. Read as an operator, a generator is the single left basis operator $L_{\mathrm{pau},i\vec e_k}$, and the anticommutation relations of the elements are the relations of those basis operators:
-
-$$
-L_{\mathrm{pau},i\vec e_j}L_{\mathrm{pau},i\vec e_k}+L_{\mathrm{pau},i\vec e_k}L_{\mathrm{pau},i\vec e_j}=2\delta_{j\imath}\,L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}.
-$$
-
-The same identities in the axis-free display:
-
-$$
-L_{\mathrm{axf},i\vec e_j}L_{\mathrm{axf},i\vec e_k}+L_{\mathrm{axf},i\vec e_k}L_{\mathrm{axf},i\vec e_j}=2\delta_{j\imath}\,L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t}.
-$$
-
-The paravector calculus is therefore the calculus of *one-sided* basis operators of a three-dimensional Clifford set, and that is exactly what the boost rule of this article uses.
-
-**The two forms of the free equation.** The corpus carries two, and the paravector reading sits against both. The first is **one-sided** and chiral: a pair of lines in which the gradient acts from the left on each chiral half and the mass is the pairing that mixes them. The second is **two-sided**: a single equation on $\mathbb{B}$ whose left side is one-sided and whose mass term is a right multiplication by $\vec e_z$ accompanied by the componentwise complex conjugation. Both forms are written out in *Biquaternion Universe Standard Model Force-Free*.
-
-The paravector reading supplies the one-sided half: a paravector multiplying from the left is a basis operator $L_p$, and the whole of the boost rule is one-sided. What it does not supply is the doubling. A chirality is a side, and a sign is available on any carrier a basis operator acts on: a basis operator separates that carrier into two eigenspaces when it squares to the identity, and it does so because it is an involution, not because it anticommutes with anything. Anticommutation is a property of a pair of basis operators and not a condition a chirality has to meet, and as a criterion it is empty: it would have to hold against $L(e_t)=\mathrm I$, and only the zero operator anticommutes with the identity. The pseudoscalar of the algebra of physical space is the central $i$; it squares to $-1$, multiplies every element by the same scalar, and separates nothing. The two objects are often confused, and the confusion has a visible cause: in the basis operator formulation $\gamma_5^{2}=L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ while $\gamma_5$ anticommutes with the four generating basis operators, and in the element formulation $i^2=-e_t$ while $i$ commutes with everything. A central scalar and a side cannot be the same object, and it is the reason the paravector literature writes one Dirac equation where the basis operator formulation writes two. The full account is in *The Dirac–Hestenes Equation and Spacetime Algebra in Biquaternionic Form*, §*The Two Equations of the Corpus*.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
-
 ## Summary
 
 The algebra of physical space, $\mathrm{Cl}_{3,0}$, is the biquaternion algebra read as a real algebra, and its paravector space is the Hermitian subspace $\mathbb{B}_{\Psi}$, with the imaginary vectors $i\vec e_{\imath}$ as its three vector directions. Its quaternion conjugation ${}^{\natural}$ negates the three vector units and fixes $e_t$ and $i$; the star ${}^{*}$ fixes the three imaginary vectors and negates $i$, and it is the identity on $\mathbb{B}_{\Psi}$. Its Minkowski form $p\,p^{\natural}=(p_t^2-\vec p\cdot\vec p)e_t$ is the negative of the corpus norm of the material element $i\,p^{\natural}$, and the scalar part of $p\,q^{\natural}$ is the Minkowski inner product of two spacetime vectors.
@@ -386,7 +306,7 @@ Rotors compose by multiplication and the composite is a norm-one element whose p
 |---|---|
 | $\mathbb{B}$, $e_t,\ \vec e_{\imath}$ | Biquaternion algebra and its units; the products are those of the conventions |
 | $i$ | Scalar imaginary, central |
-| $i\vec e_{\imath}$ | The three generators of the algebra of physical space; an object distinct from the arrays of the legacy section |
+| $i\vec e_{\imath}$ | The three generators of the algebra of physical space; an object distinct from the arrays of the Dirac display |
 | $\mathcal{P}=\mathbb{B}_{\Psi}$ | Paravector space, $\operatorname{span}_\mathbb{R}\{e_t,i\vec e_{\imath}\}$ |
 | $p=p_te_t+i\vec p$ | Paravector, $p_t$ and $\vec p$ real |
 | ${}^{\natural}$ | Quaternion conjugation; the source's overbar |

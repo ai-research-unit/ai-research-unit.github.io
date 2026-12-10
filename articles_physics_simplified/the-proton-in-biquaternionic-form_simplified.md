@@ -94,6 +94,6 @@ The framework represents the proton as a massive spin-$\tfrac12$ field whose cha
 
 ## What This Simplification Omits
 
-- The introduction's three-result framing, the one-sided/two-sided comparison table, the open-questions section, the legacy Pauli and gamma formulation, the summary, the notation table and the further reading.
+- The introduction's three-result framing, the one-sided/two-sided comparison table, the open-questions section, the summary, the notation table and the further reading.
 
 Kept: the claim; the field, the chiral pair and the composed mass shell; the three-way representable/not-derived/outside division; the $\mathrm{SL}(2,\mathbb{C})$ weights and the $2\pi$ versus $+e_t$ contrast; the charge element with all four properties and the covariant derivative; the mass selection rule and the vector-like consequence; the $+e_t$ and $0$ check with the carrying/selecting caveat; the central $\mathrm{U}(1)$ and both $\mathrm{SU}(2)$ value computations; the three refused conflations; the four absences including $\mathfrak{u}(2)$'s dimension $4$ against $\mathrm{SU}(3)$'s $8$ and the zero-divisor remark; the $g=2$ tree value, $1\,\mu_N$, $2.7928\,\mu_N$ and $g_p\approx5.586$ with the not-radiative point; Gürsey's pair with $G_N$ and the right-versus-left multiplication distinction; and the full status ledger.

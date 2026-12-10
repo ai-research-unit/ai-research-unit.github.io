@@ -26,7 +26,7 @@ This article asks what the framework supplies for the condensate. The answer is 
 - **Standard, transcribed.** The Nambu–Jona-Lasinio gap equation, the critical coupling $G_c$, the mean-field condensate, and the Goldstone counting are textbook. They are stated here in the framework's notation because they are what a dynamical condensate is; every number quoted below was recomputed from the integral.
 - **Gap, left visible.** The framework has **no strong group and no strong connection dynamics**: the compact algebra inside $\mathbb{B}$ is at most $\mathrm{U}(2)$ of real dimension four, every complex representation of $\mathbb{B}$ has even dimension, and $SU(3)$ is absent. A QCD-like condensate therefore cannot be *derived* in the framework. The framework supplies the algebraic identity of the condensate with the coefficient of its linear chiral pair; the scale, and the interaction that produces it, are empirical input.
 
-The article is organised as follows. A section states the pair, the two-sided equation and the chirality. A second fixes the chiral symmetry of the linear mass term and its axial current. A third shows that the condensate is the order parameter and identifies it algebraically. A fourth transcribes the gap equation and verifies its numbers. A fifth gives the mass shell and the effective potential. A sixth gives the biquaternion interpretation, a seventh records the Goldstone counting and where the pion is treated, a closing section separates what the framework supplies, transcribes, and does not supply, and the gamma dictionary follows for cross-reference with the rest of the series.
+The article is organised as follows. A section states the pair, the two-sided equation and the chirality. A second fixes the chiral symmetry of the linear mass term and its axial current. A third shows that the condensate is the order parameter and identifies it algebraically. A fourth transcribes the gap equation and verifies its numbers. A fifth gives the mass shell and the effective potential. A sixth gives the biquaternion interpretation, a seventh records the Goldstone counting and where the pion is treated, a closing section separates what the framework supplies, transcribes, and does not supply. The gamma names, where the series needs them, are printed in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*.
 
 **The actions.** An **action** of the algebra is a map of the algebra into itself, and it is written by what it does. The four **generator actions** are the maps
 
@@ -427,72 +427,6 @@ which is $3$ for $N_f=2$ (the pions) and $8$ for $N_f=3$ (the octet). The Goldst
 **Transcribed.** The NJL model, the mean-field gap equation, the critical coupling $G_c$, the condensate's size, the Goldstone counting, and the Goldstone theorem. These are standard and are used here in the framework's notation.
 
 **Not supplied.** The strong connection dynamics that produces the condensate in nature; the value of the coupling $G$; the scale $\Lambda$; and therefore the numerical value of $\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle$ and of the constituent mass. The framework is scale-free until these are supplied, exactly as the companion articles record for the masses elsewhere. No biquaternion prediction distinguishes this account from the standard one.
-
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_{\imath}^2=-I_4$. The frame belongs to the coordinate, not to the array.
-
-The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra.
-
-Here $L_a$ and $R_b$ are the left and right multiplications, $L_a\tilde{Ξ}=a\tilde{Ξ}$ and $R_b\tilde{Ξ}=\tilde{Ξ} b$, and $c(M)$ is the coefficient matrix of $M$ in the basis of the sixteen products.
-
-$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad \gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad \gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad \gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad \gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z} .
-$$
-
-The same in the axis-free display:
-
-$$
-\gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\quad \gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\quad \gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\quad \gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\quad \gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z} .
-$$
-
-A single product is a pure tensor; the products form the seven-dimensional cone $\operatorname{rank}c(M)\le1$, and a general element is a sum of at most four, with $\ell(M)=\operatorname{rank}c(M)$.
-
-$\gamma_5$ is the reference-frame basis operator of the chirality operator $\xi=-iR_{\vec e_z}$; it is the same operator in this display, and only its array changes, because $\xi=i\gamma_0\gamma_1\gamma_2\gamma_3$ is a product of the four generators and the display does not touch the side.
-
-The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
-
-**The body's actions under their gamma names.** The generator actions of the body are the gammas, $G_{\imath}=\gamma_{\imath}$, and the chirality basis operator is $\gamma_5$ itself, $\xi=\gamma_5=-iR_{\mathrm{pau},\vec e_z}$. The single collapse behind every simplification in the body is
-
-$$
-i\,\gamma_{\imath}=-L_{\mathrm{pau},e_{\imath}}R_{\mathrm{pau},\vec e_{\mathrm{spt}(\imath)}} ,
-\qquad
-i\,\gamma_5=R_{\mathrm{pau},\vec e_z} ,
-$$
-
-In the axis-free display:
-
-$$
-i\,\gamma_{\imath}=-L_{\mathrm{axf},e_{\imath}}R_{\mathrm{axf},\vec e_{\mathrm{spt}(\imath)}} ,
-\qquad
-i\,\gamma_5=R_{\mathrm{axf},\vec e_z} ,
-$$
-
-so multiplying a generator or the chirality basis operator by $i$ trades it for a plain basis operator; four generators therefore carry $i^{4}=+1$ and the fifth basis operator is $\gamma_0\gamma_1\gamma_2\gamma_3=\omega=-i\gamma_5$.
-
-**The identities the article cites.** In the $\gamma$ reading, with $\epsilon_{0123}=+1$,
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
-(\gamma_{\imath})^2=-I_4,\qquad
-\gamma_5^2=I_4,\qquad
-\{\gamma_{\imath},\gamma_5\}=0,
-$$
-$$
-[\gamma_{\imath},\gamma_{\jmath}]=2\gamma_{\imath}\gamma_{\jmath}\quad(\imath\ne\jmath),\qquad
-[\gamma_a,S_{cd}]=\varepsilon_a\delta_{ac}\gamma_d-\varepsilon_a\delta_{ad}\gamma_c,\qquad
-S_{cd}=\tfrac14[\gamma_c,\gamma_d],
-$$
-$$
-\mathrm{tr}(\gamma_{\imath}\gamma_{\jmath})=4\varepsilon_{\imath}\delta_{\imath\jmath},\qquad
-\mathrm{tr}(\gamma_5\gamma_{\imath}\gamma_{\jmath}\gamma_\rho\gamma_\sigma)=-4i\,\epsilon_{\imath\jmath\rho\sigma},
-$$
-$$
-\mathrm{tr}(\gamma_{\imath}\gamma_{\jmath}\gamma_\rho\gamma_\sigma)
-=4\bigl(\varepsilon_{\imath}\delta_{\imath\jmath}\varepsilon_\rho\delta_{\rho\sigma}-\varepsilon_{\imath}\delta_{\imath\rho}\varepsilon_{\jmath}\delta_{\jmath\sigma}+\varepsilon_{\imath}\delta_{\imath\sigma}\varepsilon_{\jmath}\delta_{\jmath\rho}\bigr).
-$$
-The four contraction sums are fixed by the metric, because a basis operator's square is. With the weight on the summed index they are $4I_4$, $-2\gamma_\alpha$, $4\varepsilon_\alpha\delta_{\alpha\beta}I_4$ and $2\gamma_\alpha\gamma_\beta\gamma_\delta$. Without the weight only the first keeps a closed form, $\sum_{\imath}\gamma_{\imath}\gamma_{\imath}=-2I_4$; the other three are index-dependent and are computed, not transcribed.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
 
 ## Summary
 

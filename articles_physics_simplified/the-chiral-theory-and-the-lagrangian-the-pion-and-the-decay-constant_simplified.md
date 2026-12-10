@@ -95,6 +95,6 @@ The biquaternion chiral Lagrangian reproduces the pion's kinetic term with coeff
 
 ## What This Simplification Omits
 
-- The introduction's companion-article list, the fermionic derivation of chiral symmetry and its breaking, the pion-adjoint derivation, the frame-basis-operator algebra in full, the two-sided chiral-pair equations, the biquaternion-reading section, the open questions, the legacy Pauli gamma formulation, the summary, the notation table and the further reading.
+- The introduction's companion-article list, the fermionic derivation of chiral symmetry and its breaking, the pion-adjoint derivation, the frame-basis-operator algebra in full, the two-sided chiral-pair equations, the biquaternion-reading section, the open questions, the summary, the notation table and the further reading.
 
 Kept: the claim with the chiral field and its two constraints; the framework's established/interpreted/gap framing; the kinetic Lagrangian with its coefficient-one result and both trace normalisations; the mass term with $M$, $M^*$, $B_0$ and the condensate; the $|\pi|$ argument for exact degeneracy and $1.5031\times10^{-22}$; the GOR relation; every numerical input and output including $8.2527\times10^{-61}$ and the cube root; the vector current with its sign cancellation; the axial current's non-Noether status with $C_{\imath}\xi$ and $\xi$; PCAC with both formulae; the Adler zero; Goldberger–Treiman; and the four-row status table with the vector-like-centre gap.

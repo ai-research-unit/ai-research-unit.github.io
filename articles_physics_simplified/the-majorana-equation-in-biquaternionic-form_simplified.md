@@ -81,6 +81,6 @@ In the algebra the Majorana equation places its mass in the right slot because o
 
 ## What This Simplification Omits
 
-- The introduction's category bullets, the frame-and-notation section in full, the rotor reading of the charge-conjugation map, the discussion of why the letters are not a grading, the legacy Pauli–gamma section, the summary, the notation table and the further reading.
+- The introduction's category bullets, the frame-and-notation section in full, the rotor reading of the charge-conjugation map, the discussion of why the letters are not a grading, the summary, the notation table and the further reading.
 
 Kept: the claim with the equation; the symbol list; the three-form table with all three rows; the three actions in the element form; both letter equations; the associativity line with the hundred-multiplier check; the two candidate left mass terms; the nullity table with all six numbers; the "does not say antilinear is unphysical" qualification; the $\mathcal{C}$ map, $\mathcal{C}^2=-1$, the involutions with four-real fixed spaces, the sixteen/ten/six count; the eight-versus-four box; the commuting obstruction; the phase argument; the two-eigenspaces remark; the vanishing vector current; the ansatz, the two-exponential solution, the sixteen-equation system with nullity and rank eight, the squared equation $4\pi^2\nu_m^2$ and the pair caveat; and the full ledger including the open questions.

@@ -15,7 +15,7 @@ The framework carries several conjugations, and they are easy to conflate becaus
 - **The distinction the whole article turns on.** The diagnosis of that failure is the *pairing*, not the antilinearity. A Majorana mass is also antilinear and is perfectly physical. What that equation does is use the **algebra's** real structure $\flat$ as though it were the mass of a field on the **module** — and the two are different real structures on different spaces.
 - **Gap, left visible.** The framework does not derive the values of either mass, and it does not decide which kind a given fermion carries; that is empirical input, as the neutrino companion states. What the framework supplies is the algebraic distinction and the reality structure each kind is built on. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
-The article is organised as follows. A section fixes what antilinear means in this algebra and tabulates the involutions. A section gives the argument that a mass is a pairing with a conjugate. A section distinguishes the two conjugates and the two masses. A section separates the two real structures, on the algebra and on the module, which is where the algebra-level equation goes wrong, and fixes the four levels at which the name "charge conjugation" is used. A section places charge conjugation in its group-theoretic setting, the $\mathrm{Spin}^c$ structure, and reads off which fields can carry the algebra's central $\mathrm{U}(1)$. A section exhibits the dispersion failure in full, for the algebra-level equation and for all four involutions. A section records what the antilinear structure is genuinely for. A closing section, *The Legacy Pauli Gamma Formulation*, is the dictionary: it is the only place in the article where the gammas appear, because they are a frame of the basis operator algebra and not a separate structure.
+The article is organised as follows. A section fixes what antilinear means in this algebra and tabulates the involutions. A section gives the argument that a mass is a pairing with a conjugate. A section distinguishes the two conjugates and the two masses. A section separates the two real structures, on the algebra and on the module, which is where the algebra-level equation goes wrong, and fixes the four levels at which the name "charge conjugation" is used. A section places charge conjugation in its group-theoretic setting, the $\mathrm{Spin}^c$ structure, and reads off which fields can carry the algebra's central $\mathrm{U}(1)$. A section exhibits the dispersion failure in full, for the algebra-level equation and for all four involutions. A section records what the antilinear structure is genuinely for.
 
 ## What Antilinear Means Here
 
@@ -407,111 +407,6 @@ so the $\flat$ pairing is the negative of the Euclidean inner product of $\mathb
 **The discrete symmetries.** Charge conjugation and time reversal are antilinear, and the CPT companion establishes that the antilinearity is forced — a *linear* time reversal is not a symmetry of the Dirac equation. The internal factors of the three operations are basis operators of the frame, and whether a factor anticommutes with the chirality basis operator decides which value it carries to: the factors of charge conjugation and of parity anticommute with it and exchange the two values, the factor of time reversal commutes with it and preserves them, and so does the factor of $CPT$. The commutation governs the value; the linearity governs the spacetime parity, since an antilinear map multiplies the induced determinant by $-1$ — the point recorded in *The Reflection and the Rotation in Biquaternionic Form*.
 
 In every one of these uses the coupling pairs the field with its conjugate, and in every one of them the pairing is a **constraint or a symmetry**, not the mass of the Dirac equation. That is the pattern the algebra-level equation violates, and stating it positively is the content of this article: an antilinear pairing is not thereby a mass, and a mass is not thereby antilinear.
-
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_{\imath}^2=-I_4$. The frame belongs to the coordinate, not to the array.
-
-The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra.
-
-Here $L_a$ and $R_b$ are the left and right multiplications, $L_a\tilde{Ξ}=a\tilde{Ξ}$ and $R_b\tilde{Ξ}=\tilde{Ξ} b$, and $c(M)$ is the coefficient matrix of $M$ in the basis of the sixteen products.
-
-$$
-\begin{aligned}
-\gamma_0 &= iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x}, &\gamma_1 &= iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\\[2pt]
-\gamma_2 &= iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y}, &\gamma_3 &= iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\\[2pt]
-\gamma_5 &= -iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}.
-\end{aligned}
-$$
-
-The same in the axis-free display:
-
-$$
-\begin{aligned}
-\gamma_0 &= iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x}, &\gamma_1 &= iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\\[2pt]
-\gamma_2 &= iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y}, &\gamma_3 &= iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\\[2pt]
-\gamma_5 &= -iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}.
-\end{aligned}
-$$
-
-A single product $L_{a}R_{b}$ is a pure tensor; the pure tensors form the seven-dimensional cone of rank at most one in $M_4(\mathbb{C})$, and a general element is a sum of at most four of them, and of no fewer than $\operatorname{rank}c(M)$, since the tensor rank of a matrix is at least its rank.
-
-Every generator is $i$ times a real basis operator, so $i^2 = -1$ fixes the signs: $(iL_{a}R_{b})^{2} = -L_{a^{2}}R_{b^{2}}$, and the square of an imaginary basis operator is minus the square of the real one. That one line gives both signs of the frame,
-
-$$
-\gamma_0^{2} = -L_{\mathrm{pau},e_t^{2}}R_{\mathrm{pau},\vec e_x^{2}} = -L_{\mathrm{pau},e_t}R_{\mathrm{pau},-e_t} = +I_4,
-\qquad
-\gamma_{\imath}^{2} = -L_{\mathrm{pau},\vec e_k^{2}}R_{\mathrm{pau},\vec e_y^{2}} = -L_{\mathrm{pau},-e_t}R_{\mathrm{pau},-e_t} = -I_4.
-$$
-
-In the axis-free display:
-
-$$
-\gamma_0^{2} = -L_{\mathrm{axf},e_t^{2}}R_{\mathrm{axf},\vec e_x^{2}} = -L_{\mathrm{axf},e_t}R_{\mathrm{axf},-e_t} = +I_4,
-\qquad
-\gamma_{\imath}^{2} = -L_{\mathrm{axf},\vec e_k^{2}}R_{\mathrm{axf},\vec e_y^{2}} = -L_{\mathrm{axf},-e_t}R_{\mathrm{axf},-e_t} = -I_4.
-$$
-
-$\gamma_5$ is one basis operator that shows the chirality, a pure right multiplier; the central grading is a different object. It is $\chi=i\tilde{Ζ}_{\mathrm{ad}}$, with $\tilde{Ζ}_{\mathrm{ad}}$ the central root of $-e_t$, so that $\chi^2=e_t$ and $e_\pm=\tfrac12(e_t\pm\xi)$ are the two central idempotents; on the Dirac module it is represented by $\gamma_5$.
-
-**The two conjugation basis operators in the frame.** The basis operators of the previous sections are two of these products, and reading them off settles the signs:
-
-$$
-\varsigma_{\mathrm{trp}}=L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x}=-i\gamma_0 ,
-\qquad
-\varsigma_{\mathrm{cjg}}=-L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y}=i\gamma_2 .
-$$
-
-The same identities in the axis-free display:
-
-$$
-\varsigma_{\mathrm{trp}}=L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x}=-i\gamma_0 ,
-\qquad
-\varsigma_{\mathrm{cjg}}=-L_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y}=i\gamma_2 .
-$$
-
-Their squares are then the frame signs at once: $(-i\gamma_0)^{2}=-\gamma_0^{2}=-I_4$, and $(i\gamma_2)^{2}=-\gamma_2^{2}=+I_4$. So the division-ring sign of the bilinear, $\varsigma_{\mathrm{trp}}^{2}=-I_4$, and the cancellation that makes $\mathcal{C}[\tilde{Ξ}]$ an involution, $\varsigma_{\mathrm{cjg}}^{2}=+I_4$, are one line of the frame: the timelike generator squares to $+I_4$ and the spatial one to $-I_4$, and each square is read with the extra minus of $i^2=-1$.
-
-The dictionary is complex-linear; over $\mathbb{R}$ the gammas span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$, while the real basis operators $L_aR_b$ span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
-
-**The identities used in the body.** In the $\gamma$ reading, with $\epsilon_{0123}=+1$ and every trace taken on the module $\mathcal{S}_{\mathrm{rep}}$, of complex dimension four,
-
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
-(\gamma_{\imath})^2=-I_4,\qquad
-\gamma_5^2=I_4,\qquad
-\{\gamma_{\imath},\gamma_5\}=0,\qquad
-\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3,
-\qquad \varepsilon=(1,-1,-1,-1),$$
-
-$$
-[\gamma_{\imath},\gamma_{\jmath}]=2\gamma_{\imath}\gamma_{\jmath}\quad(\imath\ne\jmath),\qquad
-[\gamma_a,S_{cd}]=\varepsilon_a\delta_{ac}\gamma_d-\varepsilon_a\delta_{ad}\gamma_c,\qquad
-S_{cd}=\tfrac14[\gamma_c,\gamma_d],
-$$
-
-$$
-\mathrm{tr}(\gamma_{\imath}\gamma_{\jmath})=4\varepsilon_{\imath}\delta_{\imath\jmath},\qquad
-\mathrm{tr}(\gamma_5\gamma_{\imath}\gamma_{\jmath}\gamma_\rho\gamma_\sigma)=-4i\,\epsilon_{\imath\jmath\rho\sigma},
-$$
-
-$$
-\mathrm{tr}(\gamma_{\imath}\gamma_{\jmath}\gamma_\rho\gamma_\sigma)
-=4\bigl(\varepsilon_{\imath}\delta_{\imath\jmath}\varepsilon_\rho\delta_{\rho\sigma}-\varepsilon_{\imath}\delta_{\imath\rho}\varepsilon_{\jmath}\delta_{\jmath\sigma}+\varepsilon_{\imath}\delta_{\imath\sigma}\varepsilon_{\jmath}\delta_{\jmath\rho}\bigr).
-$$
-
-The contraction sums are frame statements, because their signs are the signs of the basis operators' squares. The four are
-
-$$
-\sum_{\imath}\gamma_{\imath}\gamma_{\imath},\qquad
-\sum_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_{\imath},\qquad
-\sum_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_\beta\gamma_{\imath},\qquad
-\sum_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_\beta\gamma_\delta\gamma_{\imath} .
-$$
-
-With the weight on the summed index they are $4I_4$, $-2\gamma_\alpha$, $4\varepsilon_\alpha\delta_{\alpha\beta}I_4$ and $2\gamma_\alpha\gamma_\beta\gamma_\delta$. Without the weight only the first keeps a closed form, $\sum_{\imath}\gamma_{\imath}\gamma_{\imath}=-2I_4$; the other three are index-dependent and are computed, not transcribed.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
 
 ## The Three Charge Classes Are the Three Division Rings
 

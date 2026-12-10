@@ -53,6 +53,6 @@ A torsionful connection splits into Christoffel plus contorsion, metric compatib
 
 ## What This Simplification Omits
 
-- The legacy Pauli-gamma formulation; the full basis-operator derivations of the spin density; the notation table and further reading; the summary's restatement.
+- The full basis-operator derivations of the spin density; the notation table and further reading; the summary's restatement.
 
 Kept: the claim; the symbol list; the torsion and contorsion split; the metric-compatibility condition and the sixty-four-component count; the tetrad postulate, the exact-rational tetrad check and the Weitzenböck result; the spin density, its duality, its contraction with the $10^{-32}$ check and $\kappa=8\pi$; the teleparallel boundary; the table; every non-claim.

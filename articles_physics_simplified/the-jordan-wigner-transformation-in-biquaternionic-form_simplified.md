@@ -43,6 +43,6 @@ Jordan–Wigner is one algebra in two lists of generators, with the string being
 
 ## What This Simplification Omits
 
-- The introduction's advance list; the declared-axis and frame discussion; the legacy Pauli gamma formulation; the open questions; the notation table and further reading.
+- The introduction's advance list; the declared-axis and frame discussion; the open questions; the notation table and further reading.
 
 Kept: the claim; the symbol list; the one-site identities; the many-site map with anticommutators, number/parity, hopping and inverse; the parity reading of the string; the grading and cocycle; and the XY consequences with the two-site spectrum.

@@ -21,7 +21,7 @@ This article writes that problem in the notation of the biquaternion framework a
 
 The honest summary can be stated before the derivation, and it is simple. The non-relativistic Coulomb Hamiltonian is a **central scalar** element of $\mathbb{B}_{\Psi}$: its vector part vanishes. It therefore treats the spin as a spectator, and the biquaternion equation reduces componentwise to the ordinary scalar Schrödinger equation. The genuinely algebraic ingredients are the two-dimensional module $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ that carries the spin factor and the placement of the orbital and spin operators in complementary slots. What the framework does **not** supply is the space in which the bound states live and an algebraic account of the $n^2$ degeneracy; both gaps are stated where they arise and collected in a section of their own, rather than smoothed over.
 
-The title covers the non-relativistic case only. The relativistic case begins from the biquaternion Dirac equation with the Coulomb potential, where the Hamiltonian is no longer central, the spin is no longer a spectator, and the $l$-degeneracy is lifted; it is left to its own article and is described only qualitatively at the end.
+The title covers the non-relativistic case only. The relativistic case begins from the biquaternion Dirac equation with the Coulomb potential, where the Hamiltonian is no longer central, the spin is no longer a spectator, and the $l$-degeneracy is lifted; it is left to its own article; what this article gives is the qualitative comparison at the end together with the operator whose eigenvalue is the relativistic angular label.
 
 ## The Coulomb Hamiltonian in $\mathbb{B}_{\Psi}$
 
@@ -261,15 +261,57 @@ A fifth, smaller point is worth a line. The corpus's biquaternion special-functi
 
 ## The Relativistic Spectrum Is the Same Closed Form
 
-**The relativistic case is solved by the same three steps, with one substitution.** The radial reduction produces a two-component system whose angular part is labelled by the Dirac–Coulomb quantum number $\kappa=\pm(j+\tfrac12)$ rather than by $\ell$; the bound-state solution is again a Laguerre polynomial times a power; and the spectrum is the Sommerfeld–Dirac formula
+**The relativistic case is solved by the same three steps, with one substitution.** The radial reduction produces a two-component system whose angular part is labelled by the Dirac–Coulomb quantum number $\kappa_{\mathrm{dc}}=\pm(j+\tfrac12)$ rather than by $\ell$; the bound-state solution is again a Laguerre polynomial times a power; and the spectrum is the Sommerfeld–Dirac formula
 
 $$
-E_{n\kappa}=m\left[1+\frac{(Z\alpha)^{2}}{\bigl(n-|\kappa|+\sqrt{\kappa^{2}-(Z\alpha)^{2}}\bigr)^{2}}\right]^{-1/2},
+E_{n,\kappa_{\mathrm{dc}}}=m\left[1+\frac{(Z\alpha)^{2}}{\bigl(n-|\kappa_{\mathrm{dc}}|+\sqrt{\kappa_{\mathrm{dc}}^{2}-(Z\alpha)^{2}}\bigr)^{2}}\right]^{-1/2},
 $$
 
 which **reproduces the Balmer series at order $(Z\alpha)^{2}$ and adds the fine structure at order $(Z\alpha)^{4}$**.
 
-**The correction is a correction to the energy, not to the state.** The angular labels change — $\kappa$ replaces $\ell$ and the degeneracy is lifted — but the closed form is the same shape, and the non-relativistic article's separation survives it. **That is the point of stating the two together**: the relativistic case is not a new solution method, it is the same method with the angular quantum number replaced by the one the Dirac equation admits, and the difference it makes is precisely the fine structure the non-relativistic treatment cannot supply.
+**The correction is a correction to the energy, not to the state.** The angular labels change — $\kappa_{\mathrm{dc}}$ replaces $\ell$ and the degeneracy is lifted — but the closed form is the same shape, and the non-relativistic article's separation survives it. **That is the point of stating the two together**: the relativistic case is not a new solution method, it is the same method with the angular quantum number replaced by the one the Dirac equation admits, and the difference it makes is precisely the fine structure the non-relativistic treatment cannot supply.
+
+## The Operator Behind the Quantum Number
+
+**The import, and what removing it costs.** The previous section took $\kappa_{\mathrm{dc}}=\pm(j+\tfrac12)$ from the Dirac theory and used it to label the radial reduction. The corpus's standard for a derivation is stricter: a label is derived when it is the eigenvalue of an element of the algebra, recomputable from the definitions and fixed on that element rather than on a family. This section supplies the element, and the eigenvalue then falls out of the spin–orbit table that *Where the Relativistic Case Differs* prints.
+
+**The operator.** In the chiral realisation the four $\gamma$ operators are the frame operators $\mathbf g_\mu=iL_{e_\mu}R_{\vec e_{\nu(\mu)}}$ of *The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$*, with $\mathbf g_0^{2}=\mathbf 1$, $\mathbf g_k^{2}=-\mathbf 1$ and $\{\mathbf g_\mu,\mathbf g_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}$ for $\varepsilon=(1,-1,-1,-1)$. Write $\beta=\mathbf g_0$ for the timelike one, and let $\tilde S_{\Psi,k}$ be the spin operators and $L_{\mathrm{orb},k}$ the orbital ones. The **Dirac–Coulomb operator** is the element
+
+$$
+K_{\mathrm{dc}}=\beta\left(\frac{1}{2\pi}\mathbf 1+4\pi\sum_{k\in\{x,y,z\}}\tilde S_{\Psi,k}L_{\mathrm{orb},k}\right).
+$$
+
+The factor $4\pi$ is the conversion from the corpus's spin to the dimensionless $\boldsymbol\Sigma=4\pi\vec S_{\Psi}$, for which $\Sigma_z$ has eigenvalues $\pm1$ and $\boldsymbol\Sigma^{2}=3$. The bracket is then $\hbar_{\mathrm{eff}}\mathbf 1+\boldsymbol\Sigma\cdot\vec L$ with
+
+$$
+\hbar_{\mathrm{eff}}=\frac{1}{2\pi},
+$$
+
+the effective action constant of the series — the one that makes $[S_{\Psi,i},S_{\Psi,j}]=i\,\frac{1}{2\pi}\epsilon_{ijk}S_{\Psi,k}$ and fixes the spin magnitude $\frac{1}{4\pi}$. Nothing in the definition is new: $\beta$ is a frame operator, and $\vec S_{\Psi}\cdot\vec L$ is the spin–orbit operator the angular-momentum article already uses.
+
+**The eigenvalue is the quantum number.** The bracket is a rotation scalar, so it is diagonal on the coupled basis $|\,l,s_{\mathrm{tot}},s_{\mathrm{tot},z}\,\rangle$, and its eigenvalue is the spin–orbit display of *Where the Relativistic Case Differs* with $\frac{1}{2\pi}$ added:
+
+$$
+\frac{1}{2\pi}+4\pi\sum_{k\in\{x,y,z\}}\tilde S_{\Psi,k}L_{\mathrm{orb},k}=
+\begin{cases}
+\dfrac{1}{2\pi}+\dfrac{l}{2\pi}=\dfrac{l+1}{2\pi}, & s_{\mathrm{tot}}=l+\tfrac12,\\[10pt]
+\dfrac{1}{2\pi}-\dfrac{l+1}{2\pi}=-\dfrac{l}{2\pi}, & s_{\mathrm{tot}}=l-\tfrac12.
+\end{cases}
+$$
+
+Since $s_{\mathrm{tot}}+\tfrac12$ equals $l+1$ in the first case and $l$ in the second, the two entries are one number in two signs:
+
+$$
+\frac{\kappa_{\mathrm{dc}}}{2\pi},\qquad \kappa_{\mathrm{dc}}=\pm\bigl(s_{\mathrm{tot}}+\tfrac12\bigr).
+$$
+
+**The label is derived.** The quantum number of the previous section is the eigenvalue, in units of $1/2\pi$, of an element of the Dirac algebra assembled from operators the article already uses. The two rows of the spin–orbit table **are** the two signs of $\kappa_{\mathrm{dc}}$: the table was printed for the centrifugal barrier, and read through $K_{\mathrm{dc}}$ it is the spectrum of the angular label. This is the corpus's accounting pattern applied to one entry that was in the imported column, and it moves that entry to the derived column.
+
+**Why the label survives the dynamics.** An eigenvalue is a good quantum number only if the Hamiltonian preserves its eigenspaces. Three statements, and they are not of one kind. *The mass term.* $[K_{\mathrm{dc}},\beta m]=0$, because $\beta^{2}=\mathbf 1$ and $\beta$ commutes with every rotation scalar, $\vec S_{\Psi}\cdot\vec L$ included: this is one line from the product. *The potential.* $[K_{\mathrm{dc}},V(r)]=0$ for central $V$, because $K_{\mathrm{dc}}$ carries no $r$-dependence and is rotation-invariant: also one line. *The kinetic term.* $[K_{\mathrm{dc}},\tilde\alpha\cdot\tilde p]=0$ is the standard identity of the Dirac operator in spherical coordinates, which writes the angular part of $\tilde\alpha\cdot\tilde p$ as $K_{\mathrm{dc}}$ and leaves the derivative radial. It is a theorem about the Dirac operator and not a consequence of the product of $\mathbb{B}$ alone, and this article records it as such — the one step of the three that is **represented** rather than derived, in the sense of *The Dirac Equation: What the Algebra Supplies and What It Imports*. Its content is that on the eigenspaces of $K_{\mathrm{dc}}$ — the spinor spherical harmonics $\Omega_{\kappa_{\mathrm{dc}},m}$, one spherical harmonic per spin state — the angular derivatives are gone.
+
+**What the reduction then is.** On a $K_{\mathrm{dc}}$ eigenspace the Dirac pair becomes two first-order radial equations, with $\pm\kappa_{\mathrm{dc}}/r$ on the diagonal — one sign in each component, and the two signs are the two rows above — and the energy–mass combination off it. The solution is again a power times a Laguerre polynomial, and the bound-state energies are the Sommerfeld–Dirac formula of the previous section. The non-relativistic article's separation survives; what changes is the angular coefficient, which is now $\kappa_{\mathrm{dc}}$ and not $\ell$, and the difference it makes is the fine structure, now carried by an element rather than by an imported label.
+
+**What remains.** The eigenvalue, the two product-level commutations and the shape of the radial system are derived; the spherical-coordinate identity is represented; the closed-form solve is the standard one and is not repeated. The book's $2\times2$ basis with $u=e_{12}$ and the corpus's polar chart are not matched term by term here — the eigenvalue statement needs none of that matching, and the term-by-term identification belongs to the relativistic article. *The Hydrogen Atom in Biquaternionic Form: The Relativistic Case* therefore has its opening object: it begins from $K_{\mathrm{dc}}$ and the spherical harmonics, not from an imported $\kappa_{\mathrm{dc}}$.
 
 ## Where the Relativistic Case Differs
 
@@ -302,7 +344,7 @@ $$
 
 at the next order. The Darwin term, the relativistic kinetic correction and the gyromagnetic factor $g=2$ appear in the same expansion, as the framework's Dirac articles and the Foldy–Wouthuysen exercise develop.
 
-**The framework's algebraic content moves to the vector slots.** In the non-relativistic problem the spin is a spectator and the whole Hamiltonian sits in the scalar slot. Relativistically the spin is dynamical, its slot is occupied by part of the Hamiltonian, and the sector structure — the observable/generator split and the coupling $[\tilde S_{\Psi,\mathrm{tot},i},\tilde S_{\Psi,\mathrm{tot},j}]=i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,\mathrm{tot},k}$ — does work that it does not do here. Whether the framework adds anything to the standard Dirac–Coulomb solution beyond that rearrangement is a question for the relativistic article; this article makes no claim about it, and the title is restricted to the non-relativistic case for that reason.
+**The framework's algebraic content moves to the vector slots.** In the non-relativistic problem the spin is a spectator and the whole Hamiltonian sits in the scalar slot. Relativistically the spin is dynamical, its slot is occupied by part of the Hamiltonian, and the sector structure — the observable/generator split and the coupling $[\tilde S_{\Psi,\mathrm{tot},i},\tilde S_{\Psi,\mathrm{tot},j}]=i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,\mathrm{tot},k}$ — does work that it does not do here. Whether the framework adds anything to the standard Dirac–Coulomb solution beyond that rearrangement is a question for the relativistic article; what it does add at this level is the label, for $\kappa_{\mathrm{dc}}$ is an eigenvalue of $K_{\mathrm{dc}}$ (the preceding section) and the spin–orbit display above is its spectrum. Beyond that, the title is restricted to the non-relativistic case.
 
 ## Summary
 
@@ -322,7 +364,7 @@ $$
 
 the standard eigenstates $R_{nl}(r)Y_{l,l_z}(\theta,\theta_{\mathrm{azm}})\xi_{s_z}$, and the degeneracy $2n^2$, of which only the factor of two is algebraic, being the dimension of the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ together with $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$.
 
-The framework's contribution is therefore structural, not spectral. It identifies the kinetic term as a biquaternion-norm object, places the observable in $\mathbb{B}_{\Psi}$ and the generator in $\mathbb{B}_{\Phi}$ along $ie_t$, and separates orbital from spin degrees of freedom by slot. It does not supply the bound-state space, which is not a module over the finite-dimensional algebra; it does not supply a position–momentum pair in $\mathbb{B}_{\Psi}$; and it does not account for the $n^2$ degeneracy, whose $SO(4)$ origin remains an open question in the corpus. The spectrum and eigenstates are the standard ones, and no deviation is predicted. The relativistic case, where the spin couples and the degeneracy is lifted, is left to its own article.
+The framework's contribution is therefore structural, not spectral. It identifies the kinetic term as a biquaternion-norm object, places the observable in $\mathbb{B}_{\Psi}$ and the generator in $\mathbb{B}_{\Phi}$ along $ie_t$, and separates orbital from spin degrees of freedom by slot. It does not supply the bound-state space, which is not a module over the finite-dimensional algebra; it does not supply a position–momentum pair in $\mathbb{B}_{\Psi}$; and it does not account for the $n^2$ degeneracy, whose $SO(4)$ origin remains an open question in the corpus. The spectrum and eigenstates are the standard ones, and no deviation is predicted. The relativistic case, where the spin couples and the degeneracy is lifted, is left to its own article, whose opening object is now in place: $K_{\mathrm{dc}}$, the element whose eigenvalue is $\kappa_{\mathrm{dc}}$.
 
 ## Summary of Notation
 
@@ -342,6 +384,9 @@ The framework's contribution is therefore structural, not spectral. It identifie
 | $H=h_t\,e_t$, $h_t=-\frac{1}{8\pi^{2}m}\Delta_\Phi-\frac{\kappa}{r}$ | Coulomb Hamiltonian, central, in $\mathbb{B}_{\Psi}$ |
 | $-2\pi i\,H \in \mathbb{B}_{\Phi}$ | Time-translation generator, $H$ read through $i$ |
 | $\kappa=Ze^2/(4\pi)$ | Coulomb coupling |
+| $\varkappa$ | not used here; the notation conventions reserve it for the Lyapunov and stereographic exponents, so the Coulomb coupling keeps the plain $\kappa$ |
+| $K_{\mathrm{dc}}=\beta\bigl(\frac{1}{2\pi}\mathbf 1+4\pi\vec S_{\Psi}\cdot\vec L\bigr)$ | Dirac–Coulomb operator, an element of the operator algebra; $\beta=\mathbf g_0$ |
+| $\kappa_{\mathrm{dc}}=\pm(s_{\mathrm{tot}}+\tfrac12)$ | Dirac–Coulomb quantum number, the eigenvalue of $K_{\mathrm{dc}}$ in units of $1/2\pi$ |
 | $a_0=\frac{1}{(2\pi)^{2} m\,\kappa}$ | Bohr radius |
 | $L_{\mathrm{orb},k} e_t$, $L^2e_t$ | Orbital operators, scalar slot |
 | $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$ | Spin operators, vector slots |

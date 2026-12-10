@@ -57,6 +57,6 @@ The biquaternionic Dirac equation is a chiral pair on one element of the algebra
 
 ## What This Simplification Omits
 
-- The relativistic kinematics section, the relationship to the legacy Pauli gamma formulation, the open questions, the summary, the notation table and the further reading.
+- The relativistic kinematics section, the open questions, the summary, the notation table and the further reading.
 
 Kept: the claim; the symbol list; the chiral pair in full; the unit argument for $\nu_m$ with the Compton wavelength; the massless decoupling; the Klein–Gordon derivation with $4\pi^2\nu_m^2$; the value rule and its three rules; the list of objects the reading does not use; the non-idempotent definition of the letters with $L(a)$ and $R(b)$; the chirality-as-side remark and $-iR_{\vec e_z}$; the helicity derivation with the idempotent and the right ideal; the superposition qualification; the left-multiplication limit; the seven unnecessary objects; the full $\flat$ definition with its twist and sector signs; the not-the-mass statement; and the two-sided display with $(i\vec v)^2=+1$.

@@ -58,6 +58,6 @@ The biquaternion electron is a single algebra element whose pair of chirality pa
 
 ## What This Simplification Omits
 
-- The conventions restatement, the full derivation of the rest-energy phase, the legacy Pauli gamma section, the notation table, the further-reading list and the full sixteen-row accounting table.
+- The conventions restatement, the full derivation of the rest-energy phase, the notation table, the further-reading list and the full sixteen-row accounting table.
 
 Kept: the claim; the symbol list; the datum table with the sector placement and the two Dirac forms; the mass, charge, spin and $g=2$ statements with all their values; the Zitterbewegung numbers with the sector caution; and the derived/represented/outside accounting with the named gaps.

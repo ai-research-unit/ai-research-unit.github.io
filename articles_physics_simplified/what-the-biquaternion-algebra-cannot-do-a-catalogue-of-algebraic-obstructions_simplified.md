@@ -103,6 +103,6 @@ The biquaternion algebra exactly supplies a state space, two quadratic forms, a 
 
 - The individual proofs of O1–O23, each given in the original in the form statement–proof–consequence–remedy.
 - The physical readings in full (the no-go set for internal symmetry, the canonical-versus-positive trade-off, the one-mode reading, basis-freedom, and mass as a breaking rather than a product).
-- The certification section's discussion of which standard theorems are invoked where, the Legacy Pauli Gamma formulation, the Summary of Notation and the Further Reading.
+- The certification section's discussion of which standard theorems are invoked where, the gamma arrays, the Summary of Notation and the Further Reading.
 
 Retained: all twenty-three statements and remedies, the count and grouping, the inertia patterns $(1,3)$ and $(3,1)$, the four complex dimensions, $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, the two central idempotents $\{0,e_t\}$, $G_N\neq\mathrm{U}(2)$, the ceiling at $SU(2)$ without $SU(3)$, and the mass breaking $\tfrac12(i\vec e_x-\vec e_y)$.

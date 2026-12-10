@@ -239,7 +239,7 @@ The one metric is read at three levels in the series, and the rescaling is where
 
 ### Level 3
 
-**The legacy display.** The third level is the older display, the arrays in which the literature prints the same objects. It is a display and not a convention of this article: *Matrix Representations Conventions* fixes it, and *Operator and Calculus Conventions* states why it is legacy. The display enters the anomaly only as the standard transcription of the four-dimensional coefficients. A calculation in the display and a calculation with biquaternion elements must agree on the anomaly, because the anomaly is a physical coefficient; where they appear to disagree it is the transcription that is wrong.
+**The legacy display.** The third level is the older display, the arrays in which the literature prints the same objects. It is a display and not a convention of this article: *The AXF Matrices: Axis-Free, Integer Entries* exhibits it, and *Operator and Calculus Conventions* states why it is legacy. The display enters the anomaly only as the standard transcription of the four-dimensional coefficients. A calculation in the display and a calculation with biquaternion elements must agree on the anomaly, because the anomaly is a physical coefficient; where they appear to disagree it is the transcription that is wrong.
 
 ### What the Rescaling Is Not
 

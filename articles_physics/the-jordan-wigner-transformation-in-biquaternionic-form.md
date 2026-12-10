@@ -74,7 +74,7 @@ $$
 e_t e_t ,\qquad \vec e_x\vec e_x ,\qquad \vec e_y\vec e_y ,\qquad \vec e_z\vec e_z ,
 $$
 
-and that set is unchanged by any permutation of the three spatial units. In the frame built on the declared unit — the frame the closing section prints in the $\mathrm{pau}$ display, whose four vectors are the four columns of $C_\Pi$ — they are the four products whose two multipliers lie in $\{e_t,\vec u\}$,
+and that set is unchanged by any permutation of the three spatial units. In the frame built on the declared unit — the frame printed in the $\mathrm{pau}$ display in *Matrix Representations Conventions*, §*The Clifford Structure*, whose four vectors are the four columns of $C_\Pi$ — they are the four products whose two multipliers lie in $\{e_t,\vec u\}$,
 
 $$
 e_t e_t ,\qquad e_t\vec u ,\qquad \vec u e_t ,\qquad \vec u\vec u ,
@@ -84,9 +84,9 @@ the row naming the declared unit and the time unit and no other spatial unit at 
 
 **The site parity is diagonal in the frame built on the declared unit.** Right multiplication by $i\vec u$ carries each of the four elements of that frame into a multiple of itself, $+1$ on two of them and $-1$ on the other two, and it is not diagonal in the coefficient basis, where it carries a coefficient unit into a combination of the other units. This is the only role the axis plays below: the string multiplies one such parity per site, so it is diagonal in the frame built on the declared unit and not in the coefficient basis, and that is a property of the basis and not of the algebra.
 
-**A change of display keeps every invariant.** The two bases are carried into one another by the conjugation $C_\Pi$ (*Matrix Representations Conventions*, §*The Switch Between the Two Frames*), and a conjugation by $C_\Pi$ changes no product, no commutator, no trace and no determinant. Every identity below is therefore a statement about elements, and it holds in both displays; the closing section prints one of them beside the other.
+**A change of display keeps every invariant.** The two bases are carried into one another by the conjugation $C_\Pi$ (*Matrix Representations Conventions*, §*The Switch Between the Two Frames*), and a conjugation by $C_\Pi$ changes no product, no commutator, no trace and no determinant. Every identity below is therefore a statement about elements, and it holds in both displays; the two displays of one of them are printed side by side in *Matrix Representations Conventions*, §*The Clifford Structure*.
 
-**Chirality is the subscript, and it takes two values.** An element is written $\tilde Q_L$ or $\tilde Q_R$: $\tilde Q_L$ is the element of value the minus one and $\tilde Q_R$ the element of value the plus one, and that is the whole definition. The two values are exactly two, and only the zero element carries both. The subscript is a function of the element and of the declared axis; a product takes the letter of its right factor, and left multiplication keeps the letter (*Special Element Conventions*, §*The Chirality Convention*). In this article the two values name the parts of the field of the closing section, $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$, and no other object of the article carries them.
+**Chirality is the subscript, and it takes two values.** An element is written $\tilde Q_L$ or $\tilde Q_R$: $\tilde Q_L$ is the element of value the minus one and $\tilde Q_R$ the element of value the plus one, and that is the whole definition. The two values are exactly two, and only the zero element carries both. The subscript is a function of the element and of the declared axis; a product takes the letter of its right factor, and left multiplication keeps the letter (*Special Element Conventions*, §*The Chirality Convention*). In this article the two values name the parts of the field, $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$, and no other object of the article carries them.
 
 ## The Many-Site Map
 
@@ -249,107 +249,7 @@ The biquaternion reading is the same as before: the increments of the cochain ar
 
 - Companion article *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, for the one-mode ladder identified here with the one-site spin, and the parity $i\vec e_z$.
 - Companion article *The Spinor Module in Biquaternionic Form and Its Lorentz Action*, for the two displays of one element and the conjugation $C_\Pi$ that carries one into the other.
-- Companion article *Biquaternion Physical Interpretation of Operator Chirality*, for the definition of chirality as the side on which an operator multiplies; the closing section prints its basis operator.
-
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, and the frame is named on the coordinate.
-
-The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra. They are basis operators of the same two-sided operator algebra that the one-site identification used, and the chirality basis operator is the right multiplication by $\vec e_z$ that separated the two carriers there.
-
-Here $L_a$ and $R_b$ are the left and right multiplications, $L_a\tilde{Ξ}=a\tilde{Ξ}$ and $R_b\tilde{Ξ}=\tilde{Ξ} b$, and $c(M)$ is the coefficient matrix of $M$ in the basis of the sixteen products.
-
-The four frame basis operators are the four coordinates, with the factor $i$ belonging to the basis operator:
-
-$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\qquad
-\gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\qquad
-\gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\qquad
-\gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}.
-$$
-
-The same in the axis-free display:
-
-$$
-\gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\qquad
-\gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\qquad
-\gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\qquad
-\gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}.
-$$
-
-The fifth gamma is not a fifth frame vector but their product, and $i^2=-1$ fixes its sign and its basis operator. Multiplying basis operators, $L_aR_b\,L_cR_d=L_{ac}R_{db}$, with $\vec e_x\vec e_x=\vec e_y\vec e_y=-e_t$ and $\vec e_x\vec e_y=-\vec e_y\vec e_x=\vec e_z$,
-
-$$
-\gamma_0\gamma_1\gamma_2\gamma_3=-L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z},
-\qquad
-\gamma_5:=i\gamma_0\gamma_1\gamma_2\gamma_3=i\bigl(-L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}\bigr)=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}=-iR_{\mathrm{pau},\vec e_z}.
-$$
-
-In the axis-free display:
-
-$$
-\gamma_0\gamma_1\gamma_2\gamma_3=-L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z},
-\qquad
-\gamma_5:=i\gamma_0\gamma_1\gamma_2\gamma_3=i\bigl(-L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}\bigr)=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}=-iR_{\mathrm{axf},\vec e_z}.
-$$
-
-The four gammas carry $i^4=1$, so the single $i$ of the definition survives, and no second factor of $i$ is left over: the basis operator that results is $-iR_{\mathrm{pau},\vec e_z}$, in which the left multiplier is the identity and the basis operator has collapsed to a right multiplication.
-
-That right multiplication is the one the one-site section met, up to the factor $i$: the Peirce sign of the two carriers is $P=R_{\mathrm{pau},i\vec e_z}=iR_{\mathrm{pau},\vec e_z}$, so
-
-$$
-\gamma_5=-iR_{\mathrm{pau},\vec e_z}=-P ,
-\qquad
-P^2=I_4 ,
-$$
-
-The same identities in the axis-free display:
-
-$$
-\gamma_5=-iR_{\mathrm{axf},\vec e_z}=-P ,
-\qquad
-P^2=I_4 ,
-$$
-
-and the two differ only by the overall sign that the frame fixes. The Peirce sign is a copy index inside $\mathbb{B}$; the chirality is not. The basis operator is $-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier, and its side is the right slot; its central form is the sign $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ of the complexified algebra.
-
-The frame is Clifford, with $\varepsilon=(1,-1,-1,-1)$ and $I_4=L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ the identity basis operator:
-
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4 ,
-\qquad
-\gamma_5^2=I_4 ,
-\qquad
-\{\gamma_{\imath},\gamma_5\}=0 ,
-\qquad \varepsilon=(1,-1,-1,-1),$$
-
-all three checked operator by operator.
-
-A single product is a pure tensor; the products form the seven-dimensional cone $\operatorname{rank}c(M)\le1$, and a general element is a sum of at most four, with $\ell(M)=\operatorname{rank}c(M)$.
-
-$\gamma_5$ is the reference-frame basis operator of the chirality $\Gamma$. The central grading is a different object and carries its own factors: $\tilde{Ζ}_{\mathrm{ad}}$ is the central root of the double with $\tilde{Ζ}_{\mathrm{ad}}^2=-e_t$, so $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ has
-
-$$
-\xi^2=i^2\tilde{Ζ}_{\mathrm{ad}}^2=(-1)(-e_t)=e_t ,
-$$
-
-and $\xi$ is the difference of the two central idempotents of the complexified algebra, $(e_t+\xi)/2-(e_t-\xi)/2=\xi$. The basis operator represents $\xi$ on the Dirac module; it is not its definition. The chirality pairs the two halves of that module, and the field article writes the pair as two equations, one for each chirality:
-
-$$
-\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L} ,
-$$
-
-$$
-(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} .
-$$
-
-Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
-
-The two act from the left; what separates them is the conjugation $\natural$, not a change of side. The mass is the one term of the pair that mixes the two chiralities.
-
-The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
+- Companion article *Biquaternion Physical Interpretation of Operator Chirality*, for the definition of chirality as the side on which an operator multiplies; its basis operator is printed in *Matrix Representations Conventions*, §*The Clifford Structure*.
 
 ## Summary
 

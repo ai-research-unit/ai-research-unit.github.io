@@ -49,6 +49,6 @@ The non-relativistic hydrogen atom in biquaternionic form is the standard Coulom
 
 ## What This Simplification Omits
 
-- The correspondence table in full; the detailed spinor-field extension remarks; the comparison with the relativistic case including the Sommerfeld/Dirac spectrum and fine structure; the open questions; the notation table and further reading.
+- The correspondence table in full; the detailed spinor-field extension remarks; the comparison with the relativistic case including the Sommerfeld/Dirac spectrum and fine structure; the Dirac–Coulomb operator $K_{\mathrm{dc}}$ and the derivation of $\kappa_{\mathrm{dc}}$ as its eigenvalue; the open questions; the notation table and further reading.
 
 Kept: the claim; the symbol list; the kinetic sign with its consequence; the centrality and the inserted potential; the commutation and idempotent spin states; the separation, the spectrum and hydrogen's two numerical values, the degeneracy and the radial functions; and the four gaps.

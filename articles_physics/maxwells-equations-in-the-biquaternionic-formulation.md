@@ -11,7 +11,7 @@ This article develops the biquaternionic formulation of Maxwell's equations in a
 
 Throughout this article, the symbol $c$ denotes the **speed of light in the medium**: $c = 1/\sqrt{\epsilon\mu}$. In vacuum, $c$ reduces to the constant vacuum speed of light $c_0 = 1$. The permittivity and the permeability are ratios to their Planck units, so $\epsilon$ and $\mu$ are pure numbers and $c=1/\sqrt{\epsilon\mu}$ is a number. The symbol $v$ (and $\vec v$) is reserved for particle and frame velocities; the fluid velocity is $\vec v_f$ and the boost velocity is $\vec v_b$. This convention keeps the notation consistent with relativistic mechanics, where $c$ is the speed of light and $v$ is a velocity.
 
-The algebra, its units and its central imaginary are those of *Algebra and Element Conventions*, §*The Base and Its Units*: the scalar $i$ is central, and a product of two factors of $i$ is a sign, so every display below is reduced with $i^2 = -1$ rather than left with a doubled $i$. The body is written in elements and in the products of the algebra; the one exception is the reported matrix display of *A fourth route* below, which is the object of that subsection and of nothing else. The gamma names appear only in *The Legacy Pauli Gamma Formulation*, where they name frame basis operators and where the same rule fixes their signs.
+The algebra, its units and its central imaginary are those of *Algebra and Element Conventions*, §*The Base and Its Units*: the scalar $i$ is central, and a product of two factors of $i$ is a sign, so every display below is reduced with $i^2 = -1$ rather than left with a doubled $i$. The body is written in elements and in the products of the algebra; the one exception is the reported matrix display of *A fourth route* below, which is the object of that subsection and of nothing else. The gamma names appear only as a comparison, in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*, where they name frame basis operators and where the same rule fixes their signs.
 
 ## Maxwell's Equations in a Material Medium
 
@@ -690,7 +690,7 @@ $$
 \tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u = \exp\!\left(\frac{\tilde{Ξ}}{2}\,i\vec u\right),
 $$
 
-with the rapidity $\theta_{\mathrm{rpd}}$ related to the velocity by $\tanh\theta_{\mathrm{rpd}} = v_b$, and $\vec u = \vec v_b/v_b$ the unit vector in the direction of the boost. The Lorentz factor — a number, not a frame basis operator, and unrelated to the $\gamma$ names of *The Legacy Pauli Gamma Formulation* below — is
+with the rapidity $\theta_{\mathrm{rpd}}$ related to the velocity by $\tanh\theta_{\mathrm{rpd}} = v_b$, and $\vec u = \vec v_b/v_b$ the unit vector in the direction of the boost. The Lorentz factor — a number, not a frame basis operator, and unrelated to the $\gamma$ names of the Dirac display below — is
 
 $$
 \gamma = \frac{1}{\sqrt{1 - v_b^{2}}} = \cosh\theta_{\mathrm{rpd}} .
@@ -792,7 +792,7 @@ D_3=\vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial
 2\pi\nu_{\Phi}=\frac{\omega}{c}=\omega\sqrt{\epsilon\mu},
 $$
 
-whose scalar part is the constraint $\mathrm{div}\,\vec F=0$. The field-strength biquaternion is therefore left regular for the **shifted** three-dimensional Cauchy–Riemann operator $D_3-\nu_{\Phi}$ of *Quaternion Regular Functions*: four-dimensional regularity becomes Helmholtz–Dirac regularity in three dimensions, with the shift supplied by the frequency. The companion combination $\vec G=i\vec E+c\vec B$ satisfies the *same* equation, $(D_3-2\pi\nu_{\Phi})\vec G=0$, because a solution of $\tilde\nabla_\Phi\tilde F=0$ has $\mathrm{rot}\,\vec E=2\pi\nu_{\Phi}\vec E$ and $\mathrm{rot}\,\vec H=2\pi\nu_{\Phi}\vec H$ separately, and the plus in $\vec G$ leaves both eigenvalues at $+\nu_{\Phi}$. The shift $+\nu_{\Phi}$ is carried by the other handedness: solutions of $(D_3+2\pi\nu_{\Phi})\tilde F=0$ have $\mathrm{rot}\,\vec F=-2\pi\nu_{\Phi}\vec F$, the Beltrami field of opposite chirality, and $+\nu_{\Phi}$ is also the shift that the equation takes if the temporal factor is $e^{+i\theta_{\mathrm{pwt}}}$ instead of $e^{-i\theta_{\mathrm{pwt}}}$. The two halves of the field therefore decouple into two first-order equations whose shifts coincide at $\nu_{\Phi}$ in vacuum and separate in a chiral medium, where they become the two wavenumbers $\nu_{\Phi}/(1\mp \nu_{\Phi}\beta)$ of *Maxwell's Equations in Chiral Media* — the diagonalization again, read from the four-dimensional side.
+whose scalar part is the constraint $\mathrm{div}\,\vec F=0$. The field-strength biquaternion is therefore left regular for the **shifted** three-dimensional Cauchy–Riemann operator $D_3-\nu_{\Phi}$ of *Quaternion Regular Functions*: four-dimensional regularity becomes Helmholtz–Dirac regularity in three dimensions, with the shift supplied by the frequency. The companion combination $\vec G=i\vec E+c\vec B$ satisfies the *same* equation, $(D_3-2\pi\nu_{\Phi})\vec G=0$, because a solution of $\tilde\nabla_\Phi\tilde F=0$ has $\mathrm{rot}\,\vec E=2\pi\nu_{\Phi}\vec E$ and $\mathrm{rot}\,\vec H=2\pi\nu_{\Phi}\vec H$ separately, and the plus in $\vec G$ leaves both eigenvalues at $+\nu_{\Phi}$. The shift $+\nu_{\Phi}$ is carried by the other handedness: solutions of $(D_3+2\pi\nu_{\Phi})\tilde F=0$ have $\mathrm{rot}\,\vec F=-2\pi\nu_{\Phi}\vec F$, the Beltrami field of opposite chirality, and $+\nu_{\Phi}$ is also the shift that the equation takes if the temporal factor is $e^{+i\theta_{\mathrm{pwt}}}$ instead of $e^{-i\theta_{\mathrm{pwt}}}$. The two halves of the field therefore decouple into two first-order equations whose shifts coincide at $\nu_{\Phi}$ in vacuum and separate in a chiral medium, where they become the two wavenumbers $\nu_{\Phi}/(1\mp \nu_{\Phi}\beta)$ of *Maxwell's Equations in Chiral Media* — the diagonalization again, read from the four-dimensional side. The two handednesses are the two null planes of the spin-half construction read in *Particle Spins in the Biquaternion Algebra*: the two circular polarizations of a transverse wave are the two planes $\tfrac12(e_t\pm i\vec u)$ about the direction of propagation $\vec u$, and the vanishing of the norm on a plane is the statement that the field has no rest frame. A massless field's polarization states are null planes; a massive field's are not.
 
 ## The Internal Freedom of the Vacuum Field
 
@@ -829,73 +829,6 @@ with complex coefficients that are not restricted to either subspace. Restrictin
 The biquaternionic formulation extends naturally to this setting. The gradient $\tilde\nabla_\Phi$ becomes an operator on the complexified coordinates, and the factorization $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \Box_\Phi\,e_t$ continues to hold, with $\Box_\Phi$ now the complexified d'Alembertian. The single equation $\tilde\nabla_\Phi \tilde{F} = -Z\,\tilde{J}_{\Phi}$ remains valid, but the fields and sources are now fully complex. The integrability condition $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}Z\,\tilde{J}_{\Phi}) = 0$ remains the conservation law for the complexified source.
 
 This is the natural generalization of the $i r'_t$ structure. The electromagnetic field is the material slice of a complex field, just as the material sector $\mathbb{B}_{\Phi}$ is a real slice of the complexified biquaternion algebra. The structure of Maxwell's equations is preserved, but the arena is larger.
-
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, and the frame is named on the coordinate.
-
-The body writes its operators as basis operators $L_aR_b$, a left multiplication followed by a right one: $L_a$ multiplies on the left by $a$ and $R_b$ on the right by $b$. The gamma names are the names of the frame basis operators. Two basis operators multiply by multiplying the left factors and the right factors, the right factors in reverse order,
-
-$$
-L_aR_b\,L_cR_d=L_{ac}R_{db},
-$$
-
-because $R_bR_d=R_{db}$. The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra:
-
-$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad \gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad \gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad \gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad \gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}.
-$$
-
-The same in the axis-free display:
-
-$$
-\gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\quad \gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\quad \gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\quad \gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\quad \gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}.
-$$
-
-A single product is a pure tensor; the products form the seven-dimensional cone of rank at most one, and a general element is a sum of at most four.
-
-Every generator carries exactly one factor of $i$, so $(iL_aR_b)^2=-L_{a^2}R_{b^2}$ and all the signs are fixed by $i^2=-1$ together with $\vec e_{\imath}^2=-e_t$:
-
-$$
-\gamma_0^2=+I_4,\qquad \gamma_1^2=\gamma_2^2=\gamma_3^2=-I_4,\qquad \gamma_5^2=+I_4,
-$$
-
-with $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$, $\varepsilon=(1,-1,-1,-1)$, and $\{\gamma_5,\gamma_{\imath}\}=0$. The four frame basis operators multiply to $-i\gamma_5$, that is, $\gamma_5$ is $i$ times their product,
-
-$$
-\gamma_0\gamma_1\gamma_2\gamma_3=-i\gamma_5,
-\qquad
-\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3 .
-$$
-
-The single $i$ in a generator is also what makes a doubled $i$ collapse: multiplying a generator by $i$ returns a plain basis operator,
-
-$$
-i\gamma_{\imath}=-L_{\mathrm{pau},e_{\imath}}R_{\mathrm{pau},\vec e_{\mathrm{spt}(\imath)}},
-$$
-
-In the axis-free display:
-
-$$
-i\gamma_{\imath}=-L_{\mathrm{axf},e_{\imath}}R_{\mathrm{axf},\vec e_{\mathrm{spt}(\imath)}},
-$$
-
-with $\vec e_{\mathrm{spt}(t)}=\vec e_x$ and $\vec e_{\mathrm{spt}(k)}=\vec e_y$, together with $i\gamma_5=+L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$, the sign there being the opposite one because $\gamma_5$ was defined with the opposite sign of $i$. Every product of two imaginary units is therefore a sign, and no display in this article carries a doubled $i$.
-
-In these names the field operator of *The Field Bivector and the Field Operator* above is $\tfrac12(R_{\tilde F}+L_{\tilde F^{\sim}})$; since the reverse of a bivector is minus itself, $\tilde F^{\sim}=-\tilde F$, and the operator is half the commutator with the field strength,
-
-$$
-F(\;)=\tfrac12\bigl(R_{\tilde F}-L_{\tilde F}\bigr).
-$$
-
-$\gamma_5$ is the reference-frame basis operator of the chirality operator. The central grading $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ — the difference of the two central idempotents of the complexified algebra, so $\chi^2=e_t$ — is a different object, represented by $\gamma_5$ on the Dirac module.
-
-**The two-sided structure, and the two Dirac equations.** The basis operators come in two families, $L$ and $R$, and that is what separates the corpus's two Dirac equations of *Biquaternion Representation of Spin One-Half and the Relativistic One-Electron Atom*. The one-sided equation acts with the left family alone, $L_{\tilde\nabla_\Phi}\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$ and $L_{(\tilde\nabla_\Phi)^{\natural}}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$, and it splits the field into its two chirality halves. The two-sided equation carries the mass through the right family, $iL_{\mathrm{pau},e_t}\partial/\partial r'_t\,F+\sum_{\imath\in\{x,y,z\}} L_{\mathrm{pau},\vec e_k}a\partial/\partial R_{\imath}\,F-mi\,R_{\mathrm{pau},\vec e_z}\overline{F}=0$; its chirality sits in that right multiplication, and its mass term is **antilinear**, the complex conjugation $\overline{F}$ being what the right basis operator acts on. The two share the frame and not the operator. The field operator of *The Field Bivector and the Field Operator* above is the third object of the same kind, $\tfrac12(R_{\tilde F}-L_{\tilde F})$, one basis operator from each family, antisymmetrised. In this article the field equation is written with the element; the operators of *The Field Bivector and the Field Operator* above are written as actions on an argument, and the gamma names are attached to the frame basis operators here and nowhere else. Here $\frac{1}{2\pi\nu_m}$ is the mass length.
-
-The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
-
 
 ## Checks
 

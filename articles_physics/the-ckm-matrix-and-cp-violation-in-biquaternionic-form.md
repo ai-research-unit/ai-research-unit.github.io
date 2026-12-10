@@ -15,7 +15,7 @@ The framework's contribution is therefore the placement of the mixing on the gen
 - **Standard, transcribed.** The parameter count of $\mathrm{U}(N_g)$ — $\tfrac12N_g(N_g-1)$ angles and $\tfrac12(N_g-1)(N_g-2)$ phases, and the requirement $N_g\ge3$ for a CP-violating phase — together with the quark-mass diagonalisation that produces $V$, the Wolfenstein parametrisation, the unitarity triangle, the measured parameters, the Jarlskog invariant and its value, and the standard CP-violating observables. The article recomputes the unitarity and the invariant.
 - **Gap, left visible.** The framework does not produce the CKM angles, the CP phase, or the mass matrices that generate them. It has no flavour dynamics and no principle selecting the mixing pattern; the values are empirical.
 
-The article is organised as follows. The next section defines the CKM matrix and places it on the flavour factor. Three sections then give the parameter count, explain why the phase cannot be central, and derive the mixing from the mass matrices. The Jarlskog invariant follows, with the condition for CP violation, then the Wolfenstein parametrisation and the measured values, then the area of the six unitarity triangles. Three short sections carry the structure to the leptons, to the running, and to baryogenesis. A table separates what is supplied, transcribed, and missing, and open questions close the physics. A closing section gives the older literature's names for the five generators; those names appear nowhere else.
+The article is organised as follows. The next section defines the CKM matrix and places it on the flavour factor. Three sections then give the parameter count, explain why the phase cannot be central, and derive the mixing from the mass matrices. The Jarlskog invariant follows, with the condition for CP violation, then the Wolfenstein parametrisation and the measured values, then the area of the six unitarity triangles. Three short sections carry the structure to the leptons, to the running, and to baryogenesis. A table separates what is supplied, transcribed, and missing, and open questions close the physics. The five generators keep the older literature's names only in *The AXF Matrices: Axis-Free, Integer Entries*, §*Migrating from the Pauli Framework*.
 
 The framework results used here are those of the companion articles:
 
@@ -254,99 +254,6 @@ the same expression with the leptonic angles and phase. The framework's structur
 
 4. **The strong CP problem.** The CKM phase is not the only CP-odd parameter; the $\theta$ parameter is another, and its smallness is the strong CP problem. The $\theta$ parameter belongs to the corpus's general connection apparatus; the fermion-sector statement is that the two phases are independent inputs in the framework.
 
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_{\imath}^2=-I_4$. The frame belongs to the coordinate, not to the array.
-
-The body of the article is written in elements: a generator is the action $X\mapsto ie_{\imath} X\vec e_{\mathrm{spt}(\imath)}$, the field carries the label $L$ or $R$, and the mixing is the number $V_{ab}$. The older literature writes the same five generators as arrays, and they are collected here — with the basis operators that display them — so that a reader who comes from the matrix literature can translate; they enter nowhere else in the article. The letter $\gamma$ of the unitarity triangle, in the section on the Wolfenstein parametrisation, is the triangle's angle and has nothing to do with $\gamma_{\imath}$.
-
-**The frame and the signs.** The names below are the $\mathbb{B}_{\Phi}$ frame, $\varepsilon=(1,-1,-1,-1)$, with the index low and $\epsilon_{0123}=+1$. The generator basis operator of the coordinate $x_{\imath}$ is $\gamma_{\imath}$, and $\gamma_5$ is the chirality basis operator:
-
-$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad \gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad \gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad \gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad \gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z} .
-$$
-
-The same in the axis-free display:
-
-$$
-\gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\quad \gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\quad \gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\quad \gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\quad \gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z} .
-$$
-
-The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra. The generator of the charged current of this article is $\gamma_{\imath}$ in these names, and the label $L$ of the body is what the older notation writes with the projector $P_L$; that projector is a named object of the older notation, and it needs no formula here.
-
-**The squares.** Every square is a basis operator square, with $L_aR_bL_cR_d=L_{ac}R_{db}$, and the only sources of a sign are $i^2=-1$ and the squares of the imaginary units, $\vec e_{\imath}^2=-e_t$ and $e_t^2=e_t$:
-
-$$
-\gamma_5^2=(-i)^2L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}=(-1)L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z^2}=(-1)(-I_4)=I_4,
-$$
-
-The same identities in the axis-free display:
-
-$$
-\gamma_5^2=(-i)^2L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}=(-1)L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z^2}=(-1)(-I_4)=I_4,
-$$
-
-$$
-\gamma_0^2=i^2L_{\mathrm{pau},e_t^2}R_{\mathrm{pau},\vec e_x^2}=(-1)L_{\mathrm{pau},e_t}R_{\mathrm{pau},-e_t}=(-1)(-I_4)=I_4,\qquad
-\gamma_{\imath}^2=i^2L_{\mathrm{pau},\vec e_k^2}R_{\mathrm{pau},\vec e_y^2}=(-1)(+I_4)=-I_4 ,
-$$
-
-Read in the axis-free display:
-
-$$
-\gamma_0^2=i^2L_{\mathrm{axf},e_t^2}R_{\mathrm{axf},\vec e_x^2}=(-1)L_{\mathrm{axf},e_t}R_{\mathrm{axf},-e_t}=(-1)(-I_4)=I_4,\qquad
-\gamma_{\imath}^2=i^2L_{\mathrm{axf},\vec e_k^2}R_{\mathrm{axf},\vec e_y^2}=(-1)(+I_4)=-I_4 ,
-$$
-
-so a square spends $i^2=-1$ once, and it spends one quaternion square for $\gamma_0$ against two for $\gamma_{\imath}$: two minus signs give $(\gamma_0)^2=+I_4$, three give $(\gamma_{\imath})^2=-I_4$.
-
-**The fifth generator and the central sign.** $\gamma_5$ is the older notation's name for the fifth generator; the basis operator is one right multiplication, $-iR_{\vec e_z}$, a pure right multiplier, and the older notation calls it $\gamma_5$. The label $L$ of the body is its minus part. The abstract central sign of the complexified algebra, $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ of *Special Element Conventions*, §*The Root Convention*, is a different object; its representative on the array is $\gamma_5$.
-
-**The identities.** In the frame declared above, with $\epsilon_{0123}=+1$,
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
-\gamma_5^2=I_4,\qquad
-\{\gamma_{\imath},\gamma_5\}=0 ,
-\qquad \varepsilon=(1,-1,-1,-1),$$
-
-$$
-[\gamma_{\imath},\gamma_{\jmath}]=2\gamma_{\imath}\gamma_{\jmath}\quad(\imath\ne\jmath),\qquad
-[\gamma_a,S_{cd}]=\varepsilon_a\delta_{ac}\gamma_d-\varepsilon_a\delta_{ad}\gamma_c,\qquad
-S_{cd}=\tfrac14[\gamma_c,\gamma_d] .
-$$
-
-$$
-\mathrm{tr}(\gamma_{\imath}\gamma_{\jmath})=4\varepsilon_{\imath}\delta_{\imath\jmath},\qquad
-\mathrm{tr}(\gamma_5\gamma_{\imath}\gamma_{\jmath}\gamma_\rho\gamma_\sigma)=-4i\,\epsilon_{\imath\jmath\rho\sigma},
-$$
-
-$$
-\mathrm{tr}(\gamma_{\imath}\gamma_{\jmath}\gamma_\rho\gamma_\sigma)
-=4\bigl(\varepsilon_{\imath}\delta_{\imath\jmath}\varepsilon_\rho\delta_{\rho\sigma}-\varepsilon_{\imath}\delta_{\imath\rho}\varepsilon_{\jmath}\delta_{\jmath\sigma}+\varepsilon_{\imath}\delta_{\imath\sigma}\varepsilon_{\jmath}\delta_{\jmath\rho}\bigr).
-$$
-
-**The four contraction sums.** With the index $\mu$ summed over the frame and the weight $\varepsilon_{\imath}$ carried on the sum, they are, for $A$ a product of $n$ distinct generators,
-
-$$
-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_{\imath}=4I_4,\qquad
-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_{\imath}=-2\gamma_\alpha,\qquad
-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_\beta\gamma_{\imath}=4\varepsilon_\alpha\delta_{\alpha\beta}I_4,
-\qquad
-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} A\gamma_{\imath}=-(-1)^{n+1}(4-2n)A .
-$$
-
-The weight sits in the sum and nowhere else. With no weight the same sums read $\sum_{\imath}\gamma_{\imath}\gamma_{\imath}=-2I_4$, $\sum_{\imath}\gamma_{\imath}\gamma_0\gamma_{\imath}=+4\gamma_0$, and the spatial sums vanish, $\sum_{\imath}\gamma_{\imath}\gamma_{\imath}\gamma_{\imath}=0$.
-
-**Closure.** The sixteen products — $I_4$, the four $\gamma_{\imath}$, the six $\gamma_{\imath}\gamma_{\jmath}$ with ${\imath}<\jmath$, the four $\gamma_5\gamma_{\imath}$ and $\gamma_5$ — are a basis of $M_4(\mathbb{C})=\mathrm{Cl}_{1,3}(\mathbb{C})$, so no product of gammas leaves the algebra and the dictionary closes. The real algebras are smaller. The sixteen basis operators $L_aR_b$, whose product is again a basis operator, span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$ over $\mathbb{R}$; the products of the gammas alone span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$. Both are sixteen-dimensional, and both complexify to $M_4(\mathbb{C})$. The chirality basis operator is not among the products with real coefficients:
-
-$$
-\gamma_5=i\,\gamma_0\gamma_1\gamma_2\gamma_3 ,
-$$
-
-so it enters with the central $i$, and the real algebra generated by the four $\gamma_{\imath}$ does not contain it. The chirality grading is the one place where the dictionary needs more than the four gammas.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
-
 ## Summary
 
 The CKM matrix is a $*$-unitary operator on the framework's generation factor, multiplying the label and leaving the algebra factor untouched, and arising from the mismatch of the up- and down-type mass operators, $V=X_u^\dagger X_d$, both of which act on the labels while the algebra factor is common. The framework's sector is flavour-universal, which is the algebraic form of the GIM mechanism: the charged-current term is the generator $X\mapsto ie_{\imath} X\vec e_{\mathrm{spt}(\imath)}$ read with the label $L$ and multiplied by the number $V_{ab}$, and the neutral currents are the unit on the labels and are flavour-diagonal. The parameter count is that of $\mathrm{U}(N_g)$: $(N_g-1)^2$ parameters, comprising $\tfrac12N_g(N_g-1)$ angles and $\tfrac12(N_g-1)(N_g-2)$ phases, so that a CP-violating phase requires $N_g\ge3$.
@@ -358,11 +265,10 @@ The framework's definite structural contribution is the location of the phase. T
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra, $\cong M_2(\mathbb{C})$ |
-| $\mathbb{B}_{\Phi},\mathbb{B}_{C}$ | Material sector (the frame of the closing section); centre |
+| $\mathbb{B}_{\Phi},\mathbb{B}_{C}$ | Material sector; centre |
 | $\tilde{Ξ}_{t,a}\in\mathbb{B}$ | The field of type $t$ and generation $a$; an element of the algebra |
 | $X\mapsto ie_{\imath} X\vec e_{\mathrm{spt}(\imath)}$ | The generator of the coordinate $x_{\imath}$, written as the action it is |
 | $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The two parts of an element, by the label $L$ or $R$ |
-| $\gamma_{\imath}$, $\gamma_5$ | The generators under their older names (closing section only) |
 | $\mathcal{F}=\mathbb{C}^{N_g}$ | Generation (multiplicity) factor |
 | $V\in \mathrm{U}(N_g)$, $V_{ab}$ | The CKM matrix, multiplying the generation label |
 | $M_u^{\mathcal{F}},M_d^{\mathcal{F}}$ | Up- and down-type mass matrices on $\mathcal{F}$ |

@@ -161,6 +161,18 @@ $$
 
 **Proof.** Suppose $m\ge 1$ and let $e$ be a generator of square $-1$. By the recursion for the even subalgebra proved in the previous article, $\mathrm{Cl}^0_{n,m}\cong\mathrm{Cl}(e^\perp,q)$, and $e^\perp$ has signature $(n,m-1)$. The second isomorphism follows by choosing $n\ge 1$ and a generator of square $+1$: the same computation with a generator $f$ of square $+1$ gives $\mathrm{Cl}^0_{n,m}\cong\mathrm{Cl}(f^\perp,-m)$, and $f^\perp$ has signature $(m,n-1)$ after the sign is absorbed into the form.
 
+**Corollary (the even part does not see the signature).** For $n,m\ge1$,
+
+$$
+\mathrm{Cl}^0_{n,m}\cong \mathrm{Cl}^0_{m,n}.
+$$
+
+*Proof.* The theorem gives $\mathrm{Cl}^0_{n,m}\cong\mathrm{Cl}_{n,m-1}\cong\mathrm{Cl}_{m,n-1}$, and applied to the transposed pair it gives $\mathrm{Cl}^0_{m,n}\cong\mathrm{Cl}_{m,n-1}\cong\mathrm{Cl}_{n,m-1}$. Both are isomorphic to $\mathrm{Cl}_{m,n-1}$, hence to each other.
+
+**The reading.** In the case the physics uses, $\mathrm{Cl}^+(1,3)\cong\mathrm{Cl}^+(3,1)\cong\mathrm{Cl}_{3,0}\cong\mathbb{B}$. The two full algebras are different — $M_2(\mathbb{H})$ for $\mathrm{Cl}_{1,3}$ and $M_4(\mathbb{R})$ for $\mathrm{Cl}_{3,1}$, by the tables above — and the even part is the same on both sides. The signature is a convention of which direction is called time, and the even slot is blind to it: the biquaternion algebra, the Dirac equation written on it, and every carrier count of this corpus are unchanged when $(1,3)$ is replaced by $(3,1)$. Because the isomorphism is one of algebras, the modules travel with it and the action on a carrier is the same action; nothing in the representation can distinguish the two signatures either. What moves is the sign vector $\varepsilon$ of the $\gamma$ conventions, which is a relabelling the frame conventions already allow.
+
+**What the isomorphism does not carry.** The star. The involution the physics calls the star is fixed by declaring the three spatial generators anti-Hermitian and the timelike one Hermitian, and that declaration is exactly what the signature supplies; the isomorphism carries the product and not the declaration. So the even algebra is signature-blind and the **Hermitian structure is not**: the split into material and informational sectors is defined relative to the time direction, and a flip of signature moves the star even though it leaves the algebra fixed. The boundary of "the signature does not matter" is drawn there.
+
 **The shift of type.** The even subalgebra has dimension one half that of the Clifford algebra, and its type is obtained from the eightfold table by replacing $(n,m)$ with $(n,m-1)$ (or $(m,n-1)$). In terms of the difference $d=n-m$ this replaces $d$ by $d+1$, so passing to the even part advances the eightfold class by one step. Iterating, the chain of even subalgebras
 
 $$

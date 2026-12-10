@@ -16,11 +16,11 @@ The article assumes the base of *Algebra and Element Conventions* and the Peirce
 
 ## The Rule on Pauli and Gamma Matrices
 
-**The rule.** No Pauli matrix and no gamma matrix is written in the body of an article. The two formulations are legacy, and they appear in two places only: in a legacy section of an article, and in this article, which states them once so that a legacy section has something to refer to.
+**The rule.** No Pauli matrix and no gamma matrix is written in the body of an article. The two formulations are legacy, and after the migration they appear in one place only: *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*, which exhibits them so that a comparison with the literature has somewhere to point.
 
 **What the rule forbids.** The arrays $\sigma_k$ and $\gamma_\mu$. A symbol built on them and used as an object of the algebra, such as $\gamma_5$ or $\sigma_3$. A sentence that reads a biquaternion off such an array by name.
 
-**What the rule allows.** The names of the frames. The Pauli frame and the gamma frame are bases and not arrays, and the names stay. A reference to a legacy section stays, and so does a historical remark inside one.
+**What the rule allows.** The names of the frames. The Pauli frame and the gamma frame are bases and not arrays, and the names stay. A reference to the refusal article stays, and so does a historical remark that names the display.
 
 **The exception.** The two articles whose subject is the Pauli display print the three arrays once, in the section that fixes the model: *$M_2(\mathbb{C})_{\mathbb{H}}$ Pauli Representation* in the quaternion category and *$M_2(\mathbb{C})$ Pauli Representation* in the biquaternion category. The reason is that in those two the display is the subject and not a notation, and a reader who is told that the images are $-i\sigma_k$ must be able to see what $\sigma_k$ is. The exception is confined to those two articles and to the section that fixes the model; every other body section follows the rule, and a sigma in one is still a violation.
 
@@ -568,7 +568,7 @@ $$
 \mathsf{M}_2(\tilde Q)^{\mathsf T}\otimes I_2=\mathsf P\,\bigl(I_2\otimes\mathsf{M}_2(\tilde Q)^{\mathsf T}\bigr)\mathsf P^{-1}
 =\mathsf P\,\bigl(I_2\otimes\mathsf{M}_2(\tilde Q)\bigr)^{\mathsf T}\mathsf P^{-1}.
 $$
-The four left matrices, the four right matrices and the sixteen basis operators are written above in this frame; the gamma framing of the same five basis operators, and the comparison with the Clifford algebra, are in §*The Clifford Structure* and §*The Legacy Pauli Gamma Formulation*.
+The four left matrices, the four right matrices and the sixteen basis operators are written above in this frame; the gamma framing of the same five basis operators, and the comparison with the Clifford algebra, are in §*The Clifford Structure*.
 
 ## The Switch Between the Two Frames
 
@@ -721,7 +721,7 @@ iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\qquad
 iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\qquad
 -iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}\;}
 $$
-Each is an invertible multiple of a basis operator; the left factor is invertible and the right factor a spatial unit, written $\vec e_{\nu(\mu)}$ with $\nu(t)=x$ and $\nu(k)=y$. For the first and the last the left factor is $e_t$, so the basis operator collapses to a single right multiplication, $iR_{\mathrm{pau},\vec e_x}$ and $-iR_{\mathrm{pau},\vec e_z}$, and the two spellings are the same operator. In the Peirce frame the five are monomial matrices, written out in §*The Legacy Pauli Gamma Formulation*; in the axis-free frame they are $i$ times real signed permutation matrices, displayed there too.
+Each is an invertible multiple of a basis operator; the left factor is invertible and the right factor a spatial unit, written $\vec e_{\nu(\mu)}$ with $\nu(t)=x$ and $\nu(k)=y$. For the first and the last the left factor is $e_t$, so the basis operator collapses to a single right multiplication, $iR_{\mathrm{pau},\vec e_x}$ and $-iR_{\mathrm{pau},\vec e_z}$, and the two spellings are the same operator. In the Peirce frame the five are monomial matrices; in the axis-free frame they are $i$ times real signed permutation matrices; both displays are given below, at the end of this section.
 
 **The anticommutation relations.**
 $$
@@ -755,8 +755,6 @@ $$
 =i\bigl(L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x}p_t+L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}p_x+L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y}p_y+L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}p_z\bigr),
 $$
 so the frame is visible in the formula.
-
-## The Legacy Pauli Gamma Formulation
 
 The five Dirac matrices are two-sided operators of the frame, written $\gamma_\mu$ with no frame label, since the frame belongs to the coordinate. They satisfy $\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}I_4$ and $\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3$, and their arrays are the following, the same five objects in the two frames.
 
@@ -795,6 +793,7 @@ $$
 \gamma_3=i\begin{pmatrix}0&-1&0&0\\-1&0&0&0\\0&0&0&-1\\0&0&-1&0\end{pmatrix},\qquad
 \gamma_5=i\begin{pmatrix}0&0&0&1\\0&0&-1&0\\0&1&0&0\\-1&0&0&0\end{pmatrix}.
 $$
+
 
 ## The $2\times2$ Pauli Representation
 

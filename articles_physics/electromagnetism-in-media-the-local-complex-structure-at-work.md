@@ -21,7 +21,7 @@ with $Z=\sqrt{\mu/\epsilon}$ the impedance, the electric and magnetic fields $\v
 
 The algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, its units $e_t,\vec e_x,\vec e_y,\vec e_z$, its two sectors and its three involutions ${}^{\natural}$, $\bar{\cdot}$ and ${}^{*}$ are those of *Algebra and Element Conventions*, and their physical interpretation is fixed in *Conventions in the Biquaternion Universe*. Two rules of that file are cited once and used on every page below: the coefficientwise conjugation is $\bar{\cdot}$ and never a starred symbol, and two factors of $i$ are reduced before a display is read, the scalar imaginary being central.
 
-**An action is a product, and the side is position.** The operator is the element it multiplies by, so the gradient acting from the left is written $\tilde\nabla_\Phi\tilde{F}$, a coefficient acting from the right is written $g\,\vec{\alpha}$, and a two-sided action is $a\,\tilde{Ξ}\,b$. No array is written in the body of this article. The gamma arrays of the older Dirac literature are collected in §*The Legacy Pauli Gamma Formulation* and used nowhere else.
+**An action is a product, and the side is position.** The operator is the element it multiplies by, so the gradient acting from the left is written $\tilde\nabla_\Phi\tilde{F}$, a coefficient acting from the right is written $g\,\vec{\alpha}$, and a two-sided action is $a\,\tilde{Ξ}\,b$. No array is written in the body of this article. The gamma arrays of the older Dirac literature are collected in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*, and used nowhere else.
 
 The biquaternionic gradient $\tilde\nabla_\Phi$ and its quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$ are those of *Operator and Calculus Conventions*, the d'Alembertian is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and on the material sector the time derivative is $\partial/\partial R_t=-i\,\partial/\partial r'_t$, with $r'_t$ the temporal length, a number in these units. The gradient carries no medium factor: the medium enters through the conversion $r'_t=c\,t'$ between that length and the clock, and through the normalisations of the field. Throughout, $c$ denotes the speed of light **in the medium**, and the vacuum speed is the unit, $1$; the divergence and curl are written $\mathrm{div}$ and $\mathrm{rot}$.
 
@@ -914,58 +914,6 @@ The third case is realized by the non-commutative vacuum of *Maxwell's Theory on
 **Plane waves can survive the non-linearity.** In the deformed vacuum a plane wave still solves the field equations exactly. So "plane wave" does not imply a linear theory, and the use of plane waves elsewhere in the corpus as a probe of the linear regime carries that qualification. What fails is the superposition principle, not the plane-wave Ansatz.
 
 **An energy density exists only if the constitutive map is integrable.** For a non-linear medium the combination $\vec E\cdot\delta\vec D+\vec H\cdot\delta\vec B$ must be an exact one-form, and when it is, the energy density is fixed by it; the deformed vacuum is such a case, and the energy density it gives is quoted in that article. A linear medium satisfies the condition trivially, which is why this article has never had to state it, and the Brillouin energy of the dispersive case is the same requirement with the frequency carried inside the constitutive map. A non-linear medium whose constitutive map is not integrable would have **no** energy density, which is a real restriction on which non-linear media are physical and not a technicality.
-
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, and the frame is named on the coordinate.
-
-Every two-sided action in this article has been written out as a product, $a\,\tilde{Ξ}\,b$, with the side carried by position. The fermion articles of the corpus write the same operators as products of Dirac gammas. The two descriptions are related by a fixed dictionary and not by a change of algebra, and this section states the dictionary once so that a reader can move between them. Afterwards it is dropped: outside this section the article contains no gamma.
-
-The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, which is the algebra the basis operators already generate. One basis operator per gamma,
-
-$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\qquad
-\gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\qquad
-\gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\qquad
-\gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\qquad
-\gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}.
-$$
-
-The same in the axis-free display:
-
-$$
-\gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\qquad
-\gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\qquad
-\gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\qquad
-\gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\qquad
-\gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}.
-$$
-
-Basis operators compose by composing their factors, $L_aR_b\,L_cR_d=L_{ac}R_{db}$, and in that product the four satisfy the basis operator relation of the Minkowski metric while the fifth closes the frame on the chirality basis operator,
-
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,
-\qquad
-\varepsilon=(1,-1,-1,-1),
-$$
-
-$$
-\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3,
-\qquad
-\gamma_5^2=I_4 .
-$$
-
-The product of the four is taken in the order in which the basis operators stand, and the single $i$ outside it is what makes $\gamma_5$ the chirality basis operator rather than its negative.
-
-**Basis operators are pure tensors; gammas are not.** A basis operator is a single product $a\otimes b_{\mathrm{opp}}$, so the basis operators form a seven-dimensional cone inside the sixteen-dimensional algebra, and a general element is a sum of at most four of them. The least number required is the rank of the coefficient matrix $c(M)$, the matrix of $M$ in the basis of the sixteen products. A decomposition into basis operators is therefore not unique in general; it is unique only in the rank-one case, when the operator is a single basis operator. That is the reason the article prints a two-sided operator as a basis operator only when it is one, and writes the others as sums.
-
-**One-sided and two-sided, in this frame.** The two Dirac equations of the section *Arbitrary Inhomogeneous Media* separate here into the two kinds of basis operator the algebra allows. The chiral pair acts by left multiplication only, so each of its members is a single one-sided basis operator, and the grading that separates the halves is the basis operator $\gamma_5$; this is the sense in which that equation's dividing line is chirality. Kravchenko's equation is a left basis operator together with a right multiplication in the mass term, $(\tilde\nabla_\Phi)^{\natural}$ acting from the left and $\vec e_z$ from the right, hence the two-sided basis operator $L_{(\tilde\nabla_\Phi)^{\natural}}$ with the mass term carried by $R_{\mathrm{pau},\vec e_z}$. The distinction drawn in words in the inhomogeneous section is thus, in the printing, the distinction between $L$ and $LR$.
-
-**The chirality basis operator and the central grading.** $\gamma_5$ is the basis operator of the chirality operator: $-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$ on the Dirac module, which acts on the algebra alone as $-iR_{\mathrm{pau},\vec e_z}$, the basis operator the chiral-fermion articles write as $\xi$. The central grading of the complexified algebra — the difference of its two central idempotents, whose square is $e_t$ — is a different object: $\gamma_5$ represents it on the module, and the two must not be identified as elements of the algebra.
-
-**Why the basis operators stay primary.** The dictionary is complex-linear, and the two real forms behind it are not the same: over $\mathbb{R}$ the gamma products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$, while the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$. The biquaternion algebra is the complex one, so both readings are available in it, but only the basis operators are defined without a choice of frame. The article keeps the basis operators for that reason, and uses the gammas as the frame in which the fermion articles are written.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
 
 ## Checks
 

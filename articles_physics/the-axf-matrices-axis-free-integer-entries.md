@@ -734,7 +734,7 @@ Name the basis once, where it is used, and state a change of pair of spatial uni
 
 Enter the Pauli chain only where it is the subject: a Pauli array, a root, an idempotent, a Peirce basis, an ideal or a block.
 
-Put the gamma form in one closing section, with the dictionary and no derivation, except in an article whose subject is the comparison, as in this one.
+Put the gamma form in one place only — this article — with the dictionary and no derivation, and let the articles that need it point here.
 
 ## The Limits
 

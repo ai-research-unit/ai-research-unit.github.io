@@ -27,7 +27,7 @@ That wave number is the reciprocal of the Compton wavelength of the field, and i
 
 This article develops the biquaternionic formulation of the free Dirac equation, the equation with no potential attached. The gradient $\tilde\nabla_\Phi$ is the Dirac operator of the algebra: it is first order, it acts by left multiplication, and it squares to the scalar d'Alembertian through its conjugate. The equation is the chiral pair on the two letters of the pair, and each half obeys the Klein–Gordon equation.
 
-The article is organized as follows. First the gradient and the equation are stated, then the algebra and the two components of the pair, the value being read as a rule on elements and not as a space. The **value** is not the operator chirality of *Operator Chirality on the Biquaternion Algebra*: that label is a side of an operator and needs neither an element nor a frame, while the value is read from an element and one declared direction. The solutions of the equation have their own article, *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*, and the relation to the Maxwell equation is in *Maxwell's Equations in the Biquaternionic Formulation*; neither is repeated from elsewhere. The algebra discussion follows, and a closing section states which constructions the literature carries beside a Dirac equation and which of them the equation does not need. *The Legacy Pauli Gamma Formulation* prints the older display for the reader who has to compare with it.
+The article is organized as follows. First the gradient and the equation are stated, then the algebra and the two components of the pair, the value being read as a rule on elements and not as a space. The **value** is not the operator chirality of *Operator Chirality on the Biquaternion Algebra*: that label is a side of an operator and needs neither an element nor a frame, while the value is read from an element and one declared direction. The solutions of the equation have their own article, *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*, and the relation to the Maxwell equation is in *Maxwell's Equations in the Biquaternionic Formulation*; neither is repeated from elsewhere. The algebra discussion follows, and a closing section states which constructions the literature carries beside a Dirac equation and which of them the equation does not need. *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* prints the older display for the reader who has to compare with it.
 
 The conventions are those of the companion articles: the algebra and its units are those of *Algebra and Element Conventions*, the coordinates, the metric and the frame those of *Frame and Metric Conventions*, and the invertibles and the two writings of the temporal slot those of *Physics Units and Common Elements Conventions*. No formula of theirs is repeated here. One point is this article's own: a squared three-vector such as $\vec v^2$ or $\vec p^2$ is the Euclidean square, not the quaternion square, which is its negative, and the symbol $v$ is kept for particle and frame velocities. The speed of light is one throughout, $c=1$, as in the original Planck units of *Physics Units and Common Elements Conventions*.
 
@@ -74,13 +74,13 @@ the Klein–Gordon operator in this normalization. The same holds for $\tilde\Xi
 
 ### The Subscript and the Two Parts
 
-The subscript that names the part, and the two letters $L$ and $R$, are fixed in *Matrix Representations Conventions*, §*The Legacy Pauli Gamma Formulation*; the side that reads it is *Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*. The field of this article is one element that carries both parts, and nothing is introduced to hold them.
+The subscript that names the part, and the two letters $L$ and $R$, are fixed in *Special Element Conventions*, §*The Chirality Convention*; the side that reads it is *Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*. The field of this article is one element that carries both parts, and nothing is introduced to hold them.
 
 A single element of $\mathbb{B}$ carries four complex numbers, which is the count the four-component column of the matrix formulation carries. The difference is not the count but the object: there the four numbers are entries of a column that a matrix multiplies, and here they are the coefficients of one element that the algebra multiplies. No index, no column and no basis enters the statement.
 
 ### Chirality
 
-**The notion is a side, and one basis operator realises it.** The derivative of this article multiplies the field on the left; a right multiplier supplies the other side, and the basis operator $-iR_{\vec e_z}$ is one such operator. That basis operator is an example of the right slot and not the definition of the label (*Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*). The basis operator is named here and not computed, and its arrays are printed in *The Legacy Pauli Gamma Formulation*, where the older display is compared. No other object is introduced to say which part is which.
+**The notion is a side, and one basis operator realises it.** The derivative of this article multiplies the field on the left; a right multiplier supplies the other side, and the basis operator $-iR_{\vec e_z}$ is one such operator. That basis operator is an example of the right slot and not the definition of the label (*Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*). The basis operator is named here and not computed, and its array is printed in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*, where the older display is compared. No other object is introduced to say which part is which.
 
 **The rules of the value.** A product takes the value of its right factor, and left multiplication keeps it. The derivative therefore carries each part into a part of the same value, and nothing that multiplies on the left acts on the value at all.
 
@@ -128,7 +128,7 @@ The gradient is an element of $\mathbb{B}$, and an element acts on the algebra b
 
 The place where a basis does make a difference is the diagonal. An operator is diagonal in a basis when each basis element is carried into a multiple of itself. Of the sixteen basis operators $L_{e_{\imath}}R_{e_{\jmath}}$ of the coefficient basis exactly four are diagonal, the four with $\mu=\jmath$. The three spatial basis operators $L_{e_k}R_{e_k}$ send each basis element to a multiple of itself, $e_{\jmath}\mapsto\pm e_{\jmath}$, with the sign $-1$ where $e_{\jmath}$ commutes with $e_{\imath}$ and $+1$ where it anticommutes; that is the eigenvalue $-1$ on $e_t$ and on the basis operator's own unit, and $+1$ on the other two. The fourth, $L_{e_t}R_{e_t}$, is the identity. No other basis operator carries all four basis elements into multiples of themselves. The set is $\{L_{e_k}R_{e_k}\}$, so a permutation of the three spatial units permutes the last three members of the set and leaves the set unchanged.
 
-The set therefore names no direction. An axis is not a property of the algebra; it is a property of the frame that is declared, and the frame and its metric are fixed in *Frame and Metric Conventions*. This article states the point once, here, and does not use it again: the equation names no unit and no axis, and the five basis operators printed in *The Legacy Pauli Gamma Formulation* are printed there for comparison with the older display.
+The set therefore names no direction. An axis is not a property of the algebra; it is a property of the frame that is declared, and the frame and its metric are fixed in *Frame and Metric Conventions*. This article states the point once, here, and does not use it again: the equation names no unit and no axis, and the five basis operators printed in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* are printed there for comparison with the older display.
 
 ## Relativistic Kinematics in Biquaternionic Form
 
@@ -323,7 +323,7 @@ all four of real dimension eight, so the equation can be carried by $\mathbb{B}$
 
 The advantage is that the algebra is the object and the array is a display of it. A biquaternion has four complex coefficients and the equation is one element acting on one element; the array needs a frame, a labelling of rows by the values and of columns by the letters of the units, and every identity is then a statement about one display. The corpus writes the element and prints the array only where a comparison wants it.
 
-The price is a boundary case. A biquaternion acts on itself by left multiplication, so the field is a general element rather than a column, and the mass is a pairing of the two parts rather than an entry of a matrix; both are available in the algebra, and neither needs an extra object to hold the four numbers. What the array does better is bookkeeping: four rows make the four coefficients visible one by one, and a reader who is counting degrees of freedom will reach for it. That is why *The Legacy Pauli Gamma Formulation* keeps the arrays, from the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* onward, as a check on the algebra and not as its definition.
+The price is a boundary case. A biquaternion acts on itself by left multiplication, so the field is a general element rather than a column, and the mass is a pairing of the two parts rather than an entry of a matrix; both are available in the algebra, and neither needs an extra object to hold the four numbers. What the array does better is bookkeeping: four rows make the four coefficients visible one by one, and a reader who is counting degrees of freedom will reach for it. That is why *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* keeps the arrays, as a check on the algebra and not as its definition.
 
 ### What the Biquaternion Formulation Adds
 
@@ -438,7 +438,7 @@ which is the test of §*The Value Is a Rule* written as an eigenvalue problem. N
 | a Clifford algebra | the sign the mass needs | the sign is the side on which an operator multiplies |
 | a second-order equation | the dynamics | it follows from the gradient being an element, with no matrix square |
 
-**No column.** A column needs a basis in order to be written and a matrix in order to be multiplied, and both are displays. The equation says what an element does to an element and the answer is another element; four coefficients appear when numbers are wanted, and they appear as coefficients of the element and not as entries of a column. The arrays printed in §*The Legacy Pauli Gamma Formulation* are printed there for comparison and are not the equation.
+**No column.** A column needs a basis in order to be written and a matrix in order to be multiplied, and both are displays. The equation says what an element does to an element and the answer is another element; four coefficients appear when numbers are wanted, and they appear as coefficients of the element and not as entries of a column. The arrays printed in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* are printed there for comparison and are not the equation.
 
 **No anticommuting arrays.** The four arrays of the traditional display anticommute in pairs and multiply a column. In the algebra the same anticommutators are products of invertibles, computed from the multiplication of the frame rather than imposed as relations. The algebra is then free of the two quantities that the arrays carry in from outside, a dimension and an inertia.
 
@@ -458,7 +458,7 @@ the second form checked against the value test on two hundred random elements of
 
 **No Peirce decomposition and no chiral projector.** A Peirce decomposition returns four corners of two idempotents, and a projector onto one part returns a part. Neither is used: the test returns the letter, the letter is the whole of what §*Chirality* needs, and the mass reverses the letter rather than exchanging two subspaces. A projector can be built from the basis operator whenever a projection is wanted, since the basis operator is an involution, and it is then a derived object.
 
-**No Clifford algebra.** Two algebras must be kept apart before the phrase is used. The carrier is $\mathbb{B}$, of complex dimension four. The operators on it are $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$, of complex dimension sixteen, and the four generators of §*The Legacy Pauli Gamma Formulation* live in that second algebra: each is a product $L_aR_b$, one left multiplication and one right. The Dirac algebra of the literature is the operator algebra and $\mathbb{B}$ is what it acts on; running the two together is what makes the construction look as though a Clifford algebra were needed for the field to exist. A Clifford algebra is generated by vectors with a stated anticommutator, and it fixes a dimension and an inertia. The frame here is four declared units whose products are computed, and the anticommutation of the three spatial ones is a fact about them and not an axiom. Nothing in the equation is derived from a Clifford relation that the multiplication of the algebra does not already give.
+**No Clifford algebra.** Two algebras must be kept apart before the phrase is used. The carrier is $\mathbb{B}$, of complex dimension four. The operators on it are $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$, of complex dimension sixteen, and the four generators of the frame live in that second algebra: each is a product $L_aR_b$, one left multiplication and one right. The Dirac algebra of the literature is the operator algebra and $\mathbb{B}$ is what it acts on; running the two together is what makes the construction look as though a Clifford algebra were needed for the field to exist. A Clifford algebra is generated by vectors with a stated anticommutator, and it fixes a dimension and an inertia. The frame here is four declared units whose products are computed, and the anticommutation of the three spatial ones is a fact about them and not an axiom. Nothing in the equation is derived from a Clifford relation that the multiplication of the algebra does not already give.
 
 **No second-order equation.** The product of the operator with its quaternion conjugate is the wave operator, $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Box_\Phi$, so each part of the field obeys $\Box_\Phi\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$. That is a consequence, used in §*The Biquaternionic Dirac Equation* to check the pair, and not a starting point: nothing is squared in order to reach the first-order equation, and no matrix square is taken.
 
@@ -475,38 +475,6 @@ the second form checked against the value test on two hundred random elements of
 4. **The quantization.** The Dirac equation is the classical equation of motion for a fermion field. How does the biquaternion framework extend to the quantized theory (quantum field theory), and what is the role of the biquaternion structure in the quantized case?
 
 These questions are open.
-
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_{\imath}^2=-I_4$. The frame belongs to the coordinate, not to the array.
-
-The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra.
-
-$$
-\begin{aligned}
-\gamma_0 &= iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x}, &\gamma_1 &= iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\\[2pt]
-\gamma_2 &= iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y}, &\gamma_3 &= iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\\[2pt]
-\gamma_5 &= -iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}.
-\end{aligned}
-$$
-
-The same in the axis-free display:
-
-$$
-\begin{aligned}
-\gamma_0 &= iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x}, &\gamma_1 &= iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\\[2pt]
-\gamma_2 &= iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y}, &\gamma_3 &= iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\\[2pt]
-\gamma_5 &= -iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}.
-\end{aligned}
-$$
-
-A single product is a pure tensor; the products form the seven-dimensional cone of rank at most one, and a general element is a sum of at most four.
-
-$\gamma_5$ is the fifth basis operator of the frame, one operator that realises the split (*Operator Chirality on the Biquaternion Algebra*): the right multiplication $-iR_{\vec e_z}$, written $-iL_{e_t}R_{\vec e_z}$ because $L_{e_t}=\mathrm I$. The two arrays above are its arrays in the two displays. The operator is neither array. The side is what this basis operator shows and what the four generators do not: the four multiply on the left, and the basis operator multiplies on the right. Its being a chirality is that side, and the side is fixed without it.
-
-The dictionary of basis operators is complex-linear; over $\mathbb{R}$ the products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
 
 ## Summary
 
@@ -545,7 +513,7 @@ The biquaternion framework provides a compact and unified language for the Maxwe
 | $L_a$, $R_b$ | The left and right multipliers, $L_a(\tilde X)=a\tilde X$ and $R_b(\tilde X)=\tilde Xb$; the images $L(\mathbb{B})$ and $R(\mathbb{B})$ are what an operator's side is a membership in |
 | $\sigma$ | The swap, $\sigma(L_aR_b)=L_bR_a$ and $\sigma(L_a)=R_a$; the flip of the two tensor factors of $a\otimes b\mapsto L_aR_b$, intrinsic, an anti-automorphism, not inner |
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ | The idempotents derived from the frame's third unit; right multiplication by them returns the two parts, and they are not what defines the letters |
-| $\gamma_5$ | The fifth basis operator of the frame, the chirality basis operator; its array is printed in *The Legacy Pauli Gamma Formulation* |
+| $\gamma_5$ | The fifth basis operator of the frame, the chirality basis operator; its array is printed in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* |
 | $\vec v$ | Particle three-velocity |
 | $\gamma = 1/\sqrt{1 - \vec v^2}$ | Lorentz factor |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position biquaternion |

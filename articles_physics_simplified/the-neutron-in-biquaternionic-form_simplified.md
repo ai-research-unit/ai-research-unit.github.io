@@ -83,6 +83,6 @@ The framework represents a neutral spin-$\tfrac12$ field and states the neutron'
 
 ## What This Simplification Omits
 
-- The introduction's full framing, the norm-one element remark, the discussion of the doubled Lanczos system's price, the legacy Pauli and gamma formulation, the summary, the notation table and the further reading.
+- The introduction's full framing, the norm-one element remark, the discussion of the doubled Lanczos system's price, the summary, the notation table and the further reading.
 
 Kept: the claim; the field with the chiral pair and $\nu_{m_n}$; the genericity argument; the charge $b$ with its central case, the covariant derivative and its commutator; the four-case kernel; the collapse $0=\nu_{m_n}\tilde{\Xi}_L$ with the pull-in-opposite-directions verdict; the three-constituent condition with the $(1,2)$ example and the quark-charge refusal; the three structural absences with $\mathrm{U}(2)$ and the even-dimension argument; the vanishing tree-level moment with $g=2$; $\mu_n=-1.9130427\,\mu_N$ and the $6.512\times10^{45}$ lifetime; the four-status ledger; the $0.14\%$ near-degeneracy and the Gürsey pairing; and the named gaps with the no-prediction conclusion.

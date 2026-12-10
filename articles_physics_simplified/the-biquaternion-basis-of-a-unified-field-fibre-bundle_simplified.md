@@ -58,6 +58,6 @@ A mainstream unified-field bundle's structural group is the corpus's biquaternio
 
 ## What This Simplification Omits
 
-- The block-matrix adjoint algebra in full; the invariant-form linear system; the legacy metric and Pauli–gamma sections; notation and further reading.
+- The block-matrix adjoint algebra in full; the invariant-form linear system; notation and further reading.
 
 Kept: the claim; the symbol list; the dictionary with both slips; the Dirac pair and chirality; the four-row check table with $1.1\times10^{-16}$ and $4.4\times10^{-16}$; the inertia result with every tested point; the sixty-sample residual range $3$ to $4.4$; the Majorana slips and Frobenius $4.37$; the split real form with $a_2=4/5$; the two caveats; every non-claim.

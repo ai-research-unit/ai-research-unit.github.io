@@ -19,11 +19,11 @@ The article assumes the base of *Algebra and Element Conventions*, the products 
 
 ## The Rule on Pauli and Gamma Matrices
 
-**The rule.** No Pauli matrix and no gamma matrix is written in the body of an article. The two formulations are legacy, and they appear in two places only: in a legacy section of an article, and in this article, which states them once so that a legacy section has something to refer to.
+**The rule.** No Pauli matrix and no gamma matrix is written in the body of an article. The two formulations are legacy, and after the migration they appear in one place only: *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*, which exhibits them so that a comparison with the literature has somewhere to point.
 
 **What the rule forbids.** The arrays $\sigma_{\imath}$ and $\gamma_{\imath}$. A symbol built on them and used as an object of the algebra, such as $\gamma_5$ or $\sigma_3$. A sentence that reads a biquaternion off such an array by name.
 
-**What the rule allows.** The names of the frames. The Pauli frame and the gamma frame are bases and not arrays, and the names stay. A reference to a legacy section stays, and so does a historical remark inside one.
+**What the rule allows.** The names of the frames. The Pauli frame and the gamma frame are bases and not arrays, and the names stay. A reference to the refusal article stays, and so does a historical remark that names the display.
 
 **The replacement.** The basis operators. $L_aR_b$ writes an operator, $L_{\mathrm{axf}}$ and $R_{\mathrm{axf}}$ write a display in the axis-free frame, and $\mathsf{V}_{\mathrm{vol}}=-iL_{e_t}R_{\vec e_z}$ writes the chirality operator of a frame. Every array the rule forbids has a basis operator that says the same thing and names no axis.
 
@@ -429,7 +429,7 @@ $$
 L_{\mathrm{axf},e_{\imath}}R_{\mathrm{axf},e_{\jmath}}\;\longleftrightarrow\;L_{\mathrm{pau},e_{\imath}}R_{\mathrm{pau},e_{\jmath}},
 \qquad \imath,\jmath\in\{t,x,y,z\},
 $$
-and the coefficients $Q_{\imath} P_{\jmath}$ of a two-sided operator are the same sixteen numbers in both frames. Only the arrays differ: here real signed permutations, in the Peirce frame complex arrays with entries in $\{0,\pm1,\pm i\}$. §*The Switch Between the Two Frames* writes the sixteen expressions one by one, each an equality of the Pauli basis operator with its axis-free partner conjugated, and §*The Legacy Pauli Gamma Formulation* reads the same sixteen as the products of the five frame basis operators.
+and the coefficients $Q_{\imath} P_{\jmath}$ of a two-sided operator are the same sixteen numbers in both frames. Only the arrays differ: here real signed permutations, in the Peirce frame complex arrays with entries in $\{0,\pm1,\pm i\}$. §*The Switch Between the Two Frames* writes the sixteen expressions one by one, each an equality of the Pauli basis operator with its axis-free partner conjugated, and §*The Clifford Structure* reads the same sixteen as the products of the five frame basis operators.
 
 **The cost.** No $2\times2$ block appears, no Peirce idempotent is visible, and the sixteen arrays are all of one kind, so no five of them are singled out. The frame that gives the transpose dictionary takes away the block and the gamma frame; the next sections buy them back.
 
@@ -680,7 +680,7 @@ $$
 \mathsf{M}_2(\tilde Q)^{\mathsf T}\otimes I_2=\mathsf S\,\bigl(I_2\otimes\mathsf{M}_2(\tilde Q)^{\mathsf T}\bigr)\mathsf S^{-1}
 =\mathsf S\,\bigl(I_2\otimes\mathsf{M}_2(\tilde Q)\bigr)^{\mathsf T}\mathsf S^{-1}.
 $$
-The five frame basis operators of this display, their products and their Clifford reading are in §*The Clifford Structure* and §*The Legacy Pauli Gamma Formulation*.
+The five frame basis operators of this display, their products and their Clifford reading are in §*The Clifford Structure*.
 
 **No entry is read without the frame.** Another fixing condition or another order of the four basis elements gives another matrix of the same operator; the block formula holds in this display alone, and it is the reason the display is kept: the $2\times2$ image taken twice is what a reader of the matrix literature recognises. The mathematics articles of the corpus are written in this display unless they name the coefficient basis, and the physics articles are written in the axis-free one; $C_{\Pi}$ carries the one to the other. The copy and the element are what the frame does not change.
 
@@ -835,7 +835,7 @@ iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\qquad
 iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\qquad
 -iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}\;}
 $$
-Each is an invertible multiple of a basis operator; the left factor is invertible and the right factor a spatial unit, written $\vec e_{\mathrm{spt}(\imath)}$ with $\mathrm{spt}(t)=x$ and $\mathrm{spt}(\varsigma_{\mathrm{spt}})=y$. The order is timelike, the three spatial, chirality. For the first and the last the left factor is $e_t$, so the basis operator collapses to a single right multiplication, $iR_{\mathrm{pau},\vec e_x}$ and $-iR_{\mathrm{pau},\vec e_z}$, and the two spellings are the same operator. In the Peirce frame the five are monomial matrices, written out in §*The Legacy Pauli Gamma Formulation*; in the axis-free frame they are $i$ times real signed permutation matrices, displayed there too, and the conjugation of §*The Switch Between the Two Frames* carries the whole basis operator algebra with it.
+Each is an invertible multiple of a basis operator; the left factor is invertible and the right factor a spatial unit, written $\vec e_{\mathrm{spt}(\imath)}$ with $\mathrm{spt}(t)=x$ and $\mathrm{spt}(\varsigma_{\mathrm{spt}})=y$. The order is timelike, the three spatial, chirality. For the first and the last the left factor is $e_t$, so the basis operator collapses to a single right multiplication, $iR_{\mathrm{pau},\vec e_x}$ and $-iR_{\mathrm{pau},\vec e_z}$, and the two spellings are the same operator. In the Peirce frame the five are monomial matrices; in the axis-free frame they are $i$ times real signed permutation matrices; both displays are given below, at the end of this section, and the conjugation of §*The Switch Between the Two Frames* carries the whole basis operator algebra with it.
 
 **The anticommutation relations.**
 $$
@@ -925,7 +925,7 @@ $$
 (iR_{\mathrm{axf},\vec e_x})^2=+I_4,\qquad
 (-L_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y})^2=+I_4,\quad k=1,2,3 ,
 $$
-and §*The Legacy Pauli Gamma Formulation* prints the $\mathbb{B}_{\Phi}$ arrays: the $\mathbb{B}$-frame ones follow by multiplying the three spatial generators by $i$, which replaces $iL_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y}$ by $-L_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y}$ and leaves $iR_{\mathrm{axf},\vec e_x}$ unchanged.
+and §*The Clifford Structure* prints the $\mathbb{B}_{\Phi}$ arrays: the $\mathbb{B}$-frame ones follow by multiplying the three spatial generators by $i$, which replaces $iL_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y}$ by $-L_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y}$ and leaves $iR_{\mathrm{axf},\vec e_x}$ unchanged.
 
 The d'Alembertian is one operator, $\Box_\Phi=\partial^2/\partial R_t^2+\Delta_\Phi=\Delta_\Phi-\partial^2/\partial x_0^2$, and only its reading in the frame changes. A frame display in the series is in the $\mathbb{B}_{\Phi}$ frame unless it says otherwise. The other uses of the word are not coordinate frames: the five generators are the image of the Clifford map and are not a coordinate frame, the **axis-free** and **Peirce** frames are the two bases that fix the matrix display, and a **rest frame** is a physical observer.
 
@@ -934,12 +934,6 @@ $$
 \sum_{\imath} iL_{\mathrm{axf},e_{\imath}}R_{\mathrm{axf},\vec e_{\mathrm{spt}(\imath)}}p_{\imath}=i\bigl(L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x}p_t+L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}p_x+L_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y}p_y+L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}p_z\bigr),
 $$
 so the frame is visible in the formula.
-
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_{\imath}^2=-I_4$. The frame belongs to the coordinate, $Q_{\imath}$ or $x_{\imath}$, not to the array. The fifth is written $\gamma_5$ with no bracket and no frame, because it is the product of the four and not the image of a direction.
-
-The gammas are the five frame basis operators of §*The Clifford Structure* written as arrays, and the section writes them in both frames: first the Peirce arrays, which are the ones the gamma literature prints, and then the axis-free ones, which are the display of the body. The operator behind each array is the substitution of §*The Rule on Pauli and Gamma Matrices*, $\gamma_{\imath}=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and $\gamma_5=-iR_{\vec e_z}$, and it is the form a body article prints.
 
 **The five gammas.** The five Dirac matrices are two-sided operators of the frame,
 $$
@@ -987,80 +981,7 @@ $$
 $$
 with $C_{\Pi}$ the change of §*The Switch Between the Two Frames*, $\det C_{\Pi}=-\tfrac14$ and $C_{\Pi}^{-1}=2C_{\Pi}^{\dagger}$. Every identity of this section holds in both displays, because a conjugation preserves products, anticommutators, traces, determinants and spectra; what it does not preserve is the reading of a single entry. In the axis-free display $\gamma_0$ is $iR_{\mathrm{axf},\vec e_x}$ and the four others are four more signed permutations times $i$, so the printed array shows nothing of the Pauli structure. The gamma map is therefore a display of the five basis operators and not the five basis operators themselves.
 
-### The Subscript on an Element
 
-Chirality is the subscript: an element is $L$ or $R$, and those are the two values. The chirality of an operator is its slot, and the basis operator that reads the subscript is $\mathsf{V}_{\mathrm{vol}}$ of *Special Element Conventions*, §*The Chirality Convention*, printed here $\gamma_5$ with the rest of the gamma display. The letters are the Dirac ones. In the Peirce display $\gamma_5=\operatorname{diag}(-I_2,I_2)$, so $\tilde Q_L$ is the upper block, which is $\tilde{Ξ}=(\tilde{Ξ}_{L},\tilde{Ξ}_{R})$; a display moves the entries and not the values. Every element is a sum of one of each, only the zero element is both, a product takes the letter of its right factor, and left multiplication keeps the letter. The subscript is a function of the element and of the declared frame, so an invertible element, a product and a general element carry it as well as a state.
-
-**The three uses of the two letters.** $L_a$ and $R_b$ are the left and the right multiplier, an operator. $\mathsf M_{4L}$ and $\mathsf M_{4R}$ are the left and the right regular matrix, an array. $\tilde Q_L$, $\tilde Q_R$, $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$ are the chirality of an element, and only the third applies to every element of the algebra.
-
-**The frames do not touch the five.** These matrices are one set, the same in both coordinate frames: $\gamma_0^2=+I_4$ and $\gamma_{\imath}^2=-I_4$, with $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$. What a frame changes is the coordinate that feeds the derivative and the interval it forms. A formula that mixes the two metrics belongs to neither frame; the matrices carry no such label.
-
-**The sixteen products.** The five frame basis operators are five of the sixteen products up to a factor $i$, and their products in increasing grade are the sixteen basis operators:
-
-| grade | $\gamma$-product | Peirce basis operator | Peirce equality | axis-free basis operator |
-|---|---|---|---|---|
-| $0$ | $1$ | $L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ | $L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}=I_4$ | $L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t}$ |
-| $1$ | $\gamma_0$ | $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x}$ | $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x}=-i\,\gamma_0$ | $L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x}$ |
-| $1$ | $\gamma_1$ | $L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}$ | $L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=-i\,\gamma_1$ | $L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}$ |
-| $1$ | $\gamma_2$ | $L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y}$ | $L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y}=-i\,\gamma_2$ | $L_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y}$ |
-| $1$ | $\gamma_3$ | $L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}$ | $L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=-i\,\gamma_3$ | $L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}$ |
-| $2$ | $\gamma_0\gamma_1$ | $L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_z}$ | $L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_z}=\gamma_0\gamma_1$ | $L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_z}$ |
-| $2$ | $\gamma_0\gamma_2$ | $L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_z}$ | $L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_z}=\gamma_0\gamma_2$ | $L_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_z}$ |
-| $2$ | $\gamma_0\gamma_3$ | $L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_z}$ | $L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_z}=\gamma_0\gamma_3$ | $L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_z}$ |
-| $2$ | $\gamma_1\gamma_2$ | $L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},e_t}$ | $L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},e_t}=\gamma_1\gamma_2$ | $L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},e_t}$ |
-| $2$ | $\gamma_1\gamma_3$ | $L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},e_t}$ | $L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},e_t}=-\gamma_1\gamma_3$ | $L_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},e_t}$ |
-| $2$ | $\gamma_2\gamma_3$ | $L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},e_t}$ | $L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},e_t}=\gamma_2\gamma_3$ | $L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},e_t}$ |
-| $3$ | $\gamma_0\gamma_1\gamma_2$ | $L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_x}$ | $L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_x}=-i\,\gamma_0\gamma_1\gamma_2$ | $L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_x}$ |
-| $3$ | $\gamma_0\gamma_1\gamma_3$ | $L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_x}$ | $L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_x}=i\,\gamma_0\gamma_1\gamma_3$ | $L_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_x}$ |
-| $3$ | $\gamma_0\gamma_2\gamma_3$ | $L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}$ | $L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}=-i\,\gamma_0\gamma_2\gamma_3$ | $L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_x}$ |
-| $3$ | $\gamma_1\gamma_2\gamma_3$ | $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_y}$ | $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_y}=i\,\gamma_1\gamma_2\gamma_3$ | $L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_y}$ |
-| $4$ | $\gamma_0\gamma_1\gamma_2\gamma_3$ | $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$ | $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}=i\,\gamma_5=-\gamma_0\gamma_1\gamma_2\gamma_3$ | $L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}$ |
-
-Each row reads the basis operator as a unit coefficient times the $\gamma$-product; the inverse reading carries the conjugate coefficient, since $c\in\{1,-1,i,-i\}$. The last column is the same operator in the axis-free frame, and it is the one the body writes: the pair $(\imath,\jmath)$ is the same in both columns, and only the array changes.
-
-**The Clifford reading in gammas.**
-$$
-e_t\mapsto I_4,\qquad
-\vec e_x\mapsto\gamma_2\gamma_3,\qquad
-\vec e_y\mapsto\gamma_3\gamma_1,\qquad
-\vec e_z\mapsto\gamma_1\gamma_2,\qquad
-i\mapsto-\gamma_0\gamma_1\gamma_2\gamma_3 .
-$$
-The only minus sits on $i$ itself, and it fixes the sign of the last four rows of the basis operator table. Multiplication by the fixed generator $\gamma_0$ reaches the odd part: $\gamma_0$ times the image of $\mathbb{B}_{\Psi}$ is the vector space, and $\gamma_0$ times the image of $\mathbb{B}_{\Phi}$ the trivector space.
-
-**Lorentz generators and reversal.**
-$$
-\sigma_{\imath\jmath}=\tfrac14[\gamma_{\imath},\gamma_{\jmath}]=\tfrac12\gamma_{\imath}\gamma_{\jmath}\quad(\imath\neq\jmath),
-$$
-and Clifford reversal, $\mathrm{rev}(\gamma_{\alpha}\gamma_{\beta}\cdots\gamma_{\gamma})=\gamma_{\gamma}\cdots\gamma_{\beta}\gamma_{\alpha}$, is quaternion conjugation under the reading.
-
-**The contractions.** In gamma notation a momentum contraction is $\sum_{\imath} \gamma_{\imath} p_{\imath}=i(L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x}p_t+L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}p_x+L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y}p_y+L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}p_z)$, a derivative contraction is $i\sum_{\imath} \gamma_{\imath}\partial/\partial x_{\imath}$ with $x_0=q'_t$, and the same contraction in the $\mathbb{B}$ coordinate is $\sum_{\imath} \gamma_{\imath}\partial/\partial R_{\imath}$. The two differ by the coordinate, $Q_t=i q'_t$, and not by the matrices: $\partial/\partial x_{\imath}$ and $\partial/\partial R_{\imath}$ already name the frame, so the array needs no label to say which is meant. The axis-free spelling of the same sums is the one with the $\mathrm{axf}$ basis operators, and it is the one the body writes.
-
-Over $\mathbb{R}$ the products of the five span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
-
-**The identities the bodies cite.** In the $\gamma$ reading, with $\varepsilon=(1,-1,-1,-1)$ the sign vector of the basis operators,
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
-(\gamma_{\imath})^2=-I_4,\qquad
-\gamma_5^2=I_4,\qquad
-\{\gamma_{\imath},\gamma_5\}=0,
-$$
-$$
-[\gamma_{\imath},\gamma_{\jmath}]=2\gamma_{\imath}\gamma_{\jmath}\quad(\imath\ne\jmath),\qquad
-[\gamma_a,S_{cd}]=\varepsilon_a\delta_{ac}\gamma_d-\varepsilon_a\delta_{ad}\gamma_c,\qquad
-S_{cd}=\tfrac14[\gamma_c,\gamma_d],
-$$
-$$
-\mathrm{tr}(\gamma_{\imath}\gamma_{\jmath})=4\varepsilon_{\imath}\delta_{\imath\jmath},\qquad
-\mathrm{tr}(\gamma_5\gamma_{\imath}\gamma_{\jmath}\gamma_\rho\gamma_\sigma)=-4i\,\epsilon_{\imath\jmath\rho\sigma},
-$$
-$$
-\mathrm{tr}(\gamma_{\imath}\gamma_{\jmath}\gamma_\rho\gamma_\sigma)
-=4\bigl(\varepsilon_{\imath}\delta_{\imath\jmath}\varepsilon_\rho\delta_{\rho\sigma}
--\varepsilon_{\imath}\delta_{\imath\rho}\varepsilon_{\jmath}\delta_{\jmath\sigma}
-+\varepsilon_{\imath}\delta_{\imath\sigma}\varepsilon_{\jmath}\delta_{\jmath\rho}\bigr).
-$$
-The contraction sums follow from the squares. No index is raised: the summed index carries the weight $\varepsilon_{\imath}$, so that $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_{\imath}=4I_4$, $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_{\imath}=-2\gamma_\alpha$, $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_\beta\gamma_{\imath}=4\varepsilon_\alpha\delta_{\alpha\beta}I_4$ and $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\gamma\gamma_\beta\gamma_\alpha\gamma_{\imath}=2\gamma_\gamma\gamma_\beta\gamma_\alpha$.
 ## The $2\times2$ Pauli Representation
 
 **Read last, and not because it is small.** The $2\times2$ display is the algebra itself, not an operator on it. It is placed last because it is best read after both $4\times4$ displays have shown what a matrix of an operator is, and because its matrices are the block of the Pauli display: the object it displays is the one the other two displays act on.
@@ -1163,7 +1084,7 @@ Q_z&Q_y&-Q_x&Q_t
 $$
 Its eight unit matrices are real signed permutations, its stitch is $R_{\mathrm{axf}}=D(L_{\mathrm{axf}})^{\mathsf T}D$ with $D=\operatorname{diag}(1,-1,-1,-1)$, its transpose is the conjugation, and its sixteen products are real. Nothing is chosen but the basis the algebra already carries. This is the display of record for the physics articles of the series, because a formula of general physics distinguishes no spatial direction.
 
-**The Pauli representation comes second.** Its frame is the Peirce basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ of the standard pair, and in it the left matrix is $I_2\otimes\mathsf{M}_2(\tilde Q)$ and the right one $\mathsf{M}_2(\tilde Q)^{\mathsf T}\otimes I_2=\mathsf S L(\tilde Q)^{\mathsf T}\mathsf S^{-1}$. The four left matrices $L_{\mathrm{pau},e_{\imath}}$, the four right matrices $R_{\mathrm{pau},e_{\jmath}}$ and the sixteen basis operators $L_{\mathrm{pau},e_{\imath}}R_{\mathrm{pau},e_{\jmath}}$ are written out. It is the display the gamma literature prints: $\gamma_0=\sigma_1\otimes I_2$, $\gamma_{\imath}=i\sigma_2\otimes\sigma_{\imath}$ and $\gamma_5=-\sigma_3\otimes I_2$, five basis operators of the frame, written in both frames in §*The Legacy Pauli Gamma Formulation*.
+**The Pauli representation comes second.** Its frame is the Peirce basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ of the standard pair, and in it the left matrix is $I_2\otimes\mathsf{M}_2(\tilde Q)$ and the right one $\mathsf{M}_2(\tilde Q)^{\mathsf T}\otimes I_2=\mathsf S L(\tilde Q)^{\mathsf T}\mathsf S^{-1}$. The four left matrices $L_{\mathrm{pau},e_{\imath}}$, the four right matrices $R_{\mathrm{pau},e_{\jmath}}$ and the sixteen basis operators $L_{\mathrm{pau},e_{\imath}}R_{\mathrm{pau},e_{\jmath}}$ are written out. It is the display the gamma literature prints: $\gamma_0=\sigma_1\otimes I_2$, $\gamma_{\imath}=i\sigma_2\otimes\sigma_{\imath}$ and $\gamma_5=-\sigma_3\otimes I_2$, five basis operators of the frame, written in both frames in §*The Clifford Structure*.
 
 **The switch comes between them, and belongs to both.** It is $C_{\Pi}$ and its inverse, of determinant $-\tfrac14$ and normalisation $C_{\Pi}^{\dagger}C_{\Pi}=\tfrac12I_4$, with $L_{\mathrm{axf}}=C_{\Pi}L_{\mathrm{pau}}C_{\Pi}^{-1}$ and $R_{\mathrm{axf}}=C_{\Pi}R_{\mathrm{pau}}C_{\Pi}^{-1}$. It is two $2\times2$ blocks, it carries the eight unit matrices and the sixteen basis operators, and it leaves the trace $4Q_t$ and the determinant $\langle\tilde Q\rangle_{\natural}^2$ alone. What it does not carry is a single entry: the transpose dictionary, the reality of the sixteen arrays and the disappearance of the cross blocks are properties of the axis-free frame, the block form and the monomial five are properties of the Peirce frame.
 

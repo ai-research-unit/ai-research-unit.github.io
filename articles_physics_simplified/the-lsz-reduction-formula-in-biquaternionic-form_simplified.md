@@ -105,6 +105,6 @@ The LSZ formula's amputation is multiplication by the central mass-shell operato
 
 ## What This Simplification Omits
 
-- The introduction's inventory of findings, the derivation of LSZ from asymptotic fields and from the functional integral, the spectral representation and residue section, the section separating established results from interpretation, the closing account of the legacy Pauli and gamma formulation, the summary, the summary of notation, and the further reading.
+- The introduction's inventory of findings, the derivation of LSZ from asymptotic fields and from the functional integral, the spectral representation and residue section, the section separating established results from interpretation, the summary, the summary of notation, and the further reading.
 
 Kept: the four operations and the scope paragraph on which rungs are reduced; the mass-shell operator with the sign argument and the $m=0.7$, $\vec p=(0.3,-0.9,1.1)$, $2.11$, $2.60$, $-0.490000$ check; the mass-fixed/argument-free exclusion; amputation as inversion with the Green's-function normalization; real centrality and the split; the plane wave, momentum delta, $Z$ definition with $2.3$, $0.4$, $-0.7$, $10^{-6}$, $2.3000004$, $2.2999996$; the scalar component count; the momentum action, its square, the residue $\mathcal{A}_{p}+m$, the spin sums, the two signs per leg, chirality, the $10^{-15}$ checks, and the one-sided versus two-sided distinction; and the one-mode ladders with $Z=1$ and the gap.

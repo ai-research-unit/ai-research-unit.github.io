@@ -13,7 +13,7 @@ The source's central displays turn out to be the corpus's own objects, and findi
 
 The conventions are the corpus's and none is redefined. The algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$ satisfying $\vec e_{\imath}^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, and central imaginary unit $i$; the element is $\tilde Q=Q_te_t+\vec Q$ with complex coefficients $Q_{\imath}=q_{\imath}+iq'_{\imath}$. The norm is $\langle\tilde Q\rangle_{\natural}$, the sum of the squares of the four coefficients; the quaternion sign reverses the vector part, the star conjugates the coefficients and reverses the vector part, and the two agree on the scalar part. The two sectors are $\mathbb{B}_{\Psi}=\{\tilde Q:\tilde Q^{*}=\tilde Q\}$ and $\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=-\tilde Q\}$. The algebra is $M_2(\mathbb{C})$ as a real algebra, and the ambient operator algebra is $M_4(\mathbb{C})$, whose real form $M_2(\mathbb{H})$ is what the source means by a quaternionic $2\times2$ algebra with the Dirac algebra as its complexification. These are the subjects of *Algebra and Element Conventions*, *Norm and Pairing Conventions*, *States, Observables and the Born Weight* and *Four-Vectors and the Interval*, and nothing in them is restated here.
 
-**The body is written in the algebra.** An operator is an element acting by multiplication, and a display — a matrix, a block, a column — is named only where the display itself is the object of the sentence, which in this article is wherever the source's equations are being reported. The two displays of one operator, and the one matrix that carries the body's to the source's, are *Matrix Representations Conventions*, §*The Switch Between the Two Frames*; the sixteen two-sided multiplications and the four frame basis operators are ibid., §*The Sixteen Basis Operators in the Peirce Frame*. The source's arrays are read in the display the corpus calls the Pauli one, which is the display of the matrix literature and of the mathematical corpus. The closing section prints, once, the arrays that the body does not.
+**The body is written in the algebra.** An operator is an element acting by multiplication, and a display — a matrix, a block, a column — is named only where the display itself is the object of the sentence, which in this article is wherever the source's equations are being reported. The two displays of one operator, and the one matrix that carries the body's to the source's, are *Matrix Representations Conventions*, §*The Switch Between the Two Frames*; the sixteen two-sided multiplications and the four frame basis operators are ibid., §*The Sixteen Basis Operators in the Peirce Frame*. The source's arrays are read in the display the corpus calls the Pauli one, which is the display of the matrix literature and of the mathematical corpus. The arrays that the body does not print are printed once, in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*.
 
 ## The Source, Its Bundle, and Its Structural Group
 
@@ -256,42 +256,6 @@ Two caveats belong with the record. The first is the word *QFT*: in the source's
 **The claim.** After its Eq. (2) the source asserts a Lorentzian metric $g_{k\imath}$ of inertia $(+,-,-,-)$ invariant under $G$ "due to its general form (2)". §*The Block Matrix, the Meaning of Its Conjugate Transpose, and the Invariant Form That Was Not Reproduced* answers it: on the slice where $B$ is symmetric the source's $G_{+}$ is the ordinary transpose, its condition reads $G^{\mathsf T}\delta\,G=\delta$, the form it fixes is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, and the space of invariant symmetric forms contains no element of inertia $(1,3)$.
 
 **The candidate list, as it was tried.** $\mathrm{diag}(+1,-1,-1,-1)$, $\mathrm{diag}(-1,+1,+1,+1)$, $\mathrm{diag}(+1,+1,-1,-1)$ and its negative, and the split form with the identity in the off-diagonal blocks, all failed $G^{\mathsf T}g\,G=g$ — over sixty random $G$ built from real unit coefficients on the sphere, and at the physical point built from the imaginary coefficients, with residuals between $3$ and $4.4$. Only the unit metric passed, and only on the slice the computation isolates. The arrays are kept for a reader who wants to repeat the search; the body states the outcome and uses none of them.
-
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, and the frame is named on the coordinate.
-
-The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra. This is the only section of the article in which they appear; every operator statement above is written in the algebra or in the basis operators it names.
-
-Here $a,b\in\mathbb{B}$, $L_a$ and $R_b$ are the left and right multiplications, $L_a\tilde{Ξ}=a\tilde{Ξ}$ and $R_b\tilde{Ξ}=\tilde{Ξ} b$, and $c(M)$ is the coefficient matrix of an element $M$ in the basis of the sixteen products.
-
-$$
-\begin{aligned}
-\gamma_0 &= iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x}, &\gamma_1 &= iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\\[2pt]
-\gamma_2 &= iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y}, &\gamma_3 &= iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\\[2pt]
-\gamma_5 &= -iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}.
-\end{aligned}
-$$
-
-The same in the axis-free display:
-
-$$
-\begin{aligned}
-\gamma_0 &= iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x}, &\gamma_1 &= iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\\[2pt]
-\gamma_2 &= iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y}, &\gamma_3 &= iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\\[2pt]
-\gamma_5 &= -iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}.
-\end{aligned}
-$$
-
-Each generator carries one unit $i$, and a product of two carries $i^2=-1$; that sign is where the weight enters, $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ with $\varepsilon=(1,-1,-1,-1)$.
-
-The five are generators, not a basis: the basis is the sixteen products. A single product is a pure tensor; the pure tensors form the seven-dimensional cone $\operatorname{rank}c(M)\le1$, and a general element is a sum of at most four, with $\ell(M)=\operatorname{rank}c(M)$.
-
-The first four are the frame basis operators $C_{\imath}$ of the body, $C_t=iR_{\vec e_x}$ and $C_{\imath}=iL_{\vec e_k}R_{\vec e_y}$, and $\gamma_5$ is the fifth basis operator $\mathsf{V}_{\mathrm{vol}}=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$; the gamma names are the Dirac-algebra names for the same basis operators. The central grading $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ — the difference of the two central idempotents of the complexified algebra, so $\chi^2=e_t$ — is a different object, represented by $\gamma_5$ on the Dirac module.
-
-The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
 
 ## Summary
 

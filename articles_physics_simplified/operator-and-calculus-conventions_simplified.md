@@ -113,6 +113,6 @@ Operators are their elements with the marks unchanged, the right side is the lef
 ## What This Simplification Omits
 
 - The four product-form-norm readings of the gradient (plain, quaternionic, Hermitian, Krein) with their divergence, gradient and curl clauses, the covariant gradient, and the full wording of the no-pair-operator argument.
-- The legacy Pauli gamma section, the Summary of Notation, the Further Reading, and the tabulated operator definitions.
+- The Summary of Notation, the Further Reading, and the tabulated operator definitions.
 
 Kept: the operator table, the tilde-in-subscript rule, the no-traceless and derived-algebra replacement, the dagger and Kraus rules, the renaming theorem with its three limits, the derivative and prime rules including explicit sums and no raised index, the gradient with its conjugate and the $(-,+,+,+)$ d'Alembertian, the only-delta rule against increments and calligraphic names, the two chiral equations with $\nu_m=m$, $4\pi^{2}\nu_m^{2}$, the $E^{2}-\lvert\vec p\rvert^{2}=m^{2}$ symbol condition, the two kernels, and the transposition identity.

@@ -184,20 +184,6 @@ the constructions of the complex octonionic chain algebra and of the split bioct
 
 **Remark (the pattern).** The first and third examples are the same statement at the two rungs $\mathbb{C}\mathrm{l}_2$ and $\mathbb{C}\mathrm{l}_6$: a split system has an odd complex chain dimension, and its chain algebra doubles, whereas the definite system's chain algebra is even-dimensional and simple. The doubling is the algebraic content of a pair of chiralities, and it is the reason the split systems, rather than the biquaternion algebra, are the natural carriers of such a pair.
 
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *Why AXF Matrices instead of Pauli and Gamma Matrices*. The generators carry no frame label: $\gamma_\mu$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_k^2=-I_4$. The frame belongs to the coordinate, not to the array.
-
-The gammas are a frame of $\mathrm{Cl}_{3,0}\cong M_2(\mathbb{C})\cong\mathbb{B}$, not a different algebra.
-
-$$
-\gamma_\mu\mapsto i\vec e_\mu,\qquad \gamma_1\gamma_2\gamma_3\mapsto i,\qquad \gamma_\mu\gamma_\nu\mapsto-\vec e_\mu\vec e_\nu .
-$$
-
-The native object is the triple $(\vec e_x,\vec e_y,\vec e_z)$ of quaternion units; a generator is one of them multiplied by $i$, and a bivector is the product of two of them.
-
-The dictionary is complex-linear; over $\mathbb{R}$ the frame is $\mathrm{Cl}_{3,0}(\mathbb{R})\cong M_2(\mathbb{C})$, and its complexification is $\mathrm{Cl}_{3}(\mathbb{C})\cong M_2(\mathbb{C})\times M_2(\mathbb{C})$.
-
 ## Summary
 
 The classical real number systems are the Clifford algebras of low-dimensional quadratic forms: $\mathbb{C}=\mathrm{Cl}_{0,1}$, the split complex numbers $\mathbb{C}_{\mathrm{spl}}=\mathrm{Cl}_{1,0}$, the dual numbers $\mathbb{C}_{\mathrm{dln}}$ the degenerate one-dimensional Clifford algebra, the quaternions $\mathbb{H}=\mathrm{Cl}_{0,2}$, the four-dimensional split quaternions, which are the two two-dimensional Clifford algebras $\mathrm{Cl}_{1,1}\cong\mathrm{Cl}_{2,0}\cong M_2(\mathbb{R})$, the eight-dimensional $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}=\mathrm{Cl}_{0,3}\cong\mathbb{H}\times\mathbb{H}$, and the biquaternions $\mathbb{B}=\mathrm{Cl}_{3,0}=\mathbb{C}\mathrm{l}_2\cong M_2(\mathbb{C})$. In each case the Clifford form is the negative of the composition norm on the generators, and the properties of the system follow from the sign of that form: a definite form gives a division algebra, an indefinite form gives an algebra with zero divisors, and a degenerate form gives a radical and the dual numbers.

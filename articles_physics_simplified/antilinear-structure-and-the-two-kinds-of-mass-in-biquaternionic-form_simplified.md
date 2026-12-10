@@ -88,6 +88,6 @@ A mass is a pairing with a conjugate and the involution chosen is the kind of ma
 
 ## What This Simplification Omits
 
-- The full involution table in the opening section, the section on why the Dirac mass is not a self-pairing, the four levels of the name "charge conjugation", the legacy Pauli gamma formulation, the summary, the notation table and the further reading.
+- The full involution table in the opening section, the section on why the Dirac mass is not a self-pairing, the four levels of the name "charge conjugation", the summary, the notation table and the further reading.
 
 Kept: the claim; the symbol list; the mass-as-pairing argument; the involution list; the Dirac/Majorana component counts $8$ and $4$; the transform's reflection reading; the two Dirac equations with their Klein–Gordon consequence; the Majorana Lagrangian with the $\vec e_x^2=-e_t$ reason for the h.c.; the two-mass contrasts; the two-real-structures comparison including kinetic respect; the $\mathcal{C}$ formula and its involutivity; the algebra-level equation, its two-frequency ansatz and its two $16$-real-equation displays; both nullity tables; the two misreadings and the corrected diagnosis; the four uses of the antilinear structure; and the empirical gap.

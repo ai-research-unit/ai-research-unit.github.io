@@ -53,6 +53,6 @@ The graviton is not a material biquaternion but a frame perturbation, carrying a
 
 ## What This Simplification Omits
 
-- The explicit Christoffel, Ricci and Einstein component displays; the fermionic coupling; the external frame-with-connection variant; the legacy Pauli-gamma formulation; the notation table and further reading.
+- The explicit Christoffel, Ricci and Einstein component displays; the fermionic coupling; the external frame-with-connection variant; the notation table and further reading.
 
 Kept: the claim; the symbol list; the standard theory with the wave equation and the $16\pi G$; the three reasons the graviton is not a biquaternion; the frame map's surjectivity and count; the redundancy's shape and origin; the plane-wave curvatures; the supplied/not-supplied boundary and open questions; every non-claim.

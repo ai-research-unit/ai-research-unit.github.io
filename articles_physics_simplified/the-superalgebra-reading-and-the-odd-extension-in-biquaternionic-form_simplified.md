@@ -105,6 +105,6 @@ The graded commutator makes the ambient algebra a Lie superalgebra with the biqu
 
 ## What This Simplification Omits
 
-- The introduction's map of companion articles, the module-and-action section, the proof of the bracket's parity with its filtration argument, the worked verification details, the section on the legacy Pauli gamma formulation with the coefficient matrices, the summary, the summary of notation, and the further reading.
+- The introduction's map of companion articles, the module-and-action section, the proof of the bracket's parity with its filtration argument, the worked verification details, the summary, the summary of notation, and the further reading.
 
 Kept: the graded bracket with the three inclusions and the grade table with dimensions $8+8$; the star's properties and the bracket identity with the $16$ and $256$ checks; the Koszul-sign comparison on $v_{0},v_{1}$ and the imaginary-Hamiltonian argument; both pairings, the nilpotent family $v(1-i\omega)$ with $\omega^{2}=-1$, the sign difference on a vector, the adjacency argument, and the explicit $su$ computation with the parity condition; the Grassmann envelope with its open naturality, the native one-mode parity, $A=\mathbb{B}\oplus\mathbb{B}u$, the form and the two-copies argument; and the limits.

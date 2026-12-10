@@ -169,6 +169,6 @@ In biquaternion form two-dimensional bosonization is the correspondence between 
 
 ## What This Simplification Omits
 
-- The introduction's five findings in full, the section-by-section roadmap, the Schwinger model illustration, the legacy Pauli/gamma formulation, and the summary, notation and further reading.
+- The introduction's five findings in full, the section-by-section roadmap, the Schwinger model illustration; the summary, notation and further reading.
 
 Kept: the arena's two generator actions with their squares, anticommutator and product; the label's two values with the multiplication table; the field and boson definitions; the coefficient conjugation's three statements with the four-dimensional contrast; both current components with their reduction; the boxed dictionary with the cutoff and normal-ordering caveat; the two divergences with the norm-versus-d'Alembertian remark; the axial current and the weighted-dual remark; the counting with the "what it is not" list and the objection; the mass equation, the arena mass with $\vec e_y$, the mass bilinear and its cosine image with $\beta=2\sqrt\pi$; the phase shift, the scalar/pseudoscalar argument and the four-dimensional failure; the anomalous trace and the central-charge matching with what it forbids; the Schwinger term; the vertex dimensions with $\beta=2\sqrt\pi$ giving $\tfrac12$ and $1$; the commuting/anticommuting remark; the Sugawara tensor; and the non-abelian status paragraph.

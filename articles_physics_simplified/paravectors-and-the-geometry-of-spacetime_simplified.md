@@ -91,7 +91,7 @@ It adds a real time — the null cone is a cone in a four-dimensional real space
 - The corpus's $\wedge$ is not the exterior product of $\Lambda^{2}\mathbb{C}^{4}$.
 - The product of two non-collinear proper velocities is not a proper velocity; the naive product is the standard trap.
 - The composite of two boosts is not a boost unless they commute.
-- The gamma matrices of the legacy section are basis operators, not elements, and carry no frame label.
+- The gamma matrices are basis operators, not elements, and carry no frame label.
 
 ## Five-Sentence Summary
 
@@ -107,6 +107,6 @@ Reading the biquaternions as paravectors gives spacetime a real time and turns t
 
 ## What This Simplification Omits
 
-- The detailed proof steps of the boost rule beyond the two-part argument, the legacy Pauli and gamma section with its basis-operator displays, and the Summary of Notation and Further Reading.
+- The detailed proof steps of the boost rule beyond the two-part argument; the Summary of Notation and Further Reading.
 
 Kept: the anticommutation with $2\delta_{j\imath}e_t$; the paravector space as a real span and its identification with $\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi=i\mathbb{B}_\Psi$; all three squares with their signs; the norm product with $e_t$ and the material sign reversal; the timelike/lightlike/spacelike agreement and the shared null cone; both conjugations with their actions and the $i^{\natural}=i$, $i^{*}=-i$ difference; the $ip^{\natural}$ dictionary and the parity-reflected dual; the coordinate correspondence with $r'_t$; the boost rule with both parts, the anticommutation and squaring arguments, the operator reading and the two savings; the proper velocity with the unimodularity and the $ic\tilde V_{\Phi,\mathrm p}^{\natural}$ relation; the rotor as a paravector with the half-angle identities; the $\binom{4}{2}=6$ planes, both triples, the $\mathbb{B}_V$ identification and the sector-union reading; $F=\vec E+ic\vec B$ against $\tilde F=i\vec E-c\vec B$ with the normalisation; the full grading table; the dual $ip=p_ti-\vec p$ and the reflected event; the $\mathrm{Cl}_{3,0}\cong\mathrm{Cl}^{+}_{1,3}$ renaming with its cost and saving; the wedge caution with $-\vec p\times\vec q$; the composition law with the $0.5c$/$0.4c$ example, $1.2599$ and $0.34641$; the polar word, the Wigner rotation at $6.40^{\circ}$ about $-\vec e_z$ and the collinear formulas for $\beta$ and $\gamma$; the standard trap; and the three additions with the not-a-different-theory disclaimer.

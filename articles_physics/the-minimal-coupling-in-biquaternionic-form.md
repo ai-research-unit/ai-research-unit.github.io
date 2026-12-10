@@ -7,7 +7,7 @@
 
 The **minimal coupling** is the statement that a symmetry which holds *globally* — the same at every point of spacetime — can be promoted to a symmetry which holds *locally*, from point to point, at the price of introducing a new field, the **connection**, and of replacing the ordinary derivative by a **covariant derivative**. The field strength of the new field is then the **curvature** of the connection. This article develops that principle inside the biquaternion algebra $\mathbb{B}$ of *Algebra and Element Conventions*, in the notation of the companion articles.
 
-**The article writes its operators as actions.** Where the corpus names an operator, the page writes what the operator does to an element: the action $\tilde Q\mapsto a\tilde Q b$, a product of two elements of $\mathbb{B}$, and no operator symbol stands between the reader and that product. Two names are kept. The first is the covariant derivative $D$, whose action is displayed once and used thereafter. The second is the **Dirac adjoint** $\bar{\tilde{Ξ}}=\tilde{Ξ}^*i\vec e_x$, which is kept because it is a pairing of two states and not an action on one. The basis operators of the frame appear, with their frame names, only in §*The Legacy Pauli Gamma Formulation*; the reasons for writing the action rather than the basis operator are those of *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*.
+**The article writes its operators as actions.** Where the corpus names an operator, the page writes what the operator does to an element: the action $\tilde Q\mapsto a\tilde Q b$, a product of two elements of $\mathbb{B}$, and no operator symbol stands between the reader and that product. Two names are kept. The first is the covariant derivative $D$, whose action is displayed once and used thereafter. The second is the **Dirac adjoint** $\bar{\tilde{Ξ}}=\tilde{Ξ}^*i\vec e_x$, which is kept because it is a pairing of two states and not an action on one. The basis operators of the frame appear, with their frame names, only where the display is the subject, in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*; the reasons for writing the action rather than the basis operator are those of *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*.
 
 **Two Dirac equations, not one.** The corpus carries the one-sided chiral pair, two elements $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$ with one equation each, and the two-sided single equation on the algebra. The pair writes the value read by the test as a splitting of the field; the two-sided equation writes it as a multiplication on the right, and its mass term carries a coefficient conjugation. The subscript takes its two values from *Special Element Conventions*, §*The Chirality Convention*: $L$ for the value minus one of the chirality basis operator, $R$ for the value plus one. This article uses the pair for the making local and records the two-sided form in the section on the mass term, where the two are set side by side. They are related by the real-linear dictionary $A$ of *The Free Dirac Equation in Biquaternionic Form* and are not the same operator.
 
@@ -365,7 +365,7 @@ which vanishes identically only when $m=0$. The factors are reduced in the secon
 
 Two things should be said about this, one established and one open.
 
-- **Established.** The computation is elementary and exact. It was checked by direct computation on superpositions of on-shell plane waves, in the display of §*The Legacy Pauli Gamma Formulation*: the unweighted sum reproduces $2im\,\bar{\tilde{Ξ}}(\tilde{Ξ}(-i\vec e_z))$ exactly, up to the overall sign carried by the convention for the mass term, whereas the metric-weighted sum is not proportional to it at all — its ratio to the right-hand side varies with the superposition, which is how the redundant metric announces itself. At $m = 0$ both currents are conserved. It is the biquaternion form of the familiar fact that a mass term linear in the field preserves fermion number and breaks the axial symmetry, whereas a mass term that pairs a field with its conjugate — a Majorana-type mass — would break the continuous $\mathrm{U}(1)$ itself. The latter is a statement about the algebra's real structure $\flat = -{\tilde{Ξ}}^{*}$, which is not the Dirac mass. The two-sided equation of the preceding paragraph is not that pairing: it is the representation in which the Dirac mass is a multiplication on the right, and its conjugation belongs to the real-linear dictionary, not to the real structure $\flat$.
+- **Established.** The computation is elementary and exact. It was checked by direct computation on superpositions of on-shell plane waves, in the display of the two-sided equation: the unweighted sum reproduces $2im\,\bar{\tilde{Ξ}}(\tilde{Ξ}(-i\vec e_z))$ exactly, up to the overall sign carried by the convention for the mass term, whereas the metric-weighted sum is not proportional to it at all — its ratio to the right-hand side varies with the superposition, which is how the redundant metric announces itself. At $m = 0$ both currents are conserved. It is the biquaternion form of the familiar fact that a mass term linear in the field preserves fermion number and breaks the axial symmetry, whereas a mass term that pairs a field with its conjugate — a Majorana-type mass — would break the continuous $\mathrm{U}(1)$ itself. The latter is a statement about the algebra's real structure $\flat = -{\tilde{Ξ}}^{*}$, which is not the Dirac mass. The two-sided equation of the preceding paragraph is not that pairing: it is the representation in which the Dirac mass is a multiplication on the right, and its conjugation belongs to the real-linear dictionary, not to the real structure $\flat$.
 - **Open, and left open.** Whether the symmetry that rotates the two parts named by the subscript can be *made local*, and whether the framework's central-element structure supplies anything analogous to the would-be Goldstone statement for the axial breaking, is not decided here. A local axial symmetry, if it exists, is a question for the non-abelian extension, where the phase no longer commutes with the algebra.
 
 ## An External Construction That Gets a Local U(1) Without Frames
@@ -403,53 +403,6 @@ What the external construction gives this article is therefore not a new result 
 6. **The local complex structure and the connection.** The framework already makes the complex structure local — the speed of light $c = 1/\sqrt{\epsilon\mu}$ varies with the medium, and so does the $i r'_t$ structure. Is that local *frame* related to the local *phase* of the minimal coupling? Both are "local structures" in the same algebra, but no relation between them is established here, and the suggestion is recorded only as a question.
 
 7. **Empirical content.** As everywhere in the framework, the unresolved question is whether any of this yields a prediction distinguishing it from standard connection theory. The minimal coupling as presented is a reformulation; the framework-level question of empirical contact remains open.
-## The Legacy Pauli Gamma Formulation
-
-The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, and the frame is named on the coordinate.
-
-The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra. They are the only place in the article where a $\gamma$ symbol is used.
-
-$$
-\gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad \gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad \gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad \gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad \gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z} .
-$$
-
-The same in the axis-free display:
-
-$$
-\gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\quad \gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\quad \gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\quad \gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\quad \gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z} .
-$$
-
-The factors of $i$ are reduced before the squares are read, $i^2=-1$:
-
-$$
-\gamma_0^2=i^2L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x^2}=(-1)(+1)(-1)I_4=I_4,\qquad
-\gamma_{\imath}^2=i^2L_{\mathrm{pau},\vec e_k^2}R_{\mathrm{pau},\vec e_y^2}=(-1)(-1)(-1)I_4=-I_4,
-$$
-
-In the axis-free display:
-
-$$
-\gamma_0^2=i^2L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x^2}=(-1)(+1)(-1)I_4=I_4,\qquad
-\gamma_{\imath}^2=i^2L_{\mathrm{axf},\vec e_k^2}R_{\mathrm{axf},\vec e_y^2}=(-1)(-1)(-1)I_4=-I_4,
-$$
-
-so the frame carries the Lorentzian sign pattern. With ${\imath},\jmath\in\{0,1,2,3\}$ in this section only, the five basis operators satisfy
-
-$$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad \varepsilon=(1,-1,-1,-1),\qquad
-\{\gamma_{\imath},\gamma_5\}=0,\qquad
-\gamma_5^2=I_4,\qquad
-\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3 .
-$$
-
-The last identity fixes the sign: $\gamma_0\gamma_1\gamma_2\gamma_3=-i\gamma_5$, so the product of the four generator basis operators is the chirality basis operator up to the central factor.
-
-$\gamma_5$ is the chirality basis operator $\xi=-iR_{\mathrm{pau},\vec e_z}$ used in the body, since $L_{\mathrm{pau},e_t}=I$. The central grading $\xi_{\mathrm{ad}}=i\tilde{Ζ}_{\mathrm{ad}}$, with $\tilde{Ζ}_{\mathrm{ad}}$ the adjoined central root of $-e_t$ so that $\tilde{Ζ}_{\mathrm{ad}}^2=-e_t$ and $\xi_{\mathrm{ad}}^2=e_t$, is a different object: being central it is the difference of the two central idempotents of the complexified algebra, and $\gamma_5$ is its representative on the Dirac module.
-
-The correspondence with the matrix algebra is complex-linear. Over $\mathbb{R}$ the products of the four generator basis operators, with real coefficients, span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$, and the basis operators $L_aR_b$ with $a,b$ in the real quaternion algebra span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$; with biquaternion parameters the basis operators span all of $\mathrm{Cl}_{1,3}(\mathbb{C})\cong M_4(\mathbb{C})$.
-
-**The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
-
 ## Summary
 
 The minimal coupling in biquaternionic form begins with the **centre** of the biquaternion algebra. The centre is the complex scalar subspace $\mathbb{B}_{C}$, whose $*$-unitary part is $\mathrm{U}(1)$. A constant central phase $\tilde{Ξ} \mapsto \digamma_{\mathrm{cph}}\tilde{Ξ}$ is a symmetry of the one-sided chiral pair, massive or massless, because a central constant passes through the gradient and through the linear mass term.
