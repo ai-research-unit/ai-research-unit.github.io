@@ -163,7 +163,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-with massless limit $\tilde\nabla_\Phi\tilde{Ξ} = 0$. Both members act on the algebra by left multiplication, and the mass couples the two letters off-diagonally: this is the one-sided statement.
+with massless limit $\tilde\nabla_\Phi\tilde{Ξ} = 0$. Both members act on the algebra by left multiplication, and the mass couples the two letters: this is the one-sided statement.
 
 The same pair, read with the letters. What the letters add is the reading of the field into its two parts, and the reading is a right multiplication: it commutes with every left multiplication, hence with the gradient. The free equation stays first order in one field,
 

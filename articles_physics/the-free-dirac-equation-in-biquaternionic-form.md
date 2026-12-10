@@ -52,7 +52,7 @@ $$
 
 for a field of mass $m$. The gradient differentiates with respect to the coordinates $R_{\imath}$ and carries the unit of an inverse length, so the term it is equated to carries that unit as well: $m$ alone carries a mass, and $\nu_m$ carries the inverse length. The quotient $1/(2\pi\nu_m)=\frac{1}{2\pi m}$ is the length of one radian of the mass phase. The parameter $\alpha$ of the harmonic amplitude equation is an inverse length in both entries, and it writes them as $\nu_t^{\prime}$ and $\nu_m$. Here $\nu_t^{\prime}=E$ is the energy length.
 
-The field is one element $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ of $\mathbb{B}$, and its two parts are the two components that the subscript names. Each line applies the gradient to one component and equates the result to a multiple of the other: the gradient is off-diagonal in the pair, and $\nu_m$ is the coefficient that relates the two. The mass multiplies on the left and is central, so it keeps the value: it relates the two components without moving anything across.
+The field is one element $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ of $\mathbb{B}$, and its two parts are the two components that the subscript names. Each line applies the gradient to one component and equates the result to a multiple of the other: the gradient carries one value into the other, and $\nu_m$ is the coefficient that relates the two. The mass multiplies on the left and is central, so it keeps the value: it relates the two components without moving anything across.
 
 At $m=0$, that is $\nu_m=0$, the pair decouples into two one-sided equations, one for each letter of the pair:
 

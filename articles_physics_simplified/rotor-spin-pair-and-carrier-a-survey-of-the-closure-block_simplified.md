@@ -41,7 +41,7 @@ $$
 
 verified to $4.4\times10^{-15}$ on one hundred random pairs, with $\tilde\Xi_L\in S_+$ and $\tilde\Xi_R\in S_-$. So the norm of a bispinor is twice its pairing, and the pairing is the only place a norm can live: a mass term of a spin-half field cannot be a modulus of one value, which is zero at every point, but must couple two values. This is the one thing the closure does not repair, and the three carriers behave in three different ways under the operation a field theory needs most: on the centre the norm is a complex square (a modulus on the two real copies, not on the complex plane they span), on the material sector it is real and indefinite (a modulus that can have either sign), and on the ideals it is zero (a modulus only through a pair).
 
-The boundary of the pairing reading: the two Peirce ideals are isomorphic copies of one module and the copy index is not a chirality; the chiral pairing is between a value and its conjugate space. The entry claims only the shape — a spin-half mass is off-diagonal in whatever two-slot structure the field is written in.
+The boundary of the pairing reading: the two Peirce ideals are isomorphic copies of one module and the copy index is not a chirality; the chiral pairing is between a value and its conjugate space. The entry claims only the shape — a spin-half mass pairs the two slots of whatever two-slot structure the field is written in.
 
 ### 4. The four closures read one at a time
 

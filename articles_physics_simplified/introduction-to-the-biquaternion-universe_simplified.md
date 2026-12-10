@@ -9,7 +9,7 @@
 
 ### One algebra, two sectors
 
-The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is an eight-dimensional real space. At each point of the curved universe the complexified tangent space is a copy of it, and a point of that copy is one biquaternionic coordinate
+The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is an eight-dimensional real space. At each point of the curved universe the complexified tangent space is a copy of it — the base being a manifold with a metric is adopted rather than derived, since the algebra supplies the copy at a point and nothing in it selects a metric on the base — and a point of that copy is one biquaternionic coordinate
 
 $$
 \tilde{Q} = Q_t e_t + \vec Q = Q_t e_t + Q_x \vec e_x + Q_y \vec e_y + Q_z \vec e_z,

@@ -197,7 +197,7 @@ $$
 \Box_\Phi\tilde{Ξ}_{L} = 4\pi^{2}\nu_m^{2}\tilde{Ξ}_{L} ,
 $$
 
-and likewise for $\tilde{Ξ}_{R}$ from the first member, so the pair sits on the physical mass shell. The order matters, and it is exactly what *one-sided* means: both gradients act from the left, $\tilde\nabla_\Phi$ and then $(\tilde\nabla_\Phi)^{\natural}$, so that their product is the scalar $\Box_\Phi$ and the two members combine. This is the form every article in the series uses, and it is the sense in which the mass is off-diagonal in the value: it is a coupling *between* the two parts, not a conjugation of either.
+and likewise for $\tilde{Ξ}_{R}$ from the first member, so the pair sits on the physical mass shell. The order matters, and it is exactly what *one-sided* means: both gradients act from the left, $\tilde\nabla_\Phi$ and then $(\tilde\nabla_\Phi)^{\natural}$, so that their product is the scalar $\Box_\Phi$ and the two members combine. This is the form every article in the series uses, and it is the sense in which the mass pairs the two parts: it is a coupling *between* them, not a conjugation of either.
 
 ### Why the Dirac Mass Is Not a Self-Pairing
 

@@ -7,7 +7,7 @@
 
 Every result in the read-list articles is a statement about one fixed algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, evaluated at one point — that is, about the flat tangent copy there. The biquaternion norm, $SU(2)$, the rotor conjugation, the light cone as the zero-divisor set, the decomposition $\mathbb{B} = \mathbb{B}_{\Psi} \oplus \mathbb{B}_{\Phi}$ — all of them are pointwise and flat. The wave equations written with them presuppose a global coordinate system $(i r'_t,\,r_x,\,r_y,\,r_z)$ carrying a distinguished imaginary time.
 
-This article is about what happens when the spacetime in which those equations are written is curved. It is not a report of a finished construction. Its subject is a boundary: what the flat machinery extends to, what a curved metric can be made to do inside the algebra, and where the programme stops.
+This article is about what happens when the spacetime in which those equations are written is curved. That the base is a manifold with a metric is adopted here, not derived: the algebra supplies the copy at a point, and nothing in it selects a metric on the base. It is not a report of a finished construction. Its subject is a boundary: what the flat machinery extends to, what a curved metric can be made to do inside the algebra, and where the programme stops.
 
 Three claims organise the discussion, and they are worth stating at the outset, because the prose of the framework elsewhere can suggest more than has been built.
 

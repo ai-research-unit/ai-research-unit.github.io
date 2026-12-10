@@ -63,7 +63,7 @@ The two lines act on the element and contain no matrix generator. What the readi
 |---|---|---|
 | Equation | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_p}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_{m_p}\tilde{Ξ}_{R}$ | the same two lines |
 | Field | $(\tilde{Ξ}_{L},\tilde{Ξ}_{R})\in\mathbb{B}\oplus\mathbb{B}$, two elements | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}\in\mathbb{B}$, two values |
-| Mass | the off-diagonal coupling of the two entries | the same coefficient, off-diagonal in the two values |
+| Mass | the coupling of the two entries | the same coefficient, pairing the two values |
 | Operator | left multiplication by the gradient and its quaternion conjugate, one on each entry | the same two, $\Box_\Phi$ on each value after the two lines are composed |
 | Chirality | the entry | the value carried by each part |
 | Use | the definition, the mass term, the mass shell | the charge, the charge value, the bilinears |
@@ -232,7 +232,7 @@ The table sorts the proton's properties by the status they have in the framework
 |---|---|---|
 | Spin-$\tfrac12$ content | Represented (forced once modelled) | the algebra's single simple carrier; the left multiplications act on each value with weights $\pm\tfrac12$ |
 | Spin states, observables, Born rule | Derived | the states of $\mathbb{B}_{\Psi}$; $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ |
-| Mass term is off-diagonal in the two values; real structure acts $+1/-1$ on $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ | Derived | the linear pair of the two values; $\tilde{Ξ}^{\flat}=-\tilde{Ξ}_{+}+\tilde{Ξ}_{-}$ |
+| Mass term is pairing the two values; real structure acts $+1/-1$ on $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ | Derived | the linear pair of the two values; $\tilde{Ξ}^{\flat}=-\tilde{Ξ}_{+}+\tilde{Ξ}_{-}$ |
 | Vector-like charge element $Ϙ=ϙ\,e_t$ for a massive field | Derived | mass selection rule $ϙ_L=ϙ_R$, from the covariance of the mass term |
 | Conserved current, an element of $\mathbb{B}_{\Phi}$ | Quoted (framework) | the sesquilinear commutator of *Product and Form Conventions*, §*The Twelve Products and Their Names*: $\tilde J_{\Phi}=i[\tilde{Ξ}^*(\tilde\nabla_\Phi\tilde{Ξ})-(\tilde\nabla_\Phi\tilde{Ξ}^*)\tilde{Ξ}]$ |
 | Electric charge generator is the central $\mathrm{U}(1)$ | Derived | $\mathbb{B}_{C}$ central; the $\mathrm{SU}(2)$ generators have imaginary or half-integer values |

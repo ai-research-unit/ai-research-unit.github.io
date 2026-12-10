@@ -37,7 +37,7 @@ $$
 Why the order decides the power: a left multiplication keeps the value of what it meets, and the gradient is a left
 multiplication, so nothing in a **first-order** equation carries one value into another. A pair whose letters name
 values must put the mass on the right, $\tilde\Xi_L\,i\vec v$; a pair with a central coefficient on the left is a
-factorisation whose letters name components. Either way the fermion mass is **off-diagonal** and linear in $\nu_m$. In a **second-order** equation the operator is central and scalar and mixes no
+factorisation whose letters name components. Either way the fermion mass **pairs the two values** and is linear in $\nu_m$. In a **second-order** equation the operator is central and scalar and mixes no
 two coefficients, so the mass can be a scalar multiple of the identity — diagonal in every basis — and carries $\nu_m^{2}$.
 
 ### 3. Proca: the condition is a consequence
@@ -136,11 +136,11 @@ from Petiau; Barut's formula and the moduli ratio $7.464$ are empirical; and no 
 
 ## Five-Sentence Summary
 
-The four free equations are one gradient read on four carriers: a four-vector, a pure vector, a general element and the centre. The mass coefficient is $2\pi\nu_m$ at first order and its square $4\pi^{2}\nu_m^{2}$ at second order, because a left multiplication cannot cross a value and so the fermion mass must be off-diagonal while the boson mass may be diagonal. Proca's divergence forces the Lorenz condition while Maxwell's is an identity, and that single coefficient is the whole difference between a constraint and a redundancy. There is one dispersion relation, $k^{2}=4\pi^{2}\nu_m^{2}$, and the four counts three, two, four, one are two kernel dimensions and two carrier dimensions, not one list. Where the mass itself comes from the layer does not say, and the Petiau closure turns that gap into an eigenvalue problem and a nonlinear dynamics rather than into a value.
+The four free equations are one gradient read on four carriers: a four-vector, a pure vector, a general element and the centre. The mass coefficient is $2\pi\nu_m$ at first order and its square $4\pi^{2}\nu_m^{2}$ at second order, because a left multiplication cannot cross a value and so the fermion mass must pair the two values while the boson mass may act on each carrier alone. Proca's divergence forces the Lorenz condition while Maxwell's is an identity, and that single coefficient is the whole difference between a constraint and a redundancy. There is one dispersion relation, $k^{2}=4\pi^{2}\nu_m^{2}$, and the four counts three, two, four, one are two kernel dimensions and two carrier dimensions, not one list. Where the mass itself comes from the layer does not say, and the Petiau closure turns that gap into an eigenvalue problem and a nonlinear dynamics rather than into a value.
 
 ## One-Sentence Version
 
-The free layer's four equations are one operator on four carriers with one mass wave number, and the only things that actually distinguish them are what the operator acts on and whether the mass term is diagonal or off-diagonal.
+The free layer's four equations are one operator on four carriers with one mass wave number, and the only things that actually distinguish them are what the operator acts on and whether the mass term pairs two values or acts within one carrier.
 
 ## What This Simplification Omits
 

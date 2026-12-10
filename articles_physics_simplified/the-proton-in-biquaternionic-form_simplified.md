@@ -73,7 +73,7 @@ The transformations preserving both superpositions form the two-parameter group 
 
 | Status | Proton properties |
 |---|---|
-| derived | spin states and Born rule from $\mathbb{B}_\Psi$; the mass term off-diagonal in the two values; the vector-like charge element $\mathsf{Q}=\varkappa e_t$ from the mass selection rule; the central $\mathrm{U}(1)$ as electric-charge generator; conservation of the charge under the framework's own mass |
+| derived | spin states and Born rule from $\mathbb{B}_\Psi$; the mass term pairing the two values; the vector-like charge element $\mathsf{Q}=\varkappa e_t$ from the mass selection rule; the central $\mathrm{U}(1)$ as electric-charge generator; conservation of the charge under the framework's own mass |
 | represented, forced once modelled | the spin-$\tfrac12$ content — the single simple carrier with left-multiplication weights $\pm\tfrac12$ |
 | represented, a parameter | the mass $m_p$; the charge value $\varkappa_p=+1$ |
 | outside | $\lvert\varkappa_p\rvert=\lvert\varkappa_e\rvert$ with opposite signs; charge quantisation; compositeness and $uud$; the triplet index; confinement; $g_p\approx5.586$; baryon number; empirical contact |

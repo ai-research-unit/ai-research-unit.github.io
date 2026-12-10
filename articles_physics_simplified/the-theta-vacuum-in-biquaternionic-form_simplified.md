@@ -49,7 +49,7 @@ The value space is supplied, not imported: a superposition of sectors requires a
 
 ### 3. The angle as the phase of a determinant
 
-A central fluctuation operator $S^{(2)}=\kappa e_t$ has a determinant that factors — on the two-complex-dimensional module it is $\kappa^2$, real and positive for a positive operator, its logarithm the central scalar entering the effective action. A non-central operator has a determinant that does not factor and acquires a phase; the chirality-off-diagonal Dirac mass is the instance, being a right multiplication that mixes the two minimal left ideals, and the determinant of the family $\mathcal{D}$ has a phase given by the eta invariant, the spectral asymmetry of the family.
+A central fluctuation operator $S^{(2)}=\kappa e_t$ has a determinant that factors — on the two-complex-dimensional module it is $\kappa^2$, real and positive for a positive operator, its logarithm the central scalar entering the effective action. A non-central operator has a determinant that does not factor and acquires a phase; the chirality-mixing Dirac mass is the instance, being a right multiplication that mixes the two minimal left ideals, and the determinant of the family $\mathcal{D}$ has a phase given by the eta invariant, the spectral asymmetry of the family.
 
 The link: for an operator family whose parameter is a background configuration, the phase of the determinant is the weighted count of spectral crossings, and the topological charge is what the phase counts, with $\theta_{\mathrm{vac}}$ the coefficient of that phase. So the conformal anomaly is the *modulus* statement about the same determinant and the theta angle is the *phase* statement: one determinant, two anomalous interpretations.
 

@@ -31,7 +31,9 @@ Wess–Zumino term below condensation. $\theta_{4}$ is unobservable because the 
 ### 4. The axioms
 
 Algebra, derivative $\partial/\partial R_{\imath}$, single-valuedness, unit metric: statements about the tangent space at a point,
-not about the content. Single-valuedness is automatic for the case's fields and idle, not violated.
+not about the content. Single-valuedness is automatic for the case's fields and idle, not violated. The base of
+points is adopted, not derived, and the copies globalise to a bundle of algebras, which the series records as not
+constructed.
 
 ### 5. What would break
 

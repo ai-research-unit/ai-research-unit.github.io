@@ -80,7 +80,7 @@ are four readings of it.
 value of what it meets — a product takes the value of its right factor, so $(\tilde a\tilde X)\vec e_z=\tilde a(\tilde X\vec e_z)$ (*Matrix Representations Conventions*), and the gradient is a left multiplier. So in a
 **first-order** equation nothing written on the left can carry one value into another: a pair whose two letters name
 values must put the mass on the right, $\tilde\Xi_L\,i\vec v$, and a pair with a central coefficient on the left has
-its letters name components and is a factorisation. Either way the fermion's mass is **off-diagonal** — it relates two
+its letters name components and is a factorisation. Either way the fermion's mass **pairs the two values** — it relates two
 components — and it carries one power of $\nu_m$. In the **second-order** equation the operator is central and scalar,
 $\Box_\Phi$ multiplies each coefficient and mixes no two, so the mass is a scalar multiple of the identity — diagonal in
 every basis, and the word says only that — and no value has to be crossed; it carries $\nu_m^{2}$. Applying the conjugate gradient to the pair is what
@@ -512,8 +512,8 @@ $\tilde\nabla_\Phi\tilde F=4\pi^{2}\nu_m^{2}\tilde A_\Phi$ with $\tilde F$ the v
 and its divergence forces the Lorenz condition because the d'Alembertian is central and scalar and cannot produce a
 vector; Maxwell is the same equation with the mass term deleted, and the same computation becomes an identity, so the
 condition changes from a consequence into a choice of representative; the Dirac pair is the same gradient applied to a
-general element and equated, component to component, to the mass coefficient times the other component, with the mass
-off-diagonal because a left multiplication cannot cross a value; Klein–Gordon is the square, and its carrier is the one
+general element and equated, part to part, to the mass coefficient times the other part, the mass pairing the two
+values because a left multiplication cannot cross a value; Klein–Gordon is the square, and its carrier is the one
 complex number of the centre.
 
 Three consequences are worth the article. The coefficient of the second-order equation is the square of the

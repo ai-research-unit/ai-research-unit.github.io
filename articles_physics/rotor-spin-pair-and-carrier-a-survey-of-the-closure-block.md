@@ -264,7 +264,7 @@ verified to $4.4\times10^{-15}$ on one hundred random pairs. Each term on the ri
 
 The reading. A mass term of a spin-half field cannot be a modulus, because a modulus of one value is zero at every point; it must couple two values, and the only invariant coupling available is the pairing. This is the strongest single statement of the section, and it is exact rather than approximate: the vanishing is an identity.
 
-The boundary of the reading. The two Peirce ideals are copies of one module, and the copy index is not a chirality; the chiral pairing is between a value and its conjugate space, not between the two Peirce summands. The pairing statement above holds for both readings because both are a pairing of two slots, and the entry does not identify the two. What the entry claims is the shape: a spin-half mass is off-diagonal in whatever two-slot structure the field is written in.
+The boundary of the reading. The two Peirce ideals are copies of one module, and the copy index is not a chirality; the chiral pairing is between a value and its conjugate space, not between the two Peirce summands. The pairing statement above holds for both readings because both are a pairing of two slots, and the entry does not identify the two. What the entry claims is the shape: a spin-half mass pairs the two slots of whatever two-slot structure the field is written in.
 
 ### What Is Not Repaired
 

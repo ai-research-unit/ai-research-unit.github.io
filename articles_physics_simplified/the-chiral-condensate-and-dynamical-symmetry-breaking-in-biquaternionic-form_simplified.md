@@ -77,7 +77,7 @@ $$
 \Box_\Phi\tilde{\Xi}_R=4\pi^2\nu_m^2\tilde{\Xi}_R\qquad\text{and symmetrically}\qquad\Box_\Phi\tilde{\Xi}_L=4\pi^2\nu_m^2\tilde{\Xi}_L:
 $$
 
-the off-diagonal coupling has rotated into the mass-shell condition of each half, which is the framework's positive statement that a condensate-generated $m$ is a physical mass and not a bookkeeping device.
+the coupling of the two values has rotated into the mass-shell condition of each half, which is the framework's positive statement that a condensate-generated $m$ is a physical mass and not a bookkeeping device.
 
 The mean-field energy agrees: with $\sigma=-2G\langle\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}\rangle$ the order parameter, $V(\sigma)=\frac{\sigma^2}{4G}-2N_c\int^{\Lambda}\frac{d^3p}{h^3}\sqrt{\vec p^2+\sigma^2}$, whose stationarity $1=4N_cGI_1(\sigma)$ is exactly the gap equation at $\sigma=m$ — self-consistent mass and minimised energy are the same statement, and $m=0$ is a minimum for $G<G_c$ and a maximum for $G>G_c$. But the condensate and $G_c$ depend on $\Lambda$, and only combinations fixed by the renormalised dynamics are physical: the table is a demonstration of size, not a prediction.
 
@@ -95,7 +95,7 @@ Supplied: the linear chiral pair and with it the carrier of the condensate; the 
 
 Transcribed: NJL, the gap equation, $G_c$, the condensate's size, the Goldstone counting and theorem. Missing: the strong connection dynamics that produces the condensate in nature, the value of $G$, the scale $\Lambda$, and therefore the numerical value of the condensate and of the constituent mass — the framework is scale-free until these are supplied, and since the compact algebra inside $\mathbb{B}$ is at most $\mathrm{U}(2)$ of real dimension four, with every complex representation of even dimension, $\mathrm{SU}(3)$ is absent and a QCD-like condensate cannot be *derived*.
 
-And the second kind of mass is not involved: the condensate is a chiral pairing, linear and built on the chiral off-diagonal coupling, not the antilinear self-pairing built on the real structure $\flat$, which the framework keeps strictly separate.
+And the second kind of mass is not involved: the condensate is a chiral pairing, linear and built on the chiral pairing, not the antilinear self-pairing built on the real structure $\flat$, which the framework keeps strictly separate.
 
 ## Five-Sentence Summary
 

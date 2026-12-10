@@ -42,7 +42,7 @@ $$
 \det\bigl(\kappa e_{t}\bigr)\big|_{\mathbb{B}}=\kappa^{4}.
 $$
 
-The framework's determinant is defined once the fibre is chosen, and the fibre is the algebra on which the field takes its values; when $S^{(2)}$ is not central — the chirality-off-diagonal Dirac mass is the example — the two chiralities mix and the determinant does not factor.
+The framework's determinant is defined once the fibre is chosen, and the fibre is the algebra on which the field takes its values; when $S^{(2)}$ is not central — the chirality-mixing Dirac mass is the example — the two chiralities mix and the determinant does not factor.
 
 ### 4. In the Gaussian integral the two counts agree, and that is the check
 

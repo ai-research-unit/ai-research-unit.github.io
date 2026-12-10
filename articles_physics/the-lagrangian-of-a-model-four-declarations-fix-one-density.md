@@ -20,7 +20,7 @@ The scope of the worked case is relativistic. §*The Four Declarations*, §*The 
 - Companion article *Algebra and Element Conventions*, for the biquaternion norm, the four conjugations, the mass term, and the Lagrangian sign convention.
 - Companion article *The Free Klein–Gordon Equation in Biquaternionic Form*, for the second-order field equation that the scalar Lagrangian varies to.
 - Companion article *Maxwell's Equations in the Biquaternionic Formulation*, for the field-strength biquaternion and the electromagnetic action.
-- Companion article *The Free Dirac Equation in Biquaternionic Form*, for the first-order action and the chirality-off-diagonal mass term.
+- Companion article *The Free Dirac Equation in Biquaternionic Form*, for the first-order action and the chirality-mixing mass term.
 
 ## Conventions
 
@@ -370,7 +370,7 @@ $$
 
 For a general element the same display shows the mixing: the $48$ entries with $\rho\neq\sigma$ are the cross terms, the variational equations of §*The biquaternionic Euler–Lagrange equation* are coupled, and the four-component field is not four independent scalars. The field that this series uses is central, and for it the variation separates and returns the single equation $(\Box_\Phi-m_0^{2})\tilde\Xi=0$, which is why the operator article's kernels apply to it without modification.
 
-The centrality of the mass is the structural point to carry forward. The companion *The Free Dirac Equation in Biquaternionic Form* records that the first-order (Dirac) mass is instead the chirality-off-diagonal coupling, a non-central term; the two mass terms are different objects, and the second-order action above can only produce the central one. This is the variational statement of the same distinction the involution lattice draws between the two kinds of mass.
+The centrality of the mass is the structural point to carry forward. The companion *The Free Dirac Equation in Biquaternionic Form* records that the first-order (Dirac) mass is instead the chirality-mixing coupling, a non-central term; the two mass terms are different objects, and the second-order action above can only produce the central one. This is the variational statement of the same distinction the involution lattice draws between the two kinds of mass.
 
 ### The dispersion relation
 
@@ -417,7 +417,7 @@ The Dirac and massless Maxwell actions are first order, and their Lagrangians ar
 $$
 S_{\mathrm{Dirac}}=\mathcal{N}\int_{\Omega} d^{4}r_{\Phi}\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr] ,
 $$
-with $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ the two parts of one element. The prefactor $\mathcal{N}$ is an overall normalisation of the density: it multiplies the action and not the equation, and its value belongs to the quantum: it is fixed where the action quantum is declared, and nowhere earlier. The two kinetic terms are diagonal in the parts and carry conjugate gradients; the mass term is off-diagonal, which is what makes it a chirality flip rather than a modulus.
+with $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ the two parts of one element. The prefactor $\mathcal{N}$ is an overall normalisation of the density: it multiplies the action and not the equation, and its value belongs to the quantum: it is fixed where the action quantum is declared, and nowhere earlier. The two kinetic terms act within the parts and carry conjugate gradients; the mass term pairs them, which is what makes it a chirality flip rather than a modulus.
 
 The variation is the same two steps, and it returns the first-order pair. Varying $\tilde\Xi_L^{*}$ and $\tilde\Xi_R^{*}$ independently, and using that each gradient is self-adjoint for the Hermitian pairing up to a divergence — the $i$ inside $\partial_{R_t}$ is what makes the temporal term self-adjoint without disturbing the spatial ones — gives
 $$
@@ -425,7 +425,7 @@ $$
 \qquad
 (\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R ,
 $$
-whose massless limit is the pair $\tilde\nabla_\Phi\tilde\Xi_R=0$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=0$. The kernel of the first-order action is the biquaternion-valued Green's function of the operator article: the first-order action inverts $\tilde\nabla_\Phi$, the second-order action inverts $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and the two operators differ by one application of the conjugate gradient. What belongs to this article is that the first-order functionals are functionals of the gradient, that their Euler–Lagrange operators are the first-order kernels, and that the mass that can appear in them is off-diagonal; the solution theory is the companion's.
+whose massless limit is the pair $\tilde\nabla_\Phi\tilde\Xi_R=0$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=0$. The kernel of the first-order action is the biquaternion-valued Green's function of the operator article: the first-order action inverts $\tilde\nabla_\Phi$, the second-order action inverts $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and the two operators differ by one application of the conjugate gradient. What belongs to this article is that the first-order functionals are functionals of the gradient, that their Euler–Lagrange operators are the first-order kernels, and that the mass that can appear in them pairs the two slots; the solution theory is the companion's.
 
 ## The Five Rungs
 
@@ -533,7 +533,7 @@ First, the action is the biquaternion norm's polarisation and the Hermitian form
 
 Second, the equations of motion are the operator's equations. Varying the particle action gives the straight worldline and the mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$; varying the field action gives $\Box_\Phi\tilde{Ξ} - (2\pi\nu_m)^{2}\tilde{Ξ} = 0$, whose $\Box_\Phi$ is the biquaternion norm of the gradient and whose adjoint is itself by the lattice. The variational route does not produce a different operator; it produces the same operator from a scalar, which is the strongest statement that the operator is the natural one.
 
-Third, **the mass is a norm**. Both the particle mass shell and the field mass term are the biquaternion norm on the relevant object — on the four-momentum, and on the field. The companion *The Free Dirac Equation in Biquaternionic Form* fixes the mass term as the linear chirality-off-diagonal coupling for the first-order field; for the second-order field it is the quadratic norm, and the two are the two faces of the same $\langle\cdot\rangle_{\natural}$.
+Third, **the mass is a norm**. Both the particle mass shell and the field mass term are the biquaternion norm on the relevant object — on the four-momentum, and on the field. The companion *The Free Dirac Equation in Biquaternionic Form* fixes the mass term as the linear chirality-mixing coupling for the first-order field; for the second-order field it is the quadratic norm, and the two are the two faces of the same $\langle\cdot\rangle_{\natural}$.
 
 Fourth, the reality of the action is the involution lattice's reality. A Lagrangian is a real scalar because it is built from $\mathrm{Sc}$ and $\mathrm{Re}$ on pairings that the involutions make, so the choice of the Hermitian rather than the bilinear pairing for complex fields is the choice of the positive-definite form for the mass, while the sign of the kinetic term is the metric's and not the pairing's, as §*The reality condition and the pairing* separates. Every sign in the actions above — the minus on the kinetic term, the minus on the mass term, the plus in the equation — is fixed by that choice together with the series d'Alembertian convention.
 

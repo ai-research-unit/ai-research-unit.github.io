@@ -306,7 +306,7 @@ the bracket $[D_{\imath},D_{\jmath}]$ being read as the difference of the two co
 
 The minimal coupling above was derived for the massless equation. Two Dirac equations carry the name in this corpus, and the distinction matters here.
 
-**The one-sided chiral pair.** The biquaternion Dirac field is the pair of elements $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$, one per value read by the test, and its equation is the off-diagonal pair
+**The one-sided chiral pair.** The biquaternion Dirac field is the pair of elements $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$, one per value read by the test, and its equation is the chirality-mixing pair
 
 $$
 \boxed{\;\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},\qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}\;}
@@ -361,7 +361,7 @@ $$
 =2m\,\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z,
 $$
 
-which vanishes identically only when $m=0$. The factors are reduced in the second form, $i(-i)=+1$. In the biquaternion interpretation this is the statement that the mass is the **off-diagonal coupling between the two parts named by the subscript** — the two halves that the axial rotation turns in opposite directions — so the symmetry it breaks is exactly the one that rotates those two halves, while the *central* $\mathrm{U}(1)$ that the algebra canonically carries is untouched.
+which vanishes identically only when $m=0$. The factors are reduced in the second form, $i(-i)=+1$. In the biquaternion interpretation this is the statement that the mass is the **coupling between the two parts named by the subscript** — the two halves that the axial rotation turns in opposite directions — so the symmetry it breaks is exactly the one that rotates those two halves, while the *central* $\mathrm{U}(1)$ that the algebra canonically carries is untouched.
 
 Two things should be said about this, one established and one open.
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-dirac-pair-and-the-mass-term.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A single Weyl spinor is a spin-$\tfrac12$ field of one chirality and cannot carry a mass, because a mass term pairs a field with a *second* field; the Dirac spinor is that second field added — the direct sum of the two inequivalent spinor representations, of complex dimension four — and the mass is the off-diagonal bilinear that couples the two halves.
+**Claim.** A single Weyl spinor is a spin-$\tfrac12$ field of one chirality and cannot carry a mass, because a mass term pairs a field with a *second* field; the Dirac spinor is that second field added — the direct sum of the two inequivalent spinor representations, of complex dimension four — and the mass is the bilinear that couples the two halves.
 
 ## The Load-Bearing Ideas
 
@@ -39,7 +39,7 @@ $$
 m\,\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}=m\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}+\upsilon_{\mathrm{spr}}^{\dagger}\xi\bigr)=2m\,\mathrm{Re}\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}\bigr).
 $$
 
-The bilinear is off-diagonal in the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and never pairs a half with itself; with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$, both $\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}$ and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ come out $0.600000000$. So the mass is a *coupling* and not a self-energy, and that needs no array. The norm vanishes on each half — every element of a minimal ideal is a zero divisor — and $N(\tilde\Xi_++\tilde\Xi_-)=2B(\tilde\Xi_+,\tilde\Xi_-)$, so the norm of a general element *is* the cross-term and the restriction of the form to either half is identically zero in every basis. In the chiral display the same fact is the empty diagonal block; that is the reading.
+The bilinear pairs the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and never pairs a half with itself; with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$, both $\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}$ and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ come out $0.600000000$. So the mass is a *coupling* and not a self-energy, and that needs no array. The norm vanishes on each half — every element of a minimal ideal is a zero divisor — and $N(\tilde\Xi_++\tilde\Xi_-)=2B(\tilde\Xi_+,\tilde\Xi_-)$, so the norm of a general element *is* the cross-term and the restriction of the form to either half is identically zero in every basis. In the chiral display the same fact is the empty diagonal block; that is the reading.
 
 Parity exchanges the two chiralities, so a bilinear pairing them is parity-invariant while one pairing a half with itself would not be. That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, built from one field of each chirality. The converse is the reason a single Weyl spinor cannot have a Dirac mass: there is no second chirality in the field content to pair with, and the only available self-pairing is the antilinear one of the Majorana option.
 
@@ -83,13 +83,13 @@ This is representation theory and stops at the carrier and the coupling: the equ
 
 1. The two spinor representations $(\tfrac12,0)$ and $(0,\tfrac12)$ are inequivalent and conjugate, differing by the sign of the boost, so a single Weyl spinor cannot pair with itself linearly.
 2. The Dirac spinor is their direct sum, of complex dimension four, and is also the algebra itself, with the chiral basis making the grading diagonal.
-3. The mass term is the off-diagonal bilinear $2m\,\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$, parity-allowed because parity exchanges the halves, and it is the coefficient at which one chirality converts into the other.
+3. The mass term is the pairing bilinear $2m\,\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$, parity-allowed because parity exchanges the halves, and it is the coefficient at which one chirality converts into the other.
 4. Chirality is the $\mathsf{V}_{\mathrm{vol}}$ eigenvalue and coincides with helicity only at $m=0$, where the halves decouple and each is separately a good field.
 5. The Majorana option is the antilinear self-pairing, available for a single Weyl spinor and physically realised, built on a different real structure and stated on the module rather than the algebra.
 
 ## One-Sentence Version
 
-The Dirac pair is the minimal carrier holding both inequivalent chiralities, and the mass is precisely the off-diagonal coefficient that locks them together and vanishes when they decouple.
+The Dirac pair is the minimal carrier holding both inequivalent chiralities, and the mass is precisely the coefficient that locks them together and vanishes when they decouple.
 
 ## What This Simplification Omits
 

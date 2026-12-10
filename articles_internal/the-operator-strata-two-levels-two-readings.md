@@ -449,7 +449,7 @@ $$
 \theta_{\mathrm{rpd}}=2\operatorname{artanh}\frac{\lvert\vec p\rvert}{p_{t}},
 $$
 
-and the rotor is $\pm e_{t}$: **the momentum's word is a boost, never a rotation.** The two sides of the pair are the two chiralities; the mass is the off-diagonal coefficient; the second-order equation on each part is Klein–Gordon.
+and the rotor is $\pm e_{t}$: **the momentum's word is a boost, never a rotation.** The two sides of the pair are the two chiralities; the mass is the coefficient of that pair; the second-order equation on each part is Klein–Gordon.
 
 ### 4.2 N-Regular, Spectrally Degenerate
 

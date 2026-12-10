@@ -124,7 +124,7 @@ and it is odd under the exchange of the two values: it changes sign when $\tilde
 Two further results of that article are the ones that bear on QCD.
 
 - The canonically available symmetry group is vector-like. The framework's own abelian symmetry group is the $*$-unitary part of the centre $\mathbb{B}_{C}$, which acts as a *scalar* on $M_2(\mathbb{C})$; every part of the field receives the same charge. A chiral symmetry group requires a non-central action, hence a non-abelian structure — the structure the non-abelian article supplies for $\mathrm{SU}(2)$ but does not dress with matter.
-- The framework's mass term relates the two parts. The mass is the off-diagonal coefficient of the chiral pair, and it is the real-form expression of an ordinary Dirac mass. An axial rotation turns the two parts by opposite phases and the mass is the term that relates them, so the rotation cannot pass through it: that is the breaking of the axial symmetry. The vector phase $\mathrm{U}(1)$ — fermion number — turns both parts by one phase and passes through the linear mass, and is exact for the massive field. The mass moves no value: it is a central coefficient and keeps the value of each part. The value is exchanged by a right multiplication perpendicular to the axis, or by the coefficient conjugation, and those are the two moves the two-sided form uses. With the axial current $j_{5\imath}$,
+- The framework's mass term relates the two parts. The mass is the coefficient of the chiral pair, and it is the real-form expression of an ordinary Dirac mass. An axial rotation turns the two parts by opposite phases and the mass is the term that relates them, so the rotation cannot pass through it: that is the breaking of the axial symmetry. The vector phase $\mathrm{U}(1)$ — fermion number — turns both parts by one phase and passes through the linear mass, and is exact for the massive field. The mass moves no value: it is a central coefficient and keeps the value of each part. The value is exchanged by a right multiplication perpendicular to the axis, or by the coefficient conjugation, and those are the two moves the two-sided form uses. With the axial current $j_{5\imath}$,
 
     $$
     j_{50}=\mathrm{Sc}\bigl(\tilde{Ξ}^*\tilde{Ξ}\,(-i\vec e_z)\bigr),
@@ -193,7 +193,7 @@ What would settle it. A framework-internal object whose computed behaviour estab
 
 ## The Chiral-Fermion Issue and the Quark Couplings
 
-The chiral-fermion issue is inherited from the read-list article, whose content is carried unchanged. It has three parts: the splitting of the field into its two values is exact, the framework's canonically available symmetry group is vector-like and cannot be chiral, and the framework's own mass term is a linear off-diagonal chiral coupling that breaks the axial symmetry while leaving the vector $\mathrm{U}(1)$ exact. One of the gaps that article left — the anomaly — has since been partly closed elsewhere in the series, and that is addressed below.
+The chiral-fermion issue is inherited from the read-list article, whose content is carried unchanged. It has three parts: the splitting of the field into its two values is exact, the framework's canonically available symmetry group is vector-like and cannot be chiral, and the framework's own mass term is a linear chirality-mixing coupling that breaks the axial symmetry while leaving the vector $\mathrm{U}(1)$ exact. One of the gaps that article left — the anomaly — has since been partly closed elsewhere in the series, and that is addressed below.
 
 The question for this article is how much of that is a *QCD* obstacle. The answer requires care, because one natural interpretation of the issue does not apply to the strong group and another does.
 
@@ -250,7 +250,7 @@ The table collects the items of the article and sorts each into the three-way cl
 | Running coupling and asymptotic freedom beyond transcription | Known route, blocked on inputs | Fix $C_2(G)$ and $T(r)$ from the framework's own group and matter; supply the action, measure, and regulator |
 | Axial anomaly of one abelian current: divergence identity, density $=I_2$, 't Hooft vertex, Standard Model cancellation conditions | Established as a formulation; the coefficient is quoted, not derived | A framework derivation of the coefficient |
 | Triplet-dressed anomaly, flavour-singlet $\mathrm{U}(1)_A$ at $N_f$, $\theta$-vacuum, strong $CP$ | Known route, blocked on the triplet carrier | The triangle coefficient $\mathrm{Tr}_R[T_a\{T_b,T_c\}]$ on a charge-carrying module; $\theta$ and strong $CP$ lie outside the anomaly article by its own statement |
-| The framework's mass term: linear off-diagonal chiral coupling (vector $\mathrm{U}(1)$ exact, axial broken) | Established | The linear chiral pair; the separate $\flat$-pairing on the single-field equation is a distinct, still-open interpretation |
+| The framework's mass term: linear chirality-mixing coupling (vector $\mathrm{U}(1)$ exact, axial broken) | Established | The linear chiral pair; the separate $\flat$-pairing on the single-field equation is a distinct, still-open interpretation |
 | Empirical contact: a prediction distinguishing the framework from standard QCD | **No route yet** | Any observable the two theories compute differently; none is proposed |
 
 ## The Object Each Row Needs

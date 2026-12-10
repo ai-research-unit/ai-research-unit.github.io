@@ -201,7 +201,7 @@ $$
 \qquad
 \Delta_\Phi=\sum_{\imath\in\{x,y,z\}}\partial^2/\partial x_{\imath}^2 ,
 $$
-and on the solutions of the equation it is $m^2$, which is the Klein–Gordon shell the signs of $g$ require. The square is scalar, and it is scalar for the source's operator and not for the gradient: on a generic wavevector the source's square departs from a multiple of the identity by $9\times10^{-16}$, while $\tilde\nabla_\Phi^2$ departs from one by $0.9$. That $\tilde\nabla_\Phi^2$ is not $\Box_\Phi$ is why the corpus carries no one-field first-order massive equation and why its mass sits in the off-diagonal pair of the next display. The source's equation is
+and on the solutions of the equation it is $m^2$, which is the Klein–Gordon shell the signs of $g$ require. The square is scalar, and it is scalar for the source's operator and not for the gradient: on a generic wavevector the source's square departs from a multiple of the identity by $9\times10^{-16}$, while $\tilde\nabla_\Phi^2$ departs from one by $0.9$. That $\tilde\nabla_\Phi^2$ is not $\Box_\Phi$ is why the corpus carries no one-field first-order massive equation and why its mass is the coefficient pairing the two values in the next display. The source's equation is
 $$
 i\sum_a\varepsilon_a C_a\frac{\partial\tilde{Ξ}}{\partial x_a}=2\pi\nu_m\tilde{Ξ}.
 $$
