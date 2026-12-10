@@ -234,7 +234,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-derivative-the-field-and-the-transform.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-harmonic-analysis-a-change-of-description.html</loc>
@@ -246,7 +246,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-quadratic-map-and-the-singular-sets.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-symplectic-form-and-the-biquaternion-norm-cone.html</loc>
@@ -338,7 +338,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html</loc>
@@ -2585,11 +2585,11 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_physics/chiral-fermions-in-the-biquaternion-framework.html</loc>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-chirality-of-a-rotor-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-chirality-of-a-rotor-in-biquaternionic-form.html</loc>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/chiral-fermions-in-the-biquaternion-framework.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -2826,6 +2826,10 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-electron-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-electron-clock-as-a-literal-object.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -4002,7 +4006,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-complex-displaced-singularity-and-the-circle-electron.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html</loc>
@@ -4442,7 +4446,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/special-element-conventions_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/frame-and-metric-conventions_simplified.html</loc>
@@ -4494,7 +4498,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/idempotents-ideals-and-observables_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-modules-what-the-algebra-acts-on_simplified.html</loc>
@@ -6926,11 +6930,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/representation-is-a-function-of-spin_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/electroweak-precision-observables-the-oblique-parameters-s-t-u_simplified.html</loc>
@@ -6949,11 +6953,11 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/chiral-fermions-in-the-biquaternion-framework_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-chirality-of-a-rotor-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-chirality-of-a-rotor-in-biquaternionic-form_simplified.html</loc>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/chiral-fermions-in-the-biquaternion-framework_simplified.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -8345,6 +8349,10 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-electron-clock-as-a-literal-object_simplified.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z_simplified.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -8714,7 +8722,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/special-element-and-peirce-conventions.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/frame-and-metric-conventions.html</loc>
@@ -9542,7 +9550,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spinors-as-peirce-coordinates.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/primitive-idempotents-and-minimal-left-ideals.html</loc>
@@ -10542,7 +10550,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-volume-element-duality-and-the-hodge-star.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-hodge-star-and-the-real-structure-of-the-exterior-algebra.html</loc>
@@ -10590,7 +10598,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-low-dimensional-spin-groups-and-the-exceptional-isomorphisms-with-inner-conjugation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-clifford-invariant-and-the-spinor-genus-with-inner-conjugation.html</loc>
@@ -10602,35 +10610,35 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/left-multiplication-and-the-clifford-module-structure.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-one-sided-action-and-the-spin-representation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/right-multiplication-and-the-opposite-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spin-representations-and-clifford-modules-with-inner-conjugation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/peirce-carriers-and-inner-conjugation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spin-representations-of-the-orthogonal-lie-algebra-with-inner-conjugation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/real-spinors-and-reality-conditions-with-inner-conjugation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/triality-and-spin8-with-inner-conjugation.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-graded-multiplication-operators.html</loc>
@@ -10650,7 +10658,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-grading-of-the-clifford-algebra-with-signed-inner-conjugation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-clifford-pin-and-spin-groups-with-signed-inner-conjugation.html</loc>
@@ -10670,7 +10678,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-signed-action-on-a-clifford-module.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/one-sided-operators-with-the-signed-product.html</loc>
@@ -10682,11 +10690,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/pin-representations-and-clifford-modules-with-signed-inner-conjugation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/peirce-carriers-and-signed-inner-conjugation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-number-systems-as-clifford-algebras.html</loc>
@@ -10894,7 +10902,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/peirce-carriers-and-signed-hermitian-adjoint.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/metric-uniform-and-complete-spaces.html</loc>
@@ -11838,7 +11846,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/infinite-dimensional-hermitian-operators-and-car-with-hermitian-adjoint.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/topological-sesqualgebras-with-a-form.html</loc>
@@ -12918,7 +12926,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/clifford-modules-and-the-twisted-cauchy-riemann-operator.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/fueter-theory.html</loc>
@@ -12938,7 +12946,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/dirac-differential-operators.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-dirac-kahler-equation.html</loc>
@@ -12966,7 +12974,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/operators-on-a-clifford-module.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/hermitian-clifford-analysis-and-the-hermitian-monogenic-functions.html</loc>
@@ -13470,7 +13478,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-graded-action-on-a-module-over-a-lie-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/real-forms-of-a-complex-lie-group-and-the-cartan-involution.html</loc>
@@ -13518,7 +13526,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-graded-adjoint-action-on-a-module-over-a-lie-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/measure-theoretic-probability.html</loc>
@@ -14222,7 +14230,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spin-geometry.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/supergeometry.html</loc>
@@ -14246,7 +14254,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-spinor-operator.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-twistor-operator.html</loc>
@@ -14254,7 +14262,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-clifford-multiplication-operator.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-codifferential-on-a-spinor-bundle.html</loc>
@@ -14282,7 +14290,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-graded-action-on-a-module-over-a-clifford-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/twistor-spaces-and-the-hermitian-structure-of-a-conformal-manifold.html</loc>
@@ -14302,7 +14310,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/hermitian-clifford-structures.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-adjoint-of-the-clifford-multiplication.html</loc>
@@ -14310,7 +14318,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/involutions-of-the-twistor-operator.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-adjoint-of-the-twistor-operator.html</loc>
@@ -14334,7 +14342,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-graded-adjoint-action-on-a-module-over-a-clifford-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/geometric-measure-theory.html</loc>
@@ -14374,7 +14382,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-dirac-operator-on-a-manifold.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/polarised-hodge-structures-and-the-hodge-riemann-relations.html</loc>
@@ -14390,7 +14398,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-signature-operator-and-the-involution.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-involution-on-the-space-of-connections.html</loc>
@@ -14398,7 +14406,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-adjoint-of-the-signature-operator.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-dirac-operator-and-its-adjoint.html</loc>
@@ -14638,7 +14646,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/list-of-clifford-algebras-and-spin-groups.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/list-of-geometric-lattices-and-integral-forms.html</loc>
@@ -15146,7 +15154,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spinors-as-peirce-coordinates-in-the-split-complex-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-two-forms-and-the-two-algebraic-norms-of-the-split-complex-space.html</loc>
@@ -15554,7 +15562,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spinors-as-peirce-coordinates-in-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html</loc>
@@ -15734,7 +15742,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/reduced-biquaternion-spin-geometry.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-reduced-biquaternion-quadratic-map-and-its-julia-sets.html</loc>
@@ -16122,7 +16130,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-spin-carriers-of-the-quaternion-algebra.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-quaternion-quadratic-map-and-its-julia-sets.html</loc>
@@ -16406,7 +16414,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-polarized-module-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-pauli-module-of-the-biquaternion-algebra.html</loc>
@@ -16418,7 +16426,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html</loc>
@@ -16734,14 +16742,10 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/one-sided-operators-on-the-n-degenerate-sector.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/two-sided-operators-on-the-n-degenerate-sector.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/chirality-is-a-function-of-the-boost.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -16759,6 +16763,10 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html</loc>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/chirality-is-a-side-of-the-rotor.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-spin-zero-centre-subspace.html</loc>
@@ -16978,11 +16986,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/introduction-to-the-spin-three-halves-carrier.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-carrier-of-the-row-and-the-two-halves.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-fierz-kofink-identities-and-the-classification-of-the-operators.html</loc>
@@ -17078,7 +17086,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-first-order-root-of-the-biquaternion-d-alembertian.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/biquaternion-regular-functions.html</loc>
@@ -17150,7 +17158,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/biquaternion-rotations-and-lorentz-transformations.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/biquaternion-automorphisms-and-derivations.html</loc>
@@ -17378,7 +17386,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-clifford-decomposition-of-the-split-biquaternion-fractals.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-split-biquaternion-iterated-function-systems.html</loc>
@@ -17506,7 +17514,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spinors-as-peirce-coordinates-over-the-reals.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-peirce-decomposition-and-the-corner-recursion-of-mnr.html</loc>
@@ -17770,7 +17778,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spinors-as-peirce-coordinates-in-n-dimensions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-peirce-decomposition-and-the-corner-recursion-of-mnc.html</loc>
@@ -18281,10 +18289,6 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/chirality-is-a-function-of-the-boost-in-m2c.html</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-spin-group-via-4x4-real-matrices-in-m2c.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
@@ -18434,7 +18438,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spinors-as-coordinates-in-m3c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-frame-the-simple-nilpotents-and-the-frame-group-of-m3c.html</loc>
@@ -18590,7 +18594,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-lie-algebra-gl4c-and-sl4c-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-derivation-commutator-and-its-anti-self-adjointness-for-the-trace-form-at-n-4.html</loc>
@@ -18638,11 +18642,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-antisymmetric-sector-the-pfaffian-and-the-klein-quadric-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/roots-of-unity-and-the-lagrange-idempotents-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-peirce-decomposition-of-m4c.html</loc>
@@ -18666,7 +18670,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spinors-as-coordinates-in-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-peirce-decomposition-and-the-corner-recursion-of-m4c.html</loc>
@@ -18678,19 +18682,19 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-rank-two-split-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-modules-and-the-minimal-left-ideals-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-peirce-su2-and-the-chiral-su2-su2-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-peirce-su2-and-the-grading-su2-su2-of-m4c.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-two-chiralities-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-grading-involution-of-m4c.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-gamma-frame-and-the-complexified-dirac-algebra-of-m4c.html</loc>
@@ -18742,10 +18746,10 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-polar-decomposition-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-three-parameter-frame-group-and-the-chiral-polar-decomposition-of-m4c.html</loc>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-three-parameter-frame-group-and-its-polar-decomposition-of-m4c.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -18761,8 +18765,8 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-mass-block-and-the-chiral-polar-decomposition-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-mass-block-and-its-polar-decomposition-of-m4c.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/end-m4c-as-an-algebra-the-regular-representation.html</loc>
@@ -18794,7 +18798,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-anti-hermitian-derivations-of-m4c-as-su4.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-length-and-the-two-ranks-at-n-4.html</loc>
@@ -18998,7 +19002,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-spin-content-of-m4c.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-topology-of-m4c.html</loc>
@@ -19034,11 +19038,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-polar-decomposition-of-m4c-in-exponential-coordinates.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-geometry-of-the-idempotents-of-m4c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-geometry-of-the-two-halves-at-n-4-and-the-return-of-the-two-sided-operators.html</loc>
@@ -19086,7 +19090,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spinors-as-coordinates-in-m5c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-frame-the-simple-nilpotents-and-the-frame-group-of-m5c.html</loc>
@@ -19162,11 +19166,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-m3-m3-and-m2-m4-corners-of-m6c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/roots-of-unity-and-the-lagrange-idempotents-of-m6c.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-peirce-decomposition-of-m6c.html</loc>
@@ -19178,23 +19182,23 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/spinors-as-coordinates-in-m6c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-frame-the-simple-nilpotents-and-the-frame-group-of-m6c.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-two-chiralities-of-m6c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-grading-involution-of-m6c.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-rank-two-and-rank-three-splits-of-m6c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-modules-and-the-minimal-left-ideals-of-m6c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-forms-the-norms-and-the-singular-set-of-m6c.html</loc>
@@ -19218,11 +19222,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-polar-decomposition-of-m6c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-mass-block-and-the-chiral-polar-decomposition-of-m6c.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-mass-block-and-its-polar-decomposition-of-m6c.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-exponential-and-the-lie-group-of-m6c.html</loc>
@@ -19234,7 +19238,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-polar-decomposition-of-m6c-in-exponential-coordinates.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-geometry-of-the-idempotents-of-m6c.html</loc>

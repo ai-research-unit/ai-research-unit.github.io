@@ -88,7 +88,7 @@ $$</p>
 <p>written in exponential form: $P'=e^H$ with $H=\log P'$, and $U'=e^{\mathrm iK}$ with $K$ a Hermitian logarithm of the $*$-unitary factor. The Hermitian factor $H$ is unique; the $*$-unitary factor is unique, and $K$ is unique modulo $2\pi$ on each eigenspace.</p>
 <p>The decomposition is different from the right polar decomposition $A=UP=e^{\mathrm iK'}e^{H'}$: the two share the $*$-unitary factor, and their positive factors are conjugate by it. They coincide exactly when $A$ is normal, equivalently when $[H,K]=0$.</p>
 <p>The polar decomposition exists exactly on $GL_6$: both factors are invertible, so a singular matrix has no such factorisation. The polar decomposition with a partial isometry survives on the singular set, and the Hermitian factor diverges logarithmically at the boundary.</p>
-<p>The article assumes the polar decomposition of <em>The Polar Decomposition of $M_6(\mathbb{C})$</em>, the exponential of <em>The Exponential and the Lie Group of $M_6(\mathbb{C})$</em>, and the chiral split of <em>The Two Chiralities of $M_6(\mathbb{C})$</em>. The comparison with the rank-two case is <em>The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates</em>; the mass block is <em>The Mass Block and the Chiral Polar Decomposition of $M_6(\mathbb{C})$</em>.</p>
+<p>The article assumes the polar decomposition of <em>The Polar Decomposition of $M_6(\mathbb{C})$</em>, the exponential of <em>The Exponential and the Lie Group of $M_6(\mathbb{C})$</em>, and the graded split of <em>The Grading Involution of $M_6(\mathbb{C})$</em>. The comparison with the rank-two case is <em>The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates</em>; the mass block is <em>The Mass Block and Its Polar Decomposition of $M_6(\mathbb{C})$</em>.</p>
 <h2 id="the-left-polar-decomposition">The Left Polar Decomposition</h2>
 <h3 id="definition">Definition</h3>
 <p><strong>Theorem (the left polar decomposition).</strong> Every invertible $A\in M_6(\mathbb{C})$ has a unique factorization</p>
@@ -211,15 +211,15 @@ $$</p>
 <p><strong>Proof.</strong> The first is the invertibility of the factors; the second is the existence theorem for the semidefinite polar decomposition.</p>
 <p><strong>Remark (the boundary).</strong> The polar decomposition degenerates at the singular set: the Hermitian factor escapes to infinity, and the $*$-unitary factor loses its uniqueness. <strong>The singular set is the boundary of the exponential chart.</strong></p>
 <h2 id="the-comparison-with-the-split-case">The Comparison with the Split Case</h2>
-<h3 id="the-chiral-split">The Chiral Split</h3>
-<p><strong>Definition.</strong> In the chiral split $\mathbb{C}^6=V_+\oplus V_-$, with $\dim V_\pm=3$, an element is</p>
+<h3 id="the-graded-split">The Graded Split</h3>
+<p><strong>Definition.</strong> In the graded split $\mathbb{C}^6=V_+\oplus V_-$, with $\dim V_\pm=3$, an element is</p>
 <p>$$
 A=\begin{pmatrix}A_{++}&amp;A_{+-}\\A_{-+}&amp;A_{--}\end{pmatrix},
 \qquad
 A_{\pm\pm}\in M_3(\mathbb{C}).
 $$</p>
 <p>The <strong>mass block</strong> is $M=A_{+-}\in M_3(\mathbb{C})$.</p>
-<p><strong>Theorem (the chiral decomposition).</strong> The mass block has the singular value decomposition</p>
+<p><strong>Theorem (the graded decomposition).</strong> The mass block has the singular value decomposition</p>
 <p>$$
 M=U_L\Sigma U_R^*,
 \qquad
@@ -233,13 +233,13 @@ A=e^He^{\mathrm iK},
 \qquad
 H,K\in\operatorname{Herm}_6,
 $$</p>
-<p>while the chiral decomposition is the SVD of the mass block,</p>
+<p>while the graded decomposition is the SVD of the mass block,</p>
 <p>$$
 M=U_L\Sigma U_R^*,
 \qquad
 U_L,U_R\in U(3).
 $$</p>
-<p>They answer different questions: the first separates the scale and the phase of the full $6\times6$ matrix; the second separates the two chiral frame groups of the $3\times3$ block.</p>
+<p>They answer different questions: the first separates the scale and the phase of the full $6\times6$ matrix; the second separates the two graded frame groups of the $3\times3$ block.</p>
 <p><strong>Proof.</strong> The first is the polar decomposition of $A$; the second is the SVD of $M$.</p>
 <h3 id="the-dimensions">The Dimensions</h3>
 <p><strong>Theorem.</strong> The dimensions are</p>
@@ -253,14 +253,14 @@ $$</p>
 \dim_{\mathbb{R}}U(3)\times U(3)=18 .
 $$</p>
 <p><strong>Proof.</strong> $6^2=36$ complex, $72$ real; Hermitian $36$ real; $M_3$ has $9$ complex, $18$ real; $U(3)$ has $9$ real, the product $18$.</p>
-<p><strong>Corollary (the two frame groups).</strong> The full form in exponential coordinates has the unitary frame group $U(6)$ of dimension $36$; the chiral decomposition has the frame group $U(3)\times U(3)$ of dimension $18$, the stabilizer of the chiral split.</p>
-<p><strong>Proof.</strong> The polar $*$-unitary factor ranges over $U(6)$; the chiral SVD uses the two unitaries of the two chiral planes.</p>
+<p><strong>Corollary (the two frame groups).</strong> The full form in exponential coordinates has the unitary frame group $U(6)$ of dimension $36$; the graded decomposition has the frame group $U(3)\times U(3)$ of dimension $18$, the stabilizer of the graded split.</p>
+<p><strong>Proof.</strong> The polar $*$-unitary factor ranges over $U(6)$; the graded SVD uses the two unitaries of the two graded planes.</p>
 <h3 id="the-biquaternion-comparison">The Biquaternion Comparison</h3>
 <p><strong>Theorem (the biquaternion case).</strong> For $M_2(\mathbb{C})\cong\mathbb{B}$, the same theorem holds: every invertible $A$ has $A=e^He^{\mathrm iK}$ with $H,K\in\operatorname{Herm}_2$; the left polar is $A=P'U'$ with $P'=(AA^*)^{1/2}$; the reach is $GL_2$, and the singular elements are the zero divisors.</p>
 <p><strong>Proof.</strong> The dimension is $2$ instead of $6$; the proof is identical.</p>
-<p><strong>Corollary (the family).</strong> The polar decomposition is the same theorem for every $n$; the $M_6$ case has the $3+3$ chiral split and the $3\times3$ mass block, the $M_4$ case the $2+2$ split and the $2\times2$ block, and the $M_2$ case the $1+1$ split of the biquaternion.</p>
+<p><strong>Corollary (the family).</strong> The polar decomposition is the same theorem for every $n$; the $M_6$ case has the $3+3$ graded split and the $3\times3$ mass block, the $M_4$ case the $2+2$ split and the $2\times2$ block, and the $M_2$ case the $1+1$ split of the biquaternion.</p>
 <p><strong>Proof.</strong> The polar decomposition and the matrix logarithm are dimension-independent.</p>
-<p><strong>Remark (the split case).</strong> The <strong>split case</strong> is the chiral split $3+3$: the two chiral halves are the eigenspaces of $\Gamma$, the mass block is the off-diagonal $3\times3$ block, and the chiral frame group is $U(3)\times U(3)$. The full polar decomposition does not see the split; the chiral decomposition sees only the mass block. <strong>The two decompositions are the global Cartan decomposition and the block SVD; they coexist and are not the same.</strong></p>
+<p><strong>Remark (the split case).</strong> The <strong>split case</strong> is the graded split $3+3$: the two graded halves are the eigenspaces of $\Gamma$, the mass block is the off-diagonal $3\times3$ block, and the grading frame group is $U(3)\times U(3)$. The full polar decomposition does not see the split; the graded decomposition sees only the mass block. <strong>The two decompositions are the global Cartan decomposition and the block SVD; they coexist and are not the same.</strong></p>
 <h2 id="summary">Summary</h2>
 <p>Every invertible $A\in M_6(\mathbb{C})$ has the polar decomposition</p>
 <p>$$
@@ -273,7 +273,7 @@ $$</p>
 \boxed{\ A=e^He^{\mathrm iK},\quad H=\log P',\quad U'=e^{\mathrm iK},\quad A\in GL_6 .\ }
 $$</p>
 <p>The decomposition exists exactly on $GL_6$; at the singular set the Hermitian factor diverges, the $*$-unitary factor loses its uniqueness, and the polar decomposition with a partial isometry survives.</p>
-<p>In the $3+3$ chiral split the mass block $M=A_{+-}\in M_3(\mathbb{C})$ has the SVD $M=U_L\Sigma U_R^*$ with $U_L,U_R\in U(3)$; this is the block decomposition, not the full polar decomposition. The $n=2$ case is the biquaternion algebra $M_2(\mathbb{C})$.</p>
+<p>In the $3+3$ graded split the mass block $M=A_{+-}\in M_3(\mathbb{C})$ has the SVD $M=U_L\Sigma U_R^*$ with $U_L,U_R\in U(3)$; this is the block decomposition, not the full polar decomposition. The $n=2$ case is the biquaternion algebra $M_2(\mathbb{C})$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -307,11 +307,11 @@ $$</p>
 <td>no exponential coordinates; Hermitian factor diverges</td>
 </tr>
 <tr>
-<td>Chiral split</td>
+<td>Graded split</td>
 <td>$3+3$; mass block $3\times3$</td>
 </tr>
 <tr>
-<td>Chiral frame group</td>
+<td>Grading frame group</td>
 <td>$U(3)\times U(3)$</td>
 </tr>
 </tbody>
@@ -347,7 +347,7 @@ $$</p>
 </tr>
 <tr>
 <td>$U_L,U_R$</td>
-<td>the chiral unitaries</td>
+<td>the grading unitaries</td>
 </tr>
 </tbody>
 </table></div>
@@ -355,8 +355,8 @@ $$</p>
 <ul>
 <li><a href="the-polar-decomposition-of-m6c.html">The Polar Decomposition of $M_6(\mathbb{C})$</a>, for the right polar decomposition and the singular case.</li>
 <li><a href="the-exponential-and-the-lie-group-of-m6c.html">The Exponential and the Lie Group of $M_6(\mathbb{C})$</a>, for the matrix logarithm and the one-parameter subgroups.</li>
-<li><a href="the-mass-block-and-the-chiral-polar-decomposition-of-m6c.html">The Mass Block and the Chiral Polar Decomposition of $M_6(\mathbb{C})$</a>, for the chiral decomposition of the $3\times3$ block.</li>
-<li><a href="the-two-chiralities-of-m6c.html">The Two Chiralities of $M_6(\mathbb{C})$</a>, for the $3+3$ split and the chirality involution.</li>
+<li><a href="the-mass-block-and-its-polar-decomposition-of-m6c.html">The Mass Block and Its Polar Decomposition of $M_6(\mathbb{C})$</a>, for the graded decomposition of the $3\times3$ block.</li>
+<li><a href="the-grading-involution-of-m6c.html">The Grading Involution of $M_6(\mathbb{C})$</a>, for the $3+3$ split and the grading involution.</li>
 <li><a href="the-polar-decomposition-of-m4c-in-exponential-coordinates.html">The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates</a>, for the $2+2$ split and the $2\times2$ mass block.</li>
 <li><a href="the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Complete Polar Decomposition of an N-Regular Biquaternion</a>, for the regular case.</li>
 <li><a href="the-cartan-decomposition-and-the-cartan-involution.html">The Cartan Decomposition and the Cartan Involution</a>, for the symmetric space and the exponential form.</li>

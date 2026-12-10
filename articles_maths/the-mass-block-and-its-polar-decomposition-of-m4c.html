@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$ — Biquaternion Universe</title>
-  <meta name="description" content="The mass block is the four-dimensional space of maps from the right chirality to the left chirality, and its chiral polar decomposition separates a…">
+  <title>The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$ — Biquaternion Universe</title>
+  <meta name="description" content="The mass block is the four-dimensional space of maps from the right grading to the left grading, and its polar decomposition separates a -unitary mixing…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -70,9 +70,9 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="the-mass-block-and-the-chiral-polar-decomposition-of-math0"><strong>The Mass Block and the Chiral Polar Decomposition of $M_4(\mathbb{C})$</strong></h1>
+        <h1 id="the-mass-block-and-its-polar-decomposition-of-math0"><strong>The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The mass block is the four-dimensional space of maps from the right chirality to the left chirality, and its chiral polar decomposition separates a $*$-unitary mixing from two singular values.</strong> The block is</p>
+<p><strong>The mass block is the four-dimensional space of maps from the right grading to the left grading, and its polar decomposition separates a $*$-unitary mixing from two singular values.</strong> The block is</p>
 <p>$$
 \mathcal{B}=P_+M_4P_-=\operatorname{Hom}(\mathbb{C}^2_-,\mathbb{C}^2_+)\cong M_2(\mathbb{C}),
 $$</p>
@@ -80,14 +80,14 @@ $$</p>
 <p>$$
 M:\mathbb{C}^2_-\longrightarrow\mathbb{C}^2_+ .
 $$</p>
-<p>The chiral frame group acts by $M\mapsto U_LMU_R^{-1}$ with $U_L,U_R\in U(2)$. The singular values $\sigma_1,\sigma_2$ are the two invariants of the orbit; the determinant is a phase times their product; the rank counts the massless modes.</p>
-<p>The article defines the mass block, proves the singular value and polar decompositions, identifies the invariants and the orbits, explains the determinant phase and the rank, and states why the off-diagonal block is the only coupling of the chiralities. The rank-two split is <em>The Rank-Two Split of $M_4(\mathbb{C})$</em>; the chirality is <em>The Two Chiralities of $M_4(\mathbb{C})$</em>; the three-parameter frame group is <em>The Three-Parameter Frame Group and the Chiral Polar Decomposition of $M_4(\mathbb{C})$</em>; the full polar decomposition is <em>The Polar Decomposition of $M_4(\mathbb{C})$</em>.</p>
+<p>The grading frame group acts by $M\mapsto U_LMU_R^{-1}$ with $U_L,U_R\in U(2)$. The singular values $\sigma_1,\sigma_2$ are the two invariants of the orbit; the determinant is a phase times their product; the rank counts the massless modes.</p>
+<p>The article defines the mass block, proves the singular value and polar decompositions, identifies the invariants and the orbits, explains the determinant phase and the rank, and states why the off-diagonal block is the only coupling of the gradedities. The rank-two split is <em>The Rank-Two Split of $M_4(\mathbb{C})$</em>; the grading is <em>The Grading Involution of $M_4(\mathbb{C})$</em>; the three-parameter frame group is <em>The Three-Parameter Frame Group and the Graded Polar Decomposition of $M_4(\mathbb{C})$</em>; the full polar decomposition is <em>The Polar Decomposition of $M_4(\mathbb{C})$</em>.</p>
 <h2 id="the-mass-block">The Mass Block</h2>
 <p><strong>Definition.</strong> The <strong>mass block</strong> is the corner</p>
 <p>$$
 \mathcal{B}=P_+M_4P_-=\{P_+XP_-:X\in M_4\}.
 $$</p>
-<p>In the block form of the chirality decomposition,</p>
+<p>In the block form of the grading decomposition,</p>
 <p>$$
 X=\begin{pmatrix}X_{++}&amp;X_{+-}\\X_{-+}&amp;X_{--}\end{pmatrix},
 \qquad
@@ -103,8 +103,8 @@ $$</p>
 \mathcal{B}\times\mathcal{D}\longrightarrow\mathcal{B},\qquad
 (M,D)\longmapsto MD.
 $$</p>
-<p><strong>Proof.</strong> In a basis adapted to the chirality decomposition, $\mathcal{B}$ is the upper-right $2\times2$ block. It has four entries. The left action of the upper-left block and the right action of the lower-right block are the ordinary matrix products of $2\times2$ matrices.</p>
-<p><strong>The mass operator.</strong> An element $M\in\mathcal{B}$ is a linear map from the right chirality to the left chirality. It is not an endomorphism of a single space, and it is not an algebra element with a product of its own. It is a block of an algebra element, and its product with the opposite block is an endomorphism of one chirality:</p>
+<p><strong>Proof.</strong> In a basis adapted to the grading decomposition, $\mathcal{B}$ is the upper-right $2\times2$ block. It has four entries. The left action of the upper-left block and the right action of the lower-right block are the ordinary matrix products of $2\times2$ matrices.</p>
+<p><strong>The mass operator.</strong> An element $M\in\mathcal{B}$ is a linear map from the right grading to the left grading. It is not an endomorphism of a single space, and it is not an algebra element with a product of its own. It is a block of an algebra element, and its product with the opposite block is an endomorphism of one grading:</p>
 <p>$$
 \mathcal{B}\times\mathcal{C}\longrightarrow\mathcal{A},\qquad
 (M,N)\longmapsto MN,
@@ -113,9 +113,9 @@ $$</p>
 \mathcal{C}\times\mathcal{B}\longrightarrow\mathcal{D},\qquad
 (N,M)\longmapsto NM.
 $$</p>
-<p>The products $MN$ and $NM$ are the only places where the two chiralities interact in the multiplication.</p>
-<h2 id="the-chiral-frame-group">The Chiral Frame Group</h2>
-<p><strong>Definition.</strong> The <strong>chiral frame group</strong> is</p>
+<p>The products $MN$ and $NM$ are the only places where the two graded halves interact in the multiplication.</p>
+<h2 id="the-graded-frame-group">The Graded Frame Group</h2>
+<p><strong>Definition.</strong> The <strong>grading frame group</strong> is</p>
 <p>$$
 G_{\mathrm{ch}}=U(2)_L\times U(2)_R,
 $$</p>
@@ -123,7 +123,7 @@ $$</p>
 <p>$$
 M\longmapsto U_LMU_R^{-1}=U_LMU_R^{*}.
 $$</p>
-<p>The first factor acts on the target chirality, the second on the source.</p>
+<p>The first factor acts on the target grading, the second on the source.</p>
 <p><strong>Proposition.</strong> The action is well defined and preserves the block. The determinant transforms by</p>
 <p>$$
 \det(U_LMU_R^{*})=\det U_L\det M\det U_R^{-1},
@@ -156,17 +156,17 @@ $$</p>
 =\delta_{jk}.
 $$</p>
 <p>Extend the $u_k$ with $\sigma_k&gt;0$ to an orthonormal basis of $\mathbb{C}^2_+$, and let $U$ be the corresponding $*$-unitary. Then $Mv_k=\sigma_ku_k$ for every $k$, so $M=U\Sigma V^*$. The uniqueness of the singular values is the uniqueness of the eigenvalues of $M^*M$.</p>
-<p><strong>The polar decomposition.</strong> The SVD gives the <strong>chiral polar decomposition</strong></p>
+<p><strong>The polar decomposition.</strong> The SVD gives the <strong>polar decomposition</strong></p>
 <p>$$
 M=WP,\qquad
 W=UV^*:\mathbb{C}^2_-\to\mathbb{C}^2_+,\qquad
 P=V\Sigma V^*:\mathbb{C}^2_-\to\mathbb{C}^2_- .
 $$</p>
-<p>The factor $W$ is $*$-unitary (an isometry between the two chiral planes), and $P$ is positive semidefinite. Equivalently,</p>
+<p>The factor $W$ is $*$-unitary (an isometry between the two graded planes), and $P$ is positive semidefinite. Equivalently,</p>
 <p>$$
 M=U\Sigma V^*=(UV^*)(V\Sigma V^*).
 $$</p>
-<p>The factor $P=|M|=\sqrt{M^*M}$ is the <strong>mass modulus</strong>, and $W$ is the <strong>chiral phase</strong>. The decomposition is unique when $M$ is invertible; when $M$ is singular, $W$ is not unique on the kernel of $M$, and $P$ is unique.</p>
+<p>The factor $P=|M|=\sqrt{M^*M}$ is the <strong>mass modulus</strong>, and $W$ is the <strong>grading phase</strong>. The decomposition is unique when $M$ is invertible; when $M$ is singular, $W$ is not unique on the kernel of $M$, and $P$ is unique.</p>
 <p><strong>The matrices.</strong> For</p>
 <p>$$
 M=\begin{pmatrix}3&amp;0\\0&amp;2\end{pmatrix},
@@ -201,12 +201,12 @@ $$</p>
 <p>$$
 \lvert\det M\rvert=\sigma_1\sigma_2 .
 $$</p>
-<p>The argument is the <strong>chiral phase</strong> $\theta_U-\theta_V$. Under the chiral frame group,</p>
+<p>The argument is the <strong>grading phase</strong> $\theta_U-\theta_V$. Under the grading frame group,</p>
 <p>$$
 \det(U_LMU_R^*)=e^{i(\theta_L-\theta_R)}e^{i(\theta_U-\theta_V)}\sigma_1\sigma_2,
 $$</p>
 <p>so the phase shifts by the determinant phases of the frame group; the modulus $\sigma_1\sigma_2$ is invariant.</p>
-<p><strong>The special unitary frame group.</strong> Under $SU(2)_L\times SU(2)_R$, the determinant phases of the frame group are $1$, so $\det M$ is invariant. Its modulus is $\sigma_1\sigma_2$, and its phase is the chiral phase, an invariant of $M$ itself, not a frame group artefact. Under the full $U(2)_L\times U(2)_R$, only the modulus is invariant; the phase can be removed by the two determinant factors.</p>
+<p><strong>The special unitary frame group.</strong> Under $SU(2)_L\times SU(2)_R$, the determinant phases of the frame group are $1$, so $\det M$ is invariant. Its modulus is $\sigma_1\sigma_2$, and its phase is the grading phase, an invariant of $M$ itself, not a frame group artefact. Under the full $U(2)_L\times U(2)_R$, only the modulus is invariant; the phase can be removed by the two determinant factors.</p>
 <p><strong>The rank and the masslessness.</strong> The rank of $M$ is the number of nonzero singular values:</p>
 <p>$$
 \operatorname{rank}M=
@@ -222,26 +222,26 @@ $$</p>
 $$</p>
 <p>is the <strong>massless locus</strong>, a complex hypersurface of complex dimension $3$ in the four-dimensional mass block, with real codimension $2$. Its complement, the rank-two locus, is open and dense.</p>
 <p><strong>The orbits.</strong> The compact frame orbits are classified by the unordered pair $\{\sigma_1,\sigma_2\}$ of singular values. The complex frame orbits are classified by the rank. The two classifications fit together: the complex orbit of rank $\varrho$ contains the compact orbits with exactly $\varrho$ positive singular values.</p>
-<h2 id="the-only-coupling-of-the-chiralities">The Only Coupling of the Chiralities</h2>
-<p><strong>The block-diagonal part preserves the chiralities.</strong> An element of $\mathcal{A}\oplus\mathcal{D}$ is block-diagonal. It maps each chirality to itself:</p>
+<h2 id="the-only-coupling-of-the-gradedities">The Only Coupling of the Gradedities</h2>
+<p><strong>The block-diagonal part preserves the gradedities.</strong> An element of $\mathcal{A}\oplus\mathcal{D}$ is block-diagonal. It maps each grading to itself:</p>
 <p>$$
 \begin{pmatrix}A&amp;0\\0&amp;D\end{pmatrix}
 \begin{pmatrix}v_+\\v_-\end{pmatrix}
 =
 \begin{pmatrix}Av_+\\Dv_-\end{pmatrix}.
 $$</p>
-<p>The two chiralities do not mix.</p>
-<p><strong>The off-diagonal part is the coupling.</strong> The only entries that map one chirality to the other are the mass blocks $\mathcal{B}$ and $\mathcal{C}$:</p>
+<p>The two graded halves do not mix.</p>
+<p><strong>The off-diagonal part is the coupling.</strong> The only entries that map one grading to the other are the mass blocks $\mathcal{B}$ and $\mathcal{C}$:</p>
 <p>$$
 \begin{pmatrix}0&amp;M\\N&amp;0\end{pmatrix}
 \begin{pmatrix}v_+\\v_-\end{pmatrix}
 =
 \begin{pmatrix}Mv_-\\Nv_+\end{pmatrix}.
 $$</p>
-<p>Without $\mathcal{B}$ and $\mathcal{C}$, the algebra would be the direct sum $\mathcal{A}\oplus\mathcal{D}$ and the chiralities would be independent. The off-diagonal blocks are the only coupling of the chiralities in the multiplication of the algebra, and the mass operator $M$ is the coupling from right to left. The product $MN\in\mathcal{A}$ and $NM\in\mathcal{D}$ are the two ways the coupling returns to the diagonal.</p>
+<p>Without $\mathcal{B}$ and $\mathcal{C}$, the algebra would be the direct sum $\mathcal{A}\oplus\mathcal{D}$ and the gradedities would be independent. The off-diagonal blocks are the only coupling of the gradedities in the multiplication of the algebra, and the mass operator $M$ is the coupling from right to left. The product $MN\in\mathcal{A}$ and $NM\in\mathcal{D}$ are the two ways the coupling returns to the diagonal.</p>
 <p><strong>The mass block is not an ideal.</strong> The mass block is a bimodule, not a two-sided ideal. The products $\mathcal{B}\mathcal{C}$ and $\mathcal{C}\mathcal{B}$ land in the diagonal, and the algebra generated by $\mathcal{B}$ and $\mathcal{C}$ together with the diagonal is the whole algebra. The block is a corner, not a summand.</p>
 <h2 id="the-biquaternion-case-and-the-comparison">The Biquaternion Case and the Comparison</h2>
-<p><strong>At $n=2$ the mass block is a line.</strong> For $M_2(\mathbb{C})$ the chirality involution is the root $H=\operatorname{diag}(1,-1)$, the word naming an involution of the carrier and not the biquaternion chirality, which is a side; the mass block is</p>
+<p><strong>At $n=2$ the mass block is a line.</strong> For $M_2(\mathbb{C})$ the grading involution is the root $H=\operatorname{diag}(1,-1)$, the word naming an involution of the carrier and not the biquaternion chirality, which is a side; the mass block is</p>
 <p>$$
 \mathcal{B}=P_+M_2P_-=\mathbb{C}E_{12},
 $$</p>
@@ -249,10 +249,10 @@ $$</p>
 <p>$$
 z=e^{i\theta}\lvert z\rvert .
 $$</p>
-<p>There is one singular value $\lvert z\rvert$, one phase $e^{i\theta}$, and the rank is $1$ for $z\ne0$ and $0$ for $z=0$. The two singular values of the four-dimensional mass block degenerate to one modulus; the chiral phase is the only phase. The comparison with the three-parameter frame group of the $M_4$ frame is <em>The Three-Parameter Frame Group and the Chiral Polar Decomposition of $M_4(\mathbb{C})$</em>.</p>
-<p><strong>The general pattern.</strong> For $M_{2m}(\mathbb{C})$ with the chirality split into two $m$-dimensional planes, the mass block is $M_m(\mathbb{C})$, and its chiral polar decomposition has $m$ singular values. For $m=1$ there is one modulus; for $m=2$ there are two; for $m=3$ there are three. The two singular values of the $M_4$ mass block are the first nontrivial case.</p>
+<p>There is one singular value $\lvert z\rvert$, one phase $e^{i\theta}$, and the rank is $1$ for $z\ne0$ and $0$ for $z=0$. The two singular values of the four-dimensional mass block degenerate to one modulus; the grading phase is the only phase. The comparison with the three-parameter frame group of the $M_4$ frame is <em>The Three-Parameter Frame Group and the Graded Polar Decomposition of $M_4(\mathbb{C})$</em>.</p>
+<p><strong>The general pattern.</strong> For $M_{2m}(\mathbb{C})$ with the grading split into two $m$-dimensional planes, the mass block is $M_m(\mathbb{C})$, and its polar decomposition has $m$ singular values. For $m=1$ there is one modulus; for $m=2$ there are two; for $m=3$ there are three. The two singular values of the $M_4$ mass block are the first nontrivial case.</p>
 <h2 id="summary">Summary</h2>
-<p>The mass block $\mathcal{B}=P_+M_4P_-\cong\operatorname{Hom}(\mathbb{C}^2_-,\mathbb{C}^2_+)\cong M_2(\mathbb{C})$ is the four-dimensional space of maps from the right chirality to the left. The chiral frame group $U(2)_L\times U(2)_R$ acts by $M\mapsto U_LMU_R^*$. Every $M$ has a singular value decomposition $M=U\Sigma V^*$ with two singular values $\sigma_1\ge\sigma_2\ge0$, and a chiral polar decomposition $M=WP$ with $W=UV^*$ $*$-unitary and $P=V\Sigma V^*$ positive semidefinite. The determinant is $e^{i(\theta_U-\theta_V)}\sigma_1\sigma_2$; its modulus is the product of the singular values, and its phase is the chiral phase. The rank counts the massless modes: rank $2$ is massive, rank $1$ has one massless mode, rank $0$ is fully massless. The massless locus is a complex hypersurface of dimension $3$ and real codimension $2$. The off-diagonal block is the only coupling of the chiralities; the diagonal part preserves them. At $n=2$ the mass block is a line and the polar decomposition is the polar form of a complex scalar.</p>
+<p>The mass block $\mathcal{B}=P_+M_4P_-\cong\operatorname{Hom}(\mathbb{C}^2_-,\mathbb{C}^2_+)\cong M_2(\mathbb{C})$ is the four-dimensional space of maps from the right grading to the left. The grading frame group $U(2)_L\times U(2)_R$ acts by $M\mapsto U_LMU_R^*$. Every $M$ has a singular value decomposition $M=U\Sigma V^*$ with two singular values $\sigma_1\ge\sigma_2\ge0$, and a polar decomposition $M=WP$ with $W=UV^*$ $*$-unitary and $P=V\Sigma V^*$ positive semidefinite. The determinant is $e^{i(\theta_U-\theta_V)}\sigma_1\sigma_2$; its modulus is the product of the singular values, and its phase is the grading phase. The rank counts the massless modes: rank $2$ is massive, rank $1$ has one massless mode, rank $0$ is fully massless. The massless locus is a complex hypersurface of dimension $3$ and real codimension $2$. The off-diagonal block is the only coupling of the gradedities; the diagonal part preserves them. At $n=2$ the mass block is a line and the polar decomposition is the polar form of a complex scalar.</p>
 <p>$$
 \boxed{\ M=U\Sigma V^*,\quad \sigma_1\ge\sigma_2\ge0,\quad \lvert\det M\rvert=\sigma_1\sigma_2,\quad \operatorname{rank}M\in\{0,1,2\},\quad \dim_\mathbb{C}\mathcal{B}=4.\ }
 $$</p>
@@ -277,7 +277,7 @@ $$</p>
 <td>$2$</td>
 </tr>
 <tr>
-<td>Chiral frame group $U(2)\times U(2)$</td>
+<td>Graded frame group $U(2)\times U(2)$</td>
 <td>$4+4=8$ real</td>
 </tr>
 <tr>
@@ -317,7 +317,7 @@ $$</p>
 </tr>
 <tr>
 <td>$U_L,U_R$</td>
-<td>the chiral frame group unitaries</td>
+<td>the grading frame group unitaries</td>
 </tr>
 <tr>
 <td>$\sigma_1,\sigma_2$</td>
@@ -325,7 +325,7 @@ $$</p>
 </tr>
 <tr>
 <td>$W=UV^*$</td>
-<td>the chiral phase, a $*$-unitary between the planes</td>
+<td>the grading phase, a $*$-unitary between the planes</td>
 </tr>
 <tr>
 <td>$P=V\Sigma V^*$</td>
@@ -344,8 +344,8 @@ $$</p>
 <li>Roger A. Horn and Charles R. Johnson, <em>Matrix Analysis</em> (Cambridge, 2013), for the singular value decomposition, the polar decomposition and the determinant.</li>
 <li>Rajendra Bhatia, <em>Matrix Analysis</em> (Springer, 1997), for the variational characterization of singular values and the operator norms.</li>
 <li><a href="the-rank-two-split-of-m4c.html">The Rank-Two Split of $M_4(\mathbb{C})$</a>, for the corners and the mass block.</li>
-<li><a href="the-two-chiralities-of-m4c.html">The Two Chiralities of $M_4(\mathbb{C})$</a>, for the chirality decomposition and the chiral blocks.</li>
-<li><a href="the-three-parameter-frame-group-and-the-chiral-polar-decomposition-of-m4c.html">The Three-Parameter Frame Group and the Chiral Polar Decomposition of $M_4(\mathbb{C})$</a>, for the frame group and the scalar case.</li>
+<li><a href="the-grading-involution-of-m4c.html">The Grading Involution of $M_4(\mathbb{C})$</a>, for the grading decomposition and the graded blocks.</li>
+<li><a href="the-three-parameter-frame-group-and-its-polar-decomposition-of-m4c.html">The Three-Parameter Frame Group and the Graded Polar Decomposition of $M_4(\mathbb{C})$</a>, for the frame group and the scalar case.</li>
 <li><a href="the-polar-decomposition-of-m4c.html">The Polar Decomposition of $M_4(\mathbb{C})$</a>, for the full $U(4)$ polar decomposition.</li>
 <li><a href="the-forms-the-norms-and-the-singular-set-of-m4c.html">The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$</a>, for the norm and the determinant.</li>
 </ul>
