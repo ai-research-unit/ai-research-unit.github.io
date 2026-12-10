@@ -261,7 +261,7 @@ The six entries sum to $9+4+3+1+1+1=19$.
 
 **The count as the measure.** The nineteen measure how much the model does not explain. The framework inherits the whole count, so the count measures the boundary as well. The measurement is the subject of [Nineteen and Nineteen](nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation.html), which takes the list above as its input and asks, item by item, what a biquaternionic construction would have to produce.
 
-**The sharpest statement of the boundary.** The algebra supplies the arena: one space, one metric, two sectors, and the forms on them. The dynamics is imported, and the nineteen are the price of the dynamics. A reader who wants to know whether the framework is a theory of the model or a language for it should ask which of the nineteen it fixes, and the answer recorded here is none.
+**The sharpest statement of the boundary.** The algebra supplies the flat kinematics: one space, one metric, two sectors, and the forms on them. The dynamics is imported, and the nineteen are the price of the dynamics. A reader who wants to know whether the framework is a theory of the model or a language for it should ask which of the nineteen it fixes, and the answer recorded here is none.
 
 ## Summary
 

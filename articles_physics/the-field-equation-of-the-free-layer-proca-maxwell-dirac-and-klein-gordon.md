@@ -82,8 +82,8 @@ value of what it meets — a product takes the value of its right factor, so $(\
 values must put the mass on the right, $\tilde\Xi_L\,i\vec v$, and a pair with a central coefficient on the left has
 its letters name components and is a factorisation. Either way the fermion's mass is **off-diagonal** — it relates two
 components — and it carries one power of $\nu_m$. In the **second-order** equation the operator is central and scalar,
-$\Box_\Phi$ multiplies each coefficient and mixes no two, so the mass is diagonal and needs no value to cross; it
-carries $\nu_m^{2}$. Applying the conjugate gradient to the pair is what
+$\Box_\Phi$ multiplies each coefficient and mixes no two, so the mass is a scalar multiple of the identity — diagonal in
+every basis, and the word says only that — and no value has to be crossed; it carries $\nu_m^{2}$. Applying the conjugate gradient to the pair is what
 converts one into the other,
 
 $$

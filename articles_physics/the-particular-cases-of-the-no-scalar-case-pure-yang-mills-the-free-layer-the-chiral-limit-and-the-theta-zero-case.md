@@ -142,8 +142,8 @@ first column of *Origin of the Model*.
 
 ## What Every Leaf Shares
 
-**The arena.** The algebra, the derivative, the unit metric and the index conventions. No leaf changes them,
-because no leaf is a different arena.
+**The axioms.** The algebra, the derivative, the unit metric and the index conventions. No leaf changes them,
+because no leaf is a different tangent copy.
 
 **The group.** Fifteen generators, eighty brackets, $C_{A}=4$, $C_{F}=15/8$. The pure Yang–Mills leaf keeps the
 group and loses the fermion; the free layer keeps the group and removes the coupling that makes it act.

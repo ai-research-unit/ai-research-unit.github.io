@@ -264,7 +264,7 @@ because the natural conjugation inverts an invertible element. The four-velocity
 
 ### The Mass Term Is the Four-Vector Factor
 
-The mass term of the pair is off-diagonal in the parts, and in polar variables the operator that relates the parts is not a number. Substituting $\tilde\Upsilon_{\Phi}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$ into the first line of the momentum-space system gives
+The mass term of the pair pairs the parts, and in polar variables the operator that relates the parts is not a number. Substituting $\tilde\Upsilon_{\Phi}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$ into the first line of the momentum-space system gives
 
 $$
 \boxed{\;\tilde\Xi_{0}^{L}=-\mathcal B_{\Psi}\,\tilde\Xi_{0}^{R},

@@ -164,7 +164,7 @@ It must also equal the axial anomaly's coefficient, which counts the same eight 
 triangle, computed independently, agreeing on the content.
 
 **Why the split is printed.** Because it is the one place the case's group arithmetic and its instanton meet:
-$4$ translations from the arena, $1$ scale from the classical invariance, $11$ from the adjoint minus the
+$4$ translations from the algebra, $1$ scale from the classical invariance, $11$ from the adjoint minus the
 stabiliser, and $16$ from $4N_{c}$. A reader who wants to see where each number comes from has the four rows.
 
 ## What Is Not a Solution

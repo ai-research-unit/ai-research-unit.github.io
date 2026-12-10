@@ -51,7 +51,7 @@ What is *not* reachable in this half is surface gravity. The definition $\nabla_
 
 ## What the Frame Route Adds: Loci
 
-Once the frame field $\tilde E_{\Phi,\imath}(x)$ is placed on a manifold, the framework acquires what the algebra lacks — a space of points — and with it a second layer of statements becomes available.
+At each point of the manifold the tangent space is a copy of $\mathbb{B}_{\Phi}$, and the frame field is the identification. The copy holds values at one point and no second layer. The second layer is the base itself: the set of points the copies are indexed by, and the subsets of it that a diffeomorphism-covariant equation cuts out.
 
 **A horizon can be defined as a locus.** The set of points where $\mathrm{Re}\,\rho=0$ is a well-defined subset of the manifold, defined by a diffeomorphism-covariant equation. The framework can write it, and the equation is the one a horizon finder solves.
 
@@ -59,7 +59,7 @@ Once the frame field $\tilde E_{\Phi,\imath}(x)$ is placed on a manifold, the fr
 
 **But the locus is not identified.** An equation of the form $\theta=0$ holds on many surfaces, and nothing in the frame route says which of them is "the" horizon. Selecting one needs an input the route does not have: asymptotic flatness and a conformal completion, or a Killing field, or an initial-data prescription with an outer boundary condition. The framework can compute the locus; it cannot say that the locus is a causal boundary, because it has no causal structure to compare it with.
 
-That last sentence is the sharpest statement this article can make, and it is worth separating from the weaker claim that "the algebra is a point". The algebra being a point costs the framework nothing that a manifold repairs. What a manifold does not repair is causality: the statement "no signal from here reaches there" is a statement about all curves between two points, and no amount of pointwise algebra produces it.
+That last sentence is the sharpest statement this article can make, and it is worth separating from the weaker claim that a copy holds one point. The copy's holding one point costs the framework nothing that the base repairs: the base supplies the points, and the copies are indexed by them already. What the base does not repair is causality: the statement "no signal from here reaches there" is a statement about all curves between two points, and no amount of pointwise algebra produces it.
 
 ## What Is Out of Reach, and Why
 
@@ -69,7 +69,7 @@ That last sentence is the sharpest statement this article can make, and it is wo
 
 **Singularity theorems.** The local ingredient, Raychaudhuri's equation, is reachable, as above. The theorems themselves also need global assumptions — a trapped surface, a causality condition, an energy condition integrated along a congruence — and a conclusion about geodesic incompleteness, which is a statement about the manifold. The framework supplies the first ingredient and neither of the others.
 
-**The spin structure.** The existence of the spinor field on a manifold is obstructed by the second Stiefel–Whitney class, a topological invariant. It is invisible to a pointwise algebra: two manifolds with the same local algebra and different $w_{2}$ are indistinguishable at every point.
+**The spin structure.** The existence of the spinor field on a manifold is obstructed by the second Stiefel–Whitney class, a topological invariant. It is invisible to a pointwise algebra: two manifolds with the same local algebra and different $w_{2}$ are indistinguishable at every point. The copies globalise to a bundle of algebras only where such a bundle can be built, and that bundle, its structure group and its connection are not constructed here.
 
 **Entropy as $A/4$.** The area is reachable, as shown. The coefficient is not. The thermodynamics article fixes it inside general relativity — from $T=\kappa/2\pi$ together with the first law, and then by the dimensional argument and the Euclidean localisation — and it states plainly that no microscopic counting is claimed. That is exactly the position this ledger describes: the coefficient is fixed by inputs the framework does not contain, namely a temperature read off a Killing field and a quantum of action, and the areas it multiplies are integrals of pointwise data.
 

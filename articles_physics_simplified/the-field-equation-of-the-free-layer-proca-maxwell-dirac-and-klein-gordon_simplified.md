@@ -38,7 +38,7 @@ Why the order decides the power: a left multiplication keeps the value of what i
 multiplication, so nothing in a **first-order** equation carries one value into another. A pair whose letters name
 values must put the mass on the right, $\tilde\Xi_L\,i\vec v$; a pair with a central coefficient on the left is a
 factorisation whose letters name components. Either way the fermion mass is **off-diagonal** and linear in $\nu_m$. In a **second-order** equation the operator is central and scalar and mixes no
-two coefficients, so a diagonal mass term is available and carries $\nu_m^{2}$.
+two coefficients, so the mass can be a scalar multiple of the identity — diagonal in every basis — and carries $\nu_m^{2}$.
 
 ### 3. Proca: the condition is a consequence
 

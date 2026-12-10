@@ -149,7 +149,7 @@ In GR the trajectory of a test body is a geodesic and the geodesic equation carr
 
 The model's structural statement: the connection is valued in the adjoint of the group and acts on the carrier, a formal copy of $\mathbb{C}^4$, while gravity's data are the frame and the metric — no generator among the fifteen is the graviton and no cell of the grid holds it, and the absence is not an oversight of the classification, which is exhaustive over the fifteen.
 
-The algebraic result behind the absence: curvature cannot reside in the algebra, since $\mathbb{B}$ is the same at every point and its norm has constant coefficients, so a curved metric can be carried only by the field that attaches the algebra to the manifold,
+The algebraic result behind the absence: curvature cannot reside in the algebra, since the tangent copy is the same at every point and its norm has constant coefficients, so a curved metric can be carried only by the frame field that identifies each tangent space with $\mathbb{B}_{\Phi}$,
 
 $$
 g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural},

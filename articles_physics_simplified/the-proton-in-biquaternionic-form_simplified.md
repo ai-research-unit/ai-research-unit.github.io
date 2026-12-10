@@ -35,7 +35,7 @@ $$
 
 which is Hermitian, diagonal in the two values, commuting with the chirality basis operator $\Gamma=-iR_{\vec{e}_z}$, and central only in the vector-like case $\varkappa_L=\varkappa_R$. The covariant derivative is $D_{\imath}\tilde{\Xi}=\partial\tilde{\Xi}/\partial R_{\imath}+2\pi i A_{\imath}\tilde{\Xi}\mathsf{Q}$.
 
-The mass selection rule is a derivation, not a convention: because the mass term is the off-diagonal pairing of the two values, $\varkappa_L=\varkappa_R=\varkappa$ and hence $\mathsf{Q}=\varkappa e_t$. That is the structural reason a vector-like strong interaction sits comfortably with massive baryons.
+The mass selection rule is a derivation, not a convention: because the mass term is the pairing of the two values, $\varkappa_L=\varkappa_R=\varkappa$ and hence $\mathsf{Q}=\varkappa e_t$. That is the structural reason a vector-like strong interaction sits comfortably with massive baryons.
 
 Substituting the two assignments gives two central elements, $\mathsf{Q}_p=\mathsf{Q}|_{\varkappa=+1}=+e_t$ and $\mathsf{Q}_n=\mathsf{Q}|_{\varkappa=0}=0$ — each Hermitian, each blind to the chirality label, each compatible with the mass selection rule, and distinct. The honest qualification: carrying a value is not selecting it — nothing in $\mathbb{B}$, in the Dirac equation, or in the minimal coupling fixes $\varkappa$ to $+1$, to $0$, or to any integer, and the framework does not relate $\varkappa_p$ to the electron's charge.
 

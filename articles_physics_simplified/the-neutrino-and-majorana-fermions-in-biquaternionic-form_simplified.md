@@ -5,7 +5,7 @@
 
 **Claim.** Three words name three fermions, and in this framework the difference between them is a difference between three conditions on one element $\tilde\Xi$ of $\mathbb{B}$: an arbitrary element is Dirac, an element of one chirality value is Weyl, and an element fixed by one antilinear involution is Majorana — so no second carrier is needed, and the involution is the coefficient conjugation multiplied by the central $i$.
 
-The programme's own limit, stated at once: the framework supplies the arena and imports the dynamics — the field, the values, the conjugations and the pairings are the algebra's, and the Dirac operator is written here because the algebra can write it, not because the algebra forces it.
+The programme's own limit, stated at once: the framework supplies the flat kinematics and imports the dynamics — the field, the values, the conjugations and the pairings are the algebra's, and the Dirac operator is written here because the algebra can write it, not because the algebra forces it.
 
 ## The Load-Bearing Ideas
 
@@ -75,7 +75,7 @@ The neutrino is electrically neutral, comes in three species and is left-handed 
 
 What it does not supply: the mass matrix, the mixing angles, the phase, and the choice between the Dirac and Majorana mechanisms for a given species — those are measured. What it does supply is narrower and not small: it makes the choice a choice between two structures it carries, the Dirac mass being the linear pairing of the two values and the Majorana mass the antilinear self-pairing. The consequence is stated as it is: a Majorana mass conserves no fermion number and permits neutrinoless double beta decay, a Dirac mass conserves it and forbids the process. The see-saw carries the three objects the mechanism needs, a heavy self-conjugate state, a light one and a Dirac pairing, and derives none of the scales.
 
-The sector split is not the Majorana real form: the operator does not preserve $\mathbb{B}_\Phi$, so the material/informational split is not the self-conjugacy. And the strongest objection — that the construction is a transcription, the operator written rather than derived and the mass inserted as a parameter — is answered the way the programme answers it everywhere: the arena is derived and the dynamics is imported, and the ledger classifies claims rather than concepts.
+The sector split is not the Majorana real form: the operator does not preserve $\mathbb{B}_\Phi$, so the material/informational split is not the self-conjugacy. And the strongest objection — that the construction is a transcription, the operator written rather than derived and the mass inserted as a parameter — is answered the way the programme answers it everywhere: the kinematics is derived and the dynamics is imported, and the ledger classifies claims rather than concepts.
 
 ## Five-Sentence Summary
 

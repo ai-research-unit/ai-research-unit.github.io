@@ -19,7 +19,7 @@ The article's three-way ledger: what is *established and recomputed* is the alge
 
 ### 1. The pair, the chirality, and what the mass term is
 
-The mass is the linear, chirality-off-diagonal pair
+The mass is the linear, chirality-mixing pair
 
 $$
 \tilde{\nabla}_\Phi\tilde{\Xi}_R=2\pi\nu_m\tilde{\Xi}_L,\qquad(\tilde{\nabla}_\Phi)^{\natural}\tilde{\Xi}_L=2\pi\nu_m\tilde{\Xi}_R,

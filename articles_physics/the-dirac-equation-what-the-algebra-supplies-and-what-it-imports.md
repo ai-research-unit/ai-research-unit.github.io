@@ -31,7 +31,7 @@ The discipline is the corpus's: a claim of derivation is a claim that the entry 
 
 ## The Mass Term
 
-**Derived.** The mass is the one coefficient that ties the two values together, and its placement is forced three times over. It must be off-diagonal, because a diagonal term would be a one-sided equation for each value and would not pair them; it must couple $L$ to $R$ and $R$ to $L$ with one coefficient, because the pair is one element; and it must respect parity, which exchanges the two values and therefore forces the symmetric coupling rather than two independent masses. In the chiral pair the coefficient is the central scalar $2\pi\nu_m$, so its **side is invisible** — the term may be read as a left or as a right multiplication. The siding becomes visible only when the mass is carried by a spatial unit, where it is a right multiplication followed by a conjugation and no longer a single basis operator. These three statements are recomputable from the product and from the parity action, and they are what *The Dirac Pair and the Mass Term* and *Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form* establish.
+**Derived.** The mass is the one coefficient that ties the two values together, and its placement is forced three times over. It must pair the two values and act inside neither, because a term that kept the value would give a one-sided equation for each value and would not pair them — "off-diagonal" is the display name for that pairing, and the basis-free statement is that the restriction of the term to either value vanishes; it must couple $L$ to $R$ and $R$ to $L$ with one coefficient, because the pair is one element; and it must respect parity, which exchanges the two values and therefore forces the symmetric coupling rather than two independent masses. In the chiral pair the coefficient is the central scalar $2\pi\nu_m$, so its **side is invisible** — the term may be read as a left or as a right multiplication. The siding becomes visible only when the mass is carried by a spatial unit, where it is a right multiplication followed by a conjugation and no longer a single basis operator. These three statements are recomputable from the product and from the parity action, and they are what *The Dirac Pair and the Mass Term* and *Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form* establish.
 
 **Represented.** The writing of the coefficient as a wave number, $\nu_m=m$, so that the rest energy and the mass shell are read in one length. This is the corpus's convention, stated in *The Three Wavenumbers of a Particle*, and it changes no number.
 
@@ -65,7 +65,7 @@ The discipline is the corpus's: a claim of derivation is a claim that the entry 
 | The chiral pair, one element | Derived | the two values read by one frame direction |
 | The carrier as a minimal left ideal | Derived | $\mathbb{B}\cong M_2(\mathbb{C})$; the ideals of the spin-half carrier article |
 | Which ideal, and the $L/R$ labels | Represented | frame convention |
-| The mass term off-diagonal and symmetric | Derived | one element; parity exchanges the values |
+| The mass term pairing the two values, symmetric | Derived | one element; parity exchanges the values |
 | The mass value $\nu_m=m$ | Imported | parameter of the equation |
 | The dispersion and the spin sums | Derived | the equation and the pairing |
 | The spinor normalisation and phases | Represented | convention of the pairing |

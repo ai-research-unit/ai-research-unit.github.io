@@ -69,7 +69,7 @@ $$
 \mathbf{g}_{\imath}=\begin{pmatrix}0&\sigma_{\imath}\\-\sigma_{\imath}&0\end{pmatrix},
 $$
 
-with the $2\times2$ blocks acting on the two spinors and $\sigma_{\imath}$ the Pauli pair that represents left multiplication by $\vec e_{\imath}$. The chiral basis is the one in which the grading is diagonal, and it is the basis adapted to the pair. Everywhere else in the corpus the operators themselves are used and the arrays never appear.
+with the $2\times2$ blocks acting on the two spinors and $\sigma_{\imath}$ the Pauli pair that represents left multiplication by $\vec e_{\imath}$. The grading is an involution — $\Xi_{\mathrm{sp}}^{2}=1$ and $\{\Xi_{\mathrm{sp}},\mathbf{g}_{\imath}\}=0$ — so it splits the four-dimensional space into its two eigenspaces, and those two eigenspaces *are* the two halves. A basis assembled from them displays the grading as a diagonal sign pattern; that is what the chiral basis is, and it is the basis adapted to the pair, not a datum the algebra supplies. Everywhere else in the corpus the operators themselves are used and the arrays never appear.
 
 ### The Verification
 
@@ -87,7 +87,13 @@ $$
 
 The bilinear is off-diagonal in the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and it never pairs a half with itself. The verification: with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$ the bilinear $\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}$ is $0.600000000$, and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ is $0.600000000$.
 
-So the mass is a **coupling** and not a self-energy: it has no diagonal part at all.
+So the mass is a **coupling** and not a self-energy, and the statement needs no array. The norm vanishes on each half — every element of a minimal ideal is a zero divisor, $N(\tilde\Xi_+)=0$ for $\tilde\Xi_+\in S_+$ and likewise for $S_-$ — and the polarisation identity
+
+$$
+N(\tilde\Xi_++\tilde\Xi_-)=2B(\tilde\Xi_+,\tilde\Xi_-)
+$$
+
+says that the norm of a general element is exactly the cross-term between the halves: the restriction of the form to either half is identically zero, in every basis, and all of the mass sits in the pairing. Read in the chiral display this is the empty diagonal block of $\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}$ — the reading, not the statement. Two checks, with $q_\pm\in\mathbb{C}$ and $\tilde\Xi_\pm=q_{\pm}P_\pm$: $N(q_{\pm}P_{\pm})=0$ exactly, and $N(\tilde\Xi_++\tilde\Xi_-)=2B(\tilde\Xi_+,\tilde\Xi_-)$ to $10^{-16}$, the value being carried by $q_+q_-$ alone.
 
 ### Why Parity Allows It
 

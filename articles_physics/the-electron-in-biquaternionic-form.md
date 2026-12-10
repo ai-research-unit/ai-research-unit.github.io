@@ -39,7 +39,7 @@ A second, less comfortable point belongs in the introduction. Almost every state
 |---|---|
 | The field | the element $\tilde{Ξ}\in\mathbb{B}$ |
 | Free equation | $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_{m_e}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_{m_e}\tilde{Ξ}_{R}$ |
-| Mass | the coefficient $m_e$ of the chirality-off-diagonal pair |
+| Mass | the coefficient $m_e$ of the chirality-mixing pair |
 | Charge | the coupling $ϙ=-e$ in the covariant derivative (see below) |
 | Spin state | the state $\tilde{Ϛ}_{\Psi}(\vec u)\in\mathbb{B}_{\Psi}$ along a declared unit direction $\vec u$ |
 | Spin observables | Hermitian elements $\tilde Q_\Psi= i \sum_{\imath\in\{x,y,z\}} h_{\imath}\vec e_{\imath}\in\mathbb{B}_{\Psi}$ |
@@ -50,7 +50,7 @@ The placement of these objects already contains the article's main structural ob
 
 ## Mass: A Term the Framework Needs but Cannot Supply
 
-The electron mass appears in the free equation as the coefficient of the chirality-off-diagonal pair
+The electron mass appears in the free equation as the coefficient of the chirality-mixing pair
 
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_{m_e}\tilde{Ξ}_{L}, \qquad

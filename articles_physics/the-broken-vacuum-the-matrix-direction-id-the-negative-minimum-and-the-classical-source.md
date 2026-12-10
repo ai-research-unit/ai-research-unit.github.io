@@ -99,7 +99,7 @@ with the coefficient of each equal to one. This is why the lepton line can appea
 
 The magnitude is free and the direction is not. Any multiple of $D$ gives the same breaking. So the condensate contributes one dimensionful number, its magnitude $v$, and one discrete choice, the sign, which changes nothing because every mass is quadratic in $D$. The direction is fixed by the declaration and the trace; the magnitude is a parameter; the sign is unobservable.
 
-The direction is an internal direction, not a spacetime direction. It is a direction in the carrier of $\mathrm{SU}(4)$, and it is the same at every point of spacetime. It is not a vector field and it does not point anywhere in space. The stress that the vacuum carries is proportional to the spacetime metric; the direction $iD$ is in the internal matrix. The two directions live in different spaces, and the article keeps them apart.
+The direction is an internal direction, not a spacetime direction. It is a direction in the carrier of $\mathrm{SU}(4)$, and it is the same in every tangent copy. It is not a vector field and it does not point anywhere in space. The stress that the vacuum carries is proportional to the spacetime metric; the direction $iD$ is in the internal matrix. The two directions live in different spaces, and the article keeps them apart.
 
 The spectrum is the direction made visible. For an array $X$ in the fifteen,
 

@@ -479,7 +479,7 @@ This is what makes each combination close on itself with the same structure cons
 
 3. **Real forms and the two sectors.** Both $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ restrict the form to a Lorentzian inertia — $(3,1)$ on the material slice and $(1,3)$ on the informational one — and $\mathbb{B}_{H}$ to $(4,0)$. The Euclidean real form is thus available. Is the Euclidean form, and the compact group it defines, the home of the informational sector's own symmetries? The question connects this article to *Introduction to the Biquaternion Universe*.
 
-4. **The biquaternion norm and curved spacetime.** The automorphism characterization is pointwise and flat. Whether it globalizes to a bundle of algebra automorphisms over a curved base, and what plays the role of the form there, is the same open question the foundational articles record for the whole framework.
+4. **The biquaternion norm and curved spacetime.** The automorphism characterization is flat and pointwise: a statement about the tangent copy at a point. Whether it globalizes to a bundle of algebra automorphisms over a curved base, and what plays the role of the form there, is the same open question the foundational articles record for the whole framework.
 
 5. **Uniqueness of the physical group.** The form determines $O(4,\mathbb{C})$ uniquely; the real structure then determines its real forms. Could a different real structure on $\mathbb{B}$ select a different physical group, and does the algebra rule out such a choice?
 

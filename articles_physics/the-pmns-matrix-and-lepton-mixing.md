@@ -13,7 +13,7 @@ Why leptons are not the quarks again. The two mixing matrices are the same kind 
 
 The claim, in four parts.
 
-- **The matrix is a change of basis, and it is the same operator as CKM.** The weak interaction is generation-universal, the mass operators are not, and the matrix is the relative rotation $U=U_e^{\dagger}U_{\jmath}$. The framework supplies the arena $\mathrm{U}(3)$ and the label on which it acts; it does not supply the point in the arena.
+- **The matrix is a change of basis, and it is the same operator as CKM.** The weak interaction is generation-universal, the mass operators are not, and the matrix is the relative rotation $U=U_e^{\dagger}U_{\jmath}$. The framework supplies the space $\mathrm{U}(3)$ and the label on which it acts; it does not supply the point in it.
 - **Two angles are near maximal and one is not small.** $\theta_{23}=49^\cir$ is $4^\cir$ from maximal, $\theta_{12}=33.4^\cir$ is $12^\cir$ from maximal but only $2^\cir$ from the tribimaximal value, and $\theta_{13}=8.6^\cir$ — the reactor angle — is the one that broke the symmetrical patterns. Its measurement in 2012 is why the tribimaximal ansatz is dead, and why the only pattern that survives is the one that predicted a nonzero reactor angle from a charged-lepton rotation.
 - **The CP asymmetry is large because the angles are large.** $J$ is a product of four angle factors — $c_{12}s_{12}$, $c_{13}^2$, $s_{13}$, $c_{23}s_{23}$ — and one sine of the phase. The quark sector has small angles, so $J$ is small whatever the phase does. Here $J=-0.026$ at the fit value, with a ceiling of $\pm0.033$ at maximal CP violation, which is $850$ times the quark value.
 - **Two of the six parameters are invisible in oscillation.** Every oscillation probability is built from products $U_{\alpha i}U^{*}_{\beta i}U^{*}_{\alpha j}U_{\beta j}$, in which a column phase appears once and its conjugate once, so the Majorana phases cancel identically — not approximately, and not because oscillation "measures mass-squared differences", but because of the shape of the observable. They are visible only in lepton-number violation, where the amplitude carries $U_{ei}^2$ and the phases add rather than cancel, and that is why neutrinoless double beta decay is the experiment that decides whether the neutrino is its own antiparticle.
@@ -290,7 +290,7 @@ The link to baryogenesis. The observed matter excess requires CP violation, and 
 
 One thing, and it is the arena.
 
-The arena. The mixing is a $*$-unitary operator on the flavour factor, so the matrix is an element of $\mathrm{U}(3)$; its four physical parameters are coordinates of the orbit space $\mathrm{U}(3)/\mathrm{U}(1)^{5}$, of dimension $9-5=4$ — the same subtraction as the count above — with three angles playing the role of the $\mathrm{SO}(3)$ directions and one relative phase the role of the coordinate that no rephasing removes. The framework supplies $\mathrm{U}(N_g)$ as the norm-preserving group of the multiplicity factor, and it supplies the label on which the operator acts. What it supplies is therefore the *space of possible mixing matrices*, not the point.
+The setting. The mixing is a $*$-unitary operator on the flavour factor, so the matrix is an element of $\mathrm{U}(3)$; its four physical parameters are coordinates of the orbit space $\mathrm{U}(3)/\mathrm{U}(1)^{5}$, of dimension $9-5=4$ — the same subtraction as the count above — with three angles playing the role of the $\mathrm{SO}(3)$ directions and one relative phase the role of the coordinate that no rephasing removes. The framework supplies $\mathrm{U}(N_g)$ as the norm-preserving group of the multiplicity factor, and it supplies the label on which the operator acts. What it supplies is therefore the *space of possible mixing matrices*, not the point.
 
 What it transcribes. The parameterisation, the measured angles, the mass-squared differences, the Jarlskog invariant and its value, the pattern comparison, the ordering, the $\lvert m_{\beta\beta}\rvert$ ranges, the oscillation formulae and the matter effect. None of these is derived; all are standard, and each is computed here where an arithmetic step exists.
 
@@ -326,7 +326,7 @@ The ledger.
 
 ## Summary
 
-The PMNS matrix is the lepton analogue of CKM and the same kind of object: a $*$-unitary operator on the generation label, $U=U_e^{\dagger}U_{\jmath}$, placed by the same construction. The framework supplies the arena $\mathrm{U}(3)$, and it does not supply the point.
+The PMNS matrix is the lepton analogue of CKM and the same kind of object: a $*$-unitary operator on the generation label, $U=U_e^{\dagger}U_{\jmath}$, placed by the same construction. The framework supplies the space $\mathrm{U}(3)$, and it does not supply the point.
 
 The parameter count depends on the neutrino's nature: four if Dirac, six if Majorana, the difference being two phases that only a lepton-number-violating process can see. Oscillation cannot tell the two cases apart, so the count is a statement about the matrix and not an observable.
 
@@ -340,7 +340,7 @@ Two of the historical patterns are dead: bimaximal and tribimaximal both predict
 
 The mass ordering is unresolved, and the lightest-mass-zero table gives sums of $1.928\times10^{-30}$ and $3.299\times10^{-30}$ against a cosmological bound of $3.923\times10^{-30}$. The Majorana phases are invisible in oscillation exactly, not to a tolerance, and visible only in $\lvert m_{\beta\beta}\rvert$, whose normal-ordering range of $4.583\times10^{-32}$–$1.210\times10^{-31}$ is out of reach while the inverted range of $6.232\times10^{-31}$–$1.595\times10^{-30}$ is not, so a signal would say Majorana and inverted at once.
 
-The framework supplies the arena and transcribes the rest: no mechanism for the values, no explanation for the factor $850$, no ordering, no Majorana scale, no leptogenesis.
+The framework supplies the setting and transcribes the rest: no mechanism for the values, no explanation for the factor $850$, no ordering, no Majorana scale, no leptogenesis.
 
 ## Summary of Notation
 

@@ -14,7 +14,7 @@ A derived entry is recomputable from the algebra's product and the equation; a r
 The gradient is the algebra's one derivative, first order by construction and squaring to the d'Alembertian through its conjugate. The pair is one element whose two values a frame direction reads, not two fields added by hand.
 
 ### 3. The mass is a shape derived and a value imported
-The mass term must be off-diagonal (a diagonal term pairs nothing), symmetric (one element, and parity exchanges the values) and applied on the right (the one place the equation multiplies on the other side). Its value $m$ is a parameter.
+The mass term must pair the two values and act inside neither (a term that keeps the value pairs nothing), symmetric (one element, and parity exchanges the values) and applied on the right (the one place the equation multiplies on the other side). Its value $m$ is a parameter.
 
 ### 4. The solutions are derived, the normalisation is chosen
 The dispersion, the spin sums, completeness, the bilinears and the Pauli limit follow; the spinor normalisation and the phases are conventions that cancel from observables. The tree-level $g=2$ is the equation's one quantitative prediction.

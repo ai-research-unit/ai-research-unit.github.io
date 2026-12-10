@@ -13,7 +13,7 @@
 
 The pair is $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$. The gradient carries the unit of an inverse length, so the coefficient must too: $\nu_m$ carries the inverse length while $m$ alone carries a mass, and $1/(2\pi\nu_m)$ is the Compton wavelength $\frac{1}{m}$.
 
-The gradient is off-diagonal in the pair: each line applies it to one component and equates the result to a multiple of the other, so the mass is what couples them. At $\nu_m=0$ the pair decouples into two one-sided equations, $\tilde\nabla_\Phi\tilde\Xi_R=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=0$, and a field of a single value obeys one of them.
+The pair relates the two letters to each other: each line applies the gradient to one component and equates the result to a multiple of the other, so the mass is what couples them, and the two lines are one exchange written twice. At $\nu_m=0$ the pair decouples into two one-sided equations, $\tilde\nabla_\Phi\tilde\Xi_R=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=0$, and a field of a single value obeys one of them.
 
 Applying the conjugate to the first member and substituting the second gives $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde\Xi_R=\Box_\Phi\tilde\Xi_R=\tilde\Xi_R4\pi^2\nu_m^2$, that is $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi_R=0$, and likewise for $\tilde\Xi_L$: each part obeys the Klein–Gordon equation, with no matrix square and no second metric.
 

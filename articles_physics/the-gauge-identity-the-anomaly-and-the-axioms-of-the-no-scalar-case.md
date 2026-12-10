@@ -134,19 +134,21 @@ The count of Weyl fields is therefore the count of the redundancy's size.
 
 | axiom | what it fixes | does the deletion touch it? |
 |---|---|---|
-| the algebra | the multiplication of the coordinates | no: the arena is the algebra |
-| the derivative $\partial/\partial R_{\imath}$ | the index structure of every row | no: the derivative is defined on the arena |
+| the algebra | the multiplication of the coordinates | no: the algebra is the complexified tangent space at a point |
+| the derivative $\partial/\partial R_{\imath}$ | the index structure of every row | no: the derivative is defined on the tangent space |
 | single-valuedness | that a field is a function | no: automatic for a function |
-| the unit metric $g=\mathrm{diag}(1,1,1,1)$ | all indices low, no raising | no: the metric is the arena's |
+| the unit metric $g=\mathrm{diag}(1,1,1,1)$ | all indices low, no raising | no: the metric is the copy's |
 | the trace as the only invariant | the form of every admissible term | no: the trace is the algebra's |
 
-**The reading.** The second column is a list of arena properties and the third a list of *no*. The deletion
+**The reading.** The second column is a list of tangent-space properties and the third a list of *no*. The deletion
 removed a field, and a field is not an axiom; the axioms are what the fields are written in.
 
 **The one axiom the case leans on hardest.** The unit metric. With all indices low and no raised index, the
 two-row density's contractions are unambiguous: $\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ is
 a sum of squares and not a trace over a metric. The case's positivity of the gauge action is the unit metric's,
-and the scalar's absence does not change it.
+and the scalar's absence does not change it. The unit metric is the flat form of the tangent copy,
+$\delta_{\imath\jmath}=(1,1,1,1)$; it is not the metric of the curved base, and the minus in the material
+sector's interval is the $i^2$ of $Q_t=iq'_t$, not a metric (*Frame and Metric Conventions*).
 
 **What the axioms do not supply.** They do not supply the content: which representation the fermions sit in,
 how many there are, and whether a scalar exists are model choices and not axioms. That separation is the
@@ -158,11 +160,11 @@ article's subject in one sentence.
 the single-valuedness of the functions, the unit metric $g=\mathrm{diag}(1,1,1,1)$ — and the model's
 axioms built on them.
 
-**Why they survive.** Because they are statements about the arena: the algebra of the coordinates, the definition
+**Why they survive.** Because they are statements about the tangent space at a point: the algebra of the coordinates, the definition
 of the derivative, the requirement that a function be single-valued, the metric that contracts indices. The
-scalar is a field in the arena, not a part of it.
+scalar is a field, not part of the axioms.
 
-**The one that could have mattered.** Single-valuedness. The case's fields are functions on the arena, and a
+**The one that could have mattered.** Single-valuedness. The case's fields are functions of the point, and a
 function is single-valued by construction; the requirement is therefore satisfied automatically and is idle
 rather than violated. Nothing in the truncation weakens it, and nothing in the case needs a multi-valued field.
 
@@ -175,7 +177,7 @@ does.
 **A list.** The gauge identity; the anomaly cancellation; the axioms; the group; the derivative; the metric; the
 index conventions; the ghost term; the gauge-fixing term.
 
-**Why the list is long.** Because the truncation is a deletion of a block and not a change of the arena. The
+**Why the list is long.** Because the truncation is a deletion of a block and not a change of the tangent space. The
 case is the parent with the scalar's row removed, and rows do not carry identities.
 
 **What the list means for the reader.** A reader who knows the parent's identities knows the case's. The case's
@@ -219,7 +221,7 @@ chiral theory's.
 The case inherits the parent's gauge identity unchanged, because the identity is built from the gauge orbit and
 the orbit is the parent's. Its gauge anomaly cancels pairwise, because its fermions are four Dirac fields and each
 is a fundamental plus an antifundamental; its axial anomaly does not cancel and becomes the Goldstones'
-Wess–Zumino term. The axioms of biquaternionic analysis are statements about the arena — the algebra, the
+Wess–Zumino term. The axioms of biquaternionic analysis are statements about the tangent space at a point — the algebra, the
 derivative, single-valuedness, the unit metric — and the deletion of a field does not touch them;
 single-valuedness is automatic for the case's fields and the truncation weakens no requirement. The
 truncation leaves every identity it does not mention intact, and that is the article's point.
@@ -238,6 +240,6 @@ truncation leaves every identity it does not mention intact, and that is the art
 
 - [Connection, Curvature and the Bianchi Identity in Biquaternionic Form](connection-curvature-and-the-bianchi-identity-in-biquaternionic-form.html). The classical identity.
 - [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html). The triangle and the angle.
-- [The Osterwalder–Schrader Axioms in Biquaternionic Form](the-osterwalder-schrader-axioms-in-biquaternionic-form.html). The arena.
+- [The Osterwalder–Schrader Axioms in Biquaternionic Form](the-osterwalder-schrader-axioms-in-biquaternionic-form.html). The axioms.
 - [The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The potential the case does not have.
 - [The Gauge Identity, the Anomaly and the Axioms of QCD](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd.html). The parent's version.

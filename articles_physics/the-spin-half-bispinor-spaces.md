@@ -410,7 +410,7 @@ What it says. The invariant length of a bispinor is not a length of either half.
 
 The interpretation: the mass is the pairing. In the Dirac pair the two first-order equations relate the two chirality halves through a single coefficient, the mass, and that coefficient is the constant that ties the two components. The lines themselves are in *The Free Dirac Equation in Biquaternionic Form*, and what matters here is their shape. The entry's statement and the equation's statement are the same statement in two notations: the operator acts inside one ideal, since it is an element and an element is a left multiplier, and the mass is the only term that ties the two ideals together. At zero mass the pair decouples into two independent equations, one for each chirality, and each is consistent on its own because the operator preserves the ideal. That is why a massless fermion can be described by a two-component field and a massive one cannot.
 
-The mass number is diagonal in the value. The mass enters as the central scalar $m$, and a central scalar holds both slots, so it cannot move a value. In the projectors of the chirality operator,
+**The mass keeps the value.** The mass enters as the central scalar $m$, and a central scalar commutes with the value operator $C=R_{\mathrm i\vec u_{\mathrm r}}$ and holds both slots, so it cannot move a value. In the projectors of the chirality operator,
 
 $$
 P_+(m\mathrm I)P_-=0\quad\text{for every }m .

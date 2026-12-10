@@ -11,7 +11,7 @@
 
 These articles make physical claims, so neither condition can be met by silence: a concept that is mathematically inconsistent produces a wrong equation, and a concept a measurement contradicts produces a wrong prediction. There is no third shelter in which the question becomes purely mathematical.
 
-The two conditions are not a demand for derivation. Most equations here are transcribed from the literature, and a transcribed equation is a correct one; the conditions ask only whether a concept is a sound object and a safe one. Where a claim comes from is a separate ledger — the corpus derives the arena and imports the dynamics — and that ledger classifies claims, not concepts. The field is an element whether the equation it appears in is derived or transcribed.
+The two conditions are not a demand for derivation. Most equations here are transcribed from the literature, and a transcribed equation is a correct one; the conditions ask only whether a concept is a sound object and a safe one. Where a claim comes from is a separate ledger — the corpus derives the flat kinematics and imports the dynamics — and that ledger classifies claims, not concepts. The field is an element whether the equation it appears in is derived or transcribed.
 
 ### 2. Preferred versus unpreferred, not true versus false
 
@@ -51,7 +51,7 @@ The word *gluon* above $M_{\mathrm{VR}}$ has the same shape of defect: it names 
 ## Five-Sentence Summary
 
 1. A concept enters the corpus only if it is consistent with mathematics and no measurement contradicts it, and both conditions bite because the articles make physical claims.
-2. The conditions do not demand derivation: they ask whether a concept is a sound and a safe object, while the derived-arena/imported-dynamics ledger classifies claims instead.
+2. The conditions do not demand derivation: they ask whether a concept is a sound and a safe object, while the derived-kinematics/imported-dynamics ledger classifies claims instead.
 3. Four concepts are preferred because the algebra contains them whole: the biquaternion algebra with eight real coordinates and structure constants in $\{0,+1,-1\}$, the two sectors, the unit metric $\delta_{\mu\nu}=(1,1,1,1)$ on which $i^{2}=-1$ alone makes the time square negative, and the $4\times4$ AXF display that adds no datum. One word is preferred in one sense: *gauge*, the choice of how the same physics is written, and the other meanings are not kept.
 4. The unpreferred concepts — Pauli matrices, gamma matrices, Clifford as foundation, the Wick rotation — are working tools, each admitted only with its defect declared once.
 5. The line letters are coordinates, not properties: above $M_{\mathrm{VR}}$ there is one $\mathrm{SU}(4)$ on four lines with no local $\mathrm{SU}(3)$, confinement leaves only singlets so no detector returns the property, and the measurements fix the count three.

@@ -138,7 +138,7 @@ and it is the cleanest classical statement the case has.
 symmetry is the parent's and is not broken by the deletion; there is no expectation value to break it.
 
 **Poincaré.** The equation is Lorentz invariant and translation invariant; the metric is the unit one and the
-indices are all low, so the invariance is the arena's.
+indices are all low, so the invariance is the axioms'.
 
 **Scale.** Invariant at tree level: $A\to\lambda A$ with $r\to r/\lambda$ leaves the equation unchanged because
 $g_{4}$ is dimensionless and there is no mass. The invariance is exact classically and anomalous at one loop,

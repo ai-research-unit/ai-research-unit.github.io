@@ -32,7 +32,7 @@ The corpus is not uniform about what it postulates, and the distinction between 
 | The coupling of a field to a potential | postulated, with a ceiling on the group | *The Minimal Coupling in Biquaternionic Form* |
 | $\frac{1}{2\pi}$ | imported, nowhere derived | — |
 
-The pattern is visible in one line: **the corpus derives the arena and imports the dynamics.** The interval, the group, the cone and the state space follow from the algebra; the equations of motion are written into it. The derivation route is an attempt to close that gap, and it closes it from the dynamics side rather than the kinematic one.
+The pattern is visible in one line: **the corpus derives the flat kinematics and imports the dynamics.** The interval, the group, the cone and the state space follow from the algebra; the equations of motion are written into it. The derivation route is an attempt to close that gap, and it closes it from the dynamics side rather than the kinematic one.
 
 ### Translation and Derivation Are Not Rivals
 
@@ -193,7 +193,7 @@ Three agreements are worth naming, because they are what makes the derivation wo
 
 ## Summary
 
-The corpus derives its arena and imports its dynamics. The derivation route inverts the second half: one condition, the factorisation of the differential, and the field equations as its integrability conditions. The condition is that the gradient of every component of a differentiable function is a zero divisor; the eikonal is the coordinate form of that statement; the fields are the semi-derivatives; self-duality is the integrability condition; Maxwell and Yang–Mills are the Bianchi identities of the resulting field tensor.
+The corpus derives its flat kinematics and imports its dynamics. The derivation route inverts the second half: one condition, the factorisation of the differential, and the field equations as its integrability conditions. The condition is that the gradient of every component of a differentiable function is a zero divisor; the eikonal is the coordinate form of that statement; the fields are the semi-derivatives; self-duality is the integrability condition; Maxwell and Yang–Mills are the Bianchi identities of the resulting field tensor.
 
 The gains are three: field equations without a representative postulate, a fixed amplitude whose isolation is where the programme locates the origin of its discrete charge, and a singular locus that carries the field, the charge and the effective geometry at once. The costs are three: no action principle, so no canonical quantisation; no additivity, so no linear state space on the solution class, although the class sits inside one; and a real slice that the theory's own invariance rule does not preserve.
 

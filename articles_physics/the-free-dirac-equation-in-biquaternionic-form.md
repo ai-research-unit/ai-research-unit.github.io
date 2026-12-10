@@ -231,7 +231,7 @@ $$
 \;}
 $$
 
-It is **linear** in $\tilde\Xi$, **off-diagonal in the part** and **diagonal in the value**: each line applies a left multiplication to one part and equates the result to a multiple of the other, and a left multiplication keeps the value it meets, so the two sides of one line carry one value. The two letters of this display therefore name the two factors of the factorisation and not two values; where they are to name the values, the mass is the term that carries the field across, and §*The Massive Case* writes the pair in that form. At $m=0$ it decouples into two one-sided equations,
+It is **linear** in $\tilde\Xi$, and every multiplier in it stands on the left, so the value a line meets on its right is the value it keeps and the two sides of one line carry the same value. A value-$L$ element cannot equal a value-$R$ one, so the two letters of this display name the two factors of the factorisation and not two values; where they are to name the values, the mass is the term that carries the field across, and §*The Massive Case* writes the pair in that form. At $m=0$ it decouples into two one-sided equations,
 
 $$
 \tilde\nabla_\Phi\tilde\Xi_{R}=0,
@@ -239,7 +239,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=0,
 $$
 
-one for each letter of the pair; a field of a single value obeys one of them. The two lines equate parts of different letters because the gradient is off-diagonal in the pair: each line applies it to one part and equates the result to a multiple of the other, and $\nu_m$ is the coefficient of that relation. The mass multiplies on the left, so it keeps the value, and the two lines are equalities of elements, not of matrices. The Klein–Gordon consequence for each part is derived in *The Equation in the Algebra*.
+one for each letter of the pair; a field of a single value obeys one of them. The two lines relate the two letters to each other — the pair is one exchange written twice, not two independent equations — because each line applies the gradient to one part and equates the result to a multiple of the other, and $\nu_m$ is the coefficient of that relation. The mass multiplies on the left, so it keeps the value, and the two lines are equalities of elements, not of matrices. The Klein–Gordon consequence for each part is derived in *The Equation in the Algebra*.
 
 A **single-string form** of the same pair is recorded in *The Chiral Algebra of Biquaternions and the Cyclic Representation of the Dirac Equation*. Writing the wave function in the light-cone coordinates and using that article's outer and inner products, the chiral pair becomes one expression, $F_{-} \odot \bar D + D \otimes F_{+} = im\overset{\curvearrowleft}{F}$, in which the two products carry the two values and the cyclic conjugation $\overset{\curvearrowleft}{\phantom{x}}$ carries the mass term. The equivalence of that expression with the chiral pair is verified row by row there. The pair above remains the definitional home of the biquaternionic Dirac equation; the single-string form is a repackaging in a different product, not a different equation.
 

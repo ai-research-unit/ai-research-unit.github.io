@@ -325,7 +325,7 @@ The informational sector supplies the states and the entropy. The states are the
 
 ### Gravity
 
-The framework is flat so far, and the gravitational articles are a programme rather than a result. Linearised gravity and gravitational waves are written in the algebra, with the metric perturbation an element and the harmonic fixing condition a condition on its product ([Linearized Gravity in Biquaternionic Form](linearized-gravity-in-biquaternionic-form.html), [Gravitational Waves in Biquaternionic Form](gravitational-waves-in-biquaternionic-form.html)). The extension to curved spacetime, and the relation to the tetrad, remain open ([Curved Spacetime and the Biquaternion Framework](curved-spacetime-and-the-biquaternion-framework.html)).
+The tangent space is flat and the framework has no curvature dynamics yet, so the gravitational articles are a programme rather than a result. Linearised gravity and gravitational waves are written in the algebra, with the metric perturbation an element and the harmonic fixing condition a condition on its product ([Linearized Gravity in Biquaternionic Form](linearized-gravity-in-biquaternionic-form.html), [Gravitational Waves in Biquaternionic Form](gravitational-waves-in-biquaternionic-form.html)). The extension to curved spacetime, and the relation to the tetrad, remain open ([Curved Spacetime and the Biquaternion Framework](curved-spacetime-and-the-biquaternion-framework.html)).
 
 ## The Price
 
@@ -379,7 +379,7 @@ So the domain of the word is an algebraic condition, checked at each point. At e
 
 5. **The strong group.** The algebra reaches $\mathrm{SU}(2)$ and not $\mathrm{SU}(3)$. Whether a larger carrier, or a tensor construction over the algebra, restores three lines without losing the economy of this one, is open.
 
-6. **Curved spacetime.** The framework is flat. The tetrad form of the gradient, the coupling to curvature, and the relation to general relativity remain open.
+6. **Curved spacetime.** The tangent space is flat and the framework has no curvature dynamics. The tetrad form of the gradient, the coupling to curvature, and the relation to general relativity remain open.
 
 7. **Quantisation of the factorisation.** The polar word is a classical factorisation of the field. Which part of it survives quantisation, and whether the four brackets become operators with a non-trivial commutator algebra, is open.
 
@@ -406,7 +406,7 @@ The Dirac field is where the algebra pays. One element, four complex coefficient
 
 The convergence outside supports this without proving it. Takabayasi, the de Broglie–Bohm programme and Hestenes found the same fluid in three different languages, and spacetime algebra, Clifford analysis, Daviau and the algebraic-spinor tradition found the same object. The convergence is of notations and not of independent authors, which is the weaker and the honest form, and the algebra is the place where the object of the second group produces the structure of the first.
 
-The reach is broad and the ceiling is real. Connections with $\mathfrak{su}(2)$ values, antimatter through the anticommutator, KMS with imaginary time as a coordinate, entropy of the informational sector, and a gravitational programme. No three lines, no curved spacetime yet, and no new number.
+The reach is broad and the ceiling is real. Connections with $\mathfrak{su}(2)$ values, antimatter through the anticommutator, KMS with imaginary time as a coordinate, entropy of the informational sector, and a gravitational programme. No three lines, no curvature dynamics, and no new number.
 
 The price is stated. The algebra is chirality-blind, so a direction must be declared, and the weak interaction is the physics that requires it. The array display is the other face of the same fact: the gamma set writes a direction and never names it, while the coefficient array writes none, and the $1+3$ the algebra carries is the structure that matches a space with three equal directions. The polar word fails on the zero-divisor cone, the equation continues there, and the flow does not preserve the cone.
 

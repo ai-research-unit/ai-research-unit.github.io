@@ -295,7 +295,7 @@ The identification extends from a single spin-1/2 particle to a **spin-1/2 field
 
 ### The Biquaternionic Dirac Equation
 
-The biquaternion Dirac equation, derived in [The Free Dirac Equation in Biquaternionic Form](the-free-dirac-equation-in-biquaternionic-form.html), is the linear, chirality-off-diagonal pair
+The biquaternion Dirac equation, derived in [The Free Dirac Equation in Biquaternionic Form](the-free-dirac-equation-in-biquaternionic-form.html), is the linear, chirality-mixing pair
 
 $$
 \boxed{\;\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}, \qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}\;},

@@ -202,7 +202,7 @@ If the route is useful, then what it establishes has to be carried back into the
 
 **Rule one: every translated statement must be written with elements of $\mathbb{B}$ alone.** A statement that needs a bundle over a base space, or a section of one, is not translated — it is imported, and it must be labelled as imported. This is the rule the corpus already applies when it records an external construction.
 
-**Rule two: no translation may introduce a dependence on a point of the $S^2$.** The corpus's complex structure is central and the substitution is global: one $J$, the same at every point of space and at every time. A translated statement that needs a direction, or that needs a choice among the complex structures, has not been translated — it has been transferred, with its cost carried openly.
+**Rule two: no translation may introduce a dependence on a point of the $S^2$.** The corpus's complex structure is central and the substitution is global: one $i$, the same in every tangent copy and at every time. A translated statement that needs a direction, or that needs a choice among the complex structures, has not been translated — it has been transferred, with its cost carried openly.
 
 The dictionary that the two routes suggest is this.
 

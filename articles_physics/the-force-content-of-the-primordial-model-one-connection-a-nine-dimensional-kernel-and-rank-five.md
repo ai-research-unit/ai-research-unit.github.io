@@ -191,7 +191,7 @@ The general-relativistic statement, in the form that survives scrutiny. In GR th
 
 **The model's structural statement.** The connection is valued in the adjoint of the group and acts on the carrier, which is a formal copy of $\mathbb{C}^{4}$. Gravity's data are the frame and the metric. No generator among the fifteen is the graviton, and no cell of the grid holds it. The absence is not an oversight of the classification: the classification is exhaustive over the fifteen, and the graviton is not a fifteenth-plus-one.
 
-The algebraic result behind the absence. Curvature cannot reside in the algebra. $\mathbb{B}$ is the same at every point and its norm has constant coefficients, so a curved metric can be carried only by the field that attaches the algebra to the manifold:
+The algebraic result behind the absence. Curvature cannot reside in the algebra. The tangent copy is the same at every point and its norm has constant coefficients, so a curved metric can be carried only by the frame field that identifies each tangent space with $\mathbb{B}_{\Phi}$:
 
 $$
 g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural},

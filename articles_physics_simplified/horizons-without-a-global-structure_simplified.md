@@ -19,7 +19,7 @@ The expansion of a null congruence is a spin coefficient, and spin coefficients 
 
 ### 3. What the frame route adds: loci, and what it does not
 
-Once the frame field $\tilde E_{\Phi,\imath}(x)$ is placed on a manifold the framework acquires a space of points, and a second layer becomes available: the set of points where $\mathrm{Re}\,\rho=0$ is a well-defined, diffeomorphism-covariantly defined subset, so a horizon can be written as a locus; and area can be integrated, the induced two-metric on a cross-section being $\gamma_{ab}=\langle\tilde E_{\Phi,a},\tilde E_{\Phi,b}\rangle_{\natural}$ restricted to the surface, with area $\int\sqrt{|\det\gamma|}$. But the locus is not identified: an equation $\theta=0$ holds on many surfaces, and nothing in the frame route says which is "the" horizon — selecting one needs asymptotic flatness, or a Killing field, or a causal structure, which the route does not have. That is the sharpest statement the article can make, and it is worth separating from the weaker claim that "the algebra is a point": the algebra being a point costs the framework nothing that a manifold repairs, and what a manifold does not repair is the selection.
+At each point of the manifold the tangent space is a copy of $\mathbb{B}_{\Phi}$, and the frame field is the identification; the base is the second layer, and there the set of points where $\mathrm{Re}\,\rho=0$ is a well-defined, diffeomorphism-covariantly defined subset, so a horizon can be written as a locus; and area can be integrated, the induced two-metric on a cross-section being $\gamma_{ab}=\langle\tilde E_{\Phi,a},\tilde E_{\Phi,b}\rangle_{\natural}$ restricted to the surface, with area $\int\sqrt{|\det\gamma|}$. But the locus is not identified: an equation $\theta=0$ holds on many surfaces, and nothing in the frame route says which is "the" horizon — selecting one needs asymptotic flatness, or a Killing field, or a causal structure, which the route does not have. That is the sharpest statement the article can make, and it is worth separating from the weaker claim that a copy holds one point: the copy's holding one point costs the framework nothing that the base repairs, and what the base does not repair is the selection.
 
 ### 4. What is out of reach, and why
 
@@ -53,7 +53,7 @@ It does not claim horizons are outside the algebra: the pointwise half is native
 1. Three things are called a horizon, and only for stationary black holes do they coincide.
 2. The algebra reaches the pointwise half: expansion as a spin coefficient, marginality as $\mathrm{Re}\,\rho=0$, and Raychaudhuri's equation, exact on the flat radial congruence at $\theta=2/r$.
 3. A frame field on a manifold adds the locus and the area, but not the selection of which surface is the horizon.
-4. Causal structure, event horizons, singularity theorems, the spin structure and the $A/4$ coefficient are out of reach, each for a reason of scope rather than of algebra.
+4. Causal structure, event horizons, singularity theorems, the spin structure and the $A/4$ coefficient are out of reach, each for a reason of scope rather than of algebra; and the bundle of algebras over the base, with its structure group and connection, is not constructed.
 5. The framework hosts the local half of horizon physics and none of its global half, and the thermodynamics article is evidence of hosting, not of derivation.
 
 ## One-Sentence Version

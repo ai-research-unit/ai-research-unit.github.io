@@ -9,7 +9,7 @@
 
 ### One algebra, two sectors
 
-The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is an eight-dimensional real space. A point of it is one biquaternionic coordinate
+The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is an eight-dimensional real space. At each point of the curved universe the complexified tangent space is a copy of it, and a point of that copy is one biquaternionic coordinate
 
 $$
 \tilde{Q} = Q_t e_t + \vec Q = Q_t e_t + Q_x \vec e_x + Q_y \vec e_y + Q_z \vec e_z,
@@ -94,7 +94,7 @@ The object is the algebra: the eight real coordinates, the four-and-four split, 
 
 The reading is the further step: calling one half material and the other informational, calling one direction time, and identifying a physical quantity with an element. That identification is an interpretation, not a result of the algebra. It rests on the premise that a physical quantity has a real value, and that premise is imported rather than proved by the algebra; the quantity itself is a material element of $\mathbb{B}_{\Phi}$, and the real value is the eigenvalue of its Hermitian representative $iA\in\mathbb{B}_{\Psi}$.
 
-The local scale belongs to the reading as well. The identification of which direction is real and which is imaginary is the same at every point; what is local is the unit of the temporal axis, set by the local speed of light $c=1/\sqrt{\epsilon\mu}$ (with $\epsilon$ and $\mu$ the local permittivity and permeability). Since the coefficients are lengths, no factor of $c$ stands between the parameters: $c$ appears in the conversion $t=q'_t/c$ and in the numbers a clock and a ruler report.
+The local scale belongs to the reading as well. The identification of which direction is real and which is imaginary is the same in every tangent copy; what is local is the unit of the temporal axis, set by the local speed of light $c=1/\sqrt{\epsilon\mu}$ (with $\epsilon$ and $\mu$ the local permittivity and permeability). Since the coefficients are lengths, no factor of $c$ stands between the parameters: $c$ appears in the conversion $t=q'_t/c$ and in the numbers a clock and a ruler report.
 
 Two readings of the whole are worth separating. Read as invariance, a change of the local complex structure moves the interval and the composition and leaves the probability form, the calibration and the zero-divisor cone where they were. Read in time, the two sectors are two clocks reading one hand: the material time and the informational time are the two projections of one central coordinate, so each sector's time is read against the phase of the other.
 
@@ -105,6 +105,7 @@ Two readings of the whole are worth separating. Read as invariance, a change of 
 - It does not claim that "informational" means entropy. The name reflects the operator content and nothing more.
 - It does not claim empirical separation from standard physics. Every quantity the algebra fixes is fixed identically by the standard theory; the framework is reproduced by every experiment and tested by none.
 - It does not claim to be finished. Six questions follow, none closed: the physical reality of the structure, the coupling between the sectors, the many-qubit and field-theoretic extension, the relativistic quantum theory for one particle and free field only, the curved-spacetime kinematics without dynamics, and the absent empirical contact.
+- It does not claim that the copies globalise to a bundle. The tangent copies are indexed by points of the base; the bundle of algebras, its structure group and its connection are not constructed.
 
 ## Numbers Kept From the Original
 
