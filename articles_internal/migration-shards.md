@@ -135,7 +135,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-two-sectors-the-hermitian-split-and-the-four-bridges`
 - `the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis`
 - `the-spin-zero-centre-subspace`
-- `the-spin-half-bispinor-spaces`
+- `the-spin-half-spaces`
 - `the-spin-one-anti-hermitian-subspace`
 - `rotor-spin-pair-and-carrier-a-survey-of-the-closure-block`
 - `the-operators-of-the-algebra`

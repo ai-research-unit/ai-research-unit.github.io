@@ -572,7 +572,7 @@ The readings. Spin one is the adjoint representation, so the carrier is the alge
 - [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-vector-parts-of-the-products-over-the-biquaternion-algebra.html), for the split of a product into its two halves.
 - [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html), for the rotor and the two-to-one cover.
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the first of the three carriers.
-- [Introduction to the Spin-Half Bispinors Spaces](the-spin-half-bispinor-spaces.html), for the second of the three carriers.
+- [The Spin-Half Spaces](the-spin-half-spaces.html), for the second of the three carriers.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the sector as a representation space.
 - [Integer Spin Quantization and the Adjoint Action on the Material Sector](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html), for the weights as polarizations.
 - [The Free Proca Equation in Biquaternionic Form](the-free-proca-equation-in-biquaternionic-form.html) in *Biquaternion Universe Standard Model Force-Free*, for the free equation that uses the sector, the two namings and the constraint.

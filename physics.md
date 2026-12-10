@@ -200,7 +200,7 @@
 <a href="articles_physics/the-spin-zero-centre-subspace.html">Introduction to the Spin-Zero Centre Subspace</a>
 <!-- introduction to the spin-zero centre subspace, and its N norm, its spectrum and its sectors; read as the fixed line that is the carrier and the complex line that is the closure, the amplitude as one complex number per event, the phase as the one degree of freedom the closure adds, the single real weight with its multiplicity two, and the two sectors the carrier meets against the two it cannot. -->
 
-<a href="articles_physics/the-spin-half-bispinor-spaces.html">Introduction to the Spin-Half Bispinors Spaces</a>
+<a href="articles_physics/the-spin-half-spaces.html">The Spin-Half Spaces</a>
 <!-- introduction to the spin-half bispinor spaces, spinors and Dirac spinors, the N norm, the spectrum and the sectors; read as the spinor plane that is the carrier, and the spinor space and then the bispinor space that are its two closures, the axis that is a frame and not a datum, the two ideals that are the two chiralities, the vanishing norm of a single value and the mass as the pairing of the two, the half-integer spectrum and the exceptional point. -->
 
 <a href="articles_physics/the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>

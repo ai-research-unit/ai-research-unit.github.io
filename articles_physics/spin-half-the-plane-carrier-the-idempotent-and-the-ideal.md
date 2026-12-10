@@ -83,6 +83,6 @@ The spin-half carrier is the plane $\Sigma(\vec u)$, of real dimension $2$, acte
 
 - [The Carrier Roster: Three Spins and No Fourth](the-carrier-roster-three-spins-and-no-fourth.html). The roster and the carrier/closure distinction.
 - [Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html). The order of the three carriers and the state/operator distinction.
-- [The Spin-Half Bispinor Spaces](the-spin-half-bispinor-spaces.html). The carrier's definition in *Biquaternion Universe Relativity*.
+- [The Spin-Half Bispinor Spaces](the-spin-half-spaces.html). The carrier's definition in *Biquaternion Universe Relativity*.
 - [Classification of the Fermions in the Primordial Model](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html) and [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). The Primordial fill of the spinor carrier.
 - [Fermion Masslessness Above $M_{\mathrm{VR}}$](fermion-masslessness-above-m-vr-one-coefficient-set-to-zero-four-dirac-masses-and-one-ratio-preserved.html) and [The Yukawa Block Above $M_{\mathrm{VR}}$](the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html). The fermion mass and Yukawa fill.
