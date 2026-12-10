@@ -79,9 +79,9 @@
 <p>$$
 \Sigma_{01}=\{N=0,\ B^{2}\neq0\},\qquad N=Q_t^{2}+B^{2},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$</p>
-<p>The two predicates are the ones the partition entry named, and here they give opposite answers. The norm fails: the element is a zero divisor, it has no inverse, and it lies on the wall of the group of invertibles. The vector square holds: the two eigenvalues are distinct, the eigenbasis exists, and the Peirce decomposition attached to the element is unique.</p>
-<p>Every element of the stratum is a non-zero complex multiple of a primitive idempotent, $\tilde Q=\kappa\tilde\Pi_{\mathrm{id}}$ with $\kappa=2Q_t\neq0$; every spectral description survives because the two eigenvalues $\kappa$ and $0$ are distinct; and every description that needs a magnitude fails, because the magnitude is zero. One predicate is false and the other is true, and the descriptions divide exactly along that line.</p>
-<p>On a null line no modulus is available, so the usual normalisation $\tilde Q/\sqrt N$ has no value. It is replaced by $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$, and the replacement is canonical: each null line that is not a nilpotent line contains exactly one idempotent. So the stratum carries a section of its own projectivisation, and the section is not a choice.</p>
+<p>The two predicates are the ones the partition entry named, and here they give opposite answers. The norm fails: the element is a zero divisor, it has no inverse, and it lies on the wall of the group of invertibles. The vector square holds: the two eigenvalues are distinct, the eigenbasis exists, and the corner decomposition attached to the element is unique.</p>
+<p>Every element of the stratum is a non-zero complex multiple of a primitive idempotent, with $\kappa=2Q_t\neq0$; every spectral description survives because the two eigenvalues $\kappa$ and $0$ are distinct; and every description that needs a magnitude fails, because the magnitude is zero. One predicate is false and the other is true, and the descriptions divide exactly along that line.</p>
+<p>On a null line no modulus is available, so the usual normalisation $\tilde Q/\sqrt N$ has no value. It is replaced by $\tilde Q/(2Q_t)$, which is the idempotent of the line, and the replacement is canonical: each null line that is not a nilpotent line contains exactly one idempotent. So the stratum carries a section of its own projectivisation, and the section is not a choice.</p>
 <p>The idempotent is the direction, the coefficient is a complex scale, and the stratum is a $\mathbb{C}^{\times}$-bundle over the null quadric with the nilpotent conic removed. On the material slice the base is the celestial sphere and the fibre is the energy. There is no third datum, and nothing inside a direction is distinguished.</p>
 <p>$L_{\tilde Q}^{2}=\kappa L_{\tilde Q}$ and $R_{\tilde Q}^{2}=\kappa R_{\tilde Q}$: the element is rank one as an element and rank two as an operator. Their kernels are two different planes that meet in one line, which is the frozen mode. The element annihilates information, and the two one-sided readings annihilate different information.</p>
 <p>The material part of the stratum is the light cone with its apex removed, of real dimension three. The sum of two null momenta is massive unless they are parallel, and the invariant mass is a function of the angle between them: $m^{2}=2E_1E_2(1-\cos\theta)$. Mass is not carried by either addend; it is carried by the failure of the addition to stay on the cone.</p>
@@ -98,11 +98,11 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>the definition, the five descriptions, the geometry, the idempotent, the annihilators, the Peirce data, the products and the two cones</td>
+<td>the definition, the five descriptions, the geometry, the idempotent, the annihilators, the corner data, the products and the two cones</td>
 <td><a href="../articles_maths/the-n-degenerate-spectrally-regular-sector.html">The N-Degenerate, Spectrally Regular Sector</a></td>
 </tr>
 <tr>
-<td>the eigenbasis, the normalisation, the Peirce basis and the spinor reading on the whole spectrally regular part</td>
+<td>the eigenbasis, the normalisation, the idempotent basis and the spinor reading on the whole spectrally regular part</td>
 <td><a href="../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html">The Eigenbasis of a Spectrally Regular Biquaternion</a></td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@ $$</p>
 </tr>
 <tr>
 <td>the corner rule, the idempotents and the off-diagonal nilpotents</td>
-<td><a href="../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html">The Peirce Decomposition of the Biquaternion Algebra</a></td>
+<td><a href="../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a></td>
 </tr>
 <tr>
 <td>the modulus and the place where the polar word has no value</td>
@@ -220,7 +220,7 @@ $$</p>
 \ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde\Pi_{\mathrm{id}}' .
 $$</p>
 <p>Computed: both ranks are two, the sum of the two kernels is three-dimensional, and the intersection is one-dimensional.</p>
-<p>In the Peirce basis the two operators are diagonal and different.</p>
+<p>In the idempotent basis the two operators are diagonal and different.</p>
 <p>$$
 L_{\tilde Q}/\kappa=\operatorname{diag}(1,1,0,0),\qquad
 R_{\tilde Q}/\kappa=\operatorname{diag}(1,0,1,0).
@@ -404,10 +404,10 @@ $$</p>
 <h3 id="what-the-direction-does-not-fix">What the Direction Does Not Fix</h3>
 <p>The direction fixes the spectral data and the scale fixes the eigenvalue.</p>
 <p>$$
-\tilde\Pi_{\mathrm{id}}\ \text{fixed}\ \Longrightarrow\ e_\pm,\ \vec\zeta,\ \text{the Peirce pair, the kernels fixed};\qquad
+\tilde\Pi_{\mathrm{id}}\ \text{fixed}\ \Longrightarrow\ e_\pm,\ \vec\zeta,\ \text{the idempotent pair, the kernels fixed};\qquad
 \kappa\ \text{fixed}\ \Longrightarrow\ \text{the eigenvalue fixed}.
 $$</p>
-<p>The two factors vary independently. Two elements with the same direction and different scales are different elements with the same idempotent, the same Peirce pair and the same annihilators; two elements with the same scale and different directions are different elements with the same spectrum and different everything else. So the stratum's data split into a projective part and a scale part with no interaction, which is the sharpest sense in which an element here is a direction and a number.</p>
+<p>The two factors vary independently. Two elements with the same direction and different scales are different elements with the same idempotent, the same idempotent pair and the same annihilators; two elements with the same scale and different directions are different elements with the same spectrum and different everything else. So the stratum's data split into a projective part and a scale part with no interaction, which is the sharpest sense in which an element here is a direction and a number.</p>
 <p>That split is not available on the open stratum. There the scale and the direction are entangled: the modulus is built from the same coefficients that fix the eigenvalues, and changing one changes the other. Here the modulus is zero on every element, so it constrains nothing, and the two factors separate completely.</p>
 <h2 id="the-description-that-survives">The Description That Survives</h2>
 <h3 id="the-spectrum-and-the-two-idempotents">The Spectrum and the Two Idempotents</h3>
@@ -426,12 +426,12 @@ e_{-}=e_t-e_{+}\neq0 .
 $$</p>
 <p>So the writing is genuinely two-term: the idempotent $e_{-}$ is present, non-trivial, and carries weight zero. This is the exact point where this stratum and the previous one differ, and the difference is a single number: there the coefficient of the second term was undefined because the second idempotent did not exist; here it is defined and equal to zero.</p>
 <p>The menu calls the stratum's writing one-term, and the algebra says two-term with a zero coefficient. Both are correct and they are counting different things. The number of non-zero terms is one; the number of terms is two; and the distinction is exactly whether the second idempotent exists. A one-term writing would mean the element is a scale times the identity, which is the centre and not this stratum.</p>
-<p>The Peirce matrix is diagonal and singular.</p>
+<p>The diagonal matrix is diagonal and singular.</p>
 <p>$$
 \mathsf M^{Q}=\begin{pmatrix}\kappa&amp;0\\0&amp;0\end{pmatrix},\qquad
 \operatorname{rank}\mathsf M^{Q}=1 .
 $$</p>
-<p>So the element and its Peirce matrix have the same rank. An element of the stratum is rank one, its Peirce matrix is rank one, and its two one-sided operators are rank two: the rank doubles on each side because multiplication acts on a four-dimensional space instead of a two-dimensional one.</p>
+<p>So the element and its diagonal matrix have the same rank. An element of the stratum is rank one, its diagonal matrix is rank one, and its two one-sided operators are rank two: the rank doubles on each side because multiplication acts on a four-dimensional space instead of a two-dimensional one.</p>
 <h3 id="the-eigenbasis-and-the-joint-eigenbasis">The Eigenbasis and the Joint Eigenbasis</h3>
 <p>The eigenbasis exists, and so does the joint eigenbasis of the two one-sided actions.</p>
 <p>$$
@@ -439,7 +439,7 @@ L_{\tilde Q}\big|_{\text{eigenbasis}}=\operatorname{diag}(\kappa,\kappa,0,0),\qq
 R_{\tilde Q}\big|_{\text{eigenbasis}}=\operatorname{diag}(\kappa,0,\kappa,0).
 $$</p>
 <p>Four joint eigenvectors exist. The element commutes with itself, so $L_{\tilde Q}$ and $R_{\tilde Q}$ commute; the four basis vectors $\tilde\Pi_{\mathrm{id}}$, $\vec\Pi_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},+}$, $\tilde\Pi_{\mathrm{id}}'$ are simultaneous eigenvectors with the pairs $(\kappa,\kappa)$, $(\kappa,0)$, $(0,\kappa)$, $(0,0)$. Computed: the commutator was $2.8\times10^{-16}$, both operators were diagonalisable with spectra $\{\kappa,\kappa,0,0\}$, and each had rank two.</p>
-<p>The right eigenvalue is the Peirce index. It is $\kappa$ on the spinor space $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and zero on $S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id}}'$. So the two spinor spaces are distinguished by the right action and not by the left: the left action gives each of them the same spectrum, and the right action separates them.</p>
+<p>The right eigenvalue is the value index. It is $\kappa$ on the spinor space $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and zero on $S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id}}'$. So the two spinor spaces are distinguished by the right action and not by the left: the left action gives each of them the same spectrum, and the right action separates them. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
 <p>This is the sharpest contrast with the previous stratum. There the two eigenvalues coincided, the centraliser was the dual numbers, and the joint eigenspace was one line. Here the eigenvalues are distinct, the centraliser is $\mathbb{C}\oplus\mathbb{C}$, and there are four joint eigenvectors. Both strata are degenerate in one predicate; only one of them is degenerate in its eigenstructure.</p>
 <h3 id="the-centraliser-and-its-four-idempotents">The Centraliser and Its Four Idempotents</h3>
 <p>The centraliser is the span of the two idempotents.</p>
@@ -476,7 +476,7 @@ $$</p>
 $$</p>
 <p><strong>The failure is total and it is not repairable.</strong> A normalisation by the norm would need $N\neq0$, and the normalisation by the trace is available instead. But the polar word is not only a normalisation: the modulus is its first factor, and every later factor is obtained by dividing by it. So the failure of the first factor removes all of them.</p>
 <p>The physical name for the failure is the absence of a rest frame. The modulus is the factor by which the polar word carries an element to the ray of the identity, so the value $\varrho\,e^{i\theta_{\mathrm{pha}}}=0$ is exactly the statement that no unit carries $\tilde Q$ to the scalar line. A null element has no frame in which it stands still, and the algebraic reason is the vanishing of the modulus and not the vanishing of the momentum.</p>
-<p>The modulus is the only failure, and it is the whole of the failure. Everything downstream of the modulus fails with it: the inverse, the logarithm, the generator, the polar decomposition and the unit-group parametrisation. Everything upstream of it is intact: the spectrum, the idempotents, the Peirce pair, the kernels, the powers. The stratum is therefore not a place where the algebra stops working; it is a place where one input to one construction is zero.</p>
+<p>The modulus is the only failure, and it is the whole of the failure. Everything downstream of the modulus fails with it: the inverse, the logarithm, the generator, the polar decomposition and the unit-group parametrisation. Everything upstream of it is intact: the spectrum, the idempotents, the idempotent pair, the kernels, the powers. The stratum is therefore not a place where the algebra stops working; it is a place where one input to one construction is zero.</p>
 <h3 id="no-inverse">No Inverse</h3>
 <p>The element is a zero divisor and it annihilates a plane.</p>
 <p>$$
@@ -527,7 +527,7 @@ $$</p>
 \ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad
 \ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',
 $$</p>
-<p>where $\vec\Pi_{\mathrm{nil},+}\in S_{+}$ and $\vec\Pi_{\mathrm{nil},-}\in S_{-}$ are the Peirce nilpotents of the pair. Each kernel is a complex plane, and the two are distinct: the left action kills the nilpotent of $S_{+}$, the right action kills the nilpotent of $S_{-}$, and only the frozen line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ is common.</p>
+<p>where $\vec\Pi_{\mathrm{nil},+}\in S_{+}$ and $\vec\Pi_{\mathrm{nil},-}\in S_{-}$ are the nilpotents of the pair of the pair. Each kernel is a complex plane, and the two are distinct: the left action kills the nilpotent of $S_{+}$, the right action kills the nilpotent of $S_{-}$, and only the frozen line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ is common.</p>
 <p>The shared line is the frozen mode.</p>
 <p>$$
 \ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde\Pi_{\mathrm{id}}'.
@@ -535,7 +535,7 @@ $$</p>
 <p>Computed: both kernels are two-dimensional, their sum is three-dimensional, and their intersection is one-dimensional. The line is spanned by $\tilde\Pi_{\mathrm{id}}'$, the idempotent of the zero eigenvalue, which satisfies $\tilde\Pi_{\mathrm{id}}'\tilde Q=\tilde Q\tilde\Pi_{\mathrm{id}}'=0$.</p>
 <p>So the two one-sided readings lose different information. The left action annihilates the plane $\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}'$; the right action annihilates $\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}'$. Only the frozen line is lost on both sides, and everything else that is lost is lost on one side only.</p>
 <p>The element itself is in neither kernel. $\tilde Q^{2}=\kappa\tilde Q\neq0$, so the element is not annihilated by itself on either side; it is annihilated by its conjugate, which is a different element of the stratum. That is the exact shape of a zero divisor: the annihilator is not the element but its mirror.</p>
-<h3 id="the-spinor-spaces-are-the-peirce-planes">The Spinor Spaces Are the Peirce Planes</h3>
+<h3 id="the-spinor-spaces-are-the-planes">The Spinor Spaces Are the Planes</h3>
 <p>The two spinor spaces are the minimal left ideals.</p>
 <p>$$
 S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id}}=\mathbb{C}\tilde\Pi_{\mathrm{id}}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},
@@ -552,7 +552,7 @@ R_{\tilde Q}\big|_{S_{+}}=\kappa\,\mathrm{id},
 \qquad
 R_{\tilde Q}\big|_{S_{-}}=0 .
 $$</p>
-<p><strong>A spinor space is not an eigenspace.</strong> Each contains one vector of each eigenspace of the left action, and each eigenspace contains one vector of each spinor space: the two decompositions are transverse. The right action, by contrast, does select: it is scalar on one spinor space and zero on the other, which is why the Peirce index is a right eigenvalue and not a left one.</p>
+<p><strong>A spinor space is not an eigenspace.</strong> Each contains one vector of each eigenspace of the left action, and each eigenspace contains one vector of each spinor space: the two decompositions are transverse. The right action, by contrast, does select: it is scalar on one spinor space and zero on the other, which is why the value index is a right eigenvalue and not a left one.</p>
 <h2 id="products">Products</h2>
 <h3 id="the-product-stays-on-the-cone">The Product Stays on the Cone</h3>
 <p><strong>The norm is multiplicative, so the null cone is closed under multiplication.</strong></p>
@@ -736,7 +736,7 @@ $$</p>
 \Sigma_{01}\cap S_{\pm}=\{q_t\neq0\},
 $$</p>
 <p>an open dense subset of the carrier, of real dimension four. <strong>A spinor value is a null element at almost every point of its carrier</strong>, and the exceptions are a set of real codimension two.</p>
-<p>That is a strong statement about spinors and it is worth separating from the physics. The norm of every element of a minimal left ideal is zero, so the norm cannot grade a spinor: all spinor values have the same norm. What distinguishes them is the right action, which is $\kappa$ on $S_+$ and zero on $S_-$, and the Peirce index that names it.</p>
+<p>That is a strong statement about spinors and it is worth separating from the physics. The norm of every element of a minimal left ideal is zero, so the norm cannot grade a spinor: all spinor values have the same norm. What distinguishes them is the right action, which is $\kappa$ on $S_+$ and zero on $S_-$, and the value index that names it.</p>
 <p>Why the list records $\mathbb{B}_{\Phi}$ and not $\mathbb{B}_{\Psi}$. The two are exchanged by multiplication by $i$, so they are one real four-space up to the algebra's own complex structure, and</p>
 <p>$$
 \mathbb{B}_{\Psi}=i\,\mathbb{B}_{\Phi}=\mathbb{R}e_t\oplus 2\pi i\vec\nu_{\Phi},\qquad
@@ -746,7 +746,7 @@ $$</p>
 <p>The material share of a carrier is one direction. $\mathbb{B}_{\Phi}\cap S_{\pm}=\mathbb{R}\,i\tilde\Pi_{\mathrm{id},\pm}$, which has $N=0$ and $B^{2}=\tfrac14$, so it is a null four-vector along the frame's third axis. So the material light rays meet the spinor carrier in exactly one direction, the one the frame already names, and every other material ray lies in a different carrier.</p>
 <h2 id="the-interpretations">The Interpretations</h2>
 <h3 id="i10ai-one-zero-is-a-value-not-a-missing-mode">I.10.ai — One Zero Is a Value, Not a Missing Mode</h3>
-<p>Read: the spectrum $\{\kappa,0\}$ with distinct roots, the two spectral idempotents, and the Peirce matrix $\operatorname{diag}(\kappa,0)$.</p>
+<p>Read: the spectrum $\{\kappa,0\}$ with distinct roots, the two spectral idempotents, and the diagonal matrix $\operatorname{diag}(\kappa,0)$.</p>
 <p><strong>A zero eigenvalue is a number and not an absence.</strong> The sector has one non-zero mode and one frozen mode; both are eigenvalues, both have idempotents, and the second coefficient is a well-defined zero. Nothing is missing from the spectral description, and the two-term writing is unique.</p>
 <p>The reading is that masslessness is a spectral value and not a spectral breakdown. A massless element still has two eigenvalues and still has an eigenbasis; what it does not have is a second non-zero eigenvalue. So a massless object is not an object whose description has collapsed: it is an object described by the same description with one entry set to zero.</p>
 <p>The contrast with the previous stratum is exact and it is the section's main comparison. There the eigenvalues coincided and the eigenbasis died; here they are distinct and the eigenbasis lives. Two strata, both degenerate in one predicate, and opposite in their spectral health.</p>
@@ -797,7 +797,7 @@ $$</p>
 <h3 id="i10aq-a-pure-spinor-is-null">I.10.aq — A Pure Spinor Is Null</h3>
 <p>Read: $N=0$ on all of $S_\pm$, and $\Sigma_{01}\cap S_\pm=\{q_t\neq0\}$.</p>
 <p>Every element of a minimal left ideal has zero norm. So the norm cannot grade a spinor: all spinor values have the same norm, namely zero, and the ideal is a complex plane of null elements.</p>
-<p>The reading is that the norm is not a norm on spinor space. A spinor is graded by the right action, which is $\kappa$ on $S_+$ and zero on $S_-$, and by the Peirce index. The left action and the norm agree on everything and distinguish nothing inside a carrier.</p>
+<p>The reading is that the norm is not a norm on spinor space. A spinor is graded by the right action, which is $\kappa$ on $S_+$ and zero on $S_-$, and by the value index. The left action and the norm agree on everything and distinguish nothing inside a carrier.</p>
 <p>The material case makes the statement concrete. The material share of a carrier is one real direction, $\mathbb{R}\,i\tilde\Pi_{\mathrm{id},\pm}$, a null four-vector along the frame's third axis. So a material spinor is null by construction, and the frame's axis is the only direction in which a material spinor can point.</p>
 <p>The boundary. The statement is about the algebra's own norm and not about a spinor inner product used in a quantum theory. A different form on a module can be definite; the algebra's norm is not that form.</p>
 <h3 id="i10ar-the-massless-limit-is-a-limit-in-the-element-only">I.10.ar — The Massless Limit Is a Limit in the Element Only</h3>
@@ -823,7 +823,7 @@ $$</p>
 <li>The idempotent has scalar part $\tfrac12$, norm zero and vector square $-\tfrac14$: trace one and determinant zero in the matrix model.</li>
 <li>Each null line with non-zero scalar part contains exactly one idempotent, so the stratum carries a canonical section of its own projectivisation: the trace normalises what the norm cannot.</li>
 <li>The stratum is a $\mathbb{C}^{\times}$-bundle over the affine quadric $\vec\zeta^{2}=e_t$ minus two points; on the material slice the base is the celestial sphere and the fibre is the energy.</li>
-<li>The spectral description survives in full: distinct eigenvalues $\{\kappa,0\}$, unique spectral idempotents, a two-term writing with a zero coefficient, a unique Peirce form $\operatorname{diag}(\kappa,0)$, four joint eigenvectors, a four-idempotent centraliser, and linear powers.</li>
+<li>The spectral description survives in full: distinct eigenvalues $\{\kappa,0\}$, unique spectral idempotents, a two-term writing with a zero coefficient, a unique diagonal form $\operatorname{diag}(\kappa,0)$, four joint eigenvectors, a four-idempotent centraliser, and linear powers.</li>
 <li>The polar description fails in full: the modulus is zero, there is no inverse, no logarithm, no polar decomposition, and the flow leaves the cone at once.</li>
 <li>The two one-sided operators are $\kappa$ times projections of rank two, with distinct kernels meeting in the line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$.</li>
 <li>The product of two null elements is always null, with three outcomes; the sum is null only on a hypersurface.</li>
@@ -879,7 +879,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathsf M^{Q}=\operatorname{diag}(\kappa,0)$</td>
-<td>the Peirce form of the element</td>
+<td>the diagonal form of the element</td>
 </tr>
 <tr>
 <td>$L_{\tilde Q}^{2}=\kappa L_{\tilde Q}$</td>
@@ -921,7 +921,7 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <p>In this category. <a href="the-partition-two-invariants-and-four-regimes.html">The Partition: Two Invariants and Four Regimes</a> is the parent entry and states the two predicates and the four strata. <a href="the-region-of-mass-in-motion.html">Mass in Motion: The Region of Both Invariants</a> reads the open stratum, whose wall at $N=0$ is this entry. <a href="the-rest-frame-and-the-exceptional-point.html">The Rest Frame and the Exceptional Point</a> reads the other mixed stratum, which fails in the opposite description: there the modulus survives and the eigenbasis does not. <a href="the-vacuum-and-the-nilpotent-ladder.html">The Vacuum and the Nilpotent Ladder</a> reads the intersection of the two cones, which is this stratum's boundary and the part of the cone the apex and the nilpotent directions contribute; it is the entry that follows this one in the menu.</p>
-<p>Mathematics. <a href="../articles_maths/the-n-degenerate-spectrally-regular-sector.html">The N-Degenerate, Spectrally Regular Sector</a> is the source; <a href="../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html">The Eigenbasis of a Spectrally Regular Biquaternion</a> owns the eigenbasis and the Peirce data on the whole spectrally regular part, <a href="../articles_maths/the-null-quadric-and-its-projective-geometry.html">The Null Quadric and Its Projective Geometry</a> owns the rulings and the base of the bundle, and <a href="../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html">The Polar Decomposition of an N-Degenerate Biquaternion</a> states where the modulus has no value.</p>
+<p>Mathematics. <a href="../articles_maths/the-n-degenerate-spectrally-regular-sector.html">The N-Degenerate, Spectrally Regular Sector</a> is the source; <a href="../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html">The Eigenbasis of a Spectrally Regular Biquaternion</a> owns the eigenbasis and the corner data on the whole spectrally regular part, <a href="../articles_maths/the-null-quadric-and-its-projective-geometry.html">The Null Quadric and Its Projective Geometry</a> owns the rulings and the base of the bundle, and <a href="../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html">The Polar Decomposition of an N-Degenerate Biquaternion</a> states where the modulus has no value.</p>
 <p>The sources of this entry. <a href="the-group-of-invertibles-the-cone-and-the-orders.html">The Group of Invertibles, the Cone and the Orders</a> owns the cone, its rulings and the projective base. <a href="four-vectors-and-the-interval.html">Four-Vectors and the Interval</a> owns the four-momentum chart and the light-cone frequencies. <a href="rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block</a> owns the reach of the three carriers, which §<em>The Reach of the Three Carriers</em> summarises. <a href="the-massless-fluid-where-the-label-and-value-charts-both-fail.html">The Massless Fluid: Where the Label and Value Charts Both Fail</a> is the place where both descriptions fail at once, and the natural continuation of §<em>The Limits</em>. <a href="norm-and-pairing-conventions.html">Norm and Pairing Conventions</a> fixes the letters and the inertias. The divergence of the polar word in the limit is stated here, in §<em>The Massless Limit Is a Limit in the Element Only</em>.</p>
       </div>
     </main>

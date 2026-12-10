@@ -75,7 +75,7 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 <h2 id="introduction">Introduction</h2>
-<p>The question is what a single element does when it multiplies. Left multiplication by $\tilde Q$ is a linear operator on the algebra, so it has eigenvalues and eigenspaces; the section computes them, decides when an eigenbasis exists, and classifies the elements for which it does not.</p>
+<p>The question is what a single element does when it multiplies. Left multiplication by $\tilde Q$ is a linear operator on the algebra, so it has eigenvalues and eigenspaces; the section computes them, decides when an eigenbasis exists, and classifies the elements for which it does not. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
 <p>The answer has two branches and one number between them.</p>
 <p>$$
 p_{\tilde Q}(X)=X^2-2Q_tX+Q_t^2+B^2,\qquad \operatorname{disc}p_{\tilde Q}=-4B^2,\qquad \eta_{\pm}=Q_t\pm iB .
@@ -101,11 +101,11 @@ $$</p>
 <td><a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser</a></td>
 </tr>
 <tr>
-<td>the Jordan–Chevalley decomposition, the four types, the Peirce form, the multiplicative form, the two bases, five worked examples</td>
+<td>the Jordan–Chevalley decomposition, the four types, the diagonal form, the multiplicative form, the two bases, five worked examples</td>
 <td><a href="../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html">The Semisimple–Nilpotent Split</a></td>
 </tr>
 <tr>
-<td>the root, the spectral idempotents, the corners, the nilpotent pair, the normalisation, the eigenbasis, the Fourier reading, the four labels, the matrix model, the expansion theorem, the dependence on the line, spinors and the Peirce index</td>
+<td>the root, the spectral idempotents, the corners, the nilpotent pair, the normalisation, the eigenbasis, the Fourier reading, the four labels, the matrix model, the expansion theorem, the dependence on the line, spinors and the value index</td>
 <td><a href="../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html">The Eigenbasis of a Spectrally Regular Biquaternion</a></td>
 </tr>
 <tr>
@@ -582,7 +582,7 @@ $$</p>
 <p>Cases 6 and 8 are the two halves of the Jordan type. Case 6 is unipotent with a real scalar part; case 8 is unipotent with a complex scalar part, and its vector part is null while its norm is not, so a null vector part does not give a degenerate norm.</p>
 <p>Case 4 is the warning about the root. Its $B$ is imaginary and its spectrum is real, so the root need not be real for the spectrum to be real.</p>
 <h2 id="the-interpretations">The Interpretations</h2>
-<h3 id="i5a-the-eigenvalue-is-a-complex-frequency-and-math209-is-the-half-gap">I.5.a — The Eigenvalue Is a Complex Frequency, and $B$ Is the Half-Gap</h3>
+<h3 id="i5a-the-eigenvalue-is-a-complex-frequency-and-math214-is-the-half-gap">I.5.a — The Eigenvalue Is a Complex Frequency, and $B$ Is the Half-Gap</h3>
 <p>Read: the spectrum is the pair $\eta_{\pm}=Q_t\pm iB$, so the two eigenvalues differ by $2iB$ and their product is the norm.</p>
 <p>The half-gap is $iB$, not $B$. The difference is $\eta_{+}-\eta_{-}=2iB$; the factor $i$ is the one in the characteristic polynomial and it is not decoration. Writing the eigenvalues as complex frequencies in the convention $e^{-i\eta t}$,</p>
 <p>$$
@@ -693,7 +693,7 @@ $$</p>
 <p>with equality exactly in the normal case.</p>
 <p>The physical reading is a measurement with two outcomes and a metric that depends on the observable. The outcome pair and the projectors exist for every element off the cone; what fails for a non-normal element is orthogonality, so the probability rule needs a second basis and a metric built from it, and that metric changes when the observable changes. The Born rule is the normal case of that rule, not the general one.</p>
 <p>The boundary. The biorthogonal rule is a rule per observable, not a replacement for a Hilbert space: two observables give two inner products on the same space, and no state has an element-independent norm.</p>
-<h3 id="i5i-the-spectrum-is-copy-blind-so-chirality-is-not-a-spectral-label">I.5.i — The Spectrum Is Copy-Blind, So Chirality Is Not a Spectral Label</h3>
+<h3 id="i5i-the-spectrum-is-copy-blind-so-the-value-is-not-a-spectral-label">I.5.i — The Spectrum Is Copy-Blind, So the Value Is Not a Spectral Label</h3>
 <p>Read: left multiplication by $\tilde Q$ acts on each spinor space with the same two eigenvalues, while right multiplication is scalar on each.</p>
 <p>$$
 L_{\tilde Q}\big|_{S_+}=\operatorname{diag}(\eta_{+},\eta_{-}),\qquad L_{\tilde Q}\big|_{S_-}=\operatorname{diag}(\eta_{+},\eta_{-}),\qquad
@@ -705,7 +705,7 @@ $$</p>
 \mathbb{B}=S_+\oplus S_-\ \ (\text{eigenspaces of }R_{\tilde Q}),\qquad
 \mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\cap S_t .
 $$</p>
-<p>The physical reading is that the Peirce index is a right eigenvalue. Which column a component sits in is the eigenvalue of a right multiplication; which frequency it carries is the eigenvalue of a left multiplication. A chirality label is of the first kind and an energy label of the second, and each column of a Dirac spinor holds both frequencies.</p>
+<p>The physical reading is that the value index is a right eigenvalue. Which column a component sits in is the eigenvalue of a right multiplication; which frequency it carries is the eigenvalue of a left multiplication. A chirality label is of the first kind and an energy label of the second, and each column of a Dirac spinor holds both frequencies.</p>
 <p><strong>The consequence is a prohibition.</strong> No spectral reading can produce a chirality, because the spectrum is copy-blind: knowing the frequency of a component says nothing about its copy, and knowing the copy says nothing about the frequency of the components inside it.</p>
 <p>The boundary. The two spinor spaces are isomorphic as left modules and distinct as subspaces, so the copy index is a property of the embedding and not of the module. The reading is therefore about the matrix model of the element, not about an invariant of the category.</p>
 <h3 id="i5j-degeneracy-is-not-non-invertibility">I.5.j — Degeneracy Is Not Non-Invertibility</h3>
@@ -822,7 +822,7 @@ $$</p>
 <li>$B^2\neq0$ is equivalent to distinct eigenvalues, semisimplicity and diagonalisability; $B^2=0$ is the spectral-degenerate cone.</li>
 <li>The characteristic polynomial has two coefficients and the minimal polynomial separates the four types; two pairs of types share a characteristic polynomial.</li>
 <li>Off the cone the root $\vec Z=-i\vec Q/B$ exists, the spectral idempotents are the Lagrange idempotents, and each eigenspace is a right ideal of complex dimension two.</li>
-<li>The eigenbasis is one vector in each of the four Peirce corners, and both the left and the right actions are diagonal in it.</li>
+<li>The eigenbasis is one vector in each of the four corners, and both the left and the right actions are diagonal in it.</li>
 <li>The eigenbasis is attached to the direction of the vector part: scaling the element and shifting its scalar part leave the basis unchanged and move the spectrum affinely.</li>
 <li>The centraliser is $\mathbb{C}[\tilde Q]$ off the centre, of dimension two, and is $\mathbb{C}\times\mathbb{C}$ or the dual numbers according to the discriminant.</li>
 <li>The semisimple–nilpotent split is unique, and in an adapted frame it is a corner pattern with the nilpotent part in a single mixed corner of index two.</li>

@@ -83,17 +83,13 @@ I(A:B) = S(\tilde{Ϛ}_{\Psi,A}) + S(\tilde{Ϛ}_{\Psi,B}) - S(\tilde{Ϛ}_{\Psi,AB
 $$</p>
 <p>and the classical mutual information is</p>
 <p>$$
-J(A|B) = S(\tilde{Ϛ}_{\Psi,A}) - S\bigl(\tilde{Ϛ}_{\Psi,A|\{\tilde\Pi_{\mathrm{id},k}\}}\bigr),
+J(A|B) = S(\tilde{Ϛ}_{\Psi,A}) - S\bigl(\tilde{Ϛ}_{\Psi,A|k}\bigr),
 $$</p>
 <p>where the conditional entropy is that of the post-measurement state of $A$ after a projective measurement on $B$; the <strong>discord</strong> is $D(A|B) = I(A:B)-J(A|B)$, maximized over measurements in the definition of $J$.</p>
-<p>The framework's most useful contribution here is a compact parametrization. The states diagonal in the Bell idempotent basis,</p>
-<p>$$
-\tilde{Ϛ}_{\Psi,AB} = \sum_\epsilon p_\epsilon\,\tilde\Pi_{\mathrm{id},\epsilon} ,
-\qquad p_\epsilon\geq0, \quad \sum_\epsilon p_\epsilon = 1,
-$$</p>
+<p>The framework's most useful contribution here is a compact parametrization: the states diagonal in the Bell basis, whose four weights are non-negative and sum to one. §<em>The Bell-diagonal family</em> writes the family and fixes the four basis elements it is written in.</p>
 <p>are exactly the states whose correlation structure is controlled by three real numbers $c_j = 4\,\mathrm{S}(\tilde{Ϛ}_{\Psi,AB}\tilde{H}_{\Psi,j}^{*})$ with $\tilde{H}_{\Psi,j} = -\vec e_j\otimes\vec e_j \in \mathbb{B}_{\Psi}^{\otimes 2}$. These are the readings of the plain form that pair the state with the three tensor-product observables built from the imaginary units. The entanglement, the entropy, the mutual information, and the discord of the whole family are functions of the triple $(c_1,c_2,c_3)$ only. The article computes the discord for this family explicitly and exhibits a separable state with positive discord, verifying every number by recomputation. Logarithms in this article are base two, so entropies are in bits.</p>
 <h2 id="bipartite-states-and-their-mutual-information">Bipartite States and Their Mutual Information</h2>
-<h3 id="states-in-math12">States in $\mathbb{B}_{\Psi}^{\otimes2}$</h3>
+<h3 id="states-in-math11">States in $\mathbb{B}_{\Psi}^{\otimes2}$</h3>
 <p>A two-qubit state is an element $\tilde{Ϛ}_{\Psi,AB}\in\mathbb{B}_{\Psi}^{\otimes2}$ with $\tilde{Ϛ}_{\Psi,AB}\geq0$ and $4\,\mathrm{S}(\tilde{Ϛ}_{\Psi,AB}) = 1$, the scalar part being taken over both factors. The <strong>reductions</strong> are defined by</p>
 <p>$$
 2\,\mathrm{S}_2(a\otimes b) = a\,2\,\mathrm{S}(b), \qquad 2\,\mathrm{S}_1(a\otimes b) = b\,2\,\mathrm{S}(a),

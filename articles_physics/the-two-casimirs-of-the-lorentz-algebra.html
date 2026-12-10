@@ -76,7 +76,7 @@
 
 <h2 id="introduction">Introduction</h2>
 <p>A Casimir operator is an element of the universal enveloping algebra that commutes with every generator. Its value is therefore constant on an irreducible representation, and a complete set of Casimirs is a set of numbers that names the representation. For the Lorentz algebra there are exactly two, and this article fixes them, normalises them once, computes their eigenvalues on the $(m,n)$ carrier, and shows what the pair decides that either one alone does not.</p>
-<p>The two numbers are $m(m+1)+n(n+1)$ and $m(m+1)-n(n+1)$. The first is symmetric in the two labels and therefore cannot tell $(m,n)$ from $(n,m)$. The second is antisymmetric, and its sign is the chirality. Together they name the representation, which is what makes the $(m,n)$ table a classification rather than a list.</p>
+<p>The two numbers are $m(m+1)+n(n+1)$ and $m(m+1)-n(n+1)$. The first is symmetric in the two labels and therefore cannot tell $(m,n)$ from $(n,m)$. The second is antisymmetric, and its sign is the value. Together they name the representation, which is what makes the $(m,n)$ table a classification rather than a list.</p>
 <p>The article assumes <em>The Six Generators and Their Commutators</em> for the table and the first Casimir's normalisation, <em>The Two Commuting Complex Triples</em> for the split into two summands, and <em>The Isomorphisms and Their Dimensions</em> for the rank. It contrasts the two labels with the Poincaré labels of <em>Wigner's Classification: Two Casimirs, Three Orbits</em>.</p>
 <h2 id="where-a-casimir-lives">Where a Casimir Lives</h2>
 <h3 id="the-universal-enveloping-algebra">The Universal Enveloping Algebra</h3>
@@ -169,7 +169,7 @@ $$</p>
 $$</p>
 <p>The minus sign in the first line is not a mistake and it is worth stating in words: with the corpus's anti-Hermitian generators the quadratic Casimir of a triple is <strong>negative</strong>, $\vec J_+^{2}=-m(m+1)$, because a product of two anti-Hermitian generators is negative semidefinite. With the physicist's generators it is positive, and then $\mathcal{C}_1=\vec J_+^{2}+\vec J_-^{2}$ as the plan states. The two statements are one statement and the sign travels with the generator.</p>
 <h3 id="why-the-form-matters">Why the Form Matters</h3>
-<p>Any statement about $\mathcal{C}_1$ and $\mathcal{C}_2$ can be read as a statement about the two summands. "The pair labels the representation" becomes "one label for each summand". "The second Casimir is the chirality" becomes "the difference of the two spins". The rewriting is not decoration: it is what makes the next article's table a table of two independent half-integers.</p>
+<p>Any statement about $\mathcal{C}_1$ and $\mathcal{C}_2$ can be read as a statement about the two summands. "The pair labels the representation" becomes "one label for each summand". "The second Casimir is the value" becomes "the difference of the two spins". The rewriting is not decoration: it is what makes the next article's table a table of two independent half-integers.</p>
 <h2 id="the-eigenvalues-on-math65">The Eigenvalues on $(m,n)$</h2>
 <h3 id="the-table">The Table</h3>
 <p>On the carrier $(m,n)$, where the first summand acts with spin $m$ and the second with spin $n$,</p>
@@ -255,20 +255,20 @@ $$</p>
 \mathcal{C}_1(1,0)=\mathcal{C}_1(0,1)=2,\qquad
 \mathcal{C}_1(\tfrac32,\tfrac12)=\mathcal{C}_1(\tfrac12,\tfrac32),
 $$</p>
-<p>and in general every carrier is degenerate with its mirror image. A classification by $\mathcal{C}_1$ alone therefore names representations only up to parity of the labels, and that parity is exactly the chirality a physicist wants to know.</p>
+<p>and in general every carrier is degenerate with its mirror image. A classification by $\mathcal{C}_1$ alone therefore names representations only up to parity of the labels, and that parity is exactly the value a physicist wants to know.</p>
 <h3 id="the-pair-does">The Pair Does</h3>
 <p>$\mathcal{C}_2=m(m+1)-n(n+1)$ is antisymmetric, so the pair separates each carrier from its mirror. Conversely, given the pair $(c_1,c_2)$ one recovers</p>
 <p>$$
 m(m+1)=\tfrac12(c_1+c_2),\qquad n(n+1)=\tfrac12(c_1-c_2),
 $$</p>
 <p>and each quadratic determines its non-negative half-integer. So the map from carriers to pairs of numbers is injective, and the Casimirs are a complete set of labels.</p>
-<h3 id="the-sign-of-the-second-casimir-is-the-chirality">The Sign of the Second Casimir Is the Chirality</h3>
+<h3 id="the-sign-of-the-second-casimir-is-the-value">The Sign of the Second Casimir Is the Value</h3>
 <p>The two spinors are told apart by one sign:</p>
 <p>$$
 (\tfrac12,0):\ (\mathcal{C}_1,\mathcal{C}_2)=(\tfrac34,\tfrac34),\qquad
 (0,\tfrac12):\ (\mathcal{C}_1,\mathcal{C}_2)=(\tfrac34,-\tfrac34).
 $$</p>
-<p>The first is the left-handed Weyl spinor and the second the right-handed one, in the convention where $(\tfrac12,0)$ is carried by left multiplication on the spinor module. <em>The Spinor Representation of the Lorentz Group in Biquaternionic Form</em> fixes that convention and <em>The Spinor Module in Biquaternionic Form and Its Lorentz Action</em> proves which side is which; the point here is only that the distinction is a <strong>sign</strong> and that a single Casimir cannot carry it.</p>
+<p>The first is the left-handed Weyl spinor and the second the right-handed one, in the convention where $(\tfrac12,0)$ is carried by left multiplication on the spinor module. <em>The Spinor Representation of the Lorentz Group in Biquaternionic Form</em> fixes that convention and <em>The Spinor Module in Biquaternionic Form and Its Lorentz Action</em> proves which side is which; the point here is only that the distinction is a <strong>sign</strong> and that a single Casimir cannot carry it. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
 <h3 id="a-worked-check">A Worked Check</h3>
 <p>On $(\tfrac12,0)$ the direct computation with the $2\times2$ images gives $\mathcal{C}_1=\tfrac34$ and $\mathcal{C}_2=\tfrac34$, and on $(0,\tfrac12)$, which is the conjugate representation, $\mathcal{C}_1=\tfrac34$ and $\mathcal{C}_2=-\tfrac34$. The two computations differ in the sign of $K$'s action, which is what conjugating a representation does, and the sign of $\mathcal{C}_2$ follows it. Verified numerically on both carriers.</p>
 <h2 id="the-difference-from-the-poincare-casimirs">The Difference from the Poincaré Casimirs</h2>
@@ -306,7 +306,7 @@ $$</p>
 </tr>
 <tr>
 <td>names</td>
-<td>the field's chirality content</td>
+<td>the field's value content</td>
 <td>the particle</td>
 </tr>
 </tbody>

@@ -76,7 +76,7 @@
 
 <h2 id="introduction">Introduction</h2>
 <p>The claim. In this framework the symmetry group <em>is</em> the spin group, and therefore the representation a field carries is fixed by its spin. The two cannot be chosen independently, and no amount of further construction will separate them.</p>
-<p>Why it matters. The Standard Model needs the two to be independent. It assigns a spin-zero field to a doublet, a spin-half field to a doublet on one chirality only, and a spin-one field to the adjoint. In a framework where representation is a function of spin, each of those assignments is either forced or forbidden, and nothing in between.</p>
+<p>Why it matters. The Standard Model needs the two to be independent. It assigns a spin-zero field to a doublet, a spin-half field to a doublet on one value only, and a spin-one field to the adjoint. In a framework where representation is a function of spin, each of those assignments is either forced or forbidden, and nothing in between.</p>
 <p>What this article is. The statement, the table, and the three-way comparison. It is the single sentence that the obstructions of three separate articles reduce to: the scalar that cannot be a doublet, the fermion that cannot be chiral, and the vector that matches.</p>
 <p>What this article is not. It is not an argument that the framework is wrong. It is a statement of what a framework with this group can and cannot carry, and the record of the one row of the table where the model's need and the algebra's supply coincide.</p>
 <h2 id="the-group-and-the-carriers">The Group and the Carriers</h2>
@@ -139,10 +139,10 @@ conjugate-linear and order-reversing, $(XY)^{*}=Y^{*}X^{*}$. The unitary element
 <p>Two carriers, one angle. For a unit rotor $\tilde u=\cos\tfrac{\omicron_{\mathrm{ang}}}{2}+\sin\tfrac{\omicron_{\mathrm{ang}}}{2}\vec u$ the same parameter acts differently on the two spin carriers, and the difference is a factor two:</p>
 <ul>
 <li>on the vector part $\mathfrak{k}$, $\mathrm{Sd}_{\tilde u}(\vec v)=\tilde u\vec v\tilde u^{*}$ is the rotation of $\vec v$ about $\vec u$ by the full angle $\omicron_{\mathrm{ang}}$;</li>
-<li>on the left ideal $S_+$, left multiplication is multiplication by a complex phase in the Peirce basis, $L_{\tilde u}|_{S_+}=\operatorname{diag}(e^{-i\omicron_{\mathrm{ang}}/2},e^{+i\omicron_{\mathrm{ang}}/2})$, the half angle, of determinant one.</li>
+<li>on the left ideal $S_+$, left multiplication is multiplication by a complex phase in the idempotent basis, $L_{\tilde u}|_{S_+}=\operatorname{diag}(e^{-i\omicron_{\mathrm{ang}}/2},e^{+i\omicron_{\mathrm{ang}}/2})$, the half angle, of determinant one.</li>
 </ul>
-<p>Left multiplication does not rotate the vector part: $L_{\tilde u}$ does not map $\mathfrak{k}$ into itself unless $\tilde u$ is real. The two statements are both true of different maps, and an article that names one and writes the other has written a wrong factor.</p>
-<p><strong>The ideal is a family, and no result depends on the member.</strong> $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ depends on the axis $\vec u_{\mathrm r}$, and the algebra contains one such ideal for every point of $S^2$. All minimal left ideals of $\mathbb{B}\cong M_2(\mathbb{C})$ are isomorphic as left modules, so a result proved for one holds for all, and every display that writes a Peirce basis declares the axis it used.</p>
+<p>Left multiplication does not rotate the vector part: $L_{\tilde u}$ does not map $\mathfrak{k}$ into itself unless $\tilde u$ is real. The two statements are both true of different maps, and an article that names one and writes the other has written a wrong factor. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
+<p><strong>The ideal is a family, and no result depends on the member.</strong> $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ depends on the axis $\vec u_{\mathrm r}$, and the algebra contains one such ideal for every point of $S^2$. All minimal left ideals of $\mathbb{B}\cong M_2(\mathbb{C})$ are isomorphic as left modules, so a result proved for one holds for all, and every display that writes the idempotents declares the axis it used.</p>
 <p>The generators. $T_a=\tfrac12\vec e_a$ with $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$, so $[T_a,T_b]=\varepsilon_{abc}T_c$ and $f_{abc}=2\varepsilon_{abc}$ in the $\vec e_a$ basis. The normalisation is not cosmetic: the factor two is the half-angle of the paragraph above, and it is the constant that appears in the three-boson vertex.</p>
 <h2 id="the-table">The Table</h2>
 <div class="table-scroll"><table>
@@ -165,7 +165,7 @@ conjugate-linear and order-reversing, $(XY)^{*}=Y^{*}X^{*}$. The unitary element
 <td>$\tfrac12$</td>
 <td>the minimal left ideal $S_+\cong\mathbb{C}^2$</td>
 <td>spinor, both letters alike</td>
-<td>a doublet on one chirality only</td>
+<td>a doublet on one value only</td>
 </tr>
 <tr>
 <td>$1$</td>
@@ -182,7 +182,7 @@ conjugate-linear and order-reversing, $(XY)^{*}=Y^{*}X^{*}$. The unitary element
 <p><strong>A trivial representation cannot break the group.</strong> A scalar that is invariant under the whole non-abelian factor cannot select a direction in it, so its vacuum expectation value breaks nothing there. This is the statement of <a href="the-higgs-mechanism-in-biquaternionic-form.html">The Higgs Mechanism in Biquaternionic Form</a>, and it is not a gap in that article: it is the consequence of the carrier being the line.</p>
 <p>What survives. The abelian mechanism is untouched, because a central field can carry a $\mathrm{U}(1)$ charge. The framework therefore has a working abelian Higgs mechanism and no non-abelian one, which is the shape of the sector's obstruction.</p>
 <h2 id="the-fermion-row-why-there-is-no-chiral-action">The Fermion Row: Why There Is No Chiral Action</h2>
-<p>The carrier's closure is the ideal $S_+$, and it is one module, not two. The two chiral halves are the values of one operator — the letter law of <a href="chiral-fermions-in-the-biquaternion-framework.html">Chiral Fermions in the Biquaternion Framework</a>, where $L$ and $R$ are the two values of the right multiplication by $\vec e_z$, not two separate spaces.</p>
+<p>The carrier's closure is the ideal $S_+$, and it is one module, not two. The two values are the values of one operator — the letter law of <a href="chiral-fermions-in-the-biquaternion-framework.html">Chiral Fermions in the Biquaternion Framework</a>, where $L$ and $R$ are the two values of the right multiplication by $\vec e_z$, not two separate spaces.</p>
 <p>The connection action is left multiplication, and left multiplication does not read the letter. A left multiplication $(aQ)\vec e_z=a(Q\vec e_z)$ keeps the letter of its argument and applies the same element to both values. So a non-abelian local transformation acts on $L$ and $R$ with the same matrix, which is the definition of a vector-like coupling.</p>
 <p><strong>A chiral connection theory needs two different actions on the two values.</strong> It needs the group to act on $L$ and to act differently, or not at all, on $R$. Left multiplication cannot do this: it is one operator, acting on one side, on a module that contains both letters. That is the whole obstruction, and it is a statement about the carrier and not about the completeness of the work.</p>
 <p>The abelian case is the exception, and it is the one the corpus has. A right multiplication <em>can</em> return two different factors on the two values, which is why the framework carries a chiral $\mathrm{U}(1)$ — the charge element $b$ of <a href="chiral-fermions-in-the-biquaternion-framework.html">Chiral Fermions in the Biquaternion Framework</a> with $ϙ_L\neqϙ_R$ — and cannot carry a chiral $SU(2)$.</p>
@@ -233,7 +233,7 @@ conjugate-linear and order-reversing, $(XY)^{*}=Y^{*}X^{*}$. The unitary element
 </tr>
 <tr>
 <td>$L,R$</td>
-<td>the two values of the letter, the two chiral halves</td>
+<td>the two values of the letter, the two values</td>
 </tr>
 </tbody>
 </table></div>

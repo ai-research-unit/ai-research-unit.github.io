@@ -80,7 +80,7 @@
 \Sigma_{00}=\{N=0,\ B^{2}=0\},\qquad N=Q_t^{2}+B^{2},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$</p>
 <p>Both predicates are false, and this is the only stratum of which that is true. The element has no inverse: it is a zero divisor of the plain product. The two eigenvalues coincide: they are equal and they are both zero. The first section of the series separated the two questions — can the element be inverted, can its two eigenvalues be told apart? — and this is the single stratum on which the two answers are the same answer.</p>
-<p>The first claim is that the failure is total and simultaneous. Invertibility, the eigenbasis, the Peirce decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail here, and they fail for one reason: the element is square zero. Nothing about this stratum is a partial failure, and nothing about it is a failure of the algebra. The algebra keeps working; it is the element that has collapsed.</p>
+<p>The first claim is that the failure is total and simultaneous. Invertibility, the eigenbasis, the corner decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail here, and they fail for one reason: the element is square zero. Nothing about this stratum is a partial failure, and nothing about it is a failure of the algebra. The algebra keeps working; it is the element that has collapsed.</p>
 <p>The second claim is that the collapse is not an absence of structure. A square-zero element still carries a flag $0\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, still has a Jordan block, still generates a flow, and still has a left and a right annihilator. The structure is thinner than on the other three strata and it is not empty. What is lost is the spectrum, not the geometry.</p>
 <p>The third claim is that the origin is the one point of the stratum that is not a nilpotent. The zero element is square zero and semisimple; every other element of the stratum is square zero and defective. So the stratum mixes a single semisimple point with a four-real-dimensional family of defective ones, and the semisimple point is the apex of both cones. That is why the reading of the origin is a separate reading from the reading of the nilpotent.</p>
 <p>The fourth claim is that the origin is the whole of the stratum's material content. On the four-momentum chart the vector square is positive definite, so a nilpotent would need a real isotropic spatial vector, and there is none. The intersection with the material sector is the single point $\{0\}$. The archive article read the region as the vacuum and the ladder together; the ladder is not material, and this entry states the correction at the place where it is due.</p>
@@ -98,7 +98,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>the sector, its three descriptions, the geometry, the elements, the annihilators, the Peirce data, the origin and the products</td>
+<td>the sector, its three descriptions, the geometry, the elements, the annihilators, the corner data, the origin and the products</td>
 <td><a href="../articles_maths/the-n-degenerate-spectrally-degenerate-sector.html">The N-Degenerate, Spectrally Degenerate Sector</a></td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@ $$</p>
 </tr>
 <tr>
 <td>the corner rule, the off-diagonal nilpotents and the dimensions of the four corners</td>
-<td><a href="../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html">The Peirce Decomposition of the Biquaternion Algebra</a></td>
+<td><a href="../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a></td>
 </tr>
 <tr>
 <td>the quaternionic norm, the null cone, its pure stratum and the group of invertibles</td>
@@ -139,7 +139,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The first row owns everything structural. The remaining rows supply what the entry uses and does not build: the Jordan basis, the spectral criterion, the Peirce corners, the ideal calculus of the module, and the exponential with its truncated boundary.</p>
+<p>The first row owns everything structural. The remaining rows supply what the entry uses and does not build: the Jordan basis, the spectral criterion, the corners, the ideal calculus of the module, and the exponential with its truncated boundary.</p>
 <h2 id="the-results-in-brief">The Results in Brief</h2>
 <h3 id="the-sector-in-brief">The Sector, in Brief</h3>
 <p><strong>The stratum is the intersection of the two cones, and it has three descriptions that coincide.</strong></p>
@@ -313,7 +313,7 @@ $$</p>
 \mathbb{C}[\vec\Pi_{\mathrm{nil}}]=\{a\,e_t+b\,\vec\Pi_{\mathrm{nil}}\ :\ a,b\in\mathbb{C}\}\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2}).
 $$</p>
 <p>And it holds no idempotent but the two trivial ones. Solving $a^{2}=a$ and $2ab=b$ gives $(a,b)=(0,0)$ and $(a,b)=(1,0)$. So the centraliser's idempotents are $0$ and $e_t$, and the element commutes with no rung. Computed: no random element in one hundred draws commuted with a nilpotent, and no primitive idempotent in fifty draws did.</p>
-<p>The Peirce form exists relative to an adapted idempotent and is purely off-diagonal.</p>
+<p>The diagonal form exists relative to an adapted idempotent and is purely off-diagonal.</p>
 <p>$$
 e=\tfrac12\bigl(e_t+i\vec e_z\bigr),\qquad
 f=e_t-e,\qquad
@@ -325,12 +325,12 @@ e\tilde Qf=\tilde Q,\qquad
 f\tilde Qe=0,\qquad
 f\tilde Qf=0 .
 $$</p>
-<p>The element lies wholly in the mixed corner. In the basis $(e,\tilde Q,\vec X,f)$ the Peirce matrix is the single nilpotent block</p>
+<p>The element lies wholly in the mixed corner. In the basis $(e,\tilde Q,\vec X,f)$ the diagonal matrix is the single nilpotent block</p>
 <p>$$
 \mathsf M_2(\tilde Q)=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}=J_2(0),
 $$</p>
 <p>and the four corner identities together with $\vec X^{2}=0$ held with residuals of order $10^{-16}$ or exactly zero.</p>
-<p><strong>No Peirce decomposition relative to the element itself can exist.</strong> Such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$, and the mixed-corner computation says it is nowhere else. The Peirce data therefore survive only as a decomposition of the algebra relative to somebody else's idempotent, and that idempotent is a representative and not a function of the element.</p>
+<p><strong>No corner decomposition relative to the element itself can exist.</strong> Such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$, and the mixed-corner computation says it is nowhere else. The Corner data therefore survive only as a decomposition of the algebra relative to somebody else's idempotent, and that idempotent is a representative and not a function of the element.</p>
 <p>The eigenbasis fails for a reason that is visible in one formula.</p>
 <p>$$
 \vec{\mathrm Z}=-i\frac{\vec Q}{B}\ \text{needs}\ B\neq0,
@@ -371,7 +371,7 @@ $$</p>
 \text{blocks of size }2:\ 2,\qquad
 L_{\tilde Q}\sim J_2(0)\oplus J_2(0).
 $$</p>
-<p>So the element is one block and the operator is two. The number of blocks of size two is the drop in rank from $L$ to $L^{2}$, which is two; the element itself, read in its own Peirce basis, is one block of size two. The doubling is the same doubling that appeared on the massless stratum as a rank that doubled on each side: multiplication acts on a four-dimensional space, the element lives in a two-dimensional one, and every rank and block count doubles when the element is turned into an operator.</p>
+<p>So the element is one block and the operator is two. The number of blocks of size two is the drop in rank from $L$ to $L^{2}$, which is two; the element itself, read in its own idempotent basis, is one block of size two. The doubling is the same doubling that appeared on the massless stratum as a rank that doubled on each side: multiplication acts on a four-dimensional space, the element lives in a two-dimensional one, and every rank and block count doubles when the element is turned into an operator.</p>
 <p>The trace and the determinant of both operators vanish. That is the operator form of the same statement: the spectrum is $\{0\}$ with multiplicity four and the characteristic polynomial is $X^{4}$. There is no trace to normalise by, which is one more reason the stratum has no invariant of modulus type.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -595,7 +595,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>Right multiplication by a rung returns one nilpotent and kills the other; left multiplication returns the other and kills the first. The two readings of the same rung are therefore opposite, and the exactness of the eight products is what makes the pair a ladder rather than two unrelated operators.</p>
+<p>Right multiplication by a rung returns one nilpotent and kills the other; left multiplication returns the other and kills the first. The two readings of the same rung are therefore opposite, and the exactness of the eight products is what makes the pair a ladder rather than two unrelated operators. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
 <p><strong>There are two rungs and no third.</strong></p>
 <p>$$
 \operatorname{Sc}\tilde\Pi_{\mathrm{id},\pm}=\tfrac12,\qquad
@@ -814,8 +814,8 @@ $$</p>
 <td>the dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^{2})$; no idempotent beyond $0$ and $e_t$</td>
 </tr>
 <tr>
-<td>the Peirce data</td>
-<td>adapted idempotent $e$, the element in the mixed corner, block $J_2(0)$; no Peirce data relative to the element</td>
+<td>the corner data</td>
+<td>adapted idempotent $e$, the element in the mixed corner, block $J_2(0)$; no corner data relative to the element</td>
 </tr>
 <tr>
 <td>the eigenbasis</td>
