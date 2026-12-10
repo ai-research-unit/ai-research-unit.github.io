@@ -39,7 +39,7 @@ Spherical solutions are built by the completion of scalar harmonic functions, bu
 
 1. A plane wave turns $\tilde\nabla_\Phi$ into left multiplication by $2\pi i\tilde\Upsilon_\Phi$, so the massless member is $\tilde\Upsilon_\Phi\tilde\Xi_0=0$, solvable only for a null wave biquaternion.
 2. Its kernel has complex dimension two, carrying the two eigenvalues $+1$ and $-1$ of the basis operator.
-3. The massive wave requires the shell condition $\nu_t^{\prime2}=\|\vec\nu_\Phi\|^2+\nu_m^2$, obtained by eliminating one chiral half.
+3. The massive wave requires the shell condition $\nu_t^{\prime2}=\|\vec\nu_\Phi\|^2+\nu_m^2$, obtained by eliminating one chiral value.
 4. A scalar potential produces a Dirac field through the shifted conjugate gradient, and the field's quaternion norm is the shifted symbol, vanishing on the shifted cone.
 5. The completion is exhaustive — the second half is $\frac{1}{\nu_m}$ times the gradient of the first — the potential's freedom is constrained by a scalar equation, and spherical and cylindrical solutions come from completed harmonics.
 

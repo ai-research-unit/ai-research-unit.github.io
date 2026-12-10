@@ -3,11 +3,11 @@
 ----> <a href="../articles_physics/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The matter field of this framework is an element of the algebra and the connection acts on it by left multiplication, and that single fact decides everything else: the carrier is a minimal left ideal, the action is a module action and not an automorphism, and a one-sided action cannot be chiral.
+**Claim.** The matter field of this framework is an element of the algebra and the connection acts on it by left multiplication, and that single fact decides everything else: the carrier is a plane whose first closure is a minimal left ideal, the action is a module action and not an automorphism, and a one-sided action cannot be chiral.
 
 ## The Load-Bearing Ideas
 
-### 1. The carrier is a minimal left ideal
+### 1. The carrier is a plane, and the module is its first closure
 
 The connection action is left multiplication, so the carrier must be closed under it; a left ideal is exactly a subspace closed under left multiplication, and a *minimal* left ideal is one with no proper such subspace — so the carrier is minimal by the demand that the representation be irreducible. For $\mathbb{B}\cong M_2(\mathbb{C})$ the minimal left ideals have complex dimension two, so the carrier is $\mathbb{C}^2$ as a complex vector space; this is the spinor module, and the spin representation is what acts on it.
 
@@ -50,7 +50,7 @@ Over two thousand random elements and random rotors the trace is preserved by co
 
 ### 6. What the carrier supplies and what it does not
 
-Supplied: a carrier for spin-half matter, irreducible and uniquely determined; a connection action that composes; and the trace criterion identifying it as a module action rather than an automorphism. Imported: nothing — the three results are computations about the algebra. Not supplied: a chiral carrier, because the action is left multiplication and left multiplication ignores the letter, so both chiral values are carried by one module and acted on by one matrix. The carrier is therefore vector-like: the material sector has a carrier, the carrier is a minimal left ideal, the action is left multiplication, and an action that is one-sided cannot be chiral.
+Supplied: a carrier for spin-half matter, irreducible and uniquely determined; a connection action that composes; and the trace criterion identifying it as a module action rather than an automorphism. Imported: nothing — the three results are computations about the algebra. Not supplied: a chiral carrier, because the action is left multiplication and left multiplication ignores the letter, so both chiral values are carried by one module and acted on by one matrix. The carrier is therefore vector-like: the material sector has a carrier, a plane invariant under one circle whose first closure is a minimal left ideal, the action is left multiplication, and an action that is one-sided cannot be chiral.
 
 ## Five-Sentence Summary
 
@@ -62,7 +62,7 @@ Supplied: a carrier for spin-half matter, irreducible and uniquely determined; a
 
 ## One-Sentence Version
 
-The matter carrier is the minimal left ideal on which left multiplication acts, and because that action composes but is not an automorphism and cannot read the chirality letter, the material sector has a carrier that is vector-like rather than chiral.
+The matter carrier is a plane whose first closure is the minimal left ideal on which left multiplication acts, and because that action composes but is not an automorphism and cannot read the chirality operator letter, the material sector has a carrier that is vector-like rather than chiral.
 
 ## What This Simplification Omits
 

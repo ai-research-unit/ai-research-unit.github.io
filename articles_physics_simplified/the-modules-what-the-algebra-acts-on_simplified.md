@@ -83,7 +83,7 @@ $$
 \operatorname{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})=\tfrac12\bigl(|a|^{2}+|c|^{2}\bigr),
 $$
 
-and it is invariant under the circle $|t|=1$ and not under the full $\mathbb{C}^{\times}$ — so the two entries of a column carry the two probabilities in the Hermitian representative, and in that representative only; in the general case there is no invariant norm and no probability. Right multiplication is the other action and does not respect the split (it preserves $S_+$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$), and the star does not exchange the two spinor spaces: if the family is Hermitian, $S_+^{*}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, the right Peirce row, which is not $S_-$ — chirality belongs to the left grouping, the star groups by the right index.
+and it is invariant under the circle $|t|=1$ and not under the full $\mathbb{C}^{\times}$ — so the two entries of a column carry the two probabilities in the Hermitian representative, and in that representative only; in the general case there is no invariant norm and no probability. Right multiplication is the other action and does not respect the split (it preserves $S_+$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$), and the star does not exchange the two spinor spaces: if the family is Hermitian, $S_+^{*}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, the right Peirce row, which is not $S_-$ — the chirality operator belongs to the left grouping, the star groups by the right index.
 
 ### 4. The Pauli module: an invisible splitting is a frame splitting
 
@@ -95,7 +95,7 @@ $$
 \mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z},\qquad (\mathsf{V}_{\mathrm{vol}})^{2}=I_4,
 $$
 
-whose eigenspaces are $S$ and $S_{\mathrm{c}}$, and those two are not isomorphic over $\mathbb{R}$. The test: replace $\vec e_z$ by a general real unit $\vec n$ — a statement about the Peirce index survives with $\vec n$ in place of $\vec e_z$, a statement about chirality does not change at all, because the grading is built from a right multiplier and anticommutes with the frame. A statement that silently changes its meaning is a statement about the frame.
+whose eigenspaces are $S$ and $S_{\mathrm{c}}$, and those two are not isomorphic over $\mathbb{R}$. The test: replace $\vec e_z$ by a general real unit $\vec n$ — a statement about the Peirce index survives with $\vec n$ in place of $\vec e_z$, a statement about the chirality operator does not change at all, because the grading is built from a right multiplier and anticommutes with the frame. A statement that silently changes its meaning is a statement about the frame.
 
 Chirality is a real structure and not a slot: $S_+$ and $S_-$ are isomorphic over $\mathbb{C}$; $S$ and $S_{\mathrm{c}}$ are isomorphic over $\mathbb{C}$ but not over $\mathbb{R}$, and a label that survives a change of frame must be carried by a structure no frame can move. The algebra says this twice — no element of $\mathbb{B}$ acts as the central sign $\chi$, and a module descends to $\mathbb{H}$ only when $k$ is even, so a single copy of $S$ has no real structure. The smallest object with a real structure is two copies, which is the pairing a mass needs: the massive field is the pair, the field confined to one ideal a two-component Weyl field.
 
@@ -111,7 +111,7 @@ $$
 
 The form is symmetric, non-degenerate and indefinite, splitting the endomorphism algebra as $\operatorname{Sym}^{2}V\oplus\Lambda^{2}V$ of dimensions $10+6$; the swap is an involution and an anti-automorphism, the only canonical operation that refers to the two sides without choosing one. The conjugate pair is not a splitting of this module: $S_{\mathrm{c}}$ is a module for the conjugate algebra, isomorphic to $S$ over $\mathbb{C}$, and the grading that separates them is not an element of the algebra — the central sign $\chi$ satisfies $\chi^{2}=e_t$, is central, and lies outside $\mathbb{B}$.
 
-### 6. The category: one projective line, Möbius action, no real chirality
+### 6. The category: one projective line, Möbius action, no real chirality operator
 
 The lattice is $0\subset\{\text{minimal left ideals}\}\subset\mathbb{B}$, the middle layer a projective line of pairwise incomparable ideals each minimal and maximal. The parameter is the kernel line, not the image line — left ideals are indexed by $\ker\tilde\Pi_{\mathrm{id}}$ and right ideals by $\operatorname{im}\tilde\Pi_{\mathrm{id}}$, and applying the image criterion to the left family is the standard error.
 
@@ -121,7 +121,7 @@ $$
 \tilde Q\cdot[\zeta]=[P\zeta],\qquad z'=\frac{az+b}{cz+d},\qquad \mathbb{B}^{\times}/\mathbb{C}^{\times}e_t\cong PGL_2(\mathbb{C})\cong\operatorname{Aut}_{\mathbb{C}}(\mathbb{B})\cong SO^{+}(1,3),
 $$
 
-transitively, and simply transitively on ordered triples of distinct points; in the chart of the standard family $\tilde\Pi_{\mathrm{id},+}$ sits at $z=0$ and $\tilde\Pi_{\mathrm{id},-}$ at $z=\infty$, and the stabiliser of a point is a Borel subgroup of complex dimension two. Coefficient conjugation has no fixed point on the family: it acts by $t\mapsto-1/\bar t$, so no minimal left ideal is stable under the real structure, and on the real subfamily $\mathbb{P}^{1}(\mathbb{R})$ it acts as the antipodal map — there is no "real chirality" in this algebra.
+transitively, and simply transitively on ordered triples of distinct points; in the chart of the standard family $\tilde\Pi_{\mathrm{id},+}$ sits at $z=0$ and $\tilde\Pi_{\mathrm{id},-}$ at $z=\infty$, and the stabiliser of a point is a Borel subgroup of complex dimension two. Coefficient conjugation has no fixed point on the family: it acts by $t\mapsto-1/\bar t$, so no minimal left ideal is stable under the real structure, and on the real subfamily $\mathbb{P}^{1}(\mathbb{R})$ it acts as the antipodal map — there is no real chirality operator in this algebra.
 
 Two readings of this: a polarization is a null direction, since a Lorentz transformation moves the line of a minimal left ideal by a Möbius map, so the family of spin frames is the whole celestial sphere and not a discrete set, with the stabiliser the little group of the choice; and there is no Hilbert space outside the algebra, because the regular module is faithful — every element is a distinct operator on the carrier and every element of the carrier is a vector the algebra acts on, so there is nowhere else for either to live. The archive's "two components" is exactly the multiplicity: two copies of one simple module, exchangeable by an isomorphism that changes no physics.
 
@@ -137,9 +137,9 @@ Two readings of this: a polarization is a null direction, since a Lorentz transf
 
 1. The algebra is a module over itself with submodules the ideals, it is Artinian, semisimple and simple with length two, and its endomorphisms are the algebra itself with the centre as bimodule endomorphisms.
 2. There is one simple module $S\cong\mathbb{C}^{2}$, every module is a direct sum of copies, and every dimension is doubled, so the module category is that of $\mathbb{C}$ and carries no biquaternion content.
-3. Freeness, and with it the descent to a quaternionic module, holds exactly when the number of copies is even, so a single chirality has no real structure and the smallest real object is a pair.
+3. Freeness, and with it the descent to a quaternionic module, holds exactly when the number of copies is even, so a single value has no real structure and the smallest real object is a pair.
 4. Each spinor space splits intrinsically into a diagonal line and a mixed line, the ladder has exactly two square-zero rungs, and the representative moves only the mixed coordinates while the Hermitian norm is invariant only on the circle $|t|=1$.
-5. The splitting visible in the Pauli display is the Peirce index of a chosen root and not a chirality, chirality being the $\mathbb{R}$-inequivalent pair $(S,S_{\mathrm{c}})$ graded by $-iR_{\vec e_z}$, while the minimal left ideals form a projective line on which the invertibles act as $PGL_2(\mathbb{C})\cong SO^{+}(1,3)$ with no fixed point under conjugation.
+5. The splitting visible in the Pauli display is the Peirce index of a chosen root and not the chirality operator, the operator being the $\mathbb{R}$-inequivalent pair $(S,S_{\mathrm{c}})$ graded by $-iR_{\vec e_z}$, while the minimal left ideals form a projective line on which the invertibles act as $PGL_2(\mathbb{C})\cong SO^{+}(1,3)$ with no fixed point under conjugation.
 
 ## One-Sentence Version
 

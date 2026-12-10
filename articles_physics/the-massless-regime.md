@@ -549,7 +549,7 @@ $$
 \ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',
 $$
 
-where $\vec\Pi_{\mathrm{nil},+}\in S_{+}$ and $\vec\Pi_{\mathrm{nil},-}\in S_{-}$ are the nilpotents of the pair of the pair. Each kernel is a complex plane, and the two are distinct: the left action kills the nilpotent of $S_{+}$, the right action kills the nilpotent of $S_{-}$, and only the frozen line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ is common.
+where $\vec\Pi_{\mathrm{nil},+}\in S_{+}$ and $\vec\Pi_{\mathrm{nil},-}\in S_{-}$ are the nilpotents of the pair. Each kernel is a complex plane, and the two are distinct: the left action kills the nilpotent of $S_{+}$, the right action kills the nilpotent of $S_{-}$, and only the frozen line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ is common.
 
 The shared line is the frozen mode.
 

@@ -324,8 +324,8 @@ The relation of the split to the two subspaces is asymmetric. States and observa
 | $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ | State of the informational sector |
 | $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ | Observable / Hamiltonian |
 | $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac{1}{2}(e_t \pm i\vec u)$ | Idempotents (pure states) |
-| $| $2\langle\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\rangle_{*} = 2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi)$ | Born weight at normalisation |
-Ξ(\tilde{Ϛ}_{\Psi}) = \sum_l \tilde M_{\mathrm{kraus},l}\tilde{Ϛ}_{\Psi}\tilde M_{\mathrm{kraus},l}^{*}$ | Kraus representation of a channel |
+| $2\langle\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\rangle_{*} = 2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi)$ | Born weight at normalisation |
+| $\tilde\Xi(\tilde{Ϛ}_{\Psi}) = \sum_l \tilde M_{\mathrm{kraus},l}\tilde{Ϛ}_{\Psi}\tilde M_{\mathrm{kraus},l}^{*}$ | Kraus representation of a channel |
 | $\sum_l \tilde M_{\mathrm{kraus},l}^{*}\tilde M_{\mathrm{kraus},l} = e_t$ | Trace-preservation condition |
 | $\tilde M_{\mathrm{kraus},l}=\tilde H_{\Psi,\mathrm{pos},l}\tilde U_{\mathrm{p},l}$, $\tilde H_{\Psi,\mathrm{pos},l}=\sqrt{\tilde M_{\mathrm{kraus},l}\tilde M_{\mathrm{kraus},l}^{*}}$ | Generalized Cartan factorization of a Kraus operator; $\tilde H_{\Psi,\mathrm{pos},l}\ge0$, $\tilde U_{\mathrm{p},l}$ a partial isometry |
 | $Ξ^{*}(\tilde H_\Psi) = \sum_l \tilde M_{\mathrm{kraus},l}^{*}\tilde H_\Psi\tilde M_{\mathrm{kraus},l}$ | Dual (Heisenberg-picture) map |

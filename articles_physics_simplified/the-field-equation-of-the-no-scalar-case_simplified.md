@@ -34,7 +34,7 @@ $A$. The case is not a free theory, and its solutions include the instanton.
 
 ### 4. The fermion equation
 
-Massless, linear in $\xi_{f}$ for a fixed connection, chirality-preserving, and with no Yukawa matrix to mix the
+Massless, linear in $\xi_{f}$ for a fixed connection, value-preserving, and with no Yukawa matrix to mix the
 eight fields. The masslessness is a declared value and not a symmetry.
 
 ### 5. What is absent

@@ -70,7 +70,7 @@ One asymmetry of the closures: each survives its own operator, but only the bisp
 - The closure is not positivity: the material sector is indefinite and the norm on the ideal vanishes; nothing here produces a positive definite form on a carrier.
 - No canonical axis: the bispinor family is indexed by the real projective plane and the algebra singles out no member.
 - Families, not spaces: the bispinor spaces coincide as sets and differ as splittings.
-- One algebra: the classification is for $\mathbb{B}$ alone; copies are not chiralities.
+- One algebra: the classification is for $\mathbb{B}$ alone; copies are not chiral values.
 
 ## Five-Sentence Summary
 

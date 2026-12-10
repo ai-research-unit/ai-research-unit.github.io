@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-### 1. The arena: two directions, two generator actions, one chirality
+### 1. The arena: two directions, two generator actions, one value
 
 The frame is reduced to two slots, $Q_t$ and $Q_x$, with the plain weight $\varepsilon=(1,-1)$. The two directions act on an element by multiplication on the two sides:
 
@@ -21,7 +21,7 @@ $$
 A_tA_x:Q\mapsto\vec e_xQ\vec e_z,
 $$
 
-since $i^{2}=-1$ and $\vec e_y\vec e_x=-\vec e_z$, and it is an involution ($\vec e_x\vec e_x=-e_t$, $\vec e_z\vec e_z=-e_t$). That involution is the chirality $\Gamma:Q\mapsto\vec e_xQ\vec e_z$, with $\Gamma A_t=-A_x$ and $\Gamma A_x=-A_t$.
+since $i^{2}=-1$ and $\vec e_y\vec e_x=-\vec e_z$, and it is an involution ($\vec e_x\vec e_x=-e_t$, $\vec e_z\vec e_z=-e_t$). That involution is the chirality operator $\Gamma:Q\mapsto\vec e_xQ\vec e_z$, with $\Gamma A_t=-A_x$ and $\Gamma A_x=-A_t$.
 
 The label takes two values: $\tilde{\Xi}_{L}$ for value $-1$, $\tilde{\Xi}_{R}$ for value $+1$, and only the zero element is both. A product takes the value of its right factor; left multiplication by $e_t$ or $\vec e_x$ keeps the value and by $\vec e_y$ or $\vec e_z$ exchanges it; on the right, $\vec e_x$ and $\vec e_y$ exchange and $e_t$ and $\vec e_z$ keep. The four entries were checked on the units.
 

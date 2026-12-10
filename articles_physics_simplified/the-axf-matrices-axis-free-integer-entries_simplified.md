@@ -145,3 +145,7 @@ Display the algebra in its own four units: the array is then the multiplication 
 - The detailed argument of §*Why the Pauli and the Gamma Displays Are Refused* beyond its stated ground and its covariance test.
 
 Kept: the array definition and formula, the injectivity and image, the right family; the ten properties as a table with the root pair (b) and (d); the stitch with $D$'s three readings and both adjoint identities plus the general-frame contrast; the invariants with $4Q_t$, $N^{2}$, $\chi(\eta)$, the spectrum and the even rank; the four-norm table with its quarter-traces and the transpose-identity warning; the three determinant readings; the six-subspace table with dimensions, the single vector condition and the non-uniform closure; the uniqueness count with all three numbers; the no-direction and time-as-sign reading; the covariance test; and all five limits.
+
+*The frame is a double cover: a rotation by $2\pi$ is $U(2\pi)=-e_t$, which acts as $-1$ in the left slot and $+1$ in the right slot.*
+
+*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

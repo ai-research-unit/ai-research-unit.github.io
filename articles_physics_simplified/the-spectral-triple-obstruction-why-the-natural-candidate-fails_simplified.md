@@ -32,7 +32,7 @@ The Euclidean frame supplies an operator of square $-1$: with $E_4:\tilde{\Xi}\m
 
 In the standard table the even rows are $(+1,+1,+1)$ at $n\equiv0$, $(-1,+1,-1)$ at $n\equiv2$, $(-1,+1,+1)$ at $n\equiv4$, and $(+1,+1,-1)$ at $n\equiv6$. Four-dimensional Euclidean geometry is $n\equiv4$ with $(-1,+1,+1)$, and the Standard-Model finite geometry is $n\equiv6$ with $(+1,+1,-1)$.
 
-| Real structure | $\epsilon$ ($J^{2}$) | $\epsilon''$ (chirality) | Status |
+| Real structure | $\epsilon$ ($J^{2}$) | $\epsilon''$ (the value) | Status |
 |---|---|---|---|
 | $J_{\flat}=-\tilde{\Xi}^{*}$ | $+1$ | not defined | partial data; the $\epsilon$ of the Standard-Model factor at $n\equiv6$, not a KO class |
 | $J_C=CK$ | $-1$ | $-1$ | the $n\equiv2$ pair; $\epsilon'$ not computed |

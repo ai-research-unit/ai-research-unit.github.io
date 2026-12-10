@@ -17,7 +17,7 @@ $$
 
 whose stationarity conditions are the $W$'s own equations and whose third term is the vertex.
 
-Standing: the current, its $V-A$ form and every rate are standard; the corpus contributes the identification of the projection with the algebra's chirality and the exactness statement for the contact.
+Standing: the current, its $V-A$ form and every rate are standard; the corpus contributes the identification of the projection with the algebra's chirality operator and the exactness statement for the contact.
 
 ## The Load-Bearing Ideas
 
@@ -41,7 +41,7 @@ In the unitary fixing condition the $W$'s three polarizations are all physical a
 
 ### 3. The vertex is chiral, the coefficient is a ratio of two numbers
 
-The interaction's structure is fixed by the algebra's chirality projection — the right multiplication by $\vec e_z$, whose component form is $(1-\mathsf{V}_{\mathrm{vol}})$ — and its strength by the ratio $g^2/M_W^2$; neither is a new parameter.
+The interaction's structure is fixed by the algebra's projection onto one value — the right multiplication by $\vec e_z$, whose component form is $(1-\mathsf{V}_{\mathrm{vol}})$ — and its strength by the ratio $g^2/M_W^2$; neither is a new parameter.
 
 This is the one place where a weak-interaction statement is exact in the algebra and not transcribed: the projection is an algebraic operation and the current an algebra bilinear, so the vertex is carried, while the mass and the coupling are not — the article's status is therefore mixed.
 
@@ -51,18 +51,18 @@ What the structure predicts: $\Gamma(\pi\to e\xi_{\mathrm{neu}})/\Gamma(\pi\to\m
 
 Before breaking, the fermion sector is invariant under global $\mathrm{SU}(2)_L$ with Noether currents $J_{a,\imath}=\bar{\tilde{\Xi}}\mathbf{g}_\imath\tau_a\tilde{\Xi}$; the ladder combinations $J_{\pm,\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ are the charged currents, and the $W$'s interaction term is what making the symmetry local does to them.
 
-The charged current is conserved in the massless limit and fails to be conserved when the fermions have mass, because a mass term couples the two chiralities and the current is one of them; the divergence is proportional to the mass. The axial current's divergence contains the triangle anomaly, which cancels between the doublet's members in the Standard Model. Translation invariance gives $T_{\imath\jmath}$ with fermion and $W$ contributions, nonzero trace because of the mass. And no conserved charge survives the breaking except the electric charge: the weak isospin current is not conserved by the vacuum, which is the same statement as the $W$'s mass.
+The charged current is conserved in the massless limit and fails to be conserved when the fermions have mass, because a mass term couples the two values and the current is one of them; the divergence is proportional to the mass. The axial current's divergence contains the triangle anomaly, which cancels between the doublet's members in the Standard Model. Translation invariance gives $T_{\imath\jmath}$ with fermion and $W$ contributions, nonzero trace because of the mass. And no conserved charge survives the breaking except the electric charge: the weak isospin current is not conserved by the vacuum, which is the same statement as the $W$'s mass.
 
 ### 5. What the principle adds and what it relabels
 
-Adds: the elimination as a variation — the contact is what the action becomes when one field is solved for, the derivation being one line and exact up to the momentum expansion; the coefficient's origin, $G_F$ being $g^2/(8M_W^2)$ and not a fundamental constant; and the natural cut-off, visible as the eliminated mass. Relabels: Fermi's theory is not a separate theory but the low-energy limit of the charged-current action; the $V-A$ vertex is not an empirical rule but the algebra's chirality projection; the unitarity bound is not a failure of the model but the statement of where the eliminated field must return. The distinction that matters: the action is local and the effective action is not.
+Adds: the elimination as a variation — the contact is what the action becomes when one field is solved for, the derivation being one line and exact up to the momentum expansion; the coefficient's origin, $G_F$ being $g^2/(8M_W^2)$ and not a fundamental constant; and the natural cut-off, visible as the eliminated mass. Relabels: Fermi's theory is not a separate theory but the low-energy limit of the charged-current action; the $V-A$ vertex is not an empirical rule but the algebra's projection onto one value; the unitarity bound is not a failure of the model but the statement of where the eliminated field must return. The distinction that matters: the action is local and the effective action is not.
 
 ## Five-Sentence Summary
 
 1. The $W$'s Proca action plus the charged-current vertex yields, on solving for $W$, a non-local effective action whose Gaussian integration is exact.
 2. Expanding the propagator $1/(M_W^2-k^2)$ for $|k^2|\ll M_W^2$ gives the four-fermion contact with $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}$, the correction being suppressed by $k^2/M_W^2$ — $1.55\times10^{-6}$ at $3.2644\times10^{-21}$.
 3. The contact is valid only below the $W$ mass and violates unitarity at $\sqrt{s}\lesssim4\pi\,M_W/g$, a window from nuclear momenta to the weak scale that explains forty years of the four-fermion description.
-4. The $V-A$ structure is the algebra's chirality projection and is exact, while $M_W$, $g$ and therefore $G_F$ are transcribed from the electroweak sector.
+4. The $V-A$ structure is the algebra's projection onto one value and is exact, while $M_W$, $g$ and therefore $G_F$ are transcribed from the electroweak sector.
 5. The predicted ratios $m_e^2/m_\mu^2$, the $(1-m_l^2/m_\pi^2)^2$ phase space and the $m_\mu^5$ scaling follow, whereas $G_F$, $M_W$ and the neutral current do not.
 
 ## One-Sentence Version

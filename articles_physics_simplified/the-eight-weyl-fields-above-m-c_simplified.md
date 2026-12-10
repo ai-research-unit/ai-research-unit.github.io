@@ -72,7 +72,7 @@ counting two polarisations per connection and the fermions' factor $\tfrac78$ �
 | assumed fermion masslessness | one mass set to zero, not a theorem | cost |
 | the content is minimal | one quartet and one conjugate, nothing added | benefit |
 | masses from one vacuum | one scale, one mechanism, no second source | benefit |
-| chirality absent | the content is real, so no chiral coupling exists at all | cost |
+| no value split | the content is real, so no chiral coupling exists at all | cost |
 
 The generation row is neither because the benefit was never on offer: a chiral theory does not explain three generations either — the Standard Model's anomaly conditions are satisfied generation by generation and fix nothing — so the absence of a constraint is a benefit not collected rather than a cost paid. The last row is the ledger's sum: a phase that is vector-like cannot be the whole theory, because the world is chiral, so the restructuring is required by the phase's own symmetry structure — and quantitatively, without it the model would be parity-symmetric at every scale and the model would predict zero for every parity-odd observable. The ledger is not a criticism: a vector-like high-scale sector with a chiral restructuring is coherent, and what the ledger establishes is which statements are theorems and which are choices — the choice is $m=0$, two masses set to zero; the theorem is the pairing.
 
@@ -91,10 +91,10 @@ The generation row is neither because the benefit was never on offer: a chiral t
 
 ## One-Sentence Version
 
-Above $M_{\mathrm{VR}}$ the eight are vector-like by theorem and anomaly-free by counting, parity-symmetric because vector-like, and massless only because one mass is set to zero — so the phase cannot be the whole theory, and the absence of chirality is a consequence of the content.
+Above $M_{\mathrm{VR}}$ the eight are vector-like by theorem and anomaly-free by counting, parity-symmetric because vector-like, and massless only because one mass is set to zero — so the phase cannot be the whole theory, and the absence of a value split is a consequence of the content.
 
 ## What This Simplification Omits
 
 - The conventions section in full, the proof-level detail of the state-count and dispersion discussion, the nine-row checks table, and the summary, notation table and further reading.
 
-Kept: the three claims with their grounds; the mass term and the three reasons for $m=0$; the protection table; the anomaly count with all four benefits and the chirality remark; the state table with $g_*$ and its limit; all five things the phase cannot do including the $\theta_4$ argument; and the full ledger with the generation row's "neither".
+Kept: the three claims with their grounds; the mass term and the three reasons for $m=0$; the protection table; the anomaly count with all four benefits and the chirality operator remark; the state table with $g_*$ and its limit; all five things the phase cannot do including the $\theta_4$ argument; and the full ledger with the generation row's "neither".

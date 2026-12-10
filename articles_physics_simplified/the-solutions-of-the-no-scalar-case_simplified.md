@@ -22,7 +22,7 @@ and not a state. Massless at every order: there is no mass operator to renormali
 ### 2. The fermion plane waves
 
 $(\varepsilon\!\cdot\!\mathbf{g}\,k)u=0$ has a solution only at $k^{2}=0$. Eight Weyl fields, one helicity each, plus
-antiparticles: sixteen. Chirality preserved, because only a mass term could flip it and the mass is the declared
+antiparticles: sixteen. The value preserved, because only a mass term could flip it and the mass is the declared
 zero.
 
 ### 3. The vacuum

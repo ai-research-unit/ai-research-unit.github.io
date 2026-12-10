@@ -39,7 +39,7 @@ At size two the same data appear at half the size: $\operatorname{Tr}\mathsf{M}_
 | rank | $r$ | $2r$ | double |
 | minimal polynomial | degree $2$ | degree $2$ | unchanged |
 
-The last row is the exception: the characteristic polynomial squares and the minimal polynomial does not, because the square of a minimal polynomial is not minimal — the element has two eigenmodes and not four. The doubling is bookkeeping and not physical multiplicity: the column index is not a chirality, not a generation, not a particle label, because the two columns are the dimensions of the module and the two minimal left ideals they correspond to are isomorphic.
+The last row is the exception: the characteristic polynomial squares and the minimal polynomial does not, because the square of a minimal polynomial is not minimal — the element has two eigenmodes and not four. The doubling is bookkeeping and not physical multiplicity: the column index is not a value, not a generation, not a particle label, because the two columns are the dimensions of the module and the two minimal left ideals they correspond to are isomorphic.
 
 ### 3. The Pauli correspondence, and the one-sidedness of the qubit
 

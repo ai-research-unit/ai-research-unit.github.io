@@ -27,7 +27,7 @@ The scalar current is the part a pure gauge theory does not have. It is why the 
 
 ### 2. Twelve fermions, one Dirac equation
 
-There are six quarks and six leptons, twelve species in twenty-four fields once colour and chirality are counted. Each species obeys
+There are six quarks and six leptons, twelve species in twenty-four fields once colour and the value are counted. Each species obeys
 
 $$
 (i\mathbf{g}^{\mu}D_{\mu}-M_{f})\psi_{f}=0,

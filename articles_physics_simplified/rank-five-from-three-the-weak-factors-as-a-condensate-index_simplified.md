@@ -81,7 +81,7 @@ and the six generators that leave are eaten — they are the sextet, and the cor
 | $\mathrm{SU}(4)$ condenses along the lepton line | the $\mathrm{SU}(4)$ index of $\Xi$ | $3$ |
 | six leptoquarks eaten, the strong group and $B-L$ survive | the stabiliser of that line | $2+1$ |
 | a two-dimensional internal space appears | the $\mathbf{2}$ index of $\Xi$ | $1$ |
-| its chiral half is the second weak factor | the copy structure of the condensate | $1$ |
+| its chiral value is the second weak factor | the copy structure of the condensate | $1$ |
 | endpoint | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ | $\mathbf{3+1+1=5}$ |
 
 Note what the table does not say: it does not say the sextet becomes anything — the sextet is eaten and its mass goes up, not down, and the charge theorem and the confinement-scale theorem below are two independent reasons nothing else was possible. Note also the ordering: the breaking is done by the $\mathrm{SU}(4)$ index, a dynamical statement, the birth by the copy index, a representational one — one event with two aspects, and the aspects are ranked: the breaking is the physics, the birth is the bookkeeping of a representation that the physics required.
@@ -125,7 +125,7 @@ The arrival brings in the group and the first vacuum kills the right half of it;
 
 The temptation, in its strongest form: the sextet is six generators, the weak pair is six generators, so perhaps the six recompose into the pair — six for six, the dimension matching and nothing else. Two theorems close it, and they are independent: charge — every sextet member has $Q=\pm\tfrac23$, so two bind to $Q\in\{0,\pm\tfrac43\}$ and never $\pm1$, the $\mathrm{SU}(4)$ singlet being neutral identically, six neutral vectors and no charged one against the observed four charged and two neutral; and size — a bound state weighs at least its confinement scale, here $M_{\mathrm{VR}}\gtrsim8.1691\times10^{-15}$, so a $2.6141\times10^{-18}$ composite is out by more than three orders of magnitude. A repair of the charge problem leaves the mass problem and the other way round, so a route closed twice is closed in a way a better calculation cannot reopen.
 
-Four boundaries, one line each: it does not derive the weak force — it derives its rank, five, which is a theorem, and postulates its birth, the doublet index; it does not touch the electroweak couplings, $g$ being the Standard Model's; it does not explain chirality, the split of the copy index into two factors being inherited from the corpus as a fact and not as a derivation; and it does not fix the order of the two events — whether the index appears *with* the condensation or is *required by* it is a phrasing to choose once and keep, since the two are different claims and mixing them is how a characterisation becomes a pretended derivation.
+Four boundaries, one line each: it does not derive the weak force — it derives its rank, five, which is a theorem, and postulates its birth, the doublet index; it does not touch the electroweak couplings, $g$ being the Standard Model's; it does not explain the value split, the split of the copy index into two factors being inherited from the corpus as a fact and not as a derivation; and it does not fix the order of the two events — whether the index appears *with* the condensation or is *required by* it is a phrasing to choose once and keep, since the two are different claims and mixing them is how a characterisation becomes a pretended derivation.
 
 ## Five-Sentence Summary
 

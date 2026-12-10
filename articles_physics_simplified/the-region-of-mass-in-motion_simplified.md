@@ -104,7 +104,7 @@ The centre $\mathbb{C}e_t$ has real dimension $2$ and $B^{2}=0$ at every point, 
 ## What the Article Does Not Claim
 
 - The region is not a causal class: it contains the spacelike branch, whose mass $m=\sqrt{-N}$ is imaginary.
-- The two eigenvalues are not two energies, and the two minimal ideals are not the two chiralities.
+- The two eigenvalues are not two energies, and the two minimal ideals are not the two values.
 - No dynamics is supplied: no evolution equation, no mass spectrum, no particle count.
 - The region is not a subgroup and does not contain the identity; rest is a limit, not an interior point.
 - The numerical checks are checks of identities, not of the reading.

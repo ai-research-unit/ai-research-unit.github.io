@@ -15,9 +15,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 | electron datum | biquaternion object |
 | --- | --- |
-| field | the element $\tilde\Xi\in\mathbb B$, with chirality parts $\tilde\Xi_L,\tilde\Xi_R$ |
+| field | the element $\tilde\Xi\in\mathbb B$, with value parts $\tilde\Xi_L,\tilde\Xi_R$ |
 | free equation | $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_{m_e}\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_{m_e}\tilde\Xi_R$ |
-| mass | the coefficient $m_e$ of the chirality-mixing pair |
+| mass | the coefficient $m_e$ of the value-mixing pair |
 | charge | the coupling $ϙ=-e$ in the covariant derivative |
 | spin state and observables | $\tilde\varpi_\Psi(\vec u)\in\mathbb B_\Psi$, and Hermitian $\tilde H_\Psi=i\sum_\imath h_\imath\vec e_\imath\in\mathbb B_\Psi$ |
 | conserved current | $\tilde J_\Phi=icj_0e_t+\vec j\in\mathbb B_\Phi$, with $j_0\ge0$ |

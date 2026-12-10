@@ -55,4 +55,4 @@ The Dirac family's non-quantum limit deletes nothing and is therefore exact: it 
 
 - The conventions section; the notation table and further reading; the detailed verification notes; the discussion of Takabayasi multipliers and the parent's printing of three equations.
 
-Kept: the claim; the symbol list; the one-form structure; the three vanishing momenta and the Hessian; the zero-error argument and the order assignment; the variation, the primary constraint and its status; the chirality trace and the direction reversal; all three Noether quantities; every non-claim and the domain restriction.
+Kept: the claim; the symbol list; the one-form structure; the three vanishing momenta and the Hessian; the zero-error argument and the order assignment; the variation, the primary constraint and its status; the chirality operator trace and the direction reversal; all three Noether quantities; every non-claim and the domain restriction.

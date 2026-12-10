@@ -31,7 +31,7 @@ $$
 \vec J_+^{2}=\tfrac14\bigl(\vec J^{2}-\vec K^{2}\bigr)+\tfrac{i}{4}\{\vec J,\vec K\},\qquad \vec J_-^{2}=\tfrac14\bigl(\vec J^{2}-\vec K^{2}\bigr)-\tfrac{i}{4}\{\vec J,\vec K\},
 $$
 
-so $\mathcal{C}_1=-(\vec J_+^{2}+\vec J_-^{2})$ and $\mathcal{C}_2=\vec J_+^{2}-\vec J_-^{2}$. The minus sign is not a mistake: with the corpus's anti-Hermitian generators the quadratic Casimir of a triple is negative, $\vec J_+^{2}=-m(m+1)$, because a product of two anti-Hermitian generators is negative semidefinite; with the physicist's generators it is positive and $\mathcal{C}_1=\vec J_+^{2}+\vec J_-^{2}$ — the two statements are one statement and the sign travels with the generator. Any statement about the pair can be read as a statement about the two summands: "the pair labels the representation" becomes "one label for each summand", and "the second Casimir is the chirality" becomes "the difference of the two spins".
+so $\mathcal{C}_1=-(\vec J_+^{2}+\vec J_-^{2})$ and $\mathcal{C}_2=\vec J_+^{2}-\vec J_-^{2}$. The minus sign is not a mistake: with the corpus's anti-Hermitian generators the quadratic Casimir of a triple is negative, $\vec J_+^{2}=-m(m+1)$, because a product of two anti-Hermitian generators is negative semidefinite; with the physicist's generators it is positive and $\mathcal{C}_1=\vec J_+^{2}+\vec J_-^{2}$ — the two statements are one statement and the sign travels with the generator. Any statement about the pair can be read as a statement about the two summands: "the pair labels the representation" becomes "one label for each summand", and "the second Casimir is the chirality operator" becomes "the difference of the two spins".
 
 ### 5. The eigenvalues
 
@@ -54,7 +54,7 @@ Both are Hermitian in the corpus's convention — $\vec J^{2}$ because $J$ is an
 
 ### 6. What the pair decides, and what one alone cannot
 
-$\mathcal{C}_1$ is symmetric under $m\leftrightarrow n$, so $\mathcal{C}_1(\tfrac12,0)=\mathcal{C}_1(0,\tfrac12)=\tfrac34$, $\mathcal{C}_1(1,0)=\mathcal{C}_1(0,1)=2$, $\mathcal{C}_1(\tfrac32,\tfrac12)=\mathcal{C}_1(\tfrac12,\tfrac32)$ — every carrier is degenerate with its mirror image, and a classification by $\mathcal{C}_1$ alone names representations only up to the parity of the labels, which is exactly the chirality a physicist wants to know. $\mathcal{C}_2$ is antisymmetric, so the pair separates each carrier from its mirror; conversely, from $(c_1,c_2)$ one recovers $m(m+1)=\tfrac12(c_1+c_2)$ and $n(n+1)=\tfrac12(c_1-c_2)$, and each quadratic determines its non-negative half-integer — so the map from carriers to pairs is injective and the Casimirs are a complete set of labels. The sign of the second Casimir is the chirality: $(\tfrac12,0)$ gives $(\tfrac34,\tfrac34)$ and is the left-handed Weyl spinor, $(0,\tfrac12)$ gives $(\tfrac34,-\tfrac34)$ and is the right-handed one — the distinction is a sign, and a single Casimir cannot carry it. Verified on both carriers, where the computations differ in the sign of $K$'s action, which is what conjugating a representation does.
+$\mathcal{C}_1$ is symmetric under $m\leftrightarrow n$, so $\mathcal{C}_1(\tfrac12,0)=\mathcal{C}_1(0,\tfrac12)=\tfrac34$, $\mathcal{C}_1(1,0)=\mathcal{C}_1(0,1)=2$, $\mathcal{C}_1(\tfrac32,\tfrac12)=\mathcal{C}_1(\tfrac12,\tfrac32)$ — every carrier is degenerate with its mirror image, and a classification by $\mathcal{C}_1$ alone names representations only up to the parity of the labels, which is exactly the chirality operator a physicist wants to know. $\mathcal{C}_2$ is antisymmetric, so the pair separates each carrier from its mirror; conversely, from $(c_1,c_2)$ one recovers $m(m+1)=\tfrac12(c_1+c_2)$ and $n(n+1)=\tfrac12(c_1-c_2)$, and each quadratic determines its non-negative half-integer — so the map from carriers to pairs is injective and the Casimirs are a complete set of labels. The sign of the second Casimir is the chirality operator: $(\tfrac12,0)$ gives $(\tfrac34,\tfrac34)$ and is the left-handed Weyl spinor, $(0,\tfrac12)$ gives $(\tfrac34,-\tfrac34)$ and is the right-handed one — the distinction is a sign, and a single Casimir cannot carry it. Verified on both carriers, where the computations differ in the sign of $K$'s action, which is what conjugating a representation does.
 
 ### 7. Not the Poincaré Casimirs
 
@@ -81,7 +81,7 @@ Completeness — the two Casimirs separate every carrier; invariance — they ar
 
 ## One-Sentence Version
 
-Two independent Casimirs, symmetric and antisymmetric in the half-integer pair, give the Lorentz algebra a complete set of labels — one number for the field's size and one sign for its chirality — and nothing about mass or spin.
+Two independent Casimirs, symmetric and antisymmetric in the half-integer pair, give the Lorentz algebra a complete set of labels — one number for the field's size and one sign for its value — and nothing about mass or spin.
 
 ## What This Simplification Omits
 

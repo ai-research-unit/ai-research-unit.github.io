@@ -42,7 +42,7 @@ $$
 \det\bigl(\kappa e_{t}\bigr)\big|_{\mathbb{B}}=\kappa^{4}.
 $$
 
-The framework's determinant is defined once the fibre is chosen, and the fibre is the algebra on which the field takes its values; when $S^{(2)}$ is not central — the chirality-mixing Dirac mass is the example — the two chiralities mix and the determinant does not factor.
+The framework's determinant is defined once the fibre is chosen, and the fibre is the algebra on which the field takes its values; when $S^{(2)}$ is not central — the value-mixing Dirac mass is the example — the two values mix and the determinant does not factor.
 
 ### 4. In the Gaussian integral the two counts agree, and that is the check
 
@@ -72,7 +72,7 @@ $$
 \mathcal{F}=\begin{pmatrix}-2\pi\nu_{m}&\mathcal{F}_{R}\\ \mathcal{F}_{L}&-2\pi\nu_{m}\end{pmatrix},
 $$
 
-so the mass acts within each block and the derivative terms carry one block into the other and the two chiralities are coupled; for scalar blocks the determinant is the elementary $4\pi^{2}\nu_{m}^{2}-\mathcal{F}_{R}\mathcal{F}_{L}$, checked at $2\pi\nu_{m}=1.3$, $\mathcal{F}_{R}=0.7+0.4i$, $\mathcal{F}_{L}=0.9-0.2i$, giving
+so the mass acts within each block and the derivative terms carry one block into the other and the two values are coupled; for scalar blocks the determinant is the elementary $4\pi^{2}\nu_{m}^{2}-\mathcal{F}_{R}\mathcal{F}_{L}$, checked at $2\pi\nu_{m}=1.3$, $\mathcal{F}_{R}=0.7+0.4i$, $\mathcal{F}_{L}=0.9-0.2i$, giving
 
 $$
 \det\mathcal{F}=0.980000-0.220000\,i=4\pi^{2}\nu_{m}^{2}-\mathcal{F}_{R}\mathcal{F}_{L}.
@@ -91,7 +91,7 @@ a spectral asymmetry in the Atiyah–Patodi–Singer sense; the $\pi/2$ with the
 
 - It does not supply the regularization: zeta functions, heat kernels and proper time are standard and transcribed; the algebra supplies only the operator they act on.
 - It does not claim the unnormalised determinant is physical: it diverges, and only ratios on a fixed fibre are scheme-independent.
-- It does not claim the fermionic determinant factors: the mass couples the chiralities, and factorization holds only in the massless case.
+- It does not claim the fermionic determinant factors: the mass couples the values, and factorization holds only in the massless case.
 - It does not claim the zero-divisor cone is the light cone: it is six-real-dimensional in general, the light cone being the material-sector section.
 - It does not compute the anomaly or the $\theta_{\mathrm{vac}}$ vacuum, which are referred to the companion articles.
 
@@ -101,7 +101,7 @@ a spectral asymmetry in the Atiyah–Patodi–Singer sense; the $\pi/2$ with the
 2. Left and right multiplication on the algebra have equal determinants, the square of that norm.
 3. On one minimal ideal a central operator contributes $\kappa^{2}$ and on the field's fibre $\kappa^{4}$, which reproduces the Gaussian power $\kappa^{-4}$ on eight real dimensions.
 4. The determinant is a divergent product regularized by the zeta function of the operator, with only ratios scheme-independent.
-5. The fermionic determinant does not factor because the mass couples the chiralities, and its phase and conformal variation are the eta invariant and the anomaly.
+5. The fermionic determinant does not factor because the mass couples the values, and its phase and conformal variation are the eta invariant and the anomaly.
 
 ## One-Sentence Version
 

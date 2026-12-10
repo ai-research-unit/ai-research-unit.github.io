@@ -19,7 +19,7 @@ Graphene's spinor carries two two-valued labels that must be kept apart: the sub
 
 ### 3. The gap is the framework's mass, and that is where it speaks clearly
 
-In the parent the mass term is the linear pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$, in which the gradient carries one chirality into the other; the gap-opening perturbation has exactly this shape, as the coefficient relating the two components of the pair. Two further gap-opening mechanisms share the algebraic shape: the Haldane mass breaks time-reversal symmetry and gives a gapped state with quantised Hall conductance but no net magnetic flux, and the Kane–Mele mass is spin-dependent and time-reversal-symmetric.
+In the parent the mass term is the linear pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$, in which the gradient carries one value into the other; the gap-opening perturbation has exactly this shape, as the coefficient relating the two components of the pair. Two further gap-opening mechanisms share the algebraic shape: the Haldane mass breaks time-reversal symmetry and gives a gapped state with quantised Hall conductance but no net magnetic flux, and the Kane–Mele mass is spin-dependent and time-reversal-symmetric.
 
 ### 4. Topological insulators: bulk gap, protected boundary, $\mathbb Z_2$
 
@@ -42,7 +42,7 @@ What the framework adds is not a derivation: the location of the mass (the term 
 
 ### 6. A step in the mass cannot exchange the roots
 
-The potential is **central** and only shifts the mass shell, so a large step can carry the transmitted state onto the other root. The mass is the **chirality-mixing** pair, so a step in the mass moves no frequency and cannot exchange the roots: the wave turns evanescent instead. **Only a term that acts the same on both letters can produce a pair** — which is why the Klein literature varies the potential and never the mass, and why a spatially varying gap in graphene bounds states instead of creating pairs.
+The potential is **central** and only shifts the mass shell, so a large step can carry the transmitted state onto the other root. The mass is the **value-mixing** pair, so a step in the mass moves no frequency and cannot exchange the roots: the wave turns evanescent instead. **Only a term that acts the same on both letters can produce a pair** — which is why the Klein literature varies the potential and never the mass, and why a spatially varying gap in graphene bounds states instead of creating pairs.
 
 ### 7. The one-particle truncation, and the size of its error
 

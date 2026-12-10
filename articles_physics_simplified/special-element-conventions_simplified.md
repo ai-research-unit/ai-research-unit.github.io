@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/special-element-conventions.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The central map is one $\mathbb{C}$-linear map — multiplication by the scalar imaginary $i$ — whose restrictions to the remarkable subspaces are read under four names, and the special glyphs ($\tilde{Ζ}$ for a root, $\tilde\Pi_{\mathrm{id}}$ for an idempotent, $\tilde\Pi_{\mathrm{nil}}$ or $\tilde\pi_{\mathrm{nil}}$ for a nilpotent, plus chirality, spin and the two spinors) are notational: each records what the element is known to be at the point of use, not a different kind of object from a generic $\tilde Q$.
+**Claim.** The central map is one $\mathbb{C}$-linear map — multiplication by the scalar imaginary $i$ — whose restrictions to the remarkable subspaces are read under four names, and the special glyphs ($\tilde{Ζ}$ for a root, $\tilde\Pi_{\mathrm{id}}$ for an idempotent, $\tilde\Pi_{\mathrm{nil}}$ or $\tilde\pi_{\mathrm{nil}}$ for a nilpotent, plus the chirality operator, spin and the two spinors) are notational: each records what the element is known to be at the point of use, not a different kind of object from a generic $\tilde Q$.
 
 No contravariant index appears in this article or anywhere in the series; the one metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, which raises nothing.
 
@@ -60,7 +60,7 @@ $$
 
 a scalar label, equal to the dimension $2s+1$ of the carrier's representation space. A classical vector is a *spin vector* and the continuous $2+1$ parameter a *statistics parameter*; neither is a second definition.
 
-Elementary spinor: an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta_{\mathrm{cen}}$ about $\vec u$ multiplies it by $\exp\left(-2\pi i\theta_{\mathrm{cen}}\vec u\cdot\vec S\right)$. In $\mathbb{B}$ the carrier is a minimal left ideal,
+Elementary spinor: an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta_{\mathrm{cen}}$ about $\vec u$ multiplies it by $\exp\left(-2\pi i\theta_{\mathrm{cen}}\vec u\cdot\vec S\right)$. In $\mathbb{B}$ the carrier is a plane whose first closure is a minimal left ideal,
 
 $$
 S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad \tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\left(e_t\pm i\vec u\right),

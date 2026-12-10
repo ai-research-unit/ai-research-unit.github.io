@@ -5,7 +5,7 @@
 
 **Claim.** The algebra bundle needs no spin structure, but the corpus's two sentences about $w_{2}$ are right: the Dirac field transforms by left multiplication, that action does not descend to $\mathrm{SO}^{+}(1,3)$, and its bundle exists exactly when $w_{2}(TM)=0$. A chiral field needs one more thing — a chiral axis at each point, equivalently a field of idempotents — obstructed by the Euler class of the spacelike three-plane bundle in $H^{3}$, which vanishes on $\mathbb{R}\times\Sigma$.
 
-**Symbols:** $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ the algebra bundle; $\tilde P$ a lift of $P$ to $\mathrm{SL}(2,\mathbb{C})$; $w_{2}\in H^{2}(M;\mathbb{Z}/2)$; $\tilde\Pi=\tfrac12(e_t+i\vec u)$ the idempotent that cuts out a chiral half, a point of $S^{2}$; $E\subset TM$ the spacelike three-plane bundle; $e(E)\in H^{3}(M;\mathbb{Z})$ its Euler class.
+**Symbols:** $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ the algebra bundle; $\tilde P$ a lift of $P$ to $\mathrm{SL}(2,\mathbb{C})$; $w_{2}\in H^{2}(M;\mathbb{Z}/2)$; $\tilde\Pi=\tfrac12(e_t+i\vec u)$ the idempotent that cuts out a chiral value, a point of $S^{2}$; $E\subset TM$ the spacelike three-plane bundle; $e(E)\in H^{3}(M;\mathbb{Z})$ its Euler class.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@
 
 3. Therefore the bundle of one-sided fields exists exactly when $P$ lifts to $\mathrm{SL}(2,\mathbb{C})$, which is exactly when $w_{2}(TM)=0$. **The corpus's sentence is confirmed, and its scope is now exact: it is about the one-sided field, not about the algebra.**
 
-4. The chiral field needs a second structure: a chiral axis. The half depends on the point through $\vec u\in S^{2}$, so a global chiral half is a unit vector field on $E$ — a section of its unit sphere bundle — which exists iff $E$ has a nowhere-zero section, iff $e(E)=0$, with $e(E)\in H^{3}$ of the base, reducing to $w_{3}$.
+4. The chiral field needs a second structure: a chiral axis. The half depends on the point through $\vec u\in S^{2}$, so a global chiral value is a unit vector field on $E$ — a section of its unit sphere bundle — which exists iff $E$ has a nowhere-zero section, iff $e(E)=0$, with $e(E)\in H^{3}$ of the base, reducing to $w_{3}$.
 
    One axis is all it needs, and an axis is not a frame: $e(E)=0$ splits $E\cong L\oplus\varepsilon^{1}$ with $L$ rank two, and $E$ is trivial only when the integral lift of $w_{2}$ — $e(L)$ — also vanishes. Neither $e(E)$ nor $w_{2}(E)$ sees that class. The frame the gravity articles posit is stronger than the class and supplies the axis outright.
 
@@ -35,4 +35,4 @@ The algebra bundle is unobstructed, the Dirac field is obstructed by $w_{2}$ bec
 
 - The sketch of the lifting obstruction through the connecting map of $1\to\mathbb{Z}/2\to\mathrm{Spin}(1,3)\to\mathrm{SO}^{+}(1,3)\to1$; the remark on the mass term not changing the gluing; the Poincaré–Hopf remark on closed bases; the notation table and further reading.
 
-Kept: the claim; the symbol list; the sign argument and its scope; the left-regular representation and the visible sign; the $w_{2}$ theorem; the chiral half as a unit vector field, the degree of its class, and the fact that an axis is not a frame; the $\chi(\Sigma)=0$ vanishing; the two theorems that every base the series names is spin, with the table; the independence of the two classes; the $\mathbb{C}P^{2}$ example; the open questions, with the base question marked answered.
+Kept: the claim; the symbol list; the sign argument and its scope; the left-regular representation and the visible sign; the $w_{2}$ theorem; the chiral value as a unit vector field, the degree of its class, and the fact that an axis is not a frame; the $\chi(\Sigma)=0$ vanishing; the two theorems that every base the series names is spin, with the table; the independence of the two classes; the $\mathbb{C}P^{2}$ example; the open questions, with the base question marked answered.

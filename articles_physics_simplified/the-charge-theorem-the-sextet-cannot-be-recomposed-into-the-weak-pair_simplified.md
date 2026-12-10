@@ -43,7 +43,7 @@ $$
 \mathbf{3}_{+4/3}\otimes\bar{\mathbf{3}}_{-4/3}=\mathbf{1}_0\oplus\mathbf{8}_0 .
 $$
 
-The singlet is neutral identically: its $B-L$ is $+\tfrac43-\tfrac43=0$, hence $Q=\tfrac12\cdot0=0$ — not by cancellation among constituents but because the two contributions are exactly opposite. Spin it: a $\mathbf{1}$ of the strong group with a vector bound state has $J=1$ and therefore three spin states, $m_J=+1,0,-1$, with $Q=0$ for all three — three neutral states from one channel, where the weak pair needs four charged and two neutral. Do it twice, once per chirality: two chiralities give six neutral vectors and no charged one — six for six, and the six are all neutral; the count matches and the charge is inverted.
+The singlet is neutral identically: its $B-L$ is $+\tfrac43-\tfrac43=0$, hence $Q=\tfrac12\cdot0=0$ — not by cancellation among constituents but because the two contributions are exactly opposite. Spin it: a $\mathbf{1}$ of the strong group with a vector bound state has $J=1$ and therefore three spin states, $m_J=+1,0,-1$, with $Q=0$ for all three — three neutral states from one channel, where the weak pair needs four charged and two neutral. Do it twice, once per chirality: the two values give six neutral vectors and no charged one — six for six, and the six are all neutral; the count matches and the charge is inverted.
 
 And no other channel helps: a singlet needs equal numbers of $\mathbf3$ and $\bar{\mathbf3}$ in triality, hence $n-m\in3\mathbb{Z}$, hence charge $2k$ by the theorem — every channel is closed by the same argument at once, and there is no cleverer combination to find.
 
@@ -110,7 +110,7 @@ Both close the route, and the floor is the number quoted above, because the floo
 ## Five-Sentence Summary
 
 1. Every sextet member has $Q=\pm\tfrac23$, so a zero-triality state built from them has $n-m=3k$ and charge $2k$, an even integer.
-2. Hence the weakest channel, $\mathbf3\otimes\bar{\mathbf3}=\mathbf1_0\oplus\mathbf8_0$, gives six neutral vectors from two chiralities and no charged one.
+2. Hence the weakest channel, $\mathbf3\otimes\bar{\mathbf3}=\mathbf1_0\oplus\mathbf8_0$, gives six neutral vectors from the two values and no charged one.
 3. The six exact identities are a $45^\circ$ basis rotation of exact algebra, whose halves each mix a $32v^2$ state with a $0$ state, so they are not mass eigenstates.
 4. Reading them as the electroweak mixing would fix $\sin^2\theta=0.5$ against the measured $0.23122$, wrong by a factor $2.16$.
 5. The confinement scale is at least $8.169\times10^{-15}$, so a bound state above it cannot be a $2.627\times10^{-18}$ composite.

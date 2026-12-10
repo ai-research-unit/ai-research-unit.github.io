@@ -90,11 +90,11 @@ The polar word exists on the $N$-regular set, the elements whose quaternionic no
 2. Relativity is a chapter of the multiplication table: the interval is the quaternionic norm, the Lorentzian minus is $i^{2}$, the metric is the unit metric $(1,1,1,1)$, the Lorentz group is the group the norm forces, and Maxwell's four equations are one equation whose types are the four.
 3. Wave mechanics uses the same product at both orders: the Schrödinger equation is left multiplication by a Hermitian element of the informational sector with its anti-Hermitian mirror as the second writing, and the Klein–Gordon equation is the product of the gradient with its conjugate minus the mass term.
 4. The Dirac field is where the algebra pays: the derivative multiplies on the left and cannot tell the two chiral parts apart, the mass alone carries the exchange and sits on the right, and the four brackets of the polar word are Takabayasi's continuity, guidance, velocity transport and spin transport.
-5. The reach is $\mathrm{SU}(2)$, antimatter, KMS with imaginary time as a coordinate and a gravitational programme, while the ceiling is no $\mathrm{SU}(3)$, no curved spacetime and no new number; the price is a declared chirality direction and a polar word that fails on the zero-divisor cone.
+5. The reach is $\mathrm{SU}(2)$, antimatter, KMS with imaginary time as a coordinate and a gravitational programme, while the ceiling is no $\mathrm{SU}(3)$, no curved spacetime and no new number; the price is a declared value direction and a polar word that fails on the zero-divisor cone.
 
 ## One-Sentence Version
 
-The biquaternion algebra's one product writes relativity as the multiplication table, wave mechanics as left multiplication at two orders, and the Dirac field as one element whose four polar brackets are Takabayasi's four fluid equations — an economy of objects rather than of predictions, paid for by a declared chirality direction and a reading that stops on the zero-divisor cone.
+The biquaternion algebra's one product writes relativity as the multiplication table, wave mechanics as left multiplication at two orders, and the Dirac field as one element whose four polar brackets are Takabayasi's four fluid equations — an economy of objects rather than of predictions, paid for by a declared value direction and a reading that stops on the zero-divisor cone.
 
 ## What This Simplification Omits
 

@@ -85,7 +85,7 @@ The article keeps its own list of proven obstructions. These are the ones that c
 - No scale: the algebra fixes no length, mass, coupling or dimensionless ratio; every scale is an input.
 - No preferred time and no Hamiltonian; the algebra fixes no arrow of time.
 - No single norm is both multiplicative and positive: the Euclidean norm is positive but not multiplicative, the biquaternion norm multiplies but is indefinite.
-- No canonical state module; it depends on a chosen idempotent. No commutation relation in the algebra: the canonical commutator must be imported. No complex structure in the sector. Multiplication is blind to chirality.
+- No canonical state module; it depends on a chosen idempotent. No commutation relation in the algebra: the canonical commutator must be imported. No complex structure in the sector. Multiplication is blind to the value.
 - The internal group stops at $\mathrm{U}(2)$; $SU(3)$ cannot be generated, since the sector is four-real-dimensional and the modules have even complex dimension. There is no three-level system: the nilpotency index is two, so at most two orthogonal idempotents sum to $e_t$.
 - The algebra is single-qubit. Composition is by tensor powers of the state module, $S^{\otimes n}$ with joint algebra $M_{2^{n}}(\mathbb{C})$, and no $n\ge2$ returns a biquaternion algebra; composition costs the per-subsystem label.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.

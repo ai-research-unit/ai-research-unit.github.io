@@ -31,9 +31,9 @@ $$
 \mathsf D_{\imath}=\mathsf D+\varkappa\mathsf{V}_{\mathrm{vol}},\qquad \varkappa^{2}=-\eta,\qquad \det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2},
 $$
 
-and $\mathsf D_{\imath}\Xi_{\mathrm{wfn}}=0$ has the chiral form: two first-order equations in two components, each coupling one chiral half to the other through $\varkappa$.
+and $\mathsf D_{\imath}\Xi_{\mathrm{wfn}}=0$ has the chiral form: two first-order equations in two components, each coupling one chiral value to the other through $\varkappa$.
 
-The reading: the root is the propagation — a second-order wave equation says a disturbance propagates at a speed fixed by the symbol, a first-order root says the same as a transport, with the two chiralities transported independently and the shift coupling them; the two halves are $S_\pm$, so the algebra states in one place why a massless field has two decoupled halves and a massive one two coupled halves. What the reading does not say: it does not identify $\varkappa$ with a mass, and the identification of the root's parameter with a mass is an input of the corpus, recorded as imported.
+The reading: the root is the propagation — a second-order wave equation says a disturbance propagates at a speed fixed by the symbol, a first-order root says the same as a transport, with the two values transported independently and the shift coupling them; the two halves are $S_\pm$, so the algebra states in one place why a massless field has two decoupled halves and a massive one two coupled halves. What the reading does not say: it does not identify $\varkappa$ with a mass, and the identification of the root's parameter with a mass is an input of the corpus, recorded as imported.
 
 ### 3. The regular field, and Maxwell without transcription
 

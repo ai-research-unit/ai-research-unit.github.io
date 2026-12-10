@@ -27,7 +27,7 @@ $$
 b=\frac{\varkappa_L+\varkappa_R}{2}e_t+\frac{i}{2}(\varkappa_L-\varkappa_R)\vec{e}_z\in\mathbb{B}_\Psi,
 $$
 
-the independent chirality charges $\varkappa_L,\varkappa_R$ being parameters the algebra does not fix, and the bare Dirac mass invariant if and only if $\varkappa_L=\varkappa_R$. The element $b$ is Hermitian and central only in the vector-like case, and the covariant derivative is $D_{\imath}\tilde{\Xi}=\partial\tilde{\Xi}/\partial R_{\imath}+2\pi iA_{\imath}\tilde{\Xi}b$, with $[D_{\imath},D_{\jmath}]\tilde{\Xi}=2\pi iF_{\imath\jmath}\tilde{\Xi}b$.
+the independent value charges $\varkappa_L,\varkappa_R$ being parameters the algebra does not fix, and the bare Dirac mass invariant if and only if $\varkappa_L=\varkappa_R$. The element $b$ is Hermitian and central only in the vector-like case, and the covariant derivative is $D_{\imath}\tilde{\Xi}=\partial\tilde{\Xi}/\partial R_{\imath}+2\pi iA_{\imath}\tilde{\Xi}b$, with $[D_{\imath},D_{\jmath}]\tilde{\Xi}=2\pi iF_{\imath\jmath}\tilde{\Xi}b$.
 
 A state is neutral when the charge gives it zero, $\tilde{\Xi}b=0$, and the kernel is elementary: if both charges are nonzero only $\tilde{\Xi}=0$ is neutral; if $\varkappa_L=0$ and $\varkappa_R\neq0$ the neutral elements are those with vanishing right part, and symmetrically; if both vanish every element is neutral.
 
@@ -60,7 +60,7 @@ The table separates two kinds of statement easily run together: the framework do
 
 ### 5. What is not explained, and one place the near-degeneracy lives
 
-The mass is an input: the pair contains $m_n$ only as the common coefficient of the two mass terms, one per chirality, and the framework is scale-free until that number is supplied — so the fact that the neutron and proton masses agree to about $0.14\%$ is unexplained here.
+The mass is an input: the pair contains $m_n$ only as the common coefficient of the two mass terms, one per value, and the framework is scale-free until that number is supplied — so the fact that the neutron and proton masses agree to about $0.14\%$ is unexplained here.
 
 Spin-$\tfrac12$ is represented, not built: in standard physics it is the total angular momentum of three spin-$\tfrac12$ constituents in a bound singlet, and the composite nature is what makes the assignment non-trivial.
 
@@ -72,7 +72,7 @@ Three gaps are structural and cannot be closed by better notation — the strong
 ## Five-Sentence Summary
 
 1. The neutron is represented as a generic spin-$\tfrac12$ element $\tilde{\Xi}=\tilde{\Xi}_L+\tilde{\Xi}_R$ obeying the one-sided chiral pair with coefficient $2\pi\nu_{m_n}$, and the representation is generic because the algebra is simple.
-2. Neutrality is the constraint $\tilde{\Xi}b=0$ with $b=\frac{\varkappa_L+\varkappa_R}{2}e_t+\frac i2(\varkappa_L-\varkappa_R)\vec{e}_z$, and its kernel shows that a neutral element must carry a single chirality, on which the massive pair collapses.
+2. Neutrality is the constraint $\tilde{\Xi}b=0$ with $b=\frac{\varkappa_L+\varkappa_R}{2}e_t+\frac i2(\varkappa_L-\varkappa_R)\vec{e}_z$, and its kernel shows that a neutral element must carry a single value, on which the massive pair collapses.
 3. A neutral three-constituent state would need $n_L\varkappa_L+n_R\varkappa_R=0$ with $n_L+n_R=3$, but the strong group, the triplet carrier and confinement are all absent, so the composite character is outside.
 4. The tree-level moment of a neutral structureless fermion vanishes, while $\mu_n=-1.9130427\,\mu_N\neq0$ is direct evidence of compositeness that the framework cannot supply, and the same holds for the $\sim6.512\times10^{45}$ lifetime.
 5. The mass, the charge and the identification are represented rather than derived, so nothing distinguishes this neutron from the Standard Model's and no prediction is made.

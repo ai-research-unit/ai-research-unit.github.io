@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-dirac-pair-and-the-mass-term.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A single Weyl spinor is a spin-$\tfrac12$ field of one chirality and cannot carry a mass, because a mass term pairs a field with a *second* field; the Dirac spinor is that second field added — the direct sum of the two inequivalent spinor representations, of complex dimension four — and the mass is the bilinear that couples the two halves.
+**Claim.** A single Weyl spinor is a spin-$\tfrac12$ field of one value and cannot carry a mass, because a mass term pairs a field with a *second* field; the Dirac spinor is that second field added — the direct sum of the two inequivalent spinor representations, of complex dimension four — and the mass is the bilinear that couples the two halves.
 
 ## The Load-Bearing Ideas
 
@@ -19,13 +19,13 @@ $$
 \Xi_{\mathrm{sp}}=\begin{pmatrix}\xi\\ \upsilon_{\mathrm{spr}}\end{pmatrix},\qquad \xi\in(\tfrac12,0),\quad \upsilon_{\mathrm{spr}}\in(0,\tfrac12),
 $$
 
-of complex dimension $2+2=4$ — a representation, and the smallest one containing both chiralities. The Dirac spinor is also an element of the algebra itself,
+of complex dimension $2+2=4$ — a representation, and the smallest one containing both values. The Dirac spinor is also an element of the algebra itself,
 
 $$
 \mathbb{B}\cong M_2(\mathbb{C})\cong\mathbb{C}^{2}\otimes\mathbb{C}^{2*}\cong\mathbb{C}^{4},
 $$
 
-so the four complex dimensions of the algebra are the four of the Dirac spinor; in that reading $\xi$ is the column index and $\upsilon_{\mathrm{spr}}$ the row index, and the two chiralities are the two tensor factors' transformations — which is why the algebra's regular representation is Dirac and not Weyl. In the chiral basis — the one in which the grading is diagonal, the basis adapted to the pair — the matrices are built from the two off-diagonal blocks,
+so the four complex dimensions of the algebra are the four of the Dirac spinor; in that reading $\xi$ is the column index and $\upsilon_{\mathrm{spr}}$ the row index, and the two values are the two tensor factors' transformations — which is why the algebra's regular representation is Dirac and not Weyl. In the chiral basis — the one in which the grading is diagonal, the basis adapted to the pair — the matrices are built from the two off-diagonal blocks,
 
 $$
 \mathbf{g}_{0}=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad \mathbf{g}_{\imath}=\begin{pmatrix}0&\sigma_{\imath}\\-\sigma_{\imath}&0\end{pmatrix},
@@ -41,7 +41,7 @@ $$
 
 The bilinear pairs the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and never pairs a half with itself; with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$, both $\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}$ and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ come out $0.600000000$. So the mass is a *coupling* and not a self-energy, and that needs no array. The norm vanishes on each half — every element of a minimal ideal is a zero divisor — and $N(\tilde\Xi_++\tilde\Xi_-)=2B(\tilde\Xi_+,\tilde\Xi_-)$, so the norm of a general element *is* the cross-term and the restriction of the form to either half is identically zero in every basis. In the chiral display the same fact is the empty diagonal block; that is the reading.
 
-Parity exchanges the two chiralities, so a bilinear pairing them is parity-invariant while one pairing a half with itself would not be. That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, built from one field of each chirality. The converse is the reason a single Weyl spinor cannot have a Dirac mass: there is no second chirality in the field content to pair with, and the only available self-pairing is the antilinear one of the Majorana option.
+Parity exchanges the two values, so a bilinear pairing them is parity-invariant while one pairing a half with itself would not be. That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, built from one field of each chirality. The converse is the reason a single Weyl spinor cannot have a Dirac mass: there is no second chirality in the field content to pair with, and the only available self-pairing is the antilinear one of the Majorana option.
 
 The mass is the term that converts one chirality into the other: an equation for one half carries the other half on its right-hand side, with the same coefficient in both lines, and the halves decouple exactly when that coefficient vanishes — the massless case. It is not a coupling constant in the usual sense but the *coefficient that ties the halves*: a massless field's halves are independent, a massive field's are locked to each other, with the coefficient fixed by the mass and by nothing else in the algebra. It is not a deformation of either half and not a fifth component: it is a bilinear in the pair, and its value is empirical — the framework does not derive it.
 
@@ -55,7 +55,7 @@ $$
 P_{+}\Xi_{\mathrm{sp}}=\begin{pmatrix}0\\ \upsilon_{\mathrm{spr}}\end{pmatrix},\qquad P_{-}\Xi_{\mathrm{sp}}=\begin{pmatrix}\xi\\ 0\end{pmatrix},
 $$
 
-in the convention above, the projectors being the eigenspace projectors of the chirality operator and its two eigenvalues $\pm1$; the chirality is the side on which it multiplies. Chirality is a property of the representation; helicity is the projection of the spin on the momentum. For a *massless* particle they coincide, because the momentum is null and the little group's rotation is the same as the chirality's generator; for a *massive* one they do not, because a boost can overtake the spin, and the helicity flips while the chirality does not. That is why the two words must not be used interchangeably, and why "the mass couples the two chiralities" is stronger than "the mass couples the two helicities".
+in the convention above, the projectors being the eigenspace projectors of the chirality operator and its two eigenvalues $\pm1$; the chirality operator is the side on which it multiplies. Chirality is a property of the representation; helicity is the projection of the spin on the momentum. For a *massless* particle they coincide, because the momentum is null and the little group's rotation is the same as the chirality operator's generator; for a *massive* one they do not, because a boost can overtake the spin, and the helicity flips while the chirality operator does not. That is why the two words must not be used interchangeably, and why "the mass couples the two values" is stronger than "the mass couples the two helicities".
 
 As $m\to0$ the two members of the pair decouple and each half is separately a good field: the Weyl spinors are the massless limit of the pair and the pair is the massive completion. The limit is continuous in the equations and discontinuous in the particle content — a massless particle has one helicity, a massive one two. A Dirac field describes two spin states of a particle and two of its antiparticle, and the mass does not change that count; what it changes is the *identity* of the states, since a massive particle's spin can be oriented either way about its momentum while a massless one's cannot be flipped without changing its chirality. The count is the same at every mass; the labels are not.
 
@@ -83,13 +83,13 @@ This is representation theory and stops at the carrier and the coupling: the equ
 
 1. The two spinor representations $(\tfrac12,0)$ and $(0,\tfrac12)$ are inequivalent and conjugate, differing by the sign of the boost, so a single Weyl spinor cannot pair with itself linearly.
 2. The Dirac spinor is their direct sum, of complex dimension four, and is also the algebra itself, with the chiral basis making the grading diagonal.
-3. The mass term is the pairing bilinear $2m\,\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$, parity-allowed because parity exchanges the halves, and it is the coefficient at which one chirality converts into the other.
+3. The mass term is the pairing bilinear $2m\,\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$, parity-allowed because parity exchanges the halves, and it is the coefficient at which one value converts into the other.
 4. Chirality is the $\mathsf{V}_{\mathrm{vol}}$ eigenvalue and coincides with helicity only at $m=0$, where the halves decouple and each is separately a good field.
 5. The Majorana option is the antilinear self-pairing, available for a single Weyl spinor and physically realised, built on a different real structure and stated on the module rather than the algebra.
 
 ## One-Sentence Version
 
-The Dirac pair is the minimal carrier holding both inequivalent chiralities, and the mass is precisely the coefficient that locks them together and vanishes when they decouple.
+The Dirac pair is the minimal carrier holding both inequivalent chiral values, and the mass is precisely the coefficient that locks them together and vanishes when they decouple.
 
 ## What This Simplification Omits
 

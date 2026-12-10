@@ -98,7 +98,7 @@ $$
 \bigl(\Gamma_{\imath}(g_V-g_A\xi)\bigr)^2=\varepsilon_{\imath}(g_V^2-g_A^2)I_4,
 $$
 
-so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ and nothing else; with the right multiplier normalised to the Peirce pair the left multipliers are the informational-sector frame, and the two chiralities differ only by a sign — maximal parity violation is nullity, and that is a theorem.
+so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ and nothing else; with the right multiplier normalised to the Peirce pair the left multipliers are the informational-sector frame, and the two values differ only by a sign — maximal parity violation is nullity, and that is a theorem.
 
 | item | status |
 | --- | --- |

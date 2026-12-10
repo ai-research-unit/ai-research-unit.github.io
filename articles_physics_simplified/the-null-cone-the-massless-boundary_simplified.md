@@ -87,7 +87,7 @@ What is *not* claimed is that the biquaternion group is the four-dimensional con
 ## Five-Sentence Summary
 
 1. The null cone is the determinant-zero quadric — complex dimension three over $\mathbb{C}$ and a two-component light cone in the real slice, whose splitting is the sign of the time component.
-2. Its rays are spinor outer products up to a phase, giving the sky $S^{2}\cong\mathbb{CP}^{1}$ in the real case and the Klein quadric $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$ — the two chiralities — over $\mathbb{C}$.
+2. Its rays are spinor outer products up to a phase, giving the sky $S^{2}\cong\mathbb{CP}^{1}$ in the real case and the Klein quadric $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$ — the two values — over $\mathbb{C}$.
 3. The cone is the boundary of every mass shell, reached at infinite rapidity, where the little group grows from $SU(2)$ to $E(2)$.
 4. That growth, and the folding of the two Casimirs into one, is why the massless labels are helicity plus a continuous parameter and not the term-by-term limit of the massive ones, and why the two chiral halves separate at $m=0$.
 5. The Lorentz group acts on the sky by Möbius transformations, so the sky's conformal group is the projective biquaternion group — while the four-dimensional conformal group is larger and not contained in the algebra's group.

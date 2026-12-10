@@ -13,13 +13,13 @@ $$
 
 with $\tilde{\Xi}$ the Dirac field of the companion articles, $R_{\mathrm{axf},\vec e_x}$ the right multiplication by the frame vector $\vec e_x$, and $G$ the coupling of the four-fermion interaction that produces the condensate.
 
-The article's three-way ledger: what is *established and recomputed* is the algebraic carrier — the two phase symmetries of the massless equation, the chirality-odd bilinear, and its rotation; what is *transcribed* is the Nambu–Jona-Lasinio dynamics, the critical coupling and the Goldstone counting, with every number recomputed from the integral; and what is *gap* is the strong dynamics itself.
+The article's three-way ledger: what is *established and recomputed* is the algebraic carrier — the two phase symmetries of the massless equation, the bilinear odd under the chirality operator, and its rotation; what is *transcribed* is the Nambu–Jona-Lasinio dynamics, the critical coupling and the Goldstone counting, with every number recomputed from the integral; and what is *gap* is the strong dynamics itself.
 
 ## The Load-Bearing Ideas
 
-### 1. The pair, the chirality, and what the mass term is
+### 1. The pair, the chirality operator, and what the mass term is
 
-The mass is the linear, chirality-mixing pair
+The mass is the linear, value-mixing pair
 
 $$
 \tilde{\nabla}_\Phi\tilde{\Xi}_R=2\pi\nu_m\tilde{\Xi}_L,\qquad(\tilde{\nabla}_\Phi)^{\natural}\tilde{\Xi}_L=2\pi\nu_m\tilde{\Xi}_R,
@@ -31,7 +31,7 @@ The massless two-sided equation $\mathcal{D}\tilde{\Xi}=0$ therefore carries two
 
 ### 2. The bilinear is the order parameter, and it rotates into its partner
 
-The scalar bilinear $\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}$ is real, chirality-odd, carries no vector index, and vanishes on an element of a single value — so it pairs the two chiralities and never one with itself.
+The scalar bilinear $\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}$ is real, chirality-odd, carries no vector index, and vanishes on an element of a single value — so it pairs the two values and never one with itself.
 
 Under the axial transformation it is not invariant but rotates into its pseudoscalar partner,
 
@@ -91,7 +91,7 @@ The count is $N_f^2-1$ and not $N_f^2$ because the axial abelian factor is broke
 
 ### 6. What is supplied, transcribed, and missing
 
-Supplied: the linear chiral pair and with it the carrier of the condensate; the chirality operator and its two readings — commutation on the algebra, anticommutation on the two-sided equation; the chirality-odd bilinear and its rotation; the axial current identity; and the exact placement of the order parameter on $\mathbb{R}e_t$.
+Supplied: the linear chiral pair and with it the carrier of the condensate; the chirality operator and its two readings — commutation on the algebra, anticommutation on the two-sided equation; the bilinear odd under the chirality operator and its rotation; the axial current identity; and the exact placement of the order parameter on $\mathbb{R}e_t$.
 
 Transcribed: NJL, the gap equation, $G_c$, the condensate's size, the Goldstone counting and theorem. Missing: the strong connection dynamics that produces the condensate in nature, the value of $G$, the scale $\Lambda$, and therefore the numerical value of the condensate and of the constituent mass — the framework is scale-free until these are supplied, and since the compact algebra inside $\mathbb{B}$ is at most $\mathrm{U}(2)$ of real dimension four, with every complex representation of even dimension, $\mathrm{SU}(3)$ is absent and a QCD-like condensate cannot be *derived*.
 
@@ -99,7 +99,7 @@ And the second kind of mass is not involved: the condensate is a chiral pairing,
 
 ## Five-Sentence Summary
 
-1. A chiral condensate is a nonzero expectation of the chirality-odd bilinear in a massless Lagrangian, and in the framework that bilinear is exactly what the linear chiral pair multiplies, so the mass coefficient equals the condensate times $-2G$.
+1. A chiral condensate is a nonzero expectation of the bilinear odd under the chirality operator in a massless Lagrangian, and in the framework that bilinear is exactly what the linear chiral pair multiplies, so the mass coefficient equals the condensate times $-2G$.
 2. The bilinear rotates into its pseudoscalar partner by twice the axial angle, so a nonzero condensate forces the axial symmetry to break while the central vector phase survives.
 3. The NJL gap equation $m=4N_cGmI_1(m)$ gives a critical coupling $G_c=\pi^2/(N_c\Lambda^2)=7.3051\times10^{38}$ for $N_c=3$ and $\Lambda=2.1263\times10^{-20}$, with a second-order transition.
 4. The coefficient is a real mass, since the pair implies $\Box_\Phi\tilde{\Xi}_R=4\pi^2\nu_m^2\tilde{\Xi}_R$, and the effective potential's stationarity is the same gap equation.
@@ -107,7 +107,7 @@ And the second kind of mass is not involved: the condensate is a chiral pairing,
 
 ## One-Sentence Version
 
-The framework supplies the exact algebraic carrier for a chiral condensate — the chirality-odd bilinear whose expectation is the coefficient of its own mass term, rotating into its pseudoscalar partner under the axial phase — while the Nambu–Jona-Lasinio dynamics that makes it nonzero is transcribed and the strong group that would produce it is absent.
+The framework supplies the exact algebraic carrier for a chiral condensate — the bilinear odd under the chirality operator whose expectation is the coefficient of its own mass term, rotating into its pseudoscalar partner under the axial phase — while the Nambu–Jona-Lasinio dynamics that makes it nonzero is transcribed and the strong group that would produce it is absent.
 
 ## What This Simplification Omits
 

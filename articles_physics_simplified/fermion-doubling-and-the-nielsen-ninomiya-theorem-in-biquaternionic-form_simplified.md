@@ -5,7 +5,7 @@
 
 **Claim.** Putting one Dirac fermion on a lattice yields $2^{d}$ species — sixteen in four dimensions — because the naive lattice symbol $\tilde\Upsilon_\Phi(p)=a^{-1}\sum_\imath\sin(p_\imath a)e_\imath$ vanishes at the sixteen corners $ap_\imath=\pi_{A\imath}$ with entries $0$ or $\pi$, and the biquaternion framework does not evade this: the doubling is a property of the difference operator — locality, hermiticity, translation invariance and oddness about $p=0$ — not of the algebra, and the Nielsen–Ninomiya theorem forbids any lattice theory carrying a single chiral species.
 
-**Symbols:** $\tilde\Xi$ the biquaternion field; $\tilde\nabla_\Phi=\sum_\imath e_\imath\partial/\partial R_\imath$ the biquaternionic gradient, $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate, $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ the d'Alembertian; $a$ the lattice spacing; $D_\imath\tilde\Xi_n=\frac{\tilde\Xi_{n+\vec u_\imath}-\tilde\Xi_{n-\vec u_\imath}}{2a}$ the symmetric difference; $p$ the momentum; $m$ the mass; $\xi$ the chirality element, $\xi\tilde Q=-i\tilde Q\vec e_z$, with $L,R$ the two chiralities; $\pi_A$ the sixteen corner vectors; $\mathcal S(p)$ the propagator; $\operatorname{Sc}$ the scalar part.
+**Symbols:** $\tilde\Xi$ the biquaternion field; $\tilde\nabla_\Phi=\sum_\imath e_\imath\partial/\partial R_\imath$ the biquaternionic gradient, $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate, $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ the d'Alembertian; $a$ the lattice spacing; $D_\imath\tilde\Xi_n=\frac{\tilde\Xi_{n+\vec u_\imath}-\tilde\Xi_{n-\vec u_\imath}}{2a}$ the symmetric difference; $p$ the momentum; $m$ the mass; $\xi$ the chirality operator element, $\xi\tilde Q=-i\tilde Q\vec e_z$, with $L,R$ the two values; $\pi_A$ the sixteen corner vectors; $\mathcal S(p)$ the propagator; $\operatorname{Sc}$ the scalar part.
 
 ## The Load-Bearing Ideas
 
@@ -33,7 +33,7 @@ Any lattice fermion formulation must give up at least one hypothesis of the theo
 | --- | --- |
 | Wilson | adds a second-difference term; doublers get mass of order $1/a$, chiral symmetry explicitly broken |
 | Ginsparg–Wilson | keeps only a remnant $\{D,\xi\}=aD\xi D$ in place of the continuum anticommutator |
-| Domain wall | extra dimension; bulk mass breaks chirality explicitly, restored as the dimension grows |
+| Domain wall | extra dimension; bulk mass breaks the value explicitly, restored as the dimension grows |
 | Staggered (Kogut–Susskind) | sixteen tastes reduced to four, leaving only a discrete remnant of translation symmetry |
 | Twisted-mass Wilson | adds a chirally twisted mass; twist protects a remnant of chiral symmetry |
 | Symmetric mass generation | non-perturbative, gaps mirror fermions without breaking symmetries, evading the bilinear assumption |

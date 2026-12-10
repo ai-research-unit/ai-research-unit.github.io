@@ -212,8 +212,9 @@ $$
 
 which is the correct expectation $\langle \uparrow_z | S_x | \uparrow_z \rangle = 0$.
 
-TakTake instead $\tilde Q_\Psi= i\vec e_z$ (the spin observable along the $z$ axis):
+Take instead $\tilde Q_\Psi= i\vec e_z$ (the spin observable along the $z$ axis):
 
+$$
 \tilde\Pi_{\mathrm{id},+} \tilde H_\Psi = \tfrac{1}{2}(e_t + \vec e_z i)(i\vec e_z) = \tfrac{1}{2}(i\vec e_z + \vec e_z i \cdot i\vec e_z) = \tfrac{1}{2}(i\vec e_z - \vec e_z \vec e_z) = \tfrac{1}{2}(i\vec e_z + e_t).
 $$
 

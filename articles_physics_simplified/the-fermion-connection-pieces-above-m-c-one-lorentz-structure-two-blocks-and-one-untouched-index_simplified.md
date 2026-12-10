@@ -28,7 +28,7 @@ So the vertex is one shape and not four; the axial current is a member of the sa
 
 ### 3. One hundred and twenty-eight entries per block, and no second index
 
-Each block is a $4\times4$ matrix of gamma structures times a $4\times4$ matrix of generators, so entries per block $=4\times4\times4\times2=128$, counting the four gamma components, the four-by-four generator matrix and the two chiralities of the Weyl field — two blocks give a doubled structure, and the doubling is the representation's and not a second vertex. The vertex is $\bar\xi_\alpha\mathbf{g}_{\imath}t_a\xi_\alpha$, with $\alpha$ summed and nothing else left over: the quartet index is the whole carrier, the algebra is simple, and no label exists for a rotation to mix.
+Each block is a $4\times4$ matrix of gamma structures times a $4\times4$ matrix of generators, so entries per block $=4\times4\times4\times2=128$, counting the four gamma components, the four-by-four generator matrix and the two values of the Weyl field — two blocks give a doubled structure, and the doubling is the representation's and not a second vertex. The vertex is $\bar\xi_\alpha\mathbf{g}_{\imath}t_a\xi_\alpha$, with $\alpha$ summed and nothing else left over: the quartet index is the whole carrier, the algebra is simple, and no label exists for a rotation to mix.
 
 ### 4. Three consequences of the single index
 

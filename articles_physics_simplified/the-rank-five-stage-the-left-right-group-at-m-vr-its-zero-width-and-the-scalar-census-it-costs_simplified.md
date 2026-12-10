@@ -78,7 +78,7 @@ Why the six that leave cannot be the six that arrive: two independent theorems �
 | strong | $\mathrm{SU}(3)_c$ | $8$ | $2$ | the $3\times3$ corner | survives: $[iD,X]=0$ |
 | $B-L$ | $\mathrm{U}(1)_{B-L}$ | $1$ | $1$ | the ninth kernel direction | survives: it commutes with $iD$ |
 | left weak | $\mathrm{SU}(2)_L$ | $3$ | $1$ | an index on the condensate | arrives |
-| right weak | $\mathrm{SU}(2)_R$ | $3$ | $1$ | the chiral half of that index | arrives |
+| right weak | $\mathrm{SU}(2)_R$ | $3$ | $1$ | the chiral value of that index | arrives |
 | total | | $\mathbf{15}$ | $\mathbf{5}$ | | |
 
 The group is semisimple times abelian, not simple: three simple factors and one abelian, pairwise commuting, each closed under brackets, which is what makes the product a group and not a list — fifteen generators as $8+1+3+3$ with five commuting directions, and no arrangement of the same fifteen inside one simple algebra has that rank. The five Cartans: two diagonal in the $3\times3$ corner, the two independent colour hypercharges of $\mathrm{SU}(3)$; one along $B-L$, the trace of the corner and the $(4,4)$ entry combined; and one in each weak triplet, $T_{3L}$ and $T_{3R}$ — each a question an experiment can ask.
@@ -101,7 +101,7 @@ $$
 (\mathbf{4},\mathbf{2},\mathbf{1})\ \oplus\ (\bar{\mathbf{4}},\mathbf{1},\mathbf{2}),\qquad 4\cdot2+4\cdot2=16\ \text{Weyl fields},
 $$
 
-the primordial sixteen read in new labels. Above $M_{\mathrm{VR}}$ the copy index is invisible — no gauge factor acts on it, and $\mathrm{SU}(4)$ sees two quartets and two antiquartets; at the stage the same index is a weak slot, one chiral half a doublet of $\mathrm{SU}(2)_L$ and the other of $\mathrm{SU}(2)_R$ — the field content does not change at the stage, the group acting on it does, and that is the cleanest statement of what the arrival is.
+the primordial sixteen read in new labels. Above $M_{\mathrm{VR}}$ the copy index is invisible — no gauge factor acts on it, and $\mathrm{SU}(4)$ sees two quartets and two antiquartets; at the stage the same index is a weak slot, one chiral value a doublet of $\mathrm{SU}(2)_L$ and the other of $\mathrm{SU}(2)_R$ — the field content does not change at the stage, the group acting on it does, and that is the cleanest statement of what the arrival is.
 
 The charge formula at the stage is $Q=T_{3L}+\tfrac12(B-L)$, with $B-L$ a number the cells carry, computed entry by entry and not a fourth colour; the equation belongs below $M_{\mathrm{VR}}$ and not above it, because above it there is no $T_{3L}$ to add. Witten's global anomaly forbids an $\mathrm{SU}(2)$ gauge theory with an odd number of Weyl doublets, and per generation each factor sees four doublets — three colours and one lepton — so the count is even at one generation and at three; the check depends on the colour decomposition $\mathbf4\to\mathbf3+\mathbf1$, on the index being a gauge index (under the matrix reading there is no doublet index and the check does not apply), and on the right factor being gauged.
 

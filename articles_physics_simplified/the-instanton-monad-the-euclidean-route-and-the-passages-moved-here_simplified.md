@@ -41,13 +41,13 @@ The removed passages are kept here rather than lost: a realization of the confor
 
 ## What the Article Does Not Claim
 
-It does not derive the monad, the Penrose–Ward correspondence or the Euclidean unification: they are external geometry on $\mathbb{CP}^{3}$. It does not claim the algebra hosts the bundle or the monad: it hosts the fibre's quaternionic line and $\mathrm{sym}^{4}S$ only. It does not claim three generations: the construction gives one and no mechanism for three. It does not claim dynamics: the fields "can be given exactly the dynamics of the Standard Model", which is the Standard Model's own. It does not claim the corpus makes the electroweak division the source makes: the corpus writes the diagonal as the symmetry group and the axial combination as a chirality rotation. It does not claim the moved passages contain results: they record a contrast.
+It does not derive the monad, the Penrose–Ward correspondence or the Euclidean unification: they are external geometry on $\mathbb{CP}^{3}$. It does not claim the algebra hosts the bundle or the monad: it hosts the fibre's quaternionic line and $\mathrm{sym}^{4}S$ only. It does not claim three generations: the construction gives one and no mechanism for three. It does not claim dynamics: the fields "can be given exactly the dynamics of the Standard Model", which is the Standard Model's own. It does not claim the corpus makes the electroweak division the source makes: the corpus writes the diagonal as the symmetry group and the axial combination as a rotation of the value. It does not claim the moved passages contain results: they record a contrast.
 
 ## Five-Sentence Summary
 
 1. The corpus's twistor material is collected in one article because a construction on a non-spacetime arena is not a statement about the algebra.
 2. The instanton monad on $\mathbb{CP}^{3}$ reproduces the ADHM equations through $\beta\alpha=0$, with the $\mathrm{CP}^{1}$ fibre being the projectivised quaternionic line.
-3. Woit's Euclidean programme conditions $\mathrm{Spin}(4)$ into a chiral spin connection and the weak interaction, and needs projective twistor space for the extra $\mathrm{U}(1)$ and chirality.
+3. Woit's Euclidean programme conditions $\mathrm{Spin}(4)$ into a chiral spin connection and the weak interaction, and needs projective twistor space for the extra $\mathrm{U}(1)$ and the value split.
 4. The generation is $\mathrm{Hom}(l\oplus l^{\perp},S_R\oplus S_L)$, of complex dimension $4\times4=16$, whose six multiplets sum to $16$ and whose eight charges are exactly one generation's.
 5. The source articles keep the ADHM and BPST results, the moved passages keep the algebra-versus-arena contrast, and the framework hosts neither bundle nor generation count.
 

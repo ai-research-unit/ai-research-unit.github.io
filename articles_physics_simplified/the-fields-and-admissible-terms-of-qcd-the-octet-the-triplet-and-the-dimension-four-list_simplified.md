@@ -17,7 +17,7 @@
 | $W^\pm$, $Z$, photon | none | deleted, with $g$, $g_{\mathrm Y}$, $\theta_W$ |
 | Higgs doublet | none | deleted, with $v$, $m_h$ |
 
-The quark is split into Dirac fields because, with $\mathrm{SU}(2)$ projected away, both chiralities carry the same $\mathrm{SU}(3)$ representation — which is why a bare mass is allowed here and forbidden in the parent. The projection removes carriers, not colours.
+The quark is split into Dirac fields because, with $\mathrm{SU}(2)$ projected away, both values carry the same $\mathrm{SU}(3)$ representation — which is why a bare mass is allowed here and forbidden in the parent. The projection removes carriers, not colours.
 
 ### 2. The dimension-four list, and it is short
 

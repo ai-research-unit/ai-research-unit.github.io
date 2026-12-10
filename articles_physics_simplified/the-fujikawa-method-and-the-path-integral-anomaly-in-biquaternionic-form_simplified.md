@@ -33,7 +33,7 @@ The regulator is the d'Alembertian with the connection included, $\mathcal{H}=-(
 
 ### 4. The symbol is not an algebra trace, and that is a theorem
 
-For every element $h$ of the algebra, $\mathrm{tr}(\ell_h\rho_\omega)=0$ — the composite of one left and one right multiplication with the chirality on the right vanishes identically over the four complex coefficients.
+For every element $h$ of the algebra, $\mathrm{tr}(\ell_h\rho_\omega)=0$ — the composite of one left and one right multiplication with the chirality operator on the right vanishes identically over the four complex coefficients.
 
 The side decides the value: $\mathrm{tr}(\ell_\omega\ell_h)=\mathrm{tr}(\ell_{\omega h})=4\,\mathrm{Sc}(\omega h)$, which is zero only when $\omega h$ has no scalar part; at $h=\vec e_z$ the product is $\omega\vec e_z=e_t$ and the trace is $4$. Recomputed, the right-inserted trace is exactly $0$ for $h$ equal to $e_t$, $\vec e_x$, $\vec e_y$ or $\vec e_z$, and the left-inserted one is $0$ at the first three and $4$ at the fourth. All $24$ orders of the four distinct units give exactly $0$; the products of one, two and three units give exactly $0$; the four basis elements give exactly $0$.
 

@@ -93,7 +93,7 @@ The framework supplies the abelian mechanism whole and stops at exactly three it
 | the scalar's representation | the centre, a singlet of $SU(2)$ | a doublet, charged under both factors |
 | the scalar's hypercharge | one central charge, vector-like | $\tfrac12$, chiral |
 
-The singlet cannot break the group: a field in the centre commutes with every element and is annihilated by the $SU(2)$ action, and a vacuum invariant under a group does not break it. The algebra does supply a two-dimensional module, since $\mathbb{B}\cong M_2(\mathbb{C})$ acts on $\mathbb{C}^2$, so a doublet-shaped object is available; what is missing is the assignment of the two factors' actions on it. One formula matches: $M_A=\kappa v$ and $M_W=gv/2$ are the same with $\kappa=g/2$, and the one half is the isospin of the scalar and not a property of the vector. A derivation would need a scalar in the defining module, a hypercharge operator distinguishing the two chiralities, and a potential invariant under both.
+The singlet cannot break the group: a field in the centre commutes with every element and is annihilated by the $SU(2)$ action, and a vacuum invariant under a group does not break it. The algebra does supply a two-dimensional module, since $\mathbb{B}\cong M_2(\mathbb{C})$ acts on $\mathbb{C}^2$, so a doublet-shaped object is available; what is missing is the assignment of the two factors' actions on it. One formula matches: $M_A=\kappa v$ and $M_W=gv/2$ are the same with $\kappa=g/2$, and the one half is the isospin of the scalar and not a property of the vector. A derivation would need a scalar in the defining module, a hypercharge operator distinguishing the two values, and a potential invariant under both.
 
 ## Five-Sentence Summary
 

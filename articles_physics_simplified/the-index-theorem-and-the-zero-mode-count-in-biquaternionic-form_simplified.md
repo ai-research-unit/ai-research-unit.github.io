@@ -56,9 +56,9 @@ T(\text{defining})=\frac{2\cdot\tfrac34}{3}=\frac12,\qquad T(\text{adjoint})=\fr
 \mathrm{ind}\,\tilde D_{\text{defining}}=Q,\quad \mathrm{ind}\,\tilde D_{\text{adjoint}}=4Q.
 $$
 
-Both follow from the same commutation relations $[T_{a},T_{b}]=\varepsilon_{abc}T_{c}$ with $T_{a}=\tfrac12\vec e_{a}$ that define $\mathfrak{su}(2)\subset\mathbb{B}_{\Phi}$ — the group theory here is the framework's own. For a self-dual configuration of charge $Q=k>0$ (the convention in which the self-dual unit instanton has $Q=+1$) all zero modes carry one chirality: $n_{+}=k$, $n_{-}=0$ in the defining representation, and $n_{+}=4k$, $n_{-}=0$ in the adjoint. A single BPST instanton supports one fermion zero mode in the doublet and four in the triplet.
+Both follow from the same commutation relations $[T_{a},T_{b}]=\varepsilon_{abc}T_{c}$ with $T_{a}=\tfrac12\vec e_{a}$ that define $\mathfrak{su}(2)\subset\mathbb{B}_{\Phi}$ — the group theory here is the framework's own. For a self-dual configuration of charge $Q=k>0$ (the convention in which the self-dual unit instanton has $Q=+1$) all zero modes carry one value: $n_{+}=k$, $n_{-}=0$ in the defining representation, and $n_{+}=4k$, $n_{-}=0$ in the adjoint. A single BPST instanton supports one fermion zero mode in the doublet and four in the triplet.
 
-The abelian specialisation on the two-sphere is $\mathrm{ind}\,\tilde D_{n}=\frac{1}{2\pi}\int_{S^{2}}F=n$, the Chern number, which is $1$ for the Hopf bundle; because a $\mathrm{U}(1)$ curvature is a definite multiple of the area form, one kernel is empty and the index is the total number of zero modes, $\lvert n\rvert$, with the sign of $n$ naming the chirality that carries them.
+The abelian specialisation on the two-sphere is $\mathrm{ind}\,\tilde D_{n}=\frac{1}{2\pi}\int_{S^{2}}F=n$, the Chern number, which is $1$ for the Hopf bundle; because a $\mathrm{U}(1)$ curvature is a definite multiple of the area form, one kernel is empty and the index is the total number of zero modes, $\lvert n\rvert$, with the sign of $n$ naming the chirality operator that carries them.
 
 With a boundary the theorem takes the Atiyah–Patodi–Singer form
 
@@ -97,7 +97,7 @@ Take the two-sphere with a $\mathrm{U}(1)$ connection of first Chern number $n$ 
 
 ### 5. The adjoint index is the moduli dimension
 
-For a self-dual background of charge $k$ in the adjoint, $n_{+}=4k$, $n_{-}=0$, and the framed moduli space has real dimension $8k$ — for $\mathrm{SU}(2)$ a smooth hyperkähler manifold of real dimension $8k$ and complex dimension $4k$ in each complex structure. The $4k$ adjoint zero modes of one chirality are counted as complex objects and match that complex dimension, while the $8k$ real collective coordinates are the tangent space:
+For a self-dual background of charge $k$ in the adjoint, $n_{+}=4k$, $n_{-}=0$, and the framed moduli space has real dimension $8k$ — for $\mathrm{SU}(2)$ a smooth hyperkähler manifold of real dimension $8k$ and complex dimension $4k$ in each complex structure. The $4k$ adjoint zero modes of one value are counted as complex objects and match that complex dimension, while the $8k$ real collective coordinates are the tangent space:
 
 $$
 \mathrm{ind}\,\tilde D_{\text{adjoint}}=4k=\tfrac12\dim_{\mathbb{R}}\mathcal{M}_{\imath}=\dim_{\mathbb{C}}\mathcal{M}_{\imath}.

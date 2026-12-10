@@ -23,7 +23,7 @@ $$
 
 with $Ϙ$ the electric charge in units of the elementary charge and $T_3$ the eigenvalue of the third weak-isospin generator, $T_3=\pm\tfrac12$ in a doublet and $0$ in a singlet; the reference checklist writes $Y_W=2Y$, twice this number, and that factor of two is the only difference.
 
-Two features are structural, and both show in the subscripts: the $L$ on $SU(2)_L$ is a restriction, since the factor acts on left-handed fields and not right-handed ones — that is the chirality of the model; and $\mathrm{U}(1)_Y$ acts on the two chiralities with different charges, $Y_L\neq Y_R$ for a given species. Together the two asymmetries forbid a bare fermion mass: a term $m\bar\Xi_{\mathrm{wfn}}\Xi_{\mathrm{wfn}}$ couples the two chiralities and is not invariant under the product, so no fermion mass exists before symmetry breaking.
+Two features are structural, and both show in the subscripts: the $L$ on $SU(2)_L$ is a restriction, since the factor acts on left-handed fields and not right-handed ones — that is the chirality operator of the model; and $\mathrm{U}(1)_Y$ acts on the two values with different charges, $Y_L\neq Y_R$ for a given species. Together the two asymmetries forbid a bare fermion mass: a term $m\bar\Xi_{\mathrm{wfn}}\Xi_{\mathrm{wfn}}$ couples the two values and is not invariant under the product, so no fermion mass exists before symmetry breaking.
 
 ### 2. The matter content, counted in Weyl fields
 

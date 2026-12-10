@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/electromagnetism-in-media-the-local-complex-structure-at-work.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A medium does not modify the biquaternionic Maxwell equation $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$ — it supplies the unit $c=1/\sqrt{\epsilon\mu}$ of the local complex structure and the impedance $Z=\sqrt{\mu/\epsilon}$, and every medium effect (dispersion, chirality, inhomogeneity) is a change in that unit and in the constitutive map, not in the algebra.
+**Claim.** A medium does not modify the biquaternionic Maxwell equation $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$ — it supplies the unit $c=1/\sqrt{\epsilon\mu}$ of the local complex structure and the impedance $Z=\sqrt{\mu/\epsilon}$, and every medium effect (dispersion, the magnetoelectric term, inhomogeneity) is a change in that unit and in the constitutive map, not in the algebra.
 
 **Symbols:** $\tilde F=i\vec E-c\vec B=i\vec E-Z\vec H$ the field strength, with $\vec B=\mu\vec H$; $\tilde\nabla_\Phi$ the biquaternionic gradient with $\partial/\partial R_t=-i\partial/\partial r_t^{\prime}$, and $\Box_\Phi=\Delta_\Phi-\partial^2/\partial{r_t^{\prime}}^2$; $\epsilon$, $\mu$ the permittivity and permeability, $c=1/\sqrt{\epsilon\mu}$, $Z=\sqrt{\mu/\epsilon}=1/(c\epsilon)$; $\vec D=\epsilon\vec E$; $W$ the energy density, $\vec S=\vec E\times\vec H$; $\beta$ the chirality measure; $D$ the Moisil–Theodoresco operator; $\mathcal M$ the chiral operator; $\mathcal F$ the Vekua carrier field; $\xi$ the carrier function, $\vec\alpha=\operatorname{grad}\xi/\xi$, $v=\Delta_\Phi\xi/\xi$.
 
@@ -52,13 +52,13 @@ The vacuum is the case $\epsilon=\mu=1$, $c=1$, $Z=1$, and every formula must re
 
 1. The medium enters the biquaternionic operator only through $c=1/\sqrt{\epsilon\mu}$ in the temporal slot, so the single Maxwell equation keeps its form in every medium.
 2. The field splits structurally into a Hermitian electric half in $\mathbb B_\Psi$ and an anti-Hermitian magnetic half in $\mathbb B_\Phi$, and the Hermitian form carries the energy and the Poynting vector.
-3. Dispersion makes $c$ and $n$ frequency-dependent, while chirality raises the order and still yields one quaternionic equation with an exact equivalence.
+3. Dispersion makes $c$ and $n$ frequency-dependent, while the magnetoelectric term raises the order and still yields one quaternionic equation with an exact equivalence.
 4. Inhomogeneous media yield a Vekua equation — the vacuum operator plus right-multiplications by the medium gradients — which reduces in the static case to a Schrödinger problem via the Riccati condition.
 5. Interfaces make $\tilde F$ jump without any physical discontinuity, and beyond linearity the scheme survives only as rescaling or as a higher-order equation.
 
 ## One-Sentence Version
 
-A medium in this formulation supplies the local unit $c=1/\sqrt{\epsilon\mu}$ and the impedance $Z=\sqrt{\mu/\epsilon}$ of the algebra's complex structure, so the single equation and the two-sector split of the field hold in every medium, while dispersion, chirality, inhomogeneity and nonlinearity change only the constitutive map and the order of the reduction.
+A medium in this formulation supplies the local unit $c=1/\sqrt{\epsilon\mu}$ and the impedance $Z=\sqrt{\mu/\epsilon}$ of the algebra's complex structure, so the single equation and the two-sector split of the field hold in every medium, while dispersion, the magnetoelectric coupling, inhomogeneity and nonlinearity change only the constitutive map and the order of the reduction.
 
 ## What This Simplification Omits
 

@@ -103,7 +103,7 @@ The family of carriers is the Bloch sphere: one axis gives one idempotent and on
 1. The spin-half carrier is the complex line of the idempotent $\tfrac12(e_t+i\vec u)$, of real dimension two, on which left multiplication acts by the phase $e^{-i\theta/2}$ with weights $\pm\tfrac12$, spin $\tfrac12$ and a full turn acting as $-\mathrm{id}$.
 2. The plane is invariant only under rotations about its own axis — a transverse axis sends the idempotent to $\tfrac12(\vec u_2-i\vec u_3)$ at distance $\sqrt2/2$ — so the forced repair is the minimal left ideal of real dimension four, totally isotropic and maximal.
 3. The norm vanishes on the plane and on each ideal, and on the state slice it equals $\tfrac14(1-\lvert\vec s_\Psi\rvert^{2})$, so the nullity of the carrier is the purity of its elements while the spectrum $\{0,\digamma_{\mathrm{scl}}\}$ still separates points.
-4. The second closure splits the algebra into two null ideals, on which the norm becomes the nondegenerate pairing $2B(X_+,X_-)$, so a single chirality has no invariant length and the mass is exactly the pairing of the two.
+4. The second closure splits the algebra into two null ideals, on which the norm becomes the nondegenerate pairing $2B(X_+,X_-)$, so a single value has no invariant length and the mass is exactly the pairing of the two.
 5. The plane lies in $\Sigma_{01}$ and is the only carrier there, the exceptional square-zero plane $\mathbb{C}(\vec u_2-i\vec u_3)$ is one closure away, and the family of carriers over all axes is the Bloch sphere.
 
 ## One-Sentence Version

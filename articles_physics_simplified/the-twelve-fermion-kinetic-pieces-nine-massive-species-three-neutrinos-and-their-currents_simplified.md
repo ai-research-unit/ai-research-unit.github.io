@@ -21,7 +21,7 @@ A list that gives a field a coupling to a current and no free term is not a Lagr
 
 ### 1. One line, twelve rows
 
-| Species | Colour | Chirality | Piece |
+| Species | Colour | Value | Piece |
 |---|---|---|---|
 | $u,t$ | $\mathbf3$ | $L$, $R$ | $i\bar q\mathbf{g}_\mu\partial_\mu q$, summed over colour and flavour |
 | $d,s,b$ | $\mathbf3$ | $L$, $R$ | the same, with the down-type flavour sum |
@@ -40,7 +40,7 @@ $$
 i\bar{\tilde\Xi}_f\mathbf{g}_\mu\partial_\mu\tilde\Xi_f\qquad\text{and}\qquad i\bar\nu_L\mathbf{g}_\mu\partial_\mu\nu_L=\tfrac12\,i\,\bar\nu\mathbf{g}_\mu(1-\mathsf{V}_{\mathrm{vol}})\partial_\mu\nu,
 $$
 
-with $\mathbf{g}_\mu$ the Dirac matrices, $\mathsf{V}_{\mathrm{vol}}$ the chirality matrix and the products summed with the metric weight $\varepsilon=(1,-1,-1,-1)$.
+with $\mathbf{g}_\mu$ the Dirac matrices, $\mathsf{V}_{\mathrm{vol}}$ the chirality operator matrix and the products summed with the metric weight $\varepsilon=(1,-1,-1,-1)$.
 
 A Dirac field has two chiral components and a mass term couples them; a neutrino in this content has one, because there is no right-handed neutrino to couple to — the kinetic term survives the loss of the second component, the mass term does not. The difference is not a defect: the kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group, since $\nu_L$ has $Q=0$ and no colour, and it is the *mass* term that the content forbids.
 
@@ -82,4 +82,4 @@ Twelve fermion kinetic pieces, one per species with a single canonical coefficie
 
 - The summary, notation table, further reading, the checks section, and the cross-references to the Dirac-equation, census, nine-masses and anomaly articles.
 
-Kept: the claim with both boxed displays; the twelve-not-nine reason; the standing; the full four-row species table; the single-coefficient argument and its anticommutator origin; the colour-sum convention with the flavour reading; both Dirac and Weyl pieces with the projector identity; the chirality-content argument; the not-a-defect argument with $Q=0$ and colour; the idempotence and the $\tfrac12$-versus-$\tfrac14$ remark; both current definitions; the $j_V-j_A$ reading and the $9\times2+3\times1=21$ count; the interaction-coupling list; the axial divergence with $2im_f$ and the anomaly link; and all three arguments of the "why not nine" section.
+Kept: the claim with both boxed displays; the twelve-not-nine reason; the standing; the full four-row species table; the single-coefficient argument and its anticommutator origin; the colour-sum convention with the flavour reading; both Dirac and Weyl pieces with the projector identity; the argument that the content decides the value; the not-a-defect argument with $Q=0$ and colour; the idempotence and the $\tfrac12$-versus-$\tfrac14$ remark; both current definitions; the $j_V-j_A$ reading and the $9\times2+3\times1=21$ count; the interaction-coupling list; the axial divergence with $2im_f$ and the anomaly link; and all three arguments of the "why not nine" section.

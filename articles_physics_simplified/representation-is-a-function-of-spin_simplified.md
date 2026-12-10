@@ -5,7 +5,7 @@
 
 **Claim.** In this framework the symmetry group *is* the spin group, and therefore the representation a field carries is fixed by its spin: the two cannot be chosen independently, and no amount of further construction will separate them.
 
-Why it matters: the Standard Model needs the two independent — it assigns a spin-zero field to a doublet, a spin-half field to a doublet on one chirality only, and a spin-one field to the adjoint — and in a framework where representation is a function of spin, each of those assignments is either forced or forbidden, with nothing in between.
+Why it matters: the Standard Model needs the two independent — it assigns a spin-zero field to a doublet, a spin-half field to a doublet on one value only, and a spin-one field to the adjoint — and in a framework where representation is a function of spin, each of those assignments is either forced or forbidden, with nothing in between.
 
 What the article is not: it is not an argument that the framework is wrong, but a statement of what a framework with this group can and cannot carry, and the record of the one row where the model's need and the algebra's supply coincide.
 
@@ -36,7 +36,7 @@ Two carriers, one angle: for a unit rotor $\tilde u=\cos\tfrac{\omicron_{\mathrm
 | Spin | Carrier in the algebra | Representation of $\mathrm{Spin}(3)$ | What the model needs |
 |---|---|---|---|
 | $0$ | the line $\mathbb{R}e_t$ | trivial | a doublet |
-| $\tfrac12$ | the minimal left ideal $S_+\cong\mathbb{C}^2$ | spinor, both letters alike | a doublet on one chirality only |
+| $\tfrac12$ | the minimal left ideal $S_+\cong\mathbb{C}^2$ | spinor, both letters alike | a doublet on one value only |
 | $1$ | the vector part $\mathfrak{k}$ | adjoint | adjoint |
 
 The third column is not an extra assumption: it is read from the carrier, and the carrier is read from the spin — a reader who wants a different representation for a given spin is asking for a different algebra. The vector row is the adjoint, which is what a Yang–Mills field needs, and that is why the free kinematics and self-couplings of $W$, $Z$ and $W_R$ come out right and why the non-abelian construction can be written without an extra hypothesis.
@@ -47,7 +47,7 @@ The carrier is the line $\mathbb{R}e_t$, and the line is the centre; every eleme
 
 ### 5. The fermion row: why there is no chiral action
 
-The carrier is the ideal $S_+$, and it is one module, not two: the two chiral halves are the values of one operator — $L$ and $R$ are the two values of right multiplication by $\vec e_z$, not two separate spaces. The connection action is left multiplication, which does not read the letter: $(aQ)\vec e_z=a(Q\vec e_z)$ keeps the letter of its argument and applies the same element to both values, so a non-abelian local transformation acts on $L$ and $R$ with the same matrix — the definition of a vector-like coupling.
+The carrier is a plane whose first closure is the ideal $S_+$, and it is one module, not two: the two chiral halves are the values of one operator — $L$ and $R$ are the two values of right multiplication by $\vec e_z$, not two separate spaces. The connection action is left multiplication, which does not read the letter: $(aQ)\vec e_z=a(Q\vec e_z)$ keeps the letter of its argument and applies the same element to both values, so a non-abelian local transformation acts on $L$ and $R$ with the same matrix — the definition of a vector-like coupling.
 
 A chiral connection theory needs two different actions on the two values: the group acting on $L$ and differently, or not at all, on $R$. Left multiplication cannot do this, being one operator on one side on a module containing both letters; that is the whole obstruction, and it is a statement about the carrier and not about the completeness of the work. The abelian case is the exception, and it is the one the corpus has: a right multiplication *can* return two different factors on the two values, which is why the framework carries a chiral $\mathrm{U}(1)$ — the charge element $b$ with $ϙ_L\neqϙ_R$ — and cannot carry a chiral $\mathrm{SU}(2)$.
 

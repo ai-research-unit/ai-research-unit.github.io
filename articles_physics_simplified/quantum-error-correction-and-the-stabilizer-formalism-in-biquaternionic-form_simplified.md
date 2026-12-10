@@ -56,3 +56,5 @@ A stabilizer code is an idempotent of the tensor algebra built from a commutativ
 - The open questions; the full proof of sufficiency of Knill–Laflamme; the notation table and further reading.
 
 Kept: the claim; the symbol list; Paulis and stabilizers with the trace count; the Knill–Laflamme statement and both directions sketched; the three-qubit code with its verification, its phase-flip failure and the syndrome table; the five-qubit code with all verification counts; the group-algebra reading; all four disclaimers.
+
+*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

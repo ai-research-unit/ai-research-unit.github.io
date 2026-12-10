@@ -91,7 +91,7 @@ The closest structures — the zero-divisor cone and the null four-vectors of $\
 
 ### 4. The chiral-fermion issue and the quark couplings
 
-The connection-chirality obstruction is not itself a strong-group obstruction: the strong group is vector-like — $L$ and $R$ carry the *same* representation — so a strong-group transformation acts identically on $\tilde\Xi_L$ and $\tilde\Xi_R$, and the centre being scalar and vector-like is if anything what the strong group needs.
+The connection's blindness to the value is not itself a strong-group obstruction: the strong group is vector-like — $L$ and $R$ carry the *same* representation — so a strong-group transformation acts identically on $\tilde\Xi_L$ and $\tilde\Xi_R$, and the centre being scalar and vector-like is if anything what the strong group needs.
 
 What does bear on QCD is the missing representation of the strong group of the quark: the chiral covariant derivative was constructed for an *abelian* phase, and the non-abelian article explicitly leaves the matter representation open, stating that for a non-abelian connection the left and right actions differ, that the representation must be specified, and that the non-abelian charge operator is not constructed.
 

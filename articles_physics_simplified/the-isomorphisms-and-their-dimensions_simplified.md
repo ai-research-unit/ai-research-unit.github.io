@@ -77,7 +77,7 @@ A physical prediction is a number computed from a frame transformation and a phy
 2. The associative isomorphism to $M_2(\mathbb{C})$ is forced up to the sign of $i$, carries the star as the conjugate transpose, and makes the determinant equal to the norm, verified to better than $10^{-14}$, though that norm is a complex form and not the Minkowski interval.
 3. The traceless part, being the pure biquaternions, is closed under the commutator with the bracket table of $\mathfrak{so}(1,3)$, identified by its dimension and by a Killing form of inertia $(3,3)$ and determinant $-4096$, which rules out the sign error that would give $\mathfrak{so}(4)$.
 4. The whole algebra under the commutator is $\mathfrak{gl}(2,\mathbb{C})$, larger by an abelian centre of real dimension two — the scale and the phase — and degenerate in its Killing form, hence not a Lorentz algebra.
-5. Complexifying the Lorentz algebra doubles it into two copies of the complex traceless algebra of complex dimension three, which is where the $(m,n)$ classification and the two chiralities come from, while the Pauli convention affects no physical prediction except through the fixed sign of $i$.
+5. Complexifying the Lorentz algebra doubles it into two copies of the complex traceless algebra of complex dimension three, which is where the $(m,n)$ classification and the two values come from, while the Pauli convention affects no physical prediction except through the fixed sign of $i$.
 
 ## One-Sentence Version
 

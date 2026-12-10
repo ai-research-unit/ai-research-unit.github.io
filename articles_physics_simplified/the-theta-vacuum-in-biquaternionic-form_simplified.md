@@ -59,13 +59,13 @@ $$
 \mathcal{D}(\digamma_{\mathrm{mss}})=\begin{pmatrix}\digamma_{\mathrm{mss}}&m\\ m&-\digamma_{\mathrm{mss}}\end{pmatrix},\qquad \det\mathcal{D}(\digamma_{\mathrm{mss}})=-\digamma_{\mathrm{mss}}^2-m^2,
 $$
 
-which has the block structure of a mass term coupling two chiralities; its determinant is negative real for large real $\digamma_{\mathrm{mss}}$ — phase $\pi$, not $0$ — and the phase is stable as $\digamma_{\mathrm{mss}}\to\infty$. By contrast the central family
+which has the block structure of a mass term coupling the two values; its determinant is negative real for large real $\digamma_{\mathrm{mss}}$ — phase $\pi$, not $0$ — and the phase is stable as $\digamma_{\mathrm{mss}}\to\infty$. By contrast the central family
 
 $$
 \mathcal{C}(\digamma_{\mathrm{mss}})=\begin{pmatrix}\digamma_{\mathrm{mss}}&0\\ 0&\digamma_{\mathrm{mss}}\end{pmatrix},\qquad \det\mathcal{C}(\digamma_{\mathrm{mss}})=\digamma_{\mathrm{mss}}^2,
 $$
 
-has a strictly positive determinant and no phase. So a determinant phase requires the operator to mix the two chiralities — exactly the non-centrality of the mass term — and a *varying* phase requires the crossing: with $\mathcal{D}(\mu)=\begin{smallmatrix}\digamma_{\mathrm{mss}}&i\mu\\ i\mu&-\digamma_{\mathrm{mss}}\end{smallmatrix}$ at $\digamma_{\mathrm{mss}}=1$, the determinant vanishes at $\mu=1$ and its phase jumps from $\pi$ to $0$ across it.
+has a strictly positive determinant and no phase. So a determinant phase requires the operator to mix the two values — exactly the non-centrality of the mass term — and a *varying* phase requires the crossing: with $\mathcal{D}(\mu)=\begin{smallmatrix}\digamma_{\mathrm{mss}}&i\mu\\ i\mu&-\digamma_{\mathrm{mss}}\end{smallmatrix}$ at $\digamma_{\mathrm{mss}}=1$, the determinant vanishes at $\mu=1$ and its phase jumps from $\pi$ to $0$ across it.
 
 What the phase is not: not the $i\epsilon$ prescription (which fixes a contour, not a topology), not the sign ambiguity of a fermion determinant (a boundary condition on the family, not a winding), and not the central phase of idea 2 (which weights sectors and is an input to the state) — the central phase lies in the centre, the determinant phase in the argument of a complex number computed from a non-central operator, and the $i\epsilon$ in the propagator.
 

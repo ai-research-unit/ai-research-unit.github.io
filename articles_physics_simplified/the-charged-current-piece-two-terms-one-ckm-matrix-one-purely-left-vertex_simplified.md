@@ -19,7 +19,7 @@ Two and not one because a single piece would need one coefficient for both curre
 
 ### 1. The coupling and the $V-A$ structure
 
-The coupling comes from two places: the $W$ field is the combination $W_\pm=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$ — so in the projector form the coefficient per chirality is $g/(2\sqrt2)$, and since $\bar u_L\mathbf{g}_\mu d_L=\tfrac12\bar u\mathbf{g}_\mu(1-\mathsf{V}_{\mathrm{vol}})d$, the left-handed form carries $g/\sqrt2$.
+The coupling comes from two places: the $W$ field is the combination $W_\pm=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$ — so in the projector form the coefficient per value is $g/(2\sqrt2)$, and since $\bar u_L\mathbf{g}_\mu d_L=\tfrac12\bar u\mathbf{g}_\mu(1-\mathsf{V}_{\mathrm{vol}})d$, the left-handed form carries $g/\sqrt2$.
 
 Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar{\tilde\Xi}_L\mathbf{g}_\mu\tilde\Xi_L$ and its conjugate $\bar{\tilde\Xi}_R\mathbf{g}_\mu\tilde\Xi_R$ — a vector current would be the sum of the two, and the weak current is one of them.
 
@@ -47,7 +47,7 @@ The split is by colour and not by generation, because colour is a property of th
 ## Five-Sentence Summary
 
 1. The charged current is two rows, a quark term and a lepton term, sharing the coupling $g/\sqrt2$ and a purely left-handed $V-A$ structure.
-2. The coefficient follows from the $W$ normalisation and the chiral projector, $g/(2\sqrt2)$ per chirality becoming $g/\sqrt2$ on left-handed fields.
+2. The coefficient follows from the $W$ normalisation and the chiral projector, $g/(2\sqrt2)$ per value becoming $g/\sqrt2$ on left-handed fields.
 3. Only the quark row carries $V_{\mathrm{CKM}}$, because the two quark rotations do not cancel while the neutrino's rotation is unphysical in a content with no right-handed neutrino.
 4. The difference costs four parameters in the quark row and none in the lepton row, and a PMNS matrix would appear only if the neutrinos had Dirac masses.
 5. These are two of the five interaction rows the fermion kinetic term produces, split by colour rather than generation, which is why the quark row carries nine numbers inside one row.

@@ -87,7 +87,7 @@ What the framework says: it supplies the theta term's density, its parity-odd ch
 
 ### 4. The chiral rotation and the invariance of the physical parameter
 
-The common axial rotation of the quark fields multiplies the two chirality parts by opposite central phases,
+The common axial rotation of the quark fields multiplies the two value parts by opposite central phases,
 
 $$
 \tilde\Xi_L\longmapsto\exp(-i\theta_{\mathrm{axr}})\tilde\Xi_L,\qquad \tilde\Xi_R\longmapsto\exp(+i\theta_{\mathrm{axr}})\tilde\Xi_R,
@@ -131,6 +131,6 @@ The theta term is the integral of the framework's own parity-odd invariant $I_2$
 
 ## What This Simplification Omits
 
-- The summary, the notation table, further reading and the companion-article list; the introductory conventions on the biquaternionic gradient, the chiral pair with $2\pi\nu_m$ and $\nu_m=m$, and the chirality labelling; and the cross-reference to the electric–magnetic duality article's modular-action discussion.
+- The summary, the notation table, further reading and the companion-article list; the introductory conventions on the biquaternionic gradient, the chiral pair with $2\pi\nu_m$ and $\nu_m=m$, and the chirality operator labelling; and the cross-reference to the electric–magnetic duality article's modular-action discussion.
 
 Kept: the claim with $I_2$; $\bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q$ and $|\bar\theta|\lesssim10^{-10}$; both $S_\theta$ displays and $S_\theta=\theta_{\mathrm{vac}}\varrho$ with $32\pi^2\varrho$; the normalisation $\operatorname{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; the Chern–Simons current display with $f_{abc}$; the two total-derivative consequences; the abelian density displays with $4iI_2$ and $4I_2$; the abelian theta term display; the norm reading with $I_1$, $I_2$ and $-\tfrac12\operatorname{Im}\langle\tilde F\rangle_{\natural}$; the parity and time-reversal transformations and the $0$, $\pi$ exceptions; the partition function and periodicity displays; both interpretations including the $T$ generator; the energy density with $K$; the CP-conserving points; the strong CP statement with unit coefficient and the neutron dipole bound; Peccei–Quinn and the axion; the supply/does-not-supply split; the axial rotation display; the mass and determinant shifts with $N_f$; the anomaly shift of $\theta_{\mathrm{vac}}$; the invariant sum display; and the central-phase contrast.

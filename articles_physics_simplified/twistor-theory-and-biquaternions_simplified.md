@@ -25,7 +25,7 @@ It is tempting to identify the two four-dimensional complex spaces and say twist
 
 ### 3. Why two spaces: parity and incidence
 
-The pair $S\oplus\bar S$ is usually read as two chiralities, which is correct but incomplete, because two different reasons produce it. The first is parity: $S=(\frac12,0)$ and $\bar S=(0,\frac12)$ are the two inequivalent conjugate representations, and parity and complex conjugation exchange them. The second is incidence: in the twistor programme the two components are of opposite chirality but are not two independent chiral fields — the second is the dual of the first, so $T\cong S\oplus S^{*}$, the same splitting because $S^{*}\cong\bar S$. The incidence relation $\omega_A=i\sum_{\bar A}x_{A\bar A}\pi_{\bar A}$ then has a mechanical reading: the co-spinor $\pi$ fixes the null four-momentum of the ray, $p_{A\bar A}=\bar\pi_A\pi_{\bar A}$. The Hermitian form is the pairing of the two spaces, crosswise — the $\omega$ of one twistor with the $\pi$ of the other and vice versa — with matrix $\begin{pmatrix}0&I_2\\ I_2&0\end{pmatrix}$ and eigenvalues $+1,+1,-1,-1$, complex inertia $(2,2)$, and inertia $(4,4)$ on the underlying real space. The two reasons coincide because in four dimensions with the $\varepsilon$ form $S^{*}\cong\bar S$: the dual of a left-handed spinor is right-handed.
+The pair $S\oplus\bar S$ is usually read as the two values, which is correct but incomplete, because two different reasons produce it. The first is parity: $S=(\frac12,0)$ and $\bar S=(0,\frac12)$ are the two inequivalent conjugate representations, and parity and complex conjugation exchange them. The second is incidence: in the twistor programme the two components are of opposite chirality but are not two independent chiral fields — the second is the dual of the first, so $T\cong S\oplus S^{*}$, the same splitting because $S^{*}\cong\bar S$. The incidence relation $\omega_A=i\sum_{\bar A}x_{A\bar A}\pi_{\bar A}$ then has a mechanical reading: the co-spinor $\pi$ fixes the null four-momentum of the ray, $p_{A\bar A}=\bar\pi_A\pi_{\bar A}$. The Hermitian form is the pairing of the two spaces, crosswise — the $\omega$ of one twistor with the $\pi$ of the other and vice versa — with matrix $\begin{pmatrix}0&I_2\\ I_2&0\end{pmatrix}$ and eigenvalues $+1,+1,-1,-1$, complex inertia $(2,2)$, and inertia $(4,4)$ on the underlying real space. The two reasons coincide because in four dimensions with the $\varepsilon$ form $S^{*}\cong\bar S$: the dual of a left-handed spinor is right-handed.
 
 ### 4. No product on twistor space
 
@@ -41,7 +41,7 @@ The differences are not algebraic errors on either side but differences in purpo
 
 ## What the Article Does Not Claim
 
-It does not claim twistor space is the biquaternion algebra: they are different modules on the same $\mathbb C^{4}$. It does not claim twistor space has a product: it has none, by design. It does not claim the two null cones are the same quadric: one is symmetric, one Hermitian. It does not claim the reduction is a defect for the reduced case: the full algebra does not mix chiralities either. It does not claim the programmes are equivalent: the groups, the complexification and the equations differ. It does not claim the framework reproduces the nonlinear graviton or the Ward correspondence.
+It does not claim twistor space is the biquaternion algebra: they are different modules on the same $\mathbb C^{4}$. It does not claim twistor space has a product: it has none, by design. It does not claim the two null cones are the same quadric: one is symmetric, one Hermitian. It does not claim the reduction is a defect for the reduced case: the full algebra does not mix chiral values either. It does not claim the programmes are equivalent: the groups, the complexification and the equations differ. It does not claim the framework reproduces the nonlinear graviton or the Ward correspondence.
 
 ## Five-Sentence Summary
 
@@ -49,7 +49,7 @@ It does not claim twistor space is the biquaternion algebra: they are different 
 2. The two spaces are different module structures on the same $\mathbb C^{4}$ — left multiplication, conjugation, and the fundamental $SU(2,2)$ action — so they are not the same object.
 3. The pair's two factors arise from parity and from incidence, with $T\cong S\oplus S^{*}$ and the crosswise Hermitian form of inertia $(2,2)$ complex and $(4,4)$ real.
 4. Twistor space carries no product; four other operations, including the exterior square checked on a hundred random pairs, do the work instead.
-5. The reduced biquaternions act by independent rescalings with additivity to $2\times10^{-15}$ but cannot mix chiralities, the null cone is the one real agreement, and group, complexification and field equations diverge.
+5. The reduced biquaternions act by independent rescalings with additivity to $2\times10^{-15}$ but cannot mix chiral values, the null cone is the one real agreement, and group, complexification and field equations diverge.
 
 ## One-Sentence Version
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/idempotents-ideals-and-observables.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Two equations govern the section — $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ (an idempotent, a question already answered) and $\tilde\Pi_{\mathrm{nil}}^{2}=0$ (a nilpotent, a mode with no rest frame) — and everything else follows: every idempotent is one root of $+1$ halved, an idempotent generates a minimal left ideal that is one chirality, the algebra is the direct sum of the two ideals, and the Hermitian idempotents alone are the pure states, which sit exactly on the $N$-cone where the norm vanishes.
+**Claim.** Two equations govern the section — $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ (an idempotent, a question already answered) and $\tilde\Pi_{\mathrm{nil}}^{2}=0$ (a nilpotent, a mode with no rest frame) — and everything else follows: every idempotent is one root of $+1$ halved, an idempotent generates a minimal left ideal that is one value, the algebra is the direct sum of the two ideals, and the Hermitian idempotents alone are the pure states, which sit exactly on the $N$-cone where the norm vanishes.
 
 ## The Load-Bearing Ideas
 
@@ -132,7 +132,7 @@ The nilpotent cone is not the light cone. A material element $\tilde R_\Phi=ir'_
 ## Five-Sentence Summary
 
 1. An idempotent is a root of $+1$ halved and the halving map is a bijection, with three families — the trivial pair, the Hermitian ones over $S^{2}$, and a four-real-parameter non-Hermitian family — while a nilpotent is pure and isotropic of index two and forms a real four-dimensional cone.
-2. An idempotent generates a minimal left ideal of complex dimension two, the algebra is the direct sum of the two ideals at an axis, and being simple it has no two-sided carrier, so every carrier is a minimal left ideal and the axis is a parameter.
+2. An idempotent generates a minimal left ideal of complex dimension two, the algebra is the direct sum of the two ideals at an axis, and being simple it has no two-sided carrier, so every carrier is a plane whose first closure is a minimal left ideal, and the axis is a parameter.
 3. The Peirce corners are four complex lines obeying $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$ with a parity grading, and the Peirce functional $Q_t-iQ_z$ is linear but not multiplicative because the algebra is simple.
 4. The Hermitian idempotents are the pure states, sitting exactly on the $N$-cone, and the Hermitian roots of $+1$ are the two-outcome observables — though not every observable is a root.
 5. Every element factorises as $\tilde U(re_t+s\tilde Z)\tilde V^{*}$ with $r\ge s\ge0$ its singular values, independent of the root, and the nilpotent cone is not the light cone: the only nilpotent of the material sector is zero.

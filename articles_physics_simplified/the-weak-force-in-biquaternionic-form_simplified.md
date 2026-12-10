@@ -77,7 +77,7 @@ $$
 
 $E_{\mathrm{beam}}$ is the **laboratory** energy, $\theta$ the centre-of-mass angle; the $Q^2=2m_eE_{\mathrm{beam}}y$ factor is where both enter. Since $A_{\mathrm{PV}}\propto Q_{W,e}$, the asymmetry vanishes at $\sin^2\theta_{\mathrm W}=\tfrac14$ where the vertex is purely axial — **not** where the vertex is null. Two different zeros.
 
-Of order $10^{-7}$: SLAC E158 measured $-131\pm14\pm10$ ppb; MOLLER at Jefferson Laboratory, $E_{\mathrm{beam}}=3.5944\times10^{-19}$, targets $-4\times10^{-8}$. The framework supplies the criterion (the interference is chirality-odd) and imports $G_{\mathrm F}$, $M_Z$ and $\sin^2\theta_{\mathrm W}$: the asymmetry tests the imported mixing angle, not the algebra.
+Of order $10^{-7}$: SLAC E158 measured $-131\pm14\pm10$ ppb; MOLLER at Jefferson Laboratory, $E_{\mathrm{beam}}=3.5944\times10^{-19}$, targets $-4\times10^{-8}$. The framework supplies the criterion (the interference is odd under the chirality operator) and imports $G_{\mathrm F}$, $M_Z$ and $\sin^2\theta_{\mathrm W}$: the asymmetry tests the imported mixing angle, not the algebra.
 
 ### 7. What is supplied and what is imported
 
@@ -101,10 +101,10 @@ The rows from the coupling downward decide the verdict: the framework's account 
 ## Five-Sentence Summary
 
 1. The vector and axial vertices are each a basis operator, and their difference is one basis operator whose right multiplier is the sum $g_Vi\vec e_x-g_A\vec e_y$.
-2. Its square is $\varepsilon_\imath(g_V^2-g_A^2)I_4$, checked to $2.3\times10^{-16}$, so it is nilpotent exactly at $|g_A|=|g_V|$ and invertible otherwise, while adjacent vertices annihilate for all sixteen index pairs because each carries a chirality flip.
-3. The two rates — $\tau=1.6186\times10^{37}$ against $1.6257\times10^{37}$, and the pion ratio $1.2833\times10^{-4}$ against $1.2300\times10^{-4}$ — test the normalisation and the single chirality flip of that structure.
+2. Its square is $\varepsilon_\imath(g_V^2-g_A^2)I_4$, checked to $2.3\times10^{-16}$, so it is nilpotent exactly at $|g_A|=|g_V|$ and invertible otherwise, while adjacent vertices annihilate for all sixteen index pairs because each carries a value flip.
+3. The two rates — $\tau=1.6186\times10^{37}$ against $1.6257\times10^{37}$, and the pion ratio $1.2833\times10^{-4}$ against $1.2300\times10^{-4}$ — test the normalisation and the single value flip of that structure.
 4. The neutral current is not null, because its weights make the ratio $1/|1-4\sin^2\theta_W|$ and the electron's weak charge is near a thirteenth, so the asymmetry is small but nonzero.
-5. Parity reverses the axial weight rather than annihilating the vertex, the mass bilinear is chirality-odd, and what the framework lacks is the scale, the choice that only $L$ couples, and a non-central action.
+5. Parity reverses the axial weight rather than annihilating the vertex, the mass bilinear is odd under the chirality operator, and what the framework lacks is the scale, the choice that only $L$ couples, and a non-central action.
 
 ## One-Sentence Version
 

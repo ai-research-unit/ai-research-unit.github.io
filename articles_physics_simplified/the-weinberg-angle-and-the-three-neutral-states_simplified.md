@@ -57,7 +57,7 @@ $$
 \mathcal{L}_Z=\frac{g}{\cos\theta_W}Z_{\imath}\bigl(J_{3,\imath}-\sin^2\theta_WJ_{Q,\imath}\bigr)=\frac{e}{\sin\theta_W\cos\theta_W}Z_{\imath}\bigl(J_{3,\imath}-\sin^2\theta_WJ_{Q,\imath}\bigr),
 $$
 
-and because $T_3$ acts only on left-handed fields while $Q$ acts on both, the bracket separates by chirality:
+and because $T_3$ acts only on left-handed fields while $Q$ acts on both, the bracket separates by value:
 
 $$
 J_{3,\imath}-\sin^2\theta_WJ_{Q,\imath}=\sum_f\bar f\mathbf{g}_{\imath}\Bigl[\bigl(T_{3f}-Q_f\sin^2\theta_W\bigr)P_L-Q_f\sin^2\theta_WP_R\Bigr]f,
@@ -67,7 +67,7 @@ $$
 g_{Lf}=T_{3f}-Q_f\sin^2\theta_W,\quad g_{Rf}=-Q_f\sin^2\theta_W,\quad g_{Vf}=T_{3f}-2Q_f\sin^2\theta_W,\quad g_{Af}=T_{3f}.
 $$
 
-The axial coupling is the isospin exactly, because $\sin^2\theta_W$ multiplies $Q$ in both chiralities and cancels in the difference — the reason the $Z$ pole measures isospin so cleanly and the reason the neutrino's coupling is angle-free. At $\sin^2\theta_W=0.23122$:
+The axial coupling is the isospin exactly, because $\sin^2\theta_W$ multiplies $Q$ in both values and cancels in the difference — the reason the $Z$ pole measures isospin so cleanly and the reason the neutrino's coupling is angle-free. At $\sin^2\theta_W=0.23122$:
 
 | Fermion | $T_3$ | $Q$ | $g_L$ | $g_R$ | $g_V$ | $g_A$ | $A_f$ |
 |---|---|---|---|---|---|---|---|

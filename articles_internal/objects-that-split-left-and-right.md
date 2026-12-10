@@ -203,7 +203,7 @@ with the trace constraint and the divergence constraint on top. The chirality ba
 **Corpus.**
 
 - [Anomalies and Anomaly Cancellation: Four Conditions Become None](../articles_physics/anomalies-and-anomaly-cancellation.html): the two sums, the cancellation conditions, the arithmetic.
-- [The Fujikawa Method and the Path-Integral Anomaly in Biquaternionic Form](../articles_physics/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html): the measure, and the chirality of the transformation.
+- [The Fujikawa Method and the Path-Integral Anomaly in Biquaternionic Form](../articles_physics/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html): the measure, and the chirality operator of the transformation.
 - [The Conformal Anomaly in Biquaternionic Form](../articles_physics/the-conformal-anomaly-in-biquaternionic-form.html): the other anomaly, for contrast.
 
 ### 9. The Chiral Condensate
@@ -321,7 +321,7 @@ The article's result is that this basis operator is **nilpotent exactly at** $|g
 
 **The two copies of $\mathbb{C}^2$.** The split of $\mathbb{B}$ into two copies of $\mathbb{C}^2$ replaces the algebra's $1+3$ with a $2+2$ that the algebra does not carry.
 
-**$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$.** A left–right symmetric connection structure needs the two halves to carry **inequivalent** representations. The algebra's two halves are copies, so every action by left multiplication is vector-like on them. The inequivalence lives in the conjugate module, which is a different object from the chirality halves.
+**$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$.** A left–right symmetric connection structure needs the two halves to carry **inequivalent** representations. The algebra's two halves are copies, so every action by left multiplication is vector-like on them. The inequivalence lives in the conjugate module, which is a different object from the chirality operator halves.
 
 **Helicity at non-zero mass.** Helicity and the value coincide only at $m=0$. At $m\neq0$ the helicity operator still exists and still has its spectrum, and it no longer labels the halves; the two readings of one field are genuinely different.
 

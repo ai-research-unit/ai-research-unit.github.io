@@ -179,7 +179,7 @@ The value chart leaves $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$, the 
 2. "Massless" names two families: a momentum whose frame degrades while its speed approaches the unit, and a field whose density is fixed while its quantum layer diverges as $1/m$ — with the Bohm force, a mass-free exception.
 3. At $m=0$ the fluid stops: no word, no logarithm, no inverse, no density, and what remains is a null current carrying a direction, an intensity and an energy sign.
 4. The label chart fails like a projection — rank four of eight, kernel $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, least-squares bound $1/(2\lvert k\rvert)$ — while the value chart fails at every event of the wave.
-5. The containment $N(\tilde\Pi_{\mathrm{id}}\tilde B)=0$ makes the two failures one factorisation, checked to $4.4\times10^{-16}$, and the corner holds a family of waves at one label per chirality, not one wave.
+5. The containment $N(\tilde\Pi_{\mathrm{id}}\tilde B)=0$ makes the two failures one factorisation, checked to $4.4\times10^{-16}$, and the corner holds a family of waves at one label per value, not one wave.
 
 ## One-Sentence Version
 
