@@ -365,14 +365,14 @@ which is the transverse-vector construction with $\vec X=\vec e_\mu$. The chart 
 
 **The standard pair.** For the opposite root, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$, the corner generators of *Peirce Decompositions of the Biquaternion Algebra*, §*The Biquaternion Case*, are
 $$
-\vec\Pi_{\mathrm{nil},x}=\frac{i\vec e_x-\vec e_y}{2}\in\mathbb{B}_{+-},\qquad
-\vec\Pi_{\mathrm{nil},y}=\frac{i\vec e_x+\vec e_y}{2}\in\mathbb{B}_{-+},
+\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}=\frac{i\vec e_x-\vec e_y}{2}\in\mathbb{B}_{+-},\qquad
+\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}=\frac{i\vec e_x+\vec e_y}{2}\in\mathbb{B}_{-+},
 $$
-with $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tilde\Pi_{\mathrm{id},-}$. These are the $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ of *Special Element and Peirce Conventions*, §*The Nilpotent Convention*, indexed by direction. The present root is $\vec{Ζ}=-i\vec e_z$ when $Q_z>0$ with the choice $B=Q_z$, which is the negative of that one; the two corner labels and the two idempotent labels are therefore exchanged. In the present indexing
+with $\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. These are the $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ of *Special Element and Peirce Conventions*, §*The Nilpotent Convention*, indexed by direction. The present root is $\vec{Ζ}=-i\vec e_z$ when $Q_z>0$ with the choice $B=Q_z$, which is the negative of that one; the two corner labels and the two idempotent labels are therefore exchanged. In the present indexing
 $$
-\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},x},\qquad \vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},y},
+\vec\Pi_{\mathrm{nil},+}=\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-},\qquad \vec\Pi_{\mathrm{nil},-}=\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+},
 $$
-and the products are $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$, as required.
+and the products are $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$, as required: $+$ first and $-$ second gives the $-$ rung here, which is the exchange and not a change of element.
 
 ### The Eigenbasis
 
@@ -768,7 +768,7 @@ The eigenbasis data depend on $\tilde Q$ through its root. The comparison is col
 | Diagonal values $(\lambda_+,\lambda_-)$ of $L_{\tilde Q}$ | yes |
 | Peirce coordinates of a general element $\tilde Q_2$ | yes |
 
-The eigenbasis is not the standard Peirce basis attached to the fixed root $i\vec e_z$. The two coincide, up to the reciprocal rescaling, exactly when $\vec Q$ is parallel to $\vec e_z$, that is, when $Q_x=Q_y=0$. In that case $\vec{Ζ}=\pm i\vec e_z$, the pair is the standard pair up to the exchange of its two members, and the nilpotents are $\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}$, in one order or the other, up to the reciprocal rescaling.
+The eigenbasis is not the standard Peirce basis attached to the fixed root $i\vec e_z$. The two coincide, up to the reciprocal rescaling, exactly when $\vec Q$ is parallel to $\vec e_z$, that is, when $Q_x=Q_y=0$. In that case $\vec{Ζ}=\pm i\vec e_z$, the pair is the standard pair up to the exchange of its two members, and the nilpotents are $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$, in one order or the other, up to the reciprocal rescaling.
 
 ## The Eigenbasis Data
 

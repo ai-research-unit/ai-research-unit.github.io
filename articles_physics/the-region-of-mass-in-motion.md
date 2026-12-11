@@ -106,31 +106,31 @@ $$
 and a pair of nilpotents $\vec\Pi_{\mathrm{nil},\pm}$ in the two mixed corners with
 
 $$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
 \vec\Pi_{\mathrm{nil},\pm}^{2}=0.
 $$
 
-The four elements $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ are a basis of $\mathbb{B}$, and
+The four elements $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ are a basis of $\mathbb{B}$, and
 
 $$
 \tilde Q\tilde\Pi_{\mathrm{id},+}=\eta_{+}\tilde\Pi_{\mathrm{id},+},\quad
-\tilde Q\vec\Pi_{\mathrm{nil},-}=\eta_{+}\vec\Pi_{\mathrm{nil},-},\quad
-\tilde Q\vec\Pi_{\mathrm{nil},+}=\eta_{-}\vec\Pi_{\mathrm{nil},+},\quad
+\tilde Q\vec\Pi_{\mathrm{nil},+}=\eta_{+}\vec\Pi_{\mathrm{nil},+},\quad
+\tilde Q\vec\Pi_{\mathrm{nil},-}=\eta_{-}\vec\Pi_{\mathrm{nil},-},\quad
 \tilde Q\tilde\Pi_{\mathrm{id},-}=\eta_{-}\tilde\Pi_{\mathrm{id},-},
 $$
 
 so the matrix of left multiplication is $\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-})$. The same basis gives the right multiplication as $\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-})$.
 
-The basis depends on the element. Its root $\vec{Ζ}$ is built from $\vec Q$, and the corners and the ideals move with it. The pair of nilpotents is unique up to the reciprocal rescaling $\vec\Pi_{\mathrm{nil},+}\mapsto\mu\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-}$, and a normalisation removes that freedom.
+The basis depends on the element. Its root $\vec{Ζ}$ is built from $\vec Q$, and the corners and the ideals move with it. The pair of nilpotents is unique up to the reciprocal rescaling $\vec\Pi_{\mathrm{nil},-}\mapsto\mu\vec\Pi_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},+}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},+}$, and a normalisation removes that freedom.
 
 ### The Two Spinor Spaces, in Brief
 
 The two minimal left ideals are the two spinor spaces, and each carries both eigenvalues.
 
 $$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
-S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},\qquad
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},\qquad
 \mathbb{B}=S_+\oplus S_-.
 $$
 
@@ -362,22 +362,22 @@ $$
 
 because $x^{2}\in\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}=0$. So the two off-diagonal corners hold nilpotents and only nilpotents.
 
-The pair is forced. Choose a non-zero $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$. Left multiplication by it is a non-zero linear map from the line $\mathbb{B}_{+-}$ to the line $\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, hence an isomorphism, so there is a unique $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$ with $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$. The other product is then forced to be $\tilde\Pi_{\mathrm{id},+}$: it lies in the line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, say $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\alpha\tilde\Pi_{\mathrm{id},+}$, and $\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+}(\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+})=\alpha\vec\Pi_{\mathrm{nil},+}$ forces $\alpha=1$. Hence
+The pair is forced. Choose a non-zero $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{-+}$. Left multiplication by it is a non-zero linear map from the line $\mathbb{B}_{+-}$ to the line $\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, hence an isomorphism, so there is a unique $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{+-}$ with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. The other product is then forced to be $\tilde\Pi_{\mathrm{id},+}$: it lies in the line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, say $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\alpha\tilde\Pi_{\mathrm{id},+}$, and $\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-}(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-})=\alpha\vec\Pi_{\mathrm{nil},-}$ forces $\alpha=1$. Hence
 
 $$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},+}^{2}=\vec\Pi_{\mathrm{nil},-}^{2}=0.
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
+\vec\Pi_{\mathrm{nil},-}^{2}=\vec\Pi_{\mathrm{nil},+}^{2}=0.
 $$
 
 The two ideals are spanned by the corners.
 
 $$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
-S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
 $$
 
-So the index of a nilpotent is fixed by the *left* ideal it generates and not by the corner it sits in: $\vec\Pi_{\mathrm{nil},+}$ sits in $\mathbb{B}_{-+}$ and generates $S_+$ together with $\tilde\Pi_{\mathrm{id},+}$. That is the single most easily misread point in the construction, and it is the reason §*The Two Spinor Spaces* states the left and right actions separately.
+So the index of a nilpotent is fixed by the *left* ideal it generates and not by the corner it sits in: $\vec\Pi_{\mathrm{nil},-}$ sits in $\mathbb{B}_{-+}$ and generates $S_+$ together with $\tilde\Pi_{\mathrm{id},+}$. That is the single most easily misread point in the construction, and it is the reason §*The Two Spinor Spaces* states the left and right actions separately.
 
 Over a hundred elements the corner identities held to $2\times10^{-15}$, with the pair built from a random transverse vector and normalised as in the next subsection.
 
@@ -386,12 +386,12 @@ Over a hundred elements the corner identities held to $2\times10^{-15}$, with th
 The pair is fixed up to one rescaling.
 
 $$
-\vec\Pi_{\mathrm{nil},+}\longmapsto\mu\vec\Pi_{\mathrm{nil},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\longmapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-},\qquad
+\vec\Pi_{\mathrm{nil},-}\longmapsto\mu\vec\Pi_{\mathrm{nil},-},\qquad
+\vec\Pi_{\mathrm{nil},+}\longmapsto\mu^{-1}\vec\Pi_{\mathrm{nil},+},\qquad
 \mu\in\mathbb{C}^{\times},
 $$
 
-which preserves both products and both squares. No other freedom exists, because the mixed corners are lines. The construction from $\vec\Pi_{\mathrm{nil},+}$ alone makes one choice and determines the rest; the rescaling appears only when the pair is parametrised by two arbitrary generators.
+which preserves both products and both squares. No other freedom exists, because the mixed corners are lines. The construction from $\vec\Pi_{\mathrm{nil},-}$ alone makes one choice and determines the rest; the rescaling appears only when the pair is parametrised by two arbitrary generators.
 
 A transverse vector gives an explicit pair. For a pure $\vec X$ with $\vec X_\perp^{2}\neq0$, where $\vec X_\perp=\vec X-(\vec X\cdot\vec Q)\vec Q/B^{2}$, put
 
@@ -457,7 +457,7 @@ The eigenbasis data are attached to $\tilde Q$ and are not canonical.
 | the root $\vec{Ζ}$ and the idempotents $\tilde\Pi_{\mathrm{id},\pm}$ | yes |
 | the corner lines $\mathbb{B}_{+-},\mathbb{B}_{-+}$ as subspaces | yes |
 | the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | yes |
-| the pair $(\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-})$ | yes, through the root; the residual scale is the normalisation |
+| the pair $(\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+})$ | yes, through the root; the residual scale is the normalisation |
 | the diagonal values $(\eta_{+},\eta_{-})$ | yes |
 | the corner coordinates of a second element | yes |
 
@@ -472,11 +472,11 @@ The dependence is not a defect of the construction. It is the statement that the
 Each minimal left ideal is a complex plane, and the algebra is their direct sum. In the eigenbasis,
 
 $$
-\mathcal{B}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-}),
+\mathcal{B}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}),
 \qquad
 \tilde\Pi_{\mathrm{id},+}\mapsto E_{11},\quad
-\vec\Pi_{\mathrm{nil},-}\mapsto E_{12},\quad
-\vec\Pi_{\mathrm{nil},+}\mapsto E_{21},\quad
+\vec\Pi_{\mathrm{nil},+}\mapsto E_{12},\quad
+\vec\Pi_{\mathrm{nil},-}\mapsto E_{21},\quad
 \tilde\Pi_{\mathrm{id},-}\mapsto E_{22},
 $$
 
@@ -507,7 +507,7 @@ $$
 
 This asymmetry is the whole content of the value index. A spinor of either copy has two components, and the left action mixes neither: it scales the first component by $\eta_{+}$ and the second by $\eta_{-}$. The two ideals are distinguished by the right action alone, which scales each ideal by one eigenvalue.
 
-The two ideals are isomorphic as left modules. Right multiplication by $\vec\Pi_{\mathrm{nil},-}$ maps $S_+$ onto $S_-$, with inverse right multiplication by $\vec\Pi_{\mathrm{nil},+}$. So there is one simple module here, and the two copies are two embeddings of it. The label *first* versus *second* is a label of the embedding, fixed by the choice $\tilde\Pi_{\mathrm{id},+}=(e_t+\vec{Ζ})/2$.
+The two ideals are isomorphic as left modules. Right multiplication by $\vec\Pi_{\mathrm{nil},+}$ maps $S_+$ onto $S_-$, with inverse right multiplication by $\vec\Pi_{\mathrm{nil},-}$. So there is one simple module here, and the two copies are two embeddings of it. The label *first* versus *second* is a label of the embedding, fixed by the choice $\tilde\Pi_{\mathrm{id},+}=(e_t+\vec{Ζ})/2$.
 
 The numerical check of these four statements closed to $2\times10^{-15}$ over a hundred elements: the diagonal left values on all four basis elements, the diagonal right values, and the action on a random spinor of $S_+$.
 
@@ -950,7 +950,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -960,7 +960,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 - Its elements are invertible with two distinct non-zero eigenvalues $\eta_{\pm}=Q_t\pm iB$, and $N=\eta_{+}\eta_{-}$, $B^{2}=-(\eta_{+}-\eta_{-})^{2}/4$.
 - The two-term writing $\tilde Q=\eta_{+}e_++\eta_{-}e_-$ is unique and both terms are null; the region is the only stratum where this holds with two non-zero coefficients.
 - The spectrum fixes the invariants and not the element: the fibre is four-dimensional and carries the direction of $\vec Q$.
-- The eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ makes left multiplication $\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-})$ and right multiplication $\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-})$.
+- The eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ makes left multiplication $\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-})$ and right multiplication $\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-})$.
 - The pair of nilpotents needs an auxiliary direction, because no rotation-natural rational formula exists; the pair is unique up to one complex rescaling.
 - Each minimal left ideal carries both eigenvalues under left multiplication; the value index is the right eigenvalue.
 - The region is inverse-closed and not product-closed: a product lands in the region or on the wall $B^{2}=0$, and squaring leaves the region exactly when $Q_t=0$.
@@ -992,7 +992,7 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 | $e_\pm$ | the spectral idempotents |
 | $\vec{Ζ}=-i\vec Q/B$ | the root of $e_t$ carried by the element |
 | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$ | the same idempotents in corner notation |
-| $\vec\Pi_{\mathrm{nil},\pm}$ | the two corner nilpotents, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ |
+| $\vec\Pi_{\mathrm{nil},\pm}$ | the two corner nilpotents, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$ |
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, the spinor spaces |
 | $\mathsf M_2^{Q}$ | the matrix of an element in the eigenbasis |
 | $\tilde P_\Phi=iEe_t+\vec p_\Phi$ | a material four-momentum |

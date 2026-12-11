@@ -375,7 +375,7 @@ $$
 $$
 so each is a combination of two units and the switch is two $2\times2$ blocks, as §*The Switch Between the Two Frames* writes it out.
 
-**The root, and the broken symmetry.** The frame singles out the direction $i\vec e_z$ through $\tilde\Pi_{\mathrm{id},\pm}$, and the two mixed units pair $\vec e_x$ with $\vec e_y$ and leave $\vec e_z$ in the idempotents. That is the price of the block: the axis-free frame has no root and no block, and this frame has both.
+**The root, and the broken symmetry.** The frame singles out the direction $i\vec e_z$ through $\tilde\Pi_{\mathrm{id},\pm}$, and the two mixed units pair $\vec e_x$ with $\vec e_y$ and leave $\vec e_z$ in the idempotents. That is the price of the block: the axis-free frame has no root and no block, and this frame has both. The direction is therefore the frame's — a canonical print, not a preferred direction of any state — and when a state supplies its own axis the corpus writes it $\vec u_{\mathrm r}$, the preferred spatial direction; every statement of this display then holds at that axis with $\vec e_z$ read as $\vec u_{\mathrm r}$.
 
 ### The Two Tensor Factors
 

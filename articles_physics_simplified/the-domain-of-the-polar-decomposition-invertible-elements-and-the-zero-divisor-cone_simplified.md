@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The polar word $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}$ exists exactly on the elements of nonzero quaternionic norm — a complex hypersurface's complement — and on its complement, the zero-divisor cone where $N=0$, the field is not zero and its density is usually not zero, so the reading is a chart with a populated boundary and not a field: the equation lives on the whole algebra, only the word does not.
+**Claim.** The polar word $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$ exists exactly on the elements of nonzero quaternionic norm — a complex hypersurface's complement — and on its complement, the zero-divisor cone where $N=0$, the field is not zero and its density is usually not zero, so the reading is a chart with a populated boundary and not a field: the equation lives on the whole algebra, only the word does not.
 
 ## The Load-Bearing Ideas
 
@@ -16,7 +16,7 @@ The word divides by the modulus $\varrho e^{i\theta_{\mathrm{pha}}}$, and $\varr
 | density | $\rho_{\mathrm{num}}=\varrho^{2}$ | $\varrho=0$ on the cone |
 | phase | $\theta_{\mathrm{pha}}=\tfrac12\arg N$ | $\arg0$ is undefined |
 | velocity | $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm{b}}^{-2}$ | the boost is not extracted |
-| spin | $\vec s=\tilde u_{\mathrm{r}}\vec e_z\tilde u_{\mathrm{r}}^{\natural}$ | the rotor is not extracted |
+| spin | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | the rotor is not extracted |
 
 The three frames are read from one unit, and the unit is what the modulus normalises, so the chart either exists whole or not at all: there is no partial word keeping the density and dropping the velocity. That is the sharp difference between a chart and a field — a field has a value at every event, a chart only where its coordinates exist — and the two must not be identified on the boundary.
 

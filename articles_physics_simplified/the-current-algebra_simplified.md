@@ -9,17 +9,17 @@
 
 ### 1. Three bilinears, four factors, and the conjugation that does the killing
 
-The word is $\tilde{\Xi}=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}$ ($\varrho>0$ real scale, phase central, boost Hermitian positive of unit natural norm, rotor real unitary). A bilinear is a product of the element with a conjugate of itself, and there are two conjugations: the natural conjugation $\natural$, which inverts an invertible element and leaves the central $i$ alone, and the star conjugation $*$, which is $\natural$ composed with coefficient conjugation — fixing a Hermitian factor, conjugating the central $i$, inverting a real rotor. Their difference is what makes two bilinears out of one product.
+The word is $\tilde{\Xi}=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$ ($\varrho>0$ real scale, phase central, boost Hermitian positive of unit natural norm, rotor real unitary). A bilinear is a product of the element with a conjugate of itself, and there are two conjugations: the natural conjugation $\natural$, which inverts an invertible element and leaves the central $i$ alone, and the star conjugation $*$, which is $\natural$ composed with coefficient conjugation — fixing a Hermitian factor, conjugating the central $i$, inverting a real rotor. Their difference is what makes two bilinears out of one product.
 
 $$
 \tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi},\qquad \tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm{b}}^{-2},\qquad
-\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s,\qquad \vec u_s=\tilde u_{\mathrm{r}}\vec e_z\tilde u_{\mathrm{r}}^{\natural},\qquad
+\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s,\qquad \vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural},\qquad
 \langle\tilde\Xi\rangle_{\natural}=\rho_{\mathrm{num}}e^{2i\theta_{\mathrm{pha}}},
 $$
 
 with $\rho_{\mathrm{num}}=\varrho^{2}$ and $\gamma=\cosh\theta_{\mathrm{rpd}}$. The rotor and boost are invertible, so each cancels against its own inverse in the natural product and the central part squares. The three displays are three extractions of one product, and each kills exactly the two factors it does not read, by a conjugation that inverts them: in the norm the two frames cancel and the centre survives; in the current the rotor and phase cancel and the boost survives; in the spin the boost and phase cancel and the rotor survives.
 
-The current is invariant under the phase and the rotor, exactly. At $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$, $\theta_{\mathrm{rpd}}=0.9$, $\vec u_{\mathrm{b}}=\vec e_x$, $\theta_{\mathrm{axr}}=1.2$, $\vec u_{\mathrm{r}}=\vec e_y$, with velocity in light-speed units, the current is $\tilde J_{\Phi}=2.42192\,i\,e_t+1.73481\,\vec e_x$; a shift of the phase by $0.77$ changes every component by $0$, and a change of the rotor angle by $0.5$ changes every component by $0$ — the two zeros exact and not small. The spin is invariant under the phase and the boost: $\vec u_s=\tilde u_{\mathrm{r}}\vec e_z\tilde u_{\mathrm{r}}^{\natural}$ is built from the rotor alone, and on the same element $\vec u_s=0.932039\,\vec e_x+0.362358\,\vec e_z$ with $\vec u_s\cdot\vec u_s=1$ and $\vec u_s^{2}=-e_t$, neither number moving when phase or rapidity changes. The product $\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$ has a real scalar part only if $\vec u_s$ has none, which it does not, and its three vector coefficients are purely imaginary — so the spin element lies in the informational sector, forced by the single $i$.
+The current is invariant under the phase and the rotor, exactly. At $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$, $\theta_{\mathrm{rpd}}=0.9$, $\vec u_{\mathrm{b}}=\vec e_x$, $\theta_{\mathrm{axr}}=1.2$, $\vec u_{\mathrm r}=\vec e_y$, with velocity in light-speed units, the current is $\tilde J_{\Phi}=2.42192\,i\,e_t+1.73481\,\vec e_x$; a shift of the phase by $0.77$ changes every component by $0$, and a change of the rotor angle by $0.5$ changes every component by $0$ — the two zeros exact and not small. The spin is invariant under the phase and the boost: $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ is built from the rotor alone, and on the same element $\vec u_s=0.932039\,\vec e_x+0.362358\,\vec e_z$ with $\vec u_s\cdot\vec u_s=1$ and $\vec u_s^{2}=-e_t$, neither number moving when phase or rapidity changes. The product $\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$ has a real scalar part only if $\vec u_s$ has none, which it does not, and its three vector coefficients are purely imaginary — so the spin element lies in the informational sector, forced by the single $i$.
 
 Two of the rotor's three parameters reach the spin and one does not: the spin direction is the image of the declared axis, a unit vector with two parameters, and the third — the rotation about the spin direction itself — leaves $\vec u_s$ fixed. It is the one motion the spin bilinear cannot see, and the same motion the spin torque leaves sourceless.
 
@@ -60,7 +60,7 @@ The field's own phase is unobservable; what is observable is the pair $(\rho_{\m
 The derivative of the word separates into four brackets of four algebraic types:
 
 $$
-\tilde\Xi^{-1}\tilde\nabla_{\Phi}\tilde\Xi=\tfrac12\tilde\nabla_{\Phi}\ln\varrho^{2}+i\tilde\nabla_{\Phi}\theta_{\mathrm{pha}}+\tilde u_{\mathrm{r}}^{-1}\bigl(\tilde U_{\Psi,\mathrm{b}}^{-1}\tilde\nabla_{\Phi}\tilde U_{\Psi,\mathrm{b}}\bigr)\tilde u_{\mathrm{r}}+\tilde u_{\mathrm{r}}^{-1}\tilde\nabla_{\Phi}\tilde u_{\mathrm{r}},
+\tilde\Xi^{-1}\tilde\nabla_{\Phi}\tilde\Xi=\tfrac12\tilde\nabla_{\Phi}\ln\varrho^{2}+i\tilde\nabla_{\Phi}\theta_{\mathrm{pha}}+\tilde u_{\mathrm r}^{-1}\bigl(\tilde U_{\Psi,\mathrm{b}}^{-1}\tilde\nabla_{\Phi}\tilde U_{\Psi,\mathrm{b}}\bigr)\tilde u_{\mathrm r}+\tilde u_{\mathrm r}^{-1}\tilde\nabla_{\Phi}\tilde u_{\mathrm r},
 $$
 
 respectively real central, central imaginary, Hermitian and real vector; no rule of the algebra converts one type into another, because the types are distinct subspaces and not merely distinct labels.
@@ -69,8 +69,8 @@ respectively real central, central imaginary, Hermitian and real vector; no rule
 |---|---|---|---|
 | $\tfrac12\tilde\nabla_{\Phi}\ln\varrho^{2}$ | real central | the density is constant | the norm's modulus |
 | $i\tilde\nabla_{\Phi}\theta_{\mathrm{pha}}$ | central imaginary | the phase is constant | the norm's argument |
-| $\tilde u_{\mathrm{r}}^{-1}(\tilde U_{\Psi,\mathrm{b}}^{-1}\tilde\nabla_{\Phi}\tilde U_{\Psi,\mathrm{b}})\tilde u_{\mathrm{r}}$ | Hermitian | the boost is constant | the current, by one derivative |
-| $\tilde u_{\mathrm{r}}^{-1}\tilde\nabla_{\Phi}\tilde u_{\mathrm{r}}$ | real vector | the rotor is constant | the spin, by one derivative |
+| $\tilde u_{\mathrm r}^{-1}(\tilde U_{\Psi,\mathrm{b}}^{-1}\tilde\nabla_{\Phi}\tilde U_{\Psi,\mathrm{b}})\tilde u_{\mathrm r}$ | Hermitian | the boost is constant | the current, by one derivative |
+| $\tilde u_{\mathrm r}^{-1}\tilde\nabla_{\Phi}\tilde u_{\mathrm r}$ | real vector | the rotor is constant | the spin, by one derivative |
 
 The bilinears supply the first two and half of the other two. The norm supplies the scale and phase brackets exactly. The current supplies the boost's value but not its gradient: differentiating $\tilde J_{\Phi}$ returns the derivative of the frame, a connection, which is of the third bracket's type only after the rotor has been conjugated away — and that requires knowing the rotor. The spin supplies the rotor's value and, differentiating, its connection — but the rotor's connection enters the current's derivative conjugated by the rotor, so the two derivatives are coupled and neither is readable from its own bilinear alone. No bilinear returns one bracket in isolation, so none can eliminate one in favour of the others — the underdetermination is the spin-half fluid's, not the algebra's, and it is the same freedom the tensor formulations close by adding a subsidiary condition.
 

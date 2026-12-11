@@ -115,10 +115,10 @@ $$
 
 The operator on the module is the action $\tilde{Ξ}\mapsto\tilde{\mathcal S}_{\Psi}\tilde{Ξ}$, read from the left. The conditionality is the Fock article's: whether the one-mode identification is a structural feature of the framework or a coincidence of the dimension count is not decided there, and this article does not decide it either. The S-matrix is not a derivation from the algebra; it is the algebra's one-mode truncation of a standard operator.
 
-**The physical one-mode S-matrix is diagonal in the parity states.** The one-mode S-matrix is taken to conserve fermion parity: a scattering process does not turn an even state into an odd one. The parity element of the mode is $(-1)^F = i\vec u_{\mathrm p}$, with the axis $\vec u_{\mathrm p}=\vec e_z$ supplied by the physics and declared here; it squares to $e_t$. Fermion-parity conservation is the statement that $\tilde{\mathcal S}_{\Psi}$ commutes with $i\vec u_{\mathrm p}$. The elements of $\mathbb{B}$ that commute with $i\vec u_{\mathrm p}$ are exactly the complex span of $e_t$ and $i\vec u_{\mathrm p}$, and that span is also the span of the two pure states
+**The physical one-mode S-matrix is diagonal in the parity states.** The one-mode S-matrix is taken to conserve fermion parity: a scattering process does not turn an even state into an odd one. The parity element of the mode is $(-1)^F = i\vec u_{\mathrm r}$, at the preferred spatial direction $\vec u_{\mathrm r}$, which is supplied by the physics and declared here: it is the axis the mode is prepared on, its Bloch vector, and the algebra does not single it out — a rotation of it is an automorphism carrying the whole construction with it, and $\vec u_{\mathrm r}=\vec e_z$ is the worked example. It squares to $e_t$. Fermion-parity conservation is the statement that $\tilde{\mathcal S}_{\Psi}$ commutes with $i\vec u_{\mathrm r}$. The elements of $\mathbb{B}$ that commute with $i\vec u_{\mathrm r}$ are exactly the complex span of $e_t$ and $i\vec u_{\mathrm r}$, and that span is also the span of the two pure states
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm p}) = \tfrac12\left(e_t \pm i\vec u_{\mathrm p}\right),
+\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r}) = \tfrac12\left(e_t \pm i\vec u_{\mathrm r}\right),
 $$
 
 the vacuum and the occupied state. The two are idempotent, $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, orthogonal, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, complete, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$, and each is its own star, $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$.
@@ -126,7 +126,7 @@ the vacuum and the occupied state. The two are idempotent, $\tilde\Pi_{\mathrm{i
 A fermion-parity-conserving S-matrix therefore reads $\tilde{\mathcal S}_{\Psi}=a\tilde\Pi_{\mathrm{id},+} + b\tilde\Pi_{\mathrm{id},-}$ with $a,b$ complex, and the star condition forces $|a|=|b|=1$, because the cross terms vanish and the two remaining equations are independent. Writing $a=\exp(i\theta_{\mathrm{phs},0})$ and $b=\exp(i\theta_{\mathrm{phs},1})$,
 
 $$
-\boxed{\;\tilde{\mathcal S}_{\Psi} = \exp(i\theta_{\mathrm{phs},0})\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm p}) + \exp(i\theta_{\mathrm{phs},1})\,\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm p})\;}.
+\boxed{\;\tilde{\mathcal S}_{\Psi} = \exp(i\theta_{\mathrm{phs},0})\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) + \exp(i\theta_{\mathrm{phs},1})\,\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})\;}.
 $$
 
 This is the one-mode S-matrix in its physical form: a phase on the vacuum and a phase on the occupied mode, which is what "no particle creation or annihilation in the asymptotic region" means at this level.
@@ -137,7 +137,7 @@ $$
 \tilde{\mathcal S}_{\Psi}\tilde{\mathcal S}_{\Psi}^{\natural} = \exp(i(\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1}))(\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}) = \exp(i(\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1}))\,e_t .
 $$
 
-The fermion-parity-conserving one-mode S-matrix is of unit norm only when $\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1} \in 2\pi\mathbb{Z}$. This is the concrete form of the preceding section's warning: a physical, star-unitary S-matrix is generally not a Lorentz rotor, and one should not assign it to $SU(2)$ on the strength of the word "unitarity". On 100 random parameter pairs the star condition held, the commutation with $i\vec u_{\mathrm p}$ held, and the norm matched $\exp(i(\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1}))$ to machine precision; none of the 100 pairs had $\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural}=1$.
+The fermion-parity-conserving one-mode S-matrix is of unit norm only when $\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1} \in 2\pi\mathbb{Z}$. This is the concrete form of the preceding section's warning: a physical, star-unitary S-matrix is generally not a Lorentz rotor, and one should not assign it to $SU(2)$ on the strength of the word "unitarity". On 100 random parameter pairs the star condition held, the commutation with $i\vec u_{\mathrm r}$ held, and the norm matched $\exp(i(\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1}))$ to machine precision; none of the 100 pairs had $\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural}=1$.
 
 **The S-matrix generated by a biquaternion Hamiltonian.** The finite-dimensional S-matrix also has a generator form. If the one-mode dynamics over an interval of duration $\tau$ is generated by a Hermitian element $\tilde H_\Psi \in \mathbb{B}_{\Psi}$, then
 
@@ -185,7 +185,7 @@ $$
 
 which is the Born rule of the informational-sector article applied to the scattering channel $\tilde{Ϛ}_{\Psi,i} \mapsto \tilde{\mathcal S}_{\Psi}\tilde{Ϛ}_{\Psi,i}\tilde{\mathcal S}_{\Psi}^{*}$. The S-matrix acts as a **reversible** channel: it is star-unitary, in contrast with the pure states that implement measurement, which are not. The reversible/irreversible dichotomy of $\mathbb{B}_{\Psi}$ is thus visible in the scattering formalism, with the S-matrix on the reversible side.
 
-The formula was checked against the elementary Born rule on cases chosen for the purpose rather than for convenience. Take the two occupation states, $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm p})$ for the vacuum and $\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm p})$ for the occupied state, and take for $\tilde{\mathcal S}_{\Psi}$ a rotation of the abstract two-state space about $\vec e_y$, of rotation angle $\theta_{\mathrm{rat}}$ — real, as every rotation angle is —
+The formula was checked against the elementary Born rule on cases chosen for the purpose rather than for convenience. Take the two occupation states, $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ for the vacuum and $\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})$ for the occupied state, and take for $\tilde{\mathcal S}_{\Psi}$ a rotation of the abstract two-state space about $\vec e_y$, of rotation angle $\theta_{\mathrm{rat}}$ — real, as every rotation angle is —
 
 $$
 \tilde{\mathcal S}_{\Psi} = \cos\frac{\theta_{\mathrm{rat}}}{2}\,e_t + \sin\frac{\theta_{\mathrm{rat}}}{2}\,\vec e_y .
@@ -198,7 +198,7 @@ $$
 = \sin^2\!\frac{\theta_{\mathrm{rat}}}{2} = \tfrac12\left(1-\cos\theta_{\mathrm{rat}}\right) = 0.141044665\ldots,
 $$
 
-agreeing to machine precision. The second route is the geometry of the informational sector: the state carries the vector $\vec s_{\Psi}=-\vec u_{\mathrm p}$ on the Bloch ball, the rotation carries it to $\vec s_{\Psi}\cdot\vec u_{\mathrm p}=-\cos\theta_{\mathrm{rat}}$, and the weight of a state of vector $\vec s_{\Psi}$ in the pure state of axis $\vec u_{\mathrm p}$ is $\tfrac12(1+\vec s_{\Psi}\cdot\vec u_{\mathrm p})$. A mixed initial state $\tilde{Ϛ}_{\Psi,i} = \tfrac12(e_t + 0.4\,i\vec u_{\mathrm p})$, which is positive and normalised, gave $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\tilde{\mathcal S}_{\Psi}\tilde{Ϛ}_{\Psi,i}\tilde{\mathcal S}_{\Psi}^{*}) = 0.643582134\ldots$, matching $\tfrac12(1+0.4\cos\theta_{\mathrm{rat}})$ on the same route. The element formula is the operational content of the one-mode S-matrix: it turns the biquaternion $\tilde{\mathcal S}_{\Psi}$ into numbers.
+agreeing to machine precision. The second route is the geometry of the informational sector: the state carries the vector $\vec s_{\Psi}=-\vec u_{\mathrm r}$ on the Bloch ball, the rotation carries it to $\vec s_{\Psi}\cdot\vec u_{\mathrm r}=-\cos\theta_{\mathrm{rat}}$, and the weight of a state of vector $\vec s_{\Psi}$ in the pure state of axis $\vec u_{\mathrm r}$ is $\tfrac12(1+\vec s_{\Psi}\cdot\vec u_{\mathrm r})$. A mixed initial state $\tilde{Ϛ}_{\Psi,i} = \tfrac12(e_t + 0.4\,i\vec u_{\mathrm r})$, which is positive and normalised, gave $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\tilde{\mathcal S}_{\Psi}\tilde{Ϛ}_{\Psi,i}\tilde{\mathcal S}_{\Psi}^{*}) = 0.643582134\ldots$, matching $\tfrac12(1+0.4\cos\theta_{\mathrm{rat}})$ on the same route. The element formula is the operational content of the one-mode S-matrix: it turns the biquaternion $\tilde{\mathcal S}_{\Psi}$ into numbers.
 
 Nothing in this section is specific to a scattering process. The normalised Hermitian form is the Born rule, read here on the scattering channel, and it would apply to any star-unitary element acting on the one-mode state space; the S-matrix is one such element. That generality is the honest interpretation: the algebra supplies the state space, the operator, and the pairing, and the *interpretation* of the pairing as a scattering cross-section requires the field-theoretic measure that the algebra does not contain.
 
@@ -326,7 +326,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -341,7 +341,7 @@ $$
 and that condition is *not* the unit-norm condition $\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural} = 1$: the first defines $\mathrm{U}(2)$, the second $\mathrm{SL}(2,\mathbb{C})$, and they intersect in the spin rotations $\mathrm{SU}(2)$. A fermion-parity-conserving one-mode S-matrix is
 
 $$
-\tilde{\mathcal S}_{\Psi} = \exp(i\theta_{\mathrm{phs},0})\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm p}) + \exp(i\theta_{\mathrm{phs},1})\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm p}),
+\tilde{\mathcal S}_{\Psi} = \exp(i\theta_{\mathrm{phs},0})\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) + \exp(i\theta_{\mathrm{phs},1})\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r}),
 $$
 
 whose quaternionic norm is the scalar phase $\exp(i(\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1}))$, generally not $1$. When the one-mode S-matrix is generated by a Hermitian $\tilde H_\Psi \in \mathbb{B}_{\Psi}$, $\tilde{\mathcal S}_{\Psi} = \exp(-i\theta_{\mathrm{evo}}\tilde H_\Psi)$ and
@@ -381,8 +381,8 @@ Two gaps remain, and one identification remains conditional. The field S-matrix 
 | $\tilde u\in\mathbb{B}_{H}$, $\langle\tilde u\rangle_{\natural}=1$ | Unit real quaternion, $\mathrm{SU}(2)$; spin rotation |
 | $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost element, of unit quaternionic norm; $\theta_{\mathrm{rpd}}$ is the rapidity |
 | $\tilde{Ξ}$ | Element of the module on which the S-matrix acts |
-| $\vec u_{\mathrm p}=\vec e_z$ | Parity axis of the one mode, declared where it enters |
-| $(-1)^F=i\vec u_{\mathrm p}$ | Fermion-parity element of the one mode |
+| $\vec u_{\mathrm r}$ | Preferred spatial direction: the one mode's parity axis, declared where it enters; the worked example is $\vec e_z$ |
+| $(-1)^F=i\vec u_{\mathrm r}$ | Fermion-parity element of the one mode |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$ | The two pure states of the mode, vacuum and occupied |
 | $\tilde{Ϛ}_{\Psi,i}$, $\tilde\Pi_{\mathrm{id},f}$ | Initial state and final pure state in $\mathbb{B}_{\Psi}$ |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},f}\tilde{\mathcal S}_{\Psi}\tilde{Ϛ}_{\Psi,i}\tilde{\mathcal S}_{\Psi}^{*})$ | Transition probability (Born rule) |

@@ -206,7 +206,7 @@ a_0=-\tfrac12\log\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=-\tfrac12\log\tfrac{
 $$
 with $\vec a=(-0.335401,-0.447202,0.223601)$. The direction $\vec s_{\Psi}$ is deliberately neither an axis of the basis nor the thermal direction. For this state the KMS relation was evaluated at several real $t'$ with generic $\tilde{Q}_3,\tilde Q_1$: $F_{AB}(t'+i)$ agrees with $\omega(\sigma_{-t'}(B)A)$ and with $F_{BA}(-t')$ to machine precision, and the flow identities hold to the same order.
 
-A second, physical case ties the construction to the parent article and to *The Partition Function in Biquaternionic Form*. For the single fermionic mode of the Fock-space article, with $\tilde H_\Psi=\omega\tilde\Pi_{\mathrm{id},-}$ and $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$, the thermal state at $\beta=1.2$, $\omega=0.9$ is $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.746494,0.253506)$ in the $\vec e_z$ basis (the occupied mode second, so that $\tilde\Pi_{\mathrm{id},-}\mapsto\mathrm{diag}(0,1)$), and
+A second, physical case ties the construction to the parent article and to *The Partition Function in Biquaternionic Form*. For the single fermionic mode of the Fock-space article, with $\tilde H_\Psi=\omega\tilde\Pi_{\mathrm{id},-}$ and $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ — the axis is the mode's own, the preferred spatial direction, with $\vec u_{\mathrm r}=\vec e_z$ the worked example and the numerical display printed in that basis — the thermal state at $\beta=1.2$, $\omega=0.9$ is $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.746494,0.253506)$ in the $\vec e_z$ basis (the occupied mode second, so that $\tilde\Pi_{\mathrm{id},-}\mapsto\mathrm{diag}(0,1)$), and
 $$
 \tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.292368,1.372368)=\beta\tilde H_\Psi+(\log Z)e_t,
 $$
@@ -282,7 +282,7 @@ The KMS connection does not depend on this. The theorem of the earlier section �
 
 - The framework admits a modular flow but does not select a state; the distinguished tracial state gives the trivial flow $\sigma_{r'_{t}}=\mathrm{id}$.
 - $\mathbb{B}$ is type I$_2$ and semifinite, so the genuinely type-III, outer modular flow lies outside it; realizing it requires an infinite-dimensional algebra built on $\mathbb{B}$-modules.
-- The action of $J$ on the sector decomposition and on the fermionic one-mode structure, in particular the parity $(-1)^F=i\vec e_z$, has not been worked out.
+- The action of $J$ on the sector decomposition and on the fermionic one-mode structure, in particular the parity $(-1)^F=i\vec u_{\mathrm r}$, has not been worked out.
 - No empirical consequence is derived.
 
 **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).

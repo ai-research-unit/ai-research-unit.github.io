@@ -7,11 +7,11 @@
 
 This entry reads the second of the three carriers in detail: the spinor plane, the two subspaces that close it, and the two-component object that a fermion carries at each event. The mathematics is one article and its two companions, and its answer is longer than the spin-zero answer for a structural reason. The carrier of spin zero needs one closure and has one. The carrier of spin one half needs two, and it has two: the plane is the carrier, the closed subspace is its first closure, and the algebra split by a pair of idempotents is the second. A field with values in the first closure is a Weyl spinor; a field with values in the second is a Dirac spinor. Both closings are the same algebraic step repeated, and the entry keeps them apart because physics uses both.
 
-The first claim is that the carrier is a complex line, of real dimension two. For a unit real axis $\vec u$ the element $\tfrac12(e_t+i\vec u)$ is idempotent, its norm vanishes, and the plane $\mathbb{C}\cdot\tfrac12(e_t+i\vec u)$ is two real dimensional and one complex dimensional. Left multiplication acts on it by the phase $e^{-i\theta/2}$, the weights are $\pm\tfrac12$, the spin is $\tfrac12$, the identity $2s+1=\dim_\mathbb{R}$ reads $2=2$, and a full turn acts as $-\mathrm{id}$. All five statements are verified below to machine precision.
+The first claim is that the carrier is a complex line, of real dimension two. For a unit real axis $\vec u_{\mathrm r}$ the element $\tfrac12(e_t+i\vec u_{\mathrm r})$ is idempotent, its norm vanishes, and the plane $\mathbb{C}\cdot\tfrac12(e_t+i\vec u_{\mathrm r})$ is two real dimensional and one complex dimensional. Left multiplication acts on it by the phase $e^{-i\theta/2}$, the weights are $\pm\tfrac12$, the spin is $\tfrac12$, the identity $2s+1=\dim_\mathbb{R}$ reads $2=2$, and a full turn acts as $-\mathrm{id}$. All five statements are verified below to machine precision.
 
 The second claim is that the plane is a carrier for one circle and not for the group. Left multiplication by the axis of the plane preserves it; left multiplication by a transverse axis does not, and the image of that element lands at distance $\sqrt2/2$ from the plane. This is the one carrier of the three whose invariance fails, and it is why the spin-half case has two closures where the other two have one.
 
-The third claim is that the first closure is a closed subspace, of real dimension four. The subspace $\mathbb{B}P_+(\vec u)$ adds the transverse direction and nothing else, is closed under left multiplication by the whole algebra, has no smaller invariant left subspace, and is null: the norm vanishes on all of it. A field valued in it is a two-component spinor, and the algebra acts on it irreducibly.
+The third claim is that the first closure is a closed subspace, of real dimension four. The subspace $\mathbb{B}P_+(\vec u_{\mathrm r})$ adds the transverse direction and nothing else, is closed under left multiplication by the whole algebra, has no smaller invariant left subspace, and is null: the norm vanishes on all of it. A field valued in it is a two-component spinor, and the algebra acts on it irreducibly.
 
 The fourth claim is that the second closure is the algebra split by the pair of idempotents. The two ideals $S_+$ and $S_-$ meet only at zero, each is null, and $\mathbb{B}=S_+\oplus S_-$. A field valued in both is a four-component spinor. The norm on that space is not a norm on either summand: it is the pairing $N(X_++X_-)=2B(X_+,X_-)$, so the invariant length of a field is the pairing of its the two values and of nothing else.
 
@@ -23,9 +23,9 @@ $$
 
 Verified exactly. A state is a projector precisely when its norm vanishes, so the plane consists of pure states and the vanishing norm is not a defect of the carrier but its definition. The spin-zero carrier was null-free because a complex number is not a state; the spin-half carrier is null because a pure state is a projector.
 
-The sixth claim is that the two ideals are the two eigenspaces of the chirality operator. Right multiplication by $-i\vec e_z$ acts as $-1$ on $S_+(\vec e_z)$ and as $+1$ on $S_-(\vec e_z)$, verified to $0$, so the two ideals are the two eigenspaces of the chirality operator when the axis is the frame's third direction. The coefficient conjugation, which sends $i$ to $-i$ and leaves the invertibles alone, is an algebra automorphism and exchanges the two ideals. And because each ideal is null on its own, a field of one value has no invariant length: a mass term has to pair the two.
+The sixth claim is that the two ideals are the two eigenspaces of the chirality operator. Right multiplication by $-i\vec e_z$ acts as $-1$ on $S_+(\vec u_{\mathrm r})$ and as $+1$ on $S_-(\vec u_{\mathrm r})$, verified to $0$, so the two ideals are the two eigenspaces of the chirality operator when the axis is the frame's third direction. The coefficient conjugation, which sends $i$ to $-i$ and leaves the invertibles alone, is an algebra automorphism and exchanges the two ideals. And because each ideal is null on its own, a field of one value has no invariant length: a mass term has to pair the two.
 
-**The count, stated exactly.** The two summands are isomorphic as left modules: right multiplication by $\vec e_x$ carries $S_+(\vec e_z)$ onto $S_-(\vec e_z)$, since $\tfrac12(e_t+i\vec e_z)\vec e_x=\vec e_x\tfrac12(e_t-i\vec e_z)$, and being a right multiplication it commutes with every left multiplier. The two ideals are therefore two copies of one spinor, and what separates them is the right multiplication by the declared axis. The label each carries is the frame's, and the frame-free statement is the isomorphism. §*The Two Values Are Two Copies of One Spinor* of *The Free Dirac Equation in Biquaternionic Form* draws the consequence: a frame-free grading of the field does not exist in $\mathbb B$, and the handedness that does survive without a frame is which side a multiplier stands on.
+**The count, stated exactly.** The two summands are isomorphic as left modules: right multiplication by $\vec u_{\mathrm r1}$ carries $S_+(\vec u_{\mathrm r})$ onto $S_-(\vec u_{\mathrm r})$, since $\tfrac12(e_t+i\vec u_{\mathrm r})\vec u_{\mathrm r1}=\vec u_{\mathrm r1}\tfrac12(e_t-i\vec u_{\mathrm r})$, and being a right multiplication it commutes with every left multiplier. The two ideals are therefore two copies of one spinor, and what separates them is the right multiplication by the declared axis. The label each carries is the frame's, and the frame-free statement is the isomorphism. §*The Two Values Are Two Copies of One Spinor* of *The Free Dirac Equation in Biquaternionic Form* draws the consequence: a frame-free grading of the field does not exist in $\mathbb B$, and the handedness that does survive without a frame is which side a multiplier stands on.
 
 The first objection is that a null carrier cannot be a carrier of anything physical. It can, and the nullity is the point. The plane is null because a pure state is a projector, and a projector has zero norm in this algebra for the same reason that $\tfrac12(1+\sigma_z)$ has determinant zero in the Pauli algebra. The norm of the algebra is not a Hilbert norm; it is the determinant, and the determinant of a rank-one projector is zero. What the entry keeps apart is the algebraic norm $N$, which vanishes on the carrier, and the Hermitian form $\langle X,X\rangle_{*}=\sum_{\imath}\lvert X_{\imath}\rvert^{2}$, which is positive on the whole algebra and which normalises a state.
 
@@ -33,7 +33,7 @@ The second objection is that a carrier of real dimension two cannot hold a spino
 
 The third objection is that the axis is a coordinate and the article builds physics on a coordinate. The axis is a coordinate in the sense that it can be rotated, and the entry states exactly that and refuses to make it a datum. What survives the rotation is the structure: every axis gives a plane, an ideal, and a pair; no axis is preferred; and a statement proved at one axis holds at every axis because the group moves one axis to another and carries the whole family with it. The frame enters once, when a value or a chirality is named, and the entry marks that place.
 
-The letters. The algebra is $\mathbb{B}$, real of dimension eight, units $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the identity and $\vec e_{\imath}^{2}=-e_t$; the central imaginary is $i$; an element is $\tilde Q=Q_te_t+\vec Q$ with complex coefficients. The star ${}^{*}$ is the Hermitian conjugation, the bar $\bar{\cdot}$ the coefficient conjugation, and ${}^{\natural}$ the natural conjugation. The norm is $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ and $B$ is its polar form. A unit real axis is $\vec u$, with $\vec u_2,\vec u_3$ an oriented orthonormal pair completing it; the idempotents are $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$; the plane is $\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$; the closures are $S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$; the action is left multiplication, $L_X(Y)=XY$. The sectors are $\mathbb{B}_\Psi=\{X^{*}=X\}$ and $\mathbb{B}_\Phi=\{X^{*}=-X\}$, and the four sectors of the two predicates are written $\Sigma_{ij}$. A rotor is $\tilde u=\cos\tfrac\theta2e_t+\sin\tfrac\theta2\vec u$, and the spectrum of an element is the pair $\eta_{\pm}=Q_t\pm iB$ with $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$.
+The letters. The algebra is $\mathbb{B}$, real of dimension eight, units $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the identity and $\vec e_{\imath}^{2}=-e_t$; the central imaginary is $i$; an element is $\tilde Q=Q_te_t+\vec Q$ with complex coefficients. The star ${}^{*}$ is the Hermitian conjugation, the bar $\bar{\cdot}$ the coefficient conjugation, and ${}^{\natural}$ the natural conjugation. The norm is $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ and $B$ is its polar form. A unit real axis is $\vec u_{\mathrm r}$, with $\vec u_{\mathrm r1}_2,\vec u_{\mathrm r2}_3$ an oriented orthonormal pair completing it; the idempotents are $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$; the plane is $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$; the closures are $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$; the action is left multiplication, $L_X(Y)=XY$. The sectors are $\mathbb{B}_\Psi=\{X^{*}=X\}$ and $\mathbb{B}_\Phi=\{X^{*}=-X\}$, and the four sectors of the two predicates are written $\Sigma_{ij}$. A rotor is $\tilde u=\cos\tfrac\theta2e_t+\sin\tfrac\theta2\vec u_{\mathrm r}$, and the spectrum of an element is the pair $\eta_{\pm}=Q_t\pm iB$ with $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$.
 
 Boundaries. The plane, the two closures, the infinity of the family and the corners are *Introduction to the Spin-Half Biquaternion Space*; the nullity of the idempotent, of the plane and of the ideals, the isotropic dimension and the pairing are *The Spin-Half Fields and N Norm Regularity*; the spectrum $\{0,\digamma_{\mathrm{scl}}\}$, the degenerate plane inside the ideal and the square-zero elements are *The Spin-Half Fields and Spectral Regularity*; the list of three carriers and the four closure rules are *From the Spin to the Carriers and the Closures*; the idempotents, the minimality and the splitting are *The Minimal Left Ideals of the Biquaternion Algebra*; the parametrisation of the family is *The Idempotent Basis of the Biquaternion Algebra*; the one-sided action as a representation is *The One-Sided Action and the Spin Representation*. The physics is read from *The Spinor Module in Biquaternionic Form and Its Lorentz Action*, *The Free Dirac Equation in Biquaternionic Form*, *Chiral Fermions in the Biquaternion Framework*, *States, Observables and the Born Weight*, *Chirality and the Weyl Spinors*, *The Celestial Sphere of the Null Cone* and *Two Spin-Half Particles*. No dynamics, no mass value and no quantum postulate appear below.
 
@@ -54,15 +54,15 @@ Boundaries. The plane, the two closures, the infinity of the family and the corn
 
 ## The Results in Brief
 
-The carrier. The plane $\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$, of real dimension $2$ and complex dimension one, with the idempotent of the axis as its generator.
+The carrier. The plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $2$ and complex dimension one, with the idempotent of the axis as its generator.
 
-The first closure. The minimal left ideal $S_+(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u)$, of real dimension $4$ and complex dimension two, spanned over $\mathbb{C}$ by $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2\tilde\Pi_{\mathrm{id},+}$.
+The first closure. The minimal left ideal $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $4$ and complex dimension two, spanned over $\mathbb{C}$ by $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}$.
 
-The second closure. The eight-real space $\mathbb{B}=S_+(\vec u)\oplus S_-(\vec u)$, of real dimension $8$, which as a set is the algebra and as a decomposition is the algebra together with the pair of idempotents.
+The second closure. The eight-real space $\mathbb{B}=S_+(\vec u_{\mathrm r})\oplus S_-(\vec u_{\mathrm r})$, of real dimension $8$, which as a set is the algebra and as a decomposition is the algebra together with the pair of idempotents.
 
 The action. Left multiplication at every element: $\rho_{\mathrm{rep}}(X)=L_X$, with $L_X(Y)=XY$. It preserves each ideal and does not preserve the plane.
 
-The half angle. $\vec u\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+}$ and $\tilde u\tilde\Pi_{\mathrm{id},+}=e^{-i\theta/2}\tilde\Pi_{\mathrm{id},+}$, so the rotor multiplies the plane by a phase and the phase is half the rotation angle.
+The half angle. $\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+}$ and $\tilde u\tilde\Pi_{\mathrm{id},+}=e^{-i\theta/2}\tilde\Pi_{\mathrm{id},+}$, so the rotor multiplies the plane by a phase and the phase is half the rotation angle.
 
 The two numbers. The weights are $\pm\tfrac12$, the spin is $\tfrac12$, $2s+1=2$ is the dimension of the carrier, and a full turn acts as $-\mathrm{id}$, which is $(-1)^{2s}$.
 
@@ -72,13 +72,13 @@ The spectrum. $B^{2}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=-\digamma
 
 The sector. The plane away from the origin is $\Sigma_{01}$: null and spectrally regular. It is the only carrier in that sector.
 
-Inside the ideal. Every element has $\operatorname{spec}(Y)=\{0,2Q_t(Y)\}$; the degenerate elements are those with $Q_t=0$, they form the real plane $\mathbb{C}(\vec u_2-i\vec u_3)$, and they are exactly the elements with $Y^{2}=0$.
+Inside the ideal. Every element has $\operatorname{spec}(Y)=\{0,2Q_t(Y)\}$; the degenerate elements are those with $Q_t=0$, they form the real plane $\mathbb{C}(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3)$, and they are exactly the elements with $Y^{2}=0$.
 
 The isotropic dimension. Each ideal is a maximal totally isotropic subspace: the norm and the polar form vanish on it, and its real dimension is half of eight.
 
 The pairing. $N(X_++X_-)=2B(X_+,X_-)$, and the restriction of $B$ to $S_+\times S_-$ is nondegenerate: the invariant length of a field is the duality pairing of its two halves.
 
-**The two eigenspaces.** Under the coefficient conjugation the two ideals are exchanged, $\bar\Pi_+=\Pi_-$, and the bar is an automorphism; under right multiplication by $-i\vec e_z$ they are the two eigenspaces, $-1$ and $+1$.
+**The two eigenspaces.** Under the coefficient conjugation the two ideals are exchanged, $\bar\Pi_+=\Pi_-$, and the bar is an automorphism; under right multiplication by $-i\vec u_{\mathrm r}$ they are the two eigenspaces, $-1$ and $+1$.
 
 The mixedness. $N\bigl(\tfrac12(e_t+i\vec s_{\Psi})\bigr)=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ and $S^{2}=S-N(S)e_t$: the norm is the failure of a state to be pure, and it vanishes exactly on the idempotents.
 
@@ -88,30 +88,30 @@ The mass. A mass term needs both ideals, because a term built from one vanishes 
 
 ## The Plane
 
-The idempotent. For a unit real axis $\vec u$,
+The idempotent. For a unit real axis $\vec u_{\mathrm r}$,
 
 $$
-\tilde\Pi_{\mathrm{id},+}(\vec u)=\tfrac12\bigl(e_t+i\vec u\bigr),
+\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),
 \qquad
 \tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+} .
 $$
 
-The square is a one-line computation: $(e_t+i\vec u)^{2}=e_t+2i\vec u-\vec u^{2}=2e_t+2i\vec u$, since $\vec u^{2}=-\lvert\vec u\rvert^{2}e_t=-e_t$, and half of that is the element again. The idempotent is not a matrix, not a column and not a choice of basis: it is one element of the algebra, named by one unit vector.
+The square is a one-line computation: $(e_t+i\vec u_{\mathrm r})^{2}=e_t+2i\vec u_{\mathrm r}-\vec u_{\mathrm r}^{2}=2e_t+2i\vec u_{\mathrm r}$, since $\vec u_{\mathrm r}^{2}=-\lvert\vec u_{\mathrm r}\rvert^{2}e_t=-e_t$, and half of that is the element again. The idempotent is not a matrix, not a column and not a choice of basis: it is one element of the algebra, named by one unit vector.
 
 The complement. The companion element is
 
 $$
-\tilde\Pi_{\mathrm{id},-}(\vec u)=\tfrac12\bigl(e_t-i\vec u\bigr)=e_t-\tilde\Pi_{\mathrm{id},+}(\vec u),
+\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr)=e_t-\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
 \qquad
 \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0 .
 $$
 
-The product vanishes because the crossed terms cancel and the remaining square is $(e_t+i\vec u)(e_t-i\vec u)=e_t-\vec u^{2}=e_t-e_t=0$, and the product in quarters is $e_t-i\vec u+i\vec u+i^{2}\vec u^{2}=e_t+\vec u^{2}=e_t-e_t=0$. The pair is a idempotent basis: two idempotents, summing to the identity, with vanishing product. The algebra is the sum of the four corners they cut out.
+The product vanishes because the crossed terms cancel and the remaining square is $(e_t+i\vec u_{\mathrm r})(e_t-i\vec u_{\mathrm r})=e_t-\vec u_{\mathrm r}^{2}=e_t-e_t=0$, and the product in quarters is $e_t-i\vec u_{\mathrm r}+i\vec u_{\mathrm r}+i^{2}\vec u_{\mathrm r}^{2}=e_t+\vec u_{\mathrm r}^{2}=e_t-e_t=0$. The pair is a idempotent basis: two idempotents, summing to the identity, with vanishing product. The algebra is the sum of the four corners they cut out.
 
 The plane. The carrier is the complex line through the idempotent, taken as a real plane:
 
 $$
-\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)=\mathbb{R}\bigl\{\tilde\Pi_{\mathrm{id},+},\;i\tilde\Pi_{\mathrm{id},+}\bigr\},
+\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\mathbb{R}\bigl\{\tilde\Pi_{\mathrm{id},+},\;i\tilde\Pi_{\mathrm{id},+}\bigr\},
 \qquad
 \dim_\mathbb{R}\Sigma=2,\quad \dim_\mathbb{C}\Sigma=1 .
 $$
@@ -129,23 +129,23 @@ The action is one-sided. This is the difference that matters and it is worth nam
 The half angle. Two identities carry the whole spin content, and both follow from the defining property of the axis rather than from a computation with arrays:
 
 $$
-\vec u\,\tilde\Pi_{\mathrm{id},+}(\vec u)=\tfrac12\bigl(\vec u+i\vec u^{2}\bigr)=\tfrac12\bigl(\vec u-ie_t\bigr)=-i\,\tilde\Pi_{\mathrm{id},+}(\vec u),
+\vec u_{\mathrm r}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12\bigl(\vec u_{\mathrm r}+i\vec u_{\mathrm r}^{2}\bigr)=\tfrac12\bigl(\vec u_{\mathrm r}-ie_t\bigr)=-i\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
 \qquad
-\tilde\Pi_{\mathrm{id},+}(\vec u)\,\vec u=-i\,\tilde\Pi_{\mathrm{id},+}(\vec u).
+\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\,\vec u_{\mathrm r}=-i\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}).
 $$
 
-The axis multiplies the idempotent by $-i$ from either side. Now let $\tilde u=\cos\tfrac\theta2e_t+\sin\tfrac\theta2\vec u$ be the rotor of angle $\theta$ about the same axis. Its action on the plane is
+The axis multiplies the idempotent by $-i$ from either side. Now let $\tilde u=\cos\tfrac\theta2e_t+\sin\tfrac\theta2\vec u_{\mathrm r}$ be the rotor of angle $\theta$ about the same axis. Its action on the plane is
 
 $$
 \tilde u\,\tilde\Pi_{\mathrm{id},+}=\Bigl(\cos\tfrac\theta2-i\sin\tfrac\theta2\Bigr)\tilde\Pi_{\mathrm{id},+}=e^{-i\theta/2}\,\tilde\Pi_{\mathrm{id},+} .
 $$
 
-The rotor multiplies the plane by a phase, and the phase is half the angle. Nothing was inserted to produce the half: it is the identity $\vec u\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+}$ read once. A rotation of the axis by $\theta$ turns the plane by $\theta/2$, and the map from rotations to phases on the plane is two-to-one.
+The rotor multiplies the plane by a phase, and the phase is half the angle. Nothing was inserted to produce the half: it is the identity $\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+}$ read once. A rotation of the axis by $\theta$ turns the plane by $\theta/2$, and the map from rotations to phases on the plane is two-to-one.
 
-The weights. The generator of rotations about $\vec u$ is $A(\vec u)=\tfrac12\vec u$, and by the identity above it acts on the plane as the complex scalar $-\tfrac i2$. The plane is a complex line, so the operator has one complex eigenvalue, and on the two real dimensions the eigenvalues are that scalar and its conjugate:
+The weights. The generator of rotations about $\vec u_{\mathrm r}$ is $A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$, and by the identity above it acts on the plane as the complex scalar $-\tfrac i2$. The plane is a complex line, so the operator has one complex eigenvalue, and on the two real dimensions the eigenvalues are that scalar and its conjugate:
 
 $$
-\operatorname{spec}\bigl(A(\vec u)\bigr)\big|_{\Sigma}=\{-\tfrac i2,+\tfrac i2\},
+\operatorname{spec}\bigl(A(\vec u_{\mathrm r})\bigr)\big|_{\Sigma}=\{-\tfrac i2,+\tfrac i2\},
 \qquad\text{weights}\quad\{+\tfrac12,-\tfrac12\}.
 $$
 
@@ -153,7 +153,7 @@ The spin is the largest weight, $s=\tfrac12$, and the count $2s+1=2$ is the real
 
 The full turn. At $\theta=2\pi$ the phase is $e^{-i\pi}=-1$, so the operator of a full turn is $-\mathrm{id}$ on the plane while it is $+\mathrm{id}$ on every four-vector. The coefficient is $(-1)^{2s}=-1$. This is the algebraic origin of the statement that a spinor needs two full turns to return to itself, and it is a statement about the action, not about a picture: the operator of $2\pi$ is minus the identity on the carrier and plus the identity on the vector sector, and those are two different operators of the same algebra.
 
-Verification. With the axis $\vec e_z$ the residuals are: $\lVert\tilde\Pi_{\mathrm{id},+}^{2}-\tilde\Pi_{\mathrm{id},+}\rVert=0$; $\lVert\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--e}{}_t\rVert=0$; $\lVert\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\rVert=0$; the rank of $\{\tilde\Pi_{\mathrm{id},+},i\tilde\Pi_{\mathrm{id},+}\}$ is $2$; $\lVert\vec u\tilde\Pi_{\mathrm{id},++i}\tilde\Pi_{\mathrm{id},+}\rVert=0$; the rotor identity holds to $0$ at $\theta=0.9$; and a full turn gives $\lVert\tilde u\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},+}\rVert=8.7\times10^{-17}$. The last number is round-off, not a residual.
+Verification. Take the axis $\vec u_{\mathrm r}=\vec e_z$, the third vector of the coordinate frame; nothing above depends on the choice, since a rotation of $\vec u_{\mathrm r}$ is an automorphism. With that axis the residuals are: $\lVert\tilde\Pi_{\mathrm{id},+}^{2}-\tilde\Pi_{\mathrm{id},+}\rVert=0$; $\lVert\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--e}{}_t\rVert=0$; $\lVert\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\rVert=0$; the rank of $\{\tilde\Pi_{\mathrm{id},+},i\tilde\Pi_{\mathrm{id},+}\}$ is $2$; $\lVert\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},++i}\tilde\Pi_{\mathrm{id},+}\rVert=0$; the rotor identity holds to $0$ at $\theta=0.9$; and a full turn gives $\lVert\tilde u\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},+}\rVert=8.7\times10^{-17}$. The last number is round-off, not a residual.
 
 **What the plane is not.** The plane is not an ideal. It is a complex line inside the ideal, closed under multiplication by the axis and by every rotor about the axis, and not closed under multiplication by the rest of the algebra. The distinction between the line and the ideal is the distinction between the carrier and the first closure, and the next two sections are about that difference.
 
@@ -168,25 +168,25 @@ $$
 
 four real dimensions and complex dimension two. The idempotent sits on the right, so the value is in the ideal and the algebra multiplies it on the left; a right multiplication would take it out of the ideal, which is why the action of this rung is one-sided.
 
-On the carrier and on the closure. The carrier holds the elements $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}$ with $\digamma_{\mathrm{scl}}$ complex, a complex line of two real dimensions. The closure holds that line together with its image under the transverse axis, four real dimensions, so a field is a pair of complex numbers in the ideal's basis $\{\tilde\Pi_{\mathrm{id},+},\vec u_2\tilde\Pi_{\mathrm{id},+}\}$. The carrier is the state and the closure is the field, and §*The Plane Read as a State* keeps the two apart.
+On the carrier and on the closure. The carrier holds the elements $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}$ with $\digamma_{\mathrm{scl}}$ complex, a complex line of two real dimensions. The closure holds that line together with its image under the transverse axis, four real dimensions, so a field is a pair of complex numbers in the ideal's basis $\{\tilde\Pi_{\mathrm{id},+},\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}\}$. The carrier is the state and the closure is the field, and §*The Plane Read as a State* keeps the two apart.
 
 Why the pair and not one number. The second complex number is not an extra amplitude: it is the transverse direction that the plane does not contain, and §*The First Closure: The Spinor Space* shows that no real two-dimensional subspace of the algebra is invariant under the whole rotation group. A field that took values in the carrier alone would have to choose an axis and keep it, and the axis is a frame and not a datum.
 
 ## Why the Plane Is Not a Carrier for the Group
 
-The failure. Take $\vec u_2$ a unit axis orthogonal to $\vec u$. Then
+The failure. Take $\vec u_{\mathrm r1}_2$ a unit axis orthogonal to $\vec u_{\mathrm r}$. Then
 
 $$
-\vec u_2\,\tilde\Pi_{\mathrm{id},+}(\vec u)=\tfrac12\bigl(\vec u_2+i\vec u_2\vec u\bigr)=\tfrac12\bigl(\vec u_2-i\vec u_3\bigr),
+\vec u_{\mathrm r1}_2\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12\bigl(\vec u_{\mathrm r1}_2+i\vec u_{\mathrm r1}_2\vec u_{\mathrm r}\bigr)=\tfrac12\bigl(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3\bigr),
 $$
 
-using $\vec u_2\vec u=-\vec u_3$ for the oriented triple. The result has a component along $\vec u_3$, which is not a complex multiple of $\tilde\Pi_{\mathrm{id},+}$ and not even in the span of $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2\tilde\Pi_{\mathrm{id},+}$ — the second statement needs the next section, the first is immediate. The distance from the image to the plane is
+using $\vec u_{\mathrm r1}_2\vec u_{\mathrm r}=-\vec u_{\mathrm r2}_3$ for the oriented triple. The result has a component along $\vec u_{\mathrm r2}_3$, which is not a complex multiple of $\tilde\Pi_{\mathrm{id},+}$ and not even in the span of $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}$ — the second statement needs the next section, the first is immediate. The distance from the image to the plane is
 
 $$
-\operatorname{dist}\bigl(\vec u_2\tilde\Pi_{\mathrm{id},+},\Sigma(\vec u)\bigr)=\tfrac{\sqrt2}{2},
+\operatorname{dist}\bigl(\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+},\Sigma(\vec u_{\mathrm r})\bigr)=\tfrac{\sqrt2}{2},
 $$
 
-computed as the residual of the best complex multiple: the image has a component $\tfrac12\vec u_2$ that no multiple of $\tfrac12(e_t+i\vec u)$ can reproduce, since a multiple of the idempotent has equal scalar and axis parts.
+computed as the residual of the best complex multiple: the image has a component $\tfrac12\vec u_{\mathrm r1}_2$ that no multiple of $\tfrac12(e_t+i\vec u_{\mathrm r})$ can reproduce, since a multiple of the idempotent has equal scalar and axis parts.
 
 The interpretation. Left multiplication by a transverse axis moves the plane out of itself. The plane is therefore invariant under the circle of rotations about its own axis and under nothing else. Read strictly, it is a carrier for that circle, and the statement that it is the carrier of spin $\tfrac12$ is a statement about the weights of that circle, not about invariance under the group.
 
@@ -201,23 +201,23 @@ The physics of the failure. A preparation direction is not Lorentz invariant. If
 The subspace. The smallest real subspace that contains the plane and is preserved by left multiplication at every element of the algebra is
 
 $$
-S_+(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},+}(\vec u)=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},+},\;\vec u_2\tilde\Pi_{\mathrm{id},+}\bigr\},
+S_+(\vec u_{\mathrm r})=\mathbb{B}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},+},\;\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}\bigr\},
 \qquad
 \dim_\mathbb{R}S_+=4,\quad \dim_\mathbb{C}S_+=2 .
 $$
 
-Why those two vectors span it. Expand a general element in the orthonormal quadruple $e_t,\vec u,\vec u_2,\vec u_3$: $\tilde Q=Q_te_t+Q_1\vec u+Q_2\vec u_2+Q_3\vec u_3$. On the right every unit meets $\tilde\Pi_{\mathrm{id},+}$, and the four products are fixed by the multiplication of the pure units:
+Why those two vectors span it. Expand a general element in the orthonormal quadruple $e_t,\vec u_{\mathrm r},\vec u_{\mathrm r1}_2,\vec u_{\mathrm r2}_3$: $\tilde Q=Q_te_t+Q_1\vec u_{\mathrm r}+Q_2\vec u_{\mathrm r1}_2+Q_3\vec u_{\mathrm r2}_3$. On the right every unit meets $\tilde\Pi_{\mathrm{id},+}$, and the four products are fixed by the multiplication of the pure units:
 
 $$
 e_t\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec u\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+},\qquad
-\vec u_2\tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(\vec u_2-i\vec u_3\bigr),\qquad
-\vec u_3\tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(\vec u_3+i\vec u_2\bigr).
+\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+},\qquad
+\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3\bigr),\qquad
+\vec u_{\mathrm r2}_3\tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(\vec u_{\mathrm r2}_3+i\vec u_{\mathrm r1}_2\bigr).
 $$
 
-The first two are multiples of the idempotent; the last two are $\vec u_2\tilde\Pi_{\mathrm{id},+}$ and $i\vec u_2\tilde\Pi_{\mathrm{id},+}$ respectively, since $i\vec u_2\tilde\Pi_{\mathrm{id},+}=\tfrac12(i\vec u_2+\vec u_3)$ — the same element. So the image of the whole algebra is the complex span of two vectors, and the complex dimension is two.
+The first two are multiples of the idempotent; the last two are $\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}$ and $i\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}$ respectively, since $i\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}=\tfrac12(i\vec u_{\mathrm r1}_2+\vec u_{\mathrm r2}_3)$ — the same element. So the image of the whole algebra is the complex span of two vectors, and the complex dimension is two.
 
-What the closure adds. Not the complex structure: the plane was already a complex line and multiplication by $i$ acted inside it. The closure adds the transverse direction $\vec u_2$, which is two real dimensions on top of the two of the plane. The natural guess is that a spinor space is a complex line taken twice or a plane given an imaginary unit; both guesses are wrong, and the statement is worth the care because everything downstream depends on it.
+What the closure adds. Not the complex structure: the plane was already a complex line and multiplication by $i$ acted inside it. The closure adds the transverse direction $\vec u_{\mathrm r1}_2$, which is two real dimensions on top of the two of the plane. The natural guess is that a spinor space is a complex line taken twice or a plane given an imaginary unit; both guesses are wrong, and the statement is worth the care because everything downstream depends on it.
 
 Closure. For $Y\in S_+$ and any $X$, the product $XY$ lies in $S_+$ because $Y=Z\tilde\Pi_{\mathrm{id},+}$ gives $XY=(XZ)\tilde\Pi_{\mathrm{id},+}$. The verification is a residual of $1.1\times10^{-15}$ on random pairs. The map $X\mapsto X\tilde\Pi_{\mathrm{id},+}$ is a projection of the algebra onto the ideal, $\bigl(X\tilde\Pi_{\mathrm{id},+}\bigr)\tilde\Pi_{\mathrm{id},+}=X\tilde\Pi_{\mathrm{id},+}$ to $0$: the idempotent projects, and the projection is the algebra's own operation and not an added rule.
 
@@ -226,7 +226,7 @@ Minimality. No nonzero left subspace of $S_+$ is preserved by the whole algebra.
 Nullity. The norm is multiplicative and the idempotent has norm zero, so for every $X$
 
 $$
-N\bigl(X\tilde\Pi_{\mathrm{id},+}(\vec u)\bigr)=N(X)\,N\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u)\bigr)=0 .
+N\bigl(X\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=N(X)\,N\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=0 .
 $$
 
 The computation on the idempotent itself is the cancellation that names the case: the coordinates are $Q_t=\tfrac12$ and $Q_{\imath}=\tfrac i2u_{\imath}$, so the four squares are $\tfrac14$ and three copies of $-\tfrac14u_{\imath}^{2}$, and the unit length of the axis makes them sum to zero.
@@ -243,8 +243,8 @@ The splitting. The complementary idempotent gives a second ideal of the same dim
 
 $$
 X=X\tilde\Pi_{\mathrm{id},++X}\tilde\Pi_{\mathrm{id},-},\qquad
-S_+(\vec u)\cap S_-(\vec u)=\{0\},\qquad
-\mathbb{B}=S_+(\vec u)\oplus S_-(\vec u).
+S_+(\vec u_{\mathrm r})\cap S_-(\vec u_{\mathrm r})=\{0\},\qquad
+\mathbb{B}=S_+(\vec u_{\mathrm r})\oplus S_-(\vec u_{\mathrm r}).
 $$
 
 The directness is one line. If $X$ lies in both, then $X=X\tilde\Pi_{\mathrm{id},+}$ and $X=X\tilde\Pi_{\mathrm{id},-}$, so $X=X\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ using the vanishing product of the idempotents. The sum is the whole algebra because $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$ and every element splits as $X=X\tilde\Pi_{\mathrm{id},++X}\tilde\Pi_{\mathrm{id},-}$. The rank of eight basis vectors taken four from each ideal is eight, verified; the intersection is zero, verified.
@@ -253,7 +253,7 @@ The directness is one line. If $X$ lies in both, then $X=X\tilde\Pi_{\mathrm{id}
 
 **A field valued in the second closure is a general element, and this is the sentence that settles the level.** $\tilde\Xi\in\mathbb{B}$, four complex coefficients and eight real, with no constraint beyond the equation it satisfies. The idempotent pair splits the element and restricts none of its coefficients, so the set of a Dirac field is the whole algebra and the pair is a frame on it. Three truncations are therefore errors of one kind. Retaining one ideal leaves a Weyl field. Setting the element Hermitian leaves half of it, four real dimensions of eight. Reading the four coefficients as the entries of a column replaces the algebra by $\mathbb{C}^4$ and loses the product, the conjugations, the norm and the operator chirality. The eight is the algebra's real dimension and not a count of constraints.
 
-The family. The pair is unchanged when the axis is reversed, $\tilde\Pi_{\mathrm{id},+}(-\vec u)=\tilde\Pi_{\mathrm{id},-}(\vec u)$, so the unordered pair is indexed by the real projective plane and the ordered pair by the sphere. A rotation by $\pi$ about a transverse axis sends $\vec u$ to $-\vec u$ and exchanges the two idempotents; no element of the algebra sends one ideal to the other by left multiplication, since left multiplication preserves every ideal.
+The family. The pair is unchanged when the axis is reversed, $\tilde\Pi_{\mathrm{id},+}(-\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})$, so the unordered pair is indexed by the real projective plane and the ordered pair by the sphere. A rotation by $\pi$ about a transverse axis sends $\vec u_{\mathrm r}$ to $-\vec u_{\mathrm r}$ and exchanges the two idempotents; no element of the algebra sends one ideal to the other by left multiplication, since left multiplication preserves every ideal.
 
 The corners. The four corners $\tilde\Pi_{\mathrm{id},\epsilon}\mathbb{B}\tilde\Pi_{\mathrm{id},\delta}$ have real dimension two each, and the two ideals are their grouping two by two: $S_+=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$, and the same for $S_-$. Four corners of two and two ideals of four: the counts agree and the kinds do not, and the entry follows the source in refusing to identify them.
 
@@ -300,7 +300,7 @@ The scope of the identity. This is a statement about the Hermitian slice and not
 The spectrum on the plane. The square of the vector part is
 
 $$
-B^{2}\bigl(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}(\vec u)\bigr)
+B^{2}\bigl(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)
 =\sum_{\imath\in\{x,y,z\}}\Bigl(\tfrac i2\digamma_{\mathrm{scl}} u_{\imath}\Bigr)^{2}
 =-\tfrac14\digamma_{\mathrm{scl}}^{2},
 $$
@@ -308,9 +308,9 @@ $$
 because the three squares of the components of a unit vector sum to one. Residual $0$ over one hundred random $\digamma_{\mathrm{scl}}$. The factor $-\tfrac14$ is invertible, so the plane meets the degenerate cone only at $\digamma_{\mathrm{scl}}=0$: the plane is spectrally regular at every nonzero point, while its norm vanishes at every point. Its spectrum is
 
 $$
-\operatorname{spec}\bigl(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}(\vec u)\bigr)=\{0,\digamma_{\mathrm{scl}}\},
+\operatorname{spec}\bigl(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=\{0,\digamma_{\mathrm{scl}}\},
 \qquad
-\operatorname{spec}\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u)\bigr)=\{0,1\},
+\operatorname{spec}\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=\{0,1\},
 $$
 
 verified at $\digamma_{\mathrm{scl}}=0.7+0.2i$ and at the idempotent.
@@ -318,7 +318,7 @@ verified at $\digamma_{\mathrm{scl}}=0.7+0.2i$ and at the idempotent.
 The scaled idempotent. The spectrum $\{0,\digamma_{\mathrm{scl}}\}$ has a second statement, shorter and stronger: every nonzero element of the plane satisfies
 
 $$
-X^{2}=\digamma_{\mathrm{scl}} X\qquad\text{for } X=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}(\vec u),
+X^{2}=\digamma_{\mathrm{scl}} X\qquad\text{for } X=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
 $$
 
 residual $0$ over one hundred draws. So the plane is the set of rescaled idempotents: every element of the carrier is a nonzero complex multiple of a projector. The idempotent is the case $\digamma_{\mathrm{scl}}=1$, and the scale $\digamma_{\mathrm{scl}}$ is the amplitude. This is the sharpest statement of what the carrier is: not a set of projectors, but the projective line of one projector, which is the same set up to the scale that carries the amplitude.
@@ -330,22 +330,22 @@ N(Y)=0,\qquad \operatorname{spec}\bigl(Y\bigr)=\{0,\,2Q_t(Y)\},
 \qquad B^{2}(Y)=-Q_t(Y)^{2}.
 $$
 
-The last identity is the content: on the ideal the square of the vector part is minus the square of the scalar part, residual $4.6\times10^{-16}$ over one hundred random elements. So the spectral predicate on the ideal reads $Q_t\neq0$, and the degenerate elements are the ones with vanishing scalar coordinate. In the complex basis $\tilde\Pi_{\mathrm{id},+},\vec u_2\tilde\Pi_{\mathrm{id},+}$ the scalar coordinate is the first coefficient, since $Q_t(\vec u_2\tilde\Pi_{\mathrm{id},+})=0$, so the degenerate locus is
+The last identity is the content: on the ideal the square of the vector part is minus the square of the scalar part, residual $4.6\times10^{-16}$ over one hundred random elements. So the spectral predicate on the ideal reads $Q_t\neq0$, and the degenerate elements are the ones with vanishing scalar coordinate. In the complex basis $\tilde\Pi_{\mathrm{id},+},\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}$ the scalar coordinate is the first coefficient, since $Q_t(\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+})=0$, so the degenerate locus is
 
 $$
-S_+(\vec u)\cap\mathcal S=\mathbb{C}\bigl(\vec u_2-i\vec u_3\bigr),
+S_+(\vec u_{\mathrm r})\cap\mathcal S=\mathbb{C}\bigl(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3\bigr),
 \qquad \dim_\mathbb{R}=2,
 $$
 
-a real plane inside the ideal. Its generator is the element $\vec u_2-i\vec u_3$, which lies in $S_+$ — it is twice $\vec u_2\tilde\Pi_{\mathrm{id},+}$ — and which satisfies
+a real plane inside the ideal. Its generator is the element $\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3$, which lies in $S_+$ — it is twice $\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}$ — and which satisfies
 
 $$
-(\vec u_2-i\vec u_3)^{2}=0,
+(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3)^{2}=0,
 $$
 
-residual $0$. The identity is not an accident of the generator: on a null ideal the quadratic relation reduces to $Y^{2}=2Q_t(Y)Y$, so $Y^{2}=0$ exactly when $Q_t(Y)=0$. The square-zero elements and the spectrally degenerate elements are the same set, and both are the plane $\mathbb{C}(\vec u_2-i\vec u_3)$.
+residual $0$. The identity is not an accident of the generator: on a null ideal the quadratic relation reduces to $Y^{2}=2Q_t(Y)Y$, so $Y^{2}=0$ exactly when $Q_t(Y)=0$. The square-zero elements and the spectrally degenerate elements are the same set, and both are the plane $\mathbb{C}(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3)$.
 
-Two planes, not one. The degenerate plane is not the carrier. The carrier is $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, spanned by an idempotent with $Q_t=\tfrac12$; the degenerate plane is $\mathbb{C}(\vec u_2-i\vec u_3)$, spanned by a square-zero element with $Q_t=0$. They meet only at the origin, and they move together with the axis without ever coinciding. A reader who conflates them loses the whole distinction between the carrier and its exceptional locus.
+Two planes, not one. The degenerate plane is not the carrier. The carrier is $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, spanned by an idempotent with $Q_t=\tfrac12$; the degenerate plane is $\mathbb{C}(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3)$, spanned by a square-zero element with $Q_t=0$. They meet only at the origin, and they move together with the axis without ever coinciding. A reader who conflates them loses the whole distinction between the carrier and its exceptional locus.
 
 The exceptional point. The degenerate plane deserves the name used for it in the family: it is where the two eigenvalues coalesce, $0$ and $0$, where the element stops being a rescaled projector and becomes nilpotent, and where the two predicates fail together. In a one-parameter family crossing it, the spectrum closes and reopens, and the element at the crossing has no eigenvector to speak of — the algebraic statement of the coalescence is $Y^{2}=0$ with $Y\neq0$, which is exactly the statement that the spectrum has one value and the element is not a multiple of the identity.
 
@@ -360,7 +360,7 @@ The residual table.
 | $\operatorname{spec}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=\{0,\digamma_{\mathrm{scl}}\}$ | exact |
 | $X^{2}=\digamma_{\mathrm{scl}} X$ on the plane | $0$ |
 | $B^{2}(Y)=-Q_t(Y)^{2}$ on $S_+$ | $4.6\times10^{-16}$ |
-| $(\vec u_2-i\vec u_3)^{2}=0$ | $0$ |
+| $(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3)^{2}=0$ | $0$ |
 
 ## The Two Ideals and the Two Eigenspaces of the Chirality Operator
 
@@ -369,22 +369,22 @@ Two operators, two splits. Two different maps separate the algebra into two halv
 The first is the coefficient conjugation: the map that sends $i$ to $-i$ and leaves the four units alone. It is an algebra automorphism, since the structure constants of the algebra are real, and it acts on the idempotents by
 
 $$
-\overline{\tilde\Pi_{\mathrm{id},+}(\vec u)}=\tilde\Pi_{\mathrm{id},-}(\vec u),
+\overline{\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})}=\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r}),
 \qquad
-\overline{X\tilde\Pi_{\mathrm{id},+}(\vec u)}=\bar X\,\tilde\Pi_{\mathrm{id},-}(\vec u)\in S_-(\vec u),
+\overline{X\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})}=\bar X\,\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})\in S_-(\vec u_{\mathrm r}),
 $$
 
 residuals $0$ and $0$ over one hundred draws. So the bar exchanges the two ideals and exchanges the two halves of every element. The star does not do this, and cannot: it is an antiautomorphism, so it turns a left multiple into a right multiple, and it fixes both idempotents rather than exchanging them, $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ to $0$. The star preserves the set of idempotents and reverses the side; the bar exchanges the two ideals and keeps the side. A statement that requires crossing from one ideal to the other is a statement about the bar.
 
-The second is right multiplication by the axis. Since $\tilde\Pi_{\mathrm{id},\pm}(\vec u)\vec u=\mp i\tilde\Pi_{\mathrm{id},\pm}(\vec u)$, every element of an ideal is an eigenvector of the operator
+The second is right multiplication by the axis. Since $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})\vec u_{\mathrm r}=\mp i\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$, every element of an ideal is an eigenvector of the operator
 
 $$
-\gamma(\vec u)=-iR_{\vec u},\qquad
-\gamma(\vec u)\bigl|_{S_+}=-\mathrm{id},\qquad
-\gamma(\vec u)\bigl|_{S_-}=+\mathrm{id}.
+\gamma(\vec u_{\mathrm r})=-iR_{\vec u_{\mathrm r}},\qquad
+\gamma(\vec u_{\mathrm r})\bigl|_{S_+}=-\mathrm{id},\qquad
+\gamma(\vec u_{\mathrm r})\bigl|_{S_-}=+\mathrm{id}.
 $$
 
-The residuals are $0$ at the axis $\vec e_z$ and $1.1\times10^{-15}$ and $7.1\times10^{-16}$ at two tilted axes, so the identity holds axis by axis and is not an artefact of a frame. The two ideals are exactly the two eigenspaces of $\gamma(\vec u)$, and the splitting by the ideals is exactly the splitting by the value.
+The residuals are $0$ at the axis $\vec e_z$ and $1.1\times10^{-15}$ and $7.1\times10^{-16}$ at two tilted axes, so the identity holds axis by axis and is not an artefact of a frame. The two ideals are exactly the two eigenspaces of $\gamma(\vec u_{\mathrm r})$, and the splitting by the ideals is exactly the splitting by the value.
 
 The relation between the two splits. At the axis $\vec e_z$ the operator $\gamma$ is the one the corpus calls the chirality operator, and its eigenspaces are the two values. So the two ideals are the two eigenspaces of the chirality operator at that axis, and at any other axis they are its two eigenspaces there. What varies is the name and not the object: the axis of the operator is the axis of the ideals, and the value is a frame-dependent label for a member of a family that the algebra already carries. **The coincidence is exact and also tautological.** The operator is the right multiplication that defines the ideals, so its eigenspaces are the ideals by construction and it can return nothing else; what the computation establishes is that the family is one family, not that the label is a chirality of the field. $\gamma$ is the grading operator of the rank-one idempotent $\tilde\Pi_{\mathrm{id},+}$, $\gamma=1-2R_{\tilde\Pi_{\mathrm{id},+}}$, and every complex $\mathbb Z_2$-grading of $\mathbb B$ is of that form, one per point of a two-sphere; *The Free Dirac Equation in Biquaternionic Form* states this as §*The Two Values Are Two Copies of One Spinor*.
 
@@ -432,7 +432,7 @@ The four sectors. The two predicates give four sectors: $\Sigma_{11}$ for norm-r
 
 Where the plane sits. The plane away from the origin is null and spectrally regular, so it lies in $\Sigma_{01}$, and it is the only carrier in that sector: the centre is in $\Sigma_{10}$, the vector part in $\Sigma_{11}$, and the plane in $\Sigma_{01}$. The three carriers cover three sectors, one each.
 
-Where the ideal sits. Every element of an ideal is null, so the ideal lies in the union of $\Sigma_{01}$ and $\Sigma_{00}$ and nowhere else. A scan of one hundred random elements of $S_+$ found every one of them in $\Sigma_{01}$ and none elsewhere; the elements in $\Sigma_{00}$ are the degenerate plane, which is a set of measure zero inside the ideal. So the ideal is null throughout, spectrally regular almost everywhere, and degenerate exactly on the plane $\mathbb{C}(\vec u_2-i\vec u_3)$.
+Where the ideal sits. Every element of an ideal is null, so the ideal lies in the union of $\Sigma_{01}$ and $\Sigma_{00}$ and nowhere else. A scan of one hundred random elements of $S_+$ found every one of them in $\Sigma_{01}$ and none elsewhere; the elements in $\Sigma_{00}$ are the degenerate plane, which is a set of measure zero inside the ideal. So the ideal is null throughout, spectrally regular almost everywhere, and degenerate exactly on the plane $\mathbb{C}(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3)$.
 
 **The one place where the closure reaches the empty sector.** No carrier meets $\Sigma_{00}$ away from the origin: the centre is regular in the norm, the vector part is regular in both, and the plane is regular in the spectrum. The *closure* of the plane does meet it, on the degenerate plane of the ideal. That is the sharpest statement of the sector bookkeeping for spin one half: the carrier is the regular null plane, and the exceptional set is one closure away.
 
@@ -444,7 +444,7 @@ The physics of the placement. Within one value the norm says nothing at all and 
 
 The idempotent is a projector and a state. In the algebra an idempotent is a projection; in the informational sector the element $\tfrac12(e_t+i\vec s_{\Psi})$ with $\lvert\vec s_{\Psi}\rvert\le1$ is a state, Hermitian, of unit trace. The two descriptions meet at the sphere: a state is a projector exactly when $\lvert\vec s_{\Psi}\rvert=1$, and that is exactly where its norm vanishes. So the plane is a state, and the rest of the ball is not.
 
-The family of carriers is the sphere. One axis gives one idempotent and one plane. All axes give all pure states: the set of axes is the unit sphere, the set of idempotents is the unit sphere, and the set of planes is the sphere as well, since a plane determines its axis. The two-to-one correspondence axis-to-pair is the antipodal identification: $\vec u$ and $-\vec u$ give the same pair of idempotents in the opposite order. So the family of carriers of spin one half is the Bloch sphere, and the projective plane of the pairs is the sphere with antipodes identified, which is the sphere of unoriented axes.
+The family of carriers is the sphere. One axis gives one idempotent and one plane. All axes give all pure states: the set of axes is the unit sphere, the set of idempotents is the unit sphere, and the set of planes is the sphere as well, since a plane determines its axis. The two-to-one correspondence axis-to-pair is the antipodal identification: $\vec u_{\mathrm r}$ and $-\vec u_{\mathrm r}$ give the same pair of idempotents in the opposite order. So the family of carriers of spin one half is the Bloch sphere, and the projective plane of the pairs is the sphere with antipodes identified, which is the sphere of unoriented axes.
 
 The measurement is the idempotent basis. The two idempotents of the axis satisfy
 
@@ -456,14 +456,14 @@ $$
 
 Read physically, the first is completeness: the two outcomes are exhaustive and their weights sum to one. The second is exclusivity: the two outcomes never both occur. A complete exclusive pair of outcomes is exactly what a two-outcome measurement is, so the idempotent basis of an axis *is* a Stern–Gerlach analyser along that axis, and the algebra supplies the analyser and the algebra supplies the arithmetic of the outcomes in the same two elements.
 
-The Born weight. Let the analyser be $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ and the state $\tfrac12(e_t+i\vec s_{\Psi})$. The normalised pairing of the state with each outcome is
+The Born weight. Let the analyser be $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ and the state $\tfrac12(e_t+i\vec s_{\Psi})$. The normalised pairing of the state with each outcome is
 
 $$
-p_\pm=\frac{\langle\tilde\Pi_{\mathrm{id},\pm}(\vec u),\tfrac12(e_t+i\vec s_{\Psi})\rangle_{*}}{\langle\tfrac12(e_t+i\vec s_{\Psi}),e_t\rangle_{*}}
-=\tfrac12\bigl(1\pm\vec u\cdot\vec s_{\Psi}\bigr),
+p_\pm=\frac{\langle\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r}),\tfrac12(e_t+i\vec s_{\Psi})\rangle_{*}}{\langle\tfrac12(e_t+i\vec s_{\Psi}),e_t\rangle_{*}}
+=\tfrac12\bigl(1\pm\vec u_{\mathrm r}\cdot\vec s_{\Psi}\bigr),
 $$
 
-which is the standard formula for a spin-$\tfrac12$ measurement along $\vec u$ of a state polarised along $\vec s_{\Psi}$, and the two weights sum to one by the completeness of the pair. The formula is the archive's and is quoted, not derived here; what the entry adds is its place: the probability is the pairing of the state with an *element of the carrier's own basis*, and the carrier's axis is the analyser's axis.
+which is the standard formula for a spin-$\tfrac12$ measurement along $\vec u_{\mathrm r}$ of a state polarised along $\vec s_{\Psi}$, and the two weights sum to one by the completeness of the pair. The formula is the archive's and is quoted, not derived here; what the entry adds is its place: the probability is the pairing of the state with an *element of the carrier's own basis*, and the carrier's axis is the analyser's axis.
 
 Amplitude and scale. The plane is the projective line of one projector together with a complex scale, and the scale is the amplitude. A nonzero element of the plane is $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}$, with $\digamma_{\mathrm{scl}}$ a complex number; the state is the idempotent, and the square root of the state is the element. The complex scale is the phase of the field, and the phase is what the action multiplies by $e^{-i\theta/2}$. So the carrier holds the two things a spinor holds: a direction, which is the axis, and a phase, which is the scale.
 
@@ -471,7 +471,7 @@ The field and the state. The distinction that the entry keeps throughout is that
 
 Why the algebra's norm is not the probability. The algebraic norm vanishes on the pure states and is not positive anywhere; the Hermitian form $\langle X,X\rangle_{*}=\sum_{\imath}\lvert X_{\imath}\rvert^{2}$ is positive definite and supplies the normalisation. Two different objects, two different jobs. The entry uses $N$ for the multiplicativity, the nullity and the pairing, and the Hermitian form for the weights, and it never substitutes one for the other.
 
-The light cone. The degenerate plane of the ideal has a physical name too. Its generator is the complex null vector $\vec u_2-i\vec u_3$, whose square vanishes, and the archive's celestial sphere is exactly the set of such directions up to scale: a massless element is a direction together with a phase, the direction a point of the sphere and the phase the little-group circle over it. Within one value the degenerate plane is the complex line over one such point. So the exceptional locus of the ideal is the spinor of a null direction, and the axis of the plane chooses which point of the chiral sphere it is.
+The light cone. The degenerate plane of the ideal has a physical name too. Its generator is the complex null vector $\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3$, whose square vanishes, and the archive's celestial sphere is exactly the set of such directions up to scale: a massless element is a direction together with a phase, the direction a point of the sphere and the phase the little-group circle over it. Within one value the degenerate plane is the complex line over one such point. So the exceptional locus of the ideal is the spinor of a null direction, and the axis of the plane chooses which point of the chiral sphere it is.
 
 **What the sphere does not carry.** The sphere of directions carries no scale and no dynamics: the norm that would give the scale vanishes on all of it, and a weight is a representation datum and not an equation. The same boundary applies here and the entry repeats it: the algebra gives the carrier, the weights, the pairing and the sectors, and gives no frequency and no momentum except through the elements that represent them.
 
@@ -483,7 +483,7 @@ The light cone. The degenerate plane of the ideal has a physical name too. Its g
 
 3. The half angle is the fermion sign. The rotor acts as $e^{-i\theta/2}$ and a full turn as $-\mathrm{id}$. Nothing about this is a convention of sign: the factor of two is the map from the group of rotations to the phases on the carrier, and the minus sign at $2\pi$ is its kernel. Every statement about the double cover of the Lorentz group in the corpus is this one line read on a different carrier.
 
-4. The two ideals are the two eigenspaces of the chirality operator. The eigenspaces of $-iR_{\vec u}$ are the two minimal left ideals of the axis, verified to $10^{-15}$ at three axes. A field valued in one ideal is a Weyl field; the projection $Ξ_{\mathrm{wfn}}\mapstoΞ_{\mathrm{wfn}}\tilde\Pi_{\mathrm{id},\pm}$ is the chiral projection; and the fact that the operator is a right multiplication while the action is a left multiplication is why chirality and the action commute.
+4. The two ideals are the two eigenspaces of the chirality operator. The eigenspaces of $-iR_{\vec u_{\mathrm r}}$ are the two minimal left ideals of the axis, verified to $10^{-15}$ at three axes. A field valued in one ideal is a Weyl field; the projection $Ξ_{\mathrm{wfn}}\mapstoΞ_{\mathrm{wfn}}\tilde\Pi_{\mathrm{id},\pm}$ is the chiral projection; and the fact that the operator is a right multiplication while the action is a left multiplication is why chirality and the action commute.
 
 5. Mass is the pairing of the two eigenspaces. The norm on the field is $2B(X_+,X_-)$ and on a single ideal it is zero. So a mass term has to pair the two, and the archive's Dirac pair, with the mass as the coefficient between the two components, is that pairing written as an equation. A massless field can be one ideal; a massive field cannot.
 
@@ -493,7 +493,7 @@ The light cone. The degenerate plane of the ideal has a physical name too. Its g
 
 8. The plane fails where the centre and the vector part do not. The one carrier that is not invariant under the whole group is the one built from a choice. Read physically: a definite spin direction is preserved by rotations about itself and destroyed by a boost, which is the statement that a state is not a Lorentz invariant object but a frame-dependent one.
 
-9. The exceptional locus is the null spinor. Inside one value the degenerate elements form the plane over $\vec u_2-i\vec u_3$, they are exactly the square-zero elements, and they are the direction datum of a massless element in the archive's celestial sphere. The carrier never meets them; the closure does.
+9. The exceptional locus is the null spinor. Inside one value the degenerate elements form the plane over $\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3$, they are exactly the square-zero elements, and they are the direction datum of a massless element in the archive's celestial sphere. The carrier never meets them; the closure does.
 
 10. The sectors say which invariant is informative. On the plane the norm is uniformly zero and the spectrum separates; on the field the spectrum can degenerate and the norm separates. Which of the two scalars carries information is a property of the carrier and not of the element, and that is why the entry computes both everywhere.
 
@@ -529,21 +529,21 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 
-The carrier of spin one half is the plane $\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$, of real dimension two, generated by the idempotent of a unit real axis and acted on by left multiplication. The action is one-sided, the weights are $\pm\tfrac12$, $2s+1=2$ counts the real dimensions of the carrier, and a full turn acts as $-\mathrm{id}$.
+The carrier of spin one half is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension two, generated by the idempotent of a unit real axis and acted on by left multiplication. The action is one-sided, the weights are $\pm\tfrac12$, $2s+1=2$ counts the real dimensions of the carrier, and a full turn acts as $-\mathrm{id}$.
 
-The plane is invariant under the rotations about its own axis and under no others: a transverse axis sends the idempotent to $\tfrac12(\vec u_2-i\vec u_3)$, at distance $\sqrt2/2$ from the plane. The repair is the first closure, the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ of real dimension four, spanned by $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2\tilde\Pi_{\mathrm{id},+}$, closed under the whole algebra, with no smaller invariant left subspace, and totally isotropic and maximal. The completion is the second closure, $\mathbb{B}=S_+\oplus S_-$, which as a set is the algebra — a field valued in it is a general element, four complex coefficients and eight real, with no constraint beyond its equation — and as a decomposition is the algebra with a idempotent pair.
+The plane is invariant under the rotations about its own axis and under no others: a transverse axis sends the idempotent to $\tfrac12(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3)$, at distance $\sqrt2/2$ from the plane. The repair is the first closure, the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ of real dimension four, spanned by $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r1}_2\tilde\Pi_{\mathrm{id},+}$, closed under the whole algebra, with no smaller invariant left subspace, and totally isotropic and maximal. The completion is the second closure, $\mathbb{B}=S_+\oplus S_-$, which as a set is the algebra — a field valued in it is a general element, four complex coefficients and eight real, with no constraint beyond its equation — and as a decomposition is the algebra with a idempotent pair.
 
 The norm vanishes on the plane and on each ideal; on the state slice it is $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, which is the departure from purity, so the nullity of the carrier is the purity of its elements and $S^{2}=S-N e_t$ states it in one line. The spectrum separates instead: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on the plane, $\operatorname{spec}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=\{0,\digamma_{\mathrm{scl}}\}$, and every element of the plane is a rescaled projector. So the plane away from the origin is $\Sigma_{01}$ and it is the only carrier in that sector.
 
-Inside one ideal every element is null, $\operatorname{spec}(Y)=\{0,2Q_t(Y)\}$, and the degenerate elements are the square-zero ones: they form the real plane $\mathbb{C}(\vec u_2-i\vec u_3)$, the exceptional locus of the closure and the spinor of a null direction.
+Inside one ideal every element is null, $\operatorname{spec}(Y)=\{0,2Q_t(Y)\}$, and the degenerate elements are the square-zero ones: they form the real plane $\mathbb{C}(\vec u_{\mathrm r1}_2-i\vec u_{\mathrm r2}_3)$, the exceptional locus of the closure and the spinor of a null direction.
 
-The two ideals are the two eigenspaces of the chirality operator: they are the eigenspaces of $-iR_{\vec u}$, and the coefficient conjugation exchanges them and is an automorphism. On the eight-real space the norm becomes the pairing, $N(X_++X_-)=2B(X_+,X_-)$, nondegenerate: the invariant length of a spinor of one value is zero, and the mass is the pairing of the two. The carrier is one pure state and its amplitude; the family over all axes is the Bloch sphere; the idempotent pair is a complete exclusive two-outcome analyser; and the weight $\tfrac12(1\pm\vec u\cdot\vec s_{\Psi})$ is the pairing of the state with the analyser's own basis.
+The two ideals are the two eigenspaces of the chirality operator: they are the eigenspaces of $-iR_{\vec u_{\mathrm r}}$, and the coefficient conjugation exchanges them and is an automorphism. On the eight-real space the norm becomes the pairing, $N(X_++X_-)=2B(X_+,X_-)$, nondegenerate: the invariant length of a spinor of one value is zero, and the mass is the pairing of the two. The carrier is one pure state and its amplitude; the family over all axes is the Bloch sphere; the idempotent pair is a complete exclusive two-outcome analyser; and the weight $\tfrac12(1\pm\vec u_{\mathrm r}\cdot\vec s_{\Psi})$ is the pairing of the state with the analyser's own basis.
 
 ## Summary of Notation
 
@@ -551,19 +551,19 @@ The two ideals are the two eigenspaces of the chirality operator: they are the e
 | --- | --- |
 | $\mathbb{B}$ | the biquaternion algebra, real, of dimension $8$ |
 | $e_t,\vec e_x,\vec e_y,\vec e_z$ | the units, $e_t$ the identity, $\vec e_{\imath}^{2}=-e_t$ |
-| $\vec u$ | a unit real axis, the parameter of the family |
-| $\vec u_2,\vec u_3$ | an oriented orthonormal pair completing the axis |
+| $\vec u_{\mathrm r}$ | a unit real axis, the parameter of the family |
+| $\vec u_{\mathrm r1}_2,\vec u_{\mathrm r2}_3$ | an oriented orthonormal pair completing the axis |
 | $\theta$ | the rotation angle, twice the rotor angle |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$ | the two idempotents of the axis, a idempotent basis |
-| $\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$ | the carrier, $\dim_\mathbb{R}=2$ |
-| $S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ | the first closure, $\dim_\mathbb{R}=4$ |
+| $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis, a idempotent basis |
+| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the carrier, $\dim_\mathbb{R}=2$ |
+| $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the first closure, $\dim_\mathbb{R}=4$ |
 | $S_+\oplus S_-=\mathbb{B}$ | the second closure, the eight-real space, $\dim_\mathbb{R}=8$ |
 | $L_X$, $R_X$ | left and right multiplication by $X$ |
 | $\rho_{\mathrm{rep}}$ | the representation $X\mapsto L_X$ on the carrier |
 | $N$, $B$ | the norm $Q_t^{2}+\lvert\vec Q\rvert^{2}$ and its polar form |
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square of the vector part, the spectral discriminant |
 | $\Sigma_{ij}$ | the sector of norm-regularity $i$ and spectral regularity $j$ |
-| $\gamma(\vec u)=-iR_{\vec u}$ | the chirality operator of the axis |
+| $\gamma(\vec u_{\mathrm r})=-iR_{\vec u_{\mathrm r}}$ | the chirality operator of the axis |
 | $\bar{\cdot}$, ${}^{*}$ | coefficient conjugation (automorphism) and Hermitian conjugation (antiautomorphism) |
 | $S_{\vec s}=\tfrac12(e_t+i\vec s_{\Psi})$ | a state of the informational sector, $\lvert\vec s_{\Psi}\rvert\le1$ |
 | $m$ | the mass coefficient of the Dirac pair |

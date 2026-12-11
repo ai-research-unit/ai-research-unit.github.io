@@ -142,25 +142,25 @@ $$
 An eigenbasis is one vector in each corner, and the left and right actions are both diagonal in it.
 
 $$
-\mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-},\ \vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-}),\qquad
+\mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},+},\ \vec\Pi_{\mathrm{nil},-},\ \tilde\Pi_{\mathrm{id},-}),\qquad
 L_{\tilde Q}=\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-}),\qquad
 R_{\tilde Q}=\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-}) .
 $$
 
 The four vectors are the matrix units, and their multiplication is the corner rule.
 
-| product | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},-}$ | $\vec\Pi_{\mathrm{nil},+}$ | $\tilde\Pi_{\mathrm{id},-}$ |
+| product | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},+}$ | $\vec\Pi_{\mathrm{nil},-}$ | $\tilde\Pi_{\mathrm{id},-}$ |
 | --- | --- | --- | --- | --- |
-| $\tilde\Pi_{\mathrm{id},+}$ | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},-}$ | $0$ | $0$ |
-| $\vec\Pi_{\mathrm{nil},-}$ | $0$ | $0$ | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},-}$ |
-| $\vec\Pi_{\mathrm{nil},+}$ | $\vec\Pi_{\mathrm{nil},+}$ | $\tilde\Pi_{\mathrm{id},-}$ | $0$ | $0$ |
-| $\tilde\Pi_{\mathrm{id},-}$ | $0$ | $0$ | $\vec\Pi_{\mathrm{nil},+}$ | $\tilde\Pi_{\mathrm{id},-}$ |
+| $\tilde\Pi_{\mathrm{id},+}$ | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},+}$ | $0$ | $0$ |
+| $\vec\Pi_{\mathrm{nil},+}$ | $0$ | $0$ | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},+}$ |
+| $\vec\Pi_{\mathrm{nil},-}$ | $\vec\Pi_{\mathrm{nil},-}$ | $\tilde\Pi_{\mathrm{id},-}$ | $0$ | $0$ |
+| $\tilde\Pi_{\mathrm{id},-}$ | $0$ | $0$ | $\vec\Pi_{\mathrm{nil},-}$ | $\tilde\Pi_{\mathrm{id},-}$ |
 
 The pair is fixed only up to one scale.
 
 $$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},\pm}^2=0,\qquad
-(\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-})\longmapsto(\mu\vec\Pi_{\mathrm{nil},+},\mu^{-1}\vec\Pi_{\mathrm{nil},-}) .
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},\pm}^2=0,\qquad
+(\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+})\longmapsto(\mu\vec\Pi_{\mathrm{nil},-},\mu^{-1}\vec\Pi_{\mathrm{nil},+}) .
 $$
 
 Every element has a unique expansion in that basis, and the coordinate map is an algebra isomorphism.
@@ -182,8 +182,8 @@ The four labels are independent, and they are the corner indices.
 | vector | corner | $L_{\tilde Q}$ | $R_{\tilde Q}$ | $L_{\vec Z}$ | $R_{\vec Z}$ |
 | --- | --- | --- | --- | --- | --- |
 | $\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{++}$ | $\eta_{+}$ | $\eta_{+}$ | $+1$ | $+1$ |
-| $\vec\Pi_{\mathrm{nil},-}$ | $\mathbb{B}_{+-}$ | $\eta_{+}$ | $\eta_{-}$ | $+1$ | $-1$ |
-| $\vec\Pi_{\mathrm{nil},+}$ | $\mathbb{B}_{-+}$ | $\eta_{-}$ | $\eta_{+}$ | $-1$ | $+1$ |
+| $\vec\Pi_{\mathrm{nil},+}$ | $\mathbb{B}_{+-}$ | $\eta_{+}$ | $\eta_{-}$ | $+1$ | $-1$ |
+| $\vec\Pi_{\mathrm{nil},-}$ | $\mathbb{B}_{-+}$ | $\eta_{-}$ | $\eta_{+}$ | $-1$ | $+1$ |
 | $\tilde\Pi_{\mathrm{id},-}$ | $\mathbb{B}_{--}$ | $\eta_{-}$ | $\eta_{-}$ | $-1$ | $-1$ |
 
 ### The Centraliser
@@ -280,13 +280,13 @@ $$
 A frame adapted to the element splits the flag, and the definite Hermitian form selects one such frame.
 
 $$
-\tilde\Pi_{\mathrm{id},+}=\frac{\vec Q\vec Q^*}{2\langle\vec Q\rangle_*},\qquad \tilde\Pi_{\mathrm{id},-}=\frac{\vec Q^*\vec Q}{2\langle\vec Q\rangle_*},\qquad \vec\Pi_{\mathrm{nil},+}=\frac{\vec Q^*}{2\langle\vec Q\rangle_*},\qquad \vec\Pi_{\mathrm{nil},-}=\vec Q .
+\tilde\Pi_{\mathrm{id},+}=\frac{\vec Q\vec Q^*}{2\langle\vec Q\rangle_*},\qquad \tilde\Pi_{\mathrm{id},-}=\frac{\vec Q^*\vec Q}{2\langle\vec Q\rangle_*},\qquad \vec\Pi_{\mathrm{nil},-}=\frac{\vec Q^*}{2\langle\vec Q\rangle_*},\qquad \vec\Pi_{\mathrm{nil},+}=\vec Q .
 $$
 
 The Jordan basis is a pair of blocks, and the two chains are the two mixed corners.
 
 $$
-\mathcal{J}(\tilde Q)=(\vec\Pi_{\mathrm{nil},-},\ \tilde\Pi_{\mathrm{id},-},\ \tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},+}),\qquad L_{\tilde Q}=\operatorname{diag}\bigl(J_2(Q_t),J_2(Q_t)\bigr),\qquad J_2(Q_t)=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}.
+\mathcal{J}(\tilde Q)=(\vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-},\ \tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-}),\qquad L_{\tilde Q}=\operatorname{diag}\bigl(J_2(Q_t),J_2(Q_t)\bigr),\qquad J_2(Q_t)=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}.
 $$
 
 The exponential truncates on the cone, so there is no frequency.
@@ -422,7 +422,7 @@ Read: in the adapted frame the semisimple part occupies the two diagonal corners
 
 $$
 \tilde Q=\eta_{+}\tilde\Pi_{\mathrm{id},++}\eta_{-}\tilde\Pi_{\mathrm{id},-+}\vec\Pi_{\mathrm{nil}}\quad(\vec\Pi_{\mathrm{nil}}=0\ \text{off the cone}),\qquad
-\tilde Q\tilde\Pi_{\mathrm{id},-}=Q_t\tilde\Pi_{\mathrm{id},-+}\vec\Pi_{\mathrm{nil},-} .
+\tilde Q\tilde\Pi_{\mathrm{id},-}=Q_t\tilde\Pi_{\mathrm{id},-+}\vec\Pi_{\mathrm{nil},+} .
 $$
 
 On the cone the exponential is polynomial.
@@ -587,7 +587,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -618,8 +618,8 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | $\vec Z=-i\vec Q/B$ | the root, a pure square root of $e_t$ off the cone |
 | $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\pm\vec Z)$ | the spectral idempotents |
 | $\vec\Pi_{\mathrm{nil},\pm}$ | the two nilpotents of the eigenbasis, in the mixed corners |
-| $\mathcal{B}(\tilde Q)$ | the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ |
-| $\mathcal{J}(\tilde Q)$ | the Jordan basis $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-},\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ |
+| $\mathcal{B}(\tilde Q)$ | the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ |
+| $\mathcal{J}(\tilde Q)$ | the Jordan basis $(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-},\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$ |
 | $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
 | $\mathcal S_{\mathrm{s}},\mathcal S_{\mathrm{n}},\mathcal S_{\mathrm{u}}$ | the scalar, nilpotent and unipotent strata |
 | $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four sectors of $(\langle\cdot\rangle_{\natural},B^2)$ |

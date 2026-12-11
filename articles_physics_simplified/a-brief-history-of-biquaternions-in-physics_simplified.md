@@ -7,7 +7,7 @@
 
 Two qualifications belong at the start. Most nineteenth-century physics that used "quaternions" used the real quaternions $\mathbb{H}$, not the biquaternions; the quaternion formulation of Maxwell's equations, the quaternionists' campaign and the vector revolt all concern real quaternions, and the biquaternion thread is narrower — the complexified algebra, whose principal physical use before 1950 is the formulation of the Lorentz group and of special relativity. And $\mathbb{B}$ *contains* $M_2(\mathbb{C})$ and therefore, as a matter of algebra, contains the objects quantum physics later used: that is a structural fact, not a historical one, and the word "near-miss" is a retrospective description.
 
-**The chain is quoted and not derived.** Where this history reports the idempotent frame, the passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); the history cites it and adds no reading of its own.
+**The chain is quoted and not derived.** Where this history reports the idempotent frame, the passage from one declared direction to the oriented orthonormal basis and the basis of the two projectors is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); the history cites it and adds no reading of its own.
 
 ## The Load-Bearing Ideas
 

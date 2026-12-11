@@ -9,16 +9,16 @@ The **vacuum state** is the state of lowest energy, the reference state relative
 
 The second question has a sharp answer in the biquaternion framework, and this article is about that answer.
 
-- **Established, and recomputed below.** For a **single fermionic mode** the framework contains the vacuum as a concrete algebraic object: the Hermitian idempotent $\tfrac12\big(e_t+i\vec e_z\big)$
+- **Established, and recomputed below.** For a **single fermionic mode** the framework contains the vacuum as a concrete algebraic object: the Hermitian idempotent $\tfrac12\big(e_t+i\vec u_{\mathrm r}\big)$
 $$
-\tfrac12\big(e_t+i\vec e_z\big) \;=\; |0\rangle\langle 0| .
+\tfrac12\big(e_t+i\vec u_{\mathrm r}\big) \;=\; |0\rangle\langle 0| .
 $$
 
-Here $i\vec e_z$ is a root of $+1$, $(i\vec e_z)^2=e_t$, and $\tfrac12(e_t+i\vec e_z)$ and $\tfrac12(e_t-i\vec e_z)$ are its two associated idempotents.
-It is an element of the informational sector $\mathbb{B}_{\Psi}$, it is **minimal** in the sense of the algebra, its doubled scalar part is $2\,\mathrm{Sc}\bigl(\tfrac12(e_t+i\vec e_z)\bigr) = 1$, and it is the projector onto a **closed subspace** of $\mathbb{B}$, the two-complex-dimensional one-particle module. The complementary idempotent $\tfrac12(e_t-i\vec e_z)$ is the occupied-state idempotent, and the two are orthogonal and sum to the identity. The one-mode vacuum is thus, literally, a minimal idempotent.
+Here $\vec u_{\mathrm r}$ is the **state's own axis** — the direction of its Bloch vector, the spin axis on which the mode is prepared — and $i\vec u_{\mathrm r}$ is a root of $+1$, $(i\vec u_{\mathrm r})^2=e_t$, so that $\tfrac12(e_t+i\vec u_{\mathrm r})$ and $\tfrac12(e_t-i\vec u_{\mathrm r})$ are its two associated idempotents. The axis is a datum of the state and not of the algebra: the algebra does not single out one, the sphere of them is the vacuum manifold below, and the choice $\vec u_{\mathrm r}=\vec e_z$ is the example computed in §*The One-Mode Vacuum*.
+It is an element of the informational sector $\mathbb{B}_{\Psi}$, it is **minimal** in the sense of the algebra, its doubled scalar part is $2\,\mathrm{Sc}\bigl(\tfrac12(e_t+i\vec u_{\mathrm r})\bigr) = 1$, and it is the projector onto a **closed subspace** of $\mathbb{B}$, the two-complex-dimensional one-particle module. The complementary idempotent $\tfrac12(e_t-i\vec u_{\mathrm r})$ is the occupied-state idempotent, and the two are orthogonal and sum to the identity. The one-mode vacuum is thus, literally, a minimal idempotent.
 - **Established, and worth separating from the above.** The vacuum idempotent is a **zero divisor**: its biquaternion norm vanishes, and its matrix representative has vanishing determinant. The vacuum state lies on the zero-divisor cone — the framework's light cone. This is not a defect of the state; it is the algebra's statement that a rank-one idempotent is not invertible, and it ties the choice of vacuum to the choice of a null direction.
-- **The vacuum manifold.** The construction depends on a unit vector $\vec u\in S^2$ through $\tfrac12(e_t + i\vec u)$. Every such idempotent is a legitimate one-mode vacuum, and the family is the two-sphere — the Bloch sphere of the state space. The framework does not single one out; a global $SU(2)$ rotation moves one into another, and the orbit is the vacuum manifold.
-- **Gap, left visible.** For a **field** the vacuum is not an element of $\mathbb{B}$. The Fock space of a field is a module over the algebra, not a subalgebra of it, and the algebra contains no bosonic ladder at all: no pair $a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}\in\mathbb{B}$ can satisfy $[a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]=e_t$ because a commutator has vanishing scalar part while $2\,\mathrm{Sc}(e_t)=2$. So "the biquaternion vacuum" is not, in general, a biquaternion. It is an idempotent for one fermionic mode and a state in a module for a field.
+- **The vacuum manifold.** The construction depends on a unit vector $\vec u\in S^2$ through $\tfrac12(e_t + i\vec u)$. Every such idempotent is a legitimate one-mode vacuum, and the family is the two-sphere — the Bloch sphere of the state space, so that the axis of the idempotent *is* the state's Bloch vector and the state carries its axis as part of its definition. The framework does not single one out, and that is a statement about the algebra: it singles out no point, and each state carries one. A global $SU(2)$ rotation moves one into another, and the orbit is the vacuum manifold.
+- **Gap, left visible.** For a **field** the vacuum is not an element of $\mathbb{B}$. The Fock space of a field is a module over the algebra; its carrier is a subalgebra for one mode, but the Fock degree is not the algebra's product, so it is not a subalgebra in the sense of a state space. And the algebra contains no bosonic ladder at all: no pair $a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}\in\mathbb{B}$ can satisfy $[a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]=e_t$ because a commutator has vanishing scalar part while $2\,\mathrm{Sc}(e_t)=2$. So "the biquaternion vacuum" is not, in general, a biquaternion. It is an idempotent for one fermionic mode and a state in a module for a field.
 
 The article proceeds as follows. The next section recalls the standard vacuum and the sense in which it is a state. The following section fixes the idempotents of $\mathbb{B}$ and the notion of minimality. The next two sections construct the one-mode vacuum and prove that it is a minimal idempotent, and then that it is a zero divisor. The following sections describe the closed subspace it defines, the vacuum manifold, and the field case. A section separates what is established from what is interpretation, and the article closes with open questions.
 
@@ -80,50 +80,52 @@ which on an **observable** $\tilde Q_\Psi\in\mathbb{B}_{\Psi}$ takes the real va
 
 ## The One-Mode Vacuum
 
-For a single fermionic mode the algebra contains the whole ladder. With
+For a single fermionic mode the algebra contains the whole ladder. The ladder is written at the **declared axis** $\vec u_{\mathrm r}$, the axis on which the mode is prepared, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The axis is not chosen by the algebra — a rotation of it is an automorphism carrying every identity below with it — and it is declared once because the vacuum is a direction before it is an idempotent. With
 $$
-\vec\Pi_{\mathrm{nil},x} = \tfrac12\big(i\vec e_x - \vec e_y\big),
+\vec\Pi_{\mathrm{nil},+} = \tfrac12\big(i\vec u_{\mathrm r1} - \vec u_{\mathrm r2}\big),
 \qquad
-\vec\Pi_{\mathrm{nil},y} = \tfrac12\big(i\vec e_x + \vec e_y\big),
+\vec\Pi_{\mathrm{nil},-} = \tfrac12\big(i\vec u_{\mathrm r1} + \vec u_{\mathrm r2}\big),
 $$
 one has, as the Fock article establishes,
 $$
-\big\{\vec\Pi_{\mathrm{nil},x}, \vec\Pi_{\mathrm{nil},y}\big\} = e_t,
+\big\{\vec\Pi_{\mathrm{nil},+}, \vec\Pi_{\mathrm{nil},-}\big\} = e_t,
 \qquad
-\vec\Pi_{\mathrm{nil},x}^2 = 0,
+\vec\Pi_{\mathrm{nil},+}^2 = 0,
 \qquad
-(\vec\Pi_{\mathrm{nil},y})^2 = 0,
+(\vec\Pi_{\mathrm{nil},-})^2 = 0,
 \qquad
-\tilde\Pi_{\mathrm{id},-} = \vec\Pi_{\mathrm{nil},y} \vec\Pi_{\mathrm{nil},x} = \tfrac12\big(e_t - i\vec e_z\big).
+\tilde\Pi_{\mathrm{id},-} = \vec\Pi_{\mathrm{nil},-} \vec\Pi_{\mathrm{nil},+} = \tfrac12\big(e_t - i\vec u_{\mathrm r}\big).
 $$
 The number operator is a projector, so its spectrum is $\{0,1\}$: the mode is either empty or occupied. The **vacuum projector** is the spectral projector onto the empty eigenvalue,
 $$
-\boxed{\;|0\rangle\langle 0| \;=\; e_t - \tilde\Pi_{\mathrm{id},-} \;=\; \tfrac12\big(e_t + i\vec e_z\big) \;=\; \tilde\Pi_{\mathrm{id},+}\;}.
+\boxed{\;|0\rangle\langle 0| \;=\; e_t - \tilde\Pi_{\mathrm{id},-} \;=\; \tfrac12\big(e_t + i\vec u_{\mathrm r}\big) \;=\; \tilde\Pi_{\mathrm{id},+}\;}.
 $$
 Here and below
 $$
 \tilde\Pi_{\mathrm{id}}(\pm\vec u) \;=\; \tfrac12\big(e_t \pm i\vec u\big),
 \qquad \vec u\in S^2,
 $$
-denotes the pair of Hermitian idempotents associated with the unit vector $\vec u$.
+denotes the pair of Hermitian idempotents associated with the unit vector $\vec u$. The vacuum idempotent is of this form with $\vec u=\vec u_{\mathrm r}$, and $\vec u_{\mathrm r}$ is the state's Bloch vector.
 
-**The vacuum idempotent is minimal, Hermitian, and of unit doubled scalar part.** It is convenient to verify the four defining properties at once, using $\vec e_z^2=-e_t$:
+**The vacuum idempotent is minimal, Hermitian, and of unit doubled scalar part.** It is convenient to verify the four defining properties at once, using $\vec u_{\mathrm r}^2=-e_t$:
 $$
-\tilde\Pi_{\mathrm{id},+}^2 = \tfrac14\big(e_t + i\vec e_z\big)^2 = \tfrac14\big(e_t + 2i\vec e_z + (i\vec e_z)^2\big) = \tfrac14\big(e_t + 2i\vec e_z - e_t\big) = \tfrac12\big(e_t+i\vec e_z\big) = \tilde\Pi_{\mathrm{id},+},
+\tilde\Pi_{\mathrm{id},+}^2 = \tfrac14\big(e_t + i\vec u_{\mathrm r}\big)^2 = \tfrac14\big(e_t + 2i\vec u_{\mathrm r} + (i\vec u_{\mathrm r})^2\big) = \tfrac14\big(e_t + 2i\vec u_{\mathrm r} - e_t\big) = \tfrac12\big(e_t+i\vec u_{\mathrm r}\big) = \tilde\Pi_{\mathrm{id},+},
 $$
-so it is idempotent; $\bar{\tilde\Pi_{\mathrm{id},+}} = \tfrac12(e_t - i\vec e_z)$ and $\tilde\Pi_{\mathrm{id},+}^{*} = \tfrac12(e_t + i\vec e_z)^{*} = \tfrac12(e_t + i\vec e_z) = \tilde\Pi_{\mathrm{id},+}$, since $\vec e_z^{*} = -\vec e_z$ and $i^{*} = -i$, so it is Hermitian and lies in $\mathbb{B}_{\Psi}$;
+so it is idempotent; $\bar{\tilde\Pi_{\mathrm{id},+}} = \tfrac12(e_t - i\vec u_{\mathrm r})$ and $\tilde\Pi_{\mathrm{id},+}^{*} = \tfrac12(e_t + i\vec u_{\mathrm r})^{*} = \tfrac12(e_t + i\vec u_{\mathrm r}) = \tilde\Pi_{\mathrm{id},+}$, since $\vec u_{\mathrm r}^{*} = -\vec u_{\mathrm r}$ and $i^{*} = -i$, so it is Hermitian and lies in $\mathbb{B}_{\Psi}$;
 $$
 2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}\big) = 2\cdot\tfrac12 = 1,
 $$
 so its doubled scalar part is one; and
 $$
-\mathsf{M}_2\big(\tilde\Pi_{\mathrm{id},+}\big) = \tfrac12\big(I_2 + i\mathsf{M}_2(\vec e_z)\big) = \tfrac12\big(I_2 + \sigma_3\big) = \begin{pmatrix}1&0\\0&0\end{pmatrix},
+\mathsf{M}_2\big(\tilde\Pi_{\mathrm{id},+}\big) = \tfrac12\big(I_2 + i\mathsf{M}_2(\vec u_{\mathrm r})\big) = \begin{pmatrix}1&0\\0&0\end{pmatrix},
 $$
-which has rank one. Hence $\tilde\Pi_{\mathrm{id},+}$ is a **minimal idempotent** with doubled scalar part one: the one-mode vacuum.
+in the module coordinates carried by the axis, which has rank one. Hence $\tilde\Pi_{\mathrm{id},+}$ is a **minimal idempotent** with doubled scalar part one: the one-mode vacuum.
+
+**The worked example.** Take the axis $\vec u_{\mathrm r}=\vec e_z$, the third vector of the coordinate frame; nothing above depends on the choice, since a rotation of $\vec u_{\mathrm r}$ is an automorphism. At that axis, with $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$, the whole of the above is the third-vector form in which the identity is usually computed: $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x+\vec e_y)$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$, and $\mathsf{M}_2(i\vec e_z)=\sigma_3$, so that $\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=\tfrac12(I_2+\sigma_3)$. Nothing in the derivation uses the third vector rather than another: it uses $\vec u_{\mathrm r}^2=-e_t$, which holds for every unit pure direction.
 
 The complementary idempotent and the resolution of the identity are immediate:
 $$
-\tilde\Pi_{\mathrm{id},-} = \tfrac12\big(e_t - i\vec e_z\big) = \mathsf{M}_2^{-1}\begin{pmatrix}0&0\\0&1\end{pmatrix},
+\tilde\Pi_{\mathrm{id},-} = \tfrac12\big(e_t - i\vec u_{\mathrm r}\big) = \mathsf{M}_2^{-1}\begin{pmatrix}0&0\\0&1\end{pmatrix},
 \qquad
 \tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t,
 \qquad
@@ -131,20 +133,20 @@ $$
 $$
 The two-dimensional identity is resolved into the empty and occupied idempotents, and the corner at the vacuum is $\mathbb{C}$. The fermion-parity operator is the difference obtained from the same pair,
 $$
-(-1)^F \;=\; \tilde\Pi_{\mathrm{id},+} - \tilde\Pi_{\mathrm{id},-} \;=\; i\vec e_z,
+(-1)^F \;=\; \tilde\Pi_{\mathrm{id},+} - \tilde\Pi_{\mathrm{id},-} \;=\; i\vec u_{\mathrm r},
 $$
-in agreement with the Fock article's $(-1)^F=i\vec e_z$; as an operator it anticommutes with the ladder,
+which is the axis itself — the parity is the direction the vacuum was prepared on — and in agreement with the Fock article's $(-1)^F=i\vec u_{\mathrm r}$; as an operator it anticommutes with the ladder,
 $$
-(-1)^F \vec\Pi_{\mathrm{nil},x} (-1)^F = -\vec\Pi_{\mathrm{nil},x},
+(-1)^F \vec\Pi_{\mathrm{nil},+} (-1)^F = -\vec\Pi_{\mathrm{nil},+},
 \qquad
-(-1)^F \vec\Pi_{\mathrm{nil},y} (-1)^F = -\vec\Pi_{\mathrm{nil},y} .
+(-1)^F \vec\Pi_{\mathrm{nil},-} (-1)^F = -\vec\Pi_{\mathrm{nil},-} .
 $$
 
-**A numerical check on the whole set.** Representing $\mathbb{B}$ by $2\times2$ complex matrices through $\mathsf{M}_2$ and using explicit complex arithmetic on the coefficients, one finds: $\tilde\Pi_{\mathrm{id},+}^2-\tilde\Pi_{\mathrm{id},+}=0$; $\tilde\Pi_{\mathrm{id},+}^{*}-\tilde\Pi_{\mathrm{id},+}=0$; $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=0$ with $\mathrm{Tr}\,\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=1$; $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=I_2$; $\mathsf{M}_2((-1)^F)=\sigma_3$; and $\mathsf{M}_2((-1)^F\vec\Pi_{\mathrm{nil},x}(-1)^F) = -\mathsf{M}_2(\vec\Pi_{\mathrm{nil},x})$, all to machine precision ($<10^{-16}$). The vacuum expectation values, $\langle\cdot\rangle_t=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\,\cdot\,)$, reproduce the mode algebra,
+**A numerical check on the whole set.** Representing $\mathbb{B}$ by $2\times2$ complex matrices through $\mathsf{M}_2$ and using explicit complex arithmetic on the coefficients, one finds: $\tilde\Pi_{\mathrm{id},+}^2-\tilde\Pi_{\mathrm{id},+}=0$; $\tilde\Pi_{\mathrm{id},+}^{*}-\tilde\Pi_{\mathrm{id},+}=0$; $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=0$ with $\mathrm{Tr}\,\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=1$; $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=I_2$; $\mathsf{M}_2((-1)^F)=\sigma_3$; and $\mathsf{M}_2((-1)^F\vec\Pi_{\mathrm{nil},+}(-1)^F) = -\mathsf{M}_2(\vec\Pi_{\mathrm{nil},+})$, all to machine precision ($<10^{-16}$). The vacuum expectation values, $\langle\cdot\rangle_t=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\,\cdot\,)$, reproduce the mode algebra,
 $$
-\langle \vec\Pi_{\mathrm{nil},y} \vec\Pi_{\mathrm{nil},x}\rangle_t = 2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\big) = 0,
+\langle \vec\Pi_{\mathrm{nil},-} \vec\Pi_{\mathrm{nil},+}\rangle_t = 2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\big) = 0,
 \qquad
-\langle \vec\Pi_{\mathrm{nil},x} \vec\Pi_{\mathrm{nil},y}\rangle_t = 2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}(e_t-\tilde\Pi_{\mathrm{id},-})\big) = 1,
+\langle \vec\Pi_{\mathrm{nil},+} \vec\Pi_{\mathrm{nil},-}\rangle_t = 2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}(e_t-\tilde\Pi_{\mathrm{id},-})\big) = 1,
 $$
 which are the statements that the vacuum is empty and the mode anticommutator is normalized.
 
@@ -152,9 +154,9 @@ which are the statements that the vacuum is empty and the mode anticommutator is
 
 The single most consequential algebraic property of the vacuum idempotent is that it is **not invertible**, and the framework makes this property visible through the biquaternion norm.
 
-Compute $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural} = \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}^{\natural}$, using $\vec e_z^{\natural} = -\vec e_z$ and $i^{\natural} = i$:
+Compute $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural} = \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}^{\natural}$, using $\vec u_{\mathrm r}^{\natural} = -\vec u_{\mathrm r}$ and $i^{\natural} = i$:
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}^{\natural} = \tfrac14\big(e_t+i\vec e_z\big)\big(e_t-i\vec e_z\big) = \tfrac14\Big(e_t - i\vec e_z + i\vec e_z - i^2 \vec e_z^2\Big) = \tfrac14\big(e_t - e_t\big) = 0 .
+\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}^{\natural} = \tfrac14\big(e_t+i\vec u_{\mathrm r}\big)\big(e_t-i\vec u_{\mathrm r}\big) = \tfrac14\Big(e_t - i\vec u_{\mathrm r} + i\vec u_{\mathrm r} - i^2 \vec u_{\mathrm r}^2\Big) = \tfrac14\big(e_t - e_t\big) = 0 .
 $$
 So
 $$
@@ -190,13 +192,13 @@ The same construction, run in the reverse direction, is the Hermitian GNS recons
 
 ## The Vacuum Manifold
 
-The construction used $\vec e_z$ only through the unit vector it defines. Replacing $\vec e_z$ by $\vec u = u_x \vec e_x + u_y \vec e_y + u_z \vec e_z$ with $u_x^2+u_y^2+u_z^2=1$ gives
+The construction is written at the declared axis $\vec u_{\mathrm r}$ and uses it only through the unit vector it defines. Replacing $\vec u_{\mathrm r}$ by any other unit vector $\vec u = u_x \vec e_x + u_y \vec e_y + u_z \vec e_z$ with $u_x^2+u_y^2+u_z^2=1$ gives
 $$
 \tilde\Pi_{\mathrm{id}}(\vec u) = \tfrac12\big(e_t + i\vec u\big),
 \qquad
 \tilde\Pi_{\mathrm{id}}(-\vec u) = \tfrac12\big(e_t - i\vec u\big),
 $$
-and every identity above holds with $\vec u$ in place of $\vec e_z$, because $\vec u^2 = -e_t$ for every invertible element vector. The family
+and every identity above holds with $\vec u$ in place of $\vec u_{\mathrm r}$, because $\vec u^2 = -e_t$ for every unit pure direction. The third coordinate vector $\vec e_z$ is one point of the family and no more. The family
 $$
 \boxed{\;\mathcal{M}_{\text{vac}} \;=\; \big\{\,\tilde\Pi_{\mathrm{id}}(\vec u) : \vec u\in S^2\,\big\} \;\cong\; S^2\;}
 $$
@@ -265,11 +267,11 @@ so the zero-point contribution is $f_{\mathrm{frq},k}$ per mode and not $2f_{\ma
 
 For a single fermionic mode the vacuum of the biquaternion framework is a concrete algebra element: the Hermitian, idempotent, normalised, **minimal** idempotent
 $$
-\boxed{\;|0\rangle_{*}\langle 0| = \tilde\Pi_{\mathrm{id},+} = \tfrac12\big(e_t+i\vec e_z\big) = \mathsf{M}_2^{-1}\begin{pmatrix}1&0\\0&0\end{pmatrix},
+\boxed{\;|0\rangle_{*}\langle 0| = \tilde\Pi_{\mathrm{id},+} = \tfrac12\big(e_t+i\vec u_{\mathrm r}\big) = \mathsf{M}_2^{-1}\begin{pmatrix}1&0\\0&0\end{pmatrix},
 \qquad
-\tilde\Pi_{\mathrm{id},-} = \tfrac12\big(e_t-i\vec e_z\big) = \mathsf{M}_2^{-1}\begin{pmatrix}0&0\\0&1\end{pmatrix}\;}
+\tilde\Pi_{\mathrm{id},-} = \tfrac12\big(e_t-i\vec u_{\mathrm r}\big) = \mathsf{M}_2^{-1}\begin{pmatrix}0&0\\0&1\end{pmatrix}\;}
 $$
-with $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-} = e_t$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, and $(-1)^F = i\vec e_z = \tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$. Minimality is equivalently rank one, equivalently the one-dimensional corner $\tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}$, equivalently the minimality of the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$. That ideal is the two-complex-dimensional fundamental module — the one-particle spinor space — so the vacuum idempotent determines the module on which the field lives.
+at the state's own axis $\vec u_{\mathrm r}$, its Bloch vector, with $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-} = e_t$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, and $(-1)^F = i\vec u_{\mathrm r} = \tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$. The frame $\vec u_{\mathrm r}=\vec e_z$ is the worked example and not the law. Minimality is equivalently rank one, equivalently the one-dimensional corner $\tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}$, equivalently the minimality of the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$. That ideal is the two-complex-dimensional fundamental module — the one-particle spinor space — so the vacuum idempotent determines the module on which the field lives.
 
 The vacuum idempotent is a **zero divisor**: $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural}=0$ and $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=0$. It lies on the zero-divisor cone, and the identity is the sum of two null idempotents. The family of vacua is the two-sphere $\tilde\Pi_{\mathrm{id}}(\vec u)$, $\vec u\in S^2$ — the Bloch sphere of pure states — on which the unit real quaternions act transitively, so the framework fixes the manifold of vacua but not one vacuum.
 
@@ -289,9 +291,10 @@ For a field the vacuum is a state in a module and not an element of the algebra:
 | $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$, $\mathsf{M}_2(i)=iI_2$ | Matrix isomorphism |
 | $\tilde\Pi_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$, $\vec u\in S^2$ | Minimal idempotents; vacuum idempotents |
 | $\lvert0\rangle\langle 0\rvert=\tilde\Pi_{\mathrm{id},+}$ | One-mode vacuum idempotent |
-| $\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}$ | Number operator (occupied idempotent) |
-| $\vec\Pi_{\mathrm{nil},x}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},y}=\tfrac12(i\vec e_x+\vec e_y)$ | Single-mode ladder |
-| $(-1)^F=i\vec e_z=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$ | Fermion-parity grading |
+| $\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ | Number operator (occupied idempotent) |
+| $\vec u_{\mathrm r}$, $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | Declared vacuum axis and its ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
+| $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2})$, $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ | Single-mode ladder |
+| $(-1)^F=i\vec u_{\mathrm r}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$ | Fermion-parity grading |
 | $\mathbb{B}\tilde\Pi_{\mathrm{id}}(\vec u)\cong\mathbb{C}^2$ | Minimal left ideal; one-particle (spinor) module |
 | $\mathcal{M}_{\text{vac}}\cong S^2$ | Vacuum manifold |
 | $\omega_{\tilde\Pi_{\mathrm{id}}}(\tilde Q_3)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_3^{*})$ | Pure state defined by a minimal idempotent |

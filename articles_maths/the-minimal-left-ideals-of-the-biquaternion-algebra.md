@@ -41,7 +41,7 @@ $$
 \tilde\Pi_{\mathrm{id},-}(\vec e_z)=\tfrac12(e_t-i\vec e_z)=\begin{pmatrix}0&0\\0&1\end{pmatrix},
 $$
 
-in the $M_2(\mathbb{C})$ Pauli representation, with $e_t$ the identity and $\vec e_k=-i\sigma_k$.
+in the $M_2(\mathbb{C})$ Pauli representation, with $e_t$ the identity and $\vec e_k=-i\sigma_k$. The axis is the frame's; the same construction runs at every unit $\vec u$ with $\vec u$ in place of $\vec e_z$, and a state's own axis, the preferred spatial direction, is $\vec u_{\mathrm r}$.
 
 ## The Two Ideals
 

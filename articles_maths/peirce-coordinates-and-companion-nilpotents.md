@@ -171,13 +171,13 @@ $$
 
 *Proof.* Expand $x\zeta=x(ed_0)+\sum_i x(\nu_id_i)=(xe)d_0+\sum_i(x\nu_i)d_i$ by associativity, substitute the two expansions, and collect the coefficients of $e$ and of the $\nu_j$.
 
-**Example (the biquaternion).** Let $A=\mathbb{B}$, $e=\tilde\Pi_{\mathrm{id},+}$, $f=\tilde\Pi_{\mathrm{id},-}$, $\nu_1=\vec\Pi_{\mathrm{nil},y}$. Then $D=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}$ and
+**Example (the biquaternion).** Let $A=\mathbb{B}$, $e=\tilde\Pi_{\mathrm{id},+}$, $f=\tilde\Pi_{\mathrm{id},-}$, $\nu_1=\vec\Pi_{\mathrm{nil},-}$. Then $D=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}$ and
 
 $$
-C(\tilde\Pi_{\mathrm{id},+})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},y} .
+C(\tilde\Pi_{\mathrm{id},+})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-} .
 $$
 
-For $x=a\tilde\Pi_{\mathrm{id},+} + b\vec\Pi_{\mathrm{nil},x} + c\vec\Pi_{\mathrm{nil},y} + d\tilde\Pi_{\mathrm{id},-}$ one has $x\tilde\Pi_{\mathrm{id},+}=a\tilde\Pi_{\mathrm{id},+} + c\vec\Pi_{\mathrm{nil},y}$ and $x\vec\Pi_{\mathrm{nil},y}=b\tilde\Pi_{\mathrm{id},+} + d\vec\Pi_{\mathrm{nil},y}$, so the Peirce matrix is
+For $x=a\tilde\Pi_{\mathrm{id},+} + b\vec\Pi_{\mathrm{nil},+} + c\vec\Pi_{\mathrm{nil},-} + d\tilde\Pi_{\mathrm{id},-}$ one has $x\tilde\Pi_{\mathrm{id},+}=a\tilde\Pi_{\mathrm{id},+} + c\vec\Pi_{\mathrm{nil},-}$ and $x\vec\Pi_{\mathrm{nil},-}=b\tilde\Pi_{\mathrm{id},+} + d\vec\Pi_{\mathrm{nil},-}$, so the Peirce matrix is
 
 $$
 P(x)=\begin{pmatrix}a&b\\ c&d\end{pmatrix}.

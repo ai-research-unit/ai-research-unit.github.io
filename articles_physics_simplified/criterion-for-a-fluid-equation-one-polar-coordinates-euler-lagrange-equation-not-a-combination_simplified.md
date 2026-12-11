@@ -43,7 +43,7 @@ At the gradient rungs two of six are coordinate equations and four are read; at 
 
 ### 3. How the equations are built: five steps, and the bracket's types decide the slots
 
-First, the Lagrangian: a pairing of the field's derivatives with itself plus an algebraic term. Second, the polar word: $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}$ (its collapses for scalar and vector; $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with $P=\mathrm{diag}(\rho_{1},\dots,\rho_{4})$ at the primordial rung), a bijection on the invertibles, its real parameters the fluid's variables. Third, the action in the word, built from the logarithmic derivative
+First, the Lagrangian: a pairing of the field's derivatives with itself plus an algebraic term. Second, the polar word: $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$ (its collapses for scalar and vector; $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with $P=\mathrm{diag}(\rho_{1},\dots,\rho_{4})$ at the primordial rung), a bijection on the invertibles, its real parameters the fluid's variables. Third, the action in the word, built from the logarithmic derivative
 
 $$
 \mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi,

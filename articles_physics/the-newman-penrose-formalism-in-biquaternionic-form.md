@@ -96,8 +96,10 @@ where $E_{ij}$ has $1$ in position $(i,j)$ and $0$ elsewhere. Each image has ran
 Equation (3) is the precise sense in which the null tetrad is native to the algebra. Up to the common factor $\sqrt2\,i$, the Newman–Penrose tetrad **is** the matrix-unit basis of $\mathbb{B}\cong M_2(\mathbb{C})$. The spinor-module article already names that basis:
 
 $$
-\tilde\Pi_{\mathrm{id},1} = \tfrac12(e_t+i\vec e_z), \quad \tilde\Pi_{\mathrm{id},2} = \tfrac12(e_t-i\vec e_z), \quad \vec\Pi_{\mathrm{nil},+} = \tfrac12(i\vec e_x-\vec e_y), \quad \vec\Pi_{\mathrm{nil},-} = \tfrac12(i\vec e_x+\vec e_y),
+\tilde\Pi_{\mathrm{id},1} = \tfrac12(e_t+i\vec u_{\mathrm r}), \quad \tilde\Pi_{\mathrm{id},2} = \tfrac12(e_t-i\vec u_{\mathrm r}), \quad \vec\Pi_{\mathrm{nil},+} = \tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}), \quad \vec\Pi_{\mathrm{nil},-} = \tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}),
 $$
+
+at the tetrad's own axis — the null direction $l$ is the physical datum and the algebra selects none, the four elements being the matrix units of any frame — with the worked example $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$ printed in the display $\mathsf M_2$ below.
 
 with $\mathsf{M}_2(\tilde\Pi_{\mathrm{id},1})=E_{11}$, $\mathsf{M}_2(\tilde\Pi_{\mathrm{id},2})=E_{22}$, $\mathsf{M}_2(x)=E_{12}$, $\mathsf{M}_2(y)=E_{21}$, and with $\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}$ the primitive orthogonal idempotents: $\tilde\Pi_{\mathrm{id},1}^2=\tilde\Pi_{\mathrm{id},1}$, $\tilde\Pi_{\mathrm{id},2}^2=\tilde\Pi_{\mathrm{id},2}$, $\tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2}=\tilde\Pi_{\mathrm{id},2}\tilde\Pi_{\mathrm{id},1}=0$. Therefore
 
@@ -283,7 +285,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 

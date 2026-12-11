@@ -103,7 +103,7 @@ $$
 
 with $\vec a=(-0.335401,-0.447202,0.223601)$ — the direction deliberately neither a basis axis nor the thermal direction. For this state the KMS relation was evaluated at several real $t'$ with generic operators: $F_{AB}(t'+i)$ agrees with $\omega(\sigma_{-t'}(B)A)$ and with $F_{BA}(-t')$ to machine precision, as do the flow identities.
 
-The physical case ties it to the parent: for the single fermionic mode with $\tilde H_{\Psi}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$, the thermal state at $\beta=1.2$, $\omega=0.9$ is $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.746494,0.253506)$ in the $\vec e_z$ basis, and
+The physical case ties it to the parent: for the single fermionic mode with $\tilde H_{\Psi}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ at the mode's own axis, the thermal state at $\beta=1.2$, $\omega=0.9$ is $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.746494,0.253506)$ in the $\vec e_z$ basis, and
 
 $$
 \tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.292368,1.372368)=\beta\tilde H_{\Psi}+(\log Z)e_t,
@@ -144,7 +144,7 @@ Established (recomputed here): $M=\mathbb{B}$ with the GNS inner product and $\O
 
 Interpretation: that ${}^{*}$ is the natural Tomita operator, and that its coefficient conjugation is the origin of the anti-unitarity of $J$ and the conjugation of $i$.
 
-Gap: the framework admits a modular flow but does not select a state, and the tracial state gives $\sigma_{t'}=\mathrm{id}$; $\mathbb{B}$ is type I$_2$ and semifinite so the type-III outer flow lies outside it; the action of $J$ on the sector decomposition and the fermionic one-mode structure (parity $(-1)^{F}=i\vec e_z$) is not worked out; no empirical consequence is derived.
+Gap: the framework admits a modular flow but does not select a state, and the tracial state gives $\sigma_{t'}=\mathrm{id}$; $\mathbb{B}$ is type I$_2$ and semifinite so the type-III outer flow lies outside it; the action of $J$ on the sector decomposition and the fermionic one-mode structure (parity $(-1)^{F}=i\vec u_{\mathrm r}$) is not worked out; no empirical consequence is derived.
 
 ## What the Article Does Not Claim
 

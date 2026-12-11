@@ -18,7 +18,7 @@ so that $\tilde Q=\tilde Q_{11}+\tilde Q_{12}+\tilde Q_{21}+\tilde Q_{22}$. The 
 
 ## The Peirce Components and the Halves
 
-**Proposition (the components are the matrix entries).** Under the matrix realization with the standard idempotents $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$ and $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$, the two associated idempotents of the root $i\vec e_z$ of $+1$, $(i\vec e_z)^2=e_t$,
+**Proposition (the components are the matrix entries).** Under the matrix realization with the standard idempotents $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$ and $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$, the two associated idempotents of the root $i\vec e_z$ of $+1$, $(i\vec e_z)^2=e_t$ (the frame's unit: at a state's own axis, the preferred spatial direction $\vec u_{\mathrm r}$, the pair is $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, and $\vec e_z$ is the worked example),
 
 $$
 \mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad \mathsf{M}_2(\tilde\Pi_{\mathrm{id},-})=\begin{pmatrix}0&0\\0&1\end{pmatrix},

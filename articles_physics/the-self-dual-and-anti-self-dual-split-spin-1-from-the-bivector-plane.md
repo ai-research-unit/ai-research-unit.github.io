@@ -237,10 +237,10 @@ The count is realised concretely, and the realisation is the one constructed in 
 
 The rotation algebra inside $\mathbb{B}$ is the real span of the three pure quaternions, $\mathfrak{g}=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, with bracket $[\vec e_{\imath},\vec e_{\jmath}]=2\epsilon_{\imath\jmath k}\vec e_{\imath}$. Its Hermitian normalisation is $\tilde S_{\imath}=\tfrac12 i\vec e_{\imath}$, with $[\tilde S_i,\tilde S_j]=i\epsilon_{\imath\jmath\ell}\tilde S_{\imath}$ and $\tilde S_{\imath}^{*}=\tilde S_{\imath}$. The factor $i$ is the only difference between the two normalisations.
 
-The carrier is the vector part itself, of complex dimension three, with the adjoint action $\tilde{Q}\mapsto[\tilde S_{\imath},\tilde{Q}]$. A weight basis is
+The carrier is the vector part itself, of complex dimension three, with the adjoint action $\tilde{Q}\mapsto[\tilde S_{\imath},\tilde{Q}]$. A weight basis is written at the preferred spatial direction $\vec u_{\mathrm r}$ — the axis the multiplet is quantised on, supplied by the state and not by the algebra, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ — and the worked example is $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$:
 
 $$
-v_+=\vec e_x+i\vec e_y,\qquad v_0=\vec e_z,\qquad v_-=\vec e_x-i\vec e_y,
+v_+=\vec u_{\mathrm r1}+i\vec u_{\mathrm r2},\qquad v_0=\vec u_{\mathrm r},\qquad v_-=\vec u_{\mathrm r1}-i\vec u_{\mathrm r2},
 $$
 
 with
@@ -343,7 +343,7 @@ The split is pure integer spin. The self-dual half is the symmetric square of th
 | $\mathbb{B}_{C}=\{Q_te_t\}$ | Centre, the complex scalar subspace |
 | $\tilde S_{\imath}=\tfrac12 i\vec e_{\imath}$ | Hermitian rotation generators, $[\tilde S_i,\tilde S_j]=i\epsilon_{\imath\jmath\ell}\tilde S_{\imath}$, $\tilde S_{\imath}^{*}=\tilde S_{\imath}$ |
 | $D_{\imath}=\tfrac12\mathrm{ad}_{\vec e_k}$ | Rotation generators of the adjoint action, the real form of $\tilde S_{\imath}$ |
-| $v_+=\vec e_x+i\vec e_y$, $v_0=\vec e_z$, $v_-=\vec e_x-i\vec e_y$ | Weight basis of the adjoint, weights $+1,0,-1$ |
+| $v_+=\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}$, $v_0=\vec u_{\mathrm r}$, $v_-=\vec u_{\mathrm r1}-i\vec u_{\mathrm r2}$ | Weight basis of the adjoint at the declared axis, weights $+1,0,-1$ |
 | $\mathcal{V}_n$ | Irreducible module of dimension $n+1$, spin $n/2$ |
 | $\tilde\nabla_\Phi, (\tilde\nabla_\Phi)^{\natural}$ | Biquaternionic gradient and its quaternion conjugate; $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ |
 | $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A$ | Four-potential biquaternion |

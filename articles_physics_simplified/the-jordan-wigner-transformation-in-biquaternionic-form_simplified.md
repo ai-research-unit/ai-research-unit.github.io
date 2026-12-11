@@ -3,15 +3,15 @@
 ----> <a href="../articles_physics/the-jordan-wigner-transformation-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A spin-$\frac12$ chain and a chain of fermionic modes are one algebra read through two lists of generators, and the change between them is the map $\tilde C_j=(\prod_{k<j}\tilde Z_\imath)2\pi\tilde S_{\Psi,+,j}$ with $\tilde Z_\imath=i\vec e_z$ the site parity: the one-site case is an identity of the algebra, while the string is the tensor product of the one-site parities and is therefore not in $\mathbb B$ for $N\ge2$ — the biquaternion content of the transformation.
+**Claim.** A spin-$\frac12$ chain and a chain of fermionic modes are one algebra read through two lists of generators, and the change between them is the map $\tilde C_j=(\prod_{k<j}\tilde Z_\imath)2\pi\tilde S_{\Psi,+,j}$ with $\tilde Z_\imath=i\vec u_{\mathrm r}$ the site parity, at the axis the chain declares (the worked example is $\vec u_{\mathrm r}=\vec e_z$): the one-site case is an identity of the algebra, while the string is the tensor product of the one-site parities and is therefore not in $\mathbb B$ for $N\ge2$ — the biquaternion content of the transformation.
 
-**Symbols:** $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_k$ the spin of a site; $\tilde S_{\Psi,\pm}=\tilde S_{\Psi,x}\pm i\tilde S_{\Psi,y}$ the ladder elements; $\tilde Z_\imath=i\vec e_z$ the site parity, spin-down value $-1$ occupied; $\tilde Z_{<j}=\prod_{k<j}\tilde Z_\imath$ the string, $\tilde Z_{<1}=e_t$; $\tilde C_j$ the mode and $\tilde C_j^{*}$ its star; $\tilde N_j=\tilde C_j^{*}\tilde C_j$ the site number; $J$ the XY coupling; $\bigotimes_j\mathbb B_j$ the chain algebra.
+**Symbols:** $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_k$ the spin of a site; $\tilde S_{\Psi,\pm}=\tilde S_{\Psi,x}\pm i\tilde S_{\Psi,y}$ the ladder elements; $\tilde Z_\imath=i\vec u_{\mathrm r}$ the site parity, spin-down value $-1$ occupied; $\tilde Z_{<j}=\prod_{k<j}\tilde Z_\imath$ the string, $\tilde Z_{<1}=e_t$; $\tilde C_j$ the mode and $\tilde C_j^{*}$ its star; $\tilde N_j=\tilde C_j^{*}\tilde C_j$ the site number; $J$ the XY coupling; $\bigotimes_j\mathbb B_j$ the chain algebra.
 
 ## The Load-Bearing Ideas
 
 ### 1. The one-site case is an identity, not a transformation
 
-With $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp\vec e_y)$, the squares vanish because $(i\vec e_x\pm\vec e_y)^{2}=i^{2}\vec e_x^{2}\pm i(\vec e_x\vec e_y+\vec e_y\vec e_x)+\vec e_y^{2}=(-1)(-e_t)\pm0-e_t=0$, and the products are $\tilde S_{\Psi,+}\tilde S_{\Psi,-}=\frac{1}{8\pi^{2}}(e_t+i\vec e_z)$, $\tilde S_{\Psi,-}\tilde S_{\Psi,+}=\frac{1}{8\pi^{2}}(e_t-i\vec e_z)$. Hence $\tilde S_{\Psi,+}^{2}=0$, $\tilde S_{\Psi,-}^{2}=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}e_t$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\frac{1}{4\pi^{2}}\vec e_z$. The pair is fermionic, and the commutator is not central: the centre is $\mathbb C e_t$, while $i\vec e_z$ is a Hermitian element of $\mathbb B_\Psi$. The one-site mode is $2\pi\tilde S_{\Psi,+}$: this is the one-site Jordan–Wigner transformation, an identity inside $\mathbb B$ rather than a transformation.
+With $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp\vec e_y)$, the squares vanish because $(i\vec e_x\pm\vec e_y)^{2}=i^{2}\vec e_x^{2}\pm i(\vec e_x\vec e_y+\vec e_y\vec e_x)+\vec e_y^{2}=(-1)(-e_t)\pm0-e_t=0$, and the products are $\tilde S_{\Psi,+}\tilde S_{\Psi,-}=\frac{1}{8\pi^{2}}(e_t+i\vec u_{\mathrm r})$, $\tilde S_{\Psi,-}\tilde S_{\Psi,+}=\frac{1}{8\pi^{2}}(e_t-i\vec u_{\mathrm r})$ (at the worked example $\vec e_x,\vec e_y$, these read $e_t\pm i\vec e_z$). Hence $\tilde S_{\Psi,+}^{2}=0$, $\tilde S_{\Psi,-}^{2}=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}e_t$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\frac{1}{4\pi^{2}}\vec e_z$. The pair is fermionic, and the commutator is not central: the centre is $\mathbb C e_t$, while $i\vec e_z$ is a Hermitian element of $\mathbb B_\Psi$. The one-site mode is $2\pi\tilde S_{\Psi,+}$: this is the one-site Jordan–Wigner transformation, an identity inside $\mathbb B$ rather than a transformation.
 
 ### 2. The many-site map, its anticommutators, and the inverse
 
@@ -19,7 +19,7 @@ For $N$ sites define $\tilde C_j=\tilde Z_{<j}2\pi\tilde S_{\Psi,+,j}$ and $\til
 
 ### 3. The string is a product of one-site parities
 
-$\tilde Z_{<j}=\prod_{k<j}\tilde Z_\imath=\prod_{k<j}(-1)^{n_\imath}$ with $(-1)^{n}=i\vec e_z=2\pi\,2\tilde S_{\Psi,z}$, so the string is the tensor product of one-site biquaternion parities, an element of $\bigotimes_{k=1}^{j-1}\mathbb B_\imath$. This explains both structural features at once: one site needs no string because the empty product is the identity, and the string is not in $\mathbb B$ for $N\ge2$ because it is a tensor product with at least one nontrivial factor, outside the diagonal copy of $\mathbb B$ — the algebra has no way to express a parity of one site inside another.
+$\tilde Z_{<j}=\prod_{k<j}\tilde Z_\imath=\prod_{k<j}(-1)^{n_\imath}$ with $(-1)^{n}=i\vec u_{\mathrm r}=2\pi\,2\tilde S_{\Psi,\mathrm r}$, so the string is the tensor product of one-site biquaternion parities, an element of $\bigotimes_{k=1}^{j-1}\mathbb B_\imath$. This explains both structural features at once: one site needs no string because the empty product is the identity, and the string is not in $\mathbb B$ for $N\ge2$ because it is a tensor product with at least one nontrivial factor, outside the diagonal copy of $\mathbb B$ — the algebra has no way to express a parity of one site inside another.
 
 ### 4. The map is a change of generators, graded by parity
 
@@ -32,14 +32,14 @@ The hopping identity makes the XY Hamiltonian $H_{XY}=-J\sum_j((\vec e_x)_j(\vec
 ## Five-Sentence Summary
 
 1. One site already contains a fermionic mode: the ladder squares vanish and the anticommutator is $\frac{1}{4\pi^{2}}e_t$, so the one-site map is an identity.
-2. For $N$ sites the mode carries the string $\tilde Z_{<j}=\prod_{k<j}i\vec e_z$, giving the anticommutators $\{\tilde C_i,\tilde C_j\}=0$ and $\{\tilde C_i,\tilde C_j^{*}\}=\delta_{ij}e_t$.
+2. For $N$ sites the mode carries the string $\tilde Z_{<j}=\prod_{k<j}i\vec u_{\mathrm r}$, giving the anticommutators $\{\tilde C_i,\tilde C_j\}=0$ and $\{\tilde C_i,\tilde C_j^{*}\}=\delta_{ij}e_t$.
 3. Number and parity are one element, $\tilde Z_j=e_t-2\tilde N_j$, and the inverse map needs the same string.
 4. The string is the tensor product of one-site parities, which is why one site needs none and why it lies outside $\mathbb B$ for $N\ge2$.
 5. The two lists generate one algebra of dimension $4^{N}$, the transformation preserves parity but not locality, and the XY chain becomes free.
 
 ## One-Sentence Version
 
-Jordan–Wigner is one algebra in two lists of generators, with the string being exactly the product of the one-site parities $i\vec e_z$.
+Jordan–Wigner is one algebra in two lists of generators, with the string being exactly the product of the one-site parities $i\vec u_{\mathrm r}$.
 
 ## What This Simplification Omits
 

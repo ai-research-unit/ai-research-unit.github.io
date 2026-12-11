@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-biquaternion-vacuum-as-a-minimal-idempotent.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** For a single fermionic mode the vacuum of the biquaternion framework is a concrete algebra element — the Hermitian, normalised, minimal idempotent $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_{t}+i\vec e_{z})=|0\rangle\langle0|$ — and for a field it is not a biquaternion at all: "the biquaternion vacuum" is a minimal idempotent of $\mathbb{B}_{\Psi}$ for one fermionic mode, the largest truncation the algebra supports, and a state in a module for a field.
+**Claim.** For a single fermionic mode the vacuum of the biquaternion framework is a concrete algebra element — the Hermitian, normalised, minimal idempotent $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_{t}+i\vec u_{\mathrm r})=|0\rangle\langle0|$ at the state's own axis $\vec u_{\mathrm r}$ — its Bloch vector, the axis it is prepared on — and for a field it is not a biquaternion at all: "the biquaternion vacuum" is a minimal idempotent of $\mathbb{B}_{\Psi}$ for one fermionic mode, the largest truncation the algebra supports, and a state in a module for a field.
 
 ## The Load-Bearing Ideas
 
@@ -13,26 +13,26 @@ An idempotent satisfies $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$; a
 
 ### 2. The one-mode vacuum is that idempotent, and the algebra contains the whole one-mode ladder
 
-With the nilpotents
+With the nilpotents written at the declared axis $\vec u_{\mathrm r}$, completed by $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$,
 
 $$
-\vec\Pi_{\mathrm{nil},x}=\tfrac12(i\vec e_{x}-\vec e_{y}),\qquad \vec\Pi_{\mathrm{nil},y}=\tfrac12(i\vec e_{x}+\vec e_{y}),
+\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}),
 $$
 
-one has $\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_{t}$, both squares zero, and $\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tfrac12(e_{t}-i\vec e_{z})$, so the number operator is a projector with spectrum $\{0,1\}$ — the mode is either empty or occupied — and the vacuum projector is the spectral projector onto the empty eigenvalue,
+one has $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_{t}$, both squares zero, and $\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tfrac12(e_{t}-i\vec u_{\mathrm r})$, so the number operator is a projector with spectrum $\{0,1\}$ — the mode is either empty or occupied — and the vacuum projector is the spectral projector onto the empty eigenvalue,
 
 $$
-|0\rangle\langle0|=e_{t}-\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_{t}+i\vec e_{z})=\tilde\Pi_{\mathrm{id},+}.
+|0\rangle\langle0|=e_{t}-\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_{t}+i\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},+}.
 $$
 
-The four defining properties hold at once, using $\vec e_{z}^{2}=-e_{t}$: idempotent ($\tfrac14(e_{t}+2i\vec e_{z}-e_{t})=\tfrac12(e_{t}+i\vec e_{z})$), Hermitian and in $\mathbb{B}_{\Psi}$ (since $\vec e_{z}^{*}=-\vec e_{z}$ and $i^{*}=-i$), of doubled scalar part $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+})=1$, and minimal, because $\mathsf{M}_{2}(\tilde\Pi_{\mathrm{id},+})=\tfrac12(I_{2}+\sigma_{3})=\begin{pmatrix}1&0\\0&0\end{pmatrix}$ has rank one. The complement resolves the identity, $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_{t}$ and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, the corner at the vacuum is $\mathbb{C}$, and the fermion-parity operator is the difference $(-1)^{F}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=i\vec e_{z}$, which anticommutes with both nilpotents. A numerical check in $2\times2$ complex matrices confirms idempotence, Hermiticity, $\det\mathsf{M}_{2}=0$ with $\mathrm{Tr}\,\mathsf{M}_{2}=1$, the resolution of the identity, $\mathsf{M}_{2}((-1)^{F})=\sigma_{3}$ and the anticommutation, all to machine precision ($<10^{-16}$), and the vacuum expectation values $\langle\cdot\rangle_{t}=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\,\cdot\,)$ reproduce the mode algebra — $\langle\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\rangle_{t}=0$ and $\langle\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_{t}=1$, the statements that the vacuum is empty and the mode anticommutator is normalised.
+The four defining properties hold at once, using $\vec u_{\mathrm r}^{2}=-e_{t}$: idempotent ($\tfrac14(e_{t}+2i\vec u_{\mathrm r}-e_{t})=\tfrac12(e_{t}+i\vec u_{\mathrm r})$), Hermitian and in $\mathbb{B}_{\Psi}$ (since $\vec u_{\mathrm r}^{*}=-\vec u_{\mathrm r}$ and $i^{*}=-i$), of doubled scalar part $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+})=1$, and minimal, because $\mathsf{M}_{2}(\tilde\Pi_{\mathrm{id},+})=\tfrac12(I_{2}+i\mathsf{M}_2(\vec u_{\mathrm r}))=\begin{pmatrix}1&0\\0&0\end{pmatrix}$ in the module coordinates carried by the axis, which has rank one. Take the axis $\vec u_{\mathrm r}=\vec e_z$, the third vector of the coordinate frame; nothing above depends on the choice. At that axis, with $\vec u_{\mathrm r1}=\vec e_{x}$, $\vec u_{\mathrm r2}=\vec e_{y}$ this is the familiar form, with $\mathsf{M}_{2}(i\vec e_z)=\sigma_{3}$. The complement resolves the identity, $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_{t}$ and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, the corner at the vacuum is $\mathbb{C}$, and the fermion-parity operator is the difference $(-1)^{F}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=i\vec u_{\mathrm r}$ — the axis itself — which anticommutes with both nilpotents. A numerical check in $2\times2$ complex matrices confirms idempotence, Hermiticity, $\det\mathsf{M}_{2}=0$ with $\mathrm{Tr}\,\mathsf{M}_{2}=1$, the resolution of the identity, $\mathsf{M}_{2}((-1)^{F})=\sigma_{3}$ and the anticommutation, all to machine precision ($<10^{-16}$), and the vacuum expectation values $\langle\cdot\rangle_{t}=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\,\cdot\,)$ reproduce the mode algebra — $\langle\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\rangle_{t}=0$ and $\langle\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_{t}=1$, the statements that the vacuum is empty and the mode anticommutator is normalised.
 
 ### 3. The vacuum idempotent is a zero divisor on the light cone
 
-Using $\vec e_{z}^{\natural}=-\vec e_{z}$ and $i^{\natural}=i$,
+Using $\vec u_{\mathrm r}^{\natural}=-\vec u_{\mathrm r}$ and $i^{\natural}=i$,
 
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}^{\natural}=\tfrac14(e_{t}+i\vec e_{z})(e_{t}-i\vec e_{z})=\tfrac14(e_{t}-e_{t})=0,
+\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}^{\natural}=\tfrac14(e_{t}+i\vec u_{\mathrm r})(e_{t}-i\vec u_{\mathrm r})=\tfrac14(e_{t}-e_{t})=0,
 $$
 
 so $\langle\tilde\Pi_{\mathrm{id}}(\vec u)\rangle_{\natural}=0$ for every unit vector $\vec u$, the same holding for the complement: every minimal idempotent is a null element, lying on the cone $\langle\tilde Q\rangle_{\natural}=0$ that is the zero-divisor cone and the framework's light cone, equivalently $\det\mathsf{M}_{2}(\tilde\Pi_{\mathrm{id}}(\vec u))=0$ since the biquaternion norm is that determinant. This is not an accident of the state but the algebra's statement about rank: a rank-one projector is singular, a singular matrix is a zero divisor, and the determinant-norm detects exactly that. Two readings follow: since $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_{t}$ with both null, the identity is written as the sum of two elements of vanishing norm — a positive-norm element decomposed along two null directions whose sum is timelike, the algebraic shape of a light-cone frame — and, since the null condition holds for every unit $\vec u$, the cone is the union of the one-dimensional rays the idempotents single out, so choosing a vacuum is choosing a null direction.
@@ -49,7 +49,7 @@ because the map annihilates the rank-one complement and its image is the column 
 
 ### 5. The vacuum manifold is the two-sphere, and it is chosen, not fixed
 
-Replacing $\vec e_{z}$ by any unit $\vec u$ with $u_{x}^{2}+u_{y}^{2}+u_{z}^{2}=1$ leaves every identity intact, because $\vec u^{2}=-e_{t}$ for every unit vector, and the family
+Replacing the declared axis $\vec u_{\mathrm r}$ by any other unit $\vec u$ with $u_{x}^{2}+u_{y}^{2}+u_{z}^{2}=1$ leaves every identity intact, because $\vec u^{2}=-e_{t}$ for every unit vector, and the family
 
 $$
 \mathcal{M}_{\text{vac}}=\{\tilde\Pi_{\mathrm{id}}(\vec u):\vec u\in S^{2}\}\cong S^{2}
@@ -80,7 +80,7 @@ by the vanishing of the scalar part of a commutator, whereas $2\,\mathrm{Sc}(e_{
 
 ## Five-Sentence Summary
 
-1. For a single fermionic mode the vacuum is the Hermitian minimal idempotent $\tfrac12(e_{t}+i\vec e_{z})$, normalised and generated by the mode's nilpotent ladder.
+1. For a single fermionic mode the vacuum is the Hermitian minimal idempotent $\tfrac12(e_{t}+i\vec u_{\mathrm r})$ at the state's own spin axis, normalised and generated by the mode's nilpotent ladder.
 2. Minimality means rank one, which means the biquaternion norm vanishes: the vacuum sits on the zero-divisor cone, the framework's light cone.
 3. The minimal left ideal the idempotent generates is the two-complex-dimensional fundamental module, the one-particle spinor space, which the state's GNS construction recovers.
 4. The idempotents are labelled by unit vectors, so the vacuum manifold is $S^{2}$ — the Bloch sphere — and a single rotation orbit, so the vacuum is chosen rather than fixed.
@@ -94,6 +94,6 @@ The one-mode vacuum is literally a minimal Hermitian idempotent of the biquatern
 
 - The introduction's recap of the vector and functional characterisations of the vacuum and of the purity argument, the Peirce-decomposition display in full, the section separating established algebra, established physics, interpretation and open questions, the open questions, the summary, the summary of notation, and the further reading.
 
-Kept: the rank classification with the $\{0,1,2\}$ cases and the three faces of minimality; the nilpotent ladder, the $\{0,1\}$ number-operator spectrum, the vacuum projector, the four properties with the matrix representative, the resolution of the identity, $(-1)^{F}=i\vec e_{z}$ and the machine-precision check with the two vacuum expectation values; the norm computation with the null-cone reading and the two-null-direction frame image; the left-ideal proposition, the $\mathbb{C}^{2}$ module, the uniqueness statement and the GNS quotient; the vacuum manifold with its three properties and the dynamics remark; and the field case with the commutator-trace argument.
+Kept: the rank classification with the $\{0,1,2\}$ cases and the three faces of minimality; the nilpotent ladder, the $\{0,1\}$ number-operator spectrum, the vacuum projector, the four properties with the matrix representative, the resolution of the identity, $(-1)^{F}=i\vec u_{\mathrm r}$ and the machine-precision check with the two vacuum expectation values; the norm computation with the null-cone reading and the two-null-direction frame image; the left-ideal proposition, the $\mathbb{C}^{2}$ module, the uniqueness statement and the GNS quotient; the vacuum manifold with its three properties and the dynamics remark; and the field case with the commutator-trace argument.
 
 *The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

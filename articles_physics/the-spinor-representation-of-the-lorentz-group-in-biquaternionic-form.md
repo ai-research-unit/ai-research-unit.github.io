@@ -27,7 +27,7 @@ $$
 \qquad \tilde U_{\mathrm{lor}}\in SL(2,\mathbb{C}),\quad \tilde{Ξ}\in S\;}.
 $$
 
-This is the **spinor representation** of the Lorentz group. Its carrier $S$ is the unique simple module of the algebra $\mathbb{B}\cong M_2(\mathbb{C})$, realized inside $\mathbb{B}$ as the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, which is closed under left multiplication because $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$ is primitive; the detailed construction, together with the bilinear pairings on $S$, belongs to the companion article on the spinor module and is used here without repetition. Here $i\vec e_z$ is a root of $+1$, $(i\vec e_z)^2=e_t$, and $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are its two associated idempotents.
+This is the **spinor representation** of the Lorentz group. Its carrier $S$ is the unique simple module of the algebra $\mathbb{B}\cong M_2(\mathbb{C})$, realized inside $\mathbb{B}$ as the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, which is closed under left multiplication because $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ is primitive; the detailed construction, together with the bilinear pairings on $S$, belongs to the companion article on the spinor module and is used here without repetition. Here $i\vec u_{\mathrm r}$ is a root of $+1$, $(i\vec u_{\mathrm r})^2=e_t$, and $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are its two associated idempotents; the axis is the preferred spatial direction, the state's own Bloch vector, supplied by the state and not by the algebra, and $\vec u_{\mathrm r}=\vec e_z$ is the worked example.
 
 Three properties of the representation are worth stating at once, because they distinguish it from the representations a physics reader meets first.
 
@@ -234,7 +234,7 @@ The higher representations are $(s,s_2)=V_s\boxtimes V_{s_2}$, $\dim=(2s+1)(2s_2
 | $\mathbb{B}_{H}$, $\mathbb{B}_{C}$ | Real-quaternion and scalar subspaces |
 | $\mathsf{M}_2:\mathbb{B}\to M_2(\mathbb{C})$ | Matrix isomorphism, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$, $\mathsf{M}_2(i)=iI_2$ |
 | $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}=\det\mathsf{M}_2(\tilde{Q})$ | Biquaternion norm |
-| $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$ | Primitive idempotent; $\mathbb{B}\tilde\Pi_{\mathrm{id},+}\cong S$ |
+| $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ | Primitive idempotent at the declared axis ($\vec u_{\mathrm r}=\vec e_z$ is the worked example); $\mathbb{B}\tilde\Pi_{\mathrm{id},+}\cong S$ |
 | $S=\mathbb{C}^2$ | Spinor module, the defining representation $(\tfrac12,0)$ |
 | $\bar{S}$ | Conjugate spinor module, the right-handed chirality $(0,\tfrac12)$ |
 | $\mathcal{S}_{\mathrm{rep}}=S\oplus\bar{S}$ | Dirac spinor module, $\dim_{\mathbb{C}}=4$ |

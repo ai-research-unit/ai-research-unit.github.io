@@ -9,7 +9,7 @@
 
 ### 1. The sector: two conditions on eight parameters, hence six dimensions
 
-The sector is the set of elements that are invertible and spectrally degenerate: $\Sigma_{10}$ is the set with $N\neq0$ and $B^{2}=0$ (the norm does not vanish, the two eigenvalues coincide). The conditions are independent: since $N=Q_t^{2}+B^{2}$, a vanishing $B^{2}$ with non-vanishing $N$ requires a non-vanishing $Q_t$ — the element is invertible whose vector part is nilpotent — while $N=0$ with $B^{2}=0$ is the origin, the doubly degenerate sector, a different object. The two real conditions are $\kappa=\vec u_{\mathrm{b}}\cdot\vec u_{\mathrm{r}}=0$ (axes orthogonal: one equation on the pair of unit vectors) and the locking identity (one equation on the two angles).
+The sector is the set of elements that are invertible and spectrally degenerate: $\Sigma_{10}$ is the set with $N\neq0$ and $B^{2}=0$ (the norm does not vanish, the two eigenvalues coincide). The conditions are independent: since $N=Q_t^{2}+B^{2}$, a vanishing $B^{2}$ with non-vanishing $N$ requires a non-vanishing $Q_t$ — the element is invertible whose vector part is nilpotent — while $N=0$ with $B^{2}=0$ is the origin, the doubly degenerate sector, a different object. The two real conditions are $\kappa=\vec u_{\mathrm{b}}\cdot\vec u_{\mathrm r}=0$ (axes orthogonal: one equation on the pair of unit vectors) and the locking identity (one equation on the two angles).
 
 | parameter | generic element | on $\Sigma_{10}$ |
 |---|---|---|
@@ -18,7 +18,7 @@ The sector is the set of elements that are invertible and spectrally degenerate:
 | rapidity $\theta_{\mathrm{rpd}}$ | free | a function of $\theta_{\mathrm{axr}}$ |
 | boost axis $\vec u_{\mathrm{b}}$ | free unit vector | free unit vector |
 | rotor angle $\theta_{\mathrm{axr}}$ | free | the independent one |
-| rotor axis $\vec u_{\mathrm{r}}$ | free unit vector | orthogonal to $\vec u_{\mathrm{b}}$ |
+| rotor axis $\vec u_{\mathrm r}$ | free unit vector | orthogonal to $\vec u_{\mathrm{b}}$ |
 | total | $8$ | $6$ |
 
 Six real parameters, of which scale and phase use no motion, leave four for the motion: one angle, one direction, and the two components of the transverse rotor axis that orthogonality leaves.
@@ -31,10 +31,10 @@ $$
 \frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a,\qquad \lvert\varepsilon\rvert^{2}=c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2},
 $$
 
-obtained by multiplying the units out: with $\vec u_{\mathrm{b}}=\vec u$, $\vec u_{\mathrm{r}}=\vec v$, $\vec w=\vec u\times\vec v$,
+obtained by multiplying the units out: with $\vec u_{\mathrm{b}}=\vec u$, $\vec u_{\mathrm r}=\vec v$, $\vec w=\vec u\times\vec v$,
 
 $$
-\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}=\bigl(c_bc_a-i\kappa s_bs_a\bigr)e_t+c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w,
+\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}=\bigl(c_bc_a-i\kappa s_bs_a\bigr)e_t+c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w,
 $$
 
 so the vector part is $\vec Q=c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w$ and $\vec Q\cdot\vec Q=c_b^{2}s_a^{2}-s_b^{2}c_a^{2}-s_b^{2}s_a^{2}\lvert\vec u\times\vec v\rvert^{2}+2i\kappa c_bs_as_bc_a$ with $\lvert\vec u\times\vec v\rvert^{2}=1-\kappa^{2}$. Checked on six random configurations with $\vec u_{\mathrm{b}}=\vec e_x$: two of them $0.004741+0.137403i$ at $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\kappa)=(0.971,0.935,0.302)$ and $0.992595+0.005292i$ at $(0.217,3.322,-0.269)$.
@@ -69,13 +69,13 @@ The numbers are exact where they look exact: the factors $1$, $3$, $7$ are $2\se
 
 ### 4. Helicity: maximum at $\gamma=3$, not at the speed of light
 
-Take $\vec e_z\perp\vec u_{\mathrm{r}}$, so $\vec u_s=\cos\theta_{\mathrm{axr}}\vec e_z+\sin\theta_{\mathrm{axr}}\vec u_{\mathrm{r}}\times\vec e_z$, and in the configuration where $\vec u_{\mathrm{r}}\times\vec e_z=\vec u_{\mathrm{b}}$:
+Take $\vec e_z\perp\vec u_{\mathrm r}$, so $\vec u_s=\cos\theta_{\mathrm{axr}}\vec e_z+\sin\theta_{\mathrm{axr}}\vec u_{\mathrm r}\times\vec e_z$, and in the configuration where $\vec u_{\mathrm r}\times\vec e_z=\vec u_{\mathrm{b}}$:
 
 $$
 \frac{\vec u_s\cdot\vec v}{\lvert\vec v\rvert}=\sin\theta_{\mathrm{axr}},\qquad \lvert\vec u_{s,\perp}\rvert=\lvert\cos\theta_{\mathrm{axr}}\rvert.
 $$
 
-Checked on three sector elements: at $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ with $\vec u_s\cdot\vec u_v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ with $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ with $+0.909297$ — $\sin\theta_{\mathrm{axr}}$ in each case. So the fully helical state is at $\gamma=3$, not at the speed of light: at $\theta_{\mathrm{axr}}=\pi/2$ the spin is entirely along the motion and the speed is $0.9428$ — on this sector the maximum helicity is attained at a definite subluminal speed, because higher speeds belong to larger spin angles whose spin turns back out of alignment. Without $\vec e_z\perp\vec u_{\mathrm{r}}$ the helicity is $\cos\theta_{\mathrm{axr}}(\vec e_z\cdot\vec u_v)+\sin\theta_{\mathrm{axr}}((\vec u_{\mathrm{r}}\times\vec e_z)\cdot\vec u_v)$, weighted by the frame's orientation, so the maximum is not at $\pi/2$; the lock on the speed is unaffected because it does not involve the declared axis.
+Checked on three sector elements: at $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ with $\vec u_s\cdot\vec u_v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ with $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ with $+0.909297$ — $\sin\theta_{\mathrm{axr}}$ in each case. So the fully helical state is at $\gamma=3$, not at the speed of light: at $\theta_{\mathrm{axr}}=\pi/2$ the spin is entirely along the motion and the speed is $0.9428$ — on this sector the maximum helicity is attained at a definite subluminal speed, because higher speeds belong to larger spin angles whose spin turns back out of alignment. Without $\vec e_z\perp\vec u_{\mathrm r}$ the helicity is $\cos\theta_{\mathrm{axr}}(\vec e_z\cdot\vec u_v)+\sin\theta_{\mathrm{axr}}((\vec u_{\mathrm r}\times\vec e_z)\cdot\vec u_v)$, weighted by the frame's orientation, so the maximum is not at $\pi/2$; the lock on the speed is unaffected because it does not involve the declared axis.
 
 ### 5. The antipode: a divergence in the chart, not a massless element
 

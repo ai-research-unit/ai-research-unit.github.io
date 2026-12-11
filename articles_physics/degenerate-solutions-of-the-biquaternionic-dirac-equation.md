@@ -65,7 +65,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -227,18 +227,18 @@ So a member is a scalar part together with a vector part whose Euclidean square 
 
 ### The Split of a Degenerate Field in This Sector
 
-Take the momentum of §*Massive Plane Waves* with $2\pi\nu_m=1$ and $2\pi\vec\nu_\Phi=\sqrt3\,\vec e_z$, so that $2\pi\nu'_t=2$, $\gamma=2$ and $N(A)=-2$. The inverse factor is
+Take the momentum of §*Massive Plane Waves* with $2\pi\nu_m=1$ and $2\pi\vec\nu_\Phi=\sqrt3\,\vec u_{\mathrm r}$, where the axis is the preferred spatial direction and here the plane wave's own — the propagation direction is the physical datum and the algebra selects none, so it is declared, with the worked example $\vec u_{\mathrm r}=\vec e_z$ — so that $2\pi\nu'_t=2$, $\gamma=2$ and $N(A)=-2$. The inverse factor is
 
 $$
-A^{-1}=\tfrac12\bigl(e_t+i\sqrt3\,\vec e_z\bigr),
+A^{-1}=\tfrac12\bigl(e_t+i\sqrt3\,\vec u_{\mathrm r}\bigr),
 $$
 
-and the polarization $\tilde\Xi_{0}=\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec e_z)$ gives
+and the polarization $\tilde\Xi_{0}=\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u_{\mathrm r})$ gives
 
 $$
-\tilde\Xi_{0,R}=\frac{1+\sqrt3}{4}\bigl(e_t+i\vec e_z\bigr),
+\tilde\Xi_{0,R}=\frac{1+\sqrt3}{4}\bigl(e_t+i\vec u_{\mathrm r}\bigr),
 \qquad
-\tilde\Xi_{0,L}=\frac{1-\sqrt3}{4}\bigl(e_t+i\vec e_z\bigr).
+\tilde\Xi_{0,L}=\frac{1-\sqrt3}{4}\bigl(e_t+i\vec u_{\mathrm r}\bigr).
 $$
 
 Both components are real multiples of the same idempotent, both have vanishing norm, and both are in $\Sigma_{01}$ with the weights $\eta_R=(1+\sqrt3)/2$ and $\eta_L=(1-\sqrt3)/2$. The two lines of the pair hold: the first gives $2\pi i\tilde\Upsilon_{\Phi}\tilde\Xi_{0,R}-2\pi\nu_m\tilde\Xi_{0,L}=0$ and the second gives $2\pi i\tilde\Upsilon_{\Phi}^{\natural}\tilde\Xi_{0,L}-2\pi\nu_m\tilde\Xi_{0,R}=0$, both to machine precision. The field has $N=0$, $\tilde\Xi^{2}=\tilde\Xi$ and $Q_t=\tfrac12$, so it is in $\Sigma_{01}$ with $\eta=1=2Q_t$.
@@ -361,7 +361,7 @@ $$
 \vec e_x+i\vec e_y\in\Sigma_{00},
 $$
 
-which is one ray of each sector. A general element of the kernel is a combination $a(\vec e_t+i\vec e_z)+b(\vec e_x+i\vec e_y)$, and $Q_t=a$, so the sector is decided by the coefficient of the first line: the kernel is $\Sigma_{01}$ off one complex line and $\Sigma_{00}$ on it. The whole kernel lies on the cone, and the cone's two sectors meet inside it as two of its lines.
+which is one ray of each sector. A general element of the kernel is a combination $a(e_t+i\vec u_{\mathrm r})+b(\vec e_x+i\vec e_y)$, and $Q_t=a$, so the sector is decided by the coefficient of the first line: the kernel is $\Sigma_{01}$ off one complex line and $\Sigma_{00}$ on it. The whole kernel lies on the cone, and the cone's two sectors meet inside it as two of its lines.
 
 The kernel is a right ideal of complex dimension two, since $\tilde\Upsilon_{\Phi}(\tilde X\tilde A)=(\tilde\Upsilon_{\Phi}\tilde X)\tilde A$ for every $\tilde A$, and in the matrix model it is a column. A one-sided massless field is therefore a point of a fixed column, and its polarization is a spinor direction and a scale.
 

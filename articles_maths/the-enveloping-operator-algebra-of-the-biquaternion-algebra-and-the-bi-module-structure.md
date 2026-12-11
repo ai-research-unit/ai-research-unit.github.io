@@ -128,7 +128,7 @@ $$
 \boxed{\; E_{ik}\mathbb{B}^{\mathrm e}E_{jl} = (\tilde\Pi_{\mathrm{id},i}\mathbb{B}\tilde\Pi_{\mathrm{id},j})\otimes(\tilde\Pi_{\mathrm{id},l}\mathbb{B}\tilde\Pi_{\mathrm{id},k})_{\mathrm{opp}} = \mathbb{C}\,\bigl(\Lambda_{ij}\otimes\Lambda_{\mathrm{opp},lk}\bigr) \;},
 $$
 
-where $\Lambda_{ij}$ is the basis element of the corner $\tilde\Pi_{\mathrm{id},i}\mathbb{B}\tilde\Pi_{\mathrm{id},j}$ — that is, $\tilde\Pi_{\mathrm{id},1}, \vec\Pi_{\mathrm{nil},x}, \vec\Pi_{\mathrm{nil},y}, \tilde\Pi_{\mathrm{id},2}$ for $(i,j) = (1,1),(1,2),(2,1),(2,2)$. The corners multiply by the rule
+where $\Lambda_{ij}$ is the basis element of the corner $\tilde\Pi_{\mathrm{id},i}\mathbb{B}\tilde\Pi_{\mathrm{id},j}$ — that is, $\tilde\Pi_{\mathrm{id},1}, \vec\Pi_{\mathrm{nil},+}, \vec\Pi_{\mathrm{nil},-}, \tilde\Pi_{\mathrm{id},2}$ for $(i,j) = (1,1),(1,2),(2,1),(2,2)$. The corners multiply by the rule
 
 $$
 \bigl(E_{ik}\mathbb{B}^{\mathrm e}E_{jl}\bigr)\bigl(E_{i'k'}\mathbb{B}^{\mathrm e}E_{j'l'}\bigr) \subseteq \delta_{ji'}\delta_{lk'}\, E_{ik}\mathbb{B}^{\mathrm e}E_{j'l'} ,
@@ -335,7 +335,7 @@ The biquaternion algebra acts on itself from the left and from the right, and th
 | ${}_{\mathbb B}\mathbb B_{\mathbb B}$ | The regular bi-module; a left $\mathbb B^{\mathrm e}$-module |
 | $\mathrm{Sd}_{\tilde Q_1}=L_{\tilde Q_1}R_{\tilde{Q}_1^{*}}$ | The two-sided operator; the elementary tensor $\tilde Q_1\otimes(\tilde{Q}_1^{*})_{\mathrm{opp}}$ |
 | $E_{ik}=\tilde\Pi_{\mathrm{id},i}\otimes\tilde\Pi_{\mathrm{id},\mathrm{opp},k}$ | The four idempotents of $\mathbb B^{\mathrm e}$, cutting it into sixteen corners |
-| $\Lambda_{ij}$ | The basis element of the Peirce corner $\tilde\Pi_{\mathrm{id},i}\mathbb B\tilde\Pi_{\mathrm{id},j}$, one of $\tilde\Pi_{\mathrm{id},1},\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y},\tilde\Pi_{\mathrm{id},2}$ |
+| $\Lambda_{ij}$ | The basis element of the Peirce corner $\tilde\Pi_{\mathrm{id},i}\mathbb B\tilde\Pi_{\mathrm{id},j}$, one of $\tilde\Pi_{\mathrm{id},1},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},2}$ |
 
 ## Further Reading
 

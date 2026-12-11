@@ -43,10 +43,10 @@ Four results organise the article. First, a spinor is an element of a Peirce car
 **Example (the biquaternion).** For $A=\mathbb{B}$, $e=\tilde\Pi_{\mathrm{id},+}$, $f=\tilde\Pi_{\mathrm{id},-}$, one has $D=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}$, $s=1$, and
 
 $$
-C(\tilde\Pi_{\mathrm{id},+})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},y}\cong\mathbb{C}^2 .
+C(\tilde\Pi_{\mathrm{id},+})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-}\cong\mathbb{C}^2 .
 $$
 
-The two coordinates are the coefficient of the idempotent and the coefficient of the companion nilpotent. The other idempotent gives $C(\tilde\Pi_{\mathrm{id},-})=\mathbb{C}\vec\Pi_{\mathrm{nil},x}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, a second carrier with the same structure. The two are different subspaces of the algebra and the same two-dimensional complex space up to isomorphism.
+The two coordinates are the coefficient of the idempotent and the coefficient of the companion nilpotent. The other idempotent gives $C(\tilde\Pi_{\mathrm{id},-})=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, a second carrier with the same structure. The two are different subspaces of the algebra and the same two-dimensional complex space up to isomorphism.
 
 ## The Definition of a Spinor
 

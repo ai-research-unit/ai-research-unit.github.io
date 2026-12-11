@@ -34,17 +34,17 @@ The kinetic term is built from $\mathcal A_{\imath}$ and not from $\partial_{\im
 At the spinor rung,
 
 $$
-\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}},
+\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r},
 $$
 
-with $\varrho>0$ the scale, $\theta_{\mathrm{pha}}$ the phase, $\tilde U_{\Psi,\mathrm{b}}$ a Hermitian positive unit element carrying a rapidity and a real unit axis, and $\tilde u_{\mathrm{r}}$ a real unit quaternion carrying an angle and a real unit axis. The four factors are the four types of the algebra:
+with $\varrho>0$ the scale, $\theta_{\mathrm{pha}}$ the phase, $\tilde U_{\Psi,\mathrm{b}}$ a Hermitian positive unit element carrying a rapidity and a real unit axis, and $\tilde u_{\mathrm r}$ a real unit quaternion carrying an angle and a real unit axis. The four factors are the four types of the algebra:
 
 | type | dimension | what it is | the word's factor |
 |---|---|---|---|
 | real central | $1$ | the real line $\mathbb{R}e_t$ | the scale $\varrho$ |
 | central imaginary | $1$ | the line $\mathbb{R}(ie_t)$ | the phase $e^{i\theta_{\mathrm{pha}}}$ |
 | Hermitian traceless | $3$ | the boost's space | the boost $\tilde U_{\Psi,\mathrm{b}}$ |
-| real traceless | $3$ | the rotor's space | the rotor $\tilde u_{\mathrm{r}}$ |
+| real traceless | $3$ | the rotor's space | the rotor $\tilde u_{\mathrm r}$ |
 
 $1+1+3+3=8$ is the real dimension of $\mathbb{B}$: the parameters and the data have the same count, and the bijection (phase mod $2\pi$, rotor angle mod $4\pi$) turns the count into an identification. The matrix rung's word is the same word one group up: $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with $P=\mathrm{diag}(\rho_{1},\dots,\rho_{4})$, four eigenvalues and a twelve-parameter frame, $4+12=16$ against a Hermitian matrix's sixteen real components — the redundancy being $\mathrm{U}(1)^{4}$, the subgroup commuting with $P$.
 
@@ -57,7 +57,7 @@ S2 supplies two things nothing else does: the coordinates (nothing to vary until
 S3a. Differentiating and multiplying by $\tilde\Xi^{-1}$,
 
 $$
-\mathcal A_{\imath}=\underbrace{\partial_{\imath}\ln\varrho}_{\text{real central}}+\underbrace{i\partial_{\imath}\theta_{\mathrm{pha}}}_{\text{central imaginary}}+\underbrace{\tilde U_{\Psi,\mathrm{b}}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm{b}}}_{\text{Hermitian traceless}}+\underbrace{\tilde u_{\mathrm{r}}^{-1}\partial_{\imath}\tilde u_{\mathrm{r}}}_{\text{real traceless}},
+\mathcal A_{\imath}=\underbrace{\partial_{\imath}\ln\varrho}_{\text{real central}}+\underbrace{i\partial_{\imath}\theta_{\mathrm{pha}}}_{\text{central imaginary}}+\underbrace{\tilde U_{\Psi,\mathrm{b}}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm{b}}}_{\text{Hermitian traceless}}+\underbrace{\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}}_{\text{real traceless}},
 $$
 
 the four parts lying in four invariant subspaces. The scalar pairing is diagonal on them, so the kinetic term is four independent squares with no cross term — not an algebraic accident: the pairing returns a central element, the types are distinct subspaces, and a scalar pairing of two elements of different types vanishes identically. The action is four theories that share a field. A pairing that mixed types would put a kinetic coupling in and destroy the slot assignment.
@@ -69,7 +69,7 @@ S3b. Varying one coordinate gives one equation inheriting the type of the term t
 | $\varrho$ | real central | a real scalar, second order | the density's transport |
 | $\theta_{\mathrm{pha}}$ | central imaginary | a divergence, first order | continuity |
 | $\tilde U_{\Psi,\mathrm{b}}$ | Hermitian traceless | a vector-valued transport | the boost's transport |
-| $\tilde u_{\mathrm{r}}$ | real traceless | a vector-valued transport | the rotor's transport |
+| $\tilde u_{\mathrm r}$ | real traceless | a vector-valued transport | the rotor's transport |
 
 No rung can produce a spin equation from a scalar action, because the type is not there to vary — the slot list is a function of the type list. The honesty: the map is not onto the six slots — two are coordinate equations at the gradient rungs (continuity and the density's transport) and the other four are read from the same two terms; S3b assigns the slots that *can* be coordinate equations and says of the others that they are read. At the matrix rung the frame's variation gives $\Omega_{\imath,kl}=M_{kl}/q_{kl}$, algebraic rather than a divergence, because the frame enters through a first-order covariant derivative — same type, different shape, the one place S3b's output does not resemble its siblings'.
 
@@ -96,7 +96,7 @@ Why the internal case cannot produce a law: a force law is an equation for a tra
 |  | Schrödinger | Klein–Gordon | Dirac | Proca | $\mathrm{SU}(4)$ |
 |---|---|---|---|---|---|
 | S1 | first order in time, kinetic $+\tfrac{h^{2}}{8\pi^{2}m}\lvert\nabla\tilde\Xi\rvert^{2}$, potential $V$ | second order, kinetic $+$ mass | first order, the Dirac kinetic term with the field space | second order, kinetic $+\tfrac12m^{2}A^{2}$ | second order, $\mathrm{Tr}(D_{\imath}PD_{\imath}P)$ plus the eigenvalue potential |
-| S2 | $\varrho e^{i\theta}\varepsilon e_t$, $2+1$ data | same | $\varrho e^{i\theta}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}$, $1+1+3+3$ | $\varepsilon i\varrho\tilde U_{\Psi,\mathrm{b}}$ | $U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, $4+12$ |
+| S2 | $\varrho e^{i\theta}\varepsilon e_t$, $2+1$ data | same | $\varrho e^{i\theta}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$, $1+1+3+3$ | $\varepsilon i\varrho\tilde U_{\Psi,\mathrm{b}}$ | $U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, $4+12$ |
 | S3 | real central, central imaginary | same | four types | real central, Hermitian traceless | four eigenvalues, frame's twelve |
 | S4 | phase first order, scale second | phase first order, scale second | phase first order, frame's | frame first order, scale second | frame's guidance algebraic, density second |
 | S5 | gradient, in | four-gradient, in | direction, in | direction, in | internal, on |

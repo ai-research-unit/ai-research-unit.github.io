@@ -238,17 +238,17 @@ $$
 \tilde U^{-1}=e_t-\frac{\vec e_x+i\vec e_y}{2}.
 $$
 
-In the standard frame $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec e_z)/2$, with generators $\vec\Pi_{\mathrm{nil},x}=(i\vec e_x-\vec e_y)/2$ and $\vec\Pi_{\mathrm{nil},y}=(i\vec e_x+\vec e_y)/2$, the element reads
+In the standard frame $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec e_z)/2$, with generators $\vec\Pi_{\mathrm{nil},+}=(i\vec e_x-\vec e_y)/2$ and $\vec\Pi_{\mathrm{nil},-}=(i\vec e_x+\vec e_y)/2$, the element reads
 
 $$
-\tilde Q=2(\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-})-2i\vec\Pi_{\mathrm{nil},x},
+\tilde Q=2(\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-})-2i\vec\Pi_{\mathrm{nil},+},
 $$
 
 so the semisimple part occupies the two diagonal corners and the nilpotent part the corner $+-$.
 
 ### A Nilpotent Element
 
-Take $\tilde Q=\vec e_x+i\vec e_y$. This is the nilpotent part of the preceding example. Then $B^2=0$, $Q_t=0$, $\tilde Q_s=0$ and $\vec\Pi_{\mathrm{nil}}=\tilde Q$. In the same frame $\tilde Q=-2i\vec\Pi_{\mathrm{nil},x}$, a single mixed corner, and $\tilde Q^2=0$. There is no product with a semisimple factor and a unipotent factor: the semisimple factor would have to be a scalar, and the scalar part of the product would be non-zero while $\tilde Q$ has none.
+Take $\tilde Q=\vec e_x+i\vec e_y$. This is the nilpotent part of the preceding example. Then $B^2=0$, $Q_t=0$, $\tilde Q_s=0$ and $\vec\Pi_{\mathrm{nil}}=\tilde Q$. In the same frame $\tilde Q=-2i\vec\Pi_{\mathrm{nil},+}$, a single mixed corner, and $\tilde Q^2=0$. There is no product with a semisimple factor and a unipotent factor: the semisimple factor would have to be a scalar, and the scalar part of the product would be non-zero while $\tilde Q$ has none.
 
 **Remark (the two coincidences).** The characteristic polynomial is $(X-Q_t)^2$ both for a scalar element and for a Jordan element, and it is $X^2$ both for the nilpotent element and for the origin. In each pair the minimal polynomial separates the two, and the scalar part separates the Jordan element from the nilpotent one. The examples show that neither invariant alone classifies the element.
 
@@ -276,7 +276,7 @@ For an invertible element, the additive split gives the multiplicative form $\ti
 | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$, $\vec{Ζ}=-i\vec Q/B$ | the spectral idempotents, for $B^2\neq0$ |
 | $e,e'$ | a defective frame, with $\vec Q\in e\mathbb{B}e'$ |
 | $\mathbb{B}_{\sigma\tau}=\tilde\Pi_{\mathrm{id},\sigma}\mathbb{B}\tilde\Pi_{\mathrm{id},\tau}$ | a Peirce corner |
-| $\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}$ | the mixed generators of the standard frame |
+| $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ | the mixed generators of the standard frame |
 | $\tilde U=e_t+\tilde Q_s^{-1}\vec\Pi_{\mathrm{nil}}$ | the unipotent factor of an invertible element |
 | $\lambda_\pm=Q_t\pm iB$ | the eigenvalues, for $B^2\neq0$ |
 

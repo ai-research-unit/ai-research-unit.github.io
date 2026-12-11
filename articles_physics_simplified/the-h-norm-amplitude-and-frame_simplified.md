@@ -96,7 +96,7 @@ $$
 
 Hermitian, positive semidefinite, of unit trace, with Bloch vector of length $\tanh\Xi$. So the state's departure from maximal mixing is the velocity of the boost and the amplitude's excess over the mass is the Lorentz factor of the same velocity, one statement written twice through $\cosh\Xi=1/\sqrt{1-\tanh^{2}\Xi}$.
 
-The $H$-norm sees scale and rapidity and nothing else: $H(\tilde Q)=\varrho^{2}\cosh\Xi$, with $H(e^{i\theta}\tilde Q)=H(\tilde Q)$ and $H(\tilde Q\tilde u_{\mathrm{r}})=H(\tilde Q)$ — the central phase, the rotor angle and both axes leave it alone. A state is what survives when phase and rotation are discarded; a charge is what survives when the boost is discarded, and that is $\lvert N\rvert$.
+The $H$-norm sees scale and rapidity and nothing else: $H(\tilde Q)=\varrho^{2}\cosh\Xi$, with $H(e^{i\theta}\tilde Q)=H(\tilde Q)$ and $H(\tilde Q\tilde u_{\mathrm r})=H(\tilde Q)$ — the central phase, the rotor angle and both axes leave it alone. A state is what survives when phase and rotation are discarded; a charge is what survives when the boost is discarded, and that is $\lvert N\rvert$.
 
 ### 6. What $H$ cannot do: it is not multiplicative, and the constant is two
 
@@ -117,7 +117,7 @@ The norm is blind to the sector — $\tilde Q$ and $i\tilde Q$ have the same $H$
 ## What the Article Does Not Claim
 
 - The amplitude is not the mass: $H=\lvert N\rvert\cosh\Xi$ is exact, and the identification holds only on elements with no boost, the central phases times real quaternions.
-- The $H$-pair is not the four-factor word $\varrho\exp(i\theta)\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}$: the pair is defined on the whole algebra with a partial isometry second factor, the word needs the complement of the cone with a $*$-unitary second factor.
+- The $H$-pair is not the four-factor word $\varrho\exp(i\theta)\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$: the pair is defined on the whole algebra with a partial isometry second factor, the word needs the complement of the cone with a $*$-unitary second factor.
 - The $H$-norm is not an algebra norm; any argument treating the amplitude as a charge, a rate or a weight multiplying under convolution is unsupported.
 - The state map is not injective and cannot be inverted.
 - The purity reading is about one element, not a subsystem: it does not license the inference that every pure state of a composite is null, and it computes no reduced state.

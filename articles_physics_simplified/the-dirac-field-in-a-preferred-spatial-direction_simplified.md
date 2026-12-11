@@ -15,7 +15,7 @@ The pair is written in the algebra, with no frame, no projector and no array. Ea
 
 ### 2. The direction buys a chain, and its links are not the same size
 
-The axis alone gives the two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, and with them the four Peirce corners, the two ideals $S_\pm$ and the $2+2$ split. The axis and one ordered completion give the two nilpotents $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$. The same completion gives the four Hermitian coordinates. So the idempotents cost the axis and the nilpotents cost the axis plus one orientation bit; a page that names the axis and prints a nilpotent has named half the datum.
+The axis alone gives the two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, and with them the four corners of the basis, the two ideals $S_\pm$ and the $2+2$ split. The axis and one ordered completion give the two nilpotents $\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$. The same completion gives the four Hermitian coordinates. So the idempotents cost the axis and the nilpotents cost the axis plus one orientation bit; a page that names the axis and prints a nilpotent has named half the datum.
 
 ## Situation in Case of a Preferred Spatial Direction
 
@@ -31,7 +31,7 @@ The frame is $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$
 
 The four Peirce elements satisfy $\vec\Pi_{\mathrm{nil},+}^{2}=\vec\Pi_{\mathrm{nil},-}^{2}=0$, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$ and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$, all at residual $0$. The ideals are $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and $\mathbb{B}=S_+\oplus S_-$ is the $2+2$; the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space and the algebra as a pair of ideals is the bispinor space. On $V=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\}$ the pair raises and lowers a single mode, and $A^{2}=B^{2}=0$ caps it at one particle. No gamma matrix is printed: the nilpotents, not the gammas, create and annihilate.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Five-Sentence Summary
 

@@ -22,7 +22,7 @@ which holds exactly — deviation $4.4\times10^{-16}$ on a hundred random triple
 ### 2. The gyration is the compact factor of the product
 
 $$
-\tilde U_{\vec u}\,\tilde U_{\vec v}=\tilde U_{\vec u\oplus\vec v}\,\tilde U_{\mathrm{gyr}},\qquad \tilde U_{\mathrm{gyr}}=\cos\tfrac{\theta_{\mathrm{wgn}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm{r}},
+\tilde U_{\vec u}\,\tilde U_{\vec v}=\tilde U_{\vec u\oplus\vec v}\,\tilde U_{\mathrm{gyr}},\qquad \tilde U_{\mathrm{gyr}}=\cos\tfrac{\theta_{\mathrm{wgn}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r},
 $$
 
 with $\tilde U_{\vec u}$ the boost rotor of rapidity $\theta_1=\operatorname{artanh}\lvert\vec u\rvert$ and $\tilde U_{\vec u\oplus\vec v}$ the rotor of the composed velocity — the Cartan decomposition applied to the pair, which determines $\tilde U_{\mathrm{gyr}}$ uniquely as the real unit quaternion the product contains. So the gyration is not an added convention: it is the part of the product the boost cannot account for, extracted by the polar split, and any convention for velocity addition agreeing with the group has the same product and hence the same gyration — the only freedom being the sign, fixed by the order of the two velocities.

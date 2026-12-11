@@ -13,10 +13,10 @@ With $\Xi_t=\mathrm{Sc}\,\tilde\Xi$ and $\varrho e^{i\theta_{\mathrm{pha}}}$ the
 
 $$
 \varepsilon:=\frac{\Xi_t}{\varrho e^{i\theta_{\mathrm{pha}}}}
-=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}-i\,\kappa\sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2},\qquad \kappa=\vec u_{\mathrm{b}}\cdot\vec u_{\mathrm{r}},
+=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}-i\,\kappa\sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2},\qquad \kappa=\vec u_{\mathrm{b}}\cdot\vec u_{\mathrm r},
 $$
 
-using $\vec u_{\mathrm{b}}\vec u_{\mathrm{r}}=-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm{r}}$: the product of the boost's and rotor's vector parts is $is_bs_a(-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm{r}})$, whose scalar term is $-i\kappa s_bs_a$ while the cross product contributes nothing to the centre, and the two scalar products give $c_bc_a$; the modulus is central and does not affect the ratio. It is a function of four of the word's eight parameters — the rapidity, the rotor's angle, and the two axes' mutual orientation — so nothing here is chosen, unlike the branch index of the spinor literature. (The letter $\kappa$ replaces an earlier symbol that collided with the speed of light.)
+using $\vec u_{\mathrm{b}}\vec u_{\mathrm r}=-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm r}$: the product of the boost's and rotor's vector parts is $is_bs_a(-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm r})$, whose scalar term is $-i\kappa s_bs_a$ while the cross product contributes nothing to the centre, and the two scalar products give $c_bc_a$; the modulus is central and does not affect the ratio. It is a function of four of the word's eight parameters — the rapidity, the rotor's angle, and the two axes' mutual orientation — so nothing here is chosen, unlike the branch index of the spinor literature. (The letter $\kappa$ replaces an earlier symbol that collided with the speed of light.)
 
 | locus | $\varepsilon$ | $\lvert\varepsilon\rvert$ |
 |---|---|---|
@@ -33,7 +33,7 @@ $$
 \frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a,\qquad \lvert\varepsilon\rvert^{2}=c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2},
 $$
 
-where $B^{2}$ is the square of the element's vector part. The product $\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}$ is $\varepsilon e_t+c_bs_a\vec u_{\mathrm{r}}+is_bc_a\vec u_{\mathrm{b}}+is_bs_a\vec u_{\mathrm{b}}\times\vec u_{\mathrm{r}}$, so with $\lvert\vec u_{\mathrm{b}}\times\vec u_{\mathrm{r}}\rvert^{2}=1-\kappa^{2}$ one gets $\vec Q\cdot\vec Q=c_b^{2}s_a^{2}-s_b^{2}c_a^{2}-s_b^{2}s_a^{2}\lvert\vec u_{\mathrm{b}}\times\vec u_{\mathrm{r}}\rvert^{2}+2i\kappa c_bs_as_bc_a$; the first three terms reduce to $1-c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2}=1-\lvert\varepsilon\rvert^{2}$. Verified with $\vec u_{\mathrm{b}}=\vec e_x$ at all six triples of $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\kappa)$ to every printed digit — two of them $0.004741+0.137403i$ at $(0.971,0.935,0.302)$ and $0.992595+0.005292i$ at $(0.217,3.322,-0.269)$. The sector's condition therefore factors into a condition on the modulus and a condition on the phase, and that factoring separates the two loci.
+where $B^{2}$ is the square of the element's vector part. The product $\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$ is $\varepsilon e_t+c_bs_a\vec u_{\mathrm r}+is_bc_a\vec u_{\mathrm{b}}+is_bs_a\vec u_{\mathrm{b}}\times\vec u_{\mathrm r}$, so with $\lvert\vec u_{\mathrm{b}}\times\vec u_{\mathrm r}\rvert^{2}=1-\kappa^{2}$ one gets $\vec Q\cdot\vec Q=c_b^{2}s_a^{2}-s_b^{2}c_a^{2}-s_b^{2}s_a^{2}\lvert\vec u_{\mathrm{b}}\times\vec u_{\mathrm r}\rvert^{2}+2i\kappa c_bs_as_bc_a$; the first three terms reduce to $1-c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2}=1-\lvert\varepsilon\rvert^{2}$. Verified with $\vec u_{\mathrm{b}}=\vec e_x$ at all six triples of $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\kappa)$ to every printed digit — two of them $0.004741+0.137403i$ at $(0.971,0.935,0.302)$ and $0.992595+0.005292i$ at $(0.217,3.322,-0.269)$. The sector's condition therefore factors into a condition on the modulus and a condition on the phase, and that factoring separates the two loci.
 
 ### 3. The theorem: the sector is $\varepsilon=\pm1$, and it needs both parts
 

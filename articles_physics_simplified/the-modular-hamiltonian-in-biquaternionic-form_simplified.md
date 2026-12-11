@@ -100,7 +100,7 @@ Recomputed symbolically and numerically with $\mathsf{M}_2(\vec e_{\imath})=-i\s
 | Generator identity, central difference $h=10^{-6}$ | max error $2.4\times10^{-13}$ |
 | $2\,\mathrm{Sc}(\exp(-\tilde H_{\Psi,\mathrm{modular}}))=1$ | $1.0$ to $10^{-39}$ |
 
-The second, physical state is the single-mode thermal state $\tilde H_{\Psi}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$, $\omega=0.9$, $\beta=1.2$, with
+The second, physical state is the single-mode thermal state $\tilde H_{\Psi}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ at the mode's own axis, $\omega=0.9$, $\beta=1.2$, with
 
 $$
 \tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi}+(\log Z)e_t,\qquad Z=1+\exp(-\beta\omega)=1.339596,\qquad \log Z=0.292368,

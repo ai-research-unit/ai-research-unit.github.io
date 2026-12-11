@@ -148,17 +148,19 @@ The product is zero exactly when the two isotropic vectors are proportional, and
 
 The physical reading of the nilpotent needs a pair.
 
+The pair is written at the direction the state is prepared on, the preferred spatial direction $\vec u_{\mathrm r}$, together with one ordered completion of it: two unit pure quaternions $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ that square to $-e_t$, are orthogonal, and multiply to the axis, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The algebra singles out no direction here — a rotation of the axis is an automorphism and carries every identity of this section with it — and the three letters are declared once because the ladder is a pair of directions before it is a pair of elements. The coordinate choice $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$ is the worked example at the end of §*The Ladder*.
+
 $$
-\vec\Pi_{\mathrm{nil},x}=\tfrac12\bigl(i\vec e_x-\vec e_y\bigr),\qquad
-\vec\Pi_{\mathrm{nil},y}=\tfrac12\bigl(i\vec e_x+\vec e_y\bigr),\qquad
-\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_t .
+\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}\bigr),\qquad
+\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t .
 $$
 
 Their products are the two rungs.
 
 $$
-\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=\tfrac12\bigl(e_t+i\vec e_z\bigr),\qquad
-\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tfrac12\bigl(e_t-i\vec e_z\bigr),
+\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad
+\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr),
 $$
 
 and the rungs are not in the stratum. They are Hermitian, idempotent, and of vector square $-\tfrac14$, so they lie in the massless stratum. The ladder straddles the two degenerate strata: its operators are here and its states are next door.
@@ -263,12 +265,12 @@ $$
 
 And it holds no idempotent but the two trivial ones. Solving $a^{2}=a$ and $2ab=b$ gives $(a,b)=(0,0)$ and $(a,b)=(1,0)$. So the centraliser's idempotents are $0$ and $e_t$, and the element commutes with no rung. Computed: no random element in one hundred draws commuted with a nilpotent, and no primitive idempotent in fifty draws did.
 
-The diagonal form exists relative to an adapted idempotent and is purely off-diagonal.
+The diagonal form exists relative to an adapted idempotent and is purely off-diagonal. The adapted idempotent is taken at the axis of the element's own direction, so that the corner it defines is the one the nilpotent mixes:
 
 $$
-e=\tfrac12\bigl(e_t+i\vec e_z\bigr),\qquad
+e=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad
 f=e_t-e,\qquad
-\vec X=\tfrac12\bigl(\vec e_x-i\vec e_y\bigr),
+\vec X=\tfrac12\bigl(\vec u_{\mathrm r1}-i\vec u_{\mathrm r2}\bigr),
 $$
 
 $$
@@ -496,16 +498,16 @@ The field straddles the two elementary sectors, which is why the stratum's readi
 
 ## The Ladder
 
-A single nilpotent is a direction and not yet a state, and the pair is what makes the state.
+A single nilpotent is a direction and not yet a state, and the pair is what makes the state. The direction is the preferred spatial direction $\vec u_{\mathrm r}$, the axis on which the mode is prepared — supplied by the state and not by the algebra, since a rotation of it is an automorphism — declared once here with its ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
 
 $$
-\vec\Pi_{\mathrm{nil},x}=\tfrac12\bigl(i\vec e_x-\vec e_y\bigr),\qquad
-\vec\Pi_{\mathrm{nil},y}=\tfrac12\bigl(i\vec e_x+\vec e_y\bigr),
+\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}\bigr),
 $$
 
 $$
-\vec\Pi_{\mathrm{nil},x}^{2}=\vec\Pi_{\mathrm{nil},y}^{2}=0,\qquad
-\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_t,
+\vec\Pi_{\mathrm{nil},+}^{2}=\vec\Pi_{\mathrm{nil},-}^{2}=0,\qquad
+\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t,
 $$
 
 with the anticommutator exact. The two elements are nilpotents of the stratum, they are not proportional, and their symmetrised product is the identity.
@@ -513,8 +515,8 @@ with the anticommutator exact. The two elements are nilpotents of the stratum, t
 Their products are the two rungs.
 
 $$
-\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=\tfrac12\bigl(e_t+i\vec e_z\bigr),\qquad
-\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tfrac12\bigl(e_t-i\vec e_z\bigr),
+\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad
+\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr),
 $$
 
 $$
@@ -524,6 +526,8 @@ $$
 $$
 
 and the rungs are Hermitian. All of these held with zero residual. The two products are not equal, because the multiplication is not commutative, so the order of the pair matters and the two rungs are the two orders.
+
+**The worked example.** Take the axis $\vec u_{\mathrm r}=\vec e_z$, the third vector of the coordinate frame, with the completion $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$; nothing above depends on the choice, since a rotation of $\vec u_{\mathrm r}$ is an automorphism. Then the pair is $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$ and $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x+\vec e_y)$, and the rungs are $\tfrac12(e_t+i\vec e_z)$ and $\tfrac12(e_t-i\vec e_z)$. That is the form in which the computation is usually displayed, and it is one member of a two-sphere of equally valid ones.
 
 The rungs are in the other degenerate stratum.
 
@@ -538,10 +542,10 @@ The two sides of the multiplication sort the pair differently.
 
 | product | value | product | value |
 | --- | --- | --- | --- |
-| $\vec\Pi_{\mathrm{nil},y}\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},y}$ | $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},y}$ | $0$ |
-| $\vec\Pi_{\mathrm{nil},x}\tilde\Pi_{\mathrm{id},+}$ | $0$ | $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},x}$ | $\vec\Pi_{\mathrm{nil},x}$ |
-| $\vec\Pi_{\mathrm{nil},x}\tilde\Pi_{\mathrm{id},-}$ | $\vec\Pi_{\mathrm{nil},x}$ | $\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},x}$ | $0$ |
-| $\vec\Pi_{\mathrm{nil},y}\tilde\Pi_{\mathrm{id},-}$ | $0$ | $\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},y}$ | $\vec\Pi_{\mathrm{nil},y}$ |
+| $\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},-}$ | $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}$ | $0$ |
+| $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}$ | $0$ | $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+}$ | $\vec\Pi_{\mathrm{nil},+}$ |
+| $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-}$ | $\vec\Pi_{\mathrm{nil},+}$ | $\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},+}$ | $0$ |
+| $\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},-}$ | $0$ | $\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}$ | $\vec\Pi_{\mathrm{nil},-}$ |
 
 Right multiplication by a rung returns one nilpotent and kills the other; left multiplication returns the other and kills the first. The two readings of the same rung are therefore opposite, and the exactness of the eight products is what makes the pair a ladder rather than two unrelated operators. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
@@ -652,7 +656,7 @@ $$
 \text{weights }+\tfrac12\ \text{and}\ -\tfrac12,\ \text{each twice},
 $$
 
-and a nilpotent is a weight vector only in a special case. The condition $i\vec e_z\tilde Q=\tilde Q$ holds exactly for $\tilde Q=\vec a+i\vec e_z\vec a$ with $\vec a\perp\vec e_z$, a two-real-parameter family. A general nilpotent is a sum of both weights, as $\vec e_x+i\vec e_y$ is, and its weight string is not a spin label.
+and a nilpotent is a weight vector only in a special case. The weights are read along the declared axis, and the condition $i\vec u_{\mathrm r}\tilde Q=\tilde Q$ holds exactly for $\tilde Q=\vec a+i\vec u_{\mathrm r}\vec a$ with $\vec a\perp\vec u_{\mathrm r}$, a two-real-parameter family. A general nilpotent is a sum of both weights, as $\vec e_x+i\vec e_y$ is, and its weight string is not a spin label.
 
 The rotation group acts transitively on the non-zero nilpotents. The stratum is a single orbit once the complex scale is allowed, so no rotation-invariant label separates two of its points: the invariant data are nullity and the scale, and the scale is free because the stratum is a cone.
 
@@ -769,7 +773,7 @@ The boundary. The sector is not a theory of radiation, not an equation of motion
 
 ### I.10.ba — The Ladder Needs a Pair
 
-Read: $\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_t$ with both nilpotent, and $\tilde\Pi_{\mathrm{id},\pm}=\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}$, $\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}$ the two rungs.
+Read: $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ with both nilpotent, and $\tilde\Pi_{\mathrm{id},\pm}=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ the two rungs.
 
 One nilpotent is a direction and two are a system. The single element is square zero, has no state attached to it, and its operator's image is its kernel. The pair anticommutes to the identity, and the two orders of the product are the two orthogonal Hermitian rungs. Nothing is added to the algebra between the one and the two: the pair is a choice of two directions inside the same stratum.
 
@@ -856,7 +860,7 @@ The four strata are strata of one algebra and not four algebras. The partition i
 | the null field | $\tilde F^{2}=(I_1+2icI_2)e_t$; $\tilde F^{2}=0$ exactly when $\lvert\vec E\rvert=c\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$ |
 | the count | six real data minus two conditions; amplitude, direction, polarisation |
 | the scale | modulus is the amplitude; argument is the duality angle $\vec E\mapsto\vec E\cos\omicron_{\mathrm{ang}}-c\vec B\sin\omicron_{\mathrm{ang}}$ |
-| the ladder | $\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}$ nilpotent with $\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_t$; rungs $\tilde\Pi_{\mathrm{id},\pm}$ in $\Sigma_{01}$ |
+| the ladder | $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ nilpotent with $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$; rungs $\tilde\Pi_{\mathrm{id},\pm}$ in $\Sigma_{01}$ |
 | the rung count | $\operatorname{Sc}\tilde\Pi_{\mathrm{id},\pm}=\tfrac12$; at most two orthogonal idempotents sum to $e_t$ |
 | the material share | $\Sigma_{00}\cap\mathbb{B}_{\Phi}=\{0\}$; the apex and nothing else |
 | the informational share | $\Sigma_{00}\cap\mathbb{B}_{\Psi}=\{0\}$ |
@@ -873,8 +877,9 @@ The four strata are strata of one algebra and not four algebras. The partition i
 | $\Sigma_{00}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{11}$ | the four strata, by the truth values of $N=0$ and $B^{2}=0$ |
 | $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degeneracy cone |
 | $\vec\Pi_{\mathrm{nil}}$ | a non-zero nilpotent of the stratum |
-| $\vec\Pi_{\mathrm{nil},x}$, $\vec\Pi_{\mathrm{nil},y}$ | the canonical ladder pair, with the anticommutator $e_t$ |
-| $\tilde\Pi_{\mathrm{id},\pm}$ | the two Hermitian rungs $\tfrac12(e_t\pm i\vec e_z)$ |
+| $\vec u_{\mathrm r}$, $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | the preferred spatial direction and its ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
+| $\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}$ | the ladder pair at the declared axis, with the anticommutator $e_t$ |
+| $\tilde\Pi_{\mathrm{id},\pm}$ | the two Hermitian rungs $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication by $\tilde Q$ |
 | $\natural$ | the conjugation $\tilde Q\mapsto\tilde Q^{*}$ followed by the negation, an algebra anti-automorphism |
 | $\langle\cdot\rangle_{*}$ | the Hermitian norm $\operatorname{Sc}(XX^{*})$ |

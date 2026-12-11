@@ -460,7 +460,7 @@ and these are exactly the signed-space decompositions of the two multiplications
 
 ### The Standard Idempotents
 
-**The algebra carries the standard orthogonal idempotents $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$ and $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$, the two idempotents of the root $i\vec e_z$, with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}=e_t$; each is primitive.**
+**The algebra carries the standard orthogonal idempotents $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$ and $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$, the two idempotents of the root $i\vec e_z$, with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}=e_t$; each is primitive.** The pair is the standard one because a root is a choice and this is the frame's: at a state's own axis, the preferred spatial direction $\vec u_{\mathrm r}$, the pair is $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, and $\vec e_z$ is the worked example. Every statement below is about the pair at the root, so none of it depends on which unit is printed.
 
 Put
 

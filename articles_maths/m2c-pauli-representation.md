@@ -34,7 +34,7 @@ $$
 \vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x+\vec e_y),\qquad
 \vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x-\vec e_y).
 $$
-The labels of the Peirce-coordinates article are $\vec\Pi_{\mathrm{nil},x}=\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},y}=\vec\Pi_{\mathrm{nil},+}$. The matrix units are $E_{ij}$, $\operatorname{Tr}$ is the $2\times2$ trace, and the Pauli matrices are the three arrays fixed in §*The Two Tensor Factors* of *Matrix Representations Conventions*,
+The labels of the Peirce-coordinates article are $\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},+}$. The matrix units are $E_{ij}$, $\operatorname{Tr}$ is the $2\times2$ trace, and the Pauli matrices are the three arrays fixed in §*The Two Tensor Factors* of *Matrix Representations Conventions*,
 $$
 \sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
 \sigma_2=\begin{pmatrix}0&-i\\ i&0\end{pmatrix},\qquad

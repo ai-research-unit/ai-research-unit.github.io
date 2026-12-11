@@ -67,17 +67,19 @@ The product is zero exactly when the two isotropic vectors are proportional and 
 
 ### 6. The ladder needs a pair, and it has two rungs and no third
 
-A single nilpotent is a direction and not yet a state:
+A single nilpotent is a direction and not yet a state, and the direction is the preferred spatial direction $\vec u_{\mathrm r}$ — the axis the state is prepared on, supplied by the state and not by the algebra — with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$:
 
 $$
-\vec\Pi_{\mathrm{nil},x}=\tfrac12\bigl(i\vec e_x-\vec e_y\bigr),\qquad \vec\Pi_{\mathrm{nil},y}=\tfrac12\bigl(i\vec e_x+\vec e_y\bigr),\qquad \{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_t,
+\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}\bigr),\qquad \{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t,
 $$
 
 with the anticommutator exact. Their products are the two rungs,
 
 $$
-\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=\tfrac12\bigl(e_t+i\vec e_z\bigr),\qquad \tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tfrac12\bigl(e_t-i\vec e_z\bigr),
+\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad \tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr),
 $$
+
+(Take the axis $\vec u_{\mathrm r}=\vec e_z$, the third vector of the coordinate frame; nothing above depends on the choice, since a rotation of $\vec u_{\mathrm r}$ is an automorphism. The completion is $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$.)
 
 idempotent, orthogonal, summing to $e_t$, of vector square $-\tfrac14$ — so the rungs are not in the stratum but in the massless stratum next door: the ladder straddles the two degenerate strata, its operators here and its states there. Since the algebra is a full matrix algebra on a two-dimensional module, there are exactly two rungs and no third.
 

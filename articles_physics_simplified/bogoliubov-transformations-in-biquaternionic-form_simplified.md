@@ -19,7 +19,7 @@ the first being $\{b_{\mathrm{fop},i},b_{\mathrm{fop},j}^{\dagger}\}=\delta_{ij}
 
 ### 2. The one-mode transformation inside the algebra, and the two anticommutators
 
-The most general complex-linear transformation of the pair is $\vec b=\alpha\vec\Pi_{\mathrm{nil},x}+\beta\vec\Pi_{\mathrm{nil},y}$ with $\alpha,\beta\in\mathbb{C}$, whose conjugate is $\vec b^{*}=\beta^{*}\vec\Pi_{\mathrm{nil},x}+\alpha^{*}\vec\Pi_{\mathrm{nil},y}$ — both elements of $\mathbb{B}$ for every $\alpha,\beta$. Using $\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_{t}$ and the vanishing squares, the cross terms of the first anticommutator are proportional to those squares and drop out:
+The most general complex-linear transformation of the pair is $\vec b=\alpha\vec\Pi_{\mathrm{nil},+}+\beta\vec\Pi_{\mathrm{nil},-}$ with $\alpha,\beta\in\mathbb{C}$, whose conjugate is $\vec b^{*}=\beta^{*}\vec\Pi_{\mathrm{nil},+}+\alpha^{*}\vec\Pi_{\mathrm{nil},-}$ — both elements of $\mathbb{B}$ for every $\alpha,\beta$. Using $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_{t}$ and the vanishing squares, the cross terms of the first anticommutator are proportional to those squares and drop out:
 
 $$
 \{\vec b,\vec b^{*}\}=\bigl(\lvert\alpha\rvert^{2}+\lvert\beta\rvert^{2}\bigr)e_{t},
@@ -28,20 +28,20 @@ $$
 so every normalised pair preserves it — nothing but normalisation is constrained. The second anticommutator is where the restriction lies: there the cross terms do *not* vanish but combine into the full anticommutator,
 
 $$
-\{\vec b,\vec b\}=2\alpha\beta\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=2\alpha\beta\,e_{t},
+\{\vec b,\vec b\}=2\alpha\beta\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=2\alpha\beta\,e_{t},
 $$
 
 so $\{\vec b,\vec b\}=0$ if and only if $\alpha\beta=0$. The one-mode canonical condition is therefore stricter than naive normalisation: vanishing of $\{\vec b,\vec b\}$ — the statement that $\vec b$ is a *fermionic* mode operator and not merely an operator with a normalised conjugate — is what forbids squeezing. A numerical check in the $2\times2$ representation, sampling $\alpha=\cos\vartheta_{\mathrm{par}}$, $\beta=e^{i\theta_{\mathrm{pha}}}\sin\vartheta_{\mathrm{par}}$ on $20000$ random angles, gives the first anticommutator equal to $e_{t}$ with maximum residual $4.4\times10^{-16}$; the second equals the central $2\alpha\beta e_{t}$ with magnitude $\lvert2\alpha\beta\rvert=\lvert\sin2\vartheta_{\mathrm{par}}\rvert\le1$, maximal at $\vartheta_{\mathrm{par}}=\pi/4$ where $\lvert\alpha\rvert=\lvert\beta\rvert=1/\sqrt2$ and $\lvert2\alpha\beta\rvert=1$; and the exact cases $\beta=0$ and $\alpha=0$ give zero to machine precision.
 
 ### 3. The group: two branches, and no third
 
-Solving the pair of conditions gives exactly two branches. Phases, $\beta=0$ with $\lvert\alpha\rvert=1$: $\vec b=e^{i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},x}$ and $\vec b^{*}=e^{-i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},y}$, an inner automorphism of $\mathbb{B}$ implemented by a $*$-unitary that is not central,
+Solving the pair of conditions gives exactly two branches. Phases, $\beta=0$ with $\lvert\alpha\rvert=1$: $\vec b=e^{i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},+}$ and $\vec b^{*}=e^{-i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},-}$, an inner automorphism of $\mathbb{B}$ implemented by a $*$-unitary that is not central,
 
 $$
 \tilde Q_{\mathrm{par},\vartheta}=e^{-i\vartheta_{\mathrm{par}}\tilde\Pi_{\mathrm{id},-}}=e_{t}+\bigl(e^{-i\vartheta_{\mathrm{par}}}-1\bigr)\tilde\Pi_{\mathrm{id},-},
 $$
 
-sending $\vec\Pi_{\mathrm{nil},x}\mapsto e^{i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},x}$ and $\vec\Pi_{\mathrm{nil},y}\mapsto e^{-i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},y}$. Particle–hole exchange, $\alpha=0$ with $\lvert\beta\rvert=1$: $\vec b=e^{i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},y}$, which swaps the ladder operators and maps the vacuum idempotent to its complement, $\tilde\Pi_{\mathrm{id},+}\mapsto\tilde\Pi_{\mathrm{id},-}$ — the reflection, the $\mathbb{Z}_{2}$. Together,
+sending $\vec\Pi_{\mathrm{nil},+}\mapsto e^{i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}\mapsto e^{-i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},-}$. Particle–hole exchange, $\alpha=0$ with $\lvert\beta\rvert=1$: $\vec b=e^{i\vartheta_{\mathrm{par}}}\vec\Pi_{\mathrm{nil},-}$, which swaps the ladder operators and maps the vacuum idempotent to its complement, $\tilde\Pi_{\mathrm{id},+}\mapsto\tilde\Pi_{\mathrm{id},-}$ — the reflection, the $\mathbb{Z}_{2}$. Together,
 
 $$
 \text{one-mode Bogoliubov group of }\mathbb{B}=O(2),
@@ -51,7 +51,7 @@ with the $\mathrm{U}(1)$ the phases and the $\mathbb{Z}_{2}$ the exchange, and n
 
 ### 4. What the surviving transformations do
 
-Phases leave the occupation and both one-mode states invariant — $\tilde Q_{\mathrm{par},\vartheta}\tilde\Pi_{\mathrm{id},-}\tilde Q_{\mathrm{par},\vartheta}^{-1}=\tilde\Pi_{\mathrm{id},-}$, the same for $\tilde\Pi_{\mathrm{id}}(\pm\vec e_{z})$, and $i\vec e_{z}$ fixed — so the phase is the $\mathrm{U}(1)$ representative symmetry of the mode, inner and non-central: it acts nontrivially on the operators and trivially on the states, which is what a symmetry is; and in the bilinear pairing the effect cancels by cyclicity, $2\,\mathrm{Sc}(\tilde Q_{\mathrm{par},\vartheta}\tilde Q\tilde Q_{\mathrm{par},\vartheta}^{-1})=2\,\mathrm{Sc}(\tilde Q)$, so no invariant observable sees it. The genuinely non-central, non-phase unitaries of $\mathbb{B}$ act on the Hermitian sector by $\tilde H_{\Psi}\mapsto\tilde U\tilde H_{\Psi}\tilde U^{*}$, the rotation of the Bloch vector; the orbit of a minimal idempotent is the vacuum manifold $S^{2}$, and the stabiliser of a point is $\mathrm{U}(1)\times\mathrm{U}(1)$ (the central phase about the axis plus the rotation about the axis), so the one-mode state space is $\mathrm{U}(2)/(\mathrm{U}(1)\times\mathrm{U}(1))\cong S^{2}$. The distinction is between the phase subgroup and the state space: the Bogoliubov transformations preserving the mode structure are the phases, while the larger $\mathrm{U}(2)$ carries the geometric content of the state space — and neither contains a continuous squeezing direction.
+Phases leave the occupation and both one-mode states invariant — $\tilde Q_{\mathrm{par},\vartheta}\tilde\Pi_{\mathrm{id},-}\tilde Q_{\mathrm{par},\vartheta}^{-1}=\tilde\Pi_{\mathrm{id},-}$, the same for $\tilde\Pi_{\mathrm{id}}(\pm\vec u_{\mathrm r})$ and $i\vec u_{\mathrm r}$ at the mode's axis — so the phase is the $\mathrm{U}(1)$ representative symmetry of the mode, inner and non-central: it acts nontrivially on the operators and trivially on the states, which is what a symmetry is; and in the bilinear pairing the effect cancels by cyclicity, $2\,\mathrm{Sc}(\tilde Q_{\mathrm{par},\vartheta}\tilde Q\tilde Q_{\mathrm{par},\vartheta}^{-1})=2\,\mathrm{Sc}(\tilde Q)$, so no invariant observable sees it. The genuinely non-central, non-phase unitaries of $\mathbb{B}$ act on the Hermitian sector by $\tilde H_{\Psi}\mapsto\tilde U\tilde H_{\Psi}\tilde U^{*}$, the rotation of the Bloch vector; the orbit of a minimal idempotent is the vacuum manifold $S^{2}$, and the stabiliser of a point is $\mathrm{U}(1)\times\mathrm{U}(1)$ (the central phase about the axis plus the rotation about the axis), so the one-mode state space is $\mathrm{U}(2)/(\mathrm{U}(1)\times\mathrm{U}(1))\cong S^{2}$. The distinction is between the phase subgroup and the state space: the Bogoliubov transformations preserving the mode structure are the phases, while the larger $\mathrm{U}(2)$ carries the geometric content of the state space — and neither contains a continuous squeezing direction.
 
 ### 5. Many modes, the coset, and the thermal case
 
@@ -74,7 +74,7 @@ with $\lvert v\rvert^{2}$ the Fermi occupation of the mode; it is a two-mode (or
 The general quadratic fermionic Hamiltonian on one mode is
 
 $$
-\tilde H_{\Psi}=A\,\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}+\tfrac12\bigl(\mathcal{G}_{\mathrm{gap}}^{*}\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},x}+\mathcal{G}_{\mathrm{gap}}\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},y}\bigr)+B\,e_{t},
+\tilde H_{\Psi}=A\,\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}+\tfrac12\bigl(\mathcal{G}_{\mathrm{gap}}^{*}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+\mathcal{G}_{\mathrm{gap}}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}\bigr)+B\,e_{t},
 $$
 
 with $\mathcal{G}_{\mathrm{gap}}$ the BCS gap; but the pairing terms are proportional to the vanishing squares, so on one mode the gap term is identically zero and the Hamiltonian is automatically diagonal,
@@ -122,6 +122,6 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

@@ -24,7 +24,7 @@ and the second term is always second order in $q$, because it is a divergence of
 | scale $\varrho$ | $\partial_{\imath}\ln\varrho$ | $\varrho$ itself | no |
 | phase $\theta_{\mathrm{pha}}$ | $\partial_{\imath}\theta_{\mathrm{pha}}$ | nothing | yes |
 | boost $\tilde U_{\Psi,\mathrm{b}}$ | $\tilde U^{-1}\partial_{\imath}\tilde U$ | nothing | yes |
-| rotor $\tilde u_{\mathrm{r}}$ | $\tilde u^{-1}\partial_{\imath}\tilde u$ | nothing | yes |
+| rotor $\tilde u_{\mathrm r}$ | $\tilde u^{-1}\partial_{\imath}\tilde u$ | nothing | yes |
 
 The form is forced: the algebraic term is a scalar function of the field, and a scalar function of a unitary frame's factor is constant — a unit element contributes only through its derivatives, because any invariant built from it is fixed. So the frame is cyclic for a structural reason: there is nothing invariant to build from a unit element. The phase is cyclic for the same reason one level down, $e^{i\theta}$ being unitary. The scale is the only factor with an invariant to build from, and so the only non-cyclic one — so the rung carries three first-order equations and one second-order one, and that sentence is the article's accounting, exact where the action has the S1 form.
 

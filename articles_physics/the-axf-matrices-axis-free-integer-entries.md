@@ -382,7 +382,7 @@ A reader who can see which basis operators are diagonal can read the hidden unit
 
 The direction does not stay in the triplet. It is inherited by every construction built from the root, and the inheritance is mechanical: whatever is built from $\vec e_z$ carries $\vec e_z$. Each item below is a place where a reader meets the choice without being told.
 
-The root. The Peirce frame is the frame of the root $\vec{Ζ}=i\vec e_z$, of square $e_t$. The root is the choice, named or not.
+The root. The Peirce frame is the frame of the root $\vec{Ζ}=i\vec e_z$, of square $e_t$. The root is the choice, named or not; at a state's own axis it is $i\vec u_{\mathrm r}$, the preferred spatial direction, and this article prints the worked example $\vec u_{\mathrm r}=\vec e_z$.
 
 The idempotents. $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$. The unit appears inside both, with opposite signs.
 

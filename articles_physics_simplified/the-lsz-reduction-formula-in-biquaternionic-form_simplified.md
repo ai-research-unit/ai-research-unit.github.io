@@ -76,7 +76,7 @@ so the residue at $\mathcal{M}=0$ is the action $\mathcal{A}_{p}+m$ (up to the o
 
 ### 6. The one-mode shadow, and the gap
 
-For a single fermionic mode the field is replaced by the ladders $\ell_{x}=\tfrac12(i\vec e_{x}-\vec e_{y})$ and $\ell_{y}=\tfrac12(i\vec e_{x}+\vec e_{y})$, and direct computation gives $\ell_{x}\ell_{y}+\ell_{y}\ell_{x}=e_{t}$, $(\ell_{x}\ell_{y})(\ell_{y}\ell_{x})=0$, $\mathrm{S}\,\ell_{x}\ell_{y}=\mathrm{S}\,\ell_{y}\ell_{x}=\tfrac12$; the time-ordered two-point function $\theta(r'_{t})\ell_{x}\ell_{y}-\theta(-r'_{t})\ell_{y}\ell_{x}$ has vacuum value $\theta(r'_{t})$, and its Fourier transform
+For a single fermionic mode the field is replaced by the ladders at the mode's own axis $\vec u_{\mathrm r}$, with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\ell_x=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2})$ and $\ell_y=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ — the worked example $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$ printing them as $\tfrac12(i\vec e_x\mp\vec e_y)$ — and direct computation gives $\ell_{x}\ell_{y}+\ell_{y}\ell_{x}=e_{t}$, $(\ell_{x}\ell_{y})(\ell_{y}\ell_{x})=0$, $\mathrm{S}\,\ell_{x}\ell_{y}=\mathrm{S}\,\ell_{y}\ell_{x}=\tfrac12$; the time-ordered two-point function $\theta(r'_{t})\ell_{x}\ell_{y}-\theta(-r'_{t})\ell_{y}\ell_{x}$ has vacuum value $\theta(r'_{t})$, and its Fourier transform
 
 $$
 D(\omega)=\frac{i\,\ell_{x}\ell_{y}}{\omega+i\epsilon}+\frac{i\,\ell_{y}\ell_{x}}{\omega-i\epsilon}

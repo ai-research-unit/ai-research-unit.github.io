@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-relativistic-quantum-space-as-a-fluid.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The object of the corpus's relativistic quantum theory is one element $\tilde{\Xi}\in\mathbb{B}$ at each event, and its polar word $\tilde{\Xi}=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}$ — a scale, an angle, a boost and a rotor, four algebraically distinct factors consuming all eight real data with $1+1+3+3=8$ — reads that element as a fluid's density, action, four-velocity and spin direction: the fluid is not a model laid over the theory but the algebra's own factorisation of one element, exact on the $N$-regular elements and undefined on the zero-divisor cone.
+**Claim.** The object of the corpus's relativistic quantum theory is one element $\tilde{\Xi}\in\mathbb{B}$ at each event, and its polar word $\tilde{\Xi}=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$ — a scale, an angle, a boost and a rotor, four algebraically distinct factors consuming all eight real data with $1+1+3+3=8$ — reads that element as a fluid's density, action, four-velocity and spin direction: the fluid is not a model laid over the theory but the algebra's own factorisation of one element, exact on the $N$-regular elements and undefined on the zero-divisor cone.
 
 ## The Load-Bearing Ideas
 
@@ -29,7 +29,7 @@ The factors are of four different types, which is why the reading is a fluid and
 
 $$
 \tilde U_{\Psi,\mathrm{b}}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm{b}},\qquad
-\tilde u_{\mathrm{r}}=\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm{r}},
+\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r},
 $$
 
 with $\varrho>0$, $-\tfrac{\pi}{2}<\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$, $\theta_{\mathrm{rpd}}\ge0$ and $\theta_{\mathrm{axr}}\in[0,2\pi]$.
@@ -39,14 +39,14 @@ with $\varrho>0$, $-\tfrac{\pi}{2}<\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$, $\th
 | $\varrho$ | real, positive | $\varrho>0$ | density, $\rho_{\mathrm{num}}=\varrho^{2}$ | the scale |
 | $e^{i\theta_{\mathrm{pha}}}$ | central imaginary | $-\tfrac{\pi}{2}<\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$ | action, $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | the phase |
 | $\tilde U_{\Psi,\mathrm{b}}$ | Hermitian positive | $\theta_{\mathrm{rpd}}\ge0$, unit axis $\vec u_{\mathrm{b}}$ | four-velocity, $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm{b}}^{-2}$ | the boost |
-| $\tilde u_{\mathrm{r}}$ | real unit | $\theta_{\mathrm{axr}}\in[0,2\pi]$, unit axis $\vec u_{\mathrm{r}}$ | spin direction, $\vec s=\tilde u_{\mathrm{r}}\vec e_z\tilde u_{\mathrm{r}}^{\natural}$ | the rotor |
+| $\tilde u_{\mathrm r}$ | real unit | $\theta_{\mathrm{axr}}\in[0,2\pi]$, unit axis $\vec u_{\mathrm r}$ | spin direction, $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | the rotor |
 
 The velocity and the spin are the two non-central factors, each read by its own bilinear; the boost is the Hermitian factor and the rotor the real-unitary one, so the algebra separates what a fluid separates — motion and internal rotation:
 
 | bilinear | value | reads | does not read |
 |---|---|---|---|
-| $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | $i\,\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm{b}}$ (spinor case) | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm{r}}$ |
-| $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$ | a Hermitian element along $\vec s$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm{r}}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm{b}}$ |
+| $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | $i\,\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm{b}}$ (spinor case) | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ |
+| $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$ | a Hermitian element along $\vec s$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm{b}}$ |
 | $\langle\tilde{\Xi}\rangle_{\natural}$ | $\rho_{\mathrm{num}}e^{2i\theta_{\mathrm{pha}}}$ | $\rho_{\mathrm{num}}$, $2\theta_{\mathrm{pha}}$ | the two frames |
 
 The third row is where the angle lives: it enters no current and no spin, which is the precise sense in which the field carries an angle that no bilinear of the algebra sees, and why the phase can be moved between the factors without consequence. The velocity row is the spinor row; the scalar case reads its velocity from the phase — a central field has $\tilde U_{\Psi,\mathrm{b}}=e_t$, so $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm{b}}^{-2}$ returns $i\,e_t$, the velocity of a field at rest whatever its momentum, whereas the scalar fluid's velocity is the phase gradient $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ with $\tilde P_{\Phi}=\tilde{\nabla}_{\Phi}S$, the two agreeing in form $\gamma(i\,e_t+\vec v)$ because the momentum carries in its temporal component the $\gamma$ the collapsed boost cannot supply. The factor of two in the angle is not decoration: the field carries $e^{i\theta_{\mathrm{pha}}}$ and the norm $e^{2i\theta_{\mathrm{pha}}}$, so every bilinear built from the norm runs at twice the field's rate — for a superposition of two branches the density beats at the difference of their rates and the norm's argument runs at their sum, and the density is insensitive to the sign of the angle.
@@ -69,7 +69,7 @@ In the scalar case the cone is the nodal set: on the centre $\langle\tilde{\Xi}\
 |---|---|---|
 | element | central, $\tilde{\Xi}=\Xi_t e_t$ | general, four coefficients |
 | word | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | four factors |
-| data at an event | $\rho_{\mathrm{num}}$, $S$, $\varepsilon=\pm1$ | $\rho_{\mathrm{num}}$, $S$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm{b}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm{r}}$ |
+| data at an event | $\rho_{\mathrm{num}}$, $S$, $\varepsilon=\pm1$ | $\rho_{\mathrm{num}}$, $S$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm{b}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ |
 | equations | two real equations from one complex one | four coupled brackets |
 | closure | closed: continuity and energy | not closed: the brackets are constrained and not determined |
 | vorticity | the four-velocity is a gradient | not a gradient: the frame's curl is the source |

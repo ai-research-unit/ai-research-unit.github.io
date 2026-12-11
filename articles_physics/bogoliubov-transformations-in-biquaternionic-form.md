@@ -15,7 +15,7 @@ and asks when the transformed operators again obey the canonical (anti)commutati
 
 The answer has a clean shape, and it is mostly a restriction.
 
-- **Established, and recomputed below.** For a **single fermionic mode** the biquaternion algebra contains the ladder and the transformation, and the canonical conditions can be imposed exactly. Writing $\vec b = \alpha\vec\Pi_{\mathrm{nil},x} + \beta\vec\Pi_{\mathrm{nil},y}$ with $\alpha,\beta\in\mathbb{C}$, the two canonical anticommutators are
+- **Established, and recomputed below.** For a **single fermionic mode** the biquaternion algebra contains the ladder and the transformation, and the canonical conditions can be imposed exactly. Writing $\vec b = \alpha\vec\Pi_{\mathrm{nil},+} + \beta\vec\Pi_{\mathrm{nil},-}$ with $\alpha,\beta\in\mathbb{C}$, the two canonical anticommutators are
 $$
 \big\{\vec b,\vec b^{*}\big\} = \big(|\alpha|^2+|\beta|^2\big)e_t ,
 \qquad
@@ -27,7 +27,7 @@ $$
 \qquad\text{and}\qquad
 \alpha\beta = 0 ,
 $$
-whose solutions are: a phase, $\vec b = \exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},x}$; or the particle–hole exchange, $\vec b = \exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},y}$.
+whose solutions are: a phase, $\vec b = \exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},+}$; or the particle–hole exchange, $\vec b = \exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},-}$.
 - **Established (algebra).** The single-mode Bogoliubov group of $\mathbb{B}$ is therefore the orthogonal group
 $$
 O(2) = \mathrm{U}(1)\rtimes\mathbb{Z}_2 ,
@@ -73,36 +73,36 @@ For bosons the same structure holds with the symplectic group in place of the or
 
 ## The One-Mode Transformation Inside the Algebra
 
-Now specialize to $n=1$ and to the one-mode algebra of $\mathbb{B}$. The transformed ladder is no longer an abstract Fock operator but an element of the algebra; being a combination of the two pure nilpotents, it is pure and carries the arrow, $\vec b$, with no tilde. The most general complex-linear transformation of the pair $(\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y})$ is
+Now specialize to $n=1$ and to the one-mode algebra of $\mathbb{B}$. The transformed ladder is no longer an abstract Fock operator but an element of the algebra; being a combination of the two pure nilpotents, it is pure and carries the arrow, $\vec b$, with no tilde. The most general complex-linear transformation of the pair $(\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-})$ is
 $$
-\vec b = \alpha\,\vec\Pi_{\mathrm{nil},x} + \beta\,\vec\Pi_{\mathrm{nil},y} ,
+\vec b = \alpha\,\vec\Pi_{\mathrm{nil},+} + \beta\,\vec\Pi_{\mathrm{nil},-} ,
 \qquad
 \alpha,\beta\in\mathbb{C},
 $$
 whose Hermitian conjugate is
 $$
-\vec b^{*} = \beta^*\vec\Pi_{\mathrm{nil},x} + \alpha^*\vec\Pi_{\mathrm{nil},y} .
+\vec b^{*} = \beta^*\vec\Pi_{\mathrm{nil},+} + \alpha^*\vec\Pi_{\mathrm{nil},-} .
 $$
 This is the $n=1$ instance of the general parametrization, and both $\vec b$ and $\vec b^{*}$ are elements of $\mathbb{B}$ for every $\alpha,\beta$.
 
-**The Majorana pair of the mode.** The two Hermitian combinations $m_{\mathrm{fop},1}=\vec\Pi_{\mathrm{nil},x+}\vec\Pi_{\mathrm{nil},y}=i\vec e_x$ and $m_{\mathrm{fop},2}=-i(\vec\Pi_{\mathrm{nil},x-}\vec\Pi_{\mathrm{nil},y})=i\vec e_y$ obey $\{m_{\mathrm{fop},k},m_{\mathrm{fop},l}\}=2\delta_{\imath l}e_t$ for $k,l=1,2$, so they are the one-mode instance of the Majorana operators of the previous section. Both are left multiplications by an invertible element, $L_a\tilde{Ξ}=a\tilde{Ξ}$ with $a$ of norm one, hence the basis operators $m_{\mathrm{fop},1}=iL_x$ and $m_{\mathrm{fop},2}=iL_y$; for $n\ge2$ the Majorana operators are operators of the mode algebra, which the algebra $\mathbb{B}$ does not contain.
+**The Majorana pair of the mode.** The two Hermitian combinations $m_{\mathrm{fop},1}=\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}=i\vec e_x$ and $m_{\mathrm{fop},2}=-i(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-})=i\vec e_y$ obey $\{m_{\mathrm{fop},k},m_{\mathrm{fop},l}\}=2\delta_{\imath l}e_t$ for $k,l=1,2$, so they are the one-mode instance of the Majorana operators of the previous section. Both are left multiplications by an invertible element, $L_a\tilde{Ξ}=a\tilde{Ξ}$ with $a$ of norm one, hence the basis operators $m_{\mathrm{fop},1}=iL_x$ and $m_{\mathrm{fop},2}=iL_y$; for $n\ge2$ the Majorana operators are operators of the mode algebra, which the algebra $\mathbb{B}$ does not contain.
 
 **The double cover.** A left multiplier is an element of the algebra, and the algebra covers the rotation group it generates twice: a rotation by $2\pi$ is the identity on the group and $-1$ in the algebra, so $U(2\pi)=-1$ acts on the field and $U(4\pi)=+1$ does not.
 
-**The first anticommutator.** Using $\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_t$ and $\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},x}\}=\{\vec\Pi_{\mathrm{nil},y},\vec\Pi_{\mathrm{nil},y}\}=0$,
+**The first anticommutator.** Using $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},+}\}=\{\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},-}\}=0$,
 $$
 \big\{\vec b,\vec b^{*}\big\}
-= |\alpha|^2\big\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\big\}
-+ |\beta|^2\big\{\vec\Pi_{\mathrm{nil},y},\vec\Pi_{\mathrm{nil},x}\big\}
+= |\alpha|^2\big\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\big\}
++ |\beta|^2\big\{\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+}\big\}
 = \big(|\alpha|^2+|\beta|^2\big)\,e_t .
 $$
-The two cross terms vanish because they are proportional to $\vec\Pi_{\mathrm{nil},x}^2$ and $(\vec\Pi_{\mathrm{nil},y})^2$. Nothing constrains $(\alpha,\beta)$ except normalization, so **every** normalized pair gives a transformation preserving the anticommutator between $\vec b$ and its conjugate.
+The two cross terms vanish because they are proportional to $\vec\Pi_{\mathrm{nil},+}^2$ and $(\vec\Pi_{\mathrm{nil},-})^2$. Nothing constrains $(\alpha,\beta)$ except normalization, so **every** normalized pair gives a transformation preserving the anticommutator between $\vec b$ and its conjugate.
 
 **The second anticommutator.** The remaining canonical condition is where the restriction lies:
 $$
 \boxed{\;\big\{\vec b,\vec b\big\}
-= 2\alpha\beta\,\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y} + 2\alpha\beta\,\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}
-= 2\alpha\beta\,\big\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\big\}
+= 2\alpha\beta\,\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-} + 2\alpha\beta\,\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}
+= 2\alpha\beta\,\big\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\big\}
 = 2\alpha\beta\,e_t\;}.
 $$
 The cross terms here do *not* vanish: they combine into the full anticommutator, which is the identity. So
@@ -122,9 +122,9 @@ Solving $|\alpha|^2+|\beta|^2=1$ and $\alpha\beta=0$ gives exactly two branches.
 
 **Branch 1, phases: $\beta=0$, $|\alpha|=1$.** Then
 $$
-\vec b = \exp(i\theta_{\mathrm{par}})\,\vec\Pi_{\mathrm{nil},x} ,
+\vec b = \exp(i\theta_{\mathrm{par}})\,\vec\Pi_{\mathrm{nil},+} ,
 \qquad
-\vec b^{*} = \exp(-i\theta_{\mathrm{par}})\,\vec\Pi_{\mathrm{nil},y} ,
+\vec b^{*} = \exp(-i\theta_{\mathrm{par}})\,\vec\Pi_{\mathrm{nil},-} ,
 \qquad
 \theta_{\mathrm{par}}\in[0,2\pi) .
 $$
@@ -132,21 +132,21 @@ This is an **inner** automorphism of $\mathbb{B}$, but the implementing $*$-unit
 $$
 \tilde Q_{\mathrm{par},\theta} = \exp(-i\theta_{\mathrm{par}}\tilde\Pi_{\mathrm{id},-}) = e_t + \big(\exp(-i\theta_{\mathrm{par}})-1\big)\tilde\Pi_{\mathrm{id},-},
 \qquad
-\tilde Q_{\mathrm{par},\theta}\,\vec\Pi_{\mathrm{nil},x}\,\tilde Q_{\theta_{\mathrm{par}}}^{-1} = \exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},x},
+\tilde Q_{\mathrm{par},\theta}\,\vec\Pi_{\mathrm{nil},+}\,\tilde Q_{\theta_{\mathrm{par}}}^{-1} = \exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},+},
 \qquad
-\tilde Q_{\mathrm{par},\theta}\,\vec\Pi_{\mathrm{nil},y}\,\tilde Q_{\theta_{\mathrm{par}}}^{-1} = \exp(-i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},y} ,
+\tilde Q_{\mathrm{par},\theta}\,\vec\Pi_{\mathrm{nil},-}\,\tilde Q_{\theta_{\mathrm{par}}}^{-1} = \exp(-i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},-} ,
 $$
-where the closed form uses $\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-}$. The element $\tilde Q_{\mathrm{par},\theta}$ is $*$-unitary and lies in $\mathbb{B}$, and it is non-central: it does not commute with $\vec\Pi_{\mathrm{nil},x}$ or $\vec\Pi_{\mathrm{nil},y}$. This is the $\mathrm{U}(1)$ **representative** symmetry of the single mode, written as an algebra element.
+where the closed form uses $\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-}$. The element $\tilde Q_{\mathrm{par},\theta}$ is $*$-unitary and lies in $\mathbb{B}$, and it is non-central: it does not commute with $\vec\Pi_{\mathrm{nil},+}$ or $\vec\Pi_{\mathrm{nil},-}$. This is the $\mathrm{U}(1)$ **representative** symmetry of the single mode, written as an algebra element.
 
 **Branch 2, particle–hole exchange: $\alpha=0$, $|\beta|=1$.** Then
 $$
-\vec b = \exp(i\theta_{\mathrm{par}})\,\vec\Pi_{\mathrm{nil},y} ,
+\vec b = \exp(i\theta_{\mathrm{par}})\,\vec\Pi_{\mathrm{nil},-} ,
 \qquad
-\vec b^{*} = \exp(-i\theta_{\mathrm{par}})\,\vec\Pi_{\mathrm{nil},x} .
+\vec b^{*} = \exp(-i\theta_{\mathrm{par}})\,\vec\Pi_{\mathrm{nil},+} .
 $$
 This exchanges the two ladder operators, which is the Hermitian conjugation of the pair up to a phase; it maps the vacuum idempotent to its complement,
 $$
-\vec\Pi_{\mathrm{nil},y} \leftrightarrow \vec\Pi_{\mathrm{nil},x},
+\vec\Pi_{\mathrm{nil},-} \leftrightarrow \vec\Pi_{\mathrm{nil},+},
 \qquad
 \tilde\Pi_{\mathrm{id},+} = e_t-\tilde\Pi_{\mathrm{id},-} \;\longmapsto\; \tilde\Pi_{\mathrm{id},-},
 $$
@@ -164,13 +164,13 @@ The group-theoretic statement is worth restating physically. Fermionic squeezing
 
 Both branches act geometrically on the state space, and the action is the action of the group of invertibles of $\mathbb{B}$.
 
-**Phases are the local symmetry of the mode.** A phase $\vec\Pi_{\mathrm{nil},x}\mapsto \exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},x}$ is conjugation by $\tilde Q_{\mathrm{par},\theta}=\exp(-i\theta_{\mathrm{par}}\tilde\Pi_{\mathrm{id},-})$, which commutes with the number operator and therefore fixes it and both idempotents:
+**Phases are the local symmetry of the mode.** A phase $\vec\Pi_{\mathrm{nil},+}\mapsto \exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},+}$ is conjugation by $\tilde Q_{\mathrm{par},\theta}=\exp(-i\theta_{\mathrm{par}}\tilde\Pi_{\mathrm{id},-})$, which commutes with the number operator and therefore fixes it and both idempotents at the mode's axis $\vec u_{\mathrm r}$:
 $$
 \tilde Q_{\mathrm{par},\theta}\,\tilde\Pi_{\mathrm{id},-}\,\tilde Q_{\theta_{\mathrm{par}}}^{-1} = \tilde\Pi_{\mathrm{id},-},
 \qquad
-\tilde Q_{\mathrm{par},\theta}\,\tilde\Pi_{\mathrm{id}}(\pm \vec e_z)\,\tilde Q_{\theta_{\mathrm{par}}}^{-1} = \tilde\Pi_{\mathrm{id}}(\pm \vec e_z),
+\tilde Q_{\mathrm{par},\theta}\,\tilde\Pi_{\mathrm{id}}(\pm \vec u_{\mathrm r})\,\tilde Q_{\theta_{\mathrm{par}}}^{-1} = \tilde\Pi_{\mathrm{id}}(\pm \vec u_{\mathrm r}),
 \qquad
-\tilde Q_{\mathrm{par},\theta}\,(i\vec e_z)\,\tilde Q_{\theta_{\mathrm{par}}}^{-1} = i\vec e_z .
+\tilde Q_{\mathrm{par},\theta}\,(i\vec u_{\mathrm r})\,\tilde Q_{\theta_{\mathrm{par}}}^{-1} = i\vec u_{\mathrm r} .
 $$
 The phase changes the ladder operators but leaves the occupation and both one-mode states invariant; it is the $\mathrm{U}(1)$ **representative** symmetry of the mode, and its generator is the number operator. It is inner and non-central, so it is not the trivial automorphism — it acts nontrivially on the operators and trivially on the states, which is what a symmetry is. In the bilinear pairing the effect cancels: $2\,\mathrm{Sc}(\tilde Q_{\mathrm{par},\theta}\tilde{Q}\tilde Q_{\theta_{\mathrm{par}}}^{-1})=2\,\mathrm{Sc}(\tilde{Q})$ by cyclicity, so no invariant observable sees the phase.
 
@@ -222,21 +222,21 @@ The transformations above are the canonical transformations that diagonalize qua
 
 A general quadratic fermionic Hamiltonian on one mode has the form
 $$
-\tilde H_\Psi = A\,\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x} + \tfrac12\big(\mathcal{G}_{\mathrm{gap}}^*\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},x} + \mathcal{G}_{\mathrm{gap}}\,\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},y}\big) + B\,e_t ,
+\tilde H_\Psi = A\,\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+} + \tfrac12\big(\mathcal{G}_{\mathrm{gap}}^*\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+} + \mathcal{G}_{\mathrm{gap}}\,\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}\big) + B\,e_t ,
 \qquad A\in\mathbb{R},\ \mathcal{G}_{\mathrm{gap}}\in\mathbb{C},
 $$
-with the pairing term $\mathcal{G}_{\mathrm{gap}}$ the BCS gap. The Hermitian single-mode quadratic terms are generated by $e_t$, $\tilde\Pi_{\mathrm{id},-}$, and the two pairing elements $\vec\Pi_{\mathrm{nil},x}^2=(\vec\Pi_{\mathrm{nil},y})^2=0$; the last vanish identically, so on **one** mode the gap term is zero and the Hamiltonian is automatically diagonal:
+with the pairing term $\mathcal{G}_{\mathrm{gap}}$ the BCS gap. The Hermitian single-mode quadratic terms are generated by $e_t$, $\tilde\Pi_{\mathrm{id},-}$, and the two pairing elements $\vec\Pi_{\mathrm{nil},+}^2=(\vec\Pi_{\mathrm{nil},-})^2=0$; the last vanish identically, so on **one** mode the gap term is zero and the Hamiltonian is automatically diagonal:
 $$
 \tilde H_\Psi = A\,\tilde\Pi_{\mathrm{id},-} + B\,e_t .
 $$
 Hence a single biquaternion mode is always its own eigenmode; there is no one-mode Bogoliubov rotation to perform and no gap to open. The gap requires a second mode, in agreement with the coset analysis. On two modes the pairing term is nonzero and the diagonalization is the standard BCS transformation; it is diagonalized by the two-mode Bogoliubov transformation with coefficients $(u,v)$ satisfying $|u|^2+|v|^2=1$, which is exactly the many-mode coset element. The biquaternion algebra contains the diagonal one-mode case and nothing more.
 
-This is a small but genuine structural statement. In the framework the one-mode number operator $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$ is a projector, so its eigenvalues are $0$ and $1$ and the one-mode Hamiltonian $A\tilde\Pi_{\mathrm{id},-+Be}{}_t$ has the two levels $B$ and $A+B$. There is no room for a squeezed ground state. The ground state is $\tilde\Pi_{\mathrm{id},+}$ or $\tilde\Pi_{\mathrm{id},-}$ according to the sign of $A$, and it is a minimal idempotent in either case, chosen by the sign of the one-mode energy — the finite-dimensional instance of the statement that the vacuum is selected by the dynamics.
+This is a small but genuine structural statement. In the framework the one-mode number operator $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ is a projector, so its eigenvalues are $0$ and $1$ and the one-mode Hamiltonian $A\tilde\Pi_{\mathrm{id},-}+B\,e_t$ has the two levels $B$ and $A+B$. There is no room for a squeezed ground state. The ground state is $\tilde\Pi_{\mathrm{id},+}$ or $\tilde\Pi_{\mathrm{id},-}$ according to the sign of $A$, and it is a minimal idempotent in either case, chosen by the sign of the one-mode energy — the finite-dimensional instance of the statement that the vacuum is selected by the dynamics.
 
 ## What Is Established and What Is Interpretation
 
 **Established (algebra).**
-- The one-mode canonical conditions are $|\alpha|^2+|\beta|^2=1$ and $\alpha\beta=0$, computed directly from $\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_t$ and $\vec\Pi_{\mathrm{nil},x}^2=0$; equivalently $\{\vec b,\vec b^{*}\}=(|\alpha|^2+|\beta|^2)e_t$ and $\{\vec b,\vec b\}=2\alpha\beta e_t$.
+- The one-mode canonical conditions are $|\alpha|^2+|\beta|^2=1$ and $\alpha\beta=0$, computed directly from $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ and $\vec\Pi_{\mathrm{nil},+}^2=0$; equivalently $\{\vec b,\vec b^{*}\}=(|\alpha|^2+|\beta|^2)e_t$ and $\{\vec b,\vec b\}=2\alpha\beta e_t$.
 - The one-mode Bogoliubov group is $O(2)=\mathrm{U}(1)\rtimes\mathbb{Z}_2$: the inner phases and the particle–hole exchange. There is no continuous one-mode squeezing; the coset $O(2)/\mathrm{U}(1)$ is the two-point set $\{$identity, particle–hole$\}$.
 - The one-mode quadratic Hamiltonian is automatically diagonal, $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-+Be}{}_t$, because the pairing elements vanish.
 
@@ -263,19 +263,19 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 
-For a single fermionic mode the biquaternion algebra contains the Bogoliubov transformation and decides it completely. Writing $\vec b=\alpha\vec\Pi_{\mathrm{nil},x+}\beta\vec\Pi_{\mathrm{nil},y}$,
+For a single fermionic mode the biquaternion algebra contains the Bogoliubov transformation and decides it completely. Writing $\vec b=\alpha\vec\Pi_{\mathrm{nil},+}+\beta\vec\Pi_{\mathrm{nil},-}$,
 $$
 \boxed{\;\big\{\vec b,\vec b^{*}\big\}=\big(|\alpha|^2+|\beta|^2\big)e_t,
 \qquad
 \big\{\vec b,\vec b\big\}=2\alpha\beta\,e_t\;},
 $$
-so the canonical conditions are $|\alpha|^2+|\beta|^2=1$ and $\alpha\beta=0$. The solutions are the phases $\vec b=\exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},x}$, an inner automorphism generated by the number operator, and the particle–hole exchange $\vec b=\exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},y}$, which swaps the vacuum idempotent with the number idempotent. The one-mode Bogoliubov group is $O(2)=\mathrm{U}(1)\rtimes\mathbb{Z}_2$, with the Fock-preserving subgroup the $\mathrm{U}(1)$ of phases and the discrete coset $O(2)/\mathrm{U}(1)$; there is **no continuous squeezing**, and the one-mode quadratic Hamiltonian is automatically diagonal, $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-+Be}{}_t$, because the one-mode pairing elements vanish.
+so the canonical conditions are $|\alpha|^2+|\beta|^2=1$ and $\alpha\beta=0$. The solutions are the phases $\vec b=\exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},+}$, an inner automorphism generated by the number operator, and the particle–hole exchange $\vec b=\exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},-}$, which swaps the vacuum idempotent with the number idempotent. The one-mode Bogoliubov group is $O(2)=\mathrm{U}(1)\rtimes\mathbb{Z}_2$, with the Fock-preserving subgroup the $\mathrm{U}(1)$ of phases and the discrete coset $O(2)/\mathrm{U}(1)$; there is **no continuous squeezing**, and the one-mode quadratic Hamiltonian is automatically diagonal, $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-+Be}{}_t$, because the one-mode pairing elements vanish.
 
 Fermionic squeezing requires at least two modes. For $n$ modes the Bogoliubov group is $O(2n)$ (fermions) or $Sp(2n,\mathbb{R})$ (bosons), the Fock-preserving subgroup is $\mathrm{U}(n)$, and the squeezing coset has dimension $n(n-1)$ or $n(n+1)$. The thermal transformations of the Unruh and Hawking calculations have $v\ne0$ and lie in that coset; they are many-mode objects, not inner automorphisms of $\mathbb{B}$, and, in the field limit, the two vacua they relate need not be unitarily equivalent. The biquaternion algebra holds one mode; the squeezing lives in the module.
 
@@ -285,11 +285,12 @@ Fermionic squeezing requires at least two modes. For $n$ modes the Bogoliubov gr
 |---|---|
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra, $\cong M_2(\mathbb{C})$ |
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$ | Quaternion basis, $\vec e_{\imath}^2=-e_t$ |
-| $\vec\Pi_{\mathrm{nil},x}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},y}=\tfrac12(i\vec e_x+\vec e_y)$ | Single-mode ladder |
+| $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x+\vec e_y)$ | Single-mode ladder |
 | $a_{\mathrm{fop}}$, $b_{\mathrm{fop}}$ | Abstract ladder and its Bogoliubov transform, $b_{\mathrm{fop}}=u\,a_{\mathrm{fop}}+v\,a_{\mathrm{fop}}^{\dagger}$ |
-| $\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tfrac12(e_t-i\vec e_z)$ | Number operator |
-| $\tilde\Pi_{\mathrm{id}}(\pm \vec e_z)=\tfrac12(e_t\pm i\vec e_z)$ | Vacuum and occupied idempotents |
-| $\vec b=\alpha\vec\Pi_{\mathrm{nil},x+}\beta\vec\Pi_{\mathrm{nil},y}$ | One-mode Bogoliubov transformation |
+| $\vec u_{\mathrm r}$, $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | Declared mode axis and its ordered completion |
+| $\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tfrac12(e_t-i\vec u_{\mathrm r})$ | Number operator |
+| $\tilde\Pi_{\mathrm{id}}(\pm \vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | Vacuum and occupied idempotents at the mode's axis |
+| $\vec b=\alpha\vec\Pi_{\mathrm{nil},+}+\beta\vec\Pi_{\mathrm{nil},-}$ | One-mode Bogoliubov transformation |
 | $\lvert\alpha\rvert^2+\lvert\beta\rvert^2=1$, $\alpha\beta=0$ | One-mode canonical conditions |
 | $\{\vec b,\vec b^{*}\}=(\lvert\alpha\rvert^2+\lvert\beta\rvert^2)e_t$ | First anticommutator (always normalized) |
 | $\{\vec b,\vec b\}=2\alpha\beta e_t$ | Second anticommutator (forces $\alpha\beta=0$) |

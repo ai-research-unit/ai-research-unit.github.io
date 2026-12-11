@@ -37,12 +37,14 @@ $$
 
 the condition is $a_x^2+a_y^2+a_z^2=-1$, one complex equation in three unknowns: a family of real dimension four. The root gives the idempotent pair, and the pair gives a frame.
 
-The standard root is $\vec\Xi=i\vec e_z$, with
+The standard root is $\vec\Xi=i\vec e_z$ — the root at the preferred spatial direction $\vec u_{\mathrm r}$, and here the *worked example* of it: the algebra singles out none of the six coordinate roots or of the four-real-dimensional family above, and this article's subject is exactly which statements are the algebra's and which the frame's. The root at an arbitrary axis is $\vec\Xi=i\vec u_{\mathrm r}$, with
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec e_z\bigr),\qquad
-\vec\Pi_{\mathrm{nil},\pm}=\tfrac12\bigl(i\vec e_x\pm\vec e_y\bigr),
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},\pm}=\tfrac12\bigl(i\vec u_{\mathrm r1}\pm\vec u_{\mathrm r2}\bigr),
 $$
+
+and the display below is printed at $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$.
 
 and the order $\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$.
 
@@ -230,7 +232,7 @@ $$
 J=i\vec e_x,\qquad J^{2}=e_t,\qquad \mathsf M_2(J)=\sigma_1,\qquad R_J(\tilde Q)=\tilde QJ ,
 $$
 
-and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm I$. The coupling element has to be invertible, because the mass is a bijection between the columns: one coefficient in each direction. A nilpotent cannot serve. For $\vec\Pi_{\mathrm{nil},x}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, and the map has rank two and no inverse. That is a one-way copy flip, not a mass.
+and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm I$. The coupling element has to be invertible, because the mass is a bijection between the columns: one coefficient in each direction. A nilpotent cannot serve. For $\vec\Pi_{\mathrm{nil},+}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, and the map has rank two and no inverse. That is a one-way copy flip, not a mass.
 
 The boundary. The statement is structural: it says which kind of action can couple the two columns, and it says that the coupling element must be off the cone. It does not give the coupling a value, and it does not produce a mass spectrum. The magnitude of the mass is an input, and the algebra is scale-free.
 

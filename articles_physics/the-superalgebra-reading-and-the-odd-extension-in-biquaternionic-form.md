@@ -216,13 +216,13 @@ Two constructions in the series adjoin the missing odd sector, and in the Hermit
 
 **The Grassmann envelope.** The odd generators can be made to carry anticommuting coefficients by tensoring with a Grassmann algebra, the construction of *Grassmann Coherent States in Biquaternionic Form*; *BRST Symmetry in Biquaternionic Form* uses the same envelope for the ghosts and records as an **open question** whether a biquaternionic envelope can be found that is natural rather than imported. In the Hermitian interpretation the question acquires a second clause: the envelope must carry an involution compatible with the star of the algebra, since a Berezin integral and a Hilbert structure must be defined on the same object. The Grassmann algebra does carry one, the coefficient conjugation extended to the odd coefficients, and that is the envelope the physics uses; what is open is its naturality, not its existence.
 
-**One fermionic mode, natively.** The one piece of fermionic structure that the algebra does host is a single fermionic mode: the creation and annihilation operators of one mode are elements of the algebra, the parity is the element $(-1)^F=i\vec e_z$ of the informational sector, and the algebra's own graded structure therefore carries the finite one-mode case without any extension. The element is Hermitian, $(i\vec e_z)^{*}=(-i)(-\vec e_z)=i\vec e_z$, and it squares to the identity,
+**One fermionic mode, natively.** The one piece of fermionic structure that the algebra does host is a single fermionic mode: the creation and annihilation operators of one mode are elements of the algebra, the parity is the element $(-1)^F=i\vec u_{\mathrm r}$ of the informational sector — at the mode's own axis, the preferred spatial direction that the state supplies and the algebra does not, with the worked example $\vec u_{\mathrm r}=\vec e_z$ — and the algebra's own graded structure therefore carries the finite one-mode case without any extension. The element is Hermitian, $(i\vec u_{\mathrm r})^{*}=(-i)(-\vec u_{\mathrm r})=i\vec u_{\mathrm r}$, and it squares to the identity,
 
 $$
-(-1)^F(-1)^F=i^2\,\vec e_z^2=(-1)(-e_t)=e_t ,
+(-1)^F(-1)^F=i^2\,\vec u_{\mathrm r}^2=(-1)(-e_t)=e_t ,
 $$
 
-by $i^2=-1$ and $\vec e_z^2=-e_t$, so it is a parity operator of a $*$-unitary theory, $(-1)^F\in\mathbb{B}_{\Psi}$. The parity of a field, the product of the element over the modes, $\prod_{\text{modes}}(i\vec e_z)$, is not an element of the algebra.
+by $i^2=-1$ and $\vec u_{\mathrm r}^2=-e_t$, so it is a parity operator of a $*$-unitary theory, $(-1)^F\in\mathbb{B}_{\Psi}$. The parity of a field, the product of the element over the modes, $\prod_{\text{modes}}(i\vec u_{\mathrm r,\text{mode}})$, is not an element of the algebra.
 
 **Remark (the count of what is adjoined).** One odd generator, and its products with the even elements, exhaust the odd slot: the extension is not a second algebra but one more generator, and the rule odd times odd is even that it brings with it.
 
@@ -307,7 +307,7 @@ The matrix frame is the frame of the actions written as letters: the five basis 
 | $\mathcal{Q}=su$, $\mathcal{Q}^{*}=-u s^{*}$, $\mathcal{Q}\mathcal{Q}^{*}=-q(u)ss^{*}$ | The supercharge in the module $A^1=\mathbb{B}u$ |
 | $\{\mathcal{Q},\mathcal{Q}^{*}\}=-q(u)(ss^{*}+s^{*}s)$ | Its pairing when $s^{*}s$ has no part of $u$-parity $-1$, in particular for an even $s$ of definite $u$-parity |
 | $\langle su,tu\rangle_{*}=-q(u)\langle s,t\rangle_{*}$, $\langle s,tu\rangle_{*}=0$ | The Hermitian form on the odd slot |
-| $(-1)^F=i\vec e_z\in\mathbb{B}_{\Psi}$, $((-1)^F)^2=e_t$ | The one fermionic mode the algebra hosts natively |
+| $(-1)^F=i\vec u_{\mathrm r}\in\mathbb{B}_{\Psi}$, $((-1)^F)^2=e_t$ | The one fermionic mode the algebra hosts natively, at the declared axis |
 | $\Gamma=-iR_{\mathrm{axf},\vec e_z}$ | The chirality basis operator of the module; equal to the fifth frame basis operator in the frame |
 | $\chi=i\tilde{Ζ}_{\mathrm{ad}}$, $\chi^2=e_t$ | The central grading; central, outside $\mathbb{B}_{\mathbb{R}}$, represented on the module by the fifth frame basis operator |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | The one-sided Dirac equation, the chiral pair |

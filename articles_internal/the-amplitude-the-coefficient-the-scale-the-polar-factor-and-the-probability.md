@@ -132,7 +132,7 @@ $$
 
 That is the Born rule of the informational sector read on the scattering channel. The amplitude $\tilde{\mathcal S}_{\Psi}$ does not square to a number by itself: it is an element, and the number comes from two insertions and a scalar part.
 
-**The check.** For a rotation of the two-state space by the real angle $\theta_{\mathrm{rat}}$, the formula gives $\sin^{2}\frac{\theta_{\mathrm{rat}}}{2}=\tfrac12(1-\cos\theta_{\mathrm{rat}})$, which at $\theta_{\mathrm{rat}}=0.77$ is $0.141044665$; a mixed initial state $\tfrac12(e_t+0.4\,i\vec u_{\mathrm p})$ gives $0.643582134$, matching $\tfrac12(1+0.4\cos\theta_{\mathrm{rat}})$. The element formula and the geometry of the Bloch ball agree to machine precision.
+**The check.** For a rotation of the two-state space by the real angle $\theta_{\mathrm{rat}}$, the formula gives $\sin^{2}\frac{\theta_{\mathrm{rat}}}{2}=\tfrac12(1-\cos\theta_{\mathrm{rat}})$, which at $\theta_{\mathrm{rat}}=0.77$ is $0.141044665$; a mixed initial state $\tfrac12(e_t+0.4\,i\vec u_{\mathrm r})$ gives $0.643582134$, matching $\tfrac12(1+0.4\cos\theta_{\mathrm{rat}})$. The element formula and the geometry of the Bloch ball agree to machine precision.
 
 **The path-integral case.** The kernel of the path integral is the same object in a different context: it is the amplitude for a system to go from one state to another, an element of the algebra in general, and its physical content is the probability it gives when contracted with informational states. The Born rule is the normalised Hermitian form on that sector, and the kernel is not a probability.
 

@@ -226,7 +226,7 @@ Recomputed on $100$ random real four-momenta, the largest deviation is of order 
 
 Conditional on the one-mode identification of the Fock article, the reduction has a finite-dimensional shadow, and the shadow is exact.
 
-**The one-mode statement.** For a single fermionic mode the field is replaced by the pair of ladders of *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, which in the frame are $\ell_x=\tfrac12(i\vec e_x-\vec e_y)$ and $\ell_y=\tfrac12(i\vec e_x+\vec e_y)$, and the correlator by the trace over the mode. Direct computation gives
+**The one-mode statement.** For a single fermionic mode the field is replaced by the pair of ladders of *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, which at the mode's own axis — the preferred spatial direction $\vec u_{\mathrm r}$, supplied by the state and not by the algebra, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ — are $\ell_x=\tfrac12(i\vec u_{\mathrm{r}1}-\vec u_{\mathrm{r}2})$ and $\ell_y=\tfrac12(i\vec u_{\mathrm{r}1}+\vec u_{\mathrm{r}2})$, and the correlator by the trace over the mode. Direct computation gives
 $$
 \ell_x\ell_y+\ell_y\ell_x=e_t ,
 \qquad
@@ -234,7 +234,7 @@ $$
 \qquad
 \mathrm{Sc}\,\ell_x\ell_y=\mathrm{Sc}\,\ell_y\ell_x=\tfrac12 ,
 $$
-so the two orderings are the vacuum of the mode and its occupation-number element, each of scalar part one half, which the Fock article writes as $\tfrac12(e_t-i\vec e_z)$ for the second. The time-ordered two-point function is $\theta(r'_t)\ell_x\ell_y-\theta(-r'_t)\ell_y\ell_x$, whose vacuum value is $\theta(r'_t)$: the normalized state functional returns one on the vacuum ordering and zero on the other. Its Fourier transform is
+so the two orderings are the vacuum of the mode and its occupation-number element, each of scalar part one half, which the Fock article writes as $\tfrac12(e_t-i\vec u_{\mathrm r})$ for the second, the worked example $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$ printing it as $\tfrac12(e_t-i\vec e_z)$. The time-ordered two-point function is $\theta(r'_t)\ell_x\ell_y-\theta(-r'_t)\ell_y\ell_x$, whose vacuum value is $\theta(r'_t)$: the normalized state functional returns one on the vacuum ordering and zero on the other. Its Fourier transform is
 $$
 D(\omega)=\frac{i\,\ell_x\ell_y}{\omega+i\epsilon}+\frac{i\,\ell_y\ell_x}{\omega-i\epsilon} ,
 $$

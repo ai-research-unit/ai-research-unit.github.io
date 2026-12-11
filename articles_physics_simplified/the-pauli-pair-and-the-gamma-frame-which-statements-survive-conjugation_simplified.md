@@ -11,11 +11,11 @@ What is not claimed: no computation done in the Pauli or gamma display is wrong 
 
 ### 1. The root, the Peirce frame and the tensor display
 
-A root of the unit fixes a frame. For $\vec Z=\sum_{\imath\in\{x,y,z\}}a_{\imath}\vec e_{\imath}$ with $\vec Z^{2}=-(a_x^{2}+a_y^{2}+a_z^{2})e_t=e_t$, the condition is $a_x^{2}+a_y^{2}+a_z^{2}=-1$ — one complex equation in three unknowns, a family of real dimension four. The standard root is $\vec\Xi=i\vec e_z$, giving
+A root of the unit fixes a frame. For $\vec Z=\sum_{\imath\in\{x,y,z\}}a_{\imath}\vec e_{\imath}$ with $\vec Z^{2}=-(a_x^{2}+a_y^{2}+a_z^{2})e_t=e_t$, the condition is $a_x^{2}+a_y^{2}+a_z^{2}=-1$ — one complex equation in three unknowns, a family of real dimension four. The standard root is $\vec\Xi=i\vec u_{\mathrm r}$ — the root at the preferred spatial direction, the state's own axis, which the algebra does not single out; here the worked example of it is $\vec e_z$ — giving
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec e_z\bigr),\qquad
-\vec\Pi_{\mathrm{nil},\pm}=\tfrac12\bigl(i\vec e_x\pm\vec e_y\bigr),
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},\pm}=\tfrac12\bigl(i\vec u_{\mathrm r1}\pm\vec u_{\mathrm r2}\bigr),
 $$
 
 in the order $\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ (idempotents and nilpotents, the $\pm$ a sign pair). In that frame the sixteen matrices are monomial, unitary, of determinant one, with entries in $\mathbb{Z}[i]$, and the display is a tensor product:
@@ -71,7 +71,7 @@ $$
 J=i\vec e_x,\qquad J^{2}=e_t,\qquad \mathsf{M}_2(J)=\sigma_1,\qquad R_J(\tilde Q)=\tilde QJ ,
 $$
 
-and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm{I}$. The coupling element must be invertible, because the mass is a bijection between the copies — one coefficient in each direction; a nilpotent cannot serve: for $\vec\Pi_{\mathrm{nil},x}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, so the map has rank two and no inverse — a one-way copy flip, not a mass. Boundary: the statement is structural, says which kind of action can couple and that the element must lie off the cone; it gives the coupling no value and produces no mass spectrum.
+and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm{I}$. The coupling element must be invertible, because the mass is a bijection between the copies — one coefficient in each direction; a nilpotent cannot serve: for $\vec\Pi_{\mathrm{nil},+}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, so the map has rank two and no inverse — a one-way copy flip, not a mass. Boundary: the statement is structural, says which kind of action can couple and that the element must lie off the cone; it gives the coupling no value and produces no mass spectrum.
 
 ### 5. The defect is the unmarked direction
 
@@ -127,7 +127,7 @@ Two further readings of the same picture: a boost stores half its rapidity in th
 
 ## Five-Sentence Summary
 
-1. A root of the unit fixes a Peirce frame — the standard root $i\vec e_z$ with a four-real-parameter family of alternatives, only six coordinate roots keeping the sparsity — and gives the tensor display $L=\mathrm{I}_2\otimes\mathsf{M}_2$, $R=\mathsf{M}_2^{\mathsf{T}}\otimes\mathrm{I}_2$.
+1. A root of the unit fixes a Peirce frame — the standard root $i\vec u_{\mathrm r}$, the root at the preferred spatial direction, of which $i\vec e_z$ is the worked example, with a four-real-parameter family of alternatives, only six coordinate roots keeping the sparsity — and gives the tensor display $L=\mathrm{I}_2\otimes\mathsf{M}_2$, $R=\mathsf{M}_2^{\mathsf{T}}\otimes\mathrm{I}_2$.
 2. The $4\times4$ image is the $2\times2$ image written twice: additive quantities double, multiplicative ones square, the spectrum repeats, and the minimal polynomial alone stays at degree two.
 3. The Pauli correspondence maps $e_t$ to $\mathrm{I}_2$, $\vec e_{\imath}$ to $-i\sigma_{\imath}$ and $i\vec e_{\imath}$ to $\sigma_{\imath}$, giving a one-sided qubit picture in which transposition and conjugation coincide through $\varepsilon=i\sigma_2$.
 4. Left multiplication carries and preserves the column index, so the mass is a right multiplication by an invertible element such as $J=i\vec e_x$, never by a nilpotent.
