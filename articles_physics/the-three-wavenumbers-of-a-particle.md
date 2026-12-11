@@ -71,7 +71,7 @@ Conservation is a sum, and that settles it. Energies and momenta add, so the coe
 $$
 \tilde\Upsilon_{\Phi}=\sum_{\imath\tilde\Upsilon_{\Phi,i},
 \qquad
-\nu_t^{\prime}=\sum_{\imath \nu_{t,i}^{\prime},
+\nu_t^{\prime}=\sum_i \nu_{t,i}^{\prime},
 \qquad
 \vec\nu_{\Phi}=\sum_{\imath\vec\nu_{\Phi,i},
 $$

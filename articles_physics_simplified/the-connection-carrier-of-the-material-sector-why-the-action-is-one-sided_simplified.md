@@ -54,7 +54,7 @@ Supplied: a carrier for spin-half matter, irreducible and uniquely determined; a
 
 ## Five-Sentence Summary
 
-1. The carrier must be closed under left multiplication, so it is a minimal left ideal of $\mathbb{B}\cong M_2(\mathbb{C})$, of complex dimension two — the spinor module — and a right multiplication would not preserve it, so the action is one-sided by necessity.
+1. The carrier's closure must be closed under left multiplication, so that closure is a minimal left ideal of $\mathbb{B}\cong M_2(\mathbb{C})$, of complex dimension two — the spinor module — and a right multiplication would not preserve it, so the action is one-sided by necessity.
 2. The left family is multiplicative in its parameter, $L_a\circ L_b=L_{ab}$, which is what makes the covariant derivative $D_{\imath}\tilde\Xi=\partial_{\imath}\tilde\Xi+i\kappa\mathcal{A}_{\imath}\tilde\Xi$ a genuine covariant derivative.
 3. Yet a single $L_a$ is not an algebra endomorphism, since $L_a(xy)=a\,xy$ differs from $L_a(x)L_a(y)=a\,x\,a\,y$ unless $a$ is central, so the connection acts as a module action and not as an automorphism.
 4. Restricted to the spin group the left action is the irreducible spin representation, whose commutant is a division algebra.

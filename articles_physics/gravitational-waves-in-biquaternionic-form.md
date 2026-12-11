@@ -123,7 +123,7 @@ with the last quotient exactly the transverse-traceless amplitudes.
 
 Two independent checks confirm the final number.
 
-*Transverse-traceless tensor count.* A symmetric spatial amplitude $A_{ij}$ ($i,j = 1,2,3$) has six independent components; transversality $\sum_{\imath \nu_{i}A_{ij} = 0$ imposes three conditions; tracelessness $\sum_{\imath A_{ii} = 0$ imposes one. Six minus three minus one is two.
+*Transverse-traceless tensor count.* A symmetric spatial amplitude $A_{ij}$ ($i,j = 1,2,3$) has six independent components; transversality $\sum_i \nu_{i}A_{ij} = 0$ imposes three conditions; tracelessness $\sum_i A_{ii} = 0$ imposes one. Six minus three minus one is two.
 
 *Little-group count.* A massless field of spin $s$ in four dimensions carries two helicities, $\pm s$. For the graviton $s = 2$, so the helicities are $\pm 2$, again two. This is the representation-theoretic reason the number is independent of the details of the fixing the representative, and it is the count the algebra does not reproduce; that is the subject of the section *The Wave Operator, the Redundancy, and the Counting in the Framework*.
 
@@ -267,7 +267,7 @@ $$
 \tilde{A}_{\Phi} = \sum_{\imath,j=1}^{3} A_{ij}\,\varepsilon_i\bar{\varepsilon}_j .
 $$
 
-For a traceless $A_{ij}$ this vanishes identically, $\tilde{A}_{\Phi} = \big(\sum_{\imath A_{ii}\big)e_t = 0$, by the same computation that makes the packaging of $h_{\imath\jmath}$ collapse to its trace in the parent article. The two polarizations are therefore **exactly the components that the algebra's natural packaging annihilates**. The same holds for a plus amplitude and a cross amplitude separately: each is scalar-free, each packages to zero. The framework carries the wave in the frame perturbation $\delta\tilde{E}_{\Phi,\imath}$, an $\mathbb{B}_{\Phi}$-valued one-form; every attempt to compress it into a single biquaternion retains only the trace, and in transverse-traceless fixing condition the trace is zero. This is sharper than the parent's statement that the graviton is not a material biquaternion: the polarization content is invisible not only to $\mathbb{B}_{\Phi}$ but to the natural packaging into *any* single algebra element.
+For a traceless $A_{ij}$ this vanishes identically, $\tilde{A}_{\Phi} = \big(\sum_i A_{ii}\big)e_t = 0$, by the same computation that makes the packaging of $h_{\imath\jmath}$ collapse to its trace in the parent article. The two polarizations are therefore **exactly the components that the algebra's natural packaging annihilates**. The same holds for a plus amplitude and a cross amplitude separately: each is scalar-free, each packages to zero. The framework carries the wave in the frame perturbation $\delta\tilde{E}_{\Phi,\imath}$, an $\mathbb{B}_{\Phi}$-valued one-form; every attempt to compress it into a single biquaternion retains only the trace, and in transverse-traceless fixing condition the trace is zero. This is sharper than the parent's statement that the graviton is not a material biquaternion: the polarization content is invisible not only to $\mathbb{B}_{\Phi}$ but to the natural packaging into *any* single algebra element.
 
 **The field strength, and a trap.** The invariant field strength is the linearized Riemann tensor, packaged index by index as a bivector-valued two-form
 

@@ -46,6 +46,8 @@ No argument array is printed anywhere below, at any point, and this is deliberat
 
 Nothing below is a statement of physics, and no physical vocabulary is used. This article opens the subsection *Spin Geometry* of *Geometry*, in *Biquaternions*.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article builds its objects at an arbitrary axis and needs no declared direction; the reader who wants the chain reads it there.
+
 ## Preliminaries
 
 **The algebra.** The biquaternion algebra $\mathbb{B}$ is the real algebra with basis

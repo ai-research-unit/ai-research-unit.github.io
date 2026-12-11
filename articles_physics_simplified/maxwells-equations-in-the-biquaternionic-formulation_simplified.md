@@ -69,3 +69,19 @@ Maxwell's four equations are the single biquaternionic equation $\tilde\nabla_\P
 - The fluid form of the equations, the energy–momentum biquaternion and energy conservation, the Cauchy problem, the Lorentz transformation of the potential, the complexified-spacetime section, the open questions, the notation table and the further reading.
 
 Kept: the claim; the symbol list; the field-strength construction with all three steps and both parts; the current, the single equation, the $Z$ identity, the medium remark and the scalar/vector split; the conservation-as-integrability argument with its component display; the Green's function equation, the explicit two-term retarded kernel, the convolution over the past cone, the scalar-part formula and the Cauchy-kernel contrast; the gauge transformation, the invariance argument, $S$ and its transformation, the Lorenz condition and the potential wave equation; and the Cauchy–Riemann reading with Lanczos and Fueter, the $-1/2\pi^2$ versus $1/4\pi^2$ remark, the time-split and fixed-frequency forms with $2\pi\nu_\Phi$, the right-multiplication freedom at unit norm, and the spin-content conclusion.
+
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ give the operator array in which the statements are read; the mass is the off-diagonal entry coupling the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ are the Peirce basis: squares zero, mixed products the two projectors, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ their sum. They give the ideals, the $2+2$, the spinor plane and the creation/annihilation pair. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

@@ -203,19 +203,19 @@ so that $(m_1+m_2) \le M_{12} \le M - m_3$, with the cyclic permutations for the
 
 **Solution (d).** Summing the squared pair masses and using part (a),
 $$
-\sum_{\imath<j} M_{ij}^2 = 2\sum_{\imath m_i^2 - 2\sum_{\imath<j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle .
+\sum_{\imath<j} M_{ij}^2 = 2\sum_i m_i^2 - 2\sum_{\imath<j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle .
 $$
 The bilinearity of the pairing gives
 $$
 \sum_{\imath<j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle
-= \tfrac12\left(\left\langle \sum_{\imath \tilde{P}_{\Phi,i}, \sum_j \tilde{P}_{\Phi,j}\right\rangle - \sum_{\imath \langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,i}\rangle\right)
-= \tfrac12\left(\langle\tilde{P}_{\Phi,A}\rangle_{\natural} - \sum_{\imath \langle\tilde{P}_{\Phi,i}\rangle_{\natural}\right)
-= \tfrac12\left(-M^2 + \sum_{\imath m_i^2\right),
+= \tfrac12\left(\left\langle \sum_i \tilde{P}_{\Phi,i}, \sum_j \tilde{P}_{\Phi,j}\right\rangle - \sum_i \langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,i}\rangle\right)
+= \tfrac12\left(\langle\tilde{P}_{\Phi,A}\rangle_{\natural} - \sum_i \langle\tilde{P}_{\Phi,i}\rangle_{\natural}\right)
+= \tfrac12\left(-M^2 + \sum_i m_i^2\right),
 $$
-where $\sum_{\imath \tilde{P}_{\Phi,i} = \tilde{P}_{\Phi,A}$ and the pairing is evaluated by polarization at the total four-momentum. Substituting,
+where $\sum_i \tilde{P}_{\Phi,i} = \tilde{P}_{\Phi,A}$ and the pairing is evaluated by polarization at the total four-momentum. Substituting,
 $$
-\sum_{\imath<j} M_{ij}^2 = 2\sum_{\imath m_i^2 + M^2 - \sum_{\imath m_i^2
-= M^2 + \sum_{\imath m_i^2,
+\sum_{\imath<j} M_{ij}^2 = 2\sum_i m_i^2 + M^2 - \sum_i m_i^2
+= M^2 + \sum_i m_i^2,
 $$
 that is,
 $$

@@ -8,6 +8,8 @@ The involution does two things to the decomposition. It singles out the idempote
 
 **Setting.** Throughout, $A$ is an associative $R$-algebra with a unit $1$, $\varsigma$ is an involution of $R$, and $*$ is a $\varsigma$-semilinear involution of $A$; the derived operation $\star$, $x \star y = xy^{*}$, makes $A$ a sesqualgebra in the sense of *Sesqualgebras*, and it is the sesquilinear product of this article. The algebra product is written by juxtaposition and the derived product with $\star$, so that $x \star y = xy^{*}$ holds throughout and $e^{2} = e$ refers to the algebra product. The Peirce decomposition itself, with its table, is *Unital Algebras*, §*Idempotents and the Peirce Decomposition*; the involution and the derived product are those of *Hermitian and Anti-Hermitian Elements* and *Invertibles and the Unitary Elements*; and the $*$-subalgebras are those of *Subalgebras and the Involution*.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+
 ## Idempotents and Hermitian Idempotents
 
 ### The Definition
@@ -158,13 +160,13 @@ $$
 
 If $\tilde Q=\tilde Q^{*}$ then $\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and the lemma gives $\tilde Q=0$; if $\tilde Q=-\tilde Q^{*}$ then $-\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and again $\tilde Q=0$. Both contradict $\tilde Q\neq0$. $\square$
 
-**Nothing in the proof depends on the axis.** It uses $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ only: the first holds for every complete orthogonal pair, the second is the Hermiticity of the idempotents. So the conclusion holds at every Hermitian root, not only at the purely imaginary ones, and it is the reason the star-stable normalization $\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},+-}^{*}$ of a Peirce basis cannot be read as a Hermiticity condition on either element.
+**Nothing in the proof depends on the axis.** It uses $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ only: the first holds for every complete orthogonal pair, the second is the Hermiticity of the idempotents. So the conclusion holds at every Hermitian root, not only at the purely imaginary ones, and it is the reason the star-stable normalization $\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},+}^{*}$ of a Peirce basis cannot be read as a Hermiticity condition on either element.
 
 **What the star does instead: it exchanges the two corners.**
 
 $$
 {}^{*}:\ \mathbb{B}_{+-}\longrightarrow\mathbb{B}_{-+},\qquad
-\vec\Pi_{\mathrm{nil},+-}\longmapsto\vec\Pi_{\mathrm{nil},-+},\qquad\text{and back.}
+\vec\Pi_{\mathrm{nil},+}\longmapsto\vec\Pi_{\mathrm{nil},-},\qquad\text{and back.}
 $$
 
 The pair is stable under the star, each element of the pair is not, and the two statements are not in tension: it is the pair, not the element, that the conjugation fixes as a set. The reason is structural — a decomposition of a real algebra into two complementary subspaces exchanged by an antilinear involution cannot hold a nonzero fixed element of one of them, since an element of $\mathbb{B}_{+-}$ fixed by the star would lie in $\mathbb{B}_{-+}$ as well.
@@ -188,16 +190,16 @@ So **the real and imaginary parts of a nilpotent are orthogonal real vectors of 
 **Why equal lengths forbid both.** With $(\vec u_2,\vec u_3)=0$ and $(\vec u_2,\vec u_2)=(\vec u_3,\vec u_3)\neq0$, and with real pure elements anti-Hermitian,
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\vec u_2+i\vec u_3),\qquad
-\vec\Pi_{\mathrm{nil},+-}^{*}=\tfrac12(-\vec u_2+i\vec u_3),
+\vec\Pi_{\mathrm{nil},+}=\tfrac12(\vec u_2+i\vec u_3),\qquad
+\vec\Pi_{\mathrm{nil},+}^{*}=\tfrac12(-\vec u_2+i\vec u_3),
 $$
 
 so
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-}^{*}\iff \vec u_2=0\iff\vec\Pi_{\mathrm{nil},+-}=0,
+\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},-}^{*}\iff \vec u_2=0\iff\vec\Pi_{\mathrm{nil},+}=0,
 \qquad
-\vec\Pi_{\mathrm{nil},+-}=-\vec\Pi_{\mathrm{nil},+-}^{*}\iff \vec u_3=0\iff\vec\Pi_{\mathrm{nil},+-}=0 .
+\vec\Pi_{\mathrm{nil},+}=-\vec\Pi_{\mathrm{nil},-}^{*}\iff \vec u_3=0\iff\vec\Pi_{\mathrm{nil},+}=0 .
 $$
 
 Hermiticity would require the real part to vanish, anti-Hermiticity the imaginary part, and nilpotence says the two parts have equal length: each condition kills the element. **A nilpotent is a mixed-sector element of equal weight in $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$**, and that equal weight is exactly why its square vanishes — the two sectors cancel.

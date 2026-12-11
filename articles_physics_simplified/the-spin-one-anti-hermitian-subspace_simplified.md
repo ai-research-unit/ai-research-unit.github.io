@@ -127,3 +127,19 @@ Spin one is the three-dimensional vector part on which the group acts twice, so 
 - The weight-basis expressions beyond $\varepsilon_\pm$, the interpretations subsection, the residual bookkeeping of the companion articles, the Summary of Notation and Further Reading.
 
 Kept: the adjoint action and its domain; the generator and the commutator identity with its residual; the eigenvector basis, the weights, $2s+1=3$, the full turn and the kernel; the two-sided/one-sided comparison with the ratio two and the inverse requirement; the $U^{*}U$ factor with its residual and the automorphism caveat; the rotation residual, both boost displays with their residuals, the transverse lines and the failure's size $r\sinh\xi_{\mathrm{pot}}$ and $r\cosh\xi_{\mathrm{pot}}$; the closure with $\mathbb{R}(ie_t)$ and the reason it is not $e_t$; the norm computation with its residual, the imaginary-triple value, the $(3,1)$ signs, $B^{2}$, the degenerate line, $\Sigma_{11}$ and the relation to the other two carriers; the two namings with the Lorenz condition and the chain $4\to3\to2$; the sector-versus-triple distinction and the four regions; the sign convention with both halves' signs and spectra, the light-cone consequence and the limit that the convention is underived.
+
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** The direction is the article's own: it is named above, supplied by nothing in the algebra, and this section reads that same direction and introduces no second axis. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ give the operator array in which the statements are read; the mass is the off-diagonal entry coupling the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ are the Peirce basis: squares zero, mixed products the two projectors, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ their sum. They give the ideals, the $2+2$, the spinor plane and the creation/annihilation pair. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

@@ -16,6 +16,8 @@ The family is infinite, and this is the point of the article. There is a plane f
 
 Nothing below is a statement of physics. The elements are written $X,Y$; the units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_k^{2}=-e_t$; $*$ is the Hermitian conjugation and ${}^{\natural}$ the natural conjugation; $G=\mathrm{U}(2)$ is the group of unitary elements; and $\vec u_{\mathrm r}$ is a unit real axis, with $\vec u_2,\vec u_3$ an oriented orthonormal pair completing it.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+
 ## The Plane
 
 **The idempotent.** For a unit real axis,
@@ -161,12 +163,12 @@ each of real dimension $2$. The Peirce indices are exactly the two signs, and th
 
 **The two closures read in the frame.** The plane is fixed by two conditions, the left ideal by one, the algebra by none: the first closure drops $\ker(L_Z-1)$, and the second drops the sign of $R_Z$ as well. In Peirce language the passage is from a corner to an ideal to the algebra; in frame language it is from two commuting involutions to one to none.
 
-**The base change.** In the orders $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},-})$ and $(e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2})$ the passage is
+**The base change.** In the orders $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ and $(e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2})$ the passage is
 
 $$
 \begin{pmatrix}e_t\\ i\vec u_{\mathrm r}\\ i\vec u_{\mathrm r1}\\ i\vec u_{\mathrm r2}\end{pmatrix}
 =\begin{pmatrix}1&0&0&1\\ 1&0&0&-1\\ 0&i&-i&0\\ 0&1&1&0\end{pmatrix}
-\begin{pmatrix}\tilde\Pi_{\mathrm{id},+}\\ \vec\Pi_{\mathrm{nil},+-}\\ \vec\Pi_{\mathrm{nil},-+}\\ \tilde\Pi_{\mathrm{id},-}\end{pmatrix},
+\begin{pmatrix}\tilde\Pi_{\mathrm{id},+}\\ \vec\Pi_{\mathrm{nil},+}\\ \vec\Pi_{\mathrm{nil},-}\\ \tilde\Pi_{\mathrm{id},-}\end{pmatrix},
 \qquad \det=-4i,
 $$
 
@@ -174,8 +176,8 @@ with the inverse
 
 $$
 \tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
-\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
-\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr).
+\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr).
 $$
 
 The two nilpotents are the combinations $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$, that is the same formula written with the Hermitian units, since $i\,(i\vec u_{\mathrm r1})=-\vec u_{\mathrm r1}$.
@@ -186,8 +188,8 @@ The two nilpotents are the combinations $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u
 |---|---|---|
 | $i\vec u_{\mathrm r}$ | $\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$ | — |
 | $e_t$ | $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$ | — |
-| $i\vec u_{\mathrm r1}$ | $i(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+})$ | — |
-| $i\vec u_{\mathrm r2}$ | $\vec\Pi_{\mathrm{nil},+-}+\vec\Pi_{\mathrm{nil},-+}$ | — |
+| $i\vec u_{\mathrm r1}$ | $i(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-})$ | — |
+| $i\vec u_{\mathrm r2}$ | $\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}$ | — |
 | $\Sigma=\{X:L_ZX=R_ZX=X\}$ | $\mathbb{C}\tilde\Pi_{\mathrm{id},+}=\mathbb{B}_{++}$ | 2 |
 | $S_+=\{R_Z=1\}$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | 4 |
 | $S_-=\{R_Z=-1\}$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | 4 |

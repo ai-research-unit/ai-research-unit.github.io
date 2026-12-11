@@ -84,7 +84,7 @@ Every nilpotent is a zero divisor, and the star and the quaternion conjugation p
 An idempotent generates a left ideal.
 
 $$
-S_{\pm}(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad S_{+}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-+}\bigr\},\qquad S_{-}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},-},\ \vec\Pi_{\mathrm{nil},+-}\bigr\} .
+S_{\pm}(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad S_{+}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-}\bigr\},\qquad S_{-}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},-},\ \vec\Pi_{\mathrm{nil},+}\bigr\} .
 $$
 
 Each is four real dimensions, two complex, and minimal. It has no left subideal other than $0$ and itself, and every one of its nonzero elements generates it.
@@ -134,7 +134,7 @@ The decomposition gives the lines and nothing else. It gives no element of a mix
 One point in each mixed line completes the cut to a basis.
 
 $$
-\mathcal{B}(\vec u)=\bigl(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-+},\ \vec\Pi_{\mathrm{nil},+-},\ \tilde\Pi_{\mathrm{id},-}\bigr),\qquad \vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(i\vec a+\vec b\bigr),\qquad \vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(i\vec a-\vec b\bigr) ,
+\mathcal{B}(\vec u)=\bigl(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-},\ \vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-}\bigr),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(i\vec a+\vec b\bigr),\qquad \vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec a-\vec b\bigr) ,
 $$
 
 with $\vec a,\vec b$ unit real vectors completing $\vec u$ to a right-handed orthonormal triple.
@@ -142,7 +142,7 @@ with $\vec a,\vec b$ unit real vectors completing $\vec u$ to a right-handed ort
 The four relations.
 
 $$
-\vec\Pi_{\mathrm{nil},-+}^{2}=\vec\Pi_{\mathrm{nil},+-}^{2}=0,\qquad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},-},\qquad \vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+} .
+\vec\Pi_{\mathrm{nil},-}^{2}=\vec\Pi_{\mathrm{nil},+}^{2}=0,\qquad \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+} .
 $$
 
 The whole basis has vanishing norm. All four elements are rank-one in the matrix model, the norm is the determinant, so the idempotent basis lies entirely on the isotropic cone.
@@ -150,7 +150,7 @@ The whole basis has vanishing norm. All four elements are rank-one in the matrix
 The bases of one family form a torsor under a one-parameter complex representative.
 
 $$
-\vec\Pi_{\mathrm{nil}}'{}_{+-}=t^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-+}=t\,\vec\Pi_{\mathrm{nil},-+},\qquad t\in\mathbb{C}^{\times} ,
+\vec\Pi_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-}=t\,\vec\Pi_{\mathrm{nil},-},\qquad t\in\mathbb{C}^{\times} ,
 $$
 
 two real parameters, and no basis of the family is distinguished.
@@ -160,7 +160,7 @@ two real parameters, and no basis of the family is distinguished.
 Every element has a unique corner expansion. At the axis $\vec e_z$,
 
 $$
-\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-+}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+-}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
+\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
 $$
 
 The diagonal corners see the scalar part and the axial component; the mixed corners see the two transverse components.
@@ -321,10 +321,10 @@ The boundary. $\varsigma_{\mathrm{prc}}$ is complex-linear and it is a legitimat
 Read: completing the cut to a basis needs one point in each mixed line, and the choice is free up to a complex parameter.
 
 $$
-\vec\Pi_{\mathrm{nil}}'{}_{+-}=t^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-+}=t\,\vec\Pi_{\mathrm{nil},-+},\qquad t\in\mathbb{C}^{\times} .
+\vec\Pi_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-}=t\,\vec\Pi_{\mathrm{nil},-},\qquad t\in\mathbb{C}^{\times} .
 $$
 
-Two real parameters, of which one is a phase and one is a scale. The modulus of $t$ rescales the two nilpotent directions reciprocally; the argument rotates them. The product normalisation $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+}$ fixes the product of the two scalings and leaves their ratio free.
+Two real parameters, of which one is a phase and one is a scale. The modulus of $t$ rescales the two nilpotent directions reciprocally; the argument rotates them. The product normalisation $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ fixes the product of the two scalings and leaves their ratio free.
 
 The physical reading is the ray freedom. A state vector is defined up to a complex multiple, and here the multiple has a home: it is the freedom of the basis used to present the cut. The phase is unobservable because the basis is a choice, and the scale is unobservable because the normalisation is a convention.
 
@@ -351,7 +351,7 @@ The boundary. The mode reading gives the nilpotent no dynamics. It says that a s
 Read: all four elements of a idempotent basis have vanishing norm.
 
 $$
-N(\tilde\Pi_{\mathrm{id},+})=N(\tilde\Pi_{\mathrm{id},-})=N(\vec\Pi_{\mathrm{nil},-+})=N(\vec\Pi_{\mathrm{nil},+-})=0 .
+N(\tilde\Pi_{\mathrm{id},+})=N(\tilde\Pi_{\mathrm{id},-})=N(\vec\Pi_{\mathrm{nil},-})=N(\vec\Pi_{\mathrm{nil},+})=0 .
 $$
 
 The reason is that each is rank one in the matrix image, and the norm is the determinant. So the basis of a measurement is a basis of the null cone: four lightlike vectors that together span the algebra.
@@ -415,7 +415,7 @@ Two readings are labelled and not proved. The identification of the Hermitian id
 | $\tilde Z$ | a root of $+1$, $\tilde Z^{2}=e_t$ |
 | $\tilde\Pi_{\mathrm{id},\pm}(\tilde Z)=\tfrac12(e_t\pm\tilde Z)$ | the idempotent pair of a root |
 | $\vec u,\vec a,\vec b$ | real unit vectors, with $\vec u$ the axis and $\vec a,\vec b$ completing it |
-| $\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec a+\vec b)$, $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec a-\vec b)$ | the companion nilpotents |
+| $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec a+\vec b)$, $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec a-\vec b)$ | the companion nilpotents |
 | $S_{\pm}(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ | the minimal left ideals at the axis |
 | $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ | the four corners |
 | $\mathcal{B}(\vec u)$ | the idempotent basis at the axis |

@@ -266,7 +266,7 @@ If the sum of the coefficients of the quadratic divergences vanishes, the quadra
 The condition is one equation on the measured couplings:
 
 $$
-\sum_{\imath c_i=0 ,
+\sum_i c_i=0 ,
 $$
 
 and from the table above the sum is $2.489$, which is not zero. The condition would be satisfied if the top's contribution were opposite and equal to the rest, which requires

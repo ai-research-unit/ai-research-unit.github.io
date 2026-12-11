@@ -44,7 +44,7 @@ which increases as the cutoff is lowered, so that a shell step is $\delta\ell = 
 If $\Gamma_{\imath}$ is expanded in a basis of local operators with couplings $g_i(k)$,
 
 $$
-\Gamma_{\imath}[\xi] = \int d^4r \sum_{\imath g_i(k)\, \mathcal{O}_i[\xi],
+\Gamma_{\imath}[\xi] = \int d^4r \sum_i g_i(k)\, \mathcal{O}_i[\xi],
 $$
 
 then the flow equation is equivalent to a set of ordinary differential equations,

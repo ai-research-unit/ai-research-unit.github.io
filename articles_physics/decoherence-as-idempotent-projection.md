@@ -327,6 +327,22 @@ Two remarks keep this in the framework's register. First, the two channels are t
 - **Empirical content.** As with the rest of the operational framework, the dephasing channel in biquaternion notation is standard open-systems theory transcribed; it predicts nothing that the standard theory does not.
 - **Extension.** The treatment is single-qubit. Many-qubit decoherence, entanglement between decohered qubits, and the field-theoretic setting are not developed here, and the tensor-product structure of the framework — the analogue of the reduction over one factor that Stinespring dilation requires — is inherited rather than derived.
 
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the axis of the environment's preferred basis, and the projection read is the pointer value.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+
 ## Summary
 
 A pure state of the informational sector is an idempotent element of $\mathbb{B}_{\Psi}$: $\tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}}$. Its mixedness is measured by the deviation $\tilde{Ϛ}_{\Psi}^2 - \tilde{Ϛ}_{\Psi} = \tfrac14(|\vec s_{\Psi}|^2-1)e_t$, whose vanishing is exactly purity. Decoherence, in the form of the dephasing channel of the companion article, deforms an idempotent into a non-idempotent positive normalised element (scalar part one half): it preserves the populations and scales the coherences by $1-p$, sending the Bloch vector $\vec s_{\Psi} \mapsto (1-p)\vec s_{\Psi} + p(\vec u\cdot\vec s_{\Psi})\vec u$ and carrying a pure state from the Bloch sphere into the ball along a straight line toward the pointer axis.

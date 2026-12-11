@@ -5,6 +5,8 @@
 
 **Claim.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions over the reals) already contains the formal structures of both special relativity and quantum physics: its anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (the material sector) carries the four-vectors and the Lorentz group, its Hermitian subspace $\mathbb{B}_{\Psi}$ (the informational sector) carries states, observables and probabilities, and multiplication by the central scalar imaginary $i$ (with $i^{2}=-1$) exchanges the two.
 
+**The chain is quoted and not derived.** Every idempotent and nilpotent quoted below from the literature is placed by the reader through the passage stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this review adds no reading of its own.
+
 ## The Load-Bearing Ideas
 
 ### 1. One algebra, two sectors

@@ -93,3 +93,19 @@ The spin-zero carrier is the real identity line whose closure is the centre, whe
 Kept: the carrier and closure with all three descriptions; the irreducibility argument; the Peirce-corner distinction; the multiplicity reading; the fixed-point proposition with the $4.6\times10^{-16}$ check and the converse with the $3.25$ bound; the character theorem with both hypotheses and what it buys; the trivial action with the generator, $2s+1=1$, the full turn and the left-multiplication asymmetry with the six dimensions; the norm and the second predicate with the zero locus, the inverse, the $(1,1)$ inertia, the $\pm2i$ lines, the degree-one relation, degenerate-not-defective, the $\Sigma_{10}$/$\Sigma_{00}$ placement and the reading; the double cover with the verification to $0$ and the Hilbert-form distinction; the polar form with the $9\times10^{-16}$ check, the halved angle, the added degree of freedom, the continuous phase with the $1.9$–$6.4$ defect range and the charge reading; the sector intersections, the non-invariance of the declaration, the conjugation reflection and the current; the four prohibitions with the $\mathbb{C}^{2}$ module, the hundred-draw fixed-space check and the $3.2\times10^{-16}$ singlet; the $U(2)$ decomposition, centrality-as-globality, the no-varying-phase argument and the ceiling with $M_n(\mathbb{B})$.
 
 *The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*
+
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the centre's own fixed line, and the projection read is the spin-zero condition.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

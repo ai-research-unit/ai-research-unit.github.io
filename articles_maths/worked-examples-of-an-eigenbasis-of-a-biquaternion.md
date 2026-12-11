@@ -340,7 +340,7 @@ $$
 with coordinates $(Q_{2,12},Q_{2,22})$, the second column, and
 
 $$
-\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-+}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-}.
+\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-}.
 $$
 
 The same diagonal matrix $\operatorname{diag}(\lambda_+,\lambda_-)$ acts on the coordinates of both spinor spaces.

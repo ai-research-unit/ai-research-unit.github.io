@@ -34,7 +34,7 @@ One expression, one set of fields, and every operator those fields admit.
 $$
 \mathcal L_{\mathrm{SMEFT}}
 =\underbrace{\mathcal L^{(4)}}_{\text{the census, }49\text{ rows}}
-+\underbrace{\frac{C_5}{\Lambda}\mathcal O^{(5)}+\frac{1}{\Lambda^2}\sum_{\imath C_i^{(6)}\mathcal O_i^{(6)}+\cdots}_{\text{the tower}}
++\underbrace{\frac{C_5}{\Lambda}\mathcal O^{(5)}+\frac{1}{\Lambda^2}\sum_i C_i^{(6)}\mathcal O_i^{(6)}+\cdots}_{\text{the tower}}
 $$
 
 The three ingredients are fixed and only the third is new. The field content is the broken phase's: twelve gauge fields, one real scalar, twelve species in twenty-four chiral slots, as [*The Complete Lagrangian Density of the Standard Model*](the-complete-lagrangian-density-of-the-standard-model.html) enumerates them. The symmetry is what survives the vacuum, $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, together with the Lorentz group. The new ingredient is that no restriction is placed on the mass dimension of the operators built from those fields — every Lorentz scalar, invariant under the residual group, of any dimension, with a coefficient of its own.

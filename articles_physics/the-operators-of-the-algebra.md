@@ -31,6 +31,8 @@ The letters. The argument is $\tilde X$. The parameters are $\tilde Q$ and $\til
 
 Boundaries. The algebra and its centre are *Introduction to the Algebra of Biquaternions*; the ambient operator space is *The Endomorphisms of the Biquaternion Algebra*; the four forms and the four norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the idempotents and the corner decomposition are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, *The Peirce Decomposition* and *Special Element and Peirce Conventions*; the sectors $\Sigma_{\varepsilon\varsigma_{\mathrm{sct}}}$ are *The Spectral Strata*; the matrix models are the three representation articles. No topology, no derivative and no dynamics appear.
 
+**The display is cited, not built.** The one display here that names the idempotents and the nilpotents is read through the passage stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); the list of operators is not a derivation of that family.
+
 ## The Source Table
 
 | Mathematical Content | Source Mathematical Article |
@@ -522,9 +524,9 @@ The object. The operator space splits into the left family, the right family, th
 
 The warrant. No such function exists. At the unit the two families coincide, so a sign that separates them would take opposite values at the same operator, and a multiplicative function takes the value one at the identity. The rigorous statement is that the operator algebra is the full matrix algebra, which is simple, so its only multiplicative function is the trivial one.
 
-The reading. The word *chirality* is used in this corpus for the side of an action and never for a grading of the operator algebra. That is not a verbal convenience. If chirality were a grading, the two values would be independent and a state could carry both; because it is a side, a state reaches its value through the side its projector multiplies on, and the two values are two ideals and not two signs. Physics can use the side, because an ideal is a space and a space can hold a state. Physics cannot use a sign on operators, because no such sign exists.
+The reading. The word *chirality* is used in this corpus for the side of an action and never for a grading of the operator algebra. That is not a verbal convenience. If chirality were a grading, the two values would be independent and a state could carry both; because it is a side, a state reaches its value through the side its projector multiplies on, and the two values sit on two spaces and are not two signs. Physics can use the side, because an ideal is a space and a space can hold a state. Physics cannot use a sign on operators, because no such sign exists.
 
-### I.13.e — The Two Values Are the Two Ideals
+### I.13.e — The Two Values and the Two Ideals
 
 The object. For the two idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$ on a real unit axis, the images of the one-sided operators are the two minimal left ideals
 
@@ -536,7 +538,7 @@ $$
 
 The warrant. The image of a left multiplication is the left ideal of the element, and the ideal of a minimal idempotent is minimal. Each has complex dimension two and the two are complementary, since $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$ and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$.
 
-The reading. A value is a space that a projector selects, and the selection is the one-sided operator of that projector; the words are *spinor chirality* for the value and *operator chirality* for the side of the operator that cuts it. A state of a given value is an element of that ideal. The axis is a parameter of the family and not a datum of the algebra, so the two values of this construction are exchanged by a rotation and carry no invariant label. What physics calls left and right must therefore be supplied by an interaction and not by the algebra, which is the standard position and is a theorem here.
+The reading. A value is read off a space that a projector selects, and the selection is the one-sided operator of that projector; the words are *spinor chirality* for the value and *operator chirality* for the side of the operator that cuts it. A state of a given value is an element of that ideal. The axis is a parameter of the family and not a datum of the algebra, so the two values of this construction are exchanged by a rotation and carry no invariant label. What physics calls left and right must therefore be supplied by an interaction and not by the algebra, which is the standard position and is a theorem here.
 
 ### I.13.f — The Four Adjoints Are Four Reality Conditions
 

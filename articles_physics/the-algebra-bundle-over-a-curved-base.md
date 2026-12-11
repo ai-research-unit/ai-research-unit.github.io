@@ -104,6 +104,22 @@ two trivial real lines — the scalar line $\mathbb{C}e_{t}$ read as two real di
 - **The connection.** §*The Connection Is a Derivation* shows that every scalar-free connection is a connection of this bundle, which is a permission and not a selection.
 - **The split.** $\mathbb{B}=S_{+}\oplus S_{-}$ is not a decomposition of $\mathcal{B}$ into subbundles until an idempotent field is chosen, because the transported idempotent depends on the point. *Two Obstructions* is about that and about the one-sided field.
 
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the local frame, and the projection read is the transition.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+
 ## Summary
 
 The bundle the gravity series records as missing is the bundle associated to the orthonormal frame bundle by the action of the algebra's automorphism group on the algebra. Its fibres are copies of $\mathbb{B}$, they are algebras because the gluing is by inner automorphisms, and as a vector bundle it is the scalar line plus the bivectors, $\mathcal{B}\cong(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$ — not $TM\oplus TM$, which the dimension count invites and the Lorentz action forbids. Its structure group is $\mathrm{SO}^{+}(1,3)$ and not its double cover, since $\Lambda$ and $-\Lambda$ induce the same automorphism, so the construction needs no spin structure and no condition on $w_{2}$: **the algebra bundle exists over every oriented, time-oriented Lorentzian four-manifold**, including bases such as $T^{2}\times S^{2}$, where the bundle is non-trivial and no global frame exists.

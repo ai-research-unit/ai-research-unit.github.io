@@ -61,7 +61,7 @@ A nontrivial idempotent $p$ satisfies $p(1-p) = 0$, so $R = Rp \oplus R(1-p)$ is
 | $R \times S$ | $(1,0)$, $(0,1)$ | the two components | *Examples of Rings and Fields* |
 | a group algebra $k[G]$ | the idempotents of the group | $k[G] = \bigoplus p_i k[G] p_i \oplus \text{off-diagonal}$ | *Group Algebras* |
 
-The Peirce decomposition relative to a complete orthogonal family of idempotents $p_1 + \cdots + p_n = 1$ writes a module as $M = \bigoplus_i p_i M$ and an algebra as the direct sum of the corner algebras $p_i A p_j$. The biquaternion case is the corpus's worked example: with $\tilde\Pi_{\mathrm{id},1} = E_{11}$ and $\tilde\Pi_{\mathrm{id},2} = E_{22}$ the four corners are one-dimensional over $\mathbb{C}$, and the off-diagonal ones are spanned by the nilpotents $\vec\Pi_{\mathrm{nil},1}$ and $\vec\Pi_{\mathrm{nil},2}$, as recorded in *Peirce Decompositions of the Biquaternion Algebra*.
+The Peirce decomposition relative to a complete orthogonal family of idempotents $p_1 + \cdots + p_n = 1$ writes a module as $M = \bigoplus_i p_i M$ and an algebra as the direct sum of the corner algebras $p_i A p_j$. The biquaternion case is the corpus's worked example: with $\tilde\Pi_{\mathrm{id},1} = E_{11}$ and $\tilde\Pi_{\mathrm{id},2} = E_{22}$ the four corners are one-dimensional over $\mathbb{C}$, and the off-diagonal ones are spanned by the nilpotents $\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$, as recorded in *Peirce Decompositions of the Biquaternion Algebra*.
 
 ## The von Neumann Regular Rings
 

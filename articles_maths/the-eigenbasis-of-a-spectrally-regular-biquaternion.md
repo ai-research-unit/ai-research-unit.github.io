@@ -558,7 +558,7 @@ The four basis vectors satisfy the multiplication table, and $\tilde Q=i\sqrt2\,
 The table gives the coordinates of the fixed units. Every biquaternion is a complex linear combination of these units, so its coordinates are the same combination of the rows. For instance
 
 $$
-\vec e_x=\frac{i}{\sqrt2}\tilde\Pi_{\mathrm{id},+-}\frac{1}{\sqrt2}\vec\Pi_{\mathrm{nil},-+}\frac{1}{\sqrt2}\vec\Pi_{\mathrm{nil},+-}\frac{i}{\sqrt2}\tilde\Pi_{\mathrm{id},-}.
+\vec e_x=\frac{i}{\sqrt2}\tilde\Pi_{\mathrm{id},+-}\frac{1}{\sqrt2}\vec\Pi_{\mathrm{nil},-}\frac{1}{\sqrt2}\vec\Pi_{\mathrm{nil},+}\frac{i}{\sqrt2}\tilde\Pi_{\mathrm{id},-}.
 $$
 
 ### Change of Basis
@@ -747,7 +747,7 @@ $$
 with coordinates $(Q_{2,12},Q_{2,22})$, the second column. In the basis $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ of $S_-$,
 
 $$
-\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-+}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-},
+\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-},
 \qquad
 L_{\tilde Q}|_{S_-}=\operatorname{diag}(\lambda_+,\lambda_-).
 $$

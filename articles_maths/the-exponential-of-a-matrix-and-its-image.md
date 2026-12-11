@@ -168,10 +168,10 @@ $$
 e^{t\tilde\Pi_{\mathrm{id},\pm}}=\mathrm{I}+(e^{t}-1)\tilde\Pi_{\mathrm{id},\pm},
 $$
 
-so the idempotents exponentiate to the stretch along their corner, and since $\vec\Pi_{\mathrm{nil},+-}^{2}=0$,
+so the idempotents exponentiate to the stretch along their corner, and since $\vec\Pi_{\mathrm{nil},+}^{2}=0$,
 
 $$
-e^{t\vec\Pi_{\mathrm{nil},+-}}=\mathrm{I}+t\vec\Pi_{\mathrm{nil},+-},
+e^{t\vec\Pi_{\mathrm{nil},+}}=\mathrm{I}+t\vec\Pi_{\mathrm{nil},+},
 $$
 
 the shear along the corner. Both identities were verified numerically, and they are the two elementary cases from which the exponential of the whole biquaternion algebra is built by the polar decomposition.
@@ -191,7 +191,7 @@ The exponential converges absolutely for every matrix, maps into $\mathrm{GL}_n$
 | $2\pi i\mathbb{Z}$ | the lattice of periods |
 | $d\exp_A(H)=e^{A}\sum_m\frac{(-1)^{m}}{(m+1)!}\operatorname{ad}_A^{m}(H)$ | the derivative |
 | $\lambda_i-\lambda_j\notin2\pi i\mathbb{Z}$ | the regularity condition |
-| $e^{t\tilde\Pi_{\mathrm{id},\pm}}$, $e^{t\vec\Pi_{\mathrm{nil},+-}}$ | the stretch and the shear at $n=2$ |
+| $e^{t\tilde\Pi_{\mathrm{id},\pm}}$, $e^{t\vec\Pi_{\mathrm{nil},+}}$ | the stretch and the shear at $n=2$ |
 
 ## Further Reading
 

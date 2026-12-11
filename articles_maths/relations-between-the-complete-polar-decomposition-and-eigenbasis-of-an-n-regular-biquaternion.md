@@ -12,6 +12,8 @@ The algebra is that of *The Complete Polar Decomposition of an N-Regular Biquate
 
 **The plan.** The two decompositions and their common domain are set out in §*The Two Decompositions*. §*The Dictionary* gives the translation in both directions, with the wall's table as its last subsection. §*The Regimes* lists the six spectral regimes with their polar status, and §*The Jordan Reading* replaces the eigenbasis by a Jordan chain on the wall. The exponential and the logarithm are treated in §*The Exponential and the Logarithm*, the two boundaries in §*The Boundary*, and the matrix form in §*The Matrix Picture*. §*A Worked Example at the Wall* computes one defective element in both readings. The summary collects the main results, the dictionary across the three algebras, and what the example shows.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+
 ## The Two Decompositions
 
 ### The Eigenvalue Decomposition
@@ -98,7 +100,6 @@ The table records the regimes of *The Spectrum of a Biquaternion*, §*The Two Ca
 | Zero | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q=0$, $Q_t=0$ | the eigenvalue $0$ | one-term, $\tilde Q=0$ | no: not an invertible element |
 
 The inclusion of domains is therefore not a chain: the zero divisors and the zero element are spectral but not polar, the Jordan elements are polar but not spectral, and only the distinct and nonzero scalar cases belong to both.
-
 
 ## The Dictionary
 
@@ -600,7 +601,6 @@ For $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$ and $Q_t=0$, the element is a nonzero n
 
 In the distinct case, the fibre of the exponential is a copy of $\mathbb{Z}^2$, one integer for each eigenprojection. In the Jordan case, the two eigenvalues coincide, the eigenprojection is undefined, and the fibre is discrete: the logarithm is the scalar logarithm of $Q_t$ plus the nilpotent term $\vec Q/Q_t$, with the single ambiguity $2\pi i\mathbb{Z}$. The polar word does not remove this ambiguity: the polar parameters are a section of the word map, not of the exponential. §*The Exponential and the Logarithm* states the distinction.
 
-
 ## The Jordan Reading
 
 On the wall the two eigenvalues coalesce and the eigenprojections diverge. What replaces the eigenbasis is a Jordan chain, and what replaces the eigenprojections is a flag that the unit factor preserves and the two polar factors do not. The three subsections state the replacement, prove it, and read the polar word against it.
@@ -720,7 +720,6 @@ $$
 $$
 
 not a section of the exponential. It cuts the fibre of the word map to one point, up to the degeneracies of the axes, while the fibre of the exponential remains the lattice or the discrete family above. This is the exact sense in which the polar decomposition is canonical while a logarithm is multivalued.
-
 
 ## The Boundary
 
@@ -873,7 +872,6 @@ and the axes are perpendicular, $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$. T
 
 The example is the simplest case in which the two decompositions have different domains: the polar word exists, the two-term spectral decomposition does not, and the eigenvalues are repeated.
 
-
 ## A Worked Example at the Wall
 
 Take
@@ -959,7 +957,6 @@ $$
 $$
 
 which is the unipotent block. The example shows the two readings side by side: the Jordan basis gives the element a triangular form, and the polar word gives it a positive and a $*$-unitary factor, neither of which is triangular in that basis.
-
 
 ## Summary
 

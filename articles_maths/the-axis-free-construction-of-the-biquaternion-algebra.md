@@ -18,6 +18,8 @@
 
 **Boundaries.** The algebra as a structure, with its scalar extension, its centre, its structure map and the absence of division, is *Introduction to the Algebra of Biquaternions*, above this article in this category. The stack of three layers is *The Cayley–Dickson Construction of the Biquaternion Algebra*, beside this one. The element, its three coordinate systems and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the annihilators and the unit criterion are *Zero Divisors and Invertibles in the Biquaternion Algebra*; the forms and their algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the square of an element and its roots are *The Square of an Element in the Biquaternion Algebra*. The real case of this construction is *The Axis-Free Construction of the Quaternion Algebra*, in the Quaternions category.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+
 ## The Data
 
 ### The Four Units

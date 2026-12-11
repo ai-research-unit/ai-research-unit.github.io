@@ -33,6 +33,22 @@ The state space is $\mathbb C^{2}$, a real four-dimensional space; $\mathbb B\co
 
 The biquaternionic Dirac equation is the value-mixing pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^\natural\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$, with $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ a biquaternion-valued field and mass $m$; at $m=0$ it reduces to $\tilde\nabla_\Phi\tilde\Xi=0$. It contains the mass-shell condition $\tilde P_\Phi\tilde P_\Phi^\natural=-m^{2}$ for plane waves, the two-component spin structure of the polarization biquaternion, and the linear mass term coupling the chiralities. Not claimed: it contains no quantisation to a Fock-space field, no full four-component Dirac spinor (the formulation gives a pair of Weyl spinors, with antiparticles requiring the direct sum with the complex conjugate), no many-body structure, and no interactions beyond electromagnetism.
 
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** The direction is the article's own: it is named above, supplied by nothing in the algebra, and this section reads that same direction and introduces no second axis. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ give the coordinates in which the article's objects are printed.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.
+
 ## Five-Sentence Summary
 
 1. $\mathbb B\cong M_2(\mathbb C)$ by an explicit map, and its Hermitian subspace is the real four-dimensional observable space of a two-state system.

@@ -254,7 +254,7 @@ The check. Recomputing the matrix with $\theta_{\mathrm{mjr},21}=180^\cir$ and $
 Where they are visible. In any amplitude that is not of the form $UU^{\dagger}$, and the canonical one is neutrinoless double beta decay, whose rate is proportional to
 
 $$
-\lvert m_{\beta\beta}\rvert=\left\lvert\sum_{\imath U_{ei}^2\,m_i\right\rvert ,
+\lvert m_{\beta\beta}\rvert=\left\lvert\sum_i U_{ei}^2\,m_i\right\rvert ,
 $$
 
 with the squares. The squares do not cancel the column phases; they add them, so the rate depends on $\theta_{\mathrm{mjr},21}$ and $\theta_{\mathrm{mjr},31}$ through interference between the three terms.

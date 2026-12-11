@@ -12,6 +12,8 @@
 
 **The plan.** §*The Pair of a Root* collects the data a root carries and the one exceptional family. §*The Degenerate Pair at $\pm e_t$* states the failure. §*The Criterion of the Two Elements* proves the criterion. §*The Basis at a Purely Imaginary Root* and §*The Basis at a Non-Hermitian Root* apply it. §*The Transport* conjugates one into the other. §*The Frame at a Root* counts the freedom. §*The Matrix Reading of the Peirce Pair* reads the two forms as two diagonalisations of one complex reflection. The worked examples are *Worked Examples of the Peirce Basis at a Root of One in the Biquaternion Algebra*.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+
 ## The Pair of a Root
 
 **Proposition (the pair of a root is a complete orthogonal family).** Let $\tilde{Ζ}$ satisfy $\tilde{Ζ}^{2}=e_t$ and put $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$. Then $\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm}$,
@@ -69,31 +71,31 @@ Then
 
 $$
 \tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ}),\qquad
-\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\tilde A+\tilde B),\qquad
-\vec\Pi_{\mathrm{nil},-+}=\tfrac12(\tilde A-\tilde B)
+\vec\Pi_{\mathrm{nil},+}=\tfrac12(\tilde A+\tilde B),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12(\tilde A-\tilde B)
 $$
 
 is a Peirce basis of the pair.
 
-**Proof.** *Nilpotence.* $(\tilde A\pm\tilde B)^{2}=\tilde A^{2}+\tilde B^{2}\pm(\tilde A\tilde B+\tilde B\tilde A)=e_t-e_t=0$, so the two mixed elements are nilpotents. *The two products.* $(\tilde A+\tilde B)(\tilde A-\tilde B)=\tilde A^{2}-\tilde B^{2}-(\tilde A\tilde B-\tilde B\tilde A)=2e_t+2\tilde{Ζ}$, hence $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+}$; the same expansion with the signs exchanged gives $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},-}$. *The corner actions.* The two relations read $\tilde A\tilde B=-\tilde B\tilde A=-\tilde{Ζ}$, hence $\tilde{Ζ}=-\tilde A\tilde B$, and then $\tilde{Ζ}\tilde A=-\tilde A\tilde B\tilde A=\tilde B$ and $\tilde{Ζ}\tilde B=-\tilde A\tilde B^{2}=\tilde A$, using $\tilde A\tilde B\tilde A=-\tilde B\tilde A^{2}=-\tilde B$. Therefore
+**Proof.** *Nilpotence.* $(\tilde A\pm\tilde B)^{2}=\tilde A^{2}+\tilde B^{2}\pm(\tilde A\tilde B+\tilde B\tilde A)=e_t-e_t=0$, so the two mixed elements are nilpotents. *The two products.* $(\tilde A+\tilde B)(\tilde A-\tilde B)=\tilde A^{2}-\tilde B^{2}-(\tilde A\tilde B-\tilde B\tilde A)=2e_t+2\tilde{Ζ}$, hence $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$; the same expansion with the signs exchanged gives $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. *The corner actions.* The two relations read $\tilde A\tilde B=-\tilde B\tilde A=-\tilde{Ζ}$, hence $\tilde{Ζ}=-\tilde A\tilde B$, and then $\tilde{Ζ}\tilde A=-\tilde A\tilde B\tilde A=\tilde B$ and $\tilde{Ζ}\tilde B=-\tilde A\tilde B^{2}=\tilde A$, using $\tilde A\tilde B\tilde A=-\tilde B\tilde A^{2}=-\tilde B$. Therefore
 
 $$
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+-}=\tfrac14\bigl(\tilde A+\tilde B+\tilde{Ζ}\tilde A+\tilde{Ζ}\tilde B\bigr)=\tfrac14(\tilde A+\tilde B+\tilde B+\tilde A)=\tfrac12(\tilde A+\tilde B),
+\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+}=\tfrac14\bigl(\tilde A+\tilde B+\tilde{Ζ}\tilde A+\tilde{Ζ}\tilde B\bigr)=\tfrac14(\tilde A+\tilde B+\tilde B+\tilde A)=\tfrac12(\tilde A+\tilde B),
 $$
 
 and the three other actions follow by the exchanges $\tilde A\mapsto-\tilde A$ and $\tilde B\mapsto-\tilde B$. The vanishing products are the complements of these; for instance
 
 $$
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-+}=\tfrac14\bigl(\tilde A-\tilde B+\tilde{Ζ}\tilde A-\tilde{Ζ}\tilde B\bigr)=\tfrac14(\tilde A-\tilde B+\tilde B-\tilde A)=0,
+\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}=\tfrac14\bigl(\tilde A-\tilde B+\tilde{Ζ}\tilde A-\tilde{Ζ}\tilde B\bigr)=\tfrac14(\tilde A-\tilde B+\tilde B-\tilde A)=0,
 $$
 
-and the three others follow by symmetry. *Non-vanishing.* If $\vec\Pi_{\mathrm{nil},+-}=0$ then $\tilde A=-\tilde B$ and $\tilde A^{2}=\tilde B^{2}$, that is $e_t=-e_t$, which fails in characteristic zero; the idempotents are nonzero because $\tilde{Ζ}\ne\mp e_t$. *Independence.* A vanishing combination
+and the three others follow by symmetry. *Non-vanishing.* If $\vec\Pi_{\mathrm{nil},+}=0$ then $\tilde A=-\tilde B$ and $\tilde A^{2}=\tilde B^{2}$, that is $e_t=-e_t$, which fails in characteristic zero; the idempotents are nonzero because $\tilde{Ζ}\ne\mp e_t$. *Independence.* A vanishing combination
 
 $$
-\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec\Pi_{\mathrm{nil},+-}+\gamma\vec\Pi_{\mathrm{nil},-+}+\delta\tilde\Pi_{\mathrm{id},-}=0,
+\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec\Pi_{\mathrm{nil},+}+\gamma\vec\Pi_{\mathrm{nil},-}+\delta\tilde\Pi_{\mathrm{id},-}=0,
 $$
 
-multiplied on the left by $\tilde\Pi_{\mathrm{id},+}$ and on the right by $\tilde\Pi_{\mathrm{id},-}$, gives $\beta\vec\Pi_{\mathrm{nil},+-}=0$, hence $\beta=0$, and the three other coefficients follow by the same multiplication with the other three corner pairs.
+multiplied on the left by $\tilde\Pi_{\mathrm{id},+}$ and on the right by $\tilde\Pi_{\mathrm{id},-}$, gives $\beta\vec\Pi_{\mathrm{nil},+}=0$, hence $\beta=0$, and the three other coefficients follow by the same multiplication with the other three corner pairs.
 
 **Why the criterion is worth having.** The existence theorem of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*Existence: The Nilpotent Route*, proves that a basis exists, by the simplicity of $\mathbb{B}$ and the nonvanishing of $u\mathbb{B}_{-+}$; it does not produce one element. The criterion produces both elements at once, from two elements whose squares and products are known, and it is the route from the coefficients of a root to the basis. The cost is the fourth hypothesis, which says that the commutator of the pair is the root: the root is the obstruction to the two elements commuting, and the two closed forms below are two ways of splitting it.
 
@@ -102,8 +104,8 @@ multiplied on the left by $\tilde\Pi_{\mathrm{id},+}$ and on the right by $\tild
 **Theorem.** Let $\tilde{Ζ}=i\vec u$ with $\vec u$ a real unit vector. Choose a real unit vector $\vec v$ orthogonal to $\vec u$ and put $\vec w=\vec u\times\vec v$. Then
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec v-\vec w),\qquad
-\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec v+\vec w)
+\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec v-\vec w),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec v+\vec w)
 $$
 
 is a Peirce basis of the pair $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$.
@@ -121,11 +123,11 @@ because orthogonal pure vectors satisfy $\vec v\vec w=-\vec w\vec v=\vec v\times
 **The axis basis is this basis at $\mu=-i$.** *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*, writes the basis at the same root as $\tfrac12(\vec u_{\mathrm r,2}+i\vec u_{\mathrm r,3})$ and $\tfrac12(-\vec u_{\mathrm r,2}+i\vec u_{\mathrm r,3})$ over an orthonormal pair $\vec u_{\mathrm r,2},\vec u_{\mathrm r,3}$ in the transverse plane. With $\vec u_{\mathrm r,2}=\vec v$ and $\vec u_{\mathrm r,3}=\vec w$ the two bases differ by the frame parameter,
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=i\cdot\tfrac12(\vec v+i\vec w),\qquad
-\vec\Pi_{\mathrm{nil},-+}=-i\cdot\tfrac12(-\vec v+i\vec w),
+\vec\Pi_{\mathrm{nil},+}=i\cdot\tfrac12(\vec v+i\vec w),\qquad
+\vec\Pi_{\mathrm{nil},-}=-i\cdot\tfrac12(-\vec v+i\vec w),
 $$
 
-which is the replacement $\vec\Pi_{\mathrm{nil},+-}\mapsto\mu\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-+}$ of §*The Frame at a Root* at $\mu=-i$. The two conventions are one basis read in two frames, and the identity is exact.
+which is the replacement $\vec\Pi_{\mathrm{nil},+}\mapsto\mu\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-}$ of §*The Frame at a Root* at $\mu=-i$. The two conventions are one basis read in two frames, and the identity is exact.
 
 ## The Basis at a Non-Hermitian Root
 
@@ -138,8 +140,8 @@ $$
 Then
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\tilde A+\tilde B),\qquad
-\vec\Pi_{\mathrm{nil},-+}=\tfrac12(\tilde A-\tilde B)
+\vec\Pi_{\mathrm{nil},+}=\tfrac12(\tilde A+\tilde B),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12(\tilde A-\tilde B)
 $$
 
 is a Peirce basis of the pair $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$.
@@ -161,10 +163,10 @@ because $\vec e_1\vec e_3=-\vec e_2$ and $\vec e_1\vec e_2=\vec e_3$; hence $\ti
 **The form in the coefficients.** With $r=\lvert\vec\zeta\rvert=\sinh t$, $s=\lvert\vec\zeta'\rvert=\cosh t$, $\vec e_3=\vec\zeta/r$, $\vec e_2=\vec\zeta'/s$ and $\vec e_1=\vec e_2\times\vec e_3$, the two elements are
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=\frac12\Bigl[\,i\,\frac{\vec\zeta'\times\vec\zeta}{rs}+s\,\frac{\vec\zeta}{r}+i\,r\,\frac{\vec\zeta'}{s}\Bigr],
+\vec\Pi_{\mathrm{nil},+}=\frac12\Bigl[\,i\,\frac{\vec\zeta'\times\vec\zeta}{rs}+s\,\frac{\vec\zeta}{r}+i\,r\,\frac{\vec\zeta'}{s}\Bigr],
 $$
 
-and $\vec\Pi_{\mathrm{nil},-+}$ is the same bracket with the signs of the second and third terms reversed. No frame is chosen in this display: the three vectors are the coefficients of the root divided by their lengths.
+and $\vec\Pi_{\mathrm{nil},-}$ is the same bracket with the signs of the second and third terms reversed. No frame is chosen in this display: the three vectors are the coefficients of the root divided by their lengths.
 
 **The two forms are not the same form.** The root carries $\sinh t$ on $\vec e_3$ and $\cosh t$ on $\vec e_2$, while $\tilde B$ carries $\cosh t$ on $\vec e_3$ and $\sinh t$ on $\vec e_2$. The two placements are exchanged and are not interchangeable: the root squares to $+e_t$ and $\tilde B$ to $-e_t$, and swapping either assignment leaves a residual of $2$ in the identity it is meant to satisfy. The pair $\tilde A,\tilde B$ is not symmetric in the two frame vectors, and a form that treats them symmetrically satisfies the first three hypotheses and fails the fourth.
 
@@ -189,8 +191,8 @@ so it carries the root $i\vec e_2$ to $\tilde{Ζ}$, the pair of $i\vec e_2$ to t
 **Proposition (the freedom at a root).** Every Peirce basis of the pair of a non-trivial root is obtained from either form above by
 
 $$
-\vec\Pi_{\mathrm{nil},+-}\longmapsto\mu\,\vec\Pi_{\mathrm{nil},+-},\qquad
-\vec\Pi_{\mathrm{nil},-+}\longmapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-+},\qquad \mu\in\mathbb{C}^{\times},
+\vec\Pi_{\mathrm{nil},+}\longmapsto\mu\,\vec\Pi_{\mathrm{nil},+},\qquad
+\vec\Pi_{\mathrm{nil},-}\longmapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-},\qquad \mu\in\mathbb{C}^{\times},
 $$
 
 with the idempotents unchanged.
@@ -205,7 +207,7 @@ with the idempotents unchanged.
 | Purely imaginary | $\tfrac12(i\vec v-\vec w)$, $\tfrac12(i\vec v+\vec w)$ | the unit vector $\vec v$ in the transverse circle; the axis basis is $\mu=-i$ | two for the axis, one for the phase |
 | Non-Hermitian | $\tfrac12(i\vec e_1+\tilde B)$, $\tfrac12(i\vec e_1-\tilde B)$ | none: the frame is read off the root and fixes $\mu=1$ | four for the root |
 
-**The non-Hermitian representative is canonical and the purely imaginary one is not.** At a non-Hermitian root the frame $\vec e_1,\vec e_2,\vec e_3$ is determined by the two coefficients, so the form fixes $\mu=1$ and the basis is canonical. At a purely imaginary root the transverse pair $(\vec v,\vec w)$ is a point of the circle, and the replacement $\vec v\mapsto\cos\theta\,\vec v+\sin\theta\,\vec w$ rotates the pair and multiplies $\vec\Pi_{\mathrm{nil},+-}$ by $e^{-i\theta}$ and $\vec\Pi_{\mathrm{nil},-+}$ by $e^{i\theta}$: the circle of choices is exactly the unimodular part $\lvert\mu\rvert=1$ of the frame group. The two statements are one statement about the stabilizer, which is trivial at the non-Hermitian root and the circle at the purely imaginary one.
+**The non-Hermitian representative is canonical and the purely imaginary one is not.** At a non-Hermitian root the frame $\vec e_1,\vec e_2,\vec e_3$ is determined by the two coefficients, so the form fixes $\mu=1$ and the basis is canonical. At a purely imaginary root the transverse pair $(\vec v,\vec w)$ is a point of the circle, and the replacement $\vec v\mapsto\cos\theta\,\vec v+\sin\theta\,\vec w$ rotates the pair and multiplies $\vec\Pi_{\mathrm{nil},+}$ by $e^{-i\theta}$ and $\vec\Pi_{\mathrm{nil},-}$ by $e^{i\theta}$: the circle of choices is exactly the unimodular part $\lvert\mu\rvert=1$ of the frame group. The two statements are one statement about the stabilizer, which is trivial at the non-Hermitian root and the circle at the purely imaginary one.
 
 **The count agrees with the ladder.** The purely imaginary count is the three of the ladder of §*The Ladder of Uniqueness* of the basis article — the axis two and the phase one — read at a root instead of at an axis; a non-Hermitian root carries a fourth parameter, the rapidity, and its basis carries none, so the ladder closes at the top rung.
 
@@ -219,7 +221,7 @@ with the idempotents unchanged.
 
 A root of $+1$ carries the pair $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$, and the pair is a complete orthogonal family of the algebra. At the two trivial roots $\pm e_t$ one idempotent of the pair vanishes, the two mixed corners built on it vanish, and no Peirce basis exists; the surviving diagonal corner is the whole algebra, which is the coarse-family failure of *The Peirce Basis in $n$ Dimensions*. At every other root the pair is nondegenerate, the corners are complex lines, and a basis exists.
 
-The basis is produced by a criterion: two elements $\tilde A,\tilde B$ with $\tilde A^{2}=e_t$, $\tilde B^{2}=-e_t$, vanishing symmetrised product and commutator $-2\tilde{Ζ}$ give $\vec\Pi_{\mathrm{nil},\pm\mp}=\tfrac12(\tilde A\pm\tilde B)$. At a purely imaginary root $\tilde A=i\vec v$ and $\tilde B=-\vec w$ over a transverse orthonormal pair, and the basis is $\tfrac12(i\vec v\mp\vec w)$; at a non-Hermitian root $\tilde A=i\vec e_1$ and $\tilde B=\cosh t\,\vec e_3+i\sinh t\,\vec e_2$, and the basis is read off the coefficients as an explicit bracket. The two forms are one form under the transport $\tilde w=\cosh\tfrac t2-i\sinh\tfrac t2\vec e_1$, which conjugates the root $i\vec e_2$ to $\tilde{Ζ}$ and the axis basis to the normal-frame basis; $\tilde w$ has quaternionic norm one and is not unitary.
+The basis is produced by a criterion: two elements $\tilde A,\tilde B$ with $\tilde A^{2}=e_t$, $\tilde B^{2}=-e_t$, vanishing symmetrised product and commutator $-2\tilde{Ζ}$ give $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\tilde A\pm\tilde B)$. At a purely imaginary root $\tilde A=i\vec v$ and $\tilde B=-\vec w$ over a transverse orthonormal pair, and the basis is $\tfrac12(i\vec v\mp\vec w)$; at a non-Hermitian root $\tilde A=i\vec e_1$ and $\tilde B=\cosh t\,\vec e_3+i\sinh t\,\vec e_2$, and the basis is read off the coefficients as an explicit bracket. The two forms are one form under the transport $\tilde w=\cosh\tfrac t2-i\sinh\tfrac t2\vec e_1$, which conjugates the root $i\vec e_2$ to $\tilde{Ζ}$ and the axis basis to the normal-frame basis; $\tilde w$ has quaternionic norm one and is not unitary.
 
 The basis is unique up to the frame group $\mathbb{C}^{\times}$. The non-Hermitian form fixes the frame at $\mu=1$ and is canonical; the purely imaginary form sweeps the unimodular sub-torsor $\lvert\mu\rvert=1$, and the axis basis of the basis article is the same basis at $\mu=-i$. Under $\mathsf M_2$ the pair is a rank-one projection and its complement, and the two forms are two diagonalisations of one complex reflection, unitary at a purely imaginary root and hyperbolic at a non-Hermitian one.
 
@@ -235,7 +237,7 @@ The basis is unique up to the frame group $\mathbb{C}^{\times}$. The non-Hermiti
 | $\vec e_1,\vec e_2,\vec e_3$ | The normal frame, $\vec e_3=\vec\zeta/r$, $\vec e_2=\vec\zeta'/s$, $\vec e_1=\vec e_2\times\vec e_3$ |
 | $\vec v,\vec w$ | A transverse orthonormal pair at a purely imaginary root, $\vec w=\vec u\times\vec v$ |
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$ | The two idempotents of the root |
-| $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ | The mixed units of a basis |
+| $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ | The mixed units of a basis |
 | $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ | A Peirce line |
 | $\tilde A,\tilde B$ | The two elements of the criterion |
 | $\tilde w$ | The transport element, $\cosh\tfrac t2-i\sinh\tfrac t2\vec e_1$ |

@@ -71,7 +71,7 @@ $$
 a_{\mathrm{fop}},\quad b_{\mathrm{fop}},\quad a_{\mathrm{fop}}^{\dagger},\quad b_{\mathrm{fop}}^{\dagger},\quad \tilde{Ξ}_{\mathrm{fop}},\quad N_{\mathrm{fop}},\quad H_{\mathrm{fop}},\quad F_{\mathrm{fop}},\quad Ϙ_{\mathrm{fop}},\quad U_{\mathrm{fop}} .
 $$
 
-The label says exactly one thing — the glyph is not an element, it is an operator on the Fock space — and it is written on nothing else. It is not a general mark of operators: the momentum $\vec p=-i\,\frac{1}{2\pi}\nabla$ keeps its element glyph and never takes the label, the quadratures $x$ and $p$ of the oscillator are written $x$ and $p$, the spin $S_{\imath}=\frac{1}{4\pi}\sigma_{\imath}$ is written $S_{\imath}$, and the parity, charge-conjugation and time-reversal maps $P$, $C$ and $T$ carry no label. Where a ladder is meant as an element of the algebra it is written with the element's glyph, the truncated pair $\vec\Pi_{\mathrm{nil},1},\vec\Pi_{\mathrm{nil},2}$, and the abstract ladder operator keeps the label, $a_{\mathrm{fop}}$.
+The label says exactly one thing — the glyph is not an element, it is an operator on the Fock space — and it is written on nothing else. It is not a general mark of operators: the momentum $\vec p=-i\,\frac{1}{2\pi}\nabla$ keeps its element glyph and never takes the label, the quadratures $x$ and $p$ of the oscillator are written $x$ and $p$, the spin $S_{\imath}=\frac{1}{4\pi}\sigma_{\imath}$ is written $S_{\imath}$, and the parity, charge-conjugation and time-reversal maps $P$, $C$ and $T$ carry no label. Where a ladder is meant as an element of the algebra it is written with the element's glyph, the truncated pair $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$, and the abstract ladder operator keeps the label, $a_{\mathrm{fop}}$.
 
 The dagger is the general adjoint, and it stands in the caret. The dagger is the general adjoint (*Operator and Calculus Conventions*, §*The Operators*) and the label marks the Fock operator, so the two occupy two slots and never compete for one: $(a_{\mathrm{fop}})^{\dagger}$, contracted to $a_{\mathrm{fop}}^{\dagger}$. The dagger alone never says that its glyph is an operator, and the label alone never says that the Fock operator is self-adjoint; the two are read together, so that $a_{\mathrm{fop}}^{\dagger}$ is the adjoint of the ladder and $N_{\mathrm{fop}}$ is written without an adjoint because it is self-adjoint.
 
@@ -131,7 +131,7 @@ The twelve algebraic structures carry no code at all. A product is written by it
 | the two-component spinor of *Helicity in Biquaternionic Form* | $\varpi_{\mathrm{twz}}$ |
 | a weight of the Cartan subalgebra | $\varpi_{\mathrm{wgt}}$ |
 | the twelve Newman–Penrose scalars | $\varsigma_{\mathrm{nps}}$ |
-| the Peirce functional of a cut | $\varsigma_{\mathrm{prc}}$ |
+| the diagonal functional of a cut (the *Peirce functional* of the maths owner) | $\varsigma_{\mathrm{prc}}$ |
 | the central character of a one-dimensional invariant subspace | $\varsigma_{\mathrm{ctr}}$ |
 | the $\eta$ and $\eta'$ mesons | $\digamma_{\mathrm{mes}}$ |
 | Rindler time and rapidity | $\upsilon_{\mathrm{rnd}}$, $\upsilon_{\mathrm{rpd}}$ |

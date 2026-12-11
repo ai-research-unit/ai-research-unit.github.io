@@ -182,7 +182,7 @@ $$
 $$
 which is a **controlled $*$-unitary** in the standard sense of quantum information: the momentum plays the role of the control and the spin of the target, and the operation on the target is the branch-dependent Wigner rotation. When the branch momenta are orthogonal, the spin channel obtained by tracing the momentum is
 $$
-\tilde{Ϛ}_{\Psi}\ \longmapsto\ \sum_{\imath w_i\,\tilde U_{\mathrm{Wig},i}\,\tilde{Ϛ}_{\Psi}\,\tilde U_{\mathrm{Wig},i}^{*} ,
+\tilde{Ϛ}_{\Psi}\ \longmapsto\ \sum_i w_i\,\tilde U_{\mathrm{Wig},i}\,\tilde{Ϛ}_{\Psi}\,\tilde U_{\mathrm{Wig},i}^{*} ,
 $$
 a mixed-$*$-unitary channel whose Kraus operators are the branch rotations.
 

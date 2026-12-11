@@ -37,7 +37,7 @@ For $1+2\to3+4$ the three invariants are
 $$
 s=(p_1+p_2)^{2},\qquad t=(p_1-p_3)^{2},\qquad u=(p_1-p_4)^{2},
 \qquad
-s+t+u=\sum_{\imath m_i^{2}.
+s+t+u=\sum_i m_i^{2}.
 $$
 
 The constraint is one line of algebra: expanding the three definitions gives

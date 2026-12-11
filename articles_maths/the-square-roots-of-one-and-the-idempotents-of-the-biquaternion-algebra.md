@@ -45,6 +45,8 @@ and the square of a pure element is $\vec Q^2=-(\vec Q,\vec Q)e_t$. The remarkab
 
 The equations name a product, so the roots and the idempotents are relative to it. The general definition of the power, the square and the root of a central value is *Definitions for the Study of the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space*, §*Powers, the Square and the Roots*, and the general definition of an idempotent, with the orthogonal, complete and primitive families and the Hermitian idempotent, is the same article. Throughout this article the square is the one of the general plain bilinear product, the multiplication of the algebra; the other three general products carry roots and idempotents of their own, and they are *Square Roots of One and the Idempotents of the General Plain Sesqualgebra*, *Square Roots of One and the Idempotents of the General Quaternionic Algebra* and *Square Roots of One and the Idempotents of the General Quaternionic Sesqualgebra*.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+
 ## The Roots of One
 
 **The roots of $+1$ are exactly the trivial roots $\pm e_t$, the purely imaginary roots $\pm i\vec u$, and the non-Hermitian roots $\vec\zeta+i\vec\zeta'$; there are no others.**
@@ -483,7 +485,6 @@ So $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are orthogonal id
 | Hermitian idempotent | yes, $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ |
 | Zero divisor | yes, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ |
 
-
 Left multiplication by $\vec e_z$ and by $\vec e_y$ acts on them as
 
 $$
@@ -723,7 +724,6 @@ The idempotents are the trivial elements $0$ and $e_t$ and the elements $\tilde\
 | $\tilde Q^{\natural}=Q_t-\vec Q$ | The quaternion conjugation |
 | $\bar{\tilde Q}=\bar Q_t+\bar{\vec Q}$ | The coefficient conjugation, the bar |
 | $\tilde Q^{*}=\overline{Q_t}-\overline{\vec Q}$ | The star involution, the composite of the bar and the quaternion conjugation |
-
 
 | $\mathbb{B}_{\Psi}$ | The Hermitian subspace, containing the Hermitian idempotents |
 | $\tilde Q$ | The generic element of a statement that holds for every element |

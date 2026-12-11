@@ -19,6 +19,8 @@ The compression is a little under five to one. One hundred and fifty mathematics
 | Geometry | $30$ | $6$ |
 | total | $150$ | $33$ |
 
+**Where the chain is.** The passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this introduction names the objects and does not derive them.
+
 ## The Rule of Derivation
 
 Five rules, and the last one is the load-bearing one.
@@ -158,6 +160,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html)
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html)
 - [The Companion Nilpotents of the Biquaternion Algebra](../articles_maths/the-companion-nilpotents-of-the-biquaternion-algebra.html)
+- [The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
 - [The Special Decomposition of a Biquaternion under a Peirce Basis](../articles_maths/the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html)
 
 #### The Modules in the Biquaternion Algebra

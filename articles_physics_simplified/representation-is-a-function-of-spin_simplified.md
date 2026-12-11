@@ -16,7 +16,7 @@ What the article is not: it is not an argument that the framework is wrong, but 
 The compact algebra available in the biquaternions is $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, of real dimension four; the non-abelian factor is the algebra of the rotation group, $\mathrm{Spin}(3)$, and the abelian factor is the central phase $\mathrm{U}(1)$. The algebra $\mathbb{B}\cong M_2(\mathbb{C})$ acts on itself, and the fields of the three spins are carried by three different subspaces:
 
 - spin zero: the scalar is the central field $\xi\,e_t$, an element of the line $\mathbb{R}e_t$;
-- spin half: the fermion is an element of a minimal left ideal $S_+$, which as a complex vector space is $\mathbb{C}^2$;
+- spin half: the field's values lie in a minimal left ideal $S_+\cong\mathbb{C}^2$, the closure of the spin-half plane;
 - spin one: the connection is valued in the adjoint, the vector part of the algebra, of real dimension three.
 
 Why this is an identity and not a theorem: a field's spin is the label of its carrier under the rotation group, and the framework's symmetry group *is* the rotation group, $\mathrm{SU}(2)=\mathrm{Spin}(3)$ — the same group, not one isomorphic to it — so "the gauge representation is fixed by the spin" is not a constraint the algebra happens to satisfy but the sentence "the carrier is classified by the group that acts on it". Each carrier is the one its spin allows: the dimensions are $1$, $2$ and $3$, the dimensions of the trivial, spinor and adjoint representations of $\mathrm{Spin}(3)$.
@@ -36,7 +36,7 @@ Two carriers, one angle: for a unit rotor $\tilde u=\cos\tfrac{\omicron_{\mathrm
 | Spin | Carrier in the algebra | Representation of $\mathrm{Spin}(3)$ | What the model needs |
 |---|---|---|---|
 | $0$ | the line $\mathbb{R}e_t$ | trivial | a doublet |
-| $\tfrac12$ | the minimal left ideal $S_+\cong\mathbb{C}^2$ | spinor, both letters alike | a doublet on one value only |
+| $\tfrac12$ | the plane $\Sigma(\vec u)$, closure $S_+\cong\mathbb{C}^2$ | spinor, both letters alike | a doublet on one value only |
 | $1$ | the vector part $\mathfrak{k}$ | adjoint | adjoint |
 
 The third column is not an extra assumption: it is read from the carrier, and the carrier is read from the spin — a reader who wants a different representation for a given spin is asking for a different algebra. The vector row is the adjoint, which is what a Yang–Mills field needs, and that is why the free kinematics and self-couplings of $W$, $Z$ and $W_R$ come out right and why the non-abelian construction can be written without an extra hypothesis.
@@ -76,3 +76,19 @@ Because the framework's symmetry group is the spin group itself, each spin comes
 Kept: the claim, the why-it-matters paragraph and the is-not paragraph; the algebra dimension four and the two factors; the three carriers with their dimensions; the identity-not-theorem argument; the rotor description with $S^3$ and the axis choice; the dagger formula and its uniqueness among involutions; the two sectors with the $4+4=8$ census; the four-row operator table with all four formulas and ties; the three sector-preservation facts with the two $0$-of-$200$ checks and the automorphism defect; the half-angle versus full-angle contrast with the Peirce display and the $L_{\tilde u}$ caveat; the ideal family with $\tilde\Pi_{\mathrm{id},\pm}$ and the isomorphism remark; the generators with $f_{abc}=2\varepsilon_{abc}$; the full three-row table; the scalar-row argument with $\tilde Q(\xi e_t)\tilde Q^{-1}=\xi e_t$; the fermion-row argument with $(aQ)\vec e_z=a(Q\vec e_z)$ and the chiral-$\mathrm{U}(1)$ exception with $ϙ_L\neqϙ_R$; the vector row with the covariant derivative; and the two ways the theorem could break.
 
 *The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*
+
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ give the operator array in which the statements are read; the mass is the off-diagonal entry coupling the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ are the Peirce basis: squares zero, mixed products the two projectors, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ their sum. They give the ideals, the $2+2$, the spinor plane and the creation/annihilation pair. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

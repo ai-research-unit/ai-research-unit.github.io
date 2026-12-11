@@ -368,7 +368,7 @@ $$
 \vec\Pi_{\mathrm{nil},x}=\frac{i\vec e_x-\vec e_y}{2}\in\mathbb{B}_{+-},\qquad
 \vec\Pi_{\mathrm{nil},y}=\frac{i\vec e_x+\vec e_y}{2}\in\mathbb{B}_{-+},
 $$
-with $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tilde\Pi_{\mathrm{id},-}$. These are the $\vec\Pi_{\mathrm{nil},1},\vec\Pi_{\mathrm{nil},2}$ of *Special Element and Peirce Conventions*, §*The Nilpotent Convention*, indexed by direction. The present root is $\vec{Ζ}=-i\vec e_z$ when $Q_z>0$ with the choice $B=Q_z$, which is the negative of that one; the two corner labels and the two idempotent labels are therefore exchanged. In the present indexing
+with $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tilde\Pi_{\mathrm{id},-}$. These are the $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ of *Special Element and Peirce Conventions*, §*The Nilpotent Convention*, indexed by direction. The present root is $\vec{Ζ}=-i\vec e_z$ when $Q_z>0$ with the choice $B=Q_z$, which is the negative of that one; the two corner labels and the two idempotent labels are therefore exchanged. In the present indexing
 $$
 \vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},x},\qquad \vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},y},
 $$
@@ -523,8 +523,8 @@ $$
 and
 $$
 e_t=\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-},\qquad
-\vec e_x=-i(\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+}),\qquad
-\vec e_y=\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-},\qquad
+\vec e_x=-i(\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}),\qquad
+\vec e_y=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-},\qquad
 \vec e_z=-i\tilde\Pi_{\mathrm{id},++i}\tilde\Pi_{\mathrm{id},-}.
 $$
 Their coordinates are
@@ -653,7 +653,7 @@ $$
 $$
 The order of the coefficients follows the eigenbasis $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ of $S_-$, in which the eigenvalues are $(\lambda_+,\lambda_-)$, so the coordinate pair is $(Q_{2,12},Q_{2,22})$, the second column of the matrix model of §*Matrices and the Column Correspondence*, and
 $$
-\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-+}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-}
+\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-}
 \longmapsto
 (\lambda_+Q_{2,12},\;\lambda_-Q_{2,22}).
 $$
@@ -727,7 +727,7 @@ $$
 $$
 whose first column is $\zeta_+$ and whose second column is zero. A spinor of the second Peirce copy
 $$
-\zeta_-=\gamma\vec\Pi_{\mathrm{nil},-+}\delta\tilde\Pi_{\mathrm{id},-}
+\zeta_-=\gamma\vec\Pi_{\mathrm{nil},-}\delta\tilde\Pi_{\mathrm{id},-}
 \longleftrightarrow
 \begin{pmatrix}\gamma\\\delta\end{pmatrix}
 $$
@@ -843,7 +843,7 @@ $$
 $$
 and under left multiplication
 $$
-\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-+}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-},
+\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-},
 \qquad\text{that is,}\qquad
 (Q_{2,12},Q_{2,22})\longmapsto(\lambda_+Q_{2,12},\;\lambda_-Q_{2,22}).
 $$
@@ -1045,7 +1045,7 @@ $$
 =Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\ }
 $$
 
-with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element: in this basis $L_{\tilde Q}$ has the diagonal values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and $R_{\tilde Q}$ the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The sum weighted by them, $\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_+\vec\Pi_{\mathrm{nil},-+}\lambda_-\vec\Pi_{\mathrm{nil},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$, is not $\tilde Q$.
+with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element: in this basis $L_{\tilde Q}$ has the diagonal values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and $R_{\tilde Q}$ the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The sum weighted by them, $\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_+\vec\Pi_{\mathrm{nil},-}\lambda_-\vec\Pi_{\mathrm{nil},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$, is not $\tilde Q$.
 
 ## Summary
 

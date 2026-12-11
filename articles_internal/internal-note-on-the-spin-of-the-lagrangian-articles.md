@@ -41,7 +41,7 @@
 
 **Why the assembly has no charts.** A chart — polar, momentum, non-quantum limit — re-reads a single field equation. The electroweak action has three connections and a doublet; a chart of one of them would break the assembly. That is why the sector's four articles are four readings of the *physics* and not four readings of the *variables*, and why the electroweak part carries no polar or momentum companion.
 
-**The scalar is in the part because it supplies the vacuum value, and it is in spin $0$ because its subject is a scalar.** The Higgs article's content is the potential and the doublet; the potential is the one term in the Standard Model with a negative mass squared, and the sign decides the phase. But the doublet is a two-component complex column, and the algebra's natural home for a column is the minimal left ideal, which carries spin one-half. So the scalar action is written on a carrier the framework does not supply as a scalar. That is why there is exactly one such article and no chart companion for it: the physics of the vacuum value has to be written somewhere, and it is written on an imported column.
+**The scalar is in the part because it supplies the vacuum value, and it is in spin $0$ because its subject is a scalar.** The Higgs article's content is the potential and the doublet; the potential is the one term in the Standard Model with a negative mass squared, and the sign decides the phase. But the doublet is a two-component complex column, and the algebra's natural home for a column is the closure of the spin-half plane, the minimal left ideal that carries spin one-half. So the scalar action is written on a carrier the framework does not supply as a scalar. That is why there is exactly one such article and no chart companion for it: the physics of the vacuum value has to be written somewhere, and it is written on an imported column.
 
 **The boundary is visible inside one display.** The weak article's action is the $W$'s kinetic and mass terms plus $-\tfrac{g}{2\sqrt2}\sum_{\imath}(W^+_{\imath} J^+_{\imath}+W^-_{\imath} J^-_{\imath})$. The fermion appears as a current $J$, bilinear in fields whose own action is not written. That is the ownership line drawn in the algebra: the vector is a field of the theory, the fermion is an external current.
 
@@ -78,7 +78,7 @@ which is a unit real quaternion, because the exponential of an anti-Hermitian qu
 |---|---|---|
 | The connection side | $\mathrm{U}(1)$ exact; $\mathrm{SU}(2)$ present but geometric, not internal | Absent: no $\mathrm{SU}(3)$, no triplet, no octet |
 | The matter side | Absent: no chiral representation, so no fermion action | Present at low energy: the chiral field is a unit quaternion; the soliton is its winding |
-| The scalar carrier | Absent as a scalar: the ideal carries spin one-half, so the doublet is an imported column | Present: the pion's field is the algebra's own group element |
+| The scalar carrier | Absent as a scalar: the closure of the spin-half plane carries spin one-half, so the doublet is an imported column | Present: the pion's field is the algebra's own group element |
 | Where the actions land | The carriers: four vector articles | The order parameter: four scalar articles |
 | What is imported | The hypercharge values, the group, the chiral assignment | The colour group, the triplet, $N_c=3$, the running |
 

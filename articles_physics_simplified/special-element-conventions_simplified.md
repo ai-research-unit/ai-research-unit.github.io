@@ -7,6 +7,8 @@
 
 No contravariant index appears in this article or anywhere in the series; the one metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, which raises nothing.
 
+**Scope, and the reading that is not fixed here.** This file fixes glyphs, case and indices. The passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html), and this file legislates nothing about it.
+
 ## The Load-Bearing Ideas
 
 ### 1. One central generator, four names
@@ -26,17 +28,17 @@ The rule tying the names is about the *generator*, not the subspaces: the map is
 
 An idempotent satisfies $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$; one fixed by the star, $\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$, is a Hermitian idempotent, and the rank-one Hermitian idempotents of $\mathbb{B}_{\Psi}$ are the pure states of the informational sector. A non-zero idempotent generates the minimal left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id}}$, the state module.
 
-A nilpotent satisfies $\tilde\pi_{\mathrm{nil}}^{2}=0$. The square is read in a named product — the algebra product unless the statement names another — so the class is relative to the product. A nilpotent is never a Hermitian idempotent (a Hermitian nilpotent being zero) and never a state; it is the idempotent's partner in a minimal left ideal, $\mathbb{B}\vec\Pi_{\mathrm{nil},2}=\mathbb{B}\tilde\Pi_{\mathrm{id},1}$.
+A nilpotent satisfies $\tilde\pi_{\mathrm{nil}}^{2}=0$. The square is read in a named product — the algebra product unless the statement names another — so the class is relative to the product. A nilpotent is never a Hermitian idempotent (a Hermitian nilpotent being zero) and never a state; it is the idempotent's partner in a minimal left ideal, $\mathbb{B}\vec\Pi_{\mathrm{nil},-}=\mathbb{B}\tilde\Pi_{\mathrm{id},1}$.
 
 The case rule splits both glyphs, and the tilde is the mark of the quaternion and biquaternion layers only: $\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{nil}}$ in $\mathbb{B}$ and $\mathbb{B}_{\mathrm{spl}}$; $\tilde\pi_{\mathrm{id}}$, $\tilde\pi_{\mathrm{nil}}$ in $\mathbb{H}$ and $\mathbb{H}_{\mathrm{spl}}$; plain $\Pi_{\mathrm{id}}$, $\Pi_{\mathrm{nil}}$ in $\mathbb{C}$ and the dual numbers; and the plain capital with a sign pair, $\Pi_{\mathrm{id},\pm}$, $\Pi_{\mathrm{nil}}$, in the split-complex and reduced-biquaternion layers. The capital separates those layers' nilpotents from the lower-case ones of the quaternion layers, and the prose names the layer — the tilde never does that work on a tilde-free layer. A pure member carries the arrow and no tilde, so the pure nilpotent is $\vec\Pi_{\mathrm{nil}}$ or $\vec\pi_{\mathrm{nil}}$; an idempotent has no pure form, and no arrowed idempotent exists. The subscript reads sector, kind, sign, index, so $\tilde\Pi_{\mathrm{id},+}$ is a sign-pair member and $\tilde\Pi_{\mathrm{id},1}$ a numbered one; a complete pair satisfies $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$.
 
 The standard pair of nilpotents is the Peirce pair exchanged by the star, and it is pure, hence arrowed:
 
 $$
-\vec\Pi_{\mathrm{nil},1}=\tfrac12\left(i\vec e_x-\vec e_y\right),\qquad \vec\Pi_{\mathrm{nil},2}=\tfrac12\left(i\vec e_x+\vec e_y\right),
+\vec\Pi_{\mathrm{nil},+}=\tfrac12\left(i\vec e_x-\vec e_y\right),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12\left(i\vec e_x+\vec e_y\right),
 $$
 
-written $\vec\Pi_{\mathrm{nil},1},\vec\Pi_{\mathrm{nil},2}$ and never with a tilde; the tilde is kept for a general nilpotent, which may carry a scalar part. This is the truncated ladder of the vacuum and Fock articles, those articles keeping the ladder letters for the abstract operators.
+written $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ and never with a tilde; the tilde is kept for a general nilpotent, which may carry a scalar part. This is the truncated ladder of the vacuum and Fock articles, those articles keeping the ladder letters for the abstract operators.
 
 ### 3. The root convention
 
@@ -73,7 +75,7 @@ Dirac spinor: an element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{
 ## Five-Sentence Summary
 
 1. Multiplication by the central $i$ is one map whose restrictions carry four names — global phase on the centre, duality rotation on the complex space sector, Wick rotation between the quaternion and antiquaternion halves, material–informational exchange between the two sectors — and it is a rotation, not a projection, and not the non-central phase gate.
-2. The potent family ties idempotents, which generate minimal left ideals and, when Hermitian and rank-one in $\mathbb{B}_{\Psi}$, are the pure states, to nilpotents, which are never states and are their ideal partners, with the Peirce pair $\vec\Pi_{\mathrm{nil},1}=\tfrac12(i\vec e_x-\vec e_y)$ and $\vec\Pi_{\mathrm{nil},2}=\tfrac12(i\vec e_x+\vec e_y)$ arrowed and tilde-free.
+2. The potent family ties idempotents, which generate minimal left ideals and, when Hermitian and rank-one in $\mathbb{B}_{\Psi}$, are the pure states, to nilpotents, which are never states and are their ideal partners, with the Peirce pair $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$ and $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x+\vec e_y)$ arrowed and tilde-free.
 3. Roots are elements with $\tilde{Ζ}^{2}=Q_te_t$, the series using the roots of $1$, and every special glyph is split by the case rule with the tilde marking only the quaternionic layers.
 4. Chirality names the operator's side and the spinor's value, one basis operator such as $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$ being an example of a side rather than its definition, with $\tilde Q_L$ the $-1$ and $\tilde Q_R$ the $+1$ part of an element.
 5. Spin is a scalar label $s\in\tfrac12\mathbb{Z}_{\ge0}$ fixed by the representation's spectrum, an elementary spinor is a two-complex-dimensional minimal left ideal $S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$, and a Dirac spinor is an element of $\mathbb{B}$ split into an $L$ and an $R$ part for a declared axis.

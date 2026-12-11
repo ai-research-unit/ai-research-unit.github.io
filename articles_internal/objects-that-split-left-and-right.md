@@ -75,7 +75,7 @@ $$
 - [Biquaternion Physical Interpretation of Operator Chirality](../articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html): the basis operator $\mathsf{V}^{\mathrm{vol}}$, its four properties, and the list of eight objects the notion does not need.
 - [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html): the classification, and the limit of the two copies.
 - [Exercise: Chirality and the Weyl Spinors](../articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html): the two values computed on worked examples.
-- [Canonical Quantization of the Biquaternion Dirac Field](../articles_physics/the-spin-statistics-theorem-in-biquaternionic-form.html): the field as an element in its two halves, the anticommutators.
+- [Canonical Quantization of the Biquaternion Dirac Field](../articles_physics/the-spin-statistics-theorem-in-biquaternionic-form.html): the field as an element in its two values, the anticommutators.
 - [Special Element Conventions](../articles_physics/special-element-conventions.html), §*The Value Convention*: the definition the corpus writes by default.
 - [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html): the mathematics, including the congruence $\mathsf C L(a^{\natural})\mathsf C=R(a)$.
 

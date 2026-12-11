@@ -392,17 +392,46 @@ satisfies $\sum_{\imath}\varepsilon_{\imath} U_{\mathrm{vec},\imath} U_{\mathrm{
 
 This interpretation is the origin of the *triality construction* recorded in the companion articles. The two parts of the field, the vector they combine into, and the unit vector $K$ are the three objects that the order-three map permutes; the mass term is the coupling that the order-three (cubic) form expresses. The reader who wants the construction itself is referred to *The s-Vector Representation of the Dirac Spinor in Biquaternionic Form*, *Triality and the Ding Construction for the Dirac Spinor in Biquaternionic Form*, and *Dual Equivalence of the Dirac and Topologically Massive Connections*. The present article records only the origin: the mass is a unit vector, a non-integrable phase, and it is the object the triality construction is built on.
 
-## The Oriented Orthonormal Basis
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is the frame's third direction $\vec e_z$ of §*The Value, and the Side It Is Read From*, written $\vec u_{\mathrm r}$ when the direction itself is the subject, and it carries one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ with $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The axis and the completion are the whole datum, and every number printed below is a reading of the equation already stated above. **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+### The Oriented Orthonormal Basis
 
 **The display, and where it is set out.** The preferred basis of this article is the oriented orthonormal one: the four coordinates $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ at a free axis, with complex coordinates covering all of $\mathbb{B}$. It is set out once, in *The Dirac Equation in an Oriented Orthonormal Basis*, which also proves that any oriented orthonormal basis does the same work and that the coordinates must be complex; the field and the operator are placed in their two algebras in *The Dirac Field Is in $\mathbb{B}$, Not in $\operatorname{End}(\mathbb{B})$*, which is what makes a display a display of a derived object. Neither is repeated here, and this article prints no array of its own.
 
 **What the display adds, and it adds nothing to the equation.** In those coordinates the free equation of §*The Equation in the Algebra* is the operator array with the dispersion relation $E^{2}=p^{2}+\nu_m^{2}$, and the mass is the off-diagonal entry that couples the two values. That reading is a way of printing the equation stated above; the equation is the one stated above. Every result this article owns is settled in §*The Gradient and the Equation*, before any basis is named, and the residual of the display is the residual of the algebra.
 
-## The Peirce Bispinor Basis
+### The Peirce Basis
 
-**This section is a reading of the results above in the older coordinates; it is an example of a basis, it is not part of the argument, and nothing above it depends on the choice.** The idempotents, the two ideals, the Peirce corners and the vocabulary that goes with them are collected here because an outside reader arrives with them and because they are a second display of the same four numbers — not because anything above needs them. A result is not stated here; what the block does is check, in the older coordinates, the results the article has already derived.
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.** The elements are collected here because an outside reader arrives with them and because they are a second display of the same four numbers — not because anything above needs them.
 
-### The Letters Are Not Defined by Idempotents
+**The four elements.**
+
+$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),
+$$
+
+| element | form | square | product |
+|---|---|---|---|
+| $\tilde\Pi_{\mathrm{id},+}$ | $\tfrac12(e_t+i\vec u_{\mathrm r})$ | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ |
+| $\tilde\Pi_{\mathrm{id},-}$ | $\tfrac12(e_t-i\vec u_{\mathrm r})$ | $\tilde\Pi_{\mathrm{id},-}$ | $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ |
+| $\vec\Pi_{\mathrm{nil},+}$ | $\tfrac12(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ | $0$ | |
+| $\vec\Pi_{\mathrm{nil},-}$ | $\tfrac12(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ | $0$ | |
+
+with $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$, which is the sum of the two mixed products and not a fifth entry beside them: four entries and their sum, at residual $0$, and no matrix is printed to check them.
+
+**The ideals and the two spaces.** Right multiplication by the projectors cuts $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, the two minimal left ideals of real dimension $4$, and $\mathbb{B}=S_+\oplus S_-$ is the $2+2$: the two values are the two summands. The plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space of one value; the algebra as a pair of ideals is the bispinor space. The axis alone fixes the projectors, the corners and the split; the orientation bit fixes the two nilpotents, and that is the sense in which this basis costs more than the value test.
+
+**Creation and annihilation.** On $V=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\}$ the pair raises and lowers a single mode, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ is the projector onto the filled state and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ the projector onto the empty one, and nilpotence caps the ladder at one particle. The algebra of the module is §*The Consequences* of *The Preferred Spatial Direction*; this section states the reading.
+
+**No five-operator display is printed here.** The chirality basis operator of §*The Value, and the Side It Is Read From* is the only place this article names one, and the display itself stays refused, in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The nilpotents, not that display, are the pair that creates and annihilates.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+
+## The Letters Are Not Defined by Idempotents
 
 **The claim to be refuted.** A recurring reading says the letters $L$ and $R$ are defined by choosing an idempotent $\tilde\Pi_{\mathrm{id}}$, a square root of $e_t$, or another element of the algebra. The claim is false, and it fails twice over. The letters have two uses, the side of an operator and the value of an element, and neither is an idempotent construction. An idempotent exists in the second case, and there it is derived.
 
@@ -469,7 +498,7 @@ which is the test of §*The Value Is a Rule* written as an eigenvalue problem. N
 
 **The dimensions are the whole check, and they are exact.** Both images are four-dimensional, because $L$ and $R$ are faithful representations of a four-dimensional algebra; their intersection is the line $\mathbb{C}\,\mathrm I$ of central elements, so the sum has dimension $4+4-1=7$ and the operators outside both images form a line. That line is why a general $L_a+R_b$ is in neither image, and it is why a display that wants both ends at once leaves the one-sided images. The spectrum $\{+1,+1,-1,-1\}$ of $-iR_{\vec e_z}$ follows from the trace: it is an involution, so its eigenvalues are $\pm1$, and its trace is zero, so the multiplicities are equal.
 
-### The Approaches the Equation Does Not Need
+## The Approaches the Equation Does Not Need
 
 **The position.** The equation of this article is one element acting on one element by left multiplication, no term of it moving a value across. Every other object that the literature carries beside a Dirac equation is either a display of that action or a construction that pays a choice the equation does not make. The section states the list once, because the cost of each is not a matter of taste: a construction that adjoins an object also adjoins the choice that selects the object, and the choice is then mistaken for physics.
 

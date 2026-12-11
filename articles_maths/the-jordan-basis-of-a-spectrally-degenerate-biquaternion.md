@@ -498,7 +498,7 @@ $$
 and
 
 $$
-\tilde Q=\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},-}.
 $$
 
 In the chain order $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$,

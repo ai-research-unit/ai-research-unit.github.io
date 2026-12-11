@@ -20,6 +20,8 @@ The family is the only input. The signs are labels of the pair. No element of a 
 
 The article defines the family and the four lines, proves that each line is one-dimensional and that the lines sum directly, computes their multiplication rule, reads the two indices that the family assigns to each line, identifies the two mixed components, splits each of them into a Hermitian and an anti-Hermitian half, records the parity of the cut, and says what the cut does not give. The choice of an element in each line and its frame group are *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*; the coordinates and the ideals are *The Polarized Module of the Biquaternion Algebra*. An example is given at the end.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+
 ## The Family
 
 **Definition.** A family $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$ is **complete, orthogonal and idempotent** when
@@ -134,28 +136,28 @@ The diagonal lines have equal indices and the mixed lines have different indices
 
 **Proof.** The corner rule gives $u\mathbb{B}_{-+}\subseteq\mathbb{B}_{++}$, $u\mathbb{B}_{++}=0$, $u\mathbb{B}_{--}\subseteq\mathbb{B}_{+-}$ with $u\tilde\Pi_{\mathrm{id},-}=u\ne0$, and $u\mathbb{B}_{+-}=0$. The product $\mathbb{B}_{+-}\mathbb{B}_{-+}$ is nonzero by the lemma of §*The Peirce Decompositions*, and $\mathbb{B}_{-+}$ is a line, so $u\mathbb{B}_{-+}\ne0$ for every nonzero $u$. A nonzero linear map between two lines is an isomorphism. The same argument with the signs exchanged gives the statement for $v$, and $v\tilde\Pi_{\mathrm{id},+}=v\ne0$ is the direct witness.
 
-The two isomorphisms are inverse up to the normalization of the pair. If $\vec\Pi_{\mathrm{nil},+-}\in\mathbb{B}_{+-}$ and $\vec\Pi_{\mathrm{nil},-+}\in\mathbb{B}_{-+}$ satisfy
+The two isomorphisms are inverse up to the normalization of the pair. If $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{+-}$ and $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{-+}$ satisfy
 
 $$
-\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},-},
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},
 $$
 
-then left multiplication by $\vec\Pi_{\mathrm{nil},-+}$ is the inverse of left multiplication by $\vec\Pi_{\mathrm{nil},+-}$ on $\mathbb{B}_{-+}$, and the two maps are inverse isomorphisms between $\mathbb{B}_{-+}$ and $\mathbb{B}_{++}$. Without the normalization, the pair is defined only up to reciprocal scale, and that scale is the frame group treated in *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. No basis of either line is fixed by the family.
+then left multiplication by $\vec\Pi_{\mathrm{nil},-}$ is the inverse of left multiplication by $\vec\Pi_{\mathrm{nil},+}$ on $\mathbb{B}_{-+}$, and the two maps are inverse isomorphisms between $\mathbb{B}_{-+}$ and $\mathbb{B}_{++}$. Without the normalization, the pair is defined only up to reciprocal scale, and that scale is the frame group treated in *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. No basis of either line is fixed by the family.
 
 ## The Hermitian Halves of a Mixed Corner
 
 **A nilpotent splits into one element of each half.**
 
 $$
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}+\vec\Pi_{\mathrm{nil},-+}\bigr)=\tfrac12\,i\vec u_3\qquad(\text{Hermitian}),\qquad
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr)=\tfrac12\,\vec u_2\qquad(\text{anti-Hermitian}).
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}\bigr)=\tfrac12\,i\vec u_3\qquad(\text{Hermitian}),\qquad
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}\bigr)=\tfrac12\,\vec u_2\qquad(\text{anti-Hermitian}).
 $$
 
 The first is Hermitian because $i\vec u_3$ is a real axis dressed by the central $i$; the second is anti-Hermitian because a real pure element is. This is the mirror relation $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$ inside a single corner: one corner element, two halves, one in each sector. The map is invertible,
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=\Phi_3+\Phi_2,\qquad \vec\Pi_{\mathrm{nil},-+}=\Phi_3-\Phi_2,
+\vec\Pi_{\mathrm{nil},+}=\Phi_3+\Phi_2,\qquad \vec\Pi_{\mathrm{nil},-}=\Phi_3-\Phi_2,
 \qquad
 \Phi_3:=\tfrac12\bigl(\vec\Pi_{+-}+\vec\Pi_{-+}\bigr),\quad \Phi_2:=\tfrac12\bigl(\vec\Pi_{+-}-\vec\Pi_{-+}\bigr),
 $$
@@ -165,8 +167,8 @@ so the two halves are a change of coordinates on the same two real dimensions: n
 **The anti-Hermitian half exchanges the idempotents.**
 
 $$
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr)\,\tilde\Pi_{\mathrm{id},+}
-=\tilde\Pi_{\mathrm{id},-}\,\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr).
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}\bigr)\,\tilde\Pi_{\mathrm{id},+}
+=\tilde\Pi_{\mathrm{id},-}\,\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}\bigr).
 $$
 
 So the operation that carries one value of an element into the other is the anti-Hermitian half of a nilpotent, and its direction is a real transverse axis: the generator is transverse, the transverse plane is two-dimensional, and every direction in it is an equally good generator. Which one is used is a choice of frame and not a property of the algebra.
@@ -182,12 +184,12 @@ so that the idempotents are the eigenlines of the axis.
 **Under a rotation of the transverse frame the halves rotate with it.** With $\vec u_2'=\cos\varphi\,\vec u_2+\sin\varphi\,\vec u_3$ and $\vec u_3'=-\sin\varphi\,\vec u_2+\cos\varphi\,\vec u_3$,
 
 $$
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}'+\vec\Pi_{\mathrm{nil},-+}'\bigr)=\tfrac12\,i\vec u_3',
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}'+\vec\Pi_{\mathrm{nil},-}'\bigr)=\tfrac12\,i\vec u_3',
 \qquad
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}'-\vec\Pi_{\mathrm{nil},-+}'\bigr)=\tfrac12\,\vec u_2',
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}'-\vec\Pi_{\mathrm{nil},-}'\bigr)=\tfrac12\,\vec u_2',
 $$
 
-*Proof.* The primed nilpotents are $e^{\mp i\varphi}\vec\Pi_{\mathrm{nil},\pm\mp}$, so
+*Proof.* The primed nilpotents are $e^{\mp i\varphi}\vec\Pi_{\mathrm{nil},\pm}$, so
 
 $$
 \tfrac12\bigl(e^{-i\varphi}\vec\Pi_{+-}+e^{i\varphi}\vec\Pi_{-+}\bigr)
@@ -240,22 +242,22 @@ It is complete, orthogonal and idempotent: the two squares are the two idempoten
 
 $$
 \tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},1}=\frac{i\vec e_{x}-\vec e_{y}}{2},\qquad
-\vec\Pi_{\mathrm{nil},2}=\frac{i\vec e_{x}+\vec e_{y}}{2},\qquad
+\vec\Pi_{\mathrm{nil},+}=\frac{i\vec e_{x}-\vec e_{y}}{2},\qquad
+\vec\Pi_{\mathrm{nil},-}=\frac{i\vec e_{x}+\vec e_{y}}{2},\qquad
 \tilde\Pi_{\mathrm{id},-},
 $$
 
-with $\vec\Pi_{\mathrm{nil},1}\in\mathbb{B}_{+-}$ and $\vec\Pi_{\mathrm{nil},2}\in\mathbb{B}_{-+}$. The products are
+with $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{+-}$ and $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{-+}$. The products are
 
 $$
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},1}=\vec\Pi_{\mathrm{nil},1}=\vec\Pi_{\mathrm{nil},1}\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},2}=\vec\Pi_{\mathrm{nil},2}=\vec\Pi_{\mathrm{nil},2}\tilde\Pi_{\mathrm{id},+},
+\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-},\qquad
+\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+},
 $$
 
 $$
-\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},2}\vec\Pi_{\mathrm{nil},1}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},1}^{2}=\vec\Pi_{\mathrm{nil},2}^{2}=0,
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
+\vec\Pi_{\mathrm{nil},+}^{2}=\vec\Pi_{\mathrm{nil},-}^{2}=0,
 $$
 
 and the other four products vanish. The standard family is Hermitian; it is one family among the four-real-parameter family of nontrivial idempotents, not a preferred one.
@@ -272,7 +274,7 @@ A nondegenerate complete family $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id
 | $e_{t},\vec e_{x},\vec e_{y},\vec e_{z}$ | The quaternion units |
 | $\tilde\Pi_{\mathrm{id},\pm}$ | The two idempotents of the family |
 | $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ | A Peirce line |
-| $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ | Nonzero elements of the mixed lines |
+| $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ | Nonzero elements of the mixed lines |
 | $A_{0},A_{1}$ | The diagonal and mixed parts |
 
 ## Further Reading

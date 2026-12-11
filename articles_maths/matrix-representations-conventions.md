@@ -355,6 +355,15 @@ $$
 \vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y),\qquad
 \vec\Pi_{\mathrm{nil},\pm}^2=0,\quad \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\quad \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+} .
 $$
+**The sign of the model is a labelling, and it is the opposite of the axis basis.** In the same frame $\vec e_x,\vec e_y,\vec e_z$ the axis pair of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*, is $\tfrac12(\vec e_x+i\vec e_y)$ and $\tfrac12(-\vec e_x+i\vec e_y)$, and
+
+$$
+\vec\Pi_{\mathrm{nil},+}^{\mathrm{here}}=\tfrac12(i\vec e_x+\vec e_y)=-i\,\tfrac12(-\vec e_x+i\vec e_y),\qquad
+\vec\Pi_{\mathrm{nil},-}^{\mathrm{here}}=\tfrac12(i\vec e_x-\vec e_y)=+i\,\tfrac12(\vec e_x+i\vec e_y),
+$$
+
+so the two pairs are the same two elements with the labels exchanged and a factor $\mp i$; hence $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ here against $\tilde\Pi_{\mathrm{id},+}$ at the axis, the two values exchanged and nothing else. **A product is never carried from one convention to the other without the exchange**, and a file that quotes both names the one it uses.
+
 So $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ is a Peirce basis, and the frame is that basis in that order: the two elements of $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ first and those of $\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ second. The Peirce convention fixes no family (*Special Element and Peirce Conventions*, §*The Biquaternion Peirce Convention*); the choice here is not a preferred pair, it is the frame this display is written in, and the corpus calls it the canonical frame.
 
 **The frame vectors over the basis.** Written in the coefficient basis, the four frame vectors are

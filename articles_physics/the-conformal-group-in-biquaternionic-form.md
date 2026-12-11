@@ -325,7 +325,7 @@ $$
 $$
 The square of the gradient is not the d'Alembertian, and the claim that it is must not be made.
 
-The massive law is a pair of first-order lines, one per value, both acting from the left on their own field, so no glyph names a side. Composing the two returns a second-order scalar operator on each half, so the pair is one dynamics on two fields: the mass couples the halves, and each half obeys the d'Alembertian at mass $m$. The pair itself is written out in *Biquaternion Universe Standard Model Force-Free*.
+The massive law is a pair of first-order lines, one per value, both acting from the left on their own field, so no glyph names a side. Composing the two returns a second-order scalar operator on each value, so the pair is one dynamics on two fields: the mass couples the halves, and each half obeys the d'Alembertian at mass $m$. The pair itself is written out in *Biquaternion Universe Standard Model Force-Free*.
 
 This is the operator form of the boundary drawn above. The massless law is first order in one field and the massive law is first order in two; no rewriting puts the mass into a first-order equation for one field, and the mass is exactly what breaks the conformal invariance. The algebra is large enough for both, and the passage from one to the other is the price the boundary charges.
 

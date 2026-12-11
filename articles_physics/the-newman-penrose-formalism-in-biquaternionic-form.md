@@ -96,7 +96,7 @@ where $E_{ij}$ has $1$ in position $(i,j)$ and $0$ elsewhere. Each image has ran
 Equation (3) is the precise sense in which the null tetrad is native to the algebra. Up to the common factor $\sqrt2\,i$, the Newman–Penrose tetrad **is** the matrix-unit basis of $\mathbb{B}\cong M_2(\mathbb{C})$. The spinor-module article already names that basis:
 
 $$
-\tilde\Pi_{\mathrm{id},1} = \tfrac12(e_t+i\vec e_z), \quad \tilde\Pi_{\mathrm{id},2} = \tfrac12(e_t-i\vec e_z), \quad \vec\Pi_{\mathrm{nil},1} = \tfrac12(i\vec e_x-\vec e_y), \quad \vec\Pi_{\mathrm{nil},2} = \tfrac12(i\vec e_x+\vec e_y),
+\tilde\Pi_{\mathrm{id},1} = \tfrac12(e_t+i\vec e_z), \quad \tilde\Pi_{\mathrm{id},2} = \tfrac12(e_t-i\vec e_z), \quad \vec\Pi_{\mathrm{nil},+} = \tfrac12(i\vec e_x-\vec e_y), \quad \vec\Pi_{\mathrm{nil},-} = \tfrac12(i\vec e_x+\vec e_y),
 $$
 
 with $\mathsf{M}_2(\tilde\Pi_{\mathrm{id},1})=E_{11}$, $\mathsf{M}_2(\tilde\Pi_{\mathrm{id},2})=E_{22}$, $\mathsf{M}_2(x)=E_{12}$, $\mathsf{M}_2(y)=E_{21}$, and with $\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}$ the primitive orthogonal idempotents: $\tilde\Pi_{\mathrm{id},1}^2=\tilde\Pi_{\mathrm{id},1}$, $\tilde\Pi_{\mathrm{id},2}^2=\tilde\Pi_{\mathrm{id},2}$, $\tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2}=\tilde\Pi_{\mathrm{id},2}\tilde\Pi_{\mathrm{id},1}=0$. Therefore
@@ -114,10 +114,10 @@ $$
 \langle l,n\rangle_{\natural} = (\sqrt2\,i)^2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1}\,\bar{\tilde\Pi_{\mathrm{id}}}_2) = -2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1}^2) = -1 ,
 $$
 
-and because $\bar{\vec\Pi_{\mathrm{nil},2}} = -\vec\Pi_{\mathrm{nil},2}$ and $\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2} = \tilde\Pi_{\mathrm{id},1}$ in the matrix-unit relations,
+and because $\bar{\vec\Pi_{\mathrm{nil},-}} = -\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-} = \tilde\Pi_{\mathrm{id},1}$ in the matrix-unit relations,
 
 $$
-\langle m,\bar m\rangle_{\natural} = (\sqrt2\,i)^2\,\mathrm{Sc}(\vec\Pi_{\mathrm{nil},1}\,\bar{\vec\Pi_{\mathrm{nil},2}}) = 2\,\mathrm{Sc}(\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1}) = +1 .
+\langle m,\bar m\rangle_{\natural} = (\sqrt2\,i)^2\,\mathrm{Sc}(\vec\Pi_{\mathrm{nil},+}\,\bar{\vec\Pi_{\mathrm{nil},-}}) = 2\,\mathrm{Sc}(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1}) = +1 .
 $$
 
 The subscript is $\natural$ and not $*$: the form is the symmetric bilinear one, and the Hermitian form of the same letters is a different object, with $\langle l,l\rangle_{*}=+1$ and $\langle l,n\rangle_{*}=0$. Only the bilinear form is a metric, and only the bilinear form gives (1).
@@ -158,7 +158,7 @@ Three lines of it are worth reading physically, because each is a statement abou
 
 **$ln=nl=0$: the two real null directions annihilate each other.** The two real legs are zero divisors of one another, not merely zero divisors each on its own. A null plane is a square-zero ideal, and the plane spanned by $l$ and $n$ is the simplest instance: any combination of them squares to zero, because the cross terms vanish in both orders.
 
-**$m\bar m=\sigma l$ and $\bar mm=\sigma n$: the transverse pair multiplies into the longitudinal direction.** The complex legs are the nilpotents whose product is the idempotent, which is the corner rule $\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2}=\tilde\Pi_{\mathrm{id},1}$ of the companion maths article, carried into the physics normalisation. A reader who knows only that the four legs are null will not guess this; it is a property of the *particular* four null directions, and it is why the tetrad closes rather than merely spanning.
+**$m\bar m=\sigma l$ and $\bar mm=\sigma n$: the transverse pair multiplies into the longitudinal direction.** The complex legs are the nilpotents whose product is the idempotent, which is the corner rule $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},1}$ of the companion maths article, carried into the physics normalisation. A reader who knows only that the four legs are null will not guess this; it is a property of the *particular* four null directions, and it is why the tetrad closes rather than merely spanning.
 
 **$lm=\sigma m$ while $ml=0$: the algebra is not commutative, and the torsion-free null geometry is not either.** Left multiplication by $l$ keeps $m$; right multiplication kills it. That asymmetry is the matrix-unit rule $\tilde\Pi_{\mathrm{id},1} x = x$, $x\tilde\Pi_{\mathrm{id},1}=0$ read in NP letters, and it is the algebraic reason the four spin coefficients built on $\vec\nabla_\Phi l$ and the four built on $\vec\nabla_\Phi n$ stand in no algebraic relation to one another, so that the twelve fall into three groups of four rather than one undifferentiated set.
 
@@ -170,18 +170,18 @@ On the four Peirce corners the bilinear form is block-antidiagonal. It pairs the
 
 $$
 \langle\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}\rangle_{\natural}=\tfrac12,\qquad
-\langle\vec\Pi_{\mathrm{nil},1},\vec\Pi_{\mathrm{nil},2}\rangle_{\natural}=-\tfrac12,\qquad
-\langle\tilde\Pi_{\mathrm{id},1},\vec\Pi_{\mathrm{nil},1}\rangle_{\natural}=\langle\tilde\Pi_{\mathrm{id},1},\vec\Pi_{\mathrm{nil},2}\rangle_{\natural}=0,\qquad
-\langle\tilde\Pi_{\mathrm{id},1}\rangle_{\natural}=\langle\vec\Pi_{\mathrm{nil},1}\rangle_{\natural}=0 .
+\langle\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\rangle_{\natural}=-\tfrac12,\qquad
+\langle\tilde\Pi_{\mathrm{id},1},\vec\Pi_{\mathrm{nil},+}\rangle_{\natural}=\langle\tilde\Pi_{\mathrm{id},1},\vec\Pi_{\mathrm{nil},-}\rangle_{\natural}=0,\qquad
+\langle\tilde\Pi_{\mathrm{id},1}\rangle_{\natural}=\langle\vec\Pi_{\mathrm{nil},+}\rangle_{\natural}=0 .
 $$
 
-So the metric on the Peirce grading is two hyperbolic planes: one spanned by $(\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2})$ and one by $(\vec\Pi_{\mathrm{nil},1},\vec\Pi_{\mathrm{nil},2})$. The corners are the eigenspaces of an idempotent, the form is a duality between complementary corners, and a duality between complementary eigenspaces forces a null basis — it cannot be diagonalised in the corner basis, because each corner is isotropic. That is the structural reason a null tetrad exists at all, and it is stronger than the observation that four null vectors can be found: **the algebra's multiplication basis is null for its own norm, by construction.**
+So the metric on the Peirce grading is two hyperbolic planes: one spanned by $(\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2})$ and one by $(\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-})$. The corners are the eigenspaces of an idempotent, the form is a duality between complementary corners, and a duality between complementary eigenspaces forces a null basis — it cannot be diagonalised in the corner basis, because each corner is isotropic. That is the structural reason a null tetrad exists at all, and it is stronger than the observation that four null vectors can be found: **the algebra's multiplication basis is null for its own norm, by construction.**
 
 ## The Trace Separates Idempotents from Nilpotents
 
 Four arbitrary null directions do not make a Peirce basis. The separation is a trace, and it costs one line.
 
-The four corners carry traces $\mathrm{tr}\,\tilde\Pi_{\mathrm{id},1}=\mathrm{tr}\,\tilde\Pi_{\mathrm{id},2}=1$ and $\mathrm{tr}\,\vec\Pi_{\mathrm{nil},1}=\mathrm{tr}\,\vec\Pi_{\mathrm{nil},2}=0$; in the matrix image these are the traces of $E_{11},E_{22},E_{12},E_{21}$. So the trace splits the tetrad into two legs of weight one and two legs of weight zero, and the split is invariant: no change of basis inside the algebra moves a trace-one element to trace zero. Equivalently, the corner condition is
+The four corners carry traces $\mathrm{tr}\,\tilde\Pi_{\mathrm{id},1}=\mathrm{tr}\,\tilde\Pi_{\mathrm{id},2}=1$ and $\mathrm{tr}\,\vec\Pi_{\mathrm{nil},+}=\mathrm{tr}\,\vec\Pi_{\mathrm{nil},-}=0$; in the matrix image these are the traces of $E_{11},E_{22},E_{12},E_{21}$. So the trace splits the tetrad into two legs of weight one and two legs of weight zero, and the split is invariant: no change of basis inside the algebra moves a trace-one element to trace zero. Equivalently, the corner condition is
 
 $$
 \tilde Q^{2}=\sigma\tilde Q \iff \tilde Q \text{ is a scaled idempotent},\qquad
@@ -214,7 +214,7 @@ by *The Topology of the Zero-Divisor Cone*. Read against the previous paragraph,
 
 The tetrad is often described as informational, because the idempotents are. That is half true and the half that is false matters.
 
-The idempotents are Hermitian: $\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$, so they lie in $\mathbb{B}_{\Psi}$. The nilpotents do not: $\vec\Pi_{\mathrm{nil},1}^{*}=\vec\Pi_{\mathrm{nil},2}$ and $\vec\Pi_{\mathrm{nil},2}^{*}=\vec\Pi_{\mathrm{nil},1}$, so star exchanges them and neither is an eigenvector. The tetrad legs are material: on the explicit legs, $\star l=-l$, $\star n=-n$, $\star m=-\bar m$, $\star\bar m=-m$, so $l$ and $n$ have star eigenvalue $-1$ and lie in $\mathbb{B}_{\Phi}$, while $m$ and $\bar m$ lie in neither sector and are exchanged by star up to sign.
+The idempotents are Hermitian: $\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$, so they lie in $\mathbb{B}_{\Psi}$. The nilpotents do not: $\vec\Pi_{\mathrm{nil},+}^{*}=\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},-}^{*}=\vec\Pi_{\mathrm{nil},+}$, so star exchanges them and neither is an eigenvector. The tetrad legs are material: on the explicit legs, $\star l=-l$, $\star n=-n$, $\star m=-\bar m$, $\star\bar m=-m$, so $l$ and $n$ have star eigenvalue $-1$ and lie in $\mathbb{B}_{\Phi}$, while $m$ and $\bar m$ lie in neither sector and are exchanged by star up to sign.
 
 The factor $\sqrt2\,i$ is therefore doing work. A projector is Hermitian; multiplying by $i$ makes it anti-Hermitian; the tetrad leg is material precisely because of that factor. **The same $i$ that makes a boost generator Hermitian in the derivative article makes a projector into a real light ray.** Without it there is no real null vector anywhere in the construction, and a version of the tetrad written with Hermitian projectors would be a complex null frame with no real legs at all.
 
@@ -270,6 +270,22 @@ $$
 the form $g^{T}\epsilon\,g = \epsilon$ of the read list; it is exactly this normalization, and not the choice of basis, that produces $l\cdot n = -1$ and $m\cdot\bar m = +1$.
 
 The construction is not tied to the basis dyad. For any dyad with $\varepsilon(o,o')=1$ the four legs defined by (8) are null, satisfy $l\cdot n=-1$ and $m\cdot\bar m=+1$, and have all mixed products zero; this was checked symbolically for a general complex dyad, and independently on the explicit real dyad $o=(2,1)$, $o'=(3,2)$, whose symplectic product is $2\cdot2-1\cdot3=1$. That second dyad was chosen for the check rather than being the one that suggested the construction, and the inner products came out as in (1) on it. For the physical tetrad (2), in which the dyad is real, $\bar m$ is the complex conjugate of $m$; a complex dyad (a spin-boost of the frame) complexifies the legs while leaving the inner products (1) unchanged.
+
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the null direction of the tetrad's flagpole, and the projection read is the spin weight.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Further Reading
 

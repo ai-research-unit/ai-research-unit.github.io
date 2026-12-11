@@ -141,7 +141,7 @@ The QED row is the one that shows why the truncation is a stage. The classical a
 The three lists above are cut, and the cut needs a number that orders what is left; that number is the grading. A grading assigns to each coupling a power of the ordering parameter, and to each diagram the sum of its vertices' powers.
 
 $$
-\text{order of a diagram}=\sum_{\imath \nu_i V_i ,
+\text{order of a diagram}=\sum_i \nu_i V_i ,
 \qquad \nu_i \text{ the power carried by } g_i .
 $$
 

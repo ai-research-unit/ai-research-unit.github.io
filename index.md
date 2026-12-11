@@ -180,6 +180,8 @@ Next: whether a cross-sector coupling can be given a field and an action, whethe
 
 The framework is offered as a structural intuition: two natural subspaces of one algebra, one material and one informational, and $\mathbb{B}$ as the home in which both theories are already expressed. The local speed of light $c=1/\sqrt{\epsilon\mu}$ is the local scale of the complex structure. Since the coefficients are lengths, that scale does not appear in the element; it appears in the conversion $t=q'_t/c$ and in the numbers a clock and a ruler report.
 
+**The chain has one home.** The passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this introduction names it and does not restate it.
+
 ## Summary
 
 The framework is stated in one sentence: the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ is the common biquaternion space of relativity and quantum physics, and its two natural real subspaces carry the two theories. The **anti-Hermitian subspace** $\mathbb{B}_{\Phi}$ carries the four-vectors of relativity, the material sector, in the coordinates $(i q'_t,q_x,q_y,q_z)$; the **Hermitian subspace** $\mathbb{B}_{\Psi}$ carries the operator algebra of quantum physics, the informational sector, in the coordinates $(q_t,i q'_{x},i q'_{y},i q'_{z})$. Multiplication by $i$ exchanges the two.

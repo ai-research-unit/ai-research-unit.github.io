@@ -27,7 +27,7 @@ of complex dimension $2(2-r)$ with $r=\mathrm{rank}\,\tilde\varsigma_{\Psi}$. So
 
 ### 4. The single-mode vacuum: cyclic, and not separating
 
-For $\tilde\varsigma_{\Psi}=\tilde\Pi_{\mathrm{id},+}$ the GNS space is the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}^{2}$, the minimal left ideal and one-particle module, with $\Omega=[e_{t}]$ and irreducible left multiplication; the cyclicity is realized concretely by the ladder, the classes $\Omega=[e_{t}]$ and $\vec\Pi_{\mathrm{nil},y}\Omega=[\vec\Pi_{\mathrm{nil},y}]$ being orthonormal ($\langle e_{t},e_{t}\rangle=\langle\vec\Pi_{\mathrm{nil},y},\vec\Pi_{\mathrm{nil},y}\rangle=1$, $\langle e_{t},\vec\Pi_{\mathrm{nil},y}\rangle=0$) and spanning the module — the finite shadow of Reeh–Schlieder cyclicity. The radical, however, is not trivial, and its explicit element is the annihilation operator:
+For $\tilde\varsigma_{\Psi}=\tilde\Pi_{\mathrm{id},+}$ the GNS space is the carrier's closure $\mathbb{B}\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}^{2}$, the minimal left ideal and one-particle module, with $\Omega=[e_{t}]$ and irreducible left multiplication; the cyclicity is realized concretely by the ladder, the classes $\Omega=[e_{t}]$ and $\vec\Pi_{\mathrm{nil},y}\Omega=[\vec\Pi_{\mathrm{nil},y}]$ being orthonormal ($\langle e_{t},e_{t}\rangle=\langle\vec\Pi_{\mathrm{nil},y},\vec\Pi_{\mathrm{nil},y}\rangle=1$, $\langle e_{t},\vec\Pi_{\mathrm{nil},y}\rangle=0$) and spanning the module — the finite shadow of Reeh–Schlieder cyclicity. The radical, however, is not trivial, and its explicit element is the annihilation operator:
 
 $$
 \bigl\langle\Omega\bigl\lvert\pi(\vec\Pi_{\mathrm{nil},x})^{\dagger}\pi(\vec\Pi_{\mathrm{nil},x})\bigr\rvert\Omega\bigr\rangle
@@ -91,3 +91,18 @@ The biquaternion algebra realizes Reeh–Schlieder cyclicity always and separati
 
 Kept: both halves of the theorem with the spectrum-condition and edge-of-the-wedge argument and the concrete $F(x)$; the four consequences and the lemma with its approximability reading; the GNS characterisation with the radical formula, the $2(2-r)$ dimension and the determinant condition; the vacuum's $\mathbb{C}^{2}$ module with the ladder classes, the zero-divisor witness, the $n(n-1)$ radical dimension and the finite-dimension obstruction; the faithful-state model with $\mathbb{C}^{4}$, the modular Hamiltonian, flow, KMS check with $\vec s_{\Psi}=(0.3,-0.2,0.5)$ and the $10^{-14}$ agreement; the $2\pi$ Bisognano–Wichmann remark; and the CAR algebra with both brackets and the field vacuum.
 
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis the state's entropy is read along, and the projection read is the relative entropy.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

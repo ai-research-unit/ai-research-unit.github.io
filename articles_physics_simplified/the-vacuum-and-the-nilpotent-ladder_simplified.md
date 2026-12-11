@@ -60,7 +60,7 @@ the exponential truncating after one term. The matrix is unipotent — every eig
 ### 5. Products: null always, light-ray almost always
 
 $$
-\vec\Pi_{\mathrm{nil},2}\vec\Pi_{\mathrm{nil}}=-\vec\Pi_{\mathrm{nil},2}\cdot\vec\Pi_{\mathrm{nil}}+\vec\Pi_{\mathrm{nil},2}\times\vec\Pi_{\mathrm{nil}},\qquad \Sigma_{00}\cdot\Sigma_{00}\subseteq\{0\}\cup\Sigma_{01}.
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil}}=-\vec\Pi_{\mathrm{nil},-}\cdot\vec\Pi_{\mathrm{nil}}+\vec\Pi_{\mathrm{nil},-}\times\vec\Pi_{\mathrm{nil}},\qquad \Sigma_{00}\cdot\Sigma_{00}\subseteq\{0\}\cup\Sigma_{01}.
 $$
 
 The product is zero exactly when the two isotropic vectors are proportional and otherwise a light-ray element; its scalar part is minus the bilinear pairing and its vector square minus the square of that pairing. So the product of two nilpotents is null in every case and spectrally degenerate in none but the proportional case — the stratum is not closed under multiplication.

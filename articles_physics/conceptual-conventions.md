@@ -31,7 +31,7 @@ These are the algebra, its display and its two sectors, written down, and one wo
 
 ## Unpreferred Concepts
 
-Each concept below is used somewhere in the corpus, and each one brings something the algebra does not contain. The list names the defect. An unpreferred concept is admitted as a display when the article that prints it declares the missing piece once, at the head of the display.
+Each concept below is used somewhere in the corpus, and each one brings something the algebra does not contain. The list names the defect. An unpreferred concept is admitted as a display when the article that prints it declares the missing piece once, at the head of the display. A direction supplied by the problem is not one of these defects: it is a datum, and it is named in the conditional section of the article that uses it, as in [The Dirac Field in a Preferred Spatial Direction](the-dirac-field-in-a-preferred-spatial-direction.html).
 
 - The Pauli matrices of the literature. *The defect:* the array carries a preferred axis, and neither the algebra nor the sentence names it. Isotropy is measured, so the axis is a defect and not a notation.
 - The gamma matrices of the literature. *The defect:* the five basis operators carry a preferred frame, and with it a preferred axis, and the frame is not named. Isotropy is measured, so the frame is a defect and not a notation.

@@ -97,3 +97,19 @@ The biquaternion norm, though zero on the pure states, generates the Fubini–St
 - The article's road map, the full spinor derivative list and the matrix-unit relations $y^{2}=x^{2}=0$, $xy=\tilde\Pi_{\mathrm{id},+}$, $yx=e_t-\tilde\Pi_{\mathrm{id},+}$, the Hopf-connection and Berry-phase aside, the discussion of symmetry, divergence and the three consequences of the hemisphere picture beyond the lines kept, the summary of notation and the further reading.
 
 Kept: the state space and both forms with their inertias, matrix readings and the determinant/trace remark; the idempotent variation with the negative sign and its rationale, the line element and the $\frac14$/area $\pi$, the full spinor derivation and the double-cover reading with the normalisation caveat; the complex structure, $J$-invariance, symplectic form in both forms, curvature $4$, area integral and Kähler potential; the pure-state parametrisations, the transition probability, the three equivalent boundary quantities with the Pythagorean identity, the diameter $\pi/2$, the two-step uniqueness and the $r_0$ scaling; the flat interior form, the Bures formula with both checks, the hemisphere with $3.1\times10^{-14}$ on four hundred pairs, the three numbers $\pi/4$, $\pi/2$ and the $\frac12$ radius, the flat-versus-Bures table, the Jacobian remark and the import disclaimer; and all five disclaimers.
+
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the norm's own splitting, and the projection read is the real part against the imaginary part.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

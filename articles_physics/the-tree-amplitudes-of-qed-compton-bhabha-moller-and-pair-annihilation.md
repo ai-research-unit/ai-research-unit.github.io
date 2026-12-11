@@ -31,7 +31,7 @@ i\mathcal M=(-iϙ)^{2}\,(\text{a spinor string})\,(\text{a propagator}),
 \qquad
 \overline{|\mathcal M|^{2}}\ \text{a polynomial in }s,t,u,
 \qquad
-s+t+u=\sum_{\imath m_i^{2}
+s+t+u=\sum_i m_i^{2}
 \;}
 $$
 

@@ -64,7 +64,7 @@ $$
 \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}
 = \sum_{\imath,\jmath} e_{\imath} e_{\jmath}^{*}\,\partial^2/\partial R_{\imath}\partial R_{\jmath}
 = \sum_{\imath} e_{\imath} e_{\imath}^{*}\,\partial^2/\partial R_{\imath}^2
-+ \sum_{\imath \neq \jmath} e_{\imath} e_{\jmath}^{*}\,\partial^2/\partial R_{\imath}\partial R_{\jmath} .
++ \sum_{i\neq \jmath} e_{\imath} e_{\jmath}^{*}\,\partial^2/\partial R_{\imath}\partial R_{\jmath} .
 $$
 On the diagonal $e_{\imath} e_{\imath}^{*} = e_t$ for every $\mu$: for $\mu = 0$ this is $e_t e_t = e_t$, and for $\mu = k$ it is $\vec e_{\imath}(-\vec e_{\imath}) = -\vec e_{\imath}^2 = e_t$. On the off-diagonal the products are basis bivectors, $e_t \vec e_{\imath}^{*} = -\vec e_{\imath}$ and $\vec e_j \vec e_{\imath}^{*} = -\vec e_j \vec e_{\imath}$ for $j \neq k$, and the coefficient $\partial^2/\partial R_{\imath}\partial R_{\jmath}$ is symmetric in ${\imath},\jmath$ while the bivector part is antisymmetric. The off-diagonal sum therefore vanishes, and
 $$
@@ -398,6 +398,22 @@ which is exactly the definition of the material sector. Its $i$-multiple lies in
 A last structural remark ties the kernel theory to the algebra's null cone. The massless symbol vanishes on $\{\langle\tilde P_{\Phi}\rangle_{\natural} = 0\}$, the zero-divisor cone, and the causal kernels are supported on exactly the corresponding cone in position space. The algebra's zero divisors, its projective geometry, and the light-cone structure are the subject of the companion articles on the null quadric; for the operator theory the point is that the characteristic cone of $\Box_\Phi$ is the algebra's null cone, so that the propagation described by these Green's functions is the propagation of the biquaternion norm's zero set. That identification — the light cone *is* the zero-divisor cone — is what makes the framework's causal structure algebraic rather than postulated.
 
 **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the Green's functions are functions on the algebra, and the display is one coordinate form of them.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector, and they are the coordinates in which this article's objects are printed. The scalar d'Alembertian is the quaternion norm of the gradient and does not move with the frame; only its printed form does.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 

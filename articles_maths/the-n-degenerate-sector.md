@@ -185,26 +185,26 @@ whose underlying real manifold is $S^2\times S^2$, and the punctured cone is a $
 **The chart.** The reading uses the standard Peirce basis of the pair $\tilde\Pi_{\mathrm{id},\pm}$, that is the two mixed units
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=\tfrac{1}{2}(i\vec e_x-\vec e_y),\qquad
-\vec\Pi_{\mathrm{nil},-+}=\tfrac{1}{2}(i\vec e_x+\vec e_y),
+\vec\Pi_{\mathrm{nil},+}=\tfrac{1}{2}(i\vec e_x-\vec e_y),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac{1}{2}(i\vec e_x+\vec e_y),
 $$
 
-of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. Both are nilpotent, each idempotent is the product of the two in one order, and every element has the unique expansion $\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},++Q}{}_{+-}\vec\Pi_{\mathrm{nil},+-}+Q_{-+}\vec\Pi_{\mathrm{nil},-+}+Q_{--}\tilde\Pi_{\mathrm{id},-}$ in the **Peirce coordinates** $Q_{st}$.
+of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. Both are nilpotent, each idempotent is the product of the two in one order, and every element has the unique expansion $\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},++Q}{}_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-}$ in the **Peirce coordinates** $Q_{st}$.
 
-**The two spaces.** Every point of the punctured cone is a product of two elements of a plane, one taken on the left and one on the right. The **spinor space** is the Peirce carrier $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, with basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-+})$. The **co-spinor space** is the row space
+**The two spaces.** Every point of the punctured cone is a product of two elements of a plane, one taken on the left and one on the right. The **spinor space** is the Peirce carrier $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, with basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$. The **co-spinor space** is the row space
 
 $$
 S_{+}^{\vee}=\tilde\Pi_{\mathrm{id},+}\mathbb{B},
 $$
 
-with basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+-})$ and the same complex dimension two. A spinor and a co-spinor are
+with basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ and the same complex dimension two. A spinor and a co-spinor are
 
 $$
-Ξ_{\mathrm{wfn}}=Ξ_{\mathrm{wfn},1}\tilde\Pi_{\mathrm{id},+}+Ξ_{\mathrm{wfn},2}\vec\Pi_{\mathrm{nil},-+},\qquad
-\chi=\chi_{1}\tilde\Pi_{\mathrm{id},+}+\chi_{2}\vec\Pi_{\mathrm{nil},+-},
+Ξ_{\mathrm{wfn}}=Ξ_{\mathrm{wfn},1}\tilde\Pi_{\mathrm{id},+}+Ξ_{\mathrm{wfn},2}\vec\Pi_{\mathrm{nil},-},\qquad
+\chi=\chi_{1}\tilde\Pi_{\mathrm{id},+}+\chi_{2}\vec\Pi_{\mathrm{nil},+},
 $$
 
-with complex coefficients. The products needed below are $\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-+}$, $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},-}$, and the two vanishing products $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_{\mathrm{id},+}=0$.
+with complex coefficients. The products needed below are $\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$, and the two vanishing products $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}=0$.
 
 **Proposition (the cone is the product set).** The set $\{Ξ_{\mathrm{wfn}}\chi:Ξ_{\mathrm{wfn}}\in S_{+},\chi\in S_{+}^{\vee}\}$ is exactly the cone $\mathcal{N}$.
 
@@ -485,7 +485,7 @@ The polar decomposition survives on the cone in degenerate form: the Hermitian f
 | $\tilde\Pi_{\mathrm{id},\pm}=\frac{1}{2}(e_t\pm i\vec e_z)$ | the standard orthogonal idempotents |
 | $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | the spinor space, the Peirce carrier |
 | $S_{+}^{\vee}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$ | the co-spinor space, its row space |
-| $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ | the mixed units of the Peirce basis |
+| $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ | the mixed units of the Peirce basis |
 | $\varepsilon(\chi,Ξ_{\mathrm{wfn}})$ | the contraction, $\chiΞ_{\mathrm{wfn}}=\varepsilon(\chi,Ξ_{\mathrm{wfn}})\tilde\Pi_{\mathrm{id},+}$ |
 | $Q_{st}$ | the Peirce coordinates of $\tilde Q$ |
 | $\mathsf{M}_2(\tilde Q)=uv^{\mathsf{T}}$ | the rank-one matrix model |

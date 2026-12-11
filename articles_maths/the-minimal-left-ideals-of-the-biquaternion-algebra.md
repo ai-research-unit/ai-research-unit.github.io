@@ -10,6 +10,8 @@ The idempotents themselves, their classes and their Peirce decompositions are *T
 
 Nothing below is a statement of physics. The elements are written $\tilde Q$ with coefficients $Q_t,Q_x,Q_y,Q_z$, the axis $\vec u$ is a unit real vector, and $\vec e_x,\vec e_y,\vec e_z$ are the pure quaternion units.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+
 ## The Idempotents at an Axis
 
 **Definition.** For a unit real vector $\vec u$ put
@@ -52,15 +54,15 @@ $$
 **Proposition (ideal, dimension, basis).** $S_{\pm}$ is a left ideal of $\mathbb{B}$, of real dimension $4$ and complex dimension $2$, with $\mathbb{C}$-basis
 
 $$
-S_{+}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-+}\bigr\},\qquad
-S_{-}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},-},\ \vec\Pi_{\mathrm{nil},+-}\bigr\},
+S_{+}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-}\bigr\},\qquad
+S_{-}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},-},\ \vec\Pi_{\mathrm{nil},+}\bigr\},
 $$
 
 where
 
 $$
-\vec\Pi_{\mathrm{nil},-+}(\vec u)=\tfrac12\bigl(i\vec a+\vec b\bigr),\qquad
-\vec\Pi_{\mathrm{nil},+-}(\vec u)=\tfrac12\bigl(i\vec a-\vec b\bigr)
+\vec\Pi_{\mathrm{nil},-}(\vec u)=\tfrac12\bigl(i\vec a+\vec b\bigr),\qquad
+\vec\Pi_{\mathrm{nil},+}(\vec u)=\tfrac12\bigl(i\vec a-\vec b\bigr)
 $$
 
 for unit real vectors $\vec a,\vec b$ that complete $\vec u$ to a right-handed orthonormal triple.
@@ -69,12 +71,12 @@ for unit real vectors $\vec a,\vec b$ that complete $\vec u$ to a right-handed o
 
 $$
 e_t\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec e_x\tilde\Pi_{\mathrm{id},+}=-i\vec\Pi_{\mathrm{nil},-+},\qquad
-\vec e_y\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec e_x\tilde\Pi_{\mathrm{id},+}=-i\vec\Pi_{\mathrm{nil},-},\qquad
+\vec e_y\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-},\qquad
 \vec e_z\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+},
 $$
 
-so the four real spanning vectors lie in the complex span of $\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},-+}$, which is therefore the whole ideal and has complex dimension $2$. The general axis follows by the transitivity of the conjugation by the unit real quaternions, and the same computation with $\tilde\Pi_{\mathrm{id},-}$ gives $S_{-}$.
+so the four real spanning vectors lie in the complex span of $\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},-}$, which is therefore the whole ideal and has complex dimension $2$. The general axis follows by the transitivity of the conjugation by the unit real quaternions, and the same computation with $\tilde\Pi_{\mathrm{id},-}$ gives $S_{-}$.
 
 **Example (the model ideals).** At $\vec u=\vec e_z$,
 
@@ -105,7 +107,7 @@ the first-column and the second-column matrices. Each is a two-dimensional compl
 
 **Corollary (dimensions).** $4+4=8$ over $\mathbb{R}$ and $2+2=4$ over $\mathbb{C}$; the two summands have equal dimension, and the decomposition is a splitting of the regular module into two copies of one simple module.
 
-**Remark (the two copies are isomorphic, not equal).** $S_{+}$ and $S_{-}$ are isomorphic as left modules: right multiplication by the companion nilpotent $\vec\Pi_{\mathrm{nil},+-}$ carries $S_{+}$ into $S_{-}$, it does not vanish, and a nonzero map of simple modules is an isomorphism. The two remain distinct subspaces of the same algebra. *The Companion Nilpotents of the Biquaternion Algebra* gives the maps explicitly.
+**Remark (the two copies are isomorphic, not equal).** $S_{+}$ and $S_{-}$ are isomorphic as left modules: right multiplication by the companion nilpotent $\vec\Pi_{\mathrm{nil},+}$ carries $S_{+}$ into $S_{-}$, it does not vanish, and a nonzero map of simple modules is an isomorphism. The two remain distinct subspaces of the same algebra. *The Companion Nilpotents of the Biquaternion Algebra* gives the maps explicitly.
 
 ## The Lattice of Left Ideals
 
@@ -159,7 +161,7 @@ The algebra splits as $\mathbb{B}=S_{+}\oplus S_{-}$ into two copies of one simp
 |---|---|
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$ | the complementary idempotents at the axis $\vec u$ |
 | $S_{\pm}(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ | the minimal left ideals |
-| $\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-}$ | the companion nilpotents, the second basis vector of each ideal |
+| $\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+}$ | the companion nilpotents, the second basis vector of each ideal |
 | $I_W$ | the left ideal of the matrices whose image lies in $W$ |
 | $\mathbb{C}^2$ | the defining module, the type of the two ideals |
 | simple algebra | an algebra whose only two-sided ideals are $0$ and the algebra |

@@ -5962,6 +5962,9 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/the-free-dirac-equation-in-biquaternionic-form.html">The Free Dirac Equation in Biquaternionic Form</a>
 <!-- the free equation derived and not quoted, with the potentials left to their own articles: the gradient and its conjugate, the two readings of the letters and why the factor reading is the one with solutions; the mass as a right multiplier; the massless member's identity with the Maxwell kernel; parity and the pairing; the letters not defined by idempotents; the approaches the equation does not need; the older display kept in its tagged section. -->
 
+<a href="articles_physics/the-dirac-field-in-a-preferred-spatial-direction.html">The Dirac Field in a Preferred Spatial Direction: The Oriented Orthonormal Basis and the Peirce Basis</a>
+<!-- the equation above the banner and the direction below it: the chiral pair in the algebra with the field an element of $\mathbb{B}$, the operator a left multiplier and the mass the coupling of the two values; the one axis the value test costs; then the conditional section, with the four Hermitian units and the dispersion relation in the oriented orthonormal basis, and the two projectors, two nilpotents, ideals, $2+2$, spinor and bispinor spaces and the creation/annihilation pair in the Peirce basis, all at residual $0$; the mass not supplied by the direction, the isotropy statement kept, and no gamma matrices. -->
+
 ### The Solutions
 
 <a href="articles_physics/degenerate-solutions-of-the-biquaternionic-proca-equation.html">Degenerate Solutions of the Biquaternionic Proca Equation</a>

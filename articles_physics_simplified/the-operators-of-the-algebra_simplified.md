@@ -11,6 +11,8 @@ $$
 
 — the three shapes fill the operator space in a ladder of dimensions, the two-sided set is a cone and not a subspace whose distance from the whole space is measured by one number (the length), and the side of an operator is a coordinate of the operator and not a grading of it.
 
+**The display is cited, not built.** The one display here that names the idempotents and the nilpotents is read through the passage stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html).
+
 ## The Load-Bearing Ideas
 
 ### 1. The three shapes, their laws and their ranks

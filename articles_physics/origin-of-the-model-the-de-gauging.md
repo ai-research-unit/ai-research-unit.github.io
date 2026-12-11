@@ -107,7 +107,7 @@ $$
 +\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu+\cdots,\\
 \mathcal L_{1/2\otimes0}
-&=-\sum_{\imath m_i\bar{\tilde{Ξ}}_i\tilde{Ξ}_i-\sum_{\imath\frac{m_i}{v}h\bar{\tilde{Ξ}}_i\tilde{Ξ}_i,\\
+&=-\sum_i m_i\bar{\tilde{Ξ}}_i\tilde{Ξ}_i-\sum_{\imath\frac{m_i}{v}h\bar{\tilde{Ξ}}_i\tilde{Ξ}_i,\\
 \mathcal L_{1,\mathrm{top}}
 &=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}

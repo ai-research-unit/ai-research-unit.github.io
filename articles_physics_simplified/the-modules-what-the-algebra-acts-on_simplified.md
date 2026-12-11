@@ -72,7 +72,7 @@ $$
 and every negative spinor the mirror form; $a$ is the diagonal part and $\jmath_+$ the nilpotent part, both intrinsic, while the coordinate $c$ of $\jmath_+$ in a chosen basis is not. The ladder has two rungs:
 
 $$
-\vec\Pi_{\mathrm{nil},+-}Ξ_{\mathrm{wfn},+}=c\,\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},-+}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-+},
+\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=c\,\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-},
 $$
 
 so one nilpotent keeps the mixed part and kills the diagonal part, the other does the reverse; both are square-zero and the two composites are the projections onto the two lines. Why the cap is two is module-theoretic: a spinor space is two complex lines, a rung is a map between two lines, so there are two steps and a third would have to leave the carrier.
@@ -151,3 +151,18 @@ The algebra acting on itself gives one simple two-complex-dimensional module rep
 
 Kept: the regular-module table with Artinian, semisimple, simple and length; the endomorphism and bimodule-endomorphism statements; the ideal lattice with the real-dimension-four minimal ideals; the base-field-independence argument; the annihilator statement for nilpotent and non-nilpotent zero divisors; the simple module with $\dim_{\mathbb{C}}S=2$, the free-iff-even parity, the real-structure criterion and the Morita equivalence with doubled dimensions; the spinor split, the intrinsic form, the two rungs with their cap reason, the representative action with $a'=a$, $c'=t^{-1}c$ and the norm $\tfrac12(|a|^{2}+|c|^{2})$ under $|t|=1$; the star's right-index grouping; the invisible Pauli splitting with the $\vec n$ test and the grading $-iR_{\vec e_z}$; the unpolarized form, Gram matrix, $10+6$ split and swap; and the projective-line category with its Möbius action, Borel stabiliser, the $t\mapsto-1/\bar t$ no-fixed-point result and the celestial-sphere boundary.
 
+## Situation in Case of a Preferred Spatial Direction
+
+**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the module's own decomposition, and the projection read is the carrier.
+
+### The Oriented Orthonormal Basis
+
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.
+
+### The Peirce Basis
+
+**This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

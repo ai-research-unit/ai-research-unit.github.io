@@ -137,7 +137,7 @@ No nilpotent is an exponential. The norm of every exponential is $e^{2X_t}$ and 
 The stratum is not closed under multiplication, and where the product goes is decided by one scalar.
 
 $$
-\vec\Pi_{\mathrm{nil},2}\vec\Pi_{\mathrm{nil}}=-\vec\Pi_{\mathrm{nil},2}\cdot\vec\Pi_{\mathrm{nil}}+\vec\Pi_{\mathrm{nil},2}\times\vec\Pi_{\mathrm{nil}},
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil}}=-\vec\Pi_{\mathrm{nil},-}\cdot\vec\Pi_{\mathrm{nil}}+\vec\Pi_{\mathrm{nil},-}\times\vec\Pi_{\mathrm{nil}},
 \qquad
 \Sigma_{00}\cdot\Sigma_{00}\subseteq\{0\}\cup\Sigma_{01}.
 $$
@@ -852,7 +852,7 @@ The four strata are strata of one algebra and not four algebras. The partition i
 | the exponential | $e^{\theta\tilde Q}=e_t+\theta\tilde Q$ exactly; unipotent; determinant $1$; trace $4$ |
 | the Hermitian norm | $1+\theta^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}$; an invertible element at every parameter and never a bounded one |
 | no logarithm | $N(e^{X})=e^{2X_t}\neq0$; the stratum is disjoint from the image of the exponential |
-| the products | $\operatorname{Sc}(\vec\Pi_{\mathrm{nil},2}\vec\Pi_{\mathrm{nil}})=-\vec\Pi_{\mathrm{nil},2}\cdot\vec\Pi_{\mathrm{nil}}$, $B^{2}(\vec\Pi_{\mathrm{nil},2}\vec\Pi_{\mathrm{nil}})=-(\vec\Pi_{\mathrm{nil},2}\cdot\vec\Pi_{\mathrm{nil}})^{2}$; the product lies in $\{0\}\cup\Sigma_{01}$ |
+| the products | $\operatorname{Sc}(\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil}})=-\vec\Pi_{\mathrm{nil},-}\cdot\vec\Pi_{\mathrm{nil}}$, $B^{2}(\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil}})=-(\vec\Pi_{\mathrm{nil},-}\cdot\vec\Pi_{\mathrm{nil}})^{2}$; the product lies in $\{0\}\cup\Sigma_{01}$ |
 | the null field | $\tilde F^{2}=(I_1+2icI_2)e_t$; $\tilde F^{2}=0$ exactly when $\lvert\vec E\rvert=c\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$ |
 | the count | six real data minus two conditions; amplitude, direction, polarisation |
 | the scale | modulus is the amplitude; argument is the duality angle $\vec E\mapsto\vec E\cos\omicron_{\mathrm{ang}}-c\vec B\sin\omicron_{\mathrm{ang}}$ |

@@ -40,7 +40,7 @@ with $Q_t$ the scalar coefficient and $\vec Q$ the vector part. The index is two
 An idempotent generates a left ideal,
 
 $$
-S_{\pm}(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad S_{+}=\operatorname{span}_{\mathbb{C}}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-+}\},\qquad S_{-}=\operatorname{span}_{\mathbb{C}}\{\tilde\Pi_{\mathrm{id},-},\vec\Pi_{\mathrm{nil},+-}\},
+S_{\pm}(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad S_{+}=\operatorname{span}_{\mathbb{C}}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\},\qquad S_{-}=\operatorname{span}_{\mathbb{C}}\{\tilde\Pi_{\mathrm{id},-},\vec\Pi_{\mathrm{nil},+}\},
 $$
 
 each of four real dimensions, two complex, and minimal: no left subideal other than $0$ and itself, and every nonzero element generates it. The algebra is the direct sum
@@ -74,13 +74,13 @@ The failure is forced: a multiplicative functional onto $\mathbb{C}$ would have 
 The basis, and its redundancy. One point in each mixed line completes the cut:
 
 $$
-\mathcal{B}(\vec u)=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},-}),\qquad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec a+\vec b),\qquad \vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec a-\vec b),
+\mathcal{B}(\vec u)=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-}),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec a+\vec b),\qquad \vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec a-\vec b),
 $$
 
 with $\vec a,\vec b$ unit real vectors completing $\vec u$ to a right-handed orthonormal triple; the nilpotents square to zero and their two products return the idempotents. Bases of one family form a torsor under a one-parameter complex representative,
 
 $$
-\vec\Pi_{\mathrm{nil}}'{}_{+-}=t^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-+}=t\,\vec\Pi_{\mathrm{nil},-+},\qquad t\in\mathbb{C}^{\times},
+\vec\Pi_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-}=t\,\vec\Pi_{\mathrm{nil},-},\qquad t\in\mathbb{C}^{\times},
 $$
 
 two real parameters, no basis distinguished: the modulus rescales the two nilpotent directions reciprocally, the argument rotates them, and the product normalisation fixes the product of the scalings while leaving their ratio free — that ratio freedom is the ray freedom of a state vector. The whole idempotent basis has vanishing norm, all four elements being rank one in the matrix model where the norm is the determinant, so the basis of a measurement is a basis of the null cone.

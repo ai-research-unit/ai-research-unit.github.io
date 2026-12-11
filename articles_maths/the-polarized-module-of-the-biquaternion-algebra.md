@@ -14,6 +14,8 @@
 
 **Conventions.** The algebra and the notation are those of *The Unpolarized Module of the Biquaternion Algebra*, §*Introduction*: $\mathbb{B}$ with basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the central $i$, and $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ the standard pair of a complete family. The word *spinor* is the name of an element of one of the two carriers and carries no physical claim.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+
 ## The Two Minimal Left Ideals
 
 **The two spinor spaces are left ideals, they are minimal, and the algebra is their direct sum as a left module.**
@@ -91,7 +93,7 @@ $$
 
 so the projector itself is the whole Hermitian part of its own spinor space, and the anti-Hermitian part is its $i$-multiple — the same line, moved across the split by the central $i$.
 
-**Proof.** An element of $S_{+}$ is $X=\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec\Pi_{\mathrm{nil},-+}$ with $\alpha,\beta\in\mathbb{C}$. Its star is $X^{*}=\bar\alpha\tilde\Pi_{\mathrm{id},+}+\bar\beta\vec\Pi_{\mathrm{nil},+-}$, since the star fixes the projector and exchanges the two mixed units. The three elements $\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ are independent, so $X^{*}=X$ forces $\beta=0$ and $\bar\alpha=\alpha$, and $X^{*}=-X$ forces $\beta=0$ and $\bar\alpha=-\alpha$. The same argument with the signs exchanged gives $S_{-}$. $\square$
+**Proof.** An element of $S_{+}$ is $X=\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec\Pi_{\mathrm{nil},-}$ with $\alpha,\beta\in\mathbb{C}$. Its star is $X^{*}=\bar\alpha\tilde\Pi_{\mathrm{id},+}+\bar\beta\vec\Pi_{\mathrm{nil},+}$, since the star fixes the projector and exchanges the two mixed units. The three elements $\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ are independent, so $X^{*}=X$ forces $\beta=0$ and $\bar\alpha=\alpha$, and $X^{*}=-X$ forces $\beta=0$ and $\bar\alpha=-\alpha$. The same argument with the signs exchanged gives $S_{-}$. $\square$
 
 **The consequence for the reading of the algebra.** $\mathbb{B}_{\Psi}$ holds the observables and the generators of the spinor spaces, and the spinor spaces themselves straddle both halves equally. The honest form of the statement is two-part: the idempotents that build $S_{\pm}$ are elements of $\mathbb{B}_{\Psi}$, and the spaces they build are not subspaces of it. Everything a measurement can be is Hermitian; everything a state vector is, is not.
 
@@ -126,54 +128,54 @@ $$
 
 The coefficient $a$ is the scalar such that $\tilde\Pi_{\mathrm{id},+}Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}$, and $\nu_{+}=Ξ_{\mathrm{wfn},+}-a\tilde\Pi_{\mathrm{id},+}$ is the nilpotent part. The coefficient $d$ is the scalar such that $\tilde\Pi_{\mathrm{id},-}Ξ_{\mathrm{wfn},-}=d\tilde\Pi_{\mathrm{id},-}$, and $\nu_{-}=Ξ_{\mathrm{wfn},-}-d\tilde\Pi_{\mathrm{id},-}$ is the nilpotent part. The coefficients and the elements $\nu_{\pm}$ are intrinsic; the coordinates of $\nu_{\pm}$ in a chosen mixed line are not.
 
-**The adapted bases.** A Peirce basis $\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},-}$ gives the bases
+**The adapted bases.** A Peirce basis $\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}$ gives the bases
 
 $$
-(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-+})\ \text{of}\ S_{+},\qquad
-(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},-})\ \text{of}\ S_{-}.
+(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})\ \text{of}\ S_{+},\qquad
+(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})\ \text{of}\ S_{-}.
 $$
 
 In these bases,
 
 $$
-Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-+},\qquad
-Ξ_{\mathrm{wfn},-}=b\vec\Pi_{\mathrm{nil},+-}+d\tilde\Pi_{\mathrm{id},-}.
+Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-},\qquad
+Ξ_{\mathrm{wfn},-}=b\vec\Pi_{\mathrm{nil},+}+d\tilde\Pi_{\mathrm{id},-}.
 $$
 
 The numbers $a,c$ and $b,d$ are the Peirce coordinates of the two spinors in the adapted basis. The basis is not canonical; the family is.
 
 ## The Ladder
 
-**Proposition.** Let $\vec\Pi_{\mathrm{nil},+-}$ and $\vec\Pi_{\mathrm{nil},-+}$ be the mixed units of a Peirce basis. Left multiplication by $\vec\Pi_{\mathrm{nil},+-}$ maps $S_{+}$ onto $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and annihilates $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$; left multiplication by $\vec\Pi_{\mathrm{nil},-+}$ maps $S_{+}$ onto $\mathbb{B}_{-+}$ and annihilates $\mathbb{B}_{-+}$. On coordinates,
+**Proposition.** Let $\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$ be the mixed units of a Peirce basis. Left multiplication by $\vec\Pi_{\mathrm{nil},+}$ maps $S_{+}$ onto $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and annihilates $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$; left multiplication by $\vec\Pi_{\mathrm{nil},-}$ maps $S_{+}$ onto $\mathbb{B}_{-+}$ and annihilates $\mathbb{B}_{-+}$. On coordinates,
 
 $$
-\vec\Pi_{\mathrm{nil},+-}Ξ_{\mathrm{wfn},+}=\vec\Pi_{\mathrm{nil},+-}(a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-+})=c\tilde\Pi_{\mathrm{id},+},
+\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=\vec\Pi_{\mathrm{nil},+}(a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-})=c\tilde\Pi_{\mathrm{id},+},
 $$
 
 $$
-\vec\Pi_{\mathrm{nil},-+}Ξ_{\mathrm{wfn},+}=\vec\Pi_{\mathrm{nil},-+}(a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-+})=a\vec\Pi_{\mathrm{nil},-+}.
+\vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=\vec\Pi_{\mathrm{nil},-}(a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-})=a\vec\Pi_{\mathrm{nil},-}.
 $$
 
-**Proof.** The corner rule gives $\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_{\mathrm{id},+}=0$, $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-+}$ and $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},-+}=0$. The two displayed formulas follow.
+**Proof.** The corner rule gives $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}=0$, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}=0$. The two displayed formulas follow.
 
 **The composites are the projections.** Using the products of the basis,
 
 $$
-\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+}.
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}.
 $$
 
-Therefore left multiplication by $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}$ is the projection of $S_{+}$ onto $\mathbb{B}_{-+}$, and left multiplication by $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}$ is the projection of $S_{+}$ onto $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$. Each composite is idempotent; neither is the identity on $S_{+}$. The two maps are the two steps of the ladder.
+Therefore left multiplication by $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ is the projection of $S_{+}$ onto $\mathbb{B}_{-+}$, and left multiplication by $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ is the projection of $S_{+}$ onto $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$. Each composite is idempotent; neither is the identity on $S_{+}$. The two maps are the two steps of the ladder.
 
-**The normalization is the frame group.** Without the product normalization, the two maps are defined only up to reciprocal scale: if $\vec\Pi_{\mathrm{nil},+-}$ is replaced by $\lambda\vec\Pi_{\mathrm{nil},+-}$, the first map is multiplied by $\lambda$ and the second by $\lambda^{-1}$. The ladder is therefore canonical on the family and frame dependent on the basis, as it must be.
+**The normalization is the frame group.** Without the product normalization, the two maps are defined only up to reciprocal scale: if $\vec\Pi_{\mathrm{nil},+}$ is replaced by $\lambda\vec\Pi_{\mathrm{nil},+}$, the first map is multiplied by $\lambda$ and the second by $\lambda^{-1}$. The ladder is therefore canonical on the family and frame dependent on the basis, as it must be.
 
 ## The Indefinite Form
 
 **The action on coordinates.** Under the basis change of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*,
 
 $$
-\vec\Pi_{\mathrm{nil}}'{}_{+-}=t^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad
-\vec\Pi_{\mathrm{nil}}'{}_{-+}=t\vec\Pi_{\mathrm{nil},-+},\qquad t\in\mathbb{C}^{\times},
+\vec\Pi_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+},\qquad
+\vec\Pi_{\mathrm{nil}}'{}_{-}=t\vec\Pi_{\mathrm{nil},-},\qquad t\in\mathbb{C}^{\times},
 $$
 
 the coordinates transform by
@@ -186,7 +188,7 @@ The diagonal coefficients are frame invariant; the mixed coefficients carry the 
 
 **The frame group is not a symmetry of the spinor.** The frame group is a change of basis of the same family. It does not move the spinor in the algebra; it moves the coordinate description. A statement about a spinor is frame covariant when it is independent of $t$.
 
-**The Hermitian frame group.** If the family and the basis are Hermitian, $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ and $\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},+-}^{*}$, then the allowed frame group is $|t|=1$. The Hermitian norm of a positive spinor is
+**The Hermitian frame group.** If the family and the basis are Hermitian, $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ and $\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},+}^{*}$, then the allowed frame group is $|t|=1$. The Hermitian norm of a positive spinor is
 
 $$
 \mathrm{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})
@@ -211,7 +213,7 @@ $$
 a\in\mathbb{C},\quad \nu_{+}\in\mathbb{B}_{-+},
 $$
 
-with $a$ and $\nu_{+}$ intrinsic. The coordinate $c$ in a chosen basis is not intrinsic: $\nu_{+}=c\vec\Pi_{\mathrm{nil},-+}$ and $c$ is multiplied by $t^{-1}$ under the frame group.
+with $a$ and $\nu_{+}$ intrinsic. The coordinate $c$ in a chosen basis is not intrinsic: $\nu_{+}=c\vec\Pi_{\mathrm{nil},-}$ and $c$ is multiplied by $t^{-1}$ under the frame group.
 
 **The invariant conditions.** The following conditions are independent of the basis:
 
@@ -254,37 +256,37 @@ $$
 
 which in the basis is $Q_{+-}=0$. It sends $S_{-}$ into $S_{-}$ exactly when $\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},+}=0$, which is $Q_{-+}=0$.
 
-**Proof.** For $\zeta=\eta\tilde\Pi_{\mathrm{id},+}\in S_{+}$, $\zeta\tilde Q=\eta\tilde\Pi_{\mathrm{id},+}\tilde Q$. This lies in $S_{+}$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}$, that is when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$. The basis expansion gives $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=Q_{+-}\vec\Pi_{\mathrm{nil},+-}$, so the condition is $Q_{+-}=0$. The proof for $S_{-}$ is the same with the signs exchanged.
+**Proof.** For $\zeta=\eta\tilde\Pi_{\mathrm{id},+}\in S_{+}$, $\zeta\tilde Q=\eta\tilde\Pi_{\mathrm{id},+}\tilde Q$. This lies in $S_{+}$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}$, that is when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$. The basis expansion gives $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=Q_{+-}\vec\Pi_{\mathrm{nil},+}$, so the condition is $Q_{+-}=0$. The proof for $S_{-}$ is the same with the signs exchanged.
 
-**The exchange by the mixed units.** Right multiplication by $\vec\Pi_{\mathrm{nil},+-}$ sends $S_{+}$ onto $S_{-}$ and kills $S_{-}$; right multiplication by $\vec\Pi_{\mathrm{nil},-+}$ sends $S_{-}$ onto $S_{+}$ and kills $S_{+}$:
+**The exchange by the mixed units.** Right multiplication by $\vec\Pi_{\mathrm{nil},+}$ sends $S_{+}$ onto $S_{-}$ and kills $S_{-}$; right multiplication by $\vec\Pi_{\mathrm{nil},-}$ sends $S_{-}$ onto $S_{+}$ and kills $S_{+}$:
 
 $$
-\zeta\in S_{+}\longmapsto\zeta\vec\Pi_{\mathrm{nil},+-}\in S_{-},\qquad
-\eta\in S_{-}\longmapsto\eta\vec\Pi_{\mathrm{nil},-+}\in S_{+}.
+\zeta\in S_{+}\longmapsto\zeta\vec\Pi_{\mathrm{nil},+}\in S_{-},\qquad
+\eta\in S_{-}\longmapsto\eta\vec\Pi_{\mathrm{nil},-}\in S_{+}.
 $$
 
 On the coordinates,
 
 $$
-(a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-+})\vec\Pi_{\mathrm{nil},+-}=a\vec\Pi_{\mathrm{nil},+-}+c\tilde\Pi_{\mathrm{id},-},
+(a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-})\vec\Pi_{\mathrm{nil},+}=a\vec\Pi_{\mathrm{nil},+}+c\tilde\Pi_{\mathrm{id},-},
 $$
 
 $$
-(b\vec\Pi_{\mathrm{nil},+-}+d\tilde\Pi_{\mathrm{id},-})\vec\Pi_{\mathrm{nil},-+}=b\tilde\Pi_{\mathrm{id},+}+d\vec\Pi_{\mathrm{nil},-+}.
+(b\vec\Pi_{\mathrm{nil},+}+d\tilde\Pi_{\mathrm{id},-})\vec\Pi_{\mathrm{nil},-}=b\tilde\Pi_{\mathrm{id},+}+d\vec\Pi_{\mathrm{nil},-}.
 $$
 
 Each map is an isomorphism of the two complex planes, and the two maps are inverse:
 
 $$
-(\zeta\vec\Pi_{\mathrm{nil},+-})\vec\Pi_{\mathrm{nil},-+}=\zeta\tilde\Pi_{\mathrm{id},+}=\zeta,\qquad
-(\eta\vec\Pi_{\mathrm{nil},-+})\vec\Pi_{\mathrm{nil},+-}=\eta\tilde\Pi_{\mathrm{id},-}=\eta.
+(\zeta\vec\Pi_{\mathrm{nil},+})\vec\Pi_{\mathrm{nil},-}=\zeta\tilde\Pi_{\mathrm{id},+}=\zeta,\qquad
+(\eta\vec\Pi_{\mathrm{nil},-})\vec\Pi_{\mathrm{nil},+}=\eta\tilde\Pi_{\mathrm{id},-}=\eta.
 $$
 
 Each map is square-zero, because the unit kills the space it maps onto:
 
 $$
-\zeta\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},+-}=0,\qquad
-\eta\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},-+}=0.
+\zeta\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}=0,\qquad
+\eta\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}=0.
 $$
 
 The exchange depends on the basis: under the frame group the first map is multiplied by $t^{-1}$ and the second by $t$.
@@ -327,20 +329,20 @@ $$
 with the standard mixed units
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=\frac{i\vec e_{x}-\vec e_{y}}{2},\qquad
-\vec\Pi_{\mathrm{nil},-+}=\frac{i\vec e_{x}+\vec e_{y}}{2},
+\vec\Pi_{\mathrm{nil},+}=\frac{i\vec e_{x}-\vec e_{y}}{2},\qquad
+\vec\Pi_{\mathrm{nil},-}=\frac{i\vec e_{x}+\vec e_{y}}{2},
 $$
 
 a positive spinor is
 
 $$
-Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-+},
+Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-},
 $$
 
 and a negative spinor is
 
 $$
-Ξ_{\mathrm{wfn},-}=b\vec\Pi_{\mathrm{nil},+-}+d\tilde\Pi_{\mathrm{id},-}.
+Ξ_{\mathrm{wfn},-}=b\vec\Pi_{\mathrm{nil},+}+d\tilde\Pi_{\mathrm{id},-}.
 $$
 
 The frame group acts by
@@ -352,8 +354,8 @@ $$
 The ladder is
 
 $$
-\vec\Pi_{\mathrm{nil},+-}Ξ_{\mathrm{wfn},+}=c\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},-+}Ξ_{\mathrm{wfn},+}=a\vec\Pi_{\mathrm{nil},-+}.
+\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=c\tilde\Pi_{\mathrm{id},+},\qquad
+\vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=a\vec\Pi_{\mathrm{nil},-}.
 $$
 
 The Peirce index is
@@ -386,7 +388,7 @@ The index that the choice supplies is a copy index and not a chirality: the two 
 | $S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two Peirce carriers, the minimal left ideals, the spinor spaces |
 | $Ξ_{\mathrm{wfn},\pm}$ | a spinor of the corresponding space |
 | $\tilde\Pi_{\mathrm{id},\pm}$ | the idempotents of the family |
-| $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ | the mixed units of a basis |
+| $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ | the mixed units of a basis |
 | $\mathcal{C}_\pm$ | the couple of Peirce vectors spanning $S_\pm$ |
 | $a,c$ | the coordinates of a positive spinor |
 | $b,d$ | the coordinates of a negative spinor |

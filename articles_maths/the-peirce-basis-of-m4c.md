@@ -6,6 +6,8 @@ The Peirce cut of $M_4(\mathbb{C})$ gives $16$ lines and no element inside the m
 
 This article proves that the basis exists, computes the frame group, gives the coordinates, and reads the count $15=12+3$ as an orbit–stabiliser count. It assumes *The Peirce Decomposition of $M_4(\mathbb{C})$*.
 
+**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article is stated in the algebra in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). In the matrix display the axis is a point of the projective line, and the table printed here is the same table. This article needs no declared direction of its own.
+
 ## The Definition
 
 **Definition.** A **Peirce basis** relative to the family $P_1,\dots,P_4$ is a family $E_{kl}\in A_{kl}$ with
