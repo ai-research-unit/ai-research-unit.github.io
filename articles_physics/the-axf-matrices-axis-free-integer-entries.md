@@ -13,7 +13,7 @@
 
 **Boundaries.** The basis, the two families, the stitch, the ten properties, the uniqueness among sparse frames, the product, the trace, the determinant and the four norms are *$M_4(\mathbb{C})$ Axis-Free Representation*; the general theory of the two families and of the change of frame is *Families of Matrix Representations*; the six subspaces and the three decompositions are *Subspaces and Decompositions of the Biquaternion Algebra*. The Peirce display — the root, the idempotents, the tensor product and the compression at size two — is *The Pauli Pair and the Gamma Frame: Which Statements Survive Conjugation*, and why the corpus displays in this basis rather than in one of those is §*Why the Pauli and the Gamma Displays Are Refused* below, which absorbs the entry formerly titled *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The spectrum is named here because the matrix invariants carry it, and it is read in *The Spectrum and the Two Modes*. No dynamics, no Clifford algebra and no gamma matrix appears below.
 
-**Why no banner.** The title is the claim: these matrices are built without an axis, and an axis-derived family is not what they are. The chain from one declared direction to the Peirce basis is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html), and this article is its complement, not an instance of it.
+**Why no banner.** The title is the claim: these matrices are built without an axis, and an axis-derived family is not what they are. The chain from one declared direction to the Peirce basis is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html), and this article is its complement, not an instance of it.
 
 ## The Source Table
 
@@ -322,7 +322,7 @@ $$
 \tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec e_z\bigr),
 $$
 
-with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$. The carrier of the image is $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, of complex dimension two, and the matrix of $\vec e_z$ on that carrier is diagonal because $\vec e_z$ built the carrier.
+with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$. The carrier of the image is $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, of complex dimension two, and the matrix of $\vec e_z$ on that carrier is diagonal because $\vec e_z$ built the carrier.
 
 The computation is one line. Multiply the idempotent by the unit:
 
@@ -382,7 +382,7 @@ A reader who can see which basis operators are diagonal can read the hidden unit
 
 The direction does not stay in the triplet. It is inherited by every construction built from the root, and the inheritance is mechanical: whatever is built from $\vec e_z$ carries $\vec e_z$. Each item below is a place where a reader meets the choice without being told.
 
-The root. The Peirce frame is the frame of the root $\vec{Ζ}=i\vec e_z$, of square $e_t$. The root is the choice, named or not; at a state's own axis it is $i\vec u_{\mathrm r}$, the preferred spatial direction, and this article prints the worked example $\vec u_{\mathrm r}=\vec e_z$.
+The root. The Peirce frame is the frame of the root $\vec{Ζ}=i\vec e_z$, of square $e_t$. The root is the choice, named or not; at a state's own axis it is $i\vec u_{\mathrm r}$, the particular spatial direction, and this article prints the worked example $\vec u_{\mathrm r}=\vec e_z$.
 
 The idempotents. $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$. The unit appears inside both, with opposite signs.
 
@@ -493,13 +493,13 @@ The three basis operators $-iR_{\vec e_x}$, $-iR_{\vec e_y}$ and $-iR_{\vec e_z}
 
 ### Why a Direction in the Notation Is a Defect
 
-#### Physical Space Has No Preferred Spatial Direction
+#### Physical Space Has No Particular Spatial Direction
 
 Take any two spatial directions. A rotation of the algebra carries one to the other, and the rotation is an automorphism: it preserves the product, the metric, the trace and the determinant. For $s$ a nonzero versor, the operator $L_sR_{s^{-1}}$ is such an automorphism, and it acts on the invertibles by $u\mapsto sus^{-1}$. The three spatial units are one orbit.
 
 No experiment distinguishes them. A laboratory that is turned by ninety degrees measures the same physics, and the transformation that relates the two descriptions is a symmetry of the theory and not a relabelling of a measurement error. Isotropy is not a convenience of notation; it is a property of space, and it is the reason angular momentum is conserved.
 
-An equation of general physics therefore does not contain a spatial direction. If it did, the direction would have to be supplied by something outside the equation, and the equation would be about a situation rather than about a law. An equation that does use a direction supplies it by the problem and names it once, in the conditional section of the article that uses it; [The Dirac Field in a Preferred Spatial Direction](the-dirac-field-in-a-preferred-spatial-direction.html) is the anchor for that reading. The Dirac operator of a free field, the wave equation, the Maxwell equations and the Klein–Gordon equation all have this property: each is form-invariant under the rotation, and none of them names a direction.
+An equation of general physics therefore does not contain a spatial direction. If it did, the direction would have to be supplied by something outside the equation, and the equation would be about a situation rather than about a law. An equation that does use a direction supplies it by the problem and names it once, in the conditional section of the article that uses it; [The Dirac Field in a Particular Spatial Direction](the-dirac-field-in-a-particular-spatial-direction.html) is the anchor for that reading. The Dirac operator of a free field, the wave equation, the Maxwell equations and the Klein–Gordon equation all have this property: each is form-invariant under the rotation, and none of them names a direction.
 
 #### The Display Adds a Direction the Equation Does Not Have
 

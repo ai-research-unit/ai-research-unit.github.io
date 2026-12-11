@@ -12,7 +12,7 @@ The algebra is that of *The Complete Polar Decomposition of an N-Regular Biquate
 
 **The plan.** The two decompositions and their common domain are set out in §*The Two Decompositions*. §*The Dictionary* gives the translation in both directions, with the wall's table as its last subsection. §*The Regimes* lists the six spectral regimes with their polar status, and §*The Jordan Reading* replaces the eigenbasis by a Jordan chain on the wall. The exponential and the logarithm are treated in §*The Exponential and the Logarithm*, the two boundaries in §*The Boundary*, and the matrix form in §*The Matrix Picture*. §*A Worked Example at the Wall* computes one defective element in both readings. The summary collects the main results, the dictionary across the three algebras, and what the example shows.
 
-**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+**The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
 ## The Two Decompositions
 
@@ -28,14 +28,14 @@ $$
 The eigenvalues are distinct exactly when $Q_x^2+Q_y^2+Q_z^2\neq0$. In that case
 
 $$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-},
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-},
 \qquad
 \tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\pm\vec{Ζ}),
 \qquad
 \vec{Ζ}=-i\vec Q\bigl(Q_x^2+Q_y^2+Q_z^2\bigr)^{-1/2},
 $$
 
-with $\tilde\Pi_{\mathrm{id},\pm}$ primitive, orthogonal and complete, but noncentral. They depend on $\tilde Q$: they are the two idempotents of the pure root $\vec{Ζ}$, and $\vec{Ζ}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$. These are the statements of *The Spectrum of a Biquaternion*, §*The Spectral Criterion* and §*The Spectral Decomposition*.
+with $\tilde\Pi_{\mathrm{id},\pm}$ primitive, orthogonal and complete, but noncentral. They depend on $\tilde Q$: they are the two idempotents of the pure root $\vec{Ζ}$, and $\vec{Ζ}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$. These are the statements of *The Spectrum of a Biquaternion*, §*The Spectral Criterion* and §*The Spectral Decomposition*.
 
 | Spectral item | Value |
 |---|---|
@@ -44,7 +44,7 @@ with $\tilde\Pi_{\mathrm{id},\pm}$ primitive, orthogonal and complete, but nonce
 | Product | $\lambda_+\lambda_-=Q_t^2+Q_x^2+Q_y^2+Q_z^2$ |
 | Distinctness | $\lambda_+\neq\lambda_-\iff Q_x^2+Q_y^2+Q_z^2\neq0$ |
 | Eigenprojections | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$, $\vec{Ζ}=-i\vec Q\bigl(Q_x^2+Q_y^2+Q_z^2\bigr)^{-1/2}$ |
-| Decomposition | $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$ in the distinct case |
+| Decomposition | $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ in the distinct case |
 
 ### The Complete Polar Decomposition
 
@@ -180,8 +180,8 @@ The table records the two levels.
 
 | Object | Eigenvalue decomposition | Polar reading |
 |---|---|---|
-| $\tilde Q$ | $\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$ | $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ |
-| $\tilde U=\tilde Q/(\varrho e^{i\theta_{\mathrm{pha}}})$ | $\bigl(U_t+i(\vec U\cdot\vec U)^{1/2}\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(U_t-i(\vec U\cdot\vec U)^{1/2}\bigr)\tilde\Pi_{\mathrm{id},-}$ | $\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ |
+| $\tilde Q$ | $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ | $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ |
+| $\tilde U=\tilde Q/(\varrho e^{i\theta_{\mathrm{pha}}})$ | $\bigl(U_t+i(\vec U\cdot\vec U)^{1/2}\bigr)\tilde\Pi_{\mathrm{id},+}+\bigl(U_t-i(\vec U\cdot\vec U)^{1/2}\bigr)\tilde\Pi_{\mathrm{id},-}$ | $\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ |
 | Eigenvalues | $\lambda_\pm=\varrho e^{i\theta_{\mathrm{pha}}}\bigl(U_t\pm i(\vec U\cdot\vec U)^{1/2}\bigr)$ | from the boost and the rotor |
 | Eigenprojections | $\tilde\Pi_{\mathrm{id},\pm}$ | the spectral data of $\tilde U$ |
 | Sum | $\lambda_++\lambda_-=2\varrho e^{i\theta_{\mathrm{pha}}}\operatorname{Sc}\tilde U$ | $2\varrho e^{i\theta_{\mathrm{pha}}}\operatorname{Sc}\tilde U$ |
@@ -362,8 +362,8 @@ The first line exhibits the boost on the idempotents $\tfrac12(e_t\pm i\vec u_{\
 |---|---|---|---|
 | $\tilde U_{\mathrm b}$ | $\exp\bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\bigr)$ | $e^{\theta_{\mathrm{rpd}}/2}\frac{e_t+i\vec u_{\mathrm b}}{2}+e^{-\theta_{\mathrm{rpd}}/2}\frac{e_t-i\vec u_{\mathrm b}}{2}$ | $e^{\theta_{\mathrm{rpd}}/2},e^{-\theta_{\mathrm{rpd}}/2}$ |
 | $\tilde u_{\mathrm r}$ | $\exp\bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\bigr)$ | $e^{-i\theta_{\mathrm{axr}}/2}\frac{e_t+i\vec u_{\mathrm r}}{2}+e^{i\theta_{\mathrm{axr}}/2}\frac{e_t-i\vec u_{\mathrm r}}{2}$ | $e^{-i\theta_{\mathrm{axr}}/2},e^{i\theta_{\mathrm{axr}}/2}$ |
-| $\tilde U$ | $\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ | $\bigl(U_t+iD\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(U_t-iD\bigr)\tilde\Pi_{\mathrm{id},-}$ | $U_t\pm iD$ |
-| $\tilde Q$ | $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U$ | $\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$ | $\lambda_\pm$ |
+| $\tilde U$ | $\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ | $\bigl(U_t+iD\bigr)\tilde\Pi_{\mathrm{id},+}+\bigl(U_t-iD\bigr)\tilde\Pi_{\mathrm{id},-}$ | $U_t\pm iD$ |
+| $\tilde Q$ | $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U$ | $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ | $\lambda_\pm$ |
 
 where $D=(\vec U\cdot\vec U)^{1/2}$. The unit factor is not generally the exponential of the sum of the two exponents: the product of the two exponentials is the exponential of the sum only when the axes commute or one of the angles vanishes. This is the spectral reason the four factors do not merge.
 
@@ -408,7 +408,7 @@ and
 
 $$
 \tilde Q=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U
-=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-} .
+=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-} .
 $$
 
 This is the inverse of the chain of the preceding subsection. The consistency check is the product:
@@ -689,7 +689,7 @@ This is the precise sense in which the Jordan reading and the polar reading are 
 
 The exponential of $\mathbb{B}$ is not injective. Its kernel is the set of exponents that exponentiate to the identity; by *Biquaternion Elementary Functions*, §*The Exponential*, it consists of the diagonalisable elements whose eigenvalues lie in $2\pi i\mathbb{Z}$, and it is not a subgroup. In spectral terms:
 
-* in the distinct case, the logarithms of an invertible element are $\operatorname{Log}\tilde Q+2\pi i(m\tilde\Pi_{\mathrm{id},++n}\tilde\Pi_{\mathrm{id},-})$, a copy of $\mathbb{Z}^2$;
+* in the distinct case, the logarithms of an invertible element are $\operatorname{Log}\tilde Q+2\pi i(m\tilde\Pi_{\mathrm{id},+}+n}\tilde\Pi_{\mathrm{id},-})$, a copy of $\mathbb{Z}^2$;
 * in the scalar case, the logarithms are the translate $\operatorname{Log}Q_t\,e_t+\ker\exp$ of the whole kernel by the scalar logarithm, because every kernel element may be added;
 * in the Jordan case, the logarithm is discrete, one point for each choice of the scalar logarithm;
 * on the zero-divisor and nilpotent boundary there is no logarithm.
@@ -963,7 +963,7 @@ which is the unipotent block. The example shows the two readings side by side: t
 For a biquaternion unit $\tilde Q=Q_te_t+\vec Q$ with distinct eigenvalues, the eigenvalue decomposition and the complete polar decomposition are related by
 
 $$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}
 =\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r},
 \qquad
 \lambda_\pm=\varrho e^{i\theta_{\mathrm{pha}}}\Bigl(U_t\pm i\bigl(\vec U\cdot\vec U\bigr)^{1/2}\Bigr),
@@ -994,7 +994,7 @@ The eigenvalues determine the scalar factor $\varrho e^{i\theta_{\mathrm{pha}}}$
 | Product | $\lambda_+\lambda_-=Q_t^2+Q_x^2+Q_y^2+Q_z^2=\varrho^2e^{2i\theta_{\mathrm{pha}}}$ |
 | Sum | $\lambda_++\lambda_-=2\varrho e^{i\theta_{\mathrm{pha}}}\operatorname{Sc}\tilde U$ |
 | Eigenprojections | $\tilde\Pi_{\mathrm{id},\pm}=\dfrac{\tilde U-\bigl(U_t\mp i(\vec U\cdot\vec U)^{1/2}\bigr)e_t}{\pm2i(\vec U\cdot\vec U)^{1/2}}$ |
-| Polar factors from spectrum | $\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},++}\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, then $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$ |
+| Polar factors from spectrum | $\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},+}+\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, then $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$ |
 | Formal exponent | $\tilde Q_{\log}=\ln \varrho+i\theta_{\mathrm{pha}}+i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}+\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$; its exponential is $\tilde Q$ only when the axes commute or one angle vanishes |
 | Parallel axes | $\lambda_\pm=\varrho e^{i\theta_{\mathrm{pha}}}e^{\pm i\theta_{\mathrm{axr}}/2\mp\theta_{\mathrm{rpd}}/2}$ for $\vec u_{\mathrm b}=\vec u_{\mathrm r}$; the signs of $\theta_{\mathrm{axr}}$ are exchanged for $\vec u_{\mathrm b}=-\vec u_{\mathrm r}$ |
 | General axes | one real degree of freedom in $\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ beyond $\lambda_\pm$; the axes carry the rest |
@@ -1028,7 +1028,7 @@ The table compares the three relation articles; in the split-complex column, $\s
 | Eigenprojections | fixed $\Pi_\pm$ | fixed $\Pi_\pm$ | variable $\tilde\Pi_{\mathrm{id},\pm}$ |
 | Polar parameters | $\varrho,\theta_{\mathrm{rpd}},\epsilon$ | $\varrho,\theta_{\mathrm{rpd}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ | $\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\vec u_{\mathrm b},\vec u_{\mathrm r}$ |
 | Eigenvalues from polar data | $\sigma_\pm \varrho e^{\pm\theta_{\mathrm{rpd}}}$ | $\varrho e^{i\theta_{\mathrm{pha}}}e^{\pm(\theta_{\mathrm{rpd}}+i\theta_{\mathrm{phb}})}$ | $\varrho e^{i\theta_{\mathrm{pha}}}\bigl(U_t\pm i(\vec U\cdot\vec U)^{1/2}\bigr)$ |
-| Polar factors from spectrum | $\varrho$, $\epsilon=\sigma_+\Pi_++\sigma_-\Pi_-$, $e^{\theta_{\mathrm{rpd}} j}=e^{\theta_{\mathrm{rpd}}}\Pi_++e^{-\theta_{\mathrm{rpd}}}\Pi_-$ | $\breve M_{\mathrm{mod}}=\varrho_+\Pi_++\varrho_-\Pi_-$, $u=e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$ | $\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},++}\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$ |
+| Polar factors from spectrum | $\varrho$, $\epsilon=\sigma_+\Pi_++\sigma_-\Pi_-$, $e^{\theta_{\mathrm{rpd}} j}=e^{\theta_{\mathrm{rpd}}}\Pi_++e^{-\theta_{\mathrm{rpd}}}\Pi_-$ | $\breve M_{\mathrm{mod}}=\varrho_+\Pi_++\varrho_-\Pi_-$, $u=e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$ | $\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},+}+\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$ |
 | Discrete data | $\epsilon\in(\mathbb{Z}/2)^2$ | lattice $\Lambda$ in $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ | none |
 | Polar domain | $q^2-q'{}^2\neq0$ | $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2\neq0$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2\neq0$ |
 | Spectral domain | all $Q$ | all $\breve Q$ | $Q_x^2+Q_y^2+Q_z^2\neq0$, or $\vec Q=0$ |

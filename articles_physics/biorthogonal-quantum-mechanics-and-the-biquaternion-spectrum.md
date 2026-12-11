@@ -63,15 +63,15 @@ P_\pm=\mathsf M_2(\tilde\Pi_{\mathrm{id},\pm}),
 \vec{Ζ}=-\frac{i\vec Q}{B}.
 $$
 
-The biquaternion relations $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$ are the same statement as the biorthogonality and the completeness of the two eigenbases. The translation is exact because the matrix model is an isomorphism.
+The biquaternion relations $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ are the same statement as the biorthogonality and the completeness of the two eigenbases. The translation is exact because the matrix model is an isomorphism.
 
 | Biorthogonal object | Matrix form | Biquaternion form |
 | --- | --- | --- |
 | right eigenvector | column of $P_\pm$ | a nonzero column of $\mathsf M_2(\tilde\Pi_{\mathrm{id},\pm})$ |
 | left eigenvector | row of $P_\pm$ | a nonzero row of $\mathsf M_2(\tilde\Pi_{\mathrm{id},\pm})$ |
 | pairing | $\ell_\pm^{\dagger}r_\pm=1$, $\ell_+^{\dagger}r_-=0$ | $P_\pm^2=P_\pm$, $P_+P_-=0$ |
-| completeness | $P_++P_-=I_2$ | $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$ |
-| spectral writing | $A=\eta_{+}P_++\eta_{-}P_-$ | $\tilde Q=\eta_{+}\tilde\Pi_{\mathrm{id},++}\eta_{-}\tilde\Pi_{\mathrm{id},-}$ |
+| completeness | $P_++P_-=I_2$ | $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ |
+| spectral writing | $A=\eta_{+}P_++\eta_{-}P_-$ | $\tilde Q=\eta_{+}\tilde\Pi_{\mathrm{id},+}+\eta_{-}\tilde\Pi_{\mathrm{id},-}$ |
 | dual family | $P_\pm^{\dagger}$ | $\tilde\Pi_{\mathrm{id},\pm}^{*}$ |
 
 The last row is the whole difference from the Hermitian case. When $P_\pm=P_\pm^{\dagger}$ the dual family is the family itself and the two bases coincide. When it is not, the dual family is a second, different family.
@@ -135,7 +135,7 @@ $$
 =2\operatorname{Sc}\left(\tilde\Pi_{\mathrm{id},-}^*\tilde\Pi_{\mathrm{id},+}\right).
 $$
 
-The Gram form on the span of the two projectors, taken in the Hermitian pairing $\langle X,Y\rangle=2\operatorname{Sc}(X^*Y)$, therefore has the value $\kappa$ on the diagonal and $1-\kappa$ off it. It is positive definite with eigenvalues $1$ and $\lVert\rho\rVert^2$: the eigenvalue $1$ is the completeness relation $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$, the other is the norm deficit. The projectors are orthogonal exactly when $\kappa=1$; otherwise their overlap $1-\kappa$ is minus the excess.
+The Gram form on the span of the two projectors, taken in the Hermitian pairing $\langle X,Y\rangle=2\operatorname{Sc}(X^*Y)$, therefore has the value $\kappa$ on the diagonal and $1-\kappa$ off it. It is positive definite with eigenvalues $1$ and $\lVert\rho\rVert^2$: the eigenvalue $1$ is the completeness relation $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, the other is the norm deficit. The projectors are orthogonal exactly when $\kappa=1$; otherwise their overlap $1-\kappa$ is minus the excess.
 
 Near the cone, with $\lVert\vec Q\rVert^2$ fixed and $\lvert B^2\rvert\to0$,
 
@@ -229,7 +229,7 @@ No dynamics, no arrow of time and no preferred metric are supplied. The article 
 
 - For $B\neq0$ a biquaternion has distinct eigenvalues $\eta_{\pm}=Q_t\pm iB$ and a spectral decomposition with idempotents $\tilde\Pi_{\mathrm{id},\pm}$.
 - The idempotents need not be Hermitian; the right and left eigenvectors then form two dual bases, and the projectors are $P_\pm=r_\pm\ell_\pm^{\dagger}$.
-- The biquaternion relations $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$ are the biorthogonality and completeness of the two bases.
+- The biquaternion relations $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ are the biorthogonality and completeness of the two bases.
 - The two eigendirections are orthogonal as idempotents and non-orthogonal in the Hilbert space; the cross inner product $2\operatorname{Sc}(\tilde\Pi_{\mathrm{id},+}^{*}\tilde\Pi_{\mathrm{id},-})$ measures the failure.
 - The Petermann factor $\kappa=2\operatorname{Sc}(\tilde\Pi_{\mathrm{id},\pm}^{*}\tilde\Pi_{\mathrm{id},\pm})$ is at least one and equals one exactly when the element is normal.
 - The Petermann factor is the norm deficit, $\kappa=(1+\lVert\rho\rVert^2)/2=(\lVert\vec Q\rVert^2+\lvert B^2\rvert)/(2\lvert B^2\rvert)$ with $\rho=\vec Q/B$: the excess $\kappa-1$ is half the deficit $\lVert\rho\rVert^2-1$ of the flow, and the Gram form of the two projectors has eigenvalues $1$ and $\lVert\rho\rVert^2$.

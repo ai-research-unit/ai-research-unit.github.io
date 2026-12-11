@@ -251,8 +251,8 @@ and each summand lies in $S_\pm$, so each is a rank-one matrix and **each is sin
 
 **Clebsch–Gordan, realised by a sum and a difference of idempotents.** $\tfrac12\otimes\tfrac12=0\oplus1$, and both halves of that identity are elements of the algebra.
 
-- **The sum is the singlet.** $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_{t}$, which has $2\,\mathrm{Sc}=2$, lies on the scalar line, and has spin $0$ in the adjoint reading. **Two halves add to zero, not to one.**
-- **The difference is the triplet.** $\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}=i\vec u$, traceless, with $(1,1)$, so in $\Sigma_{11}$. **The spin $1$ is the difference, not the sum.**
+- **The sum is the singlet.** $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_{t}$, which has $2\,\mathrm{Sc}=2$, lies on the scalar line, and has spin $0$ in the adjoint reading. **Two halves add to zero, not to one.**
+- **The difference is the triplet.** $\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=i\vec u$, traceless, with $(1,1)$, so in $\Sigma_{11}$. **The spin $1$ is the difference, not the sum.**
 
 **Every traceless element is a difference of two minimal idempotents.** The idempotent attached to a complex vector $m$ is
 
@@ -539,11 +539,11 @@ Recomputed on 96 elements at the operator level (24 in each stratum region), on 
 | §1.6 $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ is idempotent and sits in $\Sigma_{01}$ | 400/400 |
 | §1.6 $w_-^{2}=0$ and $v_\pm^{2}=0$; $\vec e_x+i\vec e_z$ null with weight $0$ | $3/3$ exact |
 | §1.6 the inclusion is strict: $e_t+2\vec e_x$ has $(5,4)$, lies in $\Sigma_{11}$, belongs to no spin space | $(5,4)$ exact |
-| §1.6 $\tilde\Pi_{\mathrm{id},\pm}$ idempotent, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$, $\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}=i\vec u$ in $\Sigma_{11}$ | 5/5 axes, exact |
+| §1.6 $\tilde\Pi_{\mathrm{id},\pm}$ idempotent, $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, $\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=i\vec u$ in $\Sigma_{11}$ | 5/5 axes, exact |
 | §1.6 $\tilde\Pi_{\mathrm{id}}(m)^{2}=\tilde\Pi_{\mathrm{id}}(m)$ for complex $m$ with $m\cdot m=1$ | 200/200 |
 | §1.6 every traceless element $=\tilde\Pi_{\mathrm{id}}(a+w)-\tilde\Pi_{\mathrm{id}}(w-a)$ | 200/200 in the algebra, 300/300 in matrices |
-| §1.6 $\tilde Q=\tilde Q\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},-}$, both summands singular | 200/200 |
-| §1.6 $\tilde Q=Q_t(\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-})+(P-Q)$ | 200/200 |
+| §1.6 $\tilde Q=\tilde Q\tilde\Pi_{\mathrm{id},+}+\tilde Q\tilde\Pi_{\mathrm{id},-}$, both summands singular | 200/200 |
+| §1.6 $\tilde Q=Q_t(\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-})+(P-Q)$ | 200/200 |
 | §1.6 a sum of two minimal idempotents has $Q_t=1$; no random element does | 50/50, 0 of 2000 |
 | §1.6 left Casimir $=\tfrac34I_4$; adjoint Casimir has eigenvalues $0,2,2,2$ | exact |
 

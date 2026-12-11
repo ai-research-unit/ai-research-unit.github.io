@@ -10,7 +10,7 @@ The idempotents are *The Minimal Left Ideals of the Biquaternion Algebra* and *T
 
 Nothing below is a statement of physics. The axis $\vec u$ is a unit real vector, $\vec a,\vec b$ complete it to a right-handed orthonormal triple, and the elements are written $\tilde Q$ with coefficients $Q_t,Q_x,Q_y,Q_z$.
 
-**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+**The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
 ## The Companion Corner
 

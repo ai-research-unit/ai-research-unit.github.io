@@ -7,7 +7,7 @@
 
 No contravariant index appears in this article or anywhere in the series; the one metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, which raises nothing.
 
-**Scope, and the reading that is not fixed here.** This file fixes glyphs, case and indices. The passage from one declared direction to the oriented orthonormal basis and the basis of the two projectors is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html), and this file legislates nothing about it.
+**Scope, and the reading that is not fixed here.** This file fixes glyphs, case and indices. The passage from one declared direction to the oriented orthonormal basis and the basis of the two projectors is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html), and this file legislates nothing about it.
 
 ## The Load-Bearing Ideas
 
@@ -38,7 +38,7 @@ $$
 \vec\Pi_{\mathrm{nil},+}=\tfrac12\left(i\vec e_x-\vec e_y\right),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12\left(i\vec e_x+\vec e_y\right),
 $$
 
-**The pair at a state's axis, and the frame phase.** The two are the pair at the axis $\vec u_{\mathrm r}$ printed by *The Preferred Spatial Direction*, $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$, written in the frame representative: the corners are the same, with $\vec\Pi_{\mathrm{nil},+}$ here $= +i$ times that file's $\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$ here $= -i$ times that file's $\vec\Pi_{\mathrm{nil},-}$, and the two frame phases are opposite, so the products $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, the star exchange and the four identity displays are the same in both. A file that quotes both names the one it uses, and no result is carried across without the exchange.
+**The pair at a state's axis, and the frame phase.** The two are the pair at the axis $\vec u_{\mathrm r}$ printed by *The Particular Spatial Direction*, $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$, written in the frame representative: the corners are the same, with $\vec\Pi_{\mathrm{nil},+}$ here $= +i$ times that file's $\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$ here $= -i$ times that file's $\vec\Pi_{\mathrm{nil},-}$, and the two frame phases are opposite, so the products $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, the star exchange and the four identity displays are the same in both. A file that quotes both names the one it uses, and no result is carried across without the exchange.
 
 written $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ and never with a tilde; the tilde is kept for a general nilpotent, which may carry a scalar part. This is the truncated ladder of the vacuum and Fock articles, those articles keeping the ladder letters for the abstract operators.
 

@@ -71,7 +71,7 @@ the second term collapsing to $-q(u)s^{*}s$ when $s$ commutes with $u$, giving $
 
 ### 5. What must be adjoined, and one graded algebra rather than two
 
-Two constructions supply the missing odd sector: the Grassmann envelope, tensoring with a Grassmann algebra so the odd generators carry anticommuting coefficients — whose involution must be compatible with the star, and whose naturality (not existence) is open in the BRST article — and the one piece the algebra does host natively, a single fermionic mode, with parity the element $(-1)^{F}=i\vec e_{z}$, Hermitian and squaring to the identity ($i^{2}\vec e_{z}^{2}=(-1)(-e_{t})=e_{t}$), so it is a parity operator of a $*$-unitary theory. The parity of a field, $\prod_{\text{modes}}(i\vec e_{z})$, is not an element of the algebra. And the extension is one odd generator, not a second algebra: with one odd unit $u$,
+Two constructions supply the missing odd sector: the Grassmann envelope, tensoring with a Grassmann algebra so the odd generators carry anticommuting coefficients — whose involution must be compatible with the star, and whose naturality (not existence) is open in the BRST article — and the one piece the algebra does host natively, a single fermionic mode, with parity the element $(-1)^{F}=i\vec u_{\mathrm r}$ at the mode\'s own axis, Hermitian and squaring to the identity ($i^{2}\vec u_{\mathrm r}^{2}=(-1)(-e_{t})=e_{t}$), so it is a parity operator of a $*$-unitary theory. The parity of a field, $\prod_{\text{modes}}(i\vec u_{\mathrm r})$, is not an element of the algebra. And the extension is one odd generator, not a second algebra: with one odd unit $u$,
 
 $$
 A=\mathbb{B}\oplus\mathbb{B}u,

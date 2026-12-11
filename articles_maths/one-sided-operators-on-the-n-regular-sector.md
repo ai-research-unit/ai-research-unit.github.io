@@ -232,9 +232,9 @@ S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus
 $$
 A spinor of the first Peirce copy is an element of $S_+$; a spinor of the second Peirce copy is an element of $S_-$. In the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ of $S_+$,
 $$
-\zeta_+=\alpha\,\tilde\Pi_{\mathrm{id},++}\beta\,\vec\Pi_{\mathrm{nil},+},
+\zeta_+=\alpha\,\tilde\Pi_{\mathrm{id},+}+\beta\,\vec\Pi_{\mathrm{nil},+},
 \qquad
-\tilde Q\zeta_+=\lambda_+\alpha\,\tilde\Pi_{\mathrm{id},++}\lambda_-\beta\,\vec\Pi_{\mathrm{nil},+},
+\tilde Q\zeta_+=\lambda_+\alpha\,\tilde\Pi_{\mathrm{id},+}+\lambda_-\beta\,\vec\Pi_{\mathrm{nil},+},
 $$
 so
 $$

@@ -77,7 +77,7 @@ $$
 $$
 \tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm},\qquad
 \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,\qquad
-\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t,
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,
 $$
 
 and they are Hermitian, $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$.
@@ -155,7 +155,7 @@ and every two bases of the same pair differ by exactly one frame transformation.
 **Peirce coordinates.** Every element has a unique expansion
 
 $$
-\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},++Q}{}_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-},
+\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-},
 \qquad Q_{st}\in\mathbb{C}.
 $$
 
@@ -173,7 +173,7 @@ The middle factor lies in $\mathbb{C}[\vec{Ζ}]$, and its Peirce coordinates in 
 
 **Reading of the statement.** Three points are part of the statement and not consequences of the proof.
 
-- The middle factor is diagonal in the Peirce basis, $r e_t+s\vec{Ζ}=(r+s)\tilde\Pi_{\mathrm{id},++}(r-s)\tilde\Pi_{\mathrm{id},-}$, and its two Peirce coefficients are non-negative real numbers.
+- The middle factor is diagonal in the Peirce basis, $r e_t+s\vec{Ζ}=(r+s)\tilde\Pi_{\mathrm{id},+}+(r-s)\tilde\Pi_{\mathrm{id},-}$, and its two Peirce coefficients are non-negative real numbers.
 - The pair $(r,s)$ is determined by $\tilde Q$ alone. The singular values of $\tilde Q$ are $\sigma_1=r+s$ and $\sigma_2=r-s$, so $r=(\sigma_1+\sigma_2)/2$ and $s=(\sigma_1-\sigma_2)/2$. The root changes only the presentation of the middle factor.
 - The factorization is not a claim about a preferred root. It holds for every root, and the two numbers $r+s$ and $r-s$ are the same for all roots.
 
@@ -234,16 +234,16 @@ and $\tilde U\tilde W^{*}$ and $\tilde V\tilde W^{*}$ are unitary.
 
 **Theorem (uniqueness).** Let $\tilde Q=\tilde U(r e_t+s\vec{Ζ})\tilde V^{*}$ with $r\ge s\ge0$, and let $\tilde Q=\tilde U'(r e_t+s\vec{Ζ})\tilde V'{}^{*}$ be another factorization with the same root and the same pair. Put $\tilde A=\tilde U^{*}\tilde U'$ and $\tilde B=\tilde V^{*}\tilde V'$, so that $\tilde A(r e_t+s\vec{Ζ})=(r e_t+s\vec{Ζ})\tilde B$. Then:
 
-- if $r>s>0$, there are real $\theta_+,\theta_-$ with $\tilde A=\tilde B=e^{i\theta_+}\tilde\Pi_{\mathrm{id},++e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; the two unitaries are unique up to the simultaneous right multiplication by a unitary commuting with the middle factor;
+- if $r>s>0$, there are real $\theta_+,\theta_-$ with $\tilde A=\tilde B=e^{i\theta_+}\tilde\Pi_{\mathrm{id},+}+e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; the two unitaries are unique up to the simultaneous right multiplication by a unitary commuting with the middle factor;
 - if $r=s>0$, there are real $\theta,\digamma_{\mathrm{map}},Ξ_{\mathrm{wfn}}$ with
 $$
-\tilde A=e^{i\theta}\tilde\Pi_{\mathrm{id},++e}^{i\digamma_{\mathrm{map}}}\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde B=e^{i\theta}\tilde\Pi_{\mathrm{id},++e}^{iΞ_{\mathrm{wfn}}}\tilde\Pi_{\mathrm{id},-};
+\tilde A=e^{i\theta}\tilde\Pi_{\mathrm{id},+}+e}^{i\digamma_{\mathrm{map}}}\tilde\Pi_{\mathrm{id},-},\qquad
+\tilde B=e^{i\theta}\tilde\Pi_{\mathrm{id},+}+e}^{iΞ_{\mathrm{wfn}}}\tilde\Pi_{\mathrm{id},-};
 $$
 the phase of the image line is common and the phase of the kernel line is free on each side;
 - if $s=0$ and $r>0$, the middle factor is the scalar $r e_t$ and $\tilde A=\tilde B$ is an arbitrary unitary; if $\tilde Q=0$ the middle factor vanishes and $\tilde A$ and $\tilde B$ are independent arbitrary unitaries.
 
-*Proof.* Write the middle factor in the Peirce basis, $M=r e_t+s\vec{Ζ}=r_+\tilde\Pi_{\mathrm{id},++r}{}_-\tilde\Pi_{\mathrm{id},-}$ with $r_\pm=r\pm s$, and write $\tilde A$ and $\tilde B$ in the same basis, with Peirce coordinates $A_{st}$ and $B_{st}$. The identity $\tilde A M=M\tilde B$ reads, on the four Peirce components,
+*Proof.* Write the middle factor in the Peirce basis, $M=r e_t+s\vec{Ζ}=r_+\tilde\Pi_{\mathrm{id},+}+r_{-}\tilde\Pi_{\mathrm{id},-}$ with $r_\pm=r\pm s$, and write $\tilde A$ and $\tilde B$ in the same basis, with Peirce coordinates $A_{st}$ and $B_{st}$. The identity $\tilde A M=M\tilde B$ reads, on the four Peirce components,
 
 $$
 A_{st}\,r_t=r_s\,B_{st},\qquad s,t\in\{+,-\}.
@@ -251,9 +251,9 @@ $$
 
 If $s=0$ and $r>0$, then $r_+=r_-=r$ and the identity is $\tilde A=\tilde B$, with no further condition beyond unitarity; if $r=0$ the identity is void, and $\tilde A$ and $\tilde B$ are free.
 
-If $r>s>0$, then $M$ is invertible and the identity gives $\tilde A=M\tilde B M^{-1}$. Unitarity of $\tilde A$ and $\tilde B$ gives $\tilde B^{*}M^{2}\tilde B=M^{2}$, that is $\tilde B M^{2}=M^{2}\tilde B$. The Hermitian element $M^{2}$ has the two distinct spectral values $r_+^{2}$ and $r_-^{2}$, so the unitary $\tilde B$ commutes with its two spectral projections and is therefore diagonal in the Peirce basis; then the diagonal equations give $\tilde A=\tilde B$. A diagonal element $a\tilde\Pi_{\mathrm{id},++b}\tilde\Pi_{\mathrm{id},-}$ is unitary exactly when $\lvert a\rvert=\lvert b\rvert=1$, because $\tilde\Pi_{\mathrm{id},\pm}$ are Hermitian orthogonal idempotents.
+If $r>s>0$, then $M$ is invertible and the identity gives $\tilde A=M\tilde B M^{-1}$. Unitarity of $\tilde A$ and $\tilde B$ gives $\tilde B^{*}M^{2}\tilde B=M^{2}$, that is $\tilde B M^{2}=M^{2}\tilde B$. The Hermitian element $M^{2}$ has the two distinct spectral values $r_+^{2}$ and $r_-^{2}$, so the unitary $\tilde B$ commutes with its two spectral projections and is therefore diagonal in the Peirce basis; then the diagonal equations give $\tilde A=\tilde B$. A diagonal element $a\tilde\Pi_{\mathrm{id},+}+b}\tilde\Pi_{\mathrm{id},-}$ is unitary exactly when $\lvert a\rvert=\lvert b\rvert=1$, because $\tilde\Pi_{\mathrm{id},\pm}$ are Hermitian orthogonal idempotents.
 
-If $r=s>0$, then $r_+=2r$ and $r_-=0$. The equations with $(s,t)=(+,-)$ and $(-,+)$ give $B_{+-}=0$ and $A_{-+}=0$, so both elements have at most three Peirce components. A unitary with $A_{-+}=0$ is diagonal: writing $A=a\tilde\Pi_{\mathrm{id},++b}\tilde\Pi_{\mathrm{id},-+c}\vec\Pi_{\mathrm{nil},+}$, the product $\tilde A\tilde A^{*}$ carries the mixed terms $a\bar c\,\vec\Pi_{\mathrm{nil},-}$ and $c\bar b\,\vec\Pi_{\mathrm{nil},+}$, which must vanish, so $c=0$ because $\lvert a\rvert=\lvert b\rvert=1$; and likewise for $\tilde B$. Hence $\tilde A=\operatorname{diag}(A_{++},A_{--})$ and $\tilde B=\operatorname{diag}(B_{++},B_{--})$, the equation $(+,+)$ gives $A_{++}=B_{++}$, and unitarity gives $\lvert A_{++}\rvert=\lvert A_{--}\rvert=\lvert B_{--}\rvert=1$.
+If $r=s>0$, then $r_+=2r$ and $r_-=0$. The equations with $(s,t)=(+,-)$ and $(-,+)$ give $B_{+-}=0$ and $A_{-+}=0$, so both elements have at most three Peirce components. A unitary with $A_{-+}=0$ is diagonal: writing $A=a\tilde\Pi_{\mathrm{id},+}+b}\tilde\Pi_{\mathrm{id},-}+c}\vec\Pi_{\mathrm{nil},+}$, the product $\tilde A\tilde A^{*}$ carries the mixed terms $a\bar c\,\vec\Pi_{\mathrm{nil},-}$ and $c\bar b\,\vec\Pi_{\mathrm{nil},+}$, which must vanish, so $c=0$ because $\lvert a\rvert=\lvert b\rvert=1$; and likewise for $\tilde B$. Hence $\tilde A=\operatorname{diag}(A_{++},A_{--})$ and $\tilde B=\operatorname{diag}(B_{++},B_{--})$, the equation $(+,+)$ gives $A_{++}=B_{++}$, and unitarity gives $\lvert A_{++}\rvert=\lvert A_{--}\rvert=\lvert B_{--}\rvert=1$.
 
 **Corollary (the residual freedom preserves the middle factor).** In each case of the theorem, $\tilde A M\tilde B^{*}=M$. Hence $\tilde U'(r e_t+s\vec{Ζ})\tilde V'{}^{*}=\tilde U(r e_t+s\vec{Ζ})\tilde V^{*}$ with the middle factor unchanged, and the residual freedom is a subgroup of $\mathrm{U}(\mathbb{B})\times\mathrm{U}(\mathbb{B})$ acting on the right of the pair: simultaneously in the generic case, and with the two kernel phases independent in the rank-one case. It is not the frame group of the Peirce basis: the frame group rescales the mixed elements of $\mathcal{B}(\vec{Ζ})$ and leaves the unitaries alone, while the residual freedom acts on the unitaries and leaves the basis alone.
 
@@ -426,8 +426,8 @@ The Peirce decomposition and the factorization have different boundaries, and th
 **The factorization always exists and its uniqueness degenerates.** The scalars $r$ and $s$ are always defined, and the unitaries always exist, by the theorem. The ambiguity of the pair $(\tilde U,\tilde V)$ grows on two loci, and the two are different.
 
 - **The scalar locus $s=0$, equivalently $r_+=r_-$.** The middle factor is $r e_t$ and any unitary commutes with it. The pair is unique only up to the diagonal right action of $\mathrm{U}(\mathbb{B})$, $(\tilde U,\tilde V)\mapsto(\tilde U\tilde U_3,\tilde V\tilde U_3)$ with arbitrary unitary $\tilde U_3$. This is the case of two equal singular values.
-- **The rank-one locus $r=s>0$, equivalently $r_-=0$.** The middle factor is $2r\tilde\Pi_{\mathrm{id},+}$ and has one zero spectral value. The pair is unique only up to $\tilde U'=\tilde U(e^{i\theta}\tilde\Pi_{\mathrm{id},++e}^{i\digamma_{\mathrm{map}}}\tilde\Pi_{\mathrm{id},-})$ and $\tilde V'=\tilde V(e^{i\theta}\tilde\Pi_{\mathrm{id},++e}^{iΞ_{\mathrm{wfn}}}\tilde\Pi_{\mathrm{id},-})$ with independent real $\digamma_{\mathrm{map}}$ and $Ξ_{\mathrm{wfn}}$: the phase of the image line is common, the phase of the kernel line is free on each side. This is the case of a vanishing second singular value.
-- **The generic locus $r>s>0$.** The pair is unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},++e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$, a two-torus.
+- **The rank-one locus $r=s>0$, equivalently $r_-=0$.** The middle factor is $2r\tilde\Pi_{\mathrm{id},+}$ and has one zero spectral value. The pair is unique only up to $\tilde U'=\tilde U(e^{i\theta}\tilde\Pi_{\mathrm{id},+}+e}^{i\digamma_{\mathrm{map}}}\tilde\Pi_{\mathrm{id},-})$ and $\tilde V'=\tilde V(e^{i\theta}\tilde\Pi_{\mathrm{id},+}+e}^{iΞ_{\mathrm{wfn}}}\tilde\Pi_{\mathrm{id},-})$ with independent real $\digamma_{\mathrm{map}}$ and $Ξ_{\mathrm{wfn}}$: the phase of the image line is common, the phase of the kernel line is free on each side. This is the case of a vanishing second singular value.
+- **The generic locus $r>s>0$.** The pair is unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},+}+e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$, a two-torus.
 
 At $\tilde Q=0$ one has $r=s=0$, the middle factor vanishes, and every pair of unitaries is allowed. The two loci are the boundary of the uniqueness of the factorization, not of the Peirce decomposition.
 
@@ -444,7 +444,7 @@ $$
 which is defined only on the spectral-regular locus $B^{2}\ne0$. The element is pure and satisfies $\vec{Ζ}_{\mathrm{eig}}^{2}=e_t$, but it need not be Hermitian; when it is not, it lies outside the class of roots fixed in this article. Its idempotents $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ}_{\mathrm{eig}})/2$ commute with $\tilde Q$, and the expansion
 
 $$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-},\qquad \lambda_\pm=Q_t\pm iB,
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-},\qquad \lambda_\pm=Q_t\pm iB,
 $$
 
 is diagonal with complex coefficients, with no unitaries. The special decomposition fixes no relation between the root and the element, requires no spectral condition, uses Hermitian roots and produces a factorization with two unitaries and real non-negative coefficients.
@@ -454,7 +454,7 @@ is diagonal with complex coefficients, with no unitaries. The special decomposit
 | Direction | $\vec{Ζ}_{\mathrm{eig}}=-i\vec Q/B$, depends on $\tilde Q$ | Any Hermitian root, independent of $\tilde Q$ |
 | Existence | $B^{2}\ne0$ | Always |
 | Unitaries | $\tilde U=\tilde V=e_t$ | General $\tilde U,\tilde V$ |
-| Middle factor | $\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$ | $r e_t+s\vec{Ζ}$ |
+| Middle factor | $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ | $r e_t+s\vec{Ζ}$ |
 | Coefficients | $\lambda_\pm=Q_t\pm iB\in\mathbb{C}$ | $r\ge s\ge0$ real |
 | Peirce basis | $\mathcal{B}(\vec{Ζ}_{\mathrm{eig}})$ | $\mathcal{B}(\vec{Ζ})$ with an arbitrary Hermitian root |
 

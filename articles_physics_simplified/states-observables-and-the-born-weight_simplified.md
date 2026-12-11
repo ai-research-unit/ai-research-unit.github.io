@@ -135,9 +135,9 @@ The state and the observable are two elements of one cone in the Hermitian secto
 
 Kept: the sector and its two blocks, the pairwise collapse of the four forms, the sector's non-closure under products with the Jordan reading, the square and the cone, the scalar part as weight; the spectral decomposition with the idempotents and eigenvalues, the two-sphere of axes, the degenerate case, the four forms of positivity, the partial order; the state with its normalisation, eigenvalues, purity, mixedness and the $S_{\mathrm{lin}}=2N$ identity, the pure/null/zero-divisor equivalence, the centre and its entropy, the slice convention, the radius-only entropy; the Born weight with its derivation, the analyser law, the pure and maximally mixed limits, the three algebraic properties, the variance, and the derived-versus-postulated split; the effects, the POVM weights and sharpness with the non-update caveat; the $U(2)$ result, the boost radius law, and the centrality theorem with the quaternion contrast; the particle state with $\vec s_\Psi=-\vec v$, the causality correspondence, $\frac12\gamma^{-2}$, the Klein-model reading, the velocity identification and the two-sector table; and all seven disclaimers.
 
-## Situation in Case of a Preferred Spatial Direction
+## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
 
 ### The Oriented Orthonormal Basis
 
@@ -149,4 +149,4 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ are a basis: squares zero, mixed products the two projectors, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ their sum. They give the ideals, the $2+2$, the spinor plane and the creation/annihilation pair. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

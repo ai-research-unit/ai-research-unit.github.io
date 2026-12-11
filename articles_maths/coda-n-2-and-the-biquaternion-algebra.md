@@ -112,7 +112,7 @@ $$
 \tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})
 $$
 
-are idempotent, orthogonal and complete, with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$. The computation confirms the three identities on the coefficients, and it is the frame of the coda.
+are idempotent, orthogonal and complete, with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$. The computation confirms the three identities on the coefficients, and it is the frame of the coda.
 
 **The frame cuts the algebra into four corners of two real dimensions.** Put
 
@@ -155,7 +155,7 @@ so the exponential of the anti-Hermitian half gives the rotations and the expone
 **The norm is the product of the two corner coordinates.** On the diagonal subalgebra $\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$ the quaternionic algebraic norm is
 
 $$
-N(\alpha_+\tilde\Pi_{\mathrm{id},++}\alpha_-\tilde\Pi_{\mathrm{id},-})=\alpha_+\alpha_-,
+N(\alpha_+\tilde\Pi_{\mathrm{id},+}+\alpha_-\tilde\Pi_{\mathrm{id},-})=\alpha_+\alpha_-,
 $$
 
 the product of the two Peirce coordinates, since $\tilde\Pi_{\mathrm{id},\pm}^{\natural}=\tilde\Pi_{\mathrm{id},\mp}$ and the two idempotents are orthogonal. The computation confirms the identity on random pairs of coefficients, and it is the reason the norm of the coda is written in the Peirce coordinates.

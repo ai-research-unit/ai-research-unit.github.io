@@ -67,7 +67,7 @@ The product is zero exactly when the two isotropic vectors are proportional and 
 
 ### 6. The ladder needs a pair, and it has two rungs and no third
 
-A single nilpotent is a direction and not yet a state, and the direction is the preferred spatial direction $\vec u_{\mathrm r}$ — the axis the state is prepared on, supplied by the state and not by the algebra — with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$:
+A single nilpotent is a direction and not yet a state, and the direction is the particular spatial direction $\vec u_{\mathrm r}$ — the axis the state is prepared on, supplied by the state and not by the algebra — with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$:
 
 $$
 \vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}\bigr),\qquad \{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t,

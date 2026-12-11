@@ -210,7 +210,7 @@ $$
 \qquad
 \tilde\Pi_{\mathrm{id},-}=\frac{e_t-i\vec c}{2},
 \qquad
-\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t,
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,
 \qquad
 \tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm},
 \qquad

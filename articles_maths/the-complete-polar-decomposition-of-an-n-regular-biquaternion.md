@@ -833,13 +833,13 @@ $$
 \qquad
 \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,
 \qquad
-\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t,
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,
 $$
 
 and
 
 $$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}.
 $$
 
 The eigenvalues are distinct and nonzero, and the idempotents are the spectral projections.
@@ -853,7 +853,7 @@ $$
 The idempotent identities follow from $\vec{Ζ}^2=e_t$ and the commutation of $\vec{Ζ}$ with itself. The spectral decomposition is checked by expanding the right-hand side:
 
 $$
-\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}
+\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}
 =\frac{\lambda_++\lambda_-}{2}e_t+\frac{\lambda_+-\lambda_-}{2}\vec{Ζ}
 =Q_te_t+iB\vec{Ζ}
 =Q_te_t+\vec Q.
@@ -866,7 +866,7 @@ The two signs of $B$ exchange $\vec{Ζ}$ with $-\vec{Ζ}$, $\tilde\Pi_{\mathrm{i
 Since $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ and $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is central,
 
 $$
-\tilde U=\mu_+\tilde\Pi_{\mathrm{id},++}\mu_-\tilde\Pi_{\mathrm{id},-},
+\tilde U=\mu_+\tilde\Pi_{\mathrm{id},+}+\mu_-\tilde\Pi_{\mathrm{id},-},
 \qquad
 \mu_\pm=\frac{\lambda_\pm}{\varrho\,e^{i\theta_{\mathrm{pha}}}}.
 $$

@@ -1,22 +1,22 @@
-# __The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences__
+# __The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences__
 
 ## Introduction
 
-A **preferred spatial direction** is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is isotropic, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences.
+A **particular spatial direction** is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is isotropic, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences.
 
 The chain has three links and they are not the same size. **The first link is the axis.** One real unit pure element $\vec u_{\mathrm r}$ fixes the two projectors $\tilde\Pi_{\mathrm{id},\pm}$, the four Peirce corners, the two minimal left ideals and the $2+2$ split. **The second link is the completion.** The axis does not fix an ordered pair of transverse directions, and the pair is what writes the two nilpotents $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ by name; it costs one orientation bit. **The third link is the coordinate basis.** The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r2},i\vec u_{\mathrm r3}$ are a $\mathbb{C}$-basis of $\mathbb{B}$ and an $\mathbb{R}$-basis of its Hermitian sector at the same time, and they are a way of printing the answer and not a new input.
 
-The distinction between link one and link two is the article's own subject. The projectors cost the axis alone; the nilpotents cost the axis and the orientation bit. A text that says "the preferred direction gives the Peirce basis" has merged the two links, and a text that says "the oriented basis gives the decomposition" has merged link three into link one. **The chain is ordered: axis, then completion, then coordinates; and every later object is a consequence of the first.**
+The distinction between link one and link two is the article's own subject. The projectors cost the axis alone; the nilpotents cost the axis and the orientation bit. A text that says "the particular spatial direction gives the Peirce basis" has merged the two links, and a text that says "the oriented basis gives the decomposition" has merged link three into link one. **The chain is ordered: axis, then completion, then coordinates; and every later object is a consequence of the first.**
 
 The consequences are what the last links buy: at the four Peirce elements the algebra carries a two-dimensional column, a shift of nilpotence index two on it, and a phase freedom with one discrete exchange. §*The Peirce Basis* states them, and §*The Chain, and the Size of Each Link* keeps the bookkeeping of what each link costs.
 
-Nothing here is a field equation, a Lagrangian or a physics statement. The article ends at the algebra. It prints no gamma matrix, because a gamma display is a second display of the same frame and not a link of the chain; *Audit Peirce: Retiring the Peirce Basis, the Ideals, the Spinors, the Gamma Matrices and the 2+2 from the Physics and Internal Articles* is the record of why. The physical reading of the column stated in §*The Consequences* belongs to *The Dirac Field in a Preferred Spatial Direction* and is not claimed here.
+Nothing here is a field equation, a Lagrangian or a physics statement. The article ends at the algebra. It prints no gamma matrix, because a gamma display is a second display of the same frame and not a link of the chain; *Audit Peirce: Retiring the Peirce Basis, the Ideals, the Spinors, the Gamma Matrices and the 2+2 from the Physics and Internal Articles* is the record of why. The physical reading of the column stated in §*The Consequences* belongs to *The Dirac Field in a Particular Spatial Direction* and is not claimed here.
 
 **The glyphs.** No element of the algebra in this article is written with a letter of its own. The projectors are $\tilde\Pi_{\mathrm{id},\pm}$, the nilpotents are $\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$, a generic element is $\tilde Q$ with the four complex Peirce coordinates $Q_{\varsigma\varsigma'}$, scalars and carrying no tilde, the two left ideals are $S_\pm$, and a scalar that is not one of the eight reserved glyphs takes $\digamma$ with a role label. The Peirce words are those of *Special Element and Peirce Conventions*, §*The General Peirce Convention*.
 
 ## The Axis and Its Consequences
 
-**The datum.** Let $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ be the biquaternion algebra, with $e_t$ the identity, $\vec e_\imath$ the three real pure units, $\vec e_\imath^{2}=-e_t$, and $i$ the central imaginary. A **preferred spatial direction** is a real unit pure element
+**The datum.** Let $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ be the biquaternion algebra, with $e_t$ the identity, $\vec e_\imath$ the three real pure units, $\vec e_\imath^{2}=-e_t$, and $i$ the central imaginary. A **particular spatial direction** is a real unit pure element
 
 $$
 \vec u_{\mathrm r}\in\mathbb{B},\qquad \vec u_{\mathrm r}^{\natural}=-\vec u_{\mathrm r},\qquad \langle\vec u_{\mathrm r}\rangle_{\natural}=1,\qquad \vec u_{\mathrm r}^{2}=-e_t,
@@ -101,7 +101,7 @@ $$
 
 **These are the identities of the corpus, and nothing is added.** The pair written here is the pair of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*, where the star, the nilpotence and the two products are proved from $\vec u_{\mathrm r2}\vec u_{\mathrm r3}=\vec u_{\mathrm r1}$; the only things this article supplies are the signs of the pair and its place in the chain. Reversing the orientation, $\vec u_{\mathrm r2}\mapsto-\vec u_{\mathrm r2}$, sends the projectors to themselves and exchanges the two nilpotents; that is the content of the bit.
 
-## Situation in Case of a Preferred Spatial Direction
+## Situation in Case of a Particular Spatial Direction
 
 **This section is conditional.** The direction is the article's own: it is named above, supplied by nothing in the algebra, and this section reads that same direction and introduces no second axis. The completion fixes the orientation bit and the two transverse members; the oriented orthonormal basis is then a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector, and the Peirce basis is the same frame written in its four idempotent-induced units. Both are readings of the algebra at one declared direction, and nothing in this section is a law. **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
@@ -224,7 +224,7 @@ $$
 
 which is the Peirce frame group $\vec\Pi_{\mathrm{nil},+}\mapsto t_1t_2^{-1}\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}\mapsto t_2t_1^{-1}\vec\Pi_{\mathrm{nil},-}$ of *Special Element and Peirce Conventions*, §*The General Peirce Convention*, restricted to the Hermitian normalization $\lvert t_1\rvert=\lvert t_2\rvert=1$, where it is a torus of phases and $t_1t_2^{-1}=\digamma_{\mathrm{frm}}$. The products, the projectors and the column are unchanged, and only the two off-diagonal units turn. The orientation bit exchanges the two nilpotents, hence exchanges the two summands of the column. **So the column is a function of the axis and the completion, its splitting into two summands is a function of the bit, and the naming of the two nilpotents is defined up to the phase of the frame group.**
 
-**The physical reading is not claimed here.** On the column the shift has one non-zero step away from the projector and none back beyond it, and what that step means is not an algebraic question. The reading is stated, with the field equation that decides it, in *The Dirac Field in a Preferred Spatial Direction*, §*The Peirce Basis*; the present article proves the column and stops.
+**The physical reading is not claimed here.** On the column the shift has one non-zero step away from the projector and none back beyond it, and what that step means is not an algebraic question. The reading is stated, with the field equation that decides it, in *The Dirac Field in a Particular Spatial Direction*, §*The Peirce Basis*; the present article proves the column and stops.
 
 ## The Chain, and the Size of Each Link
 
@@ -246,19 +246,19 @@ which is the Peirce frame group $\vec\Pi_{\mathrm{nil},+}\mapsto t_1t_2^{-1}\vec
 
 **No gamma matrices.** A gamma set is five basis operators of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ fixed by a frame; it is a second display of the same four coordinates and it is retired in the physics corpus. This article prints none, and the chain needs none: every object of the chain is an element of $\mathbb{B}$ or a product of elements.
 
-**No physics.** There is no field equation and no Lagrangian here, and the column of §*The Consequences* is not a state space: it is the minimal left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ read in the Peirce coordinates, and the reading of its two summands is left to *The Dirac Field in a Preferred Spatial Direction*. The mass term, the dispersion relation and the reading of a field as an element of $\mathbb{B}$ belong to that article, which cites this one for the algebra.
+**No physics.** There is no field equation and no Lagrangian here, and the column of §*The Consequences* is not a state space: it is the minimal left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ read in the Peirce coordinates, and the reading of its two summands is left to *The Dirac Field in a Particular Spatial Direction*. The mass term, the dispersion relation and the reading of a field as an element of $\mathbb{B}$ belong to that article, which cites this one for the algebra.
 
 **No claim that the direction is selected.** The algebra selects no axis. The declaration is made by the problem that is being read, and the article's whole content is what the declaration buys once it is made.
 
 ## Summary
 
-A preferred spatial direction is one declared real unit pure element $\vec u_{\mathrm r}$. From it alone come the two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, the four Peirce corners, the two minimal left ideals and the $2+2$ split. From it and one ordered transverse pair come one nilpotent $\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$ and its star $\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$, the Peirce basis with its multiplication table cited and not reprinted, the four Peirce coordinates, and the column $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\}$ on which the two nilpotents are the two off-diagonal units. The chain is ordered — axis, completion, coordinates — and each link costs a strictly larger datum than the one before. On the column the shift stops after two steps because the nilpotence index in $M_2(\mathbb{C})$ is two, the transverse rotation is a torus of phases that leaves every projector and every product invariant, and the orientation bit exchanges the two summands of the column. The invariant decomposition attached to the axis is the four-corner one, and the $2+2$ is its grouping by value.
+A particular spatial direction is one declared real unit pure element $\vec u_{\mathrm r}$. From it alone come the two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, the four Peirce corners, the two minimal left ideals and the $2+2$ split. From it and one ordered transverse pair come one nilpotent $\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$ and its star $\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$, the Peirce basis with its multiplication table cited and not reprinted, the four Peirce coordinates, and the column $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\}$ on which the two nilpotents are the two off-diagonal units. The chain is ordered — axis, completion, coordinates — and each link costs a strictly larger datum than the one before. On the column the shift stops after two steps because the nilpotence index in $M_2(\mathbb{C})$ is two, the transverse rotation is a torus of phases that leaves every projector and every product invariant, and the orientation bit exchanges the two summands of the column. The invariant decomposition attached to the axis is the four-corner one, and the $2+2$ is its grouping by value.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\vec u_{\mathrm r}=\vec u_{\mathrm r1}$ | The declared real unit pure element: the preferred spatial direction, the first member of the frame triple |
+| $\vec u_{\mathrm r}=\vec u_{\mathrm r1}$ | The declared real unit pure element: the particular spatial direction, the first member of the frame triple |
 | $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | The ordered orthonormal completion of the triple, $\vec u_{\mathrm r2}\vec u_{\mathrm r3}=\vec u_{\mathrm r1}$, with $\vec u_{\mathrm r1}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$ |
 | $\tilde\Pi_{\mathrm{id},\pm}=\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}$ | The two projectors of the axis, $\tfrac12(e_t\pm i\vec u_{\mathrm r1})$, numbered 1 for $+$ and 2 for $-$ |
 | $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ | One nilpotent of the transverse pair, $\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$, and its star $\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$; numerals count, signs belong to the idempotents |
@@ -279,4 +279,4 @@ A preferred spatial direction is one declared real unit pure element $\vec u_{\m
 - [The Companion Nilpotents of the Biquaternion Algebra](the-companion-nilpotents-of-the-biquaternion-algebra.html), for the two nilpotents and their products without an axis.
 - [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the potent tag, the Peirce basis and the frame group used here.
 - [Reserved Letters Conventions](reserved-letters-conventions.html), for the element families and the fallback glyph $\digamma$.
-- [The Dirac Field in a Preferred Spatial Direction](../articles_physics/the-dirac-field-in-a-preferred-spatial-direction.html), for the physical reading of the column, which this article does not claim.
+- [The Dirac Field in a Particular Spatial Direction](../articles_physics/the-dirac-field-in-a-particular-spatial-direction.html), for the physical reading of the column, which this article does not claim.

@@ -31,7 +31,7 @@ The letters. The argument is $\tilde X$. The parameters are $\tilde Q$ and $\til
 
 Boundaries. The algebra and its centre are *Introduction to the Algebra of Biquaternions*; the ambient operator space is *The Endomorphisms of the Biquaternion Algebra*; the four forms and the four norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the idempotents and the corner decomposition are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, *The Peirce Decomposition* and *Special Element and Peirce Conventions*; the sectors $\Sigma_{\varepsilon\varsigma_{\mathrm{sct}}}$ are *The Spectral Strata*; the matrix models are the three representation articles. No topology, no derivative and no dynamics appear.
 
-**The display is cited, not built.** The one display here that names the idempotents and the nilpotents is read through the passage stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); the list of operators is not a derivation of that family.
+**The display is cited, not built.** The one display here that names the idempotents and the nilpotents is read through the passage stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); the list of operators is not a derivation of that family.
 
 ## The Source Table
 
@@ -536,7 +536,7 @@ L_{\tilde\Pi_{\mathrm{id},\pm}}(\mathbb{B})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm
 \mathbb{B}=S_+\oplus S_- .
 $$
 
-The warrant. The image of a left multiplication is the left ideal of the element, and the ideal of a minimal idempotent is minimal. Each has complex dimension two and the two are complementary, since $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$ and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$.
+The warrant. The image of a left multiplication is the left ideal of the element, and the ideal of a minimal idempotent is minimal. Each has complex dimension two and the two are complementary, since $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$.
 
 The reading. A value is read off a space that a projector selects, and the selection is the one-sided operator of that projector; the words are *spinor chirality* for the value and *operator chirality* for the side of the operator that cuts it. A state of a given value is an element of that ideal. The axis is a parameter of the family and not a datum of the algebra, so the two values of this construction are exchanged by a rotation and carry no invariant label. What physics calls left and right must therefore be supplied by an interaction and not by the algebra, which is the standard position and is a theorem here.
 

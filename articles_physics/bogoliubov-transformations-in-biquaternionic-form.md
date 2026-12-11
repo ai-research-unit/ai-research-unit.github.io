@@ -238,7 +238,7 @@ This is a small but genuine structural statement. In the framework the one-mode 
 **Established (algebra).**
 - The one-mode canonical conditions are $|\alpha|^2+|\beta|^2=1$ and $\alpha\beta=0$, computed directly from $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ and $\vec\Pi_{\mathrm{nil},+}^2=0$; equivalently $\{\vec b,\vec b^{*}\}=(|\alpha|^2+|\beta|^2)e_t$ and $\{\vec b,\vec b\}=2\alpha\beta e_t$.
 - The one-mode Bogoliubov group is $O(2)=\mathrm{U}(1)\rtimes\mathbb{Z}_2$: the inner phases and the particle–hole exchange. There is no continuous one-mode squeezing; the coset $O(2)/\mathrm{U}(1)$ is the two-point set $\{$identity, particle–hole$\}$.
-- The one-mode quadratic Hamiltonian is automatically diagonal, $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-+Be}{}_t$, because the pairing elements vanish.
+- The one-mode quadratic Hamiltonian is automatically diagonal, $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-}+Be}{}_t$, because the pairing elements vanish.
 
 **Standard, and transcribed.**
 - The general Bogoliubov transformation, the canonical conditions $uu^\dagger+vv^\dagger=I$, $uv^T+vu^T=0$, the Majorana form, the groups $O(2n)$, $\mathrm{U}(n)$ and the squeezing cosets, and their dimensions $n(n-1)$ and $n(n+1)$.
@@ -251,9 +251,9 @@ This is a small but genuine structural statement. In the framework the one-mode 
 - Whether the vanishing of one-mode fermionic squeezing has observable consequences in the framework's own terms — beyond the absence of a one-mode gap — is not settled.
 - The bosonic Bogoliubov transformation has no algebra realization, since $\mathbb{B}$ contains no bosonic ladder; the symplectic case is transcribed.
 
-## Situation in Case of a Preferred Spatial Direction
+## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis that separates the two modes of the transformation, and the projection read is the particle number.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis that separates the two modes of the transformation, and the projection read is the particle number.
 
 ### The Oriented Orthonormal Basis
 
@@ -265,7 +265,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 
@@ -275,7 +275,7 @@ $$
 \qquad
 \big\{\vec b,\vec b\big\}=2\alpha\beta\,e_t\;},
 $$
-so the canonical conditions are $|\alpha|^2+|\beta|^2=1$ and $\alpha\beta=0$. The solutions are the phases $\vec b=\exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},+}$, an inner automorphism generated by the number operator, and the particle–hole exchange $\vec b=\exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},-}$, which swaps the vacuum idempotent with the number idempotent. The one-mode Bogoliubov group is $O(2)=\mathrm{U}(1)\rtimes\mathbb{Z}_2$, with the Fock-preserving subgroup the $\mathrm{U}(1)$ of phases and the discrete coset $O(2)/\mathrm{U}(1)$; there is **no continuous squeezing**, and the one-mode quadratic Hamiltonian is automatically diagonal, $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-+Be}{}_t$, because the one-mode pairing elements vanish.
+so the canonical conditions are $|\alpha|^2+|\beta|^2=1$ and $\alpha\beta=0$. The solutions are the phases $\vec b=\exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},+}$, an inner automorphism generated by the number operator, and the particle–hole exchange $\vec b=\exp(i\theta_{\mathrm{par}})\vec\Pi_{\mathrm{nil},-}$, which swaps the vacuum idempotent with the number idempotent. The one-mode Bogoliubov group is $O(2)=\mathrm{U}(1)\rtimes\mathbb{Z}_2$, with the Fock-preserving subgroup the $\mathrm{U}(1)$ of phases and the discrete coset $O(2)/\mathrm{U}(1)$; there is **no continuous squeezing**, and the one-mode quadratic Hamiltonian is automatically diagonal, $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-}+Be}{}_t$, because the one-mode pairing elements vanish.
 
 Fermionic squeezing requires at least two modes. For $n$ modes the Bogoliubov group is $O(2n)$ (fermions) or $Sp(2n,\mathbb{R})$ (bosons), the Fock-preserving subgroup is $\mathrm{U}(n)$, and the squeezing coset has dimension $n(n-1)$ or $n(n+1)$. The thermal transformations of the Unruh and Hawking calculations have $v\ne0$ and lie in that coset; they are many-mode objects, not inner automorphisms of $\mathbb{B}$, and, in the field limit, the two vacua they relate need not be unitarily equivalent. The biquaternion algebra holds one mode; the squeezing lives in the module.
 
@@ -300,7 +300,7 @@ Fermionic squeezing requires at least two modes. For $n$ modes the Bogoliubov gr
 | $O(2n)$, $\mathrm{U}(n)$, $O(2n)/\mathrm{U}(n)$ | Bogoliubov group, Fock subgroup, squeezing coset (discrete at $n=1$) |
 | $n(n-1)$, $n(n+1)$ | Squeezing-coset dimensions (fermion, boson) |
 | $\lvertu\rvert^2=(1+\exp(-\beta\omega))^{-1}$, $\lvertv\rvert^2=(\exp(\beta\omega)+1)^{-1}$ | Thermal fermionic coefficients |
-| $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-+Be}{}_t$ | One-mode quadratic Hamiltonian (automatically diagonal) |
+| $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-}+Be}{}_t$ | One-mode quadratic Hamiltonian (automatically diagonal) |
 
 ## Further Reading
 

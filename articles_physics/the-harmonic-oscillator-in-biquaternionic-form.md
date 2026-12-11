@@ -119,7 +119,7 @@ The failure is structural, not accidental: the bracket of two observables is spa
 
 A single mode has an infinite-dimensional state space, and $\mathbb{B}\cong M_2(\mathbb{C})$ is finite-dimensional. So no full oscillator is represented in the algebra, and the question becomes which part of the oscillator is.
 
-The part that is, is the two-level truncation. Restrict the mode to the span of its two lowest levels, and replace the ladder operators by their finite-dimensional images, written at the mode's own axis — the preferred spatial direction $\vec u_{\mathrm r}$ on which the oscillator is prepared, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the algebra privileges no direction, so this one is declared and not derived:
+The part that is, is the two-level truncation. Restrict the mode to the span of its two lowest levels, and replace the ladder operators by their finite-dimensional images, written at the mode's own axis — the particular spatial direction $\vec u_{\mathrm r}$ on which the oscillator is prepared, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the algebra privileges no direction, so this one is declared and not derived:
 
 $$
 \vec\Pi_{\mathrm{nil},+}=|0\rangle\langle1|=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\qquad
@@ -215,9 +215,9 @@ The exercise settles the two-sector claim and separates what the algebra adds fr
 
 The title of the article promises a biquaternion form of the oscillator. What the algebra contains is a biquaternion form of the two-level truncation, together with a structural account of the two sectors that a full oscillator would have to respect; a genuine mode, with its infinite ladder and its squeezing, would require an infinite-dimensional module, and $\mathbb{B}$ does not supply one.
 
-## Situation in Case of a Preferred Spatial Direction
+## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the axis of the oscillator's polarisation, and the projection read is the number of quanta.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the axis of the oscillator's polarisation, and the projection read is the number of quanta.
 
 ### The Oriented Orthonormal Basis
 
@@ -229,7 +229,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 

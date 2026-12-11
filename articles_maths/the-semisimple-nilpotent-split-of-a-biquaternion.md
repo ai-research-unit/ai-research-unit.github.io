@@ -92,10 +92,10 @@ The non-scalar semisimple type has two Peirce sub-cases, which the decomposition
 
 | sub-case | condition | decomposition | Peirce occupancy |
 |---|---|---|---|
-| semisimple, unit | $B^2\neq0$, $Q_t^2+B^2\neq0$ | $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$, both $\lambda_\pm\neq0$ | two diagonal corners |
+| semisimple, unit | $B^2\neq0$, $Q_t^2+B^2\neq0$ | $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, both $\lambda_\pm\neq0$ | two diagonal corners |
 | semisimple, zero divisor | $B^2\neq0$, $Q_t^2+B^2=0$ | $\tilde Q=\lambda\tilde\Pi_{\mathrm{id}}$, one $\lambda\neq0$ | one diagonal corner |
 
-The condition of the second row is the vanishing of the constant term of $p_{\tilde Q}$, that is $\tilde Q\tilde Q^{\natural}=0$. One eigenvalue is then zero, the element is a non-zero complex multiple of a non-trivial idempotent, and it is a zero divisor. The first row is invertible: its inverse is $\lambda_+^{-1}\tilde\Pi_{\mathrm{id},++}\lambda_-^{-1}\tilde\Pi_{\mathrm{id},-}$. Both rows have $\tilde Q_s=\tilde Q$ and $\vec\Pi_{\mathrm{nil}}=0$, so the Jordan–Chevalley decomposition does not see the difference; the Peirce decomposition does.
+The condition of the second row is the vanishing of the constant term of $p_{\tilde Q}$, that is $\tilde Q\tilde Q^{\natural}=0$. One eigenvalue is then zero, the element is a non-zero complex multiple of a non-trivial idempotent, and it is a zero divisor. The first row is invertible: its inverse is $\lambda_+^{-1}\tilde\Pi_{\mathrm{id},+}+\lambda_-^{-1}\tilde\Pi_{\mathrm{id},-}$. Both rows have $\tilde Q_s=\tilde Q$ and $\vec\Pi_{\mathrm{nil}}=0$, so the Jordan–Chevalley decomposition does not see the difference; the Peirce decomposition does.
 
 **Remark (the two words).** *Semisimple* is a property of the minimal polynomial, and it includes the scalar line; *regular* in the spectral articles means $B^2\neq0$, which is the same condition as semisimple for a non-scalar element, while the scalar line is semisimple and spectrally degenerate at once. *Unit* and *zero divisor* are properties of the product, and the second table is their restriction to the non-scalar semisimple type.
 
@@ -164,7 +164,7 @@ which uses $\vec Q^2=0$. No pairing of two different elements occurs.
 For $B^2\neq0$ the spectral frame gives
 
 $$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-},\qquad
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-},\qquad
 \lambda_\pm=Q_t\pm iB,\qquad
 \tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\pm\vec{Ζ}}{2},\qquad
 \vec{Ζ}=-\frac{i\vec Q}{B},
@@ -197,10 +197,10 @@ Take $\tilde Q=2e_t+\vec e_x$. Then $B^2=1$, $B=1$, and
 $$
 \lambda_\pm=2\pm i,\qquad
 \tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\mp i\vec e_x}{2},\qquad
-\tilde Q=(2+i)\tilde\Pi_{\mathrm{id},++}(2-i)\tilde\Pi_{\mathrm{id},-} .
+\tilde Q=(2+i)\tilde\Pi_{\mathrm{id},+}+(2-i)\tilde\Pi_{\mathrm{id},-} .
 $$
 
-The element is semisimple, $\tilde Q_s=\tilde Q$ and $\vec\Pi_{\mathrm{nil}}=0$. It is invertible, with inverse $(2+i)^{-1}\tilde\Pi_{\mathrm{id},++}(2-i)^{-1}\tilde\Pi_{\mathrm{id},-}$, and its multiplicative form is $\tilde Q=\tilde Q\,e_t$.
+The element is semisimple, $\tilde Q_s=\tilde Q$ and $\vec\Pi_{\mathrm{nil}}=0$. It is invertible, with inverse $(2+i)^{-1}\tilde\Pi_{\mathrm{id},+}+(2-i)^{-1}\tilde\Pi_{\mathrm{id},-}$, and its multiplicative form is $\tilde Q=\tilde Q\,e_t$.
 
 ### A Semisimple Zero Divisor
 
@@ -241,7 +241,7 @@ $$
 In the standard frame $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec e_z)/2$, with generators $\vec\Pi_{\mathrm{nil},+}=(i\vec e_x-\vec e_y)/2$ and $\vec\Pi_{\mathrm{nil},-}=(i\vec e_x+\vec e_y)/2$, the element reads
 
 $$
-\tilde Q=2(\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-})-2i\vec\Pi_{\mathrm{nil},+},
+\tilde Q=2(\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-})-2i\vec\Pi_{\mathrm{nil},+},
 $$
 
 so the semisimple part occupies the two diagonal corners and the nilpotent part the corner $+-$.

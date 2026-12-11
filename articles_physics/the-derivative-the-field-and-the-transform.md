@@ -342,7 +342,7 @@ What survives, and what fails. The Pythagorean identity, the hyperbolic identity
 **The logarithm.** In the oscillatory regime the logarithm is
 
 $$
-\tilde Q_{\log}=\mu_+\tilde\Pi_{\mathrm{id},++}\mu_-\tilde\Pi_{\mathrm{id},-},
+\tilde Q_{\log}=\mu_+\tilde\Pi_{\mathrm{id},+}+\mu_-\tilde\Pi_{\mathrm{id},-},
 \qquad
 \mu_\pm=\operatorname{Log}\eta_{\pm}+2\pi ik_\pm,
 \qquad

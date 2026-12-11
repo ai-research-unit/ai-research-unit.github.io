@@ -142,7 +142,7 @@ $$
 (-1)^F \vec\Pi_{\mathrm{nil},-} (-1)^F = -\vec\Pi_{\mathrm{nil},-} .
 $$
 
-**A numerical check on the whole set.** Representing $\mathbb{B}$ by $2\times2$ complex matrices through $\mathsf{M}_2$ and using explicit complex arithmetic on the coefficients, one finds: $\tilde\Pi_{\mathrm{id},+}^2-\tilde\Pi_{\mathrm{id},+}=0$; $\tilde\Pi_{\mathrm{id},+}^{*}-\tilde\Pi_{\mathrm{id},+}=0$; $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=0$ with $\mathrm{Tr}\,\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=1$; $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=I_2$; $\mathsf{M}_2((-1)^F)=\sigma_3$; and $\mathsf{M}_2((-1)^F\vec\Pi_{\mathrm{nil},+}(-1)^F) = -\mathsf{M}_2(\vec\Pi_{\mathrm{nil},+})$, all to machine precision ($<10^{-16}$). The vacuum expectation values, $\langle\cdot\rangle_t=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\,\cdot\,)$, reproduce the mode algebra,
+**A numerical check on the whole set.** Representing $\mathbb{B}$ by $2\times2$ complex matrices through $\mathsf{M}_2$ and using explicit complex arithmetic on the coefficients, one finds: $\tilde\Pi_{\mathrm{id},+}^2-\tilde\Pi_{\mathrm{id},+}=0$; $\tilde\Pi_{\mathrm{id},+}^{*}-\tilde\Pi_{\mathrm{id},+}=0$; $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=0$ with $\mathrm{Tr}\,\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=1$; $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=I_2$; $\mathsf{M}_2((-1)^F)=\sigma_3$; and $\mathsf{M}_2((-1)^F\vec\Pi_{\mathrm{nil},+}(-1)^F) = -\mathsf{M}_2(\vec\Pi_{\mathrm{nil},+})$, all to machine precision ($<10^{-16}$). The vacuum expectation values, $\langle\cdot\rangle_t=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\,\cdot\,)$, reproduce the mode algebra,
 $$
 \langle \vec\Pi_{\mathrm{nil},-} \vec\Pi_{\mathrm{nil},+}\rangle_t = 2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\big) = 0,
 \qquad
@@ -271,7 +271,7 @@ $$
 \qquad
 \tilde\Pi_{\mathrm{id},-} = \tfrac12\big(e_t-i\vec u_{\mathrm r}\big) = \mathsf{M}_2^{-1}\begin{pmatrix}0&0\\0&1\end{pmatrix}\;}
 $$
-at the state's own axis $\vec u_{\mathrm r}$, its Bloch vector, with $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-} = e_t$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, and $(-1)^F = i\vec u_{\mathrm r} = \tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$. The frame $\vec u_{\mathrm r}=\vec e_z$ is the worked example and not the law. Minimality is equivalently rank one, equivalently the one-dimensional corner $\tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}$, equivalently the minimality of the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$. That ideal is the two-complex-dimensional fundamental module — the one-particle spinor space — so the vacuum idempotent determines the module on which the field lives.
+at the state's own axis $\vec u_{\mathrm r}$, its Bloch vector, with $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-} = e_t$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, and $(-1)^F = i\vec u_{\mathrm r} = \tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$. The frame $\vec u_{\mathrm r}=\vec e_z$ is the worked example and not the law. Minimality is equivalently rank one, equivalently the one-dimensional corner $\tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}$, equivalently the minimality of the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$. That ideal is the two-complex-dimensional fundamental module — the one-particle spinor space — so the vacuum idempotent determines the module on which the field lives.
 
 The vacuum idempotent is a **zero divisor**: $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural}=0$ and $\det\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+})=0$. It lies on the zero-divisor cone, and the identity is the sum of two null idempotents. The family of vacua is the two-sphere $\tilde\Pi_{\mathrm{id}}(\vec u)$, $\vec u\in S^2$ — the Bloch sphere of pure states — on which the unit real quaternions act transitively, so the framework fixes the manifold of vacua but not one vacuum.
 
@@ -294,7 +294,7 @@ For a field the vacuum is a state in a module and not an element of the algebra:
 | $\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ | Number operator (occupied idempotent) |
 | $\vec u_{\mathrm r}$, $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | Declared vacuum axis and its ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
 | $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2})$, $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ | Single-mode ladder |
-| $(-1)^F=i\vec u_{\mathrm r}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$ | Fermion-parity grading |
+| $(-1)^F=i\vec u_{\mathrm r}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$ | Fermion-parity grading |
 | $\mathbb{B}\tilde\Pi_{\mathrm{id}}(\vec u)\cong\mathbb{C}^2$ | Minimal left ideal; one-particle (spinor) module |
 | $\mathcal{M}_{\text{vac}}\cong S^2$ | Vacuum manifold |
 | $\omega_{\tilde\Pi_{\mathrm{id}}}(\tilde Q_3)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_3^{*})$ | Pure state defined by a minimal idempotent |

@@ -53,9 +53,9 @@ $$
 
 which are the idempotent multiples and the nilpotents of index two. The scalar $\eta$ is the non-zero eigenvalue, and $\eta=2Q_t$; the companion writes it as a letter of its own, and this article writes $\eta$ so that the letter is not mistaken for the unit speed.
 
-## Situation in Case of a Preferred Spatial Direction
+## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the degenerate sectors are the Peirce corners at the declared axis, and the banner is the axis they cost.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the degenerate sectors are the Peirce corners at the declared axis, and the banner is the axis they cost.
 
 ### The Oriented Orthonormal Basis
 
@@ -67,7 +67,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Three Things Called L and R
 
@@ -227,7 +227,7 @@ So a member is a scalar part together with a vector part whose Euclidean square 
 
 ### The Split of a Degenerate Field in This Sector
 
-Take the momentum of §*Massive Plane Waves* with $2\pi\nu_m=1$ and $2\pi\vec\nu_\Phi=\sqrt3\,\vec u_{\mathrm r}$, where the axis is the preferred spatial direction and here the plane wave's own — the propagation direction is the physical datum and the algebra selects none, so it is declared, with the worked example $\vec u_{\mathrm r}=\vec e_z$ — so that $2\pi\nu'_t=2$, $\gamma=2$ and $N(A)=-2$. The inverse factor is
+Take the momentum of §*Massive Plane Waves* with $2\pi\nu_m=1$ and $2\pi\vec\nu_\Phi=\sqrt3\,\vec u_{\mathrm r}$, where the axis is the particular spatial direction and here the plane wave's own — the propagation direction is the physical datum and the algebra selects none, so it is declared, with the worked example $\vec u_{\mathrm r}=\vec e_z$ — so that $2\pi\nu'_t=2$, $\gamma=2$ and $N(A)=-2$. The inverse factor is
 
 $$
 A^{-1}=\tfrac12\bigl(e_t+i\sqrt3\,\vec u_{\mathrm r}\bigr),

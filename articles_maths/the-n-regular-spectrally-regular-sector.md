@@ -159,7 +159,7 @@ $$
 f(\tilde Q)=f(\lambda_+)e_++f(\lambda_-)e_-,\qquad
 \tilde Q^{-1}=\lambda_+^{-1}e_++\lambda_-^{-1}e_-,
 $$
-the second because $\lambda_+\lambda_-=N\neq0$; it agrees with $\tilde Q^{\natural}/N$, since $\lambda_-\tilde\Pi_{\mathrm{id},++}\lambda_+\tilde\Pi_{\mathrm{id},-}=\tilde Q^{\natural}$. The eigenvalue map $\mathbb{B}^\times\to\mathbb{C}^\times\times\mathbb{C}^\times$, $\tilde Q\mapsto(\lambda_+,\lambda_-)$, is surjective, not injective and not a group homomorphism.
+the second because $\lambda_+\lambda_-=N\neq0$; it agrees with $\tilde Q^{\natural}/N$, since $\lambda_-\tilde\Pi_{\mathrm{id},+}+\lambda_+\tilde\Pi_{\mathrm{id},-}=\tilde Q^{\natural}$. The eigenvalue map $\mathbb{B}^\times\to\mathbb{C}^\times\times\mathbb{C}^\times$, $\tilde Q\mapsto(\lambda_+,\lambda_-)$, is surjective, not injective and not a group homomorphism.
 
 **Annihilators.** Since $\tilde Q$ is invertible,
 
@@ -202,11 +202,11 @@ $$
 \vec{Ζ}^2=e_t,\qquad
 \tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm},\qquad
 \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,\qquad
-\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t,
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,
 $$
 and
 $$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}.
 $$
 The pair $\tilde\Pi_{\mathrm{id},\pm}$ is the pair denoted $e_\pm$ in §*The Elements*; the two notations are the same spectral idempotents.
 
@@ -450,7 +450,7 @@ L_{\vec\Pi_{\mathrm{nil},-}}L_{\vec\Pi_{\mathrm{nil},+}}=L_{\tilde\Pi_{\mathrm{i
 \qquad
 L_{\vec\Pi_{\mathrm{nil},\pm}}^2=0,
 $$
-which are $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},\pm}^2=0$.
+which are $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},\pm}^2=0$.
 
 For $\tilde Q$ itself the left action is diagonal,
 $$
@@ -495,25 +495,25 @@ R_{\tilde Q}(\tilde\Pi_{\mathrm{id},-})=\lambda_-\tilde\Pi_{\mathrm{id},-},
 $$
 with the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The left and right actions do not coincide: $R_{\tilde Q}$ and $L_{\tilde Q}$ agree on an element exactly when the element is central, that is, on $\mathbb{C}e_t$.
 
-**A general element.** For $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}$ the left action on the basis is
+**A general element.** For $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$ the left action on the basis is
 $$
-L_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},+})=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+},\qquad
-L_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},-})=Q_{2,11}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\tilde\Pi_{\mathrm{id},-},
+L_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},+})=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+},\qquad
+L_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},-})=Q_{2,11}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\tilde\Pi_{\mathrm{id},-},
 $$
 $$
-L_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},+})=Q_{2,12}\tilde\Pi_{\mathrm{id},++Q}{}_{2,22}\vec\Pi_{\mathrm{nil},+},\qquad
-L_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},-})=Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-},
+L_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},+})=Q_{2,12}\tilde\Pi_{\mathrm{id},+}+Q_{2,22}\vec\Pi_{\mathrm{nil},+},\qquad
+L_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},-})=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
 $$
 and the right action is
 $$
-R_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},+})=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-},\qquad
-R_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},-})=Q_{2,21}\tilde\Pi_{\mathrm{id},++Q}{}_{2,22}\vec\Pi_{\mathrm{nil},-},
+R_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},+})=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-},\qquad
+R_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},-})=Q_{2,21}\tilde\Pi_{\mathrm{id},+}+Q_{2,22}\vec\Pi_{\mathrm{nil},-},
 $$
 $$
-R_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},+})=Q_{2,11}\vec\Pi_{\mathrm{nil},++Q}{}_{2,12}\tilde\Pi_{\mathrm{id},-},\qquad
-R_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},-})=Q_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}.
+R_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},+})=Q_{2,11}\vec\Pi_{\mathrm{nil},+}+Q_{2,12}\tilde\Pi_{\mathrm{id},-},\qquad
+R_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},-})=Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}.
 $$
-The two actions are diagonal exactly on the diagonal subalgebra $\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, of which $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$ is the member with the prescribed eigenvalues. This is the precise sense in which the Peirce coordinates of $\tilde Q_2=\tilde Q$ are the eigenvalues: $Q_{2,12}=Q_{2,21}=0$ is the condition that both actions be diagonal, and $\tilde Q$ is the member with $Q_{2,11}=\lambda_+$ and $Q_{2,22}=\lambda_-$.
+The two actions are diagonal exactly on the diagonal subalgebra $\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, of which $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ is the member with the prescribed eigenvalues. This is the precise sense in which the Peirce coordinates of $\tilde Q_2=\tilde Q$ are the eigenvalues: $Q_{2,12}=Q_{2,21}=0$ is the condition that both actions be diagonal, and $\tilde Q$ is the member with $Q_{2,11}=\lambda_+$ and $Q_{2,22}=\lambda_-$.
 
 **The four elements of the fixed basis.** The coordinates of $e_t,\vec e_x,\vec e_y,\vec e_z$ in $\mathcal{B}$ are read from the expansions. In the standard case, $Q_x=Q_y=0$ with the standard root $i\vec e_z$, that is $B=-Q_z$ and $\lambda_\pm=Q_t\mp iQ_z$, the nilpotents are
 $$
@@ -522,10 +522,10 @@ $$
 $$
 and
 $$
-e_t=\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-},\qquad
+e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-},\qquad
 \vec e_x=-i(\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}),\qquad
 \vec e_y=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-},\qquad
-\vec e_z=-i\tilde\Pi_{\mathrm{id},++i}\tilde\Pi_{\mathrm{id},-}.
+\vec e_z=-i\tilde\Pi_{\mathrm{id},+}+i}\tilde\Pi_{\mathrm{id},-}.
 $$
 Their coordinates are
 $$
@@ -538,7 +538,7 @@ and the left action of the four on the basis is read from the table. In particul
 
 **A general pure element.** Off the axis the coordinates of $\vec e_x,\vec e_y,\vec e_z$ depend on $\vec Q$. For any pure $\vec X$,
 $$
-\vec X=i\,\frac{\vec X\cdot\vec Q}{B}\,(\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-})+X_{12}\vec\Pi_{\mathrm{nil},-+X}{}_{21}\vec\Pi_{\mathrm{nil},+},
+\vec X=i\,\frac{\vec X\cdot\vec Q}{B}\,(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-})+X_{12}\vec\Pi_{\mathrm{nil},-}+X_{21}\vec\Pi_{\mathrm{nil},+},
 \qquad
 X_{12}\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},+}\vec X\tilde\Pi_{\mathrm{id},-},
 \qquad
@@ -637,11 +637,11 @@ They are nevertheless distinct subspaces of $\mathbb{B}$, and the direct sum is 
 
 In the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ of $S_+$, a spinor of the first Peirce copy is
 $$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+},\qquad Q_{2,11},Q_{2,21}\in\mathbb{C},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+},\qquad Q_{2,11},Q_{2,21}\in\mathbb{C},
 $$
 with the coordinate pair $(Q_{2,11},Q_{2,21})$, the first column of the matrix model of §*Matrices and the Column Correspondence*. Under left multiplication by $\tilde Q$,
 $$
-\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},++}\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},+},
+\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},+}+\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},+},
 $$
 so the coordinate pair is sent to
 $$
@@ -649,7 +649,7 @@ $$
 $$
 A spinor of the second Peirce copy is an element of $S_-$,
 $$
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-},\qquad Q_{2,12},Q_{2,22}\in\mathbb{C}.
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},\qquad Q_{2,12},Q_{2,22}\in\mathbb{C}.
 $$
 The order of the coefficients follows the eigenbasis $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ of $S_-$, in which the eigenvalues are $(\lambda_+,\lambda_-)$, so the coordinate pair is $(Q_{2,12},Q_{2,22})$, the second column of the matrix model of §*Matrices and the Column Correspondence*, and
 $$
@@ -665,12 +665,12 @@ The two spinor spaces and their coordinates are collected in the table.
 
 | Spinor space | Eigenbasis | Spinor | Coordinates |
 |---|---|---|---|
-| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ | $Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+}$ | $(Q_{2,11},Q_{2,21})$, column $1$ |
-| $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ | $Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}$ | $(Q_{2,12},Q_{2,22})$, column $2$ |
+| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ | $Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}$ | $(Q_{2,11},Q_{2,21})$, column $1$ |
+| $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ | $Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$ | $(Q_{2,12},Q_{2,22})$, column $2$ |
 
 **A general element is a pair of spinors.** Every $\tilde Q_2\in\mathbb{B}$ splits as
 $$
-\tilde Q_2=\tilde Q_2\tilde\Pi_{\mathrm{id},++}\tilde Q_2\tilde\Pi_{\mathrm{id},-},
+\tilde Q_2=\tilde Q_2\tilde\Pi_{\mathrm{id},+}+\tilde Q_2\tilde\Pi_{\mathrm{id},-},
 $$
 and the two summands are a spinor of the first Peirce copy and a spinor of the second Peirce copy. In the eigenbasis coordinates they are
 $$
@@ -695,7 +695,7 @@ $$
 $$
 where $E_{ij}$ is the matrix unit with $1$ in row $i$ and column $j$. Then every $\tilde Q_2\in\mathbb{B}$ has the unique expansion
 $$
-\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-},
+\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
 \qquad Q_{2,ij}\in\mathbb{C},
 $$
 and is represented by
@@ -717,7 +717,7 @@ The first column of $\mathsf M_2^{Q}(\tilde Q_2)$ is the coordinate vector of $\
 
 A spinor of the first Peirce copy
 $$
-\zeta_+=\alpha\tilde\Pi_{\mathrm{id},++}\beta\vec\Pi_{\mathrm{nil},+}
+\zeta_+=\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec\Pi_{\mathrm{nil},+}
 \longleftrightarrow
 \begin{pmatrix}\alpha\\\beta\end{pmatrix}
 $$
@@ -806,7 +806,7 @@ S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus
 $$
 and every $\tilde Q_2\in\mathbb{B}$ has the unique expansion
 $$
-\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-},
+\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
 \qquad Q_{2,ij}\in\mathbb{C},
 $$
 with $\tilde Q_2=\tilde Q$ having $Q_{2,11}=\lambda_+$, $Q_{2,22}=\lambda_-$ and $Q_{2,12}=Q_{2,21}=0$.
@@ -827,18 +827,18 @@ The $\lambda_+$-eigenspace of $L_{\tilde Q}$ is the right ideal $\tilde\Pi_{\mat
 **Spinors.**
 A spinor of the first Peirce copy is an element of $S_+$,
 $$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+},
 \qquad (Q_{2,11},Q_{2,21})\in\mathbb{C}^2,
 $$
 and under left multiplication
 $$
-\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},++}\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},+},
+\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},+}+\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},+},
 \qquad\text{that is,}\qquad
 (Q_{2,11},Q_{2,21})\longmapsto(\lambda_+Q_{2,11},\;\lambda_-Q_{2,21}).
 $$
 A spinor of the second Peirce copy is an element of $S_-$,
 $$
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-},
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
 \qquad (Q_{2,12},Q_{2,22})\in\mathbb{C}^2,
 $$
 and under left multiplication
@@ -1036,16 +1036,16 @@ with $\lambda_++\lambda_-=2Q_t$ and $\lambda_+\lambda_-=\langle\tilde Q\rangle_{
 **The element.** In the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$,
 
 $$
-\boxed{\ \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++0}\cdot\vec\Pi_{\mathrm{nil},-+0}\cdot\vec\Pi_{\mathrm{nil},++}\lambda_-\tilde\Pi_{\mathrm{id},-}\ }
+\boxed{\ \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+0\cdot\vec\Pi_{\mathrm{nil},-}+0\cdot\vec\Pi_{\mathrm{nil},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}\ }
 $$
 
 $$
-\boxed{\ \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}
+\boxed{\ \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}
 =\frac{\lambda_++\lambda_-}{2}e_t+\frac{\lambda_+-\lambda_-}{2}\vec{Ζ}
 =Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\ }
 $$
 
-with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element: in this basis $L_{\tilde Q}$ has the diagonal values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and $R_{\tilde Q}$ the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The sum weighted by them, $\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_+\vec\Pi_{\mathrm{nil},-}\lambda_-\vec\Pi_{\mathrm{nil},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$, is not $\tilde Q$.
+with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element: in this basis $L_{\tilde Q}$ has the diagonal values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and $R_{\tilde Q}$ the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The sum weighted by them, $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_+\vec\Pi_{\mathrm{nil},-}+\lambda_-\vec\Pi_{\mathrm{nil},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, is not $\tilde Q$.
 
 ## Summary
 

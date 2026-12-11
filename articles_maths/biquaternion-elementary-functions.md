@@ -57,12 +57,12 @@ The spectral data are those of *The Spectrum of a Biquaternion*, §*The Spectral
 | Spectrum | $\sigma(\tilde Q)=\{\lambda_+,\lambda_-\}$ |
 | Eigenvalues | $\lambda_\pm=Q_t\pm iB=Q_t\pm i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ |
 | Eigenprojections | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$, $\vec{Ζ}=-i\vec U$, for $B\neq0$ |
-| Eigenvalue decomposition | $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$, for $B\neq0$ |
+| Eigenvalue decomposition | $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, for $B\neq0$ |
 | Characteristic polynomial | $p_{\tilde Q}(X)=X^2-2Q_tX+\langle\tilde Q\rangle_{\natural}=(X-\lambda_+)(X-\lambda_-)$ |
 | Distinctness | $\lambda_+\neq\lambda_-$ exactly when $B\neq0$ |
 | Norm | $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ |
 | Unit criterion | $\tilde Q$ is invertible exactly when $Q_t^2+B^2\neq0$ |
-| Polynomial calculus | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},++f}(\lambda_-)\tilde\Pi_{\mathrm{id},-}$ for every polynomial $f$, when $B\neq0$ |
+| Polynomial calculus | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},+}+f}(\lambda_-)\tilde\Pi_{\mathrm{id},-}$ for every polynomial $f$, when $B\neq0$ |
 | Lattice | $\ker\exp\cap\mathbb C[\tilde Q]=\{\pi i m\,e_t+\pi n\,\vec U:\ m,n\in\mathbb{Z},\ m\equiv n\pmod2\}$ |
 
 The eigenvalues are distinct in the oscillatory regime and coincide in the nilpotent and scalar regimes; the eigenprojections exist only in the oscillatory regime. The lattice is the parity-matched lattice derived in §*The Logarithm* below; it is not the rectangular lattice $2\pi i\mathbb{Z}e_t\oplus2\pi\mathbb{Z}\vec U$.
@@ -101,10 +101,10 @@ so $\mathbb{C}[\tilde{Q}]=\operatorname{span}_{\mathbb{C}}\{e_t,\tilde{Q}\}$, of
 **Theorem (Idempotent Principle, oscillatory regime).** Let $f$ be defined by a power series with radius of convergence $\rho$, and let $B\neq0$ with $\lvert\lambda_\pm\rvert<\rho$. Then
 
 $$
-\boxed{\; f(\tilde{Q})=f(\lambda_+)\tilde\Pi_{\mathrm{id},++f}(\lambda_-)\tilde\Pi_{\mathrm{id},-},\qquad B\neq0 \;}
+\boxed{\; f(\tilde{Q})=f(\lambda_+)\tilde\Pi_{\mathrm{id},+}+f}(\lambda_-)\tilde\Pi_{\mathrm{id},-},\qquad B\neq0 \;}
 $$
 
-**Proof.** The eigenvalue decomposition gives $\tilde Q^n=\lambda_+^n\tilde\Pi_{\mathrm{id},++}\lambda_-^n\tilde\Pi_{\mathrm{id},-}$ for every $n\geq0$ (*The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*). Summing the series termwise, using $\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$, gives the display; the rearrangement is legitimate because the series converges absolutely in each eigenvalue.
+**Proof.** The eigenvalue decomposition gives $\tilde Q^n=\lambda_+^n\tilde\Pi_{\mathrm{id},+}+\lambda_-^n\tilde\Pi_{\mathrm{id},-}$ for every $n\geq0$ (*The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*). Summing the series termwise, using $\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, gives the display; the rearrangement is legitimate because the series converges absolutely in each eigenvalue.
 
 The same display is the definition of the biquaternion extension of a function given by an integral, an inverse or another complex formula. In the nilpotent regime the idempotents are absent and the series truncates after the linear term, as computed in §*The Exponential* and §*The Logarithm*. The two regimes are the two isomorphism types of $\mathbb{C}[\tilde{Q}]$.
 
@@ -137,7 +137,7 @@ where $\exp(Q_t)$ is the ordinary complex exponential. In the oscillatory case t
 **The oscillatory case.** If $B\neq0$, the Idempotent Principle applies to the exponential series. With the eigenvalues and eigenprojections of §*The Eigenvalue Data*,
 
 $$
-\exp(\tilde Q)=\exp(\lambda_+)\tilde\Pi_{\mathrm{id},++}\exp(\lambda_-)\tilde\Pi_{\mathrm{id},-}
+\exp(\tilde Q)=\exp(\lambda_+)\tilde\Pi_{\mathrm{id},+}+\exp(\lambda_-)\tilde\Pi_{\mathrm{id},-}
 =\exp(Q_t)\bigl(\cos B\,e_t+\sin B\,\vec U\bigr),
 $$
 
@@ -375,7 +375,7 @@ and the scalar part is fixed modulo $\pi i$; equivalently, its imaginary part is
 The eigenvalue decomposition is that of *The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*, and is not derived again. Let $\tilde Q$ be an invertible element with $B\neq0$. The eigenvalues are $\lambda_\pm=Q_t\pm iB$, the pure root is $\vec{Ζ}=-i\vec U=-i\vec Q/B$, and the eigenprojections are $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\pm\vec{Ζ})$; they are primitive, orthogonal and complete, and satisfy
 
 $$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}
 \qquad
 \tilde Q\tilde\Pi_{\mathrm{id},\pm}=\lambda_\pm\tilde\Pi_{\mathrm{id},\pm}.
 $$
@@ -385,7 +385,7 @@ The unordered pair $\{\lambda_+,\lambda_-\}$ is fixed by $\tilde Q$; the ordered
 Every logarithm $\tilde Q_{\log}$ commutes with $\tilde Q$, because $\tilde Q_{\log}\exp(\tilde Q_{\log})=\exp(\tilde Q_{\log})\tilde Q_{\log}$. Since the eigenvalues are distinct, the centraliser is $\mathbb C[\tilde Q]=\operatorname{span}_{\mathbb C}\{e_t,\tilde Q\}$ and $\tilde\Pi_{\mathrm{id},\pm}$ are polynomials in $\tilde Q$ (§*The Peirce Decomposition Relative to the Eigenprojection*). Hence $\tilde Q_{\log}$ has the same eigenprojections,
 
 $$
-\tilde Q_{\log}=\mu_+\tilde\Pi_{\mathrm{id},++}\mu_-\tilde\Pi_{\mathrm{id},-},
+\tilde Q_{\log}=\mu_+\tilde\Pi_{\mathrm{id},+}+\mu_-\tilde\Pi_{\mathrm{id},-},
 $$
 
 and the equation $\exp(\tilde Q_{\log})=\tilde Q$ is equivalent to $\exp\mu_\pm=\lambda_\pm$, by the polynomial calculus of §*Powers, Polynomial Calculus, and the Group of Invertibles*. Thus
@@ -398,7 +398,7 @@ and every logarithm is
 
 $$
 \boxed{\; \tilde Q_{\log}
-=\mu_+\tilde\Pi_{\mathrm{id},++}\mu_-\tilde\Pi_{\mathrm{id},-}
+=\mu_+\tilde\Pi_{\mathrm{id},+}+\mu_-\tilde\Pi_{\mathrm{id},-}
 =\frac{\mu_++\mu_-}{2}\,e_t+\frac{\mu_+-\mu_-}{2i}\,\vec U,
 \qquad
 \mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm \;},
@@ -597,7 +597,7 @@ Then $\exp$ maps $D$ bijectively onto $\mathbb B^\times$, and $\operatorname{Log
 **Proof.** For surjectivity, let $\tilde Q\in\mathbb B^\times$. If $B\neq0$, the numbers $\operatorname{Log}\lambda_\pm$ have imaginary parts in $(-\pi,\pi]$, and
 
 $$
-\tilde Q_1=(\operatorname{Log}\lambda_+)\tilde\Pi_{\mathrm{id},++}(\operatorname{Log}\lambda_-)\tilde\Pi_{\mathrm{id},-}
+\tilde Q_1=(\operatorname{Log}\lambda_+)\tilde\Pi_{\mathrm{id},+}+(\operatorname{Log}\lambda_-)\tilde\Pi_{\mathrm{id},-}
 $$
 
 lies in $D$ and exponentiates to $\tilde Q$. If $B=0$, the element $\operatorname{Log}Q_t\,e_t+\vec Q/Q_t$ lies in $D$ and exponentiates to $\tilde Q$.
@@ -642,7 +642,7 @@ $$
 For a general $\tilde Q_1$, the principal logarithm of $\exp\tilde Q_1$ is the unique element of $D$ in the fibre, and it differs from $\tilde Q_1$ by a kernel element. In the oscillatory regime, let $\mu_\pm$ be the eigenvalues of $\tilde Q_1$ and let $m_\pm$ be the integers with $\operatorname{Im}(\mu_\pm-2\pi i m_\pm)\in(-\pi,\pi]$. Then
 
 $$
-\operatorname{Log}(\exp\tilde Q_1)=\tilde Q_1-2\pi i\bigl(m_+\tilde\Pi_{\mathrm{id},++m}{}_-\tilde\Pi_{\mathrm{id},-}\bigr).
+\operatorname{Log}(\exp\tilde Q_1)=\tilde Q_1-2\pi i\bigl(m_+\tilde\Pi_{\mathrm{id},+}+m_{-}\tilde\Pi_{\mathrm{id},-}\bigr).
 $$
 
 In the nilpotent regime, for $\tilde Q_1=Q_{1t}e_t+\vec Q_1$ with $\vec Q_1^2=0$,
@@ -676,7 +676,7 @@ $$
 =\frac{\tilde\Pi_{\mathrm{id},+H}\tilde\Pi_{\mathrm{id},+}}{\lambda_+}
 +\frac{\tilde\Pi_{\mathrm{id},-H}\tilde\Pi_{\mathrm{id},-}}{\lambda_-}
 +\frac{\operatorname{Log}\lambda_+-\operatorname{Log}\lambda_-}{\lambda_+-\lambda_-}
-\bigl(\tilde\Pi_{\mathrm{id},+H}\tilde\Pi_{\mathrm{id},-+}\tilde\Pi_{\mathrm{id},-H}\tilde\Pi_{\mathrm{id},+}\bigr) \;}.
+\bigl(\tilde\Pi_{\mathrm{id},+}H\tilde\Pi_{\mathrm{id},-}+\tilde\Pi_{\mathrm{id},-}H\tilde\Pi_{\mathrm{id},+}\bigr) \;}.
 $$
 
 This is the Fréchet derivative of the matrix logarithm, read in the algebra. If $H$ commutes with $\tilde Q$, the cross terms vanish and
@@ -726,7 +726,7 @@ Thus $n\operatorname{Log}\tilde Q$ is a logarithm of $\tilde Q^n$; the principal
 
 | Case | A logarithm | Principal logarithm | Fibre |
 |---|---|---|---|
-| $B\neq0$, $\langle\tilde Q\rangle_{\natural}\neq0$ | $\mu_+\tilde\Pi_{\mathrm{id},++}\mu_-\tilde\Pi_{\mathrm{id},-}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$ | the same with principal $\operatorname{Log}\lambda_\pm$ | coset of the parity-matched lattice |
+| $B\neq0$, $\langle\tilde Q\rangle_{\natural}\neq0$ | $\mu_+\tilde\Pi_{\mathrm{id},+}+\mu_-\tilde\Pi_{\mathrm{id},-}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$ | the same with principal $\operatorname{Log}\lambda_\pm$ | coset of the parity-matched lattice |
 | $B\neq0$, $\langle\tilde Q\rangle_{\natural}=0$ | none | none | empty |
 | $B=0$, $\vec Q=0$ | scalar and vector values of §*The Degenerate Regimes* | $\operatorname{Log}Q_t\,e_t$ | translate of $\ker\exp$ |
 | $B=0$, $\vec Q\neq0$, $Q_t\neq0$ | $(\operatorname{Log}Q_t+2\pi i k)e_t+\vec Q/Q_t$ | $\operatorname{Log}Q_t\,e_t+\vec Q/Q_t$ | $2\pi i\mathbb Z e_t$ |
@@ -1237,7 +1237,7 @@ The structure of $\mathbb{C}[\tilde{Q}]$ is governed by the discriminant and yie
 The exponential is the model of the theory. It is never a zero divisor, it satisfies $\exp(\tilde{Q}_1+\tilde{Q}_2) = \exp(\tilde{Q}_1)\exp(\tilde{Q}_2)$ when $\tilde{Q}_1$ and $\tilde{Q}_2$ commute (the converse can fail, §*The Group Law*), and it is surjective onto the group of invertibles: every invertible element has a logarithm (*Higham, Functions of Matrices*, Theorem 1.27). It is not injective. In the oscillatory regime, with $\lambda_\pm=Q_t\pm iB$ and $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\mp i\vec U)$, every logarithm is
 
 $$
-\tilde Q_{\log}=\mu_+\tilde\Pi_{\mathrm{id},++}\mu_-\tilde\Pi_{\mathrm{id},-},
+\tilde Q_{\log}=\mu_+\tilde\Pi_{\mathrm{id},+}+\mu_-\tilde\Pi_{\mathrm{id},-},
 \qquad
 \mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm,
 $$
@@ -1277,13 +1277,13 @@ The exponential, the trigonometric and the hyperbolic functions are defined for 
 | Regimes | $B\neq0$, $\langle\tilde Q\rangle_{\natural}\neq0$ (distinct), $B\neq0$, $\langle\tilde Q\rangle_{\natural}=0$ (zero divisor), $B=0,\ \vec Q=0$ (scalar), $B=0,\ \vec Q\neq0,\ Q_t\neq0$ (Jordan), $B=0,\ \vec Q\neq0,\ Q_t=0$ (nilpotent) |
 | Spectrum | $\lambda_\pm=Q_t\pm iB$, $B^2=Q_x^2+Q_y^2+Q_z^2$; distinct exactly when $B\neq0$ |
 | Eigenprojections | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$, $\vec{Ζ}=-i\vec U$, for $B\neq0$ |
-| Idempotent Principle | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},++f}(\lambda_-)\tilde\Pi_{\mathrm{id},-}$ when $B\neq0$; the series truncates when $B=0$ |
+| Idempotent Principle | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},+}+f}(\lambda_-)\tilde\Pi_{\mathrm{id},-}$ when $B\neq0$; the series truncates when $B=0$ |
 | Exponential | $\exp(Q_t)(\cos B\,e_t+\sin B\,\vec U)$ if $B\neq0$; $\exp(Q_t)(e_t+\vec Q)$ if $B=0$ |
 | Kernel and image | $\ker\exp$: $\exp\tilde Q_1=e_t$ exactly when $\tilde Q_1$ is diagonalizable with all eigenvalues in $2\pi i\mathbb Z$; not a subgroup. $\operatorname{im}\exp=\mathbb B^\times=\{\langle\tilde Q\rangle_{\natural}\neq0\}$ |
 | Logarithm | eigenvalue formula for $B\neq0$ and an invertible element; scalar and vector families for $B=0,\ \vec Q=0$; $\operatorname{Log}Q_t\,e_t+\vec Q/Q_t$ for $B=0,\ \vec Q\neq0,\ Q_t\neq0$; no logarithm for a zero divisor or a nonzero nilpotent |
 | Principal domain | $D$: every eigenvalue has imaginary part in $(-\pi,\pi]$; $\exp:D\to\mathbb B^\times$ is bijective |
 | Fibre | a coset of $\ker\exp\cap\mathbb C[\tilde Q]$ for a non-scalar unit; the set $\operatorname{Log}Q_t\,e_t+\ker\exp$ for a scalar unit, not a coset in general |
-| Derivative of the logarithm | $d\operatorname{Log}_{\tilde Q}(H)=\sum_\pm\lambda_\pm^{-1}\tilde\Pi_{\mathrm{id},\pm} H\tilde\Pi_{\mathrm{id},\pm+}\frac{\operatorname{Log}\lambda_+-\operatorname{Log}\lambda_-}{\lambda_+-\lambda_-}(\tilde\Pi_{\mathrm{id},+H}\tilde\Pi_{\mathrm{id},-+}\tilde\Pi_{\mathrm{id},-H}\tilde\Pi_{\mathrm{id},+})$; equals $\tilde Q^{-1}H$ when $[H,\tilde Q]=0$ |
+| Derivative of the logarithm | $d\operatorname{Log}_{\tilde Q}(H)=\sum_\pm\lambda_\pm^{-1}\tilde\Pi_{\mathrm{id},\pm} H\tilde\Pi_{\mathrm{id},\pm}+\frac{\operatorname{Log}\lambda_+-\operatorname{Log}\lambda_-}{\lambda_+-\lambda_-}(\tilde\Pi_{\mathrm{id},+}H\tilde\Pi_{\mathrm{id},-}+\tilde\Pi_{\mathrm{id},-}H\tilde\Pi_{\mathrm{id},+})$; equals $\tilde Q^{-1}H$ when $[H,\tilde Q]=0$ |
 | Powers | $\tilde Q^\alpha=\exp(\alpha\operatorname{Log}\tilde Q)$ on the invertibles; the full set is obtained by kernel shifts |
 | Roots | $n^{2}$ for an oscillatory unit, $n$ for an oscillatory zero divisor or a Jordan unit, none for a nonzero nilpotent, a continuous family in the scalar case and at $0$ |
 | Trigonometric functions | $\sin\tilde Q=\sin Q_t\cosh B\,e_t+\cos Q_t\sinh B\,\vec U$, $\cos\tilde Q=\cos Q_t\cosh B\,e_t-\sin Q_t\sinh B\,\vec U$ |
@@ -1324,12 +1324,12 @@ The table compares the elementary functions across the three algebras; in the bi
 | Algebra | $\mathbb{R}[x]/(x^2-1)\cong\mathbb{R}\times\mathbb{R}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$ |
 | Element | $Q=q+jq'$ | $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ | $\tilde Q=Q_te_t+\vec Q$ |
 | Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_1=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $\lambda_2=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | $\lambda_\pm=Q_t\pm iB$ |
-| Spectral calculus | $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_++\digamma_{\mathrm{fun}}(\lambda_-)\Pi_-$ | $f(\breve Q)=f(\lambda_1)\Pi_++f(\lambda_2)\Pi_-$ | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},++f}(\lambda_-)\tilde\Pi_{\mathrm{id},-}$ if $B\neq0$; truncated if $B=0$ |
+| Spectral calculus | $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_++\digamma_{\mathrm{fun}}(\lambda_-)\Pi_-$ | $f(\breve Q)=f(\lambda_1)\Pi_++f(\lambda_2)\Pi_-$ | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},+}+f}(\lambda_-)\tilde\Pi_{\mathrm{id},-}$ if $B\neq0$; truncated if $B=0$ |
 | Exponential | $\exp q(\cosh q'+j\sinh q')$ | $\exp Q_{\blacktriangle}(\cosh Q_{\blacktriangledown}+j\sinh Q_{\blacktriangledown})$ | $\exp Q_t(\cos B\,e_t+\sin B\,\vec U)$ if $B\neq0$; $\exp Q_t(e_t+\vec Q)$ if $B=0$ |
 | Kernel | $\{0\}$ | $2\pi i(\mathbb{Z}\Pi_+\oplus\mathbb{Z}\Pi_-)$ | diagonalisable elements with eigenvalues in $2\pi i\mathbb{Z}$; not a subgroup |
 | Image | $F=\{\lambda_\pm>0\}$ | $\{\lambda_1\lambda_2\neq0\}$ | $\{\langle\tilde Q\rangle_{\natural}\neq0\}$ |
 | Logarithm domain | $q>\lvert q'\rvert$ | $\lambda_1\lambda_2\neq0$ | $\langle\tilde Q\rangle_{\natural}\neq0$ |
-| Logarithm | $\log\lambda_+\Pi_++\log\lambda_-\Pi_-$ | $\log\lambda_1\Pi_++\log\lambda_2\Pi_-$ | $\mu_+\tilde\Pi_{\mathrm{id},++}\mu_-\tilde\Pi_{\mathrm{id},-}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; Jordan formula if $B=0$ |
+| Logarithm | $\log\lambda_+\Pi_++\log\lambda_-\Pi_-$ | $\log\lambda_1\Pi_++\log\lambda_2\Pi_-$ | $\mu_+\tilde\Pi_{\mathrm{id},+}+\mu_-\tilde\Pi_{\mathrm{id},-}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; Jordan formula if $B=0$ |
 | Powers | $Q^P=\lambda_+^P\Pi_++\lambda_-^P\Pi_-$, $P\in\mathbb{R}$, single-valued | $\breve Q^s=\lambda_1^s\Pi_++\lambda_2^s\Pi_-$, multivalued for non-integer $s$ | $\tilde Q^\alpha=\exp(\alpha\operatorname{Log}\tilde Q)$, multivalued; continuous families on the scalar axis |
 | Square roots | $4$, $2$, $1$ or $0$, by the signs of $\lambda_\pm$ | $4$ for an invertible element, $2$ for a zero divisor, $1$ for $0$ | $4$ for a generic unit, $2$ for a zero divisor or a Jordan unit, none for a nonzero nilpotent, a continuous family in the scalar case |
 | Trigonometric | $\sin q\cos q'+j\cos q\sin q'$ | $\sin Q_{\blacktriangle}\cos Q_{\blacktriangledown}+j\cos Q_{\blacktriangle}\sin Q_{\blacktriangledown}$ | $\sin Q_t\cosh B\,e_t+\cos Q_t\sinh B\,\vec U$ |
@@ -1347,7 +1347,7 @@ The table compares the elementary functions across the three algebras; in the bi
 | $\Theta$ | Angle of the logarithm and the power function, $\cos\Theta = Q_t/R$, $\sin\Theta = B/R$ |
 | $\lambda_\pm = Q_t \pm iB$ | Eigenvalues of $\tilde Q$ in the oscillatory regime |
 | $\vec{Ζ} = -i\vec U$ | Pure root of $+1$ attached to the axis, $\vec{Ζ}^2=e_t$ |
-| $\tilde\Pi_{\mathrm{id},\pm} = \frac12(e_t \pm \vec{Ζ})$ | Eigenprojections of $\tilde Q$; $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ |
+| $\tilde\Pi_{\mathrm{id},\pm} = \frac12(e_t \pm \vec{Ζ})$ | Eigenprojections of $\tilde Q$; $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ |
 | $\operatorname{Log}\tilde Q$ | Principal logarithm, with eigenvalues in the strip $-\pi<\operatorname{Im}z\le\pi$ |
 | $\tilde Q_{\log}$ | A logarithm of $\tilde Q$; the subscript labels the element, not an operation |
 | $Q_{\log,t}$ | Scalar component of a logarithm, complex; $\operatorname{Re}Q_{\log,t}=\frac12\ln\lvert\langle\tilde Q\rangle_{\natural}\rvert$ |

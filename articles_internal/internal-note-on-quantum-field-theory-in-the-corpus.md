@@ -67,7 +67,7 @@ $$
 \tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad \tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+},\qquad |0\rangle\langle0|=\tilde\Pi_{\mathrm{id},+},
 $$
 
-at the vacuum's own axis — the preferred spatial direction, supplied by the state and not by the algebra, with $\vec e_z$ the worked example.
+at the vacuum's own axis — the particular spatial direction, supplied by the state and not by the algebra, with $\vec e_z$ the worked example.
 
 "No particles" is not a vector added to the theory. It is a rank-one projection inside the algebra, and the one-particle module is the minimal left ideal it defines.
 

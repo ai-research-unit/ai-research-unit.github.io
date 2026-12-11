@@ -11,7 +11,7 @@ What is not claimed: no computation done in the Pauli or gamma display is wrong 
 
 ### 1. The root, the Peirce frame and the tensor display
 
-A root of the unit fixes a frame. For $\vec Z=\sum_{\imath\in\{x,y,z\}}a_{\imath}\vec e_{\imath}$ with $\vec Z^{2}=-(a_x^{2}+a_y^{2}+a_z^{2})e_t=e_t$, the condition is $a_x^{2}+a_y^{2}+a_z^{2}=-1$ — one complex equation in three unknowns, a family of real dimension four. The standard root is $\vec\Xi=i\vec u_{\mathrm r}$ — the root at the preferred spatial direction, the state's own axis, which the algebra does not single out; here the worked example of it is $\vec e_z$ — giving
+A root of the unit fixes a frame. For $\vec Z=\sum_{\imath\in\{x,y,z\}}a_{\imath}\vec e_{\imath}$ with $\vec Z^{2}=-(a_x^{2}+a_y^{2}+a_z^{2})e_t=e_t$, the condition is $a_x^{2}+a_y^{2}+a_z^{2}=-1$ — one complex equation in three unknowns, a family of real dimension four. The standard root is $\vec\Xi=i\vec u_{\mathrm r}$ — the root at the particular spatial direction, the state's own axis, which the algebra does not single out; here the worked example of it is $\vec e_z$ — giving
 
 $$
 \tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
@@ -127,7 +127,7 @@ Two further readings of the same picture: a boost stores half its rapidity in th
 
 ## Five-Sentence Summary
 
-1. A root of the unit fixes a Peirce frame — the standard root $i\vec u_{\mathrm r}$, the root at the preferred spatial direction, of which $i\vec e_z$ is the worked example, with a four-real-parameter family of alternatives, only six coordinate roots keeping the sparsity — and gives the tensor display $L=\mathrm{I}_2\otimes\mathsf{M}_2$, $R=\mathsf{M}_2^{\mathsf{T}}\otimes\mathrm{I}_2$.
+1. A root of the unit fixes a Peirce frame — the standard root $i\vec u_{\mathrm r}$, the root at the particular spatial direction, of which $i\vec e_z$ is the worked example, with a four-real-parameter family of alternatives, only six coordinate roots keeping the sparsity — and gives the tensor display $L=\mathrm{I}_2\otimes\mathsf{M}_2$, $R=\mathsf{M}_2^{\mathsf{T}}\otimes\mathrm{I}_2$.
 2. The $4\times4$ image is the $2\times2$ image written twice: additive quantities double, multiplicative ones square, the spectrum repeats, and the minimal polynomial alone stays at degree two.
 3. The Pauli correspondence maps $e_t$ to $\mathrm{I}_2$, $\vec e_{\imath}$ to $-i\sigma_{\imath}$ and $i\vec e_{\imath}$ to $\sigma_{\imath}$, giving a one-sided qubit picture in which transposition and conjugation coincide through $\varepsilon=i\sigma_2$.
 4. Left multiplication carries and preserves the column index, so the mass is a right multiplication by an invertible element such as $J=i\vec e_x$, never by a nilpotent.

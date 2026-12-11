@@ -348,7 +348,7 @@ and the coefficients $Q_\mu Q_{2\nu}$ of a two-sided operator are the same sixte
 **The two idempotents.** The standard pair is
 $$
 \tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z),\qquad
-\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+},\quad \tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-},\quad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,\quad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t,
+\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+},\quad \tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-},\quad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,\quad \tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,
 $$
 and its two mixed units are
 $$
@@ -375,7 +375,7 @@ $$
 $$
 so each is a combination of two units and the switch is two $2\times2$ blocks, as §*The Switch Between the Two Frames* writes it out.
 
-**The root, and the broken symmetry.** The frame singles out the direction $i\vec e_z$ through $\tilde\Pi_{\mathrm{id},\pm}$, and the two mixed units pair $\vec e_x$ with $\vec e_y$ and leave $\vec e_z$ in the idempotents. That is the price of the block: the axis-free frame has no root and no block, and this frame has both. The direction is therefore the frame's — a canonical print, not a preferred direction of any state — and when a state supplies its own axis the corpus writes it $\vec u_{\mathrm r}$, the preferred spatial direction; every statement of this display then holds at that axis with $\vec e_z$ read as $\vec u_{\mathrm r}$.
+**The root, and the broken symmetry.** The frame singles out the direction $i\vec e_z$ through $\tilde\Pi_{\mathrm{id},\pm}$, and the two mixed units pair $\vec e_x$ with $\vec e_y$ and leave $\vec e_z$ in the idempotents. That is the price of the block: the axis-free frame has no root and no block, and this frame has both. The direction is therefore the frame's — a canonical print, not a direction of any state — and when a state supplies its own axis the corpus writes it $\vec u_{\mathrm r}$, the particular spatial direction; every statement of this display then holds at that axis with $\vec e_z$ read as $\vec u_{\mathrm r}$.
 
 ### The Two Tensor Factors
 

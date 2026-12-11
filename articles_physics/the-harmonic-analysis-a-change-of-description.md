@@ -54,7 +54,7 @@ The root. An element with $\tilde{Z}^{2}=e_t$ is central, $\pm e_t$, or pure wit
 
 The kernel. $W(t,\omega)=\exp(-2\pi i\tilde{Z}\omega t)=\cos\theta\,e_t-i\sin\theta\,\tilde{Z}$ with $\theta=2\pi\omega t$. It is invertible at every root and every phase, with inverse $W(-\omega)$, and its norm is the unit at every root. What fails at the central roots is the identification of the inverse with the conjugation, not invertibility.
 
-The diagonal form. $W=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},++e}^{+2\pi i\omega t}\tilde\Pi_{\mathrm{id},-}$, a pair of conjugate unit complex numbers on the two minimal ideals. The kernel is never a zero divisor, because both coordinates are non-zero scalars.
+The diagonal form. $W=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},+}+e}^{+2\pi i\omega t}\tilde\Pi_{\mathrm{id},-}$, a pair of conjugate unit complex numbers on the two minimal ideals. The kernel is never a zero divisor, because both coordinates are non-zero scalars.
 
 Inversion. Unconditional: the inverse formula reproduces the function at every root, for every sequence and every integrable function, with no hypothesis on the values. A sample that is a zero divisor is recovered exactly.
 
@@ -80,7 +80,7 @@ $$
 
 a family of real dimension four, which contains the purely imaginary unit vectors $i\vec u$ over the real unit vectors $\vec u$. The dichotomy is disjoint and exhaustive, so every statement about the kernel has two cases and no third.
 
-The pair attached to a root is a complete family of orthogonal idempotents. With $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Z})$ one has $\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$, and the root is recovered as $\tilde{Z}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$. The passage between root and pair is the halving map of the idempotent theory, and it is the reason a root is the right object for a kernel: a root is an idempotent read in another coordinate. The two members of the pair are exchanged by the sign of the root and by nothing else.
+The pair attached to a root is a complete family of orthogonal idempotents. With $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Z})$ one has $\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, and the root is recovered as $\tilde{Z}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$. The passage between root and pair is the halving map of the idempotent theory, and it is the reason a root is the right object for a kernel: a root is an idempotent read in another coordinate. The two members of the pair are exchanged by the sign of the root and by nothing else.
 
 The conjugation decides what the kernel is worth. A root is **Hermitian** when $\tilde{Z}^{*}=\tilde{Z}$, and the Hermitian roots are the central pair and the purely imaginary unit vectors. At a Hermitian root the pair consists of two Hermitian idempotents, that is of two pure states, and it is exactly this condition under which the transform becomes an isometry. The word *pure* therefore enters at two levels and they coincide: a pure root and a pure state are the same hypothesis.
 
@@ -98,7 +98,7 @@ the even part of the series being the cosine and the odd part the sine. Both fac
 
 At a pure root the quaternion conjugation reverses the vector part, so $W^{\natural}=W^{-1}$ and the natural norm of the kernel is the unit. At the central roots this fails: the kernel is the complex scalar $e^{\mp2\pi i\omega t}e_t$, which the quaternion conjugation fixes rather than inverts, while the inverse is the coefficient conjugate. The natural norm there is $W^{2}$, an invertible element and not $e_t$. The distinction affects only that pair, and every statement below that uses the conjugation of the kernel is stated for a pure root.
 
-Substituting $\tilde{Z}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$,
+Substituting $\tilde{Z}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$,
 
 $$
 W(t,\omega)=e^{-2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},+} + e^{+2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},-} .
@@ -158,7 +158,7 @@ $$
 
 Writing each component in a complex basis of its plane turns each of the two transforms into two scalar transforms, so the count is four, independent of the root and with no case distinction. The factorization is therefore also an algorithm: four complex fast transforms of length $N$, so $O(N\log N)$ against $O(N^{2})$ for the naive evaluation. Everything non-trivial is in the root, which supplies the pair of planes.
 
-The check is exact and it is a check of the whole construction. For a sequence of sixteen random biquaternions, the sum of the two ideal transforms reproduces the direct transform at $5.2\times10^{-14}$, and the two idempotents satisfy $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$ to machine precision.
+The check is exact and it is a check of the whole construction. For a sequence of sixteen random biquaternions, the sum of the two ideal transforms reproduces the direct transform at $5.2\times10^{-14}$, and the two idempotents satisfy $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ to machine precision.
 
 The factorization is where a physical reading is possible or impossible. A transform that is four scalar transforms carries four independent phases, and a physical state that is one element of the algebra uses all four at once. The two ideals are the two signs of the frequency, and a state confined to one ideal has a definite sign; a general element has both, and the interference between them is the biquaternionic content of the description.
 
@@ -413,9 +413,9 @@ The modular theory is the definite one. The indefinite version is unavailable, a
 
 The readings are the archive's. Each of the eight is labelled, bounded, and carried at length in an archived article. The entry's contribution is the arrangement and the boundary, and neither is a new physical claim.
 
-## Situation in Case of a Preferred Spatial Direction
+## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the Fourier transform's kernel, and the projection read is the frequency.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the Fourier transform's kernel, and the projection read is the frequency.
 
 ### The Oriented Orthonormal Basis
 
@@ -427,7 +427,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 

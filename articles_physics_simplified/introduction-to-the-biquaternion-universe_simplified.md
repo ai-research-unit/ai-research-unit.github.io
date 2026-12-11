@@ -5,7 +5,7 @@
 
 **Claim.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions $\mathbb{H}$ over the reals $\mathbb{R}$) is the common space of relativity and quantum physics: its anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (the material sector) carries the four-vectors of relativity, and its Hermitian subspace $\mathbb{B}_{\Psi}$ (the informational sector) carries the operator algebra of quantum physics.
 
-**The chain has one home.** The passage from one declared direction to the oriented orthonormal basis and the basis of the two projectors is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this introduction names it and does not restate it.
+**The chain has one home.** The passage from one declared direction to the oriented orthonormal basis and the basis of the two projectors is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this introduction names it and does not restate it.
 
 ## The Load-Bearing Ideas
 

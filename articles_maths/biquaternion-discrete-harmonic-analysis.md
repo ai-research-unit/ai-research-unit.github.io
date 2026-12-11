@@ -16,7 +16,7 @@ The element that the exponent needs is $i\tilde{Ζ}$, whose square is $-e_t$; th
 
 **The root is a pair of idempotents.** The halving map sends a root to an idempotent and back, and the two members of the pair are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$. A root of $1$ is therefore a complete pair of orthogonal idempotents, which is an object the corpus uses throughout, and the transform is indexed by that pair rather than by a root picked from a conic.
 
-**The transform splits into two transforms over the two ideals of the pair.** Because $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$, the kernel is a pair of conjugate unit complex numbers, one attached to each idempotent,
+**The transform splits into two transforms over the two ideals of the pair.** Because $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$, the kernel is a pair of conjugate unit complex numbers, one attached to each idempotent,
 
 $$
 W_N(n,\ell)=e^{-2\pi i n\ell/N}\,\tilde\Pi_{\mathrm{id},+} + e^{+2\pi i n\ell/N}\,\tilde\Pi_{\mathrm{id},-} .
@@ -57,10 +57,10 @@ The scalar imaginary is $i$, which commutes with the quaternion units. The quate
 The theorem is the reason the root of $1$ is the right object for a kernel: it is an idempotent read in another coordinate. The pair attached to a root is
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ}),\qquad \tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm},\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t ,
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ}),\qquad \tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm},\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,\qquad \tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t ,
 $$
 
-a complete family of orthogonal idempotents in the sense of *Special Element and Peirce Conventions*, §*The General Peirce Convention*, and the root is recovered from the pair as $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$. The two members are exchanged by the sign of the root and by nothing else: the root is the pair, read with a sign.
+a complete family of orthogonal idempotents in the sense of *Special Element and Peirce Conventions*, §*The General Peirce Convention*, and the root is recovered from the pair as $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$. The two members are exchanged by the sign of the root and by nothing else: the root is the pair, read with a sign.
 
 **Remark (the $i$ is a scalar and not an element).** The generator of the kernel is $-2\pi i\tilde{Ζ}/N$; its algebra part is $\tilde{Ζ}$, a root of $1$, and the factor $i$ is the complex scalar that supplies the minus sign. An element whose square is $-e_t$ serves the same purpose and is the same object as $i\tilde{Ζ}$; the convention of this article is to keep the $i$ outside and to name only the root of $1$, so that the classification of the algebra elements used is the classification of the roots of $1$, the dichotomy of §*The Classification*.
 
@@ -104,7 +104,7 @@ A unit element and not $e_t$. So the kernel is of norm one at every root, and wh
 
 ### The Peirce Form of the Kernel
 
-Substituting $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$ in the closed form, or applying the exponential to each idempotent, gives the form the rest of the article uses.
+Substituting $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$ in the closed form, or applying the exponential to each idempotent, gives the form the rest of the article uses.
 
 **Proposition (the Peirce form).** For every $n$ and $\ell$,
 
@@ -180,7 +180,7 @@ The two are related by conjugation: the natural conjugate of the left-kernel tra
 
 **Theorem (inversion).** For every sequence $f$ and every root of $1$, the inverse formula reproduces $f[n]$. No hypothesis on the samples is needed.
 
-*Proof.* Split the sequence into its left Peirce components, $f[n]=\tilde\Pi_{\mathrm{id},+f}[n]+\tilde\Pi_{\mathrm{id},-f}[n]$, which is the identity $e_t=\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}$ applied on the left. The kernel commutes with the two idempotents and acts on them by the two characters, so the transform is
+*Proof.* Split the sequence into its left Peirce components, $f[n]=\tilde\Pi_{\mathrm{id},+f}[n]+\tilde\Pi_{\mathrm{id},-f}[n]$, which is the identity $e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$ applied on the left. The kernel commutes with the two idempotents and acts on them by the two characters, so the transform is
 
 $$
 F[\ell] = \sum_{n=0}^{N-1} e^{-2\pi i n\ell/N}\,\tilde\Pi_{\mathrm{id},+} f[n] + \sum_{n=0}^{N-1} e^{+2\pi i n\ell/N}\,\tilde\Pi_{\mathrm{id},-} f[n],
@@ -417,7 +417,7 @@ $$
 
 So a sequence that grows at most geometrically, $r(f_n) \le \sigma_f^{\,n}$, has terms of seminorm tending to zero as soon as $r(\tilde{Q}) > \sigma_f$, and the Z-transform literature takes the **region of convergence** to be this set, with $\sigma_f$ the **radius of convergence**. Two corrections come from the vanishing of $r$ on the zero divisors.
 
-**Vanishing of the seminorm is not convergence.** The standard idempotent of *The Square Roots of One and the Idempotents of the Biquaternion Algebra* is the one attached to the root $i\vec e_z$ of $+1$ — the frame's unit, and at a state's own axis, the preferred spatial direction $\vec u_{\mathrm r}$, the same idempotent is $\tfrac12(e_t+i\vec u_{\mathrm r})$ with $\vec e_z$ the worked example: here $(i\vec e_z)^2 = e_t$, and the two idempotents $\tilde\Pi_{\mathrm{id},+} = \tfrac12(e_t+i\vec e_z)$ and $\tilde\Pi_{\mathrm{id},-} = \tfrac12(e_t-i\vec e_z)$ are its associated idempotents.
+**Vanishing of the seminorm is not convergence.** The standard idempotent of *The Square Roots of One and the Idempotents of the Biquaternion Algebra* is the one attached to the root $i\vec e_z$ of $+1$ — the frame's unit, and at a state's own axis, the particular spatial direction $\vec u_{\mathrm r}$, the same idempotent is $\tfrac12(e_t+i\vec u_{\mathrm r})$ with $\vec e_z$ the worked example: here $(i\vec e_z)^2 = e_t$, and the two idempotents $\tilde\Pi_{\mathrm{id},+} = \tfrac12(e_t+i\vec e_z)$ and $\tilde\Pi_{\mathrm{id},-} = \tfrac12(e_t-i\vec e_z)$ are its associated idempotents.
 
 $$
 \tilde\Pi_{\mathrm{id},+} = \tfrac12(e_t + i\vec e_z), \qquad \tilde\Pi_{\mathrm{id},+}^2 = \tilde\Pi_{\mathrm{id},+}, \qquad \langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural} = 0, \qquad r(\tilde\Pi_{\mathrm{id},+}) = 0,
@@ -566,7 +566,7 @@ The vanishing norm does not obstruct inversion; it obstructs division, and the s
 | $i$ | the complex scalar imaginary, commuting with the units |
 | $\tilde{Ζ}$ | a root of $1$, $\tilde{Ζ}^{2}=e_t$ |
 | $\vec{Ζ}$ | a pure root of $1$, $(\vec{Ζ},\vec{Ζ})=-1$ |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$ | the idempotent pair of the root, $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$ |
+| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$ | the idempotent pair of the root, $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$ |
 | $\mathbb{B}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\oplus\tilde\Pi_{\mathrm{id},-}\mathbb{B}$ | the Peirce decomposition into two complex planes |
 | $W_N(n,\ell) = \exp(-2\pi i\tilde{Ζ} n\ell/N)$ | the discrete Fourier kernel, placed on the left of $f[n]$ |
 | $\cos\theta\,e_t - i\sin\theta\,\tilde{Ζ}$ | the closed form of the kernel, $\theta=2\pi n\ell/N$ |

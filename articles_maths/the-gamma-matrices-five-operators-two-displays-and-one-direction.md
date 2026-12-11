@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**What this article is.** The corpus writes the Dirac gamma matrices in the physics pages and in the Clifford pages of the maths category, and it writes them in two different arrays. It never collects them in one place, and the two pages that own them state opposite-sounding things about them: one calls the fifth an operator fixed by the other four, the other calls the set of five a frame tied to a labelling of the three spatial units. Both sentences are true, and the gap between them is the subject of this article. The five are elements of $M_4(\mathbb{C})=\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, each a two-sided word up to a phase; the article prints them, prints both displays, and separates what the operators say from what the arrays say.
+**What this article is.** The corpus writes the Dirac gamma matrices in the physics pages and in the Clifford pages of the maths category, and it writes them in two different arrays. It never collected them in one place, and the two pages that own them state opposite-sounding things about them: one calls the fifth an operator fixed by the other four, the other calls the set of five a frame tied to a labelling of the three spatial units. Both sentences are true, and the gap between them is the subject of this article. The five are elements of $M_4(\mathbb{C})=\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, each a two-sided word up to a phase; the article prints them, prints both displays, and separates what the operators say from what the arrays say.
 
 **Why the inventory is needed.** The article adds no structure. Every identity below is either printed in a published article or recomputed from the multiplication table of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, and every recomputation is recorded in §*Verification*. It is a reading of the gamma layer, a layer the corpus treats as a borrowed dictionary and not as an object of its own; the article collects it once, in place, rather than leaving it scattered across the pages that use it.
 
@@ -11,7 +11,7 @@
 1. **The five are five words, and two of them are one-sided.** With $\tau(t)=x$ and $\tau(k)=y$, the generator is $\gamma_\mu=iL_{e_\mu}R_{e_{\tau(\mu)}}$, a unit-modulus multiple of the single word $W_{\mu\tau(\mu)}$. The time generator and the fifth are right multiplications; the three spatial ones are neither left nor right multiplications; none of the five is a left multiplication. That last fact is the whole reason the left regular model cannot hold the Dirac algebra.
 2. **The two displays are one operator and two coordinate systems.** In the idempotent frame the five are $\sigma_1\otimes\mathrm I_2$ and $\sigma_3\otimes\sigma_k$ blocks; in the axis-free frame they are $i$ times real signed permutations. The change between them is the corner change $C_{\Pi}$, and it is a similarity, not a relabelling of the objects.
 3. **Every display writes a direction, and the fifth is where the choice is spent.** Of $\gamma_0$ and $\gamma_5$ at most one can be diagonal; the corner display spends the allowance on $\gamma_5$ and the Dirac display on $\gamma_0$. The relations, the trace weight and the graded basis survive the choice; the five-element set does not, and the relabelling test kills five of the six permutations of the spatial units.
-4. **The second frame promised in the menu exists.** The menu of the maths category describes an enveloping frame $\gamma^t=R_u$, $\gamma^k=L_{\gamma_k}G$ with $G$ a grading operator. It is not printed anywhere. Recomputed, it is $u=i\vec e_x$, $G=R_{i\vec e_z}$, and the frame is $\{\gamma_0,\gamma_1\gamma_0,\gamma_2\gamma_0,\gamma_3\gamma_0\}$: the same algebra, the Euclidean weight $(1,1,1,1)$ instead of $(1,-1,-1,-1)$, and a fifth that squares to $-\mathrm I_4$ rather than to $+\mathrm I_4$.
+4. **The second frame promised in a menu comment exists.** A comment in the maths menu describes an enveloping frame $\gamma^t=R_u$, $\gamma^k=L_{\gamma_k}G$ with $G$ a grading operator. It is not printed anywhere. Recomputed, it is $u=i\vec e_x$, $G=R_{i\vec e_z}$, and the frame is $\{\gamma_0,\gamma_1\gamma_0,\gamma_2\gamma_0,\gamma_3\gamma_0\}$: the same algebra, the Euclidean weight $(1,1,1,1)$ instead of $(1,-1,-1,-1)$, and a fifth that squares to $-\mathrm I_4$ rather than to $+\mathrm I_4$.
 
 5. **The dictionary is monomial, in both directions.** Each of the five is one word up to a unit, and each of the sixteen words is one graded product up to a unit: $W_{\mu\nu}=\lambda_{\mu\nu}\Gamma_{\mu\nu}$ with $\lambda_{\mu\nu}\in\{\pm1,\pm i\}$, exactly one word in each grade. So the passage between the array of an operator and its gamma expression is a sign table and not a change of basis, and the length of an operator is the same in both readings.
 
@@ -442,9 +442,9 @@ The level set $\{\mathfrak{Q}=\pm1\}$ is not closed under multiplication, so no 
 
 ## 6. The Second Frame
 
-### 6.1 What the Menu Promises
+### 6.1 What the Comment Promises
 
-**The entry.** The menu of the maths category describes, in the comment over *The First-Order Root of the Biquaternion D'Alembertian*, an enveloping frame with two-sided generators
+**The entry.** The comment in the maths menu over *The First-Order Root of the Biquaternion D'Alembertian* describes an enveloping frame with two-sided generators
 $$
 \gamma^t=R_u,\qquad \gamma^k=L_{\gamma_k}G,\qquad
 G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}},
@@ -463,7 +463,7 @@ u^2=(i\vec e_x)^2=-(-e_t)=e_t .
 $$
 It swaps the two idempotents by conjugation, $u\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},-}u$, and it is the element whose right multiplication displays as $\sigma_1\otimes\mathrm I_2$.
 
-**The grading.** The grading operator is the negative of the fifth of §*What the Fifth Is*, with the sign the menu uses:
+**The grading.** The grading operator is the negative of the fifth of §*What the Fifth Is*, with the sign the comment uses:
 $$
 G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}}=R_{i\vec e_z}=-\gamma_5,
 $$
@@ -494,13 +494,13 @@ $$
 \gamma^t=\begin{pmatrix}0&\mathrm I_2\\ \mathrm I_2&0\end{pmatrix}=\sigma_1\otimes\mathrm I_2,\qquad
 \gamma^k=\begin{pmatrix}\sigma_k&0\\ 0&-\sigma_k\end{pmatrix}=\sigma_3\otimes\sigma_k,
 $$
-which is the display the menu promises, with all five deviations zero. The frame generates: the words of length at most four span all sixteen dimensions, checked by rank.
+which is the display the comment promises, with all five deviations zero. The frame generates: the words of length at most four span all sixteen dimensions, checked by rank.
 
 **The fifth.** The product of the four is
 $$
 \gamma^t\gamma^1\gamma^2\gamma^3=-\sigma_2\otimes\mathrm I_2 \quad\text{in the same display,}
 $$
-so the menu's $\gamma_5=\sigma_2\otimes\mathrm I_2$ is $i$ times the product, exactly as in the first frame. Its square is
+so the comment's $\gamma_5=\sigma_2\otimes\mathrm I_2$ is $i$ times the product, exactly as in the first frame. Its square is
 $$
 (\sigma_2\otimes\mathrm I_2)^2=-\mathrm I_4 ,
 $$
@@ -514,7 +514,7 @@ and $\chi=-i\gamma_5$.
 
 ### 6.4 What It Is, and What Its Fifth Is Not
 
-**It is a second frame, not a second display.** The menu frame is not the first frame in another basis: no similarity carries it to the first, because a similarity preserves the multiset of squares and the two frames have $(+1,+1,+1,+1)$ against $(+1,-1,-1,-1)$. It is a second generating set of the same algebra, and both generate.
+**It is a second frame, not a second display.** This frame is not the first frame in another basis: no similarity carries it to the first, because a similarity preserves the multiset of squares and the two frames have $(+1,+1,+1,+1)$ against $(+1,-1,-1,-1)$. It is a second generating set of the same algebra, and both generate.
 
 **Why both exist.** The complexification does not see the signature:
 $$
@@ -522,7 +522,7 @@ $$
 $$
 and the even parts agree as well. Multiplying the three spatial generators by $\gamma_0$ flips the sign of their squares and leaves the time one alone; the result is the Euclidean frame, and it is the same algebra.
 
-**What the second frame buys.** A display in which the three spatial generators are $\sigma_3\otimes\sigma_k$ with a common $\sigma_3$, so the spatial part of the symbol is a single block times the momentum. What it costs is the value: its natural fifth squares to $-\mathrm I_4$, so the chiral projectors of this frame are $\tfrac12(\mathrm I_4\pm\chi)$, with $\chi=-i\gamma_5$, and a page that writes the projectors with the menu's $\gamma_5$ writes four-dimensional "projectors" that are not projectors. This is the one place where the difference between the two frames is not a convenience but an error waiting to happen.
+**What the second frame buys.** A display in which the three spatial generators are $\sigma_3\otimes\sigma_k$ with a common $\sigma_3$, so the spatial part of the symbol is a single block times the momentum. What it costs is the value: its natural fifth squares to $-\mathrm I_4$, so the chiral projectors of this frame are $\tfrac12(\mathrm I_4\pm\chi)$, with $\chi=-i\gamma_5$, and a page that writes the projectors with the comment's $\gamma_5$ writes four-dimensional "projectors" that are not projectors. This is the one place where the difference between the two frames is not a convenience but an error waiting to happen.
 
 **Which frame a page should use.** The first, whenever the chiral split is the subject, because there the fifth is a grading with eigenvalues $\pm1$ and the split is the two-value split. The second, when the spatial symbol is the subject and the split is not. A page that uses both in one computation must say which $\gamma_5$ it means, and the two differ by the factor $-i$ and by the weight.
 
@@ -534,8 +534,8 @@ and the even parts agree as well. Multiplying the three spatial generators by $\
 - **A promise without a display.** *Frame and Metric Conventions*, §*The Clifford Map*, states that the four arrays are displayed in that section. The section prints the anticommutator, the squares and the trace weight, and no array. The five arrays are printed in *The AXF Matrices: Axis-Free, Integer Entries*, §*The Direction Inside the Gamma Matrices*, and in §*The Two Displays* of this article.
 - **A count that moves.** The same section says "the five images are the gamma set" and, four paragraphs later, "the fifth is a product, not a direction". There are four images and five elements: the map has four values, and the fifth is their product. The sentence should read "the four images and their product".
 - **A sentence that says nothing.** *The AXF Matrices: Axis-Free, Integer Entries*, §*The Five Basis Operators*, writes, after dropping the label: "every $\gamma_{\imath}[\mathbb{B}_{\Phi}]$ is $\gamma_{\imath}[\mathbb{B}_{\Phi}]$". The sentence is an identity of a symbol with itself; the intended content is that the operator is one and the label names the frame, and in that form it is the convention of today.
-- **A frame that was described only in a comment.** The enveloping frame of §*The Second Frame* was specified in a menu comment and printed in no article, and the article the comment sits over explicitly declines to use it. It is constructed above, and it is correct up to the letter of $u$: the menu writes $u$ as a sum of two corner components, and the element is $i\vec e_x=\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}$, which is the same object under the corpus's naming of the nilpotent frame vectors.
-- **A fifth that is not a grading.** In the enveloping frame the menu's $\gamma_5$ squares to $-\mathrm I_4$. The letter is right as a Clifford element and wrong as a grading, and no page says so.
+- **A frame that was described only in a comment.** The enveloping frame of §*The Second Frame* was specified in a menu comment and printed in no article before this one, and the article the comment sits over explicitly declines to use it. It is constructed above, and it is correct up to the letter of $u$: the menu writes $u$ as a sum of two corner components, and the element is $i\vec e_x=\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}$, which is the same object under the corpus's naming of the nilpotent frame vectors.
+- **A fifth that is not a grading.** In the enveloping frame the comment's $\gamma_5$ squares to $-\mathrm I_4$. The letter is right as a Clifford element and wrong as a grading, and no page says so.
 
 **The open questions.**
 
@@ -572,7 +572,7 @@ All identities were recomputed in exact complex arithmetic on the four-dimension
 | enveloping frame: corner display $\sigma_1\otimes\mathrm I_2$, $\sigma_3\otimes\sigma_k$ | $4/4$, deviation $0$ |
 | enveloping frame: words of length $\le4$ span $16$ | rank $16$ |
 | enveloping frame: $\gamma^t\gamma^1\gamma^2\gamma^3=-\sigma_2\otimes\mathrm I_2$ | deviation $0$ |
-| $\gamma_5^{\mathrm{menu}}=\sigma_2\otimes\mathrm I_2$ squares to $-\mathrm I_4$; $\tfrac12(\mathrm I_4\pm\chi)$ rank $2$ | exact |
+| $\gamma_5^{\mathrm{eucl}}=\sigma_2\otimes\mathrm I_2$ squares to $-\mathrm I_4$; $\tfrac12(\mathrm I_4\pm\chi)$ rank $2$ | exact |
 | $(\gamma_k\gamma_0)^2=+\mathrm I_4$ | $3/3$ |
 
 ## Summary
@@ -587,7 +587,7 @@ Every display writes a direction; at most one of $\gamma_0$ and $\gamma_5$ can b
 
 The symbol $D(p)=\sum_\mu p_\mu\gamma_\mu$ squares to the interval and shifts by the mass with the square even in the sign of the shift; the adjoint is a pairing and never an operator. The five do not produce a pin group inside the two-sided family, because $\mathfrak{Q}=\operatorname{Sc}(\tilde Q^2)$ is not multiplicative, with witness $1,1,-431/81$.
 
-A second frame exists and is the one the menu describes: $\gamma^t=R_{i\vec e_x}=\gamma_0$, $\gamma^k=L_{i\vec e_k}R_{i\vec e_z}=\gamma_k\gamma_0$, displayed as $\sigma_1\otimes\mathrm I_2$ and $\sigma_3\otimes\sigma_k$, with the Euclidean weight $(1,1,1,1)$ and a natural fifth $\sigma_2\otimes\mathrm I_2$ that squares to $-\mathrm I_4$. Its grading operator is the product of the four, $\chi=-i\gamma_5$, and its chiral projectors are $\tfrac12(\mathrm I_4\pm\chi)$. The two frames are inequivalent as frames — no similarity carries one to the other — and they generate the same algebra, because the complexified Clifford algebra does not see the signature.
+A second frame exists and is the one the comment describes: $\gamma^t=R_{i\vec e_x}=\gamma_0$, $\gamma^k=L_{i\vec e_k}R_{i\vec e_z}=\gamma_k\gamma_0$, displayed as $\sigma_1\otimes\mathrm I_2$ and $\sigma_3\otimes\sigma_k$, with the Euclidean weight $(1,1,1,1)$ and a natural fifth $\sigma_2\otimes\mathrm I_2$ that squares to $-\mathrm I_4$. Its grading operator is the product of the four, $\chi=-i\gamma_5$, and its chiral projectors are $\tfrac12(\mathrm I_4\pm\chi)$. The two frames are inequivalent as frames — no similarity carries one to the other — and they generate the same algebra, because the complexified Clifford algebra does not see the signature.
 
 ## Summary of Notation
 

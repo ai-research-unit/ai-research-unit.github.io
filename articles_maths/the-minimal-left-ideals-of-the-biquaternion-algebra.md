@@ -10,7 +10,7 @@ The idempotents themselves, their classes and their Peirce decompositions are *T
 
 Nothing below is a statement of physics. The elements are written $\tilde Q$ with coefficients $Q_t,Q_x,Q_y,Q_z$, the axis $\vec u$ is a unit real vector, and $\vec e_x,\vec e_y,\vec e_z$ are the pure quaternion units.
 
-**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+**The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
 ## The Idempotents at an Axis
 
@@ -41,7 +41,7 @@ $$
 \tilde\Pi_{\mathrm{id},-}(\vec e_z)=\tfrac12(e_t-i\vec e_z)=\begin{pmatrix}0&0\\0&1\end{pmatrix},
 $$
 
-in the $M_2(\mathbb{C})$ Pauli representation, with $e_t$ the identity and $\vec e_k=-i\sigma_k$. The axis is the frame's; the same construction runs at every unit $\vec u$ with $\vec u$ in place of $\vec e_z$, and a state's own axis, the preferred spatial direction, is $\vec u_{\mathrm r}$.
+in the $M_2(\mathbb{C})$ Pauli representation, with $e_t$ the identity and $\vec e_k=-i\sigma_k$. The axis is the frame's; the same construction runs at every unit $\vec u$ with $\vec u$ in place of $\vec e_z$, and a state's own axis, the particular spatial direction, is $\vec u_{\mathrm r}$.
 
 ## The Two Ideals
 

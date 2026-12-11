@@ -226,7 +226,7 @@ Recomputed on $100$ random real four-momenta, the largest deviation is of order 
 
 Conditional on the one-mode identification of the Fock article, the reduction has a finite-dimensional shadow, and the shadow is exact.
 
-**The one-mode statement.** For a single fermionic mode the field is replaced by the pair of ladders of *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, which at the mode's own axis — the preferred spatial direction $\vec u_{\mathrm r}$, supplied by the state and not by the algebra, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ — are $\ell_x=\tfrac12(i\vec u_{\mathrm{r}1}-\vec u_{\mathrm{r}2})$ and $\ell_y=\tfrac12(i\vec u_{\mathrm{r}1}+\vec u_{\mathrm{r}2})$, and the correlator by the trace over the mode. Direct computation gives
+**The one-mode statement.** For a single fermionic mode the field is replaced by the pair of ladders of *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, which at the mode's own axis — the particular spatial direction $\vec u_{\mathrm r}$, supplied by the state and not by the algebra, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ — are $\ell_x=\tfrac12(i\vec u_{\mathrm{r}1}-\vec u_{\mathrm{r}2})$ and $\ell_y=\tfrac12(i\vec u_{\mathrm{r}1}+\vec u_{\mathrm{r}2})$, and the correlator by the trace over the mode. Direct computation gives
 $$
 \ell_x\ell_y+\ell_y\ell_x=e_t ,
 \qquad

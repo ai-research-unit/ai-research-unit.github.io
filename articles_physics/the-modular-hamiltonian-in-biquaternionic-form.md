@@ -237,7 +237,7 @@ chosen — in the parent, and independently of the derivation here — to lie ne
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-The second state is the single-mode thermal state of the partition-function article, $\tilde H_\Psi=\omega\tilde\Pi_{\mathrm{id},-}$ with $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$, $\omega=0.9$, $\beta=1.2$ — the axis being the mode's own, the preferred spatial direction the thermal state is prepared on, with $\vec u_{\mathrm r}=\vec e_z$ the worked example. Its modular Hamiltonian is
+The second state is the single-mode thermal state of the partition-function article, $\tilde H_\Psi=\omega\tilde\Pi_{\mathrm{id},-}$ with $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$, $\omega=0.9$, $\beta=1.2$ — the axis being the mode's own, the particular spatial direction the thermal state is prepared on, with $\vec u_{\mathrm r}=\vec e_z$ the worked example. Its modular Hamiltonian is
 $$
 \tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t,
 \qquad

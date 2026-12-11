@@ -11,7 +11,7 @@ This article asks what the Reeh–Schlieder theorem is in the biquaternion frame
 
 1. **The theorem is standard and its consequences are inherited.** For a Wightman field the theorem holds for the local algebras of any region whose causal complement has nonempty interior, and its consequences — that the vacuum is entangled across any region partition, that no local operator has the vacuum as an eigenstate, that a local operation cannot prepare the vacuum exactly — are standard.
 
-2. **The framework realizes the cyclic half exactly and the separating half only for faithful states.** The GNS cyclic vector of any biquaternion state is cyclic for the algebra by construction. It is separating exactly when the state is faithful, that is, in the interior of the Bloch ball. The vacuum idempotent $\tfrac12(e_t+i\vec u_{\mathrm r})$ — at the state's own axis, the preferred spatial direction, with $\vec e_z$ the worked example — is pure; its GNS radical is nontrivial; and the single-mode ladder annihilates it. In the finite four-dimensional algebra the vacuum is therefore cyclic but not separating.
+2. **The framework realizes the cyclic half exactly and the separating half only for faithful states.** The GNS cyclic vector of any biquaternion state is cyclic for the algebra by construction. It is separating exactly when the state is faithful, that is, in the interior of the Bloch ball. The vacuum idempotent $\tfrac12(e_t+i\vec u_{\mathrm r})$ — at the state's own axis, the particular spatial direction, with $\vec e_z$ the worked example — is pure; its GNS radical is nontrivial; and the single-mode ladder annihilates it. In the finite four-dimensional algebra the vacuum is therefore cyclic but not separating.
 
 3. **The separating half is an infinite-dimensional and spectral phenomenon.** The field-theoretic proof of separating uses the spectrum condition — the positivity of the energy — and the resulting analyticity of the vacuum correlation functions, which the finite-dimensional algebra does not carry. The framework houses the theorem's algebraic content in the GNS representation and its field content in the CAR algebra built on the biquaternion one-particle module, which is infinite-dimensional and of type III; there the vacuum is cyclic and separating, and the finite truncation cannot reproduce it.
 
@@ -91,7 +91,7 @@ The two halves therefore have sharply different finite-dimensional characters: c
 
 ### The Vacuum Module Is Cyclically Generated
 
-Take the vacuum state $\tilde{Ϛ}_{\Psi}=\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ at the state's own axis — the preferred spatial direction, its Bloch vector, supplied by the state and not by the algebra. Here $i\vec u_{\mathrm r}$ is a root of $+1$, $(i\vec u_{\mathrm r})^2=e_t$, and $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are its two associated idempotents; the worked example is $\vec u_{\mathrm r}=\vec e_z$. Its GNS space is the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$,
+Take the vacuum state $\tilde{Ϛ}_{\Psi}=\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ at the state's own axis — the particular spatial direction, its Bloch vector, supplied by the state and not by the algebra. Here $i\vec u_{\mathrm r}$ is a root of $+1$, $(i\vec u_{\mathrm r})^2=e_t$, and $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are its two associated idempotents; the worked example is $\vec u_{\mathrm r}=\vec e_z$. Its GNS space is the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$,
 $$
 \mathcal H_{\tilde\Pi_{\mathrm{id},+}}\cong\mathbb{B}\,\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}^2,
 $$
@@ -236,9 +236,9 @@ The proof in the free case is the standard free-field proof: the vacuum two-poin
 
 **5. Empirical contact.** As everywhere in the subcategory, no prediction distinguishing the interpretation from standard quantum field theory is derived.
 
-## Situation in Case of a Preferred Spatial Direction
+## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis the state's entropy is read along, and the projection read is the relative entropy.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis the state's entropy is read along, and the projection read is the relative entropy.
 
 ### The Oriented Orthonormal Basis
 
@@ -250,7 +250,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 

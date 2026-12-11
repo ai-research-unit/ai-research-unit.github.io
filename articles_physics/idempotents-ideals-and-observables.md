@@ -44,7 +44,7 @@ The two trivial idempotents are $0$ and $e_t$. Two idempotents are **orthogonal*
 Every root of $+1$ carries a complete orthogonal pair, and the root is their difference.
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}(\tilde Z)=\tfrac12\bigl(e_t\pm\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t,\qquad \tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}=\tilde Z,\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0 .
+\tilde\Pi_{\mathrm{id},\pm}(\tilde Z)=\tfrac12\bigl(e_t\pm\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad \tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=\tilde Z,\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0 .
 $$
 
 The halving map is a bijection between the roots of $+1$ and the idempotents. Every idempotent is the image of exactly one root, so the two vocabularies are one vocabulary.
@@ -160,7 +160,7 @@ two real parameters, and no basis of the family is distinguished.
 Every element has a unique corner expansion. At the axis $\vec e_z$,
 
 $$
-\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
+\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},+}+\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
 $$
 
 The diagonal corners see the scalar part and the axial component; the mixed corners see the two transverse components.
@@ -195,7 +195,7 @@ $$
 
 The middle factor is diagonal in the idempotent basis of the root, with coefficients $r+s$ and $r-s$, which are the two singular values of $\tilde Q$.
 
-The numbers are intrinsic and the presentation is a choice. For $r>s>0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},++e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s>0$ the freedom is larger. The root, the idempotent basis and its representative are all presentation.
+The numbers are intrinsic and the presentation is a choice. For $r>s>0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},+}+e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s>0$ the freedom is larger. The root, the idempotent basis and its representative are all presentation.
 
 ## The Interpretations
 
@@ -214,7 +214,7 @@ The boundary. The equation $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$
 Read: a Hermitian root of $+1$ is an observable with two eigenvalues, $+1$ and $-1$, and its halving map gives the two outcome states.
 
 $$
-\tilde Z\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}\tilde Z=\tilde\Pi_{\mathrm{id},+},\qquad \tilde Z\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde Z=-\tilde\Pi_{\mathrm{id},-},\qquad \tilde Z=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-} .
+\tilde Z\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}\tilde Z=\tilde\Pi_{\mathrm{id},+},\qquad \tilde Z\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde Z=-\tilde\Pi_{\mathrm{id},-},\qquad \tilde Z=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-} .
 $$
 
 The observable, its two eigenvalues and its two outcomes are one object. The root is the observable, the pair is the two outcomes, the difference of the pair is the root again. The halving map is a bijection, so nothing is lost in either direction: a measurement and its possible results determine one another.

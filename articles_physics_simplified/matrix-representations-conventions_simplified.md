@@ -47,6 +47,8 @@ so the coefficient array has rank one and length $\ell(T)=\operatorname{rank}c(T
 
 The sixteen axis-free products are real signed permutation matrices: four entries $\pm1$, one in each row and each column, determinant $1$, Hilbert–Schmidt norm two, mutually orthogonal. Their entries are the structure constants themselves, so the product table of the algebra and the multiplication of the arrays are one table.
 
+**The two orderings of the mixed units.** This frame prints them as $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y)$ with the $+$ member the creator. The family's representative, in a body that writes the state's own axis, is $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ with the $+$ member the annihilator: the $\pm$ orders are opposite and the two prints are the same pair, at $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$.
+
 ### 4. The switch between the two frames is one matrix and its inverse
 
 The columns of the change matrix are the frame vectors' coordinates in the coefficient basis — $\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}$, $\tilde\Pi_{\mathrm{id},-}$ in the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$:

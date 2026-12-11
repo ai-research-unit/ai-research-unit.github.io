@@ -222,7 +222,7 @@ On the sector the eigenvalues are $\lambda_\pm=Q_t\pm iB$, both non-zero, and $\
 
 **Theorem (the two types).**
 
-(i) On $\Sigma_{11}$ the eigenvalues are distinct and non-zero; $\tilde Q$ is diagonalisable, with a unique two-term spectral decomposition $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$ into orthogonal idempotents.
+(i) On $\Sigma_{11}$ the eigenvalues are distinct and non-zero; $\tilde Q$ is diagonalisable, with a unique two-term spectral decomposition $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ into orthogonal idempotents.
 
 (ii) On $\Sigma_{10}$ the two eigenvalues coincide at the value $Q_t$, which is non-zero on the sector. The element is either the scalar $Q_t e_t$, with minimal polynomial $X-Q_t$, or a Jordan element $Q_t e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}\neq0$ and $\vec\Pi_{\mathrm{nil}}^2=0$, with minimal polynomial $(X-Q_t)^2$; the second is not diagonalisable.
 

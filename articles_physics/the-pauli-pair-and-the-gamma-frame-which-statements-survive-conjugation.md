@@ -37,7 +37,7 @@ $$
 
 the condition is $a_x^2+a_y^2+a_z^2=-1$, one complex equation in three unknowns: a family of real dimension four. The root gives the idempotent pair, and the pair gives a frame.
 
-The standard root is $\vec\Xi=i\vec e_z$ — the root at the preferred spatial direction $\vec u_{\mathrm r}$, and here the *worked example* of it: the algebra singles out none of the six coordinate roots or of the four-real-dimensional family above, and this article's subject is exactly which statements are the algebra's and which the frame's. The root at an arbitrary axis is $\vec\Xi=i\vec u_{\mathrm r}$, with
+The standard root is $\vec\Xi=i\vec e_z$ — the root at the particular spatial direction $\vec u_{\mathrm r}$, and here the *worked example* of it: the algebra singles out none of the six coordinate roots or of the four-real-dimensional family above, and this article's subject is exactly which statements are the algebra's and which the frame's. The root at an arbitrary axis is $\vec\Xi=i\vec u_{\mathrm r}$, with
 
 $$
 \tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad

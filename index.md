@@ -180,7 +180,7 @@ Next: whether a cross-sector coupling can be given a field and an action, whethe
 
 The framework is offered as a structural intuition: two natural subspaces of one algebra, one material and one informational, and $\mathbb{B}$ as the home in which both theories are already expressed. The local speed of light $c=1/\sqrt{\epsilon\mu}$ is the local scale of the complex structure. Since the coefficients are lengths, that scale does not appear in the element; it appears in the conversion $t=q'_t/c$ and in the numbers a clock and a ruler report.
 
-**The chain has one home.** The passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this introduction names it and does not restate it.
+**The chain has one home.** The passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this introduction names it and does not restate it.
 
 ## Summary
 

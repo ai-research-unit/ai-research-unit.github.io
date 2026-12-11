@@ -148,7 +148,7 @@ The product is zero exactly when the two isotropic vectors are proportional, and
 
 The physical reading of the nilpotent needs a pair.
 
-The pair is written at the direction the state is prepared on, the preferred spatial direction $\vec u_{\mathrm r}$, together with one ordered completion of it: two unit pure quaternions $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ that square to $-e_t$, are orthogonal, and multiply to the axis, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The algebra singles out no direction here — a rotation of the axis is an automorphism and carries every identity of this section with it — and the three letters are declared once because the ladder is a pair of directions before it is a pair of elements. The coordinate choice $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$ is the worked example at the end of §*The Ladder*.
+The pair is written at the direction the state is prepared on, the particular spatial direction $\vec u_{\mathrm r}$, together with one ordered completion of it: two unit pure quaternions $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ that square to $-e_t$, are orthogonal, and multiply to the axis, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The algebra singles out no direction here — a rotation of the axis is an automorphism and carries every identity of this section with it — and the three letters are declared once because the ladder is a pair of directions before it is a pair of elements. The coordinate choice $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$ is the worked example at the end of §*The Ladder*.
 
 $$
 \vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad
@@ -498,7 +498,7 @@ The field straddles the two elementary sectors, which is why the stratum's readi
 
 ## The Ladder
 
-A single nilpotent is a direction and not yet a state, and the pair is what makes the state. The direction is the preferred spatial direction $\vec u_{\mathrm r}$, the axis on which the mode is prepared — supplied by the state and not by the algebra, since a rotation of it is an automorphism — declared once here with its ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
+A single nilpotent is a direction and not yet a state, and the pair is what makes the state. The direction is the particular spatial direction $\vec u_{\mathrm r}$, the axis on which the mode is prepared — supplied by the state and not by the algebra, since a rotation of it is an automorphism — declared once here with its ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
 
 $$
 \vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad
@@ -877,7 +877,7 @@ The four strata are strata of one algebra and not four algebras. The partition i
 | $\Sigma_{00}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{11}$ | the four strata, by the truth values of $N=0$ and $B^{2}=0$ |
 | $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degeneracy cone |
 | $\vec\Pi_{\mathrm{nil}}$ | a non-zero nilpotent of the stratum |
-| $\vec u_{\mathrm r}$, $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | the preferred spatial direction and its ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
+| $\vec u_{\mathrm r}$, $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | the particular spatial direction and its ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
 | $\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}$ | the ladder pair at the declared axis, with the anticommutator $e_t$ |
 | $\tilde\Pi_{\mathrm{id},\pm}$ | the two Hermitian rungs $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication by $\tilde Q$ |

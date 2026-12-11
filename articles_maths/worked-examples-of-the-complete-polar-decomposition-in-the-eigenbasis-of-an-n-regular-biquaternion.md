@@ -30,7 +30,7 @@ $$
 \vec{Ζ}^2=-e_t.
 $$
 
-The two projectors are idempotent and orthogonal, $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$. The eigenvalues of the unit factor $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ are
+The two projectors are idempotent and orthogonal, $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$. The eigenvalues of the unit factor $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ are
 
 $$
 \mu_\pm=\frac{\lambda_\pm}{\varrho\,e^{i\theta_{\mathrm{pha}}}}.
@@ -230,7 +230,7 @@ The entries are the exact forms of the decimals $1.82843,0.585786,1.41421,1$ and
 
 - Off the wall the eigenvalues are distinct and nonzero in every case, and the eigenbasis exists in every case.
 - The eigenprojectors are explicit through $\vec{Ζ}=-i\vec Q/B$; the vector is complex and has square $-e_t$.
-- In the normal cases the eigenlines are the polar axes, and the unit eigenvalues factor into a modulus and a phase. In the non-normal cases the eigenlines are not the axes, and the unit eigenvalues do not determine the rapidity and the rotor angle. The reconstruction $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$ is exact in all eight cases, including the non-normal ones.
+- In the normal cases the eigenlines are the polar axes, and the unit eigenvalues factor into a modulus and a phase. In the non-normal cases the eigenlines are not the axes, and the unit eigenvalues do not determine the rapidity and the rotor angle. The reconstruction $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ is exact in all eight cases, including the non-normal ones.
 - On the wall the spectral object is a Jordan chain. It is explicit in every case, its vectors are not normalized, and the chain is not unique.
 - On the wall the element and the unit factor are triangular in the chain, and the polar factors are not.
 - The polar factors have distinct eigenvalues $e^{\pm\theta_{\mathrm{rpd}}/2}$ and $e^{\pm i\theta_{\mathrm{axr}}/2}$; the element has the double eigenvalue $Q_t$ and the unit factor has the double eigenvalue $\varepsilon$. The scalar line is the only locus on which the chain and the polar frame can be chosen to agree.
@@ -247,7 +247,7 @@ The entries are the exact forms of the decimals $1.82843,0.585786,1.41421,1$ and
 | unit eigenvalues | $\mu_\pm=\lambda_\pm/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ |
 | normal factorisation | $\mu_\pm=e^{\mp\theta_{\mathrm{rpd}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$ |
 | non-normal gap | the moduli of $\mu_\pm$ need not be $e^{\mp\theta_{\mathrm{rpd}}/2}$ |
-| reconstruction | $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$ |
+| reconstruction | $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ |
 
 ### The Cases, Off the Wall
 

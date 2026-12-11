@@ -14,7 +14,7 @@
 
 **Conventions.** The algebra and the notation are those of *The Unpolarized Module of the Biquaternion Algebra*, §*Introduction*: $\mathbb{B}$ with basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the central $i$, and $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ the standard pair of a complete family. The word *spinor* is the name of an element of one of the two carriers and carries no physical claim.
 
-**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+**The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
 ## The Two Minimal Left Ideals
 
@@ -53,7 +53,7 @@ Being nonzero proper one-sided ideals, none is two-sided; this is the abundance 
 With the basis $\mathcal{C}_+=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ the left module $S_+$ is $\mathbb{C}^2$ and the central element $i$ acts as the scalar $i$:
 
 $$
-i\,(\alpha\tilde\Pi_{\mathrm{id},++}\beta\vec\Pi_{\mathrm{nil},+})=(i\alpha)\tilde\Pi_{\mathrm{id},++}(i\beta)\vec\Pi_{\mathrm{nil},+} .
+i\,(\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec\Pi_{\mathrm{nil},+})=(i\alpha)\tilde\Pi_{\mathrm{id},+}+(i\beta)\vec\Pi_{\mathrm{nil},+} .
 $$
 
 So the simple module underlying each minimal left ideal is the standard two-dimensional one, with $i$ acting by the identity matrix.

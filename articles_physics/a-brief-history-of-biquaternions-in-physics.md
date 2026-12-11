@@ -13,7 +13,7 @@ The first is scope. Most nineteenth-century physics that used "quaternions" used
 
 The second is what a history can show. The algebra $\mathbb{B}$ *contains* $M_2(\mathbb{C})$, and therefore contains, as a matter of algebra, the objects that quantum physics later used. That is a structural fact. It is not the same as a historical fact — that anyone *intended* a quantum-mechanical application, or was on the verge of one. The word "near-miss" that this subject attracts is a retrospective description; where it is used below it is marked as such. Dates and attributions follow the standard references, and the few items that could not be pinned down are flagged in the text and recorded in the companion note.
 
-**The chain is quoted and not derived.** Where this history reports the idempotent frame, the passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); the history cites it and adds no reading of its own.
+**The chain is quoted and not derived.** Where this history reports the idempotent frame, the passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); the history cites it and adds no reading of its own.
 
 ## Hamilton's Quaternions and Their Complexification
 

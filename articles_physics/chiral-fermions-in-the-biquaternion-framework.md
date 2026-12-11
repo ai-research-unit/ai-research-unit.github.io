@@ -43,7 +43,7 @@ a **pure right multiplier**: it multiplies on the right by the third unit, with 
 
 **The value is not a property of the massless limit.** The chirality operator commutes with each of the six Lorentz basis operators, so the value is Lorentz invariant with or without a mass; what the mass does is make the two parts visible to each other, and that is a statement about the equation and not about the invariance of the label. The warrant is one line and it is a statement about sides: $\xi$ is a pure right multiplier, a bivector basis operator is $L_aR_b$ with $b$ in the span of $e_t$ and $\vec e_z$, and right multiplications commute with one another. So the two operators occupy the same slot and cannot obstruct each other.
 
-**What the pair costs.** The operator names one unit, $\vec e_z$ — the frame's unit, and at a state's own axis it is the preferred spatial direction $\vec u_{\mathrm r}$ — because a basis operator multiplies by invertibles. A right multiplication by another unit gives another basis operator and another pair of values, so the pair is a property of the declared frame and not a direction in space; the article uses the pair the corpus fixes, and no statement below needs a second one.
+**What the pair costs.** The operator names one unit, $\vec e_z$ — the frame's unit, and at a state's own axis it is the particular spatial direction $\vec u_{\mathrm r}$ — because a basis operator multiplies by invertibles. A right multiplication by another unit gives another basis operator and another pair of values, so the pair is a property of the declared frame and not a direction in space; the article uses the pair the corpus fixes, and no statement below needs a second one.
 
 **The two conjugations and the two values.** The coefficient bar exchanges them: $\xi(\overline Q)=-\overline{\xi(Q)}$, so $\overline{Q_L}$ has the value $R$ and $\overline{Q_R}$ the value $L$. The warrant is the definition of $\xi$: the bar conjugates its $i$ and leaves its unit alone, so the two signs are opposite. The Hermitian conjugation preserves neither value: it fixes $e_t+i\vec e_z$, whose value is $L$, and it carries $\vec e_x-i\vec e_y$, whose value is $L$, into $-\vec e_x-i\vec e_y$, whose value is $R$. One conjugation exchanges the two values, the other mixes them, and the sections below use both facts.
 
@@ -99,9 +99,9 @@ an identity for arbitrary $ϙ_L,ϙ_R$.
 
 **One connection per charge.** The curvature of this construction is the single two-form $F_{\imath\jmath}$ of the parent minimal coupling. The construction therefore supplies one abelian connection per independent charge and does not unify the two into a simple group: the algebra supplies the element $b$ and the two connections, not a group that contains both.
 
-## Situation in Case of a Preferred Spatial Direction
+## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the two values carry the chiral halves, and the display shows that the letter law obstructs the element and not the frame.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the two values carry the chiral halves, and the display shows that the letter law obstructs the element and not the frame.
 
 ### The Oriented Orthonormal Basis
 
@@ -113,7 +113,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## The Letter Law as an Obstruction
 

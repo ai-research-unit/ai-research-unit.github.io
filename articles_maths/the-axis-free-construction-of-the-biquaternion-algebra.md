@@ -18,7 +18,7 @@
 
 **Boundaries.** The algebra as a structure, with its scalar extension, its centre, its structure map and the absence of division, is *Introduction to the Algebra of Biquaternions*, above this article in this category. The stack of three layers is *The Cayley–Dickson Construction of the Biquaternion Algebra*, beside this one. The element, its three coordinate systems and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the annihilators and the unit criterion are *Zero Divisors and Invertibles in the Biquaternion Algebra*; the forms and their algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the square of an element and its roots are *The Square of an Element in the Biquaternion Algebra*. The real case of this construction is *The Axis-Free Construction of the Quaternion Algebra*, in the Quaternions category.
 
-**The preferred-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
+**The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
 ## The Data
 
@@ -359,7 +359,7 @@ because $\vec u^2=-e_t$ and $i^2=-e_t$, so both factors are nonzero and both are
 
 ### The Idempotents
 
-**Proposition.** For every real unit vector $\vec u$, the element $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u)$ is an idempotent, Hermitian, of zero norm, and $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u)$ is its orthogonal companion, with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$.
+**Proposition.** For every real unit vector $\vec u$, the element $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u)$ is an idempotent, Hermitian, of zero norm, and $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u)$ is its orthogonal companion, with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$.
 
 *Proof.* Expanding, $\tilde\Pi_{\mathrm{id},+}^2=\tfrac14(e_t+2i\vec u+(i\vec u)^2)=\tfrac14(e_t+2i\vec u+e_t)=\tfrac12(e_t+i\vec u)$, using the centrality of $i$, $(i\vec u)^2=i^2\vec u^2=+e_t$. The Hermitian property is the reality of $\vec u$, and the vanishing of the norm is $\tfrac14(1-(\vec u,\vec u))=0$, the vector being a real unit. The companion statements follow by the change of sign of $i$ and by the identity of the zero divisors above. ∎
 

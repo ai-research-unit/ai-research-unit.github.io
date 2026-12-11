@@ -25,7 +25,7 @@ with $\mathrm{sgn}(\pi)=+1$ for bosons; the theorem is proved by induction from 
 
 ### 2. The mode operators generate a real form of the algebra
 
-The mode is prepared on the preferred spatial direction $\vec u_{\mathrm r}$, the state's own axis, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ — supplied by the state and not by the algebra, which singles out no direction — and every structural statement is made there. The generators' real and imaginary parts give $\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}=i\vec u_{\mathrm r1}$ and $\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}=-\vec u_{\mathrm r2}$, and the number operator supplies $2\tilde\Pi_{\mathrm{id},-}-e_{t}=-i\vec u_{\mathrm r}$, so
+The mode is prepared on the particular spatial direction $\vec u_{\mathrm r}$, the state's own axis, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ — supplied by the state and not by the algebra, which singles out no direction — and every structural statement is made there. The generators' real and imaginary parts give $\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}=i\vec u_{\mathrm r1}$ and $\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}=-\vec u_{\mathrm r2}$, and the number operator supplies $2\tilde\Pi_{\mathrm{id},-}-e_{t}=-i\vec u_{\mathrm r}$, so
 
 $$
 \mathcal{A}_{\mathrm{tr}}=\mathrm{span}_{\mathbb{R}}\{e_{t},i\vec u_{\mathrm r1},\vec u_{\mathrm r2},i\vec u_{\mathrm r}\}
@@ -84,9 +84,9 @@ Hermitian, squaring to $e_{t}$, with $(-1)^{F}\vec\Pi_{\mathrm{nil},+}(-1)^{F}=-
 - It does not claim the one-mode identity extends beyond the scalar and single-fermion-mode columns: at a rung with an index every contraction is that rung's two-point function and the index is kept.
 - It does not settle whether the one-mode contraction algebra being a *real* form of $\mathbb{B}$ has consequences for Majorana fields.
 
-## Situation in Case of a Preferred Spatial Direction
+## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
 
 ### The Oriented Orthonormal Basis
 
@@ -98,7 +98,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a preferred spatial direction](the-dirac-field-in-a-preferred-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Five-Sentence Summary
 
@@ -106,7 +106,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 2. For one fermionic mode the theorem becomes an exact algebra identity, because the nilpotent generators terminate every word at two letters.
 3. The mode operators generate the four-real-dimensional real form $\mathcal{A}_{\mathrm{tr}}\cong\mathrm{Cl}_{1,1}\cong M_{2}(\mathbb{R})$, in which the vacuum idempotent also lies.
 4. The contraction is a central scalar equal to one, the algebraic shadow of a $c$-number propagator whose pole sits on the mass shell.
-5. The fermionic sign is the parity element $(-1)^{F}=i\vec e_{z}$ of that subalgebra, which for a field becomes an infinite product outside the algebra.
+5. The fermionic sign is the parity element $(-1)^{F}=i\vec u_{\mathrm r}$ of that subalgebra, which for a field becomes an infinite product outside the algebra.
 
 ## One-Sentence Version
 

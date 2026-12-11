@@ -100,7 +100,7 @@ $$
 
 because $\vec{Ζ}^{\natural}=-\vec{Ζ}$ for a pure element. **The central roots $\tilde{Ζ}=\pm e_t$ are the exception**: the kernel is the complex scalar $e^{\mp 2\pi i\omega t}e_t$, which the quaternion conjugation fixes rather than inverts, and the inverse is the coefficient conjugate $\overline{W}$. The natural norm there is $W^{2}=e^{\mp4\pi i\omega t}e_t$, an invertible element and not $e_t$. The distinction affects only that pair, and the statements below that use the conjugation of the kernel are stated for a pure root.
 
-**The Peirce form.** Substituting $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$, and using $\tilde{Ζ}\tilde\Pi_{\mathrm{id},\pm}=\pm\tilde\Pi_{\mathrm{id},\pm}$,
+**The Peirce form.** Substituting $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$, and using $\tilde{Ζ}\tilde\Pi_{\mathrm{id},\pm}=\pm\tilde\Pi_{\mathrm{id},\pm}$,
 
 $$
 W(t, \omega) = e^{-2\pi i \omega t}\,\tilde\Pi_{\mathrm{id},+} + e^{+2\pi i \omega t}\,\tilde\Pi_{\mathrm{id},-} .
@@ -597,7 +597,7 @@ The vanishing-norm issue does not obstruct the inversion: what a zero-divisor va
 | $\tilde{Ζ}$ | a root of $1$, $\tilde{Ζ}^{2}=e_t$ |
 | $\vec{Ζ}$ | a pure root of $1$, $(\vec{Ζ},\vec{Ζ})=-1$ |
 | $\vec p, \vec p'$ | the real and imaginary parts of $\vec{Ζ}=\vec p+i\vec p'$ |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$ | the idempotent pair of the root, $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$ |
+| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$ | the idempotent pair of the root, $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$ |
 | $\tilde\Pi_{\mathrm{id},\pm}\mathbb{B}$ | the two Peirce ideals, each a complex plane |
 | $W(t,\omega)=\exp(-2\pi i\tilde{Ζ}\omega t)$ | the biquaternion Fourier kernel |
 | $\cos\theta\,e_t-i\sin\theta\,\tilde{Ζ}$ | its closed form, $\theta=2\pi\omega t$ |

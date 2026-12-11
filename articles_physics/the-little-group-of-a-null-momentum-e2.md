@@ -21,7 +21,7 @@ $$
 \tilde P_{0}=\tfrac{m}{2}\bigl(e_t+i\vec u_{\mathrm r}\bigr),
 $$
 
-whose norm is zero, $\langle\tilde P_0\rangle_{\natural}=0$. The axis is the preferred spatial direction and here it is the momentum's own: the direction the beam points along, supplied by the momentum and not by the algebra — a rotation of it is exactly the rotation the sentence above used, which is why the choice is free and why $\vec u_{\mathrm r}=\vec e_z$ is only the worked example. The factor $\tfrac12$ is a normalisation: it gives $\tilde P_0^{2}=m\tilde P_0$ for every unit $\vec u_{\mathrm r}$, since $(i\vec u_{\mathrm r})^2=e_t$, so the element is $m$ times an idempotent, and for unit mass it is the pure spinor idempotent $\tfrac12(e_t+i\vec u_{\mathrm r})$.
+whose norm is zero, $\langle\tilde P_0\rangle_{\natural}=0$. The axis is the particular spatial direction and here it is the momentum's own: the direction the beam points along, supplied by the momentum and not by the algebra — a rotation of it is exactly the rotation the sentence above used, which is why the choice is free and why $\vec u_{\mathrm r}=\vec e_z$ is only the worked example. The factor $\tfrac12$ is a normalisation: it gives $\tilde P_0^{2}=m\tilde P_0$ for every unit $\vec u_{\mathrm r}$, since $(i\vec u_{\mathrm r})^2=e_t$, so the element is $m$ times an idempotent, and for unit mass it is the pure spinor idempotent $\tfrac12(e_t+i\vec u_{\mathrm r})$.
 
 ### The Orbit
 

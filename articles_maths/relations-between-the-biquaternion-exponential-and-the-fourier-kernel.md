@@ -146,19 +146,19 @@ $$
 \qquad
 \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,
 \qquad
-\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t,
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,
 \qquad
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-} .
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-} .
 $$
 
-No factor of $i$ enters the idempotents, and no sign has to be watched: $\tilde\Pi_{\mathrm{id},+}$ is the projection on the eigenvalue $Q_t+iB$ and $\tilde\Pi_{\mathrm{id},-}$ on $Q_t-iB$, and the root is their difference, $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$.
+No factor of $i$ enters the idempotents, and no sign has to be watched: $\tilde\Pi_{\mathrm{id},+}$ is the projection on the eigenvalue $Q_t+iB$ and $\tilde\Pi_{\mathrm{id},-}$ on $Q_t-iB$, and the root is their difference, $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$.
 
 The spectral form of the exponential is therefore
 
 $$
 e^{\theta\tilde Q}
-=e^{\theta\lambda_+}\tilde\Pi_{\mathrm{id},++e}^{\theta\lambda_-}\tilde\Pi_{\mathrm{id},-}
-=e^{\theta Q_t}\bigl(e^{iB\theta}\tilde\Pi_{\mathrm{id},++e}^{-iB\theta}\tilde\Pi_{\mathrm{id},-}\bigr).
+=e^{\theta\lambda_+}\tilde\Pi_{\mathrm{id},+}+e}^{\theta\lambda_-}\tilde\Pi_{\mathrm{id},-}
+=e^{\theta Q_t}\bigl(e^{iB\theta}\tilde\Pi_{\mathrm{id},+}+e}^{-iB\theta}\tilde\Pi_{\mathrm{id},-}\bigr).
 $$
 
 The two terms are the two **characters** of the flow: on the eigenspace $E_\pm=\tilde\Pi_{\mathrm{id},\pm}\mathbb{B}$ left multiplication by $e^{\theta\tilde Q}$ is the scalar character $\theta\mapsto e^{\theta\lambda_\pm}$. The two frequencies coincide exactly when $B=0$: that is the spectral cone, treated in §*The Cone*. The gap is $\lambda_+-\lambda_-=2iB$, central, and purely imaginary exactly when $B$ is real.
@@ -183,7 +183,7 @@ $$
 
 and $\exp(iB\theta\tilde{Ζ})=\cos(B\theta)e_t+i\sin(B\theta)\tilde{Ζ}$ because $(iB\theta\tilde{Ζ})^{2}=-B^{2}\theta^{2}e_t$. Multiplying by $e^{\theta Q_t}$ and comparing with the closed form of §*The Exponential* gives the identity. The second form follows because $W(t,-\omega)=W(-t,\omega)$.
 
-**In Peirce coordinates the identity is two lines.** Substituting the Peirce form of the kernel, $W(t,\omega)=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},++e}^{2\pi i\omega t}\tilde\Pi_{\mathrm{id},-}$, and the Peirce form of the flow, the identity becomes
+**In Peirce coordinates the identity is two lines.** Substituting the Peirce form of the kernel, $W(t,\omega)=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},+}+e}^{2\pi i\omega t}\tilde\Pi_{\mathrm{id},-}$, and the Peirce form of the flow, the identity becomes
 
 $$
 e^{\theta(Q_t+iB)}\,\tilde\Pi_{\mathrm{id},+} + e^{\theta(Q_t-iB)}\,\tilde\Pi_{\mathrm{id},-}
