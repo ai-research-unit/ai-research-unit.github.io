@@ -333,7 +333,7 @@ This is the decisive calculation, and it is one line of linear algebra. If $\Xi$
 | the vacuum's rank as a $4\times2$ | stabiliser in $\mathrm{SU}(4)$ | dimension | broken |
 | --- | --- | --- | --- |
 | $1$ (one nonzero column, along $e_{t}$) | $\mathrm{SU}(3)$ | $8$ | $7$ |
-| $2$ (image $\operatorname{span}(e_{t},e_{x})$) | at most $\mathrm{U}(2)$ on the complement | $\le7$ | $\ge8$ |
+| $2$ (image $\operatorname{span}(e_{t},\vec e_{x})$) | at most $\mathrm{U}(2)$ on the complement | $\le7$ | $\ge8$ |
 | the matrix vacuum $\operatorname{diag}(-3,1,1,1)$ | $\mathrm{U}(3)$ | $9$ | $6$ |
 
 A $4\times2$ never has a $9$-dimensional stabiliser in $\mathrm{SU}(4)$, and the reason is that rank two is not rank three. $\mathrm{U}(3)$ is the stabiliser of a *line plus its complement*, which is what a traceless Hermitian $4\times4$ with entries $(-3,1,1,1)$ supplies; a map into $\mathbb{C}^{4}$ supplies a subspace and nothing more.

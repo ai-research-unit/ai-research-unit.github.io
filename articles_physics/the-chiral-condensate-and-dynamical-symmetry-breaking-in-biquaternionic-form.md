@@ -101,7 +101,7 @@ the sign is reversed, and on the $L$ part $\xi\tilde{Ξ}=-\tilde{Ξ}$, so oddnes
 **The fifth basis operator.** The composite of the four generator actions, applied in the order $z,y,x,t$ with the action of $z$ innermost, is a single right multiplication,
 
 $$
-Q\ \xrightarrow{\ z\ }\ i\,e_zQ\,\vec e_y\ \xrightarrow{\ y\ }\ \vec e_xQ\ \xrightarrow{\ x\ }\ -i\,Q\,\vec e_y\ \xrightarrow{\ t\ }\ -Q\,\vec e_z ,
+Q\ \xrightarrow{\ z\ }\ i\,\vec e_zQ\,\vec e_y\ \xrightarrow{\ y\ }\ \vec e_xQ\ \xrightarrow{\ x\ }\ -i\,Q\,\vec e_y\ \xrightarrow{\ t\ }\ -Q\,\vec e_z ,
 $$
 
 the four factors of $i$ multiplying to $i^{4}=+1$. The composite is $-R_{\vec e_z}$, and $i$ times it is the corpus's fifth basis operator of the frame, $\xi=-iR_{\vec e_z}$, which is the fifth basis operator. That the composite is a pure right multiplication is not an accident of the order: the left slots multiply to $-\vec e_t$, a central scalar, and a central scalar has no side, so only the right multiplications are left standing. This is recorded once, here, because it is the one place where the four generators are used together.

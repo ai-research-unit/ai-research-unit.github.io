@@ -98,12 +98,12 @@ This is the statement that the strong group fixes the lepton line, read on the g
 Their exponentials are rotors of three-space. For every $\theta$,
 $$
 \exp(\theta A_{xy})\,e_t=e_t,\qquad
-\exp(\theta A_{xy})\,e_z=e_z,\qquad
-\exp(\theta A_{xy})\,e_x=\cos\theta\,e_x-\sin\theta\,e_y .
+\exp(\theta A_{xy})\,\vec e_z=\vec e_z,\qquad
+\exp(\theta A_{xy})\,\vec e_x=\cos\theta\,\vec e_x-\sin\theta\,\vec e_y .
 $$
 The exponential fixes the lepton line point by point, turns the three lines, and preserves the Euclidean form. It is a rotor, and the space it turns is the space the model declares the block.
 
-**What the check gives.** At $\theta=0.4$ the image of $e_x$ is $(0,\,0.9211,\,-0.3894,\,0)$, and $e_t$ and $e_z$ are fixed. At $\theta=1.2$ the image is $(0,\,0.3624,\,-0.9320,\,0)$. The angle is $\theta$ and not $2\theta$, because the rotation acts on the three spatial lines, which is a vector of $\mathfrak{so}(3)$ and not a spinor of it.
+**What the check gives.** At $\theta=0.4$ the image of $\vec e_x$ is $(0,\,0.9211,\,-0.3894,\,0)$, and $e_t$ and $\vec e_z$ are fixed. At $\theta=1.2$ the image is $(0,\,0.3624,\,-0.9320,\,0)$. The angle is $\theta$ and not $2\theta$, because the rotation acts on the three spatial lines, which is a vector of $\mathfrak{so}(3)$ and not a spinor of it.
 
 One caution about the word space. The three-space turned here is $B_V$, the carrier's vector part. The corpus says in as many words that the physical quartet of the model is a formal copy of the carrier, and that the copy does not inherit the Lorentz action; §*What the Article Does Not Claim* quotes the theorem. So the rotor is a rotor of the carrier's three-space, and identifying that space with laboratory space is a further step that this frame does not take.
 
@@ -113,9 +113,9 @@ The mixed band of the grid — six cells, three planes, one plane for each adjoi
 
 The real generator of a mixed plane. $A_{tx}=E_{tx}-E_{xt}$ is anti-Hermitian, real and traceless, so it is in $\mathfrak{su}(4)$. Its exponential is a rotation of the $t$–$x$ plane:
 $$
-\exp(\theta A_{tx})\,e_t=\cos\theta\,e_t-\sin\theta\,e_x,\qquad
-\exp(\theta A_{tx})\,e_y=e_y,\qquad
-\exp(\theta A_{tx})\,e_z=e_z .
+\exp(\theta A_{tx})\,e_t=\cos\theta\,e_t-\sin\theta\,\vec e_x,\qquad
+\exp(\theta A_{tx})\,\vec e_y=\vec e_y,\qquad
+\exp(\theta A_{tx})\,\vec e_z=\vec e_z .
 $$
 The sign is the one of $A_{xy}$ and not a second convention: $A_{tx}$ carries the index $t$ into the index $x$ with the same orientation that $A_{xy}$ carries $x$ into $y$, so both give the minus on the second vector. At $\theta=0.4$ the image of $e_t$ is $(0.9211,-0.3894,0,0)$.
 
@@ -192,26 +192,26 @@ The honest statement of the coincidence. Three planes turn the three lines and t
 
 **The generators.** The algebra's two-sided action supplies the six arrays
 $$
-\mathfrak k_L=\{L_{e_x},L_{e_y},L_{e_z}\},\qquad
-\mathfrak k_R=\{R_{e_x},R_{e_y},R_{e_z}\},\qquad
+\mathfrak k_L=\{L_{\vec e_x},L_{\vec e_y},L_{\vec e_z}\},\qquad
+\mathfrak k_R=\{R_{\vec e_x},R_{\vec e_y},R_{\vec e_z}\},\qquad
 \operatorname{span}(\mathfrak k_L\cup\mathfrak k_R)=\mathfrak{so}(4),
 $$
 six matrices, anti-Hermitian and traceless, independent, spanning the six-dimensional space of real antisymmetric matrices. Every pair commutes across the two triples, $[L_{e_a},R_{e_b}]=0$, so the two triples are two commuting $\mathfrak{su}(2)$'s inside $\mathfrak{so}(4)$. This is $\mathrm{Spin}(4)\to\mathrm{SO}(4)$, and the exponentials are rotors of the carrier's four-space. One correction of reading, and it is the whole of the model's change: $\mathfrak{so}(4)$ is a subalgebra **of** $\mathfrak{su}(4)$ and not a pair of factors **beside** it, so no connection of this model is a left or a right rotor. The six arrays are combinations of the fifteen, and the three lines are what the fifteen contain.
 
-A single factor is not a spatial rotor. Take the left rotor $\exp(\theta L_{e_x})$ and apply it to the time direction:
+A single factor is not a spatial rotor. Take the left rotor $\exp(\theta L_{\vec e_x})$ and apply it to the time direction:
 $$
-\exp(\theta L_{e_x})\,e_t=\cos\theta\,e_t+\sin\theta\,e_x .
+\exp(\theta L_{\vec e_x})\,e_t=\cos\theta\,e_t+\sin\theta\,\vec e_x .
 $$
 At $\theta=0.7$ the coefficients are $0.7648$ and $0.6442$, that is $\cos0.7$ and $\sin0.7$. The time direction has moved into a adjoint direction. A rotor that does this is a rotation of the four-space and not of three-space. The right factor alone does the same to $e_t$; the two differ only on the second plane each of them turns, $\{y,z\}$, where the right factor's angle carries the opposite sign.
 
 The spatial rotors are the paired ones. The two-sided action of the algebra is $X\mapsto uXu^{-1}$, which is left multiplication by $u$ and right multiplication by $u^{-1}$ together. That pairing fixes the time direction and turns the three lines:
 $$
-u=e^{\theta e_x}:\qquad
+u=e^{\theta \vec e_x}:\qquad
 e_t\mapsto e_t,\qquad
-e_x\mapsto e_x,\qquad
-e_y\mapsto\cos2\theta\,e_y+\sin2\theta\,e_z .
+\vec e_x\mapsto \vec e_x,\qquad
+\vec e_y\mapsto\cos2\theta\,\vec e_y+\sin2\theta\,\vec e_z .
 $$
-At $\theta=0.5$ the coefficients are $0.5403$ and $0.8415$, that is $\cos1$ and $\sin1$: the rotor turns space by twice its own angle, which is the corpus's half-angle statement read on the carrier. The spatial rotors are the pairs $(L_{u},R_{u^{-1}})$. That is the diagonal of $\mathrm{Spin}(4)$ in the convention $x\mapsto u_{1}xu_{2}^{-1}$, and it is not either factor and not their naive diagonal: the pair $(L_{u},R_{u})$, with equal parameters, sends $e_t$ to $u^{2}e_t=\cos2\theta\,e_t+\sin2\theta\,e_x$, which leaves the lepton line only at $\theta=\pi/2$, and then reverses it rather than fixing it.
+At $\theta=0.5$ the coefficients are $0.5403$ and $0.8415$, that is $\cos1$ and $\sin1$: the rotor turns space by twice its own angle, which is the corpus's half-angle statement read on the carrier. The spatial rotors are the pairs $(L_{u},R_{u^{-1}})$. That is the diagonal of $\mathrm{Spin}(4)$ in the convention $x\mapsto u_{1}xu_{2}^{-1}$, and it is not either factor and not their naive diagonal: the pair $(L_{u},R_{u})$, with equal parameters, sends $e_t$ to $u^{2}e_t=\cos2\theta\,e_t+\sin2\theta\,\vec e_x$, which leaves the lepton line only at $\theta=\pi/2$, and then reverses it rather than fixing it.
 
 So the second claim has a true form and a false form. True: left and right multiplication are the two triples of rotors, each a group of rotors of the carrier's four-space, and together they generate the spatial rotors through the paired action. False: either factor alone is a group of spatial rotors. The pair is what turns space.
 
@@ -260,15 +260,15 @@ Fifteen recomputations on the coefficient frame, the quartet ordered $(t,x,y,z)$
 | the boost: $\operatorname{tr}K^{2}$, Hermitian, in the algebra | $+2$, yes, no |
 | the boost's exponential: preserves $\eta_{\mathrm{M}}$, unitary | yes, no |
 | boost eigenvalue moduli at rapidity $0.75$ | $0.4724$, $1$, $1$, $2.1170$ |
-| the rotation $\exp(\theta A_{xy})$: fixes $e_t$ and $e_z$, image of $e_x$ at $\theta=0.4$ | yes, $(0,0.9211,-0.3894,0)$ |
+| the rotation $\exp(\theta A_{xy})$: fixes $e_t$ and $\vec e_z$, image of $\vec e_x$ at $\theta=0.4$ | yes, $(0,0.9211,-0.3894,0)$ |
 | the rotation $\exp(\theta A_{tx})$: image of $e_t$ at $\theta=0.4$ | $(0.9211,-0.3894,0,0)$ |
 | the rotation is real, orthogonal, unitary; a generic unitary is not orthogonal | yes; largest imaginary entry $0.717$ |
 | the six matrices $\{A_{xy},A_{yz},A_{zx},S_{tx},S_{ty},S_{tz}\}$ close | $15/15$ brackets inside |
 | their traces of squares | $-2,-2,-2,+2,+2,+2$ |
-| root exponentials are shears: norm of $\exp(\theta E_{tx})e_x$ | $1.118$ at $\theta=0.5$, $2.236$ at $\theta=2$ |
+| root exponentials are shears: norm of $\exp(\theta E_{tx})\vec e_x$ | $1.118$ at $\theta=0.5$, $2.236$ at $\theta=2$ |
 | roots of $\mathfrak{su}(4)$ at $H=\tfrac i2\operatorname{diag}(3,1,-1,-3)$ | twelve, values $\pm i,\pm2i,\pm3i$ twice each |
 | $\{L_{e_a}\}\cup\{R_{e_a}\}$: anti-Hermitian, traceless, independent, spanning $\mathfrak{so}(4)$ | $6/6$, rank $6$ |
-| all nine cross-commutators $[L_{e_a},R_{e_b}]$; the paired rotor's action on $e_y$ | zero; $\cos2\theta$, $\sin2\theta$ |
+| all nine cross-commutators $[L_{e_a},R_{e_b}]$; the paired rotor's action on $\vec e_y$ | zero; $\cos2\theta$, $\sin2\theta$ |
 
 ## Summary
 

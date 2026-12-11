@@ -5,7 +5,7 @@
 
 **Claim.** The Gauss linking number $Q_{\mathrm{link}}(\gamma_1,\gamma_2)=\frac{1}{4\pi}\oint_{\gamma_1}\oint_{\gamma_2}\frac{(\vec r_1-\vec r_2)\cdot(d\vec r_1\times d\vec r_2)}{\lvert\vec r_1-\vec r_2\rvert^{3}}$ is a pseudoscalar — odd under spatial inversion and under reversal of one component, even under charge conjugation — so $CP$ acts on it by a sign and any $CP$-invariant configuration must have $Q_{\mathrm{link}}=0$: the $CP$-even sector of the theory of links is the unlink.
 
-**Symbols:** $\gamma_1,\gamma_2$ the two closed curves; $\vec r_1,\vec r_2$ their positions; $d\vec r_1,d\vec r_2$ their tangents; $Q_{\mathrm{link}}$ the linking number; $\tilde Q\mapsto\tilde Q^{\natural}$ quaternion conjugation; $T$ time reversal; $C$ charge conjugation, $Q_{\mathrm c}=-e_y\bar Qe_y$; $\theta_{\mathrm{vac}}$ the vacuum (theta) angle; $I_2=\vec E\cdot\vec B$ the second field-strength invariant.
+**Symbols:** $\gamma_1,\gamma_2$ the two closed curves; $\vec r_1,\vec r_2$ their positions; $d\vec r_1,d\vec r_2$ their tangents; $Q_{\mathrm{link}}$ the linking number; $\tilde Q\mapsto\tilde Q^{\natural}$ quaternion conjugation; $T$ time reversal; $C$ charge conjugation, $Q_{\mathrm c}=-\vec e_y\bar Q\vec e_y$; $\theta_{\mathrm{vac}}$ the vacuum (theta) angle; $I_2=\vec E\cdot\vec B$ the second field-strength invariant.
 
 ## The Load-Bearing Ideas
 

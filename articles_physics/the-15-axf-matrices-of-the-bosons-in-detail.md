@@ -116,7 +116,7 @@ $$
 
 **The exponential.** A rotation of the lepton–red plane by the full angle,
 $$
-\exp(\theta A_{tx})e_t=\cos\theta\,e_t-\sin\theta\,e_x,\qquad \exp(\theta A_{tx})e_y=e_y,\qquad \exp(\theta A_{tx})e_z=e_z ,
+\exp(\theta A_{tx})e_t=\cos\theta\,e_t-\sin\theta\,\vec e_x,\qquad \exp(\theta A_{tx})\vec e_y=\vec e_y,\qquad \exp(\theta A_{tx})\vec e_z=\vec e_z ,
 $$
 and at $\theta=0.4$ the image of $e_t$ is $(0.9211,\,-0.3894,\,0,\,0)$. Real and orthogonal, so it is a rotation of the quartet and not a boost: [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) proves that no exponential of the fifteen arrays is a boost. The star carries it to the spatial plane, $\star A_{tx}=+A_{yz}$, and that is why the self-dual combination $A_{tx}+A_{yz}=-2T_{L,x}$ is a half.
 
@@ -134,7 +134,7 @@ $$
 
 **The exponential.** A complex rotation of the same plane,
 $$
-\exp(\theta\, iS_{tx})e_t=\cos\theta\,e_t+i\sin\theta\,e_x ,
+\exp(\theta\, iS_{tx})e_t=\cos\theta\,e_t+i\sin\theta\,\vec e_x ,
 $$
 giving $(0.9211,\,0.3894i,\,0,\,0)$ at $\theta=0.4$. **Unitary and not orthogonal**: the image of a real unit vector has an imaginary component, so this exponential does not act on the real quartet at all. That is the $6+9$ split read on one plane, and it is why the article separates the arrays that rotate from the arrays that phase.
 
@@ -150,7 +150,7 @@ $$
 
 **The entries.** Two cells, $+1$ at $(t,y)$ and $-1$ at $(y,t)$. Real antisymmetric, norm $2$, spectrum $0,0,\pm i$.
 
-**The exponential.** $\exp(\theta A_{ty})e_t=\cos\theta\,e_t-\sin\theta\,e_y$, with $e_x$ and $e_z$ fixed. **The star gives $\star A_{ty}=-A_{xz}$**, the minus being the orientation of the complementary pair $(x,z)$ against the order of the quartet, and the same minus appears in the recombination $A_{xz}=+(T_{L,y}-T_{R,y})$.
+**The exponential.** $\exp(\theta A_{ty})e_t=\cos\theta\,e_t-\sin\theta\,\vec e_y$, with $\vec e_x$ and $\vec e_z$ fixed. **The star gives $\star A_{ty}=-A_{xz}$**, the minus being the orientation of the complementary pair $(x,z)$ against the order of the quartet, and the same minus appears in the recombination $A_{xz}=+(T_{L,y}-T_{R,y})$.
 
 **The boson.** $\bar X_{g}$, charge $-\tfrac23$, $B-L=-\tfrac43$, triplet $\bar{\mathbf3}$ in the green line. Mass $0$ above $M_{\mathrm{VR}}$, and the same bracket structure: $[A_{ty},iS_{ty}]=2i(E_{tt}-E_{yy})=-2iM_{y}$. The three mixed planes are three copies of one computation, and the sign differences between them are the $\epsilon$ of the pair resolution, not three physics.
 
@@ -164,7 +164,7 @@ $$
 
 **The entries.** Two cells, both $+i$, on the green leptoquark plane. Norm $2$, spectrum $0,0,\pm i$, unitary exponential and not orthogonal.
 
-**The exponential.** $\exp(\theta\, iS_{ty})e_t=\cos\theta\,e_t+i\sin\theta\,e_y$, the same form as the red plane with $y$ in place of $x$.
+**The exponential.** $\exp(\theta\, iS_{ty})e_t=\cos\theta\,e_t+i\sin\theta\,\vec e_y$, the same form as the red plane with $y$ in place of $x$.
 
 **The boson.** $X_{g}$, charge $+\tfrac23$, the particle of the green plane, mass $0$ above $M_{\mathrm{VR}}$. All six mixed planes are degenerate with the other nine directions and with each other, and the reason is the same one: above $M_{\mathrm{VR}}$ there is one mass, zero, so no spatial line can split anything. Below $M_{\mathrm{VR}}$ the six share one value because $D$ is a multiple of the identity on the spatial triple, and that is the breaking article's sentence.
 
@@ -178,7 +178,7 @@ $$
 
 **The entries.** Two cells, $+1$ at $(t,z)$ and $-1$ at $(z,t)$. Real antisymmetric, norm $2$, spectrum $0,0,\pm i$.
 
-**The exponential.** $\exp(\theta A_{tz})e_t=\cos\theta\,e_t-\sin\theta\,e_z$, with $e_x$ and $e_y$ fixed. **The star gives $\star A_{tz}=+A_{xy}$**, so the self-dual completion of this plane is the half $-2T_{L,z}$.
+**The exponential.** $\exp(\theta A_{tz})e_t=\cos\theta\,e_t-\sin\theta\,\vec e_z$, with $\vec e_x$ and $\vec e_y$ fixed. **The star gives $\star A_{tz}=+A_{xy}$**, so the self-dual completion of this plane is the half $-2T_{L,z}$.
 
 **The boson.** $\bar X_{b}$, charge $-\tfrac23$, triplet $\bar{\mathbf3}$ in the blue line, mass $0$ above $M_{\mathrm{VR}}$. **The bracket is $[A_{tz},iS_{tz}]=2i(E_{tt}-E_{zz})=-2iM_{z}$**, the third of the three ways a leptoquark plane closes on a frame direction.
 
@@ -192,7 +192,7 @@ $$
 
 **The entries.** Two cells, both $+i$, on the blue leptoquark plane. **Norm $2$, spectrum $0,0,\pm i$.**
 
-**The exponential.** $\exp(\theta\, iS_{tz})e_t=\cos\theta\,e_t+i\sin\theta\,e_z$, complex and not orthogonal.
+**The exponential.** $\exp(\theta\, iS_{tz})e_t=\cos\theta\,e_t+i\sin\theta\,\vec e_z$, complex and not orthogonal.
 
 **The boson.** $X_{b}$, charge $+\tfrac23$, the particle of the blue plane, mass $0$ above $M_{\mathrm{VR}}$. With it the mixed band is complete: six arrays, six cells, one mass — zero — three spatial lines, and the six charges sum to zero. Below $M_{\mathrm{VR}}$ these six take one common value and are the only set that does, and that is where the scale enters at which the spatial lines stop being the whole story: [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html).
 
@@ -208,9 +208,9 @@ $$
 
 **The exponential.** A rotation of the red–green plane that fixes the other two lines,
 $$
-\exp(\theta A_{xy})e_x=\cos\theta\,e_x-\sin\theta\,e_y,\qquad \exp(\theta A_{xy})e_t=e_t,\qquad \exp(\theta A_{xy})e_z=e_z .
+\exp(\theta A_{xy})\vec e_x=\cos\theta\,\vec e_x-\sin\theta\,\vec e_y,\qquad \exp(\theta A_{xy})e_t=e_t,\qquad \exp(\theta A_{xy})\vec e_z=\vec e_z .
 $$
-At $\theta=0.4$ the image of $e_x$ is $(0,\,0.9211,\,-0.3894,\,0)$. The array is a rotation of the quartet that leaves the lepton line alone, which is the geometric content of the statement that the strong group is a stabiliser, and it is the reason [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) counts it among the three that turn space.
+At $\theta=0.4$ the image of $\vec e_x$ is $(0,\,0.9211,\,-0.3894,\,0)$. The array is a rotation of the quartet that leaves the lepton line alone, which is the geometric content of the statement that the strong group is a stabiliser, and it is the reason [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) counts it among the three that turn space.
 
 The name, and the mass. $g_{1}$ is a cell of the red–green plane, and above $M_{\mathrm{VR}}$ it is a direction and not a particle: no $\mathrm{SU}(3)$ is local there, so *gluon* is a name held on deposit for the phase below. Its mass is zero at every step of the chain, exactly, because $D$ is a multiple of the identity on the three spatial lines: the plane's two eigenvalues of $D$ are equal, the difference is zero, and the mass form above vanishes. The same computation in the array language is one line, $[A_{xy},D]=0$.
 
@@ -226,7 +226,7 @@ $$
 
 **The entries.** The same two cells, both $+i$, and nothing else. Imaginary symmetric, anti-Hermitian, trace zero, norm $2$, spectrum $0,0,\pm i$ — the spectrum of its real partner, entry for entry.
 
-**The exponential.** $\exp(\theta\, iS_{xy})e_x=\cos\theta\,e_x+i\sin\theta\,e_y$, giving $(0,\,0.9211,\,0.3894i,\,0)$ at $\theta=0.4$, with $e_t$ and $e_z$ fixed. **Unitary and not orthogonal**: the image of a real unit vector has an imaginary part, so this exponential does not act on the real quartet.
+**The exponential.** $\exp(\theta\, iS_{xy})\vec e_x=\cos\theta\,\vec e_x+i\sin\theta\,\vec e_y$, giving $(0,\,0.9211,\,0.3894i,\,0)$ at $\theta=0.4$, with $e_t$ and $\vec e_z$ fixed. **Unitary and not orthogonal**: the image of a real unit vector has an imaginary part, so this exponential does not act on the real quartet.
 
 **The mass.** $g_{2}$ is the second cell of the red–green plane, and its mass is zero for the same reason as $g_{1}$'s, $[iS_{xy},D]=0$. The pair $\{g_{1},g_{2}\}$ is one complex strong field, because the two arrays are conjugates under transpose-and-$i$: a spatial plane contributes one real strong field and not two independent phases, and that is why the octet is real.
 
@@ -240,7 +240,7 @@ $$
 
 **The entries.** $+1$ at $(x,z)$ and $-1$ at $(z,x)$, and nothing on the other cells. Real antisymmetric, trace zero, norm $2$, spectrum $0,0,\pm i$.
 
-**The exponential.** $\exp(\theta A_{xz})e_x=\cos\theta\,e_x-\sin\theta\,e_z$, fixing $e_t$ and $e_y$; at $\theta=0.4$ the image of $e_x$ is $(0,\,0.9211,\,0,\,-0.3894)$.
+**The exponential.** $\exp(\theta A_{xz})\vec e_x=\cos\theta\,\vec e_x-\sin\theta\,\vec e_z$, fixing $e_t$ and $\vec e_y$; at $\theta=0.4$ the image of $\vec e_x$ is $(0,\,0.9211,\,0,\,-0.3894)$.
 
 **The mass.** $g_{4}$, the real cell of the red–blue plane, massless by the same equality of diagonal entries. Its bracket with its own imaginary partner is the one that ties the spatial block to its Cartan, $[A_{xz},iS_{xz}]=2i(E_{xx}-E_{zz})=2i(M_{x}-M_{z})$, and it is the middle of the spatial block's three brackets.
 
@@ -256,7 +256,7 @@ $$
 
 **The entries.** Both cells $+i$. Anti-Hermitian, trace zero, norm $2$, spectrum $0,0,\pm i$.
 
-**The exponential.** $\exp(\theta\, iS_{xz})e_x=\cos\theta\,e_x+i\sin\theta\,e_z$, complex and not orthogonal, as in the red–green plane.
+**The exponential.** $\exp(\theta\, iS_{xz})\vec e_x=\cos\theta\,\vec e_x+i\sin\theta\,\vec e_z$, complex and not orthogonal, as in the red–green plane.
 
 **The mass.** $g_{5}$, the second cell of the red–blue plane, massless. A reader who expects eight rotation angles in a octet finds three rotations, three complex rotations and two diagonal phases instead: three real planes, three imaginary planes and two strong phases, and only the first three are rotations of the quartet.
 
@@ -270,7 +270,7 @@ $$
 
 **The entries.** $+1$ at $(y,z)$ and $-1$ at $(z,y)$. Real antisymmetric, trace zero, norm $2$, spectrum $0,0,\pm i$.
 
-**The exponential.** $\exp(\theta A_{yz})e_y=\cos\theta\,e_y-\sin\theta\,e_z$, fixing $e_t$ and $e_x$; at $\theta=0.4$ the image of $e_y$ is $(0,\,0,\,0.9211,\,-0.3894)$.
+**The exponential.** $\exp(\theta A_{yz})\vec e_y=\cos\theta\,\vec e_y-\sin\theta\,\vec e_z$, fixing $e_t$ and $\vec e_x$; at $\theta=0.4$ the image of $\vec e_y$ is $(0,\,0,\,0.9211,\,-0.3894)$.
 
 **The mass.** $g_{6}$, the real cell of the green–blue plane, massless. **The bracket is $[A_{yz},iS_{yz}]=2i(E_{yy}-E_{zz})=2i(M_{y}-M_{z})$**, the third of the three, and the three together are the whole diagonal content of the spatial block.
 
@@ -286,7 +286,7 @@ $$
 
 **The entries.** Both cells $+i$. Anti-Hermitian, trace zero, norm $2$, spectrum $0,0,\pm i$.
 
-**The exponential.** $\exp(\theta\, iS_{yz})e_y=\cos\theta\,e_y+i\sin\theta\,e_z$, complex and not orthogonal.
+**The exponential.** $\exp(\theta\, iS_{yz})\vec e_y=\cos\theta\,\vec e_y+i\sin\theta\,\vec e_z$, complex and not orthogonal.
 
 **The mass.** $g_{7}$, the second cell of the green–blue plane, massless. The six off-diagonal arrays $g_{1},g_{2},g_{4},g_{5},g_{6},g_{7}$ plus the two diagonal directions of the spatial block are the eight: the grid's $3\times3$ block has nine cells, the trace is removed, and eight derived directions remain. Below $M_{\mathrm{VR}}$ those eight are the connections of an unbroken $\mathrm{SU}(3)$ and the word for them is gluon; above it the eight is a set of directions and no group is local.
 
@@ -357,7 +357,7 @@ Nineteen recomputations, at $\operatorname{tr}$ in the fundamental, the quartet 
 | the frame phase, red | $\exp(0.4\,iM_{x})$ | $e^{-0.4i}$, $e^{0.4i}$, $1$, $1$ |
 | the frame phase, green | $\exp(0.4\,iM_{y})$ | $e^{-0.4i}$, $1$, $e^{0.4i}$, $1$ |
 | the frame phase, blue | $\exp(0.4\,iM_{z})$ | $e^{-0.4i}$, $1$, $1$, $e^{0.4i}$ |
-| the group rotation | $\exp(0.4A_{xy})e_x$ | $(0,0.9211,-0.3894,0)$ |
+| the group rotation | $\exp(0.4A_{xy})\vec e_x$ | $(0,0.9211,-0.3894,0)$ |
 | the star on the real planes | $\star A_{tx}$, $\star A_{ty}$, $\star A_{tz}$ | $+A_{yz}$, $-A_{xz}$, $+A_{xy}$ |
 | the plane bracket | $[A_{jk},iS_{jk}]$ against $2i(E_{jj}-E_{kk})$ | $6/6$ exact |
 | the leptoquark bracket in the frame | $[A_{tj},iS_{tj}]$ against $-2iM_{j}$ | $3/3$ exact |

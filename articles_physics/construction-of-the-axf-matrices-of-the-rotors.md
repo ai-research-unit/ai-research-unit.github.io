@@ -21,7 +21,7 @@ $$
 \bigl(A_{tx},A_{ty},A_{tz},A_{xy},A_{xz},A_{yz},\ iS_{tx},iS_{ty},iS_{tz},iS_{xy},iS_{xz},iS_{yz},\ iD,d_{2},d_{3},\ T_{L,x},T_{L,y},T_{L,z},T_{R,x},T_{R,y},T_{R,z}\bigr),
 $$
 
-in the basis $(e_{t},e_{x},e_{y},e_{z})$, with $A_{jk}=E_{jk}-E_{kj}$ the real plane, $iS_{jk}=i(E_{jk}+E_{kj})$ the imaginary plane, $D=\operatorname{diag}(-3,1,1,1)$, $d_{2}=i\operatorname{diag}(0,1,-1,0)$, $d_{3}=i\operatorname{diag}(0,0,1,-1)$, and
+in the basis $(e_{t},\vec e_{x},\vec e_{y},\vec e_{z})$, with $A_{jk}=E_{jk}-E_{kj}$ the real plane, $iS_{jk}=i(E_{jk}+E_{kj})$ the imaginary plane, $D=\operatorname{diag}(-3,1,1,1)$, $d_{2}=i\operatorname{diag}(0,1,-1,0)$, $d_{3}=i\operatorname{diag}(0,0,1,-1)$, and
 
 $$
 T_{L,a}=\tfrac12 L_{\vec e_{a}},\qquad T_{R,a}=\tfrac12 R_{\vec e_{a}} ,
@@ -89,7 +89,7 @@ $$
 \end{pmatrix}.
 $$
 
-The action on a basis vector is read off one column, $e_{t}\mapsto\cos\theta\,e_{t}-\sin\theta\,e_{x}$ and $e_{x}\mapsto\cos\theta\,e_{x}-\sin\theta\,e_{y}$, which are the two images the rotors article quotes. The plane is turned by $\theta$ and the two complementary lines are fixed, so the rotor is a rotation in a two-plane and the identity elsewhere.
+The action on a basis vector is read off one column, $e_{t}\mapsto\cos\theta\,e_{t}-\sin\theta\,\vec e_{x}$ and $\vec e_{x}\mapsto\cos\theta\,\vec e_{x}-\sin\theta\,\vec e_{y}$, which are the two images the rotors article quotes. The plane is turned by $\theta$ and the two complementary lines are fixed, so the rotor is a rotation in a two-plane and the identity elsewhere.
 
 The period is $2\pi$ and the half period is worth naming once.
 
@@ -118,7 +118,7 @@ $$
 The matrix is symmetric where the real plane's is antisymmetric, and it is not real. So $R_{iS}(\theta)$ does not preserve the real quartet for general $\theta$; it preserves the complexified carrier, and on that carrier it is a rotation in the same plane. The clean way to say it is with the circular combinations,
 
 $$
-\bigl(e_{t}\pm i e_{x}\bigr)\ \longmapsto\ e^{\mp i\theta}\bigl(e_{t}\pm i e_{x}\bigr),
+\bigl(e_{t}\pm i \vec e_{x}\bigr)\ \longmapsto\ e^{\mp i\theta}\bigl(e_{t}\pm i \vec e_{x}\bigr),
 $$
 
 two eigenvectors with opposite phases and unit modulus. That is why the corpus calls these arrays "the two phases" and not "the two rotations": on the real lines the rotor mixes with a weight $i\sin\theta$, and on the circular lines it is purely a phase.

@@ -150,11 +150,11 @@ then left multiplication by $\vec\Pi_{\mathrm{nil},-}$ is the inverse of left mu
 **A nilpotent splits into one element of each half.**
 
 $$
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}\bigr)=\tfrac12\,i\vec u_3\qquad(\text{Hermitian}),\qquad
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}\bigr)=\tfrac12\,\vec u_2\qquad(\text{anti-Hermitian}).
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}\bigr)=\tfrac12\,i\vec u_{\mathrm r3}\qquad(\text{Hermitian}),\qquad
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}\bigr)=\tfrac12\,\vec u_{\mathrm r2}\qquad(\text{anti-Hermitian}).
 $$
 
-The first is Hermitian because $i\vec u_3$ is a real axis dressed by the central $i$; the second is anti-Hermitian because a real pure element is. This is the mirror relation $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$ inside a single corner: one corner element, two halves, one in each sector. The map is invertible,
+The first is Hermitian because $i\vec u_{\mathrm r3}$ is a real axis dressed by the central $i$; the second is anti-Hermitian because a real pure element is. This is the mirror relation $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$ inside a single corner: one corner element, two halves, one in each sector. The map is invertible,
 
 $$
 \vec\Pi_{\mathrm{nil},+}=\Phi_3+\Phi_2,\qquad \vec\Pi_{\mathrm{nil},-}=\Phi_3-\Phi_2,
@@ -173,7 +173,7 @@ $$
 
 So the operation that carries one value of an element into the other is the anti-Hermitian half of a nilpotent, and its direction is a real transverse axis: the generator is transverse, the transverse plane is two-dimensional, and every direction in it is an equally good generator. Which one is used is a choice of frame and not a property of the algebra.
 
-**Both halves are transverse.** Neither $\vec u_2$ nor $\vec u_3$ has a component along $\vec u_{\mathrm r}$; both lie in $\vec u_{\mathrm r}^{\perp}$. The nilpotents carry nothing about the axis itself, only about the plane perpendicular to it. The whole of the axis is in the idempotents, which is also why
+**Both halves are transverse.** Neither $\vec u_{\mathrm r2}$ nor $\vec u_{\mathrm r3}$ has a component along $\vec u_{\mathrm r}$; both lie in $\vec u_{\mathrm r}^{\perp}$. The nilpotents carry nothing about the axis itself, only about the plane perpendicular to it. The whole of the axis is in the idempotents, which is also why
 
 $$
 \vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},\pm}=\tilde\Pi_{\mathrm{id},\pm}\vec u_{\mathrm r}=\mp i\tilde\Pi_{\mathrm{id},\pm},
@@ -181,25 +181,25 @@ $$
 
 so that the idempotents are the eigenlines of the axis.
 
-**Under a rotation of the transverse frame the halves rotate with it.** With $\vec u_2'=\cos\varphi\,\vec u_2+\sin\varphi\,\vec u_3$ and $\vec u_3'=-\sin\varphi\,\vec u_2+\cos\varphi\,\vec u_3$,
+**Under a rotation of the transverse frame the halves rotate with it.** With $\vec u_{\mathrm r2}'=\cos\varphi\,\vec u_{\mathrm r2}+\sin\varphi\,\vec u_{\mathrm r3}$ and $\vec u_{\mathrm r3}'=-\sin\varphi\,\vec u_{\mathrm r2}+\cos\varphi\,\vec u_{\mathrm r3}$,
 
 $$
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}'+\vec\Pi_{\mathrm{nil},-}'\bigr)=\tfrac12\,i\vec u_3',
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}'+\vec\Pi_{\mathrm{nil},-}'\bigr)=\tfrac12\,i\vec u_{\mathrm r3}',
 \qquad
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}'-\vec\Pi_{\mathrm{nil},-}'\bigr)=\tfrac12\,\vec u_2',
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}'-\vec\Pi_{\mathrm{nil},-}'\bigr)=\tfrac12\,\vec u_{\mathrm r2}',
 $$
 
 *Proof.* The primed nilpotents are $e^{\mp i\varphi}\vec\Pi_{\mathrm{nil},\pm}$, so
 
 $$
 \tfrac12\bigl(e^{-i\varphi}\vec\Pi_{+-}+e^{i\varphi}\vec\Pi_{-+}\bigr)
-=\tfrac14\Bigl[\vec u_2\bigl(e^{-i\varphi}-e^{i\varphi}\bigr)+i\vec u_3\bigl(e^{-i\varphi}+e^{i\varphi}\bigr)\Bigr]
-=\tfrac12\bigl(-i\sin\varphi\,\vec u_2+i\cos\varphi\,\vec u_3\bigr)=\tfrac12\,i\vec u_3',
+=\tfrac14\Bigl[\vec u_{\mathrm r2}\bigl(e^{-i\varphi}-e^{i\varphi}\bigr)+i\vec u_{\mathrm r3}\bigl(e^{-i\varphi}+e^{i\varphi}\bigr)\Bigr]
+=\tfrac12\bigl(-i\sin\varphi\,\vec u_{\mathrm r2}+i\cos\varphi\,\vec u_{\mathrm r3}\bigr)=\tfrac12\,i\vec u_{\mathrm r3}',
 $$
 
-and the difference gives $\tfrac14\bigl[2\cos\varphi\,\vec u_2+2\sin\varphi\,\vec u_3\bigr]=\tfrac12\vec u_2'$ in the same way. $\square$
+and the difference gives $\tfrac14\bigl[2\cos\varphi\,\vec u_{\mathrm r2}+2\sin\varphi\,\vec u_{\mathrm r3}\bigr]=\tfrac12\vec u_{\mathrm r2}'$ in the same way. $\square$
 
-So the Hermitian half of the corner is canonical up to a sign of the axis $\vec u_3$, and its direction is a point of the frame circle of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Indefinite Form*: what the frame adds to the axis is exactly the phase that rotates the two halves in the transverse plane.
+So the Hermitian half of the corner is canonical up to a sign of the axis $\vec u_{\mathrm r3}$, and its direction is a point of the frame circle of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Indefinite Form*: what the frame adds to the axis is exactly the phase that rotates the two halves in the transverse plane.
 
 ## The Decomposition as a Grading
 
@@ -220,6 +220,14 @@ A_{1}A_{1}\subseteq A_{0}.
 $$
 
 Here $A_{0}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$ is the commutative algebra $\mathbb{C}\times\mathbb{C}$ with unit $e_{t}$, and $A_{1}$ is the sum of the two mixed lines. The parity of a corner $\mathbb{B}_{st}$ is the product $st$, which is $+1$ on the diagonal and $-1$ on the mixed lines. The parity is a consequence of the two-term family; it is not an extra input.
+
+**The corners are eigenspaces, and the index is a weight.** The corners are not only the blocks of the product rule. Each is the joint eigenspace of the two multipliers by the imaginary axis,
+
+$$
+L_{i\vec u_{\mathrm r}}X=\varsigma X,\qquad R_{i\vec u_{\mathrm r}}X=\varsigma' X\qquad \bigl(X\in\mathbb{B}_{\varsigma\varsigma'}\bigr),
+$$
+
+because $i\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},\varsigma}=\varsigma\tilde\Pi_{\mathrm{id},\varsigma}$ on the left and $\tilde\Pi_{\mathrm{id},\varsigma'}i\vec u_{\mathrm r}=\varsigma'\tilde\Pi_{\mathrm{id},\varsigma'}$ on the right. So the index pair is exactly the pair of eigenvalues of the two multipliers, and in the weights of the rotor group the corner carries $\lambda_L=\tfrac{\varsigma}{2}$ and $\lambda_R=\tfrac{\varsigma'}{2}$, with the conjugation reading their difference $\tfrac{\varsigma-\varsigma'}{2}$. **The parity $st$ is the sign of that difference:** the diagonal corners carry the weight $0$ and the mixed ones $\pm1$. This is the reason the decomposition is a spectral decomposition of the algebra and not only a block decomposition, and it is worked out unit by unit, with the two one-sided readings, in [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html).
 
 ## What the Decomposition Does Not Give
 

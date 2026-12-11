@@ -60,7 +60,7 @@ $$
 D=\operatorname{diag}(\ell,q,q,q)
 $$
 
-in the basis $(e_t,e_x,e_y,e_z)$. The algebra is $\mathfrak{su}(4)$, so the trace vanishes:
+in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$. The algebra is $\mathfrak{su}(4)$, so the trace vanishes:
 
 $$
 \ell+3q=0 .
@@ -76,7 +76,7 @@ $$
 The direction is the lepton line, and it is not free once the split is declared. The model's one load-bearing declaration is the split
 
 $$
-\mathbf4=\mathbf1\oplus\mathbf3=\mathbb C e_t\oplus\operatorname{span}\{e_x,e_y,e_z\},
+\mathbf4=\mathbf1\oplus\mathbf3=\mathbb C e_t\oplus\operatorname{span}\{\vec e_x,\vec e_y,\vec e_z\},
 $$
 
 with $e_t$ the lepton and the other three the spatial lines. The scalar carries one $\mathrm{SU}(4)$ index, so its value is a vector in the carrier; the declaration says which of the four directions is available: the one that is not a spatial line. With $q$ fixed the corner is forced. The mass that follows is $32v^{2}=2\cdot4^{2}v^{2}$, and the $4$ is the gap $q-\ell=1-(-3)$ between the three equal entries and the corner — the single departure from a multiple of the identity that a traceless diagonal direction can have, and the reason the six leptoquarks are heavy while the nine are not.

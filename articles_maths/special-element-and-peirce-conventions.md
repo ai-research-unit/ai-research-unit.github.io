@@ -280,6 +280,8 @@ No generic $E$ is written outside the matrix model, and no tilde on a pure eleme
 
 **The summary sentence.** The family gives the four components, the decomposition is canonical, the two mixed units are chosen, the frame group is their freedom, and the spinor is a pair of coordinates in one row.
 
+**The index pair is also a pair of weights.** The Peirce index is a position and a spectrum at once: on $\mathbb{B}_{\varsigma\varsigma'}$ the left multiplier by the imaginary axis has eigenvalue $\varsigma$ and the right one $\varsigma'$, so the index pair is the pair of one-sided weights $\lambda_L=\tfrac{\varsigma}{2}$, $\lambda_R=\tfrac{\varsigma'}{2}$, and the difference $\tfrac{\varsigma-\varsigma'}{2}$ is the weight of the conjugation. No second notation is introduced: **the index is the weight**, read on the corner. Consequently the symbol $Q_{\varsigma\varsigma'}$ of the table above is a coordinate and $\varsigma,\varsigma'$ are eigenvalues, and the two uses of the same two signs must be told apart by the context — a coordinate is a complex number attached to an element, an index is a sign attached to a corner. The per-unit table and the two readings are [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html).
+
 ## The Spin and Spinor Convention
 
 **Three words.** A **spin** is a scalar label of a carrier; an **elementary spinor** is an element of a carrier; a **Dirac spinor** is an element of $\mathbb{B}$ read as a pair of elementary spinors. The three words are fixed here, as names with their glyphs. The theorems that produce the carriers, that fix the weights and the dimension, and that separate the two parts are *From the Spin to the Carriers and the Closures* and *The Three Levels of the Spin-Half Carrier*.

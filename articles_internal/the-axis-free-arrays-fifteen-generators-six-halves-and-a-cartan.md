@@ -33,7 +33,7 @@ the $\jmath$-th column being the image of the $\jmath$-th unit. For an element t
 
 **What the entries are.** The sixteen words of $L_{\mathrm{axf}}$ and $R_{\mathrm{axf}}$ have entries in $\{0,+1,-1\}$, because the basis is multiplicative and each column of each array is a signed basis vector. The generators are not elements of $\mathbb B$, and their arrays carry imaginary integers in addition. Every entry of every array below is an integer or $i$ times an integer.
 
-**The words, and the shorthand.** The sixteen words are $e_{\imath}[\,]e_{\jmath}$, that is left multiplication by $e_{\imath}$ followed by right multiplication by $e_{\jmath}$. Below they are written $x[\,]t$ for $e_x[\,]e_t$, and the same for the other pairs. The sixteen are independent: the rank of the sixteen arrays is $16$.
+**The words, and the shorthand.** The sixteen words are $e_{\imath}[\,]e_{\jmath}$, that is left multiplication by $e_{\imath}$ followed by right multiplication by $e_{\jmath}$. Below they are written $x[\,]t$ for $\vec e_x[\,]e_t$, and the same for the other pairs. The sixteen are independent: the rank of the sixteen arrays is $16$.
 
 ## The Sixteen Words
 

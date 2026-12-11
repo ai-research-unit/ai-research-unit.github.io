@@ -27,7 +27,7 @@ Subspace*.
 Nothing below is a statement of physics. The elements are written $X,Y$. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the
 basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the identity, $\vec e_k^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, with complex coefficients. The
 element $i$ commutes with the units and satisfies $i^{2}=-e_t$. A general element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex and
-$\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. A unit real axis is $\vec u_{\mathrm r}$, with $\vec u_2,\vec u_3$ an oriented orthonormal pair
+$\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. A unit real axis is $\vec u_{\mathrm r}$, with $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented orthonormal pair
 completing it. The star is the Hermitian conjugation, $u$ is a unitary element, one with $uu^{*}=e_t$, and $\operatorname{Ad}_u$ is the inner automorphism
 $X\mapsto uXu^{-1}$, which on $G$ reads $X\mapsto uXu^{*}$.
 
@@ -99,7 +99,7 @@ summands of the direct sum. The dimensions are computed in the table below.
 | level | space | $\dim_{\mathbb{R}}$ | $\dim_{\mathbb{C}}$ | generator |
 |---|---|---|---|---|
 | plane element | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | $2$ | $1$ | the idempotent $\tilde\Pi_{\mathrm{id},+}$ |
-| minimal left ideal | $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $4$ | $2$ | $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2\tilde\Pi_{\mathrm{id},+}$ |
+| minimal left ideal | $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $4$ | $2$ | $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$ |
 | algebra element | $\mathbb{B}=S_+\oplus S_-$ | $8$ | $4$ | both ideals together |
 
 **Remark (why the plane is the carrier and the ideal is its closure).** The plane is invariant under the rotations about its own axis only, and the
@@ -126,7 +126,7 @@ On the ideal the generator has the two eigenvalues $+\tfrac12$ and $-\tfrac12$, 
 companion nilpotent
 
 $$
-\nu(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})\,\vec u_2\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
+\nu(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})\,\vec u_{\mathrm r2}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
 $$
 
 which is square-zero. At $\vec u_{\mathrm r}=\vec e_z$ it is $\nu=\tfrac12(i\vec e_x+\vec e_y)$.
@@ -134,7 +134,7 @@ which is square-zero. At $\vec u_{\mathrm r}=\vec e_z$ it is $\nu=\tfrac12(i\vec
 *Proof.* The first display follows from the axis identity, which gives $\tfrac12 i\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=\tfrac12\tilde\Pi_{\mathrm{id},+}$, and the second
 sign from the same identity at $\tilde\Pi_{\mathrm{id},-}$. For $\nu$: it is one-dimensional because it lies in the corner $\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, and
 every element of that corner satisfies $\nu=\tilde\Pi_{\mathrm{id},-}\nu$, whence $\tfrac12 i\vec u_{\mathrm r}\nu=-\tfrac12\nu$; and
-$\nu^{2}=\tilde\Pi_{\mathrm{id},-}\vec u_2\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\vec u_2\tilde\Pi_{\mathrm{id},+}=0$ because $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$.
+$\nu^{2}=\tilde\Pi_{\mathrm{id},-}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}=0$ because $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$.
 
 **Corollary (the weight string and the dimension).** The string of the ideal is $(+\tfrac12,-\tfrac12)$, of length $2$, and
 
@@ -206,10 +206,10 @@ the vanishing is the geometry of the axis and not a coincidence of a frame.
 
 ## The Ideal and Its Two Planes
 
-**The coordinates.** In the basis $(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}))$ an element of the ideal is
+**The coordinates.** In the basis $(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}))$ an element of the ideal is
 
 $$
-Y=\alpha\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})+\beta\,\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
+Y=\alpha\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})+\beta\,\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
 $$
 
 with $\alpha,\beta$ complex, and its scalar coordinate is $Q_t(Y)=\alpha/2$.
@@ -240,12 +240,12 @@ $$
 **Theorem (the doubly degenerate part of the ideal is a real plane).**
 
 $$
-S_+(\vec u_{\mathrm r})\cap\Sigma_{00}=\mathbb{C}\bigl(\vec u_2-i\vec u_3\bigr)=\mathbb{C}\,\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
+S_+(\vec u_{\mathrm r})\cap\Sigma_{00}=\mathbb{C}\bigl(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\bigr)=\mathbb{C}\,\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
 $$
 
 of real dimension $2$.
 
-*Proof.* The condition is $\alpha=0$, that is $Q_t=0$. And $\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12(\vec u_2-i\vec u_3)$, whose scalar
+*Proof.* The condition is $\alpha=0$, that is $Q_t=0$. And $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, whose scalar
 coordinate vanishes.
 
 **Theorem (the doubly degenerate part is the square-zero part).** For an element $Y$ of the ideal,
@@ -350,7 +350,7 @@ of real dimension $4$.
 
 *Proof.* The two predicates fail exactly when $Q_t=0$ and $\vec Q^{2}=0$, and these two conditions are $X^{2}=0$.
 
-**Witness.** $X=\vec u_2-i\vec u_3$ has a vanishing square, and it generates the degenerate plane of the ideal.
+**Witness.** $X=\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ has a vanishing square, and it generates the degenerate plane of the ideal.
 
 **The Four Intersections in One Table.**
 
@@ -359,7 +359,7 @@ of real dimension $4$.
 | $\Sigma_{11}$ | $\neq0$ | $\neq0$ | $e_t+2\vec e_x$ | $8$ |
 | $\Sigma_{10}$ | $\neq0$ | $=0$ | $e_t$ | $6$ |
 | $\Sigma_{01}$ | $=0$ | $\neq0$ | $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | $6$ |
-| $\Sigma_{00}$ | $=0$ | $=0$ | $\vec u_2-i\vec u_3$ | $4$ |
+| $\Sigma_{00}$ | $=0$ | $=0$ | $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | $4$ |
 
 **Corollary (an algebra element is invertible exactly when its parts pair).** By $N(X)=2B(X_+,X_-)$, the element $X$ is invertible if and only if
 $B(X_+,X_-)\neq0$, and in that case both parts are nonzero.
@@ -403,7 +403,7 @@ a single element $E$ of the corner $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi
 
 **Corollary (the multiplier is one corner element, and the perpendicular axes differ by a phase).** The maps are exactly the maps $X\mapsto XE$ with
 $E$ in the corner $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\mathbb{B}\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})$, a complex line, and the correspondence is bijective. A
-perpendicular real unit vector gives $E=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\vec v$, and for $\vec v=\cos\digamma_{\mathrm{map}}\,\vec u_2+\sin\digamma_{\mathrm{map}}\,\vec u_3$
+perpendicular real unit vector gives $E=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\vec v$, and for $\vec v=\cos\digamma_{\mathrm{map}}\,\vec u_{\mathrm r2}+\sin\digamma_{\mathrm{map}}\,\vec u_{\mathrm r3}$
 that corner element runs once round the circle of elements of modulus one. So the perpendicular real axes carry the phase of the exchange, and not a
 direction of it.
 
@@ -462,9 +462,9 @@ $\cos\tfrac{\theta}{2}e_t+\sin\tfrac{\theta}{2}\vec u_{\mathrm r}$, which return
 
 The sector question has one answer on the plane and on the ideal and another on the pair. The plane and the ideal are null, so an element of the plane lies in
 $\Sigma_{01}$ away from the origin and in $\Sigma_{00}$ at it, and the doubly degenerate part of the ideal is the real plane
-$\mathbb{C}(\vec u_2-i\vec u_3)$ of square-zero elements. An algebra element lies in any of the four sectors, because its norm is the pairing of its two
+$\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$ of square-zero elements. An algebra element lies in any of the four sectors, because its norm is the pairing of its two
 parts, $N(X)=2B(X_+,X_-)$, so the first index asks whether the parts pair and the second whether $B^{2}$ survives; the witnesses are
-$e_t+2\vec e_x$, $e_t$, $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2-i\vec u_3$.
+$e_t+2\vec e_x$, $e_t$, $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$.
 
 The two parts are exchanged on the right, by a real unit vector perpendicular to the axis, which is left-linear and squares to $-1$; no left
 multiplication crosses. The pair is therefore one ideal taken twice, the exchanges form a complex line spanned by the corner element of the
@@ -483,14 +483,14 @@ the norm and not $B^{2}$, so it moves elements between sectors.
 | $B(X,Y)$ | the polar form of the norm, $\tfrac12\bigl(N(X+Y)-N(X)-N(Y)\bigr)$ |
 | $N-B^{2}=Q_t^{2}$ | the difference of the two conditions |
 | $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
-| $\vec u_{\mathrm r}$, $\vec u_2,\vec u_3$ | a unit real axis and an oriented orthonormal pair completing it |
+| $\vec u_{\mathrm r}$, $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a unit real axis and an oriented orthonormal pair completing it |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the idempotents of the axis |
 | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, real dimension $2$; the letter takes the axis as argument, while a sector $\Sigma_{ij}$ takes subscripts |
 | $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the minimal left ideals, real dimension $4$ |
 | $\mathbb{B}=S_+\oplus S_-$ | the algebra with its splitting, real dimension $8$ |
 | $\tilde S_k=\tfrac12 i\vec e_k$ | the spin generators, $\vec u_{\mathrm r}\cdot\vec S=\tfrac12 i\vec u_{\mathrm r}$ |
-| $\nu(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},-}\vec u_2\tilde\Pi_{\mathrm{id},+}$ | the companion nilpotent, the $-\tfrac12$ vector of the ideal |
-| $\vec u_2-i\vec u_3$ | the square-zero element spanning the doubly degenerate plane of the ideal |
+| $\nu(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},-}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$ | the companion nilpotent, the $-\tfrac12$ vector of the ideal |
+| $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | the square-zero element spanning the doubly degenerate plane of the ideal |
 | $X=X_++X_-$ | an algebra element and its two parts |
 | $Q_t=\tfrac12\lambda$ | the scalar coordinate of a plane element |
 

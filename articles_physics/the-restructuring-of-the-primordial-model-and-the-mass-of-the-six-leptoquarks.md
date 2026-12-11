@@ -55,12 +55,12 @@ And the mass they acquire is the mass they did not have, stated as plainly as th
 The direction is the lepton line, and it is not a free choice. The model's one load-bearing declaration is the canonical split
 
 $$
-\mathbf 4=\mathbf 1\oplus\mathbf 3=\mathbb C e_t\oplus\operatorname{span}\{e_x,e_y,e_z\},
+\mathbf 4=\mathbf 1\oplus\mathbf 3=\mathbb C e_t\oplus\operatorname{span}\{\vec e_x,\vec e_y,\vec e_z\},
 $$
 
 with $e_t$ the lepton and the other three the spatial lines. The scalar carries one $\mathrm{SU}(4)$ index, so its value is a vector in the carrier, and the declaration says which of the four directions is available: the one that is not a spatial line.
 
-**In components.** Write the vacuum as $D=\operatorname{diag}(\ell,q,q,q)$ in the basis $(e_t,e_x,e_y,e_z)$. The algebra is $\mathfrak{su}(4)$, so the trace vanishes:
+**In components.** Write the vacuum as $D=\operatorname{diag}(\ell,q,q,q)$ in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$. The algebra is $\mathfrak{su}(4)$, so the trace vanishes:
 
 $$
 \ell+3q=0.

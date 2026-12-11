@@ -12,7 +12,7 @@ The case is the opposite of the spin-zero case in one respect and the opposite o
 
 **The answer in one line.** The vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$, and the anti-Hermitian space $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$.
 
-Nothing below is a statement of physics. The elements are written $X,Y$; the units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_k^{2}=-e_t$; $*$ is the Hermitian conjugation; $G=\mathrm{U}(2)$ is the group of unitary elements; and $\vec u_{\mathrm r}$ is a unit real axis, with $\vec u_2,\vec u_3$ an oriented orthonormal pair completing it.
+Nothing below is a statement of physics. The elements are written $X,Y$; the units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_k^{2}=-e_t$; $*$ is the Hermitian conjugation; $G=\mathrm{U}(2)$ is the group of unitary elements; and $\vec u_{\mathrm r}$ is a unit real axis, with $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented orthonormal pair completing it.
 
 ## The Subspace
 
@@ -111,23 +111,25 @@ $$
 
 The operator is the cross product with the whole axis, and the factor one half in the generator is cancelled by the factor two in the commutator. This is the whole of the computation, and it holds at every axis.
 
-**The eigenvalues.** The cross product with a unit vector annihilates the axis and turns the plane perpendicular to it by a quarter turn. With $\vec u_2,\vec u_3$ an oriented pair completing the axis, the three eigenvectors are
+**The eigenvalues.** The cross product with a unit vector annihilates the axis and turns the plane perpendicular to it by a quarter turn. With $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented pair completing the axis, the three eigenvectors are
 
 $$
 \vec u_{\mathrm r}\ \text{with eigenvalue}\ 0,
 \qquad
-\vec u_2+i\vec u_3\ \text{with eigenvalue}\ -i,
+\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}\ \text{with eigenvalue}\ -i,
 \qquad
-\vec u_2-i\vec u_3\ \text{with eigenvalue}\ +i,
+\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\ \text{with eigenvalue}\ +i,
 $$
 
-so the spectrum is
+**Eigenvalues and weights.** These are the eigenvalues of the anti-Hermitian $A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$. The corpus labels a carrier by its **weights**, the real numbers $\lambda$ with $\varrho(A)\xi=-i\lambda\xi$, so a weight is $i$ times an eigenvalue, and the weight set is
 
 $$
-\{+1,-1,0\},
+\{+1,-1,0\}.
 $$
 
-and the spin is the largest weight, $s=1$. The identity reads $2s+1=3=\dim_\mathbb{R}\mathfrak{k}$.
+Neither list is a misprint and the passage between them is a multiplication by $i$: the eigenvalues belong to the operator, the weights are the labels, and the half turn multiplies the weight $\lambda$ direction by $(-1)^{\lambda}$, which is $-1$ here and $-i$ on the plane. The per-unit table behind the two readings, and the reason one axis serves both carriers, is [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html).
+
+The spin is the largest weight, $s=1$, and the identity reads $2s+1=3=\dim_\mathbb{R}\mathfrak{k}$.
 
 **The symmetry of the spectrum.** The operator is real, so its eigenvalues come in conjugate pairs or are real; here they are $0$ and the pair $\pm i$. The spectrum is symmetric about zero, and the weight $0$ occurs once.
 
@@ -171,7 +173,7 @@ The spin-one carrier is the vector part $\mathfrak{k}$, of real dimension $3$. I
 | $\mathbb{B}_\Phi$ | the anti-Hermitian space, $\mathbb{R}(ie_t)\oplus\mathfrak{k}$, $\dim_\mathbb{R}=4$ |
 | $\mathbb{B}_\Psi$ | the Hermitian space, $\mathbb{R}e_t\oplus i\mathfrak{k}$, $\dim_\mathbb{R}=4$ |
 | $\vec u_{\mathrm r}$ | a unit real axis, the axis of the rotation |
-| $\vec u_2,\vec u_3$ | an oriented orthonormal pair completing the axis |
+| $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | an oriented orthonormal pair completing the axis |
 | $A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$ | the generator along the axis |
 | $\times$ | the cross product of $\mathfrak{k}$ |
 | $[\cdot,\cdot]$ | the commutator, the bracket of the algebra |

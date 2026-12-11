@@ -55,7 +55,7 @@ $$
 \langle e_{\imath},e_{\jmath}\rangle_\natural=\mathrm{Sc}\bigl(e_{\imath}^\natural e_{\jmath}\bigr)=\delta_{\imath\jmath},
 $$
 
-and the four units are pairwise orthogonal, since $\mathrm{Sc}(e_x^\natural e_y)=-\mathrm{Sc}(\vec e_x\vec e_y)=-\mathrm{Sc}(\vec e_z)=0$. A base of four unit vectors, mutually orthogonal, has the identity as its Gram matrix. Nothing was chosen here: the base was given, the product was given, and the matrix came out.
+and the four units are pairwise orthogonal, since $\mathrm{Sc}(\vec e_x^\natural \vec e_y)=-\mathrm{Sc}(\vec e_x\vec e_y)=-\mathrm{Sc}(\vec e_z)=0$. A base of four unit vectors, mutually orthogonal, has the identity as its Gram matrix. Nothing was chosen here: the base was given, the product was given, and the matrix came out.
 
 It has no free parameter. A symmetric $4\times4$ real matrix has ten independent entries. Here four are fixed at $+1$ by the norms of the four units, six at $0$ by their orthogonality, and every one of the ten by the multiplication. There is no sign to pick, no scale to fix and no convention to declare.
 

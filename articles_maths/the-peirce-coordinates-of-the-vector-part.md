@@ -1,0 +1,208 @@
+# __The Peirce Coordinates of the Vector Part — The One-Plus-Two Split and the Null Cone__
+
+## Introduction
+
+**The question.** A Peirce decomposition is a decomposition of the algebra into four lines. What does it say about an *element* of the spin-one carrier? The carrier is $\mathfrak{k}$, of real dimension three; the decomposition is a basis of the algebra, of complex dimension four. The element has to fall somewhere, and the question is where.
+
+**The answer.** The carrier never falls inside a single corner. It splits across the **sums** of the corners, with multiplicities one and two:
+
+$$
+\mathfrak{k}\cap\bigl(\mathbb{B}_{++}\oplus\mathbb{B}_{--}\bigr)=\mathbb{R}\,\vec u_{\mathrm r},\qquad
+\mathfrak{k}\cap\bigl(\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\bigr)=\mathbb{R}\,\vec u_{\mathrm r2}\oplus\mathbb{R}\,\vec u_{\mathrm r3},
+$$
+
+and $\mathfrak{k}\cap\mathbb{B}_{\varsigma\varsigma'}=\{0\}$ for each of the four corners separately. In coordinates, a vector $\vec v=a\vec u_{\mathrm r}+b\vec u_{\mathrm r2}+c\vec u_{\mathrm r3}$ reads
+
+$$
+\vec v=(-ia)\,\tilde\Pi_{\mathrm{id},+}+(b-ic)\,\vec\Pi_{\mathrm{nil},+}+(-b-ic)\,\vec\Pi_{\mathrm{nil},-}+(ia)\,\tilde\Pi_{\mathrm{id},-}.
+$$
+
+**Why it matters.** The formula is the dictionary between the carrier and the Peirce basis, and it makes three statements immediate that are otherwise assembled from three articles: the $1+2$ split, the reality conditions that characterise a real vector among complex elements, and the null cone as one quadratic equation in the mixed coordinate. It also shows why the spin-half carrier, which *is* a corner line, and the spin-one carrier, which meets no corner, behave differently under the same basis.
+
+**Where the weights are.** The four coefficients of a *unit* are also the weight table (*The Peirce Index as a Pair of Weights*, §*The Joint Eigenbasis*). This article treats the coefficients of an *element*; the weight statements are cited and not repeated.
+
+**Conventions.** As in *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*: at a real unit axis $\vec u_{\mathrm r}$ with an oriented orthonormal completion $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ ($\vec u_{\mathrm r2}\vec u_{\mathrm r3}=\vec u_{\mathrm r}$, $\vec u_{\mathrm r}\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$),
+
+$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r}),\qquad
+\vec\Pi_{\mathrm{nil},+}=\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}).
+$$
+
+The three frame identities, used throughout, are
+
+$$
+\vec u_{\mathrm r}=-i\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr),\qquad
+\vec u_{\mathrm r2}=\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-},\qquad
+\vec u_{\mathrm r3}=-i\bigl(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}\bigr).
+$$
+
+## The Coordinates
+
+**Proposition (the table of a vector).** For $a,b,c\in\mathbb{C}$ and $\vec v=a\vec u_{\mathrm r}+b\vec u_{\mathrm r2}+c\vec u_{\mathrm r3}$,
+
+$$
+Q_{++}=-ia,\qquad Q_{+-}=b-ic,\qquad Q_{-+}=-b-ic,\qquad Q_{--}=ia,
+$$
+
+that is $\vec v=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-}$.
+
+*Proof.* Substitute the three frame identities and collect:
+
+$$
+a\vec u_{\mathrm r}=-ia\,\tilde\Pi_{\mathrm{id},+}+ia\,\tilde\Pi_{\mathrm{id},-},\qquad
+b\vec u_{\mathrm r2}=b\,\vec\Pi_{\mathrm{nil},+}-b\,\vec\Pi_{\mathrm{nil},-},\qquad
+c\vec u_{\mathrm r3}=-ic\,\vec\Pi_{\mathrm{nil},+}-ic\,\vec\Pi_{\mathrm{nil},-}.
+$$
+
+The diagonal coefficients come from the first line alone, the mixed ones from the other two. ∎
+
+**Remark (no coordinate is the vector).** The four numbers are not the three components $a,b,c$: the table stores one real number twice with opposite signs and one complex number twice with opposite real parts. The redundancy is the reality of the frame: three real numbers are stored in four complex slots constrained by two relations, §*The Reality Conditions*.
+
+**Corollary (the diagonal part is the projection on the axis).** $Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{--}\tilde\Pi_{\mathrm{id},-}=-ia\tilde\Pi_{\mathrm{id},+}+ia\tilde\Pi_{\mathrm{id},-}=a\vec u_{\mathrm r}$, and $Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}=b\vec u_{\mathrm r2}+c\vec u_{\mathrm r3}$. So the two pairs of corners carry the two orthogonal pieces of the vector, exactly.
+
+## The Reality Conditions
+
+**Proposition.** An element $X=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-}$ lies in the real vector part $\mathfrak{k}$ exactly when
+
+$$
+Q_{--}=\overline{Q_{++}},\qquad Q_{-+}=-\overline{Q_{+-}} .
+$$
+
+*Proof.* By the table, $\overline{Q_{++}}=ia=Q_{--}$ and $-\overline{Q_{+-}}=-\overline{(b-ic)}=-b-ic=Q_{-+}$ for real $a,b,c$. Conversely, $Q_{--}=\overline{Q_{++}}$ with $Q_{++}=-ia$ forces $a$ real, and $Q_{-+}=-\overline{Q_{+-}}$ forces $b$ and $c$ real. ∎
+
+**Remark (the two conditions are the two conjugations).** The first is the statement that the diagonal part is a real multiple of $\vec u_{\mathrm r}$; the second, with its minus sign, is the statement that the mixed part is a real combination of $\vec u_{\mathrm r2}$ and $\vec u_{\mathrm r3}$. The minus sign is not a choice: it is the same sign that makes the two nilpotents share their imaginary part and carry opposite real parts, and it is what the star does to a nilpotent.
+
+**Corollary (the complexified carrier).** On $\mathbb{C}\mathfrak{k}$, with $a,b,c$ complex, the first relation holds identically and the second does not: $Q_{--}=-Q_{++}$ always, and $Q_{+-},Q_{-+}\) are then independent. So the complexified carrier is the three-dimensional space of tables with $Q_{--}=-Q_{++}$, and the real carrier is the real form cut out by the second relation.
+
+## The One-Plus-Two Split
+
+**Theorem.** $\mathfrak{k}\cap\mathbb{B}_{\varsigma\varsigma'}=\{0\}$ for each corner, and
+
+$$
+\mathfrak{k}\cap\bigl(\mathbb{B}_{++}\oplus\mathbb{B}_{--}\bigr)=\mathbb{R}\vec u_{\mathrm r},\qquad
+\mathfrak{k}\cap\bigl(\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\bigr)=\mathbb{R}\vec u_{\mathrm r2}\oplus\mathbb{R}\vec u_{\mathrm r3},
+$$
+
+of real dimensions $1$ and $2$.
+
+*Proof.* By the table with real $a,b,c$: the two diagonal coordinates depend on $a$ alone and the two mixed ones on $b,c$ alone. For a single corner three of the four coordinates must vanish, which forces $a=b=c=0$. ∎
+
+**Remark (the contrast with the spin-half carrier).** The plane $\Sigma=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is a line *inside* $\mathbb{B}_{++}$: its single idempotent is enough to name it, and the carrier is a corner line. The vector part meets no corner and needs both projectors at once. **This is the structural difference between the two carriers at the level of the decomposition, and it is not a difference of dimension:** a $2$-dimensional carrier sits inside one corner, a $3$-dimensional one is spread over the sums.
+
+**Corollary (the split is by weight).** With the weights of *The Peirce Index as a Pair of Weights*, the diagonal summand carries the adjoint weight $0$ and the mixed summand the weights $\pm1$. The $1+2$ split of the carrier is therefore the weight split of §*The Two Readings of One Table* seen on a single element: the axis is the weight-$0$ direction of the triplet, and $\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3}$ are the weight $\pm1$ directions.
+
+## Worked Examples at the Axis $\vec e_z$
+
+**The frame.** $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r2}=\vec e_x$, $\vec u_{\mathrm r3}=\vec e_y$, so
+
+$$
+\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z),\quad
+\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z),\quad
+\vec\Pi_{\mathrm{nil},+}=\tfrac12(\vec e_x+i\vec e_y),\quad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12(-\vec e_x+i\vec e_y).
+$$
+
+In the display $\vec e_x\mapsto-i\sigma_1$, $\vec e_y\mapsto-i\sigma_2$, $\vec e_z\mapsto-i\sigma_3$ these are
+
+$$
+\tilde\Pi_{\mathrm{id},+}\mapsto\begin{pmatrix}1&0\\0&0\end{pmatrix},\quad
+\tilde\Pi_{\mathrm{id},-}\mapsto\begin{pmatrix}0&0\\0&1\end{pmatrix},\quad
+\vec\Pi_{\mathrm{nil},+}\mapsto\begin{pmatrix}0&-i\\0&0\end{pmatrix},\quad
+\vec\Pi_{\mathrm{nil},-}\mapsto\begin{pmatrix}0&0\\i&0\end{pmatrix},
+$$
+
+and the table of a vector is the matrix
+
+$$
+\mathsf M_2(\vec v)=\begin{pmatrix}-ia&-ib-c\\ c-ib&ia\end{pmatrix},
+$$
+
+whose two diagonal entries are the diagonal coordinates and whose two off-diagonal entries are the mixed ones.
+
+**Example 1, along the axis.** $\vec v=2\vec e_z$: the table is $(-2i,\,0,\,0,\,2i)$. Purely diagonal; the vector is $2\vec e_z=-2i\tilde\Pi_{\mathrm{id},+}+2i\tilde\Pi_{\mathrm{id},-}$.
+
+**Example 2, one transverse direction.** $\vec v=\vec e_x$: the table is $(0,\,1,\,-1,\,0)$. Purely mixed; $\vec e_x=\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}$.
+
+**Example 3, the other transverse direction.** $\vec v=\vec e_y$: the table is $(0,\,-i,\,-i,\,0)$. Purely mixed, with equal coefficients; $\vec e_y=-i(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-})$. The difference between Examples 2 and 3 is the factor $-i$ on the conjugate, which is the quarter turn between the two transverse directions.
+
+**Example 4, a generic vector.** $\vec v=\vec e_z+2\vec e_x-3\vec e_y$, that is $a=1$, $b=2$, $c=-3$: the table is $(-i,\,2+3i,\,-2+3i,\,i)$. The diagonal part is $\vec e_z$ and the mixed part $2\vec e_x-3\vec e_y$.
+
+**Example 5, the same vector at its own axis.** With $\vec u_{\mathrm r}=\vec n=\vec v/\lvert\vec v\rvert$ one has $a=\lvert\vec v\rvert$ and $b=c=0$: the table is $(-i\lvert\vec v\rvert,\,0,\,0,\,i\lvert\vec v\rvert)$. **Every vector is diagonal at its own axis**, and by *The Own Axis of an Element of the Vector Part* that table is the eigenbasis.
+
+**Example 6, a complex null direction.** $\vec w=i\vec e_z+\vec e_x$, that is $a=i$, $b=1$, $c=0$: the table is $(1,\,1,\,-1,\,-1)$ and $\vec w^{2}=0$, since $a^{2}+b^{2}+c^{2}=0$. The table shows no vanishing coordinate; the nullity is a relation among the four and not the vanishing of one.
+
+## The Null Cone
+
+**Proposition.** For $\vec w\in\mathbb{C}\mathfrak{k}$ one has $Q_{--}=-Q_{++}$ and
+
+$$
+\vec w^{2}=\bigl(Q_{++}^{2}+Q_{+-}Q_{-+}\bigr)e_t .
+$$
+
+So $\vec w$ is null exactly when $Q_{++}^{2}+Q_{+-}Q_{-+}=0$.
+
+*Proof.* By the table, $Q_{++}^{2}=-(a^{2})$ and $Q_{+-}Q_{-+}=(b-ic)(-b-ic)=-(b^{2}+c^{2})$, so the bracket is $-(a^{2}+b^{2}+c^{2})=-B^{2}$, and $\vec w^{2}=-B^{2}e_t$ is the defining relation of the vector part. ∎
+
+**Corollary (the cone in the table).** The null cone is one complex equation on the three free coordinates, hence of complex dimension two. It contains the two nilpotent lines $\mathbb{C}\vec\Pi_{\mathrm{nil},\pm}$, whose tables are $(0,1,0,0)$ and $(0,0,1,0)$, and it meets the diagonal line only at the origin, since $b=c=0$ leaves $a^{2}=0$. A general point of it carries all four coordinates, as Example 6 does.
+
+**Remark (the real carrier is off the cone).** On the real form $a,b,c\in\mathbb{R}$ the equation reads $a^{2}+b^{2}+c^{2}=0$, whose only solution is the origin. So the real carrier is spectrally regular away from the origin (*The Spin-One Anti-Hermitian Subspace and Spectral Regularity*), and the cone is an artefact of the complexification of the carrier and not of the carrier.
+
+## The Frame Freedom in the Coordinates
+
+**The continuous part.** Replacing the completion by the rotated one, $\vec u_{\mathrm r2}'=\cos\theta\,\vec u_{\mathrm r2}+\sin\theta\,\vec u_{\mathrm r3}$ and $\vec u_{\mathrm r3}'=-\sin\theta\,\vec u_{\mathrm r2}+\cos\theta\,\vec u_{\mathrm r3}$, replaces the nilpotent by a phase,
+
+$$
+\vec\Pi_{\mathrm{nil},+}'=e^{-i\theta}\vec\Pi_{\mathrm{nil},+},\qquad
+\vec\Pi_{\mathrm{nil},-}'=e^{+i\theta}\vec\Pi_{\mathrm{nil},-},
+$$
+
+so the coordinates of a fixed vector move by the inverse phase,
+
+$$
+Q_{+-}\mapsto e^{+i\theta}Q_{+-},\qquad Q_{-+}\mapsto e^{-i\theta}Q_{-+},
+$$
+
+and the two diagonal coordinates are unchanged. In terms of the frame components, $b-ic\mapsto e^{i\theta}(b-ic)$ is the statement that the transverse pair is rotated: the phase is the frame's, not the vector's.
+
+**The discrete part.** Reversing the completion, $\vec u_{\mathrm r2}\mapsto-\vec u_{\mathrm r2}$, exchanges the two nilpotents and hence exchanges the two mixed coordinates, $Q_{+-}\leftrightarrow Q_{-+}$, leaving the diagonal ones fixed. This is the orientation bit of *The Particular Spatial Direction*, §*The Completion and the Orientation Bit*, read on the table.
+
+**What is invariant.** The four numbers are frame-dependent, and the invariants of the table are the ones that the weight grading sees: $Q_{++}^{2}+Q_{+-}Q_{-+}$ (the null equation), the modulus $\lvert\vec v\rvert^{2}=a^{2}+b^{2}+c^{2}$ for the real form, and the two diagonal entries, which no frame freedom touches. **Everything else is the frame's, and a statement about a vector that quotes a single mixed coordinate is a statement about the frame.**
+
+## Summary
+
+The Peirce coordinates of an element of the vector part are $Q_{++}=-ia$, $Q_{+-}=b-ic$, $Q_{-+}=-b-ic$, $Q_{--}=ia$ in the frame of the axis, with the reality conditions $Q_{--}=\overline{Q_{++}}$ and $Q_{-+}=-\overline{Q_{+-}}$ characterising the real carrier inside the complexified one. The carrier splits across the sums of the corners as $1+2$: the axis in the two diagonal corners, the transverse plane in the two mixed ones, and no single corner contains a vector. The null cone is the single equation $Q_{++}^{2}+Q_{+-}Q_{-+}=0$ on the complexified carrier, empty away from the origin on the real one, and it contains the two nilpotent lines. The frame freedom acts as a phase on the mixed coordinates and as an exchange of them, and the invariants are the ones the weight grading sees.
+
+## The Boxed Summary
+
+| the point | in plain words |
+|---|---|
+| the table of a vector | One imaginary diagonal entry, one complex mixed entry and their conjugates with the signs forced by the star. |
+| the reality conditions | $Q_{--}=\overline{Q_{++}}$ and $Q_{-+}=-\overline{Q_{+-}}$, two equations cutting the real carrier out of the complex one. |
+| the split | $1$ along the axis in the two diagonal corners, $2$ in the transverse plane in the two mixed corners. |
+| the single corner | Contains no vector. The spin-half plane, by contrast, is a corner line. |
+| the null cone | One quadratic equation in the mixed coordinate; the two nilpotent lines lie in it; the real form meets it only at the origin. |
+| the frame | A phase on each mixed coordinate and an exchange of the two; the diagonal entries are untouched. |
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $\vec u_{\mathrm r},\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | the axis and an oriented orthonormal completion |
+| $a,b,c$ | the components of $\vec v$ in the frame |
+| $\tilde\Pi_{\mathrm{id},\pm}$, $\vec\Pi_{\mathrm{nil},\pm}$ | the four Peirce units |
+| $Q_{\varsigma\varsigma'}$ | the Peirce coordinates: $-ia$, $b-ic$, $-b-ic$, $ia$ |
+| $\mathbb{B}_{\varsigma\varsigma'}$ | the corner; the left index is the projector on the left |
+| $\mathfrak{k}$, $\mathbb{C}\mathfrak{k}$ | the real vector part and its complexification |
+| $B^{2}=a^{2}+b^{2}+c^{2}$ | the square of the vector part |
+| $\theta$ | the angle of the completion, the residual frame freedom |
+
+## Further Reading
+
+- [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the corners and the product rule
+- [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the four units and the frame group
+- [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the weights of the four units and the two readings of the basis
+- [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the orientation bit and the completion
+- [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html), for the spectrum of a vector and the regularity of the real carrier
+- [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the root and the eigenbasis that the table becomes at the own axis
+- [The Own Axis of an Element of the Vector Part](the-own-axis-of-an-element-of-the-vector-part.html), for the table at $\vec n$ and the polar word

@@ -44,7 +44,7 @@ Four consequences, stated first and proved below.
 
 ## The Plane a Colour-Preserving Condensate Lives On
 
-**The commutant.** A vacuum that leaves $\mathrm{SU}(3)_{c}$ exact must be invariant under the $\mathrm{SU}(3)$ acting on $B_V=\operatorname{span}\{e_{x},e_{y},e_{z}\}$. The matrices commuting with that $\mathfrak{su}(3)$ in $\mathbb{C}^{4}$ are
+**The commutant.** A vacuum that leaves $\mathrm{SU}(3)_{c}$ exact must be invariant under the $\mathrm{SU}(3)$ acting on $B_V=\operatorname{span}\{\vec e_{x},\vec e_{y},\vec e_{z}\}$. The matrices commuting with that $\mathfrak{su}(3)$ in $\mathbb{C}^{4}$ are
 
 $$
 \operatorname{Comm}(\mathfrak{su}(3))=\mathbb{C}\,\mathbb 1\ \oplus\ \mathbb{C}\,E_{tt},

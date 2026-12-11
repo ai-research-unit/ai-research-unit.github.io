@@ -76,6 +76,41 @@ and the two eigenvalues are distinct.
 
 **Remark (the degenerate elements of the whole algebra are not far away).** The cone $\mathcal S$ is cut out by one complex equation and is large; the closure meets it on a line and the carrier only at the origin. The carrier is the part of the algebra on which the predicate is cheapest to decide, since the criterion is the vanishing of a positive definite form.
 
+## The Element's Own Axis
+
+**The direction.** Regularity buys a direction. For $\vec v\neq0$ put $\vec n=\vec v/\lvert\vec v\rvert$; then $\vec n^{2}=-e_t$, $\vec n$ is real and unitary, and the two eigenvalues are $\pm i\lvert\vec v\rvert$. The element carries its own axis, and no axis has to be declared to state the theorem above.
+
+**The own pair.** The root of the eigenbasis is $\vec{Ζ}=-i\vec n$, so the pair of idempotents is the pair of the axis $-\vec n$,
+
+$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm\vec{Ζ}\bigr)=\tfrac12\bigl(e_t\mp i\vec n\bigr),
+$$
+
+and the element is the difference of its own idempotents,
+
+$$
+\vec v=i\lvert\vec v\rvert\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr)
+=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-},\qquad \lambda_{\pm}=\pm i\lvert\vec v\rvert .
+$$
+
+The pair sits at $-\vec n$ and not at $+\vec n$ precisely so that $\lambda_{\pm}$ sit on $\tilde\Pi_{\mathrm{id},\pm}$ without exchange.
+
+**The polar word.** $\vec v^{*}\vec v=\lvert\vec v\rvert^{2}e_t$, so $\vec v=\lvert\vec v\rvert\vec n$ is the polar decomposition, with the modulus a positive scalar and the unitary factor the pure element $\vec n$. Since $\vec n^{2}=-e_t$, that factor is the rotor of the half-turn about $\vec n$:
+
+$$
+\vec n=\exp\Bigl(\frac{\pi}{2}\vec n\Bigr).
+$$
+
+So the polar factor of an element of the carrier is a rotor, and the rotation is the half-turn about the element's own direction. This is the second sharp contrast with the spin-half carrier, whose element $\lambda\tilde\Pi_{\mathrm{id},+}$ is singular and whose polar factor is a partial isometry.
+
+**The declared axis, and why it is a different object.** At a declared axis $\vec u_{\mathrm r}$ with $\vec v\times\vec u_{\mathrm r}\neq0$ the Peirce pair does not commute with the element,
+
+$$
+\bigl[\vec v,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr]=i\bigl(\vec v\times\vec u_{\mathrm r}\bigr)\neq0,
+$$
+
+so a Peirce basis at an arbitrary family is a basis of the algebra and not an eigenbasis of the element. The construction, the two Peirce decompositions and the worked examples are [The Own Axis of an Element of the Vector Part](the-own-axis-of-an-element-of-the-vector-part.html); the coordinates of a vector in a frame are [The Peirce Coordinates of the Vector Part](the-peirce-coordinates-of-the-vector-part.html).
+
 ## The Two Degenerate Loci Are Disjoint
 
 **Theorem (spectral and norm degeneracy do not meet on the closure).** On the closure,

@@ -111,7 +111,7 @@ $$
 
 So $T_{c,3}$ spans $xx$ and $yy$, $T_{c,8}$ spans all three spatial cells, and $B-L$ spans all four. The names are the conventional basis; the cells are the raw directions. What is one per cell is the count: four diagonal cells, one trace removed, three generators.
 
-The labels of the grid are the corpus's four algebra labels. $t$ is $e_t$, the temporal unit, and $x,y,z$ are $e_x,e_y,e_z$; so the row written $t$ is the temporal line and the three written $x,y,z$ are the adjoint directions. The change of letter is declaration (A) and nothing more: the lepton line is the temporal line.
+The labels of the grid are the corpus's four algebra labels. $t$ is $e_t$, the temporal unit, and $x,y,z$ are $\vec e_x,\vec e_y,\vec e_z$; so the row written $t$ is the temporal line and the three written $x,y,z$ are the adjoint directions. The change of letter is declaration (A) and nothing more: the lepton line is the temporal line.
 
 The corner is forced, and that is charge quantisation. Read the diagonal cells as the four eigenvalues of the vacuum direction $D=M_x+M_y+M_z$, so that the grid's diagonal is
 

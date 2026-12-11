@@ -139,7 +139,7 @@ What the restructuring must supply is named and not invented: a second matrix, a
 | symbol | meaning |
 | --- | --- |
 | $\mathbb C e_{t}$ | the lepton line of the quartet |
-| $B_V$ | the three lines, $\operatorname{span}\{e_{x},e_{y},e_{z}\}$ |
+| $B_V$ | the three lines, $\operatorname{span}\{\vec e_{x},\vec e_{y},\vec e_{z}\}$ |
 | $M_X$ | the sextet's mass, $M_X^{2}=32v^{2}=16g_4^{2}v_C^{2}$ |
 | $g_4$ | the model's single connection coupling |
 | $U_{de}$, $U_{s\mu}$ | mixing entries below $M_{\mathrm{VR}}$, not computed in the corpus |

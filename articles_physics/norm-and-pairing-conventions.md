@@ -65,7 +65,7 @@ $$
 \lVert\tilde{Q}\rVert=\bigl(\langle\tilde{Q}\rangle_{*}\bigr)^{1/2}=\Bigl(\sum_{\imath}\lvert Q_{\imath}\rvert^{2}\Bigr)^{1/2}.
 $$
 
-The bars are not a fifth object beside the four. They are the Hermitian norm under a root, and the other three never take them: the plain and the quaternionic norms are complex, $P(e_t+(1+i)\vec e_x)=1-2i$ and $N(e_t+(1+i)\vec e_x)=1+2i$, and the Krein norm takes both signs, $\mathrm{Kr}(e_t+\vec e_x)=0$ and $\mathrm{Kr}(\vec e_x+e_y+e_z)=-3$. A root of such a value is not a norm.
+The bars are not a fifth object beside the four. They are the Hermitian norm under a root, and the other three never take them: the plain and the quaternionic norms are complex, $P(e_t+(1+i)\vec e_x)=1-2i$ and $N(e_t+(1+i)\vec e_x)=1+2i$, and the Krein norm takes both signs, $\mathrm{Kr}(e_t+\vec e_x)=0$ and $\mathrm{Kr}(\vec e_x+\vec e_y+\vec e_z)=-3$. A root of such a value is not a norm.
 
 The base bar carries no label. The root is unique among the four, so a label on an element would separate nothing that a reader could confuse, and $\lVert\tilde{Q}\rVert$ is written bare. A label stands on the bar only for a norm that is **not** this one, and the corpus keeps four of them: the nuclear norm $\lVert A\rVert_{\mathrm{nuc}}$, the spectral norm $\lVert f\rVert_{\mathrm{sp}}$, the sup norm $\lVert f\rVert_{\mathrm{sup}}$ and the operator norm $\lVert A\rVert_{\mathrm{op}}$. The last is the one a physical article needs, because there the bare bar is the Hermitian root and the operator norm would otherwise have no spelling.
 

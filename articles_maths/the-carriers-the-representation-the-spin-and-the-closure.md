@@ -176,7 +176,7 @@ $$
 
 The projectors therefore intertwine the conjugation action of the rotors with itself: each summand is invariant under the action $X\mapsto\tilde u_{\mathrm r}X\tilde u_{\mathrm r}^{*}$, and the split belongs to the two-sided action and to nothing one-sided.
 
-**The labels, read at the general axis.** The label of each summand is its largest weight, and the weights are read from the generator $A(\vec u_{\mathrm r})$ of the conjugation action. On the centre the action is trivial, so the weight set is $\{0\}$ and the label is $0$. On the vector part the action is the cross product, by the second identity of *The Rotation Action*, so with an oriented orthonormal pair $\vec u_2,\vec u_3$ completing the axis the operator sends $\vec u_2\pm i\vec u_3$ to $\mp i(\vec u_2\pm i\vec u_3)$ and kills the axis: the weight set is $\{-1,0,+1\}$ and the label is $1$. The two labels are the two terms of the series, read on the two subspaces and not on a list.
+**The labels, read at the general axis.** The label of each summand is its largest weight, and the weights are read from the generator $A(\vec u_{\mathrm r})$ of the conjugation action. On the centre the action is trivial, so the weight set is $\{0\}$ and the label is $0$. On the vector part the action is the cross product, by the second identity of *The Rotation Action*, so with an oriented orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ completing the axis the operator sends $\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3}$ to $\mp i(\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3})$ and kills the axis: the weight set is $\{-1,0,+1\}$ and the label is $1$. The two labels are the two terms of the series, read on the two subspaces and not on a list.
 
 **What the decomposition settles, and what it leaves open.** It settles the two summands: their subspaces, their labels, and their canonicity, since neither projector contains an axis or a basis. It does not settle the third carrier. The slot is a factor of the algebra and not a summand of it: $S$ is not a subspace of $S\otimes S^{*}$, and a realization of it inside $\mathbb{B}$ needs a minimal left ideal, that is, an idempotent and an axis. That is the whole content of *The Carriers* and of *The Summands and the Factor*, and it is why the article lists three carriers while the series gives two summands.
 
@@ -240,7 +240,7 @@ The first holds in one line: $\tilde\Pi_{\mathrm{id},+}$ is a polynomial in $\ve
 
 **Lemma (the weights are real).** On each of the three carriers the eigenvalues of $\varrho(A(\vec u_{\mathrm r}))$ are purely imaginary, so the weights are real.
 
-*Proof.* For the trivial action the operator is zero. For the adjoint action the operator is the cross product with the axis, by the second identity, and the cross product annihilates $\vec u_{\mathrm r}$ and turns the perpendicular plane by a quarter turn: with an oriented orthonormal pair $\vec u_2,\vec u_3$ completing the axis so that $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$, it sends $\vec u_2\pm i\vec u_3$ to $\mp i(\vec u_2\pm i\vec u_3)$. The eigenvalues are therefore $0,-i,+i$. For the plane action the operator acts on the plane as the complex scalar $-\tfrac i2$, by the first identity, so its eigenvalues are that scalar and its conjugate, $-\tfrac i2$ and $+\tfrac i2$. Both operators are real-linear, so both spectra are symmetric under conjugation and both are purely imaginary.
+*Proof.* For the trivial action the operator is zero. For the adjoint action the operator is the cross product with the axis, by the second identity, and the cross product annihilates $\vec u_{\mathrm r}$ and turns the perpendicular plane by a quarter turn: with an oriented orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ completing the axis so that $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$, it sends $\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3}$ to $\mp i(\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3})$. The eigenvalues are therefore $0,-i,+i$. For the plane action the operator acts on the plane as the complex scalar $-\tfrac i2$, by the first identity, so its eigenvalues are that scalar and its conjugate, $-\tfrac i2$ and $+\tfrac i2$. Both operators are real-linear, so both spectra are symmetric under conjugation and both are purely imaginary.
 
 **Lemma (the weights do not depend on the axis).** For two unit real axes $\vec u_{\mathrm r}$ and $\vec u_{\mathrm r}'$ the operators $\varrho(A(\vec u_{\mathrm r}))$ and $\varrho(A(\vec u_{\mathrm r}'))$ are similar, hence have the same spectrum with the same multiplicities.
 
@@ -396,6 +396,23 @@ $$
 \mathbf{A}^2_{\mathrm{tot}}:=\sum_k\bigl(A_k^{\mathrm{tot}}\bigr)^2 .
 $$
 
+**What the total generator reads on the four units.** Both families are diagonal in every Peirce basis: on the corner $\mathbb{B}_{\varsigma\varsigma'}$ the left generator $A_k=\tfrac12L_{\vec e_k}$ has eigenvalue $-\tfrac{i}{2}\varsigma$ and the right one $A'_k=\tfrac12R_{\vec e_k}$ the eigenvalue $-\tfrac{i}{2}\varsigma'$, read at $\vec e_k=\vec u_{\mathrm r}$. So the one-sided weights are $\lambda_L=\tfrac{\varsigma}{2}$ and $\lambda_R=\tfrac{\varsigma'}{2}$, and the total generator reads their difference,
+
+$$
+\lambda_{\mathrm{Ad}}=\lambda_L-\lambda_R=\frac{\varsigma-\varsigma'}{2}\in\{+1,0,-1\}.
+$$
+
+In the basis of the axis the four units carry
+
+| unit | corner | $\lambda_L$ | $\lambda_R$ | $\lambda_{\mathrm{Ad}}$ |
+|---|---|---|---|---|
+| $\tilde\Pi_{\mathrm{id},+}$ | $++$ | $+\tfrac12$ | $+\tfrac12$ | $0$ |
+| $\vec\Pi_{\mathrm{nil},+}$ | $+-$ | $+\tfrac12$ | $-\tfrac12$ | $+1$ |
+| $\vec\Pi_{\mathrm{nil},-}$ | $-+$ | $-\tfrac12$ | $+\tfrac12$ | $-1$ |
+| $\tilde\Pi_{\mathrm{id},-}$ | $--$ | $-\tfrac12$ | $-\tfrac12$ | $0$ |
+
+One table, two strings: $+\tfrac12,+\tfrac12,-\tfrac12,-\tfrac12$ for a one-sided action and $+1,0,0,-1$ for the pair. The definition of §*The Rotation Action* writes $i\lambda$ for the eigenvalue and so numbers a weight by the opposite sign; every string in this article is symmetric about zero, so nothing above changes, and the table uses the reading in which the weight is the eigenvalue of the Hermitian $iA_k$, which is the convention of *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*. The per-unit proof, the two one-sided readings and the reason one axis serves both spins are [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html).
+
 **The addition rule.** The carriers of the rotor group are labelled by
 
 $$
@@ -450,7 +467,7 @@ Irreducibility is the one property of a carrier that no dimension can supply, an
 
 **Theorem (irreducibility from the string).** Let $V$ be a finite-dimensional complex module for the rotation algebra, and suppose that the weights of $\varrho(A(\vec u_{\mathrm r}))$ on $V$ are simple and spaced by one, the largest being $s$. Then $V$ is irreducible, $s$ is its highest weight, and $\dim_\mathbb{C}V=2s+1$.
 
-*Proof.* The rotation group is compact, so $V$ is a direct sum of irreducible submodules, by the averaging argument of *Representations of Groups*, which needs no finiteness and no array. On an irreducible submodule the weights form one string, simple, spaced by one, and symmetric about zero: the submodule is generated by an eigenvector of the largest weight, and the algebra acts on it through $\varrho(A(\vec u_{\mathrm r}))$ together with the two ladder elements $\tilde S_\pm=\tilde S(\vec u_2)\pm i\tilde S(\vec u_3)$ built on an oriented orthonormal pair completing the axis. Since $\vec u_2\times\vec u_3=\vec u_{\mathrm r}$, these satisfy
+*Proof.* The rotation group is compact, so $V$ is a direct sum of irreducible submodules, by the averaging argument of *Representations of Groups*, which needs no finiteness and no array. On an irreducible submodule the weights form one string, simple, spaced by one, and symmetric about zero: the submodule is generated by an eigenvector of the largest weight, and the algebra acts on it through $\varrho(A(\vec u_{\mathrm r}))$ together with the two ladder elements $\tilde S_\pm=\tilde S(\vec u_{\mathrm r2})\pm i\tilde S(\vec u_{\mathrm r3})$ built on an oriented orthonormal pair completing the axis. Since $\vec u_{\mathrm r2}\times\vec u_{\mathrm r3}=\vec u_{\mathrm r}$, these satisfy
 
 $$
 \bigl[\varrho(\tilde S(\vec u_{\mathrm r})),\varrho(\tilde S_\pm)\bigr]=\pm\varrho(\tilde S_\pm),
@@ -518,7 +535,7 @@ The rotor multiplies the plane by the phase $e^{-i\theta_{\mathrm{axr}}/2}$, at 
 
 **Dimension, spin, full turn.** $\dim_\mathbb{R}=2$, $s=\tfrac12$, and $2s+1=2$. The full turn is $\theta_{\mathrm{axr}}=2\pi$, and the rotor acts by $e^{-i\pi}=-1$: a full rotation of space is a half turn of the plane. The sign is $-1$, and here it is visible in the plane itself, without any complexification.
 
-**Remark (the plane is not invariant under the full group).** The plane is carried by the rotations about its own axis and by no others: left multiplication by the transverse axis $\vec u_2$ sends $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ out of $\Sigma(\vec u_{\mathrm r})$, and the smallest real subspace of $\mathbb{B}$ that contains $\Sigma$ and is invariant under the whole group has real dimension $4$. The carrier is therefore a carrier for the circle of rotations about the axis. Why this is so, and what it costs, is *The Closure of a Carrier*.
+**Remark (the plane is not invariant under the full group).** The plane is carried by the rotations about its own axis and by no others: left multiplication by the transverse axis $\vec u_{\mathrm r2}$ sends $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ out of $\Sigma(\vec u_{\mathrm r})$, and the smallest real subspace of $\mathbb{B}$ that contains $\Sigma$ and is invariant under the whole group has real dimension $4$. The carrier is therefore a carrier for the circle of rotations about the axis. Why this is so, and what it costs, is *The Closure of a Carrier*.
 
 ### The Vector Part
 
@@ -534,7 +551,7 @@ $$
 \varrho_{\mathrm{ad}}\bigl(A(\vec u_{\mathrm r})\bigr)(\vec v)=\vec u_{\mathrm r}\times\vec v ,
 $$
 
-which is the zero of $\vec u_{\mathrm r}$ and a quarter turn of the plane perpendicular to it. With the oriented pair $\vec u_2,\vec u_3$ completing the axis as before, it sends $\vec u_2\pm i\vec u_3$ to $\mp i(\vec u_2\pm i\vec u_3)$, so the eigenvalues are $-i$, $+i$ and $0$.
+which is the zero of $\vec u_{\mathrm r}$ and a quarter turn of the plane perpendicular to it. With the oriented pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ completing the axis as before, it sends $\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3}$ to $\mp i(\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3})$, so the eigenvalues are $-i$, $+i$ and $0$.
 
 **The spectrum.** $\{+1,0,-1\}$, with multiplicities $1,1,1$.
 
@@ -719,11 +736,11 @@ The closures are read in the order of the spins: the spin $0$ line closes to the
 
 **The first step, and why it is forced.** No real subspace of $\mathbb{B}$ of dimension $2$ is invariant under the whole rotation group. The plane $\Sigma$ is invariant under the rotations about its axis and under no others, and the smallest real subspace containing it and invariant under all of them has dimension $4$, which is $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$.
 
-*Proof.* The plane is the complex line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$. For an element $X$ whose product $X\tilde\Pi_{\mathrm{id},+}$ is not a complex multiple of $\tilde\Pi_{\mathrm{id},+}$, the space $L_X\Sigma$ is not contained in $\Sigma$, and the transverse axis $\vec u_2$ is such an element. The real span of $\Sigma$ and $L_{\vec u_2}\Sigma$ is $S_+$, of real dimension $4$, and $S_+$ is closed under every $L_X$ and under $L_{iX}$. Hence the smallest invariant real subspace containing the plane is $S_+$.
+*Proof.* The plane is the complex line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$. For an element $X$ whose product $X\tilde\Pi_{\mathrm{id},+}$ is not a complex multiple of $\tilde\Pi_{\mathrm{id},+}$, the space $L_X\Sigma$ is not contained in $\Sigma$, and the transverse axis $\vec u_{\mathrm r2}$ is such an element. The real span of $\Sigma$ and $L_{\vec u_{\mathrm r2}}\Sigma$ is $S_+$, of real dimension $4$, and $S_+$ is closed under every $L_X$ and under $L_{iX}$. Hence the smallest invariant real subspace containing the plane is $S_+$.
 
-So the first closure is not a convenience, and it is not a matter of supplying $i$ either: the plane is a complex line already, and multiplication by $i$ acts inside it. What the plane lacks is the transverse direction. The image of the plane under left multiplication by the transverse axis, $L_{\vec u_2}\Sigma$, is a second complex line, and the real span of the two is $S_+$. The step is a step inside the ideal, from one complex line to two, and it adds two real dimensions.
+So the first closure is not a convenience, and it is not a matter of supplying $i$ either: the plane is a complex line already, and multiplication by $i$ acts inside it. What the plane lacks is the transverse direction. The image of the plane under left multiplication by the transverse axis, $L_{\vec u_{\mathrm r2}}\Sigma$, is a second complex line, and the real span of the two is $S_+$. The step is a step inside the ideal, from one complex line to two, and it adds two real dimensions.
 
-**The left ideal.** $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec u_2\tilde\Pi_{\mathrm{id},+}\}$, of real dimension $4$ and complex dimension $2$. It is a minimal left ideal: no nonzero left subspace of it is invariant. It carries the carrier of the half, with weights $\pm\tfrac12$ and $s=\tfrac12$.
+**The left ideal.** $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}\}$, of real dimension $4$ and complex dimension $2$. It is a minimal left ideal: no nonzero left subspace of it is invariant. It carries the carrier of the half, with weights $\pm\tfrac12$ and $s=\tfrac12$.
 
 **The second step.** The complementary idempotent $\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})=\tfrac12(e_t-i\vec u_{\mathrm r})=e_t-\tilde\Pi_{\mathrm{id},+}$ gives a second ideal $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$, also of real dimension $4$, and
 
@@ -812,7 +829,7 @@ The same identity shows that the anticommutator runs the other way, $\{X,Y\}^{*}
 | symbol | meaning |
 | --- | --- |
 | $\mathbb{B}$ | the biquaternion algebra, a real algebra of dimension $8$, with $i$ an element |
-| $\vec u_2,\vec u_3$ | an oriented orthonormal pair with $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$ |
+| $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | an oriented orthonormal pair with $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$ |
 | $e_t,\vec e_x,\vec e_y,\vec e_z$ | the basis of the quaternion layer, with $e_t$ the identity |
 | $\tilde Q=Q_te_t+\vec Q$ | an element, with scalar part $Q_t$ and vector part $\vec Q$ |
 | ${}^{\natural}$, ${}^{*}$ | the natural conjugation and the star |
@@ -864,7 +881,7 @@ for both the plane and the adjoint action.
 
 ### A.3 The Three Computations
 
-Everything below uses the two identities of *The Rotation Action*, at a general unit real axis $\vec u_{\mathrm r}$, and one oriented orthonormal pair $\vec u_2,\vec u_3$ with $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$ and $\vec u_2\times\vec u_3=\vec u_{\mathrm r}$. No array is written and no coordinate is used.
+Everything below uses the two identities of *The Rotation Action*, at a general unit real axis $\vec u_{\mathrm r}$, and one oriented orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ with $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$ and $\vec u_{\mathrm r2}\times\vec u_{\mathrm r3}=\vec u_{\mathrm r}$. No array is written and no coordinate is used.
 
 **The line.** $\varrho(A)=0$ on $\mathbb{R}e_t$, so the spectrum is $\{0\}$.
 
@@ -881,9 +898,9 @@ So the operator is the complex scalar $-\tfrac i2$ on the whole plane, and on th
 **The vector part.** By the second identity, $\varrho_{\mathrm{ad}}(A(\vec u_{\mathrm r}))(\vec v)=\vec u_{\mathrm r}\times\vec v$. The cross product with a unit vector is the zero on the axis and a quarter turn on its orthogonal plane, so
 
 $$
-[\tfrac12\vec u_{\mathrm r},\vec u_2+i\vec u_3]=-i\,(\vec u_2+i\vec u_3),
+[\tfrac12\vec u_{\mathrm r},\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}]=-i\,(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),
 \qquad
-[\tfrac12\vec u_{\mathrm r},\vec u_2-i\vec u_3]=+i\,(\vec u_2-i\vec u_3),
+[\tfrac12\vec u_{\mathrm r},\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}]=+i\,(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}),
 \qquad
 [\tfrac12\vec u_{\mathrm r},\vec u_{\mathrm r}]=0 .
 $$
@@ -892,7 +909,7 @@ The eigenvalues are $-i,+i,0$ on the complexification of $\mathfrak{k}$, so the 
 
 **The full turns.** Exponentiating the three operators at $\theta_{\mathrm{axr}}=2\pi$: on the line, $\varrho(2\pi A)=e_t$ acts as $+1$; on the plane, the phase is $e^{-i\pi}=-1$, so the operator is $-\mathrm{id}$ on the two real dimensions, a half turn; on the vector part, $\exp(2\pi\,\vec u_{\mathrm r}\times)$ is the identity, because the cross product is a quarter turn and four quarter turns are a full turn.
 
-**The invariance of the plane.** For a rotor $\tilde u_{\mathrm r}$ of the same axis, the product $\tilde u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=e^{-i\theta_{\mathrm{axr}}/2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ is a complex multiple of the idempotent, so the plane is preserved. For the transverse axis it is not: $\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ is not a complex multiple of $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, since it has a component in the direction $\vec u_3\tilde\Pi_{\mathrm{id},+}$, and the two together span $S_+$.
+**The invariance of the plane.** For a rotor $\tilde u_{\mathrm r}$ of the same axis, the product $\tilde u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=e^{-i\theta_{\mathrm{axr}}/2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ is a complex multiple of the idempotent, so the plane is preserved. For the transverse axis it is not: $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ is not a complex multiple of $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, since it has a component in the direction $\vec u_{\mathrm r3}\tilde\Pi_{\mathrm{id},+}$, and the two together span $S_+$.
 
 ### A.4 The Correction on the Conjugation
 

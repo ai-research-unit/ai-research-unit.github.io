@@ -81,13 +81,13 @@ Every plane array has the same shape: two cells, $+1$ and $-1$ for the real $A_{
 Leptoquarks, on the three mixed planes. The real array is a rotation of the lepton–spatial plane by the full angle,
 
 $$
-\exp(\theta A_{tx})e_t=\cos\theta\,e_t-\sin\theta\,e_x,\qquad \exp(\theta A_{tx})e_y=e_y,\qquad \exp(\theta A_{tx})e_z=e_z,
+\exp(\theta A_{tx})e_t=\cos\theta\,e_t-\sin\theta\,\vec e_x,\qquad \exp(\theta A_{tx})\vec e_y=\vec e_y,\qquad \exp(\theta A_{tx})\vec e_z=\vec e_z,
 $$
 
 at $\theta=0.4$ sending $e_t$ to $(0.9211,-0.3894,0,0)$ — real and orthogonal, so a rotation of the quartet and not a boost, no exponential of the fifteen being a boost. The imaginary array is a complex rotation of the same plane,
 
 $$
-\exp(\theta\, iS_{tx})e_t=\cos\theta\,e_t+i\sin\theta\,e_x,
+\exp(\theta\, iS_{tx})e_t=\cos\theta\,e_t+i\sin\theta\,\vec e_x,
 $$
 
 $(0.9211,0.3894i,0,0)$ at $\theta=0.4$ — unitary and not orthogonal, since the image of a real unit vector has an imaginary component, so this exponential does not act on the real quartet at all; that is the $6+9$ split read on one plane.
@@ -97,10 +97,10 @@ The boson reading: $\bar X_r$ moves the lepton line into the red line and back �
 Gluons, on the three spatial planes. $A_{xy}=E_{xy}-E_{yx}$ rotates the red–green plane and fixes the lepton and blue lines,
 
 $$
-\exp(\theta A_{xy})e_x=\cos\theta\,e_x-\sin\theta\,e_y,\qquad \exp(\theta A_{xy})e_t=e_t,\qquad \exp(\theta A_{xy})e_z=e_z,
+\exp(\theta A_{xy})\vec e_x=\cos\theta\,\vec e_x-\sin\theta\,\vec e_y,\qquad \exp(\theta A_{xy})e_t=e_t,\qquad \exp(\theta A_{xy})\vec e_z=\vec e_z,
 $$
 
-at $\theta=0.4$ sending $e_x$ to $(0,0.9211,-0.3894,0)$: a rotation of the quartet that leaves the lepton line alone, which is the geometric content of the statement that the strong group is a stabiliser, and one of the three that turn space. $iS_{xy}$ is the conjugate complex rotation, $\exp(\theta\, iS_{xy})e_x=\cos\theta\,e_x+i\sin\theta\,e_y$, giving $(0,0.9211,0.3894i,0)$ at $\theta=0.4$ — unitary and not orthogonal. Above $M_{\mathrm{VR}}$ a cell of a spatial plane is a direction and not a particle, since no $\mathrm{SU}(3)$ is local there, so *gluon* is a name held on deposit; its mass is zero at every step of the chain exactly, because $D$ is a multiple of the identity on the three spatial lines, the plane's two eigenvalues of $D$ being equal — the same computation in the array language is one line, $[A_{xy},D]=0$. The pair $\{g_1,g_2\}$ is one complex strong field, the two arrays being conjugates under transpose-and-$i$, so a spatial plane contributes one real strong field and not two independent phases, which is why the octet is real. And the star pairs planes: $\star A_{xy}=+A_{tz}$, so the red–green spatial plane and the blue leptoquark plane are one pair, which is why the six planes split into three spatial and three mixed. The address is $r\bar g$ on one cell and $g\bar r$ on the other — the two writings are the two signs of one entry, a pair of rows and not an ordered pair.
+at $\theta=0.4$ sending $\vec e_x$ to $(0,0.9211,-0.3894,0)$: a rotation of the quartet that leaves the lepton line alone, which is the geometric content of the statement that the strong group is a stabiliser, and one of the three that turn space. $iS_{xy}$ is the conjugate complex rotation, $\exp(\theta\, iS_{xy})\vec e_x=\cos\theta\,\vec e_x+i\sin\theta\,\vec e_y$, giving $(0,0.9211,0.3894i,0)$ at $\theta=0.4$ — unitary and not orthogonal. Above $M_{\mathrm{VR}}$ a cell of a spatial plane is a direction and not a particle, since no $\mathrm{SU}(3)$ is local there, so *gluon* is a name held on deposit; its mass is zero at every step of the chain exactly, because $D$ is a multiple of the identity on the three spatial lines, the plane's two eigenvalues of $D$ being equal — the same computation in the array language is one line, $[A_{xy},D]=0$. The pair $\{g_1,g_2\}$ is one complex strong field, the two arrays being conjugates under transpose-and-$i$, so a spatial plane contributes one real strong field and not two independent phases, which is why the octet is real. And the star pairs planes: $\star A_{xy}=+A_{tz}$, so the red–green spatial plane and the blue leptoquark plane are one pair, which is why the six planes split into three spatial and three mixed. The address is $r\bar g$ on one cell and $g\bar r$ on the other — the two writings are the two signs of one entry, a pair of rows and not an ordered pair.
 
 The frame directions. $iM_x=i(E_{xx}-E_{tt})$, $iM_y=i(E_{yy}-E_{tt})$, $iM_z=i(E_{zz}-E_{tt})$ weight each spatial line against the lepton line, moving $(t,t)$ and the one spatial cell; their exponentials are pure phases,
 

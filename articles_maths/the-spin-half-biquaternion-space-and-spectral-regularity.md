@@ -12,7 +12,7 @@ Inside the ideal the statement is finer. Every element has a vanishing eigenvalu
 
 The companion article is *The Spin-Half Biquaternion Space and N Norm Regularity*, where the first predicate is computed and the answer is degenerate everywhere. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The predicates and the four sectors are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*.
 
-Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. A unit real axis is written $\vec u_{\mathrm r}$, and $\vec u_2,\vec u_3$ is an oriented orthonormal pair completing it.
+Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. A unit real axis is written $\vec u_{\mathrm r}$, and $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ is an oriented orthonormal pair completing it.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
@@ -62,6 +62,8 @@ and the two eigenvalues are distinct.
 
 **Remark (why this is the sharp case).** On the centre the norm separated and the spectrum did not. On the plane the spectrum separates and the norm does not, and the two failures are at the same elements. Neither predicate controls the other, and the plane is the cleanest demonstration of it.
 
+**Remark (the plane is a corner line, and the vector part is not).** The carrier here lives inside a single Peirce corner: $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\subseteq\mathbb{B}_{++}$, and its basis is one element of the Peirce basis. The spin-one carrier is not of this kind: no corner contains a vector, and $\mathfrak{k}$ meets the two diagonal corners in a line and the two mixed ones in a plane. So the two carriers are read differently in one and the same Peirce basis, and the difference is exactly what [The Peirce Coordinates of the Vector Part](the-peirce-coordinates-of-the-vector-part.html) computes.
+
 ## The Idempotent
 
 **Theorem.** $\operatorname{spec}\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=\{0,1\}$.
@@ -88,19 +90,19 @@ $$
 Q_t(Y)=0 .
 $$
 
-**Theorem (the degenerate locus is a real plane).** In the complex basis $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2\tilde\Pi_{\mathrm{id},+}$ of the ideal, the scalar coordinate is the coefficient of the first basis element, since
+**Theorem (the degenerate locus is a real plane).** In the complex basis $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$ of the ideal, the scalar coordinate is the coefficient of the first basis element, since
 
 $$
-\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12\bigl(\vec u_2-i\vec u_3\bigr),\qquad Q_t\bigl(\tfrac12(\vec u_2-i\vec u_3)\bigr)=0 .
+\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12\bigl(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\bigr),\qquad Q_t\bigl(\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})\bigr)=0 .
 $$
 
-So the degenerate elements are the complex multiples of $\vec u_2-i\vec u_3$, a real plane:
+So the degenerate elements are the complex multiples of $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$, a real plane:
 
 $$
-S_+(\vec u_{\mathrm r})\cap\mathcal S=\mathbb{C}\bigl(\vec u_2-i\vec u_3\bigr),\qquad \dim_\mathbb{R}=2 .
+S_+(\vec u_{\mathrm r})\cap\mathcal S=\mathbb{C}\bigl(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\bigr),\qquad \dim_\mathbb{R}=2 .
 $$
 
-*Proof.* The first display uses $\vec u_2\vec u_{\mathrm r}=-\vec u_3$, which follows from the multiplication of the pure units. The coefficient of $\tilde\Pi_{\mathrm{id},+}$ in $\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec u_2\tilde\Pi_{\mathrm{id},+}$ is $\alpha$, and $Q_t$ reads half of it, so $Q_t=0$ is $\alpha=0$.
+*Proof.* The first display uses $\vec u_{\mathrm r2}\vec u_{\mathrm r}=-\vec u_{\mathrm r3}$, which follows from the multiplication of the pure units. The coefficient of $\tilde\Pi_{\mathrm{id},+}$ in $\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$ is $\alpha$, and $Q_t$ reads half of it, so $Q_t=0$ is $\alpha=0$.
 
 **Theorem (the degenerate elements are the square-zero elements).** For $Y$ in the ideal,
 
@@ -110,7 +112,7 @@ $$
 
 *Proof.* On the ideal the quadratic relation reduces to $Y^{2}=2Q_t(Y)Y$, since the norm vanishes. If $Q_t(Y)=0$ then $Y^{2}=0$. Conversely if $Y^{2}=0$ and $Y\neq0$ then $2Q_t(Y)Y=0$, so $Q_t(Y)=0$.
 
-**Remark (the plane is not the degenerate locus).** The degenerate locus of the ideal is a real plane, and it is not the carrier. The carrier is $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, spanned by the idempotent; the degenerate locus is $\mathbb{C}(\vec u_2-i\vec u_3)$, spanned by a square-zero element. The two planes meet only at the origin, since the two spanning elements are not proportional: one has $Q_t=\tfrac12$ and the other $Q_t=0$.
+**Remark (the plane is not the degenerate locus).** The degenerate locus of the ideal is a real plane, and it is not the carrier. The carrier is $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, spanned by the idempotent; the degenerate locus is $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, spanned by a square-zero element. The two planes meet only at the origin, since the two spanning elements are not proportional: one has $Q_t=\tfrac12$ and the other $Q_t=0$.
 
 **Remark (one plane per axis, one degenerate plane per axis).** The two planes move with the axis, and the degenerate plane of one axis is the carrier plane of no axis, since its generator is not an idempotent. The family of carriers and the family of degenerate planes are two different families, both indexed by the axis.
 
@@ -118,7 +120,7 @@ $$
 
 **The predicate on the algebra.** An element $X=X_++X_-$ is spectrally degenerate exactly when $B^{2}(X)=0$. The quantity $B^{2}$ is a quadratic form in the eight real coordinates of $X$, and the equation is complex, so it is two real equations; the degenerate elements form a set of real dimension $6$ and the regular ones are its complement, of real dimension $8$ minus that set.
 
-**Remark (the degenerate set is not small).** The cone is not a subspace and not empty. The element $\vec u_2-i\vec u_3$ is in it, and so is every element whose splitting has a vanishing component, since each ideal is entirely degenerate. What is not in it is a generic element of the algebra, and that is the sense in which the case of the whole algebra is the regular one.
+**Remark (the degenerate set is not small).** The cone is not a subspace and not empty. The element $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ is in it, and so is every element whose splitting has a vanishing component, since each ideal is entirely degenerate. What is not in it is a generic element of the algebra, and that is the sense in which the case of the whole algebra is the regular one.
 
 ## The Three Carriers Compared
 
@@ -132,7 +134,7 @@ $$
 
 ## Summary
 
-The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is spectrally regular at every point except the origin, while its norm vanishes everywhere. The spectrum of $\lambda\tilde\Pi_{\mathrm{id},+}$ is $\{0,\lambda\}$, and the idempotent itself has spectrum $\{0,1\}$. Inside the ideal every element has spectrum $\{0,2Q_t\}$, the degenerate elements are those with vanishing scalar coordinate, they form the real plane $\mathbb{C}(\vec u_2-i\vec u_3)$, and they are exactly the elements whose square vanishes. The plane away from the origin lies in the sector $\Sigma_{01}$: null and spectrally regular.
+The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is spectrally regular at every point except the origin, while its norm vanishes everywhere. The spectrum of $\lambda\tilde\Pi_{\mathrm{id},+}$ is $\{0,\lambda\}$, and the idempotent itself has spectrum $\{0,1\}$. Inside the ideal every element has spectrum $\{0,2Q_t\}$, the degenerate elements are those with vanishing scalar coordinate, they form the real plane $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, and they are exactly the elements whose square vanishes. The plane away from the origin lies in the sector $\Sigma_{01}$: null and spectrally regular.
 
 ## The Boxed Summary
 
@@ -162,7 +164,7 @@ The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is 
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis |
 | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | the plane, the carrier |
 | $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the ideals |
-| $\vec u_2-i\vec u_3$ | the square-zero element spanning the degenerate plane of $S_+$ |
+| $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | the square-zero element spanning the degenerate plane of $S_+$ |
 | $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 
 ## Further Reading

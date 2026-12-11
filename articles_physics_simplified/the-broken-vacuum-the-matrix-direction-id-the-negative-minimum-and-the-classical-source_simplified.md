@@ -33,7 +33,7 @@ The two magnitudes are one vacuum in two normalisations: $v$ is the array-level 
 
 ### 2. The direction: the lepton line and the trace condition
 
-Write $D=\operatorname{diag}(\ell,q,q,q)$ in the basis $(e_t,e_x,e_y,e_z)$; the algebra is $\mathfrak{su}(4)$, so the trace vanishes:
+Write $D=\operatorname{diag}(\ell,q,q,q)$ in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$; the algebra is $\mathfrak{su}(4)$, so the trace vanishes:
 
 $$
 \ell+3q=0 .

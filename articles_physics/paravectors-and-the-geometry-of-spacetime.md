@@ -70,7 +70,7 @@ because the norm is multiplicative and $i$ is fixed by ${}^{\natural}$. The corp
 |---|---|---|
 | scalar unit $1$ | time unit | $e_t$ |
 | vector $e_{\imath}$, $e_{\imath}^2=+e_t$ | imaginary vector | $i\vec e_{\imath}$ |
-| paravector $p_t+p_xe_x+p_ye_y+p_ze_z$ | Hermitian element | $p_te_t+i\vec p$ |
+| paravector $p_t+p_x\vec e_x+p_y\vec e_y+p_z\vec e_z$ | Hermitian element | $p_te_t+i\vec p$ |
 | material four-vector $r'_{t}+\vec s_{\Psi}$ | element of $\mathbb{B}_{\Phi}$ | $i\,p^{\natural}$ |
 | the source's overbar $\bar p$ | quaternion conjugation | $p^{\natural}$ |
 | the source's dagger $p^\dagger$ | Hermitian conjugation ${}^{*}$, the identity on $\mathbb{B}_{\Psi}$ | $p^{*}=p$ |

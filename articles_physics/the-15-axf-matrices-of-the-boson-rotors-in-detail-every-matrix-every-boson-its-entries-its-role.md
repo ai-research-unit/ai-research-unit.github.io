@@ -142,7 +142,7 @@ $$
 
 **The entries.** The same four cells and the same two fixed lines, with the off-diagonal pair now $+i\sin\theta$ on both sides. Symmetric instead of antisymmetric, and imaginary instead of real, so the matrix is unitary and not orthogonal: at $\theta=0.4$ the image of $e_{t}$ is $(0.9211,\,0.3894i,\,0,\,0)$.
 
-**The reading.** The $\cos\theta$ entries are the same as the real plane's; the difference is entirely in the off-diagonal pair, and it is one factor of $i$. So the rotor does not turn the real plane — it rotates the *complexified* plane, and on the circular lines $e_{t}\pm ie_{x}$ it is a pure phase, $e^{\pm i\theta}$.
+**The reading.** The $\cos\theta$ entries are the same as the real plane's; the difference is entirely in the off-diagonal pair, and it is one factor of $i$. So the rotor does not turn the real plane — it rotates the *complexified* plane, and on the circular lines $e_{t}\pm i\vec e_{x}$ it is a pure phase, $e^{\pm i\theta}$.
 
 **The role.** $X_{r}$ is the second amplitude of the same complex leptoquark field. Its rotor coincides with $\bar X_{r}$'s at exactly the half-turns, $\exp(\pi iS_{tx})=\exp(\pi A_{tx})=\operatorname{diag}(-1,-1,1,1)$, because there $\sin\pi=0$ and the $i$ has nothing to multiply. Away from those points the two rotors differ, and the difference is what makes the pair a complex field rather than two real ones.
 
@@ -162,7 +162,7 @@ $$
 
 **The entries.** The same pattern one line over: $+\sin\theta$ at $(t,y)$, $-\sin\theta$ at $(y,t)$, $\cos\theta$ on the lepton and green lines, $1$ on $x$ and $z$. The $y$ line is now turned where it was fixed before, and the $x$ line is now fixed where it was turned, and that exchange is the whole difference from the red plane.
 
-**The reading.** $\exp(\theta A_{ty})e_{t}=\cos\theta\,e_{t}-\sin\theta\,e_{y}$, the same circle with a different partner. The star carries the array to a spatial plane with a minus, $\star A_{ty}=-A_{xz}$, and the minus is the orientation of the pair $(x,z)$ against the order of the quartet — it reappears in the recombination $A_{xz}=+(T_{L,y}-T_{R,y})$, the one plus sign among the six.
+**The reading.** $\exp(\theta A_{ty})e_{t}=\cos\theta\,e_{t}-\sin\theta\,\vec e_{y}$, the same circle with a different partner. The star carries the array to a spatial plane with a minus, $\star A_{ty}=-A_{xz}$, and the minus is the orientation of the pair $(x,z)$ against the order of the quartet — it reappears in the recombination $A_{xz}=+(T_{L,y}-T_{R,y})$, the one plus sign among the six.
 
 **The role.** $\bar X_{g}$ is the green amplitude, with the same charge $-\tfrac23$ and the same mass: $0$ above $M_{\mathrm{VR}}$, and one common value below it. That value is identical in the three spatial lines because the three eigenvalues of $D$ there are equal: the rotor's $\cos$ and $\sin$ are the same functions of $\theta$ on all six mixed planes, and the line enters only through which one is named.
 
@@ -182,7 +182,7 @@ $$
 
 **The entries.** $+i\sin\theta$ at $(t,y)$ and $(y,t)$, $\cos\theta$ on the two turned lines, $1$ on the other two. Unitary, not orthogonal; real at the half-turn and nowhere else in a turn.
 
-**The reading.** $\exp(\theta\,iS_{ty})e_{t}=\cos\theta\,e_{t}+i\sin\theta\,e_{y}$: the moved amplitude has gained a quarter turn, so the lepton line does not become green — it becomes green with a phase, and a real apparatus cannot see that direction.
+**The reading.** $\exp(\theta\,iS_{ty})e_{t}=\cos\theta\,e_{t}+i\sin\theta\,\vec e_{y}$: the moved amplitude has gained a quarter turn, so the lepton line does not become green — it becomes green with a phase, and a real apparatus cannot see that direction.
 
 **The role.** $X_{g}$ completes the green pair exactly as $X_{r}$ completes the red one. The reading worth keeping is the negative one: nothing in the rotor of $X_{g}$ is new relative to $X_{r}$ except the name of a line, so the six leptoquark rotors are one rotor read on three planes and in two amplitudes, and the model has one leptoquark mass and not six.
 
@@ -202,7 +202,7 @@ $$
 
 **The entries.** $+\sin\theta$ at $(t,z)$, $-\sin\theta$ at $(z,t)$, $\cos\theta$ on the lepton and blue lines, $1$ on $x$ and $y$. The last of the three mixed planes, and its star image is the spatial plane that shares its label, $\star A_{tz}=+A_{xy}$.
 
-**The reading.** $\exp(\theta A_{tz})e_{t}=\cos\theta\,e_{t}-\sin\theta\,e_{z}$, with both spatial lines $x$ and $y$ fixed. The rotor is a rotation of the pair (lepton, blue) and the identity on the other pair — the sharpest single example of "a plane rotor is a rotation in two lines and nothing elsewhere".
+**The reading.** $\exp(\theta A_{tz})e_{t}=\cos\theta\,e_{t}-\sin\theta\,\vec e_{z}$, with both spatial lines $x$ and $y$ fixed. The rotor is a rotation of the pair (lepton, blue) and the identity on the other pair — the sharpest single example of "a plane rotor is a rotation in two lines and nothing elsewhere".
 
 **The role.** $\bar X_{b}$ is the blue amplitude, charge $-\tfrac23$, mass $0$ above $M_{\mathrm{VR}}$, and its plane's bracket closes the third way, $[A_{tz},iS_{tz}]=-\tfrac23 iD+\tfrac23 d_{2}+\tfrac43 d_{3}$. The three closures are the three independent diagonal combinations of the corner and the two strong phases, so each leptoquark plane closes with the diagonal sector and no leptoquark plane closes with another.
 
@@ -222,7 +222,7 @@ $$
 
 **The entries.** $+i\sin\theta$ at $(t,z)$ and $(z,t)$, $\cos\theta$ on the turned pair, $1$ on the two spatial lines it does not use. The sixth and last of the heavy rotors.
 
-**The reading.** $\exp(\theta\,iS_{tz})e_{t}=\cos\theta\,e_{t}+i\sin\theta\,e_{z}$. With this rotor the six are complete and the count of heavy vectors is six, and the count is the number of arrays that move the lepton line without being the corner.
+**The reading.** $\exp(\theta\,iS_{tz})e_{t}=\cos\theta\,e_{t}+i\sin\theta\,\vec e_{z}$. With this rotor the six are complete and the count of heavy vectors is six, and the count is the number of arrays that move the lepton line without being the corner.
 
 **The role.** $X_{b}$ is the blue amplitude, and the six it completes are the only set that moves the lepton line: six rotors, one mass, three spatial lines, two amplitudes, and six charges that sum to zero. Above $M_{\mathrm{VR}}$ that mass is zero, like the other nine. The rotor language adds one fact to the ledger's: all six have the same $\cos$ and the same $\sin$, so the six are degenerate by the shape of the rotor and not by a symmetry of any potential.
 
@@ -248,7 +248,7 @@ $$
 
 **The entries.** Two $1$s on the lines outside the plane, the $\cos\theta$ pair on red and green, and the $\pm\sin\theta$ pair between them. The lepton line carries a $1$ and so does the blue line, and those two $1$s are the article's statement that the strong group leaves the lepton alone.
 
-**The reading.** $\exp(\theta A_{xy})e_{x}=\cos\theta\,e_{x}-\sin\theta\,e_{y}$ with $e_{t}=e_{t}$ and $e_{z}=e_{z}$: a rotation of the three lines read inside the quartet. At $\theta=\pi$ the rotor is the sign flip on the red–green plane, $\operatorname{diag}(1,-1,-1,1)$, which is an involution of the group and not only a rotation of a plane: applied twice it gives the identity, and it is the element of order two a reader meets again at the centre.
+**The reading.** $\exp(\theta A_{xy})\vec e_{x}=\cos\theta\,\vec e_{x}-\sin\theta\,\vec e_{y}$ with $e_{t}=e_{t}$ and $\vec e_{z}=\vec e_{z}$: a rotation of the three lines read inside the quartet. At $\theta=\pi$ the rotor is the sign flip on the red–green plane, $\operatorname{diag}(1,-1,-1,1)$, which is an involution of the group and not only a rotation of a plane: applied twice it gives the identity, and it is the element of order two a reader meets again at the centre.
 
 **The role.** $g_{1}$ is a cell of the red–green plane, and its rotor is a symmetry of the vacuum in the exact sense of the comparison above: $[A_{xy},D]=0$, so $R_{A_{xy}}(\theta)Ξ_{0}R_{A_{xy}}(\theta)^{-1}=Ξ_{0}$ for every $\theta$. The rotor is the local transformation of the unbroken strong group, and the zero mass is that sentence and not a separate computation.
 
@@ -268,7 +268,7 @@ $$
 
 **The entries.** The same four cells, one $i$ on each off-diagonal entry, and the same two $1$s. Unitary and complex; real at the half-turns, where it equals $g_{1}$'s rotor.
 
-**The reading.** $\exp(\theta\,iS_{xy})e_{x}=\cos\theta\,e_{x}+i\sin\theta\,e_{y}$: the same rotation with the moved amplitude phased, and the circular lines $e_{x}\pm ie_{y}$ are multiplied by $e^{\mp i\theta}$.
+**The reading.** $\exp(\theta\,iS_{xy})\vec e_{x}=\cos\theta\,\vec e_{x}+i\sin\theta\,\vec e_{y}$: the same rotation with the moved amplitude phased, and the circular lines $\vec e_{x}\pm i\vec e_{y}$ are multiplied by $e^{\mp i\theta}$.
 
 **The role.** $g_{2}$ is the second cell of the red–green plane, and the pair $\{g_{1},g_{2}\}$ is one complex strong field: the two rotors differ by the $i$ on the off-diagonal pair, which is the statement that the two arrays are the two amplitudes of one cell pair. A spatial plane contributes one complex field and not two real ones, which is why the six off-diagonal spatial arrays carry three complex strong fields, one per plane.
 
@@ -288,7 +288,7 @@ $$
 
 **The entries.** $+\sin\theta$ at $(x,z)$, $-\sin\theta$ at $(z,x)$, $\cos\theta$ on red and blue, $1$ on the lepton and green lines. The middle of the three spatial planes, and the one whose star carries the minus, $\star A_{xz}=-A_{ty}$.
 
-**The reading.** $\exp(\theta A_{xz})e_{x}=\cos\theta\,e_{x}-\sin\theta\,e_{z}$ with the lepton and green lines fixed. At $\theta=0.4$ the image of $e_{x}$ is $(0,\,0.9211,\,0,\,-0.3894)$, real, orthogonal, and confined to the spatial block.
+**The reading.** $\exp(\theta A_{xz})\vec e_{x}=\cos\theta\,\vec e_{x}-\sin\theta\,\vec e_{z}$ with the lepton and green lines fixed. At $\theta=0.4$ the image of $\vec e_{x}$ is $(0,\,0.9211,\,0,\,-0.3894)$, real, orthogonal, and confined to the spatial block.
 
 **The role.** $g_{4}$, the real cell of the red–blue plane, massless by the same commutator. Its bracket with its own imaginary partner gives a difference of two frame directions and not a single one, $[A_{xz},iS_{xz}]=2i(E_{xx}-E_{zz})=2i(M_{x}-M_{z})$: the middle spatial plane sees both directions of the spatial block's Cartan, which is why the spatial block's three brackets are $2i(M_{x}-M_{y})$, $2i(M_{x}-M_{z})$ and $2i(M_{y}-M_{z})$ and not three copies of one.
 
@@ -308,7 +308,7 @@ $$
 
 **The entries.** $+i\sin\theta$ at $(x,z)$ and $(z,x)$, $\cos\theta$ on the two turned lines, $1$ on the lepton and green lines. **Unitary, and real at $\theta=\pi$.**
 
-**The reading.** $\exp(\theta\,iS_{xz})e_{x}=\cos\theta\,e_{x}+i\sin\theta\,e_{z}$: **the phasing of the red–blue plane**, and the second of the three complex group rotations.
+**The reading.** $\exp(\theta\,iS_{xz})\vec e_{x}=\cos\theta\,\vec e_{x}+i\sin\theta\,\vec e_{z}$: **the phasing of the red–blue plane**, and the second of the three complex group rotations.
 
 **The role.** $g_{5}$ is the second cell of the red–blue plane, massless and unbroken. The spatial block's rotor content is therefore three real rotations, three complex rotations and two diagonal phases, and only the first three are rotations of the quartet — a reader who expects eight rotation angles finds six turns and two phases.
 
@@ -328,7 +328,7 @@ $$
 
 **The entries.** $+\sin\theta$ at $(y,z)$, $-\sin\theta$ at $(z,y)$, $\cos\theta$ on green and blue, and the $1$s on the lepton and red lines. The only plane of the six that leaves the red line and the lepton line as $1$s, and $\star A_{yz}=+A_{tx}$.
 
-**The reading.** $\exp(\theta A_{yz})e_{y}=\cos\theta\,e_{y}-\sin\theta\,e_{z}$. The rotor is a rotation of the last pair of indices, and its half-turn is the sign flip on that pair.
+**The reading.** $\exp(\theta A_{yz})\vec e_{y}=\cos\theta\,\vec e_{y}-\sin\theta\,\vec e_{z}$. The rotor is a rotation of the last pair of indices, and its half-turn is the sign flip on that pair.
 
 **The role.** $g_{6}$, the real cell of the green–blue plane, massless. Its bracket with its partner is the third of the three differences, $[A_{yz},iS_{yz}]=2i(E_{yy}-E_{zz})=2i(M_{y}-M_{z})$, and the three brackets together are the whole diagonal content of the spatial block.
 
@@ -348,7 +348,7 @@ $$
 
 **The entries.** $+i\sin\theta$ at $(y,z)$ and $(z,y)$, $\cos\theta$ on green and blue, $1$ on the lepton and red lines. The sixth and last off-diagonal spatial rotor.
 
-**The reading.** $\exp(\theta\,iS_{yz})e_{y}=\cos\theta\,e_{y}+i\sin\theta\,e_{z}$. With it the six off-diagonal spatial rotors are complete, three planes and two amplitudes each, and the count is the nine cells of the spatial block minus the trace.
+**The reading.** $\exp(\theta\,iS_{yz})\vec e_{y}=\cos\theta\,\vec e_{y}+i\sin\theta\,\vec e_{z}$. With it the six off-diagonal spatial rotors are complete, three planes and two amplitudes each, and the count is the nine cells of the spatial block minus the trace.
 
 **The role.** $g_{7}$ is a cell of the green–blue plane, and the six off-diagonal rotors plus the two diagonals below are the eight: eight rotors, each fixing the lepton line, each commuting with $D$, each massless at every step of the chain. Below $M_{\mathrm{VR}}$ the eight are the connections of an unbroken $\mathrm{SU}(3)$; above it they are a set of directions and no group is local.
 

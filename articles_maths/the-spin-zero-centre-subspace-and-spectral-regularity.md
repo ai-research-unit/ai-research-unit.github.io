@@ -90,16 +90,16 @@ So the element is the scalar $\lambda$ and nothing else. There is one eigenvalue
 
 ## The Centre Is Not the Whole Degenerate Cone
 
-**A degenerate element outside the centre.** Let $\vec u_{\mathrm r}$ be a unit real axis and $\vec u_2,\vec u_3$ an oriented orthonormal pair completing it. The element
+**A degenerate element outside the centre.** Let $\vec u_{\mathrm r}$ be a unit real axis and $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented orthonormal pair completing it. The element
 
 $$
-N_{\mathrm d}=\vec u_2-i\vec u_3
+N_{\mathrm d}=\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}
 $$
 
 is not central, and it is spectrally degenerate:
 
 $$
-N_{\mathrm d}^{2}=\vec u_2^{2}-\vec u_3^{2}-i\bigl(\vec u_2\vec u_3+\vec u_3\vec u_2\bigr)=-e_t+e_t-0=0 ,
+N_{\mathrm d}^{2}=\vec u_{\mathrm r2}^{2}-\vec u_{\mathrm r3}^{2}-i\bigl(\vec u_{\mathrm r2}\vec u_{\mathrm r3}+\vec u_{\mathrm r3}\vec u_{\mathrm r2}\bigr)=-e_t+e_t-0=0 ,
 $$
 
 because the two pure units anticommute and each squares to $-e_t$. Its vector part is nonzero and its square is zero, so it is a degenerate element that is not in the centre.
@@ -128,7 +128,7 @@ $$
 
 ## Summary
 
-Every element of the centre is spectrally degenerate: its vector part vanishes, $B^{2}=0$, and its spectrum is the single value $\lambda$ with multiplicity two. The relation satisfied by a central element is of degree one, so the double eigenvalue is the multiplicity of the space and not a defect of the element. The centre is not the whole degenerate cone, since the element $\vec u_2-i\vec u_3$ is degenerate and noncentral; it is exactly the degenerate part on which the vector part vanishes. Away from the origin the centre lies in the sector $\Sigma_{10}$, the sector of the norm-regular and spectrally degenerate elements.
+Every element of the centre is spectrally degenerate: its vector part vanishes, $B^{2}=0$, and its spectrum is the single value $\lambda$ with multiplicity two. The relation satisfied by a central element is of degree one, so the double eigenvalue is the multiplicity of the space and not a defect of the element. The centre is not the whole degenerate cone, since the element $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ is degenerate and noncentral; it is exactly the degenerate part on which the vector part vanishes. Away from the origin the centre lies in the sector $\Sigma_{10}$, the sector of the norm-regular and spectrally degenerate elements.
 
 ## The Boxed Summary
 
@@ -156,8 +156,8 @@ Every element of the centre is spectrally degenerate: its vector part vanishes, 
 | spectral-regular | $B^{2}\neq0$ |
 | $\mathcal S=\{B^{2}=0\}$ | the spectral-degenerate cone |
 | $\mathbb{C}e_t$ | the centre, the closure of the carrier |
-| $\vec u_{\mathrm r},\vec u_2,\vec u_3$ | a unit real axis and an oriented orthonormal pair completing it |
-| $\vec u_2-i\vec u_3$ | a degenerate noncentral element, of square zero |
+| $\vec u_{\mathrm r},\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a unit real axis and an oriented orthonormal pair completing it |
+| $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | a degenerate noncentral element, of square zero |
 | $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 
 ## Further Reading

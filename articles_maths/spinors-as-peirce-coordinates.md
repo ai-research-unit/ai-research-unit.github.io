@@ -99,14 +99,14 @@ for a declared unit imaginary direction $\vec u$, and each part is an elementary
 
 ## The Two Corners as a Qubit
 
-**The two Peirce components of a Dirac spinor are the two corners of a two-level system.** With the declared direction $\vec u_{\mathrm r}$ and the oriented pair $\vec u_2,\vec u_3$, the four Peirce elements act on the two components as the four matrix units act on a column; the two diagonal corners carry the weights and the two mixed corners carry the coherences.
+**The two Peirce components of a Dirac spinor are the two corners of a two-level system.** With the declared direction $\vec u_{\mathrm r}$ and the oriented pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$, the four Peirce elements act on the two components as the four matrix units act on a column; the two diagonal corners carry the weights and the two mixed corners carry the coherences.
 
 | from the corners | element | type | what it is |
 |---|---|---|---|
 | the two diagonal corners | $\tilde\Pi_{\mathrm{id},\pm}$ | Hermitian, idempotent | the two populations along $\vec u_{\mathrm r}$ |
-| the symmetric part of the mixed corners | $\tfrac12 i\vec u_3$ | Hermitian | the real part of the coherence |
-| the antisymmetric part of the mixed corners | $\tfrac12\vec u_2$ | anti-Hermitian | the generator that exchanges the two populations |
-| $i$ times the antisymmetric part | $\tfrac12 i\vec u_2$ | Hermitian | the imaginary part of the coherence |
+| the symmetric part of the mixed corners | $\tfrac12 i\vec u_{\mathrm r3}$ | Hermitian | the real part of the coherence |
+| the antisymmetric part of the mixed corners | $\tfrac12\vec u_{\mathrm r2}$ | anti-Hermitian | the generator that exchanges the two populations |
+| $i$ times the antisymmetric part | $\tfrac12 i\vec u_{\mathrm r2}$ | Hermitian | the imaginary part of the coherence |
 
 **The pure states are the idempotents.** The normalized states are $\tilde\rho=\tfrac12(e_t+i\vec s)$ with $\lvert\vec s\rvert\le1$; purity is $\lvert\vec s\rvert=1$, and then $\tilde\rho=\tfrac12(e_t+i\vec u)=\tilde\Pi_{\mathrm{id},+}(\vec u)$ exactly. So the pure states are the Peirce idempotents, they fill the sphere and not the ball, the axis is the Bloch vector of $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and $\tilde\Pi_{\mathrm{id},-}$ is the antipodal pure state. A Peirce basis is therefore a pair of antipodal pure states together with the two coherences between them, and the family of Peirce bases is indexed by the sphere of axes times the circle of frames.
 
@@ -116,14 +116,14 @@ for a declared unit imaginary direction $\vec u$, and each part is an elementary
 |---|---|---|
 | $e_t$ | $1$ | $1$ |
 | $\tfrac12 i\vec u_{\mathrm r}$ | $+\tfrac12$ | $-\tfrac12$ |
-| $\tfrac12 i\vec u_2$ | $0$ | $0$ |
-| $\tfrac12 i\vec u_3$ | $0$ | $0$ |
+| $\tfrac12 i\vec u_{\mathrm r2}$ | $0$ | $0$ |
+| $\tfrac12 i\vec u_{\mathrm r3}$ | $0$ | $0$ |
 
 The axis observable separates the two populations with the values $\pm\tfrac12$, and the two transverse observables are blind to both: their expectation vanishes on either eigenstate, because they are orthogonal to the axis. They are the observables that respond to a superposition and not to a population.
 
-**The coherences are not populations.** $\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\pm}\vec\Pi_{\mathrm{nil},\mp\pm}\bigr)=0$ on both signs, and the mixed elements are never Hermitian, so they are not observables and carry no weight of their own. The two Hermitian combinations of them, $\tfrac12i\vec u_2$ and $\tfrac12i\vec u_3$, do.
+**The coherences are not populations.** $\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\pm}\vec\Pi_{\mathrm{nil},\mp\pm}\bigr)=0$ on both signs, and the mixed elements are never Hermitian, so they are not observables and carry no weight of their own. The two Hermitian combinations of them, $\tfrac12i\vec u_{\mathrm r2}$ and $\tfrac12i\vec u_{\mathrm r3}$, do.
 
-**The two transverse observables cannot be sharp together.** With $h_k:=\tfrac12i\vec u_k$ and $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$,
+**The two transverse observables cannot be sharp together.** With $h_k:=\tfrac12i\vec u_k$ and $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$,
 
 $$
 h_k^{2}=\tfrac14e_t,\qquad \{h_j,h_k\}=0\ (j\neq k),\qquad [h_1,h_2]=i\,h_3,\quad [h_2,h_3]=i\,h_1,\quad [h_3,h_1]=i\,h_2 ,

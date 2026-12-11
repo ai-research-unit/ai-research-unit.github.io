@@ -27,7 +27,7 @@ The framework's contribution is structural, and is stated at the outset.
 
 **The fifth basis operator, written as an action.** The fifth basis operator is the composite of the four frame basis operators, applied in the order $z,y,x,t$ with the basis operator of $z$ innermost. Written as actions, and with the four factors of $i$ reduced by $i^4=+1$, the composite is
 $$
-Q\ \xrightarrow{\ z\ }\ i\,e_zQ\,\vec e_y\ \xrightarrow{\ y\ }\ \vec e_xQ\ \xrightarrow{\ x\ }\ -i\,Q\,\vec e_y\ \xrightarrow{\ t\ }\ -Q\,\vec e_z ,
+Q\ \xrightarrow{\ z\ }\ i\,\vec e_zQ\,\vec e_y\ \xrightarrow{\ y\ }\ \vec e_xQ\ \xrightarrow{\ x\ }\ -i\,Q\,\vec e_y\ \xrightarrow{\ t\ }\ -Q\,\vec e_z ,
 $$
 the arrow labelled by a coordinate being the frame basis operator of that coordinate. The composite collapses to a single right multiplication, $Q\mapsto-Q\vec e_z$, and the basis operator multiplies on the right by $-i\vec e_z$. So the basis operator is $i$ times the fifth basis operator, which is how the corpus states it (*Special Element Conventions*, §*The Value Convention*). That relation is what places the anomaly's density inside the framework rather than beside it.
 

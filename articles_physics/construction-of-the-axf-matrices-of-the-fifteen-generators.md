@@ -331,10 +331,10 @@ The table has two behaviours, not six. A real array has a real orthogonal expone
 
 **One exponential, exactly.** For the real planes and the six arrays of $\mathfrak{so}(4)$ there is a closed form, and the two differ by the half:
 $$
-\exp\bigl(\theta A_{tx}\bigr)e_t=\cos\theta\,e_t-\sin\theta\,e_x,\qquad
-\exp\bigl(\theta T_{L,x}\bigr)e_t=\cos\tfrac{\theta}{2}\,e_t+\sin\tfrac{\theta}{2}\,e_x .
+\exp\bigl(\theta A_{tx}\bigr)e_t=\cos\theta\,e_t-\sin\theta\,\vec e_x,\qquad
+\exp\bigl(\theta T_{L,x}\bigr)e_t=\cos\tfrac{\theta}{2}\,e_t+\sin\tfrac{\theta}{2}\,\vec e_x .
 $$
-**At $\theta=0.4$ the first gives $(0.921061,\,-0.389418,\,0,\,0)$**, and $\exp(\theta A_{tx})$ fixes $e_y$ and $e_z$. The half-angle in the second is the half in the definition of $T_{L,x}$ and nothing else. $T_{L,x}$ turns both its planes by $\tfrac{\theta}{2}$ in the same sense; $T_{R,x}$ turns $\{t,x\}$ by $\tfrac{\theta}{2}$ and $\{y,z\}$ by $-\tfrac{\theta}{2}$.
+**At $\theta=0.4$ the first gives $(0.921061,\,-0.389418,\,0,\,0)$**, and $\exp(\theta A_{tx})$ fixes $\vec e_y$ and $\vec e_z$. The half-angle in the second is the half in the definition of $T_{L,x}$ and nothing else. $T_{L,x}$ turns both its planes by $\tfrac{\theta}{2}$ in the same sense; $T_{R,x}$ turns $\{t,x\}$ by $\tfrac{\theta}{2}$ and $\{y,z\}$ by $-\tfrac{\theta}{2}$.
 
 ### The Gram, and the Three Entries That Are Not Orthogonal
 

@@ -14,7 +14,7 @@ The family is infinite, and this is the point of the article. There is a plane f
 
 **The answer in one line.** The plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, the minimal left ideals $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$, and their sum, the algebra itself.
 
-Nothing below is a statement of physics. The elements are written $X,Y$; the units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_k^{2}=-e_t$; $*$ is the Hermitian conjugation and ${}^{\natural}$ the natural conjugation; $G=\mathrm{U}(2)$ is the group of unitary elements; and $\vec u_{\mathrm r}$ is a unit real axis, with $\vec u_2,\vec u_3$ an oriented orthonormal pair completing it.
+Nothing below is a statement of physics. The elements are written $X,Y$; the units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_k^{2}=-e_t$; $*$ is the Hermitian conjugation and ${}^{\natural}$ the natural conjugation; $G=\mathrm{U}(2)$ is the group of unitary elements; and $\vec u_{\mathrm r}$ is a unit real axis, with $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ an oriented orthonormal pair completing it.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
@@ -69,10 +69,10 @@ and the spin is the largest weight, $s=\tfrac12$. The identity reads $2s+1=2=\di
 **The failure.** The plane is invariant under the rotations about its own axis and under no others. Left multiplication by the transverse axis sends $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ out of the plane:
 
 $$
-\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\notin\Sigma(\vec u_{\mathrm r}).
+\vec u_{\mathrm r1}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\notin\Sigma(\vec u_{\mathrm r}).
 $$
 
-The product has a component along $\vec u_3\tilde\Pi_{\mathrm{id},+}$, and that component is not a complex multiple of the idempotent.
+The product has a component along $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$, and that component is not a complex multiple of the idempotent.
 
 **What this means.** Read strictly, the plane is a carrier for the circle of rotations about its axis, and not for the group. The defect is repaired by the closure, and the repair is the content of the next two sections. This is the one place among the three carriers where the carrier and the group do not match, and it is why the spin-half case has two closures while the other two have one.
 
@@ -82,7 +82,7 @@ The product has a component along $\vec u_3\tilde\Pi_{\mathrm{id},+}$, and that 
 
 $$
 S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})
-=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec u_2\tilde\Pi_{\mathrm{id},+}\bigr\},
+=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec u_{\mathrm r1}\tilde\Pi_{\mathrm{id},+}\bigr\},
 $$
 
 of real dimension $4$ and complex dimension $2$. The plane is one complex line of the ideal; the transverse direction gives the second, and the two together are the ideal.
@@ -129,7 +129,7 @@ so the family is indexed by the real projective plane and it is infinite.
 
 **Why a second construction.** The two closures above start from the idempotent: the plane is the complex line through $\tilde\Pi_{\mathrm{id},+}$, and the two minimal left ideals are the ones it cuts out. The same three spaces are built from the oriented orthonormal frame alone, with no idempotent in the construction: the frame supplies one Hermitian axis element, and the three spaces are its eigenspaces under left and right multiplication. This section gives that construction, the matrix between the two coordinate systems, and the reason the corpus writes physics in the frame. It is isolated on purpose: nothing before or after it uses the orthonormal frame as a basis.
 
-**The frame.** Let $\vec u_{\mathrm r}$ be the axis and let $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ be the right-handed pair completing it, $\vec u_{\mathrm r}\times\vec u_{\mathrm r1}=\vec u_{\mathrm r2}$. The pair is written $\vec u_2,\vec u_3$ in *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*; it is the same pair. The four elements
+**The frame.** Let $\vec u_{\mathrm r}$ be the axis and let $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ be the right-handed pair completing it, $\vec u_{\mathrm r}\times\vec u_{\mathrm r1}=\vec u_{\mathrm r2}$. The maths corpus numbers the frame from the axis, so the same pair is written $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ there, with $\vec u_{\mathrm r1}:=\vec u_{\mathrm r}$; the passage is $\vec u_{\mathrm r1}^{\mathrm{phys}}=\vec u_{\mathrm r2}$ and $\vec u_{\mathrm r2}^{\mathrm{phys}}=\vec u_{\mathrm r3}$ (*The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*). The four elements
 
 $$
 e_t,\qquad i\vec u_{\mathrm r},\qquad i\vec u_{\mathrm r1},\qquad i\vec u_{\mathrm r2}
@@ -220,7 +220,7 @@ The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\
 |---|---|
 | $\mathbb{B}$ | the biquaternion algebra, real, of dimension $8$ |
 | $\vec u_{\mathrm r}$ | a unit real axis, the parameter of the family |
-| $\vec u_2,\vec u_3$; $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ | an oriented orthonormal pair completing the axis, written $\vec u_2,\vec u_3$ in §*The Basis at an Axis* and $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ where the frame is the subject |
+| $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ (physics), $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ (maths, with $\vec u_{\mathrm r1}:=\vec u_{\mathrm r}$) | an oriented orthonormal pair completing the axis, in the two numberings, related by $\vec u_{\mathrm r1}^{\mathrm{phys}}=\vec u_{\mathrm r2}$, $\vec u_{\mathrm r2}^{\mathrm{phys}}=\vec u_{\mathrm r3}$ |
 | $\theta$ | the rotation angle, twice the rotor angle |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis, a Peirce basis |
 | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, $\dim_\mathbb{R}=2$ |

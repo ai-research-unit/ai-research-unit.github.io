@@ -118,7 +118,7 @@ The identity is independent of the basis: a change of basis conjugates the coord
 
 ## The Basis at an Axis
 
-**The explicit basis.** Let $\vec u_{\mathrm r}$ be a real unit axis and $\vec u_2,\vec u_3$ an oriented orthonormal pair completing it, $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$. The family of §*Definition* is
+**The explicit basis.** Let $\vec u_{\mathrm r}$ be a real unit axis and $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented orthonormal pair completing it, $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$. The family of §*Definition* is
 
 $$
 \tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r}),
@@ -128,17 +128,17 @@ and the Peirce basis of the family is
 
 $$
 \boxed{\;\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r}),\qquad
-\vec\Pi_{\mathrm{nil},+}=\tfrac12(\vec u_2+i\vec u_3),\qquad
-\vec\Pi_{\mathrm{nil},-}=\tfrac12(-\vec u_2+i\vec u_3),\qquad
+\vec\Pi_{\mathrm{nil},+}=\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),\qquad
 \tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})\;}
 $$
 
-The two idempotents carry the tilde because they have a scalar part; the two nilpotents carry the arrow and no tilde because they are pure. Note the shape of the pair: the two nilpotents **share their imaginary part and carry opposite real parts**, so the pair is not $\tfrac12(\vec u_2\pm i\vec u_3)$.
+The two idempotents carry the tilde because they have a scalar part; the two nilpotents carry the arrow and no tilde because they are pure. Note the shape of the pair: the two nilpotents **share their imaginary part and carry opposite real parts**, so the pair is not $\tfrac12(\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3})$.
 
 **The star of a nilpotent is the other nilpotent.** The star is antilinear, reverses the sign of a real pure element and leaves the vector inside the $i$ alone:
 
 $$
-\vec\Pi_{\mathrm{nil},+}^{*}=\tfrac12(-\vec u_2+i\vec u_3)=\vec\Pi_{\mathrm{nil},-}.
+\vec\Pi_{\mathrm{nil},+}^{*}=\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})=\vec\Pi_{\mathrm{nil},-}.
 $$
 
 This is the Hermitian normalization of §*The Indefinite Form* realized: for a nonzero $u\in\mathbb{B}_{+-}$ the product $uu^{*}$ is a positive multiple of $\tilde\Pi_{\mathrm{id},+}$, and rescaling $u$ so that $uu^{*}=\tilde\Pi_{\mathrm{id},+}$ forces the partner to be $u^{*}$.
@@ -146,9 +146,27 @@ This is the Hermitian normalization of §*The Indefinite Form* realized: for a n
 | element | form | corner | star |
 |---|---|---|---|
 | $\tilde\Pi_{\mathrm{id},+}$ | $\tfrac12(e_t+i\vec u_{\mathrm r})$ | $\mathbb{B}_{++}$ | fixed |
-| $\vec\Pi_{\mathrm{nil},+}$ | $\tfrac12(\vec u_2+i\vec u_3)$ | $\mathbb{B}_{+-}$ | $\vec\Pi_{\mathrm{nil},-}$ |
-| $\vec\Pi_{\mathrm{nil},-}$ | $\tfrac12(-\vec u_2+i\vec u_3)$ | $\mathbb{B}_{-+}$ | $\vec\Pi_{\mathrm{nil},+}$ |
+| $\vec\Pi_{\mathrm{nil},+}$ | $\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$ | $\mathbb{B}_{+-}$ | $\vec\Pi_{\mathrm{nil},-}$ |
+| $\vec\Pi_{\mathrm{nil},-}$ | $\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$ | $\mathbb{B}_{-+}$ | $\vec\Pi_{\mathrm{nil},+}$ |
 | $\tilde\Pi_{\mathrm{id},-}$ | $\tfrac12(e_t-i\vec u_{\mathrm r})$ | $\mathbb{B}_{--}$ | fixed |
+
+**The four units are a joint eigenbasis of the two multipliers.** The axis acts on the left and on the right with the signs of the two indices,
+
+$$
+i\vec u_{\mathrm r}\,\tilde\Pi_{\mathrm{id},\pm}=\pm\tilde\Pi_{\mathrm{id},\pm},\qquad
+\tilde\Pi_{\mathrm{id},\pm}\,i\vec u_{\mathrm r}=\pm\tilde\Pi_{\mathrm{id},\pm},
+$$
+
+so on a corner $\mathbb{B}_{\varsigma\varsigma'}$ one has $L_{i\vec u_{\mathrm r}}X=\varsigma X$ and $R_{i\vec u_{\mathrm r}}X=\varsigma'X$, and the four units above are simultaneously diagonal for both operators. The two eigenvalues are the two Peirce indices, and the weights of the rotor group are their halves, $\lambda_L=\tfrac{\varsigma}{2}$ and $\lambda_R=\tfrac{\varsigma'}{2}$, with the conjugation reading $\tfrac{\varsigma-\varsigma'}{2}$:
+
+| unit | $(\varsigma,\varsigma')$ | $\lambda_L$ | $\lambda_R$ | $\lambda_{\mathrm{Ad}}$ |
+|---|---|---|---|---|
+| $\tilde\Pi_{\mathrm{id},+}$ | $(+,+)$ | $+\tfrac12$ | $+\tfrac12$ | $0$ |
+| $\vec\Pi_{\mathrm{nil},+}$ | $(+,-)$ | $+\tfrac12$ | $-\tfrac12$ | $+1$ |
+| $\vec\Pi_{\mathrm{nil},-}$ | $(-,+)$ | $-\tfrac12$ | $+\tfrac12$ | $-1$ |
+| $\tilde\Pi_{\mathrm{id},-}$ | $(-,-)$ | $-\tfrac12$ | $-\tfrac12$ | $0$ |
+
+This is why one basis carries both spins: the one-sided readings give the string $+\tfrac12,+\tfrac12,-\tfrac12,-\tfrac12$ twice over, and the two-sided reading gives $+1,0,0,-1$. The table, the proof and the two readings are [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html).
 
 **The multiplication table is the matrix-unit table.**
 
@@ -170,11 +188,11 @@ $$
 \tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}.
 $$
 
-The last line is the corner rule read at the two mixed units. Nilpotence is one line: $\vec u_2\vec u_3=\vec u_{\mathrm r}$ and $\vec u_3\vec u_2=-\vec u_{\mathrm r}$, so
+The last line is the corner rule read at the two mixed units. Nilpotence is one line: $\vec u_{\mathrm r2}\vec u_{\mathrm r3}=\vec u_{\mathrm r}$ and $\vec u_{\mathrm r3}\vec u_{\mathrm r2}=-\vec u_{\mathrm r}$, so
 
 $$
-\vec\Pi_{\mathrm{nil},+}^{2}=\tfrac14\bigl(\vec u_2+i\vec u_3\bigr)^{2}
-=\tfrac14\bigl(\vec u_2^{2}-\vec u_3^{2}+i(\vec u_2\vec u_3+\vec u_3\vec u_2)\bigr)
+\vec\Pi_{\mathrm{nil},+}^{2}=\tfrac14\bigl(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}\bigr)^{2}
+=\tfrac14\bigl(\vec u_{\mathrm r2}^{2}-\vec u_{\mathrm r3}^{2}+i(\vec u_{\mathrm r2}\vec u_{\mathrm r3}+\vec u_{\mathrm r3}\vec u_{\mathrm r2})\bigr)
 =\tfrac14\bigl(-e_t+e_t+i(\vec u_{\mathrm r}-\vec u_{\mathrm r})\bigr)=0 .
 $$
 
@@ -191,8 +209,8 @@ and the two mixed corners are the two real planes transverse to the axis.
 
 $$
 \vec u_{\mathrm r}=-i\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr),\qquad
-\vec u_2=\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-},\qquad
-\vec u_3=-i\bigl(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}\bigr),
+\vec u_{\mathrm r2}=\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-},\qquad
+\vec u_{\mathrm r3}=-i\bigl(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}\bigr),
 $$
 
 so an **ordered** Peirce basis of the Hermitian family is the same datum as an oriented orthonormal frame. Without the order, the axis alone is recovered and the pair is free up to the frame group of §*The Indefinite Form*: a Peirce basis is an orbit and not a point.
@@ -286,7 +304,7 @@ The product and the determinant are unchanged: the same element is read in anoth
 
 **The parameter count is the point.** The axis is two parameters and the transverse pair adds one, so a Peirce basis is three parameters — exactly $\dim SO(3)$, hence exactly a rotor up to the sign $\pm e_t$. The axis fixes two of the rotor's three parameters and the phase is the third: the basis is what a rotor produces, and the rotor is the change of basis, as *Biquaternion Versors and the Orthogonal Group*, §*The Adjoint Action on the Peirce Data* shows.
 
-**What is canonical is the circle, not a point of it.** Given the axis, $i\vec u$ is Hermitian for every unit $\vec u$ perpendicular to it, so the axis determines a circle of observables; the basis picks an orthonormal pair out of the circle, equivalently a line. No member of the circle is distinguished and none can be: the stabilizer of the axis in the rotor group is the rotation about it, $SO(2)$, and it acts transitively on the circle, so a canonical pair would be a fixed point of a transitive action. What the axis alone gives is the plane $\mathrm{span}(e_t,i\vec u_{\mathrm r})$ — the populations — and the plane $\mathrm{span}(i\vec u_2,i\vec u_3)$ — the phases — as a plane; the basis adds the choice of a point of the circle in the second.
+**What is canonical is the circle, not a point of it.** Given the axis, $i\vec u$ is Hermitian for every unit $\vec u$ perpendicular to it, so the axis determines a circle of observables; the basis picks an orthonormal pair out of the circle, equivalently a line. No member of the circle is distinguished and none can be: the stabilizer of the axis in the rotor group is the rotation about it, $SO(2)$, and it acts transitively on the circle, so a canonical pair would be a fixed point of a transitive action. What the axis alone gives is the plane $\mathrm{span}(e_t,i\vec u_{\mathrm r})$ — the populations — and the plane $\mathrm{span}(i\vec u_{\mathrm r2},i\vec u_{\mathrm r3})$ — the phases — as a plane; the basis adds the choice of a point of the circle in the second.
 
 **The ladder read from a root instead of an axis.** The table starts at the axis because a Hermitian family is the family this article builds. A general root of $+1$ supplies its pair directly, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$, with no axis and no sign choice, and the ladder is then read from the root. At a purely imaginary root the root is the axis, two parameters, and the transverse pair is the same circle as the unimodular frame group, so the third rung is the one above; at a non-Hermitian root the root carries four parameters and the frame $\vec e_3=\vec\zeta/r$, $\vec e_2=\vec\zeta'/s$, $\vec e_1=\vec e_2\times\vec e_3$ is fixed by it, so the third rung closes and the basis is canonical. The two cases, and the criterion that produces the elements from the coefficients, are *The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra*.
 

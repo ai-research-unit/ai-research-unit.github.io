@@ -62,7 +62,7 @@ $$
 
 So $T_{c,3}$ spans $xx$ and $yy$, $T_{c,8}$ spans all three spatial cells, and $B-L$ spans all four; the names are the conventional basis and the cells are the raw directions, and what is one per cell is the count: four diagonal cells, one trace removed, three generators.
 
-The labels are the corpus's four algebra labels: $t$ is $e_t$, the temporal unit, and $x,y,z$ are $e_x,e_y,e_z$, so the $t$ row is the temporal line and the change of letter is declaration (A) and nothing more — the lepton line is the temporal line.
+The labels are the corpus's four algebra labels: $t$ is $e_t$, the temporal unit, and $x,y,z$ are $\vec e_x,\vec e_y,\vec e_z$, so the $t$ row is the temporal line and the change of letter is declaration (A) and nothing more — the lepton line is the temporal line.
 
 The corner is forced, and that is charge quantisation: read the diagonal cells as the four eigenvalues of $D=M_x+M_y+M_z$, so the grid's diagonal is
 

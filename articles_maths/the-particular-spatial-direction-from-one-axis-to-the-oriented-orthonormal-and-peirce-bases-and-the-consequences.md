@@ -127,6 +127,14 @@ S_\pm=\ker\bigl(R_{i\vec u_{\mathrm r1}}\mp1\bigr),\qquad
 \mathbb{B}_{\varsigma\varsigma'}=\ker\bigl(L_{i\vec u_{\mathrm r1}}-\varsigma\bigr)\cap\ker\bigl(R_{i\vec u_{\mathrm r1}}-\varsigma'\bigr),\qquad \varsigma,\varsigma'=\pm1 .
 $$
 
+**The two signs in the kernels are two weights.** The equations above are spectral and not merely set-theoretic: $\varsigma$ is the eigenvalue of the left multiplier and $\varsigma'$ that of the right one, so the same axis that gives the four lines gives their four weights, $\lambda_L=\tfrac{\varsigma}{2}$ and $\lambda_R=\tfrac{\varsigma'}{2}$. The conjugation, which is left times the inverse right, reads their difference,
+
+$$
+\lambda_{\mathrm{Ad}}=\lambda_L-\lambda_R=\frac{\varsigma-\varsigma'}{2},
+$$
+
+so the diagonal corners carry the weight $0$ and the mixed ones $\pm1$. This is the sense in which one declared axis and one oriented basis serve both spins: the axis $\vec u_{\mathrm r1}$ is the same datum for the half-integral one-sided readings and for the integral two-sided one, and $L-R$ is the operator that converts one into the other. The per-unit table and the two readings are [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html).
+
 That reading, the base-change matrix between the two orders and the reason the corpus writes physics in the frame are §*The Closure Built from the Frame* of *The Spin-Half Biquaternion Space*; nothing below depends on it.
 
 **The frame is returned.** The oriented basis and the ordered Peirce basis determine each other. From the four Peirce elements,

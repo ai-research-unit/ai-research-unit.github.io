@@ -53,10 +53,10 @@ $$
 **The exponential.** A rotation of the red–green plane that fixes the other two lines,
 
 $$
-\exp(\theta A_{xy})e_x=\cos\theta\,e_x-\sin\theta\,e_y,\qquad \exp(\theta A_{xy})e_t=e_t,\qquad \exp(\theta A_{xy})e_z=e_z ,
+\exp(\theta A_{xy})\vec e_x=\cos\theta\,\vec e_x-\sin\theta\,\vec e_y,\qquad \exp(\theta A_{xy})e_t=e_t,\qquad \exp(\theta A_{xy})\vec e_z=\vec e_z ,
 $$
 
-and at $\theta=0.4$ the image of $e_x$ is $(0,\,0.9211,\,-0.3894,\,0)$. Real and orthogonal, so it is a rotation of the quartet and not a boost: [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) proves that no exponential of the fifteen arrays is a boost. The star carries it to the mixed plane, $\star A_{xy}=+A_{tz}$, and that is why the six planes split into three spatial and three mixed.
+and at $\theta=0.4$ the image of $\vec e_x$ is $(0,\,0.9211,\,-0.3894,\,0)$. Real and orthogonal, so it is a rotation of the quartet and not a boost: [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) proves that no exponential of the fifteen arrays is a boost. The star carries it to the mixed plane, $\star A_{xy}=+A_{tz}$, and that is why the six planes split into three spatial and three mixed.
 
 **The address.** The plane's two cells are the two orientations of one pair of rows, and a real plane is antisymmetric, so the pair of oriented cells is one rotation and not two particles. The address is written $r\bar g$ on one cell and $g\bar r$ on the other, and the two writings are the two signs of the same entry — which is the whole content of "a gluon carries a pair of indices": a pair, and not an ordered pair.
 
@@ -72,9 +72,9 @@ $$
 
 **The exponential.** A complex rotation of the same plane,
 $$
-\exp(\theta\, iS_{xy})e_x=\cos\theta\,e_x+i\sin\theta\,e_y ,
+\exp(\theta\, iS_{xy})\vec e_x=\cos\theta\,\vec e_x+i\sin\theta\,\vec e_y ,
 $$
-giving $(0,\,0.9211,\,0.3894i,\,0)$ at $\theta=0.4$, with $e_t$ and $e_z$ fixed. **Unitary and not orthogonal**: the image of a real unit vector has an imaginary part, so this exponential does not act on the real quartet. That is the $6+9$ split of the fifteen read on one plane, and it is the same split this article's eight carry: six real planes and two imaginary diagonals here, against six real planes, six imaginary planes and three imaginary diagonals there.
+giving $(0,\,0.9211,\,0.3894i,\,0)$ at $\theta=0.4$, with $e_t$ and $\vec e_z$ fixed. **Unitary and not orthogonal**: the image of a real unit vector has an imaginary part, so this exponential does not act on the real quartet. That is the $6+9$ split of the fifteen read on one plane, and it is the same split this article's eight carry: six real planes and two imaginary diagonals here, against six real planes, six imaginary planes and three imaginary diagonals there.
 
 **The address.** $g_{2}$ sits on the same pair of cells as $g_{1}$ and is the second amplitude of the same address. The pair $\{g_{1},g_{2}\}$ is one complex field, because the two arrays are conjugates under transpose-and-$i$: a plane contributes one complex field and not two real ones. The address is therefore one address with two phases, and the count of gluons is the count of addresses and not the count of cells.
 
@@ -108,7 +108,7 @@ $$
 
 **The exponential.** A rotation of the red–blue plane that fixes the lepton line and green,
 $$
-\exp(\theta A_{xz})e_x=\cos\theta\,e_x-\sin\theta\,e_z,\qquad \exp(\theta A_{xz})e_y=e_y ,
+\exp(\theta A_{xz})\vec e_x=\cos\theta\,\vec e_x-\sin\theta\,\vec e_z,\qquad \exp(\theta A_{xz})\vec e_y=\vec e_y ,
 $$
 giving $(0,\,0.9211,\,0,\,-0.3894)$ at $\theta=0.4$. The star sends it to the mixed plane through green, $\star A_{xz}=-A_{ty}$, with the minus sign that the Hodge star's cycle forces.
 
@@ -124,7 +124,7 @@ $$
 
 **The entries.** The same two cells, both $+i$. Imaginary symmetric, anti-Hermitian, trace zero, norm $2$, spectrum $0,0,\pm i$.
 
-**The exponential.** $\exp(\theta\, iS_{xz})e_x=\cos\theta\,e_x+i\sin\theta\,e_z$, giving $(0,\,0.9211,\,0,\,0.3894i)$ at $\theta=0.4$. **Unitary and not orthogonal**, like every imaginary array of the fifteen.
+**The exponential.** $\exp(\theta\, iS_{xz})\vec e_x=\cos\theta\,\vec e_x+i\sin\theta\,\vec e_z$, giving $(0,\,0.9211,\,0,\,0.3894i)$ at $\theta=0.4$. **Unitary and not orthogonal**, like every imaginary array of the fifteen.
 
 **The address.** $g_{5}$ shares its address with $g_{4}$, and the two are one complex field, so the red–blue plane contributes one gluon field with two phases and not two gluons.
 
@@ -138,7 +138,7 @@ $$
 
 **The entries.** Two cells, $+1$ at $(y,z)$ and $-1$ at $(z,y)$, and nothing on the lepton line, red or the diagonal. Real antisymmetric, trace zero, norm $2$, spectrum $0,0,\pm i$.
 
-**The exponential.** A rotation of the green–blue plane that fixes the lepton line and red, giving $(0,\,0,\,0.9211,\,-0.3894)$ on $e_y$ at $\theta=0.4$. The star sends it to the mixed plane through red, $\star A_{yz}=+A_{tx}$.
+**The exponential.** A rotation of the green–blue plane that fixes the lepton line and red, giving $(0,\,0,\,0.9211,\,-0.3894)$ on $\vec e_y$ at $\theta=0.4$. The star sends it to the mixed plane through red, $\star A_{yz}=+A_{tx}$.
 
 **The address.** $g\bar b$ and $b\bar g$, one rotation and two signs, with red the row the array does not touch.
 
@@ -152,7 +152,7 @@ $$
 
 **The entries.** The same two cells, both $+i$. Imaginary symmetric, anti-Hermitian, trace zero, norm $2$, spectrum $0,0,\pm i$.
 
-**The exponential.** $\exp(\theta\, iS_{yz})e_y=\cos\theta\,e_y+i\sin\theta\,e_z$, giving $(0,\,0,\,0.9211,\,0.3894i)$ at $\theta=0.4$.
+**The exponential.** $\exp(\theta\, iS_{yz})\vec e_y=\cos\theta\,\vec e_y+i\sin\theta\,\vec e_z$, giving $(0,\,0,\,0.9211,\,0.3894i)$ at $\theta=0.4$.
 
 **The address.** The third and last pair of the block, **one complex field with two phases**, and the six planes are now counted three times two.
 

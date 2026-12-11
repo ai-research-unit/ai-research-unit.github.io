@@ -23,7 +23,7 @@ Spin-Half Biquaternion Space and N Norm Regularity* and *The Spin-Half Biquatern
 Nothing below is a statement of physics. The elements are written $X,Y$. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the
 basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the identity, $\vec e_k^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, with complex coefficients.
 The element $i$ commutes with the units and satisfies $i^{2}=-e_t$. A general element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex
-and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. A unit real axis is written $\vec u_{\mathrm r}$, with $\vec u_2,\vec u_3$ an oriented orthonormal
+and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. A unit real axis is written $\vec u_{\mathrm r}$, with $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented orthonormal
 pair completing it, and $G$ is the group of unitary elements, $G=\mathrm{U}(2)=\{u:uu^{*}=e_t\}$.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
@@ -148,10 +148,10 @@ the spectral-degenerate cone. The two cones meet the plane in a line and in a po
 ## The First Closure: The Ideal and the Sectors
 
 **The space and its coordinates.** The ideal is $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $4$,
-with the complex basis $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2\tilde\Pi_{\mathrm{id},+}$. An element is
+with the complex basis $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$. An element is
 
 $$
-Y=\alpha\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})+\beta\,\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
+Y=\alpha\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})+\beta\,\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
 $$
 
 with $\alpha,\beta$ complex, and its scalar coordinate is $Q_t(Y)=\alpha/2$. The second ideal $S_-(\vec u_{\mathrm r})$ is the same space at the
@@ -196,7 +196,7 @@ $$
 
 *Proof.* On the ideal $N=0$ and $B^{2}=-Q_t^{2}$, so the second index is $1$ exactly when $Q_t\neq0$.
 
-**Corollary (what the sector adds).** The part of the ideal in $\Sigma_{01}$ is the complement of the complex line $\mathbb{C}\vec u_2\tilde\Pi_{\mathrm{id},+}$,
+**Corollary (what the sector adds).** The part of the ideal in $\Sigma_{01}$ is the complement of the complex line $\mathbb{C}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$,
 which is a real plane, and it is non-empty and open in the ideal.
 
 ### The Sector $\Sigma_{00}$
@@ -204,14 +204,14 @@ which is a real plane, and it is non-empty and open in the ideal.
 **Theorem (the degenerate part of the ideal is a real plane).** In the basis above,
 
 $$
-S_+(\vec u_{\mathrm r})\cap\Sigma_{00}=\mathbb{C}\bigl(\vec u_2-i\vec u_3\bigr),
+S_+(\vec u_{\mathrm r})\cap\Sigma_{00}=\mathbb{C}\bigl(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\bigr),
 $$
 
-of real dimension $2$. The basis element $\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ equals $\tfrac12(\vec u_2-i\vec u_3)$, so its complex
-multiples are the complex multiples of $\vec u_2-i\vec u_3$.
+of real dimension $2$. The basis element $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ equals $\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, so its complex
+multiples are the complex multiples of $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$.
 
 *Proof.* By the display of the previous theorem the intersection is the set $Q_t=0$, that is $\alpha=0$. And the second basis element satisfies
-$\vec u_2\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12(\vec u_2-i\vec u_3)$, whose scalar coordinate is zero, so the complex multiples of that
+$\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, whose scalar coordinate is zero, so the complex multiples of that
 element are exactly the set.
 
 **Theorem (the degenerate part is the square-zero part).** For an element $Y$ of the ideal,
@@ -234,7 +234,7 @@ and no member of one family is a member of the other.
 | $\Sigma_{11}$ | impossible, $N=0$ | $\varnothing$ | — |
 | $\Sigma_{10}$ | impossible, $N=0$ | $\varnothing$ | — |
 | $\Sigma_{01}$ | $\alpha\neq0$ | the ideal minus a plane | $4$ |
-| $\Sigma_{00}$ | $\alpha=0$ | $\mathbb{C}(\vec u_2-i\vec u_3)$ | $2$ |
+| $\Sigma_{00}$ | $\alpha=0$ | $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$ | $2$ |
 
 ## The Second Closure: The Algebra and the Sectors
 
@@ -311,7 +311,7 @@ the origin together with the nonzero pure nilpotents, of real dimension $4$.
 
 *Proof.* The sector is $\{N=0,B^{2}=0\}$, which forces $Q_t=0$ and $\vec Q^{2}=0$, and these two conditions are equivalent to $X^{2}=0$.
 
-**Witness.** The element $\vec u_2-i\vec u_3$ is a nonzero pure nilpotent, so its square vanishes and it lies in the sector; it is at once the
+**Witness.** The element $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ is a nonzero pure nilpotent, so its square vanishes and it lies in the sector; it is at once the
 generator of the degenerate plane of the ideal and a member of the sector of the doubly degenerate elements.
 
 **The intersections in one table.**
@@ -329,7 +329,7 @@ generator of the degenerate plane of the ideal and a member of the sector of the
 the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four sectors.
 
 **Why the pairing alone is not enough.** A reader might expect the norm to decide the sector, since it decides invertibility. It decides one of the
-two indices only, and the other is free. The elements $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_2-i\vec u_3$ have the same first index, both being null, and
+two indices only, and the other is free. The elements $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ have the same first index, both being null, and
 different second indices, $-\tfrac14$ and $0$. The elements $e_t$ and $e_t+2\vec e_x$ have the same first index, both being invertible, and different
 second indices, $0$ and $4$. Neither index is a function of the other.
 
@@ -364,7 +364,7 @@ first closure exists.
 | level | dimension over $\mathbb{R}$ | sectors met | $\Sigma_{11}$ | $\Sigma_{10}$ | $\Sigma_{01}$ | $\Sigma_{00}$ |
 |---|---|---|---|---|---|---|
 | plane $\Sigma$ | $2$ | two | $\varnothing$ | $\varnothing$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},+}$ | $\{0\}$ |
-| ideal $S_+$ | $4$ | two | $\varnothing$ | $\varnothing$ | $Q_t\neq0$ | $\mathbb{C}(\vec u_2-i\vec u_3)$ |
+| ideal $S_+$ | $4$ | two | $\varnothing$ | $\varnothing$ | $Q_t\neq0$ | $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$ |
 | the algebra $\mathbb{B}$ | $8$ | four | open dense | $B^{2}=0$, pairing nonzero | null minus apex | nilpotent cone |
 
 **Remark (the count grows with the level).** The plane meets two sectors, the ideal meets the same two with a larger doubly degenerate part, and
@@ -379,7 +379,7 @@ sector $\Sigma_{01}$ loses exactly that plane. The ideal is therefore the level 
 The spin-half family has three levels, and this article places each in the four sectors. On the plane the norm vanishes identically and the square of
 the vector part is $-Q_t^{2}$, so the punctured plane lies in $\Sigma_{01}$, the origin lies in $\Sigma_{00}$, and the two regular sectors are met
 by nothing. On an ideal the same two sectors occur, the elements with a vanishing scalar coordinate forming the real plane
-$\mathbb{C}(\vec u_2-i\vec u_3)$, which is exactly the set of square-zero elements of the ideal. On the algebra all four sectors are met, because
+$\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, which is exactly the set of square-zero elements of the ideal. On the algebra all four sectors are met, because
 the algebra is the algebra.
 
 The reading on the whole algebra is what distinguishes the two indices. The norm is the pairing of the two components, $N(X)=2B(X_+,X_-)$, so the first index asks
@@ -414,12 +414,12 @@ axis.
 | $B(X,Y)$ | the polar form of the norm, $\tfrac12\bigl(N(X+Y)-N(X)-N(Y)\bigr)$ |
 | $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degenerate cone |
 | $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
-| $\vec u_{\mathrm r}$, $\vec u_2,\vec u_3$ | a unit real axis and an oriented orthonormal pair completing it |
+| $\vec u_{\mathrm r}$, $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a unit real axis and an oriented orthonormal pair completing it |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis |
 | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, real dimension $2$ |
 | $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the ideals, real dimension $4$ |
 | $\mathbb{B}=S_+\oplus S_-$ | the algebra, real dimension $8$ |
-| $\vec u_2-i\vec u_3$ | the square-zero element spanning the degenerate plane of the ideal |
+| $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | the square-zero element spanning the degenerate plane of the ideal |
 | $\alpha,\beta$ | the coordinates of an element of the ideal |
 
 ## Further Reading
