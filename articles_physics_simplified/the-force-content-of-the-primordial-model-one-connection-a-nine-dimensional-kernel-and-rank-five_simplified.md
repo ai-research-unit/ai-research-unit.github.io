@@ -27,7 +27,7 @@ $$
 
 with one covariant derivative $D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}A_{a,\imath}t_a$ and one connection coupling. The identity that carries the word: the coupling is the same $g_4$ in the representative's kinetic term, in the fermion's and in the scalar's — nothing else in the display says *one force*, since there are seven terms, four dynamical pieces and a sum over fifteen generators, and the single coupling appearing three times at the same value is the whole content.
 
-What the display does not contain: no $W$, no $Z$, no photon, no mixing angle, no mass, no Yukawa eigenvalue — the fermion piece has no mass and no chirality projection, because both need a second structure and the group supplies neither, and the potential is written and not derived.
+What the display does not contain: no $W$, no $Z$, no photon, no mixing angle, no mass, no Yukawa eigenvalue — the fermion piece has no mass and no value projection, because both need a second structure and the group supplies neither, and the potential is written and not derived.
 
 Where the display stands: $\mathrm{SU}(2)$ is written *in* the algebra and $\mathrm{SU}(4)$ is written *on* it; the distinction is the corpus's ceiling and is not repaired here. Of the interactions the model writes, exactly one is a connection — that is the claim, and every later section is about the fate of that one connection or about an object that is not it.
 
@@ -98,13 +98,13 @@ $$
 \bigl(\Gamma_{\imath}(g_V-g_A\xi)\bigr)^2=\varepsilon_{\imath}(g_V^2-g_A^2)I_4,
 $$
 
-so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ and nothing else; with the right multiplier normalised to the Peirce pair the left multipliers are the informational-sector frame, and the two values differ only by a sign — maximal parity violation is nullity, and that is a theorem.
+so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ and nothing else; with the right multiplier normalised to the idempotent pair the left multipliers are the informational-sector frame, and the two values differ only by a sign — maximal parity violation is nullity, and that is a theorem.
 
 | item | status |
 | --- | --- |
 | the chiral vertex as one basis operator | supplied |
 | nilpotency at $\lvert g_A\rvert=\lvert g_V\rvert$ | supplied |
-| the Peirce pair as right multipliers | supplied |
+| the idempotent pair as right multipliers | supplied |
 | the contact coefficient $G_{\mathrm{F}}/\sqrt2=g^2/(8M_W^2)$ | transcribed |
 | $g$, $v$, $M_W$ | imported |
 | only the left half couples | not supplied |

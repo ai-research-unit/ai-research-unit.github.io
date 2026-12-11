@@ -321,7 +321,7 @@ $$
 
 so the entry $2ik\tilde\Pi_{\mathrm{id},-}$ in the earlier sentence is $\tilde\Upsilon_\Phi$ itself, and the mirror projector passes the symbol through unchanged.
 
-So the label selects the chirality and the chirality does not select the label. There is one surviving wave per future-null momentum, and the mirror momentum carries the mirror idempotent; the two are opposite momenta and not two labels on one direction. The count is one label, one chirality, one wave, which is helicity-momentum locking stated as a rank count rather than as a kinematic fact: the annihilated projector is determined by the sign of the spatial momentum, so a null direction taken as an unoriented axis carries both, and a momentum carries one.
+So the label selects the value and the value does not select the label. There is one surviving wave per future-null momentum, and the mirror momentum carries the mirror idempotent; the two are opposite momenta and not two labels on one direction. The count is one label, one value, one wave, which is helicity-momentum locking stated as a rank count rather than as a kinematic fact: the annihilated projector is determined by the sign of the spatial momentum, so a null direction taken as an unoriented axis carries both, and a momentum carries one.
 
 The second half of the phrase is a collision. "One-sided" already means the Dirac chiral pair in this corpus, where the two one-sided equations are the two factors of the two-sided one. A reader who carries that meaning into the corner will read "one-sided wave" as "one of a chiral pair", which is not what the earlier article meant. This article uses **null wave**: the wave whose label is null, whose amplitude is null, and whose value is null at every event.
 

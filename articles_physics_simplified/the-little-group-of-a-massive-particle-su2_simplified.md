@@ -46,7 +46,7 @@ Each momentum has $2j+1$ states, each labelled by the eigenvalue of $J_z$ along 
 | $j$ | dimension | carrier in the algebra |
 |---|---|---|
 | $0$ | $1$ | the centre $Z=\mathbb{C}e_t$ |
-| $\tfrac12$ | $2$ | the Peirce planes $S_\pm$ |
+| $\tfrac12$ | $2$ | the two value planes $S_\pm$ |
 | $1$ | $3$ | the scalar-free part $V$ |
 
 This is the carrier list of the possible spins: the algebra's own modules realise the first three spins of the little group and no more, because the regular module is four-dimensional.
@@ -134,4 +134,3 @@ The massive little group is $SU(2)$ because the block already works with the dou
 
 Kept: $\tilde P_{\mathrm{rest}}=m\,e_t$ with the interval and the norm $\langle\tilde P\rangle_{\natural}=-m^{2}$; the stabiliser definition with $\mathrm{Cg}_{\tilde U}$; the reduction to $\tilde U\tilde U^{*}=e_t$; the real-unit-quaternion identification with $S^{3}$; the $SO(3)$ discussion with the kernel $\{\pm e_t\}$ and the general pattern; the $j$ range, $\dim=2j+1$, $\vec J^{2}=j(j+1)$; the $C_2=m^{2}\vec S^{2}$ agreement; the $2j+1$ counting with $J_z$; the three-row carrier table with $Z=\mathbb{C}e_t$, $S_\pm$, $V$ and the four-dimensional regular module; the standard boost and $W=L_{\Lambda p}^{-1}\Lambda L_p$ with the stabilisation property; the machine-precision numerical check, the angle range $0$ to $\pi$ and $\cos(\theta_{\mathrm{wgn}}/2)$; the rotation-not-boost argument; the transported-frame reading and the Thomas–Wigner identification; the cocycle identity with its numerical verification, the non-homomorphism and the standard-frame explanation; the induced representation with $D_{\sigma\sigma'}$; the coboundary and frame-dependence of the angle; the two-boost case with the rotation about the normal; $\tfrac12\theta_{\mathrm{rpd}}^{2}\sin\theta$, $0.05$, $\pi/2$, $1.24948\times10^{-3}$ and $1.25\times10^{-3}$; the second-order commutator argument; the large-rapidity bound and the loxodromic remark; the measure-the-structure-constant reading and the free-particle remark; the fibre bundle, $(v,\tilde P)$ and $D(W)$ unitarity; the $(-1)^{2j}$ kernel action, the $2\pi$ versus $4\pi$ comparison and neutron interferometry; the one-cover statement; and all four disclaimers.
 
-*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

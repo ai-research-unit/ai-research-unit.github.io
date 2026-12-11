@@ -23,7 +23,7 @@ A chiral non-abelian action would need the two values to see different matrices:
 
 This is a statement about the carrier and not about the work: the carrier is a plane invariant under one circle, its first closure is a minimal left ideal, a left ideal is preserved by left multiplications and by no right multiplication, so the action that carries the spinor is one-sided by necessity. Read positively, restricted to the rotation group the left action is the spin representation on a minimal left ideal, so the framework does have an irreducible carrier for spin-half matter, and what it lacks is a second one.
 
-The shortest reading is one phase and its inverse: a unit rotor $\tilde u=\cos\tfrac{\omicron_{\mathrm{ang}}}{2}+\sin\tfrac{\omicron_{\mathrm{ang}}}{2}\vec u$ acts on the Peirce basis of an axis $\vec u_{\mathrm r}$ as
+The shortest reading is one phase and its inverse: a unit rotor $\tilde u=\cos\tfrac{\omicron_{\mathrm{ang}}}{2}+\sin\tfrac{\omicron_{\mathrm{ang}}}{2}\vec u$ acts, in the idempotent basis of an axis $\vec u_{\mathrm r}$, as
 
 $$
 L_{\tilde u}\big|_{S_+(\vec u_{\mathrm r})}=\operatorname{diag}\bigl(e^{-i\omicron_{\mathrm{ang}}/2},\,e^{+i\omicron_{\mathrm{ang}}/2}\bigr),
@@ -81,7 +81,7 @@ The bilinear is $\tilde\Xi^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde\Xi$, whose 
 
 ### 6. What the invariant form does between the two values
 
-$\langle X,Y\rangle_{\natural}=\mathrm{Sc}(X^{\natural}Y)$ is invariant under the **whole** Lorentz group (only norm one is used) and under the conjugate action; **none of the four corpus forms is antisymmetric**. It **vanishes between two elements of the same value**, and between the values it is nondegenerate — value $2$ on corresponding pairs at $\vec u=\vec e_z$. So **the form pairs one chirality with the other and pairs neither with itself**, and each value is **self-dual**.
+$\langle X,Y\rangle_{\natural}=\mathrm{Sc}(X^{\natural}Y)$ is invariant under the **whole** Lorentz group (only norm one is used) and under the conjugate action; **none of the four corpus forms is antisymmetric**. It **vanishes between two elements of the same value**, and between the values it is nondegenerate — value $2$ on corresponding pairs at $\vec u=\vec e_z$. So **the form pairs one value with the other and pairs neither with itself**, and each value is **self-dual**.
 
 **Self-duality is not self-conjugacy.** The conjugate action is a *different* action, and a value is not its conjugate; identifying the two makes the values coincide, which they do not. Only the pairing's self-duality holds, and it is what allows the invariant contraction between halves.
 

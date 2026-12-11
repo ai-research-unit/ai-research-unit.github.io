@@ -115,7 +115,7 @@ One of the four regime entries is filed elsewhere in the menu. *The Rest Frame a
 | IV.1 | Geometry, $6$ | The Rotations, the Boosts and the Groups |
 | IV.2 | The Carriers and the Closure, $1$ | From the Spin to the Carriers and the Closures |
 | IV.3 | The Spin-Zero Centre Subspace, $4$ | Introduction to the Spin-Zero Centre Subspace |
-| IV.4 | The Spin-Half Bispinors Spaces, $5$ | The Spin-Half Spaces |
+| IV.4 | The Spin-Half Spaces, $5$ | The Spin-Half Spaces |
 | IV.5 | The Spin-One Anti-Hermitian Subspace, $4$ | Introduction to the Spin-One Anti-Hermitian Subspace |
 | IV.6 | Fractal Geometry, $10$ | The Quadratic Map and the Singular Sets |
 
@@ -337,7 +337,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Spin-Zero Centre Subspace and Spectral Regularity](../articles_maths/the-spin-zero-centre-subspace-and-spectral-regularity.html)
 - [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity](../articles_maths/the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity.html)
 
-##### The Spin-Half Bispinors Spaces
+##### The Spin-Half Spaces
 
 - [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html)
 - [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html)

@@ -34,7 +34,7 @@ $$
 
 The identification is two-sided: every non-zero central element has $B^{2}=0$ and $N=Q_t^{2}\neq0$, hence lies in the stratum, and every element of the scalar line is central; the Jordan part is disjoint from the centre because $\vec\Pi_{\mathrm{nil}}\neq0$ is not central.
 
-Left multiplication on the centre is a scalar operator: for $\tilde Q=Q_te_t$ the operator $L_{\tilde Q}$ is $Q_t$ times the identity on a four-dimensional space, so its eigenspace is the whole algebra, $L_{\tilde Q}-Q_tI$ has rank zero, and in any Peirce basis the matrix is $Q_tI$. The consequence is sharp: no basis is preferred, every two-term writing is non-unique, and the frame is not a function of the element — a rest momentum selects nothing, and the writing is a choice made from outside.
+Left multiplication on the centre is a scalar operator: for $\tilde Q=Q_te_t$ the operator $L_{\tilde Q}$ is $Q_t$ times the identity on a four-dimensional space, so its eigenspace is the whole algebra, $L_{\tilde Q}-Q_tI$ has rank zero, and in any idempotent basis the matrix is $Q_tI$. The consequence is sharp: no basis is preferred, every two-term writing is non-unique, and the frame is not a function of the element — a rest momentum selects nothing, and the writing is a choice made from outside.
 
 ### 3. The Jordan part: dual numbers, a flag, no eigenbasis
 
@@ -46,13 +46,13 @@ $$
 
 checked over $120$ parallel tests (the commutator vanishing) and $60$ non-parallel ones (it not vanishing), the test vector part drawn at random. The plane contains two idempotents and no more: from $a^{2}=a$ and $2ab=b$ one gets $(a,b)=(0,0)$ or $(1,0)$, so $0$ and $e_t$ are the only idempotents commuting with $\tilde Q$ and no non-trivial pair summing to $e_t$ is attached to the element.
 
-A chosen idempotent $e$ (with $f=e_t-e$) gives the Peirce form and one block,
+A chosen idempotent $e$ (with $f=e_t-e$) gives the corner form and one block,
 
 $$
 e\tilde Qe=Q_te,\quad e\tilde Qf=\vec\Pi_{\mathrm{nil}},\quad f\tilde Qe=0,\quad f\tilde Qf=Q_tf,\qquad \mathsf M^{Q}=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
 $$
 
-The $1$ is a normalisation, not an eigenvalue: it is the coefficient of $\vec\Pi_{\mathrm{nil}}$ in $\tilde Q=Q_te+1\cdot\vec\Pi_{\mathrm{nil}}+0\cdot\vec X+Q_tf$, and it can be changed by rescaling the corner generator while the element stays fixed. The form is invariant and the fixing condition is real — the pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$, the four products above are — and over forty random conjugations by invertibles of norm one the transported Peirce form closed to $5.1\times10^{-14}$. The flag is the invariant and the splitting of the flag is the representative; the one-sided eigenspaces have dimension two each and their joint eigenspace is the line $\mathbb{C}\vec\Pi_{\mathrm{nil}}$, so no joint eigenbasis exists.
+The $1$ is a normalisation, not an eigenvalue: it is the coefficient of $\vec\Pi_{\mathrm{nil}}$ in $\tilde Q=Q_te+1\cdot\vec\Pi_{\mathrm{nil}}+0\cdot\vec X+Q_tf$, and it can be changed by rescaling the corner generator while the element stays fixed. The form is invariant and the fixing condition is real — the pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$, the four products above are — and over forty random conjugations by invertibles of norm one the transported corner form closed to $5.1\times10^{-14}$. The flag is the invariant and the splitting of the flag is the representative; the one-sided eigenspaces have dimension two each and their joint eigenspace is the line $\mathbb{C}\vec\Pi_{\mathrm{nil}}$, so no joint eigenbasis exists.
 
 ### 4. Powers, inverse, and the double pole
 
@@ -150,7 +150,7 @@ The stratum has the polar word and lacks the eigenbasis, the exact complement of
 
 1. The stratum $\{N\neq0,B^{2}=0\}$ holds the invertibles with a repeated eigenvalue, of complex dimension three, and it splits by the minimal polynomial into a scalar line and a Jordan part that the two predicates cannot distinguish.
 2. The scalar line is exactly the centre minus the origin, so left multiplication there is a scalar operator with the whole algebra as eigenspace and the frame is not a function of the element.
-3. On the Jordan part the centraliser is the dual numbers, the only idempotents are $0$ and $e_t$, the Peirce block is $J_2(Q_t)$ with a flag but no basis, and no joint eigenbasis exists.
+3. On the Jordan part the centraliser is the dual numbers, the only idempotents are $0$ and $e_t$, the corner block is $J_2(Q_t)$ with a flag but no basis, and no joint eigenbasis exists.
 4. The powers are $Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}}$, the inverse has a double pole in the scalar part, the flow is the truncated exponential $e^{\theta Q_t}(e_t+\theta\vec\Pi_{\mathrm{nil}})$ and its Hermitian norm grows polynomially as $1+\lvert\theta\rvert^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}$.
 5. The material part is the punctured real scalar line, met by the mass shell at $\pm im\,e_t$ — the rest frame as the vertex and the endpoint of one boost — while the exceptional point requires a complex isotropic momentum and has no real representative.
 

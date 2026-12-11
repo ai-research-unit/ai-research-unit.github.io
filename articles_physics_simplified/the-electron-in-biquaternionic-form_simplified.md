@@ -5,7 +5,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ----> <a href="../articles_physics/the-electron-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The electron is the biquaternion Dirac field $\tilde\Xi\in\mathbb B$, one element whose two chirality parts satisfy $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_{m_e}\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_{m_e}\tilde\Xi_R$ — and the framework derives the spin-$\tfrac12$ representation content, the state structure, the conserved current, the Coulomb field and $g=2$ from that element, while the mass value, the charge value and sign, and the anomalous moment are inputs or outside the classical equation.
+**Claim.** The electron is the biquaternion Dirac field $\tilde\Xi\in\mathbb B$, one element whose two value parts satisfy $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_{m_e}\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_{m_e}\tilde\Xi_R$ — and the framework derives the spin-$\tfrac12$ representation content, the state structure, the conserved current, the Coulomb field and $g=2$ from that element, while the mass value, the charge value and sign, and the anomalous moment are inputs or outside the classical equation.
 
 **Symbols:** $\mathbb B$ the biquaternion algebra with $\mathbb B\cong M_2(\mathbb C)$; $\mathbb B_\Psi$ its informational (Hermitian) sector and $\mathbb B_\Phi$ its material sector; $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ the field with the two chirality values; $\tilde\nabla_\Phi$ the corpus gradient with $(\tilde\nabla_\Phi)^{\natural}$ its conjugate; $\nu_{m_e}=m_ec$ the electron mass wave number, $m_e$ the electron mass, $h$ the action quantum; $\flat=-{}^{*}$ the real structure and ${}^{*}$ the star conjugation; $ϙ$ the particle's charge, $e$ the elementary charge, $\tilde A_\Phi$ the four-potential, $\tilde P_\Phi$ the wave biquaternion; $\tilde J_\Phi=icj_0e_t+\vec j$ the conserved current with $j_0\ge0$; $\tilde\varpi_\Psi(\vec u)$ the spin state along the unit direction $\vec u$, $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_\imath$ the spin element; $\tilde F$ the field strength, $\epsilon$ the permittivity; $\vec\mu$ the magnetic moment, $g$ the gyromagnetic ratio, $\mu_B$ the Bohr magneton; $\omega_Z$ the Zitterbewegung angular frequency.
 
@@ -26,7 +26,7 @@ The placement is the main structural observation: the electron's state-like data
 
 ### 2. Mass: a term the framework needs but cannot supply
 
-The mass relates the two chirality parts: without it the electron would be two independent massless fields; the real structure acts on the two sectors with opposite signs, $\tilde Q^{\flat}=-\tilde Q^{*}=-\tilde Q_++\tilde Q_-$, so $\flat$ is $-1$ on $\mathbb B_\Psi$ and $+1$ on $\mathbb B_\Phi$ — diagonal on the sector decomposition, preserving each sector and marking it with a sign, not mixing them. A coupling built on $\flat$, the single-field equation $\tilde\nabla_\Phi F=mF^{\flat}$, is Majorana-shaped but it is not the mass term, though it has the shape of one. The mass also sets the rate at which the two sectors rotate into one another: factoring the rest energy out of a free plane wave gives $\exp(-2\pi \nu_mir_t^{\prime})=\cos(2\pi \nu_mr_t^{\prime})e_t-\sin(2\pi \nu_mr_t^{\prime})(ie_t)$, using only $i^{2}=-1$ and $e_t=1$. What is not derived: the value $m_e=1.6698\times10^{-23}$, the rest energy as well, is a parameter of the equation and not a consequence of the algebra or of the equation.
+The mass relates the two value parts: without it the electron would be two independent massless fields; the real structure acts on the two sectors with opposite signs, $\tilde Q^{\flat}=-\tilde Q^{*}=-\tilde Q_++\tilde Q_-$, so $\flat$ is $-1$ on $\mathbb B_\Psi$ and $+1$ on $\mathbb B_\Phi$ — diagonal on the sector decomposition, preserving each sector and marking it with a sign, not mixing them. A coupling built on $\flat$, the single-field equation $\tilde\nabla_\Phi F=mF^{\flat}$, is Majorana-shaped but it is not the mass term, though it has the shape of one. The mass also sets the rate at which the two sectors rotate into one another: factoring the rest energy out of a free plane wave gives $\exp(-2\pi \nu_mir_t^{\prime})=\cos(2\pi \nu_mr_t^{\prime})e_t-\sin(2\pi \nu_mr_t^{\prime})(ie_t)$, using only $i^{2}=-1$ and $e_t=1$. What is not derived: the value $m_e=1.6698\times10^{-23}$, the rest energy as well, is a parameter of the equation and not a consequence of the algebra or of the equation.
 
 ### 3. Charge: a coupling constant in the gradient
 
@@ -46,15 +46,15 @@ Derived: the spin-$\tfrac12$ representation content, the spin states and observa
 
 ## Five-Sentence Summary
 
-1. The electron is one element of $\mathbb B$ with two chirality parts, its state-like data in $\mathbb B_\Psi$ and its current in $\mathbb B_\Phi$, with the one-sided pair as the definition.
-2. The mass couples the two chirality values, the real structure marks the two sectors with opposite signs without mixing them, and the mass value itself is inserted.
+1. The electron is one element of $\mathbb B$ with two value parts, its state-like data in $\mathbb B_\Psi$ and its current in $\mathbb B_\Phi$, with the one-sided pair as the definition.
+2. The mass couples the two values, the real structure marks the two sectors with opposite signs without mixing them, and the mass value itself is inserted.
 3. Charge enters only through the minimal coupling $ϙ=-e$, the gauged pair is exactly covariant, the conserved current is derived, and the Coulomb field is a purely imaginary vector in $\mathbb B_\Psi$.
 4. Spin's representation and state structure are derived from $\mathbb B\cong M_2(\mathbb C)$, while the magnitude $\frac{1}{4\pi}$ is inserted by hand.
 5. The elimination gives $g=2$ and $\vec\mu_e=-(e/m_e)\vec S$ as a conditional derivation, while $a=1.159652\times10^{-3}$, the weak chiral coupling and any electron-specific discriminator lie outside the framework.
 
 ## One-Sentence Version
 
-The biquaternion electron is a single algebra element whose pair of chirality parts and sector-split data yield the spin-$\tfrac12$ representation, the current, the Coulomb field and $g=2$ as derivations, while the mass value, the charge value and the anomalous moment remain inputs or outside the classical equation entirely.
+The biquaternion electron is a single algebra element whose pair of values and sector-split data yield the spin-$\tfrac12$ representation, the current, the Coulomb field and $g=2$ as derivations, while the mass value, the charge value and the anomalous moment remain inputs or outside the classical equation entirely.
 
 ## What This Simplification Omits
 

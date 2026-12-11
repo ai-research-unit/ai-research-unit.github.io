@@ -164,7 +164,7 @@ reader who thinks the theta-zero case simplifies the tower has confused two diff
 That case is the smallest content on which the non-abelian count is visible, and it is why the corpus can state the
 count without discussing quarks.
 
-**The chiral case.** At $m_q\to0$ the four-quark operators' chirality structure changes: the scalar and pseudoscalar
+**The chiral case.** At $m_q\to0$ the four-quark operators' chiral structure changes: the scalar and pseudoscalar
 bilinears are forbidden and only the vector and axial ones survive. That case reduces the matter sector's count and
 leaves the gauge sector's untouched.
 

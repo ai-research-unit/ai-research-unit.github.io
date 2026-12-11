@@ -258,7 +258,7 @@ $$
 $$
 where $\beta$ is the **chiral parameter** of the medium, a real scalar of the dimension of a length, and $\epsilon,\mu,\beta$ are constants. At $\beta=0$ these are the relations of the preceding sections. The magnetoelectric coupling is what makes the reduction below a different problem rather than a relabelling of the same one.
 
-**A name collision.** Everywhere else in this framework the same word labels the two halves of a Dirac field: the element carries the subscript $L$ or $R$, that label takes those two values and no third, and it is read off the element rather than computed; for that sense see *Chiral Fermions in the Biquaternion Framework*. "Chiral medium" is the older use of the same word for an optically active material. The two senses are unrelated and are distinguished by context alone; the medium sense occurs only in this section and its two companions below. The physical motivation for the medium sense — organic molecules such as DNA at some frequencies, the pupil of the eye, and manufactured chiral materials — is recorded by the authors of the time-harmonic treatment cited below.
+**A name collision.** Everywhere else in this framework the same word labels the two values of a Dirac field: the element carries the subscript $L$ or $R$, that label takes those two values and no third, and it is read off the element rather than computed; for that sense see *Chiral Fermions in the Biquaternion Framework*. "Chiral medium" is the older use of the same word for an optically active material. The two senses are unrelated and are distinguished by context alone; the medium sense occurs only in this section and its two companions below. The physical motivation for the medium sense — organic molecules such as DNA at some frequencies, the pupil of the eye, and manufactured chiral materials — is recorded by the authors of the time-harmonic treatment cited below.
 
 **The time variable of this section.** The source differentiates with respect to the real time, and its spectral variable is a rate: the degenerate value of the reduction is $c/\beta$, a rate, and the pole of the frequency-domain kernel is a rate as well. The displays of this section are therefore written with the clock $t'$ and the derivative $\partial/\partial t'$, so that each of them can be checked as it stands against the source; written instead with $\partial/\partial r'_t$ every derivative would be divided by $c$ and the operator would no longer be homogeneous. The corpus's temporal coordinate is the length $r'_t=c\,t'$, and the two languages are related by $\partial/\partial t'=c\,\partial/\partial r'_t=ic\,\partial/\partial R_t$; the inhomogeneous section below is written with $\partial/\partial r'_t$ because there the spectral variable is a wave number. The time-harmonic convention is $\exp(i\theta_{\mathrm{pwt}})$, so that $\partial/\partial t'\to i\omega$.
 
@@ -529,7 +529,7 @@ the factor $\xi_\epsilon$ being the dimensionless carrier, which is $1$ in the r
 
 **The same reduction read from the Dirac side.** The carrier identity of this section has a counterpart that reads it as a Dirac potential, and the counterpart is exact only on one of the two Dirac equations the corpus carries. They must be kept apart.
 
-The corpus's own equation is **one-sided**, the pair on the two halves $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$ of a Dirac field,
+The corpus's own equation is **one-sided**, the pair on the two values $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$ of a Dirac field,
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},
 \qquad

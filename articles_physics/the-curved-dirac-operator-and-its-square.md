@@ -91,7 +91,7 @@ $$
 \tilde F_{\imath}D_{\imath}\tilde\Xi=0 .
 $$
 
-Massive, as a chiral pair, with the mass length $\frac{1}{2\pi\nu_m}$ written $\nu_m$ and the two halves $\tilde\Xi_{R}$, $\tilde\Xi_{L}$ of the Dirac field:
+Massive, as a chiral pair, with the mass length $\frac{1}{2\pi\nu_m}$ written $\nu_m$ and the two values $\tilde\Xi_{R}$, $\tilde\Xi_{L}$ of the Dirac field:
 
 $$
 \tilde F_{\imath}D_{\imath}\tilde\Xi_{R}=2\pi\nu_m\tilde\Xi_{L},
@@ -101,7 +101,7 @@ $$
 
 The second line needs the conjugate operator: ${}^{\natural}$ is an anti-automorphism, so it reverses the order of the factors, and the conjugate frame and the conjugate connection appear in the opposite order. It reduces to $(\tilde\nabla_\Phi)^{\natural}$ when the frame is rigid and the connection vanishes.
 
-Why the mass is a chiral pair and not a right multiplication. A right multiplication by a fixed algebra element acts within each value, whereas the mass term must exchange the two halves. The exchange is what the pair above does. This article therefore constructs the one-sided pair only.
+Why the mass is a chiral pair and not a right multiplication. A right multiplication by a fixed algebra element acts within each value, whereas the mass term must exchange the two values. The exchange is what the pair above does. This article therefore constructs the one-sided pair only.
 
 ## The Flat Limit Is Exact
 

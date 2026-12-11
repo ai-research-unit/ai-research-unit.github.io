@@ -208,7 +208,7 @@ with the trace constraint and the divergence constraint on top. The chirality ba
 
 ### 9. The Chiral Condensate
 
-**The split.** The order parameter is a bilinear that is chirality-odd,
+**The split.** The order parameter is a bilinear that is value-odd,
 
 $$
 \langle\tilde{Ξ}^{\mathrm{sp}*}\,iR_{\vec e_x}^{\mathrm{axf}}\,\tilde{Ξ}^{\mathrm{sp}}\rangle\neq0,
@@ -256,7 +256,7 @@ The article's result is that this basis operator is **nilpotent exactly at** $|g
 
 **Corpus.**
 
-- [The Weak Force in Biquaternionic Form](../articles_physics/the-weak-force-in-biquaternionic-form.html): the vertex as a basis operator, the nilpotency, the rate with one chirality flip.
+- [The Weak Force in Biquaternionic Form](../articles_physics/the-weak-force-in-biquaternionic-form.html): the vertex as a basis operator, the nilpotency, the rate with one value flip.
 - [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](../articles_physics/the-w-and-z-bosons-in-biquaternionic-form.html): the carriers, and the point where the framework stops at the chiral coupling.
 - [Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall](../articles_physics/electroweak-theory-in-the-biquaternion-framework-the-u2-reach-and-the-chiral-wall.html): the same for the electroweak factor.
 - [Custodial Symmetry and the $\rho$ Parameter in Biquaternionic Form](../articles_physics/custodial-symmetry-and-the-rho-parameter.html): the proof that the framework's non-abelian action is vector-like.
@@ -275,7 +275,7 @@ The article's result is that this basis operator is **nilpotent exactly at** $|g
 
 ### 13. The Weyl Spinor and the Twistor
 
-**The split.** $S=(\tfrac12,0)$ and $\bar S=(0,\tfrac12)$ are the two inequivalent conjugate representations of the Lorentz group, and a twistor is a pair, one spinor of each chirality. The article separates the two reasons a pair appears: **parity**, which makes a single Weyl spinor a complete but parity-violating theory, and **incidence**, which makes the second spinor the dual of the first rather than a second field.
+**The split.** $S=(\tfrac12,0)$ and $\bar S=(0,\tfrac12)$ are the two inequivalent conjugate representations of the Lorentz group, and a twistor is a pair, one spinor of each value. The article separates the two reasons a pair appears: **parity**, which makes a single Weyl spinor a complete but parity-violating theory, and **incidence**, which makes the second spinor the dual of the first rather than a second field.
 
 **Relation to the Dirac case.** The split is the Dirac one, and the entry is here for its **limit**: the spinor halves are inequivalent as well, and it is the reason $SU(2)_L\times SU(2)_R$ cannot be read off the Dirac field. The algebra's the two values are copies of $S$; the inequivalent partner is the conjugate module, a different object.
 

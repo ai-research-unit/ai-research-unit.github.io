@@ -74,4 +74,3 @@ Eleven monomials, four written quartics and seven zeros: the invariant ring of a
 
 Kept: the partition table with all parts; the Cayley–Hamilton bound; the Hilbert-series remark; the named eleven with every coefficient; the forced linear term; the evenness argument with its $\mathbb{Z}_2$ reading and the fifth-quartic remark; the doublet comparison table; and both boundedness inequalities with their derivation range.
 
-*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

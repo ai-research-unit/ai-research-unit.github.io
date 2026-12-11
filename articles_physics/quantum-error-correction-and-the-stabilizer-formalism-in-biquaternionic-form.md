@@ -76,7 +76,7 @@ Three facts, all consequences of the group structure, make it an idempotent:
 - **Hermitian and positive.** Each $\tilde U$ is Hermitian, so $\tilde\Pi_{\mathrm{id}}^{*} = \tilde\Pi_{\mathrm{id}}$; and $\tilde\Pi_{\mathrm{id}}$ is a sum of commuting involutions, hence it is a positive element of $\mathbb{B}_{\Psi}^{\otimes n}$ with eigenvalues $0$ and $1$.
 - **Reduced value.** $2^n\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}) = |S|^{-1}\,2^n\,\mathrm{Sc}(e_t^{\otimes n}) = 2^n/|S| = 2^k$, the dimension of the code space.
 
-Thus the code space is the image of an idempotent of the algebra, and its dimension is $2^k$: the code encodes $k$ logical qubits into $n$ physical qubits. The idempotent is a **Peirce component** of the commutative subalgebra spanned by $S$; it is the maximal idempotent whose stabilizer is all of $S$.
+Thus the code space is the image of an idempotent of the algebra, and its dimension is $2^k$: the code encodes $k$ logical qubits into $n$ physical qubits. The idempotent is a **corner component** of the commutative subalgebra spanned by $S$; it is the maximal idempotent whose stabilizer is all of $S$.
 
 ### Errors
 
@@ -150,7 +150,7 @@ A bit flip on the $i$-th qubit anticommutes with the stabilizers that involve $Z
 |---|---|---|---|---|
 | $\text{syndrome } (s_{Z_1Z_2},\,s_{Z_2Z_3})$ | $(0,0)$ | $(1,0)$ | $(1,1)$ | $(0,1)$ |
 
-where the syndrome bit $s_{g}$ is $0$ if the error commutes with the generator $g$ and $1$ if it anticommutes. The four syndromes are distinct, so the error is identified. The measurement is a joint measurement of commuting observables, and in the framework it is the projection onto the joint eigen-idempotents of $Z_1Z_2$ and $Z_2Z_3$ — a Peirce decomposition of the commutative subalgebra they generate. The correction is the application of $X_i$ to the identified qubit.
+where the syndrome bit $s_{g}$ is $0$ if the error commutes with the generator $g$ and $1$ if it anticommutes. The four syndromes are distinct, so the error is identified. The measurement is a joint measurement of commuting observables, and in the framework it is the projection onto the joint eigen-idempotents of $Z_1Z_2$ and $Z_2Z_3$ — a corner decomposition of the commutative subalgebra they generate. The correction is the application of $X_i$ to the identified qubit.
 
 ## The Five-Qubit Perfect Code
 
@@ -209,7 +209,7 @@ and the other $|S|-1$ idempotents $\tilde\Pi_{\mathrm{id},\xi}$ have the syndrom
 
 - It identifies the code space with the image of an idempotent $\tilde\Pi_{\mathrm{id}} = |S|^{-1}\sum_{\tilde U\in S}\tilde U$ of the tensor-product algebra $\mathbb{B}_{\Psi}^{\otimes n}$, where $S$ is a finite commutative group of involutions; the code idempotent is a Peirce component of a commutative subalgebra.
 - It states the Knill–Laflamme condition as a condition on the two-sided operator $\tilde\Pi_{\mathrm{id}}\tilde E_{\mathrm{err},a}^{*}\tilde E_{\mathrm{err},b}\tilde\Pi_{\mathrm{id}}$, i.e. on the Gram matrix of the errors restricted to the code.
-- It identifies the syndrome measurement with the projection onto the joint eigen-idempotents of the generators, a Peirce decomposition of the commutative subalgebra.
+- It identifies the syndrome measurement with the projection onto the joint eigen-idempotents of the generators, a corner decomposition of the commutative subalgebra.
 - It verifies idempotency, the code dimension, Knill–Laflamme, and syndrome distinctness for the three-qubit bit-flip code and the five-qubit perfect code by explicit computation.
 
 **What it does not.**

@@ -142,7 +142,7 @@ The request that produced this note asked for the factors to be defined. The wor
 
 [ALGEBRA] A factor of the frame is a factor of the symmetry group: $\mathrm{SU}(4)$, $\mathrm{SU}(2)_L$, $\mathrm{SU}(2)_R$. Their dimensions are $15$, $3$ and $3$, and their sum is $21$. The fermion count is a product over the factors, $4\times2\times2=16$, because a fermion carries one index value per factor. The boson count is a sum of squares, $16+4+4=24$, less the three traces.
 
-[ALGEBRA] The frame's integers are therefore $4$, $2$, $2$, $15$, $3$, $3$, $21$, $16$ and $24$. Each has a derivation: the quartet's four values, a doublet's two slots, the two chirality blocks, and the dimensions that follow. None is fitted.
+[ALGEBRA] The frame's integers are therefore $4$, $2$, $2$, $15$, $3$, $3$, $21$, $16$ and $24$. Each has a derivation: the quartet's four values, a doublet's two slots, the two value blocks, and the dimensions that follow. None is fitted.
 
 ### The papers' factors
 

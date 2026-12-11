@@ -36,7 +36,7 @@ $N(c\tilde Q)=c^{2}N(\tilde Q)$ for central $c$, so the set is a union of comple
 
 ### 4. Two named families sit on the cone with non-zero density
 
-Elements of definite value. If $\tilde X\vec e_z=\pm i\tilde X$ then $\tilde X(\vec e_z\mp ie_t)=0$ with $\vec e_z\mp ie_t\neq0$, so $\tilde X$ annihilates a nonzero element and is a zero divisor — the algebra's own statement, independent of the size of $\tilde X$. This family is the field of definite chirality: the eigenvalue equation projects onto one chiral piece, so a chiral field of any strength is outside the chart, and the Hermitian norms $0.18$, $2$, $50$ above show the density growing while the word stays undefined. A reader equating "no word" with "no field" would be wrong by the whole amplitude.
+Elements of definite value. If $\tilde X\vec e_z=\pm i\tilde X$ then $\tilde X(\vec e_z\mp ie_t)=0$ with $\vec e_z\mp ie_t\neq0$, so $\tilde X$ annihilates a nonzero element and is a zero divisor — the algebra's own statement, independent of the size of $\tilde X$. This family is the field of definite value: the eigenvalue equation projects onto one chiral piece, so a chiral field of any strength is outside the chart, and the Hermitian norms $0.18$, $2$, $50$ above show the density growing while the word stays undefined. A reader equating "no word" with "no field" would be wrong by the whole amplitude.
 
 One-sided plane waves. With $\tilde\Upsilon_{\Phi}$ null (that is, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=0$) and $\tilde\Xi_{0}$ a nonzero zero divisor, the plane wave $\tilde\Xi=\tilde\Xi_{0}e^{2\pi i\tilde\Upsilon_{\Phi}\cdot\tilde X}$ satisfies the field equation and
 
@@ -80,7 +80,7 @@ The non-relativistic limit collapses the word to a scale, a phase and a sign, an
 
 1. The word exists if and only if $N\neq0$, and all four extractions fail together, so there is no partial word.
 2. $N=0$ is two real conditions on eight parameters, a complex hypersurface of real codimension two, verified by perturbing a zero divisor in all eight directions.
-3. The cone is a cone because $N$ scales as $c^{2}$, and it carries two named families — fields of definite chirality and one-sided null plane waves — both with non-vanishing density.
+3. The cone is a cone because $N$ scales as $c^{2}$, and it carries two named families — fields of definite value and one-sided null plane waves — both with non-vanishing density.
 4. The cone is the nodal set in the scalar case and strictly larger in the spinor case, and only the two-factor decomposition survives on it.
 5. Klein–Gordon and Dirac flows leave the cone while Schrödinger's preserves it, so the chart is local in space and time, and the reading's three limits are all limits of the reading rather than of the field.
 

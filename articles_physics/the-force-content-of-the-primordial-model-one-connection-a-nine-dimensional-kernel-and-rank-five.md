@@ -39,7 +39,7 @@ with one covariant derivative, $D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}
 
 The identity that carries the word. The coupling is the same $g_4$ in the representative's kinetic term, in the fermion's and in the scalar's. Nothing else in the display says *one force*: there are seven terms, four dynamical pieces, and a sum over fifteen generators. The single coupling, appearing three times at the same value, is the whole content.
 
-What the display does not contain. No $W$, no $Z$, no photon, no mixing angle, no mass, no Yukawa eigenvalue. The fermion piece contains no mass and no chirality projection, because both need a second structure and the group supplies neither. The potential is written and not derived: the group fixes none of its six coefficients.
+What the display does not contain. No $W$, no $Z$, no photon, no mixing angle, no mass, no Yukawa eigenvalue. The fermion piece contains no mass and no value projection, because both need a second structure and the group supplies neither. The potential is written and not derived: the group fixes none of its six coefficients.
 
 **Where the display stands.** $\mathrm{SU}(2)$ is written *in* the algebra; $\mathrm{SU}(4)$ is written *on* it. The distinction is the corpus's ceiling and it is not repaired here. The fifteen are a matrix transcription; the identification of the printed arrays with a normalised set $t_a$, $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$, is one integer rotation and one rescaling. So the display stands with $\mathrm{SU}(3)$ on the transcribed side, and the sentence *the model contains one connection* is a statement about the model and not about the algebra behind it.
 

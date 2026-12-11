@@ -171,9 +171,9 @@ The naming rule decides the question. The group's name stays and the sentence af
 | $\mathbb{B}\otimes\mathbb{B}$, tensor factors | $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, internal factors | internal, built as a module |
 | $\mathbb{B}$, one-sided action on matter | $L(\mathfrak{k})$ alone, vector-like | internal, built, not chiral |
 
-The third row decides everything. One-sided multiplication acts on both letters alike, because $L_{\tilde Q}$ carries no information about which letter of its argument it multiplies. The general statement is the chiral wall: among one-sided multiplications, those that respect a chirality split commute with the chirality operator, and that centraliser is abelian. Abelian and chiral is available, at the centre; non-abelian and vector-like is available, at $L(\mathfrak{k})$ and $R(\mathfrak{k})$; non-abelian and chiral is not available without a two-sided structure whose sides are tied to the letters.
+The third row decides everything. One-sided multiplication acts on both letters alike, because $L_{\tilde Q}$ carries no information about which letter of its argument it multiplies. The general statement is the chiral wall: among one-sided multiplications, those that respect a value split commute with the chirality operator, and that centraliser is abelian. Abelian and chiral is available, at the centre; non-abelian and vector-like is available, at $L(\mathfrak{k})$ and $R(\mathfrak{k})$; non-abelian and chiral is not available without a two-sided structure whose sides are tied to the letters.
 
-And that is what a left–right model asks for. One non-abelian factor per chirality requires the two-sided structure and the tie *side* $\leftrightarrow$ *letter*. The corpus has the two sides and has the two letters and does not exhibit the map. So the frame's chirality is put in by the assignment of multiplets — a declaration — and not by the algebra. *What Would Settle It* returns to this once.
+And that is what a left–right model asks for. One non-abelian factor per value requires the two-sided structure and the tie *side* $\leftrightarrow$ *letter*. The corpus has the two sides and has the two letters and does not exhibit the map. So the frame's chirality is put in by the assignment of multiplets — a declaration — and not by the algebra. *What Would Settle It* returns to this once.
 
 ## Four Roles in Physics
 

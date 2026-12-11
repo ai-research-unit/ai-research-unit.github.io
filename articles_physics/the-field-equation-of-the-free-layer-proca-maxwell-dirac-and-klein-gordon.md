@@ -101,7 +101,7 @@ parameter, and the order of the equation is what decides which power appears.
 |---|---|---|---|
 | Proca | $\tilde A_\Phi\in\mathbb{B}_{\Phi}$ | the four-vector: imaginary scalar and real vector | *The Spin-One Anti-Hermitian Subspace* |
 | Maxwell | $\tilde F\in\mathbb{B}_{V}$ | the field strength: complex vector, no scalar | *The Spin-One Anti-Hermitian Subspace* |
-| Dirac | $\tilde\Xi\in\mathbb{B}$ | one general element, carrying two components | *The Spin-Half Bispinor Spaces* |
+| Dirac | $\tilde\Xi\in\mathbb{B}$ | one general element, carrying two components | *The Spin-Half Spaces* |
 | Klein–Gordon | $\tilde\Xi\in\mathbb{B}_{C}$ | the centre: one complex number | *The Spin-Zero Centre Subspace* |
 
 The Proca line is a statement about the potential and the Maxwell line about the field strength, which is why the two

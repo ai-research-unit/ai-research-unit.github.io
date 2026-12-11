@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** The framework can represent a neutral spin-$\tfrac12$ field, can state the neutron's neutrality as a constraint, and then stops: nothing here distinguishes its neutron from the Standard Model's, since the framework reaches only the generic fermion structure they share and every neutron-specific fact is imported.
 
-The field is a generic element of the algebra, $\tilde{\Xi}=\tilde{\Xi}_L+\tilde{\Xi}_R\in\mathbb{B}$, with $\tilde{\Xi}_L$ and $\tilde{\Xi}_R$ its two chirality values at the declared axis $\vec{u}=\vec{e}_z$, obeying the one-sided chiral pair
+The field is a generic element of the algebra, $\tilde{\Xi}=\tilde{\Xi}_L+\tilde{\Xi}_R\in\mathbb{B}$, with $\tilde{\Xi}_L$ and $\tilde{\Xi}_R$ its two values at the declared axis $\vec{u}=\vec{e}_z$, obeying the one-sided chiral pair
 
 $$
 \tilde{\nabla}_\Phi\tilde{\Xi}_R=2\pi\nu_{m_n}\tilde{\Xi}_L,\qquad(\tilde{\nabla}_\Phi)^{\natural}\tilde{\Xi}_L=2\pi\nu_{m_n}\tilde{\Xi}_R,
@@ -79,7 +79,7 @@ Three gaps are structural and cannot be closed by better notation — the strong
 
 ## One-Sentence Version
 
-The framework represents a neutral spin-$\tfrac12$ field and states the neutron's neutrality as a constraint whose kernel admits only single-chirality elements, but the composite character, the nonzero magnetic moment and the decay all lie outside it, so the article is a ledger of derived, represented and imported properties rather than a prediction.
+The framework represents a neutral spin-$\tfrac12$ field and states the neutron's neutrality as a constraint whose kernel admits only single-value elements, but the composite character, the nonzero magnetic moment and the decay all lie outside it, so the article is a ledger of derived, represented and imported properties rather than a prediction.
 
 ## What This Simplification Omits
 

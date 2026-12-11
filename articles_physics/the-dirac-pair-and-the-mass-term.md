@@ -85,7 +85,7 @@ m\,\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}
 =2m\,\mathrm{Re}\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}\bigr).
 $$
 
-The bilinear pairs the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and it never pairs a half with itself. The verification: with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$ the bilinear $\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}$ is $0.600000000$, and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ is $0.600000000$.
+The bilinear pairs the two values: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and it never pairs a half with itself. The verification: with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$ the bilinear $\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}$ is $0.600000000$, and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ is $0.600000000$.
 
 So the mass is a **coupling** and not a self-energy, and the statement needs no array. The norm vanishes on each half — every element of a minimal ideal is a zero divisor, $N(\tilde\Xi_+)=0$ for $\tilde\Xi_+\in S_+$ and likewise for $S_-$ — and the polarisation identity
 
@@ -97,19 +97,19 @@ says that the norm of a general element is exactly the cross-term between the ha
 
 ### Why Parity Allows It
 
-Parity exchanges the two values, so a bilinear that pairs them is parity-invariant, while a bilinear that paired one with itself would not be. That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, and it is built from one field of each chirality.
+Parity exchanges the two values, so a bilinear that pairs them is parity-invariant, while a bilinear that paired one with itself would not be. That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, and it is built from one field of each value.
 
 The converse is the reason a *single* Weyl spinor cannot have a Dirac mass: there is no second value in the field content to pair with, and the only available self-pairing is the antilinear one of the Majorana option.
 
 ### The Coupled Pair
 
-The mass is the term that converts one chirality into the other: an equation for one half carries the other half on its right-hand side, and the coefficient is the same in both lines. The two halves decouple exactly when that coefficient vanishes, which is the massless case.
+The mass is the term that converts one value into the other: an equation for one half carries the other half on its right-hand side, and the coefficient is the same in both lines. The two halves decouple exactly when that coefficient vanishes, which is the massless case.
 
 The two first-order lines that express this, with the gradient acting on each half and the mass multiplying the other, are written in *The Free Dirac Equation in Biquaternionic Form*, where the coefficient is fixed. This article states the pairing, which is algebraic, and leaves the equation, which is dynamics, to the free layer.
 
 ### The Mass as a Coefficient
 
-The mass is not a coupling constant in the usual sense but the *coefficient that ties the halves*: a massless field's two halves are independent, and a massive field's two halves are locked to each other, with the coefficient fixed by the mass and by nothing else in the algebra. In the massless limit the coefficient vanishes and the two halves decouple.
+The mass is not a coupling constant in the usual sense but the *coefficient that ties the values*: a massless field's two values are independent, and a massive field's two values are locked to each other, with the coefficient fixed by the mass and by nothing else in the algebra. In the massless limit the coefficient vanishes and the two values decouple.
 
 ### What the Mass Is Not
 
@@ -169,7 +169,7 @@ The corpus's precise statement is that the **Dirac mass is linear** and pairs no
 
 ### Why Both Options Exist
 
-Both exist because the algebra carries more than one conjugation. The linear one gives the Dirac pairing of two halves; the antilinear ones give the self-pairing. Which one a given fermion uses is empirical — the neutrino is the case where the question is open — and the framework supplies the algebraic distinction without deciding the assignment.
+Both exist because the algebra carries more than one conjugation. The linear one gives the Dirac pairing of two values; the antilinear ones give the self-pairing. Which one a given fermion uses is empirical — the neutrino is the case where the question is open — and the framework supplies the algebraic distinction without deciding the assignment.
 
 That is the honest boundary, and the corpus draws it explicitly: the framework does not derive the masses and does not decide which kind a given fermion carries.
 
@@ -183,7 +183,7 @@ This article stops at the carrier and the coupling. The equation itself — the 
 
 ## Summary
 
-A Weyl spinor is one chirality; the Dirac spinor is the direct sum of the two inequivalent spinor representations and is, in the algebra, the algebra itself as a four-dimensional complex space. The mass term is the pairing bilinear $m\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}=2m\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$, verified to vanish on the diagonal and to pair the two halves, and it is parity-allowed because parity exchanges the halves. In the field equations the mass is the coefficient at which one chirality converts into the other, and the massless limit decouples the two. Chirality is the $\Xi_{\mathrm{sp}}$ eigenvalue and coincides with helicity only for a massless particle. The Majorana option is the antilinear self-pairing, available for a single Weyl spinor and physically realised, and it is a different pairing from the Dirac one, built on a different real structure.
+A Weyl spinor is a field of one value; the Dirac spinor is the direct sum of the two inequivalent spinor representations and is, in the algebra, the algebra itself as a four-dimensional complex space. The mass term is the pairing bilinear $m\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}=2m\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$, verified to vanish on the diagonal and to pair the two halves, and it is parity-allowed because parity exchanges the halves. In the field equations the mass is the coefficient at which one chirality converts into the other, and the massless limit decouples the two. Chirality is the $\Xi_{\mathrm{sp}}$ eigenvalue and coincides with helicity only for a massless particle. The Majorana option is the antilinear self-pairing, available for a single Weyl spinor and physically realised, and it is a different pairing from the Dirac one, built on a different real structure.
 
 ## Summary of Notation
 

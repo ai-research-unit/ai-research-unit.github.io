@@ -31,7 +31,7 @@ The massless two-sided equation $\mathcal{D}\tilde{\Xi}=0$ therefore carries two
 
 ### 2. The bilinear is the order parameter, and it rotates into its partner
 
-The scalar bilinear $\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}$ is real, chirality-odd, carries no vector index, and vanishes on an element of a single value — so it pairs the two values and never one with itself.
+The scalar bilinear $\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}$ is real, value-odd, carries no vector index, and vanishes on an element of a single value — so it pairs the two values and never one with itself.
 
 Under the axial transformation it is not invariant but rotates into its pseudoscalar partner,
 

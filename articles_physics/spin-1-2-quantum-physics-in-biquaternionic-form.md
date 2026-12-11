@@ -302,7 +302,7 @@ $$
 \boxed{\;\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}, \qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}\;},
 $$
 
-where $\tilde{Ξ} = \tilde{Ξ}_{L} + \tilde{Ξ}_{R}$ is a biquaternion-valued field with one component per chirality, and $m$ is the mass. In the massless case ($m = 0$), the pair decouples into two one-sided equations,
+where $\tilde{Ξ} = \tilde{Ξ}_{L} + \tilde{Ξ}_{R}$ is a biquaternion-valued field with one component per value, and $m$ is the mass. In the massless case ($m = 0$), the pair decouples into two one-sided equations,
 
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R} = 0,
@@ -310,7 +310,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 0,
 $$
 
-one for each value of the chirality. No single equation on $\tilde{Ξ}$ gathers the two: the two halves are read by different operators, and writing one letter for the sum would hide which operator acts on which value. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
+one for each value of the chirality. No single equation on $\tilde{Ξ}$ gathers the two: the two values are read by different operators, and writing one letter for the sum would hide which operator acts on which value. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 ### The Interpretation as a Spinor Field
 

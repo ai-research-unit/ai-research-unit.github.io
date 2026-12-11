@@ -102,7 +102,7 @@ The Hermitian form is the pairing of the two spaces. The form $h$ of the outline
 $$
 \begin{pmatrix}0&I_2\\ I_2&0\end{pmatrix},
 $$
-with eigenvalues $+1,+1,-1,-1$: complex inertia $(2,2)$. On the underlying real space the same form has inertia $(4,4)$, each complex dimension contributing one positive and one negative real direction. The conformal metric therefore comes from the **pairing of the two spaces**, not from counting chiralities. Remove either summand and the form has nothing to pair.
+with eigenvalues $+1,+1,-1,-1$: complex inertia $(2,2)$. On the underlying real space the same form has inertia $(4,4)$, each complex dimension contributing one positive and one negative real direction. The conformal metric therefore comes from the **pairing of the two spaces**, not from counting values. Remove either summand and the form has nothing to pair.
 
 Why the two reasons coincide. In four dimensions with the $\varepsilon$ form, $S^{*}\cong\bar S$: the dual of a left-handed spinor is right-handed. That coincidence lets one object serve both purposes, and it is the technical trick of the programme. The biquaternion algebra encodes the same coincidence in its own way. A minimal left ideal is the column space $S$, a minimal right ideal is the row space $S^{*}$, and a row times a column is the scalar pairing whose conjugate gives the Hermitian form — one algebra carrying both spaces, where twistor theory carries two spaces and no product.
 

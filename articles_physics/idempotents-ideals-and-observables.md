@@ -265,7 +265,7 @@ Each ideal is closed under left multiplication and irreducible under it. That is
 
 The two ideals are isomorphic and distinct. A nonzero map of simple modules is an isomorphism, and right multiplication by the companion nilpotent provides one. So the two ideals carry the same representation and are not the same subspace. This is why a grading is a position in the algebra and not a label on a spinor.
 
-**The algebra is simple, so there is no two-sided carrier.** Its only two-sided ideals are $0$ and $\mathbb{B}$, and $\mathbb{B}$ is reducible. Hence every carrier of the multiplication is a minimal left ideal, and the algebra is the sum of its carriers and is never one of them.
+**The algebra is simple, so there is no two-sided carrier.** Its only two-sided ideals are $0$ and $\mathbb{B}$, and $\mathbb{B}$ is reducible. Hence every irreducible left module is a minimal left ideal, and the algebra is the sum of its minimal left ideals and is never one of them.
 
 The boundary. The reading names the carrier and not what travels in it. A field, a particle and a mode are all things a carrier may hold; the algebra supplies the carrier and no dynamics, and the entry that puts a field in it must add the field equation.
 

@@ -458,7 +458,7 @@ Where the sector sits in the table. The sector is not a fourth carrier. It is th
 
 The origin. All three carriers contain the origin, and the origin is in $\Sigma_{00}$. So the statement "the centre is in $\Sigma_{10}$" is meant away from the origin, and the entry states it that way throughout. Nothing in the case depends on the value at the origin, because the origin is the zero field and carries no state.
 
-**What the table does not say.** It does not say that the three carriers exhaust the subspaces of the algebra. It says that they exhaust the ones that are invariant and irreducible under one of the two actions, which is the definition. The ideals, for instance, are two more subspaces of real dimension four each, and they are carriers of the left action but reducible for the adjoint; they belong to the spin-half entry and the four ideals of the algebra are treated with the bispinors.
+**What the table does not say.** It does not say that the three carriers exhaust the subspaces of the algebra. It says that they exhaust the ones that are invariant and irreducible under one of the two actions, which is the definition. The two closures, for instance, are two more subspaces of real dimension four each, and they are preserved by the left action but reducible for the adjoint; they belong to the spin-half entry, where the four corners of the algebra are treated with the two values.
 
 ## The Interpretations
 

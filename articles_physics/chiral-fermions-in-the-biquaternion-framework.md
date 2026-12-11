@@ -109,7 +109,7 @@ an identity for arbitrary $ϙ_L,ϙ_R$.
 
 **The same fact read positively.** Restricted to the rotation group, the left action is the **spin representation** on a minimal left ideal — [The One-Sided Action and the Spin Representation](../articles_maths/the-one-sided-action-and-the-spin-representation.html) states it and proves it. So the framework does have an irreducible carrier for spin-half matter, and what it lacks is a second one, or a second action on the same one, that would let a non-abelian group see one value and not the other. [Representation Is a Function of Spin](representation-is-a-function-of-spin.html) states the general form: representation is a function of spin, so the spinor module comes with the spinor's spin and not with a symmetry label attached.
 
-**A third reading, and the shortest one: one phase and its inverse.** Write the left action of a rotor — an element of $\mathrm{SU}(2)=\mathrm{Spin}(3)$, the unit real quaternions — on the ideal in the Peirce basis of an axis $\vec u_{\mathrm r}$. A unit rotor $\tilde u=\cos\tfrac{\omicron_{\mathrm{ang}}}{2}+\sin\tfrac{\omicron_{\mathrm{ang}}}{2}\vec u$ acts there as
+**A third reading, and the shortest one: one phase and its inverse.** Write the left action of a rotor — an element of $\mathrm{SU}(2)=\mathrm{Spin}(3)$, the unit real quaternions — on the ideal, read in the idempotent basis of an axis $\vec u_{\mathrm r}$. A unit rotor $\tilde u=\cos\tfrac{\omicron_{\mathrm{ang}}}{2}+\sin\tfrac{\omicron_{\mathrm{ang}}}{2}\vec u$ acts there as
 
 $$
 L_{\tilde u}\big|_{S_+(\vec u_{\mathrm r})}=\operatorname{diag}\bigl(e^{-i\omicron_{\mathrm{ang}}/2},\,e^{+i\omicron_{\mathrm{ang}}/2}\bigr),
@@ -161,7 +161,7 @@ The mass term is **linear** in the field and it **pairs the two values**, one pa
 
 **What it does between the values, and this is the load-bearing fact.** Two elements of the **same** value are never paired: $\mathrm{S}(X^{\natural}Y)=0$ whenever $X$ and $Y$ carry the same value. On the pair (one value, the other) the form is **nondegenerate**: at $\vec u=\vec e_z$ the minus value is spanned by $e_t+i\vec e_z$ and $\vec e_x-i\vec e_y$, the plus value by $e_t-i\vec e_z$ and $\vec e_x+i\vec e_y$, and the form takes the value $2$ on each pair of corresponding elements and $0$ across.
 
-**So the form pairs one chirality with the other and pairs neither with itself.** A nondegenerate invariant form carries a value onto the dual of the other, and by symmetry onto its own dual too; hence **each value is self-dual**.
+**So the form pairs one value with the other and pairs neither with itself.** A nondegenerate invariant form carries a value onto the dual of the other, and by symmetry onto its own dual too; hence **each value is self-dual**.
 
 **But self-duality is not self-conjugacy, and the difference is the whole point.** The conjugate action is a **different action**, and a value is not its conjugate; the two are related by the conjugation identity of the algebra and by nothing weaker. A reader who identifies the two is reading one action twice and will conclude that the values coincide, which they do not. **The form's self-duality is a statement about the pairing; self-conjugacy would be a statement about the action**; only the first is true, and it is what makes an invariant contraction between the two halves possible.
 

@@ -51,9 +51,9 @@ $$
 
 and the two ideals are isomorphic as left modules and distinct as subspaces; right multiplication by the companion nilpotent carries one to the other. The lattice of left ideals is the lattice of subspaces of $\mathbb{C}^{2}$ — $0$, a projective line of minimal ideals, $\mathbb{B}$ — and since the algebra is simple its only two-sided ideals are $0$ and $\mathbb{B}$.
 
-The algebra is simple, so there is no two-sided carrier: $\mathbb{B}$ itself is reducible, hence every carrier of the multiplication is a minimal left ideal, and the algebra is the sum of its carriers and never one of them. The axis is a parameter, not a datum: the unit real quaternions act transitively on the axes, so all minimal left ideals have one type, and a result that changes when the axis changes is a result about the frame.
+The algebra is simple, so there is no two-sided carrier: $\mathbb{B}$ itself is reducible, hence every irreducible left module is a minimal left ideal, and the algebra is the sum of its minimal left ideals and never one of them. The axis is a parameter, not a datum: the unit real quaternions act transitively on the axes, so all minimal left ideals have one type, and a result that changes when the axis changes is a result about the frame.
 
-### 3. The Peirce cut and its degenerate corner algebra
+### 3. The idempotent cut and its degenerate corner algebra
 
 A complete orthogonal pair cuts the algebra into four corners, each a complex line:
 
@@ -63,7 +63,7 @@ $$
 
 The right index of the first factor must equal the left index of the second — a row index must meet a column index — and the four lines are graded by parity with $A_0=\mathbb{B}_{++}\oplus\mathbb{B}_{--}$, $A_1=\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}$: $A_0A_0\subseteq A_0$, $A_0A_1\subseteq A_1$, $A_1A_0\subseteq A_1$, $A_1A_1\subseteq A_0$, where $A_0$ is the commutative algebra $\mathbb{C}\times\mathbb{C}$ with unit $e_t$. The decomposition gives the lines and nothing else — no element of a mixed line, no basis, no representative, no spinor.
 
-The Peirce functional is the diagonal coefficient: $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}=\varsigma_{\mathrm{prc}}(\tilde Q)\tilde\Pi_{\mathrm{id},+}$ with $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$. It is complex-linear and not multiplicative:
+The corner functional is the diagonal coefficient: $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}=\varsigma_{\mathrm{prc}}(\tilde Q)\tilde\Pi_{\mathrm{id},+}$ with $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$. It is complex-linear and not multiplicative:
 
 $$
 \varsigma_{\mathrm{prc}}(\vec e_x\vec e_y)=\varsigma_{\mathrm{prc}}(\vec e_z)=-i,\qquad \varsigma_{\mathrm{prc}}(\vec e_x)\,\varsigma_{\mathrm{prc}}(\vec e_y)=0 .
@@ -83,7 +83,7 @@ $$
 \vec\Pi_{\mathrm{nil}}'{}_{+-}=t^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-+}=t\,\vec\Pi_{\mathrm{nil},-+},\qquad t\in\mathbb{C}^{\times},
 $$
 
-two real parameters, no basis distinguished: the modulus rescales the two nilpotent directions reciprocally, the argument rotates them, and the product normalisation fixes the product of the scalings while leaving their ratio free — that ratio freedom is the ray freedom of a state vector. The whole Peirce basis has vanishing norm, all four elements being rank one in the matrix model where the norm is the determinant, so the basis of a measurement is a basis of the null cone.
+two real parameters, no basis distinguished: the modulus rescales the two nilpotent directions reciprocally, the argument rotates them, and the product normalisation fixes the product of the scalings while leaving their ratio free — that ratio freedom is the ray freedom of a state vector. The whole idempotent basis has vanishing norm, all four elements being rank one in the matrix model where the norm is the determinant, so the basis of a measurement is a basis of the null cone.
 
 ### 4. Purity is being on the cone
 
@@ -117,7 +117,7 @@ $$
 \tilde Q=\tilde U\bigl(r e_t+s\tilde Z\bigr)\tilde V^{*},\qquad \tilde U,\tilde V\in\mathrm{U}(\mathbb{B}),\qquad r\ge s\ge0,
 $$
 
-the middle factor being diagonal in the Peirce basis of the root with coefficients $r+s$ and $r-s$, which are the two singular values of $\tilde Q$. The numbers are intrinsic and the presentation is a choice: the root, the Peirce basis and its representative do not enter them. For $r>s>0$ the two unitaries are unique only up to a simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},+}+e^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s>0$ the freedom is larger, so an argument that reads a frame off an element with $r=s$ is reading a convention.
+the middle factor being diagonal in the idempotent basis of the root with coefficients $r+s$ and $r-s$, which are the two singular values of $\tilde Q$. The numbers are intrinsic and the presentation is a choice: the root, the basis and its representative do not enter them. For $r>s>0$ the two unitaries are unique only up to a simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},+}+e^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s>0$ the freedom is larger, so an argument that reads a frame off an element with $r=s$ is reading a convention.
 
 The nilpotent cone is not the light cone. A material element $\tilde R_\Phi=ir'_te_t+\vec r$ has $N=-r_t^{\prime\,2}+\lvert\vec r\rvert^{2}$, so null momenta are zero divisors; a nilpotent needs $Q_t=0$, that is $r'_t=0$, and then nullness forces $\vec r=0$ — the only nilpotent of the material sector is zero. Every nonzero null momentum lies in the zero-divisor set and outside the nilpotent cone; the nilpotent cone is four real dimensions inside the vector subspace, the material light cone three real dimensions inside a different slice, and they meet only on the pure material elements with vanishing scalar part.
 
@@ -133,7 +133,7 @@ The nilpotent cone is not the light cone. A material element $\tilde R_\Phi=ir'_
 
 1. An idempotent is a root of $+1$ halved and the halving map is a bijection, with three families — the trivial pair, the Hermitian ones over $S^{2}$, and a four-real-parameter non-Hermitian family — while a nilpotent is pure and isotropic of index two and forms a real four-dimensional cone.
 2. An idempotent generates a minimal left ideal of complex dimension two, the algebra is the direct sum of the two ideals at an axis, and being simple it has no two-sided carrier, so every carrier is a plane whose first closure is a minimal left ideal, and the axis is a parameter.
-3. The Peirce corners are four complex lines obeying $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$ with a parity grading, and the Peirce functional $Q_t-iQ_z$ is linear but not multiplicative because the algebra is simple.
+3. The four corners are four complex lines obeying $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$ with a parity grading, and the corner functional $Q_t-iQ_z$ is linear but not multiplicative because the algebra is simple.
 4. The Hermitian idempotents are the pure states, sitting exactly on the $N$-cone, and the Hermitian roots of $+1$ are the two-outcome observables — though not every observable is a root.
 5. Every element factorises as $\tilde U(re_t+s\tilde Z)\tilde V^{*}$ with $r\ge s\ge0$ its singular values, independent of the root, and the nilpotent cone is not the light cone: the only nilpotent of the material sector is zero.
 

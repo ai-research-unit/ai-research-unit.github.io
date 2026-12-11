@@ -265,7 +265,7 @@ Why one loop is final here. In a conformal theory the anomaly is one-loop exact:
 
 ### The Non-Central Case
 
-Where the determinant does not factor. For a massive operator whose mass term carries one chirality value into the other, the determinant does not factor and acquires a phase, the eta invariant of the operator family. The anomaly remains the curvature statement; the phase is its topological partner, and the $\theta$ vacuum is what reads it. The distinction is the determinant article's, and it is what separates this article from the next one in the group.
+Where the determinant does not factor. For a massive operator whose mass term carries one value into the other, the determinant does not factor and acquires a phase, the eta invariant of the operator family. The anomaly remains the curvature statement; the phase is its topological partner, and the $\theta$ vacuum is what reads it. The distinction is the determinant article's, and it is what separates this article from the next one in the group.
 
 ## The Proper-Time Representation, the Chiral Pair and the Mass
 

@@ -141,7 +141,7 @@ makes the theta angle removable.
 fundamental and none in the conjugate — would have a nonzero gauge anomaly and would not be a consistent theory.
 The vector-like arrangement is not a convenience; it is the only consistent one for this content.
 
-**What the chiralities do in the phase.** Below $M_{\mathrm{VR}}$, the bilinear $\bar\xi\xi$ pairs a left-handed
+**What the two values do in the phase.** Below $M_{\mathrm{VR}}$, the bilinear $\bar\xi\xi$ pairs a left-handed
 with a right-handed field, so the condensate needs both values and breaks the axial symmetry while keeping
 the vector one. That is *The Effective Theory*'s mechanism, and it begins here with the field list.
 

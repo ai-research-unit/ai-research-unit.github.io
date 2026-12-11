@@ -5,7 +5,7 @@
 
 **Claim.** Chirality is a side: a pure left multiplier carries the left slot, a pure right multiplier the right slot, a scalar both slots at once, and the remaining operators no single side — physics uses one basis operator $-iR_u$ (for a scalar-free $u$ with $u^2=-e_t$) which is an example of the right slot and never the definition of it, the Dirac operator is a pure left multiplier, the two therefore commute, and what carries a field from one value to the other is not the mass of the pair but a right multiplication by an element that anticommutes with $u$.
 
-Two words, one used here. *Operator* chirality is the side on which an operator multiplies; *spinor* chirality is the value an element takes under the chirality operator, and belongs to the bispinor entry. A value needs a declared axis; a side does not, and no statement below is about a value.
+Two words, one used here. *Operator* chirality is the side on which an operator multiplies; *spinor* chirality is the value an element takes under the chirality operator, and belongs to the entry on the field. A value needs a declared axis; a side does not, and no statement below is about a value.
 
 ## The Load-Bearing Ideas
 

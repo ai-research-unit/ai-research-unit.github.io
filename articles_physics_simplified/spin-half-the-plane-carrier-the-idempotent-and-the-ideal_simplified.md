@@ -39,7 +39,7 @@ The even dimension is the reason there is no spin-one module: every finite-dimen
 
 ### 4. State versus operator
 
-An operator statement is a statement about $\mathfrak{k}$ or about the algebra, and it can be made without choosing anything. A state statement needs the ideal, because an amplitude is a component, and a component is a coefficient in a basis of an ideal. The cost of a state is one idempotent, and it is paid once per frame. That is the precise sense in which the ideal is the carrier of states and not of operators.
+An operator statement is a statement about $\mathfrak{k}$ or about the algebra, and it can be made without choosing anything. A state statement needs the ideal, because an amplitude is a component, and a component is a coefficient in a basis of an ideal. The cost of a state is one idempotent, and it is paid once per frame. That is the precise sense in which the closure is the carrier of states and not of operators.
 
 ### 5. The generic model fixes the carrier, not the sector
 

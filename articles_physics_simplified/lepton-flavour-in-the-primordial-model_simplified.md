@@ -20,7 +20,7 @@ Why the distinction matters: the bound $M_X\gtrsim7.52\times10^{-15}$ is quoted 
 
 ### 1. What the model fixes
 
-Integrating out the sextet at tree level gives one four-fermion operator per chirality:
+Integrating out the sextet at tree level gives one four-fermion operator per value:
 
 $$
 \frac{g_4^2}{2M_X^2}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,\mathbf{g}_{\imath}P_L\ell)(\bar q'\,\mathbf{g}_{\imath}P_L\ell')+(L\to R)\Bigr].

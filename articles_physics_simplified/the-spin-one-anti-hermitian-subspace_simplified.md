@@ -108,7 +108,7 @@ the $i$ being what makes the time term negative while the three space terms are 
 - No quantisation: the weight operator is a classical Hermitian operator on a complexified real vector space, its eigenvalues are integers, and there is no Hilbert space, commutation relation or normal ordering — the integers come from the geometry of the commutator, not from a quantisation rule.
 - No spin–statistics: $(-1)^{2s}=+1$ is a statement about the action of a full turn on the carrier, not about statistics.
 - No statement about which particles exist.
-- The list of three carriers is finite by the classification, not by survey; the ideals are two further subspaces of real dimension four, carriers of the left action but reducible for the adjoint.
+- The list of three carriers is finite by the classification, not by survey; the ideals are two further subspaces of real dimension four, irreducible under the left action but reducible for the adjoint.
 
 ## Five-Sentence Summary
 

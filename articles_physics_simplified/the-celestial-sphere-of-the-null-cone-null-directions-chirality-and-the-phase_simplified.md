@@ -81,7 +81,7 @@ The full little group of a null direction is $ISO(2)$, the semidirect product of
 
 ### 6. The reading
 
-The sphere is the *sky of a photon*: the direction of propagation is a point of $S^{2}$, the two helicities are the two weights of the phase over that point, and the transitive Lorentz action on the sphere is the statement that no direction is preferred. The the two values make the statement spinorial: the complexified sphere is the product of the two chiral spheres, and a massless field of definite chirality lives on one of the two rulings while the real, physical directions are the diagonal on which the two are conjugate.
+The sphere is the *sky of a photon*: the direction of propagation is a point of $S^{2}$, the two helicities are the two weights of the phase over that point, and the transitive Lorentz action on the sphere is the statement that no direction is preferred. The the two values make the statement spinorial: the complexified sphere is the product of the two chiral spheres, and a massless field of definite value lives on one of the two rulings while the real, physical directions are the diagonal on which the two are conjugate.
 
 ## What the Reading Does Not Claim
 

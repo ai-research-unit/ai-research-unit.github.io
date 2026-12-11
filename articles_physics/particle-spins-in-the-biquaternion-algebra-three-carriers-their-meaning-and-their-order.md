@@ -81,7 +81,7 @@ The carrier has $2\cdot\tfrac12+1=2$ states, and its module is four real dimensi
 
 But conjugation does not preserve the ideal. Taking a rotor and conjugating the whole ideal gives another ideal of the same dimension, and the two are different subspaces: the span of the two has dimension eight, the whole algebra. So the ideal is not a property of the algebra; it is a property of the algebra together with a chosen axis. This is the proof of the sentence the corpus uses in its discussion of the state: the axis is a frame and not a datum.
 
-Therefore the ideal is a carrier of states and not of operators. An operator statement is a statement about $\mathfrak{k}$ or about the algebra, and it can be made without choosing anything. A state statement needs the ideal, because an amplitude is a component, and a component is a coefficient in a basis of an ideal. The cost of a state is one idempotent, and it is paid once per frame.
+Therefore the ideal carries the states and not the operators. An operator statement is a statement about $\mathfrak{k}$ or about the algebra, and it can be made without choosing anything. A state statement needs the ideal, because an amplitude is a component, and a component is a coefficient in a basis of an ideal. The cost of a state is one idempotent, and it is paid once per frame.
 
 ## The Centre Is What No Frame Can Move
 

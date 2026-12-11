@@ -751,7 +751,7 @@ The three carriers meet the stratum in three different ways, and one of them is 
 
 **The centre is empty, and the emptiness is exact.** On the centre $N=q_t^{2}$, which vanishes only at the apex, and the apex is in the doubly degenerate stratum. So the light cone of the first carrier is a single point: a null scalar amplitude is the zero amplitude. The reading is that a scale and a phase are not a direction, and the stratum's content is a direction.
 
-The ideals are almost the whole carrier. Every member of $S_\pm$ has $N=0$ and $B^{2}=-q_t^{2}$ for its scalar part $q_t$, so $B^{2}$ vanishes exactly on the line $q_t=0$. Hence
+The ideals are almost the whole algebra. Every member of $S_\pm$ has $N=0$ and $B^{2}=-q_t^{2}$ for its scalar part $q_t$, so $B^{2}$ vanishes exactly on the line $q_t=0$. Hence
 
 $$
 \Sigma_{01}\cap S_{\pm}=\{q_t\neq0\},

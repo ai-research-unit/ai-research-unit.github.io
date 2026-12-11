@@ -15,7 +15,7 @@ $$
 
 because the square of the root is the unit. Nothing else enters: no axis, no ordering, no choice of coordinates — the root is the whole of the non-trivial data, and which root is chosen decides every subsequent statement, including whether the change of description preserves length. An element with $\tilde Z^{2}=e_t$ is either central, $\pm e_t$, or pure with $(\vec Z,\vec Z)=-1$; the pure roots are a family of real dimension four, containing the purely imaginary unit vectors $i\vec u$; a root is Hermitian when $\tilde Z^{*}=\tilde Z$, and the Hermitian roots are exactly the central pair and the $i\vec u$.
 
-The kernel is invertible at every root and every phase, with inverse $W(-\omega)$, and its norm is the unit at every root; what fails at the central roots is the identification of the inverse with the conjugation, not invertibility. In Peirce form,
+The kernel is invertible at every root and every phase, with inverse $W(-\omega)$, and its norm is the unit at every root; what fails at the central roots is the identification of the inverse with the conjugation, not invertibility. In corner form,
 
 $$
 W=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},+}+e^{+2\pi i\omega t}\tilde\Pi_{\mathrm{id},-},

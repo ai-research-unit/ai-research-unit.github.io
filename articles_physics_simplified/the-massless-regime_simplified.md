@@ -53,7 +53,7 @@ $$
 \tilde Q^{n}=\kappa^{\,n-1}\tilde Q,\qquad n\geq1,
 $$
 
-checked at $\kappa^{6}$ for $n=7$ to $1.9\times10^{-10}$ and at $n=2$ to $8.9\times10^{-15}$; there is a unique Peirce form $\operatorname{diag}(\kappa,0)$, four joint eigenvectors, and a four-idempotent centraliser. A zero eigenvalue is *a value*, not a missing mode: it is one eigenvalue of one element, with its own idempotent and its own line in both annihilators, and a count of eigenvalues is a count of spectral data, not of particles.
+checked at $\kappa^{6}$ for $n=7$ to $1.9\times10^{-10}$ and at $n=2$ to $8.9\times10^{-15}$; there is a unique corner form $\operatorname{diag}(\kappa,0)$, four joint eigenvectors, and a four-idempotent centraliser. A zero eigenvalue is *a value*, not a missing mode: it is one eigenvalue of one element, with its own idempotent and its own line in both annihilators, and a count of eigenvalues is a count of spectral data, not of particles.
 
 ### 5. What fails: the polar description in full
 
@@ -85,7 +85,7 @@ $$
 \ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad \ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad \ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde\Pi_{\mathrm{id}}' ;
 $$
 
-in the Peirce basis $L_{\tilde Q}/\kappa=\operatorname{diag}(1,1,0,0)$ and $R_{\tilde Q}/\kappa=\operatorname{diag}(1,0,1,0)$. Computed, both ranks are two, the two kernels sum to a three-dimensional space and meet in a line. The element annihilates information, and the two one-sided readings annihilate *different* information; the shared line is the frozen mode.
+in the idempotent basis $L_{\tilde Q}/\kappa=\operatorname{diag}(1,1,0,0)$ and $R_{\tilde Q}/\kappa=\operatorname{diag}(1,0,1,0)$. Computed, both ranks are two, the two kernels sum to a three-dimensional space and meet in a line. The element annihilates information, and the two one-sided readings annihilate *different* information; the shared line is the frozen mode.
 
 ### 7. The material part: the light cone minus its apex
 

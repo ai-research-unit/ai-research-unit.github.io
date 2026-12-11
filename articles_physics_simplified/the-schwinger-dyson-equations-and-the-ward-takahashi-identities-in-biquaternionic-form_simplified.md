@@ -101,7 +101,7 @@ The identities of items 4 and 5 are statements about a measure, and every regula
 
 1. The integral of a total derivative in field space vanishes when the measure is translation invariant, and that single fact generates both families of quantum identities.
 2. Setting the inserted functional to one and then to a product of fields gives the quantum equation of motion and the hierarchy with its contact terms.
-3. The central kinetic operator supplies the scalar equation, the chirality-mixing mass supplies the mixing in the fermionic hierarchy, and the connection supplies the Yang–Mills statement.
+3. The central kinetic operator supplies the scalar equation, the value-mixing mass supplies the mixing in the fermionic hierarchy, and the connection supplies the Yang–Mills statement.
 4. The algebra's canonical symmetry is the central phase, whose generator is $i$ and whose conserved current lies in $\mathbb{B}_{\Phi}$, with the abelian Ward identity $Z_{1}=Z_{2}$ as its standard face.
 5. The axial identity acquires the topological anomaly because the fermionic measure is not invariant, and the non-abelian family closes because BRST is nilpotent — and at a finite cutoff every such identity is deformed, with the remainder a Jacobian of a change of variables and not a symmetry breaking.
 

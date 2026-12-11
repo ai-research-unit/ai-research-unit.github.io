@@ -35,7 +35,7 @@ so its only idempotents are $0$ and $e_t$ and no non-trivial idempotent commutes
 
 ### 3. Everything fails at once, and what survives
 
-Invertibility, eigenbasis, the Peirce decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail, and they fail for the one reason. The algebra keeps working; it is the element that has collapsed. What survives is a flag $0\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, a Jordan block, a flow and two annihilators.
+Invertibility, eigenbasis, the corner decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail, and they fail for the one reason. The algebra keeps working; it is the element that has collapsed. What survives is a flag $0\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, a Jordan block, a flow and two annihilators.
 
 $$
 L_{\tilde Q}^{2}=R_{\tilde Q}^{2}=0,\qquad \operatorname{rank}L_{\tilde Q}=\operatorname{rank}R_{\tilde Q}=2,\qquad \operatorname{im}L_{\tilde Q}=\ker L_{\tilde Q},

@@ -74,4 +74,3 @@ The labels $0,1,2,3$ and $\tfrac32$ belong to the principal copy of $\mathrm{SU}
 
 Kept: the pair/group/space rule with the spectral check; the roster with carrier-versus-closure; the three-row table with all Casimir spectra; the no-go in its careful provenance form with the order-two misleading case; the branching table, the used quartet and the branching-not-content warning; spin two's two sixes, spin three's absence, the Rarita–Schwinger count, and the numeral four in its four places.
 
-*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

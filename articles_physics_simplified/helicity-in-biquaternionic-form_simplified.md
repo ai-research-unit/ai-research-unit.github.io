@@ -25,7 +25,7 @@ The orbital part occupies the central scalar slot $e_t$ and the spin part the ve
 
 A nonzero biquaternion is a zero divisor exactly when its biquaternion norm vanishes; for $\tilde P_\Phi=iEe_t+\vec p$ the norm is $-E^2+\vec p^2=-m^2$, so at $m=0$ the element is a zero divisor — the light cone of $\mathbb{B}_\Phi$ *is* the zero-divisor cone — while at $m\neq0$ it is invertible and the matrix has rank two.
 
-At $m=0$, $\det\mathsf{M}_2(\tilde P_\Phi)=0$ with $\mathsf{M}_2\neq0$, so $\mathsf{M}_2(\tilde P_\Phi)=i(EI_2-\vec p\cdot\boldsymbol\sigma)$ has rank exactly one, and the parenthesised matrix $p_{\alpha\bar\beta}=E\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$ is the standard Hermitian spinor-helicity bispinor.
+At $m=0$, $\det\mathsf{M}_2(\tilde P_\Phi)=0$ with $\mathsf{M}_2\neq0$, so $\mathsf{M}_2(\tilde P_\Phi)=i(EI_2-\vec p\cdot\boldsymbol\sigma)$ has rank exactly one, and the parenthesised matrix $p_{\alpha\bar\beta}=E\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$ is the standard Hermitian spinor-helicity matrix.
 
 Rank one is factorisability: a nonzero $2\times2$ matrix has rank one if and only if $M=\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^T$ for nonzero columns, unique up to scaling — so $\mathsf{M}_2(\tilde P_\Phi)=\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^T$ with the factors in $S$ and $\bar S$, which is the spinor-helicity factorisation $p_{\alpha\bar\beta}=\varpi_{\mathrm{twz},\alpha}\bar\varpi_{\mathrm{twz},\bar\beta}$, not an analogy. For a real momentum the matrix is anti-Hermitian of the form $iuu^{\dagger}$, so the factors are conjugate up to a phase, $\bar\varpi_{\mathrm{twz}}\sim\varpi_{\mathrm{twz}}^*$; for a complexified momentum they become independent, flagged as an extension off $\mathbb{B}_\Phi$.
 
@@ -41,13 +41,13 @@ Two qualifications stay explicit: the full little group of a massless particle i
 
 ### 5. The massless limit is singular, though the operator is not
 
-For $m\neq0$ the matrix is invertible and of rank two, so there is no one-term factorisation: the massive bispinor needs two terms, $p_{\alpha\bar\beta}=\varpi_{\mathrm{twz},\alpha}\bar\varpi_{\mathrm{twz},\bar\beta}+\mu_\alpha\bar\mu_{\bar\beta}$, one per physical polarization, and the little group is $SU(2)$ rather than $U(1)$. The defect measures the discontinuity: $\tilde P_\Phi^2=2iE\tilde P_\Phi+m^2e_t$, so the zero-divisor relation $\tilde P_\Phi^2=2P_t\tilde P_\Phi$ holds only at $m=0$ and the departure is additive of order $m^2$.
+For $m\neq0$ the matrix is invertible and of rank two, so there is no one-term factorisation: the massive field needs two terms, $p_{\alpha\bar\beta}=\varpi_{\mathrm{twz},\alpha}\bar\varpi_{\mathrm{twz},\bar\beta}+\mu_\alpha\bar\mu_{\bar\beta}$, one per physical polarization, and the little group is $SU(2)$ rather than $U(1)$. The defect measures the discontinuity: $\tilde P_\Phi^2=2iE\tilde P_\Phi+m^2e_t$, so the zero-divisor relation $\tilde P_\Phi^2=2P_t\tilde P_\Phi$ holds only at $m=0$ and the departure is additive of order $m^2$.
 
 Three things fail to be continuous — the rank drops from two to one, the factorisation from two terms to one, and the little group from $SU(2)$ to $U(1)$ — while the operator is continuous through the limit: it never divides by the mass, and $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ is defined at every $m$. What fails is not the operator but the identification of its values with a little-group weight.
 
 ### 6. Chirality is not helicity
 
-Chirality is the eigenvalue of $\xi=-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier carrying one eigenspace to minus itself and the other to plus itself — a slot, not a central sign. Helicity is the eigenvalue of $\digamma_{\mathrm{hlc}}$, a projection on the momentum, fixed by the little group and dependent on it.
+The value is the eigenvalue of $\xi=-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier carrying one eigenspace to minus itself and the other to plus itself — a slot, not a central sign. Helicity is the eigenvalue of $\digamma_{\mathrm{hlc}}$, a projection on the momentum, fixed by the little group and dependent on it.
 
 So they differ in kind: chirality is a fixed side, the same in every frame and for every momentum; helicity needs a momentum to exist. At $m=0$ the two labels agree on a positive-energy state, because the little group is then the $U(1)$ that the chiral basis operator also defines; at $m\neq0$ they part, the mass being the pair that exchanges the two chiral parts, central in coefficient and odd under the basis operator. Helicity is conserved because $\vec J\cdot\vec u_p$ has both factors conserved by free motion, and chirality is not, because the mass term flips it.
 
@@ -69,4 +69,3 @@ Helicity is one object on two levels — the spin projected on a declared moment
 
 Kept: the claim; the symbol list; the declared axis and the operator with its spectrum and the carrier/state distinction; the orbital vanishing with the slot asymmetry; the zero-divisor criterion and the rank-one matrix; the factorisation lemma with uniqueness up to scaling and the reality condition; both brackets and the $+1$ convention; the scaling invariance, the $U(1)$ and the rotor remark; the weight formula with both spinor degrees; the $ISO(2)$ qualification; the two-term massive factorisation and $SU(2)$; the defect identity with its $m^2$ order; the three discontinuities and the operator's continuity; and the chirality-versus-helicity contrast with the $m=0$ coincidence and the conservation argument.
 
-*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Three words name three fermions, and in this framework the difference between them is a difference between three conditions on one element $\tilde\Xi$ of $\mathbb{B}$: an arbitrary element is Dirac, an element of one chirality value is Weyl, and an element fixed by one antilinear involution is Majorana — so no second carrier is needed, and the involution is the coefficient conjugation multiplied by the central $i$.
+**Claim.** Three words name three fermions, and in this framework the difference between them is a difference between three conditions on one element $\tilde\Xi$ of $\mathbb{B}$: an arbitrary element is Dirac, an element of one value is Weyl, and an element fixed by one antilinear involution is Majorana — so no second carrier is needed, and the involution is the coefficient conjugation multiplied by the central $i$.
 
 The programme's own limit, stated at once: the framework supplies the flat kinematics and imports the dynamics — the field, the values, the conjugations and the pairings are the algebra's, and the Dirac operator is written here because the algebra can write it, not because the algebra forces it.
 
@@ -19,7 +19,7 @@ The field is an element $\tilde\Xi$ of $\mathbb{B}$, with four complex coefficie
 | Weyl | one value absent, $\tilde\Xi=\tilde\Xi_L$ or $\tilde\Xi=\tilde\Xi_R$ | $4$ | one |
 | Majorana | fixed by a conjugate-linear involution, $\tilde\Xi=\tilde\Xi_c$ | $4$ | two, mutually conjugate |
 
-The counts are read off the algebra: four complex coefficients give eight real ones; a single value gives four; and an antilinear involution of the eight-dimensional real space has a four-dimensional fixed space, because multiplication by $i$ exchanges its $+1$ and $-1$ eigenspaces and the two have equal dimension. An element is not a column and a value is not an ideal: a reader who writes the element as a column of four numbers is displaying it in the Peirce basis, a choice of frame the algebra does not make — the display is legitimate, and the article does not use it.
+The counts are read off the algebra: four complex coefficients give eight real ones; a single value gives four; and an antilinear involution of the eight-dimensional real space has a four-dimensional fixed space, because multiplication by $i$ exchanges its $+1$ and $-1$ eigenspaces and the two have equal dimension. An element is not a column and a value is not an ideal: a reader who writes the element as a column of four numbers is displaying it in the idempotent basis, a choice of frame the algebra does not make — the display is legitimate, and the article does not use it.
 
 ### 2. The charge conjugation
 
@@ -95,4 +95,3 @@ On one biquaternion element, Dirac is no condition, Weyl is one value absent and
 
 Kept: the claim and the programme's limit; the field's eight real components; the chirality operator with its two eigenvalues; the product rules; the column-versus-Pece warning; the full three-row condition table with the dimension argument; the three requirements on the charge conjugation; the self-conjugacy of the spinor module with $2\cong\bar2$; the four multipliers with both squares and the anticommutator; the operator, the sign vector and the $i^2=-1$ origin of the time sign; the conjugation with the $\mathcal{C}^2$ line; the condition and both value readings; the equation with $\nu_m=m$; the propagation argument with $D\delta=-m\delta$; the frequency-reversal remark; the mass-shell computation with $4\pi^2\nu_m^2$; the no-self-conjugate-mode argument; the two criteria for bilinears and all three results; the no-fermion-number reading; the commuting-element caution; the Weyl contrast; the four conjugations and the order criterion; the neutrino's empirical constraints and the vanishing moment; the not-supplied list; the double-beta-decay consequence; the see-saw one-liner; the sector-split verdict; and the transcription objection.
 
-*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

@@ -184,7 +184,7 @@ $$
 | --- | --- | --- | --- |
 | Schrödinger | yes | the nodal set | a nodal surface |
 | Klein–Gordon | yes | the nodal set | a nodal surface |
-| spin, spinor | no | strictly larger than the nodal set | a field of one chirality, or a one-sided wave |
+| spin, spinor | no | strictly larger than the nodal set | a field of one value, or a one-sided wave |
 | Proca | no | the lightlike set $\tilde A_\Phi\tilde A_\Phi^{\natural}=0$ | a lightlike potential, $r=0$ |
 
 **The two central rungs are the exception and the exclusion explains the block's tone.** A central element's norm is the square of one complex number, so its cone and its zero set coincide, and the chart's failure is a failure at nodes — which is why the scalar fluid reads as a fluid with vortices rather than as a chart with holes, exactly as the domain article says. **At the two non-central rungs the cone is a genuine hypersurface and it cuts through the region where the density is largest**: a chiral field of any amplitude, and a lightlike potential of any amplitude, have no word.

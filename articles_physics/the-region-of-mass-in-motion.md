@@ -94,7 +94,7 @@ So the two invariants are the two elementary symmetric functions of the pair: th
 
 ### The Eigenbasis, in Brief
 
-Every element of the region carries a idempotent basis in which its own left multiplication is diagonal. With a fixed square root $B$ of $B^{2}$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+Every element of the region carries an idempotent basis in which its own left multiplication is diagonal. With a fixed square root $B$ of $B^{2}$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 \vec U=\frac{\vec Q}{B},\qquad

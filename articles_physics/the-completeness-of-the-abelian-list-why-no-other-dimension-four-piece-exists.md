@@ -109,7 +109,7 @@ the two-derivative sector is two structures and no more.
 With $\tilde{Ξ}$ and $\bar{\tilde{Ξ}}$ the dimension is three, so exactly one more unit is available.
 
 **One derivative.** $-\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$ — the kinetic term. It is the only one: the derivative
-must be contracted with a gamma matrix to be a Lorentz scalar, and the contraction is unique up to a total derivative
+must be contracted with a basis operator to be a Lorentz scalar, and the contraction is unique up to a total derivative
 and the equations of motion.
 
 **No derivative.** $\bar{\tilde{Ξ}}\tilde{Ξ}$ with coefficient $m$ — the mass. The second bilinear, $-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z$, is
@@ -211,7 +211,7 @@ mixed families the counts were exhausted one by one.
 
 *Lorentz.* Within each shape, the free indices must all be contracted, and the contractions are the ones listed.
 There is no leftover contraction: the four-vector has one index, $F$ has two antisymmetric ones, and the fermion
-bilinears have none after the gamma matrix is contracted.
+bilinears have none after the basis operator is contracted.
 
 The three arguments together exhaust the possibilities, and the redundancies remove the duplicates. Nothing is left
 for an eighth structure to be.

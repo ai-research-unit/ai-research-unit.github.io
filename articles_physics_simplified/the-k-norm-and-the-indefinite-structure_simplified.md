@@ -48,7 +48,7 @@ The wall is the common boundary: the norm is a real polynomial, so its non-zero 
 
 The wall is a single orbit: the isometry group $\mathrm{U}(1,3)$ acts transitively on $\mathcal K\setminus\{0\}$, so no continuous invariant distinguishes two non-zero null elements except the scale, which the action also moves.
 
-### 3. The null set: one cone, two strata, and the Peirce lines
+### 3. The null set: one cone, two strata, and the corner lines
 
 $$
 \mathcal K=\{\mathrm{Kr}=0\}=\bigl\{Q_t(e_t+W):Q_t\in\mathbb{C}^{\times},\ W\in S^{5}\bigr\},
@@ -70,9 +70,9 @@ $$
 \mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N=\mathbb{C}^{\times}\cdot\bigl(e_t+iS^{2}\bigr),\qquad \mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d},
 $$
 
-the doubly null stratum being the union of the Peirce lines $\mathcal K_{\mathrm d}\setminus\{0\}=\bigcup_{\vec u\in S^{2}}\mathbb{C}(e_t+i\vec u)$ with $\tilde\Pi_{\mathrm{id},\vec u}=\tfrac12(e_t+i\vec u)$ idempotent, of real dimension four. The two strata are separated by the algebraic norm and by nothing else: on $\mathcal K_{\mathrm u}$ the norm takes every non-zero complex value (a cone of invertibles), on $\mathcal K_{\mathrm d}$ it vanishes identically (zero divisors), while the K value is zero on both — the precise sense in which the metric partition cannot see the difference.
+the doubly null stratum being the union of the corner lines $\mathcal K_{\mathrm d}\setminus\{0\}=\bigcup_{\vec u\in S^{2}}\mathbb{C}(e_t+i\vec u)$ with $\tilde\Pi_{\mathrm{id},\vec u}=\tfrac12(e_t+i\vec u)$ idempotent, of real dimension four. The two strata are separated by the algebraic norm and by nothing else: on $\mathcal K_{\mathrm u}$ the norm takes every non-zero complex value (a cone of invertibles), on $\mathcal K_{\mathrm d}$ it vanishes identically (zero divisors), while the K value is zero on both — the precise sense in which the metric partition cannot see the difference.
 
-The doubly null stratum is entirely spectrally regular off the origin: on it $Q_t^{2}+B^{2}=0$ with $Q_t\neq0$, hence $B^{2}=-Q_t^{2}\neq0$, so a spectral subdivision of it would have nothing to subdivide. And no non-zero null element is nilpotent — a nilpotent has $Q_t=0$ while the null set off the origin has $Q_t\neq0$; the nilpotent cone is a different four-dimensional cone lying entirely in the open negative region, $\mathrm{Kr}(\vec\Pi_{\mathrm{nil}})=-\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}<0$. Products of null elements leave the null set in all three ways: $(e_t+\vec e_x)(e_t-\vec e_x)=2e_t$ (value $4$), $(e_t+\vec e_x)^{2}=2\vec e_x$ (value $-4$), $(e_t+\vec e_x)(e_t+i\vec e_x)=(1-i)e_t+(1+i)\vec e_x$ (value $0$). The maximal totally isotropic subspace is a complex line and a real plane, of Witt index one over $\mathbb{C}$ and two over $\mathbb{R}$, and a real isotropic plane is never a Peirce line.
+The doubly null stratum is entirely spectrally regular off the origin: on it $Q_t^{2}+B^{2}=0$ with $Q_t\neq0$, hence $B^{2}=-Q_t^{2}\neq0$, so a spectral subdivision of it would have nothing to subdivide. And no non-zero null element is nilpotent — a nilpotent has $Q_t=0$ while the null set off the origin has $Q_t\neq0$; the nilpotent cone is a different four-dimensional cone lying entirely in the open negative region, $\mathrm{Kr}(\vec\Pi_{\mathrm{nil}})=-\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}<0$. Products of null elements leave the null set in all three ways: $(e_t+\vec e_x)(e_t-\vec e_x)=2e_t$ (value $4$), $(e_t+\vec e_x)^{2}=2\vec e_x$ (value $-4$), $(e_t+\vec e_x)(e_t+i\vec e_x)=(1-i)e_t+(1+i)\vec e_x$ (value $0$). The maximal totally isotropic subspace is a complex line and a real plane, of Witt index one over $\mathbb{C}$ and two over $\mathbb{R}$, and a real isotropic plane is never a corner line.
 
 ### 4. The two partitions, and the single implication between them
 
@@ -129,7 +129,7 @@ Left multiplication $L_{\tilde Q}$ has rank $4$ on every invertible element, $2$
 1. The K norm is $\lvert Q_t\rvert^{2}-\lVert\vec Q\rVert^{2}$, real, homogeneous of degree two, non-degenerate, of inertia $(1,3)$ on $\mathbb{C}^{4}$ and $(2,6)$ on the real parameters, and it is the plain norm read on moduli.
 2. It is not multiplicative in either direction and no multiplication preserves it except a scalar of modulus one, although both conjugations do.
 3. The wall $\{\mathrm{Kr}=0\}$ is a smooth hypersurface of real dimension seven, a single $\mathrm{U}(1,3)$ orbit, splitting the algebra into a positive region of homotopy type $S^{1}$ and a negative region of homotopy type $S^{5}$ that are not homeomorphic.
-4. The null set splits into the doubly null Peirce lines, which are zero divisors and spectrally regular, and the isotropic units, which are invertible and carry every non-zero value of $N$ — and positive implies invertible while no converse holds.
+4. The null set splits into the doubly null corner lines, which are zero divisors and spectrally regular, and the isotropic units, which are invertible and carry every non-zero value of $N$ — and positive implies invertible while no converse holds.
 5. The operators follow the algebraic norm rather than the value, lightlike coincides with massless only on the two physical sectors, and the level sets are the orbits $\mathrm{U}(1,3)/\mathrm{U}(3)$ and $\mathrm{U}(1,3)/\mathrm{U}(1,2)$.
 
 ## One-Sentence Version

@@ -95,7 +95,7 @@ Why the internal case cannot produce a law: a force law is an equation for a tra
 
 |  | Schrödinger | Klein–Gordon | Dirac | Proca | $\mathrm{SU}(4)$ |
 |---|---|---|---|---|---|
-| S1 | first order in time, kinetic $+\tfrac{h^{2}}{8\pi^{2}m}\lvert\nabla\tilde\Xi\rvert^{2}$, potential $V$ | second order, kinetic $+$ mass | first order, the Dirac kinetic term with the bispinor ideal | second order, kinetic $+\tfrac12m^{2}A^{2}$ | second order, $\mathrm{Tr}(D_{\imath}PD_{\imath}P)$ plus the eigenvalue potential |
+| S1 | first order in time, kinetic $+\tfrac{h^{2}}{8\pi^{2}m}\lvert\nabla\tilde\Xi\rvert^{2}$, potential $V$ | second order, kinetic $+$ mass | first order, the Dirac kinetic term with the field space | second order, kinetic $+\tfrac12m^{2}A^{2}$ | second order, $\mathrm{Tr}(D_{\imath}PD_{\imath}P)$ plus the eigenvalue potential |
 | S2 | $\varrho e^{i\theta}\varepsilon e_t$, $2+1$ data | same | $\varrho e^{i\theta}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}$, $1+1+3+3$ | $\varepsilon i\varrho\tilde U_{\Psi,\mathrm{b}}$ | $U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, $4+12$ |
 | S3 | real central, central imaginary | same | four types | real central, Hermitian traceless | four eigenvalues, frame's twelve |
 | S4 | phase first order, scale second | phase first order, scale second | phase first order, frame's | frame first order, scale second | frame's guidance algebraic, density second |
@@ -148,4 +148,3 @@ Five independently written fluid derivations share one skeleton — action as pa
 
 Kept: all five step statements with the summary table; the action display and the logarithm argument; the four-type table and the bijection with its three failure loci; the $\mathcal A_{\imath}$ decomposition; the coordinate-to-slot table; S4's three parts, three operations and three kinds of term; the S5 table and the Wong's-equations discriminator; the five-by-five matrix; the five questions with five failure modes; the classical counts $8/5/4/2$; and the three-equivalence table.
 
-*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

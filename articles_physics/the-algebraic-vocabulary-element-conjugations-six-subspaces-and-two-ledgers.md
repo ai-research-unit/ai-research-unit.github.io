@@ -253,7 +253,7 @@ The linearity matches the symmetry. Parity is $\mathbb{C}$-linear, which is the 
 **What the field adds to this table, and why the two counts do not conflict.** A reader who meets the discrete symmetries on the field will find $C$ listed as a **generator** there, beside $P$ and $T$, and will read that as a contradiction of the paragraph above. It is not, and the reason is worth stating because the two statements are one letter apart:
 
 - the table above is a table of **maps of the coefficients**, and its $C$ is $\flat=-\ast$, whose square is $+1$ because a conjugation is an involution;
-- the field's $C$ is a different map. Beside the conjugation it exchanges the two chirality entries, and **no multiplication by a constant element exchanges them**: a multiplication reaches both entries with one factor on a fixed side, so it is diagonal on the pair and cannot permute it. The permutation has to be written in.
+- the field's $C$ is a different map. Beside the conjugation it exchanges the two value entries, and **no multiplication by a constant element exchanges them**: a multiplication reaches both entries with one factor on a fixed side, so it is diagonal on the pair and cannot permute it. The permutation has to be written in.
 
 **That is what makes $C$ a new direction on the field and only a sign on the coefficients.** The field's $C$ is not a coefficient map, so it is not in the Klein four, and the count of three does not change; but it is a direction on the field that the Klein four does not span, so on the field the count of generators does change. **The square is the diagnostic of which object is in front of you**: $\flat^2=+1$ on the coefficients, $C^2=-e_t$ on the field, and the catalogue calls the second the fermionic sign.
 

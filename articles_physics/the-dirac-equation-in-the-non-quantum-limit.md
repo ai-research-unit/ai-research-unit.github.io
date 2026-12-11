@@ -207,7 +207,7 @@ $$
 
 the free shell with the mechanical variables in place of the canonical ones. One relation among four components, and the statement that the mechanical wavevector over $\nu_m$ is invertible.
 
-**The polarisation is the free relation in the kinetic frame.** The chiral link is $\tilde\Xi_0^{L}=-\mathcal B_\Psi\tilde\Xi_0^{R}$ with $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$, and $\mathcal B_\Psi$ is now the kinetic boost. The two halves are therefore related in the frame of the trajectory; in the canonical frame the same relation would carry a boost that is not the velocity's, and the difference is the potential's.
+**The polarisation is the free relation in the kinetic frame.** The chiral link is $\tilde\Xi_0^{L}=-\mathcal B_\Psi\tilde\Xi_0^{R}$ with $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$, and $\mathcal B_\Psi$ is now the kinetic boost. The two values are therefore related in the frame of the trajectory; in the canonical frame the same relation would carry a boost that is not the velocity's, and the difference is the potential's.
 
 **The two momenta are different objects with different laws.** $\vec p=\vec\pi+ϙ\vec A=\gamma m\vec v+ϙ\vec A$ and $\partial_{r'_t}S=\Pi_t-ϙ\xi_{\mathrm{pot}}$. The canonical momentum is conserved only where the potential is; the kinetic one is what the force changes. Nothing in the free limit showed the difference, because without a potential there is none.
 
@@ -281,7 +281,7 @@ The mass-shell restatement was checked to be a restatement. With $\tilde\Upsilon
 
 The word has four factors and the derivative has four brackets: the scale's, the phase's, the boost's and the rotor's. The limit assigns order zero to the phase's and order one to the other three.
 
-Order zero is the algebraic frame system plus the mass shell: $2\pi i\tilde\Upsilon_\Phi\tilde\Xi_0^{R}=2\pi\nu_m\tilde\Xi_0^{L}$ with $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$, and the two halves are related by the boost, $\tilde\Xi_0^{L}=-\mathcal B_\Psi\tilde\Xi_0^{R}$. The Dirac eikonal fixes the momentum and the polarisation together, which no scalar eikonal does.
+Order zero is the algebraic frame system plus the mass shell: $2\pi i\tilde\Upsilon_\Phi\tilde\Xi_0^{R}=2\pi\nu_m\tilde\Xi_0^{L}$ with $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$, and the two values are related by the boost, $\tilde\Xi_0^{L}=-\mathcal B_\Psi\tilde\Xi_0^{R}$. The Dirac eikonal fixes the momentum and the polarisation together, which no scalar eikonal does.
 
 Order one carries three transport laws: the density's, the velocity's and the spin's. The first is the continuity equation, the second is the Lorentz force in the coupled case, and the third is the precession including Thomas's, and the corpus derives the last two in *Relativistic Mechanics from the Dirac Wave*.
 

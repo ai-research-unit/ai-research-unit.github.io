@@ -63,7 +63,7 @@ invertible otherwise. So the fermions are massless and their dispersion is the l
 four-Dirac reading, four Dirac fields each with two spin states and two charge states: sixteen as well. The two
 countings agree because they are the same count read twice.
 
-**The chirality.** Each Weyl field has a definite chirality and the equation preserves it. the two values
+**The value.** Each Weyl field has a definite value and the equation preserves it. the two values
 of a Dirac pair are independent solutions, and they are coupled only by the mass term, which is the declared
 zero. So the case's spectrum has eight left-handed and eight right-handed states in the Weyl reading, and no
 mass to pair them.

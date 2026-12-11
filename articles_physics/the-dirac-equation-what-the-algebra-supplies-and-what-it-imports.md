@@ -23,7 +23,7 @@ The discipline is the corpus's: a claim of derivation is a claim that the entry 
 
 ## The Carrier
 
-**Derived.** A spin-half *module* must be a minimal left ideal, because the operator acts by left multiplication and a module must be closed under it; the carrier itself is the plane whose closure is that ideal. That the algebra has such ideals, that they are two-dimensional over $\mathbb{C}$, and that none lies in the material sector are statements about the algebra and are proved in *Introduction to the Spin-Half Bispinor Spaces*. The consequence used here is exact: the field is one element and the carrier is the whole algebra, with the two values being what a test on the element returns, not two spaces added by hand.
+**Derived.** A spin-half *module* must be a minimal left ideal, because the operator acts by left multiplication and a module must be closed under it; the carrier itself is the plane whose closure is that ideal. That the algebra has such ideals, that they are two-dimensional over $\mathbb{C}$, and that none lies in the material sector are statements about the algebra and are proved in *The Spin-Half Spaces*. The consequence used here is exact: the field is one element and the carrier is the whole algebra, with the two values being what a test on the element returns, not two spaces added by hand.
 
 **Represented.** Which minimal left ideal, and the identification of the two values $L$ and $R$ with the frame's third direction. These are conventions of the chart; a different frame relabels them and changes no prediction. The spin magnitude $\frac{1}{4\pi}$ in $\vec S=\frac{1}{4\pi}i\vec e_{\imath}$ is likewise a normalisation, as the electron article records; the algebra supplies a direction and fixes no scale for it.
 
@@ -95,7 +95,7 @@ The Dirac equation's operator, pair, mass-term shape, solutions and minimal coup
 | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | the field, one element of $\mathbb{B}$, split by the frame's third direction |
 | $\nu_m=m$ | the mass wave number, the reciprocal of the Compton wavelength |
 | $\tilde{\mathcal P}\tilde{\mathcal P}^{\natural}=-\nu_m^{2}$ | the mass shell |
-| $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, the two values' carriers |
+| $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, where the two values are read |
 | $g=2$ | the tree-level gyromagnetic factor |
 | $a=(g-2)/2$ | the anomalous moment, outside the classical equation |
 

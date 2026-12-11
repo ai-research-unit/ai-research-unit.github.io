@@ -20,7 +20,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## What the Model Fixes
 
-**The operator.** Integrating out the sextet at tree level gives one four-fermion operator per chirality:
+**The operator.** Integrating out the sextet at tree level gives one four-fermion operator per value:
 
 $$
 \frac{g_4^{2}}{2M_X^{2}}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell)(\bar q'\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell')+(L\to R)\Bigr].
@@ -143,7 +143,7 @@ What the restructuring must supply is named and not invented: a second matrix, a
 | $M_X$ | the sextet's mass, $M_X^{2}=32v^{2}=16g_4^{2}v_C^{2}$ |
 | $g_4$ | the model's single connection coupling |
 | $U_{de}$, $U_{s\mu}$ | mixing entries below $M_{\mathrm{VR}}$, not computed in the corpus |
-| $P_{L}$, $P_{R}$ | the chiral projectors of the two halves |
+| $P_{L}$, $P_{R}$ | the chiral projectors of the two values |
 | $f_K$ | the kaon decay constant, an imported hadronic number |
 | $\Delta F=0$ | the diagonal part of the operator, invisible here |
 

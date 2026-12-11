@@ -80,7 +80,7 @@ $$
 
 so $\tilde X$ annihilates a nonzero element and is a zero divisor. The annihilation is the algebra's own statement and it does not depend on the size of $\tilde X$.
 
-This family is the field of definite chirality. The eigenvalue equation is the projection onto one chiral piece, so the family is the set of fields carrying a single chirality, and the theorem says that such a field has no word at any amplitude. That is not a statement about small fields: a chiral field of any strength is outside the chart.
+This family is the set of fields of definite value. The eigenvalue equation is the projection onto one chiral piece, so the family is the set of fields carrying a single value, and the theorem says that such a field has no word at any amplitude. That is not a statement about small fields: a chiral field of any strength is outside the chart.
 
 The density on this family is not zero. The Hermitian norm of the scaled element is $0.18$, $2$ and $50$ above, so the density grows with the amplitude while the word stays undefined. A reader who equated "no word" with "no field" would be wrong by the whole amplitude.
 

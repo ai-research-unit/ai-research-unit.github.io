@@ -84,7 +84,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\,\tilde{Ξ}_{R},
 $$
 
-one equation per chirality, both sides biquaternions; the first is the right-handed equation and the second is its quaternion conjugate. At $m=0$ the pair decouples,
+one equation per value, both sides biquaternions; the first is the right-handed equation and the second is its quaternion conjugate. At $m=0$ the pair decouples,
 
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=0,
@@ -212,7 +212,7 @@ $$
 
 the last step because $T_a$ lies in the derived algebra, so $\mathrm{Tr}_R\,T_a=0$ in every representation. No array enters the argument.
 
-The same conclusion in the rotor's own terms. $SU(2)$ is $\mathrm{SU}(2)=\mathrm{Spin}(3)$, and its carriers are the three the algebra has: the trivial one, the minimal left ideal, and the adjoint. Left multiplication keeps the letter of its operand, so the spinor carrier and its conjugate are the same module, $2\cong\bar 2$; every carrier is therefore real or pseudoreal, the symmetric square contains no invariant third-rank object, and no symmetrised trace of three generators can be non-zero. The vanishing is a consequence of the carrier census, not of an index computation.
+The same conclusion in the rotor's own terms. $SU(2)$ is $\mathrm{SU}(2)=\mathrm{Spin}(3)$, and its carriers are the three the algebra has: the trivial one, the spin-half plane, and the adjoint. Left multiplication keeps the letter of its operand, so the spinor carrier and its conjugate are the same module, $2\cong\bar 2$; every carrier is therefore real or pseudoreal, the symmetric square contains no invariant third-rank object, and no symmetrised trace of three generators can be non-zero. The vanishing is a consequence of the carrier census, not of an index computation.
 
 The same conclusion holds for every $SU(2)$ representation: each is real or pseudoreal, the cubic invariant does not exist, and the triangle coefficient vanishes — verified on the spins $\tfrac12$, $1$, $\tfrac32$ and $2$. The step that makes this useful is the sign rule: because a left-handed doublet and a right-handed doublet contribute with opposite signs, and because each is separately anomalous only through a coefficient that is already zero, **$SU(2)$ is anomaly-free whatever its fermion content.** This is a property of the group, not of the model.
 
@@ -394,7 +394,7 @@ The framework's **own** structure is anomaly-free identically: the central $\mat
 | $\mathsf{V}_{\mathrm{vol}}:\ Q\mapsto-iQ\vec e_z$ | The basis operator; $i$ times the fifth basis operator |
 | $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}$ | Dirac adjoint; a pairing of two states, not an action |
 | $\mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0$ | The chirality-weighted trace of the identity vanishes |
-| $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | The one-sided Dirac pair, one equation per chirality |
+| $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | The one-sided Dirac pair, one equation per value |
 | $(\tilde\nabla_\Phi)^{\natural}F=-im\bar{F}\vec e_z$ | Two-sided Dirac equation; the mass term is the basis operator applied to $\bar{F}$ |
 | $-R_{\mathrm{axf},\vec e_z}$, the four frame basis operators composed in the order $z,y,x,t$ | The fifth basis operator; the basis operator is $i$ times it |
 | $\mathrm{tr}$, $\mathrm{Tr}_R$ | The diagonal sum of a $4\times4$ matrix standing in the same display, and of the matrix of the symmetry representation |

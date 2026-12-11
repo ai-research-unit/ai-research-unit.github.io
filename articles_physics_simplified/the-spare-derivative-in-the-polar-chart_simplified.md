@@ -114,7 +114,7 @@ The classical fluid is the degenerate case: the flow element $\tilde V_{\Phi}=i\
 |---|---|---|---|---|
 | Schrödinger | phase | continuity | amplitude, the quantum Hamilton–Jacobi equation | gradient of the amplitude's equation, after differentiating the guidance relation |
 | Klein–Gordon | phase | continuity | amplitude, the mass shell | the same, with $\gamma^{-1}$ in the force |
-| Dirac | phase, rotor | charge continuity; the rotor's transport | the bispinor's equation (rank 3 of 4) | projection of the frame's equation along the flow |
+| Dirac | phase, rotor | charge continuity; the rotor's transport | the field's equation (rank 3 of 4) | projection of the frame's equation along the flow |
 | Proca | the direction | the direction's transport | the field's equation, second order in $A$ | transverse projection of the frame's equation |
 | $\mathrm{SU}(4)$ | the frame | the guidance equation, algebraic | the eigenvalues' equation, $\Box_{\Phi}\rho_{k}$ sourced | derivative of the algebraic guidance |
 

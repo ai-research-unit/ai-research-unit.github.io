@@ -39,7 +39,7 @@ $$
 
 $\tilde H_{\Psi}$ is the informational part (real scalar slot, imaginary vector slots) and $\tilde R_{\Phi}$ the material part (imaginary scalar slot, real vector slots). The primed set therefore holds the material time $r'_t$ and the three informational spaces $h'_{\imath}$; the unprimed set holds the informational time $h_t$ and the three material spaces $r_{\imath}$. The sectors are the $\pm1$ eigenspaces of the Hermitian conjugation, and multiplication by $i$ is the bijection between them that fixes the two readings' names. The letters $\Phi$ (material) and $\Psi$ (informational) are reserved and serve twice — as the subscript of the sector and as the sector label of any glyph whose sector is fixed, standing first, as in $\tilde S_{\Psi,\mathrm{tot},k}$ (sector, role, index). A glyph whose sector depends on its value takes no label, and the reader computes the sector from the line.
 
-The split is not written on the element. No definition, field or carrier is written as a sum of two ideals; a decomposition of the carrier into two minimal left ideals is *the polarization*, a point of the projective line of directions, and its parts are *the two planes* at $\vec u$ — not halves, not fixed, and never named without their direction. The word *halves* belongs only to $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$, so a sector-restricted object is not automatically a cheap or a simple one.
+The split is not written on the element. No definition, field or carrier is written as a sum of two ideals; a decomposition of the algebra into two minimal left ideals is *the polarization*, a point of the projective line of directions, and the two carriers it selects are *the two planes* at $\vec u$ — not halves, not fixed, and never named without their direction. The word *halves* belongs only to $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$, so a sector-restricted object is not automatically a cheap or a simple one.
 
 ### 4. The conjugations: three marks and one sign
 
@@ -79,7 +79,7 @@ which is multiplicative, complex-valued in general, and not an analytic norm.
 - Pure elements (no scalar part) are written $\vec Q$ with the arrow and without the tilde. A duo-complex number is $Q=(Q_{\blacktriangle},Q_{\blacktriangledown})$, a pair of complex coordinates with no product, and the reduced biquaternion is $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$, the pair together with multiplication by $j$.
 - The angle is one real letter $\theta$ with a naming subscript, the $i$ of a rotation sitting in the exponential: the central phase is the real argument, a boost the imaginary one, $i\theta_{\mathrm{rpd}}$.
 
-One identification is used constantly: as a complex algebra $\mathbb{B}\cong M_2(\mathbb{C})$, fixed by a single isomorphism $\mathsf{M}_2$ whose four basis images and whose rule that neither the factor $i$ nor the sign is free are stated in the matrix-representation articles. Its two Peirce carriers (the minimal left ideals) are two copies of the spinor module $S$ — a copy index, not a chirality; chirality is the side on which an operator multiplies.
+One identification is used constantly: as a complex algebra $\mathbb{B}\cong M_2(\mathbb{C})$, fixed by a single isomorphism $\mathsf{M}_2$ whose four basis images and whose rule that neither the factor $i$ nor the sign is free are stated in the matrix-representation articles. Its two carriers (the minimal left ideals) are two copies of the spinor module $S$ — a copy index, not a chirality; chirality is the side on which an operator multiplies.
 
 ## Five-Sentence Summary
 
@@ -95,9 +95,8 @@ The series' base conventions fix one algebra, one basis, eight real parameters w
 
 ## What This Simplification Omits
 
-- The full treatment of the parametrisations, the coordinate and parameter tables, the sector label's idempotence, the Peirce-carrier and chirality discussion, and the conventions of the eight companion articles (products and forms, norms and pairings, special elements, frames, matrix models, operators and calculus, indices and notation, physical units, reserved letters).
+- The full treatment of the parametrisations, the coordinate and parameter tables, the sector label's idempotence, the carrier and chirality discussion, and the conventions of the eight companion articles (products and forms, norms and pairings, special elements, frames, matrix models, operators and calculus, indices and notation, physical units, reserved letters).
 - The detailed proofs of the subspace statements and the Summary of Notation.
 
 Kept: the basis relations, the four conjugations and $\flat=-{}^{*}$ with its product rule, the norm, the sector split with the informational and material readings, the unit metric, the eight-dimensionality, the $\mathbb{B}\cong M_2(\mathbb{C})$ identification, and the naming rules.
 
-*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

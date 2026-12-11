@@ -219,7 +219,7 @@ $$
 \varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2},\ \varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\ \text{finite},
 $$
 
-which sends $\rho_{\mathrm{num}}\to0$ and $\langle\tilde\Xi\rangle_{*}\to$ twice the square of the surviving half-amplitude. For the chiral element the two halves are $1$ and $1$, so the Euclidean size is $2$ in the limit and $j_0$ is $2$.
+which sends $\rho_{\mathrm{num}}\to0$ and $\langle\tilde\Xi\rangle_{*}\to$ twice the square of the surviving half-amplitude. For the chiral element the two values are $1$ and $1$, so the Euclidean size is $2$ in the limit and $j_0$ is $2$.
 
 So the cone is where the ratio is undefined and the pair is not. $\cosh\theta_{\mathrm{rpd}}$ diverges and $\varrho^{2}$ vanishes separately while $\langle\tilde\Xi\rangle_{*}$ is continuous: a limit taken on the ratio is meaningless and a limit taken on the pair $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is not. That is the boundary-value statement of [The Massless Regime](the-massless-regime.html), read as a statement about two numbers instead of about the word.
 

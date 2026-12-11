@@ -41,7 +41,7 @@ The abelian factor: the central phase acts as a scalar, multiplying every coeffi
 
 For $SU(3)_c\times SU(2)_L\times\mathrm{U}(1)_Y$ the vanishing of the triangle coefficients gives four independent conditions on one generation, read left-handed minus right-handed: $\sum Y=0$ (gravitational/$\mathrm{U}(1)_Y$), $\sum Y^3=0$ ($\mathrm{U}(1)_Y^3$), $\sum_{\text{doublets}}Y=0$ ($SU(2)_L^2\mathrm{U}(1)_Y$) and $\sum_{\text{triplet}}Y=0$ ($SU(3)_c^2\mathrm{U}(1)_Y$); the remaining conditions vanish identically rather than by adjustment.
 
-| field | $SU(3)_c$ | $SU(2)_L$ | $Y$ | chirality value |
+| field | $SU(3)_c$ | $SU(2)_L$ | $Y$ | value |
 |---|---|---|---|---|
 | $Q_L=(u_L,d_L)$ | $3$ | $2$ | $1/6$ | L |
 | $u_R$ | $3$ | $1$ | $2/3$ | R |

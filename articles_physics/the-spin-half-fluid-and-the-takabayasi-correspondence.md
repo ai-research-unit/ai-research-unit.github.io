@@ -134,7 +134,7 @@ His assumption and the word's condition are different conditions. The factorisat
 
 **Two families of Dirac fields have $\rho\neq0$ everywhere and no word anywhere.**
 
-- Parts of definite value. An element with $\tilde X\vec e_z=\pm i\tilde X$ is a zero divisor at every amplitude, because $\tilde X(\vec e_z\mp ie_t)=0$ and the bracket is not zero. Every field of definite chirality is of this kind.
+- Parts of definite value. An element with $\tilde X\vec e_z=\pm i\tilde X$ is a zero divisor at every amplitude, because $\tilde X(\vec e_z\mp ie_t)=0$ and the bracket is not zero. Every field of definite value is of this kind.
 - One-sided plane waves. A plane wave with $\tilde\Upsilon_{\Phi}\tilde\Xi_{0}=0$ and $\tilde\Upsilon_{\Phi}$ null has $N(\tilde\Xi_{0})=0$ everywhere. It is nowhere zero and its density never vanishes, and its word does not exist.
 
 The second family is the one that matters physically, because a one-sided wave is what a massless helicity eigenstate is. His variables $\rho$, $v_{\imath}$ and $w_{\imath}$ are defined on it, since $\rho>0$. Whether his formulation proceeds on it is a separate question. Several of his quantities carry the factor $1/(2\pi\nu_m)=\frac{1}{2\pi m}$, so they diverge at $m=0$ and the massless field is a limit rather than a case, and whether that limit exists for a one-sided wave is not settled here. What the comparison establishes is a difference of domain conditions: the word needs the element to be an invertible element, which is strictly stronger than $\rho\neq0$, and the one-sided wave is the field that exhibits the difference.

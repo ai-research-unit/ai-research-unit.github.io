@@ -497,9 +497,9 @@ $$
 \mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\cap S_t .
 $$
 
-The physical reading is that the value index is a right eigenvalue. Which column a component sits in is the eigenvalue of a right multiplication; which frequency it carries is the eigenvalue of a left multiplication. A chirality label is of the first kind and an energy label of the second, and each column of a Dirac spinor holds both frequencies.
+The physical reading is that the value index is a right eigenvalue. Which column a component sits in is the eigenvalue of a right multiplication; which frequency it carries is the eigenvalue of a left multiplication. A value label is of the first kind and an energy label of the second, and each column of a Dirac spinor holds both frequencies.
 
-**The consequence is a prohibition.** No spectral reading can produce a chirality, because the spectrum is copy-blind: knowing the frequency of a component says nothing about its copy, and knowing the copy says nothing about the frequency of the components inside it.
+**The consequence is a prohibition.** No spectral reading can produce a value label, because the spectrum is copy-blind: knowing the frequency of a component says nothing about its copy, and knowing the copy says nothing about the frequency of the components inside it.
 
 The boundary. The two spinor spaces are isomorphic as left modules and distinct as subspaces, so the copy index is a property of the embedding and not of the module. The reading is therefore about the matrix model of the element, not about an invariant of the category.
 

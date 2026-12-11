@@ -192,7 +192,7 @@ $$
 (\tilde\nabla_{\Phi})^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R},
 $$
 
-as the corpus writes it (The Free Dirac Equation in Biquaternionic Form). The derivative multiplies on the left, and a product takes the value — the side — of its right factor, so a left multiplier keeps the value of what it multiplies. The derivative therefore cannot carry one part of the field into the other, and read as two equations for two independent fields the pair forces both to vanish. The catalogue records the reason as obstruction O22: multiplication is chirality-blind ([What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html)).
+as the corpus writes it (The Free Dirac Equation in Biquaternionic Form). The derivative multiplies on the left, and a product takes the value — the side — of its right factor, so a left multiplier keeps the value of what it multiplies. The derivative therefore cannot carry one part of the field into the other, and read as two equations for two independent fields the pair forces both to vanish. The catalogue records the reason as obstruction O22: multiplication is value-blind ([What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html)).
 
 The pair is a factorisation of one equation, and the Dirac article draws the consequence. In momentum space the second part is the first multiplied on the left, $\tilde\Xi_{L}=(i/\nu_m)\tilde\Upsilon_{\Phi}\tilde\Xi_{R}$, and the product of the operator with its conjugate returns the wave operator. The two letters name the two factors of one equation.
 
@@ -341,7 +341,7 @@ The algebra is blind to value. A left multiplication acts alike on both parts of
 
 A direction must therefore be declared. A frame is declared once, by a unit vector $\vec u$ of the algebra, real and of square $\vec u^{2}=-e_t$, and the declaration is the only datum the exercise adds ([Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html)). The chirality basis operator $-iR_{\vec u}$ returns the two parts, and a different $\vec u$ gives a different split.
 
-This is not a defect of notation, and it is where the framework pays most visibly. The weak interaction distinguishes left from right, so the physics itself contains a direction. In a gamma display that direction sits inside the array, unnamed: the reader cannot tell from the page which axis was spent. Here it is one object, declared once, named on the page and rotatable. The price is that the algebra carries no invariant chirality of its own; the gain is that the declaration is visible and separate from the equation.
+This is not a defect of notation, and it is where the framework pays most visibly. The weak interaction distinguishes left from right, so the physics itself contains a direction. In a gamma display that direction sits inside the array, unnamed: the reader cannot tell from the page which axis was spent. Here it is one object, declared once, named on the page and rotatable. The price is that the algebra carries no invariant grading of its own; the gain is that the declaration is visible and separate from the equation.
 
 ### The array and the direction
 
@@ -460,7 +460,7 @@ The corpus articles, in the order in which this article uses them:
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html). Imaginary time as a coordinate.
 - [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). States, entropy, and the null cone.
 - [The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). The anticommutator and the antiparticles.
-- [What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html). O17 on the declared direction and O22 on the chirality-blindness of multiplication.
+- [What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html). O17 on the declared direction and O22 on the value-blindness of multiplication.
 - [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html). The parity list, and what a test would have to be.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html). The rule a concept must meet, and the concepts the corpus writes only under a declaration.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html). The word, its domain and its four factors.

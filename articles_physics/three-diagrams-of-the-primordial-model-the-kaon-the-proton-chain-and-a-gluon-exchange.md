@@ -62,7 +62,7 @@ The rate, and its shape.
 $$
 \Gamma(K_L\to\mu e)=\frac{g_4^{4}\,\lvert U_{de}U_{s\imath}\rvert^{2}f_K^{2}m_\mu^{2}m_K}{128\pi\,M_X^{4}} .
 $$
-Four powers of the mass, one helicity suppression, one decay constant, and one entry of a matrix the frame does not write. The $M_X^{-4}$ is the dimension-six shape; the $m_\mu^{2}$ is the chirality flip that a pseudoscalar decay needs; the $f_K$ is the one hadronic number the corpus takes from outside.
+Four powers of the mass, one helicity suppression, one decay constant, and one entry of a matrix the frame does not write. The $M_X^{-4}$ is the dimension-six shape; the $m_\mu^{2}$ is the value flip that a pseudoscalar decay needs; the $f_K$ is the one hadronic number the corpus takes from outside.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -190,7 +190,7 @@ What the three have in common is that each is complete as a transcription and in
 | $M_X$ | The leptoquark mass, $M_X^{2}=32v^{2}=16g_4^{2}v_C^{2}$ from the adjoint mass matrix |
 | $U_{qe}$ | The generation matrix entries, not written by the frame |
 | $f_K$ | The kaon decay constant, an imported hadronic number |
-| $P_{L}$, $P_{R}$ | The chiral projectors of the two halves, quartet and conjugate |
+| $P_{L}$, $P_{R}$ | The chiral projectors of the two values, quartet and conjugate |
 | $C_F$ | $\tfrac43$, the quadratic Casimir of the triplet |
 | $T_R$ | $\tfrac12$, the trace normalisation |
 | $N_c$ | $3$, the count of spatial lines |

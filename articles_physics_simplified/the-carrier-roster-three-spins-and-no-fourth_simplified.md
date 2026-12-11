@@ -14,7 +14,7 @@ The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\ma
 | carrier | subspace | $\dim_{\mathbb{R}}$ | spin | action | its closure |
 |---|---|---|---|---|---|
 | the line | $\mathbb{R}e_t$ | $1$ | $0$ | trivial | the centre $\mathbb{B}_{C}=\mathbb{C}e_t$, dim $2$ |
-| the plane | $\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$ | $2$ | $\frac12$ | left multiplication by the circle about $\vec u$ | the spinor space $S_{+}\cong\mathbb{C}^{2}$, dim $4$; then the bispinor space, dim $8$ |
+| the plane | $\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$ | $2$ | $\frac12$ | left multiplication by the circle about $\vec u$ | the spinor space $S_{+}\cong\mathbb{C}^{2}$, dim $4$; then the field space, dim $8$ |
 | the vector part | $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$ | $3$ | $1$ | conjugation | the anti-Hermitian space $\mathbb{B}_{\Phi}$, the material sector, dim $4$ |
 
 The actions are three different actions — trivial on the line, left multiplication on the plane ($\tilde\Xi\mapsto\tilde g\tilde\Xi$), conjugation on the vector part ($\tilde Q\mapsto\tilde g\tilde Q\tilde g^{-1}$) — and that is why the count is three and not one: counted as spaces alone the algebra is one eight-dimensional thing, counted as carriers it is three.
@@ -59,4 +59,3 @@ The algebra's three carriers — line, plane and vector part, of dimensions $1$,
 
 Kept: the full roster table with actions and closures, the three-actions count, the carrier/closure distinction with all three examples, the torus-of-axis caution and the dimension reading; the shared gradient with the $\Box_\Phi$ identity and the two wrong wordings; all three no-fourth arguments with the tensor-product examples, the $4=4$ remark and the graviton caveat; the three first-filter consequences and the argument for the order of filters; and all disclaimers.
 
-*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

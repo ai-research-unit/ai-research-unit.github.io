@@ -90,7 +90,7 @@ A field is a section of a bundle: a base (the manifold of events), a fibre at ea
 | Schrödinger | $\mathbb{B}_{\Phi}$: one complex scalar | $\vec\nabla_{\Phi}S/m$ | in |
 | Klein–Gordon | $\mathbb{B}_{\Phi}$ | $\partial_{\imath}S/m$ | in |
 | Proca | $\mathbb{B}_{\Phi}$: four real | $A_{\imath}/\varrho$ | in |
-| Dirac | the bispinor ideal, eight real | $i\tilde U_{\Psi,\mathrm{b}}^{-2}$ | in — the variables are |
+| Dirac | the field space, eight real | $i\tilde U_{\Psi,\mathrm{b}}^{-2}$ | in — the variables are |
 | $\mathrm{SU}(4)$ | $\mathrm{Herm}(4)$: sixteen real | $\Omega_{\imath}\in\mathfrak{u}(4)$ | on |
 
 The test is one line: is the velocity a section of the base's own tangent bundle? At the four lower rungs yes; at the primordial rung no — $\Omega_{\imath}$ is $\mathfrak{u}(4)$-valued, and the fibre is twice the algebra's eight and not a sector of it. So the top rung is a fluid *on* the material sector, not *in* it, and that is not a demotion: its densities are scalars on the base with a base equation, its vorticity a curvature of the internal frame, and what is not a base vector is the flow — which is exactly what distinguishes a fluid from four scalar fields. The category error this repairs is "$\mathrm{SU}(4)$ acts on the field, that is to say on the material space": a gauge transformation is a fibre automorphism chosen independently at each point, its parameter depends on the point (hence the covariant derivative) and it does not move the point; the base never moves.
@@ -145,4 +145,3 @@ In this corpus a field is a fluid exactly when its fluid equations are the Euler
 
 Kept: the rejected substitution and the accepted criterion with its three reasons; the filter's failure mode; the six slots and the coordinate-equation table; the five-step recipe with $\mathcal A_{\imath}$ and $\Omega_{\imath}$; the closure definition with the five-row table and the fifteen-versus-thirty correction; the base-and-fibre table and the $U$ collision table; the classical four clauses; the movements table; and the state-slot summary with the Proca stiff-matter values.
 
-*The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

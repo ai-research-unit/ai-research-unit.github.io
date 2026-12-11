@@ -310,7 +310,7 @@ What a chiral connection theory needs. A connection action that distinguishes a 
 
 > The model is not chiral where the symmetry acts. This is not a caveat about a representation; it is a property of the model, proved by the same pairing that makes its anomaly vanish.
 
-**Where the chirality is.** Nowhere in this article, and the article says so. The reason is structural rather than bookkeeping: the content is $\mathbf4\oplus\bar{\mathbf4}$, which is real, and a real content admits a mass for each Dirac field and no coupling that could tell the two halves apart. Nothing has to be declared to make this true and nothing can be declared to make it false.
+**Where a value would be.** Nowhere in this article, and the article says so. The reason is structural rather than bookkeeping: the content is $\mathbf4\oplus\bar{\mathbf4}$, which is real, and a real content admits a mass for each Dirac field and no coupling that could tell the two halves apart. Nothing has to be declared to make this true and nothing can be declared to make it false.
 
 What would count as the algebra supplying chirality. A one-sided action of the algebra on a chiral spinor module, so that the coupling sees a module and not its conjugate. That remains the corpus's open problem, unchanged, and it is not solved here.
 

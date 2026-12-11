@@ -49,7 +49,7 @@ The value space is supplied, not imported: a superposition of sectors requires a
 
 ### 3. The angle as the phase of a determinant
 
-A central fluctuation operator $S^{(2)}=\kappa e_t$ has a determinant that factors — on the two-complex-dimensional module it is $\kappa^2$, real and positive for a positive operator, its logarithm the central scalar entering the effective action. A non-central operator has a determinant that does not factor and acquires a phase; the chirality-mixing Dirac mass is the instance, being a right multiplication that mixes the two minimal left ideals, and the determinant of the family $\mathcal{D}$ has a phase given by the eta invariant, the spectral asymmetry of the family.
+A central fluctuation operator $S^{(2)}=\kappa e_t$ has a determinant that factors — on the two-complex-dimensional module it is $\kappa^2$, real and positive for a positive operator, its logarithm the central scalar entering the effective action. A non-central operator has a determinant that does not factor and acquires a phase; the value-mixing Dirac mass is the instance, being a right multiplication that mixes the two minimal left ideals, and the determinant of the family $\mathcal{D}$ has a phase given by the eta invariant, the spectral asymmetry of the family.
 
 The link: for an operator family whose parameter is a background configuration, the phase of the determinant is the weighted count of spectral crossings, and the topological charge is what the phase counts, with $\theta_{\mathrm{vac}}$ the coefficient of that phase. So the conformal anomaly is the *modulus* statement about the same determinant and the theta angle is the *phase* statement: one determinant, two anomalous interpretations.
 
@@ -135,7 +135,7 @@ at small $\theta_{\mathrm{vac}}$, so a nonzero $\xi$ is what makes $\theta_{\mat
 
 1. The theta vacuum superposes integer-charge sectors with the phase $\exp(i\theta_{\mathrm{vac}}\varrho)$, and the term $S_{\mathrm{vac}}=\theta_{\mathrm{vac}}\varrho$ is a P- and T-odd total derivative that weights sectors without touching the equations of motion.
 2. The weighting is a central $*$-unitary element commuting with every element, every Lorentz rotor, the module structure and the sector split, so the framework supplies the circle in which the angle lives and fixes no value.
-3. The angle is the phase of a determinant: a central operator's determinant factors and is positive ($\kappa^2$), while a non-central chirality-mixing one has determinant $-\digamma_{\mathrm{mss}}^2-m^2$ with phase $\pi$, and the phase jumps at the crossing $\mu=1$.
+3. The angle is the phase of a determinant: a central operator's determinant factors and is positive ($\kappa^2$), while a non-central value-mixing one has determinant $-\digamma_{\mathrm{mss}}^2-m^2$ with phase $\pi$, and the phase jumps at the crossing $\mu=1$.
 4. The charge is a central integer, $\varrho\in\mathbb{Z}e_t$, its index reading is the second Chern number, the eta invariant is the phase half, and spectral flow $\delta\varrho=\mathrm{SF}$ counts crossings; the parity reading through $\flat$ is interpretation, not derivation.
 5. The partition function is the weighted sector sum, its susceptibility is minus the charge variance, computed as $4.000000\ldots$, and a nonzero $\xi$ makes $\theta_{\mathrm{vac}}$ physical.
 

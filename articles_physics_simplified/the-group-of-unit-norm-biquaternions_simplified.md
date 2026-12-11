@@ -19,7 +19,7 @@ Closure is multiplicativity: $\langle\tilde U\tilde V\rangle_{\natural}=\langle\
 |---|---|---|
 | unit norm | one complex equation on eight real coordinates | the set, with no frame |
 | Hermitian pair of factors | a positive Hermitian factor and a unitary factor | the boost and the rotation, and the Cartan word |
-| Hermitian pair of spinors | two columns with pairing one | the module and its two chiral halves |
+| Hermitian pair of spinors | two columns with pairing one | the module and its two values |
 
 By factors: every $\tilde U=\tilde H\tilde\Upsilon$ with $\tilde H=\tilde H^{*}$, $\operatorname{Tr}\mathsf M_2(\tilde H)>0$, $\det\mathsf M_2(\tilde H)=1$, and $\tilde\Upsilon^{*}\tilde\Upsilon=e_t$, the pair unique. The Hermitian factor is a pure boost $\exp(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})$; the unitary factor is a pure rotation $\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$; positivity is what makes the pair unique, and it is an open condition, so the pair varies smoothly. The group is thus the product of the two sets — not a direct product of groups: $P$ is a submanifold and not a subgroup, and the sets meet in $e_t$ alone, which is why one writes $P\cdot K$ and not $P\times K$. By spinors: $\mathsf M_2(\tilde U)=(\xi\ \ \upsilon_{\mathrm{spr}})$, two columns, with $\det(\xi\ \ \upsilon_{\mathrm{spr}})=1$ — the two spinors are paired to one by the antisymmetric Hermitian form of the module, and this is what makes the one-sided action on spinors and the two-sided action on four-vectors differ.
 

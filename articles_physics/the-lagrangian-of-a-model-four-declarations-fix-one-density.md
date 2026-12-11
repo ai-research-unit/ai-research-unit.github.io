@@ -417,7 +417,7 @@ The Dirac and massless Maxwell actions are first order, and their Lagrangians ar
 $$
 S_{\mathrm{Dirac}}=\mathcal{N}\int_{\Omega} d^{4}r_{\Phi}\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr] ,
 $$
-with $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ the two parts of one element. The prefactor $\mathcal{N}$ is an overall normalisation of the density: it multiplies the action and not the equation, and its value belongs to the quantum: it is fixed where the action quantum is declared, and nowhere earlier. The two kinetic terms act within the parts and carry conjugate gradients; the mass term pairs them, which is what makes it a chirality flip rather than a modulus.
+with $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ the two parts of one element. The prefactor $\mathcal{N}$ is an overall normalisation of the density: it multiplies the action and not the equation, and its value belongs to the quantum: it is fixed where the action quantum is declared, and nowhere earlier. The two kinetic terms act within the parts and carry conjugate gradients; the mass term pairs them, which is what makes it a value flip rather than a modulus.
 
 The variation is the same two steps, and it returns the first-order pair. Varying $\tilde\Xi_L^{*}$ and $\tilde\Xi_R^{*}$ independently, and using that each gradient is self-adjoint for the Hermitian pairing up to a divergence — the $i$ inside $\partial_{R_t}$ is what makes the temporal term self-adjoint without disturbing the spatial ones — gives
 $$

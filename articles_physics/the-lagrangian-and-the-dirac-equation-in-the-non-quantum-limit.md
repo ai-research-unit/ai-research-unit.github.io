@@ -135,7 +135,7 @@ Right multiplication by $i\vec v$ with $\vec v$ a fixed unit spatial direction r
 
 The direction is the spin axis's own frame direction, so the mass term and the spin's axis are one object in this action. The polarisation the companion's order zero fixes is not an extra assumption: it is what the mass term requires, and the limit inherits it unchanged.
 
-The parent says that reading the pair's letters as values gives no non-zero solution, and that the value-consistent display carries the direction $i\vec v$. The action says the same from the other side: a mass term that couples the two chirality parts vanishes identically unless the direction is there. Two statements, one fact.
+The parent says that reading the pair's letters as values gives no non-zero solution, and that the value-consistent display carries the direction $i\vec v$. The action says the same from the other side: a mass term that couples the two value parts vanishes identically unless the direction is there. Two statements, one fact.
 ## The Noether Currents: The Density, the Spin and the Energy
 The phase rotation is a symmetry, and its conserved quantity is the momentum that the one-form carries, $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. Division by $\frac{1}{2\pi}$ gives the density $\rho_{\mathrm{num}}$, positive, and the current is $\rho_{\mathrm{num}}$ times the transport velocity.
 

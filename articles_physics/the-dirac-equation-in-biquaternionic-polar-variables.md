@@ -17,7 +17,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=2\pi\nu_m\,\tilde\Xi_{R},
 $$
 
-and the same article states what the pair does not need: no column, no anticommuting array, no separate state space, no idempotent decomposition, no chiral projector, no Clifford algebra, no second-order equation. The closed subspace is not on that list: the projector is a polynomial in the frame's third unit, so the ideal is a carrier and not a definition. The field is the element, the operator is the element, and the multiplication is the algebra's own. The subscript `sp` is the corpus's caret for the spinor role, beside `scl` for the scalar role and `fop` for the field operator, as the caret table of *Algebra and Element Conventions* fixes it.
+and the same article states what the pair does not need: no column, no anticommuting array, no separate state space, no idempotent decomposition, no chiral projector, no Clifford algebra, no second-order equation. The closed subspace is not on that list: the projector is a polynomial in the frame's third unit, so the field's space needs no separate definition. The field is the element, the operator is the element, and the multiplication is the algebra's own. The subscript `sp` is the corpus's caret for the spinor role, beside `scl` for the scalar role and `fop` for the field operator, as the caret table of *Algebra and Element Conventions* fixes it.
 
 This article substitutes a parametrisation of that one element into that one equation and reads what comes out. The parametrisation is the complete polar decomposition (*The Complete Polar Decomposition of an N-Regular Biquaternion*), in the exponential form it takes in *The Complete Polar Decomposition of an N-Regular Biquaternion*:
 
