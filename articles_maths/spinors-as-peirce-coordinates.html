@@ -127,7 +127,7 @@ $$</p>
 <p><strong>Remark (what the two definitions do not use).</strong> No Clifford relation, no Pauli array, no gamma matrix, no gamma basis operator, no volume element and no second rotation triple. The two parts are the two summands of a decomposition into left ideals, and the summands are isomorphic copies of one module: the index that separates them is a copy index, which is also the multiplicity of the remark above, and it is not a chirality (<em>Operator Chirality on the Biquaternion Algebra</em>, §<em>What Operator Chirality Is Not</em>). A triple cannot separate them, because every left multiplier commutes with every right multiplier and therefore acts on the two summands in the same way. What the operator chirality of that article names is the side on which an operator multiplies, read from the operator and not from this decomposition; the two values of a basis operator are its two eigenspaces on a carrier, and those are not these two copies.</p>
 <p><strong>Remark ($N=4$).</strong> The same two definitions cover the four-dimensional case. There the Peirce carrier is of dimension four and of spin $\tfrac32$ under the chain, while the volume element splits it $2+2$ into two half-spin modules of spin $\tfrac12$ (<em>Spinors as Coordinates in $M_4(\mathbb{C})$</em>, §<em>The Clifford reading</em>). The elementary spinor is the half-spin module of dimension two; the Dirac spinor is the module that splits into the two halves.</p>
 <h2 id="the-two-corners-as-a-qubit">The Two Corners as a Qubit</h2>
-<p><strong>The two Peirce components of a Dirac spinor are the two corners of a two-level system.</strong> With the declared direction $\vec u_{\mathrm r}$ and the oriented pair $\vec u_2,\vec u_3$, the four Peirce elements act on the two components as the four matrix units act on a column; the two diagonal corners carry the weights and the two mixed corners carry the coherences.</p>
+<p><strong>The two Peirce components of a Dirac spinor are the two corners of a two-level system.</strong> With the declared direction $\vec u_{\mathrm r}$ and the oriented pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$, the four Peirce elements act on the two components as the four matrix units act on a column; the two diagonal corners carry the weights and the two mixed corners carry the coherences.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -146,19 +146,19 @@ $$</p>
 </tr>
 <tr>
 <td>the symmetric part of the mixed corners</td>
-<td>$\tfrac12 i\vec u_3$</td>
+<td>$\tfrac12 i\vec u_{\mathrm r3}$</td>
 <td>Hermitian</td>
 <td>the real part of the coherence</td>
 </tr>
 <tr>
 <td>the antisymmetric part of the mixed corners</td>
-<td>$\tfrac12\vec u_2$</td>
+<td>$\tfrac12\vec u_{\mathrm r2}$</td>
 <td>anti-Hermitian</td>
 <td>the generator that exchanges the two populations</td>
 </tr>
 <tr>
 <td>$i$ times the antisymmetric part</td>
-<td>$\tfrac12 i\vec u_2$</td>
+<td>$\tfrac12 i\vec u_{\mathrm r2}$</td>
 <td>Hermitian</td>
 <td>the imaginary part of the coherence</td>
 </tr>
@@ -186,20 +186,20 @@ $$</p>
 <td>$-\tfrac12$</td>
 </tr>
 <tr>
-<td>$\tfrac12 i\vec u_2$</td>
+<td>$\tfrac12 i\vec u_{\mathrm r2}$</td>
 <td>$0$</td>
 <td>$0$</td>
 </tr>
 <tr>
-<td>$\tfrac12 i\vec u_3$</td>
+<td>$\tfrac12 i\vec u_{\mathrm r3}$</td>
 <td>$0$</td>
 <td>$0$</td>
 </tr>
 </tbody>
 </table></div>
 <p>The axis observable separates the two populations with the values $\pm\tfrac12$, and the two transverse observables are blind to both: their expectation vanishes on either eigenstate, because they are orthogonal to the axis. They are the observables that respond to a superposition and not to a population.</p>
-<p><strong>The coherences are not populations.</strong> $\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\pm}\vec\Pi_{\mathrm{nil},\mp\pm}\bigr)=0$ on both signs, and the mixed elements are never Hermitian, so they are not observables and carry no weight of their own. The two Hermitian combinations of them, $\tfrac12i\vec u_2$ and $\tfrac12i\vec u_3$, do.</p>
-<p><strong>The two transverse observables cannot be sharp together.</strong> With $h_k:=\tfrac12i\vec u_k$ and $\vec u_{\mathrm r}\times\vec u_2=\vec u_3$,</p>
+<p><strong>The coherences are not populations.</strong> $\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\pm}\vec\Pi_{\mathrm{nil},\mp\pm}\bigr)=0$ on both signs, and the mixed elements are never Hermitian, so they are not observables and carry no weight of their own. The two Hermitian combinations of them, $\tfrac12i\vec u_{\mathrm r2}$ and $\tfrac12i\vec u_{\mathrm r3}$, do.</p>
+<p><strong>The two transverse observables cannot be sharp together.</strong> With $h_k:=\tfrac12i\vec u_k$ and $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$,</p>
 <p>$$
 h_k^{2}=\tfrac14e_t,\qquad \{h_j,h_k\}=0\ (j\neq k),\qquad [h_1,h_2]=i\,h_3,\quad [h_2,h_3]=i\,h_1,\quad [h_3,h_1]=i\,h_2 ,
 $$</p>

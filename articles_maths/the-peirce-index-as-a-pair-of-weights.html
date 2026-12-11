@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Peirce Index as a Pair of Weights — The One-Sided and Two-Sided Readings of a Peirce Basis — Biquaternion Universe</title>
+  <meta name="description" content="The question. A Peirce decomposition is indexed by a pair of signs,. A carrier of the rotor group is indexed by a weight, a real number read from the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-peirce-index-as-a-pair-of-weights-the-one-sided-and-two-sided-readings-of-a-peirce-basis"><strong>The Peirce Index as a Pair of Weights — The One-Sided and Two-Sided Readings of a Peirce Basis</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> A Peirce decomposition is indexed by a pair of signs, $\mathbb{B}_{\varsigma\varsigma'}=\tilde\Pi_{\mathrm{id},\varsigma}\mathbb{B}\tilde\Pi_{\mathrm{id},\varsigma'}$. A carrier of the rotor group is indexed by a weight, a real number read from the generator of the action. The two indices are written with different letters, in different subsections, for different purposes. Are they the same number?</p>
+<p><strong>The answer.</strong> Yes, twice. The four Peirce units are a <strong>joint</strong> eigenbasis of the left and the right multiplication by $i\vec u_{\mathrm r}$, with eigenvalues $\varsigma$ and $\varsigma'$. Each unit therefore carries <strong>two</strong> weights, $\lambda_L=\tfrac{\varsigma}{2}$ and $\lambda_R=\tfrac{\varsigma'}{2}$, and every action built from $L$ and $R$ reads a combination of them. The one-sided actions read one weight each; the conjugation reads the <strong>difference</strong>,</p>
+<p>$$
+\lambda_{\mathrm{Ad}}=\lambda_L-\lambda_R=\frac{\varsigma-\varsigma'}{2}\in\{+1,0,-1\}.
+$$</p>
+<p>The two weight strings read here, $+\tfrac12,+\tfrac12,-\tfrac12,-\tfrac12$ and $+1,0,0,-1$, are therefore two readings of one table, and the arithmetic $\tfrac12+\tfrac12=1$ is the tensor square.</p>
+<p><strong>Why this settles the question of one axis for two spins.</strong> The Peirce basis is a basis adapted to <em>both</em> sides at once. Spin $\tfrac12$ is the left reading and spin $1$ is the difference, so the same axis, the same two idempotents and the same four units serve both. Nothing is rebuilt.</p>
+<p><strong>What this article does not do.</strong> It does not identify a weight of the action with an eigenvalue of an element. The weights here are spectra of operators on the algebra; the spectrum of a biquaternion is a different object (<em>The Spectrum of a Biquaternion</em>). It also makes no claim that an element of the spin-one carrier is a product of two spin-half elements; that reading is about the tensor square of a <em>factor</em> and not about products of carrier elements.</p>
+<p><strong>Conventions.</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with unit $e_t$ and $\vec e_k^2=-e_t$; $L_a(X)=aX$ and $R_b(X)=Xb$; $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ at a real unit axis, and $\vec\Pi_{\mathrm{nil},\pm}$ the two mixed units of the Peirce basis (<em>The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</em>, §<em>The Basis at an Axis</em>). The generator is $A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$; it is anti-Hermitian, so its eigenvalues on a $\mathbb{C}$-linear action are purely imaginary, and the <strong>weight</strong> is the real number $\lambda$ with</p>
+<p>$$
+\varrho(A)\,\xi=-i\lambda\,\xi .
+$$</p>
+<p>This is the convention of <em>The Clebsch–Gordan Decomposition of the Biquaternion Algebra</em>, where the Hermitian $H^{\mathrm{tot}}=iA$ has the weight as its real eigenvalue. The convention of <em>The Carriers, the Representation, the Spin and the Closure</em> writes $i\lambda$ for the eigenvalue and so reverses the sign of $\lambda$; every string in the corpus is symmetric about zero, so no statement of that article changes, and the difference is recorded in §<em>The Sign of a Weight</em>.</p>
+<h2 id="the-joint-eigenbasis">The Joint Eigenbasis</h2>
+<p><strong>Lemma (the two multipliers are diagonal on the corners).</strong> For $X\in\mathbb{B}_{\varsigma\varsigma'}$,</p>
+<p>$$
+L_{i\vec u_{\mathrm r}}X=\varsigma\,X,\qquad R_{i\vec u_{\mathrm r}}X=\varsigma'\,X .
+$$</p>
+<p><em>Proof.</em> One line gives the left action of the axis on the idempotents, with the sign carried through,</p>
+<p>$$
+i\vec u_{\mathrm r}\,\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(i\vec u_{\mathrm r}\pm i^{2}\vec u_{\mathrm r}^{2}\bigr)=\tfrac12\bigl(i\vec u_{\mathrm r}\pm e_t\bigr)=\pm\tilde\Pi_{\mathrm{id},\pm},
+$$</p>
+<p>using $\vec u_{\mathrm r}^{2}=-e_t$ and $i^{2}=-e_t$, so that $i^{2}\vec u_{\mathrm r}^{2}=+e_t$; the minus case gives $\tfrac12(i\vec u_{\mathrm r}-e_t)=-\tilde\Pi_{\mathrm{id},-}$ and not $\tilde\Pi_{\mathrm{id},-}$. The same computation on the right, $\tilde\Pi_{\mathrm{id},\pm}i\vec u_{\mathrm r}=\pm\tilde\Pi_{\mathrm{id},\pm}$, gives the right action. For $X=\tilde\Pi_{\mathrm{id},\varsigma}X\tilde\Pi_{\mathrm{id},\varsigma'}$,</p>
+<p>$$
+L_{i\vec u_{\mathrm r}}X=\bigl(i\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},\varsigma}\bigr)X\tilde\Pi_{\mathrm{id},\varsigma'}=\varsigma\,\tilde\Pi_{\mathrm{id},\varsigma}X\tilde\Pi_{\mathrm{id},\varsigma'}=\varsigma X,
+$$</p>
+<p>and $R_{i\vec u_{\mathrm r}}X=\tilde\Pi_{\mathrm{id},\varsigma}X\bigl(\tilde\Pi_{\mathrm{id},\varsigma'}i\vec u_{\mathrm r}\bigr)=\varsigma'X$. ∎</p>
+<p><strong>Corollary (the four units are a joint eigenbasis).</strong> $L_{i\vec u_{\mathrm r}}$ and $R_{i\vec u_{\mathrm r}}$ commute, because left and right multiplication commute in an associative algebra, and each Peirce line is the intersection of an eigenspace of one with an eigenspace of the other. Each eigenspace of either operator is two-dimensional, since the eigenspace of $L_{i\vec u_{\mathrm r}}$ of eigenvalue $\varsigma$ is $\mathbb{B}\tilde\Pi_{\mathrm{id},\varsigma}$ and that of $R_{i\vec u_{\mathrm r}}$ of eigenvalue $\varsigma'$ is $\tilde\Pi_{\mathrm{id},\varsigma'}\mathbb{B}$, both of complex dimension two; the intersection is one-dimensional, and that is the content of joint diagonalisability here. So the four units are simultaneously diagonal, with the eigenvalue pairs</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>unit</th>
+<th>corner</th>
+<th>$L_{i\vec u_{\mathrm r}}$</th>
+<th>$R_{i\vec u_{\mathrm r}}$</th>
+<th>$\lambda_L$</th>
+<th>$\lambda_R$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},+}$</td>
+<td>$++$</td>
+<td>$+1$</td>
+<td>$+1$</td>
+<td>$+\tfrac12$</td>
+<td>$+\tfrac12$</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+}$</td>
+<td>$+-$</td>
+<td>$+1$</td>
+<td>$-1$</td>
+<td>$+\tfrac12$</td>
+<td>$-\tfrac12$</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},-}$</td>
+<td>$-+$</td>
+<td>$-1$</td>
+<td>$+1$</td>
+<td>$-\tfrac12$</td>
+<td>$+\tfrac12$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$--$</td>
+<td>$-1$</td>
+<td>$-1$</td>
+<td>$-\tfrac12$</td>
+<td>$-\tfrac12$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (one generator is not enough, and the pair is).</strong> The single operator $L_{i\vec u_{\mathrm r}}$ has two eigenvalues, each of multiplicity two: it determines the splitting into rows and no finer. The single operator $R_{i\vec u_{\mathrm r}}$ determines the splitting into columns. <strong>The pair determines the four lines.</strong> This is the precise reason a Peirce basis is the natural basis of the problem: it is the joint eigenbasis of the two multipliers the axis provides, and it is the finest decomposition that the axis alone can produce.</p>
+<p><strong>Remark (the operators and the elements have the same eigenvectors, for different reasons).</strong> The four units are eigenvectors of $L_{i\vec u_{\mathrm r}}$, an operator, with eigenvalues $\pm1$; they are also the Peirce units built from the idempotents, which are polynomials in $i\vec u_{\mathrm r}$. The coincidence is the identity $\tfrac12(\mathrm I+L_{i\vec u_{\mathrm r}})=L_{\tilde\Pi_{\mathrm{id},+}}$, already recorded in <em>Operator Chirality on the Biquaternion Algebra</em>: the spectral projector of the multiplier is the multiplier of the idempotent.</p>
+<h2 id="the-two-readings-of-one-table">The Two Readings of One Table</h2>
+<p><strong>The one-sided reading.</strong> Take the left action. The four weights are $+\tfrac12,+\tfrac12,-\tfrac12,-\tfrac12$, a string of length four with each value twice. Grouped by the two signs of the <em>right</em> index, that is by the two minimal left ideals,</p>
+<p>$$
+S_{+}=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-}\bigr\},\qquad
+S_{-}=\mathbb{C}\bigl\{\vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-}\bigr\},
+$$</p>
+<p>each ideal contains one unit of each sign, so each ideal carries the full string $\pm\tfrac12$. A string that is simple and spaced by one is irreducible (<em>The Criterion</em>, in <em>The Carriers, the Representation, the Spin and the Closure</em>), so <strong>each minimal left ideal is one copy of spin $\tfrac12$</strong>, and</p>
+<p>$$
+\mathbb{B}=S_+\oplus S_-
+$$</p>
+<p>is spin $\tfrac12\oplus\tfrac12$. This is the $2+2$, read as a weight statement: the right index selects the copy, and the left weight runs over $\pm\tfrac12$ inside it.</p>
+<p><strong>The other one-sided reading.</strong> The right action gives the same string with the same grouping, because the table is symmetric under the exchange of the two indices together with the exchange of $L$ and $R$:</p>
+<p>$$
+T_{+}=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},+}\bigr\},\qquad T_{-}=\mathbb{C}\bigl\{\vec\Pi_{\mathrm{nil},-},\ \tilde\Pi_{\mathrm{id},-}\bigr\},
+$$</p>
+<p>the two minimal right ideals, each again a copy of spin $\tfrac12$ with weights $\pm\tfrac12$. <strong>The two $2+2$ splits are the row split and the column split</strong>, and they are different groupings of the same four corners.</p>
+<p><strong>The two-sided reading.</strong> The conjugation adds the two weights with the sign of the inverse, §<em>The Difference of the Two Indices</em> below, and the four units take the weights</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>unit</th>
+<th>corner</th>
+<th>$\lambda_{\mathrm{Ad}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},+}$</td>
+<td>$++$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+}$</td>
+<td>$+-$</td>
+<td>$+1$</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},-}$</td>
+<td>$-+$</td>
+<td>$-1$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$--$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The string is $+1,0,0,-1$: symmetric, spaced by one, with the value $0$ twice. It is <strong>not</strong> irreducible, and the reason is in the table: the multiplicity two of the weight $0$ is the multiplicity of a type (the remark on a repeated weight in <em>The Criterion</em>). The two zero-weight units are $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$; their <strong>sum</strong> and <strong>difference</strong> separate the two types,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t\in\mathbb{C}e_t,\qquad
+-i\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr)=\vec u_{\mathrm r}\in\mathfrak{k},
+$$</p>
+<p>and the two mixed units, of weights $+1$ and $-1$, complete the triplet. So the two-sided reading is the isotypic decomposition</p>
+<p>$$
+\mathbb{B}=\mathbb{C}e_t\ \oplus\ \mathbb{C}\mathfrak{k},\qquad V_{0}\oplus V_{1},
+$$</p>
+<p>of dimensions $1$ and $3$, which is the Clebsch–Gordan series of the algebra under conjugation by the rotors.</p>
+<p><strong>The two cuts are not the same cut, and neither refines the other.</strong> The row and column cuts are $2+2$ by a one-sided index; the conjugation cut is $1+3$ by the parity of the pair. A Peirce basis carries all three readings, and the corners are the common refinement of the first two:</p>
+<p>$$
+\mathbb{B}_{\varsigma\varsigma'}=T_\varsigma\cap S_{\varsigma'},\qquad
+\dim_{\mathbb{C}}\mathbb{B}_{\varsigma\varsigma'}=1 .
+$$</p>
+<h2 id="the-difference-of-the-two-indices">The Difference of the Two Indices</h2>
+<p><strong>Proposition (the adjoint weight is the difference).</strong> Let $\mathrm{ad}_A=L_A-R_A$ be the inner derivation by $A=\tfrac12\vec u_{\mathrm r}$. For $X\in\mathbb{B}_{\varsigma\varsigma'}$,</p>
+<p>$$
+\mathrm{ad}_A X=-\frac{i}{2}\,(\varsigma-\varsigma')\,X,\qquad
+\lambda_{\mathrm{Ad}}=\lambda_L-\lambda_R=\frac{\varsigma-\varsigma'}{2}.
+$$</p>
+<p><em>Proof.</em> $L_A X=-\tfrac{i}{2}\varsigma X$ and $R_A X=-\tfrac{i}{2}\varsigma' X$ by the lemma, since $\vec u_{\mathrm r}=-i(i\vec u_{\mathrm r})$; subtract and apply the definition of the weight. ∎</p>
+<p><strong>Corollary (the cross product reads the difference).</strong> On the vector part the derivation is the cross product, $\mathrm{ad}_A\vec v=\vec u_{\mathrm r}\times\vec v$ (the second identity of <em>The Rotation Action</em>), and the weights are $(0,+1,-1)$ on $\vec u_{\mathrm r}$, $\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}$ and $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$. The two descriptions agree term by term: the axis is the difference $+1-(+1)=0$ of the two diagonal readings, and the two circular directions are the two mixed corners.</p>
+<p><strong>The tensor reading.</strong> An element of the diagonal group acts on the algebra on the left through one slot and on the right through the other, and the second slot is the dual (<em>The Clebsch–Gordan Decomposition</em>, §<em>The Two Slots</em>). So</p>
+<p>$$
+\mathrm{Ad}_u=L_u\circ R_{u^{-1}},\qquad
+\lambda_{\mathrm{Ad}}=\lambda_L+(-\lambda_R),
+$$</p>
+<p>and the two-sided weight is the sum of a left weight and the negative of a right weight. This is the arithmetic of a tensor product: on $V_{j_1}\otimes V_{j_2}$ the weights are $\mu_1+\mu_2$, and here $\mu_1=\lambda_L$, $\mu_2=-\lambda_R$. <strong>The summand to add is $-\lambda_R$ and not $\lambda_R$</strong>, and the four corners, in corner order, give</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>unit</th>
+<th>$\lambda_L$</th>
+<th>$-\lambda_R$</th>
+<th>$\lambda_L+(-\lambda_R)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$++$</td>
+<td>$\tilde\Pi_{\mathrm{id},+}$</td>
+<td>$+\tfrac12$</td>
+<td>$-\tfrac12$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$+-$</td>
+<td>$\vec\Pi_{\mathrm{nil},+}$</td>
+<td>$+\tfrac12$</td>
+<td>$+\tfrac12$</td>
+<td>$+1$</td>
+</tr>
+<tr>
+<td>$-+$</td>
+<td>$\vec\Pi_{\mathrm{nil},-}$</td>
+<td>$-\tfrac12$</td>
+<td>$-\tfrac12$</td>
+<td>$-1$</td>
+</tr>
+<tr>
+<td>$--$</td>
+<td>$\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$-\tfrac12$</td>
+<td>$+\tfrac12$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>which are exactly the four entries of the table of §<em>The Two Readings of One Table</em>, in the same order. The arithmetic is $(\pm\tfrac12)+(\pm\tfrac12)$: the two terms <strong>cancel</strong> on the two diagonal corners, where $\lambda_L=\lambda_R$ and $-\lambda_R$ therefore carries the opposite sign, and they <strong>agree</strong> on the two mixed ones, where $\lambda_L=-\lambda_R$, giving $+1$ on $+-$ and $-1$ on $-+$. <strong>Read as $\lambda_L+\lambda_R$ the slogan is false</strong>: that sum puts $1$ on the diagonal corners and $0$ on the mixed ones, so it would give the singlet the triplet's weight and the triplet the singlet's.</p>
+<p><strong>Which combination makes which summand.</strong> The weight-$0$ space is spanned by the two diagonal corners, and those are exactly the units on which the two one-sided readings are equal, $\lambda_L=\lambda_R$; the mixed corners are where they are opposite, $\lambda_L=-\lambda_R$, and there $\lambda_{\mathrm{Ad}}=\pm1$. The two types that share the weight $0$ are separated inside that space by addition and subtraction of the two units: the <strong>sum</strong> is the singlet,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t\in\mathbb{C}e_t,
+$$</p>
+<p>and the <strong>difference</strong> is the axis of the triplet,</p>
+<p>$$
+-i\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr)=\vec u_{\mathrm r}\in\mathfrak{k}.
+$$</p>
+<p>The two mixed units, of weights $+1$ and $-1$, are the remaining two vectors of the triplet. So the algebra carries $V_1\oplus V_0$ under conjugation and $V_{1/2}\oplus V_{1/2}$ under left multiplication, and both readings are read inside the one table.</p>
+<p><strong>Remark (why the two-sided string is integral).</strong> A rotation acts on the algebra by an algebra map, so its generator is a derivation, so its weights are differences of the two one-sided weights. A one-sided action is not an action by algebra maps — a left multiplication carries one factor and not a product of two — and its weights are halves. The integrality of the two-sided string and the half-integrality of the one-sided string are the same statement read from two sides, and the statement is that the two-sided action consumes the axis twice.</p>
+<h2 id="the-bases-of-the-two-carriers">The Bases of the Two Carriers</h2>
+<p><strong>Nothing new is built.</strong> The Peirce basis is one basis of the algebra; the basis of each carrier is a selection from it or a recombination of it.</p>
+<p>$$
+\text{spin }\tfrac12:\quad S_{+}=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-}\bigr\},
+\qquad
+\text{spin }1:\quad \mathbb{C}\mathfrak{k}=\mathbb{C}\bigl\{-i(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}),\ 2\vec\Pi_{\mathrm{nil},+},\ -2\vec\Pi_{\mathrm{nil},-}\bigr\}.
+$$</p>
+<p>The first is two of the four units, kept as they stand: they are already a weight basis, with weights $+\tfrac12$ and $-\tfrac12$. The second is three fixed combinations: the diagonal difference carries the weight $0$ of the triplet, and the two mixed units carry $\pm1$ after the factor $2$, which is the normalization that makes them $\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3}$ rather than half of it. In both cases the coefficients are read off the table of §<em>The Joint Eigenbasis</em> and nothing else.</p>
+<p><strong>The common origin, in one line.</strong> The four units are the joint eigenvectors; a carrier is a set of weight vectors whose string is simple and spaced by one; the two spins are the two strings. <strong>The Peirce basis is the common eigenbasis of the two spins, and the difference between the spins is which generator is diagonalised.</strong></p>
+<h2 id="the-axis-is-not-a-datum-of-the-carrier">The Axis Is Not a Datum of the Carrier</h2>
+<p><strong>Two different words.</strong> The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and it changes with $\vec u_{\mathrm r}$: it is invariant under the rotations about its own axis and under no others, and the smallest invariant space containing it has real dimension four (<em>The Carriers</em>, §<em>The Plane</em>). The axis is therefore part of the carrier's name, and the family is indexed by the <strong>unit sphere of axes, $S^2$, and not by its quotient</strong>: the map $\vec u_{\mathrm r}\mapsto\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ is injective, $\tilde\Pi_{\mathrm{id},+}(\vec u)=\tilde\Pi_{\mathrm{id},+}(\vec v)$ forcing $\vec u=\vec v$, and the opposite axis gives the other corner line, $\mathbb{C}\tilde\Pi_{\mathrm{id},+}(-\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})$. <strong>The orientation of the axis matters.</strong> What the quotient $\vec u_{\mathrm r}\sim-\vec u_{\mathrm r}$ does index is the <strong>unordered pair</strong> of idempotents, hence the splitting $\mathbb{B}=S_+\oplus S_-$; that is the $\mathbb{RP}^2$ of <em>The Spin-Half Biquaternion Space</em>, and it is not the index set of the plane.</p>
+<p>The spin-one carrier is $\mathfrak{k}$, and $\operatorname{Ad}_u$ preserves $\mathfrak{k}$ for every unitary $u$: it is one space, invariant under the whole group, and no axis enters its definition. So the axis is a <strong>frame</strong> for $\mathfrak{k}$ and a <strong>parameter</strong> for $\Sigma$.</p>
+<p><strong>Why the same basis serves both anyway.</strong> The Peirce basis is a basis of the algebra, not of a carrier. At a declared axis it diagonalises both multipliers, and every carrier is read inside it. The spin-half carrier is a <em>corner line</em> of that basis; the spin-one carrier is a <em>recombination of all four units</em>. So the axis is needed to write either basis, and it is needed to <em>name</em> only the spin-half carrier.</p>
+<p><strong>The residual asymmetry.</strong> For the plane, the axis of the carrier and the axis of the element coincide: $\lambda\tilde\Pi_{\mathrm{id},+}$ is built from the same $\vec u_{\mathrm r}$ that names the plane. For the vector part they need not: the element $\vec v$ carries its own direction $\vec n=\vec v/\lvert\vec v\rvert$, which is canonical, and a table at a declared axis is a reading in a frame that may differ from $\vec n$ (<em>The Own Axis of an Element of the Vector Part</em>). The machinery is common; the coincidence of the two axes is not.</p>
+<h2 id="the-sign-of-a-weight">The Sign of a Weight</h2>
+<p><strong>The ambiguity.</strong> The generator $A=\tfrac12\vec u_{\mathrm r}$ is anti-Hermitian, so its eigenvalues are purely imaginary and a real weight is defined by a choice of sign. The corpus contains both choices: the definition "$i\lambda$ is an eigenvalue" and the definition "$\lambda$ is the eigenvalue of $iA$". They differ by $\lambda\mapsto-\lambda$.</p>
+<p><strong>Why no statement of the corpus breaks.</strong> Every string in the corpus is symmetric about zero — $\{\pm\tfrac12\}$, $\{0,\pm1\}$ — and the largest weight is the same for $\lambda$ and $-\lambda$. A sign convention is therefore invisible in every sentence that quotes a set, a multiplicity, a dimension or a label.</p>
+<p><strong>Where it becomes visible, and the choice made here.</strong> It becomes visible in a per-state assignment: whether $\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}$ has weight $+1$ or $-1$, and whether the unit $\tilde\Pi_{\mathrm{id},+}$ has left weight $+\tfrac12$ or $-\tfrac12$. The tables above use</p>
+<p>$$
+\varrho(A)\xi=-i\lambda\,\xi,
+$$</p>
+<p>which gives $\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}$ the weight $+1$, so that the mixed corner $\mathbb{B}_{+-}$ carries $+1$ and the pure imaginary direction $i\vec u_{\mathrm r}$ carries $0$. This is the convention of <em>The Clebsch–Gordan Decomposition</em>, and it is the one that makes the two-sided weight the difference $\lambda_L-\lambda_R$ rather than its negative. The other convention gives the same tables with every sign reversed; the identity $\lambda_{\mathrm{Ad}}=\lambda_L-\lambda_R$ holds in both, because both sides change sign together.</p>
+<p><strong>What the reversal looks like, and how to recognise it.</strong> The corpus's other <strong>definition</strong> — $\lambda$ such that $i\lambda$ is an eigenvalue, the definition of <em>The Carriers, the Representation, the Spin and the Closure</em>, §<em>The Rotation Action</em> — numbers every weight by the opposite sign. Recomputed under it, the two-sided table is this one with the two mixed entries exchanged, $\vec\Pi_{\mathrm{nil},+}$ carrying $-1$ and $\vec\Pi_{\mathrm{nil},-}$ carrying $+1$, the two zeros fixed. The table <strong>printed</strong> in <em>The Carriers</em>, however, uses the Hermitian reading adopted here, so the two printed tables agree entry for entry. <strong>A reader who recomputes with the $i\lambda$ definition and finds the mixed entries exchanged has found the convention and not a disagreement</strong>: the multiset $\{+1,0,0,-1\}$ and the two identities $\lambda_{\mathrm{Ad}}=\lambda_L-\lambda_R$ and $\lambda_{\mathrm{Ad}}=\lambda_L+(-\lambda_R)$ are unchanged.</p>
+<h2 id="summary">Summary</h2>
+<p>The Peirce index pair is a pair of weights. The four units are a joint eigenbasis of $L_{i\vec u_{\mathrm r}}$ and $R_{i\vec u_{\mathrm r}}$ with eigenvalues $\varsigma,\varsigma'$, so each carries $\lambda_L=\tfrac{\varsigma}{2}$ and $\lambda_R=\tfrac{\varsigma'}{2}$; the one-sided actions read one weight each and give $+\tfrac12,+\tfrac12,-\tfrac12,-\tfrac12$, which is $\tfrac12\oplus\tfrac12$ grouped by ideal; the conjugation reads the difference and gives $+1,0,0,-1$, which is $1\oplus3$ under the parity of the pair. The link is $\mathrm{Ad}_u=L_uR_{u^{-1}}$, so the arithmetic of the link is $\lambda_L+(-\lambda_R)$: it is $0$ on the diagonal corners, where the two readings are equal, and $\pm1$ on the mixed ones, where they are opposite.</p>
+<p>So one axis, one pair of idempotents and one Peirce basis serve both spins, because the basis is adapted to both sides of the product. The two carriers differ in what they select from it: a corner line for spin $\tfrac12$, a recombination of all four units for spin $1$; and they differ in whether the axis is a parameter of the carrier or only a frame for it.</p>
+<h2 id="the-boxed-summary">The Boxed Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the point</th>
+<th>in plain words</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the question</td>
+<td>Is the Peirce sign pair a weight pair?</td>
+</tr>
+<tr>
+<td>the lemma</td>
+<td>Left multiplication by the imaginary axis has eigenvalue $\varsigma$ on the corner $\varsigma\varsigma'$, right multiplication has $\varsigma'$.</td>
+</tr>
+<tr>
+<td>the two weights</td>
+<td>$\lambda_L=\tfrac{\varsigma}{2}$ and $\lambda_R=\tfrac{\varsigma'}{2}$, one per side.</td>
+</tr>
+<tr>
+<td>the one-sided string</td>
+<td>$+\tfrac12,+\tfrac12,-\tfrac12,-\tfrac12$, which is spin $\tfrac12$ twice.</td>
+</tr>
+<tr>
+<td>the two-sided string</td>
+<td>$+1,0,0,-1$, which is spin $1$ and spin $0$.</td>
+</tr>
+<tr>
+<td>the link</td>
+<td>Conjugation is left times the inverse right, so the weights subtract: $\lambda_{\mathrm{Ad}}=\lambda_L-\lambda_R$.</td>
+</tr>
+<tr>
+<td>the arithmetic</td>
+<td>$\lambda_L+(-\lambda_R)$: $0$ on the diagonal corners, where $\lambda_L=\lambda_R$, and $\pm1$ on the mixed ones, where $\lambda_L=-\lambda_R$.</td>
+</tr>
+<tr>
+<td>the singlet and the axis</td>
+<td>The two diagonal units <strong>sum</strong> to the singlet, $e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$, and <strong>differ</strong> into the triplet's axis, $\vec u_{\mathrm r}=-i(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-})$.</td>
+</tr>
+<tr>
+<td>the common basis</td>
+<td>One Peirce basis, adapted to both sides.</td>
+</tr>
+<tr>
+<td>what spin $\tfrac12$ selects</td>
+<td>Two units of one ideal: a corner-line carrier, with the axis as a parameter.</td>
+</tr>
+<tr>
+<td>what spin $1$ selects</td>
+<td>All four units recombined: the triplet inside the algebra, with the axis only a frame.</td>
+</tr>
+<tr>
+<td>the moral</td>
+<td>The two spins are two readings of one table, and the table is the Peirce basis.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>the biquaternion algebra, real dimension $8$</td>
+</tr>
+<tr>
+<td>$L_a$, $R_b$</td>
+<td>left and right multiplication, $L_a(X)=aX$, $R_b(X)=Xb$</td>
+</tr>
+<tr>
+<td>$\vec u_{\mathrm r}$</td>
+<td>a real unit axis, $\vec u_{\mathrm r}^{2}=-e_t$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm}$</td>
+<td>the idempotents $\tfrac12(e_t\pm i\vec u_{\mathrm r})$</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},\pm}$</td>
+<td>the mixed Peirce units $\tfrac12(\pm\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\varsigma\varsigma'}$</td>
+<td>the corner $\tilde\Pi_{\mathrm{id},\varsigma}\mathbb{B}\tilde\Pi_{\mathrm{id},\varsigma'}$</td>
+</tr>
+<tr>
+<td>$S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$</td>
+<td>the minimal left ideals, the $2+2$</td>
+</tr>
+<tr>
+<td>$T_{\pm}=\tilde\Pi_{\mathrm{id},\pm}\mathbb{B}$</td>
+<td>the minimal right ideals</td>
+</tr>
+<tr>
+<td>$A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$</td>
+<td>the anti-Hermitian generator</td>
+</tr>
+<tr>
+<td>$\lambda_L,\lambda_R$</td>
+<td>the one-sided weights, $\tfrac{\varsigma}{2}$ and $\tfrac{\varsigma'}{2}$</td>
+</tr>
+<tr>
+<td>$\lambda_{\mathrm{Ad}}$</td>
+<td>the two-sided weight, $\lambda_L-\lambda_R=\tfrac{\varsigma-\varsigma'}{2}$</td>
+</tr>
+<tr>
+<td>$\mathfrak{k}$</td>
+<td>the real vector part, the spin-one carrier</td>
+</tr>
+<tr>
+<td>$V_0,V_1,V_{1/2}$</td>
+<td>the irreducible carriers of labels $0,1,\tfrac12$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the four corners, their parity and the product rule</li>
+<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>, for the four units, the product table and the frame group</li>
+<li><a href="the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>, for the chain from the declared axis to the Peirce basis</li>
+<li><a href="the-carriers-the-representation-the-spin-and-the-closure.html">The Carriers, the Representation, the Spin and the Closure</a>, for the three carriers, the criterion of irreducibility and the weights at a general axis</li>
+<li><a href="the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html">The Clebsch–Gordan Decomposition of the Biquaternion Algebra</a>, for the series $\mathbb{B}=V_{1/2}\otimes V_{1/2}=V_1\oplus V_0$</li>
+<li><a href="the-spin-one-anti-hermitian-subspace.html">The Spin-One Anti-Hermitian Subspace</a>, for the carrier $\mathfrak{k}$, the cross product and the three weights</li>
+<li><a href="the-spin-half-biquaternion-space-and-spectral-regularity.html">The Spin-Half Biquaternion Space and Spectral Regularity</a>, for the plane as a corner line</li>
+<li><a href="operator-chirality-on-the-biquaternion-algebra.html">Operator Chirality on the Biquaternion Algebra</a>, for the identity $\tfrac12(\mathrm I+L_{i\vec u_{\mathrm r}})=L_{\tilde\Pi_{\mathrm{id},+}}$ and the two slots</li>
+<li><a href="the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector Part</a>, for the table of a vector in this basis</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

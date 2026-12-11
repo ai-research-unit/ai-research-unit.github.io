@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Own Axis of an Element of the Vector Part — The Root, the Own Pair and the Polar Word — Biquaternion Universe</title>
+  <meta name="description" content="The question. The spin-half carrier costs an axis, and the element of that carrier is built from the same axis:. The spin-one carrier costs no axis. What…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-own-axis-of-an-element-of-the-vector-part-the-root-the-own-pair-and-the-polar-word"><strong>The Own Axis of an Element of the Vector Part — The Root, the Own Pair and the Polar Word</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The spin-half carrier costs an axis, and the element of that carrier is built from the same axis: $\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$. The spin-one carrier costs no axis. What plays the role of $\vec u_{\mathrm r}$ for an element of $\mathfrak{k}$, and does the element carry its own pair of idempotents?</p>
+<p><strong>The answer.</strong> The element carries its own direction,</p>
+<p>$$
+\vec n=\frac{\vec v}{\lvert\vec v\rvert},
+$$</p>
+<p>and that direction is the analogue of the declared axis. The pair sits at $-\vec n$ with the labels kept,</p>
+<p>$$
+\vec{Ζ}=-i\vec n,\qquad
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm\vec{Ζ}\bigr)=\tfrac12\bigl(e_t\mp i\vec n\bigr)=\tilde\Pi_{\mathrm{id},\pm}(-\vec n),
+$$</p>
+<p>and the element is the difference of its own idempotents with the two eigenvalues,</p>
+<p>$$
+\vec v=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-},\qquad
+\lambda_{\pm}=\pm i\lvert\vec v\rvert .
+$$</p>
+<p><strong>Why the sign of the axis matters, and why it is not a defect.</strong> Writing the pair at $-\vec n$ and not at $\vec n$ is what makes the corpus labels $\lambda_{\pm}$ sit on $\tilde\Pi_{\mathrm{id},\pm}$ without exchange. The root of the eigenbasis is $\vec{Ζ}=-i\vec Q/B$, and at $\vec Q=\vec v$ this is $-i\vec n$; the axis that the pair names is therefore $-\vec n$, and the element points along $+\vec n$. A reader who writes the pair at $+\vec n$ must exchange the two labels, and both writings describe one pair.</p>
+<p><strong>What this article separates.</strong> Two constructions carry the name <em>Peirce decomposition</em>: the decomposition at an arbitrary complete family, which always exists and always decomposes the algebra, and the decomposition at the element's own root, which diagonalises the element and exists exactly when $B^{2}\neq0$. For an element of the vector part the second is the first at the axis $-\vec n$. At any other axis the first exists and the second does not, and the difference is a nonzero commutator, §<em>The Own Pair against a Declared Pair</em>.</p>
+<p><strong>Conventions.</strong> As in <em>The Eigenbasis of a Spectrally Regular Biquaternion</em>: $\tilde Q=Q_te_t+\vec Q$ with $\vec Q^{2}=-B^{2}e_t$ and $B$ a fixed complex square root of $B^{2}$; the root is $\vec{Ζ}=-i\vec Q/B$; the eigenvalues are $\lambda_{\pm}=Q_t\pm iB$; the idempotents are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$. On the vector part $Q_t=0$ and $B^{2}=\lvert\vec v\rvert^{2}$, and $B$ is taken to be the non-negative real root unless stated.</p>
+<h2 id="the-direction-of-the-element">The Direction of the Element</h2>
+<p><strong>Proposition (a nonzero vector is regular, with an imaginary pair).</strong> For $\vec v\in\mathfrak{k}$, $\vec v\neq0$: $Q_t=0$, $B^{2}=\lvert\vec v\rvert^{2}&gt;0$, and the two eigenvalues are $\pm i\lvert\vec v\rvert$. They are distinct, so $\vec v$ is spectrally regular.</p>
+<p><em>Proof.</em> The quadratic relation $X^{2}-2Q_tX+N(X)e_t=0$ gives $\lambda_{\pm}=Q_t\pm iB$, and on the carrier $B^{2}=\lvert\vec v\rvert^{2}$ is a positive real number. ∎</p>
+<p><strong>The direction.</strong> Put $\vec n=\vec v/\lvert\vec v\rvert$. Then $\vec n$ is a real unit pure element, $\vec n^{2}=-e_t$, and $\vec v=\lvert\vec v\rvert\vec n$. <strong>The direction is a function of the element and of nothing else</strong>; no axis has to be declared, and no frame enters. This is the object that plays the role of $\vec u_{\mathrm r}$.</p>
+<p><strong>Three objects carry an arrow, and they are of three kinds.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>glyph</th>
+<th>what it is</th>
+<th>who supplies it</th>
+<th>what it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec u_{\mathrm r}$</td>
+<td>a real unit pure element, a declared axis</td>
+<td>a declaration, once per reading</td>
+<td>fixes $\tilde\Pi_{\mathrm{id},\pm}$, the four corners, the rotor $\exp(\theta\vec u_{\mathrm r}/2)$</td>
+</tr>
+<tr>
+<td>$\vec v$</td>
+<td>an element of the carrier $\mathfrak{k}$</td>
+<td>the element under study</td>
+<td>is the thing decomposed; neither a unit nor an axis</td>
+</tr>
+<tr>
+<td>$\vec n=\vec v/\lvert\vec v\rvert$</td>
+<td>the unit direction of $\vec v$</td>
+<td>the element, by division</td>
+<td>the axis of the element's own pair and of the half-turn rotor</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (why the carrier does not need a declared axis, and the plane does).</strong> The vector part is invariant under the conjugation by every unitary, so it is one space and its element has a canonical direction. The plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ changes with the axis, and its element $\lambda\tilde\Pi_{\mathrm{id},+}$ is built from the axis that names the plane; there the carrier's axis and the element's own axis coincide by construction. The machinery is the same; the coincidence is not (<em>The Peirce Index as a Pair of Weights</em>, §<em>The Axis Is Not a Datum of the Carrier</em>).</p>
+<h2 id="the-own-root-and-the-own-pair">The Own Root and the Own Pair</h2>
+<p><strong>Proposition (the root is minus the direction).</strong> For $\vec v\neq0$ the root of the eigenbasis is</p>
+<p>$$
+\vec{Ζ}=-i\frac{\vec v}{\lvert\vec v\rvert}=-i\vec n,
+$$</p>
+<p>and the pair of idempotents is the pair of the axis $-\vec n$,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm\vec{Ζ}\bigr)=\tfrac12\bigl(e_t\mp i\vec n\bigr)=\tilde\Pi_{\mathrm{id},\pm}(-\vec n).
+$$</p>
+<p><em>Proof.</em> Substitute $\vec Q=\vec v$ and $B=\lvert\vec v\rvert$ in $\vec{Ζ}=-i\vec Q/B$, then $\pm\vec{Ζ}=\mp i\vec n$ and $\tilde\Pi_{\mathrm{id},\pm}(-\vec n)=\tfrac12(e_t\pm i(-\vec n))=\tfrac12(e_t\mp i\vec n)$. ∎</p>
+<p><strong>Proposition (the element is the difference of its own idempotents).</strong> With $\lambda_{\pm}=\pm i\lvert\vec v\rvert$,</p>
+<p>$$
+\vec v=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}
+=i\lvert\vec v\rvert\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr).
+$$</p>
+<p><em>Proof.</em> $\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=\vec{Ζ}=-i\vec n$, so the right side is $i\lvert\vec v\rvert(-i\vec n)=\lvert\vec v\rvert\vec n=\vec v$. The eigenvalue statement is the defining property of the spectral pair: $\vec v$ commutes with $\vec{Ζ}$, hence with both idempotents, and $\vec v\tilde\Pi_{\mathrm{id},\pm}=\lambda_{\pm}\tilde\Pi_{\mathrm{id},\pm}$ with $\lambda_{\pm}$ read off the two spectral values. ∎</p>
+<p><strong>Remark (the pair is the pair of the element's axis, with the opposite label).</strong> $\vec n$ is the direction of the element and the pair names $-\vec n$. Equivalently, the idempotent $\tilde\Pi_{\mathrm{id},+}$ is the one on which $\vec v$ has the eigenvalue $+i\lvert\vec v\rvert$, and at the axis $-\vec n$ that is the idempotent written with the plus sign. This is the only place where the sign of the root is visible, and it is a labelling and not a second construction: replacing $B$ by $-B$ replaces $\vec{Ζ}$ by $-\vec{Ζ}$ and exchanges the two labels (<em>The Eigenbasis</em>, §<em>The Branch</em>).</p>
+<h2 id="the-own-pair-against-a-declared-pair">The Own Pair against a Declared Pair</h2>
+<p><strong>Proposition (a declared axis does not diagonalise the element).</strong> Let $\vec u_{\mathrm r}$ be a unit axis with $\vec v\times\vec u_{\mathrm r}\neq0$, and $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ its idempotent. Then</p>
+<p>$$
+\bigl[\vec v,\tilde\Pi_{\mathrm{id},+}\bigr]=\frac{i}{2}\bigl[\vec v,\vec u_{\mathrm r}\bigr]=i\,\bigl(\vec v\times\vec u_{\mathrm r}\bigr)\neq0 .
+$$</p>
+<p><em>Proof.</em> $\tilde\Pi_{\mathrm{id},+}$ is $\tfrac12 e_t+\tfrac{i}{2}\vec u_{\mathrm r}$ and the scalar term commutes; the quaternion rule gives $[\vec v,\vec u_{\mathrm r}]=2\vec v\times\vec u_{\mathrm r}$. ∎</p>
+<p><strong>Corollary (the Peirce basis at a declared axis is a basis and not an eigenbasis).</strong> The four Peirce units at $\vec u_{\mathrm r}$ are a legitimate basis of the algebra, and the weight table of <em>The Peirce Index as a Pair of Weights</em> applies to them; but they do not diagonalise the left multiplication by $\vec v$ unless $\vec u_{\mathrm r}=\pm\vec n$. <strong>A Peirce decomposition at an arbitrary family is not the spectral decomposition of the element,</strong> and quoting the first as if it were the second is the mistake that the word <em>Peirce</em> invites.</p>
+<p><strong>The two tests, in one table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>at the own axis $-\vec n$</th>
+<th>at a declared axis with $\vec v\times\vec u_{\mathrm r}\neq0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the family</td>
+<td>the two eigenprojectors of $\vec v$</td>
+<td>two idempotents of a declared axis</td>
+</tr>
+<tr>
+<td>commutes with $\vec v$</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$L_{\vec v}$ diagonal in the Peirce basis</td>
+<td>yes, $\operatorname{diag}(\lambda_+,\lambda_-)$ on each ideal</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the Peirce table of $\vec v$</td>
+<td>diagonal</td>
+<td>has all four entries</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-polar-word">The Polar Word</h2>
+<p><strong>Proposition (the polar decomposition of a vector is its direction times its length).</strong> For $\vec v\neq0$, $\vec v^{*}\vec v=\lvert\vec v\rvert^{2}e_t$, so</p>
+<p>$$
+\vec v=\lvert\vec v\rvert\,\vec n,\qquad \lvert\vec v\rvert=\lvert\vec v\rvert e_t\ \text{Hermitian positive definite},\qquad \vec n^{*}\vec n=e_t .
+$$</p>
+<p><strong>Remark (the unitary factor is a half-turn rotor).</strong> $\vec n$ is pure and unitary at once, and $\vec n^{2}=-e_t$, so</p>
+<p>$$
+\vec n=\exp\Bigl(\frac{\pi}{2}\vec n\Bigr)=\cos\frac{\pi}{2}\,e_t+\sin\frac{\pi}{2}\,\vec n ,
+$$</p>
+<p>the rotor of the half-turn about $\vec n$. Its adjoint action fixes $\vec n$ and reverses the transverse plane. So the polar factor of an element of the vector part is a rotor, and the rotation it performs is determined by the element's own direction: <strong>the polar decomposition of a vector reads the vector as a length times the versor of the half-turn about itself.</strong></p>
+<p><strong>The contrast with the spin-half carrier element.</strong> The element $\lambda\tilde\Pi_{\mathrm{id},+}$ of the plane is singular: $\tilde\Pi_{\mathrm{id},+}^{*}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}$, so its modulus is $\lvert\lambda\rvert\tilde\Pi_{\mathrm{id},+}$, a projection, and its polar factor is a partial isometry (<em>The Polar Decomposition of an $N$-Degenerate Biquaternion</em>). A nonzero element of $\mathfrak{k}$ is the opposite extreme: invertible, with a full polar factor and a modulus that is a positive scalar. <strong>Spin $\tfrac12$ pays an axis and a partial isometry; spin $1$ pays neither.</strong></p>
+<h2 id="the-two-peirce-decompositions">The Two Peirce Decompositions</h2>
+<p><strong>They share a word and not a meaning.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>(A) at a complete family</th>
+<th>(B) at the element's own root</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>exists when</td>
+<td>always, at every axis</td>
+<td>the element is spectrally regular, $B^{2}\neq0$</td>
+</tr>
+<tr>
+<td>the family</td>
+<td>arbitrary, declared</td>
+<td>the two eigenprojectors</td>
+</tr>
+<tr>
+<td>what it decomposes</td>
+<td>the algebra</td>
+<td>the algebra, and it diagonalises $L_{\vec v}$</td>
+</tr>
+<tr>
+<td>the table of the element</td>
+<td>frame-dependent, all four entries</td>
+<td>diagonal, $\lambda_{\pm}$</td>
+</tr>
+<tr>
+<td>on the vector part</td>
+<td>exists at every axis</td>
+<td>exists for $\vec v\neq0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>For an element of the vector part both exist</strong>, and (B) is (A) at $-\vec n$. This is the sharpest form of the statement that the spin-one carrier is regular: the own pair exists for every nonzero element, and the only thing that fails at the origin is the direction itself.</p>
+<p><strong>What (A) buys when (B) is unavailable.</strong> On the complexified carrier the null cone $B^{2}=0$ is nonempty (<em>The Peirce Coordinates of the Vector Part</em>, §<em>The Null Cone</em>). There (B) does not exist and is replaced by the Jordan basis $J_{2}(0)$ of <em>The Jordan Basis of a Spectrally Degenerate Biquaternion</em>, while (A) still exists at every axis. <strong>A Peirce table survives the degeneration of the element; a Peirce basis that diagonalises it does not.</strong></p>
+<h2 id="worked-examples">Worked Examples</h2>
+<p><strong>Example 1, at the axis of the frame.</strong> $\vec v=2\vec e_z$, $\vec u_{\mathrm r}=\vec e_z$. Here $\vec n=\vec e_z$ and the own pair is the pair at $-\vec e_z$, which is the declared pair with the two labels exchanged:</p>
+<p>$$
+\vec{Ζ}=-i\vec e_z,\qquad \tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t-i\vec e_z)=\tfrac12\bigl(e_t-\vec e_z^{\,\mathrm{axis}}\bigr),
+$$</p>
+<p>in the notation where $\tilde\Pi^{\,\mathrm{axis}}_{\pm}=\tfrac12(e_t\pm i\vec e_z)$ are the units of the frame. The table of $\vec v$ at the frame axis is $(-2i,0,0,2i)$ and it is diagonal, as it must be: $\vec n$ and $\vec u_{\mathrm r}$ coincide up to sign.</p>
+<p><strong>Example 2, a transverse vector.</strong> $\vec v=3\vec e_x$ with the frame axis $\vec e_z$. The table is $(0,3,-3,0)$, which is not diagonal, and $\bigl[\vec v,\tilde\Pi^{\,\mathrm{axis}}_{+}\bigr]=i(\vec v\times\vec e_z)=-3i\vec e_y\neq0$. At its own axis $\vec n=\vec e_x$ the table becomes $(-3i,0,0,3i)$ and the eigenvalues are $\pm3i$.</p>
+<p><strong>Example 3, a generic vector.</strong> $\vec v=\vec e_z+2\vec e_x-3\vec e_y$. At the frame axis the table is $(-i,2+3i,-2+3i,i)$; at its own axis it is $(-i\sqrt{14},0,0,i\sqrt{14})$, since $\lvert\vec v\rvert=\sqrt{14}$. The two tables are the same element in two frames, and only the second is the eigenbasis.</p>
+<p><strong>Example 4, a null complex direction.</strong> $\vec w=i\vec e_z+\vec e_x$: $B^{2}=0$, so no own pair exists and the construction (B) fails, while the table $(1,1,-1,-1)$ at the frame axis is perfectly well defined. The Jordan form of $L_{\vec w}$ is the two-block nilpotent described in <em>The Jordan Basis of a Spectrally Degenerate Biquaternion</em>.</p>
+<h2 id="summary">Summary</h2>
+<p>The analogue for an element of the vector part of the declared axis $\vec u_{\mathrm r}$ is the element's own direction $\vec n=\vec v/\lvert\vec v\rvert$. The own root is $\vec{Ζ}=-i\vec n$, so the own pair is the pair of the axis $-\vec n$, and the element is the difference of its two idempotents with the eigenvalues $\pm i\lvert\vec v\rvert$. At any axis transverse to $\vec v$ the Peirce family does not commute with the element, with commutator $i(\vec v\times\vec u_{\mathrm r})$, so a Peirce decomposition at an arbitrary family is a decomposition of the algebra and not of the element. The polar decomposition of a vector is a length times a half-turn rotor, in contrast with the partial isometry of the spin-half carrier element. Both Peirce decompositions exist for a nonzero vector and coincide at $-\vec n$; on the complex null cone only the arbitrary-family decomposition survives.</p>
+<h2 id="the-boxed-summary">The Boxed Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the point</th>
+<th>in plain words</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the analogue of the axis</td>
+<td>The element's own direction, $\vec n=\vec v/\lvert\vec v\rvert$, which needs no declaration.</td>
+</tr>
+<tr>
+<td>the own root</td>
+<td>$-i\vec n$, so the own pair is the pair of the axis $-\vec n$.</td>
+</tr>
+<tr>
+<td>the element</td>
+<td>The difference of its own two idempotents, with eigenvalues $\pm i\lvert\vec v\rvert$.</td>
+</tr>
+<tr>
+<td>the test of the own pair</td>
+<td>It commutes with the element; a declared axis does not, and the commutator is $i(\vec v\times\vec u_{\mathrm r})$.</td>
+</tr>
+<tr>
+<td>the polar word</td>
+<td>Length times the rotor of the half-turn about the element's own direction.</td>
+</tr>
+<tr>
+<td>the two Peirce decompositions</td>
+<td>At an arbitrary family, always; at the own root, exactly when the element is regular.</td>
+</tr>
+<tr>
+<td>the moral</td>
+<td>The spin-one carrier carries its own axis; the axis is needed to print a table, not to exist.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec v$</td>
+<td>a nonzero element of the vector part, $Q_t=0$, $B^{2}=\lvert\vec v\rvert^{2}$</td>
+</tr>
+<tr>
+<td>$\vec n$</td>
+<td>the own direction, $\vec v/\lvert\vec v\rvert$</td>
+</tr>
+<tr>
+<td>$\vec{Ζ}=-i\vec n$</td>
+<td>the own root</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm}$</td>
+<td>the own idempotents, the pair of the axis $-\vec n$</td>
+</tr>
+<tr>
+<td>$\lambda_{\pm}=Q_t\pm iB$</td>
+<td>the eigenvalues, $\pm i\lvert\vec v\rvert$ on the carrier</td>
+</tr>
+<tr>
+<td>$\tilde\Pi^{\,\mathrm{axis}}_{\pm}$</td>
+<td>the idempotents of a declared frame axis, when the two must be distinguished</td>
+</tr>
+<tr>
+<td>$L_{\vec v}$</td>
+<td>left multiplication, the operator the own basis diagonalises</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-eigenbasis-of-a-spectrally-regular-biquaternion.html">The Eigenbasis of a Spectrally Regular Biquaternion</a>, for the root, the pair, the two normalisations and the branch</li>
+<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>, for the eigenvalues $Q_t\pm iB$ and the quadratic relation</li>
+<li><a href="the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector Part</a>, for the table of a vector in a frame, the $1+2$ split and the null cone</li>
+<li><a href="the-peirce-index-as-a-pair-of-weights.html">The Peirce Index as a Pair of Weights</a>, for the weight reading of the same basis</li>
+<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the decomposition at an arbitrary family</li>
+<li><a href="the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html">The Jordan Basis of a Spectrally Degenerate Biquaternion</a>, for what replaces the own pair on the null cone</li>
+<li><a href="the-polar-decomposition-of-an-n-degenerate-biquaternion.html">The Polar Decomposition of an $N$-Degenerate Biquaternion</a>, for the partial isometry of a singular element</li>
+<li><a href="the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Complete Polar Decomposition of an N-Regular Biquaternion</a>, for the four-factor word and the rotor factor</li>
+<li><a href="the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html">The Spin-One Anti-Hermitian Subspace and Spectral Regularity</a>, for the regularity of the carrier away from the origin</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

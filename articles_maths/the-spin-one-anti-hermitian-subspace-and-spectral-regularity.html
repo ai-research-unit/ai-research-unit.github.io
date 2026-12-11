@@ -114,6 +114,28 @@ $$</p>
 <p><em>Proof.</em> The theorem above with $\lambda=0$.</p>
 <p><strong>Corollary (the carrier avoids the degenerate cone).</strong> $\mathfrak{k}\cap\mathcal S=\{0\}$, and every nonzero element of the carrier is spectrally regular.</p>
 <p><strong>Remark (the degenerate elements of the whole algebra are not far away).</strong> The cone $\mathcal S$ is cut out by one complex equation and is large; the closure meets it on a line and the carrier only at the origin. The carrier is the part of the algebra on which the predicate is cheapest to decide, since the criterion is the vanishing of a positive definite form.</p>
+<h2 id="the-elements-own-axis">The Element's Own Axis</h2>
+<p><strong>The direction.</strong> Regularity buys a direction. For $\vec v\neq0$ put $\vec n=\vec v/\lvert\vec v\rvert$; then $\vec n^{2}=-e_t$, $\vec n$ is real and unitary, and the two eigenvalues are $\pm i\lvert\vec v\rvert$. The element carries its own axis, and no axis has to be declared to state the theorem above.</p>
+<p><strong>The own pair.</strong> The root of the eigenbasis is $\vec{Ζ}=-i\vec n$, so the pair of idempotents is the pair of the axis $-\vec n$,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm\vec{Ζ}\bigr)=\tfrac12\bigl(e_t\mp i\vec n\bigr),
+$$</p>
+<p>and the element is the difference of its own idempotents,</p>
+<p>$$
+\vec v=i\lvert\vec v\rvert\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr)
+=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-},\qquad \lambda_{\pm}=\pm i\lvert\vec v\rvert .
+$$</p>
+<p>The pair sits at $-\vec n$ and not at $+\vec n$ precisely so that $\lambda_{\pm}$ sit on $\tilde\Pi_{\mathrm{id},\pm}$ without exchange.</p>
+<p><strong>The polar word.</strong> $\vec v^{*}\vec v=\lvert\vec v\rvert^{2}e_t$, so $\vec v=\lvert\vec v\rvert\vec n$ is the polar decomposition, with the modulus a positive scalar and the unitary factor the pure element $\vec n$. Since $\vec n^{2}=-e_t$, that factor is the rotor of the half-turn about $\vec n$:</p>
+<p>$$
+\vec n=\exp\Bigl(\frac{\pi}{2}\vec n\Bigr).
+$$</p>
+<p>So the polar factor of an element of the carrier is a rotor, and the rotation is the half-turn about the element's own direction. This is the second sharp contrast with the spin-half carrier, whose element $\lambda\tilde\Pi_{\mathrm{id},+}$ is singular and whose polar factor is a partial isometry.</p>
+<p><strong>The declared axis, and why it is a different object.</strong> At a declared axis $\vec u_{\mathrm r}$ with $\vec v\times\vec u_{\mathrm r}\neq0$ the Peirce pair does not commute with the element,</p>
+<p>$$
+\bigl[\vec v,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr]=i\bigl(\vec v\times\vec u_{\mathrm r}\bigr)\neq0,
+$$</p>
+<p>so a Peirce basis at an arbitrary family is a basis of the algebra and not an eigenbasis of the element. The construction, the two Peirce decompositions and the worked examples are <a href="the-own-axis-of-an-element-of-the-vector-part.html">The Own Axis of an Element of the Vector Part</a>; the coordinates of a vector in a frame are <a href="the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector Part</a>.</p>
 <h2 id="the-two-degenerate-loci-are-disjoint">The Two Degenerate Loci Are Disjoint</h2>
 <p><strong>Theorem (spectral and norm degeneracy do not meet on the closure).</strong> On the closure,</p>
 <p>$$

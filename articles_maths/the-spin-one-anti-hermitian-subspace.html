@@ -77,7 +77,7 @@
 <p><strong>Where the label comes from.</strong> The label $1$ is the second summand of the Clebsch–Gordan series, $\mathbb{B}\cong V_1\oplus V_0$, and the summand is the image of the projector $P_1=\tfrac12(\mathrm{id}-\natural)$, built from the natural conjugation and from nothing else. The subspace below is that image, so the label is placed by the projector and not attached to the space afterwards; the three weights confirm it. Nothing here depends on an axis, and this is the difference between a summand and a factor.</p>
 <p><strong>The question in one line.</strong> Which real subspace of $\mathbb{B}$ of dimension $3$ is carried onto itself by every unitary element, and which space of dimension $4$ contains it.</p>
 <p><strong>The answer in one line.</strong> The vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$, and the anti-Hermitian space $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$.</p>
-<p>Nothing below is a statement of physics. The elements are written $X,Y$; the units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_k^{2}=-e_t$; $*$ is the Hermitian conjugation; $G=\mathrm{U}(2)$ is the group of unitary elements; and $\vec u_{\mathrm r}$ is a unit real axis, with $\vec u_2,\vec u_3$ an oriented orthonormal pair completing it.</p>
+<p>Nothing below is a statement of physics. The elements are written $X,Y$; the units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_k^{2}=-e_t$; $*$ is the Hermitian conjugation; $G=\mathrm{U}(2)$ is the group of unitary elements; and $\vec u_{\mathrm r}$ is a unit real axis, with $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented orthonormal pair completing it.</p>
 <h2 id="the-subspace">The Subspace</h2>
 <p><strong>Definition (the vector part).</strong> The carrier of this article is</p>
 <p>$$
@@ -141,19 +141,20 @@ $$</p>
 \bigl[\tfrac12\vec u_{\mathrm r},\vec v\bigr]=\vec u_{\mathrm r}\times\vec v .
 $$</p>
 <p>The operator is the cross product with the whole axis, and the factor one half in the generator is cancelled by the factor two in the commutator. This is the whole of the computation, and it holds at every axis.</p>
-<p><strong>The eigenvalues.</strong> The cross product with a unit vector annihilates the axis and turns the plane perpendicular to it by a quarter turn. With $\vec u_2,\vec u_3$ an oriented pair completing the axis, the three eigenvectors are</p>
+<p><strong>The eigenvalues.</strong> The cross product with a unit vector annihilates the axis and turns the plane perpendicular to it by a quarter turn. With $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented pair completing the axis, the three eigenvectors are</p>
 <p>$$
 \vec u_{\mathrm r}\ \text{with eigenvalue}\ 0,
 \qquad
-\vec u_2+i\vec u_3\ \text{with eigenvalue}\ -i,
+\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}\ \text{with eigenvalue}\ -i,
 \qquad
-\vec u_2-i\vec u_3\ \text{with eigenvalue}\ +i,
+\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\ \text{with eigenvalue}\ +i,
 $$</p>
-<p>so the spectrum is</p>
+<p><strong>Eigenvalues and weights.</strong> These are the eigenvalues of the anti-Hermitian $A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$. The corpus labels a carrier by its <strong>weights</strong>, the real numbers $\lambda$ with $\varrho(A)\xi=-i\lambda\xi$, so a weight is $i$ times an eigenvalue, and the weight set is</p>
 <p>$$
-\{+1,-1,0\},
+\{+1,-1,0\}.
 $$</p>
-<p>and the spin is the largest weight, $s=1$. The identity reads $2s+1=3=\dim_\mathbb{R}\mathfrak{k}$.</p>
+<p>Neither list is a misprint and the passage between them is a multiplication by $i$: the eigenvalues belong to the operator, the weights are the labels, and the half turn multiplies the weight $\lambda$ direction by $(-1)^{\lambda}$, which is $-1$ here and $-i$ on the plane. The per-unit table behind the two readings, and the reason one axis serves both carriers, is <a href="the-peirce-index-as-a-pair-of-weights.html">The Peirce Index as a Pair of Weights</a>.</p>
+<p>The spin is the largest weight, $s=1$, and the identity reads $2s+1=3=\dim_\mathbb{R}\mathfrak{k}$.</p>
 <p><strong>The symmetry of the spectrum.</strong> The operator is real, so its eigenvalues come in conjugate pairs or are real; here they are $0$ and the pair $\pm i$. The spectrum is symmetric about zero, and the weight $0$ occurs once.</p>
 <p><strong>The full turn.</strong> The cross product is a quarter turn of the perpendicular plane, and four quarter turns are a full turn, so the operator of a full turn is the identity:</p>
 <p>$$
@@ -205,7 +206,7 @@ $$</p>
 <td>a unit real axis, the axis of the rotation</td>
 </tr>
 <tr>
-<td>$\vec u_2,\vec u_3$</td>
+<td>$\vec u_{\mathrm r2},\vec u_{\mathrm r3}$</td>
 <td>an oriented orthonormal pair completing the axis</td>
 </tr>
 <tr>
