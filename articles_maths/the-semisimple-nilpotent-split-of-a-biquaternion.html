@@ -305,13 +305,13 @@ $$</p>
 \tilde U=e_t+\frac{\vec e_x+i\vec e_y}{2},\qquad
 \tilde U^{-1}=e_t-\frac{\vec e_x+i\vec e_y}{2}.
 $$</p>
-<p>In the standard frame $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec e_z)/2$, with generators $\vec\Pi_{\mathrm{nil},x}=(i\vec e_x-\vec e_y)/2$ and $\vec\Pi_{\mathrm{nil},y}=(i\vec e_x+\vec e_y)/2$, the element reads</p>
+<p>In the standard frame $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec e_z)/2$, with generators $\vec\Pi_{\mathrm{nil},+}=(i\vec e_x-\vec e_y)/2$ and $\vec\Pi_{\mathrm{nil},-}=(i\vec e_x+\vec e_y)/2$, the element reads</p>
 <p>$$
-\tilde Q=2(\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-})-2i\vec\Pi_{\mathrm{nil},x},
+\tilde Q=2(\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-})-2i\vec\Pi_{\mathrm{nil},+},
 $$</p>
 <p>so the semisimple part occupies the two diagonal corners and the nilpotent part the corner $+-$.</p>
 <h3 id="a-nilpotent-element">A Nilpotent Element</h3>
-<p>Take $\tilde Q=\vec e_x+i\vec e_y$. This is the nilpotent part of the preceding example. Then $B^2=0$, $Q_t=0$, $\tilde Q_s=0$ and $\vec\Pi_{\mathrm{nil}}=\tilde Q$. In the same frame $\tilde Q=-2i\vec\Pi_{\mathrm{nil},x}$, a single mixed corner, and $\tilde Q^2=0$. There is no product with a semisimple factor and a unipotent factor: the semisimple factor would have to be a scalar, and the scalar part of the product would be non-zero while $\tilde Q$ has none.</p>
+<p>Take $\tilde Q=\vec e_x+i\vec e_y$. This is the nilpotent part of the preceding example. Then $B^2=0$, $Q_t=0$, $\tilde Q_s=0$ and $\vec\Pi_{\mathrm{nil}}=\tilde Q$. In the same frame $\tilde Q=-2i\vec\Pi_{\mathrm{nil},+}$, a single mixed corner, and $\tilde Q^2=0$. There is no product with a semisimple factor and a unipotent factor: the semisimple factor would have to be a scalar, and the scalar part of the product would be non-zero while $\tilde Q$ has none.</p>
 <p><strong>Remark (the two coincidences).</strong> The characteristic polynomial is $(X-Q_t)^2$ both for a scalar element and for a Jordan element, and it is $X^2$ both for the nilpotent element and for the origin. In each pair the minimal polynomial separates the two, and the scalar part separates the Jordan element from the nilpotent one. The examples show that neither invariant alone classifies the element.</p>
 <h2 id="summary">Summary</h2>
 <p>Every biquaternion splits uniquely as $\tilde Q=\tilde Q_s+\vec\Pi_{\mathrm{nil}}$ with $\tilde Q_s$ semisimple, $\vec\Pi_{\mathrm{nil}}$ nilpotent and $\tilde Q_s\vec\Pi_{\mathrm{nil}}=\vec\Pi_{\mathrm{nil}}\tilde Q_s$. The proof separates on the discriminant of the characteristic polynomial $(X-Q_t)^2+B^2$: distinct roots give a semisimple element; a double root gives either the central case, already scalar, or the non-central case, a scalar part plus a non-zero square-zero vector. Uniqueness follows from the centraliser, which is $\mathbb{C}\times\mathbb{C}$ in the non-scalar semisimple case $B^2\neq0$, all of $\mathbb{B}$ at the scalar, the central half of the spectral-degenerate cone, and the dual numbers in the non-central half of the cone; in each, the only semisimple elements are the ones named by the theorem.</p>
@@ -368,7 +368,7 @@ $$</p>
 <td>a Peirce corner</td>
 </tr>
 <tr>
-<td>$\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}$</td>
+<td>$\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$</td>
 <td>the mixed generators of the standard frame</td>
 </tr>
 <tr>

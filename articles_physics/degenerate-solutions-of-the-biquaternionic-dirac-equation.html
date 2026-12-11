@@ -112,7 +112,7 @@ $$</p>
 <p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the equation above is an operator array and the mass is the off-diagonal entry that couples the two values. The two degenerate sectors are one corner and one nilpotent, read at the same axis.</p>
 <h3 id="the-peirce-basis">The Peirce Basis</h3>
 <p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
-<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
 <p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-preferred-spatial-direction.html">the Dirac field in a preferred spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
 <h2 id="three-things-called-l-and-r">Three Things Called L and R</h2>
 <h3 id="the-operator-label">The Operator Label</h3>
@@ -213,15 +213,15 @@ $$</p>
 <p>So a member is a scalar part together with a vector part whose Euclidean square is minus the square of the scalar part. The condition is one complex equation in the three complex coefficients of $\vec Z$, which cuts the six real parameters of $\vec Z$ to four and returns the sector's six real parameters once the scalar part is added back.</p>
 <p><strong>In the matrix model.</strong> Under the isomorphism $\mathbb{B}\cong\mathsf M_2(\mathbb{C})$ the norm is the determinant and $2Q_t$ is the trace. The sector is the set of matrices of rank one with non-zero trace: $\det=0$ is the cone, and rank one follows from $\det=0$ and $\tilde\Xi\neq0$. Cayley–Hamilton then reads $M^{2}=(\operatorname{tr}M)M$, which is the sector's identity with $\eta=\operatorname{tr}M=2Q_t$. A rank-one matrix with a non-zero trace is a projection up to scale: it selects a line, scales it by $\eta$, and kills a complementary line. The image of left multiplication by $M$ is the set of elements whose columns lie in the image of $M$, the kernel is the set whose columns lie in the kernel of $M$, and the two are complementary here, because $M^{2}=\eta M$ with $\eta\neq0$ leaves nothing in both.</p>
 <h3 id="the-split-of-a-degenerate-field-in-this-sector">The Split of a Degenerate Field in This Sector</h3>
-<p>Take the momentum of §<em>Massive Plane Waves</em> with $2\pi\nu_m=1$ and $2\pi\vec\nu_\Phi=\sqrt3\,\vec e_z$, so that $2\pi\nu'_t=2$, $\gamma=2$ and $N(A)=-2$. The inverse factor is</p>
+<p>Take the momentum of §<em>Massive Plane Waves</em> with $2\pi\nu_m=1$ and $2\pi\vec\nu_\Phi=\sqrt3\,\vec u_{\mathrm r}$, where the axis is the preferred spatial direction and here the plane wave's own — the propagation direction is the physical datum and the algebra selects none, so it is declared, with the worked example $\vec u_{\mathrm r}=\vec e_z$ — so that $2\pi\nu'_t=2$, $\gamma=2$ and $N(A)=-2$. The inverse factor is</p>
 <p>$$
-A^{-1}=\tfrac12\bigl(e_t+i\sqrt3\,\vec e_z\bigr),
+A^{-1}=\tfrac12\bigl(e_t+i\sqrt3\,\vec u_{\mathrm r}\bigr),
 $$</p>
-<p>and the polarization $\tilde\Xi_{0}=\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec e_z)$ gives</p>
+<p>and the polarization $\tilde\Xi_{0}=\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u_{\mathrm r})$ gives</p>
 <p>$$
-\tilde\Xi_{0,R}=\frac{1+\sqrt3}{4}\bigl(e_t+i\vec e_z\bigr),
+\tilde\Xi_{0,R}=\frac{1+\sqrt3}{4}\bigl(e_t+i\vec u_{\mathrm r}\bigr),
 \qquad
-\tilde\Xi_{0,L}=\frac{1-\sqrt3}{4}\bigl(e_t+i\vec e_z\bigr).
+\tilde\Xi_{0,L}=\frac{1-\sqrt3}{4}\bigl(e_t+i\vec u_{\mathrm r}\bigr).
 $$</p>
 <p>Both components are real multiples of the same idempotent, both have vanishing norm, and both are in $\Sigma_{01}$ with the weights $\eta_R=(1+\sqrt3)/2$ and $\eta_L=(1-\sqrt3)/2$. The two lines of the pair hold: the first gives $2\pi i\tilde\Upsilon_{\Phi}\tilde\Xi_{0,R}-2\pi\nu_m\tilde\Xi_{0,L}=0$ and the second gives $2\pi i\tilde\Upsilon_{\Phi}^{\natural}\tilde\Xi_{0,L}-2\pi\nu_m\tilde\Xi_{0,R}=0$, both to machine precision. The field has $N=0$, $\tilde\Xi^{2}=\tilde\Xi$ and $Q_t=\tfrac12$, so it is in $\Sigma_{01}$ with $\eta=1=2Q_t$.</p>
 <p><strong>The parts do not leave the ideal.</strong> The factor $A^{-1}$ multiplies on the left, so both components lie in the left ideal $\mathbb{B}\tilde\Xi_{0}$ generated by the field, which for a $\Sigma_{01}$ element is a minimal left ideal of complex dimension two. The split of a degenerate field mixes no directions that the field did not already carry.</p>
@@ -242,8 +242,8 @@ i\kappa\,e_t+\kappa\,\vec n=2i\kappa\,\tilde\Pi_{\mathrm{id}}(-\vec n),
 $$</p>
 <p>so the massless momentum itself sits in this sector, with $\kappa$ its wave number.</p>
 <p>The sector keeps a direction and a weight and has no frame. That is what makes it the sector of a ray and not of a transformation: the idempotent says which plane survives and the weight says how much and with what phase, and neither says how the field is moving. A moving field of this sector has its frame in the momentum, and the momentum's frame is the factor $A$ that the proposition of §<em>The Norm of the Factor</em> shows to be blind to degeneracy.</p>
-<h2 id="the-sector-math221-a-nilpotent">The Sector $\Sigma_{00}$: a Nilpotent</h2>
-<h3 id="the-condition-and-its-form-for-math222">The Condition and Its Form for $\Sigma_{00}$</h3>
+<h2 id="the-sector-math222-a-nilpotent">The Sector $\Sigma_{00}$: a Nilpotent</h2>
+<h3 id="the-condition-and-its-form-for-math223">The Condition and Its Form for $\Sigma_{00}$</h3>
 <p>The second sector is $\Sigma_{00}=\{\tilde\Xi^{2}=0,\ \tilde\Xi\neq0\}$. Its only eigenvalue is $0$, its minimal polynomial is $X^{2}$ off the apex, and it has no spectral decomposition at all: no non-trivial idempotent commutes with a non-zero nilpotent.</p>
 <p><strong>In components.</strong> The scalar part vanishes, so the condition falls on the vector part alone:</p>
 <p>$$
@@ -257,7 +257,7 @@ Q_x^{2}+Q_y^{2}+Q_z^{2}=0 .
 $$</p>
 <p>Written in real coordinates $\vec Q=\vec\rho+i\vec\rho'$ the two equations are $\lvert\vec\rho\rvert=\lvert\vec\rho'\rvert$ and $\vec\rho\cdot\vec\rho'=0$: two real three-vectors of equal length at right angles, which in the electromagnetic reading are the electric and magnetic parts of a null bivector. The sector has four real parameters, one common length, one direction for the first vector and one angle for the second, and the apex is its only point that is not a nilpotent.</p>
 <p><strong>In the matrix model.</strong> The sector is the set of rank-one matrices with zero trace, and Cayley–Hamilton reads $M^{2}=0$ directly.</p>
-<h3 id="the-split-of-a-degenerate-field-in-math231">The Split of a Degenerate Field in $\Sigma_{00}$</h3>
+<h3 id="the-split-of-a-degenerate-field-in-math232">The Split of a Degenerate Field in $\Sigma_{00}$</h3>
 <p>With the same momentum, the polarization $\tilde\Xi_{0}=\vec e_x+i\vec e_y$ gives</p>
 <p>$$
 \tilde\Xi_{0,R}=\frac{1+\sqrt3}{2}\bigl(\vec e_x+i\vec e_y\bigr),
@@ -271,7 +271,7 @@ $$</p>
 $$</p>
 <p>the cross terms cancelling because the quaternion units anticommute.</p>
 <p><strong>The image is the kernel.</strong> In the matrix model the image of left multiplication is the set of elements whose columns lie in the image of $\tilde\Xi$, and the kernel is the set whose columns lie in the kernel of $\tilde\Xi$. Both are of complex dimension two, and the image lies inside the kernel because $\tilde\Xi^{2}=0$. The element sends the algebra onto the plane it kills, and a nilpotent of index two is a shift.</p>
-<h3 id="the-physical-interpretation-of-math242">The Physical Interpretation of $\Sigma_{00}$</h3>
+<h3 id="the-physical-interpretation-of-math243">The Physical Interpretation of $\Sigma_{00}$</h3>
 <p>The element is pure, and a nilpotent is neither Hermitian nor anti-Hermitian, so it lies in neither $\mathbb{B}_\Phi$ nor $\mathbb{B}_\Psi$. A physical four-momentum has a non-zero scalar part, so no momentum is a nilpotent and this sector carries no momentum of its own.</p>
 <p>Two physical objects sit here. The first is the null field strength. Write $\tilde F=i\vec V-\vec W$ with $\vec V$ and $\vec W$ the rescaled electric and magnetic vectors, both real and both pure. Then</p>
 <p>$$
@@ -298,7 +298,7 @@ $$</p>
 \qquad
 \vec e_x+i\vec e_y\in\Sigma_{00},
 $$</p>
-<p>which is one ray of each sector. A general element of the kernel is a combination $a(\vec e_t+i\vec e_z)+b(\vec e_x+i\vec e_y)$, and $Q_t=a$, so the sector is decided by the coefficient of the first line: the kernel is $\Sigma_{01}$ off one complex line and $\Sigma_{00}$ on it. The whole kernel lies on the cone, and the cone's two sectors meet inside it as two of its lines.</p>
+<p>which is one ray of each sector. A general element of the kernel is a combination $a(e_t+i\vec u_{\mathrm r})+b(\vec e_x+i\vec e_y)$, and $Q_t=a$, so the sector is decided by the coefficient of the first line: the kernel is $\Sigma_{01}$ off one complex line and $\Sigma_{00}$ on it. The whole kernel lies on the cone, and the cone's two sectors meet inside it as two of its lines.</p>
 <p>The kernel is a right ideal of complex dimension two, since $\tilde\Upsilon_{\Phi}(\tilde X\tilde A)=(\tilde\Upsilon_{\Phi}\tilde X)\tilde A$ for every $\tilde A$, and in the matrix model it is a column. A one-sided massless field is therefore a point of a fixed column, and its polarization is a spinor direction and a scale.</p>
 <h3 id="the-two-sided-massless-field">The Two-Sided Massless Field</h3>
 <p>A massless field of the corpus's pair carries both components, one from each kernel, and the sum is generically an invertible element. Take the component $\vec e_y-i\vec e_x$ from the kernel of $\tilde\Upsilon_{\Phi}$ and the component $\vec e_y+i\vec e_x$ from the kernel of $\tilde\Upsilon_{\Phi}^{\natural}$. Both have vanishing norm, and their sum is $2\vec e_y$, of norm $4$. Written as a sum of cross terms, $\tilde X_L\tilde X_R^{\natural}=2(e_t+i\vec e_z)$ and $\tilde X_R\tilde X_L^{\natural}=2(e_t-i\vec e_z)$, and the two add to $4e_t$: with both parts on the cone, the whole norm of the sum is the interference of the two parts.</p>

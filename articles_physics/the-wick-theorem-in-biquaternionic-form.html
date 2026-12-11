@@ -78,14 +78,14 @@
 <p>The <strong>Wick theorem</strong> is the identity that reduces the vacuum expectation value of a time-ordered product of fields to a sum over products of two-point functions. It is the reason Feynman diagrams exist: the Dyson series of the S-matrix can be contracted term by term into propagators joined at vertices, and the perturbation series of a field theory becomes a sum over graphs. The theorem is standard, and this article does not re-derive it for fields. It asks instead what the biquaternion algebra $\mathbb{B}$ contributes to it.</p>
 <p>The contributions are three, and they are of different kinds.</p>
 <ul>
-<li><strong>Established, and recomputed below.</strong> For a <strong>single fermionic mode</strong> the Wick theorem is not an approximation or a statement about vacuum expectation values in a large space; it is an <strong>exact operator identity</strong> in a four-real-dimensional subalgebra of $\mathbb{B}$, and it can be proved by exhibiting both sides. Since the mode operators satisfy $\vec\Pi_{\mathrm{nil},x}^2 = 0$ and $(\vec\Pi_{\mathrm{nil},y})^2 = 0$, every product of more than two mode operators reduces to a word of at most two, and the four-point and six-point contractions reduce to products of the two-point contraction $\langle\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_t = 1$ with the fermionic signs. The identity
+<li><strong>Established, and recomputed below.</strong> For a <strong>single fermionic mode</strong> the Wick theorem is not an approximation or a statement about vacuum expectation values in a large space; it is an <strong>exact operator identity</strong> in a four-real-dimensional subalgebra of $\mathbb{B}$, and it can be proved by exhibiting both sides. Since the mode operators satisfy $\vec\Pi_{\mathrm{nil},+}^2 = 0$ and $(\vec\Pi_{\mathrm{nil},-})^2 = 0$, every product of more than two mode operators reduces to a word of at most two, and the four-point and six-point contractions reduce to products of the two-point contraction $\langle\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_t = 1$ with the fermionic signs. The identity
 $$
-\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y} = \,:\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}: \,+\, \langle \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_t\,e_t,
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-} = \,:\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}: \,+\, \langle \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_t\,e_t,
 \qquad
-:\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}: \,=\, -\tfrac12\bigl(e_t-i\vec e_z\bigr),
+:\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}: \,=\, -\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr),
 $$
 holds as an identity in $\mathbb{B}$, not merely in expectation.</li>
-<li><strong>Established (algebra).</strong> The operators $\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}$ generate a <strong>real form</strong> of $\mathbb{B}$: a four-real-dimensional subalgebra isomorphic to $\mathrm{Cl}_{1,1}\cong M_2(\mathbb{R})$, with basis $\{e_t, i\vec e_x, \vec e_y, i\vec e_z\}$, whose complexification is all of $\mathbb{B}$. The fermionic contraction is thus a statement inside a genuine subalgebra, and the fermionic sign is the algebra's own. The fermion-parity operator $(-1)^F = i\vec e_z$ is an element of it, and it is what implements the sign on exchanging two mode operators.</li>
+<li><strong>Established (algebra).</strong> The operators $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ generate a <strong>real form</strong> of $\mathbb{B}$: a four-real-dimensional subalgebra isomorphic to $\mathrm{Cl}_{1,1}\cong M_2(\mathbb{R})$, with basis $\{e_t, i\vec u_{\mathrm r1}, \vec u_{\mathrm r2}, i\vec u_{\mathrm r}\}$, whose complexification is all of $\mathbb{B}$. The fermionic contraction is thus a statement inside a genuine subalgebra, and the fermionic sign is the algebra's own. The fermion-parity operator $(-1)^F = i\vec u_{\mathrm r}$ is an element of it, and it is what implements the sign on exchanging two mode operators.</li>
 <li><strong>Standard, and transcribed.</strong> For a field the theorem is the standard one: the time-ordered product of fields equals the normal-ordered product plus all contractions, with a minus sign for every exchange of two fermionic operators, and the contractions are the Feynman propagators of <em>The Feynman Propagator in Biquaternionic Form</em>. The algebra does not supply that theorem; it supplies the notation, the sign, and the one-mode truncation. The <strong>gap</strong>, inherited from the Fock article, is that the field's Fock space is a module over $\mathbb{B}$ and the fermion-parity operator is not an element of $\mathbb{B}$ for more than one mode.</li>
 </ul>
 <p><strong>The theorem is general; the contraction is the rung's two-point function.</strong> The identity holds for any field, and what the rung supplies is what the contraction <em>is</em>: a number in the scalar column, a matrix of propagators in the internal space at the Dirac, Proca and matrix rungs. <strong>The exact one-mode identity below is the algebra's own and is written for the scalar and single-fermion-mode columns</strong>; a reader who carries it to a rung with an index should read every contraction as that rung's two-point function and keep the index, and the fermionic sign as the grading's and not the mode's.</p>
@@ -137,29 +137,29 @@ $$
 for $n=2$, together with linearity. The second equation is the theorem at $n=2$, and it shows that the two definitions of normal ordering differ by the contraction.</p>
 <p>For an operator algebra generated by modes, normal ordering is an operation on the algebra, and this is where the biquaternion framework can say something exact rather than transcribed. In the one-mode truncation the operation is realized by an element of $\mathbb{B}$: the normal-ordered product is obtained by <strong>anticommuting past</strong> $\tilde\Pi_{\mathrm{id},-}$, whose idempotent nature makes the result a finite polynomial.</p>
 <h2 id="the-one-mode-subalgebra">The One-Mode Subalgebra</h2>
-<p>The mode operators $\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}$ generate a subalgebra of $\mathbb{B}$, and it is useful to exhibit it.</p>
+<p>The mode operators $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ generate a subalgebra of $\mathbb{B}$, and it is useful to exhibit it. The mode is prepared on the preferred spatial direction $\vec u_{\mathrm r}$ — the state's own axis, supplied by the apparatus and not by the algebra, which singles out no direction since a rotation of $\vec u_{\mathrm r}$ is an automorphism — with the ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Every structural statement below is made at that axis; the coordinate computation that follows each one is the worked example $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$, $\vec u_{\mathrm r}=\vec e_z$, and it is labelled where it occurs.</p>
 <p><strong>Generators.</strong> Writing out the real and imaginary parts,
 $$
-\vec\Pi_{\mathrm{nil},x} + \vec\Pi_{\mathrm{nil},y} = i\vec e_x,
+\vec\Pi_{\mathrm{nil},+} + \vec\Pi_{\mathrm{nil},-} = i\vec u_{\mathrm r1},
 \qquad
-\vec\Pi_{\mathrm{nil},x} - \vec\Pi_{\mathrm{nil},y} = -\vec e_y,
+\vec\Pi_{\mathrm{nil},+} - \vec\Pi_{\mathrm{nil},-} = -\vec u_{\mathrm r2},
 $$
-so the real-linear span of the generators and the identity contains $i\vec e_x$ and $\vec e_y$; and the number operator supplies
+so the real-linear span of the generators and the identity contains $i\vec u_{\mathrm r1}$ and $\vec u_{\mathrm r2}$; and the number operator supplies
 $$
-2\tilde\Pi_{\mathrm{id},-} - e_t = -i\vec e_z \quad\Longrightarrow\quad i\vec e_z = e_t-2\tilde\Pi_{\mathrm{id},-} = (-1)^F .
+2\tilde\Pi_{\mathrm{id},-} - e_t = -i\vec u_{\mathrm r} \quad\Longrightarrow\quad i\vec u_{\mathrm r} = e_t-2\tilde\Pi_{\mathrm{id},-} = (-1)^F .
 $$
 Hence
 $$
-\mathcal{A}_{\mathrm{tr}} \;=\; \mathrm{span}_{\mathbb{R}}\big\{e_t,\; i\vec e_x,\; \vec e_y,\; i\vec e_z\big\}
+\mathcal{A}_{\mathrm{tr}} \;=\; \mathrm{span}_{\mathbb{R}}\big\{e_t,\; i\vec u_{\mathrm r1},\; \vec u_{\mathrm r2},\; i\vec u_{\mathrm r}\big\}
 $$
-is contained in the algebra generated by $\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}$; the reverse inclusion is the observation that
+is contained in the algebra generated by $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$; the reverse inclusion is the observation that
 $$
-\vec\Pi_{\mathrm{nil},x} = \tfrac12\big(i\vec e_x-\vec e_y\big),
+\vec\Pi_{\mathrm{nil},+} = \tfrac12\big(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\big),
 \qquad
-\vec\Pi_{\mathrm{nil},y} = \tfrac12\big(i\vec e_x+\vec e_y\big)
+\vec\Pi_{\mathrm{nil},-} = \tfrac12\big(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}\big)
 $$
-are themselves real combinations of $i\vec e_x$ and $\vec e_y$. So the generated algebra is exactly $\mathcal{A}_{\mathrm{tr}}$.</p>
-<p><strong>It is closed.</strong> Check the products of the three non-identity basis elements $\vec q_x = i\vec e_x$, $\vec q_y = \vec e_y$, $\vec q_z = i\vec e_z$:
+are themselves real combinations of $i\vec u_{\mathrm r1}$ and $\vec u_{\mathrm r2}$. So the generated algebra is exactly $\mathcal{A}_{\mathrm{tr}}$, and its definition moves with the axis: rotate $\vec u_{\mathrm r}$ and the same four-dimensional real form is relabelled, not changed.</p>
+<p><strong>It is closed.</strong> At the worked example $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$, $\vec u_{\mathrm r}=\vec e_z$ — the frame in which the corpus prints the table, and one point of the sphere of admissible ones — check the products of the three non-identity basis elements $\vec q_x = i\vec e_x$, $\vec q_y = \vec e_y$, $\vec q_z = i\vec e_z$:
 $$
 \vec q_x^2 = e_t,
 \qquad
@@ -179,9 +179,9 @@ $$
 \qquad
 \mathcal{A}_{\mathrm{tr}}\otimes_\mathbb{R}\mathbb{C} = \mathbb{B}\;}.
 $$
-The one-mode truncation is therefore a <strong>real form</strong> of the biquaternion algebra, the one fixed by a Majorana-like reality condition on the module rather than by retaining the complex ladder: its generators are the two anticommuting real combinations of the ladder $\vec q_x=\vec\Pi_{\mathrm{nil},x+}\vec\Pi_{\mathrm{nil},y}=i\vec e_x$ and $\vec q_y=\vec\Pi_{\mathrm{nil},y-}\vec\Pi_{\mathrm{nil},x}=\vec e_y$, with $\vec q_x^2=+e_t$ and $\vec q_y^2=-e_t$. This matches the general statement that $\mathbb{B}\cong M_2(\mathbb{C})$ has real forms determined by the reality condition imposed on the module.</p>
+The one-mode truncation is therefore a <strong>real form</strong> of the biquaternion algebra, the one fixed by a Majorana-like reality condition on the module rather than by retaining the complex ladder: its generators are the two anticommuting real combinations of the ladder $\vec q_x=\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}=i\vec e_x$ and $\vec q_y=\vec\Pi_{\mathrm{nil},y-}\vec\Pi_{\mathrm{nil},+}=\vec e_y$, with $\vec q_x^2=+e_t$ and $\vec q_y^2=-e_t$. This matches the general statement that $\mathbb{B}\cong M_2(\mathbb{C})$ has real forms determined by the reality condition imposed on the module.</p>
 <p>A numerical check over the products confirms closure: every product of the basis elements $\vec q_x,\vec q_y,\vec q_z$ lies in the real span of $\{e_t,\vec q_x,\vec q_y,\vec q_z\}$ with a residual below $10^{-16}$, and the coefficient vectors are exactly those of the table above — in particular $\vec q_x \vec q_y = \vec q_z$ with coordinates $(0,0,0,1)$ and $\vec q_y^2 = -e_t$ with coordinates $(-1,0,0,0)$ in the basis $(e_t,\vec q_x,\vec q_y,\vec q_z)$. The dimension count is $4$ over $\mathbb{R}$, as $\mathrm{Cl}_{1,1}$ requires.</p>
-<p><strong>The vacuum in the subalgebra.</strong> The vacuum idempotent is $\tilde\Pi_{\mathrm{id},+}=e_t-\tilde\Pi_{\mathrm{id},-}$, which lies in $\mathcal{A}_{\mathrm{tr}}$ because $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$. So the one-mode GNS vacuum of the previous articles is an element of the same four-dimensional real algebra, and the vacuum expectation value is an $\mathbb{R}$-linear functional on it:
+<p><strong>The vacuum in the subalgebra.</strong> The vacuum idempotent is $\tilde\Pi_{\mathrm{id},+}=e_t-\tilde\Pi_{\mathrm{id},-}$, which lies in $\mathcal{A}_{\mathrm{tr}}$ because $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$, the state's own axis and its Bloch vector. So the one-mode GNS vacuum of the previous articles is an element of the same four-dimensional real algebra, and the vacuum expectation value is an $\mathbb{R}$-linear functional on it:
 $$
 \langle \tilde{Q}\rangle_t = 2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}\tilde{Q}\big) = 2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}\tilde{Q}\big),
 \qquad \tilde{Q}\in\mathcal{A}_{\mathrm{tr}} .
@@ -191,11 +191,11 @@ $$</p>
 <blockquote>
 <p><strong>Theorem (one-mode Wick).</strong> In $\mathcal{A}_{\mathrm{tr}}$,
 $$
-&gt; \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y} = \,:\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}: \,+\, \langle \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_t\,e_t,
+&gt; \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-} = \,:\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}: \,+\, \langle \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_t\,e_t,
 &gt; \qquad
-&gt; :\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}: \,=\, -\tilde\Pi_{\mathrm{id},-},
+&gt; :\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}: \,=\, -\tilde\Pi_{\mathrm{id},-},
 &gt; \qquad
-&gt; \langle \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_t = 1 ,
+&gt; \langle \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_t = 1 ,
 &gt;$$
 and for every product $\tilde{Q}_1\cdots\tilde{Q}_{2m}$ of mode operators,
 $$
@@ -205,23 +205,23 @@ $$
 </blockquote>
 <p><strong>Proof of the two-point identity.</strong> The contraction is, by the anticommutator,
 $$
-\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y} = e_t - \vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x} = e_t - \tilde\Pi_{\mathrm{id},-} = \tilde\Pi_{\mathrm{id},+},
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-} = e_t - \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+} = e_t - \tilde\Pi_{\mathrm{id},-} = \tilde\Pi_{\mathrm{id},+},
 $$
-whose vacuum expectation is $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}^2)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+})=1$. Normal ordering moves the creation operator to the left and produces $:\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}:\,=-\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=-\tilde\Pi_{\mathrm{id},-}$. Adding back the contraction gives $-\tilde\Pi_{\mathrm{id},-+e}{}_t=e_t-\tilde\Pi_{\mathrm{id},-}$, which is the left-hand side.</p>
-<p><strong>Why the higher identities are exact.</strong> No induction is needed. The identities $\vec\Pi_{\mathrm{nil},x}^2=0$ and $(\vec\Pi_{\mathrm{nil},y})^2=0$ say that any word in the mode operators that contains two adjacent equal letters vanishes; and any word in which the letters alternate can be reduced by the anticommutator to a word with a repeated adjacent pair plus a contraction times a shorter word:
+whose vacuum expectation is $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}^2)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+})=1$. Normal ordering moves the creation operator to the left and produces $:\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}:\,=-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=-\tilde\Pi_{\mathrm{id},-}$. Adding back the contraction gives $-\tilde\Pi_{\mathrm{id},-+e}{}_t=e_t-\tilde\Pi_{\mathrm{id},-}$, which is the left-hand side.</p>
+<p><strong>Why the higher identities are exact.</strong> No induction is needed. The identities $\vec\Pi_{\mathrm{nil},+}^2=0$ and $(\vec\Pi_{\mathrm{nil},-})^2=0$ say that any word in the mode operators that contains two adjacent equal letters vanishes; and any word in which the letters alternate can be reduced by the anticommutator to a word with a repeated adjacent pair plus a contraction times a shorter word:
 $$
-\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y} = e_t - \vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x},
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-} = e_t - \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+},
 \qquad
-\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x} = e_t - \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y} .
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+} = e_t - \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-} .
 $$
 Iterating this reduction produces exactly the sum over complete pairings with the fermionic signs, and the vacuum expectation kills the normally ordered remainder. The one-mode theorem is thus the algebraic skeleton of the field theorem, with the reduction by anticommutation playing the role of the induction.</p>
 <p><strong>The contractions explicitly.</strong> The two nonvanishing elementary contractions are
 $$
-\boxed{\;\langle \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_t = 1,
+\boxed{\;\langle \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_t = 1,
 \qquad
-\langle \vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\rangle_t = 0,
+\langle \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\rangle_t = 0,
 \qquad
-\langle \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},x}\rangle_t = \langle \vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},y}\rangle_t = 0\;}.
+\langle \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}\rangle_t = \langle \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}\rangle_t = 0\;}.
 $$
 The complete table of the four-point function is the following, in which each entry was computed twice: directly as $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\tilde{Q}_1\tilde{Q}_2\tilde{Q}_3\tilde{Q}_4)$ using explicit $2\times2$ complex matrices, and by the pairing sum. All entries agree to machine precision.</p>
 <div class="table-scroll"><table>
@@ -234,56 +234,56 @@ The complete table of the four-point function is the following, in which each en
 </thead>
 <tbody>
 <tr>
-<td>$\langle \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_{*}$</td>
+<td>$\langle \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_{*}$</td>
 <td>$1$</td>
 <td>$1\cdot 1 = 1$</td>
 </tr>
 <tr>
-<td>$\langle \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\rangle$</td>
+<td>$\langle \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\rangle$</td>
 <td>$0$</td>
 <td>$1\cdot 0 = 0$</td>
 </tr>
 <tr>
-<td>$\langle \vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\rangle$</td>
+<td>$\langle \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\rangle$</td>
 <td>$0$</td>
 <td>$0\cdot 0 = 0$</td>
 </tr>
 <tr>
-<td>$\langle \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},y}\rangle$</td>
+<td>$\langle \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}\rangle$</td>
 <td>$0$</td>
 <td>$1\cdot 1 - 1\cdot 1 = 0$</td>
 </tr>
 <tr>
-<td>$\langle \vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},x}\rangle$</td>
+<td>$\langle \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}\rangle$</td>
 <td>$0$</td>
 <td>$0$</td>
 </tr>
 <tr>
-<td>$\langle \vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle$</td>
+<td>$\langle \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle$</td>
 <td>$0$</td>
 <td>$0$</td>
 </tr>
 </tbody>
 </table></div>
-<p>Two entries carry the sign. For $\langle\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},y}\rangle$ the two complete pairings are $(1,3)(2,4)$ and $(1,4)(2,3)$, with relative sign $-1$: in the expansion of the theorem the contraction $\langle \tilde{Q}_1\tilde{Q}_3\rangle\langle \tilde{Q}_2\tilde{Q}_4\rangle$ carries the minus and $\langle \tilde{Q}_1\tilde{Q}_4\rangle\langle \tilde{Q}_2\tilde{Q}_3\rangle$ the plus, since the pairing $(1,3)(2,4)$ requires a single transposition of the four fermionic factors while $(1,4)(2,3)$ is even. Their values are $1\cdot1$ and $1\cdot1$, so the sum is $-1+1=0$, in agreement with the direct value $\vec\Pi_{\mathrm{nil},x}^2=0$. For $\langle\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle$ the only surviving pairing is $(1,2)(3,4)$, of value $1$, and the direct value is $\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+}$ with vacuum expectation $1$.</p>
-<p><strong>The six-point function.</strong> The six-point contraction $\langle(\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y})^3\rangle_t$ is $1$: $(\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y})^3 = \tilde\Pi_{\mathrm{id},+}^3=\tilde\Pi_{\mathrm{id},+}$, and the pairing sum has the single nonvanishing complete pairing $(1,2)(3,4)(5,6)$ with sign $+1$ and value $1$. The six-point contractions with any pair in the reversed order vanish, as the direct computation confirms. The pattern is the general one: in the one-mode algebra the only nonvanishing contractible word is the alternating one beginning with $\vec\Pi_{\mathrm{nil},x}$, and its value is the product of contractions.</p>
+<p>Two entries carry the sign. For $\langle\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}\rangle$ the two complete pairings are $(1,3)(2,4)$ and $(1,4)(2,3)$, with relative sign $-1$: in the expansion of the theorem the contraction $\langle \tilde{Q}_1\tilde{Q}_3\rangle\langle \tilde{Q}_2\tilde{Q}_4\rangle$ carries the minus and $\langle \tilde{Q}_1\tilde{Q}_4\rangle\langle \tilde{Q}_2\tilde{Q}_3\rangle$ the plus, since the pairing $(1,3)(2,4)$ requires a single transposition of the four fermionic factors while $(1,4)(2,3)$ is even. Their values are $1\cdot1$ and $1\cdot1$, so the sum is $-1+1=0$, in agreement with the direct value $\vec\Pi_{\mathrm{nil},+}^2=0$. For $\langle\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle$ the only surviving pairing is $(1,2)(3,4)$, of value $1$, and the direct value is $\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+}$ with vacuum expectation $1$.</p>
+<p><strong>The six-point function.</strong> The six-point contraction $\langle(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-})^3\rangle_t$ is $1$: $(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-})^3 = \tilde\Pi_{\mathrm{id},+}^3=\tilde\Pi_{\mathrm{id},+}$, and the pairing sum has the single nonvanishing complete pairing $(1,2)(3,4)(5,6)$ with sign $+1$ and value $1$. The six-point contractions with any pair in the reversed order vanish, as the direct computation confirms. The pattern is the general one: in the one-mode algebra the only nonvanishing contractible word is the alternating one beginning with $\vec\Pi_{\mathrm{nil},+}$, and its value is the product of contractions.</p>
 <h2 id="the-contraction-is-the-propagator">The Contraction Is the Propagator</h2>
 <p>For the field the contraction is the <strong>Feynman propagator</strong>, and this is the point at which the one-mode result connects to the field theory. On the spinor module, the representative of the chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$, the propagator of the biquaternion Dirac field satisfies
 $$
 \big(\mathcal{D} - m\big) S_F(x-y) = \delta^{(4)}(x-y),
 $$
 and the biquaternion content of $S_F$ is the same as that of the scalar $D_F$: its four-momentum-space form is a function of the wave biquaternion $\tilde P_{\Phi} = i(E)e_t+\vec p_\Phi$, and its pole sits on the mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}$, in the $i r'_t$ coordinate. The propagator article's finding carries over verbatim: the algebra names the wave biquaternion and the axis of the $i\epsilon$ deformation — the $i r'_t$ direction of $\mathbb{B}_{\Phi}$ — but it does not choose the orientation of the deformation, which is the choice of Feynman contour. The Wick theorem uses the propagator; it does not produce it. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.</p>
-<p>Within the one-mode truncation, the contraction is a <strong>central scalar</strong> times $e_t$: $\langle\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_t = 1$ is an element of $\mathbb{B}_{C}$. This is the algebraic shadow of the field statement that a contraction is a $c$-number, and it is why the contracted products in the table are scalars. The mode algebra's contractions are the entries of a positive semidefinite matrix — the covariance of the state — and the alternating structure of the one-mode contractions is the $\mathbb{Z}_2$-graded version of the bosonic Gaussian form.</p>
+<p>Within the one-mode truncation, the contraction is a <strong>central scalar</strong> times $e_t$: $\langle\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_t = 1$ is an element of $\mathbb{B}_{C}$. This is the algebraic shadow of the field statement that a contraction is a $c$-number, and it is why the contracted products in the table are scalars. The mode algebra's contractions are the entries of a positive semidefinite matrix — the covariance of the state — and the alternating structure of the one-mode contractions is the $\mathbb{Z}_2$-graded version of the bosonic Gaussian form.</p>
 <h2 id="the-fermionic-sign-and-the-grading">The Fermionic Sign and the Grading</h2>
 <p>The relative sign in the fermionic Wick theorem is implemented by the <strong>fermion-parity grading</strong>
 $$
-(-1)^F = i\vec e_z = \tilde\Pi_{\mathrm{id},+} - \tilde\Pi_{\mathrm{id},-} = e_t - 2\tilde\Pi_{\mathrm{id},-} .
+(-1)^F = i\vec u_{\mathrm r} = \tilde\Pi_{\mathrm{id},+} - \tilde\Pi_{\mathrm{id},-} = e_t - 2\tilde\Pi_{\mathrm{id},-} ,
 $$
 The operator $(-1)^F$ is Hermitian, squares to $e_t$, and satisfies
 $$
-(-1)^F\,\vec\Pi_{\mathrm{nil},x}\,(-1)^F = -\vec\Pi_{\mathrm{nil},x},
+(-1)^F\,\vec\Pi_{\mathrm{nil},+}\,(-1)^F = -\vec\Pi_{\mathrm{nil},+},
 \qquad
-(-1)^F\,\vec\Pi_{\mathrm{nil},y}\,(-1)^F = -\vec\Pi_{\mathrm{nil},y} .
+(-1)^F\,\vec\Pi_{\mathrm{nil},-}\,(-1)^F = -\vec\Pi_{\mathrm{nil},-} .
 $$
 The sign in the Wick theorem is the statement that exchanging two odd operators produces a minus sign, which is the eigenvalue of $(-1)^F$ on the odd sector: the anticommutator of two odd elements is even, and the transposition sign is the image of that parity. In the one-mode algebra this is exact and can be written as an element; the contraction table above is its consequence.</p>
 <p><strong>The field case.</strong> For a field the fermion-parity operator is the infinite tensor product of one-mode parities (up to a regularization), and it is <strong>not</strong> an element of $\mathbb{B}$: it acts on the Fock space, which is a module over $\mathbb{B}$ rather than a subalgebra of it. This is the same gap that the Fock and S-matrix articles record. What survives is the algebraic content of the sign — the $\mathbb{Z}_2$ grading of the operator algebra into even and odd parts — and the one-mode realization above, which exhibits the grading concretely for the only mode the algebra contains.</p>
@@ -294,9 +294,9 @@ $$
 and its expansion is contracted by precisely the theorem above: each term of the Dyson series is a time-ordered product of interaction Hamiltonians, each built from fields, and the vacuum expectation of each term is a sum over pairings. The $\mathbb{Z}_2$ grading supplies the fermionic signs of the contractions between different field operators, and the one-mode table above is the smallest nontrivial case of that contraction. Nothing in the Dyson series requires a biquaternion-specific theorem; the algebra's contribution is the sign, the central scalar nature of the contraction, and the one-mode exactness.</p>
 <h2 id="what-is-established-and-what-is-interpretation">What Is Established and What Is Interpretation</h2>
 <p><strong>Established (algebra).</strong>
-- The mode operators generate the four-real-dimensional subalgebra $\mathcal{A}_{\mathrm{tr}} = \mathrm{span}_{\mathbb{R}}\{e_t,i\vec e_x,\vec e_y,i\vec e_z\}\cong\mathrm{Cl}_{1,1}\cong M_2(\mathbb{R})$, a real form of $\mathbb{B}$; it is closed under multiplication, and the vacuum idempotent lies in it.
-- The one-mode Wick identity $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y} = \,:\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}:\,+\langle\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_t e_t$, with $:\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}:\,=-\tilde\Pi_{\mathrm{id},-}$ and $\langle\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_t=1$, holds as an identity in $\mathbb{B}$, and every $2m$-point one-mode contraction equals the signed sum over complete pairings.
-- The fermionic sign is implemented by $(-1)^F=i\vec e_z\in\mathcal{A}_{\mathrm{tr}}$, with $(-1)^F\vec\Pi_{\mathrm{nil},x}(-1)^F=-\vec\Pi_{\mathrm{nil},x}$.</p>
+- The mode operators generate the four-real-dimensional subalgebra $\mathcal{A}_{\mathrm{tr}} = \mathrm{span}_{\mathbb{R}}\{e_t,i\vec u_{\mathrm r1},\vec u_{\mathrm r2},i\vec u_{\mathrm r}\}\cong\mathrm{Cl}_{1,1}\cong M_2(\mathbb{R})$, a real form of $\mathbb{B}$ at the declared axis; it is closed under multiplication, and the vacuum idempotent lies in it.
+- The one-mode Wick identity $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-} = \,:\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}:\,+\langle\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_t e_t$, with $:\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}:\,=-\tilde\Pi_{\mathrm{id},-}$ and $\langle\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_t=1$, holds as an identity in $\mathbb{B}$, and every $2m$-point one-mode contraction equals the signed sum over complete pairings.
+- The fermionic sign is implemented by $(-1)^F=i\vec u_{\mathrm r}\in\mathcal{A}_{\mathrm{tr}}$, with $(-1)^F\vec\Pi_{\mathrm{nil},+}(-1)^F=-\vec\Pi_{\mathrm{nil},+}$.</p>
 <p><strong>Standard, and transcribed.</strong>
 - The field Wick theorem, its inductive proof from the (anti)commutation relations, the fermionic transposition sign, and the identification of contractions with Feynman propagators. These are cited as standard.
 - The Dyson-series contraction that turns S-matrix elements into Feynman diagrams.</p>
@@ -311,25 +311,25 @@ and its expansion is contracted by precisely the theorem above: each term of the
 <p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector, and they are the coordinates in which this article's objects are printed. A contraction is a product of two elements, and its value is the value of the right factor; the display prints the two values.</p>
 <h3 id="the-peirce-basis">The Peirce Basis</h3>
 <p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
-<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
 <p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-preferred-spatial-direction.html">the Dirac field in a preferred spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
 <h2 id="summary">Summary</h2>
 <p>For a single fermionic mode the Wick theorem is an exact identity in a four-real-dimensional subalgebra of $\mathbb{B}$. The mode operators generate
 $$
-\mathcal{A}_{\mathrm{tr}} = \mathrm{span}_{\mathbb{R}}\{e_t,i\vec e_x,\vec e_y,i\vec e_z\} \cong \mathrm{Cl}_{1,1}\cong M_2(\mathbb{R}),
+\mathcal{A}_{\mathrm{tr}} = \mathrm{span}_{\mathbb{R}}\{e_t,i\vec u_{\mathrm r1},\vec u_{\mathrm r2},i\vec u_{\mathrm r}\} \cong \mathrm{Cl}_{1,1}\cong M_2(\mathbb{R}),
 \qquad
 \mathcal{A}_{\mathrm{tr}}\otimes_\mathbb{R}\mathbb{C} = \mathbb{B},
 $$
 which is a real form of the biquaternion algebra, and the vacuum idempotent $\tilde\Pi_{\mathrm{id},+}=e_t-\tilde\Pi_{\mathrm{id},-}$ lies in it. The nilpotency of the ladder makes the contraction exact:
 $$
-\boxed{\;\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y} = -\,\tilde\Pi_{\mathrm{id},-} + e_t = \tilde\Pi_{\mathrm{id},+},
+\boxed{\;\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-} = -\,\tilde\Pi_{\mathrm{id},-} + e_t = \tilde\Pi_{\mathrm{id},+},
 \qquad
-\langle \vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_t = 1,
+\langle \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}\rangle_t = 1,
 \qquad
-\langle \vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}\rangle_t = 0\;},
+\langle \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\rangle_t = 0\;},
 $$
-and every $2m$-point one-mode contraction is the signed sum over complete pairings, with the relative sign supplied by the parity of the pairing. The four-point table and the six-point value were recomputed directly in the matrix representation and agree with the pairing sums to machine precision; the nonzero entries are $\langle(\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y})^k\rangle_t=1$, and the alternating word is the only contractible one.</p>
-<p>For a field the theorem is standard and transcribed: time-ordered products equal normal-ordered products plus all contractions, the contractions are the Feynman propagators of <em>The Feynman Propagator in Biquaternionic Form</em>, and the fermionic sign is implemented by the $\mathbb{Z}_2$ grading whose one-mode realization is $(-1)^F=i\vec e_z$. The field's fermion parity and its mode algebra lie outside $\mathbb{B}$, in the module on which the field acts; that gap is inherited from the Fock article and is not closed here.</p>
+and every $2m$-point one-mode contraction is the signed sum over complete pairings, with the relative sign supplied by the parity of the pairing. The four-point table and the six-point value were recomputed directly in the matrix representation and agree with the pairing sums to machine precision; the nonzero entries are $\langle(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-})^k\rangle_t=1$, and the alternating word is the only contractible one.</p>
+<p>For a field the theorem is standard and transcribed: time-ordered products equal normal-ordered products plus all contractions, the contractions are the Feynman propagators of <em>The Feynman Propagator in Biquaternionic Form</em>, and the fermionic sign is implemented by the $\mathbb{Z}_2$ grading whose one-mode realization is $(-1)^F=i\vec u_{\mathrm r}$. The field's fermion parity and its mode algebra lie outside $\mathbb{B}$, in the module on which the field acts; that gap is inherited from the Fock article and is not closed here.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -356,23 +356,23 @@ and every $2m$-point one-mode contraction is the signed sum over complete pairin
 <td>Material and informational sectors</td>
 </tr>
 <tr>
-<td>$\vec\Pi_{\mathrm{nil},x}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},y}=\tfrac12(i\vec e_x+\vec e_y)$</td>
+<td>$\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x+\vec e_y)$</td>
 <td>Single-mode ladder</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tfrac12(e_t-i\vec e_z)$</td>
+<td>$\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tfrac12(e_t-i\vec u_{\mathrm r})$</td>
 <td>Number operator</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id},+}=e_t-\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t+i\vec e_z)$</td>
+<td>$\tilde\Pi_{\mathrm{id},+}=e_t-\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t+i\vec u_{\mathrm r})$</td>
 <td>One-mode vacuum idempotent</td>
 </tr>
 <tr>
-<td>$\mathcal{A}_{\mathrm{tr}}=\mathrm{span}_\mathbb{R}\{e_t,i\vec e_x,\vec e_y,i\vec e_z\}\cong\mathrm{Cl}_{1,1}\cong M_2(\mathbb{R})$</td>
-<td>One-mode real form of $\mathbb{B}$</td>
+<td>$\mathcal{A}_{\mathrm{tr}}=\mathrm{span}_\mathbb{R}\{e_t,i\vec u_{\mathrm r1},\vec u_{\mathrm r2},i\vec u_{\mathrm r}\}\cong\mathrm{Cl}_{1,1}\cong M_2(\mathbb{R})$</td>
+<td>One-mode real form of $\mathbb{B}$ at the declared axis</td>
 </tr>
 <tr>
-<td>$(-1)^F=i\vec e_z=e_t-2\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$(-1)^F=i\vec u_{\mathrm r}=e_t-2\tilde\Pi_{\mathrm{id},-}$</td>
 <td>Fermion-parity grading</td>
 </tr>
 <tr>

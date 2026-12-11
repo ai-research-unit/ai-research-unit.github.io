@@ -118,11 +118,12 @@
 \vec Z^{2}=-\bigl(a_x^2+a_y^2+a_z^2\bigr)e_t=e_t ,
 $$</p>
 <p>the condition is $a_x^2+a_y^2+a_z^2=-1$, one complex equation in three unknowns: a family of real dimension four. The root gives the idempotent pair, and the pair gives a frame.</p>
-<p>The standard root is $\vec\Xi=i\vec e_z$, with</p>
+<p>The standard root is $\vec\Xi=i\vec e_z$ — the root at the preferred spatial direction $\vec u_{\mathrm r}$, and here the <em>worked example</em> of it: the algebra singles out none of the six coordinate roots or of the four-real-dimensional family above, and this article's subject is exactly which statements are the algebra's and which the frame's. The root at an arbitrary axis is $\vec\Xi=i\vec u_{\mathrm r}$, with</p>
 <p>$$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec e_z\bigr),\qquad
-\vec\Pi_{\mathrm{nil},\pm}=\tfrac12\bigl(i\vec e_x\pm\vec e_y\bigr),
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},\pm}=\tfrac12\bigl(i\vec u_{\mathrm r1}\pm\vec u_{\mathrm r2}\bigr),
 $$</p>
+<p>and the display below is printed at $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$.</p>
 <p>and the order $\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$.</p>
 <p>In that frame the sixteen matrices are monomial, unitary, of determinant one, with entries in $\mathbb{Z}[i]$. The display is a tensor product,</p>
 <p>$$
@@ -286,7 +287,7 @@ $$</p>
 <p>The tensor display makes the doubling visible as a block structure. $L=\mathrm I_2\otimes\mathsf M_2$ and $R=\mathsf M_2^{\mathsf T}\otimes\mathrm I_2$: the first factor of each tensor is the column index, the second is the element. The matrix is a two-by-two array of blocks, each block a copy of $\mathsf M_2(\tilde Q)$.</p>
 <p>The consequences are bookkeeping and they are not optional. The trace doubles because there are two blocks. The determinant squares because it is multiplicative over the blocks. The spectrum repeats because each block has the same two eigenvalues. The rank doubles because both blocks have the same rank. None of these is a physical multiplicity.</p>
 <p>The boundary. The column index is not a value, not a generation and not a particle label. The two columns are the dimensions of the module, and the two minimal left ideals they correspond to are isomorphic, so nothing in the algebra distinguishes them. A reading that treats the two columns as two species is reading the display and not the algebra.</p>
-<h3 id="i2j-the-qubit-is-the-math86-image-and-it-has-one-side">I.2.j — The Qubit Is the $2\times2$ Image, and It Has One Side</h3>
+<h3 id="i2j-the-qubit-is-the-math91-image-and-it-has-one-side">I.2.j — The Qubit Is the $2\times2$ Image, and It Has One Side</h3>
 <p>Read: the compressed image is the state space of a two-level system, and the regular image is the same object with its column index exposed.</p>
 <p>At size two the picture is complete and it has one side. The carrier is $M_2(\mathbb{C})$ itself: the element acts on a two-component column, and the column is a spinor. The right action there is an ordinary matrix product, and it is not the left multiplication by a second matrix. So the element yields one matrix, and the "before" and "after" pictures collapse into one.</p>
 <p>The transposition and the conjugation are the same operation at this size. The conjugating matrix is $\varepsilon=i\sigma_2$, with $\varepsilon^{\mathsf T}=-\varepsilon$ and $\varepsilon^{2}=-\mathrm I_2$, and</p>
@@ -302,9 +303,9 @@ $$</p>
 <p>$$
 J=i\vec e_x,\qquad J^{2}=e_t,\qquad \mathsf M_2(J)=\sigma_1,\qquad R_J(\tilde Q)=\tilde QJ ,
 $$</p>
-<p>and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm I$. The coupling element has to be invertible, because the mass is a bijection between the columns: one coefficient in each direction. A nilpotent cannot serve. For $\vec\Pi_{\mathrm{nil},x}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, and the map has rank two and no inverse. That is a one-way copy flip, not a mass.</p>
+<p>and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm I$. The coupling element has to be invertible, because the mass is a bijection between the columns: one coefficient in each direction. A nilpotent cannot serve. For $\vec\Pi_{\mathrm{nil},+}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, and the map has rank two and no inverse. That is a one-way copy flip, not a mass.</p>
 <p>The boundary. The statement is structural: it says which kind of action can couple the two columns, and it says that the coupling element must be off the cone. It does not give the coupling a value, and it does not produce a mass spectrum. The magnitude of the mass is an input, and the algebra is scale-free.</p>
-<h3 id="i2l-the-factor-math100-separates-the-generators-from-the-observables">I.2.l — The Factor $i$ Separates the Generators from the Observables</h3>
+<h3 id="i2l-the-factor-math105-separates-the-generators-from-the-observables">I.2.l — The Factor $i$ Separates the Generators from the Observables</h3>
 <p>Read: the algebra's own basis maps to minus $i$ times the Pauli matrices, and the Hermitian basis maps to the Pauli matrices. The two rows differ by one factor and by nothing else.</p>
 <p>$$
 \vec e_{\imath}\longmapsto-i\sigma_{\imath}\ \ (\text{anti-Hermitian, generates}),\qquad i\vec e_{\imath}\longmapsto\sigma_{\imath}\ \ (\text{Hermitian, is measured}) .
