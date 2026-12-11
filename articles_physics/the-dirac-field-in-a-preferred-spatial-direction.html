@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dirac Field in a Preferred Spatial Direction: The Oriented Orthonormal Basis and the Peirce Basis — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Dirac equation in the biquaternion algebra is one element acting on one element by left multiplication, and it is written before any frame is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dirac-field-in-a-preferred-spatial-direction-the-oriented-orthonormal-basis-and-the-peirce-basis"><strong>The Dirac Field in a Preferred Spatial Direction: The Oriented Orthonormal Basis and the Peirce Basis</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-dirac-field-in-a-preferred-spatial-direction_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>Claim.</strong> The Dirac equation in the biquaternion algebra is one element acting on one element by left multiplication, and it is written before any frame is chosen. What a preferred spatial direction adds is not the equation: it is a way of reading the equation, first in the four Hermitian coordinates of the direction, and then in the four elements that the direction and one orientation bit fix. This article states the equation basis-free, then states what the declared direction adds, and keeps the two apart.</p>
+<p><strong>Why one article for the two readings.</strong> The two readings are not independent displays, and the second is built <strong>from</strong> the first. A reader who meets them in separate sections is invited to think they cost two choices. They cost one direction and one orientation bit, and they are the same datum read twice.</p>
+<p><strong>The boundary.</strong> The equation above the banner names no frame, no projector and no nilpotent. The banner introduces them, and nothing above it depends on them. No gamma matrix is printed anywhere in this article; the gamma display is retired, and its record is <em>Audit Peirce: Retiring the Peirce Basis, the Ideals, the Spinors, the Gamma Matrices and the 2+2 from the Physics and Internal Articles</em>. What replaces it are two elements of the algebra, printed in the banner, and not an array of operators.</p>
+<p><strong>The algebra aspect.</strong> The axis, the completion, the four Hermitian units, the four elements they fix and their table are stated for their own sake in <em>The Preferred Spatial Direction: From One Axis to the Oriented Orthonormal Basis and the Peirce Basis</em>. This article cites it and does not repeat its proofs.</p>
+<h2 id="the-equation-in-the-algebra">The Equation in the Algebra</h2>
+<p><strong>The operator.</strong> The gradient $\tilde\nabla_\Phi$ is the Dirac operator of the algebra: first order, left-multiplying, with quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$ and scalar square $\Box_\Phi=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$. It is the object of <em>Operator and Calculus Conventions</em>, and it names no frame.</p>
+<p><strong>The equation.</strong> The field is one element $\tilde\Xi\in\mathbb{B}$. The free equation is the chiral pair</p>
+<p>$$
+\tilde\nabla_\Phi\tilde\Xi_{R}=2\pi\nu_m\,\tilde\Xi_{L},\qquad
+(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=2\pi\nu_m\,\tilde\Xi_{R},
+$$</p>
+<p>with $\nu_m=m$ the reciprocal of the Compton wavelength. Each line applies the gradient to one part and equates it to a multiple of the other; the mass coefficient is the only thing on the right, and it is central. No matrix, no column and no array enters either line.</p>
+<p><strong>The second-order consequence.</strong> Applying the conjugate to the first line and substituting the second,</p>
+<p>$$
+(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\,\tilde\Xi_{R}=\Box_\Phi\tilde\Xi_{R}=4\pi^{2}\nu_m^{2}\tilde\Xi_{R},
+$$</p>
+<p>and the same for $\tilde\Xi_{L}$: each part obeys the Klein–Gordon equation with the same mass, and no matrix square is taken anywhere.</p>
+<p><strong>The two values, and the one direction they cost.</strong> The parts $\tilde\Xi_{L}$ and $\tilde\Xi_{R}$ are read by a rule and not by a space: at one declared real unit pure element $\vec u$, a part is the eigenspace of the right multiplier,</p>
+<p>$$
+-iR_{\vec u}\,\tilde X=+\tilde X\ \text{(one value)},\qquad
+-iR_{\vec u}\,\tilde X=-\tilde X\ \text{(the other)},
+$$</p>
+<p>which is the test of <em>The Value Is a Rule</em>. <strong>This is the only direction the equation itself needs</strong>, and it is declared for the reading and selected by nothing in the algebra. It is not yet the preferred spatial direction of the banner: it is the minimum a value costs, and the banner spends one more bit on the completion.</p>
+<p><strong>The mass term.</strong> The mass is the entry that couples the two values: in the pair above, the coefficient $2\pi\nu_m$ carries one value into the other and back. Written as one equation it is $\tilde\nabla_\Phi\tilde\Xi=\nu_m\,(\text{the other value of }\tilde\Xi)$ up to the $2\pi$, and the coupling is what makes the two lines one equation rather than two.</p>
+<p><strong>Nothing above is a display.</strong> No element of the display vocabulary occurs in this section, and no five-operator array. Every result of the article is settled here, and the residual of any display below is the residual of these three identities.</p>
+<h2 id="situation-in-case-of-a-preferred-spatial-direction">Situation in Case of a Preferred Spatial Direction</h2>
+<p><strong>This section is conditional.</strong> A preferred spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. The section prints the equation of §<em>The Equation in the Algebra</em> twice: once in four coordinates, once in the two projectors and two nilpotents that the direction fixes. It states no new physics. <strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<h3 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h3>
+<p><strong>The datum.</strong> A preferred spatial direction is one declared real unit pure element $\vec u_{\mathrm r}$, completed by an ordered orthonormal pair $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ with $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The axis is the direction; the ordered pair is one orientation bit, and reversing it is the only discrete freedom.</p>
+<p><strong>The four units.</strong> In these coordinates the frame is $e_t,\,i\vec u_{\mathrm r},\,i\vec u_{\mathrm r1},\,i\vec u_{\mathrm r2}$. The four are Hermitian, mutually orthogonal, and simultaneously a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; the construction, and the proof that any oriented orthonormal basis does the same work, is <em>The Dirac Equation in an Oriented Orthonormal Basis</em>.</p>
+<p><strong>The equation in coordinates.</strong> Every element becomes a complex four-column $\tilde\Xi\mapsto(\xi_t,\xi_1,\xi_2,\xi_3)$, and the gradient becomes a $4\times4$ operator array. The free pair of §<em>The Equation in the Algebra</em> is then the operator array with the mass as the off-diagonal entry coupling the two values, and the plane waves it admits carry the dispersion relation</p>
+<p>$$
+E^{2}=p^{2}+\nu_m^{2},
+$$</p>
+<p>the algebra's own mass shell read in the four coordinates. The array is a way of printing the equation; the equation is the one stated above, and a different oriented basis prints the same equation with a different array.</p>
+<p><strong>What the coordinates add and what they do not.</strong> They add the dispersion relation, the explicit four-column of a solution, and the rotation law of the column under a change of frame. They add nothing to the field, to the operator or to the mass. <strong>A result that changes when the completion is rotated is a statement about coordinates and not about the field.</strong></p>
+<h3 id="the-peirce-basis">The Peirce Basis</h3>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong> The projectors, the ideals and the nilpotents are printed here because the physics of a declared direction is stated in them, and because they, and not the gammas, are the objects that create and annihilate.</p>
+<p><strong>The two projectors, from the axis alone.</strong></p>
+<p>$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
+\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+},\qquad
+\tilde\Pi_{\mathrm{id},-}^{2}=\tilde\Pi_{\mathrm{id},-},\qquad
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t .
+$$</p>
+<p>The two values of §<em>The Equation in the Algebra</em> are the images of $\tilde\Pi_{\mathrm{id},\pm}$ under right multiplication: $\tilde X\tilde\Pi_{\mathrm{id},+}$ is one value and $\tilde X\tilde\Pi_{\mathrm{id},-}$ the other. The projectors cost the axis and not the orientation bit.</p>
+<p><strong>The two nilpotents, from the completion.</strong></p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),
+$$</p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+}^{2}=\vec\Pi_{\mathrm{nil},-}^{2}=0,\qquad
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
+\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t .
+$$</p>
+<p>These are the four entries of <em>The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</em>, §<em>The Basis at an Axis</em>, and the anticommutator is their sum, $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$; no display is reprinted and none is checked on a matrix.</p>
+<p><strong>The ideals, the $2+2$ and the two spaces.</strong> Right multiplication by the projectors cuts the two minimal left ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ of real dimension $4$, and $\mathbb{B}=S_+\oplus S_-$ is the split the corpus calls the $2+2$: the two values are the two summands. The plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space of one value, and the whole algebra as a pair of ideals is the bispinor space. The $2+2$ is a reading of the declared axis in the complex coordinates, not a new structure: the invariant four-corner decomposition, and the diagonal-against-transverse grouping of the corners, are what the axis fixes.</p>
+<p><strong>Creation and annihilation.</strong> On the two-dimensional ideal $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\}$ the pair is the raising and lowering operators of a single mode,</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},-}\,|0\rangle=|1\rangle,\qquad
+\vec\Pi_{\mathrm{nil},+}\,|1\rangle=|0\rangle,\qquad
+\vec\Pi_{\mathrm{nil},+}\,|0\rangle=\vec\Pi_{\mathrm{nil},-}\,|1\rangle=0,
+$$</p>
+<p>with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ the projector onto the filled state and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ the projector onto the empty one. The cap at one particle is the nilpotence: no state is doubly filled, and no relabelling extends the ladder inside $\mathbb{B}$. The algebra of the module, with its verification, is §<em>The Consequences</em> of <em>The Preferred Spatial Direction</em>; the physics of the occupied mode is <em>The Vacuum and the Nilpotent Ladder</em> and <em>Fock Space and Creation/Annihilation Operators in Biquaternionic Form</em>.</p>
+<p><strong>What this subsection does not print.</strong> No gamma matrix, no Clifford algebra element and no array of operators. The nilpotents are elements of $\mathbb{B}$, the ladder is their product, and the reading needs no second display.</p>
+<p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-preferred-spatial-direction.html">the Dirac field in a preferred spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
+<h2 id="what-the-direction-does-not-change">What the Direction Does Not Change</h2>
+<p><strong>The equation is the same equation.</strong> The residual of the Klein–Gordon identity, the mass shell and the two values are settled in §<em>The Equation in the Algebra</em>, before a direction is declared. The banner prints them; it does not derive them, and a discrepancy between the banner and the algebra is an error in the banner.</p>
+<p><strong>The mass is not supplied by the direction.</strong> The direction fixes the two values and the projectors that cut them; the coefficient $2\pi\nu_m$ that couples the two values is a property of the field and not of the direction. A change of direction changes the basis in which the coupling is written, not the coupling.</p>
+<p><strong>The isotropy statement stands.</strong> Physical space has no preferred spatial direction, and that is a statement about the laws. This article is one place where a direction supplied by the problem is named once, in a conditional section, so that the reading is explicit. The two statements are compatible because the section is conditional.</p>
+<h2 id="summary">Summary</h2>
+<p>The Dirac equation in $\mathbb{B}$ is the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$, with the field an element of the algebra, the operator a left multiplier, and the mass the coefficient that couples the two values. A preferred spatial direction is one declared axis plus one orientation bit. At the axis the four Hermitian units give the coordinates and the dispersion relation $E^{2}=p^{2}+\nu_m^{2}$; at the axis and the completion the two projectors and two nilpotents give the ideals, the $2+2$, the spinor and bispinor spaces, and the creation/annihilation pair, with the five identities at residual $0$. No gamma matrix is printed, and nothing above the conditional section depends on the direction.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Xi$</td>
+<td>The Dirac field, an element of $\mathbb{B}$</td>
+</tr>
+<tr>
+<td>$\tilde\nabla_\Phi$</td>
+<td>The gradient, the Dirac operator, left-multiplying</td>
+</tr>
+<tr>
+<td>$\nu_m=m$</td>
+<td>The mass wave number, the reciprocal of the Compton wavelength</td>
+</tr>
+<tr>
+<td>$\vec u$</td>
+<td>The axis that fixes the two values, declared once</td>
+</tr>
+<tr>
+<td>$\vec u_{\mathrm r}$</td>
+<td>The preferred spatial direction of the conditional section</td>
+</tr>
+<tr>
+<td>$\vec u_{\mathrm r1},\vec u_{\mathrm r2}$</td>
+<td>The ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm}$</td>
+<td>The two projectors of the axis</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$</td>
+<td>The two nilpotents: annihilation and creation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>, for the algebra of the chain, the two-state module and the cap at two.</li>
+<li><a href="the-free-dirac-equation-in-biquaternionic-form.html">The Free Dirac Equation in Biquaternionic Form</a>, the pilot article, for the equation derived in detail.</li>
+<li><em>The Dirac Equation in an Oriented Orthonormal Basis</em> (internal), for the basis and its invariance.</li>
+<li><a href="the-vacuum-and-the-nilpotent-ladder.html">The Vacuum and the Nilpotent Ladder</a>, for the occupied mode.</li>
+<li><a href="fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html">Fock Space and Creation/Annihilation Operators in Biquaternionic Form</a>, for the mode algebra.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

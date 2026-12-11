@@ -84,11 +84,11 @@
 <p>The carriers. The algebra $\mathbb{B}\cong M_2(\mathbb{C})$ acts on itself, and the fields of the three spins are carried by three different subspaces:</p>
 <ul>
 <li>Spin zero. The scalar is the central field $\xi\,e_t$, an element of the line $\mathbb{R}e_t$.</li>
-<li>Spin half. The fermion is an element of a minimal left ideal $S_+$, which as a complex vector space is $\mathbb{C}^2$.</li>
+<li>Spin half. The field's values lie in a minimal left ideal $S_+\cong\mathbb{C}^2$, the closure of the spin-half plane $\Sigma(\vec u)$.</li>
 <li>Spin one. The connection is valued in the adjoint, the vector part of the algebra, of real dimension three.</li>
 </ul>
 <p>Why this is an identity and not a theorem. The claim becomes shorter once the group is named correctly. A field's spin is the label of the carrier under the rotation group, and the framework's symmetry group <em>is</em> the rotation group, $\mathrm{SU}(2)=\mathrm{Spin}(3)$ — the same group, not a group isomorphic to it. So "the gauge representation is fixed by the spin" is not a constraint the algebra happens to satisfy; it is the sentence "the carrier is classified by the group that acts on it", read twice. A framework in which the two could be chosen independently would need a symmetry group that is <em>not</em> the rotation group, and that is exactly the enlargement this algebra does not have. What is a theorem, and what the rest of the article computes, is the table: which carrier each spin gets, and which row of the model's needs it does or does not match.</p>
-<p><strong>Each carrier is the one its spin allows.</strong> The line is one-dimensional and real, the ideal is two-dimensional and complex, the adjoint is three-dimensional and real. The dimensions are $1$, $2$ and $3$, and they are the dimensions of the trivial, spinor and adjoint representations of $\mathrm{Spin}(3)$.</p>
+<p><strong>Each carrier is the one its spin allows.</strong> The line is one-dimensional and real, the spin-half plane is two-dimensional and real with a four-dimensional complex closure, the adjoint is three-dimensional and real. The dimensions are $1$, $2$ and $3$, and they are the dimensions of the trivial, spinor and adjoint representations of $\mathrm{Spin}(3)$.</p>
 <h2 id="the-rotor-conventions">The Rotor Conventions</h2>
 <p>The group, and the one letter. The compact factor is the group the standard theory calls $SU(2)$, and in the biquaternion algebra it is $\mathrm{SU}(2)=\{\tilde q\in\mathbb{H}:\langle\tilde q\rangle_{\natural}=1\}=S^3=\mathrm{Spin}(3)=\mathrm{Sp}(1)$ — the unit real quaternions, that is the rotors of the spatial rotations — of real dimension three. Its matrix display is $\mathsf M_2:\mathrm{SU}(2)\to SU(2)$, and the display is not the object: it marks an axis, and the mark is a choice of complex structure on $\mathbb{H}$. The corpus's statement of the distinction is <a href="../articles_maths/the-spin-group-via-4x4-real-matrices.html">The Spin Group via 4×4 Real Matrices</a>.</p>
 <p>The dagger, and why it is the tie that matters. On $X=q+ip$ with $q$ and $p$ real quaternions the dagger is the composite of the two involutions,
@@ -163,7 +163,7 @@ conjugate-linear and order-reversing, $(XY)^{*}=Y^{*}X^{*}$. The unitary element
 </tr>
 <tr>
 <td>$\tfrac12$</td>
-<td>the minimal left ideal $S_+\cong\mathbb{C}^2$</td>
+<td>the plane $\Sigma(\vec u)$, closure $S_+\cong\mathbb{C}^2$</td>
 <td>spinor, both letters alike</td>
 <td>a doublet on one value only</td>
 </tr>
@@ -200,8 +200,16 @@ conjugate-linear and order-reversing, $(XY)^{*}=Y^{*}X^{*}$. The unitary element
 <li>Not supplied. Any way to decouple spin from representation, which is what the model's scalar and matter sectors require.</li>
 </ul>
 <p>Where this is applied. The scalar row is applied in <a href="the-higgs-mechanism-in-biquaternionic-form.html">The Higgs Mechanism in Biquaternionic Form</a> and in <a href="electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses</a>; the fermion row in <a href="chiral-fermions-in-the-biquaternion-framework.html">Chiral Fermions in the Biquaternion Framework</a>; the vector row in <a href="the-w-and-z-bosons-in-biquaternionic-form.html">The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form</a>. The carrier of the fermion is collected in <a href="the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.html">The Connection Carrier of the Material Sector: Why the Action Is One-Sided</a>.</p>
+<h2 id="situation-in-case-of-a-preferred-spatial-direction">Situation in Case of a Preferred Spatial Direction</h2>
+<p><strong>This section is conditional.</strong> The direction is the article's own: it is named above, supplied by nothing in the algebra, and this section reads that same direction and introduces no second axis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the axis of the representation's weight, and the projection read is the spin.</p>
+<h3 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h3>
+<p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
+<h3 id="the-peirce-basis">The Peirce Basis</h3>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}1}+i\vec u_{\mathrm{r}2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-preferred-spatial-direction.html">the Dirac field in a preferred spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
 <h2 id="summary">Summary</h2>
-<p>The compact group is $\mathrm{Spin}(3)=\mathrm{SU}(2)$, and the representation is fixed by the spin: the scalar is the central line $\mathbb{R}e_t$ (trivial), the fermion is a minimal left ideal $S_+\cong\mathbb{C}^2$ (spinor), and the connection is the vector part $\mathfrak{k}$ (adjoint). Only the vector row matches the Standard Model: the scalar cannot be a doublet, and the fermion cannot be chiral because left multiplication acts on both letters with the same matrix. The theorem is a statement about the algebra's carriers, not an argument that the framework is wrong.</p>
+<p>The compact group is $\mathrm{Spin}(3)=\mathrm{SU}(2)$, and the representation is fixed by the spin: the scalar is the central line $\mathbb{R}e_t$ (trivial), the fermion sits on the plane $\Sigma(\vec u)$ whose closure $S_+\cong\mathbb{C}^2$ is the spinor module (spinor), and the connection is the vector part $\mathfrak{k}$ (adjoint). Only the vector row matches the Standard Model: the scalar cannot be a doublet, and the fermion cannot be chiral because left multiplication acts on both letters with the same matrix. The theorem is a statement about the algebra's carriers, not an argument that the framework is wrong.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -220,8 +228,12 @@ conjugate-linear and order-reversing, $(XY)^{*}=Y^{*}X^{*}$. The unitary element
 <td>the line of the central scalar</td>
 </tr>
 <tr>
+<td>$\Sigma(\vec u)$</td>
+<td>the spin-half plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$, the carrier</td>
+</tr>
+<tr>
 <td>$S_+$</td>
-<td>the minimal left ideal carrying the fermion, $\cong\mathbb{C}^2$</td>
+<td>the closure of the spin-half plane, the minimal left ideal carrying the fermion, $\cong\mathbb{C}^2$</td>
 </tr>
 <tr>
 <td>$\mathfrak{k}$</td>

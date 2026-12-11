@@ -472,7 +472,13 @@ $$
 \vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y),\qquad
 \vec\Pi_{\mathrm{nil},\pm}^2=0,\quad \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\quad \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+} .
 $$
-So $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ is a Peirce basis, and the frame is that basis in that order: the two elements of $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ first and those of $\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ second. The Peirce convention fixes no family (<em>Special Element and Peirce Conventions</em>, §<em>The Biquaternion Peirce Convention</em>); the choice here is not a preferred pair, it is the frame this display is written in, and the corpus calls it the canonical frame.</p>
+<strong>The sign of the model is a labelling, and it is the opposite of the axis basis.</strong> In the same frame $\vec e_x,\vec e_y,\vec e_z$ the axis pair of <em>The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</em>, §<em>The Basis at an Axis</em>, is $\tfrac12(\vec e_x+i\vec e_y)$ and $\tfrac12(-\vec e_x+i\vec e_y)$, and</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+}^{\mathrm{here}}=\tfrac12(i\vec e_x+\vec e_y)=-i\,\tfrac12(-\vec e_x+i\vec e_y),\qquad
+\vec\Pi_{\mathrm{nil},-}^{\mathrm{here}}=\tfrac12(i\vec e_x-\vec e_y)=+i\,\tfrac12(\vec e_x+i\vec e_y),
+$$</p>
+<p>so the two pairs are the same two elements with the labels exchanged and a factor $\mp i$; hence $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ here against $\tilde\Pi_{\mathrm{id},+}$ at the axis, the two values exchanged and nothing else. <strong>A product is never carried from one convention to the other without the exchange</strong>, and a file that quotes both names the one it uses.</p>
+<p>So $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ is a Peirce basis, and the frame is that basis in that order: the two elements of $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ first and those of $\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ second. The Peirce convention fixes no family (<em>Special Element and Peirce Conventions</em>, §<em>The Biquaternion Peirce Convention</em>); the choice here is not a preferred pair, it is the frame this display is written in, and the corpus calls it the canonical frame.</p>
 <p><strong>The frame vectors over the basis.</strong> Written in the coefficient basis, the four frame vectors are
 $$
 \tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(e_t+i\vec e_z\bigr),\qquad
@@ -917,7 +923,7 @@ $$
 \gamma_3=i\begin{pmatrix}0&amp;-1&amp;0&amp;0\\-1&amp;0&amp;0&amp;0\\0&amp;0&amp;0&amp;-1\\0&amp;0&amp;-1&amp;0\end{pmatrix},\qquad
 \gamma_5=i\begin{pmatrix}0&amp;0&amp;0&amp;1\\0&amp;0&amp;-1&amp;0\\0&amp;1&amp;0&amp;0\\-1&amp;0&amp;0&amp;0\end{pmatrix}.
 $$</p>
-<h2 id="the-math636-pauli-representation">The $2\times2$ Pauli Representation</h2>
+<h2 id="the-math643-pauli-representation">The $2\times2$ Pauli Representation</h2>
 <p><strong>Read last, and not because it is small.</strong> The $2\times2$ display is the algebra itself, not an operator on it. It is placed last because it is best read after both $4\times4$ displays have shown what a matrix of an operator is, and because its matrices are the block of the Pauli display: the object it displays is the one the other two displays act on.</p>
 <h3 id="the-isomorphism">The Isomorphism</h3>
 <p><strong>The map.</strong> The isomorphism is $\mathbb{C}$-linear, multiplicative and bijective,
@@ -952,7 +958,7 @@ $$
 \operatorname{tr}\mathsf{M}_2(\tilde Q)=2Q_t .
 $$
 The trace in that display is the trace of the image, and the corpus uses the word for the image alone: an element is read in $\operatorname{Sc}$. The determinant is multiplicative, which is what makes the matrix model compute every norm in the corpus; the invertibility criterion, the group of invertibles and the unit-norm group are read from it.</p>
-<h3 id="the-bridge-to-the-math657-displays">The Bridge to the $4\times4$ Displays</h3>
+<h3 id="the-bridge-to-the-math664-displays">The Bridge to the $4\times4$ Displays</h3>
 <p><strong>The block.</strong> In the Pauli frame the left regular matrix is $I_2\otimes\mathsf{M}_2(\tilde Q)$, so the $2\times2$ image is the block of the $4\times4$ display, and the right regular matrix is $\mathsf{M}_2(\tilde Q)^{\mathsf T}\otimes I_2$, the same block transposed in the other slot. This is the whole reason the Peirce frame earns its root: it turns a $4\times4$ operator into a $2\times2$ matrix written twice.</p>
 <p><strong>The frame moves the block, not the image.</strong> In the axis-free frame the same operator reads
 $$

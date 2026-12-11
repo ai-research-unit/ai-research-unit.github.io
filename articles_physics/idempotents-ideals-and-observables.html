@@ -179,7 +179,7 @@ $$</p>
 <h3 id="the-minimal-left-ideals">The Minimal Left Ideals</h3>
 <p>An idempotent generates a left ideal.</p>
 <p>$$
-S_{\pm}(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad S_{+}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-+}\bigr\},\qquad S_{-}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},-},\ \vec\Pi_{\mathrm{nil},+-}\bigr\} .
+S_{\pm}(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad S_{+}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-}\bigr\},\qquad S_{-}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},-},\ \vec\Pi_{\mathrm{nil},+}\bigr\} .
 $$</p>
 <p>Each is four real dimensions, two complex, and minimal. It has no left subideal other than $0$ and itself, and every one of its nonzero elements generates it.</p>
 <p>The algebra is the direct sum of the two.</p>
@@ -209,23 +209,23 @@ $$</p>
 <h3 id="the-idempotent-basis">The Idempotent Basis</h3>
 <p>One point in each mixed line completes the cut to a basis.</p>
 <p>$$
-\mathcal{B}(\vec u)=\bigl(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-+},\ \vec\Pi_{\mathrm{nil},+-},\ \tilde\Pi_{\mathrm{id},-}\bigr),\qquad \vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(i\vec a+\vec b\bigr),\qquad \vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(i\vec a-\vec b\bigr) ,
+\mathcal{B}(\vec u)=\bigl(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-},\ \vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-}\bigr),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(i\vec a+\vec b\bigr),\qquad \vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec a-\vec b\bigr) ,
 $$</p>
 <p>with $\vec a,\vec b$ unit real vectors completing $\vec u$ to a right-handed orthonormal triple.</p>
 <p>The four relations.</p>
 <p>$$
-\vec\Pi_{\mathrm{nil},-+}^{2}=\vec\Pi_{\mathrm{nil},+-}^{2}=0,\qquad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},-},\qquad \vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+} .
+\vec\Pi_{\mathrm{nil},-}^{2}=\vec\Pi_{\mathrm{nil},+}^{2}=0,\qquad \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+} .
 $$</p>
 <p>The whole basis has vanishing norm. All four elements are rank-one in the matrix model, the norm is the determinant, so the idempotent basis lies entirely on the isotropic cone.</p>
 <p>The bases of one family form a torsor under a one-parameter complex representative.</p>
 <p>$$
-\vec\Pi_{\mathrm{nil}}'{}_{+-}=t^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-+}=t\,\vec\Pi_{\mathrm{nil},-+},\qquad t\in\mathbb{C}^{\times} ,
+\vec\Pi_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-}=t\,\vec\Pi_{\mathrm{nil},-},\qquad t\in\mathbb{C}^{\times} ,
 $$</p>
 <p>two real parameters, and no basis of the family is distinguished.</p>
 <h3 id="the-corner-coordinates-and-the-functional">The Corner Coordinates and the Functional</h3>
 <p>Every element has a unique corner expansion. At the axis $\vec e_z$,</p>
 <p>$$
-\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-+}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+-}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
+\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
 $$</p>
 <p>The diagonal corners see the scalar part and the axial component; the mixed corners see the two transverse components.</p>
 <p><strong>The diagonal functional is the diagonal coefficient.</strong></p>
@@ -342,9 +342,9 @@ $$</p>
 <h3 id="i3i-the-redundancy-of-a-idempotent-basis-is-the-phase-of-the-state-vector">I.3.i — The Redundancy of a Idempotent Basis Is the Phase of the State Vector</h3>
 <p>Read: completing the cut to a basis needs one point in each mixed line, and the choice is free up to a complex parameter.</p>
 <p>$$
-\vec\Pi_{\mathrm{nil}}'{}_{+-}=t^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-+}=t\,\vec\Pi_{\mathrm{nil},-+},\qquad t\in\mathbb{C}^{\times} .
+\vec\Pi_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-}=t\,\vec\Pi_{\mathrm{nil},-},\qquad t\in\mathbb{C}^{\times} .
 $$</p>
-<p>Two real parameters, of which one is a phase and one is a scale. The modulus of $t$ rescales the two nilpotent directions reciprocally; the argument rotates them. The product normalisation $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},+}$ fixes the product of the two scalings and leaves their ratio free.</p>
+<p>Two real parameters, of which one is a phase and one is a scale. The modulus of $t$ rescales the two nilpotent directions reciprocally; the argument rotates them. The product normalisation $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ fixes the product of the two scalings and leaves their ratio free.</p>
 <p>The physical reading is the ray freedom. A state vector is defined up to a complex multiple, and here the multiple has a home: it is the freedom of the basis used to present the cut. The phase is unobservable because the basis is a choice, and the scale is unobservable because the normalisation is a convention.</p>
 <p>The bases form a torsor, so no basis is distinguished. The set of bases of one family is a principal homogeneous space for $\mathbb{C}^{\times}$: the action is free and transitive, so there is no canonical point.</p>
 <p>The boundary. This is one complex parameter and not the whole unitary freedom of the algebra. The larger freedom, in the special decomposition, is the pair of unitaries, and the two must not be confused: the representative here moves the basis of a fixed cut, and the unitaries there move the element.</p>
@@ -358,7 +358,7 @@ $$</p>
 <h3 id="i3k-the-idempotent-basis-is-lightlike-throughout">I.3.k — The Idempotent Basis Is Lightlike Throughout</h3>
 <p>Read: all four elements of a idempotent basis have vanishing norm.</p>
 <p>$$
-N(\tilde\Pi_{\mathrm{id},+})=N(\tilde\Pi_{\mathrm{id},-})=N(\vec\Pi_{\mathrm{nil},-+})=N(\vec\Pi_{\mathrm{nil},+-})=0 .
+N(\tilde\Pi_{\mathrm{id},+})=N(\tilde\Pi_{\mathrm{id},-})=N(\vec\Pi_{\mathrm{nil},-})=N(\vec\Pi_{\mathrm{nil},+})=0 .
 $$</p>
 <p>The reason is that each is rank one in the matrix image, and the norm is the determinant. So the basis of a measurement is a basis of the null cone: four lightlike vectors that together span the algebra.</p>
 <p>This is why the corner rule is so rigid. A basis of definite-length vectors could not have the property that two of its members multiply to a third. Here every member is null, the products are either zero or another null member, and the whole multiplication table stays on the cone.</p>
@@ -425,7 +425,7 @@ $$</p>
 <td>real unit vectors, with $\vec u$ the axis and $\vec a,\vec b$ completing it</td>
 </tr>
 <tr>
-<td>$\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec a+\vec b)$, $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec a-\vec b)$</td>
+<td>$\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec a+\vec b)$, $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec a-\vec b)$</td>
 <td>the companion nilpotents</td>
 </tr>
 <tr>
