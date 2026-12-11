@@ -129,7 +129,7 @@ $$</p>
 <p>The two trivial idempotents are $0$ and $e_t$. Two idempotents are <strong>orthogonal</strong> when their two products vanish, and a family is <strong>complete</strong> when in addition its members sum to $e_t$. An idempotent is <strong>primitive</strong> when it is not a sum of two nonzero orthogonal idempotents.</p>
 <p>Every root of $+1$ carries a complete orthogonal pair, and the root is their difference.</p>
 <p>$$
-\tilde\Pi_{\mathrm{id},\pm}(\tilde Z)=\tfrac12\bigl(e_t\pm\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t,\qquad \tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}=\tilde Z,\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0 .
+\tilde\Pi_{\mathrm{id},\pm}(\tilde Z)=\tfrac12\bigl(e_t\pm\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad \tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=\tilde Z,\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0 .
 $$</p>
 <p>The halving map is a bijection between the roots of $+1$ and the idempotents. Every idempotent is the image of exactly one root, so the two vocabularies are one vocabulary.</p>
 <p>The idempotents fall into three families.</p>
@@ -225,7 +225,7 @@ $$</p>
 <h3 id="the-corner-coordinates-and-the-functional">The Corner Coordinates and the Functional</h3>
 <p>Every element has a unique corner expansion. At the axis $\vec e_z$,</p>
 <p>$$
-\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
+\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},+}+\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
 $$</p>
 <p>The diagonal corners see the scalar part and the axial component; the mixed corners see the two transverse components.</p>
 <p><strong>The diagonal functional is the diagonal coefficient.</strong></p>
@@ -247,7 +247,7 @@ $$</p>
 \boxed{\;\tilde Q=\tilde U\,\bigl(r e_t+s\tilde Z\bigr)\,\tilde V^{*},\qquad \tilde U,\tilde V\in\mathrm{U}(\mathbb{B}),\qquad r\ge s\ge0\;}
 $$</p>
 <p>The middle factor is diagonal in the idempotent basis of the root, with coefficients $r+s$ and $r-s$, which are the two singular values of $\tilde Q$.</p>
-<p>The numbers are intrinsic and the presentation is a choice. For $r&gt;s&gt;0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},++e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s&gt;0$ the freedom is larger. The root, the idempotent basis and its representative are all presentation.</p>
+<p>The numbers are intrinsic and the presentation is a choice. For $r&gt;s&gt;0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},+}+e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s&gt;0$ the freedom is larger. The root, the idempotent basis and its representative are all presentation.</p>
 <h2 id="the-interpretations">The Interpretations</h2>
 <h3 id="i3a-an-idempotent-is-a-question-already-answered">I.3.a — An Idempotent Is a Question Already Answered</h3>
 <p>Read: $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ says that applying the thing to itself returns the thing. That is the algebraic shape of a settled answer: a proposition that, once affirmed, is affirmed again by the same affirmation.</p>
@@ -257,7 +257,7 @@ $$</p>
 <h3 id="i3b-a-two-outcome-measurement-is-a-root-of-math55">I.3.b — A Two-Outcome Measurement Is a Root of $+1$</h3>
 <p>Read: a Hermitian root of $+1$ is an observable with two eigenvalues, $+1$ and $-1$, and its halving map gives the two outcome states.</p>
 <p>$$
-\tilde Z\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}\tilde Z=\tilde\Pi_{\mathrm{id},+},\qquad \tilde Z\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde Z=-\tilde\Pi_{\mathrm{id},-},\qquad \tilde Z=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-} .
+\tilde Z\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}\tilde Z=\tilde\Pi_{\mathrm{id},+},\qquad \tilde Z\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde Z=-\tilde\Pi_{\mathrm{id},-},\qquad \tilde Z=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-} .
 $$</p>
 <p>The observable, its two eigenvalues and its two outcomes are one object. The root is the observable, the pair is the two outcomes, the difference of the pair is the root again. The halving map is a bijection, so nothing is lost in either direction: a measurement and its possible results determine one another.</p>
 <p>The family of non-trivial Hermitian roots is one observable for each point of $S^{2}$. The eigenvalues never change; only the eigenbasis does. The axis of the measurement is a line, so the observable is an oriented axis, and the antipodal point is the same pair of projectors with the two outcomes exchanged.</p>

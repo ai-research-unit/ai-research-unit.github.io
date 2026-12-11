@@ -326,7 +326,7 @@ $$</p>
 \tilde\Pi_{\mathrm{id},-}=\frac{\vec Q^*\vec Q}{2\langle\vec Q\rangle_*},\qquad
 \vec\Pi_{\mathrm{nil},+}=\frac{\vec Q^*}{2\langle\vec Q\rangle_*}.
 $$</p>
-<p>Then $\tilde\Pi_{\mathrm{id},\pm}$ are the <strong>support idempotents</strong>: Hermitian idempotents with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$, and</p>
+<p>Then $\tilde\Pi_{\mathrm{id},\pm}$ are the <strong>support idempotents</strong>: Hermitian idempotents with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, and</p>
 <p>$$
 \tilde\Pi_{\mathrm{id},+}\vec Q=\vec Q,\qquad
 \vec Q\tilde\Pi_{\mathrm{id},-}=\vec Q,\qquad
@@ -406,8 +406,8 @@ $$</p>
 \tilde Q\vec\Pi_{\mathrm{nil},-}=Q_t\vec\Pi_{\mathrm{nil},-},
 $$</p>
 <p>$$
-\tilde Q\tilde\Pi_{\mathrm{id},-}=Q_t\tilde\Pi_{\mathrm{id},-+}\vec\Pi_{\mathrm{nil},-},\qquad
-\tilde Q\vec\Pi_{\mathrm{nil},+}=Q_t\vec\Pi_{\mathrm{nil},++}\tilde\Pi_{\mathrm{id},+}.
+\tilde Q\tilde\Pi_{\mathrm{id},-}=Q_t\tilde\Pi_{\mathrm{id},-}+\vec\Pi_{\mathrm{nil},-},\qquad
+\tilde Q\vec\Pi_{\mathrm{nil},+}=Q_t\vec\Pi_{\mathrm{nil},+}+\tilde\Pi_{\mathrm{id},+}.
 $$</p>
 <p>The first pair is diagonal, and the second pair gives the superdiagonal entry one in each chain. ∎</p>
 <p>The multiplication of the four basis vectors is the table. The row is the left factor and the column is the right factor.</p>
@@ -467,15 +467,15 @@ $$</p>
 <p>In the order $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-},\vec\Pi_{\mathrm{nil},+})$ it is $\operatorname{diag}(J_2(Q_t),J_2(Q_t))$.</p>
 <p><em>Proof.</em> The actions are</p>
 <p>$$
-\tilde\Pi_{\mathrm{id},+}\tilde Q=Q_t\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-},\qquad
+\tilde\Pi_{\mathrm{id},+}\tilde Q=Q_t\tilde\Pi_{\mathrm{id},+}+\vec\Pi_{\mathrm{nil},-},\qquad
 \vec\Pi_{\mathrm{nil},-}\tilde Q=Q_t\vec\Pi_{\mathrm{nil},-},
 $$</p>
 <p>$$
-\vec\Pi_{\mathrm{nil},+}\tilde Q=Q_t\vec\Pi_{\mathrm{nil},++}\tilde\Pi_{\mathrm{id},-},\qquad
+\vec\Pi_{\mathrm{nil},+}\tilde Q=Q_t\vec\Pi_{\mathrm{nil},+}+\tilde\Pi_{\mathrm{id},-},\qquad
 \tilde\Pi_{\mathrm{id},-}\tilde Q=Q_t\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p>The two chains are $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},+})$ and $(\tilde\Pi_{\mathrm{id},-},\vec\Pi_{\mathrm{nil},+})$. ∎</p>
-<p><strong>Remark (no simultaneous Jordan basis).</strong> If one basis put both $L_{\tilde Q}$ and $R_{\tilde Q}$ in Jordan form, both would be $\operatorname{diag}(J_2(Q_t),J_2(Q_t))$, since the Jordan form of a single eigenvalue with two blocks of size two is unique, hence $L_{\tilde Q}=R_{\tilde Q}$. But $L_{\tilde Q}\tilde\Pi_{\mathrm{id},+}=Q_t\tilde\Pi_{\mathrm{id},+}$ while $R_{\tilde Q}\tilde\Pi_{\mathrm{id},+}=Q_t\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-}$. The two actions have different chain pairings and no common Jordan form.</p>
+<p><strong>Remark (no simultaneous Jordan basis).</strong> If one basis put both $L_{\tilde Q}$ and $R_{\tilde Q}$ in Jordan form, both would be $\operatorname{diag}(J_2(Q_t),J_2(Q_t))$, since the Jordan form of a single eigenvalue with two blocks of size two is unique, hence $L_{\tilde Q}=R_{\tilde Q}$. But $L_{\tilde Q}\tilde\Pi_{\mathrm{id},+}=Q_t\tilde\Pi_{\mathrm{id},+}$ while $R_{\tilde Q}\tilde\Pi_{\mathrm{id},+}=Q_t\tilde\Pi_{\mathrm{id},+}+\vec\Pi_{\mathrm{nil},-}$. The two actions have different chain pairings and no common Jordan form.</p>
 <h3 id="the-22-matrix-model">The 2×2 Matrix Model</h3>
 <p>Assign the four vectors, in the corner order, to the matrix units by</p>
 <p>$$
@@ -496,7 +496,7 @@ $$</p>
 <p><strong>The Jordan basis is a coordinate system: every element has one expansion, and the coordinates multiply as matrices.</strong></p>
 <p><strong>Theorem (expansion).</strong> Every $\tilde X\in\mathbb{B}$ has a unique expansion</p>
 <p>$$
-\tilde X=X_{11}\tilde\Pi_{\mathrm{id},++X}{}_{12}\vec\Pi_{\mathrm{nil},-+X}{}_{21}\vec\Pi_{\mathrm{nil},++X}{}_{22}\tilde\Pi_{\mathrm{id},-},
+\tilde X=X_{11}\tilde\Pi_{\mathrm{id},+}+X_{12}\vec\Pi_{\mathrm{nil},-}+X_{21}\vec\Pi_{\mathrm{nil},+}+X_{22}\tilde\Pi_{\mathrm{id},-},
 $$</p>
 <p>and the map $\tilde X\mapsto\mathsf M_2^{\tilde Q}(\tilde X)$ is an algebra isomorphism onto $M_2(\mathbb{C})$.</p>
 <p><em>Proof.</em> The four vectors are a basis, and the products are the table of $\mathsf M_2^{\tilde Q}$. ∎</p>
@@ -525,7 +525,7 @@ $$</p>
 $$</p>
 <p>and</p>
 <p>$$
-\tilde Q=\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=\tilde\Pi_{\mathrm{id},+}+\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p>In the chain order $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$,</p>
 <p>$$
@@ -573,8 +573,8 @@ $$</p>
 <p><em>Proof.</em> The products of the table give $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},+}$, and $\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0$; the other side is the same. ∎</p>
 <p><strong>Theorem (the actions on the spinor spaces).</strong> Each $S_\pm$ is invariant under $L_{\tilde Q}$, and $L_{\tilde Q}$ acts on each as one Jordan block $J_2(Q_t)$. The right action preserves $S_-$ and is scalar there, $R_{\tilde Q}|_{S_-}=Q_t\,\mathrm{id}$, but it does not preserve $S_+$:</p>
 <p>$$
-R_{\tilde Q}(\tilde\Pi_{\mathrm{id},+})=Q_t\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-},\qquad
-R_{\tilde Q}(\vec\Pi_{\mathrm{nil},+})=Q_t\vec\Pi_{\mathrm{nil},++}\tilde\Pi_{\mathrm{id},-}.
+R_{\tilde Q}(\tilde\Pi_{\mathrm{id},+})=Q_t\tilde\Pi_{\mathrm{id},+}+\vec\Pi_{\mathrm{nil},-},\qquad
+R_{\tilde Q}(\vec\Pi_{\mathrm{nil},+})=Q_t\vec\Pi_{\mathrm{nil},+}+\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p>In particular the two Peirce copies are the two blocks of the left action, and the right action mixes $S_+$ into $S_++S_-$.</p>
 <p><em>Proof.</em> The left action is the theorem of §<em>The Basis and the Left Action</em> read on the two chains $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ and $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$. The right action is computed in the table. ∎</p>
@@ -596,7 +596,7 @@ $$</p>
 <td>$\mathbb{B}_{++}$</td>
 <td>$S_+$</td>
 <td>$Q_t\tilde\Pi_{\mathrm{id},+}$</td>
-<td>$Q_t\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-}$</td>
+<td>$Q_t\tilde\Pi_{\mathrm{id},+}+\vec\Pi_{\mathrm{nil},-}$</td>
 </tr>
 <tr>
 <td>$\vec\Pi_{\mathrm{nil},-}$</td>
@@ -609,14 +609,14 @@ $$</p>
 <td>$\vec\Pi_{\mathrm{nil},+}$</td>
 <td>$\mathbb{B}_{-+}$</td>
 <td>$S_+$</td>
-<td>$Q_t\vec\Pi_{\mathrm{nil},++}\tilde\Pi_{\mathrm{id},+}$</td>
-<td>$Q_t\vec\Pi_{\mathrm{nil},++}\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$Q_t\vec\Pi_{\mathrm{nil},+}+\tilde\Pi_{\mathrm{id},+}$</td>
+<td>$Q_t\vec\Pi_{\mathrm{nil},+}+\tilde\Pi_{\mathrm{id},-}$</td>
 </tr>
 <tr>
 <td>$\tilde\Pi_{\mathrm{id},-}$</td>
 <td>$\mathbb{B}_{--}$</td>
 <td>$S_-$</td>
-<td>$Q_t\tilde\Pi_{\mathrm{id},-+}\vec\Pi_{\mathrm{nil},-}$</td>
+<td>$Q_t\tilde\Pi_{\mathrm{id},-}+\vec\Pi_{\mathrm{nil},-}$</td>
 <td>$Q_t\tilde\Pi_{\mathrm{id},-}$</td>
 </tr>
 </tbody>
@@ -713,7 +713,7 @@ $$</p>
 <p>$$
 \mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-},\ \vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-})
 $$</p>
-<p>are a basis of $\mathbb{B}$, unique up to the reciprocal rescaling $(\mu,\mu^{-1})$ of the two mixed generators. For $\tilde Q_2\in\mathbb{B}$, let $\mathsf M_{\tilde\Pi_{\mathrm{id}}}(\tilde Q_2)=(p_{ij})$ be its Peirce matrix in this basis, so that $\tilde Q_2=p_{11}\tilde\Pi_{\mathrm{id},++p}{}_{12}\vec\Pi_{\mathrm{nil},-+p}{}_{21}\vec\Pi_{\mathrm{nil},++p}{}_{22}\tilde\Pi_{\mathrm{id},-}$. For the standard pair $\mathsf M_{\tilde\Pi_{\mathrm{id}}}$ is the model $\mathsf M_2$ of §<em>The Peirce Coordinates and the Matrix Model</em>.</p>
+<p>are a basis of $\mathbb{B}$, unique up to the reciprocal rescaling $(\mu,\mu^{-1})$ of the two mixed generators. For $\tilde Q_2\in\mathbb{B}$, let $\mathsf M_{\tilde\Pi_{\mathrm{id}}}(\tilde Q_2)=(p_{ij})$ be its Peirce matrix in this basis, so that $\tilde Q_2=p_{11}\tilde\Pi_{\mathrm{id},+}+p_{12}\vec\Pi_{\mathrm{nil},-}+p_{21}\vec\Pi_{\mathrm{nil},+}+p_{22}\tilde\Pi_{\mathrm{id},-}$. For the standard pair $\mathsf M_{\tilde\Pi_{\mathrm{id}}}$ is the model $\mathsf M_2$ of §<em>The Peirce Coordinates and the Matrix Model</em>.</p>
 <p>Both sector articles use a basis of this shape. They differ only in the pair, and the pair is visible in the matrix of the element. Write $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, and put $B^2=Q_x^2+Q_y^2+Q_z^2$. Write $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ for the two minimal left ideals, and split the four basis vectors into the couples $\mathcal{C}_+=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ and $\mathcal{C}_-=(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -735,7 +735,7 @@ $$</p>
 <td>relation to $\tilde Q$</td>
 <td>none required</td>
 <td>$[\tilde\Pi_{\mathrm{id},\pm},\tilde Q]=0$</td>
-<td>$\tilde Q\tilde\Pi_{\mathrm{id},+}=Q_t\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},+}\tilde Q=Q_t\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-}$</td>
+<td>$\tilde Q\tilde\Pi_{\mathrm{id},+}=Q_t\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},+}\tilde Q=Q_t\tilde\Pi_{\mathrm{id},+}+\vec\Pi_{\mathrm{nil},-}$</td>
 </tr>
 <tr>
 <td>Peirce matrix $\mathsf M_{\tilde\Pi_{\mathrm{id}}}(\tilde Q)$</td>
@@ -772,7 +772,7 @@ $$</p>
 <p>Here $\lambda_\pm=Q_t\pm iB$ are the two eigenvalues, $J_2(Q_t)=\begin{pmatrix}Q_t&amp;1\\0&amp;Q_t\end{pmatrix}$ is the Jordan block of the repeated eigenvalue.</p>
 <p><strong>The rigidity applies to all three columns.</strong> By §<em>Systems of Matrix Units</em> of <em>The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</em>, every pair of primitive orthogonal idempotents summing to $e_t$ is the image of the standard pair under an inner automorphism. The pairs are therefore conjugate, and the three columns are not three decompositions of different kinds: what changes from one column to the next is the position of the element in the decomposition, not the decomposition itself. The regular pair commutes with $\tilde Q$; the support pair does not; on the scalar line every pair commutes.</p>
 <p><strong>The regular case.</strong> For $B^2\neq0$ the pair is the spectral pair of $\tilde Q$. It satisfies $[\tilde\Pi_{\mathrm{id},\pm},\tilde Q]=0$, so $\mathsf M_{\tilde\Pi_{\mathrm{id}}}(\tilde Q)=\operatorname{diag}(\lambda_+,\lambda_-)$ and each couple is a pair of eigenvectors. The basis $\mathcal{P}$ is the eigenbasis $\mathcal{B}(\tilde Q)$ of <em>The Eigenbasis of a Spectrally Regular Biquaternion</em>; the reciprocal freedom is fixed there by the normalisation of the mixed generators.</p>
-<p><strong>The degenerate case.</strong> For $B^2=0$ and $\vec Q\neq0$ the root is gone, and an adapted frame supplies the pair. The pair is still complete, orthogonal and primitive, so the four corners and the basis are the general Peirce data. What changes is the Peirce matrix: $\mathsf M_{\tilde\Pi_{\mathrm{id}}}(\tilde Q)=J_2(Q_t)$, with $\tilde Q\tilde\Pi_{\mathrm{id},+}=Q_t\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},+}\tilde Q=Q_t\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-}$. Each couple is a single Jordan chain rather than a pair of eigenvectors. The basis is the Jordan basis $\mathcal{J}(\tilde Q)$ of §<em>The Jordan Basis</em>; the reciprocal freedom is fixed there by $\vec\Pi_{\mathrm{nil},-}=\vec Q$.</p>
+<p><strong>The degenerate case.</strong> For $B^2=0$ and $\vec Q\neq0$ the root is gone, and an adapted frame supplies the pair. The pair is still complete, orthogonal and primitive, so the four corners and the basis are the general Peirce data. What changes is the Peirce matrix: $\mathsf M_{\tilde\Pi_{\mathrm{id}}}(\tilde Q)=J_2(Q_t)$, with $\tilde Q\tilde\Pi_{\mathrm{id},+}=Q_t\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},+}\tilde Q=Q_t\tilde\Pi_{\mathrm{id},+}+\vec\Pi_{\mathrm{nil},-}$. Each couple is a single Jordan chain rather than a pair of eigenvectors. The basis is the Jordan basis $\mathcal{J}(\tilde Q)$ of §<em>The Jordan Basis</em>; the reciprocal freedom is fixed there by $\vec\Pi_{\mathrm{nil},-}=\vec Q$.</p>
 <p><strong>The scalar line.</strong> For $\vec Q=0$ the element is $\tilde Q=Q_te_t$ and central. Every pair commutes with it, $\mathsf M_{\tilde\Pi_{\mathrm{id}}}(\tilde Q)=Q_tI$, and every couple is a pair of eigenvectors. No pair is distinguished and no basis is canonical: every basis of $\mathbb{B}$ is an eigenbasis.</p>
 <h2 id="summary">Summary</h2>
 <p>The spectrally degenerate sector is the set $\mathcal S=\{B^2=0\}$ on which the two eigenvalues of a biquaternion coincide. It is a complex cone of complex dimension three and real dimension six, the product of the scalar line and the isotropic cone of the vector subspace, singular exactly along the scalar line and smooth off it. It is connected, closed, of empty interior, and it is the boundary of the sector on which the eigenbasis exists; it is also the domain of the Jordan basis.</p>

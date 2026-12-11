@@ -89,7 +89,7 @@ $$</p>
 \qquad
 \tilde Q\tilde\Pi_{\mathrm{id},-}=\lambda_-\tilde\Pi_{\mathrm{id},-}.
 $$</p>
-<p>The eight cases cover five spectrally regular elements with $B\neq0$, two spectrally degenerate elements with $B=0$ and $\vec Q\neq0$, and the scalar $e_t$. In the tables, <em>distinct</em> names the spectrally regular regime, and <em>Jordan</em> and <em>scalar</em> name the two spectrally degenerate regimes. In the eigenbasis a general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}$, with the matrix $\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}$; its two columns are the two spinors.</p>
+<p>The eight cases cover five spectrally regular elements with $B\neq0$, two spectrally degenerate elements with $B=0$ and $\vec Q\neq0$, and the scalar $e_t$. In the tables, <em>distinct</em> names the spectrally regular regime, and <em>Jordan</em> and <em>scalar</em> name the two spectrally degenerate regimes. In the eigenbasis a general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$, with the matrix $\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}$; its two columns are the two spinors.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -191,7 +191,7 @@ $$</p>
 \qquad
 \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,
 \qquad
-\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t.
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t.
 $$</p>
 <p>For every $\tilde Q$ with $B\neq0$,</p>
 <p>$$
@@ -201,12 +201,12 @@ $$</p>
 $$</p>
 <p>and the eigenvalue decomposition is</p>
 <p>$$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p>The swap $B\mapsto-B$ exchanges $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ and the two eigenvalues. The decomposition is unique up to this exchange.</p>
 <p><strong>Check.</strong> For $\tilde Q=(1+i)e_t+\vec e_x+i\vec e_y+\vec e_z$, $B=1$, $\vec U=\vec e_x+i\vec e_y+\vec e_z$ and $\vec{Ζ}=-i\vec e_x+\vec e_y-i\vec e_z$, so $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\pm\vec{Ζ})$ and
 $$
-(1+i)e_t+\vec e_x+i\vec e_y+\vec e_z=(1+2i)\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}.
+(1+i)e_t+\vec e_x+i\vec e_y+\vec e_z=(1+2i)\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}.
 $$
 The scalar-vector form confirms it: $\frac{\lambda_++\lambda_-}{2}e_t+\frac{\lambda_+-\lambda_-}{2}\vec{Ζ}=(1+i)e_t+i\vec{Ζ}=\tilde Q$.</p>
 <h3 id="the-peirce-corners-and-the-nilpotents">The Peirce Corners and the Nilpotents</h3>
@@ -348,17 +348,17 @@ $$</p>
 <h3 id="spinors-and-the-math135-model">Spinors and the $2\times2$ Model</h3>
 <p>A spinor of the first Peirce copy is an element of $S_+$,</p>
 <p>$$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+},
 \qquad
 Q_{2,11},Q_{2,21}\in\mathbb{C},
 $$</p>
 <p>with coordinates $(Q_{2,11},Q_{2,21})$, the first column of the matrix. Under multiplication by $\tilde Q$,</p>
 <p>$$
-\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},++}\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},+}.
+\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},+}+\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},+}.
 $$</p>
 <p>A spinor of the second Peirce copy is an element of $S_-$,</p>
 <p>$$
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-},
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
 \qquad
 Q_{2,12},Q_{2,22}\in\mathbb{C},
 $$</p>
@@ -367,7 +367,7 @@ $$</p>
 \tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p>The same diagonal matrix $\operatorname{diag}(\lambda_+,\lambda_-)$ acts on the coordinates of both spinor spaces.</p>
-<p>Every element of $\mathbb{B}$ splits as $\tilde Q_2=\tilde Q_2\tilde\Pi_{\mathrm{id},++}\tilde Q_2\tilde\Pi_{\mathrm{id},-}$, a spinor of the first Peirce copy plus a spinor of the second Peirce copy. A general element is therefore a pair of spinors, not a spinor.</p>
+<p>Every element of $\mathbb{B}$ splits as $\tilde Q_2=\tilde Q_2\tilde\Pi_{\mathrm{id},+}+\tilde Q_2\tilde\Pi_{\mathrm{id},-}$, a spinor of the first Peirce copy plus a spinor of the second Peirce copy. A general element is therefore a pair of spinors, not a spinor.</p>
 <p>The assignment</p>
 <p>$$
 \tilde\Pi_{\mathrm{id},+}\longmapsto E_{11},
@@ -380,7 +380,7 @@ $$</p>
 $$</p>
 <p>gives the eigenbasis model $\mathsf M_2^Q$. For a general element</p>
 <p>$$
-\tilde Q_2=a_{11}\tilde\Pi_{\mathrm{id},++a}{}_{12}\vec\Pi_{\mathrm{nil},-+a}{}_{21}\vec\Pi_{\mathrm{nil},++a}{}_{22}\tilde\Pi_{\mathrm{id},-},
+\tilde Q_2=a_{11}\tilde\Pi_{\mathrm{id},+}+a_{12}\vec\Pi_{\mathrm{nil},-}+a_{21}\vec\Pi_{\mathrm{nil},+}+a_{22}\tilde\Pi_{\mathrm{id},-},
 $$</p>
 <p>the matrix is</p>
 <p>$$
@@ -541,7 +541,7 @@ $$</p>
 \qquad
 \tilde Q\tilde\Pi_{\mathrm{id},-}=-i\tilde\Pi_{\mathrm{id},-},
 \qquad
-\tilde Q=i\tilde\Pi_{\mathrm{id},+-i}\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=i\tilde\Pi_{\mathrm{id},+}-i}\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p><strong>Nilpotents.</strong> The shared solution of §<em>The Method</em> gives</p>
 <p>$$
@@ -585,15 +585,15 @@ $$</p>
 <p>$$
 \mathsf M_2^Q(\tilde Q)=\operatorname{diag}(i,-i).
 $$</p>
-<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
+<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
 $$
 \mathsf M_2^Q(\tilde Q_2)=\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}
 $$
 in the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$. Its two columns are the two spinors:
 $$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
 \qquad
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
 $$
 with matrices
 $$
@@ -677,7 +677,7 @@ $$</p>
 $$</p>
 <p>Therefore</p>
 <p>$$
-\tilde Q=\frac{1+i}{\sqrt2}\tilde\Pi_{\mathrm{id},++}\frac{1-i}{\sqrt2}\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=\frac{1+i}{\sqrt2}\tilde\Pi_{\mathrm{id},+}+\frac{1-i}{\sqrt2}\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p><strong>The eigenbasis.</strong> The basis is again</p>
 <p>$$
@@ -692,15 +692,15 @@ $$</p>
 \mathsf M_2^Q(\tilde Q)=
 \operatorname{diag}\left(\frac{1+i}{\sqrt2},\frac{1-i}{\sqrt2}\right).
 $$</p>
-<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
+<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
 $$
 \mathsf M_2^Q(\tilde Q_2)=\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}
 $$
 in the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$. Its two columns are the two spinors:
 $$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
 \qquad
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
 $$
 with matrices
 $$
@@ -785,7 +785,7 @@ $$</p>
 $$</p>
 <p>and</p>
 <p>$$
-\tilde Q=(\sqrt2-1)\tilde\Pi_{\mathrm{id},++}(\sqrt2+1)\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=(\sqrt2-1)\tilde\Pi_{\mathrm{id},+}+(\sqrt2+1)\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p><strong>Nilpotents.</strong> The nilpotents are the shared pair</p>
 <p>$$
@@ -801,15 +801,15 @@ $$</p>
 <p>$$
 \mathsf M_2^Q(\tilde Q)=\operatorname{diag}(\sqrt2-1,\sqrt2+1).
 $$</p>
-<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
+<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
 $$
 \mathsf M_2^Q(\tilde Q_2)=\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}
 $$
 in the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$. Its two columns are the two spinors:
 $$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
 \qquad
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
 $$
 with matrices
 $$
@@ -893,7 +893,7 @@ $$</p>
 $$</p>
 <p>and</p>
 <p>$$
-\tilde Q=a(1+i)\tilde\Pi_{\mathrm{id},++b}(1-i)\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=a(1+i)\tilde\Pi_{\mathrm{id},+}+b}(1-i)\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p><strong>Nilpotents.</strong> The shared pair is</p>
 <p>$$
@@ -909,15 +909,15 @@ $$</p>
 <p>$$
 \mathsf M_2^Q(\tilde Q)=\operatorname{diag}\bigl(a(1+i),b(1-i)\bigr).
 $$</p>
-<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
+<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
 $$
 \mathsf M_2^Q(\tilde Q_2)=\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}
 $$
 in the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$. Its two columns are the two spinors:
 $$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
 \qquad
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
 $$
 with matrices
 $$
@@ -1086,7 +1086,7 @@ $$</p>
 $$</p>
 <p>The decomposition is</p>
 <p>$$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p><strong>Nilpotents.</strong> Choose the transverse pure element</p>
 <p>$$
@@ -1134,15 +1134,15 @@ $$</p>
 <p>$$
 \mathsf M_2^Q(\tilde Q)=\operatorname{diag}(\lambda_+,\lambda_-).
 $$</p>
-<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,21}\vec\Pi_{\mathrm{nil},++Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
+<p><strong>Spinors.</strong> A general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$, with matrix
 $$
 \mathsf M_2^Q(\tilde Q_2)=\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}
 $$
 in the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$. Its two columns are the two spinors:
 $$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++Q}{}_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\begin{pmatrix}Q_{2,11}\\Q_{2,21}\end{pmatrix},
 \qquad
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+Q}{}_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\begin{pmatrix}Q_{2,12}\\Q_{2,22}\end{pmatrix},
 $$
 with matrices
 $$

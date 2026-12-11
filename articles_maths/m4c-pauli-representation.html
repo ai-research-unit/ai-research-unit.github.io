@@ -119,8 +119,8 @@ $$
 $$
 and they sum to the unit and differ by the root:
 $$
-\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t,\qquad
-\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}=\vec{Ζ} .
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad
+\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=\vec{Ζ} .
 $$
 Each is a non-central idempotent, and the pair is the standard pair of the matrix model.</p>
 <p><strong>Why the root produces the frame.</strong> An idempotent of the form $(e_t+\vec{Ζ})/2$ with $\vec{Ζ}^2=e_t$ is determined by its root. The two idempotents are the two spectral projections of the root, and the root is recovered as their difference. The construction uses only the multiplication table and the choice of the square root; it uses no coordinates beyond that choice. The direction of the root is the only asymmetry in the frame.</p>
@@ -158,7 +158,7 @@ $$
 The two mixed units are nilpotent, and each pair multiplies to one of the idempotents. No coefficient and no imaginary unit appears in the table: it is the Peirce table of the standard pair, in the order above, and it is the only input of the two families below.</p>
 <p><strong>The coordinates.</strong> An element written in the frame is
 $$
-\tilde Q=P_+\tilde\Pi_{\mathrm{id},++X}{}_+\vec\Pi_{\mathrm{nil},++X}{}_-\vec\Pi_{\mathrm{nil},-+P}{}_-\tilde\Pi_{\mathrm{id},-},
+\tilde Q=P_+\tilde\Pi_{\mathrm{id},+}+X_{+}\vec\Pi_{\mathrm{nil},+}+X_{-}\vec\Pi_{\mathrm{nil},-}+P_{-}\tilde\Pi_{\mathrm{id},-},
 \qquad P_\pm,X_\pm\in\mathbb{C}.
 $$
 The four Peirce coordinates are the entries of the $2\times2$ image,
@@ -434,7 +434,7 @@ C_{\Pi}=
 \tilde\Pi_{\mathrm{id},-}=\tfrac12\bigl(e_t-i\vec e_z\bigr).
 \end{array}
 $$
-The four vectors are printed at the frame's root $i\vec e_z$, and that is the frame's choice: at a state's own axis, the preferred spatial direction $\vec u_{\mathrm r}$, they are $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and $\tfrac12(i\vec u_{\mathrm{r}1}\mp\vec u_{\mathrm{r}2})$, with $\vec e_z,\vec e_x,\vec e_y$ the worked example.</p>
+The four vectors are printed at the frame's root $i\vec e_z$, and that is the frame's choice: at a state's own axis, the particular spatial direction $\vec u_{\mathrm r}$, they are $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and $\tfrac12(i\vec u_{\mathrm{r}1}\mp\vec u_{\mathrm{r}2})$, with $\vec e_z,\vec e_x,\vec e_y$ the worked example.</p>
 <p>The $k$-th column of $C_{\Pi}$ is the coordinate column of the $k$-th frame vector: $(1,0,0,i)/2$ for $\tilde\Pi_{\mathrm{id},+}$, $(0,i,1,0)/2$ for $\vec\Pi_{\mathrm{nil},+}$, $(0,i,-1,0)/2$ for $\vec\Pi_{\mathrm{nil},-}$ and $(1,0,0,-i)/2$ for $\tilde\Pi_{\mathrm{id},-}$.</p>
 <p><strong>The axf basis over the $\tau$ basis.</strong> The columns are the four units, in the axis-free order:
 $$
@@ -447,10 +447,10 @@ C_{\Pi}^{-1}=
 \end{pmatrix},
 \qquad
 \begin{array}{l}
-e_t=\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-},\\[2pt]
-\vec e_x=-i\vec\Pi_{\mathrm{nil},+-i}\vec\Pi_{\mathrm{nil},-},\\[2pt]
-\vec e_y=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-},\\[2pt]
-\vec e_z=-i\tilde\Pi_{\mathrm{id},++i}\tilde\Pi_{\mathrm{id},-}.
+e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-},\\[2pt]
+\vec e_x=-i\vec\Pi_{\mathrm{nil},+}-i}\vec\Pi_{\mathrm{nil},-},\\[2pt]
+\vec e_y=\vec\Pi_{\mathrm{nil},-}-\vec\Pi_{\mathrm{nil},+},\\[2pt]
+\vec e_z=-i\tilde\Pi_{\mathrm{id},+}+i}\tilde\Pi_{\mathrm{id},-}.
 \end{array}
 $$
 The $k$-th column of $C_{\Pi}^{-1}$ is the coordinate column of the $k$-th unit: $(1,0,0,1)$ for $e_t$, $(0,-i,-i,0)$ for $\vec e_x$, $(0,1,-1,0)$ for $\vec e_y$ and $(-i,0,0,i)$ for $\vec e_z$. Each unit is a combination of two frame vectors and each frame vector a combination of two units, so the two arrays have two nonzeros in every row and in every column.</p>
@@ -662,7 +662,7 @@ and $C_{\Pi}^{-1}L_{\mathrm{axf}}(\tilde Q)C_{\Pi}$ returns the first. The block
 <p><strong>(b) The entries lie in $\mathbb{Z}[i]$.</strong> Every entry of the sixteen is $0$, $+1$, $-1$, $+i$ or $-i$; no other complex number appears.</p>
 <p><strong>(c) They are unitary.</strong> Each satisfies $M^{\dagger}M=\mathrm I_4$, so the left family lies in $U(4)$ and so does the right family.</p>
 <p><strong>(d) The display is a tensor product.</strong> $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $R(\tilde Q)=\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$, the left action on the second factor and the right action on the first.</p>
-<p><strong>(e) The idempotents are frame vectors.</strong> $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are the first and the fourth vectors, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}=e_t$; the frame is adapted to the decomposition that the element itself produces.</p>
+<p><strong>(e) The idempotents are frame vectors.</strong> $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are the first and the fourth vectors, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$; the frame is adapted to the decomposition that the element itself produces.</p>
 <p><strong>(f) The off-diagonal slots are lines.</strong> $\vec\Pi_{\mathrm{nil},+}$ spans the one-dimensional space $\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},-}$ spans $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$, and both are nilpotent.</p>
 <p><strong>(g) The stitch is a pure swap.</strong> $R(\tilde Q)=\mathsf P L(\tilde Q)^{\mathsf T}\mathsf P$ with $\mathsf P^2=\mathrm I_4$: no signs and no diagonal factor.</p>
 <p><strong>(h) The switch is half a swap.</strong> The Gram matrix of the plain product in this frame is $\tfrac12\mathsf P$, so $C_{\Pi}^{\mathsf T}DC_{\Pi}=\tfrac12\mathsf P$ and the two frames differ by a swap and a factor two.</p>
@@ -685,11 +685,11 @@ one complex equation in three complex unknowns: a two-parameter family, of real 
 <p><strong>Any other root loses the sparsity.</strong> Take a root with two nonzero coordinates, for example $i(\vec e_x+\vec e_y)/\sqrt2$. Its idempotent $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i(a_x\vec e_x+a_y\vec e_y+a_z\vec e_z))$ has three nonzero coordinates in the coefficient basis, so the change matrix $C$ from the standard frame to this one is not monomial, and neither is its inverse. The sixteen arrays are then $C^{-1}L_{\mathrm{pau},e_\mu}C$ and $C^{-1}R_{\mathrm{pau},e_\nu}C$, and their entries leave $\{0,\pm1,\pm i\}$: the coefficients of $C$ and of $C^{-1}$ are carried into the product. The sparsity of §<em>What the Peirce Frame Makes Simple</em> therefore belongs to the six coordinate roots and not to the Peirce construction itself.</p>
 <p><strong>Every frame with two idempotents is a root frame.</strong> Suppose a frame contains two orthogonal idempotents summing to $e_t$. Their difference is
 $$
-\vec{Ζ}=2\tilde\Pi_{\mathrm{id},+-e}{}_t,
+\vec{Ζ}=2\tilde\Pi_{\mathrm{id},+}-e_{t},
 $$
 whose scalar part is $2\cdot\tfrac12-1=0$, so it is a vector, and
 $$
-\vec{Ζ}^2=4\tilde\Pi_{\mathrm{id},+-4}\tilde\Pi_{\mathrm{id},++e}{}_t=e_t,
+\vec{Ζ}^2=4\tilde\Pi_{\mathrm{id},+}-4}\tilde\Pi_{\mathrm{id},+}+e_{t}=e_t,
 $$
 so it is a root. Hence such a frame is a Peirce frame of some root, and no frame outside this family carries the idempotents of the element. The choice of the frame is the choice of a root, and there is nothing else to choose.</p>
 <p><strong>What the choice costs.</strong> The root picks a direction, and the frame is not unique: there are as many Peirce frames as roots, and they are all conjugate to one another (§<em>Every Frame Is a Conjugate of This One</em>). What singles out $i\vec e_z$ is not the algebra but the display: the coordinate roots are the ones whose frames have the monomial left matrices, the six of them give one frame up to relabelling, and $i\vec e_z$ is the one that <em>Matrix Representations Conventions</em> fixes.</p>
@@ -1017,7 +1017,7 @@ of real dimensions $2+6$, $4+4$ and $4+4$. The first is the scalar–vector spli
 <p><strong>What the table does not decide.</strong> It does not name a preferred representation and it does not compare elements: a row is a property of an array, and an array is a display of an operator in a frame. The two frames display the same operators, related by the Peirce change $C_{\Pi}$ of §<em>The Switch to the Axis-Free Matrices</em>, and each row says what one display makes visible and the other does not.</p>
 <h2 id="summary">Summary</h2>
 <p>The standard Peirce frame is built from the root $\vec{Ζ}=i\vec e_z$, whose square is $e_t$. The two idempotents are $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$, the two mixed units are $\vec\Pi_{\mathrm{nil},\pm}=(i\vec e_x\pm\vec e_y)/2$, and the frame is $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$. The root is the only choice made: it fixes the idempotents, the frame is fixed by them up to the scale of the mixed units, and the roots form a two-parameter family, of which the six coordinate roots give the three coordinate frames up to relabelling and the exchange of the idempotents.</p>
-<p>The left matrix is $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and the right matrix is $\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$. The four left matrices and the four right matrices are monomial, with entries $0,\pm1,\pm i$, unitary, of determinant one; each family is a basis of its copy. The stitch between the two matrices is $R(\tilde Q)=\mathsf P L(\tilde Q)^{\mathsf T}\mathsf P$, a pure swap with no signs, and the switch from the coefficient basis is $L=C_{\Pi}^{-1}L_{\mathrm{axf}}C_{\Pi}$, $R=C_{\Pi}^{-1}R_{\mathrm{axf}}C_{\Pi}$, with $\det C_{\Pi}=-\tfrac14$ and $C_{\Pi}^{\mathsf T}DC_{\Pi}=\tfrac12\mathsf P$. The switch itself is one matrix and its inverse, in four columns each, and it splits into two $2\times2$ blocks: the idempotents in the plane of $e_t,\vec e_z$, the nilpotents in the plane of $\vec e_x,\vec e_y$, the two planes never mixed. The columns of $C_{\Pi}^{-1}$ read the other way give $e_t=\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},-}$, $\vec e_x=-i(\vec\Pi_{\mathrm{nil},++}\vec\Pi_{\mathrm{nil},-})$, $\vec e_y=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$, $\vec e_z=i(\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},+})$, and the coefficient columns change by $q_e=C_{\Pi}p$, $p=C_{\Pi}^{-1}q_e$.</p>
+<p>The left matrix is $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and the right matrix is $\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$. The four left matrices and the four right matrices are monomial, with entries $0,\pm1,\pm i$, unitary, of determinant one; each family is a basis of its copy. The stitch between the two matrices is $R(\tilde Q)=\mathsf P L(\tilde Q)^{\mathsf T}\mathsf P$, a pure swap with no signs, and the switch from the coefficient basis is $L=C_{\Pi}^{-1}L_{\mathrm{axf}}C_{\Pi}$, $R=C_{\Pi}^{-1}R_{\mathrm{axf}}C_{\Pi}$, with $\det C_{\Pi}=-\tfrac14$ and $C_{\Pi}^{\mathsf T}DC_{\Pi}=\tfrac12\mathsf P$. The switch itself is one matrix and its inverse, in four columns each, and it splits into two $2\times2$ blocks: the idempotents in the plane of $e_t,\vec e_z$, the nilpotents in the plane of $\vec e_x,\vec e_y$, the two planes never mixed. The columns of $C_{\Pi}^{-1}$ read the other way give $e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$, $\vec e_x=-i(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-})$, $\vec e_y=\vec\Pi_{\mathrm{nil},-}-\vec\Pi_{\mathrm{nil},+}$, $\vec e_z=i(\tilde\Pi_{\mathrm{id},-}-\tilde\Pi_{\mathrm{id},+})$, and the coefficient columns change by $q_e=C_{\Pi}p$, $p=C_{\Pi}^{-1}q_e$.</p>
 <p>The trace is $4Q_t$, the determinant is $\langle\tilde Q\rangle_{\natural}^2$, and the eigenvalues are $Q_t\pm iB$, each twice. The six subspaces are the scalar, traceless, quaternion-shaped, anti-quaternion-shaped, Hermitian and anti-Hermitian matrices of the image, of real dimensions $2,6,4,4,4,4$, with the traces and determinants of the table of §<em>The Six Subspaces</em>.</p>
 <p>The sixteen products $L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$, the coefficient matrix $c(M)$ and the length $\ell(M)=\operatorname{rank}c(M)$ are the subject of the companion article <em>$M_4(\mathbb{C})$ Pauli Representation : Operators</em>, together with the congruence that makes the length survive a change of element basis.</p>
 <p>The comparison of §<em>The Comparison Table</em> closes the article: no frame says yes in every row, the Peirce frame trades realness and sparsity for the tensor display and the idempotents, and the trace, the determinant, the spectrum and the rank are the same in every frame because they are properties of the element.</p>

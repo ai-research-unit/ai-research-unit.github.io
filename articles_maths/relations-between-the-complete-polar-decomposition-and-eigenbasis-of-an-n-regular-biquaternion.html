@@ -77,7 +77,7 @@
 <p>The dictionary is therefore one dictionary with two shapes. Off the wall it is a two-step map: eigenvalues first, eigenprojections second. On the wall the first step collapses to $Q_t\mapsto(Q_t,\varepsilon)$ and the second step carries everything else. The constant part, across the wall, is the scalar factor $\varrho e^{i\theta_{\mathrm{pha}}}$: it is read from the reduced product in both cases, because $\lambda_+\lambda_-=N$ off the wall and $N=Q_t^2$ on it.</p>
 <p>The algebra is that of <em>The Complete Polar Decomposition of an N-Regular Biquaternion</em> for the word and the Cartan decomposition, and that of <em>The Biquaternion Eigenvalue Decomposition</em> and <em>The Spectrum of a Biquaternion</em> for the spectral side. The Jordan chain on the wall is the one of <em>The Jordan Basis of a Spectrally Degenerate Biquaternion</em>. No proof is repeated from those articles; the Jordan chain is recalled only where the dictionary needs it. The numerical cases are in <em>Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion</em> and in <em>Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an N-Regular Biquaternion</em>.</p>
 <p><strong>The plan.</strong> The two decompositions and their common domain are set out in §<em>The Two Decompositions</em>. §<em>The Dictionary</em> gives the translation in both directions, with the wall's table as its last subsection. §<em>The Regimes</em> lists the six spectral regimes with their polar status, and §<em>The Jordan Reading</em> replaces the eigenbasis by a Jordan chain on the wall. The exponential and the logarithm are treated in §<em>The Exponential and the Logarithm</em>, the two boundaries in §<em>The Boundary</em>, and the matrix form in §<em>The Matrix Picture</em>. §<em>A Worked Example at the Wall</em> computes one defective element in both readings. The summary collects the main results, the dictionary across the three algebras, and what the example shows.</p>
-<p><strong>The preferred-direction reading.</strong> The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in <em>The Preferred Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</em> (<a href="the-preferred-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">link</a>). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.</p>
+<p><strong>The particular-direction reading.</strong> The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in <em>The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</em> (<a href="the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">link</a>). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.</p>
 <h2 id="the-two-decompositions">The Two Decompositions</h2>
 <h3 id="the-eigenvalue-decomposition">The Eigenvalue Decomposition</h3>
 <p>For $\tilde Q=Q_te_t+\vec Q$, the spectrum is</p>
@@ -87,13 +87,13 @@ Q_t-i\bigl(Q_x^2+Q_y^2+Q_z^2\bigr)^{1/2}\Bigr\}.
 $$</p>
 <p>The eigenvalues are distinct exactly when $Q_x^2+Q_y^2+Q_z^2\neq0$. In that case</p>
 <p>$$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-},
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-},
 \qquad
 \tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\pm\vec{Ζ}),
 \qquad
 \vec{Ζ}=-i\vec Q\bigl(Q_x^2+Q_y^2+Q_z^2\bigr)^{-1/2},
 $$</p>
-<p>with $\tilde\Pi_{\mathrm{id},\pm}$ primitive, orthogonal and complete, but noncentral. They depend on $\tilde Q$: they are the two idempotents of the pure root $\vec{Ζ}$, and $\vec{Ζ}=\tilde\Pi_{\mathrm{id},+-}\tilde\Pi_{\mathrm{id},-}$. These are the statements of <em>The Spectrum of a Biquaternion</em>, §<em>The Spectral Criterion</em> and §<em>The Spectral Decomposition</em>.</p>
+<p>with $\tilde\Pi_{\mathrm{id},\pm}$ primitive, orthogonal and complete, but noncentral. They depend on $\tilde Q$: they are the two idempotents of the pure root $\vec{Ζ}$, and $\vec{Ζ}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$. These are the statements of <em>The Spectrum of a Biquaternion</em>, §<em>The Spectral Criterion</em> and §<em>The Spectral Decomposition</em>.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -124,7 +124,7 @@ $$</p>
 </tr>
 <tr>
 <td>Decomposition</td>
-<td>$\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$ in the distinct case</td>
+<td>$\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ in the distinct case</td>
 </tr>
 </tbody>
 </table></div>
@@ -336,12 +336,12 @@ $$</p>
 <tbody>
 <tr>
 <td>$\tilde Q$</td>
-<td>$\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$</td>
 <td>$\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$</td>
 </tr>
 <tr>
 <td>$\tilde U=\tilde Q/(\varrho e^{i\theta_{\mathrm{pha}}})$</td>
-<td>$\bigl(U_t+i(\vec U\cdot\vec U)^{1/2}\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(U_t-i(\vec U\cdot\vec U)^{1/2}\bigr)\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$\bigl(U_t+i(\vec U\cdot\vec U)^{1/2}\bigr)\tilde\Pi_{\mathrm{id},+}+\bigl(U_t-i(\vec U\cdot\vec U)^{1/2}\bigr)\tilde\Pi_{\mathrm{id},-}$</td>
 <td>$\tilde U_{\mathrm b}\tilde u_{\mathrm r}$</td>
 </tr>
 <tr>
@@ -590,13 +590,13 @@ $$</p>
 <tr>
 <td>$\tilde U$</td>
 <td>$\tilde U_{\mathrm b}\tilde u_{\mathrm r}$</td>
-<td>$\bigl(U_t+iD\bigr)\tilde\Pi_{\mathrm{id},++}\bigl(U_t-iD\bigr)\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$\bigl(U_t+iD\bigr)\tilde\Pi_{\mathrm{id},+}+\bigl(U_t-iD\bigr)\tilde\Pi_{\mathrm{id},-}$</td>
 <td>$U_t\pm iD$</td>
 </tr>
 <tr>
 <td>$\tilde Q$</td>
 <td>$\varrho e^{i\theta_{\mathrm{pha}}}\tilde U$</td>
-<td>$\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$</td>
 <td>$\lambda_\pm$</td>
 </tr>
 </tbody>
@@ -634,7 +634,7 @@ $$</p>
 <p>and</p>
 <p>$$
 \tilde Q=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U
-=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-} .
+=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-} .
 $$</p>
 <p>This is the inverse of the chain of the preceding subsection. The consistency check is the product:</p>
 <p>$$
@@ -985,7 +985,7 @@ $$</p>
 <h3 id="the-kernel-and-the-fibre">The Kernel and the Fibre</h3>
 <p>The exponential of $\mathbb{B}$ is not injective. Its kernel is the set of exponents that exponentiate to the identity; by <em>Biquaternion Elementary Functions</em>, §<em>The Exponential</em>, it consists of the diagonalisable elements whose eigenvalues lie in $2\pi i\mathbb{Z}$, and it is not a subgroup. In spectral terms:</p>
 <ul>
-<li>in the distinct case, the logarithms of an invertible element are $\operatorname{Log}\tilde Q+2\pi i(m\tilde\Pi_{\mathrm{id},++n}\tilde\Pi_{\mathrm{id},-})$, a copy of $\mathbb{Z}^2$;</li>
+<li>in the distinct case, the logarithms of an invertible element are $\operatorname{Log}\tilde Q+2\pi i(m\tilde\Pi_{\mathrm{id},+}+n}\tilde\Pi_{\mathrm{id},-})$, a copy of $\mathbb{Z}^2$;</li>
 <li>in the scalar case, the logarithms are the translate $\operatorname{Log}Q_t\,e_t+\ker\exp$ of the whole kernel by the scalar logarithm, because every kernel element may be added;</li>
 <li>in the Jordan case, the logarithm is discrete, one point for each choice of the scalar logarithm;</li>
 <li>on the zero-divisor and nilpotent boundary there is no logarithm.</li>
@@ -1312,7 +1312,7 @@ $$</p>
 <h2 id="summary">Summary</h2>
 <p>For a biquaternion unit $\tilde Q=Q_te_t+\vec Q$ with distinct eigenvalues, the eigenvalue decomposition and the complete polar decomposition are related by</p>
 <p>$$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}\lambda_-\tilde\Pi_{\mathrm{id},-}
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}
 =\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r},
 \qquad
 \lambda_\pm=\varrho e^{i\theta_{\mathrm{pha}}}\Bigl(U_t\pm i\bigl(\vec U\cdot\vec U\bigr)^{1/2}\Bigr),
@@ -1366,7 +1366,7 @@ $$</p>
 </tr>
 <tr>
 <td>Polar factors from spectrum</td>
-<td>$\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},++}\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, then $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$</td>
+<td>$\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},+}+\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, then $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$</td>
 </tr>
 <tr>
 <td>Formal exponent</td>
@@ -1491,7 +1491,7 @@ $$</p>
 <td>Polar factors from spectrum</td>
 <td>$\varrho$, $\epsilon=\sigma_+\Pi_++\sigma_-\Pi_-$, $e^{\theta_{\mathrm{rpd}} j}=e^{\theta_{\mathrm{rpd}}}\Pi_++e^{-\theta_{\mathrm{rpd}}}\Pi_-$</td>
 <td>$\breve M_{\mathrm{mod}}=\varrho_+\Pi_++\varrho_-\Pi_-$, $u=e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$</td>
-<td>$\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},++}\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$</td>
+<td>$\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},+}+\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$</td>
 </tr>
 <tr>
 <td>Discrete data</td>
