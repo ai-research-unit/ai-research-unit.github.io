@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Four Sectors on the Two Indefinite Slices: Dimensions, Mass and Purity (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. On each of the two indefinite slices the partition by the two invariants has four cells of real dimensions,, and, in the order,,,; the first…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity-simplified"><strong>The Four Sectors on the Two Indefinite Slices: Dimensions, Mass and Purity (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> On each of the two indefinite slices the partition by the two invariants has four cells of real dimensions $4$, $3$, $1$ and $0$, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$; the first predicate is invertibility and the second is <em>having a direction</em>, which reads as momentum on the material slice and as polarisation on the state slice, so the mass is a modulus on one branch of one cell and purity is the vanishing of the same norm on the other slice. The normalized state slice is three-dimensional and carries three of the four cells, not four.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$; $N=\tilde Q\tilde Q^{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ the norm; $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ the square of the vector part; $\Sigma_{ij}$ the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$; $\mathbb{B}_{\Phi}$ the material slice $\tilde P_\Phi=i p_0e_t+\vec p$; $\mathbb{B}_{\Psi}$ the informational slice $\tilde H_\Psi=h_te_t+i\vec h$, with state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s)$; $\mathbb{B}_{H}$ the real quaternions $h_te_t+\vec v$; $\vec n$ a real unit vector; $S_{\mathrm{lin}}$ the linear entropy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-equations-four-cells-one-identity">1. Two equations, four cells, one identity</h3>
+<p>$N$ and $B^{2}$ differ by the square of the scalar part, $N-B^{2}=Q_t^{2}$, so they are independent exactly where $Q_t\neq0$. The four combinations of their vanishing are the four sectors. On $\mathbb{B}_{\Phi}$ the scalar is $Q_t=i p_0$, so $N=-p_0^{2}+\lvert\vec p\rvert^{2}$ and $B^{2}=\lvert\vec p\rvert^{2}$; on $\mathbb{B}_{\Psi}$ the scalar is real, $Q_t=h_t$, and $Q_{\imath}=i h_{\imath}$, so $N=h_t^{2}-\lvert\vec h\rvert^{2}$ and $B^{2}=-\lvert\vec h\rvert^{2}$.</p>
+<h3 id="2-the-count-falls-because-one-complex-equation-becomes-one-real-equation">2. The count falls because one complex equation becomes one real equation</h3>
+<p>On the algebra $N=0$ is one complex equation, that is two real equations, and its zero set has real dimension six. On a slice where $N$ is real it is one real equation and its zero set has real dimension three. The spectral condition trades places: $B^{2}=0$ goes from codimension two on the algebra to codimension three on the slice, because there it is one polynomial, $\lvert\vec p\rvert^{2}=0$, whose gradient vanishes wherever it vanishes, so its zero set is the single point $\vec p=0$ with the energy left free. The four cells of the material slice therefore have dimensions $4$, $3$, $1$ and $0$.</p>
+<h3 id="3-the-four-strata-of-the-material-slice">3. The four strata of the material slice</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>condition</th>
+<th>set</th>
+<th>real dimension</th>
+<th>spectrum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$\vec p\neq0$, $p_0^{2}\neq\lvert\vec p\rvert^{2}$</td>
+<td>off the cone and the rest line, open and dense</td>
+<td>$4$</td>
+<td>$\{i(p_0+\lvert\vec p\rvert),i(p_0-\lvert\vec p\rvert)\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$\vec p\neq0$, $p_0^{2}=\lvert\vec p\rvert^{2}$</td>
+<td>light cone without the apex</td>
+<td>$3$</td>
+<td>$\{2ip_0,0\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$\vec p=0$, $p_0\neq0$</td>
+<td>rest line without the origin</td>
+<td>$1$</td>
+<td>$\{ip_0,ip_0\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$\vec p=0$, $p_0=0$</td>
+<td>the origin</td>
+<td>$0$</td>
+<td>$\{0,0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The light cone without its apex is $\Sigma_{01}$: the massless four-momenta, with one coordinate for the energy and two for the direction. A ray is one half-line of it, not the stratum. The apex is the zero momentum, the only element of the slice that satisfies both conditions. The rest line is $\Sigma_{10}$. The open cell contains both the timelike branch $N&lt;0$ and the spacelike one $N&gt;0$.</p>
+<h3 id="4-the-reading-mass-is-one-branch-not-the-sector">4. The reading: mass is one branch, not the sector</h3>
+<p>On the timelike branch $N=-m^{2}$; on the spacelike branch $N=\ell^{2}$, a proper length squared. Both branches are in $\Sigma_{11}$, so <em>N-regular and spectrally regular</em> is not the word <em>massive</em>; it is <em>off the light cone and in motion</em>. The mass is the modulus of the norm on one half of one cell. The massless limit sends $m\to0$ and the element to the boundary $\Sigma_{01}$, where the momentum stops being invertible.</p>
+<h3 id="5-the-second-predicate-is-a-direction">5. The second predicate is a direction</h3>
+<p>$B^{2}\neq0$ is the non-vanishing of the vector part. On matter the vector part is the momentum, and its non-vanishing is motion. On a state the vector part is the Bloch vector, and its non-vanishing is polarisation. On both slices the spectral consequence is the same: two distinct eigenvalues. In $\Sigma_{10}$ the vector part is zero, the two eigenvalues coincide, and the element is a rest frame on one slice and a maximally mixed state on the other.</p>
+<h3 id="6-the-same-table-on-the-state-slice-purity">6. The same table on the state slice: purity</h3>
+<p>With $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s)$ and $\lvert\vec s\rvert\le1$,</p>
+<p>$$
+N=\tfrac14\left(1-\lvert\vec s\rvert^{2}\right),\qquad B^{2}=-\tfrac14\lvert\vec s\rvert^{2},\qquad S_{\mathrm{lin}}=2N .
+$$</p>
+<p>So $\Sigma_{11}$ is the interior of the Bloch ball, mixed and polarised; $\Sigma_{10}$ is its centre, the maximally mixed state with no direction; $\Sigma_{01}$ is its boundary, the pure states; and $\Sigma_{00}$ is the zero element, which the normalization removes from the state slice. The full slice $\mathbb{B}_{\Psi}$ carries all four; the state slice is the three-dimensional subset $h_t=\tfrac12$ and carries three. The norm that is minus a mass squared on one slice is half the linear entropy on the other.</p>
+<h3 id="7-one-table-two-readings">7. One table, two readings</h3>
+<p>Multiplication by $i$ exchanges the slices and flips both invariants, $N(i\tilde Q)=-N(\tilde Q)$ and $B^{2}(i\tilde Q)=-B^{2}(\tilde Q)$, leaving both zero sets alone. So the partition is one partition and the two physical columns are two readings of it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$B^{2}\neq0$: a direction</th>
+<th>$B^{2}=0$: no direction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N\neq0$: invertible</td>
+<td>mass in motion ($\mathbb{B}_{\Phi}$); mixed and polarised ($\tilde{Ϛ}_\Psi$)</td>
+<td>the rest frame ($\mathbb{B}_{\Phi}$); the maximally mixed state ($\tilde{Ϛ}_\Psi$)</td>
+</tr>
+<tr>
+<td>$N=0$: not invertible</td>
+<td>the light ray ($\mathbb{B}_{\Phi}$); the pure state ($\tilde{Ϛ}_\Psi$)</td>
+<td>the zero momentum ($\mathbb{B}_{\Phi}$); the zero element, outside the state slice</td>
+</tr>
+</tbody>
+</table></div>
+<p>The projector of a null momentum, $\tfrac12(e_t-i\vec n)$, is Hermitian: the light ray and the pure state are one stratum seen on the two slices.</p>
+<h3 id="8-nullness-is-not-radiation">8. Nullness is not radiation</h3>
+<p>A massless momentum is in $\Sigma_{01}$: $N=0$, $B^{2}\neq0$, spectrum $\{2ip_0,0\}$. A null field strength $\tilde F=i\vec E-\vec B$ is pure, so $N=B^{2}=\vec F\cdot\vec F$; its nullness is $\lvert\vec E\rvert=\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$, which puts it in $\Sigma_{00}$ with $\tilde F^{2}=0$ and spectrum $\{0\}$, on the complex vector part and not on the slice. A photon carries both, and they are different elements in different sectors.</p>
+<h2 id="what-the-algebra-supplies-and-what-is-standard">What the Algebra Supplies and What Is Standard</h2>
+<p>Supplied by the algebra: the two invariants and their independence, the four sectors, the spectra, the restriction to the anti-Hermitian space with the dimensions $4$, $1$, $3$ and $0$, the idempotent and unipotent normal forms, and the identity $N-B^{2}=Q_t^{2}$ that turns into the exchange of the slices under multiplication by $i$. Standard physics transcribed: the four-momentum and its mass shell, the light cone, the rest frame, the Bloch ball, the linear entropy and the Gibbs state. Interpretation: reading $N$ as minus a mass squared on one branch and as half the linear entropy on the other, and reading $B^{2}$ as momentum or polarisation, is the framework's structural hypothesis. The masslessness of a momentum and the nullness of a field are inserted conditions, not consequences of the algebra.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The partition restricted to the material slice has four cells of real dimensions $4$, $3$, $1$ and $0$.</li>
+<li>The first predicate is invertibility; the second is the presence of a direction, which is momentum on matter and polarisation on states.</li>
+<li>The mass is the modulus of the norm on the timelike branch only, and the spacelike branch is in the same cell.</li>
+<li>The photon's momentum is the three-dimensional stratum $\Sigma_{01}$, whose apex is the zero momentum.</li>
+<li>On the state slice the same norm is half the linear entropy, so three of the cells are the interior, the boundary and the centre of the Bloch ball and the fourth lies outside the normalization.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The four sectors of the partition, restricted to an indefinite slice, are four cells of dimensions $4$, $3$, $1$ and $0$, read as mass and motion on matter and as mixedness and purity on states.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the four intersections; the dimension argument in full; the thermal path through the three cells; the twelve interpretations with their boundaries; the photon's spin and helicity, which are outside the stratum; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbols; the two invariants and their identity; the mechanism of the dimension drop; the four strata with their spectra; the mass-branch correction; the state slice and $S_{\mathrm{lin}}=2N$; the exchange by $i$; the separation of null momentum from null field.</p>
+<h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the direction of a null momentum, and the projection read is the stratum.</p>
+<h3 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h3>
+<p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
+<h3 id="the-peirce-basis">The Peirce Basis</h3>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction_simplified.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
