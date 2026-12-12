@@ -17,7 +17,7 @@ $$
 \chi_{j_1,j_2}(\theta_{\mathrm{rot}},\theta_{\mathrm{rap}})=\frac{\sin\bigl((j_1+1)(\theta_{\mathrm{rot}}-i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{rot}}-i\theta_{\mathrm{rap}})/2\bigr)}\cdot\frac{\sin\bigl((j_2+1)(\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2\bigr)},
 $$
 
-the two factors the same function of the two conjugate complex parameters $\theta_{\mathrm{rot}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the bounded, periodic $SU(2)$ character $\sin((j_i+1)\theta_{\mathrm{rot}}/2)/\sin(\theta_{\mathrm{rot}}/2)$; at $\theta_{\mathrm{rot}}=0$ both become hyperbolic, $\sinh((j_i+1)\theta_{\mathrm{rap}}/2)/\sinh(\theta_{\mathrm{rap}}/2)$, and *unbounded* in $\theta_{\mathrm{rap}}$ — that unboundedness is the whole content of what follows. Writing the formula as a compact factor of argument $\theta_{\mathrm{rot}}$ times a hyperbolic factor of argument $\theta_{\mathrm{rap}}$ — a common shortcut — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.
+the two factors the same function of the two conjugate complex parameters $\theta_{\mathrm{rot}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the bounded, periodic $SU(2)$ character $\sin((j_i+1)\theta_{\mathrm{rot}}/2)/\sin(\theta_{\mathrm{rot}}/2)$; at $\theta_{\mathrm{rot}}=0$ both become hyperbolic, $\sinh((j_i+1)\theta_{\mathrm{bst}}/2)/\sinh(\theta_{\mathrm{bst}}/2)$, and *unbounded* in $\theta_{\mathrm{rap}}$ — that unboundedness is the whole content of what follows. Writing the formula as a compact factor of argument $\theta_{\mathrm{rot}}$ times a hyperbolic factor of argument $\theta_{\mathrm{rap}}$ — a common shortcut — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.
 
 ### 2. The weights, and why the boost is not like the rotation
 
@@ -56,7 +56,7 @@ the growth rate of the representation under a boost, $\lVert\rho(\exp(\theta_{\m
 | $(j_1,j_2)$ | $d$ | growth of the norm |
 |---|---|---|
 | $(0,0)$ | $0$ | bounded |
-| $(1,0)$, $(0,1)$ | $\tfrac12$ | $e^{\theta_{\mathrm{rap}}/2}$ |
+| $(1,0)$, $(0,1)$ | $\tfrac12$ | $e^{\theta_{\mathrm{bst}}/2}$ |
 | $(1,1)$ | $1$ | $e^{\theta_{\mathrm{rap}}}$ |
 | $(2,0)$ | $1$ | $e^{\theta_{\mathrm{rap}}}$ |
 | $(2,2)$ | $2$ | $e^{2\theta_{\mathrm{rap}}}$ |

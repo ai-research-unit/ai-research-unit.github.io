@@ -26,8 +26,8 @@ The article is organized as follows. First the two constructions are set down in
 The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$ and $\vec e_j \vec e_{\imath} = \varepsilon_{j\imath l} \vec e_l$ for $j \neq k$, the scalar imaginary is $i$, and the two four-dimensional real subspaces are the anti-Hermitian material space $\mathbb{B}_{\Phi}$ (imaginary scalar, real vector) and the Hermitian informational space $\mathbb{B}_{\Psi}$ (real scalar, imaginary vector). The real quaternion subspace is $\mathbb{B}_{H}$, the centre (the complex scalars) is $\mathbb{B}_{C}$, and the reduction formula is $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$. The rotor is fixed by the convention $\langle R\rangle_{\natural} = R R^{\natural} = e_t$, and $\tilde Q_3$ in the title map stands for $R^{*}$. For the boost, we use the **positive-rapidity convention**: the rotor built with $+V$ carries the laboratory frame to the moving frame, so that
 
 $$
-\Lambda = \exp\!\left(+\frac{\theta_{\mathrm{rap}}}{2}\,i\vec u_{\mathrm b}\right)
-= \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
+\Lambda = \exp\!\left(+\frac{\theta_{\mathrm{bst}}}{2}\,i\vec u_{\mathrm b}\right)
+= \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},
 \qquad \Lambda\,\tilde{V}_{\Phi,\mathrm{lab}}\,\Lambda^{*} = i\,e_t ,
 $$
 
@@ -206,7 +206,7 @@ The spin orbit uses $*$-unitary rotors (rotations). The relativistic part of $SU
 In the positive-rapidity convention fixed in the Introduction, the boost rotor is
 
 $$
-\Lambda \;=\; \exp\!\left(+\frac{\theta_{\mathrm{rap}}}{2}\,i\vec u_{\mathrm b}\right) \;=\; \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b} ,
+\Lambda \;=\; \exp\!\left(+\frac{\theta_{\mathrm{bst}}}{2}\,i\vec u_{\mathrm b}\right) \;=\; \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b} ,
 $$
 
 which satisfies $\langle \Lambda\rangle_{\natural} = e_t$ and is Hermitian, $\Lambda^{*} = \Lambda$. Acting on the laboratory four-velocity $\tilde{V}_{\Phi,\mathrm{lab}} = \gamma(i\,e_t + \vec v)$ with $\vec u_{\mathrm b} = \vec u_v$, it gives the rest-frame four-velocity, $\Lambda\,\tilde{V}_{\Phi,\mathrm{lab}}\,\Lambda^{*} = i\,e_t$; verified at $v = 0.3$ and $v = 0.6$ (the transformed time component is $i$, and the spatial part vanishes at the $10^{-16}$ level). The rotor conjugation by a boost also preserves $\mathbb{B}_{\Phi}$ and the biquaternion norm, as it must.
@@ -282,7 +282,7 @@ The similitude is exact on the coadjoint orbit for the linear Hamiltonians, and 
 | $D_H = \{\cdot,H\}$ | Hamiltonian (Poisson) derivation |
 | $\vec S$, $\{S_i,S_j\} = \varepsilon_{\imath\jmath\ell}S_{\imath}$ | Coadjoint-orbit coordinate; Lie–Poisson bracket |
 | $H_G = 2G\cdot\vec S$ | Hamiltonian generating the rotor flow $G$ |
-| $\Lambda = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor (positive rapidity, laboratory to moving frame) |
+| $\Lambda = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | Boost rotor (positive rapidity, laboratory to moving frame) |
 
 ## Further Reading
 

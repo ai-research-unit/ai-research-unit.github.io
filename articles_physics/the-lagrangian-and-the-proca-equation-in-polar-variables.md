@@ -53,7 +53,7 @@ The conventions are those of the two companion articles: $\mathbb{B}=\mathbb{C}\
 
 ## Conventions
 
-The conventions are the corpus's, restated here for the chart. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $\varrho>0$ is the scale, $\theta_{\mathrm{rap}}\ge0$ the rapidity and $\vec u_{\mathrm b}$ the boost axis, so that $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ on the branch. The measure is $\mathrm{d}^4r$, the pairing is $\mathrm{Sc}(\cdot)$ and $\mathrm{Re}\,\mathrm{Sc}(\cdot\cdot)$ for the field term, $\nu_m=m$, and the chart's velocities are the material-time derivatives. The branch is the timelike one; the spacelike branch is named where it matters and is not followed here.
+The conventions are the corpus's, restated here for the chart. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $\varrho>0$ is the scale, $\theta_{\mathrm{rap}}\ge0$ the rapidity and $\vec u_{\mathrm b}$ the boost axis, so that $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ on the branch. The measure is $\mathrm{d}^4r$, the pairing is $\mathrm{Sc}(\cdot)$ and $\mathrm{Re}\,\mathrm{Sc}(\cdot\cdot)$ for the field term, $\nu_m=m$, and the chart's velocities are the material-time derivatives. The branch is the timelike one; the spacelike branch is named where it matters and is not followed here.
 
 ## The Action in Polar Variables
 
@@ -164,7 +164,7 @@ S=\varepsilon\Bigl[\mathrm{ch}\,\partial_{r'_t}\varrho-\mathrm{sh}\,\vec u_{\mat
 +\tfrac12rs\,\partial_{r'_t}\theta_{\mathrm{rap}}-\tfrac12rc\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rap}}-rs\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0,
 $$
 
-with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{rap}}}{2}$. It is the divergence of the four-vector in the chart's variables, and it is the secondary constraint. On shell it removes one of the four parameters and leaves three.
+with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{bst}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{bst}}}{2}$. It is the divergence of the four-vector in the chart's variables, and it is the secondary constraint. On shell it removes one of the four parameters and leaves three.
 
 It is implied, and the variational reading says why. In the element form the condition follows from the divergence of the equation. In the chart it follows from the variation of the $-\tfrac12S^2$ term together with the rest, and it is the statement that the longitudinal part of the field is not free. There is no multiplier attached to it, and there is no orbit along which it could be reached: it is one equation among the four.
 
@@ -181,7 +181,7 @@ $$
 
 an outer product of four vectors in three dimensions. Its rank is therefore at most three, and it is exactly three wherever the four vectors $\partial\vec A/\partial q_i$ span $\mathbb{R}^3$, which they do at a generic point of the branch. So there is one null direction, and the chart has one primary constraint.
 
-The null direction is the scalar potential. The four derivatives of $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ along the branch are not independent: the combination that changes $\varrho$ and $\theta_{\mathrm{rap}}$ while holding the product $\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}$ fixed leaves $\vec A$ unchanged and changes $a'_t=\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2}$. That combination is the null vector, and it is exactly the direction in which the field changes by the gradient of a function of time — the primary constraint $\pi_=0$ of the vector field, written in the chart's letters.
+The null direction is the scalar potential. The four derivatives of $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ along the branch are not independent: the combination that changes $\varrho$ and $\theta_{\mathrm{rap}}$ while holding the product $\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}$ fixed leaves $\vec A$ unchanged and changes $a'_t=\varrho\cosh\frac{\theta_{\mathrm{bst}}}{2}$. That combination is the null vector, and it is exactly the direction in which the field changes by the gradient of a function of time — the primary constraint $\pi_=0$ of the vector field, written in the chart's letters.
 
 The Lorenz condition is the secondary constraint. Preserving the primary constraint in time produces the Lorenz condition, which in the chart is the single scalar equation displayed in the polar article. So the pair is second class, the physical count is three, and the chart's four parameters lose one on shell. That is the same count as the polarizations, and the same count as the element form's.
 

@@ -10,7 +10,7 @@
 ### 1. The map is injective on its ranges, and its fibres cost the fluid nothing
 
 $$
-(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rap}},\vec u_{\mathrm{b}},\theta_{\mathrm{rot}},\vec u_{\mathrm r})\longmapsto\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r},
+(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\vec u_{\mathrm{b}},\theta_{\mathrm{rot}},\vec u_{\mathrm r})\longmapsto\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r},
 $$
 
 with $\varrho>0$, $-\tfrac{\pi}{2}<\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$, $\theta_{\mathrm{rap}}\ge0$ (unit axis $\vec u_{\mathrm{b}}$) and $\theta_{\mathrm{rot}}\in[0,2\pi]$ (unit axis $\vec u_{\mathrm r}$). The count is $1+1+3+3=8$ against eight real components, so the spaces have equal dimension — necessary for a bijection and not sufficient; what makes it one is the ranges together with the polar decomposition's uniqueness theorem, and the two degenerate loci are where the ranges have to work.
@@ -52,7 +52,7 @@ The spin itself has two candidate carriers: the rotor supplies the direction $\v
 ### 6. The discrete sign is not a fourth choice
 
 $$
-\varepsilon=\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}-i\,\kappa\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},\qquad\kappa=\vec u_{\mathrm{b}}\cdot\vec u_{\mathrm r},
+\varepsilon=\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}-i\,\kappa\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},\qquad\kappa=\vec u_{\mathrm{b}}\cdot\vec u_{\mathrm r},
 $$
 
 is a function of four parameters: complex off the orthogonal locus, vanishing at a rotor angle of a half turn with orthogonal axes, and $\pm1$ exactly on the degenerate sector. The branch label has moved. In the standard spinor treatment the sign of the energy is a label carried outside the spinor and chosen by the representation; here the amplitude is positive and the phase's range is a half turn, so the sign has no separate slot — it appears as the sign of the scalar part relative to the modulus, which is $\varepsilon$. Consequence: the word cannot be continued through $\varepsilon=0$ by a relabelling, since a signed amplitude would pass through zero and change sign while this one has $\varrho>0$ and a modulus that never vanishes on the $N$-regular set, so $\varepsilon$ has no zero to cross; it changes only where it is complex, and there it is not a sign. So the count is three choices and not four.

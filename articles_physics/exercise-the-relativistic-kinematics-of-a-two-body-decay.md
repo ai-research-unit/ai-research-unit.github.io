@@ -104,7 +104,7 @@ $$
 with $\cosh\theta_{\mathrm{rap}} = E/(M) = \Gamma$, $\sinh\theta_{\mathrm{rap}} = |\vec P|/(M) = \Gamma V$, hence $\tanh\theta_{\mathrm{rap}} = V$. This is an element of $\mathbb{B}_{\Psi}$ of unit norm, since $\cosh^2\theta_{\mathrm{rap}} - \sinh^2\theta_{\mathrm{rap}} = 1$. Its principal square root, with $\mathrm{Sc} > 0$, is the boost biquaternion
 $$
 \tilde U_{\rm CM} = \sqrt{-\frac{i}{M}\tilde{P}_{\Phi,A}^{\natural}}
-= \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_V,
+= \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_V,
 \qquad
 \tilde U_{\rm CM}\tilde U^{\natural}_{\rm CM} = e_t .
 $$

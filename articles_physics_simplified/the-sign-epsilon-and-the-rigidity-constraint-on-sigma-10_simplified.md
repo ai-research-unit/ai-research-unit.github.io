@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** $\varepsilon=\Xi_t/(\varrho e^{i\theta_{\mathrm{pha}}})$ (the scalar part over the modulus of the norm) is a derived complex number and not a branch label, and the spectrally degenerate sector is exactly the locus $\varepsilon=\pm1$ — a theorem, not a convention — so on $\Sigma_{10}$ the two frame angles are tied, $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$: the rigidity constraint *defines* the sector rather than following from any equation.
+**Claim.** $\varepsilon=\Xi_t/(\varrho e^{i\theta_{\mathrm{pha}}})$ (the scalar part over the modulus of the norm) is a derived complex number and not a branch label, and the spectrally degenerate sector is exactly the locus $\varepsilon=\pm1$ — a theorem, not a convention — so on $\Sigma_{10}$ the two frame angles are tied, $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$: the rigidity constraint *defines* the sector rather than following from any equation.
 
 **The potency name.** The stratum is the **scaled unipotent** class: $\tilde Q/Q_t-e_t$ is nilpotent, so a non-zero multiple of the element is $e_t$ plus a nilpotent.
 
@@ -15,7 +15,7 @@ With $\Xi_t=\mathrm{Sc}\,\tilde\Xi$ and $\varrho e^{i\theta_{\mathrm{pha}}}$ the
 
 $$
 \varepsilon:=\frac{\Xi_t}{\varrho e^{i\theta_{\mathrm{pha}}}}
-=\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}-i\,\kappa\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},\qquad \kappa=\vec u_{\mathrm{b}}\cdot\vec u_{\mathrm r},
+=\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}-i\,\kappa\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},\qquad \kappa=\vec u_{\mathrm{b}}\cdot\vec u_{\mathrm r},
 $$
 
 using $\vec u_{\mathrm{b}}\vec u_{\mathrm r}=-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm r}$: the product of the boost's and rotor's vector parts is $is_bs_a(-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm r})$, whose scalar term is $-i\kappa s_bs_a$ while the cross product contributes nothing to the centre, and the two scalar products give $c_bc_a$; the modulus is central and does not affect the ratio. It is a function of four of the word's eight parameters — the rapidity, the rotor's angle, and the two axes' mutual orientation — so nothing here is chosen, unlike the branch index of the spinor literature. (The letter $\kappa$ replaces an earlier symbol that collided with the speed of light.)
@@ -62,7 +62,7 @@ so the element is on the level set and off the sector by the whole imaginary par
 On the sector,
 
 $$
-\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon,\qquad \varepsilon=\pm1,
+\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon,\qquad \varepsilon=\pm1,
 $$
 
 so for every rotor angle at most two rapidities and for every rapidity at most two rotor angles: the word's two angles become one, and the rapidity is a function of the rotor's angle. It is equivalent to $B^{2}=0$ with $N\neq0$, which is the sector's definition — so the constraint *defines* the sector and is not a consequence of an equation; a sentence deriving the locking from the field equation would be wrong, because the locking is what spectral degeneracy means for the element.
@@ -98,7 +98,7 @@ Not the sign of the energy: in the standard treatment that is the sign of a Hami
 
 ## One-Sentence Version
 
-In biquaternion form the "sign" $\varepsilon$ is a derived complex coordinate whose two special values $\pm1$ are precisely the spectrally degenerate sector, where the constraint $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$ ties the frame angles because that tie is what degeneracy means.
+In biquaternion form the "sign" $\varepsilon$ is a derived complex coordinate whose two special values $\pm1$ are precisely the spectrally degenerate sector, where the constraint $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$ ties the frame angles because that tie is what degeneracy means.
 
 ## What This Simplification Omits
 

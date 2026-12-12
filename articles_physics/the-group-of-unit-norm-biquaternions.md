@@ -195,7 +195,7 @@ The chart is a local diffeomorphism away from its cut and it covers the group ex
 - **The axes meet at the far point.** With a fixed axis, the rotation family is $\tilde u_{\mathrm r}(\theta_{\mathrm{rot}})=\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, so $\theta_{\mathrm{rot}}$ and $\theta_{\mathrm{rot}}+4\pi$ give the same element and $\theta_{\mathrm{rot}}+2\pi$ gives its negative. The chart is one-to-one on $0\le\theta_{\mathrm{rot}}<4\pi$ along each fixed axis, and the two ends coincide.
 - **One element, every axis.** At $\theta_{\mathrm{rot}}=2\pi$ every axis gives the same element, $-e_t$. The sphere of radius $\pi$ in the rotation part of the algebra therefore collapses to a point of the group, and the chart is not injective on any neighbourhood of that sphere.
 - **The identity is not isolated in the fibre.** $\exp(2\pi k\,\vec u)=e_t$ and $\exp((2k+1)\pi\,\vec u)=-e_t$ for every integer $k$ and every invertible $\vec u$, so the fibre over each of the two central elements contains a whole family of spheres.
-- **The rapidity is injective but unbounded.** Along a fixed boost axis the map $\theta_{\mathrm{rap}}\mapsto\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$ is injective on $\mathbb{R}$, since $\cosh$ and $\sinh$ are injective on the pair. The non-injectivity of the chart is entirely the compact direction's.
+- **The rapidity is injective but unbounded.** Along a fixed boost axis the map $\theta_{\mathrm{rap}}\mapsto\exp(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b})$ is injective on $\mathbb{R}$, since $\cosh$ and $\sinh$ are injective on the pair. The non-injectivity of the chart is entirely the compact direction's.
 
 ### Why the Fibre Matters Physically
 

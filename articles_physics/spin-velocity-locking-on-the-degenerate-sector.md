@@ -8,7 +8,7 @@
 On the spectrally degenerate sector the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The sector is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy
 
 $$
-\cosh\frac{\theta_{\mathrm{rap}}}{2}\,\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon,
+\cosh\frac{\theta_{\mathrm{bst}}}{2}\,\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon,
 \qquad \varepsilon=\pm1,
 $$
 
@@ -54,7 +54,7 @@ The count is the sector's dimension and the fluid's degrees of freedom at once. 
 
 The closed form of $B^{2}$ on the word contains the sign $\varepsilon$ and a term that is purely imaginary.
 
-*Lemma.* With $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ and the shorthand $c_b=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{rot}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{rot}}}{2}$,
+*Lemma.* With $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ and the shorthand $c_b=\cosh\frac{\theta_{\mathrm{bst}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{bst}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{rot}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{rot}}}{2}$,
 
 $$
 \frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon\rvert^{2}+2i\kappa\,c_bc_a\,s_bs_a,
@@ -158,7 +158,7 @@ The general configuration has the same structure with a different projection. Wi
 
 ## The Antipode
 
-**At a spin angle of a half turn the constraint has no finite solution.** The identity reads $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\pm1$, and at $\theta_{\mathrm{rot}}=\pi$ the second factor is zero while the first is at least one, so no rapidity satisfies it.
+**At a spin angle of a half turn the constraint has no finite solution.** The identity reads $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\pm1$, and at $\theta_{\mathrm{rot}}=\pi$ the second factor is zero while the first is at least one, so no rapidity satisfies it.
 
 The failure is a divergence and not a jump. As the spin angle approaches $\pi$, the rapidity grows without bound and the velocity tends to $1$. Checked directly on $B^{2}$: at $\theta_{\mathrm{rot}}=\pi$ and $\vec u_{\mathrm r}\perp\vec u_{\mathrm b}$, the value is $+1$ at $\theta_{\mathrm{rap}}=2$, $+1$ at $8$ and $+1$ at $20$ — the element moves further and further from the sector as the rapidity grows, and $B^{2}$ stays at the value $1-c_b^{2}c_a^{2}=1$ that the theorem predicts.
 
@@ -197,7 +197,7 @@ Interpretation. That the sector is a fluid with one internal angle. That the ful
 
 ## Summary
 
-On the spectrally degenerate sector $B^{2}=0$ with $N\neq0$ the two frames' axes are necessarily orthogonal, and the two angles satisfy $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$. The sector therefore has six real parameters against the generic eight, and its motion has one independent angle.
+On the spectrally degenerate sector $B^{2}=0$ with $N\neq0$ the two frames' axes are necessarily orthogonal, and the two angles satisfy $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$. The sector therefore has six real parameters against the generic eight, and its motion has one independent angle.
 
 The Lorentz factor is $2\sec^{2}(\theta_{\mathrm{rot}}/2)-1$, so the speed is a function of the spin angle: rest at zero, $\gamma=3$ at a quarter turn, $\gamma=7$ at a third of a turn, and the speed of light at a half turn, where no finite rapidity solves the identity.
 

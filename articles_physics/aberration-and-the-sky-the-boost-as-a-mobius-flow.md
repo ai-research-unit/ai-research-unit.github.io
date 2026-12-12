@@ -79,7 +79,7 @@ $$
 \tilde X=\tfrac12\bigl(e_t+i\sin\theta\,\vec e_x+i\cos\theta\,\vec e_z\bigr)
 $$
 
-and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{rap}}}{2}+\,i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec e_z$ by the congruence, with $\tanh\theta_{\mathrm{rap}}=\beta$:
+and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{bst}}}{2}+\,i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec e_z$ by the congruence, with $\tanh\theta_{\mathrm{rap}}=\beta$:
 
 $$
 \tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}.

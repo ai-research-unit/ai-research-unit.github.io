@@ -63,7 +63,7 @@ The element is conjugate to a rotation. The whole rotation subgroup is elliptic,
 $\tau$ real with $\lvert\tau\rvert>2$. Then $\tau^{2}-4>0$ and the eigenvalues are real and distinct with product one:
 
 $$
-\eta_{\pm}=\pm e^{\pm\theta_{\mathrm{rap}}/2},\qquad \lvert\tau\rvert=2\cosh\tfrac{\theta_{\mathrm{rap}}}{2},\qquad\theta_{\mathrm{rap}}>0,
+\eta_{\pm}=\pm e^{\pm\theta_{\mathrm{bst}}/2},\qquad \lvert\tau\rvert=2\cosh\tfrac{\theta_{\mathrm{bst}}}{2},\qquad\theta_{\mathrm{rap}}>0,
 $$
 
 with the sign $+$ when $\tau>2$ and $-$ when $\tau<-2$. The element is conjugate to a boost. Every boost is hyperbolic.

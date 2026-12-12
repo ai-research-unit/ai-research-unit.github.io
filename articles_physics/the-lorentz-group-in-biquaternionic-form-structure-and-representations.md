@@ -43,8 +43,8 @@ Two families of rotors have a direct geometric meaning.
 
 A **pure boost** along the unit direction $\vec u_{\mathrm b}\in\mathbb{B}_{H}$ (a pure real unit quaternion, $\vec u_{\mathrm b}^2=-e_t$) with **rapidity** $\theta_{\mathrm{rap}}$ is
 $$
-\tilde U_{\Psi,\mathrm b}=\exp\!\left(\frac{\theta_{\mathrm{rap}}}{2}\,i\vec u_{\mathrm b}\right)
-=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}=\exp\!\left(\frac{\theta_{\mathrm{bst}}}{2}\,i\vec u_{\mathrm b}\right)
+=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},
 \qquad \tanh\theta_{\mathrm{rap}}=v_b,
 $$
 where $v_b=|\vec v_b|$ is the speed of the boosted frame. It is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$, hence lies in $\mathbb{B}_{\Psi}$, and it has unit norm; with the positivity required by the complete polar decomposition it is the boost factor of a general rotor. A **pure spatial rotation** about $\vec u_{\mathrm r}\in\mathbb{B}_{H}$ by angle $\theta_{\mathrm{rot}}$ is

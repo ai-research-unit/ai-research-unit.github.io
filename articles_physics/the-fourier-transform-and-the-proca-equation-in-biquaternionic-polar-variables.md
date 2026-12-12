@@ -50,7 +50,7 @@ with $\varrho\ge0$ the scale, $\varepsilon=\pm1$ the branch label, $\theta_{\mat
 | scale | real central scalar | $\partial_{\imath}\ln \varrho$ | $\partial_{\imath}\ln \varrho$ |
 | phase | central imaginary | $0$ identically | $0$ identically |
 | frame, rapidity part | Hermitian vector | $\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm b}$ | $-\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u$ |
-| frame, axis part | real vector | $\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ | $-\vec u\,\partial_{\imath}\vec u$ and the conjugated rapidity term |
+| frame, axis part | real vector | $\sinh^{2}\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ | $-\vec u\,\partial_{\imath}\vec u$ and the conjugated rapidity term |
 
 **The invariant is the only one the field carries.** $\langle\tilde A_\Phi\rangle_\natural=-(a_t')^{2}+\vec A^{2}$, real and indefinite, and the two branches are its two signs. On a mode the same number is $\langle A\rangle_\natural=-\lvert a_t'\rvert^{2}+\lvert\vec a\rvert^{2}$, an indefinite quadratic form on the amplitude. Everything the article says about the branch is a statement about that form.
 
@@ -153,7 +153,7 @@ S=\varepsilon\Bigl[\mathrm{ch}\,\frac{\partial \varrho}{\partial r'_t}-\mathrm{s
 +\tfrac12 rs\,\frac{\partial\theta_{\mathrm{rap}}}{\partial r'_t}-\tfrac12 rc\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rap}}-r\,\mathrm{sh}\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0 ,
 $$
 
-with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, and observes that the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\vec u_{\mathrm b})$. On a mode every derivative becomes a multiplication, so the display collapses to
+with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{bst}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{bst}}}{2}$, and observes that the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\vec u_{\mathrm b})$. On a mode every derivative becomes a multiplication, so the display collapses to
 
 $$
 [kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a=0 ,

@@ -259,7 +259,7 @@ a = \gamma\left(a_2 + \beta A_{2,\parallel}\right),
 A_{2,\parallel} = \vec u_x\cdot\vec A_2,
 $$
 
-the inverse of the relations $a_2 = \gamma(a-\beta A_\parallel)$, $A_{2,\parallel} = \gamma(A_\parallel-\beta a)$. The sign is the direction convention of the parent articles: the rotor with vector part $+\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ carries $S$ to the frame moving with $+\vec v_b$, and the inverse relation above carries $S_2$ back to $S$.
+the inverse of the relations $a_2 = \gamma(a-\beta A_\parallel)$, $A_{2,\parallel} = \gamma(A_\parallel-\beta a)$. The sign is the direction convention of the parent articles: the rotor with vector part $+\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ carries $S$ to the frame moving with $+\vec v_b$, and the inverse relation above carries $S_2$ back to $S$.
 
 Now apply this to two events that are simultaneous in $S_2$ and separated along the boost direction by $\delta x_2$. Then $a_2 = \delta r'_{t,2} = 0$ and $A_{2,\parallel} = \delta x_2$, so
 

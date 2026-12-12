@@ -134,7 +134,7 @@ Both columns agree to the seven decimals printed, a residual below $5\times10^{-
 
 ## Transformation Properties
 
-The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an $N$-regular element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{bst}}}{2}$, and act on the left by a boost factor of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$,
+The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an $N$-regular element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{bst}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{bst}}}{2}$, and act on the left by a boost factor of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$,
 
 $$
 \tilde U_{\mathrm b}(\xi_{\mathrm{pot}},\vec u_{\xi_{\mathrm{pot}}})=\cosh\frac{\xi_{\mathrm{pot}}}{2}+i\sinh\frac{\xi_{\mathrm{pot}}}{2}\vec u_{\xi_{\mathrm{pot}}} .
@@ -216,7 +216,7 @@ The cone is reached at infinite rapidity with a vanishing scale. The massless pa
 $$
 \varrho\longrightarrow0,\qquad
 \theta_{\mathrm{rap}}\longrightarrow\infty,\qquad
-\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2},\ \varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}\ \text{finite},
+\varrho\cosh\frac{\theta_{\mathrm{bst}}}{2},\ \varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}\ \text{finite},
 $$
 
 which sends $\rho_{\mathrm{num}}\to0$ and $\langle\tilde\Xi\rangle_{*}\to$ twice the square of the surviving half-amplitude. For the chiral element the two values are $1$ and $1$, so the Euclidean size is $2$ in the limit and $j_0$ is $2$.
@@ -374,7 +374,7 @@ the sum over the six coordinate planes. Substituting gives the claim. The bracke
 
 Claim. $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ and $\lvert N(\tilde\Xi)\rvert=\varrho^{2}$ for an $N$-regular element.
 
-*Proof.* The Euclidean size is not multiplicative in general — $e_t+i\vec e_x$ and $e_t-i\vec e_x$ each have size $2$ and their product is $0$ — so the factors are handled one at a time. Multiplication by the central phase multiplies every coefficient by a unit complex number and leaves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ fixed. Right multiplication by the real unit $\tilde u_{\mathrm r}$ acts on the four complex coefficients by the same real orthogonal $4\times4$ matrix that it induces on $\mathbb{R}^{4}$, and an orthogonal real matrix preserves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$; the same holds for left multiplication, since the real unit quaternions act orthogonally on both sides. What remains is the boost factor alone, whose two coefficients are $\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $i\sinh\frac{\theta_{\mathrm{rap}}}{2}u_{\imath}$, so
+*Proof.* The Euclidean size is not multiplicative in general — $e_t+i\vec e_x$ and $e_t-i\vec e_x$ each have size $2$ and their product is $0$ — so the factors are handled one at a time. Multiplication by the central phase multiplies every coefficient by a unit complex number and leaves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ fixed. Right multiplication by the real unit $\tilde u_{\mathrm r}$ acts on the four complex coefficients by the same real orthogonal $4\times4$ matrix that it induces on $\mathbb{R}^{4}$, and an orthogonal real matrix preserves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$; the same holds for left multiplication, since the real unit quaternions act orthogonally on both sides. What remains is the boost factor alone, whose two coefficients are $\cosh\frac{\theta_{\mathrm{bst}}}{2}$ and $i\sinh\frac{\theta_{\mathrm{bst}}}{2}u_{\imath}$, so
 
 $$
 \langle\tilde U_{\Psi,\mathrm b}\rangle_{*}=\cosh^{2}\frac{\theta_{\mathrm{bst}}}{2}+\sinh^{2}\frac{\theta_{\mathrm{bst}}}{2}\sum_{\imath\in\{x,y,z\}}u_{\imath}^{2}=\cosh^{2}+\sinh^{2}=\cosh\theta_{\mathrm{bst}} .

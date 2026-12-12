@@ -21,7 +21,7 @@ turns into a theorem, and the continuous word does not carry it as data. The las
 The map takes the eight parameters to the element. With $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, $\theta_{\mathrm{rap}}\ge0$ with a unit axis $\vec u_{\mathrm b}$, and $\theta_{\mathrm{rot}}\in[0,2\pi]$ with a unit axis $\vec u_{\mathrm r}$,
 
 $$
-(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rap}},\vec u_{\mathrm b},\theta_{\mathrm{rot}},\vec u_{\mathrm r})
+(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\vec u_{\mathrm b},\theta_{\mathrm{rot}},\vec u_{\mathrm r})
 \longmapsto
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}.
 $$
@@ -117,8 +117,8 @@ The other closures are conditions on the spin's transport. A condition of Frenke
 The sign $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is a function of four parameters and not an independent datum. Its display is
 
 $$
-\varepsilon=\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}
--i\,\kappa\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},
+\varepsilon=\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}
+-i\,\kappa\,\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},
 \qquad
 \kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r},
 $$

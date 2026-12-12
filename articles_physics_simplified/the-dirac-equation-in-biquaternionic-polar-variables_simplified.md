@@ -11,7 +11,7 @@
 
 ### 1. The word is a bijection on the $N$-regular set, and it is not a split
 
-The boost factor is not a phase: $(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})^2=+\frac{\theta_{\mathrm{rap}}^2}{4}e_t$ is positive, so the series sums to $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ — real scalar part at least one, growing instead of turning. The rotor is the opposite case: no $i$ stands in front, $\vec u_{\mathrm r}^2=-e_t$ makes the argument square negative, and $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$.
+The boost factor is not a phase: $(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b})^2=+\frac{\theta_{\mathrm{rap}}^2}{4}e_t$ is positive, so the series sums to $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ — real scalar part at least one, growing instead of turning. The rotor is the opposite case: no $i$ stands in front, $\vec u_{\mathrm r}^2=-e_t$ makes the argument square negative, and $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$.
 
 The word has eight real parameters against the element's eight real components and on its domain is a bijection: it adds no object and drops no datum. The domain is the article's first qualification: the complete polar decomposition exists if and only if $N(\tilde\Xi)\neq0$, that is if and only if $\tilde\Xi$ is $N$-regular, and it fails on every $N$-degenerate element — there is no third case and no extension of the word to $N=0$, so every statement is a statement about the $N$-regular field.
 

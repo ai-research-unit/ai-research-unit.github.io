@@ -20,7 +20,7 @@ The group $G=SL_2(\mathbb{C})$ has a minimal parabolic subgroup
 $$
 B=MAN,\qquad
 M=\Bigl\{\operatorname{diag}(e^{i\theta_{\mathrm{rot}}/2},e^{-i\theta_{\mathrm{rot}}/2})\Bigr\},\quad
-A=\Bigl\{\operatorname{diag}(e^{\theta_{\mathrm{rap}}/2},e^{-\theta_{\mathrm{rap}}/2})\Bigr\},\quad
+A=\Bigl\{\operatorname{diag}(e^{\theta_{\mathrm{bst}}/2},e^{-\theta_{\mathrm{bst}}/2})\Bigr\},\quad
 N=\Bigl\{\begin{pmatrix}1&z\\0&1\end{pmatrix}\Bigr\},
 $$
 

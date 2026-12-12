@@ -68,7 +68,7 @@ The normal case. The two polar factors commute with $\tilde Q$ exactly when $\ti
 
 The non-normal gap. The spectrum determines $\{\varrho,\theta_{\mathrm{pha}},U_t\}$ and stops. The rapidity, the angle and the axes are three further unknowns for one complex equation, and the worked example exhibits two different words with the same spectrum.
 
-The rigid sector. On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, the angles satisfy $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the axes are orthogonal on the Jordan part, and the closed form reduces the four parameters to one complex number, one angle and a frame.
+The rigid sector. On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, the angles satisfy $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the axes are orthogonal on the Jordan part, and the closed form reduces the four parameters to one complex number, one angle and a frame.
 
 The three pairings. Quaternion: $\tilde Q=\tilde q\exp(i\tilde\Theta)$ with $\tilde q=\varrho\tilde u_{\mathrm r}$ a real quaternion. Hamilton: $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\exp(\vec U\Theta)$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}$ central and $\vec U$ a root of $-e_t$. Cartan: $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H^{2}=\tilde Q\tilde Q^{*}$ Hermitian positive and $\tilde Q_0$ $*$-unitary.
 
@@ -124,10 +124,10 @@ The word is a chart, so it says nothing about time. A chart of a group describes
 The two walls fail in opposite directions. Approaching the null cone along the standard family
 
 $$
-\tilde Q(\theta_{\mathrm{rap}})=R e^{-\theta_{\mathrm{rap}}/2}\,\omega\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\tilde u_{\mathrm r},
+\tilde Q(\theta_{\mathrm{rap}})=R e^{-\theta_{\mathrm{bst}}/2}\,\omega\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\tilde u_{\mathrm r},
 $$
 
-the modulus falls as $e^{-\theta_{\mathrm{rap}}/2}$ and the boost grows as $e^{+\theta_{\mathrm{rap}}/2}$, and the product converges to $\frac{R\omega}{2}(e_t+i\vec u_{\mathrm b})\tilde u_{\mathrm r}$, a null element of rank one. The word diverges in both of its parameters and the element has a limit: the chart breaks and the group does not.
+the modulus falls as $e^{-\theta_{\mathrm{bst}}/2}$ and the boost grows as $e^{+\theta_{\mathrm{bst}}/2}$, and the product converges to $\frac{R\omega}{2}(e_t+i\vec u_{\mathrm b})\tilde u_{\mathrm r}$, a null element of rank one. The word diverges in both of its parameters and the element has a limit: the chart breaks and the group does not.
 
 Which stratum the limit lands on is decided by the rotor and not by the rate. Write $\tilde u_{\mathrm r}=a\,e_t+b\,\vec u_{\mathrm b}+\tilde u_\perp$ with $a,b\in\mathbb{R}$ and $\tilde u_\perp$ orthogonal to $\vec u_{\mathrm b}$, and put $L$ for the limit. Then
 
@@ -214,9 +214,9 @@ so the unit factor is unipotent up to a sign and the sign is the only trace of t
 The word is constrained, not free. On $\Sigma_{11}$ the two angles are independent; here they are tied. The scalar part of the unit factor is $c_{\mathrm b}c_{\mathrm r}-i s_{\mathrm b}s_{\mathrm r}c$, and it must equal the real number $\varepsilon$. Its imaginary part vanishes and its real part is $\varepsilon$:
 
 $$
-\boxed{\;\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon\;},
+\boxed{\;\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon\;},
 \qquad
-\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0 .
+\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0 .
 $$
 
 One complex equation on the six parameters of the unit factor, which is why the unipotent set has real dimension four.
@@ -224,21 +224,21 @@ One complex equation on the six parameters of the unit factor, which is why the 
 The frame is orthogonal on the Jordan part. There $\theta_{\mathrm{rap}}>0$, $\theta_{\mathrm{rot}}\notin\{0,\pi,2\pi\}$ and $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$, and the two angles are tied by
 
 $$
-\Bigl\lvert\cos\frac{\theta_{\mathrm{rot}}}{2}\Bigr\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{rap}}}{2}},\qquad
+\Bigl\lvert\cos\frac{\theta_{\mathrm{rot}}}{2}\Bigr\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{bst}}}{2}},\qquad
 \varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{rot}}}{2}.
 $$
 
 The rapidity is a function of the spin angle and the sign is a function of the quadrant. The independent data are the angle, the boost axis and the rotor axis in the great circle orthogonal to the boost axis: $1+2+1=4$, the dimension of the punctured nilpotent cone.
 
-The lock is checkable in one line. At $\theta_{\mathrm{rot}}=0.5,1,2,3$ the relation gives $\theta_{\mathrm{rap}}=0.505291$, $1.044476$, $2.452382$, $6.681355$, and the product $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)$ is $1.000000000000$ in all four cases. As $\theta_{\mathrm{rot}}\to\pi$ the rapidity diverges; $\theta_{\mathrm{rot}}=\pi$ itself is not attained, because it would force $\cos(\theta_{\mathrm{rot}}/2)=0$.
+The lock is checkable in one line. At $\theta_{\mathrm{rot}}=0.5,1,2,3$ the relation gives $\theta_{\mathrm{rap}}=0.505291$, $1.044476$, $2.452382$, $6.681355$, and the product $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)$ is $1.000000000000$ in all four cases. As $\theta_{\mathrm{rot}}\to\pi$ the rapidity diverges; $\theta_{\mathrm{rot}}=\pi$ itself is not attained, because it would force $\cos(\theta_{\mathrm{rot}}/2)=0$.
 
 ### The Closed Form
 
 The whole sector has one shape.
 
 $$
-\tilde Q=Q_t\Bigl(e_t+i\tanh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}+\tan\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r}
-+i\tanh\frac{\theta_{\mathrm{rap}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}\Bigr).
+\tilde Q=Q_t\Bigl(e_t+i\tanh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}+\tan\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r}
++i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}\Bigr).
 $$
 
 The complex number $Q_t$ carries the scale and the phase; the bracket is a unipotent written in an orthogonal frame, and it is automatically null because the three coefficients satisfy $\tanh^{2}-\tan^{2}+\tanh^{2}\tan^{2}=0$ under the locking relation. The cross term carries the plus sign because its coefficient is imaginary.
@@ -551,7 +551,7 @@ The readings are the archive's. Each of the eight is labelled, bounded, and carr
 
 **The word is a coordinate chart on the group of invertibles.** $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with eight real parameters, unique up to the directions where an axis vanishes, verified to $1.5\times10^{-16}$ on random elements of the regular sector.
 
-Two sectors, two shapes. On $\Sigma_{11}$ the element has two distinct eigenvalues and a two-mode flow with reciprocal exponents. On $\Sigma_{10}$ it is a scalar times a unipotent, the eigenvalues coincide, the angles are tied by $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the axes are orthogonal, and the closed form reduces four parameters to one complex number, one angle and a frame.
+Two sectors, two shapes. On $\Sigma_{11}$ the element has two distinct eigenvalues and a two-mode flow with reciprocal exponents. On $\Sigma_{10}$ it is a scalar times a unipotent, the eigenvalues coincide, the angles are tied by $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the axes are orthogonal, and the closed form reduces four parameters to one complex number, one angle and a frame.
 
 The two walls fail in opposite directions. At the null cone the word diverges and the element has a limit; at the spectral cone the word has a limit and the eigenbasis diverges. The polar decomposition crosses the spectral wall and the spectral decomposition does not.
 

@@ -122,7 +122,7 @@ Both factors lie in $G$, which is the statement that the word is a decomposition
 
 ### The Boost Reading
 
-A Hermitian element of unit norm with positive-definite image is exactly $\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$ for a unique $\theta_{\mathrm{rap}}\ge0$ and a unique $\vec u_{\mathrm b}\in S^{2}$. Uniqueness of the parameters: the Hermitian element has a real scalar part $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\ge1$ and an imaginary vector part $i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$, so the pair $(\theta_{\mathrm{rap}},\vec u_{\mathrm b})$ is read off, with the direction undefined only at $\theta_{\mathrm{rap}}=0$. Positivity of the matrix is equivalent to $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}>0$, which is always true; the condition $\theta_{\mathrm{rap}}\ge0$ is what removes the sign ambiguity.
+A Hermitian element of unit norm with positive-definite image is exactly $\exp(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b})$ for a unique $\theta_{\mathrm{rap}}\ge0$ and a unique $\vec u_{\mathrm b}\in S^{2}$. Uniqueness of the parameters: the Hermitian element has a real scalar part $\cosh\tfrac{\theta_{\mathrm{bst}}}{2}\ge1$ and an imaginary vector part $i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$, so the pair $(\theta_{\mathrm{rap}},\vec u_{\mathrm b})$ is read off, with the direction undefined only at $\theta_{\mathrm{rap}}=0$. Positivity of the matrix is equivalent to $\cosh\tfrac{\theta_{\mathrm{bst}}}{2}>0$, which is always true; the condition $\theta_{\mathrm{rap}}\ge0$ is what removes the sign ambiguity.
 
 ### The Verification
 
@@ -167,7 +167,7 @@ The group has real dimension six. The boost factor has three parameters and the 
 
 The other count a reader will meet starts from the algebra. A biquaternion has eight real coordinates, and the unit-norm condition is one complex equation, that is **two** real equations. So the group is "eight coordinates modulo two".
 
-The word reproduces the same arithmetic in a different way: the boost factor is written as a four-component object $(\cosh\tfrac{\theta_{\mathrm{rap}}}{2},\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$ subject to one constraint (the hyperboloid), and the rotation factor as a four-component unit quaternion subject to one constraint (the sphere). Eight coordinates, two constraints, six.
+The word reproduces the same arithmetic in a different way: the boost factor is written as a four-component object $(\cosh\tfrac{\theta_{\mathrm{bst}}}{2},\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b})$ subject to one constraint (the hyperboloid), and the rotation factor as a four-component unit quaternion subject to one constraint (the sphere). Eight coordinates, two constraints, six.
 
 | bookkeeping | coordinates | constraints | dimension |
 |---|---|---|---|
@@ -199,7 +199,7 @@ $\pm e_t$ both have $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{rot}}\in\{0,2
 
 ### The Wall Elements
 
-An element of the group is never null, since its norm is $1$. What can be null is the *generator*: a scalar-free $\tilde X$ with $\langle\tilde X\rangle_{\natural}=0$ is nilpotent, and its exponential is a unipotent element $e_t+\tilde X$. The word handles such an element without degenerating: it has ordinary polar factors, and its scalar part is only $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}$. The null generator is the exceptional case of the exponential chart, not of the word.
+An element of the group is never null, since its norm is $1$. What can be null is the *generator*: a scalar-free $\tilde X$ with $\langle\tilde X\rangle_{\natural}=0$ is nilpotent, and its exponential is a unipotent element $e_t+\tilde X$. The word handles such an element without degenerating: it has ordinary polar factors, and its scalar part is only $\cosh\tfrac{\theta_{\mathrm{bst}}}{2}$. The null generator is the exceptional case of the exponential chart, not of the word.
 
 ### The Rotation at $\pi$
 

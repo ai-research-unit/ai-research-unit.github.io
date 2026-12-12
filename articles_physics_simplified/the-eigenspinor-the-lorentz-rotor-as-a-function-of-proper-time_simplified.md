@@ -25,7 +25,7 @@ $$
 \tilde U=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t-i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u,
 $$
 
-which is the *quaternion conjugate* of the lab-to-moving boost biquaternion $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$. The sign is fixed by the definition: the eigenspinor carries the rest frame to the laboratory, so it is the inverse of the lab-to-moving rotor, and $\tilde U^{\natural}=\tilde U^{-1}$ for a unit rotor.
+which is the *quaternion conjugate* of the lab-to-moving boost biquaternion $\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$. The sign is fixed by the definition: the eigenspinor carries the rest frame to the laboratory, so it is the inverse of the lab-to-moving rotor, and $\tilde U^{\natural}=\tilde U^{-1}$ for a unit rotor.
 
 For this boost the rotor is Hermitian, $\tilde U^{*}=\tilde U$, and of unit norm, so $\tilde U\tilde U^{*}=\tilde U^{2}=\gamma(e_t-i\beta\vec u)$ with $\beta=v$, hence $\tilde{P}_\Phi=im\,\tilde U^{2}=i\gamma m(e_t-i\beta\vec u)=m\gamma(i\,e_t+\vec v)$ — that is, $\tilde{P}_\Phi=m\tilde V_\Phi$ with $\vec v=\beta\vec u$. So the four-velocity and the Lorentz factor are read off by $\tilde V_\Phi=i\,\tilde U\tilde U^{*}$ and $\gamma=\mathrm{Sc}(\tilde U\tilde U^{*})$, or component by component from $\tilde{P}_\Phi=m\tilde V_\Phi$.
 

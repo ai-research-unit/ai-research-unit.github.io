@@ -38,7 +38,7 @@ For the two families the spectrum is even smaller:
 
 | element | eigenvalues | spectral parameters |
 |---|---|---|
-| boost of rapidity $\theta_{\mathrm{bst}}$ | $e^{\pm\theta_{\mathrm{bst}}/2}$, real positive | the modulus only, $\log\varrho\,e^{i\theta_{\mathrm{pha}}}=\theta_{\mathrm{rap}}/2$ |
+| boost of rapidity $\theta_{\mathrm{bst}}$ | $e^{\pm\theta_{\mathrm{bst}}/2}$, real positive | the modulus only, $\log\varrho\,e^{i\theta_{\mathrm{pha}}}=\theta_{\mathrm{bst}}/2$ |
 | rotation of angle $\theta_{\mathrm{rot}}$ | $e^{\pm i\theta_{\mathrm{rot}}/2}$, on the unit circle | the phase only, $\theta_{\mathrm{pha}}=\theta_{\mathrm{rot}}/2$ |
 | general | $\mu$, $\mu^{-1}$ | both |
 
@@ -207,12 +207,12 @@ so $1.466$ and $1.350$ — not the true $1.763$ and $1.571$. The gap is not a ro
 The reason is visible in the scalar part. For a word whose axes make an angle $\gamma$,
 
 $$
-Q_t=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\cos\tfrac{\theta_{\mathrm{rot}}}{2}
--i\,\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,c,
+Q_t=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}\cos\tfrac{\theta_{\mathrm{rot}}}{2}
+-i\,\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,c,
 \qquad c=\cos\gamma ,
 $$
 
-and the two angles do not fix $Q_t$ unless $c$ is known. For the element above, $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}=\sqrt2$ and $\sinh\tfrac{\theta_{\mathrm{rap}}}{2}=1$, so the real part is $\sqrt2\cdot\tfrac{1}{\sqrt2}=1$ and the imaginary part is $\tfrac{1}{\sqrt2}\cdot\tfrac{1}{\sqrt2}=\tfrac12$, giving $Q_t=1-\tfrac{i}{2}$ as computed. A reader who uses the parallel-axis formula $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}$ gets the real part $1$ and misses the imaginary part entirely, hence a real spectrum where the element has a complex one.
+and the two angles do not fix $Q_t$ unless $c$ is known. For the element above, $\cosh\tfrac{\theta_{\mathrm{bst}}}{2}=\sqrt2$ and $\sinh\tfrac{\theta_{\mathrm{bst}}}{2}=1$, so the real part is $\sqrt2\cdot\tfrac{1}{\sqrt2}=1$ and the imaginary part is $\tfrac{1}{\sqrt2}\cdot\tfrac{1}{\sqrt2}=\tfrac12$, giving $Q_t=1-\tfrac{i}{2}$ as computed. A reader who uses the parallel-axis formula $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}$ gets the real part $1$ and misses the imaginary part entirely, hence a real spectrum where the element has a complex one.
 
 So the two named angles are not functions of the spectrum. The spectrum carries $(\log\varrho\,e^{i\theta_{\mathrm{pha}}},\theta_{\mathrm{pha}})$; the frame carries $(\theta_{\mathrm{rap}},\theta_{\mathrm{rot}},\vec u_{\mathrm b},\vec u_{\mathrm r})$ up to the sheet. The direction between the axes is the datum that the spectrum does not carry, and the worked element is the smallest case in which its absence is visible.
 
@@ -235,7 +235,7 @@ For the worked element, with $\vec u_{\mathrm b}=\vec e_x$, the eigenvalues are 
 Take $\theta_{\mathrm{rap}}=0.8$ and the two axes $\vec e_x$ and $\vec e_y$. The two frames' eigenvalues are both
 
 $$
-e^{\theta_{\mathrm{rap}}/2}=1.491825,\qquad e^{-\theta_{\mathrm{rap}}/2}=0.670320,
+e^{\theta_{\mathrm{bst}}/2}=1.491825,\qquad e^{-\theta_{\mathrm{bst}}/2}=0.670320,
 $$
 
 to six places, so the spectra are equal. The matrices differ, and the difference has norm $0.821505$ — not a small discrepancy but a difference of the same order as the elements themselves.
@@ -293,7 +293,7 @@ $$
 Then the representation's action of the group element $\exp(\theta_{\mathrm{rap}} K_z)$ on the weight vector is multiplication by
 
 $$
-e^{\theta_{\mathrm{rap}}\,w_\pm(K_z)}=e^{\pm\theta_{\mathrm{rap}}/2},
+e^{\theta_{\mathrm{rap}}\,w_\pm(K_z)}=e^{\pm\theta_{\mathrm{bst}}/2},
 $$
 
 which is exactly the eigenvalue computed above.
@@ -302,11 +302,11 @@ which is exactly the eigenvalue computed above.
 
 | object | value on the fundamental | where it appears |
 |---|---|---|
-| weight $w_+$ | $+\tfrac12$ | $\eta_{+}=e^{+\theta_{\mathrm{rap}}/2}$ |
+| weight $w_+$ | $+\tfrac12$ | $\eta_{+}=e^{+\theta_{\mathrm{bst}}/2}$ |
 | $B$, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square root of the squared vector part, and the square itself | — |
 | $\eta_{\pm}=Q_t\pm iB$ | the two eigenvalues of the general element | — |
 | $\vec Z=-i\vec Q/B$, $P_\pm=\tfrac12(e_t\pm\vec Z)$ | the unit vector of the vector part and the two eigenprojectors | — |
-| weight $w_-$ | $-\tfrac12$ | $\eta_{-}=e^{-\theta_{\mathrm{rap}}/2}$ |
+| weight $w_-$ | $-\tfrac12$ | $\eta_{-}=e^{-\theta_{\mathrm{bst}}/2}$ |
 | sum $w_++w_-$ | $0$ | $\det=1$ |
 | root of the adjoint | $\pm1$ | eigenvalue ratio $e^{2\theta_{\mathrm{rap}}}$ |
 
@@ -327,7 +327,7 @@ The fundamental representation has eigenvalues $\pm\tfrac12\alpha$ on the same C
 
 ### The Shift by $\rho$
 
-The sum of the two weights is zero, and the Weyl vector is $\rho=\tfrac12\alpha$. Adding $\rho$ to each weight gives $\{0,1\}$, the two integers that label the two states of a two-level system. That shift is the reason the eigenvalues $e^{\pm\theta_{\mathrm{rap}}/2}$ are conventionally rewritten as $e^{\theta_{\mathrm{rap}}/2}$ and $e^{-\theta_{\mathrm{rap}}/2}$ rather than as a symmetric pair around one, and it is the reason the second Casimir's eigenvalues are $m(m+1)$ rather than $m^{2}$.
+The sum of the two weights is zero, and the Weyl vector is $\rho=\tfrac12\alpha$. Adding $\rho$ to each weight gives $\{0,1\}$, the two integers that label the two states of a two-level system. That shift is the reason the eigenvalues $e^{\pm\theta_{\mathrm{bst}}/2}$ are conventionally rewritten as $e^{\theta_{\mathrm{bst}}/2}$ and $e^{-\theta_{\mathrm{bst}}/2}$ rather than as a symmetric pair around one, and it is the reason the second Casimir's eigenvalues are $m(m+1)$ rather than $m^{2}$.
 
 ### Why Two and Only Two
 

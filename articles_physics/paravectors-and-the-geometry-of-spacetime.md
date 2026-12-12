@@ -161,8 +161,8 @@ so the cross terms in the congruence cancel and the squared term contributes a m
 
 $$
 \tilde U_{\Psi,\mathrm b}\,p_\perp\,\tilde U_{\Psi,\mathrm b}^{*}
-=\left(\cosh\frac{\theta_{\mathrm{rap}}}{2}+\sinh\frac{\theta_{\mathrm{rap}}}{2}i\vec u_{\mathrm b}\right)p_\perp\left(\cosh\frac{\theta_{\mathrm{rap}}}{2}+\sinh\frac{\theta_{\mathrm{rap}}}{2}i\vec u_{\mathrm b}\right)
-=\left(\cosh^2\frac{\theta_{\mathrm{rap}}}{2}-\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\right)p_\perp=p_\perp .
+=\left(\cosh\frac{\theta_{\mathrm{bst}}}{2}+\sinh\frac{\theta_{\mathrm{bst}}}{2}i\vec u_{\mathrm b}\right)p_\perp\left(\cosh\frac{\theta_{\mathrm{bst}}}{2}+\sinh\frac{\theta_{\mathrm{bst}}}{2}i\vec u_{\mathrm b}\right)
+=\left(\cosh^2\frac{\theta_{\mathrm{bst}}}{2}-\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\right)p_\perp=p_\perp .
 $$
 
 *The coplanar part.* The element $p_\parallel$ is a scalar plus a multiple of $i\vec u_{\mathrm b}$, hence commutes with $i\vec u_{\mathrm b}$ and with the rotor, and the congruence collapses to a square:

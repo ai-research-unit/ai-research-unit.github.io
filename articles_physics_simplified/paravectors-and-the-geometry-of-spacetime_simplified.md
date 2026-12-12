@@ -39,7 +39,7 @@ $$
 \tilde U_{\Psi,\mathrm b}\,p\,\tilde U_{\Psi,\mathrm b}^{*}=\tilde V_{\Phi,\mathrm p}\,p_\parallel+p_\perp .
 $$
 
-The two parts transform separately: two orthogonal imaginary vectors anticommute, so for $p_\perp$ the cross terms cancel and the squared term gives $\cosh^{2}(\theta_{\mathrm{rap}}/2)-\sinh^{2}(\theta_{\mathrm{rap}}/2)=1$, leaving $p_\perp$ fixed; while $p_\parallel$ commutes with the rotor, so the congruence collapses to a square, $\tilde U_{\Psi,\mathrm b}p_\parallel\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{2}p_\parallel=\tilde V_{\Phi,\mathrm p}p_\parallel$.
+The two parts transform separately: two orthogonal imaginary vectors anticommute, so for $p_\perp$ the cross terms cancel and the squared term gives $\cosh^{2}(\theta_{\mathrm{bst}}/2)-\sinh^{2}(\theta_{\mathrm{bst}}/2)=1$, leaving $p_\perp$ fixed; while $p_\parallel$ commutes with the rotor, so the congruence collapses to a square, $\tilde U_{\Psi,\mathrm b}p_\parallel\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{2}p_\parallel=\tilde V_{\Phi,\mathrm p}p_\parallel$.
 
 The operator content is that one two-sided action on the paravector space is a left multiplication on one part and no multiplication at all on the other — the proper velocity multiplies the coplanar part and the orthogonal part is fixed — and that is why a boost of a plane wave is a pair of one-sided operations rather than a conjugation. Against the two-sided operator the rule needs one factor instead of two; against a matrix it needs no basis in which the boost is aligned.
 

@@ -178,7 +178,7 @@ which is $E^{*2} - p^{*2} = m^2$ rearranged. For the example of Problem 1(d), $s
 **Solution (a).** Let $\tilde{P}_{\Phi} = \tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}$ be the total four-momentum, with $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -W^2$, where $W=\sqrt{s}>0$. The parent's relation between a four-velocity and its frame rotor, $\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}}$, applied to the total treated as a single body of mass $M_{\rm tot} = W$, gives the rotor
 $$
 \boxed{\ \tilde U_{\rm CM} = \sqrt{-\frac{i}{W}\,\tilde{P}_{\Phi}^{\natural}}\ }
-= \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_V,
+= \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_V,
 \qquad
 \tilde U_{\rm CM}\tilde U^{\natural}_{\rm CM} = e_t,
 $$

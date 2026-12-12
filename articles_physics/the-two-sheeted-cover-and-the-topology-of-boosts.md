@@ -186,8 +186,8 @@ This is the familiar belt or plate trick: a rotation by $2\pi$ of an object atta
 The boosts are the other factor of the polar decomposition, and their manifold is simpler. A pure boost of rapidity $\theta_{\mathrm{bst}}$ along the unit direction $\vec u$ has the rotor
 
 $$
-B(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u
-= \exp\!\left(\frac{\theta_{\mathrm{rap}}}{2}\,i\vec u\right),
+B(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\,\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u
+= \exp\!\left(\frac{\theta_{\mathrm{bst}}}{2}\,i\vec u\right),
 \qquad
 \theta_{\mathrm{rap}}\in\mathbb{R},
 \qquad
@@ -197,7 +197,7 @@ $$
 It is Hermitian, $B^{*} = B$, of unit norm, and positive. The pair $(\theta_{\mathrm{rap}},\vec u)$ is not unique: $\theta_{\mathrm{rap}} = 0$ is the identity for every direction, and $(\theta_{\mathrm{rap}},\vec u)$ and $(-\theta_{\mathrm{rap}},-\vec u)$ describe the same boost. The boost manifold is therefore the space of scalar-free Hermitian generators,
 
 $$
-\mathcal{B} = \left\{\, \tfrac{\theta_{\mathrm{rap}}}{2}\,i\vec u : \theta_{\mathrm{rap}}\in\mathbb{R},\ \vec u\in S^2 \,\right\} = i\,\mathbb{R}^3 ,
+\mathcal{B} = \left\{\, \tfrac{\theta_{\mathrm{bst}}}{2}\,i\vec u : \theta_{\mathrm{rap}}\in\mathbb{R},\ \vec u\in S^2 \,\right\} = i\,\mathbb{R}^3 ,
 $$
 
 the image of the exponential map on the three-dimensional space of pure imaginary vectors, and it is **diffeomorphic to $\mathbb{R}^3$** with coordinates $\vec\beta = \theta_{\mathrm{rap}}\,\vec u$. It is contractible: every loop in $\mathcal{B}$ shrinks to a point, and there is no nontrivial topology to be found. Consequently the homotopy type of the group is that of its compact factor, $SO^{+}(1,3)\simeq SO(3)\times\mathbb{R}^3\simeq SO(3)$ and $SL(2,\mathbb{C})\simeq SU(2)\times\mathbb{R}^3\simeq SU(2)$.
@@ -250,13 +250,13 @@ For two boosts of equal rapidity $\theta_{\mathrm{bst}}$ whose directions make a
 
 $$
 \boxed{\;
-\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2\dfrac{\theta_{\mathrm{rap}}}{2}\,\sin\theta}
-{\cosh^2\dfrac{\theta_{\mathrm{rap}}}{2} + \sinh^2\dfrac{\theta_{\mathrm{rap}}}{2}\,\cos\theta} \;}
+\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2\dfrac{\theta_{\mathrm{bst}}}{2}\,\sin\theta}
+{\cosh^2\dfrac{\theta_{\mathrm{bst}}}{2} + \sinh^2\dfrac{\theta_{\mathrm{bst}}}{2}\,\cos\theta} \;}
 $$
 
 This is the equal-rapidity form of the standard composition law; the general case of unequal rapidities is obtained by the same polar decomposition with two different rapidities.
 
-**Derivation.** Take the first boost along $\vec e_z$ and the second along $\vec u_2 = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$, so that the plane is spanned by $\vec e_x$ and $\vec e_z$ and the normal is $\vec e_y$. Writing $c = \cosh(\theta_{\mathrm{rap}}/2)$, $s = \sinh(\theta_{\mathrm{rap}}/2)$, the product has the expansion
+**Derivation.** Take the first boost along $\vec e_z$ and the second along $\vec u_2 = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$, so that the plane is spanned by $\vec e_x$ and $\vec e_z$ and the normal is $\vec e_y$. Writing $c = \cosh(\theta_{\mathrm{bst}}/2)$, $s = \sinh(\theta_{\mathrm{bst}}/2)$, the product has the expansion
 
 $$
 B_1B_2 = \left(c + is\,\vec e_z\right)\left(c + is\left(\sin\theta\,\vec e_x + \cos\theta\,\vec e_z\right)\right).
@@ -285,16 +285,16 @@ $$
 \tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{s^2\sin\theta}{c^2 + s^2\cos\theta},
 $$
 
-which is the displayed formula in terms of $c = \cosh(\theta_{\mathrm{rap}}/2)$ and $s = \sinh(\theta_{\mathrm{rap}}/2)$. The verification below confirms it numerically.
+which is the displayed formula in terms of $c = \cosh(\theta_{\mathrm{bst}}/2)$ and $s = \sinh(\theta_{\mathrm{bst}}/2)$. The verification below confirms it numerically.
 
-**Limits.** The formula has two instructive limits. For small rapidity, $\sinh(\theta_{\mathrm{rap}}/2)\approx\theta_{\mathrm{rap}}/2$ and $\cosh(\theta_{\mathrm{rap}}/2)\approx1$, so
+**Limits.** The formula has two instructive limits. For small rapidity, $\sinh(\theta_{\mathrm{bst}}/2)\approx\theta_{\mathrm{bst}}/2$ and $\cosh(\theta_{\mathrm{bst}}/2)\approx1$, so
 
 $$
 \theta_{\mathrm{wgn}}\approx\frac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\theta
 \qquad(\theta_{\mathrm{rap}}\ll1),
 $$
 
-a purely relativistic effect: it vanishes as $v^{2}$. For large rapidity, $\sinh(\theta_{\mathrm{rap}}/2)\approx\cosh(\theta_{\mathrm{rap}}/2)\approx \exp(\theta_{\mathrm{rap}}/2)/2$, so the ratio tends to $\sin\theta/(1+\cos\theta) = \tan(\theta/2)$ and
+a purely relativistic effect: it vanishes as $v^{2}$. For large rapidity, $\sinh(\theta_{\mathrm{bst}}/2)\approx\cosh(\theta_{\mathrm{bst}}/2)\approx \exp(\theta_{\mathrm{bst}}/2)/2$, so the ratio tends to $\sin\theta/(1+\cos\theta) = \tan(\theta/2)$ and
 
 $$
 \theta_{\mathrm{wgn}}\ \longrightarrow\ \theta
@@ -375,7 +375,7 @@ contractible and carrying none of the topology; the decomposition of the group i
 $$
 B_1B_2 = \tilde u_{\mathrm r}(\theta_{\mathrm{wgn}},\vec u_{\mathrm r2})\,B_{\mathrm{right}}(\theta_{\mathrm{rap},\mathrm{eff}},\vec u_{\mathrm{eff}}),
 \qquad
-\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2\tfrac{\theta_{\mathrm{rap}}}{2}\sin\theta}{\cosh^2\tfrac{\theta_{\mathrm{rap}}}{2}+\sinh^2\tfrac{\theta_{\mathrm{rap}}}{2}\cos\theta},
+\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2\tfrac{\theta_{\mathrm{bst}}}{2}\sin\theta}{\cosh^2\tfrac{\theta_{\mathrm{bst}}}{2}+\sinh^2\tfrac{\theta_{\mathrm{bst}}}{2}\cos\theta},
 $$
 
 with $\theta_{\mathrm{wgn}}\approx\tfrac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\theta$ for small rapidity and $\theta_{\mathrm{wgn}}\to\theta$ as $\theta_{\mathrm{rap}}\to\infty$. The two-sheeted cover and the Wigner rotation are the same compact structure seen from the topological and the compositional side.
@@ -393,11 +393,11 @@ with $\theta_{\mathrm{wgn}}\approx\tfrac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\the
 | $\ker\pi = \{\pm e_t\}$, $\pi_1(SO^+(1,3))=\mathbb{Z}/2$ | Two-sheeted universal cover |
 | $SL(2,\mathbb{C}) = \{\tilde U_{\mathrm{lor}}:\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=e_t\}\cong SU(2)\times\mathbb{R}^3$ | Covering group manifold |
 | $R(\theta_{\mathrm{rot}}) = \cos\frac{\theta_{\mathrm{rot}}}{2} + \sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | Rotation rotor; $R(2\pi)=-e_t$, $R(4\pi)=e_t$ |
-| $B_{\mathrm{right}}(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ | Right polar boost, $B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}=\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ |
+| $B_{\mathrm{right}}(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$ | Right polar boost, $B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}=\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ |
 | $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}},\vec u) = \sqrt{\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{*}}$ | Left polar boost of the corpus word $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\tilde U_{\Psi,\mathrm b}\neq B_{\mathrm{right}}$ |
 | $\mathcal{B}\cong\mathbb{R}^3\cong\mathbb{H}^3\cong SL(2,\mathbb{C})/SU(2)$ | Boost manifold (hyperbolic three-space), contractible |
 | $SO(3)\to SO^+(1,3)\to\mathbb{H}^3$ | Fibration; topology carried by the rotation fiber |
-| $\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2(\theta_{\mathrm{rap}}/2)\sin\theta}{\cosh^2(\theta_{\mathrm{rap}}/2)+\sinh^2(\theta_{\mathrm{rap}}/2)\cos\theta}$ | Wigner angle for two equal-rapidity boosts |
+| $\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2(\theta_{\mathrm{bst}}/2)\sin\theta}{\cosh^2(\theta_{\mathrm{bst}}/2)+\sinh^2(\theta_{\mathrm{bst}}/2)\cos\theta}$ | Wigner angle for two equal-rapidity boosts |
 | $\theta_{\mathrm{wgn}}\to\frac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\theta$ ($\theta_{\mathrm{rap}}\ll1$), $\theta_{\mathrm{wgn}}\to\theta$ ($\theta_{\mathrm{rap}}\to\infty$) | Small- and large-rapidity limits |
 | $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
 

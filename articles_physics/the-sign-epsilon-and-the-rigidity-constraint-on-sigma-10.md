@@ -19,7 +19,7 @@ $$
 
 so $\lvert\varepsilon\rvert=1$ kills the real part and leaves the imaginary part standing. The sector needs both to vanish. That single display is the article's technical core and every other statement here is its consequence.
 
-The constraint has a name and the name is earned. On the sector the two angles are tied by $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$. This is the rigidity constraint: the rapidity is a function of the rotor's angle and not an independent variable. What follows for the fluid — a speed locked to a spin angle — is the next article's subject, [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html); this article treats the algebraic side, the range of the sign, and the sense in which the constraint *defines* the sector rather than following from it.
+The constraint has a name and the name is earned. On the sector the two angles are tied by $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$. This is the rigidity constraint: the rapidity is a function of the rotor's angle and not an independent variable. What follows for the fluid — a speed locked to a spin angle — is the next article's subject, [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html); this article treats the algebraic side, the range of the sign, and the sense in which the constraint *defines* the sector rather than following from it.
 
 In the potency vocabulary $\Sigma_{10}$ is the **scaled unipotent** sector: every element is $Q_tu$ with $u$ unipotent and $Q_t$ the scale, so the constraint is a statement about the single shape the sector carries.
 
@@ -43,8 +43,8 @@ With $\vec u_{\mathrm b}\vec u_{\mathrm r}=-\kappa+\vec u_{\mathrm b}\times\vec 
 
 $$
 \varepsilon
-=\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}
--i\,\kappa\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},
+=\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}
+-i\,\kappa\,\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},
 $$
 
 *Proof.* Multiply $\tilde U_{\Psi,\mathrm b}=(c_b,is_b\vec u_{\mathrm b})$ by $\tilde u_{\mathrm r}=(c_a,s_a\vec u_{\mathrm r})$ and read the scalar slot. The product of the two vector parts is $is_bs_a(-\kappa+\vec u_{\mathrm b}\times\vec u_{\mathrm r})$, whose scalar term is $-i\kappa s_bs_a$; the cross product is a vector and contributes nothing to the centre. The two scalar products give $c_bc_a$. The modulus is central and does not affect the ratio.
@@ -142,7 +142,7 @@ A reader who sees "$\varepsilon=\pm1$" and remembers "$\lvert\varepsilon\rvert=1
 The constraint is the identity, and its content is that the rapidity is not free. On the sector
 
 $$
-\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon,
+\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon,
 \qquad \varepsilon=\pm1,
 $$
 
@@ -204,7 +204,7 @@ The sign $\varepsilon$ is the element's scalar part divided by the modulus of it
 
 The square of the vector part obeys $B^{2}/(\varrho^{2}e^{2i\theta_{\mathrm{pha}}})=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a$, so the modulus of the sign controls the real part and the frames' orientation controls the imaginary part.
 
-The sector $\Sigma_{10}$ is exactly the locus $\varepsilon=\pm1$, equivalently the orthogonal locus with $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$. The surface $\lvert\varepsilon\rvert=1$ is strictly larger: it is seven-dimensional against the sector's six, and on it the sign's phase is free while the sector is where that phase is a multiple of $\pi$.
+The sector $\Sigma_{10}$ is exactly the locus $\varepsilon=\pm1$, equivalently the orthogonal locus with $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$. The surface $\lvert\varepsilon\rvert=1$ is strictly larger: it is seven-dimensional against the sector's six, and on it the sign's phase is free while the sector is where that phase is a multiple of $\pi$.
 
 The rigidity constraint is therefore the sector's definition and not a consequence of an equation: the sector is the defective unit, and the tie between the rapidity and the rotor angle is what the defect looks like in the word.
 

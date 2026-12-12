@@ -53,7 +53,7 @@ $$
 \tilde X=\tfrac12\bigl(e_t+i\sin\theta\,\vec e_x+i\cos\theta\,\vec e_z\bigr)
 $$
 
-and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec e_z$ by the congruence, $\tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}$, with $\tanh\theta_{\mathrm{rap}}=\beta$; the transformed element is again null, its time component is $\tfrac12(\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\cos\theta)$, and dividing the $z$ component by it gives the formula. It is verified at three angles with $\beta=0.6$: $\theta=0.2$ gives $\theta'=0.100250626$, $\theta=1$ gives $\theta'=0.533293254$, $\theta=2.5$ gives $\theta'=1.968525471$, each matching to nine digits.
+and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec e_z$ by the congruence, $\tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}$, with $\tanh\theta_{\mathrm{rap}}=\beta$; the transformed element is again null, its time component is $\tfrac12(\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\cos\theta)$, and dividing the $z$ component by it gives the formula. It is verified at three angles with $\beta=0.6$: $\theta=0.2$ gives $\theta'=0.100250626$, $\theta=1$ gives $\theta'=0.533293254$, $\theta=2.5$ gives $\theta'=1.968525471$, each matching to nine digits.
 
 The right-hand side is the restriction to the diagonal of a Möbius transformation — the projection of $z\mapsto\digamma_{\mathrm{mlt}}z$ onto the axis of symmetry, with $\digamma_{\mathrm{mlt}}=\sqrt{(1+\beta)/(1-\beta)}$ (the boost's multiplier) — so aberration is not special; it is one real slice of a fractional linear map.
 

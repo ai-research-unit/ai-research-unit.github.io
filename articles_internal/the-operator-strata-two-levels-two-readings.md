@@ -40,7 +40,7 @@ each of multiplicity two, each with a two-dimensional eigenspace. The minimal po
 
 $$
 \boxed{\;\tilde Q=\varrho\,e^{i\alpha}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
-=\varrho\,e^{i\alpha}\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta}{2}\vec u_{\mathrm r}\Bigr)\;}
+=\varrho\,e^{i\alpha}\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
 with
@@ -90,9 +90,9 @@ $$
 so its two eigenvalues coincide and it has no eigenbasis — the word's unit part is not a genuine boost times a genuine rotation. **The two angles are locked**:
 
 $$
-\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}},
+\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}},
 \qquad
-\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{rap}}}{2}=a ,
+\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a ,
 $$
 
 where $\vec\Pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A\cdot\vec B=0$ and $\lvert\vec A\rvert=\lvert\vec B\rvert=a$. **One real number $a$ replaces the two angles.** The corpus says the consequence in one line: "the four word parameters reduce to the single complex number $Q_{t}$, one angle and a frame."
@@ -187,9 +187,9 @@ with $\theta_{\mathrm{rap}}\ge0$, $\theta\in[0,2\pi)$, and $\vec u_{\mathrm b},\
 **The constraint that locks the two angles at $\Sigma_{10}$.** The unit part must be $\pm$unipotent, and that forces
 
 $$
-\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}},
+\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}},
 \qquad
-\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{rap}}}{2}=a,
+\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a,
 \qquad
 \vec\Pi_{\mathrm{nil}}=\vec A+i\vec B,\ \ \vec A\cdot\vec B=0,\ \ \lvert\vec A\rvert=\lvert\vec B\rvert=a .
 $$
@@ -518,7 +518,7 @@ Recomputed on 96 elements at the operator level (24 in each stratum region), on 
 | §1.1 $\mathrm{rank}\,L=4$, two eigenspaces of dimension two, $(L-\lambda_{+})(L-\lambda_{-})$ nilpotent | 24/24, 24/24, 24/24 |
 | §1.1 the word $re^{i\alpha}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ recomputed from the coordinates reproduces $\tilde Q$ | 30/30 |
 | §1.2 $\mathrm{rank}\,L=4$, $\mathrm{rank}(L-Q_{t})=2$, $(L-Q_{t})^{2}=0$ | 24/24, 24/24, 24/24 |
-| §1.2 the lock $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}}$ and $\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{rap}}}{2}=a$ | 30/30, 30/30 |
+| §1.2 the lock $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}}$ and $\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a$ | 30/30, 30/30 |
 | §1.3 $\mathrm{rank}\,L=2$, $L^{2}=cL$, $L^{2}\neq0$ | 24/24, 24/24, 24/24 |
 | §1.3 $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_{t})$ is idempotent and $\tilde Q=2Q_{t}\tilde\Pi_{\mathrm{id}}$ | 30/30 |
 | §1.3/§1.4 two-factor pair: $\tilde Q\tilde Q^{*}=\langle\tilde Q\rangle_{*}e_{t}+i\vec W$ with $\lvert\vec W\rvert=\langle\tilde Q\rangle_{*}$, $\tilde Q_{H}^{2}=2a\tilde Q_{H}$, $\tilde Q_{H}\tilde Q_{0}=\tilde Q$ | 40/40 in each stratum |
