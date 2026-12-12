@@ -19,7 +19,7 @@ $$
 of sixteen components have zero mass, so the numerator does not exist for any of them, and the corner's parameter is
 undefined rather than small. At the one-loop minimum the masses are generated and the numerator exists — but it is
 then a *loop* quantity, so $\varepsilon_{\mathrm{ad}}$'s numerator is the output of the calculation $\varepsilon_{\mathrm{ad}}$ is supposed to
-organise. And because a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ is likewise
+organise. And because a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$ is likewise
 undefined at tree level on all sixteen.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$. One loop where the minimum is mentioned; leading log.

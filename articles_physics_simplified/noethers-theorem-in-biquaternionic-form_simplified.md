@@ -38,7 +38,7 @@ The same phase is a symmetry of the massive Dirac field and acts on both chiral 
 The particle action depends on $\tilde R_{\Phi}$ only through $d\tilde R_{\Phi}$, so a constant shift is a symmetry, and the Noether charges are $\vec p=\partial\,\mathrm{Lag}/\partial\vec v=\gamma m\vec v$ and $E=\vec p\cdot\vec v-\mathrm{Lag}=\gamma m$, combining into
 
 $$
-\tilde P_{\Phi}=m\tilde V_{\Phi}=iE e_{t}+\vec p,\qquad \tilde V_{\Phi}=\gamma(i\,e_{t}+\vec v),
+\tilde P_{\Phi}=m\tilde V_{\Phi}=iE e_{t}+\vec p,\qquad \tilde V_{\Phi}=\gamma(i\,e_{t}+\vec v),\qquad \gamma=\cosh\theta_{\mathrm{rap}},\quad \vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$
 
 with the mass-shell relation $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-(E)^{2}+\vec p^{2}=-m^{2}$ following from $E^{2}=\vec p^{2}+m^{2}$. The boost check: with $\vec p=(0.6,0,0)$ and $E=\sqrt{1.36}$ in units of the mass $m$, and the rotor $\tilde U=\cosh(\theta_{\mathrm{bst}}/2)+i\sinh(\theta_{\mathrm{bst}}/2)\vec e_{x}$ at $\theta_{\mathrm{bst}}=1.2$ acting as $\tilde U\tilde P_{\Phi}\tilde U^{*}$, the result is $E'=1.206$ and $p'_{x}=-0.674$ — the component formulas $E'=\cosh\theta_{\mathrm{bst}}E-\sinh\theta_{\mathrm{bst}}p_{x}$ and $p'_{x}=\cosh\theta_{\mathrm{bst}}p_{x}-\sinh\theta_{\mathrm{bst}}E$ — and the biquaternion norm is $-1$ in both frames, confirming the charge transforms as a four-vector.

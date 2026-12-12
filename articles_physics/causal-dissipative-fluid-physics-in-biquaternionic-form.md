@@ -55,7 +55,7 @@ $$
 \tau_{q}\,\frac{dq_{\imath}}{d\tau}+q_{\imath}=-\kappa_{\mathrm{th}}\,\partial_{\imath} T ,
 $$
 
-the displays at the head of the article, with $\tau$ the proper time along the flow and every index low. The derivative is the comoving one, $\frac{d}{d\tau}=v_{\Phi,\imath}\partial_{\imath}$ in components — no extra factor, because a velocity times a gradient is already a rate: $v_{\Phi,t}\partial_t=i\gamma\,(-i\partial/\partial r'_t)=\gamma\,\partial/\partial r'_t$ and $v_{\Phi,k}\partial_{\imath}$ together give $\gamma(\partial/\partial r'_t+\vec v\cdot\vec\nabla_\Phi)=\gamma\,d/dt$, which is $d/d\tau$ for a flow of Lorentz factor $\gamma$. A reader who inserts a separate factor here will find the relaxation times off against the front speeds of the next section, which are built from $\sqrt{D_{\mathrm{th}}/\tau_q}$ with $D_{\mathrm{th}}$ a diffusivity.
+the displays at the head of the article, with $\tau$ the proper time along the flow and every index low. The derivative is the comoving one, $\frac{d}{d\tau}=v_{\Phi,\imath}\partial_{\imath}$ in components — no extra factor, because a velocity times a gradient is already a rate: $v_{\Phi,t}\partial_t=i\gamma\,(-i\partial/\partial r'_t)=\gamma\,\partial/\partial r'_t$ and $v_{\Phi,k}\partial_{\imath}$ together give $\gamma(\partial/\partial r'_t+\vec v\cdot\vec\nabla_\Phi)=\gamma\,d/dt$, which is $d/d\tau$ for a flow of Lorentz factor $\gamma=\cosh\theta_{\mathrm{rap}}$, with $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. A reader who inserts a separate factor here will find the relaxation times off against the front speeds of the next section, which are built from $\sqrt{D_{\mathrm{th}}/\tau_q}$ with $D_{\mathrm{th}}$ a diffusivity.
 
 The relaxation time is a transport coefficient of the same standing as the viscosity, and the second law constrains it: the production's new terms are quadratic in the fluxes and divided by the relaxation times, so a positive production requires the relaxation times to be positive as well as the coefficients.
 
@@ -71,7 +71,7 @@ Does not change: the conservation laws. The energy-momentum element's conservati
 
 Does not change: the equation of state. [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html)'s $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ stands; the relaxation affects how fast the pressure reaches its value, not what the value is.
 
-Does not change: the entropy current's form. [The Local Entropy Current](the-local-entropy-current.html)'s $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ stands, with the production gaining the relaxation terms. The current is Hermitian before and after, which is why the positivity section writes no new declaration.
+Does not change: the entropy current's form. [The Local Entropy Current](the-local-entropy-current.html)'s $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec v)$ stands, with the production gaining the relaxation terms. The current is Hermitian before and after, which is why the positivity section writes no new declaration.
 
 ### The relaxation time against the fluid scale
 
@@ -240,7 +240,7 @@ The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mat
 | $T$, $\beta$ | Temperature, imaginary-time circumference |
 | $e_t$ | Unit temporal direction |
 | $\gamma$ | Boost factor of the flow |
-| $\vec\beta_{\mathrm{vel}}=\vec v$ | Dimensionless velocity of the flow |
+| $\vec v=\vec v$ | Dimensionless velocity of the flow |
 | $\mathrm{Sc}$, $\langle\ \rangle_{\natural}$ | Scalar part, quaternionic norm |
 
 ## Further Reading

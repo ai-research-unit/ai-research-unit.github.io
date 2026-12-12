@@ -64,7 +64,7 @@ The scalar's mass would give $v=4.0\times10^{-6}$ at $3.27\times10^{-29}$, but i
 $$
 v=\sqrt{\frac{2T}{m}}\ \propto\ m^{-1/2},
 \qquad
-\gamma-1\approx\frac{v^{2}}{2} .
+\gamma-1=\cosh\theta_{\mathrm{rap}}-1\approx\frac{v^{2}}{2},\qquad v=\tanh\theta_{\mathrm{rap}} .
 $$
 
 So the electron and the top differ by $582=\sqrt{m_t/m_e}$ at fixed kinetic energy, and by the mass ratio itself at

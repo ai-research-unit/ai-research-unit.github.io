@@ -89,10 +89,10 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## The Mass Parameter and the Pole: One Parameter, Two Numbers
 
-**The distinction the count turns on.** The nineteen include the masses, and a mass is one parameter — but it has two customary values, the Lagrangian's $\overline{\mathrm{MS}}$ mass $m(\mu)$ and the pole mass $M_{\rm pole}$. They are related by a finite conversion,
+**The distinction the count turns on.** The nineteen include the masses, and a mass is one parameter — but it has two customary values, the Lagrangian's $\overline{\mathrm{MS}}$ mass $m(\mu)$ and the pole mass $M_{\mathrm{pole}}$. They are related by a finite conversion,
 
 $$
-M_{\rm pole}=m(\mu)\Bigl[1+\frac{4}{3}\frac{\alpha_{s}(\mu)}{\pi}+\frac{\alpha_{s}(\mu)}{\pi}\ln\frac{\mu^{2}}{m^{2}}+\cdots\Bigr],
+M_{\mathrm{pole}}=m(\mu)\Bigl[1+\frac{4}{3}\frac{\alpha_{s}(\mu)}{\pi}+\frac{\alpha_{s}(\mu)}{\pi}\ln\frac{\mu^{2}}{m^{2}}+\cdots\Bigr],
 \qquad\text{and at }\mu=m\ \text{the logarithm vanishes,}
 $$
 

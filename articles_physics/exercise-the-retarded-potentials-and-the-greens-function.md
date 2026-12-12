@@ -217,7 +217,7 @@ $$
 $$
 where $\rho_{\mathrm{ret}} = \rho(\vec y, r'_t - R)$ and $\vec J_{\mathrm{ret}} = \vec J(\vec y, r'_t - R)$. These are the standard retarded potentials, obtained here from a single biquaternionic convolution rather than from four component equations.
 
-A word on the two retarded-time Jacobians, because the exercise's first trap and the radiation article's construction both involve one. The Jacobian used in Problem 2 is the one that converts the invariant delta on the light cone into $\delta(r'_t - R)$, and it produces the $1/(4\pi R)$ coefficient. When the source is a point charge on a worldline, a *second* Jacobian appears when the remaining source integral is localized on the worldline: there the argument $h(s) = s + |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec r_q(s)|/c - r'_t$ has $\frac{dh}{ds}(s) = 1 - \vec u_R\cdot\vec\beta$, which produces the Liénard–Wiechert denominator. The two Jacobians are different objects — one is the light-cone normalization of the kernel, the other the worldline localization of a moving source — and conflating them is a second way to lose a factor. This exercise treats the first; the second belongs to the radiation article.
+A word on the two retarded-time Jacobians, because the exercise's first trap and the radiation article's construction both involve one. The Jacobian used in Problem 2 is the one that converts the invariant delta on the light cone into $\delta(r'_t - R)$, and it produces the $1/(4\pi R)$ coefficient. When the source is a point charge on a worldline, a *second* Jacobian appears when the remaining source integral is localized on the worldline: there the argument $h(s) = s + |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec r_q(s)|/c - r'_t$ has $\frac{dh}{ds}(s) = 1 - \vec u_R\cdot\vec v/c$, which produces the Liénard–Wiechert denominator. The two Jacobians are different objects — one is the light-cone normalization of the kernel, the other the worldline localization of a moving source — and conflating them is a second way to lose a factor. This exercise treats the first; the second belongs to the radiation article.
 
 **(c) The Lorenz fixing condition is automatic.** Write the scalar part
 $$
@@ -278,7 +278,7 @@ The parent and its companion are correct where they are defined, and the derivat
 
 ## Further Problems
 
-1. **The worldline Jacobian.** Specialize the retarded convolution to a point charge on a worldline, localize the remaining integral, and derive the Liénard–Wiechert denominator $1 - \vec u_R\cdot\vec\beta$. This is the second Jacobian discussed in Problem 4(b), and it is the construction of the companion radiation article; the point of listing it here is to separate it cleanly from the light-cone Jacobian of Problem 2.
+1. **The worldline Jacobian.** Specialize the retarded convolution to a point charge on a worldline, localize the remaining integral, and derive the Liénard–Wiechert denominator $1 - \vec u_R\cdot\vec v/c$. This is the second Jacobian discussed in Problem 4(b), and it is the construction of the companion radiation article; the point of listing it here is to separate it cleanly from the light-cone Jacobian of Problem 2.
 
 2. **The causal (Feynman) combination.** Determine the linear combination of $G_{\mathrm{ret}}$ and $G_{\mathrm{adv}}$ that is time-ordered, and identify its position-space support. The result is neither the retarded nor the advanced kernel but a combination of both with a principal-value part; the contour prescription (one pole on each side) and its interpretation are treated in the Feynman-propagator article.
 
@@ -353,7 +353,7 @@ with all sources at the retarded time $r'_t - R$; the retarded solution is autom
 | $R = \lvert r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y\rvert$ | Retarded separation (spatial) |
 | $r'_t - R$ | Retarded time |
 | $S = \mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ | Scalar part; $S = 0$ is the Lorenz fixing condition |
-| $\vec u_R = \vec R/R$, $\vec\beta = \vec v$ | Unit retarded separation; dimensionless velocity (radiation article) |
+| $\vec u_R = \vec R/R$, $\beta=\lvert\vec v\rvert/c=\tanh\theta_{\mathrm{rap}}$ | Unit retarded separation; dimensionless speed reading along $\vec u_{\mathrm{rap}}$ (radiation article) |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Pairing formula |
 
 ## Further Reading

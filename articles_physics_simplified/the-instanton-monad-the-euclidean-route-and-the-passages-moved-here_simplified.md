@@ -5,7 +5,7 @@
 
 **Claim.** The corpus's twistor material now lives in one place — the instanton monad on $\mathbb{CP}^{3}$, Woit's Euclidean twistor unification with its Standard-Model generation, and three removed passages — and all of it is geometry on a complex projective three-space that the biquaternion algebra does not host: the algebra supplies the quaternionic line whose projectivisation is the fibre, and nothing of the bundle, the monad or the generation count is derived from it.
 
-**Symbols:** $S^{4}=\mathbb{HP}^{1}$ the compactified four-space, $\mathbb{CP}^{3}$ and $\mathbb{PT}$ projective twistor space, $\mathbb{CP}^{1}\cong S^{2}$ the fibre of complex structures; $E$ a holomorphic rank-two bundle, $\mathcal O(n)$ the twisting sheaves, $k$ the instanton number, $N$ the framing rank, $\alpha,\beta$ the monad maps linear in the twistor coordinate, $\mathrm{U}(k)$ the monad's quotient group; $\mathrm{Spin}(4)=\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ the Euclidean rotation group, $\theta$ the $\mathbb R^{4}$-valued one-form (vierbein), $l$ a complex line in $\mathbb C^{4}$ and $l^{\perp}$ its orthogonal complement, $S_L=\mathbb C^{2}_0$ and $S_R=\mathbb C_{-1}\oplus\mathbb C_{+1}$ the internal multiplets with $\mathrm{U}(1)$ weights; $Y$ hypercharge, $Q$ electric charge, $\xi_{\mathrm{neu}}$ the neutrino field; $\mathrm{sym}^{4}S$ the Weyl-spinor carrier, $S$ the Weyl module; $\kappa$ the instanton size in the BPST solution.
+**Symbols:** $S^{4}=\mathbb{HP}^{1}$ the compactified four-space, $\mathbb{CP}^{3}$ and $\mathbb{PT}$ projective twistor space, $\mathbb{CP}^{1}\cong S^{2}$ the fibre of complex structures; $E$ a holomorphic rank-two bundle, $\mathcal O(n)$ the twisting sheaves, $k$ the instanton number, $N$ the framing rank, $\alpha,\beta$ the monad maps linear in the twistor coordinate, $\mathrm{U}(k)$ the monad's quotient group; $\mathrm{Spin}(4)=\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ the Euclidean rotation group, $\theta$ the $\mathbb R^{4}$-valued one-form (vierbein), $l$ a complex line in $\mathbb C^{4}$ and $l^{\perp}$ its orthogonal complement, $S_L=\mathbb C^{2}_0$ and $S_R=\mathbb C_{-1}\oplus\mathbb C_{+1}$ the internal multiplets with $\mathrm{U}(1)$ weights; $Y$ hypercharge, $Q$ electric charge, $\xi_{\mathrm{neu}}$ the neutrino field; $S$ the Weyl module; $\kappa$ the instanton size in the BPST solution.
 
 ## The Load-Bearing Ideas
 
@@ -33,7 +33,7 @@ One generation of fermions is the space of linear maps $\mathrm{Hom}(l\oplus l^{
 | the Euclidean unification, in outline | *The SO(4) Route to the Euclidean Frame* | its arena is projective twistor space |
 | the generation recomputed | *The SO(4) Route to the Euclidean Frame* | a check of that arena's construction |
 
-The source articles keep their own results: the ADHM equations, the moduli-space dimension and the BPST solution. The framework's relation to all of it is unchanged and negative: the algebra hosts the quaternionic line whose projectivisation is the fibre, and hosts $\mathrm{sym}^{4}S$ the carrier of the Weyl spinor, but it hosts neither the bundle, nor the monad, nor the generation count.
+The source articles keep their own results: the ADHM equations, the moduli-space dimension and the BPST solution. The framework's relation to all of it is unchanged and negative: the algebra hosts the quaternionic line whose projectivisation is the fibre, but it hosts neither the bundle, nor the monad, nor the generation count.
 
 ### 6. The three removed passages
 
@@ -41,7 +41,7 @@ The removed passages are kept here rather than lost: a realization of the confor
 
 ## What the Article Does Not Claim
 
-It does not derive the monad, the Penrose–Ward correspondence or the Euclidean unification: they are external geometry on $\mathbb{CP}^{3}$. It does not claim the algebra hosts the bundle or the monad: it hosts the fibre's quaternionic line and $\mathrm{sym}^{4}S$ only. It does not claim three generations: the construction gives one and no mechanism for three. It does not claim dynamics: the fields "can be given exactly the dynamics of the Standard Model", which is the Standard Model's own. It does not claim the corpus makes the electroweak division the source makes: the corpus writes the diagonal as the symmetry group and the axial combination as a rotation of the value. It does not claim the moved passages contain results: they record a contrast.
+It does not derive the monad, the Penrose–Ward correspondence or the Euclidean unification: they are external geometry on $\mathbb{CP}^{3}$. It does not claim the algebra hosts the bundle or the monad: it hosts the fibre's quaternionic line only. It does not claim three generations: the construction gives one and no mechanism for three. It does not claim dynamics: the fields "can be given exactly the dynamics of the Standard Model", which is the Standard Model's own. It does not claim the corpus makes the electroweak division the source makes: the corpus writes the diagonal as the symmetry group and the axial combination as a rotation of the value. It does not claim the moved passages contain results: they record a contrast.
 
 ## Five-Sentence Summary
 

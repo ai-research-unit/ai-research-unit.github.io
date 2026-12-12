@@ -202,10 +202,10 @@ where $\vec v$ is the ordinary three-velocity of the particle and
 $$
 \gamma = \frac{1}{\sqrt{1 - \vec v^2}} = \cosh\theta_{\mathrm{rap}},
 \qquad
-\vec v = \tanh\theta_{\mathrm{rap}}\,\hat n ,
+\vec v = \tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} ,
 $$
 
-is the Lorentz factor. The parameter of the boost is the rapidity, $\beta=\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$, so the same four-velocity is $\tilde{V}_{\Phi}=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n$; the speed and the factor are its readings. The four-velocity satisfies the **normalization condition**
+is the Lorentz factor. The parameter of the boost is the rapidity, $\beta=\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$, so the same four-velocity is $\tilde{V}_{\Phi}=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$; the speed and the factor are its readings. The four-velocity satisfies the **normalization condition**
 
 $$
 \tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = \gamma^2\big(-1 + \vec v^2\big) = -1.

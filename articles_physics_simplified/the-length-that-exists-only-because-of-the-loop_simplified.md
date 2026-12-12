@@ -7,7 +7,7 @@
 $\bar\lambda_{C}=1/4\pi^{2}m$, and the numerator needs a mass. At tree level all sixteen scalars have $m=0$, so the
 numerator exists for none of them and $\varepsilon_{\mathrm{ad}}$ is undefined rather than small. At the one-loop minimum the masses
 are generated and $\varepsilon_{\mathrm{ad}}$ exists — but its numerator is then the output of the calculation $\varepsilon_{\mathrm{ad}}$ is
-meant to organise. And since a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ is
+meant to organise. And since a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$ is
 undefined at tree level on all sixteen.
 
 $$

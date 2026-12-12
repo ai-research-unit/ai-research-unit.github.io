@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## Introduction
 
 The complete polar decomposition exists exactly on the elements of nonzero norm, and that set is not the whole algebra. The word is a parametrisation of the invertibles, so it is defined where the element is invertible and nowhere else. The complement is the zero-divisor cone: the set of elements whose quaternionic norm vanishes. On the cone the field is not zero, the density is usually not zero, and the chart nevertheless fails. That is the article's subject.

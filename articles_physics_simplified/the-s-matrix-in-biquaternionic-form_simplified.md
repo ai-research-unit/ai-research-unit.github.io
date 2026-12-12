@@ -7,6 +7,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** Conditional on the Fock article's identification of a single fermionic mode, the S-matrix of that mode is a *star-unitary* element of $\mathbb{B}$, $\tilde{\mathcal S}_{\Psi}\tilde{\mathcal S}_{\Psi}^{*}=e_{t}$ — which is the compact group $\mathrm{U}(2)$ and not the unit-norm condition $\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural}=1$ of the Lorentz rotors, the group $\mathrm{SL}(2,\mathbb{C})$ — and its transition probabilities are the element formula $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},f}\tilde{\mathcal S}_{\Psi}\tilde\varsigma_{\Psi,i}\tilde{\mathcal S}_{\Psi}^{*})$; the field's S-matrix is not an element of the algebra, and the algebra does not select the $i\epsilon$ contour.
 
+The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
+
 ## The Load-Bearing Ideas
 
 ### 1. The definition, and the three places the algebra enters

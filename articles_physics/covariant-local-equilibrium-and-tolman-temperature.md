@@ -68,7 +68,7 @@ v_{\Phi,k}=\gamma v_{\imath},
 \qquad
 \gamma=\cosh\theta_{\mathrm{rap}},
 \qquad
-\vec v=c\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
+\vec v=c\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$
 
 which is the polar form's display with the density factored out.
@@ -103,16 +103,16 @@ which follows from the $(t,\upsilon_{\mathrm{rnd}})$ entry $-i\partial_{r'_t}(\g
 
 Vorticity is free. The condition constrains the symmetric part of the gradient and says nothing about the antisymmetric part. With $\gamma$ held constant a flow can be rigid and vortical at once, and the rigid rotation of classical fluid physics is the example: for $\vec v=\Omega\,\vec e_z\times\vec r$ and constant $\gamma$, the conditions (b) hold because $\partial_x(\gamma v_y)=\gamma\Omega$ and $\partial_y(\gamma v_x)=-\gamma\Omega$ sum to zero, and (a) and (c) hold because nothing depends on time and $\gamma$ does not vary.
 
-But a rotation cannot hold $\gamma$ constant, so the relativistic rigid rotation is not rigid. The unit norm $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ forces $\gamma=1/\sqrt{1-\Omega^{2}r^{2}/c^{2}}$ for the rotating flow, and that $\gamma$ varies with the radius. Then the diagonal entries of (b) fail, $\partial_x(\gamma v_x)=-\Omega y\,\partial_x\gamma\ne0$, and (c) fails too whenever the flow is stationary: with $\partial_{r'_t}=0$ it forces $\partial_{r_k}\gamma=0$. Two independent entries of the condition are therefore violated, not one. A relativistic rigid rotation is *accelerating* — the centripetal acceleration is real — and the classical rigid body is a non-relativistic artefact that the unit norm excludes.
+But a rotation cannot hold $\gamma$ constant, so the relativistic rigid rotation is not rigid. The unit norm $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ forces $\gamma=1/\sqrt{1-\Omega^{2}r^{2}/c^{2}}=\cosh\theta_{\mathrm{rap}}$ for the rotating flow, and that $\gamma$ varies with the radius. Then the diagonal entries of (b) fail, $\partial_x(\gamma v_x)=-\Omega y\,\partial_x\gamma\ne0$, and (c) fails too whenever the flow is stationary: with $\partial_{r'_t}=0$ it forces $\partial_{r_k}\gamma=0$. Two independent entries of the condition are therefore violated, not one. A relativistic rigid rotation is *accelerating* — the centripetal acceleration is real — and the classical rigid body is a non-relativistic artefact that the unit norm excludes.
 
-What survives globally is uniform translation. With $\gamma$ and $\vec u_{\mathrm b}$ constant the three conditions hold identically, and the only global rigid flow in the flat frame is a flow of inertial observers. Every other flow is rigid at most pointwise, which is exactly the sense in which the equilibrium is *local*.
+What survives globally is uniform translation. With $\gamma$ and $\vec u_{\mathrm{rap}}$ constant the three conditions hold identically, and the only global rigid flow in the flat frame is a flow of inertial observers. Every other flow is rigid at most pointwise, which is exactly the sense in which the equilibrium is *local*.
 
 ### The check
 
 The condition was evaluated on two flows, and the numbers separate them. With $c=2$, the component spelling above, and central differences of step $10^{-6}$ at the event $(r'_t,r_x,r_y,r_z)=(0.3,0.5,0.7,1.1)$:
 
-- Uniform translation, $\theta_{\mathrm{rap}}=0.4$ and $\vec u_{\mathrm b}=\vec e_y$ everywhere: the largest of the sixteen entries of $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}$ was $0$, exactly, in double precision.
-- The transverse shear flow of the spin-half-fluid article, $\theta_{\mathrm{rap}}(r_x)=0.4+0.2\sin(1.3r_x)$ with $\vec u_{\mathrm b}=\vec e_y$: the largest entry was $0.471\,438$, attained at the $(r_x,r_y)$ pair, and it equals the single derivative $\partial_{r_x}(\gamma v_y)=c\cosh\theta\,\partial_{r_x}\theta$ computed independently at that event. The entries with $\upsilon_{\mathrm{rnd}}$ along the flow vanish, because nothing in the flow depends on $r_y$; the entry with $\upsilon_{\mathrm{rnd}}$ across the flow does not, because the rapidity and with it $\gamma$ vary with $r_x$, and the $(t,r_x)$ entry carries $c\,\partial_{r_x}\gamma=c\sinh\theta\,\partial_{r_x}\theta=0.225\,583$ at the same event. That second failure is the content of paragraph (c): a stationary flow whose Lorentz factor varies in space is not rigid either, and the shear entry is only the larger of the two violations.
+- Uniform translation, $\theta_{\mathrm{rap}}=0.4$ and $\vec u_{\mathrm{rap}}=\vec e_y$ everywhere: the largest of the sixteen entries of $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}$ was $0$, exactly, in double precision.
+- The transverse shear flow of the spin-half-fluid article, $\theta_{\mathrm{rap}}(r_x)=0.4+0.2\sin(1.3r_x)$ with $\vec u_{\mathrm{rap}}=\vec e_y$: the largest entry was $0.471\,438$, attained at the $(r_x,r_y)$ pair, and it equals the single derivative $\partial_{r_x}(\gamma v_y)=c\cosh\theta\,\partial_{r_x}\theta$ computed independently at that event. The entries with $\upsilon_{\mathrm{rnd}}$ along the flow vanish, because nothing in the flow depends on $r_y$; the entry with $\upsilon_{\mathrm{rnd}}$ across the flow does not, because the rapidity and with it $\gamma$ vary with $r_x$, and the $(t,r_x)$ entry carries $c\,\partial_{r_x}\gamma=c\sinh\theta\,\partial_{r_x}\theta=0.225\,583$ at the same event. That second failure is the content of paragraph (c): a stationary flow whose Lorentz factor varies in space is not rigid either, and the shear entry is only the larger of the two violations.
 
 The second flow therefore fails the rigidity condition in two of its families of entries — the no-shear part and the acceleration part — and the first satisfies both. The condition is not vacuous: it separates exactly the flows that the classical theory calls rigid from those it does not.
 
@@ -294,8 +294,8 @@ The verdict on the gate is that a local temperature is available, and that the p
 | $\tilde V_{\Phi}$ | The velocity as an element, with $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
 | $\theta_{\mathrm{rap}}$ | Rapidity |
 | $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor |
-| $\vec u_{\mathrm b}$ | Unit vector of the flow's axis |
-| $\vec v=c\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$ | Three-velocity |
+| $\vec u_{\mathrm{rap}}$ | Unit vector of the flow's axis; the direction of the fluid's velocity |
+| $\vec v=c\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ | Three-velocity |
 | $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ | Vorticity, the antisymmetric half of the gradient |
 | $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}$ | Rigidity, the symmetric half of the gradient |
 | $\beta=\frac{1}{2\pi T}$ | Inverse temperature: the imaginary-time circumference, a length |

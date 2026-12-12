@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## Introduction
 
 **The question.** [The non-quantum spin-one band](../physics.html) has a stress and no state. What are the fluid equations of a classical massive vector field, and what does the absence of a phase do to them?

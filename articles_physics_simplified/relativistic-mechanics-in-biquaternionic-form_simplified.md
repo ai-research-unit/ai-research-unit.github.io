@@ -32,7 +32,7 @@ with $d\tilde R_\Phi^{\natural}=i\,dr'_t\,e_t-d(r_x\vec e_x+r_y\vec e_y+r_z\vec 
 The four-velocity of a particle with velocity $\vec v$ is
 
 $$
-\tilde{V}_{\Phi}=\gamma\bigl(i\,e_t+\vec v\bigr)=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n,\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}}=\cosh\theta_{\mathrm{rap}},\qquad \vec v=\tanh\theta_{\mathrm{rap}}\,\hat n,
+\tilde{V}_{\Phi}=\gamma\bigl(i\,e_t+\vec v\bigr)=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}}=\cosh\theta_{\mathrm{rap}},\qquad \vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$
 
 so the boost's parameter is the rapidity $\theta_{\mathrm{rap}}$, with $\beta=\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$; the speed and the factor are its readings. The normalisation below is then $\cosh^{2}\theta_{\mathrm{rap}}-\sinh^{2}\theta_{\mathrm{rap}}=1$, the unit hyperbola whose arc length is the rapidity.

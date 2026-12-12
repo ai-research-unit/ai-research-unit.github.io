@@ -339,7 +339,7 @@ The identification of $|\beta/\alpha|$ with that branch-point factor, and the mo
 
 ### The Vacuum Is a Squeezed State
 
-The exponential ratio $\tanh r_\omega=|\beta/\alpha|=\exp(-\pi\omega/\kappa)$ says that the in-vacuum is a **two-mode squeezed state** over the out modes: the out quantum of frequency $\omega$ on the exterior side is entangled with a partner mode of the same frequency on the other side of the horizon. Writing $|n\rangle_R|n\rangle_L$ for the occupation of the pair,
+The exponential ratio $\tanh r_\omega=|\beta/\alpha|=\exp(-\pi\omega/\kappa)$, the squeeze parameter being the mode's thermal rapidity, says that the in-vacuum is a **two-mode squeezed state** over the out modes: the out quantum of frequency $\omega$ on the exterior side is entangled with a partner mode of the same frequency on the other side of the horizon. Writing $|n\rangle_R|n\rangle_L$ for the occupation of the pair,
 
 $$
 |0_{\mathrm{in}}\rangle

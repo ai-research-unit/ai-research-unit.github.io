@@ -12,13 +12,13 @@
 With the four-velocity
 
 $$
-\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v),\qquad \langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^{2},\qquad \gamma=\Bigl(1-\vec v^{2}\Bigr)^{-1/2},
+\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)=ic\cosh\theta_{\mathrm{rap}}\,e_t+c\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},\qquad \langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^{2},\qquad \gamma=\Bigl(1-\vec v^{2}\Bigr)^{-1/2}=\cosh\theta_{\mathrm{rap}},
 $$
 
 the normalisation holds identically in $\vec v$ (the particle velocity, in units where $c$ is the speed of light in the medium), so as $\vec v$ ranges over the open ball $\lvert\vec v\rvert<c$ the tip runs over a three-dimensional quadric in the real four-space $\mathbb{B}_{\Phi}$ (the material sector). In the real coordinates $(\gamma c,\gamma\vec v)$ that quadric is
 
 $$
-(\gamma c)^{2}-\gamma^{2}\vec v^{2}=c^{2}\gamma^{2}\Bigl(1-\vec v^{2}\Bigr)=c^{2},\qquad\text{i.e.}\qquad {r'_t}^{2}-(r_x^{2}+r_y^{2}+r_z^{2})=c^{2},
+(\gamma c)^{2}-\gamma^{2}\vec v^{2}=c^{2}\gamma^{2}\Bigl(1-\vec v^{2}\Bigr)=c^{2}\cosh^{2}\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=c^{2},\qquad\text{i.e.}\qquad {r'_t}^{2}-(r_x^{2}+r_y^{2}+r_z^{2})=c^{2},
 $$
 
 the *future sheet* of the hyperboloid of unit timelike vectors, whose vertex is the rest point $\tilde{V}_{\Phi,0}=ic\,e_t$.

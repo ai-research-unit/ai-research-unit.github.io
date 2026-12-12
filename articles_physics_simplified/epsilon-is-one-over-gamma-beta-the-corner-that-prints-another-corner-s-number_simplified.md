@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;\varepsilon_{\mathrm{ad}}=\frac{\lambda}{\bar\lambda_C}=\frac{\lambda\,|\partial^{2}S|}{|\partial S|^{2}}
-=\frac{m}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
+=\frac{m}{p}=\frac{1}{\gamma\beta}=\operatorname{csch}\theta_{\mathrm{rap}}\quad\text{on the sixteen scalars},\qquad
 \bar\lambda_C=1.23\times10^{14}\ \text{at }M_{\mathrm{VR}}\;}
 $$
 
@@ -17,7 +17,7 @@ $$
 
 | corner | coordinate | good when | which end of $\beta$ |
 |---|---|---|---|
-| short-wavelength | $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ | $\varepsilon_{\mathrm{ad}}\to0$ | $\beta\to1$ |
+| short-wavelength | $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$ | $\varepsilon_{\mathrm{ad}}\to0$ | $\beta\to1$, i.e. $\theta_{\mathrm{rap}}\to\infty$ |
 | non-relativistic | $v=\beta$ | $\beta\to0$ | $\beta\to0$ |
 
 The map $\beta\mapsto1/(\gamma\beta)$ is monotone on $(0,1)$, so it reparametrises the interval rather than adding a second one. The two corners are good at opposite ends of the same coordinate.

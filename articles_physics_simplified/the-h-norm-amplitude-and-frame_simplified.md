@@ -5,6 +5,8 @@
 
 **Claim.** Every element factors as $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H=(\tilde Q\tilde Q^{*})^{1/2}\ge0$ Hermitian in the informational sector and $\tilde Q_0$ a partial isometry, and the Hermitian norm $H$ (the sum of the four squared moduli, the only positive definite form of the four) is the amplitude — it passes through the decomposition unchanged and is invariant under every both-sided $*$-unitary multiplication, while the frame, whose norm is half its rank, carries the phase, the rotation and the two axes.
 
+The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
+
 ## The Load-Bearing Ideas
 
 ### 1. The pair, its closed form, and the four conditions that make it unique

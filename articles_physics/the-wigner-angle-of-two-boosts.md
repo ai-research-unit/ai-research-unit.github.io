@@ -20,7 +20,7 @@ The findings are stated in advance.
 5. The defect vanishes along the axis. A third velocity parallel to $\vec u\times\vec v$ is untouched by the gyration, and there the two groupings agree exactly.
 6. The angle is frame-dependent and therefore relational. The pair $(0.6\vec e_x,0.6\vec e_y)$ reads $12.680383^\cir$; after a boost of rapidity $0.8$ along $\vec e_x$ the transported pair reads $16.018431^\cir$.
 
-The notation is that of the companions. The element $\tilde U_{\vec u}$ is the boost rotor of rapidity $\theta_1=\operatorname{artanh}\lvert\vec u\rvert$ along $\vec u$; the gyration rotor $\tilde U_{\mathrm gyr}$ is real and of unit norm. The congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; the trace of the $2\times2$ image is $2\,\mathrm{S}$; the state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}$ real and radius below one. The Wigner angle is written $\theta_{\mathrm{wgn}}$ here and $\Omega$ in the companion on the shared group. Velocities are.
+The notation is that of the companions. The element $\tilde U_{\vec u}$ is the boost rotor of rapidity $\theta_{\mathrm{rap},1}=\operatorname{artanh}\lvert\vec u\rvert$ along $\vec u$; the gyration rotor $\tilde U_{\mathrm gyr}$ is real and of unit norm. The congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; the trace of the $2\times2$ image is $2\,\mathrm{S}$; the state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}$ real and radius below one. The Wigner angle is written $\theta_{\mathrm{wgn}}$ here and $\Omega$ in the companion on the shared group. Velocities are.
 
 The one convention that matters is the order of the addition. $\vec u\oplus\vec v$ is the velocity, in the original frame, of a frame that moves at $\vec v$ relative to the frame that moves at $\vec u$. With that reading, two velocities along $\vec e_x$ and $\vec e_y$ of $0.6$ each compose to $(0.6,0.48,0)$, whose modulus is $0.768375$, and the component along $\vec e_y$ is the $0.6$ scaled by $1/\gamma$.
 
@@ -66,19 +66,19 @@ with $\operatorname{Ve}$ the vector part. On a real element the congruence and t
 
 The axis is normal to the plane of the two velocities. On fifty random pairs the axis of the gyration, computed as the eigenvector of eigenvalue one, agrees with $\pm\vec u\times\vec v$ to $5.0\times10^{-15}$, and the determinant is one to $3.3\times10^{-16}$. The axis is defined up to sign by the geometry and fixed by the order: exchanging $\vec u$ and $\vec v$ inverts the gyration, to $2.1\times10^{-15}$.
 
-The angle is the one the companion computes, and the closed form is the same. With $\theta_1,\theta_2$ the rapidities of the two velocities and $\xi_{\mathrm{pot}}$ the angle between their directions,
+The angle is the one the companion computes, and the closed form is the same. With $\theta_{\mathrm{rap},1},\theta_{\mathrm{rap},2}$ the rapidities of the two velocities and $\theta_{\mathrm{btw}}$ the angle between their directions,
 $$
 \tan\frac{\theta_{\mathrm{wgn}}}{2}=
-\frac{\sinh\frac{\theta_1}{2}\sinh\frac{\theta_2}{2}\sin\xi_{\mathrm{pot}}}
-{\cosh\frac{\theta_1}{2}\cosh\frac{\theta_2}{2}+\sinh\frac{\theta_1}{2}\sinh\frac{\theta_2}{2}\cos\xi_{\mathrm{pot}}}.
+\frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta_{\mathrm{btw}}}
+{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2}+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta_{\mathrm{btw}}}.
 $$
 Verified against the matrix arccosine on two hundred random pairs, worst deviation of the two sides $5.6\times10^{-14}$.
 
-At $\xi_{\mathrm{pot}}=\pi/2$ the right side is $\tanh^{2}(\theta/2)$, so
+At $\theta_{\mathrm{btw}}=\pi/2$ the right side is $\tanh^{2}(\theta_{\mathrm{rap}}/2)$, so
 $$
-\theta_{\mathrm{wgn}}=2\arctan\Bigl(\tanh^{2}\frac{\theta}{2}\Bigr).
+\theta_{\mathrm{wgn}}=2\arctan\Bigl(\tanh^{2}\frac{\theta_{\mathrm{rap}}}{2}\Bigr).
 $$
-At $\lvert\vec u\rvert=\lvert\vec v\rvert=0.6$ the rapidity has $\tanh\theta=3/5$, hence $\tanh(\theta/2)=1/3$ and $\tan\frac{\theta_{\mathrm{wgn}}}{2}=1/9$. The gyration is then the rational rotation of the $9$–$40$–$41$ triangle,
+At $\lvert\vec u\rvert=\lvert\vec v\rvert=0.6$ the rapidity has $\tanh\theta_{\mathrm{rap}}=3/5$, hence $\tanh(\theta_{\mathrm{rap}}/2)=1/3$ and $\tan\frac{\theta_{\mathrm{wgn}}}{2}=1/9$. The gyration is then the rational rotation of the $9$–$40$–$41$ triangle,
 $$
 \operatorname{gyr}[0.6\vec e_x,0.6\vec e_y]=\frac{1}{41}
 \begin{pmatrix}40 & 9 & 0\\ -9 & 40 & 0\\ 0 & 0 & 41\end{pmatrix},
@@ -89,7 +89,7 @@ with $\cos\theta_{\mathrm{wgn}}=40/41$ and $\sin\theta_{\mathrm{wgn}}=9/41$, an 
 
 At fixed speeds the angle depends on the angle between them and on nothing else. With both speeds at $0.6$ the numbers are the table.
 
-| $\xi_{\mathrm{pot}}$ | $\theta_{\mathrm{wgn}}$ |
+| $\theta_{\mathrm{btw}}$ | $\theta_{\mathrm{wgn}}$ |
 | --- | --- |
 | $0$ | $0.000000^\cir$ |
 | $30^\cir$ | $5.802418^\cir$ |
@@ -98,7 +98,7 @@ At fixed speeds the angle depends on the angle between them and on nothing else.
 | $120^\cir$ | $11.635051^\cir$ |
 | $180^\cir$ | $0.000000^\cir$ |
 
-The angle vanishes at both ends and peaks near the right angle. Parallel velocities gyrate by nothing, because the boosts commute; antiparallel ones also gyrate by nothing, because they compose along one axis. For equal speeds the maximum is $12.7589^\cir$, reached at $\xi_{\mathrm{pot}}=96.38^\cir$ and not at $90^\cir$; the asymmetry is small and it is real.
+The angle vanishes at both ends and peaks near the right angle. Parallel velocities gyrate by nothing, because the boosts commute; antiparallel ones also gyrate by nothing, because they compose along one axis. For equal speeds the maximum is $12.7589^\cir$, reached at $\theta_{\mathrm{btw}}=96.38^\cir$ and not at $90^\cir$; the asymmetry is small and it is real.
 
 At small speeds the angle is the area of the parallelogram. For $\lvert\vec u\rvert=\lvert\vec v\rvert=\epsilon$ at a right angle the ratio of $\theta_{\mathrm{wgn}}$ to $\lvert\vec u\times\vec v\rvert/2$ is $1.020479$ at $\epsilon=0.2$, $1.005029$ at $\epsilon=0.1$ and $1.001252$ at $\epsilon=0.05$, so the leading term is the cross product over two and the correction is quadratic. The Wigner angle is the curvature of velocity space seen at first order, and the closed form is the exact statement.
 
@@ -159,7 +159,7 @@ It does not prove the closed form. The companion proves it; the article verifies
 
 Velocity addition is associative only up to a rotation, and the rotation is the gyration. The identity $\vec u\oplus(\vec v\oplus\vec w)=(\vec u\oplus\vec v)\oplus\operatorname{gyr}[\vec u,\vec v]\vec w$ holds to $4.4\times10^{-16}$, the matrix is orthogonal of determinant one about $\pm\vec u\times\vec v$, and it is the same for every third velocity. The law is the Cartan decomposition of the product of two boost rotors, so the defect is a property of the group and not of the formula.
 
-The angle is exact in closed form and rational in the worked case. At $0.6$ and $0.6$ at a right angle it is $2\arctan(1/9)$, and the matrix is the rotation of the $9$–$40$–$41$ triangle. It vanishes for parallel and for antiparallel velocities, peaks at $\xi_{\mathrm{pot}}=96.38^\cir$ for equal speeds, and reduces to $\lvert\vec u\times\vec v\rvert/2$ at leading order in the speeds.
+The angle is exact in closed form and rational in the worked case. At $0.6$ and $0.6$ at a right angle it is $2\arctan(1/9)$, and the matrix is the rotation of the $9$–$40$–$41$ triangle. It vanishes for parallel and for antiparallel velocities, peaks at $\theta_{\mathrm{btw}}=96.38^\cir$ for equal speeds, and reduces to $\lvert\vec u\times\vec v\rvert/2$ at leading order in the speeds.
 
 The gyrogroup laws hold exactly. Gyrocommutativity to $1.1\times10^{-16}$, the two loop properties to $1.2\times10^{-14}$ and $8.8\times10^{-15}$, and the inverse law to $2.1\times10^{-15}$. The gyration is the holonomy of the closed triangle of boosts, so it is a curvature of velocity space and not a bookkeeping convention.
 
@@ -176,8 +176,8 @@ The gyration is the compact factor, and it is the only piece of a frame change t
 | $\tilde U_{\vec u}$ | the boost rotor of velocity $\vec u$, of unit norm |
 | $\tilde U_{\mathrm gyr}$ | the gyration rotor, real and of unit norm |
 | $\theta_{\mathrm{wgn}}$ | the gyration angle, written $\Omega$ in the companion |
-| $\theta_1,\theta_2$ | the rapidities of $\vec u$ and $\vec v$ |
-| $\xi_{\mathrm{pot}}$ | the angle between the directions of $\vec u$ and $\vec v$ |
+| $\theta_{\mathrm{rap},1},\theta_{\mathrm{rap},2}$ | the rapidities of $\vec u$ and $\vec v$ |
+| $\theta_{\mathrm{btw}}$ | the angle between the directions of $\vec u$ and $\vec v$ |
 | $\vec u_{\mathrm r}$ | the axis of the gyration, $\pm\vec u\times\vec v$ |
 | $\mathrm{Cg}_{\tilde U}$ | the congruence $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ |
 

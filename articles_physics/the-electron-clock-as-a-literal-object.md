@@ -152,7 +152,7 @@ $$
 
 whose scalar part vanishes. So $\tilde r\cdot\tilde P_{\Phi,\mathrm{ztr}}=0$ at every instant. In the spacetime algebra that is decisive: a bivector $r\wedge p$ with $p^{2}=0$ and $r\cdot p=0$ has $S^{2}=r^{2}p^{2}-(r\cdot p)^{2}=0$, so a spacelike spin of magnitude $\hbar/2$ on a null path is not inconvenient but impossible. The instantaneous spin of a null helix must be null.
 
-**The right null object, and a correction.** A null bivector of $\mathbb{B}$ is not $\vec e_x+i\vec e_y$: that is a null *vector*, an isotropic spatial direction, and not a bivector at all. The null bivector is $i\vec s$ with $\vec s$ an isotropic complex vector, $\vec s\cdot\vec s=0$, which for a plane means $\vec s\propto\hat u+i\hat u_\perp$ with $\hat u\perp\hat u_\perp$ of equal length. Then
+**The right null object, and a correction.** A null bivector of $\mathbb{B}$ is not $\vec e_x+i\vec e_y$: that is a null *vector*, an isotropic spatial direction, and not a bivector at all. The null bivector is $i\vec s$ with $\vec s$ an isotropic complex vector, $\vec s\cdot\vec s=0$, which for a plane means $\vec s\propto\vec u+i\vec u_\perp$ with $\vec u\perp\vec u_\perp$ of equal length. Then
 
 $$
 \tilde S_{\mathrm{nul}}=i(\vec e_x+i\vec e_y),\qquad
@@ -168,7 +168,7 @@ $$
 \langle S\tilde F\rangle_{0}=\vec s\cdot\vec E+i\,\vec s\cdot\vec B .
 $$
 
-The result is bounded for any $\vec s$, since $\lvert\vec s\cdot\vec X\rvert\le\lvert\vec s\rvert\lvert\vec X\rvert$, so boundedness is not the difficulty. The difficulty is what $\vec s$ can be. A real magnetic moment is a real axial vector $\vec S\in\mathbb{B}_{H}$, which is the Hodge dual of $i\vec s$ only when $\vec s$ is real — and a real $\vec s$ is never isotropic. For isotropic $\vec s$ the dual is complex, so **a null bivector has no real axial vector and therefore no real $-\vec\mu\cdot\vec B$ at all.** Isotropy is stronger still: $\vec s\cdot\vec X$ depends only on the projection of $\vec X$ onto the two-plane of $(\hat u,\hat u_\perp)$, so the null bivector is blind to the field component along its own axis.
+The result is bounded for any $\vec s$, since $\lvert\vec s\cdot\vec X\rvert\le\lvert\vec s\rvert\lvert\vec X\rvert$, so boundedness is not the difficulty. The difficulty is what $\vec s$ can be. A real magnetic moment is a real axial vector $\vec S\in\mathbb{B}_{H}$, which is the Hodge dual of $i\vec s$ only when $\vec s$ is real — and a real $\vec s$ is never isotropic. For isotropic $\vec s$ the dual is complex, so **a null bivector has no real axial vector and therefore no real $-\vec\mu\cdot\vec B$ at all.** Isotropy is stronger still: $\vec s\cdot\vec X$ depends only on the projection of $\vec X$ onto the two-plane of $(\vec u,\vec u_\perp)$, so the null bivector is blind to the field component along its own axis.
 
 **What that establishes, in both directions.** For the hypothesis it is a genuine loss: the spin that couples to $\vec B$ is not the instantaneous spin of the helix, so the Zeeman energy is not an instantaneous property of the path. For the corpus it is a vindication, and a precise one: $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ has a *real* $\vec s$, hence a real dual and a real moment, and the null bivector is exactly the object that cannot. The corpus has only ever written the average, and this is why.
 
@@ -215,7 +215,7 @@ The clock has $r_{\mathrm{chg}}=r_{\mathrm{nrg}}=\digamma_{\mathrm{ztr}}$, one c
 
 ## One Empirical Contact: Channeling
 
-**The condition.** A clock of period $\tau_\zeta$ at speed $v$ with Lorentz factor $\gamma$ has dilated period $\gamma\tau_\zeta$, but the phase period of the wave function is twice that, $T_{\mathrm{dB}}=2\gamma\tau_\zeta=\gamma/\nu_{m_e}$. If the distance travelled in one de Broglie period equals the lattice spacing $d$ along the beam, the electron's oscillating dipole resonates with the lattice and the transmission dips.
+**The condition.** A clock of period $\tau_\zeta$ at speed $v=\tanh\theta_{\mathrm{rap}}$ with Lorentz factor $\gamma=\cosh\theta_{\mathrm{rap}}$ has dilated period $\gamma\tau_\zeta$, but the phase period of the wave function is twice that, $T_{\mathrm{dB}}=2\gamma\tau_\zeta=\gamma/\nu_{m_e}$. If the distance travelled in one de Broglie period equals the lattice spacing $d$ along the beam, the electron's oscillating dipole resonates with the lattice and the transmission dips.
 
 **The number.** With $d=3.84$ Å $=9.478\times10^{24}$ Planck lengths for the $\langle110\rangle$ axis of silicon, $d=T_{\mathrm{dB}}v$ gives
 

@@ -102,7 +102,7 @@ $$
 The gyromagnetic ratio is the convective value
 
 $$
-\boxed{\;\gamma_{\rm conv} = \frac{ϙ}{2m},
+\boxed{\;\gamma_{\mathrm{conv}} = \frac{ϙ}{2m},
 \qquad g = 1\;},
 $$
 
@@ -199,10 +199,10 @@ The gyromagnetic ratio compares the electromagnetic coupling of a configuration 
 The moment is the first spatial moment of the electromagnetic current, and the angular momentum is the Noether charge of the rotation. Their ratio, for a configuration of charge $ϙ$ and mass $m$, is fixed up to the common convective normalization by the ratio of the two weights:
 
 $$
-\frac{\mu}{L} = \frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\rm rot}} .
+\frac{\mu}{L} = \frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}} .
 $$
 
-For a convective (orbital) configuration, $w_{\mathrm{U}(1)} = 1$ and $w_{\rm rot} = 1$, so $\mu/L = ϙ/2m$ and $g = 1$, which is the convective theorem. For an intrinsic (spin) configuration, $w_{\mathrm{U}(1)} = 1$ and $w_{\rm rot} = \tfrac{1}{2}$, so
+For a convective (orbital) configuration, $w_{\mathrm{U}(1)} = 1$ and $w_{\mathrm{rot}} = 1$, so $\mu/L = ϙ/2m$ and $g = 1$, which is the convective theorem. For an intrinsic (spin) configuration, $w_{\mathrm{U}(1)} = 1$ and $w_{\mathrm{rot}} = \tfrac{1}{2}$, so
 
 $$
 \frac{\mu}{S} = \frac{ϙ}{2m}\cdot\frac{1}{1/2} = \frac{ϙ}{m},
@@ -301,10 +301,10 @@ $$
 with observable $\tilde{S}_{\Psi,k} = -i\,\frac{1}{2\pi}\,g_{\imath}=\frac{1}{4\pi}i\vec e_{\imath}$, and the rotation rotor $\tilde u = \exp(\tfrac{\theta}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath})$ is a double cover, $\tilde u(\theta+2\pi) = -\tilde u(\theta)$. A material vector transforms with weight one under the rotation and returns after $2\pi$; an intrinsic state transforms with weight one half and returns only after $4\pi$. The electromagnetic coupling is the central $\mathrm{U}(1)$ phase and acts with weight one on both. The gyromagnetic ratio is the ratio of the two weights,
 
 $$
-\frac{\mu}{S} = \frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\rm rot}},
+\frac{\mu}{S} = \frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}},
 $$
 
-so that the orbital case ($w_{\rm rot}=1$) gives $\mu/L = ϙ/2m$ and $g=1$, and the intrinsic case ($w_{\rm rot}=\tfrac{1}{2}$) gives
+so that the orbital case ($w_{\mathrm{rot}}=1$) gives $\mu/L = ϙ/2m$ and $g=1$, and the intrinsic case ($w_{\mathrm{rot}}=\tfrac{1}{2}$) gives
 
 $$
 \frac{\mu}{S} = \frac{ϙ}{m},
@@ -331,8 +331,8 @@ The factor two is thus the double-cover factor of the biquaternion rotor, an alg
 | $[\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}] =i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k}$ | Spin algebra |
 | $\tilde u(\theta,\vec u) = \cos\tfrac{\theta}{2}e_t + \sin\tfrac{\theta}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath}$ | Rotation rotor (unit real quaternion) |
 | $\tilde u(\theta+2\pi) = -\tilde u(\theta)$ | Double cover |
-| $w_{\mathrm{U}(1)}$, $w_{\rm rot}$ | Central phase weight (one); rotation weight (one or one half) |
-| $\mu/L = (ϙ/2m)\,w_{\mathrm{U}(1)}/w_{\rm rot}$ | Ratio of the two weights |
+| $w_{\mathrm{U}(1)}$, $w_{\mathrm{rot}}$ | Central phase weight (one); rotation weight (one or one half) |
+| $\mu/L = (ϙ/2m)\,w_{\mathrm{U}(1)}/w_{\mathrm{rot}}$ | Ratio of the two weights |
 | $g_{s_{\mathrm{tot}}}$ | Landé factor of the vector model |
 | $\mu_B = e\dfrac{1}{4\pi\nu_{m_e}}$ | Bohr magneton |
 | $a = (g-2)/2$ | Anomalous magnetic moment |

@@ -114,7 +114,7 @@ v_f=T_{3f}-2Q_f\sin^2\theta_W ,
 $$
 the axial and vector couplings of the fermion $f$ to the Z; the measured left–right and forward–backward asymmetries, and the Z partial widths, determine the products $a_fv_f$, $v_f^2+a_f^2$ and hence an **effective** mixing angle at the Z pole,
 $$
-\sin^2\theta_{\rm eff,\rm lept}=0.23148\pm0.00016 ,
+\sin^2\theta_{\mathrm{eff},\mathrm{lept}}=0.23148\pm0.00016 ,
 \qquad
 \sin^2\theta_{\mathrm{msb},W}(M_Z)=0.23122\pm0.00004 ,
 \qquad

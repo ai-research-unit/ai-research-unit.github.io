@@ -86,7 +86,7 @@ $$
 
 and the bracket is invariant under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\pi ϙ\Lambda$, $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$, because the two shifts cancel inside the sum. The free current was not invariant and the coupling repairs that; the repair is a cancellation inside one bracket, where the element form's is a cancellation between two terms of a bilinear.
 
-The velocity is the mechanical one and it is the only velocity the fluid has. Write
+The velocity is the mechanical one and it is the only velocity the fluid has: $\tilde V_\Phi=i\cosh\theta_{\mathrm{rap}}e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so the $\gamma$ above is $\cosh\theta_{\mathrm{rap}}$. Write
 
 $$
 \tilde V_\Phi=\frac{1}{m}\tilde P_{\mathrm{mech},\Phi},

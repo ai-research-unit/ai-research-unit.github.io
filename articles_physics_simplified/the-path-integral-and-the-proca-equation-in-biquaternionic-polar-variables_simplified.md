@@ -7,6 +7,8 @@
 
 **Symbols:** $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ timelike and $\varrho\tilde U_{\Psi,\mathrm b}\vec u$ spacelike; $\varrho>0$ the scale; $\varepsilon=\pm1$ the branch label; $\tilde U_{\Psi,\mathrm b}=\cosh u+i\sinh u\,\vec u_{\mathrm b}$ the boost of rapidity $2u$ about unit axis $\vec u_{\mathrm b}$; $\vec u$ a real unit vector; parameters $(\varrho,u,\vartheta_1,\vartheta_2)$ per branch; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $\Gamma_\imath=\tilde U_{\Psi,\mathrm b}^{-1}\partial\tilde U_{\Psi,\mathrm b}/\partial R_\imath$; $\nu_m=m$; $P$ the Proca operator; $h$ Planck's constant.
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## The Load-Bearing Ideas
 
 ### 1. The word of a value, and why the branch is a label

@@ -7,6 +7,8 @@
 
 **Symbols:** $\tilde A_\Phi$ the real word with scale $\varrho>0$, sign $\varepsilon=\pm1$, boost $\tilde U_{\Psi,\mathrm b}$ and, on the spacelike branch, unit axis $\vec u_{\mathrm b}$; $\langle\cdot\rangle_{\natural}$ the biquaternion norm; $A_\imath=\varrho u_\imath$ with $u_\imath$ the unit flow; $\Gamma_\imath=\tilde A_\Phi^{-1}\partial_\imath\tilde A_\Phi-\partial_\imath\ln\varrho$ the boost's connection; $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the field strength; $\nu_m=m$; $\varepsilon$ the energy density, $p$ the pressure, $c_s$ the sound speed; $S$ the action.
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## The Load-Bearing Ideas
 
 ### 1. The chart: four parameters, no phase, no rotor

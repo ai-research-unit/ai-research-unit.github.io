@@ -43,7 +43,7 @@ so the sum converges absolutely for $\mathrm{Re}\,\beta>0$ and diverges for $\ma
 The framework's Hamiltonian is Hermitian, $\tilde H_\Psi\in\mathbb{B}_{\Psi}$, so its eigenvalues are real; in the two-level case they are $h_t\pm|\vec h_\Psi|$. From the companion article on the partition function, the thermal operator is
 
 $$
-\exp(-\beta H)=\exp(-\beta h_t)\Big(\cosh(\beta|\vec h_\Psi|)\,e_t-i\sinh(\beta|\vec h_\Psi|)\,\vec u_\Psi\Big),
+\exp(-\beta H)=\exp(-\beta h_t)\Big(\cosh\Theta\,e_t-i\sinh\Theta\,\vec u_\Psi\Big),\qquad \Theta=\beta\lvert\vec h_\Psi\rvert\ \text{(the thermal rapidity)},
 \qquad \vec u_\Psi=\frac{\vec h_\Psi}{|\vec h_\Psi|},
 $$
 

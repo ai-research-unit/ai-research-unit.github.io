@@ -7,6 +7,8 @@
 
 **Symbols:** $\tilde M_{\mathrm{kraus}}$ a Kraus operator (the amplitude of one outcome); $\tilde M_{\mathrm{kraus},H}$ its positive factor; $\tilde M_{\mathrm{kraus},0}$ its partial-isometry factor; $\tilde M_{\mathrm{kraus},H}^{+}$ the Moore–Penrose inverse; $\sigma_i$ the singular values with right and left vectors $v_i,u_i$; $\tilde{\mathcal E}_\Psi=\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}$ the effect; $2\mathrm{Sc}(\cdot)$ the trace in the matrix model; $\varrho$ the scale; $\theta_{\mathrm{pha}}$ the phase; $\theta_{\mathrm{rap},w}$ the rapidity of the boost $\tilde U_{\Psi,\mathrm b}$; $\tilde u_{\mathrm r}$ the rotor with angle $\theta_{\mathrm{rot}}$; $\digamma_{\mathrm{kra}}$ the unsharpness parameter; $p_y$ an outcome probability; $\tilde Ϛ_\Psi$ a state.
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## The Load-Bearing Ideas
 
 ### 1. The factorization, and the two readings

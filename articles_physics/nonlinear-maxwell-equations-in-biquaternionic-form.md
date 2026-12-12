@@ -255,7 +255,7 @@ J_1 = DF = \vec\nabla_\Phi\cdot\frac{\alpha\,\vec r}{r^3} = 4\pi\alpha\,\delta(\
 \tag{13.16}
 $$
 
-by the identity $\vec\nabla_\Phi\cdot(\vec r/r^3) = 4\pi\delta(\vec r)$ of its (13.15). Comparing that with the singular four-current $e\gamma(1,\vec v)\delta(\vec r - \vec r_1)$ of its (13.13) gives
+by the identity $\vec\nabla_\Phi\cdot(\vec r/r^3) = 4\pi\delta(\vec r)$ of its (13.15). Comparing that with the singular four-current $e\gamma(1,\vec v)\delta(\vec r - \vec r_1)=e\cosh\theta_{\mathrm{rap}}(1,\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}})\delta(\vec r - \vec r_1)$ of its (13.13) gives
 
 $$
 e = 4\pi\alpha,

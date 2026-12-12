@@ -320,7 +320,7 @@ wavelength, one ratio.
 | $\bar\lambda_C$ | the reduced Compton wavelength, $1/(2\pi m)$ |
 | $L$ | the length over which the amplitude varies |
 | $\beta$ | $v$ |
-| $\gamma$ | $(1-\beta^{2})^{-1/2}$ |
+| $\gamma$ | $(1-\beta^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$ |
 | $\mu_\Xi$ | the common scalar mass, fifteen times |
 
 ## Further Reading

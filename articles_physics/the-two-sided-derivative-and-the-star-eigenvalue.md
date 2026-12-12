@@ -88,10 +88,10 @@ $$
 and every connection value decomposes accordingly:
 
 $$
-\vec\Gamma_{\imath}=\vec\omega_{\imath}+\vec\beta_{\imath},\qquad \vec\omega_{\imath}^{*}=-\vec\omega_{\imath},\qquad \vec\beta_{\imath}^{*}=+\vec\beta_{\imath}.
+\vec\Gamma_{\imath}=\vec\omega_{\imath}+\vec b_{\imath},\qquad \vec\omega_{\imath}^{*}=-\vec\omega_{\imath},\qquad \vec b_{\imath}^{*}=+\vec b_{\imath}.
 $$
 
-The names are the physical ones: $\vec\omega_{\imath}$ is the **rotation part** of the connection and $\vec\beta_{\imath}$ the **boost part**. The eigenvalues are real and the decomposition is canonical — it is not a choice of basis, since an eigenspace decomposition of a linear map is invariant — so the split of a connection into its rotation and boost halves is well defined for every connection and no convention enters.
+The names are the physical ones: $\vec\omega_{\imath}$ is the **rotation part** of the connection and $\vec b_{\imath}$ the **boost part**. The eigenvalues are real and the decomposition is canonical — it is not a choice of basis, since an eigenspace decomposition of a linear map is invariant — so the split of a connection into its rotation and boost halves is well defined for every connection and no convention enters.
 
 **The identity.** Let $\vec G$ be scalar-free with $\vec G^{*}=\sigma\vec G$, $\sigma=\pm1$. Then
 
@@ -106,7 +106,7 @@ $$
 This is the whole of the article's technical content, and it is one line: the two-sided prescription is a commutator on one eigenspace and an anticommutator on the other. Applying the identity component by component gives the decomposition of the derivative itself,
 
 $$
-\boxed{\;D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+[\vec\omega_{\imath},\tilde Q]+\{\vec\beta_{\imath},\tilde Q\}\;},
+\boxed{\;D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+[\vec\omega_{\imath},\tilde Q]+\{\vec b_{\imath},\tilde Q\}\;},
 $$
 
 which was checked on a hundred random connections and material elements with no residual. The two-sided derivative is a **commutator plus an anticommutator**, and the two terms are the two halves of the local Lorentz group.
@@ -119,7 +119,7 @@ The same split appears at the level of finite transformations, and in a form tha
 
 **A rotation rotor is unitary in the algebra's sense.** For $\tilde U=\cos(\xi_{\mathrm{pot}}/2)e_t+\sin(\xi_{\mathrm{pot}}/2)\vec u$ with $\vec u$ a unit spatial vector, $\tilde U^{*}=\cos(\xi_{\mathrm{pot}}/2)e_t-\sin(\xi_{\mathrm{pot}}/2)\vec u=\tilde U^{-1}$, and $\tilde U\tilde U^{\natural}=e_t$ because $\vec u^{2}=-e_t$. So $\tilde U^{*}=\tilde U^{-1}$.
 
-**A boost rotor is Hermitian.** For $\tilde U=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u$, the star leaves the coefficient of $i\vec u$ alone, so $\tilde U^{*}=\tilde U$, and $\tilde U\tilde U^{\natural}=\cosh^{2}(\theta/2)-\sinh^{2}(\theta/2)\cdot(i\vec u)^{2}=e_t$ because $(i\vec u)^{2}=+\vec u^{2}\cdot i^{2}=+e_t$. So $\tilde U^{*}=\tilde U\neq\tilde U^{-1}$.
+**A boost rotor is Hermitian.** For $\tilde U=\cosh(\theta_{\mathrm{bst}}/2)e_t+i\sinh(\theta_{\mathrm{bst}}/2)\vec u$ — the rotor's angle $\theta_{\mathrm{bst}}$, half the element's rapidity $\theta_{\mathrm{rap}}=2\theta_{\mathrm{bst}}$, so a four-velocity written with $\theta_{\mathrm{bst}}$ is off by two — the star leaves the coefficient of $i\vec u$ alone, so $\tilde U^{*}=\tilde U$, and $\tilde U\tilde U^{\natural}=\cosh^{2}(\theta_{\mathrm{bst}}/2)-\sinh^{2}(\theta_{\mathrm{bst}}/2)\cdot(i\vec u)^{2}=e_t$ because $(i\vec u)^{2}=+\vec u^{2}\cdot i^{2}=+e_t$. So $\tilde U^{*}=\tilde U\neq\tilde U^{-1}$.
 
 Both were checked on explicit rotors, and the two statements are the rotor-level twin of the eigenvalue split: the compact half of the group satisfies $\tilde U^{*}=\tilde U^{-1}$, the noncompact half satisfies $\tilde U^{*}=\tilde U$, and no element of the group satisfies both unless it is $\pm e_t$. The boost rotor's Hermiticity is the finite form of "the boost generators are Hermitian", and it is the reason a boost is a Hermitian operation while a rotation is a unitary one.
 
@@ -187,7 +187,7 @@ The alternative proposal that a commutative connection suffices has a defensible
 
 The two-sided derivative is forced by the conjugacy of the rotor action: the infinitesimal generator is $\vec G\tilde Q+\tilde Q\vec G^{*}$, so a connection must compensate on both sides, and no left connection can absorb the right product.
 
-Star acts on the six-dimensional scalar-free subspace with eigenvalues $-1$ on the rotation generators $\vec e_{\imath}$ and $+1$ on the boost generators $i\vec e_{\imath}$. Consequently the two-sided derivative is a commutator on the rotation half and an anticommutator on the boost half, $D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+[\vec\omega_{\imath},\tilde Q]+\{\vec\beta_{\imath},\tilde Q\}$, and this was checked on a hundred random cases with no residual.
+Star acts on the six-dimensional scalar-free subspace with eigenvalues $-1$ on the rotation generators $\vec e_{\imath}$ and $+1$ on the boost generators $i\vec e_{\imath}$. Consequently the two-sided derivative is a commutator on the rotation half and an anticommutator on the boost half, $D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+[\vec\omega_{\imath},\tilde Q]+\{\vec b_{\imath},\tilde Q\}$, and this was checked on a hundred random cases with no residual.
 
 The rotor-level twin states the same thing: a rotation rotor satisfies $\tilde U^{*}=\tilde U^{-1}$ and a boost rotor satisfies $\tilde U^{*}=\tilde U$. The commutator prescription is therefore the derivative of the adjoint action, correct for bivectors and for connections, and correct for the frame only on the compact subgroup, where the two actions coincide.
 
@@ -205,7 +205,7 @@ What the derivative does not supply is the connection. Metric compatibility and 
 | $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}=\{\vec G:\mathrm{Sc}(\vec G)=0\}$ | the six-real-dimensional Lie subspace of $SU(2)$ |
 | $\vec e_x,\vec e_y,\vec e_z$ | rotation generators; $^{*}$-eigenvalue $\sigma=-1$ |
 | $i\vec e_x,i\vec e_y,i\vec e_z$ | boost generators; $^{*}$-eigenvalue $\sigma=+1$ |
-| $\vec\Gamma_{\imath}=\vec\omega_{\imath}+\vec\beta_{\imath}$ | connection; rotation part plus boost part |
+| $\vec\Gamma_{\imath}=\vec\omega_{\imath}+\vec b_{\imath}$ | connection; rotation part plus boost part |
 | $D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+\vec\Gamma_{\imath}\tilde Q+\tilde Q\vec\Gamma_{\imath}^{*}$ | the two-sided covariant derivative |
 | $[\vec G,\tilde Q]=\vec G\tilde Q-\tilde Q\vec G$ | commutator; the $\sigma=-1$ form |
 | $\{\vec G,\tilde Q\}=\vec G\tilde Q+\tilde Q\vec G$ | anticommutator; the $\sigma=+1$ form |

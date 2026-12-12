@@ -182,7 +182,7 @@ The causal order is between events. A second barrier stands between observers, a
 $$
 \tilde{V}_{\Phi} = \gamma\left(i\,e_t + \vec v\right),
 \qquad
-\gamma = \left(1 - \vec v^{2}\right)^{-1/2},
+\gamma = \left(1 - \vec v^{2}\right)^{-1/2} = \cosh\theta_{\mathrm{rap}},\qquad \vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
 \langle\tilde{V}_{\Phi}\rangle_{\natural} = -1,
 $$

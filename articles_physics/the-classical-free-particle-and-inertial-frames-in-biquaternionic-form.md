@@ -47,7 +47,7 @@ whose Lorentzian sign pattern is a consequence of $i^2 = -1$ rather than an inde
 The natural parameter along a timelike worldline is the **proper time** $\tau$, defined by
 
 $$
-d\tau = \frac{dr'_t}{\gamma}, \qquad \gamma = \frac{1}{\sqrt{1 - \vec v^{2}}}, \qquad \vec v = \frac{d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{dr'_t} .
+d\tau = \frac{dr'_t}{\gamma}, \qquad \gamma = \frac{1}{\sqrt{1 - \vec v^{2}}}=\cosh\theta_{\mathrm{rap}}, \qquad \vec v = \frac{d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{dr'_t} .
 $$
 
 The four-velocity is the derivative of the four-position with respect to proper time,

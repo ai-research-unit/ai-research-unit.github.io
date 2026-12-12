@@ -100,7 +100,7 @@ Why the internal case cannot produce a law: a force law is an equation for a tra
 | S3 | real central, central imaginary | same | four types | real central, Hermitian traceless | four eigenvalues, frame's twelve |
 | S4 | phase first order, scale second | phase first order, scale second | phase first order, frame's | frame first order, scale second | frame's guidance algebraic, density second |
 | S5 | gradient, in | four-gradient, in | direction, in | direction, in | internal, on |
-| output | Euler with the quantum force | Euler with $\gamma^{-1}$ | the spin fluid's acceleration | Euler, projected | the momentum balance |
+| output | Euler with the quantum force | Euler with $\gamma^{-1}=\operatorname{sech}\theta_{\mathrm{rap}}$ | the spin fluid's acceleration | Euler, projected | the momentum balance |
 
 The skeleton is the rows; the declension is the column. A new Lagrangian is a new column, and whether it is a fluid is whether its column can be filled. The two ends are the hard cases for opposite reasons: Schrödinger's action is first order, so its Hessian vanishes and S4's language must be the kinetic matrix; $\mathrm{SU}(4)$'s velocity is internal, so S5 sends it to a balance. In the middle, Klein–Gordon's $\gamma^{-1}$ is the rung's signature (the velocity's magnitude is not free, so the acceleration carries the constraint's price), Dirac's rotor transport is the spin's equation and is a transport not an acceleration, and Proca's projection is why its Euler equation is two of the frame's components and not all four.
 

@@ -4,6 +4,8 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## Introduction
 
 **The path integral is the third formulation of the same quantum dynamics, and for a scalar field it is a functional integral over one complex number at each point.** *The Lagrangian and the Schrödinger Equation* gives the action of the biquaternionic Schrödinger field, and the field it varies is central: $\Xi$ is a complex number at each point, and the equation it obeys is

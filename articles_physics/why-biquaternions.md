@@ -91,6 +91,8 @@ The same mechanism gives the kinematics. The four-velocity is
 $$
 \tilde V_{\Phi}=\gamma(i\,e_t+\vec v),
 \qquad
+\gamma=\cosh\theta_{\mathrm{rap}},\quad \vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
+\qquad
 \tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=-1,
 $$
 

@@ -18,7 +18,7 @@ provided the partition sum converges — and that proviso is part of the content
 For the Hermitian $\tilde H_{\Psi}=h_te_t+i\vec h_{\Psi}$ ($h_t$ real scalar, $\vec h_{\Psi}$ real 3-vector, $\vec u_{\Psi}=\vec h_{\Psi}/\lvert\vec h_{\Psi}\rvert$), the thermal operator is $\exp(-\beta H)=\exp(-\beta h_t)(\cosh(\beta\lvert\vec h_{\Psi}\rvert)e_t-i\sinh(\beta\lvert\vec h_{\Psi}\rvert)\vec u_{\Psi})\in\mathbb{B}_{\Psi}$, whence
 
 $$
-Z=2\exp(-\beta h_t)\cosh(\beta\lvert\vec h_{\Psi}\rvert),\qquad \tilde{Ϛ}_{\Psi,\beta}=\tfrac12(e_t+i\vec s_{\Psi}),\qquad \vec s_{\Psi}=-\tanh(\beta\lvert\vec h_{\Psi}\rvert)\vec u_{\Psi}.
+Z=2\exp(-\beta h_t)\cosh\Theta,\qquad\Theta=\beta\lvert\vec h_{\Psi}\rvert\ \text{(the thermal rapidity)},\qquad \tilde{Ϛ}_{\Psi,\beta}=\tfrac12(e_t+i\vec s_{\Psi}),\qquad \vec s_{\Psi}=-\tanh(\beta\lvert\vec h_{\Psi}\rvert)\vec u_{\Psi}.
 $$
 
 Normalisation is itself a statement about the scalar part: $\mathrm{Sc}(\tilde{Ϛ}_{\Psi,\beta})=\tfrac12$, so $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,\beta})=1$; the state lies in the ball with $\lvert\vec s_{\Psi}\rvert=\tanh(\beta\lvert\vec h_{\Psi}\rvert)\le1$, mixed for every finite $\beta$, approaching the pure ground state $\tilde\Pi_{\mathrm{id}}(-\vec u_{\Psi})=\tfrac12(e_t-i\vec u_{\Psi})$ only as $\beta\to\infty$ and the maximally mixed $\tfrac12e_t$ as $\beta\to0$. The Gibbs state is a temperature-parametrised path from the ball's centre toward its boundary, and thermodynamics is the study of the scalars along that path.

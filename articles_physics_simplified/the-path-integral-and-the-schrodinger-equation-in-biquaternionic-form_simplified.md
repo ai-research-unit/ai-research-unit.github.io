@@ -9,6 +9,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Symbols:** $\Xi$ the field; $\Xi^{*}$ its conjugate; $S$ the action; $A=i\frac{1}{2\pi}\partial_{t'}-H$ with $H=-\frac{1}{8\pi^{2}\nu_m}\Delta_\Phi+V$ central; $V$ the potential; $J$ a complex source; $G=A^{-1}$ the propagator; $\tilde Q$ the evolution operator; $K$ the scalar kernel; $\nu_m$ the mass frequency; $m$ the mass; $\omega$ the oscillator frequency; $S_{\mathrm{cl}}$ the classical action; $i\epsilon$ the convergence factor.
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## The Load-Bearing Ideas
 
 ### 1. The integral, and why it is not a Gaussian

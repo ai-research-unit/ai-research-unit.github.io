@@ -242,7 +242,7 @@ $$
 \nu_t^{\prime} = \sqrt{\nu_{\Phi}^{2}+\nu_m^{2}} .
 $$
 
-The ratios are the kinematic parameters. With the Lorentz factor $\gamma=E/m$ and the speed $v=p/E$,
+The ratios are the kinematic parameters. With the Lorentz factor $\gamma=E/m=\cosh\theta_{\mathrm{rap}}$ and the speed $v=p/E=\tanh\theta_{\mathrm{rap}}$,
 
 $$
 \frac{\nu_t^{\prime}}{\nu_m}=\gamma,

@@ -121,7 +121,7 @@ $$
 \Omega=\frac{\sqrt{1-\beta^{2}}}{1+\beta\cos\theta},
 $$
 
-$g$ being the round metric of the sky; verified at $\theta=1$, $\beta=0.6$, where the ratio of the transformed metric to the original is $0.364993406$ in both the $\theta$ and the $\theta_{\mathrm{azm}}$ direction, both equal to $(1-\beta^{2})/(1+\beta\cos\theta)^{2}$.
+$g$ being the round metric of the sky; with $\beta=\tanh\theta_{\mathrm{rap}}$ throughout; verified at $\theta=1$, $\beta=0.6$, that is $\theta_{\mathrm{rap}}=\operatorname{artanh}0.6=0.6931$, where the ratio of the transformed metric to the original is $0.364993406$ in both the $\theta$ and the $\theta_{\mathrm{azm}}$ direction, both equal to $(1-\beta^{2})/(1+\beta\cos\theta)^{2}$.
 
 The equality of the two ratios is the statement that the map is conformal: it distorts lengths but not angles — a property of Möbius maps in general, and here it says a boost does not twist the sky. So aberration stretches the sky in the direction of motion and compresses it in the other, but a small shape goes to a similar small shape, rotated only by the map's own conformal rotation. That is the reason the sky's *shape* information is not destroyed by a boost: the cosmic microwave background's acoustic peaks are shifted and rescaled by a boost but not blurred, because the map is conformal; it is also why the celestial sphere's conformal structure, not its metric, is the Lorentz-invariant object. An observer's sky is a conformal sphere and the observer's state of motion a point of the Möbius group, so "the sky looks the same to everyone up to a Möbius map" is exact, the group implementing it being the block's group modulo its centre.
 

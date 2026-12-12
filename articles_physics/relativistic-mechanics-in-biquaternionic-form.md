@@ -71,15 +71,15 @@ where
 $$
 \gamma = \frac{1}{\sqrt{1 - \vec v^{2}}} = \cosh\theta_{\mathrm{rap}},
 \qquad
-\vec v = \tanh\theta_{\mathrm{rap}}\,\hat n,
+\vec v = \tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
-\gamma\vec v = \sinh\theta_{\mathrm{rap}}\,\hat n ,
+\gamma\vec v = \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} ,
 $$
 
 is the Lorentz factor. The parameter of the boost is the rapidity $\theta_{\mathrm{rap}}$, and the three identities above are its definition: $\beta=\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$, so that $\gamma^{2}(1-\beta^{2})=1$ reads $\cosh^{2}\theta_{\mathrm{rap}}-\sinh^{2}\theta_{\mathrm{rap}}=1$. The speed $\lvert\vec v\rvert$ and the factor $\gamma$ are the measured readings of the parameter and are not replaced by it; the parameter is what composes. The scalar part of $\tilde{V}_{\Phi}$ is imaginary ($i\gamma$) and the vector part is real ($\gamma\vec v$), so $\tilde{V}_{\Phi}$ lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like the four-position. In compact form,
 
 $$
-\tilde{V}_{\Phi} = i\gamma\,e_t + \gamma\vec v = i\cosh\theta_{\mathrm{rap}}\,e_t + \sinh\theta_{\mathrm{rap}}\,\hat n.
+\tilde{V}_{\Phi} = i\gamma\,e_t + \gamma\vec v = i\cosh\theta_{\mathrm{rap}}\,e_t + \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}.
 $$
 
 The four-velocity satisfies the normalization condition

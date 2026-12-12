@@ -5,6 +5,8 @@
 
 **Claim.** For a Hermitian Hamiltonian $\tilde H_{\Psi}\in\mathbb{B}_{\Psi}$ (the informational sector), the partition function $Z=2\,\mathrm{Sc}(\exp(-\beta\tilde H_{\Psi}))$ (twice the scalar part, replacing the matrix trace) is exactly the ordinary partition function — the algebra contributes a reading, not a rival object: twice the scalar part is the trace of the $2\times2$ image, the thermal operator is a scalar Boltzmann weight times a boost biquaternion in $\mathbb{B}_{\Psi}$, and $\beta$ measures a displacement along the imaginary-time axis of the material sector $\mathbb{B}_{\Phi}$; a genuine modification appears only if the generator is allowed a $\mathbb{B}_{\Phi}$ component (non-Hermitian), where $Z$ can become complex, and that is not forced by the framework.
 
+The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
+
 ## The Load-Bearing Ideas
 
 ### 1. $Z$ as twice the scalar part — whose trace, on which module

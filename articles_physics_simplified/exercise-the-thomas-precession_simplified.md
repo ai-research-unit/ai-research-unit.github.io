@@ -9,7 +9,7 @@
 
 ### 1. The interval rotor, and its polar decomposition
 
-With the lab-to-rest boost rotor $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_v$ (rapidity $\tanh\theta_{\mathrm{bst}}=v$, $\vec u_v$ the velocity direction, the rotor Hermitian and of unit norm), the rest frame one clock step later — the clock being the material length $r'_t=t'$ — is related to that at $t'$ by
+With the lab-to-rest boost rotor $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm{rap}}$ (rapidity $\tanh\theta_{\mathrm{bst}}=v$, $\vec u_{\mathrm{rap}}$ the velocity direction, the rotor Hermitian and of unit norm), the rest frame one clock step later — the clock being the material length $r'_t=t'$ — is related to that at $t'$ by
 
 $$
 \tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\,\tilde U_{\vec v}^{-1}=\tilde U_{\vec v+d\vec v}\,\tilde U_{\vec v}^{\natural} .
@@ -21,7 +21,7 @@ $$
 \tilde U_{\mathrm{int}}=\tilde U_{\Psi,\mathrm b}\,\tilde u,\qquad \tilde U_{\Psi,\mathrm b}\in\mathbb{B}_\Psi\ \text{(a pure boost)},\qquad \tilde u\in\mathbb{B}_H\ \text{(a rotation)}:
 $$
 
-$\tilde u$ is the Thomas–Wigner rotation of the interval, a rotation rather than a boost because the transformation between two frames with the same direction of motion but different orientation is a rotation of their spatial triads. Its angle is the parent's Wigner angle for the product of the two rotors with directions $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_v$,
+$\tilde u$ is the Thomas–Wigner rotation of the interval, a rotation rather than a boost because the transformation between two frames with the same direction of motion but different orientation is a rotation of their spatial triads. Its angle is the parent's Wigner angle for the product of the two rotors with directions $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_{\mathrm{rap}}$,
 
 $$
 \tan\frac{\theta_W}{2}=\frac{\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2}+\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\cos\theta_{\mathrm{btw}}},
@@ -31,7 +31,7 @@ with $\theta_{\mathrm{btw}}$ the angle between those directions and, in this ord
 
 ### 2. Taking the limit gives the rate
 
-With $d\vec v=\vec a\,dr'_t$ and $\vec a_\perp$ the part of $\vec a$ perpendicular to $\vec v$, the direction $\vec u_x$ turns from $\vec u_v$ by $\theta_{\mathrm{dfl}}=\frac{\lvert\vec a_\perp\rvert}{v}dr'_t+O(d{r'_{t}}^{2})$, so $\theta_{\mathrm{btw}}=\pi-\theta_{\mathrm{dfl}}$, $\sin\theta_{\mathrm{btw}}=\theta_{\mathrm{dfl}}$, $\cos\theta_{\mathrm{btw}}=-1+O(d{r'_{t}}^{2})$. The rapidity changes only through the parallel part of the acceleration, $d\theta_{\mathrm{rap}}=\frac{dv}{1-v^{2}}=\gamma^{2}(\vec a\cdot\vec u_v)dr'_t$, and in the numerator of the angle formula the $d\theta_{\mathrm{rap}}$ term multiplies the already first-order $\theta_{\mathrm{dfl}}$, giving $\sinh^{2}\frac{\theta_{\mathrm{bst}}}{2}\theta_{\mathrm{dfl}}$. In the denominator the two $d\theta_{\mathrm{rap}}$ terms cancel exactly, leaving $1+O(d{r'_{t}}^{2})$ — the residual coming from $\cos\theta_{\mathrm{btw}}=-1+\frac12\theta_{\mathrm{dfl}}^{2}+\cdots$, already second order. Hence
+With $d\vec v=\vec a\,dr'_t$ and $\vec a_\perp$ the part of $\vec a$ perpendicular to $\vec v$, the direction $\vec u_x$ turns from $\vec u_{\mathrm{rap}}$ by $\theta_{\mathrm{dfl}}=\frac{\lvert\vec a_\perp\rvert}{v}dr'_t+O(d{r'_{t}}^{2})$, so $\theta_{\mathrm{btw}}=\pi-\theta_{\mathrm{dfl}}$, $\sin\theta_{\mathrm{btw}}=\theta_{\mathrm{dfl}}$, $\cos\theta_{\mathrm{btw}}=-1+O(d{r'_{t}}^{2})$. The rapidity changes only through the parallel part of the acceleration, $d\theta_{\mathrm{rap}}=\frac{dv}{1-v^{2}}=\gamma^{2}(\vec a\cdot\vec u_{\mathrm{rap}})dr'_t$, and in the numerator of the angle formula the $d\theta_{\mathrm{rap}}$ term multiplies the already first-order $\theta_{\mathrm{dfl}}$, giving $\sinh^{2}\frac{\theta_{\mathrm{bst}}}{2}\theta_{\mathrm{dfl}}$. In the denominator the two $d\theta_{\mathrm{rap}}$ terms cancel exactly, leaving $1+O(d{r'_{t}}^{2})$ — the residual coming from $\cos\theta_{\mathrm{btw}}=-1+\frac12\theta_{\mathrm{dfl}}^{2}+\cdots$, already second order. Hence
 
 $$
 \tan\frac{\theta_W}{2}=\sinh^{2}\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}},\qquad \theta_W=(\cosh\theta_{\mathrm{rap}}-1)\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^{2}),
@@ -49,7 +49,7 @@ $$
 \vec\omega_T=\Bigl(\frac{\gamma^{2}}{\gamma+1}\Bigr)\vec a\times\vec v .
 $$
 
-The direction is carried by the axis rule: $-\vec u_x\times\vec u_y=\vec u_{\vec v+d\vec v}\times\vec u_v=\frac{dr'_t}{v^{2}}\vec a\times\vec v$, whose direction is $\vec u_{\vec a\times\vec v}$. In the non-relativistic limit $\gamma\to1$ and $\gamma^{2}/(\gamma+1)\to\frac12$, so $\vec\omega_T\approx\frac{1}{2}\vec a\times\vec v$: the factor $\frac12$ is not put in by hand but is the value at $\gamma=1$ of $\gamma^{2}/(\gamma+1)$, entering through the denominator's expansion to $1$ rather than the larger $\cosh\theta_{\mathrm{rap}}$ a first guess might produce. And only the transverse acceleration precesses the frame: $\vec a\times\vec v=\vec a_\perp\times\vec v$, so $\vec a\parallel\vec v$ gives $\vec\omega_T=0$.
+The direction is carried by the axis rule: $-\vec u_x\times\vec u_y=\vec u_{\vec v+d\vec v}\times\vec u_{\mathrm{rap}}=\frac{dr'_t}{v^{2}}\vec a\times\vec v$, whose direction is $\vec u_{\vec a\times\vec v}$. In the non-relativistic limit $\gamma\to1$ and $\gamma^{2}/(\gamma+1)\to\frac12$, so $\vec\omega_T\approx\frac{1}{2}\vec a\times\vec v$: the factor $\frac12$ is not put in by hand but is the value at $\gamma=1$ of $\gamma^{2}/(\gamma+1)$, entering through the denominator's expansion to $1$ rather than the larger $\cosh\theta_{\mathrm{rap}}$ a first guess might produce. And only the transverse acceleration precesses the frame: $\vec a\times\vec v=\vec a_\perp\times\vec v$, so $\vec a\parallel\vec v$ gives $\vec\omega_T=0$.
 
 ### 3. The sign is visible only off the collinear line
 

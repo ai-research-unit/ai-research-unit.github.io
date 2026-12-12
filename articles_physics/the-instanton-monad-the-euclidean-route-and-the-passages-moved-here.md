@@ -119,7 +119,7 @@ Nothing in the moved passages was edited except the headings, which are now sect
 
 The corpus now states its twistor material in one section and nowhere else. What is collected here is geometry on a complex projective three-space: the monad whose cohomology is the instanton bundle, the lift that makes the two $\mathrm{SU}(2)$ factors local without an extra $\mathrm{U}(1)$, and the sixteen-component generation that the lift produces.
 
-The framework's relation to all of it is unchanged and is negative. The algebra hosts the quaternionic line whose projectivisation is the fibre, and hosts $\mathrm{sym}^{4}S$, the carrier of the Weyl spinor; it does not generate the bundle, the deformation, or the generation count. The moved passages are recorded, checked where they can be checked, and adopted nowhere.
+The framework's relation to all of it is unchanged and is negative. The algebra hosts the quaternionic line whose projectivisation is the fibre; it does not generate the bundle, the deformation, or the generation count. The moved passages are recorded, checked where they can be checked, and adopted nowhere.
 
 ## Three Passages Removed from the Corpus
 

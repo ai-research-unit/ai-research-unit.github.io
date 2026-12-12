@@ -5,11 +5,13 @@
 
 **Claim.** The group of unit-norm biquaternions is $SL(2,\mathbb{C})$; its real Lie algebra splits into two commuting $\mathrm{SU}(2)$ copies only after complexification, its finite-dimensional representations are labelled by a pair $(m,n)$ of half-integers of dimension $(2m+1)(2n+1)$, and the two-to-one cover decides which of them descend to the Lorentz group and which are genuine spin representations.
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## The Load-Bearing Ideas
 
 ### 1. The boosts do not close: the composition law
 
-For two boosts about $\vec u_x$ and $\vec u_y$, with $c_i=\cosh(\theta_{\mathrm{bst},i}/2)$ and $s_i=\sinh(\theta_{\mathrm{bst},i}/2)$, using $\vec u_x\vec u_y=-\vec u_x\cdot\vec u_y+\vec u_x\times\vec u_y$,
+For two boosts about $\vec u_x$ and $\vec u_y$, with $c_i=\cosh(\theta_{\mathrm{bst},i}/2)$ and $s_i=\sinh(\theta_{\mathrm{bst},i}/2)$ — the $\theta_{\mathrm{bst},i}$ are the boosts' rapidities, $\theta_{\mathrm{rap},i}=2\theta_{\mathrm{bst},i}=\operatorname{artanh}\lvert\vec v_i\rvert$ — using $\vec u_x\vec u_y=-\vec u_x\cdot\vec u_y+\vec u_x\times\vec u_y$,
 
 $$
 \tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}=\underbrace{\bigl(c_1c_2+s_1s_2\,\vec u_x\cdot\vec u_y\bigr)+i\bigl(c_1s_2\vec u_y+s_1c_2\vec u_x\bigr)}_{\text{Hermitian}}-\underbrace{s_1s_2\,\vec u_x\times\vec u_y}_{\text{anti-Hermitian}}.

@@ -3,19 +3,19 @@
 ----> <a href="../articles_physics/the-local-entropy-current.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The entropy current is $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma\bigl(e_t+\vec\beta_{\mathrm{vel}}\bigr)$ ($s_{\mathrm{ent}}$ the entropy density, $\gamma$ the boost factor, $e_t$ the temporal basis slot, $\vec\beta_{\mathrm{vel}}=\vec v$ the velocity over the light speed), declared Hermitian so that the scalar part of its divergence is a real number — and the second law is that number's sign, $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\bigr)\ge0$ ($\mathrm{Sc}$ the scalar part, $(\tilde\nabla_\Phi)^{\natural}$ the algebra's own $\natural$-graded derivative), with the quantum potential entering the mass shell and not the production.
+**Claim.** The entropy current is $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma\bigl(e_t+\vec v\bigr)$ ($s_{\mathrm{ent}}$ the entropy density, $\gamma$ the boost factor, $e_t$ the temporal basis slot, $\vec v=\vec v$ the velocity over the light speed), declared Hermitian so that the scalar part of its divergence is a real number — and the second law is that number's sign, $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\bigr)\ge0$ ($\mathrm{Sc}$ the scalar part, $(\tilde\nabla_\Phi)^{\natural}$ the algebra's own $\natural$-graded derivative), with the quantum potential entering the mass shell and not the production.
 
 ## The Load-Bearing Ideas
 
 ### 1. The current, and the one $i$ it has dropped
 
-With the flow element $\tilde V_\Phi=\gamma\,(ie_t+\vec\beta_{\mathrm{vel}})$ of norm $\langle\tilde V_\Phi\rangle_{\natural}=-1$,
+With the flow element $\tilde V_\Phi=\gamma\,(ie_t+\vec v)$ of norm $\langle\tilde V_\Phi\rangle_{\natural}=-1$,
 
 $$
-\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\bigl(e_t+\vec\beta_{\mathrm{vel}}\bigr),\qquad J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\gamma,\quad J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k},
+\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\bigl(e_t+\vec v\bigr),\qquad J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\gamma,\quad J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\gammav_{k},
 $$
 
-every index low: the temporal component is the density, the spatial ones the flux. With $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec\beta_{\mathrm{vel}}=\tanh\theta_{\mathrm{rap}}\,\hat n$ the current is $s_{\mathrm{ent}}\left(\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n\right)$, the proper density times the four-velocity of the flow, and the two components are the $\cosh$ and the $\sinh$ of one angle. The factor $i$ the flow element carries has been dropped in passing from the flow to the current, and that is the whole of the construction: a displacement is imaginary in its temporal slot because the corpus measures imaginary time, while a *density* is a real number per unit proper volume and its slot is real. The flow element and the current therefore differ by exactly one $i$, and that difference is what the Hermiticity declaration formalises. (The thermal element of the moving-frame article, $\tilde\beta_\Phi=\beta\gamma(ie_t+\vec\beta_{\mathrm{vel}})$, is the same direction with the same $\gamma$ but anti-Hermitian, being a displacement along imaginary time — a reader with both in view will not confuse a period with an entropy.)
+every index low: the temporal component is the density, the spatial ones the flux. With $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ the current is $s_{\mathrm{ent}}\left(\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\right)$, the proper density times the four-velocity of the flow, and the two components are the $\cosh$ and the $\sinh$ of one angle. The factor $i$ the flow element carries has been dropped in passing from the flow to the current, and that is the whole of the construction: a displacement is imaginary in its temporal slot because the corpus measures imaginary time, while a *density* is a real number per unit proper volume and its slot is real. The flow element and the current therefore differ by exactly one $i$, and that difference is what the Hermiticity declaration formalises. (The thermal element of the moving-frame article, $\tilde\beta_\Phi=\beta\gamma(ie_t+\vec v)$, is the same direction with the same $\gamma$ but anti-Hermitian, being a displacement along imaginary time — a reader with both in view will not confuse a period with an entropy.)
 
 ### 2. Hermiticity: the condition under which the second law has a truth value
 
@@ -29,17 +29,17 @@ for every element and not only a Hermitian one — a property of the operator, t
 
 ### 3. The invariant is the contraction, not the quaternionic norm
 
-With $J=a\,e_t+\vec b$, $a=\gamma s_{\mathrm{ent}}$, $\vec b=\gamma s_{\mathrm{ent}}\vec\beta_{\mathrm{vel}}$,
+With $J=a\,e_t+\vec b$, $a=\gamma s_{\mathrm{ent}}$, $\vec b=\gamma s_{\mathrm{ent}}\vec v$,
 
 $$
-J_{\Phi,\mathrm{ent},t}^{2}-\lvert\vec J_{\Phi,\mathrm{ent}}\rvert^{2}=\gamma^{2}s_{\mathrm{ent}}^{2}\bigl(1-\beta_{\mathrm{vel}}^{2}\bigr)=s_{\mathrm{ent}}^{2}
+J_{\Phi,\mathrm{ent},t}^{2}-\lvert\vec J_{\Phi,\mathrm{ent}}\rvert^{2}=\gamma^{2}s_{\mathrm{ent}}^{2}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=s_{\mathrm{ent}}^{2}\cosh^{2}\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=s_{\mathrm{ent}}^{2}
 $$
 
-using $\gamma^{2}(1-\beta_{\mathrm{vel}}^{2})=1$: boost invariant and equal to the entropy density squared in the fluid's own frame, which is what an invariant should do and what a naive current with the density in the temporal slot and no $\gamma$ would fail to do. It is not $\langle\tilde J_{\Phi,\mathrm{ent}}\rangle_{\natural}$, which is the sum of squares $a^{2}+\lvert\vec b\rvert^{2}=\gamma^{2}s_{\mathrm{ent}}^{2}(1+\beta_{\mathrm{vel}}^{2})$ and is not invariant; the sum equals the contraction exactly when the temporal coefficient is imaginary, which holds for $\tilde V_\Phi$ and $\tilde\beta_\Phi$ and not for this current, whose temporal coefficient is real by declaration. The invariant is the contraction with the corpus's $(1,-1,-1,-1)$ signs, and its positivity is what makes $s_{\mathrm{ent}}$ a density rather than a flux. The swap is the $i$ in the temporal slot: for the thermal element $a=i\beta\gamma$ the quaternionic norm is $a^{2}+\lvert\vec b\rvert^{2}=-\beta^{2}\gamma^{2}(1-\beta_{\mathrm{vel}}^{2})=-\beta^{2}$, while the contraction $-\beta^{2}\gamma^{2}(1+\beta_{\mathrm{vel}}^{2})$ is the quantity that is *not* invariant there — the thermal element's invariant is the norm, the current's is the contraction.
+using $\gamma^{2}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=\cosh^{2}\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=1$: boost invariant and equal to the entropy density squared in the fluid's own frame, which is what an invariant should do and what a naive current with the density in the temporal slot and no $\gamma$ would fail to do. It is not $\langle\tilde J_{\Phi,\mathrm{ent}}\rangle_{\natural}$, which is the sum of squares $a^{2}+\lvert\vec b\rvert^{2}=\gamma^{2}s_{\mathrm{ent}}^{2}(1+\tanh^{2}\theta_{\mathrm{rap}})$ and is not invariant; the sum equals the contraction exactly when the temporal coefficient is imaginary, which holds for $\tilde V_\Phi$ and $\tilde\beta_\Phi$ and not for this current, whose temporal coefficient is real by declaration. The invariant is the contraction with the corpus's $(1,-1,-1,-1)$ signs, and its positivity is what makes $s_{\mathrm{ent}}$ a density rather than a flux. The swap is the $i$ in the temporal slot: for the thermal element $a=i\beta\gamma$ the quaternionic norm is $a^{2}+\lvert\vec b\rvert^{2}=-\beta^{2}\gamma^{2}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=-\beta^{2}$, while the contraction $-\beta^{2}\gamma^{2}(1+\tanh^{2}\theta_{\mathrm{rap}})$ is the quantity that is *not* invariant there — the thermal element's invariant is the norm, the current's is the contraction.
 
 The check at $s_{\mathrm{ent}}=3$:
 
-| $\beta_{\mathrm{vel}}$ | $\gamma$ | $a=\gamma s_{\mathrm{ent}}$ | $\lvert\vec b\rvert=\gamma\beta_{\mathrm{vel}}s_{\mathrm{ent}}$ | $a^{2}-\lvert\vec b\rvert^{2}$ |
+| $\tanh\theta_{\mathrm{rap}}$ | $\gamma$ | $a=\gamma s_{\mathrm{ent}}$ | $\lvert\vec b\rvert=\gamma\tanh\theta_{\mathrm{rap}}s_{\mathrm{ent}}$ | $a^{2}-\lvert\vec b\rvert^{2}$ |
 |---|---|---|---|---|
 | $0.6$ | $1.250\,000\,000$ | $3.750\,000\,000$ | $2.250\,000\,000$ | $9.000\,000\,000\,000$ |
 | $0.8$ | $1.666\,666\,667$ | $5.000\,000\,000$ | $4.000\,000\,000$ | $9.000\,000\,000\,000$ |
@@ -50,12 +50,12 @@ The last column is $s_{\mathrm{ent}}^{2}=9$ in every row, the numerical form of 
 ### 4. The second law is one divergence, and an ideal fluid produces nothing
 
 $$
-\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\bigr)=\partial_t\bigl(s_{\mathrm{ent}}\gamma\bigr)+\partial_{\imath}\bigl(s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k}\bigr)=\sigma_{\mathrm{ent}}\ge0,
+\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\bigr)=\partial_t\bigl(s_{\mathrm{ent}}\gamma\bigr)+\partial_{\imath}\bigl(s_{\mathrm{ent}}\gammav_{k}\bigr)=\sigma_{\mathrm{ent}}\ge0,
 $$
 
 the continuity equation with a source, $\sigma_{\mathrm{ent}}$ the entropy production per unit coordinate volume and time — the whole of the second law in this formalism, and every other statement of it in the category is an evaluation of this one. Read as a balance: entropy in a region changes by the flux through the boundary plus the production inside. Read as an inequality: the production cannot be negative, so entropy is not destroyed anywhere. The two readings are kept apart because the balance holds for the fields and the monotonicity for the functional, which is the coarse-graining article's and is cited, not re-derived.
 
-An ideal fluid has zero production because its entropy per particle is constant along each worldline: with $s_{\mathrm{ent}}=\sigma_{\mathrm{spc}}n_{\mathrm{num}}$ ($\sigma_{\mathrm{spc}}$ the entropy per particle, $n_{\mathrm{num}}$ the number density) and the particle current $\tilde J_{\Phi,\mathrm{num}}=n_{\mathrm{num}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ conserved,
+An ideal fluid has zero production because its entropy per particle is constant along each worldline: with $s_{\mathrm{ent}}=\sigma_{\mathrm{spc}}n_{\mathrm{num}}$ ($\sigma_{\mathrm{spc}}$ the entropy per particle, $n_{\mathrm{num}}$ the number density) and the particle current $\tilde J_{\Phi,\mathrm{num}}=n_{\mathrm{num}}\gamma(e_t+\vec v)$ conserved,
 
 $$
 \partial_{\imath}J_{\Phi,\mathrm{num},\imath}=0,\quad s_{\mathrm{ent}}=\sigma_{\mathrm{spc}}n_{\mathrm{num}}\ \Longrightarrow\ \mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\bigr)=n_{\mathrm{num}}\gamma\,\frac{d\sigma_{\mathrm{spc}}}{dR}=0,
@@ -99,7 +99,7 @@ Where production does come from, in an impure state (a condensate plus an excita
 1. The entropy current is the entropy density times the flow element with the one $i$ dropped, its temporal component the density and its spatial ones the flux, declared Hermitian so its four coefficients are real.
 2. Hermiticity is exactly the condition under which the scalar part of the divergence — the plain divergence of the four components — is a real number, and that is why the declaration, made once here, gives the second law a truth value and is inherited downstream.
 3. The invariant is the contraction $J_t^{2}-\lvert\vec J\rvert^{2}=s_{\mathrm{ent}}^{2}$, checked at three velocities where it is $9$ in every frame, and not the quaternionic norm, which is invariant only when the temporal slot carries an $i$.
-4. The second law is $\partial_t(s_{\mathrm{ent}}\gamma)+\partial_{\imath}(s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k})=\sigma_{\mathrm{ent}}\ge0$; an ideal fluid has zero production because its entropy per particle is constant along the flow, and off equilibrium the production is a sum of squares over the dissipative channels whose sign is the non-negativity of the transport coefficients.
+4. The second law is $\partial_t(s_{\mathrm{ent}}\gamma)+\partial_{\imath}(s_{\mathrm{ent}}\gammav_{k})=\sigma_{\mathrm{ent}}\ge0$; an ideal fluid has zero production because its entropy per particle is constant along the flow, and off equilibrium the production is a sum of squares over the dissipative channels whose sign is the non-negativity of the transport coefficients.
 5. The quantum potential enters the mass shell and not the production — the pure state's current vanishes and the second law is saturated — while the production of an impure state comes from mutual friction between the condensate and the gas.
 
 ## One-Sentence Version

@@ -202,7 +202,7 @@ $$
 
 with $g$ the round metric of the sky.
 
-The factor is verified numerically at $\theta=1$, $\beta=0.6$: the ratio of the transformed metric to the original is $0.364993406$ in the $\theta$ direction and $0.364993406$ in the $\theta_{\mathrm{azm}}$ direction, and both equal $(1-\beta^{2})/(1+\beta\cos\theta)^{2}$.
+The factor is verified numerically at $\theta=1$, $\beta=0.6$, that is $\theta_{\mathrm{rap}}=\operatorname{artanh}0.6=0.6931$: the ratio of the transformed metric to the original is $0.364993406$ in the $\theta$ direction and $0.364993406$ in the $\theta_{\mathrm{azm}}$ direction, and both equal $(1-\beta^{2})/(1+\beta\cos\theta)^{2}$.
 
 ### Why It Is the Same in Both Directions
 

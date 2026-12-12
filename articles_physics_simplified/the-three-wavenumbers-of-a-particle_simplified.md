@@ -7,7 +7,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Symbols:** $\tilde{P}_\Phi$ the four-momentum element; $\tilde\Upsilon_\Phi=\tilde{P}_\Phi$ the same element read in wave numbers; $E$ the total energy; $\vec p$ the three-momentum; $m$ the mass; $\nu_t^{\prime}$ the energy wave number; $\vec\nu_\Phi$ the momentum wave number with modulus $\nu_\Phi$; $\nu_m$ the mass wave number; $\gamma=E/m$; $v=p/E$; $\natural$ the quaternion conjugation; $e_t$ the scalar basis unit.
+**Symbols:** $\tilde{P}_\Phi$ the four-momentum element; $\tilde\Upsilon_\Phi=\tilde{P}_\Phi$ the same element read in wave numbers; $E$ the total energy; $\vec p$ the three-momentum; $m$ the mass; $\nu_t^{\prime}$ the energy wave number; $\vec\nu_\Phi$ the momentum wave number with modulus $\nu_\Phi$; $\nu_m$ the mass wave number; $\gamma=E/m=\cosh\theta_{\mathrm{rap}}$; $v=p/E=\tanh\theta_{\mathrm{rap}}$; $\natural$ the quaternion conjugation; $e_t$ the scalar basis unit.
 
 ## The Load-Bearing Ideas
 

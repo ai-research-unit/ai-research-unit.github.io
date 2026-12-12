@@ -13,7 +13,7 @@ For a momentum $\tilde P$ on the orbit $\mathcal O$ the stabiliser is $G_{\tilde
 
 ### 2. Invariance is one Jacobian identity
 
-A measure $\mu$ is invariant when $\mu(\Lambda A)=\mu(A)$ for every Borel set $A$ and every group element $\Lambda$, equivalently when $\int f(\Lambda p)\,d\mu(p)=\int f(p)\,d\mu(p)$ for every integrable $f$. In coordinates the invariance is a Jacobian identity: for a boost along $z$ with velocity $\beta$,
+A measure $\mu$ is invariant when $\mu(\Lambda A)=\mu(A)$ for every Borel set $A$ and every group element $\Lambda$, equivalently when $\int f(\Lambda p)\,d\mu(p)=\int f(p)\,d\mu(p)$ for every integrable $f$. In coordinates the invariance is a Jacobian identity: for a boost along $z$ with velocity $\beta=\tanh\theta_{\mathrm{rap}}$,
 
 $$
 p_z'=\gamma\bigl(p_z+\beta E\bigr),\qquad E'=\gamma\bigl(E+\beta p_z\bigr),\qquad \det\frac{\partial\vec p'}{\partial\vec p}=\frac{E'}{E},

@@ -29,7 +29,7 @@ $$
 \mathcal{O}_{0}=\{p:N=0,\ p_0>0\}\cong\mathbb{R}_{>0}\times S^{2}.
 $$
 
-Spacelike. $N=\mu^{2}>0$: the one-sheeted hyperboloid, again three-dimensional — with $p_0=\mu\sinh s$ and $\lvert\vec p\rvert=\mu\cosh s$ it is $S^{2}\times\mathbb{R}$ — not the momentum space of a physical particle, but a perfectly good orbit, used for tachyons, for spacelike separations in Euclidean field theory, and as a mathematical object:
+Spacelike. $N=\mu^{2}>0$: the one-sheeted hyperboloid, again three-dimensional — with $p_0=\mu\sinh\theta_{\mathrm{rap}}$ and $\lvert\vec p\rvert=\mu\cosh\theta_{\mathrm{rap}}$ — $s$ is the orbit's rapidity — it is $S^{2}\times\mathbb{R}$ — not the momentum space of a physical particle, but a perfectly good orbit, used for tachyons, for spacelike separations in Euclidean field theory, and as a mathematical object:
 
 $$
 \mathcal{O}_{\imath}=\{p:N=\mu^{2}\}\cong S^{2}\times\mathbb{R}.

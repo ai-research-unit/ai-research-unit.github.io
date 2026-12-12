@@ -78,7 +78,7 @@ the norm scales as a square and the error as the first power, so the limit trans
 | $\tilde J_\Phi$ | $\rho_0$ | $ic\rho\,e_t+\vec j$ | $i\rho_0\bigl(1+\frac{\beta^{2}}{2}\bigr)e_t+\rho_0\vec v$ | $\frac{3}{8}i\rho_0\beta^{4}e_t+\frac{\beta^{2}}{2}\rho_0\vec v$ |
 | $\tilde A_\Phi$ | $a'_{t,0}$ | $ia'_te_t+\vec A$ | $ia'_{t,0}\bigl(1+\frac{\beta^{2}}{2}\bigr)e_t+a'_{t,0}\vec v$ | $\frac{3}{8}ia'_{t,0}\beta^{4}e_t+\frac{\beta^{2}}{2}a'_{t,0}\vec v$ |
 
-Here $\vec\beta=\vec v$, $E=\gamma m$, $\vec p=\gamma m\vec v$, $\rho$ is the charge density of $\tilde J_\Phi$, and $\tilde A_\Phi=ia'_te_t+\vec A$ with $a'_{t,0}$ its value at rest, $a'_{t,0}$ real. The first row is the base case, the second its scale, and the last three the same statement in wave numbers, in a charge density and in a potential; in every row the truncation drops the same two pieces — $\frac38$ of the temporal slot at order $\beta^{4}$ and $\frac12\beta^{2}$ of the vector slot.
+Here $\vec v$ is the velocity, $E=\gamma m$, $\vec p=\gamma m\vec v$, $\rho$ is the charge density of $\tilde J_\Phi$, and $\tilde A_\Phi=ia'_te_t+\vec A$ with $a'_{t,0}$ its value at rest, $a'_{t,0}$ real. The first row is the base case, the second its scale, and the last three the same statement in wave numbers, in a charge density and in a potential; in every row the truncation drops the same two pieces — $\frac38$ of the temporal slot at order $\beta^{4}$ and $\frac12\beta^{2}$ of the vector slot.
 
 ### 4. What the momentum row reads off
 

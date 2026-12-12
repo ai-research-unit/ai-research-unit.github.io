@@ -39,31 +39,31 @@ Starred quantities refer to the centre-of-momentum (COM) frame, the inertial fra
 
 **Solution (a).** The total four-momentum of the initial pair is
 $$
-\tilde{P}_{\Phi,\rm in} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2},
+\tilde{P}_{\Phi,\mathrm{in}} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2},
 $$
-and that of the final system is $\tilde{P}_{\Phi,\rm out} = \sum_{f\ge3}\tilde{P}_{\Phi,f}$. Each summand lies in $\mathbb{B}_{\Phi}$, and $\mathbb{B}_{\Phi}$ is a real vector space, so both sums lie in $\mathbb{B}_{\Phi}$. The conservation law is the single equation
+and that of the final system is $\tilde{P}_{\Phi,\mathrm{out}} = \sum_{f\ge3}\tilde{P}_{\Phi,f}$. Each summand lies in $\mathbb{B}_{\Phi}$, and $\mathbb{B}_{\Phi}$ is a real vector space, so both sums lie in $\mathbb{B}_{\Phi}$. The conservation law is the single equation
 $$
 \boxed{\ \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2} = \tilde{P}_{\Phi,3} + \dots + \tilde{P}_{\Phi,n}\ }
 \qquad\Longleftrightarrow\qquad
-\tilde{P}_{\Phi,\rm in} - \tilde{P}_{\Phi,\rm out} = 0 .
+\tilde{P}_{\Phi,\mathrm{in}} - \tilde{P}_{\Phi,\mathrm{out}} = 0 .
 $$
 Write the difference as $i\delta_0\,e_t + \vec r_{12}$, with $\delta_0$ real and $\vec r_{12} = \sum_{\imath\in\{x,y,z\}} r_{12,k} \vec e_{\imath}$ a real three-vector, by the membership condition of $\mathbb{B}_{\Phi}$ (imaginary scalar, real vector). The scalar and vector parts of $\mathbb{B}_{\Phi}$ are extracted by the real-linear projections $\mathrm{Sc}$ and $\mathrm{Vect}$, so the single biquaternion equation vanishes if and only if its scalar and vector parts vanish separately:
 $$
-\mathrm{Sc}\!\left(\tilde{P}_{\Phi,\rm in}-\tilde{P}_{\Phi,\rm out}\right) = 0
+\mathrm{Sc}\!\left(\tilde{P}_{\Phi,\mathrm{in}}-\tilde{P}_{\Phi,\mathrm{out}}\right) = 0
 \iff \sum_a E_a = \sum_f E_f,
 \qquad
-\mathrm{Vect}\!\left(\tilde{P}_{\Phi,\rm in}-\tilde{P}_{\Phi,\rm out}\right) = 0
+\mathrm{Vect}\!\left(\tilde{P}_{\Phi,\mathrm{in}}-\tilde{P}_{\Phi,\mathrm{out}}\right) = 0
 \iff \sum_a \vec p_a = \sum_f \vec p_f .
 $$
 These are the conservation of total energy and of total three-momentum. In the parameter they are two sums of one angle each,
 $$
 \sum_a m_a\cosh\theta_{\mathrm{rap},a}=\sum_f m_f\cosh\theta_{\mathrm{rap},f},
 \qquad
-\sum_a m_a\sinh\theta_{\mathrm{rap},a}\,\hat n_a=\sum_f m_f\sinh\theta_{\mathrm{rap},f}\,\hat n_f ,
+\sum_a m_a\sinh\theta_{\mathrm{rap},a}\,\vec u_{p,a}=\sum_f m_f\sinh\theta_{\mathrm{rap},f}\,\vec u_{p,f} ,
 $$
 which is the form in which the additivity is visible: each side is a sum over world lines, the angle enters linearly inside the hyperbolic function, and a single boost of the whole event shifts every $\theta_{\mathrm{rap},a}$ by the same amount, so the sums transform as one four-vector. Written in $\beta$ the same two lines carry a square root per term and the additivity is nowhere in sight. The biquaternion law is therefore not a new law: it is the pair of standard laws written as one $\mathbb{B}_{\Phi}$-valued equation. The reason the compression is possible is structural — energy and three-momentum are the scalar and vector components of one element of the material sector, and the $i r'_t$ convention is what puts them there.
 
-**Remark on counting.** A reader may ask whether a single biquaternion equation can carry four real conditions. It can, because $\mathbb{B}$ is a four-dimensional *complex* algebra while the difference lies in the four-dimensional *real* subspace $\mathbb{B}_{\Phi}$: the equation $\tilde{P}_{\Phi,\rm in}-\tilde{P}_{\Phi,\rm out}=0$ is one $\mathbb{B}_{\Phi}$-valued equation, and since $\mathbb{B}_{\Phi}$ has real dimension four ($\mathbb{B}$ itself has complex dimension four, i.e. real dimension eight), it is exactly four real equations. No information is lost, and none is smuggled in.
+**Remark on counting.** A reader may ask whether a single biquaternion equation can carry four real conditions. It can, because $\mathbb{B}$ is a four-dimensional *complex* algebra while the difference lies in the four-dimensional *real* subspace $\mathbb{B}_{\Phi}$: the equation $\tilde{P}_{\Phi,\mathrm{in}}-\tilde{P}_{\Phi,\mathrm{out}}=0$ is one $\mathbb{B}_{\Phi}$-valued equation, and since $\mathbb{B}_{\Phi}$ has real dimension four ($\mathbb{B}$ itself has complex dimension four, i.e. real dimension eight), it is exactly four real equations. No information is lost, and none is smuggled in.
 
 **Solution (b).** The law is linear in the four-momenta: it equates sums, not products or norms. The biquaternion norm is not additive, and it does not commute with the sum. Applying $\langle\cdot\rangle_{\natural}$ to the law gives only
 $$
@@ -73,11 +73,11 @@ which is the invariance of the total invariant mass (Problem 2). This consequenc
 
 **Solution (c).** *Lorentz rotor.* Apply the same rotor conjugation to every four-momentum, with a fixed unit-norm $\tilde U_{\mathrm{lor}}$. The conjugation is real-linear on $\mathbb{B}_{\Phi}$ and distributive over addition, so
 $$
-\tilde{P}_{\Phi,\rm in,2} - \tilde{P}_{\Phi,\rm out,2}
+\tilde{P}_{\Phi,\mathrm{in},2} - \tilde{P}_{\Phi,\mathrm{out},2}
 = \sum_a \tilde U_{\mathrm{lor}}\tilde{P}_{\Phi,a}\tilde U_{\mathrm{lor}}{}^{*} - \sum_f \tilde U_{\mathrm{lor}}\tilde{P}_{\Phi,f}\tilde U_{\mathrm{lor}}{}^{*}
-= \tilde U_{\mathrm{lor}}\left(\tilde{P}_{\Phi,\rm in}-\tilde{P}_{\Phi,\rm out}\right)\tilde U_{\mathrm{lor}}{}^{*} .
+= \tilde U_{\mathrm{lor}}\left(\tilde{P}_{\Phi,\mathrm{in}}-\tilde{P}_{\Phi,\mathrm{out}}\right)\tilde U_{\mathrm{lor}}{}^{*} .
 $$
-If the difference in the first frame vanishes, the difference in the second frame, $\mathcal O_2$, vanishes: the law holds in every frame related by a Lorentz transformation. This is the frame covariance of the conservation statement, and it is why a conservation law checked only in the frame that suggested it is not checked. The invariant content is carried by the *element* $\tilde{P}_{\Phi,\rm in}-\tilde{P}_{\Phi,\rm out}\in\mathbb{B}_{\Phi}$, which transforms as a whole.
+If the difference in the first frame vanishes, the difference in the second frame, $\mathcal O_2$, vanishes: the law holds in every frame related by a Lorentz transformation. This is the frame covariance of the conservation statement, and it is why a conservation law checked only in the frame that suggested it is not checked. The invariant content is carried by the *element* $\tilde{P}_{\Phi,\mathrm{in}}-\tilde{P}_{\Phi,\mathrm{out}}\in\mathbb{B}_{\Phi}$, which transforms as a whole.
 
 *Translation.* A Poincaré translation $(\tilde U_{\mathrm{lor}},\tilde{R}_{\Phi,0})$ acts on the four-position by $\tilde R_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}+\tilde{R}_{\Phi,0}$. The four-momentum of a free body is built from its four-velocity, $d\tilde R_\Phi/d\tau$, which is unchanged by a shift of the origin; the shift also drops out of the interval between any two events. Hence each $\tilde{P}_{\Phi,a}$ is translation-invariant, and so is the conservation law. Equivalently, in the Poincaré frame the four-momenta are the generators $P_{\imath}$ of the translation subgroup, and a translation acts on a plane wave of four-wavevector $\tilde K_{\Phi}=\tilde P_{\Phi}/\ell_p$, with $\ell_p$ the momentum length, by multiplication by a central scalar of unit modulus; this representation is checked in the closing section.
 
@@ -87,7 +87,7 @@ $$
 \qquad
 \tilde{P}_{\Phi,2} = i\,m\,e_t ,
 $$
-so $\tilde{P}_{\Phi,\rm in} = i\,4m\,e_t + \sqrt{8}\,m\,\vec e_z$ and $s := -\langle\tilde{P}_{\Phi,\rm in}\rangle_{\natural} = (4m)^2 - 8m^2 = 8m^2$. Problem 3 gives the COM data: $W = \sqrt{s} = 2\sqrt{2}\,m$, $E^* = W/2 = \sqrt{2}\,m$, $p^* = m$, and the COM velocity $V = p^*/E^* = 1/\sqrt{2}$, $\gamma = \sqrt{2}$. For the COM scattering angle $\theta^* = 90^\circ$ the final COM momenta are $\vec p_3^* = m\,\vec e_x$, $\vec p_4^* = -m\,\vec e_x$, and boosting to the laboratory gives
+so $\tilde{P}_{\Phi,\mathrm{in}} = i\,4m\,e_t + \sqrt{8}\,m\,\vec e_z$ and $s := -\langle\tilde{P}_{\Phi,\mathrm{in}}\rangle_{\natural} = (4m)^2 - 8m^2 = 8m^2$. Problem 3 gives the COM data: $W = \sqrt{s} = 2\sqrt{2}\,m$, $E^* = W/2 = \sqrt{2}\,m$, $p^* = m$, and the COM velocity $V = p^*/E^* = 1/\sqrt{2}$, $\gamma = \sqrt{2}$. For the COM scattering angle $\theta^* = 90^\circ$ the final COM momenta are $\vec p_3^* = m\,\vec e_x$, $\vec p_4^* = -m\,\vec e_x$, and boosting to the laboratory gives
 $$
 \tilde{P}_{\Phi,3} = i\,2m\,e_t + m\,\vec e_x + \sqrt{2}\,m\,\vec e_z,
 \qquad
@@ -95,11 +95,11 @@ $$
 $$
 Then, in the laboratory,
 $$
-\mathrm{Sc}\!\left(\tilde{P}_{\Phi,3}+\tilde{P}_{\Phi,4}\right) = i\,4m = \mathrm{Sc}\!\left(\tilde{P}_{\Phi,\rm in}\right),
+\mathrm{Sc}\!\left(\tilde{P}_{\Phi,3}+\tilde{P}_{\Phi,4}\right) = i\,4m = \mathrm{Sc}\!\left(\tilde{P}_{\Phi,\mathrm{in}}\right),
 \qquad
-\mathrm{Vect}\!\left(\tilde{P}_{\Phi,3}+\tilde{P}_{\Phi,4}\right) = \sqrt{8}\,m\,\vec e_z = \mathrm{Vect}\!\left(\tilde{P}_{\Phi,\rm in}\right),
+\mathrm{Vect}\!\left(\tilde{P}_{\Phi,3}+\tilde{P}_{\Phi,4}\right) = \sqrt{8}\,m\,\vec e_z = \mathrm{Vect}\!\left(\tilde{P}_{\Phi,\mathrm{in}}\right),
 $$
-so the single equation holds and, by Solution (a), so do the energy and momentum laws. The residual $\tilde{P}_{\Phi,\rm in}-\tilde{P}_{\Phi,\rm out}$ vanishes identically here; in Problem 5 the same collision is checked numerically, with the second frame (the COM frame) added explicitly, so that the law is confirmed on the case that did not suggest it.
+so the single equation holds and, by Solution (a), so do the energy and momentum laws. The residual $\tilde{P}_{\Phi,\mathrm{in}}-\tilde{P}_{\Phi,\mathrm{out}}$ vanishes identically here; in Problem 5 the same collision is checked numerically, with the second frame (the COM frame) added explicitly, so that the law is confirmed on the case that did not suggest it.
 
 **A trap in the parent's four-force.** The parent defines the four-force by the *proper*-time derivative, $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$. Since $d\tau_a = dr'_t/\gamma_a$, the sum of two of the parent's four-forces is $\tilde{\mathcal F}_{\mathrm{frc},1}+\tilde{\mathcal F}_{\mathrm{frc},2} = \gamma_d\tilde{P}_{\Phi,1}/dr'_t + \gamma_2\,d\tilde{P}_{\Phi,2}/dr'_t$, which equals $d(\tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2})/dr'_t$ only when $\gamma_1 = \gamma_2$. The conservation law is the vanishing of the *coordinate*-time derivative of the *total* four-momentum, and the parent's symbol $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ cannot be carried over to a multi-body system without the $\gamma$ factors. This is a real gap in the parent for the present purpose, and it is recorded as such in the closing section.
 
@@ -124,7 +124,7 @@ so
 $$
 s = (E_1+E_2)^2 - (\vec p_1+\vec p_2)^2 .
 $$
-This is the standard invariant $s$. In the COM frame $\vec p_1+\vec p_2 = 0$, so $s = W^2$ with $W := E_1^*+E_2^*$ the total COM energy; and $s$ is invariant, so $W = \sqrt{s}$ in every frame. The total invariant mass is $M_{\rm tot} = W = \sqrt{s}$, and the parent's definition $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -M^2$ is recovered with $M = M_{\rm tot}$ whenever $\tilde{P}_{\Phi}$ is future-directed timelike, which the sum of two future-directed timelike four-momenta always is.
+This is the standard invariant $s$. In the COM frame $\vec p_1+\vec p_2 = 0$, so $s = W^2$ with $W := E_1^*+E_2^*$ the total COM energy; and $s$ is invariant, so $W = \sqrt{s}$ in every frame. The total invariant mass is $M_{\mathrm{tot}} = W = \sqrt{s}$, and the parent's definition $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -M^2$ is recovered with $M = M_{\mathrm{tot}}$ whenever $\tilde{P}_{\Phi}$ is future-directed timelike, which the sum of two future-directed timelike four-momenta always is.
 
 **Solution (b).** Expanding the norm of a difference,
 $$
@@ -175,29 +175,29 @@ s + t + u = 4m^2 = 4E^{*2} - 4p^{*2},
 $$
 which is $E^{*2} - p^{*2} = m^2$ rearranged. For the example of Problem 1(d), $s = 8m^2$, $p^* = m$, and $\theta^* = 90^\circ$ give $t = u = -2m^2$, so $s+t+u = 4m^2$, in agreement with the four equal masses $m$.
 
-**Solution (e).** The definition $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -M^2$ with real $M\ge0$ presupposes that $\tilde{P}_{\Phi}$ is timelike (or null, for $M=0$). The total four-momentum of a physical initial state is future-directed timelike, so $s>0$ and $M_{\rm tot}$ is real. The crossed invariants $t$ and $u$, by contrast, are norms of *differences* of four-momenta and carry no such guarantee: for a $2\to2$ collision they can be negative, as they are in the example above ($t=u=-2m^2$). A negative $t$ or $u$ corresponds to a spacelike momentum transfer, and there is no real "mass" attached to it; the invariant is $t$ itself. The physically meaningful statements are $t\le0$ for elastic scattering with $m_1=m_3$ (from the boxed formula, since $1-\cos\theta^*\ge0$), and the sum rule of part (c). The parent's invariant-mass construction, stated for the total of a physical pair, does not extend to these crossed channels, and the exercise uses the biquaternion norm directly.
+**Solution (e).** The definition $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -M^2$ with real $M\ge0$ presupposes that $\tilde{P}_{\Phi}$ is timelike (or null, for $M=0$). The total four-momentum of a physical initial state is future-directed timelike, so $s>0$ and $M_{\mathrm{tot}}$ is real. The crossed invariants $t$ and $u$, by contrast, are norms of *differences* of four-momenta and carry no such guarantee: for a $2\to2$ collision they can be negative, as they are in the example above ($t=u=-2m^2$). A negative $t$ or $u$ corresponds to a spacelike momentum transfer, and there is no real "mass" attached to it; the invariant is $t$ itself. The physically meaningful statements are $t\le0$ for elastic scattering with $m_1=m_3$ (from the boxed formula, since $1-\cos\theta^*\ge0$), and the sum rule of part (c). The parent's invariant-mass construction, stated for the total of a physical pair, does not extend to these crossed channels, and the exercise uses the biquaternion norm directly.
 
 ## Problem 3: The Centre-of-Momentum Frame of a Collision
 
 **Statement.** (a) Construct the boost biquaternion that carries the laboratory to the COM frame and verify that it rotates the total four-momentum to a pure imaginary scalar. (b) Derive the COM energies and the initial and final momentum magnitudes for a general $2\to2$ collision. (c) Give the relation between the laboratory velocity of the COM frame and the total four-momentum. (d) Record the elastic case.
 
-**Solution (a).** Let $\tilde{P}_{\Phi} = \tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}$ be the total four-momentum, with $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -W^2$, where $W=\sqrt{s}>0$. The parent's relation between a four-velocity and its frame rotor, $\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}}$, applied to the total treated as a single body of mass $M_{\rm tot} = W$, gives the rotor
+**Solution (a).** Let $\tilde{P}_{\Phi} = \tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}$ be the total four-momentum, with $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -W^2$, where $W=\sqrt{s}>0$. The parent's relation between a four-velocity and its frame rotor, $\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}}$, applied to the total treated as a single body of mass $M_{\mathrm{tot}} = W$, gives the rotor
 $$
-\boxed{\ \tilde U_{\rm CM} = \sqrt{-\frac{i}{W}\,\tilde{P}_{\Phi}^{\natural}}\ }
+\boxed{\ \tilde U_{\mathrm{CM}} = \sqrt{-\frac{i}{W}\,\tilde{P}_{\Phi}^{\natural}}\ }
 = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_V,
 \qquad
-\tilde U_{\rm CM}\tilde U^{\natural}_{\rm CM} = e_t,
+\tilde U_{\mathrm{CM}}\tilde U^{\natural}_{\mathrm{CM}} = e_t,
 $$
 where $\theta_{\mathrm{rap}}$ is the rapidity of the COM frame in the laboratory, $\tanh\theta_{\mathrm{rap}} = V$. This is the biquaternion form of the standard construction, and it is a Hermitian element of $\mathbb{B}_{\Psi}$. A direct substitution shows that
 $$
-\tilde U_{\rm CM}\,\tilde{P}_{\Phi}\,\tilde U_{\rm CM}^{*}
-= i\,M_{\rm tot}\,e_t = iW\,e_t ,
+\tilde U_{\mathrm{CM}}\,\tilde{P}_{\Phi}\,\tilde U_{\mathrm{CM}}^{*}
+= i\,M_{\mathrm{tot}}\,e_t = iW\,e_t ,
 $$
 which is the statement that $\tilde{P}_{\Phi}$ has been rotated until its vector part vanishes, i.e. that the frame is the COM frame. The rotor that carries the COM frame's data back to the laboratory is the quaternion conjugate,
 $$
-\tilde{P}_{\Phi,a} = \tilde U^{\natural}_{\rm CM}\,\tilde{P}_{\Phi,a}^{*}\,\overline{\tilde U_{\rm CM}} ,
+\tilde{P}_{\Phi,a} = \tilde U^{\natural}_{\mathrm{CM}}\,\tilde{P}_{\Phi,a}^{*}\,\overline{\tilde U_{\mathrm{CM}}} ,
 $$
-because $\tilde U^{\natural}_{\rm CM}$ is the boost of the same rapidity in the opposite direction.
+because $\tilde U^{\natural}_{\mathrm{CM}}$ is the boost of the same rapidity in the opposite direction.
 
 **Solution (b).** In the COM frame the vector part of $\tilde{P}_{\Phi}$ vanishes, so $\vec p_1^* + \vec p_2^* = 0$ and $E_1^* + E_2^* = W$. The mass-shell relations $E_a^{*2} = m_a^2 + p^{*2}$ (both particles share the magnitude $p^*$ because their momenta are opposite) give, by the same elimination as for the two-body decay,
 $$
@@ -221,13 +221,13 @@ The final momenta are opposite, $\vec p_3^* = -\vec p_4^*$, of common magnitude 
 $$
 \vec V = \frac{\vec P}{E},
 \qquad
-\gamma = \frac{1}{\sqrt{1-V^2}} = \frac{E}{W},
+\gamma = \frac{1}{\sqrt{1-V^2}} = \cosh\theta_{\mathrm{rap}} = \frac{E}{W},
 $$
 the second equality because $E = \gamma(W + \vec V\cdot 0)$ when the total momentum vanishes in the COM frame. The laboratory energy of a body with COM energy $E_a^*$ and COM momentum $\vec p_a^*$ is therefore
 $$
 E_a = \gamma\left(E_a^* + \vec V\cdot\vec p_a^*\right),
 $$
-the standard transformation. The construction of $\tilde U_{\rm CM}$ is undefined when $\tilde{P}_{\Phi}$ is null, $W=0$; that degenerate case (massless collinear momenta) is the collision analogue of the parent's open question on null totals and is not treated here.
+the standard transformation. The construction of $\tilde U_{\mathrm{CM}}$ is undefined when $\tilde{P}_{\Phi}$ is null, $W=0$; that degenerate case (massless collinear momenta) is the collision analogue of the parent's open question on null totals and is not treated here.
 
 **Solution (d).** In the elastic case $m_3=m_1$, $m_4=m_2$, the two formulas for the momentum magnitude agree, $k^*=p^*$, as they must, and $E_3^*=E_1^*$, $E_4^*=E_2^*$: four-momentum conservation in the COM frame is then the statement that the two bodies scatter, back to back, preserving each energy and the common momentum magnitude. The only free parameter is $\theta^*$, and the crossed invariant is the boxed formula of Problem 2(d).
 
@@ -235,7 +235,7 @@ the standard transformation. The construction of $\tilde U_{\rm CM}$ is undefine
 
 **Statement.** (a) Derive the general threshold condition for $1+2\to3+\dots+n$. (b) For a fixed target (body 2 at rest) derive $s$ and the threshold projectile energy, and evaluate it for $p+p\to p+p+\pi_{0}$. (c) Compare with the symmetric-collider threshold and explain the advantage quantitatively.
 
-**Solution (a).** The final system has total invariant mass $M_{\rm out} = \sum_{f\ge3}m_f$ when it is produced at rest in its own COM frame, which is the configuration of least total energy. Since $W=\sqrt{s}$ is the total COM energy and is invariant, production is possible exactly when
+**Solution (a).** The final system has total invariant mass $M_{\mathrm{out}} = \sum_{f\ge3}m_f$ when it is produced at rest in its own COM frame, which is the configuration of least total energy. Since $W=\sqrt{s}$ is the total COM energy and is invariant, production is possible exactly when
 $$
 \sqrt{s} \;\ge\; \left(\sum_{f\ge3} m_f\right) .
 $$
@@ -247,27 +247,27 @@ s = (m_1^2+m_2^2) + 2E_1m_2 ,
 $$
 which follows from $s = (m_1^2+m_2^2) - 2\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle$ with $\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle = -E_1m_2$. Setting $s = \left(\sum_{f\ge3}m_f\right)^2$ and solving for the projectile total energy,
 $$
-E_{1,\rm thr} = \frac{\left(\sum_{f\ge3}m_f\right)^2 - m_1^2 - m_2^2}{2m_2},
+E_{1,\mathrm{thr}} = \frac{\left(\sum_{f\ge3}m_f\right)^2 - m_1^2 - m_2^2}{2m_2},
 \qquad
-T_{\mathrm{kin},1,\rm thr} = E_{1,\rm thr} - m_1 .
+T_{\mathrm{kin},1,\mathrm{thr}} = E_{1,\mathrm{thr}} - m_1 .
 $$
 For $p+p\to p+p+\pi_{0}$, with $m_p = 3.0659\times10^{-20}$ and $m_\pi = 4.4108\times10^{-21}$, the final mass sum is $2m_p+m_\pi = 6.5730\times10^{-20}$, so
 $$
-E_{1,\rm thr} = 3.9797\times10^{-20},
+E_{1,\mathrm{thr}} = 3.9797\times10^{-20},
 \qquad
-T_{\mathrm{kin},1,\rm thr} = 9.1383\times10^{-21}.
+T_{\mathrm{kin},1,\mathrm{thr}} = 9.1383\times10^{-21}.
 $$
 A projectile kinetic energy of $6.5353\times10^{-21}$ is below threshold ($\sqrt{s} = 6.4503\times10^{-20}$ $< \left(\sum_f m_f\right) = 6.5728\times10^{-20}$), and one of $9.8029\times10^{-21}$ is above it ($\sqrt{s} = 6.6039\times10^{-20}$); the threshold lies at the computed $9.1383\times10^{-21}$, as a direct evaluation of $s(T_{\mathrm{kin},1})$ confirms.
 
 **Solution (c).** In a symmetric collider the two initial bodies have equal and opposite momenta, so the laboratory *is* the COM frame and $s = (2E)^2 = 4E^2$, $E$ being the total energy of each beam. The threshold is therefore
 $$
-E_{\rm beam,\rm thr} = \tfrac{1}{2}\left(\sum_{f\ge3}m_f\right),
+E_{\mathrm{beam},\mathrm{thr}} = \tfrac{1}{2}\left(\sum_{f\ge3}m_f\right),
 \qquad
-T_{\mathrm{kin},\mathrm{beam},\rm thr} = \tfrac{1}{2}\left(\sum_{f\ge3}m_f\right) - m_1 .
+T_{\mathrm{kin},\mathrm{beam},\mathrm{thr}} = \tfrac{1}{2}\left(\sum_{f\ge3}m_f\right) - m_1 .
 $$
-For $p+p\to p+p+\pi_{0}$ this is $E_{\rm beam,\rm thr} = 3.2866\times10^{-20}$ and $T_{\mathrm{kin},\mathrm{beam},\rm thr} = 2.2053\times10^{-21}$. The collider threshold is lower by the factor
+For $p+p\to p+p+\pi_{0}$ this is $E_{\mathrm{beam},\mathrm{thr}} = 3.2866\times10^{-20}$ and $T_{\mathrm{kin},\mathrm{beam},\mathrm{thr}} = 2.2053\times10^{-21}$. The collider threshold is lower by the factor
 $$
-\boxed{\;\frac{K_{1,\rm thr}}{K_{\rm beam,\rm thr}} = \frac{279.663}{67.489} = 4.14\;},
+\boxed{\;\frac{K_{1,\mathrm{thr}}}{K_{\mathrm{beam},\mathrm{thr}}} = \frac{279.663}{67.489} = 4.14\;},
 $$
 for this reaction. The origin of the factor is visible in the fixed-target expression: $s = (m_1^2+m_2^2) + 2E_1m_2$ grows only linearly with $E_1$ when one body is at rest, whereas in a collider $s=4E^2$ grows quadratically. A fixed-target beam must supply most of its energy to the centre-of-mass motion, which the conservation law leaves kinematically present; only the invariant $s$ is available for production.
 
@@ -307,7 +307,7 @@ $$
 \qquad
 \tilde{P}_{\Phi,4}^* = i\sqrt{2}\,m\,e_t - m\,\vec e_x .
 $$
-The COM→labor boost is the rotation generated by $\tilde U^{\natural}_{\rm CM} = \cosh\frac{\theta_{\mathrm{bst}}}{2} - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_V$ with $\vec u_V = \vec e_z$, which acts by the component formula of Problem 3(c) with $E_1^* = E_2^* = \sqrt{2}m$, $p^* = m$, $V = 1/\sqrt{2}$, $\gamma = \sqrt{2}$. A particle whose COM momentum is transverse to $\vec V$ acquires the laboratory momentum $\gamma p^* = \sqrt{2}\,m$ along $\vec V$ and energy $\gamma E^* = 2m$; a particle with a longitudinal COM component gains or loses according to the sign. Thus
+The COM→labor boost is the rotation generated by $\tilde U^{\natural}_{\mathrm{CM}} = \cosh\frac{\theta_{\mathrm{bst}}}{2} - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_V$ with $\vec u_V = \vec e_z$, which acts by the component formula of Problem 3(c) with $E_1^* = E_2^* = \sqrt{2}m$, $p^* = m$, $V = 1/\sqrt{2}$, $\gamma = \sqrt{2}$. A particle whose COM momentum is transverse to $\vec V$ acquires the laboratory momentum $\gamma p^* = \sqrt{2}\,m$ along $\vec V$ and energy $\gamma E^* = 2m$; a particle with a longitudinal COM component gains or loses according to the sign. Thus
 $$
 \tilde{P}_{\Phi,3} = i\,2m\,e_t + m\,\vec e_x + \sqrt{2}\,m\,\vec e_z,
 \qquad
@@ -353,11 +353,11 @@ $$
 $$
 The scalar part is $i$ times (rest energy + kinetic energy), and the vector part is the Newtonian momentum. Four-momentum conservation therefore splits into the separate conservation of total rest-plus-kinetic energy and of total Newtonian momentum. Because the rest masses are separately conserved in a non-relativistic collision, this is the Newtonian conservation of kinetic energy and momentum. The single biquaternion equation reproduces both, with the $i r'_t$ convention packing them into one element of $\mathbb{B}_{\Phi}$.
 
-**Solution (b).** In the fixed-target expression $s = (m_1^2+m_2^2) + 2E_1m_2$, writing $E_1 = m_1+T_{\mathrm{kin},1}$ gives $s = (m_1+m_2)^2 + 2T_{\mathrm{kin},1}m_2$. At the production threshold $s = (M_{\rm out})^2$, so
+**Solution (b).** In the fixed-target expression $s = (m_1^2+m_2^2) + 2E_1m_2$, writing $E_1 = m_1+T_{\mathrm{kin},1}$ gives $s = (m_1+m_2)^2 + 2T_{\mathrm{kin},1}m_2$. At the production threshold $s = (M_{\mathrm{out}})^2$, so
 $$
-T_{\mathrm{kin},1,\rm thr} = \frac{M_{\rm out}^2 - (m_1+m_2)^2}{2m_2},
+T_{\mathrm{kin},1,\mathrm{thr}} = \frac{M_{\mathrm{out}}^2 - (m_1+m_2)^2}{2m_2},
 $$
-which for $M_{\rm out} = m_1+m_2+\delta m$ becomes $T_{\mathrm{kin},1,\rm thr}\approx \frac{(m_1+m_2)\delta m}{m_2}$: the projectile must supply the mass excess, diluted by the recoil of the heavy target. For $p+p\to p+p+\pi_{0}$ this gives $T_{\mathrm{kin},1,\rm thr}\approx\frac{2m_p\,m_\pi}{m_p} = 2m_\pi = 8.8226\times10^{-21}$, within $3.5\%$ of the exact $9.1383\times10^{-21}$, the correction being the target's recoil kinetic energy, which the approximation neglects by setting $M_{\rm out}\approx m_1+m_2$ before expanding.
+which for $M_{\mathrm{out}} = m_1+m_2+\delta m$ becomes $T_{\mathrm{kin},1,\mathrm{thr}}\approx \frac{(m_1+m_2)\delta m}{m_2}$: the projectile must supply the mass excess, diluted by the recoil of the heavy target. For $p+p\to p+p+\pi_{0}$ this gives $T_{\mathrm{kin},1,\mathrm{thr}}\approx\frac{2m_p\,m_\pi}{m_p} = 2m_\pi = 8.8226\times10^{-21}$, within $3.5\%$ of the exact $9.1383\times10^{-21}$, the correction being the target's recoil kinetic energy, which the approximation neglects by setting $M_{\mathrm{out}}\approx m_1+m_2$ before expanding.
 
 **Solution (c).** For elastic equal-mass scattering, expand the laboratory angle relations of Problem 3(c). With $V\ll1$, $\gamma\to1$, and the COM relations $p^* = mV + O(V^3)$,
 $$
@@ -385,13 +385,13 @@ We have worked four-momentum conservation for a collision as an application of t
 
 2. **Invariants.** With $s = -\langle\tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}\rangle_{\natural}$ and $t = -\langle\tilde{P}_{\Phi,1}-\tilde{P}_{\Phi,3}\rangle_{\natural}$, $u = -\langle\tilde{P}_{\Phi,1}-\tilde{P}_{\Phi,4}\rangle_{\natural}$, the sum rule $s+t+u = (m_1^2+m_2^2+m_3^2+m_4^2)$ holds exactly; for elastic scattering with $m_1=m_3$ it gives $t = -2p^{*2}(1-\cos\theta^*)$. The crossed invariants $t,u$ can be spacelike and define no real mass.
 
-3. **COM frame.** The rotor $\tilde U_{\rm CM} = \sqrt{-\frac{i}{W}\tilde{P}_{\Phi}^{\natural}}$ carries the laboratory to the centre-of-momentum frame, rotating $\tilde{P}_{\Phi}$ to $iW\,e_t$; the conjugate rotor carries the data back. The COM energies and momentum magnitudes are $E_a^* = (s+m_a^2-m_b^2)/(2\sqrt{s})$ and $p^{*2} = [s-(m_1+m_2)^2][s-(m_1-m_2)^2]/(4s)$, and conservation leaves the COM scattering angle free.
+3. **COM frame.** The rotor $\tilde U_{\mathrm{CM}} = \sqrt{-\frac{i}{W}\tilde{P}_{\Phi}^{\natural}}$ carries the laboratory to the centre-of-momentum frame, rotating $\tilde{P}_{\Phi}$ to $iW\,e_t$; the conjugate rotor carries the data back. The COM energies and momentum magnitudes are $E_a^* = (s+m_a^2-m_b^2)/(2\sqrt{s})$ and $p^{*2} = [s-(m_1+m_2)^2][s-(m_1-m_2)^2]/(4s)$, and conservation leaves the COM scattering angle free.
 
-4. **Threshold.** Production requires $\sqrt{s}\ge\left(\sum_f m_f\right)$. For a fixed target $s = (m_1^2+m_2^2)+2E_1m_2$, giving $T_{\mathrm{kin},1,\rm thr} = 9.1383\times10^{-21}$ for $p+p\to p+p+\pi_{0}$; a symmetric collider has $s=4E^2$ and needs only $2.2053\times10^{-21}$ per beam, the ratio $4.14$ reflecting the linear versus quadratic growth of $s$.
+4. **Threshold.** Production requires $\sqrt{s}\ge\left(\sum_f m_f\right)$. For a fixed target $s = (m_1^2+m_2^2)+2E_1m_2$, giving $T_{\mathrm{kin},1,\mathrm{thr}} = 9.1383\times10^{-21}$ for $p+p\to p+p+\pi_{0}$; a symmetric collider has $s=4E^2$ and needs only $2.2053\times10^{-21}$ per beam, the ratio $4.14$ reflecting the linear versus quadratic growth of $s$.
 
 5. **Numbers.** For equal masses with $E_1=3m$ and $\theta^*=90^\circ$: $s=8m^2$, $W=2\sqrt{2}m$, $E^*=\sqrt{2}m$, $p^*=m$, $V=1/\sqrt{2}$, $\gamma=\sqrt{2}$; the laboratory four-momenta are $i\,2m\,e_t \pm m\,\vec e_x + \sqrt{2}\,m\,\vec e_z$, the laboratory angles are $35.2644^\circ$ each, the opening angle is $70.5288^\circ$, and $s+t+u=4m^2$.
 
-6. **Limits.** The non-relativistic limit recovers Galilean energy and momentum conservation, the right-angle emergence for equal-mass elastic scattering, and the mass-excess threshold formula $T_{\mathrm{kin},1,\rm thr}\approx\frac{(m_1+m_2)\delta m}{m_2}$.
+6. **Limits.** The non-relativistic limit recovers Galilean energy and momentum conservation, the right-angle emergence for equal-mass elastic scattering, and the mass-excess threshold formula $T_{\mathrm{kin},1,\mathrm{thr}}\approx\frac{(m_1+m_2)\delta m}{m_2}$.
 
 ## Summary of Notation
 
@@ -411,11 +411,11 @@ We have worked four-momentum conservation for a collision as an application of t
 | $\tilde{P}_{\Phi} = \tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}$ | Total four-momentum |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$ | Boost biquaternion, $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural}=e_t$ |
 | $(\tilde U_{\mathrm{lor}},\tilde{R}_{\Phi,0})$ | Poincaré transformation, $\tilde R_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}+\tilde{R}_{\Phi,0}$ |
-| $\tilde U_{\rm CM} = \sqrt{-\frac{i}{W}\tilde{P}_{\Phi}^{\natural}}$ | Boost biquaternion, laboratory to COM frame |
-| $\tilde U^{\natural}_{\rm CM}$ | Quaternion conjugate, COM frame to laboratory |
+| $\tilde U_{\mathrm{CM}} = \sqrt{-\frac{i}{W}\tilde{P}_{\Phi}^{\natural}}$ | Boost biquaternion, laboratory to COM frame |
+| $\tilde U^{\natural}_{\mathrm{CM}}$ | Quaternion conjugate, COM frame to laboratory |
 | $s,t,u$ | Mandelstam invariants, $s=-\langle\tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}\rangle_{\natural}$, etc. |
 | $W = \sqrt{s} = E_1^*+E_2^*$ | Total COM energy |
-| $M_{\rm tot} = W$ | Total invariant mass of the initial pair |
+| $M_{\mathrm{tot}} = W$ | Total invariant mass of the initial pair |
 | $p^*,k^*$ | Initial and final common COM momentum magnitudes |
 | $E_a^*, \vec p_a^*$ | COM energies and momenta |
 | $\theta^*$ | COM scattering angle |

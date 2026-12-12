@@ -28,12 +28,12 @@ What this article adds to the list is a statement about it: those sixteen masses
 ### 3. The pair, checked in closed form
 
 $$
-W[J]=\tfrac12\langle J,K^{-1}J\rangle\ \Longrightarrow\ \Gamma[\phi_{\rm cl}]=\tfrac12\langle\phi_{\rm cl},K\phi_{\rm cl}\rangle,
+W[J]=\tfrac12\langle J,K^{-1}J\rangle\ \Longrightarrow\ \Gamma[\phi_{\mathrm{cl}}]=\tfrac12\langle\phi_{\mathrm{cl}},K\phi_{\mathrm{cl}}\rangle,
 $$
 
-with $\Gamma^{(2)}=K$ and $W^{(2)}=K^{-1}$: an involution, exact at the Gaussian order, which is what $\Gamma_{\rm tree}=S$ means when the action is its own quadratic part. The kernel is the mass matrix, the inverse is taken block by block because no two-point row pairs two carriers, and the sign of the form is the stability.
+with $\Gamma^{(2)}=K$ and $W^{(2)}=K^{-1}$: an involution, exact at the Gaussian order, which is what $\Gamma_{\mathrm{tree}}=S$ means when the action is its own quadratic part. The kernel is the mass matrix, the inverse is taken block by block because no two-point row pairs two carriers, and the sign of the form is the stability.
 
-The transform is written as a difference of two bilinears, $\Gamma=\langle J,\phi_{\rm cl}\rangle-\tfrac12\langle J,K^{-1}J\rangle$; that it equals $\tfrac12\langle\phi_{\rm cl},K\phi_{\rm cl}\rangle$ is the Gaussian's identity and not a second definition. Three readings follow and each is used later: the kernel's poles are the particles, so the propagator table is a statement about $W^{(2)}$; the inverse is a direct sum because the census pairs no two carriers at two points, and a mixing would have made the transform a matrix inversion; and $W$ concave with $\Gamma$ convex is one inequality read twice.
+The transform is written as a difference of two bilinears, $\Gamma=\langle J,\phi_{\mathrm{cl}}\rangle-\tfrac12\langle J,K^{-1}J\rangle$; that it equals $\tfrac12\langle\phi_{\mathrm{cl}},K\phi_{\mathrm{cl}}\rangle$ is the Gaussian's identity and not a second definition. Three readings follow and each is used later: the kernel's poles are the particles, so the propagator table is a statement about $W^{(2)}$; the inverse is a direct sum because the census pairs no two carriers at two points, and a mixing would have made the transform a matrix inversion; and $W$ concave with $\Gamma$ convex is one inequality read twice.
 
 What the pair does not do is renormalise. $K^{-1}$ is the bare propagator, its loop integrals diverge in four dimensions, and the divergence is why the second derivative at coincidence is a distribution and not a function. The subtraction is the next article's.
 

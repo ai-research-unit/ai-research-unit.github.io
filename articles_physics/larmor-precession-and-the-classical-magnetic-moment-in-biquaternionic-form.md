@@ -269,18 +269,18 @@ The rotor $\tilde u_L(r'_t)$ rotates by the angle $-\gamma B r'_t$ about $\vec u
 
 ### The Rotating Frame
 
-The precession law has a second interpretation, which is the content of the **Larmor theorem**. Consider a frame rotating with angular velocity $\vec\Omega$ with respect to the laboratory, and let $\vec\mu_{\rm rot}$ be the moment as seen in that frame. The moment in the laboratory is obtained by the rotor of the frame, $\vec\mu = \tilde u_\Omega\,\vec\mu_{\rm rot}\,\tilde u_\Omega^{*}$ with $\tilde u_\Omega = \exp(\tfrac{\Omega r'_t}{2}\,\vec u_{\Omega,k} \vec e_{\imath})$, and the derivative separates into the frame's own rotation and the additional motion seen in the frame,
+The precession law has a second interpretation, which is the content of the **Larmor theorem**. Consider a frame rotating with angular velocity $\vec\Omega$ with respect to the laboratory, and let $\vec\mu_{\mathrm{rot}}$ be the moment as seen in that frame. The moment in the laboratory is obtained by the rotor of the frame, $\vec\mu = \tilde u_\Omega\,\vec\mu_{\mathrm{rot}}\,\tilde u_\Omega^{*}$ with $\tilde u_\Omega = \exp(\tfrac{\Omega r'_t}{2}\,\vec u_{\Omega,k} \vec e_{\imath})$, and the derivative separates into the frame's own rotation and the additional motion seen in the frame,
 
 $$
 d\vec\mu/dr'_t = \tfrac{1}{2}\left[\vec\Omega,\vec\mu\right]
-+ \tilde u_\Omega\left(d\vec\mu_{\rm rot}/dr'_t\right)\tilde u_\Omega^{*} ,
++ \tilde u_\Omega\left(d\vec\mu_{\mathrm{rot}}/dr'_t\right)\tilde u_\Omega^{*} ,
 \qquad \vec\Omega = \sum_{\imath\in\{x,y,z\}} \Omega_{\imath} \vec e_{\imath} .
 $$
 
 Substituting the Larmor equation $d\vec\mu/dr'_t = \tfrac{1}{2}[\vec\mu,\vec\omega_G]$ and collecting the generator of the frame's own motion gives
 
 $$
-\tilde u_\Omega\,d\vec\mu_{\rm rot}/dr'_t\,\tilde u_\Omega^{*}
+\tilde u_\Omega\,d\vec\mu_{\mathrm{rot}}/dr'_t\,\tilde u_\Omega^{*}
 = \tfrac{1}{2}\left[\vec\mu,\,\vec\omega_G + \vec\Omega\right].
 $$
 

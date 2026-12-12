@@ -8,10 +8,10 @@
 The current is
 
 $$
-\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right)
-=s_{\mathrm{ent}}\left(\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n\right),
+\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec v\right)
+=s_{\mathrm{ent}}\left(\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\right),
 \qquad
-\vec\beta_{\mathrm{vel}}=\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n,
+\vec v=\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$
 
 with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$; the second form is the current as the proper density times the four-velocity of the flow, and the $\gamma$ is the temporal coefficient read from the angle.
@@ -32,11 +32,11 @@ What the current is not. It is not the entropy functional's gradient, and it is 
 
 ### The definition
 
-The entropy current is the proper entropy density carried along the flow, and the flow element supplies the direction. With the flow element of [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html), $\tilde V_\Phi=\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n$, and with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, the entropy current is the element
+The entropy current is the proper entropy density carried along the flow, and the flow element supplies the direction. With the flow element of [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html), $\tilde V_\Phi=\gamma\left(ie_t+\vec v\right)=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, and with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, the entropy current is the element
 
 $$
-\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right)
-=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right),
+\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec v\right)
+=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec v\right),
 $$
 
 whose components, written low on the pattern of $\nu_{\Phi,\imath}$, are
@@ -44,12 +44,12 @@ whose components, written low on the pattern of $\nu_{\Phi,\imath}$, are
 $$
 J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\,\gamma=s_{\mathrm{ent}}\cosh\theta_{\mathrm{rap}},
 \qquad
-J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\,\gamma\,\beta_{\mathrm{vel},k}=s_{\mathrm{ent}}\sinh\theta_{\mathrm{rap}}\,n_k.
+J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\,\gamma\,v_{k}=s_{\mathrm{ent}}\sinh\theta_{\mathrm{rap}}\,n_k.
 $$
 
 The temporal component is the density and the spatial ones are the flux, and the factor $i$ that the flow element carries has been dropped in passing from the flow to the current. That is the whole of the construction, and it is worth being explicit about why the factor is dropped: a displacement is imaginary in its temporal slot because the corpus measures imaginary time, while a *density* is a real number per unit proper volume and its temporal slot is real. The flow element and the current therefore differ by exactly one $i$, and that difference is what the Hermiticity declaration formalises.
 
-In [Equilibrium Partition Function in a Moving Frame](equilibrium-partition-function-in-a-moving-frame.html) the thermal element is $\tilde\beta_\Phi=\beta\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)$: same direction, same $\gamma$, but anti-Hermitian because it is a displacement along imaginary time. The pair $\tilde\beta_\Phi$ and $\tilde J_{\Phi,\mathrm{ent}}$ are the two ways the corpus writes "the same direction, once for a length and once for a density", and a reader who has both in view will not confuse a period with an entropy.
+In [Equilibrium Partition Function in a Moving Frame](equilibrium-partition-function-in-a-moving-frame.html) the thermal element is $\tilde\beta_\Phi=\beta\gamma\left(ie_t+\vec v\right)$: same direction, same $\gamma$, but anti-Hermitian because it is a displacement along imaginary time. The pair $\tilde\beta_\Phi$ and $\tilde J_{\Phi,\mathrm{ent}}$ are the two ways the corpus writes "the same direction, once for a length and once for a density", and a reader who has both in view will not confuse a period with an entropy.
 
 ### The Hermiticity declaration, and what it buys
 
@@ -69,21 +69,21 @@ The article uses $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\math
 
 ### The contraction is the proper entropy density
 
-With $J=a\,e_t+\vec b$ and $a=\gamma s_{\mathrm{ent}}$, $\vec b=\gamma s_{\mathrm{ent}}\vec\beta_{\mathrm{vel}}$,
+With $J=a\,e_t+\vec b$ and $a=\gamma s_{\mathrm{ent}}$, $\vec b=\gamma s_{\mathrm{ent}}\vec v$,
 
 $$
 J_{\Phi,\mathrm{ent},t}^{\,2}-\lvert\vec J_{\Phi,\mathrm{ent}}\rvert^{2}
 =a^{2}-\lvert\vec b\rvert^{2}
-=\gamma^{2}s_{\mathrm{ent}}^{2}\left(1-\beta_{\mathrm{vel}}^{2}\right)=s_{\mathrm{ent}}^{2},
+=\gamma^{2}s_{\mathrm{ent}}^{2}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=s_{\mathrm{ent}}^{2}\cosh^{2}\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=s_{\mathrm{ent}}^{2},
 $$
 
-using $\gamma^{2}(1-\beta_{\mathrm{vel}}^{2})=1$. The contraction is boost invariant and equals the square of the entropy density in the fluid's own frame — which is what an invariant should do, and what a naive current with the density in the temporal slot and no $\gamma$ would fail to do.
+using $\gamma^{2}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=\cosh^{2}\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=1$, the single angle that the definition $\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ supplies. The contraction is boost invariant and equals the square of the entropy density in the fluid's own frame — which is what an invariant should do, and what a naive current with the density in the temporal slot and no $\gamma$ would fail to do.
 
-The contraction is not $\langle\tilde J_{\Phi,\mathrm{ent}}\rangle_{\natural}$, and the article says so rather than conflating the two. The quaternionic norm is a sum of squares, $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, so on the real coefficients this current has it is $a^{2}+\lvert\vec b\rvert^{2}=\gamma^{2}s_{\mathrm{ent}}^{2}(1+\beta_{\mathrm{vel}}^{2})$ and it is not invariant. The sum equals the contraction exactly when the temporal coefficient is imaginary, $Q_t^{2}=-a^{2}$, which is the case for $\tilde V_\Phi$ and for $\tilde\beta_\Phi$ and not for this current, whose temporal coefficient is real by the Hermiticity declaration. The invariant is the contraction, read with the corpus's $(1,-1,-1,-1)$ signs on the four slots, and its positivity is what makes $s_{\mathrm{ent}}$ a density rather than a flux.
+The contraction is not $\langle\tilde J_{\Phi,\mathrm{ent}}\rangle_{\natural}$, and the article says so rather than conflating the two. The quaternionic norm is a sum of squares, $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, so on the real coefficients this current has it is $a^{2}+\lvert\vec b\rvert^{2}=\gamma^{2}s_{\mathrm{ent}}^{2}(1+\tanh^{2}\theta_{\mathrm{rap}})$ and it is not invariant. The sum equals the contraction exactly when the temporal coefficient is imaginary, $Q_t^{2}=-a^{2}$, which is the case for $\tilde V_\Phi$ and for $\tilde\beta_\Phi$ and not for this current, whose temporal coefficient is real by the Hermiticity declaration. The invariant is the contraction, read with the corpus's $(1,-1,-1,-1)$ signs on the four slots, and its positivity is what makes $s_{\mathrm{ent}}$ a density rather than a flux.
 
-There $a=i\beta\gamma$, so the quaternionic norm is the sum $a^{2}+\lvert\vec b\rvert^{2}=-\beta^{2}\gamma^{2}+\beta^{2}\gamma^{2}\beta_{\mathrm{vel}}^{2}=-\beta^{2}\gamma^{2}(1-\beta_{\mathrm{vel}}^{2})=-\beta^{2}$, while the contraction of the physical components, $a^{2}-\lvert\vec b\rvert^{2}$, is $-\beta^{2}\gamma^{2}(1+\beta_{\mathrm{vel}}^{2})$. The thermal element's invariant is the quaternionic norm and the current's is the contraction, and the swap is the $i$ in the thermal element's temporal slot: with $Q_t$ imaginary the sum is negative and invariant, and with $Q_t$ real the difference is the invariant one.
+There $a=i\beta\gamma$, where $\beta$ is the inverse temperature — not the velocity reading, which is $\tanh\theta_{\mathrm{rap}}$ — so the quaternionic norm is the sum $a^{2}+\lvert\vec b\rvert^{2}=-\beta^{2}\gamma^{2}+\beta^{2}\gamma^{2}\tanh^{2}\theta_{\mathrm{rap}}=-\beta^{2}\gamma^{2}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=-\beta^{2}$, while the contraction of the physical components, $a^{2}-\lvert\vec b\rvert^{2}$, is $-\beta^{2}\gamma^{2}(1+\tanh^{2}\theta_{\mathrm{rap}})$. The thermal element's invariant is the quaternionic norm and the current's is the contraction, and the swap is the $i$ in the thermal element's temporal slot: with $Q_t$ imaginary the sum is negative and invariant, and with $Q_t$ real the difference is the invariant one.
 
-At $\beta_{\mathrm{vel}}=0.6$, $\gamma=1.25$ and $s_{\mathrm{ent}}=3$: $a=3.75$, $\lvert\vec b\rvert=2.25$, and $a^{2}-\lvert\vec b\rvert^{2}=14.0625-5.0625=9=s_{\mathrm{ent}}^{2}$ exactly. At $\beta_{\mathrm{vel}}=0.8$, $\gamma=1.666\,666\,667$ and $s_{\mathrm{ent}}=3$: $a=5.000\,000\,000$, $\lvert\vec b\rvert=4.000\,000\,000$, and $25-16=9$ exactly. The two rows are the check that the $\gamma$ sits in the temporal slot and the $\gamma\beta_{\mathrm{vel}}$ in the spatial ones, and a current written with $\gamma$ in both would fail at the second row.
+At $\tanh\theta_{\mathrm{rap}}=0.6$, $\gamma=1.25$ and $s_{\mathrm{ent}}=3$: $a=3.75$, $\lvert\vec b\rvert=2.25$, and $a^{2}-\lvert\vec b\rvert^{2}=14.0625-5.0625=9=s_{\mathrm{ent}}^{2}$ exactly. At $\tanh\theta_{\mathrm{rap}}=0.8$, $\gamma=1.666\,666\,667$ and $s_{\mathrm{ent}}=3$: $a=5.000\,000\,000$, $\lvert\vec b\rvert=4.000\,000\,000$, and $25-16=9$ exactly. The two rows are the check that the $\gamma$ sits in the temporal slot and the $\gamma\tanh\theta_{\mathrm{rap}}$ in the spatial ones, and a current written with $\gamma$ in both would fail at the second row.
 
 ## The Second Law
 
@@ -94,7 +94,7 @@ The second law is the statement that the scalar part of the divergence is non-ne
 $$
 \mathrm{Sc}\left((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\right)
 =\partial_t\left(s_{\mathrm{ent}}\gamma\right)
-+\partial_{\imath}\left(s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k}\right)
++\partial_{\imath}\left(s_{\mathrm{ent}}\gammav_{k}\right)
 =\sigma_{\mathrm{ent}}\ \ge 0,
 $$
 
@@ -102,11 +102,11 @@ where $\sigma_{\mathrm{ent}}$ is the entropy production per unit coordinate volu
 
 Read as a balance, it says that the entropy in a region changes by the flux through the boundary plus the production inside. Read as an inequality, it says that the production cannot be negative, so entropy is not destroyed anywhere. The first reading is the one the fluid equations use; the second is the one the state's monotonicity uses, and the corpus keeps the two apart because the first holds for the fields and the second for the functional, which is [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html)'s and is cited here rather than re-derived.
 
-The production vanishes identically when the current is divergence-free, $\partial_t(s_{\mathrm{ent}}\gamma)+\partial_{\imath}(s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k})=0$, which is the statement that the total entropy of an isolated region is constant. In equilibrium this is what happens, and the mechanics of why is the next subsection's.
+The production vanishes identically when the current is divergence-free, $\partial_t(s_{\mathrm{ent}}\gamma)+\partial_{\imath}(s_{\mathrm{ent}}\gammav_{k})=0$, which is the statement that the total entropy of an isolated region is constant. In equilibrium this is what happens, and the mechanics of why is the next subsection's.
 
 ### Equilibrium: why an ideal fluid produces nothing
 
-An ideal fluid has zero production, and the reason is that its entropy per particle is constant along each worldline. With $s_{\mathrm{ent}}=\sigma_{\mathrm{spc}}n_{\mathrm{num}}$ and the particle current $\tilde J_{\Phi,\mathrm{num}}=n_{\mathrm{num}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ conserved,
+An ideal fluid has zero production, and the reason is that its entropy per particle is constant along each worldline. With $s_{\mathrm{ent}}=\sigma_{\mathrm{spc}}n_{\mathrm{num}}$ and the particle current $\tilde J_{\Phi,\mathrm{num}}=n_{\mathrm{num}}\gamma(e_t+\vec v)$ conserved,
 
 $$
 \partial_{\imath} J_{\Phi,\mathrm{num},\imath}=0
@@ -177,7 +177,7 @@ The functional is a number attached to a state, the current is a field attached 
 
 ## Numbers
 
-| $\beta_{\mathrm{vel}}$ | $\gamma$ | $a=\gamma s_{\mathrm{ent}}$ | $\lvert\vec b\rvert=\gamma\beta_{\mathrm{vel}}s_{\mathrm{ent}}$ | $a^{2}-\lvert\vec b\rvert^{2}$ |
+| $\tanh\theta_{\mathrm{rap}}$ | $\gamma$ | $a=\gamma s_{\mathrm{ent}}$ | $\lvert\vec b\rvert=\gamma\tanh\theta_{\mathrm{rap}}s_{\mathrm{ent}}$ | $a^{2}-\lvert\vec b\rvert^{2}$ |
 |---|---|---|---|---|
 | $0.6$ | $1.250\,000\,000$ | $3.750\,000\,000$ | $2.250\,000\,000$ | $9.000\,000\,000\,000$ |
 | $0.8$ | $1.666\,666\,667$ | $5.000\,000\,000$ | $4.000\,000\,000$ | $9.000\,000\,000\,000$ |
@@ -191,7 +191,7 @@ What the numbers do not check. They do not check that $\sigma_{\mathrm{ent}}\ge0
 
 ## What Is Established and What Is Interpretation
 
-Established, and standard. That the entropy current is $s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$, with components low and no $i$ in the temporal slot; that it is Hermitian; that its self-contraction is $s_{\mathrm{ent}}^{2}$; that the scalar part of its divergence is the ordinary divergence of its four components and is real; that the second law is that divergence's non-negativity; that an ideal fluid has zero production because its entropy per particle is constant along each worldline; that the first-order production is a sum of squares over the dissipative channels with non-negative coefficients.
+Established, and standard. That the entropy current is $s_{\mathrm{ent}}\gamma(e_t+\vec v)$, with components low and no $i$ in the temporal slot; that it is Hermitian; that its self-contraction is $s_{\mathrm{ent}}^{2}$; that the scalar part of its divergence is the ordinary divergence of its four components and is real; that the second law is that divergence's non-negativity; that an ideal fluid has zero production because its entropy per particle is constant along each worldline; that the first-order production is a sum of squares over the dissipative channels with non-negative coefficients.
 
 The corpus writes the entropy current as an *element* whose Hermiticity is the statement that its temporal slot is a density and not a displacement, and it writes the second law as the scalar part of the algebra's own divergence. The declaration is what makes the inequality real, and the declaration is the article's, in the sense that this is where the category makes it and every later article inherits it.
 
@@ -201,11 +201,11 @@ Not claimed. That the production's first-order form is the whole story — it is
 
 ## Summary
 
-The entropy current is $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$, with $J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\gamma$ and $J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k}$, every index low, and it is declared Hermitian: all four coefficients real, the star conjugation fixing the element. Hermiticity is exactly the condition under which $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J)=\partial_{\imath} J_{\imath}$ is a real number, which is why the declaration is the corpus's mechanism for making entropy inequalities meaningful; the alternative spelling with a written $\mathrm{Re}$ is equivalent and is not used here.
+The entropy current is $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec v)$, with $J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\gamma$ and $J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\gammav_{k}$, every index low, and it is declared Hermitian: all four coefficients real, the star conjugation fixing the element. Hermiticity is exactly the condition under which $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J)=\partial_{\imath} J_{\imath}$ is a real number, which is why the declaration is the corpus's mechanism for making entropy inequalities meaningful; the alternative spelling with a written $\mathrm{Re}$ is equivalent and is not used here.
 
-The self-contraction is the proper entropy density squared, $J_{\Phi,\mathrm{ent},t}^{2}-\lvert\vec J_{\Phi,\mathrm{ent}}\rvert^{2}=\gamma^{2}s_{\mathrm{ent}}^{2}(1-\beta_{\mathrm{vel}}^{2})=s_{\mathrm{ent}}^{2}$, checked at three velocities with $s_{\mathrm{ent}}=3$ where the value is $9$ in every frame; the quaternionic norm of the same element is $\gamma^{2}s_{\mathrm{ent}}^{2}(1+\beta_{\mathrm{vel}}^{2})$ and is not the invariant, the two coinciding only when the temporal slot carries an $i$. The thermal element of the moving-frame article has the quaternionic norm $-\beta^{2}$, the sign difference being exactly that $i$.
+The self-contraction is the proper entropy density squared, $J_{\Phi,\mathrm{ent},t}^{2}-\lvert\vec J_{\Phi,\mathrm{ent}}\rvert^{2}=\gamma^{2}s_{\mathrm{ent}}^{2}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=s_{\mathrm{ent}}^{2}\cosh^{2}\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=s_{\mathrm{ent}}^{2}$, checked at three velocities with $s_{\mathrm{ent}}=3$ where the value is $9$ in every frame; the quaternionic norm of the same element is $\gamma^{2}s_{\mathrm{ent}}^{2}(1+\tanh^{2}\theta_{\mathrm{rap}})$ and is not the invariant, the two coinciding only when the temporal slot carries an $i$. The thermal element of the moving-frame article has the quaternionic norm $-\beta^{2}$, the sign difference being exactly that $i$.
 
-The second law is one divergence, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}})=\partial_t(s_{\mathrm{ent}}\gamma)+\partial_{\imath}(s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k})=\sigma_{\mathrm{ent}}\ge0$. An ideal fluid has $\sigma_{\mathrm{ent}}=0$ because $\sigma_{\mathrm{spc}}$ is constant along the flow; off equilibrium the production is $\sigma_{\mathrm{ent}}=T^{-1}(\zeta\theta^{2}+2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},\imath\jmath}\sigma_{\mathrm{sh},\imath\jmath}+\kappa_{\mathrm{th}}\partial_{\imath} T\,\partial_{\imath} T/T)$ plus relaxation terms, a sum of squares whose sign is the non-negativity of the transport coefficients. Evaluated once at $T=2$, the three terms of the bracket are $\zeta\theta^{2}=0.025\,000$, $2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},\imath\jmath}\sigma_{\mathrm{sh},\imath\jmath}=0.120\,000$ and $\kappa_{\mathrm{th}}\partial_{\imath} T\,\partial_{\imath} T/T=0.010\,000$, which is $\sigma_{\mathrm{ent}}=0.077\,500$ after the division by $T$.
+The second law is one divergence, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}})=\partial_t(s_{\mathrm{ent}}\gamma)+\partial_{\imath}(s_{\mathrm{ent}}\gammav_{k})=\sigma_{\mathrm{ent}}\ge0$. An ideal fluid has $\sigma_{\mathrm{ent}}=0$ because $\sigma_{\mathrm{spc}}$ is constant along the flow; off equilibrium the production is $\sigma_{\mathrm{ent}}=T^{-1}(\zeta\theta^{2}+2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},\imath\jmath}\sigma_{\mathrm{sh},\imath\jmath}+\kappa_{\mathrm{th}}\partial_{\imath} T\,\partial_{\imath} T/T)$ plus relaxation terms, a sum of squares whose sign is the non-negativity of the transport coefficients. Evaluated once at $T=2$, the three terms of the bracket are $\zeta\theta^{2}=0.025\,000$, $2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},\imath\jmath}\sigma_{\mathrm{sh},\imath\jmath}=0.120\,000$ and $\kappa_{\mathrm{th}}\partial_{\imath} T\,\partial_{\imath} T/T=0.010\,000$, which is $\sigma_{\mathrm{ent}}=0.077\,500$ after the division by $T$.
 
 The quantum part does not enter the production. It enters the mass shell, $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$, and the stress is conserved on the flows that obey it; the pure state has no entropy, so its current vanishes and the second law is saturated. Entropy from a quantum fluid comes from friction between the component that carries the quantum stress and the component that carries the entropy, which is [The Two-Fluid Model in Biquaternionic Form](the-two-fluid-model-in-biquaternionic-form.html)'s subject and is not derived here.
 
@@ -215,7 +215,7 @@ The functional of [Coarse-Graining and the Biquaternion Entropy Functional](coar
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ | Entropy current, Hermitian |
+| $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec v)$ | Entropy current, Hermitian |
 | $J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\gamma$ | Its temporal component, the density |
 | $J_{\Phi,\mathrm{ent},k}$ | Its spatial components, the flux |
 | $s_{\mathrm{ent}}$ | Entropy density |
@@ -223,8 +223,8 @@ The functional of [Coarse-Graining and the Biquaternion Entropy Functional](coar
 | $\sigma_{\mathrm{ent}}$ | Entropy production |
 | $n_{\mathrm{num}}$, $\tilde J_{\Phi,\mathrm{num}}$ | Number density and particle current |
 | $\tilde V_\Phi$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
-| $\vec\beta_{\mathrm{vel}}=\vec v$ | Dimensionless velocity |
-| $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$, $\beta_{\mathrm{vel}}=\tanh\theta_{\mathrm{rap}}$ | Boost factor, read from the rapidity |
+| $\vec v=\vec v$ | Dimensionless velocity |
+| $\gamma=\operatorname{sech}^{2}\theta_{\mathrm{rap}}^{-1/2}=\cosh\theta_{\mathrm{rap}}$, $\tanh\theta_{\mathrm{rap}}$ | Boost factor, read from the rapidity |
 | $\langle\ \rangle_{\natural}$ | Quaternionic norm, $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, a sum of squares |
 | $J_{\Phi,\mathrm{ent},t}^{2}-\lvert\vec J_{\Phi,\mathrm{ent}}\rvert^{2}$ | The contraction of the current with itself, the invariant this article uses |
 | $\tilde Q$, $Q_t$, $Q_{\imath}$ | A general element and its temporal and spatial coefficients |

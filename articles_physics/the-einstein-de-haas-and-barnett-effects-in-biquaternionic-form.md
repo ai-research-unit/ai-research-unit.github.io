@@ -120,14 +120,14 @@ the commutator of two pure real quaternions being twice their cross product. Eve
 A rotation can be referred to the axes fixed in the laboratory or to the axes fixed in the body, and the two angular velocities are related by the rotor itself. Define the **space-frame** angular velocity by $\vec\omega = 2d\tilde{u}/dr'_t\tilde{u}^{*}$ and the **body-frame** angular velocity by
 
 $$
-\vec\omega_{\rm body} = \tilde{u}^{*}\,\vec\omega\,\tilde{u} = 2\tilde{u}^{*}\,d\tilde{u}/dr'_t .
+\vec\omega_{\mathrm{body}} = \tilde{u}^{*}\,\vec\omega\,\tilde{u} = 2\tilde{u}^{*}\,d\tilde{u}/dr'_t .
 $$
 
 The rotor equation then reads in the two frames as
 
 $$
 d\tilde{u}/dr'_t = \frac{1}{2}\,\vec\omega\,\tilde{u}
-= \frac{1}{2}\,\tilde{u}\,\vec\omega_{\rm body},
+= \frac{1}{2}\,\tilde{u}\,\vec\omega_{\mathrm{body}},
 $$
 
 the two forms differing by the placement of the rotor. The space-frame generator is the one that acts on laboratory vectors, $d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t = \tfrac{1}{2}[\vec\omega,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z]$, while the body-frame generator is the constant one for a body rotating about a principal axis. For the effects of this article the axis of the magnetization and the axis of rotation coincide, so the two coincide, and the distinction is recorded only because the rotor algebra is stated in full here. The magnetization is carried by the same rotor: its director $\vec u_m$ is a body vector, $\vec u_m(r'_t) = \tilde{u}(r'_t)\vec u_{m,0}\tilde{u}(r'_t)^{*}$, so a rotation of the body is a rotation of the magnetization, which is the kinematic content of the reciprocal effects.
@@ -166,7 +166,7 @@ $$
 \int \tau\,dr'_t = \delta L = -\,\frac{1}{\gamma}\,\delta\mu ,
 $$
 
-and the amplitude is $\theta_{\rm max} = \delta L/\sqrt{\kappa I}$. The measurement therefore gives $\gamma$ directly from the ratio of the magnetic moment change to the mechanical angular momentum change, and hence $g = 2m\gamma/ϙ$. We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+and the amplitude is $\theta_{\mathrm{max}} = \delta L/\sqrt{\kappa I}$. The measurement therefore gives $\gamma$ directly from the ratio of the magnetic moment change to the mechanical angular momentum change, and hence $g = 2m\gamma/ϙ$. We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 For an iron cylinder of magnetization $M_s\approx 1.980\times10^{-54}$ and volume $1.504\times10^{97}$, a full reversal changes the moment by $2M_sV\approx 5.954\times10^{43}$; with $\gamma = g\gamma_e/2$ and $g\approx 2$ this gives $\delta L\approx 2.867\times10^{22}$, and with $I\approx1.117\times10^{69}$ an angular velocity change of order $2.703\times10^{-47}$. The rotation is minute, which is why the effect is measured as a torsional resonance and not by watching the body turn.
 
@@ -179,24 +179,24 @@ The historical outcome of the measurement is the part relevant here. The measure
 The inverse effect is the magnetization of a rotating body. Let the body rotate with angular velocity $\vec\omega$, and let the analysis be performed in the frame that rotates with it. In that frame the spin vector is at rest, and the only change from the laboratory description is the rotation of the frame itself. The spin's equation of motion in the rotating frame is obtained from the Larmor equation of the companion article *Larmor Precession and the Classical Magnetic Moment in Biquaternionic Form* by subtracting the frame's rotation,
 
 $$
-d\vec S_{\rm rot}/dr'_t = \gamma\,\vec S\times\vec B - \vec\omega\times\vec S
+d\vec S_{\mathrm{rot}}/dr'_t = \gamma\,\vec S\times\vec B - \vec\omega\times\vec S
 = \vec S\times\left(\gamma\vec B + \vec\omega\right).
 $$
 
 Equivalently, in the rotating frame the spin behaves as if the field were the **effective field**
 
 $$
-\boxed{\;\vec B_{\rm eff} = \vec B + \frac{\vec\omega}{\gamma}\; }.
+\boxed{\;\vec B_{\mathrm{eff}} = \vec B + \frac{\vec\omega}{\gamma}\; }.
 $$
 
-The term $\vec\omega/\gamma$ is the **Barnett field**, the field equivalent of the rotation. In the absence of an applied field, $\vec B_{\rm eff} = \vec\omega/\gamma$, and the spin precesses about the rotation axis exactly as it would precess about a magnetic field of that magnitude.
+The term $\vec\omega/\gamma$ is the **Barnett field**, the field equivalent of the rotation. In the absence of an applied field, $\vec B_{\mathrm{eff}} = \vec\omega/\gamma$, and the spin precesses about the rotation axis exactly as it would precess about a magnetic field of that magnitude.
 
 ### The Magnetization from the Rotation
 
-Thermal equilibrium in the rotating frame is equilibrium in the effective field, so the magnetization of the body is the magnetization of the material in the field $\vec B_{\rm eff}$,
+Thermal equilibrium in the rotating frame is equilibrium in the effective field, so the magnetization of the body is the magnetization of the material in the field $\vec B_{\mathrm{eff}}$,
 
 $$
-\vec M = \xi\,\vec B_{\rm eff} = \xi\!\left(\vec B + \frac{\vec\omega}{\gamma}\right),
+\vec M = \xi\,\vec B_{\mathrm{eff}} = \xi\!\left(\vec B + \frac{\vec\omega}{\gamma}\right),
 $$
 
 with $\xi$ the magnetic susceptibility, in the constitutive convention in which the factors of $\mu$ are absorbed into $\xi$. In zero applied field the rotation alone produces
@@ -205,7 +205,7 @@ $$
 \boxed{\;\vec M = \frac{\xi}{\gamma}\,\vec\omega\;},
 $$
 
-the Barnett magnetization, parallel to the effective field $\vec B_{\rm eff}$ and therefore along the rotation axis when $\gamma$ is positive and opposed to it when $\gamma$ is negative. The sense is fixed by the sign of $\gamma$, which is what the Einstein–de Haas measurement of the same material returns. The effect is linear in the rotation rate, and the rotation enters the spin's equation exactly as the additional field $\vec\omega/\gamma$: the frame that is at rest for a moment in the applied field $\vec B$ rotates at $\vec\Omega = -\gamma\vec B$, and the applied field that would cancel the Barnett field is $-\vec\omega/\gamma$.
+the Barnett magnetization, parallel to the effective field $\vec B_{\mathrm{eff}}$ and therefore along the rotation axis when $\gamma$ is positive and opposed to it when $\gamma$ is negative. The sense is fixed by the sign of $\gamma$, which is what the Einstein–de Haas measurement of the same material returns. The effect is linear in the rotation rate, and the rotation enters the spin's equation exactly as the additional field $\vec\omega/\gamma$: the frame that is at rest for a moment in the applied field $\vec B$ rotates at $\vec\Omega = -\gamma\vec B$, and the applied field that would cancel the Barnett field is $-\vec\omega/\gamma$.
 
 The magnitude of the effect is small. A body rotating at $1.351\times10^{-41}$, $\omega = 8.487\times10^{-41}$, presents a Barnett field for protons of $|\vec\omega/\gamma_p| = 8.487\times10^{-41}/3.104\times10^{18}\approx 2.7\times10^{-59}$, some fifty-nine decades down. The field is minute, and its observation requires a sensitive magnetometer; the effect was nevertheless detected by Barnett, who observed the magnetization of rotating iron, and it is now observed in rotating paramagnetic salts and in ultracold gases.
 
@@ -214,7 +214,7 @@ The magnitude of the effect is small. A body rotating at $1.351\times10^{-41}$, 
 In the algebra the Barnett effect is the statement that the **same rotor** that carries the body into the laboratory frame is the rotor whose logarithmic derivative enters the spin's equation of motion. Writing the co-rotating frame by its rotor $\tilde{u}_\omega(r'_t)$ with $\vec\omega = 2d\tilde{u}_{\omega}/dr'_t\tilde{u}_\omega^{*}$, the spin's equation in that frame is
 
 $$
-d\vec S_{\rm rot}/dr'_t = \vec S\times\left(\gamma\vec B + \vec\omega\right),
+d\vec S_{\mathrm{rot}}/dr'_t = \vec S\times\left(\gamma\vec B + \vec\omega\right),
 $$
 
 and the rotation enters exactly as the additional field $\vec\omega/\gamma$ — the Barnett field. Three apparently different statements are therefore one generator written in three ways: the fictitious field $\vec\omega/\gamma$, the Larmor frame $\vec\Omega = -\gamma\vec B$ of the applied field, and the spin-rotation coupling $-\vec\omega\cdot\vec S$.
@@ -226,16 +226,16 @@ and the rotation enters exactly as the additional field $\vec\omega/\gamma$ — 
 The two effects are not merely inverse in spirit; they are the two derivatives of one coupling term. In the rotating frame the coupling of the moment to the rotation is the bilinear
 
 $$
-U_{\rm rot} = -\,\vec\Omega\cdot\vec S = -\,\frac{1}{\gamma}\,\vec\mu\cdot\vec\Omega,
+U_{\mathrm{rot}} = -\,\vec\Omega\cdot\vec S = -\,\frac{1}{\gamma}\,\vec\mu\cdot\vec\Omega,
 $$
 
-the spin-rotation coupling, which is the exact analogue of the magnetic coupling $U_{\rm mag} = -\vec\mu\cdot\vec B$. Two opposite rotations are in play here and they must not be conflated: the rotation whose coupling *mimics* a given field is $\vec\Omega = \gamma\vec B$, while the rotation that *cancels* it — the Larmor frame of the companion article — is $\vec\Omega = -\gamma\vec B$; the two differ by the sign of the coupling. The two effects are the two sides of this one term:
+the spin-rotation coupling, which is the exact analogue of the magnetic coupling $U_{\mathrm{mag}} = -\vec\mu\cdot\vec B$. Two opposite rotations are in play here and they must not be conflated: the rotation whose coupling *mimics* a given field is $\vec\Omega = \gamma\vec B$, while the rotation that *cancels* it — the Larmor frame of the companion article — is $\vec\Omega = -\gamma\vec B$; the two differ by the sign of the coupling. The two effects are the two sides of this one term:
 
 $$
-\frac{\delta U_{\rm rot}}{\delta\vec\mu} = -\,\frac{\vec\Omega}{\gamma}
+\frac{\delta U_{\mathrm{rot}}}{\delta\vec\mu} = -\,\frac{\vec\Omega}{\gamma}
 \quad\text{(rotation produces a magnetization)},
 \qquad
-\frac{\delta U_{\rm rot}}{\delta\vec\Omega} = -\,\frac{\vec\mu}{\gamma}
+\frac{\delta U_{\mathrm{rot}}}{\delta\vec\Omega} = -\,\frac{\vec\mu}{\gamma}
 \quad\text{(magnetization produces a rotation)} .
 $$
 
@@ -273,14 +273,14 @@ A change of the moment is compensated by a mechanical angular momentum, and in t
 The **Barnett effect** is the magnetization produced by a rotation:
 
 $$
-\vec B_{\rm eff} = \vec B + \frac{\vec\omega}{\gamma},
+\vec B_{\mathrm{eff}} = \vec B + \frac{\vec\omega}{\gamma},
 \qquad
-\vec M = \xi\,\vec B_{\rm eff} = \xi\!\left(\vec B + \frac{\vec\omega}{\gamma}\right),
+\vec M = \xi\,\vec B_{\mathrm{eff}} = \xi\!\left(\vec B + \frac{\vec\omega}{\gamma}\right),
 $$
 
 so that a body rotating in zero field is magnetized as if by the field $\vec\omega/\gamma$, the Barnett field. It is the inverse of the Larmor theorem: the frame that is at rest for a moment in the field $\vec B$ rotates at $\vec\Omega = -\gamma\vec B$, and the rotation of the body enters the spin's equation exactly as the Barnett field $\vec\omega/\gamma$ does; the applied field that would cancel it is $-\vec\omega/\gamma$.
 
-The two effects are **reciprocal**, being the two derivatives of the single spin-rotation coupling $U_{\rm rot} = -\vec\mu\cdot\vec\Omega/\gamma$; the same coefficient $1/\gamma$ governs both, so the pair is one measurement of the gyromagnetic factor performed in two directions. The measured value for the ferromagnets is $g\approx 2$, the intrinsic value, and the classical account of that factor is given in the companion article *The Classical Origin of g = 2 in Biquaternionic Form*. The rotor algebra used throughout — the unit real quaternion $\tilde{u}$, the conjugation $(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\mapsto\tilde{u}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\tilde{u}^{*}$, the generator $d\tilde{u}/dr'_t = \tfrac{1}{2}\vec\omega\tilde{u}$, and the double cover $\tilde{u}(\theta+2\pi) = -\tilde{u}$ — is the classical rigid-body kinematics of the material sector.
+The two effects are **reciprocal**, being the two derivatives of the single spin-rotation coupling $U_{\mathrm{rot}} = -\vec\mu\cdot\vec\Omega/\gamma$; the same coefficient $1/\gamma$ governs both, so the pair is one measurement of the gyromagnetic factor performed in two directions. The measured value for the ferromagnets is $g\approx 2$, the intrinsic value, and the classical account of that factor is given in the companion article *The Classical Origin of g = 2 in Biquaternionic Form*. The rotor algebra used throughout — the unit real quaternion $\tilde{u}$, the conjugation $(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\mapsto\tilde{u}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\tilde{u}^{*}$, the generator $d\tilde{u}/dr'_t = \tfrac{1}{2}\vec\omega\tilde{u}$, and the double cover $\tilde{u}(\theta+2\pi) = -\tilde{u}$ — is the classical rigid-body kinematics of the material sector.
 
 ## Summary of Notation
 
@@ -303,9 +303,9 @@ The two effects are **reciprocal**, being the two derivatives of the single spin
 | $r_x(r'_t)\,\vec e_x+r_y(r'_t)\,\vec e_y+r_z(r'_t)\,\vec e_z = \tilde{u}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)(0)\tilde{u}^{*}$ | Rotor conjugation (body vector into the lab) |
 | $\vec\omega = \sum_{\imath\in\{x,y,z\}} \omega_{\imath}\vec e_{\imath} = 2d\tilde{u}/dr'_t\,\tilde{u}^{*}$ | Angular velocity (pure real quaternion) |
 | $d\tilde{u}/dr'_t = \tfrac{1}{2}\vec\omega\tilde{u}$ | Rotor kinematics |
-| $\vec B_{\rm eff} = \vec B + \vec\omega/\gamma$ | Barnett effective field |
+| $\vec B_{\mathrm{eff}} = \vec B + \vec\omega/\gamma$ | Barnett effective field |
 | $\vec\Omega$ | Rotation in the spin-rotation coupling: $+\gamma\vec B$ mimics a field, $-\gamma\vec B$ cancels it |
-| $U_{\rm rot} = -\vec\mu\cdot\vec\Omega/\gamma$ | Spin-rotation coupling |
+| $U_{\mathrm{rot}} = -\vec\mu\cdot\vec\Omega/\gamma$ | Spin-rotation coupling |
 | $\xi$ | Magnetic susceptibility |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |

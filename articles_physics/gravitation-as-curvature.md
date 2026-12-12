@@ -192,7 +192,7 @@ The count of forces is fixed by what is fundamental, and the corpus does not fix
 | $B_{\mathrm{frm},\imath\jmath}$ | magnetic part, the dual of the same Riemann tensor |
 | $\xi_{\mathrm{grv}}$ | Newtonian potential, $-M/r$ |
 | $\vec\Gamma_{\imath}$, $\tilde F_{\imath\jmath}$ | the $\mathbb{B}$-valued connection and its curvature two-form |
-| $C^{2}$ | square of the Weyl tensor |
+| $C^{2}$ | square of the trace-free curvature |
 
 ## Further Reading
 

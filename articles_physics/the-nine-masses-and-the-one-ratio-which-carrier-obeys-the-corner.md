@@ -217,7 +217,7 @@ at all.
 | $3.38\times10^{5}$ | $m_t/m_e$, the same ratio at fixed momentum |
 | $m_h$ | the scalar mass, outside the nine |
 | $T$ | the kinetic energy, the process's input |
-| $\gamma$ | the Lorentz factor, $1/\sqrt{1-v^{2}}$ |
+| $\gamma$ | the Lorentz factor, $1/\sqrt{1-v^{2}}=\cosh\theta_{\mathrm{rap}}$, read from the rapidity $v=\tanh\theta_{\mathrm{rap}}$ |
 | $582$ | $\sqrt{m_t/m_e}$, the ratio at fixed $T$ |
 
 ## Further Reading

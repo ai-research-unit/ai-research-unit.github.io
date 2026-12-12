@@ -24,7 +24,7 @@ $$
 with rapidity $\theta_{\mathrm{bst}}$ and unit boost direction $\vec u_{\mathrm b}$, tied to the velocity $\vec v_b=v_b\vec u_{\mathrm b}$ by
 
 $$
-\cosh\theta_{\mathrm{bst}}=\gamma,\qquad \sinh\theta_{\mathrm{bst}}=\gamma v_b,\qquad \tanh\theta_{\mathrm{bst}}=v_b,\qquad \gamma=\frac{1}{\sqrt{1-v_b^{2}}}.
+\cosh\theta_{\mathrm{bst}}=\gamma,\qquad \sinh\theta_{\mathrm{bst}}=\gamma v_b,\qquad \tanh\theta_{\mathrm{bst}}=v_b,\qquad \gamma=\frac{1}{\sqrt{1-v_b^{2}}}=\cosh\theta_{\mathrm{bst}},\qquad \theta_{\mathrm{bst}}=\theta_{\mathrm{rap}}\ \text{for the element's own boost}.
 $$
 
 Four properties: it lies in the Hermitian subspace $\mathbb{B}_\Psi$ (real scalar part, purely imaginary vector part); it is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$; it has unit norm, since $\tilde U\tilde U^{\natural}=(\cosh^{2}\tfrac{\theta}{2}-\sinh^{2}\tfrac{\theta}{2})e_t=e_t$ using $\vec u_{\mathrm b}^{2}=-e_t$; and it is a rotor — an even element that generates a rotation by conjugation.

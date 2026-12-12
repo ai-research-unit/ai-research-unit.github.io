@@ -40,7 +40,7 @@ Varying the Hilbert action gives a bulk term and a surface term, and the surface
 
 ## What the Article Does Not Claim
 
-It does not claim the framework has no gravitational action: the sector carries one, exact at second order in the frame perturbation. It does not claim the natural algebra action is Einstein's, nor that dimensions or local invariance separate them. It does not claim the trace identity derives the Hilbert action: it presupposes the connection. It does not claim a single biquaternion can carry a general symmetric source. It does not claim the boundary term is supplied by the algebra in full, nor that $\mathrm{sym}^{4}S$-type apparatus makes the derivative choice algebraic. It does not claim the gap is an inconsistency or that the algebra is too small: the ingredients are present and the operators sit on a finite menu. It does not claim any coefficient is derived here.
+It does not claim the framework has no gravitational action: the sector carries one, exact at second order in the frame perturbation. It does not claim the natural algebra action is Einstein's, nor that dimensions or local invariance separate them. It does not claim the trace identity derives the Hilbert action: it presupposes the connection. It does not claim a single biquaternion can carry a general symmetric source. It does not claim the boundary term is supplied by the algebra in full, nor that any apparatus outside the algebra makes the derivative choice algebraic. It does not claim the gap is an inconsistency or that the algebra is too small: the ingredients are present and the operators sit on a finite menu. It does not claim any coefficient is derived here.
 
 ## Five-Sentence Summary
 

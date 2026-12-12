@@ -84,7 +84,7 @@ The unit of the flow is forced into the centre. For $ic\,\partial_{r'_t}\tilde\X
 
 ### 6. A particle of definite velocity has a state, and the ball is velocity space
 
-For a particle of mass $m$, velocity $\vec v$ and energy $E$, the state is $\frac12(e_t+i\vec s_\Psi)$ with
+For a particle of mass $m$, velocity $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and energy $E=m\cosh\theta_{\mathrm{rap}}$, the state is $\frac12(e_t+i\vec s_\Psi)$ with
 
 $$
 \vec s_\Psi=-\vec v,\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{m}{E}\Bigr)^{2},\qquad S_{\mathrm{lin}}(\tilde{Ϛ}_\Psi)=\tfrac12\Bigl(\frac{m}{E}\Bigr)^{2}=\tfrac12\gamma^{-2}.

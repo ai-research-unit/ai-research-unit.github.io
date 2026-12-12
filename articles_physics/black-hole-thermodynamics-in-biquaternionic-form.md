@@ -173,7 +173,7 @@ It is important not to conflate this entropy with the framework's own entropy fu
 
 The horizon is a null surface, and in the polar chart of the boost it is the locus where the chart's scale collapses. This is the geometric reading behind the area law, and it is worth isolating because it says exactly what the area is the measure of.
 
-**The collapse.** A static observer near a non-extremal Killing horizon is, in the near-horizon Rindler chart, related to the horizon's generator by a boost whose rapidity diverges as the horizon is approached. Write the rotor on the two idempotents of its axis, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_\zeta)$:
+**The collapse.** A static observer near a non-extremal Killing horizon is, in the near-horizon Rindler chart, related to the horizon's generator by a boost whose rapidity diverges as the horizon is approached. Write the rotor on the two idempotents of its axis, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_\zeta)$, with $\theta_{\mathrm{bst}}=\theta_{\mathrm{rap}}$ the rapidity of the boost:
 
 $$
 \tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})=e^{\theta_{\mathrm{bst}}/2}\,\tilde\Pi_{\mathrm{id},+} + e^{-\tilde{Ξ}/2}\,\tilde\Pi_{\mathrm{id},-} .

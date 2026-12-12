@@ -55,13 +55,13 @@ The numbers behind the table. Over a hundred random (state, boost) pairs the wor
 
 Material. On shell at nine rapidities from $-2$ to $2$, with $\lvert\vec p\rvert$ and $E$ computed from $m$ and $\digamma_{\mathrm{msh}}$, the invariant $E^{2}-\lvert\vec p\rvert^{2}$ stays at $m^{2}$ to $1.8\times10^{-15}$ while $E$ runs from $1.000$ to $3.762$ and $\lvert\vec p\rvert$ to $3.627$. A boost carries an on-shell element to another on-shell element of the same mass, and the mass does not move.
 
-Informational. At $\beta=0.5$ and $\lvert\vec h_\Psi\rvert=1.6$, so $\Theta=0.8$, a boost of $+0.4$ along the axis sends $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$; a boost of $-0.3$ sends it to $1.247551186271$. Both match $\cosh\theta-\tanh\Theta\sinh\theta$ to twelve digits. The image is a positive element off the slice.
+Informational. At $\beta=0.5$ and $\lvert\vec h_\Psi\rvert=1.6$, so $\Theta=0.8$, a boost of rapidity $+0.4$ (that is $\theta_{\mathrm{bst}}=0.4$, equivalently $\tanh\theta_{\mathrm{rap}}=\tanh0.4=0.3799$) along the axis sends $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$; a boost of $-0.3$ sends it to $1.247551186271$. Both match $\cosh\theta_{\mathrm{bst}}-\tanh\Theta\sinh\theta_{\mathrm{bst}}$ to twelve digits. The image is a positive element off the slice.
 
 ## The Asymmetry
 
 **In the material sector the two mechanisms are one mechanism.** Mass is fixed by the definition of the object — a particle is on its mass shell — and mass is also fixed by the group, because the group preserves $\mathcal{N}$. The two statements coincide, and the coincidence is why the slogan reads so cleanly: *the frame cannot move the mass* is true twice over, and a reader never has to ask which statement is meant.
 
-In the informational sector they are different mechanisms, and only one of them holds. The definition fixes $2\,\mathrm{Sc}=1$, because a state is a density operator and the trace of its $2\times2$ image is one. The group does not preserve $2\,\mathrm{Sc}$; it moves it by $\cosh\theta+s_{\parallel}\sinh\theta$. So the sector has a coordinate that the definition requires and the group spends.
+In the informational sector they are different mechanisms, and only one of them holds. The definition fixes $2\,\mathrm{Sc}=1$, because a state is a density operator and the trace of its $2\times2$ image is one. The group does not preserve $2\,\mathrm{Sc}$; it moves it by $\cosh\theta_{\mathrm{bst}}+s_{\parallel}\sinh\theta_{\mathrm{bst}}$. So the sector has a coordinate that the definition requires and the group spends.
 
 That is the whole distinction, and it is not a defect. A state is a normalised object, so its normalisation is a convention that has to be restored after every group element; a four-momentum is not normalised, so there is nothing to restore. The asymmetry is the asymmetry between a *ray* and a *vector*.
 
@@ -71,11 +71,11 @@ It also explains why the material reading never needed a projection step. The co
 
 ### The running impurity is a consequence, not a second fact
 
-Divide the image by its own $2\,\mathrm{Sc}$ and the radius obeys velocity addition. With $z=-\tanh\Theta$ and $t=\tanh\theta$,
+Divide the image by its own $2\,\mathrm{Sc}$ and the radius obeys velocity addition. With $z=-\tanh\Theta$ and $t=\tanh\theta_{\mathrm{bst}}$,
 $$
 z'=\frac{z+t}{1+zt},
 $$
-verified to $2.2\times10^{-16}$ over twelve pairs, and the read modulus is $\tanh\lvert\Theta-\theta\rvert$ to the same accuracy. The impurity follows because it is a function of the radius alone.
+verified to $2.2\times10^{-16}$ over twelve pairs, and the read modulus is $\tanh\lvert\Theta-\theta_{\mathrm{bst}}\rvert$ to the same accuracy. The impurity follows because it is a function of the radius alone.
 
 **So the running is not an extra postulate about thermodynamics.** It is what a normalised object does when a group that ignores its normalisation acts on it. The material sector has no analogue because it has no normalisation to spend.
 
@@ -149,7 +149,7 @@ The congruence preserves $\mathcal{N}$ and moves $2\,\mathrm{Sc}$, always. $\mat
 
 Mass is fixed twice. The definition puts a particle on its mass shell and the group preserves the shell, so $E$ runs from $1.000$ to $3.762$ at fixed mass, to $1.8\times10^{-15}$.
 
-Normalisation is fixed once. The definition demands $2\,\mathrm{Sc}=1$ and the group moves it to $0.808317724032$ at $\theta=+0.4$, $\Theta=0.8$; the projection is forced and the radius then follows velocity addition to $2.2\times10^{-16}$.
+Normalisation is fixed once. The definition demands $2\,\mathrm{Sc}=1$ and the group moves it to $0.808317724032$ at $\theta_{\mathrm{bst}}=+0.4$, $\Theta=0.8$; the projection is forced and the radius then follows velocity addition to $2.2\times10^{-16}$.
 
 **Two statements, one of them false.** *The frame cannot move $\mathcal{N}$* is true. *A boost purifies a state* is a category error: a symmetry of the cone does not change the cone's invariant.
 

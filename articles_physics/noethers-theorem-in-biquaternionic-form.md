@@ -95,7 +95,7 @@ Because $d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural} = -d{r'_{t}}^2 +dr_x^2+dr_y^
 
 $$
 \mathrm{Lag}(\vec v) = -m\sqrt{1-\vec v^{2}} = -\frac{m}{\gamma},
-\qquad \gamma = \frac{1}{\sqrt{1-\vec v^{2}}} .
+\qquad \gamma = \frac{1}{\sqrt{1-\vec v^{2}}} = \cosh\theta_{\mathrm{rap}} ,\qquad \vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} .
 $$
 
 ### The Field

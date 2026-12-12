@@ -9,7 +9,7 @@
 
 ### 1. Definition: the four-momentum is quadratic in the rotor
 
-The four-momentum of a particle of rest mass $m$ is $\tilde{P}_\Phi=m\tilde V_\Phi$, with $\tilde V_\Phi=\gamma(i\,e_t+\vec v)$ the four-velocity ($\gamma$ the Lorentz factor, $\vec v$ the velocity); it lies in the material sector $\mathbb{B}_\Phi$ and its biquaternion norm is fixed, $\langle\tilde{P}_\Phi\rangle_{\natural}=\tilde{P}_\Phi\tilde{P}_\Phi^{\natural}=-m^{2}$. The *eigenspinor* of the worldline is the rotor $\tilde U(\tau)$ carrying the rest four-momentum to the lab four-momentum,
+The four-momentum of a particle of rest mass $m$ is $\tilde{P}_\Phi=m\tilde V_\Phi$, with $\tilde V_\Phi=\gamma(i\,e_t+\vec v)=\cosh\theta_{\mathrm{rap}}(i\,e_t+\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}})$ the four-velocity ($\gamma=\cosh\theta_{\mathrm{rap}}$ the Lorentz factor, $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ the velocity); it lies in the material sector $\mathbb{B}_\Phi$ and its biquaternion norm is fixed, $\langle\tilde{P}_\Phi\rangle_{\natural}=\tilde{P}_\Phi\tilde{P}_\Phi^{\natural}=-m^{2}$. The *eigenspinor* of the worldline is the rotor $\tilde U(\tau)$ carrying the rest four-momentum to the lab four-momentum,
 
 $$
 \tilde{P}_\Phi(\tau)=\tilde U(\tau)\bigl(im\,e_t\bigr)\tilde U(\tau)^{*} .

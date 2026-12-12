@@ -10,7 +10,7 @@ twice. Here all sixteen have $\mu_{\Xi}$, so it prints one number sixteen times.
 component keeps a mass and a length. The deletion shows as a collapse of a dispersion, not as an absence.
 
 $$
-\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }1/\mu_{\Xi},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }1/\mu_{\Xi},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}\ \text{holds identically sixteen times.}\;}
 $$
 
 | quantity | the parent | this case |

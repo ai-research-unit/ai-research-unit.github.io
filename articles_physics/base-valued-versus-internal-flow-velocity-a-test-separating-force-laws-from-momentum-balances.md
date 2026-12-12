@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## Introduction
 
 Five rungs of this corpus derive a fluid, and four of them end with a force law while the fifth ends with a momentum balance. The difference is not a matter of effort or of how far the derivation was pushed. It is decided at the first line of the derivation, by a property of the velocity the rung supplies, and the test that decides it takes one question to state.

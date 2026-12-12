@@ -7,6 +7,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** One charged fluid has three equivalent descriptions, and the gauge field enters the polar one as a shift of the phase gradient: $v_\mu=(1/m)(\partial_\mu\varsigma-ϙ A_\mu)$, $j_\mu=ϙ\,\psi^{\natural}\psi\,v_\mu$, $\partial_\mu j_\mu=0$, and $m v_\nu\partial_\nu v_\mu=ϙ F_{\mu\nu}v_\nu-\partial_\mu\Pi$ with $\Pi$ the pressure's contribution, $\partial_\mu\Pi=(1/n)\partial_\mu p$. Several species obey one rule: one flow each, one common field, one neutrality constraint.
 
+The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
+
 ## The Load-Bearing Ideas
 
 ### 1. The three charts

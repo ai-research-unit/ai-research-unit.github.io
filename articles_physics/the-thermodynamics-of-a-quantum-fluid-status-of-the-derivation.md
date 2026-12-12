@@ -99,9 +99,9 @@ Five identifications, one declaration, one sign, one length. That is what the fr
 
 ### Article 6: the partition function in a moving frame
 
-Transcribed: that $Z$ is a trace and that the thermal state is specified by a four-vector. The article's thermal element is $\tilde\beta_\Phi=\beta\tilde V_\Phi=\beta\gamma(ie_t+\vec\beta_{\mathrm{vel}})$ with norm $-\beta^{2}$, and the exponent is the contraction $-2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}$, which is $\beta \nu_m$ and is independent of $\gamma$ and of $\vec v$.
+Transcribed: that $Z$ is a trace and that the thermal state is specified by a four-vector. The article's thermal element is $\tilde\beta_\Phi=\beta\tilde V_\Phi=\beta\gamma(ie_t+\vec v)$ with norm $-\beta^{2}$, and the exponent is the contraction $-2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}$, which is $\beta \nu_m$ and is independent of $\gamma$ and of $\vec v$.
 
-Added: the statement that the frame dependence is in the element and not in the trace. $Z(\beta,\vec\beta_{\mathrm{vel}})=Z(\beta,\vec 0)$, so the moving frame has no partition function of its own; the observed period is $\beta_{\mathrm{obs}}=\gamma\beta$ and the observed temperature $T_{\mathrm{obs}}=T/\gamma$, with $\beta_{\mathrm{obs}}T_{\mathrm{obs}}$ constant to twelve decimal places at three velocities. Added: the Matsubara condition tilts — periodicity along $\tilde\beta_\Phi$, with the invariant statement $2\pi\nu_{\Phi,\jmath}\beta_{\Phi,\jmath}=2\pi n$ and not the spacing.
+Added: the statement that the frame dependence is in the element and not in the trace. $Z(\beta,\vec v)=Z(\beta,\vec 0)$, so the moving frame has no partition function of its own; the observed period is $\beta_{\mathrm{obs}}=\gamma\beta=\beta\sinh\theta_{\mathrm{rap}}$ and the observed temperature $T_{\mathrm{obs}}=T/\gamma$, with $\beta_{\mathrm{obs}}T_{\mathrm{obs}}$ constant to twelve decimal places at three velocities. Added: the Matsubara condition tilts — periodicity along $\tilde\beta_\Phi$, with the invariant statement $2\pi\nu_{\Phi,\jmath}\beta_{\Phi,\jmath}=2\pi n$ and not the spacing.
 
 The article's closing sentence says so.
 
@@ -211,7 +211,7 @@ Its last substantive article is the fluid's transport, and beyond transport lies
 
 The category is twenty-two articles in three layers and a ledger: the state (1 to 7), locality (8 to 14) and the fluid (15 to 21), with this article as the ledger. Four of the twenty-two are transcriptions — 6, 13, 14 and 21 — and each carries the sentence that it is standard physics in the corpus's letters with no framework interpretation. The other eighteen add identifications the algebra makes available, several of them inherited from the fluid-physics block: the velocity is a boost, the spin a rotor, the spin's conservation the rotor's equation, the Frenkel condition automatic, the quantum potential the mass shell's correction, the second law one divergence, the temperature a length.
 
-$\beta$ is $6.92\times10^{22}$ at $7.67\times10^{-33}$, $6.28\times10^{20}$ at $8.45\times10^{-31}$ and $1.89\times10^{20}$ at $2.82\times10^{-30}$, where $\beta=m/(2\pi\nu_mT)$ is the same circumference in the material sector's units and not an independent number: the two displays coincide, so agreement between them tests the constants and not the physics. Circulation is $n/m$, checked at three radii for three windings. The Josephson frequency is $1.12\times10^{-30}$ per $3.27\times10^{-32}$ of chemical-potential difference. The second variation of the energy density in a three-channel example is $0.033$, split $0.0125+0.0125+0.008$ across the bulk, shear and heat channels. The front speed is $\sqrt{D_{\mathrm{th}}/\tau_q}$, which is $0.4472$ for $(0.1,0.5)$ and $1.4142$ — acausal — for $(1.0,0.5)$. The Thomas factor is $0.503\,782$ at $\beta_{\mathrm{vel}}=0.1$.
+$\beta$ is $6.92\times10^{22}$ at $7.67\times10^{-33}$, $6.28\times10^{20}$ at $8.45\times10^{-31}$ and $1.89\times10^{20}$ at $2.82\times10^{-30}$, where $\beta=m/(2\pi\nu_mT)$ is the same circumference in the material sector's units and not an independent number: the two displays coincide, so agreement between them tests the constants and not the physics. Circulation is $n/m$, checked at three radii for three windings. The Josephson frequency is $1.12\times10^{-30}$ per $3.27\times10^{-32}$ of chemical-potential difference. The second variation of the energy density in a three-channel example is $0.033$, split $0.0125+0.0125+0.008$ across the bulk, shear and heat channels. The front speed is $\sqrt{D_{\mathrm{th}}/\tau_q}$, which is $0.4472$ for $(0.1,0.5)$ and $1.4142$ — acausal — for $(1.0,0.5)$. The Thomas factor is $0.503\,782$ at $\tanh\theta_{\mathrm{rap}}=0.1$.
 
 One Hermiticity declaration, made in [The Local Entropy Current](the-local-entropy-current.html) and inherited by every later inequality. No inequality in the category writes $\mathrm{Re}$ after it, and a reader who checks that single fact has checked the category's thermodynamic consistency.
 
@@ -238,7 +238,7 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\tilde S_{\Psi}=\rho\tfrac{1}{4\pi}i\vec s$ | Spin element |
 | $\vec s$ | Spin direction |
 | $\mu_{\mathrm{spn}}$ | Spin potential |
-| $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ | Entropy current, Hermitian |
+| $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec v)$ | Entropy current, Hermitian |
 | $s_{\mathrm{ent}}$ | Entropy density |
 | $\beta=m/(2\pi\nu_mT)$ | Inverse temperature as a length |
 | $\nu_m=m$ | The field's wave number |
@@ -249,7 +249,7 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\omega_{\mathrm{vrt},\imath\jmath}$ | Vorticity |
 | $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$ | Causal front speed |
 | $\tau_q$, $\tau_\pi$, $\tau_\Pi$ | Relaxation times |
-| $\beta_{\mathrm{vel}}=\vec v$, $\gamma$ | Velocity and boost factor |
+| $\tanh\theta_{\mathrm{rap}}=\vec v$, $\gamma$ | Velocity and boost factor |
 | $\zeta$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Bulk viscosity, shear viscosity, conductivity |
 | $\mathrm{Sc}$, $\langle\ \rangle_{\natural}$ | Scalar part, quaternionic norm |
 | $\mathbb{B}$, $\mathbb{B}_\Phi$, $\mathbb{B}_\Psi$ | The algebra and its two sectors |

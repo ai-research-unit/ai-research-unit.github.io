@@ -50,7 +50,7 @@ $$
 the positive root taken because $d\tilde R_\Phi$ is timelike along a physical worldline, so $\langle d\tilde R_\Phi\rangle_{\natural}<0$; factoring the coordinate time,
 
 $$
-d\tau=\sqrt{1-\vec v^{2}}\,dr'_t=\frac{dr'_t}{\gamma},\qquad \vec v=\frac{d(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)}{dr'_t},\qquad \gamma=\Bigl(1-\vec v^{2}\Bigr)^{-1/2},
+d\tau=\sqrt{1-\vec v^{2}}\,dr'_t=\frac{dr'_t}{\gamma}=\operatorname{sech}\theta_{\mathrm{rap}}\,dr'_t,\qquad \vec v=\frac{d(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)}{dr'_t}=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},\qquad \gamma=\Bigl(1-\vec v^{2}\Bigr)^{-1/2}=\cosh\theta_{\mathrm{rap}},
 $$
 
 which is the standard time-dilation relation, the clock's reading between two events being $\delta\tau=\int_{A}^{B}\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}=\int_{r'_{t,A}}^{r'_{t,B}}\sqrt{1-\vec v(r'_t)^{2}}\,dr'_t$.
@@ -104,7 +104,7 @@ $$
 the inverse of $a_2=\gamma(a-\beta A_\parallel)$, $A_{2,\parallel}=\gamma(A_\parallel-\beta a)$. For two events simultaneous in $S_2$ and separated along the boost by $\delta x_2$, one has $a_2=0$ and $A_{2,\parallel}=\delta x_2$, so
 
 $$
-\delta r'_t=\gamma\beta\,\delta x_2=\gamma v_b\,\delta x_2 :
+\delta r'_t=\gamma\beta\,\delta x_2=\sinh\theta_{\mathrm{rap}}\,\delta x_2 :
 $$
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.

@@ -74,7 +74,7 @@ $$
 \partial_{t}\rho_{\mathrm{chg}}+\vec\nabla\cdot(\rho_{\mathrm{chg}}\vec v)=0,
 $$
 
-with $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ the charge density and $\vec v$ the three-velocity of the boost. **The equation is exact and spin-independent**: the spin's bracket is real-vector and the phase's is central imaginary, so a variation of the phase cannot see the rotor.
+with $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ the charge density, $\gamma=\cosh\theta_{\mathrm{rap}}$, and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ the three-velocity of the boost. **The equation is exact and spin-independent**: the spin's bracket is real-vector and the phase's is central imaginary, so a variation of the phase cannot see the rotor.
 
 The velocity is a unit timelike element and not a gradient. $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$ has norm $-1$ exactly, and the density cancels out of it. The flow is the frame's, and the continuity equation is the only equation the density obeys.
 

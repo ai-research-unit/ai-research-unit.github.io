@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** This category is Case $2$ of *The Particular Cases and Approximations* — the loop coordinate cut and the velocity coordinate kept — so the display becomes its own tree value and the ledger does not move: $49$ rows stay $49$ and $19$ parameters stay $19$, because no loop correction is a row or a multiplier.
 
-**Symbols:** $\mathcal L$ the display, $\mathcal L^{(4)}$ its tree value (the census), $\mathcal L_n$ the loop corrections with $(1/2\pi)^{n}$; $\epsilon=1/(2\pi\nu_\Phi L)$ the amplitude's dimensionless slowness, with $L$ the length over which the amplitude varies and $\nu_\Phi$ the frequency; $\nu_m=m$ the mass frequency; $a_e$ the electron's anomalous moment; $\alpha$ and $\alpha_s$ the electromagnetic and strong couplings; $\gamma\beta$ the boost factor; $v$ the velocity coordinate; $1/(2\pi)$ the action of one radian of phase.
+**Symbols:** $\mathcal L$ the display, $\mathcal L^{(4)}$ its tree value (the census), $\mathcal L_n$ the loop corrections with $(1/2\pi)^{n}$; $\epsilon=1/(2\pi\nu_\Phi L)$ the amplitude's dimensionless slowness, with $L$ the length over which the amplitude varies and $\nu_\Phi$ the frequency; $\nu_m=m$ the mass frequency; $a_e$ the electron's anomalous moment; $\alpha$ and $\alpha_s$ the electromagnetic and strong couplings; $\gamma\beta=\sinh\theta_{\mathrm{rap}}$ the boost factor; $v=\tanh\theta_{\mathrm{rap}}$ the velocity coordinate; $1/(2\pi)$ the action of one radian of phase.
 
 ## The Load-Bearing Ideas
 

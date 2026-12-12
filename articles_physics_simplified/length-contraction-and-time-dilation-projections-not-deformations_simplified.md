@@ -9,7 +9,7 @@
 
 ### 1. The two formulae, reciprocal by construction
 
-Length contraction: a rod of proper length $L_0$ (its length in its own rest frame) has length $L_0/\gamma$ in a frame where it moves with speed $\beta$ along its axis. Time dilation: a clock's proper interval $\Delta_\Phi\tau$ is observed as $\Delta t=\gamma\Delta_\Phi\tau$ in such a frame, with $\gamma=(1-\beta^{2})^{-1/2}$.
+Length contraction: a rod of proper length $L_0$ (its length in its own rest frame) has length $L_0/\gamma=L_0/\cosh\theta_{\mathrm{rap}}$ in a frame where it moves with speed $\beta=\tanh\theta_{\mathrm{rap}}$ along its axis. Time dilation: a clock's proper interval $\Delta_\Phi\tau$ is observed as $\Delta t=\gamma\Delta_\Phi\tau=\Delta_\Phi\tau\cosh\theta_{\mathrm{rap}}$ in such a frame, with $\gamma=(1-\beta^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$.
 
 $$
 L=\frac{L_0}{\gamma}=L_0\sqrt{1-\beta^{2}},\qquad \Delta t=\gamma\,\Delta_\Phi\tau=\frac{\Delta_\Phi\tau}{\sqrt{1-\beta^{2}}} .
@@ -129,7 +129,7 @@ The Bell ships. Two ships accelerate identically, separated by a fixed proper di
 
 ## Five-Sentence Summary
 
-1. A moving rod has coordinate length $L_0/\gamma$ and a moving clock a coordinate rate $1/\gamma$, with $\gamma=(1-\beta^{2})^{-1/2}$, and the two factors are reciprocal.
+1. A moving rod has coordinate length $L_0/\gamma=L_0/\cosh\theta_{\mathrm{rap}}$ and a moving clock a coordinate rate $1/\gamma=\operatorname{sech}\theta_{\mathrm{rap}}$, with $\gamma=(1-\beta^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$, and the two factors are reciprocal, their product being one.
 2. The contraction follows from the simultaneity condition $\Delta t=0\Rightarrow\Delta t'=-\beta\Delta x'$, and the dilation from projecting a tilted world-line onto the frame's time axis.
 3. Both effects are coordinate effects: the proper length and proper time are invariants, the congruence preserves the norm exactly, and no stress or work is involved.
 4. The protocols must be kept apart — simultaneous marking versus photography, one clock against many versus two clocks crossing — and the reciprocity of the dilation is exactly that distinction.

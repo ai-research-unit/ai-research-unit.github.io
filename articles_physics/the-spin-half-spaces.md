@@ -270,12 +270,12 @@ The norm is dead on the ideal. Every element of $S_+$ is null, $N(\tilde\Xi_{\ma
 What survives. The word is available in the Hermitian form instead of the algebraic one. Writing $\langle X,X\rangle_{*}=\sum_{\imath}\lvert X_{\imath}\rvert^{2}$, which is positive definite on the whole algebra, every nonzero element of the ideal has
 
 $$
-\tilde\Xi_{\mathrm{sp}}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\hat X,\qquad
+\tilde\Xi_{\mathrm{sp}}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,X,\qquad
 \varrho=\bigl\langle\tilde\Xi_{\mathrm{sp}},\tilde\Xi_{\mathrm{sp}}\bigr\rangle_{*}^{1/2},\qquad
-\bigl\langle\hat X,\hat X\bigr\rangle_{*}=1 ,
+\bigl\langle X,X\bigr\rangle_{*}=1 ,
 $$
 
-with $\hat X$ a unit spinor. The count is $1+1+2=4=\dim_\mathbb{R}S_+$: one for the scale, one for the phase, and two for the point of the Bloch sphere that $\hat X$ names once its phase is removed. The sphere is not an analogy here; §*The Plane Read as a State* identifies the set of idempotents with it, and the unit spinor is the element that carries it.
+with $X$ a unit spinor. The count is $1+1+2=4=\dim_\mathbb{R}S_+$: one for the scale, one for the phase, and two for the point of the Bloch sphere that $X$ names once its phase is removed. The sphere is not an analogy here; §*The Plane Read as a State* identifies the set of idempotents with it, and the unit spinor is the element that carries it.
 
 Why the failure is here and only here. The three closures differ in which quadratic form is non-degenerate on them. The algebraic norm is non-degenerate away from its cone on the centre and on the material sector, and each of those entries writes the word in it. On the ideals the norm is identically zero and the Hermitian form takes over, so the failure is the total isotropy of the ideal and not a shortcoming of the chart. Read backwards, the identity $N(\tilde\Xi_{\mathrm{sp}})=0$ is the algebraic statement that a spinor has no invariant length.
 
@@ -571,7 +571,7 @@ The two ideals are the two eigenspaces of the chirality operator: they are the e
 | $m$ | the mass coefficient of the Dirac pair |
 | $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degenerate cone |
 | $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi\,\tilde\Pi_{\mathrm{id},+}$ | the field, a point of the first closure |
-| $\varrho$, $\theta_{\mathrm{pha}}$, $\hat X$ | the scale, the phase and the unit spinor of the Hermitian polar word |
+| $\varrho$, $\theta_{\mathrm{pha}}$, $X$ | the scale, the phase and the unit spinor of the Hermitian polar word |
 
 ## Further Reading
 

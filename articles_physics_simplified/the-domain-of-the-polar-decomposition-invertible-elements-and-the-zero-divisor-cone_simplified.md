@@ -5,6 +5,8 @@
 
 **Claim.** The polar word $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$ exists exactly on the elements of nonzero quaternionic norm — a complex hypersurface's complement — and on its complement, the zero-divisor cone where $N=0$, the field is not zero and its density is usually not zero, so the reading is a chart with a populated boundary and not a field: the equation lives on the whole algebra, only the word does not.
 
+The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
+
 ## The Load-Bearing Ideas
 
 ### 1. The domain, and why the failure is one failure and not four

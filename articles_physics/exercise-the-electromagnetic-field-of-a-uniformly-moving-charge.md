@@ -9,7 +9,7 @@ This is an exercise in the electromagnetism series. It is the exactly solvable s
 
 **What is assumed.** The algebra, the sectors, the conjugations, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Operator and Calculus Conventions* and *Frame and Metric Conventions*, and none is restated here. The field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ (pure vector), the potential $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$, and the source $Z\,\tilde{J}_{\Phi} = \frac{i\rho}{\epsilon}e_t + Z\,\vec J$ (here $\rho$ is the charge density, not a distance). The permittivity and permeability $\epsilon,\mu$ with $c = 1/\sqrt{\epsilon\mu}$, and $\vec H = \vec B/\mu$. No object of the informational sector arises below; the boost rotor is invoked only in Problem 5.
 
-**What is inherited from the parent.** The charge $ϙ$ moves on the worldline $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$ with coordinate velocity $\vec v(t')$ and $\vec\beta = \vec v$. The retarded time is defined implicitly by
+**What is inherited from the parent.** The charge $ϙ$ moves on the worldline $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$ with coordinate velocity $\vec v(t')$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. **The parameter of this exercise is the rapidity.** Throughout, $\vec v$ is the *reading* $\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ of the one kinematic angle, so $1-\beta^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$, and every appearance of $\beta$ below is shorthand for the hyperbolic tangent of that angle; the case is uniform, so the angle is constant and $\theta_{\mathrm{rap}}$ may be taken out of every derivative. The $\beta$-written steps are kept because they are the standard derivation and the shortest in print, and the rapidity form of the *result* is stated once, where the closed field is set down and again in the boxed summary. The retarded time is defined implicitly by
 $$
 t'_{\mathrm{ret}} = t' - \frac{R}{c},
 \qquad
@@ -19,19 +19,19 @@ and writing
 $$
 \vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - (x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}), \qquad R = |\vec R|, \qquad \vec u_R = \frac{\vec R}{R},
 \qquad
-\kappa = 1 - \vec u_R\cdot\vec\beta,
+\kappa = 1 - \vec u_R\cdot\vec v,
 \qquad
 D = R\kappa,
 $$
 the Liénard–Wiechert potential is $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}$ with $\tilde{V}_{\Phi} = i\,e_t + \vec v(t'_{\mathrm{ret}})$. The field splits exactly into a velocity part and an acceleration part, and for the velocity part the parent's closed component formula is
 $$
-\vec E_v = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\left(\vec u_R-\vec\beta\right)}{\kappa^3 R^2},
+\vec E_v = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\left(\vec u_R-\vec v\right)}{\kappa^3 R^2},
 \qquad
 \vec B = \frac{1}{c}\,\vec u_R\times\vec E,
 \qquad
 \vec E = \vec E_v + \vec E_a,
 $$
-with $\vec E_a$ linear in $d\vec\beta/dt'_{\mathrm{ret}}$. The velocity field is of electric type and not null; the acceleration field falls one power of $R$ more slowly, is transverse and null, and is the zero-divisor realization of radiation. All source quantities are evaluated at the retarded time, and the derivative of a source quantity is written $\frac{d}{dt'_{\mathrm{ret}}}$.
+with $\vec E_a$ linear in $d\vec v/dt'_{\mathrm{ret}}$. The velocity field is of electric type and not null; the acceleration field falls one power of $R$ more slowly, is transverse and null, and is the zero-divisor realization of radiation. All source quantities are evaluated at the retarded time, and the derivative of a source quantity is written $\frac{d}{dt'_{\mathrm{ret}}}$.
 
 **The one convention used here, stated once.** The boost rotor
 $$
@@ -47,9 +47,9 @@ $$
 $$
 \vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - (x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z), \qquad d = |\vec d|, \qquad \vec u_d = \frac{\vec d}{d},
 $$
-with the components parallel and perpendicular to the (constant) velocity, $\vec u_v = \vec v/v$ the unit vector along it,
+with the components parallel and perpendicular to the (constant) velocity, $\vec u_{\mathrm{rap}} = \vec v/v$ the unit vector along it,
 $$
-d_\parallel = \vec u_v\cdot\vec d, \qquad \vec d_\perp = \vec d - d_\parallel\,\vec u_v, \qquad d_\perp^2 = d^2 - d_\parallel^2 .
+d_\parallel = \vec u_{\mathrm{rap}}\cdot\vec d, \qquad \vec d_\perp = \vec d - d_\parallel\,\vec u_{\mathrm{rap}}, \qquad d_\perp^2 = d^2 - d_\parallel^2 .
 $$
 The arrow on $\vec u_d$ is a unit vector; the symbol $\rho$ is reserved for the charge density, so the present distance is $d$ and never $\rho$.
 
@@ -61,7 +61,7 @@ D = \sqrt{d_\parallel^2 + (1-\beta^2)\,d_\perp^2},
 $$
 the field of a charge in uniform motion is, in closed form about the **present** position,
 $$
-\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{\left(d_\parallel^2 + (1-\beta^2)\,d_\perp^2\right)^{3/2}}
+\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2 + (1-\beta^2)\,d_\perp^2\right)^{3/2}}
 = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{\left(d_\parallel^2 + d_\perp^2/\gamma^2\right)^{3/2}},
 \qquad
 \vec B = \vec v\times\vec E,
@@ -70,7 +70,7 @@ with $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$. In the parameter 
 $$
 \vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2 + d_\perp^2\operatorname{sech}^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
 \qquad
-\vec B = \tanh\theta_{\mathrm{rap}}\,\hat n\times\vec E ,
+\vec B = \tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\times\vec E ,
 $$
 since $1-\beta^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ and $1/\gamma^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$: the whole anisotropy is the one number $\cosh\theta_{\mathrm{rap}}$, the spheroid's axis ratio, and the field is the Coulomb field compressed by $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ along the motion. The transverse enhancement is $\gamma=\cosh\theta_{\mathrm{rap}}$ and the longitudinal suppression is $1/\gamma^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$, so the two effects are the two readings of one angle and not two independent factors. The electric field is radial *from the present position*, falls as $1/d^2$ at fixed direction, and is anisotropic: enhanced by $\gamma$ in the plane transverse to the motion and suppressed by $1/\gamma^2$ along it. Surfaces of constant $D$ — hence of constant scalar potential — are oblate spheroids flattened along the direction of motion, which is the "Heaviside ellipsoid" of the title.
 
@@ -78,7 +78,7 @@ since $1-\beta^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ and $1/\gamma^{
 
 The parent gives the velocity field in terms of the retarded separation $\vec R$ and the retarded denominator $\kappa$. For a charge in uniform motion that description is not the most economical one: the retarded time equation can be solved exactly, so $\vec R$, $R$ and $\kappa$ can all be eliminated in favour of the present separation $\vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z)$, which is the quantity a laboratory observer actually measures. The exercise is to carry out that elimination and then to *verify* the closed form rather than assert it. The specific demands are:
 
-1. derive the retarded position $(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}) = x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z - \vec\beta R$ in closed form, including the quadratic that fixes $R$ and the choice of its root (the two traps being that the retarded position is **not** the present position, and that for uniform motion it nevertheless has a closed form);
+1. derive the retarded position $(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}) = x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z - \vec v R$ in closed form, including the quadratic that fixes $R$ and the choice of its root (the two traps being that the retarded position is **not** the present position, and that for uniform motion it nevertheless has a closed form);
 2. substitute into the parent's velocity field to obtain the Heaviside ellipsoid field, and check the direction of $\vec E$ and the $1/d^2$ falloff;
 3. verify the non-relativistic limit (Coulomb) and the ultrarelativistic limit (transverse pancake) — two cases chosen because the second does not follow from the first;
 4. fix the boost-rotor convention and confirm the closed form as the boosted Coulomb field;
@@ -90,7 +90,7 @@ The numerical checks quoted below were performed under `/home/hp/.venvs/verify/b
 
 **Statement.** For a charge in uniform motion, (a) integrate the worldline to show that the retarded position satisfies $(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}) = x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z - \vec v(r'_t-t'_{\mathrm{ret}})$, and hence, with $R = c(r'_t-t'_{\mathrm{ret}})$, the **retarded-separation identity**
 $$
-\vec R = \vec d + \vec\beta R,
+\vec R = \vec d + \vec v R,
 \qquad
 \vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - (x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z).
 $$
@@ -101,21 +101,21 @@ R = \frac{\beta d_\parallel + \sqrt{\beta^2 d_\parallel^2 + (1-\beta^2)d^2}}{1-\
 $$
 the other root being non-positive. (c) Deduce $D = R\kappa = \sqrt{d_\parallel^2 + (1-\beta^2)d_\perp^2}$ together with the **present-position identities**
 $$
-\vec u_R - \vec\beta = \frac{\vec d}{R},
+\vec u_R - \vec v = \frac{\vec d}{R},
 \qquad
 \vec u_R\cdot\vec d = D .
 $$
 (d) Quantify how far the retarded position is from the present position.
 
-**Solution (a).** For constant $\vec v$ the worldline is $(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}) = x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z - \vec v(r'_t-t'_{\mathrm{ret}})$: between emission and observation the charge has travelled for a time $r'_t-t'_{\mathrm{ret}}$ at the constant velocity $\vec v$. The retarded-time definition gives $r'_t-t'_{\mathrm{ret}} = R/c$, so $(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}) = x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z - \vec\beta R$, and therefore
+**Solution (a).** For constant $\vec v$ the worldline is $(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}) = x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z - \vec v(r'_t-t'_{\mathrm{ret}})$: between emission and observation the charge has travelled for a time $r'_t-t'_{\mathrm{ret}}$ at the constant velocity $\vec v$. The retarded-time definition gives $r'_t-t'_{\mathrm{ret}} = R/c$, so $(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}) = x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z - \vec v R$, and therefore
 $$
-\vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - (x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}) = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - (x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z) + \vec\beta R = \vec d + \vec\beta R .
+\vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - (x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}}) = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - (x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z) + \vec v R = \vec d + \vec v R .
 $$
-Two remarks belong here. First, the retarded position is **not** the present position: the two differ by $\vec\beta R$, and Problem 1(d) shows that this offset is not small. Second, the identity $\vec R = \vec d+\vec\beta R$ is exact rather than a first-order approximation — that exactness is precisely what makes uniform motion solvable.
+Two remarks belong here. First, the retarded position is **not** the present position: the two differ by $\vec v R$, and Problem 1(d) shows that this offset is not small. Second, the identity $\vec R = \vec d+\vec v R$ is exact rather than a first-order approximation — that exactness is precisely what makes uniform motion solvable.
 
 **Solution (b).** Squaring the identity,
 $$
-R^2 = |\vec d+\vec\beta R|^2 = d^2 + 2R\,\vec d\cdot\vec\beta + \beta^2 R^2
+R^2 = |\vec d+\vec v R|^2 = d^2 + 2R\,\vec d\cdot\vec v + \beta^2 R^2
 = d^2 + 2\beta d_\parallel R + \beta^2 R^2,
 $$
 which rearranges to
@@ -128,9 +128,9 @@ R = \frac{\beta d_\parallel \pm \sqrt{\beta^2 d_\parallel^2 + (1-\beta^2)d^2}}{1
 $$
 Since $\sqrt{\beta^2 d_\parallel^2 + (1-\beta^2)d^2} \ge \beta|d_\parallel| \ge \beta d_\parallel$, the branch with the minus sign gives $R\le 0$, which is not a distance; the physical root is the branch with the plus sign. Thus for $\beta<1$ there is exactly one positive root, i.e. exactly one past emission event for a uniform worldline — the parent's uniqueness statement, here made explicit. The sign of $d_\parallel$ shows that $R$ can be smaller or larger than $d$: when the charge is approaching the field point ($d_\parallel>0$) it has moved closer since emitting, so the emission event is farther, $R>d$; when it is receding ($d_\parallel<0$) the emission event is nearer, $R<d$.
 
-**Solution (c).** From $D = R - \vec R\cdot\vec\beta$ and the identity,
+**Solution (c).** From $D = R - \vec R\cdot\vec v$ and the identity,
 $$
-D = R - \vec d\cdot\vec\beta - \beta^2 R = R(1-\beta^2) - \beta d_\parallel .
+D = R - \vec d\cdot\vec v - \beta^2 R = R(1-\beta^2) - \beta d_\parallel .
 $$
 Substituting the root and simplifying,
 $$
@@ -139,15 +139,15 @@ D = \sqrt{\beta^2 d_\parallel^2 + (1-\beta^2)d^2}
 $$
 where $d^2 = d_\parallel^2+d_\perp^2$ was used in the last step. Equivalently $D = \sqrt{d_\parallel^2 + d_\perp^2/\gamma^2}$. For the first present-position identity, divide the retarded-separation identity by $R$:
 $$
-\vec u_R - \vec\beta = \frac{\vec R - R\vec\beta}{R} = \frac{\vec d}{R}.
+\vec u_R - \vec v = \frac{\vec R - R\vec v}{R} = \frac{\vec d}{R}.
 $$
-This is the key to the whole exercise: the retarded combination $\vec u_R-\vec\beta$ that appears in the parent's velocity field is **parallel to the present separation**. For the second, $\vec u_R\cdot\vec d = (\vec d/R+\vec\beta)\cdot\vec d = d^2/R + \beta d_\parallel$, which equals $D$ by the quadratic.
+This is the key to the whole exercise: the retarded combination $\vec u_R-\vec v$ that appears in the parent's velocity field is **parallel to the present separation**. For the second, $\vec u_R\cdot\vec d = (\vec d/R+\vec v)\cdot\vec d = d^2/R + \beta d_\parallel$, which equals $D$ by the quadratic.
 
 **Solution (d).** The charge has moved a distance
 $$
 \left|x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z - (x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}})\right| = \beta R
 $$
-along $\vec u_v$ since emission. This is not a small correction at relativistic speeds. For the representative case $\vec\beta = 0.9\,(1,1,1)/\sqrt{3}$, $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z = \vec\beta r'_t$ and observation at $r'_{t} = 3$, $(r_x,r_y,r_z)=(2,-1.3,0.7)$ (in the units of the check), the closed form gives
+along $\vec u_{\mathrm{rap}}$ since emission. This is not a small correction at relativistic speeds. For the representative case $\vec v = 0.9\,(1,1,1)/\sqrt{3}$, $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z = \vec v r'_t$ and observation at $r'_{t} = 3$, $(r_x,r_y,r_z)=(2,-1.3,0.7)$ (in the units of the check), the closed form gives
 $$
 R = 2.362563, \qquad \kappa = 0.910632, \qquad D = 2.151426, \qquad d = 3.0175, \qquad \beta R = 2.1263 :
 $$
@@ -157,23 +157,23 @@ the emission event is $2.13$ away from the present position while the field poin
 
 **Statement.** (a) Substitute the present-position identities of Problem 1 into the parent's velocity field to obtain
 $$
-\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{D^3},
+\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{D^3},
 \qquad
 \vec B = \vec v\times\vec E,
 $$
 and note that $\vec E\parallel\vec d$. (b) Show that the field falls as $1/d^2$ at fixed direction and identify the Heaviside ellipsoid. (c) Confirm that the acceleration field vanishes identically and that the field is of electric type, not null.
 
-**Solution (a).** Insert $\vec u_R-\vec\beta = \vec d/R$ and $\kappa R = D$ into $\vec E_v$:
+**Solution (a).** Insert $\vec u_R-\vec v = \vec d/R$ and $\kappa R = D$ into $\vec E_v$:
 $$
 \vec E_v = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)}{\kappa^3 R^2}\,\frac{\vec d}{R}
 = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{\kappa^3 R^3}
 = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{D^3},
 $$
-so $\vec E$ is **parallel to the present separation** $\vec d$: the field points radially away from the charge's *present* position even though it propagated from the retarded one. For the magnetic field, write $\vec u_R = \vec d/R + \vec\beta$; then
+so $\vec E$ is **parallel to the present separation** $\vec d$: the field points radially away from the charge's *present* position even though it propagated from the retarded one. For the magnetic field, write $\vec u_R = \vec d/R + \vec v$; then
 $$
-\vec u_R\times\vec E = \frac{\vec d}{R}\times\vec E + \vec\beta\times\vec E = \vec\beta\times\vec E,
+\vec u_R\times\vec E = \frac{\vec d}{R}\times\vec E + \vec v\times\vec E = \vec v\times\vec E,
 $$
-because $\vec E\parallel\vec d$, and hence $\vec B = \frac{1}{c}\vec u_R\times\vec E = \frac{1}{c}\vec\beta\times\vec E = \vec v\times\vec E$. It follows that $\vec B\perp\vec E$ for every configuration.
+because $\vec E\parallel\vec d$, and hence $\vec B = \frac{1}{c}\vec u_R\times\vec E = \frac{1}{c}\vec v\times\vec E = \vec v\times\vec E$. It follows that $\vec B\perp\vec E$ for every configuration.
 
 **Solution (b).** At a fixed direction $\vec u_d$ one has $D = d\sqrt{\cos^2\theta + \sin^2\theta/\gamma^2}$, where $\theta$ is the angle between $\vec d$ and $\vec v$, so $D\propto d$ and
 $$
@@ -185,14 +185,14 @@ d_\parallel^2 + \frac{d_\perp^2}{\gamma^2} = D_0^2 ,
 $$
 ellipsoids of revolution about the velocity axis, with $D_0$ the constant value of $D$ on the surface: semiaxis $D_0$ along the motion and $\gamma D_0$ transverse to it, flattened along the direction of motion, the **Heaviside ellipsoid**. The same flattening is visible in the field: it is enhanced in the transverse plane and suppressed along the motion, as Problem 4 makes quantitative.
 
-**Solution (c).** Since $d\vec\beta/dt'_{\mathrm{ret}} = 0$ identically, the parent's acceleration field $\vec E_a$, which is linear in $d\vec\beta/dt'_{\mathrm{ret}}$, vanishes at every event; the uniform field is entirely the velocity field. With $\vec B = \vec v\times\vec E$ one has $\vec E\perp\vec B$ and, using $\vec u_R\cdot\vec E = \frac{ϙ}{4\pi\epsilon}\frac{1-\beta^2}{D^2}$ (from Problem 1(c) and the parent),
+**Solution (c).** Since $d\vec v/dt'_{\mathrm{ret}} = 0$ identically, the parent's acceleration field $\vec E_a$, which is linear in $d\vec v/dt'_{\mathrm{ret}}$, vanishes at every event; the uniform field is entirely the velocity field. With $\vec B = \vec v\times\vec E$ one has $\vec E\perp\vec B$ and, using $\vec u_R\cdot\vec E = \frac{ϙ}{4\pi\epsilon}\frac{1-\beta^2}{D^2}$ (from Problem 1(c) and the parent),
 $$
 I_1 = \vec E^2 - c^2\vec B^2 = \left(\vec u_R\cdot\vec E\right)^2
 = \left(\frac{ϙ}{4\pi\epsilon}\,\frac{1-\beta^2}{D^2}\right)^{\!2} > 0,
 \qquad
 I_2 = \vec E\cdot\vec B = 0 .
 $$
-The field is of electric type with a nonzero longitudinal component and is **not** null: $\langle\tilde{F}\rangle_{\natural} = -I_1 \ne 0$ and $\tilde{F}^2 \ne 0$. It is therefore not a radiation field — consistent with $d\vec\beta/dt'_{\mathrm{ret}}=0$ — and this is the qualitative difference from the parent's acceleration field, which is a zero divisor.
+The field is of electric type with a nonzero longitudinal component and is **not** null: $\langle\tilde{F}\rangle_{\natural} = -I_1 \ne 0$ and $\tilde{F}^2 \ne 0$. It is therefore not a radiation field — consistent with $d\vec v/dt'_{\mathrm{ret}}=0$ — and this is the qualitative difference from the parent's acceleration field, which is a zero divisor.
 
 **Evidence.** On the same set of constant-velocity worldlines, the present-position closed form and the parent's retarded formula $\vec E_v$ agreed componentwise to better than $10^{-15}$ (quoted discrepancies ranged from $7\times10^{-21}$ to $2.2\times10^{-16}$); $|\vec E\times\vec d|$ and $|\vec B - \vec v\times\vec E/c^2|$ never exceeded $2\times10^{-17}$; and $d^2|\vec E|$ at fixed direction was constant to eight significant figures under $d\mapsto 2d,4d,8d$. The invariance of $d^2|\vec E|$ at fixed direction is the numerical form of the $1/d^2$ law.
 
@@ -206,14 +206,14 @@ $$
 \qquad
 \vec B = \vec v\times\vec E \to 0 .
 $$
-This is Coulomb's law, radial from the charge, and the magnetic field vanishes as $\beta$. The retarded position converges to the present one as well: from the quadratic, as $\beta\to0$ the negative root tends to $-d$ and the physical root to $+d$, so $R\to d$; equivalently $\vec u_R = \vec d/R+\vec\beta\to\vec u_d$, and the offset $\beta R$ vanishes. The distinction between the two positions is a relativistic effect of order $\beta$.
+This is Coulomb's law, radial from the charge, and the magnetic field vanishes as $\beta$. The retarded position converges to the present one as well: from the quadratic, as $\beta\to0$ the negative root tends to $-d$ and the physical root to $+d$, so $R\to d$; equivalently $\vec u_R = \vec d/R+\vec v\to\vec u_d$, and the offset $\beta R$ vanishes. The distinction between the two positions is a relativistic effect of order $\beta$.
 
 For the correction, write $\theta$ for the angle between $\vec d$ and $\vec v$, so that $D = d\sqrt{1-\beta^2\sin^2\theta}$. Then
 $$
 \frac{|\vec E|}{E_C} = \frac{1-\beta^2}{\left(1-\beta^2\sin^2\theta\right)^{3/2}}
 = 1 + \beta^2\left(\tfrac{3}{2}\sin^2\theta - 1\right) + O(\beta^4),
 $$
-where $E_C = \frac{ϙ}{4\pi\epsilon d^2}$ is the Coulomb field at the same distance. There is **no term linear in $\beta$**: the field depends on the velocity only through $\beta^2$ and the fixed direction $\vec u_v$. The leading correction is $O(\beta^2)$, is anisotropic, and sits entirely in the magnitude — the direction is already the radial direction at every $\beta$. It is a suppression of relative size $\beta^2$ along the motion ($\theta=0$) and an enhancement of relative size $\tfrac12\beta^2$ in the transverse plane ($\theta=\pi/2$), the first glimpse of the flattening that dominates at the other end of the range.
+where $E_C = \frac{ϙ}{4\pi\epsilon d^2}$ is the Coulomb field at the same distance. There is **no term linear in $\beta$**: the field depends on the velocity only through $\beta^2$ and the fixed direction $\vec u_{\mathrm{rap}}$. The leading correction is $O(\beta^2)$, is anisotropic, and sits entirely in the magnitude — the direction is already the radial direction at every $\beta$. It is a suppression of relative size $\beta^2$ along the motion ($\theta=0$) and an enhancement of relative size $\tfrac12\beta^2$ in the transverse plane ($\theta=\pi/2$), the first glimpse of the flattening that dominates at the other end of the range.
 
 **Evidence.** The maximum relative deviation from Coulomb over the sphere was computed exactly, and at $\beta = 0.1,\,0.01,\,0.001$ it equalled $\beta^2$ to six decimals, attained at $\theta=0$; the transverse value was $1+\tfrac12\beta^2+O(\beta^4)$ (e.g. $1.005038$ at $\beta=0.1$). The direction test $|\vec E\times\vec d| = 0$ held for every $\beta$, not only in the limit, and the retarded offset $\beta R$ vanished as $\beta\to0$. This limit is the familiar static anchor and therefore the check a reader reaches for first; by itself it could not distinguish the closed form from any other expression with the same static limit, which is why Problem 4 and Problem 5 are checked as well.
 
@@ -304,7 +304,7 @@ because $\tilde U^{\natural}_{\vec v_b} = \tilde U_{\vec v_b}^{-1}$ for a unit-n
 
 Now let the charge move with velocity $\vec v = \vec v_b$ in the lab, and let $\vec d$ be the lab separation from its present position. In the rest frame $\mathcal O_2$, where the charge is permanently at rest at the origin, the field is the static Coulomb field. The lab separation transforms to the rest-frame separation
 $$
-\vec d_2 = \gamma\,d_\parallel\,\vec u_v + \vec d_\perp,
+\vec d_2 = \gamma\,d_\parallel\,\vec u_{\mathrm{rap}} + \vec d_\perp,
 \qquad
 d_2 = \sqrt{\gamma^2d_\parallel^2+d_\perp^2} = \gamma D :
 $$
@@ -358,13 +358,13 @@ $$
 \qquad
 \tilde{F}^2 = I_1 + 2ic\,I_2 = I_1 > 0\;}.
 $$
-The field is of electric type, is **not** null, and is not a zero divisor: $\langle\tilde{F}\rangle_{\natural}\neq0$ and $\tilde{F}^2\neq0$. It therefore carries no radiation, in agreement with $d\vec\beta/dt'_{\mathrm{ret}}=0$; the contrast with the parent's acceleration field, whose $\tilde{F}_a$ *is* a zero divisor, is exact.
+The field is of electric type, is **not** null, and is not a zero divisor: $\langle\tilde{F}\rangle_{\natural}\neq0$ and $\tilde{F}^2\neq0$. It therefore carries no radiation, in agreement with $d\vec v/dt'_{\mathrm{ret}}=0$; the contrast with the parent's acceleration field, whose $\tilde{F}_a$ *is* a zero divisor, is exact.
 
 **Evidence.** (a) The three checks just listed gave $2.1\times10^{-17}$ (rotor boost), the exact $\beta^2$ law of Problem 3, and the exact $\gamma$ and $1/\gamma^2$ laws of Problem 4. (b) The ratio $|\vec E|/|\vec E_{C,\text{present}}| = \Lambda(\theta)$ was computed at $\beta=0.5,0.9,0.99$: at $\beta=0.9$ it was $0.190$ along the motion, $0.267$ at $30^\circ$, $0.773$ at $60^\circ$, and $2.294=\gamma$ transverse; at $\beta=0.99$ it was $0.0199$, $0.0303$, $0.1459$, and $7.089$. (c) Over thirty random uniform worldlines, $|I_1-(\vec u_R\cdot\vec E)^2| \le 1.7\times10^{-18}$, $|I_2|\le 4.1\times10^{-20}$, and $|\langle\tilde{F}\rangle_{\natural}+I_1| \le 8.7\times10^{-19}$; $\tilde{F}^2$ was nonzero (of order $10^{-3}$ in the sample), so the field is not a zero divisor.
 
 ## What the Uniform Case Adds, and What It Leaves Open
 
-**What it adds.** The uniform case turns the parent's implicit retarded construction into explicit algebra. The retarded position is available in closed form, and the identity $\vec u_R-\vec\beta = \vec d/R$ shows *why* the parent's velocity field can be written about the present position at all: the retarded combination that appears in the numerator is always parallel to the present separation, while the denominator collapses to $D=\sqrt{d_\parallel^2+d_\perp^2/\gamma^2}$. The resulting closed form is exactly the boost of the Coulomb field, so the parent's remark that the uniformly moving field is "equivalently ... obtained by applying the boost rotor" is confirmed as an exact statement, with the similarity law doing the work. The two limits are then checked independently, and the ultrarelativistic pancake is made quantitative.
+**What it adds.** The uniform case turns the parent's implicit retarded construction into explicit algebra. The retarded position is available in closed form, and the identity $\vec u_R-\vec v = \vec d/R$ shows *why* the parent's velocity field can be written about the present position at all: the retarded combination that appears in the numerator is always parallel to the present separation, while the denominator collapses to $D=\sqrt{d_\parallel^2+d_\perp^2/\gamma^2}$. The resulting closed form is exactly the boost of the Coulomb field, so the parent's remark that the uniformly moving field is "equivalently ... obtained by applying the boost rotor" is confirmed as an exact statement, with the similarity law doing the work. The two limits are then checked independently, and the ultrarelativistic pancake is made quantitative.
 
 **What it leaves open, recorded rather than closed.**
 
@@ -376,12 +376,12 @@ The field is of electric type, is **not** null, and is not a zero divisor: $\lan
 
 ## Checks
 
-1. **The retarded separation.** $\vec R=\vec d+\vec\beta R$ with $\vec d$ the present separation, exactly, because the charge has travelled $\vec\beta R$ since emission.
-2. **The quadratic.** $R^2=|\vec d+\vec\beta R|^2=d^2+2\beta d_\parallel R+\beta^2R^2$ rearranges to $(1-\beta^2)R^2-2\beta d_\parallel R-d^2=0$.
+1. **The retarded separation.** $\vec R=\vec d+\vec v R$ with $\vec d$ the present separation, exactly, because the charge has travelled $\vec v R$ since emission.
+2. **The quadratic.** $R^2=|\vec d+\vec v R|^2=d^2+2\beta d_\parallel R+\beta^2R^2$ rearranges to $(1-\beta^2)R^2-2\beta d_\parallel R-d^2=0$.
 3. **The root.** $R=(\beta d_\parallel\pm\sqrt{\beta^2d_\parallel^2+(1-\beta^2)d^2})/(1-\beta^2)$, and since $\sqrt{\beta^2d_\parallel^2+(1-\beta^2)d^2}\ge\beta|d_\parallel|\ge\beta d_\parallel$ the minus branch is non-positive.
 4. **The denominator.** $D=R(1-\beta^2)-\beta d_\parallel=\sqrt{\beta^2d_\parallel^2+(1-\beta^2)d^2}=\sqrt{d_\parallel^2+(1-\beta^2)d_\perp^2}=\sqrt{d_\parallel^2+d_\perp^2/\gamma^2}$.
-5. **The present-direction identities.** $\vec u_R-\vec\beta=(\vec R-R\vec\beta)/R=\vec d/R$, and $\vec u_R\cdot\vec d=d^2/R+\beta d_\parallel=D$ by the quadratic.
-6. **The closed field.** $\vec E_v=(ϙ/4\pi\epsilon)(1-\beta^2)\vec d/(\kappa^3R^3)=ϙ(1-\beta^2)\vec d/(4\pi\epsilon D^3)$, parallel to $\vec d$; then $\vec u_R\times\vec E=\vec d\times\vec E/R+\vec\beta\times\vec E=\vec\beta\times\vec E$, so $\vec B=\vec u_R\times\vec E/c=\vec v\times\vec E/c^2$.
+5. **The present-direction identities.** $\vec u_R-\vec v=(\vec R-R\vec v)/R=\vec d/R$, and $\vec u_R\cdot\vec d=d^2/R+\beta d_\parallel=D$ by the quadratic.
+6. **The closed field.** $\vec E_v=(ϙ/4\pi\epsilon)(1-\beta^2)\vec d/(\kappa^3R^3)=ϙ(1-\beta^2)\vec d/(4\pi\epsilon D^3)$, parallel to $\vec d$; then $\vec u_R\times\vec E=\vec d\times\vec E/R+\vec v\times\vec E=\vec v\times\vec E$, so $\vec B=\vec u_R\times\vec E/c=\vec v\times\vec E/c^2$.
 7. **The Heaviside ellipsoid.** $\vec u_R\cdot\vec E=ϙ(1-\beta^2)/(4\pi\epsilon D^2)$, and $D=d\sqrt{\cos^2\theta+\sin^2\theta/\gamma^2}$ makes $|\vec E|=(ϙ/4\pi\epsilon)(1-\beta^2)/(d^2(\cos^2\theta+\sin^2\theta/\gamma^2)^{3/2})$; the constant-$D$ surfaces $d_\parallel^2+d_\perp^2/\gamma^2=D_0^2$ have semiaxes $D_0$ and $\gamma D_0$.
 8. **The electric type.** $I_1=\vec E^2-c^2\vec B^2=(\vec u_R\cdot\vec E)^2>0$ and $I_2=\vec E\cdot\vec B=0$, so $\langle\tilde F\rangle_{\natural}=-I_1\neq0$ and $\tilde F^2\neq0$: not a radiation field.
 9. **The Coulomb limit.** $\beta\to0$ gives $D\to d$, $\vec E\to(ϙ/4\pi\epsilon)\vec u_d/d^2$, $\vec B\to0$, and $R\to d$ with the offset $\beta R\to0$.
@@ -389,22 +389,22 @@ The field is of electric type, is **not** null, and is not a zero divisor: $\lan
 11. **The transverse enhancement.** At $\theta=\pi/2$ the factor is $1/(\gamma^2(1-\beta^2)^{3/2})=1/(\gamma^2\gamma^{-3})=\gamma$; at $\theta=0$ it is $1/\gamma^2$.
 12. **The pancake width.** The half-maximum condition gives $\delta_{1/2}^2=(2^{2/3}-1)/\gamma^2$, that is $\delta_{1/2}\approx0.766/\gamma$.
 13. **The longitudinal maximum.** $|E_\parallel|$ peaks at $|d_\parallel|=b/(\sqrt2\gamma)$ with $\max|E_\parallel|=(ϙ/4\pi\epsilon b^2)/(\sqrt2(3/2)^{3/2})=0.3849\,ϙ/(4\pi\epsilon b^2)$, a factor $0.3849/\gamma$ below the transverse peak.
-14. **The representative case.** $\vec\beta=0.9(1,1,1)/\sqrt3$, $r'_t=3$, $(r_x,r_y,r_z)=(2,-1.3,0.7)$: $d=3.0175$, $R=2.362563$, $\kappa=0.910632$, $D=R\kappa=2.151426$, and $\beta R=0.9\cdot2.362563=2.1263$, some $70\%$ of $d$.
+14. **The representative case.** $\vec v=0.9(1,1,1)/\sqrt3$, $r'_t=3$, $(r_x,r_y,r_z)=(2,-1.3,0.7)$: $d=3.0175$, $R=2.362563$, $\kappa=0.910632$, $D=R\kappa=2.151426$, and $\beta R=0.9\cdot2.362563=2.1263$, some $70\%$ of $d$.
 
 ## Summary
 
-The field of a charge in uniform motion is the exactly solvable case of the parent's Liénard–Wiechert problem, and the reason it is solvable is that the retarded position is available in closed form. With $R = c(t'-t'_{\mathrm{ret}})$ and the present separation $\vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z)$, the identity $\vec R = \vec d+\vec\beta R$ gives the quadratic $(1-\beta^2)R^2-2\beta d_\parallel R-d^2=0$, whose physical root is the plus branch; from it follow
+The field of a charge in uniform motion is the exactly solvable case of the parent's Liénard–Wiechert problem, and the reason it is solvable is that the retarded position is available in closed form. With $R = c(t'-t'_{\mathrm{ret}})$ and the present separation $\vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z)$, the identity $\vec R = \vec d+\vec v R$ gives the quadratic $(1-\beta^2)R^2-2\beta d_\parallel R-d^2=0$, whose physical root is the plus branch; from it follow
 $$
 D = R\kappa = \sqrt{d_\parallel^2+(1-\beta^2)d_\perp^2}
 \qquad\text{and}\qquad
-\vec u_R-\vec\beta = \frac{\vec d}{R},
+\vec u_R-\vec v = \frac{\vec d}{R},
 \qquad
 \vec u_R\cdot\vec d = D .
 $$
 The second of these is the key: the retarded combination in the numerator of the parent's velocity field is **parallel to the present separation**, so the field can be written entirely in terms of $\vec d$. Substituting into the parent's $\vec E_v$ gives the Heaviside ellipsoid field
 $$
 \boxed{\;
-\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{\left(d_\parallel^2+d_\perp^2/\gamma^2\right)^{3/2}},
+\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2+d_\perp^2/\gamma^2\right)^{3/2}},
 \qquad
 \vec B = \vec v\times\vec E\;},
 $$
@@ -433,13 +433,13 @@ Two things are recorded rather than closed. The first is a clarification: "purel
 | $ϙ$, $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$, $\vec v(t')$ | Charge, worldline, coordinate velocity |
 | $t'_{\mathrm{ret}} = t' - R/c$ | Retarded time (defined implicitly) |
 | $\vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}})$, $R = \lvert\vec R\rvert$, $\vec u_R = \vec R/R$ | Retarded separation, its length and direction |
-| $\vec\beta = \vec v$ | Coordinate velocity over $c$ (constant in this exercise) |
-| $\kappa = 1-\vec u_R\cdot\vec\beta$, $D = R\kappa$ | Retarded denominator (inherited) |
+| $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ | Coordinate velocity over $c$ (constant in this exercise) |
+| $\kappa = 1-\vec u_R\cdot\vec v$, $D = R\kappa$ | Retarded denominator (inherited) |
 | $\vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z)$, $d = \lvert\vec d\rvert$, $\vec u_d = \vec d/d$ | Present separation from the charge's present position |
-| $\vec u_v = \vec v/v$, $d_\parallel = \vec u_v\cdot\vec d$, $\vec d_\perp = \vec d-d_\parallel\vec u_v$, $d_\perp^2 = d^2-d_\parallel^2$ | Unit vector along the motion; components parallel and perpendicular to it |
+| $\vec u_{\mathrm{rap}} = \vec v/v$, $d_\parallel = \vec u_{\mathrm{rap}}\cdot\vec d$, $\vec d_\perp = \vec d-d_\parallel\vec u_{\mathrm{rap}}$, $d_\perp^2 = d^2-d_\parallel^2$ | Unit vector along the motion; components parallel and perpendicular to it |
 | $D = \sqrt{d_\parallel^2+(1-\beta^2)d_\perp^2} = \sqrt{d_\parallel^2+d_\perp^2/\gamma^2}$ | Retarded denominator in closed form |
 | $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor of the (constant) velocity, read from the rapidity |
-| $\vec u_R-\vec\beta = \vec d/R$, $\vec u_R\cdot\vec d = D$ | Present-position identities of Problem 1 |
+| $\vec u_R-\vec v = \vec d/R$, $\vec u_R\cdot\vec d = D$ | Present-position identities of Problem 1 |
 | $\vec E, \vec B$ | Electric field and magnetic induction; $\vec B = \vec v\times\vec E/c^2$ |
 | $I_1 = \vec E^2-c^2\vec B^2$, $I_2 = \vec E\cdot\vec B$ | Field invariants |
 | $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$, $\tanh\theta_{\mathrm{bst}} = v_b$ | Boost rotor; carries the lab to the frame moving with $+\vec v_b$ |

@@ -150,11 +150,11 @@ $$
 \lvert\vec u_{s,\perp}\rvert=\lvert\cos\theta_{\mathrm{rot}}\rvert.
 $$
 
-Checked on three sector elements. At $\theta_{\mathrm{rot}}=0.5$ the spin is $(0.4794,0,0.8776)$ and $\vec u_s\cdot\vec u_v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ and $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ and $+0.909297$. The values are $\sin\theta_{\mathrm{rot}}$ in each case.
+Checked on three sector elements. At $\theta_{\mathrm{rot}}=0.5$ the spin is $(0.4794,0,0.8776)$ and $\vec u_s\cdot\vec u_{\mathrm{rap}}=+0.479426$; at $\pi/2$ it is $(1,0,0)$ and $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ and $+0.909297$. The values are $\sin\theta_{\mathrm{rot}}$ in each case.
 
 **So the sector's fully helical state is at $\gamma=3$ and not at the speed of light.** At $\theta_{\mathrm{rot}}=\pi/2$ the spin is entirely along the motion and the speed is $0.9428$. That is the article's sharpest physical statement: on this sector the maximum helicity is attained at a definite subluminal speed, because higher speeds belong to larger spin angles whose spin is turning back out of alignment.
 
-The general configuration has the same structure with a different projection. Without $\vec e_z\perp\vec u_{\mathrm r}$ the helicity is $\cos\theta_{\mathrm{rot}}(\vec e_z\cdot\vec u_v)+\sin\theta_{\mathrm{rot}}((\vec u_{\mathrm r}\times\vec e_z)\cdot\vec u_v)$, so the two terms are weighted by the frame's orientation and the maximum is not attained at $\pi/2$. The lock on the speed is unaffected, because it does not involve the declared axis.
+The general configuration has the same structure with a different projection. Without $\vec e_z\perp\vec u_{\mathrm r}$ the helicity is $\cos\theta_{\mathrm{rot}}(\vec e_z\cdot\vec u_{\mathrm{rap}})+\sin\theta_{\mathrm{rot}}((\vec u_{\mathrm r}\times\vec e_z)\cdot\vec u_{\mathrm{rap}})$, so the two terms are weighted by the frame's orientation and the maximum is not attained at $\pi/2$. The lock on the speed is unaffected, because it does not involve the declared axis.
 
 ## The Antipode
 

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-path-integral-and-the-proca-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## Introduction
 
 *The Path Integral and the Proca Equation in Biquaternionic Form* defines the functional integral over the anti-Hermitian configurations, splits its operator, and computes its determinant. This article substitutes the polar word of the material sector into that integral and asks where each object lands.

@@ -7,6 +7,8 @@
 
 **Symbols:** $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ with Hermitian sector $\mathbb B_\Psi$ and anti-Hermitian sector $\mathbb B_\Phi$; $\tilde\varpi_\Psi$ a bipartite non-separable state on $\mathcal H_A\otimes\mathcal H_B$; $\tilde Q$ a $*$-unitary element with $\tilde Q\tilde Q^{*}=e_t$; $\tilde\Pi_{\mathrm{id}}$ an idempotent with $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$; $p(i,j)$ joint outcome probability; $p(j\mid k)$ conditional probability given filter setting $k$; $W_{ij}=\langle E_i^{*}E_j\rangle$ the coherence matrix of a classical field with components $E_i$; $\vec a,\vec b$ unit measurement directions; $L\nu_\Phi$ the count of wavelengths across the apparatus.
 
+The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
+
 ## The Load-Bearing Ideas
 
 ### 1. The criterion, and what it is not

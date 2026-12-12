@@ -7,6 +7,8 @@
 
 **Symbols:** the Proca action $S=\int d^{4}\varrho\{\frac12\sum_\imath\varepsilon_\imath(\partial_\imath\varrho)^{2}-\frac12 4\pi^{2}\nu_m^{2}\varrho^{2}+\text{(the frame's terms)}\}$, with $\varrho$ the real amplitude, $\varepsilon_\imath$ the metric signs of the material sector, $\nu_m=m$ the mass wave number, $\tilde A_\Phi=\varepsilon i\varrho\tilde U$ the timelike branch's word with $\tilde U$ the frame; $\Box_\Phi$ the d'Alembertian; $\mathrm{Sc}$ the scalar part, $\tilde\nabla_\Phi$ the gradient; $\vec E,\vec B$ the chart's fields, $\mathcal H$ the energy density; $\epsilon$ and $\delta$ the small parameters of the other families; $\omega$ the temporal frequency, $\vec\nu_\Phi$ the momentum wave number.
 
+The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
+
 ## The Load-Bearing Ideas
 
 ### 1. Three blocks, no hierarchy

@@ -23,7 +23,7 @@ Ten: the symmetric $h_{\imath\jmath}$ has $\frac12\cdot4\cdot5=10$ independent c
 
 ### 4. The two polarisations, and the curvature they carry
 
-A vacuum plane wave is $h_{\imath\jmath}=A_{\imath\jmath}\cos(2\pi\nu_{\Phi,k}x_\imath)$ with $-4\pi^{2}\nu'^{2}_t+4\pi^{2}\nu_{\Phi x}^{2}+4\pi^{2}\nu_{\Phi y}^{2}+4\pi^{2}\nu_{\Phi z}^{2}=0$; the residual redundancy puts it in transverse-traceless form, $-2\pi\nu'_tA_{0\jmath}+k_1A_{1\jmath}+k_2A_{2\jmath}+k_3A_{3\jmath}=0$ and $-A_{00}+A_{11}+A_{22}+A_{33}=0$, with $A_{t\imath}=0$. The two amplitudes are the plus $A_{xx}=-A_{yy}\neq0$ and the cross $A_{xy}=A_{yx}\neq0$, all other components zero — a two-parameter family related by a rotation through $45^\circ$ in the transverse plane, and transversality and tracelessness are checked, not assumed. The curvature is nonzero, so the wave is not pure gradient: for the plus amplitude $R_{txtx}=-R_{tyty}=(\omega^{2}/2)\cos(\omega(r_z-r'_t))$ and $R_{tztz}=0$, for the cross $R_{txty}=R_{txyz}=(\omega^{2}/2)\cos(\omega(r_z-r'_t))$ and $R_{txtx}=R_{tyty}=R_{tztz}=0$; in both cases $\mathrm{Ric}_{\imath\jmath}=0$ and $\mathrm{Riem}_{\imath\jmath\rho\sigma}\neq0$. The components with two timelike indices are what a local observer measures as tidal stretching; because the vacuum equations force the Ricci part to vanish at linear order, the invariant content of a wave is its Weyl part.
+A vacuum plane wave is $h_{\imath\jmath}=A_{\imath\jmath}\cos(2\pi\nu_{\Phi,k}x_\imath)$ with $-4\pi^{2}\nu'^{2}_t+4\pi^{2}\nu_{\Phi x}^{2}+4\pi^{2}\nu_{\Phi y}^{2}+4\pi^{2}\nu_{\Phi z}^{2}=0$; the residual redundancy puts it in transverse-traceless form, $-2\pi\nu'_tA_{0\jmath}+k_1A_{1\jmath}+k_2A_{2\jmath}+k_3A_{3\jmath}=0$ and $-A_{00}+A_{11}+A_{22}+A_{33}=0$, with $A_{t\imath}=0$. The two amplitudes are the plus $A_{xx}=-A_{yy}\neq0$ and the cross $A_{xy}=A_{yx}\neq0$, all other components zero — a two-parameter family related by a rotation through $45^\circ$ in the transverse plane, and transversality and tracelessness are checked, not assumed. The curvature is nonzero, so the wave is not pure gradient: for the plus amplitude $R_{txtx}=-R_{tyty}=(\omega^{2}/2)\cos(\omega(r_z-r'_t))$ and $R_{tztz}=0$, for the cross $R_{txty}=R_{txyz}=(\omega^{2}/2)\cos(\omega(r_z-r'_t))$ and $R_{txtx}=R_{tyty}=R_{tztz}=0$; in both cases $\mathrm{Ric}_{\imath\jmath}=0$ and $\mathrm{Riem}_{\imath\jmath\rho\sigma}\neq0$. The components with two timelike indices are what a local observer measures as tidal stretching; because the vacuum equations force the Ricci part to vanish at linear order, the invariant content of a wave is its trace-free part.
 
 ### 5. The quadrupole formula, and the framework's reach
 
@@ -38,7 +38,7 @@ It does not derive linearised general relativity from the algebra: no action, no
 1. The trace-reversed perturbation obeys $\Box_\Phi\bar h_{\imath\jmath}=-16\pi GT_{\imath\jmath}$, carried exactly by a trace-reversed frame perturbation.
 2. The harmonic condition leaves a residual redundancy of four functions satisfying $\Box_\Phi\zeta_\jmath=0$.
 3. The count runs $10\to6\to2$, confirmed by the transverse-traceless tensor count and by the $\pm2$ helicities.
-4. The two polarisations, plus and cross, solve the vacuum equation with vanishing Ricci and nonzero Riemann curvature, whose invariant content is the Weyl part.
+4. The two polarisations, plus and cross, solve the vacuum equation with vanishing Ricci and nonzero Riemann curvature, whose invariant content is the trace-free part.
 5. The quadrupole power agrees with the standard binary result, while the framework supplies the operator and carrier but not the dynamics or the $6\to2$ reduction.
 
 ## One-Sentence Version
@@ -47,6 +47,6 @@ Gravitational radiation transcribes faithfully into the biquaternion framework �
 
 ## What This Simplification Omits
 
-- The explicit gauge-transformed components of $\bar h$; the Weyl-tensor definition; the seven open questions; the notation table and further reading.
+- The explicit gauge-transformed components of $\bar h$; the definition of the trace-free curvature; the seven open questions; the notation table and further reading.
 
 Kept: the claim; the symbol list; the trace reversal, wave equation and frame carrier; the harmonic condition, its residual redundancy and the plane-wave case; the count with both checks and both cautions; the two polarisations with their curvatures; the quadrupole formula, the binary check and both powers; the framework's reach and its $6\to2$ gap; every non-claim.

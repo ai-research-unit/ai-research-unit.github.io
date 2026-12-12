@@ -14,10 +14,10 @@ With $\delta=\operatorname{diag}(1,-1,-1,-1)$ and $s^{2}(x)=x^{\mathsf T}\delta 
 ### 2. Every element is a boost times a rotation, and the product is not a product of groups
 
 $$
-\Lambda=\Lambda_{\mathrm b}(\vec\beta)\,\Lambda_{\mathrm{rot}}(\vec u_n,\theta),\qquad \beta=\tanh w,\quad\gamma=\cosh w,
+\Lambda=\Lambda_{\mathrm b}(\vec\theta_{\mathrm{rap}})\,\Lambda_{\mathrm{rot}}(\vec u_n,\theta),\qquad \beta=\tanh w,\quad\gamma=\cosh w,
 $$
 
-and the parameters are unique: the first column is $(\gamma,-\gamma\vec\beta)$, so $\vec\beta$ is read off, and what remains after the boost is removed fixes the time axis and is a rotation — a frame is fixed by the velocity of the observer and the orientation of the observer's axes, and by nothing else. The parameter of a rotation is periodic and bounded, the parameter of a boost is not, so two collinear boosts of rapidities $w_1$ and $w_2$ compose to rapidity $w_1+w_2$ (the addition theorem of the hyperbolic tangent), and the rotations form a compact set while the boosts do not. This is not $\mathrm{Boost}\times\mathrm{SU}(2)$: two boosts about different axes compose to a boost *and* a rotation, so the boosts are not closed and only the set of elements is a product. The half-angle enters every boost, with $\cosh\tfrac w2=\sqrt{(\gamma+1)/2}$ and $\sinh\tfrac w2=\sqrt{(\gamma-1)/2}$; at $\beta=0.6$, $\gamma=1.25$, $w=0.693147$ and $\cosh\tfrac w2=1.060660$.
+and the parameters are unique: the first column is $(\gamma,-\gamma\vec v)$, so $\vec v$ is read off, and what remains after the boost is removed fixes the time axis and is a rotation — a frame is fixed by the velocity of the observer and the orientation of the observer's axes, and by nothing else. The parameter of a rotation is periodic and bounded, the parameter of a boost is not, so two collinear boosts of rapidities $w_1$ and $w_2$ compose to rapidity $w_1+w_2$ (the addition theorem of the hyperbolic tangent), and the rotations form a compact set while the boosts do not. This is not $\mathrm{Boost}\times\mathrm{SU}(2)$: two boosts about different axes compose to a boost *and* a rotation, so the boosts are not closed and only the set of elements is a product. The half-angle enters every boost, with $\cosh\tfrac w2=\sqrt{(\gamma+1)/2}$ and $\sinh\tfrac w2=\sqrt{(\gamma-1)/2}$; at $\beta=0.6$, $\gamma=1.25$, $w=0.693147$ and $\cosh\tfrac w2=1.060660$.
 
 ### 3. In the algebra the interval is preserved by multiplicativity, not by imposition
 

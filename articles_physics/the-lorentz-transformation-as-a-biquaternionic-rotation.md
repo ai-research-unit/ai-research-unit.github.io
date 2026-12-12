@@ -257,7 +257,7 @@ $$
 \tilde U_{\Psi,\mathrm b}^2 = \exp\!\left(\theta_{\mathrm{bst}}\,i\vec u_{\mathrm b}\right) = \cosh\theta_{\mathrm{bst}} + i\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b} = \gamma + i\gamma\vec v,
 $$
 
-where the identification $\vec u_{\mathrm b} = \vec u_v$ (boost direction aligned with particle velocity) and the relations $\cosh\theta_{\mathrm{bst}} = \gamma$, $\sinh\theta_{\mathrm{bst}} = \gamma v$ have been used.
+where the identification $\vec u_{\mathrm b} = \vec u_{\mathrm{rap}}$ (boost direction aligned with particle velocity) and the relations $\cosh\theta_{\mathrm{bst}} = \gamma$, $\sinh\theta_{\mathrm{bst}} = \gamma v$ have been used.
 
 Comparing the two expressions,
 

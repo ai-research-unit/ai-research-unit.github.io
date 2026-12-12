@@ -16,7 +16,7 @@ What the second order changes against the first-order family, in one paragraph. 
 A second parameter appears, and it is not the first. $\epsilon=1/(2\pi\nu_{\Phi}L)$ measures the scale's gradient against the phase's. But the mass shell is a relation among quantities of size $m$, and the shift produced by the quantum potential can be measured against that too, which gives
 
 $$
-\delta=\frac{1}{2\pi\nu_mL}=\frac{1}{2\pi mL}=\epsilon\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\epsilon\,\gamma\beta ,
+\delta=\frac{1}{2\pi\nu_mL}=\frac{1}{2\pi mL}=\epsilon\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\epsilon\,\gamma\beta=\epsilon\sinh\theta_{\mathrm{rap}} ,
 $$
 
 the Compton wavelength over the length on which the scale varies. **$\delta\ll1$ says the amplitude varies slowly on the Compton scale**, and that is the one-particle precondition: the region must be large against the length at which pairs are made.

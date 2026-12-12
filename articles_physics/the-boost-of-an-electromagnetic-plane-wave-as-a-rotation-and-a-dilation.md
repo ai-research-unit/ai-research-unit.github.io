@@ -15,7 +15,7 @@ $$
 \langle\tilde P_{\Phi}\rangle_{\natural} = 0 ,
 $$
 
-which is the four-wavevector $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ of the plane-wave exercise written with $2\pi\vec\nu_\Phi = \omega\vec u_\Phi$. The claim is that for a boost with Lorentz rotor $\tilde U_{\Psi,\mathrm b} = \cosh\frac{w}{2} + i\sinh\frac{w}{2}\vec u$ (Hermitian, of unit norm, $w$ the rapidity and $\vec u$ the boost direction) there is a **unit real quaternion** $\tilde{u}$ and a positive scalar $\exp(d)$ for which
+which is the four-wavevector $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ of the plane-wave exercise written with $2\pi\vec\nu_\Phi = \omega\vec u_\Phi$. The claim is that for a boost with Lorentz rotor $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ (Hermitian, of unit norm, $\theta_{\mathrm{rap}}$ the rapidity and $\vec u_{\mathrm b}$ the boost direction) there is a **unit real quaternion** $\tilde{u}$ and a positive scalar $\exp(d)$ for which
 
 $$
 \tilde P_{\Phi,2} \;=\; \tilde U_{\Psi,\mathrm b}\,\tilde P_{\Phi}\,\tilde U_{\Psi,\mathrm b}^{*} \;=\; \exp(d)\,\tilde{u}\,\tilde P_{\Phi}\,\tilde{u}^{*},
@@ -68,102 +68,102 @@ is idempotent, $\tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}}$, and Hermit
 
 ## The Boost of the Null Wave Element
 
-Let $\tilde U_{\Psi,\mathrm b} = \cosh\frac{w}{2} + i\sinh\frac{w}{2}\vec u$ be the boost rotor, so that $\tilde U_{\Psi,\mathrm b}$ is Hermitian ($\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$), $\tilde U_{\Psi,\mathrm b}^{\natural} = \tilde U_{\Psi,\mathrm b}^{-1} = \cosh\frac{w}{2} - i\sinh\frac{w}{2}\vec u$, and $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = e_t$ (*The Lorentz Transformation as a Biquaternionic Rotation*). The pacwoman lemma turns the product of the rotor with the null element into a product of a *dilation–rotation factor* with the same null element.
+Let $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ be the boost rotor, so that $\tilde U_{\Psi,\mathrm b}$ is Hermitian ($\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$), $\tilde U_{\Psi,\mathrm b}^{\natural} = \tilde U_{\Psi,\mathrm b}^{-1} = \cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$, and $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = e_t$ (*The Lorentz Transformation as a Biquaternionic Rotation*). The pacwoman lemma turns the product of the rotor with the null element into a product of a *dilation–rotation factor* with the same null element.
 
-**Proposition (the factorisation).** For every unit real $\vec u$ and $\vec u_\Phi$,
+**Proposition (the factorisation).** For every unit real $\vec u_{\mathrm b}$ and $\vec u_\Phi$,
 
 $$
-\tilde U_{\Psi,\mathrm b}\left(i + \vec u_\Phi\right) \;=\; \left(\cosh\frac{w}{2} + \sinh\frac{w}{2}\,\vec u\vec u_\Phi\right)\left(i + \vec u_\Phi\right).
+\tilde U_{\Psi,\mathrm b}\left(i + \vec u_\Phi\right) \;=\; \left(\cosh\frac{\theta_{\mathrm{rap}}}{2} + \sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\vec u_\Phi\right)\left(i + \vec u_\Phi\right).
 $$
 
 **Proof.** Expand the left side,
 
 $$
 \tilde U_{\Psi,\mathrm b}\left(i + \vec u_\Phi\right)
-= \cosh\frac{w}{2}\left(i + \vec u_\Phi\right) + i\sinh\frac{w}{2}\,\vec u\left(i + \vec u_\Phi\right).
+= \cosh\frac{\theta_{\mathrm{rap}}}{2}\left(i + \vec u_\Phi\right) + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\left(i + \vec u_\Phi\right).
 $$
 
 In the second term the centrality of $i$ and the lemma in the form $i(i+\vec u_\Phi) = \vec u_\Phi(i+\vec u_\Phi)$ give
 
 $$
-i\,\vec u\left(i + \vec u_\Phi\right)
-= \vec u\, i\left(i + \vec u_\Phi\right)
-= \vec u\,\vec u_\Phi\left(i + \vec u_\Phi\right),
+i\,\vec u_{\mathrm b}\left(i + \vec u_\Phi\right)
+= \vec u_{\mathrm b}\, i\left(i + \vec u_\Phi\right)
+= \vec u_{\mathrm b}\,\vec u_\Phi\left(i + \vec u_\Phi\right),
 $$
 
 so that the two terms carry a common factor $i+\vec u_\Phi$:
 
 $$
 \tilde U_{\Psi,\mathrm b}\left(i + \vec u_\Phi\right)
-= \left(\cosh\frac{w}{2} + \sinh\frac{w}{2}\,\vec u\vec u_\Phi\right)\left(i + \vec u_\Phi\right).
+= \left(\cosh\frac{\theta_{\mathrm{rap}}}{2} + \sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\vec u_\Phi\right)\left(i + \vec u_\Phi\right).
 $$
 
 The point of the proposition is that the factor
 
 $$
-\tilde{D} \;=\; \cosh\frac{w}{2} + \sinh\frac{w}{2}\,\vec u\vec u_\Phi
+\tilde{D} \;=\; \cosh\frac{\theta_{\mathrm{rap}}}{2} + \sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\vec u_\Phi
 $$
 
-contains the null element no longer: it is a real quaternion, that is an element of $\mathbb H_{\mathbb B}$, and it is the product of the dilation and the rotation. The product $\vec u\vec u_\Phi$ of two unit real vectors is a unit real quaternion, and with the quaternion product rule $\vec q\vec\nu_\Phi = -\vec q\cdot\vec\nu_\Phi + \vec q\times\vec\nu_\Phi$ it separates into its scalar and vector parts,
+contains the null element no longer: it is a real quaternion, that is an element of $\mathbb H_{\mathbb B}$, and it is the product of the dilation and the rotation. The product $\vec u_{\mathrm b}\vec u_\Phi$ of two unit real vectors is a unit real quaternion, and with the quaternion product rule $\vec q\vec\nu_\Phi = -\vec q\cdot\vec\nu_\Phi + \vec q\times\vec\nu_\Phi$ it separates into its scalar and vector parts,
 
 $$
-\vec u\vec u_\Phi \;=\; -\cos\theta_{\mathrm{wav}}\,e_t + \vec u\times\vec u_\Phi,
+\vec u_{\mathrm b}\vec u_\Phi \;=\; -\cos\theta_{\mathrm{wav}}\,e_t + \vec u_{\mathrm b}\times\vec u_\Phi,
 \qquad
-\cos\theta_{\mathrm{wav}} = \vec u\cdot\vec u_\Phi,
+\cos\theta_{\mathrm{wav}} = \vec u_{\mathrm b}\cdot\vec u_\Phi,
 $$
 
-so that $\tilde{D} = \left(\cosh\frac{w}{2} - \sinh\frac{w}{2}\cos\theta_{\mathrm{wav}}\right)e_t + \sinh\frac{w}{2}\,\vec u\times\vec u_\Phi$ is a scalar plus a real vector, with
+so that $\tilde{D} = \left(\cosh\frac{\theta_{\mathrm{rap}}}{2} - \sinh\frac{\theta_{\mathrm{rap}}}{2}\cos\theta_{\mathrm{wav}}\right)e_t + \sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\times\vec u_\Phi$ is a scalar plus a real vector, with
 
 $$
-\tilde{D}\tilde{D}^{\natural} = \left(\cosh\frac{w}{2} - \sinh\frac{w}{2}\cos\theta_{\mathrm{wav}}\right)^2e_t + \left|\sinh\frac{w}{2}\,\vec u\times\vec u_\Phi\right|^2 e_t
-= \left(\cosh w - \sinh w\cos\theta_{\mathrm{wav}}\right)e_t ,
+\tilde{D}\tilde{D}^{\natural} = \left(\cosh\frac{\theta_{\mathrm{rap}}}{2} - \sinh\frac{\theta_{\mathrm{rap}}}{2}\cos\theta_{\mathrm{wav}}\right)^2e_t + \left|\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\times\vec u_\Phi\right|^2 e_t
+= \left(\cosh\theta_{\mathrm{rap}} - \sinh\theta_{\mathrm{rap}}\cos\theta_{\mathrm{wav}}\right)e_t ,
 $$
 
-using $|\vec u\times\vec u_\Phi|^2 = \sin^2\theta_{\mathrm{wav}}$. Every real quaternion of positive norm is a positive scalar times a unit real quaternion, and $\tilde{D} = \exp(d/2)\tilde{u}$ with
+using $|\vec u_{\mathrm b}\times\vec u_\Phi|^2 = \sin^2\theta_{\mathrm{wav}}$. Every real quaternion of positive norm is a positive scalar times a unit real quaternion, and $\tilde{D} = \exp(d/2)\tilde{u}$ with
 
 $$
-\boxed{\; \exp(d) \;=\; \cosh w - \cos\theta_{\mathrm{wav}}\,\sinh w \;},
+\boxed{\; \exp(d) \;=\; \cosh\theta_{\mathrm{rap}} - \cos\theta_{\mathrm{wav}}\,\sinh\theta_{\mathrm{rap}} \;},
 $$
 
 the relativistic Doppler factor of a wave propagating at angle $\theta_{\mathrm{wav}}$ to the boost, and $\tilde{u}$ a unit real quaternion — a rotation rotor of physical space (*Biquaternion Rotations and Lorentz Transformations*).
 
 ## The Rotation and the Dilation, Explicitly
 
-Writing $\vec u_b$ for the unit real vector along $\vec u\times\vec u_\Phi$ (when the cross product does not vanish), the rotation rotor is a rotation about the axis perpendicular to the plane of $\vec u$ and $\vec u_\Phi$,
+Writing $\vec u_b$ for the unit real vector along $\vec u_{\mathrm b}\times\vec u_\Phi$ (when the cross product does not vanish), the rotation rotor is a rotation about the axis perpendicular to the plane of $\vec u_{\mathrm b}$ and $\vec u_\Phi$,
 
 $$
 \tilde{u} \;=\; \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\,\vec u_b,
 \qquad
-\tan\frac{\theta}{2} \;=\; \frac{\sinh\frac{w}{2}\,\sin\theta_{\mathrm{wav}}}{\cosh\frac{w}{2} - \sinh\frac{w}{2}\cos\theta_{\mathrm{wav}}},
+\tan\frac{\theta}{2} \;=\; \frac{\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\sin\theta_{\mathrm{wav}}}{\cosh\frac{\theta_{\mathrm{rap}}}{2} - \sinh\frac{\theta_{\mathrm{rap}}}{2}\cos\theta_{\mathrm{wav}}},
 $$
 
-with $\sin\theta_{\mathrm{wav}} = |\vec u\times\vec u_\Phi|$ and $\theta$ the rotation angle, taken with the sense of $\vec u_b$. The formulas are read off from $\tilde{D} = \exp(d/2)\tilde{u}$ by comparing the scalar parts and the magnitudes of the vector parts.
+with $\sin\theta_{\mathrm{wav}} = |\vec u_{\mathrm b}\times\vec u_\Phi|$ and $\theta$ the rotation angle, taken with the sense of $\vec u_b$. The formulas are read off from $\tilde{D} = \exp(d/2)\tilde{u}$ by comparing the scalar parts and the magnitudes of the vector parts.
 
-The rotation acts on the propagation direction by rotating it **in the plane of $\vec u$ and $\vec u_\Phi$**, which is the algebraic form of aberration:
+The rotation acts on the propagation direction by rotating it **in the plane of $\vec u_{\mathrm b}$ and $\vec u_\Phi$**, which is the algebraic form of aberration:
 
 $$
 \tilde{u}\,\vec u_\Phi\,\tilde{u}^{*} \;=\; \cos\theta\,\vec u_\Phi - \sin\theta\,\vec u_e,
 \qquad
-\vec u_e \;=\; \frac{\vec u - \cos\theta_{\mathrm{wav}}\,\vec u_\Phi}{\sin\theta_{\mathrm{wav}}},
+\vec u_e \;=\; \frac{\vec u_{\mathrm b} - \cos\theta_{\mathrm{wav}}\,\vec u_\Phi}{\sin\theta_{\mathrm{wav}}},
 $$
 
-where $\vec u_e$ is the unit vector in the plane of $\vec u$ and $\vec u_\Phi$, perpendicular to $\vec u_\Phi$ and pointing from $\vec u_\Phi$ toward $\vec u$ — the component of $\vec u$ transverse to $\vec u_\Phi$, normalized; in particular $\vec u = \cos\theta_{\mathrm{wav}}\,\vec u_\Phi + \sin\theta_{\mathrm{wav}}\,\vec u_e$. In the transverse case $\vec u\cdot\vec u_\Phi = 0$ this reduces to the source's $\tilde{u}\vec u_\Phi\tilde{u}^{*} = \vec u_\Phi\cos\theta - \vec u\sin\theta$, and it is the general form above, not the transverse special case, that the rotation of a non-transverse ray requires.
+where $\vec u_e$ is the unit vector in the plane of $\vec u_{\mathrm b}$ and $\vec u_\Phi$, perpendicular to $\vec u_\Phi$ and pointing from $\vec u_\Phi$ toward $\vec u_{\mathrm b}$ — the component of $\vec u_{\mathrm b}$ transverse to $\vec u_\Phi$, normalized; in particular $\vec u_{\mathrm b} = \cos\theta_{\mathrm{wav}}\,\vec u_\Phi + \sin\theta_{\mathrm{wav}}\,\vec u_e$. In the transverse case $\vec u_{\mathrm b}\cdot\vec u_\Phi = 0$ this reduces to the source's $\tilde{u}\vec u_\Phi\tilde{u}^{*} = \vec u_\Phi\cos\theta - \vec u_{\mathrm b}\sin\theta$, and it is the general form above, not the transverse special case, that the rotation of a non-transverse ray requires.
 
-The sign is the one fixed by the series' boost rotor; it records that the parameter $\vec u$ of $\tilde U_{\Psi,\mathrm b}$ points opposite to the velocity, so that $\vec u_\Phi$ moves *away* from $\vec u$ and hence *toward* the velocity as $\theta$ grows. Because $\tilde{u}$ commutes with $i$, it acts on the null element $\tilde P_{\Phi}$ and on the field $\tilde{F}$ through the same two-sided operator, and since $\tilde{u}^{*} = \tilde{u}^{-1}$ the factor $\exp(d)$ is the sole change of scale. The frequency and the field amplitude therefore scale by the same number $\exp(d)$, so the intensity, quadratic in the field, scales by $\exp(2d)$ — the classical content of the statement that a boost stretches the wave train while rescaling it.
+The sign is the one fixed by the series' boost rotor; it records that the parameter $\vec u_{\mathrm b}$ of $\tilde U_{\Psi,\mathrm b}$ points opposite to the velocity, so that $\vec u_\Phi$ moves *away* from $\vec u_{\mathrm b}$ and hence *toward* the velocity as $\theta$ grows. Because $\tilde{u}$ commutes with $i$, it acts on the null element $\tilde P_{\Phi}$ and on the field $\tilde{F}$ through the same two-sided operator, and since $\tilde{u}^{*} = \tilde{u}^{-1}$ the factor $\exp(d)$ is the sole change of scale. The frequency and the field amplitude therefore scale by the same number $\exp(d)$, so the intensity, quadratic in the field, scales by $\exp(2d)$ — the classical content of the statement that a boost stretches the wave train while rescaling it.
 
-**The transverse case.** When the wave propagates perpendicular to the boost, $\vec u\cdot\vec u_\Phi = 0$, so $\cos\theta_{\mathrm{wav}} = 0$ and the formulas simplify to the ones the source exhibits:
+**The transverse case.** When the wave propagates perpendicular to the boost, $\vec u_{\mathrm b}\cdot\vec u_\Phi = 0$, so $\cos\theta_{\mathrm{wav}} = 0$ and the formulas simplify to the ones the source exhibits:
 
 $$
-\exp(d) = \cosh w = \gamma,
+\exp(d) = \cosh\theta_{\mathrm{rap}} = \gamma,
 \qquad
-\tan\frac{\theta}{2} = \tanh\frac{w}{2},
+\tan\frac{\theta}{2} = \tanh\frac{\theta_{\mathrm{rap}}}{2},
 \qquad
-\exp(d/2) = \frac{\cosh\frac{w}{2}}{\cos\frac{\theta}{2}} .
+\exp(d/2) = \frac{\cosh\frac{\theta_{\mathrm{rap}}}{2}}{\cos\frac{\theta}{2}} .
 $$
 
-The first is the **transverse Doppler** factor: a wave crossing the boost perpendicular to it is blueshifted by $\gamma$, with no first-order term. The second says the aberration drag of a transversely crossing ray by a boost of rapidity $w$ is the angle whose half-tangent is $\tanh\frac{w}{2}$, that is $\cos\theta = \operatorname{sech}w$, so the ray is dragged forward and its angle to the boost tends to $\pi/2$ as $w\to\infty$. In this case $\vec u_b = \vec u\times\vec u_\Phi$ is exactly the unit rotation axis and $\tilde{u} = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\vec u\vec u_\Phi$.
+The first is the **transverse Doppler** factor: a wave crossing the boost perpendicular to it is blueshifted by $\gamma$, with no first-order term. The second says the aberration drag of a transversely crossing ray by a boost of rapidity $\theta_{\mathrm{rap}}$ is the angle whose half-tangent is $\tanh\frac{\theta_{\mathrm{rap}}}{2}$, that is $\cos\theta = \operatorname{sech}\theta_{\mathrm{rap}}$, so the ray is dragged forward and its angle to the boost tends to $\pi/2$ as $\theta_{\mathrm{rap}}\to\infty$. In this case $\vec u_b = \vec u_{\mathrm b}\times\vec u_\Phi$ is exactly the unit rotation axis and $\tilde{u} = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\vec u_{\mathrm b}\vec u_\Phi$.
 
-**Parallel propagation.** When $\vec u\times\vec u_\Phi = 0$, the axis is undefined, $\theta = 0$ and the boost is a pure dilation: $\exp(d) = \cosh w \mp \sinh w = \exp(\mp w)$ for $\vec u_\Phi = \pm\vec u$. There is no rotation, and the wave element and field are simply rescaled.
+**Parallel propagation.** When $\vec u_{\mathrm b}\times\vec u_\Phi = 0$, the axis is undefined, $\theta = 0$ and the boost is a pure dilation: $\exp(d) = \cosh\theta_{\mathrm{rap}} \mp \sinh\theta_{\mathrm{rap}} = \exp(\mp\theta_{\mathrm{rap}})$ for $\vec u_\Phi = \pm\vec u_{\mathrm b}$. There is no rotation, and the wave element and field are simply rescaled.
 
 ## The Field Transforms the Same Way
 
@@ -183,8 +183,8 @@ Two consequences deserve recording. First, the electric and magnetic fields are 
 
 The identity turns the kinematics of a boosted wave into three interpretations of one formula:
 
-- **Frequency.** The coefficient of $i$ in $\tilde P_{\Phi,2}$ is $\exp(d)\omega = \left(\cosh w - \cos\theta_{\mathrm{wav}}\sinh w\right)\omega$. This is the relativistic Doppler factor of *Exercise: The Relativistic Doppler Effect*, recovered here as the scalar factor of the dilation.
-- **Direction.** The rotation $\tilde{u}$ carries $\vec u_\Phi$ to $\cos\theta\,\vec u_\Phi - \sin\theta\,\vec u_e$ with $\vec u_e = (\vec u-\cos\theta_{\mathrm{wav}}\,\vec u_\Phi)/\sin\theta_{\mathrm{wav}}$ the transverse direction of $\vec u$, so that $\vec u_\Phi$ is dragged toward the velocity by the angle $\theta$; in the transverse case this is the elementary form $\vec u_\Phi\cos\theta - \vec u\sin\theta$. This is aberration, recovered as the angle of the rotation.
+- **Frequency.** The coefficient of $i$ in $\tilde P_{\Phi,2}$ is $\exp(d)\omega = \left(\cosh\theta_{\mathrm{rap}} - \cos\theta_{\mathrm{wav}}\sinh\theta_{\mathrm{rap}}\right)\omega$. This is the relativistic Doppler factor of *Exercise: The Relativistic Doppler Effect*, recovered here as the scalar factor of the dilation.
+- **Direction.** The rotation $\tilde{u}$ carries $\vec u_\Phi$ to $\cos\theta\,\vec u_\Phi - \sin\theta\,\vec u_e$ with $\vec u_e = (\vec u_{\mathrm b}-\cos\theta_{\mathrm{wav}}\,\vec u_\Phi)/\sin\theta_{\mathrm{wav}}$ the transverse direction of $\vec u_{\mathrm b}$, so that $\vec u_\Phi$ is dragged toward the velocity by the angle $\theta$; in the transverse case this is the elementary form $\vec u_\Phi\cos\theta - \vec u_{\mathrm b}\sin\theta$. This is aberration, recovered as the angle of the rotation.
 - **Amplitude and polarisation.** The field is rotated by $\tilde{u}$ and scaled by $\exp(d)$, so the Poynting vector and the energy density inherit the same similarity.
 
 What the identity does **not** say is equally worth stating. The rotation $\tilde{u}$ is a rotation of physical space, not a Lorentz transformation of spacetime; the Lorentz character of the boost has been entirely absorbed into the dilation $\exp(d)$ and the rotation $\tilde{u}$, and this is possible only because the wave is null. For a massive particle the same boost cannot be so reduced: the boost of a timelike four-velocity mixes the temporal and spatial components irreducibly, and there is no dilation and rotation of three-space that reproduces it. The reduction is thus a property of light, not of the Lorentz group.
@@ -197,17 +197,17 @@ A second caution is the medium. The identity is an identity of the vacuum algebr
 1. **The pacwoman.** $\vec u_\Phi(i+\vec u_\Phi)=i\vec u_\Phi+\vec u_\Phi^2=i\vec u_\Phi-e_t=i(i+\vec u_\Phi)$, the three forms equal.
 2. **The nullity.** $\langle\tilde P_{\Phi}\rangle_{\natural}=\omega^2(i^2-\vec u_\Phi^2)=\omega^2(-1+1)=0$.
 3. **The flagpole's square.** $(e_t+i\vec u_\Phi)^2=e_t+2i\vec u_\Phi+\vec u_\Phi^2=2(e_t+i\vec u_\Phi)=2\tilde\Pi_{\mathrm{id}}$, and $\tilde\Pi_{\mathrm{id}}^2=\tfrac14(e_t+2i\vec u_\Phi+\vec u_\Phi^2)=\tilde\Pi_{\mathrm{id}}$.
-4. **The norm of the factor.** $\tilde D\tilde D^{\natural}=(\cosh\tfrac w2-\sinh\tfrac w2\cos\theta_{\mathrm{wav}})^2+\sinh^2\tfrac w2\sin^2\theta_{\mathrm{wav}}=\cosh w-\sinh w\cos\theta_{\mathrm{wav}}$, the cross terms cancelling.
-5. **The dilation.** With $\tilde D=\exp(d/2)\tilde u$ that norm is $\exp(d)=\cosh w-\sinh w\cos\theta_{\mathrm{wav}}$; transversely $\cos\theta_{\mathrm{wav}}=0$ gives $\exp(d)=\cosh w=\gamma$.
-6. **The parallel case.** $\cos\theta_{\mathrm{wav}}=\pm1$ gives $\exp(d)=\cosh w\mp\sinh w=e^{\mp w}$: no rotation, pure dilation.
-7. **The aberration.** $\tan\frac{\theta}{2}=\sinh\tfrac w2\sin\theta_{\mathrm{wav}}/(\cosh\tfrac w2-\sinh\tfrac w2\cos\theta_{\mathrm{wav}})$, which at $\cos\theta_{\mathrm{wav}}=0$ is $\tanh\frac w2$.
-8. **The angle's cosine.** $\tan\frac{\theta}{2}=\tanh\frac w2$ gives $\cos\theta=(1-\tanh^2\tfrac w2)/(1+\tanh^2\tfrac w2)=\operatorname{sech}w$, with $\sin\theta=\tanh w$.
-9. **The half-dilation.** Transversely $e^{d/2}\cos\frac{\theta}{2}=\cosh\frac w2$, so $\exp(d/2)=\cosh\frac w2/\cos\frac{\theta}{2}$ and $\exp(d)=\cosh w$.
-10. **The product rule.** $\vec u\vec u_\Phi=-\cos\theta_{\mathrm{wav}}e_t+\vec u\times\vec u_\Phi$, and $|\vec u\times\vec u_\Phi|^2=\sin^2\theta_{\mathrm{wav}}$ is what carries the magnitude into (4).
-11. **The transverse direction.** $\vec u_e=(\vec u-\cos\theta_{\mathrm{wav}}\vec u_\Phi)/\sin\theta_{\mathrm{wav}}$ has norm $(1-2\cos^2\theta_{\mathrm{wav}}+\cos^2\theta_{\mathrm{wav}})^{1/2}/\sin\theta_{\mathrm{wav}}=1$ and $\vec u_e\cdot\vec u_\Phi=0$.
+4. **The norm of the factor.** $\tilde D\tilde D^{\natural}=(\cosh\tfrac{\theta_{\mathrm{rap}}}{2}-\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\cos\theta_{\mathrm{wav}})^2+\sinh^2\tfrac{\theta_{\mathrm{rap}}}{2}\sin^2\theta_{\mathrm{wav}}=\cosh\theta_{\mathrm{rap}}-\sinh\theta_{\mathrm{rap}}\cos\theta_{\mathrm{wav}}$, the cross terms cancelling.
+5. **The dilation.** With $\tilde D=\exp(d/2)\tilde u$ that norm is $\exp(d)=\cosh\theta_{\mathrm{rap}}-\sinh\theta_{\mathrm{rap}}\cos\theta_{\mathrm{wav}}$; transversely $\cos\theta_{\mathrm{wav}}=0$ gives $\exp(d)=\cosh\theta_{\mathrm{rap}}=\gamma$.
+6. **The parallel case.** $\cos\theta_{\mathrm{wav}}=\pm1$ gives $\exp(d)=\cosh\theta_{\mathrm{rap}}\mp\sinh\theta_{\mathrm{rap}}=e^{\mp\theta_{\mathrm{rap}}}$: no rotation, pure dilation.
+7. **The aberration.** $\tan\frac{\theta}{2}=\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\theta_{\mathrm{wav}}/(\cosh\tfrac{\theta_{\mathrm{rap}}}{2}-\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\cos\theta_{\mathrm{wav}})$, which at $\cos\theta_{\mathrm{wav}}=0$ is $\tanh\frac{\theta_{\mathrm{rap}}}{2}$.
+8. **The angle's cosine.** $\tan\frac{\theta}{2}=\tanh\frac{\theta_{\mathrm{rap}}}{2}$ gives $\cos\theta=(1-\tanh^2\tfrac{\theta_{\mathrm{rap}}}{2})/(1+\tanh^2\tfrac{\theta_{\mathrm{rap}}}{2})=\operatorname{sech}\theta_{\mathrm{rap}}$, with $\sin\theta=\tanh\theta_{\mathrm{rap}}$.
+9. **The half-dilation.** Transversely $e^{d/2}\cos\frac{\theta}{2}=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, so $\exp(d/2)=\cosh\frac{\theta_{\mathrm{rap}}}{2}/\cos\frac{\theta}{2}$ and $\exp(d)=\cosh\theta_{\mathrm{rap}}$.
+10. **The product rule.** $\vec u_{\mathrm b}\vec u_\Phi=-\cos\theta_{\mathrm{wav}}e_t+\vec u_{\mathrm b}\times\vec u_\Phi$, and $|\vec u_{\mathrm b}\times\vec u_\Phi|^2=\sin^2\theta_{\mathrm{wav}}$ is what carries the magnitude into (4).
+11. **The transverse direction.** $\vec u_e=(\vec u_{\mathrm b}-\cos\theta_{\mathrm{wav}}\vec u_\Phi)/\sin\theta_{\mathrm{wav}}$ has norm $(1-2\cos^2\theta_{\mathrm{wav}}+\cos^2\theta_{\mathrm{wav}})^{1/2}/\sin\theta_{\mathrm{wav}}=1$ and $\vec u_e\cdot\vec u_\Phi=0$.
 12. **The rotated direction.** $\tilde u\,\vec u_\Phi\,\tilde u^{*}=\cos\theta\,\vec u_\Phi-\sin\theta\,\vec u_e$ preserves the norm, $\cos^2\theta+\sin^2\theta=1$.
 13. **The intensity.** $\tilde F_2=\exp(d)\,\tilde u\tilde F\tilde u^{*}$ is quadratic in the field and $\tilde u$ is unitary, so the intensity scales by $\exp(2d)$ and $\langle\tilde F_2\rangle_{\natural}=\exp(2d)\langle\tilde F\rangle_{\natural}=0$.
-14. **The boost rotor.** $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=\cosh^2\frac w2-\sinh^2\frac w2=e_t$, so $\tilde U^{\natural}=\tilde U^{-1}$ and the star is not an inversion.
+14. **The boost rotor.** $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=\cosh^2\frac{\theta_{\mathrm{rap}}}{2}-\sinh^2\frac{\theta_{\mathrm{rap}}}{2}=e_t$, so $\tilde U^{\natural}=\tilde U^{-1}$ and the star is not an inversion.
 
 ## Situation in Case of a Particular Spatial Direction
 
@@ -230,20 +230,20 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 A boost of an electromagnetic plane wave is a rotation of physical space composed with a dilation, and the rotation and the dilation are the same for the wave element and for the field. The whole result rests on the **pacwoman property** of the null element, $\vec u_\Phi(i+\vec u_\Phi) = i(i+\vec u_\Phi) = (i+\vec u_\Phi)\vec u_\Phi$, which factors the boost rotor against the null element,
 
 $$
-\tilde U_{\Psi,\mathrm b}\left(i+\vec u_\Phi\right) = \left(\cosh\frac{w}{2} + \sinh\frac{w}{2}\vec u\vec u_\Phi\right)\left(i+\vec u_\Phi\right),
+\tilde U_{\Psi,\mathrm b}\left(i+\vec u_\Phi\right) = \left(\cosh\frac{\theta_{\mathrm{rap}}}{2} + \sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\vec u_\Phi\right)\left(i+\vec u_\Phi\right),
 $$
 
-leaving a real quaternion $\tilde{D} = \cosh\frac{w}{2} + \sinh\frac{w}{2}\vec u\vec u_\Phi$, a scalar plus a real vector, which is $\exp(d/2)\tilde{u}$ with
+leaving a real quaternion $\tilde{D} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + \sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\vec u_\Phi$, a scalar plus a real vector, which is $\exp(d/2)\tilde{u}$ with
 
 $$
-\exp(d) = \cosh w - \cos\theta_{\mathrm{wav}}\,\sinh w,
+\exp(d) = \cosh\theta_{\mathrm{rap}} - \cos\theta_{\mathrm{wav}}\,\sinh\theta_{\mathrm{rap}},
 \qquad
 \tilde{u} = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\vec u_b,
 \qquad
-\tan\frac{\theta}{2} = \frac{\sinh\frac{w}{2}\sin\theta_{\mathrm{wav}}}{\cosh\frac{w}{2} - \sinh\frac{w}{2}\cos\theta_{\mathrm{wav}}},
+\tan\frac{\theta}{2} = \frac{\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\theta_{\mathrm{wav}}}{\cosh\frac{\theta_{\mathrm{rap}}}{2} - \sinh\frac{\theta_{\mathrm{rap}}}{2}\cos\theta_{\mathrm{wav}}},
 $$
 
-where $\theta_{\mathrm{wav}}$ is the angle between $\vec u$ and $\vec u_\Phi$ and $\vec u_b$ the unit vector along $\vec u\times\vec u_\Phi$. Then
+where $\theta_{\mathrm{wav}}$ is the angle between $\vec u_{\mathrm b}$ and $\vec u_\Phi$ and $\vec u_b$ the unit vector along $\vec u_{\mathrm b}\times\vec u_\Phi$. Then
 
 $$
 \boxed{\;\tilde P_{\Phi,2} = \tilde U_{\Psi,\mathrm b}\tilde P_{\Phi}\tilde U_{\Psi,\mathrm b}^{*} = \exp(d)\tilde{u}\tilde P_{\Phi}\tilde{u}^{*},
@@ -251,7 +251,7 @@ $$
 \tilde{F}_2 = \tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b} = \exp(d)\tilde{u}\tilde{F}\tilde{u}^{*}\;}.
 $$
 
-Transversely the dilation is $\gamma$ — the transverse Doppler factor — and $\tan\frac{\theta}{2} = \tanh\frac{w}{2}$; parallel to the boost there is no rotation and the dilation is $\exp(\mp w)$. The reduction is possible only because the wave is null, and the field statement is a vacuum statement.
+Transversely the dilation is $\gamma$ — the transverse Doppler factor — and $\tan\frac{\theta}{2} = \tanh\frac{\theta_{\mathrm{rap}}}{2}$; parallel to the boost there is no rotation and the dilation is $\exp(\mp\theta_{\mathrm{rap}})$. The reduction is possible only because the wave is null, and the field statement is a vacuum statement.
 
 ## Summary of Notation
 
@@ -263,13 +263,13 @@ Transversely the dilation is $\gamma$ — the transverse Doppler factor — and 
 | $\vec\nu_\Phi = \nu_{\Phi}\vec u_\Phi = \omega\vec u_\Phi$ | Wavevector, $2\pi\nu_{\Phi} = \omega$, $\vec u_\Phi$ its unit direction |
 | $\tilde P_{\Phi} = \omega(i+\vec u_\Phi)$ | Wave biquaternion (four-wavevector), null, $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ |
 | $\tilde{F}$ | Field-strength biquaternion, pure vector, null for a plane wave, $\tilde P_{\Phi}\tilde{F}=0$ |
-| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{w}{2} + i\sinh\frac{w}{2}\vec u$ | Boost rotor, Hermitian, unit norm; $w$ rapidity, $\vec u$ boost direction |
+| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor, Hermitian, unit norm; $\theta_{\mathrm{rap}}$ rapidity, $\vec u_{\mathrm b}$ boost direction |
 | $\tilde{u} = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\vec u_b$ | Spatial rotation rotor, unit real quaternion |
-| $\vec u_b$ | Unit real vector along $\vec u\times\vec u_\Phi$ |
-| $\exp(d)$ | Dilation factor, $= \cosh w - \cos\theta_{\mathrm{wav}}\sinh w$ (Doppler factor) |
-| $\theta_{\mathrm{wav}}$ | Angle between $\vec u$ and $\vec u_\Phi$, $\cos\theta_{\mathrm{wav}} = \vec u\cdot\vec u_\Phi$ |
-| $\vec u_e = (\vec u-\cos\theta_{\mathrm{wav}}\,\vec u_\Phi)/\sin\theta_{\mathrm{wav}}$ | Unit in-plane vector transverse to $\vec u_\Phi$, pointing toward $\vec u$ |
-| $\theta$ | Rotation angle, $\tan\frac{\theta}{2} = \frac{\sinh\frac{w}{2}\sin\theta_{\mathrm{wav}}}{\cosh\frac{w}{2}-\sinh\frac{w}{2}\cos\theta_{\mathrm{wav}}}$ |
+| $\vec u_b$ | Unit real vector along $\vec u_{\mathrm b}\times\vec u_\Phi$ |
+| $\exp(d)$ | Dilation factor, $= \cosh\theta_{\mathrm{rap}} - \cos\theta_{\mathrm{wav}}\sinh\theta_{\mathrm{rap}}$ (Doppler factor) |
+| $\theta_{\mathrm{wav}}$ | Angle between $\vec u_{\mathrm b}$ and $\vec u_\Phi$, $\cos\theta_{\mathrm{wav}} = \vec u_{\mathrm b}\cdot\vec u_\Phi$ |
+| $\vec u_e = (\vec u_{\mathrm b}-\cos\theta_{\mathrm{wav}}\,\vec u_\Phi)/\sin\theta_{\mathrm{wav}}$ | Unit in-plane vector transverse to $\vec u_\Phi$, pointing toward $\vec u_{\mathrm b}$ |
+| $\theta$ | Rotation angle, $\tan\frac{\theta}{2} = \frac{\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\theta_{\mathrm{wav}}}{\cosh\frac{\theta_{\mathrm{rap}}}{2}-\sinh\frac{\theta_{\mathrm{rap}}}{2}\cos\theta_{\mathrm{wav}}}$ |
 
 ## Further Reading
 

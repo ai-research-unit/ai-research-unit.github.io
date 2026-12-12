@@ -200,7 +200,7 @@ $$
 \mathcal{B} = \left\{\, \tfrac{\theta_{\mathrm{bst}}}{2}\,i\vec u : \theta_{\mathrm{rap}}\in\mathbb{R},\ \vec u\in S^2 \,\right\} = i\,\mathbb{R}^3 ,
 $$
 
-the image of the exponential map on the three-dimensional space of pure imaginary vectors, and it is **diffeomorphic to $\mathbb{R}^3$** with coordinates $\vec\beta = \theta_{\mathrm{rap}}\,\vec u$. It is contractible: every loop in $\mathcal{B}$ shrinks to a point, and there is no nontrivial topology to be found. Consequently the homotopy type of the group is that of its compact factor, $SO^{+}(1,3)\simeq SO(3)\times\mathbb{R}^3\simeq SO(3)$ and $SL(2,\mathbb{C})\simeq SU(2)\times\mathbb{R}^3\simeq SU(2)$.
+the image of the exponential map on the three-dimensional space of pure imaginary vectors, and it is **diffeomorphic to $\mathbb{R}^3$** with coordinates $\vec\theta_{\mathrm{rap}} = \theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. It is contractible: every loop in $\mathcal{B}$ shrinks to a point, and there is no nontrivial topology to be found. Consequently the homotopy type of the group is that of its compact factor, $SO^{+}(1,3)\simeq SO(3)\times\mathbb{R}^3\simeq SO(3)$ and $SL(2,\mathbb{C})\simeq SU(2)\times\mathbb{R}^3\simeq SU(2)$.
 
 The exponential parametrization is global and injective from $\mathbb{R}^3$ onto the boosts, because for a pure imaginary vector $\vec w = i\theta_{\mathrm{rap}}\vec u$ the exponential is the closed form above, and
 

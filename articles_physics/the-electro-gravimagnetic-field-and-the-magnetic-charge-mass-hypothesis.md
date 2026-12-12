@@ -155,7 +155,7 @@ The first pair says that in a free field the electric and the gravimagnetic char
 
 The source draws two further consequences for a free field, and the corpus records them as the programme's. The electric and the gravimagnetic charge density can each be of either sign; and under a **stationary vibration** — the monochromatic free solutions of the same law, developed in *Harmonic Elementary Particles and the Periodic System of Atoms* — the electric charge is said to pass into the gravimagnetic charge and back. The second claim sits in visible tension with the two separate conservation laws displayed just above, which forbid such an interchange in a free field; the source does not reconcile the two, and it gives no rate and no selection rule for the transfer.
 
-The source also writes the free charge–current as a **spinor**, $\tilde J_{\Phi,\mathrm{eg}} = D_{-}\theta_{\mathrm{rap},0} + i\sum_{\imath} D_{-}(\theta_{\mathrm{rap},\imath} \vec e_{\imath})$ with $\Box_\Phi\theta_{\mathrm{pot},j} = 0$, naming a **pulsar** for a scalar potential and a **spinor** for a vector potential, and adding convolutions it calls **fibers**, **tissue** and **body** for matter on a line, on a surface and over a volume. That construction, its closed forms and its particle interpretation are developed in *Harmonic Elementary Particles and the Periodic System of Atoms*, which builds them from the same free-field law; the physical content of the free field recorded here is the pair of equations above.
+The source also writes the free charge–current as a **spinor**, $\tilde J_{\Phi,\mathrm{eg}} = D_{-}\theta_{\mathrm{pot},0} + i\sum_{\imath} D_{-}(\theta_{\mathrm{pot},\imath} \vec e_{\imath})$ with $\Box_\Phi\theta_{\mathrm{pot},j} = 0$, naming a **pulsar** for a scalar potential and a **spinor** for a vector potential, and adding convolutions it calls **fibers**, **tissue** and **body** for matter on a line, on a surface and over a volume. That construction, its closed forms and its particle interpretation are developed in *Harmonic Elementary Particles and the Periodic System of Atoms*, which builds them from the same free-field law; the physical content of the free field recorded here is the pair of equations above.
 
 ### The second law: the interaction equation
 
@@ -224,21 +224,21 @@ The 2007 forms above assume that the charge–current of a field is conserved. T
 **The transformation law is the corpus's rotor.** The programme builds its Lorentz transformation from the biquaternion
 
 $$
-U = \cosh\theta + i\sinh\theta\,\vec u,
+U = \cosh\theta_{\mathrm{bst}} + i\sinh\theta_{\mathrm{bst}}\,\vec u,
 \qquad
 \|\vec u\| = 1,
 \qquad
 U\bar{U} = 1,
 $$
 
-and its own formula for the power–force biquaternion is written with the *doubled* angle, $\mathrm{ch}\,2\theta$ and $\mathrm{sh}\,2\theta$. The consistent interpretation is therefore that $\theta$ is the **half-rapidity**,
+and its own formula for the power–force biquaternion is written with the *doubled* angle, $\mathrm{ch}\,2\theta_{\mathrm{bst}}$ and $\mathrm{sh}\,2\theta_{\mathrm{bst}}$. The consistent interpretation is therefore that $\theta_{\mathrm{bst}}$ is the **half-rapidity**, the four-vector rapidity being $\theta_{\mathrm{rap}}=2\theta_{\mathrm{bst}}=\operatorname{artanh}v$,
 
 $$
-\cosh 2\theta = \gamma = \frac{1}{\sqrt{1-v^2}},
+\cosh 2\theta_{\mathrm{bst}} = \gamma = \frac{1}{\sqrt{1-v^2}},
 \qquad
-\sinh 2\theta = \gamma v,
+\sinh 2\theta_{\mathrm{bst}} = \gamma v,
 \qquad
-\theta = \tfrac12\,\mathrm{artanh}\,v,
+\theta_{\mathrm{bst}} = \tfrac12\,\mathrm{artanh}\,v,
 $$
 
 so that $U$ is exactly the corpus's boost rotor $\tilde{U} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$ with $\theta_{\mathrm{bst}}$ the rapidity. Read as a full rapidity the transformations do not reproduce the standard boost; read as a half-rapidity they do. Since the rotor is Hermitian, $U^\dagger = U$, so the model's transformation is the corpus's conjugation
@@ -307,7 +307,7 @@ so the scalar field is sourced by the external power — the very quantity whose
 
 The 2009 revision recorded above leaves one thread of the programme's relativistic treatment open. The transformation of the fields is there, and so is the failure of the conservation law; a proof that the *interaction equations themselves* keep their form under a Lorentz transformation is not. The author's 2017 paper supplies that proof: the charges–currents interaction system — the two second-law equations, the third-law reciprocity $A_2\circ\Theta = -A\circ\mathrm{Sd}_2$, and the two Maxwell equations — is invariant under the group of Poincaré–Lorentz transformations, and with it the paper derives the relativistic formulae for the densities of electric and gravimagnetic charges and currents, for the active power and for the forces.
 
-**The transformation is the corpus's rotor.** The paper builds its transformation from $L = UW$, the boost $U$ compounded with the spatial rotation $W$, and states the law on the coordinate biquaternion as a rotor two-sided operator — for the unit-norm rotor, the corpus's conjugation. The interpretation recorded in the revision applies unchanged: $U$ is the corpus's boost rotor with $\theta$ the half-rapidity, $\cosh 2\theta = \gamma$ and $\sinh 2\theta = \gamma v$, and since the rotor is unit-norm the law is the corpus's rotor conjugation $\tilde{Q}_2 = \tilde{U}\tilde{Q}\tilde{U}^{*}$ on the four-vectors of either sector. The charge–current biquaternion $\tilde J_{\Phi,\mathrm{eg}} = i\rho + \vec J$ and the power–force biquaternion $\tilde{\mathcal F} = M - i\vec F$ are four-vectors of the programme, and the theorem says that each transforms by that conjugation.
+**The transformation is the corpus's rotor.** The paper builds its transformation from $L = UW$, the boost $U$ compounded with the spatial rotation $W$, and states the law on the coordinate biquaternion as a rotor two-sided operator — for the unit-norm rotor, the corpus's conjugation. The interpretation recorded in the revision applies unchanged: $U$ is the corpus's boost rotor with $\theta_{\mathrm{bst}}$ the half-rapidity, $\cosh 2\theta_{\mathrm{bst}} = \gamma$ and $\sinh 2\theta_{\mathrm{bst}} = \gamma v$, and since the rotor is unit-norm the law is the corpus's rotor conjugation $\tilde{Q}_2 = \tilde{U}\tilde{Q}\tilde{U}^{*}$ on the four-vectors of either sector. The charge–current biquaternion $\tilde J_{\Phi,\mathrm{eg}} = i\rho + \vec J$ and the power–force biquaternion $\tilde{\mathcal F} = M - i\vec F$ are four-vectors of the programme, and the theorem says that each transforms by that conjugation.
 
 **The transformation formulae.** For a boost in the direction $\vec u$ with speed $v$ the theorem gives
 
@@ -496,12 +496,12 @@ $$
 is solved by applying the conjugate bigradient to the source and convolving with the fundamental solution of the wave equation,
 
 $$
-K = D^{\mp}G * \theta_{\mathrm{rap}},
+K = D^{\mp}G * \theta_{\mathrm{pot}},
 \qquad
-\Box_\Phi\theta_{\mathrm{rap}} = \delta(\tau)\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),
+\Box_\Phi\theta_{\mathrm{pot}} = \delta(\tau)\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),
 $$
 
-and with the **simple layer on the light cone** $\theta_{\mathrm{rap}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau - \|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ the convolution vanishes at $\tau = 0$, which is what makes the Cauchy data separable. This is the programme's route to its Cauchy problem: the inverse of a *first-order* operator is another first-order operator applied to the scalar wave kernel, so no second-order Green tensor is needed for the bigradient equations themselves. For given charge–current and initial data the field is then an integral of the source over its past cone,
+and with the **simple layer on the light cone** $\theta_{\mathrm{pot}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau - \|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ the convolution vanishes at $\tau = 0$, which is what makes the Cauchy data separable. This is the programme's route to its Cauchy problem: the inverse of a *first-order* operator is another first-order operator applied to the scalar wave kernel, so no second-order Green tensor is needed for the bigradient equations themselves. For given charge–current and initial data the field is then an integral of the source over its past cone,
 
 $$
 4\pi\,\tilde F(\tau,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = -iD^-\!\int_{\|\vec y-(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|\le \tau}\frac{\tilde J_{\Phi,\mathrm{eg}}(\tau-r,\vec y)}{r}\,dV(\vec y) + \tau^{-1}\!\int_{r=\tau}\!\tilde F_0\,dS - i\tau^{-1}\!\int_{r=\tau}\!\tilde J_{\Phi,\mathrm{eg}}(0,\vec y)\,dS,
@@ -513,7 +513,7 @@ which is the Kirchhoff formula of the scalar wave equation written for the biqua
 The interaction is treated the same way and becomes a **system of integral equations**. Applying the inversion to the second law gives, for the source of one field,
 
 $$
-\kappa\,\tilde J_{\Phi,\mathrm{eg}} = D_{+}\!\left\{H(\tau)\tilde{\mathcal F} * \theta_{\mathrm{rap}}\right\} + \tilde{\mathcal F}(0,\cdot) *_{x}\theta_{\mathrm{rap}} + \kappa\,D_{+}\!\left\{\tilde J_{\Phi,\mathrm{eg},0} *_{x}\theta_{\mathrm{rap}}\right\},
+\kappa\,\tilde J_{\Phi,\mathrm{eg}} = D_{+}\!\left\{H(\tau)\tilde{\mathcal F} * \theta_{\mathrm{pot}}\right\} + \tilde{\mathcal F}(0,\cdot) *_{x}\theta_{\mathrm{pot}} + \kappa\,D_{+}\!\left\{\tilde J_{\Phi,\mathrm{eg},0} *_{x}\theta_{\mathrm{pot}}\right\},
 $$
 
 with the convolution taken over the spatial variables only and $H$ the Heaviside function. The right side contains $\tilde J_{\Phi,\mathrm{eg}}$ itself, through the force $\tilde{\mathcal F} = i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$, so the equation is the integral form of the nonlinear second law and is solved by iteration; when one field dominates, the second field's equation is left out and the remaining one is linear in the weaker source, which is the form the programme's applications take. The corpus adds nothing here — the factorization $\Box_\Phi = D_{-}D_{+}$, the simple-layer kernel and the Kirchhoff formula are standard, and the corpus's own Cauchy and layer material is in the article just named — but the transfer is exact, and it shows that the programme's nonlinear law is an integral equation of the second kind rather than a new evolution equation.
@@ -576,7 +576,7 @@ $$
 
 together with the two transverse relations. The normal (longitudinal) components of the electric and magnetic jumps are therefore exactly the jumps of the two real parts of the scalar field; when $[\alpha]=0$ both vanish and the fronts are transverse, which is the classical Maxwell case. The source reads this as the statement that the scalar field "describes the property of attraction–resistance of the EGM-field to the movement of external charges and currents", and the corpus keeps the name **attraction–resistance field** for it. This is the mirror of the $\tilde J_{\Phi,\mathrm{eg}}$-fronts: those are longitudinal when the charge jump is non-zero, and the field fronts are longitudinal when the scalar-field jump is non-zero.
 
-At the level of smooth solutions the programme constructs the corresponding waves from scalar plane potentials. Take $\theta_{\mathrm{pot},j} = f(\upsilon_{\mathrm{phs}})$ with $\upsilon_{\mathrm{phs}} = (2\pi\vec\nu_\Phi,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \omega\tau$ and $\|2\pi\vec\nu_\Phi\| = \omega$, and $A = D_{-}\theta_{\mathrm{pot},j}$. The phase of the plane wave is $\upsilon_{\mathrm{phs}}$ and the potential is $\theta_{\mathrm{pot},j}$; neither is a rapidity, and the caret `rap` is kept for $\theta_{\mathrm{rap}}$ alone. The amplitude of $f$ is normalised so that the entries carry no half power of the medium; in the source's amplitude the entries below are larger by the square root of the permittivity. The four modes are
+At the level of smooth solutions the programme constructs the corresponding waves from scalar plane potentials. Take $\theta_{\mathrm{pot},j} = f(\upsilon_{\mathrm{phs}})$ with $\upsilon_{\mathrm{phs}} = (2\pi\vec\nu_\Phi,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \omega\tau$ and $\|2\pi\vec\nu_\Phi\| = \omega$, and $A = D_{-}\theta_{\mathrm{pot},j}$. The phase of the plane wave is $\upsilon_{\mathrm{phs}}$ and the potential is $\theta_{\mathrm{pot},j}$; neither is a rapidity, and the caret `pot` is kept for $\theta_{\mathrm{pot}}$ alone. The amplitude of $f$ is normalised so that the entries carry no half power of the medium; in the source's amplitude the entries below are larger by the square root of the permittivity. The four modes are
 
 | Mode | Potential | $(\vec E,\vec\nu_\Phi)$ | $(\vec H,\vec\nu_\Phi)$ |
 |---|---|---|---|
@@ -612,7 +612,7 @@ The programme's later formulation goes further and reads the **monochromatic** s
 6. **The first law.** $D_-\tilde J_{\Phi,\mathrm{eg}}=0$ splits into $\partial_\tau\rho+\mathrm{div}\vec J=0$ and $\vec\nabla_\Phi\rho+\partial_\tau\vec J-i\,\mathrm{rot}\vec J=0$, checked against the product expansion to $5\times10^{-16}$.
 7. **The separate conservation.** The real and imaginary parts of the first law are $\partial_{r'_t}\rho_E+\mathrm{div}\vec j_E=0$ and $\partial_{r'_t}\rho_H+\mathrm{div}\vec j_H=0$, two conservation laws, so a free field cannot pass one charge into the other.
 8. **The scalar second law.** With $M=0$, $\kappa D_-\tilde J_{\Phi,\mathrm{eg}}=i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$ gives $(\vec E_2,\vec j_E)+(\vec H_2,\vec j_H)=0$ and $(\vec B_2,\vec j_E)-(\vec D_2,\vec j_H)=0$.
-9. **The half-rapidity.** $\cosh2\theta=\gamma$, $\sinh2\theta=\gamma v$ and $\theta=\tfrac12\mathrm{artanh}\,v$ are what make $U$ reproduce $M_2=\gamma(M-v\,\vec u\cdot\vec F)$ and $\vec F_2=\vec F_\perp+\gamma(\vec F_\parallel-vM\vec u)$; read as a full rapidity the same formulas fail.
+9. **The half-rapidity.** $\cosh2\theta_{\mathrm{bst}}=\gamma$, $\sinh2\theta_{\mathrm{bst}}=\gamma v$ and $\theta_{\mathrm{bst}}=\tfrac12\mathrm{artanh}\,v$ are what make $U$ reproduce $M_2=\gamma(M-v\,\vec u\cdot\vec F)$ and $\vec F_2=\vec F_\perp+\gamma(\vec F_\parallel-vM\vec u)$; read as a full rapidity the same formulas fail.
 10. **The open source.** A four-vector with $M=0$ and $\vec F\neq0$ has $M_2=-\gamma v\,\vec u\cdot\vec F$, nonzero unless $\vec F\perp\vec u$; $M=0$ is therefore not a Lorentz-invariant condition.
 11. **The integrability.** With the scalar part retained, $Z\,\mathrm{Sc}((\tilde\nabla_\Phi)^\natural\tilde J_\Phi)=-\Box_\Phi(ia)$, hence $\Box_\Phi a\propto M$; the only two scalar terms available are $\mathrm{grad}\,a$ and $-\partial_\tau a$.
 12. **The static limit.** $\mu\,\mathrm{div}\vec H=-\rho_H$ with $\vec H=-\mathrm{grad}\,\xi_{\mathrm{scp}}$ gives $\Delta_\Phi\xi_{\mathrm{scp}}=\rho_H/\mu=4\pi\rho_{\mathrm{mass}}$ at $\mu=1/(4\pi)$; the Gaussian $\xi_{\mathrm{scp}}=-(M/r)\mathrm{erf}(r/\sqrt2\,\sigma)$ satisfies it, and the field law holds to $10^{-8}$.
@@ -666,10 +666,10 @@ The corpus's relation to the programme is the same as to every external completi
 | $\tilde\Pi_{\mathrm{id},k l}$ | Interaction energy–momentum of a pair of fields (from the field strengths) |
 | $\tilde{\Sigma}_{\Psi,k l}$ | 2009 form of the same, from the charge–current biquaternions |
 | $\sigma_{H,i\imath},\ \sigma_{E,i\imath}$ | Stress pseudotensors of the gravimagnetic and electric halves |
-| $\theta_{\mathrm{rap}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau-\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ | Simple layer on the light cone, fundamental solution of $\Box_\Phi$ |
+| $\theta_{\mathrm{pot}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau-\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ | Simple layer on the light cone, fundamental solution of $\Box_\Phi$ |
 | $M, \vec F$ | Power density and force density (scalar and vector parts of $\tilde{\mathcal F}$) |
-| $U = \cosh\theta + i\sinh\theta\,\vec u$ | Boost biquaternion of the revision, $\theta$ the half-rapidity |
-| $\gamma = 1/\sqrt{1-v^2}$ | Lorentz factor, $\cosh 2\theta = \gamma$, $\sinh 2\theta = \gamma v$ |
+| $U = \cosh\theta_{\mathrm{bst}} + i\sinh\theta_{\mathrm{bst}}\,\vec u$ | Boost biquaternion of the revision, $\theta_{\mathrm{bst}}$ the half-rapidity |
+| $\gamma = 1/\sqrt{1-v^2}$ | Lorentz factor, $\cosh 2\theta_{\mathrm{bst}} = \gamma$, $\sinh 2\theta_{\mathrm{bst}} = \gamma v$ |
 | $\tilde J_{\Phi,\mathrm{eg},2} = L\tilde J_{\Phi,\mathrm{eg}}L^{*}$, $\tilde{\mathcal F}_2 = L\tilde{\mathcal F}L^{*}$ | 2017 transformation of the charge–current and the power–force (four-vectors) |
 | $\rho_2 = \gamma(\rho + v(\vec u,\vec J))$, $\vec J_2 = \vec J_{\perp} + \gamma(\vec J_{\parallel} + v\rho\vec u)$ | 2017 charge–current transformation ($\rho^2-\|\vec J\|^2$ preserved) |
 | $\kappa$ | Single dimensional coupling constant of the interaction equation |

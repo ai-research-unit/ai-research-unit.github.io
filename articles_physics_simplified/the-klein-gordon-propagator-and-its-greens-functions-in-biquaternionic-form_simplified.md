@@ -17,7 +17,7 @@ The defining equation is fixed once: $(\Box_\Phi-4\pi^2\nu_m^2)G(\tilde R_\Phi)=
 
 ### 2. The poles and the four prescriptions
 
-The denominator vanishes at $\omega=\pm\Omega_{\vec p}$, and the on-shell energy $\frac{1}{2\pi}\Omega_{\vec p}=\sqrt{\vec p^2+m^2}$ is the usual relativistic energy; the four kernels differ only in how the real axis is deformed, and the displacements were checked explicitly with $\delta=\epsilon/(2\Omega_{\vec p})$. The prescription, denominator and support are as follows.
+The denominator vanishes at $\omega=\pm\Omega_{\vec p}$, and the on-shell energy $\frac{1}{2\pi}\Omega_{\vec p}$ is the one on the mass shell, which is a rapidity — $p=m\sinh\theta_{\mathrm{rap}}$, $\Omega_{\vec p}=m\cosh\theta_{\mathrm{rap}}$; $\frac{1}{2\pi}\Omega_{\vec p}=\sqrt{\vec p^2+m^2}$ is the usual relativistic energy; the four kernels differ only in how the real axis is deformed, and the displacements were checked explicitly with $\delta=\epsilon/(2\Omega_{\vec p})$. The prescription, denominator and support are as follows.
 
 | Prescription | Denominator | Poles | Support |
 | --- | --- | --- | --- |

@@ -5,6 +5,8 @@
 
 **Claim.** The spinor representation is the action of the unit-norm biquaternions on the two-dimensional complex module $S=\mathbb{C}^{2}$ by left multiplication, $\tilde\Xi\mapsto\mathsf M_2(\tilde U_{\mathrm{lor}})\tilde\Xi$; it is irreducible, faithful and not $*$-unitary, its conjugate is the second value, the four-vector representation is their tensor product carried by the algebra under conjugation, and the algebra carries nothing beyond that.
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## The Load-Bearing Ideas
 
 ### 1. The representation and its three properties

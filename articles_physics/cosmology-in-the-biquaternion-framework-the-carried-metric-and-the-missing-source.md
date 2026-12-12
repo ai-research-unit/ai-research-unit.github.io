@@ -115,7 +115,7 @@ The decomposition $\mathbb{B} = \mathbb{B}_{\Phi}\oplus\mathbb{B}_{\Psi}$ is ava
 For a Hermitian Hamiltonian $\tilde H_\Psi = h_t\,e_t + i\vec h_\Psi \in \mathbb{B}_{\Psi}$, the thermal operator is a scalar Boltzmann weight times a boost biquaternion, and the Hermitian form gives, with the trace reading at normalisation last,
 
 $$
-Z = 2\,\mathrm{Sc}\left(\exp(-\beta H)\right) = 2\exp(-\beta h_t)\cosh\left(\beta|\vec h_\Psi|\right),\qquad\text{with scalar-part reading } 2\,\mathrm{Sc}\left(\exp(-\beta H)\right)=Z,
+Z = 2\,\mathrm{Sc}\left(\exp(-\beta H)\right) = 2\exp(-\beta h_t)\cosh\Theta,\qquad\Theta=\beta\lvert\vec h_\Psi\rvert\ \text{(the Gibbs family's thermal rapidity)},\qquad\text{with scalar-part reading } 2\,\mathrm{Sc}\left(\exp(-\beta H)\right)=Z,
 $$
 
 the ordinary partition function of a **two-level system** with energies $h_t \pm |\vec h_\Psi|$. That maximum is the entropy of a two-state system. It is not the entropy of a field, and it cannot become one: the number of states is the rank of the $2\times2$ fibre, which is two.

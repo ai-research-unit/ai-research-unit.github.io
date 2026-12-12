@@ -45,27 +45,27 @@ $$
 
 The rest four-momentum $im\,e_t$ is central, so the definition reads $\tilde{P}_{\Phi} = im\,\tilde U\tilde U^{*}$; the whole of the velocity is carried by the product $\tilde U\tilde U^{*}$.
 
-A word on signs, because this is where the translation from the source is easiest to get wrong. For a pure boost of rapidity $\theta_{\mathrm{bst}}$ along $\vec u$ the eigenspinor is
+A word on signs, because this is where the translation from the source is easiest to get wrong. For a pure boost of rapidity $\theta_{\mathrm{bst}}$ along $\vec u_{\mathrm b}$ the eigenspinor is
 
 $$
-\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u .
+\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b} .
 $$
 
 This is the **quaternion conjugate** of the boost biquaternion
 
 $$
-\tilde U_{\text{lab}\to\text{mov}} = \cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u
+\tilde U_{\text{lab}\to\text{mov}} = \cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}
 $$
 
 of *The Lorentz Transformation as a Biquaternionic Rotation*, which carries the laboratory to the moving frame. The sign is fixed by the definition: the eigenspinor carries the **rest frame to the laboratory**, so it is the inverse of the lab-to-moving rotor, and $\tilde U^{\natural} = \tilde U^{-1}$ for a unit rotor.
 
-**The four-momentum and the four-velocity.** For this boost the rotor is Hermitian, $\tilde U^{*} = \tilde U$, and of unit biquaternion norm, $\langle\tilde U\rangle_{\natural} = 1$, so $\tilde U\tilde U^{*} = \tilde U^2 = \gamma(e_t - i\beta\vec u)$ with $\beta = v$. Hence
+**The four-momentum and the four-velocity.** For this boost the rotor is Hermitian, $\tilde U^{*} = \tilde U$, and of unit biquaternion norm, $\langle\tilde U\rangle_{\natural} = 1$, so $\tilde U\tilde U^{*} = \tilde U^2 = \cosh\theta_{\mathrm{rap}}(e_t - i\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}})$, with $\beta=v=\tanh\theta_{\mathrm{rap}}$ and $\gamma=\cosh\theta_{\mathrm{rap}}$. Hence
 
 $$
-\tilde{P}_{\Phi} = im\,\tilde U^2 = i\gamma m\,(e_t - i\beta\vec u) = m\gamma(i\,e_t + \vec v),
+\tilde{P}_{\Phi} = im\,\tilde U^2 = i\gamma m\,(e_t - i\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}) = m\cosh\theta_{\mathrm{rap}}(i\,e_t + \tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}),
 $$
 
-which is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ with $\vec v = \beta\vec u$. The four-velocity, the Lorentz factor and the velocity are therefore read off the eigenspinor by
+which is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ with $\vec v=\beta\,\vec u_{\mathrm{rap}}=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. The four-velocity, the Lorentz factor and the velocity are therefore read off the eigenspinor by
 
 $$
 \tilde{V}_{\Phi} = i\,\tilde U\tilde U^{*},
@@ -240,7 +240,7 @@ $$
 \boxed{\;\tilde{P}_{\Phi} = \tilde U\,\bigl(im\,e_t\bigr)\,\tilde U^{*}\;}
 $$
 
-and it is the natural dynamical variable of a relativistic worldline. For a pure boost of rapidity $\theta_{\mathrm{bst}}$ along $\vec u$ it is $\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2}e_t - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$, the quaternion conjugate of the lab-to-moving boost biquaternion of the companion article.
+and it is the natural dynamical variable of a relativistic worldline. For a pure boost of rapidity $\theta_{\mathrm{bst}}$ along $\vec u_{\mathrm b}$ it is $\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2}e_t - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$, the quaternion conjugate of the lab-to-moving boost biquaternion of the companion article.
 
 It obeys the linear equation
 

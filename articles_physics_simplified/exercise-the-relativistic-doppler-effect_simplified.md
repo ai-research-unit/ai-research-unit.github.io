@@ -57,7 +57,7 @@ equivalently $a_2=\gamma(a-\vec v_b\cdot\vec A/c)$ and $\vec A_2=\vec A+\frac{\g
 
 ### 3. Longitudinal: two reciprocal factors, and the redshift
 
-For a receding observer ($\theta=0$), $\omega_2=\gamma\omega_0(1-\beta)=\omega_0\sqrt{(1-\beta)/(1+\beta)}$; for an approaching one ($\theta=\pi$), $\omega_2=\gamma\omega_0(1+\beta)=\omega_0\sqrt{(1+\beta)/(1-\beta)}$. The product is $\gamma^{2}\omega_0^{2}(1-\beta^{2})=\omega_0^{2}$: the two factors are reciprocals, as symmetry requires, since reversing the velocity is the same physical situation with emission and reception interchanged. Since $\lambda=2\pi\,c/\omega$, the receding wavelength is $\lambda_2=\lambda_0\sqrt{(1+\beta)/(1-\beta)}$ and the redshift $z=(\lambda_2-\lambda_0)/\lambda_0$ obeys
+For a receding observer ($\theta=0$), $\omega_2=\gamma\omega_0(1-\beta)=\omega_0\sqrt{(1-\beta)/(1+\beta)}$; for an approaching one ($\theta=\pi$), $\omega_2=\gamma\omega_0(1+\beta)=\omega_0\sqrt{(1+\beta)/(1-\beta)}$. The product is $\gamma^{2}\omega_0^{2}(1-\beta^{2})=\omega_0^{2}$: the two factors are reciprocals, as symmetry requires — and in the parameter they are one exponential each, $\gamma(1-\beta)=\cosh\theta_{\mathrm{rap}}(1-\tanh\theta_{\mathrm{rap}})=e^{-\theta_{\mathrm{rap}}}$ and $\gamma(1+\beta)=e^{+\theta_{\mathrm{rap}}}$, so $1+z=e^{\pm\theta_{\mathrm{rap}}}$ and $\theta_{\mathrm{rap}}=\ln(1+z)$ — since reversing the velocity is the same physical situation with emission and reception interchanged. Since $\lambda=2\pi\,c/\omega$, the receding wavelength is $\lambda_2=\lambda_0\sqrt{(1+\beta)/(1-\beta)}$ and the redshift $z=(\lambda_2-\lambda_0)/\lambda_0$ obeys
 
 $$
 1+z=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \beta=\frac{(1+z)^{2}-1}{(1+z)^{2}+1}.
@@ -67,10 +67,10 @@ There is no transverse term here: the longitudinal result is exact at every $\be
 
 ### 4. Transverse: two inequivalent effects, differing by $\gamma^{2}$
 
-Case A — the observer's velocity is perpendicular to the ray *in the source frame*, $\theta=\pi/2$: $\omega_{2,A}=\gamma\omega_0$, a *blueshift*. The reason is aberration: a ray transverse in the source frame arrives tilted toward the observer's motion, so along the line of sight the observer moves toward the source; explicitly $k_{2,\parallel}=-(\omega_0/c)\gamma\beta$, so $\cos\theta_2=-\beta$. Case B — the source's velocity is perpendicular to the line of sight *in the observer frame*, $\theta_2=\pi/2$: the aberration formula gives $\cos\theta_2=(\cos\theta-\beta)/(1-\beta\cos\theta)$, so $\cos\theta_2=0$ means $\cos\theta=\beta$, and then
+Case A — the observer's velocity is perpendicular to the ray *in the source frame*, $\theta=\pi/2$: $\omega_{2,A}=\gamma\omega_0$, a *blueshift*. The reason is aberration: a ray transverse in the source frame arrives tilted toward the observer's motion, so along the line of sight the observer moves toward the source; explicitly $k_{2,\parallel}=-(\omega_0/c)\gamma\beta=-(\omega_0/c)\sinh\theta_{\mathrm{rap}}$, so $\cos\theta_2=-\beta$. Case B — the source's velocity is perpendicular to the line of sight *in the observer frame*, $\theta_2=\pi/2$: the aberration formula gives $\cos\theta_2=(\cos\theta-\beta)/(1-\beta\cos\theta)$, so $\cos\theta_2=0$ means $\cos\theta=\beta$, and then
 
 $$
-\omega_{2,B}=\gamma\omega_0(1-\beta^{2})=\frac{\omega_0}{\gamma},
+\omega_{2,B}=\gamma\omega_0(1-\beta^{2})=\frac{\omega_0}{\gamma}=\omega_0\operatorname{sech}\theta_{\mathrm{rap}},
 $$
 
 a *redshift*: a source moving transversely as seen by the observer has its radiation time-dilated, and the transverse frequency is reduced by exactly the time-dilation factor.

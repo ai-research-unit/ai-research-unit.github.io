@@ -21,7 +21,7 @@ The findings are stated in advance.
 
 The notation is that of the foundational articles: the algebra, the invertibles, the sectors, the material coordinate $Q_t=i q'_t$ and the biquaternion norm are those of *Algebra and Element Conventions*, *Physics Units and Common Elements Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-velocity is
 $$
-\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v),\qquad \langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2,\qquad \gamma = \Bigl(1-\vec v^{2}\Bigr)^{-1/2},
+\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v)=ic\cosh\theta_{\mathrm{rap}}\,e_t+c\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},\qquad \langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2,\qquad \gamma = \Bigl(1-\vec v^{2}\Bigr)^{-1/2}=\cosh\theta_{\mathrm{rap}},
 $$
 and the boost rotor, the Lorentz rotor $\tilde U_{\Psi,\mathrm b}$, is
 $$
@@ -45,7 +45,7 @@ The companion articles supply the pieces:
 
 The four-velocity is a unit timelike element: $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, identically in $\vec v$, so as the three components of $\vec v$ range over the open ball $|\vec v|<c$ the tip of $\tilde{V}_{\Phi}$ runs over a three-dimensional quadric in the real four-space $\mathbb{B}_{\Phi}$. Written in the real coordinates $(\gamma c, \gamma\vec v)$ the quadric is
 $$
-(\gamma c)^2-\gamma^2\vec v^2 = c^2\gamma^2\Bigl(1-\vec v^{2}\Bigr) = c^2 ,
+(\gamma c)^2-\gamma^2\vec v^2 = c^2\gamma^2\Bigl(1-\vec v^{2}\Bigr) = c^2\cosh^{2}\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}} = c^2 ,
 $$
 that is
 $$

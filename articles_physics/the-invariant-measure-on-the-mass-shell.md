@@ -92,7 +92,7 @@ $$
 
 is invariant, the factor $\tfrac12$ being a convention that makes the normalisation of states come out without fractions. Everything else in this article is a consequence of this one identity.
 
-**The letter $E$ is the temporal component.** Throughout this article $E$ denotes $p_{t}$, the temporal coefficient of the momentum, so the four-momentum is $(E,\vec p)$, the interval is $N=-E^{2}+\lvert\vec p\rvert^{2}=-m^{2}$, and $E$ is the energy. With that reading every formula below is dimensionally homogeneous, the boost law $p_z'=\gamma(p_z+\beta E)$ needs no conversion factor, the velocity $\vec v=\vec p/E$ is measured in units of the unit speed, and the factor $\frac{1}{2E}$ is the delta function's Jacobian.
+**The letter $E$ is the temporal component.** Throughout this article $E$ denotes $p_{t}$, the temporal coefficient of the momentum, so the four-momentum is $(E,\vec p)$, the interval is $N=-E^{2}+\lvert\vec p\rvert^{2}=-m^{2}$, and $E$ is the energy. With that reading every formula below is dimensionally homogeneous, the boost law $p_z'=\cosh\theta_{\mathrm{rap}}(p_z+E\tanh\theta_{\mathrm{rap}})$ needs no conversion factor, the velocity $\vec v=\vec p/E=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ is measured in units of the unit speed, and the factor $\frac{1}{2E}$ is the delta function's Jacobian.
 
 ## The Density
 

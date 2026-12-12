@@ -25,7 +25,7 @@ $$
 \tilde U_{\vec u}\,\tilde U_{\vec v}=\tilde U_{\vec u\oplus\vec v}\,\tilde U_{\mathrm{gyr}},\qquad \tilde U_{\mathrm{gyr}}=\cos\tfrac{\theta_{\mathrm{wgn}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r},
 $$
 
-with $\tilde U_{\vec u}$ the boost rotor of rapidity $\theta_1=\operatorname{artanh}\lvert\vec u\rvert$ and $\tilde U_{\vec u\oplus\vec v}$ the rotor of the composed velocity — the Cartan decomposition applied to the pair, which determines $\tilde U_{\mathrm{gyr}}$ uniquely as the real unit quaternion the product contains. So the gyration is not an added convention: it is the part of the product the boost cannot account for, extracted by the polar split, and any convention for velocity addition agreeing with the group has the same product and hence the same gyration — the only freedom being the sign, fixed by the order of the two velocities.
+with $\tilde U_{\vec u}$ the boost rotor of rapidity $\theta_{\mathrm{rap},1}=\operatorname{artanh}\lvert\vec u\rvert$ and $\tilde U_{\vec u\oplus\vec v}$ the rotor of the composed velocity — the Cartan decomposition applied to the pair, which determines $\tilde U_{\mathrm{gyr}}$ uniquely as the real unit quaternion the product contains. So the gyration is not an added convention: it is the part of the product the boost cannot account for, extracted by the polar split, and any convention for velocity addition agreeing with the group has the same product and hence the same gyration — the only freedom being the sign, fixed by the order of the two velocities.
 
 As a matrix it acts on $\mathbb{R}^{3}$ by $\operatorname{gyr}[\vec u,\vec v]\vec h=\operatorname{Vec}(\tilde U_{\mathrm{gyr}}\vec h\tilde U_{\mathrm{gyr}}^{*})$, the congruence; on a real element the congruence and the adjoint differ by nothing, since $\tilde U_{\mathrm{gyr}}^{*}=\tilde U_{\mathrm{gyr}}^{-1}$ — which is why the material and informational readings can share one matrix.
 
@@ -33,13 +33,13 @@ The axis is normal to the plane of the two velocities: on fifty random pairs the
 
 ### 3. The closed form
 
-With $\theta_1,\theta_2$ the rapidities of the two velocities and $\xi_{\mathrm{pot}}$ the angle between their directions,
+With $\theta_{\mathrm{rap},1},\theta_{\mathrm{rap},2}$ the rapidities of the two velocities and $\theta_{\mathrm{btw}}$ the angle between their directions,
 
 $$
-\tan\frac{\theta_{\mathrm{wgn}}}{2}=\frac{\sinh\frac{\theta_1}{2}\sinh\frac{\theta_2}{2}\sin\xi_{\mathrm{pot}}}{\cosh\frac{\theta_1}{2}\cosh\frac{\theta_2}{2}+\sinh\frac{\theta_1}{2}\sinh\frac{\theta_2}{2}\cos\xi_{\mathrm{pot}}},
+\tan\frac{\theta_{\mathrm{wgn}}}{2}=\frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2}+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta_{\mathrm{btw}}},
 $$
 
-verified against the matrix arccosine on two hundred random pairs, worst deviation of the two sides $5.6\times10^{-14}$. At $\xi_{\mathrm{pot}}=\pi/2$ the right side is $\tanh^{2}(\theta/2)$, so $\theta_{\mathrm{wgn}}=2\arctan(\tanh^{2}\tfrac{\theta}{2})$. At $\lvert\vec u\rvert=\lvert\vec v\rvert=0.6$ the rapidity has $\tanh\theta=3/5$, hence $\tanh(\theta/2)=1/3$ and $\tan\tfrac{\theta_{\mathrm{wgn}}}{2}=1/9$: the gyration is the rational rotation of the $9$–$40$–$41$ triangle,
+verified against the matrix arccosine on two hundred random pairs, worst deviation of the two sides $5.6\times10^{-14}$. At $\theta_{\mathrm{btw}}=\pi/2$ the right side is $\tanh^{2}(\theta_{\mathrm{rap}}/2)$, so $\theta_{\mathrm{wgn}}=2\arctan(\tanh^{2}\tfrac{\theta_{\mathrm{rap}}}{2})$. At $\lvert\vec u\rvert=\lvert\vec v\rvert=0.6$ the rapidity has $\tanh\theta_{\mathrm{rap}}=3/5$, hence $\tanh(\theta_{\mathrm{rap}}/2)=1/3$ and $\tan\tfrac{\theta_{\mathrm{wgn}}}{2}=1/9$: the gyration is the rational rotation of the $9$–$40$–$41$ triangle,
 
 $$
 \operatorname{gyr}[0.6\vec e_x,0.6\vec e_y]=\frac{1}{41}\begin{pmatrix}40 & 9 & 0\\ -9 & 40 & 0\\ 0 & 0 & 41\end{pmatrix},
@@ -49,7 +49,7 @@ with $\cos\theta_{\mathrm{wgn}}=40/41$, $\sin\theta_{\mathrm{wgn}}=9/41$, an ang
 
 At fixed speeds the angle depends on the angle between them and on nothing else; with both speeds at $0.6$:
 
-| $\xi_{\mathrm{pot}}$ | $\theta_{\mathrm{wgn}}$ |
+| $\theta_{\mathrm{btw}}$ | $\theta_{\mathrm{wgn}}$ |
 | --- | --- |
 | $0$ | $0.000000^\circ$ |
 | $30^\circ$ | $5.802418^\circ$ |
@@ -58,7 +58,7 @@ At fixed speeds the angle depends on the angle between them and on nothing else;
 | $120^\circ$ | $11.635051^\circ$ |
 | $180^\circ$ | $0.000000^\circ$ |
 
-The angle vanishes at both ends and peaks near the right angle: parallel velocities gyrate by nothing, because the boosts commute, and antiparallel ones gyrate by nothing, because they compose along one axis. For equal speeds the maximum is $12.7589^\circ$, reached at $\xi_{\mathrm{pot}}=96.38^\circ$ and not at $90^\circ$ — the asymmetry is small and it is real.
+The angle vanishes at both ends and peaks near the right angle: parallel velocities gyrate by nothing, because the boosts commute, and antiparallel ones gyrate by nothing, because they compose along one axis. For equal speeds the maximum is $12.7589^\circ$, reached at $\theta_{\mathrm{btw}}=96.38^\circ$ and not at $90^\circ$ — the asymmetry is small and it is real.
 
 At small speeds the angle is the area of the parallelogram: for $\lvert\vec u\rvert=\lvert\vec v\rvert=\epsilon$ at a right angle the ratio of $\theta_{\mathrm{wgn}}$ to $\lvert\vec u\times\vec v\rvert/2$ is $1.020479$ at $\epsilon=0.2$, $1.005029$ at $\epsilon=0.1$ and $1.001252$ at $\epsilon=0.05$, so the leading term is the cross product over two and the correction is quadratic: the Wigner angle is the curvature of velocity space seen at first order, and the closed form is the exact statement.
 

@@ -22,7 +22,7 @@ which is Hermitian, lies in $\mathbb{B}_{\Psi}$, and has unit norm. Throughout, 
 
 ## Problem 1: The Rotor Between Two Neighbouring Rest Frames
 
-**Statement.** Let a particle have lab velocity $\vec v(r'_t)$ and let $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_v$, with $\tanh\theta_{\mathrm{bst}}=v$, be its lab-to-rest boost rotor.
+**Statement.** Let a particle have lab velocity $\vec v(r'_t)$ and let $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm{rap}}$, with $\tanh\theta_{\mathrm{bst}}=v$, be its lab-to-rest boost rotor.
 
 **(a)** Show that the rest frame one clock step later, at $t'+dr'_t/c$, is related to the rest frame at $t'=r'_t/c$ by the rotor
 $$
@@ -55,14 +55,14 @@ which is (1). The direction matters: $\tilde U_{\vec v}^{-1}=\tilde U_{\vec v}^{
 
 **(b)** The product of two unit-norm biquaternions is unit-norm, so $\langle\tilde U_{\mathrm{int}}\rangle_{\natural}=e_t$. The parent's polar decomposition theorem gives the unique Cartan form $\tilde U_{\mathrm{int}}=\tilde U_{\Psi,\mathrm b}\tilde{u}$ with $\tilde U_{\Psi,\mathrm b}$ a boost of positive-definite matrix image and $\tilde{u}$ a unit real quaternion, i.e. a spatial rotation. The factor $\tilde{u}$ is the rotation of the rest frame at $r'_t+dr'_t$ relative to the rest frame at $r'_t$; it is the **Thomas–Wigner rotation** of the interval. It is a rotation and not a boost because the transformation between two frames with the same four-velocity direction of motion but different orientation is a rotation of their spatial triads.
 
-**(c)** Write (1) as a product in the order written, $\tilde U_{\mathrm{int}}=\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$, with $\tilde U_{\mathrm{lor},1}=\tilde U_{\vec v+d\vec v}$ the first factor and $\tilde U_{\mathrm{lor},2}=\tilde U_{\vec v}^{\natural}=\tilde U_{-\vec v}$ the second. Let $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_v$ be their directions and $\theta_{\mathrm{rap},1},\theta_{\mathrm{rap},2}$ their rapidities, $\tanh\theta_{\mathrm{rap},1}=|\vec v+d\vec v|/c$, $\tanh\theta_{\mathrm{rap},2}=v$. The parent's boxed result for the product $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ of two boost rotors then applies with the rotation angle $\theta_W$ of $\tilde{u}$ given by
+**(c)** Write (1) as a product in the order written, $\tilde U_{\mathrm{int}}=\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$, with $\tilde U_{\mathrm{lor},1}=\tilde U_{\vec v+d\vec v}$ the first factor and $\tilde U_{\mathrm{lor},2}=\tilde U_{\vec v}^{\natural}=\tilde U_{-\vec v}$ the second. Let $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_{\mathrm{rap}}$ be their directions and $\theta_{\mathrm{rap},1},\theta_{\mathrm{rap},2}$ their rapidities, $\tanh\theta_{\mathrm{rap},1}=|\vec v+d\vec v|/c$, $\tanh\theta_{\mathrm{rap},2}=v$. The parent's boxed result for the product $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ of two boost rotors then applies with the rotation angle $\theta_W$ of $\tilde{u}$ given by
 $$
 \tan\frac{\theta_W}{2}
 =\frac{\sinh\frac{\theta_{\mathrm{bst},1}}{2}\,\sinh\frac{\theta_{\mathrm{bst},2}}{2}\,\sin\theta_{\mathrm{btw}}}
 {\cosh\frac{\theta_{\mathrm{bst},1}}{2}\,\cosh\frac{\theta_{\mathrm{bst},2}}{2}+\sinh\frac{\theta_{\mathrm{bst},1}}{2}\,\sinh\frac{\theta_{\mathrm{bst},2}}{2}\,\cos\theta_{\mathrm{btw}}},
 \tag{4}
 $$
-where $\theta_{\mathrm{btw}}$ is the angle between $\vec u_x$ and $\vec u_y$, i.e. between $\vec u_{\vec v+d\vec v}$ and $-\vec u_v$. The axis is the parent's: for the product written in this order it is $-\vec u_{\vec u_x\times\vec u_y}$. This form of the answer is exact for the finite step $dr'_t$ of the clock; the next problem takes the limit.
+where $\theta_{\mathrm{btw}}$ is the angle between $\vec u_x$ and $\vec u_y$, i.e. between $\vec u_{\vec v+d\vec v}$ and $-\vec u_{\mathrm{rap}}$. The axis is the parent's: for the product written in this order it is $-\vec u_{\vec u_x\times\vec u_y}$. This form of the answer is exact for the finite step $dr'_t$ of the clock; the next problem takes the limit.
 
 ## Problem 2: The Thomas Precession Rate
 
@@ -75,7 +75,7 @@ with axis along $\vec a\times\vec v$, and that in the non-relativistic limit $\v
 
 **Solution.** Decompose the acceleration into parts parallel and perpendicular to the velocity,
 $$
-\vec a_\parallel=(\vec a\cdot\vec u_v)\vec u_v,
+\vec a_\parallel=(\vec a\cdot\vec u_{\mathrm{rap}})\vec u_{\mathrm{rap}},
 \qquad
 \vec a_\perp=\vec a-\vec a_\parallel,
 \qquad
@@ -83,7 +83,7 @@ $$
 \tag{6}
 $$
 
-*The angle $\theta_{\mathrm{btw}}$.* The direction $\vec u_y=-\vec u_v$ is fixed; the direction $\vec u_x=\vec u_{\vec v+d\vec v}$ turns away from $\vec u_v$ by the small angle $\theta_{\mathrm{dfl}}$ with
+*The angle $\theta_{\mathrm{btw}}$.* The direction $\vec u_y=-\vec u_{\mathrm{rap}}$ is fixed; the direction $\vec u_x=\vec u_{\vec v+d\vec v}$ turns away from $\vec u_{\mathrm{rap}}$ by the small angle $\theta_{\mathrm{dfl}}$ with
 $$
 \theta_{\mathrm{dfl}}=\frac{|\vec a_\perp|}{v}\,\frac{dr'_t}{c}+O\!\left(\frac{d{r'_{t}}^{2}}{c^{2}}\right).
 \tag{7}
@@ -96,9 +96,9 @@ $$
 \tag{8}
 $$
 
-*The rapidity $\theta_{\mathrm{rap},1}$.* Since $\tanh\theta_{\mathrm{rap}}=v$, the change of rapidity under $v\mapsto v+(\vec a\cdot\vec u_v)dr'_t$ is
+*The rapidity $\theta_{\mathrm{rap},1}$.* Since $\tanh\theta_{\mathrm{rap}}=v$, the change of rapidity under $v\mapsto v+(\vec a\cdot\vec u_{\mathrm{rap}})dr'_t$ is
 $$
-d\theta_{\mathrm{rap}}=\frac{dv}{1-v^{2}}=\frac{\gamma^2}{c^{2}}(\vec a\cdot\vec u_v)\,dr'_t+O((dr'_t/c)^2),
+d\theta_{\mathrm{rap}}=\frac{dv}{1-v^{2}}=\frac{\gamma^2}{c^{2}}(\vec a\cdot\vec u_{\mathrm{rap}})\,dr'_t+O((dr'_t/c)^2),
 \qquad\text{so}\qquad \theta_{\mathrm{rap},1}=\theta_{\mathrm{rap}}+d\theta_{\mathrm{rap}},\quad \theta_{\mathrm{rap},2}=\theta_{\mathrm{rap}} .
 \tag{9}
 $$
@@ -154,16 +154,16 @@ $$
 $$
 which follows from $v^{2}=1-\gamma^{-2}$ and $\gamma^2-1=(\gamma-1)(\gamma+1)$. Substituting (14) into (13) gives the magnitude in (5).
 
-*The direction.* In the notation of Problem 1(c), the parent's axis rule for the product $\tilde U_{\mathrm{int}}=\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ in the order written gives the axis $-\vec u_{\vec u_x\times\vec u_y}$, where $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_v$. Then
+*The direction.* In the notation of Problem 1(c), the parent's axis rule for the product $\tilde U_{\mathrm{int}}=\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ in the order written gives the axis $-\vec u_{\vec u_x\times\vec u_y}$, where $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_{\mathrm{rap}}$. Then
 $$
 -\vec u_x\times\vec u_y
-=-\vec u_{\vec v+d\vec v}\times(-\vec u_v)
-=\vec u_{\vec v+d\vec v}\times\vec u_v
-=\left(\vec u_v+\frac{\vec a_\perp}{v}\frac{dr'_t}{c}\right)\times\vec u_v
-=\frac{dr'_t}{c\,v}\,\vec a_\perp\times\vec u_v
+=-\vec u_{\vec v+d\vec v}\times(-\vec u_{\mathrm{rap}})
+=\vec u_{\vec v+d\vec v}\times\vec u_{\mathrm{rap}}
+=\left(\vec u_{\mathrm{rap}}+\frac{\vec a_\perp}{v}\frac{dr'_t}{c}\right)\times\vec u_{\mathrm{rap}}
+=\frac{dr'_t}{c\,v}\,\vec a_\perp\times\vec u_{\mathrm{rap}}
 =\frac{dr'_t}{c\,v^2}\,\vec a\times\vec v,
 $$
-where the last step uses $\vec a_\perp\times\vec u_v=\frac{1}{v}(\vec a\times\vec v)$. Its direction is $\vec u_{\vec a\times\vec v}$, so the precession is along $\vec a\times\vec v$ and (5) holds as a vector equation.
+where the last step uses $\vec a_\perp\times\vec u_{\mathrm{rap}}=\frac{1}{v}(\vec a\times\vec v)$. Its direction is $\vec u_{\vec a\times\vec v}$, so the precession is along $\vec a\times\vec v$ and (5) holds as a vector equation.
 
 *Non-relativistic limit.* As $v\to0$, $\gamma\to1$ and $\gamma^2/(\gamma+1)\to\tfrac12$, so
 $$
@@ -204,7 +204,7 @@ $$
 \tan\frac{\theta_W}{2}=\frac{\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\sin\theta_{\mathrm{dfl}}}{\cosh^2\frac{\theta_{\mathrm{bst}}}{2}-\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\cos\theta_{\mathrm{dfl}}}
 =\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
 $$
-and the parent's axis rule places the rotation along $-(\vec u_x\times\vec u_y)$: in the basis used, $\vec u_x=\vec u_{\vec v+d\vec v}=\vec e_x+\frac{a\,dr'_t}{c\,v}\vec e_y$ is the direction of the first factor $\tilde U_{\vec v+d\vec v}$, $\vec u_y=-\vec u_v=-\vec e_x$ that of the second factor $\tilde U_{\vec v}^{\natural}$, and
+and the parent's axis rule places the rotation along $-(\vec u_x\times\vec u_y)$: in the basis used, $\vec u_x=\vec u_{\vec v+d\vec v}=\vec e_x+\frac{a\,dr'_t}{c\,v}\vec e_y$ is the direction of the first factor $\tilde U_{\vec v+d\vec v}$, $\vec u_y=-\vec u_{\mathrm{rap}}=-\vec e_x$ that of the second factor $\tilde U_{\vec v}^{\natural}$, and
 $$
 -\vec u_x\times\vec u_y=-\left(\vec e_x+\frac{a\,dr'_t}{c\,v}\vec e_y\right)\times(-\vec e_x)=\left(\vec e_x+\frac{a\,dr'_t}{c\,v}\vec e_y\right)\times \vec e_x=\frac{a\,dr'_t}{c\,v}\,\vec e_y\times \vec e_x=-\frac{a\,dr'_t}{c\,v}\,\vec e_z,
 $$
@@ -304,9 +304,9 @@ along $\vec a\times\vec v$, and the non-relativistic limit $\vec\omega_T\approx\
 | $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ |
 | $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p_\Phi$ | Four-momentum |
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau$ | Four-force, in $\mathbb{B}_{\Phi}$ |
-| $\gamma=(1-\vec v^{2})^{-1/2}$ | Lorentz factor |
-| $\theta_{\mathrm{rap}}$, $\tanh\theta_{\mathrm{rap}}=v$ | Rapidity; $v=\lvert\vec v\rvert$, $\vec u_v=\vec v/v$ |
-| $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_v$ | Lab-to-rest boost rotor, Hermitian, in $\mathbb{B}_{\Psi}$ |
+| $\gamma=(1-\vec v^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor, read from the rapidity |
+| $\theta_{\mathrm{rap}}$, $\tanh\theta_{\mathrm{rap}}=v$ | Rapidity; $v=\lvert\vec v\rvert$, $\vec u_{\mathrm{rap}}=\vec v/v$ |
+| $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm{rap}}$ | Lab-to-rest boost rotor, Hermitian, in $\mathbb{B}_{\Psi}$ |
 | $\vec a=c\,d\vec v/dr'_t$, $\vec a_\perp$ | Lab acceleration; its part perpendicular to $\vec v$ |
 | $\tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\tilde U_{\vec v}^{-1}$ | Rotor between neighbouring rest frames |
 | $\tilde U_{\Psi,\mathrm b}$, $\tilde{u}$ | Boost and rotation factors of $\tilde U_{\mathrm{int}}=\tilde U_{\Psi,\mathrm b}\tilde{u}$ |

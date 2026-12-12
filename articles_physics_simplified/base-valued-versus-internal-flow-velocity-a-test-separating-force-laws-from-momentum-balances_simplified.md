@@ -5,6 +5,8 @@
 
 **Claim.** Whether a rung's fluid ends in a force law or in a momentum balance is decided at the first line of the derivation by a property of the velocity the rung supplies: is the fluid's velocity a single distinguished vector of the base, or a family of internal elements indexed by the base's directions? — and because a force law is an equation for the acceleration of a trajectory, while an internal velocity supplies no tangent vector to differentiate along, the matrix rung's equation relates a momentum's divergence to a curvature and is not an equation for an acceleration.
 
+The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
+
 ## The Load-Bearing Ideas
 
 ### 1. The test, as two clauses

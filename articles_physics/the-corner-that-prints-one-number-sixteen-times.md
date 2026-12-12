@@ -13,7 +13,7 @@ the mass $\mu_{\Xi}$?
 **The answer.**
 
 $$
-\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }1/\mu_{\Xi},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }1/\mu_{\Xi},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}\ \text{holds identically sixteen times.}\;}
 $$
 
 **The claim.** The deletion does not remove the corner's subject. Every one of the sixteen components keeps a

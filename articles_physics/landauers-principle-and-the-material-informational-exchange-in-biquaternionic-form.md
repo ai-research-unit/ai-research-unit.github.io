@@ -44,16 +44,16 @@ The bound is tight: it is approached by a quasistatic erasure, and the deficit $
 The derivation uses only the second law. Before erasure the memory is maximally ignorant of its bit, so its entropy is $\log 2$ in nats; after erasure the bit is known, so the entropy is zero. The information lost by the memory is
 
 $$
-\delta S_{\rm info} = -\log 2 .
+\delta S_{\mathrm{info}} = -\log 2 .
 $$
 
 The memory and the environment together form a closed system, whose entropy cannot decrease:
 
 $$
-\delta S_{\rm info} + \delta S_{\rm env} \ge 0 \qquad\Longrightarrow\qquad \delta S_{\rm env} \ge \log 2 .
+\delta S_{\mathrm{info}} + \delta S_{\mathrm{env}} \ge 0 \qquad\Longrightarrow\qquad \delta S_{\mathrm{env}} \ge \log 2 .
 $$
 
-If the environment is a heat bath at temperature $T$ and the process is reversible for the bath itself, then the heat delivered to it is $Q = T\,\delta S_{\rm th,env}$ with $\delta S_{\rm th,env} = \delta S_{\rm env}$ — the material and the thermodynamic entropy are the same number — so
+If the environment is a heat bath at temperature $T$ and the process is reversible for the bath itself, then the heat delivered to it is $Q = T\,\delta S_{\mathrm{th},env}$ with $\delta S_{\mathrm{th},env} = \delta S_{\mathrm{env}}$ — the material and the thermodynamic entropy are the same number — so
 
 $$
 Q \ge T\log 2 .
@@ -94,13 +94,13 @@ $$
 an element of $\mathbb{B}_{\Phi}$: an imaginary scalar component $iE$ and a real vector component. The energy is the timelike component, $E = -i\,\mathrm{Sc}(\tilde{P}_{\Phi})$, and heat is a change of it. The material ledger of a thermodynamic process is the energy account
 
 $$
-\delta E_{\rm env} = Q ,
+\delta E_{\mathrm{env}} = Q ,
 $$
 
 with the entropy of a bath at temperature $T$ related to the heat it receives by the Clausius relation
 
 $$
-\delta S_{\rm th,env} = \frac{Q}{T} .
+\delta S_{\mathrm{th},env} = \frac{Q}{T} .
 $$
 
 The temperature is the conversion factor between the two ledgers: it converts energy in $\mathbb{B}_{\Phi}$ into entropy in the informational currency.
@@ -189,19 +189,19 @@ The erasure map is a contraction with an empty spectrum: its linear part on the 
 The memory is not isolated. Its entropy change is compensated by the environment, and the second law for the pair is
 
 $$
-\delta\mathcal{S}_{\rm info} + \delta\mathcal{S}_{\rm env} \ge 0 ,
+\delta\mathcal{S}_{\mathrm{info}} + \delta\mathcal{S}_{\mathrm{env}} \ge 0 ,
 $$
 
-both entropies measured in nats. For erasure of a full bit, $\delta\mathcal{S}_{\rm info} = -\log 2$, so
+both entropies measured in nats. For erasure of a full bit, $\delta\mathcal{S}_{\mathrm{info}} = -\log 2$, so
 
 $$
-\delta\mathcal{S}_{\rm env} \ge \log 2 .
+\delta\mathcal{S}_{\mathrm{env}} \ge \log 2 .
 $$
 
-Using the Clausius relation $\delta S_{\rm th,env} = Q/T$, the two entropies being the same number, gives the heat delivered to the bath,
+Using the Clausius relation $\delta S_{\mathrm{th},env} = Q/T$, the two entropies being the same number, gives the heat delivered to the bath,
 
 $$
-Q = T\,\delta\mathcal{S}_{\rm env} \ge T\log 2 ,
+Q = T\,\delta\mathcal{S}_{\mathrm{env}} \ge T\log 2 ,
 $$
 
 which is Landauer's principle. The **exchange rate** is therefore $T$ per nat of erased information, or $T\log 2$ per bit; the heat is the material ledger's entry corresponding to the informational ledger's debit.
@@ -282,7 +282,7 @@ $$
 \delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi}) \qquad (\text{a full bit: } -\log 2),
 $$
 
-and the second law forces a compensating environment entropy $\delta\mathcal{S}_{\rm env}\ge\mathcal{S}(\tilde{Ϛ}_{\Psi})$, hence a heat
+and the second law forces a compensating environment entropy $\delta\mathcal{S}_{\mathrm{env}}\ge\mathcal{S}(\tilde{Ϛ}_{\Psi})$, hence a heat
 
 $$
 \boxed{\;Q \ge T\,\mathcal{S}(\tilde{Ϛ}_{\Psi}) \qquad (\text{a full bit: } T\log 2)\;}.
@@ -314,7 +314,7 @@ Reversible operations — rotor conjugations — preserve the biquaternion norm,
 | $\tilde{P}_{\Phi} = iEe_t + \vec p_\Phi$ | Material four-momentum (energy-momentum) |
 | $E = -i\,\mathrm{Sc}(\tilde{P}_{\Phi})$ | Energy (timelike component) |
 | $Q$, $T$ | Heat and temperature; the Boltzmann constant is one |
-| $\delta S_{\rm th,env} = Q/T$ | Clausius relation |
+| $\delta S_{\mathrm{th},env} = Q/T$ | Clausius relation |
 | $Q_{\min} = T\log 2$ | Landauer cost of erasing one bit |
 | $Q \ge T\,\mathcal{S}(\tilde{Ϛ}_{\Psi})$ | Landauer bound for a general state |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |

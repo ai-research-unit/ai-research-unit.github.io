@@ -29,11 +29,11 @@ The reason the list is fixed is structural rather than numerical: the divergence
 
 ### 3. The mass and the pole are one parameter
 
-$M_{\rm pole}=m(\mu)[1+\tfrac43\alpha_{s}/\pi+\tfrac{\alpha_{s}}{\pi}\ln(\mu^{2}/m^{2})+\cdots]$, and at $\mu=m$ the logarithm vanishes. The conversion is finite, scheme-dependent on one side and not the other, and adds no row.
+$M_{\mathrm{pole}}=m(\mu)[1+\tfrac43\alpha_{s}/\pi+\tfrac{\alpha_{s}}{\pi}\ln(\mu^{2}/m^{2})+\cdots]$, and at $\mu=m$ the logarithm vanishes. The conversion is finite, scheme-dependent on one side and not the other, and adds no row.
 
 A matching relates two theories; a conversion relates two definitions inside one. Adding pole masses to $\overline{\mathrm{MS}}$ masses to get twenty is the error the count forecloses.
 
-The formula is the whole content: $M_{\rm pole}=m(\mu)[1+\tfrac43\alpha_{s}/\pi+\tfrac{\alpha_{s}}{\pi}\ln(\mu^{2}/m^{2})+\cdots]$, and at $\mu=m$ the logarithm vanishes so the two numbers coincide up to a finite constant. A conversion is inside one theory; a matching is between two. The first is a change of definition and the second is a boundary condition, and the count of parameters is affected by neither.
+The formula is the whole content: $M_{\mathrm{pole}}=m(\mu)[1+\tfrac43\alpha_{s}/\pi+\tfrac{\alpha_{s}}{\pi}\ln(\mu^{2}/m^{2})+\cdots]$, and at $\mu=m$ the logarithm vanishes so the two numbers coincide up to a finite constant. A conversion is inside one theory; a matching is between two. The first is a change of definition and the second is a boundary condition, and the count of parameters is affected by neither.
 
 ### 4. The one coefficient fixed by topology
 

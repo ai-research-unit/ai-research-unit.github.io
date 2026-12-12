@@ -37,7 +37,7 @@ $$
 \mathcal{L}_{\text{part}}=-\frac{m}{\gamma}-V(r), \qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}}=\cosh\theta_{\mathrm{rap}},
 $$
 
-with $\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n$, so the kinetic term is $-m/\gamma=-m\operatorname{sech}\theta_{\mathrm{rap}}$ and the speed $v$ is the reading of the parameter.
+with $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so the kinetic term is $-m/\gamma=-m\operatorname{sech}\theta_{\mathrm{rap}}$ and the speed $v$ is the reading of the parameter.
 
 and the two conserved quantities are the **generalized energy**
 

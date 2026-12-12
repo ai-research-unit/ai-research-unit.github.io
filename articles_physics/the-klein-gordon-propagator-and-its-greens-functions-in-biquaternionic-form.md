@@ -190,7 +190,7 @@ p\,\frac{\sin(\Omega_p r'_t)}{\Omega_p}\,\sin(pr),
 \Omega_p=\sqrt{p^2+4\pi^{2}\nu_m^{2}}.
 $$
 
-The substitution $p=m\sinh u$, which is the hyperboloid parametrization of the mass shell, gives $\Omega_p=m\cosh u$, $dp=2\pi\nu_m\cosh u\,du$, and
+The substitution $p=m\sinh u$, which is the hyperboloid parametrization of the mass shell — $u=\theta_{\mathrm{rap}}$ is the mode's rapidity — gives $\Omega_p=m\cosh u$, $dp=2\pi\nu_m\cosh u\,du$, and
 
 $$
 \frac{p\,dp}{\Omega_p}=2\pi\nu_m\sinh u\,du,

@@ -63,7 +63,7 @@ $$
 
 ### Spacelike
 
-$N=\mu^{2}>0$: the one-sheeted hyperboloid, again three-dimensional: with $p_0=\mu\sinh s$ and $\lvert\vec p\rvert=\mu\cosh s$ it is $S^{2}\times\mathbb{R}$. It is not the momentum space of a physical particle, but it is a perfectly good orbit and its representations are used for tachyons, for spacelike separations in Euclidean field theory, and as a mathematical object.
+$N=\mu^{2}>0$: the one-sheeted hyperboloid, again three-dimensional: with $p_0=\mu\sinh\theta_{\mathrm{rap}}$ and $\lvert\vec p\rvert=\mu\cosh\theta_{\mathrm{rap}}$ (the parameter $s$ of the orbit is its rapidity) it is $S^{2}\times\mathbb{R}$. It is not the momentum space of a physical particle, but it is a perfectly good orbit and its representations are used for tachyons, for spacelike separations in Euclidean field theory, and as a mathematical object.
 
 $$
 \mathcal{O}_{\imath}=\{p:N=\mu^{2}\}\cong S^{2}\times\mathbb{R},

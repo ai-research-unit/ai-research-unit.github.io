@@ -182,7 +182,7 @@ The claim is that the five steps produce each rung's fluid, and the check is to 
 | S3 the types | real central, central imaginary | same | four types | real central, Hermitian traceless | four eigenvalues, frame's twelve |
 | S4 the order | phase first order, scale second | phase first order, scale second | phase first order, frame's | frame first order, scale second | frame's guidance algebraic, density second |
 | S5 the sort | velocity is a gradient, in | velocity a four-gradient, in | velocity a direction, in | velocity a direction, in | velocity internal, on |
-| the output | Euler with the quantum force | Euler with $\gamma^{-1}$ | the spin fluid's acceleration | Euler, projected | the momentum balance |
+| the output | Euler with the quantum force | Euler with $\gamma^{-1}=\operatorname{sech}\theta_{\mathrm{rap}}$ | the spin fluid's acceleration | Euler, projected | the momentum balance |
 
 Two readings of the matrix, and both are the article's point. The columns differ — the words differ, the orders differ, the sorts differ — and the rows are the same operation. The skeleton is the rows; the declension is the column. A new Lagrangian is a new column, and the question of whether it is a fluid is the question of whether its column can be filled.
 

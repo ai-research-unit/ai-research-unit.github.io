@@ -5,6 +5,8 @@
 
 **Claim.** Two boosts do not compose to a boost: their product is a boost times a rotation that grows like the product of the two rapidities and vanishes only when the two directions are collinear — the Thomas–Wigner rotation, here a single term of a product — and the reason is the one bracket-table entry $[K_a,K_b]=-\epsilon_{abc}J_c$, the commutator of two boosts being a rotation.
 
+The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
+
 ## The Load-Bearing Ideas
 
 ### 1. The bracket table, and the one identity behind it

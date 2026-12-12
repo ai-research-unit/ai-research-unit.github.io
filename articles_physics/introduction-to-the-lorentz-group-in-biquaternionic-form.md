@@ -48,7 +48,7 @@ an antisymmetric array with $\binom{4}{2}=6$ entries. The six belong to $\mathrm
 
 ## Boosts and Rotations
 
-The two families. A **rotation** fixes the time axis and acts on space by an orthogonal matrix; it has an axis $\vec u_n$ and an angle $\theta$, is $R(\vec u_n,\theta)=\exp(-\theta\,\vec u_n\cdot\mathbf J)$, and returns to the identity at $\theta=2\pi$. A **boost** fixes a plane through the time axis and acts on the other two directions by a hyperbolic rotation. With $\boldsymbol\beta=\beta\vec u_n$ and $\gamma=(1-\beta^2)^{-1/2}$,
+The two families. A **rotation** fixes the time axis and acts on space by an orthogonal matrix; it has an axis $\vec u_n$ and an angle $\theta$, is $R(\vec u_n,\theta)=\exp(-\theta\,\vec u_n\cdot\mathbf J)$, and returns to the identity at $\theta=2\pi$. A **boost** fixes a plane through the time axis and acts on the other two directions by a hyperbolic rotation. With $\boldsymbol\beta=\beta\vec u_n$, $\beta=\tanh\theta_{\mathrm{rap}}$ and $\gamma=(1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$,
 
 $$
 \Lambda_{\mathrm b}(\vec u_n,w)=
@@ -65,10 +65,10 @@ Rapidity is the additive parameter. The velocity addition law is the addition th
 The group is made of their products. Every element of $\mathrm{SO}^{+}(1,3)$ is a boost followed by a rotation,
 
 $$
-\boxed{\ \Lambda=\Lambda_{\mathrm b}(\vec\beta)\,\Lambda_{\mathrm{rot}}(\vec u_n,\theta)\ }
+\boxed{\ \Lambda=\Lambda_{\mathrm b}(\vec\theta_{\mathrm{rap}})\,\Lambda_{\mathrm{rot}}(\vec u_n,\theta)\ }
 $$
 
-and the three parameters are unique: the first column of $\Lambda$ is $(\gamma,-\gamma\vec\beta)$, so $\vec\beta$ is read off, and what remains after the boost is removed fixes the time axis and is therefore a rotation. So the boosts and the rotations generate the group, and two factors suffice: a frame is fixed by the velocity of the observer and the orientation of the observer's axes, and by nothing else.
+and the three parameters are unique: the first column of $\Lambda$ is $(\gamma,-\gamma\vec v)$, so $\vec v$ is read off, and what remains after the boost is removed fixes the time axis and is therefore a rotation. So the boosts and the rotations generate the group, and two factors suffice: a frame is fixed by the velocity of the observer and the orientation of the observer's axes, and by nothing else.
 
 **This is not a product of groups.** The boosts are not closed under composition, since two boosts about different axes compose to a boost and a rotation, so the group is not $\mathrm{Boost}\times\mathrm{SU}(2)$; what is a product is the set of elements.
 

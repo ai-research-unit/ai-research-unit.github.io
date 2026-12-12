@@ -102,9 +102,9 @@ The third reading is where the framework's null structure pays. Expansion and sh
 
 One theorem links this article to the next, and it is the cleanest statement of what the algebra does and does not do.
 
-**Goldberg–Sachs.** In a spacetime satisfying the vacuum Einstein equations — more generally, in any Einstein space — a null congruence is geodesic and shear-free if and only if the Weyl scalar $\tilde{Ξ}_{0}$ vanishes in the tetrad adapted to it.
+**Goldberg–Sachs.** In a spacetime satisfying the vacuum Einstein equations — more generally, in any Einstein space — a null congruence is geodesic and shear-free if and only if the leading tetrad component of the trace-free curvature vanishes in the tetrad adapted to it.
 
-The theorem is a theorem of Newman–Penrose analysis, established in 1962, and it is not derived here. Its two sides are both objects the algebra hosts: the hypothesis is $\kappa=0$ and $\sigma=0$, two of the twelve coefficients of this article; the conclusion is $\tilde{Ξ}_{0}=0$, one of the five scalars of the next. What the framework contributes is not the implication but the fact that hypothesis and conclusion are read in one frame — the same tetrad that makes $l$ a matrix unit makes $\kappa$ and $\sigma$ its derivatives and makes $\tilde{Ξ}_{0}$ the contraction of the curvature with it.
+The theorem is a theorem of Newman–Penrose analysis, established in 1962, and it is not derived here. Its two sides are both objects the algebra hosts: the hypothesis is $\kappa=0$ and $\sigma=0$, two of the twelve coefficients of this article; the conclusion is the vanishing of that leading component. What the framework contributes is not the implication but the fact that hypothesis and conclusion are read in one frame — the same tetrad that makes $l$ a matrix unit makes $\kappa$ and $\sigma$ its derivatives and makes that component the contraction of the curvature with it.
 
 What the framework does not contribute is the implication itself, and the reason is the same as everywhere else in this section: the coefficients depend on a connection the algebra does not select, and the scalar depends on a curvature the algebra does not determine. Goldberg–Sachs is a statement about the pair of them, and a statement about the pair cannot come from an algebra that supplies neither member.
 

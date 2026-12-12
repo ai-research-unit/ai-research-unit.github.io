@@ -431,9 +431,9 @@ $$
 
 with $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_{\Phi})$ the curvature. The scalar part of the square is the covariant d'Alembertian and the vector part is the curvature; both are read in *The Covariant Derivative and Connection in Biquaternionic Form*.
 
-The coupling, and the letter $\kappa$. A few articles write the same operator as $\tilde\nabla_\Phi+i\kappa\mathcal A$, with $\kappa$ the coupling and $\mathcal A$ the connection. That is one object under two spellings, $\kappa=2\pi ϙ$ and $\mathcal A=\tilde A_{\Phi}$. The series writes $2\pi i\,ϙ\tilde A_{\Phi}$, so that $\kappa$ stays free for the retarded denominator $\kappa=1-\vec u_R\cdot\vec\beta$ of *Algebra and Element Conventions*, which is not a coupling.
+The coupling, and the letter $\kappa$. A few articles write the same operator as $\tilde\nabla_\Phi+i\kappa\mathcal A$, with $\kappa$ the coupling and $\mathcal A$ the connection. That is one object under two spellings, $\kappa=2\pi ϙ$ and $\mathcal A=\tilde A_{\Phi}$. The series writes $2\pi i\,ϙ\tilde A_{\Phi}$, so that $\kappa$ stays free for the retarded denominator $\kappa=1-\vec u_R\cdot\vec v/c$ of *Algebra and Element Conventions*, which is not a coupling.
 
-The letter $\kappa$ carries two meanings, separated by article, and both are scalars. In the kinematics articles it is the retarded denominator $1-\vec u_R\cdot\vec\beta$. In the articles on the generalized Maxwell–Dirac operator it is the complex shift added to the gradient, $\tilde\nabla_\Phi+\kappa$ with $\kappa\in\mathbb{C}$, and it is written in the expression and never in the subscript of a glyph. The two uses do not meet in one computation, and an article that uses $\kappa$ says which of the two it means.
+The letter $\kappa$ carries two meanings, separated by article, and both are scalars. In the kinematics articles it is the retarded denominator $1-\vec u_R\cdot\vec v/c$. In the articles on the generalized Maxwell–Dirac operator it is the complex shift added to the gradient, $\tilde\nabla_\Phi+\kappa$ with $\kappa\in\mathbb{C}$, and it is written in the expression and never in the subscript of a glyph. The two uses do not meet in one computation, and an article that uses $\kappa$ says which of the two it means.
 
 ## The Two First-Order Equations and Their Symbol
 

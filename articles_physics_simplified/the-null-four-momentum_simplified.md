@@ -5,7 +5,7 @@
 
 **Claim.** A massless particle's four-momentum is an element of vanishing biquaternion norm — a zero divisor — and the cone that carries it derives that the propagation speed is $1$ and that it is the same in every frame, the absence of a rest frame, and the identity of the null momentum with a scaled idempotent, but it does not derive the value $m=0$ or any mass scale at all.
 
-**Symbols:** $\mathbb{B}_\Phi$ the material sector, $\mathbb{B}_\Psi$ the informational (Hermitian) sector; $\tilde P_\Phi=m\tilde V_\Phi=\gamma m(i\,e_t+\vec v)=iEe_t+\vec p$ the four-momentum, with $\gamma=(1-\vec v^{2})^{-1/2}$, $E=\gamma m$, $\vec p=\gamma m\vec v$; $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ the biquaternion norm, also written $N$; $\tilde\Pi_{\mathrm{id}}(\vec u)=\frac12(e_t+i\vec u)$ the idempotent along the unit direction $\vec u$; $\tilde U$ a unit-norm rotor; $\digamma_{\mathrm{scl}}$ a scalar rescaling; $\Box_\Phi$ the d'Alembertian.
+**Symbols:** $\mathbb{B}_\Phi$ the material sector, $\mathbb{B}_\Psi$ the informational (Hermitian) sector; $\tilde P_\Phi=m\tilde V_\Phi=\gamma m(i\,e_t+\vec v)=iEe_t+\vec p$ the four-momentum, with $\gamma=(1-\vec v^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$, $\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$, $E=\gamma m=m\cosh\theta_{\mathrm{rap}}$, $\vec p=\gamma m\vec v=m\sinh\theta_{\mathrm{rap}}\,\vec u_p$; $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ the biquaternion norm, also written $N$; $\tilde\Pi_{\mathrm{id}}(\vec u)=\frac12(e_t+i\vec u)$ the idempotent along the unit direction $\vec u$; $\tilde U$ a unit-norm rotor; $\digamma_{\mathrm{scl}}$ a scalar rescaling; $\Box_\Phi$ the d'Alembertian.
 
 ## The Load-Bearing Ideas
 

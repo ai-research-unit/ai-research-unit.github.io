@@ -5,6 +5,8 @@
 
 **Claim.** The biquaternion algebra carries the conformal *structure* — the zero set of its norm is the light cone, and the algebra inverse composed with parity is the conformal inversion from which the special conformal transformations are built — but it does not carry the conformal *group*: six of the fifteen generators are elements of $\mathbb{B}$, the dilation is realized by a non-invertible element, and translations and special conformal transformations are not elements of $\mathbb{B}$ at all.
 
+Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
+
 ## The Load-Bearing Ideas
 
 ### 1. The fifteen generators

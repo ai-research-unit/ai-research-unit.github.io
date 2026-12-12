@@ -33,7 +33,7 @@ so the field strength is the commutator of two covariant derivatives contracted 
 
 ### 4. What the transformation leaves: one coordinate, five invariants
 
-**In the polar word $\tilde\Xi=\varrho\exp(i\theta_{\mathrm{cph}})\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ the local transformation moves exactly one coordinate**: $\theta_{\mathrm{cph}}\mapsto\theta_{\mathrm{cph}}+\kappa\Gamma$ with $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$, while $\varrho$, the boost and the rotor are fixed — a central scalar phase cannot change a modulus, a rapidity, or turn a rotor.
+**In the polar word $\tilde\Xi=\varrho\exp(i\theta_{\mathrm{cph}})\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u_{\mathrm{rap}})\tilde u_{\mathrm r}$ the local transformation moves exactly one coordinate**: $\theta_{\mathrm{cph}}\mapsto\theta_{\mathrm{cph}}+\kappa\Gamma$ with $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$, while $\varrho$, the boost and the rotor are fixed — a central scalar phase cannot change a modulus, a rapidity, or turn a rotor.
 
 **The kinetic momentum is the invariant, and neither piece of it is.** The covariant wavevector $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\nabla_\Phi\theta_{\mathrm{cph}}+\kappa\tilde A_\Phi$ is unchanged because the two shifts cancel; the phase gradient alone and the potential alone are both representative-dependent, so **only their sum is a field of the chart**.
 

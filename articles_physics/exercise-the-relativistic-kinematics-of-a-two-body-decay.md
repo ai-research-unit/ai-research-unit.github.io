@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic kinematics of a two-body decay, using the framework and the notation of the companion article *The Relativistic Two-Body Problem in Biquaternionic Form*. That article is the parent of this exercise: it sets up the kinematics, and what follows applies it. Nothing new is introduced, and every result below is obtained from the tools already defined there.
 
-**What is assumed.** The algebra, the sectors, the conjugations and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and the relative rapidity is $\theta_{\mathrm{rap},\rm rel}$ with $\cosh\theta_{\mathrm{rap},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$. The units are the Original Planck Units, so the speed one and no speed of light appears in the displays that follow.
+**What is assumed.** The algebra, the sectors, the conjugations and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and the relative rapidity is $\theta_{\mathrm{rap},\mathrm{rel}}$ with $\cosh\theta_{\mathrm{rap},\mathrm{rel}} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$. The units are the Original Planck Units, so the speed one and no speed of light appears in the displays that follow.
 
 **What is to be shown.** The problems are: (1) the daughter energies and momentum in the centre-of-momentum frame of a parent at rest; (2) the general case of a moving parent, through the boost biquaternion the parent constructs; (3) the invariant mass of each pair in a three-body decay; (4) the threshold and the opening-angle conditions; (5) a numerical instance, checked to several digits; (6) the non-relativistic limit. Each problem is stated and then solved in full; the value of an exercise article is in the solutions.
 
@@ -17,7 +17,7 @@ This is one of the exercises in the relativity series. It is a set of worked pro
 $$
 A \;\longrightarrow\; 1 + 2, \qquad \tilde{P}_{\Phi,A} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2} .
 $$
-In the rest frame of the parent the total four-momentum is $\tilde{P}_{\Phi,A} = iM\,e_t$, so the parent rest frame **is** the centre-of-momentum (COM) frame of the daughters. Starred scalars refer to that frame: $\vec p_1^* = -\vec p_2^* = \vec p^*$, $p^* = |\vec p^*|$, and $E_1^* + E_2^* = M$. Four-momenta carry the frame label instead, $\tilde{P}_{\Phi,a,\rm CM}$, so that the star is never read as the Hermitian conjugation, under which $\tilde{P}_{\Phi,a}^{*}=-\tilde{P}_{\Phi,a}$. Unstarred quantities refer to the laboratory frame. Because the two-body article already derived the kinematics, several intermediate steps below reproduce its equations; they are included so that the exercise is self-contained.
+In the rest frame of the parent the total four-momentum is $\tilde{P}_{\Phi,A} = iM\,e_t$, so the parent rest frame **is** the centre-of-momentum (COM) frame of the daughters. Starred scalars refer to that frame: $\vec p_1^* = -\vec p_2^* = \vec p^*$, $p^* = |\vec p^*|$, and $E_1^* + E_2^* = M$. Four-momenta carry the frame label instead, $\tilde{P}_{\Phi,a,\mathrm{CM}}$, so that the star is never read as the Hermitian conjugation, under which $\tilde{P}_{\Phi,a}^{*}=-\tilde{P}_{\Phi,a}$. Unstarred quantities refer to the laboratory frame. Because the two-body article already derived the kinematics, several intermediate steps below reproduce its equations; they are included so that the exercise is self-contained.
 
 This exercise also serves to test the parent. The direction of the boost biquaternion that carries the COM frame to the laboratory — a point that repays care — is worked out explicitly in Problem 2.
 
@@ -25,7 +25,7 @@ This exercise also serves to test the parent. The direction of the boost biquate
 
 **Statement.** For $A \to 1+2$ with the parent at rest, derive the daughter energies $E_1^*, E_2^*$, the common momentum magnitude $p^*$, the speeds $v_a^*$, and the released energy $Q$. Show that the decay is allowed exactly when $M \ge m_1 + m_2$.
 
-**Solution.** The conservation law is the single biquaternion equation $\tilde{P}_{\Phi,A} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2}$. In the parent rest frame $\tilde{P}_{\Phi,A} = iM\,e_t$, and writing $\tilde{P}_{\Phi,a,\rm CM} = iE_a^*\,e_t + \vec p_a^*$, the conservation law splits, under the real-linear projections onto the scalar and vector parts of $\mathbb{B}_{\Phi}$, into
+**Solution.** The conservation law is the single biquaternion equation $\tilde{P}_{\Phi,A} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2}$. In the parent rest frame $\tilde{P}_{\Phi,A} = iM\,e_t$, and writing $\tilde{P}_{\Phi,a,\mathrm{CM}} = iE_a^*\,e_t + \vec p_a^*$, the conservation law splits, under the real-linear projections onto the scalar and vector parts of $\mathbb{B}_{\Phi}$, into
 $$
 E_1^* + E_2^* = M, \qquad \vec p_1^* + \vec p_2^* = 0 .
 $$
@@ -93,7 +93,7 @@ E = \Gamma M,
 \qquad
 \Gamma = \frac{1}{\sqrt{1 - V^2}},
 $$
-in the laboratory, so that $\vec V$ is the parent's velocity in the lab. (a) Construct the boost biquaternion $\tilde U_{\rm CM}$ that carries the lab to the COM frame, and verify $\tilde U_{\rm CM}\tilde{P}_{\Phi,A}\tilde U_{\rm CM}^{*} = iM\,e_t$. (b) Identify the rotor that carries the COM daughter four-momenta to the lab. (c) Obtain the lab energies and momenta and the range of a daughter's lab energy.
+in the laboratory, so that $\vec V$ is the parent's velocity in the lab. (a) Construct the boost biquaternion $\tilde U_{\mathrm{CM}}$ that carries the lab to the COM frame, and verify $\tilde U_{\mathrm{CM}}\tilde{P}_{\Phi,A}\tilde U_{\mathrm{CM}}^{*} = iM\,e_t$. (b) Identify the rotor that carries the COM daughter four-momenta to the lab. (c) Obtain the lab energies and momenta and the range of a daughter's lab energy.
 
 **Solution (a).** From $\tilde{P}_{\Phi,A}^{\natural} = iE\,e_t - \vec P$,
 $$
@@ -103,10 +103,10 @@ $$
 $$
 with $\cosh\theta_{\mathrm{rap}} = E/(M) = \Gamma$, $\sinh\theta_{\mathrm{rap}} = |\vec P|/(M) = \Gamma V$, hence $\tanh\theta_{\mathrm{rap}} = V$. This is an element of $\mathbb{B}_{\Psi}$ of unit norm, since $\cosh^2\theta_{\mathrm{rap}} - \sinh^2\theta_{\mathrm{rap}} = 1$. Its principal square root, with $\mathrm{Sc} > 0$, is the boost biquaternion
 $$
-\tilde U_{\rm CM} = \sqrt{-\frac{i}{M}\tilde{P}_{\Phi,A}^{\natural}}
+\tilde U_{\mathrm{CM}} = \sqrt{-\frac{i}{M}\tilde{P}_{\Phi,A}^{\natural}}
 = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_V,
 \qquad
-\tilde U_{\rm CM}\tilde U^{\natural}_{\rm CM} = e_t .
+\tilde U_{\mathrm{CM}}\tilde U^{\natural}_{\mathrm{CM}} = e_t .
 $$
 To verify that it rotates $\tilde{P}_{\Phi,A}$ to $iM\,e_t$, use the component action of the rotor with parameter $\vec u_V$, which is the boost to the frame moving with velocity $\vec V$. On a four-momentum $(E_1, \vec P_1)$ it acts as
 $$
@@ -122,19 +122,19 @@ and, using $\vec V\cdot\vec P = \Gamma MV^2$,
 $$
 \vec P_2 = \Gamma M\vec V + (\Gamma-1)\Gamma M\vec V - \Gamma^2 M\vec V = 0 .
 $$
-Hence $\tilde U_{\rm CM}\tilde{P}_{\Phi,A}\tilde U_{\rm CM}^{*} = iM\,e_t$, which is precisely the statement that $\tilde U_{\rm CM}$ is the boost to the COM frame.
+Hence $\tilde U_{\mathrm{CM}}\tilde{P}_{\Phi,A}\tilde U_{\mathrm{CM}}^{*} = iM\,e_t$, which is precisely the statement that $\tilde U_{\mathrm{CM}}$ is the boost to the COM frame.
 
-**Solution (b).** The rotation generated by $\tilde U_{\rm CM}$ carries the lab to the COM frame. The inverse rotation is generated by the quaternion conjugate,
+**Solution (b).** The rotation generated by $\tilde U_{\mathrm{CM}}$ carries the lab to the COM frame. The inverse rotation is generated by the quaternion conjugate,
 $$
-\tilde U^{\natural}_{\rm CM} = \cosh\frac{\theta_{\mathrm{bst}}}{2} - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_V
+\tilde U^{\natural}_{\mathrm{CM}} = \cosh\frac{\theta_{\mathrm{bst}}}{2} - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_V
 = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,(-\vec u_V),
 $$
 which is the boost biquaternion of the same rapidity in the opposite direction. The COM daughter four-momenta are therefore carried to the laboratory by
 $$
-\tilde{P}_{\Phi,a} = \tilde U^{\natural}_{\rm CM}\,\tilde{P}_{\Phi,a,\rm CM}\,\tilde U^{\natural}_{\rm CM}{}^{*} .
+\tilde{P}_{\Phi,a} = \tilde U^{\natural}_{\mathrm{CM}}\,\tilde{P}_{\Phi,a,\mathrm{CM}}\,\tilde U^{\natural}_{\mathrm{CM}}{}^{*} .
 $$
 
-> **Remark on the parent's boost convention.** The parent writes the rest-to-lab rotation as $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$ with $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_V$, the quaternion conjugate of the rotor that carries the laboratory frame to the parent rest frame - the sign of the vector part being opposite to that of the lab-to-rest rotor, as the parent states. That rotor produces $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$, in agreement with the component formula quoted immediately below it in the parent; the biquaternion and component forms therefore agree. We work with the physical convention, in which a forward-emitted daughter ($\vec V\cdot\vec p_a^* > 0$) gains energy, and which corresponds to the inverse rotor above.
+> **Remark on the parent's boost convention.** The parent writes the rest-to-lab rotation as $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\mathrm{CM}}\tilde U_{\Psi,\mathrm b}^{*}$ with $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_V$, the quaternion conjugate of the rotor that carries the laboratory frame to the parent rest frame - the sign of the vector part being opposite to that of the lab-to-rest rotor, as the parent states. That rotor produces $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$, in agreement with the component formula quoted immediately below it in the parent; the biquaternion and component forms therefore agree. We work with the physical convention, in which a forward-emitted daughter ($\vec V\cdot\vec p_a^* > 0$) gains energy, and which corresponds to the inverse rotor above.
 
 **Solution (c).** Applying the component form of the rotation with the inverse rotor — equivalently, the standard Lorentz transformation with velocity $\vec V$ — gives
 $$
@@ -154,8 +154,8 @@ $$
 $$
 the upper end being forward emission and the lower end backward emission. The two lab four-momenta still sum to $\tilde{P}_{\Phi,A}$, because the rotation is linear:
 $$
-\tilde U^{\natural}_{\rm CM}\left(\tilde{P}_{\Phi,1,\rm CM} + \tilde{P}_{\Phi,2,\rm CM}\right)\tilde U^{\natural}_{\rm CM}{}^{*}
-= \tilde U^{\natural}_{\rm CM}\left(iM\,e_t\right)\tilde U^{\natural}_{\rm CM}{}^{*}
+\tilde U^{\natural}_{\mathrm{CM}}\left(\tilde{P}_{\Phi,1,\mathrm{CM}} + \tilde{P}_{\Phi,2,\mathrm{CM}}\right)\tilde U^{\natural}_{\mathrm{CM}}{}^{*}
+= \tilde U^{\natural}_{\mathrm{CM}}\left(iM\,e_t\right)\tilde U^{\natural}_{\mathrm{CM}}{}^{*}
 = \tilde{P}_{\Phi,A} .
 $$
 
@@ -303,7 +303,7 @@ The kinetic energies are $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$ and $
 
 The non-relativistic approximation of Problem 6 gives, with $\mu = m_1m_2/(m_1+m_2) = 2.2422\times10^{-21}$,
 $$
-p^*_{\rm NR} = \sqrt{2\mu Q} = 5.6664\times10^{-21},
+p^*_{\mathrm{NR}} = \sqrt{2\mu Q} = 5.6664\times10^{-21},
 $$
 which is low by $15.46\%$; and the partition $T_{\mathrm{kin},1}/Q$ is $0.495348$ exactly, against the approximation $m_2/(m_1+m_2) = 0.491634$, an error of $0.75\%$. The momentum formula is poor here because $Q/(m_1+m_2) \approx 0.80$, far from the non-relativistic regime.
 
@@ -320,7 +320,7 @@ v_p^* = 0.106586,
 \qquad
 v_{\pi_{-}}^* = 0.584645,
 \qquad
-\frac{K_p}{Q}\Big|_{\rm exact} = 0.142057,
+\frac{K_p}{Q}\Big|_{\mathrm{exact}} = 0.142057,
 \qquad
 \frac{m_{\pi_{-}}}{m_p+m_{\pi_{-}}} = 0.129491 .
 $$
@@ -375,11 +375,11 @@ p^* \approx \frac{1}{2M}\sqrt{Q\,2(m_1+m_2)\cdot 4m_1m_2}
 = \sqrt{\frac{2Qm_1m_2}{m_1+m_2}}
 = \sqrt{2\mu Q}\;}.
 $$
-Equivalently, since $v_a^* = p^*/E_a^* \approx p^*/m_a$ and the daughters move oppositely, the relative speed is $v_{\rm rel} = v_1^* + v_2^* = p^*(1/m_1 + 1/m_2) = p^*/\mu$, so
+Equivalently, since $v_a^* = p^*/E_a^* \approx p^*/m_a$ and the daughters move oppositely, the relative speed is $v_{\mathrm{rel}} = v_1^* + v_2^* = p^*(1/m_1 + 1/m_2) = p^*/\mu$, so
 $$
-p^* \approx \mu\,v_{\rm rel},
+p^* \approx \mu\,v_{\mathrm{rel}},
 $$
-in agreement with the parent's non-relativistic COM momentum. The kinetic energies follow as $K_a \approx p^{*2}/(2m_a)$; using $p^{*2} = 2\mu Q$ reproduces the partition above, and $Q \approx \tfrac12 \mu v_{\rm rel}^2$ makes contact with the parent's relative-rapidity relation $M = (m_1+m_2) + \tfrac12\mu v_{\rm rel}^2 + O(v_{\rm rel}^4)$.
+in agreement with the parent's non-relativistic COM momentum. The kinetic energies follow as $K_a \approx p^{*2}/(2m_a)$; using $p^{*2} = 2\mu Q$ reproduces the partition above, and $Q \approx \tfrac12 \mu v_{\mathrm{rel}}^2$ makes contact with the parent's relative-rapidity relation $M = (m_1+m_2) + \tfrac12\mu v_{\mathrm{rel}}^2 + O(v_{\mathrm{rel}}^4)$.
 
 **Moving parent.** Expanding the lab formulas of Problem 2 for $V, v_a^* \ll 1$,
 $$
@@ -401,7 +401,7 @@ We have worked the relativistic kinematics of a two-body decay as an application
 
 1. **COM frame ($A$ at rest).** The daughters are back to back with $E_1^* + E_2^* = M$, individual energies $E_a^* = (M^2 + m_a^2 - m_b^2)/(2M)$, common momentum $p^* = \frac{1}{2M}\sqrt{[M^2-(m_1+m_2)^2][M^2-(m_1-m_2)^2]}$, speeds $v_a^* = p^*/E_a^*$, and released energy $Q = (M-m_1-m_2) = T_{\mathrm{kin},1} + T_{\mathrm{kin},2}$. The decay is allowed iff $M \ge m_1 + m_2$.
 
-2. **Moving parent.** The parent constructs $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_V$, which carries the lab to the COM frame; the inverse rotation, which carries the COM daughters to the lab, is generated by the quaternion conjugate $\tilde U^{\natural}_{\rm CM}$. It gives $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$ and the standard momentum formula, with the lab energy of each daughter confined to $\gamma E_a^*(1 \pm Vv_a^*)$.
+2. **Moving parent.** The parent constructs $\tilde U_{\mathrm{CM}} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_V$, which carries the lab to the COM frame; the inverse rotation, which carries the COM daughters to the lab, is generated by the quaternion conjugate $\tilde U^{\natural}_{\mathrm{CM}}$. It gives $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$ and the standard momentum formula, with the lab energy of each daughter confined to $\gamma E_a^*(1 \pm Vv_a^*)$.
 
 3. **Three-body decay.** The pair mass is $M_{ij}^2 = m_i^2 + m_j^2 - 2\langle\tilde{P}_{\Phi,i},\tilde{P}_{\Phi,j}\rangle$; equivalently $M_{12}^2 = (M - E_3^*)^2 - p_3^{*2}$, with $(m_1+m_2) \le M_{12} \le M - m_3$ and $\sum_{\imath<j}M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.
 
@@ -409,7 +409,7 @@ We have worked the relativistic kinematics of a two-body decay as an application
 
 5. **Numbers.** For $K_{+} \to \pi_{+}\pi_{0}$ the exact values are $p^* = 6.7032\times10^{-21}$ and $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$, $T_{\mathrm{kin},\pi_{0}} = 3.6133\times10^{-21}$; for $\Lambda \to p\pi_{-}$, $p^* = 3.2866\times10^{-21}$. The massless limits $\pi_{0} \to \gamma\gamma$ and $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ reproduce $E_\gamma^* = M/2$ and the standard pion-decay energies.
 
-6. **Non-relativistic limit.** The exact formulas reduce to $K_a \approx (m_b/(m_1+m_2))Q$, $p^* \approx \sqrt{2\mu Q} = \mu v_{\rm rel}$, and Galilean velocity addition, with relative errors of order $Q/((m_1+m_2))$.
+6. **Non-relativistic limit.** The exact formulas reduce to $K_a \approx (m_b/(m_1+m_2))Q$, $p^* \approx \sqrt{2\mu Q} = \mu v_{\mathrm{rel}}$, and Galilean velocity addition, with relative errors of order $Q/((m_1+m_2))$.
 
 ## Summary of Notation
 
@@ -423,8 +423,8 @@ We have worked the relativistic kinematics of a two-body decay as an application
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
 | $\langle\tilde Q_2,\tilde{Q}_1\rangle = \mathrm{Sc}(\tilde Q_2\tilde{Q}_1^{\natural})$ | Invariant pairing on $\mathbb{B}_{\Phi}$ |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ | Four-momentum, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ |
-| $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)}$ | Boost biquaternion, lab to COM frame |
-| $\tilde U^{\natural}_{\rm CM}$ | Quaternion conjugate, COM to lab |
+| $\tilde U_{\mathrm{CM}} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)}$ | Boost biquaternion, lab to COM frame |
+| $\tilde U^{\natural}_{\mathrm{CM}}$ | Quaternion conjugate, COM to lab |
 | $\theta_{\mathrm{rap}}$ | COM rapidity, $\tanh\theta_{\mathrm{rap}} = V$ |
 | $M$, $m_1$, $m_2$ | Parent and daughter masses |
 | $Q = (M-m_1-m_2)$ | Released energy |
