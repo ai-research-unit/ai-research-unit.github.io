@@ -152,17 +152,17 @@ $$</p>
 $$</p>
 <p>In these bases,</p>
 <p>$$
-Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-},\qquad
+Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-},\qquad
 Ξ_{\mathrm{wfn},-}=b\vec\Pi_{\mathrm{nil},+}+d\tilde\Pi_{\mathrm{id},-}.
 $$</p>
-<p>The numbers $a,c$ and $b,d$ are the Peirce coordinates of the two spinors in the adapted basis. The basis is not canonical; the family is.</p>
+<p>The numbers $a,\digamma_{\mathrm{nil},-}$ and $b,d$ are the Peirce coordinates of the two spinors in the adapted basis. The basis is not canonical; the family is.</p>
 <h2 id="the-ladder">The Ladder</h2>
 <p><strong>Proposition.</strong> Let $\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$ be the mixed units of a Peirce basis. Left multiplication by $\vec\Pi_{\mathrm{nil},+}$ maps $S_{+}$ onto $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and annihilates $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$; left multiplication by $\vec\Pi_{\mathrm{nil},-}$ maps $S_{+}$ onto $\mathbb{B}_{-+}$ and annihilates $\mathbb{B}_{-+}$. On coordinates,</p>
 <p>$$
-\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=\vec\Pi_{\mathrm{nil},+}(a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-})=c\tilde\Pi_{\mathrm{id},+},
+\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=\vec\Pi_{\mathrm{nil},+}(a\tilde\Pi_{\mathrm{id},+}+\digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-})=\digamma_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+},
 $$</p>
 <p>$$
-\vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=\vec\Pi_{\mathrm{nil},-}(a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-})=a\vec\Pi_{\mathrm{nil},-}.
+\vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=\vec\Pi_{\mathrm{nil},-}(a\tilde\Pi_{\mathrm{id},+}+\digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-})=a\vec\Pi_{\mathrm{nil},-}.
 $$</p>
 <p><strong>Proof.</strong> The corner rule gives $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}=0$, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}=0$. The two displayed formulas follow.</p>
 <p><strong>The composites are the projections.</strong> Using the products of the basis,</p>
@@ -180,14 +180,14 @@ $$</p>
 $$</p>
 <p>the coordinates transform by</p>
 <p>$$
-a'=a,\qquad c'=t^{-1}c,\qquad b'=tb,\qquad d'=d.
+a'=a,\qquad \digamma_{\mathrm{nil},-}'=t^{-1}\digamma_{\mathrm{nil},-},\qquad b'=tb,\qquad d'=d.
 $$</p>
 <p>The diagonal coefficients are frame invariant; the mixed coefficients carry the reciprocal factors. The spinor element is unchanged; only its coordinates change.</p>
 <p><strong>The frame group is not a symmetry of the spinor.</strong> The frame group is a change of basis of the same family. It does not move the spinor in the algebra; it moves the coordinate description. A statement about a spinor is frame covariant when it is independent of $t$.</p>
 <p><strong>The Hermitian frame group.</strong> If the family and the basis are Hermitian, $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ and $\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},+}^{*}$, then the allowed frame group is $|t|=1$. The Hermitian norm of a positive spinor is</p>
 <p>$$
 \mathrm{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})
-=\frac12\bigl(|a|^{2}+|c|^{2}\bigr),
+=\frac12\bigl(|a|^{2}+|\digamma_{\mathrm{nil},-}|^{2}\bigr),
 $$</p>
 <p>and the norm of a negative spinor is</p>
 <p>$$
@@ -201,15 +201,15 @@ $$</p>
 Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\nu_{+},\qquad
 a\in\mathbb{C},\quad \nu_{+}\in\mathbb{B}_{-+},
 $$</p>
-<p>with $a$ and $\nu_{+}$ intrinsic. The coordinate $c$ in a chosen basis is not intrinsic: $\nu_{+}=c\vec\Pi_{\mathrm{nil},-}$ and $c$ is multiplied by $t^{-1}$ under the frame group.</p>
+<p>with $a$ and $\nu_{+}$ intrinsic. The coordinate $\digamma_{\mathrm{nil},-}$ in a chosen basis is not intrinsic: $\nu_{+}=\digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}$ and $\digamma_{\mathrm{nil},-}$ is multiplied by $t^{-1}$ under the frame group.</p>
 <p><strong>The invariant conditions.</strong> The following conditions are independent of the basis:</p>
 <ul>
 <li>$a=0$: the spinor is a nilpotent, $Ξ_{\mathrm{wfn},+}=\nu_{+}$.</li>
 <li>$\nu_{+}=0$: the spinor is pure, $Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}$.</li>
 <li>$a=0$ and $\nu_{+}=0$: the spinor is zero.</li>
-<li>$a\ne0$: the spinor has a nonzero diagonal part; the ratio $c/a$ is a coordinate on the mixed line and is not invariant, since it is multiplied by $t^{-1}$.</li>
+<li>$a\ne0$: the spinor has a nonzero diagonal part; the ratio $\digamma_{\mathrm{nil},-}/a$ is a coordinate on the mixed line and is not invariant, since it is multiplied by $t^{-1}$.</li>
 </ul>
-<p><strong>What is not invariant.</strong> The pair $(a,c)$ is not invariant; only $a$ and the element $\nu_{+}$ are. The vanishing of $c$ is invariant, because $c=0$ exactly when $\nu_{+}=0$; the value of a nonzero $c$ is not. In the Hermitian frame group the norm $\frac12(|a|^{2}+|c|^{2})$ is invariant; it is not an invariant of the frame group $\mathbb{C}^{\times}$ without the Hermitian condition.</p>
+<p><strong>What is not invariant.</strong> The pair $(a,\digamma_{\mathrm{nil},-})$ is not invariant; only $a$ and the element $\nu_{+}$ are. The vanishing of $\digamma_{\mathrm{nil},-}$ is invariant, because $\digamma_{\mathrm{nil},-}=0$ exactly when $\nu_{+}=0$; the value of a nonzero $\digamma_{\mathrm{nil},-}$ is not. In the Hermitian frame group the norm $\frac12(|a|^{2}+|\digamma_{\mathrm{nil},-}|^{2})$ is invariant; it is not an invariant of the frame group $\mathbb{C}^{\times}$ without the Hermitian condition.</p>
 <p><strong>The negative spinor.</strong> The same statements hold for $Ξ_{\mathrm{wfn},-}=\nu_{-}+d\tilde\Pi_{\mathrm{id},-}$, with $d$ and $\nu_{-}$ intrinsic and $b$ frame dependent: $b'=tb$.</p>
 <h2 id="the-peirce-index">The Peirce Index</h2>
 <p><strong>Right multiplication by the idempotents.</strong> For $Ξ_{\mathrm{wfn},+}\in S_{+}$,</p>
@@ -223,7 +223,7 @@ $$</p>
 Ξ_{\mathrm{wfn},-}\tilde\Pi_{\mathrm{id},+}=0.
 $$</p>
 <p>So $S_{+}$ is the image of right multiplication by $\tilde\Pi_{\mathrm{id},+}$ and the kernel of right multiplication by $\tilde\Pi_{\mathrm{id},-}$, and $S_{-}$ is the reverse.</p>
-<p><strong>The index is the right index.</strong> The two spinor spaces are the two values of the right Peirce index. The index is a label of the space, not the value of an operator: it is the idempotent that acts as the identity on the right. The diagonal coefficient $a$ or $d$ and the mixed coordinate $c$ or $b$ are read in that space.</p>
+<p><strong>The index is the right index.</strong> The two spinor spaces are the two values of the right Peirce index. The index is a label of the space, not the value of an operator: it is the idempotent that acts as the identity on the right. The diagonal coefficient $a$ or $d$ and the mixed coordinate $\digamma_{\mathrm{nil},-}$ or $b$ are read in that space.</p>
 <h2 id="right-multiplication">Right Multiplication</h2>
 <p><strong>Preservation of a spinor space.</strong> Right multiplication by $\tilde Q\in\mathbb{B}$ sends $S_{+}$ into $S_{+}$ exactly when</p>
 <p>$$
@@ -238,7 +238,7 @@ $$</p>
 $$</p>
 <p>On the coordinates,</p>
 <p>$$
-(a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-})\vec\Pi_{\mathrm{nil},+}=a\vec\Pi_{\mathrm{nil},+}+c\tilde\Pi_{\mathrm{id},-},
+(a\tilde\Pi_{\mathrm{id},+}+\digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-})\vec\Pi_{\mathrm{nil},+}=a\vec\Pi_{\mathrm{nil},+}+\digamma_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},-},
 $$</p>
 <p>$$
 (b\vec\Pi_{\mathrm{nil},+}+d\tilde\Pi_{\mathrm{id},-})\vec\Pi_{\mathrm{nil},-}=b\tilde\Pi_{\mathrm{id},+}+d\vec\Pi_{\mathrm{nil},-}.
@@ -282,7 +282,7 @@ $$</p>
 $$</p>
 <p>a positive spinor is</p>
 <p>$$
-Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+c\vec\Pi_{\mathrm{nil},-},
+Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-},
 $$</p>
 <p>and a negative spinor is</p>
 <p>$$
@@ -290,11 +290,11 @@ $$</p>
 $$</p>
 <p>The frame group acts by</p>
 <p>$$
-a'=a,\qquad c'=t^{-1}c,\qquad b'=tb,\qquad d'=d.
+a'=a,\qquad \digamma_{\mathrm{nil},-}'=t^{-1}\digamma_{\mathrm{nil},-},\qquad b'=tb,\qquad d'=d.
 $$</p>
 <p>The ladder is</p>
 <p>$$
-\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=c\tilde\Pi_{\mathrm{id},+},\qquad
+\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=\digamma_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+},\qquad
 \vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=a\vec\Pi_{\mathrm{nil},-}.
 $$</p>
 <p>The Peirce index is</p>
@@ -304,7 +304,7 @@ $$</p>
 $$</p>
 <p>and the reverse for $Ξ_{\mathrm{wfn},-}$. In the Hermitian standard basis the norms are</p>
 <p>$$
-\mathrm{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})=\frac12\bigl(|a|^{2}+|c|^{2}\bigr),\qquad
+\mathrm{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})=\frac12\bigl(|a|^{2}+|\digamma_{\mathrm{nil},-}|^{2}\bigr),\qquad
 \mathrm{Sc}(Ξ_{\mathrm{wfn},-}Ξ_{\mathrm{wfn},-}^{*})=\frac12\bigl(|b|^{2}+|d|^{2}\bigr).
 $$</p>
 <h2 id="summary">Summary</h2>
@@ -345,7 +345,7 @@ $$</p>
 <td>the couple of Peirce vectors spanning $S_\pm$</td>
 </tr>
 <tr>
-<td>$a,c$</td>
+<td>$a,\digamma_{\mathrm{nil},-}$</td>
 <td>the coordinates of a positive spinor</td>
 </tr>
 <tr>

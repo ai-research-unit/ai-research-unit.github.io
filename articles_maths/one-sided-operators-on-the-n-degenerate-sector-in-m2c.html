@@ -200,8 +200,8 @@ $$
 $$</p>
 <p><strong>On $\Sigma_{01}$.</strong> With $A=\digamma_{\mathrm{scl}}\Pi$ and $\Pi^2=\Pi$,
 $$
-\exp(tA)=\mathrm I_2+\left(e^{tc}-1\right)\Pi,\qquad
-\exp\left(tL_A\right)=\mathrm I_4+\left(e^{tc}-1\right)L_\Pi,
+\exp(tA)=\mathrm I_2+\left(e^{t\digamma_{\mathrm{scl}}}-1\right)\Pi,\qquad
+\exp\left(tL_A\right)=\mathrm I_4+\left(e^{t\digamma_{\mathrm{scl}}}-1\right)L_\Pi,
 $$
 verified to $4\cdot10^{-16}$. The group is the identity plus a multiple of a rank-two projection: a one-parameter family of affine maps along one direction of the operator space.</p>
 <p><strong>On $\Sigma_{00}$.</strong> With $A^2=0$,
@@ -209,12 +209,12 @@ $$
 \exp(tA)=\mathrm I_2+tA,\qquad \exp\left(tL_A\right)=\mathrm I_4+tL_A,
 $$
 verified exactly. The group is a transvection, and the operator $L_A$ is its infinitesimal generator.</p>
-<p><strong>The contrast.</strong> On $\Sigma_{01}$ the group has the eigenvalue $e^{tc}$ twice and $1$ twice; on $\Sigma_{00}$ it is unipotent with a single eigenvalue $1$ and two blocks of size two.</p>
+<p><strong>The contrast.</strong> On $\Sigma_{01}$ the group has the eigenvalue $e^{t\digamma_{\mathrm{scl}}}$ twice and $1$ twice; on $\Sigma_{00}$ it is unipotent with a single eigenvalue $1$ and two blocks of size two.</p>
 <h2 id="worked-examples">Worked Examples</h2>
 <p><strong>A Hermitian idempotent.</strong> $A=\operatorname{diag}(2,0)$: $\Pi=\operatorname{diag}(1,0)$, $\digamma_{\mathrm{scl}}=2$, $a=1$, $\kappa=1$, $v^{\dagger}u=1$. Then $L_A=\operatorname{diag}(2,2,0,0)$ in the appropriate basis, of rank two, and $\exp(tL_A)=\operatorname{diag}(e^{2t},e^{2t},1,1)$.</p>
 <p><strong>A non-Hermitian idempotent.</strong> The idempotent of the closed-form section has $\kappa=2.07721&gt;1$, so the two slots are at an angle $\arccos(1/\sqrt\kappa)\approx46.6^{\circ}$.</p>
 <p><strong>The standard nilpotent.</strong> $A=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$: $L_A$ has rank two and $L_A^2=0$, so its type is $J_2(0)\oplus J_2(0)$, and $\exp(tL_A)=\mathrm I_4+tL_A$.</p>
-<p><strong>A complex scalar multiple.</strong> $A=\digamma_{\mathrm{scl}}\Pi$ with $\Pi$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{tc}-1)L_\Pi$.</p>
+<p><strong>A complex scalar multiple.</strong> $A=\digamma_{\mathrm{scl}}\Pi$ with $\Pi$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{t\digamma_{\mathrm{scl}}}-1)L_\Pi$.</p>
 <h2 id="where-math240-differs">Where $n=2$ Differs</h2>
 <p><strong>The rank.</strong> At $n=2$ a singular non-zero matrix has rank one, so the singular value decomposition has one term and the partial isometry is $uv^{\dagger}$. At order $n$ the rank can be anything from $1$ to $n-1$ and the decomposition has that many terms; the one-sided operator then has rank $2r$ and kernel of dimension $n^2-2r$.</p>
 <p><strong>The strata.</strong> At $n=2$ the null cone splits into exactly two strata, $\Sigma_{01}$ and $\Sigma_{00}$; there is no third. At order $n$ the discriminant is a form on a larger space and the Jordan types are partitions of $n^2$.</p>
@@ -223,7 +223,7 @@ verified exactly. The group is a transvection, and the operator $L_A$ is its inf
 <h2 id="summary">Summary</h2>
 <p>On the null cone $\det A=0$, $A\neq0$, the matrix is rank one, $A=2auv^{\dagger}$ with $a=\lVert A\rVert_F/2$, and the overlap $v^{\dagger}u=\operatorname{tr}A/(2a)$ distinguishes the strata: $\Sigma_{01}$ has $v^{\dagger}u\neq0$ and $\Sigma_{00}$ has $v^{\dagger}u=0$. The polar pair is $P=uu^{\dagger}$, $A_H=2auu^{\dagger}$, $A_0=uv^{\dagger}$, and $A=A_HA_0=2aA_0$.</p>
 <p>On $\Sigma_{01}$ the matrix is $\digamma_{\mathrm{scl}}\Pi$ with $\Pi$ idempotent, $a=|Q_t|\sqrt\kappa$, $\cos\theta=1/\sqrt\kappa$, and $A_0^2=(Q_t/a)A_0$. On $\Sigma_{00}$ the canonical pair $\Pi_\pm=(\mathrm I_2\pm \digamma_{\mathrm{scl}}\cdot\sigma)/2$ satisfies $\Pi_+A=A$ and $A\Pi_-=A$, with $AA^{\dagger}=4a^2\Pi_+$.</p>
-<p>The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{tc}-1)L_\Pi$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.</p>
+<p>The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{t\digamma_{\mathrm{scl}}}-1)L_\Pi$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
