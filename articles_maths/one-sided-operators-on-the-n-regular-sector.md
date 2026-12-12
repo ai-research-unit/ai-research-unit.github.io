@@ -20,13 +20,13 @@ The two-sided operator of the polar decomposition is the product of the left act
 
 $$
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
-=\varrho\exp(i\theta_{\mathrm{pha}})\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
+=\varrho\exp(i\theta_{\mathrm{pha}})\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 \qquad \varrho\exp(i\theta_{\mathrm{pha}}),
 $$
 
-with $\varrho>0$, $\theta_{\mathrm{pha}}\in\left(-\tfrac{\pi}{2},\tfrac{\pi}{2}\right]$, $\theta_{\mathrm{bst}}\ge0$, $\theta_{\mathrm{axr}}\in[0,2\pi]$ and real unit axes $\vec u_{\mathrm b},\vec u_{\mathrm r}$, acting by a single multiplication, on the left or on the right, and the transformation it produces on a biquaternion.
+with $\varrho>0$, $\theta_{\mathrm{pha}}\in\left(-\tfrac{\pi}{2},\tfrac{\pi}{2}\right]$, $\theta_{\mathrm{bst}}\ge0$, $\theta_{\mathrm{rot}}\in[0,2\pi]$ and real unit axes $\vec u_{\mathrm b},\vec u_{\mathrm r}$, acting by a single multiplication, on the left or on the right, and the transformation it produces on a biquaternion.
 
-The one-sided operator is the spinor action. Left multiplication by the rotor $\tilde u_{\mathrm r}$ has the eigenvalues $e^{\pm i\theta_{\mathrm{axr}}/2}$ on each Peirce column, and left multiplication by the boost $\tilde U_{\mathrm b}$ has $e^{\mp\theta_{\mathrm{bst}}/2}$. Each Peirce column is one Weyl spinor, and the whole of $L$ is two copies of it. The two-sided operator pairs two such slots. The exponent reading of these eigenvalues — the half-angle, the half-rapidity and their doubling — is §*The Exponential of the One-Sided Operator* below and §*The Doubling Rule* of *Two-Sided Operators on the N-Regular Sector*.
+The one-sided operator is the spinor action. Left multiplication by the rotor $\tilde u_{\mathrm r}$ has the eigenvalues $e^{\pm i\theta_{\mathrm{rot}}/2}$ on each Peirce column, and left multiplication by the boost $\tilde U_{\mathrm b}$ has $e^{\mp\theta_{\mathrm{bst}}/2}$. Each Peirce column is one Weyl spinor, and the whole of $L$ is two copies of it. The two-sided operator pairs two such slots. The exponent reading of these eigenvalues — the half-angle, the half-rapidity and their doubling — is §*The Exponential of the One-Sided Operator* below and §*The Doubling Rule* of *Two-Sided Operators on the N-Regular Sector*.
 
 The one-sided operator is $\mathbb{C}$-linear, and the map from the parameter to the operator is faithful. It multiplies the complex norm by $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$. It does not, in general, preserve the two real forms $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$. Its block form in the splitting $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ is
 
@@ -87,10 +87,10 @@ $$
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},\qquad
 \varrho\exp(i\theta_{\mathrm{pha}}),\qquad
 \tilde U_{\mathrm b}=\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr),\qquad
-\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
+\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
-with $\varrho>0$, $\theta_{\mathrm{pha}}\in\left(-\tfrac{\pi}{2},\tfrac{\pi}{2}\right]$, $\theta_{\mathrm{bst}}\ge0$, $\theta_{\mathrm{axr}}\in[0,2\pi]$, and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit vectors. The modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ on the principal branch, so $\varrho=\lvert\langle\tilde Q\rangle_{\natural}\rvert^{1/2}$ and $\theta_{\mathrm{pha}}=\tfrac12\arg \langle\tilde Q\rangle_{\natural}$. The factors satisfy
+with $\varrho>0$, $\theta_{\mathrm{pha}}\in\left(-\tfrac{\pi}{2},\tfrac{\pi}{2}\right]$, $\theta_{\mathrm{bst}}\ge0$, $\theta_{\mathrm{rot}}\in[0,2\pi]$, and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit vectors. The modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ on the principal branch, so $\varrho=\lvert\langle\tilde Q\rangle_{\natural}\rvert^{1/2}$ and $\theta_{\mathrm{pha}}=\tfrac12\arg \langle\tilde Q\rangle_{\natural}$. The factors satisfy
 
 $$
 \varrho^{*}=\varrho,\qquad \tilde U_{\mathrm b}^{*}=\tilde U_{\mathrm b},\qquad \tilde u_{\mathrm r}^{*}=\tilde u_{\mathrm r}^{\natural}=\tilde u_{\mathrm r}^{-1},\qquad \langle\tilde U_{\mathrm b}\rangle_{\natural}=\langle\tilde u_{\mathrm r}\rangle_{\natural}=1 .
@@ -158,7 +158,7 @@ The four factors are collected in the following table. A factor **preserves** a 
 | scale $\varrho$ | $\varrho\,\mathrm{id}$ | preserves both | $\varrho^{2}$ |
 | phase $\exp(i\theta_{\mathrm{pha}})$ | $\exp(i\theta_{\mathrm{pha}})\,\mathrm{id}$ | preserves at $\theta_{\mathrm{pha}}\equiv0\pmod{\pi}$, exchanges at $\theta_{\mathrm{pha}}\equiv\tfrac{\pi}{2}\pmod{\pi}$, mixed otherwise | $\exp(2i\theta_{\mathrm{pha}})$ |
 | boost $\tilde U_{\mathrm b}$ | $L_{\tilde U_{\mathrm b}}$ | mixes for $\theta_{\mathrm{bst}}>0$ | $1$ |
-| rotor $\tilde u_{\mathrm r}$ | $L_{\tilde u_{\mathrm r}}$ | mixes for $\theta_{\mathrm{axr}}\not\equiv0\pmod{2\pi}$ | $1$ |
+| rotor $\tilde u_{\mathrm r}$ | $L_{\tilde u_{\mathrm r}}$ | mixes for $\theta_{\mathrm{rot}}\not\equiv0\pmod{2\pi}$ | $1$ |
 
 The table is justified factor by factor below; the phase row is the subject of §*The Pure Central Phase of $\pi/2$*, and the two mixing rows are the subject of §*The Four Factors, One-Sided*.
 
@@ -576,12 +576,12 @@ The boost is of norm one, so $L_{\tilde U_{\mathrm b}}$ preserves the complex no
 The rotor is
 
 $$
-\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)
-=\cos\tfrac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r},
-\qquad \theta_{\mathrm{axr}}\in[0,2\pi],\qquad \lvert\vec u_{\mathrm r}\rvert=1 .
+\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr)
+=\cos\tfrac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r},
+\qquad \theta_{\mathrm{rot}}\in[0,2\pi],\qquad \lvert\vec u_{\mathrm r}\rvert=1 .
 $$
 
-It is a real quaternion, of norm one, and $*$-unitary. Write $c=\cos\tfrac{\theta_{\mathrm{axr}}}{2}$, $s=\sin\tfrac{\theta_{\mathrm{axr}}}{2}$, $\vec u=\vec u_{\mathrm r}$, and let $\tilde X=ia\,e_t+\vec b$ be an element of $\mathbb{B}_{\Phi}$. Then
+It is a real quaternion, of norm one, and $*$-unitary. Write $c=\cos\tfrac{\theta_{\mathrm{rot}}}{2}$, $s=\sin\tfrac{\theta_{\mathrm{rot}}}{2}$, $\vec u=\vec u_{\mathrm r}$, and let $\tilde X=ia\,e_t+\vec b$ be an element of $\mathbb{B}_{\Phi}$. Then
 
 $$
 \tilde u_{\mathrm r}\tilde X
@@ -642,22 +642,22 @@ $$
 $$
 and the rotor gives
 $$
-\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)
+\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr)
 \quad\Longrightarrow\quad
-\mu_+=e^{i\theta_{\mathrm{axr}}/2},\qquad \mu_-=e^{-i\theta_{\mathrm{axr}}/2}.
+\mu_+=e^{i\theta_{\mathrm{rot}}/2},\qquad \mu_-=e^{-i\theta_{\mathrm{rot}}/2}.
 $$
 
 **Theorem (the half-spin theorem).** The one-sided operator produces the half-angle and the half-rapidity; the two-sided operator produces the full angle and the full rapidity. For the rotor,
 $$
 \boxed{\;
-L_{\tilde u_{\mathrm r}}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\,L_{\vec u_{\mathrm r}}\Bigr)
-\ \Longrightarrow\ (\alpha,\beta)\longmapsto(e^{i\theta_{\mathrm{axr}}/2}\alpha,\ e^{-i\theta_{\mathrm{axr}}/2}\beta),
+L_{\tilde u_{\mathrm r}}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\,L_{\vec u_{\mathrm r}}\Bigr)
+\ \Longrightarrow\ (\alpha,\beta)\longmapsto(e^{i\theta_{\mathrm{rot}}/2}\alpha,\ e^{-i\theta_{\mathrm{rot}}/2}\beta),
 \qquad
-\mathrm{Sd}_{\tilde u_{\mathrm r}}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\,\mathrm{ad}_{\vec u_{\mathrm r}}\Bigr)
-\ \Longrightarrow\ \vec v\longmapsto R_{\vec u_{\mathrm r}}(\theta_{\mathrm{axr}})\vec v
+\mathrm{Sd}_{\tilde u_{\mathrm r}}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\,\mathrm{ad}_{\vec u_{\mathrm r}}\Bigr)
+\ \Longrightarrow\ \vec v\longmapsto R_{\vec u_{\mathrm r}}(\theta_{\mathrm{rot}})\vec v
 \; }.
 $$
-The exponent is $\tfrac{\theta_{\mathrm{axr}}}{2}$ in both readings. The exponent $\tfrac{\theta_{\mathrm{axr}}}{2}$ of $L_{\tilde u_{\mathrm r}}$ multiplies the two spinor coordinates by $e^{i\theta_{\mathrm{axr}}/2}$ and $e^{-i\theta_{\mathrm{axr}}/2}$, hence the output is the half-angle; the same $\tfrac{\theta_{\mathrm{axr}}}{2}$ in $\mathrm{ad}_{\vec u}(X)=[\vec u,X]$ gives the rotation of angle $\theta_{\mathrm{axr}}$, because $\mathrm{ad}_{\vec u}=2\,[\vec u\times]$ and the factor $2$ doubles it. The boost is the same:
+The exponent is $\tfrac{\theta_{\mathrm{rot}}}{2}$ in both readings. The exponent $\tfrac{\theta_{\mathrm{rot}}}{2}$ of $L_{\tilde u_{\mathrm r}}$ multiplies the two spinor coordinates by $e^{i\theta_{\mathrm{rot}}/2}$ and $e^{-i\theta_{\mathrm{rot}}/2}$, hence the output is the half-angle; the same $\tfrac{\theta_{\mathrm{rot}}}{2}$ in $\mathrm{ad}_{\vec u}(X)=[\vec u,X]$ gives the rotation of angle $\theta_{\mathrm{rot}}$, because $\mathrm{ad}_{\vec u}=2\,[\vec u\times]$ and the factor $2$ doubles it. The boost is the same:
 $$
 \boxed{\;
 L_{\tilde U_{\mathrm b}}=\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\,L_{\vec u_{\mathrm b}}\Bigr)
@@ -675,7 +675,7 @@ The following table collects the pure factors. The last column is the nontrivial
 | scale $\varrho$ | $1,1$ | $\ln \varrho$ | $\varrho^{2}$ |
 | phase $\exp(i\theta_{\mathrm{pha}})$ | $1,1$ | $i\theta_{\mathrm{pha}}$ | $1$ |
 | boost $\tilde U_{\mathrm b}$ | $e^{-\theta_{\mathrm{bst}}/2},e^{\theta_{\mathrm{bst}}/2}$ | $\mp\theta_{\mathrm{bst}}/2$ | $e^{\pm\theta_{\mathrm{bst}}}$ |
-| rotor $\tilde u_{\mathrm r}$ | $e^{i\theta_{\mathrm{axr}}/2},e^{-i\theta_{\mathrm{axr}}/2}$ | $\pm i\theta_{\mathrm{axr}}/2$ | $e^{\pm i\theta_{\mathrm{axr}}}$ |
+| rotor $\tilde u_{\mathrm r}$ | $e^{i\theta_{\mathrm{rot}}/2},e^{-i\theta_{\mathrm{rot}}/2}$ | $\pm i\theta_{\mathrm{rot}}/2$ | $e^{\pm i\theta_{\mathrm{rot}}}$ |
 
 The scale and the phase are central. Their rows are read as scalar multipliers of a word with $B\neq0$; for a purely central element $B=0$, every basis is an eigenbasis, and the single eigenvalue is $Q_t$.
 
@@ -700,28 +700,28 @@ $$
 \exp\bigl(tL_A\bigr)\exp\bigl(sR_B\bigr)=\exp\bigl(tL_A+sR_B\bigr).
 $$
 
-For the rotor, $\Delta_{\mathrm{rep}}(\tilde u_{\mathrm r})$ has weights $e^{\pm i\theta_{\mathrm{axr}}/2}$ and $\bar\Delta_{\mathrm{rep}}(\tilde u_{\mathrm r})$ has weights $e^{\mp i\theta_{\mathrm{axr}}/2}$. The tensor weights, in additive notation, are the four sums
+For the rotor, $\Delta_{\mathrm{rep}}(\tilde u_{\mathrm r})$ has weights $e^{\pm i\theta_{\mathrm{rot}}/2}$ and $\bar\Delta_{\mathrm{rep}}(\tilde u_{\mathrm r})$ has weights $e^{\mp i\theta_{\mathrm{rot}}/2}$. The tensor weights, in additive notation, are the four sums
 $$
-\tfrac{\theta_{\mathrm{axr}}}{2}-\tfrac{\theta_{\mathrm{axr}}}{2}=0,\qquad
-\tfrac{\theta_{\mathrm{axr}}}{2}+\tfrac{\theta_{\mathrm{axr}}}{2}=\theta_{\mathrm{axr}},\qquad
--\tfrac{\theta_{\mathrm{axr}}}{2}-\tfrac{\theta_{\mathrm{axr}}}{2}=-\theta_{\mathrm{axr}},\qquad
--\tfrac{\theta_{\mathrm{axr}}}{2}+\tfrac{\theta_{\mathrm{axr}}}{2}=0,
+\tfrac{\theta_{\mathrm{rot}}}{2}-\tfrac{\theta_{\mathrm{rot}}}{2}=0,\qquad
+\tfrac{\theta_{\mathrm{rot}}}{2}+\tfrac{\theta_{\mathrm{rot}}}{2}=\theta_{\mathrm{rot}},\qquad
+-\tfrac{\theta_{\mathrm{rot}}}{2}-\tfrac{\theta_{\mathrm{rot}}}{2}=-\theta_{\mathrm{rot}},\qquad
+-\tfrac{\theta_{\mathrm{rot}}}{2}+\tfrac{\theta_{\mathrm{rot}}}{2}=0,
 $$
-that is $(\theta_{\mathrm{axr}},0,0,-\theta_{\mathrm{axr}})$. For the boost, both slots carry $e^{\mp\theta_{\mathrm{bst}}/2}$ because the boost is Hermitian, and the sums are $(\theta_{\mathrm{bst}},0,0,-\theta_{\mathrm{bst}})$. These are the weights of the vector. The invariant statement is that the weights of $S\otimes S^{*}$ are the pairwise sums of the weights of $S$ and $S^{*}$; the factor two sits in the pairing, not in a rescaling of the angle.
+that is $(\theta_{\mathrm{rot}},0,0,-\theta_{\mathrm{rot}})$. For the boost, both slots carry $e^{\mp\theta_{\mathrm{bst}}/2}$ because the boost is Hermitian, and the sums are $(\theta_{\mathrm{bst}},0,0,-\theta_{\mathrm{bst}})$. These are the weights of the vector. The invariant statement is that the weights of $S\otimes S^{*}$ are the pairwise sums of the weights of $S$ and $S^{*}$; the factor two sits in the pairing, not in a rescaling of the angle.
 
-**"Half" is relative.** The angle $\theta_{\mathrm{axr}}$ is defined by the vector action, as the rotation of $\mathbb{R}^{3}$. The spinor weight is $\theta_{\mathrm{axr}}/2$ because the rotor is $\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$. A different normalisation of the angle would change the number and not the relation.
+**"Half" is relative.** The angle $\theta_{\mathrm{rot}}$ is defined by the vector action, as the rotation of $\mathbb{R}^{3}$. The spinor weight is $\theta_{\mathrm{rot}}/2$ because the rotor is $\exp(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$. A different normalisation of the angle would change the number and not the relation.
 
 **The whole operator is two copies.** On $\mathbb{B}=S_+\oplus S_-$ the two summands are isomorphic as left modules, so
 $$
 \operatorname{spec}L_{\tilde u_{\mathrm r}}
-=\{e^{i\theta_{\mathrm{axr}}/2},e^{i\theta_{\mathrm{axr}}/2},
-e^{-i\theta_{\mathrm{axr}}/2},e^{-i\theta_{\mathrm{axr}}/2}\},
+=\{e^{i\theta_{\mathrm{rot}}/2},e^{i\theta_{\mathrm{rot}}/2},
+e^{-i\theta_{\mathrm{rot}}/2},e^{-i\theta_{\mathrm{rot}}/2}\},
 $$
 each weight twice. The one-sided operator is $2\Delta_{\mathrm{rep}}$ as a left module: two copies of the Weyl module, not the Dirac module $\Delta_{\mathrm{rep}}\oplus\bar\Delta_{\mathrm{rep}}$. One Peirce column is one elementary spinor, a Weyl spinor in the language of physics; the whole of $L$ is a pair of them, which is a Dirac spinor (*The Three Levels of the Spin-Half Carrier*, §*The Pair Is a Multiplicity*). The precise phrase is therefore: the one-sided operator, restricted to one Peirce component, is the half-spin.
 
 **The two Peirce copies are not the two Lorentz chiralities.** Both $S_+$ and $S_-$ carry the same representation $\Delta_{\mathrm{rep}}$; they differ by the Peirce idempotent, not by the Lorentz chirality. The two Lorentz chiralities are the two tensor factors $S$ and $S^{*}$, that is the left and right slots.
 
-**Factor by factor.** For a general word the factors do not commute and $\lambda_\pm$ are not $e^{\pm i\theta_{\mathrm{axr}}/2}$ or $e^{\mp\theta_{\mathrm{bst}}/2}$. There is no single half-angle of a general polar word; the additive relation is the statement for the pure factors and for commuting axes.
+**Factor by factor.** For a general word the factors do not commute and $\lambda_\pm$ are not $e^{\pm i\theta_{\mathrm{rot}}/2}$ or $e^{\mp\theta_{\mathrm{bst}}/2}$. There is no single half-angle of a general polar word; the additive relation is the statement for the pure factors and for commuting axes.
 
 **The whole of $L$ is twisted.** $L_{\tilde Q}$ also carries the scale $\varrho$ and the phase $e^{i\theta_{\mathrm{pha}}}$. The spinor statement concerns the norm-one, phase-one part $\tilde U_{\mathrm b}\tilde u_{\mathrm r}$; the full operator is the twisted spinor representation of the module.
 
@@ -738,9 +738,9 @@ The following table collects the exponents. The **exponent** is the element $A$ 
 | scale $\varrho$ | $\ln \varrho$ | $\ln \varrho$ | $2\ln \varrho$ |
 | phase $\exp(i\theta_{\mathrm{pha}})$ | $i\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{pha}}$ | $0$ |
 | boost $\tilde U_{\mathrm b}$ | $i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | $\tfrac{\theta_{\mathrm{bst}}}{2}$ | $\theta_{\mathrm{bst}}$ |
-| rotor $\tilde u_{\mathrm r}$ | $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | $\tfrac{\theta_{\mathrm{axr}}}{2}$ | $\theta_{\mathrm{axr}}$ |
+| rotor $\tilde u_{\mathrm r}$ | $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | $\tfrac{\theta_{\mathrm{rot}}}{2}$ | $\theta_{\mathrm{rot}}$ |
 
-The rule is the number of slots. A one-sided operator is one factor of the word, so its exponent is the exponent of that factor: the scale keeps $\ln \varrho$, the phase keeps $i\theta_{\mathrm{pha}}$, the boost keeps the half-rapidity in $i\theta_{\mathrm{bst}}/2\,\vec u_{\mathrm b}$, the rotor keeps the half-angle in $\theta_{\mathrm{axr}}/2\,\vec u_{\mathrm r}$. A two-sided operator uses two slots, the parameter and its Hermitian conjugate. For the Hermitian factors the two exponents are equal and add, giving $2\ln \varrho$ for the scale and $\theta_{\mathrm{bst}}$ for the boost; for the $*$-unitary rotor they are opposite and the conjugation gives the angle $\theta_{\mathrm{axr}}$; for the central imaginary phase they cancel to $0$. The doubling is therefore a two-slot phenomenon for the scale, the boost and the rotor, and the phase is its exceptional case (§*The Doubling Rule* of *Two-Sided Operators on the N-Regular Sector*).
+The rule is the number of slots. A one-sided operator is one factor of the word, so its exponent is the exponent of that factor: the scale keeps $\ln \varrho$, the phase keeps $i\theta_{\mathrm{pha}}$, the boost keeps the half-rapidity in $i\theta_{\mathrm{bst}}/2\,\vec u_{\mathrm b}$, the rotor keeps the half-angle in $\theta_{\mathrm{rot}}/2\,\vec u_{\mathrm r}$. A two-sided operator uses two slots, the parameter and its Hermitian conjugate. For the Hermitian factors the two exponents are equal and add, giving $2\ln \varrho$ for the scale and $\theta_{\mathrm{bst}}$ for the boost; for the $*$-unitary rotor they are opposite and the conjugation gives the angle $\theta_{\mathrm{rot}}$; for the central imaginary phase they cancel to $0$. The doubling is therefore a two-slot phenomenon for the scale, the boost and the rotor, and the phase is its exceptional case (§*The Doubling Rule* of *Two-Sided Operators on the N-Regular Sector*).
 
 ## The Image and the Kernel
 
@@ -878,15 +878,15 @@ for every complex $t$. In particular $\exp L_{\tilde Q}=e^{Q_t}(I+Q_tL_{\vec\Pi_
 
 *Proof.* $L_{\tilde Q}=Q_t(I+L_{\vec\Pi_{\mathrm{nil}}})$ and $L_{\vec\Pi_{\mathrm{nil}}}^{2}=L_{\vec\Pi_{\mathrm{nil}}^{2}}=0$. The two terms commute, being polynomials in $L_{\vec\Pi_{\mathrm{nil}}}$, so the exponential is $e^{tQ_t}\exp(tQ_tL_{\vec\Pi_{\mathrm{nil}}})$, and the second factor truncates at degree one.
 
-**The group is a line of shears.** It moves the identity along the nilpotent direction and stops at degree one; it has no period and carries no angle. The polar angles are in the factors: $L_{\tilde U_{\mathrm b}}$ has the eigenvalues $e^{\pm\theta_{\mathrm{bst}}/2}$, each twice, and $L_{\tilde u_{\mathrm r}}$ has $e^{\pm i\theta_{\mathrm{axr}}/2}$, each twice. Their product has the single eigenvalue $Q_t$, with two Jordan blocks of size two, and its spectrum carries no angle at all. In the regular sector the eigenvalues of $L_{\tilde Q}$ are $\varrho\,e^{i\theta_{\mathrm{pha}}}\mu_\pm$ with $\mu_\pm=U_t\pm i\sqrt{1-U_t^{2}}$ and $U_t=\operatorname{Sc}\tilde U$; at the wall $U_t\to\varepsilon$ and both eigenvalues tend to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon=Q_t$.
+**The group is a line of shears.** It moves the identity along the nilpotent direction and stops at degree one; it has no period and carries no angle. The polar angles are in the factors: $L_{\tilde U_{\mathrm b}}$ has the eigenvalues $e^{\pm\theta_{\mathrm{bst}}/2}$, each twice, and $L_{\tilde u_{\mathrm r}}$ has $e^{\pm i\theta_{\mathrm{rot}}/2}$, each twice. Their product has the single eigenvalue $Q_t$, with two Jordan blocks of size two, and its spectrum carries no angle at all. In the regular sector the eigenvalues of $L_{\tilde Q}$ are $\varrho\,e^{i\theta_{\mathrm{pha}}}\mu_\pm$ with $\mu_\pm=U_t\pm i\sqrt{1-U_t^{2}}$ and $U_t=\operatorname{Sc}\tilde U$; at the wall $U_t\to\varepsilon$ and both eigenvalues tend to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon=Q_t$.
 
-**The two angles are locked.** The wall removes neither factor; it removes two real degrees of freedom. Write $\vec\Pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A$ and $\vec B$ real, so that $\vec A\cdot\vec B=0$ and $\lvert\vec A\rvert=\lvert\vec B\rvert=a$. The regular word carries two independent exponents, $i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ and $\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, about two independent axes. At the wall the exact exponent is $\vec\Pi_{\mathrm{nil}}$ itself, and the formal sum of the two factor exponents differs from it by the log defect of *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Formal Exponent and the Defect at the Wall*, whose cross term $i\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ is non-zero because the axes are orthogonal. What the wall leaves is a pair of constraints between the two factors:
+**The two angles are locked.** The wall removes neither factor; it removes two real degrees of freedom. Write $\vec\Pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A$ and $\vec B$ real, so that $\vec A\cdot\vec B=0$ and $\lvert\vec A\rvert=\lvert\vec B\rvert=a$. The regular word carries two independent exponents, $i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ and $\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, about two independent axes. At the wall the exact exponent is $\vec\Pi_{\mathrm{nil}}$ itself, and the formal sum of the two factor exponents differs from it by the log defect of *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Formal Exponent and the Defect at the Wall*, whose cross term $i\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ is non-zero because the axes are orthogonal. What the wall leaves is a pair of constraints between the two factors:
 $$
 \boxed{\;\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0,\qquad
-\varepsilon\tan\frac{\theta_{\mathrm{axr}}}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a.\;}
+\varepsilon\tan\frac{\theta_{\mathrm{rot}}}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a.\;}
 $$
 
-*Proof.* From the coordinate boxes of *The Complete Polar Decomposition of an N-Regular Biquaternion*, $\cosh\frac{\theta_{\mathrm{bst}}}{2}=\sqrt{1+a^2}$, $\sinh\frac{\theta_{\mathrm{bst}}}{2}=a$, $\lvert\cos\frac{\theta_{\mathrm{axr}}}{2}\rvert=1/\sqrt{1+a^2}$ and $\sin\frac{\theta_{\mathrm{axr}}}{2}=a/\sqrt{1+a^2}$. Hence $\varepsilon\tan\frac{\theta_{\mathrm{axr}}}{2}=a=\sinh\frac{\theta_{\mathrm{bst}}}{2}$. The axes are $\vec u_{\mathrm b}\propto\vec B+\vec A\times\vec B$ and $\vec u_{\mathrm r}=\varepsilon\vec A/a$. The vectors $\vec B$ and $\vec A\times\vec B$ are both orthogonal to $\vec A$, because $\vec A\cdot\vec B=0$, so $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$.
+*Proof.* From the coordinate boxes of *The Complete Polar Decomposition of an N-Regular Biquaternion*, $\cosh\frac{\theta_{\mathrm{bst}}}{2}=\sqrt{1+a^2}$, $\sinh\frac{\theta_{\mathrm{bst}}}{2}=a$, $\lvert\cos\frac{\theta_{\mathrm{rot}}}{2}\rvert=1/\sqrt{1+a^2}$ and $\sin\frac{\theta_{\mathrm{rot}}}{2}=a/\sqrt{1+a^2}$. Hence $\varepsilon\tan\frac{\theta_{\mathrm{rot}}}{2}=a=\sinh\frac{\theta_{\mathrm{bst}}}{2}$. The axes are $\vec u_{\mathrm b}\propto\vec B+\vec A\times\vec B$ and $\vec u_{\mathrm r}=\varepsilon\vec A/a$. The vectors $\vec B$ and $\vec A\times\vec B$ are both orthogonal to $\vec A$, because $\vec A\cdot\vec B=0$, so $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$.
 
 **One slot against two.** At the wall the spinor exponent is $\vec\Pi_{\mathrm{nil}}$, carried by the left slot, and the vector exponent of the two-sided operator is $\vec\Pi_{\mathrm{nil}}$ in the left slot plus $\vec\Pi_{\mathrm{nil}}^{*}$ in the right. That is the wall form of the doubling: the scalar part appears once per slot, which is why the modulus is $Q_t$ in the one-sided reading and $\lvert Q_t\rvert^{2}$ in the two-sided one, and not a doubled exponent.
 
@@ -1008,7 +1008,7 @@ The scale acts as $\varrho$, not $\varrho^{2}$. The phase acts as $\exp(i\theta_
 
 Off the wall the exponential has the eigenvalues $e^{t\lambda_\pm}$, each twice, the determinant $\exp(4tQ_t)$ and the trace $4e^{tQ_t}\cos(tB)$.
 
-On the wall $B^{2}=0$ the element is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ and $L_{\tilde Q}=Q_t(I+L_{\vec\Pi_{\mathrm{nil}}})$ with $L_{\vec\Pi_{\mathrm{nil}}}^{2}=0$. The operator has the single eigenvalue $Q_t$, minimal polynomial $(X-Q_t)^{2}$, rank two for $L_{\vec\Pi_{\mathrm{nil}}}$, geometric multiplicity two and two Jordan blocks of size two, with $\det_{\mathbb{C}}L_{\tilde Q}=Q_t^{4}$ and $\operatorname{tr}L_{\tilde Q}=4Q_t$. The polar factors $L_{\tilde U_{\mathrm b}}$ and $L_{\tilde u_{\mathrm r}}$ are not unipotent; their product is. The image of $L_{\vec\Pi_{\mathrm{nil}}}$ is the left ideal $\mathbb{B}\vec\Pi_{\mathrm{nil}}$ and its kernel is the right annihilator, both of complex dimension two. Its exponential is the shear $\exp(tL_{\tilde Q})=e^{tQ_t}(I+tQ_tL_{\vec\Pi_{\mathrm{nil}}})$, with no period and no angle, while the polar angles survive in the factors and are locked by $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$ and $\varepsilon\tan\frac{\theta_{\mathrm{axr}}}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a$.
+On the wall $B^{2}=0$ the element is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ and $L_{\tilde Q}=Q_t(I+L_{\vec\Pi_{\mathrm{nil}}})$ with $L_{\vec\Pi_{\mathrm{nil}}}^{2}=0$. The operator has the single eigenvalue $Q_t$, minimal polynomial $(X-Q_t)^{2}$, rank two for $L_{\vec\Pi_{\mathrm{nil}}}$, geometric multiplicity two and two Jordan blocks of size two, with $\det_{\mathbb{C}}L_{\tilde Q}=Q_t^{4}$ and $\operatorname{tr}L_{\tilde Q}=4Q_t$. The polar factors $L_{\tilde U_{\mathrm b}}$ and $L_{\tilde u_{\mathrm r}}$ are not unipotent; their product is. The image of $L_{\vec\Pi_{\mathrm{nil}}}$ is the left ideal $\mathbb{B}\vec\Pi_{\mathrm{nil}}$ and its kernel is the right annihilator, both of complex dimension two. Its exponential is the shear $\exp(tL_{\tilde Q})=e^{tQ_t}(I+tQ_tL_{\vec\Pi_{\mathrm{nil}}})$, with no period and no angle, while the polar angles survive in the factors and are locked by $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$ and $\varepsilon\tan\frac{\theta_{\mathrm{rot}}}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a$.
 
 In the eigenbasis the left multiplication is diagonal,
 $$
@@ -1042,7 +1042,7 @@ The one-sided multiplication is a left translation of the algebra. The two-sided
 | $\varrho\exp(i\theta_{\mathrm{pha}})$ | the complex modulus, the principal square root of $\langle\tilde Q\rangle_{\natural}$ |
 | $\varrho>0$, $\theta_{\mathrm{pha}}\in\left(-\tfrac{\pi}{2},\tfrac{\pi}{2}\right]$ | the scale and the phase angle |
 | $\tilde U_{\mathrm b}=\exp(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b})$ | the Hermitian positive unit-norm boost |
-| $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$ | the unit real quaternion rotor |
+| $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$ | the unit real quaternion rotor |
 | $D_{\tilde Q},O_{\tilde Q}$ | the symmetrized and antisymmetrized multiplication blocks |
 | $\lambda_\pm=Q_t\pm iB$, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the two eigenvalues of $L_{\tilde Q}$ |
 | $\tilde\Pi_{\mathrm{id},\pm},\vec\Pi_{\mathrm{nil},\pm}$ | the eigenprojections and the normalised nilpotents of the eigenbasis |

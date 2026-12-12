@@ -82,7 +82,7 @@ the two scalars commuting. Hence $\mu$ vanishes on the derived algebra $[\mathfr
 
 **The action.** The conjugation by a unitary element, $\varrho_{\mathrm{ad}}(u)(X)=\operatorname{Ad}_u(X)=uXu^{-1}=uXu^{*}$ for $u\in G$, the second equality because $u^{*}=u^{-1}$ at a unitary element. On this space the action is trivial: $\varrho_{\mathrm{ad}}(u)$ is the identity operator for every invertible $u$.
 
-**The generator.** Write a rotor as $u=\exp\bigl(\theta_{\mathrm{axr}}A(\vec u_{\mathrm r})\bigr)$ with $A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$. The derived operator is the commutator, and on a central element the commutator vanishes:
+**The generator.** Write a rotor as $u=\exp\bigl(\theta_{\mathrm{rot}}A(\vec u_{\mathrm r})\bigr)$ with $A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$. The derived operator is the commutator, and on a central element the commutator vanishes:
 
 $$
 \varrho\bigl(A(\vec u_{\mathrm r})\bigr)(te_t)=\tfrac12\bigl[\vec u_{\mathrm r},te_t\bigr]=0 .
@@ -153,7 +153,7 @@ The carrier of spin $0$ is the real line $\mathbb{R}e_t$, of real dimension $1$.
 | $\mathbb{C}e_t$ | the centre, the closure, $\dim_\mathbb{R}=2$ |
 | $\mathbb{R}(ie_t)$ | the fixed line of the anti-Hermitian space |
 | $A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r}$ | the generator along the unit real axis |
-| $\theta_{\mathrm{axr}}$ | the rotation angle, twice the rotor angle |
+| $\theta_{\mathrm{rot}}$ | the rotation angle, twice the rotor angle |
 | $\varrho$ | the representation of the action on the carrier |
 | $\mathbb{B}_\Phi$ | the anti-Hermitian space, $\mathbb{R}(ie_t)\oplus\mathfrak{k}$ |
 | $G=\mathrm{U}(2)$ | the group of unitary elements, $uu^{*}=e_t$ |

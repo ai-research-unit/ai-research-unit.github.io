@@ -90,27 +90,27 @@ What the framework says: it supplies the theta term's density, its parity-odd ch
 The common axial rotation of the quark fields multiplies the two value parts by opposite central phases,
 
 $$
-\tilde\Xi_L\longmapsto\exp(-i\theta_{\mathrm{axr}})\tilde\Xi_L,\qquad \tilde\Xi_R\longmapsto\exp(+i\theta_{\mathrm{axr}})\tilde\Xi_R,
+\tilde\Xi_L\longmapsto\exp(-i\theta_{\mathrm{axi}})\tilde\Xi_L,\qquad \tilde\Xi_R\longmapsto\exp(+i\theta_{\mathrm{axi}})\tilde\Xi_R,
 $$
 
-with $\tilde\Xi$ the field element of $\mathbb{B}$, its two parts $\tilde\Xi_L$ (value $-1$) and $\tilde\Xi_R$ (value $+1$). Both multipliers have modulus one, so the rotation is periodic in $\theta_{\mathrm{axr}}$ (the axial rotation angle): it is a rotation and not a boost, and the two lines are one operation read on the two values.
+with $\tilde\Xi$ the field element of $\mathbb{B}$, its two parts $\tilde\Xi_L$ (value $-1$) and $\tilde\Xi_R$ (value $+1$). Both multipliers have modulus one, so the rotation is periodic in $\theta_{\mathrm{axi}}$ (the axial rotation angle): it is a rotation and not a boost, and the two lines are one operation read on the two values.
 
 The mass is the term that relates the two parts — in the chiral pair it is the only term that joins them, and it is a central coefficient, so it keeps the value of each part and moves no value across; the two parts rotate in opposite senses, so a term joining them takes twice the phase:
 
 $$
-M_q\longmapsto\exp(2i\theta_{\mathrm{axr}})M_q,\qquad \arg\det M_q\longmapsto\arg\det M_q+2N_f\theta_{\mathrm{axr}},
+M_q\longmapsto\exp(2i\theta_{\mathrm{axi}})M_q,\qquad \arg\det M_q\longmapsto\arg\det M_q+2N_f\theta_{\mathrm{axi}},
 $$
 
 for $N_f$ flavours. The classical action is invariant for massless quarks, but the fermionic measure is not: the Jacobian is non-trivial and the anomaly shifts the theta angle by the compensating amount,
 
 $$
-\theta_{\mathrm{vac}}\longmapsto\theta_{\mathrm{vac}}-2N_f\theta_{\mathrm{axr}},
+\theta_{\mathrm{vac}}\longmapsto\theta_{\mathrm{vac}}-2N_f\theta_{\mathrm{axi}},
 $$
 
 so the two shifts are opposite and their sum is invariant:
 
 $$
-\bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q\longmapsto\bigl(\theta_{\mathrm{vac}}-2N_f\theta_{\mathrm{axr}}\bigr)+\bigl(\arg\det M_q+2N_f\theta_{\mathrm{axr}}\bigr)=\bar\theta.
+\bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q\longmapsto\bigl(\theta_{\mathrm{vac}}-2N_f\theta_{\mathrm{axi}}\bigr)+\bigl(\arg\det M_q+2N_f\theta_{\mathrm{axi}}\bigr)=\bar\theta.
 $$
 
 This is why $\bar\theta$ is the renormalisation-invariant physical parameter, and why a theory with $\theta_{\mathrm{vac}}=0$ and complex masses is equivalent to one with $\theta_{\mathrm{vac}}\ne0$ and real masses. The invariance is the standard anomaly argument; the measure's non-invariance belongs to the spin-half programme and is not re-derived.
@@ -122,7 +122,7 @@ What the framework contributes: the axial rotation is the pair of opposite phase
 1. The theta term $S_\theta=(\theta_{\mathrm{vac}}/32\pi^2)\int\sum F F_{\mathrm{dual}}$ equals $\theta_{\mathrm{vac}}\varrho$ and is a total derivative, so it depends only on the instanton number and leaves the local equations of motion untouched.
 2. In the Maxwell sector its density is $4iI_2$ (or $4I_2$ in the Euclidean case), so the framework already holds the CP-odd integrand as the parity-odd invariant, minus one half the imaginary part of the norm of the field element.
 3. Periodicity $Z(\theta_{\mathrm{vac}}+2\pi)=Z(\theta_{\mathrm{vac}})$ follows from integral $\varrho$, verified to machine precision, and the vacuum is CP-conserving at $0$ and $\pi$.
-4. The physical parameter is $\bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q$, unchanged by the axial rotation because the anomaly shifts $\theta_{\mathrm{vac}}$ by $-2N_f\theta_{\mathrm{axr}}$ while the mass phase shifts by $+2N_f\theta_{\mathrm{axr}}$, and experiment requires $|\bar\theta|\lesssim10^{-10}$.
+4. The physical parameter is $\bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q$, unchanged by the axial rotation because the anomaly shifts $\theta_{\mathrm{vac}}$ by $-2N_f\theta_{\mathrm{axi}}$ while the mass phase shifts by $+2N_f\theta_{\mathrm{axi}}$, and experiment requires $|\bar\theta|\lesssim10^{-10}$.
 5. The framework supplies the density, the parity-odd character and the periodicity, but not the value of $\theta_{\mathrm{vac}}$, so strong CP is posed and not answered.
 
 ## One-Sentence Version

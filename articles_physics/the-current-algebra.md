@@ -41,7 +41,7 @@ The three displays are three different extractions of one product, and the diffe
 
 **The current is invariant under the phase and under the rotor, and the invariance is exact.** Shifting $\theta_{\mathrm{pha}}$ by any angle multiplies the element by a central phase and leaves $\tilde J_{\Phi}$ unchanged, because the current is built from the density and the frame and neither contains a central factor. Replacing the rotor by any other rotor leaves it unchanged for the same reason.
 
-At $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$, $\theta_{\mathrm{rap}}=0.9$, $\vec u_{\mathrm b}=\vec e_x$, $\theta_{\mathrm{axr}}=1.2$, $\vec u_{\mathrm r}=\vec e_y$ and the velocity in light-speed units, the current is $\tilde J_{\Phi}=2.42192\,i\,e_t+1.73481\,\vec e_x$. A shift of the phase by $0.77$ changes every component by $0$, and a change of the rotor angle by $0.5$ changes every component by $0$. The two zeros are exact and not small.
+At $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$, $\theta_{\mathrm{rap}}=0.9$, $\vec u_{\mathrm b}=\vec e_x$, $\theta_{\mathrm{rot}}=1.2$, $\vec u_{\mathrm r}=\vec e_y$ and the velocity in light-speed units, the current is $\tilde J_{\Phi}=2.42192\,i\,e_t+1.73481\,\vec e_x$. A shift of the phase by $0.77$ changes every component by $0$, and a change of the rotor angle by $0.5$ changes every component by $0$. The two zeros are exact and not small.
 
 The current's own norm is fixed by the density alone. From $\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=i^{2}\tilde U_{\Psi,\mathrm b}^{-2}\tilde U_{\Psi,\mathrm b}^{2}=-1$,
 
@@ -175,7 +175,7 @@ The derivative of the word separates into four brackets of four types, and the b
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | Amplitude and density |
 | $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | Phase; the range that makes the norm's argument injective |
 | $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ | Rapidity, boost axis, Lorentz factor |
-| $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | Rotor angle and axis |
+| $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | Rotor angle and axis |
 | $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\langle\tilde Q\rangle_{\natural}$, $\tilde Q^{*}$ | Quaternionic norm and star conjugation |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | Current |

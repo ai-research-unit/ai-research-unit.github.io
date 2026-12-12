@@ -71,7 +71,7 @@ $$
 \qquad \tilde X^{2}=-\Rho^{2},\quad X_{\mathrm{uni}}^{2}=-e_t .
 $$
 
-This is the rotation family: $X_{\mathrm{uni}}$ is a real unit vector $\vec u_{\mathrm r}$ and $\Rho=\tfrac12\theta_{\mathrm{axr}}$, so the formula is $\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, the rotor of *The Lorentz Transformation as a Biquaternionic Rotation*.
+This is the rotation family: $X_{\mathrm{uni}}$ is a real unit vector $\vec u_{\mathrm r}$ and $\Rho=\tfrac12\theta_{\mathrm{rot}}$, so the formula is $\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, the rotor of *The Lorentz Transformation as a Biquaternionic Rotation*.
 
 ### The Split Case
 
@@ -244,18 +244,18 @@ Six real numbers, the real and imaginary parts of the three complex components o
 ### Cartan Coordinates
 
 $$
-\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
+\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
-six numbers $(\theta_{\mathrm{rap}},\vec u_{\mathrm b};\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ with the directions on spheres. The ranges are
+six numbers $(\theta_{\mathrm{rap}},\vec u_{\mathrm b};\theta_{\mathrm{rot}},\vec u_{\mathrm r})$ with the directions on spheres. The ranges are
 
 | coordinate | range | what its endpoints mean |
 |---|---|---|
 | $\theta_{\mathrm{rap}}$ | $[0,\infty)$ | $0$ is the identity, $\infty$ is the speed of light |
 | $\vec u_{\mathrm b}$ | $S^{2}$ | the boost axis |
-| $\theta_{\mathrm{axr}}$ | $[0,2\pi]$ | $2\pi$ returns $-e_t$ |
+| $\theta_{\mathrm{rot}}$ | $[0,2\pi]$ | $2\pi$ returns $-e_t$ |
 
-and the pair $(\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ covers $SU(2)$ once at $\theta_{\mathrm{axr}}\in[0,2\pi)$ except for the endpoint. Positivity of the Hermitian factor is what makes the pair unique, and *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation* proves that it is.
+and the pair $(\theta_{\mathrm{rot}},\vec u_{\mathrm r})$ covers $SU(2)$ once at $\theta_{\mathrm{rot}}\in[0,2\pi)$ except for the endpoint. Positivity of the Hermitian factor is what makes the pair unique, and *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation* proves that it is.
 
 ### What the Coordinates Are Not
 
@@ -272,7 +272,7 @@ The exponential of a scalar-free biquaternion has the closed form $\exp(\tilde X
 | $\tilde X$ | a scalar-free element of the algebra |
 | $\Rho^{2}=\mathrm{Sc}(\tilde X^{2})=-\langle\tilde X\rangle_{\natural}$ | the complex modulus of the generator |
 | $X_{\mathrm{uni}}$ | an invertible element generator, $X_{\mathrm{uni}}^{2}=\pm e_t$ |
-| $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{axr}}$ | rapidity and rotation angle, twice the arguments |
+| $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rot}}$ | rapidity and rotation angle, twice the arguments |
 | $\mathfrak{k}$, $\mathfrak{p}$ | rotations and boosts |
 | $\tilde N$ | a nilpotent, $\tilde N^{2}=0$, $\tilde N\neq0$ |
 | $\operatorname{ad}_{\tilde X}$ | the adjoint map $[\tilde X,\cdot]$ |

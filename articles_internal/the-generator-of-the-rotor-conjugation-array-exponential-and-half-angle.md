@@ -4,15 +4,15 @@
 
 **The question.** The two-sided operator of a rotor is $\mathrm{Sd}_{\tilde u_{\mathrm r}}(\tilde X)=\tilde u_{\mathrm r}\tilde X\tilde u_{\mathrm r}^{-1}$. It is written with two factors, one per slot, and both factors carry the same parameter. Three questions follow, and this note answers them in order. Which single array performs it, and in what sense one array replaces the two factors? What is the generator of that array, and does the generator carry the two properties the axis carries, anti-Hermitian and of zero trace? And starting from a generator written at the full angle of the array, how does one recover the two rotors, at the half angle, together with their matrices?
 
-**The answer in one display.** With $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\bigr)$ and $\mathsf K$ the array of the derivation by $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ divided by $\theta_{\mathrm{axr}}$,
+**The answer in one display.** With $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\bigr)$ and $\mathsf K$ the array of the derivation by $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ divided by $\theta_{\mathrm{rot}}$,
 
 $$
-\Lambda_{\tilde u_{\mathrm r}}=\mathsf A\bigl(\mathrm{Sd}_{\tilde u_{\mathrm r}}\bigr)=\exp\bigl(\theta_{\mathrm{axr}}\,\mathsf K\bigr),
+\Lambda_{\tilde u_{\mathrm r}}=\mathsf A\bigl(\mathrm{Sd}_{\tilde u_{\mathrm r}}\bigr)=\exp\bigl(\theta_{\mathrm{rot}}\,\mathsf K\bigr),
 \qquad
 \mathsf K=\begin{pmatrix}0&0\\0&[\vec u_{\mathrm r}]_\times\end{pmatrix},\qquad [\vec u_{\mathrm r}]_\times\vec v=\vec u_{\mathrm r}\times\vec v .
 $$
 
-**Six results.** First, the pair of slots becomes one array, and that array multiplies the coordinate column on the left; that is the only sense in which a single left multiplication exists, and the note states the two senses in which it does not. Second, the array is block diagonal, one fixed line and one rotation, so the two rotors produce one rotation of the full angle. Third, the generator $\mathsf K$ is real, skew, of zero trace, of rank two, and it fixes the scalar line; it meets the two conditions the corpus puts on the generators of $\mathfrak{su}(n)$, anti-Hermitian and of zero trace, and it is the array of an inner derivation and not an element. Fourth, the array is the exponential of $\mathsf K$ at the full angle, with the closed form $I_4+\sin\theta_{\mathrm{axr}}\,\mathsf K+(1-\cos\theta_{\mathrm{axr}})\mathsf K^2$. Fifth, one formula covers the four factors of the polar word, and the character of the exponent decides whether the generator is a commutator or an anticommutator. Sixth, the rotor is recovered from the array by reading the angle and the axis, and the two signs of the element are the double cover; the half angle never appears in the array, and the note says exactly where it sits.
+**Six results.** First, the pair of slots becomes one array, and that array multiplies the coordinate column on the left; that is the only sense in which a single left multiplication exists, and the note states the two senses in which it does not. Second, the array is block diagonal, one fixed line and one rotation, so the two rotors produce one rotation of the full angle. Third, the generator $\mathsf K$ is real, skew, of zero trace, of rank two, and it fixes the scalar line; it meets the two conditions the corpus puts on the generators of $\mathfrak{su}(n)$, anti-Hermitian and of zero trace, and it is the array of an inner derivation and not an element. Fourth, the array is the exponential of $\mathsf K$ at the full angle, with the closed form $I_4+\sin\theta_{\mathrm{rot}}\,\mathsf K+(1-\cos\theta_{\mathrm{rot}})\mathsf K^2$. Fifth, one formula covers the four factors of the polar word, and the character of the exponent decides whether the generator is a commutator or an anticommutator. Sixth, the rotor is recovered from the array by reading the angle and the axis, and the two signs of the element are the double cover; the half angle never appears in the array, and the note says exactly where it sits.
 
 **Boundaries.** This note gives arrays, one generator and one reconstruction. It gives no dynamics and no group beyond the ones named. The two-sided operator itself, its spectrum as the four products and its image are *Two-Sided Operators on the N-Regular Sector*; the matrix reading of the same statements is *Two-Sided Operators on the N-Regular Sector in $M_2(\mathbb{C})$*; the one-sided companion, where the phase is visible, is *One-Sided Operators on the N-Regular Sector in $M_2(\mathbb{C})$*. The arrays of left and right multiplication are *The Axis-Free Arrays: Fifteen Generators, Six Halves, and a Cartan That Cannot Be Integer-Orthonormal*. The word rule that forbids calling an operator traceless is *Algebra and Element Conventions*.
 
@@ -23,9 +23,9 @@ $$
 **The rotor and its axis.** The rotor of the polar word is
 
 $$
-\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)
-=\cos\tfrac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r},
-\qquad \theta_{\mathrm{axr}}\in[0,2\pi],\qquad \lvert\vec u_{\mathrm r}\rvert=1,
+\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr)
+=\cos\tfrac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r},
+\qquad \theta_{\mathrm{rot}}\in[0,2\pi],\qquad \lvert\vec u_{\mathrm r}\rvert=1,
 $$
 
 with $\vec u_{\mathrm r}$ a real unit vector. It is $*$-unitary of norm one, $\tilde u_{\mathrm r}^{*}=\tilde u_{\mathrm r}^{\natural}=\tilde u_{\mathrm r}^{-1}$.
@@ -50,7 +50,7 @@ $$
 
 **Both slot arrays are real.** The rotor has real coefficients in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, and every product of two basis vectors is plus or minus a basis vector, so every entry of both slot arrays is real. On the example of §*A worked example* the imaginary parts of the two arrays are $0$ and $1.1\cdot10^{-16}$.
 
-**The two arrays, printed.** The example is $\theta_{\mathrm{axr}}=0.9$ about $\vec u_{\mathrm r}=(0.2,-0.6,0.77)$ normalised, that is $\vec u_{\mathrm r}=(0.2007138,-0.6021414,0.7727481)$, and $c=\cos\tfrac{\theta_{\mathrm{axr}}}{2}=0.9004471$, $s=\sin\tfrac{\theta_{\mathrm{axr}}}{2}=0.4349655$. Then
+**The two arrays, printed.** The example is $\theta_{\mathrm{rot}}=0.9$ about $\vec u_{\mathrm r}=(0.2,-0.6,0.77)$ normalised, that is $\vec u_{\mathrm r}=(0.2007138,-0.6021414,0.7727481)$, and $c=\cos\tfrac{\theta_{\mathrm{rot}}}{2}=0.9004471$, $s=\sin\tfrac{\theta_{\mathrm{rot}}}{2}=0.4349655$. Then
 
 $$
 \mathsf A\bigl(L_{\tilde u_{\mathrm r}}\bigr)=
@@ -91,12 +91,12 @@ One array, one left multiplication, two slots absorbed. This is trivially true o
 **The third reading, and it is true where it is meant.** On the vector part alone the pair is one rotation. The scalar part is fixed and the vector part is turned by the Rodrigues matrix of the full angle,
 
 $$
-\Lambda=\begin{pmatrix}1&0\\0&\mathsf R(\theta_{\mathrm{axr}},\vec u_{\mathrm r})\end{pmatrix},
+\Lambda=\begin{pmatrix}1&0\\0&\mathsf R(\theta_{\mathrm{rot}},\vec u_{\mathrm r})\end{pmatrix},
 \qquad
-\bigl\lvert\Lambda-\operatorname{diag}\bigl(1,\mathsf R(\theta_{\mathrm{axr}},\vec u_{\mathrm r})\bigr)\bigr\rvert=1.1\cdot10^{-16},
+\bigl\lvert\Lambda-\operatorname{diag}\bigl(1,\mathsf R(\theta_{\mathrm{rot}},\vec u_{\mathrm r})\bigr)\bigr\rvert=1.1\cdot10^{-16},
 $$
 
-with $\mathsf R=I_3+\sin\theta_{\mathrm{axr}}[\vec u_{\mathrm r}]_\times+(1-\cos\theta_{\mathrm{axr}})[\vec u_{\mathrm r}]_\times^2$ the Rodrigues matrix of *Two-Sided Operators on the N-Regular Sector*, §*The Rotor*. One rotation replaces the two slots, and the object replaced is a pair of one-sided multiplications, not a pair of rotations.
+with $\mathsf R=I_3+\sin\theta_{\mathrm{rot}}[\vec u_{\mathrm r}]_\times+(1-\cos\theta_{\mathrm{rot}})[\vec u_{\mathrm r}]_\times^2$ the Rodrigues matrix of *Two-Sided Operators on the N-Regular Sector*, §*The Rotor*. One rotation replaces the two slots, and the object replaced is a pair of one-sided multiplications, not a pair of rotations.
 
 **Why one rotation can carry two factors at all.** The two factors carry one parameter between them, since the right factor is the inverse of the left. A family $L_{\tilde v}R_{\tilde w}$ has eight real parameters; the diagonal subfamily $L_{\tilde u}R_{\tilde u^{-1}}$ has three, the three of the axis and the angle. The collapse of two slots into one array is therefore not a reduction of freedom: it is the observation that three parameters fit in one rotation, and that the rotation is the image of the diagonal subfamily under the map $\tilde u\mapsto\mathsf A(\mathrm{Sd}_{\tilde u})$, of kernel $\{\pm e_t\}$.
 
@@ -104,15 +104,15 @@ with $\mathsf R=I_3+\sin\theta_{\mathrm{axr}}[\vec u_{\mathrm r}]_\times+(1-\cos
 
 ### The array of the rotor conjugation
 
-**Theorem.** For a rotor $\tilde u_{\mathrm r}$ of axis $\vec u_{\mathrm r}$ and angle $\theta_{\mathrm{axr}}$,
+**Theorem.** For a rotor $\tilde u_{\mathrm r}$ of axis $\vec u_{\mathrm r}$ and angle $\theta_{\mathrm{rot}}$,
 
 $$
-\mathsf A\bigl(\mathrm{Sd}_{\tilde u_{\mathrm r}}\bigr)=\begin{pmatrix}1&0\\0&\mathsf R(\theta_{\mathrm{axr}},\vec u_{\mathrm r})\end{pmatrix}.
+\mathsf A\bigl(\mathrm{Sd}_{\tilde u_{\mathrm r}}\bigr)=\begin{pmatrix}1&0\\0&\mathsf R(\theta_{\mathrm{rot}},\vec u_{\mathrm r})\end{pmatrix}.
 $$
 
-*Proof.* A rotor is $*$-unitary of norm one, so $\tilde u_{\mathrm r}^{-1}=\tilde u_{\mathrm r}^{\natural}=\tilde u_{\mathrm r}^{*}$, and the operator is a conjugation, $\mathrm{Sd}(\tilde X)=\tilde u_{\mathrm r}\tilde X\tilde u_{\mathrm r}^{-1}$. A conjugation fixes the scalar part, since $\tilde u_{\mathrm r}e_t\tilde u_{\mathrm r}^{-1}=e_t$, so the first column and the first row of the array are the first column and the first row of the identity. On the vector part the conjugation is the classical quaternion rotation of angle twice the half angle, that is $\theta_{\mathrm{axr}}$, about the axis $\vec u_{\mathrm r}$, and its matrix is the Rodrigues matrix. The two statements together are the display.
+*Proof.* A rotor is $*$-unitary of norm one, so $\tilde u_{\mathrm r}^{-1}=\tilde u_{\mathrm r}^{\natural}=\tilde u_{\mathrm r}^{*}$, and the operator is a conjugation, $\mathrm{Sd}(\tilde X)=\tilde u_{\mathrm r}\tilde X\tilde u_{\mathrm r}^{-1}$. A conjugation fixes the scalar part, since $\tilde u_{\mathrm r}e_t\tilde u_{\mathrm r}^{-1}=e_t$, so the first column and the first row of the array are the first column and the first row of the identity. On the vector part the conjugation is the classical quaternion rotation of angle twice the half angle, that is $\theta_{\mathrm{rot}}$, about the axis $\vec u_{\mathrm r}$, and its matrix is the Rodrigues matrix. The two statements together are the display.
 
-**The tensor form is the same statement in another basis.** On the matrix units the operator is $\tilde u_{\mathrm r}\otimes\overline{\tilde u_{\mathrm r}}$, of spectrum $\{e^{i\theta_{\mathrm{axr}}},e^{-i\theta_{\mathrm{axr}}},1,1\}$. The coefficient array and the tensor array are similar, $\Lambda=T^{-1}\bigl(\tilde u_{\mathrm r}\otimes\overline{\tilde u_{\mathrm r}}\bigr)T$ to $1.1\cdot10^{-16}$, with $T$ the Pauli dictionary between the four matrix units and the four coefficient basis vectors. The block form is therefore not a different operator: it is the tensor form read where the scalar line is one of the coordinates.
+**The tensor form is the same statement in another basis.** On the matrix units the operator is $\tilde u_{\mathrm r}\otimes\overline{\tilde u_{\mathrm r}}$, of spectrum $\{e^{i\theta_{\mathrm{rot}}},e^{-i\theta_{\mathrm{rot}}},1,1\}$. The coefficient array and the tensor array are similar, $\Lambda=T^{-1}\bigl(\tilde u_{\mathrm r}\otimes\overline{\tilde u_{\mathrm r}}\bigr)T$ to $1.1\cdot10^{-16}$, with $T$ the Pauli dictionary between the four matrix units and the four coefficient basis vectors. The block form is therefore not a different operator: it is the tensor form read where the scalar line is one of the coordinates.
 
 ## The Generator $\mathsf K$
 
@@ -124,7 +124,7 @@ $$
 |---|---|---|
 | the block | $\mathsf K=\operatorname{diag}\bigl(0,[\vec u_{\mathrm r}]_\times\bigr)$ | the axis alone, at unit scale |
 | the derivation, halved | $\mathsf K=\tfrac12\mathsf A\bigl(\mathrm{ad}_{\vec u_{\mathrm r}}\bigr)$ | the inner derivation by the axis |
-| the logarithm | $\mathsf K=\theta_{\mathrm{axr}}^{-1}\log\Lambda$ | the operator, at the full angle |
+| the logarithm | $\mathsf K=\theta_{\mathrm{rot}}^{-1}\log\Lambda$ | the operator, at the full angle |
 
 **The block.** With $[\vec u_{\mathrm r}]_\times\vec v=\vec u_{\mathrm r}\times\vec v$, that is
 
@@ -143,15 +143,15 @@ $$
 
 **The derivation by an element.** For $\tilde A\in\mathbb{B}$ the inner derivation is $\mathrm{ad}_{\tilde A}=L_{\tilde A}-R_{\tilde A}$, that is $\mathrm{ad}_{\tilde A}(\tilde X)=\tilde A\tilde X-\tilde X\tilde A$. For a pure element the commutator is twice the vector product, $\vec A\vec X-\vec X\vec A=2\vec A\times\vec X$ for pure $\vec A$ and pure $\vec X$, and it annihilates the scalar part. Hence, for $\tilde A=a\vec u$, the derivation acts on the vector part by $2a[\vec u]_\times$ and by zero on the scalar line.
 
-**The array of the derivation, exactly.** Take $\tilde A=\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, which is the exponent of the rotor. Then
+**The array of the derivation, exactly.** Take $\tilde A=\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, which is the exponent of the rotor. Then
 
 $$
-\mathsf A\bigl(\mathrm{ad}_{\tilde A}\bigr)=\theta_{\mathrm{axr}}\,\mathsf K,
+\mathsf A\bigl(\mathrm{ad}_{\tilde A}\bigr)=\theta_{\mathrm{rot}}\,\mathsf K,
 \qquad
-\bigl\lvert\mathsf A\bigl(\mathrm{ad}_{\tilde A}\bigr)-\theta_{\mathrm{axr}}\mathsf K\bigr\rvert=0 .
+\bigl\lvert\mathsf A\bigl(\mathrm{ad}_{\tilde A}\bigr)-\theta_{\mathrm{rot}}\mathsf K\bigr\rvert=0 .
 $$
 
-The residual is exactly zero and not merely small, because every entry of the array is a signed permutation entry times $\theta_{\mathrm{axr}}u_k$. With the unit axis instead of the exponent, $\mathsf A(\mathrm{ad}_{\vec u_{\mathrm r}})=2\mathsf K$, and that factor two is the whole subject of §*Where the Half Angle Lives*.
+The residual is exactly zero and not merely small, because every entry of the array is a signed permutation entry times $\theta_{\mathrm{rot}}u_k$. With the unit axis instead of the exponent, $\mathsf A(\mathrm{ad}_{\vec u_{\mathrm r}})=2\mathsf K$, and that factor two is the whole subject of §*Where the Half Angle Lives*.
 
 **The two slot arrays and the derivation.** The derivation is the difference of the two slot operators, so its array is the difference of the two slot arrays,
 
@@ -180,7 +180,7 @@ This is the entry point of the whole note. The conjugation $\mathrm{Sd}_{\tilde 
 
 **The spectrum and the norm.** The eigenvalues are $\{0,0,\pm i\}$ and the square has eigenvalues $\{0,0,-1,-1\}$, so $\mathsf K$ is semisimple with a two-dimensional kernel. Its Frobenius norm is that of $[\vec u_{\mathrm r}]_\times$, which is $\sqrt2$, verified to twelve digits; this is how the scale of $\mathsf K$ is read from the array alone.
 
-**What the two conditions buy.** The two conditions are the two the corpus attaches to the generators of $\mathfrak{su}(n)$. Anti-Hermitian makes the exponential unitary, derived makes its determinant one, so $\Lambda=\exp(\theta_{\mathrm{axr}}\mathsf K)\in\mathrm{SU}(4)$; and being real it lies in $\mathrm{SO}(4)$ as well. Verified: $\lvert\Lambda^{\mathsf T}\Lambda-\mathrm I_4\rvert=2.2\cdot10^{-16}$ and $\det\Lambda=1$. Because $\mathsf K$ is real and skew it is a member of the six-dimensional space of real antisymmetric arrays, the family that *The Anti-Hermitian Derivations of $M_4(\mathbb{C})$ as $\mathfrak{su}(4)$* lists first in its split $6+9$.
+**What the two conditions buy.** The two conditions are the two the corpus attaches to the generators of $\mathfrak{su}(n)$. Anti-Hermitian makes the exponential unitary, derived makes its determinant one, so $\Lambda=\exp(\theta_{\mathrm{rot}}\mathsf K)\in\mathrm{SU}(4)$; and being real it lies in $\mathrm{SO}(4)$ as well. Verified: $\lvert\Lambda^{\mathsf T}\Lambda-\mathrm I_4\rvert=2.2\cdot10^{-16}$ and $\det\Lambda=1$. Because $\mathsf K$ is real and skew it is a member of the six-dimensional space of real antisymmetric arrays, the family that *The Anti-Hermitian Derivations of $M_4(\mathbb{C})$ as $\mathfrak{su}(4)$* lists first in its split $6+9$.
 
 **The same two conditions on the axis, one level down.** The axis $\vec u_{\mathrm r}$ is scalar-free and anti-Hermitian, $\vec u_{\mathrm r}^{*}=-\vec u_{\mathrm r}$, and its matrix $\mathsf M_2(\vec u_{\mathrm r})=-i\vec u_{\mathrm r}\cdot\vec\sigma$ is anti-Hermitian, of trace zero and of determinant one. The two conditions are inherited and not repeated by accident: the adjoint of an anti-Hermitian element is anti-Hermitian for the Hilbert–Schmidt form, and the image of any derivation is derived.
 
@@ -192,16 +192,16 @@ This is the entry point of the whole note. The conjugation $\mathrm{Sd}_{\tilde 
 
 ### The array is the exponential of $\mathsf K$
 
-**Theorem.** For every $\theta_{\mathrm{axr}}$,
+**Theorem.** For every $\theta_{\mathrm{rot}}$,
 
 $$
-\Lambda_{\tilde u_{\mathrm r}}=\exp\bigl(\theta_{\mathrm{axr}}\mathsf K\bigr)
-=I_4+\sin\theta_{\mathrm{axr}}\,\mathsf K+\bigl(1-\cos\theta_{\mathrm{axr}}\bigr)\mathsf K^{2}.
+\Lambda_{\tilde u_{\mathrm r}}=\exp\bigl(\theta_{\mathrm{rot}}\mathsf K\bigr)
+=I_4+\sin\theta_{\mathrm{rot}}\,\mathsf K+\bigl(1-\cos\theta_{\mathrm{rot}}\bigr)\mathsf K^{2}.
 $$
 
-*Proof.* The eigenvalues of $\theta_{\mathrm{axr}}\mathsf K$ are $0,0,\pm i\theta_{\mathrm{axr}}$, so the exponential is a trigonometric polynomial in $\mathsf K$; with $\mathsf K^2$ of eigenvalues $0,-1$ the polynomial is the display, which is Rodrigues' formula read at the array level. The exponential and the closed form agree with the array of the operator to $2.2\cdot10^{-16}$ and $1.1\cdot10^{-16}$.
+*Proof.* The eigenvalues of $\theta_{\mathrm{rot}}\mathsf K$ are $0,0,\pm i\theta_{\mathrm{rot}}$, so the exponential is a trigonometric polynomial in $\mathsf K$; with $\mathsf K^2$ of eigenvalues $0,-1$ the polynomial is the display, which is Rodrigues' formula read at the array level. The exponential and the closed form agree with the array of the operator to $2.2\cdot10^{-16}$ and $1.1\cdot10^{-16}$.
 
-**An exact case.** At $\theta_{\mathrm{axr}}=\tfrac{\pi}{2}$ about $\vec u_{\mathrm r}=\vec e_z$, the closed form is integral,
+**An exact case.** At $\theta_{\mathrm{rot}}=\tfrac{\pi}{2}$ about $\vec u_{\mathrm r}=\vec e_z$, the closed form is integral,
 
 $$
 \mathsf K=\begin{pmatrix}0&0&0&0\\0&0&-1&0\\0&1&0&0\\0&0&0&0\end{pmatrix},
@@ -212,7 +212,7 @@ $$
 
 and the element is the rotor $\tfrac{1}{\sqrt2}(e_t+\vec e_z)$, whose matrix is $\operatorname{diag}(e^{-i\pi/4},e^{i\pi/4})$. The array and the element agree to $2\cdot10^{-16}$.
 
-**The period, and it is not the period of the rotor.** Because $\mathsf K$ is diagonalisable with the eigenvalues $0,0,\pm i$, the array has period $2\pi$ in $\theta_{\mathrm{axr}}$: $\Lambda(2\pi)=\mathrm I_4$ to $1.9\cdot10^{-16}$, while the rotor at the same angle is $-e_t$, that is $-\mathrm I_2$ to $9.5\cdot10^{-17}$. The array is blind to the sign of the element, which is the double cover seen at the level of the array and not at the level of the group. The principal logarithm is therefore $\theta_{\mathrm{axr}}\mathsf K$ only for $\theta_{\mathrm{axr}}\le\pi$; beyond $\pi$ it is $(\theta_{\mathrm{axr}}-2\pi)\mathsf K$.
+**The period, and it is not the period of the rotor.** Because $\mathsf K$ is diagonalisable with the eigenvalues $0,0,\pm i$, the array has period $2\pi$ in $\theta_{\mathrm{rot}}$: $\Lambda(2\pi)=\mathrm I_4$ to $1.9\cdot10^{-16}$, while the rotor at the same angle is $-e_t$, that is $-\mathrm I_2$ to $9.5\cdot10^{-17}$. The array is blind to the sign of the element, which is the double cover seen at the level of the array and not at the level of the group. The principal logarithm is therefore $\theta_{\mathrm{rot}}\mathsf K$ only for $\theta_{\mathrm{rot}}\le\pi$; beyond $\pi$ it is $(\theta_{\mathrm{rot}}-2\pi)\mathsf K$.
 
 ### One formula for the four factors
 
@@ -233,7 +233,7 @@ because the curve $t\mapsto e^{t\tilde A}\tilde Xe^{t\tilde A^{*}}$ satisfies $\
 | scale $\varrho$ | $\ln\varrho\,e_t$, Hermitian and central | $2\ln\varrho\,\mathrm{id}$ | $2\ln\varrho\,\mathrm I_4$ | $\varrho^2\mathrm I_4$ |
 | phase $e^{i\theta_{\mathrm{pha}}}$ | $i\theta_{\mathrm{pha}}e_t$, anti-Hermitian and central | $0$ | $0$ | $\mathrm I_4$ |
 | boost $\tilde U_{\mathrm b}$ | $i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$, Hermitian | $\tilde A\tilde X+\tilde X\tilde A$ | $\mathsf A(D_{\tilde A})$, symmetric | $B_+$ on $\beta_{\Psi}$ and $B_-=B_+^{-1}$ on $\beta_{\Xi}$ |
-| rotor $\tilde u_{\mathrm r}$ | $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, anti-Hermitian | $\mathrm{ad}_{\tilde A}$ | $\theta_{\mathrm{axr}}\mathsf K$, skew | $\operatorname{diag}(1,\mathsf R)$ |
+| rotor $\tilde u_{\mathrm r}$ | $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, anti-Hermitian | $\mathrm{ad}_{\tilde A}$ | $\theta_{\mathrm{rot}}\mathsf K$, skew | $\operatorname{diag}(1,\mathsf R)$ |
 
 The first two rows are exact: the array of $D_{\tilde A}$ is $2\ln\varrho\,\mathrm I_4$ for the scale and the zero array for the phase, both with residual $0$. The rotor row is the theorem above. The boost row is §*The Two Sectors and the Boost*.
 
@@ -246,7 +246,7 @@ The first two rows are exact: the array of $D_{\tilde A}$ is $2\ln\varrho\,\math
 $$
 \log\Lambda_{\tilde u_{\mathrm r}}=\mathsf A\bigl(\mathrm{ad}_{\log\tilde u_{\mathrm r}}\bigr),
 \qquad
-\bigl\lvert\log\Lambda-\theta_{\mathrm{axr}}\mathsf K\bigr\rvert=1.1\cdot10^{-15}.
+\bigl\lvert\log\Lambda-\theta_{\mathrm{rot}}\mathsf K\bigr\rvert=1.1\cdot10^{-15}.
 $$
 
 This is the cleanest statement of the correspondence. The generator of the operator is the array of the derivation by the rotor's own exponent. Nothing is doubled and nothing is halved at this level: the doubling appears one step later, when the derivation acts on the vector part, where it multiplies by two.
@@ -261,16 +261,16 @@ This is the cleanest statement of the correspondence. The generator of the opera
 
 | rung | object | what it carries | the step |
 |---|---|---|---|
-| 1 | the element $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\bigr)$ | the exponent $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | the polar word carries the half |
+| 1 | the element $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\bigr)$ | the exponent $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | the polar word carries the half |
 | 2 | the derivation by the axis, $\mathrm{ad}_{\vec u_{\mathrm r}}$ | $2[\vec u_{\mathrm r}]_\times$ on the vector part | the derivation doubles |
 | 3 | the generator $\mathsf K=\tfrac12\mathsf A(\mathrm{ad}_{\vec u_{\mathrm r}})$ | $[\vec u_{\mathrm r}]_\times$ | the halving is undone |
-| 4 | the operator $\Lambda=\exp\bigl(\theta_{\mathrm{axr}}\mathsf K\bigr)$ | $\theta_{\mathrm{axr}}\mathsf K$ | the full angle, and the half is nowhere |
+| 4 | the operator $\Lambda=\exp\bigl(\theta_{\mathrm{rot}}\mathsf K\bigr)$ | $\theta_{\mathrm{rot}}\mathsf K$ | the full angle, and the half is nowhere |
 
 **The single sentence.** The half angle is the exponent of the element; the derivation by the axis is twice its rate; $\mathsf K$ is half of that derivation's array; and therefore the operator runs at the full angle. The halving is not a convention and not a bookkeeping device: it is the statement that the inner derivation by a pure element is twice the vector product.
 
-**The check.** Halving the array's exponent gives the array of the rotor of half the angle, $\exp\bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\mathsf K\bigr)=\Lambda_{\tilde u_{\mathrm r}(\theta_{\mathrm{axr}}/2)}$ to $1.1\cdot10^{-16}$. The element behind that operator has angle $\theta_{\mathrm{axr}}/4$. Going from the element to the array always doubles; going from the array back to an element always halves; and the two operations are not inverse to one another, because the array forgets the sign as well.
+**The check.** Halving the array's exponent gives the array of the rotor of half the angle, $\exp\bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\mathsf K\bigr)=\Lambda_{\tilde u_{\mathrm r}(\theta_{\mathrm{rot}}/2)}$ to $1.1\cdot10^{-16}$. The element behind that operator has angle $\theta_{\mathrm{rot}}/4$. Going from the element to the array always doubles; going from the array back to an element always halves; and the two operations are not inverse to one another, because the array forgets the sign as well.
 
-**The contrast with the one-sided operator.** The one-sided operator $L_{\tilde u_{\mathrm r}}$ carries the eigenvalues $e^{\pm i\theta_{\mathrm{axr}}/2}$, the half; the two-sided operator carries $e^{\pm i\theta_{\mathrm{axr}}}$, the full. That is the doubling rule of *Two-Sided Operators on the N-Regular Sector*, stated there as a proposition in §*The Exponential of the Two-Sided Operator*, and the ladder above is its array-level proof.
+**The contrast with the one-sided operator.** The one-sided operator $L_{\tilde u_{\mathrm r}}$ carries the eigenvalues $e^{\pm i\theta_{\mathrm{rot}}/2}$, the half; the two-sided operator carries $e^{\pm i\theta_{\mathrm{rot}}}$, the full. That is the doubling rule of *Two-Sided Operators on the N-Regular Sector*, stated there as a proposition in §*The Exponential of the Two-Sided Operator*, and the ladder above is its array-level proof.
 
 ## Recovering the Rotor from the Array
 
@@ -279,13 +279,13 @@ This is the cleanest statement of the correspondence. The generator of the opera
 **Six steps.** Given $\Lambda$ in the coefficient basis, with no other information, the rotor is recovered as follows. Every step is a statement about the array, and every step is verified on the example below.
 
 1. Read the $3\times3$ block, $\mathsf R=\Lambda_{1:3,1:3}$, and check that the first row and the first column are those of the identity. If they are not, $\Lambda$ is not the array of a rotor conjugation.
-2. The angle, on the principal branch, is $\theta_{\mathrm{axr}}=\arccos\tfrac12\bigl(\operatorname{tr}\mathsf R-1\bigr)$.
-3. The axis is read from the antisymmetric part, $\sin\theta_{\mathrm{axr}}\,\vec u_{\mathrm r}=\bigl(\mathsf R_{32},\mathsf R_{13},\mathsf R_{21}\bigr)^{\mathsf T}$, that is $\vec u_{\mathrm r}=\tfrac{1}{\sin\theta_{\mathrm{axr}}}\,\tfrac12\bigl(\mathsf R-\mathsf R^{\mathsf T}\bigr)^{\vee}$, where the vee takes the three independent entries.
-4. The element is $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{axr}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, and its negative is the second preimage.
-5. The matrices are $\mathsf M_2(\tilde u_{\mathrm r})=\cos\tfrac{\theta_{\mathrm{axr}}}{2}\,\mathrm I_2-i\sin\tfrac{\theta_{\mathrm{axr}}}{2}\bigl(u_x\sigma_1+u_y\sigma_2+u_z\sigma_3\bigr)$ and its negative.
-6. The generator is $\mathsf K=\theta_{\mathrm{axr}}^{-1}\log\Lambda$ if the angle is known, and otherwise the block of §*The three constructions*. If only the block is given, its three independent entries determine the axis outright, and the check $\lVert\mathsf K_{1:3,1:3}\rVert_{\mathrm F}=\sqrt2$ confirms that the axis is a unit vector.
+2. The angle, on the principal branch, is $\theta_{\mathrm{rot}}=\arccos\tfrac12\bigl(\operatorname{tr}\mathsf R-1\bigr)$.
+3. The axis is read from the antisymmetric part, $\sin\theta_{\mathrm{rot}}\,\vec u_{\mathrm r}=\bigl(\mathsf R_{32},\mathsf R_{13},\mathsf R_{21}\bigr)^{\mathsf T}$, that is $\vec u_{\mathrm r}=\tfrac{1}{\sin\theta_{\mathrm{rot}}}\,\tfrac12\bigl(\mathsf R-\mathsf R^{\mathsf T}\bigr)^{\vee}$, where the vee takes the three independent entries.
+4. The element is $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, and its negative is the second preimage.
+5. The matrices are $\mathsf M_2(\tilde u_{\mathrm r})=\cos\tfrac{\theta_{\mathrm{rot}}}{2}\,\mathrm I_2-i\sin\tfrac{\theta_{\mathrm{rot}}}{2}\bigl(u_x\sigma_1+u_y\sigma_2+u_z\sigma_3\bigr)$ and its negative.
+6. The generator is $\mathsf K=\theta_{\mathrm{rot}}^{-1}\log\Lambda$ if the angle is known, and otherwise the block of §*The three constructions*. If only the block is given, its three independent entries determine the axis outright, and the check $\lVert\mathsf K_{1:3,1:3}\rVert_{\mathrm F}=\sqrt2$ confirms that the axis is a unit vector.
 
-**From $\mathsf K$ alone.** If only the generator is given, the axis is read from the block and no angle is stored in it: $\mathsf K$ is the generator at unit angle, and the angle belongs to the operator, $\Lambda=\exp(\theta\mathsf K)$ with the $\theta$ of step 2. The pair $(\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ is therefore the pair $(\theta,\vec u)$ of the array, the same two numbers; nothing is lost and nothing is doubled in this direction.
+**From $\mathsf K$ alone.** If only the generator is given, the axis is read from the block and no angle is stored in it: $\mathsf K$ is the generator at unit angle, and the angle belongs to the operator, $\Lambda=\exp(\theta\mathsf K)$ with the $\theta$ of step 2. The pair $(\theta_{\mathrm{rot}},\vec u_{\mathrm r})$ is therefore the pair $(\theta,\vec u)$ of the array, the same two numbers; nothing is lost and nothing is doubled in this direction.
 
 ### The two signs
 
@@ -297,15 +297,15 @@ This is the cleanest statement of the correspondence. The generator of the opera
 
 | angle | array | element | how the axis is read |
 |---|---|---|---|
-| $\theta_{\mathrm{axr}}=0$ | $\mathrm I_4$ | $e_t$ | undefined: every axis gives the identity operator |
-| $\theta_{\mathrm{axr}}=\pi$ | $\operatorname{diag}\bigl(1,2\vec u_{\mathrm r}\vec u_{\mathrm r}^{\mathsf T}-\mathrm I_3\bigr)$, symmetric | $\vec u_{\mathrm r}$ itself, scalar-free | from the largest diagonal entry, since $\sin\theta_{\mathrm{axr}}=0$ and step 3 fails |
-| $\theta_{\mathrm{axr}}=2\pi$ | $\mathrm I_4$ | $-e_t$ | undefined, as at $0$ |
+| $\theta_{\mathrm{rot}}=0$ | $\mathrm I_4$ | $e_t$ | undefined: every axis gives the identity operator |
+| $\theta_{\mathrm{rot}}=\pi$ | $\operatorname{diag}\bigl(1,2\vec u_{\mathrm r}\vec u_{\mathrm r}^{\mathsf T}-\mathrm I_3\bigr)$, symmetric | $\vec u_{\mathrm r}$ itself, scalar-free | from the largest diagonal entry, since $\sin\theta_{\mathrm{rot}}=0$ and step 3 fails |
+| $\theta_{\mathrm{rot}}=2\pi$ | $\mathrm I_4$ | $-e_t$ | undefined, as at $0$ |
 
-At $\theta_{\mathrm{axr}}=\pi$ the scalar part $\cos\tfrac{\pi}{2}$ vanishes and the rotor is pure: this is the single angle at which the element is scalar-free and anti-Hermitian as it stands, and it is the exception that the note on the axis mentions. At $0$ and at $2\pi$ the array is the identity and the two elements $e_t$ and $-e_t$ are the two preimages.
+At $\theta_{\mathrm{rot}}=\pi$ the scalar part $\cos\tfrac{\pi}{2}$ vanishes and the rotor is pure: this is the single angle at which the element is scalar-free and anti-Hermitian as it stands, and it is the exception that the note on the axis mentions. At $0$ and at $2\pi$ the array is the identity and the two elements $e_t$ and $-e_t$ are the two preimages.
 
 ### A worked example
 
-**The reconstruction, run on the example.** The array of §*The two arrays, printed* has block $\mathsf R$ with $\operatorname{tr}\mathsf R=2.2432199$, so $\cos\theta_{\mathrm{axr}}=0.6216100$ and $\theta_{\mathrm{axr}}=0.9000000$ against the exact $0.9$. The antisymmetric part gives $\vec u_{\mathrm r}=(0.2007138,-0.6021414,0.7727481)$, differing from the axis used to build the array by $2.8\cdot10^{-17}$. The element is
+**The reconstruction, run on the example.** The array of §*The two arrays, printed* has block $\mathsf R$ with $\operatorname{tr}\mathsf R=2.2432199$, so $\cos\theta_{\mathrm{rot}}=0.6216100$ and $\theta_{\mathrm{rot}}=0.9000000$ against the exact $0.9$. The antisymmetric part gives $\vec u_{\mathrm r}=(0.2007138,-0.6021414,0.7727481)$, differing from the axis used to build the array by $2.8\cdot10^{-17}$. The element is
 
 $$
 \tilde u_{\mathrm r}=0.9004471\,e_t+0.0873036\,\vec e_x-0.2619108\,\vec e_y+0.3361188\,\vec e_z ,
@@ -359,7 +359,7 @@ with the eigenvalues $e^{0.8},e^{-0.8},1,1$. The generator is traceless and of e
 
 **Third objection: the exponential should be injective, as it is for the rotors.** It is not. The array has period $2\pi$ and the rotor has period $4\pi$, so the logarithm is defined only up to the period and the reconstruction returns two elements.
 
-**Fourth objection: the halving must be lost somewhere.** It is not lost; it is moved. The element carries $\tfrac{\theta_{\mathrm{axr}}}{2}$, the derivation by the axis carries twice the rate, and $\mathsf K$ takes half of that, so the array carries $\theta_{\mathrm{axr}}$ exactly. The three numbers differ by the factor two of the inner derivation and by nothing else.
+**Fourth objection: the halving must be lost somewhere.** It is not lost; it is moved. The element carries $\tfrac{\theta_{\mathrm{rot}}}{2}$, the derivation by the axis carries twice the rate, and $\mathsf K$ takes half of that, so the array carries $\theta_{\mathrm{rot}}$ exactly. The three numbers differ by the factor two of the inner derivation and by nothing else.
 
 **Fifth objection: the boost must obey the same statements.** Only the statements that do not use anti-Hermiticity. The array is still real on the sector, still the exponential of the array of $D_{\tilde A}$, still of determinant one, and its generator still has zero trace; but the array is not orthogonal and its spectrum is real rather than a pair of conjugate phases.
 
@@ -367,17 +367,17 @@ with the eigenvalues $e^{0.8},e^{-0.8},1,1$. The generator is traceless and of e
 
 ## Summary
 
-**The pair of rotors is one array.** $\mathrm{Sd}_{\tilde u_{\mathrm r}}=L_{\tilde u_{\mathrm r}}R_{\tilde u_{\mathrm r}^{-1}}$ has the array $\Lambda=\mathsf A(L_{\tilde u_{\mathrm r}})\mathsf A(R_{\tilde u_{\mathrm r}^{-1}})=\operatorname{diag}\bigl(1,\mathsf R(\theta_{\mathrm{axr}},\vec u_{\mathrm r})\bigr)$, and that array multiplies the coordinate column on the left. The pair is not a left multiplication by an element of the algebra, because the array fixes $e_t$ and no $L_{\tilde v}$ with $\tilde v\neq e_t$ does.
+**The pair of rotors is one array.** $\mathrm{Sd}_{\tilde u_{\mathrm r}}=L_{\tilde u_{\mathrm r}}R_{\tilde u_{\mathrm r}^{-1}}$ has the array $\Lambda=\mathsf A(L_{\tilde u_{\mathrm r}})\mathsf A(R_{\tilde u_{\mathrm r}^{-1}})=\operatorname{diag}\bigl(1,\mathsf R(\theta_{\mathrm{rot}},\vec u_{\mathrm r})\bigr)$, and that array multiplies the coordinate column on the left. The pair is not a left multiplication by an element of the algebra, because the array fixes $e_t$ and no $L_{\tilde v}$ with $\tilde v\neq e_t$ does.
 
-**The generator is the block of the axis.** $\mathsf K=\operatorname{diag}\bigl(0,[\vec u_{\mathrm r}]_\times\bigr)=\tfrac12\mathsf A\bigl(\mathrm{ad}_{\vec u_{\mathrm r}}\bigr)=\theta_{\mathrm{axr}}^{-1}\log\Lambda$, and all three routes agree.
+**The generator is the block of the axis.** $\mathsf K=\operatorname{diag}\bigl(0,[\vec u_{\mathrm r}]_\times\bigr)=\tfrac12\mathsf A\bigl(\mathrm{ad}_{\vec u_{\mathrm r}}\bigr)=\theta_{\mathrm{rot}}^{-1}\log\Lambda$, and all three routes agree.
 
 **$\mathsf K$ is anti-Hermitian and derived, like the axis.** It is real and skew, of zero trace, of rank two, with $\mathsf K^2=\operatorname{diag}(0,\vec u\vec u^{\mathsf T}-\mathrm I_3)$ and $\mathsf K^3=-\mathsf K$, of spectrum $\{0,0,\pm i\}$ and Frobenius norm $\sqrt2$. Its exponential is unitary of determinant one and, because it is real, orthogonal.
 
-**The array is the exponential at the full angle.** $\Lambda=\exp(\theta_{\mathrm{axr}}\mathsf K)=\mathrm I_4+\sin\theta_{\mathrm{axr}}\mathsf K+(1-\cos\theta_{\mathrm{axr}})\mathsf K^2$, of period $2\pi$, while the rotor is of period $4\pi$.
+**The array is the exponential at the full angle.** $\Lambda=\exp(\theta_{\mathrm{rot}}\mathsf K)=\mathrm I_4+\sin\theta_{\mathrm{rot}}\mathsf K+(1-\cos\theta_{\mathrm{rot}})\mathsf K^2$, of period $2\pi$, while the rotor is of period $4\pi$.
 
 **One formula covers the four factors.** $\mathrm{Sd}_{e^{\tilde A}}=\exp\bigl(\mathsf A(D_{\tilde A})\bigr)$ with $D_{\tilde A}(\tilde X)=\tilde A\tilde X+\tilde X\tilde A^{*}$; an anti-Hermitian exponent makes $D$ a commutator and a skew array, a Hermitian exponent an anticommutator and a symmetric array. The logarithm of the array of a rotor is the array of the derivation by the rotor's own exponent.
 
-**The half angle sits between the element and the derivation.** The element carries $\tfrac{\theta_{\mathrm{axr}}}{2}$, the derivation by the axis runs at twice the rate, and $\mathsf K$ halves it, so the array carries $\theta_{\mathrm{axr}}$. Halving the array's exponent gives the operator of the rotor of half the angle, whose element carries a quarter.
+**The half angle sits between the element and the derivation.** The element carries $\tfrac{\theta_{\mathrm{rot}}}{2}$, the derivation by the axis runs at twice the rate, and $\mathsf K$ halves it, so the array carries $\theta_{\mathrm{rot}}$. Halving the array's exponent gives the operator of the rotor of half the angle, whose element carries a quarter.
 
 **The rotor is recovered in six steps.** Read the block, the trace for the angle, the antisymmetric part for the axis, then the element at the half angle, its matrix, and the generator. The two signs are the two preimages, and the three degenerate angles are $0$, $\pi$ and $2\pi$, at which the axis, or the element, is not determined.
 
@@ -386,12 +386,12 @@ with the eigenvalues $e^{0.8},e^{-0.8},1,1$. The generator is traceless and of e
 | symbol | meaning |
 |---|---|
 | $\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*}$ | the two-sided operator of the corpus, $L_{\tilde Q}R_{\tilde Q^{*}}$ |
-| $\tilde u_{\mathrm r}$, $\vec u_{\mathrm r}$, $\theta_{\mathrm{axr}}$ | the rotor, its real unit axis, its angle; $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\bigr)$ |
+| $\tilde u_{\mathrm r}$, $\vec u_{\mathrm r}$, $\theta_{\mathrm{rot}}$ | the rotor, its real unit axis, its angle; $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\bigr)$ |
 | $\vec u_{\mathrm r}^{*}=\vec u_{\mathrm r}^{\natural}=-\vec u_{\mathrm r}$ | the axis is scalar-free and anti-Hermitian |
 | $\mathsf A_\beta(T)$ | the array of the endomorphism $T$ on the basis $\beta$, $\mathsf A_{\imath\jmath}=[Tb_{\jmath}]_{\imath}$ |
 | $\beta_{\mathrm{coef}}$, $\beta_{\Psi}$, $\beta_{\Xi}$ | $(e_t,\vec e_x,\vec e_y,\vec e_z)$; $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$; $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ |
-| $\Lambda$ | $\mathsf A\bigl(\mathrm{Sd}_{\tilde u_{\mathrm r}}\bigr)=\operatorname{diag}\bigl(1,\mathsf R(\theta_{\mathrm{axr}},\vec u_{\mathrm r})\bigr)$; the same letter as $\Lambda_A$ of the $M_2(\mathbb{C})$ article |
-| $\mathsf K$ | $\operatorname{diag}\bigl(0,[\vec u_{\mathrm r}]_\times\bigr)$, the generator of the rotor array; $\Lambda=\exp(\theta_{\mathrm{axr}}\mathsf K)$ |
+| $\Lambda$ | $\mathsf A\bigl(\mathrm{Sd}_{\tilde u_{\mathrm r}}\bigr)=\operatorname{diag}\bigl(1,\mathsf R(\theta_{\mathrm{rot}},\vec u_{\mathrm r})\bigr)$; the same letter as $\Lambda_A$ of the $M_2(\mathbb{C})$ article |
+| $\mathsf K$ | $\operatorname{diag}\bigl(0,[\vec u_{\mathrm r}]_\times\bigr)$, the generator of the rotor array; $\Lambda=\exp(\theta_{\mathrm{rot}}\mathsf K)$ |
 | $\mathsf K_{\mathrm b}$ | the generator of the boost array, $G$-self-adjoint and not skew |
 | $[\vec u]_\times$ | the skew array of the vector product, $[\vec u]_\times\vec v=\vec u\times\vec v$, of Frobenius norm $\sqrt2$ |
 | $\mathsf R(\theta,\vec u)$ | the Rodrigues matrix $I_3+\sin\theta[\vec u]_\times+(1-\cos\theta)[\vec u]_\times^2$ |

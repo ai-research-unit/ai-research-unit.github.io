@@ -323,7 +323,7 @@ $$
 \qquad
 \tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},
 \qquad
-\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r},
+\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
 
 with the boost factor on the left. The boost factor is Hermitian and lies in $\mathbb{B}_{\Psi}$; the rotation factor is real and lies in $\mathbb{B}_{H}$, the quaternion layer. Only a general rotor uses the whole algebra.

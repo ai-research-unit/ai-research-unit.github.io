@@ -243,7 +243,7 @@ which for a matrix is $\bigl(\operatorname{tr}(X^{*}X)\bigr)^{1/2}$, the norm th
 | Label | Names |
 |---|---|
 | $\theta_{\mathrm{axc}}$ | the axicon angle of a Bessel beam |
-| $\theta_{\mathrm{axr}}$ | the rotation angle of a rotor about an arbitrary axis |
+| $\theta_{\mathrm{rot}}$ | the rotation angle of a rotor about an arbitrary axis |
 | $\theta_{\mathrm{axs}}$ | the rotation angle about $\vec u_y$ in the Majorana chart |
 | $\theta_{\mathrm{azm}}$ | the azimuthal angle |
 | $\theta_{\mathrm{blc}}$ | the angle the Bloch vector turns |

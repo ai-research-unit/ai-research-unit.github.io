@@ -148,32 +148,32 @@ The problem is not that $\bar\theta$ is nonzero but that it is unnaturally small
 The reason $\bar\theta$ and not $\theta_{\mathrm{vac}}$ is the physical parameter is the anomaly. The common axial rotation of the quark fields multiplies the two parts named by the subscript by opposite central phases,
 
 $$
-\tilde{Ξ}_{L}\longmapsto \exp(-i\theta_{\mathrm{axr}})\tilde{Ξ}_{L} ,
+\tilde{Ξ}_{L}\longmapsto \exp(-i\theta_{\mathrm{axi}})\tilde{Ξ}_{L} ,
 \qquad
-\tilde{Ξ}_{R}\longmapsto \exp(+i\theta_{\mathrm{axr}})\tilde{Ξ}_{R} .
+\tilde{Ξ}_{R}\longmapsto \exp(+i\theta_{\mathrm{axi}})\tilde{Ξ}_{R} .
 $$
 
-Both multipliers have modulus one, so the rotation is periodic in $\theta_{\mathrm{axr}}$: it is a rotation and not a boost. The two lines are one operation read on the two values; the field is one element, and the rotation multiplies each of its parts by its own phase.
+Both multipliers have modulus one, so the rotation is periodic in $\theta_{\mathrm{axi}}$: it is a rotation and not a boost. The two lines are one operation read on the two values; the field is one element, and the rotation multiplies each of its parts by its own phase.
 
 **The mass, and the phase it takes.** The mass is the term that relates the two parts: in the chiral pair it is the only term that joins them, and it is a central coefficient, so it keeps the value of each part and moves no value across. The two parts are rotated in opposite senses, so a term that joins them takes twice the phase. With $M_q$ the quark mass matrix — a flavour-space matrix, imported from the Standard Model and not a display of the algebra — the rotation gives
 
 $$
-M_q\;\longmapsto\;\exp(2i\theta_{\mathrm{axr}})M_q ,
+M_q\;\longmapsto\;\exp(2i\theta_{\mathrm{axi}})M_q ,
 \qquad
-\arg\det M_q\;\longmapsto\;\arg\det M_q+2N_f\theta_{\mathrm{axr}} ,
+\arg\det M_q\;\longmapsto\;\arg\det M_q+2N_f\theta_{\mathrm{axi}} ,
 $$
 
 for $N_f$ flavours. The classical action is invariant under this rotation for massless quarks, but the fermionic measure is not: the Jacobian of the rotation is non-trivial, and the anomaly shifts the theta angle by the compensating amount,
 
 $$
-\theta_{\mathrm{vac}}\;\longmapsto\;\theta_{\mathrm{vac}}-2N_f\theta_{\mathrm{axr}} .
+\theta_{\mathrm{vac}}\;\longmapsto\;\theta_{\mathrm{vac}}-2N_f\theta_{\mathrm{axi}} .
 $$
 
 The two shifts are opposite, and their sum is invariant:
 
 $$
 \bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q
-\;\longmapsto\;\bigl(\theta_{\mathrm{vac}}-2N_f\theta_{\mathrm{axr}}\bigr)+\bigl(\arg\det M_q+2N_f\theta_{\mathrm{axr}}\bigr)=\bar\theta .
+\;\longmapsto\;\bigl(\theta_{\mathrm{vac}}-2N_f\theta_{\mathrm{axi}}\bigr)+\bigl(\arg\det M_q+2N_f\theta_{\mathrm{axi}}\bigr)=\bar\theta .
 $$
 
 This is why $\bar\theta$ is the renormalisation-invariant physical parameter, and why a theory with $\theta_{\mathrm{vac}}=0$ and complex masses is equivalent to one with $\theta_{\mathrm{vac}}\ne0$ and real masses: the rotation moves the phase between the two terms without changing the physics. The invariance is the standard anomaly argument; the measure's non-invariance belongs to the spin-half programme of the corpus, where the anomalous divergence and the Jacobian are computed, and it is not re-derived here.

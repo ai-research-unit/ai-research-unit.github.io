@@ -19,7 +19,7 @@ $$
 
 so $\lvert\varepsilon\rvert=1$ kills the real part and leaves the imaginary part standing. The sector needs both to vanish. That single display is the article's technical core and every other statement here is its consequence.
 
-The constraint has a name and the name is earned. On the sector the two angles are tied by $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon$. This is the rigidity constraint: the rapidity is a function of the rotor's angle and not an independent variable. What follows for the fluid — a speed locked to a spin angle — is the next article's subject, [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html); this article treats the algebraic side, the range of the sign, and the sense in which the constraint *defines* the sector rather than following from it.
+The constraint has a name and the name is earned. On the sector the two angles are tied by $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$. This is the rigidity constraint: the rapidity is a function of the rotor's angle and not an independent variable. What follows for the fluid — a speed locked to a spin angle — is the next article's subject, [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html); this article treats the algebraic side, the range of the sign, and the sense in which the constraint *defines* the sector rather than following from it.
 
 In the potency vocabulary $\Sigma_{10}$ is the **scaled unipotent** sector: every element is $Q_tu$ with $u$ unipotent and $Q_t$ the scale, so the constraint is a statement about the single shape the sector carries.
 
@@ -43,8 +43,8 @@ With $\vec u_{\mathrm b}\vec u_{\mathrm r}=-\kappa+\vec u_{\mathrm b}\times\vec 
 
 $$
 \varepsilon
-=\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}
--i\,\kappa\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2},
+=\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}
+-i\,\kappa\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},
 $$
 
 *Proof.* Multiply $\tilde U_{\Psi,\mathrm b}=(c_b,is_b\vec u_{\mathrm b})$ by $\tilde u_{\mathrm r}=(c_a,s_a\vec u_{\mathrm r})$ and read the scalar slot. The product of the two vector parts is $is_bs_a(-\kappa+\vec u_{\mathrm b}\times\vec u_{\mathrm r})$, whose scalar term is $-i\kappa s_bs_a$; the cross product is a vector and contributes nothing to the centre. The two scalar products give $c_bc_a$. The modulus is central and does not affect the ratio.
@@ -59,10 +59,10 @@ The number is complex, it is real on the orthogonal locus, and it vanishes on a 
 | --- | --- | --- |
 | generic | complex | not one |
 | $\kappa=0$ | real, $c_bc_a$ | $\lvert c_bc_a\rvert$ |
-| $\kappa=0$, $\theta_{\mathrm{axr}}=\pi$ | $0$ | $0$ |
+| $\kappa=0$, $\theta_{\mathrm{rot}}=\pi$ | $0$ | $0$ |
 | $\kappa=0$, $c_bc_a=\pm1$ | $\pm1$ | $1$ |
 
-At $\theta_{\mathrm{axr}}=\pi$ the rotor is a pure vector, $c_a=0$, and with orthogonal axes the imaginary term also vanishes, so $\varepsilon=0$ at every rapidity. Checked: at $\theta_{\mathrm{rap}}=0.5$, $2$ and $5$ with $\theta_{\mathrm{axr}}=\pi$ and $\kappa=0$ the modulus is $6.3\times10^{-17}$, $9.5\times10^{-17}$ and $3.8\times10^{-16}$, and $B^{2}=+1$ in all three cases.
+At $\theta_{\mathrm{rot}}=\pi$ the rotor is a pure vector, $c_a=0$, and with orthogonal axes the imaginary term also vanishes, so $\varepsilon=0$ at every rapidity. Checked: at $\theta_{\mathrm{rap}}=0.5$, $2$ and $5$ with $\theta_{\mathrm{rot}}=\pi$ and $\kappa=0$ the modulus is $6.3\times10^{-17}$, $9.5\times10^{-17}$ and $3.8\times10^{-16}$, and $B^{2}=+1$ in all three cases.
 
 **So $\varepsilon$ is not a sign and cannot be one.** A quantity that vanishes cannot be a label with two values. It is a complex coordinate of the word, and the two values $\pm1$ are a locus inside its range and not the range itself. The corpus's phrase "the sign $\varepsilon$" is a name kept from the spinor literature and the article records the mismatch.
 
@@ -86,7 +86,7 @@ $$
 
 with $\lvert\vec u_{\mathrm b}\times\vec u_{\mathrm r}\rvert^{2}=1-\kappa^{2}$. The first three terms are $c_b^{2}s_a^{2}-s_b^{2}+\kappa^{2}s_b^{2}s_a^{2}$, and replacing $s_a^{2}$ by $1-c_a^{2}$ in the first two gives $1-c_b^{2}c_a^{2}$. So the real part is $1-c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2}$, which is $1-\lvert\varepsilon\rvert^{2}$ by the second display.
 
-With $\vec u_{\mathrm b}=\vec e_x$ and the rotor axis at cosine $\kappa$, the computed $B^{2}$ matches the display to every printed digit at all six triples of $(\theta_{\mathrm{rap}},\theta_{\mathrm{axr}},\kappa)$. Two of them: $0.004741+0.137403i$ at $(0.971,0.935,0.302)$ and $0.992595+0.005292i$ at $(0.217,3.322,-0.269)$.
+With $\vec u_{\mathrm b}=\vec e_x$ and the rotor axis at cosine $\kappa$, the computed $B^{2}$ matches the display to every printed digit at all six triples of $(\theta_{\mathrm{rap}},\theta_{\mathrm{rot}},\kappa)$. Two of them: $0.004741+0.137403i$ at $(0.971,0.935,0.302)$ and $0.992595+0.005292i$ at $(0.217,3.322,-0.269)$.
 
 The real part sees only $\lvert\varepsilon\rvert$; the imaginary part sees the orientation of the frames and the two angles' sines. So the sector's condition factors into a condition on the modulus and a condition on the phase, and that factoring is what separates the two loci.
 
@@ -98,10 +98,10 @@ The real part sees only $\lvert\varepsilon\rvert$; the imaginary part sees the o
 
 *Proof.* $B^{2}=0$ needs the real and imaginary parts of the proposition's display to vanish separately.
 
-- The imaginary part is $2\kappa c_bc_as_bs_a$. Since $c_b>0$, it vanishes when $\kappa=0$, when $s_a=0$ (that is $\theta_{\mathrm{axr}}\in\{0,\pi\}$), or when $s_b=0$ (that is $\theta_{\mathrm{rap}}=0$).
-- With $\theta_{\mathrm{axr}}\in\{0,\pi\}$ the modulus is $\lvert\varepsilon\rvert=c_b\lvert c_a\rvert=c_b$, so the real part is $1-c_b^{2}=-s_b^{2}$, vanishing only at $\theta_{\mathrm{rap}}=0$.
-- With $\theta_{\mathrm{rap}}=0$ the modulus is $\lvert c_a\rvert$, so the real part is $1-c_a^{2}=s_a^{2}$, vanishing only at $\theta_{\mathrm{axr}}=0$.
-- Those two cases meet at $\theta_{\mathrm{rap}}=0$, $\theta_{\mathrm{axr}}=0$, which is the scalar line and belongs to the first case with $c_bc_a=1$.
+- The imaginary part is $2\kappa c_bc_as_bs_a$. Since $c_b>0$, it vanishes when $\kappa=0$, when $s_a=0$ (that is $\theta_{\mathrm{rot}}\in\{0,\pi\}$), or when $s_b=0$ (that is $\theta_{\mathrm{rap}}=0$).
+- With $\theta_{\mathrm{rot}}\in\{0,\pi\}$ the modulus is $\lvert\varepsilon\rvert=c_b\lvert c_a\rvert=c_b$, so the real part is $1-c_b^{2}=-s_b^{2}$, vanishing only at $\theta_{\mathrm{rap}}=0$.
+- With $\theta_{\mathrm{rap}}=0$ the modulus is $\lvert c_a\rvert$, so the real part is $1-c_a^{2}=s_a^{2}$, vanishing only at $\theta_{\mathrm{rot}}=0$.
+- Those two cases meet at $\theta_{\mathrm{rap}}=0$, $\theta_{\mathrm{rot}}=0$, which is the scalar line and belongs to the first case with $c_bc_a=1$.
 
 So off the scalar line the imaginary part forces $\kappa=0$, and then the real part is $1-c_b^{2}c_a^{2}$ and the identity follows. Conversely, $\kappa=0$ with $c_b^{2}c_a^{2}=1$ makes both parts vanish.
 
@@ -113,13 +113,13 @@ $$
 
 and the sector's name and the sign's two values are the same object.
 
-At $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{axr}}=0$ the element is central, the two axes are free, and $\varepsilon=1$ for every choice of them. So the locus $\varepsilon=1$ contains points with $\kappa\neq0$, all of them on the scalar line, and the theorem's hypothesis $N\neq0$ is satisfied there. The restriction to $\kappa=0$ in the display above is therefore a restriction *off* the scalar line, and the article says so rather than excluding the line.
+At $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{rot}}=0$ the element is central, the two axes are free, and $\varepsilon=1$ for every choice of them. So the locus $\varepsilon=1$ contains points with $\kappa\neq0$, all of them on the scalar line, and the theorem's hypothesis $N\neq0$ is satisfied there. The restriction to $\kappa=0$ in the display above is therefore a restriction *off* the scalar line, and the article says so rather than excluding the line.
 
 ## Why $\lvert\varepsilon\rvert=1$ Is Not the Sector
 
 The modulus's condition is one real equation and the sector needs two. $\lvert\varepsilon\rvert=1$ is one equation; the sector is two. The difference is visible in the proposition: $\lvert\varepsilon\rvert=1$ kills the real part of $B^{2}$ and leaves the imaginary part, so the level set is the locus where the vector part's square is purely imaginary.
 
-At $\theta_{\mathrm{rap}}=2$, $\kappa=\tfrac12$ and $\theta_{\mathrm{axr}}=1.935631$, the display gives
+At $\theta_{\mathrm{rap}}=2$, $\kappa=\tfrac12$ and $\theta_{\mathrm{rot}}=1.935631$, the display gives
 
 $$
 \lvert\varepsilon\rvert=1.000000,
@@ -142,7 +142,7 @@ A reader who sees "$\varepsilon=\pm1$" and remembers "$\lvert\varepsilon\rvert=1
 The constraint is the identity, and its content is that the rapidity is not free. On the sector
 
 $$
-\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon,
+\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon,
 \qquad \varepsilon=\pm1,
 $$
 
@@ -158,7 +158,7 @@ Two conditions removed and no more, so the locking is exactly the rigidity the s
 
 ### The Two Branches
 
-The identity has two branches, $c_a>0$ and $c_a<0$, and they cover the two halves of the rotor angle's range. The corpus's range is $\theta_{\mathrm{axr}}\in[0,2\pi]$, so the branch with $c_a>0$ is $[0,\pi)$ and the branch with $c_a<0$ is $(\pi,2\pi]$; both reach the same rapidity, and the sign of $\varepsilon$ is the branch's label.
+The identity has two branches, $c_a>0$ and $c_a<0$, and they cover the two halves of the rotor angle's range. The corpus's range is $\theta_{\mathrm{rot}}\in[0,2\pi]$, so the branch with $c_a>0$ is $[0,\pi)$ and the branch with $c_a<0$ is $(\pi,2\pi]$; both reach the same rapidity, and the sign of $\varepsilon$ is the branch's label.
 
 The sheets are not related by any symmetry of the algebra that the article can exhibit. They are two solutions of the same identity with opposite signs, and the section on what $\varepsilon$ is not returns to this.
 
@@ -174,7 +174,7 @@ The zero of $\varepsilon$ and the failure of the lock are the same locus seen fr
 
 No mode basis means no splitting into two propagation directions; a double eigenvalue of nonzero value means a reversible unit; a nilpotent vector part means the rate is all there is. The rigidity constraint is the statement that in the word the defect shows up as a tie between the two frame angles rather than as a degeneracy of an eigenvalue.
 
-At $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{axr}}=0$ the element is central: a pure rate with no frame at all. It is the sector's one point where the word's two frames both collapse, and the sector encloses it as the point where the two branches of the identity meet.
+At $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{rot}}=0$ the element is central: a pure rate with no frame at all. It is the sector's one point where the word's two frames both collapse, and the sector encloses it as the point where the two branches of the identity meet.
 
 What the sector is not. It is not a set of small elements, not a neighbourhood of the centre, and not a surface of constant density. It is a six-dimensional locus of invertibles, and the constraint is its equation.
 
@@ -184,13 +184,13 @@ It is not the sign of the energy. In the standard spinor treatment the sign of t
 
 It is not a conserved quantity. It is a function of the word's parameters at an event, and the flow does not preserve the parameters: the rapidity and the rotor angle evolve, so $\varepsilon$ evolves. Only on the sector is it pinned to $\pm1$, and only because the sector itself is a locus.
 
-**It is not a sign, as the zeros show.** A quantity that vanishes at $\theta_{\mathrm{axr}}=\pi$ with orthogonal axes has no two-valued range. The name is inherited and the article keeps it for the corpus's consistency while stating that the object is a complex coordinate.
+**It is not a sign, as the zeros show.** A quantity that vanishes at $\theta_{\mathrm{rot}}=\pi$ with orthogonal axes has no two-valued range. The name is inherited and the article keeps it for the corpus's consistency while stating that the object is a complex coordinate.
 
 What it is. The scalar part of the element relative to the modulus of its norm: the one number in the word that mixes the two frames, and therefore the one that detects a degeneracy of the spectrum.
 
 ## What Is Established and What Is Interpretation
 
-Established. That $\varepsilon$ is the scalar part over the modulus and is a function of four parameters, displayed as two cosines and a dot product. That it is complex off the orthogonal locus, real on it, and zero at $\theta_{\mathrm{axr}}=\pi$ with $\kappa=0$, checked at three rapidities. That $B^{2}/(\varrho^{2}e^{2i\theta_{\mathrm{pha}}})=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a$, checked at six random configurations. That the sector is exactly the locus $\varepsilon=\pm1$, proved from that display. That $\lvert\varepsilon\rvert=1$ is a seven-dimensional level set containing the six-dimensional sector, with the numerical counterexample $0.468467+0.847037i$. That the rigidity constraint is the sector's defining identity and has two branches.
+Established. That $\varepsilon$ is the scalar part over the modulus and is a function of four parameters, displayed as two cosines and a dot product. That it is complex off the orthogonal locus, real on it, and zero at $\theta_{\mathrm{rot}}=\pi$ with $\kappa=0$, checked at three rapidities. That $B^{2}/(\varrho^{2}e^{2i\theta_{\mathrm{pha}}})=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a$, checked at six random configurations. That the sector is exactly the locus $\varepsilon=\pm1$, proved from that display. That $\lvert\varepsilon\rvert=1$ is a seven-dimensional level set containing the six-dimensional sector, with the numerical counterexample $0.468467+0.847037i$. That the rigidity constraint is the sector's defining identity and has two branches.
 
 Interpretation. That the defect shows up as a tie between the frame angles. That the two sheets are not related by a symmetry. That $\varepsilon$'s inheritance from the spinor literature is a name and not a content. Each is argued here and none is proved.
 
@@ -204,7 +204,7 @@ The sign $\varepsilon$ is the element's scalar part divided by the modulus of it
 
 The square of the vector part obeys $B^{2}/(\varrho^{2}e^{2i\theta_{\mathrm{pha}}})=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a$, so the modulus of the sign controls the real part and the frames' orientation controls the imaginary part.
 
-The sector $\Sigma_{10}$ is exactly the locus $\varepsilon=\pm1$, equivalently the orthogonal locus with $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{axr}}/2)=\pm1$. The surface $\lvert\varepsilon\rvert=1$ is strictly larger: it is seven-dimensional against the sector's six, and on it the sign's phase is free while the sector is where that phase is a multiple of $\pi$.
+The sector $\Sigma_{10}$ is exactly the locus $\varepsilon=\pm1$, equivalently the orthogonal locus with $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$. The surface $\lvert\varepsilon\rvert=1$ is strictly larger: it is seven-dimensional against the sector's six, and on it the sign's phase is free while the sector is where that phase is a multiple of $\pi$.
 
 The rigidity constraint is therefore the sector's definition and not a consequence of an equation: the sector is the defective unit, and the tie between the rapidity and the rotor angle is what the defect looks like in the word.
 

@@ -91,7 +91,7 @@ The three Möbius classes are exactly the three kinds of frame change on the sky
 | parabolic | $z\mapsto z+1$ | one, double | a null translation, the wall element |
 | loxodromic | $z\mapsto\digamma_{\mathrm{mlt}}z$, $\lvert\digamma_{\mathrm{mlt}}\rvert\neq1$ | two, the axis directions | a boost times a rotation about the axis |
 
-The multiplier is the frame's spectrum read on the sky: $\lvert\digamma_{\mathrm{mlt}}\rvert=e^{\theta_{\mathrm{rap}}}$ and $\arg\digamma_{\mathrm{mlt}}=\theta_{\mathrm{axr}}$ ($\theta_{\mathrm{axr}}$ the rotation angle about the axis). So a boost is the loxodromic case with real positive $\digamma_{\mathrm{mlt}}$, a rotation the elliptic case with $\lvert\digamma_{\mathrm{mlt}}\rvert=1$, and the parabolic case the one with multiplier $1$ and a single fixed point — the unipotent element the exponential chart reaches only in a limit; a pure boost therefore sits in the loxodromic class, "hyperbolic" naming the real-positive subcase.
+The multiplier is the frame's spectrum read on the sky: $\lvert\digamma_{\mathrm{mlt}}\rvert=e^{\theta_{\mathrm{rap}}}$ and $\arg\digamma_{\mathrm{mlt}}=\theta_{\mathrm{rot}}$ ($\theta_{\mathrm{rot}}$ the rotation angle about the axis). So a boost is the loxodromic case with real positive $\digamma_{\mathrm{mlt}}$, a rotation the elliptic case with $\lvert\digamma_{\mathrm{mlt}}\rvert=1$, and the parabolic case the one with multiplier $1$ and a single fixed point — the unipotent element the exponential chart reaches only in a limit; a pure boost therefore sits in the loxodromic class, "hyperbolic" naming the real-positive subcase.
 
 The check is the cross-ratio, which every Möbius map preserves:
 

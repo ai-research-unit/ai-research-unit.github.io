@@ -19,7 +19,7 @@ The group $G=SL_2(\mathbb{C})$ has a minimal parabolic subgroup
 
 $$
 B=MAN,\qquad
-M=\Bigl\{\operatorname{diag}(e^{i\theta_{\mathrm{axr}}/2},e^{-i\theta_{\mathrm{axr}}/2})\Bigr\},\quad
+M=\Bigl\{\operatorname{diag}(e^{i\theta_{\mathrm{rot}}/2},e^{-i\theta_{\mathrm{rot}}/2})\Bigr\},\quad
 A=\Bigl\{\operatorname{diag}(e^{\theta_{\mathrm{rap}}/2},e^{-\theta_{\mathrm{rap}}/2})\Bigr\},\quad
 N=\Bigl\{\begin{pmatrix}1&z\\0&1\end{pmatrix}\Bigr\},
 $$
@@ -31,7 +31,7 @@ with $M$ compact, $A$ the boost and $N$ the null translations. The quotient $G/B
 A character of $B$ is fixed by two data:
 
 $$
-\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}\bigl(m(\theta_{\mathrm{axr}})a(\theta_{\mathrm{rap}})n\bigr)=e^{in_{\mathrm{par}}\theta_{\mathrm{axr}}}\,e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}},
+\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}\bigl(m(\theta_{\mathrm{rot}})a(\theta_{\mathrm{rap}})n\bigr)=e^{in_{\mathrm{par}}\theta_{\mathrm{rot}}}\,e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}},
 \qquad n_{\mathrm{par}}\in\tfrac12\mathbb{Z},\quad \digamma_{\mathrm{par}}\in\mathbb{C}.
 $$
 
@@ -210,7 +210,7 @@ The irreducible unitary representations of the Lorentz group are induced from th
 | symbol | meaning |
 |---|---|
 | $B=MAN$ | the minimal parabolic subgroup |
-| $\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ | the character $e^{in_{\mathrm{par}}\theta_{\mathrm{axr}}}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}}$ |
+| $\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ | the character $e^{in_{\mathrm{par}}\theta_{\mathrm{rot}}}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}}$ |
 | $\theta_{\mathrm{rap}}$ | the boost coordinate of the Borel element, i.e. the rapidity, written $\theta_{\mathrm{rap}}$ elsewhere in the block |
 | $\digamma_{\mathrm{par}}$ | the exponent, the continuous parameter |
 | $n_{\mathrm{par}}$ | the discrete charge, the $M$-weight |

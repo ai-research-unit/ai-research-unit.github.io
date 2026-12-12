@@ -26,7 +26,7 @@ $$
 \qquad
 \tilde U_{\Psi,\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),
 \qquad
-\tilde u_{\mathrm r}=\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr).
+\tilde u_{\mathrm r}=\exp\Bigl(\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr).
 $$
 
 The four factors are a positive real scale, a central angle, a Hermitian positive boost and a real rotor. The word has eight real parameters against the element's eight real components, and on its domain it is a bijection: it adds no object and drops no datum. $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is the principal square root of the quaternionic norm $N(\tilde\Xi)=\langle\tilde\Xi\rangle_{\natural}$, and $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$, with $\Xi_t=\mathrm{Sc}\,\tilde\Xi$ the scalar coefficient, is its branch.
@@ -625,7 +625,7 @@ The algebra's polar word degenerates on a central field: the scale is the amplit
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | Quaternionic norm; on $\tilde\Xi$ it is $\Xi_t^{2}$ |
 | $\langle\tilde Q\rangle_{*}=\mathrm{Sc}(\tilde Q\tilde Q^{*})$ | Hermitian norm; on $\tilde\Xi$ it is $\rho_{\mathrm{num}}$ |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Polar modulus, the principal square root of $\langle\tilde\Xi\rangle_{\natural}$; complex, with $\varrho\,e^{i\theta_{\mathrm{pha}}}=\varrho$ on the centre |
-| $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ | Branch of the modulus; on a central field the rotor is $\varepsilon e_t$, with $\theta_{\mathrm{axr}}=0$ for $\varepsilon=+1$ and $2\pi$ for $\varepsilon=-1$ |
+| $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ | Branch of the modulus; on a central field the rotor is $\varepsilon e_t$, with $\theta_{\mathrm{rot}}=0$ for $\varepsilon=+1$ and $2\pi$ for $\varepsilon=-1$ |
 | $\tilde Q=\varrho\exp(i\theta_{\mathrm{pha}})\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The algebra's polar word; on the scalar case $\varrho$ is the amplitude, $\theta_{\mathrm{pha}}$ the angle, $\tilde U_{\Psi,\mathrm b}=e_t$ and $\tilde u_{\mathrm r}=\varepsilon e_t$ |
 | $\tilde J_{\Phi}=ic\rho_{\mathrm{chg}}\,e_t+\vec j=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | Conserved four-current |
 | $\tilde V_{\Phi}=\tilde P_{\Phi}/m=\tilde\nabla_\Phi S_{\tilde\Xi}/m$ | Four-velocity; unit timelike for a plane wave only |

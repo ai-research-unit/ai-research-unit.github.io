@@ -47,10 +47,10 @@ $$
 =\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 \qquad \tanh\theta_{\mathrm{rap}}=v_b,
 $$
-where $v_b=|\vec v_b|$ is the speed of the boosted frame. It is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$, hence lies in $\mathbb{B}_{\Psi}$, and it has unit norm; with the positivity required by the complete polar decomposition it is the boost factor of a general rotor. A **pure spatial rotation** about $\vec u_{\mathrm r}\in\mathbb{B}_{H}$ by angle $\theta_{\mathrm{axr}}$ is
+where $v_b=|\vec v_b|$ is the speed of the boosted frame. It is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$, hence lies in $\mathbb{B}_{\Psi}$, and it has unit norm; with the positivity required by the complete polar decomposition it is the boost factor of a general rotor. A **pure spatial rotation** about $\vec u_{\mathrm r}\in\mathbb{B}_{H}$ by angle $\theta_{\mathrm{rot}}$ is
 $$
-\tilde u_{\mathrm r}=\exp\!\left(\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r}\right)
-=\cos\frac{\theta_{\mathrm{axr}}}{2}+\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r},
+\tilde u_{\mathrm r}=\exp\!\left(\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r}\right)
+=\cos\frac{\theta_{\mathrm{rot}}}{2}+\sin\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r},
 $$
 a real quaternion of unit norm, lying in $\mathbb{B}_{H}$. The distinction between the two is exactly the factor of $i$ in the vector part: $(\vec u_{\mathrm r})^2=-e_t$ for a rotation, $(i\vec u_{\mathrm b})^2=+e_t$ for a boost.
 
@@ -74,7 +74,7 @@ The identity is $e_t$, and the inverse is the quaternion conjugate,
 $$
 \tilde U_{\mathrm{lor}}{}^{-1}=\tilde U_{\mathrm{lor}}{}^{\natural},
 $$
-since $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=\tilde U_{\mathrm{lor}}{}^{\natural}\tilde U_{\mathrm{lor}}=\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=e_t$; the biquaternion norm of a biquaternion is central, so the two-sided inverse is the quaternion conjugate. For a boost this gives $\tilde U_{\Psi,\mathrm b}(\vec u_{\mathrm b},\theta_{\mathrm{rap}})^{-1}=\tilde U_{\Psi,\mathrm b}(\vec u_{\mathrm b},-\theta_{\mathrm{rap}})=\tilde U_{\Psi,\mathrm b}^{\natural}$, and for a rotation $\tilde u_{\mathrm r}(\vec u_{\mathrm r},\theta_{\mathrm{axr}})^{-1}=\tilde u_{\mathrm r}(\vec u_{\mathrm r},-\theta_{\mathrm{axr}})$.
+since $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=\tilde U_{\mathrm{lor}}{}^{\natural}\tilde U_{\mathrm{lor}}=\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=e_t$; the biquaternion norm of a biquaternion is central, so the two-sided inverse is the quaternion conjugate. For a boost this gives $\tilde U_{\Psi,\mathrm b}(\vec u_{\mathrm b},\theta_{\mathrm{rap}})^{-1}=\tilde U_{\Psi,\mathrm b}(\vec u_{\mathrm b},-\theta_{\mathrm{rap}})=\tilde U_{\Psi,\mathrm b}^{\natural}$, and for a rotation $\tilde u_{\mathrm r}(\vec u_{\mathrm r},\theta_{\mathrm{rot}})^{-1}=\tilde u_{\mathrm r}(\vec u_{\mathrm r},-\theta_{\mathrm{rot}})$.
 
 **Dimension and topology.** As a real Lie group, $SL(2,\mathbb{C})$ has real dimension $6$ (complex dimension $3$); its maximal compact subgroup is $SU(2)$, the rotation group. It is connected and simply connected. These facts belong to the companion articles on the exponential and on biquaternion topology; the relevant consequence is used below.
 
@@ -146,7 +146,7 @@ $$
 \tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}=\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 \qquad \tilde U_{\Psi,\mathrm b}\in\mathcal{B},\quad \tilde u_{\mathrm r}\in SU(2).
 $$
-The factor $\tilde U_{\Psi,\mathrm b}$ is a boost; the factor $\tilde u_{\mathrm r}$ is the **Thomas–Wigner rotation**. If $\theta_{\mathrm{axr}}\in[0,\pi]$ is the angle between the two boost directions, the rotation angle $\theta_{\mathrm{wgn}}$ is determined by
+The factor $\tilde U_{\Psi,\mathrm b}$ is a boost; the factor $\tilde u_{\mathrm r}$ is the **Thomas–Wigner rotation**. If $\theta_{\mathrm{rot}}\in[0,\pi]$ is the angle between the two boost directions, the rotation angle $\theta_{\mathrm{wgn}}$ is determined by
 $$
 \boxed{\ \tan\frac{\theta_{\mathrm{wgn}}}{2}
 =\frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\,\sinh\frac{\theta_{\mathrm{rap},2}}{2}\,\sin\theta}
@@ -452,7 +452,7 @@ The group that carries the transformations is represented as follows. The group 
 | $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation (four-vector action) |
 | $\mathrm{Ad}:SL(2,\mathbb{C})\to SO^+(1,3)$ | Two-to-one covering homomorphism, kernel $\{\pm e_t\}$ |
 | $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor (Hermitian positive, in $\mathbb{B}_{\Psi}$) |
-| $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | Rotation rotor (unit real quaternion, in $SU(2)$) |
+| $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | Rotation rotor (unit real quaternion, in $SU(2)$) |
 | $\theta_{\mathrm{rap}}$ | Rapidity, $\tanh\theta_{\mathrm{rap}}=v_b$ |
 | $\theta_{\mathrm{wgn}}$ | Thomas–Wigner rotation angle |
 | $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | Cartan (polar) decomposition: boost times rotation |

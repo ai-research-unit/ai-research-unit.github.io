@@ -8,10 +8,10 @@ Every element of $\Sigma_{11}$ carries the complete polar decomposition, the ord
 
 $$
 \tilde{Q} = \varrho\,\exp(i\theta_{\mathrm{pha}})\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
-= \varrho\,\exp(i\theta_{\mathrm{pha}})\,\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\,\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr) .
+= \varrho\,\exp(i\theta_{\mathrm{pha}})\,\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\,\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr) .
 $$
 
-The four factors, algebraic and exponential, are those of *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Four Factors*: the scale $\varrho>0$, the central phase $\exp(i\theta_{\mathrm{pha}})$ with $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{bst}}\ge0$ and the unit real rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}\in[0,2\pi]$. They are unique, so they can be grouped in pairs in exactly three ways. This article reads the grouping that puts the scale with the rotor.
+The four factors, algebraic and exponential, are those of *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Four Factors*: the scale $\varrho>0$, the central phase $\exp(i\theta_{\mathrm{pha}})$ with $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{bst}}\ge0$ and the unit real rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{rot}}\in[0,2\pi]$. They are unique, so they can be grouped in pairs in exactly three ways. This article reads the grouping that puts the scale with the rotor.
 
 **The quaternion pairing** is the grouping that joins the scale to the rotor and the phase to the boost, and writes the element with a real quaternion modulus $\tilde q$ and a real quaternion angle $\tilde\Theta$:
 
@@ -354,16 +354,16 @@ The construction is partial. The factorisation exists on all of $\Sigma_{10}$; t
 The word of the sector is rigid:
 
 $$
-\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon,
+\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon,
 \qquad
-\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0.
+\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0.
 $$
 
-On the Jordan part the second equation gives $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$, and the first gives $|\cos\frac{\theta_{\mathrm{axr}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$ with $\varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{axr}}}{2}$. The pairing reads these relations on its two factors:
+On the Jordan part the second equation gives $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$, and the first gives $|\cos\frac{\theta_{\mathrm{rot}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$ with $\varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{rot}}}{2}$. The pairing reads these relations on its two factors:
 
 | Pairing datum | Word datum | Sector condition |
 |---|---|---|
-| $\tilde q=\varrho\tilde u_{\mathrm r}$ | $\varrho,\theta_{\mathrm{axr}},\vec u_{\mathrm r}$ | $\lvert\tilde q\rvert=\varrho>0$ |
+| $\tilde q=\varrho\tilde u_{\mathrm r}$ | $\varrho,\theta_{\mathrm{rot}},\vec u_{\mathrm r}$ | $\lvert\tilde q\rvert=\varrho>0$ |
 | $\operatorname{Sc}\tilde{Ξ}=\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{pha}}$ | none beyond the branch |
 | $\operatorname{Vect}\tilde{Ξ}=\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}'$ | $\theta_{\mathrm{bst}},\vec u_{\mathrm b}$ | $\vec u_{\mathrm b}'\perp\vec u_{\mathrm r}$ |
 | $\cos\tilde{Ξ}=\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{bst}}}{2}-\sin\theta_{\mathrm{pha}}\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}'$ | the phase and the boost | $\operatorname{Sc}\cos\tilde{Ξ}=\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{bst}}}{2}$ |
@@ -374,7 +374,7 @@ $$
 \cosh\frac{\theta_{\mathrm{bst}}}{2}\,\operatorname{Sc}\tilde u_{\mathrm r}=\varepsilon.
 $$
 
-This is the same wall as $\operatorname{Sc}\tilde U=\pm1$, read in the pairing: $\operatorname{Sc}\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}$.
+This is the same wall as $\operatorname{Sc}\tilde U=\pm1$, read in the pairing: $\operatorname{Sc}\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}$.
 
 ### A Worked Example at the Wall
 
@@ -384,7 +384,7 @@ $$
 \tilde Q=e_t+\vec e_x+i\vec e_y.
 $$
 
-The polar data are $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=2\operatorname{arcosh}\sqrt2$, $\theta_{\mathrm{axr}}=\frac{\pi}{2}$,
+The polar data are $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=2\operatorname{arcosh}\sqrt2$, $\theta_{\mathrm{rot}}=\frac{\pi}{2}$,
 
 $$
 \vec u_{\mathrm b}=\frac{\vec e_y+\vec e_z}{\sqrt2},
@@ -439,7 +439,7 @@ $$
 =\tanh\beta\,\vec u,
 $$
 
-as the construction requires. The modulus and the vector part of the exponent are orthogonal, $\tilde q\perp\operatorname{Vect}\tilde{Ξ}$. The scalar part of $\cos\tilde{Ξ}$ is $\cosh\beta=\sqrt2$, and the rotor has $\operatorname{Sc}\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}=1/\sqrt2$; their product is the rigidity value $\varepsilon=1$.
+as the construction requires. The modulus and the vector part of the exponent are orthogonal, $\tilde q\perp\operatorname{Vect}\tilde{Ξ}$. The scalar part of $\cos\tilde{Ξ}$ is $\cosh\beta=\sqrt2$, and the rotor has $\operatorname{Sc}\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}=1/\sqrt2$; their product is the rigidity value $\varepsilon=1$.
 
 ### What the Wall Changes
 
@@ -580,7 +580,7 @@ Under the three conjugations complex conjugation fixes the modulus and flips the
 - [The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the Hamilton grouping, its complex modulus and its non-central root of $-1$, the exponential of the element, the non-uniqueness of its parameters, and the reading of the same word at the roots of one.
 - [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the third pairing of the four factors, its Hermitian and anti-Hermitian exponent split, its full domain and its identification with the matrix polar decomposition.
 - [The Polar Decomposition of an N-Degenerate Biquaternion](the-polar-decomposition-of-an-n-degenerate-biquaternion.html), for the two-factor Cartan form on the null cone, where the construction of this article stops, and for the positive semidefinite factor and partial isometry that replace the Cartan factors there.
-- [Modulus–Unit Polar Decomposition of Quaternions](modulus-unit-polar-decomposition-of-quaternions.html) and [Polar Decomposition of Quaternions](polar-decomposition-of-quaternions.html), for the polar decomposition $\tilde q = \varrho\tilde u_{\mathrm r}$ of the ordinary quaternions, which is the first factor of the pairing, for its exponential form $\exp(\ln \varrho)\exp(\mu\tfrac{\theta_{\mathrm{axr}}}{2})$, which the quaternion pairing reproduces on the real quaternions, and for the degenerate limit in which the two-factor form is read on the element itself.
+- [Modulus–Unit Polar Decomposition of Quaternions](modulus-unit-polar-decomposition-of-quaternions.html) and [Polar Decomposition of Quaternions](polar-decomposition-of-quaternions.html), for the polar decomposition $\tilde q = \varrho\tilde u_{\mathrm r}$ of the ordinary quaternions, which is the first factor of the pairing, for its exponential form $\exp(\ln \varrho)\exp(\mu\tfrac{\theta_{\mathrm{rot}}}{2})$, which the quaternion pairing reproduces on the real quaternions, and for the degenerate limit in which the two-factor form is read on the element itself.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the real, complex and quaternionic coordinate systems and the convention $Q_\mu = q_\mu+iq'_\mu$ used in the derivation above.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the null cone, where the four-factor word and the $*$-unitary pairings stop and the generalized pairing of the companion article begins.
 - [Polar Decomposition of Complex Numbers](polar-decomposition-of-complex-numbers.html) and [Polar Decomposition of Split-Complex Numbers](polar-decomposition-of-split-complex-numbers.html), for the two-dimensional members of the series and the rule of the exponential $\exp(\nu\theta)$ that the factors of these pairings are built from.

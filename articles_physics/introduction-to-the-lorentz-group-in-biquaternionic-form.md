@@ -130,25 +130,25 @@ The correspondence is one-to-one on operators. The two elements $\tilde U$ and $
 
 ## The Unit Element Is a Boost Times a Rotation
 
-The word. A boost of rapidity $\theta_{\mathrm{rap}}$ along the unit vector $\vec u_{\mathrm b}$ and a rotation of angle $\theta_{\mathrm{axr}}$ about $\vec u_{\mathrm r}$ are the two exponentials
+The word. A boost of rapidity $\theta_{\mathrm{rap}}$ along the unit vector $\vec u_{\mathrm b}$ and a rotation of angle $\theta_{\mathrm{rot}}$ about $\vec u_{\mathrm r}$ are the two exponentials
 
 $$
 \boxed{\ \tilde U=\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},\qquad
 \tilde U_{\mathrm b}=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),\qquad
-\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\ }
+\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr)\ }
 $$
 
-with $\vec u_{\mathrm b},\vec u_{\mathrm r}\in S^{2}$, $\theta_{\mathrm{rap}}\ge0$ and $\theta_{\mathrm{axr}}\in[0,2\pi]$. Spelled out,
+with $\vec u_{\mathrm b},\vec u_{\mathrm r}\in S^{2}$, $\theta_{\mathrm{rap}}\ge0$ and $\theta_{\mathrm{rot}}\in[0,2\pi]$. Spelled out,
 
 $$
 \tilde U_{\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 \qquad
-\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r},
+\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r},
 $$
 
 so the boost factor is Hermitian, with real scalar part and imaginary vector part, and the rotation factor is real. Both have norm one, so the product has norm one, and conversely every unit element is such a product. **The unit elements are the products of a boost and a rotation.**
 
-The endpoint $2\pi$ belongs to the range. At $\theta_{\mathrm{axr}}=2\pi$ the rotor is $-e_t$ whatever the axis, and the element $-e_t$ has that rotation factor in its word, with the boost factor $e_t$. No angle below $2\pi$ produces it. A half-open interval would therefore leave $-e_t$, and every element whose rotation factor is $-e_t$, outside the image of the word. Verified: on one hundred random unit elements the word reproduces the element to $7.6\times10^{-15}$ with $\theta_{\mathrm{axr}}<2\pi$, and one hundred elements built with rotation factor $-e_t$ all require $\theta_{\mathrm{axr}}=2\pi$.
+The endpoint $2\pi$ belongs to the range. At $\theta_{\mathrm{rot}}=2\pi$ the rotor is $-e_t$ whatever the axis, and the element $-e_t$ has that rotation factor in its word, with the boost factor $e_t$. No angle below $2\pi$ produces it. A half-open interval would therefore leave $-e_t$, and every element whose rotation factor is $-e_t$, outside the image of the word. Verified: on one hundred random unit elements the word reproduces the element to $7.6\times10^{-15}$ with $\theta_{\mathrm{rot}}<2\pi$, and one hundred elements built with rotation factor $-e_t$ all require $\theta_{\mathrm{rot}}=2\pi$.
 
 The product is unique. For any $\tilde U\in G$ the Hermitian positive factor is $\tilde U\tilde U^{*}$ square-rooted, and the rotation factor is what is left,
 
@@ -166,9 +166,9 @@ $$
 \tilde X\longmapsto\tilde U_{\mathrm b}\bigl(\tilde u_{\mathrm r}\tilde X\tilde u_{\mathrm r}^{*}\bigr)\tilde U_{\mathrm b}^{*}.
 $$
 
-The congruence of $\tilde U_{\mathrm b}$ is the boost matrix written above and the congruence of $\tilde u_{\mathrm r}$ is $R(\vec u_n,\theta)$, so the algebra reproduces the group decomposition element by element. The angle is halved in the element and whole in its action, because the congruence squares it: the parameters acting on a four-vector are $\theta_{\mathrm{rap}}$ and $\theta_{\mathrm{axr}}$, and not half of them.
+The congruence of $\tilde U_{\mathrm b}$ is the boost matrix written above and the congruence of $\tilde u_{\mathrm r}$ is $R(\vec u_n,\theta)$, so the algebra reproduces the group decomposition element by element. The angle is halved in the element and whole in its action, because the congruence squares it: the parameters acting on a four-vector are $\theta_{\mathrm{rap}}$ and $\theta_{\mathrm{rot}}$, and not half of them.
 
-**The half-angle is not a convenience.** The eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{rap}}/2}$, and $\tilde u_{\mathrm r}$ is minus the identity at $\theta_{\mathrm{axr}}=2\pi$ while its congruence is the identity: the half is what the algebra needs so that its own elements square to the transformation, and the sign it produces is the two-to-one cover.
+**The half-angle is not a convenience.** The eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{rap}}/2}$, and $\tilde u_{\mathrm r}$ is minus the identity at $\theta_{\mathrm{rot}}=2\pi$ while its congruence is the identity: the half is what the algebra needs so that its own elements square to the transformation, and the sign it produces is the two-to-one cover.
 
 ## Summary
 

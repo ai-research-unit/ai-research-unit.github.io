@@ -218,7 +218,7 @@ $$
 \boxed{\;\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
 =\varrho\,e^{i\theta_{\mathrm{pha}}}\,
 \exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)
-\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\;}
+\exp\Bigl(\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
 with the ranges
@@ -227,7 +227,7 @@ $$
 \varrho>0,\qquad
 \theta_{\mathrm{pha}}\in\Bigl(-\frac{\pi}{2},\frac{\pi}{2}\Bigr],\qquad
 \theta_{\mathrm{rap}}\ge0,\qquad
-\theta_{\mathrm{axr}}\in[0,2\pi],
+\theta_{\mathrm{rot}}\in[0,2\pi],
 $$
 
 and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit three-vectors, the **boost axis** and the **rotor axis**.
@@ -237,7 +237,7 @@ and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit three-vectors, the **boost
 | scale $\varrho$ | $\varrho$ | $\varrho>0$ | $1$ | positive real, central |
 | phase | $e^{i\theta_{\mathrm{pha}}}$ | $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | $1$ | unit complex scalar, central |
 | boost $\tilde U_{\mathrm b}$ | $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | $N(\tilde U_{\mathrm b})=1$ | $3$ | Hermitian positive, norm one |
-| rotor $\tilde u_{\mathrm r}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | $N(\tilde u_{\mathrm r})=1$ | $3$ | unit real quaternion |
+| rotor $\tilde u_{\mathrm r}$ | $\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | $N(\tilde u_{\mathrm r})=1$ | $3$ | unit real quaternion |
 
 **The four dimensions add to eight, and the addition is a theorem.** $1+1+3+3=8$, the real dimension of the algebra. The scale and the phase are central and commute with everything. The boost and the rotor do not commute, and the order of the word is part of the definition: the boost stands on the left.
 
@@ -641,7 +641,7 @@ The three statements to carry away are these. The quaternionic norm is the only 
 | $\varrho,\ \theta_{\mathrm{pha}}$ | the scale $\varrho=\lvert N\rvert^{1/2}$ and the phase angle |
 | $\theta_{\mathrm{pha}}$ | the phase angle of the modulus, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ |
 | $\theta_{\mathrm{rap}}$ | the rapidity, written $\Xi$ in the previous entry |
-| $\theta_{\mathrm{axr}}$ | the rotor angle, written $\Theta$ in the previous entry |
+| $\theta_{\mathrm{rot}}$ | the rotor angle, written $\Theta$ in the previous entry |
 | $\vec u_{\mathrm b},\ \vec u_{\mathrm r}$ | the boost axis and the rotor axis, real unit three-vectors |
 | $\tilde U_{\mathrm b},\ \tilde u_{\mathrm r}$ | the boost, Hermitian positive of norm one, and the rotor, a unit real quaternion |
 | $\eta_{\pm}=Q_t\pm iB$ | the two eigenvalues, of product $N$ and of sum $2Q_t$ |

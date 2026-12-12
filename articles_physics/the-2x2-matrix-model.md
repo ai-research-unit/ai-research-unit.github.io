@@ -132,7 +132,7 @@ $$
 s_{\pm}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,e^{\pm\theta_{\mathrm{rap}}/2}.
 $$
 
-**The check.** For $\theta_{\mathrm{rap}}=1.7$ and $\theta_{\mathrm{axr}}=0.9$, the two singular values of the image are $2.33964685$ and $0.42741493$, against $e^{0.85}=2.33964685$ and $e^{-0.85}=0.42741493$. Their product is $1$, the modulus is $1$, and the rotation contributes nothing: singular values are invariant under the unitary factor, so they see the boost and only the boost.
+**The check.** For $\theta_{\mathrm{rap}}=1.7$ and $\theta_{\mathrm{rot}}=0.9$, the two singular values of the image are $2.33964685$ and $0.42741493$, against $e^{0.85}=2.33964685$ and $e^{-0.85}=0.42741493$. Their product is $1$, the modulus is $1$, and the rotation contributes nothing: singular values are invariant under the unitary factor, so they see the boost and only the boost.
 
 That last sentence is the physical content. The singular values of a frame transformation are its two scales, and the two scales are fixed by the rapidity. A rotation changes the matrix and leaves the two singular values alone.
 
@@ -228,7 +228,7 @@ The matrix model's determinant is the algebra's complex form, $\det\mathsf{M}_2(
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | a chosen square root of $N$, the modulus |
 | $q_t,\vec q$ | real four-vector coordinates, on the Hermitian slice |
 | $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | rapidity and axis of the boost |
-| $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | angle and axis of the rotation |
+| $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | angle and axis of the rotation |
 | $r$, $\theta_{\mathrm{pha}}$ | scale and central phase |
 | $s_{\pm}$ | the two singular values |
 

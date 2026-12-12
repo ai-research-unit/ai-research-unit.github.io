@@ -100,10 +100,10 @@ The two operations beyond the two-sided operator are quaternion conjugation of t
 
 ## The Adjoint Action on the Peirce Data
 
-**A rotor, and the conjugation it defines.** Let $\vec n$ be a real unit vector of the vector part, $(\vec n,\vec n)=1$, and let $\theta_{\mathrm{axr}}$ be a real angle. The **rotor** of the axis $\vec n$ and the angle $\theta_{\mathrm{axr}}$ is
+**A rotor, and the conjugation it defines.** Let $\vec n$ be a real unit vector of the vector part, $(\vec n,\vec n)=1$, and let $\theta_{\mathrm{rot}}$ be a real angle. The **rotor** of the axis $\vec n$ and the angle $\theta_{\mathrm{rot}}$ is
 
 $$
-\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec n,\qquad
+\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\,\vec n,\qquad
 \tilde u_{\mathrm r}\tilde u_{\mathrm r}^{*}=e_t ,
 $$
 
@@ -118,7 +118,7 @@ $$
 the two forms agreeing because $\tilde u_{\mathrm r}^{*}=\tilde u_{\mathrm r}^{\natural}=\tilde u_{\mathrm r}^{-1}$ on the rotor sphere; in the notation of §*The Grading of the Versors* it is $\mathrm{Ad}^{+}_{\tilde u_{\mathrm r}}$, the plus sign being the choice of the Hermitian adjoint rather than the quaternion conjugation. On the vector part it is the rotation
 
 $$
-\operatorname{Ad}_{\tilde u_{\mathrm r}}(\vec v)=\vec v_\parallel+\vec v_\perp\cos\theta_{\mathrm{axr}}+(\vec n\times\vec v)\sin\theta_{\mathrm{axr}},
+\operatorname{Ad}_{\tilde u_{\mathrm r}}(\vec v)=\vec v_\parallel+\vec v_\perp\cos\theta_{\mathrm{rot}}+(\vec n\times\vec v)\sin\theta_{\mathrm{rot}},
 $$
 
 with $\vec v_\parallel=(\vec n\cdot\vec v)\vec n$ and $\vec v_\perp=\vec v-\vec v_\parallel$: it fixes the axis, turns the plane perpendicular to it, and the map $Sp(1)\to SO(3)$ has kernel $\{\pm e_t\}$, so a rotation has two rotors.
@@ -132,7 +132,7 @@ $$
 
 The conjugation is an automorphism of the involutive algebra: it carries the anti-Hermitian half $\mathbb{B}_{\Phi}$ to itself and the Hermitian half $\mathbb{B}_{\Psi}$ to itself. That single line is why every Hermitian statement transfers to any axis with no further hypothesis, and why Hermiticity is carried by the change of basis rather than assumed again after it.
 
-**The root at the new axis.** Take the rotor whose axis is normal to the plane of $\vec e_z$ and $\vec u_{\mathrm r}$, that is $\vec n=\vec e_z\times\vec u_{\mathrm r}/\lvert\vec e_z\times\vec u_{\mathrm r}\rvert$, with $\theta_{\mathrm{axr}}$ the angle from $\vec e_z$ to $\vec u_{\mathrm r}$. By the rotation formula $\operatorname{Ad}_{\tilde u_{\mathrm r}}(\vec e_z)=\vec u_{\mathrm r}$, and the central $i$ passes through the conjugation untouched because it is central. Hence
+**The root at the new axis.** Take the rotor whose axis is normal to the plane of $\vec e_z$ and $\vec u_{\mathrm r}$, that is $\vec n=\vec e_z\times\vec u_{\mathrm r}/\lvert\vec e_z\times\vec u_{\mathrm r}\rvert$, with $\theta_{\mathrm{rot}}$ the angle from $\vec e_z$ to $\vec u_{\mathrm r}$. By the rotation formula $\operatorname{Ad}_{\tilde u_{\mathrm r}}(\vec e_z)=\vec u_{\mathrm r}$, and the central $i$ passes through the conjugation untouched because it is central. Hence
 
 $$
 \tilde Z=\tilde u_{\mathrm r}\,(i\vec e_z)\,\tilde u_{\mathrm r}^{*}=i\,\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{*}=i\vec u_{\mathrm r},\qquad

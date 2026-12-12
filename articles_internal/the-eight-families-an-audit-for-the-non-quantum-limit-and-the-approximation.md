@@ -691,7 +691,7 @@ so on the shell three amplitudes are annihilated and the fourth is multiplied by
 **Write the word with the phase, and count eight against eight.**
 
 $$
-\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\left(\theta_{\mathrm{rap}},\vec u_{\mathrm b}\right)\tilde u_{\mathrm r}\left(\theta_{\mathrm{axr}},\vec u_{\mathrm r}\right) ,
+\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\left(\theta_{\mathrm{rap}},\vec u_{\mathrm b}\right)\tilde u_{\mathrm r}\left(\theta_{\mathrm{rot}},\vec u_{\mathrm r}\right) ,
 \qquad
 \langle\tilde A\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}} .
 $$

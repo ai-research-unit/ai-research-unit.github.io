@@ -143,7 +143,7 @@ The parameter basis and the four brackets. One derivative, four types, for the m
 
 $$
 \tilde A_\Phi^{-1}\partial\tilde A_\Phi
-=\partial\ln\varrho+i\,\partial\theta_{\mathrm{pha}}+\tfrac12\partial\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}+\tfrac12\bigl(\partial\theta_{\mathrm{axr}}\,\vec u_{\mathrm r}+\ldots\bigr),
+=\partial\ln\varrho+i\,\partial\theta_{\mathrm{pha}}+\tfrac12\partial\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}+\tfrac12\bigl(\partial\theta_{\mathrm{rot}}\,\vec u_{\mathrm r}+\ldots\bigr),
 $$
 
 real scalar, central imaginary, Hermitian and real vector. The brackets are a property of the parameterisation and of the algebra's type decomposition; they are not a feature of any one field.
@@ -200,7 +200,7 @@ Why the Schrödinger case differs. There the Lagrangian is linear in $\dot\theta
 
 ### The Reconstruction and Its Limits
 
-The reconstruction is exact on a branch. The chart is a diffeomorphism from the parameter domain onto one branch of the material sector's N-regular set, so the word can be inverted there: the two norms give $\varrho$ and $\theta_{\mathrm{rap}}$, the direction gives $\theta_{\mathrm{pha}}$, and the residual rotor gives $\theta_{\mathrm{axr}}$ and $\vec u_{\mathrm r}$. The inverse is the bijection read backwards and adds nothing to the action.
+The reconstruction is exact on a branch. The chart is a diffeomorphism from the parameter domain onto one branch of the material sector's N-regular set, so the word can be inverted there: the two norms give $\varrho$ and $\theta_{\mathrm{rap}}$, the direction gives $\theta_{\mathrm{pha}}$, and the residual rotor gives $\theta_{\mathrm{rot}}$ and $\vec u_{\mathrm r}$. The inverse is the bijection read backwards and adds nothing to the action.
 
 **The branch is an input and not an output.** This is the article's central qualification. The two branches differ by the sign of the algebraic mass term, $+\tfrac12\nu_m^{2}\varrho^{2}$ on the timelike one and $-\tfrac12\nu_m^{2}\varrho^{2}$ on the spacelike one, and **that sign is not a function of the eight parameters**. The chart is a chart on one branch; to move to the other the reader changes a discrete datum first and reconstructs afterwards. A reconstruction that claimed to recover the branch from the parameters would be claiming to recover a sign from a magnitude, and it cannot.
 
@@ -208,7 +208,7 @@ The scale's limit. $\varrho>0$ excludes the zero element, so a field that reache
 
 The angle's limits. The rotor's angle must be closed at $2\pi$, or the word misses every element whose rotor factor is $-e_t$; the phase ranges over a half-open interval of length $\pi$, because the element and its negative are distinct while a shift by $\pi$ is not a symmetry of the action. Neither is a convention of this article; both are properties of the parameterisation it inherits.
 
-What the reconstruction does not give. The flow. The bijection makes the variation the same variation, which is what the Euler–Lagrange section uses; it does not make the constrained system's flow the element equation's flow, and the article says so. The frame's reconstruction has a further weakness here: the mass term is a function of the frame, $R(\theta_{\mathrm{rap}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})\varrho^{2}$, so the reconstructed frame is constrained by the potential and is not a free coordinate. That is not a defect of the map — it is the statement that the Proca field's frame is where the mass is extremal.
+What the reconstruction does not give. The flow. The bijection makes the variation the same variation, which is what the Euler–Lagrange section uses; it does not make the constrained system's flow the element equation's flow, and the article says so. The frame's reconstruction has a further weakness here: the mass term is a function of the frame, $R(\theta_{\mathrm{rap}},\vec u_{\mathrm b},\theta_{\mathrm{rot}},\vec u_{\mathrm r})\varrho^{2}$, so the reconstructed frame is constrained by the potential and is not a free coordinate. That is not a defect of the map — it is the statement that the Proca field's frame is where the mass is extremal.
 
 ## The Noether Currents: The Stress and the Absence of a Charge
 

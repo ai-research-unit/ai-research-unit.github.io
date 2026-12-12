@@ -421,7 +421,7 @@ The scale is the density. The boost is the velocity. The rotor is the spin. The 
 | $v_{\imath}$ | $\tilde U_{\Psi,\mathrm b}$ | identity |
 | $w_{\imath}$ | $\tilde u_{\mathrm r}$ | identity |
 | $k_{\imath}$ | $\tilde\nabla_\Phi\theta_{\mathrm{pha}}$ | reading, with a qualifier |
-| $\theta$ | $\theta_{\mathrm{axr}}$ | forced by the count |
+| $\theta$ | $\theta_{\mathrm{rot}}$ | forced by the count |
 
 **The first three rows are identities.** The density is the modulus squared. The velocity is the boost. The spin is the rotor. These are the corpus's own statements, not analogies.
 

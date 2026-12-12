@@ -53,7 +53,7 @@ The four names are the classical names of the four kinds of Möbius transformati
 $\tau$ real with $\lvert\tau\rvert<2$. Then $\tau^{2}-4<0$ and the eigenvalues are
 
 $$
-\eta_{\pm}=e^{\pm i\theta_{\mathrm{axr}}/2},\qquad \tau=2\cos\tfrac{\theta_{\mathrm{axr}}}{2},\qquad \theta_{\mathrm{axr}}\in(0,2\pi).
+\eta_{\pm}=e^{\pm i\theta_{\mathrm{rot}}/2},\qquad \tau=2\cos\tfrac{\theta_{\mathrm{rot}}}{2},\qquad \theta_{\mathrm{rot}}\in(0,2\pi).
 $$
 
 The element is conjugate to a rotation. The whole rotation subgroup is elliptic, and conversely every elliptic element is a rotation in some frame.
@@ -83,7 +83,7 @@ a **unipotent** element: the exponential of a null generator. This is the class 
 $\tau$ not real. Then the eigenvalues are a complex pair ${\imath},\mu^{-1}$ with $\mu$ neither real nor of unit modulus:
 
 $$
-\mu=re^{i\theta_{\mathrm{axr}}/2},\qquad r>0,\ r\neq1,\ \theta_{\mathrm{axr}}\notin\{0,2\pi\},
+\mu=re^{i\theta_{\mathrm{rot}}/2},\qquad r>0,\ r\neq1,\ \theta_{\mathrm{rot}}\notin\{0,2\pi\},
 $$
 
 and the element is conjugate to a boost times a rotation about the *same* axis, with both parameters nonzero. That is the normal element of *Boosts and Rotations Commute on Collinear Axes: The Normal Transformations* in its non-degenerate case, and the name is the classical one for a screw motion.
@@ -98,10 +98,10 @@ A conjugacy class of $SL_2(\mathbb{C})$ is determined by its eigenvalues, which 
 
 | class | $\tau$ | eigenvalues | representative |
 |---|---|---|---|
-| elliptic | $2\cos\tfrac{\theta_{\mathrm{axr}}}{2}$, $\lvert\tau\rvert<2$ | $e^{\pm i\theta_{\mathrm{axr}}/2}$ | rotation through $\theta_{\mathrm{axr}}$ |
+| elliptic | $2\cos\tfrac{\theta_{\mathrm{rot}}}{2}$, $\lvert\tau\rvert<2$ | $e^{\pm i\theta_{\mathrm{rot}}/2}$ | rotation through $\theta_{\mathrm{rot}}$ |
 | hyperbolic | $\pm2\cosh\tfrac{\theta_{\mathrm{rap}}}{2}$, $\lvert\tau\rvert>2$ | $\pm e^{\pm\theta_{\mathrm{rap}}/2}$ | boost of rapidity $\theta_{\mathrm{rap}}$ |
 | parabolic | $\pm2$ | $\pm1$ double | $e_t\pm\tilde X$, $\tilde X$ null |
-| loxodromic | $2r\cos\tfrac{\theta_{\mathrm{axr}}}{2}+i(\ldots)$ | $re^{i\theta_{\mathrm{axr}}/2}$, $r^{-1}e^{-i\theta_{\mathrm{axr}}/2}$ | boost times rotation, same axis |
+| loxodromic | $2r\cos\tfrac{\theta_{\mathrm{rot}}}{2}+i(\ldots)$ | $re^{i\theta_{\mathrm{rot}}/2}$, $r^{-1}e^{-i\theta_{\mathrm{rot}}/2}$ | boost times rotation, same axis |
 
 ### What the Eigenvalues Say
 
@@ -185,7 +185,7 @@ Only the last row needs two generators, and only the third needs a generator out
 
 ### Why the Fourth Kind Needs the Product
 
-The exponential of a single element of $\mathfrak{sl}_2(\mathbb{C})$ is never loxodromic in the generic sense unless the element has both a real and an imaginary part along commuting directions: $\exp(K+\tfrac12\theta_{\mathrm{axr}}J)$ with $[K,J]=0$ gives a screw. For non-commuting generators the exponential is hyperbolic, elliptic or parabolic according to its trace, and the loxodromic examples are all normal. So the fourth kind is the normal class's non-degenerate case and is not a new phenomenon.
+The exponential of a single element of $\mathfrak{sl}_2(\mathbb{C})$ is never loxodromic in the generic sense unless the element has both a real and an imaginary part along commuting directions: $\exp(K+\tfrac12\theta_{\mathrm{rot}}J)$ with $[K,J]=0$ gives a screw. For non-commuting generators the exponential is hyperbolic, elliptic or parabolic according to its trace, and the loxodromic examples are all normal. So the fourth kind is the normal class's non-degenerate case and is not a new phenomenon.
 
 ## The Exceptional Cases
 
@@ -216,9 +216,9 @@ The Lorentz group has four conjugacy classes, classified by the trace $\tau=2Q_t
 | symbol | meaning |
 |---|---|
 | $\tau=2Q_t$ | the trace of the matrix, the classifier |
-| $\theta_{\mathrm{axr}}$ | the elliptic angle, i.e. the rotation angle of the elliptic class |
+| $\theta_{\mathrm{rot}}$ | the elliptic angle, i.e. the rotation angle of the elliptic class |
 | $\theta_{\mathrm{rap}}$ | the hyperbolic rapidity of the hyperbolic class |
-| $\mu=re^{i\theta_{\mathrm{axr}}/2}$ | the loxodromic eigenvalue, $\theta_{\mathrm{axr}}$ its phase angle |
+| $\mu=re^{i\theta_{\mathrm{rot}}/2}$ | the loxodromic eigenvalue, $\theta_{\mathrm{rot}}$ its phase angle |
 | unipotent | $e_t+\tilde X$ with $\tilde X^{2}=0$, $\tilde X\neq0$ |
 | fixed null direction | a light-like direction preserved by the transformation |
 

@@ -22,7 +22,7 @@ $$
 Each is a pure vector with real coefficients, so each is anti-Hermitian, $J_{\imath}^{*}=-J_{\imath}$. As a rotor generator, $J_{\imath}$ exponentiates to the rotation of *The Group of Unit-Norm Biquaternions*,
 
 $$
-\exp(\theta_{\mathrm{axr}}J_{\vec u})=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u ,
+\exp(\theta_{\mathrm{rot}}J_{\vec u})=\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u ,
 $$
 
 and the factor $\tfrac12$ in the generator is the half-angle of the rotor, seen infinitesimally.
@@ -251,7 +251,7 @@ The six generators are $J_{\imath}=\tfrac12\vec e_{\imath}$, anti-Hermitian and 
 | $\langle\cdot,\cdot\rangle_{\mathrm{tr}}$ | the trace form $\operatorname{Tr}(\mathsf{M}_2(T_a)\mathsf{M}_2(T_b))$ |
 | $B$ | the Killing form |
 | $C=\tfrac12(\vec K^{2}-\vec J^{2})$ | the quadratic Casimir in the anti-Hermitian convention |
-| $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{axr}}$ | rapidity and rotation angle |
+| $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rot}}$ | rapidity and rotation angle |
 
 ## Further Reading
 

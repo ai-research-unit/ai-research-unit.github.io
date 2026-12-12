@@ -36,7 +36,7 @@ $$
 \mu_\pm=\frac{\lambda_\pm}{\varrho\,e^{i\theta_{\mathrm{pha}}}}.
 $$
 
-In the normal case $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$; in the non-normal case the moduli of $\mu_\pm$ need not be $e^{\mp\theta_{\mathrm{bst}}/2}$, and that failure is the spectral gap of the sector.
+In the normal case $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{rot}}/2}$; in the non-normal case the moduli of $\mu_\pm$ need not be $e^{\mp\theta_{\mathrm{bst}}/2}$, and that failure is the spectral gap of the sector.
 
 ## The Cases off the Wall
 
@@ -51,7 +51,7 @@ In the normal case $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathr
 | 7 | $(1+i)(e_t+\vec e_x)$ | $2i$ | $2$ | $\frac{1+i}{\sqrt2}$ | $\frac{1-i}{\sqrt2}$ | $-i\vec e_x$ |
 | 8 | $\vec e_x+\vec e_y$ | $i\sqrt2$ | $-i\sqrt2$ | $i$ | $-i$ | $-i\frac{\vec e_x+\vec e_y}{\sqrt2}$ |
 
-The cases 1 to 4 and 7 are normal; their axes are the eigenlines, and $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$ with the parameters of the polar word. The cases 5 and 6 are non-normal; their eigenlines are not the polar axes, and the eigenvalues of the unit factor do not determine the two angles.
+The cases 1 to 4 and 7 are normal; their axes are the eigenlines, and $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{rot}}/2}$ with the parameters of the polar word. The cases 5 and 6 are non-normal; their eigenlines are not the polar axes, and the eigenvalues of the unit factor do not determine the two angles.
 
 ### The Non-Normal Eigenvectors
 
@@ -99,7 +99,7 @@ $$
 
 with product $N=1$ and sum $2Q_t=2-i$. The eigenprojectors are $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\pm\vec{Ζ})$ with the vector above. The unit factor is $\tilde U=\tilde Q$ because $N=1$, so $\mu_\pm=\lambda_\pm$.
 
-The polar word has $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=1.762747174$, $\theta_{\mathrm{axr}}=\frac{\pi}{2}$, $\vec u_{\mathrm b}=\vec e_x$ and $\vec u_{\mathrm r}=(\vec e_x+\vec e_y)/\sqrt2$. The eigenlines are not the axes: $\vec{Ζ}$ is not parallel to $\vec e_x$ or to $(\vec e_x+\vec e_y)/\sqrt2$. The eigenvalues of $\tilde U$ have moduli $0.480534$ and $2.081019$, whose ratio is $4.331$ and whose logarithm is $1.4657$, not the rapidity $1.7627$. This is the spectral gap: the spectrum gives two complex numbers, and the word needs two angles and two axes.
+The polar word has $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=1.762747174$, $\theta_{\mathrm{rot}}=\frac{\pi}{2}$, $\vec u_{\mathrm b}=\vec e_x$ and $\vec u_{\mathrm r}=(\vec e_x+\vec e_y)/\sqrt2$. The eigenlines are not the axes: $\vec{Ζ}$ is not parallel to $\vec e_x$ or to $(\vec e_x+\vec e_y)/\sqrt2$. The eigenvalues of $\tilde U$ have moduli $0.480534$ and $2.081019$, whose ratio is $4.331$ and whose logarithm is $1.4657$, not the rapidity $1.7627$. This is the spectral gap: the spectrum gives two complex numbers, and the word needs two angles and two axes.
 
 ### Case 3 in Full
 
@@ -117,10 +117,10 @@ $$
 \lambda_-=1.707107-1.707107i,
 $$
 
-and the eigenprojectors are $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\mp i\vec e_x)$. The unit factor is $\tilde U=\tilde Q$ because $N=1$, and its eigenvalues are the same. The polar word has $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=1.762747174$, $\theta_{\mathrm{axr}}=\frac{\pi}{2}$, and the axes coincide, $\vec u_{\mathrm b}=\vec u_{\mathrm r}=\vec e_x$. In this normal case
+and the eigenprojectors are $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\mp i\vec e_x)$. The unit factor is $\tilde U=\tilde Q$ because $N=1$, and its eigenvalues are the same. The polar word has $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=1.762747174$, $\theta_{\mathrm{rot}}=\frac{\pi}{2}$, and the axes coincide, $\vec u_{\mathrm b}=\vec u_{\mathrm r}=\vec e_x$. In this normal case
 
 $$
-\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}
+\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{rot}}/2}
 =e^{\mp0.881374}e^{\pm i\pi/4},
 $$
 
@@ -233,7 +233,7 @@ The entries are the exact forms of the decimals $1.82843,0.585786,1.41421,1$ and
 - In the normal cases the eigenlines are the polar axes, and the unit eigenvalues factor into a modulus and a phase. In the non-normal cases the eigenlines are not the axes, and the unit eigenvalues do not determine the rapidity and the rotor angle. The reconstruction $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ is exact in all eight cases, including the non-normal ones.
 - On the wall the spectral object is a Jordan chain. It is explicit in every case, its vectors are not normalized, and the chain is not unique.
 - On the wall the element and the unit factor are triangular in the chain, and the polar factors are not.
-- The polar factors have distinct eigenvalues $e^{\pm\theta_{\mathrm{bst}}/2}$ and $e^{\pm i\theta_{\mathrm{axr}}/2}$; the element has the double eigenvalue $Q_t$ and the unit factor has the double eigenvalue $\varepsilon$. The scalar line is the only locus on which the chain and the polar frame can be chosen to agree.
+- The polar factors have distinct eigenvalues $e^{\pm\theta_{\mathrm{bst}}/2}$ and $e^{\pm i\theta_{\mathrm{rot}}/2}$; the element has the double eigenvalue $Q_t$ and the unit factor has the double eigenvalue $\varepsilon$. The scalar line is the only locus on which the chain and the polar frame can be chosen to agree.
 
 ## Summary
 
@@ -245,7 +245,7 @@ The entries are the exact forms of the decimals $1.82843,0.585786,1.41421,1$ and
 | eigenprojectors | $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\pm\vec{Ζ})$ |
 | eigenvector | $\vec{Ζ}=-i\vec Q/B$, $\vec{Ζ}^2=-e_t$ |
 | unit eigenvalues | $\mu_\pm=\lambda_\pm/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ |
-| normal factorisation | $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$ |
+| normal factorisation | $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{rot}}/2}$ |
 | non-normal gap | the moduli of $\mu_\pm$ need not be $e^{\mp\theta_{\mathrm{bst}}/2}$ |
 | reconstruction | $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ |
 
@@ -297,7 +297,7 @@ The entries are the exact forms of the decimals $1.82843,0.585786,1.41421,1$ and
 | $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\pm\vec{Ζ})$ | the eigenprojectors |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | the modulus |
 | $\mu_\pm=\lambda_\pm/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | the eigenvalues of the unit factor |
-| $\theta_{\mathrm{bst}},\theta_{\mathrm{axr}}$ | the rapidity and the rotor angle |
+| $\theta_{\mathrm{bst}},\theta_{\mathrm{rot}}$ | the rapidity and the rotor angle |
 | $\vec\Pi_{\mathrm{nil}}=\vec Q/Q_t$ | the null vector of the normal form |
 | $\varepsilon=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ | the sign of the unit factor on the wall |
 | $v,w$ | a Jordan chain, $Nw=v$ and $Nv=0$ |

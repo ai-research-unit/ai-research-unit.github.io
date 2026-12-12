@@ -17,7 +17,7 @@ $$
 \vec a\vec b = -\vec a\cdot\vec b\,e_t + \vec a\times\vec b, \qquad [\vec a,\vec b] = 2\,\vec a\times\vec b .
 $$
 
-A rotation by angle $\theta_{\mathrm{axr}}$ about the unit axis $\vec u_{\mathrm r}$ is implemented by the unit real quaternion $R = \cos\frac{\theta_{\mathrm{axr}}}{2} + \sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, acting by $\vec a \mapsto R\vec aR^{*}$.
+A rotation by angle $\theta_{\mathrm{rot}}$ about the unit axis $\vec u_{\mathrm r}$ is implemented by the unit real quaternion $R = \cos\frac{\theta_{\mathrm{rot}}}{2} + \sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, acting by $\vec a \mapsto R\vec aR^{*}$.
 
 ## Inertial and Rotating Frames
 

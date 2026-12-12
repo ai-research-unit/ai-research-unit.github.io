@@ -5,13 +5,13 @@
 
 **Claim.** Substituting the complete polar word $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ into the biquaternionic Dirac pair reads the algebra's objects off the word's factors: the momentum is the gradient of the angle, the velocity is the boost, the mass is not a number in the word but the four-vector factor the boost supplies ($\tilde\Xi_0^L=-\mathcal B_\Psi\tilde\Xi_0^R$ with $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$), the mass shell is the statement that the boost is a boost, and the word fails exactly on the zero divisors — which are the one-sided fields.
 
-**Symbols:** $\varrho>0$ the scale with $\rho_{\mathrm{num}}=\varrho^2$; $-\pi/2<\theta_{\mathrm{pha}}\le\pi/2$ the word's angle; $\theta_{\mathrm{rap}}\ge0$ the boost rapidity with $\tilde U_{\Psi,\mathrm b}=\exp(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$; $\theta_{\mathrm{axr}}\in[0,2\pi]$ the rotor angle with $\tilde u_{\mathrm r}=\exp(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$; $N$ the determinant; $\tilde V_\Phi$ the four-velocity; $\tilde P_\Phi$ the four-momentum; $\gamma=\cosh\theta_{\mathrm{rap}}$; $\tilde J_\Phi$ the current; $\tilde S_\Psi$ the spin; $\vec u_s$ the unit spin direction.
+**Symbols:** $\varrho>0$ the scale with $\rho_{\mathrm{num}}=\varrho^2$; $-\pi/2<\theta_{\mathrm{pha}}\le\pi/2$ the word's angle; $\theta_{\mathrm{rap}}\ge0$ the boost rapidity with $\tilde U_{\Psi,\mathrm b}=\exp(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$; $\theta_{\mathrm{rot}}\in[0,2\pi]$ the rotor angle with $\tilde u_{\mathrm r}=\exp(\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$; $N$ the determinant; $\tilde V_\Phi$ the four-velocity; $\tilde P_\Phi$ the four-momentum; $\gamma=\cosh\theta_{\mathrm{rap}}$; $\tilde J_\Phi$ the current; $\tilde S_\Psi$ the spin; $\vec u_s$ the unit spin direction.
 
 ## The Load-Bearing Ideas
 
 ### 1. The word is a bijection on the $N$-regular set, and it is not a split
 
-The boost factor is not a phase: $(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})^2=+\frac{\theta_{\mathrm{rap}}^2}{4}e_t$ is positive, so the series sums to $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ — real scalar part at least one, growing instead of turning. The rotor is the opposite case: no $i$ stands in front, $\vec u_{\mathrm r}^2=-e_t$ makes the argument square negative, and $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$.
+The boost factor is not a phase: $(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})^2=+\frac{\theta_{\mathrm{rap}}^2}{4}e_t$ is positive, so the series sums to $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ — real scalar part at least one, growing instead of turning. The rotor is the opposite case: no $i$ stands in front, $\vec u_{\mathrm r}^2=-e_t$ makes the argument square negative, and $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$.
 
 The word has eight real parameters against the element's eight real components and on its domain is a bijection: it adds no object and drops no datum. The domain is the article's first qualification: the complete polar decomposition exists if and only if $N(\tilde\Xi)\neq0$, that is if and only if $\tilde\Xi$ is $N$-regular, and it fails on every $N$-degenerate element — there is no third case and no extension of the word to $N=0$, so every statement is a statement about the $N$-regular field.
 
@@ -53,8 +53,8 @@ The spin is carried by the rotor: $\tilde S_\Psi=\rho_{\mathrm{num}}\frac{1}{4\p
 
 | observable | reads | does not read |
 |---|---|---|
-| $\tilde J_\Phi$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ |
-| $\tilde S_\Psi$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ |
+| $\tilde J_\Phi$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ |
+| $\tilde S_\Psi$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ |
 | $\langle\tilde\Xi\rangle_\natural$ | $\rho_{\mathrm{num}}$, $2\theta_{\mathrm{pha}}$ | the two frames |
 
 The angle lives in exactly one place, the argument of the quaternionic norm; nothing in the current and nothing in the spin reads it, which is why the angle can be moved between factors of the word without consequence.

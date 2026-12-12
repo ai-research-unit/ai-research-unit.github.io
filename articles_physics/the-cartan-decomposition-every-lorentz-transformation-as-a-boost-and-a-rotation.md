@@ -30,7 +30,7 @@ with
 $$
 \tilde U_{\Psi}=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),
 \qquad
-\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
+\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
 and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ unit real vectors. The boost factor is Hermitian, $\tilde U_\Psi^{*}=\tilde U_\Psi$, has unit norm, and has positive-definite image; the rotation factor is a unit real quaternion, $\tilde u_{\mathrm r}^{*}\tilde u_{\mathrm r}=e_t$ and $\bar{\tilde u}_{\mathrm r}=\tilde u_{\mathrm r}$.
@@ -40,7 +40,7 @@ and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ unit real vectors. The boost factor 
 | factor | lies in | condition | parameters |
 |---|---|---|---|
 | $\tilde U_\Psi$ | $\mathbb{B}_\Psi\cap G$ | Hermitian, positive, det $1$ | $\theta_{\mathrm{rap}}\in[0,\infty)$, $\vec u_{\mathrm b}\in S^{2}$ |
-| $\tilde u_{\mathrm r}$ | $SU(2)\subset\mathbb{B}_H$ | $*$-unitary, real coefficients | $\theta_{\mathrm{axr}}\in[0,2\pi]$, $\vec u_{\mathrm r}\in S^{2}$ |
+| $\tilde u_{\mathrm r}$ | $SU(2)\subset\mathbb{B}_H$ | $*$-unitary, real coefficients | $\theta_{\mathrm{rot}}\in[0,2\pi]$, $\vec u_{\mathrm r}\in S^{2}$ |
 
 The two factors are not interchangeable and they are not symmetric in their roles: the boost factor is the unique positive Hermitian square root of something, and the rotation factor is a leftover.
 
@@ -152,7 +152,7 @@ and this is the two-to-one cover showing itself in the coordinates. Positivity i
 
 ### What Uniqueness Is Not
 
-Uniqueness of the word does not mean that the six parameters are unique as functions on the group. It means they are unique as functions *given the positive sheet*. The rotation factor's parameters are themselves ambiguous at $\theta_{\mathrm{axr}}=2\pi$, where the axis is undefined, and at $\theta_{\mathrm{axr}}=\pi$, where the axis is defined only up to sign. Those are properties of the rotation subgroup alone and are treated in *The Group of Unit-Norm Biquaternions*.
+Uniqueness of the word does not mean that the six parameters are unique as functions on the group. It means they are unique as functions *given the positive sheet*. The rotation factor's parameters are themselves ambiguous at $\theta_{\mathrm{rot}}=2\pi$, where the axis is undefined, and at $\theta_{\mathrm{rot}}=\pi$, where the axis is defined only up to sign. Those are properties of the rotation subgroup alone and are treated in *The Group of Unit-Norm Biquaternions*.
 
 ## The Dimension Count
 
@@ -189,13 +189,13 @@ $G\cong\mathbb{R}^{3}\times SU(2)$ is a diffeomorphism, so $G$ is connected, sim
 
 ### The Identity
 
-$\tilde U_{\mathrm{lor}}=e_t$ has $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{axr}}=0$. The boost direction and the rotation axis are both undefined at that point, and the word's parameters are not coordinates there in the strict sense: the map from parameters to elements is not injective on a neighbourhood of the origin of the direction spheres. This is the usual defect of a spherical parametrisation and it is repaired by using the vector parameters $\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and $\theta_{\mathrm{axr}}\vec u_{\mathrm r}$, which are single-valued.
+$\tilde U_{\mathrm{lor}}=e_t$ has $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{rot}}=0$. The boost direction and the rotation axis are both undefined at that point, and the word's parameters are not coordinates there in the strict sense: the map from parameters to elements is not injective on a neighbourhood of the origin of the direction spheres. This is the usual defect of a spherical parametrisation and it is repaired by using the vector parameters $\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and $\theta_{\mathrm{rot}}\vec u_{\mathrm r}$, which are single-valued.
 
 ### The Central Elements
 
-$\pm e_t$ both have $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{axr}}\in\{0,2\pi\}$. The element $-e_t$ is the rotation by $2\pi$, whose axis is arbitrary. The word is still unique — the boost factor is $e_t$ in both cases — but the rotation factor's axis is not.
+$\pm e_t$ both have $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{rot}}\in\{0,2\pi\}$. The element $-e_t$ is the rotation by $2\pi$, whose axis is arbitrary. The word is still unique — the boost factor is $e_t$ in both cases — but the rotation factor's axis is not.
 
-**The angle's range is closed at $2\pi$ for this reason.** The endpoint is the element $-e_t$, and an element whose polar rotation is $-e_t$ has its word only there, so a half-open interval $[0,2\pi)$ would cut those elements out of the image of the word. Verified: on one hundred random unit elements the word reproduces the element with $\theta_{\mathrm{axr}}<2\pi$, while one hundred elements whose polar rotation is $-e_t$ all have $\theta_{\mathrm{axr}}=2\pi$, where the axis is not defined.
+**The angle's range is closed at $2\pi$ for this reason.** The endpoint is the element $-e_t$, and an element whose polar rotation is $-e_t$ has its word only there, so a half-open interval $[0,2\pi)$ would cut those elements out of the image of the word. Verified: on one hundred random unit elements the word reproduces the element with $\theta_{\mathrm{rot}}<2\pi$, while one hundred elements whose polar rotation is $-e_t$ all have $\theta_{\mathrm{rot}}=2\pi$, where the axis is not defined.
 
 ### The Wall Elements
 
@@ -203,7 +203,7 @@ An element of the group is never null, since its norm is $1$. What can be null i
 
 ### The Rotation at $\pi$
 
-At $\theta_{\mathrm{axr}}=\pi$ the rotation factor is $\vec u_{\mathrm r}$ itself, since $\cos\tfrac{\pi}{2}=0$ and $\sin\tfrac{\pi}{2}=1$. In the rotation group $SO(3)$ a half-turn's axis is a line and not a ray, so $\pm\vec u_{\mathrm r}$ describe the same rotation; in the group they describe the two different rotors $\pm\vec u_{\mathrm r}$, because a rotor is a unit quaternion and not a rotation. The half-turn is therefore the place where the word's parameters are injective and the projection to $SO(3)$ is not.
+At $\theta_{\mathrm{rot}}=\pi$ the rotation factor is $\vec u_{\mathrm r}$ itself, since $\cos\tfrac{\pi}{2}=0$ and $\sin\tfrac{\pi}{2}=1$. In the rotation group $SO(3)$ a half-turn's axis is a line and not a ray, so $\pm\vec u_{\mathrm r}$ describe the same rotation; in the group they describe the two different rotors $\pm\vec u_{\mathrm r}$, because a rotor is a unit quaternion and not a rotation. The half-turn is therefore the place where the word's parameters are injective and the projection to $SO(3)$ is not.
 
 ## The Two Exceptional Cases of the Cover
 
@@ -233,7 +233,7 @@ Every unit-norm biquaternion is uniquely a positive Hermitian factor times a uni
 | $\tilde U_\Psi$ | the positive Hermitian boost factor |
 | $\tilde u_{\mathrm r}$ | the rotation factor, a unit real quaternion |
 | $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | rapidity and boost axis |
-| $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | rotation angle and axis |
+| $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | rotation angle and axis |
 | $P$, $U$ | positive Hermitian and unitary matrix factors |
 | $AA^{*}$ | the matrix whose square root is $P$ |
 

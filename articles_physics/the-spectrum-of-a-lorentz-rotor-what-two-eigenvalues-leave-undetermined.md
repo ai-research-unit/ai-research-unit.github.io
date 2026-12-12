@@ -28,7 +28,7 @@ so the spectrum is determined by the single complex number $\mu=\mu_1$, the othe
 Write $\mu=\varrho\,e^{i\theta_{\mathrm{pha}}}$ with $\varrho>0$, where $\theta_{\mathrm{pha}}$ is the corpus's name for the phase of the polar form, taken modulo a full turn. Then
 
 - $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is the modulus, and $\log\varrho\,e^{i\theta_{\mathrm{pha}}}$ is a rapidity-like number: it measures the boost part;
-- $\theta_{\mathrm{pha}}$ is a phase, and it measures the rotation part; on a rotation it is half the rotation angle, $\theta_{\mathrm{pha}}=\theta_{\mathrm{axr}}/2$.
+- $\theta_{\mathrm{pha}}$ is a phase, and it measures the rotation part; on a rotation it is half the rotation angle, $\theta_{\mathrm{pha}}=\theta_{\mathrm{rot}}/2$.
 
 So the spectrum, read as $(\log\varrho\,e^{i\theta_{\mathrm{pha}}},\theta_{\mathrm{pha}})$, is one number of each kind: a boost magnitude and a rotation angle. That is exactly the intuition a reader brings — a Lorentz transformation has a boost magnitude and a rotation angle — and the surprise is that the intuition stops there.
 
@@ -39,7 +39,7 @@ For the two families the spectrum is even smaller:
 | element | eigenvalues | spectral parameters |
 |---|---|---|
 | boost of rapidity $\theta_{\mathrm{rap}}$ | $e^{\pm\theta_{\mathrm{rap}}/2}$, real positive | the modulus only, $\log\varrho\,e^{i\theta_{\mathrm{pha}}}=\theta_{\mathrm{rap}}/2$ |
-| rotation of angle $\theta_{\mathrm{axr}}$ | $e^{\pm i\theta_{\mathrm{axr}}/2}$, on the unit circle | the phase only, $\theta_{\mathrm{pha}}=\theta_{\mathrm{axr}}/2$ |
+| rotation of angle $\theta_{\mathrm{rot}}$ | $e^{\pm i\theta_{\mathrm{rot}}/2}$, on the unit circle | the phase only, $\theta_{\mathrm{pha}}=\theta_{\mathrm{rot}}/2$ |
 | general | $\mu$, $\mu^{-1}$ | both |
 
 For a boost the spectrum is **one** real number; the other real number is the axis, and the spectrum is silent about it.
@@ -62,7 +62,7 @@ with $\tilde V$ of unit norm and $*$-unitary. Boosts and rotations are normal, a
 The diagonalising $\tilde V$ is not unique. If $\tilde V$ works then so does $\tilde V\tilde W$ for any diagonal unitary $\tilde W$, since $\tilde W D\tilde W^{-1}=D$. Modulo the overall phase, which is irrelevant to a conjugation, the residual freedom is
 
 $$
-\tilde W=\operatorname{diag}(e^{i\theta_{\mathrm{axr}}/2},e^{-i\theta_{\mathrm{axr}}/2}),\qquad \theta_{\mathrm{axr}}\in\mathbb{R}/2\pi\mathbb{Z},
+\tilde W=\operatorname{diag}(e^{i\theta_{\mathrm{rot}}/2},e^{-i\theta_{\mathrm{rot}}/2}),\qquad \theta_{\mathrm{rot}}\in\mathbb{R}/2\pi\mathbb{Z},
 $$
 
 a circle. So the diagonalisation is determined up to one real parameter, and that parameter is precisely the one the spectrum cannot see.
@@ -152,7 +152,7 @@ With the spectrum and the projectors fixed there is still the order (which eigen
 
 ### The Family
 
-Fix a spectrum, i.e. fix the rapidity $\theta_{\mathrm{rap}}$ of a boost or the rotation angle $\theta_{\mathrm{axr}}$ of a rotation. The frames with that spectrum are
+Fix a spectrum, i.e. fix the rapidity $\theta_{\mathrm{rap}}$ of a boost or the rotation angle $\theta_{\mathrm{rot}}$ of a rotation. The frames with that spectrum are
 
 $$
 \{\tilde U(\vec n,\theta_{\mathrm{rap}}):\ \lvert\vec n\rvert=1\}\times\mathbb{Z}_{2}
@@ -165,7 +165,7 @@ for the boost case: every axis, in both sheets. The family is two-dimensional an
 | | frame | spectrum | class |
 |---|---|---|---|
 | boost | $\vec n\in S^{2}$, $\theta_{\mathrm{rap}}\in\mathbb{R}$ | one real number | $S^{2}\times\mathbb{Z}_{2}$ |
-| rotation | $\vec n\in S^{2}$, $\theta_{\mathrm{axr}}\in(-\pi,\pi]$ | one real modulus | $S^{2}\times\mathbb{Z}_{2}$ |
+| rotation | $\vec n\in S^{2}$, $\theta_{\mathrm{rot}}\in(-\pi,\pi]$ | one real modulus | $S^{2}\times\mathbb{Z}_{2}$ |
 
 So the spectrum discards two of the three continuous parameters and one of the two discrete ones. That is the quantitative form of the loss the title names: no amount of care with the spectrum recovers it.
 
@@ -181,7 +181,7 @@ whose word has
 
 $$
 \theta_{\mathrm{rap}}=1.762747,\quad \vec u_{\mathrm b}=\vec e_x,\quad
-\theta_{\mathrm{axr}}=\tfrac{\pi}{2},\quad \vec u_{\mathrm r}=\tfrac{\vec e_x+\vec e_y}{\sqrt2},\quad c=\tfrac{1}{\sqrt2}.
+\theta_{\mathrm{rot}}=\tfrac{\pi}{2},\quad \vec u_{\mathrm r}=\tfrac{\vec e_x+\vec e_y}{\sqrt2},\quad c=\tfrac{1}{\sqrt2}.
 $$
 
 It is unit-norm, so its spectrum is a pair of reciprocals; computed from the matrix image it is
@@ -207,14 +207,14 @@ so $1.466$ and $1.350$ — not the true $1.763$ and $1.571$. The gap is not a ro
 The reason is visible in the scalar part. For a word whose axes make an angle $\gamma$,
 
 $$
-Q_t=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\cos\tfrac{\theta_{\mathrm{axr}}}{2}
--i\,\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,c,
+Q_t=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\cos\tfrac{\theta_{\mathrm{rot}}}{2}
+-i\,\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,c,
 \qquad c=\cos\gamma ,
 $$
 
-and the two angles do not fix $Q_t$ unless $c$ is known. For the element above, $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}=\sqrt2$ and $\sinh\tfrac{\theta_{\mathrm{rap}}}{2}=1$, so the real part is $\sqrt2\cdot\tfrac{1}{\sqrt2}=1$ and the imaginary part is $\tfrac{1}{\sqrt2}\cdot\tfrac{1}{\sqrt2}=\tfrac12$, giving $Q_t=1-\tfrac{i}{2}$ as computed. A reader who uses the parallel-axis formula $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}$ gets the real part $1$ and misses the imaginary part entirely, hence a real spectrum where the element has a complex one.
+and the two angles do not fix $Q_t$ unless $c$ is known. For the element above, $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}=\sqrt2$ and $\sinh\tfrac{\theta_{\mathrm{rap}}}{2}=1$, so the real part is $\sqrt2\cdot\tfrac{1}{\sqrt2}=1$ and the imaginary part is $\tfrac{1}{\sqrt2}\cdot\tfrac{1}{\sqrt2}=\tfrac12$, giving $Q_t=1-\tfrac{i}{2}$ as computed. A reader who uses the parallel-axis formula $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}$ gets the real part $1$ and misses the imaginary part entirely, hence a real spectrum where the element has a complex one.
 
-So the two named angles are not functions of the spectrum. The spectrum carries $(\log\varrho\,e^{i\theta_{\mathrm{pha}}},\theta_{\mathrm{pha}})$; the frame carries $(\theta_{\mathrm{rap}},\theta_{\mathrm{axr}},\vec u_{\mathrm b},\vec u_{\mathrm r})$ up to the sheet. The direction between the axes is the datum that the spectrum does not carry, and the worked element is the smallest case in which its absence is visible.
+So the two named angles are not functions of the spectrum. The spectrum carries $(\log\varrho\,e^{i\theta_{\mathrm{pha}}},\theta_{\mathrm{pha}})$; the frame carries $(\theta_{\mathrm{rap}},\theta_{\mathrm{rot}},\vec u_{\mathrm b},\vec u_{\mathrm r})$ up to the sheet. The direction between the axes is the datum that the spectrum does not carry, and the worked element is the smallest case in which its absence is visible.
 
 ### The One-Parameter Family About the Boost Axis
 
@@ -358,7 +358,7 @@ The rapidity $\theta_{\mathrm{rap}}\to\infty$ is *not* a degenerate case: the ei
 
 ### The Rotation's Degenerate Case
 
-For a rotation the eigenvalues are $e^{\pm i\theta_{\mathrm{axr}}/2}$, which coincide exactly when $\theta_{\mathrm{axr}}\in\{0,2\pi\}$, that is at $\pm e_t$. The two families therefore degenerate at the same two elements, and the reason is the same: total scalar action.
+For a rotation the eigenvalues are $e^{\pm i\theta_{\mathrm{rot}}/2}$, which coincide exactly when $\theta_{\mathrm{rot}}\in\{0,2\pi\}$, that is at $\pm e_t$. The two families therefore degenerate at the same two elements, and the reason is the same: total scalar action.
 
 ## Summary
 
@@ -369,12 +369,12 @@ The spectrum of a rotor is two eigenvalues whose product is one, that is two rea
 | symbol | meaning |
 |---|---|
 | $\mu_\pm$ | the two eigenvalues of a rotor, $\mu_+\mu_-=1$ |
-| $\varrho\,e^{i\theta_{\mathrm{pha}}}$, $\theta_{\mathrm{pha}}$ | modulus and phase of $\mu$, with $\theta_{\mathrm{pha}}=\theta_{\mathrm{axr}}/2$ on a rotation |
+| $\varrho\,e^{i\theta_{\mathrm{pha}}}$, $\theta_{\mathrm{pha}}$ | modulus and phase of $\mu$, with $\theta_{\mathrm{pha}}=\theta_{\mathrm{rot}}/2$ on a rotation |
 | $N=Q_t^{2}+B^{2}$ | the norm, the product of the two eigenvalues |
 | $Q_t$, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | scalar part and squared vector part of the rotor |
 | $\Pi_\pm$ | the eigenprojectors, Hermitian idempotents of trace one |
 | $\tilde V$ | the diagonalising unitary |
-| $\tilde W=\operatorname{diag}(e^{i\theta_{\mathrm{axr}}/2},e^{-i\theta_{\mathrm{axr}}/2})$ | the residual freedom of the diagonalisation, a rotation through $\theta_{\mathrm{axr}}$ |
+| $\tilde W=\operatorname{diag}(e^{i\theta_{\mathrm{rot}}/2},e^{-i\theta_{\mathrm{rot}}/2})$ | the residual freedom of the diagonalisation, a rotation through $\theta_{\mathrm{rot}}$ |
 
 ## Further Reading
 

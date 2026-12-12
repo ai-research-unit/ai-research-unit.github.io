@@ -46,7 +46,7 @@ $$
 \tilde U^{-1}=\tilde U^{\natural},
 $$
 
-because the norm is central: $\tilde U\tilde U^{\natural}=\langle\tilde U\rangle_{\natural}=e_t$ and equally $\tilde U^{\natural}\tilde U=e_t$. The quaternion conjugate is therefore the group inverse on $G$, and it is a two-sided inverse rather than a one-sided one for exactly that reason. On a boost, $\tilde U_{\mathrm b}(\vec u_{\mathrm b},\theta_{\mathrm{rap}})^{-1}=\tilde U_{\mathrm b}(\vec u_{\mathrm b},-\theta_{\mathrm{rap}})$; on a rotation, $\tilde u_{\mathrm r}(\vec u_{\mathrm r},\theta_{\mathrm{axr}})^{-1}=\tilde u_{\mathrm r}(\vec u_{\mathrm r},-\theta_{\mathrm{axr}})$.
+because the norm is central: $\tilde U\tilde U^{\natural}=\langle\tilde U\rangle_{\natural}=e_t$ and equally $\tilde U^{\natural}\tilde U=e_t$. The quaternion conjugate is therefore the group inverse on $G$, and it is a two-sided inverse rather than a one-sided one for exactly that reason. On a boost, $\tilde U_{\mathrm b}(\vec u_{\mathrm b},\theta_{\mathrm{rap}})^{-1}=\tilde U_{\mathrm b}(\vec u_{\mathrm b},-\theta_{\mathrm{rap}})$; on a rotation, $\tilde u_{\mathrm r}(\vec u_{\mathrm r},\theta_{\mathrm{rot}})^{-1}=\tilde u_{\mathrm r}(\vec u_{\mathrm r},-\theta_{\mathrm{rot}})$.
 
 ### The Centre
 
@@ -83,7 +83,7 @@ and the pair is unique. The Hermitian factor is a positive Hermitian matrix of d
 Three facts about this description are needed later, and each is proved in *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation*.
 
 - The Hermitian factor is a pure boost: it is $\tilde U_{\mathrm b}=\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$.
-- The unitary factor is a pure rotation: it is $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$.
+- The unitary factor is a pure rotation: it is $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$.
 - Positivity is what makes the pair unique, and positivity of a Hermitian matrix of determinant one is an open condition, so the pair varies smoothly.
 
 So the second description of an element of the group is **a boost and a rotation**, and the second description of the group is the product of the two sets. The product is not a direct product of groups: $P$ is a submanifold and not a subgroup, and the two sets meet in $e_t$ alone, which is why the word is written $P\cdot K$ and not $P\times K$.
@@ -124,7 +124,7 @@ The count from the defining condition: eight real coordinates, two real equation
 
 ### Three Plus Three
 
-The count from the second description: the boosts contribute three parameters, the rapidity vector $\theta_{\mathrm{rap}}\vec u_{\mathrm b}$, and the rotations contribute three, the axis-angle vector $\theta_{\mathrm{axr}}\vec u_{\mathrm r}$. The sum is six, and it is a genuine sum and not a product of independent sets, because the pair is unique once positivity is imposed.
+The count from the second description: the boosts contribute three parameters, the rapidity vector $\theta_{\mathrm{rap}}\vec u_{\mathrm b}$, and the rotations contribute three, the axis-angle vector $\theta_{\mathrm{rot}}\vec u_{\mathrm r}$. The sum is six, and it is a genuine sum and not a product of independent sets, because the pair is unique once positivity is imposed.
 
 The two parametrisations are therefore coordinates and not just labels. Every element of the group is a boost of some rapidity along some direction followed by a rotation of some angle about some axis, and no information is thrown away in saying so.
 
@@ -186,14 +186,14 @@ $$
 \exp(ia\vec u)=\cosh a+i\sinh a\,\vec u\quad(\vec u^{2}=-e_t),
 $$
 
-and these two lines are the rotation and the boost of the block in exponential form. With the half-angle convention, a rotation of angle $\theta_{\mathrm{axr}}$ is $\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$ and a boost of rapidity $\theta_{\mathrm{rap}}$ is $\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$.
+and these two lines are the rotation and the boost of the block in exponential form. With the half-angle convention, a rotation of angle $\theta_{\mathrm{rot}}$ is $\exp(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$ and a boost of rapidity $\theta_{\mathrm{rap}}$ is $\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$.
 
 ### Where It Stops Being One-to-One
 
 The chart is a local diffeomorphism away from its cut and it covers the group except for one conjugacy class, but it is not injective, and the failure has a shape.
 
-- **The axes meet at the far point.** With a fixed axis, the rotation family is $\tilde u_{\mathrm r}(\theta_{\mathrm{axr}})=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, so $\theta_{\mathrm{axr}}$ and $\theta_{\mathrm{axr}}+4\pi$ give the same element and $\theta_{\mathrm{axr}}+2\pi$ gives its negative. The chart is one-to-one on $0\le\theta_{\mathrm{axr}}<4\pi$ along each fixed axis, and the two ends coincide.
-- **One element, every axis.** At $\theta_{\mathrm{axr}}=2\pi$ every axis gives the same element, $-e_t$. The sphere of radius $\pi$ in the rotation part of the algebra therefore collapses to a point of the group, and the chart is not injective on any neighbourhood of that sphere.
+- **The axes meet at the far point.** With a fixed axis, the rotation family is $\tilde u_{\mathrm r}(\theta_{\mathrm{rot}})=\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, so $\theta_{\mathrm{rot}}$ and $\theta_{\mathrm{rot}}+4\pi$ give the same element and $\theta_{\mathrm{rot}}+2\pi$ gives its negative. The chart is one-to-one on $0\le\theta_{\mathrm{rot}}<4\pi$ along each fixed axis, and the two ends coincide.
+- **One element, every axis.** At $\theta_{\mathrm{rot}}=2\pi$ every axis gives the same element, $-e_t$. The sphere of radius $\pi$ in the rotation part of the algebra therefore collapses to a point of the group, and the chart is not injective on any neighbourhood of that sphere.
 - **The identity is not isolated in the fibre.** $\exp(2\pi k\,\vec u)=e_t$ and $\exp((2k+1)\pi\,\vec u)=-e_t$ for every integer $k$ and every invertible $\vec u$, so the fibre over each of the two central elements contains a whole family of spheres.
 - **The rapidity is injective but unbounded.** Along a fixed boost axis the map $\theta_{\mathrm{rap}}\mapsto\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$ is injective on $\mathbb{R}$, since $\cosh$ and $\sinh$ are injective on the pair. The non-injectivity of the chart is entirely the compact direction's.
 
@@ -223,7 +223,7 @@ The group of unit-norm biquaternions is the set of elements whose quaternionic n
 | $P$ | the positive Hermitian elements of unit norm, the boosts |
 | $\tilde Q_\Psi\tilde\Upsilon$ | the polar pair, boost times rotation |
 | $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | rapidity and boost axis |
-| $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | rotation angle and axis |
+| $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | rotation angle and axis |
 
 ## Further Reading
 

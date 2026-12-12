@@ -15,7 +15,7 @@ written as the four-factor word
 $$
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,
 \exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)
-\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
+\exp\Bigl(\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
 and, on the wall, also in the normal form $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^2=0$.
@@ -72,7 +72,7 @@ The **defect** of a case is
 $$
 \delta=\bigl\lVert\exp(\tilde Q_{\log})-\tilde Q\bigr\rVert,
 \qquad
-\tilde Q_{\log}=\ln \varrho+i\theta_{\mathrm{pha}}+i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}+\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r},
+\tilde Q_{\log}=\ln \varrho+i\theta_{\mathrm{pha}}+i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}+\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
 
 where the norm is the maximum modulus of the four coordinates. Off the wall it is zero exactly in the normal cases and positive in the non-normal ones. On the wall it is zero on the scalar line and positive on the Jordan part.
@@ -92,8 +92,8 @@ The following identities hold in every case and are used below without comment.
 | $\mu_\pm=\lambda_\pm/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | the eigenvalues of the unit factor, off the wall |
 | $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$, $\vec\Pi_{\mathrm{nil}}^2=0$ | the normal form, on the wall |
 | $\tilde U=\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, $(\tilde U-\varepsilon e_t)^2=0$ | the unit factor on the wall is $\pm$unipotent |
-| $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon$ | the scalar constraint, on the wall |
-| $\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,c=0$ | the axis constraint, on the wall |
+| $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon$ | the scalar constraint, on the wall |
+| $\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2}\,c=0$ | the axis constraint, on the wall |
 | $\operatorname{Log}\tilde Q=\log Q_t+\vec\Pi_{\mathrm{nil}}$ | the exact logarithm, on the wall |
 
 ## Off the Wall
@@ -136,7 +136,7 @@ $$
 \tilde u_{\mathrm r}=\vec e_x=\exp\Bigl(\frac{\pi}{2}\vec e_x\Bigr),
 $$
 
-so $\theta_{\mathrm{axr}}=\pi$ and $\vec u_{\mathrm r}=\vec e_x$.
+so $\theta_{\mathrm{rot}}=\pi$ and $\vec u_{\mathrm r}=\vec e_x$.
 
 #### The Word
 
@@ -144,7 +144,7 @@ $$
 \tilde Q=\exp\Bigl(\frac{\pi}{2}\vec e_x\Bigr).
 $$
 
-The word has $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{axr}}=\pi$, $\vec u_{\mathrm r}=\vec e_x$.
+The word has $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{rot}}=\pi$, $\vec u_{\mathrm r}=\vec e_x$.
 
 #### The Spectral Data
 
@@ -201,7 +201,7 @@ $$
 \tilde u_{\mathrm r}=e_t.
 $$
 
-The rotor is the identity, with $\theta_{\mathrm{axr}}=0$ and an undefined axis. The boost is
+The rotor is the identity, with $\theta_{\mathrm{rot}}=0$ and an undefined axis. The boost is
 
 $$
 \tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec e_x,
@@ -275,7 +275,7 @@ $$
 \tilde u_{\mathrm r}=\frac{e_t+\vec e_x}{\sqrt2}.
 $$
 
-The Hermitian factor is the one of case 2, with $\theta_{\mathrm{bst}}=2\ln(1+\sqrt2)$ and $\vec u_{\mathrm b}=\vec e_x$. The rotor is the quarter-turn about $\vec e_x$, with $\theta_{\mathrm{axr}}=\frac{\pi}{2}$ and $\vec u_{\mathrm r}=\vec e_x$.
+The Hermitian factor is the one of case 2, with $\theta_{\mathrm{bst}}=2\ln(1+\sqrt2)$ and $\vec u_{\mathrm b}=\vec e_x$. The rotor is the quarter-turn about $\vec e_x$, with $\theta_{\mathrm{rot}}=\frac{\pi}{2}$ and $\vec u_{\mathrm r}=\vec e_x$.
 
 #### The Word
 
@@ -307,11 +307,11 @@ $$
 The element is normal. The eigenbasis is the polar frame, and the eigenvalues of the unit factor are
 
 $$
-\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{axr}}/2},
+\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{rot}}/2},
 \qquad
 \theta_{\mathrm{bst}}=1.762747174,
 \qquad
-\theta_{\mathrm{axr}}=\frac{\pi}{2}.
+\theta_{\mathrm{rot}}=\frac{\pi}{2}.
 $$
 
 #### The Checks
@@ -354,7 +354,7 @@ $$
 \tilde u_{\mathrm r}=\frac{e_t+\vec e_x}{\sqrt2}.
 $$
 
-The boost is the identity, with $\theta_{\mathrm{bst}}=0$. The rotor has $\theta_{\mathrm{axr}}=\frac{\pi}{2}$ and $\vec u_{\mathrm r}=\vec e_x$.
+The boost is the identity, with $\theta_{\mathrm{bst}}=0$. The rotor has $\theta_{\mathrm{rot}}=\frac{\pi}{2}$ and $\vec u_{\mathrm r}=\vec e_x$.
 
 #### The Spectral Data
 
@@ -366,7 +366,7 @@ $$
 \mu_\pm=e^{\pm i\pi/4}.
 $$
 
-The element is normal, the axes are the same, and the eigenvalues of the unit factor have modulus one. The formula $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$ gives $e^{\pm i\pi/4}$.
+The element is normal, the axes are the same, and the eigenvalues of the unit factor have modulus one. The formula $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{rot}}/2}$ gives $e^{\pm i\pi/4}$.
 
 #### The Checks
 
@@ -403,7 +403,7 @@ $$
 =\frac{e_t}{\sqrt2}+\frac{\vec e_x+\vec e_y}{2}.
 $$
 
-Its scalar part is $1/\sqrt2=\cos\frac{\pi}{4}$, so $\theta_{\mathrm{axr}}=\frac{\pi}{2}$, and its vector part is $\frac12(\vec e_x+\vec e_y)=\frac{1}{\sqrt2}\frac{\vec e_x+\vec e_y}{\sqrt2}$, so $\vec u_{\mathrm r}=\frac{\vec e_x+\vec e_y}{\sqrt2}$. The boost is the one of case 2, with $\theta_{\mathrm{bst}}=1.762747174$ and $\vec u_{\mathrm b}=\vec e_x$. The angle between the axes is
+Its scalar part is $1/\sqrt2=\cos\frac{\pi}{4}$, so $\theta_{\mathrm{rot}}=\frac{\pi}{2}$, and its vector part is $\frac12(\vec e_x+\vec e_y)=\frac{1}{\sqrt2}\frac{\vec e_x+\vec e_y}{\sqrt2}$, so $\vec u_{\mathrm r}=\frac{\vec e_x+\vec e_y}{\sqrt2}$. The boost is the one of case 2, with $\theta_{\mathrm{bst}}=1.762747174$ and $\vec u_{\mathrm b}=\vec e_x$. The angle between the axes is
 
 $$
 c=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=\frac{1}{\sqrt2}.
@@ -441,7 +441,7 @@ $$
 \mu_-=2.081019\,e^{-0.674888846i}.
 $$
 
-The eigenbasis is not the polar frame. The common-axis formula fails: the moduli of $\mu_\pm$ are not $e^{\mp\theta_{\mathrm{bst}}/2}$, and the arguments are not $\pm\theta_{\mathrm{axr}}/2$.
+The eigenbasis is not the polar frame. The common-axis formula fails: the moduli of $\mu_\pm$ are not $e^{\mp\theta_{\mathrm{bst}}/2}$, and the arguments are not $\pm\theta_{\mathrm{rot}}/2$.
 
 #### The Spectral Gap
 
@@ -458,7 +458,7 @@ while the true word has
 $$
 \theta_{\mathrm{bst}}=1.7627,
 \qquad
-\theta_{\mathrm{axr}}=1.5708.
+\theta_{\mathrm{rot}}=1.5708.
 $$
 
 The spectrum is the same; the rapidity and the rotor angle are not. The gap is a measurement of the non-normality, not a rounding error.
@@ -527,7 +527,7 @@ $$
 \qquad
 \vec u_{\mathrm b}=(0,-0.316227766,-0.948683298),
 \qquad
-\theta_{\mathrm{axr}}=1.743551853,
+\theta_{\mathrm{rot}}=1.743551853,
 \qquad
 \vec u_{\mathrm r}=(0.840615184,0.484451122,0.242225561),
 $$
@@ -568,7 +568,7 @@ $$
 \theta_{\mathrm{spec}}=2(0.828222573)=1.6564,
 $$
 
-while the true word has $\theta_{\mathrm{bst}}=0.6968$ and $\theta_{\mathrm{axr}}=1.7436$. The gap is larger than in case 5, because the axes are farther from parallel.
+while the true word has $\theta_{\mathrm{bst}}=0.6968$ and $\theta_{\mathrm{rot}}=1.7436$. The gap is larger than in case 5, because the axes are farther from parallel.
 
 #### The Checks
 
@@ -623,7 +623,7 @@ $$
 \tilde u_{\mathrm r}=\frac{e_t+\vec e_x}{\sqrt2}.
 $$
 
-The element is the phase $2e^{i\pi/4}$ times the quarter-turn rotor. The boost is the identity, with $\theta_{\mathrm{bst}}=0$; the rotor has $\theta_{\mathrm{axr}}=\frac{\pi}{2}$ and $\vec u_{\mathrm r}=\vec e_x$.
+The element is the phase $2e^{i\pi/4}$ times the quarter-turn rotor. The boost is the identity, with $\theta_{\mathrm{bst}}=0$; the rotor has $\theta_{\mathrm{rot}}=\frac{\pi}{2}$ and $\vec u_{\mathrm r}=\vec e_x$.
 
 #### The Spectral Data
 
@@ -679,7 +679,7 @@ $$
 \tilde u_{\mathrm r}=\frac{\vec e_x+\vec e_y}{\sqrt2}.
 $$
 
-The boost is the identity, with $\theta_{\mathrm{bst}}=0$. The rotor is a half-turn about the diagonal, with $\theta_{\mathrm{axr}}=\pi$ and $\vec u_{\mathrm r}=\frac{\vec e_x+\vec e_y}{\sqrt2}$.
+The boost is the identity, with $\theta_{\mathrm{bst}}=0$. The rotor is a half-turn about the diagonal, with $\theta_{\mathrm{rot}}=\pi$ and $\vec u_{\mathrm r}=\frac{\vec e_x+\vec e_y}{\sqrt2}$.
 
 #### The Spectral Data
 
@@ -741,7 +741,7 @@ $$
 \tilde u_{\mathrm r}=e_t.
 $$
 
-The boost and the rotor are both the identity, with $\theta_{\mathrm{bst}}=0$ and $\theta_{\mathrm{axr}}=0$; the two axes are undefined.
+The boost and the rotor are both the identity, with $\theta_{\mathrm{bst}}=0$ and $\theta_{\mathrm{rot}}=0$; the two axes are undefined.
 
 #### The Logarithm
 
@@ -787,7 +787,7 @@ $$
 \tilde u_{\mathrm r}=-e_t.
 $$
 
-The boost is the identity, with $\theta_{\mathrm{bst}}=0$. The rotor is the central element $-e_t$, which is $\exp(\pi\vec u_{\mathrm r})$ for every invertible element axis; in the range $\theta_{\mathrm{axr}}\in[0,2\pi]$ the angle is $\theta_{\mathrm{axr}}=2\pi$ and the axis is undefined.
+The boost is the identity, with $\theta_{\mathrm{bst}}=0$. The rotor is the central element $-e_t$, which is $\exp(\pi\vec u_{\mathrm r})$ for every invertible element axis; in the range $\theta_{\mathrm{rot}}\in[0,2\pi]$ the angle is $\theta_{\mathrm{rot}}=2\pi$ and the axis is undefined.
 
 #### The Logarithm
 
@@ -833,7 +833,7 @@ $$
 \tilde u_{\mathrm r}=e_t.
 $$
 
-The word is pure scale and phase, with $\theta_{\mathrm{bst}}=0$ and $\theta_{\mathrm{axr}}=0$.
+The word is pure scale and phase, with $\theta_{\mathrm{bst}}=0$ and $\theta_{\mathrm{rot}}=0$.
 
 #### The Logarithm
 
@@ -894,12 +894,12 @@ $$
 and the rotor has
 
 $$
-\theta_{\mathrm{axr}}=\frac{\pi}{2},
+\theta_{\mathrm{rot}}=\frac{\pi}{2},
 \qquad
 \vec u_{\mathrm r}=\vec e_x.
 $$
 
-The axes are orthogonal: $c=0$. The scalar constraint is $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\sqrt2\cdot\frac{1}{\sqrt2}=1=\varepsilon$.
+The axes are orthogonal: $c=0$. The scalar constraint is $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\sqrt2\cdot\frac{1}{\sqrt2}=1=\varepsilon$.
 
 #### The Word
 
@@ -929,7 +929,7 @@ $$
 \delta=0.63997478.
 $$
 
-The formal exponent is not the logarithm: the cross term $i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ is present.
+The formal exponent is not the logarithm: the cross term $i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ is present.
 
 ### Case 13: The Second Jordan Element
 
@@ -979,7 +979,7 @@ $$
 and the rotor has
 
 $$
-\theta_{\mathrm{axr}}=\frac{\pi}{2},
+\theta_{\mathrm{rot}}=\frac{\pi}{2},
 \qquad
 \vec u_{\mathrm r}=\vec e_y.
 $$
@@ -1067,18 +1067,18 @@ $$
 and the rotor has
 
 $$
-\theta_{\mathrm{axr}}=\arccos\frac13=1.230959417,
+\theta_{\mathrm{rot}}=\arccos\frac13=1.230959417,
 \qquad
 \vec u_{\mathrm r}=\frac{\vec e_x+\vec e_y}{\sqrt2}.
 $$
 
-The axes are orthogonal: $c=0$. The scalar constraint is $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\sqrt{1.5}\cdot\sqrt{2/3}=1$.
+The axes are orthogonal: $c=0$. The scalar constraint is $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\sqrt{1.5}\cdot\sqrt{2/3}=1$.
 
 #### The Word
 
 $$
 \tilde Q=(1+i)\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\frac{-\vec e_x+\vec e_y+\vec e_z}{\sqrt3}\Bigr)
-\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\frac{\vec e_x+\vec e_y}{\sqrt2}\Bigr).
+\exp\Bigl(\frac{\theta_{\mathrm{rot}}}{2}\frac{\vec e_x+\vec e_y}{\sqrt2}\Bigr).
 $$
 
 #### The Exact Logarithm
@@ -1143,7 +1143,7 @@ $$
 The boost is the one of case 12, with $\theta_{\mathrm{bst}}=1.762747174$ and the same axis. The rotor has
 
 $$
-\theta_{\mathrm{axr}}=\frac{3\pi}{2},
+\theta_{\mathrm{rot}}=\frac{3\pi}{2},
 \qquad
 \vec u_{\mathrm r}=-\vec e_x.
 $$
@@ -1224,7 +1224,7 @@ $$
 \qquad
 \vec u_{\mathrm b}=\frac{\vec e_y+\vec e_z}{\sqrt2},
 \qquad
-\theta_{\mathrm{axr}}=\frac{\pi}{2},
+\theta_{\mathrm{rot}}=\frac{\pi}{2},
 \qquad
 \vec u_{\mathrm r}=\vec e_x.
 $$
@@ -1254,7 +1254,7 @@ The defect is twice the defect of case 12, because the exponential of the centra
 
 ### The Normal Cases
 
-| Case | Element | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{axr}}$ | Axes | Defect |
+| Case | Element | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{rot}}$ | Axes | Defect |
 |---|---|---|---|---|---|
 | 1 | $\vec e_x$ | $0$ | $\pi$ | undefined, $\vec e_x$ | $0$ |
 | 2 | $\sqrt2e_t+i\vec e_x$ | $2\ln(1+\sqrt2)$ | $0$ | $\vec e_x$, undefined | $0$ |
@@ -1263,11 +1263,11 @@ The defect is twice the defect of case 12, because the exponential of the centra
 | 7 | $(1+i)(e_t+\vec e_x)$ | $0$ | $\frac{\pi}{2}$ | undefined, $\vec e_x$ | $0$ |
 | 8 | $\vec e_x+\vec e_y$ | $0$ | $\pi$ | undefined, $\frac{\vec e_x+\vec e_y}{\sqrt2}$ | $0$ |
 
-In every normal case the formal exponent is a logarithm, the axes coincide when both are defined, and the eigenvalues of the unit factor are $e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$.
+In every normal case the formal exponent is a logarithm, the axes coincide when both are defined, and the eigenvalues of the unit factor are $e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{rot}}/2}$.
 
 ### The Non-Normal Cases
 
-| Case | Element | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{axr}}$ | $c$ | $\theta_{\mathrm{bst},\mathrm{spec}}$ | $\theta_{\mathrm{spec}}$ | Defect |
+| Case | Element | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{rot}}$ | $c$ | $\theta_{\mathrm{bst},\mathrm{spec}}$ | $\theta_{\mathrm{spec}}$ | Defect |
 |---|---|---|---|---|---|---|---|
 | 5 | $1-\frac{i}{2}+\frac{1+i}{\sqrt2}\vec e_x+\frac{1}{\sqrt2}\vec e_y+\frac{i}{2}\vec e_z$ | $1.7627$ | $1.5708$ | $0.7071$ | $1.4657$ | $1.3498$ | $0.5000$ |
 | 6 | $(1+i)(e_t+\vec e_x)+\vec e_y+\frac12\vec e_z$ | $0.6968$ | $1.7436$ | $-0.3830$ | $0.2820$ | $1.6564$ | $0.4222$ |
@@ -1287,11 +1287,11 @@ The two columns $\theta_{\mathrm{bst},\mathrm{spec}},\theta_{\mathrm{spec}}$ are
 | 7 | $e^{i\pi/4}$ | $e^{-i\pi/4}$ | $1$ | $\frac{\pi}{4}$ |
 | 8 | $i$ | $-i$ | $1$ | $\frac{\pi}{2}$ |
 
-The table is the numerical form of the spectral reading. In cases 1 to 4, 7 and 8 the moduli and arguments are $e^{\mp\theta_{\mathrm{bst}}/2}$ and $\pm\theta_{\mathrm{axr}}/2$. In cases 5 and 6 they are not.
+The table is the numerical form of the spectral reading. In cases 1 to 4, 7 and 8 the moduli and arguments are $e^{\mp\theta_{\mathrm{bst}}/2}$ and $\pm\theta_{\mathrm{rot}}/2$. In cases 5 and 6 they are not.
 
 ### The Scalar Line
 
-| Case | $\tilde Q$ | $Q_t$ | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | $\varepsilon$ | $\theta_{\mathrm{axr}}$ | $\operatorname{Log}\tilde Q$ | $\delta$ |
+| Case | $\tilde Q$ | $Q_t$ | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | $\varepsilon$ | $\theta_{\mathrm{rot}}$ | $\operatorname{Log}\tilde Q$ | $\delta$ |
 |---|---|---|---|---|---|---|---|
 | 9| $e_t$ | $1$ | $1$ | $+1$ | $0$ | $0$ | $0$ |
 | 10| $-2e_t$ | $-2$ | $2$ | $-1$ | $2\pi$ | $\ln2+i\pi$ | $0$ |
@@ -1301,7 +1301,7 @@ The scalar line is the normal locus of the sector. The rotor is central, the boo
 
 ### The Jordan Part
 
-| Case | $Q_t$ | $\varepsilon$ | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{axr}}$ | $\vec u_{\mathrm b}$ | $\vec u_{\mathrm r}$ | $\delta$ |
+| Case | $Q_t$ | $\varepsilon$ | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{rot}}$ | $\vec u_{\mathrm b}$ | $\vec u_{\mathrm r}$ | $\delta$ |
 |---|---|---|---|---|---|---|---|
 | 12| $1$ | $+1$ | $1.762747$ | $\frac{\pi}{2}$ | $\frac{\vec e_y+\vec e_z}{\sqrt2}$ | $\vec e_x$ | $0.639975$ |
 | 13| $1$ | $+1$ | $1.762747$ | $\frac{\pi}{2}$ | $\vec e_x$ | $\vec e_y$ | $0.707107$ |
@@ -1312,12 +1312,12 @@ The scalar line is the normal locus of the sector. The rotor is central, the boo
 In every Jordan case $c=0$, the axes are orthogonal, and the rapidity is a function of the angle:
 
 $$
-\lvert\cos\frac{\theta_{\mathrm{axr}}}{2}\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{bst}}}{2}}.
+\lvert\cos\frac{\theta_{\mathrm{rot}}}{2}\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{bst}}}{2}}.
 $$
 
 ### The Constraints
 
-| Case | $(\tilde U-\varepsilon e_t)^2$ | $\vec\Pi_{\mathrm{nil}}^2$ | $c$ | $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}$ |
+| Case | $(\tilde U-\varepsilon e_t)^2$ | $\vec\Pi_{\mathrm{nil}}^2$ | $c$ | $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}$ |
 |---|---|---|---|---|
 | 9| $0$ | $0$ | -- | $1$ |
 | 10| $0$ | $0$ | -- | $-1$ |
@@ -1377,7 +1377,7 @@ The scalar line has zero defect, because the formal exponent is a logarithm ther
 
 ### The Word Data
 
-| Case | $\varrho$ | $\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{bst}}$ | $\vec u_{\mathrm b}$ | $\theta_{\mathrm{axr}}$ | $\vec u_{\mathrm r}$ |
+| Case | $\varrho$ | $\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{bst}}$ | $\vec u_{\mathrm b}$ | $\theta_{\mathrm{rot}}$ | $\vec u_{\mathrm r}$ |
 |---|---|---|---|---|---|---|
 | 1 | $1$ | $0$ | $0$ | -- | $\pi$ | $\vec e_x$ |
 | 2 | $1$ | $0$ | $1.762747174$ | $\vec e_x$ | $0$ | -- |
@@ -1391,7 +1391,7 @@ The scalar line has zero defect, because the formal exponent is a logarithm ther
 ### What the Examples Show
 
 - The word exists in every case, with $N\neq0$ and $B^2\neq0$.
-- In the normal cases the axes coincide when both are defined, the word is a single exponential, the formal exponent is the logarithm, and the spectrum gives the two angles by $\theta_{\mathrm{bst}}=\ln\lvert\mu_-/\mu_+\rvert$ and $\theta_{\mathrm{axr}}=2\arg\mu_+$.
+- In the normal cases the axes coincide when both are defined, the word is a single exponential, the formal exponent is the logarithm, and the spectrum gives the two angles by $\theta_{\mathrm{bst}}=\ln\lvert\mu_-/\mu_+\rvert$ and $\theta_{\mathrm{rot}}=2\arg\mu_+$.
 - In the non-normal cases the axes are not the eigenlines, the formal exponent is not the logarithm, the defect is positive, and the spectrum does not give the two angles. The gap is visible in the table: $1.4657$ against $1.7627$ in case 5, and $0.2820$ against $0.6968$ in case 6.
 - The two factors commute with the element exactly in the normal cases; the norm of the commutator is zero there and $1.41$ and $0.954$ in the two non-normal cases.
 - The eigenvalues of the unit factor are the same function of $U_t$ in all cases; what changes is whether the word's angles can be read from them.
@@ -1411,7 +1411,7 @@ The scalar line has zero defect, because the formal exponent is a logarithm ther
 
 ### The Word Data on the Wall
 
-| Case | $\varrho$ | $\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{axr}}$ | $\vec u_{\mathrm b}$ | $\vec u_{\mathrm r}$ | $c$ |
+| Case | $\varrho$ | $\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{rot}}$ | $\vec u_{\mathrm b}$ | $\vec u_{\mathrm r}$ | $c$ |
 |---|---|---|---|---|---|---|---|
 | 9| $1$ | $0$ | $0$ | $0$ | -- | -- | -- |
 | 10| $2$ | $0$ | $0$ | $2\pi$ | -- | -- | -- |
@@ -1426,9 +1426,9 @@ The scalar line has zero defect, because the formal exponent is a logarithm ther
 
 - Every case has $B^2=0$ and $N\neq0$, and every element is $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^2=0$.
 - The unit factor is $\pm(e_t+\vec\Pi_{\mathrm{nil}})$: its scalar part is $\pm1$ and its square is the identity on the scalar line, a nontrivial unipotent on the Jordan part.
-- On the Jordan part the axes are orthogonal, $c=0$, and the rapidity is tied to the rotor angle by $|\cos\frac{\theta_{\mathrm{axr}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$.
+- On the Jordan part the axes are orthogonal, $c=0$, and the rapidity is tied to the rotor angle by $|\cos\frac{\theta_{\mathrm{rot}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$.
 - The exact logarithm is $\log Q_t+\vec\Pi_{\mathrm{nil}}$, with no series and no correction. The scalar logarithm carries the sign and the phase; the nilpotent part is fixed.
-- The formal exponent is a logarithm on the scalar line and not on the Jordan part. The defect is the cross term $i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ plus the nonlinear terms.
+- The formal exponent is a logarithm on the scalar line and not on the Jordan part. The defect is the cross term $i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ plus the nonlinear terms.
 - The defect scales with the element: case 16 is twice case 12, and its defect is twice as large.
 
 ## Summary of Notation
@@ -1444,7 +1444,7 @@ The scalar line has zero defect, because the formal exponent is a logarithm ther
 | $\tilde U_{\mathrm b}$ | the Hermitian positive factor |
 | $\tilde u_{\mathrm r}$ | the rotor |
 | $\theta_{\mathrm{bst}},\vec u_{\mathrm b}$ | the rapidity and the boost axis |
-| $\theta_{\mathrm{axr}},\vec u_{\mathrm r}$ | the rotor angle and the rotor axis |
+| $\theta_{\mathrm{rot}},\vec u_{\mathrm r}$ | the rotor angle and the rotor axis |
 | $c$ | the cosine between the axes |
 | $\lambda_\pm$ | the eigenvalues of $\tilde Q$ |
 | $\vec{Ζ}$ | the root of one, $-i\vec Q/B$ |

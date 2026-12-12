@@ -169,7 +169,7 @@ An exponent may be a sum of such angles, a difference, or a fixed multiple. What
 | $\theta_{\mathrm{cph}}$ | $Ϙ\,2\pi \Gamma$, the representative function | the charge and the representative function are real |
 | $\theta_{\mathrm{pwt}}$ | $\omega r'_t$ | a monochromatic frequency is real |
 | $\theta_{\mathrm{dua}}$ | the duality angle, $\vec N\mapsto\exp(-i\theta_{\mathrm{dua}})\vec N$ | $\vec E+i\,\vec B$ is complex and the angle is its argument |
-| $\theta_{\mathrm{axr}}$ | the axial phase, $G_N=\sigma\exp(i\theta_{\mathrm{cen}})+\bar\sigma\exp(i\theta_{\mathrm{axr}})$ | the two values are unit complex numbers |
+| $\theta_{\mathrm{axi}}$ | the axial phase, $G_N=\sigma\exp(i\theta_{\mathrm{cen}})+\bar\sigma\exp(i\theta_{\mathrm{axi}})$ | the two values are unit complex numbers |
 | $\theta_{\mathrm{vac}}$ | the vacuum angle, coefficient of the topological charge | the charge is an integer |
 | $\theta_{\mathrm{phs}}$ | $2\pi S_{\tilde\Xi}$, the phase of a spinor field | the action of the field over $\frac{1}{2\pi}$ |
 | $\theta_{\mathrm{azm}}$ | the azimuth on the polarization sphere or about an axis | an azimuth is an angle of a sphere or a circle |

@@ -57,7 +57,7 @@ The mapping is a table, and every row is a comparison of what a bilinear reads.
 | $v_{\imath}$, the unit four-velocity | $\tilde U_{\Psi,\mathrm b}$, the Hermitian boost | identity |
 | $w_{\imath}$, the unit spin vector | $\tilde u_{\mathrm r}$, the real rotor | identity |
 | $\nu_{\imath}$, the momentum | $\tilde\Upsilon_{\imath}/\nu_m$, the phase gradient in units of the mass wave number | reading, with a qualifier |
-| $\theta$, the internal angle | $\theta_{\mathrm{axr}}$, the rotor angle | forced by the count, given the first four rows |
+| $\theta$, the internal angle | $\theta_{\mathrm{rot}}$, the rotor angle | forced by the count, given the first four rows |
 
 Two of the rows carry a unit as well as a comparison, and the momentum row is one of them. Takabayasi defines $2\pi\nu_{\imath}=p_{\imath}/m$, a momentum divided by a mass, so his $\nu_{\imath}$ is dimensionless. The word's momentum is the phase gradient, an inverse length. The ratio between them is the mass wave number $\nu_m=m$, so the row reads $\nu_{\imath}=\tilde\Upsilon_{\imath}/\nu_m$ and a table that equates the two loses the $\frac{1}{2\pi}$. His source also divides out the speed of light, as this article does in the original Planck units, and that is why his $v_{\imath}$ is the corpus's $\tilde V_{\Phi}$ and his $\rho$ the corpus's $\rho_{\mathrm{num}}$: the velocity's norm is $-1$ in both displays.
 
@@ -65,7 +65,7 @@ The first three rows are identities and they are the corpus's own statements. Th
 
 ### Why the count forces the fifth row
 
-The count argument is short and it is the strongest part of the comparison. The count closes twice over. The word has $1+1+3+3=8$ parameters: the scale one, the phase one, the boost three, the rotor three. Takabayasi's list has $1+1+3+2+1=8$ effective functions: density one, momentum one, velocity three, spin two, angle one, the momentum counting once because his second subsidiary condition fixes its curl. Four buckets are matched by the first four rows — the scale against the density, the phase against the momentum, the boost's three against the velocity's three, and two of the rotor's three against the spin's two. **The only unmatched pair is the rotor's third parameter and Takabayasi's angle, and there is nothing else on either side.** The identification of $\theta$ with $\theta_{\mathrm{axr}}$ is therefore forced by the count and not chosen, once the first four rows are granted.
+The count argument is short and it is the strongest part of the comparison. The count closes twice over. The word has $1+1+3+3=8$ parameters: the scale one, the phase one, the boost three, the rotor three. Takabayasi's list has $1+1+3+2+1=8$ effective functions: density one, momentum one, velocity three, spin two, angle one, the momentum counting once because his second subsidiary condition fixes its curl. Four buckets are matched by the first four rows — the scale against the density, the phase against the momentum, the boost's three against the velocity's three, and two of the rotor's three against the spin's two. **The only unmatched pair is the rotor's third parameter and Takabayasi's angle, and there is nothing else on either side.** The identification of $\theta$ with $\theta_{\mathrm{rot}}$ is therefore forced by the count and not chosen, once the first four rows are granted.
 
 Two further arguments support the identification, and neither is a computation.
 
@@ -77,7 +77,7 @@ A chiral rotation of the field is a right multiplication by the rotor $e^{\alpha
 
 The mass term is not part of it. $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ depends on the boost and on nothing else, so the mass does not couple the rotor angle; what the mass does is make the chiral rotation a broken symmetry rather than an exact one, which is a statement about the equation and not about which factor carries the angle.
 
-What the identification is not. It is not a theorem. Nothing in the corpus computes $\theta$ from $\theta_{\mathrm{axr}}$ in a given solution, and the two are defined in different ways: his as the argument of a bilinear ratio, the corpus's as a parameter of the complete polar decomposition. What the count and the two further arguments establish is that the identification is the only consistent assignment. A reader may hold that and still want the explicit computation, and it is not in this corpus.
+What the identification is not. It is not a theorem. Nothing in the corpus computes $\theta$ from $\theta_{\mathrm{rot}}$ in a given solution, and the two are defined in different ways: his as the argument of a bilinear ratio, the corpus's as a parameter of the complete polar decomposition. What the count and the two further arguments establish is that the identification is the only consistent assignment. A reader may hold that and still want the explicit computation, and it is not in this corpus.
 
 ### The qualifier on the fourth row
 
@@ -119,7 +119,7 @@ Both formulations separate the current from the spin, and both separate them the
 | object | Takabayasi | polar word |
 | --- | --- | --- |
 | current | $\rho v_{\imath}$ | $\rho_{\mathrm{num}}\tilde V_{\Phi}$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ |
-| spin density | $\rho w_{\imath}$ | $\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ |
+| spin density | $\rho w_{\imath}$ | $\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ |
 | what neither reads | $\theta$ | $\theta_{\mathrm{pha}}$ |
 
 The separation is the same and the reason is not. In the tensor formulation the current and the spin are different bilinears, and the separation is a fact about which bilinear is which. In the word the current reads the Hermitian factor and the spin reads the real-unitary factor, and the separation is a consequence of the four factors being of different types. **The word explains the separation and does not merely record it.**
@@ -297,7 +297,7 @@ No experiment separates the two formulations. What separates them is the origin 
 | $\varrho$, $\rho_{\mathrm{num}}=\varrho^{2}$ | Scale; proper density |
 | $\theta_{\mathrm{pha}}$ | Angle of the word; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ |
 | $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | Rapidity and unit axis of the boost |
-| $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | Angle and unit axis of the rotor |
+| $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | Angle and unit axis of the rotor |
 | $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive boost factor |
 | $\tilde u_{\mathrm r}$ | Real unit rotor factor |
 | $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ | The frame factor; the four-vector factor |

@@ -12,13 +12,13 @@
 $G=SL_2(\mathbb{C})$ has the minimal parabolic subgroup
 
 $$
-B=MAN,\qquad M=\bigl\{\operatorname{diag}(e^{i\theta_{\mathrm{axr}}/2},e^{-i\theta_{\mathrm{axr}}/2})\bigr\},\quad A=\bigl\{\operatorname{diag}(e^{\theta_{\mathrm{rap}}/2},e^{-\theta_{\mathrm{rap}}/2})\bigr\},\quad N=\bigl\{\begin{pmatrix}1&z\\0&1\end{pmatrix}\bigr\},
+B=MAN,\qquad M=\bigl\{\operatorname{diag}(e^{i\theta_{\mathrm{rot}}/2},e^{-i\theta_{\mathrm{rot}}/2})\bigr\},\quad A=\bigl\{\operatorname{diag}(e^{\theta_{\mathrm{rap}}/2},e^{-\theta_{\mathrm{rap}}/2})\bigr\},\quad N=\bigl\{\begin{pmatrix}1&z\\0&1\end{pmatrix}\bigr\},
 $$
 
 with $M$ compact, $A$ the boost and $N$ the null translations; the quotient $G/B$ is the sky, $\mathbb{CP}^{1}$. A character of $B$ is fixed by two data,
 
 $$
-\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}\bigl(m(\theta_{\mathrm{axr}})a(\theta_{\mathrm{rap}})n\bigr)=e^{in_{\mathrm{par}}\theta_{\mathrm{axr}}}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}},\qquad n_{\mathrm{par}}\in\tfrac12\mathbb{Z},\quad \digamma_{\mathrm{par}}\in\mathbb{C},
+\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}\bigl(m(\theta_{\mathrm{rot}})a(\theta_{\mathrm{rap}})n\bigr)=e^{in_{\mathrm{par}}\theta_{\mathrm{rot}}}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}},\qquad n_{\mathrm{par}}\in\tfrac12\mathbb{Z},\quad \digamma_{\mathrm{par}}\in\mathbb{C},
 $$
 
 and the induced representation $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}=\operatorname{Ind}_B^G\chi$ acts on sections of a line bundle over the sky, $\digamma_{\mathrm{par}}$ being the exponent, the weight with which the boost subgroup rescales the fibre.

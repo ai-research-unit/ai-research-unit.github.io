@@ -42,18 +42,18 @@ $$
 
 ### The Trace
 
-The trace of a representation is its **character**, and on the maximal torus — a rotation by $\theta_{\mathrm{axr}}$ about an axis and a boost of rapidity $\theta_{\mathrm{rap}}$ along it — it factorises:
+The trace of a representation is its **character**, and on the maximal torus — a rotation by $\theta_{\mathrm{rot}}$ about an axis and a boost of rapidity $\theta_{\mathrm{rap}}$ along it — it factorises:
 
 $$
-\chi_{j_1,j_2}(\theta_{\mathrm{axr}},\theta_{\mathrm{rap}})
-=\frac{\sin\bigl((j_1+1)(\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2\bigr)}
+\chi_{j_1,j_2}(\theta_{\mathrm{rot}},\theta_{\mathrm{rap}})
+=\frac{\sin\bigl((j_1+1)(\theta_{\mathrm{rot}}-i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{rot}}-i\theta_{\mathrm{rap}})/2\bigr)}
 \cdot
-\frac{\sin\bigl((j_2+1)(\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2\bigr)} .
+\frac{\sin\bigl((j_2+1)(\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2\bigr)} .
 $$
 
-The two factors are the same function of the two conjugate complex parameters $\theta_{\mathrm{axr}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the $SU(2)$ character $\frac{\sin((j_i+1)\theta_{\mathrm{axr}}/2)}{\sin(\theta_{\mathrm{axr}}/2)}$, bounded and periodic; at $\theta_{\mathrm{axr}}=0$ both become hyperbolic, $\frac{\sinh((j_i+1)\theta_{\mathrm{rap}}/2)}{\sinh(\theta_{\mathrm{rap}}/2)}$, and **unbounded** in $\theta_{\mathrm{rap}}$. That unboundedness is the whole content of the next two sections.
+The two factors are the same function of the two conjugate complex parameters $\theta_{\mathrm{rot}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the $SU(2)$ character $\frac{\sin((j_i+1)\theta_{\mathrm{rot}}/2)}{\sin(\theta_{\mathrm{rot}}/2)}$, bounded and periodic; at $\theta_{\mathrm{rot}}=0$ both become hyperbolic, $\frac{\sinh((j_i+1)\theta_{\mathrm{rap}}/2)}{\sinh(\theta_{\mathrm{rap}}/2)}$, and **unbounded** in $\theta_{\mathrm{rap}}$. That unboundedness is the whole content of the next two sections.
 
-Writing the formula with a compact factor of argument $\theta_{\mathrm{axr}}$ and a hyperbolic factor of argument $\theta_{\mathrm{rap}}$ — which is a common shortcut in the literature — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.
+Writing the formula with a compact factor of argument $\theta_{\mathrm{rot}}$ and a hyperbolic factor of argument $\theta_{\mathrm{rap}}$ — which is a common shortcut in the literature — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.
 
 ## The General Representation
 
@@ -75,7 +75,7 @@ This single number is the defect defined below, and everything about the non-uni
 
 ### The Verification
 
-The statements are checked against explicit matrices. For $(1,1)$, the four-vector representation built as the congruence action on Hermitian matrices, the boost of rapidity $1.1$ has eigenvalues $e^{1.1}$, $e^{-1.1}$, $1$, $1$ and trace $2+2\cosh1.1=5.337037$, against the character formula's $5.337037$; with a rotation of $0.7$ about the same axis added, the trace is $2\cos0.7+2\cosh1.1=4.866721$, again matched to ten digits. For $(2,0)$, the symmetric square of the defining representation, the boost eigenvalues are $e^{1.1}$, $1$, $e^{-1.1}$ and the character is $1+2\cosh1.1=4.337037$, again exact. For $(1,0)$, the defining representation itself, the character is $2\cosh0.55=2.310203$. The rotation characters agree with $1+2\cos\theta_{\mathrm{axr}}$ and $2\cos(\theta_{\mathrm{axr}}/2)$ respectively.
+The statements are checked against explicit matrices. For $(1,1)$, the four-vector representation built as the congruence action on Hermitian matrices, the boost of rapidity $1.1$ has eigenvalues $e^{1.1}$, $e^{-1.1}$, $1$, $1$ and trace $2+2\cosh1.1=5.337037$, against the character formula's $5.337037$; with a rotation of $0.7$ about the same axis added, the trace is $2\cos0.7+2\cosh1.1=4.866721$, again matched to ten digits. For $(2,0)$, the symmetric square of the defining representation, the boost eigenvalues are $e^{1.1}$, $1$, $e^{-1.1}$ and the character is $1+2\cosh1.1=4.337037$, again exact. For $(1,0)$, the defining representation itself, the character is $2\cosh0.55=2.310203$. The rotation characters agree with $1+2\cos\theta_{\mathrm{rot}}$ and $2\cos(\theta_{\mathrm{rot}}/2)$ respectively.
 
 ## Why Unitarity Fails
 
@@ -191,7 +191,7 @@ The centre $\{\pm I\}$ of the double cover acts on $(m,n)$ as $(-1)^{j_1+j_2}$. 
 
 ## Summary
 
-The finite-dimensional representations of the Lorentz algebra are labelled $(\tfrac{j_1}{2},\tfrac{j_2}{2})$, of dimension $(j_1+1)(j_2+1)$, with character $\chi=\frac{\sin((j_1+1)(\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2)}{\sin((\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2)}\frac{\sin((j_2+1)(\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2)}{\sin((\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2)}$ on the torus. The boost's eigenvalues are the differences of the two weights and the largest is $\tfrac12(j_1+j_2)$, so under a boost the representation's norm grows like $e^{\frac12(j_1+j_2)\theta_{\mathrm{rap}}}$. That growth is the unitarity defect, and it forbids a positive-definite invariant form for every representation except the scalar. Invariant Hermitian forms exist exactly for the self-conjugate labels $m=n$, and they are indefinite whenever nontrivial; the four-vector's is the Minkowski form, whose single negative sign is the geometry of spacetime rather than a flaw.
+The finite-dimensional representations of the Lorentz algebra are labelled $(\tfrac{j_1}{2},\tfrac{j_2}{2})$, of dimension $(j_1+1)(j_2+1)$, with character $\chi=\frac{\sin((j_1+1)(\theta_{\mathrm{rot}}-i\theta_{\mathrm{rap}})/2)}{\sin((\theta_{\mathrm{rot}}-i\theta_{\mathrm{rap}})/2)}\frac{\sin((j_2+1)(\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2)}{\sin((\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2)}$ on the torus. The boost's eigenvalues are the differences of the two weights and the largest is $\tfrac12(j_1+j_2)$, so under a boost the representation's norm grows like $e^{\frac12(j_1+j_2)\theta_{\mathrm{rap}}}$. That growth is the unitarity defect, and it forbids a positive-definite invariant form for every representation except the scalar. Invariant Hermitian forms exist exactly for the self-conjugate labels $m=n$, and they are indefinite whenever nontrivial; the four-vector's is the Minkowski form, whose single negative sign is the geometry of spacetime rather than a flaw.
 
 ## Summary of Notation
 
@@ -199,7 +199,7 @@ The finite-dimensional representations of the Lorentz algebra are labelled $(\tf
 |---|---|
 | $(\tfrac{j_1}{2},\tfrac{j_2}{2})$, $(m,n)$ | the finite-dimensional labels |
 | $\chi_{j_1,j_2}$ | the character, the trace of the representation |
-| $\theta_{\mathrm{axr}}$ | the rotation angle of the torus element |
+| $\theta_{\mathrm{rot}}$ | the rotation angle of the torus element |
 | $\theta_{\mathrm{rap}}$ | the boost rapidity of the torus element |
 | $d=\tfrac12(j_1+j_2)$ | the unitarity defect |
 | self-conjugate | $m=n$, so that $\overline{(m,n)}\cong(m,n)$ |
