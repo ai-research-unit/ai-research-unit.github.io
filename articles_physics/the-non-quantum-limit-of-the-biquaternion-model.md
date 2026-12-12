@@ -35,12 +35,12 @@ The three rows do not agree, and that is the argument. The third is the classica
 
 At fixed wavelength it does not even leave the other family. On shell $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$, so $\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\gamma\beta$ and $\frac{2\pi\nu_t^{\prime}}{2\pi\nu_m}=\gamma$. Send $\varepsilon_{\mathrm{cls}}\to0$ at fixed $\nu_{\Phi}$: both tend to zero and to one, and the triangle collapses onto the mass side.
 
-| the mass | $\nu_m$ | $\gamma$ | $\beta$ |
+| the mass | $\nu_m$ | $\gamma=\cosh\theta_{\mathrm{rap}}$ | $\beta=\tanh\theta_{\mathrm{rap}}$ |
 |---|---|---|---|
 | $m_e$ | $1.049\times10^{-22}$ | $1.00005$ | $1.000\times10^{-2}$ |
 | one hundred electron masses | $1.049\times10^{-20}$ | $1.000000005$ | $1.000\times10^{-4}$ |
 
-The collapse is the rest frame, $\beta\to0$ at fixed $\nu_{\Phi}$. That is a member of the $\beta$ family, not a second limit. The naive $\varepsilon_{\mathrm{cls}}\to0$ returns a kinematic limit inside the family the companion article already owns.
+The collapse is the rest frame, $\beta\to0$ at fixed $\nu_{\Phi}$, that is $\theta_{\mathrm{rap}}\to0$; in the limit the rapidity and the speed ratio coincide to first order, $\theta_{\mathrm{rap}}=\beta+\beta^{3}/3+\cdots$, so the non-relativistic articles may keep $\beta$ and state the approximation rather than print the angle. That is a member of the $\beta$ family, not a second limit. The naive $\varepsilon_{\mathrm{cls}}\to0$ returns a kinematic limit inside the family the companion article already owns.
 
 ## The Criterion, and What It Is Not
 

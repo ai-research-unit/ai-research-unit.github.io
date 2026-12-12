@@ -200,10 +200,12 @@ $$
 where $\vec v$ is the ordinary three-velocity of the particle and
 
 $$
-\gamma = \frac{1}{\sqrt{1 - \vec v^2}}
+\gamma = \frac{1}{\sqrt{1 - \vec v^2}} = \cosh\theta_{\mathrm{rap}},
+\qquad
+\vec v = \tanh\theta_{\mathrm{rap}}\,\hat n ,
 $$
 
-is the Lorentz factor. The four-velocity satisfies the **normalization condition**
+is the Lorentz factor. The parameter of the boost is the rapidity, $\beta=\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$, so the same four-velocity is $\tilde{V}_{\Phi}=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n$; the speed and the factor are its readings. The four-velocity satisfies the **normalization condition**
 
 $$
 \tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = \gamma^2\big(-1 + \vec v^2\big) = -1.
@@ -589,7 +591,8 @@ The biquaternion framework provides a compact and unified language for the Maxwe
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ | The idempotents derived from the frame's third unit; right multiplication by them returns the two parts, and they are not what defines the letters |
 | $\gamma_5$ | The fifth basis operator of the frame, the chirality basis operator; its array is printed in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* |
 | $\vec v$ | Particle three-velocity |
-| $\gamma = 1/\sqrt{1 - \vec v^2}$ | Lorentz factor |
+| $\gamma = 1/\sqrt{1 - \vec v^2} = \cosh\theta_{\mathrm{rap}}$ | Lorentz factor, the reading of the rapidity |
+| $\theta_{\mathrm{rap}}$, $\beta=\tanh\theta_{\mathrm{rap}}$ | Rapidity; $\gamma\beta=\sinh\theta_{\mathrm{rap}}$ |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position biquaternion |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity biquaternion |
 | $\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi}$ | Four-momentum biquaternion; the shell is $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}$ |

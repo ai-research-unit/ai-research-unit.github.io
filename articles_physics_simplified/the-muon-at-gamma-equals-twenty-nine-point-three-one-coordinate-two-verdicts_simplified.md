@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** A muon in a storage ring at $\gamma=29.3$ has $v=0.99942$. The same particle that supplies a precision test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner. The corner's availability is a property of the process, not of the carrier.
+**Claim.** A muon in a storage ring at $\gamma=29.3$ has $v=0.99942$, and the one coordinate in which both numbers are a single parameter is the rapidity, $\theta_{\mathrm{rap}}=\operatorname{arcosh}\gamma=\operatorname{artanh}v=4.070$ to the printed digits ($\operatorname{arcosh}29.3=4.070$ against $\operatorname{artanh}0.99942=4.073$, the gap being the rounding of the two measured numbers). The same particle that supplies a precision test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner. The corner's availability is a property of the process, not of the carrier.
 
 $$
 \boxed{\;
@@ -13,7 +13,9 @@ v=0.99942,
 \qquad
 1-v=5.8\times10^{-4},
 \qquad
-\frac{p}{m_\mu}=29.28
+\frac{p}{m_\mu}=29.28,
+\qquad
+\theta_{\mathrm{rap}}=\operatorname{arcosh}29.3=4.070
 \;}
 $$
 

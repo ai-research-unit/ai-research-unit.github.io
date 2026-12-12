@@ -152,7 +152,7 @@ The electron at $\beta=0.01$. $2\pi\nu_m=1.049\times10^{-22}$, $\frac{1}{2\pi\nu
 
 | quantity | relativistic | Newtonian | ratio, Newtonian to relativistic |
 |---|---|---|---|
-| the velocity from the flow | $\vec p/E$ | $\vec p/m$ | $\gamma=1.00005$ |
+| the velocity from the flow | $\vec p/E$ | $\vec p/m$ | $\gamma=1.00005$, $\theta_{\mathrm{rap}}=0.010$ |
 | the kinetic energy | $E-m$ | $\lvert\vec p\rvert^{2}/2m$ | $\frac{\gamma+1}{2}=1.000025$ |
 
 The first row is exact at every $\beta$, since $\vec p/E=\gamma m\vec v/(\gamma m)=\vec v$. The second is exact as a ratio, $\frac{\lvert\vec p\rvert^{2}/2m}{E-m}=\frac{\gamma+1}{2}$, and the Newtonian value is high by $\frac{\gamma-1}{2}=2.5\times10^{-5}$.

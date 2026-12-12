@@ -8,12 +8,15 @@
 The current is
 
 $$
-\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right),
+\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right)
+=s_{\mathrm{ent}}\left(\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n\right),
 \qquad
-\vec\beta_{\mathrm{vel}}=\vec v,
+\vec\beta_{\mathrm{vel}}=\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n,
 $$
 
-an element of the material sector with a real temporal coefficient and a real vector part, and the second law reads
+with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$; the second form is the current as the proper density times the four-velocity of the flow, and the $\gamma$ is the temporal coefficient read from the angle.
+
+It is also an element of the material sector with a real temporal coefficient and a real vector part, and the second law reads
 
 $$
 \mathrm{Sc}\left((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\right)\ge 0 .
@@ -29,7 +32,7 @@ What the current is not. It is not the entropy functional's gradient, and it is 
 
 ### The definition
 
-The entropy current is the proper entropy density carried along the flow, and the flow element supplies the direction. With the flow element of [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html), $\tilde V_\Phi=\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)$, and with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, the entropy current is the element
+The entropy current is the proper entropy density carried along the flow, and the flow element supplies the direction. With the flow element of [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html), $\tilde V_\Phi=\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n$, and with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, the entropy current is the element
 
 $$
 \tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right)
@@ -39,9 +42,9 @@ $$
 whose components, written low on the pattern of $\nu_{\Phi,\imath}$, are
 
 $$
-J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\,\gamma,
+J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\,\gamma=s_{\mathrm{ent}}\cosh\theta_{\mathrm{rap}},
 \qquad
-J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\,\gamma\,\beta_{\mathrm{vel},k}.
+J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\,\gamma\,\beta_{\mathrm{vel},k}=s_{\mathrm{ent}}\sinh\theta_{\mathrm{rap}}\,n_k.
 $$
 
 The temporal component is the density and the spatial ones are the flux, and the factor $i$ that the flow element carries has been dropped in passing from the flow to the current. That is the whole of the construction, and it is worth being explicit about why the factor is dropped: a displacement is imaginary in its temporal slot because the corpus measures imaginary time, while a *density* is a real number per unit proper volume and its temporal slot is real. The flow element and the current therefore differ by exactly one $i$, and that difference is what the Hermiticity declaration formalises.
@@ -221,7 +224,7 @@ The functional of [Coarse-Graining and the Biquaternion Entropy Functional](coar
 | $n_{\mathrm{num}}$, $\tilde J_{\Phi,\mathrm{num}}$ | Number density and particle current |
 | $\tilde V_\Phi$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $\vec\beta_{\mathrm{vel}}=\vec v$ | Dimensionless velocity |
-| $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}$ | Boost factor |
+| $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$, $\beta_{\mathrm{vel}}=\tanh\theta_{\mathrm{rap}}$ | Boost factor, read from the rapidity |
 | $\langle\ \rangle_{\natural}$ | Quaternionic norm, $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, a sum of squares |
 | $J_{\Phi,\mathrm{ent},t}^{2}-\lvert\vec J_{\Phi,\mathrm{ent}}\rvert^{2}$ | The contraction of the current with itself, the invariant this article uses |
 | $\tilde Q$, $Q_t$, $Q_{\imath}$ | A general element and its temporal and spatial coefficients |

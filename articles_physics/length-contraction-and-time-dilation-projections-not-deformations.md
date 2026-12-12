@@ -20,7 +20,7 @@ The article assumes *The Lorentz Transformation as a Biquaternionic Rotation* fo
 - **Length contraction**: a rod of proper length $L_0$ has length $L_0/\gamma$ in a frame in which it moves with speed $\beta$ along its axis.
 - **Time dilation**: a clock's proper interval $\Delta_\Phi\tau$ is observed as $\Delta t=\gamma\Delta_\Phi\tau$ in a frame in which it moves with speed $\beta$.
 
-Both use $\gamma=(1-\beta^{2})^{-1/2}$.
+Both use $\gamma=(1-\beta^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$, with $\beta=\tanh\theta_{\mathrm{rap}}$ the reading of the rapidity. In the parameter the same two formulae are $L=L_0/\cosh\theta_{\mathrm{rap}}=L_0\operatorname{sech}\theta_{\mathrm{rap}}$ and $\Delta t=\Delta_\Phi\tau\cosh\theta_{\mathrm{rap}}$: the square root disappears, and with it the branch at $\beta\to1$. The measured $\beta$ and the printed $\gamma$ stay in the tables; the rapidity is the parameter they are read against.
 
 ### The Formulae
 
@@ -237,7 +237,7 @@ A moving rod has coordinate length $L_0/\gamma$ and a moving clock has coordinat
 | symbol | meaning |
 |---|---|
 | $\beta$ | the speed |
-| $\gamma=(1-\beta^{2})^{-1/2}$ | the Lorentz factor |
+| $\gamma=(1-\beta^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | the Lorentz factor, read from the rapidity |
 | $L_0$, $L$ | proper and coordinate length |
 | $\Delta_\Phi\tau$, $\Delta t$ | proper and coordinate time |
 | $s^{2}=t^{2}-x^{2}$ | the interval |

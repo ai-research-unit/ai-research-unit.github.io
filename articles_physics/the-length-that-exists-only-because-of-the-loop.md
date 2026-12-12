@@ -135,7 +135,7 @@ neglecting the terms that produced it.
 
 **What the identity says.** In the parent the corner's parameter is identified with a boost's inverse Lorentz factor,
 $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$, on the scalars. That identification is what lets the short-wavelength corner be read as
-a kinematic corner: long probe wavelength, non-relativistic mode, the same small number on both sides.
+a kinematic corner: long probe wavelength, non-relativistic mode, the same small number on both sides. In the parameter it is $\varepsilon_{\mathrm{ad}}=\operatorname{csch}\theta_{\mathrm{rap}}$, one angle for the whole row, and the corner is its infinite-rapidity edge.
 
 **Why a rest frame is needed.** $\gamma$ and $\beta$ are defined relative to a frame in which the mode is at rest. A
 massless mode has no such frame: it moves at the limiting speed in every inertial frame, so there is no boost that would bring it to

@@ -612,7 +612,7 @@ Finally, the invariants classify the field into null, electric, magnetic, and ge
 | $\tilde{\Sigma}_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*} = W e_t + \tfrac{i}{c}\vec S$ | Energy–momentum biquaternion (Hermitian); $\langle\tilde{\Sigma}_{\Psi}\rangle_{\natural} = W^2 - \|\vec S\|^2/c^2$ |
 | $\tilde F_H, \tilde F_0$ | Amplitude and phase of the general polar decomposition, $\tilde F=\tilde F_H\tilde F_0$ |
 | $\tilde u_{\mathrm r}$ | Unit factor of the phase $\tilde F_0$, the polarization rotor |
-| $\gamma = 1/\sqrt{1-v^{2}}$ | Lorentz factor (a number, not an element of the algebra) |
+| $\gamma = 1/\sqrt{1-v^{2}}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor (a number, not an element of the algebra), read from the rapidity |
 | $\vec v$ | Boost velocity, speed $v=\lvert\vec v\rvert$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | The Hermitian form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | The plain form, the scalar part of the plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

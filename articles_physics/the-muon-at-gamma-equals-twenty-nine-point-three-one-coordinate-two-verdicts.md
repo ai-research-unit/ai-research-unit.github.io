@@ -9,7 +9,7 @@
 non-relativistic limit, corner 2. The same particle can test one corner and stand outside another. What decides
 whether a corner is available: the carrier, or the process the carrier is in?
 
-**The claim.** A muon in a storage ring at $\gamma=29.3$ has $v=0.99942$. The same particle that supplies a
+**The claim.** A muon in a storage ring at $\gamma=29.3$ has $v=0.99942$, and the coordinate in which both numbers are one is the rapidity, $\theta_{\mathrm{rap}}=\operatorname{arcosh}\gamma=\operatorname{artanh}v$. The printed $\gamma$ and $v$ are the measurements; the rapidity is the parameter they determine. The two readings agree to the printed digits and not past them: $\operatorname{arcosh}29.3=4.070$ and $\operatorname{artanh}0.99942=4.073$, the difference being the rounding of $\gamma$ to three digits and of $v$ to five. The same particle that supplies a
 precision test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner entirely. The
 corner's availability is a property of the process and not of the carrier, which is why an error bar quoted without
 its process is not an error bar.
@@ -24,7 +24,9 @@ v=0.99942,
 \qquad
 1-v=5.8\times10^{-4},
 \qquad
-\frac{p}{m_\mu}=29.28
+\frac{p}{m_\mu}=29.28,
+\qquad
+\theta_{\mathrm{rap}}=\operatorname{arcosh}29.3=4.070
 \;}
 $$
 
@@ -226,7 +228,8 @@ without its process is undefined. The one thing this article adds is that table 
 
 | symbol | meaning |
 |---|---|
-| $\gamma$ | the Lorentz factor, $29.3$ in the ring |
+| $\gamma$ | the Lorentz factor, $29.3$ in the ring; $\gamma=\cosh\theta_{\mathrm{rap}}$ |
+| $\theta_{\mathrm{rap}}$ | the rapidity, $\operatorname{arcosh}29.3=4.070$ in the ring |
 | $v$ | the velocity coordinate, $0.99942$ in the ring |
 | $p/m_\mu$ | the relativistic expansion parameter, $29.3$ |
 | $\alpha/\pi$ | the loop weight, $2.32\times10^{-3}$ |

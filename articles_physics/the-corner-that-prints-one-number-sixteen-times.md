@@ -151,7 +151,7 @@ printed nothing are different, and this article's subject is the first.
 **The identity.** On every component, $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=m/p=1/(\gamma\beta)$ holds. The
 identity is not weakened by the degeneracy: it is the same identity, evaluated at the same mass, sixteen times.
 So the corner still ties the adiabatic expansion to a velocity statement, and it still prints another corner's
-number.
+number. In the parameter the identity is $\varepsilon_{\mathrm{ad}}=\operatorname{csch}\theta_{\mathrm{rap}}$ on every component: one angle, sixteen times, and the small-$\varepsilon_{\mathrm{ad}}$ corner is $\theta_{\mathrm{rap}}\to\infty$.
 
 **The length.** The Compton wavelength $1/\mu_{\Xi}$ is a real length at $M_{\mathrm{VR}}$, and it is
 the unique tree length the scalar sector has here. In the parent the trace had a second, shorter length; the case

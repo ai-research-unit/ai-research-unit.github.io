@@ -592,7 +592,7 @@ The construction is explicit enough that the two downstream exercises are direct
 | $\tilde{V}_{\Phi}/\gamma = i\,e_t + \vec v(t'_{\mathrm{ret}})$ | Coordinate velocity, the four-velocity divided by $\gamma$ |
 | $\tilde{V}_{\Phi} = \gamma\left(i\,e_t + \vec v(t'_{\mathrm{ret}})\right)$ | Four-velocity biquaternion, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |
 | $\vec\beta = \vec v(t'_{\mathrm{ret}})/c$, $\beta = \lvert\vec\beta\rvert$ | Dimensionless retarded velocity |
-| $\gamma = (1-\beta^2)^{-1/2}$ | Lorentz factor |
+| $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor, read from the rapidity |
 | $\kappa = 1-\vec u_R\cdot\vec\beta$ | Retardation factor |
 | $D = R-\vec R\cdot\vec\beta = R\kappa$ | Retarded distance, $D = -\frac{1}{c}\mathrm{Sc}((\tilde{V}_{\Phi}/\gamma)(iR\,e_t+\vec R)^{\natural})$ |
 | $\zeta = \gamma D = -i\,\mathrm{Sc}\!\left(\frac{\tilde{V}_{\Phi}}{ic}(iR\,e_t+\vec R)^{\natural}\right)$ | Invariant retarded distance (the source's $\zeta$) |

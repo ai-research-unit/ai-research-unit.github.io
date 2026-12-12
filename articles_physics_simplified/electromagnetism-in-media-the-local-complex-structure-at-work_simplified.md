@@ -23,7 +23,7 @@ Neither half of $\tilde F$ carries a medium factor: $i\vec E$ is the measured el
 | --- | --- | --- |
 | homogeneous, non-dispersive | nothing: constant $\epsilon$, $\mu$ | the single equation with constant $c$, $Z$ |
 | dispersive | $\epsilon=\epsilon(\omega)$, $\mu=\mu(\omega)$, hence $c(\omega)=1/\sqrt{\epsilon(\omega)\mu(\omega)}$ and $n(\omega)=\sqrt{\epsilon(\omega)\mu(\omega)}$ | the same operator at each frequency |
-| chiral | $\vec B=\mu(\vec H+\beta\operatorname{rot}\vec H)$, $\vec D=\epsilon(\vec E+\beta\operatorname{rot}\vec E)$ | one quaternionic equation, but of higher order |
+| chiral | $\vec B=\mu(\vec H+\beta\operatorname{rot}\vec H)$, $\vec D=\epsilon(\vec E+\beta\operatorname{rot}\vec E)$, with $\beta$ the chiral parameter, a length and not a velocity ratio | one quaternionic equation, but of higher order |
 | inhomogeneous | $\epsilon$, $\mu$ differentiable positive functions of position, so $c$ and $Z$ vary | a Vekua equation, not the free equation |
 | nonlinear | $\vec D$, $\vec B$ acquire terms quadratic in the fields | first order kept, linearity and the reduction lost |
 

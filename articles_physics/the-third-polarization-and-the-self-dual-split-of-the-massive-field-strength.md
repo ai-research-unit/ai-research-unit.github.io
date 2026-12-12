@@ -208,7 +208,7 @@ The origin of the count is the difference of carriers. The potential is a four-v
 | $I_1=\vec E^2-\vec B^2$, $I_2=\vec E\cdot\vec B$ | The two field invariants |
 | $\nu_m=m$ | Mass wave number |
 | $\omega^2=4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^2$ | Dispersion relation; $\nu_{\Phi}=\lvert\vec\nu_\Phi\rvert$ |
-| $\beta=k_\Phi/\omega$ | Frame speed of the mode; $\gamma=(1-\beta^2)^{-1/2}$ |
+| $\beta=k_\Phi/\omega=\tanh\theta_{\mathrm{rap}}$ | Frame speed of the mode, read from the rapidity; $\gamma=(1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$ |
 | $\rho=(1-\beta)/(1+\beta)$ | Ratio of the two chiral weights, the impurity measure |
 
 ## Further Reading

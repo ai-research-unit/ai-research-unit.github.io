@@ -24,6 +24,8 @@ Why it is blunt: the correction is $\alpha_s/\pi\approx0.04$, so $\delta\alpha_s
 
 A quark does not reach a detector; it fragments into a collimated spray, and a jet is the algorithm that recovers the quark's four-momentum from the spray — a choice between cone algorithms, whose boundary is set by a geometric parameter $R$, and sequential recombination, which is infrared and collinear safe by construction because its ordering variable is the resolution.
 
+Rapidity and pseudorapidity are different variables: the pseudorapidity is $\eta=-\ln\tan(\vartheta/2)$, a function of the polar angle, and the rapidity is $\theta_{\mathrm{rap}}=\operatorname{artanh}\beta$, a function of energy and longitudinal momentum; they coincide only for a massless particle. The corpus keeps $\eta$ for the angle and $\theta_{\mathrm{rap}}$ for the rapidity.
+
 In the generalised $\nu_T$ family the distance measure is $d_{ij}=\min(4\pi^2\nu_{Ti}^{2p},4\pi^2\nu_{Tj}^{2p})\delta R_{ij}^2/R^2$ with $d_{iB}=4\pi^2\nu_{Ti}^{2p}$, and the exponent $p$ selects the algorithm: $p=1$ is $\nu_T$, $p=0$ is Cambridge–Aachen, $p=-1$ is anti-$\nu_T$, the default at the LHC because it produces geometrically regular jets.
 
 The number of jets in an event is not a property of the event but of the event and the resolution: at a coarse resolution any event is two-jet, at a fine one every event is many-jet, so a cross section "for three jets" is meaningless until the resolution is given.

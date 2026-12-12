@@ -380,7 +380,7 @@ The exchange of information and the synchronisation of clocks are built from the
 | $Ξ = \mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural}) = -\omega r'_{\mathrm{ret},t}$ | Plane-wave phase |
 | $\tau$, $\delta\tau$ | Proper time |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ | Clock four-velocity |
-| $\beta = v_b$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
+| $\beta = v_b=\tanh\theta_{\mathrm{rap}}$, $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Dimensionless speed and Lorentz factor, read from the rapidity |
 | $\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | Boost rotor, $\tanh\theta_{\mathrm{bst}}=\beta$ |
 | $r'_{t,1},r'_{t,2},r'_{t,3}$ | Emission, reflection and reception times of the radar round trip |
 | $\varepsilon$ | Reichenbach synchronisation parameter, $r'_{t,2}=r'_{t,1}+\varepsilon(r'_{t,3}-r'_{t,1})$ |

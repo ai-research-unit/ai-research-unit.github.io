@@ -43,31 +43,35 @@ Boosting the state rotates the thermal element into the temporal-and-spatial dir
 
 $$
 \tilde V_{\Phi}=\gamma\left(i e_t+\vec v\right)
-=\gamma\left(i e_t+\vec\beta_{\mathrm{vel}}\right),
+=\gamma\left(i e_t+\vec\beta_{\mathrm{vel}}\right)
+=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n,
 \qquad
-\vec\beta_{\mathrm{vel}}=\vec v,
+\vec\beta_{\mathrm{vel}}=\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n,
 \qquad
 \langle\tilde V_{\Phi}\rangle_{\natural}=-1,
 $$
 
-the thermal element of the moving state is
+where $\beta$ is the inverse temperature and the velocity ratio is $\tanh\theta_{\mathrm{rap}}$: the two letters of this article are a length and an angle, and they are never exchanged.
+
+The thermal element of the moving state is
 
 $$
 \tilde\beta_{\Phi}=\beta\,\tilde V_{\Phi}
-=\beta\,\gamma\left(i e_t+\vec\beta_{\mathrm{vel}}\right),
+=\beta\,\gamma\left(i e_t+\vec\beta_{\mathrm{vel}}\right)
+=\beta\left(i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n\right),
 $$
 
-whose norm is $\langle\tilde\beta_{\Phi}\rangle_{\natural}=\beta^{2}(-1)=-\beta^{2}$. **The norm is unchanged by the boost, and that is the whole of the statement that the period is a scalar.** What the boost changes is the *direction* of the displacement: it acquires a spatial part $\beta\gamma\vec\beta_{\mathrm{vel}}$, so the thermal circle is tilted in any frame in which the fluid moves.
+whose norm is $\langle\tilde\beta_{\Phi}\rangle_{\natural}=\beta^{2}(-1)=-\beta^{2}$. **The norm is unchanged by the boost, and that is the whole of the statement that the period is a scalar.** What the boost changes is the *direction* of the displacement: it acquires a spatial part $\beta\gamma\vec\beta_{\mathrm{vel}}=\beta\sinh\theta_{\mathrm{rap}}\,\hat n$, so the thermal circle is tilted in any frame in which the fluid moves.
 
 The components, written low. With $\tilde\beta_{\Phi}=\beta_{\Phi,t}e_t+\beta_{\Phi,x}\vec e_x+\beta_{\Phi,y}\vec e_y+\beta_{\Phi,z}\vec e_z$,
 
 $$
-\beta_{\Phi,t}=i\beta\gamma,
+\beta_{\Phi,t}=i\beta\gamma=i\beta\cosh\theta_{\mathrm{rap}},
 \qquad
-\beta_{\Phi,k}=\beta\gamma\,\beta_{\mathrm{vel},k},
+\beta_{\Phi,k}=\beta\gamma\,\beta_{\mathrm{vel},k}=\beta\sinh\theta_{\mathrm{rap}}\,n_k,
 $$
 
-and the rest frame is $\gamma=1$, $\vec\beta_{\mathrm{vel}}=0$. The temporal component is $i$ times a length, and the factor $i$ is the element's, exactly as $p_{\Phi,t}=iE$ carries the $i$ of the same slot. The product of two $i$'s is what makes the contraction below real.
+and the rest frame is $\gamma=1$, $\vec\beta_{\mathrm{vel}}=0$, that is $\theta_{\mathrm{rap}}=0$. The temporal component is $i$ times a length, and the factor $i$ is the element's, exactly as $p_{\Phi,t}=iE$ carries the $i$ of the same slot. The product of two $i$'s is what makes the contraction below real.
 
 ### The contraction with the flow momentum, and why $Z$ is a scalar
 
@@ -262,7 +266,7 @@ The article is transcription: standard relativistic thermodynamics in the corpus
 | $T_{\mathrm{obs}}=T/\gamma$ | Temperature the boosted observer measures |
 | $\tilde V_\Phi$ | Flow (velocity) element, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $\vec v$, $\vec\beta_{\mathrm{vel}}=\vec v$ | Velocity and its dimensionless form |
-| $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}$ | Boost factor |
+| $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$, $\beta_{\mathrm{vel}}=\tanh\theta_{\mathrm{rap}}$ | Boost factor, read from the rapidity; $\beta$ alone is the inverse temperature, a length |
 | $p_{\Phi,\jmath}$ | Flow momentum components, $p_{\Phi,t}=iE$ |
 | $E$ | Energy |
 | $m$ | Mass and speed of light |

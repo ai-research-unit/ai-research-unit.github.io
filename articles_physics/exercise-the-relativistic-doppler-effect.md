@@ -181,6 +181,16 @@ $$
 \omega_2 = \gamma\omega_0(1+\beta) = \omega_0\sqrt{\frac{1+\beta}{1-\beta}} .
 $$
 
+The two factors are one exponential each. Since $\gamma(1-\beta)=\cosh\theta_{\mathrm{rap}}(1-\tanh\theta_{\mathrm{rap}})=e^{-\theta_{\mathrm{rap}}}$ and $\gamma(1+\beta)=e^{+\theta_{\mathrm{rap}}}$, the longitudinal Doppler factor is
+$$
+\frac{\omega_2}{\omega_0}=e^{\mp\theta_{\mathrm{rap}}},
+\qquad
+1+z=e^{+\theta_{\mathrm{rap}}},
+\qquad
+\theta_{\mathrm{rap}}=\ln(1+z),
+$$
+the sign being the sign of the line-of-sight component. The square root of Problem 3 is the square root of $e^{2\theta_{\mathrm{rap}}}$, and the reciprocal pair of Solution (b) is the pair $e^{-\theta}$ and $e^{+\theta}$; the rapidity is the additive coordinate of the shift, so two successive longitudinal shifts add their $\theta$'s and multiply their frequencies.
+
 **Solution (b).** The product is
 $$
 \omega_2(\theta=0)\;\omega_2(\theta=\pi) = \gamma^2\omega_0^2(1-\beta)(1+\beta) = \gamma^2\omega_0^2\left(1-\beta^2\right) = \omega_0^2 .
@@ -197,7 +207,7 @@ $$
 \qquad
 \beta = \frac{(1+z)^2 - 1}{(1+z)^2 + 1} .
 $$
-There is no transverse term here: the longitudinal result is exact at every $\beta$ and involves only the line-of-sight component of the relative velocity.
+There is no transverse term here: the longitudinal result is exact at every $\beta$ and involves only the line-of-sight component of the relative velocity. In the parameter the result is one line, $1+z=e^{\theta_{\mathrm{rap}}}$, and it is exact for the same reason: $\cosh\theta+\sinh\theta=e^{\theta}$ carries no approximation.
 
 > **Remark (the same factor as an eigenvector transport factor).** The factor $\sqrt{(1-\beta)/(1+\beta)}$ of part (a) occurs a second time, in a different problem, in the mathematics literature on fields of Lorentz transformations. There an eigenvector of the transformation field at a point is followed from one observer to another, and the eigenvector seen by the observer of four-velocity $\tilde{V}_{\Phi}$ is multiplied by a factor built from the two observers and the field. In the case where the field is null and the relative velocity $\vec w$ points along the propagation direction, the factor reduces to
 > $$
@@ -350,7 +360,7 @@ and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ thi
 | $\tilde{V}_{\Phi} = \gamma_b(ic\,e_t + \vec v_b)$ | Observer four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$ | Boost biquaternion (Hermitian, unit norm) |
 | $\theta_{\mathrm{rap}}$ | Rapidity, $\tanh\theta_{\mathrm{rap}} = v_b$ |
-| $\beta = v_b$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
+| $\beta = v_b=\tanh\theta_{\mathrm{rap}}$, $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Dimensionless speed and Lorentz factor, read from the rapidity |
 | $\vec v_b$ | Observer-frame velocity relative to the source frame |
 | $\vec u_{\Phi,0}$ | Source-frame propagation direction |
 | $\theta$ | Source-frame angle between $\vec v_b$ and $\vec u_{\Phi,0}$ |

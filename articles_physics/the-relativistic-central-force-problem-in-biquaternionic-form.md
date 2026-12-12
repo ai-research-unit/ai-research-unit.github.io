@@ -34,8 +34,10 @@ The companion article *The Central Scalar Field: Classical Dynamics in the Biqua
 Let the particle have rest mass $m$ and move in a static central potential of potential energy $V(r)$. The relativistic Lagrangian is
 
 $$
-\mathcal{L}_{\text{part}}=-\frac{m}{\gamma}-V(r), \qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}},
+\mathcal{L}_{\text{part}}=-\frac{m}{\gamma}-V(r), \qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}}=\cosh\theta_{\mathrm{rap}},
 $$
+
+with $\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n$, so the kinetic term is $-m/\gamma=-m\operatorname{sech}\theta_{\mathrm{rap}}$ and the speed $v$ is the reading of the parameter.
 
 and the two conserved quantities are the **generalized energy**
 
@@ -381,7 +383,7 @@ In the limit $v\to0$ the frequency tends to unity, the orbit becomes the conic o
 | $\kappa$ | Inverse-square coupling; $\kappa>0$ attractive; $\kappa=GMm$ for gravity |
 | $E=\gamma m+V(r)$ | Conserved total energy, including the rest energy |
 | $\varepsilon=E-m$ | Energy measured from the rest energy |
-| $\gamma=1/\sqrt{1-\vec v^{2}}$ | Lorentz factor |
+| $\gamma=1/\sqrt{1-\vec v^{2}}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor, read from the rapidity |
 | $m_{\text{rel}}=\gamma m=E-V$ | Relativistic mass |
 | $p_r=\gamma\,m\,dr/dr'_t=-L\,du/d\theta$ | Radial momentum; the chain-rule identity |
 | $u=1/r$ | Binet variable; derivatives are written explicitly |

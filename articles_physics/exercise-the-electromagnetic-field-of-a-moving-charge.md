@@ -27,7 +27,7 @@ $$
 \qquad
 \vec B = \frac{1}{c}\,\vec u_R\times\vec E\;},
 $$
-with $\vec E = \vec E_v+\vec E_a$. The velocity field falls as $1/R^2$ and is not null; the acceleration field falls as $1/R$, is transverse to $\vec u_R$, and is null, so that its field-strength biquaternion is $N$-degenerate, a zero divisor, $\tilde{F}_a^2 = 0$. The whole point of the exercise is the split: the two parts have different falloffs, different invariants, and different signs under $d\vec\beta/dt'_{\mathrm{ret}}\to-d\vec\beta/dt'_{\mathrm{ret}}$.
+with $\vec E = \vec E_v+\vec E_a$. The parameter of the motion is the rapidity, $\vec\beta=\tanh\theta_{\mathrm{rap}}\,\hat n$, so that $1-\beta^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$, $\kappa=1-\tanh\theta_{\mathrm{rap}}\,\vec u_R\cdot\hat n$ and $\tilde{V}_{\Phi}=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n$; the three occurrences of $\beta$ in the boxed field are the three readings of that one angle, and the transverse enhancement is $\cosh\theta_{\mathrm{rap}}$ as in the uniform case. The velocity field falls as $1/R^2$ and is not null; the acceleration field falls as $1/R$, is transverse to $\vec u_R$, and is null, so that its field-strength biquaternion is $N$-degenerate, a zero divisor, $\tilde{F}_a^2 = 0$. The whole point of the exercise is the split: the two parts have different falloffs, different invariants, and different signs under $d\vec\beta/dt'_{\mathrm{ret}}\to-d\vec\beta/dt'_{\mathrm{ret}}$.
 
 ## The Problem
 
@@ -419,7 +419,7 @@ The exercise confirms the parent's field formulas on accelerated worldlines and 
 | $\vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}})$, $R = \lvert\vec R\rvert$, $\vec u_R = \vec R/R$ | Retarded separation, its length and direction |
 | $\vec\beta = \vec v$ | Retarded coordinate velocity over $c$ |
 | $d\vec\beta/dt'_{\mathrm{ret}}$ | Retarded-time acceleration (derivative $d/dt'_{\mathrm{ret}}$ throughout) |
-| $\gamma = (1-\beta^2)^{-1/2}$ | Lorentz factor of the retarded velocity |
+| $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor of the retarded velocity, read from the rapidity |
 | $\kappa = 1-\vec u_R\cdot\vec\beta$ | Retarded denominator; $D = R\kappa$ |
 | $\tilde{V}_{\Phi} = \gamma\left(i\,e_t+\vec v(t'_{\mathrm{ret}})\right)$ | Four-velocity biquaternion, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |
 | $\tilde{V}_{\Phi}/\gamma = i\,e_t+\vec v(t'_{\mathrm{ret}})$ | Retarded coordinate velocity, the four-velocity divided by $\gamma$ |

@@ -313,7 +313,7 @@ because the two factors sit on opposite sides of the argument and never meet. Th
 $$
 R(\tilde Q)=\mathsf W^{-1}L(\tilde Q)^{\mathsf T}\mathsf W,
 $$
-where $\mathsf W$ is the Gram matrix of the symmetric form $\beta(\tilde X,\tilde Y)=\operatorname{Sc}(\tilde X\tilde Y)$ on the frame (*Element and Operator Representations: The Three Actions*, §*The Two Sides*).
+where $\mathsf W$ is the Gram matrix of the symmetric form $\beta(\tilde X,\tilde Y)=\operatorname{Sc}(\tilde X\tilde Y)$ on the frame (the letter $\beta$ is the form and not a velocity ratio, as in the thermal sector it is a length; a kinematic $\beta$ is $\tanh\theta_{\mathrm{rap}}$ and never appears in this article) (*Element and Operator Representations: The Three Actions*, §*The Two Sides*).
 
 **The switch of this frame.** On the four units, $\beta(e_{\imath},e_{\jmath})=\operatorname{Sc}(e_{\imath} e_{\jmath})$ is $+1$ on $e_t$, $-1$ on the three vector units and $0$ off the diagonal, so
 $$

@@ -5,7 +5,7 @@
 
 **Claim.** For a charge in uniform motion the retarded position is available in closed form and gives the field about the present position, $\vec E=\frac{ϙ}{4\pi\epsilon}\frac{(1-\beta^2)\vec d}{D^3}$ with $D=\sqrt{d_\parallel^2+(1-\beta^2)d_\perp^2}$ and $\vec B=\vec v\times\vec E$ — a field of electric type, not null, with no radiation.
 
-**Symbols:** $ϙ$ the charge, $\vec v$ the constant velocity, $\vec\beta=\vec v/c$, $\gamma=1/\sqrt{1-\beta^2}$; $\vec d$ the present separation from the charge's present position, $d=|\vec d|$, $\vec u_d=\vec d/d$; $\vec u_v=\vec v/v$; $d_\parallel=\vec u_v\cdot\vec d$ and $\vec d_\perp=\vec d-d_\parallel\vec u_v$ with $d_\perp^2=d^2-d_\parallel^2$; $\vec R$ the retarded separation, $R=|\vec R|$, $\vec u_R=\vec R/R$; $\kappa=1-\vec u_R\cdot\vec\beta$, $D=R\kappa$; $\theta$ the angle between $\vec d$ and $\vec v$; $E_C=\frac{ϙ}{4\pi\epsilon d^2}$.
+**Symbols:** $ϙ$ the charge, $\vec v$ the constant velocity, $\vec\beta=\vec v/c=\tanh\theta_{\mathrm{rap}}\,\hat n$, $\gamma=1/\sqrt{1-\beta^2}=\cosh\theta_{\mathrm{rap}}$; $\vec d$ the present separation from the charge's present position, $d=|\vec d|$, $\vec u_d=\vec d/d$; $\vec u_v=\vec v/v$; $d_\parallel=\vec u_v\cdot\vec d$ and $\vec d_\perp=\vec d-d_\parallel\vec u_v$ with $d_\perp^2=d^2-d_\parallel^2$; $\vec R$ the retarded separation, $R=|\vec R|$, $\vec u_R=\vec R/R$; $\kappa=1-\vec u_R\cdot\vec\beta$, $D=R\kappa$; $\theta$ the angle between $\vec d$ and $\vec v$; $E_C=\frac{ϙ}{4\pi\epsilon d^2}$.
 
 ## The Load-Bearing Ideas
 

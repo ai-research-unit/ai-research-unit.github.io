@@ -69,13 +69,17 @@ $$
 where
 
 $$
-\gamma = \frac{1}{\sqrt{1 - \vec v^{2}}}
+\gamma = \frac{1}{\sqrt{1 - \vec v^{2}}} = \cosh\theta_{\mathrm{rap}},
+\qquad
+\vec v = \tanh\theta_{\mathrm{rap}}\,\hat n,
+\qquad
+\gamma\vec v = \sinh\theta_{\mathrm{rap}}\,\hat n ,
 $$
 
-is the Lorentz factor. The scalar part of $\tilde{V}_{\Phi}$ is imaginary ($i\gamma$) and the vector part is real ($\gamma\vec v$), so $\tilde{V}_{\Phi}$ lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like the four-position. In compact form,
+is the Lorentz factor. The parameter of the boost is the rapidity $\theta_{\mathrm{rap}}$, and the three identities above are its definition: $\beta=\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$, so that $\gamma^{2}(1-\beta^{2})=1$ reads $\cosh^{2}\theta_{\mathrm{rap}}-\sinh^{2}\theta_{\mathrm{rap}}=1$. The speed $\lvert\vec v\rvert$ and the factor $\gamma$ are the measured readings of the parameter and are not replaced by it; the parameter is what composes. The scalar part of $\tilde{V}_{\Phi}$ is imaginary ($i\gamma$) and the vector part is real ($\gamma\vec v$), so $\tilde{V}_{\Phi}$ lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like the four-position. In compact form,
 
 $$
-\tilde{V}_{\Phi} = i\gamma\,e_t + \gamma\vec v.
+\tilde{V}_{\Phi} = i\gamma\,e_t + \gamma\vec v = i\cosh\theta_{\mathrm{rap}}\,e_t + \sinh\theta_{\mathrm{rap}}\,\hat n.
 $$
 
 The four-velocity satisfies the normalization condition
@@ -84,7 +88,7 @@ $$
 \tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = \gamma^2\left(-1 + \vec v^2\right) = -1,
 $$
 
-which is the biquaternion form of the standard relativistic normalization $v_{\imath} v_{\imath} = -1$. The normalization is the statement that the four-velocity has a fixed negative norm determined by the speed of light. It is a constraint, not an identity: not every biquaternion satisfies it, only the four-velocities of physical particles.
+which is the biquaternion form of the standard relativistic normalization $v_{\imath} v_{\imath} = -1$. In rapidity the same line is $\cosh^{2}\theta_{\mathrm{rap}}-\sinh^{2}\theta_{\mathrm{rap}}=1$: the four-velocity is the unit hyperbola of the $(t,x)$ plane, and its arc length is the rapidity. The normalization is the statement that the four-velocity has a fixed negative norm determined by the speed of light. It is a constraint, not an identity: not every biquaternion satisfies it, only the four-velocities of physical particles.
 
 ## The Four-Momentum
 
@@ -261,7 +265,8 @@ These identities are algebraic, not physical. They are the reason the biquaterni
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
 | $c_0 = 1$ | Speed of light in vacuum, the unit |
 | $\vec v$ | Particle three-velocity |
-| $\gamma = 1/\sqrt{1 - \vec v^{2}}$ | Lorentz factor |
+| $\gamma = 1/\sqrt{1 - \vec v^{2}} = \cosh\theta_{\mathrm{rap}}$ | Lorentz factor, the reading of the rapidity |
+| $\theta_{\mathrm{rap}}$, $\beta=\tanh\theta_{\mathrm{rap}}$ | Rapidity, the parameter of the boost; $\gamma\beta=\sinh\theta_{\mathrm{rap}}$ |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position biquaternion |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity biquaternion |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ | Four-momentum biquaternion |

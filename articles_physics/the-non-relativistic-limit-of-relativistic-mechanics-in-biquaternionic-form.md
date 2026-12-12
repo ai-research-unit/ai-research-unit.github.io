@@ -52,7 +52,7 @@ $$
 
 so the square of the vector part is twice the excess plus the square of the excess. Solving that relation for $\varepsilon$ and iterating from $\varepsilon_{0}=0$ gives $\varepsilon=\frac{\beta^{2}}{2}+\frac{3\beta^{4}}{8}+\frac{5\beta^{6}}{16}+\cdots$, and the first term is the whole limit.
 
-The rule. Keep the temporal slot to its first correction and the vector slot to its zeroth:
+The rule. Keep the temporal slot to its first correction and the vector slot to its zeroth. The parameter of the limit is the speed ratio $\beta$, and the rapidity agrees with it to the order kept, $\theta_{\mathrm{rap}}=\beta-\beta^{3}/3+\cdots$; the two are not distinguished until the third order, which is why this article keeps $\beta$ and the relativistic parents print $\theta_{\mathrm{rap}}$:
 
 $$
 \tilde V_{\Phi}=\gamma\left(i\,e_{t}+\vec v\right)
@@ -189,6 +189,7 @@ The scale attaches once. Every element of the family $\tilde X_{\Phi}=\digamma_{
 | $\langle\tilde V_{\Phi}\rangle_{\natural} = -1$ | The norm; the one constraint, frame-independent and conserved |
 | $\beta = \lvert\vec v\rvert$ | Ratio of the two parts; exact, the parameter of the limit |
 | $\gamma = 1+\frac{\beta^{2}}{2}+\frac{3\beta^{4}}{8}+\cdots$ | The one expansion; every truncation is a partial sum of it |
+| $\theta_{\mathrm{rap}}=\operatorname{artanh}\beta=\beta-\frac{\beta^{3}}{3}+\cdots$ | The rapidity, equal to $\beta$ to the order kept here; $\gamma=\cosh\theta_{\mathrm{rap}}$ |
 | $\gamma-1$ | Excess of the temporal part over its rest value |
 | $\frac{\gamma+1}{2\gamma^{2}}$ | Exact ratio of the truncated to the exact excess, temporal slot |
 | $1/\gamma$ | Exact ratio of the truncated to the exact vector slot |

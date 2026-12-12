@@ -336,7 +336,7 @@ The framework supplies the null direction and the form of the interference, and 
 | $c_2$ | Second-order coefficient, $1.4092-0.0781N_f$: $1.097$ at $N_f=4$, $1.019$ at $N_f=5$ |
 | $y$ | Jet resolution parameter |
 | $d_{ij}$, $d_{iB}$ | Pairwise and beam distances in a sequential algorithm |
-| $\nu_T$, $\upsilon_{\mathrm{rap}}$, $\xi_{\mathrm{pot}}$ | Transverse momentum, pseudorapidity, azimuth |
+| $\nu_T$, $\eta$, $\xi_{\mathrm{pot}}$ | Transverse momentum, pseudorapidity, azimuth |
 | $T$ | Thrust; $\langle1-T\rangle$ an event shape |
 | $P_{qq},P_{gq},P_{qg},P_{gg}$ | Splitting functions |
 | $z$ | Momentum fraction in a splitting |
@@ -350,6 +350,8 @@ The framework supplies the null direction and the form of the interference, and 
 | $N_f$ | Number of flavours kinematically open at the scale |
 | $T_R=1/2$ | Normalisation of the gluon-to-quark kernel |
 | $\alpha_s$ | Strong coupling; quoted with its scale, as in the running article |
+
+**Pseudorapidity is not a rapidity.** The angle of the table is the pseudorapidity, $\eta=-\ln\tan(\vartheta/2)$, a function of the polar angle alone. The rapidity of the same particle is $\theta_{\mathrm{rap}}=\operatorname{artanh}\beta$, a function of its energy and longitudinal momentum, and the two coincide only in the massless limit, where $\beta\to1$ and $\eta\to\theta_{\mathrm{rap}}$ up to the sign of the direction. A distribution written in $\eta$ is therefore a distribution in the massless reading of the rapidity, and the fragmentation region is the large-$\theta_{\mathrm{rap}}$ region, which the massless plot shows at large $\eta$. The corpus keeps $\eta$ for this angle and $\theta_{\mathrm{rap}}$ for the rapidity; neither is written with the other's glyph.
 
 ## Further Reading
 

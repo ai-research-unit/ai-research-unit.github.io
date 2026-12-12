@@ -66,7 +66,13 @@ $$
 \qquad
 \vec B = \vec v\times\vec E,
 $$
-with $\gamma = (1-\beta^2)^{-1/2}$. The electric field is radial *from the present position*, falls as $1/d^2$ at fixed direction, and is anisotropic: enhanced by $\gamma$ in the plane transverse to the motion and suppressed by $1/\gamma^2$ along it. Surfaces of constant $D$ — hence of constant scalar potential — are oblate spheroids flattened along the direction of motion, which is the "Heaviside ellipsoid" of the title.
+with $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$. In the parameter the same field is
+$$
+\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2 + d_\perp^2\operatorname{sech}^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
+\qquad
+\vec B = \tanh\theta_{\mathrm{rap}}\,\hat n\times\vec E ,
+$$
+since $1-\beta^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ and $1/\gamma^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$: the whole anisotropy is the one number $\cosh\theta_{\mathrm{rap}}$, the spheroid's axis ratio, and the field is the Coulomb field compressed by $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ along the motion. The transverse enhancement is $\gamma=\cosh\theta_{\mathrm{rap}}$ and the longitudinal suppression is $1/\gamma^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$, so the two effects are the two readings of one angle and not two independent factors. The electric field is radial *from the present position*, falls as $1/d^2$ at fixed direction, and is anisotropic: enhanced by $\gamma$ in the plane transverse to the motion and suppressed by $1/\gamma^2$ along it. Surfaces of constant $D$ — hence of constant scalar potential — are oblate spheroids flattened along the direction of motion, which is the "Heaviside ellipsoid" of the title.
 
 ## The Problem
 
@@ -432,7 +438,7 @@ Two things are recorded rather than closed. The first is a clarification: "purel
 | $\vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z)$, $d = \lvert\vec d\rvert$, $\vec u_d = \vec d/d$ | Present separation from the charge's present position |
 | $\vec u_v = \vec v/v$, $d_\parallel = \vec u_v\cdot\vec d$, $\vec d_\perp = \vec d-d_\parallel\vec u_v$, $d_\perp^2 = d^2-d_\parallel^2$ | Unit vector along the motion; components parallel and perpendicular to it |
 | $D = \sqrt{d_\parallel^2+(1-\beta^2)d_\perp^2} = \sqrt{d_\parallel^2+d_\perp^2/\gamma^2}$ | Retarded denominator in closed form |
-| $\gamma = (1-\beta^2)^{-1/2}$ | Lorentz factor of the (constant) velocity |
+| $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor of the (constant) velocity, read from the rapidity |
 | $\vec u_R-\vec\beta = \vec d/R$, $\vec u_R\cdot\vec d = D$ | Present-position identities of Problem 1 |
 | $\vec E, \vec B$ | Electric field and magnetic induction; $\vec B = \vec v\times\vec E/c^2$ |
 | $I_1 = \vec E^2-c^2\vec B^2$, $I_2 = \vec E\cdot\vec B$ | Field invariants |

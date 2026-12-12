@@ -27,7 +27,7 @@ an element of the material sector $\mathbb{B}_{\Phi}$ ($e_t$ its unit, $\langle\
 
 ### 2. The boost tilts the element and leaves its norm alone
 
-With the velocity element $\tilde V_{\Phi}=\gamma(ie_t+\vec v)=\gamma(ie_t+\vec\beta_{\mathrm{vel}})$, $\vec\beta_{\mathrm{vel}}=\vec v$, $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$ (the speed of light being one), the thermal element of the moving state is
+With the velocity element $\tilde V_{\Phi}=\gamma(ie_t+\vec v)=\gamma(ie_t+\vec\beta_{\mathrm{vel}})=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n$, $\vec\beta_{\mathrm{vel}}=\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n$, $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$ (the speed of light being one), the thermal element of the moving state is $\tilde\beta_{\Phi}=\beta\left(i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n\right)$ — the inverse temperature $\beta$ multiplies an element whose coefficients are the $\cosh$ and the $\sinh$ of the flow's rapidity, and the two letters are a length and an angle.
 
 $$
 \tilde\beta_{\Phi}=\beta\tilde V_{\Phi}=\beta\gamma\bigl(ie_t+\vec\beta_{\mathrm{vel}}\bigr),\qquad \langle\tilde\beta_{\Phi}\rangle_{\natural}=\beta^{2}(-1)=-\beta^{2}.

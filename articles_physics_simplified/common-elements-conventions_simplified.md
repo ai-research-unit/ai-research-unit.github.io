@@ -41,7 +41,7 @@ A glyph whose element lies in a sector carries the sector as the first element o
 | $\tilde H_\Psi$ | informational four-position | $\mathrm{L}$ | $\mathbb{B}_\Psi$: $h_te_t+i\vec h_\Psi$, $\langle\tilde H_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$ |
 | $\tilde P_\Phi$ | four-momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $iEe_t+\gamma m\vec v$, $\langle\tilde P_\Phi\rangle_{\natural}=-m^{2}$ |
 | $\tilde\Upsilon_\Phi$ | wave-number biquaternion | a ratio | $\mathbb{B}_\Phi$: $\tilde P_\Phi$; the gradient multiplies by $2\pi i\tilde\Upsilon_\Phi$ |
-| $\tilde V_\Phi$ | four-velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $v'_t(e_t+\vec\beta)$, $v'_t=\gamma$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
+| $\tilde V_\Phi$ | four-velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $v'_t(e_t+\vec\beta)=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n$, $v'_t=\gamma=\cosh\theta_{\mathrm{rap}}$, $\vec\beta=\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $\tilde J_\Phi$ | four-current | $\mathrm{Q}\,\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $ic\rho e_t+\vec J=\rho_0\tilde V_\Phi$; Maxwell as $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$, $Z=\sqrt{\mu/\epsilon}$ |
 | $\tilde A_\Phi$ | four-potential | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $\mathbb{B}_\Phi$: $ia'_te_t+\vec A$, modulo $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\chi$ |
 | $\tilde\Sigma_\Psi$ | energy–momentum biquaternion | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-2}$ | $\mathbb{B}_\Psi$: $we_t+\frac{i}{c}\vec S_{\mathrm P}$, $w=\tfrac12(\epsilon\vec E^{2}+\mu\vec H^{2})$, $\vec S_{\mathrm P}=\vec E\times\vec H$ |

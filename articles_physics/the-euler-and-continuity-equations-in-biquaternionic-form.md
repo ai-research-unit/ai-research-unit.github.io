@@ -64,8 +64,10 @@ The $i$ on the temporal slot is the one the corpus puts on every material elemen
 $$
 \langle\tilde V_\Phi\rangle_{\natural}=-1+\lvert\vec v\rvert^{2}=-\frac{1}{\gamma^{2}},
 \qquad
-\gamma=\frac{1}{\sqrt{1-\lvert\vec v\rvert^{2}}} .
+\gamma=\frac{1}{\sqrt{1-\lvert\vec v\rvert^{2}}}=\cosh\theta_{\mathrm{rap}} .
 $$
+
+In the parameter the norm is $-\operatorname{sech}^{2}\theta_{\mathrm{rap}}$, with $\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$: the flow element's norm falls from $-1$ at rest to $0$ as $\theta_{\mathrm{rap}}\to\infty$, and the reciprocal square of the Lorentz factor is the square of the sech.
 
 So the Galilean flow element is not invertible element, and its norm is the reciprocal square of the Lorentz factor rather than $-1$. The relativistic articles normalise the flow to $\langle\tilde V_\Phi\rangle_{\natural}=-1$, and the element they use is
 
@@ -187,7 +189,7 @@ The complex structure is unused. The temporal slot holds the constant $i$, so no
 | $\tilde V_\Phi=i\,e_t+\vec v$ | Galilean flow element |
 | $\tilde V_{\Phi,\mathrm{rel}}=\gamma\tilde V_\Phi$ | Normalised, relativistic flow element |
 | $\langle\tilde V_\Phi\rangle_{\natural}=-1/\gamma^{2}$ | Its quaternionic norm |
-| $\gamma=1/\sqrt{1-\lvert\vec v\rvert^{2}}$ | Lorentz factor |
+| $\gamma=1/\sqrt{1-\lvert\vec v\rvert^{2}}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor, read from the rapidity |
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ | Current element |
 | $\tilde\nabla_\Phi=-i e_t\partial_{r'_t}+\vec\nabla_\Phi$ | Material gradient |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\sum_{\imath} Q_{1\imath}Q_{2\imath}$ | General quaternionic bilinear form |

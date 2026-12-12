@@ -199,6 +199,18 @@ Four different objects carry the word *boost*, and the factor of two between the
 
 The fourth factor of the word, $\tilde u_{\mathrm r}$, is a rotation and not a boost. The word *boost* alone is not a name: a statement must say whether it means the frame rotor, the four-vector factor, the generator or a rapidity. In the word table the letter $\vec u_{\mathrm b}$ names the axis of the word's factor; for a transformation it coincides with the frame axis, and for a four-vector it is opposite it.
 
+**The dictionary.** One parameter, three readings, with $c=1$:
+
+$$
+\beta=\tanh\theta_{\mathrm{rap}},\qquad
+\gamma=\cosh\theta_{\mathrm{rap}},\qquad
+\gamma\beta=\sinh\theta_{\mathrm{rap}},\qquad
+\frac{d\theta_{\mathrm{rap}}}{d\beta}=\gamma^{2},\qquad
+\frac{\lvert\vec v\rvert}{v'_t}=\tanh\theta_{\mathrm{rap}} .
+$$
+
+The boost is the hyperbolic rotation of the $(t,x)$ plane by arc length $\theta_{\mathrm{rap}}$, so a composition of collinear boosts adds the angles, $\theta_1+\theta_2$, and the velocity-addition formula is the theorem $\tanh(\theta_1+\theta_2)=(\tanh\theta_1+\tanh\theta_2)/(1+\tanh\theta_1\tanh\theta_2)$ rather than the definition. The speed $v$, the ratio $\beta$ and the factor $\gamma$ are readings of the parameter, kept wherever a measured number is printed; the parameter is the rapidity.
+
 **Linear and bilinear.** The frame rotor acts on a spinor by left multiplication, $\xi\mapsto\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})\xi$, and on a four-vector by the congruence $X\mapsto\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})X\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})^{*}$. A four-vector is bilinear in the spinor, so the factor that the four-vector element itself carries is the inverse square, $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})^{-2}=e^{-i\theta_{\mathrm{bst}}\vec u_{\mathrm b}}$: the same boost, read twice. The word stores the boost in the frame rotor and deposits it twice in the four-vector; its parameter is $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{bst}}$.
 
 ### The Four-Momentum

@@ -55,7 +55,13 @@ $$
 \mathrm{Vect}\!\left(\tilde{P}_{\Phi,\rm in}-\tilde{P}_{\Phi,\rm out}\right) = 0
 \iff \sum_a \vec p_a = \sum_f \vec p_f .
 $$
-These are the conservation of total energy and of total three-momentum. The biquaternion law is therefore not a new law: it is the pair of standard laws written as one $\mathbb{B}_{\Phi}$-valued equation. The reason the compression is possible is structural — energy and three-momentum are the scalar and vector components of one element of the material sector, and the $i r'_t$ convention is what puts them there.
+These are the conservation of total energy and of total three-momentum. In the parameter they are two sums of one angle each,
+$$
+\sum_a m_a\cosh\theta_{\mathrm{rap},a}=\sum_f m_f\cosh\theta_{\mathrm{rap},f},
+\qquad
+\sum_a m_a\sinh\theta_{\mathrm{rap},a}\,\hat n_a=\sum_f m_f\sinh\theta_{\mathrm{rap},f}\,\hat n_f ,
+$$
+which is the form in which the additivity is visible: each side is a sum over world lines, the angle enters linearly inside the hyperbolic function, and a single boost of the whole event shifts every $\theta_{\mathrm{rap},a}$ by the same amount, so the sums transform as one four-vector. Written in $\beta$ the same two lines carry a square root per term and the additivity is nowhere in sight. The biquaternion law is therefore not a new law: it is the pair of standard laws written as one $\mathbb{B}_{\Phi}$-valued equation. The reason the compression is possible is structural — energy and three-momentum are the scalar and vector components of one element of the material sector, and the $i r'_t$ convention is what puts them there.
 
 **Remark on counting.** A reader may ask whether a single biquaternion equation can carry four real conditions. It can, because $\mathbb{B}$ is a four-dimensional *complex* algebra while the difference lies in the four-dimensional *real* subspace $\mathbb{B}_{\Phi}$: the equation $\tilde{P}_{\Phi,\rm in}-\tilde{P}_{\Phi,\rm out}=0$ is one $\mathbb{B}_{\Phi}$-valued equation, and since $\mathbb{B}_{\Phi}$ has real dimension four ($\mathbb{B}$ itself has complex dimension four, i.e. real dimension eight), it is exactly four real equations. No information is lost, and none is smuggled in.
 

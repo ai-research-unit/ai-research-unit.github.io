@@ -664,7 +664,7 @@ At the level of densities the companion programme replaces the per-particle forc
 | $ϙ$ | Particle charge |
 | $\vec v$ | Particle three-velocity |
 | $\vec v_b$ | Frame (boost) three-velocity |
-| $\gamma = 1/\sqrt{1-\vec v^{2}}$ | Lorentz factor of the particle |
+| $\gamma = 1/\sqrt{1-\vec v^{2}}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor of the particle, read from the rapidity |
 | $\gamma_b = 1/\sqrt{1-\vec v_b^{2}}$ | Lorentz factor of the boost |
 | $\tau$ | Proper time |
 | $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity biquaternion |

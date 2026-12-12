@@ -63,7 +63,7 @@ $$
 1+z=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \beta=\frac{(1+z)^{2}-1}{(1+z)^{2}+1}.
 $$
 
-There is no transverse term here: the longitudinal result is exact at every $\beta$ and involves only the line-of-sight component of the relative velocity.
+There is no transverse term here: the longitudinal result is exact at every $\beta$ and involves only the line-of-sight component of the relative velocity. In the parameter the two factors are a single exponential each, $\gamma(1\mp\beta)=e^{\mp\theta_{\mathrm{rap}}}$ with $\beta=\tanh\theta_{\mathrm{rap}}$ and $\gamma=\cosh\theta_{\mathrm{rap}}$, so $1+z=e^{\theta_{\mathrm{rap}}}$ and $\theta_{\mathrm{rap}}=\ln(1+z)$: successive longitudinal shifts add their rapidities and multiply their frequencies.
 
 ### 4. Transverse: two inequivalent effects, differing by $\gamma^{2}$
 

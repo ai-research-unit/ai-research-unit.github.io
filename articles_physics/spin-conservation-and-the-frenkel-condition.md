@@ -179,17 +179,17 @@ $$
 
 The two displays are not in conflict: the condition is that the contraction vanishes, and the contraction is invariant even though the components are not. A reader who checks only the components will conclude that the condition fails under a boost, and that conclusion is the commonest error in the literature on the Frenkel condition.
 
-The number that makes the point. Take $\vec u_s=\vec e_z$ and a boost along $\vec e_x$ with $\beta_{\mathrm{vel}}$, so that only $S_{\Psi,k,xy}$ is non-zero in the rest frame. Then
+The number that makes the point. Take $\vec u_s=\vec e_z$ and a boost along $\vec e_x$ with rapidity $\theta_{\mathrm{rap}}$, so that only $S_{\Psi,k,xy}$ is non-zero in the rest frame. Then
 
 $$
-S_{\Psi,\imath,0y}^{\prime}=\gamma\beta_{\mathrm{vel}}S_{\Psi,k,xy},
+S_{\Psi,\imath,0y}^{\prime}=\sinh\theta_{\mathrm{rap}}\,S_{\Psi,k,xy},
 \qquad
-S_{\Psi,k,xy}^{\prime}=\gamma S_{\Psi,k,xy},
+S_{\Psi,k,xy}^{\prime}=\cosh\theta_{\mathrm{rap}}\,S_{\Psi,k,xy},
 \qquad
-S_{\Psi,\imath,y0}^{\prime}=-\,\beta_{\mathrm{vel}}S_{\Psi,k,xy}^{\prime},
+S_{\Psi,\imath,y0}^{\prime}=-\,\tanh\theta_{\mathrm{rap}}\,S_{\Psi,k,xy}^{\prime},
 $$
 
-so the temporal part *grows* with the boost and is nevertheless no threat: it is $\beta_{\mathrm{vel}}$ times the spatial one, and the boosted flow's own spatial component is $\beta_{\mathrm{vel}}$, so the two contributions to $S_{\Psi,\imath,y\jmath}^{\prime}v_{\Phi,\jmath}^{\prime}$ cancel to the digit. **The proof is one line and does not need the components at all**: the contraction $S_{\Psi,k,k\jmath}v_{\Phi,\jmath}$ has one free index and transforms into itself, so a contraction that vanishes in the rest frame vanishes in every frame. The components conspire; the transformation law does not even notice.
+so the temporal part *grows* with the boost and is nevertheless no threat: it is $\tanh\theta_{\mathrm{rap}}$ times the spatial one, and the boosted flow's own spatial component is $\tanh\theta_{\mathrm{rap}}$, so the two contributions to $S_{\Psi,\imath,y\jmath}^{\prime}v_{\Phi,\jmath}^{\prime}$ cancel to the digit. The three entries are $\sinh$, $\cosh$ and $\tanh$ of one angle, which is the reason the cancellation is exact: the first and the third differ by the factor $\cosh\theta_{\mathrm{rap}}$ that the middle one carries, and $\gamma\beta$ is $\sinh\theta_{\mathrm{rap}}$ by definition. **The proof is one line and does not need the components at all**: the contraction $S_{\Psi,k,k\jmath}v_{\Phi,\jmath}$ has one free index and transforms into itself, so a contraction that vanishes in the rest frame vanishes in every frame. The components conspire; the transformation law does not even notice.
 
 ## The Weyssenhoff Condition
 
@@ -243,7 +243,7 @@ $$
 \frac{\gamma^{2}}{\gamma+1},
 $$
 
-which tends to $\tfrac12$ at low speed and to $\gamma$ at high speed. Evaluated: at $\beta_{\mathrm{vel}}=0.01$ the factor is $0.500\,038$, at $0.1$ it is $0.503\,782$, at $0.5$ it is $0.618\,802$ and at $0.9$ it is $1.597\,725$. The factor is a kinematic consequence of composing boosts and belongs to the Lorentz group's structure rather than to the spin's dynamics; the corpus writes it here for completeness and does not use it in the conservation law.
+which is $\cosh\theta_{\mathrm{rap}}-1+1/(1+\cosh\theta_{\mathrm{rap}})$ and tends to $\tfrac12$ at low speed and to $\gamma$ at high speed. Evaluated: at $\beta=0.01$, that is $\theta_{\mathrm{rap}}=0.010$, the factor is $0.500\,038$; at $\beta=0.1$, $\theta_{\mathrm{rap}}=0.100$, it is $0.503\,782$; at $\beta=0.5$, $\theta_{\mathrm{rap}}=0.549$, it is $0.618\,802$; and at $\beta=0.9$, $\theta_{\mathrm{rap}}=1.472$, it is $1.597\,725$. The factor is a kinematic consequence of composing boosts and belongs to the Lorentz group's structure rather than to the spin's dynamics; the corpus writes it here for completeness and does not use it in the conservation law.
 
 Does not supply: the averaging that turns one element's spin into a fluid's polarization. The polar word's $\vec u_s$ is one element's direction; the polarization of [Spin Fluid Physics in Biquaternionic Form](spin-fluid-physics-in-biquaternionic-form.html) is an average, and whether the average preserves the Frenkel condition in every frame is the question that the previous section marks as open.
 
@@ -287,7 +287,7 @@ The honest limits are three. The connection's equation is not derived here; the 
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | Polar word |
 | $\varrho$, $\theta_{\mathrm{pha}}$, $\tilde U_{\Psi,\mathrm b}$ | Scale, central angle, boost |
 | $\vec e_z$ | Frame's third direction, used by the value test |
-| $\beta_{\mathrm{vel}}=\vec v$, $\gamma$ | Velocity and boost factor |
+| $\theta_{\mathrm{rap}}$, $\beta=\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ | Rapidity and its readings: the velocity ratio and the boost factor; $\gamma\beta=\sinh\theta_{\mathrm{rap}}$ |
 | $\gamma^{2}/(\gamma+1)$ | Thomas factor |
 | $\frac{1}{2\pi}$ | Planck constant |
 | $\langle\ \rangle_{\natural}$, $\mathrm{Sc}$ | Quaternionic norm, scalar part |

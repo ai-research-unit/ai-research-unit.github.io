@@ -59,8 +59,7 @@ adiabatic expansion converge.
 **The identity the parent prizes.** On a massive scalar the only available length is the Compton wavelength, so the
 adiabatic ratio and the velocity ratio are the same number: $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=m/p=1/(\gamma\beta)$.
 That identity is the corner's reward — it says the adiabatic expansion is a statement about velocity, and it lets the
-corner print a number another corner owns. A massless mode has no rest frame, hence no $\gamma$ and no $\beta$ in the
-sense the identity needs, and the identity is undefined there.
+corner print a number another corner owns. In the parameter the identity is $\varepsilon_{\mathrm{ad}}=1/\sinh\theta_{\mathrm{rap}}=\operatorname{csch}\theta_{\mathrm{rap}}$, since $\gamma\beta=\sinh\theta_{\mathrm{rap}}$: it is a statement about the rapidity, monotone in it and defined for every finite angle. A massless mode has no rest frame, so its rapidity is not finite — it is the limit $\theta_{\mathrm{rap}}\to\infty$, where $\operatorname{csch}\theta_{\mathrm{rap}}\to0$ and the identity returns zero rather than nothing. The letter $\beta$ fails here twice over: $\beta=v$ needs the rest frame to measure $v$ from, and $\gamma$ then diverges at the same limit; the rapidity states the limit as the edge of its own range, which is what makes it the better variable at exactly this corner.
 
 ## The Number That Vanishes
 
@@ -87,10 +86,10 @@ one on which the corner states anything at the vacuum.
 
 ## No Rest Frame
 
-**The definition of the velocity ratio.** $\gamma=1/\sqrt{1-\beta^{2}}$ with $\beta=v$ requires a frame in which the
-mode is at rest, so that $v$ is measured from it. A massive particle has such a frame; a massless one does not,
-because it moves at the limiting speed in every inertial frame. So $\gamma$ is not merely large on a massless mode: it is not
-defined, and $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ has no value to assign.
+**The definition of the velocity ratio.** $\gamma=1/\sqrt{1-\beta^{2}}=\cosh\theta_{\mathrm{rap}}$ with $\beta=v=\tanh\theta_{\mathrm{rap}}$ requires a frame in which the
+mode is at rest, so that $\theta_{\mathrm{rap}}$ is measured from it. A massive particle has such a frame; a massless one does not,
+because it moves at the limiting speed in every inertial frame, which is $\theta_{\mathrm{rap}}=\infty$. So $\gamma$ is not merely large on a massless mode: it is not
+defined, and $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$ has the value $0$ at the limit and no value at a finite angle.
 
 **The two readings of the corner, and which one fails.** The corner can be read as an adiabatic statement — many
 oscillations per variation — or as a velocity statement — slow motion. On the fifteen at $\Xi=0$ the first reading

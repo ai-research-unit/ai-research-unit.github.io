@@ -481,7 +481,7 @@ The transformation itself is fixed by experiment, not by the algebra: aberration
 | $\mathbb{B}_{H}$ | Quaternion subspace (home of the spatial rotation rotors) |
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
 | $\beta = v$ | Velocity ratio of a frame or particle |
-| $\gamma = 1/\sqrt{1-\beta^2}$ | Lorentz factor |
+| $\gamma = 1/\sqrt{1-\beta^2}=\cosh\theta_{\mathrm{rap}}$, $\beta=\tanh\theta_{\mathrm{rap}}$ | Lorentz factor, read from the rapidity |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity biquaternion |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | Boost biquaternion (Hermitian for pure boosts) |
 | $\theta_{\mathrm{bst}}$ | Rapidity, $\tanh\theta_{\mathrm{bst}} = v_b$ |

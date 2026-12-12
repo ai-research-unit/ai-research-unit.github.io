@@ -256,7 +256,7 @@ $$
 \qquad
 \vec D=\epsilon\left(\vec E+\beta\,\mathrm{rot}\,\vec E\right),
 $$
-where $\beta$ is the **chiral parameter** of the medium, a real scalar of the dimension of a length, and $\epsilon,\mu,\beta$ are constants. At $\beta=0$ these are the relations of the preceding sections. The magnetoelectric coupling is what makes the reduction below a different problem rather than a relabelling of the same one.
+where $\beta$ is the **chiral parameter** of the medium, a real scalar of the dimension of a length, and $\epsilon,\mu,\beta$ are constants. The letter is the inverse-temperature letter and not the velocity ratio: a length, as in the thermal sector, and no rapidity enters this section, the medium's response carrying no boost. At $\beta=0$ these are the relations of the preceding sections. The magnetoelectric coupling is what makes the reduction below a different problem rather than a relabelling of the same one.
 
 **A name collision.** Everywhere else in this framework the same word labels the two values of a Dirac field: the element carries the subscript $L$ or $R$, that label takes those two values and no third, and it is read off the element rather than computed; for that sense see *Chiral Fermions in the Biquaternion Framework*. "Chiral medium" is the older use of the same word for an optically active material. The two senses are unrelated and are distinguished by context alone; the medium sense occurs only in this section and its two companions below. The physical motivation for the medium sense — organic molecules such as DNA at some frequencies, the pupil of the eye, and manufactured chiral materials — is recorded by the authors of the time-harmonic treatment cited below.
 
