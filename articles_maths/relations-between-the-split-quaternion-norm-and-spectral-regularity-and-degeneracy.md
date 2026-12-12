@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** All four potency names are asserted: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$, and nilpotent $\Sigma_{00}$, the last with the non-zero nilpotents of $\vec e_x+\vec e_y$ and its multiples.
+
 The split-quaternion algebra carries two quadratic conditions on one element. The split-quaternion norm is $q\bar q=t^2-S$, and the square of the vector part is $S=\vec v^2=-q_x^2+q_y^2+q_z^2$. The first is multiplicative and detects zero divisors; the second is the spectral discriminant and detects repeated eigenvalues. The two conditions are different. Neither implies the other, and neither is a function of the other. This article compares them, proves their independence, identifies their zero sets and their intersection, and shows how the norm, the characteristic polynomial and the minimal polynomial form a chain of invariants with two, four and six types. The spectral theory itself is *Spectral Regularity and Degeneracy in the Split-Quaternion Algebra*; the four combinations are *The Four Sectors of the Split-Quaternion Algebra*.
 
 **Notation.** A general element is $q=t+\vec v$, with $t\in\mathbb R$ and $\vec v=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$. The basis is $e_t=1,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x^2=-e_t$, $\vec e_y^2=\vec e_z^2=+e_t$ and $\vec e_x\vec e_y=\vec e_z$. Conjugation is $\bar q=t-\vec v$, and

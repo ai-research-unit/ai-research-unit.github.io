@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** All four potency names are asserted: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$, and nilpotent $\Sigma_{00}$ — the last trivial, at the origin alone, the algebra being reduced.
+
 An element $q=t+bj$ carries two quadratic conditions. The **split norm** $q\bar q=t^2-b^2$ is the determinant of left multiplication and the product of the eigenvalues; it vanishes exactly on the non-invertibles. The **spectral condition** $b^2$ is a quarter of the discriminant and the square of half the eigenvalue difference; it vanishes exactly when the eigenvalues coincide. This article compares them, proves that neither implies the other, and reads the four combinations as four sectors. The mixed sectors are the point: a zero divisor with distinct eigenvalues, and an invertible element with a repeated one.
 
 **Notation.** An element is $q=t+bj$, its conjugate is $\bar q=t-bj$, and the idempotents are $e_\pm=\tfrac12(1\pm j)$. The idempotent coordinates are $u=t+b$ and $v=t-b$, so that $q=ue_+ +ve_-$, the eigenvalues are $\lambda_+=u$ and $\lambda_-=v$, the split norm is $q\bar q=uv$, and $b=(u-v)/2$. The split norm is indefinite and is not a length. The corpus writes the same element $Q=q+jq'$, with its $q,q'$ equal to $t,b$ here and its $\Pi_\pm$ equal to the $e_\pm$.

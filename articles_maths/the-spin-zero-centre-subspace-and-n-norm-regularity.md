@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+
 The spin-zero carrier is the real line $\mathbb{R}e_t$, and its closure is the centre $\mathbb{C}e_t$. This article computes the $N$ norm on the closure and reads the first of the two predicates off it.
 
 The answer is the extreme one, and it is the opposite of the answer for the spin-half carrier. On the centre the norm is the square of the complex coordinate, so it vanishes at the origin alone. Every nonzero element of the centre is norm-regular. The centre is a copy of the complex field inside the algebra, no nonzero element of it is a zero divisor, and the null cone meets it in one point.

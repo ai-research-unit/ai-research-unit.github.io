@@ -37,7 +37,7 @@ $$
 \mathbb{B}^{\times}_1=\{\tilde Q:N(\tilde Q)=1\}\cong SL_2(\mathbb{C}).
 $$
 
-A **pure nilpotent** is a vector $\vec\Pi_{\mathrm{nil}}=\upsilon_x\vec e_x+\upsilon_y\vec e_y+\upsilon_z\vec e_z$ with $\vec\Pi_{\mathrm{nil}}^2=-B^2e_t=0$; it is **non-zero** when $\vec\Pi_{\mathrm{nil}}\neq0$. The dot product is $\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}=\sum_k\upsilon_{1k}\upsilon_{2k}$, and $\operatorname{Sc}(\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2})=-\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$. A **unipotent** element is $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a pure nilpotent; it is **non-trivial** when $\vec\Pi_{\mathrm{nil}}\neq0$. An element is **regular** (spectrally regular) when $B^2\neq0$, that is when it is semisimple with two distinct eigenvalues, and **defective** when it is not semisimple, that is when $B^2=0$ and $\vec Q\neq0$. The **spectral-degenerate cone** is $\mathcal S=\{B^2=0\}$, and the **null cone** is $\mathcal N=\{N=0\}$. The algebra, the norm and the cone are *Introduction to the Algebra of Biquaternions*, *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
+A **pure nilpotent** is a vector $\vec\Pi_{\mathrm{nil}}=\upsilon_x\vec e_x+\upsilon_y\vec e_y+\upsilon_z\vec e_z$ with $\vec\Pi_{\mathrm{nil}}^2=-B^2e_t=0$; it is **non-zero** when $\vec\Pi_{\mathrm{nil}}\neq0$. The dot product is $\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}=\sum_k\upsilon_{1k}\upsilon_{2k}$, and $\operatorname{Sc}(\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2})=-\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$. A **unipotent** element is $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a pure nilpotent; it is **non-trivial** when $\vec\Pi_{\mathrm{nil}}\neq0$. An element is **spectrally regular** when $B^2\neq0$, that is when it is semisimple with two distinct eigenvalues, **defective** when it is not semisimple, that is when $B^2=0$ and $\vec Q\neq0$, and **scalar** when $B^2=0$ and $\vec Q=0$; on the norm-one slice every element has $N=1$, so "regular" without qualifier always means spectrally regular and never norm-regular, and the only scalar element met below is $e_t$. The **spectral-degenerate cone** is $\mathcal S=\{B^2=0\}$, and the **null cone** is $\mathcal N=\{N=0\}$. The algebra, the norm and the cone are *Introduction to the Algebra of Biquaternions*, *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
 
 ## The Norm-One Slice and the Unipotent Elements
 
@@ -342,7 +342,7 @@ $$
 \tilde Q_2=c\,U,\qquad c\in\mathbb{C}^{\times},\quad U=e_t+\vec\Pi_{\mathrm{nil}},\quad \vec\Pi_{\mathrm{nil}}^2=0,\quad\vec\Pi_{\mathrm{nil}}\neq0,
 $$
 
-by *The N-Regular, Spectrally Degenerate Sector*, §*Definition and Characterisation*. For two such elements $\tilde Q_{2,i}=c_iU_i$,
+by *The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements*, §*Definition and Characterisation*. For two such elements $\tilde Q_{2,i}=c_iU_i$,
 
 $$
 \tilde Q_{2,1}\tilde Q_{2,2}=c_1c_2\,T,
@@ -390,12 +390,13 @@ Every element of the norm-one group except $-e_t$ is a product of two non-trivia
 
 - [The N-Regular Sector](the-n-regular-sector.html), for the norm-one group, the matrix identification $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$ and the polar retraction.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the quaternionic norm, its zero locus and the two norm cases.
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the unipotent elements, the scalar line and the Jordan part.
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the unipotent elements, the scalar line and the Jordan part.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the group law on the sector, the product formula $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$ and the two roots $s=0$ and $s=2$.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial, the discriminant, the cone and the similarity classification.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the place of the defective elements in them.
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the nilpotents whose shift by $e_t$ these unipotents are, and their place in the null cone.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the matrix model, the basis images and the isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$.
 - [The $M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for $\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2Q_t$ and $\det\mathsf{M}_2(\tilde Q)=N(\tilde Q)$.
-- [The N-Degenerate, Spectrally Degenerate Sector](the-n-degenerate-spectrally-degenerate-sector.html), for the pure nilpotents and the nilpotent stratum.
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the pure nilpotents and the nilpotent stratum.
 - [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the defective elements, their Jordan form and their centraliser.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, the conjugation and the remarkable subspaces.

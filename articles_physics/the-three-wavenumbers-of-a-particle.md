@@ -69,11 +69,11 @@ Why wave numbers rather than wavelengths. A derivative carries an inverse length
 Conservation is a sum, and that settles it. Energies and momenta add, so the coefficients add, and the element adds:
 
 $$
-\tilde\Upsilon_{\Phi}=\sum_{\imath\tilde\Upsilon_{\Phi,i},
+\tilde\Upsilon_{\Phi}=\sum_{\imath}\tilde\Upsilon_{\Phi,i},
 \qquad
 \nu_t^{\prime}=\sum_i \nu_{t,i}^{\prime},
 \qquad
-\vec\nu_{\Phi}=\sum_{\imath\vec\nu_{\Phi,i},
+\vec\nu_{\Phi}=\sum_{\imath}\vec\nu_{\Phi,i},
 $$
 
 for the parts of a state and for the products of a collision. One sum replaces three, because the three coefficients travel in one element. Wavelengths do not add: the wavelength of a sum is the reciprocal of a sum of reciprocals. A conservation law written in wavelengths is a statement about harmonics, and a conservation law written in wave numbers is a statement about addition. That is the whole reason a quantum field is discussed in wave numbers.

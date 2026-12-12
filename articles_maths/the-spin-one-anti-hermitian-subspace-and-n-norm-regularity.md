@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+
 The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, and its closure is the anti-Hermitian subspace $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$. This article computes the $N$ norm on the closure and on the carrier.
 
 The answer is the third of the three possible answers, and it is the one in the middle. On the closure the norm is real and indefinite, of inertia $(3,1)$, and its null locus is a genuine cone of real dimension $3$ with two nappes. On the carrier the same formula restricts to a positive definite form, so the carrier is norm-regular away from the origin and the cone touches it only at that point. The extra line $\mathbb{R}(ie_t)$ is negative definite, and the indefiniteness of the closure comes entirely from adding the two pieces together.

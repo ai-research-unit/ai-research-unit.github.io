@@ -15,6 +15,8 @@ This article is the pilot of the polar programme in the physics corpus: the obje
 
 The conventions are those of the companion articles. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^{2}=-e_t$, and central scalar imaginary $i$. The Hermitian conjugation is ${}^{*}$, the Hermitian subspace is $\mathbb{B}_{\Psi}$, the anti-Hermitian subspace is $\mathbb{B}_{\Phi}$. A state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}\in\mathbb{R}^{3}$ and $|\vec s_{\Psi}|\leq1$. The positive factor of the polar decomposition is written $\tilde M_{\mathrm{kraus},H}$ and the partial isometry $\tilde M_{\mathrm{kraus},0}$; they are the $\tilde M_{\mathrm{kraus},H}$ and $\tilde M_{\mathrm{kraus},0}$ of the generalized Cartan pairing, and the subscripts keep them apart from the Hamiltonian $\tilde{H}_{\Psi,R}$ and the $*$-unitary element $\tilde M_{\mathrm{kraus},0}$ of a channel. The doubled scalar part is $2\,\mathrm{S}\tilde Q=2\operatorname{S}\tilde Q=2Q_t$, read at normalisation.
 
+The projections are idempotents, and in the potency vocabulary a non-trivial one is an element of the scaled idempotent sector $\Sigma_{01}$ with coefficient $\digamma_{\mathrm{scl}}=1$; a scaled effect $\lambda\tilde\Pi$ with $\lambda\neq1$ is the same idempotent with $\digamma_{\mathrm{scl}}=1/(2Q_t)=\lambda$, that is, at potency $\digamma_{\mathrm{ptc}}=1/\lambda$.
+
 ## The Results It Uses
 
 | result | established in | used here for |
@@ -79,7 +81,7 @@ with $\tilde M_{\mathrm{kraus},H}^{+}$ the Moore–Penrose inverse. This is the 
 In the singular value form, with at most two terms because $\mathbb{B}\cong M_2(\mathbb{C})$,
 
 $$
-\tilde M_{\mathrm{kraus}}=\sum_{\imath\sigma_i\,u_i v_i^{*},\qquad \tilde M_{\mathrm{kraus},H}=\sum_{\imath\sigma_i\,u_i u_i^{*},\qquad \tilde M_{\mathrm{kraus},0}=\sum_i u_i v_i^{*},
+\tilde M_{\mathrm{kraus}}=\sum_{\imath}\sigma_i\,u_i v_i^{*},\qquad \tilde M_{\mathrm{kraus},H}=\sum_{\imath}\sigma_i\,u_i u_i^{*},\qquad \tilde M_{\mathrm{kraus},0}=\sum_i u_i v_i^{*},
 $$
 
 with $\sigma_i\geq0$, and $u_i,v_i$ orthonormal in the matrix model. The two readings are:

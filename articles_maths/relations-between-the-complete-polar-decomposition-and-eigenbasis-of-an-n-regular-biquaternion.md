@@ -689,7 +689,7 @@ This is the precise sense in which the Jordan reading and the polar reading are 
 
 The exponential of $\mathbb{B}$ is not injective. Its kernel is the set of exponents that exponentiate to the identity; by *Biquaternion Elementary Functions*, §*The Exponential*, it consists of the diagonalisable elements whose eigenvalues lie in $2\pi i\mathbb{Z}$, and it is not a subgroup. In spectral terms:
 
-* in the distinct case, the logarithms of an invertible element are $\operatorname{Log}\tilde Q+2\pi i(m\tilde\Pi_{\mathrm{id},+}+n}\tilde\Pi_{\mathrm{id},-})$, a copy of $\mathbb{Z}^2$;
+* in the distinct case, the logarithms of an invertible element are $\operatorname{Log}\tilde Q+2\pi i(m\tilde\Pi_{\mathrm{id},+}+n\tilde\Pi_{\mathrm{id},-})$, a copy of $\mathbb{Z}^2$;
 * in the scalar case, the logarithms are the translate $\operatorname{Log}Q_t\,e_t+\ker\exp$ of the whole kernel by the scalar logarithm, because every kernel element may be added;
 * in the Jordan case, the logarithm is discrete, one point for each choice of the scalar logarithm;
 * on the zero-divisor and nilpotent boundary there is no logarithm.
@@ -742,7 +742,7 @@ which is a nonzero complex multiple of a minimal idempotent when $\tilde u_{\mat
 
 ### Across the Wall
 
-Seen from the regular sector $\Sigma_{11}$, the locus $B^2=0$ is the wall at which the two eigenvalues $\lambda_\pm=Q_t\pm iB$ coalesce. The eigenprojectors
+Seen from the apotent sector $\Sigma_{11}$, the locus $B^2=0$ is the wall at which the two eigenvalues $\lambda_\pm=Q_t\pm iB$ coalesce. The eigenprojectors
 
 $$
 \tilde\Pi_{\mathrm{id},\pm}=\frac12\bigl(e_t\mp i\vec Q/B\bigr)
@@ -1067,7 +1067,7 @@ Read down a column for one algebra and across a row for one concept. The first t
 | $U_t=\operatorname{Sc}\tilde U$, $\vec U=\operatorname{Vect}\tilde U$ | its scalar and vector parts |
 | $\operatorname{Sc}$, $\operatorname{Vect}$ | scalar part, vector part |
 | $\operatorname{Arg}$ | the principal argument in $(-\pi,\pi]$ |
-| $\Sigma_{10}$ | the N-regular, spectrally degenerate sector |
+| $\Sigma_{10}$ | the N-regular, spectrally degenerate sector, the scaled unipotent sector |
 | $\vec\Pi_{\mathrm{nil}}=\vec Q/Q_t$ | the null vector of the normal form, $\vec\Pi_{\mathrm{nil}}^2=0$ |
 | $\varepsilon=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ | the sign of the scalar part of the unit factor |
 | $\zeta,\eta$ | a Jordan chain, $\vec\Pi_{\mathrm{nil}}\zeta=0$, $\vec\Pi_{\mathrm{nil}}\eta=\zeta$ |

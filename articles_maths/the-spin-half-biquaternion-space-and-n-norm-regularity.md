@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
+
 The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and its closures are the two ideals and their sum. This article computes the $N$ norm on all of them, and the answer is the extreme one.
 
 On the plane the norm vanishes identically. Not at one point, not on a line: at every point. The plane is a null plane, and every element of it is norm-degenerate. The same holds for the whole ideal that contains it, since the norm is multiplicative and the idempotent has norm zero. So the carrier of spin one half is the one carrier on which the predicate fails everywhere, and the failure is structural rather than accidental.
@@ -132,7 +134,7 @@ $$
 | plane $\Sigma$ | $0$ | the whole plane |
 | vector part $\mathfrak{k}$ | $\lvert\vec v\rvert^{2}$ | $\{0\}$ |
 
-**Where the carrier sits.** Every nonzero element of the plane is norm-degenerate and, as the companion article shows, spectrally regular. So the plane away from the origin lies in the sector $\Sigma_{01}$, the sector of the null and spectrally regular elements. The centre lies in $\Sigma_{10}$ and the vector part in $\Sigma_{11}$. The sector $\Sigma_{00}$, in which both predicates fail, is met by no carrier except at the origin.
+**Where the carrier sits.** Every nonzero element of the plane is norm-degenerate and, as the companion article shows, spectrally regular. So the plane away from the origin lies in the scaled idempotent sector $\Sigma_{01}$, the sector of the null and spectrally regular elements. The centre lies in the scaled unipotent sector $\Sigma_{10}$ and the vector part in the apotent sector $\Sigma_{11}$. The sector $\Sigma_{00}$, in which both predicates fail, is met by no carrier except at the origin.
 
 ## Summary
 
@@ -174,6 +176,6 @@ The norm of the idempotent is zero, and by multiplicativity the norm vanishes on
 - [Primitive Idempotents and Minimal Left Ideals](primitive-idempotents-and-minimal-left-ideals.html), for the idempotents as the generators of the ideals
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm, its multiplicativity and its zero locus
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four sectors
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html), for the sector in which the plane away from the origin lies
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the sector in which the plane away from the origin lies
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the idempotents and the splitting of the algebra
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

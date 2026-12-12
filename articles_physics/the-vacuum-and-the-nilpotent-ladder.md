@@ -33,7 +33,7 @@ The readings are readings and not a model. The stratum is cut on the algebra by 
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the sector, its three descriptions, the geometry, the elements, the annihilators, the corner data, the origin and the products | [The N-Degenerate, Spectrally Degenerate Sector](../articles_maths/the-n-degenerate-spectrally-degenerate-sector.html) |
+| the sector, its three descriptions, the geometry, the elements, the annihilators, the corner data, the origin and the products | [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](../articles_maths/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html) |
 | the canonical Jordan basis of a defective element, and the pair selected by the Hermitian form | [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html) |
 | the characteristic polynomial, the two eigenvalues and the discriminant | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the two predicates, the independence of the cones and the single point where both degenerations coincide | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
@@ -178,6 +178,8 @@ $$
 So the stratum's condition on the field is the classical nullness condition. Two real equations on six real data, and the dictionary between the field pair and the pure element is a bijection.
 
 ## The Sector
+
+This is the **nilpotent** sector, and its potency name is the only one of the four that is literal: every element of $\Sigma_{00}$ satisfies $\tilde Q^{2}=0$, at the scale $c=1$ and at every other. The ladder below is complex; on either real slice the only nilpotent is the origin, so the physical vacuum is the apex alone.
 
 The three descriptions are proved by one identity.
 
@@ -421,7 +423,7 @@ The four strata carry the four behaviours of a one-parameter group.
 
 | stratum | flow | type |
 | --- | --- | --- |
-| $\Sigma_{11}$, the open stratum | $e^{\theta Q_t}\bigl(\cos(\theta B)e_t+\sin(\theta B)\vec U\bigr)$ | elliptic with a scale |
+| $\Sigma_{11}$, the apotent sector, the open stratum | $e^{\theta Q_t}\bigl(\cos(\theta B)e_t+\sin(\theta B)\vec U\bigr)$ | elliptic, with coefficient $\digamma_{\mathrm{scl}}$ |
 | $\Sigma_{10}$, the rest frame | a repeated eigenvalue with a defect linear in $\theta$ | parabolic with a scale |
 | $\Sigma_{01}$, the light ray | the same formula, with a root and no defect | elliptic with a scale |
 | $\Sigma_{00}$, the nilpotent | $e_t+\theta\tilde Q$, every eigenvalue $1$ | parabolic, unipotent |
@@ -874,7 +876,7 @@ The four strata are strata of one algebra and not four algebras. The partition i
 | --- | --- |
 | $\tilde Q$, $\vec Q$, $Q_t$ | a biquaternion and its vector and scalar parts |
 | $N$, $B^{2}$ | the quaternionic norm $Q_t^{2}+B^{2}$ and the vector square $Q_x^{2}+Q_y^{2}+Q_z^{2}$ |
-| $\Sigma_{00}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{11}$ | the four strata, by the truth values of $N=0$ and $B^{2}=0$ |
+| $\Sigma_{00}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{11}$ | the four strata — nilpotent, scaled idempotent, scaled unipotent, apotent — by the truth values of $N=0$ and $B^{2}=0$ |
 | $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degeneracy cone |
 | $\vec\Pi_{\mathrm{nil}}$ | a non-zero nilpotent of the stratum |
 | $\vec u_{\mathrm r}$, $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | the particular spatial direction and its ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |

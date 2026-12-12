@@ -5,6 +5,8 @@
 
 **Claim.** An element $\tilde Q=Q_te_t+\vec Q$ (scalar part $Q_t$, vector part $\vec Q$) has the spectrum $\eta_{\pm}=Q_t\pm iB$ with $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, decided by one equation with no matrix — $\eta$ is an eigenvalue exactly when $\tilde Q-\eta e_t$ is not invertible, that is when $(\eta-Q_t)^{2}+B^{2}=0$ — and the single condition $B^{2}\neq0$ is simultaneously distinct eigenvalues, semisimplicity and the existence of an eigenbasis; on $B^{2}=0$, the spectral-degenerate cone, the modes coalesce and no basis exists.
 
+**The potency names.** The four classes are the four spectrum shapes: **apotent**, **scaled idempotent**, **scaled unipotent**, **nilpotent**.
+
 ## The Load-Bearing Ideas
 
 ### 1. The criterion, and the polynomial it produces

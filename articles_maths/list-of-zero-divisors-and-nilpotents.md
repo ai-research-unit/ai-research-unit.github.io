@@ -75,6 +75,8 @@ The torsion case is where the three kinds of zero divisor separate most cleanly:
 
 The two eight-dimensional cases are the contrast the corpus records: $\mathbb{B}$ has both kinds, since the vanishing of its norm produces nilpotents as well as idempotents, while $\mathbb{B}_{\mathrm{spl}}$ has only the idempotents, since it is isomorphic to the product $\mathbb{H} \oplus \mathbb{H}$ of two division rings and a product of division rings has no nonzero nilpotents. The matrix ring $M_2(\mathbb{R})$ is semisimple and has no nonzero nilpotent ideal, yet it has nilpotent elements: semisimplicity forbids a nilpotent ideal and not a nilpotent element.
 
+In $\mathbb{B}$ the two kinds are the two strata of the punctured null cone. Both the non-zero nilpotents and the complex multiples of the non-trivial idempotents are zero divisors and non-invertible, and both have $N=0$. They differ in the spectral condition: $B^2=0$ for the nilpotents and $B^2\neq0$ for the idempotents. *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra* gives the status table.
+
 ## The Reduced Rings
 
 | Ring | Why it has no nonzero nilpotent | Introduced in |

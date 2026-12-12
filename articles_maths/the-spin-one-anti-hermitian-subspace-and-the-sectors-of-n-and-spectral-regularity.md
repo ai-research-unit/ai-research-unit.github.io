@@ -320,6 +320,8 @@ four, and the one is the anti-Hermitian space.
 | ideal $S_+$ | $4$ | $\Sigma_{01}$, $\Sigma_{00}$ |
 | anti-Hermitian space $\mathbb{B}_\Phi$ | $4$ | $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ |
 
+In the potency names this is the only proper closure that meets the apotent, the scaled unipotent, the scaled idempotent and the nilpotent sectors at once.
+
 **Theorem (the closure is the only proper one that meets all four).** The anti-Hermitian space meets each of the four sectors, and no other proper
 subspace among the closures of the three carriers does.
 
@@ -394,10 +396,10 @@ the inertia $(3,1)$ and the null cone.
 predicate alone, the purely imaginary spectrum and the degenerate line.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html),
 for the two predicates, the four sectors and the strata.
-- [The N-Regular, Spectrally Regular Sector](the-n-regular-spectrally-regular-sector.html), for the sector that contains the carrier.
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html), for the sector that contains the null cone of the
+- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the sector that contains the carrier.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the sector that contains the null cone of the
 closure.
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the sector that contains the line
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the sector that contains the line
 $\mathbb{R}(ie_t)$.
 - [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity.html),
 for the same question answered on the centre.

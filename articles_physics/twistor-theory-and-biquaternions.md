@@ -11,6 +11,8 @@ The biquaternion framework of this series is built on the complexified quaternio
 
 The article first outlines the twistor construction, then exhibits the shared module, then distinguishes the several four-complex-dimensional objects that are easily confused, then explains why the twistor has two components and why it carries no product, then reads the reduced biquaternions as a module over twistor space, then compares the treatment of the null cone, and finally states the divergences in aim.
 
+In the potency vocabulary the null cone shared by the two constructions is $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents. The incidence geometry of the two is the incidence of the first family with its own polar.
+
 ## The Twistor Programme in Outline
 
 A **twistor** is an element of $T \cong \mathbb{C}^4$. In two-spinor notation [Penrose and Rindler 1984] it is a pair

@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
+
 **The question.** The spin-half carrier is the plane of multiples of a rank-one projection and its closures are the minimal left ideals. What is the determinant on these spaces, and is any element of a single ideal N-regular?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Half Biquaternion Space and N Norm Regularity](the-spin-half-biquaternion-space-and-n-norm-regularity.html). There the norm is $Q_t^2+Q_x^2+Q_y^2+Q_z^2$ and the null plane is $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$; here the norm is $\det A$, the plane is $\mathbb{C}P$ and the ideal is $M_2P$. The statements are the same statements, and only the writing is new.
@@ -84,7 +86,7 @@ because the two pure terms vanish. Verified on a hundred random pairs to $10^{-1
 | plane and ideals | $0$ | the whole space |
 | vector part $\mathfrak{su}(2)$ | $\lvert v\rvert^2$ | $\{0\}$ |
 
-**Where the carrier sits.** The plane away from the origin lies in $\Sigma_{01}$: singular and spectrally regular. The centre lies in $\Sigma_{10}$ and the vector part in $\Sigma_{11}$.
+**Where the carrier sits.** The plane away from the origin lies in the scaled idempotent sector $\Sigma_{01}$: singular and spectrally regular. The centre lies in the scaled unipotent sector $\Sigma_{10}$ and the vector part in the apotent sector $\Sigma_{11}$.
 
 ## Worked Example
 

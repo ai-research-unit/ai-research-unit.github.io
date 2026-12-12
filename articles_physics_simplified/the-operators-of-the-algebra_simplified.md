@@ -5,6 +5,8 @@
 
 **Claim.** The algebra acting on itself has three shapes of action and no fourth — multiply on the left, on the right, or on both sides,
 
+**The potency names.** The operators are classified by the four classes, which are the four sectors: **apotent**, **scaled idempotent**, **scaled unipotent**, **nilpotent**.
+
 $$
 L_{\tilde Q}(\tilde X)=\tilde Q\tilde X,\qquad R_{\tilde Q}(\tilde X)=\tilde X\tilde Q,\qquad T_{\tilde Q,\tilde P}(\tilde X)=\tilde Q\tilde X\tilde P,
 $$

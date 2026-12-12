@@ -186,6 +186,8 @@ $$
 
 The idempotents, their classification and their Peirce systems are *Peirce Decompositions of the Biquaternion Algebra*; the factorisation is recorded here because it places the non-pure zero divisors in the same Peirce framework as the pure ones.
 
+**Remark (the two strata as idempotents and nilpotents).** The pure stratum is the set of non-zero nilpotents, with $B^2=\vec Q^2=0$. The non-pure stratum is the set of non-zero complex multiples of non-trivial idempotents; the idempotent itself, $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$, has $Q_t=\tfrac12$ and $B^2=-\tfrac14$, and a multiple $2Q_t\tilde\Pi_{\mathrm{id}}$ has $B^2=-Q_t^2\neq0$. Both strata consist of zero divisors and of non-invertible elements; they differ in the spectral condition, $B^2=0$ on the pure stratum and $B^2\neq0$ on the non-pure stratum. The status table is *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
+
 **Theorem (the zero-divisor set).** The set
 
 $$
@@ -263,6 +265,7 @@ The $\natural$-degenerate case is the null cone, with the origin at its apex and
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the comparison of the norm with the spectral condition, the four sectors and the information each invariant carries.
 - [The N-Regular Sector](the-n-regular-sector.html), for the group of invertibles as a sector, its matrix model, its topology and its two spectral sectors.
 - [The N-Degenerate Sector](the-n-degenerate-sector.html), for the null cone, its three strata, its link and its degenerate polar decomposition.
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the membership, the status table and the spectral split of the two strata.
 - Richard D. Schafer, *An Introduction to Nonassociative Algebras* (Academic Press, 1966), for the norm and the one-sided inverses of a non-associative algebra.
 - Nathan Jacobson, *Structure and Representations of Jordan Algebras* (American Mathematical Society, 1968), for a quadratic form defined by a product and its multiplicative law.
 - J. P. Ward, *Quaternions and Cayley Numbers: Algebra and Applications* (Kluwer, Dordrecht, 1997), for the complex-valued norm of the biquaternion algebra.

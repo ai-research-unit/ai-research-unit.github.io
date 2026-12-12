@@ -169,10 +169,10 @@ Set $m=0$ and every quantity above stops being a value of a fluid. Each item, an
 
 At $m=0$ the amplitude is not driven to zero by a path: it is forced into the kernel of a null symbol, and the kernel is the right ideal $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, every element of which has $N=0$. The field is null because the equation says so at $m=0$, not because a family of fields shrank.
 
-What survives is three data and none of them is a density: a unit direction $\vec u$, an intensity $\lvert\varkappa\rvert^{2}$, and the sign of the energy. That is the data of a current,
+What survives is three data and none of them is a density: a unit direction $\vec u$, an intensity $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$, and the sign of the energy. That is the data of a current,
 
 $$
-j_{\imath}=\frac12\lvert\varkappa\rvert^{2}\bigl(1,\vec u\bigr),
+j_{\imath}=\frac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}\bigl(1,\vec u\bigr),
 $$
 
 so the object at the corner is a null current, and the word "fluid" is a shorthand that stops being true at $m=0$. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here.
@@ -239,10 +239,10 @@ If both rungs lost everything, the coincidence of the two cones would be a coinc
 
 ## The Value Chart at Zero Mass
 
-With $\varkappa$ a complex constant and $\theta=-2\pi\nu_t't'+2\pi\vec\nu_\Phi\cdot\vec X$,
+With $\digamma_{\mathrm{scl}}$ a complex constant and $\theta=-2\pi\nu_t't'+2\pi\vec\nu_\Phi\cdot\vec X$,
 
 $$
-\tilde\Xi(X)=\varkappa\,\tilde\Pi_{\mathrm{id}}\,e^{i\theta},\qquad \tilde\Upsilon_\Phi\,\tilde\Pi_{\mathrm{id}}=0,\qquad N(\tilde\Upsilon_\Phi)=0,
+\tilde\Xi(X)=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}}\,e^{i\theta},\qquad \tilde\Upsilon_\Phi\,\tilde\Pi_{\mathrm{id}}=0,\qquad N(\tilde\Upsilon_\Phi)=0,
 $$
 
 which solves the massless first-order equation exactly, because the symbol annihilates the amplitude.
@@ -250,7 +250,7 @@ which solves the massless first-order equation exactly, because the symbol annih
 $N$ is multiplicative, $N(\tilde\Pi_{\mathrm{id}})=0$, so
 
 $$
-N\bigl(\tilde\Xi(X)\bigr)=\varkappa^{2}e^{2i\theta}N(\tilde\Pi_{\mathrm{id}})=0\quad\text{for every }X ,
+N\bigl(\tilde\Xi(X)\bigr)=\digamma_{\mathrm{scl}}^{2}e^{2i\theta}N(\tilde\Pi_{\mathrm{id}})=0\quad\text{for every }X ,
 $$
 
 and the polar word fails at every event of the wave, not at a set of events and not on a hypersurface: the whole world line is off the chart's domain. The label chart fails at one point of label space and the value chart fails everywhere in spacetime, which is what "the two charts fail on one wave" has to mean if it is to mean anything.
@@ -258,11 +258,11 @@ and the polar word fails at every event of the wave, not at a set of events and 
 The Euclidean size is constant and nonzero:
 
 $$
-\langle\tilde\Xi\rangle_{*}=\lvert\varkappa\rvert^{2}\langle\tilde\Pi_{\mathrm{id}}\rangle_{*}=\tfrac12\lvert\varkappa\rvert^{2},
+\langle\tilde\Xi\rangle_{*}=\lvert\digamma_{\mathrm{scl}}\rvert^{2}\langle\tilde\Pi_{\mathrm{id}}\rangle_{*}=\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2},
 \qquad
 \rho_{\mathrm{num}}=\lvert N(\tilde\Xi)\rvert=0 ,
 \qquad
-j_0=\langle\tilde\Xi\rangle_{*}=\tfrac12\lvert\varkappa\rvert^{2}\neq0 .
+j_0=\langle\tilde\Xi\rangle_{*}=\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}\neq0 .
 $$
 
 A current with no density. The time component is finite while the proper density vanishes, so the product $\gamma\rho_{\mathrm{num}}$ is finite with $\gamma$ without a value and $\rho_{\mathrm{num}}$ zero: the wave carries a current and has no rest frame, which is the same statement twice. The pair $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is continuous at the corner, exactly as the first article proved, and the corner is the case $\rho_{\mathrm{num}}\to0$ at fixed size.
@@ -272,9 +272,9 @@ A density is quadratic in the field, so the only labels it can carry are differe
 | quantity | the null wave |
 | --- | --- |
 | $N(\tilde\Xi(X))$ | $0$ at every event, forced by the kernel |
-| $\langle\tilde\Xi\rangle_{*}$ | $\tfrac12\lvert\varkappa\rvert^{2}$, constant |
+| $\langle\tilde\Xi\rangle_{*}$ | $\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}$, constant |
 | $\rho_{\mathrm{num}}$ | $0$ |
-| $j_0$ | $\tfrac12\lvert\varkappa\rvert^{2}$ |
+| $j_0$ | $\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}$ |
 | $\gamma$ | no value |
 | $\lvert\vec v\rvert$ | no value |
 
@@ -302,7 +302,7 @@ What the containment buys. It turns "both charts fail there" from a remark into 
 
 The earlier article says "the one-sided wave", and both halves of that phrase need repair. The first half first.
 
-At a given null label the solutions are a family, not a single wave. The kernel $\tilde\Pi_{\mathrm{id}}\mathbb{B}$ has four real parameters, so the amplitudes at that label are $\varkappa\tilde\Pi_{\mathrm{id}}\tilde B$ for a fixed projector and an arbitrary right multiplyer; only the scale and phase of $\varkappa$ are visible in the quantities of this article. The corner is one label and a family, and calling it "one wave" is shorthand for "one label".
+At a given null label the solutions are a family, not a single wave. The kernel $\tilde\Pi_{\mathrm{id}}\mathbb{B}$ has four real parameters, so the amplitudes at that label are $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}\tilde B$ for a fixed projector and an arbitrary right multiplyer; only the scale and phase of $\digamma_{\mathrm{scl}}$ are visible in the quantities of this article. The corner is one label and a family, and calling it "one wave" is shorthand for "one label".
 
 The values are two waves at two labels. The check is explicit:
 
@@ -371,7 +371,7 @@ The two failures are level sets of one function $\nu_m^{2}$ apart. The fluid cha
 
 At that value the two failures are one factorisation. The null symbol's kernel is $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, and because $N$ is multiplicative and $N(\tilde\Pi_{\mathrm{id}})=0$, every element of the kernel is on the value cone: the set the label chart keeps is inside the set the value chart refuses. Verified to $4.4\times10^{-16}$ on a hundred random multiples, and proved in one line.
 
-The wave carries a current and has no density. $N(\tilde\Xi)=0$ and $\langle\tilde\Xi\rangle_{*}=\tfrac12\lvert\varkappa\rvert^{2}$ at every event, so $\rho_{\mathrm{num}}=0$ and $j_0=\tfrac12\lvert\varkappa\rvert^{2}$: the corner is the place where article one's two numbers separate completely while the current stays finite.
+The wave carries a current and has no density. $N(\tilde\Xi)=0$ and $\langle\tilde\Xi\rangle_{*}=\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}$ at every event, so $\rho_{\mathrm{num}}=0$ and $j_0=\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}$: the corner is the place where article one's two numbers separate completely while the current stays finite.
 
 "One wave" is one label, two helicities and a four-real-dimensional family. Each null label annihilates exactly one idempotent and the mirror label the mirror one, so helicity is locked to momentum by a rank count. And the wave is the null wave, not the one-sided one, since that word is already the Dirac chiral pair's.
 
@@ -392,11 +392,11 @@ The label chart's failure is a projection and not a divergence. Its least-square
 | $\Sigma(\tilde\Upsilon_\Phi)$ | the algebra-valued symbol of the first-order rung |
 | $L_{\tilde Q}$ | left multiplication by $\tilde Q$ as a real map on eight coordinates |
 | $\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id},-}$ | $\tfrac12(e_t\pm i\vec u)$, idempotents on the value cone |
-| $\varkappa$ | the complex amplitude of the null wave |
+| $\digamma_{\mathrm{scl}}$ | the coefficient of the idempotent in the null wave, its complex amplitude |
 | $\vec u$ | the unit direction of the null momentum, $-\vec u_p$; the only spatial axis used, named so that every statement rotates |
 | $\vec u_p=2\pi\vec\nu_\Phi/\lvert2\pi\vec\nu_\Phi\rvert$ | the direction of the momentum |
 | $\gamma=E/m$ | the time-dilation factor; finite at $m>0$, absent at the cone |
-| $j_{\imath}$ | the current; $\tfrac12\lvert\varkappa\rvert^{2}(1,\vec u)$ at the corner |
+| $j_{\imath}$ | the current; $\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}(1,\vec u)$ at the corner |
 | $\rho_{\mathrm{num}}=\lvert N\rvert$ | the proper density, the invariant length |
 | $j_0=\langle\tilde\Xi\rangle_{*}$ | the current's time component |
 

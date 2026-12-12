@@ -201,6 +201,14 @@ The zero divisors split into two families.
 
 **The cone.** The condition $Q_{1t}^2+B_1^2=0$ is one complex equation in the four complex coordinates of $\tilde Q_1$, and its gradient $(2Q_{1t},2Q_{1x},2Q_{1y},2Q_{1z})$ vanishes only at the origin. The zero-divisor set is therefore a complex cone of complex dimension $3$, of real dimension $6$, smooth away from the origin, with the pure family as the subcone $Q_{1t}=0$ of complex dimension $2$, of real dimension $4$.
 
+**The two families as idempotents and nilpotents.** The pure family is exactly the set of non-zero nilpotents, with $\tilde Q_1^2=0$, $Q_{1t}=0$ and $B_1^2=0$. The non-pure family is exactly the set of non-zero complex multiples of non-trivial idempotents,
+
+$$
+\tilde Q_1=2Q_{1t}\tilde\Pi_{\mathrm{id}},\qquad \tilde\Pi_{\mathrm{id}}=\frac{\tilde Q_1}{2Q_{1t}},\qquad \tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},
+$$
+
+with $B_1^2=-Q_{1t}^2\neq0$. Every element of either family has $Q_{1t}^2+B_1^2=0$, so it is a zero divisor and it is not invertible. The families differ in the spectral condition: $B_1^2=0$ on the pure family and $B_1^2\neq0$ on the non-pure family, so the nilpotents are spectrally degenerate and the idempotent multiples spectrally regular. The membership question and the status table are *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
+
 **Products.** Let $\tilde Q_1$ be a zero divisor with a non-zero element $\tilde Q_3$ in its left annihilator, $\tilde Q_3\tilde Q_1=0$. For every $\tilde Q_2$,
 
 $$
@@ -256,4 +264,5 @@ has $B_1^2=1+i^2=0$ and is invertible, with $Q_{1t}^2+B_1^2=1$.
 - [The Element, the Coordinates and the Conjugations](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the product and the conjugate.
 - [The Square of an Element](the-square-of-an-element-in-the-biquaternion-algebra.html), for the square and the pure isotropic case.
 - [Nilpotents](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the pure family of the zero divisors.
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the membership, the status table and the spectral split of the two families.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the basis.

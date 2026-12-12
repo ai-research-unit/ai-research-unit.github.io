@@ -32,7 +32,7 @@ with both $Q_t$ and $\vec Q$ complex, so $N=0$ is two real equations on eight re
 
 ### 3. It is a cone, and it fails at every amplitude
 
-$N(c\tilde Q)=c^{2}N(\tilde Q)$ for central $c$, so the set is a union of complex lines through the origin — the name is exact and the failure is uniform in amplitude. Checked on a family: for $\tilde X=e_t+i\vec e_z$ scaled by $0.3$, $1$ and $5$, the norm is $0$ in all three cases while the Hermitian norm is $0.18$, $2$ and $50$ — the field grows and the chart never returns.
+$N(\digamma_{\mathrm{scl}}\tilde Q)=\digamma_{\mathrm{scl}}^{2}N(\tilde Q)$ for central $\digamma_{\mathrm{scl}}$, so the set is a union of complex lines through the origin — the name is exact and the failure is uniform in amplitude. Checked on a family: for $\tilde X=e_t+i\vec e_z$ scaled by $0.3$, $1$ and $5$, the norm is $0$ in all three cases while the Hermitian norm is $0.18$, $2$ and $50$ — the field grows and the chart never returns.
 
 ### 4. Two named families sit on the cone with non-zero density
 

@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+
 The spin-one carrier is the vector part $\mathfrak{k}$ and its closure is the anti-Hermitian subspace $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$. This article computes the second predicate on the closure and on the carrier.
 
 The answer is the mild one, and it is worth stating plainly because the two other carriers are extreme. On the carrier the two eigenvalues are $\pm i\lvert\vec v\rvert$, distinct for every nonzero $\vec v$, so the carrier is spectrally regular at every point except the origin. On the closure the degenerate locus is exactly the extra line $\mathbb{R}(ie_t)$, of real dimension one: an element is degenerate when its vector part vanishes and at no other time. So the closure is degenerate on a line and regular on the complement of it, and the carrier avoids the line altogether.
@@ -189,6 +191,6 @@ On the anti-Hermitian closure the square of the vector part is $\lvert\vec v\rve
 - [The Spin-One Anti-Hermitian Subspace and N Norm Regularity](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity.html), for the other predicate on the same space
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four sectors
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and the quadratic relation
-- [The N-Regular, Spectrally Regular Sector](the-n-regular-spectrally-regular-sector.html), for the sector in which the carrier away from the origin lies
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html), for the sector containing the null cone of the closure
+- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the sector in which the carrier away from the origin lies
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the sector containing the null cone of the closure
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

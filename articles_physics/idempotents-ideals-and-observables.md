@@ -195,7 +195,7 @@ $$
 
 The middle factor is diagonal in the idempotent basis of the root, with coefficients $r+s$ and $r-s$, which are the two singular values of $\tilde Q$.
 
-The numbers are intrinsic and the presentation is a choice. For $r>s>0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},+}+e}^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s>0$ the freedom is larger. The root, the idempotent basis and its representative are all presentation.
+The numbers are intrinsic and the presentation is a choice. For $r>s>0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},+}+e^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s>0$ the freedom is larger. The root, the idempotent basis and its representative are all presentation.
 
 ## The Interpretations
 

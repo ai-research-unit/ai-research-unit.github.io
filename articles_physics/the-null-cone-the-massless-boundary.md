@@ -11,6 +11,8 @@ This article describes the cone three times — complex, real, and projected —
 
 The article assumes *The Isomorphisms and Their Dimensions* for the determinant, *The Four Kinds of Frame Transformation* for the parabolic class, which is the cone's own class, and *The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group* for the complex form. It hands the massive orbits to *Wigner's Classification: Two Casimirs, Three Orbits* and the little group of a null momentum to *The Little Group of a Null Momentum: $E(2)$*.
 
+In the potency vocabulary the cone is $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents. The little group acts on the first family, and the nilpotent stratum is complex and collapses to the apex on either real slice.
+
 ## The Null Cone
 
 ### The Quadratic Form

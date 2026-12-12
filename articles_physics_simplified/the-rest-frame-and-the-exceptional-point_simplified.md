@@ -5,6 +5,8 @@
 
 **Claim.** On the stratum $\Sigma_{10}=\{N\neq0,\ B^{2}=0\}$ — the spectral cone minus the null cone — invertibility and spectral separation come apart: an element is invertible, generates a flow and admits a polar word, and yet has no second eigenvalue, so the eigenbasis is the one operation that is missing.
 
+**The potency name.** The stratum is the **scaled unipotent** class: on the scalar line the name is the rest frame, and on the Jordan face it is the exceptional point.
+
 ## The Load-Bearing Ideas
 
 ### 1. The stratum, and the split the predicates cannot see
@@ -72,7 +74,7 @@ $$
 
 with a diagonal term of order $Q_t^{-1}$ and a nilpotent term of order $Q_t^{-2}$: as a function of the scalar part the inverse has a *double pole* at $Q_t=0$, and the residue of the second-order term is the defect itself. It stays in the stratum, with $B^{2}(\tilde Q^{-1})=0$ and $N(\tilde Q^{-1})=Q_t^{-2}=N(\tilde Q)^{-1}$; measured, $\lvert B^{2}(\tilde Q^{-1})\rvert<3\times10^{-17}$, $\lvert N(\tilde Q^{-1})N(\tilde Q)-1\rvert=2.2\times10^{-16}$, and the formula agreed with the computed inverse to $1.1\times10^{-16}$. A single pole is what a projector gives and a double pole is what a defect gives.
 
-Two elements with the same nilpotent direction multiply inside the stratum, $(Q_te_t+\vec\Pi_{\mathrm{nil}})(Q'_te_t+\vec\Pi_{\mathrm{nil}})=QQ'_te_t+(Q_t+Q'_t)\vec\Pi_{\mathrm{nil}}$, and two with different directions do not, $\Sigma_{10}\cdot\Sigma_{10}\subseteq\Sigma_{10}\cup\Sigma_{11}$, with both alternatives occurring: of $500$ random pairs with independently drawn isotropic directions, $480$ left the stratum for $\Sigma_{11}$, while of $200$ pairs sharing a direction, none left; a shared-direction pair produces the scalar line exactly when $Q_t+Q'_t=0$.
+Two elements with the same nilpotent direction multiply inside the stratum, $(Q_te_t+\vec\Pi_{\mathrm{nil}})(Q'_te_t+\vec\Pi_{\mathrm{nil}})=QQ'_te_t+(Q_t+Q'_t)\vec\Pi_{\mathrm{nil}}$, and two with different directions do not, $\Sigma_{10}\cdot\Sigma_{10}\subseteq\Sigma_{10}\cup\Sigma_{11}$, with both alternatives occurring: of $500$ random pairs with independently drawn isotropic directions, $480$ left the stratum for $\Sigma_{11}$ (the apotent sector), while of $200$ pairs sharing a direction, none left; a shared-direction pair produces the scalar line exactly when $Q_t+Q'_t=0$.
 
 ### 5. The truncated exponential and the polynomial growth
 

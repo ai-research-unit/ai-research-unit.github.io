@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** $\Sigma_{10}$ is the scaled unipotent sector: $\tilde Q=Q_tu$ with $u=e_t+\vec\Pi_{\mathrm{nil}}$ unipotent, and the Jordan basis below is the basis in which $u$ is a single Jordan block.
+
 The biquaternion algebra carries many quadratic conditions. Two of them organise this article. The first is the determinant $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$, whose zero set is the null cone. The second is the square of the vector part,
 
 $$
@@ -32,7 +34,7 @@ $$
 \mathcal S=\Sigma_{10}\sqcup\Sigma_{00},
 $$
 
-and each sector has its own article: *The N-Regular, Spectrally Degenerate Sector* for $\Sigma_{10}$ and *The N-Degenerate, Spectrally Degenerate Sector* for $\Sigma_{00}$. The sector articles compute the Peirce data, the generators and the comparison with the other sectors. This article treats what the two sectors have in common: the equation, the strata, the geometry, the matrix form, the construction of the Jordan basis, the multiplicative behaviour, and the way the sector sits inside the spectral partition.
+and each sector has its own article: *The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements* for $\Sigma_{10}$ and *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements* for $\Sigma_{00}$. The sector articles compute the Peirce data, the generators and the comparison with the other sectors. This article treats what the two sectors have in common: the equation, the strata, the geometry, the matrix form, the construction of the Jordan basis, the multiplicative behaviour, and the way the sector sits inside the spectral partition.
 
 **The word degenerate refers to the spectrum only.** It says that the two eigenvalues coincide, not that the element is a zero divisor and not that the element fails to be diagonalisable. Two warnings fix the reading. The scalar line $\mathbb C e_t$ lies in the sector, and its points are central, hence semisimple; the origin is diagonalisable as well. The defective elements form the **Jordan part** $\mathcal S^{\mathrm n}\cup\mathcal S^{\mathrm u}$ of the sector, a proper subset. Conversely, an element outside the sector can be a zero divisor: the Hermitian idempotent $\tfrac12(e_t+i\vec u)$ with $\vec u\cdot\vec u=1$ has $B^2=-\tfrac14$ and $\det\mathsf{M}_2(\tilde Q)=0$. Spectral degeneracy and degeneracy of the product are independent conditions.
 
@@ -760,8 +762,8 @@ The Jordan basis is not the limit of the eigenbasis. The spectral idempotents di
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the cone, the three strata and the similarity classification
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the complementary sector and the eigenbasis construction
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the matrix reading of the eigenbasis
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the unit half as a sector, with the Peirce data and the degenerate limits of the eigenbasis
-- [The N-Degenerate, Spectrally Degenerate Sector](the-n-degenerate-spectrally-degenerate-sector.html), for the nilpotent half as a sector, with the same Peirce data
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the unit half as a sector, with the Peirce data and the degenerate limits of the eigenbasis
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the nilpotent half as a sector, with the same Peirce data
 - [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html), for the chain as the limit of a rescaled eigenbasis
 - [Worked Examples of an Eigenbasis of a Biquaternion](worked-examples-of-an-eigenbasis-of-a-biquaternion.html), for the explicit constructions in coordinates
 - [One-Sided Operators on the N-Regular Sector](one-sided-operators-on-the-n-regular-sector.html), for the degenerate operator on the two-sided module

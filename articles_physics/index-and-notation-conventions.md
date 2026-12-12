@@ -101,7 +101,7 @@ The twelve algebraic structures carry no code at all. A product is written by it
 
 **The eigenvalue letter is the eta.** The spectrum is written $\eta$, $\eta_\pm$, $\eta_{1,2}$, $\eta_1\dots\eta_N$, $\eta_i$, $\eta_j$ or $\eta_n$ according to how many there are, the characteristic equation is $\eta^{2}-2Q_t\eta+N=0$, and the conjugate eigenvalue is $\bar\eta$. A dummy eigenvalue in a counting statement is $\eta$, as in "$\eta$ is an eigenvalue of $\tilde Q$ if and only if $\tilde Q-\eta e_t$ is not invertible". A spectrum written with any other letter is a residue, not a convention: it is read as $\eta$ on sight. Every other scalar these articles once wrote with η carries a letter of its own, in the table below.
 
-**The factor letter is the digamma.** A scalar that multiplies a field or an element is written $\digamma$ with a subscript that names its sense, the shape the corpus already uses for a coefficient, $\digamma_{\mathrm{kin}}$ and $\digamma_{\mathrm{blt}}$. Four senses are fixed.
+**The factor letter is the digamma.** A scalar that multiplies a field or an element is written $\digamma$ with a subscript that names its sense, the shape the corpus already uses for a coefficient, $\digamma_{\mathrm{kin}}$ and $\digamma_{\mathrm{blt}}$. Four senses are fixed here; the coefficient of a shape and its potency are the fifth and sixth, fixed in the potency vocabulary and listed in the table below.
 
 - The group factor is $\digamma_{\mathrm{cph}}$: the central unit element that multiplies a field, $\tilde\Xi\mapsto\digamma_{\mathrm{cph}}\tilde\Xi$. It is the exponential of the connection angle, $\digamma_{\mathrm{cph}}=\exp(i\theta_{\mathrm{cph}})$, and the angle is written $\theta$ with a long subscript and never as the factor.
 - The rescaling factor is $\digamma_{\mathrm{cfm}}$: the conformal factor of the metric, $g_{\imath\jmath}\mapsto\digamma_{\mathrm{cfm}}^{2}g_{\imath\jmath}$; the dilation of an element, $\tilde Q\mapsto\digamma_{\mathrm{cfm}}\tilde Q$; and any free scale of a solution.
@@ -140,7 +140,8 @@ The twelve algebraic structures carry no code at all. A product is written by it
 | the eta invariant | $\varsigma_{\mathrm{aPS}}$ |
 | 't Hooft symbols | $\varsigma_{\mathrm{thf},\imath\jmath a}$ |
 | the spacetime array | $\delta_{\imath\jmath}$ |
-| the scale on an idempotent, $B^{2}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})$ | $\digamma_{\mathrm{scl}}$ |
+| the coefficient of an idempotent shape, $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$; the complex amplitude of a null wave | $\digamma_{\mathrm{scl}}$ |
+| the potency, the reciprocal rescaling that returns the shape, $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$ | $\digamma_{\mathrm{ptc}}$ |
 | the helicity operator, $\vec u_p\cdot\vec S$ | $\digamma_{\mathrm{hlc}}$ |
 | the mass-splitting entry of a chiral family, $\mathcal{D}(\digamma_{\mathrm{mss}})$ | $\digamma_{\mathrm{mss}}$ |
 | the Yukawa coupling of a generation | $\digamma_{\mathrm{yuk},i}$ |

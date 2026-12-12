@@ -5,6 +5,8 @@
 
 **Claim.** On the spectrally degenerate sector ($B^{2}=0$ with $N\neq0$) the fluid's speed is a function of its spin angle and nothing else — $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon=\pm1$, so a field that fixes its spin angle has no freedom left in its rapidity — and the lock is not a choice but the condition that the element be spectrally degenerate, its sharpest consequence being that the fully helical state sits at a Lorentz factor of exactly three.
 
+**The potency name.** The sector is the **scaled unipotent** class, on its scalar face and on its Jordan face alike.
+
 ## The Load-Bearing Ideas
 
 ### 1. The sector: two conditions on eight parameters, hence six dimensions

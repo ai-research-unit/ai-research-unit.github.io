@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+
 **The question.** On the centre of $M_2(\mathbb{C})$, what is the determinant, where does it vanish, and is the whole centre N-regular?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Zero Centre Subspace and N Norm Regularity](the-spin-zero-centre-subspace-and-n-norm-regularity.html). The source's $N$ norm $Q_t^2+Q_x^2+Q_y^2+Q_z^2$ is $\det A$ under the display, and on a central element $A=\lambda\mathrm I_2$ it is $\lambda^2$. The statements are the same statements, and only the writing is new.

@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
+
 The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and its closures are the two ideals and their sum. This article computes the second predicate on all of them, and the answer is the opposite of the answer for the norm.
 
 On the plane the norm vanishes everywhere and the two eigenvalues are separated everywhere except at the origin. The plane is a null plane and a spectrally regular plane at the same time. This is the sharpest single statement in the group of articles: it shows that the two predicates are independent, that neither implies the other, and that a carrier can sit at one extreme for one of them and at the other extreme for the other.
@@ -130,7 +132,7 @@ $$
 | plane $\Sigma$ | $-\lambda^{2}/4$ | $\{0\}$ |
 | vector part $\mathfrak{k}$ | $\lvert\vec v\rvert^{2}$ | $\{0\}$ |
 
-**Where the carrier sits.** The plane away from the origin is norm-degenerate and spectrally regular, hence in $\Sigma_{01}$; the centre is in $\Sigma_{10}$; the vector part is in $\Sigma_{11}$. The fourth sector $\Sigma_{00}$ is met by no carrier except at the origin, though the closure of the plane meets it on the degenerate plane of the ideal.
+**Where the carrier sits.** The plane away from the origin is norm-degenerate and spectrally regular, hence in the scaled idempotent sector $\Sigma_{01}$; the centre is in the scaled unipotent sector $\Sigma_{10}$; the vector part is in the apotent sector $\Sigma_{11}$. The fourth sector $\Sigma_{00}$ is met by no carrier except at the origin, though the closure of the plane meets it on the degenerate plane of the ideal.
 
 ## Summary
 
@@ -172,7 +174,7 @@ The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is 
 - [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the plane, the two ideals and the family of splittings of the algebra
 - [The Spin-Half Biquaternion Space and N Norm Regularity](the-spin-half-biquaternion-space-and-n-norm-regularity.html), for the other predicate on the same spaces
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four sectors
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html), for the sector in which the plane away from the origin lies
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the sector in which the plane away from the origin lies
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and the quadratic relation
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the idempotents, the ideals and the splitting
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

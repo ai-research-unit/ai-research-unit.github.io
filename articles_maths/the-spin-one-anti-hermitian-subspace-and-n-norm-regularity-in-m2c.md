@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+
 **The question.** What does the determinant give on the skew-adjoint space $\mathfrak{u}(2)$ and on the three-dimensional carrier inside it?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-One Anti-Hermitian Subspace and N Norm Regularity](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity.html). The source's norm is $Q_t^2+Q_x^2+Q_y^2+Q_z^2$ on $\mathbb{R}(ie_t)\oplus\mathfrak{k}$; in the display the same space is $\mathbb{R}(i\mathrm I_2)\oplus\mathfrak{su}(2)$ and the norm is $\det A$. The statements are the same statements, and only the writing is new.

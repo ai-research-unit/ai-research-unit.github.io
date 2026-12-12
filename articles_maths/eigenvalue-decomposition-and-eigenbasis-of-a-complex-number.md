@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
+
 The complex algebra $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$ is a field, so an element of $\mathbb{C}$ alone cannot be split into two idempotents: the only idempotents of a field are $0$ and $1$. The splitting appears after complexification. The algebra
 
 $$

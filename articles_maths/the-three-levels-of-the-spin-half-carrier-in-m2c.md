@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** The rank-one projections are the scaled idempotents of $\Sigma_{01}$, and $\nu$ is a nilpotent of $\Sigma_{00}$.
+
 **The question.** The word spinor names three objects: the plane, its first closure, and the sum of two copies of that closure. What are the three in the matrix display, what are their weights, and which sector of the two predicates does each of them meet?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Three Levels of the Spin-Half Carrier](the-three-levels-of-the-spin-half-carrier.html). The three levels are

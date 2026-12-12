@@ -5,6 +5,8 @@
 
 **Claim.** The region $\Sigma_{11}=\{N\neq0,\ B^{2}\neq0\}$ — where $N=Q_t^{2}+B^{2}$ (the invariant magnitude) and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ (the vector square) — is the only stratum on which the phrase "two modes" is a statement about the element rather than about an approximation, and on the material sector its spectrum is the Doppler pair of one four-momentum: $N$ is read as the mass shell and $B^{2}$ as the magnitude of the momentum.
 
+**The potency name.** The region is the **apotent** class: no non-zero multiple of an element of it is nilpotent, idempotent or unipotent.
+
 ## The Load-Bearing Ideas
 
 ### 1. The region, and why it is not a group
@@ -87,7 +89,7 @@ $$
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},\qquad \varrho=\lvert N\rvert^{1/2},
 $$
 
-a modulus, a central phase, a Hermitian boost and a real rotor — the check $N(\tilde Q/(\varrho e^{i\theta_{\mathrm{pha}}}))=1$ closing to $1\times10^{-15}$ over a hundred elements. The region is the only stratum on which both decompositions exist: on $\Sigma_{01}$ the modulus vanishes and the polar word fails while the spectral decomposition survives, and on $\Sigma_{10}$ the modulus survives while the spectral decomposition fails.
+a modulus, a central phase, a Hermitian boost and a real rotor — the check $N(\tilde Q/(\varrho e^{i\theta_{\mathrm{pha}}}))=1$ closing to $1\times10^{-15}$ over a hundred elements. The region is the only stratum on which both decompositions exist: on the scaled idempotent sector $\Sigma_{01}$ the modulus vanishes and the polar word fails while the spectral decomposition survives, and on the scaled unipotent sector $\Sigma_{10}$ the modulus survives while the spectral decomposition fails.
 
 The flow $\tilde X\mapsto e^{\theta\tilde Q}$ is unitary exactly on the material sector: for a material element $\tilde Q^{*}=-\tilde Q$, so the flow is $*$-unitary and the Hermitian norm constant — measured over $0\leq\theta\leq3$, the norm of $i.3e_t+0.2\vec e_x+0.6\vec e_y-0.4\vec e_z$ had spread $7\times10^{-16}$, while for a complex element the norm grew by a factor $302$ — the general growth being
 

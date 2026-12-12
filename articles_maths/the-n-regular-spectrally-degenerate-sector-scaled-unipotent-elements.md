@@ -1,4 +1,4 @@
-# __The N-Regular, Spectrally Degenerate Sector__
+# __The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements__
 
 ## Introduction
 
@@ -14,9 +14,11 @@ $$
 \Sigma_{10}=\mathcal S\setminus\mathcal N,
 $$
 
-and it is one of the two **mixed** sectors: the two sectors on which the norm problem and the spectral problem give different answers. Its partner is $\Sigma_{01}=\mathcal N\setminus\mathcal S$; the two together are the witness that the problems are independent. The vocabulary, the two cones and the naming convention are those of *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. The opposite corner $\Sigma_{00}$ is treated in *The N-Degenerate, Spectrally Degenerate Sector* and $\Sigma_{01}$ in *The N-Degenerate, Spectrally Regular Sector*.
+and it is one of the two **mixed** sectors: the two sectors on which the norm problem and the spectral problem give different answers. Its partner is $\Sigma_{01}=\mathcal N\setminus\mathcal S$; the two together are the witness that the problems are independent. The vocabulary, the two cones and the naming convention are those of *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. The opposite corner $\Sigma_{00}$ is treated in *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements* and $\Sigma_{01}$ in *The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements*.
 
 Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal N=\{N=0\}$; the spectral-degenerate cone is $\mathcal S=\{B^2=0\}$; **spectrally degenerate** means $B^2=0$, and it is a statement about the spectrum, not about diagonalisability.
+
+**The name.** The elements of the sector are $Q_tu$ with $u$ unipotent, $(u-e_t)^2=0$, so the sector is the *unipotent line* over the punctured scalar line: it contains the unipotents and also their scalings $\digamma_{\mathrm{scl}} u$, which satisfy $(\tilde Q-\digamma_{\mathrm{scl}} e_t)^2=0$ rather than $(\tilde Q-e_t)^2=0$. The name is exact up to one potency. Each element is unipotent at exactly one potency, $\digamma_{\mathrm{ptc}}=1/Q_t$, equivalently at the one coefficient $\digamma_{\mathrm{scl}}=Q_t$, and at no other. That is the word of the title: the sector is the set of **scaled unipotents**, the non-zero complex multiples of the unipotents, and the trivial unipotent $e_t$ is one of them, at $\digamma_{\mathrm{ptc}}=1$. The sector contains $e_t$, the trivial unipotent, which is why it is not made of defective elements only. The four names are defined and compared in *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*The Name: Potent and Apotent*.
 
 ## Definition and Characterisation
 
@@ -61,10 +63,31 @@ The pair $(Q_t,u)$ is determined by $\tilde Q$: the scalar part gives $Q_t$, and
 **Parametrisation.** The map
 
 $$
-\mathbb{C}^\times\times\{\vec\Pi_{\mathrm{nil}}\in\mathbb{C}^3:\vec\Pi_{\mathrm{nil}}^2=0\}\longrightarrow\Sigma_{10},\qquad (Q_t,\vec\Pi_{\mathrm{nil}})\mapsto Q_t(e_t+\vec\Pi_{\mathrm{nil}})
+\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}\longrightarrow\Sigma_{10},\qquad (Q_t,n)\mapsto Q_te_t+n,\qquad
+\mathcal N_{\mathrm{nil}}=\{n\in\mathbb{B}_{V}\ :\ n^2=0\},
 $$
 
-is a bijection. The pure nilpotent cone is the cone over a smooth conic in $\mathbb{P}^2$, of complex dimension $2$ and real dimension $4$; the $\mathbb{C}^\times$ factor adds $2$ real dimensions. The count is $2+4=6$, in agreement with the theorem.
+with $\mathbb{B}_{V}\subset\mathbb{B}$ the vector subspace, is a bijection: the scalar part recovers $Q_t$, the vector part recovers $n$. The sector is therefore the **product variety**
+
+$$
+\Sigma_{10}\cong\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}},
+$$
+
+and an element of it is an arbitrary non-zero scalar part plus an arbitrary nilpotent vector part:
+
+$$
+\boxed{\ \tilde Q=Q_te_t+n,\qquad Q_t\in\mathbb{C}^\times,\quad n\in\mathbb{B}_{V},\quad n^2=0.\ }
+$$
+
+The scalar line is the factor $n=0$, namely $\mathbb{C}^\times e_t$, and the defective part is $n\neq0$. The pure nilpotent cone is the cone over a smooth conic in $\mathbb{P}^2$, of complex dimension $2$ and real dimension $4$; the $\mathbb{C}^\times$ factor adds $2$ real dimensions. The count is $2+4=6$, in agreement with the theorem. The coefficient of the unipotent shape is the scalar part itself, $\digamma_{\mathrm{scl}}=Q_t$: the scale is unique, because $\operatorname{Sc}(u)=1$ for every unipotent $u$.
+
+**The angular form.** With the nilpotent cone in its parametrisation $n=r(\vec u+i\vec u_\perp)$ of *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements*, §*Parametrisation*, the sector reads
+
+$$
+\boxed{\ \tilde Q=Q_te_t+r(\vec u+i\vec u_\perp),\qquad Q_t\in\mathbb{C}^\times,\quad r\geq0,\quad \vec u\perp\vec u_\perp,\quad |\vec u|=|\vec u_\perp|=1,\ }
+$$
+
+with $1+2+1=4$ real parameters for the nilpotent part — one for $r$, two for the axis $\vec u\in S^2$, one for $\vec u_\perp$ on the circle $S^1\subset\vec u^\perp$ — and two more for $Q_t$: six in all, the real dimension of the sector.
 
 **Remark (a cone with the apex removed).** The sector is stable under every non-zero complex scalar and under no zero scalar: $0\cdot\tilde Q=0$ lies in $\Sigma_{00}$. It is a cone with its apex deleted, and the apex belongs to its closure.
 
@@ -127,6 +150,21 @@ $$
 \tilde Q^{-1}=\frac{1}{Q_t}e_t-\frac{1}{Q_t^2}\vec\Pi_{\mathrm{nil}}.
 $$
 
+**The unipotent reading.** Put $u=e_t+\vec\Pi_{\mathrm{nil}}/Q_t$, so that $\tilde Q=\digamma_{\mathrm{scl}}u$ at the coefficient $\digamma_{\mathrm{scl}}=Q_t$. Then $u$ is unipotent, of spectrum $\{1\}$, and
+
+$$
+u^2=e_t+2\frac{\vec\Pi_{\mathrm{nil}}}{Q_t}=2u-e_t,\qquad
+u^{-1}=e_t-\frac{\vec\Pi_{\mathrm{nil}}}{Q_t}=2e_t-u,
+$$
+
+the second from $(e_t+n)(e_t-n)=e_t-n^2=e_t$. The inverse of $\tilde Q$ is therefore
+
+$$
+\tilde Q^{-1}=\frac{2e_t-u}{Q_t},
+$$
+
+which is the formula above read through the shape: inverting a scaled unipotent inverts the coefficient and reflects the unipotent about $e_t$.
+
 ### The split
 
 $\Sigma_{10}^{\mathrm{s}}$ is a closed complex submanifold of the sector, of complex dimension $1$; its complement $\Sigma_{10}^{\mathrm{J}}$ is open and dense, of complex dimension $3$. The scalar part is central and semisimple, the Jordan part is regular in the sense $\vec Q\neq0$ and defective. The union is the whole sector, and the two pieces meet only in the limit: a sequence of Jordan elements with $\vec\Pi_{\mathrm{nil}}\to0$ converges to a point of the scalar line.
@@ -168,6 +206,28 @@ $$
 $$
 
 **No eigenbasis.** The construction needs a root $\vec{Ζ}=-i\vec Q/B$, and here $B=0$. The root is undefined, and the regular construction attaches no Peirce pair to $\tilde Q$. The Hermitian form attaches one, and the canonical Jordan basis of *The Jordan Basis of a Spectrally Degenerate Biquaternion* exists; what fails is the eigenbasis. This is the spectral particularity of the sector: the norm is non-zero, so the element is invertible, and still no eigenbasis is attached to it.
+
+### Peirce coordinates
+
+At the standard frame $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$, $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec e_x+i\vec e_y)$, every element is
+
+$$
+\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},+}+X_{12}\vec\Pi_{\mathrm{nil},+}+X_{21}\vec\Pi_{\mathrm{nil},-}+X_{22}\tilde\Pi_{\mathrm{id},-},
+$$
+
+with the Peirce coordinates $X_{kl}\in\mathbb{C}$ of *The Jordan Basis of a Spectrally Degenerate Biquaternion*. Writing
+
+$$
+X_{11}=Q_t-i\alpha,\qquad X_{22}=Q_t+i\alpha,\qquad X_{12}=\beta-i\gamma,\qquad X_{21}=-\beta-i\gamma,
+$$
+
+so that $2Q_t=X_{11}+X_{22}$ and $(\alpha,\beta,\gamma)$ is the vector part read in the frame order $(z,x,y)$, the two conditions are
+
+$$
+B^2=\alpha^2+\beta^2+\gamma^2,\qquad \tilde Q\in\Sigma_{10}\iff \alpha^2+\beta^2+\gamma^2=0\ \text{and}\ Q_t\neq0.
+$$
+
+In the Peirce frame, therefore, the sector is the **isotropic cone of $\mathbb{C}^3$** in the transverse coordinates crossed with the punctured scalar line: the diagonal entries are $Q_t\mp i\alpha$, with $\alpha$ the diagonal asymmetry, and the mixed ones are $\beta-i\gamma$ and $-\beta-i\gamma$. This is the coordinate form of the product variety $\Sigma_{10}\cong\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}$ of §*Geometry*: the transverse coordinates lie on $B^2=0$, and the scalar coordinate is free and non-zero.
 
 ## Multiplication and Inversion
 
@@ -248,18 +308,26 @@ a single Jordan block with eigenvalue $1$, and the identity $e_t$ itself, a semi
 
 **Vertex warning.** The singular locus of $\mathcal S$ is the scalar line, and $\Sigma_{10}$ contains all of it except the origin. The scalar part is semisimple. So $\mathcal S$, and this sector in particular, is **not** the set of non-diagonalisable elements; that set is the union of the Jordan part and the nilpotent stratum. Spectral degeneracy is the vanishing of the discriminant, not the failure of diagonalisability.
 
+**Real slices.** On a real slice — $\mathbb{B}_{\Phi}$ with basis $ie_t,\vec e_x,\vec e_y,\vec e_z$, where the scalar part is imaginary and the vector part real, or $\mathbb{B}_{\Psi}$ with basis $e_t,i\vec e_x,i\vec e_y,i\vec e_z$, where the scalar part is real and the vector part imaginary — the vector coordinates are real up to the factor $i$, so $B^2=\pm(q_x^2+q_y^2+q_z^2)$ and it vanishes only at $\vec q=0$. The sector meets a real slice in its scalar line alone:
+
+$$
+\boxed{\ \Sigma_{10}\cap\mathbb{B}_{\Phi}=i\mathbb{R}^\times e_t,\qquad \Sigma_{10}\cap\mathbb{B}_{\Psi}=\mathbb{R}^\times e_t,\ }
+$$
+
+the punctured time axis, with norm $N=-a^2$ on the first and $N=a^2$ on the second; it is non-zero either way, so every point of the intersection is in the sector. This is the rest frame of the physics reading. The defective part $n\neq0$ is a genuinely complex object, exactly as the non-zero nilpotents are: it needs one real and one imaginary vector component, of equal norm and perpendicular.
+
 ## Comparison with the Other Three Sectors
 
 | sector | conditions | elements | spectrum | Peirce decomposition | product |
 |---|---|---|---|---|---|
-| **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | units with distinct eigenvalues | $\{\lambda_+,\lambda_-\}$, distinct, non-zero | exists, unique | stays in $\mathbb{B}^\times$; can land in $\Sigma_{10}$ |
-| **$\natural$-degenerate, spectrally regular** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $c\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent | $\{c,0\}$ | exists, unique | stays on $\mathcal N$; all three outcomes |
-| **$\natural$-regular, spectrally degenerate** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | $Q_tu$, $u$ unipotent | $\{Q_t\}$, repeated | no canonical one on $\Sigma_{10}^{\mathrm{J}}$; one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$ | stays in $\mathbb{B}^\times$; can land in $\Sigma_{11}$ |
-| **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin | $\{0\}$ | no canonical one off the origin | $0$ or $\Sigma_{01}$ |
+| **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | $\lambda_+e_++\lambda_-e_-$, $\lambda_\pm$ distinct and non-zero | $\{\lambda_+,\lambda_-\}$, distinct and non-zero | exists, unique | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
+| **norm-degenerate, spectrally regular** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the scaled idempotents | $\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$ | exists, unique; one term vanishes | stays on $\mathcal N$; lands in $\Sigma_{01}$, $0$ or $\Sigma_{00}\setminus\{0\}$ |
+| **norm-regular, spectrally degenerate** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | $Q_tu$, $u$ unipotent; the scaled unipotents | $\{Q_t\}$, repeated, $Q_t\neq0$ | fails on $\Sigma_{10}^{\mathrm{J}}$, one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$ | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
+| **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin | $\{0\}$ | fails off the origin | lands in $0$ or $\Sigma_{01}$ |
 
-**The two mixed sectors.** $\Sigma_{01}$ and $\Sigma_{10}$ are the independence witnesses: $\Sigma_{01}$ is $\natural$-degenerate with a full eigenbasis, $\Sigma_{10}$ is $\natural$-regular with none. Neither cone contains the other, and these are the sectors that show it.
+**The two mixed sectors.** $\Sigma_{01}$ and $\Sigma_{10}$ are the independence witnesses: $\Sigma_{01}$ is norm-degenerate with a full eigenbasis, $\Sigma_{10}$ is norm-regular with none. Neither cone contains the other, and these are the sectors that show it.
 
-**Position among the four sectors.** Sector $10$ is the **degenerate half of the group of invertibles**, $\mathbb{B}^\times=\Sigma_{10}\sqcup\Sigma_{11}$, and it has two strata: the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$ and the Jordan part $\Sigma_{10}^{\mathrm{J}}$. These are strata of the sector, not sectors of their own: both have $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^2=0$, so no predicate separates them. The split is by the minimal polynomial and is recorded in *Relations between the N Norm and Spectral Regularity and Degeneracy*, §*The Chain of Invariants*.
+**Position among the four sectors.** Sector $10$ is the **scaled unipotent sector**, the **degenerate half of the group of invertibles**, $\mathbb{B}^\times=\Sigma_{10}\sqcup\Sigma_{11}$, and it has two strata: the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$ and the Jordan part $\Sigma_{10}^{\mathrm{J}}$. These are strata of the sector, not sectors of their own: both have $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^2=0$, so no predicate separates them. The split is by the minimal polynomial and is recorded in *Relations between the N Norm and Spectral Regularity and Degeneracy*, §*The Chain of Invariants*.
 
 ## Consequences
 
@@ -316,10 +384,10 @@ The diagonal entries carry the eigenvalue $Q_t$; the nilpotent generator is the 
 **The standard representative.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the Peirce form above is the invariant statement. For the standard element
 
 $$
-\boxed{\ \tilde Q=Q_te_t+c(\vec e_x+i\vec e_y),\qquad \vec\Pi_{\mathrm{nil}}=c(\vec e_x+i\vec e_y),\qquad c\neq0\ }
+\boxed{\ \tilde Q=Q_te_t+r(\vec e_x+i\vec e_y),\qquad \vec\Pi_{\mathrm{nil}}=r(\vec e_x+i\vec e_y),\qquad r>0\ }
 $$
 
-one choice of frame group is
+with $r$ the magnitude of the nilpotent part — not the coefficient $\digamma_{\mathrm{scl}}=Q_t$ of the unipotent shape — one choice of frame group is
 
 $$
 \boxed{\ e=\frac12(e_t+i\vec e_z)\ }
@@ -341,6 +409,13 @@ reproduces the Peirce form and the sum: $e\tilde Qe=Q_te$, $e\tilde Qf=\vec\Pi_{
 |---|---|
 | definition | $\Sigma_{10}=\{N\neq0,\ B^2=0\}$ |
 | descriptions | $\mathcal S\setminus\mathcal N$; $Q_t\neq0$ on $\mathcal S$; $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^2=0$; $Q_tu$ with $u$ unipotent; unit with spectrum $\{Q_t\}$ |
+| spectrum | $\{Q_t\}$, repeated; $\eta^2-2Q_t\eta+Q_t^2=(\eta-Q_t)^2$ |
+| minimal polynomial | $(X-Q_t)^2$ on the Jordan part, $X-Q_t$ on the scalar line |
+| invertibility | $\langle\tilde Q\rangle_{\natural}=Q_t^2\neq0$: invertible, never a zero divisor |
+| parametrisation | $\tilde Q=Q_te_t+n$, $Q_t\in\mathbb{C}^\times$, $n^2=0$; $\Sigma_{10}\cong\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}$; angular form $\tilde Q=Q_te_t+r(\vec u+i\vec u_\perp)$ |
+| coefficient | $\digamma_{\mathrm{scl}}=Q_t$, unique, the scalar part |
+| Peirce coordinates | $B^2=\alpha^2+\beta^2+\gamma^2$; the sector is $\alpha^2+\beta^2+\gamma^2=0$ with $Q_t\neq0$ |
+| real slices | $\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Psi}$, $i\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Phi}$: the punctured time axis, the rest frame |
 | geometry | Zariski-open in $\mathcal S$; complex cone of complex dimension $3$ and real dimension $6$; connected; contains the punctured scalar line, the singular locus of $\mathcal S$ |
 | regimes | $\Sigma_{10}^{\mathrm{s}}$: scalar, semisimple, non-unique spectral idempotents, dimension $1$, closed; $\Sigma_{10}^{\mathrm{J}}$: Jordan, defective, dual-number centraliser, dimension $3$, open dense |
 | Peirce decomposition | the spectral pair fails on the Jordan part; there the Hermitian form selects a canonical pair and a Jordan basis (see *The Jordan Basis of a Spectrally Degenerate Biquaternion*); one-term and non-unique on the scalar line |
@@ -349,31 +424,47 @@ reproduces the Peirce form and the sum: $e\tilde Qe=Q_te$, $e\tilde Qf=\vec\Pi_{
 | relation to the cones | $\Sigma_{10}=\mathcal S\setminus\mathcal N$; transverse on the Jordan part; singular on the scalar line; tangency only on $\Sigma_{00}$ |
 | place in the arrangement | the Jordan and scalar strata: units with a repeated eigenvalue |
 
-The sector is the unipotent sector. It is the non-zero scalar cone over the unipotent elements, the complement of the nilpotent stratum inside the spectral-degenerate cone, and the degenerate half of the group of invertibles. Its elements are exactly the invertibles whose two eigenvalues are equal: invertibility survives, the spectral separation fails. It contains, in its scalar line, the identity and the whole singular locus of the spectral cone, and it is the sharpest reminder that spectral degeneracy and non-diagonalisability are not the same property.
+The sector is the scaled unipotent sector. It is the non-zero scalar cone over the unipotent elements, the complement of the nilpotent stratum inside the spectral-degenerate cone, and the degenerate half of the group of invertibles. Its elements are exactly the invertibles whose two eigenvalues are equal: invertibility survives, the spectral separation fails. It contains, in its scalar line, the identity and the whole singular locus of the spectral cone, and it is the sharpest reminder that spectral degeneracy and non-diagonalisability are not the same property.
+
+**In one line.**
+
+$$
+\boxed{\ \Sigma_{10}=\{Q_te_t+n:\ Q_t\in\mathbb{C}^\times,\ n^2=0\}=\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}=\{Q_te_t+r(\vec u+i\vec u_\perp)\}\ }
+$$
+
+A scaled unipotent is an **invertible** element whose spectrum is a single repeated value $Q_t\neq0$; its vector part is an arbitrary nilpotent, and its coefficient is its scalar part, $\digamma_{\mathrm{scl}}=Q_t$. On a real slice only the punctured time axis survives, $\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Psi}$ and $i\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Phi}$, which is the rest frame of the physics reading.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
 | $\Sigma_{ij}$ | the sector with $i=1$ iff $\langle\tilde Q\rangle_{\natural}\neq0$, $j=1$ iff $B^2\neq0$ |
-| $\Sigma_{10}$ | the $\natural$-regular, spectrally degenerate sector, this article |
+| $\Sigma_{10}$ | the norm-regular, spectrally degenerate sector, this article |
 | $\mathcal N=\{N=0\}$ | the null cone of the quaternionic norm |
 | $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
 | $\Sigma_{10}^{\mathrm{s}}=\mathbb{C}^\times e_t$ | the scalar line |
 | $\Sigma_{10}^{\mathrm{J}}$ | the Jordan part, $\vec\Pi_{\mathrm{nil}}\neq0$ |
 | $\vec\Pi_{\mathrm{nil}}$ | a pure nilpotent, $\vec\Pi_{\mathrm{nil}}^2=0$ |
+| $n$; $\mathcal N_{\mathrm{nil}}$ | the vector part as a nilpotent, $n=\vec\Pi_{\mathrm{nil}}$; the nilpotent cone $\{n\in\mathbb{B}_{V}:n^2=0\}$ |
+| $r,\vec u,\vec u_\perp$ | the angular form $n=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors |
+| $X_{kl}$ | the Peirce coordinates at the standard frame, $\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},+}+X_{12}\vec\Pi_{\mathrm{nil},+}+X_{21}\vec\Pi_{\mathrm{nil},-}+X_{22}\tilde\Pi_{\mathrm{id},-}$ |
+| $\alpha,\beta,\gamma$ | the transverse coordinates, $X_{11}=Q_t-i\alpha$, $X_{22}=Q_t+i\alpha$, $X_{12}=\beta-i\gamma$, $X_{21}=-\beta-i\gamma$; $B^2=\alpha^2+\beta^2+\gamma^2$ |
+| $\digamma_{\mathrm{scl}}$ | the coefficient of the unipotent shape, $\digamma_{\mathrm{scl}}=Q_t$ on this sector |
 | $u=e_t+\vec\Pi_{\mathrm{nil}}$ | a unipotent element, $(u-e_t)^2=0$ |
 | $Q_t$ | the scalar part, non-zero on the sector |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, both invertible on the sector |
 
 ## Further Reading
 
-- [The N-Degenerate, Spectrally Degenerate Sector](the-n-degenerate-spectrally-degenerate-sector.html), for $\Sigma_{00}$, the nilpotents and the origin.
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html), for the partner mixed sector $\Sigma_{01}$, the scaled idempotents.
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for $\Sigma_{00}$, the nilpotents and the origin.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the partner mixed sector $\Sigma_{01}$, the scaled idempotents.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the null cone, its two strata and the group of invertibles.
 - [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the sector as a whole: the equation, the three strata, the geometry and the Jordan basis.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the discriminant and the spectral-degenerate cone.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the comparison of the two cones.
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the two zero-divisor classes and their status against the norm and the spectrum.
+- [The Product of Two Unipotent Elements and Its Spectrum](the-product-of-two-unipotent-elements-and-its-spectrum.html), for the product law on the Jordan part, its spectrum and the defective locus.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ and the unit factor.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.
+- [Potency, the N Norm and Spectral Regularity and Degeneracy](potency-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the classification of every element and the place of $\Sigma_{10}$ in it.

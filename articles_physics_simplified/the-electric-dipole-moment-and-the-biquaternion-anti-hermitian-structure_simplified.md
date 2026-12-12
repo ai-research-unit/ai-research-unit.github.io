@@ -67,7 +67,7 @@ The bounds:
 | Proton (indirect) | $\lesssim2.46\times10^{9}$ | atomic EDM, storage-ring proposals |
 | Mercury-199 atom | $\lesssim1.85\times10^{3}$ | atomic EDM |
 
-The reach: using $\frac{d}{e}\sim\frac{m_f}{\Lambda^2}\frac{1}{2\pi}\sin\theta_{\mathrm{pha}}$, with $m_e=1.670\times10^{-23}$, the numbers recomputed give $\frac{m_e{(3.268\times10^{-17})^2}\frac{1}{2\pi}=2.469\times10^{9}$ Planck lengths; a scale of $3.268\times10^{-17}$ with an order-one phase would give an electron EDM some six orders of magnitude above the bound, and reproducing the bound requires $\Lambda\gtrsim3.268\times10^{-14}$ for an order-one phase and no loop suppression — which is why the electron EDM is a leading constraint and a target of the next generation of experiments.
+The reach: using $\frac{d}{e}\sim\frac{m_f}{\Lambda^2}\frac{1}{2\pi}\sin\theta_{\mathrm{pha}}$, with $m_e=1.670\times10^{-23}$, the numbers recomputed give $\frac{m_e}{(3.268\times10^{-17})^{2}}\,\frac{1}{2\pi}=2.469\times10^{9}$ Planck lengths; a scale of $3.268\times10^{-17}$ with an order-one phase would give an electron EDM some six orders of magnitude above the bound, and reproducing the bound requires $\Lambda\gtrsim3.268\times10^{-14}$ for an order-one phase and no loop suppression — which is why the electron EDM is a leading constraint and a target of the next generation of experiments.
 
 Not supplied: the coefficient $d$, since the framework has no CP-violating phase of its own, no mechanism to generate one, and no prediction for the electron, neutron or proton EDM; a nonzero EDM is the statement that a phase exists, not a value the algebra fixes.
 

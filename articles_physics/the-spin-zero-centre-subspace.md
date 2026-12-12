@@ -5,6 +5,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+
 This entry reads the first of the three carriers in detail: the fixed line, the centre, and the complex number that a scalar field carries at each event. The mathematics is one short article and its two companions, and it answers four questions. Which subspace is fixed by every rotation. How many real dimensions it has and how many its closure has. What the norm does on it. What its spectrum is. The answers are the smallest numbers in the whole classification, and they are also the sharpest: the carrier has one real dimension, its closure two, the norm vanishes at one point only, and the spectrum has one value with multiplicity two.
 
 The first claim is that the carrier is the real line and that nothing else in the algebra is fixed. For every invertible $u$ and every real $t$, $u(te_t)u^{*}=te_t$, and the elements fixed by every unit are exactly the complex multiples of the identity. Verified on two hundred random units: the largest deviation of $\mathrm{Ad}_u(te_t)$ from $te_t$ is $4.6\times10^{-16}$. The real line $\mathbb{R}e_t$ is therefore the carrier, and the centre $\mathbb{C}e_t$ is its closure.
@@ -57,7 +59,7 @@ The norm. $N(Q_te_t)=Q_t^{2}$, whose zero locus in the centre is the origin alon
 
 The spectrum predicate. $B^{2}(Q_te_t)=0$ identically, so $\eta_{\pm}=Q_t$ and the whole centre lies in the spectrally degenerate cone.
 
-The sector. Away from the origin the carrier lies in $\Sigma_{10}$: norm-regular and spectrally degenerate. It meets $\Sigma_{00}$ at the origin and meets neither $\Sigma_{01}$ nor $\Sigma_{11}$.
+The sector. Away from the origin the carrier lies in $\Sigma_{10}$, the scaled unipotent sector: norm-regular and spectrally degenerate. It meets the nilpotent sector $\Sigma_{00}$ at the origin and meets neither the scaled idempotent sector $\Sigma_{01}$ nor the apotent sector $\Sigma_{11}$.
 
 The polar form. $Q_t=\varrho e^{i\theta_{\mathrm{pha}}}$ gives $N=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$, so the amplitude is the square root of $\lvert N\rvert$ and the phase is half the argument of $N$.
 

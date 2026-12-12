@@ -35,7 +35,7 @@ Three structures carry the effect, and their homes in the framework differ.
 
 **Relation to the sibling and the parent.** *The Unruh Effect in Biquaternionic Form* is the nearest sibling, and this article does not rederive its result. It takes the sibling's KMS strip, its Planck factor, and its identification of the modular flow with the boost, and asks what changes when the boost's horizon is the horizon of a black hole rather than the edge of a Rindler wedge. What changes is the surface gravity and the global redshift; what does not change is the KMS statement. *The KMS Condition and the Biquaternion Framework* is the parent, and it leaves the same gap the sibling records: its modular Hamiltonian is finite-dimensional and does not extend to a field algebra; the identification of the modular flow with the horizon flow is imported. The gap is stated here rather than filled.
 
-- **Established, and recomputed below.** For Schwarzschild, the surface gravity is $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ with $f=1-r_s/r$, $r_s=2GM$; the static observer's proper acceleration is $a(r)=\frac{df}{dr}/(2\sqrt f)=GM/(r^2\sqrt f)$, which diverges at $r_s$, while its redshifted product $a(r)\sqrt f=\frac{df}{dr}/2=GM/r^2$ tends to $\kappa$ as $r\to r_s$. The Euclidean Schwarzschild section is regular at the horizon only if the imaginary time has period $8\pi GM=2\pi/\kappa=2\pi/\kappa_\omega$, which is the inverse Hawking temperature. Tractable pieces of the Bogoliubov formalism are recomputed: the coefficients' consistency relations, the particle number $\sum_{\imath|\beta_{ji}|^2$, the branch-point factor $\exp(-\pi\omega/\kappa)$, the two-mode squeeze identity $\sinh^2 r=1/(\exp(2\pi\omega/\kappa)-1)$ with $\tanh r=\exp(-\pi\omega/\kappa)$, the Bose and Fermi geometric sums, and the $M^{-1}$ scaling of $T_{\mathrm H}$.
+- **Established, and recomputed below.** For Schwarzschild, the surface gravity is $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ with $f=1-r_s/r$, $r_s=2GM$; the static observer's proper acceleration is $a(r)=\frac{df}{dr}/(2\sqrt f)=GM/(r^2\sqrt f)$, which diverges at $r_s$, while its redshifted product $a(r)\sqrt f=\frac{df}{dr}/2=GM/r^2$ tends to $\kappa$ as $r\to r_s$. The Euclidean Schwarzschild section is regular at the horizon only if the imaginary time has period $8\pi GM=2\pi/\kappa=2\pi/\kappa_\omega$, which is the inverse Hawking temperature. Tractable pieces of the Bogoliubov formalism are recomputed: the coefficients' consistency relations, the particle number $\sum_{\imath}|\beta_{ji}|^2$, the branch-point factor $\exp(-\pi\omega/\kappa)$, the two-mode squeeze identity $\sinh^2 r=1/(\exp(2\pi\omega/\kappa)-1)$ with $\tanh r=\exp(-\pi\omega/\kappa)$, the Bose and Fermi geometric sums, and the $M^{-1}$ scaling of $T_{\mathrm H}$.
 - **Standard, and imported.** Hawking's calculation; the metric and its surface gravity; the Kruskal extension and the in/out mode decomposition; the identification of the horizon mode's analytic continuation with the Bogoliubov coefficient ratio; the Hartle–Hawking and Unruh vacua; the KMS characterization of thermal equilibrium; the Bisognano–Wichmann theorem.
 - **Interpretation.** Reading the KMS imaginary time as the intrinsic imaginary time of $\mathbb{B}_{\Phi}$; reading the local light cone as the zero-divisor cone; reading the modular Hamiltonian as the Hermitian generator in $\mathbb{B}_{\Psi}$. These are structural interpretations of the imported construction; the algebra is consistent with them and does not force them.
 - **Gaps, left visible.** The framework contains no black-hole geometry and generates no dynamics; the Schwarzschild metric is imported as a frame field that nothing selects. The framework does not derive the mode mixing, the exponential factor, or the KMS property; it houses them. Hawking radiation has never been observed, and no claim of observation is made here. The thermodynamics of the horizon — its entropy, its laws, its evaporation — is the subject of a separate planned article and is not developed here.
@@ -249,20 +249,20 @@ $$
 and similarly for the $v_j$. The field expands equally well in either set,
 
 $$
-\xi_{\mathrm{scl}}=\sum_{\imath\left(u_i\,a_i+u_i^*\,a_i^\dagger\right)
+\xi_{\mathrm{scl}}=\sum_{\imath}\left(u_i\,a_i+u_i^*\,a_i^\dagger\right)
 =\sum_j\left(v_j\,b_j+v_j^*\,b_j^\dagger\right),
 $$
 
 with $\{a_i,a_i^\dagger\}$ the in operators and $\{b_j,b_j^\dagger\}$ the out operators. The two sets are related by a **Bogoliubov transformation**,
 
 $$
-v_j=\sum_{\imath\left(\alpha_{ji}\,u_i+\beta_{ji}\,u_i^*\right),
+v_j=\sum_{\imath}\left(\alpha_{ji}\,u_i+\beta_{ji}\,u_i^*\right),
 $$
 
 where $\alpha_{ji}$ and $\beta_{ji}$ are the **Bogoliubov coefficients** — complex numbers, not biquaternions. Taking the inner product of the second expansion with $v_j$ and using the orthonormality relations gives the operator relation
 
 $$
-b_j=\sum_{\imath\left(\alpha_{ji}\,a_i-\beta_{ji}\,a_i^\dagger\right).
+b_j=\sum_{\imath}\left(\alpha_{ji}\,a_i-\beta_{ji}\,a_i^\dagger\right).
 $$
 
 The in-vacuum $|0_{\mathrm{in}}\rangle$ is defined by $a_i|0_{\mathrm{in}}\rangle=0$ for all $i$, and the out-vacuum $|0_{\mathrm{out}}\rangle$ by $b_j|0_{\mathrm{out}}\rangle=0$ for all $j$.
@@ -272,9 +272,9 @@ The in-vacuum $|0_{\mathrm{in}}\rangle$ is defined by $a_i|0_{\mathrm{in}}\rangl
 The Bogoliubov transformation is a canonical transformation, and the requirement that the out operators satisfy the canonical brackets fixes the coefficients. Two relations follow, and they are the only algebraic input of this section:
 
 $$
-[b_j,b_{\imath}^\dagger]=\sum_{\imath\left(\alpha_{ji}\alpha^*_{\imath i}-\beta_{ji}\beta^*_{\imath i}\right)=\delta_{j\imath},
+[b_j,b_{\imath}^\dagger]=\sum_{\imath}\left(\alpha_{ji}\alpha^*_{\imath i}-\beta_{ji}\beta^*_{\imath i}\right)=\delta_{j\imath},
 \qquad
-[b_j,b_{\imath}]=\sum_{\imath\left(\beta_{ji}\alpha_{\imath i}-\alpha_{ji}\beta_{\imath i}\right)=0 .
+[b_j,b_{\imath}]=\sum_{\imath}\left(\beta_{ji}\alpha_{\imath i}-\alpha_{ji}\beta_{\imath i}\right)=0 .
 $$
 
 In matrix form, with $\alpha=(\alpha_{ji})$ and $\beta=(\beta_{ji})$,
@@ -289,14 +289,14 @@ Both were checked on an exact finite model with two in modes and two out modes a
 
 ### The In Vacuum Is Not the Out Vacuum
 
-The physical content of the coefficients is the particle number. Using $b_j=\sum_{\imath(\alpha_{ji}a_i-\beta_{ji}a_i^\dagger)$ in the in-vacuum,
+The physical content of the coefficients is the particle number. Using $b_j=\sum_{\imath}(\alpha_{ji}a_i-\beta_{ji}a_i^\dagger)$ in the in-vacuum,
 
 $$
 \langle 0_{\mathrm{in}}|\,b_j^\dagger b_j\,|0_{\mathrm{in}}\rangle
-=\sum_{\imath\left|\beta_{ji}\right|^2,
+=\sum_{\imath}\left|\beta_{ji}\right|^2,
 $$
 
-because only the $a_i a_{\imath}^\dagger$ contraction survives. The total number of out quanta produced in the in-vacuum is $\sum_j\sum_{\imath|\beta_{ji}|^2$. This was verified on the same finite model. Two consequences are worth separating.
+because only the $a_i a_{\imath}^\dagger$ contraction survives. The total number of out quanta produced in the in-vacuum is $\sum_j\sum_{\imath}|\beta_{ji}|^2$. This was verified on the same finite model. Two consequences are worth separating.
 
 - **The vacua coincide if and only if $\beta=0$.** A nonzero negative-frequency coefficient is exactly the obstruction to the in and out mode systems defining the same vacuum. Particle creation is the failure of the two vacua to agree, not a property of either one.
 - **Thermality is a property of the distribution of the $\beta_{ji}$, not of their existence.** A general $\beta$ produces some spectrum; only a specific exponential distribution produces a Planckian one. The next subsection isolates it.
@@ -484,7 +484,7 @@ The framework reproduces $T_{\mathrm H}$ and supplies no correction to it. There
 
 - The Hawking temperature $T=\frac{\kappa}{2\pi}$, with $\kappa$ the surface gravity of the horizon; for Schwarzschild $\kappa=1/(4GM)$ and $T=\frac{1}{8\pi G M}$.
 - The near-horizon geometry of a non-extremal horizon is Rindler with acceleration equal to the surface gravity, and the Hawking temperature is the near-horizon Unruh temperature redshifted to infinity.
-- The Bogoliubov transformation between in and out modes, its consistency relations, and the particle number $\sum_{\imath|\beta_{ji}|^2$ in the in-vacuum.
+- The Bogoliubov transformation between in and out modes, its consistency relations, and the particle number $\sum_{\imath}|\beta_{ji}|^2$ in the in-vacuum.
 - The exponential ratio $|\beta/\alpha|=\exp(-\pi\omega/\kappa)$ from the analyticity of the horizon modes, and the resulting Planck distribution; the Bose–Einstein and Fermi–Dirac forms at the same temperature.
 - The Euclidean regularity condition, period $\beta=8\pi GM=2\pi/\kappa$, independent of the surface-gravity computation.
 - The $M^{-1}$ scaling of $T_{\mathrm H}$.
@@ -533,7 +533,7 @@ The Unruh effect and Hawking radiation are the **same KMS statement seen in diff
 
 The trap of confusing the proper acceleration with the surface gravity is stated and avoided: the static observer's proper acceleration $a(r)=\frac{df}{dr}/(2\sqrt f)$ diverges at the horizon, while the redshifted product $a(r)\sqrt f=\frac{df}{dr}/2=GM/r^2$ is finite and equals $\kappa$ at the horizon. The local Unruh temperature diverges; the redshift cancels it; the surface gravity is what remains.
 
-The trap of asserting the thermal spectrum is avoided by deriving it. The in and out modes are related by a Bogoliubov transformation; the negative-frequency coefficient $\beta_{ji}$ gives the particle number $\sum_{\imath|\beta_{ji}|^2$; the horizon's branch point at $U=0$ produces the logarithmic phase $\exp(-i\theta_{\mathrm{pwt}})=(-U)^{i\omega/\kappa}$ and the exponential ratio $|\beta/\alpha|=\exp(-\pi\omega/\kappa)$; the in-vacuum is a two-mode squeezed state with that squeeze parameter; and the resulting geometric sums are exactly the Bose–Einstein and Fermi–Dirac distributions at temperature $\frac{\kappa}{2\pi}$. The temperature is checked independently against the Euclidean period $\beta=8\pi GM=2\pi/\kappa$ and against the $M^{-1}$ scaling.
+The trap of asserting the thermal spectrum is avoided by deriving it. The in and out modes are related by a Bogoliubov transformation; the negative-frequency coefficient $\beta_{ji}$ gives the particle number $\sum_{\imath}|\beta_{ji}|^2$; the horizon's branch point at $U=0$ produces the logarithmic phase $\exp(-i\theta_{\mathrm{pwt}})=(-U)^{i\omega/\kappa}$ and the exponential ratio $|\beta/\alpha|=\exp(-\pi\omega/\kappa)$; the in-vacuum is a two-mode squeezed state with that squeeze parameter; and the resulting geometric sums are exactly the Bose–Einstein and Fermi–Dirac distributions at temperature $\frac{\kappa}{2\pi}$. The temperature is checked independently against the Euclidean period $\beta=8\pi GM=2\pi/\kappa$ and against the $M^{-1}$ scaling.
 
 The biquaternion framework supplies the algebraic home for the effect — the material sector $\mathbb{B}_{\Phi}$ for the field and its intrinsic imaginary time, the informational sector $\mathbb{B}_{\Psi}$ for the Hermitian modular generator, the zero-divisor cone for the local light cone — and it transcribes the Hawking calculation rather than deriving it. It contains no black-hole geometry and no dynamics, and it gives no correction to the standard temperature. Hawking radiation has never been observed; no claim of observation is made.
 

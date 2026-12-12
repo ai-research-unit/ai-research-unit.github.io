@@ -17,6 +17,8 @@ The third is that at $\nu_m=0$ the two lines of the pair decouple, and every non
 
 **A warning about letters.** Three different objects are called $L$ and $R$ in the corpus, and one of them cannot be substituted into the pair. The next section separates the three. The separation is not pedantry: the substitution that looks most natural makes both lines of the pair vanish, so a reader who takes it writes an article about the zero field.
 
+The sector the article works on, $\Sigma_{01}$, is the **scaled idempotent** sector: its elements are $\tilde Q=2Q_t\tilde\Pi_{\mathrm{id}}$, idempotent there and at no other coefficient, at the potency $\digamma_{\mathrm{ptc}}=1/(2Q_t)$.
+
 ## The Equation and the Field
 
 The equation is the chiral pair of *The Free Dirac Equation in Biquaternionic Form*,
@@ -269,7 +271,7 @@ $$
 i\kappa\,e_t+\kappa\,\vec n=2i\kappa\,\tilde\Pi_{\mathrm{id}}(-\vec n),
 $$
 
-so the massless momentum itself sits in this sector, with $\kappa$ its wave number.
+so the massless momentum itself sits in this sector, with $\kappa$ its wave number and $\digamma_{\mathrm{scl}}=2i\kappa$ the coefficient of the idempotent in it.
 
 The sector keeps a direction and a weight and has no frame. That is what makes it the sector of a ray and not of a transformation: the idempotent says which plane survives and the weight says how much and with what phase, and neither says how the field is moving. A moving field of this sector has its frame in the momentum, and the momentum's frame is the factor $A$ that the proposition of §*The Norm of the Factor* shows to be blind to degeneracy.
 

@@ -179,10 +179,10 @@
 #### The two ledgers and the partition
 
 <a href="articles_physics/the-partition-two-invariants-and-four-regimes.html">The Partition: Two Invariants and Four Regimes</a>
-<!-- the relations between the N norm and spectral regularity, the four sectors and the product of two unipotents; read as the partition of the algebra by the mass and the motion, the independence of the two conditions, the statement that a sector is a pair of truth values and not a connected set, and the four regimes named. -->
+<!-- the relations between the N norm and spectral regularity, the four sectors and the product of two unipotents; read as the partition of the algebra by the mass and the motion, the independence of the two conditions, the statement that a sector is a pair of truth values and not a connected set, and the four regimes named with their four potency names: mass in motion apotent, the light ray a scaled idempotent, the rest frame a scaled unipotent, the vacuum and the ladder a nilpotent. -->
 
 <a href="articles_physics/the-vacuum-and-the-nilpotent-ladder.html">The Vacuum and the Nilpotent Ladder</a>
-<!-- the N-degenerate, spectrally degenerate sector; read as the vacuum, the scalar line, the nilpotent stratum, the unipotent stratum with its shear, the ladder with its two rungs, and the correction that the apex is the only square-zero element of the material closure. -->
+<!-- the N-degenerate, spectrally degenerate sector, the nilpotent sector; read as the vacuum, the scalar line, the nilpotent stratum, the unipotent stratum with its shear, the ladder with its two rungs, and the correction that the apex is the only square-zero element of the material closure. -->
 
 <!-- the fourth regime entry, *The Rest Frame and the Exceptional Point*, is filed with the relativity articles under *The Kinds of Transformation and the Two Walls*; it carries I.10.y to I.10.ah and completes the partition read in the three entries above. -->
 
@@ -347,10 +347,10 @@
 <!-- the material sector as the home of the four-vector: the interval, the Lorentz action by rotor conjugation, the commutator as twice the cross product, and the spectral reading of a four-vector as a Doppler pair with its invariant product and its branch declared. -->
 
 <a href="articles_physics/the-region-of-mass-in-motion.html">Mass in Motion: The Region of Both Invariants</a>
-<!-- the N-regular, spectrally regular sector; read as the region a massive particle occupies, the open dense core of the material closure, the two modes with their Doppler pair, and the pair sum that produces a mass from two massless addends. -->
+<!-- the N-regular, spectrally regular sector, the apotent sector; read as the region a massive particle occupies, the open dense core of the material closure, the two modes with their Doppler pair, and the pair sum that produces a mass from two massless addends. -->
 
 <a href="articles_physics/the-massless-regime.html">The Massless Regime</a>
-<!-- the N-degenerate, spectrally regular sector; read as the light ray, the absence of a rest frame, the one-term writing, the ideal that has vanishing norm at every point, and the massless limit as a boundary value of the polar word. -->
+<!-- the N-degenerate, spectrally regular sector, the scaled idempotent sector; read as the light ray, the absence of a rest frame, the one-term writing, the ideal that has vanishing norm at every point, and the massless limit as a boundary value of the polar word. -->
 
 <a href="articles_physics/the-null-cone-the-massless-boundary.html">The Null Cone: The Massless Boundary</a>
 <!-- $N=0$ and the collapse $r\to0$ with the rapidity diverging; the unit factor ceasing to exist; the element becoming a zero divisor of rank one; the relation to the massless limit, where the two chiral halves separate; what survives of the group structure on the cone. -->
@@ -362,7 +362,7 @@
 <!-- $d^{3}p/(2E)$ as the measure the group leaves alone; the proof from the Jacobian of a boost; the four-dimensional form $\delta(N+m^{2}c^{2})\theta(p^{0})d^{4}p$; the phase space of one particle and its invariance; where the corpus assumes the measure and never states it. -->
 
 <a href="articles_physics/the-rest-frame-and-the-exceptional-point.html">The Rest Frame and the Exceptional Point</a>
-<!-- the N-regular, spectrally degenerate sector; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
+<!-- the N-regular, spectrally degenerate sector, the scaled unipotent sector; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
 
 #### The objects on the arena
 

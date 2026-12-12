@@ -5,6 +5,8 @@
 
 **Claim.** $\varepsilon=\Xi_t/(\varrho e^{i\theta_{\mathrm{pha}}})$ (the scalar part over the modulus of the norm) is a derived complex number and not a branch label, and the spectrally degenerate sector is exactly the locus $\varepsilon=\pm1$ — a theorem, not a convention — so on $\Sigma_{10}$ the two frame angles are tied, $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon$: the rigidity constraint *defines* the sector rather than following from any equation.
 
+**The potency name.** The stratum is the **scaled unipotent** class: $\tilde Q/Q_t-e_t$ is nilpotent, so a non-zero multiple of the element is $e_t$ plus a nilpotent.
+
 ## The Load-Bearing Ideas
 
 ### 1. The number, its display, and its zeros

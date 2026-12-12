@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
+
 The dual-number algebra $\mathbb{C}_{\mathrm{dln},R} = R[\varepsilon]/(\varepsilon^2)$ is the simplest algebra over a field in which the characteristic polynomial of every element is a square. For $Q=a+b\varepsilon$, left multiplication has characteristic polynomial $(X-a)^2$, so the spectrum is the singleton $\{a\}$: the two eigenvalues of a quadratic have coalesced before any condition is imposed. This article defines the eigenvalue problem, proves the coalescence, and separates two notions that the coalescence puts at risk of being confused. **Spectral degeneracy** is the repetition of the eigenvalue; it holds for every element. **Defect** is the absence of an eigenbasis; it holds exactly when $b\neq0$. The first is universal, the second is a proper subset of the algebra, and the whole of the spectral theory of $\mathbb{C}_{\mathrm{dln},R}$ is the distance between them.
 
 **Notation and conventions.** Throughout, $R$ is a real closed field, with the geometric case $R=\mathbb{R}$; the algebra is $\mathbb{C}_{\mathrm{dln},R}$, and a general element is

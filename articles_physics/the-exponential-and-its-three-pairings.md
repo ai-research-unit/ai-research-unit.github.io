@@ -31,7 +31,7 @@ The second objection is that three pairings of one word cannot all be physical. 
 
 The third objection is that the degenerate sector is empty of content because it has no eigenbasis. It has no eigenbasis and it has a lock. On $\Sigma_{10}$ the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is the scalar part times a unipotent written in an orthogonal frame. A sector with one angle of freedom instead of two is a sector with a prediction, and the corpus reads that prediction as the rest frame and the exceptional point.
 
-The letters. The algebra is $\mathbb{B}$; the element is $\tilde Q=Q_te_t+\vec Q$; the norms are $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and $B^{2}=\langle\vec Q,\vec Q\rangle_{\natural}$; the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$; the unit factor is $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$. The two unit factors are the boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rpd}}$ and the rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}$. The eigenvalues are $\eta_{\pm}=Q_t\pm iB$. The sectors are $\Sigma_{11}$ for $N\neq0$, $B^{2}\neq0$ and $\Sigma_{10}$ for $N\neq0$, $B^{2}=0$. The three pairings are named by their first factor: quaternion, Hamilton, Cartan.
+The letters. The algebra is $\mathbb{B}$; the element is $\tilde Q=Q_te_t+\vec Q$; the norms are $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and $B^{2}=\langle\vec Q,\vec Q\rangle_{\natural}$; the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$; the unit factor is $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$. The two unit factors are the boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rpd}}$ and the rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}$. The eigenvalues are $\eta_{\pm}=Q_t\pm iB$. The sectors are $\Sigma_{11}$ (the apotent sector) for $N\neq0$, $B^{2}\neq0$ and $\Sigma_{10}$ for $N\neq0$, $B^{2}=0$. The three pairings are named by their first factor: quaternion, Hamilton, Cartan.
 
 Boundaries. The complete polar decomposition, with its four factors, is the subject of *The Complete Polar Decomposition of an N-Regular Biquaternion*; the exponential and the logarithm are *Biquaternion Elementary Functions*; the spectrum is *Spectral Regularity and Degeneracy in the Biquaternion Algebra*; the sectors are the four sector articles. The physical dictionary of the pairings is the companion entry *The Polar Decomposition and Its Three Pairings*, and the readings below are carried at length in the archived articles named with each. This entry states the decomposition, its two sectors, its three pairings and its two actions. It does not select a pairing, it does not derive a dynamics, and it does not claim that the word is conserved.
 
@@ -118,8 +118,8 @@ The word is a chart, so it says nothing about time. A chart of a group describes
 
 | wall | equation | stratum | what happens to the word | what happens to the eigenbasis |
 | --- | --- | --- | --- | --- |
-| null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$ | $\varrho\to0$, $\theta_{\mathrm{rpd}}\to\infty$ | none exists |
-| spectral cone | $B^{2}=0$ | $\Sigma_{10}\cup\Sigma_{00}$ | finite limit, the word of the limit | idempotents diverge |
+| null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$, the scaled idempotent and the nilpotent sectors | $\varrho\to0$, $\theta_{\mathrm{rpd}}\to\infty$ | none exists |
+| spectral cone | $B^{2}=0$ | $\Sigma_{10}\cup\Sigma_{00}$, the scaled unipotent and the nilpotent sectors | finite limit, the word of the limit | idempotents diverge |
 
 The two walls fail in opposite directions. Approaching the null cone along the standard family
 
@@ -198,6 +198,8 @@ $$
 and the writing is unique because $Q_t$ is the scalar part. The unipotent factor has norm one and inverse $e_t-\vec\Pi_{\mathrm{nil}}$, so every element of the sector is invertible.
 
 The sector splits into two strata. The scalar line $\vec\Pi_{\mathrm{nil}}=0$ is the set of nonzero complex scalars, closed in the sector and of measure zero. The Jordan part $\vec\Pi_{\mathrm{nil}}\neq0$ is open and dense, with minimal polynomial $(X-Q_t)^{2}$ and geometric multiplicity one. The two strata are the two possible Jordan forms of an element with a single eigenvalue.
+
+In the potency vocabulary $\Sigma_{10}$ is the scaled unipotent sector and the normal form is its definition read backwards: $e_t+\vec\Pi_{\mathrm{nil}}$ is the unipotent $u$, $Q_t$ the scale, and $\vec\Pi_{\mathrm{nil}}=0$ is the trivial unipotent $e_t$. The exponential map is injective on neither stratum, because the exponential is onto the scalars only up to the period of $\theta_{\mathrm{pha}}$, and the unipotent factor is what remains single-valued.
 
 The unit factor is $\pm$unipotent. With $\varrho\,e^{i\theta_{\mathrm{pha}}}=\pm Q_t$ the principal square root,
 
@@ -507,7 +509,7 @@ The object. $\Sigma_{10}$ with the normal form $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$
 
 The warrant. The minimal polynomial is a square, the eigenvalues coincide, the root does not exist, and the two angles of the word satisfy one equation instead of being free.
 
-The reading. A flow that cannot be split into rate and frame is a flow with one freedom instead of two. On this sector the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is a scalar times a unipotent written in an orthogonal frame. The physical content is a lock: fixing the spin angle fixes the speed, and the lock is not a choice but the condition $B^{2}=0$. At one end of the range the field is at rest; at the other the rapidity diverges and the velocity tends to the speed of light. *Spin-Velocity Locking on the Degenerate Sector* reads the lock for a fluid, and *The N-Regular, Spectrally Degenerate Sector: The Rest Frame and the Exceptional Point* reads the two strata as a rest frame and an exceptional point.
+The reading. A flow that cannot be split into rate and frame is a flow with one freedom instead of two. On this sector the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is a scalar times a unipotent written in an orthogonal frame. The physical content is a lock: fixing the spin angle fixes the speed, and the lock is not a choice but the condition $B^{2}=0$. At one end of the range the field is at rest; at the other the rapidity diverges and the velocity tends to the speed of light. *Spin-Velocity Locking on the Degenerate Sector* reads the lock for a fluid, and *The Rest Frame and the Exceptional Point* reads the two strata as a rest frame and an exceptional point.
 
 The limit. The lock holds exactly on $B^{2}=0$ and on no neighbourhood of it, because the two conditions that produce it are equalities. A statement about an approximate lock is a statement about a perturbation and requires an estimate that the sector does not supply.
 

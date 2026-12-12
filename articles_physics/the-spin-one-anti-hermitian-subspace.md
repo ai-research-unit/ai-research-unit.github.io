@@ -5,6 +5,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the subspace meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+
 This entry reads the last of the three carriers: the vector part, the anti-Hermitian space that closes it, and the object a boson carries at each event. The mathematics is one article and its two companions, and its answer is the simplest of the three in one respect and the richest in another. The carrier is the vector part, of real dimension three, and it is not a family: there is one triple, it depends on no axis, and every rotation of the frame is a symmetry of the whole structure. What makes the case rich is that the triple is not closed, and its closure is the half of the algebra that the rest of the corpus calls the material sector.
 
 The subspace is $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$, the real span of the three pure units. On it the adjoint action acts, the weights are $\pm1$ and $0$, the spin is $1$, and the identity $2s+1=\dim_\mathbb{R}$ reads $3=3$. A full turn acts as $+\mathrm{id}$ and the kernel of the map to the rotations, which is $\{\pm e_t\}$, acts trivially.

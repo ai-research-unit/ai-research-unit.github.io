@@ -43,7 +43,7 @@ $$
 
 so both mixed elements are nilpotents. The four elements satisfy the multiplication table of the four $2\times2$ matrix units, with $\tilde\Pi_{\mathrm{id},\pm}$ on the diagonal.
 
-**The diagonal is forced.** If a nonzero diagonal element is written $c\tilde\Pi_{\mathrm{id},s}$, then idempotence gives $c^{2}=c$, hence $c=1$. The diagonal elements of a Peirce basis are therefore the idempotents themselves; they are not a choice.
+**The diagonal is forced.** If a nonzero diagonal element is written $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},s}$, then idempotence gives $\digamma_{\mathrm{scl}}^{2}=\digamma_{\mathrm{scl}}$, hence $\digamma_{\mathrm{scl}}=1$. The diagonal elements of a Peirce basis are therefore the idempotents themselves; they are not a choice.
 
 **The mixed elements are a choice.** A nonzero $\vec\Pi_{\mathrm{nil},+}$ can be rescaled, and the product normalization forces the reciprocal rescaling of $\vec\Pi_{\mathrm{nil},-}$. That freedom is the frame group of §*The Indefinite Form*.
 
@@ -247,7 +247,7 @@ of real dimension two. The parameter $t$ is the single complex frame parameter o
 **The bases form a torsor.** Fix the family. The set $\mathcal{B}(F)$ of its Peirce bases is a $G$-torsor: the action is free and transitive.
 
 - *Free:* if a frame group element fixes both mixed elements, then $t_{+}t_{-}^{-1}=1$ and $t_{-}t_{+}^{-1}=1$, so $t_{+}=t_{-}$; the class in $G$ is the identity.
-- *Transitive:* given two bases, their first mixed elements are nonzero multiples, $u'=cu$; set $t_{+}=c$, $t_{-}=1$, and the product normalization forces the second mixed element to be $c^{-1}v$, which is the transformed basis.
+- *Transitive:* given two bases, their first mixed elements are nonzero multiples, $u'=\mu u$; set $t_{+}=\mu$, $t_{-}=1$, and the product normalization forces the second mixed element to be $c^{-1}v$, which is the transformed basis.
 
 Equivalently, the map $u\mapsto$ the basis with first element $u$ is a bijection
 

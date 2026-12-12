@@ -221,6 +221,8 @@ The conjugate here must be the **Hermitian** one, $(\tilde\nabla_\Phi f)^{*}$, a
 
 ## The Biquaternion Norm and Its Cone
 
+The vanishing set of this norm is the null cone, and in the potency vocabulary it is the scaled idempotent sector together with the nilpotent one; on either real slice only the first survives away from the apex.
+
 ### The Holomorphic Form
 
 The Hermitian form of the previous section is one of two canonical quadratic structures. The other is the **biquaternion norm**

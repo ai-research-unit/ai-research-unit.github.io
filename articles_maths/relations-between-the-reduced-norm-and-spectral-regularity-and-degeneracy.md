@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** All four potency names are asserted: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$, and nilpotent $\Sigma_{00}$ — the last trivial, at the origin alone, the algebra being reduced.
+
 The reduced biquaternion algebra
 $$
 \mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}

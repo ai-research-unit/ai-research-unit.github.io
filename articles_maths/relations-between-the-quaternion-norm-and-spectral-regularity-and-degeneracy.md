@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
+
 Two quadratic conditions single out the spectral behaviour of a quaternion. The first is the quaternion norm $|\tilde q|^2=\tilde q\tilde q^{\natural}=q_t^2+|\vec q|^2$, which is multiplicative and positive definite. The second is the squared length $|\vec q|^2$ of the vector part, which is the discriminant of the eigenvalue problem. This article compares the two forms, proves that they are independent, identifies the sectors they cut in $\mathbb H$, and shows that the real axis minus the origin is precisely the set where norm regularity and spectral degeneracy coexist. The origin is the only doubly degenerate point, and the norm-degenerate set is $\{0\}$, which contains no zero divisor.
 
 The algebra is [Quaternion Algebra](quaternion-algebra.html); the norm and invertibility are [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html); the spectral criterion is [Spectral Regularity and Degeneracy in the Quaternion Algebra](spectral-regularity-and-degeneracy-in-the-quaternion-algebra.html); the sectors are [The Three Sectors of the Quaternion Algebra](the-three-sectors-of-the-quaternion-algebra.html); the comparison of the eight algebras is [Comparison of the Algebras](comparison-of-the-algebras.html).

@@ -12,7 +12,7 @@
 
 **Conventions.** $A=i\lambda\mathrm I_2+v\cdot E$ with real $\lambda$ and $v$, $E_k=-i\sigma_k$. Then $\tau=2i\lambda$, $\det=|v|^2-\lambda^2$ and $\Delta=-4|v|^2$. The sector $\Sigma_{ij}$ has $\det\neq0$ for $i=1$ and $\Delta\neq0$ for $j=1$.
 
-**Boundaries.** The space is [Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-in-m2c.html). The strata of $\Sigma_{10}$ are [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html). The same question on the plane is [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The space is [Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-in-m2c.html). The strata of $\Sigma_{10}$ are [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html). The same question on the plane is [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $\lambda$ the trace coordinate, $v$ the carrier coordinates, $r=|v|$.
 
@@ -111,6 +111,8 @@ the scalar stratum only.
 | ideal $M_2P$ | $4$ | $\Sigma_{01}$, $\Sigma_{00}$ |
 | skew space $\mathfrak{u}(2)$ | $4$ | all four |
 
+In the potency names $\mathfrak{u}(2)$ is the only proper closure that meets the apotent, the scaled unipotent, the scaled idempotent and the nilpotent sectors at once.
+
 **Why the closure and not a carrier.** On each carrier the two conditions are dependent: on the centre $\Delta$ vanishes identically, on the plane $\det$ does, and on the carrier they are proportional. Four cells need two independent conditions, and the closure supplies them.
 
 **The two loci cross once.** The null cone and the trace line meet at the origin alone, which is why the count of sectors is four and not fewer.
@@ -153,5 +155,5 @@ The closure meets $\Sigma_{10}$ in scalar matrices alone and contains no non-zer
 - [Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-in-m2c.html), for the space.
 - [The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html), for the determinant alone.
 - [The Spin-One Anti-Hermitian Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-spectral-regularity-in-m2c.html), for the discriminant alone.
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the strata of $\Sigma_{10}$.
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the strata of $\Sigma_{10}$.
 - [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the same question on the centre.

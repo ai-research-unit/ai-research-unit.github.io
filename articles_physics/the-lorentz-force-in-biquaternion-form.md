@@ -546,7 +546,7 @@ $$
 \qquad
 c\,\epsilon\,\tilde F_2 = i\,c\,\vec D_2 - \vec H_2 ,
 \qquad
-\epsilon = \mu}.
+\epsilon = \mu.
 $$
 
 The factor $\epsilon$ is what the densities divide out, and it is put outside rather than inside so that each entry above stays a field over a length. Written with $c$, the same factor gives $c\,\epsilon\,\tilde F_2 = i\,c\,\vec D_2-\vec H_2$: the electric slot is the displacement and the magnetic slot is the magnetic field, so the product pairs the source with $\vec D_2$ and $\vec H_2$ directly.

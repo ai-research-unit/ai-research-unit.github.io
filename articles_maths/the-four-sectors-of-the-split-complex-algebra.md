@@ -156,6 +156,8 @@ $\Sigma_{01}$ is the two null lines with the origin removed, of dimension one an
 
 The closures are $\mathbb{C}_{\mathrm{spl}}$, the null cone, the real axis and the origin. Every element is semisimple, so no sector is defective; the origin is not a defective nilpotent stratum. The sectors are the geometry of the independence proved in *Relations between the Split Norm and Spectral Regularity and Degeneracy*.
 
+**The four names.** All four potency names are asserted: $\Sigma_{11}$ is apotent, $\Sigma_{01}$ is the two punctured null lines of scaled idempotents, $\Sigma_{10}$ is the real axis of scaled unipotents, and the nilpotent name is carried by the origin alone, the algebra being reduced. The tetrad is complete and the nilpotent member is the trivial one.
+
 ## Summary of Notation
 
 | symbol | meaning |

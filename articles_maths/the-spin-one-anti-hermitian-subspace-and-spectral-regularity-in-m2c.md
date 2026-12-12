@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+
 **The question.** Where on the skew-adjoint space $\mathfrak{u}(2)$, and on its carrier $\mathfrak{su}(2)$, do the two eigenvalues of a matrix coincide?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html). The source's predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; in the display it is $\Delta=\tau^2-4\det\neq0$, and on the skew space $\Delta=-4|v|^2$. The statements are the same statements, and only the writing is new.
@@ -130,4 +132,4 @@ The singular locus $|v|=|\lambda|$ and the degenerate locus $v=0$ of the space m
 - [The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html), for the determinant on the same space.
 - [The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the sector table.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the quadratic relation.
-- [The N-Regular, Spectrally Regular Sector](the-n-regular-spectrally-regular-sector.html), for the sector in which the carrier lies.
+- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the sector in which the carrier lies.

@@ -48,13 +48,15 @@ Boundaries. The algebra, the conjugations and the norms are *The Algebraic Vocab
 
 The first two rows own the section. They define the kernel and prove the pair; the third identifies the kernel with the exponential of a regular element and so joins this section to the preceding one; the fourth and the sixth are the same question at the two ends of the algebra, one concerning poles and one concerning the degenerate set; the fifth is the only place where the order of multiplication is chosen; and the last two rows are the operator theory that the ordering makes possible.
 
+
+The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{00}$ nilpotent.
 ## The Results in Brief
 
 The root. An element with $\tilde{Z}^{2}=e_t$ is central, $\pm e_t$, or pure with $(\vec{Z},\vec{Z})=-1$. The pure roots are a family of real dimension four, containing the purely imaginary unit vectors $i\vec u$. A root is Hermitian when $\tilde{Z}^{*}=\tilde{Z}$, and the Hermitian roots are exactly the central pair and the $i\vec u$.
 
 The kernel. $W(t,\omega)=\exp(-2\pi i\tilde{Z}\omega t)=\cos\theta\,e_t-i\sin\theta\,\tilde{Z}$ with $\theta=2\pi\omega t$. It is invertible at every root and every phase, with inverse $W(-\omega)$, and its norm is the unit at every root. What fails at the central roots is the identification of the inverse with the conjugation, not invertibility.
 
-The diagonal form. $W=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},+}+e}^{+2\pi i\omega t}\tilde\Pi_{\mathrm{id},-}$, a pair of conjugate unit complex numbers on the two minimal ideals. The kernel is never a zero divisor, because both coordinates are non-zero scalars.
+The diagonal form. $W=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},+}+e^{+2\pi i\omega t}\tilde\Pi_{\mathrm{id},-}$, a pair of conjugate unit complex numbers on the two minimal ideals. The kernel is never a zero divisor, because both coordinates are non-zero scalars.
 
 Inversion. Unconditional: the inverse formula reproduces the function at every root, for every sequence and every integrable function, with no hypothesis on the values. A sample that is a zero divisor is recovered exactly.
 

@@ -156,7 +156,9 @@ $$
 \{\mathsf{M}_2(\tilde Q):\det\mathsf{M}_2(\tilde Q)=0\},
 $$
 
-the singular matrices, which is one complex hypersurface of the four-dimensional space of matrices. The algebra and the matrix agree exactly here: the zero divisors are the singular matrices, and no information is lost in the condition itself. What is lost is everything else — see below.
+the singular matrices, which is one complex hypersurface of the four-dimensional space of matrices. The algebra and the matrix agree exactly here: 
+
+In the potency names the cone is $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents of rank one with non-zero trace, and the nilpotents of trace zero. The matrix model shows the first as the singular matrices with $\operatorname{tr}\neq0$ and the second as those with $\operatorname{tr}=0$. What is lost is everything else — see below.
 
 ### The Spectral Wall
 

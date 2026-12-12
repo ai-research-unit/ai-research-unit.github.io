@@ -28,7 +28,7 @@ $$
 
 **What this article separates.** Two constructions carry the name *Peirce decomposition*: the decomposition at an arbitrary complete family, which always exists and always decomposes the algebra, and the decomposition at the element's own root, which diagonalises the element and exists exactly when $B^{2}\neq0$. For an element of the vector part the second is the first at the axis $-\vec n$. At any other axis the first exists and the second does not, and the difference is a nonzero commutator, §*The Own Pair against a Declared Pair*.
 
-**Conventions.** As in *The Eigenbasis of a Spectrally Regular Biquaternion*: $\tilde Q=Q_te_t+\vec Q$ with $\vec Q^{2}=-B^{2}e_t$ and $B$ a fixed complex square root of $B^{2}$; the root is $\vec{Ζ}=-i\vec Q/B$; the eigenvalues are $\lambda_{\pm}=Q_t\pm iB$; the idempotents are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$. On the vector part $Q_t=0$ and $B^{2}=\lvert\vec v\rvert^{2}$, and $B$ is taken to be the non-negative real root unless stated.
+**Conventions.** As in *The Eigenbasis of a Spectrally Regular Biquaternion*: $\tilde Q=Q_te_t+\vec Q$ with $\vec Q^{2}=-B^{2}e_t$ and $B$ a fixed complex square root of $B^{2}$; the root is $\vec{Ζ}=-i\vec Q/B$; the eigenvalues are $\lambda_{\pm}=Q_t\pm iB$; the idempotents are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$. On the vector part $Q_t=0$ and $B^{2}=\lvert\vec v\rvert^{2}$, and $B$ is taken to be the non-negative real root unless stated. An axis is a real unit pure element $\vec u_{\mathrm r}$, and $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ complete it to an oriented triple, $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$ and $\vec u_{\mathrm r2}\times\vec u_{\mathrm r3}=\vec u_{\mathrm r}$; a frame is a choice of such a triple and carries no physics.
 
 ## The Direction of the Element
 
@@ -75,6 +75,15 @@ $$
 
 **Remark (the pair is the pair of the element's axis, with the opposite label).** $\vec n$ is the direction of the element and the pair names $-\vec n$. Equivalently, the idempotent $\tilde\Pi_{\mathrm{id},+}$ is the one on which $\vec v$ has the eigenvalue $+i\lvert\vec v\rvert$, and at the axis $-\vec n$ that is the idempotent written with the plus sign. This is the only place where the sign of the root is visible, and it is a labelling and not a second construction: replacing $B$ by $-B$ replaces $\vec{Ζ}$ by $-\vec{Ζ}$ and exchanges the two labels (*The Eigenbasis*, §*The Branch*).
 
+**The two choices of the branch, side by side.**
+
+| the branch | $\vec{Ζ}$ | $\tilde\Pi_{\mathrm{id},+}$ | $\tilde\Pi_{\mathrm{id},-}$ | eigenvalue on $\tilde\Pi_{\mathrm{id},+}$ |
+|---|---|---|---|---|
+| $B=+\lvert\vec v\rvert$ | $-i\vec n$ | $\tfrac12(e_t-i\vec n)$ | $\tfrac12(e_t+i\vec n)$ | $+i\lvert\vec v\rvert$ |
+| $B=-\lvert\vec v\rvert$ | $+i\vec n$ | $\tfrac12(e_t+i\vec n)$ | $\tfrac12(e_t-i\vec n)$ | $-i\lvert\vec v\rvert$ |
+
+The two rows are the same pair of idempotents with the numbering exchanged, and both give $\vec v=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ with $\lambda_{\pm}=\pm iB$, so the eigenvalue carried by the idempotent called $+$ changes sign with the branch. The corpus fixes the first row, and that is the whole content of "the pair sits at $-\vec n$".
+
 ## The Own Pair against a Declared Pair
 
 **Proposition (a declared axis does not diagonalise the element).** Let $\vec u_{\mathrm r}$ be a unit axis with $\vec v\times\vec u_{\mathrm r}\neq0$, and $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ its idempotent. Then
@@ -89,12 +98,12 @@ $$
 
 **The two tests, in one table.**
 
-| | at the own axis $-\vec n$ | at a declared axis with $\vec v\times\vec u_{\mathrm r}\neq0$ |
+| | at the own pair's axis $-\vec n$ | at a declared axis with $\vec v\times\vec u_{\mathrm r}\neq0$ |
 |---|---|---|
 | the family | the two eigenprojectors of $\vec v$ | two idempotents of a declared axis |
 | commutes with $\vec v$ | yes | no |
 | $L_{\vec v}$ diagonal in the Peirce basis | yes, $\operatorname{diag}(\lambda_+,\lambda_-)$ on each ideal | no |
-| the Peirce table of $\vec v$ | diagonal | has all four entries |
+| the Peirce table of $\vec v$ | diagonal | not diagonal, four nonzero entries in general |
 
 ## The Polar Word
 
@@ -123,7 +132,7 @@ the rotor of the half-turn about $\vec n$. Its adjoint action fixes $\vec n$ and
 | exists when | always, at every axis | the element is spectrally regular, $B^{2}\neq0$ |
 | the family | arbitrary, declared | the two eigenprojectors |
 | what it decomposes | the algebra | the algebra, and it diagonalises $L_{\vec v}$ |
-| the table of the element | frame-dependent, all four entries | diagonal, $\lambda_{\pm}$ |
+| the table of the element | frame-dependent, not diagonal | diagonal, $\lambda_{\pm}$ |
 | on the vector part | exists at every axis | exists for $\vec v\neq0$ |
 
 **For an element of the vector part both exist**, and (B) is (A) at $-\vec n$. This is the sharpest form of the statement that the spin-one carrier is regular: the own pair exists for every nonzero element, and the only thing that fails at the origin is the direction itself.
@@ -132,19 +141,28 @@ the rotor of the half-turn about $\vec n$. Its adjoint action fixes $\vec n$ and
 
 ## Worked Examples
 
-**Example 1, at the axis of the frame.** $\vec v=2\vec e_z$, $\vec u_{\mathrm r}=\vec e_z$. Here $\vec n=\vec e_z$ and the own pair is the pair at $-\vec e_z$, which is the declared pair with the two labels exchanged:
+**The frame in every example.** In a frame $\vec u_{\mathrm r},\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ of the conventions, a vector $\vec v=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$ reads $(-i\,q_{\mathrm r},\ q_{\mathrm r2}-i\,q_{\mathrm r3},\ -q_{\mathrm r2}-i\,q_{\mathrm r3},\ i\,q_{\mathrm r})$ in the order $++,+-,-+,--$ (*The Peirce Coordinates of the Vector Part*). A second declaration, at the element's own direction, is written $\vec u_{\mathrm r}'=\vec n$. **No direction of space is distinguished**: $\vec u_{\mathrm r}$ is whatever axis the reading declares, and each example is a statement about the pair $(\vec v,\vec u_{\mathrm r})$ alone.
+
+**Example 1, the element along the declared axis.** $\vec v=2\vec u_{\mathrm r}$, so $\vec n=\vec u_{\mathrm r}$ and the commutator vanishes. The own root is $\vec{Ζ}=-i\vec n=-i\vec u_{\mathrm r}$, and with $\tilde\Pi^{\,\mathrm{axis}}_{\pm}:=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ the units of the declared frame,
 
 $$
-\vec{Ζ}=-i\vec e_z,\qquad \tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t-i\vec e_z)=\tfrac12\bigl(e_t-\vec e_z^{\,\mathrm{axis}}\bigr),
+\tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr)=\tilde\Pi^{\,\mathrm{axis}}_{-},\qquad
+\tilde\Pi_{\mathrm{id},-}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr)=\tilde\Pi^{\,\mathrm{axis}}_{+}.
 $$
 
-in the notation where $\tilde\Pi^{\,\mathrm{axis}}_{\pm}=\tfrac12(e_t\pm i\vec e_z)$ are the units of the frame. The table of $\vec v$ at the frame axis is $(-2i,0,0,2i)$ and it is diagonal, as it must be: $\vec n$ and $\vec u_{\mathrm r}$ coincide up to sign.
+So the own pair is the declared pair with the two labels exchanged — and only because the declared axis here is $+\vec n$; had it been $-\vec n$ the two pairs would be the same pair. The table at the declared axis is $(-2i,0,0,2i)$ and it is diagonal, as it must be: the axis of the reading and the direction of the element are one and the same vector, the commutator vanishes, and the own pair sits at $-\vec n=-\vec u_{\mathrm r}$.
 
-**Example 2, a transverse vector.** $\vec v=3\vec e_x$ with the frame axis $\vec e_z$. The table is $(0,3,-3,0)$, which is not diagonal, and $\bigl[\vec v,\tilde\Pi^{\,\mathrm{axis}}_{+}\bigr]=i(\vec v\times\vec e_z)=-3i\vec e_y\neq0$. At its own axis $\vec n=\vec e_x$ the table becomes $(-3i,0,0,3i)$ and the eigenvalues are $\pm3i$.
+**Example 2, a transverse vector.** $\vec v=3\vec u_{\mathrm r2}$ at the declared axis $\vec u_{\mathrm r}$. The table is $(0,3,-3,0)$, which is not diagonal — two nonzero entries here, four in general — and
 
-**Example 3, a generic vector.** $\vec v=\vec e_z+2\vec e_x-3\vec e_y$. At the frame axis the table is $(-i,2+3i,-2+3i,i)$; at its own axis it is $(-i\sqrt{14},0,0,i\sqrt{14})$, since $\lvert\vec v\rvert=\sqrt{14}$. The two tables are the same element in two frames, and only the second is the eigenbasis.
+$$
+\bigl[\vec v,\tilde\Pi^{\,\mathrm{axis}}_{+}\bigr]=i(\vec v\times\vec u_{\mathrm r})=-3i\vec u_{\mathrm r3}\neq0 .
+$$
 
-**Example 4, a null complex direction.** $\vec w=i\vec e_z+\vec e_x$: $B^{2}=0$, so no own pair exists and the construction (B) fails, while the table $(1,1,-1,-1)$ at the frame axis is perfectly well defined. The Jordan form of $L_{\vec w}$ is the two-block nilpotent described in *The Jordan Basis of a Spectrally Degenerate Biquaternion*.
+Read instead at the declaration $\vec u_{\mathrm r}'=\vec n$, the table is $(-3i,0,0,3i)$ with eigenvalues $\pm3i$; the own pair sits at $-\vec n$, where the same element reads $(3i,0,0,-3i)$, the two diagonal entries exchanged.
+
+**Example 3, a generic vector.** $\vec v=\vec u_{\mathrm r}+2\vec u_{\mathrm r2}-3\vec u_{\mathrm r3}$. At the declared axis the table is $(-i,2+3i,-2+3i,i)$; at the declaration $\vec u_{\mathrm r}'=\vec n$ it is $(-i\sqrt{14},0,0,i\sqrt{14})$, since $\lvert\vec v\rvert=\sqrt{14}$. The two tables are one element in two frames, and only the second is the eigenbasis. The direction $\vec n$ is not one of the three axes of the declared frame: it is a combination of them, and nothing singles it out before the element is given.
+
+**Example 4, a null complex direction.** $\vec w=i\vec u_{\mathrm r}+\vec u_{\mathrm r2}$: $B^{2}=0$, so no own pair exists and the construction (B) fails, while the table $(1,1,-1,-1)$ at the declared axis is perfectly well defined. The Jordan form of $L_{\vec w}$ is the two-block nilpotent described in *The Jordan Basis of a Spectrally Degenerate Biquaternion*.
 
 ## Summary
 
@@ -160,6 +178,7 @@ The analogue for an element of the vector part of the declared axis $\vec u_{\ma
 | the test of the own pair | It commutes with the element; a declared axis does not, and the commutator is $i(\vec v\times\vec u_{\mathrm r})$. |
 | the polar word | Length times the rotor of the half-turn about the element's own direction. |
 | the two Peirce decompositions | At an arbitrary family, always; at the own root, exactly when the element is regular. |
+| printing a table | In a declared frame $\vec u_{\mathrm r},\vec u_{\mathrm r2},\vec u_{\mathrm r3}$: any axis and its completion, never a preferred direction of space. |
 | the moral | The spin-one carrier carries its own axis; the axis is needed to print a table, not to exist. |
 
 ## Summary of Notation
@@ -167,10 +186,11 @@ The analogue for an element of the vector part of the declared axis $\vec u_{\ma
 | Symbol | Meaning |
 |---|---|
 | $\vec v$ | a nonzero element of the vector part, $Q_t=0$, $B^{2}=\lvert\vec v\rvert^{2}$ |
+| $\vec u_{\mathrm r},\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | the declared axis and an oriented completion of it, $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$ |
 | $\vec n$ | the own direction, $\vec v/\lvert\vec v\rvert$ |
 | $\vec{Ζ}=-i\vec n$ | the own root |
 | $\tilde\Pi_{\mathrm{id},\pm}$ | the own idempotents, the pair of the axis $-\vec n$ |
-| $\lambda_{\pm}=Q_t\pm iB$ | the eigenvalues, $\pm i\lvert\vec v\rvert$ on the carrier |
+| $\lambda_{\pm}$ | the eigenvalues $Q_t\pm iB$, which are $\pm i\lvert\vec v\rvert$ on the carrier |
 | $\tilde\Pi^{\,\mathrm{axis}}_{\pm}$ | the idempotents of a declared frame axis, when the two must be distinguished |
 | $L_{\vec v}$ | left multiplication, the operator the own basis diagonalises |
 

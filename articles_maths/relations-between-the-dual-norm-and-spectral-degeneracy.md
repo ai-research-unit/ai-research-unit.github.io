@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
+
 The dual-number algebra $\mathbb{C}_{\mathrm{dln},R}=R[\varepsilon]/(\varepsilon^2)$ carries two invariants that are easy to confuse because both are degenerate. The **norm** is $\langle Q\rangle=Q\bar Q=a^2$; it is multiplicative, of rank one, and it vanishes exactly on the maximal ideal $\mathrm{M}=\{a=0\}$. **Spectral degeneracy** is the repetition of the eigenvalue; for $Q=a+b\varepsilon$ the characteristic polynomial is $(X-a)^2$, so it holds for every element and carries no information at all. The informative companion of the norm is therefore not spectral degeneracy but **defect**, the failure of an eigenbasis: the minimal polynomial is $X-a$ on the real axis and $(X-a)^2$ off it, so the defective set is
 
 $$

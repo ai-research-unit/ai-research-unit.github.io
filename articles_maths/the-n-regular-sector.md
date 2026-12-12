@@ -10,7 +10,7 @@ $$
 
 and it is exactly the group of invertibles of the plain product. This article studies that sector as a set: its characterisation, its matrix model, its multiplicative and topological structure, and the place of the spectral condition inside it. Its partner is *The N-Degenerate Sector*, the null cone, on which the norm vanishes.
 
-The sector is defined by one condition, and the spectrum does not split it into two open halves. It is connected. The spectral condition cuts inside it a closed stratum of real codimension two, the spectrally degenerate units, and leaves its complement, the spectrally regular units, open and dense. The two pieces are the sectors $\Sigma_{11}$ and $\Sigma_{10}$ of *The N-Regular, Spectrally Regular Sector* and *The N-Regular, Spectrally Degenerate Sector*; this article records their place in the sector and cites their internal study.
+The sector is defined by one condition, and the spectrum does not split it into two open halves. It is connected. The spectral condition cuts inside it a closed stratum of real codimension two, the spectrally degenerate units, and leaves its complement, the spectrally regular units, open and dense. The two pieces are the sectors $\Sigma_{11}$ and $\Sigma_{10}$ of *The N-Regular, Spectrally Regular Sector: Apotent Elements* and *The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements*; this article records their place in the sector and cites their internal study.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, of complex dimension four and real dimension eight, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$ and the Hermitian conjugation is $\tilde Q^{*}=\overline{Q_t}-\overline{\vec Q}$. The **quaternionic norm** is
 
@@ -216,7 +216,7 @@ $$
 \Sigma_{10}=\{N\neq0,\ B^2=0\}.
 $$
 
-On the sector the eigenvalues are $\lambda_\pm=Q_t\pm iB$, both non-zero, and $\langle\tilde Q\rangle_{\natural}=\lambda_+\lambda_-$.
+On the sector the eigenvalues are $\lambda_\pm=Q_t\pm iB$, both non-zero, and $\langle\tilde Q\rangle_{\natural}=\lambda_+\lambda_-$. In the potency names the two halves are the apotent sector $\Sigma_{11}$ and the scaled unipotent sector $\Sigma_{10}$.
 
 *Proof.* The two sectors are the intersections of the sector with the complement and with the zero set of $B^2$. The eigenvalues satisfy $\lambda_++\lambda_-=2Q_t$ and $\lambda_+\lambda_-=Q_t^2+B^2=N$, so neither vanishes when $\langle\tilde Q\rangle_{\natural}\neq0$.
 
@@ -295,7 +295,7 @@ The sector is the domain of the group law, of the polar decomposition, of the lo
 
 The sector retracts onto $\mathrm{U}(2)\cong(S^1\times S^3)/\{\pm e_t\}$. The fundamental group is infinite cyclic and is carried by the phase; the universal cover is $\mathbb{R}\times S^3$. The Euclidean sphere is not a group and is not the compact part of the sector; the compact part is the $*$-unitary group.
 
-The spectral condition cuts the sector into an open dense sector and a closed thin sector. The open sector is the generic case of distinct eigenvalues; the thin sector is the union of the scalar line and the Jordan cone. Neither is a subsemigroup, and the sector remains connected across both. The detailed study of the two sectors is the subject of *The N-Regular, Spectrally Regular Sector* and *The N-Regular, Spectrally Degenerate Sector*.
+The spectral condition cuts the sector into an open dense sector and a closed thin sector. The open sector is the generic case of distinct eigenvalues; the thin sector is the union of the scalar line and the Jordan cone. Neither is a subsemigroup, and the sector remains connected across both. The detailed study of the two sectors is the subject of *The N-Regular, Spectrally Regular Sector: Apotent Elements* and *The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements*.
 
 The boundary of the sector is the null cone. The two articles together carry the norm partition: this one the invertible half, *The N-Degenerate Sector* the half on which the norm vanishes.
 
@@ -337,8 +337,8 @@ The spectrum does not split the sector into two open halves. The spectrally regu
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm, the criterion, the inverse formula and the two cases
 - [The N-Degenerate Sector](the-n-degenerate-sector.html), for the partner article and the null cone
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the modulus, the four factors and the group of invertibles
-- [The N-Regular, Spectrally Regular Sector](the-n-regular-spectrally-regular-sector.html), for the open dense sector
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the scalar line and the Jordan cone
+- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the open dense sector
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the scalar line and the Jordan cone
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the chain of invariants
 - [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the determinant sequence, the centre and the covering
 - [The Unitary Group of the Biquaternion Algebra](the-unitary-group-of-the-biquaternion-algebra.html), for the polar retraction, the homotopy groups and the universal cover

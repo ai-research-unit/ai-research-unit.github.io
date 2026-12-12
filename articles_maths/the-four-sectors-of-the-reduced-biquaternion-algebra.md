@@ -145,6 +145,8 @@ The dimensions are $2,1,1,0$ over $\mathbb{C}$ and $4,2,2,0$ over $\mathbb{R}$. 
 
 No sector has a defective stratum. Every element is semisimple: the minimal polynomial is a product of distinct linear factors on $\Sigma_{11}$ and $\Sigma_{01}$, linear on $\Sigma_{10}$, and $X$ at the origin. The repeated-eigenvalue sector $\Sigma_{10}$ contains only scalars, and the only nilpotent is $0$. The defective cone and the Jordan parts of the biquaternion algebra are absent because $\mathbb{C}\times\mathbb{C}$ is reduced.
 
+**The four names.** The idempotent name is carried by the two punctured hyperplanes $\mathbb{C}^{\times}\Pi_+$ and $\mathbb{C}^{\times}\Pi_-$, which are the scaled idempotents, and the nilpotent name only by the origin, the algebra being reduced; $\Sigma_{10}$ is the scaled unipotent line and $\Sigma_{11}$ is apotent. The tetrad is complete, with a trivial nilpotent member.
+
 ## Summary of Notation
 
 | symbol | meaning |

@@ -50,6 +50,8 @@ The readings are readings. Every physical name below is attached to an algebraic
 
 The first row owns the partition. The other rows supply what the entry uses and does not build: the topology of the two regions, the strata of the null set, the inertia of the form, the bridge to the definite companion, the group that preserves the value, the six restrictions, and the operator theory that follows the algebraic norm instead of the value.
 
+
+The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{00}$ nilpotent.
 ## The Results in Brief
 
 ### The Norm

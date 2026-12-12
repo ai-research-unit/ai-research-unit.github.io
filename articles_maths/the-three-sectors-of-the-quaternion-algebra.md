@@ -107,6 +107,8 @@ $$\mathbb H^\times=\mathbb H\setminus\{0\}=\Sigma_{11}\cup\Sigma_{10}.$$
 
 **Remark (the contrast with the biquaternion algebra).** In $\mathbb B$ all four sectors are nonempty: the sector $\Sigma_{01}$ that is empty in $\mathbb H$ is present there, and its nonzero points are zero divisors. In $\mathbb H$ that sector is empty because the norm is definite. The comparison is in [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html).
 
+**Remark (the two names).** The potency names collapse as they do in $\mathbb{C}$. $\Sigma_{01}$ is empty, because a definite norm admits no non-trivial idempotent, so no idempotent name is asserted; $\Sigma_{00}=\{0\}$, so the nilpotent name is the trivial one; and $\Sigma_{10}$ is the real axis of scaled unipotents. Two members remain of the tetrad: apotent and scaled unipotent.
+
 ## Summary
 
 The two conditions $|\tilde q|^2\ne0$ and $|\vec q|^2\ne0$ partition $\mathbb H$ into four sectors. Because the norm is positive definite and the spectral form has radical the real axis, the sectors are

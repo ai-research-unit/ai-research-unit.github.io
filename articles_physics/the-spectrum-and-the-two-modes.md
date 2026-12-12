@@ -32,6 +32,8 @@ The single idea is that the spectrum is two numbers and the element is eight par
 
 The rows are the entry's order. The criterion first, because it states the eigenvalue problem without a module; then the centraliser, which is what commutes with the element; then the split; then the two bases, one per branch; then the worked cases.
 
+
+The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{00}$ nilpotent.
 ## The Results in Brief
 
 ### The Criterion

@@ -39,7 +39,7 @@ D^2 = \sum_{\imath,\jmath=1}^{3} \vec e_{\imath} \vec e_{\jmath}\,\partial^2/\pa
 \tag{2}
 $$
 
-because the antisymmetric part $\sum_{\imath\neq \jmath} \vec e_{\imath} \vec e_{\jmath}\,\partial^2/\partial R_{\imath}\partial R_{\jmath}$ vanishes by the symmetry of the mixed partials. The two sign choices of the first-order factor then produce the second time derivative, $(i\partial/\partial r'_t)(-i\partial/\partial r'_t) = +\partial^2/\partial {r'_{t}}^2$, and (1) follows. Formulas (1) and (2) were recomputed exactly; see the closing section.
+because the antisymmetric part $\sum_{\imath\neq\jmath} \vec e_{\imath} \vec e_{\jmath}\,\partial^2/\partial R_{\imath}\partial R_{\jmath}$ vanishes by the symmetry of the mixed partials. The two sign choices of the first-order factor then produce the second time derivative, $(i\partial/\partial r'_t)(-i\partial/\partial r'_t) = +\partial^2/\partial {r'_{t}}^2$, and (1) follows. Formulas (1) and (2) were recomputed exactly; see the closing section.
 
 ### The Dictionary with the Corpus
 

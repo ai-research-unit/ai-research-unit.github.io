@@ -184,11 +184,11 @@ $$
 Then
 
 $$
-uv=c\,\tilde\Pi_{\mathrm{id},-},
+uv=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id},-},
 \qquad
-vu=c\,\tilde\Pi_{\mathrm{id},+},
+vu=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id},+},
 \qquad
-c=(\tilde Q_1,\tilde Q_1)+\frac{(\tilde Q_1,\vec Q)^2}{B^2},
+\digamma_{\mathrm{scl}}=(\tilde Q_1,\tilde Q_1)+\frac{(\tilde Q_1,\vec Q)^2}{B^2},
 $$
 
 and
@@ -197,7 +197,7 @@ $$
 u^2=v^2=0.
 $$
 
-Choose a square root $\alpha$ of $c$ and set
+Choose a square root $\alpha$ of $\digamma_{\mathrm{scl}}$ and set
 
 $$
 \vec\Pi_{\mathrm{nil},+}=\frac{u}{\alpha},
@@ -249,7 +249,7 @@ uv=-\tilde\Pi_{\mathrm{id},-},
 vu=-\tilde\Pi_{\mathrm{id},+}.
 $$
 
-Thus $c=-1$, and the choice $\alpha=i$ gives
+Thus $\digamma_{\mathrm{scl}}=-1$, and the choice $\alpha=i$ gives
 
 $$
 \boxed{\;
@@ -537,7 +537,7 @@ $$
 \qquad
 \tilde Q\tilde\Pi_{\mathrm{id},-}=-i\tilde\Pi_{\mathrm{id},-},
 \qquad
-\tilde Q=i\tilde\Pi_{\mathrm{id},+}-i}\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=i\tilde\Pi_{\mathrm{id},+}-i\tilde\Pi_{\mathrm{id},-}.
 $$
 
 **Nilpotents.** The shared solution of §*The Method* gives
@@ -976,7 +976,7 @@ $$
 and
 
 $$
-\tilde Q=a(1+i)\tilde\Pi_{\mathrm{id},+}+b}(1-i)\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=a(1+i)\tilde\Pi_{\mathrm{id},+}+b(1-i)\tilde\Pi_{\mathrm{id},-}.
 $$
 
 **Nilpotents.** The shared pair is
@@ -1540,8 +1540,8 @@ For cases 1, 6 and 8 there is no eigenbasis attached to the element: case 1 is s
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), §*The Eigenprojectors*, for the eigenvalue decomposition and the eigenprojections.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the two eigenvalues and the existence of the eigenbasis.
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the construction of the eigenbasis, the nilpotent pair and the normalisation.
-- [The N-Regular, Spectrally Regular Sector](the-n-regular-spectrally-regular-sector.html), for the generic sector $\Sigma_{11}$, the Peirce corners and the spinor spaces.
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the scalar line and the Jordan part, where the construction stops.
+- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the generic sector $\Sigma_{11}$, the Peirce corners and the spinor spaces.
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the scalar line and the Jordan part, where the construction stops.
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the fixed model, the eigenbasis model, the diagonalising matrix and the $4\times4$ regular matrices.
 - *Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion*, for the same eight elements read through the polar word.
 - *Worked Examples of Polar Decomposition with Eigenbasis of Biquaternions*, for the same eight cases read in the eigenbasis, with the nilpotents and the spinors.

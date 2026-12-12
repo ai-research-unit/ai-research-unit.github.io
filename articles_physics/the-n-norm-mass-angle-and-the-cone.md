@@ -176,7 +176,9 @@ The value of the norm separates the algebra into two sets, and the separation is
 | condition on $N$ | set | name |
 | --- | --- | --- |
 | $N\neq0$ | $\mathbb B^{\times}=\{N\neq0\}$ | the regular case: the group of invertibles |
-| $N=0$ | $\mathcal N=\{N=0\}$ | the degenerate case: the null cone |
+
+
+Under the potency names the two sets refine: the group is the apotent and the scaled unipotent sectors, and the cone is the scaled idempotent sector together with the nilpotent one. The two-case split here is the coarse reading of the four-sector partition.
 
 The two sets have opposite topology and that is the point. The group of invertibles is open and dense. The cone is closed, of real codimension two, and it is the boundary of the group. An element is either invertible or it is not, and there is no third state: the algebra is the disjoint union of the two.
 

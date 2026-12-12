@@ -52,6 +52,8 @@ Boundaries. The plane, the two closures, the infinity of the family and the corn
 
 **The four rows that own the carrier.** The first three state the plane, the two predicates and the degenerate locus. The last four supply the context: the place of the carrier in the list of three, the minimality that makes the first closure canonical, the basis that parametrises the family, and the operator theory that turns left multiplication into a representation.
 
+
+The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{00}$ nilpotent.
 ## The Results in Brief
 
 The carrier. The plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $2$ and complex dimension one, with the idempotent of the axis as its generator.
@@ -242,7 +244,7 @@ The interpretation. A field with values in $S_+$ is a two-component spinor in th
 The splitting. The complementary idempotent gives a second ideal of the same dimension, and the two are complementary:
 
 $$
-X=X\tilde\Pi_{\mathrm{id},+}+X}\tilde\Pi_{\mathrm{id},-},\qquad
+X=X\tilde\Pi_{\mathrm{id},+}+X\tilde\Pi_{\mathrm{id},-},\qquad
 S_+(\vec u_{\mathrm r})\cap S_-(\vec u_{\mathrm r})=\{0\},\qquad
 \mathbb{B}=S_+(\vec u_{\mathrm r})\oplus S_-(\vec u_{\mathrm r}).
 $$
@@ -321,7 +323,7 @@ $$
 X^{2}=\digamma_{\mathrm{scl}} X\qquad\text{for } X=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
 $$
 
-residual $0$ over one hundred draws. So the plane is the set of rescaled idempotents: every element of the carrier is a nonzero complex multiple of a projector. The idempotent is the case $\digamma_{\mathrm{scl}}=1$, and the scale $\digamma_{\mathrm{scl}}$ is the amplitude. This is the sharpest statement of what the carrier is: not a set of projectors, but the projective line of one projector, which is the same set up to the scale that carries the amplitude.
+residual $0$ over one hundred draws. So the plane is the set of scaled idempotents: every element of the carrier is a nonzero complex multiple of a projector. The idempotent is the case $\digamma_{\mathrm{scl}}=1$, and the scale $\digamma_{\mathrm{scl}}$ is the amplitude. This is the sharpest statement of what the carrier is: not a set of projectors, but the projective line of one projector, which is the same set up to the scale that carries the amplitude.
 
 Inside the ideal. Every element of $S_+$ has vanishing norm, so its two eigenvalues have vanishing product and one of them is zero:
 
@@ -347,7 +349,7 @@ residual $0$. The identity is not an accident of the generator: on a null ideal 
 
 Two planes, not one. The degenerate plane is not the carrier. The carrier is $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, spanned by an idempotent with $Q_t=\tfrac12$; the degenerate plane is $\mathbb{C}(\vec u_{\mathrm r1}-i\vec u_{\mathrm r2})$, spanned by a square-zero element with $Q_t=0$. They meet only at the origin, and they move together with the axis without ever coinciding. A reader who conflates them loses the whole distinction between the carrier and its exceptional locus.
 
-The exceptional point. The degenerate plane deserves the name used for it in the family: it is where the two eigenvalues coalesce, $0$ and $0$, where the element stops being a rescaled projector and becomes nilpotent, and where the two predicates fail together. In a one-parameter family crossing it, the spectrum closes and reopens, and the element at the crossing has no eigenvector to speak of — the algebraic statement of the coalescence is $Y^{2}=0$ with $Y\neq0$, which is exactly the statement that the spectrum has one value and the element is not a multiple of the identity.
+The exceptional point. The degenerate plane deserves the name used for it in the family: it is where the two eigenvalues coalesce, $0$ and $0$, where the element stops being a scaled projector and becomes nilpotent, and where the two predicates fail together. In a one-parameter family crossing it, the spectrum closes and reopens, and the element at the crossing has no eigenvector to speak of — the algebraic statement of the coalescence is $Y^{2}=0$ with $Y\neq0$, which is exactly the statement that the spectrum has one value and the element is not a multiple of the identity.
 
 The residual table.
 
@@ -539,7 +541,7 @@ The carrier of spin one half is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}
 
 The plane is invariant under the rotations about its own axis and under no others: a transverse axis sends the idempotent to $\tfrac12(\vec u_{\mathrm r1}-i\vec u_{\mathrm r2})$, at distance $\sqrt2/2$ from the plane. The repair is the first closure, the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ of real dimension four, spanned by $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r1}\tilde\Pi_{\mathrm{id},+}$, closed under the whole algebra, with no smaller invariant left subspace, and totally isotropic and maximal. The completion is the second closure, $\mathbb{B}=S_+\oplus S_-$, which as a set is the algebra — a field valued in it is a general element, four complex coefficients and eight real, with no constraint beyond its equation — and as a decomposition is the algebra with a idempotent pair.
 
-The norm vanishes on the plane and on each ideal; on the state slice it is $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, which is the departure from purity, so the nullity of the carrier is the purity of its elements and $S^{2}=S-N e_t$ states it in one line. The spectrum separates instead: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on the plane, $\operatorname{spec}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=\{0,\digamma_{\mathrm{scl}}\}$, and every element of the plane is a rescaled projector. So the plane away from the origin is $\Sigma_{01}$ and it is the only carrier in that sector.
+The norm vanishes on the plane and on each ideal; on the state slice it is $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, which is the departure from purity, so the nullity of the carrier is the purity of its elements and $S^{2}=S-N e_t$ states it in one line. The spectrum separates instead: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on the plane, $\operatorname{spec}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=\{0,\digamma_{\mathrm{scl}}\}$, and every element of the plane is a scaled projector. So the plane away from the origin is $\Sigma_{01}$ and it is the only carrier in that sector.
 
 Inside one ideal every element is null, $\operatorname{spec}(Y)=\{0,2Q_t(Y)\}$, and the degenerate elements are the square-zero ones: they form the real plane $\mathbb{C}(\vec u_{\mathrm r1}-i\vec u_{\mathrm r2})$, the exceptional locus of the closure and the spinor of a null direction.
 

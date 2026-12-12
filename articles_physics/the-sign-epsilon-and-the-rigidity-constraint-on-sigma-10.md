@@ -21,6 +21,8 @@ so $\lvert\varepsilon\rvert=1$ kills the real part and leaves the imaginary part
 
 The constraint has a name and the name is earned. On the sector the two angles are tied by $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon$. This is the rigidity constraint: the rapidity is a function of the rotor's angle and not an independent variable. What follows for the fluid — a speed locked to a spin angle — is the next article's subject, [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html); this article treats the algebraic side, the range of the sign, and the sense in which the constraint *defines* the sector rather than following from it.
 
+In the potency vocabulary $\Sigma_{10}$ is the **scaled unipotent** sector: every element is $Q_tu$ with $u$ unipotent and $Q_t$ the scale, so the constraint is a statement about the single shape the sector carries.
+
 ## The Definition
 
 ### The Number

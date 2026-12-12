@@ -627,6 +627,8 @@ The two kinds of zero divisor are collected in the table.
 
 The derivation, from the square relation $\tilde Q^2=2Q_t\tilde Q$ that the non-pure family satisfies, together with the structure of the two families of the zero-divisor set and their distribution among the remarkable subspaces, is *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The Zero Divisors*.
 
+**The norm and the spectrum.** A non-trivial idempotent has $Q_t=\tfrac12$ and $B^2=-\tfrac14$, so its norm is $N(\tilde\Pi_{\mathrm{id}})=\tfrac14-\tfrac14=0$. It is therefore norm-degenerate, non-invertible and a point of the null cone. Its spectrum is $\{1,0\}$, with minimal polynomial $X(X-1)$; it is spectrally regular. The non-pure family therefore consists of zero divisors that are spectrally regular, while the pure family has $B^2=0$ and is spectrally degenerate. The status table for both classes is *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
+
 ### Idempotents and the Involutions
 
 **For the standard pair, the quaternion conjugation and the bar exchange $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$, while the star fixes both.**
@@ -733,6 +735,7 @@ The idempotents are the trivial elements $0$ and $e_t$ and the elements $\tilde\
 - [Square Roots of an Element](the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html), for the roots of the general quadratic $\tilde{Ζ}^2=\tilde Q$, of which the roots of $+1$ here are one case.
 - [Nilpotents](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the roots of $0$ and the nilpotents, the second central value.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the two families of the zero-divisor set, of which the non-pure family consists of the complex multiples of the non-trivial idempotents.
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the membership, the status table and the spectral split of the two classes.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce decomposition the standard idempotents drive.
 - [Square Roots of One and the Idempotents of the Split-Complex Algebra](square-roots-of-one-and-the-idempotents-of-the-split-complex-algebra.html), the real commutative case, where the roots of $+1$ and the idempotents are four points and there is no root of $-1$.
 - [Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions](square-roots-of-one-and-the-idempotents-of-the-algebra-of-the-reduced-biquaternions.html), the complex commutative case, where the roots of $+1$ and the idempotents are four points and the roots of $-1$ are four.

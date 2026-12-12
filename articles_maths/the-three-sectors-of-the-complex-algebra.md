@@ -97,7 +97,9 @@ $$
 
 *Proof.* $M=0$ forces $z=0$, and $B(0)=0$; hence no element has $M=0$ and $B\neq0$.
 
-**Remark (what the empty sector would be).** The sector would consist of non-zero elements whose modulus vanishes and whose imaginary part does not. In the split-complex algebra such elements exist: the two null lines $t=\pm b$ away from the origin have $M=t^2-b^2=0$ and $B=b^2\neq0$. In the biquaternion algebra they also exist; see *The N-Degenerate, Spectrally Regular Sector*. The emptiness of $\Sigma_{01}$ is therefore the exact expression of the definiteness of the complex modulus.
+**Remark (what the empty sector would be).** The sector would consist of non-zero elements whose modulus vanishes and whose imaginary part does not. In the split-complex algebra such elements exist: the two null lines $t=\pm b$ away from the origin have $M=t^2-b^2=0$ and $B=b^2\neq0$. In the biquaternion algebra they also exist; see *The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements*. The emptiness of $\Sigma_{01}$ is therefore the exact expression of the definiteness of the complex modulus.
+
+**Remark (the two names).** The potency names collapse here. $\Sigma_{01}$ is empty, so no idempotent name is asserted; $\Sigma_{00}=\{0\}$, so the nilpotent name is the trivial one; and the elements of $\Sigma_{10}$ are the scalars $t\neq0$, which are the scaled unipotents $t e_t$. The tetrad of *The N-Regular, Spectrally Regular Sector: Apotent Elements* has therefore two members in $\mathbb{C}$: apotent and scaled unipotent.
 
 ## The Absence of a Defective Stratum
 
@@ -176,7 +178,7 @@ The closures are $\overline{\Sigma_{11}}=\mathbb{C}$, $\overline{\Sigma_{10}}=\m
 - [Relations between the Modulus and Spectral Regularity and Degeneracy](relations-between-the-modulus-and-spectral-regularity-and-degeneracy.html), for the nesting of the two predicates and the comparison of the invariants.
 - [Complex Norm and Invertibility](complex-norm-and-invertibility.html), for the modulus, the invertibles and the three-way classification.
 - [Complex Algebra](complex-algebra.html), for the algebra and the real and imaginary subspaces.
-- [The N-Regular, Spectrally Regular Sector](the-n-regular-spectrally-regular-sector.html), for the analogue of $\Sigma_{11}$ in the biquaternion algebra.
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the analogue of $\Sigma_{10}$ and its unipotent stratum.
-- [The N-Degenerate, Spectrally Degenerate Sector](the-n-degenerate-spectrally-degenerate-sector.html), for the analogue of $\Sigma_{00}$ and its nilpotent stratum.
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html), for the non-empty analogue of the empty sector $\Sigma_{01}$.
+- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the analogue of $\Sigma_{11}$ in the biquaternion algebra.
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the analogue of $\Sigma_{10}$ and its unipotent stratum.
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the analogue of $\Sigma_{00}$ and its nilpotent stratum.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the non-empty analogue of the empty sector $\Sigma_{01}$.

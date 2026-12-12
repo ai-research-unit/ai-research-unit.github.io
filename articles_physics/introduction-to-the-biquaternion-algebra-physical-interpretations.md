@@ -205,10 +205,11 @@ The headings are the menu's headings, not this category's. Where a menu section 
 #### The Spectral Strata and the N Norm
 
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html)
-- [The N-Regular, Spectrally Regular Sector](../articles_maths/the-n-regular-spectrally-regular-sector.html)
-- [The N-Regular, Spectrally Degenerate Sector](../articles_maths/the-n-regular-spectrally-degenerate-sector.html)
-- [The N-Degenerate, Spectrally Regular Sector](../articles_maths/the-n-degenerate-spectrally-regular-sector.html)
-- [The N-Degenerate, Spectrally Degenerate Sector](../articles_maths/the-n-degenerate-spectrally-degenerate-sector.html)
+- [The N-Regular, Spectrally Regular Sector: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html)
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html)
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html)
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](../articles_maths/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html)
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html)
 - [The Product of Two Unipotent Elements and Its Spectrum](../articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html)
 
 #### Algebra with the K Norm

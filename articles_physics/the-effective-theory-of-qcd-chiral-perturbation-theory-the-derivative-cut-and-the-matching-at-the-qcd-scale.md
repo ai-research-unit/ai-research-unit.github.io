@@ -138,7 +138,7 @@ one-loop chiral expansion.
 ## Power Counting, and Why the Expansion Terminates Usefully
 
 **The rule.** A diagram with $L$ loops, $N_d$ vertices of order $d$ and $E$ external lines contributes at order
-$p^{2L+2+\sum_{\imath(d_i-2)N_{d_i}}$. The statement is Weinberg's, and it is what makes the effective theory predictive: at
+$p^{2L+2+\sum_{\imath}(d_i-2)N_{d_i}}$. The statement is Weinberg's, and it is what makes the effective theory predictive: at
 each order only finitely many terms contribute.
 
 **The leading order.** $L=0$, all vertices of order two: $p^2$. One diagram per process at this order, and the

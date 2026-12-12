@@ -54,6 +54,8 @@ Boundaries. The algebra and its centre are *Introduction to the Algebra of Biqua
 
 The first two rows own the section. Everything else is either a form laid over the two families or a sector refined from them. The rows are ordered as the section is: the space, the sides, the product, the side label, the adjoints, the sectors, the matrices.
 
+
+The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{00}$ nilpotent.
 ## The Results in Brief
 
 Dimensions. $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$ has complex dimension $16$ and real dimension $32$. Each one-sided family is a complex four-dimensional subspace. Their sum is seven-dimensional and their intersection is the complex line of the identity. The two-sided set is a cone of complex dimension seven, not a subspace, and its complex span is everything.

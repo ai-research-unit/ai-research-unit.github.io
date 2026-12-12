@@ -33,7 +33,7 @@ Nothing below is a model of a particle. The stratum is cut on the algebra by two
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the definition, the five descriptions, the geometry, the two regimes, the centraliser, the corner data, the multiplication and inversion, the relation to the two cones | [The N-Regular, Spectrally Degenerate Sector](../articles_maths/the-n-regular-spectrally-degenerate-sector.html) |
+| the definition, the five descriptions, the geometry, the two regimes, the centraliser, the corner data, the multiplication and inversion, the relation to the two cones | [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html) |
 | the Jordan basis, the canonical flag and the equation of the sector | [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html) |
 | the characteristic polynomial, the repeated eigenvalue and the discriminant | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the two predicates, the independence of the cones and the chain of invariants | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
@@ -60,7 +60,7 @@ $$
 
 An element of the stratum is: An invertible element with $B^{2}=0$; an element with $B^{2}=0$ and a non-zero scalar part; a scalar times a unipotent, $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$; a non-zero complex multiple of a unipotent element; and an invertible element whose two eigenvalues coincide at $Q_t$.
 
-The dimension drops by two from the open stratum. The stratum has complex dimension three and real dimension six, against four and eight for $\Sigma_{11}$. It is Zariski-open inside the cone $\mathcal S$, it is connected, and it is a cone with its apex removed.
+The dimension drops by two from the open stratum. The stratum has complex dimension three and real dimension six, against four and eight for $\Sigma_{11}$ (the apotent sector). It is Zariski-open inside the cone $\mathcal S$, it is connected, and it is a cone with its apex removed.
 
 Over 196 random elements, drawn with $Q_t$ complex and $\vec Q$ a random isotropic vector, the two identities
 
@@ -170,6 +170,8 @@ The reason is a sign. The vector square on a real vector part is a sum of three 
 Over 2000 random real momenta no element had $B^{2}=0$ other than those with $\vec p=0$, which the sample did not contain.
 
 ## The Sector
+
+The potency name is the **scaled unipotent** one: every element of $\Sigma_{10}$ is $Q_tu$ with $u$ unipotent, and the scalar line $u=e_t$ is the rest frame proper, the trivial unipotent at the scale $c=1/Q_t$. The Jordan face $u\neq e_t$ is complex and lies on neither real slice.
 
 ### Two Predicates That Coincide
 
@@ -717,7 +719,7 @@ so the modulus exists and the word continues into a phase, a Hermitian factor an
 
 What fails is the spectral word.
 
-| description | $\Sigma_{11}$ | $\Sigma_{10}$ | $\Sigma_{01}$ |
+| description | $\Sigma_{11}$, apotent | $\Sigma_{10}$, scaled unipotent | $\Sigma_{01}$, scaled idempotent |
 | --- | --- | --- | --- |
 | modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ | exists | exists | does not exist |
 | two-term spectral writing | unique | one term, non-unique refinement; none on the Jordan part | unique, with a zero coefficient |
@@ -944,6 +946,6 @@ The rest frame is a scalar operator, so the frame is not a function of the momen
 
 In this category. [The Partition: Two Invariants and Four Regimes](the-partition-two-invariants-and-four-regimes.html) is the parent entry and states the two predicates and the four strata. [Mass in Motion: The Region of Both Invariants](the-region-of-mass-in-motion.html) reads the open stratum, whose boundary at $B^{2}=0$ is this entry; the boost that removes the motion lands here, and the two-mode picture stops here. [The Massless Regime](the-massless-regime.html) reads the other mixed stratum, which fails in the opposite description: there the eigenbasis exists and the polar word does not. *The Vacuum and the Nilpotent Ladder* reads the intersection of the two cones, which is the part of the closure that this stratum does not contain and whose nilpotents its inverse and its flow resemble. Both are the entries that follow this one in the menu.
 
-Mathematics. [The N-Regular, Spectrally Degenerate Sector](../articles_maths/the-n-regular-spectrally-degenerate-sector.html) is the source; [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html) owns the flag and the Jordan basis, and [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) owns the discriminant and the repeated eigenvalue.
+Mathematics. [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html) is the source; [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html) owns the flag and the Jordan basis, and [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) owns the discriminant and the repeated eigenvalue.
 
 The sources of this entry. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) owns the four-momentum chart and the frequency pair. [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html) owns the reach of the three carriers, which §*The Reach of the Three Carriers* summarises. [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html) owns the polar word that survives here, together with the exponential and its degenerate boundary. The Rotations, the Boosts and the Groups owns the boost rotor used in §*The Rest Frame Is the Vertex of the Mass Shell*. [Norm and Pairing Conventions](norm-and-pairing-conventions.html) fixes the letters and the inertias.

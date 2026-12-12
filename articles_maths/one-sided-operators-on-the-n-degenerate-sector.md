@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** The sector is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
+
 **The two projectors of the algebra.** Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. They are canonical, they carry no parameter, and nothing in this article depends on them; they are named here because they are the only two idempotent endomorphisms that come with the algebra itself. The decomposition is *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*.
 
 The quaternion norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ splits the biquaternion algebra in two. This article treats the second half, the **null cone** $N=0$, a closed set of real dimension six and real codimension two.
@@ -28,12 +30,12 @@ $$
 
 with $2a>0$ the non-zero singular value of $\tilde Q$ in the matrix model, repeated twice.
 
-**What the norm decides, and what the vector form decides.** Every global property of the one-sided operators is fixed by $N$ alone. On the whole null cone both operators are singular, both have complex rank two, both have a two-dimensional kernel, and both have a two-dimensional totally isotropic image, a left ideal for $L$ and a right ideal for $R$. The second condition $B^{2}=0$ decides only the **eigenvalue count and the Jordan type**, exactly as it does on the N-regular sector: the first stratum $\Sigma_{01}$ has the two distinct eigenvalues $c,0$ and no defect, and the second $\Sigma_{00}$ has the single eigenvalue $0$ and maximal defect, the minimal polynomial $X^{2}$. A reader who knows the rank two and the scalar $2a$ knows everything the norm decides; the wall decides the rest.
+**What the norm decides, and what the vector form decides.** Every global property of the one-sided operators is fixed by $N$ alone. On the whole null cone both operators are singular, both have complex rank two, both have a two-dimensional kernel, and both have a two-dimensional totally isotropic image, a left ideal for $L$ and a right ideal for $R$. The second condition $B^{2}=0$ decides only the **eigenvalue count and the Jordan type**, exactly as it does on the N-regular sector: the first stratum $\Sigma_{01}$ has the two distinct eigenvalues $\digamma_{\mathrm{scl}},0$ and no defect, and the second $\Sigma_{00}$ has the single eigenvalue $0$ and maximal defect, the minimal polynomial $X^{2}$. A reader who knows the rank two and the scalar $2a$ knows everything the norm decides; the wall decides the rest.
 
 The two strata are therefore two sections of one theory and not two theories:
 
 $$
-\Sigma_{01}=\{N=0,\ B^{2}\neq0\}:\ \tilde Q=c\,\tilde\Pi_{\mathrm{id}},\quad c=2Q_t\neq0,\quad \tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}\neq0,e_t,
+\Sigma_{01}=\{N=0,\ B^{2}\neq0\}:\ \tilde Q=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}},\quad \digamma_{\mathrm{scl}}=2Q_t\neq0,\quad \tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}\neq0,e_t,
 $$
 
 $$
@@ -78,7 +80,7 @@ with $a>0$ and $u,v$ unit vectors of $\mathbb{C}^{2}$. The Frobenius norm is $\l
 The two factors of the decomposition are the **left slot** $u$ and the **right slot** $v$ of the rank-one matrix. They are defined up to a common phase; the relative phase is the phase of $\tilde Q$. The overlap
 
 $$
-v^{\dagger}u=\frac{\operatorname{tr}\mathsf M_2(\tilde Q)}{2a}=\frac{2Q_t}{2a}=\frac{c}{2a}=\frac{Q_t}{a}
+v^{\dagger}u=\frac{\operatorname{tr}\mathsf M_2(\tilde Q)}{2a}=\frac{2Q_t}{2a}=\frac{\digamma_{\mathrm{scl}}}{2a}=\frac{Q_t}{a}
 $$
 
 measures the angle between the two slots. Its modulus is at most one, by the Cauchy–Schwarz inequality. The sector $\Sigma_{01}$ is exactly the case $v^{\dagger}u\neq0$; the wall $\Sigma_{00}$ is the case $v^{\dagger}u=0$. The two slots are therefore **not orthogonal** on $\Sigma_{01}$, and they become orthogonal exactly at the spectral wall.
@@ -134,11 +136,11 @@ $$
 
 Finally $\tilde Q_H\tilde Q_0=2aP\tilde Q_0=2a\tilde Q_0=\tilde Q$.
 
-The pair $(\tilde Q_H,\tilde Q_0)$ is the general pair of *The Polar Decomposition of an N-Degenerate Biquaternion*, specialized to the rank-one case. It is not the modulus–unit pair: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ is zero, while $\tilde Q_H$ is a non-zero rank-one element. The number $2a$ is the non-zero singular value of $\tilde Q$; it is not an eigenvalue in general (it coincides with $c$ when $\kappa=1$ and $c>0$).
+The pair $(\tilde Q_H,\tilde Q_0)$ is the general pair of *The Polar Decomposition of an N-Degenerate Biquaternion*, specialized to the rank-one case. It is not the modulus–unit pair: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ is zero, while $\tilde Q_H$ is a non-zero rank-one element. The number $2a$ is the non-zero singular value of $\tilde Q$; it is not an eigenvalue in general (it coincides with $\digamma_{\mathrm{scl}}$ when $\kappa=1$ and $\digamma_{\mathrm{scl}}>0$).
 
 ### The closed form on $\Sigma_{01}$
 
-Let $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ with $c=2Q_t\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent. Put
+Let $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent. Put
 
 $$
 \tilde{Ζ}=2\tilde\Pi_{\mathrm{id}}-e_t,\qquad
@@ -152,10 +154,10 @@ where $\lVert\tilde{Ζ}\rVert^{2}=\lvertΖ_x\rvert^{2}+\lvertΖ_y\rvert^{2}+\lve
 
 $$
 \boxed{\;
-a=\frac{\lvert c\rvert\sqrt{\kappa}}{2}=\lvert Q_t\rvert\sqrt{\kappa},\qquad
+a=\frac{\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}}{2}=\lvert Q_t\rvert\sqrt{\kappa},\qquad
 P=\frac{\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{*}}{\kappa},\qquad
-\tilde Q_H=\lvert c\rvert\sqrt{\kappa}\,P,\qquad
-\tilde Q_0=\frac{c}{\lvert c\rvert}\frac{\tilde\Pi_{\mathrm{id}}}{\sqrt{\kappa}}=\frac{Q_t}{a}\tilde\Pi_{\mathrm{id}} .
+\tilde Q_H=\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}\,P,\qquad
+\tilde Q_0=\frac{\digamma_{\mathrm{scl}}}{\lvert\digamma_{\mathrm{scl}}\rvert}\frac{\tilde\Pi_{\mathrm{id}}}{\sqrt{\kappa}}=\frac{Q_t}{a}\tilde\Pi_{\mathrm{id}} .
 \;}
 $$
 
@@ -168,14 +170,14 @@ $$
 =\frac{\kappa}{2},
 $$
 
-because $\operatorname{Sc}\tilde{Ζ}=0$ and $\operatorname{Sc}(\tilde{Ζ}\tilde{Ζ}^{*})=\lVert\tilde{Ζ}\rVert^{2}$. Hence $\langle\tilde Q\rangle_{*}=\lvert c\rvert^{2}\kappa/2$ and $a=\lvert c\rvert\sqrt{\kappa}/2$. The formula for $P$ is $\tilde Q\tilde Q^{*}/(4a^{2})=\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{*}/\kappa$. The partial-isometry factor is
+because $\operatorname{Sc}\tilde{Ζ}=0$ and $\operatorname{Sc}(\tilde{Ζ}\tilde{Ζ}^{*})=\lVert\tilde{Ζ}\rVert^{2}$. Hence $\langle\tilde Q\rangle_{*}=\lvert\digamma_{\mathrm{scl}}\rvert^{2}\kappa/2$ and $a=\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}/2$. The formula for $P$ is $\tilde Q\tilde Q^{*}/(4a^{2})=\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{*}/\kappa$. The partial-isometry factor is
 
 $$
-\tilde Q_0=\frac{\tilde Q}{2a}=\frac{c\tilde\Pi_{\mathrm{id}}}{\lvert c\rvert\sqrt{\kappa}}
-=\frac{c}{\lvert c\rvert}\frac{\tilde\Pi_{\mathrm{id}}}{\sqrt{\kappa}},
+\tilde Q_0=\frac{\tilde Q}{2a}=\frac{\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}}{\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}}
+=\frac{\digamma_{\mathrm{scl}}}{\lvert\digamma_{\mathrm{scl}}\rvert}\frac{\tilde\Pi_{\mathrm{id}}}{\sqrt{\kappa}},
 $$
 
-and $Q_t/a=c/(2a)$.
+and $Q_t/a=\digamma_{\mathrm{scl}}/(2a)$.
 
 The normalized element $\tilde Q_0$ is a partial isometry although neither factor is a partial isometry in general: $\tilde\Pi_{\mathrm{id}}$ is a projection but not an orthogonal projection, and $\lvert Q_t\rvert/a=1/\sqrt{\kappa}\le1$. The product is a partial isometry because the obliqueness of $\tilde\Pi_{\mathrm{id}}$ compensates the scalar. In the matrix picture, $\tilde\Pi_{\mathrm{id}}=u v^{\dagger}/(v^{\dagger}u)$ and
 
@@ -200,15 +202,15 @@ The scalar $Q_t/a$ is non-zero, so $\tilde Q_0/(Q_t/a)=\tilde\Pi_{\mathrm{id}}$ 
 Let $\tilde\pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A,\vec B$ real, orthogonal and of equal norm $a>0$. The vector
 
 $$
-\vec c=\frac{\vec A\times\vec B}{a^{2}}
+\vec n=\frac{\vec A\times\vec B}{a^{2}}
 $$
 
 is real and unit. Define
 
 $$
-\tilde\Pi_{\mathrm{id},+}=\frac{e_t+i\vec c}{2},
+\tilde\Pi_{\mathrm{id},+}=\frac{e_t+i\vec n}{2},
 \qquad
-\tilde\Pi_{\mathrm{id},-}=\frac{e_t-i\vec c}{2},
+\tilde\Pi_{\mathrm{id},-}=\frac{e_t-i\vec n}{2},
 \qquad
 \tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,
 \qquad
@@ -217,7 +219,7 @@ $$
 \tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm} .
 $$
 
-These are the canonical Hermitian idempotents of *The N-Degenerate, Spectrally Degenerate Sector*. They satisfy
+These are the canonical Hermitian idempotents of *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements*. They satisfy
 
 $$
 \tilde\Pi_{\mathrm{id},+}\tilde\pi_{\mathrm{nil}}=\tilde\pi_{\mathrm{nil}},
@@ -313,7 +315,7 @@ $$
 \tilde\pi_{\mathrm{nil}}=\vec e_x+i\vec e_y,
 $$
 
-one has $a=1$, $\vec c=\vec e_z$, and
+one has $a=1$, $\vec n=\vec e_z$, and
 
 $$
 \tilde\Pi_{\mathrm{id},+}=\frac{e_t+i\vec e_z}{2},
@@ -368,37 +370,37 @@ On $\Sigma_{01}$ the element is a zero divisor, so neither operator is invertibl
 
 ### The projection up to scale
 
-Let $\tilde Q=c\tilde\Pi_{\mathrm{id}}$. Since $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$,
+Let $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$. Since $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$,
 
 $$
-L_{\tilde Q}=c\,L_{\tilde\Pi_{\mathrm{id}}},\qquad
+L_{\tilde Q}=\digamma_{\mathrm{scl}}\,L_{\tilde\Pi_{\mathrm{id}}},\qquad
 L_{\tilde\Pi_{\mathrm{id}}}^{2}=L_{\tilde\Pi_{\mathrm{id}}},\qquad
-L_{\tilde Q}^{2}=c\,L_{\tilde Q},
+L_{\tilde Q}^{2}=\digamma_{\mathrm{scl}}\,L_{\tilde Q},
 $$
 
 and the same identities hold on the right,
 
 $$
-R_{\tilde Q}=c\,R_{\tilde\Pi_{\mathrm{id}}},\qquad
+R_{\tilde Q}=\digamma_{\mathrm{scl}}\,R_{\tilde\Pi_{\mathrm{id}}},\qquad
 R_{\tilde\Pi_{\mathrm{id}}}^{2}=R_{\tilde\Pi_{\mathrm{id}}},\qquad
-R_{\tilde Q}^{2}=c\,R_{\tilde Q}.
+R_{\tilde Q}^{2}=\digamma_{\mathrm{scl}}\,R_{\tilde Q}.
 $$
 
-Thus $L_{\tilde Q}/c$ and $R_{\tilde Q}/c$ are projections of the operator space. They are not orthogonal projections unless $\tilde\Pi_{\mathrm{id}}$ is Hermitian; their singular values are $\sqrt{\kappa}$, not one.
+Thus $L_{\tilde Q}/\digamma_{\mathrm{scl}}$ and $R_{\tilde Q}/\digamma_{\mathrm{scl}}$ are projections of the operator space. They are not orthogonal projections unless $\tilde\Pi_{\mathrm{id}}$ is Hermitian; their singular values are $\sqrt{\kappa}$, not one.
 
 **Theorem (rank, spectrum and Jordan form).** On $\Sigma_{01}$:
 
 **(a)** $L_{\tilde Q}$ and $R_{\tilde Q}$ have complex rank $2$;
 
-**(b)** their spectrum is $\{c,0\}$, with algebraic multiplicities $2$ and $2$, and geometric multiplicities $2$ and $2$;
+**(b)** their spectrum is $\{\digamma_{\mathrm{scl}},0\}$, with algebraic multiplicities $2$ and $2$, and geometric multiplicities $2$ and $2$;
 
-**(c)** they are diagonalizable, with minimal polynomial $X(X-c)$;
+**(c)** they are diagonalizable, with minimal polynomial $X(X-\digamma_{\mathrm{scl}})$;
 
-**(d)** $\operatorname{tr}L_{\tilde Q}=\operatorname{tr}R_{\tilde Q}=4Q_t=2c$ and $\det L_{\tilde Q}=\det R_{\tilde Q}=0$;
+**(d)** $\operatorname{tr}L_{\tilde Q}=\operatorname{tr}R_{\tilde Q}=4Q_t=2\digamma_{\mathrm{scl}}$ and $\det L_{\tilde Q}=\det R_{\tilde Q}=0$;
 
 **(e)** for every $\tilde X$, $\langle L_{\tilde Q}\tilde X\rangle_{\natural}=\langle R_{\tilde Q}\tilde X\rangle_{\natural}=0$; both images lie on the null cone.
 
-*Proof.* In the matrix model, $\mathsf M_2(\tilde Q)=c\,\mathsf M_2(\tilde\Pi_{\mathrm{id}})$ with $\mathsf M_2(\tilde\Pi_{\mathrm{id}})$ a rank-one idempotent. Left multiplication is $X\mapsto \mathsf M_2(\tilde Q)X$, which is the tensor product $\mathsf M_2(\tilde Q)\otimes I_2$. The eigenvalues of $\mathsf M_2(\tilde Q)$ are $c$ and $0$, each repeated twice under the tensor product; the rank of $\mathsf M_2(\tilde Q)$ is one, so the rank of the left multiplication is $1\cdot2=2$. The minimal polynomial of the idempotent is $X(X-1)$; scaling by $c$ gives $X(X-c)$, which is squarefree, so the operator is diagonalizable. The trace is $2\operatorname{tr}\mathsf M_2(\tilde Q)=2c=4Q_t$, and the determinant is $(\det\mathsf M_2(\tilde Q))^{2}=0$. The norm is multiplicative, and $\langle\tilde Q\rangle_{\natural}=0$.
+*Proof.* In the matrix model, $\mathsf M_2(\tilde Q)=\digamma_{\mathrm{scl}}\,\mathsf M_2(\tilde\Pi_{\mathrm{id}})$ with $\mathsf M_2(\tilde\Pi_{\mathrm{id}})$ a rank-one idempotent. Left multiplication is $X\mapsto \mathsf M_2(\tilde Q)X$, which is the tensor product $\mathsf M_2(\tilde Q)\otimes I_2$. The eigenvalues of $\mathsf M_2(\tilde Q)$ are $\digamma_{\mathrm{scl}}$ and $0$, each repeated twice under the tensor product; the rank of $\mathsf M_2(\tilde Q)$ is one, so the rank of the left multiplication is $1\cdot2=2$. The minimal polynomial of the idempotent is $X(X-1)$; scaling by $\digamma_{\mathrm{scl}}$ gives $X(X-\digamma_{\mathrm{scl}})$, which is squarefree, so the operator is diagonalizable. The trace is $2\operatorname{tr}\mathsf M_2(\tilde Q)=2\digamma_{\mathrm{scl}}=4Q_t$, and the determinant is $(\det\mathsf M_2(\tilde Q))^{2}=0$. The norm is multiplicative, and $\langle\tilde Q\rangle_{\natural}=0$.
 
 The rank is the same as on $\Sigma_{00}$, where the operator is nilpotent; the difference between the two sectors is the Jordan type, not the rank. The rank is governed by the vanishing of the norm, the Jordan type by the vanishing of $B^{2}$.
 
@@ -414,8 +416,8 @@ be the four Peirce corners; each is one-dimensional. Choose nilpotents $\vec\Pi_
 
 $$
 \boxed{\;
-\mathsf M\bigl(L_{\tilde Q}\bigr)=\operatorname{diag}(c,c,0,0),\qquad
-\mathsf M\bigl(R_{\tilde Q}\bigr)=\operatorname{diag}(c,0,c,0).
+\mathsf M\bigl(L_{\tilde Q}\bigr)=\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0),\qquad
+\mathsf M\bigl(R_{\tilde Q}\bigr)=\operatorname{diag}(\digamma_{\mathrm{scl}},0,\digamma_{\mathrm{scl}},0).
 \;}
 $$
 
@@ -447,11 +449,11 @@ $$
 =\operatorname{im}R_{\tilde Q}\oplus\ker R_{\tilde Q}
 $$
 
-hold because $L_{\tilde Q}/c$ and $R_{\tilde Q}/c$ are projections.
+hold because $L_{\tilde Q}/\digamma_{\mathrm{scl}}$ and $R_{\tilde Q}/\digamma_{\mathrm{scl}}$ are projections.
 
 ### Singular values
 
-The operator $L_{\tilde Q}$ is $c$ times the idempotent operator $L_{\tilde\Pi_{\mathrm{id}}}$. The latter is not a partial isometry unless $\tilde\Pi_{\mathrm{id}}$ is Hermitian. Its singular values are $\sqrt{\kappa}$ (twice) and $0$ (twice), because
+The operator $L_{\tilde Q}$ is $\digamma_{\mathrm{scl}}$ times the idempotent operator $L_{\tilde\Pi_{\mathrm{id}}}$. The latter is not a partial isometry unless $\tilde\Pi_{\mathrm{id}}$ is Hermitian. Its singular values are $\sqrt{\kappa}$ (twice) and $0$ (twice), because
 
 $$
 L_{\tilde\Pi_{\mathrm{id}}}L_{\tilde\Pi_{\mathrm{id}}}^{*}=L_{\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{*}},
@@ -459,7 +461,7 @@ L_{\tilde\Pi_{\mathrm{id}}}L_{\tilde\Pi_{\mathrm{id}}}^{*}=L_{\tilde\Pi_{\mathrm
 \tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{*}=\kappa P,
 $$
 
-and $L_P$ is an orthogonal projection of rank two. Hence the singular values of $L_{\tilde Q}$ are $\lvert c\rvert\sqrt{\kappa}=2a$ (twice) and $0$ (twice). The same holds for $R_{\tilde Q}$. The non-zero singular value $2a$ is the singular value of the element $\tilde Q$ itself; the one-sided operator repeats it twice.
+and $L_P$ is an orthogonal projection of rank two. Hence the singular values of $L_{\tilde Q}$ are $\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}=2a$ (twice) and $0$ (twice). The same holds for $R_{\tilde Q}$. The non-zero singular value $2a$ is the singular value of the element $\tilde Q$ itself; the one-sided operator repeats it twice.
 
 ### The square, the rank and the spectrum
 
@@ -660,38 +662,38 @@ $$
 The partial-isometry factor is
 
 $$
-\tilde Q_0=\frac{c}{\lvert c\rvert}\frac{\tilde\Pi_{\mathrm{id}}}{\sqrt{\kappa}}.
+\tilde Q_0=\frac{\digamma_{\mathrm{scl}}}{\lvert\digamma_{\mathrm{scl}}\rvert}\frac{\tilde\Pi_{\mathrm{id}}}{\sqrt{\kappa}}.
 $$
 
-The phase $c/\lvert c\rvert$ is carried by $\tilde Q_0$; the modulus $2a=\lvert c\rvert\sqrt{\kappa}$ is the scalar. The one-sided operator therefore keeps the phase. The two-sided operator of the companion article keeps only $\lvert c\rvert^{2}$ and cancels the phase.
+The phase $\digamma_{\mathrm{scl}}/\lvert\digamma_{\mathrm{scl}}\rvert$ is carried by $\tilde Q_0$; the modulus $2a=\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}$ is the scalar. The one-sided operator therefore keeps the phase. The two-sided operator of the companion article keeps only $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$ and cancels the phase.
 
-When $\tilde\Pi_{\mathrm{id}}$ is Hermitian, $\kappa=1$ and $\tilde Q_0=(c/\lvert c\rvert)\tilde\Pi_{\mathrm{id}}$. Then $L_{\tilde Q}=cL_{\tilde\Pi_{\mathrm{id}}}$ with $L_{\tilde\Pi_{\mathrm{id}}}$ an orthogonal projection, and the clean word is a scale $c$ times a projection. When $\tilde\Pi_{\mathrm{id}}$ is not Hermitian, $L_{\tilde\Pi_{\mathrm{id}}}$ is only $\sqrt{\kappa}$ times a partial isometry; the scalar collapse through $\tilde Q_0$ is the correct statement. The non-Hermitian example of §*Worked Examples* shows the difference.
+When $\tilde\Pi_{\mathrm{id}}$ is Hermitian, $\kappa=1$ and $\tilde Q_0=(\digamma_{\mathrm{scl}}/\lvert\digamma_{\mathrm{scl}}\rvert)\tilde\Pi_{\mathrm{id}}$. Then $L_{\tilde Q}=cL_{\tilde\Pi_{\mathrm{id}}}$ with $L_{\tilde\Pi_{\mathrm{id}}}$ an orthogonal projection, and the clean word is a scale $\digamma_{\mathrm{scl}}$ times a projection. When $\tilde\Pi_{\mathrm{id}}$ is not Hermitian, $L_{\tilde\Pi_{\mathrm{id}}}$ is only $\sqrt{\kappa}$ times a partial isometry; the scalar collapse through $\tilde Q_0$ is the correct statement. The non-Hermitian example of §*Worked Examples* shows the difference.
 
 ### The modulus and the singular value
 
-The element modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}=0$. The number $2a$ is not a modulus in that sense: it is the non-zero singular value of $\tilde Q$ in the matrix model, equivalently the non-zero spectral value of the Hermitian factor $\tilde Q_H$. The operator $L_{\tilde Q}$ is singular, but it is not the zero operator: it has rank two and non-zero singular value $2a$. The vanishing of $\varrho\,e^{i\theta_{\mathrm{pha}}}$ says that the element is a zero divisor; it does not say that the operator is nilpotent. On $\Sigma_{00}$, where $B^{2}=0$ and $Q_t=0$, the operator is nilpotent; on $\Sigma_{10}$, where $Q_t\neq0$, it is unipotent instead.
+The element modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}=0$. The number $2a$ is not a modulus in that sense: it is the non-zero singular value of $\tilde Q$ in the matrix model, equivalently the non-zero spectral value of the Hermitian factor $\tilde Q_H$. The operator $L_{\tilde Q}$ is singular, but it is not the zero operator: it has rank two and non-zero singular value $2a$. The vanishing of $\varrho\,e^{i\theta_{\mathrm{pha}}}$ says that the element is a zero divisor; it does not say that the operator is nilpotent. On $\Sigma_{00}$, where $B^{2}=0$ and $Q_t=0$, the operator is nilpotent; on $\Sigma_{10}$, where $Q_t\neq0$, it is a non-zero multiple of a unipotent instead.
 
 ### The phase and the sign
 
 For a complex multiple
 
 $$
-\tilde\pi_{\mathrm{nil}}=c_0(\vec e_x+i\vec e_y),
+\tilde\pi_{\mathrm{nil}}=\digamma_{\mathrm{scl},0}(\vec e_x+i\vec e_y),
 \qquad
-c_0=\lvert c_0\rvert e^{i\beta},
+\digamma_{\mathrm{scl},0}=\lvert\digamma_{\mathrm{scl},0}\rvert e^{i\beta},
 $$
 
-one has $a=\lvert c_0\rvert$ and
+one has $a=\lvert\digamma_{\mathrm{scl},0}\rvert$ and
 
 $$
-\tilde Q_0=\frac{c_0}{\lvert c_0\rvert}\frac{\vec e_x+i\vec e_y}{2},
+\tilde Q_0=\frac{\digamma_{\mathrm{scl},0}}{\lvert\digamma_{\mathrm{scl},0}\rvert}\frac{\vec e_x+i\vec e_y}{2},
 \qquad
-\tilde Q_H=2\lvert c_0\rvert\,\tilde\Pi_{\mathrm{id},+},
+\tilde Q_H=2\lvert\digamma_{\mathrm{scl},0}\rvert\,\tilde\Pi_{\mathrm{id},+},
 \qquad
 \tilde\Pi_{\mathrm{id},+}=\frac{e_t+i\vec e_z}{2}.
 $$
 
-The phase $e^{i\beta}$ is carried by $\tilde Q_0$ and by $L_{\tilde\pi_{\mathrm{nil}}}$; the scalar $2a=2\lvert c_0\rvert$ is positive. The nilpotent direction $\vec e_x+i\vec e_y$ is unchanged. The two-sided operator of the companion article sees only $\lvert c_0\rvert$ and the canonical pair; the phase cancels. The sign $\tilde\pi_{\mathrm{nil}}\mapsto-\tilde\pi_{\mathrm{nil}}$ is also carried by $\tilde Q_0$; the scalar $2a$ is unchanged.
+The phase $e^{i\beta}$ is carried by $\tilde Q_0$ and by $L_{\tilde\pi_{\mathrm{nil}}}$; the scalar $2a=2\lvert\digamma_{\mathrm{scl},0}\rvert$ is positive. The nilpotent direction $\vec e_x+i\vec e_y$ is unchanged. The two-sided operator of the companion article sees only $\lvert\digamma_{\mathrm{scl},0}\rvert$ and the canonical pair; the phase cancels. The sign $\tilde\pi_{\mathrm{nil}}\mapsto-\tilde\pi_{\mathrm{nil}}$ is also carried by $\tilde Q_0$; the scalar $2a$ is unchanged.
 
 ### The modulus and the singular value on the nilpotents
 
@@ -702,7 +704,7 @@ The element modulus is zero, while the operator has rank two and non-zero singul
 Since $B^{2}\neq0$, the eigenbasis of *The Eigenbasis of a Spectrally Regular Biquaternion* exists. Its spectral projectors are $\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}'$, and the Peirce form of $\tilde Q$ is
 
 $$
-\tilde\Pi_{\mathrm{id}}\tilde Q\tilde\Pi_{\mathrm{id}}=c\tilde\Pi_{\mathrm{id}},\qquad
+\tilde\Pi_{\mathrm{id}}\tilde Q\tilde\Pi_{\mathrm{id}}=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}},\qquad
 \tilde\Pi_{\mathrm{id}}\tilde Q\tilde\Pi_{\mathrm{id}}'=0,\qquad
 \tilde\Pi_{\mathrm{id}}'\tilde Q\tilde\Pi_{\mathrm{id}}=0,\qquad
 \tilde\Pi_{\mathrm{id}}'\tilde Q\tilde\Pi_{\mathrm{id}}'=0.
@@ -718,13 +720,13 @@ S_-=\mathbb{B}\tilde\Pi_{\mathrm{id}}'=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\
 \mathbb{B}=S_+\oplus S_- .
 $$
 
-On each graded half, left multiplication by $\tilde Q$ has the matrix $\operatorname{diag}(c,0)$; right multiplication is $c$ on $S_+$ and $0$ on $S_-$. The zero eigenvalue is a value on a component, not a missing direction. This is the specialisation to $\Sigma_{01}$ of the spinorial reading of *The N-Degenerate, Spectrally Regular Sector*, §*Spinors and Chirality*. The reading is spinorial in the module sense, not in the little-group sense: the generator is a scaled projection rather than a rotor or a boost, so there is no half-angle to read and the half-angle theorem of the regular sector does not apply.
+On each graded half, left multiplication by $\tilde Q$ has the matrix $\operatorname{diag}(\digamma_{\mathrm{scl}},0)$; right multiplication is $\digamma_{\mathrm{scl}}$ on $S_+$ and $0$ on $S_-$. The zero eigenvalue is a value on a component, not a missing direction. This is the specialisation to $\Sigma_{01}$ of the spinorial reading of *The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements*, §*Spinors and Chirality*. The reading is spinorial in the module sense, not in the little-group sense: the generator is a scaled projection rather than a rotor or a boost, so there is no half-angle to read and the half-angle theorem of the regular sector does not apply.
 
-In the matrix model the two slots are the singular vectors $u$ and $v$. The left multiplication $L_{\tilde Q}$ writes on the left slot $u$ and reads the right covector $v^{\dagger}$; the right multiplication reads the $u$-component and writes on the $v$-slot. The one-sided operator sees the complex overlap $v^{\dagger}u=Q_t/a$. Its eigenvalue is $c=2a\,v^{\dagger}u$, twice. The modulus of the overlap is $\cos\theta=1/\sqrt{\kappa}$; the phase of the overlap is the phase of $c$. The two-sided operator of the companion article sees only the squared modulus $\cos^{2}\theta$; this is the precise form of the one-sided/two-sided contrast in this sector.
+In the matrix model the two slots are the singular vectors $u$ and $v$. The left multiplication $L_{\tilde Q}$ writes on the left slot $u$ and reads the right covector $v^{\dagger}$; the right multiplication reads the $u$-component and writes on the $v$-slot. The one-sided operator sees the complex overlap $v^{\dagger}u=Q_t/a$. Its eigenvalue is $\digamma_{\mathrm{scl}}=2a\,v^{\dagger}u$, twice. The modulus of the overlap is $\cos\theta=1/\sqrt{\kappa}$; the phase of the overlap is the phase of $\digamma_{\mathrm{scl}}$. The two-sided operator of the companion article sees only the squared modulus $\cos^{2}\theta$; this is the precise form of the one-sided/two-sided contrast in this sector.
 
 ## The Exponential
 
-On both strata the exponential of the singular operator is invertible for every $t\neq0$. The rates differ: the one-sided rate is $c$ on $\Sigma_{01}$, and on $\Sigma_{00}$ the unipotent flow removes the norm degeneration while preserving the spectral one.
+On both strata the exponential of the singular operator is invertible for every $t\neq0$. The rates differ: the one-sided rate is $\digamma_{\mathrm{scl}}$ on $\Sigma_{01}$, and on $\Sigma_{00}$ the unipotent flow removes the norm degeneration while preserving the spectral one.
 
 ### The exponential on the idempotent multiples
 
@@ -739,7 +741,7 @@ $$
 
 for every complex $t$, and the same formula holds for $R_{\tilde Q}$. The eigenvalues of $\exp(tL_{\tilde Q})$ are $e^{tc}$ (twice) and $1$ (twice); the determinant is $e^{2tc}$. The group is a line of projections interpolating between the identity and the kernel projection. It is invertible for every $t$, even though $L_{\tilde Q}$ is singular.
 
-**The element exponential.** Since $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$,
+**The element exponential.** Since $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$,
 
 $$
 \exp\bigl(t\tilde Q\bigr)
@@ -753,7 +755,7 @@ $$
 =e^{tc},
 $$
 
-because $\tilde\Pi_{\mathrm{id}}^{\natural}=\tilde\Pi_{\mathrm{id}}'$ and $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}'=0$. The exponential is invertible for every $t$. Its $B^{2}$ is $-\tfrac14(e^{tc}-1)^{2}$, which is non-zero for generic $t\neq0$; it vanishes exactly when $e^{tc}=1$, where the exponential is $e_t$ on the wall $\Sigma_{10}$. Hence the flow lies in the doubly regular sector $\Sigma_{11}$ for generic $t\neq0$. For generic $t$, a zero divisor of $\Sigma_{01}$ has an exponential that is invertible with distinct eigenvalues. The one-sided rate is $c$; the two-sided rate of the companion article is $\lvert c\rvert^{2}$.
+because $\tilde\Pi_{\mathrm{id}}^{\natural}=\tilde\Pi_{\mathrm{id}}'$ and $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}'=0$. The exponential is invertible for every $t$. Its $B^{2}$ is $-\tfrac14(e^{tc}-1)^{2}$, which is non-zero for generic $t\neq0$; it vanishes exactly when $e^{tc}=1$, where the exponential is $e_t$ on the wall $\Sigma_{10}$. Hence the flow lies in the doubly regular sector $\Sigma_{11}$ for generic $t\neq0$. For generic $t$, a zero divisor of $\Sigma_{01}$ has an exponential that is invertible with distinct eigenvalues. The one-sided rate is $\digamma_{\mathrm{scl}}$; the two-sided rate of the companion article is $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$.
 
 ### The exponential on the nilpotents
 
@@ -801,7 +803,7 @@ $$
 \tilde Q=e_t+i\vec e_x .
 $$
 
-Then $c=2$, $\tilde\Pi_{\mathrm{id}}=(e_t+i\vec e_x)/2$, $\kappa=1$, $a=1$, $P=\tilde\Pi_{\mathrm{id}}$, and
+Then $\digamma_{\mathrm{scl}}=2$, $\tilde\Pi_{\mathrm{id}}=(e_t+i\vec e_x)/2$, $\kappa=1$, $a=1$, $P=\tilde\Pi_{\mathrm{id}}$, and
 
 $$
 \tilde Q_H=\tilde Q,\qquad \tilde Q_0=\tilde\Pi_{\mathrm{id}} .
@@ -840,7 +842,7 @@ $$
 \tilde Q=e_t+\vec e_x+i\sqrt2\,\vec e_z .
 $$
 
-Then $c=2$, $\tilde\Pi_{\mathrm{id}}=(e_t+\vec e_x+i\sqrt2\,\vec e_z)/2$, $\tilde{Ζ}=\vec e_x+i\sqrt2\,\vec e_z$, $\kappa=2$, $a=\sqrt2$. The idempotent is not Hermitian; its Hermitian projection is
+Then $\digamma_{\mathrm{scl}}=2$, $\tilde\Pi_{\mathrm{id}}=(e_t+\vec e_x+i\sqrt2\,\vec e_z)/2$, $\tilde{Ζ}=\vec e_x+i\sqrt2\,\vec e_z$, $\kappa=2$, $a=\sqrt2$. The idempotent is not Hermitian; its Hermitian projection is
 
 $$
 P=\frac{\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{*}}{\kappa}
@@ -861,7 +863,7 @@ $$
 L_{\tilde Q}=2L_{\tilde\Pi_{\mathrm{id}}}=2\sqrt2\,L_{\tilde Q_0},
 $$
 
-with eigenvalues $2,2,0,0$ and singular values $2\sqrt2,2\sqrt2,0,0$. The example shows that the scalar collapse uses the partial isometry $\tilde Q_0$, not the idempotent $\tilde\Pi_{\mathrm{id}}$, and that the non-zero singular value $2a$ can be strictly larger than the eigenvalue modulus $\lvert c\rvert$.
+with eigenvalues $2,2,0,0$ and singular values $2\sqrt2,2\sqrt2,0,0$. The example shows that the scalar collapse uses the partial isometry $\tilde Q_0$, not the idempotent $\tilde\Pi_{\mathrm{id}}$, and that the non-zero singular value $2a$ can be strictly larger than the eigenvalue modulus $\lvert\digamma_{\mathrm{scl}}\rvert$.
 
 ### Example 3: the standard nilpotent
 
@@ -871,7 +873,7 @@ $$
 \tilde\pi_{\mathrm{nil}}=\vec e_x+i\vec e_y,
 $$
 
-one has $a=1$, $\vec c=\vec e_z$, and
+one has $a=1$, $\vec n=\vec e_z$, and
 
 $$
 \tilde\Pi_{\mathrm{id},+}=\frac{e_t+i\vec e_z}{2},
@@ -903,22 +905,22 @@ The singular value is $2$, the only eigenvalue is $0$, and the two singular vect
 For
 
 $$
-\tilde\pi_{\mathrm{nil}}=c_0(\vec e_x+i\vec e_y),
+\tilde\pi_{\mathrm{nil}}=\digamma_{\mathrm{scl},0}(\vec e_x+i\vec e_y),
 \qquad
-c_0=\lvert c_0\rvert e^{i\beta},
+\digamma_{\mathrm{scl},0}=\lvert\digamma_{\mathrm{scl},0}\rvert e^{i\beta},
 $$
 
-the element has $a=\lvert c_0\rvert$, and
+the element has $a=\lvert\digamma_{\mathrm{scl},0}\rvert$, and
 
 $$
 \tilde Q_0=e^{i\beta}\frac{\vec e_x+i\vec e_y}{2},
 \qquad
-\tilde Q_H=2\lvert c_0\rvert\,\tilde\Pi_{\mathrm{id},+},
+\tilde Q_H=2\lvert\digamma_{\mathrm{scl},0}\rvert\,\tilde\Pi_{\mathrm{id},+},
 \qquad
-L_{\tilde\pi_{\mathrm{nil}}}=2\lvert c_0\rvert\,L_{\tilde Q_0}.
+L_{\tilde\pi_{\mathrm{nil}}}=2\lvert\digamma_{\mathrm{scl},0}\rvert\,L_{\tilde Q_0}.
 $$
 
-The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert c_0\rvert$ is positive and phase-blind. The two-sided operator of the companion article is $4\lvert c_0\rvert^{2}\mathrm{Sd}_{\tilde Q_0}$, also phase-blind. This is the cleanest illustration of the one-sided/two-sided contrast in the sector.
+The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert\digamma_{\mathrm{scl},0}\rvert$ is positive and phase-blind. The two-sided operator of the companion article is $4\lvert\digamma_{\mathrm{scl},0}\rvert^{2}\mathrm{Sd}_{\tilde Q_0}$, also phase-blind. This is the cleanest illustration of the one-sided/two-sided contrast in the sector.
 
 ## Summary
 
@@ -927,17 +929,17 @@ The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert c_0\rvert
 | item | value |
 |---|---|
 | sector | $\Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\}$ |
-| parameter | $\tilde Q=c\tilde\Pi_{\mathrm{id}}$, $c=2Q_t\neq0$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ |
+| parameter | $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}=2Q_t\neq0$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ |
 | polar pair | $\tilde Q=2a\tilde Q_0$, $\tilde Q_H=2aP$, $P=\tilde Q\tilde Q^{*}/(4a^{2})$ |
-| scalar | $a=\sqrt{\langle\tilde Q\rangle_{*}/2}=\lvert c\rvert\sqrt{\kappa}/2$ |
-| partial isometry | $\tilde Q_0=\tilde Q/(2a)=(c/\lvert c\rvert)\tilde\Pi_{\mathrm{id}}/\sqrt{\kappa}$ |
-| overlap | $v^{\dagger}u=Q_t/a=c/(2a)$, $\lvert v^{\dagger}u\rvert=1/\sqrt{\kappa}$ |
+| scalar | $a=\sqrt{\langle\tilde Q\rangle_{*}/2}=\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}/2$ |
+| partial isometry | $\tilde Q_0=\tilde Q/(2a)=(\digamma_{\mathrm{scl}}/\lvert\digamma_{\mathrm{scl}}\rvert)\tilde\Pi_{\mathrm{id}}/\sqrt{\kappa}$ |
+| overlap | $v^{\dagger}u=Q_t/a=\digamma_{\mathrm{scl}}/(2a)$, $\lvert v^{\dagger}u\rvert=1/\sqrt{\kappa}$ |
 | one-sided operators | $L_{\tilde Q}=cL_{\tilde\Pi_{\mathrm{id}}}$, $R_{\tilde Q}=cR_{\tilde\Pi_{\mathrm{id}}}$ |
 | squares | $L_{\tilde Q}^{2}=cL_{\tilde Q}$, $R_{\tilde Q}^{2}=cR_{\tilde Q}$ |
 | rank | $2$ for both |
-| spectrum | $\{c,0\}$, algebraic multiplicities $2,2$, geometric multiplicities $2,2$ |
-| Jordan form | diagonal, $\operatorname{diag}(c,c,0,0)$ and $\operatorname{diag}(c,0,c,0)$ |
-| trace | $4Q_t=2c$ |
+| spectrum | $\{\digamma_{\mathrm{scl}},0\}$, algebraic multiplicities $2,2$, geometric multiplicities $2,2$ |
+| Jordan form | diagonal, $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ and $\operatorname{diag}(\digamma_{\mathrm{scl}},0,\digamma_{\mathrm{scl}},0)$ |
+| trace | $4Q_t=2\digamma_{\mathrm{scl}}$ |
 | the determinant of the image | $0$ |
 | singular values | $2a$ (twice), $0$ (twice) |
 | image | $\tilde Q\mathbb{B}$ and $\mathbb{B}\tilde Q$, totally isotropic planes |
@@ -952,7 +954,7 @@ The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert c_0\rvert
 |---|---|
 | sector | $\Sigma_{00}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}=0\}$ |
 | parameter | $\tilde\pi_{\mathrm{nil}}=\vec A+i\vec B$, $\lVert\vec A\rVert=\lVert\vec B\rVert=a>0$, $\vec A\cdot\vec B=0$ |
-| canonical pair | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec c)/2$, $\vec c=\vec A\times\vec B/a^{2}$ |
+| canonical pair | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec n)/2$, $\vec n=\vec A\times\vec B/a^{2}$ |
 | polar pair | $\tilde Q_H=2a\tilde\Pi_{\mathrm{id},+}$, $\tilde Q_0=\tilde\pi_{\mathrm{nil}}/(2a)$, $\tilde Q_0^{2}=0$ |
 | one-sided operators | $L_{\tilde\pi_{\mathrm{nil}}}$, $R_{\tilde\pi_{\mathrm{nil}}}$ |
 | squares | $L_{\tilde\pi_{\mathrm{nil}}}^{2}=0$, $R_{\tilde\pi_{\mathrm{nil}}}^{2}=0$ |
@@ -978,7 +980,7 @@ The norm fixes the rank and the spectral condition fixes the defect, on both str
 - The spectral degeneration fixes the Jordan type on $\Sigma_{00}$: the operator is nilpotent with two blocks of size two and minimal polynomial $X^{2}$.
 - The polar pair collapses to a scalar times a partial isometry, $L_{\tilde Q}=2aL_{\tilde Q_0}$; the positive factor acts as the scalar $2a$ on the image.
 - The non-zero singular value $2a$ is the singular value of the element, repeated twice. The gap between the spectrum and the singular values is the measure of the defect, and it is largest on $\Sigma_{00}$, where the only eigenvalue is zero.
-- The phase and the sign are one-sided: they sit in $\tilde Q_0$ and in the eigenvalue $c$. The two-sided operator of the companion article sees only $\lvert c\rvert^{2}$ on $\Sigma_{01}$ and $4a^{2}=(2a)^{2}$ on $\Sigma_{00}$.
+- The phase and the sign are one-sided: they sit in $\tilde Q_0$ and in the eigenvalue $\digamma_{\mathrm{scl}}$. The two-sided operator of the companion article sees only $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$ on $\Sigma_{01}$ and $4a^{2}=(2a)^{2}$ on $\Sigma_{00}$.
 - On $\Sigma_{00}$ the image equals the kernel, so there is no spectral splitting: the algebra is a non-trivial extension with kernel equal to image.
 - The exponential is a line of projections on $\Sigma_{01}$ and unipotent on $\Sigma_{00}$; in both cases it removes the norm degeneration and, on $\Sigma_{01}$ generically, the spectral one as well.
 
@@ -987,7 +989,7 @@ The norm fixes the rank and the spectral condition fixes the defect, on both str
 | Symbol | Meaning |
 |---|---|
 | $\langle\tilde Q\rangle_{\natural}$, $\langle\tilde Q\rangle_{*}$ | the quaternionic norm $Q_t^{2}+B^{2}$, zero on the null cone, and the Hermitian norm $\operatorname{Sc}(\tilde Q\tilde Q^{*})$, positive there |
-| $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ | an element of $\Sigma_{01}$ |
+| $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ | an element of $\Sigma_{01}$ |
 | $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$ | the complementary idempotent |
 | $\tilde{Ζ}=2\tilde\Pi_{\mathrm{id}}-e_t$ | the pure root of $e_t$ |
 | $\kappa=2\langle\tilde\Pi_{\mathrm{id}}\rangle_{*}$ | the obliqueness, $\kappa\ge1$ |
@@ -1003,8 +1005,8 @@ The norm fixes the rank and the spectral condition fixes the defect, on both str
 | $\theta$ | the angle between the slots, $\cos\theta=1/\sqrt{\kappa}$ |
 | $\tilde\pi_{\mathrm{nil}}=\vec A+i\vec B$ | a non-zero element of $\Sigma_{00}$ |
 | $a=\lVert\vec A\rVert=\lVert\vec B\rVert$ | the half singular value, $2a$ the non-zero singular value |
-| $\vec c=\vec A\times\vec B/a^{2}$ | the unit spectral direction |
-| $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec c)/2$ | the canonical Hermitian idempotents |
+| $\vec n=\vec A\times\vec B/a^{2}$ | the unit spectral direction |
+| $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec n)/2$ | the canonical Hermitian idempotents |
 | $\tilde Q_H=2a\tilde\Pi_{\mathrm{id},+}$ | the Hermitian factor |
 | $\tilde Q_0=\tilde\pi_{\mathrm{nil}}/(2a)$ | the nilpotent partial-isometry factor |
 | $L_{\tilde\pi_{\mathrm{nil}}},R_{\tilde\pi_{\mathrm{nil}}}$ | left and right multiplication |
@@ -1018,4 +1020,4 @@ The norm fixes the rank and the spectral condition fixes the defect, on both str
 - [One-Sided Operators on the N-Regular Sector](one-sided-operators-on-the-n-regular-sector.html), §*The Exponential of the One-Sided Operator*, for the operator exponential off the null cone, where the four-factor word exists.
 - [The Polar Decomposition of an N-Degenerate Biquaternion](the-polar-decomposition-of-an-n-degenerate-biquaternion.html), for the two-factor polar pair used throughout.
 - [Introduction to the Operators on the Four Sectors](introduction-to-the-operators-on-the-four-sectors.html), for the three operators, the doubling rule and the table of the four sectors.
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html) and [The N-Degenerate, Spectrally Degenerate Sector](the-n-degenerate-spectrally-degenerate-sector.html), for the element-level descriptions of $\Sigma_{01}$ and $\Sigma_{00}$.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) and [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the element-level descriptions of $\Sigma_{01}$ and $\Sigma_{00}$.

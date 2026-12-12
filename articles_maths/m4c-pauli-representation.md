@@ -431,9 +431,9 @@ C_{\Pi}^{-1}=
 \qquad
 \begin{array}{l}
 e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-},\\[2pt]
-\vec e_x=-i\vec\Pi_{\mathrm{nil},+}-i}\vec\Pi_{\mathrm{nil},-},\\[2pt]
+\vec e_x=-i\vec\Pi_{\mathrm{nil},+}-i\vec\Pi_{\mathrm{nil},-},\\[2pt]
 \vec e_y=\vec\Pi_{\mathrm{nil},-}-\vec\Pi_{\mathrm{nil},+},\\[2pt]
-\vec e_z=-i\tilde\Pi_{\mathrm{id},+}+i}\tilde\Pi_{\mathrm{id},-}.
+\vec e_z=-i\tilde\Pi_{\mathrm{id},+}+i\tilde\Pi_{\mathrm{id},-}.
 \end{array}
 $$
 The $k$-th column of $C_{\Pi}^{-1}$ is the coordinate column of the $k$-th unit: $(1,0,0,1)$ for $e_t$, $(0,-i,-i,0)$ for $\vec e_x$, $(0,1,-1,0)$ for $\vec e_y$ and $(-i,0,0,i)$ for $\vec e_z$. Each unit is a combination of two frame vectors and each frame vector a combination of two units, so the two arrays have two nonzeros in every row and in every column.
@@ -683,7 +683,7 @@ $$
 $$
 whose scalar part is $2\cdot\tfrac12-1=0$, so it is a vector, and
 $$
-\vec{Ζ}^2=4\tilde\Pi_{\mathrm{id},+}-4}\tilde\Pi_{\mathrm{id},+}+e_{t}=e_t,
+\vec{Ζ}^2=4\tilde\Pi_{\mathrm{id},+}-4\tilde\Pi_{\mathrm{id},+}+e_{t}=e_t,
 $$
 so it is a root. Hence such a frame is a Peirce frame of some root, and no frame outside this family carries the idempotents of the element. The choice of the frame is the choice of a root, and there is nothing else to choose.
 

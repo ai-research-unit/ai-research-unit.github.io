@@ -62,7 +62,7 @@ The word "hypersurface" therefore needs its qualifier. It is a hypersurface over
 
 ### It Is a Cone
 
-The set is invariant under multiplication by any central scalar. $N(c\tilde Q)=c^{2}N(\tilde Q)$, so if $\tilde Q$ is a zero divisor then so is $c\tilde Q$ for every central $c$. The set is therefore a union of complex lines through the origin, which is what makes the name exact and what makes the failure uniform in amplitude: a zero divisor is a zero divisor at every scale.
+The set is invariant under multiplication by any central scalar. $N(\digamma_{\mathrm{scl}}\tilde Q)=\digamma_{\mathrm{scl}}^{2}N(\tilde Q)$, so if $\tilde Q$ is a zero divisor then so is $c\tilde Q$ for every central $c$. The set is therefore a union of complex lines through the origin, which is what makes the name exact and what makes the failure uniform in amplitude: a zero divisor is a zero divisor at every scale.
 
 Checked on a family. For the element $\tilde X=e_t+i\vec e_z$ scaled by $0.3$, $1$ and $5$, the norm is $0$ in all three cases and the Hermitian norm is $0.18$, $2$ and $50$. The field grows and the chart never returns.
 

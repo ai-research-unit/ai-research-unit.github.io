@@ -5,6 +5,8 @@
 
 **Claim.** The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$ (the real span of the three pure units, real dimension three), on which the group acts by the two-sided adjoint action, so the commutator $[\tfrac12\vec u,\vec v]=\vec u\times\vec v$ cancels the half and the weights are $\pm1$ and $0$ — but a boost carries the triple out of itself, so its closure is the material sector $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$ (real dimension four), the triple plus one singlet.
 
+**The potency names.** The carrier meets all four classes: **apotent**, **scaled idempotent**, **scaled unipotent** and **nilpotent**.
+
 ## The Load-Bearing Ideas
 
 ### 1. The triple, the action and the weights

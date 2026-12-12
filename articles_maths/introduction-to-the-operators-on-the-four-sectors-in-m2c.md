@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the four sectors are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$.
+
 **The question.** Three operators carry the polar word on the algebra: the left multiplication $L_A$, the right multiplication $R_A$, and the two-sided operator $\mathrm{Sd}_A=L_AR_{A^{\dagger}}$. This article states what the three have in common — their arrays, their multiplicativity, the doubling rule and the table of the four sectors — and proves nothing about a single sector.
 
 **Why it is the same statement.** This is the in-depth matrix reading of [Introduction to the Operators on the Four Sectors](introduction-to-the-operators-on-the-four-sectors.html). The source works frame-free on $\mathbb{B}$; the display $A=\mathsf M_2(\tilde Q)$ turns every operator into an explicit $4\times4$ array and every sector condition into a condition on $\operatorname{tr}A$ and $\det A$. The statements are the same statements, and only the writing is new.
@@ -148,7 +150,7 @@ The four products were computed on random elements of $\Sigma_{11}$ and agree wi
 | $\Sigma_{11}$ | $4$ | $\lambda_+,\lambda_-$, each twice | $\operatorname{diag}(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$ | $M_2(\mathbb{C})$ |
 | $\Sigma_{10}$, scalar line | $4$ | $Q_t$ four times, geometric $4$ | $Q_t\mathrm I_4$ | $M_2(\mathbb{C})$ |
 | $\Sigma_{10}$, Jordan part | $4$ | $Q_t$ four times, geometric $2$ | $J_2(Q_t)\oplus J_2(Q_t)$ | $M_2(\mathbb{C})$ |
-| $\Sigma_{01}$ | $2$ | $c,0$ with $c=2Q_t$, multiplicities $2,2$ | $\operatorname{diag}(c,c,0,0)$ | the rank-one ideal $AM_2(\mathbb{C})$ |
+| $\Sigma_{01}$ | $2$ | $\digamma_{\mathrm{scl}},0$ with $\digamma_{\mathrm{scl}}=2Q_t$, multiplicities $2,2$ | $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ | the rank-one ideal $AM_2(\mathbb{C})$ |
 | $\Sigma_{00}$ | $2$ | $0$ four times, geometric $2$ | $J_2(0)\oplus J_2(0)$ | $\mathbb{C}A\oplus\mathbb{C}P_+=\ker L_A$ |
 
 **The two image columns.** On $\Sigma_{01}$ the images of $L_A$ and $R_A$ are the distinct rank-one ideals $AM_2(\mathbb{C})$ and $M_2(\mathbb{C})A$, meeting in $\mathbb{C}A$. On $\Sigma_{00}$ they are $\mathbb{C}A\oplus\mathbb{C}P_+$ and $\mathbb{C}A\oplus\mathbb{C}P_-$, where $P_\pm$ are the canonical rank-one projections with $A=P_+AP_-$. On $\Sigma_{11}$ and $\Sigma_{10}$ both images are the whole algebra.
@@ -160,7 +162,7 @@ The four products were computed on random elements of $\Sigma_{11}$ and agree wi
 | $\Sigma_{11}$ | $4$ | $\lambda_i\bar\lambda_j$ | semisimple | $M_2(\mathbb{C})$ |
 | $\Sigma_{10}$, scalar line | $4$ | $\lvert Q_t\rvert^2$ four times, geometric $4$ | $\lvert Q_t\rvert^2\mathrm I_4$ | $M_2(\mathbb{C})$ |
 | $\Sigma_{10}$, Jordan part | $4$ | $\lvert Q_t\rvert^2$ four times, geometric $2$ | $J_3(\lvert Q_t\rvert^2)\oplus J_1(\lvert Q_t\rvert^2)$ | $M_2(\mathbb{C})$ |
-| $\Sigma_{01}$ | $1$ | $\lvert c\rvert^2,0$, multiplicities $1,3$ | $\operatorname{diag}(\lvert c\rvert^2,0,0,0)$ | the line $\mathbb{C}P$, $P=AA^{\dagger}/\operatorname{tr}(AA^{\dagger})$ |
+| $\Sigma_{01}$ | $1$ | $\lvert\digamma_{\mathrm{scl}}\rvert^2,0$, multiplicities $1,3$ | $\operatorname{diag}(\lvert\digamma_{\mathrm{scl}}\rvert^2,0,0,0)$ | the line $\mathbb{C}P$, $P=AA^{\dagger}/\operatorname{tr}(AA^{\dagger})$ |
 | $\Sigma_{00}$ | $1$ | $0$ four times, geometric $3$ | $J_2(0)\oplus0\oplus0$ | the line $\mathbb{C}P_+$ |
 
 **Reading the two tables.** Along a row the rank drops when $\det A=0$, and the Jordan type leaves the semisimple case when $B^2=0$. Along a column the two-sided operator replaces $\lambda_i$ by $\lambda_i\bar\lambda_j$, so it loses one factor of the spectrum and gains one degree of defect: the block $2+2$ becomes $3+1$, and $J_2(0)\oplus J_2(0)$ becomes $J_2(0)\oplus0\oplus0$.
@@ -183,7 +185,7 @@ The three operators are $L_A(Y)=AY$, $R_A(Y)=YA$ and $\mathrm{Sd}_A(Y)=AYA^{\dag
 
 The three are multiplicative, with the order reversed on the right and restored on the two-sided operator, verified to $2\cdot10^{-13}$. The composite of the natural involution with the conjugation of the coefficients is the matrix adjoint $A^{\dagger}$, the display of $q\mapsto(\bar Q_t,-\bar Q_x,-\bar Q_y,-\bar Q_z)$ with residual $0$; entrywise conjugation of the array is a different operation, because $\sigma_2$ is imaginary. The $\mathbb{C}$-linear quaternion conjugation is $A\mapsto\operatorname{tr}(A)\mathrm I_2-A$, whose projectors are the scalar and traceless parts.
 
-The two-sided operator squares the scale and the singular value and kills the central phase. The four sectors are indexed by $\det A$ and $B^2$, with the forms $\operatorname{diag}(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$, $J_2\oplus J_2$, $\operatorname{diag}(c,c,0,0)$ and $J_2(0)\oplus J_2(0)$ for $L_A$, and spectra $\lambda_i\bar\lambda_j$ with the Jordan types $J_3\oplus J_1$ and $J_2\oplus0\oplus0$ for $\mathrm{Sd}_A$.
+The two-sided operator squares the scale and the singular value and kills the central phase. The four sectors are indexed by $\det A$ and $B^2$, with the forms $\operatorname{diag}(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$, $J_2\oplus J_2$, $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ and $J_2(0)\oplus J_2(0)$ for $L_A$, and spectra $\lambda_i\bar\lambda_j$ with the Jordan types $J_3\oplus J_1$ and $J_2\oplus0\oplus0$ for $\mathrm{Sd}_A$.
 
 ## Summary of Notation
 

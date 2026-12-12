@@ -106,7 +106,7 @@ algebra is the commutant of the colour algebra's representation.
 **Why the commutant is not a tensor factor.** A tensor factor would require $\mathcal H=\mathcal H_{\mathrm{obs}} \otimes\mathcal H_{\mathrm{colour}}$
 with the algebra acting on the first factor alone. The physical states are the
 colour-singlets, and the singlet subspace is not of that form: a singlet is a sum of products,
-$|q\bar q\rangle=\tfrac1{\sqrt3}\sum_{\imath|i\rangle|\bar i\rangle$, and the sum is not a product. The entanglement is
+$|q\bar q\rangle=\tfrac1{\sqrt3}\sum_{\imath}|i\rangle|\bar i\rangle$, and the sum is not a product. The entanglement is
 built in.
 
 **What the commutant is instead.** The invariant subalgebra of the full algebra of operators on the triplet space. Its
@@ -241,7 +241,7 @@ keeps them apart.
 **The commutant check.** $[O,T_a]=0$ for every observable; the singlet algebra is the commutant of the colour
 representation. The check is the definition and it holds for every bond.
 
-**The factorisation check.** $|q\bar q\rangle=\tfrac1{\sqrt3}\sum_{\imath|i\rangle|\bar i\rangle$ is not a product, so the
+**The factorisation check.** $|q\bar q\rangle=\tfrac1{\sqrt3}\sum_{\imath}|i\rangle|\bar i\rangle$ is not a product, so the
 singlet sector is not a tensor factor. The check is one line and it is the article's central structural fact.
 
 **The projection check.** $P_0^2=P_0$ and $P_0T_a=T_aP_0=0$ on the singlet subspace. The check is the group average's

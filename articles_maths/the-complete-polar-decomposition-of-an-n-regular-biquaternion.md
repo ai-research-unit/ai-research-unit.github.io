@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** The article works on $\Sigma_{11}\cup\Sigma_{10}$, the apotent and the scaled unipotent sectors, the two on which the element is invertible.
+
 The general polar decomposition writes every biquaternion as a Hermitian positive factor times a partial isometry, and it is the subject of *The Polar Decomposition of a Biquaternion*:
 
 $$
@@ -1998,7 +2000,7 @@ The four statements to carry away are these. On the $\natural$-regular set the g
 - [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html), for the dictionary between the word and the eigenvalue data, and its limit on the Jordan part.
 - [Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion](worked-examples-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the numerical cases off the wall and on it, the normal and non-normal comparison, and the defect tables.
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the eigenbasis, the Peirce corners and the spinors.
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the normal forms and the two strata of the wall.
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the normal forms and the two strata of the wall.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the four sectors and the discriminants.
 - [One-Sided Operators on the N-Regular Sector](one-sided-operators-on-the-n-regular-sector.html), §*The Exponential at the Wall*, for the operator form of the exact logarithm on the wall.
 - [Two-Sided Operators on the N-Regular Sector](two-sided-operators-on-the-n-regular-sector.html), §*The Exponential at the Wall*, for the two-sided operator form.

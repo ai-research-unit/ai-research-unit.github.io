@@ -25,7 +25,7 @@ $$
 \partial\!\cdot T\equiv\sum_{\imath}\partial_{\imath}T_{\imath\jmath},
 \qquad
 \nabla\!\cdot T\equiv\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}
-=\partial\!\cdot T+\sum_{\imath\lambda}\Gamma_{\imath\imath\lambda}T_{\lambda\jmath}+\sum_{\imath\lambda}\Gamma_{\jmath\imath\lambda}T_{\imath\lambda},
+=\partial\!\cdot T+\sum_{\lambda}\Gamma_{\imath\imath\lambda}T_{\lambda\jmath}+\sum_{\lambda}\Gamma_{\jmath\imath\lambda}T_{\imath\lambda},
 $$
 
 with $\Gamma_{\imath\lambda\mu}$ the Christoffel symbols of the frame's metric. The second identity is the definition of the covariant derivative and is not a result; what is a result is which of the two the corpus's identity produces.

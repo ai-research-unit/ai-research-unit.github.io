@@ -1,4 +1,4 @@
-# __The N-Regular, Spectrally Regular Sector__
+# __The N-Regular, Spectrally Regular Sector: Apotent Elements__
 
 ## Introduction
 
@@ -14,7 +14,7 @@ $$
 \Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S),
 $$
 
-and it is the **generic** sector: the open dense sector in which both problems of the arrangement receive the positive answer. The other three sectors are the mixed sectors $\Sigma_{10}=\mathcal S\setminus\mathcal N$ and $\Sigma_{01}=\mathcal N\setminus\mathcal S$, and the doubly degenerate sector $\Sigma_{00}=\mathcal N\cap\mathcal S$, treated in *The N-Regular, Spectrally Degenerate Sector*, *The N-Degenerate, Spectrally Regular Sector* and *The N-Degenerate, Spectrally Degenerate Sector*. The vocabulary, the two cones and the naming convention are those of *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
+and it is the **generic** sector: the open dense sector in which both problems of the arrangement receive the positive answer. The other three sectors are the mixed sectors $\Sigma_{10}=\mathcal S\setminus\mathcal N$ and $\Sigma_{01}=\mathcal N\setminus\mathcal S$, and the doubly degenerate sector $\Sigma_{00}=\mathcal N\cap\mathcal S$, treated in *The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements*, *The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements* and *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements*. The vocabulary, the two cones and the naming convention are those of *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
 
 Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal N=\{N=0\}$; the spectral-degenerate cone is $\mathcal S=\{B^2=0\}$; **regular** means non-zero: $\langle\tilde Q\rangle_{\natural}\neq0$ for the norm, $B^2\neq0$ for the spectrum.
 
@@ -23,7 +23,13 @@ Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e
 **Definition.** The sector $\Sigma_{11}$ is
 
 $$
-\Sigma_{11}=\{N\neq0,\ B^2\neq0\}.
+\boxed{\ \Sigma_{11}=\{N\neq0,\ B^2\neq0\}=\{Q_t^2+B^2\neq0,\ Q_x^2+Q_y^2+Q_z^2\neq0\},\ }
+$$
+
+the set of elements that **avoid both cones**:
+
+$$
+\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S),\qquad \mathcal N=\{N=0\},\quad \mathcal S=\{B^2=0\}.
 $$
 
 **Theorem (five descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
@@ -73,6 +79,73 @@ The two invariants are therefore the two elementary symmetric functions of the s
 
 **Corollary (complement of a hypersurface).** $\Sigma_{11}$ is the complement of the hypersurface $\langle\tilde Q\rangle_{\natural}\,B^2=0$, the union of the two cones. It is Zariski-open and dense in $\mathbb{B}$.
 
+## The Name: Potent and Apotent
+
+The four sectors are named after one property, read at the level of the three shapes a two-dimensional element can take. The shapes are the nilpotent, the idempotent and the unipotent, and the property is the freedom to reach one of them by rescaling.
+
+**Definition (potency).** A non-zero complex scalar $\digamma_{\mathrm{ptc}}$ is a **potency** of $\tilde Q$ when $\digamma_{\mathrm{ptc}}\tilde Q$ is nilpotent, idempotent or unipotent. The element $\tilde Q$ is **potent** when it has a potency, and **apotent** when it has none. The origin is potent at every scale, being at once the trivial nilpotent and the trivial idempotent; the identity $e_t$ is potent at $\digamma_{\mathrm{ptc}}=1$, being the trivial unipotent.
+
+**Theorem (the potency dichotomy).** $\tilde Q$ is apotent if and only if $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^2\neq0$. Hence the algebra splits into the potent set and the apotent set,
+
+$$
+\mathbb{B}=\underbrace{\mathcal N\cup\mathcal S}_{\text{potent}}\ \sqcup\ \underbrace{\Sigma_{11}}_{\text{apotent}},
+$$
+
+and the apotent set is the open dense complement of the union of the two cones.
+
+*Proof.* The whole proof rests on one identity, valid for every element,
+
+$$
+\tilde Q^2=2Q_t\tilde Q-\langle\tilde Q\rangle_{\natural}e_t ,
+$$
+
+which is the Cayley–Hamilton identity of the characteristic polynomial $X^2-2Q_tX+\langle\tilde Q\rangle_{\natural}$.
+
+*A multiple cannot be nilpotent unless $B^2=0$.* If $(\digamma_{\mathrm{ptc}}\tilde Q)^2=0$ then $\tilde Q^2=0$, so $Q_t\vec Q=0$ and $Q_t^2=B^2$. If $Q_t\neq0$ then $\vec Q=0$, and then $B^2=0$; if $Q_t=0$ then $B^2=0$ directly. So nilpotency of a multiple forces $B^2=0$.
+
+*A multiple cannot be idempotent unless $\langle\tilde Q\rangle_{\natural}=0$ or $B^2=0$.* From $\digamma_{\mathrm{ptc}}^2\tilde Q^2=\digamma_{\mathrm{ptc}}\tilde Q$ and the identity, $(2\digamma_{\mathrm{ptc}}Q_t-1)\tilde Q=\digamma_{\mathrm{ptc}}\langle\tilde Q\rangle_{\natural}e_t$. If $\langle\tilde Q\rangle_{\natural}\neq0$ and $2\digamma_{\mathrm{ptc}}Q_t=1$ the right side is non-zero and the left vanishes, which is impossible; otherwise $\tilde Q$ is a scalar multiple of $e_t$, so $\vec Q=0$ and $B^2=0$.
+
+*A multiple cannot be unipotent unless $B^2=0$.* From $(\digamma_{\mathrm{ptc}}\tilde Q-e_t)^2=0$ and the identity,
+
+$$
+(2\digamma_{\mathrm{ptc}}^2Q_t-2\digamma_{\mathrm{ptc}})\tilde Q+(1-\digamma_{\mathrm{ptc}}^2\langle\tilde Q\rangle_{\natural})e_t=0 .
+$$
+
+If $\vec Q=0$ then $B^2=0$. Otherwise $\tilde Q$ and $e_t$ are independent, both coefficients vanish, $\digamma_{\mathrm{ptc}}Q_t=1$ and $\digamma_{\mathrm{ptc}}^2\langle\tilde Q\rangle_{\natural}=1$, whence $\langle\tilde Q\rangle_{\natural}=Q_t^2$ and $B^2=Q_t^2-\langle\tilde Q\rangle_{\natural}=0$.
+
+So every potency forces $B^2=0$ or $\langle\tilde Q\rangle_{\natural}=0$, which proves that $\Sigma_{11}$ is apotent. Conversely each of the other three sectors is potent, at the potency written in the table below: on $\Sigma_{00}$ the element is already nilpotent; on $\Sigma_{01}$ one has $\tilde Q^2=2Q_t\tilde Q$ with $Q_t^2=-B^2\neq0$, so $\digamma_{\mathrm{ptc}}=1/(2Q_t)$ makes $\digamma_{\mathrm{ptc}}\tilde Q$ idempotent; on $\Sigma_{10}$ one has $\vec Q^2=-B^2e_t=0$, so $(\tilde Q-Q_te_t)^2=0$ and $\digamma_{\mathrm{ptc}}=1/Q_t$ makes $\digamma_{\mathrm{ptc}}\tilde Q$ unipotent, the scalar $Q_t$ being non-zero because $Q_t^2=\langle\tilde Q\rangle_{\natural}\neq0$.
+
+**The potency table.**
+
+| sector | conditions | shape | potency |
+|---|---|---|---|
+| $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | nilpotent | every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$ |
+| $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | idempotent | $\digamma_{\mathrm{ptc}}=1/(2Q_t)$, unique |
+| $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | unipotent | $\digamma_{\mathrm{ptc}}=1/Q_t$, unique |
+| $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | none | — |
+
+**Remark (the same fact read on the spectrum).** The name is a statement about eigenvalues, and the statement is one line. The three shapes are coincidences of eigenvalues: $\{0,0\}$ for the nilpotent, $\{1,0\}$ for the non-trivial idempotent, $\{1,1\}$ for the unipotent — a repeated value, or a vanishing one, or both. The spectrum of $\digamma_{\mathrm{scl}}\tilde Q$ is $\{\digamma_{\mathrm{scl}}\lambda_+,\digamma_{\mathrm{scl}}\lambda_-\}$, and since $\digamma_{\mathrm{scl}}\neq0$ and $\lambda_+\neq\lambda_-$ the two values stay **distinct**, while their product $\digamma_{\mathrm{scl}}^2N\neq0$ keeps **neither** of them zero. So no scale produces a coincidence, and no scale produces a zero. Apotency is spectral regularity and invertibility read as a statement about the orbit $\mathbb{C}^\times\tilde Q$: the orbit misses all three shapes because the projective point $[\lambda_+:\lambda_-]$ is neither $[0:1]$, nor $[1:0]$, nor $[1:1]$.
+
+**Remark (the name is exact only up to one potency).** On the two mixed sectors the potency is single: one scalar and one only produces the shape. That scalar is exactly the normalisation the sector articles use, $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ on $\Sigma_{01}$ and $u=\tilde Q/Q_t$ on $\Sigma_{10}$. The elements of those sectors are therefore *of idempotent type* and *of unipotent type*, not idempotent and unipotent outright; the qualifier is carried by the potency $\digamma_{\mathrm{ptc}}$, and the sector names abbreviate it. The coefficient is its reciprocal and is the scalar part: $\digamma_{\mathrm{scl}}=2Q_t$ on $\Sigma_{01}$ and $\digamma_{\mathrm{scl}}=Q_t$ on $\Sigma_{10}$. On $\Sigma_{00}$ the abbreviation costs nothing, since the sector is the nilpotent cone entire, and the name is literal. Apotency is a scale-invariant property, so on $\Sigma_{11}$ there is nothing left to normalise.
+
+**Remark (the two parts of the abbreviation, named).** The abbreviation can be spelled out, and then the qualification leaves the statement of the partition. Call a **scaled idempotent** a non-zero complex multiple of a non-trivial idempotent, and a **scaled unipotent** a non-zero complex multiple of a unipotent. Then
+
+$$
+\Sigma_{01}=\{\text{scaled idempotents}\},\qquad \Sigma_{10}=\{\text{scaled unipotents}\},
+$$
+
+and the partition reads: every element of $\mathbb{B}$ is apotent, a scaled idempotent, a scaled unipotent or a nilpotent (square-zero), with no qualifier left over. The word *non-trivial* is not a decoration. The scalar multiples $\digamma_{\mathrm{scl}}e_t$ are scaled idempotents and scaled unipotents at once, and they lie in $\Sigma_{10}$; $0$ is a multiple of every idempotent and lies in $\Sigma_{00}$. Admit the trivial idempotent and the three sets meet, and the partition fails. The nilpotent needs no such word, because its sector is a cone and the shape fills the whole orbit: that is why only two of the four names carry the prefix. Each mixed sector is a $\mathbb{C}^\times$-bundle over its shapes, $\tilde Q\mapsto\tilde Q/(2Q_t)$ and $\tilde Q\mapsto\tilde Q/Q_t$, both onto because $Q_t=\tfrac12$ on a non-trivial idempotent and $Q_t=1$ on a unipotent; the four names without the prefix are the names of the bases.
+
+**Remark (where the trivial elements fall).** The two trivial idempotents sit in different sectors, and neither in the scaled idempotent sector: $0$ is in $\Sigma_{00}$, where it is the trivial nilpotent, and $e_t$ is in $\Sigma_{10}$, where it is the trivial unipotent. This is why the scaled idempotent sector is the *non-trivial* idempotents up to scale, and why the norm-regular, spectrally degenerate sector contains the scalar half of the group and not only the defective elements.
+
+**Remark (the older descriptions).** Apotency is the same condition as *doubly regular* and as *regular semisimple unit*, read from the side of the shapes rather than from the side of the invariants: invertible with two distinct eigenvalues. The three names agree because all three say that neither cone is met. The advantage of the new one is that it names the sector by the same grammar as the other three — the shape its elements refuse — and so completes the tetrad: nilpotent, idempotent, unipotent, apotent.
+
+**Remark (why not *potent*, and why the privative is still right).** The name has an obvious rival and the rival fails twice. In semigroup theory **potent** means $a^{n+1}=a^{n}$ for some $n\ge1$, and in that sense every nilpotent, every idempotent and the identity are potent while a generic element of $\Sigma_{11}$ is never potent, since $\lambda^{n+1}=\lambda^{n}$ and $\mu^{n+1}=\mu^{n}$ with $\lambda,\mu\neq0$ and $\lambda\neq\mu$ is impossible. *Potent* is therefore the property the two cones share, which is exactly the meaning of the corpus's potent family, and it cannot name their complement. The weaker reading, *some power is idempotent*, names the elements with $\lambda/\mu$ a root of unity — $\lambda=i$, $\mu=-i$ gives $Q^{4}=e_t$ — so it cuts the sector by an arithmetic condition rather than naming it. The privative is the honest form, and it follows the convention of *non-singular* and *non-degenerate*: the word names the generic case by what it is free of, and what is absent is a degeneracy of the power, not a capability.
+
+**Remark (the potent family of the conventions, and this word).** The corpus already uses *potent* for a notation roster: "the potent family is the idempotents and the nilpotents together", the two kinds that carry the tags $\mathrm{id}$ and $\mathrm{nil}$, with the root standing outside it (§*The Potent Tag* of *Special Element and Peirce Conventions*). That family is a list of tagged glyphs at scale one. The property used here is the scaling question asked of an arbitrary element, and it takes in the unipotent, which carries no tag. The two agree on their common ground: a non-zero nilpotent and an idempotent are potent in both senses. They differ on two classes: the scaled idempotents $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq1$, and the unipotents $Q_te_t+\vec\Pi_{\mathrm{nil}}$, which are potent in the sense of this section and outside the tagged family. Where the distinction is at risk of confusion the scalar is called the *potency* and the roster *the potent family*.
+
+**The four names as a partition.** The dichotomy proved here is the two-way form of a four-way classification: every element of $\mathbb{B}$ is apotent, a non-zero multiple of a non-trivial idempotent, a non-zero multiple of a unipotent, or nilpotent, and the four classes are the four sectors. The statement, the normal forms and the scales are *Potency, the N Norm and Spectral Regularity and Degeneracy*.
+
 ## Geometry
 
 **Theorem (open dense, of full measure).** $\Sigma_{11}$ is open and dense in $\mathbb{B}$, of complex dimension $4$ and real dimension $8$. Its complement $\mathcal N\cup\mathcal S$ is a complex hypersurface, of complex dimension $3$ and real dimension $6$, hence of real codimension $2$ and Lebesgue measure zero.
@@ -108,6 +181,63 @@ both non-zero, so the loop lies in $\Sigma_{11}$. The continuous map $\tilde Q\m
 **Remark (the identity is not generic).** $e_t$ has $B^2=0$, so it lies in $\Sigma_{10}$, not in $\Sigma_{11}$. The sector is not a neighbourhood of the identity and not a subgroup; it is the part of the group of invertibles on which the discriminant does not vanish. Likewise the scalar line $\mathbb{C}^\times e_t$ is entirely outside the sector.
 
 **Remark (where $Q_t$ may vanish).** The sector meets the hyperplane $Q_t=0$: the pure vectors with $B^2\neq0$, such as $\vec e_x+\vec e_y$, have $\langle\tilde Q\rangle_{\natural}=B^2\neq0$ and lie in $\Sigma_{11}$. For such an element the two eigenvalues are opposite, $\lambda_-=-\lambda_+$, and its square is a non-zero scalar. So the sector is not characterised by a non-zero scalar part, only by the non-vanishing of both invariants.
+
+## Parametrisation
+
+**The coordinate form.** In the coordinates $(Q_t,\vec Q)\in\mathbb{C}\times\mathbb{C}^3$ the sector is the complement of two complex hypersurfaces,
+
+$$
+\boxed{\ \Sigma_{11}=\{(Q_t,\vec Q)\in\mathbb{C}\times\mathbb{C}^3:\ Q_t^2+B^2\neq0,\ B^2\neq0\},\qquad B^2=Q_x^2+Q_y^2+Q_z^2,\ }
+$$
+
+the two being the null cone and the spectral-degenerate cone. It is open, dense, connected, of complex dimension $4$ and real dimension $8$, and its complement has real codimension $2$ and measure zero (§*Geometry*).
+
+**Remark (not a cone).** The sector is invariant under every non-zero complex scalar, since both conditions are homogeneous of degree two, but it is **not** a cone: the zero scalar sends every element to $0\notin\Sigma_{11}$, and there are no homogeneous equations whose common zero locus is the sector — it is the *complement* of two cones, and complements of cones are not cones. It is a union of $\mathbb{C}^\times$-orbits: an open invariant set, not an algebraic cone. The other three sectors are cones, with or without their apexes: $\Sigma_{00}$ is a cone through the origin, $\Sigma_{01}$ and $\Sigma_{10}$ are cones with the apex removed. Apotency is the one property of the arrangement that scaling can never produce, which is why its name has no shape.
+
+**The spectral form.** Fix a square root $B$ of $B^2$ and write $\vec{Ζ}=-i\vec Q/B=\vec Q/(iB)$, so that $\vec{Ζ}^2=e_t$ and $\vec{Ζ}\neq\pm e_t$. Then
+
+$$
+\boxed{\ \tilde Q=\lambda_+\,\tfrac12\bigl(e_t+\vec{Ζ}\bigr)+\lambda_-\,\tfrac12\bigl(e_t-\vec{Ζ}\bigr),\qquad
+\lambda_\pm\in\mathbb{C}^\times,\quad \lambda_+\neq\lambda_-,\quad \vec{Ζ}^2=e_t,\quad \vec{Ζ}\neq\pm e_t,\ }
+$$
+
+and the parameters are the ordered pair $(\lambda_+,\lambda_-)$ and the non-trivial root $\vec{Ζ}$; the two coefficients multiply the spectral idempotents $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$, the same pair written $e_\pm$ in §*The Elements* and constructed in §*The Root, the Idempotents, and the Eigenvalues*. The map is surjective and exactly two-to-one: the only identification is
+
+$$
+(\lambda_+,\lambda_-,\vec{Ζ})\sim(\lambda_-,\lambda_+,-\vec{Ζ}),
+$$
+
+the swap of the square root. So the sector is the quotient of $\{(\lambda_+,\lambda_-)\in(\mathbb{C}^\times)^2:\lambda_+\neq\lambda_-\}\times\{\vec{Ζ}:\vec{Ζ}^2=e_t,\ \vec{Ζ}\neq\pm e_t\}$ by that free involution.
+
+**Counting.** The pair $(\lambda_+,\lambda_-)$ ranges over $\mathbb{C}^2$ minus the diagonal and the two axes, of complex dimension $2$. The root variety is the affine quadric $\{\vec{Ζ}\in\mathbb{B}_{V}:\vec{Ζ}\cdot\vec{Ζ}=-1\}$, since a pure vector has $\vec{Ζ}^2=-(\vec{Ζ}\cdot\vec{Ζ})e_t$; it is a smooth affine surface of complex dimension $2$. The total is $2+2=4$ complex and $8$ real, and taking the quotient by the involution does not change the dimension.
+
+**The component form.** Writing $\vec{Ζ}=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$, the root condition $\vec{Ζ}\cdot\vec{Ζ}=-1$ is the pair of real equations
+
+$$
+|\vec\zeta'|^2=|\vec\zeta|^2+1,\qquad \vec\zeta\perp\vec\zeta',
+$$
+
+three real parameters for $\vec\zeta$ and one for $\vec\zeta'$ on the circle $\sqrt{|\vec\zeta|^2+1}\,S^1$ inside the plane $\vec\zeta^\perp$, so four real parameters as required, and
+
+$$
+\tilde Q=\lambda_+\,\tfrac12\bigl(e_t+\vec\zeta+i\vec\zeta'\bigr)+\lambda_-\,\tfrac12\bigl(e_t-\vec\zeta-i\vec\zeta'\bigr).
+$$
+
+**The normal slice.** The Hermitian case is $\vec\zeta=0$: then $\vec\zeta'\in S^2$ and the pair is the Hermitian pair $\tfrac12(e_t\pm i\vec u)$ with $\vec u=\vec\zeta'$, so $\vec U=-\vec u$ is real and $\tilde Q$ is a normal apotent element whose spectral projectors are orthogonal for the Hermitian form. Two real parameters from $\vec\zeta'$ and four from $(\lambda_+,\lambda_-)$, hence real dimension $6$: a codimension-two slice of the sector. The slice drops the three parameters of $\vec\zeta$ and gains one, the circle of $\vec\zeta'$ opening to the sphere, a net loss of two.
+
+**In a declared frame.** Fix a real unit axis $\vec u_{\mathrm r}$ with an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it, and write $\vec Q=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. The Peirce coordinates of *The Peirce Coordinates of the Vector Part* are then
+
+$$
+\tilde Q=(Q_t-iq_{\mathrm r})\tilde\Pi_{\mathrm{id},+}+(q_{\mathrm r2}-iq_{\mathrm r3})\vec\Pi_{\mathrm{nil},+}+(-q_{\mathrm r2}-iq_{\mathrm r3})\vec\Pi_{\mathrm{nil},-}+(Q_t+iq_{\mathrm r})\tilde\Pi_{\mathrm{id},-},
+$$
+
+and the two apotent conditions read
+
+$$
+N=Q_t^2+q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2\neq0,\qquad B^2=q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2\neq0 .
+$$
+
+So the apotent elements are exactly the elements whose four Peirce coordinates — $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{--}=Q_t+iq_{\mathrm r}$ — avoid the two hypersurfaces: the null cone, on which the diagonal product $Q_{++}Q_{--}$ cancels the mixed product $Q_{+-}Q_{-+}$, and the spectral cone, on which the mixed product vanishes. In the frame the second condition is the statement that $(q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3})$ is not the origin, and the first that the scalar part does not complete it to a complex isotropic triple.
 
 ## The Elements
 
@@ -210,6 +340,27 @@ $$
 $$
 The pair $\tilde\Pi_{\mathrm{id},\pm}$ is the pair denoted $e_\pm$ in §*The Elements*; the two notations are the same spectral idempotents.
 
+**The pure unit and the copy of $\mathbb{C}$.** The root $\vec U=\vec Q/B$ is a pure vector with
+
+$$
+\vec U\cdot\vec U=\frac{B^2}{B^2}=1,\qquad
+\vec U^2=-\bigl(\vec U\cdot\vec U\bigr)e_t=-e_t,
+$$
+
+so $\vec U$ is a **pure unit**, the vector analogue of $i$. In terms of it the element and its root of $+1$ are
+
+$$
+\boxed{\ \tilde Q=Q_t\,e_t+B\,\vec U,\qquad \vec U^2=-e_t,\qquad \vec{Ζ}=-i\vec U=\frac{\vec Q}{iB}\ }
+$$
+
+with $\vec{Ζ}^2=e_t$ as above. The two-dimensional span $\mathbb{C}[\vec U]=\{a\,e_t+b\,\vec U\}$ with $a,b\in\mathbb{C}$ is closed under multiplication, because $\vec U^2=-e_t$, so it is a subalgebra, and the dictionary $e_t\mapsto1$, $\vec U\mapsto i$ is an isomorphism
+
+$$
+\mathbb{C}[\vec U]\cong\mathbb{C},\qquad a\,e_t+b\,\vec U\longleftrightarrow a+ib .
+$$
+
+Under it the element is the complex number $Q_t+iB=\lambda_+$, its conjugate $\tilde Q^{\natural}=Q_te_t-B\vec U$ is $\lambda_-$, and the two spectral idempotents are the two projections of the copy, $\tfrac12(e_t\pm i\vec U)=\tfrac12(e_t\mp\vec{Ζ})$. This is why everything about $\tilde Q$ is two-dimensional: the element generates a copy of the complex numbers, and the spectrum is the image of $\tilde Q$ in that copy. The element is **normal** exactly when $\vec U$ is real, by the spectral theorem for a normal biquaternion of *The Biquaternion Eigenvalue Decomposition*, §*The Hermitian Case*; the Hermitian case is the further condition $Q_t\in\mathbb{R}$ and $\vec Q\in i\mathbb{R}^3$, and then $B\in i\mathbb{R}$ and the two eigenvalues $Q_t\pm iB$ are real. When $\vec U$ is not real the copy is still a copy of $\mathbb{C}$; only its identification inside $\mathbb{B}$ is skew, and the spectrum is a conjugate pair about $Q_t$ without being real.
+
 The pair $(\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-})$ is attached to $\tilde Q$: it is the pair of the root $\vec{Ζ}$, not an arbitrary pair of idempotents. The signs are fixed by
 $$
 \vec{Ζ}\tilde\Pi_{\mathrm{id},\pm}=\tilde\Pi_{\mathrm{id},\pm}\vec{Ζ}=\pm\tilde\Pi_{\mathrm{id},\pm},\qquad
@@ -253,7 +404,7 @@ $$
 \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
 \vec\Pi_{\mathrm{nil},+}^2=\vec\Pi_{\mathrm{nil},-}^2=0.\ }
 $$
-**The two-line normalisation.** If one starts from arbitrary nonzero $u\in\mathbb{B}_{-+}$ and $v\in\mathbb{B}_{+-}$, then $uv=c\tilde\Pi_{\mathrm{id},-}$ for some $c\neq0$. Choose $\alpha$ with $\alpha^2=c$ and set $\vec\Pi_{\mathrm{nil},+}=u/\alpha$, $\vec\Pi_{\mathrm{nil},-}=v/\alpha$; the argument above applied to $u/\alpha$ and $v/\alpha$ gives $vu=c\tilde\Pi_{\mathrm{id},+}$, and the boxed identities hold. This is the same construction read from two arbitrary generators instead of one, and the residual freedom is the reciprocal rescaling of the pair.
+**The two-line normalisation.** If one starts from arbitrary nonzero $u\in\mathbb{B}_{-+}$ and $v\in\mathbb{B}_{+-}$, then $uv=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},-}$ for some $\digamma_{\mathrm{scl}}\neq0$. Choose $\alpha$ with $\alpha^2=\digamma_{\mathrm{scl}}$ and set $\vec\Pi_{\mathrm{nil},+}=u/\alpha$, $\vec\Pi_{\mathrm{nil},-}=v/\alpha$; the argument above applied to $u/\alpha$ and $v/\alpha$ gives $vu=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}$, and the boxed identities hold. This is the same construction read from two arbitrary generators instead of one, and the residual freedom is the reciprocal rescaling of the pair.
 
 The construction from $\vec\Pi_{\mathrm{nil},+}$ alone makes one choice, the nonzero element $\vec\Pi_{\mathrm{nil},+}$ of the line $\mathbb{B}_{-+}$. That choice determines $\vec\Pi_{\mathrm{nil},-}$ uniquely. In that construction no intermediate scalar and no square root enter. A square root appears when the pair is parametrised by two arbitrary generators, as in the two-line normalisation above, or by a transverse vector, as in the closed forms below.
 
@@ -525,7 +676,7 @@ $$
 e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-},\qquad
 \vec e_x=-i(\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}),\qquad
 \vec e_y=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-},\qquad
-\vec e_z=-i\tilde\Pi_{\mathrm{id},+}+i}\tilde\Pi_{\mathrm{id},-}.
+\vec e_z=-i\tilde\Pi_{\mathrm{id},+}+i\tilde\Pi_{\mathrm{id},-}.
 $$
 Their coordinates are
 $$
@@ -951,14 +1102,28 @@ coincide whenever $Q_t=0$. At a common point of the two cones one has $Q_t=0$ an
 
 **Independence, restated.** $\Sigma_{01}$ and $\Sigma_{10}$ show that neither cone contains the other. $\Sigma_{11}$ shows that the two conditions are simultaneously satisfiable, and $\Sigma_{00}$ shows that they are simultaneously violable. The four sectors together are the complete truth table of the pair of predicates $(N\neq0,\ B^2\neq0)$.
 
+## Real Slices
+
+On the quaternion slice $\mathbb{B}_H$, where all four coordinates $Q_t,Q_x,Q_y,Q_z$ are real, both invariants are sums of squares, $N=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, so both conditions are statements of non-vanishing:
+
+$$
+\boxed{\ \Sigma_{11}\cap\mathbb{B}_H=\{\tilde Q\neq0,\ \vec Q\neq0\}\ }
+$$
+
+The first condition excludes the origin alone; the second excludes the time axis $\mathbb{R}e_t$. The sector is therefore the complement, in the four-dimensional real space, of a point and a line: it is $\mathbb{R}^4$ with the origin and the whole rest frame removed, and it is connected and open, as it must be.
+
+**The physics reading.** In the material reading of the algebra the scalar part is the frequency and the vector part the momentum, and the slice is $\mathbb{B}_\Psi$. The excluded line $\mathbb{R}e_t$ is the rest frame — non-zero frequency, zero momentum, the scalar line of the scaled unipotent sector $\Sigma_{10}$ — and the excluded cone $Q_t^2=|\vec q|^2$ is the lightlike case. What remains is the set of **massive states in motion**: a non-zero momentum, and a frequency not on the light cone. This is the regime of *The Region of Mass in Motion*, and it is exactly the set on which the spectral decomposition and the polar word are both available. On the quaternion slice the same reading is carried by the complement of a point and a line, the cone having collapsed to its apex.
+
+**The indefinite slices.** On $\mathbb{B}_\Psi$, with $Q_t\in\mathbb{R}$ and $\vec Q=i\vec q$, $\vec q\in\mathbb{R}^3$, the invariants are $N=Q_t^2-|\vec q|^2$ and $B^2=-|\vec q|^2$, so the conditions are $|\vec q|\neq0$ and $Q_t^2\neq|\vec q|^2$: the sector is the complement of the time axis and of the light cone, with both the timelike and the spacelike regions included. On $\mathbb{B}_\Phi$, with $Q_t=i\omega$ and $\vec Q=\vec q$ real, the two invariants exchange roles and the two excluded sets are the same two sets. On every real slice, therefore, the sector is open and dense and its complement is the union of a line and a cone; only on $\mathbb{B}_H$ do both cones collapse to the single point $0$, because $N$ and $B^2$ are then sums of squares.
+
 ## Comparison with the Other Three Sectors
 
 | sector | conditions | elements | spectrum | Peirce decomposition | product |
 |---|---|---|---|---|---|
-| **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | $\lambda_+e_++\lambda_-e_-$ with $\lambda_\pm$ distinct and non-zero | $\{\lambda_+,\lambda_-\}$ | exists, unique; both terms non-zero | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
-| **norm-degenerate, spectrally regular** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $c\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent | $\{c,0\}$ | exists, unique; one term vanishes | stays on $\mathcal N$; all three outcomes |
-| **norm-regular, spectrally degenerate** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | $Q_tu$, $u$ unipotent | $\{Q_t\}$, repeated | fails on $\Sigma_{10}^{\mathrm{J}}$; one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$ | stays in $\mathbb{B}^\times$; lands in $\Sigma_{10}$ or $\Sigma_{11}$ |
-| **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin | $\{0\}$ | fails off the origin | $0$ or $\Sigma_{01}$ |
+| **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | $\lambda_+e_++\lambda_-e_-$, $\lambda_\pm$ distinct and non-zero | $\{\lambda_+,\lambda_-\}$, distinct and non-zero | exists, unique | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
+| **norm-degenerate, spectrally regular** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the scaled idempotents | $\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$ | exists, unique; one term vanishes | stays on $\mathcal N$; lands in $\Sigma_{01}$, $0$ or $\Sigma_{00}\setminus\{0\}$ |
+| **norm-regular, spectrally degenerate** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | $Q_tu$, $u$ unipotent; the scaled unipotents | $\{Q_t\}$, repeated, $Q_t\neq0$ | fails on $\Sigma_{10}^{\mathrm{J}}$, one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$ | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
+| **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin | $\{0\}$ | fails off the origin | lands in $0$ or $\Sigma_{01}$ |
 
 The four sectors are exhaustive and disjoint. $\Sigma_{11}$ is the unique sector in which both predicates hold, $\Sigma_{00}$ the unique sector in which both fail, and the two mixed sectors are the remaining two rows of the truth table.
 
@@ -1053,6 +1218,10 @@ with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element
 |---|---|
 | definition | $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$ |
 | descriptions | $\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$; an invertible element with distinct eigenvalues; $\lambda_+e_++\lambda_-e_-$ with $\lambda_\pm$ distinct and non-zero; invertible with a non-trivial Peirce decomposition relative to $\tilde Q$ |
+| normal form | $\tilde Q=Q_te_t+B\vec U$, $\vec U^2=-e_t$, $B^2\neq0$; equivalently $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ |
+| scale | **none**: no potency, no non-zero multiple nilpotent, idempotent or unipotent — the name |
+| Peirce coordinates | $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{--}=Q_t+iq_{\mathrm r}$; the conditions are $N\neq0$ and $B^2\neq0$ |
+| real slices | on $\mathbb{B}_H$: $\{\tilde Q\neq0,\ \vec Q\neq0\}$; on $\mathbb{B}_\Psi,\mathbb{B}_\Phi$: off the time axis and off the light cone |
 | geometry | open dense, of full measure; complex dimension $4$ and real dimension $8$; connected; complement the hypersurface $NB^2=0$ |
 | elements | regular semisimple units; minimal polynomial $X^2-2Q_tX+N$, squarefree; centraliser $\mathbb{C}\oplus\mathbb{C}$ |
 | Peirce decomposition | exists, unique, both coefficients non-zero |
@@ -1066,12 +1235,27 @@ with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element
 
 The sector is the generic sector. It is the set of invertibles with distinct non-zero eigenvalues, the complement of the union of the two cones, and the only sector of the arrangement in which both questions — is the element invertible, and can its eigenvalues be told apart — receive the positive answer. It is what the algebra looks like when nothing degenerates. Its complement is the arrangement, and the three other sectors are the three ways the doubly regular case can fail: by losing invertibility, by losing spectral separation, or by losing both.
 
+**In one line.**
+
+$$
+\boxed{\ \Sigma_{11}=\{N\neq0,\ B^2\neq0\}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)=\{Q_te_t+B\vec U:\ \vec U^2=-e_t,\ B^2\neq0\}\ }
+$$
+
+$$
+\boxed{\ \tilde Q=\lambda_+\tfrac12\bigl(e_t+\vec{Ζ}\bigr)+\lambda_-\,\tfrac12\bigl(e_t-\vec{Ζ}\bigr),\qquad \lambda_\pm\in\mathbb{C}^\times,\ \lambda_+\neq\lambda_-,\ \vec{Ζ}^2=e_t,\ \vec{Ζ}\neq\pm e_t\ }
+$$
+
+An apotent element is invertible and spectrally regular, semisimple with two distinct non-zero eigenvalues $\lambda_\pm=Q_t\pm iB$ and the unique spectral decomposition $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$. No non-zero multiple is nilpotent, idempotent or unipotent, because scaling moves the pair of eigenvalues without ever making them equal or making either vanish: **the name is the name of a failure**. Parametrically the sector is $\mathbb{C}^2$ of ordered eigenvalue pairs off the diagonal and the axes, times the non-trivial root quadric $\vec{Ζ}\cdot\vec{Ζ}=-1$ of complex dimension $2$, modulo the swap $(\lambda_+,\lambda_-,\vec{Ζ})\sim(\lambda_-,\lambda_+,-\vec{Ζ})$: complex dimension $4$, real dimension $8$, open, dense and connected in $\mathbb{B}$, and on the quaternion slice exactly the non-zero elements with non-zero vector part — the massive states in motion.
+
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
 | $\Sigma_{ij}$ | the sector with $i=1$ iff $\langle\tilde Q\rangle_{\natural}\neq0$, $j=1$ iff $B^2\neq0$ |
 | $\Sigma_{11}$ | the norm-regular, spectrally regular sector, this article |
+| $\Sigma_{01}$ | the norm-degenerate, spectrally regular sector, the scaled idempotent sector |
+| $\Sigma_{10}$ | the norm-regular, spectrally degenerate sector, the scaled unipotent sector |
+| $\Sigma_{00}$ | the norm-degenerate, spectrally degenerate sector, the nilpotent sector |
 | $\mathcal N=\{N=0\}$ | the null cone of the quaternionic norm |
 | $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
 | $\mathbb{B}^\times=\{N\neq0\}$ | the group of invertibles |
@@ -1079,16 +1263,24 @@ The sector is the generic sector. It is the set of invertibles with distinct non
 | $e_\pm=\tilde\Pi_{\mathrm{id},\pm}$ | the spectral idempotents, unique; the same pair in both notations |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$ | the modulus |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, both bijective on the sector |
+| $\vec U=\vec Q/B$, $\vec U^2=-e_t$ | the pure unit of the element; $\mathbb{C}[\vec U]\cong\mathbb{C}$ with $\vec U\leftrightarrow i$ |
+| $\vec{Ζ}=-i\vec U$ | the root of $+1$: $\vec{Ζ}^2=e_t$, $\vec{Ζ}\neq\pm e_t$; $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$ |
+| $\vec\zeta,\vec\zeta'$ | the real and imaginary parts of the root, $\vec{Ζ}=\vec\zeta+i\vec\zeta'$, with $|\vec\zeta'|^2=|\vec\zeta|^2+1$, $\vec\zeta\perp\vec\zeta'$ |
+| $q_{\mathrm r}$; $q_{\mathrm r2},q_{\mathrm r3}$ | the component of $\vec Q$ on a declared real unit axis and on an orthonormal pair perpendicular to it |
+| $Q_{\pm\pm}$ | the four Peirce coordinates: $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{--}=Q_t+iq_{\mathrm r}$ |
+| $\mathbb{B}_H$; $\mathbb{B}_\Psi$, $\mathbb{B}_\Phi$ | the quaternion slice of real coefficients; the Hermitian and anti-Hermitian slices |
 
 ## Further Reading
 
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the construction in full generality, the normalisation, the expansion of an arbitrary biquaternion and the spinor reading.
-- [The N-Degenerate, Spectrally Degenerate Sector](the-n-degenerate-spectrally-degenerate-sector.html), for $\Sigma_{00}$, the nilpotents and the origin.
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html), for $\Sigma_{01}$, the scaled idempotents.
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for $\Sigma_{10}$, the unipotents and the scalar line.
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for $\Sigma_{00}$, the nilpotents and the origin.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for $\Sigma_{01}$, the scaled idempotents.
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for $\Sigma_{10}$, the unipotents and the scalar line.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the null cone, its strata and the group of invertibles.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the discriminant, the spectral criterion and the spectral-degenerate cone.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the comparison of the two cones.
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the two zero-divisor classes of the arrangement, their status table and the spectral split between them.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners and the minimal ideals.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ and the unit factor.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.
+- [Potency, the N Norm and Spectral Regularity and Degeneracy](potency-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four-way classification and the disjointness of the four names.

@@ -22,6 +22,8 @@ It does not claim that the sector is realised by any solution of the Dirac equat
 
 The lemma it uses is proved in the companion. The closed form of $B^{2}$ is that of [The Sign ε and the Rigidity Constraint on Σ₁₀](the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html), and this article quotes it. What this article adds is what the lemma does to the fluid.
 
+In the potency vocabulary $\Sigma_{10}$ is the **scaled unipotent** sector, $\tilde Q=Q_tu$ with $u$ unipotent, and the locking is a statement about the flow of the unipotent factor.
+
 ## The Sector
 
 ### The Definition

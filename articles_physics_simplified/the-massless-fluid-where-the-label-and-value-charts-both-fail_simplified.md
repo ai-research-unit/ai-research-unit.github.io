@@ -95,10 +95,10 @@ In fluid words: the fluid does not thin; the frame degrades ($\gamma\propto1/m$,
 
 Set $m=0$ and every quantity stops being a value of a fluid: the density, because $\rho_{\mathrm{num}}=0$ at every event and $\gamma$ has no value, so there is no rest volume to divide by; $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma_{Q,ij}$ by $1/m$; $\gamma$ and the rest frame; the three-velocity, whose limit is the unit speed with no frame to measure it; the four-factor word by $N=0$; the logarithm and generator ($\ln\varrho\to-\infty$ against a divergent rapidity); the inverse ($\tilde Q^{\natural}/N$ at $N=0$). The amplitude is not driven to zero by a path: it is forced into the kernel of a null symbol, the right ideal $\tilde\Pi_{\mathrm{id}}\mathbb{B}$ (with $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, $N(\tilde\Pi_{\mathrm{id}})=0$, Euclidean size $\tfrac12$), every element of which has $N=0$.
 
-What survives is three data, none a density: a unit direction $\vec u$, an intensity $\lvert\varkappa\rvert^{2}$, and the sign of the energy —
+What survives is three data, none a density: a unit direction $\vec u$, an intensity $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$, and the sign of the energy —
 
 $$
-j_{\imath}=\frac12\lvert\varkappa\rvert^{2}\bigl(1,\vec u\bigr),
+j_{\imath}=\frac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}\bigl(1,\vec u\bigr),
 $$
 
 a null current. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here. $\gamma$ and $\lvert\vec v\rvert$ do not belong among the corner's quantities: both are family one's, limits and not values. This is neither a failure of the reading nor a defect of the algebra: $\rho_{\mathrm{num}}$, $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and $m$, and at the corner $\varrho=0$ and $m=0$, so a quantity whose definition divides by either has no value there.
@@ -135,7 +135,7 @@ The rank is the rung's: at first order the symbol is an algebra element losing f
 ### 6. The value chart at the corner: a wave off the chart everywhere
 
 $$
-\tilde\Xi(X)=\varkappa\,\tilde\Pi_{\mathrm{id}}e^{i\theta},\qquad \tilde\Upsilon_{\Phi}\tilde\Pi_{\mathrm{id}}=0,\qquad N(\tilde\Upsilon_{\Phi})=0,\qquad \theta=-2\pi\nu_t't'+2\pi\vec\nu_{\Phi}\cdot\vec X,
+\tilde\Xi(X)=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}}e^{i\theta},\qquad \tilde\Upsilon_{\Phi}\tilde\Pi_{\mathrm{id}}=0,\qquad N(\tilde\Upsilon_{\Phi})=0,\qquad \theta=-2\pi\nu_t't'+2\pi\vec\nu_{\Phi}\cdot\vec X,
 $$
 
 solves the massless first-order equation exactly because the symbol annihilates the amplitude; and $N$ multiplicative with $N(\tilde\Pi_{\mathrm{id}})=0$ gives $N(\tilde\Xi(X))=0$ at every $X$ — the whole world line is off the chart's domain, not a set of events and not a hypersurface. The label chart fails at one point of label space and the value chart fails everywhere in spacetime.
@@ -143,9 +143,9 @@ solves the massless first-order equation exactly because the symbol annihilates 
 | quantity | the null wave |
 |---|---|
 | $N(\tilde\Xi(X))$ | $0$ at every event, forced by the kernel |
-| $\langle\tilde\Xi\rangle_{*}$ | $\tfrac12\lvert\varkappa\rvert^{2}$, constant |
+| $\langle\tilde\Xi\rangle_{*}$ | $\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}$, constant |
 | $\rho_{\mathrm{num}}$ | $0$ |
-| $j_{0}$ | $\tfrac12\lvert\varkappa\rvert^{2}$ |
+| $j_{0}$ | $\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}$ |
 | $\gamma$ | no value |
 | $\lvert\vec v\rvert$ | no value |
 
@@ -159,7 +159,7 @@ $$
 
 so the kernel of the null symbol is contained in the value cone — the set the label chart keeps is a subset of the set the value chart refuses, and the same idempotent names both. Checked on a hundred random right multiples: the largest $\lvert N(\tilde\Pi_{\mathrm{id}}\tilde B)\rvert$ is $4.4\times10^{-16}$, the arithmetic's zero. The kernel is four real dimensional, the value cone six (two real equations on eight coordinates), so the kernel is a four-dimensional slice of the cone and not the cone; the corner is one label crossed with a four-dimensional family of amplitudes.
 
-"The one-sided wave" needs repair on both halves. A given null label's solutions are a family, not a single wave: the kernel has four real parameters, the amplitudes being $\varkappa\tilde\Pi_{\mathrm{id}}\tilde B$ for arbitrary $\tilde B$, with only the scale and phase of $\varkappa$ visible here — "one wave" is shorthand for "one label". And the chiralities are two waves at two labels: $\tilde\Upsilon_{\Phi}=k(ie_t+\vec u)$ annihilates $\tfrac12(e_t+i\vec u)$ but passes $\tfrac12(e_t-i\vec u)$ through unchanged, and the mirror label the mirror set — because $2ik\tilde\Pi_{\mathrm{id},-}=k(ie_t+\vec u)=\tilde\Upsilon_{\Phi}$. So the label selects the value and the value does not select the label: one label, one value, one wave, which is helicity-momentum locking as a rank count, and the two are opposite momenta rather than two labels on one direction. "One-sided" also collides with the corpus's meaning (the Dirac chiral pair), so this article says null wave — the wave whose label is null, whose amplitude is null, and whose value is null at every event.
+"The one-sided wave" needs repair on both halves. A given null label's solutions are a family, not a single wave: the kernel has four real parameters, the amplitudes being $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}\tilde B$ for arbitrary $\tilde B$, with only the scale and phase of $\digamma_{\mathrm{scl}}$ visible here — "one wave" is shorthand for "one label". And the chiralities are two waves at two labels: $\tilde\Upsilon_{\Phi}=k(ie_t+\vec u)$ annihilates $\tfrac12(e_t+i\vec u)$ but passes $\tfrac12(e_t-i\vec u)$ through unchanged, and the mirror label the mirror set — because $2ik\tilde\Pi_{\mathrm{id},-}=k(ie_t+\vec u)=\tilde\Upsilon_{\Phi}$. So the label selects the value and the value does not select the label: one label, one value, one wave, which is helicity-momentum locking as a rank count, and the two are opposite momenta rather than two labels on one direction. "One-sided" also collides with the corpus's meaning (the Dirac chiral pair), so this article says null wave — the wave whose label is null, whose amplitude is null, and whose value is null at every event.
 
 ### 8. What survives in both charts, and the limits of the claim
 

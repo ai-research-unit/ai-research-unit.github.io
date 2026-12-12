@@ -24,6 +24,8 @@ The article proceeds as follows. The next section recalls the standard vacuum an
 
 ## The Vacuum as a State
 
+In the potency vocabulary the vacuum is a scaled idempotent: the state is $\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ and $Q_t=\tfrac12$, so it sits at the scale $c=1$ and belongs to $\Sigma_{01}$. The field vacuum below is not an idempotent, and that is the distinction the two sections draw.
+
 In the standard formulation the vacuum is characterized in two equivalent ways, and it is worth keeping both in view because the biquaternion interpretation uses one and not the other.
 
 **As a vector.** The one-particle space $\mathcal{H}_1$ generates the Fock space

@@ -94,7 +94,7 @@ $$
 Because $d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural} = -d{r'_{t}}^2 +dr_x^2+dr_y^2+dr_z^2 = -c^2d\tau^2$ with $\tau$ the proper time, the action is $S = -m\int dr'_t/\gamma$, and the Lagrangian in the coordinate time $r'_t$ is
 
 $$
-\mathrm{Lag}(\vec v) = -m\sqrt{1-\vec v^{2}} = -\frac{m{\gamma},
+\mathrm{Lag}(\vec v) = -m\sqrt{1-\vec v^{2}} = -\frac{m}{\gamma},
 \qquad \gamma = \frac{1}{\sqrt{1-\vec v^{2}}} .
 $$
 

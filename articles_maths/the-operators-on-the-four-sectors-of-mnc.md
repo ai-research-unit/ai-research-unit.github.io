@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the four sectors are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. the operators below are read sector by sector.
+
 **The question.** The reduced biquaternion algebra splits into four sectors by two binary predicates. Which of those sectors exist in $M_n(\mathbb{C})$, and which of them need a real norm form to be defined?
 
 **The answer in one line.** All four exist at every $n\ge2$, defined by two polynomial conditions,

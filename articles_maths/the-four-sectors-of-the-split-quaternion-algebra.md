@@ -55,6 +55,8 @@ The sectors therefore refine both dichotomies at once: the row $i=1$ consists of
 
 *Proof.* The values in the table are computed from $S=-q_x^2+q_y^2+q_z^2$ and $t^2-S$. In each row the signs of $S$ and of $t^2-S$ match the sector. For the last row, $(\vec e_x+\vec e_y)^2=\vec e_x^2+\vec e_x\vec e_y+\vec e_y\vec e_x+\vec e_y^2=-1+\vec e_z-\vec e_z+1=0$, so $S=0$. The witnesses show that $\Sigma_{10}$ contains the scalar $1$ and the non-scalar $1+\vec e_x+\vec e_y$, and that $\Sigma_{00}$ contains the origin and the non-zero nilpotent $\vec e_x+\vec e_y$.
 
+**Remark (the four names).** The witnesses make the four potency names concrete: $\Sigma_{11}$ is apotent, $\Sigma_{01}$ contains the scaled idempotent $(1+\vec e_y)/2$, $\Sigma_{10}$ contains the trivial unipotent $1$, and $\Sigma_{00}$ contains the non-zero nilpotent $\vec e_x+\vec e_y$. All four names are asserted, and here the nilpotent member is not merely the origin.
+
 ## Description of Each Sector
 
 ### $\Sigma_{11}$: Invertibles off Both Cones

@@ -263,7 +263,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 ## Summary
 
-For $N$ spin-1/2 particles the collective operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ obeying the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The symmetric states are the Dicke states $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, and the collective coherent state is the product of $N$ identical coherent states with mean spin $\frac{N}{4\pi}\vec u$ and transverse variance $\frac{N}{16\pi^{2}}$ — the standard quantum limit.
+For $N$ spin-1/2 particles the collective operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath}\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ obeying the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The symmetric states are the Dicke states $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, and the collective coherent state is the product of $N$ identical coherent states with mean spin $\frac{N}{4\pi}\vec u$ and transverse variance $\frac{N}{16\pi^{2}}$ — the standard quantum limit.
 
 The **Tavis–Cummings model**,
 
@@ -299,7 +299,7 @@ In the algebra the mean spin is a linear reading of the plain form $2\,\mathrm{S
 | $\mathbb{B}_{\Psi}$ | Hermitian (informational) subspace |
 | $\mathbb{B}_{H}$ | Unit real quaternions; rigid rotations |
 | $\tilde{S}_{\Psi,\alpha}^{(i)} =\frac{1}{4\pi}ie_\alpha^{(i)}$ | Spin operator of particle $i$ |
-| $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath\tilde{S}_{\Psi,\alpha}^{(i)}$ | Collective spin |
+| $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath}\tilde{S}_{\Psi,\alpha}^{(i)}$ | Collective spin |
 | $\tilde S_{\Psi,\mathrm{tot},\pm} = \tilde S_{\Psi,\mathrm{tot},1}\pm i\tilde S_{\Psi,\mathrm{tot},2}$ | Collective raising/lowering operators |
 | $\lverts_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, $s_{\mathrm{tot}} = N/2$ | Dicke states |
 | $\vec u(\theta,\theta_{\mathrm{azm}})$ | Direction of the collective mean spin |

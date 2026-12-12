@@ -1,12 +1,12 @@
-# __The N-Degenerate, Spectrally Degenerate Sector__
+# __The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements__
 
 ## Introduction
 
 The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four sectors. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the spectral-degenerate cone $\mathcal S$. Write $\Sigma_{ij}$ for the sector with $i=1$ if $\langle\tilde Q\rangle_{\natural}\neq0$ and $i=0$ if $\langle\tilde Q\rangle_{\natural}=0$, and $j=1$ if $B^2\neq0$ and $j=0$ if $B^2=0$. This article treats $\Sigma_{00}$, the sector on which both conditions degenerate; the doubly regular sector $\Sigma_{11}$ is the sector on which neither does.
 
-The sector is the set-theoretic intersection of the two cones. It has three descriptions, given in §*The Sector and Its Three Descriptions*: it is $\{Q_t=0,\ \vec Q^2=0\}$, it is the set of square-zero elements, and it is the pure stratum of the null cone with the origin adjoined. The article then computes its geometry (a complex cone of dimension two), its elements (nilpotents of index two), the special role of the origin, and its behaviour under multiplication. The last sections compare it with the other three sectors and collect the consequences.
+The sector is the set-theoretic intersection of the two cones. It has three descriptions, given in §*The Sector and Its Three Descriptions*: it is $\{Q_t=0,\ \vec Q^2=0\}$, it is the set of square-zero elements, and it is the pure stratum of the null cone with the origin adjoined. The article then proves that the nilpotent index is two and no higher, computes the geometry (a complex cone of dimension two), parametrises the sector by $r(\vec u+i\vec u_\perp)$ and identifies every nilpotent as a rotation of the standard one, describes the elements and the special role of the origin, and records the behaviour under multiplication. The last sections compare it with the other three sectors and collect the consequences.
 
-**Scope and naming.** The product is the plain product of $\mathbb{B}$; the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_k^2=-e_t$; the conjugation is ${}^{\natural}$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$ is central. The null cone is written $\mathcal{N}$ and the spectral-degenerate cone $\mathcal S$, as in *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. A **sector** is one of the four sectors cut out by the two conditions. The word degenerate is qualified by the condition it refers to, so "doubly degenerate" means $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=0$.
+**Scope and naming.** The product is the plain product of $\mathbb{B}$; the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_k^2=-e_t$; the conjugation is ${}^{\natural}$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$ is central. The null cone is written $\mathcal{N}$ and the spectral-degenerate cone $\mathcal S$, as in *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. A **sector** is one of the four sectors cut out by the two conditions. The word degenerate is qualified by the condition it refers to, so "doubly degenerate" means $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=0$. **The name.** It is literal rather than shorthand: by the first description the sector *is* the set of square-zero elements, so every element of it is nilpotent, the origin trivially, and no rescaling is needed to reach the shape. The other three sectors are named the same way up to scale, the scaled idempotent sector being the non-zero multiples of the non-trivial idempotents, the scaled unipotent sector the multiples of the unipotents, and the apotent sector their complement; the four names are defined and compared in *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*The Name: Potent and Apotent*. On this sector the potency is never unique: every non-zero scalar is a potency, $\digamma_{\mathrm{ptc}}\tilde Q$ being square-zero for every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^{\times}$, so the name needs no qualification. Where a multiple of the nilpotent direction is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$.
 
 ## The Sector and Its Three Descriptions
 
@@ -32,27 +32,27 @@ $$
 
 separates the central and the vector parts, so $\tilde Q^2=0$ exactly when $Q_t^2=B^2$ and $Q_t\vec Q=0$. If $Q_t\neq0$, the second equation gives $\vec Q=0$, hence $B^2=0$, hence $Q_t^2=0$, a contradiction. Therefore $Q_t=0$, and then $B^2=0$. Conversely, $Q_t=0$ and $B^2=0$ give $\tilde Q^2=-B^2e_t=0$. This proves (ii) $\iff$ (iii). For (i), $\langle\tilde Q\rangle_{\natural}=0$ with $Q_t=0$ gives $B^2=0$; conversely $\langle\tilde Q\rangle_{\natural}=0$ with $B^2=0$ gives $Q_t^2=0$, hence $Q_t=0$.
 
-**Remark (the names of the pieces).** On $\Sigma_{00}\setminus\{0\}$ the three descriptions say: pure, square-zero, nilpotent of index two. This is exactly the **pure stratum** $\mathcal{N}_{\mathrm p}$ of the null cone of *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The degeneracy case: the origin together with the zero divisors*. The sector adds the origin, which is square-zero but is not a nilpotent of index two, since the word is reserved for non-zero elements. The name "nilpotent cone" refers to $\mathcal{N}_{\mathrm p}$; the sector is that cone with its apex adjoined.
+**Remark (the names of the pieces).** On $\Sigma_{00}\setminus\{0\}$ the three descriptions say: pure, square-zero, nilpotent of index two. This is exactly the **pure stratum** $\mathcal{N}_{\mathrm p}$ of the null cone of *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The degeneracy case: the origin together with the zero divisors*. The sector adds the origin, which is square-zero but is not a nilpotent of index two, since the word is reserved for non-zero elements. The name "nilpotent cone" refers to $\mathcal{N}_{\mathrm p}$; the sector is that cone with its apex adjoined. Every non-zero element of the sector is a zero divisor, non-invertible and norm-degenerate; the status table and the comparison with the idempotent stratum are *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
+
+## The Index
+
+**Proposition (index two, and no higher).** For $\tilde Q\in\mathbb{B}$,
+
+$$
+\tilde Q^3=0\iff\tilde Q^2=0.
+$$
+
+The nilpotent index of an element of $\mathbb{B}$ is therefore at most two: it is one at the origin and two on every non-zero element of $\Sigma_{00}$. There is no nilpotent of index $k\geq3$, because $\mathbb{B}\cong\mathsf M_2(\mathbb{C})$, where a nilpotent is a single $2\times2$ Jordan block at most.
+
+*Proof.* One direction is immediate: $\tilde Q^3=\tilde Q\tilde Q^2$, so $\tilde Q^2=0$ gives $\tilde Q^3=0$. Conversely, if $\tilde Q^3=0$ then the minimal polynomial of $\tilde Q$ divides $X^3$, so $0$ is the only eigenvalue; the characteristic polynomial $X^2-2Q_tX+N$ of the two-dimensional representation is then $X^2$, that is $2Q_t=0$ and $N=0$, and Cayley--Hamilton, $\tilde Q^2=2Q_t\tilde Q-Ne_t$, gives $\tilde Q^2=0$. At the origin the minimal polynomial is $X$; on every non-zero element of the sector it is $X^2$, since $\tilde Q\neq0$ and $\tilde Q^2=0$.
+
+**Powers.** Consequently $\tilde Q^n=0$ for every $n\geq2$ on the sector, and no power beyond the second is informative: the vanishing index is a property of the algebra and not of the element, every non-zero nilpotent being a single Jordan block $J_2(0)$ and the origin the zero block.
 
 ## Geometry
 
 **Theorem (a complex cone of dimension two).** $\Sigma_{00}$ is a complex cone of complex dimension $2$ and real dimension $4$ in $\mathbb{B}\cong\mathbb{C}^4$. It is smooth away from the origin and singular only at the origin.
 
 *Proof.* The sector is the common zero set of $Q_t$ and $B^2=Q_x^2+Q_y^2+Q_z^2$. Their gradients are $(1,0,0,0)$ and $(0,2Q_x,2Q_y,2Q_z)$, which are linearly independent whenever $\vec Q\neq0$. Off the origin the intersection is therefore smooth of complex dimension $4-2=2$, hence of real dimension $4$. At the origin the second gradient vanishes: the variety is the cone over the smooth conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb{P}^2$ with apex $0$. Its Zariski tangent space there is $\{Q_t=0\}$, of dimension $3$, while the variety has dimension $2$, so the origin is singular. It is the only singular point.
-
-**Bivector form and parametrisation.** Write $\vec Q=\vec\rho+i\vec\rho'$ with $\vec\rho,\vec\rho'\in\mathbb{R}^3$. Then
-
-$$
-B^2=(|\vec\rho|^2-|\vec\rho'|^2)+2i\,\vec\rho\cdot\vec\rho',
-$$
-
-so $B^2=0$ is equivalent to $|\vec\rho|=|\vec\rho'|$ and $\vec\rho\perp\vec\rho'$. Every point of the sector is therefore
-
-$$
-\tilde Q=r(\vec u+i\vec u_\perp),\qquad r\ge0,\quad \vec u\ \text{a real unit vector},\quad \vec u_\perp\ \text{a real unit vector perpendicular to}\ \vec u,
-$$
-
-the origin occurring at $r=0$. The count is $1+2+1=4$ real parameters, in agreement with the dimension. This is the parametrisation of the pure stratum of *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The degeneracy case: the origin together with the zero divisors*, with $r=0$ added.
 
 **Scheme-theoretic form.** As a scheme, the intersection of the two cones is defined by
 
@@ -61,6 +61,42 @@ $$
 $$
 
 whose reduction is $(Q_t,\ B)$: the point set is the same, and the sector is a complete intersection of codimension two. The ideal is generated by two squares, so the scheme is non-reduced along both hypersurfaces, with multiplicity two in the scalar direction and multiplicity two in the normal direction of the isotropic cone.
+
+## Parametrisation
+
+**The bivector split.** Write $\vec Q=\vec\rho+i\vec\rho'$ with $\vec\rho,\vec\rho'\in\mathbb{R}^3$. Then
+
+$$
+B^2=(|\vec\rho|^2-|\vec\rho'|^2)+2i\,\vec\rho\cdot\vec\rho',
+$$
+
+so $B^2=0$ is equivalent to the two real conditions $|\vec\rho|=|\vec\rho'|$ and $\vec\rho\perp\vec\rho'$. Every point of the sector is therefore
+
+$$
+\boxed{\ \tilde Q=r(\vec u+i\vec u_\perp),\qquad r\geq0,\quad \vec u,\ \vec u_\perp\ \text{real unit vectors with}\ \vec u\perp\vec u_\perp\ }
+$$
+
+the origin occurring at $r=0$. In this normalisation $r$ is the modulus of the coefficient of the nilpotent direction, and the phase of that coefficient is the rotation of the ordered pair $(\vec u,\vec u_\perp)$ within its own plane: $\digamma_{\mathrm{scl}}=re^{i\phi}$ gives $\vec u'=\cos\phi\,\vec u-\sin\phi\,\vec u_\perp$ and $\vec u'_\perp=\sin\phi\,\vec u+\cos\phi\,\vec u_\perp$.
+
+**The count.** Four real parameters: one for $r$, two for the axis $\vec u\in S^2$, and one for the position of $\vec u_\perp$ on the circle $S^1$ perpendicular to $\vec u$. This is the real dimension $4$ of §*Geometry*, the two parameters lost from $\mathbb{C}^3$ being the two real equations of $B^2=0$. This is the parametrisation of the pure stratum of *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The degeneracy case: the origin together with the zero divisors*, with $r=0$ adjoined.
+
+**The standard nilpotents at a declared frame.** Fix a real unit axis $\vec u_{\mathrm r}$ and an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it. The two mixed Peirce units of *The Peirce Index as a Pair of Weights*,
+
+$$
+\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),
+$$
+
+are nilpotent, $(\vec\Pi_{\mathrm{nil},\pm})^2=0$, because the two cross terms cancel; with $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r2}=\vec e_x$ and $\vec u_{\mathrm r3}=\vec e_y$ the unit $\vec\Pi_{\mathrm{nil},+}$ is $\tfrac12(\vec e_x+i\vec e_y)$, that is, half the standard nilpotent of §*The Generators, the Eigenvalues, and the Element*.
+
+**Every nilpotent is a rotation of the standard one.** A real rotation $g\in SO(3)$ carries the orthonormal pair $(\vec u,\vec u_\perp)$ to $(\vec e_x,\vec e_y)$; extended to $\mathbb{B}$ as the conjugation by the corresponding unit quaternion, it is an algebra automorphism preserving $N$ and $B^2$, and it sends $r(\vec u+i\vec u_\perp)$ to $r(\vec e_x+i\vec e_y)$. Hence
+
+$$
+\boxed{\ \Sigma_{00}=\{0\}\cup\bigl\{\digamma_{\mathrm{scl}}\,g(\vec e_x+i\vec e_y):\ \digamma_{\mathrm{scl}}\in\mathbb{C}^{\times},\ g\in SO(3)\bigr\}\ }
+$$
+
+Modulo the rotation, the sector is the single ray $\mathbb{R}_{>0}(\vec e_x+i\vec e_y)$; with the scalars restored, it is the cone $\mathbb{C}(\vec e_x+i\vec e_y)$ on one projective point of the conic. The parameter count closes: two real parameters for the complex coefficient and three for the rotation, less the one-dimensional stabiliser of the ray, the rotations in the $(\vec e_x,\vec e_y)$ plane, which act on the ray by the phase of the coefficient; the total is four.
+
+**The real forms.** On a real-type subspace of *The Spectrum of a Biquaternion*, §*The Two Cases on the Remarkable Subspaces* — the quaternion subspace $\mathbb{B}_{H}=\mathbb{H}$, the anti-quaternion subspace $\mathbb{B}_{iH}$, the Hermitian $\mathbb{B}_{\Psi}$ and the anti-Hermitian $\mathbb{B}_{\Phi}$ — the restriction of $B^2$ is a sum of three squares with a sign, so $B^2=0$ leaves only a real or an imaginary scalar line; a non-zero scalar there has $N=Q_t^2\neq0$, so the only point of $\Sigma_{00}$ is the origin. A non-zero nilpotent needs both a real and an imaginary vector component, of equal norm and perpendicular, and is therefore a genuinely complex object: on every real form the sector degenerates to its apex.
 
 ## The Elements
 
@@ -191,14 +227,14 @@ and they agree wherever $Q_t=0$, that is, on all of $\Sigma_{00}$. At the origin
 
 ## Comparison with the Other Three Sectors
 
-| sector | conditions | elements | Peirce decomposition | product |
-|---|---|---|---|---|
-| **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | units with distinct eigenvalues | exists, unique | $\langle\tilde Q\rangle_{\natural}\neq0$ preserved; can land in $\Sigma_{10}$ |
-| **norm-degenerate, spectrally regular** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $2Q_t\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent and $Q_t\neq0$; spectrum $\{0,2Q_t\}$ | exists, unique | $\langle\tilde Q\rangle_{\natural}=0$ preserved; can land in $\Sigma_{00}$ |
-| **norm-regular, spectrally degenerate** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | units with a repeated eigenvalue, plus the scalar line minus $0$; spectrum $\{Q_t\}$ | the spectral pair fails off the scalar line; a canonical Jordan pair exists; one term on the scalar line | $\langle\tilde Q\rangle_{\natural}\neq0$ preserved; can land in $\Sigma_{11}$ |
-| **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin; spectrum $\{0\}$ | the spectral pair fails off the origin; a canonical Jordan pair exists off the origin | $0$ or $\Sigma_{01}$ |
+| sector | conditions | elements | spectrum | Peirce decomposition | product |
+|---|---|---|---|---|---|
+| **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | $\lambda_+e_++\lambda_-e_-$, $\lambda_\pm$ distinct and non-zero | $\{\lambda_+,\lambda_-\}$, distinct and non-zero | exists, unique | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
+| **norm-degenerate, spectrally regular** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the scaled idempotents | $\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$ | exists, unique; one term vanishes | stays on $\mathcal N$; lands in $\Sigma_{01}$, $0$ or $\Sigma_{00}\setminus\{0\}$ |
+| **norm-regular, spectrally degenerate** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | $Q_tu$, $u$ unipotent; the scaled unipotents | $\{Q_t\}$, repeated, $Q_t\neq0$ | fails on $\Sigma_{10}^{\mathrm{J}}$, one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$ | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
+| **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin | $\{0\}$ | fails off the origin | lands in $0$ or $\Sigma_{01}$ |
 
-On the two degenerate rows the canonical pair is the one selected by the definite Hermitian form off the origin, and the corresponding Jordan basis is constructed in *The Jordan Basis of a Spectrally Degenerate Biquaternion*.
+On the two spectrally degenerate rows the spectral pair fails, but a canonical Jordan pair, the one selected by the definite Hermitian form, exists off the origin, and the corresponding Jordan basis is constructed in *The Jordan Basis of a Spectrally Degenerate Biquaternion*.
 
 **No sector is closed under multiplication.** Only the norm dichotomy is: $\mathcal{N}$ is a semigroup and $\mathbb{B}^{\times}$ is a group. The four witnesses are
 
@@ -277,7 +313,7 @@ The only eigenvalue is $0$; the coefficient $1$ of the nilpotent is a normalisat
 **The standard nilpotent.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the Peirce form above is the invariant statement. For
 
 $$
-\boxed{\ \tilde Q=\vec\Pi_{\mathrm{nil}}=c(\vec e_x+i\vec e_y),\qquad c\neq0\ }
+\boxed{\ \tilde Q=\vec\Pi_{\mathrm{nil}}=\digamma_{\mathrm{scl}}(\vec e_x+i\vec e_y),\qquad \digamma_{\mathrm{scl}}\neq0\ }
 $$
 
 one choice of frame group is
@@ -296,12 +332,24 @@ $$
 
 gives $e\tilde Qe=0$, $e\tilde Qf=\tilde Q$, $f\tilde Qe=0$, $f\tilde Qf=0$.
 
+**The matrix image.** Under the defining representation $\mathsf M_2(\tilde Q)=Q_tI_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ of *Matrix Representations Conventions*, the standard nilpotent is
+
+$$
+\mathsf M_2(\vec e_x+i\vec e_y)=-i\sigma_1+\sigma_2=\begin{pmatrix}0&-2i\\0&0\end{pmatrix},
+\qquad
+\mathsf M_2(\tilde Q)=\begin{pmatrix}0&-2i\digamma_{\mathrm{scl}}\\0&0\end{pmatrix}.
+$$
+
+It is trace-free and singular, of rank one, and conjugate to $\begin{pmatrix}0&1\\0&0\end{pmatrix}=J_2(0)$; in $\mathsf M_2(\mathbb{C})$ the non-zero nilpotents are exactly the non-zero trace-free singular matrices, since trace zero and determinant zero give the characteristic polynomial $X^2$ and conversely. The product of §*Multiplication* is the matrix product, $\mathsf M_2(\vec e_x+i\vec e_y)\,\mathsf M_2(\vec e_x-i\vec e_y)=\begin{pmatrix}-4&0\\0&0\end{pmatrix}=\mathsf M_2(-2e_t-2i\vec e_z)$.
+
 ## Summary
 
 | question | answer |
 |---|---|
 | definition | $\Sigma_{00}=\{N=0,\ B^2=0\}$ |
 | three descriptions | $\tilde Q^2=0$; $Q_t=0$ and $\vec Q^2=0$; the pure stratum with the origin adjoined |
+| index | two on every non-zero element, one at the origin; $\tilde Q^3=0\iff\tilde Q^2=0$ |
+| parametrisation | $\tilde Q=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors; every nilpotent is $\digamma_{\mathrm{scl}}g(\vec e_x+i\vec e_y)$ with $g\in SO(3)$ |
 | geometry | complex cone of complex dimension $2$ and real dimension $4$; smooth off $0$, singular only at $0$ |
 | elements | non-zero nilpotents of index two, plus the origin |
 | annihilators | two distinct planes of dimension $2$ meeting in $\mathbb{C}\tilde Q$, exchanged by the conjugation |
@@ -314,6 +362,8 @@ gives $e\tilde Qe=0$, $e\tilde Qf=\tilde Q$, $f\tilde Qe=0$, $f\tilde Qf=0$.
 
 The sector is the doubly degenerate sector: the set of square-zero elements, the intersection of the two cones, the locus on which invertibility and spectral separation are both answered in the negative, and the one place where the origin, a semisimple point, sits among the defective ones.
 
+**In one line.** A nilpotent is $\tilde Q=Q_te_t+\vec Q$ with $Q_t=0$ and $\vec Q^2=0$: purely vector, isotropic for $Q_x^2+Q_y^2+Q_z^2$, of index two, norm- and spectrally degenerate. It is a zero divisor with $\tilde Q^2=0$, rank-two one-sided multiplications, a plane centraliser holding no non-trivial idempotent, and no eigenbasis. The nilpotents are the pure stratum of the null cone, $\mathcal{N}\cap\mathcal S$ off the origin: a complex cone of complex dimension two, parametrised by $r(\vec u+i\vec u_\perp)$, smooth off the apex and singular there; products of two nilpotents are either $0$ or scaled idempotents of $\Sigma_{01}$, and on a real form only the origin survives.
+
 ## Summary of Notation
 
 | symbol | meaning |
@@ -324,19 +374,27 @@ The sector is the doubly degenerate sector: the set of square-zero elements, the
 | $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
 | $\mathcal{N}_{\mathrm p}$ | the pure stratum of the null cone, $\Sigma_{00}\setminus\{0\}$ |
 | $\vec\Pi_{\mathrm{nil}}$ | a non-zero pure vector with $\vec\Pi_{\mathrm{nil}}^2=0$ |
+| $r,\vec u,\vec u_\perp$ | the parametrisation $\tilde Q=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors |
+| $\vec u_{\mathrm r}$; $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a declared real unit axis and an orthonormal pair perpendicular to it; $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$ |
+| $\mathsf M_2(\tilde Q)$ | the defining representation $Q_tI_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication |
 | $A(\tilde Q)=\ker L_{\tilde Q}$ | the left annihilator, a right ideal |
 | $B(\tilde Q)=\ker R_{\tilde Q}$ | the right annihilator, a left ideal |
+| $\digamma_{\mathrm{scl}}$; $\digamma_{\mathrm{ptc}}$ | the coefficient of a shape in the element, and the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$; on this sector every non-zero scalar is a potency |
 | $\nabla N$, $\nabla B^2$ | the algebraic gradients $2(Q_t,\vec Q)$ and $2(0,\vec Q)$ |
 
 ## Further Reading
 
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the quaternionic norm, the null cone and its pure and non-pure strata.
 - [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the sector as a whole: the equation, the three strata, the geometry and the Jordan basis.
+- [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the mixed Peirce units $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}2}+i\vec u_{\mathrm{r}3})$ at a declared axis.
+- [Matrix Representations Conventions](matrix-representations-conventions.html), for the defining representation $\mathsf M_2$ and the Pauli convention used in the matrix image of the standard nilpotent.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the two cases and the degenerate cone.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the independence of the two cones, the nilpotent intersection and the four sectors.
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the nilpotent stratum as a class of zero divisors, with the status table.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$ and the unit factor of norm one.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners and their dimensions.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the place of $\langle\tilde Q\rangle_{\natural}$ among the four norms and of $B^2$ outside them.
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html), for the companion sector $\Sigma_{01}$, the scaled idempotents and their products.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the companion sector $\Sigma_{01}$, the scaled idempotents and their products.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.
+- [Potency, the N Norm and Spectral Regularity and Degeneracy](potency-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the classification of every element and the place of $\Sigma_{00}$ in it.

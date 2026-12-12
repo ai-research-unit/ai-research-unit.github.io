@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
+
 **The question.** The spin-half carrier is a null plane. Is it also spectrally degenerate, and where inside an ideal do the two eigenvalues coincide?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Half Biquaternion Space and Spectral Regularity](the-spin-half-biquaternion-space-and-spectral-regularity.html). The source's second predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; in the display it is $\Delta=\tau^2-4\det=-4B^2\neq0$, and the carrier is $\mathbb{C}P$. The statements are the same statements, and only the writing is new.
@@ -91,7 +93,7 @@ a real plane, verified: $\tau(\nu)=0$, $\nu^2=0$, $\det\nu=0$.
 | plane $\mathbb{C}P$ | $\lambda^2$ | $\{0\}$ |
 | skew-adjoint part $\mathfrak{su}(2)$, real $v$ | $-4\lvert v\rvert^2$ | $\{0\}$ |
 
-**Where the carriers sit.** The plane away from the origin is $\Sigma_{01}$, the centre is $\Sigma_{10}$, the vector part is $\Sigma_{11}$. The sector $\Sigma_{00}$ is met by no carrier except at the origin, but the degenerate line of each ideal lies in it, except at the origin.
+**Where the carriers sit.** The plane away from the origin is the scaled idempotent sector $\Sigma_{01}$, the centre is the scaled unipotent sector $\Sigma_{10}$, the vector part is the apotent sector $\Sigma_{11}$. The sector $\Sigma_{00}$ is met by no carrier except at the origin, but the degenerate line of each ideal lies in it, except at the origin.
 
 ## Worked Example
 

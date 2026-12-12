@@ -187,7 +187,7 @@ category's simplest example of the cancellation that makes the perturbative expa
 only the real emission gets a divergent answer and concludes that the theory is sick; the conclusion is the standard
 error the theorem corrects.
 
-**The thrust distribution, as an example.** Thrust measures how collimated the energy is, $T=\max_{\vec u_n} \sum_{\imath|\vec p_i\cdot\vec u_n|/\sum_{\imath|\vec p_i|$.
+**The thrust distribution, as an example.** Thrust measures how collimated the energy is, $T=\max_{\vec u_n} \sum_{\imath}|\vec p_i\cdot\vec u_n|/\sum_{\imath}|\vec p_i|$.
 Its distribution has a peak in the two-jet region, a tail in the
 three-jet region, and the tail's normalisation is $\alpha_s$-suppressed. The measured tail gives one of the most
 precise determinations of $\alpha_s(M_Z)$, and the precision is limited by the same hadronisation corrections the

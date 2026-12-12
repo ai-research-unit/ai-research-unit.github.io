@@ -94,6 +94,8 @@ verified on a hundred random matrices to better than $10^{-14}$.
 | $\Sigma_{01}$ | impossible | $\varnothing$ | — |
 | $\Sigma_{00}$ | $\lambda=0$ | $\{0\}$ | $0$ |
 
+**The names on the centre.** Only one potency name is asserted non-trivially: the centre meets the scaled unipotent sector in the punctured line $\mathbb{C}^{\times}\mathrm I_2$, and meets the nilpotent sector at the zero matrix alone. The apotent and the scaled idempotent names are not asserted.
+
 ## The Intersection with the Scalar Stratum
 
 **The identity of the two sets.** $\mathbb{C}\mathrm I_2\cap\Sigma_{10}=\Sigma_{10}^{\mathrm s}$.

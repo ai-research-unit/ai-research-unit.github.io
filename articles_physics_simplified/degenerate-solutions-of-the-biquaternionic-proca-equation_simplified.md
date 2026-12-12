@@ -5,6 +5,8 @@
 
 **Claim.** A Proca solution is degenerate where its potential has vanishing quaternionic norm $\langle\tilde A_\Phi\rangle_{\natural}=-(a_t^{\prime})^2+\vec A^2=0$, and because that norm is real the degenerate set is a hypersurface — the light cone of field values, dimension three and codimension one — on which every non-zero potential lies in the sector $\Sigma_{01}$ with purely imaginary weight $\eta=2ia_t^{\prime}$, while the field strength lies entirely in $\Sigma_{00}$, so the nilpotent sector meets the material sector at the apex and nowhere else.
 
+**The potency names.** The degenerate set is $\Sigma_{01}\cup\Sigma_{00}$: the **scaled idempotents**, at the halving scale, and the **nilpotents**.
+
 **Symbols:** $\tilde A_\Phi=ia_t^{\prime}e_t+\vec A$ the potential with real $a_t^{\prime}$ and $\vec A$; $\tilde F\in\mathbb{B}_V$ the field strength; $\langle\cdot\rangle_{\natural}$ the quaternionic norm; $\langle\cdot\rangle_*$ the definite norm; $\nu_m=m$; $\Sigma_{01}$ the sector with $N=0$ and $B^2\neq0$; $\Sigma_{00}$ the nilpotent sector $B^2=0$; $\eta$ the sector weight; $\theta_{\mathrm{pwp}}$ the plane-wave phase; $\vec a_\parallel,\vec a_\perp$ the longitudinal and transverse amplitude parts.
 
 ## The Load-Bearing Ideas

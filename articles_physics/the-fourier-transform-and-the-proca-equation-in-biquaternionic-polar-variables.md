@@ -5,6 +5,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the massless frequency support is $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents.
+
 The Proca word has four parameters and two brackets, and one of its four bracket slots is empty. *The Proca Equation in Biquaternionic Polar Variables* decomposes the potential as $\tilde A_\Phi=\varepsilon i\,\varrho\,\tilde U$ on the timelike branch and as $\tilde A_\Phi=\varrho\,\tilde U\,\vec u$ on the spacelike one, computes the logarithmic derivative, and tabulates four bracket slots: the scale, which is real central; the phase, which vanishes identically on both branches; the frame's rapidity, which is a Hermitian vector; and the frame's axis, which is a real vector. It then says the sentence that organises everything: in the material sector there is no central bracket, so there is no phase gradient, no guidance equation, and no Madelung pair.
 
 In frequency space that empty slot has a name, and the name is parity. The Proca symbol is even in the four-wave-number; the Dirac symbol is odd in all four components; the Klein–Gordon scalar is even; the Schrödinger symbol is neither. An odd symbol is what a phase bracket can live in and an even one has no room for it, and that is the article's first finding. The parent's bracket table and the symbol's parity table are one table read in two registers.

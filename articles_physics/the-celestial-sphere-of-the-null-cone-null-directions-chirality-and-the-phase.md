@@ -7,6 +7,8 @@
 
 A massless element of the framework is an element of zero biquaternion norm, and its **direction** is the only datum its norm does not remove. The set of those directions is an object with a name and a long history in the relativity of the null cone: the **celestial sphere**. This article gathers the sphere, describes the two values it carries, and records the interpretation that a massless element is a point of the celestial sphere together with a phase. It is deliberately short, because most of the machinery it uses is owned elsewhere: the Hopf bundle and its winding numbers belong to *The Hopf Fibration and the Biquaternion Bundle*, the metric geometry of the sphere to *The Fubini–Study Geometry and the Biquaternion Norm*, the little group and the helicity weights to *Helicity in Biquaternionic Form*, and the photon's nullity to *The Null Four-Momentum: The Cone Derives $c$, the Mass Term Is Added*. What this article owns is the sphere of directions of the null cone — its definition inside the algebra, its the two values, and the sentence that says what a massless element physically is.
 
+In the potency vocabulary the null cone is $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents. The sphere of directions is the link of the first family; on the material slice the second is the apex alone.
+
 ## The Null Cone of the Algebra
 
 The null cone $\mathcal N$ is the zero set of the biquaternion norm,

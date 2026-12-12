@@ -31,7 +31,7 @@ Nothing below is a model of a particle. The region is cut on the algebra by two 
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the definition, the five descriptions, the geometry, the elements, the eigenbasis and the corners, the spinor spaces, the multiplication and inversion, the relation to the two cones | [The N-Regular, Spectrally Regular Sector](../articles_maths/the-n-regular-spectrally-regular-sector.html) |
+| the definition, the five descriptions, the geometry, the elements, the eigenbasis and the corners, the spinor spaces, the multiplication and inversion, the relation to the two cones | [The N-Regular, Spectrally Regular Sector: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html) |
 | the characteristic polynomial, the eigenvalues, the spectral idempotents, the two-term writing | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
 | the existence and uniqueness of the eigenbasis, the normalisation, the transverse construction | [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) |
 | the corners, the special decomposition and the corner generators | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
@@ -41,8 +41,8 @@ Nothing below is a model of a particle. The region is cut on the algebra by two 
 | the two predicates, the independence of the cones, the chain of invariants | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
 | the modulus, the unit factor and the three pairings of the complete polar decomposition | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
 | the rank of left multiplication, the annihilators and the two-sided operator | [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html) |
-| the scalar line and the Jordan part, which are the wall $B^{2}=0$ | [The N-Regular, Spectrally Degenerate Sector](../articles_maths/the-n-regular-spectrally-degenerate-sector.html) |
-| the scaled idempotents, which are the wall $N=0$ | [The N-Degenerate, Spectrally Regular Sector](../articles_maths/the-n-degenerate-spectrally-regular-sector.html) |
+| the scalar line and the Jordan part, which are the wall $B^{2}=0$ | [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html) |
+| the scaled idempotents, which are the wall $N=0$ | [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) |
 
 The first row owns everything structural. The region is a particularisation of the sector article, and this entry does not reprove its theorems: it states them, computes the witnesses, and reads them. The rows after the first supply the three decompositions the entry uses — the spectral writing, the eigenbasis with its corners, and the polar word — and the two wall articles, which are cited only where a product or a boost crosses.
 
@@ -146,6 +146,8 @@ N(\tilde Q_2\tilde Q)=N(\tilde Q_2)N(\tilde Q)\neq0,
 \Sigma_{11}\cdot\Sigma_{11}\subseteq\Sigma_{10}\cup\Sigma_{11}.
 $$
 
+A product of two apotent elements is apotent or scaled unipotent, never on the null cone.
+
 Both outcomes occur. Two witnesses, both checked by hand:
 
 $$
@@ -201,6 +203,8 @@ $$
 One hundred random pairs reproduced the formula to $1.4\times10^{-14}$, and every sum had $B^{2}>0$ and $N<0$. Parallel rays sum to a null element, equal-energy antiparallel rays sum to a scalar multiple of $e_t$, and every other pair sums to an element of the region.
 
 ## The Region
+
+The potency name of the region is **apotent**: no non-zero multiple of its elements is nilpotent, idempotent or unipotent, and that is the algebraic form of the two distinct non-zero modes.
 
 ### Dimension and Complement
 
@@ -1010,6 +1014,6 @@ In this category. [The Partition: Two Invariants and Four Regimes](the-partition
 
 The three walls, in the entries that follow. [The Rest Frame and the Exceptional Point](the-rest-frame-and-the-exceptional-point.html) reads the wall $B^{2}=0$. [The Massless Regime](the-massless-regime.html) reads the wall $N=0$, and *The Vacuum and the Nilpotent Ladder* reads their intersection; those two are the entries that follow this one in the menu. They are the complements of this entry, and each of them states as a failure what this entry states as an absence. Until they are written, the archive versions named below carry the same content.
 
-Mathematics. [The N-Regular, Spectrally Regular Sector](../articles_maths/the-n-regular-spectrally-regular-sector.html) is the source; [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) owns the construction and the normalisation of the eigenbasis, and [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) owns the corners.
+Mathematics. [The N-Regular, Spectrally Regular Sector: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html) is the source; [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) owns the construction and the normalisation of the eigenbasis, and [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) owns the corners.
 
 The sources of this entry. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) owns the four-momentum chart and the frequency pair. [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html) owns the polar word used in §*The Polar Word and the Flow*. The Rotations, the Boosts and the Groups owns the two-sided operator and the boost rotor. [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html) owns the reach of the three carriers, which §*The Reach of the Three Carriers* summarises. [Norm and Pairing Conventions](norm-and-pairing-conventions.html) fixes the letters and the inertias.

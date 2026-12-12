@@ -12,7 +12,7 @@
 
 **Conventions.** $Q_t=\tfrac12\tau$, $N=\det$, $B^2=\det-\tfrac14\tau^2$, $\Delta=-4B^2$. The sector $\Sigma_{ij}$ has $\det\neq0$ for $i=1$ and $\Delta\neq0$ for $j=1$. The axis is a unit complex vector $n$ and $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$.
 
-**Boundaries.** The predicates are defined in [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html). The strata inside each sector are [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html) and [The N-Degenerate, Spectrally Degenerate Sector](the-n-degenerate-spectrally-degenerate-sector.html). The same question on the centre is [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The predicates are defined in [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html). The strata inside each sector are [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) and [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html). The same question on the centre is [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $\alpha,\beta$ the coordinates of an element of the ideal in the basis $(P,\nu)$; $\tau$ the trace; $\Delta$ the discriminant; $\nu=E_2P$.
 
@@ -97,6 +97,8 @@ $$
 | $\Sigma_{00}$ | $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ | $0$ | $0$ | $0$ |
 
 **The dimensions.** $\Sigma_{11}$ is open and dense, of real dimension $8$; $\Sigma_{10}$ and $\Sigma_{01}$ are of real dimension $6$; $\Sigma_{00}$ is of real dimension $4$.
+
+**The four names.** The witnesses are one of each: the apotent $\mathrm I_2+2E_1$, the scaled unipotent $\mathrm I_2$, the scaled idempotent $P$, and the nilpotent $\begin{pmatrix}0&1\\0&0\end{pmatrix}$.
 
 **The sector $\Sigma_{10}$ in matrix terms.** An invertible matrix with a repeated eigenvalue is
 $$

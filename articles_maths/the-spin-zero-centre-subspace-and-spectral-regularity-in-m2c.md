@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+
 **The question.** On the centre of $M_2(\mathbb{C})$, are the two eigenvalues of an element distinct, and where does the centre sit in the spectral-degenerate locus?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Zero Centre Subspace and Spectral Regularity](the-spin-zero-centre-subspace-and-spectral-regularity.html). The source's predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; under the display $B^2=\det A-\tfrac14(\operatorname{tr}A)^2=-\tfrac14\Delta$, so the predicate is $\Delta\neq0$, distinct eigenvalues. The statements are the same statements, and only the writing is new.
@@ -78,7 +80,7 @@ because a matrix with zero traceless part is scalar.
 
 **The two extremes.** On the centre the predicate fails everywhere; on the ideal and on the vector part it holds everywhere except at the origin. An element of the ideal has rank at most one, so its determinant is zero and $B^2=-\tfrac14(\operatorname{tr}A)^2$; on the vector part the trace is zero and the determinant is $|v|^2$, so $B^2=|v|^2$.
 
-**The sectors.** Away from the origin, the centre lies in $\Sigma_{10}$: the determinant is non-zero, the discriminant is zero. The ideal away from the origin lies in $\Sigma_{01}$, and the vector part away from the origin in $\Sigma_{11}$. The sector $\Sigma_{00}$ is met only at the origin.
+**The sectors.** Away from the origin, the centre lies in the scaled unipotent sector $\Sigma_{10}$: the determinant is non-zero, the discriminant is zero. The ideal away from the origin lies in the scaled idempotent sector $\Sigma_{01}$, and the vector part away from the origin in the apotent sector $\Sigma_{11}$. The sector $\Sigma_{00}$ is met only at the origin.
 
 ## Worked Examples
 

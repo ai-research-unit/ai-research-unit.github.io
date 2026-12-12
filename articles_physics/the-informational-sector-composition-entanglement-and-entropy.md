@@ -237,7 +237,7 @@ and the deficit is $\log2$: **strong subadditivity is strict by a full bit on GH
 
 **The entropy of a part.** $S_A=-2\,\mathrm{Sc}(\rho_A\log\rho_A)$ with $\rho_A=2\,\mathrm{Sc}_B\,\rho_{AB}$.
 
-**The moments are explicit.** $Z_n=2\,\mathrm{Sc}\,\rho_A^n=\sum_{\imath\eta_i^n$, the power sums of the reduced eigenvalues, and the replica identity is
+**The moments are explicit.** $Z_n=2\,\mathrm{Sc}\,\rho_A^n=\sum_{\imath}\eta_i^n$, the power sums of the reduced eigenvalues, and the replica identity is
 
 $$
 Z_n=2^{n}\,\mathrm{Sc}\Bigl[(\rho_{AB})^{\otimes n}\,\mathsf C_n\Bigr],

@@ -239,7 +239,8 @@ and no member of one family is a member of the other.
 ## The Second Closure: The Algebra and the Sectors
 
 **The space.** The algebra is the sum $\mathbb{B}=S_+(\vec u_{\mathrm r})\oplus S_-(\vec u_{\mathrm r})$, and as a set it is the whole algebra.
-Since the sectors partition the algebra, the algebra meets all four of them. What the coordinates add is a description of each
+Since the sectors partition the algebra, the algebra meets all four of them.
+The four are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent sectors, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. What the coordinates add is a description of each
 intersection, and that description is the content of this section.
 
 **Theorem (the norm is the pairing).** Let $X=X_++X_-$ with $X_\pm\in S_\pm(\vec u_{\mathrm r})$. Then
@@ -432,8 +433,8 @@ of the ideals, and the pairing of the two halves.
 $\{0,\lambda\}$ of the plane and the degenerate plane inside an ideal.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html),
 for the two predicates, the four sectors and the strata.
-- [The N-Degenerate, Spectrally Regular Sector](the-n-degenerate-spectrally-regular-sector.html), for the sector that contains the punctured plane.
-- [The N-Degenerate, Spectrally Degenerate Sector](the-n-degenerate-spectrally-degenerate-sector.html), for the sector that contains the square-zero
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the sector that contains the punctured plane.
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the sector that contains the square-zero
 plane of the ideal.
 - [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity.html),
 for the same question answered on the centre.

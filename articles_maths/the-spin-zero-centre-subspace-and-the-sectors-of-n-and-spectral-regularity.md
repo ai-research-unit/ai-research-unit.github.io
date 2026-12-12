@@ -168,6 +168,8 @@ the three others, and it is the only element of the centre of which that can be 
 | $\Sigma_{01}$ | $N=0$ and $B^{2}\neq0$ impossible | $\varnothing$ | — |
 | $\Sigma_{00}$ | $\lambda=0$ | $\{0\}$ | $0$ |
 
+**The names on the centre.** Of the four potency names only one is asserted non-trivially: the centre meets the scaled unipotent sector in the punctured line $\mathbb{C}^{\times}e_t$, and meets the nilpotent sector at the origin alone. The apotent and the scaled idempotent names are not asserted, both sectors being disjoint from the centre.
+
 ## The Intersection with the Scalar Stratum
 
 **Theorem (the centre is the scalar stratum).** The two sets coincide:
@@ -318,9 +320,9 @@ real forms and the polar form.
 alone, the double eigenvalue and the degenerate cone.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html),
 for the two predicates, the four sectors and the strata.
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the sector that contains the punctured centre
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the sector that contains the punctured centre
 and its scalar stratum.
-- [The N-Degenerate, Spectrally Degenerate Sector](the-n-degenerate-spectrally-degenerate-sector.html), for the sector that contains the origin.
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the sector that contains the origin.
 - [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity.html),
 for the same question answered on the plane, the ideal and the algebra.
 - [The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity.html),

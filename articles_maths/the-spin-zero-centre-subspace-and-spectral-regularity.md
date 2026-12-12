@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+
 The spin-zero carrier is the real line $\mathbb{R}e_t$ and its closure is the centre $\mathbb{C}e_t$. This article computes the second predicate on the closure: whether the two eigenvalues of an element are separated.
 
 The answer is the extreme one, and it is the opposite of the answer for the spin-half carrier. Every element of the centre has a single eigenvalue of multiplicity two, so the whole centre lies in the spectral-degenerate cone and no element of it is spectrally regular. The centre is a copy of the complex field, and a copy of a field is exactly the case in which there is only one eigenvalue to have.
@@ -124,7 +126,7 @@ $$
 
 **The two extremes again.** On the centre the second predicate fails everywhere; on the plane and on the vector part it holds everywhere except at the origin. The centre and the plane are the two extremes, and each is extreme for one predicate and not for the other.
 
-**The sector of the centre.** With the two predicates taken together, every nonzero element of the centre is norm-regular and spectrally degenerate, so the centre away from the origin lies in the sector $\Sigma_{10}$. The plane away from the origin lies in $\Sigma_{01}$, and the vector part away from the origin in $\Sigma_{11}$. The fourth sector, $\Sigma_{00}$, is met by no carrier except at the origin, where all three meet.
+**The sector of the centre.** With the two predicates taken together, every nonzero element of the centre is norm-regular and spectrally degenerate, so the centre away from the origin lies in the scaled unipotent sector $\Sigma_{10}$. The plane away from the origin lies in the scaled idempotent sector $\Sigma_{01}$, and the vector part away from the origin in the apotent sector $\Sigma_{11}$. The fourth sector, $\Sigma_{00}$, is met by no carrier except at the origin, where all three meet.
 
 ## Summary
 
@@ -166,6 +168,6 @@ Every element of the centre is spectrally degenerate: its vector part vanishes, 
 - [The Spin-Zero Centre Subspace and N Norm Regularity](the-spin-zero-centre-subspace-and-n-norm-regularity.html), for the other predicate on the same space
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four sectors
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial and the two eigenvalues of an element
-- [The N-Regular, Spectrally Degenerate Sector](the-n-regular-spectrally-degenerate-sector.html), for the sector in which the centre away from the origin lies
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the sector in which the centre away from the origin lies
 - [Centre, Invertibles, Zero Divisors and Division Algebras](centre-invertibles-zero-divisors-and-division-algebras.html), for the centre as a division algebra inside the algebra
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

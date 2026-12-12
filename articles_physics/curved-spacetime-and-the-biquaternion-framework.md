@@ -102,10 +102,10 @@ $$
 ds^2 = -c^2\,d{t'}^2 - 2c\,t'\,dt'\,dc - {t'}^2 (dc)^2 + dr_x^2+dr_y^2+dr_z^2,
 $$
 $$
-dc=\sum_{\imath\frac{\partial c}{\partial x_i}\,dx_i,
+dc=\sum_{\imath}\frac{\partial c}{\partial x_i}\,dx_i,
 \qquad
-ds^2 = -c^2\,d{t'}^2 - 2c\,t'\,dt'\sum_{\imath\frac{\partial c}{\partial x_i}\,dx_i
-- {t'}^2\Bigl(\sum_{\imath\frac{\partial c}{\partial x_i}\,dx_i\Bigr)^2
+ds^2 = -c^2\,d{t'}^2 - 2c\,t'\,dt'\sum_{\imath}\frac{\partial c}{\partial x_i}\,dx_i
+- {t'}^2\Bigl(\sum_{\imath}\frac{\partial c}{\partial x_i}\,dx_i\Bigr)^2
 + dr_x^2+dr_y^2+dr_z^2 ,
 $$
 

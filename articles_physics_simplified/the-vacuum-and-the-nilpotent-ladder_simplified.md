@@ -5,6 +5,8 @@
 
 **Claim.** The stratum $\Sigma_{00}=\{N=0,\ B^{2}=0\}=\{Q_t=0,\ \vec Q^{2}=0\}=\{\tilde Q:\tilde Q^{2}=0\}$ is the one place where both predicates fail at once, and it fails totally and for a single reason — the element is square zero — while keeping a thinner but non-empty structure: a flag, a Jordan block, a shear flow and two annihilators; its material share is the single origin, its physical occupant is the null electromagnetic field, and its state content is a two-rung ladder and no third rung.
 
+**The potency name.** The stratum is the **nilpotent** class, and the name is literal: every element of it is square zero.
+
 ## The Load-Bearing Ideas
 
 ### 1. The stratum, its three descriptions and its one non-nilpotent point
@@ -63,7 +65,7 @@ $$
 \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil}}=-\vec\Pi_{\mathrm{nil},-}\cdot\vec\Pi_{\mathrm{nil}}+\vec\Pi_{\mathrm{nil},-}\times\vec\Pi_{\mathrm{nil}},\qquad \Sigma_{00}\cdot\Sigma_{00}\subseteq\{0\}\cup\Sigma_{01}.
 $$
 
-The product is zero exactly when the two isotropic vectors are proportional and otherwise a light-ray element; its scalar part is minus the bilinear pairing and its vector square minus the square of that pairing. So the product of two nilpotents is null in every case and spectrally degenerate in none but the proportional case — the stratum is not closed under multiplication.
+The right-hand side is the nilpotent sector $\Sigma_{00}$ together with the scaled idempotent sector $\Sigma_{01}$: the product is zero exactly when the two isotropic vectors are proportional and otherwise a light-ray element; its scalar part is minus the bilinear pairing and its vector square minus the square of that pairing. So the product of two nilpotents is null in every case and spectrally degenerate in none but the proportional case — the stratum is not closed under multiplication.
 
 ### 6. The ladder needs a pair, and it has two rungs and no third
 

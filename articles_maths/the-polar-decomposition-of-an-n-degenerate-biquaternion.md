@@ -2,6 +2,8 @@
 
 ## Introduction
 
+**The names.** The article works on the null cone, that is on $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents.
+
 The general polar decomposition of *The Polar Decomposition of a Biquaternion* writes every biquaternion as
 
 $$
@@ -162,7 +164,7 @@ $$
 \Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$
 
-It is *The N-Degenerate, Spectrally Regular Sector*. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=c\,\tilde\Pi_{\mathrm{id}}$ with $c\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.
+It is *The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements*. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.
 
 ### The sector $\Sigma_{00}$
 
@@ -170,7 +172,7 @@ $$
 \Sigma_{00}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}=0\}.
 $$
 
-It is *The N-Degenerate, Spectrally Degenerate Sector*. The two conditions give $Q_t=0$ and $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$, so the element is pure and square-zero:
+It is *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements*. The two conditions give $Q_t=0$ and $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$, so the element is pure and square-zero:
 
 $$
 \tilde Q=\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad \tilde Q^{2}=0 .

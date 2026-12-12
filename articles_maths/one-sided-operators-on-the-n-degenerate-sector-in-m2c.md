@@ -2,11 +2,13 @@
 
 ## Introduction
 
+**The names.** The sector is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
+
 **The question.** On the null cone $\det A=0$, $A\neq0$, the matrix is singular, so $L_A(Y)=AY$ and $R_A(Y)=YA$ drop rank. What are their ranks, kernels, spectra, Jordan types and one-parameter groups, on the two strata $\Sigma_{01}$ and $\Sigma_{00}$?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [One-Sided Operators on the N-Degenerate Sector](one-sided-operators-on-the-n-degenerate-sector.html). The source's polar pair, its rank-one singular value decomposition and its two strata become, under $A=\mathsf M_2(\tilde Q)$, the rank-one matrix $A=2auv^{\dagger}$; the two slots become the two unit vectors $u$ and $v$; the overlap $v^{\dagger}u$ becomes the trace. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. The two strata as matrix sets. The rank-one decomposition $A=2auv^{\dagger}$ with $a=\lVert A\rVert_F/2$, and the two slots. The overlap $v^{\dagger}u=\operatorname{tr}A/(2a)$ and its criterion for the strata. The polar pair $P=uu^{\dagger}$, $A_H=2auu^{\dagger}$, $A_0=uv^{\dagger}$. The closed form on $\Sigma_{01}$ with $\kappa$ and $A_0^2=\frac{Q_t}{a}A_0$. The canonical Hermitian pair on $\Sigma_{00}$. The one-sided operators: rank $2$, two-dimensional kernel, minimal right ideal as image, spectra $c,c,0,0$ and $0,0,0,0$. Their exponentials.
+**What the article proves.** In this order. The two strata as matrix sets. The rank-one decomposition $A=2auv^{\dagger}$ with $a=\lVert A\rVert_F/2$, and the two slots. The overlap $v^{\dagger}u=\operatorname{tr}A/(2a)$ and its criterion for the strata. The polar pair $P=uu^{\dagger}$, $A_H=2auu^{\dagger}$, $A_0=uv^{\dagger}$. The closed form on $\Sigma_{01}$ with $\kappa$ and $A_0^2=\frac{Q_t}{a}A_0$. The canonical Hermitian pair on $\Sigma_{00}$. The one-sided operators: rank $2$, two-dimensional kernel, minimal right ideal as image, spectra $\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0$ and $0,0,0,0$. Their exponentials.
 
 **What the article does not do.** It does not treat the two-sided operator, which is [Two-Sided Operators on the N-Degenerate Sector in $M_2(\mathbb{C})$](two-sided-operators-on-the-n-degenerate-sector-in-m2c.html). It does not re-derive the polar decomposition of a singular matrix, which is [The Polar Decomposition from the Two Halves at $n=2$](the-polar-decomposition-from-the-two-halves-at-n-2.html).
 
@@ -20,15 +22,15 @@ The Hermitian adjoint is $A^{\dagger}=\overline{A^{\mathsf T}}$. The Frobenius n
 
 **Boundaries.** The general rank trichotomy is [Introduction to the Operators on the Four Sectors in $M_2(\mathbb{C})$](introduction-to-the-operators-on-the-four-sectors-in-m2c.html). The invertible case is [One-Sided Operators on the N-Regular Sector in $M_2(\mathbb{C})$](one-sided-operators-on-the-n-regular-sector-in-m2c.html). The rank-one projections are [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
-**Letters.** $A$ is the parameter matrix, $u,v$ the two slots, $a$ the singular value, $P,P'$ the rank-one projections, $\Pi$ an idempotent, $\nu$ a nilpotent, $\kappa$ the obliqueness.
+**Letters.** $A$ is the parameter matrix, $u,v$ the two slots, $a$ the singular value, $P,P'$ the rank-one projections, $\Pi$ an idempotent, $\nu$ a nilpotent, $\kappa$ the obliqueness, $\digamma_{\mathrm{scl}}=2Q_t$ the coefficient of the idempotent and $\digamma_{\mathrm{ptc}}=1/(2Q_t)$ the potency.
 
 ## The Two Strata as Matrix Sets
 
 **The regular stratum.** $\Sigma_{01}$ consists of the non-zero complex multiples of non-trivial idempotents:
 $$
-A=c\Pi,\qquad \Pi^2=\Pi,\qquad \Pi\neq0,\mathrm I_2,\qquad c=2Q_t\neq0,\qquad \operatorname{tr}\Pi=1 .
+A=\digamma_{\mathrm{scl}}\Pi,\qquad \Pi^2=\Pi,\qquad \Pi\neq0,\mathrm I_2,\qquad \digamma_{\mathrm{scl}}=2Q_t\neq0,\qquad \operatorname{tr}\Pi=1 .
 $$
-A rank-one idempotent always has trace one, so $c=\operatorname{tr}A$ and $Q_t=\operatorname{tr}A/2$.
+A rank-one idempotent always has trace one, so $\digamma_{\mathrm{scl}}=\operatorname{tr}A$ and $Q_t=\operatorname{tr}A/2$.
 
 **The degenerate stratum.** $\Sigma_{00}$ consists of the non-zero nilpotents:
 $$
@@ -36,7 +38,7 @@ A=\nu,\qquad \nu^2=0,\qquad \nu\neq0 .
 $$
 Every non-zero nilpotent matrix is similar to $\begin{pmatrix}0&1\\0&0\end{pmatrix}$, and its norm vanishes: $\det\nu=0$ and $\operatorname{tr}\nu=0$, so $Q_t=0$ and $B^2=0$.
 
-**The example.** $A=\begin{pmatrix}0&1+2i\\0&0\end{pmatrix}$ has $\det A=0$, $\operatorname{tr}A=0$, and $A^2=0$; it is on $\Sigma_{00}$. The matrix $A=c\Pi$ with $\Pi=\frac{1}{v^{\dagger}u}uv^{\dagger}$ is on $\Sigma_{01}$ for every $c\neq0$.
+**The example.** $A=\begin{pmatrix}0&1+2i\\0&0\end{pmatrix}$ has $\det A=0$, $\operatorname{tr}A=0$, and $A^2=0$; it is on $\Sigma_{00}$. The matrix $A=\digamma_{\mathrm{scl}}\Pi$ with $\Pi=\frac{1}{v^{\dagger}u}uv^{\dagger}$ is on $\Sigma_{01}$ for every $\digamma_{\mathrm{scl}}\neq0$.
 
 ## The Rank-One Decomposition
 
@@ -62,7 +64,7 @@ $$
 \Sigma_{01}\iff v^{\dagger}u\neq0,\qquad \Sigma_{00}\iff v^{\dagger}u=0 .
 $$
 
-**The check.** On $A=\begin{pmatrix}0&1+2i\\0&0\end{pmatrix}$ the decomposition is $u=(1,0)$, $v=(0,1)$, and $v^{\dagger}u=0$, as $\Sigma_{00}$ requires. On the idempotent $A=c\Pi$ with $\Pi=uv^{\dagger}/(v^{\dagger}u)$ the overlap is $v^{\dagger}u$, and $\operatorname{tr}\Pi=1$.
+**The check.** On $A=\begin{pmatrix}0&1+2i\\0&0\end{pmatrix}$ the decomposition is $u=(1,0)$, $v=(0,1)$, and $v^{\dagger}u=0$, as $\Sigma_{00}$ requires. On the idempotent $A=\digamma_{\mathrm{scl}}\Pi$ with $\Pi=uv^{\dagger}/(v^{\dagger}u)$ the overlap is $v^{\dagger}u$, and $\operatorname{tr}\Pi=1$.
 
 ## The Polar Pair
 
@@ -86,13 +88,13 @@ is the whole content: the one-sided operator is a positive scalar times the oper
 
 ## The Closed Form on $\Sigma_{01}$
 
-**The parameters.** Let $A=c\Pi$ with $\Pi^2=\Pi$, $\operatorname{tr}\Pi=1$ and $c\neq0$. Put
+**The parameters.** Let $A=\digamma_{\mathrm{scl}}\Pi$ with $\Pi^2=\Pi$, $\operatorname{tr}\Pi=1$ and $\digamma_{\mathrm{scl}}\neq0$. Put
 $$
 \kappa=\frac{a^2}{\lvert Q_t\rvert^2}=\frac{1}{\lvert v^{\dagger}u\rvert^2}\ge1 .
 $$
 Then
 $$
-a=\lvert Q_t\rvert\sqrt{\kappa},\qquad P=\frac{\Pi\Pi^{\dagger}}{\kappa},\qquad A_H=\lvert Q_t\rvert\sqrt{\kappa}\,P,\qquad A_0=\frac{c}{\lvert c\rvert}\frac{\Pi}{\sqrt{\kappa}} .
+a=\lvert Q_t\rvert\sqrt{\kappa},\qquad P=\frac{\Pi\Pi^{\dagger}}{\kappa},\qquad A_H=\lvert Q_t\rvert\sqrt{\kappa}\,P,\qquad A_0=\frac{\digamma_{\mathrm{scl}}}{\lvert\digamma_{\mathrm{scl}}\rvert}\frac{\Pi}{\sqrt{\kappa}} .
 $$
 Verified on a non-Hermitian idempotent: $a=1.80156$, $\kappa=2.07721$, $\lvert v^{\dagger}u\rvert=1/\sqrt{\kappa}=0.693841$.
 
@@ -114,9 +116,9 @@ A=\vec B\cdot\sigma-i\,\vec A\cdot\sigma,
 $$
 that is $B\cdot\sigma-iA\cdot\sigma$, and $A^2=(|B|^2-|A|^2)\mathrm I_2-2i(A\cdot B)\mathrm I_2=0$.
 
-**The pair.** With $\vec c=\vec A\times\vec B/a^2$, a real unit vector,
+**The pair.** With $\vec n=\vec A\times\vec B/a^2$, a real unit vector,
 $$
-\Pi_+=\frac{\mathrm I_2+\vec c\cdot\sigma}{2},\qquad \Pi_-=\frac{\mathrm I_2-\vec c\cdot\sigma}{2},
+\Pi_+=\frac{\mathrm I_2+\vec n\cdot\sigma}{2},\qquad \Pi_-=\frac{\mathrm I_2-\vec n\cdot\sigma}{2},
 $$
 both Hermitian rank-one projections with $\Pi_++\Pi_-=\mathrm I_2$, $\Pi_+\Pi_-=0$. They satisfy
 $$
@@ -146,16 +148,16 @@ the minimal right ideal of matrices all of whose columns are proportional to $u$
 
 **The spectra.** $L_A=\mathrm I_2\otimes A$ has the eigenvalues of $A$, each twice:
 $$
-\Sigma_{01}:\ \operatorname{spec}L_A=\{c,c,0,0\},\qquad \Sigma_{00}:\ \operatorname{spec}L_A=\{0,0,0,0\}.
+\Sigma_{01}:\ \operatorname{spec}L_A=\{\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0\},\qquad \Sigma_{00}:\ \operatorname{spec}L_A=\{0,0,0,0\}.
 $$
 Verified on both strata with agreement to $10^{-15}$.
 
 **The Jordan types.**
 $$
-\Sigma_{01}:\ L_A\ \text{is diagonalizable, of type}\ \operatorname{diag}(c,c,0,0);\qquad
+\Sigma_{01}:\ L_A\ \text{is diagonalizable, of type}\ \operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0);\qquad
 \Sigma_{00}:\ L_A\ \text{is nilpotent, of type}\ J_2(0)\oplus J_2(0).
 $$
-On $\Sigma_{01}$ the rank of $L_A-c\mathrm I_4$ is $2$, so the geometric multiplicity of $c$ is two. On $\Sigma_{00}$ the ranks of $L_A^k$ are $4,2,0$, so $L_A^2=0$ and the type is $2+2$.
+On $\Sigma_{01}$ the rank of $L_A-\digamma_{\mathrm{scl}}\mathrm I_4$ is $2$, so the geometric multiplicity of $\digamma_{\mathrm{scl}}$ is two. On $\Sigma_{00}$ the ranks of $L_A^k$ are $4,2,0$, so $L_A^2=0$ and the type is $2+2$.
 
 **The operator of a projection.** For an idempotent $\Pi$, $L_\Pi$ is itself idempotent, $L_\Pi^2=L_{\Pi^2}=L_\Pi$, but not Hermitian unless $\Pi$ is. So $L_A$ is $2a$ times a projection of rank two, and the two-sided operator of the same $A$ is a projection of rank one: the one-sided reading keeps the rank of the slot, the two-sided one keeps the rank of the product.
 
@@ -166,7 +168,7 @@ $$
 \exp\left(tL_A\right)=L_{\exp(tA)} .
 $$
 
-**On $\Sigma_{01}$.** With $A=c\Pi$ and $\Pi^2=\Pi$,
+**On $\Sigma_{01}$.** With $A=\digamma_{\mathrm{scl}}\Pi$ and $\Pi^2=\Pi$,
 $$
 \exp(tA)=\mathrm I_2+\left(e^{tc}-1\right)\Pi,\qquad
 \exp\left(tL_A\right)=\mathrm I_4+\left(e^{tc}-1\right)L_\Pi,
@@ -183,13 +185,13 @@ verified exactly. The group is a transvection, and the operator $L_A$ is its inf
 
 ## Worked Examples
 
-**A Hermitian idempotent.** $A=\operatorname{diag}(2,0)$: $\Pi=\operatorname{diag}(1,0)$, $c=2$, $a=1$, $\kappa=1$, $v^{\dagger}u=1$. Then $L_A=\operatorname{diag}(2,2,0,0)$ in the appropriate basis, of rank two, and $\exp(tL_A)=\operatorname{diag}(e^{2t},e^{2t},1,1)$.
+**A Hermitian idempotent.** $A=\operatorname{diag}(2,0)$: $\Pi=\operatorname{diag}(1,0)$, $\digamma_{\mathrm{scl}}=2$, $a=1$, $\kappa=1$, $v^{\dagger}u=1$. Then $L_A=\operatorname{diag}(2,2,0,0)$ in the appropriate basis, of rank two, and $\exp(tL_A)=\operatorname{diag}(e^{2t},e^{2t},1,1)$.
 
 **A non-Hermitian idempotent.** The idempotent of the closed-form section has $\kappa=2.07721>1$, so the two slots are at an angle $\arccos(1/\sqrt\kappa)\approx46.6^{\circ}$.
 
 **The standard nilpotent.** $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$: $L_A$ has rank two and $L_A^2=0$, so its type is $J_2(0)\oplus J_2(0)$, and $\exp(tL_A)=\mathrm I_4+tL_A$.
 
-**A complex scalar multiple.** $A=c\Pi$ with $\Pi$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{tc}-1)L_\Pi$.
+**A complex scalar multiple.** $A=\digamma_{\mathrm{scl}}\Pi$ with $\Pi$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{tc}-1)L_\Pi$.
 
 ## Where $n=2$ Differs
 
@@ -205,9 +207,9 @@ verified exactly. The group is a transvection, and the operator $L_A$ is its inf
 
 On the null cone $\det A=0$, $A\neq0$, the matrix is rank one, $A=2auv^{\dagger}$ with $a=\lVert A\rVert_F/2$, and the overlap $v^{\dagger}u=\operatorname{tr}A/(2a)$ distinguishes the strata: $\Sigma_{01}$ has $v^{\dagger}u\neq0$ and $\Sigma_{00}$ has $v^{\dagger}u=0$. The polar pair is $P=uu^{\dagger}$, $A_H=2auu^{\dagger}$, $A_0=uv^{\dagger}$, and $A=A_HA_0=2aA_0$.
 
-On $\Sigma_{01}$ the matrix is $c\Pi$ with $\Pi$ idempotent, $a=|Q_t|\sqrt\kappa$, $\cos\theta=1/\sqrt\kappa$, and $A_0^2=(Q_t/a)A_0$. On $\Sigma_{00}$ the canonical pair $\Pi_\pm=(\mathrm I_2\pm c\cdot\sigma)/2$ satisfies $\Pi_+A=A$ and $A\Pi_-=A$, with $AA^{\dagger}=4a^2\Pi_+$.
+On $\Sigma_{01}$ the matrix is $\digamma_{\mathrm{scl}}\Pi$ with $\Pi$ idempotent, $a=|Q_t|\sqrt\kappa$, $\cos\theta=1/\sqrt\kappa$, and $A_0^2=(Q_t/a)A_0$. On $\Sigma_{00}$ the canonical pair $\Pi_\pm=(\mathrm I_2\pm \digamma_{\mathrm{scl}}\cdot\sigma)/2$ satisfies $\Pi_+A=A$ and $A\Pi_-=A$, with $AA^{\dagger}=4a^2\Pi_+$.
 
-The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $c,c,0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(c,c,0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{tc}-1)L_\Pi$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.
+The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{tc}-1)L_\Pi$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.
 
 ## Summary of Notation
 
@@ -217,7 +219,7 @@ The one-sided operators have rank $2$, kernel of dimension two, and images the m
 | $u,v$ | the left and right slots |
 | $a=\lVert A\rVert_F/2$ | the non-zero singular value |
 | $P,P'$ | $uu^{\dagger}$ and $vv^{\dagger}$ |
-| $\Pi$ | the idempotent with $A=c\Pi$ on $\Sigma_{01}$ |
+| $\Pi$ | the idempotent with $A=\digamma_{\mathrm{scl}}\Pi$ on $\Sigma_{01}$ |
 | $\nu$ | the nilpotent on $\Sigma_{00}$ |
 | $\kappa=a^2/|Q_t|^2$ | the obliqueness |
 | $\Pi_\pm$ | the canonical Hermitian pair |

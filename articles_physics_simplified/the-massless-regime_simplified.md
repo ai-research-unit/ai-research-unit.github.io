@@ -5,6 +5,8 @@
 
 **Claim.** On the stratum $\Sigma_{01}=\{N=0,\ B^{2}\neq0\}$ — the null cone minus the spectral cone — masslessness is a failure of the *magnitude* and not of the spectrum: the element is a zero divisor with no inverse, no logarithm and no polar decomposition, and it still has two distinct eigenvalues, a unique eigenbasis and a linear set of powers.
 
+**The potency name.** The stratum is the **scaled idempotent** class: $\tilde Q/(2Q_t)$ is an idempotent, and the scale is $2Q_t$.
+
 ## The Load-Bearing Ideas
 
 ### 1. One predicate decides the other
@@ -20,15 +22,15 @@ The stratum is $\mathcal N\setminus\mathcal S$ with $\mathcal N=\Sigma_{01}\sqcu
 | predicate | $N=0$, $B^{2}\neq0$ | the two invariants |
 | cone difference | $\mathcal N\setminus\mathcal S$ | the position among the strata |
 | scalar part | $Q_t\neq0$ on $\mathcal N$ | the eigenvalue sum, half of it |
-| idempotent form | $\kappa\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}\neq0,e_t$ | the direction and the scale |
-| spectrum | $\{\kappa,0\}$, $\kappa\neq0$ | the spectral type |
+| idempotent form | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}\neq0,e_t$ | the direction and the scale |
+| spectrum | $\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$ | the spectral type |
 
-The descriptions are equivalent and each names a different datum; the pair $(\kappa,\tilde\Pi_{\mathrm{id}})$ is determined by the element and the element by the pair, so the correspondence is a bijection and not a parametrisation with a kernel — there is no redundancy in the decomposition of a null element. An element of the stratum is a scaled projector, and the projection is *primitive*: not a sum of two non-zero orthogonal idempotents. Everything that survives below is a consequence of primitivity, and everything that fails is a consequence of the scale being the scale of a null object.
+The descriptions are equivalent and each names a different datum; the pair $(\digamma_{\mathrm{scl}},\tilde\Pi_{\mathrm{id}})$ is determined by the element and the element by the pair, so the correspondence is a bijection and not a parametrisation with a kernel — there is no redundancy in the decomposition of a null element. An element of the stratum is a scaled projector, and the projection is *primitive*: not a sum of two non-zero orthogonal idempotents. Everything that survives below is a consequence of primitivity, and everything that fails is a consequence of the scale being the scale of a null object.
 
 ### 3. The element is a scale times a direction, and the direction is a root of $+1$
 
 $$
-\tilde Q=\kappa\,\tilde\Pi_{\mathrm{id}},\qquad \kappa=2Q_t,\qquad \tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac12\bigl(e_t+\vec\zeta\bigr),\qquad \vec\zeta=\frac{\vec Q}{Q_t},\qquad \vec\zeta^{2}=e_t ,
+\tilde Q=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}},\qquad \digamma_{\mathrm{scl}}=2Q_t,\qquad \tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac12\bigl(e_t+\vec\zeta\bigr),\qquad \vec\zeta=\frac{\vec Q}{Q_t},\qquad \vec\zeta^{2}=e_t ,
 $$
 
 the identity $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$ becoming $\tilde Q^{2}=2Q_t\tilde Q$ after $B^{2}=-Q_t^{2}$, and division by $4Q_t^{2}$ giving idempotence. The idempotent has $\operatorname{Sc}\tilde\Pi_{\mathrm{id}}=\tfrac12$, $N(\tilde\Pi_{\mathrm{id}})=0$ and $B^{2}(\tilde\Pi_{\mathrm{id}})=-\tfrac14$ — trace one and determinant zero in the matrix model.
@@ -37,23 +39,23 @@ The direction is a root of $+1$ and *not* an isotropic vector: $\vec\zeta$ has $
 
 Each null line contains exactly one idempotent, because $(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}})^{2}=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ reduces to $\digamma_{\mathrm{scl}}^{2}=\digamma_{\mathrm{scl}}$, whose solutions are $0$ and $1$; computed, $\digamma_{\mathrm{scl}}=2$ misses idempotence by $1.55$ and $\digamma_{\mathrm{scl}}=i$ by $1.10$. So the stratum carries a *canonical* section of its own projectivisation, $[\tilde Q]\mapsto\tilde Q/(2Q_t)$ — canonical because $Q_t$ is determined by the element and not chosen: the trace normalises what the modulus cannot.
 
-Geometrically the stratum is a $\mathbb{C}^{\times}$-bundle over the primitive idempotents, a smooth affine quadric with two points removed — the quadric $\zeta_x^{2}+\zeta_y^{2}+\zeta_z^{2}=-1$ of complex dimension two, minus the two central roots $\vec\zeta=\pm e_t$, which give $\tilde\Pi_{\mathrm{id}}=e_t$ and $0$; after removing them and multiplying by $\mathbb{C}^{\times}$ the count is $2+1=3$ complex and $4+2=6$ real. The base is the complexified celestial sphere: the Hermitian idempotents are $\vec\zeta=i\vec n$ with $\vec n\in S^{2}$, a two-sphere inside the quadric since $(i\vec n)^{2}=e_t$ for every real unit $\vec n$. The stratum is connected and homogeneous, a single orbit of $\mathbb{C}^{\times}\times\mathbb{B}^{\times}$ acting by scaling and inner automorphisms, so no element is distinguished from another except by the value of $\kappa$, which is fixed by the element; and it lies on the boundary of the group of invertibles, being what a massive element becomes when its mass goes to zero without its momentum going to zero.
+Geometrically the stratum is a $\mathbb{C}^{\times}$-bundle over the primitive idempotents, a smooth affine quadric with two points removed — the quadric $\zeta_x^{2}+\zeta_y^{2}+\zeta_z^{2}=-1$ of complex dimension two, minus the two central roots $\vec\zeta=\pm e_t$, which give $\tilde\Pi_{\mathrm{id}}=e_t$ and $0$; after removing them and multiplying by $\mathbb{C}^{\times}$ the count is $2+1=3$ complex and $4+2=6$ real. The base is the complexified celestial sphere: the Hermitian idempotents are $\vec\zeta=i\vec n$ with $\vec n\in S^{2}$, a two-sphere inside the quadric since $(i\vec n)^{2}=e_t$ for every real unit $\vec n$. The stratum is connected and homogeneous, a single orbit of $\mathbb{C}^{\times}\times\mathbb{B}^{\times}$ acting by scaling and inner automorphisms, so no element is distinguished from another except by the value of $\digamma_{\mathrm{scl}}$, which is fixed by the element; and it lies on the boundary of the group of invertibles, being what a massive element becomes when its mass goes to zero without its momentum going to zero.
 
 ### 4. What survives: the spectral description in full
 
-The spectrum is $\{\kappa,0\}$ with distinct roots, so every spectral object exists and is unique:
+The spectrum is $\{\digamma_{\mathrm{scl}},0\}$ with distinct roots, so every spectral object exists and is unique:
 
 $$
-p_{\tilde Q}(X)=X(X-\kappa),\qquad e_{+}=\tilde\Pi_{\mathrm{id}},\qquad e_{-}=e_t-\tilde\Pi_{\mathrm{id}},\qquad \tilde Q=\kappa\,e_{+}+0\cdot e_{-}.
+p_{\tilde Q}(X)=X(X-\digamma_{\mathrm{scl}}),\qquad e_{+}=\tilde\Pi_{\mathrm{id}},\qquad e_{-}=e_t-\tilde\Pi_{\mathrm{id}},\qquad \tilde Q=\digamma_{\mathrm{scl}}\,e_{+}+0\cdot e_{-}.
 $$
 
 Both spectral idempotents are in the stratum and are orthogonal, so the identity decomposes into two null idempotents, $e_t=\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}'$ with $N=1$ and $N(\tilde\Pi_{\mathrm{id}})=N(\tilde\Pi_{\mathrm{id}}')=0$. The powers are linear in the element,
 
 $$
-\tilde Q^{n}=\kappa^{\,n-1}\tilde Q,\qquad n\geq1,
+\tilde Q^{n}=\digamma_{\mathrm{scl}}^{\,n-1}\tilde Q,\qquad n\geq1,
 $$
 
-checked at $\kappa^{6}$ for $n=7$ to $1.9\times10^{-10}$ and at $n=2$ to $8.9\times10^{-15}$; there is a unique corner form $\operatorname{diag}(\kappa,0)$, four joint eigenvectors, and a four-idempotent centraliser. A zero eigenvalue is *a value*, not a missing mode: it is one eigenvalue of one element, with its own idempotent and its own line in both annihilators, and a count of eigenvalues is a count of spectral data, not of particles.
+checked at $\digamma_{\mathrm{scl}}^{6}$ for $n=7$ to $1.9\times10^{-10}$ and at $n=2$ to $8.9\times10^{-15}$; there is a unique corner form $\operatorname{diag}(\digamma_{\mathrm{scl}},0)$, four joint eigenvectors, and a four-idempotent centraliser. A zero eigenvalue is *a value*, not a missing mode: it is one eigenvalue of one element, with its own idempotent and its own line in both annihilators, and a count of eigenvalues is a count of spectral data, not of particles.
 
 ### 5. What fails: the polar description in full
 
@@ -73,10 +75,10 @@ with $\vec U=\vec Q/B$ and $\vec U^{2}=e_t$; at $\theta=0.3$, $1$, $2$ the gap b
 
 ### 6. Two operators, two kernels, one frozen mode
 
-Both multiplications are $\kappa$ times a projection:
+Both multiplications are $\digamma_{\mathrm{scl}}$ times a projection:
 
 $$
-L_{\tilde Q}^{2}=\kappa L_{\tilde Q},\qquad R_{\tilde Q}^{2}=\kappa R_{\tilde Q},\qquad \operatorname{rank}L_{\tilde Q}=\operatorname{rank}R_{\tilde Q}=2,\qquad \dim\ker L_{\tilde Q}=\dim\ker R_{\tilde Q}=2,
+L_{\tilde Q}^{2}=\digamma_{\mathrm{scl}} L_{\tilde Q},\qquad R_{\tilde Q}^{2}=\digamma_{\mathrm{scl}} R_{\tilde Q},\qquad \operatorname{rank}L_{\tilde Q}=\operatorname{rank}R_{\tilde Q}=2,\qquad \dim\ker L_{\tilde Q}=\dim\ker R_{\tilde Q}=2,
 $$
 
 and the two kernels are *different* planes meeting in one line:
@@ -85,7 +87,7 @@ $$
 \ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad \ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad \ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde\Pi_{\mathrm{id}}' ;
 $$
 
-in the idempotent basis $L_{\tilde Q}/\kappa=\operatorname{diag}(1,1,0,0)$ and $R_{\tilde Q}/\kappa=\operatorname{diag}(1,0,1,0)$. Computed, both ranks are two, the two kernels sum to a three-dimensional space and meet in a line. The element annihilates information, and the two one-sided readings annihilate *different* information; the shared line is the frozen mode.
+in the idempotent basis $L_{\tilde Q}/\digamma_{\mathrm{scl}}=\operatorname{diag}(1,1,0,0)$ and $R_{\tilde Q}/\digamma_{\mathrm{scl}}=\operatorname{diag}(1,0,1,0)$. Computed, both ranks are two, the two kernels sum to a three-dimensional space and meet in a line. The element annihilates information, and the two one-sided readings annihilate *different* information; the shared line is the frozen mode.
 
 ### 7. The material part: the light cone minus its apex
 
@@ -143,8 +145,8 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 ## Five-Sentence Summary
 
 1. On the null cone the norm's vanishing forces $B^{2}=-Q_t^{2}$, so a non-zero scalar part is exactly what keeps the two eigenvalues distinct and the stratum transversal to the spectral cone.
-2. Every element is a non-zero multiple of a primitive idempotent, $\tilde Q=\kappa\tilde\Pi_{\mathrm{id}}$ with $\kappa=2Q_t$, and since each null line holds exactly one idempotent, the trace supplies the normalisation the modulus cannot.
-3. The spectral description survives entire — distinct eigenvalues $\{\kappa,0\}$, two orthogonal null idempotents summing to the identity, and powers linear in the element.
+2. Every element is a non-zero multiple of a primitive idempotent, $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$, and since each null line holds exactly one idempotent, the trace supplies the normalisation the modulus cannot.
+3. The spectral description survives entire — distinct eigenvalues $\{\digamma_{\mathrm{scl}},0\}$, two orthogonal null idempotents summing to the identity, and powers linear in the element.
 4. The polar description fails entire — zero modulus, no inverse, no logarithm, and a flow that leaves the cone at once as $e^{2\theta Q_t}$.
 5. The two one-sided operators are rank-two projections with different kernels meeting in one frozen line, and on the material slice the stratum is the light cone minus its apex, where two null momenta sum to a mass $m^{2}=2E_1E_2(1-\cos\theta)$ belonging to neither.
 
@@ -156,6 +158,6 @@ The massless stratum is where an element loses its magnitude but keeps its spect
 
 - The source table of mathematical articles, most of the interpretation labels I.10.ai–I.10.ar, the detailed null-quadric rulings, the joint-eigenbasis and centraliser computations, and the Summary of Notation and Further Reading.
 
-Kept: the stratum definition and its decomposition with $\Sigma_{00}$; the implication $N=0\Rightarrow B^{2}=-Q_t^{2}$ and the $Q_t\neq0$ equivalence; the eigenvalue-sum and eigenvalue-product argument; the discriminant $4Q_t^{2}$ and the determinant/discriminant contrast; both gradients and the transversality; the dimension counts, openness, density, smoothness, connectedness and apex removal; the boundary as the nilpotent directions; the sixty-element check with $5.2\times10^{-14}$ and $2.0\times10^{-15}$; the five-description table with what each fixes; the bijection and the primitivity consequence; the factorisation with $\kappa=2Q_t$, $\vec\zeta=\vec Q/Q_t$ and $\vec\zeta^{2}=e_t$; the idempotent's $\tfrac12$, $0$ and $-\tfrac14$; the root-of-$+1$ versus isotropic contrast; the uniqueness of the idempotent per line with the $\digamma_{\mathrm{scl}}=2$ and $i$ misses at $1.55$ and $1.10$; the canonical section; the bundle over the quadric with the minus-two-points count and the celestial two-sphere; homogeneity and the boundary-of-invertibles reading; the characteristic polynomial, both spectral idempotents summing to $e_t$, the linear powers with $1.9\times10^{-10}$ and $8.9\times10^{-15}$; the zero-eigenvalue disclaimer; the zero modulus, the no-inverse and no-logarithm identities with $3.4\times10^{-13}$; the flow formula with all three gaps; the survives/fails complement; both operators' squares, ranks and kernels with the Peirce diagonals and the frozen line; the material region with its dimension count and apex; the one-versus-two equation count; the Hermitian projector and celestial sphere; the $\zeta\zeta^{\dagger}$ factorisation with $3\times10^{-15}$ and the phase invariance; the no-helicity argument; the frequencies $2iE$ and $0$ with the ratio $e^{-2\theta_{\mathrm{rpd}}}$; the light-ray summary; the two-null-momentum mass with $7.1\times10^{-15}$; and all six disclaimers.
+Kept: the stratum definition and its decomposition with $\Sigma_{00}$; the implication $N=0\Rightarrow B^{2}=-Q_t^{2}$ and the $Q_t\neq0$ equivalence; the eigenvalue-sum and eigenvalue-product argument; the discriminant $4Q_t^{2}$ and the determinant/discriminant contrast; both gradients and the transversality; the dimension counts, openness, density, smoothness, connectedness and apex removal; the boundary as the nilpotent directions; the sixty-element check with $5.2\times10^{-14}$ and $2.0\times10^{-15}$; the five-description table with what each fixes; the bijection and the primitivity consequence; the factorisation with $\digamma_{\mathrm{scl}}=2Q_t$, $\vec\zeta=\vec Q/Q_t$ and $\vec\zeta^{2}=e_t$; the idempotent's $\tfrac12$, $0$ and $-\tfrac14$; the root-of-$+1$ versus isotropic contrast; the uniqueness of the idempotent per line with the $\digamma_{\mathrm{scl}}=2$ and $i$ misses at $1.55$ and $1.10$; the canonical section; the bundle over the quadric with the minus-two-points count and the celestial two-sphere; homogeneity and the boundary-of-invertibles reading; the characteristic polynomial, both spectral idempotents summing to $e_t$, the linear powers with $1.9\times10^{-10}$ and $8.9\times10^{-15}$; the zero-eigenvalue disclaimer; the zero modulus, the no-inverse and no-logarithm identities with $3.4\times10^{-13}$; the flow formula with all three gaps; the survives/fails complement; both operators' squares, ranks and kernels with the Peirce diagonals and the frozen line; the material region with its dimension count and apex; the one-versus-two equation count; the Hermitian projector and celestial sphere; the $\zeta\zeta^{\dagger}$ factorisation with $3\times10^{-15}$ and the phase invariance; the no-helicity argument; the frequencies $2iE$ and $0$ with the ratio $e^{-2\theta_{\mathrm{rpd}}}$; the light-ray summary; the two-null-momentum mass with $7.1\times10^{-15}$; and all six disclaimers.
 
 *The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

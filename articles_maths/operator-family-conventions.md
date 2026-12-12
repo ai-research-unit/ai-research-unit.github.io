@@ -159,6 +159,8 @@ The change from the Peirce frame to the coefficient frame is written $C_{\Pi}$. 
 
 The first bit records the norm $N$ of *Product and Form Conventions* and the second the square $B^2$ of the vector part, each bit being $1$ when the quantity is non-zero and $0$ when it vanishes. The label is read from left to right in that order.
 
+**The potency names.** Each stratum has a second name, the one that records what its elements are as powers: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent (the elements $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}=2Q_t$), $\Sigma_{10}$ scaled unipotent (the elements $Q_tu$), and $\Sigma_{00}$ nilpotent. The definitions are in *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*The Name: Potent and Apotent*, and the conventions of the two scaled glyphs in *Special Element and Peirce Conventions*, §*The Potent Tag*.
+
 **The label is not an algebra.** No arithmetic is done on the two bits: $\Sigma_{11}$ is not the sum of $\Sigma_{10}$ and $\Sigma_{01}$, and the subscripts are not exponents. A stratum is a name for a domain on which an operator is read, and it is not an index of the operator.
 
 ### $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$

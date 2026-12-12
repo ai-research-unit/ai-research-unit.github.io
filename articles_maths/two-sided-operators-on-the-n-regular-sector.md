@@ -352,7 +352,7 @@ $$
 \qquad
 \mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\,\tilde X\,\tilde Q^{*}.
 $$
-The left factor acts on the left slot of $\tilde X$ and the right factor on the right slot. In the eigenbasis matrix model $\mathsf M^{\tilde Q}$ of *The N-Regular, Spectrally Regular Sector*, §*The Eigenbasis, the Nilpotents, and the Peirce Corners* — not the Pauli model $\mathsf M_2$ of §*Conventions* — the element $\tilde Q$ is the diagonal matrix
+The left factor acts on the left slot of $\tilde X$ and the right factor on the right slot. In the eigenbasis matrix model $\mathsf M^{\tilde Q}$ of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*The Eigenbasis, the Nilpotents, and the Peirce Corners* — not the Pauli model $\mathsf M_2$ of §*Conventions* — the element $\tilde Q$ is the diagonal matrix
 $$
 \Delta=\begin{pmatrix}\lambda_+&0\\0&\lambda_-\end{pmatrix},
 \qquad
@@ -635,9 +635,9 @@ The central phase is invisible in the two-sided operator, as in the regular sect
 
 ### The Fixed Directions
 
-The fixed subspace is $\ker\mathsf N$, of dimension two. Put $\vec c=\vec A\times\vec B/a^2$, so that $\lvert\vec c\rvert=1$, and $X=e_t+i\vec c$.
+The fixed subspace is $\ker\mathsf N$, of dimension two. Put $\vec n=\vec A\times\vec B/a^2$, so that $\lvert\vec n\rvert=1$, and $X=e_t+i\vec n$.
 
-*Proposition.* $\mathrm{Sd}_{\tilde U}$ fixes $\vec A$ and $X$. These two vectors span the fixed subspace. On $\mathbb{B}_{\Phi}$ the fixed null vector is $iX=ie_t-\vec c$.
+*Proposition.* $\mathrm{Sd}_{\tilde U}$ fixes $\vec A$ and $X$. These two vectors span the fixed subspace. On $\mathbb{B}_{\Phi}$ the fixed null vector is $iX=ie_t-\vec n$.
 
 *Proof.* From $\vec A\cdot\vec B=0$ and $\lvert\vec A\rvert=\lvert\vec B\rvert=a$,
 
@@ -649,11 +649,11 @@ $$
 and
 
 $$
-\vec\Pi_{\mathrm{nil}}\vec c=-\vec B+i\vec A,\qquad
-\vec c\vec\Pi_{\mathrm{nil}}^{*}=\vec B+i\vec A.
+\vec\Pi_{\mathrm{nil}}\vec n=-\vec B+i\vec A,\qquad
+\vec n\vec\Pi_{\mathrm{nil}}^{*}=\vec B+i\vec A.
 $$
 
-Hence $\vec\Pi_{\mathrm{nil}} X=\vec\Pi_{\mathrm{nil}}+i\vec\Pi_{\mathrm{nil}}\vec c=0$ and $X\vec\Pi_{\mathrm{nil}}^{*}=\vec\Pi_{\mathrm{nil}}^{*}+i\vec c\vec\Pi_{\mathrm{nil}}^{*}=0$. Therefore
+Hence $\vec\Pi_{\mathrm{nil}} X=\vec\Pi_{\mathrm{nil}}+i\vec\Pi_{\mathrm{nil}}\vec n=0$ and $X\vec\Pi_{\mathrm{nil}}^{*}=\vec\Pi_{\mathrm{nil}}^{*}+i\vec n\vec\Pi_{\mathrm{nil}}^{*}=0$. Therefore
 
 $$
 \mathrm{Sd}_{\tilde U}(\vec A)
@@ -669,7 +669,7 @@ $$
 
 The vector $\vec A$ has zero scalar part and $X$ has scalar part one, so they are independent. Since $\ker\mathsf N$ is two-dimensional, they span it.
 
-The vector $X$ is null, $\langle X\rangle_{\natural}=1-\lvert\vec c\rvert^2=0$, so the fixed line is the null line of the rotation. The vector $\vec A$ is spacelike, of norm $-a^2$.
+The vector $X$ is null, $\langle X\rangle_{\natural}=1-\lvert\vec n\rvert^2=0$, so the fixed line is the null line of the rotation. The vector $\vec A$ is spacelike, of norm $-a^2$.
 
 ### Worked Example on the Wall
 
@@ -759,7 +759,7 @@ The phase is the one factor that the two-sided operator does not see. It is visi
 
 Off the wall the exponential is diagonalisable, with the eigenvalues $e^{t\lambda_i\bar\lambda_j}$, and its determinant is $\exp(4t\lvert Q_t\rvert^{2})$.
 
-On the wall $B^{2}=0$ the element is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ and $\mathrm{Sd}_{\tilde Q}=\lvert Q_t\rvert^{2}\mathrm{Sd}_{e_t+\vec\Pi_{\mathrm{nil}}}$. The exponential is $\exp(t\mathrm{Sd}_{\tilde Q})=e^{t\lvert Q_t\rvert^{2}}\bigl(I+t\lvert Q_t\rvert^{2}\mathsf N+\tfrac{t^{2}\lvert Q_t\rvert^{4}}{2}\mathsf N^{2}\bigr)$, a null rotation with the single eigenvalue $1$. The nilpotent part $\mathsf N=\mathrm{Sd}_{e_t+\vec\Pi_{\mathrm{nil}}}-I=A+B+AB$, with $A=L_{\vec\Pi_{\mathrm{nil}}}$ and $B=R_{\vec\Pi_{\mathrm{nil}}^{*}}$, satisfies $\mathsf N^{2}=2AB$, $\mathsf N^{3}=0$, $\operatorname{rank}\mathsf N=2$ and $\operatorname{rank}\mathsf N^{2}=1$: one Jordan block of size three and one of size one, eigenvalue $\lvert Q_t\rvert^{2}$, determinant $\lvert Q_t\rvert^{8}$. The fixed subspace is two-dimensional, spanned by the spacelike vector $\vec A$ and the null vector $e_t+i\vec c$ with $\vec c=\vec A\times\vec B/a^{2}$. The two spinor slots coalesce into the Jordan chain.
+On the wall $B^{2}=0$ the element is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ and $\mathrm{Sd}_{\tilde Q}=\lvert Q_t\rvert^{2}\mathrm{Sd}_{e_t+\vec\Pi_{\mathrm{nil}}}$. The exponential is $\exp(t\mathrm{Sd}_{\tilde Q})=e^{t\lvert Q_t\rvert^{2}}\bigl(I+t\lvert Q_t\rvert^{2}\mathsf N+\tfrac{t^{2}\lvert Q_t\rvert^{4}}{2}\mathsf N^{2}\bigr)$, a null rotation with the single eigenvalue $1$. The nilpotent part $\mathsf N=\mathrm{Sd}_{e_t+\vec\Pi_{\mathrm{nil}}}-I=A+B+AB$, with $A=L_{\vec\Pi_{\mathrm{nil}}}$ and $B=R_{\vec\Pi_{\mathrm{nil}}^{*}}$, satisfies $\mathsf N^{2}=2AB$, $\mathsf N^{3}=0$, $\operatorname{rank}\mathsf N=2$ and $\operatorname{rank}\mathsf N^{2}=1$: one Jordan block of size three and one of size one, eigenvalue $\lvert Q_t\rvert^{2}$, determinant $\lvert Q_t\rvert^{8}$. The fixed subspace is two-dimensional, spanned by the spacelike vector $\vec A$ and the null vector $e_t+i\vec n$ with $\vec n=\vec A\times\vec B/a^{2}$. The two spinor slots coalesce into the Jordan chain.
 
 ## Summary of Notation
 
@@ -798,7 +798,7 @@ On the wall $B^{2}=0$ the element is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ 
 ## Further Reading
 
 - [One-Sided Operators on the N-Regular Sector](one-sided-operators-on-the-n-regular-sector.html), for the one-sided companion: the left and right multiplications, the sector decomposition and the exchange $\mathbb{B}_{\Phi}\leftrightarrow\mathbb{B}_{\Psi}$ by the phase $i$.
-- [The N-Regular, Spectrally Regular Sector](the-n-regular-spectrally-regular-sector.html), §*The Eigenbasis, the Nilpotents, and the Peirce Corners*, for the basis, the two chiral spinor spaces and the diagonal action of $\tilde Q$.
+- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), §*The Eigenbasis, the Nilpotents, and the Peirce Corners*, for the basis, the two chiral spinor spaces and the diagonal action of $\tilde Q$.
 - [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html), for the general dictionary between the spectral data and the polar angles when the axes do not commute.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the four factors, the modulus, the branch and the domain, and §*The Operator Reading: the Twist*, for the same word read on the spinor module.
 - [The Complete Polar Decomposition and Remarkable Subspaces](the-complete-polar-decomposition-and-remarkable-subspaces.html), §*The Action on the Two Halves*, for the detailed action on the two sectors, the boost matrices and the comparison of the two signs.

@@ -23,6 +23,8 @@ The article reads three objects and their topology: the group, its boundary and 
 
 ## The Partition and the Wall
 
+In the potency vocabulary the wall is $\Sigma_{01}\cup\Sigma_{00}$ and the open region is $\Sigma_{11}\cup\Sigma_{10}$: apotent and scaled unipotent inside the group, scaled idempotent and nilpotent on the cone. The three names of this section, invertible, cone and wall, cut the algebra by $N$ alone; the potency names cut it by $N$ and $B^{2}$ together.
+
 ### The Criterion
 
 The norm that decides invertibility is the general quaternionic bilinear algebraic norm
