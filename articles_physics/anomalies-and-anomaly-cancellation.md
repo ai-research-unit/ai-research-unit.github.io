@@ -39,7 +39,7 @@ F_{r'_t i}=E_i,
 F_{ij}=\epsilon_{\imath\jmath\ell}B_{\imath} ,
 $$
 
-the magnetic sign being the one the field-strength article states explicitly, $F_{j\imath}=\epsilon_{j\imath l}B_l$. The only frame-dependent component is the time one: the algebra is written in the $i r'_t$ frame, where $Q_t=i q'_t$ and $F_{Q_tk}=iE_{\imath}/c$, and dropping the $i/c$ returns the real-time $F_{r'_tk}=E_{\imath}$. All densities below are evaluated in the real-time components. For the non-abelian factor the components are those of the companion article on non-abelian connections,
+the magnetic sign being the one the field-strength article states explicitly, $F_{j\imath}=\epsilon_{j\imath l}B_l$. The only frame-dependent component is the time one: the algebra is written in the $i r'_t$ frame, where $Q_t=i q'_t$ and $F_{Q_tk}=iE_{\imath}$, and dropping the $i$ returns the real-time $F_{r'_tk}=E_{\imath}$. All densities below are evaluated in the real-time components. For the non-abelian factor the components are those of the companion article on non-abelian connections,
 $$
 F_{\imath\jmath}=\frac{\partial\mathcal{A}_{\jmath}}{\partial R_{\imath}}-\frac{\partial\mathcal{A}_{\imath}}{\partial R_{\jmath}}+i\kappa\,[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}],
 \qquad
@@ -51,7 +51,7 @@ $$
 $$
 is the biquaternion carrier, with $\bar e_{\imath}$ the quaternion conjugate of the unit ($\bar e_t=e_t$, $\bar e_{\imath}=-\vec e_{\imath}$). For the abelian factor the carrier is $(\tilde\nabla_\Phi)^{\natural}\tilde A_{\Phi}$ itself; for the non-abelian factor it is a definition read off from the components, since the commutator term is not a derivative of $\mathcal{A}$.
 
-**The invariants.** With the field $\tilde{F}=i\vec E-c\vec B$, the two real invariants of *The Field-Strength Biquaternion and Its Invariants* are $I_1=\vec E^2-c^2\vec B^2$ and $I_2=\vec E\cdot\vec B$, with $\vec B=\mu\vec H$, in the normalization of the instanton article. The reduction formula $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ is inherited unchanged; it is the pairing of the Hermitian sector, and the section *The Traces Involved, and the One That Is Not* keeps it apart from the two traces that compute an anomaly. Throughout, $c=1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and the vacuum value is $1$, and the symbols $SU(3)$, $SU(2)_L$, $\mathrm{U}(1)_Y$, $Y$, $T_3$ are **standard-model notation, not framework objects**, used only where a standard structure is named.
+**The invariants.** With the field $\tilde{F}=i\vec E-\vec B$, the two real invariants of *The Field-Strength Biquaternion and Its Invariants* are $I_1=\vec E^2-\vec B^2$ and $I_2=\vec E\cdot\vec B$, in the normalization of the instanton article. The reduction formula $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ is inherited unchanged; it is the pairing of the Hermitian sector, and the section *The Traces Involved, and the One That Is Not* keeps it apart from the two traces that compute an anomaly. Throughout the Original Planck Units are in force with $h=c_0=1$, no speed of light is printed, and the symbols $SU(3)$, $SU(2)_L$, $\mathrm{U}(1)_Y$, $Y$, $T_3$ are **standard-model notation, not framework objects**, used only where a standard structure is named.
 
 The framework results used here are those of the companion articles:
 
@@ -155,7 +155,7 @@ $$
 
 so the boxed equation with its minus in the lower-index notation *is* the standard equation, with its plus in the upper-index notation. The density $-\frac{e^2}{2\pi^2}I_2$ is the textbook value, and what does not depend on the notation is the physics: the magnitude, the parity, and the proportionality to $I_2$ hold either way, and the overall sign is fixed by the convention that the basis operator calls the value $+1$ right-handed.
 
-**The biquaternion form of the density.** The companion article on instantons computes the same density and finds it a function of $I_2$ alone. Its quoted values are $\frac{2i}{c}I_2$ in the $i r'_t$ frame and $2I_2$ in the Euclidean continuation, for the quarter-density $\frac14\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$; the real-time value here is $2I_2$, and the $i r'_t$ value follows from it by the single factor $i/c$ that the substitution $F_{r'_tk}=iE_{\imath}/c$ contributes — each nonzero term of the contraction carries exactly one time index. The proportionality to $I_2$ is therefore the same statement in the three frames, and it is frame-independent: the anomalous divergence carries the axial current into the framework's own pseudoscalar invariant.
+**The biquaternion form of the density.** The companion article on instantons computes the same density and finds it a function of $I_2$ alone. Its quoted values are $2iI_2$ in the $i r'_t$ frame and $2I_2$ in the Euclidean continuation, for the quarter-density $\frac14\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$; the real-time value here is $2I_2$, and the $i r'_t$ value follows from it by the single factor $i$ that the substitution $F_{r'_tk}=iE_{\imath}$ contributes — each nonzero term of the contraction carries exactly one time index. The proportionality to $I_2$ is therefore the same statement in the three frames, and it is frame-independent: the anomalous divergence carries the axial current into the framework's own pseudoscalar invariant.
 
 Three structural remarks follow. First, the density is a **pseudoscalar** — parity-odd, as $I_2$ is — which is why it can stand on the right-hand side of the divergence of an axial, parity-odd current. Second, it is a **total derivative** in the abelian case,
 
@@ -402,8 +402,8 @@ The framework's **own** structure is anomaly-free identically: the central $\mat
 | $j_{\imath}=\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\,(ie_{\imath}\tilde{Ξ}\vec e_{\mathrm{spt}(\imath)})$, $j_{5\imath}=\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\,(e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\mathrm{spt}(\imath)})$ | Vector and axial currents; the axial current is the basis operator inserted between the frame basis operator and the state, the right multiplier being $\vec e_z\vec e_{\mathrm{spt}(\imath)}$ in that order |
 | $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}\partial j_{5\imath}/\partial R_{\imath}=2m\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}(\tilde{Ξ}\vec e_z)-\dfrac{e^2}{16\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$ | Axial anomaly (ABJ), with the mass term reduced by $i(-i)=+1$; the minus is the lower-index notation, and the divergence is the plain sum, the metric being inside the frame basis operators |
 | $F_{\imath\jmath}=\partial \mathcal{A}_{\jmath}/\partial x_{\imath}-\partial \mathcal{A}_{\imath}/\partial x_{\jmath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, $\kappa=2\pi ϙ$ | Non-abelian field strength, in components |
-| $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$ | Biquaternion field invariants |
-| $\tilde{F}=i\vec E-c\vec B$ | Biquaternion field strength |
+| $I_1=\vec E^2-\vec B^2$, $I_2=\vec E\cdot\vec B$ | Biquaternion field invariants |
+| $\tilde{F}=i\vec E-\vec B$ | Biquaternion field strength |
 | $A_{abc}=\mathrm{Tr}_R[T_a\{T_b,T_c\}]$ | Triangle anomaly coefficient |
 | $\sum_L-\sum_R$ | Left-handed minus right-handed anomaly sum |
 | $T_a$ | $SU(2)$ generators; the symmetrised trace of three vanishes for every representation |
@@ -411,7 +411,6 @@ The framework's **own** structure is anomaly-free identically: the central $\mat
 | $D$, $\mathrm{ind}(D)=n_R-n_L$ | Massless Dirac operator of the pair; representative of $\tilde\nabla_\Phi$ on the state; its index, with $\int d^4r\,\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=2\,\mathrm{ind}(D)$ |
 | $N=\frac{e^2}{32\pi^2}\int d^4r\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, $N_{\mathrm{CS}}=\int d^3r\,J_{\mathrm{CS},r'_t}$ | Topological charge, integral by charge quantisation; $N=\frac{e^2}{16\pi^2}N_{\mathrm{CS}}$ and $\delta Q_5=-2\delta N$ |
 | $SU(3)_c\times SU(2)_L\times \mathrm{U}(1)_Y$ | Standard-model symmetry group (standard notation, not framework objects) |
-| $c=1/\sqrt{\epsilon\mu}$ | Speed of light in the medium; the vacuum value is $1$ |
 | $a,b,c$; ${\imath},\jmath$ | Internal triplet and spacetime indices, both written low; every contraction over them is an explicit sum |
 
 ## Further Reading

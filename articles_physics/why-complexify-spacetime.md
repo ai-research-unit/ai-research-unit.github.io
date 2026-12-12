@@ -52,7 +52,7 @@ which is the ordinary Euclidean quadratic form in the four coordinates. Three co
 2. The wave equation becomes the Laplacian. The d'Alembertian
 
 $$
-\Box_\Phi = -\frac{1}{c_0^2}\frac{\partial^2}{\partial {r'_{t}}^2} + \Delta_\Phi
+\Box_\Phi = -\frac{\partial^2}{\partial {r'_{t}}^2} + \Delta_\Phi
 $$
 
 becomes, with $Q_t=i q'_t$,

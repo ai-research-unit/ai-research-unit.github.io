@@ -47,7 +47,7 @@ $$
 
 with $\omega$ the twist. For the flat radial congruence $\upsilon_{\mathrm{aff}}=r$, $\theta=2/r$ and $d\theta/d\upsilon_{\mathrm{aff}}=-2/r^{2}=-\theta^{2}/2$ exactly, with shear, twist and curvature all zero, so the equation is satisfied by the one term that survives. Raychaudhuri's equation is therefore reachable in the same sense as $\rho$: it is a differential identity among objects the algebra hosts, and it needs the connection but not the manifold's global structure.
 
-What is *not* reachable in this half is surface gravity. The definition $\nabla_{\xi}\xi=\kappa\,\xi$ requires a Killing field $\xi$, and a Killing field is a solution of a differential equation on the whole manifold with a boundary condition at infinity. The algebra cannot supply it, and the frame route can only be handed it. This is the precise sense in which the temperature in the thermodynamics article is transcribed: $\kappa$ is not an algebra object, and even with $\kappa$ in hand the relation $T=\kappa/2\pi$ is a quantum input that no part of this corpus derives.
+What is *not* reachable in this half is surface gravity. The definition $\nabla_{\xi}\xi=\kappa\,\xi$ requires a Killing field $\xi$, and a Killing field is a solution of a differential equation on the whole manifold with a boundary condition at infinity. The algebra cannot supply it, and the frame route can only be handed it. This is the precise sense in which the temperature in the thermodynamics article is transcribed: $\kappa$ is not an algebra object, and even with $\kappa$ in hand the relation $T=\kappa/4\pi^{2}$ is a quantum input that no part of this corpus derives.
 
 ## What the Frame Route Adds: Loci
 
@@ -71,7 +71,7 @@ That last sentence is the sharpest statement this article can make, and it is wo
 
 **The spin structure.** The existence of the spinor field on a manifold is obstructed by the second Stiefel–Whitney class, a topological invariant. It is invisible to a pointwise algebra: two manifolds with the same local algebra and different $w_{2}$ are indistinguishable at every point. The copies globalise to a bundle of algebras wherever the frame bundle is defined, and that bundle, its structure group and its connection are constructed in [The Algebra Bundle over a Curved Base](the-algebra-bundle-over-a-curved-base.html). The class $w_{2}$ is not that bundle's obstruction but the one-sided field's, and [Two Obstructions: the Spin Structure and the Idempotent](two-obstructions-the-spin-structure-and-the-idempotent.html) says which field pays which class.
 
-**Entropy as $A/4$.** The area is reachable, as shown. The coefficient is not. The thermodynamics article fixes it inside general relativity — from $T=\kappa/2\pi$ together with the first law, and then by the dimensional argument and the Euclidean localisation — and it states plainly that no microscopic counting is claimed. That is exactly the position this ledger describes: the coefficient is fixed by inputs the framework does not contain, namely a temperature read off a Killing field and a quantum of action, and the areas it multiplies are integrals of pointwise data.
+**Entropy as $\pi A/2$.** The area is reachable, as shown. The coefficient is not. The thermodynamics article fixes it inside general relativity — from the temperature together with the first law, and then by the dimensional argument and the Euclidean localisation — and it states plainly that no microscopic counting is claimed. That is exactly the position this ledger describes: the coefficient is fixed by inputs the framework does not contain, namely a temperature read off a Killing field and a quantum of action, and the areas it multiplies are integrals of pointwise data.
 
 ## The Ledger
 
@@ -84,8 +84,8 @@ That last sentence is the sharpest statement this article can make, and it is wo
 | the horizon as the locus $\{\mathrm{Re}\,\rho=0\}$ | frame field on a manifold | reachable, not unique |
 | the area $\int\sqrt{\lvert\det\gamma\rvert}$ | frame field on a manifold | reachable |
 | surface gravity $\kappa$ | needs a Killing field | not reachable |
-| $T=\kappa/2\pi$ | quantum input | transcribed |
-| $S=A/4$ | quantum input plus an integral | transcribed |
+| $T=\kappa/4\pi^{2}$ | quantum input | transcribed |
+| $S=\pi A/2$ | quantum input plus an integral | transcribed |
 | event horizon $\partial J_{-}(\mathcal J_{+})$ | global causal structure | out of reach |
 | singularity theorems | global, plus Raychaudhuri | partly reachable |
 | $w_{2}(M)=0$ | topology | out of reach |
@@ -102,7 +102,7 @@ Read together with this page, the two articles give the honest position. The fra
 
 A horizon comes in three layers, and the framework reaches one and a half of them. The pointwise layer — the null normal as a zero divisor, the expansion as a spin coefficient, marginality as $\mathrm{Re}\,\rho=0$, and Raychaudhuri's equation — is reachable, and the identities $\theta=\rho+\bar\rho$ and $d\theta/d\upsilon_{\mathrm{aff}}=-\theta^{2}/2$ were checked on explicit congruences. The layer of loci and integrals is reachable once a frame field is placed on a manifold: the horizon is writable as a locus and its area as a Gram-determinant integral, though the locus is not unique and cannot be identified with a causal boundary. The global layer — the event horizon, causal structure, singularity theorems, the spin-structure obstruction — is not reachable at any effort, because it quantifies over curves and over the manifold's topology rather than over the tangent space at a point.
 
-Surface gravity and the two thermodynamic coefficients sit between the layers and belong to neither. $\kappa$ needs a Killing field, and $T=\kappa/2\pi$ and $S=A/4$ need a quantum of action. The framework hosts the surface and the area; it transcribes the temperature and the entropy. That is the honest ledger, and stating it is the whole purpose of this article.
+Surface gravity and the two thermodynamic coefficients sit between the layers and belong to neither. $\kappa$ needs a Killing field, and the split of the first law's area coefficient between $T$ and $S$ needs a quantum of action — in these units $\hbar=\frac{1}{2\pi}$, which is what turns $\kappa/2\pi$ into $\kappa/4\pi^{2}$ and $A/4$ into $\pi A/2$, while leaving their product $\kappa\,dA/(8\pi)$ untouched. The framework hosts the surface and the area; it transcribes the temperature and the entropy. That is the honest ledger, and stating it is the whole purpose of this article.
 
 ## Further Reading
 

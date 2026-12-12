@@ -45,7 +45,7 @@ $$
 \boxed{\;\frac{\partial v_{\Phi,\jmath}}{\partial R_{\imath}}+\frac{\partial v_{\Phi,\imath}}{\partial R_{\jmath}}=0\;}
 $$
 
-This is symmetric in the pair $(\imath,\jmath)$, so it is ten equations on four functions. It is the Killing equation for the velocity field, and its solutions are the unit Killing fields of the flat frame: the ten equations are not ten independent conditions on four functions, because the normalisation $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ and the integrability identities cut them down, and the flatness of the frame is what makes the surviving solutions few.
+This is symmetric in the pair $(\imath,\jmath)$, so it is ten equations on four functions. It is the Killing equation for the velocity field, and its solutions are the unit Killing fields of the flat frame: the ten equations are not ten independent conditions on four functions, because the normalisation $\langle\tilde V_\Phi\rangle_{\natural}=-1$ and the integrability identities cut them down, and the flatness of the frame is what makes the surviving solutions few.
 
 The letters. $R_{\imath}$ runs over $r'_t$ and the three $r_{\imath}$. The derivative is the algebra's own, $\partial/\partial R_t=-i\,\partial/\partial r'_t$ on the material sector and $\partial/\partial R_{\imath}=\partial/\partial r_{\imath}$, exactly as The Dirac Equation in Biquaternionic Polar Variables uses it. No Christoffel symbol appears, and none is needed: the frame is flat, the metric is $\delta_{\imath\jmath}$, and the index is a label of a direction. The curved-spacetime bookkeeping is the subject of [Curved-Spacetime KMS and Modular Flow](curved-spacetime-kms-and-modular-flow.html), and this article stays in the flat frame on purpose.
 
@@ -103,7 +103,7 @@ which follows from the $(t,\upsilon_{\mathrm{rnd}})$ entry $-i\partial_{r'_t}(\g
 
 Vorticity is free. The condition constrains the symmetric part of the gradient and says nothing about the antisymmetric part. With $\gamma$ held constant a flow can be rigid and vortical at once, and the rigid rotation of classical fluid physics is the example: for $\vec v=\Omega\,\vec e_z\times\vec r$ and constant $\gamma$, the conditions (b) hold because $\partial_x(\gamma v_y)=\gamma\Omega$ and $\partial_y(\gamma v_x)=-\gamma\Omega$ sum to zero, and (a) and (c) hold because nothing depends on time and $\gamma$ does not vary.
 
-But a rotation cannot hold $\gamma$ constant, so the relativistic rigid rotation is not rigid. The unit norm $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ forces $\gamma=1/\sqrt{1-\Omega^{2}r^{2}/c^{2}}=\cosh\theta_{\mathrm{rap}}$ for the rotating flow, and that $\gamma$ varies with the radius. Then the diagonal entries of (b) fail, $\partial_x(\gamma v_x)=-\Omega y\,\partial_x\gamma\ne0$, and (c) fails too whenever the flow is stationary: with $\partial_{r'_t}=0$ it forces $\partial_{r_k}\gamma=0$. Two independent entries of the condition are therefore violated, not one. A relativistic rigid rotation is *accelerating* — the centripetal acceleration is real — and the classical rigid body is a non-relativistic artefact that the unit norm excludes.
+But a rotation cannot hold $\gamma$ constant, so the relativistic rigid rotation is not rigid. The unit norm $\langle\tilde V_\Phi\rangle_{\natural}=-1$ forces $\gamma=1/\sqrt{1-\Omega^{2}r^{2}/c^{2}}=\cosh\theta_{\mathrm{rap}}$ for the rotating flow, and that $\gamma$ varies with the radius. Then the diagonal entries of (b) fail, $\partial_x(\gamma v_x)=-\Omega y\,\partial_x\gamma\ne0$, and (c) fails too whenever the flow is stationary: with $\partial_{r'_t}=0$ it forces $\partial_{r_k}\gamma=0$. Two independent entries of the condition are therefore violated, not one. A relativistic rigid rotation is *accelerating* — the centripetal acceleration is real — and the classical rigid body is a non-relativistic artefact that the unit norm excludes.
 
 What survives globally is uniform translation. With $\gamma$ and $\vec u_{\mathrm{rap}}$ constant the three conditions hold identically, and the only global rigid flow in the flat frame is a flow of inertial observers. Every other flow is rigid at most pointwise, which is exactly the sense in which the equilibrium is *local*.
 
@@ -291,7 +291,7 @@ The verdict on the gate is that a local temperature is available, and that the p
 | $\partial/\partial R_t=-i\,\partial/\partial r'_t$ | The derivative on the material sector |
 | $v_{\Phi,\imath}$ | Component spelling of the velocity element, index low |
 | $v_{\Phi,t}=ic\gamma$, $v_{\Phi,k}=\gamma v_{\imath}$ | The two families of components |
-| $\tilde V_{\Phi}$ | The velocity as an element, with $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
+| $\tilde V_{\Phi}$ | The velocity as an element, with $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $\theta_{\mathrm{rap}}$ | Rapidity |
 | $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor |
 | $\vec u_{\mathrm{rap}}$ | Unit vector of the flow's axis; the direction of the fluid's velocity |

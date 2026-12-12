@@ -588,7 +588,7 @@ The field translation current is the canonical energy–momentum, $-\partial T_{
 | $\mathrm{Lag} = -m\sqrt{1-\vec v^{2}}$ | Free-particle Lagrangian |
 | $\tilde R_\Phi = i r'_{t}\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position, in $\mathbb{B}_{\Phi}$ |
 | $\tilde{R}_{\Phi,0}\in\mathbb{B}_{\Phi}$ | Constant translation (displacement) |
-| $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity, $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -c^2$ |
+| $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity, $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -1$ |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p_\Phi$ | Four-momentum, Noether charge of translation; real energy and momentum, so in $\mathbb{B}_{\Phi}$ |
 | $\tilde{\mathcal F}_{\mathrm{frc},a} = d\tilde{P}_{\Phi,a}/d\tau_a$ | Four-force (proper-time derivative; not summable) |
 | $\tilde{Ξ} = \xi_{\mathrm{scl}}\,e_t\in\mathbb{B}_{C}$ | Complex biquaternion scalar field |

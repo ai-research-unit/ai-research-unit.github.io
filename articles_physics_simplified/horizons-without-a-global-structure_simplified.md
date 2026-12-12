@@ -23,7 +23,7 @@ At each point of the manifold the tangent space is a copy of $\mathbb{B}_{\Phi}$
 
 ### 4. What is out of reach, and why
 
-Causal structure is not available at any level: the frame route gives geodesics, and geodesics are the raw material of causality, but the causal relation requires knowing which curves are timelike everywhere and comparing their endpoints, which is a statement about the whole manifold. The event horizon as a boundary is a special case, and it is why the framework cannot distinguish an apparent horizon from an event horizon. Singularity theorems are partly reachable: the local ingredient, Raychaudhuri's equation, is reachable, but the theorems also need global assumptions — a trapped surface, a causality condition, an energy condition integrated along a congruence. The spin structure is out of reach: the existence of the spinor field on a manifold is obstructed by the second Stiefel–Whitney class, a topological invariant invisible to a pointwise algebra, since two manifolds with the same local algebra and different topology differ exactly there. Entropy as $A/4$ is out of reach in its coefficient: the area is reachable, but the coefficient is fixed inside general relativity from $T=\kappa/2\pi$ together with the first law, and then by the dimensional argument.
+Causal structure is not available at any level: the frame route gives geodesics, and geodesics are the raw material of causality, but the causal relation requires knowing which curves are timelike everywhere and comparing their endpoints, which is a statement about the whole manifold. The event horizon as a boundary is a special case, and it is why the framework cannot distinguish an apparent horizon from an event horizon. Singularity theorems are partly reachable: the local ingredient, Raychaudhuri's equation, is reachable, but the theorems also need global assumptions — a trapped surface, a causality condition, an energy condition integrated along a congruence. The spin structure is out of reach: the existence of the spinor field on a manifold is obstructed by the second Stiefel–Whitney class, a topological invariant invisible to a pointwise algebra, since two manifolds with the same local algebra and different topology differ exactly there. Entropy as $A/4$ is out of reach in its coefficient: the area is reachable, but the coefficient is fixed inside general relativity from $T=\kappa/4\pi^{2}$ together with the first law, and then by the dimensional argument.
 
 ### 5. The ledger, and what the thermodynamics article is evidence for
 
@@ -36,8 +36,8 @@ Causal structure is not available at any level: the frame route gives geodesics,
 | the horizon as the locus $\{\mathrm{Re}\,\rho=0\}$ | frame field on a manifold | reachable, not unique |
 | the area $\int\sqrt{\lvert\det\gamma\rvert}$ | frame field on a manifold | reachable |
 | surface gravity $\kappa$ | needs a Killing field | not reachable |
-| $T=\kappa/2\pi$ | quantum input | transcribed |
-| $S=A/4$ | quantum input plus an integral | transcribed |
+| $T=\kappa/4\pi^{2}$ | quantum input | transcribed |
+| $S=\pi A/2$ | quantum input plus an integral | transcribed |
 | event horizon $\partial J_{-}(\mathcal J_{+})$ | global causal structure | out of reach |
 | singularity theorems | global, plus Raychaudhuri | partly reachable |
 | $w_2(M)=0$ | topology | out of reach |
@@ -46,14 +46,14 @@ The table's shape is the article's result: the entries the framework reaches are
 
 ## What the Article Does Not Claim
 
-It does not claim horizons are outside the algebra: the pointwise half is native or hosted. It does not claim the locus $\{\mathrm{Re}\,\rho=0\}$ is *the* horizon: it is not identified. It does not claim causal structure, event horizons or singularity theorems are reachable. It does not claim the spin structure is available: it is obstructed by $w_2(M)$. It does not claim $S=A/4$ is derived: only the area is. It does not claim surface gravity is reachable: it needs a Killing field. It does not claim the thermodynamics article is a derivation of black-hole thermodynamics.
+It does not claim horizons are outside the algebra: the pointwise half is native or hosted. It does not claim the locus $\{\mathrm{Re}\,\rho=0\}$ is *the* horizon: it is not identified. It does not claim causal structure, event horizons or singularity theorems are reachable. It does not claim the spin structure is available: it is obstructed by $w_2(M)$. It does not claim $S=\pi A/2$ is derived: only the area is. It does not claim surface gravity is reachable: it needs a Killing field. It does not claim the thermodynamics article is a derivation of black-hole thermodynamics.
 
 ## Five-Sentence Summary
 
 1. Three things are called a horizon, and only for stationary black holes do they coincide.
 2. The algebra reaches the pointwise half: expansion as a spin coefficient, marginality as $\mathrm{Re}\,\rho=0$, and Raychaudhuri's equation, exact on the flat radial congruence at $\theta=2/r$.
 3. A frame field on a manifold adds the locus and the area, but not the selection of which surface is the horizon.
-4. Causal structure, event horizons, singularity theorems, the spin structure and the $A/4$ coefficient are out of reach, each for a reason of scope rather than of algebra; and the bundle of algebras over the base, with its structure group and connection, is not constructed.
+4. Causal structure, event horizons, singularity theorems, the spin structure and the $\pi A/2$ coefficient are out of reach, each for a reason of scope rather than of algebra; and the bundle of algebras over the base, with its structure group and connection, is not constructed.
 5. The framework hosts the local half of horizon physics and none of its global half, and the thermodynamics article is evidence of hosting, not of derivation.
 
 ## One-Sentence Version

@@ -60,17 +60,17 @@ $$
 t'_{\mathrm{ret}} = t' - \frac{\left|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \vec r_q(t'_{\mathrm{ret}})\right|}{c} ,
 $$
 
-Writing $h(s) = s + |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \vec r_q(s)|/c - t'$, the parameter $s$ being the emission clock along the worldline (so that $d\vec r_q/ds = \vec v$), one has $\frac{dh}{ds}(s) = 1 - \vec u_R\cdot\vec v/c$, so the delta function contributes the Jacobian
+Writing $h(s) = s + |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \vec r_q(s)|/c - t'$, the parameter $s$ being the emission clock along the worldline (so that $d\vec r_q/ds = \vec v$), one has $\frac{dh}{ds}(s) = 1 - \vec u_R\cdot\vec v$, so the delta function contributes the Jacobian
 
 $$
 \delta\!\left(t' - \frac{|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \vec r_q(s)|}{c} - s\right)
-= \frac{1}{1 - \vec u_R\cdot\vec v/c}\,\delta(s - t'_{\mathrm{ret}}).
+= \frac{1}{1 - \vec u_R\cdot\vec v}\,\delta(s - t'_{\mathrm{ret}}).
 $$
 
 Collecting the pieces, the retarded solution is the **Liénard–Wiechert potential**
 
 $$
-\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi}\,\frac{i\,e_t + \vec v(t'_{\mathrm{ret}})}{R - \vec R\cdot\vec v/c},
+\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi}\,\frac{i\,e_t + \vec v(t'_{\mathrm{ret}})}{R - \vec R\cdot\vec v},
 $$
 
 where from here on all source quantities are understood to be evaluated at the retarded clock, and
@@ -111,16 +111,16 @@ $$
 with biquaternion norms
 
 $$
-\langle\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}\rangle_{\natural} = -c^2 + \vec v^2 = -c^2(1 - \tanh^{2}\theta_{\mathrm{rap}}) = -c^2\operatorname{sech}^{2}\theta_{\mathrm{rap}} = -\frac{c^2}{\cosh^{2}\theta_{\mathrm{rap}}},
+\langle\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}\rangle_{\natural} = -1 + \vec v^2 = -c^2(1 - \tanh^{2}\theta_{\mathrm{rap}}) = -c^2\operatorname{sech}^{2}\theta_{\mathrm{rap}} = -\frac{c^2}{\cosh^{2}\theta_{\mathrm{rap}}},
 \qquad
-\langle\tilde{V}_{\Phi}\rangle_{\natural} = \cosh^{2}\theta_{\mathrm{rap}}\,\langle\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}\rangle_{\natural} = -c^2 ,
+\langle\tilde{V}_{\Phi}\rangle_{\natural} = \cosh^{2}\theta_{\mathrm{rap}}\,\langle\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}\rangle_{\natural} = -1 ,
 \qquad \cosh\theta_{\mathrm{rap}} = \frac{1}{\sqrt{1 - \tanh^{2}\theta_{\mathrm{rap}}}} = \cosh\theta_{\mathrm{rap}} .
 $$
 
-The four-velocity $\tilde{V}_{\Phi}$ carries the standard invariant $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ of the companion article on $\mathbb{B}_{\Phi}$. The retarded separation and the four-velocity together determine the potential through a single scalar:
+The four-velocity $\tilde{V}_{\Phi}$ carries the standard invariant $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ of the companion article on $\mathbb{B}_{\Phi}$. The retarded separation and the four-velocity together determine the potential through a single scalar:
 
 $$
-D \equiv R - \vec R\cdot\vec v/c = R\left(1 - \vec u_R\cdot\vec v/c\right) = R\kappa, \qquad \kappa \equiv 1 - \vec u_R\cdot\vec v/c.
+D \equiv R - \vec R\cdot\vec v = R\left(1 - \vec u_R\cdot\vec v\right) = R\kappa, \qquad \kappa \equiv 1 - \vec u_R\cdot\vec v.
 $$
 
 The scalar part of the biquaternion product $(\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}})(iR\,e_t+\vec R)^{\natural}$ computes directly. Using $(iR\,e_t+\vec R)^{\natural} = iR\,e_t - \vec R$ and the rule that the scalar part of a product of two biquaternions is $A_0B_0 - \vec A\cdot\vec B$,
@@ -156,7 +156,7 @@ $$
 \vec A = \frac{\mu ϙ\,\vec v}{4\pi D} = \frac{\vec v}{c^2}\,\xi_{\mathrm{scp}} .
 $$
 
-The relation $\vec A = (\vec v/c^2)\xi_{\mathrm{scp}}$ is the standard one and uses $\epsilon\mu c^2 = 1$. The potential is thus a **single biquaternion built from two elements of $\mathbb{B}_{\Phi}$**, one null ($iR\,e_t+\vec R$) and one timelike ($\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$), with the invariant denominator $D$ that measures their biquaternion pairing. In covariant language this is the familiar statement that the four-potential is proportional to the four-velocity divided by the invariant $\tilde V_{\Phi}\cdot R$; the biquaternion form makes the pairing explicit as the scalar part of a biquaternion product.
+The relation $\vec A = (\vec v^2)\xi_{\mathrm{scp}}$ is the standard one and uses $\epsilon\mu c^2 = 1$. The potential is thus a **single biquaternion built from two elements of $\mathbb{B}_{\Phi}$**, one null ($iR\,e_t+\vec R$) and one timelike ($\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$), with the invariant denominator $D$ that measures their biquaternion pairing. In covariant language this is the familiar statement that the four-potential is proportional to the four-velocity divided by the invariant $\tilde V_{\Phi}\cdot R$; the biquaternion form makes the pairing explicit as the scalar part of a biquaternion product.
 
 ## The Spinor Square Root and the Invariant Retarded Distance
 
@@ -167,22 +167,22 @@ Every zero divisor factorises, and the source's spinor treatment of the retarded
 $$
 \zeta = -i\,\mathrm{Sc}\!\left(\frac{\tilde{V}_{\Phi}}{ic}\,(iR\,e_t+\vec R)^{\natural}\right),
 \qquad
-\frac{\tilde{V}_{\Phi}}{ic} = \cosh\theta_{\mathrm{rap}}\left(e_t - i\vec v/c\right),
+\frac{\tilde{V}_{\Phi}}{ic} = \cosh\theta_{\mathrm{rap}}\left(e_t - i\vec v\right),
 $$
 
 where $\tilde{V}_{\Phi}/(ic)$ is the four-velocity reduced to unit biquaternion norm. In the $i r'_t$ convention, with $(iR\,e_t+\vec R)^{\natural} = iR\,e_t - \vec R$ and the scalar part of a product equal to $A_0B_0 - \vec A\cdot\vec B$,
 
 $$
 \mathrm{Sc}\!\left(\frac{\tilde{V}_{\Phi}}{ic}\,(iR\,e_t+\vec R)^{\natural}\right)
-= \cosh\theta_{\mathrm{rap}}\,(iR) - (-i\cosh\theta_{\mathrm{rap}}\vec v/c)\cdot(-\vec R)
-= i\cosh\theta_{\mathrm{rap}}\left(R - \vec R\cdot\vec v/c\right)
+= \cosh\theta_{\mathrm{rap}}\,(iR) - (-i\cosh\theta_{\mathrm{rap}}\vec v)\cdot(-\vec R)
+= i\cosh\theta_{\mathrm{rap}}\left(R - \vec R\cdot\vec v\right)
 = i\cosh\theta_{\mathrm{rap}} D ,
 $$
 
 so that
 
 $$
-\zeta = \cosh\theta_{\mathrm{rap}} D = \cosh\theta_{\mathrm{rap}} R\left(1 - \vec u_R\cdot\vec v/c\right).
+\zeta = \cosh\theta_{\mathrm{rap}} D = \cosh\theta_{\mathrm{rap}} R\left(1 - \vec u_R\cdot\vec v\right).
 $$
 
 The source's retarded distance is therefore the article's denominator $D$ multiplied by $\cosh\theta_{\mathrm{rap}}$. Because $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}\,\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$, the Liénard–Wiechert potential of the previous section collapses to
@@ -203,7 +203,7 @@ B = \cosh\tfrac{\theta_{\mathrm{rap}}}{2}\,e_t - i\sinh\tfrac{\theta_{\mathrm{ra
 B_{+} = B,
 $$
 
-with rapidity $\theta_{\mathrm{rap}}$ fixed by $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$ and $\vec u_{\mathrm{rap}} = (\vec v/c)/\lvert\vec v/c\rvert$. The spinor is bireal — fixed by Hermitian conjugation — and that is exactly what makes $B^2 = BB^+$: the square root of the four-velocity and the spinor decomposition of the four-velocity are the same operation. In these variables the potential reads
+with rapidity $\theta_{\mathrm{rap}}$ fixed by $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$ and $\vec u_{\mathrm{rap}} = (\vec v)/\lvert\vec v\rvert$. The spinor is bireal — fixed by Hermitian conjugation — and that is exactly what makes $B^2 = BB^+$: the square root of the four-velocity and the spinor decomposition of the four-velocity are the same operation. In these variables the potential reads
 
 $$
 \tilde{A}_{\Phi} = \frac{i\mu ϙ c}{4\pi\zeta}\,B^2 ,
@@ -241,7 +241,7 @@ $$
 \mathrm{Sc}\!\left(\frac{d\tilde{V}_{\Phi}}{d\tau}\,\tilde{V}_{\Phi}^{\natural}\right) = 0 ,
 $$
 
-which is the biquaternion statement that a four-acceleration is orthogonal to its worldline. The same conjugation makes the orthogonality immediate and fixes $\vec a$ as the acceleration in the instantaneous rest frame: at $\vec v/c = 0$ the spinor is the identity and the relation reads $d\tilde{V}_{\Phi}/d\tau = \vec a$. The source prints its own acceleration relation with a minus, $d^2Z/d{t'_{\mathrm{ret}}}^2 = -B\vec aB^+$; the minus is carried by its normalization of the position variable, since the corpus four-velocity and the source's differ by the constant factor $ic$, and the sign above is the one that reduces to the rest-frame acceleration at vanishing velocity.
+which is the biquaternion statement that a four-acceleration is orthogonal to its worldline. The same conjugation makes the orthogonality immediate and fixes $\vec a$ as the acceleration in the instantaneous rest frame: at $\vec v = 0$ the spinor is the identity and the relation reads $d\tilde{V}_{\Phi}/d\tau = \vec a$. The source prints its own acceleration relation with a minus, $d^2Z/d{t'_{\mathrm{ret}}}^2 = -B\vec aB^+$; the minus is carried by its normalization of the position variable, since the corpus four-velocity and the source's differ by the constant factor $ic$, and the sign above is the one that reduces to the rest-frame acceleration at vanishing velocity.
 
 These are the source's formulas, transcribed into the conventions of this article and checked component by component; no statement of the earlier sections changes. The spinor square root introduced here is the same decomposition that underlies Weiss's independent route to the Lorentz–Dirac equation in the radiation-reaction section below.
 
@@ -266,13 +266,13 @@ with
 
 $$
 \boxed{\;\vec E_v = \frac{ϙ}{4\pi\epsilon}\,
-\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R - \vec v/c\right)}{\kappa^3 R^2},
+\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R - \vec v\right)}{\kappa^3 R^2},
 \qquad
 \vec E_a = \frac{ϙ}{4\pi\epsilon c}\,
-\frac{\vec u_R\times\left[\left(\vec u_R - \vec v/c\right)\times\,\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}\right]}{\kappa^3 R}\;}
+\frac{\vec u_R\times\left[\left(\vec u_R - \vec v\right)\times\,\frac{d(\vec v)}{dt'_{\mathrm{ret}}}\right]}{\kappa^3 R}\;}
 $$
 
-Here the derivative is $\frac{d}{dt'_{\mathrm{ret}}}$, against the **retarded clock** $t'_{\mathrm{ret}}=t'-R/c$, and every source quantity is evaluated at $t'_{\mathrm{ret}}$. This derivative convention matters, and it is the one for which the formulas above are correct; the alternative of differentiating against the observer's clock $t'$ rescales $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}$ by the factor $\kappa = dt'/dt'_{\mathrm{ret}}$ and moves a power of $\kappa$ between the two display formulas. We use the retarded clock throughout.
+Here the derivative is $\frac{d}{dt'_{\mathrm{ret}}}$, against the **retarded clock** $t'_{\mathrm{ret}}=t'-R/c$, and every source quantity is evaluated at $t'_{\mathrm{ret}}$. This derivative convention matters, and it is the one for which the formulas above are correct; the alternative of differentiating against the observer's clock $t'$ rescales $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}$ by the factor $\kappa = dt'/dt'_{\mathrm{ret}}$ and moves a power of $\kappa$ between the two display formulas. We use the retarded clock throughout.
 
 In biquaternion form the field strength splits in the same way,
 
@@ -290,13 +290,13 @@ with $\vec H_{v,a} = \vec B_{v,a}/\mu$. Both parts are pure-vector biquaternions
 
 The field $\tilde{F}_v$ depends only on the position and velocity of the charge at the retarded clock, not on its acceleration. It falls as $1/R^2$, exactly as a static field does, and it is the field that is "carried along" by the charge.
 
-The factor $\operatorname{sech}^{2}\theta_{\mathrm{rap}}=1-\tanh^{2}\theta_{\mathrm{rap}}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ makes $\vec E_v$ a **contracted** Coulomb field: at $\vec v/c = 0$ it reduces to the ordinary Coulomb field
+The factor $\operatorname{sech}^{2}\theta_{\mathrm{rap}}=1-\tanh^{2}\theta_{\mathrm{rap}}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ makes $\vec E_v$ a **contracted** Coulomb field: at $\vec v = 0$ it reduces to the ordinary Coulomb field
 
 $$
-\vec E_v \;\xrightarrow{\ \vec v/c=0\ }\; \frac{ϙ}{4\pi\epsilon}\frac{\vec u_R}{R^2},
+\vec E_v \;\xrightarrow{\ \vec v=0\ }\; \frac{ϙ}{4\pi\epsilon}\frac{\vec u_R}{R^2},
 $$
 
-in agreement with the static solution of the Maxwell article, and in general the $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ factor and the replacement $\vec u_R\to\vec u_R-\vec v/c$ are precisely the Lorentz contraction of the Coulomb field in the direction of motion. The magnetic field is the accompanying $\vec u_R\times\vec E_v$; the whole structure is the boosted static field of the charge.
+in agreement with the static solution of the Maxwell article, and in general the $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ factor and the replacement $\vec u_R\to\vec u_R-\vec v$ are precisely the Lorentz contraction of the Coulomb field in the direction of motion. The magnetic field is the accompanying $\vec u_R\times\vec E_v$; the whole structure is the boosted static field of the charge.
 
 The velocity field is **not** a radiation field, and in the language of the companion article on invariants it is not null. Because $\vec B_v = \vec u_R\times\vec E_v$, the second invariant vanishes identically,
 
@@ -314,7 +314,7 @@ $$
 
 The biquaternion norm of $\tilde{F}_v$ is therefore nonzero, $\langle\tilde{F}_v\rangle_{\natural} = -\epsilon(I_{1,v} + 2ic\,I_{2,v}) = -\epsilon I_{1,v} \neq 0$, and $\tilde{F}_v$ is not a zero divisor. In the classification of the invariants article it is a field of **electric type**: there is a frame (the rest frame of the charge) in which the magnetic field vanishes and the field is purely electric. This is the algebraic statement that the velocity field is bound to the charge: at any event it can be reduced to a purely electric Coulomb field by passing to the instantaneous rest frame of the charge.
 
-Two special cases are worth recording, because they are exactly the content of the two downstream exercises. When the charge moves with constant velocity, $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}} = 0$ and $\tilde{F} = \tilde{F}_v$ alone: this is the field of a uniformly moving charge, the subject of *Exercise: The Electromagnetic Field of a Uniformly Moving Charge*. The result is the Heaviside ellipsoid field, obtained here either by specialising the Liénard–Wiechert formulas or, equivalently, by applying the boost rotor $\tilde U$ of the Maxwell article to the Coulomb field of the charge at rest. When the charge accelerates but the observation is made in the far zone, the $1/R^2$ velocity field is negligible compared with the $1/R$ acceleration field, and the radiation field alone survives.
+Two special cases are worth recording, because they are exactly the content of the two downstream exercises. When the charge moves with constant velocity, $\frac{d(\vec v)}{dt'_{\mathrm{ret}}} = 0$ and $\tilde{F} = \tilde{F}_v$ alone: this is the field of a uniformly moving charge, the subject of *Exercise: The Electromagnetic Field of a Uniformly Moving Charge*. The result is the Heaviside ellipsoid field, obtained here either by specialising the Liénard–Wiechert formulas or, equivalently, by applying the boost rotor $\tilde U$ of the Maxwell article to the Coulomb field of the charge at rest. When the charge accelerates but the observation is made in the far zone, the $1/R^2$ velocity field is negligible compared with the $1/R$ acceleration field, and the radiation field alone survives.
 
 ## The Acceleration Field as the Radiation Field
 
@@ -385,10 +385,10 @@ The power crossing a large sphere per unit solid angle, per unit of the observer
 $$
 \boxed{\;\frac{dP}{d\Omega} = R^2\,\vec S_a\cdot\vec u_R
 = \frac{ϙ^2}{16\pi^2\epsilon c}\,
-\frac{\left|\vec u_R\times\left[\left(\vec u_R-\vec v/c\right)\times\,\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}\right]\right|^2}{\kappa^6}\;}
+\frac{\left|\vec u_R\times\left[\left(\vec u_R-\vec v\right)\times\,\frac{d(\vec v)}{dt'_{\mathrm{ret}}}\right]\right|^2}{\kappa^6}\;}
 $$
 
-with the retarded-clock derivative convention fixed above. This is the relativistic generalization of the Larmor angular distribution. Its integral over the sphere gives the total radiated power. Because $\vec v/c$, $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}$ and $\kappa$ are functions of the retarded time, the integral is most transparent in the invariant form: writing $\tilde{V}_{\Phi} = d\tilde{Q}_q/d\tau$ for the four-velocity, the radiated power is
+with the retarded-clock derivative convention fixed above. This is the relativistic generalization of the Larmor angular distribution. Its integral over the sphere gives the total radiated power. Because $\vec v$, $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}$ and $\kappa$ are functions of the retarded time, the integral is most transparent in the invariant form: writing $\tilde{V}_{\Phi} = d\tilde{Q}_q/d\tau$ for the four-velocity, the radiated power is
 
 $$
 \boxed{\;P = \frac{ϙ^2}{6\pi\epsilon c^3}\,N\!\left(\frac{d\tilde{V}_{\Phi}}{d\tau}\right)
@@ -400,22 +400,22 @@ where the second expression writes the contraction out in the components of the 
 For comparison with the standard literature, the same power can be written in terms of the acceleration measured at the observer's clock. With the derivative taken at $t'$ this time (not at $t'_{\mathrm{ret}}$),
 
 $$
-P = \frac{ϙ^2\cosh^{6}\theta_{\mathrm{rap}}}{6\pi\epsilon c}\left[\left(\frac{d(\vec v/c)}{dt'}\right)^{2} - \left((\vec v/c)\times\frac{d(\vec v/c)}{dt'}\right)^2\right].
+P = \frac{ϙ^2\cosh^{6}\theta_{\mathrm{rap}}}{6\pi\epsilon c}\left[\left(\frac{d(\vec v)}{dt'}\right)^{2} - \left((\vec v)\times\frac{d(\vec v)}{dt'}\right)^2\right].
 $$
 
-Two special cases are standard and useful. For **linear acceleration**, $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}\parallel\vec v/c$ and
+Two special cases are standard and useful. For **linear acceleration**, $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}\parallel\vec v$ and
 
 $$
 P_{\mathrm{lin}} = \frac{ϙ^2\cosh^{6}\theta_{\mathrm{rap}}\left(\dot\tanh\theta_{\mathrm{rap}}\right)^{2}}{6\pi\epsilon c},
 $$
 
-the well-known $\cosh^{6}\theta_{\mathrm{rap}}$ enhancement. For **circular motion**, $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}\perp\vec v/c$ and
+the well-known $\cosh^{6}\theta_{\mathrm{rap}}$ enhancement. For **circular motion**, $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}\perp\vec v$ and
 
 $$
 P_{\text{circ}} = \frac{ϙ^2\cosh^{4}\theta_{\mathrm{rap}}\left(\dot\tanh\theta_{\mathrm{rap}}\right)^{2}}{6\pi\epsilon c},
 $$
 
-a $\cosh^{4}\theta_{\mathrm{rap}}$ enhancement, because for the same $|\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}|$ the radiated power from transverse acceleration is smaller than that from longitudinal acceleration by a factor of $\cosh^{2}\theta_{\mathrm{rap}}$. Both follow from the invariant expression; no new physics is introduced by the biquaternion formulation, but the way the power is organized — one biquaternion norm instead of a three-vector combination — is the characteristic simplification of the algebraic language.
+a $\cosh^{4}\theta_{\mathrm{rap}}$ enhancement, because for the same $|\frac{d(\vec v)}{dt'_{\mathrm{ret}}}|$ the radiated power from transverse acceleration is smaller than that from longitudinal acceleration by a factor of $\cosh^{2}\theta_{\mathrm{rap}}$. Both follow from the invariant expression; no new physics is introduced by the biquaternion formulation, but the way the power is organized — one biquaternion norm instead of a three-vector combination — is the characteristic simplification of the algebraic language.
 
 ## The Angular Distribution
 
@@ -427,10 +427,10 @@ $$
 
 and an azimuthal angle $\theta_{\mathrm{azm}}$ that measures the orientation of $\vec u_R$ around the direction of $\vec u_{\mathrm{rap}}$.
 
-For **linear acceleration**, $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}\parallel\vec v/c$, the vector triple product collapses. Since $(\vec v/c)\times\,\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}} = 0$, one has $\left(\vec u_R-\vec v/c\right)\times\,\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}} = \vec u_R\times\,\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}$ and therefore
+For **linear acceleration**, $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}\parallel\vec v$, the vector triple product collapses. Since $(\vec v)\times\,\frac{d(\vec v)}{dt'_{\mathrm{ret}}} = 0$, one has $\left(\vec u_R-\vec v\right)\times\,\frac{d(\vec v)}{dt'_{\mathrm{ret}}} = \vec u_R\times\,\frac{d(\vec v)}{dt'_{\mathrm{ret}}}$ and therefore
 
 $$
-\left|\vec u_R\times\left[\left(\vec u_R-\vec v/c\right)\times\,\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}\right]\right|^2
+\left|\vec u_R\times\left[\left(\vec u_R-\vec v\right)\times\,\frac{d(\vec v)}{dt'_{\mathrm{ret}}}\right]\right|^2
 = \left(\dot\tanh\theta_{\mathrm{rap}}\right)^{2}\sin^2\theta .
 $$
 
@@ -442,10 +442,10 @@ $$
 
 which is the non-relativistic dipole pattern $\sin^2\theta$ distorted by the forward-beaming factor $\kappa^{-6}$. There is no radiation along the direction of acceleration ($\theta = 0$) or opposite to it ($\theta = \pi$): the angular distribution vanishes on the two directions collinear with the motion. For $\tanh\theta_{\mathrm{rap}}\to 0$ the factor $\kappa^{-6}\to 1$ and the total power reduces to the Larmor value $\frac{ϙ^2\left(\dot\tanh\theta_{\mathrm{rap}}\right)^{2}}{6\pi\epsilon c}$.
 
-For **circular motion**, $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}\perp\vec v/c$. Choosing $\vec u_{\mathrm{rap}}$ along the polar axis and $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}$ in the equatorial plane, the same algebra gives
+For **circular motion**, $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}\perp\vec v$. Choosing $\vec u_{\mathrm{rap}}$ along the polar axis and $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}$ in the equatorial plane, the same algebra gives
 
 $$
-\left|\vec u_R\times\left[\left(\vec u_R-\vec v/c\right)\times\,\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}\right]\right|^2
+\left|\vec u_R\times\left[\left(\vec u_R-\vec v\right)\times\,\frac{d(\vec v)}{dt'_{\mathrm{ret}}}\right]\right|^2
 = \left(\dot\tanh\theta_{\mathrm{rap}}\right)^{2}\left[\kappa^2 - \frac{\sin^2\theta\cos^2\theta_{\mathrm{azm}}}{\cosh^{2}\theta_{\mathrm{rap}}}\right],
 $$
 
@@ -456,9 +456,9 @@ $$
 \left[\kappa^2 - \frac{\sin^2\theta\cos^2\theta_{\mathrm{azm}}}{\cosh^{2}\theta_{\mathrm{rap}}}\right].
 $$
 
-Like the linear case, the pattern is forward-beamed by the factor $\kappa^{-6}$, so at high speed the emission is concentrated in a narrow cone around the instantaneous velocity. The term in $\cosh\theta_{\mathrm{rap}}^{-2}$ is the correction that distinguishes circular from linear motion: since $\xi_{\mathrm{scp}}$ vanishes for directions lying in the orbital plane (the plane containing $\vec v/c$ and $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}$), that term suppresses radiation emitted within the orbital plane relative to directions perpendicular to it, by a relative amount of order $\cosh\theta_{\mathrm{rap}}^{-2}$ at angles away from the forward direction.
+Like the linear case, the pattern is forward-beamed by the factor $\kappa^{-6}$, so at high speed the emission is concentrated in a narrow cone around the instantaneous velocity. The term in $\cosh\theta_{\mathrm{rap}}^{-2}$ is the correction that distinguishes circular from linear motion: since $\xi_{\mathrm{scp}}$ vanishes for directions lying in the orbital plane (the plane containing $\vec v$ and $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}$), that term suppresses radiation emitted within the orbital plane relative to directions perpendicular to it, by a relative amount of order $\cosh\theta_{\mathrm{rap}}^{-2}$ at angles away from the forward direction.
 
-**A remark on the temporal convention.** The distributions above are written per unit of the observer's clock $t'=r'_t/c$ and with $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}$ the retarded-clock derivative; hence the power of $\kappa$ in the denominator is six. The same distributions are often written per unit of the retarded clock $t'_{\mathrm{ret}} = t'_{\mathrm{ret}}/c$; because $dt' = \kappa\,dt'_{\mathrm{ret}}$, that convention multiplies the distributions by $\kappa$ and produces the more familiar-looking denominators $\kappa^5$ (general), $\kappa^5$ (linear), and $\kappa^3$ (circular, after the identity above is used to cancel two powers). No physical quantity depends on the choice; only the bookkeeping of the distribution does. The physical total power is the same in either convention; the two distributions themselves are not, since they differ pointwise by the direction-dependent factor $\kappa$, so the sphere integral must be taken with that factor in the retarded-time form.
+**A remark on the temporal convention.** The distributions above are written per unit of the observer's clock $t'=r'_t/c$ and with $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}$ the retarded-clock derivative; hence the power of $\kappa$ in the denominator is six. The same distributions are often written per unit of the retarded clock $t'_{\mathrm{ret}} = t'_{\mathrm{ret}}/c$; because $dt' = \kappa\,dt'_{\mathrm{ret}}$, that convention multiplies the distributions by $\kappa$ and produces the more familiar-looking denominators $\kappa^5$ (general), $\kappa^5$ (linear), and $\kappa^3$ (circular, after the identity above is used to cancel two powers). No physical quantity depends on the choice; only the bookkeeping of the distribution does. The physical total power is the same in either convention; the two distributions themselves are not, since they differ pointwise by the direction-dependent factor $\kappa$, so the sphere integral must be taken with that factor in the retarded-time form.
 
 **Forward beaming.** The factor $\kappa^{-6}$ is the entire content of relativistic beaming. For $\tanh\theta_{\mathrm{rap}}\to1$, $\kappa$ is small only within the forward cone $\theta\lesssim1/\cosh\theta_{\mathrm{rap}}$; outside it, the distribution is suppressed by many powers of $\cosh\theta_{\mathrm{rap}}$. The radiated energy is therefore concentrated in a narrow forward cone of half-angle of order $1/\cosh\theta_{\mathrm{rap}}$, the same cone that controls the relativistic Doppler effect and the synchrotron spectrum. As $\tanh\theta_{\mathrm{rap}}\to1$, the angular distribution becomes an increasingly sharp forward spike: the charge radiates almost entirely along its direction of motion.
 
@@ -506,7 +506,7 @@ the general self-interaction force is obtained in closed form with limits that r
 
 The construction above is the declared foundation for two downstream exercises, and it is worth recording explicitly which parts each one uses.
 
-*Exercise: The Electromagnetic Field of a Uniformly Moving Charge* is the case of vanishing acceleration. Setting $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}} = 0$ in the field formulas of the section "The Field of the Retarded Potential" leaves $\tilde{F} = \tilde{F}_v$; the exercise is then the evaluation of $\vec E_v = \frac{ϙ}{4\pi\epsilon}\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})(\vec u_R-\vec v/c)}{\kappa^3R^2}$ and $\vec B_v = \vec u_R\times\vec E_v/c$, and the identification of the result as the Heaviside ellipsoid field, equivalently as the boost of the Coulomb field. The pieces needed are the Liénard–Wiechert potential of "The Retarded Null Biquaternion" and the velocity field of "The Velocity Field".
+*Exercise: The Electromagnetic Field of a Uniformly Moving Charge* is the case of vanishing acceleration. Setting $\frac{d(\vec v)}{dt'_{\mathrm{ret}}} = 0$ in the field formulas of the section "The Field of the Retarded Potential" leaves $\tilde{F} = \tilde{F}_v$; the exercise is then the evaluation of $\vec E_v = \frac{ϙ}{4\pi\epsilon}\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})(\vec u_R-\vec v)}{\kappa^3R^2}$ and $\vec B_v = \vec u_R\times\vec E_v$, and the identification of the result as the Heaviside ellipsoid field, equivalently as the boost of the Coulomb field. The pieces needed are the Liénard–Wiechert potential of "The Retarded Null Biquaternion" and the velocity field of "The Velocity Field".
 
 *Exercise: The Electromagnetic Field of a Moving Charge* is the general case. It uses the full Liénard–Wiechert potential, the field split $\tilde{F} = \tilde{F}_v + \tilde{F}_a$ of "The Field of the Retarded Potential", and the two component expressions of "The Velocity Field" and "The Acceleration Field as the Radiation Field". The exercise is then the evaluation of both parts for a specified worldline, and the demonstration that the far-zone field is the radiation field alone.
 
@@ -514,17 +514,17 @@ The construction above is the declared foundation for two downstream exercises, 
 ## Checks
 
 1. **The null separation.** $(iR\,e_t+\vec R)(iR\,e_t-\vec R)=(iR)^2+|\vec R|^2=-R^2+R^2=0$, so the retarded separation is a zero divisor.
-2. **The four-velocity norms.** $\langle\tilde V_{\Phi}/\cosh\theta_{\mathrm{rap}}\rangle_{\natural}=-c^2+\vec v^2=-c^2(\operatorname{sech}^{2}\theta_{\mathrm{rap}})=-c^2\operatorname{sech}^{2}\theta_{\mathrm{rap}}=-c^2/\cosh^{2}\theta_{\mathrm{rap}}$, and $\cosh^{2}\theta_{\mathrm{rap}}$ times it is $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^2$.
+2. **The four-velocity norms.** $\langle\tilde V_{\Phi}/\cosh\theta_{\mathrm{rap}}\rangle_{\natural}=-1+\vec v^2=-c^2(\operatorname{sech}^{2}\theta_{\mathrm{rap}})=-c^2\operatorname{sech}^{2}\theta_{\mathrm{rap}}=-c^2/\cosh^{2}\theta_{\mathrm{rap}}$, and $\cosh^{2}\theta_{\mathrm{rap}}$ times it is $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$.
 3. **The denominator.** $\mathrm{Sc}((\tilde V_{\Phi}/\cosh\theta_{\mathrm{rap}})(iR\,e_t+\vec R)^{\natural})=(ic)(iR)-\vec v\cdot(-\vec R)=-cR+\vec v\cdot\vec R=-cD$.
-4. **The invariant distance.** $\mathrm{Sc}((\tilde V_{\Phi}/ic)(iR\,e_t+\vec R)^{\natural})=\cosh\theta_{\mathrm{rap}}(iR)-(-i\cosh\theta_{\mathrm{rap}}\vec v/c)\cdot(-\vec R)=i\cosh\theta_{\mathrm{rap}} D$, so $\zeta=-i(i\cosh\theta_{\mathrm{rap}} D)=\cosh\theta_{\mathrm{rap}} D$.
-5. **The potential's two forms.** $\vec A=\muϙ\vec v/(4\pi D)$ and $\vec A=(\vec v/c^2)\xi_{\mathrm{scp}}$ agree because $\epsilon c^2=1/\mu$ turns $ϙ/(4\pi\epsilon c^2D)$ into $\muϙ/(4\pi D)$.
+4. **The invariant distance.** $\mathrm{Sc}((\tilde V_{\Phi}/ic)(iR\,e_t+\vec R)^{\natural})=\cosh\theta_{\mathrm{rap}}(iR)-(-i\cosh\theta_{\mathrm{rap}}\vec v)\cdot(-\vec R)=i\cosh\theta_{\mathrm{rap}} D$, so $\zeta=-i(i\cosh\theta_{\mathrm{rap}} D)=\cosh\theta_{\mathrm{rap}} D$.
+5. **The potential's two forms.** $\vec A=\muϙ\vec v/(4\pi D)$ and $\vec A=(\vec v^2)\xi_{\mathrm{scp}}$ agree because $\epsilon c^2=1/\mu$ turns $ϙ/(4\pi\epsilon c^2D)$ into $\muϙ/(4\pi D)$.
 6. **The idempotent.** $\sigma^2=\tfrac14(e_t+2i\vec u+\vec u^2)=\tfrac12(e_t+i\vec u)=\sigma$ since $\vec u^2=-e_t$, and $\sigma\sigma^{\natural}=\tfrac14(e_t+\vec u^2)=0$.
 7. **The spinor square.** $B^2=(\cosh^2\tfrac{\theta_{\mathrm{rap}}}{2}+\sinh^2\tfrac{\theta_{\mathrm{rap}}}{2})-2i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}=\cosh\theta_{\mathrm{rap}}-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so $icB^2=i\,\cosh\theta_{\mathrm{rap}}+\cosh\theta_{\mathrm{rap}}\vec v=\tilde V_{\Phi}$ with $\sinh\theta_{\mathrm{rap}}=\cosh\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}}$.
 8. **The velocity field.** $I_{1,v}=\vec E_v^2-c^2\vec B_v^2=\vec E_v^2-|\vec u_R\times\vec E_v|^2=(\vec u_R\cdot\vec E_v)^2$, positive and vanishing only where the field is radial.
 9. **The acceleration flux.** $\vec E_a\times(\vec u_R\times\vec E_a)=\vec u_R|\vec E_a|^2-\vec E_a(\vec E_a\cdot\vec u_R)=|\vec E_a|^2\vec u_R$, so $\vec S_a=|\vec E_a|^2\vec u_R/(\mu c)$ and $R^2\vec S_a\cdot\vec u_R$ is independent of $R$.
 10. **The null radiation field.** $I_{1,a}=\vec E_a^2-|\vec u_R\times\vec E_a|^2=0$ and $I_{2,a}=\vec E_a\cdot(\vec u_R\times\vec E_a)=0$ give $\langle\tilde F_a\rangle_{\natural}=0$ and, for a pure vector, $\tilde F_a^2=0$.
-11. **The linear pattern.** With $\dot{\vec v}/c\parallel\vec v/c$, $\vec u_R\times[(\vec u_R-\vec v/c)\times\dot{\vec v}/c]=\vec u_R(\vec u_R\cdot\dot{\vec v}/c)-\dot{\vec v}/c$ has magnitude$^2=\dot\tanh^{2}\theta_{\mathrm{rap}}(1-\cos^2\theta)=\dot\tanh^{2}\theta_{\mathrm{rap}}\sin^2\theta$.
-12. **The two enhancements.** $P=\frac{ϙ^2\cosh^{6}\theta_{\mathrm{rap}}}{6\pi\epsilon c}[\dot\tanh^{2}\theta_{\mathrm{rap}}-((\vec v/c)\times\dot\tanh\theta_{\mathrm{rap}})^2]$ gives $\cosh^{6}\theta_{\mathrm{rap}}\dot\tanh^{2}\theta_{\mathrm{rap}}$ for linear and $\cosh^{6}\theta_{\mathrm{rap}}\dot\tanh^{2}\theta_{\mathrm{rap}}(\operatorname{sech}^{2}\theta_{\mathrm{rap}})=\cosh^{4}\theta_{\mathrm{rap}}\dot\tanh^{2}\theta_{\mathrm{rap}}$ for circular motion, a ratio $\cosh^{2}\theta_{\mathrm{rap}}$.
+11. **The linear pattern.** With $\dot{\vec v}/c\parallel\vec v$, $\vec u_R\times[(\vec u_R-\vec v)\times\dot{\vec v}/c]=\vec u_R(\vec u_R\cdot\dot{\vec v}/c)-\dot{\vec v}/c$ has magnitude$^2=\dot\tanh^{2}\theta_{\mathrm{rap}}(1-\cos^2\theta)=\dot\tanh^{2}\theta_{\mathrm{rap}}\sin^2\theta$.
+12. **The two enhancements.** $P=\frac{ϙ^2\cosh^{6}\theta_{\mathrm{rap}}}{6\pi\epsilon c}[\dot\tanh^{2}\theta_{\mathrm{rap}}-((\vec v)\times\dot\tanh\theta_{\mathrm{rap}})^2]$ gives $\cosh^{6}\theta_{\mathrm{rap}}\dot\tanh^{2}\theta_{\mathrm{rap}}$ for linear and $\cosh^{6}\theta_{\mathrm{rap}}\dot\tanh^{2}\theta_{\mathrm{rap}}(\operatorname{sech}^{2}\theta_{\mathrm{rap}})=\cosh^{4}\theta_{\mathrm{rap}}\dot\tanh^{2}\theta_{\mathrm{rap}}$ for circular motion, a ratio $\cosh^{2}\theta_{\mathrm{rap}}$.
 13. **The Larmor limit.** $\int\sin^2\theta\,d\Omega=2\pi\cdot\tfrac43=\tfrac{8\pi}{3}$, so $\frac{ϙ^2\dot\tanh^{2}\theta_{\mathrm{rap}}}{16\pi^2\epsilon c}\cdot\frac{8\pi}{3}=\frac{ϙ^2\dot\tanh^{2}\theta_{\mathrm{rap}}}{6\pi\epsilon c}$.
 14. **The bookkeeping.** $dt'=\kappa\,dt'_{\mathrm{ret}}$ multiplies the distribution by $\kappa$: $\kappa^{-6}$ becomes the familiar $\kappa^{-5}$, and the circular $\kappa^{-3}$ after the identity cancels two powers.
 
@@ -537,7 +537,7 @@ $$
 \qquad
 \tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}} = i\,e_t + \vec v(t'_{\mathrm{ret}}),
 \qquad
-D = R - \vec R\cdot\vec v/c
+D = R - \vec R\cdot\vec v
 = -\frac{1}{c}\,\mathrm{Sc}\!\left((\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}})(iR\,e_t+\vec R)^{\natural}\right),
 $$
 
@@ -571,7 +571,7 @@ $$
 
 the relativistic Larmor formula, with the standard $\cosh^{6}\theta_{\mathrm{rap}}$ (linear) and $\cosh^{4}\theta_{\mathrm{rap}}$ (circular) enhancements as special cases. The angular distribution carries the forward-beaming factor $\kappa^{-6}$, which concentrates the radiation into a cone of half-angle of order $1/\cosh\theta_{\mathrm{rap}}$ at high speed. The radiation-reaction force $K_{\mathrm{rad}\,\imath}$ is orthogonal to the worldline, though the standard pathologies of the point-charge self-force remain. An external derivation of the Lorentz–Dirac equation from Maxwell's theory — in a Colombeau algebra of nonlinear generalized functions, with the biquaternion representation supplying the closed-form integrations — gives the rigorous balance between the radiated energy–momentum rate and the self-interaction force and identifies the correct point-charge self-energy as a $\delta^2$ integral rather than the Coulomb one.
 
-The construction is explicit enough that the two downstream exercises are direct applications: R4 is the case $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}} = 0$, and E1 is the general case.
+The construction is explicit enough that the two downstream exercises are direct applications: R4 is the case $\frac{d(\vec v)}{dt'_{\mathrm{ret}}} = 0$, and E1 is the general case.
 
 ## Summary of Notation
 
@@ -590,16 +590,16 @@ The construction is explicit enough that the two downstream exercises are direct
 | $\vec u_R = \vec R/R$ | Unit retarded direction |
 | $iR\,e_t + \vec R$ | Retarded null biquaternion, $\langle iR\,e_t+\vec R\rangle_{\natural}=0$ |
 | $\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}} = i\,e_t + \vec v(t'_{\mathrm{ret}})$ | Coordinate velocity, the four-velocity divided by $\cosh\theta_{\mathrm{rap}}$ |
-| $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}\left(i\,e_t + \vec v(t'_{\mathrm{ret}})\right)$ | Four-velocity biquaternion, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |
+| $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}\left(i\,e_t + \vec v(t'_{\mathrm{ret}})\right)$ | Four-velocity biquaternion, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ |
 | $\tanh\theta_{\mathrm{rap}} = \lvert\vec v(t'_{\mathrm{ret}})\rvert/c = \tanh\theta_{\mathrm{rap}}$ along $\vec u_{\mathrm{rap}}$ | Dimensionless retarded speed and its direction |
 | $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor, read from the rapidity |
-| $\kappa = 1-\vec u_R\cdot\vec v/c$ | Retardation factor |
-| $D = R-\vec R\cdot\vec v/c = R\kappa$ | Retarded distance, $D = -\frac{1}{c}\mathrm{Sc}((\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}})(iR\,e_t+\vec R)^{\natural})$ |
+| $\kappa = 1-\vec u_R\cdot\vec v$ | Retardation factor |
+| $D = R-\vec R\cdot\vec v = R\kappa$ | Retarded distance, $D = -\frac{1}{c}\mathrm{Sc}((\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}})(iR\,e_t+\vec R)^{\natural})$ |
 | $\zeta = \cosh\theta_{\mathrm{rap}} D = -i\,\mathrm{Sc}\!\left(\frac{\tilde{V}_{\Phi}}{ic}(iR\,e_t+\vec R)^{\natural}\right)$ | Invariant retarded distance (the source's $\zeta$) |
 | $B$, $B^2 = \tilde{V}_{\Phi}/(ic)$, $B_{+} = B$ | Bireal spinor square root of the four-velocity |
 | $\sigma = \tfrac12(e_t + i\vec u)$ | Primitive idempotent; $\vec u$ the line of sight in the charge's rest frame |
 | $\vec a = a_1\vec e_x + a_2\vec e_y + a_3\vec e_z$ | Rest-frame acceleration, a pure vector, $d\tilde{V}_{\Phi}/d\tau = B\vec aB^+$ |
-| $\frac{d(\vec v/c)}{dt'_{\mathrm{ret}}}$ | Retarded-clock acceleration, the derivative used throughout the field and power formulas |
+| $\frac{d(\vec v)}{dt'_{\mathrm{ret}}}$ | Retarded-clock acceleration, the derivative used throughout the field and power formulas |
 | $\vec E_v, \vec B_v, \vec H_v$ | Velocity-part fields |
 | $\vec E_a, \vec B_a, \vec H_a$ | Acceleration-part (radiation) fields |
 | $I_1 = \vec E^2 - c^2\vec B^2$, $I_2 = \vec E\cdot\vec B$ | Field invariants |

@@ -7,7 +7,7 @@
 
 This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic Doppler effect, using the framework and the notation of the companion articles *Relativistic Mechanics in Biquaternionic Form* and *The Lorentz Transformation as a Biquaternionic Rotation*. Those two articles are the parents of this exercise: they set up the four-vectors of $\mathbb{B}_{\Phi}$ and the boost rotor that acts on them, and what follows applies them to the light of a moving source. Nothing new is introduced, and every result below is obtained from the tools already defined there.
 
-**What is assumed.** The algebra, the sectors and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-wavevector $\tilde P_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ from the table of four-vectors in *Four-Vectors and the Interval*. The rotor conjugation $\tilde{Q} \mapsto \tilde U_{\Psi,\mathrm b}\tilde{Q}\tilde U_{\Psi,\mathrm b}^{*}$ by the Lorentz rotor $\tilde U_{\Psi,\mathrm b}$, with $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural} = e_t$, and the boost biquaternion
+**What is assumed.** The algebra, the sectors and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-wavevector $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ from the table of four-vectors in *Four-Vectors and the Interval*. The rotor conjugation $\tilde{Q} \mapsto \tilde U_{\Psi,\mathrm b}\tilde{Q}\tilde U_{\Psi,\mathrm b}^{*}$ by the Lorentz rotor $\tilde U_{\Psi,\mathrm b}$, with $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural} = e_t$, and the boost biquaternion
 $$
 \tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u,
 \qquad
@@ -17,11 +17,11 @@ $$
 \qquad
 \sinh\theta_{\mathrm{rap}} = \cosh\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}} .
 $$
-Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium; the numerical instance is in vacuum, where $c = 1$.
+Throughout the Original Planck Units are in force with $h=c_0=1$; no speed of light is printed, and the four-wavevector of light is null below.
 
 **What is to be shown.** The problems are: (1) the four-wavevector, its null biquaternion norm, its invariant phase, and an invariant expression for the frequency an observer measures; (2) the boost of the four-wavevector and the general Doppler formula; (3) the longitudinal case; (4) the transverse case — which is in fact *two* inequivalent cases; (5) aberration and the forward cone; (6) a numerical instance and the non-relativistic limit. Each problem is stated and then solved in full; the value of an exercise article is in the solutions.
 
-**Notation for the problem.** A **source** is at rest in the *source frame* and emits monochromatic plane light of angular frequency $\omega_0$ and wavevector $2\pi\vec\nu_{t}^{\prime} = (\omega_0/c)\vec u_{\Phi,0}$. An **observer** is at rest in the *observer frame*, which moves with constant velocity $\vec v_b$ relative to the source frame; $v_b = |\vec v_b|$, $\tanh\theta_{\mathrm{rap}} = v_b$, $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$. The angle $\theta$ is measured **in the source frame** between $\vec v_b$ and the propagation direction $\vec u_{\Phi,0}$. Quantities with subscript $2$ refer to the observer frame, $\mathcal O_2$. A receding observer has $\theta = 0$; an approaching one has $\theta = \pi$.
+**Notation for the problem.** A **source** is at rest in the *source frame* and emits monochromatic plane light of angular frequency $\omega_0$ and wavevector $2\pi\vec\nu_{t}^{\prime} = \omega_0\vec u_{\Phi,0}$. An **observer** is at rest in the *observer frame*, which moves with constant velocity $\vec v_b$ relative to the source frame; $v_b = |\vec v_b|$, $\tanh\theta_{\mathrm{rap}} = v_b$, $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$. The angle $\theta$ is measured **in the source frame** between $\vec v_b$ and the propagation direction $\vec u_{\Phi,0}$. Quantities with subscript $2$ refer to the observer frame, $\mathcal O_2$. A receding observer has $\theta = 0$; an approaching one has $\theta = \pi$.
 
 ## Problem 1: The Four-Wavevector, the Phase, and the Frequency Invariant
 
@@ -33,7 +33,7 @@ and check the formula both in the observer's rest frame and in the source frame.
 
 **Solution (a).** The four-wavevector is the element of $\mathbb{B}_{\Phi}$
 $$
-\tilde P_{\Phi} = \frac{i\omega}{c}\,e_t + 2\pi\vec\nu_\Phi,
+\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi,
 \qquad
 2\pi\vec\nu_\Phi = 2\pi\nu_{\Phi x}\vec e_x + 2\pi\nu_{\Phi y}\vec e_y + 2\pi\nu_{\Phi z}\vec e_z,
 \qquad
@@ -41,19 +41,19 @@ $$
 $$
 Its biquaternion norm is
 $$
-\langle\tilde P_{\Phi}\rangle_{\natural} = \tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = \left(\frac{i\omega}{c}\right)^2 + 4\pi^{2}\nu_{\Phi}^{2} = -\frac{\omega^2}{c^2} + 4\pi^{2}\nu_{\Phi}^2 .
+\langle\tilde P_{\Phi}\rangle_{\natural} = \tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = (i\omega)^2 + 4\pi^{2}\nu_{\Phi}^{2} = -\omega^2 + 4\pi^{2}\nu_{\Phi}^2 .
 $$
-For light in a medium of local speed $c = 1/\sqrt{\epsilon\mu}$ the dispersion relation is $2\pi\nu_{\Phi} = \omega/c$, so
+For light the dispersion relation is $2\pi\nu_{\Phi} = \omega$, so
 $$
 \langle\tilde P_{\Phi}\rangle_{\natural} = 0 :
 $$
-the four-wavevector of light is a **null** element of $\mathbb{B}_{\Phi}$, i.e. a zero divisor of the algebra, exactly as the light cone of Minkowski space is the zero-divisor cone (see *Four-Vectors and the Interval* and the mass-shell relation of *Relativistic Mechanics in Biquaternionic Form*). The contrast with matter is instructive: for a massive particle the norm is $\langle\tilde P_{\Phi}\rangle_{\natural}  = -m^{2}c^{2}$, a fixed negative value, whereas for light it vanishes. The null condition is what makes the Doppler problem a one-parameter problem in each direction: the shift depends only on the direction of $\vec\nu_\Phi$, through the angle $\theta$, and on $\tanh\theta_{\mathrm{rap}}$, not on the magnitude $\nu_{\Phi}$.
+the four-wavevector of light is a **null** element of $\mathbb{B}_{\Phi}$, i.e. a zero divisor of the algebra, exactly as the light cone of Minkowski space is the zero-divisor cone (see *Four-Vectors and the Interval* and the mass-shell relation of *Relativistic Mechanics in Biquaternionic Form*). The contrast with matter is instructive: for a massive particle the norm is $\langle\tilde P_{\Phi}\rangle_{\natural}  = -m^{2}$, a fixed negative value, whereas for light it vanishes. The null condition is what makes the Doppler problem a one-parameter problem in each direction: the shift depends only on the direction of $\vec\nu_\Phi$, through the angle $\theta$, and on $\tanh\theta_{\mathrm{rap}}$, not on the magnitude $\nu_{\Phi}$.
 
 **Solution (b).** Fix the plane-wave convention $\propto \exp(i\theta_{\mathrm{inv}})$ with the invariant angle $\theta_{\mathrm{inv}}=Ξ$ real because it is a frequency times a time minus a wave vector times a position, and with
 $$
 Ξ = \mathrm{Sc}\!\left(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}\right)
-= \left(\frac{i\omega}{c}\right)(i r'_{t}) + 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)
-= 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \omega r'_t/c ,
+= (i\omega)(i r'_{t}) + 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)
+= 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \omega r'_t ,
 \qquad
 \tilde R_\Phi = i r'_{t}\,e_t + (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) .
 $$
@@ -75,21 +75,21 @@ $$
 $$
 Hence $Ξ_2 = Ξ$: the phase is a scalar of the algebra and of the Lorentz group. This is the biquaternion form of the statement that the phase of a plane wave is an invariant, and it is what makes the transformation of the frequency a transformation of the four-wavevector alone.
 
-**Solution (c).** Let the observer carry the timelike four-velocity $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}(ic\,e_t + \vec v_{\mathrm{obs},b})$, normalized by $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$. In the observer's rest frame $\tilde{V}_{\Phi} = ic\,e_t$ and $\tilde{V}_{\Phi}^{\natural} = ic\,e_t$, so
+**Solution (c).** Let the observer carry the timelike four-velocity $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}(ic\,e_t + \vec v_{\mathrm{obs},b})$, normalized by $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$. In the observer's rest frame $\tilde{V}_{\Phi} = ic\,e_t$ and $\tilde{V}_{\Phi}^{\natural} = ic\,e_t$, so
 $$
 -\,\mathrm{Sc}\!\left(\tilde P_{\Phi}\tilde{V}_{\Phi}^{\natural}\right)
-= -\,\mathrm{Sc}\!\left(\left(\frac{i\omega}{c}e_t + 2\pi\vec\nu_\Phi\right)(ic\,e_t)\right)
+= -\,\mathrm{Sc}\!\left(\left(i\omega\,e_t + 2\pi\vec\nu_\Phi\right)(i\,e_t)\right)
 = -\,\mathrm{Sc}\!\left(-\,\omega\,e_t + ic\,2\pi\vec\nu_\Phi\right)
 = \omega ,
 $$
 which is the frequency that frame assigns to the wave. In the source frame the same observer has four-velocity $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}(ic\,e_t + \vec v_b)$ with $\tilde{V}_{\Phi}^{\natural} = \cosh\theta_{\mathrm{rap}}(ic\,e_t - \vec v_b)$, and
 $$
 \mathrm{Sc}\!\left(\tilde P_{\Phi}\tilde{V}_{\Phi}^{\natural}\right)
-= \left(\frac{i\omega_0}{c}\right)(\cosh\theta_{\mathrm{rap}} ic) - 2\pi\vec\nu_{t}^{\prime}\cdot(-\cosh\theta_{\mathrm{rap}}\vec v_b)
+= (i\omega_0)(\cosh\theta_{\mathrm{rap}} i) - 2\pi\vec\nu_{t}^{\prime}\cdot(-\cosh\theta_{\mathrm{rap}}\vec v_b)
 = -\cosh\theta_{\mathrm{rap}}\omega_0 + \cosh\theta_{\mathrm{rap}}2\pi\vec\nu_{t}^{\prime}\cdot\vec v_b
 = -\cosh\theta_{\mathrm{rap}}\omega_0\left(1 - \tanh\theta_{\mathrm{rap}}\cos\theta\right),
 $$
-using $2\pi\vec\nu_{t}^{\prime}\cdot\vec v_b = (\omega_0/c)v_b\cos\theta = \omega_0\tanh\theta_{\mathrm{rap}}\cos\theta$. Therefore
+using $2\pi\vec\nu_{t}^{\prime}\cdot\vec v_b = \omega_0 v_b\cos\theta = \omega_0\tanh\theta_{\mathrm{rap}}\cos\theta$. Therefore
 $$
 \boxed{\;\omega_{\mathrm{obs}} = -\,\mathrm{Sc}\!\left(\tilde P_{\Phi}\tilde{V}_{\Phi}^{\natural}\right)
 = \cosh\theta_{\mathrm{rap}}\,\omega_0\left(1 - \tanh\theta_{\mathrm{rap}}\cos\theta\right)\;}
@@ -118,11 +118,11 @@ A_{2,\parallel} = \cosh\theta_{\mathrm{rap}}\left(A_\parallel - \tanh\theta_{\ma
 $$
 Equivalently, in vector form,
 $$
-a_2 = \cosh\theta_{\mathrm{rap}}\left(a - \frac{\vec v_b\cdot\vec A}{c}\right),
+a_2 = \cosh\theta_{\mathrm{rap}}\left(a - \vec v_b\cdot\vec A\right),
 \qquad
-\vec A_2 = \vec A + \frac{\cosh\theta_{\mathrm{rap}}-1}{v_b^2}\left(\vec v_b\cdot\vec A\right)\vec v_b - \cosh\theta_{\mathrm{rap}}\frac{a}{c}\,\vec v_b .
+\vec A_2 = \vec A + \frac{\cosh\theta_{\mathrm{rap}}-1}{v_b^2}\left(\vec v_b\cdot\vec A\right)\vec v_b - \cosh\theta_{\mathrm{rap}}a\,\vec v_b .
 $$
-For the four-potential ($a = a'_t = \xi_{\mathrm{scp}}/c$, $\vec A$ the vector potential) these are precisely the component formulas that the parent *The Lorentz Transformation as a Biquaternionic Rotation* verifies against the rotor conjugation. The same rotor acts on every element of $\mathbb{B}_{\Phi}$ — the parent states this for the four-position, four-velocity, four-momentum, four-force, four-potential, and four-current — so the component action holds for any four-vector, and in particular for the four-wavevector.
+For the four-potential ($a = a'_t = \xi_{\mathrm{scp}}$, $\vec A$ the vector potential) these are precisely the component formulas that the parent *The Lorentz Transformation as a Biquaternionic Rotation* verifies against the rotor conjugation. The same rotor acts on every element of $\mathbb{B}_{\Phi}$ — the parent states this for the four-position, four-velocity, four-momentum, four-force, four-potential, and four-current — so the component action holds for any four-vector, and in particular for the four-wavevector.
 
 The scalar component is easily checked directly. Because $\mathrm{Sc}$ is cyclic,
 $$
@@ -137,18 +137,18 @@ $$
 $$
 since the scalar part of $\vec A\vec u$ is $-\vec A\cdot\vec u = -A_\parallel$. This is the first of the component equations; the remaining two are obtained from the same multiplication and reproduce the standard Lorentz boost.
 
-**Solution (b).** Apply the component action with $a = \omega_0/c$ and $\vec A = 2\pi\vec\nu_{t}^{\prime} = (\omega_0/c)\vec u_{\Phi,0}$. With $A_\parallel = (\omega_0/c)\cos\theta$,
+**Solution (b).** Apply the component action with $a = \omega_0$ and $\vec A = 2\pi\vec\nu_{t}^{\prime} = \omega_0\vec u_{\Phi,0}$. With $A_\parallel = \omega_0\cos\theta$,
 $$
-\frac{\omega_2}{c} = \cosh\theta_{\mathrm{rap}}\left(\frac{\omega_0}{c} - \tanh\theta_{\mathrm{rap}}\frac{\omega_0}{c}\cos\theta\right)
+\omega_2 = \cosh\theta_{\mathrm{rap}}\left(\omega_0 - \tanh\theta_{\mathrm{rap}}\omega_0\cos\theta\right)
 \quad\Longrightarrow\quad
 \boxed{\;\omega_2 = \cosh\theta_{\mathrm{rap}}\,\omega_0\left(1 - \tanh\theta_{\mathrm{rap}}\cos\theta\right)\;}
 $$
 and
 $$
-\nu_{\Phi,2\parallel} = \cosh\theta_{\mathrm{rap}}\left(\frac{\omega_0}{c}\cos\theta - \tanh\theta_{\mathrm{rap}}\frac{\omega_0}{c}\right)
-= \frac{\omega_0}{c}\,\cosh\theta_{\mathrm{rap}}\left(\cos\theta - \tanh\theta_{\mathrm{rap}}\right),
+\nu_{\Phi,2\parallel} = \cosh\theta_{\mathrm{rap}}\left(\omega_0\cos\theta - \tanh\theta_{\mathrm{rap}}\omega_0\right)
+= \omega_0\,\cosh\theta_{\mathrm{rap}}\left(\cos\theta - \tanh\theta_{\mathrm{rap}}\right),
 \qquad
-\vec\nu_{\Phi,2\perp} = \frac{\omega_0}{c}\,\vec u_{\Phi,0\perp} .
+\vec\nu_{\Phi,2\perp} = \omega_0\,\vec u_{\Phi,0\perp} .
 $$
 In the longitudinal case $\theta = 0$ or $\pi$ the transverse part vanishes; in general a ray that is transverse in one frame acquires a longitudinal component in the other, which is the aberration of Problem 5.
 
@@ -157,7 +157,7 @@ $$
 \langle\tilde P_{\Phi,2}\rangle_{\natural} = \tilde U_{\Psi,\mathrm b}\tilde P_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}\overline{\tilde U_{\Psi,\mathrm b}\tilde P_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}}
 = \tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = 0 .
 $$
-One may also check it in components, using $\cosh^{2}\theta_{\mathrm{rap}}(\cos\theta-\tanh\theta_{\mathrm{rap}})^2 + \sin^2\theta = \cosh^{2}\theta_{\mathrm{rap}}(1-\tanh\theta_{\mathrm{rap}}\cos\theta)^2$, which follows from $\operatorname{sech}^{2}\theta_{\mathrm{rap}} = \cosh\theta_{\mathrm{rap}}^{-2}$. Hence $2\pi\nu_{\Phi,2} = \omega_2/c$: the observer sees a light wave propagating with the same local speed $c$, as required.
+One may also check it in components, using $\cosh^{2}\theta_{\mathrm{rap}}(\cos\theta-\tanh\theta_{\mathrm{rap}})^2 + \sin^2\theta = \cosh^{2}\theta_{\mathrm{rap}}(1-\tanh\theta_{\mathrm{rap}}\cos\theta)^2$, which follows from $\operatorname{sech}^{2}\theta_{\mathrm{rap}} = \cosh\theta_{\mathrm{rap}}^{-2}$. Hence $2\pi\nu_{\Phi,2} = \omega_2$: the observer sees a light wave propagating with the same unit speed, as required.
 
 **Solution (d).** The observer's four-velocity in the source frame is $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}(ic\,e_t + \vec v_b)$, and Problem 1 gives
 $$
@@ -197,7 +197,7 @@ $$
 $$
 This is required by symmetry: the configuration with velocity $-\vec v_b$ is the same physical situation with emission and reception interchanged, or equivalently it is the $\theta\to\pi$ configuration of the original, so the two factors must be inverse.
 
-**Solution (c).** Since $\lambda = 2\pi\,c/\omega$, the observed wavelength for a receding observer is
+**Solution (c).** Since $\lambda = 2\pi/\omega$, the observed wavelength for a receding observer is
 $$
 \lambda_2 = \lambda_0\sqrt{\frac{1+\tanh\theta_{\mathrm{rap}}}{1-\tanh\theta_{\mathrm{rap}}}} ,
 $$
@@ -223,11 +223,11 @@ There is no transverse term here: the longitudinal result is exact at every $\ta
 $$
 \omega_{2,A} = \cosh\theta_{\mathrm{rap}}\,\omega_0 .
 $$
-The observer's motion is transverse in the source frame, yet the received light is **blueshifted** by the Lorentz factor. The reason is aberration: a ray transverse in the source frame arrives from a direction tilted toward the observer's motion, so the observer is moving toward the source along the line of sight. Explicitly, the transformed wavevector has $k_{2,\parallel} = -\,(\omega_0/c)\cosh\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}}$, so in the observer frame $\cos\theta_2 = k_{2,\parallel}/k_2 = -\tanh\theta_{\mathrm{rap}} < 0$ (Problem 5).
+The observer's motion is transverse in the source frame, yet the received light is **blueshifted** by the Lorentz factor. The reason is aberration: a ray transverse in the source frame arrives from a direction tilted toward the observer's motion, so the observer is moving toward the source along the line of sight. Explicitly, the transformed wavevector has $k_{2,\parallel} = -\,\omega_0\cosh\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}}$, so in the observer frame $\cos\theta_2 = k_{2,\parallel}/k_2 = -\tanh\theta_{\mathrm{rap}} < 0$ (Problem 5).
 
 **Solution (b).** From the transformed wavevector,
 $$
-\cos\theta_2 = \frac{k_{2,\parallel}}{k_2} = \frac{\cosh\theta_{\mathrm{rap}}(\omega_0/c)(\cos\theta-\tanh\theta_{\mathrm{rap}})}{\cosh\theta_{\mathrm{rap}}(\omega_0/c)(1-\tanh\theta_{\mathrm{rap}}\cos\theta)} = \frac{\cos\theta-\tanh\theta_{\mathrm{rap}}}{1-\tanh\theta_{\mathrm{rap}}\cos\theta} ,
+\cos\theta_2 = \frac{k_{2,\parallel}}{k_2} = \frac{\cosh\theta_{\mathrm{rap}}\omega_0(\cos\theta-\tanh\theta_{\mathrm{rap}})}{\cosh\theta_{\mathrm{rap}}\omega_0(1-\tanh\theta_{\mathrm{rap}}\cos\theta)} = \frac{\cos\theta-\tanh\theta_{\mathrm{rap}}}{1-\tanh\theta_{\mathrm{rap}}\cos\theta} ,
 $$
 which is the aberration formula of Problem 5. The condition $\cos\theta_2 = 0$ is therefore $\cos\theta = \tanh\theta_{\mathrm{rap}}$, i.e. the source-frame ray is emitted into the forward cone at angle $\arccos\tanh\theta_{\mathrm{rap}}$ from the observer's velocity. Then
 $$
@@ -261,7 +261,7 @@ $$
 $$
 (b) Show that the source-frame hemisphere $\theta \ge \pi/2$ — the one containing the direction opposite the observer's velocity, which is the source's direction of motion in the observer frame — maps into an observer-frame cone of half-angle $\arccos\tanh\theta_{\mathrm{rap}}$ about that forward direction. (c) Evaluate the half-angle for $\tanh\theta_{\mathrm{rap}} = 0.5, 0.9, 0.99$ and compare with $1/\cosh\theta_{\mathrm{rap}}$.
 
-**Solution (a).** The two formulas are the ratios $k_{2,\parallel}/k_2$ and $k_{2,\perp}/k_2$ computed in Problem 2(b). The second follows from $k_{2,\perp} = k_\perp$ and $k_2 = \omega_2/c = (\omega_0/c)\cosh\theta_{\mathrm{rap}}(1-\tanh\theta_{\mathrm{rap}}\cos\theta)$. As a check, $\cos^2\theta_2 + \sin^2\theta_2 = 1$ for every $\theta$, which is just the identity used in Problem 2(c).
+**Solution (a).** The two formulas are the ratios $k_{2,\parallel}/k_2$ and $k_{2,\perp}/k_2$ computed in Problem 2(b). The second follows from $k_{2,\perp} = k_\perp$ and $k_2 = \omega_2 = \omega_0\cosh\theta_{\mathrm{rap}}(1-\tanh\theta_{\mathrm{rap}}\cos\theta)$. As a check, $\cos^2\theta_2 + \sin^2\theta_2 = 1$ for every $\theta$, which is just the identity used in Problem 2(c).
 
 **Solution (b).** At $\theta = \pi/2$, $\cos\theta_2 = -\tanh\theta_{\mathrm{rap}}$. The source's direction of motion as seen in the observer frame is $-\vec u$, so the angle of the received ray from the forward direction is $\pi - \theta_2$, with
 $$
@@ -329,7 +329,7 @@ and find the angle that maximises it. (For $\tanh\theta_{\mathrm{rap}} = 0.99$ a
 
 ## Summary
 
-1. **Four-wavevector.** $\tilde P_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ is an element of $\mathbb{B}_{\Phi}$ with $\langle\tilde P_{\Phi}\rangle_{\natural} = -\omega^{2} + 4\pi^{2}\nu_{\Phi}^2$; for light $2\pi\nu_{\Phi} = \omega/c$ and $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$, so light is a null element (zero divisor) of the algebra. The phase $Ξ = \mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}) = 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\omega r'_t/c$ is invariant under rotor conjugation.
+1. **Four-wavevector.** $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ is an element of $\mathbb{B}_{\Phi}$ with $\langle\tilde P_{\Phi}\rangle_{\natural} = -\omega^{2} + 4\pi^{2}\nu_{\Phi}^2$; for light $2\pi\nu_{\Phi} = \omega$ and $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$, so light is a null element (zero divisor) of the algebra. The phase $Ξ = \mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}) = 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\omega r'_t$ is invariant under rotor conjugation.
 
 2. **Frequency invariant.** An observer of four-velocity $\tilde{V}_{\Phi}$ measures $\omega_{\mathrm{obs}} = -\mathrm{Sc}(\tilde P_{\Phi}\tilde{V}_{\Phi}^{\natural})$; in the source frame this is $\cosh\theta_{\mathrm{rap}}\omega_0(1-\tanh\theta_{\mathrm{rap}}\cos\theta)$.
 
@@ -354,10 +354,9 @@ and find the angle that maximises it. (For $\tanh\theta_{\mathrm{rap}} = 0.99$ a
 | $i$ | Scalar imaginary, $i^2 = -1$ |
 | $\mathrm{Sc}$ | Scalar projection of a biquaternion |
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
-| $c$ | Speed of light in the medium; the vacuum value is $1$ |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position |
-| $\tilde P_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector, $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ for light |
-| $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}(ic\,e_t + \vec v_b)$ | Observer four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |
+| $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector, $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ for light |
+| $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}(ic\,e_t + \vec v_b)$ | Observer four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ | Boost biquaternion (Hermitian, unit norm) |
 | $\theta_{\mathrm{rap}}$ | Rapidity, $\tanh\theta_{\mathrm{rap}} = v_b$ |
 | $v_b=\tanh\theta_{\mathrm{rap}}$, $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$ | Dimensionless speed and Lorentz factor, read from the rapidity |

@@ -265,6 +265,7 @@ The thermodynamics is a function of $\Theta$ alone, including the heat capacity 
 - C. Kittel and H. Kroemer, *Thermal Physics*, 2nd ed., W. H. Freeman, 1980 — the two-level system, its entropy and its Schottky anomaly
 - R. K. Pathria and P. D. Beale, *Statistical Mechanics*, 3rd ed., Elsevier, 2011 — the same, with the maximum of $C$ at $\beta\Delta/2=1.1997$
 - H. B. Callen, *Thermodynamics and an Introduction to Thermostatistics*, 2nd ed., Wiley, 1985 — reciprocals of intensive parameters and how they compose
+- [The Null Cone Read Twice: The Speed Limit and the Third Law](the-null-cone-read-twice-the-speed-limit-and-the-third-law.html) — the same ball in both sectors, the geodesic distance as the rapidity, and the two prices of approaching the absolute.
 - *The Gibbs Path Is Not a Group Orbit* — the family as a diameter, the two metrics and the affinity test
 - *The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics* — the ball as the Klein model and $2\,\mathrm{Sc}$ as the running quantity
 - *Velocity Space as Hyperbolic Geometry in Biquaternionic Form* — the Klein metric, its geodesics and the boundary at infinity

@@ -303,6 +303,7 @@ What the sharing buys is a dictionary with a fixed grammar. The group tells whic
 
 ## Further Reading
 
+- [The Null Cone Read Twice: The Speed Limit and the Third Law](the-null-cone-read-twice-the-speed-limit-and-the-third-law.html) — the same ball in both sectors, the geodesic distance as the rapidity, and the two prices of approaching the absolute.
 - F. Klein, "Über die sogenannte Nicht-Euklidische Geometrie", *Mathematische Annalen* 4 (1871) — the ball model, its chords as geodesics and its isometry group
 - L. P. Eisenhart, *Non-Riemannian Geometry*, American Mathematical Society, 1927 — the Klein model and the projective reading of the hyperbolic group
 - A. A. Ungar, *Analytic Hyperbolic Geometry and Albert Einstein's Special Theory of Relativity*, World Scientific, 2008 — the gyrogroup structure, the velocity ball and the Wigner rotation as its defect

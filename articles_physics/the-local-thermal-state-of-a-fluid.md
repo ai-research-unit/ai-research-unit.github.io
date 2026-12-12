@@ -76,7 +76,7 @@ The flow is an element of the material sector, and when a component is unavoidab
 $$
 \tilde V_\Phi=\frac{\tilde P_\Phi}{m},
 \qquad
-\langle\tilde V_\Phi\rangle_{\natural}=-c^{2},
+\langle\tilde V_\Phi\rangle_{\natural}=-1,
 \qquad
 v_{\Phi,\imath}\ \text{the components, index low.}
 $$
@@ -111,7 +111,7 @@ A rigid flow is one whose neighbouring worldlines keep their proper distances, s
 
 ### Why the element form matters here
 
-A velocity written as a raised vector needs the metric twice — once to lower the index for the derivative and once to contract — and each use is an opportunity for a sign error in a theory whose temporal slot carries an $i$. Written as an element, the normalisation $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ is a single scalar identity, and the projections above are contractions of the algebra's own derivative.
+A velocity written as a raised vector needs the metric twice — once to lower the index for the derivative and once to contract — and each use is an opportunity for a sign error in a theory whose temporal slot carries an $i$. Written as an element, the normalisation $\langle\tilde V_\Phi\rangle_{\natural}=-1$ is a single scalar identity, and the projections above are contractions of the algebra's own derivative.
 
 The element's temporal coefficient is imaginary, $v_{\Phi,t}=i\gamma c$, so the temporal component of the flow is $i$ times a speed and the contraction $v_{\Phi,\imath}v_{\Phi,\imath}$ is real because two $i$'s multiply. A reader who writes a real temporal component has silently set the imaginary unit to one, and the contraction then comes out with the wrong sign. The corpus's insistence on the low index and the imaginary temporal slot is a single rule with a single purpose: the signs come out right without being tracked by hand.
 
@@ -238,7 +238,7 @@ The three requirements are stated in a form that can be checked on any candidate
 
 ## Summary
 
-The local thermal state of the fluid is the triple $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=\frac{1}{2\pi T(x)}$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, every component written with a low index and never raised. The temperature is a field at each event — a pointwise period, not a pointwise metric — and the article uses the gate article's verdict without reopening it.
+The local thermal state of the fluid is the triple $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=\frac{1}{2\pi T(x)}$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$, every component written with a low index and never raised. The temperature is a field at each event — a pointwise period, not a pointwise metric — and the article uses the gate article's verdict without reopening it.
 
 The flow's gradient decomposes into $\theta=\partial_{\imath} v_{\Phi,\imath}$, $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ and $a_{\Phi,\jmath}=v_{\Phi,\imath}\partial_{\imath} v_{\Phi,\jmath}$; the rigidity condition $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}=0$ makes the first two vanish and leaves the vorticity free, so rigid flows may rotate.
 
@@ -264,7 +264,7 @@ The quantum part violates determinacy at second order: $p_{\mathrm{qnt}}=\rho_{\
 | $\beta(x)=\frac{1}{2\pi T}$ | Local inverse temperature, a length |
 | $T(x)$ | Local temperature |
 | $\nu_m$ | Mass wave number |
-| $\tilde V_\Phi=\tilde P_\Phi/m$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
+| $\tilde V_\Phi=\tilde P_\Phi/m$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $v_{\Phi,\imath}$ | Its components, index low |
 | $\tilde P_\Phi$ | Flow momentum element |
 | $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$ | Energy–momentum element |

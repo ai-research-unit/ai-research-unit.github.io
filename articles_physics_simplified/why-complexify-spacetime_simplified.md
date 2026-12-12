@@ -24,7 +24,7 @@ with $i$ the imaginary unit ($i^{2}=-1$), $r'_t$ the temporal coordinate, and $r
 With the substitution $Q_t=i q'_t$ (the time coefficient of the biquaternion frame, with $q'_t$ real) and $Q_x=x$, $Q_y=y$, $Q_z=z$, the interval becomes $ds^{2}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, the ordinary Euclidean quadratic form in four coordinates. Three consequences follow.
 
 1. Lorentz transformations look like rotations: a boost is a rotation in a plane mixing time and space, but with an imaginary angle. The identities $\cos i\theta=\cosh\theta$ and $\sin i\theta=i\sinh\theta$ turn a rotation by $i\theta$ into a boost of rapidity $\theta$, so the hyperbolic form of the boost and the velocity-addition theorem as the tangent addition formula are consequences. The Lorentz group $SO(3,1)$ is a real form of the complex rotation group $SO(4,\mathbb{C})$, acting through the complex rotations that preserve the Euclidean form.
-2. The wave equation becomes the Laplacian. The d'Alembertian $\Box_{\Phi}=-\frac{1}{c_0^{2}}\frac{\partial^{2}}{\partial {r'_{t}}^{2}}+\Delta_{\Phi}$, with $c_0$ the vacuum speed of light and $\Delta_{\Phi}$ the spatial Laplacian, becomes $\Box_{\Phi}=\sum_{\imath}\partial^{2}/\partial R_{\imath}^{2}$, the ordinary Euclidean Laplacian in four dimensions, with $R_{\imath}$ the four coordinates. Maxwell's equations and the wave equation take their simplest form.
+2. The wave equation becomes the Laplacian. The d'Alembertian $\Box_{\Phi}=-\frac{\partial^{2}}{\partial {r'_{t}}^{2}}+\Delta_{\Phi}$, with $\Delta_{\Phi}$ the spatial Laplacian, becomes $\Box_{\Phi}=\sum_{\imath}\partial^{2}/\partial R_{\imath}^{2}$, the ordinary Euclidean Laplacian in four dimensions, with $R_{\imath}$ the four coordinates. Maxwell's equations and the wave equation take their simplest form.
 3. The sign pattern is algebraic, not postulated: the minus in the time–time component arises from $i^{2}=-1$.
 
 ### 3. What was lost is technical, not physical
@@ -59,7 +59,7 @@ The programme is one of several that decline to take Minkowski geometry as given
 | Metric | Lorentzian, mixed signs | Euclidean, all plus signs |
 | Where the minus lives | in the metric | in the coordinate, from $i^{2}=-1$ |
 | A boost | a hyperbolic transformation | a rotation by an imaginary angle |
-| Wave operator | $-\frac{1}{c_0^{2}}\partial^{2}/\partial {r'_{t}}^{2}+\Delta_{\Phi}$ | the four-dimensional Euclidean Laplacian |
+| Wave operator | $-\frac{\partial^{2}}{\partial {r'_{t}}^{2}}+\Delta_{\Phi}$ | the four-dimensional Euclidean Laplacian |
 | Status of the sign | postulated | derived |
 
 ## What This Program Does Not Claim
