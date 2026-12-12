@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/physics-units-and-the-original-planck-units.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/common-elements-conventions.html</loc>
@@ -1110,7 +1110,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-kms-condition-and-the-biquaternion-framework.html</loc>
@@ -3446,7 +3446,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/helicity-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html</loc>
@@ -3474,7 +3474,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-spin-that-does-not-precess-bmt-with-no-field.html</loc>
@@ -3890,7 +3890,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/crossing-in-electrodynamics-one-amplitude-four-processes.html</loc>
@@ -4126,11 +4126,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange.html</loc>
@@ -4138,7 +4138,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces.html</loc>
@@ -4345,16 +4345,8 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/twistor-theory-and-biquaternions.html</loc>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-null-congruences-generated-by-a-complex-eikonal-and-the-fields-they-carry.html</loc>
     <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-instanton-monad-the-euclidean-route-and-the-passages-moved-here.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/congruence-twistors-and-the-fields-they-generate.html</loc>
-    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry.html</loc>
@@ -4458,7 +4450,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/physics-units-and-the-original-planck-units_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/common-elements-conventions_simplified.html</loc>
@@ -7514,7 +7506,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-schrodinger-equation-in-the-non-quantum-limit_simplified.html</loc>
@@ -7810,7 +7802,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-spin-that-does-not-precess-bmt-with-no-field_simplified.html</loc>
@@ -8226,7 +8218,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/crossing-in-electrodynamics-one-amplitude-four-processes_simplified.html</loc>
@@ -8466,11 +8458,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange_simplified.html</loc>
@@ -8478,7 +8470,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces_simplified.html</loc>
@@ -8685,20 +8677,12 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/twistor-theory-and-biquaternions_simplified.html</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-instanton-monad-the-euclidean-route-and-the-passages-moved-here_simplified.html</loc>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-null-congruences-generated-by-a-complex-eikonal-and-the-fields-they-carry_simplified.html</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/congruence-twistors-and-the-fields-they-generate_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/empirical-equivalence-with-relativity-and-quantum-theory-through-three-isomorphisms_simplified.html</loc>
@@ -15762,7 +15746,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/the-slices-of-the-reduced-biquaternion-julia-sets.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/the-reduced-biquaternion-iterated-function-systems.html</loc>
@@ -17130,7 +17114,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/the-two-sided-derivative-over-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/fueter-theory-for-biquaternions.html</loc>
@@ -17194,7 +17178,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/biquaternion-rotations-and-lorentz-transformations.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/biquaternion-automorphisms-and-derivations.html</loc>

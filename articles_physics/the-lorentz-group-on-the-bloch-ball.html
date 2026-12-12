@@ -86,7 +86,7 @@
 <li>Two metrics live on the ball and only one belongs to the group. The Klein metric is preserved to $1.7\times10^{-15}$ over a hundred draws; the Bures metric changes under a boost, by $0.224$ on the sample pair given below. The polar split $U=LR$ says why: $R$ is a Bures isometry and $L$ is not.</li>
 <li>The Wigner angle is one number read twice. It is the rotational part of a product of two boosts, it is the residual rotation of the ball, and it is relational: no single state registers it.</li>
 </ol>
-<p>The notation is that of the foundational articles. A Hermitian element is $\tilde Q_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert&lt;1$. The rapidity is written $\theta_{\mathrm{bst}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{bst}}/2)e_t+i\sinh(\theta_{\mathrm{bst}}/2)\vec u$, Hermitian of unit norm.</p>
+<p>The notation is that of the foundational articles. A Hermitian element is $\tilde Q_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert&lt;1$. The rapidity is written $\theta_{\mathrm{rap}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$, Hermitian of unit norm.</p>
 <p>The companion articles supply the pieces:</p>
 <ul>
 <li><em>The Two Actions of One Group: Adjoint and Congruence</em>, for the congruence, its kernel and what it preserves.</li>
@@ -212,17 +212,17 @@ the centre is the maximally mixed state, and the boundary is the set of pure sta
 <p>The fourth row is the material analogue and it is not the same object. The material element's four-vector has an imaginary temporal component and a fixed negative length; the state's has a real temporal component and a positive length. The two are related by the factor $i$ of the previous section and by nothing else.</p>
 <h2 id="the-congruence-on-the-slice">The Congruence on the Slice</h2>
 <h3 id="the-boost-in-components">The boost in components</h3>
-<p><strong>A boost acts on the four-vector by the Lorentz formula, and this is a computation, not an analogy.</strong> Let $\tilde U=\cosh(\theta_{\mathrm{bst}}/2)e_t+i\sinh(\theta_{\mathrm{bst}}/2)\vec u$ with $\vec u$ a real unit vector, and let $\tilde Q=h_te_t+i\vec h$. Write $h_{\parallel}=\vec h\cdot\vec u$ and $\vec h_{\perp}=\vec h-h_{\parallel}\vec u$. Then
+<p><strong>A boost acts on the four-vector by the Lorentz formula, and this is a computation, not an analogy.</strong> Let $\tilde U=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ with $\vec u$ a real unit vector, and let $\tilde Q=h_te_t+i\vec h$. Write $h_{\parallel}=\vec h\cdot\vec u$ and $\vec h_{\perp}=\vec h-h_{\parallel}\vec u$. Then
 $$
-\mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{bst}}+h_{\parallel}\sinh\theta_{\mathrm{bst}}\bigr)e_t
-+i\bigl(h_{\parallel}\cosh\theta_{\mathrm{bst}}+h_t\sinh\theta_{\mathrm{bst}}\bigr)\vec u
+\mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{rap}}+h_{\parallel}\sinh\theta_{\mathrm{rap}}\bigr)e_t
++i\bigl(h_{\parallel}\cosh\theta_{\mathrm{rap}}+h_t\sinh\theta_{\mathrm{rap}}\bigr)\vec u
 +i\vec h_{\perp},
 $$
 which is the Lorentz transformation of $(h_t,\vec h)$ along $\vec u$: the temporal component mixes with the parallel one, the perpendicular one is untouched. Verified on a hundred random boosts and states, worst deviation $1.8\times10^{-15}$.</p>
 <p>On a state the formula is the same formula with $h_t=\tfrac12$. The image is
 $$
-\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_{\Psi})=\tfrac12\Bigl[\bigl(\cosh\theta_{\mathrm{bst}}+s_{\parallel}\sinh\theta_{\mathrm{bst}}\bigr)e_t
-+i\bigl(s_{\parallel}\cosh\theta_{\mathrm{bst}}+\sinh\theta_{\mathrm{bst}}\bigr)\vec u+i\vec s_{\perp}\Bigr],
+\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_{\Psi})=\tfrac12\Bigl[\bigl(\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}\bigr)e_t
++i\bigl(s_{\parallel}\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\bigr)\vec u+i\vec s_{\perp}\Bigr],
 $$
 where $s_{\parallel}=\vec s_{\Psi}\cdot\vec u$. The doubled scalar part of the image is $\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}$, and it is one only at $\theta_{\mathrm{rap}}=0$.</p>
 <h3 id="rotations">Rotations</h3>
@@ -456,7 +456,7 @@ with $\xi_{\mathrm{pot}}$ the angle between the two axes. Verified on a hundred 
 <h2 id="objections">Objections</h2>
 <p>The objection is that a shared group makes the two sectors one theory, and that the ball is then only the velocity space in disguise. The velocity space of the material sector is also a ball, its metric is also the Klein metric, and its isometry group is also the group. If the two balls are the same ball, then purity is speed and the article has established an identification rather than a contrast.</p>
 <p><strong>The answer is that the two balls differ in what fills them, and the difference is measurable.</strong> The material ball is filled by $\vec v$, a vector whose length is fixed by the four-velocity normalisation at every point of the trajectory, and the element is the four-velocity itself, an anti-Hermitian object of norm $-1$. The informational ball is filled by $\vec s_{\Psi}$, a vector whose length is the state's own purity, and the element is the state, a Hermitian object of norm $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$. The two agree on the group, on the metric and on the shape; they disagree on the invariant, on the sign of the form and on what a point means.</p>
-<p>The disagreement has a number. For a boost of rapidity $\theta_{\mathrm{bst}}$ the material four-velocity has $\gamma=\cosh\theta_{\mathrm{bst}}$ and its norm stays at $-1$; the informational element has $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rap}}$ after the boost, its norm stays at its original value, and the projected state's norm is $\tfrac14\cosh^{-2}\theta_{\mathrm{rap}}$. The material object needs no projection, because the normalisation is built into the four-velocity and the boost preserves it. The informational object needs one, because its normalisation is a coordinate the boost moves. That is the whole asymmetry, and it is the reason the corpus says mass is pinned twice and normalisation once.</p>
+<p>The disagreement has a number. For a boost of rapidity $\theta_{\mathrm{rap}}$ the material four-velocity has $\gamma=\cosh\theta_{\mathrm{rap}}$ and its norm stays at $-1$; the informational element has $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rap}}$ after the boost, its norm stays at its original value, and the projected state's norm is $\tfrac14\cosh^{-2}\theta_{\mathrm{rap}}$. The material object needs no projection, because the normalisation is built into the four-velocity and the boost preserves it. The informational object needs one, because its normalisation is a coordinate the boost moves. That is the whole asymmetry, and it is the reason the corpus says mass is pinned twice and normalisation once.</p>
 <p>A second objection is that the Bures metric is the natural metric on states, so the article's group is the wrong group. The answer is that both metrics are natural and they answer different questions. The Bures metric is the metric of distinguishability and its isometry group is the rotation subgroup; the Klein metric is the metric of the group action and its isometry group is the congruence group. A statement about frames must use the second; a statement about measurement must use the first. Confusing them produces exactly the table that puts the running quantity on the norm.</p>
 <h2 id="what-the-isometry-does-not-give">What the Isometry Does Not Give</h2>
 <p>It does not extend the velocity identification beyond the velocity states. The identification $\vec s_{\Psi}=-\vec v$ is exact for a particle of definite velocity, and the previous section shows that it survives the group. It does not extend to a general state. A thermal state has radius $\tanh(\beta\lvert\vec h_{\Psi}\rvert)$, and that rapidity is a property of the Hamiltonian and of the temperature, not of a frame. The two coincide when the Hamiltonian generates the boost whose rapidity is $\beta\lvert\vec h_{\Psi}\rvert$, and equality in that case is not an identity.</p>
@@ -505,7 +505,7 @@ with $\xi_{\mathrm{pot}}$ the angle between the two axes. Verified on a hundred 
 <td>the state's vector, the radius $\lvert\vec s_{\Psi}\rvert$ its impurity coordinate</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{bst}}$</td>
+<td>$\theta_{\mathrm{rap}}$</td>
 <td>the rapidity of a boost</td>
 </tr>
 <tr>

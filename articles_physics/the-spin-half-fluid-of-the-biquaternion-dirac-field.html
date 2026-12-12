@@ -104,7 +104,7 @@ $$</p>
 <p>$$
 \tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(i\,e_t+\vec v\bigr),
 \qquad
-\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
 \gamma=\cosh\theta_{\mathrm{rap}},
 \qquad
@@ -126,9 +126,9 @@ $$</p>
 <h3 id="the-current-and-the-bilinear-that-is-not-the-current">The current, and the bilinear that is not the current</h3>
 <p>The current is the density times the frame element. The polar article proves</p>
 <p>$$
-\tilde J_{\Phi}=\rho_{\mathrm{num}}\,\tilde V_{\Phi}=i\gamma\rho_{\mathrm{num}}\,e_t+\rho_{\mathrm{num}}\gamma\vec v,
+\tilde J_{\Phi}=\rho_{\mathrm{num}}\,\tilde V_{\Phi}=i\gamma\rho_{\mathrm{num}}\,e_t+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$</p>
-<p>so the temporal slot is the charge density $i\gamma\rho_{\mathrm{num}}$ and the spatial part is the current density $\rho_{\mathrm{num}}\gamma\vec v$. The current reads four parameters — the scale, the rapidity and the two angles of the direction — and it reads neither the central angle nor the spatial rotor.</p>
+<p>so the temporal slot is the charge density $i\gamma\rho_{\mathrm{num}}$ and the spatial part is the current density $\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. The current reads four parameters — the scale, the rapidity and the two angles of the direction — and it reads neither the central angle nor the spatial rotor.</p>
 <p>The algebra's own bilinear is not this current, and the polar article proves why: $i\tilde\Xi\tilde\Xi^{*}$ leaves the boost in place and cancels the rotor, so it carries the velocity twice; the outer $i$ then reverses the spatial part, so the bilinear is the current of the mirror image of the motion. The conserved current needs the velocity once and a fixed timelike direction once, and the fixed direction is the odd element the even algebra does not contain. That is a negative result about the algebra and not about the physics: the standard theory has its conserved current, and the word exhibits it as the density times a frame factor.</p>
 <h3 id="the-gordon-split">The Gordon split</h3>
 <p>The current separates into a transport part and a magnetisation part. The Gordon article proves, for a solution,</p>
@@ -160,7 +160,7 @@ $$</p>
 <p>The counting is worth writing out because it is the whole obstruction. A closed one-form on four coordinates has, at each event, four components subject to the six conditions $\partial_{\imath} v_{\jmath}=\partial_{\jmath} v_{\imath}$; the solution set is one function. The velocity of the word has four components subject to one condition, $\langle\tilde V_\Phi\rangle_{\natural}=-1$, so it has three functions of the four coordinates. The gap between three and one is two functions at each event, and those two functions are what the word "spin fluid" names. The scalar field has one function, its action, and no gap.</p>
 <p>The two functions have a classical name and the medium has a classical type. Two functions beyond a gradient is the count of a Clebsch pair: a velocity that is not a gradient reads $\vec\nabla_\Phi\xi_{\mathrm{pot},\mathrm{clb}}/m+\alpha_{\mathrm{clb}}\vec\nabla_\Phi\beta_{\mathrm{clb}}/m$, and its vorticity is the wedge of the pair — in the case where that wedge is the whole vorticity, which is the rank-two case and the only rotational case three dimensions allows. The rank question is settled two paragraphs below, in §<em>What the Clebsch reading tells</em>: the vorticity proper is rank two for every solution, and only the raw derivative reaches higher, through the acceleration. What no pair supplies is the orientation, which the Dirac field carries as the rotor and which a classical fluid does not have at all. A medium with a velocity and an independent orientation is a Cosserat medium, a micropolar fluid, and in its relativistic form the Weyssenhoff–Raabe spin fluid; the classical fluid is its constrained case, in which the orientation is locked to the velocity gradient and the stress is symmetric. The kinematics of the spin-half fluid are those of the general member, and <a href="the-clebsch-potentials-and-the-rank-of-the-vorticity.html">The Clebsch Potentials and the Rank of the Vorticity</a> carries the identification with the count.</p>
 <h3 id="the-closure-test-written-out">The closure test, written out</h3>
-<p>The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=i\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,</p>
+<p>The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=i\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,</p>
 <p>$$
 i\,\frac{\partial\gamma}{\partial r_{\imath}}
 =\frac{\partial}{\partial r'_t}\bigl(\gamma v_{\imath}\bigr),
@@ -168,7 +168,7 @@ i\,\frac{\partial\gamma}{\partial r_{\imath}}
 \text{and}\qquad
 \frac{\partial}{\partial r_j}\bigl(\gamma v_{\imath}\bigr)=\frac{\partial}{\partial r_{\imath}}\bigl(\gamma v_j\bigr).
 $$</p>
-<p>The first pair is the statement that the rapidity does not vary in space unless it also varies in time in a compensating way; for a static flow it forces $\partial_{\imath}\gamma=0$. The second triple is the ordinary statement that the spatial current density $\gamma\vec v$ is curl free. Neither is implied by the Dirac equation. So the general solution has a velocity that is not closed, and the two conditions are the two functions of the counting above.</p>
+<p>The first pair is the statement that the rapidity does not vary in space unless it also varies in time in a compensating way; for a static flow it forces $\partial_{\imath}\gamma=0$. The second triple is the ordinary statement that the spatial current density $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ is curl free. Neither is implied by the Dirac equation. So the general solution has a velocity that is not closed, and the two conditions are the two functions of the counting above.</p>
 <p>A rigid flow is closed. If $\tilde U$ is constant then $\tilde V_\Phi$ is constant, and a constant one-form is exact: it is the gradient of a linear function. So the frozen-frame sector sits inside the gradient sector, and the inclusion is strict in the other direction only for the scalar field, which has no frame at all.</p>
 <h2 id="vorticity-and-its-source">Vorticity and Its Source</h2>
 <h3 id="the-vorticity-2-form">The vorticity 2-form</h3>
@@ -176,7 +176,7 @@ $$</p>
 <p>$$
 \omega_{\imath\jmath}=\frac{\partial v_{\Phi,\jmath}}{\partial R_{\imath}}-\frac{\partial v_{\Phi,\imath}}{\partial R_{\jmath}},
 $$</p>
-<p>with both indices low, as the frame conventions require, and with the four directions the four coordinates. The definition is the component spelling of the element and not a tensor's slot: the four numbers $v_{\Phi,\imath}$ are the four coefficients read in the frame, and $\omega$ is their curl. The three purely spatial components are the curl of the current density $\gamma\vec v$ up to the sign of the metric, and the three mixed components are the time derivative of the current density less the spatial gradient of the energy slot $i\gamma$.</p>
+<p>with both indices low, as the frame conventions require, and with the four directions the four coordinates. The definition is the component spelling of the element and not a tensor's slot: the four numbers $v_{\Phi,\imath}$ are the four coefficients read in the frame, and $\omega$ is their curl. The three purely spatial components are the curl of the current density $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ up to the sign of the metric, and the three mixed components are the time derivative of the current density less the spatial gradient of the energy slot $i\gamma$.</p>
 <p>The vorticity vanishes for the scalar flow and need not vanish for the Dirac flow. For the scalar field the first display of the previous section gives $\omega_{\imath\jmath}=0$ identically. For the Dirac field the general field gives $\omega\ne0$, and the content of this section is to name its source.</p>
 <h3 id="the-frames-gradient-is-the-source">The frame's gradient is the source</h3>
 <p><strong>The vorticity is the frame element's logarithmic derivative, read through the velocity.</strong> Write $\tilde V_{\Phi}=i\tilde U^{-2}$ with $\tilde U$ the boost factor. Differentiating,</p>
@@ -200,7 +200,7 @@ $$</p>
 <p>$$
 \omega_{xy}=\frac{\partial v_{\Phi,y}}{\partial r_x}=\cosh\theta_{\mathrm{rap}}\,\frac{\partial\theta_{\mathrm{rap}}}{\partial r_x}\ne0,
 $$</p>
-<p>and the flow has a circulation around any loop in the $xy$ plane that spans a difference of rapidity. The check was run with unit speed and the rapidity profile above. At $r_x=0.2$, $0.7$ and $1.1$ the difference quotient of $v_{\Phi,y}$ and the closed form $\cosh\theta\,\partial\theta/\partial r_x$ agreed to $1.1\times10^{-10}$ or better, with two of the three agreeing to the last bit. The circulation of the flow, $\oint v_{\Phi,y}\,dr_x$ around the unit square $0\le r_x\le1$, $0\le r_y\le1$ and equal by Stokes to $\int\!\int\omega_{xy}\,dr_xdr_y$ over it, was $0.217\,277\,988\,784\,168\,5$ against the closed form $[\sinh\theta(1)-\sinh\theta(0)]=0.217\,277\,988\,784\,168\,5$, agreeing to all fifteen digits printed. The same loop on the scalar flow of a quadratic action gave a curl of exactly zero.</p>
+<p>and the flow has a circulation around any loop in the $xy$ plane that spans a difference of rapidity. The check was run with unit speed and the rapidity profile above. At $r_x=0.2$, $0.7$ and $1.1$ the difference quotient of $v_{\Phi,y}$ and the closed form $\cosh\theta_{\mathrm{rap}}\,\partial\theta_{\mathrm{rap}}/\partial r_x$ agreed to $1.1\times10^{-10}$ or better, with two of the three agreeing to the last bit. The circulation of the flow, $\oint v_{\Phi,y}\,dr_x$ around the unit square $0\le r_x\le1$, $0\le r_y\le1$ and equal by Stokes to $\int\!\int\omega_{xy}\,dr_xdr_y$ over it, was $0.217\,277\,988\,784\,168\,5$ against the closed form $[\sinh\theta_{\mathrm{rap}}(1)-\sinh\theta_{\mathrm{rap}}(0)]=0.217\,277\,988\,784\,168\,5$, agreeing to all fifteen digits printed. The same loop on the scalar flow of a quadratic action gave a curl of exactly zero.</p>
 <p>So the vorticity is real, it is produced by the frame's gradient alone, and the scalar sector cannot produce it. That is the difference the title of this article names.</p>
 <h3 id="what-the-vorticity-is-not">What the vorticity is not</h3>
 <p>It is not the spin. The spin direction is the rotor's image of the axis, and the vorticity is the curl of the velocity. The two are independent parameters of the word, and the field equation is what ties them; this article does not solve that tie, and the articles on spin fluid physics and on the Frenkel condition take it up. What can be said without solving it is that a fluid whose vorticity and whose spin direction are unrelated at each event is a legitimate solution of the kinematics, and that a fluid closure has to add the relation.</p>
@@ -460,7 +460,7 @@ $$</p>
 <td>Proper density</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{bst}}$</td>
+<td>$\theta_{\mathrm{rap}}$</td>
 <td>Rapidity of the boost</td>
 </tr>
 <tr>
@@ -472,7 +472,7 @@ $$</p>
 <td>Unit vector of the boost axis</td>
 </tr>
 <tr>
-<td>$\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$</td>
+<td>$\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$</td>
 <td>Three-velocity</td>
 </tr>
 <tr>

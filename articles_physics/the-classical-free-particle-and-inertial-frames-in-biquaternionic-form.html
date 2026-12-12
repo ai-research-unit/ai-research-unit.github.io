@@ -106,16 +106,16 @@ d\tau = \frac{dr'_t}{\gamma}, \qquad \gamma = \frac{1}{\sqrt{1 - \vec v^{2}}}=\c
 $$</p>
 <p>The four-velocity is the derivative of the four-position with respect to proper time,</p>
 <p>$$
-\tilde{V}_{\Phi} = \frac{d\tilde R_\Phi}{d\tau} = \gamma\left(i\,e_t + \vec v\right) = i\gamma\,e_t + \gamma\vec v \in \mathbb{B}_{\Phi} ,
+\tilde{V}_{\Phi} = \frac{d\tilde R_\Phi}{d\tau} = \gamma\left(i\,e_t + \vec v\right) = i\gamma\,e_t + \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} \in \mathbb{B}_{\Phi} ,
 $$</p>
-<p>again an element of the material sector: imaginary scalar part $i\gamma$, real vector part $\gamma\vec v$. Its biquaternion norm is fixed,</p>
+<p>again an element of the material sector: imaginary scalar part $i\gamma$, real vector part $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. Its biquaternion norm is fixed,</p>
 <p>$$
 \boxed{\;\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = \gamma^2\left(-1 + \vec v^2\right) = -1\;},
 $$</p>
 <p>which is the biquaternion form of the relativistic normalization $\sum_{\imath}\varepsilon_{\imath} v_{\imath} v_{\imath} = -1$. The normalization is a <strong>constraint</strong>, not an identity: it selects the four-velocities of physical particles from among all elements of $\mathbb{B}_{\Phi}$.</p>
 <p>The four-momentum is the mass times the four-velocity,</p>
 <p>$$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi, \qquad E = \gamma m, \qquad \vec p_\Phi = \gamma m\vec v,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi, \qquad E = m\cosh\theta_{\mathrm{rap}}, \qquad \vec p_\Phi = m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$</p>
 <p>and it too lies in $\mathbb{B}_{\Phi}$. Its biquaternion norm is the mass-shell relation,</p>
 <p>$$
@@ -154,9 +154,9 @@ $$</p>
 <p>The set of such rotors is the group $SL(2,\mathbb{C})$, the double cover of the restricted Lorentz group, and the action preserves $\mathbb{B}_{\Phi}$ and the biquaternion norm: if $\tilde R_\Phi \in \mathbb{B}_{\Phi}$ then $\tilde{R}_{\Phi,2} \in \mathbb{B}_{\Phi}$, and $\langle\tilde{R}_{\Phi,2}\rangle_{\natural} = \langle\tilde R_\Phi\rangle_{\natural}$. The group lives in the full algebra $\mathbb{B}$ — neither sector is closed under multiplication — and it acts on the material sector, which is a module rather than an algebra.</p>
 <p>The different Lorentz transformations have rotors in different subspaces. A <strong>pure boost</strong> along the unit direction $\vec u_{\mathrm b}$ has the rotor</p>
 <p>$$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b} \in \mathbb{B}_{\Psi} ,
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b} \in \mathbb{B}_{\Psi} ,
 $$</p>
-<p>which is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, and hence acts by $\tilde R_\Phi \mapsto \tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}$. The rapidity $\theta_{\mathrm{bst}}$ is related to the frame velocity $V = V\vec u_{\mathrm b}$ by</p>
+<p>which is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, and hence acts by $\tilde R_\Phi \mapsto \tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}$. The rapidity $\theta_{\mathrm{rap}}$ is related to the frame velocity $V = V\vec u_{\mathrm b}$ by</p>
 <p>$$
 \cosh\theta_{\mathrm{rap}} = \gamma_V, \qquad \sinh\theta_{\mathrm{rap}} = \gamma_V V, \qquad \tanh\theta_{\mathrm{rap}} = V, \qquad \gamma_V = \frac{1}{\sqrt{1 - V^2}} .
 $$</p>
@@ -179,9 +179,9 @@ $$</p>
 <h2 id="the-non-relativistic-limit-the-boost-becomes-a-shear">The Non-Relativistic Limit: the Boost Becomes a Shear</h2>
 <p>The free particle has a non-relativistic limit, and its transformation law has one too. The limit is instructive because the transformation does <strong>not</strong> remain a rotor conjugation.</p>
 <h3 id="expanding-the-boost-rotor">Expanding the Boost Rotor</h3>
-<p>Let the frame move with small velocity $V \ll 1$ along $\vec u_{\mathrm b}$, so that the rapidity is small, $\theta_{\mathrm{bst}} \approx V$. Expanding the boost rotor,</p>
+<p>Let the frame move with small velocity $V \ll 1$ along $\vec u_{\mathrm b}$, so that the rapidity is small, $\theta_{\mathrm{rap}} \approx V$. Expanding the boost rotor,</p>
 <p>$$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b} = e_t + \frac{iV}{2}\,\vec u_{\mathrm b} + O\!\left(V^2\right) .
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b} = e_t + \frac{iV}{2}\,\vec u_{\mathrm b} + O\!\left(V^2\right) .
 $$</p>
 <p>To first order in $V$ the rotor is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, so the action on a material vector is $\tilde R_\Phi \mapsto \tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}$, and hence</p>
 <p>$$
@@ -272,7 +272,7 @@ $$</p>
 </tr>
 <tr>
 <td>Boost</td>
-<td>$\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
+<td>$\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$</td>
 <td>$\mathbb{B}_{\Psi}$</td>
 </tr>
 <tr>
@@ -363,8 +363,8 @@ $$</p>
 <td>Rotor conjugation (frame change)</td>
 </tr>
 <tr>
-<td>$\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
-<td>Boost rotor, in $\mathbb{B}_{\Psi}$; $\tanh\theta_{\mathrm{bst}} = V$</td>
+<td>$\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$</td>
+<td>Boost rotor, in $\mathbb{B}_{\Psi}$; $\tanh\theta_{\mathrm{rap}} = V$</td>
 </tr>
 <tr>
 <td>$R = \cos\frac{\theta_{\mathrm{rot}}}{2} + \sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$</td>

@@ -92,8 +92,8 @@ $$
 $$
 and the boost rotor, the Lorentz rotor $\tilde U_{\Psi,\mathrm b}$, is
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u = \exp((\theta_{\mathrm{bst}}/2)\,i\vec u),
-\qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1,\qquad \tanh\theta_{\mathrm{bst}} = v_b,
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u = \exp((\theta_{\mathrm{rap}}/2)\,i\vec u),
+\qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1,\qquad \tanh\theta_{\mathrm{rap}} = v_b,
 $$
 Hermitian and of unit norm. Throughout, $c$ is the speed of light in the medium, $\vec v$ a particle velocity, $\rho$ the geodesic distance in velocity space and $\theta_{\mathrm{rap}} = \rho/c$ the rapidity.</p>
 <p>The companion articles supply the pieces:</p>
@@ -107,7 +107,7 @@ Hermitian and of unit norm. Throughout, $c$ is the speed of light in the medium,
 </ul>
 <h2 id="the-velocity-manifold">The Velocity Manifold</h2>
 <h3 id="the-four-velocity-hyperboloid">The four-velocity hyperboloid</h3>
-<p>The four-velocity is a unit timelike element: $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, identically in $\vec v$, so as the three components of $\vec v$ range over the open ball $|\vec v|&lt;c$ the tip of $\tilde{V}_{\Phi}$ runs over a three-dimensional quadric in the real four-space $\mathbb{B}_{\Phi}$. Written in the real coordinates $(\gamma c, \gamma\vec v)$ the quadric is
+<p>The four-velocity is a unit timelike element: $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, identically in $\vec v$, so as the three components of $\vec v$ range over the open ball $|\vec v|&lt;c$ the tip of $\tilde{V}_{\Phi}$ runs over a three-dimensional quadric in the real four-space $\mathbb{B}_{\Phi}$. Written in the real coordinates $(\gamma c, \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}})$ the quadric is
 $$
 (\gamma c)^2-\gamma^2\vec v^2 = c^2\gamma^2\Bigl(1-\vec v^{2}\Bigr) = c^2\cosh^{2}\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}} = c^2 ,
 $$
@@ -169,7 +169,7 @@ The boundary points are the lightlike ends of the chord, and this is why the met
 <h3 id="the-relative-velocity-formula-as-a-distance">The relative-velocity formula as a distance</h3>
 <p>The classical formula that this packages is the relative velocity of two particles. Writing $\theta$ for the angle between the two velocities, the definition $v_{\mathrm{rel}} = c\tanh(d/c)$ inverts the proposition into
 $$
-\cosh\frac{d}{c} = \cosh\theta_{\mathrm{bst},1}\cosh\theta_{\mathrm{bst},2}-\cos\theta\,\sinh\theta_{\mathrm{bst},1}\sinh\theta_{\mathrm{bst},2} ,
+\cosh\frac{d}{c} = \cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}-\cos\theta\,\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2} ,
 $$
 and the relative speed is the fourth side of the relation, $v_{\mathrm{rel}} = c\tanh(d/c)$ with
 $$
@@ -181,7 +181,7 @@ Read as a statement of geometry rather than of kinematics, this is the <strong>h
 <h3 id="collinear-composition">Collinear composition</h3>
 <p>For two boosts along the same line the composition is the degenerate triangle in which the three vertices are collinear in the geometry and the sides add. The rapidity is additive,
 $$
-\theta_{\mathrm{rap},\mathrm{tot}} = \theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2},\qquad v_{\mathrm{tot}} = c\tanh(\theta_{\mathrm{bst},1}+\theta_{\mathrm{bst},2}) = \frac{v_1+v_2}{1+v_1v_2},
+\theta_{\mathrm{rap},\mathrm{tot}} = \theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2},\qquad v_{\mathrm{tot}} = c\tanh(\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}) = \frac{v_1+v_2}{1+v_1v_2},
 $$
 which is Einstein's addition law, and the statement that the additive variable is the <em>arc length</em> in velocity space and not the velocity is the statement that the composition is not vector addition: a vector space would give $\vec v_{\mathrm{tot}} = \vec v_1+\vec v_2$, and the geodesic parametrised by arc length gives the formula above instead. The bound $v&lt;c$ is the statement that the geodesic does not reach the boundary in finite arc length.</p>
 <p><strong>The algebraic form of the collinear law.</strong> In the algebra the same law is a single product. The proper velocity $\tilde V_{\Phi,\mathrm p}=\gamma(e_t+\beta i\vec u)$, with $\vec u$ the unit real vector of the velocity, is a unimodular paravector, and the composition is $\tilde V_{\Phi,\mathrm{tot},\mathrm p}=\tilde V_{\Phi,\mathrm p,2}\tilde V_{\Phi,\mathrm p,1}$, whose scalar part is the composed Lorentz factor and whose vector part is the composed velocity; the two displayed formulas are the two parts of that product. The product form, with the paravector interpretation, the four-velocity relation and the boost rule, is <em>Paravectors and the Geometry of Spacetime</em>; it is what makes the collinear composition a multiplication rather than a trigonometric computation.</p>
@@ -312,7 +312,7 @@ the infinitesimal form of the statement that the area swept out per unit materia
 <td>Composition law of two boosts (spherical type)</td>
 </tr>
 <tr>
-<td>$\cosh\frac{d}{c} = \cosh\theta_{\mathrm{bst},1}\cosh\theta_{\mathrm{bst},2}-\cos\theta\sinh\theta_{\mathrm{bst},1}\sinh\theta_{\mathrm{bst},2}$</td>
+<td>$\cosh\frac{d}{c} = \cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}-\cos\theta\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2}$</td>
 <td>Relative velocity (hyperbolic law of cosines)</td>
 </tr>
 <tr>
