@@ -91,7 +91,7 @@ $$</p>
 <p>$$
 \tilde U_{\Psi}=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),
 \qquad
-\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
+\tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$</p>
 <p>and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ unit real vectors. The boost factor is Hermitian, $\tilde U_\Psi^{*}=\tilde U_\Psi$, has unit norm, and has positive-definite image; the rotation factor is a unit real quaternion, $\tilde u_{\mathrm r}^{*}\tilde u_{\mathrm r}=e_t$ and $\bar{\tilde u}_{\mathrm r}=\tilde u_{\mathrm r}$.</p>
 <h3 id="what-each-factor-is">What Each Factor Is</h3>
@@ -115,7 +115,7 @@ $$</p>
 <td>$\tilde u_{\mathrm r}$</td>
 <td>$SU(2)\subset\mathbb{B}_H$</td>
 <td>$*$-unitary, real coefficients</td>
-<td>$\theta_{\mathrm{axr}}\in[0,2\pi]$, $\vec u_{\mathrm r}\in S^{2}$</td>
+<td>$\theta_{\mathrm{rot}}\in[0,2\pi]$, $\vec u_{\mathrm r}\in S^{2}$</td>
 </tr>
 </tbody>
 </table></div>
@@ -211,7 +211,7 @@ $$</p>
 $$</p>
 <p>and this is the two-to-one cover showing itself in the coordinates. Positivity is therefore not a technical convenience: it is the choice of a sheet.</p>
 <h3 id="what-uniqueness-is-not">What Uniqueness Is Not</h3>
-<p>Uniqueness of the word does not mean that the six parameters are unique as functions on the group. It means they are unique as functions <em>given the positive sheet</em>. The rotation factor's parameters are themselves ambiguous at $\theta_{\mathrm{axr}}=2\pi$, where the axis is undefined, and at $\theta_{\mathrm{axr}}=\pi$, where the axis is defined only up to sign. Those are properties of the rotation subgroup alone and are treated in <em>The Group of Unit-Norm Biquaternions</em>.</p>
+<p>Uniqueness of the word does not mean that the six parameters are unique as functions on the group. It means they are unique as functions <em>given the positive sheet</em>. The rotation factor's parameters are themselves ambiguous at $\theta_{\mathrm{rot}}=2\pi$, where the axis is undefined, and at $\theta_{\mathrm{rot}}=\pi$, where the axis is defined only up to sign. Those are properties of the rotation subgroup alone and are treated in <em>The Group of Unit-Norm Biquaternions</em>.</p>
 <h2 id="the-dimension-count">The Dimension Count</h2>
 <h3 id="six-equals-three-plus-three">Six Equals Three Plus Three</h3>
 <p>The group has real dimension six. The boost factor has three parameters and the rotation factor three, and the word is a bijection, so the count is consistent. Two counts are worth doing because a reader will meet both.</p>
@@ -259,14 +259,14 @@ $$</p>
 <p>$G\cong\mathbb{R}^{3}\times SU(2)$ is a diffeomorphism, so $G$ is connected, simply connected, and homotopy equivalent to $S^{3}$. The word is the proof: $\mathbb{R}^{3}$ is contractible and $SU(2)\cong S^{3}$.</p>
 <h2 id="the-exceptional-cases">The Exceptional Cases</h2>
 <h3 id="the-identity">The Identity</h3>
-<p>$\tilde U_{\mathrm{lor}}=e_t$ has $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{axr}}=0$. The boost direction and the rotation axis are both undefined at that point, and the word's parameters are not coordinates there in the strict sense: the map from parameters to elements is not injective on a neighbourhood of the origin of the direction spheres. This is the usual defect of a spherical parametrisation and it is repaired by using the vector parameters $\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and $\theta_{\mathrm{axr}}\vec u_{\mathrm r}$, which are single-valued.</p>
+<p>$\tilde U_{\mathrm{lor}}=e_t$ has $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{rot}}=0$. The boost direction and the rotation axis are both undefined at that point, and the word's parameters are not coordinates there in the strict sense: the map from parameters to elements is not injective on a neighbourhood of the origin of the direction spheres. This is the usual defect of a spherical parametrisation and it is repaired by using the vector parameters $\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and $\theta_{\mathrm{rot}}\vec u_{\mathrm r}$, which are single-valued.</p>
 <h3 id="the-central-elements">The Central Elements</h3>
-<p>$\pm e_t$ both have $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{axr}}\in\{0,2\pi\}$. The element $-e_t$ is the rotation by $2\pi$, whose axis is arbitrary. The word is still unique — the boost factor is $e_t$ in both cases — but the rotation factor's axis is not.</p>
-<p><strong>The angle's range is closed at $2\pi$ for this reason.</strong> The endpoint is the element $-e_t$, and an element whose polar rotation is $-e_t$ has its word only there, so a half-open interval $[0,2\pi)$ would cut those elements out of the image of the word. Verified: on one hundred random unit elements the word reproduces the element with $\theta_{\mathrm{axr}}&lt;2\pi$, while one hundred elements whose polar rotation is $-e_t$ all have $\theta_{\mathrm{axr}}=2\pi$, where the axis is not defined.</p>
+<p>$\pm e_t$ both have $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{rot}}\in\{0,2\pi\}$. The element $-e_t$ is the rotation by $2\pi$, whose axis is arbitrary. The word is still unique — the boost factor is $e_t$ in both cases — but the rotation factor's axis is not.</p>
+<p><strong>The angle's range is closed at $2\pi$ for this reason.</strong> The endpoint is the element $-e_t$, and an element whose polar rotation is $-e_t$ has its word only there, so a half-open interval $[0,2\pi)$ would cut those elements out of the image of the word. Verified: on one hundred random unit elements the word reproduces the element with $\theta_{\mathrm{rot}}&lt;2\pi$, while one hundred elements whose polar rotation is $-e_t$ all have $\theta_{\mathrm{rot}}=2\pi$, where the axis is not defined.</p>
 <h3 id="the-wall-elements">The Wall Elements</h3>
 <p>An element of the group is never null, since its norm is $1$. What can be null is the <em>generator</em>: a scalar-free $\tilde X$ with $\langle\tilde X\rangle_{\natural}=0$ is nilpotent, and its exponential is a unipotent element $e_t+\tilde X$. The word handles such an element without degenerating: it has ordinary polar factors, and its scalar part is only $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}$. The null generator is the exceptional case of the exponential chart, not of the word.</p>
 <h3 id="the-rotation-at-math171">The Rotation at $\pi$</h3>
-<p>At $\theta_{\mathrm{axr}}=\pi$ the rotation factor is $\vec u_{\mathrm r}$ itself, since $\cos\tfrac{\pi}{2}=0$ and $\sin\tfrac{\pi}{2}=1$. In the rotation group $SO(3)$ a half-turn's axis is a line and not a ray, so $\pm\vec u_{\mathrm r}$ describe the same rotation; in the group they describe the two different rotors $\pm\vec u_{\mathrm r}$, because a rotor is a unit quaternion and not a rotation. The half-turn is therefore the place where the word's parameters are injective and the projection to $SO(3)$ is not.</p>
+<p>At $\theta_{\mathrm{rot}}=\pi$ the rotation factor is $\vec u_{\mathrm r}$ itself, since $\cos\tfrac{\pi}{2}=0$ and $\sin\tfrac{\pi}{2}=1$. In the rotation group $SO(3)$ a half-turn's axis is a line and not a ray, so $\pm\vec u_{\mathrm r}$ describe the same rotation; in the group they describe the two different rotors $\pm\vec u_{\mathrm r}$, because a rotor is a unit quaternion and not a rotation. The half-turn is therefore the place where the word's parameters are injective and the projection to $SO(3)$ is not.</p>
 <h2 id="the-two-exceptional-cases-of-the-cover">The Two Exceptional Cases of the Cover</h2>
 <h3 id="the-sign">The Sign</h3>
 <p>The map $\tilde U\mapsto\mathrm{Cg}_{\tilde U}$ is two-to-one, with kernel $\{\pm e_t\}$. In the word, the sign shows up as the simultaneous sign flip of the two factors, excluded by positivity. So the word fixes a sheet, and a continuous path in the group that returns to its starting point may return to the <em>other</em> sheet: a rotation by $2\pi$ in the rotation factor does exactly that.</p>
@@ -318,7 +318,7 @@ $$</p>
 <td>rapidity and boost axis</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$</td>
+<td>$\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$</td>
 <td>rotation angle and axis</td>
 </tr>
 <tr>

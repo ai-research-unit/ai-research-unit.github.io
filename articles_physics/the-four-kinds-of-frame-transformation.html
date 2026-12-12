@@ -125,7 +125,7 @@ $$</p>
 <h3 id="elliptic">Elliptic</h3>
 <p>$\tau$ real with $\lvert\tau\rvert&lt;2$. Then $\tau^{2}-4&lt;0$ and the eigenvalues are</p>
 <p>$$
-\eta_{\pm}=e^{\pm i\theta_{\mathrm{axr}}/2},\qquad \tau=2\cos\tfrac{\theta_{\mathrm{axr}}}{2},\qquad \theta_{\mathrm{axr}}\in(0,2\pi).
+\eta_{\pm}=e^{\pm i\theta_{\mathrm{rot}}/2},\qquad \tau=2\cos\tfrac{\theta_{\mathrm{rot}}}{2},\qquad \theta_{\mathrm{rot}}\in(0,2\pi).
 $$</p>
 <p>The element is conjugate to a rotation. The whole rotation subgroup is elliptic, and conversely every elliptic element is a rotation in some frame.</p>
 <h3 id="hyperbolic">Hyperbolic</h3>
@@ -143,7 +143,7 @@ $$</p>
 <h3 id="loxodromic">Loxodromic</h3>
 <p>$\tau$ not real. Then the eigenvalues are a complex pair ${\imath},\mu^{-1}$ with $\mu$ neither real nor of unit modulus:</p>
 <p>$$
-\mu=re^{i\theta_{\mathrm{axr}}/2},\qquad r&gt;0,\ r\neq1,\ \theta_{\mathrm{axr}}\notin\{0,2\pi\},
+\mu=re^{i\theta_{\mathrm{rot}}/2},\qquad r&gt;0,\ r\neq1,\ \theta_{\mathrm{rot}}\notin\{0,2\pi\},
 $$</p>
 <p>and the element is conjugate to a boost times a rotation about the <em>same</em> axis, with both parameters nonzero. That is the normal element of <em>Boosts and Rotations Commute on Collinear Axes: The Normal Transformations</em> in its non-degenerate case, and the name is the classical one for a screw motion.</p>
 <h3 id="why-these-are-all">Why These Are All</h3>
@@ -162,9 +162,9 @@ $$</p>
 <tbody>
 <tr>
 <td>elliptic</td>
-<td>$2\cos\tfrac{\theta_{\mathrm{axr}}}{2}$, $\lvert\tau\rvert&lt;2$</td>
-<td>$e^{\pm i\theta_{\mathrm{axr}}/2}$</td>
-<td>rotation through $\theta_{\mathrm{axr}}$</td>
+<td>$2\cos\tfrac{\theta_{\mathrm{rot}}}{2}$, $\lvert\tau\rvert&lt;2$</td>
+<td>$e^{\pm i\theta_{\mathrm{rot}}/2}$</td>
+<td>rotation through $\theta_{\mathrm{rot}}$</td>
 </tr>
 <tr>
 <td>hyperbolic</td>
@@ -180,8 +180,8 @@ $$</p>
 </tr>
 <tr>
 <td>loxodromic</td>
-<td>$2r\cos\tfrac{\theta_{\mathrm{axr}}}{2}+i(\ldots)$</td>
-<td>$re^{i\theta_{\mathrm{axr}}/2}$, $r^{-1}e^{-i\theta_{\mathrm{axr}}/2}$</td>
+<td>$2r\cos\tfrac{\theta_{\mathrm{rot}}}{2}+i(\ldots)$</td>
+<td>$re^{i\theta_{\mathrm{rot}}/2}$, $r^{-1}e^{-i\theta_{\mathrm{rot}}/2}$</td>
 <td>boost times rotation, same axis</td>
 </tr>
 </tbody>
@@ -303,7 +303,7 @@ $$</p>
 </table></div>
 <p>Only the last row needs two generators, and only the third needs a generator outside the six: the six are a basis, but a null combination of them is not one of the six.</p>
 <h3 id="why-the-fourth-kind-needs-the-product">Why the Fourth Kind Needs the Product</h3>
-<p>The exponential of a single element of $\mathfrak{sl}_2(\mathbb{C})$ is never loxodromic in the generic sense unless the element has both a real and an imaginary part along commuting directions: $\exp(K+\tfrac12\theta_{\mathrm{axr}}J)$ with $[K,J]=0$ gives a screw. For non-commuting generators the exponential is hyperbolic, elliptic or parabolic according to its trace, and the loxodromic examples are all normal. So the fourth kind is the normal class's non-degenerate case and is not a new phenomenon.</p>
+<p>The exponential of a single element of $\mathfrak{sl}_2(\mathbb{C})$ is never loxodromic in the generic sense unless the element has both a real and an imaginary part along commuting directions: $\exp(K+\tfrac12\theta_{\mathrm{rot}}J)$ with $[K,J]=0$ gives a screw. For non-commuting generators the exponential is hyperbolic, elliptic or parabolic according to its trace, and the loxodromic examples are all normal. So the fourth kind is the normal class's non-degenerate case and is not a new phenomenon.</p>
 <h2 id="the-exceptional-cases">The Exceptional Cases</h2>
 <h3 id="the-central-elements">The Central Elements</h3>
 <p>$\tau=\pm2$ with the element central means $\tilde U=\pm e_t$. These are diagonalisable — they are scalar matrices — and they are neither parabolic nor any of the other three: they are the degenerate members of all four classes at once. A classification by trace must exclude them by hand, and the excluding condition is "not a multiple of the identity".</p>
@@ -330,7 +330,7 @@ $$</p>
 <td>the trace of the matrix, the classifier</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{axr}}$</td>
+<td>$\theta_{\mathrm{rot}}$</td>
 <td>the elliptic angle, i.e. the rotation angle of the elliptic class</td>
 </tr>
 <tr>
@@ -338,8 +338,8 @@ $$</p>
 <td>the hyperbolic rapidity of the hyperbolic class</td>
 </tr>
 <tr>
-<td>$\mu=re^{i\theta_{\mathrm{axr}}/2}$</td>
-<td>the loxodromic eigenvalue, $\theta_{\mathrm{axr}}$ its phase angle</td>
+<td>$\mu=re^{i\theta_{\mathrm{rot}}/2}$</td>
+<td>the loxodromic eigenvalue, $\theta_{\mathrm{rot}}$ its phase angle</td>
 </tr>
 <tr>
 <td>unipotent</td>

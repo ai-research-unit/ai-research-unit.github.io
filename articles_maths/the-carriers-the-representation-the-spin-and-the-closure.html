@@ -135,9 +135,9 @@ $$</p>
 N(\tilde Q)=Q_t^2+Q_x^2+Q_y^2+Q_z^2,
 $$</p>
 <p>multiplicative, and vanishing exactly on the elements without an inverse. An element is <strong>invertible</strong> when $N(\tilde Q)\ne0$. An element is of norm one, or a <strong>unit</strong>, when $XX^{*}=e_t$; the units form the group $G=\mathrm U(2)$, of real dimension $4$, and every unit is invertible, since $X^{-1}=X^{*}$. The converse fails: the invertible group is $\mathbb{B}^{\times}\cong GL_2(\mathbb{C})$, of real dimension $8$, and $2e_t$ is invertible without being a unit.</p>
-<p><strong>The rotor.</strong> A <strong>unit real axis</strong> is a real pure element $\vec u_{\mathrm r}$ with $(\vec u_{\mathrm r},\vec u_{\mathrm r})=1$ for the positive definite form on $\mathfrak{k}$. For a real angle $\theta_{\mathrm{axr}}$ the <strong>rotor</strong> is</p>
+<p><strong>The rotor.</strong> A <strong>unit real axis</strong> is a real pure element $\vec u_{\mathrm r}$ with $(\vec u_{\mathrm r},\vec u_{\mathrm r})=1$ for the positive definite form on $\mathfrak{k}$. For a real angle $\theta_{\mathrm{rot}}$ the <strong>rotor</strong> is</p>
 <p>$$
-\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r},
+\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r},
 $$</p>
 <p>with real coefficients and $\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{*}=e_t$. The rotors form $Sp(1)$, the unit sphere of the quaternion layer, of real dimension $3$.</p>
 <p><strong>The operators.</strong> For an element $X$ the four operators used below are</p>
@@ -197,9 +197,9 @@ $$</p>
 <p>The <strong>adjoint action</strong> on the pure part, $\varrho_{\mathrm{ad}}(u)=\operatorname{Ad}_u$. It preserves $\mathfrak{k}$, because $u\vec vu^{*}$ is again a real pure element for $\vec v\in\mathfrak{k}$ and $u\in G$, and it preserves the form, because the norm is multiplicative, $N(u)N(u^{*})=N(uu^{*})=1$, so $N(u\vec vu^{*})=N(\vec v)$, and the form is recovered from the norm by $(\vec p,\vec q)=\tfrac14\bigl(N(\vec p+\vec q)-N(\vec p-\vec q)\bigr)$. So $\varrho_{\mathrm{ad}}$ is a homomorphism $G\to SO(\mathfrak{k})$.</p>
 <p>The <strong>plane action</strong> on a real plane, $\varrho_{\mathrm{def}}(X)=L_X$. Unlike the other two it is defined for every element of the algebra and not only for the units, because left multiplication is multiplicative on the whole algebra. The plane it acts on is described in <em>The Carriers</em>.</p>
 <p><strong>Definition (carrier).</strong> A <strong>carrier</strong> is a nonzero real subspace of $\mathbb{B}$ that is invariant and irreducible under one of these actions. The action is part of the carrier, because the same subspace can be reducible for one action and irreducible for another. The three carriers are computed in <em>The Carriers</em>, and the list is complete: there are three and no more, which is proved in <em>Three and No More</em> and not assumed.</p>
-<p><strong>How the rotor performs the rotation.</strong> For the rotor of an axis $\vec u_{\mathrm r}$ and an angle $\theta_{\mathrm{axr}}$, the operator $\operatorname{Ad}_{\tilde u_{\mathrm r}}$ on $\mathfrak{k}$ is the rotation about $\vec u_{\mathrm r}$ through $\theta_{\mathrm{axr}}$:</p>
+<p><strong>How the rotor performs the rotation.</strong> For the rotor of an axis $\vec u_{\mathrm r}$ and an angle $\theta_{\mathrm{rot}}$, the operator $\operatorname{Ad}_{\tilde u_{\mathrm r}}$ on $\mathfrak{k}$ is the rotation about $\vec u_{\mathrm r}$ through $\theta_{\mathrm{rot}}$:</p>
 <p>$$
-\operatorname{Ad}_{\tilde u_{\mathrm r}}(\vec v)=\vec v_\parallel+\vec v_\perp\cos\theta_{\mathrm{axr}}+(\vec u_{\mathrm r}\times\vec v)\sin\theta_{\mathrm{axr}},
+\operatorname{Ad}_{\tilde u_{\mathrm r}}(\vec v)=\vec v_\parallel+\vec v_\perp\cos\theta_{\mathrm{rot}}+(\vec u_{\mathrm r}\times\vec v)\sin\theta_{\mathrm{rot}},
 $$</p>
 <p>with $\vec v_\parallel=(\vec u_{\mathrm r}\cdot\vec v)\vec u_{\mathrm r}$ and $\vec v_\perp=\vec v-\vec v_\parallel$. The angle appears halved in the rotor because the rotor enters twice, once on each side, and the two halves add. The map $Sp(1)\to SO(\mathfrak{k})$ is onto with kernel $\{\pm e_t\}$, so a rotation has two rotors and the cover is two to one.</p>
 <p><strong>The generator.</strong> The <strong>generator</strong> along the axis is the real pure element</p>
@@ -208,9 +208,9 @@ A(\vec u_{\mathrm r})=\tfrac12\vec u_{\mathrm r},
 $$</p>
 <p>and $A_k=\tfrac12\vec e_k$ for the three coordinate axes. It is one half of the axis, and it lies in $\mathfrak{k}$. The derivative at $t=0$ of $t\mapsto\varrho(\exp t\vec u_{\mathrm r})$ is $\varrho(\vec u_{\mathrm r})$, so the generator of the action is $\varrho(A)$, and</p>
 <p>$$
-\varrho(\tilde u_{\mathrm r})=\exp\bigl(\theta_{\mathrm{axr}}\,\varrho(A(\vec u_{\mathrm r}))\bigr).
+\varrho(\tilde u_{\mathrm r})=\exp\bigl(\theta_{\mathrm{rot}}\,\varrho(A(\vec u_{\mathrm r}))\bigr).
 $$</p>
-<p>This is the exponential form used below: real operator, real exponent, no $i$ in the display. The Hermitian element of the corpus is $\tilde S(\vec u_{\mathrm r})=\tfrac12 i\vec u_{\mathrm r}\cdot\vec e=iA$, and the two forms agree, since $-i\theta_{\mathrm{axr}}\tilde S=\theta_{\mathrm{axr}}A$.</p>
+<p>This is the exponential form used below: real operator, real exponent, no $i$ in the display. The Hermitian element of the corpus is $\tilde S(\vec u_{\mathrm r})=\tfrac12 i\vec u_{\mathrm r}\cdot\vec e=iA$, and the two forms agree, since $-i\theta_{\mathrm{rot}}\tilde S=\theta_{\mathrm{rot}}A$.</p>
 <p><strong>The two identities.</strong> Every computation below follows from two identities, and from nothing else. At a unit real axis $\vec u_{\mathrm r}$ and its idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$,</p>
 <p>$$
 \vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\vec u_{\mathrm r}=-i\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
@@ -425,14 +425,14 @@ $$</p>
 \Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\mathbb{R}\bigl\{\tilde\Pi_{\mathrm{id},+},\ i\tilde\Pi_{\mathrm{id},+}\bigr\},
 $$</p>
 <p>of real dimension $2$, with the real basis $p_1=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ and $p_2=i\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$. The plane lies in the left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, so $L_X\Sigma\subseteq S_+$ for every $X$, and it carries the one-sided action. The axis is a parameter of the family and not a datum of the algebra.</p>
-<p><strong>The action.</strong> Left multiplication, $\varrho_{\mathrm{def}}(X)=L_X$. On the plane the rotor acts by a phase of half its angle, and this is where the half-integer arises. By the first identity, $\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+}$, so for the rotor $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r}$,</p>
+<p><strong>The action.</strong> Left multiplication, $\varrho_{\mathrm{def}}(X)=L_X$. On the plane the rotor acts by a phase of half its angle, and this is where the half-integer arises. By the first identity, $\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+}$, so for the rotor $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r}$,</p>
 <p>$$
-\tilde u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\Bigl(\cos\tfrac{\theta_{\mathrm{axr}}}{2}-i\sin\tfrac{\theta_{\mathrm{axr}}}{2}\Bigr)\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=e^{-i\theta_{\mathrm{axr}}/2}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}).
+\tilde u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\Bigl(\cos\tfrac{\theta_{\mathrm{rot}}}{2}-i\sin\tfrac{\theta_{\mathrm{rot}}}{2}\Bigr)\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=e^{-i\theta_{\mathrm{rot}}/2}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}).
 $$</p>
-<p>The rotor multiplies the plane by the phase $e^{-i\theta_{\mathrm{axr}}/2}$, at every axis and by one line of algebra: the half angle is not inserted, it is what the identity gives.</p>
-<p><strong>The operator.</strong> Since $\tilde u_{\mathrm r}=\exp\bigl(\theta_{\mathrm{axr}}A(\vec u_{\mathrm r})\bigr)$ and the phase in the display is $e^{-i\theta_{\mathrm{axr}}/2}$, the operator $L_{A(\vec u_{\mathrm r})}$ acts on the plane as the complex scalar $-\tfrac i2$. It is complex-linear, with no other component; as a real operator on the two real dimensions its eigenvalues are the scalar and its conjugate, $-\tfrac i2$ and $+\tfrac i2$.</p>
+<p>The rotor multiplies the plane by the phase $e^{-i\theta_{\mathrm{rot}}/2}$, at every axis and by one line of algebra: the half angle is not inserted, it is what the identity gives.</p>
+<p><strong>The operator.</strong> Since $\tilde u_{\mathrm r}=\exp\bigl(\theta_{\mathrm{rot}}A(\vec u_{\mathrm r})\bigr)$ and the phase in the display is $e^{-i\theta_{\mathrm{rot}}/2}$, the operator $L_{A(\vec u_{\mathrm r})}$ acts on the plane as the complex scalar $-\tfrac i2$. It is complex-linear, with no other component; as a real operator on the two real dimensions its eigenvalues are the scalar and its conjugate, $-\tfrac i2$ and $+\tfrac i2$.</p>
 <p><strong>The spectrum.</strong> $\{+\tfrac12,-\tfrac12\}$, with multiplicities $1,1$.</p>
-<p><strong>Dimension, spin, full turn.</strong> $\dim_\mathbb{R}=2$, $s=\tfrac12$, and $2s+1=2$. The full turn is $\theta_{\mathrm{axr}}=2\pi$, and the rotor acts by $e^{-i\pi}=-1$: a full rotation of space is a half turn of the plane. The sign is $-1$, and here it is visible in the plane itself, without any complexification.</p>
+<p><strong>Dimension, spin, full turn.</strong> $\dim_\mathbb{R}=2$, $s=\tfrac12$, and $2s+1=2$. The full turn is $\theta_{\mathrm{rot}}=2\pi$, and the rotor acts by $e^{-i\pi}=-1$: a full rotation of space is a half turn of the plane. The sign is $-1$, and here it is visible in the plane itself, without any complexification.</p>
 <p><strong>Remark (the plane is not invariant under the full group).</strong> The plane is carried by the rotations about its own axis and by no others: left multiplication by the transverse axis $\vec u_{\mathrm r2}$ sends $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ out of $\Sigma(\vec u_{\mathrm r})$, and the smallest real subspace of $\mathbb{B}$ that contains $\Sigma$ and is invariant under the whole group has real dimension $4$. The carrier is therefore a carrier for the circle of rotations about the axis. Why this is so, and what it costs, is <em>The Closure of a Carrier</em>.</p>
 <h3 id="the-vector-part">The Vector Part</h3>
 <p>This is the carrier of $s=1$. Its weights are $\pm1,0$, matching the pair spin of <em>The Product</em> and the summand $V_1$ of the series.</p>
@@ -536,7 +536,7 @@ $$</p>
 </table></div>
 <p><strong>Proposition ($2s+1=\dim_\mathbb{R}$).</strong> The identity holds for each of the three carriers: $1=2\cdot0+1$, $2=2\cdot\tfrac12+1$, $3=2\cdot1+1$. It is checked in the three cases, and since the list of carriers is complete the check covers every carrier of $\mathbb{B}$. It is not a numerical coincidence: the dimension and the largest weight are the same kind of number here, both read from the same real space.</p>
 <p><strong>Theorem (the full turn).</strong> The operator of a full rotation, $\varrho(-e_t)$, is $+1$ on the line and on the vector part and $-1$ on the plane; that is, its value is $(-1)^{2s}$.</p>
-<p><em>Proof.</em> Let $\lambda$ run over the weights, and let $\varrho(A)$ be the operator of the generator. The eigenvalues of $\varrho(A)$ are $i\lambda$, so the eigenvalues of $\varrho(\tilde u_{\mathrm r})=\exp(\theta_{\mathrm{axr}}\varrho(A))$ are $e^{i\theta_{\mathrm{axr}}\lambda}$. At $\theta_{\mathrm{axr}}=2\pi$ the rotor is $-e_t$ and the eigenvalues are $e^{2\pi i\lambda}$. For $\lambda\in\{0,\pm1\}$ this is $+1$; for $\lambda=\pm\tfrac12$ it is $e^{\pm i\pi}=-1$. On each carrier all the eigenvalues are equal and the operator is diagonalisable, so the operator is that single value times the identity: $+1$ on the line and on the vector part, $-1$ on the plane.</p>
+<p><em>Proof.</em> Let $\lambda$ run over the weights, and let $\varrho(A)$ be the operator of the generator. The eigenvalues of $\varrho(A)$ are $i\lambda$, so the eigenvalues of $\varrho(\tilde u_{\mathrm r})=\exp(\theta_{\mathrm{rot}}\varrho(A))$ are $e^{i\theta_{\mathrm{rot}}\lambda}$. At $\theta_{\mathrm{rot}}=2\pi$ the rotor is $-e_t$ and the eigenvalues are $e^{2\pi i\lambda}$. For $\lambda\in\{0,\pm1\}$ this is $+1$; for $\lambda=\pm\tfrac12$ it is $e^{\pm i\pi}=-1$. On each carrier all the eigenvalues are equal and the operator is diagonalisable, so the operator is that single value times the identity: $+1$ on the line and on the vector part, $-1$ on the plane.</p>
 <p><strong>Remark (the reading of the sign).</strong> The sign is not a defect of the computation. On the plane $\varrho$ is defined on the rotors, and a full rotation has the rotor $-e_t$, which is not the identity of the rotor group; the value $-1$ shows that the action does not descend to the rotation group. The half-integer carrier is therefore an action of the double cover, and the integer carriers are actions of the rotation group. On the plane the statement is geometric: a full rotation of space is a half turn of the plane.</p>
 <p><strong>Remark (the spacing).</strong> The three spectra are symmetric about zero, spaced by $1$, and of length $2s+1$: $0$ alone, then $+\tfrac12$ and $-\tfrac12$, then $+1,0,-1$ in steps of $1$. The spacing is checked in the three cases; it is not assumed.</p>
 <h2 id="the-quadratic-element">The Quadratic Element</h2>
@@ -561,7 +561,7 @@ $$</p>
 <p><strong>Remark (what the polynomial does not prove).</strong> The identity $2s+1=\dim_\mathbb{R}$ rests on the trichotomy and on the three computations, not on this element: the values $0,\tfrac34,2$ are consistent with the three spins, and consistency is not derivation. What the element adds is that the three numbers are the values on the three carriers of one invariant of the algebra, computed once and read three times.</p>
 <h2 id="what-the-construction-uses-and-does-not-use">What the Construction Uses and Does Not Use</h2>
 <p><strong>The axis.</strong> The axis is a parameter. The spectrum does not depend on it, by the lemma of <em>The Rotation Action</em>, and the spin therefore does not depend on it. The answer is a property of the carrier and not of a direction.</p>
-<p><strong>The angle.</strong> The spin is read from the generator at the identity, so no angle enters it. The angle enters once, at $\theta_{\mathrm{axr}}=2\pi$, in the theorem of the full turn. The halved angle of the rotor is not used to define the weights; it is the reason the exponent in the full turn is $2\pi\lambda$.</p>
+<p><strong>The angle.</strong> The spin is read from the generator at the identity, so no angle enters it. The angle enters once, at $\theta_{\mathrm{rot}}=2\pi$, in the theorem of the full turn. The halved angle of the rotor is not used to define the weights; it is the reason the exponent in the full turn is $2\pi\lambda$.</p>
 <p><strong>The two conjugations.</strong> The natural conjugation is used once, and everything it does is the Clebsch–Gordan split: it is complex-linear and involutive, so its two projectors split the algebra into two canonical summands. The star is used in the closures, where it is the involution of the anti-Hermitian space, and its conjugate-linearity is what makes that split a split of real spaces and not of complex ones.</p>
 <p><strong>The complex structure.</strong> $i$ is used twice: it is what the first closure adjoins, and it is what the idempotent $\tilde\Pi_{\mathrm{id},+}$ contains. No carrier is defined by means of it, and the weights are real numbers throughout.</p>
 <p><strong>The norm.</strong> The norm is used three times. It identifies the rotor as an invertible element, $\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{*}=e_t$. It gives the pure part its positive definite form, which is what makes $SO(\mathfrak{k})$ a group of rotations. And its polar form $\beta$ is the invariant form of <em>Three and No More</em>, where it does the work that the trace form does in a treatment by arrays. The spectra, the spin and the sign of the full turn use the product, the star and the commutator only.</p>
@@ -734,7 +734,7 @@ $$</p>
 <td>a unit real axis</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{axr}}$</td>
+<td>$\theta_{\mathrm{rot}}$</td>
 <td>the rotation angle, twice the angle of the rotor</td>
 </tr>
 <tr>
@@ -793,11 +793,11 @@ $$</p>
 <p><em>Proof.</em> Items 1 and 2 are the associativity of the product and the definition of the bracket. Item 3 is $uYu^{*}=(uY)u^{*}$. Item 4 is associativity again. Item 5: for the plane action, $L_{uXu^{*}}=L_uL_XL_{u^{*}}$ by item 1 and $L_{u^{*}}=L_u^{-1}$; for the adjoint action, $\operatorname{ad}_{uXu^{*}}=\operatorname{Ad}_u\operatorname{ad}_X\operatorname{Ad}_u^{-1}$, checked by applying both sides to $Y$ and using item 4. Item 6 is the exponential series, whose terms are the powers of the operator. Item 7 is item 6 applied to the adjoint action, whose derived map is the commutator.</p>
 <p><strong>Corollary (the exponential form).</strong> For the rotor $\tilde u_{\mathrm r}$ and the generator $A=A(\vec u_{\mathrm r})$,</p>
 <p>$$
-\varrho(\tilde u_{\mathrm r})=\exp\bigl(\theta_{\mathrm{axr}}\varrho(A)\bigr)
+\varrho(\tilde u_{\mathrm r})=\exp\bigl(\theta_{\mathrm{rot}}\varrho(A)\bigr)
 $$</p>
 <p>for both the plane and the adjoint action.</p>
-<p><em>Proof.</em> By item 6 it suffices to compute the derived map on $\vec u_{\mathrm r}$, which is $\varrho(\vec u_{\mathrm r})=2\varrho(A)$, and to replace the exponent $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ accordingly.</p>
-<p><strong>Corollary (the eigenvalues of a rotor).</strong> The eigenvalues of $\varrho(\tilde u_{\mathrm r})$ are $e^{i\theta_{\mathrm{axr}}\lambda}$, where $\lambda$ runs over the weights.</p>
+<p><em>Proof.</em> By item 6 it suffices to compute the derived map on $\vec u_{\mathrm r}$, which is $\varrho(\vec u_{\mathrm r})=2\varrho(A)$, and to replace the exponent $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ accordingly.</p>
+<p><strong>Corollary (the eigenvalues of a rotor).</strong> The eigenvalues of $\varrho(\tilde u_{\mathrm r})$ are $e^{i\theta_{\mathrm{rot}}\lambda}$, where $\lambda$ runs over the weights.</p>
 <h3 id="a3-the-three-computations">A.3 The Three Computations</h3>
 <p>Everything below uses the two identities of <em>The Rotation Action</em>, at a general unit real axis $\vec u_{\mathrm r}$, and one oriented orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ with $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$ and $\vec u_{\mathrm r2}\times\vec u_{\mathrm r3}=\vec u_{\mathrm r}$. No array is written and no coordinate is used.</p>
 <p><strong>The line.</strong> $\varrho(A)=0$ on $\mathbb{R}e_t$, so the spectrum is $\{0\}$.</p>
@@ -807,7 +807,7 @@ L_{A(\vec u_{\mathrm r})}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12\
 \qquad
 L_{A(\vec u_{\mathrm r})}\bigl(i\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=-\tfrac i2\,i\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}).
 $$</p>
-<p>So the operator is the complex scalar $-\tfrac i2$ on the whole plane, and on the two real dimensions its eigenvalues are the scalar and its conjugate, $-\tfrac i2$ and $+\tfrac i2$. The weights are $\pm\tfrac12$. The half angle follows in the same line: multiplying by the rotor gives the phase $e^{-i\theta_{\mathrm{axr}}/2}$, whose exponent at $\theta_{\mathrm{axr}}=2\pi$ is $-i\pi$.</p>
+<p>So the operator is the complex scalar $-\tfrac i2$ on the whole plane, and on the two real dimensions its eigenvalues are the scalar and its conjugate, $-\tfrac i2$ and $+\tfrac i2$. The weights are $\pm\tfrac12$. The half angle follows in the same line: multiplying by the rotor gives the phase $e^{-i\theta_{\mathrm{rot}}/2}$, whose exponent at $\theta_{\mathrm{rot}}=2\pi$ is $-i\pi$.</p>
 <p><strong>The vector part.</strong> By the second identity, $\varrho_{\mathrm{ad}}(A(\vec u_{\mathrm r}))(\vec v)=\vec u_{\mathrm r}\times\vec v$. The cross product with a unit vector is the zero on the axis and a quarter turn on its orthogonal plane, so</p>
 <p>$$
 [\tfrac12\vec u_{\mathrm r},\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}]=-i\,(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),
@@ -817,8 +817,8 @@ $$</p>
 [\tfrac12\vec u_{\mathrm r},\vec u_{\mathrm r}]=0 .
 $$</p>
 <p>The eigenvalues are $-i,+i,0$ on the complexification of $\mathfrak{k}$, so the weights are $\pm1,0$.</p>
-<p><strong>The full turns.</strong> Exponentiating the three operators at $\theta_{\mathrm{axr}}=2\pi$: on the line, $\varrho(2\pi A)=e_t$ acts as $+1$; on the plane, the phase is $e^{-i\pi}=-1$, so the operator is $-\mathrm{id}$ on the two real dimensions, a half turn; on the vector part, $\exp(2\pi\,\vec u_{\mathrm r}\times)$ is the identity, because the cross product is a quarter turn and four quarter turns are a full turn.</p>
-<p><strong>The invariance of the plane.</strong> For a rotor $\tilde u_{\mathrm r}$ of the same axis, the product $\tilde u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=e^{-i\theta_{\mathrm{axr}}/2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ is a complex multiple of the idempotent, so the plane is preserved. For the transverse axis it is not: $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ is not a complex multiple of $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, since it has a component in the direction $\vec u_{\mathrm r3}\tilde\Pi_{\mathrm{id},+}$, and the two together span $S_+$.</p>
+<p><strong>The full turns.</strong> Exponentiating the three operators at $\theta_{\mathrm{rot}}=2\pi$: on the line, $\varrho(2\pi A)=e_t$ acts as $+1$; on the plane, the phase is $e^{-i\pi}=-1$, so the operator is $-\mathrm{id}$ on the two real dimensions, a half turn; on the vector part, $\exp(2\pi\,\vec u_{\mathrm r}\times)$ is the identity, because the cross product is a quarter turn and four quarter turns are a full turn.</p>
+<p><strong>The invariance of the plane.</strong> For a rotor $\tilde u_{\mathrm r}$ of the same axis, the product $\tilde u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=e^{-i\theta_{\mathrm{rot}}/2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ is a complex multiple of the idempotent, so the plane is preserved. For the transverse axis it is not: $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ is not a complex multiple of $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, since it has a component in the direction $\vec u_{\mathrm r3}\tilde\Pi_{\mathrm{id},+}$, and the two together span $S_+$.</p>
 <h3 id="a4-the-correction-on-the-conjugation">A.4 The Correction on the Conjugation</h3>
 <p>Two two-sided maps occur, and they differ. The <strong>inner automorphism</strong> is $\operatorname{Ad}_u(Y)=uYu^{-1}$, defined for every invertible element. The <strong>conjugation with the star</strong> is $\digamma_{\mathrm{cjs},u}(Y)=uYu^{*}$, defined for every element. They agree exactly on $G$:</p>
 <p>$$

@@ -116,7 +116,7 @@ $$</p>
 \exp(\tilde X)=\cos\Rho+\sin\Rho\,X_{\mathrm{uni}},
 \qquad \tilde X^{2}=-\Rho^{2},\quad X_{\mathrm{uni}}^{2}=-e_t .
 $$</p>
-<p>This is the rotation family: $X_{\mathrm{uni}}$ is a real unit vector $\vec u_{\mathrm r}$ and $\Rho=\tfrac12\theta_{\mathrm{axr}}$, so the formula is $\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, the rotor of <em>The Lorentz Transformation as a Biquaternionic Rotation</em>.</p>
+<p>This is the rotation family: $X_{\mathrm{uni}}$ is a real unit vector $\vec u_{\mathrm r}$ and $\Rho=\tfrac12\theta_{\mathrm{rot}}$, so the formula is $\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, the rotor of <em>The Lorentz Transformation as a Biquaternionic Rotation</em>.</p>
 <h3 id="the-split-case">The Split Case</h3>
 <p>When $\Rho$ is imaginary, write $\Rho=i\theta_{\mathrm{rap}}$ with $\theta_{\mathrm{rap}}$ real and $\tilde X=\theta_{\mathrm{rap}}\,X_{\mathrm{uni}}$ with $X_{\mathrm{uni}}^{2}=+e_t$. Then</p>
 <p>$$
@@ -286,9 +286,9 @@ $$</p>
 <p>Six real numbers, the real and imaginary parts of the three complex components of $\tilde X$. Their range is the strip where the chart is injective, and their image is the group minus the excluded class and minus the identified spheres. This is the chart of a Lie algebra to its group in the usual sense, and it is the one used for infinitesimal arguments.</p>
 <h3 id="cartan-coordinates">Cartan Coordinates</h3>
 <p>$$
-\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
+\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$</p>
-<p>six numbers $(\theta_{\mathrm{rap}},\vec u_{\mathrm b};\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ with the directions on spheres. The ranges are</p>
+<p>six numbers $(\theta_{\mathrm{rap}},\vec u_{\mathrm b};\theta_{\mathrm{rot}},\vec u_{\mathrm r})$ with the directions on spheres. The ranges are</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -309,13 +309,13 @@ $$</p>
 <td>the boost axis</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{axr}}$</td>
+<td>$\theta_{\mathrm{rot}}$</td>
 <td>$[0,2\pi]$</td>
 <td>$2\pi$ returns $-e_t$</td>
 </tr>
 </tbody>
 </table></div>
-<p>and the pair $(\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ covers $SU(2)$ once at $\theta_{\mathrm{axr}}\in[0,2\pi)$ except for the endpoint. Positivity of the Hermitian factor is what makes the pair unique, and <em>The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation</em> proves that it is.</p>
+<p>and the pair $(\theta_{\mathrm{rot}},\vec u_{\mathrm r})$ covers $SU(2)$ once at $\theta_{\mathrm{rot}}\in[0,2\pi)$ except for the endpoint. Positivity of the Hermitian factor is what makes the pair unique, and <em>The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation</em> proves that it is.</p>
 <h3 id="what-the-coordinates-are-not">What the Coordinates Are Not</h3>
 <p>Cartan coordinates are not exponential coordinates: the product of two exponentials is not the exponential of the sum, because $[\mathfrak{k},\mathfrak{p}]\neq0$. They are a <em>global</em> product decomposition of the group, and that is a different theorem from the local invertibility of the exponential.</p>
 <h2 id="summary">Summary</h2>
@@ -342,7 +342,7 @@ $$</p>
 <td>an invertible element generator, $X_{\mathrm{uni}}^{2}=\pm e_t$</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{rap}}$, $\theta_{\mathrm{axr}}$</td>
+<td>$\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rot}}$</td>
 <td>rapidity and rotation angle, twice the arguments</td>
 </tr>
 <tr>
