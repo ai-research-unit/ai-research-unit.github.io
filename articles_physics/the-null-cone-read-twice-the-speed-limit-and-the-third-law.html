@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Null Cone Read Twice: The Speed Limit and the Third Law — Biquaternion Universe</title>
+  <meta name="description" content="The material sector has a cone and a limit. Its null cone is the set on which the interval vanishes, the speed of light is the rate at which that set is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-null-cone-read-twice-the-speed-limit-and-the-third-law"><strong>The Null Cone Read Twice: The Speed Limit and the Third Law</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-null-cone-read-twice-the-speed-limit-and-the-third-law_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p>The material sector has a cone and a limit. Its null cone is the set on which the interval vanishes, the speed of light is the rate at which that set is approached, and the rapidity is the coordinate in which the approach is uniform. The informational sector has a cone too — the boundary of the ball, the locus of pure states. The question this article answers is what, if anything, plays there the part that the speed of light plays in the material sector.</p>
+<p>The answer has two halves, and they point in opposite directions. <strong>Geometrically the two sectors have the same configuration space.</strong> The material configuration space — the set of velocities — and the informational one — the set of states — are one and the same hyperbolic three-space. Both carry the Beltrami–Klein metric, both have their absolute at the same place, and in both the geodesic distance from the origin is $\operatorname{artanh}$ of the Euclidean radius. The rapidity of the material sector and the thermal parameter $\Theta=\beta\lvert\vec h_\Psi\rvert$ of the informational sector are <strong>the same coordinate on the same manifold</strong>, and the identity $r=\tanh\Theta$ and the identity $v=\tanh\theta_{\mathrm{rap}}$ are one statement read twice. <strong>Physically nothing plays the part of the speed of light.</strong> What is bounded in the informational sector is purity, not speed; the quantity that diverges at the bound is an entropy, not an energy; and the number that fixes the bound is the trace normalisation, not a constant of nature. There is no informational speed of light, and there cannot be one, because there is no experiment whose outcome could measure it.</p>
+<p>The difference is not decorative. The two sectors pay for proximity to the cone in different currencies, and the exchange rate between the currencies is the mass. Concretely, at one and the same geodesic distance $\Theta$ from the origin, a material system has energy $E=m\cosh\Theta$ and an informational system has linear entropy $S_{\mathrm{lin}}=\tfrac12\operatorname{sech}^2\Theta$, so that</p>
+<p>$$
+E\sqrt{S_{\mathrm{lin}}}=\frac{m}{\sqrt 2},
+$$</p>
+<p>independent of $\Theta$. The material quantity diverges and the informational one vanishes, the two rates are reciprocal, and the mass is what makes the product constant.</p>
+<p>The findings are stated in advance.</p>
+<ol>
+<li>The two configuration spaces are isometric. The velocity ball $\lvert\vec v\rvert&lt;1$ with the Beltrami–Klein metric and the Bloch ball $r&lt;1$ with the same metric are not two spaces with similar metrics but one hyperbolic three-space, of curvature $-1$ in both charts. In the Original Planck Units the velocity is dimensionless and bounded by one, so the two balls have the same radius in the same units and the two metrics are the same tensor.</li>
+<li>The geodesic distance is the rapidity in both. The Klein radial line element is $d\varrho=dq/(1-q^2)$, so the distance from the origin to radius $q$ is $\operatorname{artanh}q$. For a velocity $q=\lvert\vec v\rvert$, a dimensionless fraction of the unit speed; for a state $q=r$; in both cases the distance is the rapidity, $\theta_{\mathrm{rap}}$ in the first and $\Theta=\beta\lvert\vec h_\Psi\rvert$ in the second. The inverse temperature is therefore an arc length per unit gap, which is the geometric content of the corpus's statement that $\beta$ is a length.</li>
+<li>The Gibbs path is a geodesic. A diameter of a Klein ball is a geodesic, and the thermal path is the diameter, so the thermal evolution is free motion in the hyperbolic metric and its parameter is arc length.</li>
+<li>The two prices are reciprocal and the mass is the exchange rate. $E=m\cosh\Theta$ against $S_{\mathrm{lin}}=\tfrac12\operatorname{sech}^2\Theta$, giving $E\sqrt{S_{\mathrm{lin}}}=m/\sqrt2$ exactly, and the asymptotics $\varepsilon^{-1/2}$ against $\varepsilon^{+1}$ in the Euclidean distance $\varepsilon=1-q$ to the absolute.</li>
+<li>The bound is reached by no finite sequence on either side, and for the same reason: the rapidity is additive and unbounded, so the bound lies at an infinite sum. The third law and the speed limit are one statement.</li>
+<li>The <em>reason</em> for the bound differs, and this is the load-bearing asymmetry. On the material side the rapidity is a parameter of a symmetry, its conjugate is the Noether charge $m^2$, and the bound is fixed by a constant of nature. On the informational side the rapidity is a parameter of a modular flow whose generator is the state itself, there is no state-independent charge conjugate to it, and the bound is fixed by the trace. The material bound is dynamical and measurable; the informational bound is kinematical and is a bookkeeping identity.</li>
+<li>The bound is not a signal speed. The sector has no dynamics that propagates, and the map between the sectors reverses the product, so no operation composed on one side transports to the other. The cone bounds the radial family and nothing else; the compact family of the sector is periodic, and a period is not a bound.</li>
+<li>The bound is attained only where the framework ends. Neither sector reaches its absolute at finite parameter, and the only place the absolute is reached is a horizon, where the width is $\beta=2\pi/\kappa$ and the temperature is $\kappa/(2\pi)^2$. The horizon is not an element of the algebra, which is why the temperature comes out of the geometry and not out of the algebra.</li>
+</ol>
+<p>The conventions are those of <a href="the-sector-map-and-its-exact-parts.html">The Sector Map and Its Exact Parts</a> for the slices and the sign of the norm, <a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a> for the state and its two forms, <a href="velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form</a> for the material hyperboloid, the Klein model and the rapidity as geodesic distance, <a href="the-lorentz-group-on-the-bloch-ball.html">The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics</a> for the two metrics of the ball and the projective action, <a href="inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound</a> for the identification of the two bounds, and <a href="the-thermal-circle-inverse-temperature-is-an-inverse-time.html">The Thermal Circle: Inverse Temperature Is an Inverse Time</a> for the Gibbs path. Throughout, the Original Planck Units are in force, $h=1$, velocities are dimensionless fractions of the unit speed, and every quantity is dimensionless.</p>
+<h2 id="one-cone-two-sectors">One Cone, Two Sectors</h2>
+<p>The norm and its sign. On the material sector the quaternionic norm of the displacement is the interval, and on the informational sector the same norm of a state is half its linear entropy (<a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>). The two readings carry opposite signs, and the sign is the map:</p>
+<p>$$
+N(\tilde Q)=\langle\tilde Q\rangle_\natural=\tilde Q\tilde Q^\natural,
+\qquad
+N(\tilde{Ϛ}_\Psi)=\tfrac14\left(1-r^{2}\right)=\tfrac12S_{\mathrm{lin}},
+\qquad
+N(J\tilde Q_\Phi)=-N(\tilde Q_\Phi).
+$$</p>
+<p>The zero set is therefore one set. Multiplication by the scalar imaginary negates the norm and carries the material slice onto the informational one, so a null element of one slice has a null image in the other, and the cone of the algebra is the cone of both sectors. This is the exact part of the sector map: the <em>locus</em> is shared, and what is not shared is everything attached to the locus — the values, the group, the interpretation.</p>
+<p>The two absolutes. Each sector's configuration space is the interior of one quadric, and the quadric differs. On the material side the four-velocity runs over</p>
+<p>$$
+\langle\tilde V_\Phi\rangle_\natural=-1,
+$$</p>
+<p>whose interior is the timelike future and whose asymptotic cone is the null cone. On the informational side the state runs over the positive cone normalised to unit trace, and the boundary of that set is the set of pure states,</p>
+<p>$$
+r=1,
+\qquad
+N(\tilde{Ϛ}_\Psi)=0 .
+$$</p>
+<p>One absolute quadric is a hyperboloid in four dimensions and its cone is asymptotic to it; the other is the boundary sphere of a three-ball. The reason they are the same object is the projection: a hyperboloid and the interior of its asymptotic cone are the same manifold written in two coordinate systems, and the map between the systems is the one the ball is named after.</p>
+<h2 id="velocity-space-is-the-klein-ball">Velocity Space Is the Klein Ball</h2>
+<p>The projection. Take the future sheet $\langle\tilde V_\Phi\rangle_\natural=-1$ and cut it with the hyperplane $V^{0}=1$. Each point of the sheet projects to one point of the ball $\lvert\vec v\rvert&lt;1$ by $\vec v=\vec V/V^{0}$, and the inverse is</p>
+<p>$$
+V^{0}=\frac{1}{\sqrt{1-q^{2}}},\qquad \vec V=\frac{\vec v}{\sqrt{1-q^{2}}},\qquad q=\lvert\vec v\rvert .
+$$</p>
+<p>That is the Klein chart, and the induced metric is the Beltrami–Klein metric. Computed directly from $(d\vec V)^{2}-(dV^{0})^{2}$,</p>
+<p>$$
+ds^{2}=\frac{\lvert d\vec v\rvert^{2}}{1-q^{2}}+\frac{\left(\vec v\cdot d\vec v\right)^{2}}{\left(1-q^{2}\right)^{2}},
+\qquad q=\lvert\vec v\rvert,
+$$</p>
+<p>which is the standard Beltrami–Klein form. The general chart carries one constant in the numerator and the same constant in the denominator of the metric, and one in the radius; here all three are one, which is why no constant appears. The curvature is $-1$.</p>
+<p>The distance is the rapidity. Along a radius the metric reduces to $ds=dq/(1-q^{2})$, so</p>
+<p>$$
+\varrho=\int_0^{q}\frac{dq'}{1-q'^{2}}=\operatorname{artanh}q,
+\qquad
+q=\tanh\varrho .
+$$</p>
+<p>$q=\tanh\varrho$ is therefore both the velocity and the tangent of the geodesic distance, so the geodesic distance from the rest frame to a velocity $\vec v$ is $\operatorname{artanh}q$, which is the rapidity, exactly and not approximately. The quadrature reproduces $\operatorname{artanh}$ to the accuracy of the sum: at $q=0.5$ the Riemann sum gives $0.5493057$ against $\operatorname{artanh}0.5=0.5493061$, the residual being the quadrature's own error, and the agreement sharpens as the mesh is refined.</p>
+<p>What follows is the whole physics of velocity space, and each item is a corollary of the line above.</p>
+<ul>
+<li>A boost is a translation. The congruence by a rotor of rapidity $\theta$ moves the velocity ball by a hyperbolic translation, and distances are preserved. The composition of two boosts is the composition of two translations, which in a curved space is not the composition of the corresponding vectors: the velocity addition formula is the hyperbolic law of cosines.</li>
+<li>The non-commutativity is curvature. Two translations do not commute, and the deficit is a rotation of the frame by the hyperbolic area of the triangle they span. That is the Wigner rotation, and it is not a peculiarity of spin: it is the curvature of this space integrated over a loop.</li>
+<li>The absolute is at infinite distance. $\varrho\to\infty$ as $q\to1$, so the cone is infinitely far from every velocity while the velocity is bounded by one. The rapidity is unbounded where the velocity is bounded, and that is the geometric statement that no finite number of boosts reaches the null cone.</li>
+</ul>
+<p>The price. The energy of the four-momentum at rapidity $\theta$ is $E=m\cosh\theta$, and it is the Noether charge of the translation. It diverges as the absolute is approached, and in terms of the Euclidean distance $\varepsilon=1-q$ to the absolute it diverges as $\varepsilon^{-1/2}$, since $\cosh\theta=1/\sqrt{1-q^{2}}$ and $1-q^{2}=(1-q)(1+q)\simeq 2\varepsilon$.</p>
+<h2 id="the-state-ball-is-the-same-space">The State Ball Is the Same Space</h2>
+<p>The same metric. The state is $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ with $\lvert\vec s_\Psi\rvert=r\le1$, and the ball is literally the velocity ball:</p>
+<p>$$
+ds^{2}=\frac{\lvert d\vec s\rvert^{2}}{1-r^{2}}+\frac{\left(\vec s\cdot d\vec s\right)^{2}}{\left(1-r^{2}\right)^{2}},
+$$</p>
+<p>of curvature $-1$. The metric is the one the projective action of the Lorentz group preserves (<a href="the-lorentz-group-on-the-bloch-ball.html">The Lorentz Group on the Bloch Ball</a>, where the preservation was checked to $1.7\times10^{-15}$ over a hundred draws), and it is not the Bures metric. The identification is therefore not an analogy of formulas: the two configuration spaces are the same Riemannian manifold, and the isometry carries the velocity at $q$ to the state at $r=q$.</p>
+<p>The distance is the thermal parameter. By the same integral,</p>
+<p>$$
+\Theta=\int_0^{r}\frac{dr'}{1-r'^{2}}=\operatorname{artanh}r,
+\qquad
+r=\tanh\Theta .
+$$</p>
+<p>That is exactly the corpus's relation $r=\tanh\Theta$ with $\Theta=\beta\lvert\vec h_\Psi\rvert$, and it is exactly the relation $r=\tanh\frac{\beta\omega}{2}$ of the thermal pair, the two agreeing because the gap of $\tilde H_\Psi=\vec h_\Psi\cdot\vec\sigma$ is $\omega=2\lvert\vec h_\Psi\rvert$. <strong>The inverse temperature is an arc length per unit gap.</strong> The corpus states that $\beta$ is a length; here that statement is computed rather than postulated, and the length is measured in the only metric the sector's own group preserves.</p>
+<p>The thermal path is free motion. A diameter of a Klein ball is a geodesic, and the Gibbs path is the diameter from the centre to the boundary point along the axis of $\tilde H_\Psi$. The thermal evolution is therefore a geodesic of the hyperbolic metric, traversed at unit speed in the arc-length parameter $\Theta$, and the two ends of the path are the two ends of the geodesic: the centre, which is the maximally mixed state, and the absolute, which is the pure state.</p>
+<p>The price. The linear entropy is</p>
+<p>$$
+S_{\mathrm{lin}}=1-\operatorname{tr}\tilde{Ϛ}_\Psi^{2}=\tfrac12\left(1-r^{2}\right)=\tfrac12\operatorname{sech}^{2}\Theta,
+$$</p>
+<p>and it vanishes at the absolute. In terms of the same Euclidean distance $\varepsilon=1-r$, it vanishes as $\varepsilon^{+1}$, since $\tfrac12(1-r^{2})=\tfrac12(1-r)(1+r)\simeq\varepsilon$. The von Neumann entropy behaves in the same way and more slowly: $S_{\mathrm{vN}}=\ln2-\tfrac{\Theta}{2}\tanh\Theta+\ln\cosh\Theta$ tends to zero as $\Theta\to\infty$, and to $\ln2$ at the centre.</p>
+<h2 id="the-two-prices-at-one-distance">The Two Prices at One Distance</h2>
+<p>One table, one coordinate. The two sectors are read at the same geodesic distance $\Theta$ from the origin, so the comparison is a comparison of the two price functions at one argument and not of two unrelated quantities.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\Theta$</th>
+<th>$q=r=\tanh\Theta$</th>
+<th>$E/m=\cosh\Theta$</th>
+<th>$S_{\mathrm{lin}}=\tfrac12\operatorname{sech}^{2}\Theta$</th>
+<th>$\varepsilon=1-q$</th>
+<th>$E\sqrt{S_{\mathrm{lin}}}/m$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$0.5$</td>
+<td>$1$</td>
+<td>$0.7071068$</td>
+</tr>
+<tr>
+<td>$0.5$</td>
+<td>$0.462117$</td>
+<td>$1.127626$</td>
+<td>$0.393224$</td>
+<td>$0.537883$</td>
+<td>$0.7071068$</td>
+</tr>
+<tr>
+<td>$1$</td>
+<td>$0.761594$</td>
+<td>$1.543081$</td>
+<td>$0.209987$</td>
+<td>$0.238406$</td>
+<td>$0.7071068$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$0.964028$</td>
+<td>$3.762196$</td>
+<td>$0.035325$</td>
+<td>$0.035972$</td>
+<td>$0.7071068$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$0.995055$</td>
+<td>$10.067662$</td>
+<td>$0.004933$</td>
+<td>$0.004945$</td>
+<td>$0.7071068$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$0.999909$</td>
+<td>$74.209949$</td>
+<td>$0.0000908$</td>
+<td>$0.0000908$</td>
+<td>$0.7071068$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last column is constant. The identity behind it is one line: $\gamma=E/m=\cosh\Theta$ and $S_{\mathrm{lin}}=\tfrac12\operatorname{sech}^{2}\Theta$, so</p>
+<p>$$
+S_{\mathrm{lin}}=\frac{1}{2\gamma^{2}},
+\qquad
+E\sqrt{S_{\mathrm{lin}}}=\frac{m}{\sqrt 2}.
+$$</p>
+<p><strong>The material price and the informational price are reciprocal, and the mass is the exchange rate.</strong> The identity is an identity and not a law of nature; its content is that the two sectors' budgets are not independent. A particle of mass $m$ at rapidity $\Theta$ and a state at the same $\Theta$ are locked to one another: choose one and the other is fixed, and the number that fixes it is the mass. Nothing in either sector alone provides such a lock, because within a sector $\Theta$ is free.</p>
+<p>What is being exchanged, and why the currencies differ. The material price is a Noether charge: energy is the conserved quantity conjugate to the translation, and its divergence at the absolute is what makes the bound dynamical, since an infinite energy is required and no finite process supplies it. The informational price is a state function: entropy is a property of the state and not the charge of any flow, and its vanishing at the absolute costs nothing, because nothing has to be paid to move an ensemble. A quantity that diverges and a quantity that vanishes are not the same kind of obstruction, even when they are read at the same point of the same manifold, and the difference of kind is exactly the difference between a charge and a state function.</p>
+<p>The asymptotics, stated in the one coordinate both sectors share. In the Euclidean distance $\varepsilon$ to the absolute, the material price is $\varepsilon^{-1/2}$ and the informational price is $\varepsilon^{+1}$. The exponents differ by the identity $1-q^{2}=(1-q)(1+q)$, which sends a square root into a linear factor and a linear factor into a square. The same identity, read twice, is why an energy diverges where an entropy vanishes; there is no further mechanism.</p>
+<h2 id="same-bound-different-reason">Same Bound, Different Reason</h2>
+<p>Reached by no finite sequence, on either side. The rapidity is additive: $n$ boosts of rapidity $\theta$ compose to rapidity $n\theta$, and $n$ thermal contacts of parameter $\Theta$ compose to $n\Theta$ at fixed gap. Since $q=\tanh(n\theta)$ and $r=\tanh(n\Theta)$ approach one only as $n\to\infty$, the bound is at an infinite sum in both sectors, and the distance to it falls as $2e^{-2n\theta}$. The third law and the speed limit are therefore one statement about the range of a rapidity, which is the corpus's identification in <a href="inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity</a>, and the arithmetic is the same arithmetic in both cases.</p>
+<p>The reason for the bound is not the same, and this is where the comparison stops being a translation. On the material side the rapidity parametrises a one-parameter group of isometries of the configuration space, the boost, and the space is acted on transitively: every velocity is carried to every other by an element of the group, the orbit is the whole hyperboloid, and the stabiliser of a velocity is the rotation group. The bound is a property of the group's orbits together with a constant of nature, which has a measured value in the older units, an uncertainty, and a role in every other equation of physics. On the informational side the group that acts unitarily is $U(2)$, which preserves the trace and acts on the ball by rotations only; the rest of the Lorentz group acts <strong>projectively</strong>, that is, by transforming and then renormalising, and that action is not a symmetry of the slice. The flow whose parameter is $\Theta$ — the modular flow of the state — is inner, generated by $-\log\tilde{Ϛ}_\Psi$ itself. Its generator is the state.</p>
+<p>Three consequences follow, and they are the content of the asymmetry.</p>
+<ul>
+<li><strong>No conserved charge is conjugate to $\Theta$.</strong> A Noether charge requires a symmetry of the space, and $\Theta$ generates no symmetry of the state space: it generates the state's own modular flow. There is therefore no informational momentum, and no conservation law that would make the approach to the absolute cost something. Entropy, which is what changes along the path, is not a charge.</li>
+<li><strong>The bound's number is a convention and not a measurement.</strong> The material absolute sits at the limit speed, whose value is a constant of nature; the informational absolute sits at $r=1$, where $1$ is the trace. Normalising the trace to two would move the absolute to $r=2$ and change every $r$ in this article by a factor of two, while the physics — the entropy, the purity, the geodesic distance — would be untouched, because $\Theta=\operatorname{artanh}(r)$ with the normalisation reinstated is invariant. Hence there is no experiment whose outcome is a measurement of the informational bound, and the quantity that would play the part of the limit speed has no error bar.</li>
+<li><strong>The informational bound is kinematical.</strong> Positivity of the state plus normalisation of the trace is an inequality about a set of states, fixed before any dynamics. The material bound is dynamical: it is enforced by the fact that accelerating a mass costs energy, which is a statement about forces. The same inequality, $\langle\tilde Q\rangle_\natural\le0$ on one side and $\ge0$ on the other, is therefore a dynamical constraint in one sector and a definitional one in the other.</li>
+</ul>
+<h2 id="what-the-bound-is-not">What the Bound Is Not</h2>
+<p>Not a signal speed. There is no propagation in the informational sector: a state is not a field on a manifold, the sector has no characteristic cone, and the algebra's wave operator has the material null cone as its characteristic cone and not this one. A bound on a signal speed requires a hyperbolic equation and a cone of characteristics, and neither is present. The two sectors share the locus and not the propagation.</p>
+<p>Nor does any operation transport. The map between the sectors carries the group action and reverses the product, so a composition of operations on one side is not a composition on the other, and a "speed" defined by composing operations would not be preserved by the map. The comparison of the two bounds is a comparison of two constraints on two different spaces; it is not a transport of a dynamical statement.</p>
+<p>Not a limit on the compact flow either. The sector carries three parameter directions and only one of them is bounded. The radial direction is the Gibbs semigroup, and its parameter $\Theta$ runs to infinity at the absolute. The compact direction is the flow $e^{-i\tau\tilde H_\Psi}$, whose period $\tau_{\mathrm{per}}=2\pi/\omega$ is fixed by the gap; a period is not a bound, and the parameter of a periodic flow is not bounded but identified. The third direction is the boost, which is not in the group that acts on the slice at all. The bound therefore constrains one parameter of three, and a statement such as "the informational sector has a limit speed" would be false for the compact direction and vacuous for the boost.</p>
+<p>The sharp form of the statement is this. The informational sector has a <strong>maximal purity</strong> and a <strong>minimal period</strong>, and only the first is a bound. The material sector has a maximal speed and no period, because its flow is non-compact.</p>
+<h2 id="where-the-bound-is-attained">Where the Bound Is Attained</h2>
+<p>Nowhere inside the algebra, on either side. The material cone is approached only in the limit, and the informational absolute likewise: the pure states are null elements and no finite path reaches one from a mixed state. The interior of each configuration space is open, and both sectors' physical states are interior points.</p>
+<p>The one place the absolute is reached is a horizon. There the rapidity of the boost that generates the horizon grows without bound along the orbit, the imaginary-time direction must close for the Euclidean chart to be regular, and regularity fixes the width,</p>
+<p>$$
+\beta=\frac{2\pi}{\kappa},
+\qquad
+T=\frac{1}{2\pi\beta}=\frac{\kappa}{4\pi^{2}},
+$$</p>
+<p>with $\kappa$ the surface gravity. This is the joint between the two halves of the present article and the reason the temperature of the corpus is what it is. The bound is attained not by a state of the algebra but by a geometric locus that the algebra does not contain: the horizon has a metric, an area and a surface gravity, and none of the three is an element of $\mathbb{B}$ (<a href="horizons-without-a-global-structure.html">Horizons Without a Global Structure</a>). The temperature comes out of the geometry because the absolute can only be reached there.</p>
+<p>That is also the answer to the question with which the article opened. In the material sector the limit is reached nowhere and the limit speed is a constant; in the informational sector the limit is reached nowhere and the limit purity is a normalisation. The place where either bound is <em>touched</em> is the same place, the horizon, and it is outside both sectors. The speed limit and the third law are one bound, one geometry, and one unreachable absolute; they are not one physics.</p>
+<h2 id="what-is-established-what-is-interpretation-what-is-open">What Is Established, What Is Interpretation, What Is Open</h2>
+<p>Established. The isometry of the two configuration spaces, from the projection and the induced metric, with no free constant between them. The Klein radial line element and the arc length $\operatorname{artanh}q$, with the quadrature agreeing to the first six digits at $q=0.5$ and improving under refinement. The identification $\Theta=\operatorname{artanh}r=\beta\lvert\vec h_\Psi\rvert$, which makes the inverse temperature an arc length per unit gap. The two price functions, the identity $S_{\mathrm{lin}}=1/(2\gamma^{2})$, the product $E\sqrt{S_{\mathrm{lin}}}=m/\sqrt2$, and the two asymptotics $\varepsilon^{-1/2}$ and $\varepsilon^{+1}$ in the shared Euclidean coordinate. The additivity of the rapidity and the consequent unreachability on both sides. The group-theoretic difference: transitive isometric action with a state-independent charge on the material side, projective and inner action with no such charge on the informational side.</p>
+<p>Interpretation. That the two prices should be called one budget, and that the mass should be called the exchange rate. The identities are exact; the language of exchange is a reading. That the inverse temperature should be called an arc length: the computation establishes the numerical identity between $\Theta$ and the geodesic distance, and the reading of $\beta$ as a length follows once the gap is factored out. That the isometry of the two balls should be called "the same space twice": it is an isometry of metric spaces, not an identity of the physics, and the group that acts differs.</p>
+<p>Open. The residue. On the material side a closed loop of boosts produces a Wigner rotation whose angle is the hyperbolic area of the loop (<a href="velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html">Velocity Space as Hyperbolic Geometry</a>). On the informational side the same curvature produces a phase under parallel transport of a state around a loop, and the two residues differ by a factor associated with the double cover. Whether the two factors are the same factor read through the spinor representation is not settled here, and it is left as a computation. The horizon state. Whether a state of $\mathbb{B}_\Psi$ exists whose von Neumann entropy is the horizon's area is the central open question of the horizon articles, and this article adds nothing to it except the observation that the bound's attainment and that question are the same question.</p>
+<h2 id="summary">Summary</h2>
+<p>The material and informational configuration spaces are one hyperbolic three-space: the velocity ball $\lvert\vec v\rvert&lt;1$ with the Beltrami–Klein metric of curvature $-1$, and the Bloch ball $r&lt;1$ with the same metric and the same curvature. Both metrics are one tensor, and in both the geodesic distance from the origin is $\operatorname{artanh}$ of the Euclidean radius: $\theta_{\mathrm{rap}}=\operatorname{artanh}q$ and $\Theta=\operatorname{artanh}r=\beta\lvert\vec h_\Psi\rvert$. The inverse temperature is therefore an arc length per unit gap, and the Gibbs path is a diameter, hence a geodesic.</p>
+<p>The two sectors pay for proximity to the absolute in reciprocal currencies: energy $E=m\cosh\Theta$ and linear entropy $S_{\mathrm{lin}}=\tfrac12\operatorname{sech}^{2}\Theta$, locked by $S_{\mathrm{lin}}=1/(2\gamma^{2})$ so that $E\sqrt{S_{\mathrm{lin}}}=m/\sqrt2$ exactly, and with the asymptotics $\varepsilon^{-1/2}$ and $\varepsilon^{+1}$ in the shared Euclidean distance. Neither bound is reached by a finite sequence, for the same arithmetic reason, which is the identity of the speed limit and the third law.</p>
+<p>The reason for the bound differs, and the difference is the load-bearing asymmetry: the material rapidity is a symmetry parameter with the Noether charge $m^{2}$ and a bound fixed by a constant of nature, while the informational rapidity is a modular parameter whose generator is the state, with no conjugate charge and a bound fixed by the trace. The material bound is dynamical and measurable; the informational one is kinematical, definitional and unmeasurable. The sector has a maximal purity and a minimal period, and only the first is a bound. The absolute is attained nowhere in the algebra and only at a horizon, where the width is $2\pi/\kappa$ and the temperature $\kappa/(2\pi)^{2}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$</td>
+<td>the state, of Bloch radius $r=\lvert\vec s_\Psi\rvert\le1$</td>
+</tr>
+<tr>
+<td>$\vec v$, $q=\lvert\vec v\rvert$</td>
+<td>the velocity, a dimensionless fraction of the unit speed, and its magnitude</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{rap}}=\operatorname{artanh}q$</td>
+<td>the rapidity of a boost</td>
+</tr>
+<tr>
+<td>$\Theta=\beta\lvert\vec h_\Psi\rvert=\operatorname{artanh}r$</td>
+<td>the thermal rapidity; the Klein arc length of the Gibbs path</td>
+</tr>
+<tr>
+<td>$\beta$</td>
+<td>the inverse temperature, an arc length per unit gap</td>
+</tr>
+<tr>
+<td>$\vec h_\Psi$, $\omega=2\lvert\vec h_\Psi\rvert$</td>
+<td>the Hamiltonian vector and the gap</td>
+</tr>
+<tr>
+<td>$r=\tanh\Theta$</td>
+<td>the Bloch radius; the Klein radius of the state</td>
+</tr>
+<tr>
+<td>$S_{\mathrm{lin}}=1-\operatorname{tr}\tilde{Ϛ}_\Psi^{2}=\tfrac12(1-r^{2})$</td>
+<td>the linear entropy; $-2N(\tilde{Ϛ}_\Psi)$</td>
+</tr>
+<tr>
+<td>$\gamma=E/m=\cosh\Theta$</td>
+<td>the Lorentz factor at the shared rapidity</td>
+</tr>
+<tr>
+<td>$\varepsilon=1-q=1-r$</td>
+<td>the Euclidean distance to the absolute</td>
+</tr>
+<tr>
+<td>$-1$</td>
+<td>the curvature of both balls</td>
+</tr>
+<tr>
+<td>$\beta=2\pi/\kappa$, $T=\kappa/(2\pi)^{2}$</td>
+<td>the width and the temperature at the horizon</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p>In this category. <a href="velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form</a> is the material half: the hyperboloid, the Klein model, the hyperbolic law of cosines and the Wigner rotation as curvature. <a href="the-lorentz-group-on-the-bloch-ball.html">The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics</a> is the informational half: the projective action, the Klein metric against the Bures metric, and why purity is not a velocity. <a href="inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound</a> states the identity of the two bounds. <a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a> supplies the state, the norm as half the linear entropy, and the cone as the boundary of the ball. <a href="the-thermal-circle-inverse-temperature-is-an-inverse-time.html">The Thermal Circle: Inverse Temperature Is an Inverse Time</a> gives the Gibbs path and its two ends. <a href="the-exceptional-point-of-a-boosted-state.html">The Exceptional Point of a Boosted State</a> is the boundary as a limit of the ball.</p>
+<p>The two comparisons already in the corpus. <a href="two-readings-of-one-transformation-a-comparison.html">Two Readings of One Transformation: A Comparison</a> compares the two <em>actions</em> of one element — isometries against channels — where this article compares the two <em>spaces</em> on which they act and the two prices of approaching the absolute. <a href="the-sector-map-and-its-exact-parts.html">The Sector Map and Its Exact Parts</a> is the map between the slices and the proof that the cone is one cone.</p>
+<p>The joint with the horizons. <a href="the-light-cone-as-the-biquaternion-zero-divisor-cone.html">The Light Cone as the Biquaternion Zero-Divisor Cone</a> for the cone as a locus with no normalisation of its own; <a href="horizons-without-a-global-structure.html">Horizons Without a Global Structure</a> for the layers a horizon belongs to; <a href="black-hole-thermodynamics-in-biquaternionic-form.html">Black Hole Thermodynamics in Biquaternionic Form</a> and <a href="hawking-radiation-in-biquaternionic-form.html">Hawking Radiation in Biquaternionic Form</a> for the width, the temperature and the entropy.</p>
+<p>External. The Klein model of hyperbolic space and its isometry group, for which the maths article <em>Hyperbolic Geometry</em> is the corpus's reference. The hyperbolic geometry of velocity space is in Varićak and Sommerfeld, and in the modern account of Ungar; the account followed here is Barrett's conference paper on Minkowski space-time and hyperbolic geometry. The curvature interpretation of the Wigner rotation is Wigner's own, and the modern statement of it as the holonomy of the boost connection is in the references of the velocity-space article. The Bloch ball and its two metrics are standard; the Klein metric on the ball, as the one preserved by the projective action, is the identification made in the informational-sector article cited above.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
