@@ -173,7 +173,7 @@ Over 2000 random real momenta no element had $B^{2}=0$ other than those with $\v
 
 ## The Sector
 
-The potency name is the **scaled unipotent** one: every element of $\Sigma_{10}$ is $Q_tu$ with $u$ unipotent, and the scalar line $u=e_t$ is the rest frame proper, the trivial unipotent at the scale $c=1/Q_t$. The Jordan face $u\neq e_t$ is complex and lies on neither real slice.
+The potency name is the **scaled unipotent** one: every element of $\Sigma_{10}$ is $Q_tu$ with $u$ unipotent, and the scalar line $u=e_t$ is the rest frame proper, the trivial unipotent whose potency is $1/Q_t$. The Jordan face $u\neq e_t$ is complex and lies on neither real slice.
 
 ### Two Predicates That Coincide
 

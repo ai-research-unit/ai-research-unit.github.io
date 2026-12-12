@@ -60,7 +60,7 @@ Three conditions fix the group:
 
 These are the fixing conditions. The following are derived properties, not additional conditions:
 
-- the Hermitian pair $X\mapsto UXU^{\dagger}$ preserves both Hermitian sectors, the material and the informational;
+- the Hermitian pair $X\mapsto UXU^{\dagger}$ preserves both Hermitian sectors, the material and the informational, for $X\in\mathbb{B}$ and $U$ an invertible element of $\mathbb{B}$ — the type of an element, not a chosen sector as a subspace, which no generic element of the fifteen preserves;
 - the fifteen generators are trace-zero;
 - the six real antisymmetric planes $A_{jk}$ span $\mathfrak{so}(4)$, dimension six, rank two, inside the fifteen;
 - the quartet $\mathbf{4}$ is faithful, and $\mathbf{4}+\bar{\mathbf{4}}$ is vector-like;
