@@ -14,7 +14,7 @@ $$
 \vec v=\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$
 
-with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$; the second form is the current as the proper density times the four-velocity of the flow, and the $\gamma$ is the temporal coefficient read from the angle.
+with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\sinh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$; the second form is the current as the proper density times the four-velocity of the flow, and the $\gamma$ is the temporal coefficient read from the angle.
 
 It is also an element of the material sector with a real temporal coefficient and a real vector part, and the second law reads
 

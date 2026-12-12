@@ -277,7 +277,7 @@ So the **spin rotations of a spin-1/2 particle are realized in the biquaternion 
 
 ### Hermitian Biquaternions
 
-The Hermitian biquaternions in $\mathbb{B}_{\Psi}$ with unit norm are the boost biquaternions $\tilde U = \cosh(\theta_{\mathrm{bst}}/2) + i\sinh(\theta_{\mathrm{bst}}/2)\vec u_{\mathrm b}$, with $\theta_{\mathrm{bst}}=\theta_{\mathrm{rap}}$ the rapidity. They generate the Lorentz boosts, and their action on $\mathbb{B}_{\Phi}$ is the rotor conjugation.
+The Hermitian biquaternions in $\mathbb{B}_{\Psi}$ with unit norm are the boost biquaternions $\tilde U = \cosh(\theta_{\mathrm{rap}}/2) + i\sinh(\theta_{\mathrm{rap}}/2)\vec u_{\mathrm b}$, with $\theta_{\mathrm{rap}}$ the rapidity. They generate the Lorentz boosts, and their action on $\mathbb{B}_{\Phi}$ is the rotor conjugation.
 
 In the quantum-mechanical context, the boosts are not $*$-unitary (they are Hermitian, and their squares are not the identity). They correspond to operations that are non-$*$-unitary but still invertible: a boost has unit norm, so it inverts to $\tilde U^{\natural}$, and it represents a reversible change of state — unlike the rank-one idempotent projections, which are not invertible.
 

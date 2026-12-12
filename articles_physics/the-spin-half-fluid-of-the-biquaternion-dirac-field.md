@@ -45,7 +45,7 @@ The four-velocity is the inverse square of the frame element, and that is the fa
 $$
 \tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(i\,e_t+\vec v\bigr),
 \qquad
-\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
 \gamma=\cosh\theta_{\mathrm{rap}},
 \qquad
@@ -77,10 +77,10 @@ Three absences are exact and each has a reason. The central angle is absent, bec
 The current is the density times the frame element. The polar article proves
 
 $$
-\tilde J_{\Phi}=\rho_{\mathrm{num}}\,\tilde V_{\Phi}=i\gamma\rho_{\mathrm{num}}\,e_t+\rho_{\mathrm{num}}\gamma\vec v,
+\tilde J_{\Phi}=\rho_{\mathrm{num}}\,\tilde V_{\Phi}=i\gamma\rho_{\mathrm{num}}\,e_t+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$
 
-so the temporal slot is the charge density $i\gamma\rho_{\mathrm{num}}$ and the spatial part is the current density $\rho_{\mathrm{num}}\gamma\vec v$. The current reads four parameters — the scale, the rapidity and the two angles of the direction — and it reads neither the central angle nor the spatial rotor.
+so the temporal slot is the charge density $i\gamma\rho_{\mathrm{num}}$ and the spatial part is the current density $\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. The current reads four parameters — the scale, the rapidity and the two angles of the direction — and it reads neither the central angle nor the spatial rotor.
 
 The algebra's own bilinear is not this current, and the polar article proves why: $i\tilde\Xi\tilde\Xi^{*}$ leaves the boost in place and cancels the rotor, so it carries the velocity twice; the outer $i$ then reverses the spatial part, so the bilinear is the current of the mirror image of the motion. The conserved current needs the velocity once and a fixed timelike direction once, and the fixed direction is the odd element the even algebra does not contain. That is a negative result about the algebra and not about the physics: the standard theory has its conserved current, and the word exhibits it as the density times a frame factor.
 
@@ -131,7 +131,7 @@ The two functions have a classical name and the medium has a classical type. Two
 
 ### The closure test, written out
 
-The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=i\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,
+The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=i\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,
 
 $$
 i\,\frac{\partial\gamma}{\partial r_{\imath}}
@@ -141,7 +141,7 @@ i\,\frac{\partial\gamma}{\partial r_{\imath}}
 \frac{\partial}{\partial r_j}\bigl(\gamma v_{\imath}\bigr)=\frac{\partial}{\partial r_{\imath}}\bigl(\gamma v_j\bigr).
 $$
 
-The first pair is the statement that the rapidity does not vary in space unless it also varies in time in a compensating way; for a static flow it forces $\partial_{\imath}\gamma=0$. The second triple is the ordinary statement that the spatial current density $\gamma\vec v$ is curl free. Neither is implied by the Dirac equation. So the general solution has a velocity that is not closed, and the two conditions are the two functions of the counting above.
+The first pair is the statement that the rapidity does not vary in space unless it also varies in time in a compensating way; for a static flow it forces $\partial_{\imath}\gamma=0$. The second triple is the ordinary statement that the spatial current density $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ is curl free. Neither is implied by the Dirac equation. So the general solution has a velocity that is not closed, and the two conditions are the two functions of the counting above.
 
 A rigid flow is closed. If $\tilde U$ is constant then $\tilde V_\Phi$ is constant, and a constant one-form is exact: it is the gradient of a linear function. So the frozen-frame sector sits inside the gradient sector, and the inclusion is strict in the other direction only for the scalar field, which has no frame at all.
 
@@ -155,7 +155,7 @@ $$
 \omega_{\imath\jmath}=\frac{\partial v_{\Phi,\jmath}}{\partial R_{\imath}}-\frac{\partial v_{\Phi,\imath}}{\partial R_{\jmath}},
 $$
 
-with both indices low, as the frame conventions require, and with the four directions the four coordinates. The definition is the component spelling of the element and not a tensor's slot: the four numbers $v_{\Phi,\imath}$ are the four coefficients read in the frame, and $\omega$ is their curl. The three purely spatial components are the curl of the current density $\gamma\vec v$ up to the sign of the metric, and the three mixed components are the time derivative of the current density less the spatial gradient of the energy slot $i\gamma$.
+with both indices low, as the frame conventions require, and with the four directions the four coordinates. The definition is the component spelling of the element and not a tensor's slot: the four numbers $v_{\Phi,\imath}$ are the four coefficients read in the frame, and $\omega$ is their curl. The three purely spatial components are the curl of the current density $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ up to the sign of the metric, and the three mixed components are the time derivative of the current density less the spatial gradient of the energy slot $i\gamma$.
 
 The vorticity vanishes for the scalar flow and need not vanish for the Dirac flow. For the scalar field the first display of the previous section gives $\omega_{\imath\jmath}=0$ identically. For the Dirac field the general field gives $\omega\ne0$, and the content of this section is to name its source.
 
@@ -191,7 +191,7 @@ $$
 \omega_{xy}=\frac{\partial v_{\Phi,y}}{\partial r_x}=\cosh\theta_{\mathrm{rap}}\,\frac{\partial\theta_{\mathrm{rap}}}{\partial r_x}\ne0,
 $$
 
-and the flow has a circulation around any loop in the $xy$ plane that spans a difference of rapidity. The check was run with unit speed and the rapidity profile above. At $r_x=0.2$, $0.7$ and $1.1$ the difference quotient of $v_{\Phi,y}$ and the closed form $\cosh\theta\,\partial\theta/\partial r_x$ agreed to $1.1\times10^{-10}$ or better, with two of the three agreeing to the last bit. The circulation of the flow, $\oint v_{\Phi,y}\,dr_x$ around the unit square $0\le r_x\le1$, $0\le r_y\le1$ and equal by Stokes to $\int\!\int\omega_{xy}\,dr_xdr_y$ over it, was $0.217\,277\,988\,784\,168\,5$ against the closed form $[\sinh\theta(1)-\sinh\theta(0)]=0.217\,277\,988\,784\,168\,5$, agreeing to all fifteen digits printed. The same loop on the scalar flow of a quadratic action gave a curl of exactly zero.
+and the flow has a circulation around any loop in the $xy$ plane that spans a difference of rapidity. The check was run with unit speed and the rapidity profile above. At $r_x=0.2$, $0.7$ and $1.1$ the difference quotient of $v_{\Phi,y}$ and the closed form $\cosh\theta_{\mathrm{rap}}\,\partial\theta_{\mathrm{rap}}/\partial r_x$ agreed to $1.1\times10^{-10}$ or better, with two of the three agreeing to the last bit. The circulation of the flow, $\oint v_{\Phi,y}\,dr_x$ around the unit square $0\le r_x\le1$, $0\le r_y\le1$ and equal by Stokes to $\int\!\int\omega_{xy}\,dr_xdr_y$ over it, was $0.217\,277\,988\,784\,168\,5$ against the closed form $[\sinh\theta_{\mathrm{rap}}(1)-\sinh\theta_{\mathrm{rap}}(0)]=0.217\,277\,988\,784\,168\,5$, agreeing to all fifteen digits printed. The same loop on the scalar flow of a quadratic action gave a curl of exactly zero.
 
 So the vorticity is real, it is produced by the frame's gradient alone, and the scalar sector cannot produce it. That is the difference the title of this article names.
 
@@ -377,10 +377,10 @@ The scalar case is the frozen-frame sector: with no frame element there is nothi
 | $\varrho=\lvert\langle\tilde\Xi\rangle_{\natural}\rvert^{1/2}$ | The scale |
 | $\tilde U$ | The frame element, a unit element of $\mathbb{B}$ |
 | $\rho_{\mathrm{num}}=\langle\tilde\Xi\rangle_{\natural}=\varrho^{2}$ | Proper density |
-| $\theta_{\mathrm{bst}}$ | Rapidity of the boost |
+| $\theta_{\mathrm{rap}}$ | Rapidity of the boost |
 | $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor |
 | $\vec u_{\mathrm b}$ | Unit vector of the boost axis |
-| $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ | Three-velocity |
+| $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$ | Three-velocity |
 | $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity of the fluid |
 | $\tilde U_{\Psi,\mathrm b}$ | The boost factor of the frame |
 | $\tilde u_{\mathrm r}$ | The spatial rotor |

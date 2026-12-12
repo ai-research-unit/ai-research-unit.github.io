@@ -39,23 +39,23 @@ The numbers behind the table: over one hundred random (state, boost) pairs the w
 
 Material. On shell at nine rapidities from $-2$ to $2$, the invariant $E^{2}-\lvert\vec p\rvert^{2}$ stays at $m^{2}$ to $1.8\times10^{-15}$ while $E$ runs from $1.000$ to $3.762$ and $\lvert\vec p\rvert$ to $3.627$: a boost carries an on-shell element to another on-shell element of the same mass, and the mass does not move.
 
-Informational. At $\beta=0.5$ and $\lvert\vec h_{\Psi}\rvert=1.6$, so $\Theta=0.8$ (with $\beta=1/T$ the inverse temperature, a length, and $\Theta$ the rapidity read from the state's vector), a boost of rapidity $\theta_{\mathrm{bst}}=+0.4$, equivalently $\tanh\theta_{\mathrm{rap}}=\tanh0.4=0.3799$, along the axis sends $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$, and a boost of $-0.3$ sends it to $1.247551186271$; both match $\cosh\theta_{\mathrm{bst}}-\tanh\Theta\sinh\theta_{\mathrm{bst}}$ to twelve digits. The image is a positive element off the slice.
+Informational. At $\beta=0.5$ and $\lvert\vec h_{\Psi}\rvert=1.6$, so $\Theta=0.8$ (with $\beta=1/T$ the inverse temperature, a length, and $\Theta$ the rapidity read from the state's vector), a boost of rapidity $\theta_{\mathrm{rap}}=+0.4$, equivalently $\tanh\theta_{\mathrm{rap}}=\tanh0.4=0.3799$, along the axis sends $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$, and a boost of $-0.3$ sends it to $1.247551186271$; both match $\cosh\theta_{\mathrm{rap}}-\tanh\Theta\sinh\theta_{\mathrm{rap}}$ to twelve digits. The image is a positive element off the slice.
 
 ### 3. The asymmetry: fixed twice versus fixed once
 
-In the material sector the two mechanisms are one: mass is fixed by the definition of the object (a particle is on its mass shell) and fixed by the group, because the group preserves $\mathcal{N}$ — which is why *the frame cannot move the mass* is true twice over and a reader never has to ask which statement is meant. In the informational sector the mechanisms differ, and only one holds: the definition fixes $2\,\mathrm{Sc}=1$, because a state is a density operator and the trace of its $2\times2$ image is one, but the group does not preserve $2\,\mathrm{Sc}$, moving it by $\cosh\theta_{\mathrm{bst}}+s_{\parallel}\sinh\theta_{\mathrm{bst}}$ (with $s_{\parallel}$ the component along the boost).
+In the material sector the two mechanisms are one: mass is fixed by the definition of the object (a particle is on its mass shell) and fixed by the group, because the group preserves $\mathcal{N}$ — which is why *the frame cannot move the mass* is true twice over and a reader never has to ask which statement is meant. In the informational sector the mechanisms differ, and only one holds: the definition fixes $2\,\mathrm{Sc}=1$, because a state is a density operator and the trace of its $2\times2$ image is one, but the group does not preserve $2\,\mathrm{Sc}$, moving it by $\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}$ (with $s_{\parallel}$ the component along the boost).
 
 That is not a defect. A state is a normalised object, so its normalisation is a convention that has to be restored after every group element; a four-momentum is not normalised, so there is nothing to restore. The asymmetry is the asymmetry between a *ray* and a *vector*, and it explains why the material articles never divide the element by anything while the informational ones all divide — and the division is the reason the impurity runs.
 
 ### 4. The running impurity is a consequence, not a second fact
 
-Divide the image by its own $2\,\mathrm{Sc}$ and the radius obeys velocity addition. With $z=-\tanh\Theta$ and $t=\tanh\theta_{\mathrm{bst}}$,
+Divide the image by its own $2\,\mathrm{Sc}$ and the radius obeys velocity addition. With $z=-\tanh\Theta$ and $t=\tanh\theta_{\mathrm{rap}}$,
 
 $$
 z'=\frac{z+t}{1+zt},
 $$
 
-verified to $2.2\times10^{-16}$ over twelve pairs, and the read modulus is $\tanh\lvert\Theta-\theta_{\mathrm{bst}}\rvert$ to the same accuracy; the impurity follows because it is a function of the radius alone. So the running is not an extra postulate about thermodynamics: it is what a normalised object does when a group that ignores its normalisation acts on it. The material sector has no analogue because it has no normalisation to spend.
+verified to $2.2\times10^{-16}$ over twelve pairs, and the read modulus is $\tanh\lvert\Theta-\theta_{\mathrm{rap}}\rvert$ to the same accuracy; the impurity follows because it is a function of the radius alone. So the running is not an extra postulate about thermodynamics: it is what a normalised object does when a group that ignores its normalisation acts on it. The material sector has no analogue because it has no normalisation to spend.
 
 Off the slice $\mathcal{N}$ has a scale, and the scale-free combination is the state's own. Doubling an element multiplies $\mathcal{N}$ by four and $\mathrm{Sc}$ by two, so $\mathcal{N}/(\mathrm{Sc}\,\tilde Q)^{2}$ is unchanged. Measured on one state under scales $0.5$, $2$ and $7.3$: $\mathcal{N}$ runs $0.018750$, $0.300000$ and $3.996750$, $2\,\mathrm{Sc}$ runs $0.5$, $2$ and $7.3$, and the ratio is $0.300000000000000$ in all four cases including the original. That is what makes the impurity a property of the state and not of the representative; the companions use the slice because the slice is conventional, and the ratio is what the conventional choice is protecting.
 
@@ -83,7 +83,7 @@ The object is the element and its form $\mathcal{N}$; the reading is which coord
 1. One polynomial $\mathcal{N}=\mathrm{Re}\sum q_{\imath}^{2}$ reads as the impurity $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ on the Hermitian plane and as $-m^{2}$ on the anti-Hermitian one.
 2. The congruence preserves $\mathcal{N}$ to $3.3\times10^{-16}$ over one hundred boosts and moves $2\,\mathrm{Sc}$ by a median of $0.165$ and at most $2.314$.
 3. In the material sector definition and group agree, so $E$ runs from $1.000$ to $3.762$ at a mass fixed to $1.8\times10^{-15}$.
-4. In the informational sector the group moves $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$ at $\theta_{\mathrm{bst}}=+0.4$, $\Theta=0.8$, so the projection is forced and the radius then follows velocity addition to $2.2\times10^{-16}$.
+4. In the informational sector the group moves $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$ at $\theta_{\mathrm{rap}}=+0.4$, $\Theta=0.8$, so the projection is forced and the radius then follows velocity addition to $2.2\times10^{-16}$.
 5. What survives a rescaling is the ratio $\mathcal{N}/(\mathrm{Sc})^{2}$, unchanged at $0.300000000000000$ under scales $0.5$, $2$ and $7.3$, and $\mathcal{N}=0$ means pure in one sector and null in the other.
 
 ## One-Sentence Version

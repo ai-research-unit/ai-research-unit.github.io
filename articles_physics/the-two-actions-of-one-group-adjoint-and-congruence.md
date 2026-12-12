@@ -185,7 +185,7 @@ For a central phase $\tilde U=e^{i\theta_{\mathrm{pha}}}e_t$ the congruence is t
 
 ### The Time Axis Under the Adjoint
 
-Take a boost of rapidity $\theta_{\mathrm{bst}}$ along $\vec u_{\mathrm b}$ and the timelike element $ie_t$. Then
+Take a boost of rapidity $\theta_{\mathrm{rap}}$ along $\vec u_{\mathrm b}$ and the timelike element $ie_t$. Then
 
 $$
 \mathrm{Ad}_{\tilde U_{\mathrm b}}(ie_t)=\tilde U_{\mathrm b}\,ie_t\,\tilde U_{\mathrm b}^{-1}=ie_t,

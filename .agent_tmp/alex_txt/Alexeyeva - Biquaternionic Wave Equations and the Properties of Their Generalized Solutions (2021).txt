@@ -1,0 +1,1043 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/352207057
+
+Biquaternionic Wave Equations and the Properties of Their Generalized
+Solutions
+Article in Differential Equations · May 2021
+DOI: 10.1134/S0012266121050049
+
+CITATION
+
+READS
+
+1
+
+88
+
+1 author:
+Lyudmila Alexeyevna Alexeyeva
+Institute of Mathematics and Mathematical Modeling, Ministry of Education and Science of the Republic of Kazakhstan
+95 PUBLICATIONS 239 CITATIONS
+SEE PROFILE
+
+All content following this page was uploaded by Lyudmila Alexeyevna Alexeyeva on 08 June 2021.
+The user has requested enhancement of the downloaded file.
+
+ISSN 0012-2661, Differential Equations, 2021, Vol. 57, No. 5, pp. 594–604. © Pleiades Publishing, Ltd., 2021.
+Russian Text © The Author(s), 2021, published in Differentsial’nye Uravneniya, 2021, Vol. 57, No. 5, pp. 614–624.
+
+PARTIAL DIFFERENTIAL EQUATIONS
+
+Biquaternionic Wave Equations and the Properties
+of Their Generalized Solutions
+L. A. Alexeyeva1∗
+1
+
+Institute of Mathematics and Mathematical Modelling, Ministry of Education and Science,
+Almaty, 05010 Kazakhstan
+e-mail: ∗ alexeeva@math.kz, alexeeva47@mail.ru
+Received August 14, 2020; revised March 16, 2021; accepted April 15, 2021
+
+Abstract—We consider biquaternionic wave (biwave) equations. They are biquaternionic generalizations of the Maxwell and Dirac equations and are equivalent to a system of eight diﬀerential
+equations of hyperbolic type. Using the theory of generalized functions, we construct fundamental and generalized solutions of such equations, including discontinuous ones, describing shock
+waves and obtain conditions on the fronts. A solution of the Cauchy problem for a biwave
+equation is constructed, and so are analogs of Kirchhoﬀ–Green’s formulas that permit one to
+determine the solution inside a bounded domain given the boundary and initial values of the
+solution in this domain.
+DOI: 10.1134/S0012266121050049
+
+INTRODUCTION
+In this paper, we construct solutions of boundary value problems for biquaternionic wave (biwave)
+equations. These equations are biquaternionic generalizations of the Maxwell and Dirac equations. Note that the quaternionic representation of the Maxwell equations began with the works
+of James Maxwell himself and is dealt with in a fairly extensive literature (see, e.g., [1–10] etc.).
+Biquaternionic wave equations belong to the class of hyperbolic equations and describe solutions of
+hyperbolic systems of eight ﬁrst-order diﬀerential equations. The theory of boundary value problems for such systems of equations has not yet received such signiﬁcant development as the theory
+of boundary value problems for equations and systems of elliptic and parabolic types.
+Here a similar theory is developed for biwave equations using methods of the theory of generalized functions. The simplest of the boundary value problems is the Cauchy problem with initial
+conditions. Its solution for the wave equation is well known and is determined by the d’Alembert,
+Poisson, and Kirchhoﬀ formulas for the space dimensions 1, 2, and 3, respectively. The solution of
+the wave equation for any right-hand sides and initial conditions in the class of generalized functions
+was proposed by Vladimirov [11, 12]. Here we use Vladimirov’s method to solve the corresponding
+Cauchy problem for the biwave equation.
+In the present paper, we develop a method of generalized functions to solve initial–boundary value
+problems. The main ideas of the method for the classical wave equation in spaces of dimension not
+exceeding three were presented by the author in [13, 14]. The method of generalized functions is
+based on the representation of the boundary value problem in the space of generalized functions,
+which allows the initial and boundary conditions to be transferred to the right-hand side of the
+diﬀerential equations using singular generalized functions—simple and double layers on the boundary
+of the domain where the solution is deﬁned. The densities of these layers are determined by the
+boundary values of the solution and of its derivatives. The properties of the fundamental solution—
+the Green’s function of the equation—permit one to construct the solution of the resulting equation
+in the space of generalized functions in the form of the convolution of the Green’s function with the
+right-hand side of the equation. A regular integral representation of the generalized solution is given
+by the classical solution of the boundary value problem, which allows ﬁnding the solution in the
+interior of the domain based on the boundary values of the solution, some of which are known and
+some are to be determined. These formulas are similar to the well-known Green’s formula for the
+Laplace equation, which is used to calculate the solution in the domain based on the boundary value
+and the normal derivative of the solution. The resolving boundary integral equations (as a rule,
+singular) are constructed to determine the unknown boundary functions using the limit properties
+594
+
+BIQUATERNIONIC WAVE EQUATIONS
+
+595
+
+of the solution when approaching the boundary of the domain. The method allows one to construct
+solutions taking into account shock waves, characteristic of hyperbolic equations, at the fronts of
+which the derivatives undergo jumps. This method is used here to construct generalized solutions
+of boundary value problems and their integral representations.
+1. MUTUAL BIGRADIENTS. THE BIWAVE EQUATION
+Consider the biquaternionic wave equation
+∇± B + F ◦ B = G(τ, x),
+
+(τ, x) ∈ M,
+
+(1.1)
+
+where M is the Minkowski space. Here and in the following, we adhere to Hamilton’s scalar-vector
+notation for biquaternions, in which same-name lowercase and uppercase letters are used to denote
+a scalar and a vector, respectively:
+B = b(τ, x) + B(τ, x),
+
+G = g(τ, x) + G(τ, x),
+
+and the structural coeﬃcient F is a constant biquaternion. It is assumed that B(τ, x) and G(τ, x)
+belong to the space B (M) of generalized biquaternions on M. By these we mean biquaternions
+whose components belong to the class of generalized functions of tempered growth [12, Sec. 8].
+Diﬀerential biquaternionic operators—mutual bigradients—have the form [14]
+∇+ = ∂τ + i∇,
+
+∇− = ∂τ − i∇.
+
+(1.2)
+
+Their action is determined according to the quaternionic multiplication in the algebra of biquaternions,
+
+ 
+
+F ◦ B = (f + F ) ◦ (b + B) = f b − (F, B) + f B + bF + [F, B] ,
+(1.3)
+where
+(F, B) =
+
+3
+
+
+Fj B j
+
+and [F, B] =
+
+j=1
+
+3
+
+
+εklm Fk Bl em
+
+k,l,m=1
+
+are the scalar and vector products of the indicated vectors, respectively, εklm is the Levi-Civita
+pseudotensor, and the em are the basis elements of the algebra of biquaternions (m = 0, 1, 2, 3).
+Hence we have
+
+ 
+
+
+Δ
+∇± B = (∂τ ± i∇) ◦ b(τ, x) + B(τ, x) = ∂τ b ∓ i(∇, B) + ∂τ B ± i ∇b + [∇, B]
+= (∂τ b ∓ idiv B) + ∂τ B ± igrad b ± i rot B
+(according to the upper and lower signs).
+Equation (1.1) belongs to the class of biwave equations of the general form
+A ◦ ∇± B + C ◦ B = H(τ, x),
+reducible to (1.1) if there exists an inverse biquaternion A−1 ,
+
+
+A−1 = A− ◦ A/ a2 + (A, A) ,
+where A− = a − A (the mutual biquaternion). In this case, multiplying relation (1.3) on the left
+by A−1 , we obtain Eq. (1.1), where
+F = A−1 ◦ C,
+
+G = A−1 ◦ H.
+
+We also introduce the conjugate biquaternion A∗ = Ā− . Here and in what follows, the bar above
+a symbol stands for the complex conjugation of the scalar and vector parts of a biquaternion.
+We have previously considered special cases where F is a scalar or a vector. Equation (1.1) is
+equivalent to the modiﬁed system of Maxwell equations for F = 0 and to the Dirac equations for
+DIFFERENTIAL EQUATIONS
+
+Vol. 57
+
+No. 5
+
+2021
+
+596
+
+ALEXEYEVA
+
+a pure imaginary F = iρ (see the papers [15, 16]). These papers use the theory of generalized
+functions to construct elementary and general solutions of Eq. (1.1) that describe time-varying,
+time-harmonic, and static biquaternionic ﬁelds.
+Let us construct generalized solutions of (1.1) for an arbitrary right-hand side G(τ, x) ∈ B (M).
+2. MUTUAL MD-OPERATORS AND THEIR PROPERTIES
+Let us introduce the diﬀerential biquaternionic operators
++
++
+D+
+F = ∇ + F = ∇ + f + F,
+
+−
+−
+−
+D−
+F = ∇ + F = ∇ + f − F,
+
+(2.1)
+
+whose properties will further be used to solve the problem posed. In connection with the above,
+we refer to these operators as the mutual MD-operators (Maxwell–Dirac operators). We use the
+following notation for the classical wave operator (d’Alembertian):
+
+=
+
+∂2
+− Δ,
+∂τ 2
+
+where Δ = ∂12 + ∂22 + ∂32 is the Laplacian.
+The mutual bigradients and MD-operators have properties useful in applications.
+Lemma. The mutual bigradients commute with each other, and for their composition one has
+∇+ ∇ − = ∇ − ∇ + =  .
+The MD-operators commute with each other, and for their composition one has
+−
+−
++
+2
+D+
+F ◦ DF = DF ◦ DF =  + 2f ∂τ + f + (F, F ) − 2i(F, ∇).
+Proof. Indeed, according to deﬁnition (1.2), we have
+
+∇+ ∇− = (∂τ + i∇) ◦ (∂τ − i∇) = ∂τ ∂τ − (∇, ∇) − i∂τ ∇ + i∂τ ∇ − [∇, ∇] = ∇− ◦ ∇+ = .
+In a similar way, using deﬁnition (2.1), we obtain
+−
+−
++
++
+−
+2
+D+
+F ◦ DF = DF ◦ DF = (∇ + f + F ) ◦ (∇ + f − F ) =  + 2f ∂τ + f + (F, F ) + 2i(F, ∇).
+
+In what follows, we drop the quaternionic multiplication sign between operators.
+3. SHOCK WAVES AS GENERALIZED SOLUTIONS OF THE BIWAVE EQUATION
+Consider the solution of Eq. (1.1) for the upper sign of bigradient,
+D+
+F B = G(τ, x).
+
+(3.1)
+
+The solution for the lower sign of bigradient can be constructed by analogy with what is shown
+below or simply by using the complex conjugation operation.
+Note that, by the Lemma, the biwave equation (1.1) is hyperbolic and admits solutions discontinuous on characteristic surfaces F ⊂ M whose normal satisﬁes the characteristic equation for the
+d’Alembert wave equation,
+n20 − n21 − n22 − n23 = 0.
+(3.2)
+These surfaces are associated with wave fronts Fτ ⊂ R3 propagating in the direction of the wave
+vector n(τ, x) = (n1 , n2 , n3 ) with the velocity
+n0
+v = − 2
+= 1.
+n1 + n22 + n23
+It follows from relation (3.2) that the surface τ = const cannot be characteristic. If we normalize
+the wave vector,
+
+n = n21 + n22 + n23 = 1,
+DIFFERENTIAL EQUATIONS
+
+Vol. 57
+
+No. 5
+
+2021
+
+BIQUATERNIONIC WAVE EQUATIONS
+
+then these relations imply that
+
+597
+
+n0 = −1.
+
+(3.3)
+
+In view of the diﬀerentiation rules for discontinuous regular functions [12, Sec. 6], the action of the
+bigradient on the corresponding biquaternion has the form
+
+∇+ B̂ = ∇+ B + {n0 + n} ◦ B(τ, x) F δF (τ, x),
+where [B]F δF (τ, x) is a simple layer on the surface F with density equal to the jump of the biquaternion on F ; i.e.,
+[B]F = lim
+
+ε→+0
+
+B(τ + n0 ε, x + εn) − B(τ − n0 ε, x − εn) .
+
+Consequently, discontinuous solutions of the biwave equation (1.1) must satisfy the following condition (condition on shock fronts):
+
+{n0 + n} ◦ B(τ, x) F = 0.
+Expanding the scalar and vector parts in this relation and taking into account (3.3), we obtain
+
+
+
+
+b(τ, x) F + i n(τ, x), B(τ, x) F = 0
+and
+
+
+
+
+
+
+
+
+
+B(τ, x) F = i n b(τ, x) F + n, B(τ, x) F
+
+.
+
+It follows that if [b(τ, x)]F = 0, then the vector [B(τ, x)]F is perpendicular to the wave front; i.e.,
+if the ﬁeld ahead of the front is zero, then the wave is transverse. This fact is well known for
+electromagnetic waves described by a pure vector biquaternion with zero scalar part.
+4. CONSTRUCTING SOLUTIONS OF THE MD-EQUATION
+The biwave equation (1.1) will be called the MD-equation. To construct its solutions, we use
+deﬁnition (2.1). As a result, it follows from (3.1) that
+Δ
+
++
+−
+2
+D−
+F DF B =  + 2f ∂τ + f + (F, F ) + 2i(F, ∇) B = DF G = Q.
+
+In other words, each component of the biquaternion B satisﬁes the scalar equation
+
+u + 2f ∂τ u + 2i(F, ∇u) + f 2 u + (F, F )u = q(τ, x)
+
+(4.1)
+
+with the appropriate component of the biquaternion Q on the right-hand side.
+Note that for m2 = f 2 + (F, F ) this equation contains the Klein–Gordon–Fock operator  + m2
+together with the additional term 2f ∂τ + 2i(F, ∇). If f = ik is pure imaginary, then one can also
+see the Schrödinger operator 2ik∂τ − Δ in this equation. Therefore, Eq. (4.1) will be referred to as
+the KGFS-equation.
+Theorem 1. The solution of the biwave equation (1.1) can be represented in the form
+−
+−
+0
+0
+B = D−
+F (ψ ∗ G) = DF ψ ∗ G + B = ψ ∗ DF G + B ;
+
+(4.2)
+
+here ψ(τ, x) is the fundamental solution of Eq. (4.1) (for q = δ(τ )δ(x)) and B0 (τ, x) is a solution
+of the homogeneous equation (3.1) (for G ≡ 0),
+
+
+
+0
+0
+0
+0
+0
+D−
+ψ 0 ∗ D−
+D−
+(4.3)
+B0 =
+Fψ ∗ C =
+FC =
+F (ψ ∗ C ),
+ψ0
+
+DIFFERENTIAL EQUATIONS
+
+ψ0
+
+Vol. 57
+
+No. 5
+
+ψ0
+
+2021
+
+598
+
+ALEXEYEVA
+
+where the ψ 0 (τ, x) are solutions of the homogeneous equation (1.1) (for q = 0) and the C0 ∈ B (M)
+are arbitrary biquaternions that admit such a convolution.
+Proof. By virtue of the linearity of the equation, it suﬃces to prove the assertion for each term
+in formula (4.1). Let us substitute the ﬁrst term into Eq. (3.1) and, using deﬁnition (2.1) and the
+property of diﬀerentiation of the convolution, obtain
++
+2
+D−
+F DF (ψ ∗ G) = ψ + 2f ∂τ ψ + f ψ + (F, F )ψ + 2i(F, ∇ψ) ∗ G = δ(τ )δ(x) ∗ G = G.
+
+In a similar way, for each term in the second sum we have the relations
++
+0
+0
+2
+0
+0
+D−
+F DF (ψ ∗ C ) =  + 2f ∂τ + f + (F, F ) + 2i(F, ∇) ψ ∗ C = 0.
+
+Obviously, by virtue of the linearity of Eq. (1.1), any of its solutions is representable in a similar
+form. To construct a solution, in formulas (4.2) and (4.3) in the theorem we can take any of the
+relations depending on convenience in calculating the convolutions; the latter depends only on the
+particular form of the functions appearing in the convolution.
+Consequently, the solution of the biwave equation (3.1) is determined by the scalar functions ψ(τ, x) and ψ 0 (τ, x)—solutions of Eq. (4.1)—which we refer to as the scalar potentials of
+solutions of the MD-equation.
+5. CONSTRUCTING THE GREEN’S FUNCTION FOR MD-EQUATION
+Consider the fundamental solutions of Eq. (1.1),
+∇± U + F ◦ U = δ(τ )δ(x);
+here the right-hand side contains singular delta functions. The fundamental solutions are determined
+up to solutions of the homogeneous biwave equation (with zero right-hand side).
+Deﬁnition. We refer to a fundamental solution of Eq. (4.2) satisfying the radiation conditions
+U(τ, x) = 0 for τ < 0 and U(τ, x) = 0 for x > τ
+as the Green’s function.
+The properties of fundamental solutions allow constructing particular solutions of Eq. (1.1) in
+the form of the functional convolution
+B = G ∗ U = (g + G) ∗ (u + U )
+
+ 
+
+3
+3
+
+
+Gk ∗ U k + u ∗ G + g ∗ U +
+εjkl ej (Gk ∗ Ul ) ,
+= g∗u−
+k=1
+
+(5.1)
+
+j,k,l=1
+
+where the right-hand side contains componentwise convolutions taken according to the rules of the
+theory of generalized functions [12, Sec. 7]. The conditions for the existence of such convolutions
+deﬁne the class of biquaternions on the right-hand side in (1.1) for which there exist solutions of
+the equation.
+Using the formula in Theorem 1, we construct fundamental solutions of Eq. (5.1),
+
+
+−
+−
+0
+0
+U(τ, x) = D−
+(5.2)
+F ψ ∗ δ(τ )δ(x) = DF ψ + B = DF ψ + B .
+Here we have used the property of convolutions with the delta function, ψ ∗ δ = ψ.
+6. GREEN’S FUNCTION FOR THE KGFS-EQUATION
+To construct the Green’s function of the biwave equation, let us ﬁnd the Green’s function of the
+KGFS-equation. This function satisﬁes the equation
+
+ψ + 2f ∂τ u + 2i(F, ∇ψ) + f 2 ψ + (F, F )ψ = δ(τ )δ(x)
+DIFFERENTIAL EQUATIONS
+
+Vol. 57
+
+(6.1)
+No. 5
+
+2021
+
+BIQUATERNIONIC WAVE EQUATIONS
+
+599
+
+and the radiation conditions
+ψ(τ, x) = 0 for τ < 0 and ψ(τ, x) = 0 for x > τ.
+Theorem 2. The Green’s function of Eq. (5.1) can be represented in the form
+ψ=
+
+e−i(F,x)−xf
+δ(τ − x),
+4πx
+
+(6.2)
+
+where δ(τ − x) is a singular generalized function—a simple layer on the light cone x = τ .
+Proof. To prove formula (6.2), we use the Fourier transform of generalized functions. The
+Fourier variables corresponding to (τ, x) are denoted by (ω, ξ) below. Consider the Fourier transform
+of the KGFS-equation (6.1),
+ 2
+
+ξ − ω 2 − 2if ω + 2(F, ξ) + f 2 + (F, F ) ψ̄(ω, ξ) = 1,
+which can be written as
+
+(ξ + F, ξ + F ) + (f − iω)2 ψ̄ = 1.
+
+Based on the above, we obtain the Fourier transform of the scalar potential in the form
+ψ̄(ω, ξ) =
+
+1
+(ξ + F, ξ + F ) − (ω + if )2
+
+(6.3)
+
+To construct the inverse Fourier transform, we use the fundamental solution of the d’Alembert
+equation
+ χ = δ(x, t)
+with the radiation conditions. This solution has the form
+
+
+1
+χ(x, τ ) =
+δ τ − x .
+4πx
+Its Fourier transform is equal to the following regularization of the function (ξ2 − ω 2 )−1 :
+
+
+
+
+1
+1
+F
+.
+δ τ − x =
+2
+4πx
+ξ − (ω + i0)2
+
+(6.4)
+
+In view of the properties of the shift of the Fourier transform, relations (6.3) and (6.4) imply the
+representation (6.2). The proof of the theorem is complete.
+Note that ψ is a singular generalized function whose support is a expanding-in-time sphere, i.e.,
+a spherical diverging wave propagating in R3 with the unit velocity (τ is time).
+7. GREEN’S FUNCTION AND SOLUTIONS OF THE MD-EQUATION
+Using relations (6.2) and (6.4), we can now give a representation of the Green’s function. Using
+formula (5.2) for the generalized solution, we obtain a representation of the solution in the form
+
+
+−i(F,x)−xf 
+
+
+e−i(F,x)−xf 
+− e
+−
+δ τ − x = (∂τ − i∇ + F )
+δ τ − x
+U(τ, x) = DF
+4πx
+4πx
+
+
+
+ −
+e−i(F,x)−xf 
+e−i(F,x)−xf 
+= (∂τ − i∇)
+δ τ − x +
+δ τ − x F ,
+4πx
+4πx
+where F− = f − F . Let us state the result in the form of a theorem.
+Theorem 3. The Green’s function of the MD-equation (1.1) has the form
+
+
+
+ −
+e−i(F,x)−xf 
+e−i(F,x)−xf 
+δ τ − x +
+δ τ − x F ,
+U = (∂τ − i∇)
+4πx
+4πx
+DIFFERENTIAL EQUATIONS
+
+Vol. 57
+
+No. 5
+
+2021
+
+600
+
+ALEXEYEVA
+
+and its general solution can be represented in the form
+B=
+
+
+e−i(F,x)−xf 
+0
+δ τ − x ∗ D−
+FG + B ,
+4πx
+
+(7.1)
+
+where B0 is a solution of the homogeneous equation (1.1).
+For B0 = 0, this solution describes diverging waves generated by the source G. For the regular
+diﬀerentiable biquaternions
+K(τ, x) = k(τ, x) + K(τ, x) = D−
+F G(τ, x) = (∂τ − i∇)(g + G) + (f − F ) ◦ (g + G)
+
+
+= ∂τ g + f g + (F, G) + i div G − i∇g + ∂τ G − i rot G + f G − gF − [F, G],
+formula (7.1) can be represented in the integral form
+
+
+e−i(F,x)−xf 
+δ τ − x ∗ (k + K) + B0
+4πx
+
+
+e−i(F,x−y)−x−yf 
+=
+K y, τ − x − y dy1 dy2 dy3 + B0 .
+4πx − y
+
+B(τ, x) =
+
+x−y<τ
+
+For calculating convolutions of singular biquaternions, one should use the deﬁnition of convolutions
+in the space of generalized functions.
+8. CAUCHY PROBLEM. ANALOG OF THE KIRCHHOFF FORMULA
+We use this term to refer to the solution of the Cauchy problem for the biwave equation by analogy
+with the Kirchhoﬀ formulas that provide a representation of the solution of the wave equation with
+given initial data in three-dimensional space [12, Sec. 13, p. 233]. Here the initial conditions have
+the form
+B(0, x) = B0(x),
+where the initial data biquaternion B0(x) is a regular biquaternion whose components belong to
+the class of continuous diﬀerentiable functions. Suppose that its support is bounded,
+Ωa = supp B0(x) ⊂ x ∈ R3 : x < a .
+
+(8.1)
+
+For this problem, we need to construct a solution satisfying the radiation condition
+B(τ, x) = 0 for x > τ + a.
+
+(8.2)
+
+To construct the solution of the Cauchy problem, we use Vladimirov’s method [12, Sec. 13,
+p. 229]. Consider Eq. (1.1) on the space of generalized biquaternions supported on the positive
+time half-line, which we represent in the form of the generalized biquaternion
+B̂(τ, x) = B(τ, x)H(τ ),
+where B(τ, x) is the solution of the Cauchy problem and H(τ ) is the Heaviside function. In this
+space, we have
+∇+ B̂ + F ◦ B̂ = (∇+ B + F ◦ B)H(τ ) + B0(x)δ(τ ) = G(τ, x)H(τ ) + B0(x)δ(τ ).
+Using a property of the Green’s function, we represent the solution in the form of the convolution
+of the Green’s function with the right-hand side,
+B(τ, x) = U ∗ G(τ, x)H(τ ) + U ∗ B0(x)δ(τ ) = U ∗ G(τ, x)H(τ )
+
+
+e−i(F,x)−xf 
+δ τ − x ∗ B0(x)δ(τ )
++ (∂τ − i∇)
+4πx
+
+−i(F,x)−xf 
+ −
+e
++
+δ τ − x F ∗ B0(x)δ(τ )
+4πx
+
+e−i(F,x)−xf
+= U ∗ G(τ, x)H(τ ) + (∂τ − i∇)
+δSτ (x) ∗ B0(x) = B̂1 (τ, x) + B̂2 (τ, x),
+x
+4πx
+DIFFERENTIAL EQUATIONS
+
+Vol. 57
+
+No. 5
+
+(8.3)
+
+2021
+
+BIQUATERNIONIC WAVE EQUATIONS
+
+601
+
+where δSτ (x) is a simple layer on the sphere Sτ of radius τ centered at the origin; i.e., Sτ = {x :
+x = τ }. Here, in view of the radiation conditions, the ﬁrst term on the right-hand side has the
+form
+
+
+e−i(F,x−y)−x−yf 
+B̂1 (τ, x) =
+K y, τ − x − y dy1 dy2 dy3 .
+4πx − y
+x−y<τ
+
+The second term B̂2 (τ, x), containing an incomplete convolution only in x, is represented as follows:
+
+e−i(F,x)−xf
+B̂2 (τ, x) = (∂τ − i∇)
+δSτ (x) ∗ B0(x)
+x
+4πx
+
+
+−i(F,x)−xf
+
+
+e
+e−i(F,x)−xf
+=
+∂τ δSτ (x) ∗ B0(x) − i
+δSτ (x) ∗ ∇B0(x)
+x
+4πx
+4πx
+⎛
+⎞
+
+
+e−i(F,x)−xf ∂ ⎜
+e−i(F,x−y)−f x−y
+⎟
+=
+B0(x − y) dy1 dy2 dy3 ⎠− i
+∇B0(y)dS(y)
+⎝
+4πx ∂τ
+4πx − y
+x−y≤τ
+
+⎛
+=
+
+e
+
+−i(F,x)−xf
+
+
+
+⎜
+⎝
+
+4πx
+
+x−y=τ
+
+⎞
+
+⎟
+b0(x − y) + B0(x − y)dS(y)⎠
+
+x−y=τ
+
++ ie−i(F,x)
+
+
+
+x−y=τ
+
+
+ei(F,y)−f x−y 
+div B0(y) − rot B0(y) dS(y).
+4πx − y
+
+Here the integrals are surface ones and are taken over the sphere of radius τ centered at the point x.
+Formulas (8.1)–(8.3) are an analog of the Kirchhoﬀ formula for the biwave equation (1.1). They
+represent the solution of the Cauchy problem for the biwave MD-equation.
+9. DYNAMIC ANALOG OF GREEN’S FORMULA
+We mean a representation of a solution of the biwave equation with zero initial data in a bounded
+open domain S − ⊂ R3 via its boundary values on the boundary S, by analogy with the representation of solutions of the Laplace equation via the boundary values of the solutions and their
+derivatives [12]. To this end, we use the characteristic function HS− (x) of the domain, the Heaviside function H(τ ), and the characteristic function HS− (x)H(τ ) of the spatial-temporal cylinder
+C+ = {(τ, x) ∈ M : τ ≥ 0, x ∈ S − + S}. Their generalized derivatives have the form
+∂j HS− (x) = −nj (x)δS (x), ∂t H(t) = δ(t),
+
+
+
+∂j HS− (x)H(t) = −nj (x)δS (x)H(t), ∂t HS− (x)H(t) = HS− (x)δ(t),
+
+
+
+where the singular generalized function nj (x)δS (x) is a simple layer on the surface S and
+n(x) = (n1 , n2 , n3 ) is the outward unit normal on the boundary S.
+We introduce the regular biquaternion
+B̂(τ, x) = B(τ, x)HS− (x)H(τ ),
+which coincides in the domain and on the boundary with the solution B(τ, x) of this equation
+with zero initial conditions and is zero outside the closure of the domain. The generalized partial
+derivatives of this biquaternion in B (M) are equal to
+∂B −
+H (x)H(τ ) + B0HS− (x)δ(τ ),
+∂τ S
+∂B −
+∂j B̂(τ, x) =
+H (x)H(τ ) − BS (τ, x)nj (x)δS (x)H(τ ).
+∂xj S
+
+∂τ B̂(τ, x) =
+
+DIFFERENTIAL EQUATIONS
+
+Vol. 57
+
+No. 5
+
+2021
+
+(9.1)
+
+602
+
+ALEXEYEVA
+
+Here the ﬁrst terms on the right-hand side are the classical partial derivatives of the biquaternion,
+and BS (τ, x) is the restriction of B(τ, x) to S. In view of the representations (9.1) and the zero
+initial conditions (B0(x) = 0), the action of the bigradient on this biquaternion has the form
+∇+ B̂ = (∂τ b − i div B) + ∂τ B + i(grad b + rot B) HS− (x)H(τ )
+
+
+
+
++ i n(x), B − bn(x) − n(x), B δS (x)H(t).
+
+(9.2)
+
+Then the action of the MD-operators on this biquaternion in the space of generalized biquaternions,
+in view of Eq. (1.1) and relation (9.2), is written as
+D+ B̂(τ, x) = ∇+ B̂ + F ◦ B̂ = G(τ, x)HS− (x)H(τ )
+
+
+
+
++ i n(x), BS − bS n(x) − n(x), BS δS (x)H(t).
+Set Ĝ(τ, x) = G(τ, x)HS− (x)H(τ ) and introduce the singular boundary biquaternion
+Γ̂(τ, x) = Γ(τ, x)(τ, x)δS (x)H(t)
+
+
+
+
+= i n(x), BS − bS n(x) − n(x), BS δS (x)H(t).
+Here Γ(τ, x) is the density of a simple layer on the spatial-temporal cylindrical surface, τ ≥ 0,
+x ∈ S. As a result, we arrive at the equation
+D+ B̂(τ, x) = ∇+ B̂ + F ◦ B̂ = Ĝ(τ, x) + Γ̂(τ, x),
+whose solution has the form of the biquaternionic convolution of the right-hand side with the Green’s
+function,
+B̂(τ, x) = U ∗ B̂ = U+ ∗ Ĝ(τ, x) + U ∗ Γ̂(τ, x).
+
+(9.3)
+
+The ﬁrst term on the right-hand side is calculated by the formula
+B̂1 (τ, x) = U ∗ Ĝ(τ, x) = (u + U ) ∗ (ĝ + Ĝ)
+
+
+3
+3
+3
+3
+
+
+
+
+Uk ∗ Ĝk +
+(u ∗ Ĝk + ĝ ∗ Uk )ek +
+ek
+εklm (Ul ∗ Ĝm ),
+= u ∗ ĝ −
+k=1
+
+k=1
+
+k=1
+
+l,m=1
+
+where the componentwise convolutions are taken according to the deﬁnition of convolutions in the
+space of generalized functions.
+For regular Ĝ(τ, x) = G(τ, x), these convolutions have the integral representation
+4πB1 = U ∗ Ĝ(τ, x) = D−
+F
+=∇
+
+−
+
+
+
+
+
+e−(f r(x,y)+i(F,x−y))
+G(τ − r(x, y),y)HS− (y) dy1 dy2 dy3
+r(x, y)
+
+r(x,y)≤τ
+−
+
+e−(f x−y+i(F,x−y))
+δ(τ − x) ∗ Ĝ
+x
+
+
+
++F ◦
+
+(9.4)
+
+e−(f r(x,y)+i(F,x−y))
+G(τ − r(x, y),y)HS− (y) dy1 dy2 dy3 ,
+r(x, y)
+
+r(x,y)≤τ
+
+DIFFERENTIAL EQUATIONS
+
+Vol. 57
+
+No. 5
+
+2021
+
+BIQUATERNIONIC WAVE EQUATIONS
+
+603
+
+r(x, y) = x − y. Calculating the second term, we obtain
+4π B̂2 (τ, x) = U ∗ Γ̂(τ, x)
+
+
+ 
+
+
+e−(f r(x,y)+i(F,x−y)) 
+δ τ − x ∗ n(x), BS − bS n(x) − n(x), BS δS (x)H(t)
+x
+
+
+−(f r(x,y)+i(F,x−y)) 
+
+
+
+
+e
+−
++ iF ◦
+n(x), BS − bS n(x) − n(x), BS δS (x)H(t)
+δ τ − x ∗
+x
+
+
+
+ n(y), BS τ − r(x, y), y  − bS τ − r(x, y), y n(y) − n(x), BS τ − r(x, y), y 
+
+
+
+= i∇−
+dS(y)
+r(x, y) exp r(x, y)f + i F, x − y)
+S
+
+
+
+ i n(y), BS τ −r(x, y), y  −bS τ −r(x, y), y n(y)− n(x), BS τ −r(x, y), y 
+
+
+dS(y).
++ iF− ◦
+r(x, y) exp r(x, y)f + i(F, x − y)
+= i∇−
+
+S
+
+Here we ﬁrst take the integrals and then apply the MD-operator to the resulting biquaternion.
+Formulas (9.3) and (9.4) are similar to the Green’s formula. They allow one to calculate the
+biquaternion inside the domain based on its boundary values. Note that all integrals and their
+derivatives exist only for x ∈
+/ S. For boundary points, the integrals themselves are weakly singular
+and convergent, but their derivatives are not. Here one can observe the same features as in the
+solutions of the wave equation in three-dimensional space [13].
+The analysis of the integral representations of the biquaternion on the boundary allows one to
+obtain boundary singular integral equations for the solutions of initial–boundary value problems
+for the biwave equations and state well-posed boundary conditions for their solutions. This can be
+done by passing to the limit with respect to x ∈
+/ S in an analog of the Green’s formula towards the
+boundary S in the same way as in boundary value problems for the wave equation [13].
+CONCLUSIONS
+Using the constructed analogs of Kirchhoﬀ’s and Green’s formulas, one can obtain analogs of
+the Green’s formula for nonzero initial conditions by decomposing the solution of Eq. (1.1) into two
+biquaternions, one of which satisﬁes the initial conditions and the other has zero initial conditions.
+Formulas (9.3) and (9.4) give its representation with allowance for the acting sources. We obtain
+the boundary conditions for the second biquaternion using the boundary values of the original
+biquaternion and taking into account the corrections due to the ﬁrst constructed biquaternion.
+Then, using these formulas, we construct the second biquaternion.
+Since the Maxwell and Dirac equations are special cases of biwave equations, the constructed
+solutions can be used to solve problems of electrodynamics and ﬁeld theory. They can be used in
+experiments, since the ﬁeld characteristics of EM ﬁelds at the boundary can be measured experimentally without solving the singular boundary integral equations.
+We also note that the transformation of electro-gravimagnetic (EGM) charges and currents under
+the action of external EGM ﬁelds is described by biquaternion diﬀerential equations similar to (1.1)
+(see [17, 18]). The solutions constructed here can be used to solve boundary value problems in
+EGM ﬁelds.
+FUNDING
+This work was supported by the Science Committee of the Ministry of Education and Science of
+the Republic of Kazakhstan, project no. AP05132272, 2018–2020.
+REFERENCES
+1. Hamilton, W.R., On a new species of imaginary quantities connected with a theory of quaternions, Proc.
+R. Irish Acad., 1844, vol. 2, pp. 424–434.
+2. Edmonds, J.D., Eight Maxwell equations as one quaternionic, Am. J. Phys., 1978, vol. 46, no. 4, p. 430.
+3. Shpil’ker, G.L., Hypercomplex solutions of Maxwell equations, Dokl. Akad. Nauk SSSR, 1983, vol. 272,
+no. 6, pp. 1359–1363.
+DIFFERENTIAL EQUATIONS
+
+Vol. 57
+
+No. 5
+
+2021
+
+604
+
+ALEXEYEVA
+
+4. Rodrigues, W.A., Jr. and Capelas de Oliviera, E., Dirac and Maxwell equations in the Cliﬀord and
+spin-Cliﬀord bundles, Int. J. Theor. Phys., 1990, vol. 29, pp. 379–412.
+5. Finkelstein, D., Jauch, J.M., Schiminovich, S., and Speiser, D., Foundations of quaternion quantum
+mechanics, J. Math. Phys., 1992, vol. 3, pp. 207–220.
+6. Adler, S.L., Quaternionic Quantum Mechanics and Quantum Fields, New York: Oxford Univ. Press, 1995.
+7. De Leo, S. and Rodrigues, W.A., Jr., Quaternionic quantum mechanics: from complex to complexiﬁed
+quaternions, Int. J. Theor. Phys., 1997, vol. 36, pp. 2725–2757.
+8. Efremov, A.P., Quaternions: algebra, geometry, and physical theories, Giperkompleksn. Chisla Geom.
+Fiz., 2004, vol. 1, no. 1, pp. 111–127.
+9. Acevedo, M., Lopez-Bonilla, M.J., and Sanchez-Meraz, M., Quaternions, Maxwell equations and Lorentz
+transformations, Apeiron, 2005, vol. 12, no. 4, p. 371.
+10. Marchuk, N.G., Uravneniya teorii polya i algebry Kliﬀorda (Field Theory Equations and Cliﬀord Algebras), Moscow–Izhevsk: Regulyarnaya Khaoticheskaya Din., 2009.
+11. Vladimirov, V.S., Obobshchennye funktsii v matematicheskoi ﬁzike (Generalized Functions in Mathematical Physics), Moscow: Nauka, 1979.
+12. Vladimirov, V.S., Uravneniya matematicheskoi ﬁziki (Equations of Mathematical Physics), Moscow:
+Nauka, 1981.
+13. Alexeyeva, L.A., Boundary integral equations of the initial–boundary value problem for wave equation,
+Diﬀer. Uravn., 1992, vol. 28, no. 8, pp. 1451–1453.
+14. Alexeyeva, L.A., Method of generalized functions in time-varying boundary value problems for wave
+equation, Mat. Zh., 2006, vol. 6, no. 1, pp. 16–32.
+15. Alexeyeva, L.A., Biquaternions algebra and its applications by solving of some theoretical physics equations, Cliﬀord Anal. Cliﬀord Algebras Their Appl., 2012, vol. 7, no. 1, pp. 19–39.
+16. Alexeyeva, L.A., Diﬀerential algebra of biquaternions. Dirac equation and its generalized solutions, Proc.
+8th Congr. ISAAC (Moscow, August 22–27, 2011), Moscow, 2011, pp. 153–161.
+17. Alexeyeva, L.A., Newton’s laws for a biquaternionic model of the electro-gravimagnetic ﬁelds, charges,
+currents, and their interactions, J. Phys. Math., 2009, vol. 1, p. 15.
+18. Alexeyeva, L.A., Biquaternionic form of laws of electro-gravimagnetic charges and currents interactions,
+J. Modern Phys., 2016, vol. 7, pp. 1351–1358.
+
+DIFFERENTIAL EQUATIONS
+
+View publication stats
+
+Vol. 57
+
+No. 5
+
+2021
+
+

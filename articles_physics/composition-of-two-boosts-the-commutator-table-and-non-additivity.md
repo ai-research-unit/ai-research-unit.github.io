@@ -108,7 +108,7 @@ The third is a convention about which boost comes first, and it flips when the o
 
 ### The Product
 
-Let $\tilde B_i=\cosh a_i+i\sinh a_i\vec u_i$ with $a_i=\tfrac12\theta_{\mathrm{bst},i}$ the half-rapidities and $\vec u_i$ unit real vectors that make an angle $\theta$. Then
+Let $\tilde B_i=\cosh a_i+i\sinh a_i\vec u_i$ with $a_i=\tfrac12\theta_{\mathrm{rap},i}$ the half-rapidities and $\vec u_i$ unit real vectors that make an angle $\theta$. Then
 
 $$
 \tilde B_1\tilde B_2=\cosh a_1\cosh a_2+i\sinh a_1\cosh a_2\vec u_1+i\cosh a_1\sinh a_2\vec u_2-\sinh a_1\sinh a_2\,\vec u_1\vec u_2,
@@ -126,7 +126,7 @@ $$
 
 The three parts are exactly the three pieces the word needs:
 
-- the **scalar** part is real and positive, and it is $\cosh\frac{\theta_{\mathrm{bst},12}}{2}\cos\frac{\theta_{\mathrm{wgn}}}{2}$, the product of the resulting boost's half-rapidity factor and the rotation's half-angle factor;
+- the **scalar** part is real and positive, and it is $\cosh\frac{\theta_{\mathrm{rap},12}}{2}\cos\frac{\theta_{\mathrm{wgn}}}{2}$, the product of the resulting boost's half-rapidity factor and the rotation's half-angle factor;
 - the **real vector** part is a real vector proportional to $\vec u_1\times\vec u_2$, and it is the rotation;
 - the **imaginary vector** part is the resulting boost's direction.
 
@@ -141,10 +141,10 @@ $$
 \qquad
 \tan\tfrac{\theta_{\mathrm{wgn}}}{2}=\frac{\lvert\vec v\rvert}{S},
 \qquad
-\cosh\theta_{\mathrm{bst},12}=\cosh\theta_{\mathrm{bst},1}\cosh\theta_{\mathrm{bst},2}+\cos\theta\,\sinh\theta_{\mathrm{bst},1}\sinh\theta_{\mathrm{bst},2},
+\cosh\theta_{\mathrm{rap},12}=\cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}+\cos\theta\,\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2},
 $$
 
-with $S$ the scalar part of the product, $\vec v$ its real vector part, and $\theta_{\mathrm{rap},12}$ the rapidity of the resulting boost. The form is not an ansatz: writing the product as $\tilde R\tilde B_{12}$, the rotation's half-angle carries all of $\vec v$ and the boost's half-rapidity all of the imaginary part, so $\tan\frac{\theta_{\mathrm{wgn}}}{2}=\lvert\vec v\rvert/S$ and $\cosh^{2}\frac{\theta_{\mathrm{bst},12}}{2}=S^{2}+\lvert\vec v\rvert^{2}$. The formula is verified numerically against a polar decomposition of the matrix product to $10^{-10}$ on random pairs, and the axis comes out anti-parallel to $\vec u_1\times\vec u_2$ to machine precision.
+with $S$ the scalar part of the product, $\vec v$ its real vector part, and $\theta_{\mathrm{rap},12}$ the rapidity of the resulting boost. The form is not an ansatz: writing the product as $\tilde R\tilde B_{12}$, the rotation's half-angle carries all of $\vec v$ and the boost's half-rapidity all of the imaginary part, so $\tan\frac{\theta_{\mathrm{wgn}}}{2}=\lvert\vec v\rvert/S$ and $\cosh^{2}\frac{\theta_{\mathrm{rap},12}}{2}=S^{2}+\lvert\vec v\rvert^{2}$. The formula is verified numerically against a polar decomposition of the matrix product to $10^{-10}$ on random pairs, and the axis comes out anti-parallel to $\vec u_1\times\vec u_2$ to machine precision.
 
 ### The Simpler Statement
 
@@ -158,7 +158,7 @@ That is the bracket table with the parameters put back, and it is all the physic
 
 ### The Word Near the Identity
 
-The word of the block is the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_\Psi\tilde u_{\mathrm r}$ of *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation*, with $\tilde U_\Psi=\exp\bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\bigr)=\exp\bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}\bigr)$ and $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\bigr)$. Both factors are exponentials of algebra elements, so a product of two frames is a product of two exponentials, and the bracket table is the statement about that product. Write $\tilde U_1=e^{\tilde X}$ and $\tilde U_2=e^{\tilde Y}$ with $\tilde X,\tilde Y$ in the algebra.
+The word of the block is the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_\Psi\tilde u_{\mathrm r}$ of *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation*, with $\tilde U_\Psi=\exp\bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\bigr)=\exp\bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}\bigr)$ and $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\bigr)$. Both factors are exponentials of algebra elements, so a product of two frames is a product of two exponentials, and the bracket table is the statement about that product. Write $\tilde U_1=e^{\tilde X}$ and $\tilde U_2=e^{\tilde Y}$ with $\tilde X,\tilde Y$ in the algebra.
 
 ### The Middle Product Re-Split
 
@@ -175,7 +175,7 @@ The series answers the question "does the product close on the same set". Its fi
 
 ### The First Correction for Two Boosts
 
-Take two boosts, $\tilde X=i a\vec u_1$ and $\tilde Y=i b\vec u_2$ with $a=\tfrac12\theta_{\mathrm{bst},1}$ and $b=\tfrac12\theta_{\mathrm{bst},2}$; this is $\tilde U_\Psi$ at two different axes. Then
+Take two boosts, $\tilde X=i a\vec u_1$ and $\tilde Y=i b\vec u_2$ with $a=\tfrac12\theta_{\mathrm{rap},1}$ and $b=\tfrac12\theta_{\mathrm{rap},2}$; this is $\tilde U_\Psi$ at two different axes. Then
 
 $$
 [\tilde X,\tilde Y]=(ia)(ib)\,[\vec u_1,\vec u_2]=-2ab\,\vec u_1\times\vec u_2 ,
@@ -184,7 +184,7 @@ $$
 a real vector and therefore a rotation generator. Its coefficient is $ab\sin\theta$, and exponentiating a rotation generator of coefficient $m$ rotates through $2m$; so the first correction is a rotation through
 
 $$
-2ab\sin\theta=\tfrac12\,\theta_{\mathrm{bst},1}\theta_{\mathrm{bst},2}\sin\theta .
+2ab\sin\theta=\tfrac12\,\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}\sin\theta .
 $$
 
 That is exactly the leading term of the Thomas–Wigner angle obtained below from the exact product, and the agreement checks both computations: the series and the closed form are the same statement at different orders.
@@ -230,12 +230,12 @@ with the difference of order $\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}$, a
 For small rapidities,
 
 $$
-\theta_{\mathrm{wgn}}=\tfrac12\,\theta_{\mathrm{bst},1}\theta_{\mathrm{bst},2}\,\sin\theta+O(\theta^{3}),
+\theta_{\mathrm{wgn}}=\tfrac12\,\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}\,\sin\theta+O(\theta^{3}),
 $$
 
-where $\theta$ is the angle between the two boost directions. The formula is verified numerically: at $\theta_{\mathrm{rap},1}=\theta_{\mathrm{rap},2}=10^{-3}$ the computed angle agrees with the formula to six significant figures, and at $\theta_{\mathrm{rap},1}=\theta_{\mathrm{bst},2}=0.05$ to four.
+where $\theta$ is the angle between the two boost directions. The formula is verified numerically: at $\theta_{\mathrm{rap},1}=\theta_{\mathrm{rap},2}=10^{-3}$ the computed angle agrees with the formula to six significant figures, and at $\theta_{\mathrm{rap},1}=\theta_{\mathrm{rap},2}=0.05$ to four.
 
-The factor $\tfrac12$ is what the exact formula gives in the limit, and the limit is one line: $\lvert\vec v\rvert=\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\sin\theta\approx\frac{\theta_{\mathrm{bst},1}\theta_{\mathrm{bst},2}}{4}\sin\theta$ while $S\to1$, so $\tan\frac{\theta_{\mathrm{wgn}}}{2}\approx\frac{\theta_{\mathrm{bst},1}\theta_{\mathrm{bst},2}}{4}\sin\theta$ and the angle is twice that. The same factor appears from the commutator, because the bracket of two boost generators is the rotation generator and the BCH series puts one half in front of it.
+The factor $\tfrac12$ is what the exact formula gives in the limit, and the limit is one line: $\lvert\vec v\rvert=\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta\approx\frac{\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}}{4}\sin\theta$ while $S\to1$, so $\tan\frac{\theta_{\mathrm{wgn}}}{2}\approx\frac{\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}}{4}\sin\theta$ and the angle is twice that. The same factor appears from the commutator, because the bracket of two boost generators is the rotation generator and the BCH series puts one half in front of it.
 
 ### The Two Ways It Vanishes
 
@@ -259,7 +259,7 @@ Exchanging the two boosts does not give the inverse rotation; it gives a rotatio
 
 ## Summary
 
-The bracket table has three blocks; the third, $[K_a,K_b]=-\epsilon_{abc}J_c$, is the statement that two boosts compose to a boost times a rotation. The table follows from the single identity $[\vec a,\vec b]=2\vec a\times\vec b$ plus the factor $i$ in the boost generators. The product of two boosts has a real scalar part, an imaginary vector part that is the new boost direction, and a real vector part proportional to $\vec u_1\times\vec u_2$ that is the rotation. That rotation is the Thomas–Wigner rotation; its axis is along $\vec u_1\times\vec u_2$, its exact angle is fixed by $\tan\frac{\theta_{\mathrm{wgn}}}{2}=\lvert\vec v\rvert/S$ with $\vec v$ the product's real vector part and $S$ its scalar part, and to leading order $\theta_{\mathrm{wgn}}=\tfrac12\theta_{\mathrm{bst},1}\theta_{\mathrm{bst},2}\sin\theta$. Boosts fail to add because the bracket of two boost generators is a rotation, and the failure is not small.
+The bracket table has three blocks; the third, $[K_a,K_b]=-\epsilon_{abc}J_c$, is the statement that two boosts compose to a boost times a rotation. The table follows from the single identity $[\vec a,\vec b]=2\vec a\times\vec b$ plus the factor $i$ in the boost generators. The product of two boosts has a real scalar part, an imaginary vector part that is the new boost direction, and a real vector part proportional to $\vec u_1\times\vec u_2$ that is the rotation. That rotation is the Thomas–Wigner rotation; its axis is along $\vec u_1\times\vec u_2$, its exact angle is fixed by $\tan\frac{\theta_{\mathrm{wgn}}}{2}=\lvert\vec v\rvert/S$ with $\vec v$ the product's real vector part and $S$ its scalar part, and to leading order $\theta_{\mathrm{wgn}}=\tfrac12\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}\sin\theta$. Boosts fail to add because the bracket of two boost generators is a rotation, and the failure is not small.
 
 ## Summary of Notation
 
@@ -268,7 +268,7 @@ The bracket table has three blocks; the third, $[K_a,K_b]=-\epsilon_{abc}J_c$, i
 | $J_{\imath}=\tfrac12\vec e_{\imath}$ | rotation generator |
 | $K_{\imath}=\tfrac12 i\vec e_{\imath}$ | boost generator |
 | $\epsilon_{abc}$ | the alternating symbol |
-| $a_i=\tfrac12\theta_{\mathrm{bst},i}$ | half-rapidity of the $i$-th boost |
+| $a_i=\tfrac12\theta_{\mathrm{rap},i}$ | half-rapidity of the $i$-th boost |
 | $\vec u_i$, $\theta$ | boost direction and angle between the two directions |
 | $\theta_{\mathrm{wgn}}$ | the Thomas–Wigner rotation angle |
 | $S$, $\vec v$, $\vec w$ | scalar, real vector and imaginary vector parts of the product |

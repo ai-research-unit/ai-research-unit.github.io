@@ -29,17 +29,17 @@ residual $0$ over one hundred random pairs — the half in the generator is canc
 
 The same generator acts on the spin-half carrier by a single multiplication and on the triple by the commutator: the two spectra are $\{\pm\tfrac12\}$ and $\{\pm1,0\}$, in the ratio two. The commutator consumes the axis twice, once on each side of the product, and a single multiplication consumes it once. The cost is that a two-sided action needs the inverse, hence an invertible norm, while a one-sided action needs only a product — so the triple is the carrier on which the group acts by an automorphism and the plane the carrier on which it acts from one side only.
 
-Where the automorphism stops: $\operatorname{Ad}_U$ is multiplicative only when $U^{*}U=e_t$, which holds for rotation rotors and fails for boosts. For a boost of rapidity $\theta_{\mathrm{bst}}=\theta_{\mathrm{rap}}$ along $\vec u_{\mathrm b}$,
+Where the automorphism stops: $\operatorname{Ad}_U$ is multiplicative only when $U^{*}U=e_t$, which holds for rotation rotors and fails for boosts. For a boost of rapidity $\theta_{\mathrm{rap}}$ along $\vec u_{\mathrm b}$,
 
 $$
-U^{*}U=\cosh\theta_{\mathrm{bst}}e_t+i\sinh\theta_{\mathrm{bst}}\vec u_{\mathrm b},
+U^{*}U=\cosh\theta_{\mathrm{rap}}e_t+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b},
 $$
 
 verified to $6.3\times10^{-16}$, so $\operatorname{Ad}_B(XY)$ and $\operatorname{Ad}_B(X)\operatorname{Ad}_B(Y)$ differ by that factor. The action is nevertheless a group action and it preserves the sector and the norm; the word conjugation suggests an automorphism and, for a boost, the suggestion is false.
 
 ### 3. The triple is not invariant, and the closure is the material sector
 
-A rotation keeps the triple (residual $2.2\times10^{-16}$ over one hundred random vectors). A boost does not. With $U_{\mathrm b}=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ Hermitian of unit norm, the action being $X\mapsto U_{\mathrm b}XU_{\mathrm b}$, a boost along $\vec e_z$ gives
+A rotation keeps the triple (residual $2.2\times10^{-16}$ over one hundred random vectors). A boost does not. With $U_{\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ Hermitian of unit norm, the action being $X\mapsto U_{\mathrm b}XU_{\mathrm b}$, a boost along $\vec e_z$ gives
 
 $$
 \operatorname{Ad}_{U_{\mathrm b}}(\vec e_x)=\vec e_x,\qquad \operatorname{Ad}_{U_{\mathrm b}}(\vec e_y)=\vec e_y,
@@ -48,12 +48,12 @@ $$
 verified to $6.7\times10^{-16}$, while on the axis
 
 $$
-\operatorname{Ad}_{U_{\mathrm b}}(\vec e_z)=\cosh\theta_{\mathrm{bst}}\vec e_z-i\sinh\theta_{\mathrm{bst}},\qquad \operatorname{Ad}_{U_{\mathrm b}}(ie_t)=i\cosh\theta_{\mathrm{bst}}e_t-\sinh\theta_{\mathrm{bst}}\vec e_z,
+\operatorname{Ad}_{U_{\mathrm b}}(\vec e_z)=\cosh\theta_{\mathrm{rap}}\vec e_z-i\sinh\theta_{\mathrm{rap}},\qquad \operatorname{Ad}_{U_{\mathrm b}}(ie_t)=i\cosh\theta_{\mathrm{rap}}e_t-\sinh\theta_{\mathrm{rap}}\vec e_z,
 $$
 
 both verified to $4.4\times10^{-16}$ over one hundred rapidities: a pure vector becomes a sum of a pure vector and a multiple of $ie_t$, so the image leaves the triple but stays in the sector — the boost of the four-vector basis, with the time slot and the axis slot mixing hyperbolically.
 
-The failure is not small and not removable by a frame choice: a vector parallel to the axis of length $r$ acquires a scalar of magnitude $r\sinh\theta_{\mathrm{bst}}$ and keeps $r\cosh\theta_{\mathrm{bst}}$ along the axis. The repair is forced because the image lies in the span of the triple and the line $\mathbb{R}(ie_t)$, which is closed:
+The failure is not small and not removable by a frame choice: a vector parallel to the axis of length $r$ acquires a scalar of magnitude $r\sinh\theta_{\mathrm{rap}}$ and keeps $r\cosh\theta_{\mathrm{rap}}$ along the axis. The repair is forced because the image lies in the span of the triple and the line $\mathbb{R}(ie_t)$, which is closed:
 
 $$
 \mathfrak{k}\subset\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k},
@@ -115,8 +115,8 @@ the $i$ being what makes the time term negative while the three space terms are 
 ## Five-Sentence Summary
 
 1. The spin-one carrier is the three-dimensional real vector part, on which the group acts by the two-sided adjoint action, and the identity $[\tfrac12\vec u,\vec v]=\vec u\times\vec v$ cancels the half so that the weights are $\pm1$ and $0$, the spin is $1$ and a full turn acts as $+\mathrm{id}$.
-2. The two-sided action needs the inverse where the one-sided action of the spin-half plane needed only a product, which is why the same generator gives twice the weights and why the action is an automorphism for rotations but not for boosts, where $U^{*}U=\cosh\theta_{\mathrm{bst}}e_t+i\sinh\theta_{\mathrm{bst}}\vec u_{\mathrm b}$.
-3. A boost sends the axis to $\cosh\theta_{\mathrm{bst}}\vec e_z-i\sinh\theta_{\mathrm{bst}}$, so the triple leaves itself and the forced closure adds the one real dimension $\mathbb{R}(ie_t)$, giving the four-dimensional material sector.
+2. The two-sided action needs the inverse where the one-sided action of the spin-half plane needed only a product, which is why the same generator gives twice the weights and why the action is an automorphism for rotations but not for boosts, where $U^{*}U=\cosh\theta_{\mathrm{rap}}e_t+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$.
+3. A boost sends the axis to $\cosh\theta_{\mathrm{rap}}\vec e_z-i\sinh\theta_{\mathrm{rap}}$, so the triple leaves itself and the forced closure adds the one real dimension $\mathbb{R}(ie_t)$, giving the four-dimensional material sector.
 4. On the closure the norm is $\lvert\vec v\rvert^{2}-q_t'^{2}$ of signs $(3,1)$ and the vector square is $\lvert\vec v\rvert^{2}$, so one invariant measures the mass and the other the motion, and the triple away from the origin is $\Sigma_{11}$.
 5. The carrier of the spin is the triple and the carrier of the amplitude is the sector, the difference being the constraint's one degree of freedom in the chain $4\to3\to2$, and the indefinite signs follow from the conventional placement of the central imaginary on the time slot rather than from the algebra.
 
@@ -128,7 +128,7 @@ Spin one is the three-dimensional vector part on which the group acts twice, so 
 
 - The weight-basis expressions beyond $\varepsilon_\pm$, the interpretations subsection, the residual bookkeeping of the companion articles, the Summary of Notation and Further Reading.
 
-Kept: the adjoint action and its domain; the generator and the commutator identity with its residual; the eigenvector basis, the weights, $2s+1=3$, the full turn and the kernel; the two-sided/one-sided comparison with the ratio two and the inverse requirement; the $U^{*}U$ factor with its residual and the automorphism caveat; the rotation residual, both boost displays with their residuals, the transverse lines and the failure's size $r\sinh\theta_{\mathrm{bst}}$ and $r\cosh\theta_{\mathrm{bst}}$; the closure with $\mathbb{R}(ie_t)$ and the reason it is not $e_t$; the norm computation with its residual, the imaginary-triple value, the $(3,1)$ signs, $B^{2}$, the degenerate line, $\Sigma_{11}$ and the relation to the other two carriers; the two namings with the Lorenz condition and the chain $4\to3\to2$; the sector-versus-triple distinction and the four regions; the sign convention with both halves' signs and spectra, the light-cone consequence and the limit that the convention is underived.
+Kept: the adjoint action and its domain; the generator and the commutator identity with its residual; the eigenvector basis, the weights, $2s+1=3$, the full turn and the kernel; the two-sided/one-sided comparison with the ratio two and the inverse requirement; the $U^{*}U$ factor with its residual and the automorphism caveat; the rotation residual, both boost displays with their residuals, the transverse lines and the failure's size $r\sinh\theta_{\mathrm{rap}}$ and $r\cosh\theta_{\mathrm{rap}}$; the closure with $\mathbb{R}(ie_t)$ and the reason it is not $e_t$; the norm computation with its residual, the imaginary-triple value, the $(3,1)$ signs, $B^{2}$, the degenerate line, $\Sigma_{11}$ and the relation to the other two carriers; the two namings with the Lorenz condition and the chain $4\to3\to2$; the sector-versus-triple distinction and the four regions; the sign convention with both halves' signs and spectra, the light-cone consequence and the limit that the convention is underived.
 
 ## Situation in Case of a Particular Spatial Direction
 

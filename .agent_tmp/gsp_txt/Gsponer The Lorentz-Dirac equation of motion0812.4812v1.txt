@@ -1,0 +1,3644 @@
+arXiv:0812.4812v1 [physics.class-ph] 29 Dec 2008
+
+Derivation of the self-interaction force on an
+arbitrarily moving point-charge and of its
+related energy-momentum radiation rate:
+The Lorentz-Dirac equation of motion in a
+Colombeau algebra
+Andre Gsponer
+Independent Scientific Research Institute
+Oxford, OX4 4YS, United Kingdom
+ISRI-07-02.24 November 7, 2018
+
+Abstract
+The classical theory of radiating point-charges is revisited: the retarded
+potentials, fields, and currents are defined as nonlinear generalized functions. All calculations are made in a Colombeau algebra, and the spinor
+representations provided by the biquaternion formulation of classical electrodynamics are used to make all four-dimensional integrations exactly and
+in closed-form. The total rate of energy-momentum radiated by an arbitrarily moving relativistic point-charge under the effect of its own field is
+shown to be rigorously equal to minus the self-interaction force due to that
+field. This solves, without changing anything in Maxwell’s theory, numerous
+long-standing problems going back to more than a century. As an immediate application an unambiguous derivation of the Lorentz-Dirac equation
+of motion is given, and the origin of the problem with the Schott term is
+explained: it was due to the fact that the correct self-energy of a point charge
+is not the Coulomb self-energy, but an integral over a delta-squared function
+which yields a finite contribution to the Schott term that is either absent or
+incorrect in the customary formulations.
+
+03.50.De Classical electromagnetism, Maxwell equations
+
+1
+
+1
+
+Introduction
+
+This is the long version of the paper The self-interaction force on an arbitrarily
+moving point-charge and its energy-momentum radiation rate: A mathematically
+rigorous derivation of the Lorentz-Dirac equation of motion, Ref. [1], in which
+the results and the main steps in the calculations were given in tensor form. In
+the present paper we give the details of these calculations, which because of their
+complexity are made using Hamilton’s biquaternion formalism.1
+Gauss’s theorem in its various forms is a major tool in field theory because it
+enables to transform integrals over closed surfaces into integrals over the volume
+contained within them. This enables, for example, to express Maxwell’s equations
+in integral rather than differential form, and thus to establish precise relations
+between the total flux of fundamental field quantities through closed surfaces and
+the volume integrals of quantities that are differentially related to them.
+As long as all field quantities are smooth enough, and provided all surfaces are
+sufficiently regular and simple, there are no problems: Gauss’s theorem and its
+numerous corollaries can be applied without restriction and with no great technical
+difficulties. But this is not the case when there are singularities in the fields.
+Consider for example the flux of energy-momentum radiated by a point-charge
+under the effect of its own field through a 3-surface enclosing its world-line, and
+the related 4-volume integral of the self-interaction force on this point-charge due
+to that field: according to Gauss’s theorem they should be equal — provided all
+problems related to singularities are properly taken care of since the fields are
+infinite on the world-line. Indeed, let T ( ) by the symmetric energy-momentum
+tensor, and 3 Σ the 3-surface enclosing a 4-volume 4 Ω surrounding the world-line
+between the proper-times τ1 and τ2 . The radiated energy-momentum flux is then
+ZZZ
+Z τ2
+ZZZ
+3
+d3 Ω T (∇),
+(1.1)
+diτ
+T (d Σ) =
+P (Σ) :=
+3Σ
+
+τ1
+
+3Ω
+
+where Gauss’s theorem was used to write the right-hand side. Using the definition
+~ + i~
+of T ( ) in terms of the electromagnetic field bivector F~ = E
+B, i.e.,
+T() =
+
+1 ~+ ~
+F ( )F ,
+8π
+
+(1.2)
+
+and Maxwell’s equations in the form
+∇F~ = −4πJ,
+
+which implies
+
+1
+
+F~ + ∇ = +4πJ,
+
+(1.3)
+
+To get the Minkowski metric in that formalism all time-like scalars are pure imaginary. Thus
+the
+proper
+time is iτ , the proper-time derivative is (˙) := d( )/diτ , and the proper-time integral is
+R
+( )diτ . For an introduction to Hamilton’s quaternions see [2].
+
+2
+
+where J = J + is the charge-current density, the right-hand side of Eq. (1.1)
+becomes
+ZZZ
+Z τ2
+Z τ2
+1 ~+
+3
+~
+d Ω (F J − J F ) :=
+diτ
+−
+diτ Ṗ (Ω) = P (Ω).
+(1.4)
+2
+3Ω
+τ1
+τ1
+Therefore, comparing with the left-hand side of Eq. (1.1), Gauss’s theorem implies
+Ṗ (Σ) = Ṗ (Ω) = −Q(Ω),
+where
+Q(Ω) :=
+
+1
+d3 Ω (F~ + J − J F~ ).
+2
+3Ω
+
+ZZZ
+
+(1.5)
+
+(1.6)
+
+Equation Eq. (1.5) states that the rate of energy-momentum flux through the
+3-surface 3 Σ at the time τ , calculated as the proper-time derivatives of either
+the 3-surface integral P (Σ) or of the 4-volume integral P (Ω), is equal to minus
+the integral Q(Ω) of the self-interaction force density 12 (F~ + J − J F~ ) over the
+3-volume 3 Ω enclosed by the 3-surface at that time.
+However, when Ṗ (Σ) and Ṗ (Ω) are evaluated using for F~ the customary
+Liénard-Wiechert field strengths and for J the customary current density of an
+arbitrarily moving relativistic point-charge, what is not without difficulties and
+ambiguities since both F~ and J are unbounded on the world-line, one finds that
+they are not equal.
+For example, following Lorentz [3], the self-force is usually calculated nonrelativistically and then generalized to the relativistic case. This gives
+2 e2
+2
+2 ...
+Z̈ − e2 iA2 Ż − e2 iZ ,
+ξ→0 3 ξ
+3
+3
+
+Ṗ (Ω) = lim
+
+(1.7)
+
+~ |2 = Z̈ Z̈,
+where the term containing the square of the acceleration A2 = |A
+known as the ‘Larmor term,’ is the invariant radiation rate, and the term in the
+third proper-time derivative of the position, Lorentz’s frictional force, is known as
+the ‘Schott term.’
+On the other hand, the energy-momentum flux rate can be found by either
+generalizing a non-relativistic calculation, or, following Dirac [4], by a direct
+covariant 4-dimensional calculation. This gives
+1 e2
+2
+Z̈ − e2 iA2 Ż,
+ξ→0 2 ξ
+3
+
+Ṗ (Σ) = lim
+
+(1.8)
+
+in which the Schott term is missing and where the diverging quantity e2 /2ξ is
+called the ‘Coulomb self-energy’ or ‘electrostatic self-mass’ of the point-charge,
+3
+
+which differs from the ‘electromagnetic self-mass’ 2e2 /3ξ which appears in (1.7)
+by a factor 4/3.
+Apart from this notorious ‘4/3 problem,’ the main difference between Ṗ (Σ)
+and Ṗ (Ω) is that Ṗ (Ω) is a Minkowski force, that is a genuine relativistic force
+satisfying the orthogonality condition
+Ṗ ◦ Ż = 0,
+
+(1.9)
+
+...
+on account of the kinematical identities Ż Ż = 1, Z̈ ◦ Ż = 0, and Z ◦ Ż = −A2 ,
+whereas Ṗ (Σ) is not such a force because there is no Schott term. In fact, this
+missing term is a major problem because, as noted by Dirac, the derivation of
+(1.8) is quite simple, and there is no way to get the Schott term in this calculation
+without making a supplementary assumption.
+These problems, as well as other inconsistencies, have led to hundreds of
+papers and endless controversies which we are not going to review and discuss
+here. Indeed, while theses difficulties are known, there is a large consensus that
+the finite part of the force (1.7) is the correct relativistic form of the self-force
+on an arbitrarily moving point-charge,
+i.e., the so-called ‘Abraham’ or ‘von Laue’
+...
+2 2
+2
+self-interaction force 3 ie (Z + A Ż). Similarly, there is a large consensus that
+the divergent terms in (1.8) and (1.7) should be discarded or ‘renormalized’, and
+that the equation motion of a point-charge in an external electromagnetic field F~ext
+is
+...
+1 +
+2
+Ż − Ż F~ext ),
+(1.10)
+mZ̈ = ie2 (Z + A2 Ż) + e (F~ext
+3
+2
+i.e., the Abraham-Lorentz-Dirac equation of motion.
+In this paper we show that the fundamental reason for discrepancies such as
+between (1.8) and (1.7) is mathematical, and due to two shortcomings of the
+customary calculations:
+• incomplete characterization of the singularities of the fields and current at
+the position of the point charge — everything should be defined not just as
+distributions but as nonlinear generalized functions [5, 6];
+• use of formalisms such as elementary calculus or Schwartz distribution
+theory in which the product of distributions is not defined — this is a major
+defect since the energy-momentum tensor (1.2) is nonlinear in the fields so
+that all calculations should be made in a Colombeau algebra [7, 8, 9, 10].
+Once all singularities are properly defined, what basically consists of redefining
+the Liénard-Wiechert potential as a Colombeau nonlinear generalized function
+4
+
+[11, 12], the calculations of the self-energy-momentum radiation rate and of the
+self-interaction force are straightforward (but technically complicated) and the
+equality (1.5) is obtained for a strictly point-like electric charge in fully arbitrary
+relativistic motion without making any modification to Maxwell’s theory.
+The importance of this result lies is the fact that it leads to the solution of
+a number of difficulties which have often been interpreted as suggesting that
+Maxwell’s electrodynamics of point-like electrons is not fully consistent, and
+required to be modified at the fundamental level. To illustrate that this is not
+necessary, it will be shown how the Lorentz-Dirac equation of motion derives
+from our rigorously calculated self-interaction force.
+Because the full calculation leading to the proof of the equality (1.5) for a
+relativistic point-charge is very long and complicated, the details were not given
+in the paper [1], where only the general physical concepts, the principle of the
+mathematical methods used, and the main steps in the calculation were given.
+
+2
+
+Definitions of the fields and of the geometry
+
+Let Z be the 4-position of an arbitrarily moving relativistic point-charge, and X
+a point of observation. At the point X the 4-potential A, field F~ , and 4-current
+density J are functions of the null interval R between X and Y , i.e.,
+R := X − Z,
+
+such that
+
+RR = 0,
+
+(2.1)
+
+...
+as well as of the 4-velocity Ż, 4-acceleration Z̈, and 4-biacceleration
+of the
+Z
+...
+charge, to which three invariants are associated: Ż ◦ R, Z̈ ◦ R, and Z ◦ R. The
+first one is called the retarded distance,
+iξ := Ż ◦ R,
+
+(2.2)
+
+which enables to introduce a ‘unit’ null 4-vector K defined as
+K(θ, φ) := R/ξ,
+and the so-called acceleration and biacceleration invariants defined as
+...
+and
+iχ := Z ◦ K.
+κ := Z̈ ◦ K,
+
+(2.3)
+
+(2.4)
+
+The three spatial variables {ξ, θ, φ} and the proper time iτ define a causal
+coordinate system that is most appropriate for expressing the fields of a pointcharge moving according to the world-line prescribed by Ż(τ ). As explained in
+5
+
+Refs. [11] and [12], the retarded potential of such a point-charge must be written
+as a nonlinear generalized function, i.e.,
+A=e
+
+Ż
+Υ(ξ)
+,
+ξ
+τ =τr
+
+(2.5)
+
+where Υ(ξ), which is absent in the customary Liénard-Wiechert formulation, is
+the generalized function defined as
+
+
+undefined r < 0,
+d
+Υ(r) = δ(r),
+(2.6)
+Υ(r) := 0
+and
+r = 0,
+
+dr
+
++1
+r > 0,
+
+which explicitly specifies how to consistently differentiate at ξ = 0. Instead of the
+customary Liénard-Wiechert field, the field strength is then [12]
+
+K ∧ Ż
+K ∧ Z̈) 
+~
+,
+Υ(ξ)
+−i
+F = − e (1 − κξ)
+τ =τr
+ξ2
+ξ
+
+K ∧ Ż 
+δ(ξ)
+,
++ e (1 − κξ)
+ξ
+τ =τr
+
+(2.7)
+
+which apart from the presence of the Υ-function factor, has an additional δ-like
+contribution. As a consequence of these Υ and δ factors, the current density
+deriving from this field, i.e.,
+
+e  Ż
+Z̈ + 2κK
+2
+J=
++i
+− (2κ + χ)iK δ(ξ)
+,
+4π ξ 2
+ξ
+τ =τr
+
+(2.8)
+
+is significantly more complicated than the customary current density, but turns
+out to be locally conserved, whereas the customary one is not [11, 12]. In this
+equation, as in Eqs. (2.6) and (2.7), the condition τ = τr implies that all quantities
+are evaluated at the retarded proper time τr . In the following, for simplicity, this
+condition will be specified explicitly only for the main equations.
+Having defined the field F~ and the current density J to be used to calculate
+the integrands of Eq. (1.1), (1.4) and (1.6), it remains to define the geometry of a
+3-surface enclosing the world-line in order to calculates the integrals themselves.
+In view of this we begin by ignoring the fact that F~ is singular on the worldline. We are then free to chose any closed 3-surface intersecting the world-line
+at two fixed proper times τ1 and τ2 . This is because by Gauss’s theorem the
+field-integrals over the 4-volume enclosed between any two such 3-surfaces will
+give zero since ∇F~ = 0, and thus T (∇) = 0, in that 4-volume. To be consistent
+6
+
+with the already defined causal coordinate system {iτ, ξ, θ, φ} we therefore take a
+3-surface consisting of one 3-tube of constant retarded distance ξ = Cst between
+the times τ1 and τ2 , and, to close that 3-tube at these times, two 3-spheres τ = Cst
+at the times τ1 and τ2 between the world-line and the radius of the 3-tube. We
+therefore do not take a light-cone (defined as τr := τ − ξ = Cst) to close the tube
+at both ends as is often done to simplify calculations when only surface integrals
+are calculated: such a choice would make the corresponding 4-volume integrals
+significantly more complicated. Besides, as the formulation of our fields involves
+Υ and δ functions whose argument is ξ, taking surfaces and volumes different
+from those defined by constant values of the causal coordinates ξ and τ would
+make the evaluation of the fields singularities at ξ = 0 even more complicated
+than they already turn out to be. Finally, with our choice, the 4-volume element is
+the simplest possible, namely
+d4 Ω = diτ dφ dθ sin(θ) dξ ξ 2 ,
+
+(2.9)
+
+so that the 4-volume integrals are simply proper-time integrals times ordinary
+3-volume integrals with the radial variable equal to ξ.
+Now, to deal with the singularities on the world-line, we replace the just defined
+4-volume, that is such that ξ varies between ξ = 0 and some maximum ξ = ξ2 ,
+by a ‘hollow’ 4-volume in which ξ varies between ξ = ξ1 6= 0 and the maximum
+ξ = ξ2 . This 4-volume will then be comprised between two 3-tubes of radii ξ1 and
+ξ2 , where ξ1 will eventually tend to 0 at the end of the calculation. Thus, we will
+calculate the 4-volume integral
+Z τ2
+τ1
+
+diτ
+
+ZZZ
+
+ZZ
+Z ξ2
+ 
+  Z τ2
+2
+dω ... ,
+dξ ξ
+diτ
+d Ω ... =
+3
+
+(2.10)
+
+ξ1
+
+τ1
+
+in which (for practical reasons) the integration over the ordinary solid angle dω =
+dφ dθ sin(θ) will be done first in general.
+In this geometry, the normal to the 3-tube ξ = Cst is2
+N T = ∇ξ = (1 − κξ)K − iŻ
+
+τ =τr
+
+,
+
+and the integrals over the internal and external 3-tubes are
+ZZ
+ZZZ
+ 
+  Z τ2
+3 T
+diτ
+dω ξ 2 ... N T
+d Σ ... =
+τ1
+
+2
+
+(2.11)
+
+ξ2
+ξ1
+
+,
+
+(2.12)
+
+In the causal coordinate system {iτ, ξ, θ, φ} the operator ∇ is the causal 4-differentiation
+operator defined in [12, Sec. 2.3].
+
+7
+
+where ξ1 is the internal radius of the tube that is sent to zero at the end of the
+calculation.
+Similarly, the normal to the 3-sphere iτ = Cst is
+N S = ∇iτ = −iκξK + Ż
+
+τ =τr
+
+,
+
+(2.13)
+
+and the combined integrals over the two hollow 3-spheres enclosing the hollow
+4-volume at both ends can be written
+ZZZ
+ 
+  Z ξ2 ZZ
+τ2
+3 S
+(2.14)
+dξ
+dω ξ 2 ... N S .
+d Σ ... =
+τ1
+
+ξ1
+
+3
+
+Mathematical methodology
+
+The proof of Eq. (1.5) involves calculating products of the generalized functions
+Υ, δ, and δ ′ such as Υ2 , δΥ, δ ′ Υ, δ ′ δ, and δ 2 , possibly multiplied by ξ n with
+n ∈ Z. If these generalized functions were defined as Schwartz distributions these
+products would not be defined and all sorts of inconsistencies would arise. But as
+we define them as nonlinear generalized functions we can use Colombeau’s theory
+which enables to multiply, differentiate, and integrate them as if we were working
+with ordinary smooth functions [7, 8, 9, 10].
+In Colombeau’s theory the generalized functions Υ, δ, etc., are embedded in
+an algebra by convolution with a ‘mollifier function’ η(x), i.e., an unspecified real
+smooth function whose minimal properties are given by
+Z
+Z
+dz η(z) = 1, and
+dz z n η(z) = 0, ∀n = 1, ..., q ∈ N.
+(3.1)
+This function can be seen as describing details of the singularities at the infinitesimal level. These details are possibly unknown, but not essential for getting
+meaningful results which are generally obtained by integrations in which only
+global properties such as (3.1) are important. However, as will be the case in
+this paper, further constraints can be put on the mollifier, for instance to meet
+requirements imposed by the physical problem investigated.
+Of course, working in a Colombeau algebra requires some precautions: all
+‘infinitesimal’ terms aring as a result of a differentiation or any other operation must
+be kept until the end of the calculation — contrary to calculating with distributions
+where such terms may possibly be discarded. Similarly, distributional identities
+like δ ′ (x) = −δ(x)/x, which was used to write the conserved Liénard-Wiechert
+8
+
+current density in the form (2.8), have to be avoided to remain as general as
+possible. We will therefore use J in the form [12, Eq. (4.17)]
+e 
+1
+1
+1
+1 
+J=
+−(1 − 2κξ)Ż δ ′ + i(ξ Z̈ − ξ 2 χK) 2 δ + iξκN T ( 2 δ − δ ′ ) , (3.2)
+4π
+ξ
+ξ
+ξ
+ξ
+where N T is the normal to the 3-tube ξ = Cst, i.e., Eq. (2.11).
+To calculate the integrals (2.10), (2.12), and (2.14), we introduce a notation
+that will be systematically used in the following. That is, we rewrite the field
+strength as a sum of two terms
+F~ (τ, ξ) = F~ Υ (τ, ξ)Υ(ξ) + F~ δ (τ, ξ)δ(ξ),
+
+(3.3)
+
+where the upper indices ‘Υ ’ and ‘δ ’ refer to the Υ part (i.e., the customary LiénardWiechert field) and respectively to the δ part of Eq. (2.7). The energy-momentum
+tensor T ( ) consists then of four terms, and consequently the surface integrals
+(2.12) and (2.14) comprise also four terms, i.e., P Υ,Υ (Σ), P Υ,δ (Σ), P δ,Υ (Σ), and
+P δ,δ (Σ), in which the factors Υ2 , Υδ, δΥ, and δ 2 appear. Similarly, the volume
+integral (2.10) involves then two terms P Υ,δ (Ω) and P δ,δ (Ω), in which the factors
+δΥ and δ ′ Υ, and respectively δδ ′ and δ 2 , appear.
+As for the integrations themselves, we perform them according to a similar
+pattern, in which all ξ integrations are left for the end because both δ and Υ are
+functions of ξ which are singular as ξ → 0. Thus we begin by making the angular
+integrations, which together with the complicated algebra implied by the products
+of the many field components is the most laborious part of the calculation. This
+work is however greatly facilitated by the biquaternion techniques due to Paul
+Weiss explained in Sec. 4, which take maximum advantage of the cancellations
+between null 4-vectors, and which allow a maximal separation of variables and
+factorization of all quantities written in spinor form in terms of factors depending
+solely of kinematical or angular variables [13]. The resulting surface and volume
+integrals are given in Secs. 5 and 6.
+Next we transform the resulting surface integrals in such a way that they have a
+form directly comparable to the volume integrals, namely a double integration over
+ξ and τ . This enables, after dropping the τ integration, to compare the remaining
+ξ-integrals, which should be equal according to Eq. (1.5). The integrands of
+Eqs. (2.12) and (2.14), which are initially integrated over τ and respectively ξ
+alone, have therefore to be transformed and combined in non-trivial ways. This is
+made possible by the fact that all kinematical quantities are implicit functions of
+the retarded time τr = τ − ξ, so that their τ and ξ derivatives are related as
+∂
+∂
+E(τr ) = − E(τr ),
+∂τ
+∂ξ
+
+or
+9
+
+Ė(τr ) = iE(τr )′ ,
+
+(3.4)
+
+where the dot and the prime denote differentiation with respect to iτ and to ξ,
+respectively, and where E(τr ) is any expression function of the variable τr .
+A particularly interesting intermediate result in the transformation of the surface integrals is given as Eqs. (7.9–7.11): it shows that the Coulomb self-energy
+does not contribute to the total surface integral P (Σ).
+Finally, the volume integrals given in Sec. 6 are transformed in such a way
+that there is no δ ′ anymore. This is done using the identities (δ 2 )′ = 2δδ ′ and
+(ξδΥ)′ = δΥ + ξδ ′ Υ + ξδ 2, which enable to integrate (6.25) and (6.26) by parts
+to eliminate δ ′ .
+At this stage all expressions are comparable. It is then found that Eq. (1.1)
+holds exactly as it should according to Gauss’s theorem, and that both P (Σ) and
+P (Ω) can be written in the form (7.3–7.6). Thus Eq. (1.5) holds as well and
+Ṗ (Σ) = Ṗ (Ω) can be written in the form (8.1–8.4). However, since we have
+not yet made the final ξ integrations, these equalities are only a check that all
+algebraic calculations and angular integrations are correct, and that the integrands
+have been properly transformed using Eq. (3.4) and the rules of partial integration.
+The precautions taken to properly deal with the singularities, and the postulate
+that everything is calculated in a Colombeau algebra, will become essential when
+making these ξ integrations and taking the limits ξ2 → ∞ and ξ1 → 0, what will
+be done in Sec. 8.
+
+4
+
+Spinor representations
+
+So far we have used biquaternions as an alternative to the tensor notation. We now
+give the reason for using biquaternions in the present problem: it is to provide
+concise and explicit representations of all retarded quantities. That will greatly
+simplify the calculations and will lead to final results that are exact and in closedform.
+The starting point is the spinor decomposition of the kinematical quantities
+[2]. For instance, since biquaternions form an algebra, the 4-velocity has a unique
+decomposition as a product 3
+Ż(τ ) = BB+ ,
+
+such that B = B+ ,
+
+and BB = 1.
+
+(4.1)
+
+This is the spinor representation (or decomposition) of the 4-velocity in the biquaternion algebra, in which the unit biquaternion B(τ ) biunivocally defines (up
+3
+
+Note that we write B + even though algebraically B + = B. This is to keep track of Lorentz
+covariance, which will be explicit in all our formulas.
+
+10
+
+to a factor ±1) the general Lorentz-boost to the frame in which the arbitrarily
+moving particle at the point Z(τ ) is instantaneously at rest.4 Taking the imaginary
+proper-time derivative of both sides of Ż = BB+ we get
+Z̈(τ ) = ḂB+ − BḂ+ ,
+
+(4.2)
+
+so that in the biquaternion algebra the 4-acceleration has the spinor representation
+~ +,
+Z̈(τ ) = BAB
+
+where
+
+~ = BḂ − Ḃ+ B∗ ,
+A
+
+(4.3)
+
+~ is minus5 the invariant acceleration in the instantaneous rest-frame.
+where A
+To represent retarded quantities we need explicit covariant expressions for null
+4-vectors such as the causal interval (2.1) between the points X and Z. These
+were discovered in 1941 by Paul Weiss, who found that the spinor decomposition
+of the null interval X − Z is [13],
+X − Z = R = ξB(i + ~ν )B+ .
+
+(4.4)
+
+Here ~ν = ~ν (θ, φ) a unit vector so that i + ~ν , and consequently R, are null
+biquaternions. Equation (4.4) is therefore an explicit parametrization of R in
+terms of four variables: The invariants ξ and τ , and the two angles θ and φ
+characterizing the unit vector ~ν in the instantaneous rest frame of the particle.
+Thus, in that frame, i.e., when B = 1, the interval X − Z reduces to the quaternion
+ξ(i + ~ν ), which shows that in that frame the vector ξ~ν corresponds to the ordinary
+radius vector ~x − ~z , and that the distance ξ appears to an observer at rest in that
+frame as the ordinary distance |~x − ~z|. On the other hand, when B 6= 1, Eq. (4.4)
+provides a general parametrization of the null-interval R, that is, in geometrical
+language, of the ‘light-’ or null-cone originating from Z.
+In the case where Z, ξ, ~ν (θ, φ), and B are evaluated at the retarded propertime, Eq. (4.4) defines a causal coordinate system erected at the retarded 4-position
+Z(τr ), i.e.,
+X(τ, ξ, θ, φ) = Z + ξB(i + ~ν )B+
+.
+(4.5)
+τ =τr
+
+Paul Weiss called it ‘retarded coordinate system,’ but we prefer the term causal
+coordinate system. From the form of equations (4.4) and (4.5) it is immediately
+seen that ξ can be expressed in terms of R and Ż, namely as the scalar product
+iξ = Ż ◦ R
+4
+
+τ =τr
+
+,
+
+(4.6)
+
+As explained in Ref. [2], any unit biquaternion L, i.e., such that LL = 1, defines a proper
+Lorentz transformation. Then, a 4-vector is a biquaternion like Z which transforms as LZL+ in a
+Lorentz transformation, whereas a spinor is a biquaternion like B which transforms as LB in such
+a transformation.
+5
+This sign convention is used throughout the paper.
+
+11
+
+which confirms the usual definition (2.2) of the retarded distance ξ. Also, as
+K = R/ξ, and with the 4-acceleration expressed as (4.2), it is easily found that
+the acceleration invariant (2.4) is
+~
+κ = ~ν · A
+
+τ =τr
+
+,
+
+(4.7)
+
+whereas there is no similar explicit formula for the biacceleration invariant χ.
+For convenience, it is useful to write the null biquaternion i + ~ν in terms of an
+idempotent σ such that σσ = σ and σσ = 0. Therefore, we write
+i + ~ν = 2iσ,
+
+1
+σ(θ, φ) := (1 + i~ν ),
+2
+
+where
+
+(4.8)
+
+so that R and the ‘unit’ null 4-vector K defined by (2.3) become
+R = 2iξBσB+ ,
+
+and
+
+K = 2iBσB+ .
+
+(4.9)
+
+Inspecting the field, currents, and normals, i.e., Eqs. (2.7), (2.8), (2.11), (2.13),
+and (3.2), we see that we have all we need to express all the quantities appearing
+in our problem in spinor form, namely by means of the spinor representations of
+Ż, Z̈, and K, given by (4.1), (4.3), and (4.9). For instance, after some simple
+algebra, the retarded field (2.7) can be put into the form
+e
+~ σ)B+ Υ(ξ) − e (1 − ξ~ν · A
+~ )B∗~ν B+ δ(ξ),
+F~ = 2 B∗ (~ν + 2ξσ A
+ξ
+ξ
+
+(4.10)
+
+e
+~ )B~ν Bδ(ξ).
+~ σ)BΥ(ξ) + e (1 − ξ~ν · A
+F~ + = − 2 B(~ν + 2ξσA
+ξ
+ξ
+
+(4.11)
+
+so that
+
+Similarly, the normals (2.11) and (2.13) can be written
+~ σ)B+ ,
+N T = B(~ν − 2ξσA
+~ σ)B+ ,
+N S = B(1 − 2iξσ A
+
+(4.12)
+(4.13)
+
+~ and B are functions of τr = τ − ξ only, and ~ν and σ are functions of θ
+where A
+and φ only.6
+By various transformations Eqs. (4.10) to (4.13) could be put in other equivalent forms, for example by not replacing the invariant κ(τr , θ, φ) by its explicit
+S
+In the non-relativistic limit (i.e., v ≪ c) the normal to the 3-sphere becomes NNR
+= 1−
+~ σ 6= 1. It is only in the Gallilean limit (i.e., c → ∞) that the 3-sphere becomes the
+2iξσ A
+‘now-plane’ whose normal NGS = 1 has all vector (i.e., space) components equal to zero.
+6
+
+12
+
+expression (4.7). However, the technical advantage of the formulations (4.9) to
+(4.13) is that they provide a maximal separation of variables and a factorization
+in terms of factors depending solely of kinematical or angular variables. This
+will enable to use identities such as BB = B∗ B+ = 1 efficiently, and to integrate
+over the angular variables independently from the others. Moreover, since the null
+components of all quantities are expressed in terms of the idempotent σ, there will
+be simplifications and cancellations when multiplying them due to the identities
+σσ = σ and σσ = 0, as well as ~ν σ = −iσ and ~ν σ = iσ, etc.
+In practice, when calculating the energy-momentum and self-interaction force
+integrals, one will reach a stage where, after having made all algebraic simplifications, it will be necessary to integrate over angles the resulting expressions
+~ , and ν · A
+~ factors in various positions.
+containing products of several σ, σ, ~ν , A
+For example,
+ZZ
+ZZ
+1
+1
+1~
+~
+~.
+~ σ = 1A
+dω σ A σ = A ,
+dω σ A
+whereas
+(4.14)
+4π
+3
+4π
+6
+The corresponding integrations are in general elementary, but they become easily
+laborious when the number of factors is larger than three. The result of a number
+of such integrations is given in Table 1.
+A special problem arises
+... when integrating expressions containing the biacceleration invariant χ = −iZ ◦ K, which appears in the current
+... densities (2.8) and
+(3.2), because there is no simple spinor representation for Z comparable to (4.3)
+for Z̈. Nevertheless, referring to (4.4) or (4.9), one can write
+K = iŻ + S,
+
+where
+
+S := B~ν B+ ,
+
+...
+and therefore, because of the kinematical identity Z ◦ Ż = −A2 ,
+...
+...
+χ = −iZ ◦ K = −A2 − iZ ◦ S.
+
+5
+
+(4.15)
+
+(4.16)
+
+Surface integral: the energy-momentum flow
+
+In this section we calculate the four contributions P Υ,Υ , P Υ,δ , P δ,Υ , and P δ,δ to
+the surface integral P (Σ), i.e., Eq. (1.1) or the proper-time integral of the left-hand
+side of (1.5). The first one will be calculated in full detail to illustrate the method.
+
+13
+
+5.1 Surface integral P Υ,Υ
+We start from the definitions (1.1–1.2) and calculate first the integral over the
+3-tube ΣT , i.e.,
+ZZZ
+ZZZ
+1
+Υ,Υ
+T
+3 T
+P (Σ ) =
+T (d Σ ) =
+F~ Υ+ d3 ΣT F~ Υ
+8π
+ΣT
+ΣT
+Z τ2
+ZZ
+ξ2
+1
+=
+diτ
+dω ξ 2 F~ Υ+ N T F~ Υ ,
+(5.1)
+8π τ1
+ξ1
+where we used (2.12) for integrating. With the Υ part of the field taken from
+(4.10–4.11), and the normal to the 3-tube given by (4.12), this becomes
+ZZ
+Z τ2
+1
+e
+Υ,Υ
+T
+~ σ)BΥ(ξ)
+P (Σ ) =
+diτ
+dω ξ 2 2 B(−~ν − 2ξσ A
+8π τ1
+ξ
+ξ2
+~ σ)B+ Υ(ξ) .
+~ σ)B+ e B∗ (~ν + 2ξσ A
+× B(~ν − 2ξσA
+(5.2)
+ξ2
+ξ1
+Using the kinematical identities BB = B∗ B+ = 1 and rearranging we get
+Z τ2
+ZZ
+e2
+1
+Υ,Υ
+T
+diτ
+dω 2 Υ2 (ξ)
+P (Σ ) =
+8π τ1
+ξ
+~ σ)(~ν − 2ξσ A
+~ σ)(~ν + 2ξσ A
+~ σ)B+
+× B(−~ν − 2ξσA
+
+ξ2
+ξ1
+
+,
+
+(5.3)
+
+which after multiplying the first two parentheses becomes
+ZZ
+Z τ2
+e2 2
+1
+Υ,Υ
+T
+diτ
+dω 2 Υ (ξ)
+P (Σ ) =
+8π τ1
+ξ
+~ )(~ν + 2ξσ A
+~ σ)B+
+× B(1 + 2iξσA
+
+ξ2
+ξ1
+
+,
+
+(5.4)
+
+and then
+P
+
+Υ,Υ
+
+Z τ2
+ZZ
+e2
+1
+diτ
+dω 2 Υ2 (ξ)
+(Σ ) =
+8π τ1
+ξ
+
+
+ξ2
+~ ~ν + 4iξ 2 σ A
+~ σA
+~ σ B+ .
+~ σ + 2iξσA
+× B ~ν + 2ξσ A
+T
+
+ξ1
+
+The angular integrals are then made using the formulas in Table 1 to get
+Z
+1 τ2
+e2
+Υ,Υ
+T
+P (Σ ) =
+diτ 2 Υ2 (ξ)
+2 τ1
+ξ
+
+1~
+1 2  + ξ2
+1~
+2
+,
+× B 0 + 2ξ A + 2ξ A + 4iξ (− A ) B
+3
+6
+3
+ξ1
+14
+
+(5.5)
+
+(5.6)
+
+which using (4.1) and (4.3) to revert from spinor into vector notation finally gives
+Z τ2
+1
+2 2 
+2
+Υ,Υ
+T
+2
+diτ Υ (ξ)
+P (Σ ) = e
+Z̈ − iA Ż .
+(5.7)
+2ξ
+3
+τ1
+We now repeat the same procedure for the integrals over the two 3-spheres ΣS
+closing the 3-tube at both ends, i.e.,
+ZZZ
+ZZZ
+1
+Υ,Υ
+S
+3 S
+P (Σ ) =
+T (d Σ ) =
+F~ Υ+ d3 ΣT F~ Υ
+8π
+ΣS
+ΣS
+Z ξ2 ZZ
+τ2
+1
+dξ
+dω ξ 2 F~ Υ+ N S F~ Υ ,
+(5.8)
+=
+τ1
+8π ξ1
+where we used (2.14) for integrating. With the Υ part of the field taken from
+(4.10–4.11), and the normal to the 3-spheres given by (4.13), this becomes
+Z ξ2 ZZ
+e
+1
+Υ,Υ
+S
+~ σ)BΥ(ξ)
+dξ
+dω ξ 2 2 B(−~ν − 2ξσA
+P (Σ ) =
+8π ξ1
+ξ
+τ2
+~ σ)B+ e B∗ (~ν + 2ξσ A
+~ σ)B+ Υ(ξ) .
+(5.9)
+× B(1 − 2iξσA
+2
+τ1
+ξ
+Using the kinematical identities BB = B∗ B+ = 1 and rearranging we get
+P
+
+Υ,Υ
+
+1
+(Σ ) =
+8π
+T
+
+Z ξ2
+ξ1
+
+dξ
+
+ZZ
+
+dω
+
+e2 2
+Υ (ξ)
+ξ2
+
+~ σ)(1 − 2iξσA
+~ σ)(~ν + 2ξσ A
+~ σ)B+
+× B(−~ν − 2ξσA
+
+τ2
+τ1
+
+,
+
+(5.10)
+
+which after multiplying the first two parentheses becomes
+P
+
+Υ,Υ
+
+1
+(Σ ) =
+8π
+T
+
+Z ξ2
+ξ1
+
+dξ
+
+ZZ
+
+dω
+
+e2 2
+Υ (ξ)
+ξ2
+
+~ )(~ν + 2ξσ A
+~ σ)B+
+× B(−~ν − 2ξσA
+
+τ2
+τ1
+
+,
+
+(5.11)
+
+and then
+P
+
+Υ,Υ
+
+Z ξ2 ZZ
+e2
+1
+dξ
+dω 2 Υ2 (ξ)
+(Σ ) =
+8π ξ1
+ξ
+
+
+τ2
+2 ~
+~
+~
+~
+× B 1 + 2iξσ A σ − 2ξσA ~ν − 4ξ σ A σ A σ B+ .
+T
+
+τ1
+
+15
+
+(5.12)
+
+The angular integrals are then made using the formulas in Table 1 to get
+Z ξ2 ZZ
+1
+e2
+Υ,Υ
+T
+P (Σ ) =
+dξ
+dω 2 Υ2 (ξ)
+8π ξ1
+ξ
+
+
+τ2
+1~
+1
+1~
++ 2iξ A
+− 4ξ 2 (− A2 ) B+ ,
+(5.13)
+× B 1 + 2iξ A
+3
+6
+3
+τ1
+which using (4.1) and (4.3) to revert from spinor into vector notation finally gives
+Z ξ2
+ 1
+1
+2 2  τ2
+Υ,Υ
+T
+2
+Ż
++
+i
+Z̈
++
+A Ż
+.
+(5.14)
+dξΥ2 (ξ)
+P (Σ ) = e
+2ξ 2
+2ξ
+3
+τ1
+ξ1
+Therefore, adding (5.7) and (5.14), the P Υ,Υ energy-momentum flux through
+the closed hypersurface is
+Z τ2
+1
+2 2  2 ξ2
+Υ,Υ
+2
+diτ
+P (Σ) = e
+Z̈ − iA Ż Υ
+(5.15)
+2ξ
+3
+ξ1
+τ1
+Z ξ2 
+1
+1
+2 2  2 τ2
+2
+dξ
++e
+(5.16)
+Ż
++
+i
+Z̈
++
+A Ż Υ ,
+2ξ 2
+2ξ
+3
+τ1
+ξ1
+
+5.2 Surface integral P δ,Υ and P Υ,δ
+Before calculating the mixed contributions P δ,Υ and P Υ,δ we remark that energymomentum is a bireal quantity, i.e., P = P + . Thus if either P δ,Υ or P Υ,δ is
+calculated and found to be bireal, P δ,Υ and P Υ,δ will necessarily be equal to each
+other because
+ZZZ 
++
+
++
+1
+δ,Υ
+F~ δ+ d3 ΣF~ Υ
+P (Σ) =
+8π
+ZZZΣ
+1
+F~ Υ+ d3 ΣF~ δ = P Υ,δ (Σ),
+(5.17)
+=
+8π
+Σ
+Thus we begin by calculating the integral P δ,Υ over the 3-tube ΣT , i.e.,
+ZZ
+Z τ2
+ξ2
+1
+δ,Υ
+T
+diτ
+dω ξ 2 F~ δ+ N T F~ Υ .
+P (Σ ) =
+ξ1
+8π τ1
+
+(5.18)
+
+With the δ and Υ part of the field taken from (4.10–4.11), and the normal to the
+3-tube given by (4.12), this becomes after some simplifications
+ZZ
+Z τ2
+1
+e2
+δ,Υ
+T
+P (Σ ) =
+diτ
+dω 2 δ(ξ)Υ(ξ)
+8π τ1
+ξ
+~ σ)(~ν + 2ξσ A
+~ σ)B+
+~ )~ν (~ν − 2ξσ A
+× B(1 − ξ~ν · A
+16
+
+ξ2
+ξ1
+
+,
+
+(5.19)
+
+which after some algebra gives
+ZZ
+Z τ2
+1
+e2
+δ,Υ
+T
+P (Σ ) =
+diτ
+dω 2 δ(ξ)Υ(ξ)
+8π τ1
+ξ
+
+
+ξ2
+~ )~ν + 2iξ 2 (~ν · A
+~ )~ν A
+~ σ B+ . (5.20)
+~ σ + ξ(~ν · A
+× B −~ν − 2iξ~ν A
+ξ1
+
+The angular integrals are then made using the formulas in Table 1 to get
+Z
+e2
+1 τ2
+δ,Υ
+T
+diτ 2 δ(ξ)Υ(ξ)
+P (Σ ) =
+2 τ1
+ξ
+
+
+ξ2
+1~
+1~
+1
+×B 0−ξ A
++ξ A
++ iξ 2 (− A2 ) B+ ,
+3
+3
+3
+ξ1
+
+(5.21)
+
+which using (4.1) and (4.3) to revert from spinor into vector notation finally gives
+Z τ2
+ 1
+ ξ2
+δ,Υ
+T
+2
+diτ δ(ξ)Υ(ξ) − iA2 Ż
+P (Σ ) = e
+.
+(5.22)
+6
+ξ1
+τ1
+We now repeat the same procedure for the integrals over the two 3-spheres ΣS
+closing the 3-tube at both ends, i.e.,
+Z ξ2 ZZ
+τ2
+1
+δ,Υ
+S
+dξ
+dω ξ 2 F~ δ+ N S F~ Υ .
+(5.23)
+P (Σ ) =
+8π ξ1
+τ1
+With the δ and Υ part of the field taken from (4.10–4.11), and the normal to the
+3-sphere given by (4.13), this becomes after some simplifications
+Z ξ2 ZZ
+1
+e2
+δ,Υ
+S
+P (Σ ) =
+dξ
+dω 2 δ(ξ)Υ(ξ)
+8π ξ1
+ξ
+~ σ)(~ν + 2ξσ A
+~ σ)B+
+~ )~ν (1 − 2iξσA
+× B(1 − ξ~ν · A
+
+τ2
+τ1
+
+,
+
+which after some algebra gives
+Z ξ2 ZZ
+e2
+1
+δ,Υ
+S
+dξ
+dω 2 δ(ξ)Υ(ξ)
+P (Σ ) =
+8π ξ1
+ξ
+
+
+τ2
+2
+~
+~
+~
+~
+× B −1 + 2ξ~ν A σ + ξ(~ν · A ) − 2ξ (~ν · A )~ν A σ B+ .
+τ1
+
+The angular integrals are then made using the formulas in Table 1 to get
+Z
+e2
+1 ξ2
+δ,Υ
+S
+dξ 2 δ(ξ)Υ(ξ)
+P (Σ ) =
+2 ξ1
+ξ
+
+1~
+1 2  + τ2
+2
+× B −1 − iξ A + 0 − ξ (− A ) B
+,
+3
+3
+τ1
+17
+
+(5.24)
+
+(5.25)
+
+(5.26)
+
+which using (4.1) and (4.3) to revert from spinor into vector notation finally gives
+Z ξ2
+ 1
+1
+1 2  τ2
+δ,Υ
+S
+2
+dξ δ(ξ)Υ(ξ) − 2 Ż − iZ̈ + A Ż
+P (Σ ) = e
+.
+(5.27)
+τ1
+2ξ
+6ξ
+6
+ξ1
+As was explained at the beginning of that subsection, if P δ,Υ is bireal, what is
+the case of (5.22) and (5.27), it can be taken as equal to P Υ,δ . Therefore, doubling
+the sum of (5.22) and (5.27), the P Υ,δ + P δ,Υ energy-momentum flux through the
+closed hypersurface is
+Z τ2
+
+ 1
+ξ2
+Υ,δ
+δ,Υ
+2
+(5.28)
+diτ − iA2 Ż 2ξδΥ
+P (Σ) + P (Σ) = e
+ξ1
+6
+τ1
+Z ξ2 
+
+τ2
+1
+1
+1
+2
+dξ − 2 Ż − iZ̈ + A2 Ż 2ξδΥ . (5.29)
++e
+2ξ
+6ξ
+6
+τ1
+ξ1
+
+5.3 Surface integral P δ,δ
+Thus we begin by calculating the integral P δ,δ over the 3-tube ΣT , i.e.,
+ZZ
+Z τ2
+ξ2
+1
+δ,δ
+T
+diτ
+dω ξ 2 F~ δ+ N T F~ δ .
+P (Σ ) =
+8π τ1
+ξ1
+
+(5.30)
+
+With the δ parts of the field taken from (4.10–4.11), and the normal to the 3-tube
+given by (4.12), this becomes after some simplifications
+ZZ
+Z τ2
+e2
+1
+δ,δ
+T
+diτ
+dω 2 δ 2 (ξ)
+P (Σ ) =
+8π τ1
+ξ
+~ )2 (~ν − 2ξσA
+~ σ)B+
+× B(1 − ξ~ν · A
+
+ξ2
+ξ1
+
+,
+
+(5.31)
+
+which after some algebra gives
+ZZ
+Z τ2
+e2
+1
+δ,δ
+T
+diτ
+dω 2 δ 2 (ξ)
+P (Σ ) =
+8π τ1
+ξ
+
+~ σ − 2ξ(~ν · A
+~ )~ν + 4ξ 2 (~ν · A
+~ )σ A
+~σ
+×B ~ν − 2ξσA
+
+ξ2
+2
+2
+3
+2
+~
+~
+~
++ ξ (~ν · A ) ~ν − 2ξ (~ν · A ) σ A σ B+ .
+ξ1
+
+The angular integrals are then made using the formulas in Table 1 to get
+Z
+1 τ2
+e2
+δ,δ
+T
+P (Σ ) =
+diτ 2 δ 2 (ξ)
+2 τ1
+ξ
+
+
+ξ2
+1~
+1~
+21 2
+3 1
+2 ~
+A A B+ ,
+×B 0−2ξ A − 2ξ A + 0 + 4iξ A − 2ξ
+6
+3
+6
+10
+ξ1
+18
+
+(5.32)
+
+(5.33)
+
+which using (4.1) and (4.3) to revert from spinor into vector notation finally gives
+Z τ2
+
+ ξ2
+1
+1
+ξ
+δ,δ
+T
+2
+diτ δ 2 (ξ) − Z̈ + iA2 Ż − A2 Z̈
+P (Σ ) = e
+.
+(5.34)
+2ξ
+3
+10
+ξ1
+τ1
+We now repeat the same procedure for the integrals over the two 3-spheres ΣS
+closing the 3-tube at both ends, i.e.,
+Z ξ2 ZZ
+τ2
+1
+δ,δ
+S
+P (Σ ) =
+(5.35)
+dξ
+dω ξ 2 F~ δ+ N S F~ δ .
+τ1
+8π ξ1
+With the δ parts of the field taken from (4.10–4.11), and the normal to the 3-sphere
+given by (4.13), this becomes after some simplifications
+Z ξ2 ZZ
+1
+e2
+δ,δ
+S
+P (Σ ) =
+dξ
+dω 2 δ 2 (ξ)
+8π ξ1
+ξ
+~ σ)B+
+~ )2 (1 − 2iξσ A
+× B(1 − ξ~ν · A
+
+τ2
+τ1
+
+,
+
+(5.36)
+
+which after some algebra gives
+Z τ2
+ZZ
+1
+e2
+δ,δ
+S
+P (Σ ) =
+diτ
+dω 2 δ 2 (ξ)
+8π τ1
+ξ
+
+~ σ − 2ξ(~ν · A
+~ ) + 4iξ 2 (~ν · A
+~ )σ A
+~σ
+×B 1 − 2iξσ A
+
+ξ2
+2
+2
+3
+2
+~
+~
+~
++ ξ (~ν · A ) − 2iξ (~ν · A ) σ A σ B+ .
+ξ1
+
+(5.37)
+
+The angular integrals are then made using the formulas in Table 1 to get
+Z
+e2
+1 τ2
+δ,δ
+S
+diτ 2 δ 2 (ξ)
+P (Σ ) =
+2 τ1
+ξ
+
+
+ξ2
+1~
+21
+2
+21 2
+3 1
+2 ~
+×B 1−2iξ A + 0 + 4iξ iA + ξ A − 2iξ
+A A B+ ,
+(5.38)
+6
+6
+3
+10
+ξ1
+which using (4.1) and (4.3) to revert from spinor into vector notation finally gives
+Z ξ2
+ 1
+ τ2
+1
+1 2
+ξ
+δ,δ
+S
+2
+2
+dξ δ 2 (ξ)
+P (Σ ) = e
+Ż
+−
+i
+Z̈
+−
+A
+Ż
+−
+iA
+Z̈
+. (5.39)
+2ξ 2
+6ξ
+6
+10
+τ1
+ξ1
+Therefore, adding (5.34) and (5.39), the P δ,δ energy-momentum flux through
+the closed hypersurface is
+Z τ2
+
+ 1
+ξ2
+1
+ξ
+δ,δ
+2
+(5.40)
+diτ − Z̈ + iA2 Ż − A2 Z̈ ξ 2δ 2
+P (Σ) = e
+2ξ
+3
+10
+ξ1
+τ1
+Z ξ2 
+
+τ2
+1
+1 2
+ξ
+1
+2
+2 2
+2
+Ż
+−
+i
+Z̈
+−
+A
+Ż
+−
+iA
+Z̈
+ξ
+δ
+.
+(5.41)
+dξ
++e
+τ1
+2ξ 2
+6ξ
+6
+10
+ξ1
+19
+
+5.4 Total surface integral
+Collecting the results from the previous subsections, i.e., Eqs. (5.15–5.16), (5.28–
+5.29), and (5.40–5.41), the three contributions P Υ,Υ , P Υ,δ + P δ,Υ , and P δ,δ to the
+surface integral P (Σ), i.e., Eq. (1.1) or the proper-time integral of the left-hand
+side of (1.5), are:
+Z τ2
+1
+ ξ2
+2
+Υ,Υ
+2
+diτ
+P (Σ) = e
+Z̈ − iA2 Ż Υ2
+(5.42)
+2ξ
+3
+ξ1
+τ1
+Z ξ2 
+1
+2 2  2 τ2
+1
+2
+Ż + iZ̈ + A Ż Υ ,
+(5.43)
+dξ
++e
+2ξ 2
+2ξ
+3
+τ1
+ξ1
+P
+
+Υ,δ
+
+P
+
+(Σ) + P
+
+δ,δ
+
+δ,Υ
+
+Z τ2
+
+ 1
+
+ξ2
+diτ − iA2 Ż 2ξδΥ
+(5.44)
+ξ1
+6
+τ1
+Z ξ2 
+
+τ2
+1
+1
+1
+2
+dξ − 2 Ż − iZ̈ + A2 Ż 2ξδΥ , (5.45)
++e
+τ1
+2ξ
+6ξ
+6
+ξ1
+2
+
+(Σ) = e
+
+Z τ2
+
+ 1
+1 2
+ξ 2  2 2 ξ2
+diτ − Z̈ + iA Ż − A Z̈ ξ δ
+(Σ) = e
+2ξ
+3
+10
+ξ1
+τ1
+Z ξ2 
+
+τ2
+1
+1
+ξ
+1
+Ż − iZ̈ − A2 Ż − iA2 Z̈ ξ 2δ 2 .
+dξ
++ e2
+2
+2ξ
+6ξ
+6
+10
+τ1
+ξ1
+2
+
+(5.46)
+(5.47)
+
+When ξ → 0 the expression inside the parentheses in (5.42) is equal to (1.8), i.e.,
+the usual energy-momentum flow rate through a 3-tube surrounding the world-line
+[4, 13]. This illustrates how much more complicated the rigorous formalism and
+calculations are than the customary ones.
+
+6
+
+Volume integral: minus the τ -integrated self-force
+
+In this section we calculate the two contributions P δ,Υ , and P δ,δ to the volume
+integral (1.4), i.e., minus the proper-time integral of the right-hand side of (1.5),
+Z τ2
+ZZZ
+1
+(6.1)
+d3 Ω (J F~ − F~ + J).
+P (Ω) =
+diτ
+2
+3Ω
+τ1
+However, since P = P + is bireal, we can anticipate that after integration the
+contributions arising from J F~ and −F~ + J will be equal. We therefore calculate
+ZZ
+Z τ2
+Z ξ2
+2
+dω J F~ ,
+(6.2)
+P (Ω) =
+diτ
+dξ ξ
+τ1
+
+ξ1
+
+20
+
+where F~ is a sum of two terms as in (3.3), and where the conserved current-density
+(3.2) is rewritten as a sum of three terms, i.e.,
+
+e 
+J=
+J
++
+J
++
+J
+,
+(6.3)
+1
+2
+3
+4πξ 2
+where, in quaternion 4-vector and spinor notations, using (4.1), (4.3), (4.9), and
+(4.12),
+~ )BB+ ξδ ′ ,
+J1 = −(1 − 2κξ)Żξδ ′ = −(1 − 2ξ~ν · A
+(6.4)
+~ + 2ξ 2 χσ)B+ δ,
+J2 = i(ξ Z̈ − ξ 2 χK)δ = B(iξ A
+1
+1
+~ )B(~ν − 2ξσ A
+~ σ)B+ (δ − ξδ ′ ).
+J3 = iξκN T ( 2 δ − δ ′ ) = iξ(~ν · A
+ξ
+ξ
+Hence we calculate separate integrals of the form
+Z ξ2
+Z τ2
+α
+2
+dξ Παn ,
+diτ
+Pn = e
+
+(6.5)
+(6.6)
+
+(6.7)
+
+ξ1
+
+τ1
+
+where Παn is the angular integral
+Παn =
+
+1
+4πe
+
+in which F~ α is either F~ Υ or F~ δ , i.e.,
+e
+~ σ)B+ Υ, or
+F~ Υ = 2 B∗ (~ν + 2ξσ A
+ξ
+
+ZZ
+
+dω Jn F~ α
+
+e
+~ )B∗~ν B+ δ.
+F~ δ = − (1 − ξ~ν · A
+ξ
+
+(6.8)
+
+(6.9)
+
+Before starting to calculate the integrals (6.7–6.8) let us illustrate our procedure
+by calculating the customary self-force in which Jn reduces to the first term of
+(6.4), i.e., to J0 = −BB+ ξδ ′ , and the field F~ α to F~ Υ without the Υ factor, i.e.,
+~ σ)B+ /ξ 2. Referring to Table 1 for the angular
+from (6.9) to F~ 0 = eB∗ (~ν + 2ξσ A
+integrals we get then
+ZZ
+1
+1
+0
+~ σ)B+ = − 2 Z̈δ ′ .
+Π0 =
+dω (−BB+ ξδ ′ ) 2 B∗ (~ν + 2ξσ A
+(6.10)
+4π
+ξ
+3
+Thus, interpreting δ ′ (ξ) as a Schwarz distribution and using (3.4), we obtain
+Z +∞
+Z τ2
+Z τ2
+2 ...
+0
+0
+2
+diτ
+diτ e2 iZ ,
+dξ Π0 = −
+P0 = e
+(6.11)
+3
+τ1
+0
+τ1
+i.e., a self-force integral comprising the correct Schott term, but no Larmor term
+and no mass term as in (1.7). Since the customary source current-density JC =
+eŻδ(ξ)/4πξ 2 corresponding to J0 by (6.3) does not contain the acceleration, it
+is clear that the self-force density JC F~ 0 cannot lead to a Larmor term, which is
+quadratic in the acceleration. This clearly demonstrates that the customary theory
+of point-charges in which the field is F~ 0 and the current density JC is incomplete.
+21
+
+6.1 Angular integral ΠΥ
+1
+From (6.4) and (6.9), left,
+ZZ
+1
+Υ
+~ )BB+ ξδ ′ 1 B∗ (~ν + 2ξσ A
+~ σ)B+ Υ
+Π1 = −
+dω (1 − 2ξ~ν · A
+4π
+ξ2
+ZZ
+1
+~ )(~ν + 2ξσ A
+~ σ)B+ 1 δ ′ Υ
+=−
+dω B(1 − 2ξ~ν · A
+4π
+ξ
+ZZ
+
+
+1
+~ σ − 2ξ(~ν · A
+~ )~ν − 4ξ 2 (~ν · A
+~ )σ A
+~ σ B+ 1 δ ′ Υ
+dω B ~ν + 2ξσ A
+=−
+4π
+ξ
+
+
+1~
+1~
+1
+= −B 0 + 2ξ A
+− 2ξ A
+− 0 B+ δ ′ Υ
+3
+3
+ξ
+= 0.
+(6.12)
+
+6.2 Angular integral ΠΥ
+2
+From (6.5) and (6.9), left,
+ZZ
+1
+Υ
+~ + 2ξ 2 χσ)B+ δ 1 B∗ (~ν + 2ξσ A
+~ σ)B+ Υ
+dω B(iξ A
+Π2 =
+4π
+ξ2
+ZZ
+1
+~ σ)B+ 1 δΥ
+~ + 2ξ 2 χσ)(~ν + 2ξσ A
+=
+dω B(iξ A
+4π
+ξ2
+ZZ
+
+
+1
+~ ~ν + 2iξ 2 A
+~ σA
+~ σ + 2iξ 2 χσ B+ 1 δΥ
+dω B iξ A
+=
+4π
+ξ2
+ZZ
+
+
+
+
+1
+2
+~ 1A
+~ B+ 1 δΥ + 1
+= B 0 + 2iξ 2 A
+dω
+B
+2iξ
+χσ
+B+ 2 δΥ
+2
+3
+ξ
+4π
+ξ
+ZZ
+2
+1
+= − iA2 ŻδΥ +
+dω χKδΥ
+3
+4π
+
+1 ...
+= −i 2A2 Ż + Z δΥ
+(6.13)
+3
+where we used
+
+ZZ
+4
+1
+1 ...
+2
+(6.14)
+dω χK = −i A Ż + Z .
+4π
+3
+3
+To prove this formula, we start from (4.15) and (4.16) which immediately yield
+ZZ
+ZZ
+...
+1
+1
+dω χK =
+dω (−A2 − iZ ◦ S)K
+4π
+4π
+ZZ
+...
+1
+2
+dω i(Z ◦ S)S,
+(6.15)
+= −iA Ż −
+4π
+22
+
+because integrating S = B~ν B+ over solid angle gives zero. We therefore need to
+integrate
+ZZ
+ZZ
+...
+...
+1
+1
+dω (Z ◦ S)~ν =
+dω S[Z B∗ (−~ν )B]~ν
+4π
+4π
+ZZ
+...
+1
+=
+dω S[−B Z B∗~ν ]~ν
+4π
+ZZ
+
+
+... ∗
+1
+dω V[B Z B ] ◦ ~ν ~ν
+=
+4π
+...
+...
+1
+1 ...
+(6.16)
+= V[B Z B∗ ] = (B Z B∗ − B+ Z B),
+3
+6
+...
+where we made a few elementary quaternion manipulations and, V[B Z B∗ ] being
+independent on angular variables, used Table 1 to integrate. Thus
+ZZ
+...
+...
+1 ...
+1 ...
+1
+dω (Z ◦ S)S = (Z − Ż Z Ż) = (Z + A2 Ż),
+(6.17)
+4π
+6
+3
+and combining with (6.15) we obtain (6.14).
+
+6.3 Angular integral ΠΥ
+3
+From (6.6) and (6.9), left,
+ZZ
+1
+Υ
+~ σ)B+ (δ − ξδ ′ ) 1 B∗ (~ν + 2ξσ A
+~ )B(~ν − 2ξσ A
+~ σ)B+ Υ
+dω iξ(~ν · A
+Π3 =
+4π
+ξ2
+ZZ
+1
+~ )(~ν − 2ξσA
+~ σ)(~ν + 2ξσ A
+~ σ)B+ 1 (δ − ξδ ′ )Υ
+=
+dω Bi(~ν · A
+4π
+ξ
+ZZ
+
+ 1
+1
+~
+~
+~
+~
+~
+=
+dω Bi −~ν · A − 2iξ(~ν · A )σ A σ − 2iξ(~ν · A )σ A σ B+ (δ − ξδ ′ )Υ
+4π
+ξ
+
+1 2 + 1
+= Bi −0 − 0 − 2iξ iA B (δ − ξδ ′ )Υ
+6
+ξ
+1
+(6.18)
+= iA2 Ż(δ − ξδ ′ )Υ.
+3
+
+23
+
+6.4 Angular integral Πδ1
+From (6.4) and (6.9), right,
+ZZ
+1
+δ
+~ )BB+ ξδ ′ 1 (1 − ξ~ν · A
+~ )B∗~ν B+ δ
+Π1 =
+dω (1 − 2ξ~ν · A
+4π
+ξ
+ZZ
+1
+~ )(1 − ξ~ν · A
+~ )~ν B+ δ ′ δ
+=
+dω B(1 − 2ξ~ν · A
+4π
+ZZ
+
+
+1
+~ )~ν + 2ξ 2(~ν · A
+~ )2~ν B+ δ ′ δ
+=
+dω B ~ν − 3ξ(~ν · A
+4π
+
+
+1~
+= B 0 − 3ξ A
++ 0 B+ δ ′ δ
+3
+′
+= −ξ Z̈δ δ
+
+(6.19)
+
+6.5 Angular integral Πδ2
+From (6.5) and (6.9), right,
+ZZ
+1
+δ
+~ + 2ξ 2 χσ)B+ δ 1 (1 − ξ~ν · A
+~ )B∗~ν B+ δ
+dω B(iξ A
+Π2 = −
+4π
+ξ
+ZZ
+1
+~ )~ν B+ 1 δ 2
+~ + 2ξ 2 χσ)(1 − ξ~ν · A
+=−
+dω B(iξ A
+4π
+ξ
+ZZ
+
+
+1
+~ )χ2iσ B+ 1 δ 2
+~ ~ν + iξ 2 A
+~ (~ν · A
+~ )~ν − ξ 2 χ2iσ + ξ 3 (~ν · A
+dω B −iξ A
+=
+4π
+ξ
+ZZ
+
+
+
+
+~ B+ 1 δ 2 − 1
+~ )χ2iσ B+ 1 δ 2
+~ 1A
+dω B ξ 2 (1 − ξ~ν · A
+= B −0 + iξ 2 A
+3
+ξ
+4π
+ξ
+ZZ
+1
+1
+~ )χKξδ 2
+= −i A2 Żξδ 2 −
+dω (1 − ξ~ν · A
+3
+4π
+
+
+...
+1
+1
+1 ...
+= iA2 Ż + iZ − ξA2 Z̈ + ξ(Z · Z̈)Ż ξδ 2,
+(6.20)
+3
+3
+3
+where we used (6.14) and the formula
+ZZ
+...
+1
+~ )χK = − 1 A2 Z̈ + 1 (Z
+dω (~ν · A
+· Z̈)Ż.
+4π
+3
+3
+
+24
+
+(6.21)
+
+To prove it, we start form (4.15) and (4.16) which yield
+ZZ
+ZZ
+
+
+...
+1
+1
+~
+~ ) − iZ
+~) K
+dω χ(~ν · A )K =
+dω −A2 (~ν · A
+◦ S(~ν · A
+4π
+4π
+ZZ
+
+
+1
+2
+~
+=
+dω −A (~ν · A )S
+4π
+ZZ
+
+... 
+1
+~ ) Ż,
++
+dω Z ◦ S(~ν · A
+(6.22)
+4π
+~ )S = (~ν · A
+~ )B~ν B+ over
+and directly leads to (6.21) because integrating (~ν · A
+~ B+ /3 = Z̈/3.
+solid angle gives gives BA
+
+6.6 Angular integral Πδ3
+From (6.6) and (6.9), right,
+ZZ
+1
+δ
+~ )B(~ν − 2ξσA
+~ )B∗~ν B+ δ
+~ σ)B+ (δ − ξδ ′) 1 (1 − ξ~ν · A
+dω iξ(~ν · A
+Π3 = −
+4π
+ξ
+ZZ
+1
+~ σ)(1 − ξ~ν · A
+~ )~ν B+ ξ(δ − ξδ ′)δ
+~ )(~ν − 2ξσA
+=−
+dω Bi(~ν · A
+4π
+ZZ
+
+1
+~ + ξ(~ν · A
+~ )2 − 2iξ(~ν · A
+~ )σ A
+~σ
+dω Bi −~ν · A
+=−
+4π
+
+~ σ B+ ξ(δ − ξδ ′ )δ
+~ )2 σ A
++ 2iξ 2 (~ν · A
+
+
+1
+1
+1
+~ B+ ξ(δ − ξδ ′ )δ
+= −iB −0 + A2 − 2iξ iA2 + 2iξ 2 A2 A
+3
+6
+10
+
+ 2
+1
+(6.23)
+= − iA2 Ż + ξA2Z̈ ξ(δ − ξδ ′)δ.
+3
+5
+
+6.7 Total volume integral
+Combining the results of the above subsections, i.e., Eqs. (6.12), (6.13), (6.18),
+(6.19), (6.20), and (6.23), the two contributions P Υ,δ , and P δ,δ to the volume
+integral (1.4), i.e., minus the proper-time integral of the right-hand side of (1.5),
+are:
+Z ξ2 
+Z τ2
+
+1 ... 5
+Υ,δ
+2
+dξ − iZ − iA2 Ż δΥ
+diτ
+P (Ω) = e
+(6.24)
+3
+3
+ξ1
+τ1
+Z ξ2 
+Z τ2
+
+1
+2
+(6.25)
+dξ − iA2 Ż ξδ ′ Υ
+diτ
++e
+3
+ξ1
+τ1
+25
+
+and
+P
+
+δ,δ
+
+Z τ2
+
+Z ξ2
+
+ 1
+
+2
+ξ
+dξ − Z̈ + iA2 Ż − A2 Z̈ ξ 2 δδ ′
+(6.26)
+ξ
+3
+5
+ξ1
+τ1
+Z ξ2 
+Z τ2
+
+1 ... 1
+2ξ
+ξ ...
+2
+dξ + iZ + iA2 Ż − A2 Z̈ + (Z ◦ Z̈)Ż ξδ 2 .
+diτ
++e
+3
+3
+15
+3
+ξ1
+τ1
+(6.27)
+2
+
+(Ω) = e
+
+diτ
+
+These integrals are rather complicated, what is of course necessary to match the
+complexity of the surface integrals. In fact, this could be expected from the
+conclusion of Ref. [11], where is was explained that the self-force density on an
+arbitrarily moving point-charge is given by 12 (F~ + J −J F~ ) where F~ is the complete
+retarded field (2.7), and where J is the full locally-conserved current density (2.8)
+or (3.2).
+
+7
+
+The general energy-momentum flow
+
+In this section we transform the surface integrals (5.42–5.47) and volume integrals
+(6.24–6.27) according to the methods sketched in Sec. 3 and show that the sums
+P (Σ) = P Υ,Υ (Σ) + P Υ,δ (Σ) + P δ,Υ (Σ) + P δ,δ (Σ),
+
+(7.1)
+
+P (Ω) = P Υ,δ (Ω) + P δ,δ (Ω),
+
+(7.2)
+
+are equal, i.e., P (Σ) = P (Ω) := P as required by (1.1), and can both be put in
+the form:
+Z ξ2 
+Z τ2
+
+1 ... 4
+ξ
+2
+dξ − iZ − iA2 Ż + (A2Ż)˙ δΥ
+diτ
+P (τ1 , τ2 , ξ1 , ξ2 ) = e
+(7.3)
+3
+3
+3
+ξ1
+τ1
+Z τ2
+
+ 1
+ξ2
+2
+2
+(7.4)
+diτ − iA Ż ξδΥ
++e
+ξ1
+3
+τ1
+Z τ2
+ 1
+1 2
+ξ 2  2 2 ξ2
+2
+diτ − Z̈ + iA Ż − A Z̈ ξ δ
++e
+(7.5)
+2ξ
+3
+10
+ξ1
+τ1
+Z ξ2 
+Z τ2
+
+1 ... ξ
+ξ2
+1
+2
+Z̈ − iZ − (A2 Ż)˙ − i(A2 Z̈)˙ ξδ 2 ,
+dξ
+diτ
++e
+2ξ
+6
+6
+10
+ξ1
+τ1
+(7.6)
+where all kinematical quantities are evaluated at the retarded proper time τr = τ −ξ.
+For convenience we refer to (7.3–7.6) as the ‘general energy-momentum flow’
+even though we could change its overall sign and call it the ‘general τ -integrated
+26
+
+self-force.’ By ‘general,’ we mean (i) that this flow is a function of the parameters
+τ1 , τ2 , ξ1, and ξ2 ; and (ii) that the function Υ, from which δ derives by differentiation, belongs to a class of the nonlinear generalized function which may be further
+specified by physical conditions leading, for instance, to additional constraints on
+the Colombeau mollifier η.
+
+7.1 Transforming the surface integrals
+We begin by transforming (5.42) into a double integral over ξ and τ by integrating
+by part. It easily comes
+Z τ2
+Z ξ2 
+Z τ2
+1
+
+2 2  2 ξ2
+2
+1
+diτ
+Z̈ − iA Ż Υ
+dξ
+Z̈ − iA2 Ż (Υ2 )′
+diτ
+=
+2ξ
+3
+2ξ
+3
+ξ1
+τ1
+ξ1
+τ1
+Z ξ2 
+Z τ2
+′
+1
+2
+dξ
+diτ
++
+Z̈ − iA2 Ż Υ2 , (7.7)
+2ξ
+3
+ξ1
+τ1
+We do the same with (5.43) and get, using (3.4),
+Z ξ2 
+1
+2 2  2 τ2
+1 Ż ′ 2 2  2 τ2
++ A Ż Υ
+Ż
++
+i
+Z̈
++
+A
+Ż
+Υ
+=
+dξ
+−
+dξ
+2ξ 2
+2ξ
+3
+2 ξ
+3
+τ1
+τ1
+ξ1
+ξ1
+Z τ2
+Z ξ2 
+1 Z̈ ′ 2 2 .  2
+=+
+diτ
+dξ −
++ (A Ż) Υ
+2 ξ
+3
+τ1
+ξ1
+Z ξ2 
+Z τ2
+1
+2 2 ′ 2
+dξ
+diτ
+=−
+Z̈ − iA Ż Υ . (7.8)
+2ξ
+3
+ξ1
+τ1
+
+Z ξ2
+
+ 1
+
+Therefore, adding (7.7) and (7.8), the surface integrals (5.42–5.43) can be written
+Z τ2
+Z ξ2 
+1
+2 2 
+Υ,Υ
+2
+diτ
+dξ + Z̈ − iA Ż 2δΥ
+P (Σ) = e
+(7.9)
+2ξ
+3
+ξ1
+τ1
+We now rewrite (5.45) also as a double integral over ξ and τ so that (5.44–5.45)
+become
+Z τ2
+Z ξ2 
+1 ... ξ 2 . 
+1
+Υ,δ
+2
+(7.10)
+diτ
+dξ − Z̈ − iZ + (A Ż) 2δΥ
+P (Σ) = e
+2ξ
+6
+6
+τ1
+ξ1
+Z τ2
+
+ 1
+ξ2
+2
+(7.11)
+diτ − iA2 Ż ξδΥ ,
++e
+3
+ξ1
+τ1
+
+27
+
+Finally we rewrite (5.47) also as a double integral over ξ and τ so that (5.46–5.47)
+become
+Z τ2
+ 1
+1 2
+ξ 2  2 2 ξ2
+δ,δ
+2
+diτ − Z̈ + iA Ż − A Z̈ ξ δ
+P (Σ) = e
+(7.12)
+2ξ
+3
+10
+ξ1
+τ1
+Z ξ2 
+Z τ2
+
+1
+1 ... 1 2 .
+ξ
+2
+2
+.
+dξ
+diτ
++e
+ξ 2δ2.
+Z̈
+−
+i
+−
+(A
+Ż)
+−
+i(A
+Z̈)
+Z
+2
+2ξ
+6ξ
+6
+10
+ξ1
+τ1
+(7.13)
+Then, adding all contributions, i.e., (7.9) to (7.13), we get P (Σ) in the form
+(7.3–7.6).
+However, before verifying that the total volume integral can also be put in the
+form (7.3–7.6), an important remark is in order. Indeed, when adding (7.9) and
+(7.10) a remarkable cancellation takes place: the 1/2ξ diverging terms cancel each
+other. This means that the Coulomb self-energy does not contribute to the total
+surface integral P (Σ). Indeed, the diverging term which will be interpreted as the
+‘self-mass’ will not be the usual Coulomb self-energy, i.e., the first term in (5.42),
+but the leading divergence in (5.47), which is an integral over a δ 2 -function. This is
+consistent with what was found in Ref. [6] for a point-charge at rest, namely that its
+self-energy is not the usual Coulomb self-energy but an integral over a δ 2 -function,
+so that the self-mass is fully concentrated at the position of the singularity.
+
+7.2 Transforming the volume integrals
+To show that (6.24–6.27) are equal to (7.3–7.6) we need to transform them so that
+they do not contain δ ′ any more. We begin with (6.26) which, using (δ 2 )′ = 2δδ ′ ,
+can be integrated by parts as
+Z τ2
+Z ξ2 
+
+2
+1
+ξ
+diτ
+dξ − Z̈ + iA2 Ż − A2 Z̈ ξ 2 δδ ′
+ξ
+3
+5
+ξ1
+Zτ1τ2
+
+ 1
+ξ2
+1
+ξ
+=
+diτ − Z̈ + iA2 Ż − A2 Z̈ ξ 2 δ 2
+2ξ
+3
+10
+ξ1
+τ1
+Z ξ2 
+Z τ2
+
+1
+1 ... 1
+1
+ξ
+dξ − 2 Z̈ − iZ − (A2 Ż). + A2 Z̈ − i(A2 Z̈). ξ 2 δ 2
+diτ
++
+2ξ
+ξ
+3
+10
+10
+ξ1
+τ1
+Z ξ2 
+Z τ2
+
+1
+2
+ξ
+dξ + Z̈ − iA2 Ż + A2 Z̈ ξδ 2.
+diτ
++
+(7.14)
+ξ
+3
+5
+ξ1
+τ1
+
+28
+
+...
+Therefore, using (A2 ). = 2Z ◦ Z̈, Eqs. (6.26–6.27) become
+Z τ2
+
+ 1
+ξ2
+1
+ξ
+δ,δ
+2
+(7.15)
+diτ − Z̈ + iA2 Ż − A2 Z̈ ξ 2 δ 2
+P (Ω) = e
+2ξ
+3
+10
+ξ1
+τ1
+Z ξ2 
+Z τ2
+
+1
+1 ... 1 2
+ξ 2 . ξ2
+2
+2
+.
+dξ
+diτ
++e
+Z̈ − iZ − iA Ż − (A Ż) − i(A Z̈) ξδ 2 .
+2ξ
+6
+3
+6
+10
+ξ1
+τ1
+(7.16)
+For (6.25) a direct integration by part is not possible. However, if Eqs. (6.24–6.25)
+and Eqs. (7.15–7.16) are added together it is readily seen that their sum is equal to
+Eqs. (7.3–7.6). This is because the identity
+(ξδΥ)′ = δΥ + ξδ ′Υ + ξδ 2 ,
+and the integral
+Z ξ2
+ξ1
+
+dξ
+
+
+
+Z ξ2 
+1 2 .
+1 2 
+′
+dξ
+A Ż (ξδΥ)
+− iA Ż (ξδΥ) =
+3
+3
+ξ1
+1
+
+ξ2
+2
+− iA Ż (ξδΥ) ,
+ξ1
+3
+
+(7.17)
+
+(7.18)
+
+enable to eliminate (6.25). Thus, we have proved that P (Ω) = P Υ,δ (Ω) +
+P δ,δ (Ω) = P given by (7.3–7.6).
+
+8
+
+The general self-interaction force
+
+By differentiating P (τ1 , τ2 , ξ1, ξ2 ) with respect to the proper time, that is by suppressing the iτ integrations in (7.3–7.6), we get the equality (1.5), i.e., Ṗ (Σ) =
+Ṗ (Ω) = −Q with
+1
+
+ξ2
+Q(ξ1 , ξ2 ) = e2 iA2 Ż ξδΥ
+(8.1)
+ξ1
+3
+1
+
+ξ2
+ξ
+ξ2
++ e2 Z̈ − iA2 Ż + A2 Z̈ ξδ 2
+(8.2)
+2
+3
+10
+ξ1
+Z ξ2 
+
+1 ... 4 2
+ξ
+2
+dξ
++e
+iZ + iA Ż − (A2 Ż)˙ δΥ
+(8.3)
+3
+3
+3
+ξ1
+Z ξ2 
+
+1
+ξ ... ξ 2
+ξ3
+2
+dξ − Z̈ + iZ + (A2 Ż)˙ + i(A2 Z̈)˙ δ 2 ,
++e
+(8.4)
+2
+6
+6
+10
+ξ1
+where all kinematical quantities are evaluated at the retarded proper time τr = τ −ξ.
+29
+
+Equation (8.1–8.4) is the main result of this paper: it is an exact closed-form
+expression giving, in the limits ξ2 → ∞ and ξ1 → 0, the total self-interaction
+force on an arbitrarily moving relativistic point-charge. Because it leads to the
+Abraham-von Laue self-interaction force when taking these limits we call it the
+‘general self-interaction force.’
+To calculate the limits ξ2 → ∞ and ξ1 → 0 in (8.1–8.4) we first remark
+that if Z(τ ) is indefinitely differentiable in τ , which implies that the velocity, the
+acceleration, and the biacceleration are smooth functions of τ , the kinematical
+expressions inside the big parentheses are all smooth as functions of τr , that is as
+functions of ξ as well. Then, because
+∞
+
+ξδΥ
+
+0
+
+= 0,
+
+and
+
+ξδ 2
+
+∞
+0
+
+= 0,
+
+(8.5)
+
+the boundary terms (8.1–8.2) give zero. As for (8.3–8.4) we use the formulas [6, 9]
+Z ∞
+1
+dr Υ(r)δ(r)T (r) = T (0),
+(8.6)
+2
+0
+Z ∞
+T (0)
++ C[1] T ′ (0),
+(8.7)
+dr δ 2 (r)T (r) = lim C[0]
+ǫ→0
+ǫ
+0
+where C[0] and C[1] are functions of the Colombeau mollifier η, i.e.,
+Z +∞
+Z +∞
+2
+C[0] =
+dx η (−x),
+and
+C[1] =
+dx x η 2 (−x).
+−∞
+
+(8.8)
+
+−∞
+
+In (8.6–8.7) the function T (r) is a smooth function with compact support, which
+implies that T (±∞) = 0, what is the case of the kinematical expressions in (8.3–
+8.4) if we suppose that Ż(±∞) = 0, i.e., that the velocity is zero at τ = ±∞.
+Applying (8.5–8.7) to (8.1–8.4) we finally get for the total self-interaction
+force Qself := Q(0, +∞) the expression
+
+
+C[0]
+C[1] ...
+1 ...
+2
+Qself (τ ) = e2 − lim
+Z̈(τ ) +
+iZ (τ ) + iZ (τ ) + iA2 (τ )Ż(τ ) , (8.9)
+ǫ→0 2ǫ
+2
+6
+3
+where all kinematical quantities are evaluated at ξ = 0, i.e., on the world-line
+at the proper-time τ , and where we used (3.4) to replace
+the ξ-differentiation in
+...
+(8.7) by a iτ -differentiation to get the term + 12 iC[1] Z (τ ). We therefore see that
+the δ 2 -integral (8.4) contributes two terms to the self-interaction-force (8.9): a
+diverging contribution which can be interpreted as a self-mass as in the customary
+calculations, and a finite additional contribution to the Schott term which does
+not arise in the customary calculations. If these contributions do not need to be
+explicitly shown, one can rewrite (8.9) using (8.7) in the more concise form
+
+ 1Z ∞
+1 ...
+2
+self
+2
+δ 2 (ξ)Z̈(τr ) dξ + iZ (τ ) + iA2 (τ )Ż(τ ) .
+(8.10)
+Q (τ ) = e −
+2 0
+6
+3
+30
+
+which like (7.3-7.6) is valid in any algebra of nonlinear generalized functions.
+
+9
+
+The Lorentz-Dirac equation of motion
+
+An immediate application of the general formalism developed in this paper and
+of the self-interaction force Qself is the derivation of the equation of motion of a
+point-particle in arbitrary motion in an external electromagnetic field F~ext . Indeed,
+the total force on a point-particle under the effect of its own field (2.7) and of an
+external field is
+ZZZ
+
+1 ~ ~ +
+d3 Ω
+m0 Z̈(τ ) =
+(F + Fext ) J − J(F~ + F~ext )
+2
+3Ω
+
+
+1
++
+= Qself (τ ) + e F~ext
+(Z)Ż(τ ) − Ż(τ )F~ext (Z) ,
+(9.1)
+2
+with the subsidiary condition
+Ż Ż = 1,
+
+(9.2)
+
+which specifies that the world-line Z(τ ) is the world-line of a point in Minkowski
+space. In writing (9.1) we postulated that the total force could be written m0 Z̈
+where m0 is a constant called the ‘non-renormalized’ mass, and that the external
+field F~ ext (X) is a smooth function of X — or at least smooth at any point X near or
+on the world-line Z(τ ) — so that the volume integral of the external force density,
++
++
+J − J F~ext ) with J given by (2.8) or (3.2), reduced to 12 e(F~ext
+Ż − Ż F~ext )
+i.e., 21 (F~ext
+after an elementary integration over a three-dimensional δ-function.
+Substituting Qself from (8.9) we get therefore
+ C ... 1 ... 2
+ 1
+
+C[0] 
+[1]
++
+Z̈ = e2
+iZ + iZ + iA2 Ż + e(F~ext
+Ż − Ż F~ext ), (9.3)
+m0 + lim
+ǫ→0 2ǫ
+2
+6
+3
+2
+where we have put the diverging self-mass term on the left-hand side. We now
+use the subsidiary condition condition (9.2), which by differentiation leads to the
+...
+identities Z̈ ◦ Ż = 0 and Z ◦ Ż = −A2 . Thus, multiplying (9.3) by Ż and taking
+the scalar part we immediately obtain
+C[1] 1
+2
++ = .
+2
+6
+3
+
+(9.4)
+
+This equation is satisfied if the Colombeau mollifier η is such that the moment
+Z +∞
+C[1] =
+dx x η 2 (−x) = 1,
+(9.5)
+−∞
+
+31
+
+which is an additional condition supplementing the minimal conditions (3.1).
+Consequently, Eq. (9.3) becomes
+
+...
+C[0] 
+2
+1
++
+m0 + lim
+Z̈ = ie2 (Z + A2 Ż) + e(F~ext
+Ż − Ż F~ext ),
+ǫ→0 2ǫ
+3
+2
+
+(9.6)
+
+which after substituting the ‘renormalized’ or ‘experimental’ mass
+C[0]
+,
+ǫ→0 2ǫ
+
+m := m0 + lim
+
+(9.7)
+
+is known as the Lorentz-Dirac equation of motion, i.e., Eq. (1.10), where everything
+is evaluated at the proper time τ .
+To fully appreciate what has been achieved, let us compare our derivation to a
+particularly elegant approach due to Barut [14]. The idea is to calculate the selfinteraction force by analytically continuing the Lorentz force of a point-charge on
++
+itself, i.e., 12 e(F~self
+Ż − Ż F~self ) where F~self is the customary Liénard-Wiechert field,
+to a point X = Z(τ + ǫ) close to the world-line. If this done, one easily finds [14,
+Eq. 8]
+
+
+1
+1 ...
+2 2
+2
+−
+lim
+Qself
+(τ
+)
+=
+e
+Z̈(τ
+)
++
+i
+(τ
+)
++
+iA
+(τ
+)
+Ż(τ
+)
+,
+Z
+Barut
+ǫ→0 2ǫ
+6
+3
+
+(9.8)
+
+which essentially
+... differs from (8.9) by the absence of a finite contribution equiv1
+alent to 2 C[1] iZ (τ ) so that there is a problem in getting the correct Schott term.
+In fact, comparing with (8.10), we see that the fundamental difference is that in
+Barut’s approach the divering mass term is the ‘Coulomb self-energy,’ whereas in
+our rigorous formalism it is a ‘δ 2 -integral.’ A similar situation arises in Dirac’s
+approach [4], in which instead of calculating the self-interaction force the flow
+of energy-momentum out of a 3-surface surrounding the world-line is calculated,
+i.e., Eq. (1.8), which implies
+
+
+2 2
+1
+2
+Z̈(τ
+)
++
+iA
+(τ
+)
+Ż(τ
+)
+,
+Qself
+(τ
+)
+=
+e
+−
+lim
+Dirac
+ǫ→0 2ǫ
+3
+...
+in which there is no Z (τ ) contribution at all.
+
+(9.9)
+
+Therefore, with self-interaction forces like (9.8) or (9.9), there is no other
+possibility than to make one or more additional suppositions in order to get the
+Lorentz-Dirac equation of motion. In a way or another this amounts to modifying
+or supplementing Maxwell’s theory and/or the notion of causality which leads to
+the retarded potentials, what is not necessary with
+... the self-interaction force (8.10)
+2
+in which the δ -integral supplies the missing Z (τ ) contribution.
+
+32
+
+10 Conclusion
+The results obtained in this paper show that the classical electrodynamics of pointcharges is mathematically an internally-consistent theory, provided all potentials,
+fields, and currents are defined as nonlinear generalized functions.
+However, from a physical perspective, a mathematical point-charge, i.e., a
+simple pole like the potential (2.5), is an idealization: a classical point-electron
+has an electric charge e, an intrinsic magnetic dipole moment ~µ, and spin [6]. Its
+4-potential, expressed in the spinor notation of Sec. 4, is [15]
+Aelectron = B
+
+e
+~ν × ~µ 
+− i 2 B+ Υ(ξ)
+.
+ξ
+ξ
+τ =τr
+
+(10.1)
+
+It is therefore perhaps important to suggest that the methods used in this paper
+should be applied to the potential (10.1). This would lead to an equation of
+motion generalizing that of Lorentz and Dirac, which could provide a physically
+satisfactory equation of motion for a classical electron with magnetic moment and
+spin.
+
+11 References
+1. A. Gsponer, The self-interaction force on an arbitrarily moving point-charge
+and its energy-momentum radiation rate: A mathematically rigorous derivation of the Lorentz-Dirac equation of motion, (December 2008) 17 pp. eprint arXiv:0812.3493.
+2. A. Gsponer and J.-P. Hurni, The physical heritage of Sir W.R. Hamilton.
+Presented at the Conference The Mathematical Heritage of Sir William
+Rowan Hamilton (Trinity College, Dublin, 17-20 August, 1993) 35 pp.
+arXiv:math-ph/0201058.
+3. H.A. Lorentz, The Theory of Electrons (B.G. Teubner, Leipzig, 1909) p. 49
+and pp. 251–254. Lorentz’s calculation is reviewed in J.D. Jackson, Classical Electrodynamics (J. Wiley & Sons, New York, second edition, 1975)
+pp. 786–790.
+4. P.A.M. Dirac, Classical theory of radiating electrons, Proc. Roy. Soc. A
+167 (1938) 148–169.
+
+33
+
+5. A. Gsponer, Distributions in spherical coordinates with applications to
+classical electrodynamics, Eur. J. Phys. 28 (2007) 267–275; Corrigendum
+Eur. J. Phys. 28 (2007) 1241. e-print arXiv:physics/0405133.
+6. A. Gsponer, The classical point-electron in Colombeau’s theory of generalized functions, J. Math. Phys. 49 (2008) 102901 (22 pages). e-print
+arXiv:0806.4682.
+7. J.F. Colombeau, New Generalized Functions and Multiplication of Distributions, North-Holland Math. Studies 84 (North-Holland, Amsterdam, 1984)
+375 pp.
+8. J.F. Colombeau, Elementary Introduction to New Generalized Functions,
+North-Holland Math. Studies 113 (North Holland, Amsterdam, 1985) 281 pp.
+9. A. Gsponer, A concise introduction to Colombeau generalized functions
+and their applications to classical electrodynamics, Eur. J. Phys. 30 (2009)
+109–126. e-print arXiv:math-ph/0611069.
+10. A. Gsponer, The sequence of ideas in a re-discovery of the Colombeau
+algebras, (2008) 28 pp. e-print arXiv:0807.0529.
+11. A. Gsponer, The locally-conserved current of the Liénard-Wiechert field,
+(2006) 8 pp. e-print arXiv:physics/0612090.
+12. A. Gsponer, Derivation of the potential, field, and locally-conserved chargecurrent density of an arbitrarily moving point charge, (2008) 20 pp. e-print
+arXiv:physics/06012232.
+13. P. Weiss, On some applications of quaternions to restricted relativity and
+classical radiation theory, Proc. Roy. Irish. Acad. 46 (1941) 129–168.
+14. A.O. Barut, Electrodynamics in terms of retarded fields, Phys. Rev. D 10
+(1974) 3335–3336.
+15. A. Gsponer, On the physical interpretation of singularities in LanczosNewman electrodynamics, (2004) 19 pp. e-print arXiv:gr-qc/0405046.
+
+34
+
+Angular integrals
+X
+~ν
+~
+~ν A
+~ )~ν
+(~ν · A
+~ )3~ν
+(~ν · A
+
+1
+4π
+
+ZZ
+
+dω X
+
+Y
+
+4π
+
+~
+A
+~ ~ν
+~ν A
+
+0
+0
+1 ~
+A
+
+σ
+
+3
+1 2 ~
+A
+A
+5
+1
+2
+
+~σ
+σA
+
+~ )2
+(~ν · A
+~ 1 )(~ν · A
+~ 2)
+(~ν · A
+
+1
+4π
+
+ZZ
+
+dω Y
+
+4π
+
+~
+A
+1 ~
+A
+
+3
+1 2
+A
+3
+
+σ
+
+1 ~
+~ 2)
+(A 1 · A
+3
+1
+2
+
+1 ~
+A
+6
+
+~σ
+σA
+
+1 ~
+A
+6
+
+~σ
+σA
+
+1 ~
+A
+3
+
+~σ
+σA
+
+1 ~
+A
+3
+
+~σ
+~ν A
+
+1 ~
+iA
+6
+
+~σ
+~ν A
+
+~
+− 61 iA
+
+~ ~ν
+σA
+~ )σ
+(~ν · A
+
+1 ~
+iA
+6
+1 ~
+iA
+6
+
+~ ~ν
+σA
+~ )σ
+(~ν · A
+
+~
+− 61 iA
+~
+− 1 iA
+
+0
+
+~ σA
+~σ
+σA
+~ σA
+~σ
+σA
+
+~ σA
+~σ
+σA
+~ σA
+~σ
+σA
+~ σA
+~σ
+σA
+~ )σ A
+~σ
+(~ν · A
+~ )2 σ A
+~σ
+(~ν · A
+~ ~ν σ A
+~ σA
+~σ
+A
+~ )σ A
+~ σA
+~σ
+(~ν · A
+
+− 61 A2
+− 31 A2
+
+~ σA
+~σ
+σA
+~ )σ A
+~σ
+(~ν · A
+
+0
+1
+~
+A2 A
+15
+1
+~
+iA2 A
+3
+1
+~
+− 15
+iA2 A
+
+~ )2 σ A
+~σ
+(~ν · A
+~ σA
+~ σA
+~σ
+~ν A
+~ σA
+~ σA
+~σ
+σA
+
+6
+
+0
+− 61 A2
+− 31 A2
+1
+iA2
+6
+1
+~
+A2 A
+10
+~
+− 51 iA2 A
+1
+~
+A2 A
+15
+
+Table 1: Angular integrals of expressions containing products of the idempotent
+~ which does not depend
+σ = 21 (1 + i~ν ), the unit vector ~ν (θ, φ), and of the vector A
+on the angles θ and φ. All expressions in which there is an odd number of ~ν factors
+are zero. Further identities may be obtained by taking the quaternion conjugate,
+complex conjugate, or quaternion biconjugate of X or Y and their integrals.
+
+35
+
+

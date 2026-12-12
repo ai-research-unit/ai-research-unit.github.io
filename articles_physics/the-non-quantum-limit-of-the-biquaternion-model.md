@@ -33,7 +33,7 @@ What is not new. The corpus has the formal character of the $\varepsilon_{\mathr
 
 The three rows do not agree, and that is the argument. The third is the classical result; the first is its opposite, since $\Box_\Phi-4\pi^{2}\nu_m^{2}$ stiffens until propagation is suppressed. One knob cannot deliver both.
 
-At fixed wavelength it does not even leave the other family. On shell $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$, so $\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\gamma\beta=\sinh\theta_{\mathrm{rap}}$ and $\frac{2\pi\nu_t^{\prime}}{2\pi\nu_m}=\gamma=\cosh\theta_{\mathrm{rap}}$. Send $\varepsilon_{\mathrm{cls}}\to0$ at fixed $\nu_{\Phi}$: both tend to zero and to one, and the triangle collapses onto the mass side.
+At fixed wavelength it does not even leave the other family. On shell $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$, so $\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\sinh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$ and $\frac{2\pi\nu_t^{\prime}}{2\pi\nu_m}=\gamma=\cosh\theta_{\mathrm{rap}}$. Send $\varepsilon_{\mathrm{cls}}\to0$ at fixed $\nu_{\Phi}$: both tend to zero and to one, and the triangle collapses onto the mass side.
 
 | the mass | $\nu_m$ | $\gamma=\cosh\theta_{\mathrm{rap}}$ | $\beta=\tanh\theta_{\mathrm{rap}}$ |
 |---|---|---|---|
@@ -46,7 +46,7 @@ The collapse is the rest frame, $\beta\to0$ at fixed $\nu_{\Phi}$, that is $\the
 
 **A limit needs a dimensionless parameter, and the model has none of its own.** The scales the series uses are wave numbers, so the only dimensionless combination is a product with a length, and the length is not in the algebra.
 
-Every internal ratio is already one number. The three wave numbers form a right triangle with legs $\nu_{\Phi}$ and $\nu_m$ and hypotenuse $\nu_t^{\prime}$. A right triangle has one shape parameter, so $\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\gamma\beta$, $\frac{2\pi\nu_t^{\prime}}{2\pi\nu_m}=\gamma$ and $\frac{2\pi\nu_{\Phi}}{2\pi\nu_t^{\prime}}=\beta$ are functions of $\beta$ alone. *The Three Wavenumbers of a Particle* says the same: the single parameter of the whole section is $\nu_{\Phi}/\nu_m$. No internal ratio can carry a second limit, because the triangle has no second shape.
+Every internal ratio is already one number. The three wave numbers form a right triangle with legs $\nu_{\Phi}$ and $\nu_m$ and hypotenuse $\nu_t^{\prime}$. A right triangle has one shape parameter, so $\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\sinh\theta_{\mathrm{rap}}$, $\frac{2\pi\nu_t^{\prime}}{2\pi\nu_m}=\gamma$ and $\frac{2\pi\nu_{\Phi}}{2\pi\nu_t^{\prime}}=\beta$ are functions of $\beta$ alone. *The Three Wavenumbers of a Particle* says the same: the single parameter of the whole section is $\nu_{\Phi}/\nu_m$. No internal ratio can carry a second limit, because the triangle has no second shape.
 
 | candidate | electron, $\beta=0.01$, $L=2.468\times10^{25}$ | verdict |
 |---|---|---|
@@ -57,11 +57,11 @@ Every internal ratio is already one number. The three wave numbers form a right 
 
 The last row is not independent: $\frac{\Omega}{2\pi\nu_m}=\gamma-1=\frac{\beta^{2}}{2}$. Two parameters remain, one internal and one external.
 
-The third row is not a limit. A small $1/(\nu_mL)$ says the region is large against the mass length, the validity of the one-particle description: a precondition of quantum mechanics, not its removal. *The Klein–Gordon Equation in the Non-Quantum Limit* derives the same verdict from the mass shell's sensitivity and states the nesting: $\delta=\epsilon\lvert\vec p\rvert/m<\epsilon$, so the limit implies the window and the window does not imply the limit. The two criteria differ by $\frac{2\pi\nu_m}{2\pi\nu_{\Phi}}=\frac{1}{\gamma\beta}=99.995$, so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $9.532\times10^{21}$ where it lies at $9.532\times10^{23}$.
+The third row is not a limit. A small $1/(\nu_mL)$ says the region is large against the mass length, the validity of the one-particle description: a precondition of quantum mechanics, not its removal. *The Klein–Gordon Equation in the Non-Quantum Limit* derives the same verdict from the mass shell's sensitivity and states the nesting: $\delta=\epsilon\lvert\vec p\rvert/m<\epsilon$, so the limit implies the window and the window does not imply the limit. The two criteria differ by $\frac{2\pi\nu_m}{2\pi\nu_{\Phi}}=\frac{1}{\sinh\theta_{\mathrm{rap}}}=99.995$, so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $9.532\times10^{21}$ where it lies at $9.532\times10^{23}$.
 
 The mass is not the quantum either. Setting $\nu_m=0$ gives $\nu_t^{\prime}=\nu_{\Phi}$, the photon: linear dispersion, exact interference, no particle scale, and more wave-like than the massive case. A plane wave is semiclassical already, so the limit acts only where $A$ varies.
 
-**The lengths add nothing, and that is the point.** The same verdict is read on the three lengths. Each is the reciprocal of a wave number, so changing the action constant at fixed speed would send all three to zero in proportion and leave $\lambda_{\Phi}/\lambda_m=1/(\gamma\beta)$ untouched; changing it at fixed wave number would send the momentum to zero and bring the particle to rest. No ratio of lengths moves in either case, and with the action constant at one no such change is available, so the limit cannot be read off the triangle and must be read off the constant against a length the region supplies — which is the external parameter of the table above. *The Three Wavenumbers of a Particle*, §*The Classical Limit in Wavelengths*, works the two readings out.
+**The lengths add nothing, and that is the point.** The same verdict is read on the three lengths. Each is the reciprocal of a wave number, so changing the action constant at fixed speed would send all three to zero in proportion and leave $\lambda_{\Phi}/\lambda_m=1/(\sinh\theta_{\mathrm{rap}})$ untouched; changing it at fixed wave number would send the momentum to zero and bring the particle to rest. No ratio of lengths moves in either case, and with the action constant at one no such change is available, so the limit cannot be read off the triangle and must be read off the constant against a length the region supplies — which is the external parameter of the table above. *The Three Wavenumbers of a Particle*, §*The Classical Limit in Wavelengths*, works the two readings out.
 
 ## The Limit and the Approximation
 
@@ -127,7 +127,7 @@ The rule is written for the scalar problem; the criterion does not depend on tha
 | | the $\beta$ limit | this limit |
 |---|---|---|
 | the object limited | the element $\tilde V_{\Phi}$ | the solution $\Xi$ |
-| the parts compared | $\gamma$ against $\gamma\vec v$ | $\vec\nabla_\Phi S$ against $\frac{1}{2\pi}\vec\nabla_\Phi\ln A$ |
+| the parts compared | $\gamma$ against $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ | $\vec\nabla_\Phi S$ against $\frac{1}{2\pi}\vec\nabla_\Phi\ln A$ |
 | the parameter | internal to the element | external to the algebra |
 | the dropped pieces | $\frac{3}{8}\beta^{4}$ temporal, $\frac{1}{2}\beta^{2}$ vector | order $\epsilon^{2}$ in the amplitude |
 | the error | a number, in closed form | an operator, with changing sign |

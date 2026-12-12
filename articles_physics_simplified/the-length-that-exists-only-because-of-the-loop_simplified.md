@@ -7,7 +7,7 @@
 $\bar\lambda_{C}=1/4\pi^{2}m$, and the numerator needs a mass. At tree level all sixteen scalars have $m=0$, so the
 numerator exists for none of them and $\varepsilon_{\mathrm{ad}}$ is undefined rather than small. At the one-loop minimum the masses
 are generated and $\varepsilon_{\mathrm{ad}}$ exists — but its numerator is then the output of the calculation $\varepsilon_{\mathrm{ad}}$ is
-meant to organise. And since a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$ is
+meant to organise. And since a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\sinh\theta_{\mathrm{rap}})=\operatorname{csch}\theta_{\mathrm{rap}}$ is
 undefined at tree level on all sixteen.
 
 $$
@@ -42,7 +42,7 @@ $V_{\mathrm{eff}}$.
    justify neglecting the terms that produced it.
 
 6. **The boost identity fails kinematically.** $\gamma$ and $\beta$ need a frame in which the mode is at rest; a
-   massless mode moves at the limiting speed in every frame, so $1/(\gamma\beta)$ has no referent on any of the sixteen.
+   massless mode moves at the limiting speed in every frame, so $1/(\sinh\theta_{\mathrm{rap}})$ has no referent on any of the sixteen.
 
 7. **In the broken phase the corner works.** With masses generated, $\varepsilon_{\mathrm{ad}}$ is a number per mode and the
    ordinary expansion applies — the numerator is simply one the corner did not supply.

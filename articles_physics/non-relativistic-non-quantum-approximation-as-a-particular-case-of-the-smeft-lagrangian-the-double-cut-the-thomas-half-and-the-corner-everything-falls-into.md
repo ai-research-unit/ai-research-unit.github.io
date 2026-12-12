@@ -20,9 +20,9 @@ $$
 \;}
 $$
 
-The difficulty, and it is the same one the neighbouring quadrant has. The section writes the move as $\varepsilon_{\mathrm{cls}}\to0$, and the algebra carries no $\frac{1}{2\pi}$ to set to zero. The corpus's own article on the passage — [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html) — states why: at fixed mass a limit on $\frac{1}{2\pi}$ sends $\nu_m=m\to\infty$ and *deepens* the mass term, and at fixed wavelength it collapses the shell onto $\beta\to0$, which is a member of the velocity family and not a second limit. So the first of the two moves is also a cut on the amplitude's gradient, $\epsilon=1/(2\pi\nu_\Phi L)$, and the second is the ratio $\beta=v=\tanh\theta_{\mathrm{rap}}$ that the corpus states as $\tilde V_\Phi=\gamma(i\,e_t+\vec v)$ truncated by its own coefficients.
+The difficulty, and it is the same one the neighbouring quadrant has. The section writes the move as $\varepsilon_{\mathrm{cls}}\to0$, and the algebra carries no $\frac{1}{2\pi}$ to set to zero. The corpus's own article on the passage — [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html) — states why: at fixed mass a limit on $\frac{1}{2\pi}$ sends $\nu_m=m\to\infty$ and *deepens* the mass term, and at fixed wavelength it collapses the shell onto $\tanh\theta_{\mathrm{rap}}\to0$, which is a member of the velocity family and not a second limit. So the first of the two moves is also a cut on the amplitude's gradient, $\epsilon=1/(2\pi\nu_\Phi L)$, and the second is the ratio $\tanh\theta_{\mathrm{rap}}=v=\tanh\theta_{\mathrm{rap}}$ that the corpus states as $\tilde V_\Phi=\cosh\theta_{\mathrm{rap}}(i\,e_t+\vec v)$ truncated by its own coefficients.
 
-The reconciliation in one sentence. The category is Case $3$ in the section's coordinate language and a **two-parameter truncation** in the corpus's own: $\epsilon$ for the amplitude and $\beta$ for the velocity, applied in that order, with the second unable to erase a term the first made visible.
+The reconciliation in one sentence. The category is Case $3$ in the section's coordinate language and a **two-parameter truncation** in the corpus's own: $\epsilon$ for the amplitude and $\tanh\theta_{\mathrm{rap}}$ for the velocity, applied in that order, with the second unable to erase a term the first made visible.
 
 **What the article does.** It fixes the quadrant and separates the corner from the category (§*The Corner and the Category*). It states why the order is the content, and gives both routes to the same theory (§*Two Moves, and Why the Order Is the Content*). It shows that this is the section's only **terminal** corner — the one the other seven land on (§*The Corner Everything Falls Into*). It gives the ledger as three collapses (§*The Three Collapses*). It states the structural oddity that the corner's characteristic term is **not a row of the census** (§*A Term the Display Does Not Have*). It separates what is derived from what is imported, including the one number usually thought to be quantum and is not (§*What Is Derived and What Is Imported*). It says what the category cannot do (§*What the Category Cannot Do*). It gives the three error bars and names the one that dominates (§*Three Error Bars and the One That Dominates*). And it places the corners that live *inside* this one (§*The Corners Inside It*).
 
@@ -176,7 +176,7 @@ The table is the category's most useful single statement, and it inverts the nat
 
 The consequence for the lattice is the reason Case $4$ exists. An error budget whose dominant term is a coordinate the corner has just set to zero is a budget that says: keep the loop and drop the antiparticle instead. That is precisely Quantum Non-Relativistic, and the two corners are the section's clearest case of a choice made by arithmetic rather than by taste.
 
-And the two coordinates are not independent in their errors. $\epsilon$ and $\beta$ belong to one series — the velocity expansion — so their remainders do not add in quadrature; the lattice's rule is that errors from one coordinate do not, and the second row of the table is the continuation of the first rather than a separate budget line. **Only the loop is independent**, and it is the one that is absent.
+And the two coordinates are not independent in their errors. $\epsilon$ and $\tanh\theta_{\mathrm{rap}}$ belong to one series — the velocity expansion — so their remainders do not add in quadrature; the lattice's rule is that errors from one coordinate do not, and the second row of the table is the continuation of the first rather than a separate budget line. **Only the loop is independent**, and it is the one that is absent.
 
 ## The Corners Inside It
 
@@ -212,7 +212,7 @@ A reader should read these blocks as the answer to a question the lattice raises
 12. $g=2$. Derived as the double-cover ratio; $\mu_B$ imported, because it needs $\frac{1}{2\pi}$.
 13. The refusals. The Lamb shift, $a_e$, the antiparticle, radiation — four, each counted from two cuts.
 14. The budget. $5.3\times10^{-5}$ from $v^{2}$, $2.8\times10^{-9}$ from $v^{4}$, $1.2\times10^{-3}$ from the absent loop.
-15. The quadrature. $\epsilon$ and $\beta$ are one series and do not add in quadrature; the loop is independent and is absent.
+15. The quadrature. $\epsilon$ and $\tanh\theta_{\mathrm{rap}}$ are one series and do not add in quadrature; the loop is independent and is absent.
 16. The neighbouring objects. The fluid block at Case $7$, the geometric-phase block at Case $5$, Larmor and $g=2$ at Cases $2$ and $4$.
 
 ## Summary
@@ -231,7 +231,7 @@ Of the constants, $g=2$ is derived as the double-cover ratio of the rotor and th
 |---|---|
 | Case $3$ | both coordinates cut, $\frac{1}{2\pi}$ then $v$; this category |
 | $\epsilon=1/(2\pi\nu_\Phi L)$ | the quantum cut's realization, on the amplitude's gradient |
-| $\beta=v$ | the velocity cut's ratio |
+| $\tanh\theta_{\mathrm{rap}}=v$ | the velocity cut's ratio |
 | Thomas precession | the Wigner rotation of the comoving frame, $-\tfrac12$ of Larmor |
 | $g=2$ | the double-cover factor of the rotor; derived, not a parameter |
 | $\mu_B=e/(4\pi\nu_{m_e})$ | the moment's magnitude; imported, since it needs $\frac{1}{2\pi}$ |

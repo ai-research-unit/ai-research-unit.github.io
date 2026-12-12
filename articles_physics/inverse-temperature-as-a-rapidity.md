@@ -5,13 +5,13 @@
 
 ## Introduction
 
-A boost of rapidity $\theta_{\mathrm{bst}}$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta_{\mathrm{bst}}/\lvert\vec h_\Psi\rvert$. The statement is exact, and it says that the quantity that a boost translates is not the temperature but the product of the temperature's reciprocal with the Hamiltonian magnitude. That product is dimensionless, it is additive under composition of boosts, and it is the distance from the maximally mixed state in the Klein metric of the ball. It is a rapidity.
+A boost of rapidity $\theta_{\mathrm{rap}}$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta_{\mathrm{rap}}/\lvert\vec h_\Psi\rvert$. The statement is exact, and it says that the quantity that a boost translates is not the temperature but the product of the temperature's reciprocal with the Hamiltonian magnitude. That product is dimensionless, it is additive under composition of boosts, and it is the distance from the maximally mixed state in the Klein metric of the ball. It is a rapidity.
 
 The claim is therefore an identification of parameters and not of units. $\Theta=\beta\lvert\vec h_\Psi\rvert$ plays, in the thermal family, the role that the rapidity plays in velocity space: it labels the family, it adds under composition, and it puts the unreachable end at infinity. The temperature is recovered as $T=\lvert\vec h_\Psi\rvert/\Theta$, so the two limits a physicist is told are absolute — $T=0$ and the unit speed — turn out to be the same limit of the same parameter.
 
 The findings are stated in advance.
 
-1. The thermal parameter is a rapidity, and a boost translates it. $\Theta'=\Theta-\theta_{\mathrm{bst}}$ exactly, verified to $8.0\times10^{-16}$ on thirty pairs including $\beta=0$.
+1. The thermal parameter is a rapidity, and a boost translates it. $\Theta'=\Theta-\theta_{\mathrm{rap}}$ exactly, verified to $8.0\times10^{-16}$ on thirty pairs including $\beta=0$.
 2. The family is one orbit of the centre. From the maximally mixed state, a boost of rapidity $\Theta$ along the axis produces the Gibbs state with $\beta=\Theta/\lvert\vec h_\Psi\rvert$ and $r=\tanh\Theta$; at $\Theta=1.7$ the radius is $0.935409070603$ and $\beta$ is $1.000000000000$.
 3. The rapidity is the distance from the centre. $\operatorname{artanh}r=\Theta$ in the Klein metric, to every digit at $0.5$, $1.7$ and $3.0$.
 4. Rapidities add. $\mathrm{Rp}_{\theta_2}\mathrm{Rp}_{\theta_1}=\mathrm{Rp}_{\theta_1+\theta_2}$ to $7.0\times10^{-15}$ on two hundred compositions.
@@ -21,7 +21,7 @@ The findings are stated in advance.
 
 The notation is that of the companions. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$; the Gibbs state of the Hamiltonian $\vec h_\Psi$ is $\vec s_{\Psi}=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$; the signed coordinate along the axis is $z=-\tanh\Theta$, with $r=\lvert z\rvert=\tanh\lvert\Theta\rvert$; the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ and the projected map is $\mathrm{Rp}_{\tilde U}$, the congruence followed by normalisation by $2\,\mathrm{Sc}$. The thermal rapidity is $\Theta=\beta\lvert\vec h_\Psi\rvert$, signed; a boost rapidity is $\theta$. The sample value of the Hamiltonian magnitude is $\lvert\vec h_\Psi\rvert=1.7$ wherever a table needs one, and every formula is homogeneous in it.
 
-One convention fixes the signs. With the Gibbs state at $-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$, **a boost of rapidity $\theta_{\mathrm{bst}}$ along $+\vec u_\Psi$ subtracts**: $\Theta'=\Theta-\theta_{\mathrm{bst}}$. A positive boost therefore heats the state and passes it through infinite temperature into negative temperature. The article writes the law in that form and does not re-sign it later.
+One convention fixes the signs. With the Gibbs state at $-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$, **a boost of rapidity $\theta_{\mathrm{rap}}$ along $+\vec u_\Psi$ subtracts**: $\Theta'=\Theta-\theta_{\mathrm{rap}}$. A positive boost therefore heats the state and passes it through infinite temperature into negative temperature. The article writes the law in that form and does not re-sign it later.
 
 ## The Parameter
 
@@ -65,17 +65,17 @@ For $\Theta\ge0$ the state has non-negative temperature and the radius stands at
 
 ### The translation law
 
-A boost applied to a state already off the centre simply adds to $\Theta$. For any $\Theta$ and any $\theta_{\mathrm{bst}}$,
+A boost applied to a state already off the centre simply adds to $\Theta$. For any $\Theta$ and any $\theta_{\mathrm{rap}}$,
 $$
-\Theta'=\Theta-\theta_{\mathrm{bst}} ,
+\Theta'=\Theta-\theta_{\mathrm{rap}} ,
 $$
 verified to $8.0\times10^{-16}$ on thirty pairs that include $\beta=0$, $\theta=0$ and both signs of both. In the radius coordinate the same law is
 $$
-r'=\tanh\bigl(\Theta-\theta_{\mathrm{bst}}\bigr),
+r'=\tanh\bigl(\Theta-\theta_{\mathrm{rap}}\bigr),
 $$
 and in the temperature coordinate it is $1/T'=1/T-\theta/\lvert\vec h_\Psi\rvert$.
 
-The law is a translation and not a scaling. The companion on the moving frame computes the temperature an observer in relative motion reads, and the factor there is a $\gamma$: $\beta_{\mathrm{obs}}=\gamma\beta=\beta\sinh\theta_{\mathrm{rap}}$, $T_{\mathrm{obs}}=T/\gamma=T/\cosh\theta_{\mathrm{rap}}$. That is a multiplication of the period by the time-dilation factor. The law here is a subtraction of the boost rapidity from the thermal rapidity. The two are different functions of $\theta$, and the article does not identify them; what it claims is the second, which is the one that composes.
+The law is a translation and not a scaling. The companion on the moving frame computes the temperature an observer in relative motion reads, and the factor there is a $\gamma$: $\beta_{\mathrm{obs}}=\sinh\theta_{\mathrm{rap}}=\beta\sinh\theta_{\mathrm{rap}}$, $T_{\mathrm{obs}}=T/\gamma=T/\cosh\theta_{\mathrm{rap}}$. That is a multiplication of the period by the time-dilation factor. The law here is a subtraction of the boost rapidity from the thermal rapidity. The two are different functions of $\theta$, and the article does not identify them; what it claims is the second, which is the one that composes.
 
 ### The rapidity is the distance
 
@@ -127,7 +127,7 @@ The test of the qualifier is a tilt. Boost along the axis and the additive law h
 
 **No finite rapidity gives $\lvert z\rvert=1$, so no finite temperature is zero.** $z=-\tanh\Theta$ is strictly inside $(-1,1)$ for every real $\Theta$, and the boundary is approached only as $\lvert\Theta\rvert\to\infty$. In the state coordinate that boundary is the pure state $\tilde\Pi_{\mathrm{id}}(-\vec u_\Psi)$; in the temperature coordinate it is $T=0$; in the radius coordinate it is $r=1$.
 
-The kinematic statement is the same sentence with other words. A velocity is $v=\tanh\theta_{\mathrm{bst}}$, it is strictly below one for every finite $\theta_{\mathrm{bst}}$, and the light-like value is approached only as $\theta_{\mathrm{bst}}\to\infty$. Since $r=\tanh\Theta$ and $v=\tanh\theta$ are the same function of their respective rapidities, the two bounds are one bound: the boundary of the ball is the light cone of the thermal family, and the third law and the speed limit are one statement about the range of a rapidity.
+The kinematic statement is the same sentence with other words. A velocity is $v=\tanh\theta_{\mathrm{rap}}$, it is strictly below one for every finite $\theta_{\mathrm{rap}}$, and the light-like value is approached only as $\theta_{\mathrm{rap}}\to\infty$. Since $r=\tanh\Theta$ and $v=\tanh\theta_{\mathrm{rap}}$ are the same function of their respective rapidities, the two bounds are one bound: the boundary of the ball is the light cone of the thermal family, and the third law and the speed limit are one statement about the range of a rapidity.
 
 Negative temperature is inside. A state past the centre has $\Theta<0$ and $\lvert z\rvert<1$ still; it is on the diameter on the other side, not beyond the boundary. The bound is crossed by no path, and no sign of $\Theta$ crosses it.
 
@@ -151,15 +151,15 @@ That is the third law in the form the rapidity gives it. Not "zero temperature i
 
 | thermal | kinematic |
 | --- | --- |
-| $\Theta=\beta\lvert\vec h_\Psi\rvert$ | rapidity $\theta_{\mathrm{bst}}$ of the boost; $\beta$ is the inverse temperature, a length |
-| $r=\tanh\Theta$ | $v=\tanh\theta$ |
+| $\Theta=\beta\lvert\vec h_\Psi\rvert$ | rapidity $\theta_{\mathrm{rap}}$ of the boost; $\beta$ is the inverse temperature, a length |
+| $r=\tanh\Theta$ | $v=\tanh\theta_{\mathrm{rap}}$ |
 | $T=\lvert\vec h_\Psi\rvert/\Theta$ | the reciprocal of the rapidity; no kinematic image |
 | the maximally mixed state | the rest frame |
 | the pure state | the light-like value |
 | $T=0$ | $v=1$ |
 | a thermal contact | a boost |
 | $\dfrac{1}{T}=\dfrac{1}{T_1}+\dfrac{1}{T_2}$ | $v=\dfrac{v_1+v_2}{1+v_1v_2}$ |
-| $S$, $C$ are functions of $\Theta$ alone | $\gamma=\cosh\theta$ is a function of $\theta$ alone |
+| $S$, $C$ are functions of $\Theta$ alone | $\gamma=\cosh\theta_{\mathrm{rap}}$ is a function of $\theta_{\mathrm{rap}}$ alone |
 | $\Theta\to\infty$ | $\theta\to\infty$ |
 
 The dictionary is a correspondence of parameters, and it stops where the analogy stops. The thermal family has no second spatial direction, so there is no Wigner angle; the kinematic group has three, and the companion's gyration has no thermal counterpart in this article. The entries that are exact are exact; the entries that are analogies — the rest frame, the light-like value — name the two ends of one segment and are not identities of objects.

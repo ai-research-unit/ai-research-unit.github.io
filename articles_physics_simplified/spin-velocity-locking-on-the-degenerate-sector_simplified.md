@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/spin-velocity-locking-on-the-degenerate-sector.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** On the spectrally degenerate sector ($B^{2}=0$ with $N\neq0$) the fluid's speed is a function of its spin angle and nothing else — $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon=\pm1$, so a field that fixes its spin angle has no freedom left in its rapidity — and the lock is not a choice but the condition that the element be spectrally degenerate, its sharpest consequence being that the fully helical state sits at a Lorentz factor of exactly three.
+**Claim.** On the spectrally degenerate sector ($B^{2}=0$ with $N\neq0$) the fluid's speed is a function of its spin angle and nothing else — $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon=\pm1$, so a field that fixes its spin angle has no freedom left in its rapidity — and the lock is not a choice but the condition that the element be spectrally degenerate, its sharpest consequence being that the fully helical state sits at a Lorentz factor of exactly three.
 
 **The potency name.** The sector is the **scaled unipotent** class, on its scalar face and on its Jordan face alike.
 
@@ -27,7 +27,7 @@ Six real parameters, of which scale and phase use no motion, leave four for the 
 
 ### 2. The lemma and the theorem
 
-With $c_b=\cosh\frac{\theta_{\mathrm{bst}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{bst}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{rot}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{rot}}}{2}$:
+With $c_b=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{rot}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{rot}}}{2}$:
 
 $$
 \frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a,\qquad \lvert\varepsilon\rvert^{2}=c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2},
@@ -113,7 +113,7 @@ with the branch's sign, so the velocity's transport is tied to the spin's — bu
 
 ## One-Sentence Version
 
-In biquaternion form spectral degeneracy ties the rapidity to the spin angle by $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$, so a sector field's speed, Lorentz factor and helicity are all functions of its spin angle, maximal helicity occurring at $\gamma=3$.
+In biquaternion form spectral degeneracy ties the rapidity to the spin angle by $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$, so a sector field's speed, Lorentz factor and helicity are all functions of its spin angle, maximal helicity occurring at $\gamma=3$.
 
 ## What This Simplification Omits
 

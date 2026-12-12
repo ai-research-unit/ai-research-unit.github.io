@@ -1,0 +1,410 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/1760778
+
+
+
+On a general solution of the one-dimensional stationary Schrodinger equation
+
+Article · September 2007
+Source: arXiv
+
+
+
+
+CITATIONS                                                                                                  READS
+
+0                                                                                                          45
+
+
+1 author:
+
+                Vladislav V Kravchenko
+                Center for Research and Advanced Studies of the National Polytechnic Institute
+                141 PUBLICATIONS 1,603 CITATIONS
+
+                  SEE PROFILE
+
+
+
+
+Some of the authors of this publication are also working on these related projects:
+
+
+                         DETERMINATION OF A LINEAR DIFFERENTIAL EQUATION ON HALF–LINE AND ITS SPECTRAL DISTRIBUTION FUNCTION FROM THE OTHERS RELATED View project
+
+
+
+                         Spectral Parameter Power Series Method applied to the analysis of optical and photonic fibers View project
+
+
+
+
+ All content following this page was uploaded by Vladislav V Kravchenko on 22 June 2013.
+
+ The user has requested enhancement of the downloaded file.
+                                           On a general solution of the one-dimensional
+
+
+
+
+arXiv:0708.2491v2 [math-ph] 19 Sep 2007
+                                                 stationary Schrödinger equation
+                                                                  Vladislav V. Kravchenko
+                                              Department of Mathematics, CINVESTAV del IPN, Unidad Querétaro
+                                                   Libramiento Norponiente No. 2000, Fracc. Real de Juriquilla
+                                                              Queretaro, Qro. C.P. 76230 MEXICO
+                                                              e-mail: vkravchenko@qro.cinvestav.mx
+
+                                                                       February 1, 2008
+
+
+                                                                             Abstract
+                                                   The general solution of the one-dimensional stationary Schrödinger
+                                               equation in the form of a formal power series is considered. Its effi-
+                                               ciency for numerical analysis of initial value and boundary value prob-
+                                               lems is discussed.
+
+                                             Consider the equation
+
+                                                                        (pu′)′ + qu = ω 2 u                              (1)
+                                          where we suppose that p, q and u are complex-valued functions of an inde-
+                                          pendent real variable x ∈ [0, a], ω is an arbitrary complex number. p and
+                                          q are supposed to be such that there exists a solution g0 of the equation
+                                          (pg0′ )′ + qg0 = 0 on (0, a) such that g0 ∈ C 2 (0, a) together with 1/g0 are
+                                          bounded on [0, a] and p ∈ C 1 (0, a) is a bounded nonvanishing function on
+                                                             √
+                                          [0, a]. Denote g = pg0 . In [3] with the aid of pseudoanalytic function theory
+                                          [2] the following result was obtained.
+
+                                          Theorem 1 The general solution of (1) has the form
+
+                                                                         u = c1 u 1 + c2 u 2                             (2)
+
+                                                                                 1
+where c1 and c2 are arbitrary complex constants, u1 and u2 are defined as
+follows
+                      X∞                           ∞
+                                                   X
+                             ω n e (n)                ω n (n)
+           u 1 = g0             X      and u2 = g0       X            (3)
+                    even n=0
+                             n!                       n!
+                                                            odd n=1
+
+      e (n) and X (n) are introduced by the following recurrent equalities
+where X
+                              e (0) ≡ 1,
+                              X                X (0) ≡ 1,                    (4)
+
+and for n ∈ N,
+
+                   
+                     Zx
+                   
+                   
+                   
+                    n X e (n−1) (ξ)g 2(ξ)dξ                for an odd n
+                   
+                                    0
+           e (x) =
+           X (n)      0
+                                                                             (5)
+                     Zx
+                   
+                        e (n−1) (ξ)g −2(ξ)dξ
+                   
+                    n X                                    for an even n
+                   
+                   
+                              0
+                      
+                        Zx
+                      
+                      
+                      
+                       n X (n−1) (ξ)g −2(ξ)dξ          for an odd n
+                      
+                      
+          X (n) (x) =    0
+                         Zx                                                  (6)
+                      
+                      
+                      
+                       n X (n−1) (ξ)g02(ξ)dξ           for an even n
+                      
+                      
+                      
+                          0
+
+Another representation of the general solution of (1) as a formal power se-
+ries has been known since quite long ago (see [4, Theorem 1]) and used for
+studying qualitative properties of solutions. The parameter ω participated in
+that representation in a very complicated manner which made that form of a
+general solution too difficult to be used for quantitative analysis of spectral
+and boundary value problems. To the contrast, the solution (2), (3) is a
+power series with respect to ω which makes it really attractive for numerical
+solution of spectral, initial value and boundary value problems.
+    The required for (3) particular solution g0 can be constructed in a similar
+way. By analogy with theorem 1 the following result can be obtained.
+
+Theorem 2 Suppose that q ∈ C[0, a]. The general solution of the equation
+
+                                  d2 u(x)
+                          −               + q(x)u(x) = 0                     (7)
+                                   dx2
+                                           2
+on (0, a) has the form
+                                    u = c1 u 1 + c2 u 2                           (8)
+where c1 and c2 are arbitrary constants; u1 , u2 are defined as follows
+                       X∞     e (n)                       ∞
+                                                          X
+                              X                             X (n)
+                u1 =                       and       u2 =         .               (9)
+                     even n=0
+                               n!                            n!
+                                                             odd n=1
+
+    e (n) , X (n) are introduced by the following recurrent equalities
+and X
+                              e (0) ≡ 1,
+                              X                 X (0) ≡ 1,                      (10)
+
+and for n ∈ N,
+
+                         
+                           Zx
+                         
+                         
+                         
+                          n X e (n−1) (ξ)dξ              for an even n
+                         
+                         
+             e (n) (x) =
+             X              0
+                                                                                (11)
+                           Zx
+                         
+                              e (n−1) (ξ)q(ξ)dξ
+                         
+                          n X                            for an odd n
+                         
+                         
+                              0
+                         
+                           Zx
+                         
+                         
+                         
+                          n X (n−1) (ξ)q(ξ)dξ            for an even n
+                         
+                         
+             X (n) (x) =    0
+                            Zx                                                  (12)
+                         
+                         
+                         
+                          n X (n−1) (ξ)dξ                for an odd n
+                         
+                         
+                         
+                              0
+
+Proof. First of all let us verify that both series are uniformly convergent on
+the considered interval. For this purpose we notice that for an even n,
+                                    n/2                   n/2
+           e (x) ≤ max |q(x)|
+           X (n)                           n
+                                          x ≤ max |q(x)|          an .
+                          x∈[0,x]                         x∈[0,a]
+
+                                                                         |Xe (n) (x)|
+Thus, the members of the series in u1 can be estimated by constants:          n!
+                                                                                      ≤
+                  n/2 n
+(maxx∈[0,a]|q(x)|) a                                        n
+          n!
+                        for any x ∈ [0, a] and the series cn! converges where c =
+                     1/2
+ maxx∈[0,a] |q(x)|        a. Then by the Weierstrass theorem the series in u1 is
+uniformly convergent. The uniform convergence of the series in u2 (as well
+as of the series of derivatives) can be shown by analogy.
+
+                                            3
+                                  d         2
+   Now we can apply the operator dx 2 to each of the series. Note that for
+
+an even n > 0,
+
+                   d2 e (n)  d e (n−1)             e (n−2) .
+                     2
+                       X =n X          = (n − 1)nq X
+                  dx        dx
+Thus,
+                             X∞      e (n−2)       X∞     e (n)
+                d2                   X                    X
+                   u 1 = q                   = q                = qu1 .
+               dx2         even n=2
+                                    (n − 2)!     even n=0
+                                                           n!
+                                  2   (1)
+For an odd n > 1 (obviously, d dx
+                               X
+                                  2 = 0) we have
+
+                   d2 (n)    d
+                     2
+                       X = n X (n−1) = (n − 1)nqX (n−2) .
+                  dx        dx
+And consequently
+                             X∞                    X∞
+                d2                  X (n−2)              X (n)
+                   u 2 = q                   = q               = qu2 .
+               dx2         odd n=3
+                                   (n −  2)!     odd n=1
+                                                          n!
+
+   Thus, u1 and u2 are solutions of (7). Last step is to verify that their
+Wronskian is different from zero at least at one point. It is easy to see that
+the Wronskian has the form
+        ∞
+                    !     ∞
+                                     !      ∞
+                                                       !     ∞
+                                                                       !
+       X      e (n)
+              X          X     X (m)       X    Xe (n)      X    X (m)
+                                       −                                 .
+     even n=0
+               n!     even m=0
+                                m!                n!               m!
+                                                odd n=1         odd m=1
+
+
+At the point zero all X (m) and X  e (n) vanish except for X (0) and Xe (0) . Thus
+the Wronskian is equal to 1 at x = 0 and hence the functions u1 , u2 are
+linearly independent that finishes the proof.
+    This theorem in different, quite more difficult notations was known al-
+ready at the beginning of the last century (see [8]) and was also used for
+qualitative analysis of solutions of (7). Nevertheless here we want to empha-
+size the extreme usefulness of theorem 2 as well as of theorem 1 for numerical
+solution of initial value and boundary value problems for second-order lin-
+ear differential equations, which escaped attention of researchers working in
+numerical solution of ordinary differential equations. First of all, let us no-
+tice that in (8) c1 = u(0) and c2 = u′ (0). That is the representation of a
+general solution (8), (9) is very convenient for solving initial value problems.
+
+                                            4
+We remind that solution of boundary value problems for (7) reduces to solv-
+ing a couple of initial value problems (see, e.g., [6]), so this property of the
+representation (8), (9) is well suited for solving boundary value problems as
+well.
+     Moreover, note that very often, e.g., in electromagnetic theory (see, [7])
+it is necessary to solve the equation
+
+                               d2 u(x)
+                           −           + ω 2 q(x)u(x) = 0                      (13)
+                                dx2
+for different values of the complex constant ω 2. According to theorem 2 its
+general solution can be represented as follows
+                            X∞        e (n)        X∞
+                                   ω nX                  ω n−1 X (n)
+                   u = c1                   + c2
+                          even n=0
+                                      n!         odd n=1
+                                                             n!
+
+with X (n) and X  e (n) defined by (10)-(12). Thus, once X (n) and X     e (n) up to
+a certain order N are calculated, an approximate solution of (13) is just a
+polynomial in ω with calculated coefficients X (n) and X   e (n) . This observation
+is also valid in the case of the solution (2), (3) of equation (1). This property
+is very useful for numerical solution of corresponding spectral problems which
+then reduces to finding zeros of polynomials with respect to ω. In the present
+work we are more interested in studying the convergence and accuracy of the
+numerical method based on representations of the form (8), (9) in comparison
+with known standard algorithms.
+    An important feature of the representation (8), (9) is that it is well suited
+for symbolic calculations in principle in a general case. The coefficient q can
+be interpolated arbitrarily accurately by means of a polynomial or splines and
+then all integrations in (11) and (12) can be done symbolically in a package
+like Mathematica or Maple. In the present work we made use of Matlab 7 and
+compared our results with standard Matlab ODE solvers [1], [5], especially
+with ode45 which in the considered examples gave always better results than
+other similar programs.
+    Consider the following initial value problem for (7): q ≡ −c2 , u(0) = 1,
+  ′
+u (0) = −1 on the interval (0, 1). For c = 1 the absolute error of the result
+calculated by ode45 (with an optimal tolerance chosen) was of order 10−9
+and the relative error was of order 10−6 meanwhile the absolute error of the
+result calculated with the aid of theorem 2 with N (the number of formal
+
+                                           5
+powers in the truncated series (9)) from 55 to 58 was of order 10−16 and the
+relative error was of order 10−14 . Taking c = 10 under the same conditions
+the absolute and the relative errors of ode45 were of order 10−6 and 10−5
+respectively meanwhile our algorithm based on theorem 2 gave values of
+order 10−12 in both cases.
+    For the initial value problem: q ≡ c2 , u(0) = 1, u′(0) = −1 on the interval
+(0, 1) in the case c = 1 the absolute and the relative errors of ode45 were of
+order 10−8 meanwhile in our method this value was of order 10−15 already
+for N = 50. For c = 10 the absolute and the relative errors of ode45 were of
+order 10−3 and 10−7 respectively and in the case of our method these values
+were of order 10−11 and 10−14 for N = 50.
+    Consider another example. Let q(x) = c2 x2 + c. In this case the general
+solution of (7) has the form
+                                              Z x         
+                               cx2 /2               −ct2
+                       u(x) = e        c1 + c2     e     dt .
+                                             0
+
+Take the same initial conditions as before, u(0) = 1, u′ (0) = −1. Then
+meanwhile for c = 1 the absolute and the relative error of ode45 was of order
+10−8 and for c = 30 the absolute error was 0.28 and the relative error was of
+order 10−6 , our algorithm (N = 58) gave the absolute and relative errors of
+order 10−15 for c = 1 and the absolute and relative errors of order 10−9 and
+10−15 respectively for c = 30. All calculations were performed on a usual PC
+with the aid of Matlab 7.
+    The results of our numerical experiments show that in fact theorem 1
+and theorem 2 offer a new powerful method for numerical solution of initial
+value and boundary value problems for linear ordinary differential second-
+order equations. Numerical calculation of integrals involved in (5), (6) and
+in (11), (12) does not represent any considerable difficulty and can be done
+with a remarkable accuracy.
+
+
+
+References
+[1] Ashino R, Nagase M and Vaillancourt R 2000 Behind and beyond the
+    Matlab ODE suite. Computers and Mathematics with Applications 40,
+    491-512.
+[2] Bers L 1952 Theory of pseudo-analytic functions. New York University.
+
+                                       6
+                         [3] Kravchenko V V 2007 Solution of the equation (pu′ )′ + qu = ω 2 u by
+                             a solution of the equation (pu′0 )′ + qu0 = 0. Submitted, available from
+                             www.arxiv.org.
+
+                         [4] Pöschel J and Trubowitz E 1987 Inverse spectral theory. Boston: Aca-
+                             demic Press.
+
+                         [5] Shampine L and Reichelt M 1997 The Matlab ODE suite. SIAM J. Sci.
+                             Comput. 18, no. 1, 1-22.
+
+                         [6] Stanoyevitch A 2004 Introduction to Numerical Ordinary and Partial
+                             Differential Equations Using Matlab. Wiley-Interscience.
+
+                         [7] Wait J R 1996 Electromagnetic waves in stratified media. New York:
+                             IEEE Press.
+
+                         [8] Weyl H 1910 Über gewöhnliche Differentialgleichungen mit Singularitäten
+                             und die zugehörigen Entwicklungen willkürlicher Funktionen. (German)
+                             Math. Ann. 68, no. 2, 220–269.
+
+
+
+
+                                                               7
+
+
+
+
+View publication stats
+

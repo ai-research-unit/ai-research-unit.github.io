@@ -5,7 +5,7 @@
 
 **Claim.** The claim that the complexification defining $\mathbb{B}$ makes the material sector $\mathbb{B}_{\Phi}$ and the informational sector $\mathbb{B}_{\Psi}$ behave as two oscillators is not realised: both of a mode's quadratures are observables in $\mathbb{B}_{\Psi}$, and the canonical relation $[\tilde H_{\Psi,1},\tilde H_{\Psi,2}]=i\frac{1}{2\pi}e_t$ has no solution in $\mathbb{B}_{\Psi}$ — what the algebra does carry is the two-level truncation, together with a structural account of where the sectors genuinely enter.
 
-**Symbols:** $a_{\mathrm{fop}}$, $a_{\mathrm{fop}}^{\dagger}$ the ladder operators; $\tilde Q_1=\frac{a+a^{\dagger}}{\sqrt2}$, $\tilde Q_2=\frac{a-a^{\dagger}}{i\sqrt2}$ the Hermitian quadratures; $\tilde H_\Psi$ the energy; $\tilde Q_{\mathrm{osc},1}$, $\tilde Q_{\mathrm{osc},2}$ the squeeze generators; $\tilde Q_{\mathrm{osc},3}=a^{\dagger}a+\frac12$ the number; $h_{t}$, $\vec h_\Psi$ the scalar and vector parts; $\theta_{\mathrm{bst}}$ the rapidity; $i$ the central scalar imaginary.
+**Symbols:** $a_{\mathrm{fop}}$, $a_{\mathrm{fop}}^{\dagger}$ the ladder operators; $\tilde Q_1=\frac{a+a^{\dagger}}{\sqrt2}$, $\tilde Q_2=\frac{a-a^{\dagger}}{i\sqrt2}$ the Hermitian quadratures; $\tilde H_\Psi$ the energy; $\tilde Q_{\mathrm{osc},1}$, $\tilde Q_{\mathrm{osc},2}$ the squeeze generators; $\tilde Q_{\mathrm{osc},3}=a^{\dagger}a+\frac12$ the number; $h_{t}$, $\vec h_\Psi$ the scalar and vector parts; $\theta_{\mathrm{rap}}$ the rapidity; $i$ the central scalar imaginary.
 
 ## The Load-Bearing Ideas
 

@@ -331,9 +331,9 @@ $$
 is a symmetry of the action. The Noether charges are the momentum conjugate to $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and the energy conjugate to $r'_t$; computing the first from the Lagrangian,
 
 $$
-\vec p = \frac{\partial \mathrm{Lag}}{\partial\vec v} = \gamma m\vec v,
+\vec p = \frac{\partial \mathrm{Lag}}{\partial\vec v} = m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
-E = \vec p\cdot\vec v - \mathrm{Lag} = \gamma m,
+E = \vec p\cdot\vec v - \mathrm{Lag} = m\cosh\theta_{\mathrm{rap}},
 $$
 
 and combining them into the four-momentum,
@@ -343,7 +343,7 @@ $$
 \qquad (\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)).
 $$
 
-The mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$ follows, since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-E^2+\vec p_\Phi^{\,2}$ and $E^2=\vec p^{\,2}+m^2$. Translation invariance is thus the symmetry whose Noether charge is the four-momentum; the four-momentum is conserved for a free particle, $d\tilde{P}_{\Phi}/d\tau = 0$, because $\mathrm{Lag}$ has no explicit $\tilde{Q}$-dependence. As an independent check, a particle with the momentum in units of $m$ and the energy in units of $m$, $\vec p = (0.6,0,0)$ and $E = \sqrt{1.36}$ was boosted by the rotor $\tilde U = \cosh(\theta_{\mathrm{bst}}/2) + i\sinh(\theta_{\mathrm{bst}}/2)\vec e_x$ with $\theta_{\mathrm{bst}} = 1.2$, the conjugation being $\tilde U\tilde P_{\Phi}\tilde U^{*}$: the result is $E' = 1.206$ and $p'_x = -0.674$, which are the component formulas $E'=\cosh\theta_{\mathrm{bst}}\,E-\sinh\theta_{\mathrm{bst}}\,p_x$ and $p'_x=\cosh\theta_{\mathrm{bst}}\,p_x-\sinh\theta_{\mathrm{bst}}\,E$, and the biquaternion norm is $-1$ in both frames, confirming that the Noether charge transforms as a four-vector.
+The mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$ follows, since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-E^2+\vec p_\Phi^{\,2}$ and $E^2=\vec p^{\,2}+m^2$. Translation invariance is thus the symmetry whose Noether charge is the four-momentum; the four-momentum is conserved for a free particle, $d\tilde{P}_{\Phi}/d\tau = 0$, because $\mathrm{Lag}$ has no explicit $\tilde{Q}$-dependence. As an independent check, a particle with the momentum in units of $m$ and the energy in units of $m$, $\vec p = (0.6,0,0)$ and $E = \sqrt{1.36}$ was boosted by the rotor $\tilde U = \cosh(\theta_{\mathrm{rap}}/2) + i\sinh(\theta_{\mathrm{rap}}/2)\vec e_x$ with $\theta_{\mathrm{rap}} = 1.2$, the conjugation being $\tilde U\tilde P_{\Phi}\tilde U^{*}$: the result is $E' = 1.206$ and $p'_x = -0.674$, which are the component formulas $E'=\cosh\theta_{\mathrm{rap}}\,E-\sinh\theta_{\mathrm{rap}}\,p_x$ and $p'_x=\cosh\theta_{\mathrm{rap}}\,p_x-\sinh\theta_{\mathrm{rap}}\,E$, and the biquaternion norm is $-1$ in both frames, confirming that the Noether charge transforms as a four-vector.
 
 ### The Conservation Law for a System, Stated Correctly
 
@@ -565,7 +565,7 @@ For a **spacetime** symmetry, translation invariance gives the four-momentum
 
 $$
 \tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\frac{E}{c}e_t + \vec p_\Phi,
-\qquad E = \gamma m,\quad \vec p_\Phi = \gamma m\vec v,
+\qquad E = m\cosh\theta_{\mathrm{rap}},\quad \vec p_\Phi = m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$
 
 as the Noether charge, conserved for a free particle. The conservation law for a system is the vanishing of the **coordinate**-time derivative of the total, $d\tilde{P}_{\Phi,\mathrm{tot}}/dt' = c\,d\tilde{P}_{\Phi,\mathrm{tot}}/dr'_t = 0$; the parent's proper-time four-force cannot be summed across bodies, and the correct form is $\sum_a\tilde{\mathcal F}_{\mathrm{frc},a}/(c\gamma_a) = 0$, or the integrated $\sum_{\mathrm{in}}\tilde{P}_{\Phi} = \sum_{\mathrm{out}}\tilde{P}_{\Phi}$. A translation acts on a plane wave by the central unit-modulus phase $\exp(-i\theta_{\mathrm{pwp}})$, with $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec R_0-\omega r'_{t,0}/c$.

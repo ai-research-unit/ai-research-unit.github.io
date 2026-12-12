@@ -1,0 +1,935 @@
+Journal of Modern Physics, 2017, 8, 1043-1052
+http://www.scirp.org/journal/jmp
+ISSN Online: 2153-120X
+ISSN Print: 2153-1196
+
+Relativistic Formulae for the Biquaternionic
+Model of Electro-Gravimagnetic Charges and
+Currents
+Lyudmila Alexeyeva
+Institute of Mathematics and Mathematical Modeling, Almaty, Kazakhstan
+
+How to cite this paper: Alexeyeva, L.
+(2017) Relativistic Formulae for the Biquaternionic Model of Electro-Gravimagnetic
+Charges and Currents. Journal of Modern
+Physics, 8, 1043-1052.
+https://doi.org/10.4236/jmp.2017.87066
+Received: May 3, 2017
+Accepted: June 11, 2017
+Published: June 14, 2017
+Copyright © 2017 by author and
+Scientific Research Publishing Inc.
+This work is licensed under the Creative
+Commons Attribution International
+License (CC BY 4.0).
+http://creativecommons.org/licenses/by/4.0/
+Open Access
+
+Abstract
+Here the biquaternionic model of electro-gravimagnetic field (EGM-field) has
+been considered, which describes the change of EGM-fields, charges and currents in their interaction. The invariance of these equations with respect to the
+group of Poincare-Lorentz transformations has been proved. The relativistic
+formulae of transformation for density of electric and gravity-magnetic
+charges and currents, active power and forces have been obtained.
+
+Keywords
+Electro-Gravimagnetic Field, Electric Charge, Gravimagnetic Charge, Current,
+Poincare-Lorentz Transformation, Relativistic Formula
+
+1. Introduction
+The mathematical representation of physical processes in various media is always connected with the choice of the coordinate system. For example, the
+coordinates of vectors, gradients, and rotors of physical fields change by transfer
+from one coordinate system to another. Therefore, in the construction of mathematical models of physical processes, in addition to the various equations and
+relationships which connect their physical characteristics in some coordinate
+system, the laws of transformation of these quantities and relations must be determined when passing from one coordinate system to another.
+The most common one is the Cartesian coordinate system. Since its choice in
+Euclidean space is quite arbitrary both with respect to the origin of coordinates
+and with respect to the orientation of its base frames, therefore, for any mathematical model it is necessary to determine the transformation formulas of all relations and magnitudes for orthogonal group of coordinate transformations and
+
+DOI: 10.4236/jmp.2017.87066 June 14, 2017
+
+L. A. Alexeyeva
+
+for frame shift. It is well known that the equations of motion of homogeneous
+media in Newtonian mechanics are invariant with respect to these transformations and Galilean transformations in coordinate systems moving relative to
+each other at a constant speed in a fixed direction. For isotropic media, the equations of motion even retain their form, for anisotropic media they are transformed in accordance with the rules of tensor analysis.
+However in dynamics of electromagnetic media these properties don’t remain.
+In particular, H.A. Lorentz proved that Maxwell equations are not invariant
+under Galilean transformation, and he constructed the linear transformation
+keeping their invariance in Minkowski space [1]. This transformation began to
+be called Lorentz’s transformation, and transformation formulae (relativistic
+
+formulae) have formed the basis of the relativity theory of A. Einstein. Poincare,
+investigating Maxwell’s equations, constructed the group of linear transformations keeping their invariance in Minkowski space [2]. They represent superposition of orthogonal transformations and Lorentz’s transformation.
+In the real work the biquaternionic model is considered, which is earlier offered by the author for electro-gravimagnetic (EGM) fields, charges and currents, and their invariance relative to the group of Poincare-Lorentz transformations on Minkowski space is investigated.
+In the papers [3] [4] the biquaternionic model of electro-gravimagnetic
+(EGM) field has been considered which is designated as biquaternionic A-field.
+For this the Hamilton form of Maxwell’s equations has been used [5] and its quaternionic record [6]. Based on the hypothesis of a magnetic charge, it’s carried
+out field complexification with the introduction of the gravimagnetic density to
+the Maxwell equations. The closed system of equations of EGM-charges and
+currents interaction has been constructed, which is the field analogue of the
+three famous Newton’s laws for mechanics of material points.
+Here we prove an invariance of these equations with respect to Poincare-Lorentz transformation. We obtain the relativistic formulas for the densities of
+electric and gravimagnetic charges and currents, active power and forces by their
+interaction. At first we give some definitions of differential algebra of biquaternions, for not to refer the reader to other author’s works to read this article.
+Then we consider how biquaternionic differential operators-mutual bigradients
+are changing by these transformations. After that we’ll consider equations of
+EGM-charge and current transformation under action of external EGM-field
+and construct relativistic formulas for all introduced values.
+
+2. Biquaternions in the Minkowski space Some Definitions
+and Designations
+We consider the linear functional space of biquaternions F=
+
+f + F , where f
+is complex function , F is complex vector-function on Minkowski space M .
+It is linear space:
+aF + bG = a ( f + F ) + b ( g + G ) = ( af + bg ) + ( aF + bG )
+with the known operation of quaternionic multiplication
+
+1044
+
+(1.1)
+
+L. A. Alexeyeva
+
+F  G = ( f + F )  ( g + G ) = ( fg − ( F , G ) ) + ( fG + gF + [ F , G ])
+
+(1.2)
+
+3
+
+Here scalar product ( F , G ) = ∑ Fk Gk , vector product
+k =1
+
+3
+
+3
+
+k ,l , j =1
+
+j =1
+
+[ F , G ] = ∑ ε klj Fk Gl e j , ε klj is Leavy-Chivitta symbol, x = ∑ x j e j . We use the
+following notations.
+
+F −= f − F ,
+=
+F −1 F −
+
+( f + ( F , F ))
+2
+
+when it exists.
+
+Complex conjugate Bq. to F is
+F=
+
+f + F,
+
+where the bar over symbol denotes the complex conjugate number.
+
+Unitary Bq F if F 
+=
+F F
+=
+F 1 .
+Conjugate Bq. F*= f − F . If F* = F , then F is self-conjugated Bq.
+Scalar production of biquaternions is the bilinear operation
+=
+( F1 , F2
+)
+
+f1 f 2 + ( F1 , F2 )
+
+The norm of F is
+F=
+
+( F, F ) =
+
+f ⋅ f + (F, F ) =
+
+2
+
+2
+
+f + F .
+
+The pseudo norm of F is
+F =
+
+f ⋅ f − (F, F ) =
+
+2
+
+2
+
+f − F .
+
+We use biquaternionic differential operators which are named mutual bigra-
+
+dients:
+∇ + =∂τ + i∇, ∇ − =∂τ − i∇,
+
+∇ ± F =( ∂τ ± i∇ )  ( f + F ) =∂τ f ∓ i ( ∇, F ) + ∂τ F ± i∇f ± i [∇, F ]
+↔ ∇ ± F = ( ∂τ f ∓ i div F ) + ( ∂τ F ± i grad f ± i rot F )
+Here ∇ = grad = ( ∂1 , ∂ 2 , ∂ 3 ) . Their superposition has the useful property:
+3
+∂2
+∂2
+∇ −  ∇ + =∇ +  ∇ − = 2 − ∑ 2 =,
+∂τ
+j =1 ∂x j
+
+(1.3)
+
+where  is classic wave operator (d’alambertian).
+
+3. The Poincare-Lorentz Transformation on M
+We can quaternize Minkowski space if to enter complex conjugate Bqs:
+=
++ ix, Z τ
+=
+− ix.
+Z τ
+
+They are self-conjugated:
+
+=
+Z Z* ,
+=
+Z Z*
+and
+1045
+
+L. A. Alexeyeva
+
+=
+Z
+
+=
+Z
+
+( Z, Z ) ,
+
+2
+
+Z=
+
+2
+
+(3.1)
+
+Z = ZZ
+
+If to enter the Bqs
+
+U (θ , e ) ch
+=
+θ + ieshθ , U (θ , e ) ch
+=
+θ − ieshθ ,
+
+e 1
+=
+
+U  U = U  U = ch 2θ − sh 2θ = 1
+=
+U U* ,
+=
+U U*
+then we have the biquaternionic form of Lorentz transformation
+
+=
+=
+Z′ U  Z 
+U* , Z U  Z′  U* .
+
+(3.2)
+
+This implies
+
+=
+=
++ τ esh2θ + 2e ( e, x ) sh 2θ
+τ′ τ
+ch2θ + ( e, x ) sh2θ , x′ x
+
+(3.3)
+
+=
+=
+− τ ′esh2θ + 2e ( e, x′ ) sh 2θ
+τ τ′
+ch2θ − ( e, x′ ) sh2θ , x x′
+If to denote
+=
+ch2θ
+
+1
+=
+,
+sh2θ
+1 − v2
+
+v
+1 − v2
+
+,
+
+(3.4)
+
+v <1
+
+then we have well known formulas of
+
+Lorentz transformation:
+e ( e, x ) + vτ
+τ + v ( e, x )
+x − e ( e, x ) ) +
+=
+τ′ =
+, x′ (
+1 − v2
+
+(3.5)
+
+1 − v2
+
+e ( e, x′ ) − vτ ′
+τ ′ − v ( e, x )
+x′ − e ( e, x ) ) +
+=
+τ=
+, x (
+,
+1 − v2
+
+1 − v2
+
+which corresponds to the motion of the system in the direction of the vector e
+with a dimensionless velocity v < 1 .
+The pseudo norm is preserved as
+2
+
+=
+Z′
+UZU
+=
+UZU
+
+Z
+
+2
+
+Similarly, with the help of conjugated biquaternions
+
+W (φ , e ) =cos φ − e sin φ =U ( iφ , e ) , W* (φ , e ) =cos φ + e sin φ ,
+
+e =1,
+
+W
+W* W* 
+W 1,
+=
+=
+
+we can write a group of orthogonal transformations on the vector part of Z :
+
+=
+Z′ W  Z 
+=
+W * , Z W *  Z′  W
+
+(3.6)
+
+This implies
+
+τ ′ =τ , x′ =sin ( 2φ ) [ x, e] + cos ( 2φ ) ( x − e ( e, x ) ) + e ( e, x )
+=
+x −
+=
+τ τ ′,
+sin ( 2φ ) [ x′, e ] + cos ( 2φ ) ( x′ − e ( e, x′ ) ) + e ( e, x′ )
+
+It is the turn of R 3 around the vector e at the angle 2φ . The time τ
+does not change. This transformation preserves the norm and the pseudo-norm
+
+Z.
+Lemma1. Poincare-Lorentz transformation on M has the form:
+
+1046
+
+L. A. Alexeyeva
+
+( )
+
+=
+Z′ L  Z 
+=
+L* , Z L−  Z′  L*
+
+−
+
+(3.7)
+
+It is equal to
+=
+τ ′ τ ch2θ + ( e, x ) sh2θ ,
+x′ τ esh2θ + e( e, x ) ch2θ + ( x − e ( e, x ) ) cos 2φ + [ x, e ] sin 2φ ;
+=
+=
+τ τ ′ch2θ − ( e, x′ ) sh2θ ,
+
+(3.8)
+
+x=
+−τ ′esh2θ + e( e, x′ ) ch2θ + ( x′ − e( e, x′ ) ) cos 2φ − [ x′, e ] sin 2φ
+
+and
+=
+L 1.
+( ) (L ) 
+−
+
+*
+L
+=
+L− L− 
+=
+L 1, L*  L
+=
+
+* −
+
+Proof. By use of associativity of biquaternionic product we have
+Z′ = L  Z  L*
+
+( )
+
+( )
+
+−
+
+*
+=
+⇒ Z L−  L  Z  L
+=
+ L*
+L−  Z′  L*
+
+−
+
+After calculating the scalar and vector part we obtain (3.8). Here the unit vector e determines the direction of motion of the new coordinate system, and
+other parameters define the speed of motion and the angle of rotation, as has
+been shown above.
+
+4. Biquaternionic Representation of EGM-Field
+Characteristics
+For EGM-field description we entered next biquaternions [3] [5]:
+
+EGM-potential Φ= iφ − Φ
+EGM-intensity A
+= iα + A
+− (iρ + J )
+Charge-current Θ =
+Energy-impulse of EGM-field
+=
+=
+=
++ iP
+Ξ 0.5
+A  A* 0.5
+( A, A) − 0.5 A, A  W
+
+Here A ( x,τ ) is the complex vector-function of intensities of EGM-field:
+
+=
+A
+
+ε E + i µH,
+
+where E , H are the electric and gravimagnetic field intensities, ε , µ are the
+constants of electrical conductivity and magnetic permeability. The potential
+part of the vector H describes the intensity of the gravitational field, and the
+vortex part defines the magnetic field.
+The charge density of the EGM-field ρ is expressed in terms of the electric
+charge density ρ E and the gravymagnetic mass density ρ H :
+
+=
+ρ div
+=
+A ρE
+
+ε − iρ H
+
+µ
+
+(4.1)
+
+Electro-gravimagnetic current J is expressed in terms of the electric current
+density ( j E ) and it gravymagnetic current density ( j H ):
+=
+J
+
+µ jE − i ε jH
+
+(4.2)
+
+The equation of EGM field has the form
+1047
+
+L. A. Alexeyeva
+
+Maxwell equation
+∇+ A =
+Θ
+
+(4.3)
+
+It shows that the charge-current is physical appearance of the bigradient of
+
+EGM-intensity.
+If bigradient of EGM-intensity is equal to zero then there are not charges and
+currents. But EGM-intensity isn’t equal zero by this; it is the solution of homogeneous Equation (4.3) with zero right part.
+The equation of the EGM-field (4.3) allows to determine the charges and currents if the intensity is known. Vice versa, it gives possibility to find the field intensities as a solution of certain boundary-value problems by known charges and
+currents. That is they are a single system “field-substance-field”, mutually generating each other.
+The other biquaternions of the EGM-field are connected by the following relations
+
+A=
+∇ − Φ ⇒ Φ Θ
+=⇒ A =
+∇−Θ
+The Equation (4.3) is generalization of biquaternionic form of Maxwell equa-
+
+α 0, ρ
+=
+0 . In this case potential must to satisfy to the Lorentz
+tion for which=
+H
+gauge:
+
+∂τ ϕ = div Φ
+then α = 0 and
+
+ ( 0 + A ) = ∇ − Θ = −i ( ∂τ ρ + div J ) − grad ρ − ∂τ J + i rot J
+In this case from the scalar part of the last equation we obtain the
+
+Charge conservation law
+0
+∂τ ρ + divJ =
+
+(4.4)
+
+By this cause we name Eq. (4.3) the Maxwell equation.
+
+5. Poincare-Lorentz Transformation of Mutual Bigradients
+At first we define how the mutual complex gradients of the biquaternion are
+transformed under the Poincare-Lorentz transformations from Z= τ + ix to
+Z=′ τ ′ + ix′ .
+
+ ∂ ∂ ∂ 
+,
+,
+In the new coordinates system ∇′ =
+
+ ∂x1′ ∂x2′ ∂x3′ 
+Lemma 5.1. If
+Z′ = L  Z  L*
+
+then
+
+∂
+ ∂
+
+′  L  
+=
+± i∇   L*
+ ′ ± i∇
+ ∂τ
+
+ ∂τ
+
+−
+ ∂
+
+ ∂
+
+=
+±i
+∇  L−  
+± i∇′   L*
+
+ ∂τ
+
+ ∂τ ′
+
+
+( )
+
+Proof. Using the differentiation rules according to (3.8), we have
+1048
+
+(5.1)
+
+L. A. Alexeyeva
+
+∂=
+ch2θ ∂τ + sh2θ ( e, ∇ ) ,
+τ′
+
+=
+∇′ esh2θ ∂τ + ( e, ∇ ) ch2θ − sin 2φ [ e, ∇ ] + ( ∇ − e( e, ∇ ) cos 2φ ) ;
+∂=
+ch2θ ∂τ ′ − sh2θ ( e, ∇′ ) ,
+τ
+
+(5.2)
+
+∇ = −esh2θ ∂τ ′ + ( e, ∇′ ) ch2θ + sin 2φ [ e, ∇′] + ( ∇′ − e( e, ∇′ ) cos 2φ ) .
+These relations coincide with (3.8) upon replacement τ ′ → ∂τ , x′ → ∇ , which
+corresponds to the first formula (5.1). The second formula of the lemma is
+proved similarly.
+
+6. Charges-Currents Interaction Equations
+To describe the interaction between two systems of charges and currents Θ, Θ′
+we introduced in [4] [7] the biquaternions of
+
+Power-force
+F = M − iF = A′  Θ = (α ′ρ − ( A′, J ) ) + ( i ρ A′ − iα ′J + [ A′, J ])
+F′ = M ′ − iF ′ = A  Θ′ = (αρ ′ − ( A, J ′ ) ) + ( i ρ ′ A − iα J ′ + [ A, J ′])
+Vector parts of these Bqs describe the forces of external EGM-field. Scalar
+parts describe the power of these forces.
+Changing the charge-currents under the influence of the electro-gravimagnetic field of other charges and currents is described by the following system:
+
+Law of charges-currents interactions
+−
+−
+κ∇
+=
+Θ A′  Θ, κ∇
+=
+Θ′ A  Θ′,
+
+A′  Θ = − A  Θ′
+∇ + A = Θ, ∇ + A′ = Θ′.
+Here the constant κ is introduced by cause the physical dimension of left
+and right part.
+Two first equations correspond to the second Newton’s law, second one - to
+the third Newton’s law (the action is equal to the contraction). Together with the
+last Maxwell equations for A-fields, they give the closed system of differential
+equations for the determination of charge-currents transformation by their interaction.
+We note that in the case of absence of external fields ( A′ = 0 ) we have from
+here:
+
+Free Θ -field equations
+∇ − Θ = 0, ∇ + A = Θ.
+
+(6.1)
+
+This system gives possibility to construct charges, currents and intensities of
+free EGM-fields (see [3]).
+
+7. Relativistic Formulas for Charges and Currents
+The invariance of the quaternionic forms of Maxwell equations with respect to
+the group of Poincare-Lorentz transformations has been well known [7] [8] [9].
+We’ll show that the equations of charge-current transformation are invariant
+1049
+
+L. A. Alexeyeva
+
+under these transform and obtain relativistic formulas for all physical values in
+these equations.
+Theorm 7.1. After Poincare-Lorentz transformation on M, the Θ -transfor-
+
+mation equation retains the form:
+ ∂
+
+− i∇′  Θ′ =F′
+′
+∂
+τ
+
+
+
+κ
+
+(7.1)
+
+where
+
+=
+Θ′ L•−  Θ 
+=
+L− , F′ L  F  L*
+Proof. Following Lemma 4.1, using the associativity of the product, we obtain
+these formulae:
+
+( L  ∇′  L ) Θ = L  ∇′ ( L  Θ ) = F
+⇒ ∇′ ( L  Θ
+=
+=
+) L  F ⇒ ∇′ ( L  Θ  L
+) LFL
+∇−Θ =
+
+−
+
+−
+
+−
+
+∗−
+
+−
+
+∗−
+
+−
+
+−
+
+∗−
+
+*
+
+∗−
+
+*
+
+F′ by analogy Z′ (3.7) by use (4.1) we get
+
+M ′ Mch2θ − ( e, F ) sh2θ ,
+=
+F′ =
+− Mesh2θ + e ( e, F ) ch2θ + ( F − e ( e, F ) ) cos 2φ + [ F , e ] sin 2φ ;
+=
+M M ′ch2θ + ( e, F ) sh2θ ,
+
+(7.2)
+
+=
+F M ′esh2θ + e ( e, F ′ ) ch2θ + ( F ′ − e ( e, F ′ ) ) cos 2φ − [ F ′, e ] sin 2φ .
+If to calculate Θ′ by analogy Z′ (3.7) by use the property of complex conjugated values:
+L•−  ( i ρ + J )  L− = L  ( −i ρ + J )  L* = i ρ ′ + J ′
+⇒ ( −i ρ ′ + J ′=
+) L  ( −i ρ + J )  L*
+⇒ ρ ′ + iJ ′ = L  ( ρ + iJ )  L*
+
+we get by use (7.1)
+
+ρ ′ ρ ch2θ + ( e, J ) sh2θ ,
+=
+
+(
+
+)
+
+=′ ρ esh2θ + ( e, ( e, x ) ) ch2θ + J − e ( e, J ) cos 2φ +  J , e  sin 2φ ;
+J
+
+ρ ρ ′ch2θ − ( e, J ′ ) sh2θ ,
+=
+
+(
+
+)
+
+(
+
+)
+
+− ρ ′esh2θ + e, ( e, J ′ ) ch2θ + J ′ − e ( e, J ′ ) cos 2φ −  J ′, e  sin 2φ .
+J =
+
+=
+ρ ′ ρ ch2θ + ( e, J ) sh2θ ,
+=′ ρ esh2θ + ( e, ( e, J ) ) ch2θ + ( J − e ( e, J ) ) cos 2φ + [ J , e ] sin 2φ ;
+J
+=
+ρ ρ ′ch2θ − ( e, J ′ ) sh2θ ,
+− ρ ′esh2θ + ( e, ( e, J ′ ) ) ch2θ + ( J ′ − e ( e, J ′ ) ) cos 2φ − [ J ′, e ] sin 2φ .
+J=
+Defining the scalar and vector parts of the corresponding biquaternions, we
+obtain relations for charge and current densities and for power and force. The
+theorem has been proved.
+If L = W is an orthogonal transformation, then we obtain the usual recalculation of the coordinates of the vector part of biquaternions for orthogonal
+transformations. In this case, the scalar parts of the biquaternions (the charge
+1050
+
+L. A. Alexeyeva
+
+and mass density and the power of the acting electric and gravimagnetic forces)
+
+=
+M ′ M.
+ρ′ ρ,
+do not change:=
+If L = U is classic Lorentz transformation (3.2) then from this theorem, with
+allowance for (3.4), it follows the next.
+
+Relativistic formulae for charge and current:
+=
+ρ ′ ρ ch2θ + ( e, J ) sh2θ
+=
+J ′ ρ esh2θ + J + ( e, ( e, J ) ) ( ch2θ − 1)
+
+By use (3.5) we get
+
+Relativistic formulae for power and force:
+M′ =
+
+M − v ( e, F )
+1 − v2
+
+F′ F
+=
+− e( e, F ) +
+
+( e, F ) − vM e
+1 − v2
+
+We will write these relations separately for the real and imaginary components of charges and currents, taking into account the notations introduced in
+point 4. From the real part, we obtain the Lorentz transformation formulae for
+the densities of electric charge and electric current:
+Relativistic formulae for electric and gravimagnetic charge and current:
+
+ρ E c + v ( e, j E )
+,
+ρ ′E =
+c 1 − v2
+
+(
+
+)
+
+c ρ H + v e, j H
+H
+′
+ρ =
+,
+c 1 − v2
+
+(
+
+)
+
+E
+=
+− e e, j E +
+j ′E j
+
+(
+
+)
+
+(
+
+j H c ρ E + e, j E
+
+H
+j ′H j
+=
+− e e, j H +
+
+1 − v2
+
+(
+
+vc ρ H + e, j H
+1− v
+
+2
+
+)e
+
+)e
+
+We notice that in the formula of transformation of gravimagnetic mass density the first composed gives Einstein increasing in mass in mobile system of
+coordinates and tends to infinity by v → 1 . The second summand can it both to
+increase, and to reduce, depending on the direction of electric current. The vertical to e components of electric and gravimagnetic currents don’t change, but
+horizontal parts increase by v → 1 and also tend to infinity.
+
+8. Conclusion
+The field of EGM charges-currents in the absence of external fields is called free
+
+field. In article [3] the author constructed analytical solutions of Equation (6.1)
+of a free field for charges-currents (F = 0). Using these decisions in relativistic
+formulae, it’s possible to consider as the electric and gravimagnetic charges and
+currents will be transformed at these transformations. In articles [10] [11] the
+author obtained the analytical solutions of a biquaternionic form of the generalized Dirac’s equation which presents special cases of the equation of transformation of charges-currents in the stationary uniform external EGM-field. These
+decisions can also be used in relativistic formulae. Analyzing these expressions,
+it is possible to receive the curious conclusions that we offer the interested reader.
+
+1051
+
+L. A. Alexeyeva
+
+The purpose of this article is the proof of invariance of A-field equations concerning group of Poincare-Lorentz transformations and creation of relativistic
+formulae. It means mathematical justifiability of this model and its adequacy to
+the existing physical ideas about matter, space, time.
+
+References
+[1]
+
+Fyodorov, F.I. (1979) Group of Lorentz. Nauka, Moscow, 384 p.
+
+[2]
+
+Poincaré, A. (1973) Poincare about Dynamics of an Electron. In: The Principle of
+Relativity, a Collection of Works of Relativity Classics, Atomizdat, Moscow, 90-93,
+118-160.
+
+[3]
+
+Alexeyeva, L.A. (2016) Journal of Modern Physics, 7, 435-444.
+http://www.scirp.org/journal/jmp
+https://doi.org/10.4236/jmp.2016.75045
+
+[4]
+
+Alexeyeva, L.A. (2016) Journal of Modern Physics, 7, 1351-1358.
+http://www.scirp.org/journal/jmp
+https://doi.org/10.4236/jmp.2016.711121
+
+[5]
+
+Alexeyeva, L.A. (2003) Mathematical Journal, 4, 20-24.
+
+[6]
+
+Alexeyeva, L.A. (2003) Differential Equations, 6, 769-776.
+
+[7]
+
+Alexeyeva, L.A. (2012) Clifford Analysis, Clifford Algebras and Their Applications,
+7, 19-39.
+
+[8]
+
+Rastall, R. (1964) Review of Modern Physics, 36, 820-832.
+https://doi.org/10.1103/RevModPhys.36.820
+
+[9]
+
+Acevedo, M., Lopez-Bonilla, J. and Sanchez-Meraz, M. (2005) Apeiron, 12, 371.
+
+[10] Alexeyeva, L.A. (2011) Mathematical Journal, 1, 30-38.
+[11] Alexeyeva, L.A. (2015) Hypercomplex Number in Geometry and Physics, 2, 127134.
+
+Submit or recommend next manuscript to SCIRP and we will provide best
+service for you:
+Accepting pre-submission inquiries through Email, Facebook, LinkedIn, Twitter, etc.
+A wide selection of journals (inclusive of 9 subjects, more than 200 journals)
+Providing 24-hour high-quality service
+User-friendly online submission system
+Fair and swift peer-review system
+Efficient typesetting and proofreading procedure
+Display of the result of downloads and visits, as well as the number of cited articles
+Maximum dissemination of your research work
+
+Submit your manuscript at: http://papersubmission.scirp.org/
+Or contact jmp@scirp.org
+1052
+
+

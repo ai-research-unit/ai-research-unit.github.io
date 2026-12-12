@@ -1,0 +1,1585 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/288787226
+
+Biquaternion Relativity - Gravitation as an Effect of Spatial Varying Speed of
+Light
+Article · January 2011
+
+CITATIONS
+
+READS
+
+0
+
+467
+
+1 author:
+André Waser
+27 PUBLICATIONS 128 CITATIONS
+SEE PROFILE
+
+All content following this page was uploaded by André Waser on 30 December 2015.
+The user has requested enhancement of the downloaded file.
+
+Biquaternion Relativity Gravitation as an Effect of Spatial Varying Speed of Light
+André Waser CH-8840 Einsiedeln, Switzerland; waser.andre@bluewin.ch
+The biquaternion notation - or more precisely the semi-biquaternion notation - is applied to mechanics and special relativity. The Lorentz transformation as well as electromagnetic field transformations result from a pure multiplication with the biquaternion
+relative velocity. By a straight forward development of the biquaternion notation, it
+turns out that the biquaternion velocity plays a crucial role regarding the principle of
+equivalence. The total time derivation of the four-velocity delivers inertial as well as
+gravitational acceleration simultaneously. It our model, the cause of gravitation is a
+spatial varying speed of light.
+Issued: January 01, 2011
+
+1
+
+Introduction
+
+A Hamilton quaternion q [1] is an expansion of real numbers
+√
+by the Hamilton units i, j, k having the magnitude of −1
+and forming a four-number as
+
+The different brackets shall indicate that the two semi-biquaternions are not of identical structure. The multiplication of
+two biquaternions
+"
+
+!
+#
+ib0
+a0
+A =a+b =
++ ~
+i~a
+b
+
+q = q0 + iq1 + jq2 + kq3 ,
+whereas q0 ...q3 are real numbers. The Hamilton units constitute the associative but not commutative multiplications
+i2 = j2 = k2 = i jk = −1 ,
+i j = k jk = i ki = j ,
+i j = − ji jk = −k j ki = −ik .
+The real part of a quaternion is often called the scalar part
+while the other three imaginary parts are called a three-vector.
+Both together constitute a four vector:
+
+q = q0 , ~q ,
+
+!
+#
+x0
+iy0
+X = x+y =
++
+~y
+i~x
+"
+
+is
+
+
+
+
+a0 x0 − b0 y0 + ~a · ~x − ~b · ~y
+
+
+ +
+AX = 
+~
+~
+i a0 ~x + x0~a + b0~y + y0 b + ~a × ~y − b × ~x
+
+
+
+
+
+
+i a0 y0 + b0 x0 − ~a · ~y − ~b · ~x
+
+ .
+(1)
+~
+~
+a0~y + x0 b − b0 ~x − y0~a − ~a × ~x + b × ~y
+
+The biquaternion multiplication is not commutative but assowhere ~q = iq1 + jq2 + kq3 . Later Hamilton [2] presented the ciative. For the biquaternion scalar multiplication the Hamilbiquaternion as an extension of a quaternion by introducing ton units are not multiplied and thus
+complex numbers qn → qn + i pn , where i denotes the Gaussian
+
+
+imaginary unit.
+A · X = a0 x0 − ~a · ~x − b0 y0 − ~b · ~y .
+Q = q0 + i p0 + i (q1 + i p1 ) + j (q2 + i p2 ) + k (q3 + i p3 ) .
+Generally a biquaternion can be grouped into two four-vectors
+
+
+
+Q = q0 , i~q + i p0 , ~p = q + p .
+Both terms q and p shall be called semi-biquaternions. These
+two semi-biquaternions do not have the same structure. The
+first term is very suitable to cast translational physical fourquantities whereas the second may represent a complementary rotational four-quantity, if existing.
+For a more convenient readability a biquaternion can be
+written as the sum of a ’left’ and ’right’ semi-biquaternion as
+" !
+#
+q0
+i p0
+Q =q+ p =
++
+.
+~p
+i~q
+
+Thereof follows the magnitude of a biquaternion
+|Q| =
+
+p
+
+Q·Q =
+
+q
+
+
+a20 − ~a · ~a − b20 − ~b · ~b .
+
+(2)
+
+A special case is given when the second of the two semibiquaternions is set to zero. With b = 0 and ~y = 0, the multiplication of two biquaternions reduces to
+"
+!
+#
+a0 x0 + ~a · ~x
+0
+
+AX =
++
+.
+i a0 ~x + x0~a
+−~a × ~x
+The multiplication of a semi-biquaternion with an other one
+results almost in another semi-biquaternion, except of an additional cross product.
+
+André Waser, Biquaternion Relativity - Gravitation as an Effect of Spatial Varying Speed of Light
+
+1
+
+2
+
+Biquaternion Velocity
+
+With equation (6) follows
+
+We have shown some time ago that such semi-biquaternions
+can be applied well to electrodynamics [3]. In this paper we
+focus on mechanics, and especially on special relativity. We
+start with the position biquaternion representing an event in
+space-time
+" !
+#
+ct
+0
+X =
++
+(3)
+i~x
+0
+where the constant c is the speed of light. With
+" !
+#
+cdt
+0
+dX =
++
+id~x
+0
+
+r
+1−
+
+(8)
+
+This directly leads to the biquaternion coordinate transformation from S to S 0
+∗
+(9)
+X0 = XV0
+as well as the backward transformation
+(10)
+
+Explicitly the forward and backward transformations are
+#
+!
+" 0!
+#
+"
+0
+ct
+0
+ct − ~vc·~v
+ + ~x×~v
+(11)
+X0 = 0 +
+=γ
+i~x
+0
+i ~x − ~vt
+c
+#
+" !
+#
+" 0 ~v·~v !
+0
+ct
+0
+ct + c
+
+X =
++
+=γ
++ ~x0 ×~v . (12)
+i~x
+0
+i ~x0 + ~vt0
+− c
+
+~v · ~v
+= cdτ .
+c2
+
+follows the biquaternion velocity
+" !
+#
+dX
+c
+0
+V =
+=γ
++
+i~v
+0
+dτ
+
+dX · dX
+dX0 · dX0
+
+X = X0 V0
+
+and with the proper time interval dτ
+p
+d |X| = c2 (dt)2 − d~x · d~x = cdt
+
+V0 · V0 =
+
+Equation (11) and equation (12) reveal, that
+(4)
+
+~x × ~v = 0
+
+and
+
+~x0 × ~v = 0 .
+
+Above transformations are valid for the special case of collinear vectors ~xk~v and ~x0 k~v only. The general case is found
+1
+γ = q
+.
+by transforming this part of position vector X with a spatial
+2
+1 − cv2
+vector parallel to ~v and add the remaining part of X with a
+spatial vector orthogonal to ~v. With
+Independent of the magnitude of ~v, the magnitude of the bi"
+!
+#
+quaternion velocity is always c. Thus the unity biquaternion
+ct 
+0
+
+X
+=
++
+k
+velocity is
+0
+i ~xv·~v ~vv
+#
+" !
+1
+0
+0
+(5)
+V = γ ~v +
+0
+ic
+the general forward transformation is
+
+or
+∗
+∗
+X0 = X⊥ + Xk V0 = X − Xk 1 − V0 ,
+(13)
+dX
+V
+0
+=
+=V
+(6)
+d|X|
+|V|
+or explicitly
+The inverse of a unity biquaternion velocity is identical to
+
+
+
+
+#
+~v·~v
+its biconjugate, which in turn is again a unity biquaternion
+
+
+γ
+ct
+−
+
+0
+
+0
+c
+
+
+
+
+,
+X = 
++
+velocity
+0
+i ~x − (1 − γ) ~xv·~v ~vv − γ~vt 
+1
+0∗
+=V
+(7)
+V0
+whereas the general backward transformation is
+
+
+with
+!
+#
+"
+X = X0⊥ + X0k V0 = X0 − X0k 1 − V0 ,
+(14)
+1
+0
+0∗
++
+.
+V =γ
+0
+−i ~cv
+or explicitly
+
+
+
+
+3 Biquaternion Lorentz Transformation
+#
+
+
+γ ct + ~vc·~v
+  + 0 .
+X =   0
+S shall be the inertial system where an observer is at rest.
+0
+0
+i ~x − (1 + γ) ~xv·~v ~vv + γ~vt
+Another inertial system S0 shall move with constant velocity
+~v against S. The distance between two events in four-space is No new Lorentz transformation has been described above.
+invariant for both systems
+But it might be of some interest to see that the Lorentz transwith
+
+d|X| = d|X0 | .
+Also the square of these length elements is an invariant and
+therefore
+dX · dX = dX0 · dX0 = d2 |X| = d2 |X0 | .
+
+2
+
+formation can be described with a multiplication of the position biquaternion with the velocity biquaternion of relative
+movement. The component of the position biquaternion parallel to the velocity biquaternion is
+
+
+X · V0 V0 .
+
+André Waser, Biquaternion Relativity - Gravitation as an Effect of Spatial Varying Speed of Light
+
+Its Lorentz transformation is
+!
+
+
+~x · ~v
+∗
+.
+X · V0 V0 V0 = γ ct −
+c
+
+The electromagnetic fields follow from the differentiation of
+the potential fields. With the definition of the biquaternion
+differential operator
+
+"1 ∂ !
+#
+∂
+0
+The result has no spatial position vector at all and has a pure
+c
+∂t
+= ~ +
+.
+∇ ≡
+0
+∇
+timely character in all cases, i.e. independent of the direction
+∂X
+of the unprimed position biquaternion or of its spatial vector.
+Thus, for every observer in S, the direction of the time vec- follow the biquaternion electric and magnetic fields
+tor (scalar part) in any moving system S0 coincides with the
+ ! #
+  1 ∂ϕ
+~ ·A
+~ 
+ c c2 ∂t − ∇
+direction V0 of the relative four-velocity.
+ + 0 ,
+E = c∇A = 
+~
+~
+cB
+iE
+To find the addition law of two biquaternion velocities
+we denote the relative biquaternion velocity between two sys
+" !  1 ∂ϕ
+~ · A)
+~ 
+tems S and S0 as V, and the velocity of a moving body mea i( c2 ∂t − ∇
+0
+ ,
+
+0
+0
+B
+=
+−
+i
+∇A
+=
++
+
+~
+sured in S shall be denoted as U . The total biquaternion
+~
+iB
+− Ec
+velocity W measured in S is found by the backward transforwhere E = −icB. With the Lorentz gauge
+mation of U0 as
+#
+"
+#
+"
+0
+0
+c + ~uc·~v
+1 ∂ϕ ~ ~
+ + γu γv ~u0 ×~v
+W = U0 V0 = γu γv
+−∇·A =0
+0
+i ~u + ~v
+c2 ∂t
+c
+with
+
+1
+γu = q
+02
+1 − uc2
+
+γv = q
+
+and
+
+1
+1 − cv2
+
+.
+
+2
+
+Some calculation directly leads to the total velocity
+#
+" !
+0
+c
+W = γw
++ ~w×~v
+i~
+w
+− c
+with
+
+1
+
+γw = q
+2
+1 − wc2
+and the law of velocity addition known from Special Relativity
+~u0 + ~v
+~
+.
+w =
+0
+1 + ~uc2·~v
+Again, the magnitude of W is equal to the speed of light c.
+4
+
+(17)
+
+the biquaternion electric and magnetic fields without a scalar
+part are found
+" !
+#
+0
+0
+E = ~ + ~ ,
+(18)
+iE
+cB
+" !
+#
+0
+0
+B = ~ + E~ .
+(19)
+iB
+−c
+With the electric field biquaternion (18), the forward transformation is
+" !
+#
+0
+0
+E0 = ~ 0 + ~ 0
+iE
+B
+
+
+
+
+~v · ~
+ − 1c ~v · E~ 
+B 
+0∗
+
+
+
+
+
+(20)
+=EV = γ ~
+ + γ  E~  .
+i E + ~v × ~
+B
+−c
+Obviously this transformation is only applicable for
+
+Biquaternion Field Transformations
+
+~v · E~ = 0
+
+~ =0.
+and ~v · B
+
+The biquaternion electromagnetic potential
+"1 !
+#
+ϕ
+0
+c
+A ≡ ~ +
+0
+A
+
+Thus only the field components orthogonal to the spatial velocity vector are transformed, but not the collinear field com(15) ponents. With
+
+
+
+  0  
+0 
+
+
+Ek =  ~v·E~ ~v  + 
+is transformed exactly in the same way as the biquaternion
+0
+i v v
+position vector. For completeness, the forward transformation is
+ ϕ
+
+
+we find the general transformation for electromagnetic fields
+~ 
+~v·A
+
+
+0
+
+−
+
+0
+c 
+
+
+A = γ  c
++
+,
+
+
+~
+∗
+∗
+∗
+A×~v 
+~ − ϕ2 ~v 
+i A
+(21)
+E0 = Ek + E⊥ V0 = E V0 + Ek 1 − V0 .
+c
+c
+~ k ~v only. The general case is found
+which again is valid for A
+5 Biquaternion Total Time Derivative
+with
+
+
+With any biquaternion field
+
+
+
+~
+ϕ
+A·~v
+
+
+
+γ
+−
+" !
+#
+
+c
+c
+  + 0  .
+A0 =  
+(16)
+a0
+0
+~
+ϕ
+
+
+~
+v
+A·~
+v
+0
+i A
+
+A =
++
+~ − (1 − γ)
+v 
+i~a
+0
+v v − γ c2 ~
+
+André Waser, Biquaternion Relativity - Gravitation as an Effect of Spatial Varying Speed of Light
+
+3
+
+that is a function of a biquaternion position
+A = A (X) = A (X (ct, x1 , x2 , x3 )) .
+the total time differential is
+dA =
+With
+
+∂A (X)
+∂A ∂X ∂A ∂X
+d~x .
+dX =
++
+∂X
+∂X ∂t
+∂X ∂~x
+
+∂
+∂
+~
+= ∇ and
+=∇
+∂X
+∂~x
+follows after some calculation
+
+
+
+0 
+dA   ∂t∂ + ~v · ~
+∇  
+=  ~ ~v ∂  +
+~  A ,
+−~v ◦ ∇
+i c∇ + c ◦ ∂t
+dt
+
+The biquaternion force to accelerate a mass with non-relativistic velocities is then
+" !
+#
+0
+P
+F ≡ ma = m ~ + ~ ,
+(26)
+iF
+cΩ
+or explicitly
+
+
+∂c
+~ + c∇
+~ · ~v + ~v · ~v
+
+
+~
++
+v
+·
+∇c
+∂t 
+∂t
+
+  +
+F = m   ∂~v
+~
+v
+∂c
+i ∂t + ~v ~
+∇ · ~v + c ~
+∇c + c ∂t − ~v × ~
+∇ × ~v 
+
+
+
+
+~ × ~v
+
+
+i~v · ∇
+
+
+  .
+(27)
+∂~
+v
+−c ~
+∇ × ~v − ~v × c∂t + ~
+∇c
+The non-relativistic spatial Force F~ becomes
+
+
+
+
+
+~v ∂c
+∂~v
+where the multiplication symbol ◦ denotes that for the scalar
+F~ = m~a =
++ ~v ~
+∇ · ~v − ~v × ~
+∇ × ~v + c ~
+∇c +
+. (28)
+∂t
+c ∂t
+part the scalar product and for the vector part the cross product must be applied. Explicitly this becomes
+With c = constant and replacing the second term with a vector
+identity follows
+
+
+∂a0
+
+dA  
++ ~v · ~
+∇a0 + c ~
+∇ · ~a + ~v · ∂t~a 
+!
+∂t
+
+
+
+=  ∂~a
+
+
+∂~v
+v2
+~ · ~a + c∇a
+~ 0 + ~v ∂a0 − ~v × ∇
+~ × ~a  +
+i ∂t + ~v ∇
+dt
+~a =
++∇
+− ~v × ~
+∇ × ~v ,
+c ∂t
+
+
+∂t
+2
+
+
+
+
+i~v · ~
+∇ × ~a
+
+
+
+(22) which corresponds to the well known acceleration field in
+~ × ~a − ~v × ∂~a + ∇a
+~ 0  .
+−c∇
+c∂t
+fluid mechanics [4].
+Interestingly this is completely equivalent to
+7 Gravitation Potential
+1
+dA
+In equation (28) we find two other terms that are of particular
+= V∇A
+dt
+γ
+interest:
+~ + ~v ∂c .
+such that the relativistic total time derivative operator in biF~ ∼ c∇c
+c ∂t
+quaternion form is
+With
+c
+=
+constant,
+thus
+independent
+of space and time, both
+d
+= V∇ .
+(23) terms would be zero. But there are already theories of time
+dτ
+varying speed of light (VSL theories), which have been intro6 Biquaternion Acceleration and Force
+duced to explain the horizon problem of cosmology and proWith c = constant and with the relativistic spatial acceleration pose an alternative to cosmic inflation (see for example [5]
+and citations therein). As a straight forward approach we asd~v
+~a ≡
+(24) sume that c=c(~x). To still have a four-space (x0 , ~x) with four
+dt
+independent dimensions, the time interval dx0 needs to be inthe relativistic biquaternion acceleration a can be written di- dependent of spatial interval d~x and vice-versa. With c ,
+constant, the interval dx0 shall be invariant to the local speed
+rectly as
+of light. Thus we have
+
+
+#
+" !
+#
+
+dV   γ4 ~vc·~a
+a0
+0
+0
+
+  +
+a ≡
++
+=
+=  2 2 ~v·~a ~v
+.
+dx0 = c0 dt = cdtc ,
+0
+i~a
+0
+iγ γ c c + ~a
+dτ
+where c0 is the constant speed of light in vacuum as comInstead of using equation (24), the operator (23) can be apmonly defined. The time interval in a region with c , constant
+plied to find for the relativistic biquaternion acceleration
+changes according to
+dV
+c0
+a ≡
+= V∇V .
+(25)
+dtc = dt .
+(29)
+dτ
+c
+We will not evaluate this equation for relativistic velocities Thus the interval of time dimension x0 is independent of c.
+in this paper. With the non-relativistic velocity U, the non- The velocity in a region with c , constant is measured with
+relativistic acceleration becomes
+local time interval
+"
+!
+#
+dU
+c
+0
+c d~x
+d~x
+a =
+= U∇U with U ≡ c0 +
+.
+~v =
+=
+.
+i c ~v
+0
+dt
+dtc
+c0 dt
+
+4
+
+André Waser, Biquaternion Relativity - Gravitation as an Effect of Spatial Varying Speed of Light
+
+This satisfies the principle of causality where local velocity
+~v cannot be higher than local speed of light c. The invariant
+length element of four-space is now
+s
+!
+#
+"
+c2
+c
+0
+= cdt 1 − 04 v2 = cdτc
+dXc = dt C0 +
+(30)
+0
+i c ~v
+c
+and the biquaternion velocity (4) changes to
+"
+!
+#
+dXc
+c
+0
+= γc C 0 +
+Vc =
+0
+i c ~v
+dτc
+with
+
+(31)
+
+1
+γc = q
+.
+c2
+1 − c40 v2
+
+Also the biquaternion differential operator (17) changes to
+"1 ∂ !
+#
+∂
+0
+∇c ≡
+= c~∂t +
+,
+(32)
+0
+∇
+∂Xc
+
+8
+
+Gravitation of two Body System
+
+In a system with two point masses Mm, where M is the
+central mass, m the orbiting mass, and φ the gravity potential
+of M, the speed of light shall be a function of M as well as of
+the distance ~r measured from M to m, i.e.
+c = c0 f(M,~r) .
+The function f(M,~r) shall fulfill these boundary conditions:
+• 0 ≤ f(M,~r) ≤ 1 for 0 ≤ r ≤ ∞, and
+• f(M,~r) = 1 with r → ∞, and
+• the spatial variation of c must be below the today’s precision of light speed measurements.
+In plain spherical coordinates with radial symmetry, where M
+is in the origin, the inertia force Fg to mass m is
+
+∂ f (M, r)
+,
+∂~r
+where c is not a constant anymore. The total time derivative where r denotes the radius measured from M to m. Above
+equation shall be equal to the Newton gravity force
+operator (23) further changes to
+Fg = −mc ~
+∇c = mc20 f (M, r)
+
+Mmc 0
+~r .
+r2
+In non-relativistic case, the acceleration a of a non-relativistic Here the proper mass mc has been used, since - with conservation of total energy-momentum - the mass is also subject to
+velocity U can then be written as
+f(M,~r) as
+dU
+dVc
+a =
+= U∇U ≈ Vc ∇c Vc =
+= ac .
+E = γc mc2 ≈ mc2 = mc20 f 2 (M, r) = mc c20 .
+(38)
+dt
+dτc
+In non-relativistic case this still corresponds to equation (27). Thus we have
+The inertia force to a mass m just becomes Fg = −ma. Since
+∂ f (M, r)
+Mm
+mc20 f (M, r)
+= −G 2 f 2 (M, r)~r0 .
+we are only interested in derivations of c, above equation can
+∂~r
+r
+be reduced to
+By integration and using above boundary conditions the exdc
+= U∇c .
+(34) plicit solution becomes
+g =
+dt
+d
+= Vc ∇c .
+dτc
+
+Fg = −G
+
+(33)
+
+− GM
+2
+
+The inertia force Fg acting to an accelerated mass m is then
+~ − m ~v ∂c .
+Fg = −mg = −mc∇c
+c ∂t
+Considering only the spatial variation, thus with c constant in
+time, above equation reduces further to
+2
+
+~ = −m∇ c = −m∇φ .
+(35)
+Fg = −mc∇c
+2
+The scalar φ can be interpreted as a gravity potential with
+units [m2 /s2 ] of any mass M as
+
+ c M,~r 2
+φ ~r =
+.
+(36)
+2
+In our model, the non-relativistic gravity potential energy V
+of a mass m in any gravity field φ is then
+
+f (M, r) = e c0 r ,
+and thereof the spatial varying speed of light around M to
+− GM
+2
+
+rS
+
+c(M, r) = c0 e c0 r = e− 2r ,
+
+(39)
+
+where rS is the Schwarzschild radius. The same spatial variation of c has been proposed by Puthoff [6]. Newton’s law of
+gravity attraction between two bodies changes slightly to
+Fg = −G
+
+Mmc − GM
+2
+e c0 r ~r0
+r2
+
+with ~r = ~rm − ~r M .
+
+For rrS the deviation of 1/r2 is far beyond today’s measurement capabilities, but below rS the gravity attraction for point
+masses turns to zero instead to infinity.
+Using 39 and the first terms of the corresponding Taylor
+series, the total energy of a mass m becomes approximately
+
+1 2
+mc ,
+(37)
+−GM
+1
+GM
+2
++ ... ,
+E = γc mc2 = γc mc20 e c0 r ≈ mc20 + mv2 − m
+2
+r
+what could be interpreted as the ’kinetic energy’ of a mass m
+’moving’ with local speed of light c along the time coordinate where the last term represents the traditional gravity potential
+energy of m in gravity field of M.
+axis x0 .
+V = mφ =
+
+André Waser, Biquaternion Relativity - Gravitation as an Effect of Spatial Varying Speed of Light
+
+5
+
+9
+
+Planet Orbit with new Gravity Potential
+
+10
+
+Gravitation Time Dilation and Redshift
+
+The biquaternion momentum is
+"
+!
+#
+c
+0
+pc = mVc = m c0 +
+.
+i c ~v
+0
+
+Using equation (39) with (29), the time dilation in a gravity
+field of M is found approximatively with Taylor series as
+(40)
+s
+
+
+− GM
+
+GM 
+2GM
+c2 r
+dtc = e 0 dt0 ≈ 1 − 2  dt0 ≈ 1 − 2 dt0 . (43)
+For a constant speed of light, the magnitude of any fourc0 r
+c0 r
+dimensional speed is constantly c and the four-dimensional
+momentum of a body with mass m is always conserved. With The gravitational redshift is defined to
+presence of gravitation, this momentum shall still be conλ0
+−1,
+z =
+served. This is achieved by equalizing the magnitudes of
+λc
+four-dimensional velocity without and with gravity field. We
+start with the squared magnitude of four-dimensional velocity where the wavelength λ0 is measured at a distant point of observation and λc closer to the mass M that causes the gravity
+
+
+ 2 c20 2 
+2
+2 
+potential. The closer point usually is regarded as the emitc0 = γc c − 2 v  .
+c
+ting point (of the sun or other celestial bodies) and the distant
+For non-relativistic velocities and with (39) this can be writ- point as the receiving point (on Earth). For simplicity we assume, that emitter and receiver do maintain a constant radial
+ten as
+GM
+− GM
+distance r. The photon energy does not change along its way
+2
+2
+2
+2
+2
+mc0 = mc0 e c0 r − mv e c0 r .
+according to (38). Thus, the frequency at emitting point must
+Introducing plain polar coordinates (r: radius, ϕ: rotation an- be identical to receiver point (i.e. there is no doppler effect).
+gle) and replacing the exponential functions by the first terms With λ=c/ν we directly find
+of its Taylor series, it follows
+1
+1
+c0
+
+
+
+−1.
+(44)
+− 1 = GM − 1 ≈ q
+z =
+rS 
+rS −1
+2
+2
+2
+2 2
+−
+c
+rS
+mc0 = mc0 1 −
+− m ṙ + r ϕ̇ 1 −
+.
+c2 r
+1
+−
+0
+e
+r
+r
+r
+For radial symmetric and isotropic conditions this reduces
+further to
+
+L 2 rS
+L2
+rS
+rS 2
+mṙ2 + 2 − 2
+− mc20
+= mc20 1 −
+− mc20 ,
+r
+r
+mr
+mr r
+
+This is the gravity redshift well known from General Relativity. But in our model the photon frequency and thus photon
+energy (four-dimensional momentum) is conserved, where
+the speed of light changes instead.
+
+where the angular momentum L = mr2 ϕ̇ has been used. The
+11 Generalized Biquaternion Inertia and Gravitation
+angular momentum is conserved for central force fields. FiA generalization of inertia and gravitation can be achieved
+nally, by using the potential energy
+
+
+by consequently interpret the four-velocity Vc as a ’potential
+rS
+E = mc2 ≈ mc20 1 −
+field for inertia and gravity’.
+r
+With the derivation of four-velocity Vc
+the equation of motion for m around M known from General
+
+
+#
+ 1 ∂c + ~
+
+Relativity is found as
+0
+~
+∇
+·
+u
+c
+∂t
+  +
+∇c Vc =   ~
+(45)
+u 
+~ × ~u .
+∇
+i ∇c + 1c ∂~
+mc20
+1 2
+L2 M
+E2
+Mm
+L2
+∂t
+mṙ − G
++
+−G 2 3 =
+−
+. (41)
+2
+r
+2
+2mr2
+mc0 r
+2mc20
+and with the substitutions
+The perihelion precession can now be calculated as done in
+standard text books. Finally, by using the four-dimensional
+length element (30) together with equation (39), whereas the
+first terms of its Taylor series are used again, it follows
+
+
+
+−1
+
+
+2GM 
+2GM 
+2
+2 2
+2
+dX = dt c0 1 − 2  − dx 1 − 2  .
+c0 r
+c0 r
+
+1 ∂c ~
+− ∇ · ~u
+c ∂t
+~ − ∂~u
+~g = −c∇c
+∂t
+~
+~
+ω = ∇ × ~u
+
+g0 = −
+
+the a biquaternion ’acceleration field’ can be identified to
+"
+!
+#
+Using polar coordinates and again assuming radial symmetry
+cg0
+0
+g = −c∇U =
++
+.
+(46)
+and isotropic conditions follows directly the Schwarzschild
+i~g
+c~
+ω
+metric
+
+
+The similarity between ~g and the electric field E~ as well as
+dX 2 = dt2 c20 1 − 2GM
+−
+2
+c0 r
+~ is obvious. The vecbetween ~
+ω and the magnetic induction B
+
+−1
+ω might be
+dr2 1 − 2GM
+− r2 dϕ2 − r2 sin2 ϕdθ . (42) tor field ~g is an acceleration field. The vector field ~
+c20 r
+visualized as a spin (or rotation) field.
+
+6
+
+André Waser, Biquaternion Relativity - Gravitation as an Effect of Spatial Varying Speed of Light
+
+With the biquaternion d’Alembert operator
+∆c ≡ |∇c |2 = ∇∗c ∇c =
+
+where m is the particle’s rest mass. To find the electric field
+of a point charge, the modified biquaternion electric potential
+"1 !
+#
+(47)
+ϕ
+0
+c
+A ≡ ~ +
+with c = c0 f (~x) .
+(49)
+0
+iA
+
+1 ∂2 ~
+−∇
+c2 ∂t2
+
+equation (45) can be expanded further to
+∇∗c ∇c Vc
+
+is required. The electric field biquaternion follows directly as
+ 1 ∂ϕ
+
+#
+~ ·A
+~ − ϕ2 ∂c 
+ c ∂t + c∇
+0
+c ∂t
+
+
+
+
+
+ +
+E = −c∇A =  ~
+~
+ϕ
+~ .
+c~
+∇×A
+i ∇ϕ + ∂A − ~
+∇c 
+
+G
+G
+= 2 P = 2 ρVc ,
+c
+c
+
+where G is the gravity constant, ρ is the mass density and P
+∂t
+c
+is the biquaternion momentum density
+Thereof follows the electric field of an electric potential ϕ as
+!
+#
+"
+0
+c
+with ρ = γc ρ0 .
+(48)
+P ≡ ρVc = ρ c0 +
+~ + ϕ ∇c
+~ .
+E~ = −∇ϕ
+0
+i c ~v
+c
+With the ’kinetic Lorentz condition’ g0 =0 follow four equations similar to Maxwell’s equations as
+~
+∇·~
+ω = 0,
+~
+∇ · ~g = Gρ ,
+
+13
+
+The further analysis of these equations is beyond the scope
+of this paper. They might be interesting for fluid mechanics
+as well as for cosmology, for example the analysis of large
+cosmic structures. With
+G
+ρVc
+c2
+
+and
+
+g0 = 0
+
+follow the inhomogeneous wave equations
+∂ ρ~u
+1 ∂~g ~ 2
+G
+∇ (ρc) +
+− ∇ ~g = − 2 ~
+∂t
+c2 ∂t
+c
+
+ω ~2
+G
+1 ∂~
+−∇ ~
+ω = 2~
+∇ × ρ~u .
+c2 ∂t
+c
+
+!
+
+,
+
+Thereof follow, in absence of mass densities, the homogenous
+wave equations. The result is the prediction of free transverse
+gravitation waves with propagation velocity c.
+12
+
+Electric Field of a Point Charge
+
+Since c is not constant, also the permittivity 0 and permeability µ0 of the vacuum must change together with c
+c20 f 2 (~x) =
+
+f (~x) f (~x)
+.
+0 µ0
+
+Thus both vacuum properties 0 and µ0 change inversely to
+c, whereas the vacuum impedance remains constant [6]. For
+example, the electric potential of a single point charge is
+ϕ =
+
+e − Gm
+2
+e c0 r ~r0
+4π0 r
+
+E~ =
+
+(50)
+
+Resume
+
+Casting physical quantities with biquaternions is not essential
+as such, but it allows a straight-forward, ’intuitive’ approach
+to describe physical models with ’natural numbers’ just using
+the basic arithmetics of addition and multiplication together
+with some calculus algebra.
+The four-dimensional velocity plays a key role to understand special relativity, field transformations, energy-momentum conservation as well as gravitation.
+In our proposed model, the speed of light is not a constant
+but depends on masses (or localized energy densities). As
+we have roughly shown, this model can offer an alternative
+to understand the cause of gravity. The principle of equivalence, that laid the foundation of General Relativity, has been
+enhanced by a - let’s say - ’principle of identity’. Both, inertia and gravitation have the same identical origin, namely the
+total time derivative of the velocity four-vector.
+Issued on January 01, 2011.
+
+References
+1. Hamilton W. R. ”On a new Species of Imaginary Quantities connected
+with a theory of Quaternions”, Proceedings of the Royal Irish Academy
+2 (Nov 13, 1843) 424–434
+2. Hamilton W. R. ”Lectures on Quaternions”, Macmillan & Co, Cornell
+University Library (1853)
+3. van Flanderen K. J., Waser A. ”Generalisation of Classical Electrodynamics to Admit a Scalar Field and Longitudinal Waves”, Hadronic
+Journal 24 (2001) 609–628
+4. Truckenbrodt E. ”Fluidmechanik”, Springer Verlag Berlin, 4. Auflage
+(1996) 73
+5. Ellis G. F. R. ”Note on Varing Speed of Light Cosmologies”, arXiv:
+astro-ph/0703751v1 (Feb 05, 2008)
+6. Puthoff H. E. ”Polarizable-Vacuum (PV) Approach to General Relativity”, Foundations of Physics 32/6 (Jun 2002) 927-943
+
+André Waser, Biquaternion Relativity - Gravitation as an Effect of Spatial Varying Speed of Light
+
+View publication stats
+
+− Gm
+e
+c2 r
+0 ~
+e
+r0 .
+4π0 r2
+
+The electric field of a charged point particle has the same
+characteristics as it’s gravity field.
+
+∂~
+ω ~
++ ∇ × ~g = 0 ,
+∂t
+1 ∂~g
+G
+~
+∇×~
+ω− 2
+= 2 ρ~u .
+c ∂t
+c
+
+∆Vc =
+
+In particular, for a point charge, this becomes
+
+7
+
+

@@ -321,7 +321,7 @@ Every unit factors into a boost and a rotation. A unit-norm biquaternion is a He
 $$
 \tilde U=\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 \qquad
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
@@ -427,7 +427,7 @@ The sector carries the standard four-vectors, and each one is a different invari
 | four-vector | element | components | norm $N$ | reading of the norm |
 | --- | --- | --- | --- | --- |
 | four-position | $\tilde R=i r'_t e_t+\vec r$ | $(r'_t,r_x,r_y,r_z)$ | $-r_t'{}^{2}+\lvert\vec r\rvert^{2}$ | the squared interval |
-| four-velocity | $\tilde V_{\Phi}=i\gamma e_t+\gamma\vec v$ | $(\gamma,\gamma\vec v)$ | $-1$ | the normalisation |
+| four-velocity | $\tilde V_{\Phi}=i\gamma e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ | $(\gamma,\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}})$ | $-1$ | the normalisation |
 | four-momentum | $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ | $(E,\vec p)$ | $-m^{2}$ | the mass shell |
 | four-wavevector | $\tilde\Upsilon_{\Phi}=i\omega e_t+2\pi\vec\nu_\Phi$ | $(\omega,\vec\nu_\Phi)$ | $0$ for light | the dispersion relation |
 | four-potential | $\tilde A_{\Phi}=i a'_t e_t+\vec A$ | $(a'_t,\vec A)$ | representative-dependent | not an invariant |
@@ -668,7 +668,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | the eigenvalues | $\eta_{\pm}$ | $i(E\pm\lvert\vec p\rvert)$ |
 | the frequencies | $f_{\mathrm{dop},\pm}$ | $\eta_{\pm}/i=m\,e^{\pm\theta_{\mathrm{rap}}}$ |
 | the projectors | $\tilde\Pi_{\mathrm{id},\pm}$ | $\tfrac12(e_t\mp i\vec u_p)$, Hermitian idempotents |
-| the four-velocity | $\tilde V_{\Phi}$ | $i\gamma e_t+\gamma\vec v$, norm $-1$ |
+| the four-velocity | $\tilde V_{\Phi}$ | $i\gamma e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, norm $-1$ |
 | the four-momentum | $\tilde P_{\Phi}$ | $iEe_t+\vec p$, norm $-m^{2}$ |
 | the four-wavevector | $\tilde\Upsilon_{\Phi}$ | $i\omega e_t+\vec\nu_\Phi$, norm zero for light |
 | the four-potential | $\tilde A_{\Phi}$ | $i a'_t e_t+\vec A$, representative-dependent norm |

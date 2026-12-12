@@ -224,10 +224,10 @@ formula,
 
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
-=\frac{(Z\alpha)^{2}}{4p^{2}\beta^{2}\sin^{4}(\theta/2)},
+=\frac{(Z\alpha)^{2}}{4p^{2}\tanh^{2}\theta_{\mathrm{rap}}\sin^{4}(\theta/2)},
 $$
 
-with $\beta=v$. At $p=3.27\times10^{-23}$, $Z=1$ and $\theta=90^\circ$ it is
+with $\tanh\theta_{\mathrm{rap}}=v$. At $p=3.27\times10^{-23}$, $Z=1$ and $\theta=90^\circ$ it is
 $1.26\times10^{39}$ per unit solid angle; the $1/\sin^{4}(\theta/2)$ is the
 photon propagator's $1/t^{2}$ rewritten, since $t=-4p^{2}\sin^{2}(\theta/2)$.
 

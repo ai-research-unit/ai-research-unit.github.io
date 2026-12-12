@@ -9,9 +9,9 @@ This is one of the exercises in the relativity series. It applies the apparatus 
 
 **What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the rotor conjugation are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here. The pure boost is written $\tilde U_{\Psi,\mathrm b}$ and the rotation factor $\tilde u_{\mathrm r}$, with the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$. No object of the informational sector arises below, so the pairing formula of *Norm and Pairing Conventions* is recorded but not used. The four-velocity $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ and $\gamma = (1-\vec v^{2})^{-1/2}$, the four-momentum $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$, and the boost biquaternion
 $$
-\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_x,
+\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rap},b}}{2} + i\sinh\frac{\theta_{\mathrm{rap},b}}{2}\vec u_x,
 \qquad
-\tanh\theta_{\mathrm{bst}} = v_b,
+\tanh\theta_{\mathrm{rap},b} = v_b,
 $$
 which is Hermitian ($\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$), lies in $\mathbb{B}_{\Psi}$, and has unit norm. Throughout, the four-velocity's norm is $-1$ and $\vec v$ is a dimensionless particle velocity; the speed of light in a medium, where one is named, is $c = 1/\sqrt{\epsilon\mu}$, and $\vec u_x, \vec u_y$ are unit frame or boost directions. The components of a biquaternion are taken in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$.
 
@@ -19,7 +19,7 @@ which is Hermitian ($\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$), lies in $\
 
 ## Problem 1: The Boost of a General Four-Velocity
 
-**Statement.** Let $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ be the four-velocity of a particle, and let $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_x$, with $\tanh\theta_{\mathrm{bst}} = v_b$, be a boost biquaternion. Compute $\tilde{V}_{\Phi,2} = \tilde U_{\vec v_b}\tilde{V}_{\Phi}\tilde U_{\vec v_b}^{*}$ and show that:
+**Statement.** Let $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ be the four-velocity of a particle, and let $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rap},b}}{2} + i\sinh\frac{\theta_{\mathrm{rap},b}}{2}\vec u_x$, with $\tanh\theta_{\mathrm{rap},b} = v_b$, be a boost biquaternion. Compute $\tilde{V}_{\Phi,2} = \tilde U_{\vec v_b}\tilde{V}_{\Phi}\tilde U_{\vec v_b}^{*}$ and show that:
 
 **(a)** $\tilde{V}_{\Phi,2}$ lies in $\mathbb{B}_{\Phi}$ and has $\langle\tilde{V}_{\Phi,2}\rangle_{\natural} = -1$;
 
@@ -29,7 +29,7 @@ which is Hermitian ($\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$), lies in $\
 
 **(d)** in the collinear case $\vec v\parallel\vec v_b$ the induced velocity is $v_2 = (v-v_b)/(1-v_b v)$, i.e. the rapidities subtract.
 
-**Solution.** Because a pure-boost rotor is Hermitian, $\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$, and the transformation is the two-sided product $\tilde U_{\vec v_b}\tilde{V}_{\Phi}\tilde U_{\vec v_b}$. Write $a = \cosh\frac{\theta_{\mathrm{bst}}}{2}$, $b = \sinh\frac{\theta_{\mathrm{bst}}}{2}$, and $\vec{Ζ} = \vec u_x$, a real unit pure quaternion with $\vec{Ζ}^2 = -e_t$. Split the velocity into parts parallel and perpendicular to $\vec{Ζ}$,
+**Solution.** Because a pure-boost rotor is Hermitian, $\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$, and the transformation is the two-sided product $\tilde U_{\vec v_b}\tilde{V}_{\Phi}\tilde U_{\vec v_b}$. Write $a = \cosh\frac{\theta_{\mathrm{rap},b}}{2}$, $b = \sinh\frac{\theta_{\mathrm{rap},b}}{2}$, and $\vec{Ζ} = \vec u_x$, a real unit pure quaternion with $\vec{Ζ}^2 = -e_t$. Split the velocity into parts parallel and perpendicular to $\vec{Ζ}$,
 $$
 \vec v = \vec v_\parallel + \vec v_\perp, \qquad \vec v_\parallel = v_\parallel \vec{Ζ}, \qquad \vec{Ζ}\,\vec v_\parallel = -v_\parallel, \qquad \vec{Ζ}\,\vec v_\perp = \vec{Ζ}\times\vec v_\perp, \qquad \vec v_\perp \vec{Ζ} = -\vec{Ζ}\times\vec v_\perp .
 $$
@@ -45,7 +45,7 @@ $$
 + \gamma\left[\vec v + (\gamma_b-1)\frac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b - \gamma_b\vec v_b\right]\;}
 \tag{1}
 $$
-The identity $\sinh\theta_{\mathrm{bst}} = \gamma_b v_b$ and the expansion of the parallel component have been used. The result is the biquaternion form of the standard Lorentz transformation of a four-velocity from the lab to the frame moving with velocity $\vec v_b$.
+The identity $\sinh\theta_{\mathrm{rap},b} = \gamma_b v_b$ and the expansion of the parallel component have been used. The result is the biquaternion form of the standard Lorentz transformation of a four-velocity from the lab to the frame moving with velocity $\vec v_b$.
 
 **(a)** In (1) the scalar coefficient is purely imaginary and the vector coefficient is real, so $\tilde{V}_{\Phi,2}\in\mathbb{B}_{\Phi}$. Its biquaternion norm is preserved because $\langle\cdot\rangle_{\natural}$ is multiplicative and $\langle\tilde U_{\vec v_b}\rangle_{\natural} = 1$:
 $$
@@ -67,7 +67,7 @@ which is the standard transformation. The second equality uses $\vec v_\parallel
 $$
 v_2 = \frac{v-v_b}{1-v_b v},
 $$
-so that in rapidities $v_2 = \tanh(\theta_{\mathrm{rap}} - \theta_{\mathrm{rap}})$: **a boost subtracts its rapidity from the rapidity of the four-velocity it acts on.** This is the statement that the transformation (1) is the lab-to-moving-frame map, and it fixes the direction convention used throughout: the rotor $\tilde U_{\vec v_b}$ carries the lab to the frame moving with $+\vec v_b$, so the particle's speed is reduced by $v_b$.
+so that in rapidities $v_2 = \tanh(\theta_{\mathrm{rap}} - \theta_{\mathrm{rap},b})$: **a boost subtracts its rapidity from the rapidity of the four-velocity it acts on.** This is the statement that the transformation (1) is the lab-to-moving-frame map, and it fixes the direction convention used throughout: the rotor $\tilde U_{\vec v_b}$ carries the lab to the frame moving with $+\vec v_b$, so the particle's speed is reduced by $v_b$.
 
 **Numerical instance.** Take $\vec v = 0.6\,\vec e_x$ and $\vec v_b = 0.5\,\vec e_y$, orthogonal. Then $\gamma = 1.25$, $\gamma_b = 1.1547005$, $\vec v_b\cdot\vec v = 0$, and from (1)
 $$
@@ -78,7 +78,7 @@ The norm is preserved: $\langle\tilde{V}_{\Phi,2}\rangle_{\natural} = -1$ in the
 
 ## Problem 2: Collinear Boosts and Rapidity Addition
 
-**Statement.** Let $\tilde U_{\Psi,\mathrm b,1} = \cosh\frac{\theta_{\mathrm{bst},1}}{2} + i\sinh\frac{\theta_{\mathrm{bst},1}}{2}\vec u_y$ and $\tilde U_{\Psi,\mathrm b,2} = \cosh\frac{\theta_{\mathrm{bst},2}}{2} + i\sinh\frac{\theta_{\mathrm{bst},2}}{2}\vec u_y$ be two boost rotors along the same direction $\vec u_y$.
+**Statement.** Let $\tilde U_{\Psi,\mathrm b,1} = \cosh\frac{\theta_{\mathrm{rap},1}}{2} + i\sinh\frac{\theta_{\mathrm{rap},1}}{2}\vec u_y$ and $\tilde U_{\Psi,\mathrm b,2} = \cosh\frac{\theta_{\mathrm{rap},2}}{2} + i\sinh\frac{\theta_{\mathrm{rap},2}}{2}\vec u_y$ be two boost rotors along the same direction $\vec u_y$.
 
 **(a)** Show that $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is itself a pure boost along $\vec u_y$, of rapidity $\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}$.
 
@@ -86,7 +86,7 @@ The norm is preserved: $\langle\tilde{V}_{\Phi,2}\rangle_{\natural} = -1$ in the
 
 **(c)** Reconcile the addition here with the subtraction found in Problem 1.
 
-**Solution. (a)** Put $\vec{Ζ} = \vec u_y$, $c_i = \cosh\frac{\theta_{\mathrm{bst},i}}{2}$, $s_i = \sinh\frac{\theta_{\mathrm{bst},i}}{2}$. Since $\vec{Ζ}^2 = -e_t$, the product of the two scalar-imaginary vector parts is
+**Solution. (a)** Put $\vec{Ζ} = \vec u_y$, $c_i = \cosh\frac{\theta_{\mathrm{rap},i}}{2}$, $s_i = \sinh\frac{\theta_{\mathrm{rap},i}}{2}$. Since $\vec{Ζ}^2 = -e_t$, the product of the two scalar-imaginary vector parts is
 $$
 (i\vec{Ζ})(i\vec{Ζ}) = i^2\vec{Ζ}^2 = (-1)(-1) = +e_t,
 $$
@@ -94,33 +94,33 @@ so the two boosts in the same direction multiply hyperbolically:
 $$
 \tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}
 = \left(c_1c_2 + s_1s_2\right) + i\left(c_1s_2 + s_1c_2\right)\vec{Ζ}
-= \cosh\frac{\theta_{\mathrm{bst},1}+\theta_{\mathrm{bst},2}}{2} + i\sinh\frac{\theta_{\mathrm{bst},1}+\theta_{\mathrm{bst},2}}{2}\vec u_y
-= \tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst},1}+\theta_{\mathrm{bst},2}).
+= \cosh\frac{\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}}{2} + i\sinh\frac{\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}}{2}\vec u_y
+= \tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}).
 \tag{3}
 $$
 The cross terms combine by the addition formulas for $\cosh$ and $\sinh$. The product is Hermitian, lies in $\mathbb{B}_{\Psi}$, and has unit norm, so it is a pure boost along $\vec u_y$: **boosts in a common direction form a one-parameter subgroup**, and their rapidities add.
 
-**(b)** The product rotor has rapidity $\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}$, and the velocity it represents is $w = \tanh(\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2})$. Using $\tanh\theta_{\mathrm{bst},i} = v_{b_i}$,
+**(b)** The product rotor has rapidity $\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}$, and the velocity it represents is $w = \tanh(\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2})$. Using $\tanh\theta_{\mathrm{rap},i} = v_{b_i}$,
 $$
-\boxed{\;w = \frac{\tanh\theta_{\mathrm{bst},1} + \tanh\theta_{\mathrm{bst},2}}{1 + \tanh\theta_{\mathrm{bst},1}\tanh\theta_{\mathrm{bst},2}}
+\boxed{\;w = \frac{\tanh\theta_{\mathrm{rap},1} + \tanh\theta_{\mathrm{rap},2}}{1 + \tanh\theta_{\mathrm{rap},1}\tanh\theta_{\mathrm{rap},2}}
 = \frac{v_{b_1}+v_{b_2}}{1 + v_{b_1}v_{b_2}}\;}
 \tag{4}
 $$
 For $v_{b_1} = 0.5$, $v_{b_2} = 0.6$ this gives $w = 1.1/1.3 = 0.8461538$, which is $\tanh(\operatorname{atanh}0.5 + \operatorname{atanh}0.6)$ to machine precision.
 
-**(c)** There is no contradiction with Problem 1. Equation (3) is the composition of two *coordinate changes*: the rotor $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ carries the lab to the frame moving with $w$. Equation (2) of Problem 1 is the action of a *single* coordinate change on a four-velocity: it subtracts the frame rapidity. The two statements are the multiplication and the action of the same group, and in the collinear case the action's rapidity shift is the group's rapidity sum with a sign, $v_2 = \tanh(\theta_{\mathrm{rap}}-\theta_{\mathrm{rap}})$.
+**(c)** There is no contradiction with Problem 1. Equation (3) is the composition of two *coordinate changes*: the rotor $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ carries the lab to the frame moving with $w$. Equation (2) of Problem 1 is the action of a *single* coordinate change on a four-velocity: it subtracts the frame rapidity. The two statements are the multiplication and the action of the same group, and in the collinear case the action's rapidity shift is the group's rapidity sum with a sign, $v_2 = \tanh(\theta_{\mathrm{rap}}-\theta_{\mathrm{rap},b})$.
 
 ## Problem 3: Non-Collinear Boosts and the Thomas–Wigner Rotation
 
-**Statement.** Let $\tilde U_{\Psi,\mathrm b,1}$ have rapidity $\theta_{\mathrm{bst},1}$ along $\vec u_y$ and $\tilde U_{\Psi,\mathrm b,2}$ rapidity $\theta_{\mathrm{bst},2}$ along $\vec u_z$, with $\vec u_y\cdot\vec u_z = \cos\theta_{\mathrm{btw}}$ and $0<\theta_{\mathrm{btw}}<\pi$.
+**Statement.** Let $\tilde U_{\Psi,\mathrm b,1}$ have rapidity $\theta_{\mathrm{rap},1}$ along $\vec u_y$ and $\tilde U_{\Psi,\mathrm b,2}$ rapidity $\theta_{\mathrm{rap},2}$ along $\vec u_z$, with $\vec u_y\cdot\vec u_z = \cos\theta_{\mathrm{btw}}$ and $0<\theta_{\mathrm{btw}}<\pi$.
 
 **(a)** Compute the product $P = \tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ and show that it is Hermitian if and only if $\theta_{\mathrm{btw}}\in\{0,\pi\}$; for $0<\theta_{\mathrm{btw}}<\pi$ it is not a pure boost.
 
-**(b)** Show that $P$ admits the decomposition $P = \tilde H_\Psi\tilde u_{\mathrm r}$ with $\tilde H_\Psi$ a pure boost of unit norm and $\tilde u_{\mathrm r}$ a spatial rotation. Derive the total rapidity $\theta_{\mathrm{bst}}$, the Wigner angle $\theta_W$, and the rotation axis.
+**(b)** Show that $P$ admits the decomposition $P = \tilde H_\Psi\tilde u_{\mathrm r}$ with $\tilde H_\Psi$ a pure boost of unit norm and $\tilde u_{\mathrm r}$ a spatial rotation. Derive the total rapidity $\theta_{\mathrm{rap}}$, the Wigner angle $\theta_W$, and the rotation axis.
 
 **(c)** Verify the special case of equal orthogonal rapidities, and compute a numerical instance.
 
-**Solution. (a)** With $c_i = \cosh\frac{\theta_{\mathrm{bst},i}}{2}$, $s_i = \sinh\frac{\theta_{\mathrm{bst},i}}{2}$, $\vec{Ζ}_i = \vec {u_y}_i$, and the quaternion product identity $\vec{Ζ}_2\vec{Ζ}_1 = -\vec{Ζ}_2\cdot \vec{Ζ}_1 + \vec{Ζ}_2\times \vec{Ζ}_1$ for unit pure quaternions,
+**Solution. (a)** With $c_i = \cosh\frac{\theta_{\mathrm{rap},i}}{2}$, $s_i = \sinh\frac{\theta_{\mathrm{rap},i}}{2}$, $\vec{Ζ}_i = \vec {u_y}_i$, and the quaternion product identity $\vec{Ζ}_2\vec{Ζ}_1 = -\vec{Ζ}_2\cdot \vec{Ζ}_1 + \vec{Ζ}_2\times \vec{Ζ}_1$ for unit pure quaternions,
 $$
 (i\vec{Ζ}_2)(i\vec{Ζ}_1) = -\vec{Ζ}_2\vec{Ζ}_1 = \cos\theta_{\mathrm{btw}} + \vec{Ζ}_1\times \vec{Ζ}_2 .
 $$
@@ -151,46 +151,46 @@ P P^\dagger = \left(a^2 + |\vec q|^2 + |\vec w|^2\right) + 2i\left(a\vec w + \ve
 $$
 The element $PP^\dagger$ is Hermitian and positive (it is $\tilde{ Q}_\Psi^2$ for the required boost), so it has a unique positive Hermitian square root
 $$
-\tilde H_\Psi = \sqrt{PP^\dagger} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_4,
+\tilde H_\Psi = \sqrt{PP^\dagger} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_4,
 \qquad
-\cosh\theta_{\mathrm{bst}} = \Sigma, \quad \sinh\theta_{\mathrm{bst}}\,\vec u_4 = \vec T.
+\cosh\theta_{\mathrm{rap}} = \Sigma, \quad \sinh\theta_{\mathrm{rap}}\,\vec u_4 = \vec T.
 $$
 Expanding $\Sigma = a^2 + |\vec q|^2 + |\vec w|^2$ with the definitions (5) and simplifying gives the standard total rapidity
 $$
-\cosh\theta_{\mathrm{rap}} = \cosh\theta_{\mathrm{bst},1}\cosh\theta_{\mathrm{bst},2} + \sinh\theta_{\mathrm{bst},1}\sinh\theta_{\mathrm{bst},2}\cos\theta_{\mathrm{btw}} .
+\cosh\theta_{\mathrm{rap}} = \cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2} + \sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2}\cos\theta_{\mathrm{btw}} .
 \tag{8}
 $$
 The residual element
 $$
 \tilde u_{\mathrm r} = \tilde H_\Psi^{-1}P = \tilde H_\Psi^{\natural}P
-= \left(\cosh\frac{\theta_{\mathrm{bst}}}{2} - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_4\right)\left(a + \vec q + i\vec w\right)
+= \left(\cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_4\right)\left(a + \vec q + i\vec w\right)
 $$
 is the $*$-unitary factor of the polar decomposition of $P$ (equivalently $\langle\tilde u_{\mathrm r}\rangle_{\natural} = \langle\tilde H_\Psi\rangle_{\natural}^{-1}\langle P\rangle_{\natural} = 1$ and $\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{\natural} = e_t$ with $\tilde u_{\mathrm r}$ a unit real quaternion). Its scalar part is
 $$
-\mathrm{Sc}(\tilde u_{\mathrm r}) = a\cosh\frac{\theta_{\mathrm{bst}}}{2} - \sinh\frac{\theta_{\mathrm{bst}}}{2}\left(\vec u_4\cdot\vec w\right),
+\mathrm{Sc}(\tilde u_{\mathrm r}) = a\cosh\frac{\theta_{\mathrm{rap}}}{2} - \sinh\frac{\theta_{\mathrm{rap}}}{2}\left(\vec u_4\cdot\vec w\right),
 $$
 where the minus sign comes from the $-\vec A\cdot\vec B$ term of the quaternion product, and the term involving $\vec q$ vanishes because $\vec u_4\perp\vec q$. Now $\vec u_4\cdot\vec w = \vec T\cdot\vec w/\sinh\theta_{\mathrm{rap}} = 2a|\vec w|^2/\sinh\theta_{\mathrm{rap}}$, so
 $$
-\mathrm{Sc}(\tilde u_{\mathrm r}) = a\cosh\frac{\theta_{\mathrm{bst}}}{2} - \frac{a|\vec w|^2}{\cosh\frac{\theta_{\mathrm{bst}}}{2}}
-= \frac{a\left(\cosh^2\frac{\theta_{\mathrm{bst}}}{2} - |\vec w|^2\right)}{\cosh\frac{\theta_{\mathrm{bst}}}{2}} .
+\mathrm{Sc}(\tilde u_{\mathrm r}) = a\cosh\frac{\theta_{\mathrm{rap}}}{2} - \frac{a|\vec w|^2}{\cosh\frac{\theta_{\mathrm{rap}}}{2}}
+= \frac{a\left(\cosh^2\frac{\theta_{\mathrm{rap}}}{2} - |\vec w|^2\right)}{\cosh\frac{\theta_{\mathrm{rap}}}{2}} .
 $$
-From (6) and $\Sigma$ one has $\cosh^2\frac{\theta_{\mathrm{bst}}}{2} = \frac{1+\Sigma}{2} = a^2 + |\vec q|^2 = 1 + |\vec w|^2$, so $\cosh^2\frac{\theta_{\mathrm{bst}}}{2} - |\vec w|^2 = 1$ and
+From (6) and $\Sigma$ one has $\cosh^2\frac{\theta_{\mathrm{rap}}}{2} = \frac{1+\Sigma}{2} = a^2 + |\vec q|^2 = 1 + |\vec w|^2$, so $\cosh^2\frac{\theta_{\mathrm{rap}}}{2} - |\vec w|^2 = 1$ and
 $$
-\mathrm{Sc}(\tilde u_{\mathrm r}) = \frac{a}{\cosh\frac{\theta_{\mathrm{bst}}}{2}}.
+\mathrm{Sc}(\tilde u_{\mathrm r}) = \frac{a}{\cosh\frac{\theta_{\mathrm{rap}}}{2}}.
 $$
 Because $\tilde u_{\mathrm r}$ is a unit real quaternion — a spatial rotation rotor — it has the form $\tilde u_{\mathrm r} = \cos\frac{\theta_W}{2} + \sin\frac{\theta_W}{2}\vec u_{\mathrm r}$ with $\vec u_{\mathrm r}$ its axis. Comparing scalar parts identifies the **Thomas–Wigner angle** $\theta_W$:
 $$
-\cos\frac{\theta_W}{2} = \frac{a}{\cosh\frac{\theta_{\mathrm{bst}}}{2}}
-= \frac{\cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2} + \sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\cos\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{bst}}}{2}},
+\cos\frac{\theta_W}{2} = \frac{a}{\cosh\frac{\theta_{\mathrm{rap}}}{2}}
+= \frac{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2} + \sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{rap}}}{2}},
 \tag{9}
 $$
-and, since $|\vec q|^2 = \sinh^2\frac{\theta_{\mathrm{bst},1}}{2}\sinh^2\frac{\theta_{\mathrm{bst},2}}{2}\sin^2\theta_{\mathrm{btw}}$ and $\sin\frac{\theta_W}{2} = |\vec q|/\cosh\frac{\theta_{\mathrm{bst}}}{2}$,
+and, since $|\vec q|^2 = \sinh^2\frac{\theta_{\mathrm{rap},1}}{2}\sinh^2\frac{\theta_{\mathrm{rap},2}}{2}\sin^2\theta_{\mathrm{btw}}$ and $\sin\frac{\theta_W}{2} = |\vec q|/\cosh\frac{\theta_{\mathrm{rap}}}{2}$,
 $$
 \boxed{\;\tan\frac{\theta_W}{2} = \frac{|\vec q|}{a}
-= \frac{\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2} + \sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\cos\theta_{\mathrm{btw}}}\;}
+= \frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2} + \sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta_{\mathrm{btw}}}\;}
 \tag{10}
 $$
-The numerator is non-negative for $0<\theta_{\mathrm{btw}}<\pi$ and the denominator $a$ is positive for every $\theta_{\mathrm{btw}}$, since $a\ge\cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2} - \sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2} = \cosh\frac{\theta_{\mathrm{bst},1}-\theta_{\mathrm{bst},2}}{2}>0$. Hence $0\le\theta_W<\pi$. The rotation axis is the normal to the plane of the two boost directions,
+The numerator is non-negative for $0<\theta_{\mathrm{btw}}<\pi$ and the denominator $a$ is positive for every $\theta_{\mathrm{btw}}$, since $a\ge\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2} - \sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2} = \cosh\frac{\theta_{\mathrm{rap},1}-\theta_{\mathrm{rap},2}}{2}>0$. Hence $0\le\theta_W<\pi$. The rotation axis is the normal to the plane of the two boost directions,
 $$
 \vec u_{\mathrm r} = \vec u_{\vec v_{b_2}\times\vec v_{b_3}},
 \tag{11}
@@ -199,16 +199,16 @@ which we verified numerically in several non-coplanar configurations; it is the 
 $$
 \tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1} = \tilde H_\Psi\tilde u_{\mathrm r},
 \qquad
-\tilde H_\Psi = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_4,
+\tilde H_\Psi = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_4,
 \qquad
 \tilde u_{\mathrm r} = \cos\frac{\theta_W}{2} + \sin\frac{\theta_W}{2}\vec u_{\vec v_{b_2}\times\vec v_{b_3}}.
 \tag{12}
 $$
-The rotation is intrinsic, but the split of $P$ into boost and rotation is only canonical in the right-polar sense (12). The alternative left-polar form $P = \tilde u_{\mathrm r}\tilde{H}_{\Psi,2}$ with $\tilde{H}_{\Psi,2} = \tilde u_{\mathrm r}^{-1}\tilde H_\Psi\tilde u_{\mathrm r}$ is an equally valid boost-times-rotation decomposition, with a boost of the same rapidity $\theta_{\mathrm{bst}}$ but a different axis; only $\theta_{\mathrm{bst}}$ and $\theta_W$ are convention-independent. This is the sense in which the parent's statement that a non-collinear product is "a boost plus a spatial rotation" is complete only after the ordering is fixed.
+The rotation is intrinsic, but the split of $P$ into boost and rotation is only canonical in the right-polar sense (12). The alternative left-polar form $P = \tilde u_{\mathrm r}\tilde{H}_{\Psi,2}$ with $\tilde{H}_{\Psi,2} = \tilde u_{\mathrm r}^{-1}\tilde H_\Psi\tilde u_{\mathrm r}$ is an equally valid boost-times-rotation decomposition, with a boost of the same rapidity $\theta_{\mathrm{rap}}$ but a different axis; only $\theta_{\mathrm{rap}}$ and $\theta_W$ are convention-independent. This is the sense in which the parent's statement that a non-collinear product is "a boost plus a spatial rotation" is complete only after the ordering is fixed.
 
-**(c)** For equal orthogonal rapidities, $\theta_{\mathrm{rap},1} = \theta_{\mathrm{rap},2} = \theta_{\mathrm{rap}}$ and $\theta_{\mathrm{btw}} = \pi/2$, so $\cosh\theta_{\mathrm{rap}} = \cosh^2\theta_{\mathrm{rap}}$ and $a = \cosh^2\frac{\theta_{\mathrm{bst}}}{2}$. Then $\cos\frac{\theta_W}{2} = \cosh^2\frac{\theta_{\mathrm{bst}}}{2}\big/\cosh\frac{\theta_{\mathrm{bst}}}{2}$, and (10) collapses to
+**(c)** For equal orthogonal rapidities, $\theta_{\mathrm{rap},1} = \theta_{\mathrm{rap},2} = \theta_{\mathrm{rap}}$ and $\theta_{\mathrm{btw}} = \pi/2$, so $\cosh\theta_{\mathrm{rap}} = \cosh^2\theta_{\mathrm{rap},1}$ and $a = \cosh^2\frac{\theta_{\mathrm{rap},1}}{2}$. Then $\cos\frac{\theta_W}{2} = \cosh^2\frac{\theta_{\mathrm{rap}}}{2}\big/\cosh\frac{\theta_{\mathrm{rap}}}{2}$, and (10) collapses to
 $$
-\tan\frac{\theta_W}{2} = \frac{\sinh^2\frac{\theta_{\mathrm{bst}}}{2}}{\cosh^2\frac{\theta_{\mathrm{bst}}}{2}} = \tanh^2\frac{\theta_{\mathrm{bst}}}{2}.
+\tan\frac{\theta_W}{2} = \frac{\sinh^2\frac{\theta_{\mathrm{rap}}}{2}}{\cosh^2\frac{\theta_{\mathrm{rap}}}{2}} = \tanh^2\frac{\theta_{\mathrm{rap}}}{2}.
 \tag{13}
 $$
 This is exact; it was checked numerically for $\theta_{\mathrm{rap}} = 0.5, 1, 1.5, 2, 3$ to $10^{-12}$.
@@ -243,7 +243,7 @@ with the square root branch selected by $\mathrm{Sc}(\tilde U_{\Psi,\mathrm b})>
 **Solution. (a)** With $\tilde{V}_{\Phi}^{\natural} = \gamma(i\,e_t - \vec v)$,
 $$
 -i\tilde{V}_{\Phi}^{\natural} = -i\gamma\left(i\,e_t - \vec v\right)
-= \gamma\,e_t + i\gamma\vec v.
+= \gamma\,e_t + i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}.
 $$
 Writing $\gamma = \cosh\theta_{\mathrm{rap}}$, $\gamma v = \sinh\theta_{\mathrm{rap}}$, this is
 $$
@@ -252,15 +252,15 @@ $$
 $$
 where the exponential is hyperbolic because $(i\vec u_6)^2 = i^2\vec u_6^2 = (-1)(-1) = +e_t$. Its positive Hermitian square root is
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_6,
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_6,
 $$
-which is precisely the boost biquaternion of *The Lorentz Transformation as a Biquaternionic Rotation* with $\vec u_x = \vec u_6$ and rapidity $\theta_{\mathrm{rap}} = \operatorname{atanh}(v)$. It is Hermitian and of unit norm. The element $-i\tilde{V}_{\Phi}^{\natural}$ has eigenvalues $\exp(\pm\theta_{\mathrm{rap}})>0$ in the matrix representation, so its two square roots are $\pm\tilde U_{\Psi,\mathrm b}$; the choice $\mathrm{Sc}>0$ selects $+\tilde U_{\Psi,\mathrm b}$. Note that the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$, the boost of rapidity $-\theta_{\mathrm{bst}}$, is **not** a square root of $-i\tilde{V}_{\Phi}^{\natural}$: it squares to $\cosh\theta_{\mathrm{bst}} - i\sinh\theta_{\mathrm{bst}}\vec u_6$. The two square roots differ by the kernel element $-1$ of $SL(2,\mathbb{C})\to SO^+(1,3)$ and generate the same Lorentz transformation; the conjugate is a different transformation.
+which is precisely the boost biquaternion of *The Lorentz Transformation as a Biquaternionic Rotation* with $\vec u_x = \vec u_6$ and rapidity $\theta_{\mathrm{rap}} = \operatorname{atanh}(v)$. It is Hermitian and of unit norm. The element $-i\tilde{V}_{\Phi}^{\natural}$ has eigenvalues $\exp(\pm\theta_{\mathrm{rap}})>0$ in the matrix representation, so its two square roots are $\pm\tilde U_{\Psi,\mathrm b}$; the choice $\mathrm{Sc}>0$ selects $+\tilde U_{\Psi,\mathrm b}$. Note that the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$, the boost of rapidity $-\theta_{\mathrm{rap}}$, is **not** a square root of $-i\tilde{V}_{\Phi}^{\natural}$: it squares to $\cosh\theta_{\mathrm{rap}} - i\sinh\theta_{\mathrm{rap}}\vec u_6$. The two square roots differ by the kernel element $-1$ of $SL(2,\mathbb{C})\to SO^+(1,3)$ and generate the same Lorentz transformation; the conjugate is a different transformation.
 
-**(b)** Since $\tilde U_{\Psi,\mathrm b}$ is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, and $P\,\tilde{V}_{\Phi}\,P^\dagger$ for the pure boost reduces to a computation already made in Problem 1 with $\vec v_b = \vec v$ and $\theta_{\mathrm{bst}} = \theta_{\mathrm{bst}}$; by part (d) there, the rapidities subtract, $\theta_{\mathrm{rap}}-\theta_{\mathrm{rap}} = 0$, giving
+**(b)** Since $\tilde U_{\Psi,\mathrm b}$ is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, and $P\,\tilde{V}_{\Phi}\,P^\dagger$ for the pure boost reduces to a computation already made in Problem 1 with $\vec v_b = \vec v$ and $\theta_{\mathrm{rap},b} = \theta_{\mathrm{rap}}$; by part (d) there, the rapidities subtract, $\theta_{\mathrm{rap}}-\theta_{\mathrm{rap}} = 0$, giving
 $$
 \boxed{\;\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*} = i\,e_t\;}
 $$
-Equivalently, directly: $\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*} = i\gamma\tilde U_{\Psi,\mathrm b}^2 + \gamma v\,\tilde U_{\Psi,\mathrm b}\vec u_6\tilde U_{\Psi,\mathrm b}$, and since $\tilde U_{\Psi,\mathrm b}$ commutes with $\vec u_6$, $\tilde U_{\Psi,\mathrm b}\vec u_6\tilde U_{\Psi,\mathrm b} = \vec u_6\tilde U_{\Psi,\mathrm b}^2 = \cosh\theta_{\mathrm{bst}}\,\vec u_6 - i\sinh\theta_{\mathrm{bst}}$. Hence the vector part is $\gamma v\cosh\theta_{\mathrm{bst}} - \gamma\sinh\theta_{\mathrm{bst}} = \gamma\sinh\theta_{\mathrm{bst}} - \gamma\sinh\theta_{\mathrm{bst}} = 0$ and the scalar part is $i\,\gamma(\cosh\theta_{\mathrm{rap}} - \tanh\theta_{\mathrm{rap}}\sinh\theta_{\mathrm{rap}}) = ic$. So (14) is the rotor of the transformation *lab $\to$ rest*.
+Equivalently, directly: $\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*} = i\gamma\tilde U_{\Psi,\mathrm b}^2 + \gamma v\,\tilde U_{\Psi,\mathrm b}\vec u_6\tilde U_{\Psi,\mathrm b}$, and since $\tilde U_{\Psi,\mathrm b}$ commutes with $\vec u_6$, $\tilde U_{\Psi,\mathrm b}\vec u_6\tilde U_{\Psi,\mathrm b} = \vec u_6\tilde U_{\Psi,\mathrm b}^2 = \cosh\theta_{\mathrm{rap}}\,\vec u_6 - i\sinh\theta_{\mathrm{rap}}$. Hence the vector part is $\gamma v\cosh\theta_{\mathrm{rap}} - \gamma\sinh\theta_{\mathrm{rap}} = \gamma\sinh\theta_{\mathrm{rap}} - \gamma\sinh\theta_{\mathrm{rap}} = 0$ and the scalar part is $i\,\gamma(\cosh\theta_{\mathrm{rap}} - \tanh\theta_{\mathrm{rap}}\sinh\theta_{\mathrm{rap}}) = ic$. So (14) is the rotor of the transformation *lab $\to$ rest*.
 
 **(c)** Conjugating the rest four-velocity by $\tilde U_{\Psi,\mathrm b}$ instead gives
 $$
@@ -270,7 +270,7 @@ $$
 $$
 whose induced velocity is $-\tanh\theta_{\mathrm{rap}}\,\vec u_6 = -\vec v$. Thus the rotor built from $\tilde{V}_{\Phi}$ carries the lab to the rest frame and, applied in the opposite direction, produces the *negative* of the particle's velocity. The rotor that carries the rest frame to $\tilde{V}_{\Phi}$ is the inverse, i.e. the quaternion conjugate:
 $$
-\tilde U_{\Psi,\mathrm b}^{\natural}\,(i\,e_t)\,\overline{\tilde U_{\Psi,\mathrm b}} = i\,(\tilde U_{\Psi,\mathrm b}^{\natural})^2 = i\cosh\theta_{\mathrm{bst}}\,e_t + \sinh\theta_{\mathrm{bst}}\,\vec u_6,
+\tilde U_{\Psi,\mathrm b}^{\natural}\,(i\,e_t)\,\overline{\tilde U_{\Psi,\mathrm b}} = i\,(\tilde U_{\Psi,\mathrm b}^{\natural})^2 = i\cosh\theta_{\mathrm{rap}}\,e_t + \sinh\theta_{\mathrm{rap}}\,\vec u_6,
 \qquad \text{velocity} = +\vec v.
 $$
 The sign is therefore fixed entirely by whether one uses $\tilde{V}_{\Phi}^{\natural}$ (as the parent does) or $\tilde{V}_{\Phi}$ in (14): the conjugate in the formula is what makes (14) the lab-to-rest rotor. The parent writes the formula but does not state the direction; a reader who reads "the boost biquaternion associated with $\tilde{V}_{\Phi}$" as the rotor that *produces* $\tilde{V}_{\Phi}$ will use $\tilde U_{\Psi,\mathrm b}$ where $\tilde U_{\Psi,\mathrm b}^{\natural}$ is required and obtain $-\vec v$ instead of $+\vec v$. This is a genuine gap in the parent's statement, although the formula itself is correct and its displayed verification (the four-potential transformation with $\vec v_b$ the boost velocity) is in the consistent direction.
@@ -313,7 +313,7 @@ Both carry the same factor $\tau\frac{d\xi}{d\tau}$ that a fixed rapidity would 
 $$
 \beta(\tau) = \frac{\tanh\xi + \tau\frac{d\xi}{d\tau}}{1 + \tau\frac{d\xi}{d\tau}\tanh\xi},
 $$
-which is the same rational form as the addition law of Problem 2(b), with $\tau\frac{d\xi}{d\tau}$ in the place of $\tanh\theta_{\mathrm{bst},2}$. Whenever $|\tau\frac{d\xi}{d\tau}| < 1$ it is exactly $\tanh(\xi + \operatorname{atanh}(\tau\frac{d\xi}{d\tau}))$, so the acceleration acts as an added rapidity and the bound $\beta < 1$ holds. For $|\tau\frac{d\xi}{d\tau}| > 1$ no real rapidity has that tangent, and the bound is no longer forced: $\beta$ can pass through $1$.
+which is the same rational form as the addition law of Problem 2(b), with $\tau\frac{d\xi}{d\tau}$ in the place of $\tanh\theta_{\mathrm{rap},2}$. Whenever $|\tau\frac{d\xi}{d\tau}| < 1$ it is exactly $\tanh(\xi + \operatorname{atanh}(\tau\frac{d\xi}{d\tau}))$, so the acceleration acts as an added rapidity and the bound $\beta < 1$ holds. For $|\tau\frac{d\xi}{d\tau}| > 1$ no real rapidity has that tangent, and the bound is no longer forced: $\beta$ can pass through $1$.
 
 **(c)** With $A = \cosh\xi$, $B = \sinh\xi$, $p = \tau\frac{d\xi}{d\tau}$, the two derivatives are $B + pA$ and $A + pB$, so
 $$
@@ -335,7 +335,7 @@ The following are left to the reader; they extend the same tools and use the sam
 
 1. **Boosting a four-momentum.** Starting from $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ and Problem 1, show that $\tilde U_{\vec v_b}\tilde{P}_{\Phi}\tilde U_{\vec v_b}^{*} = iE_2\,e_t + \vec p_2$ with $E_2 = \gamma_b(E-\vec v_b\cdot\vec p)$ and $\vec p_2 = \vec p + (\gamma_b-1)\frac{\vec v_b\cdot\vec p}{v_b^2}\vec v_b - \gamma_b E\,\vec v_b$. Verify the mass shell $\tilde P_{\Phi,2}{\tilde P_{\Phi,2}^{\natural}} = -m^2$ and recover the aberration of light by setting $m=0$.
 
-2. **Antiparallel boosts.** For $\vec u_z = -\vec u_y$, show that $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is a pure boost of rapidity $|\theta_{\mathrm{bst},1}-\theta_{\mathrm{rap},2}|$ (with the sign determined by which rapidity is larger) and that the Wigner angle (10) vanishes. Deduce the subtraction formula $w = |v_{b_1}-v_{b_2}|/(1-v_{b_1}v_{b_2})$ and compare with Problem 1(d).
+2. **Antiparallel boosts.** For $\vec u_z = -\vec u_y$, show that $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is a pure boost of rapidity $|\theta_{\mathrm{rap},1}-\theta_{\mathrm{rap},2}|$ (with the sign determined by which rapidity is larger) and that the Wigner angle (10) vanishes. Deduce the subtraction formula $w = |v_{b_1}-v_{b_2}|/(1-v_{b_1}v_{b_2})$ and compare with Problem 1(d).
 
 3. **The two orderings.** Show that $\tilde U_{\Psi,\mathrm b,1}\tilde U_{\Psi,\mathrm b,2}$ and $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ are related by conjugation with a unit quaternion, and determine the relative rotation. For equal projected rapidities show that the relative rotation is by $2\theta_W$ about $\vec u_{\vec v_{b_2}\times\vec v_{b_3}}$.
 
@@ -349,13 +349,13 @@ The following are left to the reader; they extend the same tools and use the sam
 
 We have applied the boost biquaternion and the rotor conjugation to four-velocities and to the composition of boosts.
 
-1. **Boosting a four-velocity.** For $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$ and $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_x$, the rotor conjugation gives (1): a four-velocity in $\mathbb{B}_{\Phi}$ with $N = -1$, scalar part $i\,\gamma_b\gamma(1-\vec v_b\cdot\vec v)$, and vector part $\gamma[\vec v+(\gamma_b-1)\frac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b-\gamma_b\vec v_b]$. The induced velocity is the standard parallel–perpendicular transformation (2); in the collinear case it is the rapidity subtraction $v_2 = (v-v_b)/(1-v_b v)$.
+1. **Boosting a four-velocity.** For $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$ and $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_x$, the rotor conjugation gives (1): a four-velocity in $\mathbb{B}_{\Phi}$ with $N = -1$, scalar part $i\,\gamma_b\gamma(1-\vec v_b\cdot\vec v)$, and vector part $\gamma[\vec v+(\gamma_b-1)\frac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b-\gamma_b\vec v_b]$. The induced velocity is the standard parallel–perpendicular transformation (2); in the collinear case it is the rapidity subtraction $v_2 = (v-v_b)/(1-v_b v)$.
 
 2. **Collinear composition.** Two boosts along one direction multiply to a pure boost of summed rapidity, (3), giving rapidity addition and the velocity-addition formula $w = (v_{b_1}+v_{b_2})/(1+v_{b_1}v_{b_2})$.
 
-3. **Non-collinear composition.** The product $P = \tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is Hermitian only for parallel or antiparallel directions; otherwise it is a boost times a rotation, with total rapidity (8) and Thomas–Wigner angle (9)–(10), $\tan\frac{\theta_W}{2} = \frac{\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2}+\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\cos\theta_{\mathrm{btw}}}$, about the axis $\vec u_{\vec v_{b_2}\times\vec v_{b_3}}$ (11). For equal orthogonal rapidities $\tan\frac{\theta_W}{2} = \tanh^2\frac{\theta_{\mathrm{bst}}}{2}$ exactly. The numerical instance $\theta_{\mathrm{bst},1}=\theta_{\mathrm{rap},2}=\operatorname{atanh}0.6$, orthogonal, has composed speed $0.7683749$ and Wigner angle $12.68038^{\circ}$.
+3. **Non-collinear composition.** The product $P = \tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is Hermitian only for parallel or antiparallel directions; otherwise it is a boost times a rotation, with total rapidity (8) and Thomas–Wigner angle (9)–(10), $\tan\frac{\theta_W}{2} = \frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2}+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta_{\mathrm{btw}}}$, about the axis $\vec u_{\vec v_{b_2}\times\vec v_{b_3}}$ (11). For equal orthogonal rapidities $\tan\frac{\theta_W}{2} = \tanh^2\frac{\theta_{\mathrm{rap}}}{2}$ exactly. The numerical instance $\theta_{\mathrm{rap},1}=\theta_{\mathrm{rap},2}=\operatorname{atanh}0.6$, orthogonal, has composed speed $0.7683749$ and Wigner angle $12.68038^{\circ}$.
 
-4. **The parent's square-root relation.** $\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}} = \cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_6$ is correct, with the branch $\mathrm{Sc}>0$; it is the **lab-to-rest** rotor, since $\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*} = i\,e_t$ and $\tilde U_{\Psi,\mathrm b}(i\,e_t)\tilde U_{\Psi,\mathrm b}^{*}$ has velocity $-\vec v$. The rest-to-lab rotor is the conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The four-velocity determines the rotor only up to a rotation of the rest frame; (14) selects the Hermitian representative.
+4. **The parent's square-root relation.** $\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}} = \cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_6$ is correct, with the branch $\mathrm{Sc}>0$; it is the **lab-to-rest** rotor, since $\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*} = i\,e_t$ and $\tilde U_{\Psi,\mathrm b}(i\,e_t)\tilde U_{\Psi,\mathrm b}^{*}$ has velocity $-\vec v$. The rest-to-lab rotor is the conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The four-velocity determines the rotor only up to a rotation of the rest frame; (14) selects the Hermitian representative.
 
 5. **A varying rapidity.** When the boost parameter is a function $\xi(\tau)$ of a scalar trajectory parameter, the coordinate velocity (Problem 5) is $\beta = (\tanh\xi + \tau\frac{d\xi}{d\tau})/(1 + \tau\frac{d\xi}{d\tau}\tanh\xi)$, the same rational form as the addition law with $\tau\frac{d\xi}{d\tau}$ replacing a second rapidity, and the worldline is timelike exactly while $|\tau\frac{d\xi}{d\tau}| < 1$. For $\xi = \alpha\tau$ the velocity reaches $1$ at $\alpha\tau = 1$ and peaks at $\beta = 1.02049$ at $\alpha\tau = \sqrt{2}$. This is not a counterexample to Problem 2: it composes a *varying* rotor, not two fixed rapidities, and past $|\tau\frac{d\xi}{d\tau}| = 1$ the worldline is no longer timelike.
 
@@ -376,14 +376,14 @@ The exercise has also tested the parent. The parent's formula (14) is correct on
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t+\vec p_\Phi$ | Four-momentum |
 | $\gamma = (1-\vec v^{2})^{-1/2}$, $\gamma_b$ | Lorentz factors |
-| $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_x$ | Boost biquaternion, $\tanh\theta_{\mathrm{bst}} = v_b$ |
+| $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_x$ | Boost biquaternion, $\tanh\theta_{\mathrm{rap},b} = v_b$ |
 | $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rap},1}$, $\theta_{\mathrm{rap},2}$ | Rapidities |
 | $\vec v_b$, $\vec {u_y}_i$ | Boost velocity, boost directions |
 | $\theta_{\mathrm{btw}}$ | Angle between $\vec u_y$ and $\vec u_z$ |
 | $P = \tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ | Product of two boost rotors |
 | $a$, $\vec q$, $\vec w$ | Real scalar, real vector, real vector in $P = a+\vec q+i\vec w$ |
 | $\tilde H_\Psi$, $\tilde u_{\mathrm r}$ | Boost part and rotation part of $P = \tilde H_\Psi\tilde u_{\mathrm r}$ |
-| $\theta_{\mathrm{rap}}$ | Total rapidity, $\cosh\theta_{\mathrm{rap}} = \cosh\theta_{\mathrm{bst},1}\cosh\theta_{\mathrm{bst},2}+\sinh\theta_{\mathrm{bst},1}\sinh\theta_{\mathrm{bst},2}\cos\theta_{\mathrm{btw}}$ |
+| $\theta_{\mathrm{rap}}$ | Total rapidity, $\cosh\theta_{\mathrm{rap}} = \cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}+\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2}\cos\theta_{\mathrm{btw}}$ |
 | $\theta_W$ | Thomas–Wigner angle |
 | $\vec u_4$ | Axis of the boost part $\tilde H_\Psi$ |
 | $\vec u_{\mathrm r} = \vec u_{\vec v_{b_2}\times\vec v_{b_3}}$ | Axis of the Wigner rotation |

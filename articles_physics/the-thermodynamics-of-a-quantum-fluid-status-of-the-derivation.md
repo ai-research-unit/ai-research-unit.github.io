@@ -101,7 +101,7 @@ Five identifications, one declaration, one sign, one length. That is what the fr
 
 Transcribed: that $Z$ is a trace and that the thermal state is specified by a four-vector. The article's thermal element is $\tilde\beta_\Phi=\beta\tilde V_\Phi=\beta\gamma(ie_t+\vec v)$ with norm $-\beta^{2}$, and the exponent is the contraction $-2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}$, which is $\beta \nu_m$ and is independent of $\gamma$ and of $\vec v$.
 
-Added: the statement that the frame dependence is in the element and not in the trace. $Z(\beta,\vec v)=Z(\beta,\vec 0)$, so the moving frame has no partition function of its own; the observed period is $\beta_{\mathrm{obs}}=\gamma\beta=\beta\sinh\theta_{\mathrm{rap}}$ and the observed temperature $T_{\mathrm{obs}}=T/\gamma$, with $\beta_{\mathrm{obs}}T_{\mathrm{obs}}$ constant to twelve decimal places at three velocities. Added: the Matsubara condition tilts — periodicity along $\tilde\beta_\Phi$, with the invariant statement $2\pi\nu_{\Phi,\jmath}\beta_{\Phi,\jmath}=2\pi n$ and not the spacing.
+Added: the statement that the frame dependence is in the element and not in the trace. $Z(\beta,\vec v)=Z(\beta,\vec 0)$, so the moving frame has no partition function of its own; the observed period is $\beta_{\mathrm{obs}}=\sinh\theta_{\mathrm{rap}}=\beta\sinh\theta_{\mathrm{rap}}$ and the observed temperature $T_{\mathrm{obs}}=T/\gamma$, with $\beta_{\mathrm{obs}}T_{\mathrm{obs}}$ constant to twelve decimal places at three velocities. Added: the Matsubara condition tilts — periodicity along $\tilde\beta_\Phi$, with the invariant statement $2\pi\nu_{\Phi,\jmath}\beta_{\Phi,\jmath}=2\pi n$ and not the spacing.
 
 The article's closing sentence says so.
 

@@ -5,12 +5,12 @@
 
 **Claim.** The short-wavelength corner uses $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ with
 $\bar\lambda_{C}=1/m$. In the parent the sixteen scalars have two masses, fifteen at $\mu_{\Xi}$ and one
-at $\mu_{\Xi}+4\mu_{s}$, so the corner prints two numbers and the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ holds
+at $\mu_{\Xi}+4\mu_{s}$, so the corner prints two numbers and the identity $\varepsilon_{\mathrm{ad}}=1/(\sinh\theta_{\mathrm{rap}})$ holds
 twice. Here all sixteen have $\mu_{\Xi}$, so it prints one number sixteen times. Nothing is absent: every
 component keeps a mass and a length. The deletion shows as a collapse of a dispersion, not as an absence.
 
 $$
-\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }1/\mu_{\Xi},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}\ \text{holds identically sixteen times.}\;}
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }1/\mu_{\Xi},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\sinh\theta_{\mathrm{rap}})=\operatorname{csch}\theta_{\mathrm{rap}}\ \text{holds identically sixteen times.}\;}
 $$
 
 | quantity | the parent | this case |
@@ -37,7 +37,7 @@ $$
 5. **A collapse, not a loss.** No mass vanished, no length diverged, no rest frame disappeared. The image of the
    corner's output fell from two points to one.
 
-6. **The identity survives.** $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ holds on every component at the common mass, so the
+6. **The identity survives.** $\varepsilon_{\mathrm{ad}}=1/(\sinh\theta_{\mathrm{rap}})$ holds on every component at the common mass, so the
    corner still ties the adiabatic expansion to a velocity statement. It prints the same velocity ratio sixteen
    times, not sixteen different ones.
 

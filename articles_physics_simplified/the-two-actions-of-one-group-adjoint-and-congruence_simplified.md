@@ -54,7 +54,7 @@ and the adjoint fixes the boost axis too, since a boost lies in the Cartan direc
 Under the congruence, with $\tilde U_{\mathrm b}$ Hermitian,
 
 $$
-\mathrm{Cg}_{\tilde U_{\mathrm b}}(ie_t)=ie_t\tilde U_{\mathrm b}\tilde U_{\mathrm b}^{*}=i\cosh\theta_{\mathrm{bst}}\,e_t-\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b},
+\mathrm{Cg}_{\tilde U_{\mathrm b}}(ie_t)=ie_t\tilde U_{\mathrm b}\tilde U_{\mathrm b}^{*}=i\cosh\theta_{\mathrm{rap}}\,e_t-\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
 $$
 
 which is the four-velocity of a frame moving with speed $\tanh\theta_{\mathrm{rap}}$ along $-\vec u_{\mathrm b}$ — the sign being the passive reading, the frame boosted along $+\vec u_{\mathrm b}$ with the coordinate velocity of the original rest frame reversed. Verified at rapidity $0.8$: the image is $1.337435\,ie_t-0.888106\,\vec u_{\mathrm b}$, against $\cosh 0.8=1.337435$ and $\sinh 0.8=0.888106$.

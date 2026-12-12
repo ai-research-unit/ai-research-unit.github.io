@@ -1,0 +1,1655 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/2090034
+
+
+
+Quaternionic fundamental solutions for the numerical analysis of
+electromagnetic scattering problems
+
+Article · July 2002
+Source: arXiv
+
+
+
+
+CITATIONS                                                                                                  READS
+4                                                                                                          26
+
+
+3 authors:
+
+                Kira V. Khmelnytskaya                                                                                   Vladislav V Kravchenko
+                Autonomous University of Queretaro                                                                      Center for Research and Advanced Studies of the National Polytechnic Institute
+                28 PUBLICATIONS 237 CITATIONS                                                                           141 PUBLICATIONS 1,603 CITATIONS
+
+                  SEE PROFILE                                                                                             SEE PROFILE
+
+
+
+                Vladimir Rabinovich
+                Instituto Politécnico Nacional
+                197 PUBLICATIONS 1,303 CITATIONS
+
+                  SEE PROFILE
+
+
+
+
+Some of the authors of this publication are also working on these related projects:
+
+
+                         Acoustic wave propagation in ocean View project
+
+
+
+                         DETERMINATION OF A LINEAR DIFFERENTIAL EQUATION ON HALF–LINE AND ITS SPECTRAL DISTRIBUTION FUNCTION FROM THE OTHERS RELATED View project
+
+
+
+
+ All content following this page was uploaded by Vladimir Rabinovich on 29 January 2013.
+
+ The user has requested enhancement of the downloaded file.
+                                         Quaternionic fundamental solutions for the
+
+
+
+
+arXiv:math-ph/0206013v1 10 Jun 2002
+                                      numerical analysis of electromagnetic scattering
+                                                                      problems
+
+                                        Kira V. Khmelnytskaya, Vladislav V. Kravchenko                          and
+                                                               Vladimir S. Rabinovich
+                                                      Depto. de Telecomunicaciones, SEPI
+                                               Escuela Superior de Ingenierı́a Mecánica y Eléctrica
+                                                           Instituto Politécnico Nacional
+                                                               C.P.07738 México D.F.,
+                                                                        MEXICO
+
+                                                                   February 5, 2008
+
+
+                                                                         Abstract
+
+                                          We propose a new class of fundamental solutions for the numerical analysis of
+                                       boundary value problems for the Maxwell equations. We prove completeness of
+                                       systems of such fundamental solutions in appropriate Sobolev spaces on a smooth
+                                       boundary and support the relevancy of our approach by numerical results.
+                                          Key words: Maxwell equations, quaternionic analysis, fundamental solu-
+                                       tions
+                                          AMS subject classification: 30G35, 78M25
+
+
+
+
+                                                                              1
+1     Introduction
+The method of fundamental solutions or which is the same of discrete sources (we
+will keep to the first name) is a widely used technique for the numerical solution of
+elliptic boundary value problems which falls in the class of so called boundary methods
+reducing problems in n -dimensional domains to some equations on their (n − 1) -
+dimensional boundaries. It is applicable when a fundamental solution of the differential
+equation of the problem is known and the completeness of an infinite system of such
+fundamental solutions with singularities (sources) placed outside the domain of the
+problem is proved. The original idea of the method emerged in sixties [3, 15, 16] and
+since then the method of fundamental solutions was successfully used in geophysics,
+acoustics, elasticity theory, electromagnetism and other fields. We refer the reader to
+the books [1, 5] and to the review [7] for bibliography and more information about the
+method.
+    The aim of the present paper is to propose necessary elements for the application of
+the method of fundamental solutions to boundary value problems of electromagnetic
+scattering theory, in particular, to introduce a system of fundamental solutions for
+Maxwell’s equations and to prove its completeness in appropriate functional spaces.
+Here an explanation is needed because all this seems to represent nothing new. Let
+us start with the concept of a fundamental solution for a system of partial differential
+equations with n unknowns and n equations of the form Au = 0 , where A is a
+differential operator. Usually (see, e.g., [21, p. 179]) it is defined as a matrix n × n ,
+denoted by Φ , such that
+
+                                       AΦ = δEn ,                                     (1)
+
+where δ is the Dirac delta function and En is the n × n identity matrix. Never-
+theless such a definition has no clear physical interpretation as a field generated by a
+point source, the usual meaning of the fundamental solution. In this sense the elec-
+tromagnetic fields produced by an electric and a magnetic dipoles are closer to the
+
+
+                                            2
+physical meaning of a fundamental solution and sometimes they are called the funda-
+mental solutions of the Maxwell system [4, Sect. 4.2], but then it is not clear how can
+they be used for the analytical solution of homogeneous and inhomogeneous Maxwell’s
+equations, usually based on property (1).
+    We propose another possibility, a fundamental solution which enjoys both prop-
+erties. It satisfies (1) in a sense explained below and has a clear meaning of a field
+generated by a point source. Moreover, we prove the completeness of an infinite system
+of such fundamental solutions in appropriate Sobolev spaces which makes it possible to
+apply our system to the numerical solution of boundary value problems for Maxwell’s
+equations in chiral media.
+    The construction of the system of fundamental solutions for the Maxwell equations
+proposed here is based on some elements of quaternionic analysis which seems to be
+the most appropriate formalism for this task. The solutions obtained are complex
+quaternions, that is instead to be a pair of three-component vectors, they have four
+components. Due to their lower singularity and simple form the numerical application
+of them is easier and more natural compared with solutions based on a matrix approach
+(see [1, 5]).
+    The main idea to obtain the quaternionic fundamental solutions for Maxwell’s
+equations consists in the quaternionic diagonalization of Maxwell’s equations proposed
+in [11] (see also [14, 12]). The Maxwell equations for an isotropic homogeneous medium
+are reduced to a pair of quaternionic equations in which the unknown functions are
+separated. For each of these equations a fundamental solution is easily constructed and
+then linear combinations of them will give the required system of fundamental solutions
+for Maxwell’s equations. The main difficulty constitutes the proof of completeness of
+this system. We base our proof on the completeness of a system of fundamental
+solutions of the Helmholtz operator in the kernel of this operator in L2 -norm and
+make use of a quaternionic decomposition of the kernel of the Helmholtz operator.
+    Our results are applied to Maxwell’s equations for chiral media but they are com-
+
+
+
+                                            3
+pletely new for a nonchiral case as well.
+
+
+
+2     Complex quaternions
+We shall denote by H(C) the set of complex quaternions (= biquaternions) (the letter
+H is frequently chosen in honor of the inventor of quaternions, W. R. Hamilton). Each
+                                                       P
+element a of H(C) is represented in the form a = 3k=0 ak ik where {ak } ⊂ C , i0
+is the unit and {ik | k = 1, 2, 3} are the quaternionic imaginary units, that is the
+standard basis elements possessing the following properties:
+
+
+
+                       i20 = i0 = −i2k ; i0 ik = ik i0 = ik ,   k = 1, 2, 3;
+
+
+
+
+                  i1 i2 = −i2 i1 = i3 ; i2 i3 = −i3 i2 = i1 ; i3 i1 = −i1 i3 = i2 .
+
+We denote the imaginary unit in C by i as usual. By definition i commutes with
+ik , k = 0, 3 .
+   The basic quaternionic imaginary units i1 , i2 and i3 can be identified with the
+basic coordinate vectors in a three-dimensional space. In this way a vector −
+                                                                            →
+                                                                            a from
+C3 is identified with the complex quaternion a1 i1 + a2 i2 + a3 i3 . We will use the so
+called vector representation of complex quaternions, each a ∈ H(C) is represented as
+follows a = a0 + −
+                 →a , where a0 is the scalar part of a sometimes denoted as Sc(a) = a0
+                                                    P
+and − →
+      a is the vector part of a : Vec(a) = − →a = 3k=1 ak ik . Complex quaternions of
+the form a = − →
+               a will be called purely vectorial.
+    In vector terms, the multiplication of two arbitrary complex quaternions a and b
+can be rewritten as follows:
+
+
+                                           h      i
+                                      −→        −→     −
+                                                       →
+                  a · b = a0 b0 − < −
+                                    →
+                                    a, b >+ −→
+                                             a × b + a0 b + b0 −
+                                                               →
+                                                               a,
+
+
+                                                 4
+where
+
+
+                                         X         3
+                                  −→
+                              <−
+                               →
+                               a , b >:=   ak bk ∈ C,
+                                                  k=1
+
+
+
+
+                                             i1    i2   i3
+                               −→
+                           [−
+                            →
+                            a × b ] :=       a1 a2 a3        ∈ C3 .
+                                             b1 b2 b3
+
+    The complex quaternion a = a0 − −
+                                    →
+                                    a is called the conjugate of a . Let us denote
+by S the set of zero divisors from H(C) . We recall (see, e.g., [14]) that a ∈ S iff
+                 / S ∪ {0} then a−1 exists and a−1 = a/(a · a) .
+a · a = 0 . If a ∈
+
+
+
+3     Quaternionic differential operators
+We shall consider H(C) -valued functions depending on three variables x1 , x2 and x3 .
+On the set of such componentwise continuously differentiable functions the operator
+     P
+D = 3k=1 ik ∂k , where ∂k = ∂x∂ k , is defined. The expression Df , where f is an
+H(C) -valued function, can be rewritten in a vector form as follows
+
+
+                                    −→                −→
+                          Df = − div f + grad f0 + rot f .
+                        −→                             −→
+That is, Sc(Df ) = − div f and Vec(Df ) = grad f0 + rot f . The condition f ∈
+ker D is equivalent to the Moisil-Theodoresco system
+                              
+                                       −→
+                                     div f = 0,
+                                                                                   (2)
+                               grad f + rot −→
+                                              f = 0,
+                                         0
+
+which has been studied in hundreds of works (see, e.g., [2], [6]).
+    Denote Dα = D + αI , where α is a complex constant and I is the identity
+operator. As we will see in the subsequent pages, α has the meaning of a wave
+number. Having this in mind we will assume that α 6= 0 and Im α ≥ 0 .
+
+                                              5
+     We have the following factorization of the Helmholtz operator
+
+                              ∆ + α2 = −Dα D−α = −D−α Dα ,                               (3)
+
+which in particular means that any function satisfying the equation
+
+                                         Dα f = 0                                        (4)
+
+or
+
+                                         D−α f = 0                                       (5)
+
+also satisfies the Helmholtz equation
+
+                                      (∆ + α2 )f = 0.                                    (6)
+
+We will use the fundamental solution of the Helmholtz operator
+
+                                                   eiα|x|
+                                      θα (x) = −
+                                                   4π |x|
+
+which fulfills the Sommerfeld radiation condition at infinity.
+     Fundamental solutions Kα and K−α for the operators Dα and D−α respectively
+can be obtained easily using (3). We have that the functions
+
+                  Kα = −(D − α)θα          and         K−α = −(D + α)θ α
+
+satisfy the equations
+
+                                       D±α K±α = δ.
+
+More explicitly we have
+
+                                                x          x
+                             K±α (x) = (±α +       2 − iα     )θ α (x),
+                                               |x|        |x|
+             P3
+where x =      k=1 xk ik .   Note that K±α (x) are complex quaternionic functions with
+                                                                          x
+Sc(K±α (x)) = ±αθ α (x) and Vec(K±α (x)) = − grad θα (x) = ( |x|x 2 − iα |x| )θα (x) .
+
+                                               6
+    Let us introduce the following operators
+
+                                                 1
+                                    Π±α = ∓        D∓α
+                                                2α
+
+considering them on H(C) -valued functions from ker(∆ + α2 ) . Then we have the
+following statement (see the proof in [14, p. 36]).
+
+Proposition 1 The following relations hold:
+
+    1. Π2±α = Π±α ;
+
+    2. Πα Π−α = Π−α Πα = 0;
+
+    3. Πα + Π−α = I;
+
+    4. as im Π±α = ker D±α we have
+
+                              ker(∆ + α2 ) = ker Dα ⊕ ker D−α .
+
+
+
+4     Quaternionic integral operators
+Let Γ be a closed Liapunov surface in R3 . The corresponding interior domain we
+denote by Ω+ and the exterior by Ω− . Let − →
+                                            n be the outward with respect to Ω+
+                                                 P
+unitary normal on Γ in quaternionic form: −
+                                          →n = 3k=1 nk ik . Denote
+                          Z
+             K±α f (x) = − K±α (x − y)−  →
+                                         n (y)f (y)dΓy , x ∈ R3 \ Γ,
+                               Γ
+
+where f is an H(C) -valued function and all the products under the integral are
+quaternionic. The following important result is well known (see, e.g., [14, p. 70]).
+
+Theorem 2 Let f ∈ C 1 (Ω+ ) ∩ C(Ω+ ) and f ∈ ker D±α (Ω+ ) . Then
+
+                              f (x) = K±α f (x),   ∀x ∈ Ω+ .
+
+
+
+
+                                            7
+Remark 3 In this paper the belonging of a complex quaternionic function f to some
+functional space means that each of its components fk belongs to that space.
+
+   For the consideration of equations (4) and (5) in the domain Ω− one needs ap-
+propriate radiation conditions at infinity. Such conditions were introduced in [19] (see
+also [13]). Solutions of (4) are required to satisfy the following equality uniformly in
+all directions
+                               ix                 1
+                       (1 +        ) · f (x) = o( ),                when |x| → ∞.                           (7)
+                               |x|               |x|
+For solutions of (5) in Ω− the corresponding radiation condition has the form
+                               ix                 1
+                       (1 −        ) · f (x) = o( ),                when |x| → ∞.                           (8)
+                               |x|               |x|
+Then we have the following result [13]:
+
+Theorem 4 Let f ∈ C 1 (Ω− ) ∩ C(Ω− ) , f ∈ ker Dα (Ω− ) and satisfy the radiation
+condition (7) or f ∈ ker D−α (Ω− ) and satisfy (8). Then
+
+  f (x) = −Kα f (x)           or        f (x) = −K−α f (x)                respectively, for any x ∈ Ω− .
+
+   As we will consider H(C) -valued functions satisfying the Helmholtz equation
+
+                                             (∆ + α2 )u = 0                                                 (9)
+
+in unbounded domains it will be convenient to obtain for such functions a radiation
+condition at infinity in a quaternionic form. If a solution u0 of the Helmholtz equation
+is a scalar function, then the corresponding radiation condition is the well known
+Sommerfeld condition
+                                                     
+                                   x                              1
+                 iαu0 (x) −           , grad u0 (x)       = o(       ),        when |x| → ∞.               (10)
+                                  |x|                            |x|
+For a vector solution −
+                      →
+                      u of the Helmholtz equation the corresponding radiation con-
+dition has the form [4, Sect. 4.2]
+                        
+                      x       x                   1
+            rot −
+                →
+                u ×        +     div −
+                                     →
+                                     u − iα−
+                                           →
+                                           u = o( ),                              when |x| → ∞.            (11)
+                     |x|     |x|                 |x|
+
+                                                          8
+Let us notice that a vector solution −
+                                     →
+                                     u of the Helmholtz equation fulfills this condition
+if and only if each Cartesian component of −    →
+                                                u fulfills the Sommerfeld radiation
+condition [4, Sect. 4.2]. Thus, our quaternionic radiation condition must include both
+(10) for u0 and (11) for − →
+                           u .
+    It is easy to obtain such a condition using Proposition 1 and radiation conditions
+(7) and (8). From Proposition 1 we have that an H(C) -valued solution u = u0 + −    →
+                                                                                    u
+of (9) has the form
+
+                                     u = Πα u + Π−α u,
+
+Πα u fulfills (7) and Π−α u fulfills (8). Thus we obtain
+
+                    ix              ix                  1
+         u(x) = −       · Πα u(x) +     · Π−α u(x) + o( ),              when |x| → ∞.
+                    |x|             |x|                |x|
+
+From the definition of Π±α we have
+
+             ix                  ix                     1
+  2αu(x) =       · (D − α)u(x) +     · (D + α)u(x) + o( ),                when |x| → ∞.
+             |x|                 |x|                   |x|
+
+Finally we arrive at the following radiation condition at infinity for complex quater-
+nionic solutions of the Helmholtz equation (9):
+
+                             x               1
+                 iαu(x) +       · Du(x) = o( ),                 when |x| → ∞.             (12)
+                            |x|             |x|
+
+As is easy to see when u = u0 the scalar part of this equality gives us exactly the
+Sommerfeld condition (10) and the vector part
+                                             
+                              x                     1
+                                 × grad u0 (x) = o( )                                     (13)
+                             |x|                   |x|
+
+is a redundant equality because it is a simple consequence of the fact that a scalar
+solution of the Helmholtz equation satisfying the Sommerfeld condition at infinity can
+be represented as a single layer potential which satisfies (13).
+   When u = −  →
+               u , the vector part of (12) gives us (11) and the scalar part
+                                                    
+                                    x                            1
+                                       , rot −
+                                             →
+                                             u (x)       = o(       )
+                                   |x|                          |x|
+
+                                              9
+is again a simple consequence from the integral representation of −
+                                                                  →
+                                                                  u (see [4, Sect. 4.2]
+or [14, p. 120]).
+   Thus (12) in special cases reduces to (10) and (11) and in general represents the
+radiation condition at infinity for the quaternionic Helmholtz equation.
+   Note that (7) and (8) follow from (12) immediately if one assumes that u ∈ ker Dα
+or u ∈ ker D−α respectively.
+   We will need the following operators
+                               Z
+                 Sα f (x) = −2 Kα (x − y)−
+                                         →
+                                         n (y)f (y)dΓy ,                  x ∈ Γ,
+                                        Γ
+
+
+
+                              1                  1
+                          Pα = (I + Sα ) and Qα = (I − Sα )
+                              2                  2
+
+defined for example on Hölder functions in the sense of the Cauchy principal value. It
+is well known that Sα is a singular integral operator of the Calderon-Zygmund type
+(see [8, Sect. 2.5]). This implies the boundedness of the operators Pα , Qα and Sα
+in Sobolev spaces H s (Γ) for all real s .
+   The following important properties of the operators Pα , Qα and Sα will be widely
+used in this work.
+
+Theorem 5 Let f ∈ L2 (Γ) . Then for an almost every point τ ∈ Γ there exist the
+following nontangential limits
+
+                                  lim       Kα [f ](x) = Kα [f ]± (τ ),                        (14)
+                              Ω± ∋x→τ ∈Γ
+
+
+and the following formulas hold
+
+                             1                                                         1
+Kα [f ]+ (τ ) = Pα [f ](τ ) = (I + Sα )f (τ ),         Kα [f ]− (τ ) = −Qα [f ](τ ) = − (I − Sα )f (τ ).
+                             2                                                         2
+                                                                                              (15)
+
+   Let now Γ be a sufficiently smooth surface in order that the Sobolev space H s (Γ)
+for a given s be defined.
+
+
+                                                  10
+Remark 6 Since H s (Γ) ⊂ L2 (Γ) for s ≥ 0 and Sα is bounded in H s (Γ) , equalities
+(14) and (15) hold for f ∈ H s (Γ) , s ≥ 0 .
+
+
+Corollary 7         1. The following equalities hold on H s (Γ) , s ≥ 0
+
+                     Sα2 = I,   Pα2 = Pα ,   Q2α = Qα ,   Pα Qα = Qα Pα = 0.
+
+      That is Pα and Qα are orthogonal projection operators on H s (Γ) , s ≥ 0 .
+
+    2. In order for f ∈ H s (Γ) , s ≥ 0 to be a boundary value of a function F ∈
+      ker Dα (Ω+ ) , the following condition is necessary and sufficient:
+
+                                        f ∈ im Pα (H s (Γ)).                        (16)
+
+
+    3. In order for f ∈ H s (Γ) , s ≥ 0 to be a boundary value of a function F ∈
+      ker Dα (Ω− ) , satisfying (7) at infinity, the following condition is necessary and
+      sufficient:
+
+                                       f ∈ im Qα (H s (Γ)).                         (17)
+
+    The proof of these facts in L2 (Γ) can be found in [14, Chapter 5]. By Theorem 5
+and Remark 6 these assertions also hold in the space H s (Γ) , s ≥ 0 .
+    Needless to say that the same facts are valid for D−α .
+
+
+
+5     Complete systems of fundamental solutions of
+      the Helmholtz operator
+Let Γ be a closed surface in R3 which is a boundary of a bounded domain Ω+
+and of an unbounded domain Ω− = R3 \ Ω+ . By Γ− we denote a closed surface
+enclosed in Ω+ and enclosing the domain V and by Γ+ a closed surface enclosing
+                                       ∞
+Ω+ as shown in Fig. 1. By {yn− }n=1 we denote a set of points distributed on Γ−
+
+
+                                             11
+                                         Figure 1:
+
+                                     ∞
+and dense on Γ− , and by {yn+ }n=1 a set of points distributed on Γ+ and dense on
+                                                                                      ∞
+Γ+ . To each of these sets a system of fundamental solutions {θ α (x − yn− )}n=1 or
+              ∞
+{θα (x − yn+ )}n=1 is related. Denote θ−                   −         +                   +
+                                       α,n (x) = θ α (x − yn ) and θ α,n (x) = θ α (x − yn ) .
+
+Singularities of functions of the first system are distributed on the interior surface Γ−
+and consequently every such function is a solution of the Helmholtz equation in Ω−
+satisfying the Sommerfeld radiation condition at infinity. Functions from the second
+system have their singularities on the exterior surface Γ+ and solve the Helmholtz
+equation in Ω+ .
+   We start with the following theorem due to V. Kupradze [15], the proof can be
+found, for example, in [5, p. 51].
+
+Theorem 8 Let Γ be a closed surface of class C 2 . Then the system of functions
+              ∞
+{θα (x − yn+ )}n=1 is complete in L2 (Γ) . Assume additionally that α2 is not an eigen-
+                                                                                          ∞
+value of the Dirichlet problem in V . Then the system of functions {θα (x − yn− )}n=1
+is complete in L2 (Γ) also.
+
+   Our aim is to obtain a similar result for the Sobolev spaces H s (Γ) . This will require
+
+                                             12
+a sequence of steps. We will show first that these systems of functions are complete
+in L2 (Ω) ∩ ker(∆ + α2 ) . Then this result will be extended to H s (Ω) ∩ ker(∆ + α2 ) .
+Finally as the space H s (Γ) can be considered as a space of traces of corresponding
+solutions of the Helmholtz equation we will be able to prove the completeness of our
+systems of fundamental solutions for the Helmholtz operator in this space. Let us
+consider first the case of a bounded domain Ω+ and then of an unbounded domain
+Ω− .
+
+
+5.1    Interior domain
+
+Theorem 9 Let Ω+ be a bounded domain in R3 with a Liapunov boundary Γ . The
+                        ∞
+system of functions θ+                           +             2
+                     α,n n=1 is complete in L2 (Ω ) ∩ ker(∆ + α ) .
+
+
+   Proof. We consider the operator ∆ + α2 as an unbounded operator in L2 (Ω+ )
+with the domain H 2 (Ω+ ) . This operator is closed and the set L2 (Ω+ ) ∩ ker(∆ + α2 )
+                                                                     ∞
+is a subspace. Thus it is sufficient to prove that the system θ + α,n n=1 is closed in
+
+L2 (Ω+ ) ∩ ker(∆ + α2 ) . Assume that there exists a non-trivial function f ∈ L2 (Ω+ ) ∩
+ker(∆ + α2 ) with the property
+
+                             θ+
+                              α,n , f L (Ω+ ) = 0 for all n ∈ N,
+                                      2
+
+
+
+or in explicit form:
+                       Z
+                            θα (x − yn+ )f ∗ (x)dx = 0 for all n ∈ N,
+                       Ω+
+
+where “*” stands for the usual complex conjugation. Denote
+                                      Z
+                          VΩ+ f (y) =   θα (x − y)f (x)dx.
+                                          Ω+
+
+We have that VΩ+ f ∗ (yn+ ) = 0 for all n ∈ N . These equalities and the continuity of
+VΩ+ f ∗ imply the equality VΩ+ f ∗ = 0 on Γ+ .
+   The function VΩ+ f ∗ satisfies the Helmholtz equation in Ω− and fulfills the Som-
+merfeld radiation condition at infinity. Consequently VΩ+ f ∗ ≡ 0 in Ω− . Moreover,
+
+                                               13
+all the derivatives of VΩ+ f ∗ in Ω− are equal to zero. Thus we obtain that the func-
+tion VΩ+ f ∗ and all its derivatives are equal to zero on Γ . Taking this into account
+and using the fact that VΩ+ f ∗ ∈ ker(∆ + α∗2 )(∆ + α2 ) in Ω+ due to the uniqueness
+of continuation for the null solutions of this elliptic operator [20, Theorem 6.14] we
+obtain that VΩ+ f ∗ ≡ 0 in Ω+ and hence f ≡ 0 in Ω+ .
+                                                                                      + ∞
+Theorem 10 Under the conditions of Theorem 9 the system of functions                  θ α,n n=1
+is complete in H s (Ω+ ) ∩ ker(∆ + α2 ) , s ≥ 0 .
+
+   Proof. Here we use a quite general fact proved by N. Tarkhanov (for a general
+elliptic system) [22, Sect. 8.1] that a function from H s (Ω+ ) ∩ ker(∆ + α2 ) belongs
+to the closure of the subspace sol(Ω+ ) in H s (Ω+ ) consisting of all C ∞ solutions
+of the Helmholtz equation in a neighborhood of Ω+ . That is for any function f ∈
+H s (Ω+ ) ∩ker(∆+ α2 ) and for any ε > 0 we can find such a function f0 ∈ ker(∆+ α2 )
+in Ω                e + that kf − f0 k s + < ε/2 . The domain Ω
+   e + , where Ω+ ⊂ Ω                                         e + can be chosen
+                                      H (Ω )
+
+enclosed by Γ+ .
+                                                    e + we have the following estimate
+   For all solutions u of the Helmholtz equation in Ω
+(see, e.g., [23, Theorem 11.1])
+
+                                  kukH s (Ω+ ) ≤ C kukL2 ( eΩ+ ) ,
+
+where the constant C does not depend on u . Due to Theorem 9 for any ε1 > 0 the
+                                                            P
+function f0 can be approximated by a linear combination fN = N          +      e+
+                                                               n=1 an θ α,n in Ω
+
+in such a way that
+
+                                    kf0 − fN kL2 ( eΩ+ ) < ε1 .
+
+Choose ε1 = ε/(2C) and consider
+
+ kf − fN kH s (Ω+ ) = kf − f0 + f0 − fN kH s (Ω+ ) ≤ kf − f0 kH s (Ω+ ) + kf0 − fN kH s (Ω+ ) <
+
+
+
+                                  ε
+                                    + C kf0 − fN kL2 ( eΩ+ ) < ε
+                                  2
+
+
+
+                                                14
+Theorem 11 Let Γ be a sufficiently smooth (the space H s (Γ) is defined) closed sur-
+                                  ∞
+face. The system of functions θ+                       s
+                               α,n n=1 is complete in H (Γ) , s ∈ R .
+
+
+   Proof. For s ≤ 0 the result follows from Theorem 9. Let s > 0 , given ε > 0
+then for any u ∈ H s (Γ) there exists (probably not unique) a solution of the Dirichlet
+problem (∆ + α2 )U = 0 in Ω+ and U |Γ = u , a function U ∈ H s+1/2 (Ω+ ) . Due
+to Theorem 10 for any ε1 > 0 we can approximate it by a linear combination UN =
+PN          +
+   n=1 an θ α,n in such a way that
+
+
+                               kU − UN kH s+1/2 (Ω+ ) < ε1 .
+
+Using the continuity of the trace operator γ we obtain that
+
+         ku − uN kH s (Γ) = kγ(U − UN )kH s (Γ) ≤ C kU − UN kH s+1/2 (Ω+ ) < Cε1 .
+
+Choosing ε1 = ε/C we finish the proof.
+
+Remark 12 This theorem was proved for scalar functions from H s (Γ) . Nevertheless
+it is obviously valid also for H(C) -valued functions from H s (Γ) which in this case are
+                                        PN + +                +
+approximated by linear combinations       n=1 cn θ α,n where cn are complex quaternions.
+
+
+
+
+5.2    Exterior domain
+
+Let BR be an arbitrary ball with a sufficiently large radius R such that Ω+ ⊂ BR .
+Denote Ω−    −             −                 3
+        R = Ω ∩ BR . Thus ΩR is a domain in R with a boundary consisting of
+
+Γ and of the sphere ∂BR .
+
+Theorem 13 Let Γ be a closed Liapunov surface and α2 be not an eigenvalue of the
+                                                     ∞
+Dirichlet problem in V . The system of functions θ−                           −
+                                                  α,n n=1 is complete in L2 (ΩR ) ∩
+
+ker(∆ + α2 ) .
+
+
+
+
+                                            15
+     Proof. Assume that there exists a non-trivial function f ∈ L2 (Ω−              2
+                                                                     R ) ∩ ker(∆ + α )
+
+with the property
+
+                                    θ−
+                                     α,n , f L (Ω− ) = 0 for all n ∈ N,
+                                             2    R
+
+
+
+or in explicit form:
+                           Z
+                                   θα (x − yn− )f ∗ (x)dx = 0 for all n ∈ N.
+                           Ω−
+                            R
+
+
+Denote
+                                                  Z
+                                    VΩ− f (y) =            θ α (x − y)f (x)dx.
+                                      R
+                                                      Ω−
+                                                       R
+
+
+We have that VΩ− f ∗ (yn− ) = 0 for all n ∈ N and hence VΩ− f ∗ = 0 on Γ− .
+                  R                                                          R
+                               ∗
+     The function VΩ− f            satisfies the Helmholtz equation in Ω+ . It is equal to zero
+                       R
+
+in V due to the uniqueness of a solution of the Dirichlet problem in V and it is zero
+with all its derivatives in Ω+ due to the uniqueness of continuation for the solutions
+of the Helmholtz equation. Moreover in Ω+ ∪ Ω−
+                                             R the function VΩ− f
+                                                                  ∗
+                                                                    belongs to
+                                                                                 R
+           ∗2          2
+ker(∆ + α )(∆ + α ) . Thus due to the uniqueness of continuation for the solutions
+of this elliptic operator we obtain that VΩ− f ∗ ≡ 0 in Ω−                     −
+                                                         R and hence f ≡ 0 in ΩR .
+                                                           R
+
+
+
+Theorem 14 Under the conditions of the previous theorem the system of functions
+ − ∞
+ θα,n n=1 is complete in H s (Ω−              2
+                               R ) ∩ ker(∆ + α ) , s ≥ 0 .
+
+
+     Proof. First, for a given ε > 0 we choose such a function f0 ∈ ker(∆ + α2 ) in
+e − that kf − f0 k s − < ε/2 , where Ω
+Ω                                    e − is a domain containing Ω− and such that
+  R               H (Ω )   R
+                                       R                         R
+ − e − = ∅ . For all solutions u of the Helmholtz equation in Ω
+Γ ∩Ω                                                          e − we have the
+     R                                                          R
+
+following estimate
+
+                                       kukH s (Ω− ) ≤ C kukL2 ( eΩ− ) ,
+                                                  R                   R
+
+
+
+where the constant C does not depend on u .
+     The proof finishes by analogy with that of Theorem 10.
+
+                                                           16
+Theorem 15 Let Γ be a sufficiently smooth closed surface and α2 be not an eigen-
+                                                                  ∞
+value of the Dirichlet problem in V . The system of functions θ−
+                                                               α,n n=1 is complete
+
+in H s (Γ) , s ∈ R .
+
+    The proof is completely analogous to that of Theorem 11.
+
+
+
+6     Extensions into exterior domains
+
+Let us consider the exterior Dirichlet problem for the Helmholtz equation
+
+                                (∆ + α2 )U = 0         in Ω− ,
+
+                                                                                            (18)
+
+                                        U|Γ = u,
+
+and U satisfies the Sommerfeld radiation condition (10) at infinity. For u ∈ H s (Γ) ,
+s > 0 it is known that the solution of this problem exists, is unique and belongs to a
+weighted Sobolev space in Ω− (see [21, Sect. 2.6]). For our purposes the important
+will be the fact that the solution belongs to H s+1/2 (Ω−          −
+                                                        R ) where ΩR is an intersection
+
+of Ω− with a ball BR of radius R chosen large enough to enclose the interior domain
+                       s+1/2
+Ω+ . We denote by Hloc         (Ω− ) the union of all such H s+1/2 (Ω−
+                                                                     R) .
+
+    The same will be valid if in (18) we assume the functions u and U to be H(C) -
+valued and each Cartesian component of U satisfy (10) or which is equivalent the
+whole function U satisfy (12). The operator transforming u into U we denote by
+                                                            s+1/2
+Λ , and as we have just seen Λ acts from H s (Γ) to Hloc            (Ω− ) .
+                                                           s             s−1
+    The operators Π±α introduced above act obviously from Hloc (Ω− ) to Hloc (Ω− ) .
+                                                                               s−1/2
+Consider a function Πα Λu . For u ∈ H s (Γ) , s > 1 it will belong to Hloc             (Ω− ) and
+its trace (see, e.g., [21, p. 50]) γΠα Λu ∈ H s−1(Γ) . As the operators Q±α are bounded
+                                                eα and Q
+in H s (Γ) , we can introduce two new operators Q      e−α as follows
+
+                   e±α = Q±α γΠ±α Λ : H s (Γ) → H s−1 (Γ),
+                   Q                                                  s > 1.
+
+
+                                              17
+Proposition 16 Let an H(C) -valued function u belongs to H s (Γ) , s > 1 . Then
+
+                                      eα u + Q
+                                    u=Q      e−α u.                                     (19)
+
+   Proof. Consider U = Λu . We have
+
+                                    U = Πα U + Π−α U                                    (20)
+
+
+                             = −(Kα γΠα U + K−α γΠ−α U),
+
+for any point x ∈ Ω− . Taking the limit of this equality when x tends to the boundary
+and using Theorem 5 we obtain that
+
+                                                   eα u + Q
+                     u = Qα γΠα Λu + Q−α γΠ−α Λu = Q      e−α u.
+
+
+
+
+                                        e±α act from H s (Γ) to H s−1 (Γ) , s > 1 ,
+Remark 17 As we have seen the operators Q
+so equality (19) can appear a little bit surprising. Nevertheless this is a reflection of the
+corresponding fact inside the domain Ω− (20), where the differential operators Π±α
+also reduce the smoothness of a function but the derivatives in (20) are cancelled.
+
+
+                                                             eα f .
+Proposition 18 Let f ∈ im Qα (H s (Γ)) , s > 0 . Then Qα f = Q
+
+   Proof. Let f ∈ im Qα , that is f = Qα f . We have that the function Λf satisfies
+                                          s+1/2
+equation (4) in Ω− and belongs to Hloc            (Ω− ) . Moreover due to the uniqueness of
+the solution of the Dirichlet problem for the Helmholtz operator in Ω− we obtain that
+Πα Λf = Λf . Thus
+
+                                    Λf = −Kα γΠα Λf
+
+                                                         eα f .
+which on the boundary due to Theorem 5 gives us that f = Q
+
+
+
+                                             18
+   Let us introduce the following systems of functions
+                          ±                               ∞
+                          Kα,n (x) = (−D + α)θα (x − yn± ) n=1                                   (21)
+
+and
+                          ±                                ∞
+                          K−α,n (x) = −(D + α)θα (x − yn± ) n=1                                  (22)
+
+                                   ∞                  ∞
+where the sets of points {yn+ }n=1 and {yn− }n=1 are defined as in Section 5. We are
+ready to prove one of the central facts of this work.
+
+Theorem 19 Let α2 be not an eigenvalue of the Dirichlet problem in V . Then the
+                     −    ∞
+systems of functions K±α,n n=1
+                               are complete in im Q±α (H s (Γ)) , s > 1 respectively
+by the norm of H s−1 (Γ) .
+                                              − ∞
+   Proof. Let us consider the system          Kα,n n=1 . Due to Proposition 18 any function
+f ∈ im Qα (H s (Γ)) can be represented as follows
+
+                                               eα f.
+                                            f =Q
+
+Due to Theorem 15 for any ǫ > 0 there exists such a linear combination
+                                                N
+                                                X
+                                         fN =         aj θ −
+                                                           α,j
+                                                j=1
+
+that
+
+                                       kf − fN kH s (Γ) < ǫ.
+
+                                                                    eα we have
+Here aj are constant complex quaternions. Due to the boundedness of Q
+
+             eα fN
+          f −Q                      eα f − Q
+                                  = Q      eα fN                      ≤ C kf − fN kH s (Γ) < ǫ
+                      H s−1 (Γ)                           H s−1 (Γ)
+
+                                                  eα fN approximates f in the norm
+where C is a positive constant. Thus the function Q
+of H s−1(Γ) . Consider
+                                                          N
+                                                          X
+                                  eα fN = Qα γΠα Λ
+                                  Q                              aj θ−
+                                                                     α,j .
+                                                          j=1
+
+
+
+                                                19
+It is obvious that the extension Λθ−                                          −
+                                   α,j coincides with the values of θ α (x − yj ) for all
+
+x ∈ Ω− . We obtain
+               N
+               X                                      N                       N
+ eα fN (x) =                                       1 X                     1 X −
+ Q                   Qα γΠα (θα (x − yj− ))aj =               −
+                                                         Qα γKα,j (x)aj =       K (x)aj .
+               j=1
+                                                  2α j=1                  2α j=1 α,j
+
+
+
+
+7     Extensions into interior domains
+The results of this section and their proofs are similar to those of Section 6 and we
+present them more briefly. Here a new and natural assumption will be that α2 is not
+an eigenvalue of the Dirichlet problem in Ω+ . Then for each H(C) -valued function
+u ∈ H s (Γ) , s > 0 there exists its unique Helmholtz extension, an H(C) -valued
+function U satisfying the Helmholtz equation (9) in Ω+ and coinciding with u on
+the boundary. As before the operator transforming u into U we denote by Λ . By
+                           e±α we introduce the operators
+analogy with the operators Q
+
+
+
+                     Pe±α = P±α γΠ±α Λ : H s (Γ) → H s−1 (Γ),       s > 1.
+
+
+Proposition 20 Let α2 be not an eigenvalue of the Dirichlet problem in Ω+ and an
+H(C) -valued function u belong to H s (Γ) , s > 1 . Then
+
+                                      u = Peα u + Pe−α u.
+
+    The proof is analogous to that of Proposition 16.
+
+Proposition 21 Let α2 be not an eigenvalue of the Dirichlet problem in Ω+ and an
+H(C) -valued function f belong to im Pα (H s (Γ)) , s > 0 . Then Pα f = Peα f .
+
+    The proof is analogous to that of Proposition 18.
+    Finally, by analogy with Theorem 19 the following statement is proved
+
+                                              20
+Theorem 22 Let α2 be not an eigenvalue of the Dirichlet problem in Ω+ . Then the
+                     +    ∞
+systems of functions K±α,n n=1
+                               are complete in im P±α (H s (Γ)) , s > 1 respectively
+by the norm of H s−1 (Γ) .
+
+
+Remark 23 For α = 0 a similar result can be found in [9, p. 284] (see also references
+therein). Unfortunately the scheme of the proof proposed in that work is not applicable
+for complex quaternion valued functions due to the difficulty of introduction of an L2
+space which would correspond to the complex quaternionic multiplication.
+
+
+
+8     Complete systems for Maxwell’s equations
+As we will see our approach works not only for homogeneous, isotropic, achiral media
+but also for chiral media. This last case is more general. When the chirality measure
+of a medium β is equal to zero we obtain the nonchiral or achiral situation. This is
+why we show our results for the case of a chiral medium, transition to a nonchiral case
+is quite easy.
+    For the sake of simplicity we consider a sourceless situation. Then Maxwell’s
+equations for time-harmonic electromagnetic fields in a chiral medium have the form
+(see, e.g., [17, 18])
+
+
+
+                                  e (x) = div H
+                              div E           e (x) = 0,                          (23)
+
+
+
+
+                                     e (x) = iω B
+                                 rot E          e (x) ,                           (24)
+
+
+
+
+                                    e (x) = −iω D
+                                rot H           e (x) ,                           (25)
+
+with the constitutive relations [17]
+
+                                          21
+                                                    
+                            e      e            e
+                            D = ε E (x) + β rot E (x) ,                     (26)
+
+
+
+                                                   
+                            e=µ H
+                            B    e (x) + β rot H
+                                               e (x) ,                      (27)
+
+where ω is the frequency, ε and µ are complex permittivity and permeability of a
+medium and β is its chirality measure.
+   The Maxwell equations (23)-(25) can be also written as follows
+
+
+                                                         
+                          e (x) = iωµ H
+                      rot E            e (x) + β rot H
+                                                     e (x) ,                (28)
+
+
+
+                                                         
+                          e             e            e
+                      rot H (x) = −iωε E (x) + β rot E (x) .                (29)
+
+Introducing the notations
+
+
+
+                               e (x) = −√µ · −
+                               E
+                                             →
+                                             E (x) ,                        (30)
+
+
+
+                                          √       −
+                                                  →
+                                e (x) =
+                                H             ε · H (x) ,                   (31)
+
+we obtain the equations
+
+
+                                                         
+                         −→           −→            −
+                                                    →
+                      rot E (x) = −iα H (x) + β rot H (x)                   (32)
+
+and
+
+
+                                                       
+                          −
+                          →           −
+                                      →           −→
+                      rot H (x) = iα E (x) + β rot E (x) ,                  (33)
+
+
+                                          22
+                     √
+where as before α = ω εµ and in the case of β = 0 , α is the wave number. When
+β is different from zero, as it will be seen below, α does not have the same physical
+meaning. There appear two wave numbers instead, α1 and α2 .
+   Let us consider the following purely vectorial biquaternionic functions:
+
+
+
+                              −
+                              →       −
+                                      →        −→
+                              ϕ (x) = E (x) + i H (x)                           (34)
+
+and
+
+
+
+                             −
+                             →       −
+                                     →        −→
+                             ψ (x) = E (x) − i H (x) .                          (35)
+
+We have that
+
+
+
+                                     −→             −
+                                                    →
+                         D−
+                          →
+                          ϕ (x) = rot E (x) + i rot H (x) .                     (36)
+
+Using (32) and (33) we obtain
+
+                                     −→        −→
+                        D−
+                         →
+                         ϕ (x) = −(iα H (x) + α E (x)) −
+
+
+                                                    
+                                    −→         −→
+                                αβ D E (x) + iD H (x) .
+
+That is,
+
+
+
+                         D−
+                          →
+                          ϕ (x) = −α−
+                                    →
+                                    ϕ (x) − αβD−
+                                               →
+                                               ϕ (x) .
+
+Thus the complex quaternionic function −
+                                       →ϕ satisfies the following equation
+                                         
+                                     α      −
+                                            →
+                            D+              ϕ (x) = 0.                          (37)
+                                 (1 + αβ)
+                                      −
+                                      →
+By analogy we obtain the equation for ψ
+
+                                         23
+                                                   
+                                          α             −
+                                                        →
+                              D−                        ψ (x) = 0.                  (38)
+                                      (1 − αβ)
+
+Introducing the notations
+
+                                      α                         α
+                           α1 =            ,        α2 =
+                                  (1 + αβ)                  (1 − αβ)
+
+we rewrite the equations (37) and (38) in the form
+
+
+
+                                   (D + α1 ) −
+                                             →
+                                             ϕ (x) = 0                              (39)
+
+and
+
+                                            −→
+                                   (D − α2 ) ψ (x) = 0.                             (40)
+
+When β = 0 we arrive at the quaternionic form of the Maxwell equations in the
+nonchiral case, but in general the wave numbers α1 and α2 are different and physically
+characterize the propagation of waves of opposing circular polarizations.
+                                                             −
+                                                             →
+   As was shown in preceding sections, the functions −
+                                                     →
+                                                     ϕ and ψ can be approximated
+                                                 ∞         ±        ∞
+by right linear combinations of functions Kα±1 ,n n=1 and K−α    2 ,n n=1
+                                                                          respectively.
+             −→      −
+                     →                                     −
+                                                           →
+The vectors E and H are easily obtained from −     →
+                                                   ϕ and ψ :
+
+                  → 1 −
+                  −        −
+                           →                              −
+                                                          →  1 → −  →
+                  E = (→
+                       ϕ + ψ)               and           H = (−ϕ − ψ ).            (41)
+                     2                                       2i
+
+Consequently, all the results of preceding sections are applicable to the electromagnetic
+field. As before we start with exterior domains. The radiation condition for the vectors
+−
+→        −→
+ E and H is the Silver-Müller condition:
+                                              
+                               −→       x    −
+                                             →       1
+                                E −        × H = o( ),                              (42)
+                                       |x|          |x|
+
+or in an equivalent form
+                                                 
+                              −
+                              →            x    −
+                                                →      1
+                              H +             × E = o( ),                           (43)
+                                          |x|         |x|
+
+                                               24
+uniformly for all directions.
+   Note that (42) and (43) are fulfilled automatically if as before −
+                                                                    →
+                                                                    ϕ satisfies (7) and
+−
+→
+ψ satisfies (8). We have
+
+                 → 1 −
+                 −        −
+                          →    1 ix −     ix −  →        1
+                 E = (→
+                      ϕ + ψ ) = (−   ·→
+                                      ϕ +     · ψ ) + o( )
+                    2          2 |x|      |x|           |x|
+
+                        x 1 −    −→        1    x −  →      1
+                   =      · (→ϕ − ψ ) + o( ) =     · H + o( ).
+                       |x| 2i             |x|  |x|         |x|
+
+The vector part of this equality gives us (42) and the scalar is a simple consequence
+                       −
+                       →              −
+                                      →
+of (43). Starting with H instead of E we arrive at (43).
+   From Theorem 5, equalities (41) and the last observation concerning the relation
+                                             −
+                                             →                         −→        −
+                                                                                 →
+between the radiation conditions for −
+                                     →
+                                     ϕ and ψ from one side and for E and H
+from the other, we obtain the following criterion.
+
+                                       −
+                                       →
+Theorem 24 Let complex vectors −
+                               →
+                               e and h belong to H s (Γ) , s > 0 . Then in order
+          −
+          →                          −
+                                     →     −
+                                           →
+for −
+    →
+    e and h to be boundary values of E and H satisfying the Maxwell equations
+(32) and (33) in Ω− and (42) at infinity, the following condition is necessary and
+sufficient
+
+                     −
+                     →                                 −
+                                                       →
+               (−
+                →
+                e + i h ) ∈ im Qα1       and     (−
+                                                  →
+                                                  e − i h ) ∈ im Q−α2 .            (44)
+
+    Now from Theorem 19 we obtain immediately the following important result open-
+                                                                                      ∞
+ing the possibility to apply the systems of quaternionic fundamental solutions Kα−1 ,n n=1
+      −        ∞
+and K−α    2 ,n n=1
+                     to approximation of the electromagnetic field in exterior domains.
+
+Theorem 25 Let both α21 and α22 be not eigenvalues of the Dirichlet problem in V .
+                                            −
+                                            →
+Then if (44) is fulfilled the vectors −
+                                      →
+                                      e and h belonging to H s (Γ) , s > 1 can be
+approximated with an arbitrary precision (in the norm of H s−1(Γ) ) by right linear
+combinations of the form
+                                N               N
+                          −
+                          →  1 X −             X
+                                                    −
+                          eN= (    Kα1 ,j aj +     K−α    b)
+                                                      2 ,j j
+                             2 j=1             j=1
+
+
+
+                                          25
+and
+                                 N         N
+                         −
+                         →   1 X −        X
+                                               −
+                         hN = (    K aj −     K−α     b ),
+                                                  2 ,j j
+                             2i j=1 α1 ,j j=1
+
+where aj and bj are constant complex quaternions.
+
+   Proof. Due to Theorem 19 we have that there exist such aj and bj that
+                                            N
+                            −
+                            →   → X −
+                                −
+                            e +ih − Kα1 ,j aj                         <ε
+                                            j=1           H s−1 (Γ)
+
+and
+                                        N
+                           −
+                           →   → X −
+                               −
+                           e −ih − K−α2 ,j bj                         < ε.
+                                        j=1               H s−1 (Γ)
+
+From these two inequalities we obtain the necessary result.
+   In a similar way we obtain the corresponding result for interior domains.
+
+Theorem 26 Let both α21 and α22 be not eigenvalues of the Dirichlet problem in
+Ω+ and the following condition (which is a necessary and sufficient condition of the
+                                   −
+                                   →
+extendability of the vectors −
+                             →
+                             e and h into Ω+ in such a way that their extensions
+satisfy (32) and (33)) be fulfilled
+
+        −
+        →                                                −
+                                                         →
+  (−
+   →
+   e + i h ) ∈ im Pα1 (H s (Γ))       and          (−
+                                                    →
+                                                    e − i h ) ∈ im P−α2 (H s (Γ)),   s > 1.
+
+
+           −
+           →
+Then −
+     →
+     e and h can be approximated with an arbitrary precision (in the norm of
+H s−1(Γ) ) by right linear combinations of the form
+                                N         N
+                          −
+                          →  1 X +       X
+                                              +
+                          eN= (   K aj +     K−α    b)
+                                                2 ,j j
+                             2 j=1 α1 ,j j=1
+
+and
+                                 N               N
+                         −
+                         →   1 X +              X
+                                                     +
+                         hN = (     Kα1 ,j aj −     K−α     b ),
+                                                        2 ,j j
+                             2i j=1             j=1
+
+where aj and bj are constant complex quaternions.
+
+                                                  26
+9     Numerical realization
+Let Γ = ∂Ω− be a closed sufficiently smooth surface in R3 . Consider the following
+exterior boundary value problem for the Maxwell equations
+
+                     −→           −→             −
+                                                 →
+                  rot E (x) = −iα( H (x) + β rot H (x)),       x ∈ Ω− ,         (45)
+
+
+                      −
+                      →          −→            −→
+                  rot H (x) = iα( E (x) + β rot E (x)),       x ∈ Ω− ,          (46)
+
+                        h              i
+                         −→               −
+                                          →
+                          E (x) × −
+                                  →
+                                  n (x) = f (x),          x ∈ Γ,                (47)
+
+       −→                                                           −
+                                                                    →      −
+                                                                           →
+where f (x) is a given tangential field and at infinity the vectors E and H satisfy
+the Silver-Müller radiation condition (42) or (43). As before −→
+                                                                n stands for the unit
+outward normal to Γ.
+    Using results of the preceding section this problem can be rewritten in following
+equivalent form
+
+                           (D + α1 ) ϕ(x) = 0,     x ∈ Ω− ,                     (48)
+
+
+                           (D − α2 ) ψ(x) = 0,     x ∈ Ω− ,                     (49)
+
+
+                    1                           −
+                                                →
+                      [(ϕ(x) + ψ(x)) × −
+                                       →
+                                       n (x)] = f (x),        x ∈ Γ,            (50)
+                    2
+
+
+                       Sc ϕ(x) = 0,     Sc ψ(x) = 0,        x ∈ Γ,              (51)
+
+    and at infinity the functions ϕ(x) and ψ(x) satisfy the conditions
+                                            
+                            ix                 1
+                        1+        · ϕ(x) = o      ,   |x| → ∞,                  (52)
+                            |x|               |x|
+
+                                         
+                         ix                 1
+                      1−       · ψ(x) = o      ,           |x| → ∞.             (53)
+                         |x|               |x|
+
+                                          27
+Note that due to the uniqueness of the solution of the exterior Dirichlet problem for
+the Helmholtz equation condition (51) implies that ϕ and ψ will be purely vectorial
+on the whole domain Ω− .
+   We look for an approximate solution of (48)-(53) in the form
+                       N
+                       X                                       N
+                                                               X
+            ϕN (x) =         Kα−1 ,j (x)aj   and   ψ N (x) =          −
+                                                                     K−α2 ,j
+                                                                             (x)bj ,   (54)
+                       j=1                                     j=1
+
+
+where aj and bj are constant complex quaternions.
+   In order to find the coefficients aj and bj we use the collocation method. In (54)
+we have 8N unknown complex quantities, the components of aj and bj . Thus it is
+necessary to obtain 8N linearly independent equations with respect to components
+of aj and bj .
+   Every collocation point generates four equations, two of which correspond to the
+boundary condition (50) and the other two correspond to (51). Consequently in or-
+der to determine the coefficients aj and bj we need 2N collocation points. After
+having solved the corresponding system of linear algebraic equations we obtain the
+approximate solution of the problem (45)-(47):
+
+
+
+                       −
+                       →      1
+                       E (x) = (ϕN (x) + ψ N (x)) ,       x ∈ Ω− ,
+                              2
+
+                       −
+                       →      1
+                       H (x) = (ϕN (x) − ψ N (x)) ,        x ∈ Ω− .
+                              2i
+
+The method described above was tested using the following exact solution.
+   Let β = 0 and consequently α = α1 = α2 . The vectors
+
+                                                                           
+                                          c ∂ θ (x) − c2 ∂3 θα (x)
+                                         3 2 α                       
+                 −
+                 →m                                                  
+                 E (x) = rot −
+                             →
+                             c θα (x) =  c1 ∂3 θα (x) − c3 ∂1 θα (x) 
+                                                                     
+                                          c2 ∂1 θα (x) − c1 ∂2 θα (x)
+
+
+
+                                              28
+and
+
+                     −
+                     →           1  −→
+                     H m (x) = − rot E m (x),             x ∈ R3 \ {0} ,
+                                iα
+
+where −
+      →
+      c ∈ R3 is constant, represent the electromagnetic field of a magnetic dipole
+situated at the origin [4, Sect. 4.2]. They satisfy (45) and (46) (for β = 0) as well as
+the Silver-Müller conditions at infinity.
+                                                              −
+                                                              →       −
+                                                                      →
+   Let Γ be a unit sphere with its centre at the origin. Then E m and H m give us
+the solution of the following boundary value problem
+
+                              −
+                              →          −→
+                          rot E (x) = −iα H (x),           x ∈ Ω− ,
+
+
+                               −
+                               →         −→
+                           rot H (x) = iα E (x),          x ∈ Ω− ,
+
+
+
+                          h              i
+                           −→               −
+                                            →
+                            E (x) × −
+                                    →
+                                    n (x) = f (x),              x∈Γ
+
+where
+                                                                    
+                                  c3 ∂2 θα (x) − c2 ∂3 θα (x)
+                                                                
+                   −
+                   →                                     − →    
+                   f (x) =  c1 ∂3 θα (x) − c3 ∂1 θα (x)  × n (x) .
+                                                                
+                              c2 ∂1 θα (x) − c1 ∂2 θα (x)
+
+   As the auxiliary surface Γ− containing points yn− we have chosen the sphere with
+centre at the origin and radius 0.15. In the following table we present the results
+for different values of N . The corresponding errors represent the absolute maximum
+difference between the exact and the approximate solutions at the points on the sphere
+with centre at the origin and radius 5.
+
+
+
+
+                                              29
+                                          −
+                                          →           −
+                                                      →
+                           N    Error for E Error for H
+                           3    0.802E-02      0.756E-02
+                           5     0.346E-02      0.250E-02
+                           10    0.334E-03      0.299E-03
+                           15    0.137E-03      0.132E-03
+                           20    0.128E-04      0.166E-04
+                           25    0.187E-04      0.149E-04
+                           30    0.465E-05      0.588E-05
+                           35    0.278E-06      0.398E-06
+
+   A quite fast convergence of the method can be appreciated (all numerical results
+were obtained on a PC Pentium 3).
+   Let us notice that the approximation by linear combinations of quaternionic fun-
+damental solutions can be applied to other classes of boundary value problems for the
+Maxwell system like for example the impedance problem.
+
+Acknowledgement 27 This work was supported by CONACYT Project 32424-E,
+Mexico. The authors express their gratitude to Prof. Nikolai Tarkhanov for helpful
+discussions.
+
+
+
+References
+ [1] Alexidze, M. A.: Fundamental functions in approximate solutions of boundary
+    value problems. Moscow: Nauka 1991 (in Russian).
+
+ [2] Bitsadze, A. V.: Boundary value problems for second–order elliptic equations.
+    Amsterdam: North–Holland and N.Y.: Interscience 1968.
+
+ [3] Browder, F.E.: Approximation by solutions of partial differential equations. Amer.
+    J. of Math. 84 (1962), 137-160.
+
+
+                                          30
+ [4] Colton, D. and R. Kress: Integral equations methods in scattering theory. N. Y.:
+    John Wiley and Sons 1983.
+
+ [5] Doicu, A., Eremin, Yu. and Th. Wriedt: Acoustic and electromagnetic scattering
+    analysis. London: Academic Press 2000.
+
+ [6] Dzhuraev A. D.: Singular integral equation method. Moscow: Nauka 1987 (in
+    Russian); Engl. transl. Longman Sci. Tech., Harlow and Wiley, N.Y., 1992.
+
+ [7] Fairweather, G. and A. Karageorghis: The method of fundamental solutions
+    for elliptic boundary value problems. Advances in Computational Mathematics 9
+    (1998), 69-95.
+
+ [8] Gürlebeck, K. and W. Sprößig: Quaternionic analysis and elliptic boundary value
+    problems. Berlin: Akademie-Verlag 1989.
+
+ [9] Gürlebeck, K. and W. Sprößig: Quaternionic and Clifford Calculus for Physicists
+    and Engineers. Chichester: John Wiley & Sons 1997.
+
+[10] Khmelnytskaya, K. V., Kravchenko, V. V. and H. Oviedo: Quaternionic integral
+    representations for electromagnetic fields in chiral media. Telecommunications
+    and Radio Engineering 56 (2001), # 4&5, 53-61.
+
+[11] Kravchenko, V. V.: On the relation between holomorphic biquaternionic
+    functions and time-harmonic electromagnetic fields. Deposited in UkrINTEI,
+    29.12.1992, #2073 − Uk − 92, 18 pp. (in Russian).
+
+[12] Kravchenko, V. V.:      Quaternionic diagonalization of Maxwell’s equations.
+    Telecommunications and Radio Engineering 56 (2001), # 4&5, 45-52.
+
+[13] Kravchenko, V. V. and R. Castillo: An analogue of the Sommerfeld radia-
+    tion condition for the Dirac operator (Preliminary version is available from
+    http://arXiv.org/abs/math-ph/0008042) To appear in the Mathematical Meth-
+    ods in the Applied Sciences).
+
+                                         31
+                         [14] Kravchenko, V. V. and M. V. Shapiro: Integral representations for spatial models
+                             of mathematical physics. Harlow: Addison Wesley Longman Ltd., Pitman Res.
+                             Notes in Math. Series, v. 351, 1996.
+
+                         [15] Kupradze, V. D.: On the approximate solution of problems of mathematical
+                             physics. Russian Mathematics Surveys 22 (1967), 59-107.
+
+                         [16] Kupradze, V. D. and M. A. Alexidze: On an approximate method of solution of
+                             boundary value problems. Soobsheniya AN GSSR 30 (1963), 529-536 (in Russian).
+
+                         [17] Lakhtakia, A. , Varadan, V. K. and V. V. Varadan: Time-harmonic electromag-
+                             netic fields in chiral media. Berlin: Springer-Verlag, Lecture Notes in Physics 355,
+                             1989.
+
+                         [18] Lindell, I.V., Sihvola, A.H., Tretyakov, S.A. and A.J. Viitanen: Electromagnetic
+                             Waves in Chiral and Bi-Isotropic Media. Boston-London: Artech House 1994.
+
+                         [19] McIntosh, A. and M. Mitrea: Clifford algebras and Maxwell’s equations in Lips-
+                             chitz domains. Mathematical Methods in the Applied Sciences 22 (1999), 1599-
+                             1620.
+
+                         [20] Mizohata, S.: Theory of partial differential equations. Cambridge University Press
+                             1973.
+
+                         [21] Nédélec, J.-C.: Acoustic and electromagnetic equations: integral representations
+                             for harmonic problems. Berlin: Springer-Verlag, Applied Mathematical Sciences,
+                             v. 144, 2001.
+
+                         [22] Tarkhanov, N. N.: The Cauchy problem for solutions of elliptic equations. Berlin:
+                             Akademie-Verlag 1995.
+
+                         [23] Taylor, M. E.: Partial differential equations. I. Basic theory. Berlin: Springer-
+                             Verlag, Applied Mathematical Sciences, v. 115, 1996.
+
+
+
+                                                                    32
+View publication stats
+

@@ -1,0 +1,998 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/285054217
+
+Alekseeva Hamiltonion Form of the Maxwell Equation
+Data · November 2015
+
+CITATIONS
+
+READS
+
+0
+
+59
+
+1 author:
+Lyudmila Alexeyevna Alexeyeva
+Institute of Mathematics and Mathematical Modeling, Ministry of Education and Science of the Republic of Kazakhstan
+95 PUBLICATIONS 239 CITATIONS
+SEE PROFILE
+
+All content following this page was uploaded by Lyudmila Alexeyevna Alexeyeva on 29 November 2015.
+The user has requested enhancement of the downloaded file.
+
+Differential Equations, Vol. 39, No. 6, 2003, pp. 807–816. Translated from Differentsial’nye Uravneniya, Vol. 39, No. 6, 2003, pp. 769–776.
+Original Russian Text Copyright c 2003 by Alekseeva.
+
+PARTIAL
+DIFFERENTIAL EQUATIONS
+
+Hamiltonian Form of the Maxwell Equations
+and Its Generalized Solutions
+L. A. Alekseeva
+Institute for Mathematics, National Academy of Sciences,
+Almaty, Kazakhstan
+Received July 1, 2001
+
+The Maxwell equations describing electromagnetic waves are symmetric under the interchange
+of the electric and magnetic fields E and H. This fact, well known in electrodynamics, is helpful in
+the construction of solutions. One can often use solutions of boundary value problems for electric
+fields to obtain solutions of similar problems for magnetic fields and vice versa merely by the
+substitution E
+H accompanied by the interchange −ε
+µ of permittivity and permeability.
+Only the condition that there are no magnetic charges and, accordingly, magnetic currents violates
+the symmetry.
+Here we drop this condition and construct a single complex differential equation for a complex
+three-dimensional vector A-field, which is equivalent to the system of Maxwell equations in the
+presence of electric and magnetic charges and currents. To analyze this equation, referred to as
+the Hamiltonian form of the Maxwell equations [1, p. 9], we use methods of distribution theory, more
+precisely, the approach to the solution of nonstationary boundary value problems of electrodynamics
+developed in [2]. This approach allows one to construct and analyze discontinuous solutions with
+jumps not only in derivatives but also in the unknown functions themselves relatively easily. This
+is important in the investigation of nonstationary wave processes of shock wave type.
+1. THE CLASSICAL MAXWELL EQUATIONS
+The Maxwell equations for a homogeneous isotropic medium have the form [3]
+−ε ∂t E + rot H = j E ,
+
+µ ∂t H + rot E = j H .
+
+(1)
+
+Here permittivity ε and permeability µ are positive constants, E and H are the magnetic and
+electric field intensities, j E (x, t) and j H (x, t) are the electric and magnetic currents densities,
+and x = (x1 , x2 , x3 ), t ≥ 0.
+According to the complete system of Maxwell equations, we have
+ε div E = %E ,
+
+−µ div H = %H ,
+
+%H = 0,
+
+j H = 0,
+
+(2)
+
+where %E and %H are the volume densities of electric and magnetic charges. In what follows, we drop
+the last two conditions saying that the magnetic charges and currents are absent.
+By taking the divergence in system (1), we obtain the differential form of the charge conservation
+law:
+∂t %E + div j E = 0,
+∂t %H + div j H = 0.
+(3)
+We take the inner product of the first and second equations in (1) by E and H, respectively,
+and subtract one from the other; then we obtain the differential form of the energy conservation
+law:
+
+
+∂t W + div P = j H, H − j E, E .
+Here P = E × H is the Poynting vector, and W = 0.5 (εkEk2 + µkHk2 ) is the energy density of
+the electormagneic field.
+For given currents, Eq. (1) is sufficient for finding the electromagneic field (E, H). In this case,
+relations (2) are used for finding the charge, and the conservation laws are valid identically.
+0012-2661/03/3906-0807$25.00 c 2003 MAIK “Nauka/Interperiodica”
+
+808
+
+ALEKSEEVA
+
+2. MODIFICATION OF THE MAXWELL EQUATIONS
+√
+√
+We introduce the complex intensity vector A = εE + i µH. Then system (1) can be represented in the form of the vector equation
+√
+−c−1 ∂t A − i rot A = j,
+c = 1/ εµ,
+(4)
+where c is the√velocity √
+of electromagnetic waves and the complex currents are given by the expression j = µj E − i εj H . This equation is similar to the Hamiltonian form of the Maxwell
+equations [1, p. 9].
+Definition 1. The complex charge of the A-field is the quantity
+√
+√
+% = c−1 div A = µ%E − i ε%H .
+
+(5)
+
+By taking the divergence on both sides in Eq. (4), we obtain the same charge conservation law
+∂t % + div j = 0 for the complex charge.
+Note that the energy of the electromagnetic field is now defined via the absolute value of the
+complex vector field by the formula W = 0.5kAk2 = 0.5 (A, A∗ ) and the Poynting vector is given
+by P = 0.5icA × A∗ . Here A∗ is the complex conjugate of A. Indeed,
+
+
+√
+√
+√
+√
+√
+A × A∗ =
+εE + i µH ×
+εE − i µH = −2 εµ iE × H.
+We take the inner product of Eq. (4) by cA∗ and add the resulting relation to its complex
+conjugate. Then we obtain the energy conservation law
+∂t W + div P = −c Re (j, A∗ ) .
+
+(6)
+
+Therefore, instead of the ordinary Maxwell equations we obtain their complex form represented
+by a single vector equation, which is more convenient to investigate, since it contains half as many
+equations, depends on only one constant c (the velocity of light), and completely determines the
+electromagnetic field, currents, and charges. Moreover, the charge and energy conservation laws
+retain their usual form.
+3. SHOCK WAVES
+By L (∂x , ∂t ) we denote the matrix differential operator of system (4), whose entries have the
+form Lkj (∂x , ∂t ) = −c−1 δkj ∂t + iekjl ∂l , l, j, k = 1, 2, 3, where δkj is the Kronecker delta and ejlk
+is the unit Levi-Civita pseudotensor. Here and throughout the following, repeated indices imply
+summation from 1 to 3 (tensor contraction).
+One can readily show that the characteristic equation det {Lkj (ν, ν4 )} = 0 for Eq. (4) in the space
+4
+R = {x = (x, x4 = ct)} can be reduced to the form ν4 (ν42 − ν12 − ν22 − ν32 ) = 0. The characteristic
+2
+equation for system (1) has the similar form [2] (ν4 (ν42 − ν12 − ν22 − ν32 )) = 0.
+In particular, these equations are valid for ν4 = 0, which corresponds to a time-independent
+surface of the form F (x) = const. The Cauchy–Kowalewski theorem [3, p. 81] cannot be used in
+a neighborhood of such surfaces; i.e., knowing the electromagnetic field on a given surface, one
+cannot reconstruct the field in a neighborhood. This also shows that, in the static setting, these
+three equations are neither independent nor sufficient for the solution of boundary value problems.
+The above-mentioned equations
+p involve also the characteristic normal cone, that is, the classical
+2
+2
+light cone ν4 = kνk , kνk = ν12 + ν22 + ν32 . Solutions and their derivatives can have jumps on
+characteristic surfaces. Let F be such a surface, and let (ν, ν4 ) = (ν1 , ν2 , ν3 , ν4 ) be the normal
+to it in R4 . In the coordinate space R3 , we have the corresponding wave front Ft moving at the
+velocity c; let n = (n1 , n2 , n3 ) be the unit normal to the wave front in the direction of its motion.
+One can readily see that
+ν4 = −kνk,
+
+ni = νi /kνk,
+
+i = 1, 2, 3.
+
+(7)
+
+In what follows, we use methods of distribution theory to derive conditions on fronts.
+DIFFERENTIAL EQUATIONS
+
+Vol. 39
+
+No. 6
+
+2003
+
+HAMILTONIAN FORM OF THE MAXWELL EQUATIONS
+
+o
+
+n
+
+We introduce the space D30 (R4 ) = fˆ(x) = fˆ1 , fˆ2 , fˆ3
+
+809
+
+of vector distributions, that is, contin-
+
+uous linear functionals defined on the space D3 (R4 ) = {ϕ(x) = (ϕ1 , . . . , ϕ3 )} of infinitely differen
+P3
+tiable compactly supported functions. Thus fˆk ∈ D 0 (R4 ), ϕk ∈ D (R4 ), and fˆ, ϕ = k=1 fˆk , ϕk ,
+x ∈ R4 . If A is a solution of Eq. (4) with a jump discontinuity on F , then, by the differentiation
+rule for distributions [3, p. 118], we have
+∂j Â = Aj + [A]F νj δF (x),
+
+j = 1, 2, 3, 4,
+
+(8)
+
+in D30 (R4 ). Here the first term on the right-hand side is the classical derivative with respect to xj ,
+kνk = 1, and δF is a simple layer on F whose density is defined via the jump:
+[A]F = lim (A(x + εν) − A(x − εν)).
+ε→+0
+
+Since t = const is not a characteristic surface, it follows from the continuity outside the wave front
+that [A]F = limε→+0 (A(x + εn, t) − A(x − εn, t)) = A+ (x, t) − A− (x, t) = [A]Ft . The differentiation
+operation permits one to introduce a rigorous notion of surface charges.
+Definition 2. The generalized charge of the A-field is the quantity %̂ = c−1 div Â.
+If the field has a jump on a surface S ∈ R3 , then %̂ = c−1 div A + c−1 (n, [A]S ) δS (x), where n is
+the unit normal on S. The first term describes the density of ordinary volume charges; the second,
+that of surface charges.
+Definition 3. The surface divergence of the vector A is the simple layer divS A = (n, [A]S ) δS (x).
+We assume that the normal n exists almost everywhere on S and the jump of A belongs to the
+class of integrable functions on S, i.e., [A]S ∈ L1 (S).
+Definition 4. The surface charge of the A-field is the expression
+%̂S = c−1 (n, [A]S ) δS (x) = c−1 divS A.
+Note also that the surface charge formula is similar to the charge formula (5).
+Definition 5. A generalized solution of Eq. (4) is defined by the identity
+(L (∂x , ∂t ) û, ϕ) ≡ (Lik ûk , ϕi ) = − (ûk , Lik ϕi ) = (jk , ϕk )
+
+
+∀ϕ ∈ D3 R4 .
+
+If A is a classical solution of Eq. (4) discontinuous on F , then, treated as a generalized solution,
+it satisfies the system
+Lkj (∂x , ∂t ) Aj + Gkj [Aj ]F δF = jk ,
+
+Gkj = −δkj ν4 + iekjm νm .
+
+(9)
+
+Hence, for A to be a generalized solution, it is necessary that
+Gkj [Aj ]F = 0,
+
+k = 1, 2, 3;
+
+(10)
+
+i.e., a generalized solution can be discontinuous on fronts. Such solutions describe shock electromagnetic waves.
+With regard to the above-introduced notation, relation (10) acquires the form described in the
+following assertion on movable wave fronts in R3 .
+Theorem 1. A continuous solution of Eq. (4) differentiable everywhere except for wave fronts
+on which condition (7) is valid is a generalized solution provided that
+[A]Ft = −i[A]Ft × n,
+
+(11)
+
+i.e., the vectors of the electric and magnetic intensities satisfy the relations ε1/2 [E]Ft = µ1/2 [H]Ft ×n
+and µ1/2 [H]Ft = ε1/2 n × [E]Ft .
+DIFFERENTIAL EQUATIONS
+
+Vol. 39
+
+No. 6
+
+2003
+
+810
+
+ALEKSEEVA
+
+Here the symbol × stands for the vector product. Throughout the following, the inner and vector
+products of vectors a and b are denoted by (a, b) = aj bj and [a, b] : [a, b]l = eljk aj bk , respectively.
+Proof. It follows from (9) and (10) that ν4 [Ak ]F = iekjm νm [Aj ]F . This, together with (7),
+implies that [Ak ]F = −iekjl ml [Aj ]F , which corresponds to the desired formulas in vector notation.
+This theorem yields a number of useful corollaries.
+Corollary 1. One has ([A]Ft , n) = 0 on the fronts of shock electromagnetic waves. For E
+and H, this acquires the form ([E]Ft , n) = 0 and ([H]Ft , n) = 0; i.e., surface charges are absent on
+shock wave fronts.
+Corollary 2. If the electromagnetic fields are zero (E + = 0, H + = 0) ahead of the wave front,
+then the vectors E, H, and n are pairwise orthogonal on the front; namely, the vectors E and H
+lie in the tangent plane of the wave front, and the Poynting vector P is parallel to the wave vector.
+Hence it follows that shock electromagnetic waves are transverse.
+Corollary 3. One has [E]Ft = 0 ⇔ [H]Ft = 0; i.e., if the electric field is continuous, then the
+magnetic field is also continuous, and vice versa.
+Consider the energy jump on the wave front.
+Theorem 2. The relation
+
+[W (x, t)]Ft = c−1 (n, [P ]Ft )
+
+(12)
+
+is valid on the shock wave front.
+Proof. We take the inner product of (11) by its complex conjugate:
+[Al ]Ft A∗−
+= −ieljk [Ak ]Ft A∗−
+l
+l mj .
+Likewise, we take the inner product of the corresponding complex conjugate expression by A+
+l :
++
+∗
+[A∗l ]Ft A+
+=
+ie
+[A
+]
+A
+m
+.
+By
+adding
+the
+resulting
+relations
+and
+by
+taking
+account
+of
+the
+ljk
+j
+k
+l
+l
+Ft
+identity [ab] = a+ b+ − a− b− = a+ [b] + b− [a], we obtain (12).
+It follows from this relation that the energy conservation law (6) is valid in D30 (R4 ) as well.
+Indeed, by (7) and (12), we have
+
+
+∂t Ŵ + div P̂ = ∂t W + div P + (cν4 [W ]F + [(ν, P )]F ) δF = −c Re ĵ, Â∗ .
+This, together with (6), implies that the jump must be zero.
+Let the A-field be continuous with respect to time and have a discontinuity on a given surface
+S ∈ R3 (such fields appear in the diffraction of waves on surfaces with edges). Then it satisfies the
+equation
+−c−1 ∂t Â − i rot Â = ĵ − in × [A]S δS (x).
+(13)
+This equation permits one to introduce the notion of surface currents in a natural way.
+Definition 6. The surface rotor of the vector A on S is the simple layer rotS A = [A]S δS (x)× n,
+and the surface current is the simple layer jS = i rotS A.
+Remark 1. The above-introduced definitions of the surface divergence and rotor are similar to
+those introduced in [4, pp. 85, 181] but do not coincide with the latter; they essentially correspond
+to simple layer densities.
+Therefore, surface currents are defined via the surface rotor, and surface charges are defined via
+the surface divergence. In the presence of such surfaces, Eq. (13) implies the generalized charge
+conservation law
+∂t %̂ + div ĵ + i div ([A]S δS (x) × n) = 0.
+With regard to formula (5) for volume charges, we obtain the conservation law
+∂t %̂S + divS ĵ + i div rotS A = 0
+for surface charges.
+DIFFERENTIAL EQUATIONS
+
+Vol. 39
+
+No. 6
+
+2003
+
+HAMILTONIAN FORM OF THE MAXWELL EQUATIONS
+
+811
+
+Note that, unlike the ordinary rotor, the surface rotor has a nonzero divergence, which is a
+singular distribution of a double layer type.
+4. THE GREEN TENSOR
+In the construction of solutions of the modified equation (4), it is convenient to use the fundamental solution of this equation, the Green tensor.
+Definition 7. A function Ukl (x, t) is referred to as the Green tensor of Eq. (4) if it is its
+generalized solution corresponding to jk = δkl δ(x, t) [where δ(x, t) is the δ function and δkl is the
+Kronecker delta] and satisfies the radiation condition Ujk = 0, kxk > ct > 0, t < 0.
+To construct the Green tensor, we use the distributional Fourier transform [3, p. 165], which
+will be denoted by a bar over the letter: f¯(ξ, ω) = F [f (x, t)].
+Equation (4) for the Green function in the space of Fourier transforms can be reduced to the
+algebraic matrix equation
+
+k
+Lmj (−iξ, −iω)Ūjk = iωc−1 δmj + emjl ξl Ūjk = δm
+, m, l, j, k = 1, 2, 3.
+(14)
+Here (ξ, ω) are the Fourier variables corresponding to (x, t), and det L = i(ω/c) (kξk2 − ω 2 /c2 ).
+By solving Eq. (14), we find the Fourier transform of the Green function:
+Ūjk = −
+
+cQjk (−iξ, −iω)
+,
+iω ((ω/c)2 − kξk2 )
+
+(15)
+
+where Qkm (−iξ, −iω) = {(−iω/c)2 δkm − (−iξk ) (−iξm ) + i(−iω) (−iξj ) c−1 ekmj }.
+We introduce the function
+−1
+ψ̄(ξ, ω) = (ω/c)2 − kξk2
+,
+that is, the Fourier transform of the Green function of the wave equation ∆ψ − c−2 ψtt = −δ(x, t),
+which has the form ψ = (4πR)−1 δ(t − R/c), R = kxk. We refer to ψ as the wave function. This
+is a simple layer on the light cone, which is the expanding sphere of radius R = ct (R = kxk),
+determining the linear functional of the form
+Z
+
+(ψ, ϕ) = (4π)−1 kxk−1 ϕ(x, kxk/c)dV (x),
+ϕ ∈ D R4 .
+R3
+
+The support of this function is the surface of the light cone.
+Note that, with regard to the support of the functions, the denominator in the representation (15)
+is the Fourier transform (with respect to time) of the t-antiderivative of the wave function
+χ = ψ ∗ θ(t) = −(4πR)−1 θ(t − R/c),
+t
+
+∂t χ = ψ.
+
+Here θ(·) is the Heaviside function, and the variable under the convolution sign ∗ stands for the
+incomplete convolution only with respect to this argument. The support of χ is the interior of
+the light cone. By using the properties of Fourier transforms of the convolution and derivatives,
+from (14), we obtain the desired Green function
+Ujk (x, t) = cQjk (∂x , ∂t ) χ(R, t).
+
+(16)
+
+One can readily see that the radiation condition is valid by virtue of properties of the wave function
+and its antiderivative. With regard to (15), the result can be stated in the form of the following
+assertion.
+Theorem 3. The Green function of the Hamiltonian form of the Maxwell equations (4) can be
+represented in the form Ujk (x, t) = c−1 δjk ∂t ψ − c∂j ∂k χ − iejlk ∂l ψ.
+DIFFERENTIAL EQUATIONS
+
+Vol. 39
+
+No. 6
+
+2003
+
+812
+
+ALEKSEEVA
+
+The properties of this Green function imply the following assertion.
+0
+Theorem 4. If ĵ(x, t) ∈ D+
+(R4 ) and suppx ĵ is bounded, then the generalized solution of Eq. (4)
+corresponding to radiated waves decaying at infinity can be represented in the form of the convolution
+h
+i
+Âm = cχ(R, t) ∗ Qmk (∂x , ∂t ) ĵk or Â = c−1 ∂t ψ ∗ ĵ + c∇ψ ∗ %̂ − i ∇, ψ ∗ ĵ .
+
+k
+Proof. Consider the convolution Âm = Um
+∗ ĵk . By using the differentiation rule for the
+convolution, one can readily show that this is a generalized solution of Eq. (4):
+n
+o 
+k
+k
+Llm (∂x , ∂t ) Âm = Llm Um
+∗ ĵk = δlk δ(x, t) ∗ ĵk = ĵl .
+∗ ĵk = Llm Um
+
+Further, by using the representation (16), we obtain
+Âm = cQmk (∂x , ∂t ) χ(R, t) ∗ ĵk = cχ(R, t) ∗ Qmk (∂x , ∂t ) ĵk ,
+since, by Theorem 3, Âm (x, t) = c−1 ψ(R, t) ∗ ∂t ĵm − cχ(R, t) ∗ ∂m ∂k ĵk − iemlk ∂l ψ ∗ ĵk . This, together
+with the charge conservation law (5), implies the second formula of the theorem. All convolutions
+exist, since the support is semibounded with respect to time and the support of the wave function
+is bounded with respect to x. The wave radiation and decay at infinity follow from the radiation
+conditions for the wave function and from the decay of the density of a simple layer potential on
+the cone at the rate of 1/R.
+Remark 2. Depending on the differentiability of the convolution components, the sign of the
+differentiation occurring in the formulas of Theorem 4 can be transposed to currents and charges.
+Theorem 5. Each solution of Eq. (4) is a solution of the wave equation
+∆A − c−2 ∂ 2 A/∂t2 = −i rot j + c grad % + c−1 ∂t j.
+Proof. It suffices to take the rotor in (4), transform the double rotor with regard to the relation
+rot rot = grad div −∆, and the express the rotor under the sign of the time derivative via the
+currents and ∂t A by using relation (4) once more. Note that this readily implies the second formula
+of Theorem 4.
+√
+Example 1 (“creation” of the charge q at the point x = 0). Let % = µqδ(x)θ(t). Then,
+√
+−1
+from the charge conservation
+law, we
+obtain J = µδ(t)q grad(4πR)
+. From Theorem 4, we find
+n
+
+
+o
+√
+−1
+−1
+the field A = µq grad c θ(t) ∗ ψ + c ∂t (4πR) ∗ ψ . This field can be represented in the
+t
+x
+regular form
+√
+4πA = µq grad {−cθ(ct − R)/R + ∂t (θ(ct − R) + ctθ(R − ct)/R)}
+√
+= µq grad{−cθ(ct − R)/R − (1 − ct/R)δ(t − R/c) − cθ(R − ct)/R}
+√
+= − µqcθ(t) grad(1/R),
+i.e., the field coincides with the Coulomb field of a static charge and appears together with the
+charge.
+5. STATEMENT OF THE CAUCHY PROBLEM. UNIQUENESS OF SOLUTIONS
+We consider the A-field generated by a nonstationary current with density in the class of integrable functions with compact support suppx j = {(x, t) : kxk < const, t > 0} in R3 bounded for
+each t.
+The initial conditions are known:
+A(x, 0) = A0 (x);
+
+A0 = 0,
+
+kxk > const.
+
+DIFFERENTIAL EQUATIONS
+
+(17)
+Vol. 39
+
+No. 6
+
+2003
+
+HAMILTONIAN FORM OF THE MAXWELL EQUATIONS
+
+813
+
+The field must satisfy the radiation condition
+kxk > const + ct
+
+A(x, t) = 0,
+
+∀t ≥ 0.
+
+(18)
+
+Definition 8. A solution of the Cauchy problem is said to be classical if it satisfies conditions (17) and (18), is continuous and differentiable everywhere possibly except for finitely many
+wave fronts on which it satisfies the jump condition (11), and satisfies Eq. (4) in the smoothness
+domain.
+We write out the integral form of the energy conservation law for solutions of the Cauchy
+problem, including shock waves.
+Let S − be an arbitrary open set in R3 bounded by a smooth closed surface S, and let n be the
+unit normal on S.
+Theorem 6. If A(x, t) is a classical solution of the Cauchy problem, then
+Z
+
+Zt
+(W (x, t) − W (x, 0))dV (x) +
+
+(n, P )dS(x) = − Re
+
+dt
+
+S−
+
+Zt
+
+Z
+
+0
+
+S
+
+Z
+
+dt
+0
+
+S−
+
+Zt
+
+Z
+
+(W (x, t) − W (x, 0))dV (x) = − Re
+R3
+
+Z
+
+dt
+0
+
+(j, A∗ ) dV (x),
+
+(j, A∗ ) dV (x),
+
+R3
+
+where dV (x) = dx1 dx2 dx3 .
+Proof. We integrate relation (6) in R4 over the domain Dt− = S − × (0, t) and use the Gauss
+divergence theorem; then, taking account of the possible discontinuities of solutions on the fronts,
+we obtain
+Z
+
+Zt
+(W (x, t) − W (x, 0))dV (x) +
+
+S−
+
+Z
+dt
+
+0
+
+Z
+(n, P )dS(x) +
+
+S
+
+(νj [Pj ] + ν4 [W (x, t)]) dF
+F
+
+Zt
+= −RE
+
+Z
+dt
+
+0
+
+(j, A∗ ) dV (x),
+
+S−
+
+where dF is the area differential of the characteristic surface F and the brackets stand for the jump
+of the corresponding expressions on F .
+The jump of the integrand in the third integral on the wave fronts is zero by virtue of condition (12) on the fronts. As a result, we obtain the first formula of the theorem. The second formula
+follows from it with regard to condition (18) at infinity.
+Obviously, the boundedness conditions for currents can be weakened. It is sufficient that the
+integrals containing them exist.
+Since W is positive definite, from Theorem 6, we have the following assertion.
+Corollary 4. The classical solution of the Cauchy problem is unique.
+Proof. This assertion can be proved by contradiction. Suppose that there are two solutions;
+then the energy integral for their difference A has the form
+Z
+W (x, t)dV (x) = 0.
+R3
+
+Since W is positive definite, we have A = 0. Consequently, the solutions coincide.
+DIFFERENTIAL EQUATIONS
+
+Vol. 39
+
+No. 6
+
+2003
+
+814
+
+ALEKSEEVA
+
+
+4
+AND ITS SOLUTION
+6. THE CAUCHY PROBLEM IN D30 R+
+Let A be the solution of the Cauchy problem. We continue it to the entire R4 by introducing
+the distribution Â = Aθ(t). Likewise, on R4 , we construct the extension of the currents ĵ and treat
+them as distributions on D30 (R4 ). We apply the operator L to A. By (4), we obtain
+Lkl (∂x , ∂t ) Âl = ĵk − c−1 A0k δ(t).
+
+(19)
+
+By comparing the second terms on the right-hand side with (4), we find that the initial conditions
+play the role of pulse volume currents.
+The generalized solution (19) can be constructed with the use of the Green function U (x, t)
+(see Theorem 3).
+
+4
+Theorem 7. If A0 ∈ D30 (R3 ) and ĵ ∈ D30 R+
+, then
+
+
+
+
+h
+i
+h
+i
+Â = c−1 ∂t ψ ∗ ĵ + c∇ψ ∗ %̂ − i ∇, ψ ∗ ĵ − c−2 ∂t ψ ∗ A0 − c∇ ψ ∗ %̂0 + i ∇, ψ ∗ A0 ,
+x
+
+x
+
+x
+
+
+
+
+where %̂ = %0 θ(t) − div ĵ ∗ θ(t) and %̂0 = c−1 div Â0 .
+t
+
+Proof. By using the properties of the Green function, we represent the solution in the form of the
+convolution Âl = Ulk ∗ ĵk − c−1 Ulk ∗ A0k . (Here the symbol ∗ stands for an incomplete convolution
+x
+
+x
+
+only with respect to x.) Further, we componentwise compute all convolutions, whose existence
+is guaranteed by the fact that the supports of the corresponding functions are semibounded with
+respect to t and the support of the wave function and its time antiderivative is bounded with respect
+to x for each given t. The charge formula (5), together with the charge conservation law, implies
+the assertion of the theorem.
+To write out a solution in integral form, one should use formulas for convolutions with ψ(x, t).
+The representation of the solution in convolution form is convenient for the passage to integral
+representations, since, depending on the differentiability properties of the functions occurring in
+convolutions, one can transfer the differentiation to its components admitting the ordinary differentiation, which permits one to transfer the differentiation under the sign of integrals over variable
+domains. This is a specific property of nonstationary problems, which substantially complicates
+the use of classical methods.
+Example 2 (the shock wave propagation). Suppose that the initial field is nonzero in a domain
+S − bounded by a closed surface S that is a shock wave front and A0 ∈ C 1 (S − ). Let currents
+be absent (j = 0), and let the initial charge be %0 = c−1 div A0 = 0. Let us find the field in R3
+for t > 0.
+We introduce the characteristic function HS− (x) of the set S −, which is equal to 1 on S − and 0
+outside its closure. By virtue of the conditions
+imposed
+
+ on the fronts,
+ we have %̂0 = %0 + %S = 0.
+−
+−2
+0
+−1
+Therefore, by Theorem 7, Â = −c ∂t ψ ∗ A HS (x) + ic rot ψ ∗ A0 HS− (x) or, in integral
+x
+x
+form,
+
+
+Z
+Z
+4πcA = −c−1 ∂t (ct)−1 A0 (y)HS− (y)dS(y) + i(ct)−1
+rot A0 (y)dS(y),
+r = kx − yk.
+r=ct
+
+r=ct
+
+This formula describes a vortical electromagnetic field for propagating shock waves.
+Let us consider some more important types of electromagnetic fields.
+7. A MONOCHROMATIC A-FIELD
+In radio physics and radio engineering, there are processes in which the currents and the corresponding electromagnetic fields have a harmonic dependence on time with frequency ω, ω > 0:
+J = J(x) exp(−iωt), A = A(x) exp(−iωt). In this case, Theorem 5 implies the following assertion.
+DIFFERENTIAL EQUATIONS
+
+Vol. 39
+
+No. 6
+
+2003
+
+HAMILTONIAN FORM OF THE MAXWELL EQUATIONS
+
+815
+
+Theorem 8. The complex amplitude vector A satisfies the equation
+∆A + k 2 A = −ikJ − i rot J + c grad %;
+and if J ∈ D30 (R3 ) and supp J(x) is bounded, then
+
+
+
+4πA = ik eikR /R ∗ J + i rot eikR /R ∗ J − c grad
+
+ 
+eikR /R ∗ % ,
+
+% = −iω −1 div J.
+
+This solution is unique in the class of solutions satisfying the Sommerfeld radiation conditions at
+infinity [3, p. 150].
+
+8. A STATIONARY A-FIELD
+Let the A-field be time independent. Then from Theorem 4, we obtain the Poisson equation
+∆A = −i rot J + c grad %
+
+(20)
+
+for A, whose solution has the form of a Newton potential [3, p. 449]; more precisely, the following
+assertion is valid.
+Theorem 9. If J ∈ D30 (R3 ) and supp J(x) is bounded, then the solution (20) tending to zero
+at infinity is unique and can be represented by the convolution
+
+
+A = −c grad (4πR)−1 ∗ % + i rot (4πR)−1 ∗ J .
+(21)
+If we introduce the scalar and vector potentials of the A-field as c−1 A = grad Φ + i rot Ψ,
+div Ψ = 0, then, by substituting this into (20), we obtain the Poisson equations ∆Φ = % and
+∆Ψ = −c−1 J, which imply the representation of the potentials of the stationary electromagnetic
+field via the Newton potentials: Φ = −(4πR)−1 ∗% and Ψ = (4πcR)−1 ∗J; this follows also from (21).
+Example 3. Consider complex currents in a ball rotating around the axis X3 at a constant
+angular velocity ω : J = %(x)[$ × x], $ = (0, 0, ω), %(x) = 0, kxk > a. Then
+
+
+Z
+Z
+−y2
+1
+%(y)
+%(y) 
+ω
+
+Φ=−
+dV (y),
+Ψ=−
+ y1  dV (y).
+4π
+kx − yk
+4π
+kx − yk
+kyk<a
+kyk<a
+0
+If the density of currents is constant, % = %0 , then the integrals can be computed in closed form.
+For example,
+ZR0
+Z
+√
+sin
+ϑ
+dϑ
+%
+0
+0
+0
+R02 dR0 √ 2
+R
+dR
+d
+R2 + R02 − 2Rz
+=
+2R
+R + R02 − 2RR0 cos ϑ
+R0 <a
+0
+R0 <a
+−R0
+
+Z
+%0
+for R ≥ a
+%0 a3 /(3R)
+=
+R0 (|R − R0 | − R − R0 ) dR0 = −
+0.5%0 (a2 − R2 /3) for R ≤ a.
+2R
+
+%0
+Φ=−
+2
+
+Z
+
+Zπ
+
+R0 <a
+
+Hence we obtain the well-known result that the potential part of the field outside the ball coincides
+with the field of the point charge q = q0 δ(x) equal to the charge q0 = 4πa3 %0 /3 of the ball and
+concentrated at the point x = 0, has the form
+
+
+%0 x
+%0 a3 x
+grad Φ =
+, R ≤ a;
+,
+R
+≥
+a
+,
+3
+3R2 R
+is maximum on the ball surface, and decreases at the rate of 1/R2 outside the ball.
+DIFFERENTIAL EQUATIONS
+
+Vol. 39
+
+No. 6
+
+2003
+
+816
+
+ALEKSEEVA
+
+In a similar way, we obtain the vector potential
+Z2π p 2
+x1 + x22 sin ϑ cos ϕ + x1 cos ϑ
+√
+R dR
+sin ϑ dϑ
+dϕ
+R2 + R02 − 2RR0 cos ϑ
+R0 <a
+0
+0
+ 2
+
+3
+%0 a x1
+3R2
+a
+=
+, R ≥ a; aR −
+, R≤a .
+3πR
+4R2
+4
+
+%0
+Ψ2 = −
+4πR
+
+We also have
+
+Z
+
+03
+
+%0 ωx2
+Ψ1 = −
+3πR
+
+0
+
+Zπ
+
+
+
+
+
+
+3
+a4
+, R ≥ a; R a − R , R ≤ a .
+4R2
+4
+
+Further, we find the vortical component of the A-field:
+
+ 4 
+2
+3x
+x
+x
+3x
+1
+3r
+a
+1
+3
+2
+3
+
+
+,
+, −
+2
+i%0 ω  R3
+4R2
+4R2 2 4R
+
+
+
+i rot Ψ = −
+3x1 x3 3x2 x3
+3
+r2
+3π 
+
+
+,
+, 2a − R 1 +
+4R
+4R
+2
+2R2
+
+for R ≥ a
+r=
+for R ≤ a,
+
+p
+
+x21 + x22 .
+
+Note that the potentials, as well as the field A, are continuous for any x, including R = a.
+REFERENCES
+1. Akhiezer, A.I. and Berestetskii, V.B., Kvantovaya elektrodinamika (Quantum Electrodynamics),
+Moscow, 1981.
+2. Alekseeva, L.A., Zh. Vychislit. Mat. Mat. Fiz., 2002, vol. 35, no. 1, pp. 125–137.
+3. Vladimirov, V.S., Uravneniya matematicheskoi fiziki (Equations of Mathematical Physics), Moscow, 1981.
+4. Tamm, I.E., Osnovy teorii elektrichestva (Foundations of Theory of Electricity), Moscow, 1989.
+
+DIFFERENTIAL EQUATIONS
+
+View publication stats
+
+Vol. 39
+
+No. 6
+
+2003
+
+

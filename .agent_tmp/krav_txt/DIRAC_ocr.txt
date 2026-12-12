@@ -1,0 +1,595 @@
+
+
+=== PAGE p-01.png ===
+ResearchGate
+See discussions,stats, and author profiles for this publication at:
+ngate.net/publication/266217575
+On a quaternionic reformulation of the Dirac equation and its relationship with
+Maxwell's system
+Article·January2003
+CITATIONS
+READS
+6
+71
+2 authors,including:
+VladislavVKravchenko
+Centerfor Research and Advanced Studies of the National PolytechnicInstitute
+141PUBLICATIONS1,603 CITATIONS
+SEE PROFILE
+Some of the authors of this publication are also working on these related projects:
+Project
+Project
+SpectralParameterPowerSeriesMethod applied totheanalysisofoptical and photonicfibersViewproject
+All content following thispage was uploaded by VladislavV Kravchenko on16April 2015.
+The user has requested enhancement of the downloaded file.
+
+
+=== PAGE p-02.png ===
+PLISSN0459-6854
+BULLETIN
+DE LA SOCIETE DES SCIENCES ETDES
+LETTRESDELODZ
+2003
+Vol.LIII
+Recherchessurlesdeformations
+Vol.XLI
+Pp.101-114
+VladislavV.KravchenkoandMarcoP.RamirezTachiquin
+ONAQUATERNIONICREFORMULATIONOFTHEDIRACEQUA-
+Summary
+A quaternionicreformulation of the Dirac equation is studied.The corresponding
+quaternionic operator isreal which gives us some useful additionalproperties and in par-
+ticularmakesitpossibletoobtain aninvolutive symmetryof theDiracequation.The
+quaternionicDirac operatoris closelyrelated totheMaxwell equations.We explore this
+relationshipandobtain somesimpleconnectionsbetweensolutionsofthetwosystems as
+well assome curiousphysical implications.
+1.Introduction
+Since theveryappearance of theDiracequation(introducedbyPaulDiracin1928)
+in quantummechanics,manyresearchersconsidered thattheform ofwriting itwas
+unsatisfactory.Thereason isthat the algebra ofmatricesused for thispurpose
+hasdimension 16,and there isnot anyphysicallymeaningfulmotiveforusing an
+algebra of16dimensionsif thenumberofequationsunderconsiderationis 4.This
+discrepancyexplainsthefactthatA.Sommerfeldposedtheproblem ofrewritingthe
+Diracequationin suchformthattherankofthealgebra ofthematricesinvolved
+coincideswith thenumber of components of the wavefunction,and apparently he
+made thefirstattempttosolveit（see[22]).Alreadyin1929there appearedan
+article by C.Lanczos[20]where theDirac equationwasrewrittenin quaternionic
+form:
+(1)
+i-at+hD-imZcMi3
+方
+F=0
+whereDis theMoisil-Theodoresco operator,Fisabiquaternion-valuedfunction,
+Msistheoperatorofmultiplicationfromtherighthandsidebythequaternionic
+
+
+=== PAGE p-03.png ===
+102
+V.V.Kravchenko andM.P.Ramirez
+unitigandZcis theoperatorofcomplexconjugation
+ZcF=F*.
+This equation is equivalent toDiracequation(see[19,Section12]),and after C.Lanc-
+zos,it was rediscovered (see[6])by a number of people,e.g.[7] and [9].Equation (1)
+playedandimportantroleinthedevelopmentoftheCliffordalgebrasapproaches
+toDirac equation.Nevertheless the simplemap transforming the classicalDirac
+equationinto(1)isnoteven C-linear.Andthepresenceoftheconjugation operator
+Zcimpedesinsome situations the applicationofquaternionicanalysismethodsto
+(1).For avoiding this,the simplest possibility is annihilation of the corresponding
+termmakingm equal tozero.Oneyear afterthepublication of theLanczoswork,
+in 1930,there appeared an article by D.D.Ivanenko and K.V.Nikolski [11] show-
+ingtheDiracequationforamasslessfieldrepresentedasananalyticitycondition
+for a function ofaquaternionicvariable.Thisobservationwasused inmanyworks
+（see e.g.[23]).The problem remained as how to rewrite the massiveDirac equa-
+tioninquaternionictermswithoutundesirablepresenceofthe complexconjugation
+operator.Asolutionfor thisproblemwasproposedin[15]where a simplematrix
+transformation,which allows us to rewrite the classical Dirac operator (given in its
+traditional form using-matrices)applied to C4-vectors as a C-linear quaternionic
+operatorappliedtobiquaternion-valuedfunctions,wasobtained.Wereferthereader
+to[15]or[19.Section12]forthedetailedprocedureofobtainingofthementioned
+transformation.
+In thepresentworkwe show that after applyingthe transformationwe obtain a
+purelyreal Diracoperator.We alsoanalyze the importance of thisproperty and show
+some simplificationsof classicalrelationsderived from theDiracequation.Finally.
+itisexposedhowthisreformulationoftheDiracequationmakes a contribution to
+theunified-field theory,allowingus toseta strongrelationbetween the solutions of
+Maxwell'ssystemandsolutions oftheDiracequation.
+2.Preliminaries
+Letus denote by H(C) the algebra of complex quaternions (orbiquaternions).The
+elements of H（C) are represented in the form F=k=Fkik,where {F} C C,io
+is the unit and ik，k=1,2.3,are the standard quaternionicimaginaryunits:
+=-1,k=1.2.3;
+i1i2=-i2i1=i3，
+i2i3=-igi2=i1,
+isi1=-i1i3=i2.
+The imaginaryunit in Cwill be denoted byi asusual.By definition
+iik=iki.
+
+
+=== PAGE p-04.png ===
+OnaquaternionicreformulationoftheDiracequation
+103
+AnotherusefulnotationforrepresentinganelementFeH(C)is
+F=Sc(F)+Vec(F),
+Sc（F):=Fo,
+3
+Vec(F)=F:=∑isFk.
+k=1
+Let
+H(C)={F∈H(C):Sc(F)=0}
+be thesetof allpurelyvectorial biquaternions.
+WedenotebyMatheoperatorofmultiplicationbythebiquaternionofromthe
+right hand side:
+M(f):=f·a.
+The complex conjugation of F is denoted by F:=k=oiF，where F =ZcFk;
+It should benoted that if F,G∈H（C),then
+(2)
+(F.G)=G.F.
+We shall also consider theH(C)-valued functions defined ina domainCR3
+DenoteF:=F（x1,T2,-c3).Then the domain  is obtained from the domain
+ΩCR²bythereflectionr3→-3.
+In[15]amatrix transformationAwasintroducedwhich allowsus to transform
+a functionΦ:R→Cinto a function F:R→H(C)by the rule
+(3)
+F=A[]=-（-
+i+iΦ-3)i1
++i2+
+Note thatAis C-linear.The inverse transformation is given by the equality
+-iF-F2
+-Fo-iF3
+=A-1[F]=
+（4）
+Fo-iFs
+2
+iF-F2
+Such transformationscanbepresentedinamoreexplicitform,bytwomatrices
+[A] and[A-]which relatethe componentsof theelementsof C4with thecompo-
+nents of the elements of H(C):
+#
+Fo
+0
+-1
+1
+0
+=[A]
+2
+0
+0
+-i
+0
+0
+门
+0
+0
+
+
+=== PAGE p-05.png ===
+104
+V.V.Kravchenko and M.P.Ramirez
+and
+Φo
+=[A-] [月]
+0
+0
+0
+0
+Φ3
+D
+3.ApurelyrealDiracoperator
+Consider theequation
+(5)
+D[]：=
+万
+YkOk
++im
+[]=0,
+As it was shown in[15],using the algebraicproperties of A and A-1we obtain the
+followingequality
+杭
+R:=aM-hD+mM²2=-A123DA-1
+C
+ThustheDiracequationinquaternionicformis
+(6)
+atM1-hD+mMi2
+F=0
+ObservingthatRisarealoperatorwehave
+R[ReF]=0,
+(7)
+R[ImF]=0.
+Beingrealis apropertyof theoperatorR thatbecomesimportantandvery
+interestingifweconsiderthe attemptsforbuildingarealDiractheorythatmany
+researchers have done.E.Fabri,for example,in[4] analyzes the reason of using
+complex numbers in quantum mechanics and suggests an alternative real theory
+based on 2x 2-matrix algebra.He claims thatan advantage of thisreal theory is
+thatit can explain the origin of arbitrary phase(in fact,he also suggests in[4] the
+quaternionsasanoptiontoexplain someproperties ofelementaryparticles).More
+recent andwell structured theory was exposed by David Hestenes in[8],where in
+termsofspace-time algebra,areal Clifford algebra,shows thatthe complexnumbers
+inDiracequationhave somekinematicalinterpretation,withtheimaginaryuniti as
+thegeneration ofrotationsina space-likeplanerepresentingthedirectionofelectron
+spin.
+In thiscontext therealoperatorRisa contributionto therealDiractheory,it
+doesnot contain the operator ofcomplex conjugation;the algebra involved is the
+realquaternionicalgebrawhich avoidsthepresenceofzerodivisors.
+
+
+=== PAGE p-06.png ===
+OnaquaternionicreformulationoftheDiracequation
+105
+3.1.Aninvolutive symmetryoftheDiracequation
+Let usconsider theinverse transformation of thereal part of F solution of (6)
+’:=A-[Re[F]]=A-[Re[A[]],
+itcanbeverifiedbyasimplecalculationthatΦ'hastheform
++
+2
+Φ—
++
+and,respectivelyfortheimaginarypartofFwehave
+—+
+”：=A-[Im[Fl]=
+—-
+—3+
+Dueto the linearityoftheDiracoperator,we obtainanother solution
+—
+2
+Φ*
+whichisinfactaninvolutivesymmetryofΦ.Suchkindofsymmetrywasobtained
+first,applyingothermethods,in[21],and canbe expressed using theDiracmatrices
+in theform
+=inZcΦ.
+Remark1.Letus take thevectorofcurrentofsolutionΦinitstraditionalform
+J=（Jo，J,J2.J3),
+where
+Jk=（Φ)T0，k=0.3.
+and
+（)=（).
+By (20),we can rewrite Jin terms of F.But it was shown that it is enough to
+considerFasareal function,so thevector Jbecomes
+(²+²²-²
+4（FF2+FOF
+0
+
+
+=== PAGE p-07.png ===
+106
+V.V.Kravchenko and M.P.Ramirez
+where,as it will be shown further
+².Because of that,it can be easily
+checked that thevector of currentsJcorresponding toΦcoincideswithJ:
+j=J
+where
+0=y（）=
+3.2.Correspondingquaternionic equation ofcurrentconservation
+Let
+ImF=0,
+which means F ∈H（R).Let us consider now the quaternionic conjugation of （6)
+(see (2))
+(8)
+ati+hD-mi2
+F=0
+C
+rents,letus take thesquaredmodulus oftherealwavefunctionF
+|F²=F.F,
+andderiveitwithrespecttotimevariablet:
+O|F²=0tF.F+F.0F.
+substituting (6)and(8)in the right-hand side of this equationwe obtain
+a|F²=-h[(DFi)F+F(iD,F)],
+whichis the equation ofconservation ofcurrentsforthequaternionicDirac equation.
+to zero.
+Remark2.Notice that|F²=
+,because
+F=ReF=-Re（-2)io-Im（-）i
+—Re(+)i2-Im(+)3]
+
+
+=== PAGE p-08.png ===
+OnaquaternionicreformulationoftheDiracequation
+107
+then
+F1²=F，F=(Re(-2))²+（Im(-))²+
++(Re(+))²+(1m(+)²=
+”+”++=到”
+3.3.Application to theHole Theory
+Consideringtheproblemoffindingtheprobabilitydensityfunctionof antiparticles
+（for example thepositron).Letusanalyze theDiracequationfor an electronmoving
+intheelectromagneticfield
+(9)
++im+ie
+y09+
+0=Φ
+k=1
+whereeisthe charge oftheelectron,denotes the electricpotentialand A=
+（A1,A2,A3）is the magnetic potential.We should note that .AkER.Denote by
+Delthedifferential operatorof theleft-hand sideof theequation andletusapply to
+it the transformationsA andA-as follows:
+The equivalentquaternionicequationfor(9)has theform
+(10)
+Rel[Fel]=
+5
+atM²-hD+mM-ie
++N
+Fel=0.
+K=
+Accordingto theHoleTheory,theequationforthecorrespondingpositronmust
+have the same form,changing only the sign of the charge.Itmeans
+RPos[Fpos] :=
+-otM-hD+mM²2+ie
+M+ikAk
+Fpos= 0,
+wherethe operatorRposisnothingbut the complexconjugationoftheoperator
+from(10).Itimplies that
+Fpos=F
+Inother words,applying to（10) the operator of Zc,weimmediately obtain the
+equationfor thecorrespondingpositron:
+Rpos [Fpos]=Zc(Rel[Fei]).
+
+
+=== PAGE p-09.png ===
+108
+V.V.Kravchenko andM.P.Ramirez
+4.
+RelationshipbetweentheDiracequationandMaxwell's
+System
+Itiswell knownthat theMaxwell equationscanberepresented in aDirac-likeform
+in different ways (e.g.[5],[10],[12]).Also solutions of Maxwell's system can be
+related to solutionsof theDiracequation through somenonlinear equations(see
+e.g.[24]).
+LetusanalyzesomesimpleconnectionsbetweentheMaxwellequations andthe
+Dirac equationwhicharisefrom thequaternionicreformulationsof this systems.
+4.1.
+Relationbetween massiveDirac equationwith electricor scalar
+potential,and static Maxwell's equations for sourceless isotropic
+inhomogeneousmedia.
+Letus consider(a)the massiveDirac equationwith electricpotential
+(11)
+kOk
++im+i/op（c1）
+[Φ1]=0
+and(b)themassiveDiracequationwithscalarpotential
+(12)
++im+（x2）
+[Φ2]=0.
+We assume that Φk=p（x)eist,k=1,2holds.So,we canrewrite（11） in the form
+(13)
+De[p] :=
++im+iy0o（z1）
+[pi]=0
+andrespectively (12)
+(14)
+D[p2] :=
+K0k
++im+y（x2）
+[p2]=0.
+Aswe have done for（5),letusrewrite（13)and （14) in biquaternionic form.Thus,
+for Del wehave
+Re=-A/2DelA-1=D-9（）i+i
+where
+g(21)((x1)+)
+and forDsc
+Rsc=-A12DA-=[D-Mu（x2）i+isi
+
+
+=== PAGE p-10.png ===
+OnaquaternionicreformulationoftheDiracequation
+109
+where
+y（x2）:=
+（-inb（x2)+m).
+Nowwecanrewrite（13)in theform
+(15)
+Rel[u]=[D-Mg（)i+i2]
+u=0
+and (14)as
+Rsc[u]
+-My（z2）i2+ii
+In[18]these two equationswere studied,andanew class of their exact solutions
+was obtained.
+Let us consider now the static Maxwell equations,assuming that e（x)= and
+μ（x）=μ:
+rotH=0,
+rotE=0,
+(16)
+In[13]itwasshown thatintroducingthenotations
+grad√e
+可
+VE
+grad√μ
+E:=VEE,
+H:=√H;
+(16)canbewrittenasfollows
+[D+M]=0,
+(17)
+[D+MF]H=0.
+
+
+=== PAGE p-11.png ===
+110
+V.V.KravchenkoandM.P.Ramirez
+Note a closed similarity between the operators (15)and (16)with(17).Ifwe simply
+identify,e.g.,with g（x1）i+mi2,we shall see that any solution for(15) is a solution
+for(17),with the natural restriction Sc=0,and with the electric permeability
+parameteroftheinhomogeneousmediadescribedas
+=e2(G（x1）+x2).
+where
+G(x1)=
+g(ei)de).
+In this case g（xi）represents an arbitrary function and c,h,m arbitrary complex
+constants thatarenotrelatedanymoreto thequantumparametersof(15).
+4.2.
+RelationbetweenthemassiveDiracequationforfreeparticles
+and time-harmonicMaxwell's equationsforsourcelessisotropic
+homogeneousmedia
+Let Fhas the form
+F=feit
+wheredenotes theenergy of theparticle.Then(6)turns in to the equation
+(18)
+(D+M)f=0,
+where
+Letusconsider theMaxwellequations
+rotH=-iweE.
+rot E=iwμH,
+(19)
+divH=0,
+divE=0,
+wherewisthefrequency,andμare theabsolute electricpermeability andmagnetic
+permeability,respectively.Due to the isomorphism between C and H（C),we can
+expresstheapplicationof theoperatorofMoisil-Theodorescuusingthetraditional
+notationsforvectorialdifferentialoperators:
+DF=-divF+rotF.
+
+
+=== PAGE p-12.png ===
+OnaquaternionicreformulationoftheDiracequation
+111
+In consequence,the system(19)canbe rewritten as
+DE=iwμH,
+DH=-iweE.
+Thispair of equations canbe diagonalized in the followingway (see[16] and[19]):
+letusdenote
+:=-iweE+kH
+：=iweH+kH
+wherek:=wepis thewavenumber.Applyingthe operatorD to the functions
+andonecansee thatsatisfies theequation
+(20)
+(D-k）=0,
+and  satisfies
+(21)
+(D+k)=0.
+Solutions of (20) and (21) are called theBeltrami fields.
+Following[16],letussupposethat
+(22)
+Weshallintroducethemultiplicationoperators
+1
+P±
+M
+2K
+Itiseasytoseethatthebothoperatorsareorthogonalandmutuallycomplementary
+projectionoperators,and thefollowingequalityholds:
+(23)
+（D+M)=P+（D+M）+P-（D-M).
+Moreover,sinceP+commutes with（D±k),we obtain that any solution of(18)has
+auniquerepresentation
+f=P+p+P-，
+whereandin general are full quaternions solutions of(20)and(21).respectively.
+In should benoticed that(23)worksinboth directions.Wehave
+（D+k)=P+（D+M）+P-（D-Mα）
+and
+（D-k)=P-（D+Mα)+P+（D-Ma).
+
+
+=== PAGE p-13.png ===
+112
+V.V.Kravchenko and M.P.Ramirez
+Thefact that theMaxwell systemreduces to equations(20) and (21),whereand
+arevectorsprovokes thenaturalquestion whetherithas any sense to consider
+fullquaternionsand,and hencefour-componentvectorsEandHor thenature
+definitelyeliminates their scalarparts.Some arguments supporting theideaof
+nonzero scalarpartscan befound,forexample,in[3].
+Aswehave seen the equality(23) isvalidunder thecondition(22).Letus analyze
+(cf.[16l) this condition.Note that
+I
+E2
+=-<a，a)=
+2
+Thus（22)has the form
+2
+2
+C2
+orwhatis the same:
+(24)
+(c²h²）∈μ=c²-m²c.
+From this equation in the case =p=1,that is for the vacuum,using the relation
+between thefrequency an theimpulsewell knowninquantummechanics:hw=pc
+we obtaintheequality
+(25)
+²=p²c²+m²c
+In general,if in (24)we formally use the de Broglie equality p=hk,we again
+obtainthefundamentalrelation(25).
+Thus the relation(23)between theDirac operator andMaxwell operatorspro-
+videdvalidif thecondition(24)is fulfilledwhichquitesurprisinglyisinagreement
+with (25).
+Acknowledgement
+Thisworkwas supported by the CONACyTproject.
+References
+[1]A.V.Berezin,Yu.A.Kurochkin,and E.A.Tolkachev, Quaternions in rela-
+tivistic physics.Minsk:Naukay Tekhnika,1989(inRussian).
+[2]A.V.Berezin,E.A.Tolkachev,and F.I.Fedorov,Lorentz transformations and
+equations for spinor quaternions,Doklady Akademii Nauk BSSR,24,no.4.
+(1980),308-310(inRussian).
+[3]V.Dvoeglazov,GeneralizedMacwell and Weyl equationsfor masslessparti-
+cles,Escuela de Fisica,Universidad Autonoma de Zacatecaz,Preimpresion
+disponible en xxx.lanl.gov,math/0102001.
+
+
+=== PAGE p-14.png ===
+OnaquaternionicreformulationoftheDiracequation
+113
+[4]E.Fabri,Time reversal and compler numbers in quantum theory,Nuovo Ci-
+mento,13,no.2,（1959),326-343.
+[5]W.Greiner,Relativistic quantum mechanics,Springer-Verlag,Berlin-Heidelbrg-
+NewYork1990.
+[6]A.Gsponer,and J. P.Hurni,Comment on formulating and generalizing Dirac's,
+Proca'sandMarwell'sequationswithbiquaternionsorCliffordnumbers,Foun-
+dations of PhysicsLetters,14(2001),77-85.
+[7]F.Girsey,Phys.Rev.,77(1950),844.
+[8]D.Hestenes,Real Dirac Theory,Proceedings of theInternational Conference:
+The Theory oftheElectron,UNAM,Mexico,（1997),Pp.97-144.
+[9]D.Hestenes,Spacetime Algebra,Gordon and Breach,New York 1966,1987,
+1992.
+[10]K.Imaeda,Anew reformulation of classical electrodynamics,Nuovo Cimento,
+32B,no.1,（1976),138-172.
+[11]D.D.Ivanenko andK.V.Nikolski,Z.Phys.63 (1930).129-137.
+[12]I.Yu.Krivsky and V.M.Simulik,Unitary connection in Marwell-Diracisomor-
+phism and the Clifford algebra,Advances in Applied Clifford Algebras,6,no.
+2,(1996),249-259.
+[13]V.V.Kravchenko,Appliedquaternionic analysis.Macwell's system andDirac's
+equation,Functional-Analytic and Complex Methods,their interactions and
+applicationstoPartialDifferentialEquations,ProceedingsoftheInternational
+Graz Wokshop,Graz,Austria,2001,World Scientific,pp.143-160.
+[14]V.V.Kravchenko,Exact solutionsof theDirac equation with harmonic,pseu-
+doscalar,scalar orelectric potential,J.Phys.A:Math.Gen.31(1998),7561-
+7575.
+[15]V.V.Kravchenko,Ona biquaternionic bagmodel.Zeitschrift fir Analysisund
+ihre Anwendungen 14,no.1,（1995),3-14.
+[16]V.V.Kravchenko,On therelation between holomorphicbiquaternionicfunc-
+tions and time-harmonic electromagnetic fields,Deposited in UkrINTEI
+29.12.1992.n0.2073-Uk-92,18pp.（in Russian).
+[17]V.V.Kravchenko,On therelationbetween the Macwell system and theDirac
+equation,WSEAS Transactions on Systems 1,no.2,(2002),115-118.
+[18]V.V.Kravchenko and M.P.RamirezTachiquin,New eract solutions of the mas-
+siveDiracequationwithelectricorscalarpotential,Mathematical Methodsin
+AppliedSciences23(2000),769-776.
+
+
+=== PAGE p-15.png ===
+114
+V.V.Kravchenko and M.P.Ramirez
+[19]V.V.KravchenkoandM.Shapiro,Integral RepresentationsforSpatial Models of
+Mathematical Physics,（Pitman Research Notes inMathematic351) Addison
+WesleyLongman,Harlow-London1996.
+[20]C.Lanczos,Zeitsschrift fir Phys.57 (1929),447-493.
+[21]J.Niederle and A.G.Nikitin,Inuolutive symmetries,supersymmetries and re-
+ductions of the Dirac equation,J.Phys.A:Math.Gen.30(1997).999-1010.
+[22]A.Sommerfeld,Atombau und Spektrallinien,Bd.2,3.Auf.,F.Vieweg,Braun-
+schweig 1960;Russian transl.:GITTL,Moskva 1956.
+[23]V.Soucek,Compler-quaternionicanalysis appliedto spin 1/2masslessfields,
+ComplexVariables,Theory and Applications 1,no.4,（1983),327-346.
+[24]J.Vazand W.Rodrigues,EquivalenceofDirac and Macwell equationsand
+quantum mechanics,International Journal of Theoretical Physics 32,no.6
+(1993),945-959.
+Departamento deTelecomunicaciones
+SEPI-ESIMEZacatenco
+InstitutoPolitecnicoNacional
+Av.IPNS/N,Edificio1
+SegundoPiso,C.P.07738,Mexico,D.F.
+Mexico
+Presented byJulianLawrynowiczattheSessionof theMathematical-Physical Commission
+of theLodzSocietyof Sciences and ArtsonJuly8,2003
+OKWATERNIONIOWYMPRZEFORMULOWANIUROWNANIADIRACA
+Streszczenie
+Rozpatrywanejestkwaternioniowe przeformulowanierownaniaDiraca.Odpowiedni
+operator kwaternioniowy jest rzeczywisty,co pozwala uzyskacuzyteczne dodatkowe wla-
+snosci,aw szczegolnosci inwolutywna symetrie rownania Diraca.Kwaternioniowy opera-
+torDiraca jestscisle zwiazany z rownaniami Maxwella.Autorzy wykorzystuja te relacje
+iotrzymujaproste zwiazki miedzy rozwiazaniami obu ukladowjakrowniezpewne ciekawe
+implikacjefizyczne.
+View publication stats 

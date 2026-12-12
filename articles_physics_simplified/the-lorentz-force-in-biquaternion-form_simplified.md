@@ -5,7 +5,7 @@
 
 **Claim.** The Lorentz four-force is, up to the constant $ϙ/c$, the projection of the product of the four-velocity and the field strength onto the material sector: $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=-\frac{ϙ}{c}P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)$ with $P_{\mathbb{B}_\Phi}(\tilde Q)=\frac12(\tilde Q-\tilde Q^*)$.
 
-**Symbols:** $ϙ$ the charge; $m$ the mass; $\vec v$ the velocity, $\gamma=1/\sqrt{1-\vec v^{2}}=\cosh\theta_{\mathrm{rap}}$ with $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$; $\tilde V_\Phi=ic\gamma e_t+\gamma\vec v$ the four-velocity and $\tilde P_\Phi=m\tilde V_\Phi$ the four-momentum, both in the material sector $\mathbb{B}_\Phi$; $\tilde F=i\vec E-c\vec B$, $\tilde F^*=i\vec E+c\vec B$ and $\bar{\tilde F}$ its complex conjugate; $^{\natural}$ the quaternion conjugate; $^{*}$ the Hermitian conjugate; $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$; $\tau$ proper time.
+**Symbols:** $ϙ$ the charge; $m$ the mass; $\vec v$ the velocity, $\gamma=1/\sqrt{1-\vec v^{2}}=\cosh\theta_{\mathrm{rap}}$ with $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$; $\tilde V_\Phi=ic\gamma e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ the four-velocity and $\tilde P_\Phi=m\tilde V_\Phi$ the four-momentum, both in the material sector $\mathbb{B}_\Phi$; $\tilde F=i\vec E-c\vec B$, $\tilde F^*=i\vec E+c\vec B$ and $\bar{\tilde F}$ its complex conjugate; $^{\natural}$ the quaternion conjugate; $^{*}$ the Hermitian conjugate; $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$; $\tau$ proper time.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ Component form: $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=i\frac{\gamma ϙ}{c}(\ve
 
 ### 2. The naive product does not work
 
-The first guess, multiply $\tilde F$ by $\tilde V_\Phi$ and take a real or imaginary part, fails for two reasons. First, with $\tilde F$ a pure vector and $\tilde V_\Phi=ic\gamma e_t+\gamma\vec v$, one gets $\tilde F\tilde V_\Phi=i\gamma c\tilde F-\gamma(\tilde F\cdot\vec v)+\gamma(\tilde F\times\vec v)$ and $\tilde V_\Phi\tilde F=i\gamma c\tilde F-\gamma(\tilde F\cdot\vec v)-\gamma(\tilde F\times\vec v)$, so the scalar part of $\tilde F\tilde V_\Phi$ is $-\gamma\tilde F\cdot\vec v$, a complex number in general, and its real part therefore has the wrong content. Second, the field mixes $\vec E$ and $\vec B$ with fixed weights $i$ and $-c$ and opposite reality properties, while the four-force needs the two separately: the combination that extracts $\vec E$ is $\tilde F+\tilde F^*=2i\vec E$ and the one that extracts $\vec B$ is $\tilde F^*-\tilde F=2c\vec B$, so the correct formula must use both $\tilde F$ and $\tilde F^*$.
+The first guess, multiply $\tilde F$ by $\tilde V_\Phi$ and take a real or imaginary part, fails for two reasons. First, with $\tilde F$ a pure vector and $\tilde V_\Phi=ic\gamma e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, one gets $\tilde F\tilde V_\Phi=i\gamma c\tilde F-\gamma(\tilde F\cdot\vec v)+\gamma(\tilde F\times\vec v)$ and $\tilde V_\Phi\tilde F=i\gamma c\tilde F-\gamma(\tilde F\cdot\vec v)-\gamma(\tilde F\times\vec v)$, so the scalar part of $\tilde F\tilde V_\Phi$ is $-\gamma\tilde F\cdot\vec v$, a complex number in general, and its real part therefore has the wrong content. Second, the field mixes $\vec E$ and $\vec B$ with fixed weights $i$ and $-c$ and opposite reality properties, while the four-force needs the two separately: the combination that extracts $\vec E$ is $\tilde F+\tilde F^*=2i\vec E$ and the one that extracts $\vec B$ is $\tilde F^*-\tilde F=2c\vec B$, so the correct formula must use both $\tilde F$ and $\tilde F^*$.
 
 ### 3. The two-term formula
 
@@ -51,7 +51,7 @@ The motion's own invariant is the mass shell $\tilde P_\Phi\tilde P_\Phi^\natura
 
 1. The Lorentz four-force is an anti-Hermitian four-vector, so it lives in the material sector and is orthogonal to the four-momentum.
 2. The naive product of field and four-velocity fails, because its scalar part is complex and the field cannot separate its electric and magnetic halves without using the conjugate as well.
-3. The correct law is the anti-Hermitian part of $\tilde V_\Phi\tilde F$, that is $-\frac{ϙ}{c}P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)$, which reduces to $ϙ\vec E$ at rest and to $ϙ\gamma\vec v\times\vec B$ for a pure magnetic field.
+3. The correct law is the anti-Hermitian part of $\tilde V_\Phi\tilde F$, that is $-\frac{ϙ}{c}P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)$, which reduces to $ϙ\vec E$ at rest and to $ϙ\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\times\vec B$ for a pure magnetic field.
 4. In that law the electric field couples through an anticommutator and the magnetic field through a commutator.
 5. The force preserves the mass shell, its own norm equals $ϙ^2\vec E_{\text{rest}}^2$, and the field invariants fix the type of the motion and the rates $\eta_\pm$.
 

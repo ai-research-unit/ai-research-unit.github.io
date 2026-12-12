@@ -75,7 +75,7 @@ vanishing exactly when $r=1$ and the axes coincide: only a pure state can be an 
 Positivity survives every invertible congruence; the scalar part is preserved exactly by the star-unitary elements ($\tilde U^{*}\tilde U=e_t$, the group $U(2)$); the quaternionic norm by the unit-norm elements ($U(1)\cdot SL(2,\mathbb{C})$, which contains $U(2)$). The state space, being the intersection of the cone and the slice, is preserved by $U(2)$ and by nothing larger. A boost therefore moves a mixed state off the slice: for rapidity $\theta$ along $\vec e_x$ and radius $r$ on that axis,
 
 $$
-\Gamma_{\tilde U_{\mathrm b}}(\tilde{Ϛ}_\Psi)=\tfrac12\bigl[(\cosh\theta+r\sinh\theta)e_t+i(\sinh\theta+r\cosh\theta)\vec e_x\bigr],\qquad r'=\frac{r+\tanh\theta}{1+r\tanh\theta},
+\Gamma_{\tilde U_{\mathrm b}}(\tilde{Ϛ}_\Psi)=\tfrac12\bigl[(\cosh\theta_{\mathrm{rap}}+r\sinh\theta_{\mathrm{rap}})e_t+i(\sinh\theta_{\mathrm{rap}}+r\cosh\theta_{\mathrm{rap}})\vec e_x\bigr],\qquad r'=\frac{r+\tanh\theta_{\mathrm{rap}}}{1+r\tanh\theta_{\mathrm{rap}}},
 $$
 
 the scalar part is no longer $\frac12$, and after renormalisation the radius has grown — the addition law of velocities, which is the next idea. A preparation is Lorentz-covariant as a ray and not as a normalised state.
@@ -123,7 +123,7 @@ The interval of a state is a quarter of the inverse Lorentz factor squared; the 
 2. An observable is an element $h_te_t+i\vec h_\Psi$ with eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$ and idempotents $\frac12(e_t\pm i\vec u)$ that are a two-sphere of axes, its positivity being $h_t\ge\lvert\vec h_\Psi\rvert$.
 3. A state is the same cone at unit weight, $\frac12(e_t+i\vec s_\Psi)$ with $\lvert\vec s_\Psi\rvert\le1$, whose eigenvalues are $\frac12(1\pm r)$, whose purity is $\frac12(1+r^{2})$, whose mixedness is $S_{\mathrm{lin}}=2N$, and whose pure states are exactly the null elements.
 4. The Born weight is the normalised Hermitian pairing, $h_t+\vec s_\Psi\cdot\vec h_\Psi$, giving the analyser law $p_\pm=\frac12(1\pm\vec u\cdot\vec s_\Psi)$ with reality, positivity and normalisation from the algebra — though the frequency identification remains a postulate.
-5. The state space is preserved by $U(2)$ alone, so a boost moves a mixed state off the slice with radius $r'=(r+\tanh\theta)/(1+r\tanh\theta)$, the flow's unit is forced to be the central $\pm i$, and a particle of velocity $\vec v$ has $\vec s_\Psi=-\vec v$ with $S_{\mathrm{lin}}=\frac12\gamma^{-2}$ — the ball being the velocity space.
+5. The state space is preserved by $U(2)$ alone, so a boost moves a mixed state off the slice with radius $r'=(r+\tanh\theta_{\mathrm{rap}})/(1+r\tanh\theta_{\mathrm{rap}})$, the flow's unit is forced to be the central $\pm i$, and a particle of velocity $\vec v$ has $\vec s_\Psi=-\vec v$ with $S_{\mathrm{lin}}=\frac12\gamma^{-2}$ — the ball being the velocity space.
 
 ## One-Sentence Version
 

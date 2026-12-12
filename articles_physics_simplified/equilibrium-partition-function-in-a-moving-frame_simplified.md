@@ -33,7 +33,7 @@ $$
 \tilde\beta_{\Phi}=\beta\tilde V_{\Phi}=\beta\gamma\bigl(ie_t+\vec v\bigr),\qquad \langle\tilde\beta_{\Phi}\rangle_{\natural}=\beta^{2}(-1)=-\beta^{2}.
 $$
 
-The norm is unchanged by the boost, and that is the whole of the statement that the period is a scalar. What the boost changes is the *direction* of the displacement: it acquires a spatial part $\beta\gamma\vec v$, so the thermal circle is tilted in any frame in which the fluid moves. In components, all indices low, $\beta_{\Phi,t}=i\beta\gamma$ and $\beta_{\Phi,k}=\beta\gammav_{k}$ — the temporal component is $i$ times a length, the $i$ belonging to the element exactly as $p_{\Phi,t}=iE$ carries the $i$ of the same slot, and the product of two $i$'s is what makes the contraction below real.
+The norm is unchanged by the boost, and that is the whole of the statement that the period is a scalar. What the boost changes is the *direction* of the displacement: it acquires a spatial part $\beta\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so the thermal circle is tilted in any frame in which the fluid moves. In components, all indices low, $\beta_{\Phi,t}=i\beta\gamma$ and $\beta_{\Phi,k}=\beta\gammav_{k}$ — the temporal component is $i$ times a length, the $i$ belonging to the element exactly as $p_{\Phi,t}=iE$ carries the $i$ of the same slot, and the product of two $i$'s is what makes the contraction below real.
 
 ### 3. The exponent is a contraction, and it is boost-independent — hence $Z$ is a scalar
 
@@ -49,7 +49,7 @@ $$
 -2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}=2\pi\beta\gamma\Bigl(E-\vec v\cdot\vec p\Bigr),
 $$
 
-the second term a chemical potential for momentum: the thermal weight favours momenta moving with the fluid, with coefficient $\beta\gammav_{k}$; it vanishes on the flow's own momentum only when combined with the first term, and that cancellation is the invariance — the standard reading of a boost as a momentum chemical potential, quoted. On that momentum $E=\gamma m$, $\vec p=\gamma m\vec v$ and the bracket is $\gamma m\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m/\gamma$. In the parameter, $\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma m\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m\operatorname{sech}\theta_{\mathrm{rap}}$; the thermal letter $\beta$ stays the inverse temperature, a length, and the angle is the only velocity.
+the second term a chemical potential for momentum: the thermal weight favours momenta moving with the fluid, with coefficient $\beta\gammav_{k}$; it vanishes on the flow's own momentum only when combined with the first term, and that cancellation is the invariance — the standard reading of a boost as a momentum chemical potential, quoted. On that momentum $E=m\cosh\theta_{\mathrm{rap}}$, $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and the bracket is $m\cosh\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m/\cosh\theta_{\mathrm{rap}}$. In the parameter, $\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ and $m\cosh\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m\operatorname{sech}\theta_{\mathrm{rap}}$; the thermal letter $\beta$ stays the inverse temperature, a length, and the angle is the only velocity.
 
 Hence the article's main result, a negative one:
 
@@ -66,7 +66,7 @@ The Matsubara condition along a tilted circle: $\tilde\Xi(\tilde R_\Phi+\tilde\b
 With $\beta_{\Phi,t}=i\beta\gamma$, the period the observer measures is $\gamma$ times the rest-frame one,
 
 $$
-\beta_{\mathrm{obs}}=\gamma\beta,\qquad T_{\mathrm{obs}}=\frac{T}{\gamma},\qquad \beta_{\mathrm{obs}}T_{\mathrm{obs}}=\beta T,
+\beta_{\mathrm{obs}}=\sinh\theta_{\mathrm{rap}},\qquad T_{\mathrm{obs}}=\frac{T}{\gamma},\qquad \beta_{\mathrm{obs}}T_{\mathrm{obs}}=\beta T,
 $$
 
 the product's invariance the check that the two statements are one: a period and a temperature cannot both change unless their product stays fixed. The reading: $\beta$ is a length along the imaginary-time direction and the direction is an element; an observer in relative motion resolves it into temporal and spatial components, the temporal one being what the observer's clock measures as the period — the same time dilation that lengthens any interval — so the observer reads a *longer* period and hence a *lower* temperature. The alternative reading, in which a moving body is hotter by $\gamma$, comes from boosting the exchanged heat rather than the period; the corpus adopts the period reading because $\beta$ is defined as a period, and the article says so once rather than arguing it. The limits are right: at $\tanh\theta_{\mathrm{rap}}\to0$ the factor is one; at $\tanh\theta_{\mathrm{rap}}\to1$ the observed temperature goes to zero, the ultra-relativistic observer seeing the thermal circle stretched without bound; no frame gives a negative temperature or zero period, so the map is a bijection on the physical range.
@@ -79,7 +79,7 @@ The table with the rest-frame temperature fixed at $8.447\times10^{-31}$, $w_{\m
 | $0.8000$ | $1.666\,666\,666\,667$ | $5.068\times10^{-31}$ | $0.600\,000\,000\,000$ | $3.370\,370\,370$ | $1.666\,666\,667$ | $8.447\times10^{-31}$ |
 | $0.979\,795\,897$ | $5.000\,000\,000\,000$ | $1.690\times10^{-30}$ | $0.200\,000\,000\,000$ | $33.000\,000\,00$ | $5.000\,000\,000$ | $8.447\times10^{-31}$ |
 
-The last column is constant to twelve decimal places, and it is the check: the entropy density grows by $\gamma$, the energy density by $(w_{\mathrm{fl}}+p_{\mathrm{th}})\gamma^{2}-p_{\mathrm{th}}$ divided by $w_{\mathrm{fl}}$, and the temperature falls by $\gamma$; only the product is invariant, and it is invariant identically because $\beta\propto1/T$, while the boost factor is $\cosh\theta_{\mathrm{rap}}$ and the momentum bracket $m\operatorname{sech}\theta_{\mathrm{rap}}$. The split was checked to fifteen digits at all three velocities: the bracket $\gamma m\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m/\gamma$ to fifteen digits, so $\beta\gamma\,m/\gamma=\beta m$ the same at all three; a check of the split and not of the norm.
+The last column is constant to twelve decimal places, and it is the check: the entropy density grows by $\gamma$, the energy density by $(w_{\mathrm{fl}}+p_{\mathrm{th}})\gamma^{2}-p_{\mathrm{th}}$ divided by $w_{\mathrm{fl}}$, and the temperature falls by $\gamma$; only the product is invariant, and it is invariant identically because $\beta\propto1/T$, while the boost factor is $\cosh\theta_{\mathrm{rap}}$ and the momentum bracket $m\operatorname{sech}\theta_{\mathrm{rap}}$. The split was checked to fifteen digits at all three velocities: the bracket $m\cosh\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m/\cosh\theta_{\mathrm{rap}}$ to fifteen digits, so $\beta\gamma\,m/\gamma=\beta m$ the same at all three; a check of the split and not of the norm.
 
 ### 5. What changes: the components. What does not: the scalars
 
@@ -116,7 +116,7 @@ Deliberately not treated: a non-uniform boost, where $\tilde\beta_\Phi$ is a fie
 1. $\beta$ is a period, a length along the material sector's imaginary-time direction, so in the rest frame the thermal element is $\beta ie_t$ with norm $-\beta^{2}$.
 2. A boost tilts that element to $\beta\gamma(ie_t+\vec v)$ and leaves the norm at $-\beta^{2}$, so the period is a scalar while its direction is frame-dependent.
 3. The thermal exponent is the contraction of the thermal element with the flow momentum, equal to $\beta\,2\pi\nu_m$ in every frame, so $Z$ is a scalar and the moving frame has no partition function of its own.
-4. A boosted observer reads the temporal component, giving $\beta_{\mathrm{obs}}=\gamma\beta$ and $T_{\mathrm{obs}}=T/\gamma$ with $\beta_{\mathrm{obs}}T_{\mathrm{obs}}=\beta T$ constant to twelve decimal places, alongside $w_{\mathrm{fl}}=(w_{\mathrm{fl,rest}}+p_{\mathrm{th}})\gamma^{2}-p_{\mathrm{th}}$, $p_{\mathrm{th}}$ invariant, $s_{\mathrm{ent}}=\gamma s_{\mathrm{ent,rest}}$ and $F=-p_{\mathrm{th}}V_0$.
+4. A boosted observer reads the temporal component, giving $\beta_{\mathrm{obs}}=\sinh\theta_{\mathrm{rap}}$ and $T_{\mathrm{obs}}=T/\gamma$ with $\beta_{\mathrm{obs}}T_{\mathrm{obs}}=\beta T$ constant to twelve decimal places, alongside $w_{\mathrm{fl}}=(w_{\mathrm{fl,rest}}+p_{\mathrm{th}})\gamma^{2}-p_{\mathrm{th}}$, $p_{\mathrm{th}}$ invariant, $s_{\mathrm{ent}}=\gamma s_{\mathrm{ent,rest}}$ and $F=-p_{\mathrm{th}}V_0$.
 5. So the object $Z$ (with $F$ and the total entropy) is frame-independent while its reading — the temperature and the densities — is not, and the choice $T/\gamma$ over $T\gamma$ is a labelled convention with no structural consequence.
 
 ## One-Sentence Version

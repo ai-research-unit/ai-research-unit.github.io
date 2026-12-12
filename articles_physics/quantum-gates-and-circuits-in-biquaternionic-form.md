@@ -74,10 +74,10 @@ The condition $\tilde Q\tilde Q^{*} = e_t$ must not be confused with the unit-no
 The distinction is visible in a single example. A **boost biquaternion**
 
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}
 $$
 
-is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, and has unit norm, $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural} = e_t$. Here $\theta_{\mathrm{bst}}$ is the rapidity, $\tanh\theta_{\mathrm{bst}}=v$, real at every subluminal speed. Hence $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}^2 \neq e_t$, and conjugation by $\tilde U_{\Psi,\mathrm b}$ does not preserve the trace:
+is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, and has unit norm, $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural} = e_t$. Here $\theta_{\mathrm{rap}}$ is the rapidity, $\tanh\theta_{\mathrm{rap}}=v$, real at every subluminal speed. Hence $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}^2 \neq e_t$, and conjugation by $\tilde U_{\Psi,\mathrm b}$ does not preserve the trace:
 
 $$
 2\,\mathrm{Sc}\!\left(\tilde U_{\Psi,\mathrm b}\tilde{Ϛ}_{\Psi}\tilde U_{\Psi,\mathrm b}^{*}\right) \neq 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}) \quad \text{in general}.

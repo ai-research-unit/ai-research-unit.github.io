@@ -1,0 +1,4135 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/265141488
+
+Application of Bi-Quaternions in Physics
+Article · July 2000
+
+CITATION
+
+READS
+
+1
+
+509
+
+1 author:
+André Waser
+27 PUBLICATIONS 128 CITATIONS
+SEE PROFILE
+
+All content following this page was uploaded by André Waser on 30 December 2015.
+The user has requested enhancement of the downloaded file.
+
+Application of Bi-Quaternions
+in Physics
+André Waser *
+
+First issued: 29.07.2000
+Last update: 06.05.2007
+
+This paper introduces a new bi-quaternion notation and applies this notation to electrodynamics. A set of extended MAXWELL equations and other
+fundamental equations of electrodynamics are derived. By applying the
+LORENTZ condition, these equations reduce to the classical form.
+Additionally the bi-quaternion notation allows a compact formulation
+of SRT. Furthermore an application of bi-quaternions in other disciplines of
+physics as mechanics (dynamics) is shown.
+
+Introduction
+One of the most emotional disputes in the late nineteenth-century was about the mathematical notation to use with electrodynamics equations[2]. Today’s vector notation was
+not fully developed at that time and many physicists – one of them was James Clerk
+MAXWELL – promoted the quaternion notation. The quaternion was “invented” in 1843
+by Sir William Rowan HAMILTON[6]. Peter Guthrie Tait[11] was the most outstanding
+promoter of quaternions. On the other side Oliver HEAVISIDE[7] and Josiah Willard
+GIBBS[13] both decided independently that they could better apply a part of the quaternion
+number than use the entire number, why they proceeded further with that, what today is
+called the vector notation. Generally the vector notation used in pre-EINSTEIN[4] electrodynamics uses three-dimensional vectors. The quaternion on the other hand is a fourdimensional number. To make the quaternion compatible to the three-dimensional
+electrodynamics of MAXWELL, HAMILTON and TAIT, the scalar part of the quaternion
+was indicated with the prefix ‘S’ and the vector part with the prefix ‘V’. By doing this,
+the quaternion has been ‘vectorized’.
+This notation was also used by Maxwell in his Treatise[9], where he published some
+equations with ‘vectorized’ quaternion notation. But with applying this prefixes the
+whole benefit of quaternions is not used. Maxwell didn’t use any quaternion calculus. He
+only converted some summarized end results into ‘vectorized’ quaternion notation. The
+quaternion notation was simply not as powerful and suitable as the vector notation.
+Some time ago we have shown, that the introduction of bi-quaternions – a complex
+expansion of quaternions – makes a compact formulation of electrodynamics in spirit of
+TAIT’s and HAMILTON’s work possible. This article is a continuation of TAIT’s and
+HAMILTON’s ideas and shows the broad applicability of bi-quaternions in physics.
+
+* André Waser, Birchli 35, CH-8840 Einsiedeln
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Page 1
+
+HAMILTON‘s Quaternions
+
+A general quaternion has both a scalar (real) and a vector (imaginary) part. In the example below ‘a’ is the scalar part and ‘ib + jc + kd’ is the vector part.
+Q = a + bi + cj + dk
+
+(1.1)
+
+Where a, b, c, and d are real numbers and i, j, k are so-called Hamilton’ian unit vectors
+with the magnitude of −1 . They satisfy the equations
+i2 = j2 = k2 = ijk = −1
+ij = k
+ij = − ji
+
+jk = i
+jk = − kj
+
+(1.2)
+
+ki = j
+ki = − ik
+
+A nice explanation about the rotation capabilities of the HAMILTON’ian units in a threedimensional ARGAND diagram was published by GOUGH[5].
+A quaternion is a hypercomplex number. The quaternion radii (or magnitude) in
+four-dimensional space is defined similar as for ordinary complex numbers as:
+Q ≡ x 02 + x12 + x 22 + x 32
+
+as also shown by WALKER[12]. By introducing a conjugate quaternion number
+Q* = a - bi - cj - dk
+
+(1.3)
+(1.4)
+
+the quaternion magnitude is also
+Q ≡ QQ* = x 02 + x12 + x 22 + x 32 .
+
+(1.5)
+
+Such a four-dimensional quaternion is very suitable to represent an event in fourdimensional space:
+X = x 0 + x1 i + x 2 j + x 3 k .
+
+(1.6)
+
+From now on we use the following convention for indices and unit vectors:
+• Indices k = 1, 2, 3
+• Indices j = 0, 1, 2, 3 = 0, k
+• The unit vectors of three-dimensional space are e1 , e2 , e3 = ek
+• The HAMILTON’ian units i, j, k are written in italic letters
+• and the imaginary unit i = −1 in normal letter.
+Then we can summarize the HAMILTON’ian units and the unit vectors to
+i ≡ ( i e1 , j e2 , k e3 )
+
+(1.7)
+
+and we find the following notation for a quaternion Xj
+X j = x0 + i ⋅ xk
+
+Page 2
+
+(1.8)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Calculus wit Quaternions
+
+We introduce the following two quaternions
+X = ( x 0 + i ⋅ x ) und Y = ( y0 + i ⋅ y ) .
+A conjugate quaternion X* is then:
+X* = ( x 0 − i ⋅ x )
+
+(1.9)
+
+X ⋅ Y = Y ⋅ X = ( x 0 y0 + x ⋅ y )
+
+(1.10)
+
+The scalar multiplication X·Y is:
+
+The multiplication XY is:
+XY = ( x 0 y 0 − x ⋅ y ) + i ⋅ ( x 0 y + xy0 + x × y )
+YX = ( x 0 y 0 − x ⋅ y ) + i ⋅ ( x 0 y + xy0 − x × y )
+
+(1.11)
+
+The magnitude of the quaternion X is:
+X = X ⋅ X = x 02 + x ⋅ x
+
+(1.12)
+
+XX* = X* X = x 02 + x ⋅ x = X = X ⋅ X
+
+(1.13)
+
+Then we have also
+-1
+
+The inverse quaternion X is
+x − i ⋅ ix
+1
+X*
+X*
+=
+= 2 = 20
+*
+X XX
+x
+X
+0 + x⋅x
+
+(1.14)
+
+Y YX* ( y0 + i ⋅ iy )( x 0 − i ⋅ ix )
+=
+=
+X XX*
+x 0 y0 + x ⋅ x
+
+(1.15)
+
+And the division Y/X is:
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Page 3
+
+Introduction of Bi-Quaternions
+An expansion of quaternions to bi-quaternions is made by replacing the real numbers a,
+b, c and d with complex numbers. A (complex) quaternion – or a bi-quaternion – is then:
+ = ( x 0 + ix 0 ) + i ⋅ ( ix k + x k )
+
+(1.16)
+
+This new introduced quaternion is different from the octionions (known form LIE algebra) since the HAMILTON‘ian units i, j, k are still valid and no new imaginary units are
+introduced. Such a bi-quaternion now represents a superposition of two four-dimensional
+numbers:
+
+ =  j +  j = ( x 0 + i ⋅ ix k ) + ( ix 0 + i ⋅ x k )
+
+(1.17)
+
+The later shown examination with this eight-fold number shows, that such a biquaternion is very useful for a compact description of electrodynamics and other disciplines in physics.
+But first we have to decide whether we use j or j as our representation of a physical four-vector. Easy calculations show, that both lead to the same result. Therefore we
+are free to choose between j and j. To still have a real term, we decide for j and
+apply this part of the bi-quaternion to physical four-vectors.
+As we will se later, all basic equations of classical and relativistic electrodynamics
+can be written just by applying bi-quaternion multiplications without using any tensor
+multiplication.
+A multiplication of two bi-quaternions produces 16 or 64 terms, which in turn build
+again a bi-quaternion according to (1.17). The mapping of these terms to physical fourvector j gives in parallel j=0.
+As we show later, this nullifying of the other four-vectors has it’s origin in physical
+laws of conservation.
+The bi-quaternion (1.17) can be classified as:
+Incomplete bi-quaternion
+
+ j = x 0 + i ⋅ ix k
+
+Complete bi-quaternion
+
+ =  j +  j = ( x 0 + ix 0 ) + i ⋅ ( ix k + i ⋅ x k )
+
+Page 4
+
+ j = x 0 + i ⋅ ix k
+
+(1.18)
+(1.19)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Calculus with incomplete bi-quaternions
+
+We have the following two incomplete bi-quaternions
+ = ( x 0 + i ⋅ ix k ) und  = ( y0 + i ⋅ iy k ) .
+A conjugate incomplete bi-quaternion * is then:
+* = ( x 0 − i ⋅ ix k )
+
+(1.20)
+
+The scalar multiplication of two incomplete bi-quaternions · is:
+ ⋅  =  ⋅  = ( x 0 y0 − x k ⋅ y k )
+
+(1.21)
+
+ ⋅ * =  ⋅ * = ( x 0 y0 + x k ⋅ y k )
+
+(1.22)
+
+*
+
+and · is:
+
+The multiplication of two incomplete bi-quaternions  is:
+ = ( x 0 y 0 + x k ⋅ y k ) + i ⋅ ⎡⎣i ( x 0 y k + x k y 0 ) − x k × y k ⎤⎦
+
+(1.23)
+
+ = ( x 0 y0 + x k ⋅ y k ) + i ⋅ ⎡⎣i ( x 0 y k + x k y0 ) + x k × y k ⎤⎦
+
+The magnitude if an incomplete bi-quaternion  is:
+ =  ⋅  = x 02 − x k ⋅ x k
+
+(1.24)
+
+* = *  = x 02 − x k ⋅ x k =  =  ⋅ 
+
+(1.25)
+
+Then we have also
+
+Calculus with complete bi-quaternions
+
+We have the following two complete bi-quaternions
+ = ⎡⎣ x 0 + ix 0 + i ⋅ ( ix k + x k ) ⎤⎦ und  = ⎡⎣ y 0 + iy0 + i ⋅ ( iy k + y k ) ⎤⎦ .
+where the superscripts and subscripts represent the indices k=1,2,3.
+A conjugate complete bi-quaternion * is then:
+* ≡ ⎡⎣( x 0 − ix 0 ) − i ⋅ ( ix k − x k ) ⎤⎦
+
+(1.26)
+
+The scalar multiplication · is:
+
+(x y − x ⋅ y + x y − x ⋅ y )
++i ( x y + x ⋅ y + x y + x ⋅ y )
+
+(1.27)
+
+ ⋅ * =  ⋅ * = x 0 y0 + x k ⋅ y k + x 0 y0 + x k ⋅ y k
+
+(1.28)
+
+⋅ = ⋅ =
+
+0
+
+0
+
+0
+
+k
+
+0
+
+k
+
+0
+
+0
+
+k
+
+k
+
+k
+
+0
+
+k
+
+k
+
+0
+
+k
+
+and ·* is:
+
+The multiplication  is:
+ =
+
+(x y + x ⋅ y − x y − x ⋅ y ) + i(x y − x y + x y − x y )
++ i ⋅ ⎡⎣( x y − x y + y x − y x ) + i ( x y + x y + y x + y x )
++ ( x × y − x × y ) + i ( x × y + x × y ) ⎤⎦
+0
+
+0
+
+0
+
+k
+
+k
+
+k
+
+k
+
+0
+
+k
+
+0
+
+0
+
+0
+
+k
+
+k
+
+k
+
+0
+
+k
+
+0
+
+0
+
+0
+
+k
+
+0
+
+k
+
+k
+
+k
+
+k
+
+0
+
+k
+
+k
+
+k
+
+0
+
+k
+
+k
+
+0
+
+0
+
+k
+
+k
+
+(1.29)
+
+k
+
+k
+
+k
+
+The magnitude of a complete bi-quaternion  is:
+ = ⋅ =
+2
+
+( x x − x ⋅ x + x x − x ⋅ x ) + 2i ( x x + x ⋅ x ) (1.30)
+0
+
+0
+
+0
+
+k
+
+0
+
+k
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+k
+
+k
+
+0
+
+0
+
+k
+
+k
+
+Page 5
+
+The multiplication * is:
+* = ( x 0 x 0 + x 0 x 0 − x k ⋅ x k − x k ⋅ x k ) + 2 i ⋅ ⎡⎣( x 0 x k + x 0 x k ) + i ( x k × x k ) ⎤⎦
+
+(1.31)
+
+The multiplication * is:
+
+(x y + x y − x ⋅ y − x ⋅ y ) + i(x y + x y − x y − x y )
++ i ⋅ ⎡⎣( x y + x y + y x + y x ) + i ( x y + y x − x y − y x )
+(1.32)
+( x × y + x × y ) + i ( x × y + x × y )⎤⎦
+
+* =
+
+0
+
+0
+
+0
+
+0
+
+k
+
+0
+
+0
+
+k
+
+k
+
+k
+
+0
+
+k
+
+k
+
+0
+
+k
+
+0
+
+k
+
+k
+
+k
+
+k
+
+0
+
+0
+
+k
+
+0
+
+0
+
+k
+
+k
+
+0
+
+k
+
+k
+
+k
+
+0
+
+k
+
+k
+
+0
+
+k
+
+k
+
+k
+
+k
+
+k
+
+Derivations
+
+The bi-quaternion NABLA operator is:
+∇j ≡
+
+⎛ ∂
+∂
+∂
+∂ ⎞ 1∂
+1∂
+=
++ i⎜
++ i ⋅ i∇
+i+
+j+
+k⎟=
+∂ j c ∂t ⎝ ∂x1 ∂x 2
+∂x 3 ⎠ c ∂t
+
+(1.33)
+
+The bi-quaternion d‘ALEMBERT operator is:
+Δ j ≡ ∇ j = ∇ j* ( ∇ j
+2
+
+) = c1 ∂∂t − ∂∂x − ∂∂x − ∂∂x = c1 ∂∂t − Δ
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+1
+
+2
+2
+
+2
+3
+
+2
+
+2
+
+2
+
+(1.34)
+
+Total time derivative
+
+The operator for the total time derivative of a bi-quaternion is (see Appendix A):
+
+d ⎛∂
+v ∂⎞
+⎡ ⎛
+⎤
+⎞
+= ⎜ + v ⋅ ∇ ⎟ + i ⋅ ⎢i ⎜ c∇ +
+⎟ − ( v × ∇ )⎥
+c ∂t ⎠
+dt ⎝ ∂t
+⎠
+⎣ ⎝
+⎦
+
+(1.35)
+
+The special multiplication symbol ° indicates, that on applying this operator, the scalar
+multiplication must be used for the scalar part and the cross product must be used for the
+vector part.
+The operator in equation (1.35) is analogue to the known operator of two-dimensional
+derivations:
+
+d ∂
+= + v∇
+dt ∂t
+With the following multiplication we get the same result as with (1.35):
+⎛⎛ ∂
+
+⎞
+
+⎡ ⎛
+
+v ∂⎞
+
+⎤⎞
+
+⎝⎝
+
+⎠
+
+⎣ ⎝
+
+⎠
+
+⎦⎠
+
+( ∇ )  = ⎜⎜ ⎜ ∂t + v ⋅∇ ⎟ + i ⋅ ⎢i ⎜ c∇ + c ∂t ⎟ − ( v ×∇ )⎥ ⎟⎟ 
+
+(1.36)
+
+Applying this to the event vector X we find
+=
+
+Page 6
+
+d 1
+= ( ∇ ) 
+dt
+4
+
+(1.37)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Bi-Quaternions in four-dimensional space
+An event  in four-dimensional space can be expressed directly with a bi-quaternion
+according to
+ ≡ ct + i ⋅ ix .
+
+(1.38)
+
+According (1.12), the magnitude (distance of an event to fulcrum) is:
+ = c2 t 2 − x 2
+
+(1.39)
+
+In special theory of relativity SRT this magnitude is invariant for each inertial system.
+The same is valid for the differential d. A division of d by c gives another invariant:
+1
+1
+v2
+d = dt 2 − 2 ( dx12 + dx 22 + dx 32 ) = dt 1 − 2 = dτ
+c
+c
+c
+
+(1.40)
+
+This is the time dilatation known of special relativity. For the differential of an event
+vector  we also have
+d = cdt + i ⋅ idx
+
+(1.41)
+
+and we find the well-known relativistic four-velocity  as:
+=
+
+d
+=
+dτ
+
+c
+2
+
++
+
+v
+1− 2
+c
+
+i ⋅ iv
+
+v2
+1− 2
+c
+
+,
+
+(1.42)
+
+where v is the velocity between two relatively moving inertial systems. The magnitude
+of the relativistic four-velocity is known to be always equal to speed of light c.
+ =c
+
+(1.43)
+
+From (1.42) we find the well-known factors from special relativity:
+γ=
+
+1
+v2
+1− 2
+c
+
+,
+
+γ2 −1 =
+
+v2 2
+γ ,
+c2
+
+γ 2 − 1 v2
+= 2 ,
+γ2
+c
+
+(1.44)a, b, c
+
+Now we build the total time differential of an event vector  and we get another, different non-relativistic four-velocity (coordination velocity) 
+=
+
+d
+= c + i ⋅ iv
+dt
+
+(1.45)
+
+which is connected to the relativistic four-velocity according to
+ = γ
+
+(1.46)
+
+The addition of two velocities 1 and 2 shall further comply with equation (1.43):
+1 + 2 = c
+
+⇒
+
+1 + 2 ≠ 2c + i ⋅ ( v1 + v 2 )
+
+(1.47)
+
+In next section we drive the law of velocity addition.
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Page 7
+
+The Lorentz transformation in bi-quaternion form
+
+The relativistic four-velocity  is especially helpful for the formulation of coordination
+transformation between relative moving systems S’ and S (see Appendix B). Shall
+ = c + i ⋅ iu be the relative velocity between S and S’, then we have:
+
+γ
+′ = * 
+c
+
+(1.48)
+
+γ
+ = ′
+c
+
+(1.49)
+
+And inversely we have
+
+And solved:
+v⋅x ⎞
+⎛
+ct ′ = γ ⎜ ct −
+⎟,
+c ⎠
+⎝
+
+x ′ = γ ( x − vt )
+
+(1.50)a, b
+
+v⋅x ⎞
+⎛
+ct = γ ⎜ ct ′ +
+⎟,
+c ⎠
+⎝
+
+x = γ ( x ′ + vt )
+
+(1.51)a, b
+
+The four-velocities  and * are the operators to transform a bi-quaternion (four-vector)
+from one inertial system into another relative moving inertial system. The general form
+of the transformation operator of values in inertial system S and S’ with the relative
+velocity  = c + i ⋅ iu is:
+γ
+…′ = * …
+c
+
+(1.52)
+
+γ
+… = …′
+c
+
+(1.53)
+
+Beside the normal way via the differentials (1.50) or (1.51), the theorem of velocity
+addition can be derived with above transformation equations.
+We have the systems S and S’ moving against each other with relative velocity . A
+body moves in S’ with the velocity  ′ = c + i ⋅ iv ′ . Then we have
+γ
+uv′ ⎞
+⎛
+′′ = ′ = γ ⎜ c +
+⎟ + γ i ⋅ i ( u + v′ )
+c
+c ⎠
+⎝
+
+(1.54)
+
+The scalar part in four velocity  must always be equal to speed of light c. This we
+achieve in (1.54) with a division by 0′′
+=
+
+c
+1 1
+u + v′
+′′ =
+′′ = c + i ⋅ i
+uv′
+γ 1 + uv′
+0′′
+1+ 2
+c2
+c
+
+(1.55)
+
+and thereof
+v=
+
+u + v′
+uv′
+1+ 2
+c
+
+U + V′ = c
+
+(1.56)
+
+(1.57)
+
+The „normalisation“ with 0′′ has it’s origin in the „designation“ of velocity ’ outside
+of S’. It’s impossible to measure primed velocity ’ in un-primed system S directly.
+Page 8
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Bi-quaternion electrodynamics for linear & isotropic medium
+(vacuum)
+The bi-quaternion electric and magnetic field
+
+Analogue to the velocity we define the bi-quaternion potentials with the components
+ϕ [V] and A [Vs / m]:
+ϕ
++ i ⋅ iA
+c
+
+(2.1)
+
+ϕ
+v
+c2
+
+(2.2)
+
+ϕ
+ϕ
+ = 2 ( c + i ⋅ iv )
+c2
+c
+
+(2.3)
+
+≡
+
+or with
+A=
+
+also
+≡
+
+Then we have for the derivation of the bi-quaternion potentials (2.1):
+⎡i ⎛
+⎤
+∂A ⎞
+⎛ 1 ∂ϕ
+⎞
++ ∇ ⋅ A ⎟ + i ⋅ ⎢ ⎜ ∇ϕ +
+⎟ − ∇×A ⎥
+2
+∂t ⎠
+⎝ c ∂t
+⎠
+⎢⎣ c ⎝
+⎥⎦
+
+(
+
+∇ = ⎜
+
+)
+
+(2.4)
+
+We use the substitutions
+1 ∂ϕ
+s=− 2
+−∇⋅A ,
+c ∂t
+
+E=
+
+Fq
+q
+
+= −∇ϕ −
+
+∂A
+,
+∂t
+
+B = ∇×A
+
+(2.5)a, b, c
+
+and find the equation for the electric force field  [V / m]:
+
+(
+
+ = −c∇ = c s + i ⋅ iE + c B
+
+) or
+
+(
+
+)
+
+(2.6)
+
+1 ⎞
+⎛
+ = i ⋅ ⎜ iB − E ⎟ with s=0
+c ⎠
+⎝
+
+(2.7)
+
+ = i ⋅ iE + cB with s=0
+
+and the equation for the magnetic induction  [Vs / m2]:
+1 ⎞
+⎛
+ = −i∇ = i s + i ⋅ ⎜ iB − E ⎟ or
+c ⎠
+⎝
+
+and find thereof
+ = −ic ,
+
+i
+= 
+c
+
+(2.8)
+
+Now we look closer to the real scalar term s. It is
+1 ⎡ ∂ϕ
+1 dϕ
+⎤
+∇ ⋅  = − s = − 2 ⎢ + ∇ ⋅ ( ϕv ) ⎥ = − 2
+dt
+c ⎣ ∂t
+c
+⎦
+
+(2.9)
+
+s is known as the LORENTZ condition (s = 0). Thus the LORENTZ condition is a demand
+for a source-free bi-quaternion potential , because we have
+− s = ∇⋅ = 0 →
+
+1 ∂ϕ
++∇⋅A = 0 →
+c 2 ∂t
+
+∂ϕ
++ ∇ ⋅ ( ϕv ) = 0
+∂t
+
+(2.10)
+
+It shows, that the LORENTZ condition is a demand for conservation of scalar potentials ϕ;
+i.e. the LORENTZ condition is a conservation law. From (2.9) we find further and independently of s also the general LORENTZ condition:
+1 dϕ
++ ∇⋅ = 0
+c 2 dt
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+(2.11)
+
+Page 9
+
+The bi-quaternion potential density
+
+Analogue to the potentials we define the bi-quaternion charge- and current density
+with the components ρ [ As / m3] and J [A / m2]:
+ ≡ c ρ + i ⋅ iJ
+
+(2.12)
+
+J = ρv = γρ0 v
+
+(2.13)
+
+ ≡ ρ0  = ρ = cρ + i ⋅ iρv
+
+(2.14)
+
+or with
+
+also
+
+Then we have for the derivation of the current density (2.12)
+∇ =
+
+⎡ ⎛
+⎤
+1 ∂J ⎞
+∂ρ
++ ∇ ⋅ J + i ⋅ ⎢i ⎜ c∇ρ +
+⎟ − ∇× J ⎥
+∂t
+c ∂t ⎠
+⎢⎣ ⎝
+⎥⎦
+
+(
+
+)
+
+(2.15)
+
+Introducing the substitutions
+σ=−
+
+∂ρ
+−∇⋅J
+∂t
+,
+
+A = −μc∇ρ −
+
+μ ∂J
+c ∂t ,
+
+J = ∇× J
+
+(2.16)a, b
+
+we get the equations for a volume current density  [A / m3]:
+⎛
+
+ = −i∇ = iσ + i ⋅ ⎜ i J −
+
+⎝
+
+1 ⎞
+A⎟
+μ ⎠
+
+(2.17)
+
+)
+
+(2.18)
+
+4
+
+and for a potential density  [Vs / m ]:
+
+(
+
+ = −μ∇ = μσ + i ⋅ iA + μ J
+
+and find thereof
+ = −iμ ,
+
+=
+
+i
+
+μ
+
+(2.19)
+
+Looking more closely to the real scalar term σ we find
+∇ ⋅  = −σ = −
+
+∂ρ
+1 dρ
+− ∇ ⋅ ( ρv ) = − 2
+c dt
+∂t
+
+(2.20)
+
+σ is known from charge conservation (σ = 0). Thus the charge conservation law is the
+demand for a source-free bi-quaternion potential density , because we have
+−σ = μ∇ ⋅  = 0 →
+
+∂ρ
++∇⋅J = 0 →
+∂t
+
+∂ρ
++ ∇ ⋅ ( ρv ) = 0
+∂t
+
+(2.21)
+
+This conservation law is analogue to conservation of electric scalar potential ϕ. With
+(2.21) we get for the bi-quaternion potential density and volume current density:
+ = i ⋅ ( A + iJ ) ,
+
+Page 10
+
+⎛
+1 ⎞
+ = i ⋅ ⎜ iJ − A ⎟
+μ
+⎝
+⎠
+
+(2.22)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+MAXWELL‘s equations for free charge und free current densities
+
+The following equation directly leads to Maxwell’s equations in bi-quaternion form:
+1
+− ∇*  = ∇* i = ∇* ∇ = Δ = μ
+c
+
+(2.23)
+
+or expanded:
+⎡ ⎛
+⎞ 1 ⎛ ∂B
+⎞⎤
+1⎛
+1 ∂E
+∂s⎞
+μ = ⎜ ∇ ⋅ E −
++∇s⎟− ⎜
++ ∇ × E ⎟ ⎥ (2.24)
+⎟ − i∇ ⋅ B + i ⋅ ⎢i ⎜ ∇ × B − 2
+∂t ⎠
+c⎝
+c ∂t
+⎢⎣ ⎝
+⎠ c ⎝ ∂t
+⎠ ⎥⎦
+
+respectively
+∂s ⎞
+⎛
+⎛
+⎞
+∇⋅E −
+−∇ ⋅ B
+⎜
+⎛ μcρ ⎞ ⎛ 0 ⎞ 1
+∂t ⎟ ⎜
+⎟
+⎜
+⎟
+i
+i
+μ = ⎜
++
+=
++
+⎟ ⎜ ⎟
+1 ∂E
+⎜
+⎟
++∇s⎟
+⎝ 0 ⎠ ⎝ μJ ⎠ c ⎜ ∂B + ∇ × E ⎟ ⎜ ∇ × B − 2
+⎜
+⎟ ⎝
+c ∂t
+⎠
+⎝ ∂t
+⎠
+
+(2.25)
+
+Similar equations have been published by HONIG[8]. Using (2.25) we can print Maxwell’s
+equations in differential form straight forward:
+∇⋅B = 0
+
+(2.26)
+
+AMPERE‘s law
+
+∂B
++ ∇×E = 0
+∂t
+
+(2.27)
+
+Extended COULOMB law
+
+∇⋅E −
+
+∂s ρ
+=
+∂t ε
+
+(2.28)
+
+1 ∂E
++ ∇ s = μJ
+c2 ∂t
+
+(2.29)
+
+∇×B−
+
+Extended FARADAY law
+
+With conservation of electric scalar potential (2.10) , the last two equations reduce to
+COULOMB‘s law
+∇×B−
+
+FARADAY‘s law
+
+ε∇ ⋅ E = ρ
+
+(2.30)
+
+1 ∂E
+= μJ
+c2 ∂t
+
+(2.31)
+
+From (2.23) we find also the relation between the electric field and current density
+=−
+
+1 *
+∇  = −εc∇* 
+μc
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+(2.32)
+
+Page 11
+
+The wave equations of potentials and force fields
+
+To derive Maxwell’s equations we applied the d’Alembert operator to the electric
+potentials. This is explicitly:
+⎛ 1 ∂2A
+⎞
+⎞
+1 ⎛ 1 ∂2ϕ
+Δ  = ⎜ 2 2 − ∇ 2 ϕ ⎟ + i ⋅ i ⎜ 2 2 − ∇ 2 A ⎟ = μ
+c ⎝ c ∂t
+⎠
+⎝ c ∂t
+⎠
+
+(2.33)
+
+This leads to the wave equations for electric potentials
+1 ∂2ϕ
+ρ
+− ∇2ϕ =
+2
+2
+ε
+c ∂t
+
+(2.34)
+
+1 ∂2A
+− ∇ 2 A = μJ
+c 2 ∂t 2
+
+(2.35)
+
+Applying the derivative to (2.23), we find
+∇∇* i = Δi = μ∇
+
+(2.36)
+
+and thereof
+⎡ i ⎛ 1 ∂2E
+⎞⎤
+⎛ 1 ∂2 s
+⎞
+⎞ ⎛ 1 ∂2B
+− ⎜ 2 2 − ∇ 2s ⎟ − i ⋅ ⎢ ⎜ 2 2 − ∇ 2 E ⎟ + ⎜ 2 2 − ∇ 2 B ⎟⎥ =
+⎢⎣ c ⎝ c ∂t
+⎝ c ∂t
+⎠
+⎠ ⎝ c ∂t
+⎠ ⎥⎦
+⎡ ⎛
+⎤
+1 ∂J ⎞
+⎛ ∂ρ
+⎞
+μ ⎜ + ∇ ⋅ J ⎟ + i ⋅ μ ⎢i ⎜ c∇ρ +
+⎟ − ∇× J ⎥
+c ∂t ⎠
+⎝ ∂t
+⎠
+⎢⎣ ⎝
+⎥⎦
+
+(
+
+)
+
+and finally the wave equations of force fields
+
+Page 12
+
+1 ∂2 s
+⎛ ∂ρ
+⎞
+− ∇ 2 s = −μ ⎜ + ∇ ⋅ J ⎟ = 0
+t
+∂
+c 2 ∂t 2
+⎝
+⎠
+
+(2.37)
+
+⎛
+1 ∂2E
+∂J ⎞
+− ∇ 2 E = −μ ⎜ c2 ∇ρ + ⎟
+2
+2
+c ∂t
+∂t ⎠
+⎝
+
+(2.38)
+
+1 ∂2B
+− ∇ 2 B = μ∇ × J
+c 2 ∂t 2
+
+(2.39)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Bi-quaternion LORENTZ force density and LORENTZ force
+
+We define the bi-quaternion power- and force density with the components P [W / m3]
+and F [N / m3] , and get
+1
+ ≡ P + i ⋅ iF
+c
+
+(2.40)
+
+Then we choose the bi-quaternion identities
+1
+d
+ =  = −i = −∇ = −ρ∇ = −ρ
+c
+dt
+
+(2.41)
+
+and use the substitutions (2.10) and (2.13) to get the force density on a charge density ρ,
+which moves with velocity  in an external potential field  as
+⎞
+−ρv ⋅ B
+1 ⎛ P ⎞ ⎛ 0 ⎞ 1 ⎛ ρv ⋅ E + c 2 ρ s ⎞ ⎛
+ = ⎜ ⎟ + i⎜ ⎟ = ⎜ 2
+⎟ + i⎜
+⎟
+c ⎝ 0 ⎠ ⎝ F ⎠ c ⎝ c ρB − ρv × E ⎠ ⎝ ρv × B + ρE + ρv s ⎠
+
+(2.42)
+
+We have finally
+ρv ⋅ B = 0
+
+(2.43)
+
+v
+×E = B
+c2
+
+(2.44)
+
+)
+
+(2.45)
+
+ρ v×B+ E + v s = F
+
+)
+
+(2.46)
+
+J ⋅ B = 0 and thereof  ⋅  = P
+
+(2.47)a, b
+
+(
+
+ρ v ⋅ E + c2 s = P
+
+extended power density
+extended LORENTZ force density
+Notable is also
+
+(
+
+With conservation of electric scalar potentials (2.10), above equations (2.45) and (2.46)
+reduce to
+Power density (s=0)
+
+ρv ⋅ E = P
+
+(2.48)
+
+)
+
+(2.49)
+
+(
+
+ρ v× B + E = F
+
+LORENTZ force density (s=0)
+
+For a point charge q in potential field  we find analogue to (2.40) and (2.41)
+i
+d
+ ≡ P + i ⋅ F = −q∇ = −q
+c
+dt
+
+(2.50)
+
+(
+
+)
+
+(2.51)
+
+)
+
+(2.52)
+
+Power density (s=0)
+
+qv ⋅ E = P
+
+(2.53)
+
+LORENTZ force (s=0)
+
+q v× B + E = F
+
+)
+
+(2.54)
+
+extended Power density
+
+q v ⋅ E + c2 s = P
+
+extended LORENTZ force
+
+q v× B + E + v s = F
+
+(
+
+an wit the conservation of electric scalar potential (2.10)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+(
+
+Page 13
+
+Bi-quaternion Poynting theorem (energy flow density)
+
+First we define the bi-quaternion energy flow density  with the components of energy
+density w [J / m3] and energy flow density S [Js / m4] as
+1
+ ≡ w + i ⋅S
+c
+
+(2.55)
+
+Now we consider a current density J and a potential field  (MAXWELL equations)
+caused by this current density. We find the equilibrium of both field’s force densities by
+multiplications of bi-quaternion MAXWELL equation (2.23) on both sides with ∇ .
+Then, by using (2.41) we get:
+1
+( Δ ) ∇ = ∇ ⇒
+μ
+
+1
+( Δ ) ∇ +  = 0
+μ
+
+(2.56)
+
+The calculation (Appendix C) shows for the scalar part:
+1 ⎛ ∂E 2
+1
+∂B2
+∂ s2 ⎞
+2
++μ
++μ
+⎜ε
+⎟ + ∇ ⋅ E × B − s E + E ⋅ J + ρc s = 0
+2 ⎝ ∂t
+∂t
+∂t ⎠
+μ
+
+(
+
+)
+
+(2.57)
+
+Now we insert the substitutions for the energy density w and the energy flow density S
+1⎛
+1
+1 ⎞
+w = ⎜ εE ⋅ E + B ⋅ B + s 2 ⎟ ,
+2⎝
+μ
+μ ⎠
+
+⎛
+⎞
+1
+S = ⎜E× B− sE⎟
+μ
+⎝
+⎠
+
+(2.58)a, b
+
+into (2.57) and use (2.45). Then we get the well known Poynting theorem
+∂w
++∇⋅S+ P = 0
+∂t
+
+(2.59)
+
+Or with (2.59) and (2.55) follows the expanded Poynting theorem (with s≠0)
+c∇ ⋅  +  ⋅  = 0
+
+(2.60)
+
+Incidentally we may also write for the energy density w (1.28)
+w=
+
+1
+ε ⋅ *
+2
+
+(2.61)
+
+Inserting (2.32) into (2.41), we find also
+1
+ =  = −ε ( ∇*  ) 
+c
+
+(2.62)
+
+The imaginary vector term is (Appendix C)
+1
+1
+1 ∂
+E ∇⋅E + ∇×B ×B+ 2 ∇× E ×E − 2
+E×B+ s E + ∇× s B − F = 0
+c2
+c
+c ∂t
+
+(
+
+) (
+
+)
+
+(
+
+)
+
+(
+
+)
+
+(2.63)
+
+There the first three terms correspond to the divergence of Maxwell stress tensor :
+∇⋅ =
+
+(
+
+) (
+
+)
+
+(
+
+)
+
+1
+1
+E ∇⋅E + ∇×B ×B+ 2 ∇×E ×E
+c2
+c
+
+(2.64)
+
+followed by the partial time derivative of expanded Poynting vector.
+
+Page 14
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Bi-quaternion Lorentz transformation of electromagnetic fields
+
+In (2.14) we have used the relation
+ = ρ = γρ0 
+
+(2.65)
+
+In relativistic case we have explicitly for the transformation of charge and current densities
+ρ = γρ0 und
+
+ρv = J = γJ0 = γρ0 v
+
+(2.66)
+
+The Lorentz transformation of bi-quaternion potentials  is:
+⎡ϕ u ⋅A
+⎛
+u × A ⎞⎤
+ϕ′
+γ
+ϕ
++ i ⋅ iA ′ = ′ = *  = γ ⎢ −
++ i ⋅ ⎜ iA − i 2 u −
+⎟⎥
+c
+c
+c
+c
+c ⎠ ⎥⎦
+⎢⎣ c
+⎝
+
+(2.67)
+
+and with comparison of coefficients we find:
+
+(
+
+)
+
+(2.68)
+
+ϕ ⎞
+⎛
+A′ = γ ⎜ A − 2 u ⎟
+c ⎠
+⎝
+
+(2.69)
+
+ϕ′ = γ ϕ − A ⋅ u
+
+The Lorentz transformation of bi-quaternion current density  is:
+⎡
+⎛
+u⋅J
+u × J ⎞⎤
+γ
+γ
++ i ⋅ ⎜ iJ − iρu −
+cρ' + i ⋅ iJ ' = ′ = *  = * cρ + i ⋅ iJ = γ ⎢ cρ −
+⎟⎥
+c
+c
+c
+c ⎠ ⎥⎦
+⎢⎣
+⎝
+
+(
+
+)
+
+and again with comparison of coefficients we find:
+⎛
+J ⋅u ⎞
+ρ′ = γ ⎜ ρ − 2 ⎟
+c ⎠
+⎝
+
+(2.70)
+
+(
+
+(2.71)
+
+J ′ = γ J − ρu
+
+)
+
+For the Lorentz transformation of force fields E and B we have:
+γ
+ ′ = * 
+c
+u
+u
+⎡⎛
+⎞
+⎛
+⎞⎤
+c s ′+ i ⋅ iE ′ + cB′ = γ ⎢⎜ c s − ⋅ E + iu ⋅ B ⎟ + i ⋅ ⎜ iE + iu × B + cB − 2 × E − i s u ⎟ ⎥
+c
+c
+⎝
+⎠
+⎝
+⎠⎦
+⎣
+
+(
+
+)
+
+and thereof
+⎛ E⋅u ⎞
+s′ = γ ⎜ s − 2 ⎟
+c ⎠
+⎝
+
+(
+
+E′ = γ E + u × B − s u
+u
+⎛
+⎞
+B′ = γ ⎜ B − 2 × E ⎟
+c
+⎝
+⎠
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+(2.72)
+
+)
+
+(2.73)
+(2.74)
+
+Page 15
+
+Dynamics & Kinematics
+The bi-quaternion gravity field
+
+In this section we describe the dynamics of moving bodies analogue to previous formulas
+used for electrodynamics. As a starting point we need two fields, whereof the deeper
+meaning shall not be discussed now:
+Velocity field (analogue to A )
+[m / s]
+U (X):
+φ (X):
+Gravity potential (analogue to ϕ)
+[m2 / s2]
+These fields form the kinematic bi-quaternion potential field (velocity field)
+=
+
+φ
++ i ⋅ iU
+c
+
+(3.1)
+
+Then we have for the derivation of 
+⎡i ⎛
+⎤
+∂U ⎞
+⎛ 1 ∂φ
+⎞
++ ∇ ⋅ U ⎟ + i ⋅ ⎢ ⎜ ∇φ +
+⎟ − ∇× U ⎥
+2
+∂t ⎠
+⎝ c ∂t
+⎠
+⎢⎣ c ⎝
+⎥⎦
+
+(
+
+∇ = ⎜
+
+)
+
+(3.2)
+
+Defining the following substitutions:
+1 ∂φ
+sm = − 2
+−∇⋅U ,
+c ∂t
+
+G=
+
+Fm
+∂U
+= −∇φ −
+,
+m
+∂t
+
+T = ∇× U
+
+(3.3)a, b, c
+
+with
+F m:
+G:
+T:
+
+[N] = [kg m / s2]
+[m / s2]
+[1 / s]
+
+Force on a point mass m (test mass)
+Gravity field, acceleration field
+Rotations field, dynamic induction
+
+whereas the gravity field consists of two (established) parts:
+G G = −∇φ
+G G:
+G T:
+
+GT = −
+
+and
+
+∂U
+∂t
+
+(3.4)a, b
+[m / s2]
+[m / s2]
+
+Gravity field of a gravity potential
+Acceleration field, induced gravity field
+
+Then we find for the bi-quaternion gravity field  [m / s2] on a test mass m
+
+(
+
+)
+
+(3.5)
+
+1 ⎞
+⎛
+ = − i ∇  = i s m + i ⋅ ⎜ iT − G ⎟
+c ⎠
+⎝
+
+(3.6)
+
+ = −c∇ = c sm + i ⋅ iG + c T
+
+and for the dynamic induction  [s-1] we have:
+
+Thereof we find
+ = −ic ,
+
+i
+= 
+c
+
+(3.7)
+
+The scalar term of (3.2) is – if nullified – again a conservation law:
+− sm = ∇ ⋅  = 0 →
+
+Page 16
+
+1 ∂φ
+∂φ
++∇⋅U = 0 →
++ ∇ ⋅ φU = 0
+c2 ∂t
+∂t
+
+( )
+
+(3.8)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Bi-quaternion momentum density
+
+Analogue to charge- and current density of electrodynamics we define the bi-quaternion
+mass- and momentum density m with the components m [kg / m3] and pm [kg / sm2]:
+m ≡ c m + i ⋅ ipm
+
+(3.9)
+
+pm = mv = γm 0 v
+
+(3.10)
+
+m ≡ m = mc + i ⋅ imv
+
+(3.11)
+
+or with
+
+also
+
+Then we have for the derivation of the momentum density [kg / sm3]:
+∇ m =
+
+⎡ ⎛
+⎤
+∂m
+1 ∂pm ⎞
++ ∇ ⋅ pm + i ⋅ ⎢i ⎜ c∇m +
+⎟ − ∇ × pm ⎥
+c ∂t ⎠
+∂t
+⎢⎣ ⎝
+⎥⎦
+
+(
+
+)
+
+(3.12)
+
+Within scalar part we identify the continuity equation of mass density and the conservation law of mass respectively.
+∂m
++ ∇ ⋅ pm = 0
+∂t
+Instead of mass density cm we could also use the energy density wm/c. Equation (3.9)
+changes then to:
+m =
+
+wm
++ i ⋅ ipm
+c
+
+(3.13)
+
+Using point masses instead of mass densities we also have
+m =
+
+Wm
++ i ⋅ ip
+c
+
+(3.14)
+
+The relativistic momentum m of a point mass m with bi-quaternion velocity  is
+m = m 0 γ
+
+(3.15)
+
+This contemplation is analogue to (3.59) and corresponds with the total self-energy or
+self-momentum of a mass (or charge, respectively). From (3.15) we find immediately
+1
+3
+v4
+Wm = γm 0 c 2 ≅ m 0 c2 + m 0 v 2 + m 0 2 +…
+2
+8
+c
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+(3.16)
+
+Page 17
+
+Field equations of dynamics
+
+Equipped with the bi-quaternion momentum density m and the potential field  we
+could start again analogue to electrodynamics (2.23):
+1
+g
+− ∇*  = ∇* i = ∇* ∇ = Δ = 2 m
+c
+c
+
+(3.17)
+
+where g is the gravity constant with 6.67·10-11 [N m2 / kg2]. From (3.17) we have
+⎡ ⎛
+⎞ 1 ⎛ ∂T
+⎞⎤
+∂s ⎞
+g
+1⎛
+1 ∂G
+ m = ⎜ ∇ ⋅ G − m ⎟ − i∇ ⋅ T + i ⋅ ⎢ i ⎜ ∇ × T − 2
++ ∇ sm ⎟ − ⎜
++ ∇ × G ⎟⎥
+2
+c⎝
+∂t ⎠
+c
+c ∂t
+⎢⎣ ⎝
+⎠ ⎥⎦
+⎠ c ⎝ ∂t
+
+(3.18)
+
+respectively
+∂s ⎞
+⎛
+⎞
+∇⋅G − m ⎟ ⎛
+−∇ ⋅ T
+g
+g ⎡⎛ cm ⎞ ⎛ 0 ⎞ ⎤ 1 ⎜
+∂
+t
+⎜
+⎟
+⎟+i
+m = 2 ⎢⎜ ⎟ + i ⎜ ⎟ ⎥ = ⎜
+1 ∂G
+⎟
+c2
+c ⎢⎣⎝ 0 ⎠ ⎝ p ⎠ ⎥⎦ c ⎜ ∂T
+⎟ ⎜∇×T − 2
++ ∇ sm ⎟
++ ∇ × G ⎟ ⎝⎜
+⎜
+c ∂t
+⎠
+⎝ ∂t
+⎠
+
+(3.19)
+
+Thereof we extract the „Maxwell“ equations of dynamics:
+∇⋅T = 0
+
+(3.20)
+
+„AMPERE‘s law“
+
+∂T
++ ∇×G = 0
+∂t
+
+(3.21)
+
+Expanded „COULOMB law“
+
+∇⋅G −
+
+Expanded „FARADAY law“
+
+∇×T −
+
+∂ sm
+= gm
+∂t
+
+(3.22)
+
+1 ∂G
+g
++ ∇ sm = 2 p
+2
+c ∂t
+c
+
+(3.23)
+
+With the conservation of gravity potential (3.8), the last two equations reduce to
+„COULOMB‘s law“
+∇×T −
+
+„FARADAY‘s law“
+
+1
+∇⋅G = m
+g
+
+(3.24)
+
+1 ∂G g
+= p
+c 2 ∂t c 2
+
+(3.25)
+
+From (3.17) we also find the relation between the gravity field  and the momentum
+density m
+c
+m = − ∇* 
+g
+
+Page 18
+
+(3.26)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+The wave equations of the potentials
+
+To derive above equations we implicitly applied the d’Alembert operator to the potentials. Explicitly this is:
+⎛ 1 ∂2 U
+⎞ g
+⎞
+1 ⎛ 1 ∂2φ
+Δ = ⎜ 2 2 − ∇ 2 φ ⎟ + i ⋅ i ⎜ 2 2 − ∇ 2 U ⎟ = 2 m
+c ⎝ c ∂t
+⎠
+⎝ c ∂t
+⎠ c
+
+(3.27)
+
+Thereof follows the wave equations of the potentials
+1 ∂2φ
+− ∇ 2 φ = gm
+c 2 ∂t 2
+
+(3.28)
+
+1 ∂2U
+g
+− ∇2 U = 2 p
+2
+2
+c ∂t
+c
+
+(3.29)
+
+With the derivation of (3.17) we find
+∇∇* i = Δi =
+
+g
+∇ m
+c2
+
+(3.30)
+
+and thereof
+2
+⎡ i ⎛ 1 ∂2G
+⎞⎤
+⎛ 1 ∂ 2 sm
+⎞
+2
+2 ⎞ ⎛ 1 ∂ T
+−⎜ 2
+−
+∇
+−
+⋅
+−
+∇
+− ∇2T ⎟⎥ =
+s
+i
++
+G
+⎢
+⎜
+⎟
+⎜ 2 2
+⎟
+m
+2
+2
+2
+⎠ ⎝ c ∂t
+⎝ c ∂t
+⎠
+⎠ ⎦⎥
+⎣⎢ c ⎝ c ∂t
+
+⎤
+g ⎛ ∂m
+g ⎡ ⎛
+1 ∂p ⎞
+⎞
++ ∇ ⋅ p ⎟ + i ⋅ 2 ⎢i ⎜ c∇m +
+⎟ − ∇× p ⎥
+2 ⎜
+c ⎝ ∂t
+c ⎢⎣ ⎝
+c ∂t ⎠
+⎠
+⎥⎦
+
+(
+
+)
+
+And finally we have the wave equations for the force fields
+1 ∂ 2 sm
+g ⎛ ∂m
+⎞
+− ∇ 2 sm = − 2 ⎜
++∇⋅p⎟ = 0
+2
+2
+c ∂t
+c ⎝ ∂t
+⎠
+
+(3.31)
+
+⎛
+1 ∂2G
+1 ∂p ⎞
+− ∇ 2 G = −g ⎜ ∇m + 2
+⎟
+2
+2
+c ∂t
+c ∂t ⎠
+⎝
+
+(3.32)
+
+1 ∂2T
+g
+− ∇2T = 2 ∇ × p
+2
+2
+c ∂t
+c
+
+(3.33)
+
+Analogue to electrodynamics without charge- and current densities, these equations describe a transverse‚ gravity wave in the absence of mass densities, having the propagation
+velocity equal to the speed of light c.
+1 ∂2G
+− ∇2 G = 0
+c 2 ∂t 2
+
+(3.34)
+
+1 ∂2T
+− ∇2T = 0
+c2 ∂t 2
+
+(3.35)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Page 19
+
+The bi-quaternion force density and inertia (reaction force)
+
+With (2.40) we use again the bi-quaternion power- and force density  with the components P [W / m3] and F [N / m3]
+1
+ ≡ P + i ⋅ iF
+c
+
+and choose the bi-quaternion equation
+1
+d
+ = m  = −im  = −m ∇ = − m∇ = − m
+c
+dt
+
+(3.36)
+
+Using the substitutions (3.8) and (3.10), we find the force density on a mass density m,
+which is moving with velocity  in an external potential field  according to
+2
+⎞
+− mv ⋅ T
+1 ⎛ P ⎞ ⎛ 0 ⎞ 1 ⎛ mv ⋅ G + mc sm ⎞ ⎛
+ = ⎜ ⎟ + i⎜ ⎟ = ⎜
+⎟⎟
+⎟⎟ + i ⎜⎜
+2
+⎜
+c ⎝ 0 ⎠ ⎝ F ⎠ c ⎝ mc T − mv × G ⎠ ⎝ mv × T + mG + mv sm ⎠
+
+(3.37)
+
+and finally
+mv ⋅ T = 0
+
+(3.38)
+
+v
+×G = T
+c2
+
+(3.39)
+
+)
+
+(3.40)
+
+(
+
+)
+
+(3.41)
+
+p ⋅ T = 0 and thus
+
+m ⋅  = P
+
+(3.42)a, b
+
+(
+
+m v ⋅ G + c 2 sm = P
+
+Expanded power density
+Expanded reaction force density
+Notable is also
+
+m v × T + G + v sm = F
+
+With conservation of gravity potential (3.8), equations (3.40) and (3.41) reduce to
+Power density (sm=0)
+
+(
+
+mv ⋅ G = P
+
+(3.43)
+
+)
+
+(3.44)
+
+m v×T + G = F
+
+Reaction force density (sm=0)
+
+Analogue to (2.40) and (3.36) we find for a point mass m in a potential field 
+i
+d
+ ≡ P + i ⋅ F = −m∇ = −m
+c
+dt
+
+(
+
+Expanded reaction force
+
+)
+
+(3.46)
+
+)
+
+(3.47)
+
+m v ⋅ G + c 2 sm = P
+
+Expanded power
+
+(
+
+(3.45)
+
+m v × T + G + v sm = F
+
+and with the conservation of gravity potential (3.8) this reduces to
+Power (sm=0)
+Reaktions-Kraft (sm=0)
+
+Page 20
+
+(
+
+mv ⋅ G = P
+
+(3.48)
+
+)
+
+(3.49)
+
+m v×T + G = F
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Bi-quaternion acceleration and inertia (action force)
+
+The action force to accelerate a point mass m is opposite to inertia force (reaction force)
+(3.45). The external velocity field  is replaced by the coordinate velocity  and we
+have the equation
+m = m = m
+
+d
+= m∇
+dt
+
+(3.50)
+
+The calculation of  yields:
+v ∂v ⎞ ⎛
+⎛
+⎞
+−v ⋅ ∇ × v
+⎜ ∇ ⋅ v + c2 ⋅ ∂t ⎟ ⎜
+⎛ e ⎞ ⎛0⎞
+⎟
+⎟ + i ⎜ ∂v
+ = c⎜ ⎟ + i⎜ ⎟ = c⎜
+⎟
+⎜ ∇ × v − v × ∂v ⎟ ⎜ + v ∇ ⋅ v − v × ∇ × v ⎟
+⎝0⎠ ⎝a ⎠
+⎜
+⎟
+⎠
+c 2 ∂t ⎠ ⎝ ∂t
+⎝
+
+(
+
+(
+
+)
+
+)
+
+(
+
+)
+
+(3.51)
+
+and thereof
+
+(
+
+)
+
+(3.52)
+
+v ∂v
+×
+= ∇×v
+c 2 ∂t
+
+(3.53)
+
+v ∂v
+⋅ =e
+c 2 ∂t
+
+(3.54)
+
+Acceleration [m / s2]:
+
+∂v
++ v ∇⋅v − v× ∇× v = a
+∂t
+
+(3.55)a
+
+or
+
+⎛ v2 ⎞
+∂v
++ ∇⎜ ⎟ − v× ∇× v = a
+∂t
+⎝ 2 ⎠
+
+(3.55)b
+
+or
+
+∂v
++ v ⋅∇v − v × ∇ × v = a
+∂t
+
+(3.55)c
+
+v⋅ ∇× v = 0
+
+∇⋅v+
+
+Flow rate e [s-1]:
+
+(
+
+)
+
+(
+
+)
+
+(
+
+(
+
+)
+
+)
+
+Equation (3.55)b is known from fluid mechanics. Additionally we have newly found an
+equation for the flow rate e with the unit s-1.
+To find the force equations, we multiply (3.49) with a point mass m or a mass density
+m. For example we find for a point mass m
+Action force:
+
+F = ma
+
+(3.56)
+
+Power:
+
+v ∂v ⎞
+⎛
+P = mc 2 e = mc 2 ⎜ ∇ ⋅ v + 2 ⋅ ⎟
+c ∂t ⎠
+⎝
+
+(3.57)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Page 21
+
+Bi-quaternion self-energy density and mass density
+
+Calculating the scalar product between bi-quaternion current density  and of associated
+bi-quaternion potential field , we find the self-energy density  as:
+ = ⋅ =
+
+ϕ
+ρ ⋅ 
+c2
+
+(3.58)
+
+With the bi-quaternion momentum density  of a mass density m:
+ = m
+
+(3.59)
+
+ = ⋅ = ⋅
+
+(3.60)
+
+we find
+
+Thereof and with (2.34) follows for a mass density and for static case (∂ϕ/∂t=0) only:
+m=
+
+ϕ
+ε
+ρ = − 2 ϕΔϕ
+2
+c
+c
+
+(3.61)
+
+The integration over the whole volume V is
+ε
+ε
+ε
+2
+m = ∫ m dV = − 2 ∫ ϕΔϕ dV = 2 ∫ ∇ϕ dV = 2 ∫ E ⋅ E dV
+c
+c
+c
+
+(
+
+)
+
+(3.62)
+
+For a spherical potential field this becomes
+∞
+
+q2 1
+q2 1
+dr =
+2 2
+4πεc 2 rm
+r 4πεc rm
+
+m=∫
+
+(3.63)
+
+With the elementary charge q=1.602·10-19 [As] and the electron mass me=9.11·10-31 [kg]
+we find for example the following value for the electron radius re:
+re =
+
+q2 1
+= 2.818 ⋅10−15 [ m ]
+2
+4πεc m e
+
+(3.64)
+
+From (3.62) and with ∂ϕ/∂t=0 we also find the relation
+
+(
+
+)
+
+c 2 ∫ m dV = ε ∫ E ⋅ E dV
+
+Page 22
+
+(3.65)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Summary
+
+All important basic equations of electrodynamics can be cast in a very compact form by
+using bi-quaternions. Beside the known text-book equations we find some possible
+expansions to Maxwell’s equations and other fundamental equations of electrodynamics.
+This expanded equations reduce to classical form if the LORENTZ condition s=0 is
+applied.
+An interpretation of the scalar field s beyond the interpretation as pure LORENTZ condition shall be discussed at another place.
+Beside electrodynamics, bi-quaternions are also very useful for application in other
+disciplines of physics as for example in mechanics (dynamics) or – as only indicated in
+the appendix – in quantum mechanics.
+
+References
+[1]
+
+VAN VLAENDEREN Koen and André WASER, “Generalisation of classical electrodynamics to admit a
+scalar field and longitudinal waves”, Hadronic Journal 24 (2001) 609-628
+
+[2]
+
+BORK Alfred M., “Vectors Versus Quaternions – The Letters of Nature“, American Journal of Physics 34
+(1966) 202-211
+
+[3]
+
+CONWAY A. W., “Quaternion Treatment of the Relativistic Wave Equation“, Proceedings of the Royal
+Society London, Series A 162 (15 September 1937) 145-154
+
+[4]
+
+EINSTEIN Albert, „Zur Elektrodynamik bewegter Körper“, Annalen der Physik und Chemie 17 (30. Juni
+1905) 891-921
+
+[5]
+
+GOUGH W., „Quaternions and spherical harmonics”, European Journal of Physics 5 (1984) 163-171
+
+[6]
+
+HAMILTON William Rowan, “On a new Species of Imaginary Quantities connected with a theory of
+Quaternions“, Proceedings of the Royal Irish Academy 2 (13 November 1843) 424-434
+
+[7]
+
+HEAVISIDE Oliver, „On the Forces, Stresses and Fluxes of Energy in the Electromagnetic Field“,
+Philosophical Transactions of the Royal Society 183A (1892) 423
+
+[8]
+
+HONIG William M., “Quaternionic Electromagnetic Wave Equation and a Dual Charge-Filled Space“,
+Lettere al Nuovo Cimento, Ser. 2 19 No.4 (28 Maggio 1977) 137-140
+
+[9]
+
+MAXWELL James Clerk, „A Treatise on Electricity & Magnetism“, (1893) Dover Publications, New York
+ISBN 0-486-60636-8 (Vol. 1) & 0-486-60637-6 (Vol. 2)
+
+[10]
+
+SILBERSTEIN L., “Quaternionic Form of Relativity“, Philosophical Magazine, Ser. 6 23 (1912) 790-809
+
+[11]
+
+TAIT Peter Guthrie, “An elementary Treatise on Quaternions”, Oxford University Press 1st Edition (1875)
+
+[12]
+
+WALKER Marshall J., “Quaternions as 4-Vectors”, American Journal of Physics 24 (1956) 515-522
+
+[13]
+
+WILSON E. B., “Vector Analysis of Josiah Willard Gibbs – The History of a Great Mind”, Charles
+Scribner’s Sons New York (1901)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Page 23
+
+Appendix A
+
+We have a bi-quaternion field  = (), where  is a function of space and time, and
+we have  = ((t, x1, x2, x3)). The total time derivation of  is then:
+d =
+
+∂ (  )
+∂ ∂
+∂ ∂
+∂ ∂ ⎞
+⎛ ∂ ∂
+d =
+dt +
+dx = − ⎜
+dt +
+dx
+∂
+∂ ∂t
+∂ ∂x
+∂x ∂ ⎟⎠
+⎝ ∂t ∂
+
+(A.1)
+
+with
+
+∂
+=∇
+∂X
+
+and
+
+∂
+=∇
+∂x
+
+(A.2)
+
+Now we expand the operator in first term of (A.1) and get
+∂ ∂
+∂t ∂
+
+⎛∂
+⎞
++ ic i ⋅ ∇ ⎟ dt
+⎝ ∂t
+⎠
+
+dt = ⎜
+
+(A.3)
+
+The operator in second term of (A.1) has the following expansion:
+∂ ∂
+∂x ∂
+
+dx
+
+=
+
+{ }
+∂
+∂x
+
+dx
+
+⎧⎛ ∂
+
+= ⎨⎜
+
+⎩⎝ ∂x1
+
+∂
+∂
+
+e1 +
+
+⎧ ⎛ ∂
+
+= ⎨i ⋅ ⎜
+
+∂
+∂x 2
+
+dx1 +
+
+⎩ ⎝ ∂x1
+
+e2 +
+∂
+∂x 2
+
+∂
+∂x 3
+
+⎞
+
+⎫ ∂
+
+⎠
+
+⎭ ∂
+
+e3 ⎟ [ ct + i ( x1 i e1 + x 2 j e2 + x 3 k e3 )]⎬
+
+dx 2 +
+
+∂
+∂x 3
+
+⎡1 ∂
+
+= {i ⋅ ( idx1 + idx 2 + idx 3 )} ⎢
+
+⎣ c ∂t
+
+= i ⋅ dx
+
+i ∂
+c ∂t
+
+⎞⎫ ∂
+
+dx 3 ⎟ ⎬
+
+⎠ ⎭ ∂
+⎛ ∂
+
++ i ⋅i⎜
+
+⎝ ∂x1
+
++
+
+∂
+∂x 2
+
++
+
+∂ ⎞⎤
+
+⎟⎥
+
+∂x 3 ⎠ ⎦
+
++ ( i ⋅ idx ) ( i ⋅ i∇ )
+
+∂
+⎛i
+⎞
+= dx ⋅ ∇ + i ⋅ ⎜ dx − dx × ∇ ⎟
+⎝ c ∂t
+⎠
+
+and finally
+∂ ∂
+∂
+⎛i
+⎞
+dx = dx ⋅∇ + i ⋅ ⎜ dx − dx × ∇ ⎟
+∂x ∂
+⎝ c ∂t
+⎠
+
+(A.4)
+
+The addition of (A.3) and (A.4) and the afterwards division by dt gives the total time
+differential in bi-quaternion form:
+d
+dt
+
+⎛∂
+
+=⎜
+
+⎝ ∂t
+
+⎞
+
+⎡⎛
+
+⎠
+
+⎢⎣ ⎝
+
++ v ⋅ ∇ ⎟ + i ⋅ ⎢i ⎜ c∇ +
+
+⎤
+⎟ − v×∇ ⎥
+c ∂t ⎠
+⎥⎦
+
+v
+
+∂⎞
+
+(
+
+)
+
+(A.5)
+
+The special multiplication symbol ° indicates, that on applying this operator the scalar
+multiplication must be used for the scalar part and the cross product must be used for the
+vector part.
+
+Page 24
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Appendix B
+
+We start with the transformation:
+v⎞
+γ
+⎛
+′ = *  = γ ⎜ 1 − i ⋅ i ⎟ ( ct + i ⋅ ix )
+c
+c⎠
+⎝
+
+(B.1)
+
+and derive
+
+( ct ′ + i ⋅ ix′) = γ ⎡⎢⎛⎜ ct − vc⋅ x ⎞⎟ + i ⋅ c ⎛⎜ ix − ivt − v ×c x ⎞⎟⎤⎥
+⎣⎝
+
+⎠
+
+⎝
+
+⎠⎦
+
+(B.2)
+
+With comparison of coefficients we find:
+v⋅x ⎞
+⎛
+ct ′ = γ ⎜ ct −
+⎟
+c ⎠
+⎝
+
+(B.3)
+
+x ′ = γ ( x − vt )
+
+(B.4)
+
+The first equation (B.3) is well-known and corresponds to Lorentz transformation of time
+in vector form. The following derivation shows, that this is also valid for equation (B.4):
+v ⋅ γ [ x − vt ] = γv ⋅ x − γv 2 t
+= ( γ − 1) v ⋅ x + v ⋅ x − γv 2 t
+v v⋅x⎤
+⎡
+= v ⋅ ⎢ x − γvt + ( γ − 1)
+v v ⎥⎦
+⎣
+
+In many text-books the last term in square brackets is described as Lorentz transformation of position vector x . By comparison of both terms in square brackets we find the
+identity
+γ ( x − vt ) = x − γvt + ( γ − 1)
+
+v v⋅x
+v v
+
+(B.5)
+
+This proves, that (B.4) is indeed the Lorentz transformation of x . If v is collinear to x ,
+both equations reduce to the well-known one-dimensional transformation equations
+⎛ vx ⎞
+t′ = γ ⎜ t − 2 ⎟
+c ⎠
+⎝
+
+(B.6)
+
+x ′ = γ ( x − vt )
+
+(B.7)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Page 25
+
+Appendix C
+
+We start with
+1
+( Δ ) ∇ = ∇ ⇒ − ( Δ ) ∇ − μ = 0
+μ
+
+(C.1)
+
+Therein we have the terms:
+1
+⎛i
+⎞
+−∇ =  = s + i ⋅ ⎜ E + B ⎟
+c
+⎝c
+⎠
+
+(C.2)
+
+⎡ ⎛
+⎞ 1 ⎛ ∂B
+⎞⎤
+1⎛
+1 ∂E
+∂s⎞
+Δ = ⎜ ∇ ⋅ E −
++∇s⎟− ⎜
++ ∇ × E ⎟⎥
+⎟ − i∇ ⋅ B + i ⋅ ⎢i ⎜ ∇ × B − 2
+∂t ⎠
+c⎝
+c ∂t
+⎢⎣ ⎝
+⎠ c ⎝ ∂t
+⎠ ⎥⎦
+
+(C.3)
+
+⎧1
+1
+⎡
+⎤⎫
+−μ = −μρ ⎨ v ⋅ E + c 2 s − iv ⋅ B + i ⋅ ⎢iv × B + iE + iv s + c 2 B − v × E ⎥ ⎬
+c
+⎣
+⎦⎭
+⎩c
+
+(C.4)
+
+(
+
+)
+
+(
+
+)
+
+Equations (C.4) is already the second term in (C.1). Therefore we need to calculate the
+first term only:
+⎧1 ⎛
+∂s⎞
+⎫
+⎪ c ⎜ ∇ ⋅ E − ∂t ⎟ − i∇ ⋅ B +
+⎪ ⎧s+
+⎫
+⎠
+⎪ ⎝
+⎪⎪
+⎪
+− ( Δ ) ∇ = ⎨
+⎬⎨ ⎛i
+⎞⎬
+⎪i ⋅ ⎡i ⎛ ∇ × B − 1 ∂E + ∇ s ⎞ − 1 ⎛ ∂B + ∇ × E ⎞ ⎤ ⎪ ⎪i ⋅ ⎜ c E + B ⎟ ⎪
+⎠⎭
+⎟
+⎜
+⎟⎥ ⎩ ⎝
+⎪ ⎢⎢ ⎝⎜
+c 2 ∂t
+⎠ c ⎝ ∂t
+⎠ ⎥⎦ ⎪⎭
+⎩ ⎣
+
+(C.5)
+
+Imaginary scalar term
+We find for the imaginary scalar term of (C.5):
+
+) c1 E ⋅ (∇ × E ) + c1 E ⋅ ∂∂Bt + B ⋅ c1 ∂∂Et − B ⋅∇ s = B ⋅ (∇ × B) = 0
+
+(
+
+− s∇ ⋅ B − B⋅ ∇× B +
+=0
+
+2
+
+2
+
+`0
+
+0
+
+2
+
+=−∇× E
+
+0
+
+` =∇× B +∇ s
+
+0
+
+Together with the imaginary scalar term of (C.4) we get: -μρv⋅B = -μJ⋅B in (C.1):
+μJ ⋅ B = 0
+
+(C.6)
+
+Real scalar term
+Calculating the real scalar term of (C.5) we find
+⎫
+1⎧
+∂s
+1
+∂E
+∂B
++ E⋅ ∇×B − 2 E⋅
++ E ⋅∇ s + B ⋅
++ B⋅ ∇× E ⎬
+⎨s ∇ ⋅ E − s
+c⎩
+∂t
+c
+∂t
+∂t
+⎭
+
+(
+
+)
+
+(
+
+)
+
+(
+
+)
+
+(C.7)
+
+⎧
+⎫
+∂s
+∂E
+∂B
+1
++ E⋅ ∇×B − 2 E⋅
++ E ⋅∇ s + B ⋅
++ B⋅ ∇× E ⎪
+1 ⎪s ∇ ⋅ E − s
+∂t
+∂t
+∂t
+c
+⎨
+⎬
+c⎪
+⎪
++ 2E ⋅ ∇ × B − 2E ⋅ ∇ × B
+⎩
+⎭
+
+(C.8)
+
+And expanded:
+
+(
+
+)
+
+(
+
+(
+
+)
+
+)
+
+(
+
+(
+
+)
+
+)
+
+Using FARADAY’s law
+∇×B =
+
+1 ∂E
++ μJ − ∇ s
+c 2 ∂t
+
+we get
+
+Page 26
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+⎧
+⎫
+∂s
+∂E
+∂B
+1
+s ∇⋅E − s
++ E⋅ ∇×B − 2 E⋅
++ E ⋅∇ s + B ⋅
++ B⋅ ∇× E ⎪
+⎪
+1⎪
+⎪
+∂t
+∂t
+∂t
+c
+⎨
+⎬
+c⎪
+∂E
+2
+⎪
++
+⋅
++
+μ
+⋅
+−
+⋅∇
+−
+⋅
+∇
+×
+E
+2
+E
+J
+2E
+s
+2E
+B
+⎪⎩
+⎪⎭
+∂t
+c2
+
+(
+
+)
+
+(
+
+)
+
+(
+
+(
+
+)
+
+)
+
+(C.9)
+
+or
+⎧
+⎫
+1⎪ 1
+∂E
+∂B
+∂s⎪
++ B⋅
++ B ⋅ ∇ × E − E ⋅ ∇ × B + 2μE ⋅ J − E ⋅ ∇ s + s ∇ ⋅ E − s ⎬
+⎨ E⋅
+c ⎪ c2
+∂t
+∂t
+∂t ⎪
+∇⋅( E × B)
+⎩
+⎭
+
+(
+
+)
+
+(
+
+)
+
+(
+
+)
+
+Then, with
+∇⋅E =
+
+ρ ∂s
++
+ε ∂t
+
+follows
+1⎧ 1
+∂E
+∂B
+ρ⎫
++ B⋅
++ ∇ ⋅ E × B + 2μE ⋅ J − E ⋅∇ s + s ⎬
+⎨ 2 E⋅
+c ⎩c
+∂t
+∂t
+ε⎭
+
+(
+
+)
+
+(C.10)
+
+Inserting the real scalar part of (C.4):
+
+{ (
+
+1
+μρ v ⋅ E + c 2 s
+c
+
+)} = ci ⎧⎨⎩μJ ⋅ E + s ρε ⎭⎫⎬
+
+and (C.9) in (C.1), we get finally Poynting’s theorem in different notations
+1
+∂E
+∂B
+E⋅
++ B⋅
++ ∇ ⋅ E × B + E ⋅ μJ − ∇ s = 0
+2
+∂t
+∂t
+c
+
+(C.11)
+
+1 ⎛ 1 ∂E 2 ∂B2 ⎞
++
+⎜
+⎟ + ∇ ⋅ E × B + E ⋅ μJ − ∇ s = 0
+2 ⎝ c 2 ∂t
+∂t ⎠
+
+(C.12)
+
+⎛
+⎛
+⎞
+1 ⎛ ∂εE 2 ∂ B2 ⎞
+B⎞
+1
++
+⎜
+⎟ + ∇ ⋅⎜ E× ⎟ + E ⋅⎜ J − ∇ s ⎟ = 0
+2 ⎝ ∂t
+∂t μ ⎠
+μ
+μ
+⎝
+⎠
+⎝
+⎠
+
+(C.13)
+
+⎛
+⎞
+1 ⎛ ∂E 2
+∂H 2 ⎞
+1
++μ
+⎜ε
+⎟ + ∇⋅ E× H + E ⋅⎜ J − ∇ s⎟ = 0
+2 ⎝ ∂t
+∂t ⎠
+μ
+⎝
+⎠
+
+(C.14)
+
+(
+
+)
+
+(
+
+)
+
+(
+
+(
+
+)
+
+(
+
+)
+
+)
+
+Inserting Maxwell’s equation
+∂s ρ⎞
+∂s
+ρ
+⎛
+0 = s⎜∇⋅E −
+− ⎟ = ∇⋅ sE − ∇s ⋅E− s
+−s
+∂t ε ⎠
+∂t
+ε
+⎝
+
+( ) ( )
+
+in (C.12), we further find
+1 ⎛ ∂ s 2 1 ∂E 2 ∂B2 ⎞
+ρ
++ 2
++
+⎜
+⎟ +∇⋅ E×B− sE + E⋅J + s = 0
+2 ⎝ ∂t c ∂t
+∂t ⎠
+ε
+
+(
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+)
+
+(C.15)
+
+Page 27
+
+Imaginary vector term
+We find for the imaginary vector term of (C.5):
+
+(
+
+) cs ∂∂Et + s ∇ s+ (∇ × B) × B − c1 ∂∂Et × B
+
+) (
+
+−B ∇ ⋅ B + s ∇ × B −
+
+2
+
+2
+
+1 ∂B
+1
+1 ∂s
+1
++ ∇ s× B − 2
+×E − 2 ∇×E ×E − 2
+E + 2 E ∇⋅E
+c ∂t
+c
+c ∂t
+c
+
+(
+
+)
+
+(
+
+(C.16)
+
+)
+
+We take the bi-quaternion MAXWELL equations
+∇⋅B = 0
+
+1 ∂E
++ μJ − ∇ s
+c 2 ∂t
+
+∇×B =
+
+und
+
+to reduce (C.16) to
+
+(
+
+1 ∂E
+1 ∂B
+1
+1 ∂s
+1
+× B + ∇ s× B − 2
+×E − 2 ∇×E ×E − 2
+E + 2 E ∇⋅E
+c 2 ∂t
+c ∂t
+c
+c ∂t
+c
+
+)
+
+(
+
+s μJ + ∇ × B × B −
+
+)
+
+(
+
+)
+
+or
+⎤ 1 ∂s
+1
+1
+1 ⎡ ∂E
+∂B
+E ∇⋅E + ∇×B ×B− 2 ∇×E × E − 2 ⎢ ×B+
+E + ∇ s× B + s μJ
+× E⎥ − 2
+∂t
+c2
+c
+c ⎣ ∂t
+⎦ c ∂t
+
+(
+
+) (
+
+)
+
+(
+
+)
+
+To change the sign of third term, we add the last term
+1
+1
+1 ∂E
+1 ∂B
+1 ∂s
+2
+E ∇⋅E + ∇×B × B+ 2 ∇× E × E − 2
+×B− 2
+×E− 2
+E + ∇ s× B + s μJ − 2 ∇ × E × E
+c2
+c
+c ∂t
+c ∂t
+c ∂t
+c
+
+(
+
+) (
+
+)
+
+`1
+c2
+
+(
+
+)
+
+(
+
+)
+
+∇T
+
+∇×E = −
+
+use AMPERE’s law
+
+∂B
+∂t
+
+and get
+1
+1
+1 ∂E
+1 ∂B
+1 ∂s
+E ∇⋅E + ∇×B ×B+ 2 ∇×E ×E − 2
+×B+ 2
+×E− 2
+E + ∇ s× B + s μJ
+c2
+c
+c ∂t
+c ∂t
+c ∂t
+
+(
+
+) (
+
+)
+
+`1
+c2
+
+(
+
+)
+
+∇T
+
+Therof we have
+∂B ⎤ 1 ∂ s
+1
+1
+1 ⎡ ∂E
+E ∇⋅E + ∇×B × B+ 2 ∇× E × E − 2 ⎢ × B+ E× ⎥ − 2
+E + ∇ s× B + s μJ
+∂t ⎦ c ∂t
+c2
+c
+c ⎣ ∂t
+
+(
+
+) (
+
+)
+
+1
+c2
+
+(
+
+)
+
+∂
+E× B
+∂t
+
+∇T
+
+(
+
+(C.17)
+
+)
+
+With two vector identities and with the FARADAY equation, multiplied by s
+⎛ 1 ∂E
+⎞
+∂s
+∂
+∂E
+E=
+sE −s
+, ∇ s ×B = ∇× sB − s ∇×B , 0 = s⎜ 2
+− ∇ × B + μJ ⎟
+∂t
+∂t
+∂t
+⎝ c ∂t
+⎠
+
+( )
+
+( )
+
+( ) (
+
+)
+
+equations (C.17) becomes
+1
+1
+1 ∂
+E ∇⋅E + ∇×B ×B+ 2 ∇×E ×E − 2
+E× B+ s E + ∇× s B
+2
+c
+c
+c ∂t
+
+(
+
+) (
+
+)
+
+(
+
+)
+
+(
+
+)
+
+(C.18)
+
+Inserting (C.18) and the imaginary vector term of (C.4)
+
+(
+
+)
+
+μρ i ⋅ ⎡ E + v × B + v s ⎤ = μ i ⋅ ⎡⎣ρE + J × B + J s ⎤⎦
+⎣
+⎦
+
+into (C.1), we finally get
+
+(
+
+) (
+
+)
+
+(
+
+)
+
+1
+1
+E ∇⋅E + ∇×B ×B+ 2 ∇×E ×E
+c2
+c
+1 ∂
+− 2
+E × B + s E + ∇ × s B = μρE + μJ × B + μ s J
+c ∂t
+
+(
+
+Page 28
+
+)
+
+(C.19)
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Appendix D: Quantum mechanics
+Relativistic wave equation
+
+In 1937 CONWAY[3] has shown a possible notation for the relativistic wave equation, if
+the Hamilton‘ian units are used as pre- and post factors in his formulas. In this section we
+derive the relativistic wave equation with the bi-quaternion notation used already in
+previous chapters. We start with the momentum law:
+m = m
+
+(4.1)
+
+and with the definition of total energy of a mass
+E≡c
+
+(4.2)
+
+we can derive EINSTEIN‘s formula by using (1.24) with k = 1..3:
+E 2 = m 2 c 4 + c 2 ∑ p k2
+
+(4.3)
+
+k
+
+Until this point we have used a scalar value representing the energy, which for example
+takes a constant value for a resting body. But quantum physics (experiments) have
+shown, that this is not quite correct but that energy is merely an oscillating phenomenon
+and therefore must satisfy a wave equation. Therefore equation (4.3) can be seen as a
+‚static average‘ equation of a collection of many „energy oscillators“. But for a single
+particle the oscillatory behavior of its energy can clearly be observed.
+Equation (4.3) is already in a quadratic form as this is the case also for the differential
+operators of a wave equation. To find the wave equation behind the energy equation, we
+use the established substitutions for the differentials as known in quantum mechanics:
+E→−
+
+where
+
+∂
+ic ∂t
+
+und
+
+pk →
+
+∂
+,
+i ∂x k
+
+(4.4)a, b
+
+is PLANCK‘s constant divided by 2π. Now this differentials must be applied to a
+
+new, unknown function. This is nothing else than the (dimensionless) wave function Ψ.
+This wave function is again a bi-quaternion:
+Ψ = ψ 0 + i ⋅ iψ k
+
+(4.5)
+
+By inserting (4.5) into (4.3) we get directly DIRAC’s relativistic wave equation:
+1 ∂Ψ
+m 2 c2
+− ΔΨ + 2 Ψ = 0
+2
+2
+c ∂t
+
+(4.6)
+
+Particle without external potential fields
+
+DIRAC has solved the energy equation (4.3)
+E = ± c m 2 c 2 + ∑ p 2k
+
+(4.7)
+
+k
+
+by taking the square root with the introduction of 4x4 matrixes. On the other side equation (4.2) offers an other possible derivation without taking a square root, if directly
+taking the quaternion momentum. But the sign of the quaternion momentum should not
+change. This can be achieved with a modification of equation (4.2):
+ ≡ ± c
+
+then it is E =  = ± c 
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+(4.8)
+Page 29
+
+The two possible sign for the energy state in (4.7) and (4.8) has motivated DIRAC to
+postulate the existence of anti-particles – especially the positron. By inserting of the
+substitutions (4.4) into (4.8) another DIRAC equation ca be obtained:
+⎛ ∂Ψ ∂Ψ
+∂Ψ
+1 ∂Ψ ⎞
+i+
+j+
+k+
+⎜
+⎟ − mcΨ = 0 ,
+∂x 3
+c ∂t ⎠
+⎝ ∂x1 ∂x 2
+
+(4.9)
+
+On a first glance this equation differs form the original DIRAC equation because no
+matrixes are used. But the HAMILTON‘ian units can also be written as matrixes (see
+Appendix E). The multiplication of (4.9) with this HAMILTON’ian matrixes gives the
+following equation system:
+⎛ ∂ψ ∂ψ
+∂ψ 0
+∂ψ ⎞
+− mcψ 0 − ⎜ 1 + 2 + 3 ⎟ = 0
+c ∂t
+i ⎝ ∂x1 ∂x 2 ∂x 3 ⎠
+⎛ ∂ψ ∂ψ ∂ψ ⎞
+∂ψ1
+− mcψ1 + ⎜ i 0 − 3 + 2 ⎟ = 0
+c ∂t
+⎝ ∂x1 ∂x 2 ∂x 3 ⎠
+⎛ ∂ψ
+∂ψ ∂ψ ⎞
+∂ψ 2
+− mcψ 2 + ⎜ 3 + i 0 − 1 ⎟ = 0
+∂x 2 ∂x 3 ⎠
+c ∂t
+⎝ ∂x1
+
+,
+
+(4.10)
+
+⎛ ∂ψ
+∂ψ 3
+∂ψ ⎞
+∂ψ
+− mcψ 3 − ⎜ 2 − 1 − i 0 ⎟ = 0
+∂x 3 ⎠
+c ∂t
+⎝ ∂x1 ∂x 2
+
+This system contains four equations for a particle without external fields as originally
+proposed by DIRAC. Now, in an analogue way the equation for a particle within external
+fields can be described.
+Particle within external potential field
+
+The momentum on a charged particle changes with an external potential field. If the
+momentum of an external field on a charged particle q is defined as
+q = −q
+
+(4.11)
+
+E q ≡ c q = −cq 
+
+(4.12)
+
+ q = ∓ cq
+
+(4.13)
+
+ = c ( ± q ∓ q  )
+
+(4.14)
+
+then it follows for its energy
+
+and
+
+The total energy is then
+
+Again the extended DIRAC equation follows with the substitution of energy and momentum to:
+⎞ 1 ∂ ⎪⎫
+⎞ ⎛ ∂
+⎞ ⎛ ∂
+ϕ⎞
+⎪⎧⎛ ∂
+⎛
+− qA1 ⎟ i + ⎜
+− qA 2 ⎟ j + ⎜
+− qA 3 ⎟ k +
+⎨⎜
+⎬ Ψ − ⎜ mc + q ⎟ Ψ = 0
+c⎠
+⎝
+⎪⎩⎝ ∂x1
+⎠ ⎝ ∂x 2
+⎠ ⎝ ∂x 3
+⎠ c ∂t ⎪⎭
+
+(4.15)
+
+Again quaternions can be used instead of matrixes.
+
+Page 30
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+Appendix E: Matrices in quaternion form
+
+According Arthur CAYLEY, complex numbers can be expressed with matrices:
+⎛a⎞
+a + ib = ⎜ ⎟
+⎝b⎠
+
+⎛ 0 −1⎞
+i=⎜
+⎟
+⎝1 0 ⎠
+
+with
+
+(4.16)
+
+Example:
+⎛ 0 −1⎞⎛ 0 −1⎞ ⎛ −1 0 ⎞
+i 2 = ii = ⎜
+⎟⎜
+⎟=⎜
+⎟ = −1
+⎝ 1 0 ⎠⎝ 1 0 ⎠ ⎝ 0 −1⎠
+
+(4.17)
+
+The HAMILTON‘ian units of a quaternion build together with the numbers 1 and –1 a non
+ABEL‘ian group of eighth order. Its first four positive elements are:
+⎛i 0⎞
+i=⎜
+⎟
+⎝ 0 −i ⎠
+
+⎛ 0 1⎞
+j=⎜
+⎟
+⎝ −1 0 ⎠
+
+⎛0 i ⎞
+k =⎜
+⎟
+⎝ i 0⎠
+
+⎛1 0⎞
+1= ⎜
+⎟
+⎝0 1⎠
+
+(4.18)
+
+Replacing the imaginary unit i with the corresponding matrix (4.16) gives:
+⎛ 0 -1 0 0 ⎞
+⎜
+⎟
+1 0 0 0⎟
+i=⎜
+⎜ 0 0 0 1⎟
+⎜⎜
+⎟⎟
+⎝ 0 0 −1 0 ⎠
+
+⎛ 0 0 1
+⎜
+0 0 0
+j=⎜
+⎜ −1 0 0
+⎜⎜
+⎝ 0 −1 0
+
+⎛ 0 0 0 −1⎞
+⎜
+⎟
+0 0 1 0⎟
+k =⎜
+⎜ 0 −1 0 0 ⎟
+⎜⎜
+⎟⎟
+⎝1 0 0 0 ⎠
+
+⎛1
+⎜
+0
+1= ⎜
+⎜0
+⎜⎜
+⎝0
+
+0⎞
+⎟
+1⎟
+0⎟
+⎟
+0 ⎟⎠
+
+0 0 0⎞
+⎟
+1 0 0⎟
+0 1 0⎟
+⎟
+0 0 1 ⎟⎠
+
+(4.19)
+
+The square of this matrixes always return the value –1 as requested by the definition of
+the HAMILTON‘ian unit vectors (1.2).
+
+copyright © (2007) by André Waser; www.andre-waser.ch
+
+View publication stats
+
+Page 31
+
+

@@ -95,7 +95,7 @@ $$
 
 The distance from the speed of light is $5.8\times10^{-4}$, or $0.058\%$.
 
-**The momentum over mass.** $\gamma v=29.27\times0.999417=29.25$. The natural expansion parameter for a
+**The momentum over mass.** $\sinh\theta_{\mathrm{rap}}=29.27\times0.999417=29.25$. The natural expansion parameter for a
 relativistic process, $p/m_\mu$, is $29$, not $10^{-3}$.
 
 **What is small and what is not.** The loop weight is $2.32\times10^{-3}$. The velocity deficit is

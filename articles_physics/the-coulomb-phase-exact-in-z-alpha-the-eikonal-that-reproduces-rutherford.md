@@ -52,7 +52,7 @@ $\chi(b)=2\eta\ln(b_0/b)$ with $\eta=Z\alpha/v$ — the $1/v$ is the definition'
 constant. The logarithm is the Coulomb potential's: a $1/r$ potential has no scale, so its integral can only be
 logarithmic. For the corner's carrier $v\to1$ and $\eta\to Z\alpha$, which is the value quoted in the box; the
 $1/v$ is kept because it is the same ratio the short-wavelength parameter carries,
-$\varepsilon_{\mathrm{ad}}=Z\alpha/(\gamma v)$.
+$\varepsilon_{\mathrm{ad}}=Z\alpha/(\gamma v)=Z\alpha/\sinh\theta_{\mathrm{rap}}$.
 
 **Why only $1/r$.** The phase's Fourier transform is a power, $(b_0/b)^{4i\eta}\to q^{-2-4i\eta}$, only because
 the phase is a single logarithm of $b$. A screened or a Yukawa potential has a phase that is not a pure logarithm,

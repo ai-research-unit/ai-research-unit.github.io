@@ -1,0 +1,1594 @@
+MSQ 46S10, 53C80
+BIQUATERNIONS ALGEBRA AND ITS APPLICATIONS
+BY SOLVING OF SOME THEORETICAL PHYSICS EQUATIONS
+
+arXiv:1302.0523v1 [math-ph] 3 Feb 2013
+
+L.A.Alexeyeva
+Mathematics Institute, Almaty, Kazakhstan
+alexeeva@math.kz
+Biquaternions algebra is complex expansion of quaternions algebra, which was elaborated
+by W.R.Hamilton in the middle of XIX century [1]. It is very useful and very suitable apparatus
+for description of many physical processes. In last decennial these algebras become be actively
+used in research of diﬀerent problems of electrodynamics [2-4], quantum mechanics [5-9], ﬁelds
+theory [10-13] and others.
+This algebra gives possibility to write many well-known systems of diﬀerential equations
+in theoretical physics in form of one biquaternionic equation in bigradiental form. Concept
+bigradient is theoretical generalization of gradient concept, diﬀerential operator which characterizes a direction and intensity of exchange of scalar ﬁeld. By analogy bigradient characterizes
+a direction and intensity of exchange of biquaternionic ﬁelds which are used for description of
+complex scalar-vector physical ﬁelds.
+Here we elaborate the diﬀerential algebra of biquaternions on Minkowski space for construction of generalize solutions of bigradiental biquaternionic equations, which are equivalent to
+the hyperbolic systems of diﬀerential equations of 8 order. We consider biquaternionic wave
+equation (biwave equation) and obtain on the base of Fourie transform its fundamental and
+generalized solutions. Shock waves are researched and conditions on their fronts are determined.
+Invariance of biwave equation for the groups of orthogonal transforms, Lorentz and Poincaré
+transforms are explored and relativistic formulas are constructed.The new scalar equations for
+potentials of bigradiental ﬁelds (KGFSh-equation)) is obtained, which contains Klein-GordonFokk and Shródinger operators, and its generalized solutions are deﬁned. The biquaternionic
+representation of Maxwell and Dirac equations are considered, their fundamental and generalized
+solutions are obtained, which describe nonstationary, harmonic and static scalar-vector electromagnetic ﬁelds, spinors and spinors ﬁelds.
+Properties of superposition of bigradiental operators, which is very easy calculated in biquaternions algebra, and methods of generalized functions theory make the process of solutions
+construction simple and ﬁne, as you’ll see hereinafter.
+1. Biquaternions algebra
+We introduce some notions and indications, which will be used here. Let e1 , e2 , e3 are basis
+vectors of cartesian coordinate system in R3 , e0 = 1 ; F is three dimensional vector with
+complex components: F = F1 e1 + F2 e2 + F3 e3 , Fj , f ∈ C are complex numbers; εjkl is LeavyChivitta pseudotensor, δjk is Kronecker symbol.
+We consider the linear space of hypercomplex numbers (biquaternions) B = {F = f + F } :
+aF + bG = a(f + F ) + b(g + G) = (af + bg) + (aF + bG),
+
+∀a, b ∈ C,
+
+with operation of quaternionic multiplication [1]:
+F ◦ G = (f + F ) ◦ (g + G) = (f g − (F, G)) + (f G + gF + [F, G]).
+1
+
+(1)
+
+Here and hereinafter we designate as (F, G) =
+
+3
+P
+
+Fj Gj the scalar product of vectors F and
+
+j=1
+
+G ; their vector product is [F, G] =
+
+3
+P
+
+εjkl Fj Gk el .
+
+j,k,l=1
+
+Biquaternions algebra is associative:
+
+F ◦ G ◦ H = (F ◦ G) ◦ H = F ◦ (G ◦ H) ,
+
+(2)
+
+< F, G >= F ◦ G − G ◦ F = 2[F, G].
+
+(3)
+
+but not commutative:
+It may be proved on the base of these properties of Leavy-Chivitta pseudotensor and basic
+elements:
+εjkl = εljk = εklj ,
+
+εjkl = −εjlk = −εkjl ; εjkl εmnl = δjm δkn − δjn δkm ,
+
+e0 ◦ e0 = e0 ,
+
+e0 ◦ ej = ej ,
+
+ej ◦ ek = −δjk + εjklel ,
+
+(ej ◦ ek ) ◦ em = −εjkm − δjk em − δkm ej + δmj ek = ej ◦ (ek ◦ em ) ,
+
+j, k, l, m, n = 1, 2, 3,
+
+( over similar indexes in product there are summation from 1 to 3, like to tensor convolution).
+From the properties of commutator (3) it follows
+Jacobi identity
+<< F, G >, H > + << H, F >, G > + << G, H >, F >=
+= 4[ [F, G], H] + 4[ [H, F ], G] + 4[ [G, H], F ] =
+= −4(F (H, G) − G(H, F ) + H(G, F ) − F (G, H) + G(F, H) − H(F, G)) = 0.
+
+I.e. biquaternions algebra is Lie algebra.
+From (3) we see, that the product of two biquaternions is commutative if one of them is a
+scalar or if their vector parts are parallel.
+Some definitions.
+Bq. F− = f − F is called mutual for F = f + F .
+Bq. F̄ = f¯ + F̄ is named complex-conjugate to F ( overline marks the complex conjugate
+number). If F ◦ F̄ = F̄ ◦ F = 1 , then we name F unitary.
+F∗ = f¯ − F̄ is termed conjugate to F. If F∗ = F , then it is selfconjugated.
+Selfconjugated biquaternion has the form: F = f + iF, where f and F are real.
+Scalar product of F1 , F2 is the bilinear operation (F1 , F2 ) = f1 f2 + (F1 , F2 ) .
+Norm of F is nonnegative scalar value
+q
+ q
+ q 2
+¯
+kFk =
+F, F̄ = f · f + F, F̄ = |f | + kF k2 .
+
+(4)
+
+If F is real biquaternion (quaternion) then F∗ = F− and
+kFk2 = F∗ ◦ F = F ◦ F∗ .
+Pseudonorm of F is the value
+q
+ q 2
+¯
+hhFii = f · f − F, F̄ = |f | − kF k2 ,
+2
+
+(5)
+
+RehhFii ≥ 0.
+
+(6)
+
+It’s easy to see, if F is selfconjugated then F̄ = F− and
+F̄ ◦ F = F ◦ F̄ = hhFii2 .
+
+(7)
+
+If F ◦ G = 1 then G is right inverse for F and it is termed as G = F−1 , thereafter F is
+left unverse for G and it is termed as −1 G.
+Simply the equalities are proved:
+(F ◦ G)∗ = G∗ ◦ F∗ ,
+
+(F ◦ G)−1 = G−1 ◦ F−1 .
+
+(8)
+
+Also simply the next lemma and theorem are proved.
+Lemma 1.1. If (F, F) 6= 0 , then both inverse biquaternions exist and they are equal:
+F−1 =−1 F = F− /(F, F).
+
+(9)
+
+If (F, F) = 0 then inverse Bq. does not exist.
+Theorem 1.1. By known F and B biquaternionic linear (bilinear) equations of a kind
+F◦G=B
+
+and G ◦ F = B
+
+have unique solution G = F−1 ◦ B and G = B ◦ F−1 appropriately, if and only if (F, F) 6= 0.
+Proof of this theorem follows from the lemma 1.1.
+If (F, F) = 0 , then existence of the decision depends on B (see [14]).
+We introduce here the very useful Bq.
+Ξ = W + iP =
+
+
+1
+F ◦ F∗ = (|f |2 + kF k2 )/2 + i Im (f F ) + [Re F, Im F ] .
+2
+hhΞii2 = W 2 − kP k2 = Ξ ◦ Ξ− .
+
+Here W и P are real values. It describes the energy-impulse density of scalar-vector ﬁeld in
+problems of theoretical physics.
+2. Lorentz and Poincaré transformations on Minkowski space
+Let consider biquaternions on Minkowski space M = {(τ, x) : τ ∈ R1 , x ∈ R3 } and groups
+of linear transformations on it. We quoternize M by using complex-conjugate Bqs.:
+Z = τ + ix,
+
+Z̄ = Z− = τ − ix,
+
+τ ∈ R1 , x ∈ R3 .
+
+They are selfconjugated: Z = Z∗ , Z̄ = Z̄∗ , and have equal norms and pseudonorms:
+kZk2 = Z̄
+
+2
+
+= τ 2 + kxk2 = (Z, Z̄),
+
+hhZii2 = hhZ̄ii2 = τ 2 − kxk2 = Z ◦ Z̄
+
+and
+Z−1 = Z̄/hhZii2 ,
+
+Z̄−1 = Z/hhZii2 .
+
+Hence on light cone ( |τ | = kxk ) inverse Bq. for Z, Z̄ does not exist.
+Orthogonal transformation. Let consider conjugate Bqs.:
+U(ϕ, e) = cos ϕ + e sin ϕ, U∗ = U− = cos ϕ − e sin ϕ,
+3
+
+kek = 1,
+
+ϕ ∈ R1 .
+
+(10)
+
+It’s easy to see:
+k U k=k U∗ k= 1, U ◦ U∗ = U− ◦ U = 1.
+
+(11)
+
+Lemma 2.1. Conjugate biquaternions U(ϕ, e), U∗ (ϕ, e) , ϕ ∈ R1 , deﬁne the group of
+orthogonal transformation on М, which are orthogonal on vector part of Bq. Z :
+′
+
+′
+
+Z = U ◦ Z ◦ U∗ , Z = U∗ ◦ Z ◦ U.
+This transformation is the rotation of space R3 around vector e through angle 2ϕ .
+Proof. By calculating lemmas formulae we get conservation of scalar part and speciﬁed
+rotating of vector part:
+τ ′ = τ,
+
+x′ = e(e, x) + (x − e(e, x))cos2ϕ + [e, x]sin2ϕ.
+
+Under (10)-(11) the pseudonorm hhZ′ ii2 = U ◦ Z ◦ U∗ ◦ U ◦ Z̄ ◦ U∗ = hhZii2 . Since τ = τ ′ ,
+the norm of vector Z hold true: kZk = kZ ′ k .
+Let consider superposition of two orthogonal transformation:
+
+U1 ◦ U2 = U3 = u3 + U3 = (cos ϕ1 + e1 sin ϕ1 ) ◦ (cos ϕ2 + e2 sin ϕ2 ) =
+= cos ϕ1 cos ϕ2 − (e1 , e2 ) sin ϕ1 sin ϕ2 + e2 sin ϕ2 cos ϕ1 + e1 sin ϕ1 cos ϕ2 +
++[e1 , e2 ] sin ϕ2 sin ϕ2 .
+Since
+−1
+−1
+−
+−
+U−1
+= U−1
+3 = (U1 ◦ U2 )
+2 ◦ U1 = U2 ◦ U1 ,
+
+−
+−
+U∗3 = (U1 ◦ U2 )∗ = U∗2 ◦ U∗1 = U−
+2 ◦ U1 = U3 ,
+
+we get:
+−
+−
+−
+U3 ◦ U−
+3 = (U1 ◦ U2 ) ◦ (U1 ◦ U2 ) = U1 ◦ U2 ◦ U2 ◦ U1 = 1
+
+Hence U3 is also orthogonal transformation:
+U3 = cos ϕ3 + e3 sin ϕ3 ,
+
+ϕ3 = arc(cos u3 ),
+
+e3 =
+
+U3
+kU3 k.
+
+Lemma has been proved.
+Lorentz transformations. Let consider mutual selfconjugated Bgs.
+L(θ, e) = ch θ + ie sh θ, L− = ch θ − ie sh θ,
+
+θ ∈ R1 , kek = 1
+
+(here hyperbolic sine and cosine are used). It’s easy to see that they are unitary:
+L ◦ L− = chθ2 − shθ2 = 1.
+
+(12)
+
+Next lemmas are proved by use of simply calculations [14].
+Lemma 2.2. Lorentz transformation has such biquaternionic representation:
+Z′ = L ◦ Z ◦ L,
+
+Z = L− ◦ Z′ ◦ L− ,
+4
+
+hhZ′ ii2 = hhZii2 .
+
+(13)
+
+Also easy to show that pseudonorm conserves on the associativity and unitarians (12):
+hhZ′ ii2 = L ◦ Z ◦ L ◦ L− ◦ Z̄ ◦ L− = hhZii2 .
+If to enter designations:
+ch2θ = (1 − v 2 )−1/2 ,
+
+sh2θ = v(1 − v 2 )−1/2 ,
+
+|v| < 1,
+
+After calculating we get known formulas for scalar and vector parts of Z′ and Z [13]:
+relativistic formulas
+τ + v(e, x)
+τ′ = √
+,
+1 − v2
+
+(e, x) + vτ
+x′ = (x − e(e, x)) + e √
+,
+1 − v2
+
+(e, x′ ) − vτ ′
+τ ′ − v(e, x)
+√
+, x = (x′ − e(e, x′ )) + e √
+,
+1 − v2
+1 − v2
+It corresponds to motion of coordinates system {X1 , X2 , X3 } in direction of vector е with
+velocity v.
+Superposition of two Lorentz transformations with equal ej possess with group properties:
+τ=
+
+L1 ◦ L2 = L3 = l3 + L3 = (chϕ1 + ieshθ1 ) ◦ (chθ2 + ieshθ2 ) =
+= (chθ1 chθ2 + shθ1 shθ2 ) + ie(shθ2 chθ1 + shθ1 chθ2 ) =
+= ch(θ1 + θ2 ) + esh(θ1 + θ2 )
+But superposition of two Lorentz transformations with nonparallel e1 and e2 does not constitute
+the Lorentz transformation:
+L1 ◦ L2 = L3 = l3 + L3 = (chθ1 + ie1 shθ1 ) ◦ (chθ2 + ie2 shθ2 ) =
+= (chθ1 chθ2 + (e1 , e2 )shθ1 shθ2 ) + i(e2 shθ2 chθ1 + e1 shθ1 chθ2 ) − [e1 , e2 ]shθ2 shθ1
+What see, this Bq. contains real value in vector part.
+Poincaré transformation. Note that
+L(θ, e) = U(−iθ, e).
+Using superpositions of these two transformations we get general form of the transformation,
+which may be named Poincaré transformation.
+Definition. Poincaré transformation on M is the linear transformation of the type:
+′
+
+′
+
+Z = P− ◦ Z ◦ P∗ − ,
+
+Z = P ◦ Z ◦ P∗ ,
+
+P∗ = L∗ ◦ U∗ = cos(ϕ − iθ) − esin(ϕ − iθ),
+
+P = U ◦ L = cos(ϕ + iθ) + esin(ϕ + iθ),
+
+which conserves the pseudonorm: hhZii = hhZ′ ii.
+It’s easy to prove because P ◦ P− = P∗ ◦ P∗ − = 1 . By such transformations light cone
+(τ = kxk) is invariant set as hhZii = hhZ− ii = 0.
+Superposition of two Poincaré transformations with equal ej also possess with group properties.
+It’s easy to show:
+P1 ◦ P2 = L1 ◦ U1 ◦ L2 ◦ U2 = L1 ◦ L2 ◦ U1 ◦ U2 = L3 ◦ U3 = P3 .
+5
+
+But superposition of two Poincaré transformations with nonequal ej doesn’t possess such
+properties.
+3. The space of generalized biquaternions B′ (M)
+We will consider on M the functional space of Bqs. B(M) = {F = f (τ, x) + F (τ, x)} , where
+f is complex function and F is three dimensional vector-function with complex components
+Fj , j = 1, 2, 3 . The partial derivative from Bq. over τ or xj we designate so:
+∂τ F = ∂τ f + ∂τ F,
+
+∂j F =
+
+∂f
+∂F
++
+,
+∂xj
+∂xj
+
+j = 1, 2, 3.
+
+Let introduce two biquaternions spaces, basic one is
+B(M) = {Φ = ϕ(τ, x) + Φ(τ, x)},
+
+ϕ ∈ D(R4 ), Φj ∈ D(R4 ), j = 1, 2, 3,
+
+where D(R4 ) is the space of ﬁnite inﬁnitely diﬀerentiable functions on R4 , and conjugate
+space B′ (M) = {F̂ = fˆ + F̂ } of linear continues functionals on B(M) :
+(F̂, Φ) = (fˆ, ϕ) +
+
+3
+X
+
+(F̂j , Φj ),
+
+j=1
+
+∀Φ ∈ B(M),
+
+which be named the space of generalized biquaternions and we mark such Bq. with cap over it.
+Any regular Bq. F corresponds to the functional, which can be presented in integral form:
+Z
+(F̂, Φ) = (F(τ, x), Φ(τ, x)) dτ dx1 dx2 dx3 , ∀Φ ∈ B(M).
+R4
+
+Bq. is singular if its action on B(M) can not be presented in such form. Example of singular
+Bq. is singular functions from D ′ (R4 ) because D ′ (R4 ) ⊂ B′ (M) . Using them the more complex
+biquaternions may be constructed.
+In particular, in the mathematical physics problems the next singular functions are often
+used as simple layers. There generalization on B̂(M) are generalize Bqs. FδS , which deﬁne
+the functionals of the type:
+Z
+(FδS , Φ) = (F(τ, x), Φ(τ, x))dS, ∀Φ ∈ B(M).
+S
+
+Here is the surface integral on a surface S ⊂ R4 , which dimension may be equal 1,2,3. Deﬁned
+and integrable on S Bq. F we name the density of simple layer as is customary.
+Differentiation. Analogically as in the theory of generalized function [15] using the deﬁnition
+of the partial derivatives of generalized Bq.:
+(∂j F̂, Φ) = −(F̂, ∂j Φ)
+
+for ∀Φ ∈ B(M)
+
+the derivatives of singular Bqs. and the derivatives of more higher order can be constructed.
+From the properties of diﬀerentiation of regular functions with ﬁnite gaps on some 3dimensional surface S ⊂ R4 there is
+∂j F̂ = ∂j F + nj [F]S δS ,
+6
+
+j = τ, 1, 2, 3
+
+(14)
+
+Here ∂j F is classic derivative, n = {nτ , n1 , n2 , n3 } is unit normal to S . In square brackets the
+gap of F on S stands,
+[F(τ, x)]S = lim {F(τ + εnτ , x + εn) − F(τ − εnτ , x − εn)} ,
+ε→+0
+
+(τ, x) ∈ S.
+
+Definition. Bq. F is generalize solution of diﬀerential equation D(∂τ , ∂x )F = G if
+(D F̂, Φ) = (Ĝ, Φ)
+
+for ∀Φ ∈ B(M)
+
+(here D is linear diﬀerential operator). If F̂ is quasi everywhere diﬀerentiable regular function
+F then it is classic solution.
+Convolution of two biquaternions is the bilinear operation:
+A(τ, x) ∗ B(τ, x) = a ∗ b −
+
+3
+X
+
+i,j,l=1
+
+(Aj ∗ Bj ) + (a ∗ Aj ) ej + (b ∗ Bj ) ej + εijl (Ai ∗ Bj ) el ,
+
+where usual convolutions of generalized functions [15] stand in brackets on the right. It’s easy
+to see, here two operations of biquaternionic multiplication and convolution are united.
+In virtue of properties of convolution diﬀerentiation [15] we get the formula for derivative
+of Bqs. convolution:
+∂j (A ∗ B) = (∂j A) ∗ B = A ∗ ∂j B,
+
+∂j = ∂τ , ∂1 , ∂2 , ∂3 .
+
+(15)
+
+It gives possibility to use more convenient form by its calculating .
+Fourier transformation. Generalized Fourier transformation (FTr.) of Ĝ is G̃ which
+satisﬁes the equality:
+e Φ̃) for ∀Φ ∈ B(M).
+(Ĝ, Φ) = (G,
+Here Φ̃ is classic FTr. of Φ :
+
+F[Φ(τ, x)] = Φ̃(ω, ξ) =
+
+Z
+
+Φ(τ, x)exp(iτ ω + i(ξ, x))dτ dx1 dx2 dx3 ,
+
+Φ ∈ B(M),
+
+R4
+
+which always exists in virtue of properties B(M) . If Bq. is regular and has classic FTr. then it
+is also generalized FTr.
+Also it’s easy to prove (similarly in [15]), that
+e
+e
+F[A(τ, x) ∗ B(τ, x)] = A(ω,
+ξ) ◦ B(ω,
+ξ).
+
+(16)
+
+Using properties of FTr. of generalized functions we could get many similar properties of
+Fourier transformation for biquaternions, but we don’t do this here.
+4. Bigradients. Poincaré and Lorentz transformations
+Let consider special cases of diﬀerential operators which are representative for mathematical
+physics equations. But we will analyze them on B′ (M) .
+We introduce operators, named mutual complex gradients:
+∇+ = ∂τ + i∇,
+
+∇− = ∂τ − i∇,
+7
+
+(18)
+
+where ∇ = grad = (∂1 , ∂2 , ∂3 ) . We name them shortly bigradients.
+In the sense of given deﬁnitions their symbols are complex conjugate and selfconjugated:
+− ∗
+(∇ ) = ∇− , (∇+ )∗ = ∇+ . Their action is deﬁned in according to biquaternions algebra
+∇± F = (∂τ ± i∇) ◦ (f + F ) = (∂τ f ∓ i (∇, F )) ± ∂τ F ± i∇f ± i[∇, F ]
+(correspond to signs) or in conventional record
+∇± F = (∂τ f ∓ i div F ) ± ∂τ F ± igrad f ± i rot F.
+It’s easy to test that wave operator (  ) is presented in the form of superposition of mutual
+bigradients:
+∂2
+(19)
+ = 2 − △ = ∇− ◦ ∇+ = ∇+ ◦ ∇− ,
+∂τ
+3
+P
+∂j ∂j is Laplace operator. Using this property, we can construct particular
+where △ =
+j=1
+
+solutions of diﬀerential biquaternionic equations on B′ (M) of a type:
+∇± K(τ, x) = G(τ, x),
+
+(20)
+
+which be named biwave equation. Solutions of this equations be named ± bipotentials of G .
+By Poincaré transformations bigradients and biwave equations transform according consecutive
+aﬃrmations.
+Theorem 4.1. By Poincaré transformations ( Z → Z’ = P ◦ Z ◦ P∗ ) biwave equation
+transforms to biwave equation:
+D′ K′ = G′ ,
+D = ∇± = ∂τ ± i gradx , D′ = P− ◦ D ◦ P = ∂τ ′ ± i gradx′ ,
+(relativistic formulas)
+′
+
+′
+
+K = P− ◦ K ◦ P,
+
+G = P− ◦ G ◦ P.
+
+Proof. See [14] and equalities
+
+
+D′ K′ = P− ◦ D ◦ P ◦ P− ◦ K ◦ P = P− ◦ D ◦ K ◦ P = P− ◦ G ◦ P = G′ .
+Lets go to solving biwave equations.
+
+5. Generalized solutions of biwave equations. Shock waves
+Theorem 5.1. Generalized solution of biwave equation (20) can be presented in the form:
+K̂ = ∇∓ Ĝ ∗ ψ + K0 .
+
+(21)
+
+where ψ(τ, x) is simple layer on light cone τ = kxk :
+ψ = (4π kxk)−1 δ(τ − kxk),
+
+(22)
+
+which is the fundamental solution of wave equation:
+ψ = δ(τ )δ(x).
+8
+
+(23)
+
+Bq. K0 (τ, x) is a solution of homogeneous biwave equation (by Ĝ = 0) . It can be presented as
+K0 = ∇∓ {G0 ∗ ψ0 (τ, x)},
+
+(25)
+
+where ψ0 (τ, x) is the a solution of homogeneous wave equation:
+ψ0 = 0,
+ψ0 (τ, x) =
+
+Z
+
+φ(ξ) exp (i ((ξ, x) ± kξk τ )) dV (ξ),
+
+(26)
+∀φ(ξ) ∈ L1 (R3 ),
+
+(27)
+
+R3
+
+G0 (τ, x) is arbitrary Bq., capable of this convolution with ψ0 , or it can be presented as a sum
+of such type solutions.
+Proof. Using associativity and properties (15), (23) for ﬁrst summand in (21) we get
+
+
+
+
+±
+± ∓
+∇ K̂ = ∇ ∇ Ĝ ∗ ψ =  Ĝ∗ψ = Ĝ∗ψ = Ĝ ∗ δ(τ )δ(x) = Ĝ.
+Last equality in virtue of the property of δ -function [15]. By analogy for the second summand:
+∇± K0 = ∇± ∇∓ {C0 ∗ ψ0 (τ, x)} = {C0 ∗ ψ0 (τ, x)} = {ψ0 (τ, x)} ∗ C0 = 0.
+Inversely, if K0 is the solution of homogeneous biwave equation, then every its components
+is the solution of Eq. (26). Thus and so it can be presented in the form (25) or decomposed in
+sum of forth such bipotentials for every components generated with diﬀerent solutions of Eq.
+(26). In virtue of linearity their sum in (21) is a solution of Eq. (20).
+The form of solutions of wave equation (26), including fundamental one (22), is well known
+[15].
+Fundamental solution of biwave equation we obtain if suppose G = δ(τ )δ(x) . Then
+by use formula (21) we have its presentation:
+Ψ(τ, x) = ∂τ ψ ± i grad ψ.
+It gives possibility to construct solutions of biwave equation in form of the convolution:
+K̂ = Ĝ ∗ Ψ + K0
+for arbitrary right part of Eq.(20), accepting such convolution.
+Shock waves. Let consider generalized solutions of biwave equation. Whereas it is hyperbolic,
+there are solutions which are non diﬀerentiable on characteristic surfaces ( S ) where
+n2τ = knk2
+
+(28)
+
+(nτ , n1 , n2 , n3 ) is unit normal to S in M , n = (n1 , n2 , n3 ), knk2 = n21 + n22 + n23 . This is a
+cone of characteristic normals of wave equation.
+Let deﬁne the conditions on the gaps of derivatives for regular solutions of biwave equation.
+By using formula (14) we get:
+∇+ K̂ = ∇+ K + {nτ [k]S − i (n, [K]S ) + nτ [K]S + in [k]S + i[n, [K]S ]} δS (τ, x) =
+= ∇+ K + (nτ + in) ◦ [K]S δS (τ, x) = 0
+9
+
+Because ∇+ K = 0 then
+nτ [k]S − i (n, [K]S ) = 0,
+
+nτ [K]S + in[k]S + i[n, [K]S ] = 0.
+
+(29)
+
+Such solution is named shock wave. In R3 it has mobile wave front St with normal
+(n1 , n2 , n3 ) , which propagates in virtue (28) with speed
+c=−
+
+nτ
+= 1.
+knk
+
+(30)
+
+This result is formulated in this theorem.
+Theorem 5.2. Shock waves satisfy to the conditions on its fronts :
+[K ]S = im ◦ [K]S ,
+where m = n/knk is a unit wave vector directed along the speed of its expansion in R3 .
+Proof. If to divide (29) per knk subject to (30) , we get
+[k]S = −i (m, [K]S ),
+
+[K]S = i m [k]S + i [m, [K]S ]
+
+(31)
+
+Pass to its biquaternionic record we get the formula of the theorem.
+First equation (31) characterizes longitudinal shock waves.
+If to substitute it to second equation, we get formula for tangent component of vector К to
+wave front:
+[K]S − m(m, [K]S ) = i [m, [K]S ].
+(32))
+They give the connection between gaps of real and imaginary parts of Bq.
+Generalized Kirchhoff formula for biwave equation Now we solve Cauchy problem
+for biwave equation. Let initial condition is given:
+K(0, x) = K0 (x).
+
+(33)
+
+We have to construct the solution of Eq.(20), satisfying to these data.
+b = H(τ )G(τ, x) ,
+We use for this generalized functions method. Let introduce regular functions G
+0
+where H(τ ) is Heaviside function. If K is regular then
+
+Therefore the solution is
+
+b =G
+b + δ(τ )K0 (x).
+∇± K
+
+(34)
+
+K(τ, x) = ∇∓ {H(τ )G ∗ ψ} + G(0, x) ∗ ψ + ∇∓ {K0 (x) ∗ ψ},
+x
+
+x
+
+(35)
+
+b it has integral representation:
+where sign ∗ implies a convolution only over x . For regular G
+x
+
+4πK̂(τ, x) = −∇
+
+∓
+
+
+Z
+
+
+dV (y)
++ τ −1
+G(τ − r, y)
+r
+
+Z
+
+r=τ
+
+r≤τ
+
+10
+
+0
+
+K (y)dS(y)
+
+
+
+
+
+−τ
+
+−1
+
+Z
+
+G(0, y)dS(y).
+
+r=τ
+
+(36)
+
+Here and further r = ky − xk, dV (y) = dy1dy2 dy3 , dS(y) is diﬀerential of spheres surface
+r = τ in point y . This formula is generalization of well known Kirchhoﬀ formula for solution
+of wave equation [15].
+6. Biquaternionic form of Maxwell equations and its modification
+As example of applications of biwave equation theory let consider Maxwell equation for
+electromagnetic ﬁeld. It contains 8 diﬀerential Eqs. (2 vectorial and 2 scalar Eqs.).
+In space of biquaternions it has the form of biwave equation [2,4,16]:
+∇+ A + Θ = 0.
+
+(37)
+
+Biquaternions of intensity A and charge - current Θ of EM-ﬁeld are
+√
+√
+A = 0 + A = ε E(τ, x) + i µ H(τ, x), Θ = iρ(τ, x) + J(τ, x),
+
+(38)
+
+where E is electric ﬁeld intensity, H is magnetic ﬁeld intensity; a density ρ and pulse J
+are denominated with use of density of electric charge ρE and electric current density j E by
+formula:
+√
+√
+√
+ρ = ρE / ε = ε div E, J = µ j E ,
+ε, µ are the constants of electric conduction and magnetic conductivity; τ = ct , t is time,
+√
+c = 1/ εµ is light speed.
+Scalar and vector part of Eq. (37) gives us Hamilton form of Maxwell equations [17,18]:
+ρ = div A,
+
+∂τ A + i rot A + J = 0.
+
+(39)
+
+Real and imaginary part of Eqs.(20) gives us the system of 8 Eqs. of classical form.
+If to take mutual bigradient from Eq.(37), we get charge conservation law in scalar part and
+wave equation for intensities of EM-ﬁeld in vector part:
+∂τ ρ + div J = 0,
+
+A = irot J − gradρ − ∂τ J.
+
+Bq. energy-pulse of A-ﬁeld
+Ξ = W + iP =
+
+1
+A ◦ A∗
+2
+
+(40)
+
+contains energy density of EM-ﬁeld
+W = 0, 5 kAk2 =
+
+
+1
+ε kEk2 + µ kHk2 ,
+2
+
+and Pointing vector
+
+1
+P = [Ā, A] = c−1 E × H.
+2
+Relativistic formulas for Maxwell equations for Poincaré transformation have the form:
+∇+ A′ = Θ′ ,
+
+′
+
+where A = P− ◦ A ◦ P,
+
+′
+
+Θ = P− ◦ Θ ◦ P.
+
+Shock EM-waves. From theorem 5.2 we get conditions on fronts of shock EM-waves:
+[A]S = im ◦ [A]S .
+11
+
+(41)
+
+Its scalar and vector parts be of the form :
+(m, [A]S ) = 0,
+
+[A]S = i[m, [A]S ].
+
+First condition shows that shock EM-waves are transversal. From second condition we have
+√
+√
+√
+√
+ε [E]S = µ [[H]S , m],
+µ [H]S = ε[m, [E]S ].
+Using vectors of electric displacement and magnetic induction
+D = εE,
+
+B = µH,
+
+we state result.
+Theorem 6.1. On the fronts of shock EM-waves the gaps of intensities of EM-ﬁeld satisfy to
+conditions: [E]S = c [[B]S , m], [H]S = c [m, [D]S ]. That is equivalent to conditions: [D]S =
+c−1 [[H]S , m], [B]S = c−1 [m, [E]S ].
+Generalized Kirchhoff formula for Maxwell equation be of the form:
+
+
+Z
+Z
+
+Z
+dV (y)
+0
+−1
+−1
+−
+Θ(0, y)dS(y).
+A (y)dS(y) + τ
++τ
+4πA = ∇
+Θ(τ − r, y)
+
+
+r
+r=τ
+
+r=τ
+
+r≤τ
+
+(42)
+
+Integral representation for E,H can be get from here but they will be composite form.
+Modified Maxwell equations. In Hamilton form of Maxwell Eqs. (34) vector Eq. deﬁnes
+currents, scalar Eq. is deﬁnition of a charge. In bigradient of intensity of EM-ﬁeld the scalar
+part is equal to 0. Corollary of it is law of charge conservation. I.e. Maxwell equations describes
+closed systems of electric charges and currents and generated by them EM-ﬁeld.
+For open system the Maxwell Eqs. must be modiﬁed with use of scalar ﬁeld a(τ, x) in Bq.
+A = a(τ, x) + A(τ, x) . Then from Eq. (32) follows its modiﬁed form:
+∂τ A + i rotA + J = grad a,
+
+ρ = div A − ∂τ a.
+
+(43)
+
+If ρ and J are known this system for determination a and A is closed. Scalar ﬁeld a(τ, x)
+may be called resistance-attraction ﬁeld [11,12].
+Comment. Biquaternionic form of Maxwell equation (32) has deep physical sense: electric
+charges and currents are physical appearance of EM-ﬁeld bigradient, and intensities of EM-ﬁeld
+are the bipotential for its charge-current.
+7. Biquaternionic presentation of Dirac operators and their properties
+Biwave equation (20) cam be written in the matrix form:
+3
+X
+
+±
+
+Dm j bj = gm ,
+
+m, j = 0, 1, 2, 3,
+
+(44)
+
+j=0
+
+±
+where b0 = b, g0 = g, bj = Bj , gj = Gj , j = 1, 2, 3; and Dm
+j are the components of matrix
+±
+D (corresponding to sign), which have the form:
+
+
+
+
+∂τ −i∂1 −i∂2 −i∂3 
+∂τ
+i∂1
+i∂2
+i∂3 
+
+
+
+
+
+
+
+
+
+
+i∂1 ∂τ
+−i∂3 i∂2
+−i∂1 ∂τ
+i∂3 −i∂2
++
+−
+D =D=
+, D = D̄ =
+(45)
+i∂2 i∂3
+∂τ −i∂1 
+−i∂2 −i∂3 ∂τ
+i∂1 
+
+
+
+
+
+
+
+
+
+
+i∂3 −i∂2 i∂1
+∂τ
+−i∂3 i∂2 −i∂1 ∂τ
+
+12
+
+Easy to test that their product (operators superposition) satisfy to relation:
+3
+X
+
+Dm j Djl = δm l ,
+
+j, m, l = 0, 1, 2, 3.
+
+(46)
+
+j=0
+
+We’ll show that matrixes (45) are the diﬀerential matrix operators of Dirac, which possess by
+such properties [13,17]. For this we aﬀord them in matrix form:
+D+ =
+
+3
+X
+
+D j ∂j ,
+
+(47)
+
+j=0
+
+where, as follow from (45), matrixes D j have the components:
+
+
+
+
+
+0
+0
+0
+−i
+0
+0
+−i
+0
+0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+0
+0
+0
+0
+i
+i
+0
+0
+0
+, D3 =
+, D2 =
+D 0 = I, D 1 =
+0
+i 0 0 0 
+0 0 0 i 
+
+
+
+
+
+
+
+
+
+
+
+
+
+i
+0 −i 0 0
+0 0 −i 0
+
+
+0 0 −i 
+
+
+0 −i 0
+i 0 0 
+
+
+0 0 0
+
+here I is unit matrix. As you see, this is 4-dimensional Dirac matrixes, composed from 2dimensional Pauli matrix:
+
+ 
+ 
+ 
+
+1 0
+±i 0
+0 ±i
+0 ±i
+,
+,
+,
+.
+0 1
+0 ∓i
+±i 0
+∓i 0
+Therefore Dirac matrix D ± has biquaternionic presentation ∇± .
+The diﬀerential operators:
++
+D+
+m = ∇ + m,
+
+−
+D−
+m = ∇ +m
+
+constitute biquaternionic presentation of matrix Dirac operators: D ± + mI . By m = 0 it is
+biquaternionic form of Maxwell operator. By this cause biquaternionic equation of form:
+
+±
+D±
+m ∈ C,
+(48)
+m B ≡ ∇ + m ◦ B = F,
+is the biquaternionic presentation of generalized Maxwell-Dirac equation (MD-equation).
+After simply calculation we get this lemma.
+Lemma 7.1.
+−
+−
++
+2
+D+
+m ◦ Dm = Dm ◦ Dm =  + m + 2m∂τ .
+For imaginary m = iρ
+−
+2
+D+
+iρ ◦ Diρ =  − ρ + 2iρ∂τ .
+
+(49)
+
+u + 2m∂τ u + m2 u = f (τ, x)
+
+(50)
+
+It is interesting that right part (49) contains Klein-Gordon-Fokk operator (  − ρ2 ), and
+Sródinger operator ( ∆ + 2iρ∂)τ . By this cause we will name the equation
+
+Klein-Gordon-Fokk-Sródinger equation or shortly KGFSh-equation.
+As you’ll see further, addition of 2m∂τ to KGF-operator essentially simplify construction
+of solutions of Maxwell and Dirac equations and their representation.
+13
+
+8. Generalized solutions of Maxwell-Dirac equation (48).
+KGFSh-equation and scalar potentials
+Using lemma 7.1 and theory of generalized functions it is easy to construct generalized
+solutions of MD-equation(48).
+Theorem 8.1. Generalized solutions of MD-equation (48) have the form:
+0
+B = B 0 + D∓
+m ◦ (ψ∗F) = B + Ψ ∗ F,
+
+(51)
+
+where B0 (τ, x) is a solution of homogeneous equation:
+0
+D±
+m ◦ B = 0,
+
+(52)
+
+Ψ is its fundamental solution:
+Ψ(τ, x) = ∂τ ψ + mψ ± i grad ψ,
+ψ(τ, x) is fundamental solution of KGFSh-equation(50).
+Proof. In virtue of linearity of equation, it is suﬃciently to prove this assertion for the
+second summand in formula (51). If to substitute it to Eq.(48), by use of properties (15) and
+δ -function, we get:
+
+∓
+2
+D±
+m Dm (ψ∗ F) = F ∗ ψ + 2m∂τ ψ + m ψ = F ∗ δ(τ )δ(x) = F.
+Ex facte, whatever solution of Eq. (48) can be presented in form (51).
+Let formulate this theorem for imaginary m = iρ .
+Theorem 8.2. Generalized solutions of MD-equation :
+
+∇± + iρ ◦ B = F
+
+(53)
+
+can be presented in the form:
+
+
+B = B0 + ∇∓ + iρ ◦ (F∗ψ) ,
+
+(54)
+
+ψ − ρ2 ψ + 2iρ ∂τ ψ = δ(τ )δ(x),
+
+(55)
+
+where ψ(τ, x) is fundamental solution of KGFSh-equation:
+
+B0 (τ, x) is a solution of Dirac equation:
+
+∇± + iρ ◦ B0 = 0.
+
+(56)
+
+From these theorems it follows that solutions of KGFSh-equation determine solutions of
+MD-equation.
+Theorem 8.3 Generalized solutions of KGFSh-equation (50) are presented in the form:
+u = f ∗ ψ + u0 , where ψ is its fundamental solutions:
+ψ=
+
+
+1
+a e−mkxk δ(τ − kxk) + (1 − a)δ(τ + kxk)emkxk + ψ0 ,
+4π kxk
+14
+
+∀a ∈ C,
+
+δ(τ ± kxk) is simple ﬁber on light cone kxk = ∓τ , u0 (τ, x) is a solution of homogeneous Eq.,
+which exists only for imaginary m = iρ and
+Z
+−iρτ
+u0 (τ, x) = e
+φ(ξ) exp (i ((ξ, x) ± kξk τ )) dV (ξ), ∀φ(ξ) ∈ L1 (R3 ).
+(57)
+R3
+
+Proof. From equation for fundamental solution:
+ψ + m2 ψ + 2m∂τ ψ = δ(τ )δ(x),
+follows Helmholtz equation:
+
+∆ − k 2 Fτ [ψ] + δ(x) = 0,
+
+(58)
+
+k = iω − m.
+
+fundamental solutions of which are well known:
+Fτ [ψ] =
+
+
+1
+ae(iω−m)kxk + (1 − a)e−(iω−m)kxk ,
+4π kxk
+
+∀a ∈ C.
+
+From here by use of properties of direct and inverse Fourier transformation the ﬁrst formula of
+theorem follows.
+Support of ﬁrst summand is expanding over time sphere of radius τ ( τ > 0 ), and for
+second one it is converging over time sphere of radius |τ | ( τ < 0 ).
+If m is imaginary ( m = iρ ) and support of solution over time is τ > 0 , then
+ψ=
+
+e−iρkxk
+δ(τ − kxk).
+4π kxk
+
+(59)
+
+It’s interesting that here density of simple ﬁber in light cone is fundamental solutions of
+Helmholtz Eq. with wave number ρ .
+Solutions of homogeneous KGFSh-equation. Let consider
+u + m2 u + 2m∂τ u = 0
+which in Fourier transform space satisfy to algebraic Eq.
+
+kξk2 − (ω + im)2 u∗ (ω, ξ) = 0.
+
+(60)
+
+(61)
+
+If Re m 6= 0 , then kξk2 − (ω + im)2 6= 0 by ∀{ξ, ω} ∈ R4 . In this case the equation have only
+trivial solution: u∗ = 0 .
+Provided m = iρ this Eq. has inﬁnitely set of singular solutions of the type:
+
+u∗ (ω, ξ) = φ(ω, ξ)δ kξk2 − (ω − ρ)2 ,
+(62)
+
+where φ(ω, ξ) is a density of simple ﬁber. It is arbitrary given and integrable function on cones
+kξk = |ω − ρ| . By calculating of originals, we get:
+1
+u(τ, x) =
+(2π)4
+
+Z∞
+
+−∞
+
+dω
+
+Z
+
+φ(ω, ξ) exp (−i(ξ, x) − iωτ ) dS(ξ) =
+
+kξk=|ω−ρ|
+
+15
+
+e−iρτ
+=
+(2π)4
+
+Z
+R3
+
+
+φ(ρ + kξk , ξ)e−ikξkτ − φ(ρ − kξk , ξ)eikξkτ exp (−i(ξ, x)) dξ1dξ2 dξ3 .
+
+In virtue of arbitrary φ , we get formula (57). The theorem is proved.
+Harmonic vibrations. Let construct solutions of MD-equation (48) in case of harmonic
+vibration with frequency ω :
+B = B(x)eiωτ ,
+
+F = F(x)eiωτ .
+
+Then we have the equation for complex amplitude of type :
+∇±
+(ω+ρ) B(x) ≡ (ω + ρ + ∇) ◦ B(x) = F(x).
+
+(61)
+
+which be named gradiental. It easy to calculate
+∇(ω) ◦ ∇(−ω) = −(ω 2 + △).
+By using this property it easy to prove the theorem.
+Theorem 8.4. Generalized solutions of gradiental equation (61) can be formulary:
+(ω+ρ)
+B = ∇∓
+,
+ω+ρ (χ∗ F) + Sp
+
+where
+
+ae−ikkxk (a − 1)eikkxk
+χ=−
++
+,
+4π kxk
+4π kxk
+
+k = |ω + ρ| 6= 0,
+
+∀a ∈ C,
+
+(62)
+
+Sp(ω+ρ) = ∇∓
+ω+ρ (χ0 ∗ C(x)) ,
+
+χ0 (x) is a solution of Helmholtz equation with wave number k :
+Z
+p(e) e−ik(e,x) dS(e),
+χ0 (x) =
+kek=1
+
+p(e) is ∀ integrable on unit sphere function, C(x) is ∀ Bq., for which this convolution exists.
+If ω > 0 ﬁrst summand in (62) describes radiated spherical wave, second one – converging
+spherical wave. The wave number k deﬁnes the length of these waves λ = 2π/k , which (for
+positive ρ ) decreases by increasing ρ . But if ρ < 0 then λ in interval {−ω, 0} increases by
+increasing |ρ| and by ρ = −ω spherical waves vanished.
+Statics.This theorem also deﬁnes solutions of static MD-equation (when ω = 0 ) .
+Theorem 8.5. Generalized solutions of static MD-equation can be formulary:
+(ρ)
+B = ∇∓
+ω (χ∗F) + Sp ,
+
+where
+χ=−
+
+ae−ikρxk (a − 1)eikρxk
++
+,
+4π kxk
+4π kxk
+
+Sp(ρ) = ∇∓
+ρ (χ0 ∗ C(x)) ,
+16
+
+∀a ∈ C,
+
+χ0 (x) is a solution of of Helmholtz equation with wave number |ρ| :
+Z
+χ0 (x) =
+p(e) e−i|ρ|(e,x) dS(e),
+kek=1
+
+p(e) is ∀ integrable on unit sphere function, C(x) is ∀ Bq., for which this convolution exists.
+We remark that Bq. C ∈ B′ (M) . For regular B this formulas gives classic solutions of
+MD-equations.
+If ρ = 0 from these two theorems we get solutions of modiﬁed Maxwell equations in cases
+of harmonic vibrations and statics.
+9. Spinors and spinors fields
+In quantum mechanics solutions of Dirac equation:
+
+∇± + iρ ◦ Sp = 0, Reρ = 0.
+
+(63)
+
+are called spinors [13,17,19].
+
+Theorem 9.1. Spinors may be formulary:
+Sp = D∓
+iρ ◦ (ψ0 ∗ C(τ, x)) ,
+
+(64)
+
+where ψ0 is a solution of homogeneous KGFSh-equation, or can be presented as the sum of
+such form solutions, ∀C ∈ B′ (M) for which this convolution exists.
+Proof. By substituting formula (64) into Eq.(63) we get:
+
+
+± ∓
+2
+D±
+m Sp = Dm Dm (ψ0 ∗ C) = ψ0 + 2m∂τ ψ0 + m ψ0 ∗ C = 0,
+
+m = iρ.
+
+Inversely, if spinor (64) is a solution of (63), then
+
+±
+∓
+ + 2m∂τ + m2 ◦ Sp = D∓
+m Dm Sp = Dm 0 = 0.
+
+Therefore scalar part and components of vector part Sp are the solutions of KGFSh-equation
+and Sp may be formulary as the sum of solutions of type (64).
+In particular case, when C = 1 , we have spinor of scalar ψ0 -ﬁeld :
+
+∓
+Ψ∓
+=
+∇
++
+m
+◦ ψ0 = mψ0 + ∂τ ψ0 ∓ i gradψ0 ,
+0
+
+Consequently C-ﬁeld spinors , generated by potential ψ0 , may by formulary:
+Sp± = Ψ±
+0 ∗ C(τ, x).
+
+(65)
+
+Scalar harmonic potentials. Let see formula (57) where there are two plane harmonic
+wave:
+ϕ±
+ξ (τ, x) = exp (i ((ξ, x) − ρτ ± kξk τ )) .
+They also are solutions of homogeneous KGFSh-equation. Wave vector ξ deﬁnes direction
+of wave motion. The length of these waves is equal to λ = 2π/ kξk , their frequencies are
+ω = |ρ ± kξk| , periods T = 2π/ |ρ ± kξk| . In depend of sign, one of them has the supersonic
+17
+
+ρ
+.
+phase speed ( V > 1 ) , other one has the subsonic phase speed ( V < 1 ) , as V = 1 ± kξk
+V → 1 ± 0 by kξk → ∞ , but ω → ∞ . By kξk → |ρ| velocities V → 1; 0 and frequencies
+ω → πρ ; ∞ (corresponding to sign).
+Generated by these waves spinors
+
+±
+∇∓ + iρ ◦ ϕ±
+ξ (τ, x) = ± (i kξk + ξ) ϕξ .
+
+have the form, norm and pseudonorm:
+
+exp (i ((ξ, x) − ρτ ± kξk τ ))
+√
+Sp±
+ξ =
+2
+
+Sp±
+= 1,
+ξ
+
+
+
+ξ
+,
+i+
+kξk
+
+hSp±
+ξ i = 0.
+
+We name them elementary ξ -oriented harmonic spinors. Its energy-impulse is equal to
+± ∗
+Ξ = Sp±
+ξ ◦ (Spξ ) = 1 − i
+
+ξ
+⇒ kΞk = 2,
+kξk
+
+hhΞii = 0.
+
+C -ﬁeld ξ -oriented harmonic spinor is the spinor:
+Cpξ = C(τ, x) ∗ Sp±
+ξ (τ, x).
+
+(66)
+
+From formula (64) it follows that C -ﬁeld harmonic spinors may be formulary as
+Z
+φ(ξ) ∈ L1 (R3 ),
+Cp = C(τ, x) ∗ Sp±
+ξ (τ, x)φ(ξ)dξ1 dξ2 dξ3 ,
+R3
+
+Elementary harmonic (ω + ρ) -spinors are deﬁned as:
+(ω+ρ)
+
+Ψ0
+
+1
+1
+(x, e) = √ (∇ + ω + ρ) ◦ e−ik(e,x) = √ (ω + ρ − ike) e−ik(e,x)
+k 2
+k 2
+
+(68)
+
+It easy to test that
+Ψω+ρ
+0
+
+= 1,
+Ψω+ρ
+0
+
+= 0.
+
+(69)
+(ω+ρ)
+
+Here e is the direction of the spinor, k = |ω + ρ| is its wave number. Energy-impulse of Ψ0
+are equal to
+(ω+ρ)
+(ω+ρ) ∗
+Ξ = Ψ0
+◦ {Ψ0
+} = 1 − i e sign(ω + ρ)
+Theorem 9.1.
+
+G-ﬁeld harmonic spinors can be formulary
+
+Gpω+ρ (x, e) = G(x) ∗ Ψω+ρ
+(x, e)
+0
+or
+ω+ρ
+
+Gp
+
+(x) = G(x) ∗
+
+Z
+
+(e-oriented spinors ﬁeld)
+
+(x, e)dS(e) (nonoriented spinors ﬁeld)
+p(e)Ψω+ρ
+0
+
+kek=1
+
+∀p(e) ∈ L1 ({e ∈ R3 : kek = 1}) .
+
+Static spinors are obtained by ω = 0 .
+18
+
+Conclusion.The solutions of biquaternionic form of Maxwell-Dirac equations are here
+received in class of generalized function. That allows to build the decisions as for regular
+biquaternionic functions, so and at presence of singular sources in its right part. It’s possible to
+use at building of biquaternionic theories of the elementary particles. At calculation of spinors
+ﬁelds, it is possible to ﬂip diﬀerentiation on components C -ﬁeld, when this suitable. C -ﬁeld
+too can be singular generalized function.
+Bigradients, biwave equations and their decisions were used by author earlier for building
+of one models of electro-gravymagnetic ﬁelds and interactions [11,12,20]. It’s possible to ﬁnd
+much other useful applications of the diﬀerential algebra of biquaternions, what is oﬀered to
+interested reader.
+Key words: biquaternion, bigradient, biwave equation, Maxwell-Dirac equations, generalized
+solutions, shock waves, spinors, harmonic spinors, spinors ﬁeld
+References
+1. W.R. Hamilton. On a new Species of Imaginary Quantities connected with a theory of
+Quaternions, Proceedings of the Royal Irish Academy, 2 (Nov 13,1843), 424-434.
+2. J.D. Edmonds Jr.Eight Maxwell equations as one quaternionic, Amer. J. Phys., 46 (1978),
+No. 4, 430
+3. G.L. Shpilker.Hypercomplex solutions of Maxwell equations, Report of USSR Academy
+of Sciences , 272 (1983), № 6, 1359-1363
+4. M. Acevedo M., J. Lopez-Bonilla and M. Sanchez-Meraz. Quaternions, Maxwell Equations
+and Lorentz Transformations, Apeiron, 12 (2005), No. 4 , 371
+5. S.L. Adler. Quaternionic quantum mechanics and quantum ﬁelds, New York: Oxford
+University Press,1995.
+6. P. Rotelli. The Dirac equation on the quaternionic ﬁeld, Mod. Phys. Lett. A 4 (1989),
+933-940 .
+7. A.J. Davies, Quaternionic Dirac equation, Phys. Rev. D 41(1990), 2628-2630 .
+8. D. Finkelstein , J. M. Jauch , S. Schiminovich, D. Speiser. Foundations of quaternion
+quantum mechanics, J. Math. Phys., 3(1992), 207-220 .
+9. S. De Leo, W. A. Rodrigues Jr. Quaternionic electron theory: geometry, algebra and
+Dirac’s spinors, Int. J. Theor. Phys., 37(1998), 1707-1720 .
+10. V.V. Kassandrov. Biquaternion electrodynamics and Weyl-Cartan geometry of spacetime, Gravitation and cosmology, 1 (1995), 3, 216-222.
+11. L.A.Alexeyeva. Equations of interaction of A-ﬁelds and Newton laws, Intelligence of
+National Academy of Sciences of Rep.Kazakhstan, Physical and mathematical series , No.3
+(2004), 45-53.
+12. V. V. Kravchenko. On force-free magnetic ﬁelds: quaternionic approach. Mathematical
+Methods in the Applied Sciences, 2005, v. 28, No. 4, 379-386.
+13. N.V.Bogoljubov, A.A.Logunov, A.A.Oksak, I.T.Todorov. General principles to quantum
+theory of the ﬁeld. Moscow:Science, 1987. 616 p.
+14. L.A.Alexeyeva.Diﬀerential algebra of biquaternions. 1. Lorentz transformations, Mathematical journal, 10 (2010),No.1, 33-41.
+15. V.S.Vladimirov. Generalized functions in mathematical physics, Moscow:Science, 1976,
+512 p.
+16. L.A.Alexeyeva. Quaternions of Hamilton form of Maxwell equations, Mathematical
+journal, 3(2003), No.4,20-24.
+19
+
+17. A.I.Ahiezer, D.B.Berestezkij. Quantum electrodynamics, Moscow:Science, 1981. 320 p.
+18. L.A.Alexeyeva. Hamilton form of Maxwell equations and its generalized solutions, Diﬀerential
+equations,39 (2003), No.6, 769-776.
+19. Mathematical encyclopedia, Moscow:Science,2 (1982).
+20 Alexeyeva L.A. Newton’s laws for a biquaternionic model of the electro-gravimagnetic
+ﬁelds, charges, currents, and their interactions, Ashdin publishing. Journal of Physical Mathematics.
+2009. Vol.1. Article ID S090604
+Paper was submitted —————- 2011 г.
+Alexeyeva Luydmila Alexeyevna,
+Professor, Doctor of physical and mathematical sciences,
+Head of Waves dynamics laboratory,
+Institute of Mathematics,
+Ministry of Education and Sciences,
+Kazakhstan.
+Address: Pushkin str. 125, Almaty, Kazakhstan, 050010
+Telephone +77773381814
+E-mail: alexeeva@math.kz, alexeeva47@mail.ru
+
+20
+
+

@@ -11,8 +11,8 @@ The discrete Thomas–Wigner rotation is already in the corpus: the product of t
 
 **What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the pairing formula are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here; no object of the informational sector arises below, so the trace reading is recorded and not used. The four-velocity $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ and $\gamma=(1-\vec v^{2})^{-1/2}$, the four-momentum $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p_\Phi$, and the four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau \in \mathbb{B}_{\Phi}$. The boost biquaternion
 $$
-\tilde U_{\vec v_b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u,
-\qquad \tanh\theta_{\mathrm{bst}}=v_b,
+\tilde U_{\vec v_b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u,
+\qquad \tanh\theta_{\mathrm{rap}}=v_b,
 $$
 which is Hermitian, lies in $\mathbb{B}_{\Psi}$, and has unit norm. Throughout, $c=1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ the vacuum value; $\vec v$ is the particle velocity, $\vec a=c\,d\vec v/dr'_t$ its lab acceleration, and $\vec u$ is a unit direction. The clock is the material length $r'_t=c\,t'$, so a step of the clock is $dt'=dr'_t/c$; every rate below is $c$ times a derivative in $r'_t$. Components are taken in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$.
 
@@ -22,7 +22,7 @@ which is Hermitian, lies in $\mathbb{B}_{\Psi}$, and has unit norm. Throughout, 
 
 ## Problem 1: The Rotor Between Two Neighbouring Rest Frames
 
-**Statement.** Let a particle have lab velocity $\vec v(r'_t)$ and let $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm{rap}}$, with $\tanh\theta_{\mathrm{bst}}=v$, be its lab-to-rest boost rotor.
+**Statement.** Let a particle have lab velocity $\vec v(r'_t)$ and let $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\tanh\theta_{\mathrm{rap}}=v$, be its lab-to-rest boost rotor.
 
 **(a)** Show that the rest frame one clock step later, at $t'+dr'_t/c$, is related to the rest frame at $t'=r'_t/c$ by the rotor
 $$
@@ -58,8 +58,8 @@ which is (1). The direction matters: $\tilde U_{\vec v}^{-1}=\tilde U_{\vec v}^{
 **(c)** Write (1) as a product in the order written, $\tilde U_{\mathrm{int}}=\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$, with $\tilde U_{\mathrm{lor},1}=\tilde U_{\vec v+d\vec v}$ the first factor and $\tilde U_{\mathrm{lor},2}=\tilde U_{\vec v}^{\natural}=\tilde U_{-\vec v}$ the second. Let $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_{\mathrm{rap}}$ be their directions and $\theta_{\mathrm{rap},1},\theta_{\mathrm{rap},2}$ their rapidities, $\tanh\theta_{\mathrm{rap},1}=|\vec v+d\vec v|/c$, $\tanh\theta_{\mathrm{rap},2}=v$. The parent's boxed result for the product $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ of two boost rotors then applies with the rotation angle $\theta_W$ of $\tilde{u}$ given by
 $$
 \tan\frac{\theta_W}{2}
-=\frac{\sinh\frac{\theta_{\mathrm{bst},1}}{2}\,\sinh\frac{\theta_{\mathrm{bst},2}}{2}\,\sin\theta_{\mathrm{btw}}}
-{\cosh\frac{\theta_{\mathrm{bst},1}}{2}\,\cosh\frac{\theta_{\mathrm{bst},2}}{2}+\sinh\frac{\theta_{\mathrm{bst},1}}{2}\,\sinh\frac{\theta_{\mathrm{bst},2}}{2}\,\cos\theta_{\mathrm{btw}}},
+=\frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\,\sinh\frac{\theta_{\mathrm{rap},2}}{2}\,\sin\theta_{\mathrm{btw}}}
+{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\,\cosh\frac{\theta_{\mathrm{rap},2}}{2}+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\,\sinh\frac{\theta_{\mathrm{rap},2}}{2}\,\cos\theta_{\mathrm{btw}}},
 \tag{4}
 $$
 where $\theta_{\mathrm{btw}}$ is the angle between $\vec u_x$ and $\vec u_y$, i.e. between $\vec u_{\vec v+d\vec v}$ and $-\vec u_{\mathrm{rap}}$. The axis is the parent's: for the product written in this order it is $-\vec u_{\vec u_x\times\vec u_y}$. This form of the answer is exact for the finite step $dr'_t$ of the clock; the next problem takes the limit.
@@ -106,25 +106,25 @@ The perpendicular part of the acceleration does not change the speed and hence d
 
 *The numerator of (4).* To first order,
 $$
-\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\sin\theta_{\mathrm{btw}}
-=\left[\sinh\frac{\theta_{\mathrm{bst}}}{2}+\frac12\cosh\frac{\theta_{\mathrm{bst}}}{2}\,d\theta_{\mathrm{rap}}\right]\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}
-=\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta_{\mathrm{btw}}
+=\left[\sinh\frac{\theta_{\mathrm{rap}}}{2}+\frac12\cosh\frac{\theta_{\mathrm{rap}}}{2}\,d\theta_{\mathrm{rap}}\right]\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}
+=\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
 \tag{10}
 $$
 because the $d\theta_{\mathrm{rap}}$ term multiplies the already first-order $\theta_{\mathrm{dfl}}$.
 
-*The denominator of (4).* To zeroth order, $\cosh^2\frac{\theta_{\mathrm{bst}}}{2}-\sinh^2\frac{\theta_{\mathrm{bst}}}{2}=1$. The first-order $d\theta_{\mathrm{rap}}$ terms cancel between the two products,
+*The denominator of (4).* To zeroth order, $\cosh^2\frac{\theta_{\mathrm{rap}}}{2}-\sinh^2\frac{\theta_{\mathrm{rap}}}{2}=1$. The first-order $d\theta_{\mathrm{rap}}$ terms cancel between the two products,
 $$
-\cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2}
-=\cosh^2\frac{\theta_{\mathrm{bst}}}{2}+\frac12\cosh\frac{\theta_{\mathrm{bst}}}{2}\sinh\frac{\theta_{\mathrm{bst}}}{2}\,d\theta_{\mathrm{rap}}+O(d{r'_{t}}^2),
+\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2}
+=\cosh^2\frac{\theta_{\mathrm{rap}}}{2}+\frac12\cosh\frac{\theta_{\mathrm{rap}}}{2}\sinh\frac{\theta_{\mathrm{rap}}}{2}\,d\theta_{\mathrm{rap}}+O(d{r'_{t}}^2),
 $$
 $$
-\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}
-=\sinh^2\frac{\theta_{\mathrm{bst}}}{2}+\frac12\sinh\frac{\theta_{\mathrm{bst}}}{2}\cosh\frac{\theta_{\mathrm{bst}}}{2}\,d\theta_{\mathrm{rap}}+O(d{r'_{t}}^2),
+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}
+=\sinh^2\frac{\theta_{\mathrm{rap}}}{2}+\frac12\sinh\frac{\theta_{\mathrm{rap}}}{2}\cosh\frac{\theta_{\mathrm{rap}}}{2}\,d\theta_{\mathrm{rap}}+O(d{r'_{t}}^2),
 $$
 and multiplying the second by $\cos\theta_{\mathrm{btw}}=-1+O(d{r'_{t}}^2)$ gives
 $$
-\cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2}+\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\cos\theta_{\mathrm{btw}}
+\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2}+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta_{\mathrm{btw}}
 =1+O(d{r'_{t}}^2).
 \tag{11}
 $$
@@ -132,11 +132,11 @@ The two $d\theta_{\mathrm{rap}}$ terms cancel exactly; the residual $O(d{r'_{t}}
 
 *The angle.* Combining (10) and (11),
 $$
-\tan\frac{\theta_W}{2}=\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2)
+\tan\frac{\theta_W}{2}=\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2)
 \ \Longrightarrow\
-\theta_W=2\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2)=(\cosh\theta_{\mathrm{rap}}-1)\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
+\theta_W=2\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2)=(\cosh\theta_{\mathrm{rap}}-1)\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
 $$
-where $2\sinh^2(\theta_{\mathrm{bst}}/2)=\cosh\theta_{\mathrm{rap}}-1$. With $\cosh\theta_{\mathrm{rap}}=\gamma$ and (7),
+where $2\sinh^2(\theta_{\mathrm{rap}}/2)=\cosh\theta_{\mathrm{rap}}-1$. With $\cosh\theta_{\mathrm{rap}}=\gamma$ and (7),
 $$
 \theta_W=(\gamma-1)\,\frac{|\vec a_\perp|}{v}\,\frac{dr'_t}{c}+O\!\left(\frac{d{r'_{t}}^{2}}{c^{2}}\right).
 \tag{12}
@@ -201,8 +201,8 @@ $$
 $$
 Directly from the parent's formula: here $d\vec v=a\,(dr'_t/c)\,\vec e_y$, $\theta_{\mathrm{rap},1}=\theta_{\mathrm{rap},2}=\theta_{\mathrm{rap}}+O(d{r'_{t}}^2)$ (the acceleration is perpendicular to $\vec v$, so $d\theta_{\mathrm{rap}}=0$ by (9)), $\theta_{\mathrm{dfl}}=a\,dr'_t/(c\,v)$, and $\theta_{\mathrm{btw}}=\pi-\theta_{\mathrm{dfl}}$. Then (4) collapses to
 $$
-\tan\frac{\theta_W}{2}=\frac{\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\sin\theta_{\mathrm{dfl}}}{\cosh^2\frac{\theta_{\mathrm{bst}}}{2}-\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\cos\theta_{\mathrm{dfl}}}
-=\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
+\tan\frac{\theta_W}{2}=\frac{\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\sin\theta_{\mathrm{dfl}}}{\cosh^2\frac{\theta_{\mathrm{rap}}}{2}-\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\cos\theta_{\mathrm{dfl}}}
+=\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
 $$
 and the parent's axis rule places the rotation along $-(\vec u_x\times\vec u_y)$: in the basis used, $\vec u_x=\vec u_{\vec v+d\vec v}=\vec e_x+\frac{a\,dr'_t}{c\,v}\vec e_y$ is the direction of the first factor $\tilde U_{\vec v+d\vec v}$, $\vec u_y=-\vec u_{\mathrm{rap}}=-\vec e_x$ that of the second factor $\tilde U_{\vec v}^{\natural}$, and
 $$
@@ -306,7 +306,7 @@ along $\vec a\times\vec v$, and the non-relativistic limit $\vec\omega_T\approx\
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau$ | Four-force, in $\mathbb{B}_{\Phi}$ |
 | $\gamma=(1-\vec v^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor, read from the rapidity |
 | $\theta_{\mathrm{rap}}$, $\tanh\theta_{\mathrm{rap}}=v$ | Rapidity; $v=\lvert\vec v\rvert$, $\vec u_{\mathrm{rap}}=\vec v/v$ |
-| $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm{rap}}$ | Lab-to-rest boost rotor, Hermitian, in $\mathbb{B}_{\Psi}$ |
+| $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$ | Lab-to-rest boost rotor, Hermitian, in $\mathbb{B}_{\Psi}$ |
 | $\vec a=c\,d\vec v/dr'_t$, $\vec a_\perp$ | Lab acceleration; its part perpendicular to $\vec v$ |
 | $\tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\tilde U_{\vec v}^{-1}$ | Rotor between neighbouring rest frames |
 | $\tilde U_{\Psi,\mathrm b}$, $\tilde{u}$ | Boost and rotation factors of $\tilde U_{\mathrm{int}}=\tilde U_{\Psi,\mathrm b}\tilde{u}$ |

@@ -1,6 +1,6 @@
-# __$\varepsilon_{\mathrm{ad}}$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number__
+# __$\varepsilon_{\mathrm{ad}}$ Is $1/\sinh\theta_{\mathrm{rap}}$: The Corner That Prints Another Corner's Number__
 
-**In the parameter.** $\varepsilon_{\mathrm{ad}}=m/p=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$: the corner is the rapidity's own edge, $\theta_{\mathrm{rap}}\to\infty$, so the article's subject is the statement that the adiabatic ratio is the reciprocal of $\sinh$ of the boost angle and that a massless mode has no finite angle to divide by.
+**In the parameter.** $\varepsilon_{\mathrm{ad}}=m/p=1/\sinh\theta_{\mathrm{rap}}=\operatorname{csch}\theta_{\mathrm{rap}}$: the corner is the rapidity's own edge, $\theta_{\mathrm{rap}}\to\infty$, so the article's subject is the statement that the adiabatic ratio is the reciprocal of $\sinh$ of the boost angle and that a massless mode has no finite angle to divide by.
 
 ----> <a href="../articles_physics_simplified/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -15,7 +15,7 @@ prints. What does $\varepsilon_{\mathrm{ad}}\to0$ print, and is it a number the 
 
 **The claim.** On the sixteen scalars the adiabatic ratio is a ratio of two lengths, and only one of them belongs to
 the field. The Compton wavelength is fixed by the mass; the second length is the mode's own, fixed by its momentum.
-Their ratio is $m/p$, which is $1/(\gamma\beta)$, which is the reciprocal of the velocity coordinate. So the
+Their ratio is $m/p$, which is $1/\sinh\theta_{\mathrm{rap}}$, which is the reciprocal of the velocity coordinate. So the
 short-wavelength corner and the velocity ratio are not two coordinates. They are one coordinate on the only field
 that has a length. The corner is not empty — it keeps the eikonal phase and the amplitude transport — but its small
 parameter is borrowed, and the spin it is accused of losing was never available to lose.
@@ -24,7 +24,7 @@ parameter is borrowed, and the spin it is accused of losing was never available 
 
 $$
 \boxed{\;\varepsilon_{\mathrm{ad}}=\frac{\lambda}{\bar\lambda_C}=\frac{\lambda\,|\partial^{2}S|}{|\partial S|^{2}}
-=\frac{m}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
+=\frac{m}{p}=\frac{1}{\sinh\theta_{\mathrm{rap}}}\quad\text{on the sixteen scalars},\qquad
 \bar\lambda_C=1.23\times10^{14}\ \text{at }M_{\mathrm{VR}}\;}
 $$
 
@@ -50,7 +50,7 @@ Two coordinates are on the table.
 - The **adiabatic ratio** $\varepsilon_{\mathrm{ad}}=\lambda\,|\partial^{2}S|/|\partial S|^{2}=\lambda/L$ compares the mode's
   wavelength $\lambda$ with the length $L$ over which the amplitude varies. It is the short-wavelength corner's
   coordinate, and the corner is good when it is small.
-- The **velocity ratio** $\beta=v$ is the mode's speed as a fraction of the unit speed. It is the non-relativistic
+- The **velocity ratio** $\tanh\theta_{\mathrm{rap}}=v$ is the mode's speed as a fraction of the unit speed. It is the non-relativistic
   corner's coordinate, and that corner is good when it is small.
 
 They are not obviously the same number. One is a ratio of lengths; the other is a ratio of speeds. The claim is that
@@ -105,12 +105,12 @@ The first equality is the corner's definition with the variation scale set by th
 only length the field supplies. The second is the de Broglie relation written in the corpus's reduced units. The
 third is the definition of the Compton wavelength. The three together give the middle expression in the box.
 
-**Why $m/p$ is $1/(\gamma\beta)$.** The momentum of a particle of mass $m$ at speed $v=\beta$ is
-$p=\gamma mv=\gamma m\beta$, so $p/m=\gamma\beta$ and its reciprocal is $m/p=1/(\gamma\beta)$. The identity is
+**Why $m/p$ is $1/\sinh\theta_{\mathrm{rap}}$.** The momentum of a particle of mass $m$ at speed $v=\tanh\theta_{\mathrm{rap}}$ is
+$p=\cosh\theta_{\mathrm{rap}} mv=\cosh\theta_{\mathrm{rap}} m\tanh\theta_{\mathrm{rap}}$, so $p/m=\sinh\theta_{\mathrm{rap}}$ and its reciprocal is $m/p=1/\sinh\theta_{\mathrm{rap}}$. The identity is
 not an approximation and holds at every speed.
 
-**The direction of the limit.** $\varepsilon_{\mathrm{ad}}\to0$ is $p\to\infty$, which is $\beta\to1$: the short-wavelength corner
-is the ultra-relativistic end. The velocity corner $v\to0$ is $\beta\to0$, which is $\varepsilon_{\mathrm{ad}}\to\infty$: the
+**The direction of the limit.** $\varepsilon_{\mathrm{ad}}\to0$ is $p\to\infty$, which is $\tanh\theta_{\mathrm{rap}}\to1$: the short-wavelength corner
+is the ultra-relativistic end. The velocity corner $v\to0$ is $\tanh\theta_{\mathrm{rap}}\to0$, which is $\varepsilon_{\mathrm{ad}}\to\infty$: the
 opposite end of the same coordinate. This is the sense in which the corner prints the velocity ratio *backwards*.
 The two corners are good at opposite speeds, and a reader who quotes both as independent errors has counted one
 number twice.
@@ -122,10 +122,10 @@ $\varepsilon_{\mathrm{ad}}$, and the definition is what the table above uses.
 
 ## The Values
 
-The ratio depends on $\beta$ and on nothing else — no mass, no scale, no coupling. That is the whole content of the
+The ratio depends on $\tanh\theta_{\mathrm{rap}}$ and on nothing else — no mass, no scale, no coupling. That is the whole content of the
 word *duplicate*.
 
-| $\beta=v$ | $\gamma$ | $\gamma\beta$ | $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ | regime |
+| $\tanh\theta_{\mathrm{rap}}=v$ | $\cosh\theta_{\mathrm{rap}}$ | $\sinh\theta_{\mathrm{rap}}$ | $\varepsilon_{\mathrm{ad}}=1/\sinh\theta_{\mathrm{rap}}$ | regime |
 |---|---|---|---|---|
 | $0.01$ | $1.00005$ | $0.0100$ | $99.995$ | non-relativistic: corner useless |
 | $0.5$ | $1.1547$ | $0.5774$ | $1.732$ | neither corner applies |
@@ -134,8 +134,8 @@ word *duplicate*.
 | $0.99999$ | $223.6$ | $223.6$ | $4.5\times10^{-3}$ | corner good to $2\times10^{-5}$ |
 
 The error the corner makes is the next order, $\varepsilon_{\mathrm{ad}}^{2}$, because the term it drops is the amplitude's second
-derivative. At $\beta=0.99$ that is $2.0\%$; at $\beta=0.99999$ it is $2\times10^{-5}$. The table is the corner's
-whole numerical content, and every entry is a function of $\beta$ alone.
+derivative. At $\tanh\theta_{\mathrm{rap}}=0.99$ that is $2.0\%$; at $\tanh\theta_{\mathrm{rap}}=0.99999$ it is $2\times10^{-5}$. The table is the corner's
+whole numerical content, and every entry is a function of $\tanh\theta_{\mathrm{rap}}$ alone.
 
 **What the table does not contain.** It does not contain $\mu_\Xi$, because the mass cancels between the two lengths.
 It does not contain $M_{\mathrm{VR}}$, because the ratio is scale-free. It does not contain $\alpha_4$, because the
@@ -144,9 +144,9 @@ coordinate.
 
 ## The Corner Prints Another Corner's Number
 
-The velocity coordinate of the phase is $\beta$, and the non-relativistic corner is $\beta\to0$. The adiabatic
-coordinate is $1/(\gamma\beta)$, which is a monotone function of $\beta$ on $\beta\in(0,1)$: it falls from infinity
-at $\beta=0$ to zero at $\beta=1$. So the map $\beta\mapsto\varepsilon_{\mathrm{ad}}$ is a reparametrisation of one interval, not a
+The velocity coordinate of the phase is $\tanh\theta_{\mathrm{rap}}$, and the non-relativistic corner is $\tanh\theta_{\mathrm{rap}}\to0$. The adiabatic
+coordinate is $1/\sinh\theta_{\mathrm{rap}}$, which is a monotone function of $\tanh\theta_{\mathrm{rap}}$ on $\tanh\theta_{\mathrm{rap}}\in(0,1)$: it falls from infinity
+at $\tanh\theta_{\mathrm{rap}}=0$ to zero at $\tanh\theta_{\mathrm{rap}}=1$. So the map $\tanh\theta_{\mathrm{rap}}\mapsto\varepsilon_{\mathrm{ad}}$ is a reparametrisation of one interval, not a
 second interval.
 
 **What that costs the corner.** It costs the corner its claim to be a *new* small parameter. The corpus's budget of
@@ -155,7 +155,7 @@ which is the velocity expansion's remainder in another variable.
 
 **What it does not cost.** The corner still has products the velocity expansion does not have: the eikonal equation
 $(\partial S)^{2}=V'(A)/A$, the transport equation $\partial\cdot(A^{2}\partial S)=0$, and the phase
-$\chi=-2\pi\,v\int V\,dz$. Those are the short-wavelength limit's content, and they are not a restatement of $\beta$. The
+$\chi=-2\pi\,v\int V\,dz$. Those are the short-wavelength limit's content, and they are not a restatement of $\tanh\theta_{\mathrm{rap}}$. The
 corner is redundant in its *parameter* and productive in its *output*, and the two statements are compatible.
 
 **Why the phase has no second adiabatic ratio.** A second ratio would need a second scale. The phase has one mass
@@ -195,15 +195,15 @@ owns.
 
 ## The Corner's Edge Is the Momentum $p=m$
 
-The map $\beta\mapsto\varepsilon_{\mathrm{ad}}$ is monotone, so the corner has exactly one edge: the velocity at which
+The map $\tanh\theta_{\mathrm{rap}}\mapsto\varepsilon_{\mathrm{ad}}$ is monotone, so the corner has exactly one edge: the velocity at which
 $\varepsilon_{\mathrm{ad}}=1$.
 
-**Where it falls.** $\varepsilon_{\mathrm{ad}}=1$ means $\gamma\beta=1$, which is
-$\beta/\sqrt{1-\beta^{2}}=1$, which is $\beta^{2}=1-\beta^{2}$, which is $\beta=1/\sqrt{2}=0.7071$. At that velocity
-$\gamma=\sqrt{2}$ and $p=m$, and since $\lambda$ is the reduced de Broglie length $1/(2\pi p)$, the edge is exactly the
+**Where it falls.** $\varepsilon_{\mathrm{ad}}=1$ means $\sinh\theta_{\mathrm{rap}}=1$, which is
+$\tanh\theta_{\mathrm{rap}}/1/\cosh\theta_{\mathrm{rap}}=1$, which is $\tanh^{2}\theta_{\mathrm{rap}}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$, which is $\tanh\theta_{\mathrm{rap}}=1/\sqrt{2}=0.7071$. At that velocity
+$\cosh\theta_{\mathrm{rap}}=\sqrt{2}$ and $p=m$, and since $\lambda$ is the reduced de Broglie length $1/(2\pi p)$, the edge is exactly the
 statement $\lambda=\bar\lambda_C$.
 
-| $\beta$ | $\gamma\beta$ | $\varepsilon_{\mathrm{ad}}$ | $\varepsilon_{\mathrm{ad}}^{2}$ | which side of the edge |
+| $\tanh\theta_{\mathrm{rap}}$ | $\sinh\theta_{\mathrm{rap}}$ | $\varepsilon_{\mathrm{ad}}$ | $\varepsilon_{\mathrm{ad}}^{2}$ | which side of the edge |
 |---|---|---|---|---|
 | $0.5$ | $0.577$ | $1.73$ | $3.0$ | long wavelength: corner fails |
 | $0.7071$ | $1.000$ | $1.00$ | $1.0$ | the edge itself |
@@ -212,14 +212,14 @@ statement $\lambda=\bar\lambda_C$.
 
 **Why the edge is a momentum and not a velocity.** The phase has one length, $\bar\lambda_C=1/(2\pi\mu_\Xi)$, and one
 dynamical scale, the momentum. The condition "the wavelength is short compared with the only length available" is
-$p\gg m$, and it is a condition on momentum. That it can be rewritten as $\beta>1/\sqrt{2}$ is the article's subject:
+$p\gg m$, and it is a condition on momentum. That it can be rewritten as $\tanh\theta_{\mathrm{rap}}>1/\sqrt{2}$ is the article's subject:
 the momentum condition and a velocity condition are the same condition because the mass is the only conversion
 factor.
 
 **What the edge says about the corner's name.** The corner is called *short-wavelength*, and on the phase's content
 short wavelength means relativistic. So the corner is not a non-relativistic limit in disguise; it is the opposite.
-The velocity corner $\beta\to0$ and the adiabatic corner $\varepsilon_{\mathrm{ad}}\to0$ are the two *ends* of the interval
-$\beta\in(0,1)$, and a reader who expects the adiabatic corner to be the slow one has the arrow reversed.
+The velocity corner $\tanh\theta_{\mathrm{rap}}\to0$ and the adiabatic corner $\varepsilon_{\mathrm{ad}}\to0$ are the two *ends* of the interval
+$\tanh\theta_{\mathrm{rap}}\in(0,1)$, and a reader who expects the adiabatic corner to be the slow one has the arrow reversed.
 
 **The one place the two are easy to conflate.** Both are called "the classical limit" in different articles, and both
 are limits of the same expansion parameter's reciprocal. On the phase's scalars they are the two ends of one
@@ -233,13 +233,13 @@ corpus has not drawn.
 **The two eigenvalues, one ratio.** The sixteen scalars sit at $\mu_\Xi$ fifteen times and at $\mu_\Xi+4\mu_s$ once.
 Their Compton wavelengths differ. Their adiabatic ratios do not:
 
-| scalar direction | multiplicity | $\bar\lambda_C$ | $\varepsilon_{\mathrm{ad}}$ at $\beta=0.9$ |
+| scalar direction | multiplicity | $\bar\lambda_C$ | $\varepsilon_{\mathrm{ad}}$ at $\tanh\theta_{\mathrm{rap}}=0.9$ |
 |---|---|---|---|
 | traceless, $\mu_\Xi$ | $15$ | $1/(2\pi\mu_\Xi)$ | $0.484$ |
 | trace, $\mu_\Xi+4\mu_s$ | $1$ | $1/(2\pi(\mu_\Xi+4\mu_s))$ | $0.484$ |
 
 **What that means for the two-threshold row.** The decoupling limit of that row is run by $E/\mu_\Xi$, which is
-sensitive to which eigenvalue is being crossed. The adiabatic corner is run by $1/(\gamma\beta)$, which is not. So the
+sensitive to which eigenvalue is being crossed. The adiabatic corner is run by $1/\sinh\theta_{\mathrm{rap}}$, which is not. So the
 adiabatic corner cannot resolve the two thresholds: it assigns the same small parameter to all sixteen scalars and
 therefore cannot say which of them has been integrated out. That is not a defect of the corner; it is the reason the
 decoupling article needs a different ratio, and the difference between the two ratios is the difference between a
@@ -268,7 +268,7 @@ a dynamical equation for the amplitude.
 of the phase; it shifts $S$ and leaves $|A|^{2}$ unchanged. So the first correction to what an interference
 measurement sees is not $\varepsilon_{\mathrm{ad}}$ but the next term, and the next term is quadratic.
 
-**What that buys the corner.** The corner's error bar is exactly computable once $\beta$ is known. There is no
+**What that buys the corner.** The corner's error bar is exactly computable once $\tanh\theta_{\mathrm{rap}}$ is known. There is no
 coefficient to compute and no scheme to choose: the remainder is $\varepsilon_{\mathrm{ad}}^{2}$, and the table above evaluates it
 at every velocity. That is unique in the corpus — every other remainder is either a symbol, an import or an unpaid
 ignorance.
@@ -282,7 +282,7 @@ The corpus's count of limits distinguishes those whose small parameter is a para
 small parameter is a property of a process. This corner is the second kind, and the distinction is exactly what makes
 it a duplicate.
 
-**The test.** Vary the ten constants and ask whether the small parameter moves. $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ does
+**The test.** Vary the ten constants and ask whether the small parameter moves. $\varepsilon_{\mathrm{ad}}=1/\sinh\theta_{\mathrm{rap}}$ does
 not: it is fixed by the kinematics of whatever process one studies, and it takes every value in $(0,\infty)$ for a
 single choice of the constants. A parameter of the theory would be a number the constants set; this is a number the
 experimenter sets.
@@ -303,7 +303,7 @@ about the scalars is a statement about velocity, whether or not the article says
 
 ## What This Article Adds
 
-The corpus states that the adiabatic ratio is $1/(\gamma\beta)$ on the scalars, in a parenthesis, and states
+The corpus states that the adiabatic ratio is $1/\sinh\theta_{\mathrm{rap}}$ on the scalars, in a parenthesis, and states
 separately that the WKB corner loses its spin to the massless fermions. No article puts the two statements together
 and draws the consequence. This one does: $\varepsilon_{\mathrm{ad}}$ is the reciprocal of the velocity coordinate, so the
 short-wavelength corner is the velocity corner reparametrised, and the spin it is said to lose was never a
@@ -319,8 +319,8 @@ wavelength, one ratio.
 | $\lambda$ | the mode's reduced de Broglie length, $1/(2\pi p)$ |
 | $\bar\lambda_C$ | the reduced Compton wavelength, $1/(2\pi m)$ |
 | $L$ | the length over which the amplitude varies |
-| $\beta$ | $v$ |
-| $\gamma$ | $(1-\beta^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$ |
+| $\tanh\theta_{\mathrm{rap}}$ | $v$ |
+| $\cosh\theta_{\mathrm{rap}}$ | $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$ |
 | $\mu_\Xi$ | the common scalar mass, fifteen times |
 
 ## Further Reading
@@ -329,5 +329,5 @@ wavelength, one ratio.
 - [The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift](the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html). The phase $\chi$ and the number it prints.
 - [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). The massless fermions whose helicity replaces the spin the corner cannot precess.
 - [Classification of the Fermions in the Primordial Model: Eight Weyl Fields Closed Under $C$ and $CP$](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). Why the coupling is vector-like, and why helicity is conserved.
-- [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html). The same ratio $1/(\gamma\beta)$ met from the velocity side, and the three lengths it relates.
+- [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html). The same ratio $1/\sinh\theta_{\mathrm{rap}}$ met from the velocity side, and the three lengths it relates.
 - [The Mass Content Above $M_{\mathrm{VR}}$: Fifteen Zeros by Theorem, Two by Choice, and Two Masses by Parameter](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). The count of which fields can have a Compton wavelength.

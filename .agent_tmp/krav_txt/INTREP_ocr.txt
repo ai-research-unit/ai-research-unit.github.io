@@ -1,0 +1,564 @@
+
+
+=== PAGE p-1.png ===
+ResearchGate
+See discussions, stats, and author profiles for this publication at:https:/
+www.researchgate.net/publication/268012284
+Quaternion-valued integral representations of the harmonic electromagnetic
+and spinor fields
+Article in Doklady Mathematics
+CITATIONS
+READS
+3
+22
+1author:
+VladislavVKravchenko
+Centerfor Research and Advanced Studies of the National PolytechnicInstitute
+141PUBLICATIONS1,603 CITATIONS
+SEE PROFILE
+Some of the authors of this publication are also working on these related projects:
+Project
+Project
+SpectralParameterPowerSeriesMethod applied totheanalysisofoptical and photonicfibersViewproject
+All content following thispagewas uploaded by VladislavV Kravchenkoon 09 April 2015.
+The user has requested enhancement of the downloaded file.
+
+
+=== PAGE p-2.png ===
+DokladyMathematics.Vol.51,No.2.1995.pp.287-289.TranslatedfromDokladyAkademiiNauk,Vol.341,No.5.1995,pp.603-605
+OriginalRussianText Copyright1995byKravchenko.
+MATHEMATICAL
+PHYSICS
+Quaternion-Valued Integral Representations
+oftheHarmonicElectromagneticand SpinorFields
+V.V.Kravchenko
+Presented byAcademicianV.S.VladimirovDecember30,1993
+ReceivedJanuary17,1994
+In[1],forthesystemofequations
+onQ-valuedfunctionsof thetype
+αo.fo-divf-(f,α)=0,
+(1)
+3
+gradfo+rotf+[fxα]+foa+αof=0,
+f（x)=∑f（x)i，x∈ΩcR3,f（x)∈C（);
+(2)
+wherea：=（a,a2,a3);f:=（f,f,f3),ak∈C，f:
+k=0
+R3→C,k=0,1,2,3,analogs of the Borel-Pompeyu,
+where
+Cauchy,andSokhotskii theoremswereobtained.If a:=
+（α,α)=0,system(1）,(2)coincideswith theknown
+Mf:=fa,a∈Q.
+[2-4] Moisyl-Theodoresku system,which is a spatial
+k=1
+analogof the Cauchy-Riemannequations.Various
+Then,equationDaf=O is anequivalent notation of the
+physical applicationsof thelatterhasledtofarreaching
+system(1),(2).
+generalizations[5-7].
+Here,Iintroduce a function
+In thiswork,Ishowthat the solutions to（1),(2) with
+somefixedvaluesof theparameter a are closelycon-
+H（x):=Φ（x)（v+x1xf-²+ivx｜x｜-1),
+nected totheharmonic(withrespect to time)solutions
+to theMaxwell and Diracequations.Thisfact allows
+where
+onetoconsiderthesedifferentphysicalobjectsfrom
+the commonpointofview,and,inparticular,toderive
+Φ（x):=-（4π丨x1)-e-Mx1,v∈C，x=
+Zxkik
+for them analogs of the Cauchy integral formula and
+the Sokhotskii formulas,as well as solutions to the
+k=1
+boundaryproblems that are analogous to theproblems
+ThenJis a fundamental solution to theoperator
+ofanalytical continuationinthe theoryofcomplex-val-
+D,and operator
+uedfunctions.
+Let be a setof complexquaternions,.e,ifα
+(Kf（x):=-{9（x-y)n（y）)f(v)dT，x∈R3,(3)
+3
+then α=
+>
+whereiarethestandardbasis
+where
+k=0
+quaternions,C.By definition,for i,i.e.,forimag
+inaryunity fromC,relations ii=ii,k=0,1,2,3,are
+n(y):=
+Z
+nk(y）ik;
+valid.
+k=1
+ny)is an outward unit normal toTat the point y,and
+Let us designate a:=
+aik,identifying thevec-
+:=dQ is a closed Lyapunov surface in R3,which can
+alsocloseitself acrossaninfinitelydistantpoint,andis
+k=1
+torsfrom C3with pure imaginary complex quaternions;
+an analogof theCauchy-type integral correspondingto
+：=α-a;and α*designates the usual complex con-
+the operatorD[1].Note that,for x∈,the integral in
+(3)is meantin the sense of the Cauchy principal value.
+jugation.
+Now,Iwill define the operator
+The following will benecessary below:a²≠0,
+αwhere designates the subset Qof the divi-
+Daf:=(D+M)f
+sorsofzero;andapairofmutuallycomplementary
+projectors P:=(2y)-M(y±a),wherey∈Candy²=a²
+OdessaStateUniversity,Odessa,Ukrain
+Here Ialso introduce the designations :=a+
+Pending/95/5102-0287$12.501995MAMKHayka/InterperiodicaPublishing
+
+
+=== PAGE p-3.png ===
+288
+KRAVCHENKO
+:=ao-Y,andgetDaf=DPf+DPaf.Hence,the
+Cauchy-typeintegral thatcorrespondsto the operator
+A: C4 → Q that is acting on β := (βo,β, β2,β3)T ∈ C
+Dais definedbytheequality[1]
+accordingto theruleAproduces
+Kaf:=PaK=f+PaKf,
+(4)
+A(β) := (Reβo + iImβ2)io+ (Imβ,-iReβ3)i
+where K and K are operators defined by(3).
+-(Reβ+iImβ3)i2-(Imβo-iReβ2)i3.
+1.Harmonicelectromagneticfields are described
+Then
+bytheequations
+A-（α)=（Re-iRe3，-Re+iReα，
+rotE=ioμH,rotH=E,
+(5)
+Ima+iImOo,-Imα-ilmα).
+where{E,H):R3→C3;{@,μ,}cC.A set of pairs
+(E,H)of solutions to (5) is designated as.M.Letv eC
+The following theorem, which can be verified
+andv=iwuo.Introducing themapping B（E,H):=
+directly,hows some arithmeticpropertiesof thema
+（oE+vH,-oE+vH),produces
+pingA:
+B-（p，y）=（(2)-（q-y),(2v)-²（+y）).
+Theorem 2.(i)A（Yoβ)=(A（β)*;
+（ii)A(YoYβ)=-iiA（β），A（YoYβ)=-iA(β).
+ThemappingBtogetherwithitsinversegives abijec-
+tionof thesetMtothesetofpairsoffunctions（,)
+A(YoY3β)=iiA(β);
+such that∈kerD-,∈kerD、[8].
+（ii)A（iβ）=-A（β）i,A（ysβ)=-iA（β）i，where
+Usingan analog of the Cauchy integral formula:
+Ys:=-iYoYY2Y3.
+Takinginto consideration the asymmetry of pro-
+f（x)=（Kf（x),x∈Q2,if f∈kerDC（)（see[1]).
+Then inQ
+perty (2),and designating A[V]:=A[Y（t,x，x,-x）].
+（E,H)=B-B(E,H)=B-（K,K)
+validatesthefollowingtheorem:
+Theorem3.Between thesolutionsYtotheDirac
+=（(2o)-{K_[oE+vH]-K√[-oE+vH]),
+equationsandtheQ-valuedfunctionsFthatsatisfythe
+(2v)-{K_[E+vH]+K[-oE+vH]}).
+(6)
+quaternionequation
+Considering two quatermion inequalities from （6)
+separately,onecanseethattheirscalarpartsarevalid
+iF+DF-ImF*i=0,
+(10)
+identically,andtheirvectorparts arewell-knownStrat-
+dt
+ton-Chu formulas（see,e.g.,[9,p.34]).Turning to the
+there exists a one-to-one correspondence,prescribed
+boundary of both sides ofequality（6),onecansee that,
+now,generally speaking,the scalarparts cease to be
+by themapping A:ifY is a solution to(9),then F=
+identities.Using analogsof theSokhotskiiformulasfor
+A()isasolutionto(10) and,conversely,ifFisasol
+the operatorsKv[1],produces thefollowingresult:
+tion to（10),thenY:=A-(F) is a solution to(9).
+Theorem 1.Let the functionsE,H:T→ C3,satis-
+Further,let m(the case corresponding to a neutrino).
+fyingtheHolderconditionbedefinedon F.Inorderfor
+thesefunctionstobetheboundaryvaluesofthesolu-
+Then,the quaternion equation equivalent to theDirac
+equationhastheform
+tionstotheMaxwellequations(5)inQ,itisnecessary
+andsufficientthatthefollowingconditionshold:
+F+DF=0.
+(11)
+E=（o)-（K_[oE+vH]-K[-oE+vH])onT,（7)
+dt
+H=（v)-（K_[E+vH]+K[-oE+vH])onF.（8)
+Note that,in the case F=F,equation（11) is a well
+known[12]reformulationoftheMaxwell equationsin
+Note that an analogous statement is proved in[10,
+p.259].However,instead of the scalar parts of the
+vacuum.
+Consider the harmonic-in-time solutionsY to equa-
+quaternionintegral conditions（7）,（8),theconditions
+tion(9)（form=0):
+(E,n)=-odiv[nxH],(H,n)=-（ioμ)-div[nxE],
+Y（t,x)=y（x)eior,@∈R.
+(12)
+were derived there,that,in addition,require thedifr-
+entiabilityofthetangential componentsofthefunc-
+Then function A（w):=f ekerDa,where α:=-ici，
+tions E,H on .
+where
+2.Harmonic spinor fields.Consider theDirac equa-
+tionforafreeparticlewithaspin1/2andnonzerorest
+A[(t,x)]:=F（t,x)=Pf(x)er+Paf(x)e-or
+mass
+Operators Pa
+M
++imy=0,
+(9)
+口
+2
+only for the definition of operator Ka,are closely
+k=0
+DOKLADYMATHEMATICS
+Vol.51
+No.2
+1995
+
+
+=== PAGE p-4.png ===
+QUATERNION-VALUEDINTEGRALREPRESENTATIONS
+289
+related to particle
+helicity,because
+P
+REFERENCES
+1.Kravchenko,V.V.andShapiro,M.V.,Dokl.Akad.Nauk
+Thus,theQ-valuedfunctionPFcor-
+1993,vol.329,no.5,pp.547-549.
+responds to a neutrino, and the function PaF, to an
+2.Bitsadze,A.V.,Kraevye Zadachi dlya Ellipticheskikh
+UravneniiVtorogo Poryadka(Boundary Problemsfor
+antineutrino.
+Second-Order Elliptic Equations),Moscow:Nauka,
+Fortheamplitudeoftheharmonicspinorfield
+1966.
+(12),obtained the following equation:
+3.Dzhuraev,A.D.,Metod Singulyarnykh Integral'nykh
+Uravnenii (Method of Singular Integral Equations),
+d
+Moscow:Nauka,1987.
+(Dy)（x):=
+ioY。+
+y(x)=0.
+(13)
+4.Gurlebeck,K.and Sprossig,W.,Quaternionic Analysis
+k=1
+andEllipticBoundaryValueProblems,Berlin:Akade-
+mie,1989.
+Introducing theoperator K:=A-KA,one can suf-
+5.Bracks,F.,Delanghe,K.,and Sommen,F.,CliffordAna
+ficiently easily derive analogsof theCauchy integral
+lysis,London:Pitman,1982,vol.76.
+formulaandSokhotskii'sformulasin connectionwith
+6.Vladimirov,V.S.and Volovich,I.V.,Teor.Mat.Fiz.,
+thefunctions from ker.
+1984,vol.59,no.1,pp.3-27.
+Theorem4.Let∈kerC（Q)C（Q);then
+7.Vladimirov,V.S.and Volovich,I.V.,Teor Mat.Fiz,
+y（x)=（Ky)（x),x∈Ω
+1984,vol.60,no.2,pp.169-198.
+Theorem5.LetyEC0e（T）,0<≤1,then
+8.Kravchenko,V.V.and Shapiro,M.V.,Deformations of
+MathematicalStructures:Hurwitz-Type Structures
+lim(Ky)(x)=±v()+（Ky)（)
+and Applications to Surface Physics,Kluwer,1993,
+pp.101-128.
+x→yeT
+XEQ
+9.Il'inskii,A.S.,Kravtsov,V.V.,and Sveshnikov,A.G.,
+MatematicheskieModeliElektrodinamiki(Mathematical
+（Q+:=Q;Ω-:=R3\),wheretheintegral(Ky）（y）is
+Models of Electrodynamics),Moscow:Vysshaya
+meant inthesenseof theCauchyprincipalvalue.
+Shkola,1991.
+10.Zhdanov,M.S.,Analogi Integrala TipaKoshiv Teorii
+ThelasttwoTheoremsimply
+Geofizicheskikh Polei (Analogs of the Cauchy-Type
+Theorem 6.Let thefunction：→C4satisfying
+Integral in theTheory of Geophysical Fields),Moscow:
+theHolderconditionbedefinedonT.Forthisfunction
+Nauka,1984.
+tobeaboundaryvalueofthesolutiontotheDirac
+11.Bogolyubov,N.N.andShirkov,D.V.,VvedenievTeoriyu
+equation(13) inQ,itisnecessary andsufficient that
+KvantovannykhPolei(Introduction to QuantumFieids
+thefollowingconditionbevalid:
+Theory),Moscow:Nauka,1984,
+12.Imaeda,K.,Nuovo Cimento Soc.Ital.Fis.,B,1976,
+1
+V()=(Ky)(), y∈r.
+vol.32,no.1,pp.138-162.
+DOKLADYMATHFMATICS
+Vol51
+No2
+1995
+
+
+=== PAGE p-5.png ===
+OKJIAIbIAKAIEMNMHAyK,1995,mOM341,N5,c.603-605
+MATEMATHYECKAX
+DH3MKA
+yK517.548
+KBATEPHMOHHO3HAYHBIE WHTETPAJIbHLIE IPEICTABJIEHMX
+TAPMOHHYECKHX9JIEKTPOMATHNTHLIXMCIINHOPHBIXHOJIEN
+1995r.B.B.KpaB4eHKO
+peCTaBJeHO aKaJeMMKOMB.C.BJaHMMpOBbIM30.12.93r.
+HocTynMno 17.01.94r.
+B[1]A CHCTeMbIypaBHeHNi
+Ha Q-3HayHbIXpyHKHNAX BHna
+aofo-divf-(f,a)=0,
+(1)
+5
+f(x)=∑f(x)i,x∈cR3,f(（x)∈C（Q)
+gradfo+rotf+[fxa]+fa+aof=0,
+(2)
+0=Y
+openeJium onepaTop
+rHea:=（a,a2,a);f:=(f,f,f),a∈C,f:R3→C,
+k=0,1,2,3,nOy4eHbI aHaJOr TeOpeMBope
+Daf:=(D+M)f
+HoMneIo,Ko,CoxoLKoro.Koraa:=（,a)=0
+CHCTeMa（1),(2) cOBIaIaeT cH3BeCTHO(CM.,Hanp-
+re
+Mep,[2-4]) ccTeMoMoicuna-TeonopecKy,npo-
+d
+CTpaHCTBeHHbIMaHaJOrOMypaBHeHUiKoun-PHMa-
+D:=
+Mf:=fa,a∈Q.
+Ha,pa3JNyHbIe H3HyecKHe npHJOKeHMa KOTOPbIx
+k=1
+mpNBeJKJaeKOHynM06o6meHM[5-7].
+TorJa ypaBHeHHe Daf=O ABJAeTCA KBMBaJIeHTHOn
+B HacTOAImen
+3anHCbIO cHCTeMBI(1）,(2).
+4pa6oTe HOKa3bIBaeTca TecHag
+CBA3bpemIeHN（1),(2) Ip OnpeJeJeHHbIX 3Haye-
+BBeJeM 中yHKUNIO
+HHAXIapaMeTpaacrapMOHNyecKHMMBOBpeMeHN
+（x):=Φ（x)（v+x1xf-²+ivx1x｜-1),
+pemIeHMAMH ypaBHeHNn MaKCBeJna HpaKa,YTO
+mIO3BOJIeTPacCMOTpeTbCeINHbIXnIO3HIMnTHpa3-
+rue
+JNyHbIeQH3HyeCKHeOObeKTbIHHOIyyNTbJJAHHX
+Φ（x):=-（4π｜x1)-e-ivlxl,v∈C，x=
+II,中opMyn CoxoLKoro,a TaKxe peueHH Kpa-
+eBbIX3aJay,aHaJIOrHyHbIX3aayaMaHaJTHyecKO-
+k=1
+TorIa JBJeTCa DyHaMeHTaIbHbIM pelIeHN-
+rOHPOJIOJIXeHNABTeOPNHDyHKIHnKOMIJIeKCHOrO
+eMonepaopaD,aoepaop
+lepeMeHHOro.
+lyCTB Q-MHOKeCTBOKOMIUIeKCHbIX KBaTepHMO-
+(K（x):=-{9H（x-y)n（y）f(y)dr，x∈R3,(3)
+3
+HOB,T.e.eCM αEQ,TOα=
+ak,rei-CTaH-
+rie
+0=y
+JapTHBIe Oa3HCHbIeKBaTepHHOHbI,aC.oOnpe-
+HIO-MHMOHIC-BIOJHIOTC
+n(y）:=
+n()ik,
+COOTHOeH ii=ii,k=0,1,2,3.
+k=1
+n(y)-BHeIHAA eMHNYHa HOPMaJbKTB TOyKey;
+O603Ha4NM a:
+T:=dQ-3aMKHyTa JIyHOBCKa IIOBepXHOCTbBR3
+O,OTOXIeCTBJIAA BeK-
+O
+k=1
+TOPbI H3 C3c4HCTO MHUMbIMH KOMIUIeKCHBIMN KBa-
+IIa Kou,cOOTBeTCTByIoIHM onepaTOpy D(CM.[1]).
+TepHHOHaM;α=O-O;O6bIHOeKOMIJeKCHOe
+3aMeTHM,TOIpxEHHTerpaJB(3)HOHHMaeTc
+cOpAXeHHeo603HayaeMa*
+B CMbICJerJIaBHOTO3HaYeHHAHIOKOUIH.
+BHeOxOMOMJaJHerOcyae:a0
+areo6O3HauaeT HOIMHOXeCTBO QHeJN-
+Ooecckuu2ocyoapcmBeHHbliiyHuBepcumem
+603
+
+
+=== PAGE p-6.png ===
+604
+KPABYEHKO
+npoeKTopoBP:=(2)-1M(Y±a),re∈CHy²=a²
+2.TapMoHHyecKue cnHHopHbIe no-
+J.PaCCMOTpHMypaBHeHHe IHpaKa JJA CBO6oHO
+aJee,npHB O6O3HaeH=+y,=a-
+YaCTHUbICO CINHOM 1/2HHeHyJeBOY MaCCOY1IOKOA
+nOnyuuMDaf=DPf+DPaf.CnenOBaTeJbHO,co-
+d
+OTBeTcTByIouY onepaTOpy DHHTerpaJ THna Ko-
++im=0,
+(9)
+N OnpeJeJIXeTcapaBeHCTBOM[1]
+0=￥
+Kaf:=PKf+PaKf,
+(4)
+rHe Y-O6bIyHo Hcnonb3yeMbIe MaTpuubI upaKa
+[11;c.64];W:R4→C4:m ∈R;x=t.BBeneM
+reK,K-oepaTOpbI,onpeeeHHbIeopMyJO（3).
+oTO6paxeHe A:C4→Q,ecTByIoWee Ha β:=
+1.TapMoHHyecKHe 3neKTpoMarHHT-
+=（βo,β，β2,β）∈C4nOnpaBHy
+HbIe IOJIA OIMCbIBaIOTCA yPaBHeHHAMN
+A（β):=(Reβo+iImβ2）i+(Imβ-iReβ）i-
+rotE=iouH,rotH=E,
+(5)
+-(Reβ+ilmβ3)i-(Imβo-iReβ2)i3.
+rne{E,H）:R3→C3;(,μ,）C.MHOxeCTBO
+Torna
+nap(E,H)peuIeHH(5) 6yeMO6o3HauaTb yepe3M
+HycTbV E CHV=iWuo.BBeneM OToOpaxeHHe
+A-（α)=（Rea-iReα,-Rea+iRea),
+B(E,H):=（oE+vH,-oE+vH),Tora
+Ima+iImαo,-Imα-iIma）.
+B-（p，）=(2α)-（p-y）,(2v)-（p+）).
+CnenyIoaTeOpeMa,npoBepeMaHenIocpeCT-
+OTo6paKeHHe B BMecTe cO CBOHM O6paTHbIM
+CBOHCTBaOTO6paXeHHAA.
+CTBO Iap yHKu（,） TaKHx,TO  E kerD，
+TeopeMa 2.1)A（Yoβ)=(A(B))*;
+ekerD[8].
+2)A(YYβ)=-iiA(B),A(YoYβ)=-ii2A(β),A(YoY3β)=
+BocHonb3yeMca aHaJIOrOM HHTerpaJbHon 中op-
+=iiA(β);
+MynonKoun:f（x)=（Kf（x),xE ,ecf∈ kerD
+3)A（iβ)=-A（β)i3,A（Ysβ)=-iA（β)i,rHeYs:=
+C（)(cM.[1]).Tora B
+:=-iYoY1Y2Y3.
+HpHHUMaBOBHUMaHHe aCHMMeTpHYHOCTbCBOn-
+（E,H)=B-B(E,H)=B-(K_p,K)=
+CTBa 2),06O3HauHM A[Y]:=A[F（t,x,x2,-x3）].
+=（(2o)-{K_[oE+vH]-K[-oE+vH]),
+(6)
+Torna chpaBeJJIHBa
+(2v)-{K[E+vH]+K√[-oE+vH])).
+TeopeMa 3.Mecoy peueHuaMuYypaHeHua
+PacCMaTpHBaA pa3JeJbHO IBa KBaTepHMOHHbIx
+IupaKa uQ-3HauHbiMu 中yHKuuAMuF,ydoB.nemo-
+paBeHCTBa,3aIIHCaHHbIX B（6),y6eKIaeMC B TOM,
+YTO HX CKaJIAPHbIe YaCTH BbIHIOJIHAIOTCA TOXIIeCT-
+a
+BeHHO,a BeKTOPHbIe BJIAIOTCA XOPOO H3BeCTHbI-
+F+DF-ImF*i=0,
+(10)
+MM（CM.,HapHMep,[9,c.34])opMyJaM CTpTTO-
+dt
+Ha-Hy.ycTpeMHM K rpaHMue O6e CTOpOHbI paBeH-
+cyuecmByem B3auMHo oOHo3Ha4Hoe coomBemcm-
+CTBa (6).Torna cKaIApHbIe yacTH nepecTaIOT 6bITb,
+BOO6Ie rOBOpA,TOXIeCTBaMH.,BOCnIOJb3OBaB-
+Bue,3adaeaemoeomo6pacehuemA:ecnuYaenaem-
+WNCbaHaJOraMu QopMyn CoxOuKOro JJa OnepaTO-
+capeueHuem(9),moF:=A() ecmbpeueHue（10)u,
+POBK[1],nOnyaeMceyope3yJTaT.
+Hao6opom,ecauFecmbpeueHue（10),mo:=A-′（F)
+TeopeMa 1.IycmbHa T3aoaHbi 中yHKuuuE
+Renaemca peueHuem(9).
+H:T→C,ydoenemeopaouue ycaoeuoTenbdepa.
+HycTb Hanee m =O (cny4a,cooTBeTcTByIoW
+MupeuleHuiypaBHeHuii MaKcBenna(5) eQ,Heo6xo-
+duMo u docmamoyHo BbInonHeHueycaoBui
+paKa KBaTepHHOHHOeypaBHeHHe HMeeT BH
+E=（o)-（K_[oE+vH]-K√[-oE+vH])HaT,(7)
+(11)
+H=(v)-（K_[oE+vH]+K[-oE+vH])HaT.（8)
+3aMeTHM,YTOIpF=FypaBHeHHe (11) BJIeT-
+Ca XOpOWO H3BeCTHO（cM.,HanIpHMep,[12]) Iepe-
+3aHO B[10,c.259].OJHaKO BMeCTO CKaJpHbIX yaC
+中opMyJIHpOBKOi ypaBHeHNiMaKCBeJJIa BBaKyyMe.
+TeHKBaTePHHOHHbIX HHTerPaJIbHbIXyCJIOBH（7）,（8）
+PaccMOTpHMrapMOHMyecKHe BO BpeMeHN peIlIe-
+TaM HOJyYeHbIyCJOBUA
+HNYypaBHeHH(9)（npHm=O）:
+(E,n）=-o-div[nxH],(H,n)=-（ioμ)-div[nxE],
+(12)
+Y（t,x)=y（x)eio,∈R.
+Torna yHku A（):=fe kerDa,rne α:=-ii,
+TaHreHUHaJIHbIX COCTaBJAIOLX yHKUEH Ha
+JIOKJIAJIbIAKAJIEMMNHAYK
+TOM341N51995
+
+
+=== PAGE p-7.png ===
+KBATEPHNOHHO3HAYHbIEWHTETPAJIbHbIETIPEJCTABJIEHNA
+605
+npuyem
+Hmo6bi3ma pyHkuua 6bl.na KpaeBbiM 3hayeHuem
+peueHuaypaeHeHua IupaKa（13) eQ,Heo6xoouMo
+A[P（t,x)]:=F(t,x)=Pf（x)eior+Paf（x)e-ior
+udocmamouHoBbInoAHeHuaycnoeus
+()=(Ky)(),y∈r.
+BBeIeHHbIe BHayaJIe
+2
+JJJA OnPeeJIeHH OnepaTOpaKaTeCHOcBA3a-
+HbI cO CHMpaJIbHOcTbIO yaCTHubI,TaK KaK
+CIIMCOKJINTEPATYPBI
+CX
+T.e.Q-3HayHa yHKI PFOT-
+1.Kpa64eHKoB.B.,llanupoM.B./IAH.1993.T.329.
+No5.C.547-549.
+BeuaeTHeTpHHO,a yHKuHPFaHTHeTpHO.
+2.BuuaO3e A.B.KpaeBbIe 3aμauN MA 3JJMnTHyecKHx
+ypaBHe BTOpOro OpKa.M.:HayKa,1966.204c.
+AaMJINTyAbIYrapMOHHyeCKOrOCIHHOPHOro
+3.ocypaee A..MeTOn cHHryJApHbIx HHTerpaJbHbIx
+nOJA(12) HMeeMypaBHeHHe
+ypaBHeH.M.:HayKa,1987.416c
+4.Gurlebeck K.,Sprossig W.Quaternionic Analysis and
+y（x)=0.
+(13)
+EllipticBoundary Value Problems,B.Akademie-Verlag,
+1989.56.253 S.
+k=1
+5.Brackx F.Delanghe K.,Sommen F.Clifford Analysis.
+L.Pitman,1982.V.76.308c.
+6.
+BnaOuMupo6 B.C.Bonoeuy H.B.1/ TMΦ.1984.
+MyJIbIKonQOpMyJCoXOKOrOnpuMeHuTeJIbHOK
+T.59.N1.C.3-27.
+中yHKUMAM H3ker
+7.1
+BnaOuMupo6 B.C.,Bon06uy M.B.I/ TaMXe.1984.
+TeopeMa 4.IlycmbekerDC（Q)C(Q);
+T.60.N2.C.169-198.
+mo20ay（x)=（Ky)(x),x∈Q2.
+8.KravchenkoV.V.,Shapiro M.V.Deformations ofMathe-
+TeopeMa 5.Ilycmb∈C(T),0<≤1,
+matical Structures.Hurwitz-type Structures and Appli-
+mo20a
+cation to Surface Physics,Kluwer Acad.Publ.,1993.
+P.101-128.
+lim(Ky)（x)=±4)+(Ky）)()
+9.MabuHckui A.C.,KpaBuoe B.B.,CBeuHuko A.T.
+x→yEr
+MaTeMaTHuecKHe
+Mojem
+GJeKTPOINHaMMKH.
+XEQ
+M.:BbIc.mK.,1991.224c.
+10.KOaHOeM.C.AHaJOrHHHTerpaJa TMnaKouIM BTeO-
+（Q+:=Q;Q-:=R3\Q),20euHme2pan（Ky）（y）noHu-
+preo34eckuxnone.M.:Hayka,1984.326c.
+Maemca ecMbic.ne2AaeHO2o3HayeHuanoKouu.
+11.Bo2on1o6oeH.H.,llupKo.B.BBeeHMeBTeopMIO
+W3nIOcJIeJHNXIByX TeOpeM BbITeKaeT
+KBaHTOBaHHbIX OJe.M.:HayKa,1984.600c.
+TeopeMa 6.ycmb Ha T 3aoaHa 中yHkuua
+12.Imaeda K.1/ Nuovo Cimento.1976.V.32B.N1.
+y:F→C,yooenemeopaouaaycnoeuoTenbdepa.
+P.138-162.
+JIOKJIAJIBIAKAIEMNNHAYK
+TOM341N51995
+View publication stats

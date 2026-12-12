@@ -73,13 +73,13 @@ $$
 \qquad
 \vec v = \tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
-\gamma\vec v = \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} ,
+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} = \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} ,
 $$
 
-is the Lorentz factor. The parameter of the boost is the rapidity $\theta_{\mathrm{rap}}$, and the three identities above are its definition: $\beta=\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$, so that $\gamma^{2}(1-\beta^{2})=1$ reads $\cosh^{2}\theta_{\mathrm{rap}}-\sinh^{2}\theta_{\mathrm{rap}}=1$. The speed $\lvert\vec v\rvert$ and the factor $\gamma$ are the measured readings of the parameter and are not replaced by it; the parameter is what composes. The scalar part of $\tilde{V}_{\Phi}$ is imaginary ($i\gamma$) and the vector part is real ($\gamma\vec v$), so $\tilde{V}_{\Phi}$ lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like the four-position. In compact form,
+is the Lorentz factor. The parameter of the boost is the rapidity $\theta_{\mathrm{rap}}$, and the three identities above are its definition: $\beta=\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\sinh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$, so that $\cosh^{2}\theta_{\mathrm{rap}}(1-\beta^{2})=1$ reads $\cosh^{2}\theta_{\mathrm{rap}}-\sinh^{2}\theta_{\mathrm{rap}}=1$. The speed $\lvert\vec v\rvert$ and the factor $\gamma$ are the measured readings of the parameter and are not replaced by it; the parameter is what composes. The scalar part of $\tilde{V}_{\Phi}$ is imaginary ($i\gamma$) and the vector part is real ($\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$), so $\tilde{V}_{\Phi}$ lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like the four-position. In compact form,
 
 $$
-\tilde{V}_{\Phi} = i\gamma\,e_t + \gamma\vec v = i\cosh\theta_{\mathrm{rap}}\,e_t + \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}.
+\tilde{V}_{\Phi} = i\gamma\,e_t + \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} = i\cosh\theta_{\mathrm{rap}}\,e_t + \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}.
 $$
 
 The four-velocity satisfies the normalization condition
@@ -95,10 +95,10 @@ which is the biquaternion form of the standard relativistic normalization $v_{\i
 The **four-momentum biquaternion** is
 
 $$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = \gamma m\left(i\,e_t + \vec v\right) = iE\,e_t + \vec p_\Phi,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = m\left(i\,\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\right) = iE\,e_t + \vec p_\Phi,
 $$
 
-where $m$ is the rest mass, $E = \gamma m$ is the relativistic energy, and $\vec p = \gamma m\vec v$ is the relativistic three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is $iE$ and the vector part is $\vec p$, so $\tilde{P}_{\Phi}$ also lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$.
+where $m$ is the rest mass, $E = m\cosh\theta_{\mathrm{rap}}$ is the relativistic energy, and $\vec p = m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ is the relativistic three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is $iE$ and the vector part is $\vec p$, so $\tilde{P}_{\Phi}$ also lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$.
 
 ## The Mass-Shell Relation
 
@@ -266,7 +266,7 @@ These identities are algebraic, not physical. They are the reason the biquaterni
 | $c_0 = 1$ | Speed of light in vacuum, the unit |
 | $\vec v$ | Particle three-velocity |
 | $\gamma = 1/\sqrt{1 - \vec v^{2}} = \cosh\theta_{\mathrm{rap}}$ | Lorentz factor, the reading of the rapidity |
-| $\theta_{\mathrm{rap}}$, $\beta=\tanh\theta_{\mathrm{rap}}$ | Rapidity, the parameter of the boost; $\gamma\beta=\sinh\theta_{\mathrm{rap}}$ |
+| $\theta_{\mathrm{rap}}$, $\beta=\tanh\theta_{\mathrm{rap}}$ | Rapidity, the parameter of the boost; $\sinh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$ |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position biquaternion |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity biquaternion |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ | Four-momentum biquaternion |

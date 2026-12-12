@@ -36,7 +36,7 @@ $$
 Each is a pure vector with imaginary coefficients, so each is Hermitian, $K_{\imath}^{*}=K_{\imath}$. It exponentiates to the boost,
 
 $$
-\exp(\theta_{\mathrm{rap}}K_{\vec u})=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}+\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec u ,
+\exp(\theta_{\mathrm{rap}}K_{\vec u})=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u ,
 $$
 
 with the rapidity $\theta_{\mathrm{rap}}$ and $\tanh\theta_{\mathrm{rap}}=v$.

@@ -14,7 +14,7 @@ The article develops the following.
 - **Signals are null displacements.** Two events are joined by a light signal exactly when their displacement is a zero divisor. Writing the signal direction as $\vec u_{\mathrm s}$, the null condition is $\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \pm\delta r'_t\,\vec u_{\mathrm s}$, and the retarded and advanced combinations $r'_{\mathrm{ret},t} = r'_t - \vec u_{\mathrm s}\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, $r'_{\mathrm{adv},t} = r'_t + \vec u_{\mathrm s}\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ are constant along the outgoing and incoming rays.
 - **Clocks read proper time.** The proper time of a worldline is the integral of $\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}$, and the clock four-velocity is $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$.
 - **Einstein synchronisation is the round trip.** The reflection event is assigned the mid-time, $r'_{t,2} = (r'_{t,1}+r'_{t,3})/2$, and the distance is $L = (r'_{t,3}-r'_{t,1})/2$. The assignment fixes the one-way speed of light by convention; only the round-trip speed is directly measured.
-- **The exchange of frequency is the k-factor.** The ratio of received to emitted intervals between two relatively moving observers is Bondi's $k = \sqrt{(1+\beta)/(1-\beta)}$, the reciprocal of the longitudinal Doppler factor of the companion article *Exercise: The Relativistic Doppler Effect*, and $k$-factors multiply under composition.
+- **The exchange of frequency is the k-factor.** The ratio of received to emitted intervals between two relatively moving observers is Bondi's $k = e^{\theta_{\mathrm{rap}}}$, the reciprocal of the longitudinal Doppler factor of the companion article *Exercise: The Relativistic Doppler Effect*, and $k$-factors multiply under composition.
 - **Simultaneity is frame-dependent.** Under a boost the scalar component of a displacement transforms so that a set of clocks synchronised in one frame is desynchronised in another by $\delta r'_t = \gamma v_b\,\delta x_2$.
 - **A transported clock runs slow.** The interpretation of a clock carried along a worldline is the proper time of that worldline, $\delta\tau = \int\sqrt{1-\vec v^{2}}\,dr'_t \le r'_{t,B}-r'_{t,A}$, so a clock carried away and back reads less than one that stayed, and the inertial worldline between two events maximizes the proper time.
 - **Synchronisation is not transitive on a rotating platform.** The Sagnac effect makes the round trip directional, $\delta r'_t \simeq 4\vec\Omega\cdot\vec A$, so synchronising around a closed loop in the two directions gives two different results.
@@ -198,23 +198,23 @@ $$
 is Bondi's **k-factor**. It is the complete description of the exchange between two inertial observers in relative motion: from $k$ alone, and the direction of the exchange, both the relative speed and the relative clock rate are recovered. Its value follows from the longitudinal Doppler factor of the companion article *Exercise: The Relativistic Doppler Effect*. A receding observer receives the frequency
 
 $$
-\omega_{\mathrm{rec}} = \gamma\,\omega_0\,(1-\beta),
+\omega_{\mathrm{rec}} = \gamma\,\omega_0\,(1-\tanh\theta_{\mathrm{rap}}),
 $$
 
 so the received interval is longer by the reciprocal factor,
 
 $$
-\boxed{\;k = \frac{1}{\gamma(1-\beta)} = \sqrt{\frac{1+\beta}{1-\beta}},
+\boxed{\;k = \frac{1}{\gamma(1-\tanh\theta_{\mathrm{rap}})} = e^{\theta_{\mathrm{rap}}},
 \qquad
-\beta = v_b\;}
+\tanh\theta_{\mathrm{rap}} = v_b\;}
 $$
 
-where the last equality uses $\gamma(1-\beta) = \sqrt{(1-\beta)/(1+\beta)}$. An approaching observer ($\theta = \pi$) receives at the reciprocal factor $k^{-1} = \sqrt{(1-\beta)/(1+\beta)}$. The two cases are the two signs of the exchange, and their product is unity, as it must be since reversing the relative velocity interchanges emission and reception.
+where the last equality uses $\gamma(1-\tanh\theta_{\mathrm{rap}}) = e^{-\theta_{\mathrm{rap}}}$. An approaching observer ($\theta = \pi$) receives at the reciprocal factor $k^{-1} = e^{-\theta_{\mathrm{rap}}}$. The two cases are the two signs of the exchange, and their product is unity, as it must be since reversing the relative velocity interchanges emission and reception.
 
 The k-factor also determines the velocity without any need for a clock at the other end:
 
 $$
-\beta = \frac{k^2-1}{k^2+1},
+\tanh\theta_{\mathrm{rap}} = \frac{k^2-1}{k^2+1},
 $$
 
 which is the inversion of the relation above. The exchange of a train of pulses therefore measures the relative velocity; no rigid rods and no transported clocks are required.
@@ -229,13 +229,13 @@ $$
 \boxed{\;2\pi\nu_{AC} = 2\pi\nu_{AB}\,k_{BC} = k_1k_2\;}
 $$
 
-This is because each leg multiplies the interval by its own factor. The composition law for $k$ is equivalent to the velocity-addition law. Indeed, if $2\pi\nu_{i} = \sqrt{(1+\beta_i)/(1-\beta_i)}$ and $\beta = (k_1^2k_2^2-1)/(k_1^2k_2^2+1)$, a short rearrangement gives
+This is because each leg multiplies the interval by its own factor. The composition law for $k$ is equivalent to the velocity-addition law. Indeed, if $2\pi\nu_{i} = \sqrt{(1+\tanh\theta_{\mathrm{rap},i})/(1-\tanh\theta_{\mathrm{rap},i})}$ and $\tanh\theta_{\mathrm{rap}} = (k_1^2k_2^2-1)/(k_1^2k_2^2+1)$, a short rearrangement gives
 
 $$
-\beta = \frac{\beta_1+\beta_2}{1+\beta_1\beta_2},
+\tanh\theta_{\mathrm{rap}} = \frac{\tanh\theta_{\mathrm{rap},1}+\tanh\theta_{\mathrm{rap},2}}{1+\tanh\theta_{\mathrm{rap},1}\tanh\theta_{\mathrm{rap},2}},
 $$
 
-the standard relativistic addition formula; as a check, $k(0.5)k(0.6) = 3.4641016\ldots = k(0.8461538\ldots)$, and $0.8461538\ldots = (0.5+0.6)/(1+0.5\cdot0.6)$ is the composed velocity computed in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*. In rapidities the multiplication of $k$-factors is the addition of rapidities, since $k = \exp(\theta_{\mathrm{rap}})$; the exchange of signals composes the same abelian group as the boosts. There is no value of $\beta_1,\beta_2$ with $|\beta_i| < 1$ for which the composed speed reaches $1$, which is the exchange form of the barrier of the companion article.
+the standard relativistic addition formula; as a check, $k(0.5)k(0.6) = 3.4641016\ldots = k(0.8461538\ldots)$, and $0.8461538\ldots = (0.5+0.6)/(1+0.5\cdot0.6)$ is the composed velocity computed in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*. In rapidities the multiplication of $k$-factors is the addition of rapidities, since $k = \exp(\theta_{\mathrm{rap}})$; the exchange of signals composes the same abelian group as the boosts. There is no value of $\tanh\theta_{\mathrm{rap},1},\tanh\theta_{\mathrm{rap},2}$ with $|\tanh\theta_{\mathrm{rap},i}| < 1$ for which the composed speed reaches $1$, which is the exchange form of the barrier of the companion article.
 
 The k-factor is a Lorentz scalar in the following limited sense: it is the ratio of two proper-time intervals and is therefore independent of any coordinate system, though it depends on the pair of observers. It is the invariant content of the exchange, the coordinate-free datum that the two observers can agree on without synchronising their clocks.
 
@@ -246,30 +246,30 @@ The k-factor is a Lorentz scalar in the following limited sense: it is the ratio
 Let frame $S_2$ move with velocity $\vec v_b = v_b\,\vec u_x$ relative to frame $S$, and let each frame synchronise its clocks by the Einstein rule. The transformation from the coordinates of $S_2$ to those of $S$ is the rotor conjugation with the boost biquaternion
 
 $$
-\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_x,
+\tilde U = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_x,
 \qquad
-\tanh\theta_{\mathrm{bst}} = v_b,
+\tanh\theta_{\mathrm{rap}} = v_b,
 $$
 
 of the companion article *The Lorentz Transformation as a Biquaternionic Rotation*. For a displacement $\tilde{A}_{\Phi} = i a\,e_t + \vec A$ of $\mathbb{B}_{\Phi}$, with $a = \delta r'_t$ and $\vec A = \delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, the scalar component transforms by the component action verified in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*:
 
 $$
-a = \gamma\left(a_2 + \beta A_{2,\parallel}\right),
+a = \gamma\left(a_2 + \tanh\theta_{\mathrm{rap}} A_{2,\parallel}\right),
 \qquad
 A_{2,\parallel} = \vec u_x\cdot\vec A_2,
 $$
 
-the inverse of the relations $a_2 = \gamma(a-\beta A_\parallel)$, $A_{2,\parallel} = \gamma(A_\parallel-\beta a)$. The sign is the direction convention of the parent articles: the rotor with vector part $+\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ carries $S$ to the frame moving with $+\vec v_b$, and the inverse relation above carries $S_2$ back to $S$.
+the inverse of the relations $a_2 = \gamma(a-\tanh\theta_{\mathrm{rap}} A_\parallel)$, $A_{2,\parallel} = \gamma(A_\parallel-\tanh\theta_{\mathrm{rap}} a)$. The sign is the direction convention of the parent articles: the rotor with vector part $+\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ carries $S$ to the frame moving with $+\vec v_b$, and the inverse relation above carries $S_2$ back to $S$.
 
 Now apply this to two events that are simultaneous in $S_2$ and separated along the boost direction by $\delta x_2$. Then $a_2 = \delta r'_{t,2} = 0$ and $A_{2,\parallel} = \delta x_2$, so
 
 $$
-\delta r'_t = \gamma\,\beta\,\delta x_2 = \gamma\,v_b\,\delta x_2.
+\delta r'_t = \gamma\,\tanh\theta_{\mathrm{rap}}\,\delta x_2 = \gamma\,v_b\,\delta x_2.
 $$
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-The two events are not simultaneous in $S$: their time separation is proportional to their spatial separation in $S_2$. A direct rotor computation in the coefficient representation reproduces this value for $\beta = 0.3, 0.6, -0.8$ and both signs of $\delta x_2$, so the sign convention of the boost is fixed consistently with the Doppler article. Two clocks $2.4683\times10^{34}$ apart in a frame moving at $\beta = 0.6$ are desynchronised, as seen from the frame at rest, by $\gamma v_b\,L \approx 1.8500\times10^{34}$.
+The two events are not simultaneous in $S$: their time separation is proportional to their spatial separation in $S_2$. A direct rotor computation in the coefficient representation reproduces this value for $\tanh\theta_{\mathrm{rap}} = 0.3, 0.6, -0.8$ and both signs of $\delta x_2$, so the sign convention of the boost is fixed consistently with the Doppler article. Two clocks $2.4683\times10^{34}$ apart in a frame moving at $\tanh\theta_{\mathrm{rap}} = 0.6$ are desynchronised, as seen from the frame at rest, by $\gamma v_b\,L \approx 1.8500\times10^{34}$.
 
 ### What the Desynchronisation Means
 
@@ -352,7 +352,7 @@ The exchange of information and the synchronisation of clocks are built from the
 
 3. **Einstein synchronisation is the round trip.** For emission at $r'_{t,1}$, reflection at $r'_{t,2}$, reception at $r'_{t,3}$, the null conditions give $r'_{t,2} = (r'_{t,1}+r'_{t,3})/2$ and the distance $L = (r'_{t,3}-r'_{t,1})/2$. The split of the round trip into one-way times is fixed by the convention $r'_{t,2} = r'_{t,1}+\varepsilon(r'_{t,3}-r'_{t,1})$; the round-trip time is independent of $\varepsilon$, and only the two-way speed of light is measured.
 
-4. **The k-factor.** The ratio of received to emitted intervals is $k = 1/[\gamma(1-\beta)] = \sqrt{(1+\beta)/(1-\beta)}$ for a receding pair, with reciprocal $k^{-1}$ for an approaching pair. The velocity is recovered as $\beta = (k^2-1)/(k^2+1)$, a round trip gives the factor $k^2$, and $k$-factors multiply: $\nu_{AC} = \nu_{AB}k_{BC}$, which reproduces the relativistic velocity-addition law.
+4. **The k-factor.** The ratio of received to emitted intervals is $k = 1/[\gamma(1-\tanh\theta_{\mathrm{rap}})] = e^{\theta_{\mathrm{rap}}}$ for a receding pair, with reciprocal $k^{-1}$ for an approaching pair. The velocity is recovered as $\tanh\theta_{\mathrm{rap}} = (k^2-1)/(k^2+1)$, a round trip gives the factor $k^2$, and $k$-factors multiply: $\nu_{AC} = \nu_{AB}k_{BC}$, which reproduces the relativistic velocity-addition law.
 
 5. **Simultaneity is frame-dependent.** Under a boost the scalar component of a displacement transforms so that two events simultaneous in the moving frame are separated in time in the rest frame by $\delta r'_t = \gamma v_b\,\delta x_2$. A synchronised grid in one frame is desynchronised in another.
 
@@ -380,11 +380,11 @@ The exchange of information and the synchronisation of clocks are built from the
 | $Ξ = \mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural}) = -\omega r'_{\mathrm{ret},t}$ | Plane-wave phase |
 | $\tau$, $\delta\tau$ | Proper time |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ | Clock four-velocity |
-| $\beta = v_b=\tanh\theta_{\mathrm{rap}}$, $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$ | Dimensionless speed and Lorentz factor, read from the rapidity |
-| $\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | Boost rotor, $\tanh\theta_{\mathrm{bst}}=\beta$ |
+| $v_b=\tanh\theta_{\mathrm{rap}}$, $\gamma = \cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$ | Dimensionless speed and Lorentz factor, read from the rapidity |
+| $\tilde U = \cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor, $\tanh\theta_{\mathrm{rap}}=v_b$ |
 | $r'_{t,1},r'_{t,2},r'_{t,3}$ | Emission, reflection and reception times of the radar round trip |
 | $\varepsilon$ | Reichenbach synchronisation parameter, $r'_{t,2}=r'_{t,1}+\varepsilon(r'_{t,3}-r'_{t,1})$ |
-| $k = \sqrt{(1+\beta)/(1-\beta)}$ | Bondi k-factor |
+| $k = e^{\theta_{\mathrm{rap}}}$ | Bondi k-factor |
 | $\delta r'_t = \gamma v_b\,\delta x_2$ | Desynchronisation of a moving frame |
 | $\vec\Omega$, $\vec A$ | Angular velocity and vector area of a rotating loop |
 | $\delta r'_t = 4\vec\Omega\cdot\vec A$ | Sagnac round-trip difference (first order) |

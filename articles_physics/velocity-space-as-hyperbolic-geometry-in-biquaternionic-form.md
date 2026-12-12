@@ -25,8 +25,8 @@ $$
 $$
 and the boost rotor, the Lorentz rotor $\tilde U_{\Psi,\mathrm b}$, is
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u = \exp((\theta_{\mathrm{bst}}/2)\,i\vec u),
-\qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1,\qquad \tanh\theta_{\mathrm{bst}} = v_b,
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u = \exp((\theta_{\mathrm{rap}}/2)\,i\vec u),
+\qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1,\qquad \tanh\theta_{\mathrm{rap}} = v_b,
 $$
 Hermitian and of unit norm. Throughout, $c$ is the speed of light in the medium, $\vec v$ a particle velocity, $\rho$ the geodesic distance in velocity space and $\theta_{\mathrm{rap}} = \rho/c$ the rapidity.
 
@@ -43,7 +43,7 @@ The companion articles supply the pieces:
 
 ### The four-velocity hyperboloid
 
-The four-velocity is a unit timelike element: $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, identically in $\vec v$, so as the three components of $\vec v$ range over the open ball $|\vec v|<c$ the tip of $\tilde{V}_{\Phi}$ runs over a three-dimensional quadric in the real four-space $\mathbb{B}_{\Phi}$. Written in the real coordinates $(\gamma c, \gamma\vec v)$ the quadric is
+The four-velocity is a unit timelike element: $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, identically in $\vec v$, so as the three components of $\vec v$ range over the open ball $|\vec v|<c$ the tip of $\tilde{V}_{\Phi}$ runs over a three-dimensional quadric in the real four-space $\mathbb{B}_{\Phi}$. Written in the real coordinates $(\gamma c, \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}})$ the quadric is
 $$
 (\gamma c)^2-\gamma^2\vec v^2 = c^2\gamma^2\Bigl(1-\vec v^{2}\Bigr) = c^2\cosh^{2}\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}} = c^2 ,
 $$
@@ -122,7 +122,7 @@ The boundary points are the lightlike ends of the chord, and this is why the met
 
 The classical formula that this packages is the relative velocity of two particles. Writing $\theta$ for the angle between the two velocities, the definition $v_{\mathrm{rel}} = c\tanh(d/c)$ inverts the proposition into
 $$
-\cosh\frac{d}{c} = \cosh\theta_{\mathrm{bst},1}\cosh\theta_{\mathrm{bst},2}-\cos\theta\,\sinh\theta_{\mathrm{bst},1}\sinh\theta_{\mathrm{bst},2} ,
+\cosh\frac{d}{c} = \cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}-\cos\theta\,\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2} ,
 $$
 and the relative speed is the fourth side of the relation, $v_{\mathrm{rel}} = c\tanh(d/c)$ with
 $$
@@ -138,7 +138,7 @@ Read as a statement of geometry rather than of kinematics, this is the **hyperbo
 
 For two boosts along the same line the composition is the degenerate triangle in which the three vertices are collinear in the geometry and the sides add. The rapidity is additive,
 $$
-\theta_{\mathrm{rap},\mathrm{tot}} = \theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2},\qquad v_{\mathrm{tot}} = c\tanh(\theta_{\mathrm{bst},1}+\theta_{\mathrm{bst},2}) = \frac{v_1+v_2}{1+v_1v_2},
+\theta_{\mathrm{rap},\mathrm{tot}} = \theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2},\qquad v_{\mathrm{tot}} = c\tanh(\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}) = \frac{v_1+v_2}{1+v_1v_2},
 $$
 which is Einstein's addition law, and the statement that the additive variable is the *arc length* in velocity space and not the velocity is the statement that the composition is not vector addition: a vector space would give $\vec v_{\mathrm{tot}} = \vec v_1+\vec v_2$, and the geodesic parametrised by arc length gives the formula above instead. The bound $v<c$ is the statement that the geodesic does not reach the boundary in finite arc length.
 
@@ -248,7 +248,7 @@ The composition of two boosts is the trigonometry of geodesic triangles. The rap
 | $d = \frac{c}{2}\lvert\log\frac{\lvert\vec v_1a\rvert\lvert\vec v_2b\rvert}{\lvert\vec v_1b\rvert\lvert\vec v_2a\rvert}\rvert$ | The same as a Cayley–Klein cross-ratio with the boundary |
 | $v_{\mathrm{tot}} = c\tanh(\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2})$ | Einstein addition, as the geodesic parametrisation |
 | $\cosh\rho = \cosh a\cosh b+\cos\theta\sinh a\sinh b$ | Composition law of two boosts (spherical type) |
-| $\cosh\frac{d}{c} = \cosh\theta_{\mathrm{bst},1}\cosh\theta_{\mathrm{bst},2}-\cos\theta\sinh\theta_{\mathrm{bst},1}\sinh\theta_{\mathrm{bst},2}$ | Relative velocity (hyperbolic law of cosines) |
+| $\cosh\frac{d}{c} = \cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}-\cos\theta\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2}$ | Relative velocity (hyperbolic law of cosines) |
 | $c\mapsto ic$ | Sommerfeld interchange of the hyperbolic and spherical representations |
 | $\theta_{\mathrm{wgn}} = \pi-(A+B+C) = A_{\mathrm{hyp}}/c^2$ | Wigner angle = hyperbolic area of the rapidity triangle |
 | $\theta_{\mathrm{wgn}} = \frac{ab}{2}-\frac{ab(a^2+b^2)}{24}+\cdots$ | Small-loop expansion; the Euclidean area is the leading term |

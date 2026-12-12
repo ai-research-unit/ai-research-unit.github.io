@@ -1,0 +1,706 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/2089275
+
+
+
+A Quaternionic Generalization of the Riccati Differential Equation
+
+Article · February 2001
+DOI: 10.1007/978-94-010-0862-4_14 · Source: arXiv
+
+
+
+
+CITATIONS                                                                                                  READS
+
+12                                                                                                         36
+
+
+3 authors, including:
+
+             Vladislav V Kravchenko
+             Center for Research and Advanced Studies of the National Polytechnic Institute
+             141 PUBLICATIONS 1,603 CITATIONS
+
+                 SEE PROFILE
+
+
+
+
+Some of the authors of this publication are also working on these related projects:
+
+
+                          DETERMINATION OF A LINEAR DIFFERENTIAL EQUATION ON HALF–LINE AND ITS SPECTRAL DISTRIBUTION FUNCTION FROM THE OTHERS RELATED View project
+
+
+
+                          Spectral Parameter Power Series Method applied to the analysis of optical and photonic fibers View project
+
+
+
+
+ All content following this page was uploaded by Vladislav V Kravchenko on 01 December 2015.
+
+ The user has requested enhancement of the downloaded file.
+                                          A quaternionic generalisation of the Riccati
+                                                     differential equation
+
+
+
+
+arXiv:math-ph/0101010v1 9 Jan 2001
+                                                                   Viktor Kravchenko,
+                                         Univ. do Algarve, Dep. Math., Campus de Gambelas, 8000 Faro, Portugal
+
+                                                                 Vladislav Kravchenko,
+                                          Esc. Sup. de Ing. Mec. y Eléc. del Inst. Polit. Nac., Dept. de Telecom.,
+                                                        Unidad Zacatenco, C.P. 07738, D.F., México
+
+                                                                   Benjamin Williams
+                                                        Esc. Sup. de Fis. Mat. del Inst. Polit. Nac.,
+                                                        Unidad Zacatenco, C.P. 07738, D.F., México
+
+                                                                     February 5, 2008
+
+
+                                                                           Abstract
+                                              A quaternionic partial differential equation is shown to be a gener-
+                                          alisation of the traditional Riccati equation and its relationship with the
+                                          Schrödinger equation is established. Various approaches to the problem of
+                                          finding particular solutions to this equation are explored, and the generali-
+                                          sations of two theorems of Euler on the Riccati equation, which correspond
+                                          to this partial differential equation, are stated and proved.
+
+
+                                     1    Introduction
+                                     The Riccati equation
+
+                                                                     ∂u = pu2 + qu + r,
+
+                                     where p, q and r are functions, has received a great deal of attention since a
+                                     particular version was first studied by Count Riccati in 1724, owing to both its
+                                     peculiar properties and the wide range of applications in which it appears. For
+                                     a survey of the history and classical results on this equation, see for example
+                                     [13], [5] and [12]. This equation can be reduced to its canonical form [4],
+
+                                                                        ∂y + y 2 = −v,                                    (1)
+
+                                     and this is the form that we will consider.
+
+
+
+                                                                               1
+   One of the reasons for which the Riccati equation has so many applications is
+that it is related to the general second order homogeneous differential equation.
+In particular, the one-dimensional Schrödinger equation
+
+                                  −∂ 2 u − vu = 0                               (2)
+
+where v is a function, is related to the (1) by the easily inverted substitution
+y = ∂u
+     u . This substitution, which as its most spectacular application reduces
+Burger’s equation to the standard one-dimensional heat equation, is the basis
+of the well-developed theory of logarithmic derivatives for the integration of
+nonlinear differential equations [11]. A generalisation of this substitution will
+be used in this work.
+    A second relation between the one-dimensional Schrödinger equation and
+the Riccati equation is as follows. The one-dimensional Schrödinger operator
+can be factorised in the form
+
+                      −∂ 2 − v(x) = −(∂ + y(x))(∂ − y(x))
+
+if and only if (1) holds.
+
+    Among the peculiar properties of the Riccati equation stand out two theo-
+rems of Euler, dating from 1760. The first of these [13] states that if a particular
+solution y0 of the Riccati equatuion is known, the substitution y = y0 + z re-
+duces (1) to a Bernoulli equation which in turn is reduced by the substitution
+z = u1 to a first order linear equation. Thus given a particular solution of the
+Riccati equation, the general solution can be found in two integrations. The
+second of these theorems [12] states that given two particular solutions y0 , y1
+of the Riccati equation, the general solution can be found in the form
+                                        R
+                                ky0 exp( y0 − y1 ) − y1
+                            y=         R                                         (3)
+                                 k exp( y0 − y1 ) − 1
+
+where k is a constant. That is, given two particular solutions of (1), the general
+solution can be found in one integration.
+    Other interesting properties are those discovered by Picard and Weyr [13].
+The first is that given a third particular solution y3 , the general solution can be
+found without integrating. That is, an explicit combination of three particular
+solutions gives the general solution. The second is that given a fourth particular
+solutions y4 , the cross ratio
+                                (y1 − y2 )(y3 − y4 )
+                                (y1 − y4 )(y3 − y2 )
+is a constant.
+    This article is concerned with a quaternionic generalisation of the Riccati
+equation and versions of the above-mentioned theorems of Euler corresponding
+to this generalisation. Some necessary notation will be introduced in Section ??.
+In Section 3 we propose the quaternionic generalisation of the Riccati equation,
+
+                                         2
+which is shown to be a good generalisation for various reasons, including that
+it is related to the three-dimensional Schrödinger equation
+
+                                    △u + vu = 0                                 (4)
+
+(where △ is the three-dimensional laplacian) in the same ways as the Riccati
+equation is related to (2). In Section 4, we turn our attention to cases in which
+particular solutions of (8) can be found, some of which differ considerably from
+the one-dimensional case. Finally, in Section 5, generalisations of Euler’s
+theorems will be stated and proved.
+
+
+2    Preliminaries
+The complex numbers and complex quaterions are denoted by C, H(C) respec-
+tively. The latter consists of elements of the form
+
+                                          3
+                                          X
+                                     a=         ak i k
+                                          k=0
+
+where the ak ∈ C and the base units ik satisfy the following rules of multiplica-
+tion
+
+
+               i20 = i0 = −i2k , i0 ik = i0 ik = ik , k = 1, 2, 3,
+            i1 i2 = −i2 i1 = i3 , i2 i3 = −i3 i2 = i1 , i3 i1 = −i1 i3 = i2 .
+
+The complex unit i commutes with the ik . Frequently it is useful to consider a
+quaternion a as being the sum of a scalar and a vector part, denoted respectively
+
+                                                         3
+                      a0 := Sc(a), −
+                                   →
+                                                         X
+                                   a := Vec(a) =               ak i k .
+                                                         k=1
+
+Conjugation is defined as follows,
+
+                                     a := a0 − −
+                                               →
+                                               a
+
+and the modulus is
+                             2
+                          |a| = a · a = a20 + a21 + a22 + a23
+
+so that in particular −→
+                       a 2 = − |−
+                                →  2
+                                a| .
+    Note that in terms of scalars and vectors, the quaternionic product can be
+written
+                          −
+                          →               −
+                                          →               −
+                                                          →            −
+                                                                       →
+                                                     D      E h          i
+    ab = (a0 + −→a )(b0 + b ) = a0 b0 + a0 b + b0 −
+                                                  →
+                                                  a − −→
+                                                       a, b + −   →
+                                                                  a × b
+
+
+                                           3
+where ha, bi is the standard inner product and [a × b] the standard cross product
+in R3 . In particular
+
+                                 −→           −→
+                                          D      E
+                             {−
+                              →
+                              a , b } = −2 −→
+                                            a, b                              (5)
+
+where {a, b} = ab + ba is the standard anticommutator.
+   In what follows functions g : Ω → H(C) will be considered, where Ω is some
+domain in R3 . The Moisil-Theodoresco operator D is defined on differentiable
+functions g as follows:
+
+                                        3
+                                        X
+                                 Dg =         ik ∂k g
+                                        k=1
+
+where ∂k = ∂x∂ k . Due to properties of the quaternionic product, this can be
+written
+
+                       Dg = − div −
+                                  →
+                                  g + grad g0 + rot −
+                                                    →
+                                                    g.
+
+Thus it follows that
+
+
+                               Sc(D−
+                                   →g ) = − div −
+                                                →
+                                                g,
+                              Vec(D−g
+                                   →) = rot −g
+                                             →,
+
+and for scalar functions u
+
+                                  Du = grad u.
+
+
+    The theorem of Leibnitz for this operator is the following: given a differen-
+tiable scalar function u and a differentiable quaternionic function g,
+
+                             D(ug) = D(u)g + uD(g).                           (6)
+
+   The logarithmic derivative (in the sense of Marchenko) of a scalar function
+u such that u 6= 0 in Ω, is defined as
+                                  ˇ
+                                  ∂u = u−1 Du.
+             ˇ is a vector. The derivative is logarithmic in the following sense:
+The function ∂u
+given two scalar functions u1 , u2 that do not vanish in Ω, formula (6) implies
+that
+
+                              ∂(u1 u2 ) = ˇ
+                              ˇ           ∂u1 + ˇ
+                                                ∂u2 .
+
+
+
+                                        4
+3     A three-dimensional generalisation of the Ric-
+      cati equation
+The substitution of the Jackiw-Nohl-Rebbi-’t Hooft ansatz [8] in the self-duality
+equation can be written [7] in the following quaternionic form
+
+                                               2
+                               ∂t g + Dg + |g| = 0                               (7)
+
+where the subscript t denotes differentiation with respect to time. This equation
+has obvious formal similarities with equation (1). In [9] the relation of (7) to
+the Füter operator
+
+                                      ∂t + D
+
+was shown. In particular, it was shown that for any f ∈ ker(∂t +D), the function
+                                               −→
+                                2(grad f0 − div f )
+                                        f0
+is a solution of (7), that is, a class of instantons was obtained. In what follows we
+will concentrate on the case of time independent, purely vectorial quaternionic
+functions, but the nonhomogeneous equation will be considered.
+
+    The following result generalises to three dimensions the relation, mentioned
+in the introduction, between the one-dimensional Schrödinger operator and the
+Riccati differential equation via the logarithmic derivative.
+                                                      −→      ˇ is a solution of
+Proposition 1 ϕ is a solution of (4) if and only if f := ∂ϕ
+                                   −
+                                   → − →
+                                  Df + f 2=v                                     (8)
+                                                            −
+                                                            → ˇ
+    Proof. Suppose that there exists a function ϕ such that f = ∂ϕ. Applying
+
+(6) gives
+                           −→   1             1
+                          D f = 2 h∇ϕ, ∇ϕi − △ϕ,
+                               ϕ              ϕ
+                          −→2     1
+                           f = − 2 h∇ϕ, ∇ϕi ,
+                                 ϕ
+so that − ϕ1 △ϕ = v, or equivalently △ϕ + vϕ = 0. Conversely, given a solution
+          −
+          → ˇ
+ϕ of (4), f = ∂ϕ  is a solution of (8).
+
+   In [2] and [3] it was shown that the three-dimensional Schrödinger operator
+can be factorised in the following way
+                                             −
+                                             →           −
+                                                         →
+                        −△ − vI = (D + M f )(D − M f )
+
+                                         5
+                                         −
+                                         →        −→
+where I is the identity operator and M f q := q f , if and only if equation (8)
+holds.
+    Thus the two relations between the Riccati equation (1) and the one-dimensional
+Schrödinger equation (2) mentioned in the introduction have natural counter-
+parts relating (8) and the three-dimensional Schrödinger equation (4). These
+relationships suggest that (8) can be considered a good generalisation of (1). It
+                             −→
+should also be noted that if f = fk (xk )ik , then (8) is reduced to
+
+                                ∂k fk + fk2 = −v.
+
+That is, a one-dimensional solution of (8) is a solution of (1). Equation (8) will
+be refered to as the Riccati PDE.
+   Note that the scalar and vector components of equation (8) are respectively
+                                   −→ −  →
+                              − div f + f 2 = v,
+                                         −→
+                                      rot f = 0.
+
+The second equation implies that for a simply-connected domain Ω, there exists
+                             −→
+a scalar function ϕ such that f = grad ϕ. Substituting this in the first equation
+gives
+
+                             △ϕ + h∇ϕ, ∇ϕi = −v.                              (9)
+
+This equivalence of the Riccati PDE with a scalar elliptic partial differential
+equation will be used frequently in what follows.
+   It should also be noted that if the function v in (8) is zero, the substitution
+−
+→ ˇ
+ f = ∂ϕ reduces the equation to
+
+                                    △ϕ = 0.
+
+Thus the homogeneous Riccati equation can be solved explicitly, and its solu-
+                       ˇ where ϕ ∈ ker △. This generalises the highly restricted
+tions are of the form ∂ϕ,
+class of solutions of the homogeneous equation (1), which are precisely functions
+of the form
+                                       1
+                                          ,
+                                      x+c
+c constant.
+
+
+
+4    Particular solutions of the equation
+
+
+In the next section it will be shown that given one solution of the Riccati PDE
+it can be linearised. Thus in this section we discuss some possibilities for
+
+                                        6
+obtaining particular solutions of (8). First we note that if the function v is of
+the form
+
+                         v(x) = v1 (x1 ) + v2 (x2 ) + v3 (x3 ),
+                   −→
+then assuming that f = f1 (x1 )i1 + f2 (x2 )i2 + f3 (x3 )i3 , equation (8) reduces to
+the system of Riccati ordinary differential equations
+
+                          ∂k fk + fk2 = −vk , k = 1, 2, 3.
+
+Thus in this case, a particular solution of (8) can be found if and only if each
+of the above equations can be solved. Obviously, if any of the vk ’s are zero,
+this task is greatly simplified. This situation corresponds to the Schrödinger
+equation (4) with potential v of the form given above, in which case the variables
+can be separated.
+    The existence of a large class of solutions of the homogeneous equation, as
+described in Section 3, motivates the following procedure, which reduces (8)
+to various scalar differential equations. Substituting the sum of two functions
+−
+→ −    →
+ f 1 , f 2 ∈ C 1 (Ω) into equation (8) gives the following possible decomposition:
+                            −→      −→
+                           D f 1 + f 21 = v1 ,
+                            −→      −→
+                           D f 2 + f 22 = v2 ,
+                             −
+                             → −    →
+                            { f 1 , f 2 } = v3 ,
+                                       v = v1 + v2 + v3.
+                     −
+                     → −   →
+   In particular, if f 1 , f 2 are solutions of the homogeneous equation, this is
+reduced to
+                         −
+                         → −    →          ˇ 1 , ∂ϕ
+                                                 ˇ 2 = v,
+                        { f 1 , f 2 } = −2 ∂ϕ                                   (10)
+
+where ϕ1 , ϕ2 are harmonic functions.
+                −
+                →
+   If ϕ1 = x1 , f 1 = xi11 , this becomes
+
+                                          1
+                                 ∂1 ϕ2 = − vx1 ϕ2
+                                          2
+which has solution
+                                               1
+                                                   Z
+                        ϕ2 = A(x2 , x3 ) exp(−         vx1 dx1 )
+                                               2
+where A(x2 , x3 ) is an arbitrary function. Thus if ϕ2 ∈ ker △ and ϕ2 satisfies
+the above equation, the sum
+                                      i1
+                                         +ˇ
+                                          ∂ϕ2
+                                      x1
+is a particular solution of the Riccati PDE.
+
+                                            7
+   If instead of choosing ϕ1 as above ϕ1 = ϕ2 is substituted in (10), the eikonal
+equation
+                                   ˇ 2 = −v
+                                 2(∂ϕ)                                      (11)
+results. Thus for a scalar function ϕ ∈ ker △3 , which is also a solution of the
+                        −
+                        →
+above eikonal equation, f = 2 ˇ∂ϕ is a solution of (8).
+
+Example 2 Let ϕ be the fundamental solution of the laplacian △,
+                                          1
+                                  ϕ=           .
+                                        4π |x|
+This function is harmonic and positive in any domain Ω which does not include
+the origin. Furthermore it satisfies equation (11) with
+                                            1
+                                   v=           2.
+                                        |x|
+Thus
+                                  → −2−
+                                  −      →x
+                                  f =     2
+                                      |x|
+is a solution of (8).
+
+
+
+5      Generalisations of Euler’s theorems on the Ric-
+
+       cati equation
+
+We now state and prove the generalisations to the Riccati PDE of Euler’s the-
+orems on the Riccati equation that were mentioned in the introduction. The
+first of these theorems states that given a particular solution of the Riccati
+differential equation, the equation can be linearised.
+                                                             −
+                                                             →
+Proposition 3 (Generalisation of Euler’s first theorem) Let h = grad ξ be an
+
+
+arbitrary particular solution of (8). Then
+                                  −→ −     −
+                                           →
+                                   f =→g + h                                (12)
+is also a solution of (8), where −
+                                 →   ˇ and Ψ is a solution of the equation
+                                 g = ∂Ψ
+                            △Ψ + 2 h∇ξ, ∇Ψi = 0,                            (13)
+or equivalently of
+                                div(e2ξ ∇Ψ) = 0.                            (14)
+
+
+                                        8
+   Proof. Substituting (12) in (8) gives
+                                  −→→
+                         D−→g + { h, −g }+−
+                                          →
+                                          g2=0
+or alternatively, using (5)
+                                    −→ −
+                                   D     E
+                          D−
+                           →
+                           g −2      h,→
+                                       g +−→
+                                           g 2 = 0.                           (15)
+
+Note that, as in (8), the vector part of (15) is rot −
+                                                     →
+                                                     g = 0, so that
+                                   −
+                                   →
+                                   g = grad Φ
+for some function Φ. If Ψ = eΦ , this is equivalent to
+                                    −
+                                    →   ˇ
+                                    g = ∂Ψ.
+Equation (15), written in terms of Ψ, is
+                 1            1 2          1
+              −    (∇Ψ)2 − △Ψ − h∇ξ, ∇Ψi + 2 (∇Ψ)2 = 0,
+                Ψ2           Ψ  Ψ         Ψ
+so that (15) is equivalent to
+                              △Ψ + 2 h∇ξ, ∇Ψi = 0.
+Noting that
+       div(e2ξ ∇Ψ) = 2e2ξ h∇ξ, ∇Ψi + e2ξ △Ψ = e2ξ (△Ψ + 2 h∇ξ, ∇Ψi),
+this equation can be rewritten in the form
+                                div(e2ξ ∇Ψ) = 0.
+
+
+     Equation (13) is the well-known transport equation, which appears for ex-
+ample in the Ray Method of approximations of solutions to the wave equation,
+coupled with the eikonal equation[1]. Equation (14) appears in various applica-
+tions, for example in electrostatics [10], where e2ξ is the dielectric permeability
+and Ψ is the electric field potential, and as the continuity equation of hydrome-
+chanics in the case of a steady flow, where e2ξ is the density of the medium
+[6].
+
+Remark 4 From (14) we have that
+                                 e2ξ ∇Ψ = rot −
+                                              →
+                                              s
+for some vector-valued function −s
+                                →, or
+
+                                ∇Ψ = e−2ξ rot −
+                                              →
+                                              s,
+where −
+      →
+      s must satisfy the condition
+                               rot(e−2ξ rot −
+                                            →
+                                            s)=0
+as e−2ξ rot −
+            →
+            s must be the gradient of some function.
+
+                                        9
+   As mentioned in the introduction, given two particular solutions y1 , y2 of
+
+the Riccati ordinary differential equation the general solution can be found in
+one integration. A natural question is whether this property extends to the
+Riccati PDE. The form (3) of the general solution found in this case, suggests
+a similar substitution in (8). This line of reasoning gives the following result.
+                                                             −
+                                                             →
+Proposition 5 (Generalisation of Euler’s second theorem) Let h 1 = grad ξ1
+    −
+    →
+and h 2 = grad ξ2 be two particular solutions of (8). Then there exists a scalar
+function ϕ such that
+                                     −
+                                     →     −→
+                            −
+                            →        h 1w − h 2
+                            f = ∇ϕ =
+                                       w−1
+is also a solution of (8), where w = Aeξ1 −ξ2 , A ∈ C.
+
+   Proof. Equation (8) is equivalent to
+
+
+
+                             △ϕ + h∇ϕ, ∇ϕi = −v                             (16)
+       −
+       →
+where f = grad ϕ. The scalar functions ξ1 and ξ2 are two solutions of (16).
+Substituting the expression
+                                  ∇ξ1 w − ∇ξ2
+                                                                            (17)
+                                     w−1
+for ∇ϕ into this equation, where w is a scalar function, gives
+                               
+                    ∇ξ1 w − ∇ξ2
+       △ϕ = div
+                       w−1
+              (w − 1)(w△ξ1 + ∇w · ∇ξ1 − △ξ2 ) − ∇w · (w∇ξ1 − ∇ξ2 )
+            =
+                                      (w − 1)2
+and
+                             (w∇ξ1 )2 − 2w∇ξ1 · ∇ξ2 + (∇ξ2 )2
+                h∇ϕ, ∇ϕi =                                    .
+                                         (w − 1)2
+
+Simplifying and using the fact that ξ1 and ξ2 are solutions of (16), the equation
+is reduced to
+                                     ∇w
+                         ∇ log w =      = ∇(ξ1 − ξ2 ),
+                                     w
+so that
+
+                                  w = Aeξ1 −ξ2
+
+                                       10
+for an arbitrary constant A ∈ C. It remains to show that the expression (17)
+is the gradient of some scalar function ϕ. This is the case if the rotational
+of (17) disappears. This is shown as follows, where the identities rot ∇ϕ =
+   −→ −  →
+0, f × f = 0 are used.
+                                                  
+            ∇ξ1 w − ∇ξ2           ∇ξ1 w           ∇ξ2
+      rot                 = rot           − rot
+               w−1                w−1             w−1
+                                   w                w
+                          = grad        × ∇ξ1 +        rot ∇ξ1
+                                  w−1             w−1
+                                   1                1
+                          − grad        × ∇ξ2 −        rot ∇ξ2
+                                 w−1             w−1
+                                   w                    1
+                          = grad        × ∇ξ1 − grad        × ∇ξ2
+                                  w−1                 w−1
+                            (w − 1)∇w − w∇w                 ∇w
+                          =                      × ∇ξ1 +           × ∇ξ2
+                                  (w − 1)2                (w − 1)2
+                               ∇w
+                          =           × ∇(ξ2 − ξ1 )
+                            (w − 1)2
+                                 Aeξ1 −ξ2
+                          =−              ∇(ξ2 − ξ1 ) × ∇(ξ2 − ξ1 )
+                                 (w − 1)2
+                          = 0.
+
+
+
+    It must be noted that the new solution gained is not necessarily the general
+solution, but a larger class of solutions. The following example illustrates this.
+
+Example 6 Consider (8) with v = −1,
+                                  −→ − →
+                                 D f + f 2 = −1.
+
+Two solutions of this equation are h1 = i1 = grad x1 , h2 = i2 = grad x2 .
+Applying the above result gives the class of solutions
+                            i1 Aex1 −x2 − i2
+                                             , A ∈ C,
+                             Aex1 −x2 − 1
+ however a third solution h3 = i3 is not included in the above expression as a
+special case.
+
+
+References
+ [1] V.M. Babic, V.S. Buldyrev, Short-wavelength diffraction theory, Berlin:
+     Springer-Verlag, 1991.
+ [2] S. Bernstein, Factorization of solutions of the Schrödinger equation, In:
+     Proceedings of the symposium Analytical and numerical methods in quater-
+     nionic and clifford analysis, Seiffen, 1996.
+
+                                         11
+                          [3] S. Bernstein, K. Gürlebeck, On a higher dimensional Miura transform,
+                              Complex Variables, 1999, vol.38, p307-319.
+                          [4] Y. Bogdanov, S. Mazanik, Y. Syroid, Course of differential equations,
+                              Minsk, Universitetskae, 1996 (in Russian)
+                          [5] H.T. Davis, Introduction to nonlinear differential and integral equations,
+                              New York: Dover Publications, 1962.
+                          [6] R. Fox, A. McDonald, Introduction to fluid mechanics, New York, John
+                              Wiley & Sons, 1978.
+                          [7] F. Gürsey, M.C. Tze, Complex and quaternionic analyticity in chiral and
+                              gauge theories, Part I, Ann. Phys, 1980, v.12, p29-130.
+                          [8] R. Jackiw, C. Nohl, C. Rebbi, Conformal properties of pseudoparticle con-
+                              figurations, Phys Rev D, v15, 1977, p1642
+                          [9] V. Kravchenko, V. Kravchenko, On some nonlinear equations generated by
+                              Fueter type operators, Zeit. für Anal. und ihre Andwend, v13, 1994, p599.
+                         [10] L. Landau, E. Lifschitz, Electrodynamics of continuous media, Oxford:
+                              Pergamon Press 1968.
+                         [11] V.A. Marchenko, Nonlinear equations and operator algebras, Dordrecht:
+                              Kluwer Academic Publishers, 1988.
+                         [12] W. Reid, Riccati differential equations, New York: Academic Press, 1972.
+                         [13] G. Watson, A treatise on the Bessel functions, Cambridge: Cambridge
+                              University Press, 1922.
+
+
+
+
+                                                               12
+
+
+
+
+View publication stats
+

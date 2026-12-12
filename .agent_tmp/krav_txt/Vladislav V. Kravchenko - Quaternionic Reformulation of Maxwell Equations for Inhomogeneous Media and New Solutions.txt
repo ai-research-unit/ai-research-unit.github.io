@@ -1,0 +1,493 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/2089396
+
+
+
+Quaternionic Reformulation of Maxwell Equations for Inhomogeneous Media
+and New Solutions
+
+Article in Zeitschrift für Analysis und ihre Anwendungen = Journal of analysis and its applications · May 2001
+DOI: 10.4171/ZAA/1063 · Source: arXiv
+
+
+
+
+CITATIONS                                                                                                  READS
+28                                                                                                         64
+
+
+1 author:
+
+             Vladislav V Kravchenko
+             Center for Research and Advanced Studies of the National Polytechnic Institute
+             141 PUBLICATIONS 1,603 CITATIONS
+
+                 SEE PROFILE
+
+
+
+
+Some of the authors of this publication are also working on these related projects:
+
+
+                          DETERMINATION OF A LINEAR DIFFERENTIAL EQUATION ON HALF–LINE AND ITS SPECTRAL DISTRIBUTION FUNCTION FROM THE OTHERS RELATED View project
+
+
+
+                          Spectral Parameter Power Series Method applied to the analysis of optical and photonic fibers View project
+
+
+
+
+ All content following this page was uploaded by Vladislav V Kravchenko on 10 June 2013.
+
+ The user has requested enhancement of the downloaded file.
+                                      Quaternionic reformulation of Maxwell’s equations
+
+
+
+
+arXiv:math-ph/0104008v1 4 Apr 2001
+                                            for inhomogeneous media and new solutions
+
+                                                                 Vladislav V. Kravchenko
+                                                          Departamento de Telecomunicaciones,
+                                                   Escuela Superior de Ingenierı́a Mecánica y Eléctrica,
+                                            Instituto Politécnico Nacional, C.P. 07738, D.F., MEXICO
+                                                          e-mail: vkravche@maya.esimez.ipn.mx
+
+                                                                      February 5, 2008
+
+
+                                                                            Abstract
+
+                                              We propose a simple quaternionic reformulation of Maxwell’s equations for
+                                           inhomogeneous media and use it in order to obtain new solutions in a static
+                                           case.
+
+
+                                         Keywords: inhomogeneous media, quaternionic analysis, Maxwell’s equations
+                                         AMS subject classification: 30 G 35, 78 A 25, 78 A 30
+
+
+
+                                     1     Introduction
+                                     The algebra of quaternions was applied to the study of Maxwell’s equations starting
+                                     from the work of J. C. Maxwell himself. The standard reference for the quaternionic
+                                     reformulation of Maxwell’s equations is the work [4], where the Maxwell equations for
+                                     vacuum were written in a simple and compact form. In this relation we should mention
+
+                                                                                1
+also the earlier article [13]. Some new integral representations for electromagnetic
+quantities based on the idea of quaternionic diagonalization of Maxwell’s equations
+for homogeneous media were obtained in [6] (see also [12, Chapter 2]). A review of
+different applications of quaternionic analysis to the Maxwell equations can be found
+in [3]. In the recent work [9] with the aid of quaternionic analysis techniques the
+Maxwell equations for inhomogeneous but slowly changing media were diagonalized
+and new solutions obtained. Nevertheless even the question: how to write the Maxwell
+equations for arbitrary inhomogeneous media in a compact quaternionic form remained
+open. In the present work we propose such a reformulation and use it for obtaining
+new results in the static case.
+
+
+
+
+2     Preliminaries
+We denote by H(C) the algebra of complex quaternions (=biquaternions). The ele-
+ments of H(C) are represented in the form q = 3k=0 qk ik , where qk ∈ C , i0 is the
+                                             P
+
+unit and ik , k = 1, 2, 3 are standard quaternionic imaginary units. We will use also
+the vector representation of complex quaternions: q = q0 + −
+                                                           →
+                                                           q , where −
+                                                                     →
+                                                                     q = 3 qk ik .
+                                                                         P
+                                                                            k=1
+                                                                        3
+The vector parts of complex quaternions we identify with vectors from C . The prod-
+uct of two biquaternions can be written in the following form
+
+
+
+                 p · q = p0 q0 − < −
+                                   →
+                                   p ,−
+                                      →
+                                      q > + [−
+                                             →
+                                             p ×−
+                                                →
+                                                q ] + p0 −
+                                                         →
+                                                         q + q0 −
+                                                                →
+                                                                p,
+
+where < −
+        →
+        p ,−
+           →
+           q > and [−
+                    →
+                    p ×−
+                       →
+                       q ] denote the usual scalar and vector products respec-
+tively.
+    We will use the following notations for the operators of multiplication from the
+left-hand side and from the right-hand side
+
+                            p
+                                Mq = p · q   and M p q = q · p.
+
+
+
+                                              2
+Remark 1 The scalar product of the vectors −
+                                           →
+                                           p and −
+                                                 →
+                                                 q can be represented as follows
+
+                                       1 −→      −→ →
+                             <−
+                              →
+                              p ,−
+                                 →
+                                 q >= − ( p M + M p )−
+                                                     q.
+                                       2
+
+    On the set of differentiable H(C) -valued functions the Moisil-Theodoresco operator
+is defined by the expression Df = 3k=1 ik ∂k f . In a vector form this expression can
+                                     P
+
+be written as follows
+
+                                       −→                −→
+                             Df = − div f + grad f0 + rot f ,
+
+where the first term is the scalar part of the biquaternion Df and the last two terms
+represent its vector part.
+    Let us note some simple properties of the operator D which will be used in this
+work. Let ϕ be a scalar function and f be an H(C) -valued function. Then
+
+                               D(ϕ · f ) = Dϕ · f + ϕ · Df,
+
+and
+
+                                      grad ϕ
+                               (D −          )f = ϕD(ϕ−1 f ).                       (1)
+                                        ϕ
+
+
+
+
+3     Quaternionic reformulation of Maxwell’s equa-
+      tions
+The Maxwell equations for complex amplitudes of the time-harmonic electromagnetic
+field have the form
+
+                                  −→                   −→
+                             div(ε E ) = ρ,       div(µ H ) = 0,                    (2)
+
+
+                          −
+                          →      −→ − →               −→       −→
+                      rot H = iωε E + j ,          rot E = −iωµ H ,                 (3)
+
+
+
+                                              3
+      −
+      →     −
+            →
+where E and H are C3 -valued functions; ω is the frequency; ε is the permittivity
+and µ is the permeability of the medium. We suppose ε and µ to be two times
+differentiable complex valued functions with respect to each coordinate xk , k = 1, 2, 3 .
+Note that they are always different from zero.
+   The equations (2) can be rewritten as follows
+
+                                  −
+                                  →     grad ε −→    ρ
+                              div E + <       , E >=
+                                          ε          ε
+
+and
+
+                                  −
+                                  →     grad µ −→
+                              div H + <       , H >= 0.
+                                          µ
+
+Combining these equations with (3) we have the Maxwell equations in the form
+
+                            −→    grad ε −→       −→ ρ
+                           D E =<       , E > −iωµ H −
+                                    ε                  ε
+
+and
+
+                           −→    grad µ −→       −→ − →
+                          D H =<       , H > +iωε E + j .
+                                   µ
+
+Taking into account Remark 1 we rewrite them as follows
+
+                           1 grad ε −→    1 grad ε −
+                                                   →  −→ ρ
+                    (D +           ) E = − M ε E − iωµ H −
+                           2 ε            2                ε
+
+and
+
+                          1 grad µ −→    1 grad µ −
+                                                  →  −→ − →
+                   (D +           ) H = − M µ H + iωε E + j .
+                          2 µ            2
+
+Due to (1) we obtain
+
+                        1   √ −  →     −
+                                       → →         −→ ρ
+                        √ D( ε · E ) + E · −
+                                           ε = −iωµ H −
+                         ε                              ε
+
+and
+
+                         1  √ −  →     −
+                                       → →        −→ − →
+                        √ D( µ · H ) + H · −
+                                           µ = iωε E + j ,
+                          µ
+
+
+                                            4
+where
+                             √                           √
+                      −
+                      →  grad ε                   −
+                                                  →  grad µ
+                      ε = √                 and   µ = √     .
+                             ε                           µ
+
+Introducing the notations
+
+                   → √ −
+                   −    →            → √ −
+                                     −     →          √
+                   E = εE ,          H = µ H and k = ω εµ,
+
+we finally arrive at the following system
+
+                                   −→ −→       −→   ρ
+                             (D + M ε ) E = −ik H − √                                (4)
+                                                      ε
+
+and
+
+                                  −→ − →     −→ √ −→
+                            (D + M µ ) H = ik E + µ j ,                              (5)
+
+which is equivalent to (2), (3). This pair of equations is the quaternionic reformulation
+of the Maxwell equations for inhomogeneous media.
+    The operator D + M α , with α being a constant complex quaternion was studied
+in detail in [12]. Note that −
+                             →
+                             ε and −
+                                   →
+                                   µ are constants if ε and µ are functions of the
+form exp(ax1 + bx2 + cx3 + d) with constant a , b and c . For the case when α is
+not a constant there were proposed some classes of exact solutions in [8], [10] and [11].
+In the same articles the reader can see that the classical Dirac operator with different
+potentials is closely related to the operator D + M α . A simple matrix transform
+proposed in [7] turns the classical Dirac operator into the operator D + M α , where
+α contains the mass and the energy of the particle as well as the terms corresponding
+to potentials.
+   In a static case ( ω = 0 ) we arrive at the equations
+
+                                      −→ −→      ρ
+                                (D + M ε ) E = − √ ,
+                                                  ε
+
+and
+
+                                      −→ − → √ −→
+                                (D + M µ ) H = µ j .
+
+                                             5
+                                                                   −
+                                                                   →
+Thus we are interested in the solutions for the operator D + M α , where the complex
+quaternion −
+           →α has the form −   →
+                               α = (grad ϕ)/ϕ and the function ϕ is different from
+                                                 −
+                                                 →
+zero. Note that due to (1) the operator D + α M permits a complete study which can
+be found in [14], because it practically reduces to the operator D . In the case of the
+                  −
+                  →
+operator D + M α the situation as we will see later on is quite different.
+   Consider the equation
+
+                                         −→ −→
+                                   (D + M α ) f = 0.                                    (6)
+
+Denote
+                                             ∆ϕ
+                                        v=      .
+                                             ϕ
+In other words ϕ is a solution of the Schrödinger equation
+
+                                    −∆ϕ + vϕ = 0.                                       (7)
+
+
+Proposition 2 Let ψ be another solution of (7). Then the function
+
+                                    −
+                                    →
+                                    f = (D − −
+                                             →
+                                             α )ψ                                       (8)
+
+is a solution of (6).
+
+   Proof. The proof consists of a simple calculation. Consider
+
+                       −
+                       →               Dϕ            Dϕ
+                      D f = −∆ψ − Dψ ·      − ψ · D(    )
+                                         ϕ           ϕ
+                                                     2
+                                       Dϕ          Dϕ        ∆ϕ
+                          = −vψ − Dψ ·     +ψ·            +ψ
+                                        ϕ          ϕ         ϕ
+                                   Dϕ       Dϕ      −
+                                                    → →
+                          = −(Dψ −     · ψ)    =−f ·−    α.
+                                    ϕ        ϕ
+
+
+   This proposition gives us the possibility to reduce the solution of (6) to the Schrödinger
+equation (7). Moreover, if ψ is a fundamental solution of the Schrödinger operator:
+
+                                    (−∆ + v)ψ = δ,
+
+                                             6
+                  −
+                  →                                                              −→
+then the function f defined by (8) is a fundamental solution of the operator D +M α
+that can be seen following the proof of Proposition 2.
+
+Remark 3 The proposition 2 is closely related to the factorization of the Schrödinger
+operator proposed in [1], [2]. Namely, for a scalar function u we have the equality
+
+                         (D + M α )(D − M α )u = (−∆ + v)u,
+
+if the complex quaternionic function α satisfies the equation
+
+                                     Dα + α2 = −v.                                 (9)
+
+It is easy to check that for α = (grad ϕ)/ϕ the equation (9) is equivalent to (7).
+Equation (9) can be considered as a natural generalization of the ordinary differential
+Riccati equation. In [5] and [15] the corresponding generalizations of the well known
+Euler theorems for the Riccati equation were obtained.
+
+   Let us consider the following simple example of application of the Proposition 2.
+
+Example 4 Consider equation (6) in some domain Ω ⊂ R3 and let ∆ϕ/ϕ = −c2 in
+Ω , where c is a complex constant. In this case we are able to construct a fundamental
+                                 −
+                                 →
+solution for the operator D + M α . Denote
+                                             eic|x|
+                                     ψ(x) =         .
+                                            4π |x|
+This is a fundamental solution of the operator −∆−c2 . Then the fundamental solution
+          −
+          →
+of D + M α is constructed as follows
+      −→              grad ϕ(x) eic|x|       x       x    grad ϕ(x)     eic|x|
+       f (x) = (D −            )        = (− 2 + ic     −           )·         ,
+                        ϕ(x)     4π |x|     |x|     |x|     ϕ(x)       4π |x|
+where x = 3k=1 xk ik .
+          P
+
+                                                                                      −
+                                                                                      →
+   Note that it is not clear how to obtain this result for the Maxwell operators D+M ε
+            −
+            →
+and D + M µ using other known methods.
+
+Acknowledgement 5 The author wishes to express his gratitude to Prof. Vladimir
+Rabinovich for useful discussions.
+   This work was supported by CONACYT, project 32424-E.
+
+
+                                            7
+References
+[1] S. Bernstein, Factorization of solutions of the Schrödinger equation, In: Proceed-
+   ings of the symposium Analytical and numerical methods in quaternionic and Clif-
+   ford analysis, Seiffen, 1996.
+
+[2] S. Bernstein, K. Gürlebeck, On a higher dimensional Miura transform, Complex
+   Variables, 1999, vol.38, 307-319.
+
+[3] K. Gürlebeck, W. Sprössig Quaternionic and Clifford calculus for physicists and
+   engineers. Chichester: Wiley & Sons, 1997.
+
+[4] K. Imaeda A new formulation of classical electrodynamics. Nuovo Cimento, 1976,
+   v. 32 B, # 1, p. 138-162.
+
+[5] V. G. Kravchenko, V. V. Kravchenko, B. D. Williams A quaternionic generalisa-
+   tion of the Riccati differential equation. Available from xxx.lanl.gov.arXiv:math-
+   ph/0101010; submitted for publication.
+
+[6] V. V. Kravchenko On the relation between holomorphic biquaternionic functions
+   and time-harmonic electromagnetic fields. Deposited in UKRINTEI 29.12.1992 un-
+   der Nr. 2073-Uk-92 (in Russian).
+
+[7] V. V. Kravchenko On a biquaternionic bag model. Zeitschrift für Analysis und ihre
+   Anwendungen, 1995, v. 14, # 1, 3–14.
+
+[8] V. V. Kravchenko A new method for obtaining solutions of the Dirac equation.
+   Zeitschrift für Analysis und ihre Anwendungen, 2000, v.19, #3, 655-676.
+
+[9] V. V. Kravchenko A new approach for describing electromagnetic wave propagation
+   in inhomogeneous media. Zeitschrift für Analysis und ihre Anwendungen, 2000,
+   v.19, #4, 903-912.
+
+
+
+
+                                            8
+                         [10] V. V. Kravchenko On a new approach for solving Dirac equations with some poten-
+                            tials and Maxwell’s system in inhomogeneous media. Birkhäuser Verlag, Operator
+                            Theory: Advances and Applications, vol. 121, 278-306, 2001.
+
+                         [11] V. V. Kravchenko, M. Ramı́rez T. New exact solutions of the massive Dirac equa-
+                            tion with electric or scalar potential. Mathematical Methods in the Applied Sci-
+                            ences, 2000, v. 23, 769-776.
+
+                         [12] V.V.Kravchenko, M.V.Shapiro Integral representations for spatial models of math-
+                            ematical physics. Pitman Research Notes in Mathematics Series, v. 351. Harlow:
+                            Addison Wesley Longman, 1996, 256 pp.
+
+                         [13] M. S. Shneerson On Moisil monogenic functions. Mat. Sbornik, 1958, v. 44, # 1,
+                            p. 113-122 (in Russian).
+
+                         [14] W. Sprößig On the treatment of non–linear boundary value problems of a disturbed
+                            Dirac equation by hypercomplex methods. Complex Variables, 1993, v. 23, 123–130.
+
+                         [15] B. Williams Una generalización cuaterniónica de la ecuación de Riccati. Master
+                            thesis, National Polytechnic Institute, Mexico City, 16.03.2001.
+
+
+
+
+                                                                   9
+View publication stats
+

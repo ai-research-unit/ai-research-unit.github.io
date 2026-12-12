@@ -42,7 +42,7 @@ $$
 
 ### The Trace
 
-The trace of a representation is its **character**, and on the maximal torus — a rotation by $\theta_{\mathrm{rot}}$ about an axis and a boost of rapidity $\theta_{\mathrm{bst}}$ along it — it factorises:
+The trace of a representation is its **character**, and on the maximal torus — a rotation by $\theta_{\mathrm{rot}}$ about an axis and a boost of rapidity $\theta_{\mathrm{rap}}$ along it — it factorises:
 
 $$
 \chi_{j_1,j_2}(\theta_{\mathrm{rot}},\theta_{\mathrm{rap}})
@@ -51,7 +51,7 @@ $$
 \frac{\sin\bigl((j_2+1)(\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2\bigr)} .
 $$
 
-The two factors are the same function of the two conjugate complex parameters $\theta_{\mathrm{rot}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the $SU(2)$ character $\frac{\sin((j_i+1)\theta_{\mathrm{rot}}/2)}{\sin(\theta_{\mathrm{rot}}/2)}$, bounded and periodic; at $\theta_{\mathrm{rot}}=0$ both become hyperbolic, $\frac{\sinh((j_i+1)\theta_{\mathrm{bst}}/2)}{\sinh(\theta_{\mathrm{bst}}/2)}$, and **unbounded** in $\theta_{\mathrm{rap}}$. That unboundedness is the whole content of the next two sections.
+The two factors are the same function of the two conjugate complex parameters $\theta_{\mathrm{rot}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the $SU(2)$ character $\frac{\sin((j_i+1)\theta_{\mathrm{rot}}/2)}{\sin(\theta_{\mathrm{rot}}/2)}$, bounded and periodic; at $\theta_{\mathrm{rot}}=0$ both become hyperbolic, $\frac{\sinh((j_i+1)\theta_{\mathrm{rap}}/2)}{\sinh(\theta_{\mathrm{rap}}/2)}$, and **unbounded** in $\theta_{\mathrm{rap}}$. That unboundedness is the whole content of the next two sections.
 
 Writing the formula with a compact factor of argument $\theta_{\mathrm{rot}}$ and a hyperbolic factor of argument $\theta_{\mathrm{rap}}$ — which is a common shortcut in the literature — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.
 
@@ -157,7 +157,7 @@ $$
 | $(j_1,j_2)$ | $d$ | growth of the norm |
 |---|---|---|
 | $(0,0)$ | $0$ | bounded |
-| $(1,0)$, $(0,1)$ | $\tfrac12$ | $e^{\theta_{\mathrm{bst}}/2}$ |
+| $(1,0)$, $(0,1)$ | $\tfrac12$ | $e^{\theta_{\mathrm{rap}}/2}$ |
 | $(1,1)$ | $1$ | $e^{\theta_{\mathrm{rap}}}$ |
 | $(2,0)$ | $1$ | $e^{\theta_{\mathrm{rap}}}$ |
 | $(2,2)$ | $2$ | $e^{2\theta_{\mathrm{rap}}}$ |
@@ -200,7 +200,7 @@ The finite-dimensional representations of the Lorentz algebra are labelled $(\tf
 | $(\tfrac{j_1}{2},\tfrac{j_2}{2})$, $(m,n)$ | the finite-dimensional labels |
 | $\chi_{j_1,j_2}$ | the character, the trace of the representation |
 | $\theta_{\mathrm{rot}}$ | the rotation angle of the torus element |
-| $\theta_{\mathrm{bst}}$ | the boost rapidity of the torus element |
+| $\theta_{\mathrm{rap}}$ | the boost rapidity of the torus element |
 | $d=\tfrac12(j_1+j_2)$ | the unitarity defect |
 | self-conjugate | $m=n$, so that $\overline{(m,n)}\cong(m,n)$ |
 | inertia | the number of positive and negative signs of an invariant form |

@@ -1,0 +1,995 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/342355252
+
+Ether and photons In biquaternionic presentation
+Article in Journal of Applied Physics · June 2020
+DOI: 10.14445/23500301/IJAP-V7I1P114
+
+CITATIONS
+
+READS
+
+0
+
+125
+
+1 author:
+Lyudmila Alexeyevna Alexeyeva
+Institute of Mathematics and Mathematical Modeling, Ministry of Education and Science of the Republic of Kazakhstan
+95 PUBLICATIONS 239 CITATIONS
+SEE PROFILE
+
+All content following this page was uploaded by Lyudmila Alexeyevna Alexeyeva on 22 June 2020.
+The user has requested enhancement of the downloaded file.
+
+SSRG International Journal of Applied Physics (SSRG-IJAP) – Volume 7 Issue 1 – Jan to April 2020
+
+Ether and photons In biquaternionic
+presentation
+Alexeyeva L.A.
+Institute of Mathematics and Mathematical Modeling, Kazakhstan
+Abstract
+The paper is related to the construction of
+solutions of biquaternionic equation of either. It is
+Electro-Gravimagnetic (EGM) field equation which
+is generalization of Maxwell equations for EM-field
+in biquaternions algebra. The special class of
+solutions of this biquaternionic wave (biwave)
+equation is mono-chromatic wave solutions that
+describe periodic oscillations and waves of a fixed
+frequency. Here, fundamental and generalized
+solutions of this equation are constructed and studies
+that describe photons as EGM waves of a fixed
+frequency, emitted by EGM charges and EGM
+currents. Solutions of the homogeneous biwave
+equation are also constructed that describe free
+photons as free EGM waves of a fixed frequency. The
+density and motion of photons, their energymomentum are determined. Solutions of the
+homogeneous biwave equation are also constructed
+that describe free photons as free EGM waves of a
+fixed frequency. Based on them, a biquaternion
+representation of light and its energy-momentum
+density are given.
+Keywords: ether, electro-gravimagnetic field,
+biquaternion, photon, Maxwell equation, stationary
+oscillations, energy-momentum, light
+I. INTRODUCTION
+In [1–5], the author developed a
+biquaternion model of the electro-gravimagnetic field
+(EGM field), EGM charges and EGM currents, and
+EGM
+interactions
+based
+on
+biquaternion
+generalizations of the Maxwell and Dirac equations.
+Note that the biquaternion representation of
+Maxwell's equations, which describes the relationship
+of the EM field with electric charges and currents, is
+based on the representation of the EM field vectors in
+the form of one biquaternion with a certain restriction
+on its scalar part, which is zero. The Maxwell
+equations in the biquaternionic representation are
+equivalent to one biquaternion wave equation
+(biwave equation), which expresses the chargecurrent biquaternion through the biquaternionic
+gradient (bigradient) of the EM field. The
+biquaternion wave equation belongs to the class of
+hyperbolic and describes solutions of hyperbolic
+systems of 8 differential equations in partial
+derivatives of the first order. Note that the
+quaternionic representation of Maxwell's equations
+
+ISSN: 2350 - 0301
+
+began with Maxwell himself and has a rather
+extensive bibliography ([6-16] and others).
+Removing the restriction on the zero scalar
+part of the biquaternion of EM field intensity allows
+us to give a biquaternion representation of the EGM
+field, as well as a biquaternion representation of mass
+charges and currents, which contains the EGM
+charge in the complex scalar part, and the EGM field
+strength vector in the complex vector part. The latter
+contains the electric field strength (in the real part)
+and the gravimagnetic field strength in the complex
+field. It is the union of the vortex magnetic field with
+the potential gravitational field into one
+gravimagnetic field.
+We name ether the EGM field, which is
+described by the biquaternion of the strength of the
+EGM field. Its scalar part is naturally called the
+density of the ether. And the vector part, by
+construction, describes the strength of the electric and
+gravimagnetic fields. The biwave equation in this
+case expresses EGM charges and currents through the
+bigradient of the EGM field strength.
+The present work is related to the
+construction of periodic solutions of the EGM field
+equation. A special class of solutions of the biwave
+equation is monochromatic wave solutions that
+describe periodic oscillations and waves of a fixed
+frequency. The equation for biquaternionic
+amplitudes of oscillations (biamplitute) is the
+stationary biwave equation, in this case becomes
+elliptical. Here, fundamental and generalized
+solutions of this equation are constructed that
+describe photons as EGM waves of a fixed frequency,
+emitted by EGM charges and EGM currents.
+Solutions of the homogeneous biwave equation are
+also constructed that describe free photons as free
+EGM waves of a fixed frequency.
+II. SCALAR AND VECTOR COMPLEX
+CHARACTERISTICS OF EGM FIELD
+We introduce the notation for the known and
+new quantities to describe the EGM field, electric and
+gravimagnetic charges.
+- Vectors E, H are the electric and gravimagnetic
+fields;
+- Scalars ρE, ρH are densities of electric and
+gravimagnetic charges (mass charges);
+- Vectors jE, jH are densities of electric and
+gravimagnetic currents.
+Here we combined a potential gravitational
+field with a vortex magnetic field, which, along with
+
+www.internationaljournalssrg.org
+
+Page 96
+
+SSRG International Journal of Applied Physics (SSRG-IJAP) – Volume 7 Issue 1 – Jan to April 2020
+
+electric charges and currents, allows us to introduce a
+gravimagnetic charge and current. Using these values,
+we introduce the following complex characteristics of
+the EGM field:
+- ether tension
+A  AE  iAH   E  i  H ,
+- ether density
+  i E /    H /  ,
+- charge density
+   E /   i H /  ,
+- current density
+
+F B  ( f  F ) (b  B)
+(1)
+
+ fb  (F , B)  { fB  bF  [F , B]}
+
+J  J E  iJ H    j E  i  j H .
+Here  E ( x, t ), j E ( x, t ) are densities of electric charge
+and current;  H ( x, t ), j H ( x, t ) are densities of
+gravimagnetic charge and current. Constants 𝜀, 𝜇are
+electrical conductivity and magnetic permeability of
+vacuum, c  1/  is the speed of light.
+Note that such complex characteristics for
+the EM-field were introduced by Hamilton, which
+allows a system of 8 Maxwell equations (two vector
+for the rotors E and H and two scalar for their
+divergence) to be reduced to 4 equations (one vector
+and one scalar for rotor and divergence of the
+complex vector of EM-field intensity). Generalized
+and fundamental solutions for such a Hamiltonian
+system of equations were constructed by the author in
+[16].
+The system of Maxwell equations allows
+further generalization in biquaternions algebra, which
+leads it to a single biquaternionic wave equation.
+
+III. EITHER AND CHARGE-CURRENT
+BIQUATERNIONS
+Let us introduce the following biquaternions
+of electro - gravimagnetic field, mass charges and
+
+
+
+Here we use the conjugated biquaternion:
+A*  A  ,where A a  A is mutual biquaternion.
+Everywhere the line above the symbol means the
+complex conjugation of the scalar and vector parts of
+the biquaternion.
+When determining the energy-momentum,
+the operation of quaternion multiplication is used
+according to the rule:
+
+Hereinafter, we use the Hamiltonian scalar-vector
+notation of biquaternions:
+
+B  b  B, G  g  G ,
+denoting scalar and vector parts with the same
+lowercase and capital letters in italics (with the
+exception of basic elements em , m  0,1,2,3, of
+biquaternion algebra). In formulas (1)
+3
+
+( F , B)   F j B j ,
+j 1
+
+[ F , B] 
+
+k ,l ,m1
+
+the scalar and vector product of these vectors,  klm
+is the pseudo-Levi-Civita tensor,.
+In the case of a zero density of the EGM
+field (α = 0), the energy-momentum biquaternion
+contains the known density of the EM field, and in
+the vector part, the Pointing vector:
+
+
+
+W  0,5 A  0,5( A, A* )  0,5  E   H
+2
+
+2
+
+2
+
+,
+
+P  A  A*  c1E  H
+
+
+
+currents in Murkowski space   ( , x) : x  R3 ,
+
+  ct , t is time, c is light speed:
+
+3
+
+  klm Fk Bl em ,
+
+The biquaternion of the energy-momentum of an
+EGM charge-current has the form:
+
+tension
+
+A( , x)  i ( , x)  A( , x),
+charge-current
+Θ( , x)  i  ( , x)  J ( , x),
+Either energy-momentum
+Ξ ( , x)  0,5A A * 
+ w( , x)  iP( , x)
+charge-current energy-momentum
+Ξ   0,5Θ Θ*  w  iP
+
+ISSN: 2350 - 0301
+
+
+
+Ξ   W  iP  0,5Θ Θ* 
+
+ 0,5   J
+2
+
+2
+
+  i Re   J   0,5Im  J , J 
+
+(2)
+
+IV. THE RELATIONSHIP BETWEEN
+EITHER
+AND
+CHARGE–
+CURRENT.
+GENERALIZED MAXWELL EQUATION
+The relationship between the intensity of the
+EGM field and the density of the EGM of chargecurrents has the form of a generalized Maxwell
+equation in the biquaternion form. For this,
+differential operators are introduced - mutual bi-
+
+www.internationaljournalssrg.org
+
+Page 97
+
+SSRG International Journal of Applied Physics (SSRG-IJAP) – Volume 7 Issue 1 – Jan to April 2020
+
+gradients  ,  , whose action is determined by the
+rule of quaternion multiplication:
+
+ B
+
+   b i (, B    B  i  b  [, B] 
+   b i div B    B  igradb  i rotB
+
+Φ( , x)  Φ( x, )exp(i )
+
+Using them, we represent this relationship in the form
+of the following postulate [1-5].
+Postulate 1. EGM charges-current are a
+bigradient of e EGM field tension:
+
+(  )A( , x)  Θ( , x)
+
+(3)
+
+(4)
+
+Hence, for α = 0, the Hamiltonian form [18] of the
+Maxwell equations follows:
+div A    ( , x),
+ A  i rot A  J ( , x)
+
+ i  i  Φ
+
+EGM charges-currents (substance) are
+derivatives of the EGM field (ether)
+Those of the two states of matter (matter and field),
+the field is primary, and the substance is secondary.
+Substance it is a physical manifestation of the
+heterogeneity and motion of the ether.
+Next, we will build monochromatic OAM
+solutions for describing photons - EGM waves on air
+with an oscillation frequency
+V. BIQUATERNIONS OF PHOTONS
+We construct and study the properties of the
+monochromatic solutions of GMEq that we use to
+describe the photons emitted by the EGM chargecurrents which are on the right side of this equation.
+In particular, we consider the case of harmonic
+oscillations with a frequency when the right-hand
+side of (1) has the form:
+
+ISSN: 2350 - 0301
+
+i Φ  Θ( x, )
+
+From here we get the stationary equation for
+biamplitudes–
+photon equation:
+ Φ( x)  iΘ( x)
+
+(7)
+
+Here, the operators      are called  gradients. Their composition is commutative and
+equal to the scalar Helmholtz operator:
+
+
+                2  
+(8)
+
+(5)
+
+from which, writing out the real and imaginary parts,
+we get the classic Maxwell system.
+Therefore, we call equation (1) the
+generalized Maxwell equation (GMEq). And
+postulate 1 should be called Maxwell's law for the
+EGM field. It has a deep physical meaning, namely:
+
+(6)
+
+In this case, from equation (3) it follows
+
+This biwave equation is equivalent to a system of two
+scalar and vector equations:
+
+ ( , x)     divA,
+J ( , x)  i grad   A  i rot A
+
+(5)
+
+Here is the complex biamplitude from the class of
+generalized biquaternions, whose components are
+generalized functions of slow growth: Θ( x)  B'( R3 ) .
+Similarly, a solution of Eq. (1) can be represented in
+a similar form:
+
+   i   b( , x)  B( , x)  
+
+ A
+
+Θ( , x)  Θ( x, )exp(it ) .
+
+We use this property to construct solutions (7).
+Taking from it a mutual  - gradient we obtain the
+inhomogeneous Helmholtz equation
+
+    Φ( x, )  i Θ( x, )
+
+
+2
+
+
+
+(9)
+
+to which each component of the biquaternion satisfies.
+The solution of this equation is easy to construct if to
+use the fundamental solution of the Helmholtz
+equation, which satisfies the radiation conditions of
+Somerfield. It has the form [18]:
+
+ ( x, )  
+
+ei x
+4 x
+
+(10)
+
+Taking into account the time factor, it describes
+diverging harmonic spherical waves that satisfy the
+Somerfield radiation conditions [18].
+From (9), using the properties of the
+fundamental solution and the properties of
+convolution, we obtain a solution, that has the form
+of convolution. That is
+photon biquaternion
+
+www.internationaljournalssrg.org
+
+Page 98
+
+SSRG International Journal of Applied Physics (SSRG-IJAP) – Volume 7 Issue 1 – Jan to April 2020
+
+Φ( x,  )  i Θ  
+
+
+i x
+i  
+e 
+ Θ( x. ) 
+
+4
+x 
+
+
+(11)
+
+the photon energy propagations at a fixed point in
+space:
+
+w0 
+
+Definition. Let’s call a photon elementary,
+generated by a concentrated EGM charge of the form:
+
+ 2
+1 
+ 
+,
+2
+ x 
+2 x 
+1
+
+2
+
+P 
+0
+
+
+iΘ( x,  )ei   ( x) ei .
+We
+calculate
+representation using (11):
+
+its
+
+biquaternionic
+
+eir 
+1 
+
+  ex  i    
+4 r 
+r 
+
+
+eir
+eir 
+1
+x
+0  
+, 0  
+ i   ex , ex 
+4 r
+4 r 
+r
+r
+(12)
+It describes a spherical EGM wave in ether, emitted
+by a concentrated electric charge. It moves at a speed
+of 1 (in the original space-time at the speed of light c)
+and decays at infinity as 1 / r. Amplitudes of its
+EGM density and EGM tension are proportional to
+its frequency:
+
+The energy-momentum
+photon is equal to
+
+2
+
+(14)
+
+and can be represented as
+
+ 4
+
+Φ( x, )     a j j ( x, )e j 
+ j 0
+
+
+(15)
+
+where the scalar potential 0 ( x, ) and vector
+potential  j ( x,  )e j are arbitrary solutions of the
+homogeneous Helmholtz equation.
+A simple solution to this equation is plane
+harmonic wave (taking into account the time
+exponent):
+k 
+
+(16)
+
+which propagate in the direction of the vector k at a
+speed of 1 ( a j are arbitrary complex constants). We
+
+1
+r
+
+2  2
+
+density of an elementary
+
+consider each of these terms separately.
+The biamplitude of the free planar harmonic
+photons generated by potential for j=0 has the form
+
+Φ0k ( x, )   0  0  grad0 
+
+Ξ 0  w0  iP0  0,5Φ0 Φ0 
+
+
+    Φ( x, )  0
+
+ j (x, )  exp(i(k, x)),
+
+
+,
+4 r
+
+4 r
+
+(13)
+
+As follows from (9), its solution satisfies to
+homogeneous Helmholtz equation
+
+r  x . As a result, we obtain the biquaternion of an
+elementary photon, whose biamplitude is
+
+1
+
+ex
+
+ Φ( x)  0
+
+1
+e
+1  eir
+eir 
+  
+  
+ grad
+,
+4
+r
+4  r
+r 
+
+0 ( x,  ) 
+
+2
+
+VI. FREE PHOTONS AS PLANE HARMONIC
+EGM WAVES
+
+i r
+
+0 ( x,  ) 
+
+ x
+
+(12)
+
+Let’s consider the solutions of the homogeneous
+photon equation (7):
+
+
+1
+eir 
+Φ0 ( x,  )     ( x) 
+
+4
+r 
+
+
+Φ0 ( x,  )  0   0  
+
+2
+
+
+
+
+1   
+1  
+  ex  i      ex  i    
+x   
+x  
+2 x 
+
+
+
+1  2
+1
+
+ 
+ i 2 ex 
+2 
+2
+ x 
+2 x
+
+1
+
+2
+
+ ei (k , x ) (1  iek )
+
+(17)
+
+where ek  k /  .
+EGM density, EGM tension and their
+amplitudes are
+
+0k  ei (e , x ) , 0k  ,
+k
+
+From here we get photon energy density
+
+w0 and
+
+Pointing vector P0 , which determines the direction of
+
+ISSN: 2350 - 0301
+
+k0  ikei (e , x ) ,
+
+www.internationaljournalssrg.org
+
+k
+
+k0  .
+
+Page 99
+
+SSRG International Journal of Applied Physics (SSRG-IJAP) – Volume 7 Issue 1 – Jan to April 2020
+
+Note, in this EGM wave vectors of electric and
+gravimagnetic fields are parallel : E H . The density
+of its energy-momentum is
+
+Ξ k0 ( x,  )  0,5 Φk0 Φk0 *   2 (1  iek )
+Its energy density and Pointing vector are constant,
+independent of x:
+w0k   2 , P0k   2 ek
+
+If e[ j ] perpendicular to k ( cos( j )  0 ), it is
+transversely polarized harmonic EGM wave with
+zero EGM density and Pointing vector. Such wave is
+named a tensional wave.
+But if (k , e j )  0 this EGM wave has
+longitudinal part in electric and gravimagnetic
+tensions. Using these free harmonic photons and
+formula (14), we obtain a biquaternionic
+representation of plane harmonic photons:
+
+(18)
+4
+
+It is plane longitudinal harmonic EGM wave.
+The biamplitude of a free photon generated
+by the j-th vector potential (j=1, 2, 3) has the next
+form
+
+Φkj ( x,  )    j e[ j ]  
+
+ ik j ei (k , x )  ei (k , x ) e[ j ]  rot  ei (k , x ) en jn  
+
+ ei ( k , x ) ik j ei (k , x )  e[ j ]ei (k , x )   lmn el  m ei (k , x ) jn  
+ ei (k , x ) ik j  e[ j ]  i mjl km el  
+
+
+
+
+
+ ei (k , x ) ik j  e[ j ]  i k , e j 
+
+Φk ( x,  )   a j (k )Φkj 
+j 0
+
+
+
+4
+
+  a j (k )  kj ( x,  )  kj ( x,  )
+j 0
+
+(17)
+
+
+
+where a j ( x ) are arbitrary functions or constants.
+They are propagate in the direction of a wave vector
+k at the speed of 1 (in the original space-time with
+the speed of light c and frequency ωc). Its
+longitudinal part in a vector addend is a light pressure
+p(x,ω) which we observed in practice:
+
+p( x, )   a j (k )  kj ( x, ), ek  .
+4
+
+j 0
+
+(19)
+The EGM density and EGM tension and their
+amplitudes are
+
+VII. BIQUATERNIONIC REPRESENTATION
+OF LIGHT
+
+ kj ( x,  )  ik j ei (k , x ) ,  kj ( x,  )   cos( j ) ,
+
+Consider
+the
+photons
+emitted
+by
+monochromatic charges-currents. Using the property
+of convolution differentiation, from formula (11) we
+obtain the following biquaternionic representation
+through elementary photons
+
+kj ( x,  )    e[ j ]  i[ek , e j ] ei (k , x ) ,
+kj ( x,  )   2  cos 2 ( j ),
+cos( j )  (e[ j ] , ek ) .
+Note, in this EGM wave the vectors of
+electric and gravimagnetic tensions (E and H) are
+perpendicular as in classic electrodynamics.
+The density of its energy-momentum is
+
+where
+
+
+
+ ik  e  i k, e  
+
+
+
+j
+
+ 0.5 k 2j   2  k , e j 
+
+
+
+
+
+2
+
+[ j]
+
+  ik e 
+
+j
+
+j [ j]
+
+0.5 k   2  i k j e[ j ] 
+2
+
+(18)
+
+Here, the convolution for regular biquaternions has
+the next integral representation:
+
+Φ( x,  )  i  Θ( x  y, ) Φ0 ( y, )dy1dy2 dy3
+R3
+
+Ξ kj ( x,  )  0,5Φkj Φkj * 
+
+0,5 ik j  e[ j ]  i k , e j 
+
+Φ( x,  )  iΘ( x. )  Φ0 ( x,  )
+
+  2 1  i cos( j )e[ j ] 
+
+Тноsе EGM charges and currents are emitters of
+elementary photons, the intensity of which is
+determined by their biquaternion densities.
+The energy-momentum density of such
+photons is equal to:
+
+Ξ  ( x,  )  0,5Φ Φ 
+
+Its energy density and Pointing vector also are
+constant, independent of x:
+
+
+ Θ  Φ  
+ 0,5  Θ  Φ   Φ  Θ 
+0 *
+
+ 0,5 Θ  Φ0
+
+0
+
+0*
+
+(19)
+
+*
+
+wkj ( x, )   2 , Pjk ( x, )   2 cos( j )e[ j ] (20)
+
+ISSN: 2350 - 0301
+
+www.internationaljournalssrg.org
+
+Page 100
+
+SSRG International Journal of Applied Physics (SSRG-IJAP) – Volume 7 Issue 1 – Jan to April 2020
+
+Light contains a whole spectrum of frequencies and
+can be represented as a cloud of elementary photons
+in the form of the Fourier integral:
+2
+
+Λ ( x, )   Φ( x,  )ei d 
+1
+
+(20)
+
+2
+
+ i  Θ( x. )  Φ ( x,  )e
+0
+
+ i
+
+d
+
+1
+
+where (1,  2) is the spectral interval of light (visible
+photons). Accordingly, it is also possible to
+determine the density of its energy-momentum:
+
+Ξ Λ ( x, t )  Λ ( x, t ) Λ  ( x, t )
+
+(21)
+
+In a similar way, we can build a cloud of free photons:
+
+Ο( x, ) 
+4 2
+
+
+   ei Ω j ( x,  )   b j (k ,  )Φkj ( x,  )dS (k )  d,
+j  0 1
+k 
+
+
+Ο
+*
+Ξ ( x, )  0,5 Ο( x, ) Ο ( x, )
+(22)
+where b j ( x,  ), Ω j ( x,  ) are arbitrary regular
+functions and biquaternions that admit such a
+convolution. Apparently, such biquaternions describe
+ball lightning.
+
+Note that these formulas can also be used for
+singular biquaternions, such as simple and dabble
+layers. Only in this case, convolutions must be taken
+according to the convolution rules for generalized
+functions [18].
+VIII. CONCLUSION
+The arbitrariness of the functions included in
+the determination of the solutions of the photon
+equation allows us to construct an infinite number of
+the most diverse solutions for photons, light, photon
+clouds from the formulas presented, which can be
+done by an interested reader. It would be useful to
+give such a construction to students and
+undergraduates as programming exercises, which
+would allow them to show their ingenuity and skills
+in the study of a wide variety of light phenomena.
+At the end of the article, a few words about
+gravitational waves, for which so hunt for physicistsexperimenters. As follows from the formulas for
+ether and photons, no pure gravitational waves exist.
+Any changes of gravitational field lead to changing
+of electromagnetic field.
+Photons themselves are electro-gravimagnetic
+waves. They contain a gravitational wave as a
+component of the EGM wave. It is the gravitational
+component that determines the light pressure, well
+known in practice.
+
+ISSN: 2350 - 0301
+View publication stats
+
+Also note that he proposed biquaternionic
+theory of ether and photons is very constructive. It
+allows determining its characteristics at any point in
+space-time what is impossible in models of quantum
+mechanics.
+REFERENCES
+[1] Alexeyeva L.A. The equations of interaction of A-fields and
+the laws of Newton. News of National Academy of
+Sciences of Kazakhstan. A physical and mathematical
+series, 2004, No. 3, 45-53 (in Russian).
+[2] Alexeyeva L.A. Field analogues of Newton's laws for one
+model of the electro-gravimagnetic field. Hypercomplex
+numbers in geometry and physics, 6(2009), No. 1, 122-134
+(in Russian).
+[3] Alexeyeva L.A. Newton’s laws for a biquater-nionic model
+of electro-gravimagnetic fields, charges, currents, and their
+interactions, Journal of Physical Mathematics, 2009, issue
+1. Article ID S090604, 5 pages, doi:10.4303/jpm/S090604
+[4] Alexeyeva L. A. Biquaternionic Form of Laws of ElectroGravimagnetic Charges and Currents Interactions. Journal
+of Modern Physics, 2006, issue 7, 1351–1358.
+http://dx.doi.org/10.4236/jmp.2016.711121.
+[5] Alexeyeva L.A. Biquaternionic model of electrogravimagnetic fields an interactions. Advances in
+theoretical and computational physics, 2(2019), issue 6, 1-8
+(presented, Abstracts of 2nd Global Summit on Physics.
+Plenary forum, Paris. 26-27 September 2019, 19).
+[6] Hamilton W. R. On a new Species of Imaginary Quantities
+connected with a theory of Quaternions. Proceedings of the
+Royal Irish Academy, Nov 13, 1843, 424–434.
+[7] Edmonds J.D. Eight Maxwell equations as one
+quaternionic. Amer. J. Physics, 46(1978), No. 4, 430.
+[8] Shpilker G.L. Hypercomplex solutions of Maxwell's
+equations. Reports of Academy of Sciences of USSR.
+272(1983), No 6, 1359-1363.
+[9] Rodrigues, W. A., Jr., Capelas de Oliviera E. Dirac and
+Maxwell equations in the Clifford and spin Clifford
+bundles. Int. Journal of Theoretical Physics, 29(1990), 397–
+412.
+[10] Finkelstein D., Jauch J. M., Schiminovich S., Speiser D.
+Foundations of quaternion quantum mechanics. J. Math.
+Phys, 3(1992), No. 2, 207–220.
+[11] Adler S. L. Quaternionic quantum mechanics and quantum
+fields. New York: Oxford University Press, 1995.
+[12] De Leo S., Rodrigues Jr. W. A. Quaternionic quantum
+mechanics: from complex to complexities quaternions. Int.
+J. Theor. Phys. -36 (1997), 2725–2757.
+[13] Efremov A.P. Quaternions: Algebra, Geometry and
+Physical Theories. Hypercomplex Numbers in Geometry
+Physics, 2004, No.1, 111-127.
+[14] Acevedo M., Lopez-Bonilla J., Sanchez - Meraz M.
+Quaternions,
+Maxwell
+Equations
+and
+Lorentz
+Transformations, Apeiron, 12(2005), No. 4, 371-379.
+[15] Marchuk N.G. Clifford Field Theory and Algebra
+Equations. Moscow-Izhevsk, 2009.
+[16] Alexeyeva L.A. Biquaternions algebra and its applications
+by solving of some theoretical physics equations. Clifford
+Analysis, Clifford Algebras and their Applications, 7(2012),
+No 1, 19-39.
+[17] Alexeyeva L.A. Hamiltonian form of Maxwell equations
+and its generalized solutions. Differential Equations,
+39(2003), No. 6, 769-776.
+[18] Vladimirov V.S. The equations of mathematical physics,
+Moscow:Nauka, 1976 (in Russian).
+
+This work was supported by the Ministry of
+Education and Science of the Republic of Kazakhstan
+(Grant ARO 05132272)
+
+www.internationaljournalssrg.org
+
+Page 101
+
+

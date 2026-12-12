@@ -29,16 +29,16 @@ verified on a hundred states to $2.8\times10^{-17}$: the impurity is a quarter o
 
 ### 3. The congruence is a Lorentz transformation and does not preserve the slice
 
-For $\tilde U=\cosh(\theta_{\mathrm{bst}}/2)e_t+i\sinh(\theta_{\mathrm{bst}}/2)\vec u$ (rapidity $\theta_{\mathrm{bst}}$, real unit axis $\vec u$) and $\tilde Q=h_te_t+i\vec h$, splitting $\vec h$ into $h_\parallel=\vec h\cdot\vec u$ and $\vec h_\perp$:
+For $\tilde U=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ (rapidity $\theta_{\mathrm{rap}}$, real unit axis $\vec u$) and $\tilde Q=h_te_t+i\vec h$, splitting $\vec h$ into $h_\parallel=\vec h\cdot\vec u$ and $\vec h_\perp$:
 
 $$
-\mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{bst}}+h_\parallel\sinh\theta_{\mathrm{bst}}\bigr)e_t+i\bigl(h_\parallel\cosh\theta_{\mathrm{bst}}+h_t\sinh\theta_{\mathrm{bst}}\bigr)\vec u+i\vec h_\perp ,
+\mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{rap}}+h_\parallel\sinh\theta_{\mathrm{rap}}\bigr)e_t+i\bigl(h_\parallel\cosh\theta_{\mathrm{rap}}+h_t\sinh\theta_{\mathrm{rap}}\bigr)\vec u+i\vec h_\perp ,
 $$
 
 which is the Lorentz transformation of $(h_t,\vec h)$ along $\vec u$ — a computation, not an analogy — verified on a hundred random boosts and states to $1.8\times10^{-15}$. On a state the doubled scalar part of the image is
 
 $$
-2\,\mathrm{Sc}\,\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_\Psi)=\cosh\theta_{\mathrm{bst}}+s_\parallel\sinh\theta_{\mathrm{bst}},
+2\,\mathrm{Sc}\,\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_\Psi)=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}},
 $$
 
 equal to one only at $\theta_{\mathrm{rap}}=0$: the image is not a normalised state, and the representative must be chosen again — that is what "projective" means here, and it is the definition of the Klein model, whose points are rays of the cone. The radius is therefore a coordinate the group discards and not one it preserves; after projection it moves by velocity addition, $r'=(r+\tanh\theta_{\mathrm{rap}})/(1+r\tanh\theta_{\mathrm{rap}})$. The invariance sits in $N$, and everything beside it runs:

@@ -1,0 +1,938 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/283850726
+
+Generalized Dirac Equation with Vector Structural Coefﬁcient and Its
+Generalized Solutions in Biquaternions Algebra
+Article in Journal of Mathematics and System Science · August 2015
+DOI: 10.17265/2159-5291/2015.08.001
+
+CITATIONS
+
+READS
+
+0
+
+38
+
+1 author:
+Lyudmila Alexeyevna Alexeyeva
+Institute of Mathematics and Mathematical Modeling, Ministry of Education and Science of the Republic of Kazakhstan
+95 PUBLICATIONS 239 CITATIONS
+SEE PROFILE
+
+All content following this page was uploaded by Lyudmila Alexeyevna Alexeyeva on 14 June 2017.
+
+The user has requested enhancement of the downloaded file.
+
+D
+
+Journal of Mathematics and System Science 5 (2015) 309-314
+doi: 10.17265/2159-5291/2015.08.001
+
+DAVID PUBLISHING
+
+Generalized Dirac Equation with Vector Structural
+Coefficient and Its Generalized Solutions in
+Biquaternions Algebra
+L.A. Alexeyeva
+Institute of mathematics and mathematical modeling, Almaty, Kazakhstan.
+Received: March 17, 2015 / Accepted: April 20, 2015 / Published: August 25, 2015.
+Abstract: On the base of differential biquaternions algebra and theories of generalized functions the biquaternionic wave equation of
+general type is considered under vector representation of its structural coefficient. Its generalized decisions in the space of tempered
+generalized functions are constructed. The elementary twistors and twistor fields are built and their properties are investigated.
+Introduction. The proposed by V.P. Hamilton quaternions algebra [1] and its complex extension - biquaternions algebra are very
+convenient mathematical tool for the description of many physical processes. At presence these algebras have been actively used in in
+the work of various authors to solve a number of problems in electrodynamics, quantum mechanics, solid mechanics and field theory.
+The properties of these algebras are actively studied in the framework of the theory of Clifford algebras. In the papers [2, 3] the
+differential algebra of biquaternions has been elaborated for construction of generalized solutions of the biquaternionic wave (biwave)
+equations. The particular types of biwave equations were considered, which are equivalent to the systems of Maxwell and Dirac
+equations and their generalizations, their biquaternionic decisions also were constructed. Here the biwave equation is considered with
+vector structural coefficient which is biquaternionic generalization of Dirac equations. Their generalized solutions in the space of
+tempered distributions are defined and their properties are researched.
+Keywords: Biquaternionic wave equation, Dirac equation, generalized solution, elementary twistor
+
+1. Generalized Dirac
+Structural Coefficient
+
+Equation
+
+with
+
+Let’s consider the linear biquaternionic differential
+equations of the type:
+
+∇ ± B + F  B= G (τ , x), (τ , x) ∈ . (1)
+The structural coefficient F= f + F is constant
+biquaternion ( f is complex number, F is complex
+
+3D-vector). Biquaternionic multiplications is defined
+so
+
+F  B = ( f + F )  (b + B ) =
+fb − ( F , B ) + fB + bF + [ F , B ],
+where ( F , B ), [ F , B ] are the scalar and vector
+Corresponding author: L.A. Alexeyeva, Institute of
+mathematics and mathematical modeling, Almaty, Kazakhstan.
+E-mail: alexeeva@math.kz.
+
+productions of corresponding vectors.
+The action of differential biquaternionic operators
+(mutual bigradients)
+
+∇ ± =∂τ ± i∇
+are determined as
+
+∇ ± B(τ , x)  ( ∂τ ± i∇ )  ( b(τ , x) + B(τ , x) )
+= ∂τ b  idivB ± igradb + ∂τ B ± irotB
+(accordingly to upper or lower sign), ∇ = (∂1 , ∂ 2 , ∂ 3 )
+is gradient,  is Minkowski space.
+
+Since the equation (1) is equivalent to systems of
+hyperbolic type and brings to solving the wave
+equations, we name them biwave equations of general
+type. Special cases of this equation when
+F = 0 и F = f is complex number give
+biquaternionic representation of Maxwell and Dirac
+
+Generalized Dirac Equation with Vector Structural Coefficient and Its Generalized Solutions in
+Biquaternions Algebra
+
+310
+
+equations.
+Here we consider the case when F = F is complex
+vector. Hereinafter we ’ll build the decisions of the
+equation (1) for upper sign (+). The decisions for lower
+sign (-) possible to get of them by use of the operation
+of complex conjugation.
+In this case the Eq. (1) has have the form:
+
+( ∂τ + i∇ + F ) B= G.
+
+(2)
+
+We’ll construct the solutions of this equation with use
+of theory of generalized functions [4].
+
+ψ0
+
+=
+
++
+F
+
++
+
+−
+F
+
+ψ0
+
+−
+F
+
+0
+
+(6)
+
+∑ D−F ψ 0 ∗ C0 
+
+( ∇ + F )( ∇ − F ) (ψ ∗ G ) =
++
+
+−
+
+( ψ + 2i( F ,∇ψ ) + ( F , F )ψ ) ∗ G =
+δ (τ )δ ( x) ∗ G = G.
+For each summand of second sum we have
+
+( ∇ + F )( ∇ − F ) ψ ∗ C =
++
+
+D+F D−F = D−F D+F = ( ∇ + + F )  ( ∇ − − F ) =
+= +( F , F ) + 2i ( F ,∇),
+
+(3)
+
+where  ∂τ2 − ∆ is wave D’Alembert’s operator, ∆
+is Laplace operator. Using (3) we get from (2)
+
+D D B= {+( F , F ) + 2i ( F ,∇)} B= D G= Q.
+−
+F
+
+I.e. each component B satisfies to the equation
+
+u + ( F , F )u + 2i( F ,∇u=) q(τ , x)
+
+(4)
+
+with corresponding component of Q in right part.
+Theorem 1. Decisions of generalized biwave
+equation (2) possible to present in the form
+
+B = D−Fψ ∗ G + B 0 = ψ ∗ D−F G + B 0 , (5)
+where ψ (τ , x) are fundamental decisions of Eq. (4)
+
+(for q = δ (τ )δ ( x) ), and B (τ , x) is solutions of
+homogeneous Eq. (2) (for G = 0 ):
+0
+
+0
+
+such convolution.
+Proof. In virtue of linearity of the Eq. (1), it is
+enough to prove the statement for each summand in
+formula (5). We substitute first summand in equation
+(2) and, using (3), get
+
+−
+
+Easy to check that their superposition is commutative
+and possesses following useful property
+
++
+F
+
+0
+
+ψ 0 (τ , x) are solutions of homogeneous scalar Eq. (4),
+C 0 (τ , x) are arbitrary biquaternions which allow
+
+D =∇ + F , D =∇ − F .
+
+−
+F
+
+0
+
+−
+F
+
+ψ0
+
+2. Generalized Solutions of Dirac Equation
+with Vector Structural Coefficient
+Let’s introduce the mutual operators of the type
+
+∑ D ψ ∗ C= ∑ψ ∗ D C
+
+0
+B=
+
+
+
+
+
+−
+
+
+
+
+
+0
+
+0
+
+
+
+ψ 0 + 2i ( F ,∇ψ 0 ) + ( F , F )ψ 0  ∗ C0 = 0.
+
+Here we used the known properties of convolutions [4].
+Obviously, in the virtue of of linearity of the equation,
+any decision possible to present in similar form.
+Let’s build these solutions.
+
+3. Scalar Potentials of Inhomogeneous Scalar
+Equation (4). Twistor
+From theorem 1.1 follow that to determine solutions
+of Eq.(1) it’s necessary to find solutions of scalar
+inhomogeneous ( q (τ , x) ≠ 0 ) and homogeneous
+0 ) equation (4).
+( q (τ , x) =
+Theorem 2. Fundamental decisions of the equation
+(4) may be presented in the form
+
+ψ (τ , x) =
+ei ( F , x )
+( (1 − a)δ (τ − x ) + aδ (τ + x ) ) +ψ 0 , (7)
+4π x
+∀a ∈ ,
+where δ (τ  x ) is simple layer on light cone
+τ = ± x ; constant a is arbitrary complex number,
+ψ 0 (τ , x) is solution of homogeneous Eq. (4) (for
+
+Generalized Dirac Equation with Vector Structural Coefficient and Its Generalized Solutions in
+Biquaternions Algebra
+
+q = 0 ).
+Proof. For proof of this formula we use the Fourier
+transform of generalized functions. Hereinafter Fourier
+
+variables corresponding to (τ , x) we mark (ω , ξ )
+accordingly.
+Equation for ψ has the form
+
+=
+ψ ) δ (τ )δ ( x), (8)
+ψ + ( F , F )ψ + 2i ( F ,∇
+and its Fourier transform is
+
+( ξ − ω + 2(F , ξ ) + (F , F ) )ψ (ω, ξ ) =.1 (9)
+2
+
+with unit velocity (if τ is time). Im F gives
+exponential decreasing or increasing to density
+depending on directions x to F . Re F defines
+density oscillation along it. By this cause we name
+Eq.(1) as twistors equation and its decisions twistors.
+
+4. Scalar Potentials
+Twistors Equation
+
+=
+ψ (ω , ξ )
+
+of
+
+Homogeneous
+
+Let’s construct the solutions of homogeneous
+equation (4):
+
+2
+
+From here we get
+
+311
+
+ψ 0 + ( F , F )ψ 0 + 2i ( F ,∇ψ 0 ) = 0 (12)
+Its Fourier transform has the form:
+
+1
+.
+(ξ + F , ξ + F ) − ω 2
+
+
+
+
+
+(10)
+
+0
+
+Since it has have nonintegrable singularities, for
+building of the Fourier reconversion it’s need to choose
+the certain regularization of the right part.
+For this we use the fundamental decision of
+D’Alembert equation
+
+ χ = δ (τ , x),
+
+φ (ω , ξ )δ S (ω , ξ ) , where
+Consequently ψ =
+δ S (ω , ξ ) is simple layer on 3D-surface S in R 4 :
+S = {(ω , ξ ) : (ξ + F , ξ + F ) − ω 2 = 0} , (13)
+and φ (ω , ξ ) is arbitrary integrable function on S .
+Then formal decision of the uniform equation has
+have the form of surface integral
+
+ψ 0 (τ , x) =
+
+which has have the form
+
+∫ φ (ω, ξ ) exp(−iωτ − i( x, ξ ))dS (ω, ξ ), (14)
+
+1− a
+a
+=
+χ
+δ (τ − x ) +
+δ (τ + x ),
+4π x
+4π x
+∀a ∈ .
+Here singular generalized function δ (τ ± x ) is
+simple layer on the light cone τ =  x .
+As Fourier transforms of summands are equal to the
+such regularizations :
+
+ 1
+
+x )
+=
+F
+δ (τ 
+ 4π x
+
+
+(ξ + F , ξ + F ) − ω 2 ψ 0 = 0.
+
+1
+2
+
+ξ − ω ± i0
+2
+
+, (11)
+
+using property of a shift of Fourier transform [4], from
+(10) and (11) we get the formula of the theorem (7).
+Theorem is proved.
+Note that ψ is the spherical wave, spreading in R 3
+
+S
+
+∀φ (ω , ξ ) ∈ L1 ( S ).
+Let’s study, under what F does such surface exist
+and what type does it have?
+4.1 Let F is real vector F = − E . Then S is a cone
+in R 4 with the top in the point (ω , ξ ) =( 0, E ) . In
+this case the form (14) may be written as
+
+ψ 0 (τ , x) =
+
+∫ χ (ξ ) exp ( ±i ξ − E τ − i( x, ξ ) ) dV (ξ ), (15)
+
+R3
+
+∀χ (ξ ) ∈ L1 ( R 3 ),
+
+Generalized Dirac Equation with Vector Structural Coefficient and Its Generalized Solutions in
+Biquaternions Algebra
+
+312
+
+The choice ϕ (ξ ) allows to build a broad class of the
+
+=
+dV
+(ξ ) d ξ1d ξ 2 d ξ3 .
+4.2 If F is imaginary vector F = −iH then from
+Eq.(13) follow
+2
+2
+(ξ − iH , ξ − iH ) = ξ − H − 2i( H , ξ ) = ω 2 .
+
+decisions of the twistor equations.
+
+5. Elementary ξ -Twistor. Nonstationary
+Twistor Fields
+Note that the subintegral function in the formula (17)
+
+The decision of this equation is two sets intersection :
+
+{
+
+2
+
+(
+
+}
+
+2
+
+S = (ω , ξ ) : ξ − H = ω 2 , ( H , ξ ) = 0
+
+In this case the decision of the uniform equation is an
+integral on a part of the planes, perpendicular to vector
+
+H , without circle, center of which is in the point
+ξ = 0 , radius is equal to H :
+
+ψ 0 (τ , x) =
+
+(
+
+∫ χ (ξ ) exp ±iτ
+ξ
+
+⊥H ,
+ξ ≥H
+
+2
+
+exp ±iτ
+
+ξ − H − i ( x, ξ ) dS∩ (ξ ),
+
+2
+
+λ = 2π / ξ .
+
+4.3 If F =− E − iH is complex vector, then from (13)
+follow:
+
+5.1 For
+
+ξ − E > H their frequency
+
+2
+
+In this case the decision of the homogeneous equation
+is an integral on a part of the planes, perpendicular to
+vector H , without circle , center of which is in the
+∗
+point ξ , radius is equal to H :
+
+∫
+
+( ξ − E )⊥ H ,
+ξ −E ≥ H
+
+(
+
+2
+
+2
+
+ξ −E − H ,
+
+the period
+
+ξ − E − H − 2i (ξ − E, H ) = ω 2 .
+
+2
+
+2
+
+ϖ=
+
+(ξ − E − iH , ξ − E − iH ) =
+
+ϕ (ξ ) exp ±iτ
+
+2
+
+ξ −E − H / ξ ;
+
+wave length
+
+(16)
+
+ψ 0 (τ , x) =
+
+)
+
+2
+
+are also solutions of uniform Eq.(4) by constructing.
+They present two plane harmonic waves, moving in
+direction wave vector ξ with phase velocity
+
+∀χ (ξ ) ∈ L1 ( S∩ (ξ ))
+
+2
+
+2
+
+ξ − E − H − i ( x, ξ ) , (18)
+ξ ∈ S∩ (ξ )
+
+c=
+
+)
+
+2
+
+ψ ξ± (τ , x) =
+
+)
+
+ξ − E − H − i ( x, ξ ) dS∩ (ξ ),
+
+ξ -twistors:
+=
+Ψ ξ±
+
+1
+=
+D−Fψ ξ±
+2 ξ −E
+
+±i ξ − E − H
+(17)
+
+Here
+
+S∩ (ξ ) = {ξ : (ξ − E ) ⊥ H ∩||ξ − E|| ≥ ||H ||}.
+
+2
+
+ξ −E − H .
+
+Let’s calculate generated by them elementary
+
+2
+
+∀ϕ (ξ ) ∈ L1 ( S∩ (ξ )).
+
+2
+
+T = 2π /
+
+2
+
+− (ξ − E ) + iH
+
+2 ξ −E
+
+ξ≠E
+Its norm and pseudonorm [1,2] are
+
+ψ ξ± ,
+
+(19)
+
+Generalized Dirac Equation with Vector Structural Coefficient and Its Generalized Solutions in
+Biquaternions Algebra
+
+1 Ψ ξ±
+Ψ ξ± =,
+
+as the sum of twistors:
+
+H
+
+=i
+
+(20)
+
+ξ −E
+
+Biquaternion of energy-impulse [1,2]
+
+Ξ(Ψ ξ± ) =
+W (Ψ ξ± ) + iP(Ψ ξ± ) =
+Ψ ξ±   Ψ ξ± 
+
+∗
+
+−
+
+ξ
+=
+B
+(τ , x) Ψ ξ+ ∗ C1 (τ , x) + Ψ ξ ∗ C2 (τ , x),
+
+which describe ξ -polarize twistors fields.
+Depolarize twistors fields are described of the
+biquaternions of the type
+C,
+
+Ψϕ (τ , x
+=
+)
+
+Ξ  Ψ ξ±  =
+2
+
+eξ − E =
+
+2
+
+, (21)
+
+ξ −E
+ξ −E
+2
+
+2
+
+ξ −E
+
+2
+
+ξ − E − H cos 2 γ
+
+Ξ Ψ =
+
+1+
+
+Ξ  Ψ ξ±  =
+
+1−
+
+2
+
+2
+
+ξ −E
+
+2
+
+,
+
+Ξ  Ψ ξ±  =
+
+2.
+
+±
+
+Ψ ξ± = 1,
+
+Ψ ξ±
+
+(
+
+)
+
+2
+
+H − ξ − E − i ( x, ξ ) ,
+
+(ξ − E ) ⊥ H .
+It is also the solution of Eq. (12). These are two
+standing harmonic waves with exponential decreasing
+and increasing amplitude during the time. By
+
+ξ −E =
+H the amplitude does not depend on the
+Let’s calculate generated α ξ elementary twistor:
+±
+
+exp ( ±iτ ξ − E − i ( x, ξ ) ) (22)
+= 0, Ξ  Ψ ξ±  = 1 ± ieξ − E .
+
+Elementary ξ -twistors describe the 8D-plane
+harmonic waves, moving in direction of vector
+ξ.
+Their amplitudes depend on scalar and vector real and
+imaginary part of a twistor. The direction of the
+motion is determined by upper or lower sign of the
+twistor and influences upon amplitude of the wave.
+±
+
+2
+
+αξ± (τ , x)= exp ±τ
+
+time and they coincide.
+
+The simplest type Ψ ξ и Ξ  Ψ ξ±  have by H = 0 :
+
+2
+
+Here scalar-vector fields C j (τ , x) are arbitrary
+generalized biquaternions [1], which admit such
+convolutions.
+
+to the function:
+
+where γ is the angle between vectors eξ − E , H . It’s
+interesting that by γ =±π / 2
+
+±i + eξ − E
+
+∀ϕ ∈ L1 ( S∩ ).
+
+ξ − E − H cos 2 γ
+
+Ξ  Ψ ξ±  = 0,
+
+∩
+
+6. Standing twistors and twistors fields
+By ξ − E ≤ H scalar potential (18) is converted
+
+The norm and pseudonorm Ξξ are equal to
+±
+ξ 
+
+∫ ϕ (ξ )Ψξ (τ , x)dS (ξ ),
+
+S∩
+
+eξ − E , H  ± eξ − E ξ − E − H
+1+ i 
+ξ −E
+
+=
+Ψ ξ±
+
+∑ϕ Ψϕ (τ , x) ∗ C(τ , x), (23)
+
+B 0 (τ , x) =
+
+is equal to
+
+
+
+
+
+313
+
+Twistors fields. Using Ψ ξ it may present B (τ , x)
+0
+
+ϒξ± (τ
+=
+, x)
+±
+
+2
+
+D−F αξ±
+=
+ξ −E 2
+
+2
+
+H − ξ − E − (ξ − E ) + iH
+
+ξ −E
+
+2
+
+αξ± (τ , x),
+
+(ξ − E ) ⊥ H
+Its norm and pseudonorm are equal to
+±
+=
+ϒ
+ξ
+
+H
+
+ξ −E
+
+±
+i
+, ϒ=
+ξ
+
+Generalized Dirac Equation with Vector Structural Coefficient and Its Generalized Solutions in
+Biquaternions Algebra
+
+314
+
+construct elementary twistors, and on their base the
+
+Its energy-impulse biquaternion is
+2
+
+i eξ − E , H  ± eξ − E H − ξ − E
+Ξ  Ψ ξ±  = 1 + 
+ξ −E
+
+2
+
+Similarly (23) it’s possible to build exponentially
+increasing or decreasing on time twistor fields from
+polarized ones of type
+
+∑ϕ ϒ (τ , x) ∗ C(τ , x),
+ϕ
+
+C,
+
+ϕ
+
+=
+, x)
+ϒ (τ
+
+This theory can be used for construction of solutions
+of the equations of charge-currents transformation
+under action of external electro-gravimagnetic fields
+for a one biquaternionic model of EGM-fields and their
+6].
+
+or depolarize field of kind
+
+=
+B (τ ,
+x)
+
+elementary particles theory.
+
+interactions, which was elaborated by author earlier [5,
+
+Bξ (τ , x) = ϒ ξ± ∗ C(τ , x),
+
+0
+
+wide class of twistors fields which possible to use in
+
+∫ ϕ (ξ )ϒξ (τ , x)dS (ξ ),
+∩
+
+S∩
+
+References
+[1]
+
+Hamilton W.R. On a new Species of Imaginary Quantities
+connected with a theory of Quaternions, Proceedings of
+the Royal Irish Academy, 2 (1843), 424-434.
+
+[2]
+
+∀ϕ ∈ L1 (ξ ⊥ H ).
+
+Alexeyeva L.A. Differential algebra of biquaternions//
+Mathematical journal, 10(2010), No 1, 33-41; 10(2010),
+No 4,5-13; 11(2011), No 1, 33-41. (See www.math.kz in
+
+5.2 If ξ = E , from scalar potential (18) we get
+[3]
+
+elementary H -twistor:
+
+Ψ ±H
+
+Russian)
+by solving of some theoretical physics equations//Clifford
+
+1
+=
+− i ( E, x) )
+D−F exp ( τ ||H ||
+2 H
+(1 + ieH )
+exp ( τ ||H || − i ( E, x) ) ,
+2
+
+ΨH± =1,
+
+ΨH±
+
+Analysis, Clifford algebras and their applications. 7 (2012),
+No 1, 19-39.
+[4]
+
+Vladimirov V.S. Generalized functions in mathematical
+physics. Moscow: Science, 1976,512.
+
+[5]
+
+Alexeyeva L.A. Fields analogue of Newton lows for a one
+model of electro-gravimagnetic field //Hypercomplex
+
+=0, Ξ  ΨH±  = 2 .
+
+6. Conclusion
+
+Alexeyeva L.A. Biquaternions algebra and its applications
+
+number in geometry and physics. 6(2009), No 1, 122-134
+(in Russian).
+[6]
+
+Alexeyeva L.A. Newton’s laws for a biquaternionic model
+
+Here it’s shown that for twistors there are generating
+
+of the electro-gravimagnetic fields, charges, currents, and
+
+their scalar potentials which satisfy to waves equation.
+
+their interactions //Ashdin publishing. Journal of Physical
+
+The decisions of this equation gives possibility to
+
+Mathematics. 1(2009), article ID S090604.
+
+View publication stats
+
+

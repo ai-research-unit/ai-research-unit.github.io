@@ -1,0 +1,598 @@
+
+
+=== PAGE p-01.png ===
+ResearchGate
+See discussions, stats, and author profiles forthis publication at: https://www.researchgate.net/publication/268247899
+On a Biquaternionic Bag Model
+Article inZeitschrift furAnalysis und ihre Anwendungen= Journal of analysis and its applications·January 1995
+DOI: 10.4171/ZAA/658
+CITATIONS
+READS
+12
+25
+1author:
+VladislavVKravchenko
+CenterforResearchandAdvancedStudiesof theNationalPolytechnicInstitute
+141 PUBLICATIONS 1,603 CITATIONS
+SEE PROFILE
+Someoftheauthorsofthispublicationarealsoworkingontheserelatedprojects:
+DETERMINATION OF A LINEAR DIFFERENTIAL EQUATION ON HALF-LINE AND ITS SPECTRAL DISTRIBUTION FUNCTION FROM THE OTHERS RELATED VieW projeCt
+All content following this page was uploaded by Vladislav V Kravchenko on 07 April 2015.
+The user has requested enhancement of the downloadecd file.
+
+
+=== PAGE p-02.png ===
+Zeitschriftfur Analysis und ihreAnwendungen
+Journal forAnalysis and itsApplications
+Volume14(1995),No.1,3-14
+OnaBiquaternionicBagModel
+V.V.Kravchenko
+Abstract.There is considered a biquaternionicreformulation of a linearbagmodel describing
+the phenomenon ofquarks confinement.The problem reduces toa boundary singular integral
+equation associatedwith thebiquaternionic hyperholomorphicfunction theorywhich allowsto
+studytheinvertibilityandFredholmnessof thebagmodel.
+Keywords:Bag models,Dirac equation,hyperholomorphic biquaternionic functions
+AMSsubjectclassification:Primary35J55,35Q40,31B10,secondary45F15,81Q05
+1.Introduction
+Oneofthemathematicalpossibilitiestodescribethephenomenonofquarksconfinement
+is to complement the classical Diracequation with some additional conditions given on
+theboundaryofa domain occupiedbyahadron.Considering themostsimplelinear
+bag model (see,e.g.,[21: Section 2.1]) as an illustration we show its equivalence to a
+boundary-valueproblemfor thebiquaternionicdifferentialoperator studiedin[9,11-
+13].Itwas shown there that this biquaternionic operator can beregarded asa spatial
+analogyof the Cauchy-Riemann operator and that the correspondinganalogies of the
+Borel-Pompey formula,the Cauchy integral formula,thePlemelj-Sokhotzkij formulas,
+the Cauchyintegral theorem,theMorera theorem,and some others are obtained.The
+mentioned equivalence being expressed in terms ofa definite bijective mapping of the
+Diracbispinors ontoaclass of biquaternionicfunctions enables us toapply thisgeneral-
+ization ofcomplex analysisto theinvestigation of quarkmodelsof the hadron structure.
+In this paperwerestrictourselves to some examples of such applications.
+2.Linear bag model
+Being free particles (in the domain occupied by a hadron)with spin quarks,i.e. the
+corresponding spinorfieldsΦ:IR→Csatisfy theDirac equation
+r00-rk0k+im=0
+(1)
+k=1
+V.V.Kravchenko:Ukrainian Acad. Sci.,Odessa Division of Hydroacoustics,ul.Sovetskoj
+Armii3,Odessa 270100,Ukraine
+ISSN0232-2064/$2.50HeldermannVerlagBerlin
+
+
+=== PAGE p-03.png ===
+4
+V.V.Kravchenko
+aredefinedby
+0
+0
+0
+0
+0
+0
+0
+1
+0
+0
+0
+0
+-1
+0
+Y0
+0
+0
+-1
+0
+Y1
+0
+1
+0
+0
+10
+0
+0
+-1
+(1
+0
+0
+0
+/0
+0
+0
+/0
+0
+-1
+0
+0
+0
+-i
+0
+0
+0
+0
+Y2
+0
+—2
+0
+0
+3=
+1
+0
+0
+0
+0
+0
+0
+0
+-1
+0
+0
+Usually,time-harmonic spinor fields Φare considered,that is,
+Φ（t，x)=q（x)eiwt
+where w EIR andq=（qo,q1,q2，q3)T:IR3→C4.Then from (1)we obtain for q the
+equation
+3
+Dw,mq:=
+iwy0-
+rkok+im
+q=0
+(2)
+k=1
+which generally speaking must be satisfied in some domain CR3.We assume qE
+C（)nC（)and theboundaryo tobeaclosedLiapunov surface inIRwhich can
+be closed by an infinite point.
+The confinementofquarks to the domainisdescribedby theboundarycondition
+knkq（x)=iq（x)
+(3)
+k=1
+wherenkare thecomponentsoftheunitoutwardnormal to theboundaryO.The
+boundarycondition(3)imposes aban on theparticleflow through the surfaceof the
+confiningregion.
+The equations (2)and (3) form the so-called linear bag model(see [21: Section 2.1]).
+Some particular solutions ofproblem(2),(3)have been obtained for the case tobe
+a ball (see,e.g.,[21],[4:p.386]) as well as for the case when  is a domain contained
+between twoparallelhyperplanes(see [17:p.58]).
+Inorder toobtain a biquaternionic formulation of the model(2),(3)firstof all one
+should construct a biquaternionic analogof theDirac equation,that is-in correspon-
+dencewithanoldproblemposedbySommerfeld-torewrite theDiracequation(1) in
+aform,where therankof thealgebraofinvolvedmatrices coincideswith thenumberof
+components of the wave function.A review ofresults in this direction one can find in [1:
+Chapter 4].In[2] an approachwhich isnear to the methodsof thepresentpaper was
+used,anditwasshown thatin thiscase the symmetrical analysis oftheDiracequation
+becomes simpler.
+We construct abiquaternionic analogof theDirac equation in Section4.
+
+
+=== PAGE p-04.png ===
+OnaBiquaternionicBagModel
+5
+3.Some necessary biquaternionic definitions and results
+Let us denote by IH(C) the algebra of complex quaternions(biquaternions),i.e.
+IH(C)
+Qkk:αk∈C（k=0,1,2,3)
+k=0
+whereikare the standard basic quaternions.By definition for theimaginaryunitifrom
+Cthe relations iik=iki are true.We let
+=Vecα=
+Okik
+k=1
+andidentify purelyimaginarybiquaternions（i.e.suchα=（αo,α1,α2,α3）∈IH（C) that
+Scα:= ao=0) with vectors from C3.We will be in need of the different conjugations
+α=Scα-Vecα
+and
+a*:=C（a)=Rea-iIma=
+（Reak-iImαk）ik.
+k=0
+The algebraIH（C)contains the subset Sofzero divisors.Remark that
+S={α∈IH（C)α≠0andαa=0}
+On IH(C)-valued functions
+3
+f（x)=fk（x）ik
+(xECIR,f∈C（)
+k=0
+the operator
+Da=D+Ma
+with D=
+ikokand Maf=fα （a∈IH（C))
+k=1
+is defined where D is the so-called Moisil-Theodoresco operator.In what follows it is
+sufficientto suppose thatthedomainΩisobtained fromby thereflection3→-3
+Then,the restrictions on coincide with the aboverestrictions on.
+A function f∈Ker Da（) is called α-hyperholomorphicin.The equation
+Daf=0
+(4)
+canberewrittenin theequivalentvector form
+αofo-divf-(f，α)=0
+(5)
+gradfo+rotf+[fxa]+foa+aof=0
+
+
+=== PAGE p-05.png ===
+6
+V.V.Kravchenko
+where the brackets(,·）and[,·]denote the scalar andvectorproduct,respectively.
+When α=0,(5) is the well-known Moisil-Theodoresco system studied by many
+authors (see, e.g,[3:p.220],[5:p. 323] and [20]).The case αo EIR and α=0 was
+considered in[6:Section 4.2].Whenαo=0and α1,Q2,α3EIR the system （5) defines
+generalized holomorphic vectors studied in[7,9,16,18,19].
+Thegeneral caseα EIH（C) was studied in[11-13].It was shown that equation (4)
+can beregarded as a spatial analogof the Cauchy-Riemann equations,and the analogs
+of theBorel-Pompey formula,the Cauchyintegral formula,thePlemelj-Sokhotzkijfor-
+mulas,the Cauchyintegral theorem,theMorera theorem,and some others areobtained.
+Hereweonlyfomulatesomeresults（Theorem1and Theorem2) from[11-13]which
+arenecessaryforwhatfollows.
+Let
+0（x）:=
+1
+-iv|xl
+(VEC).
+1
+Then the functions
+K±（x)=-（D≠)（x)=0（x)(±v+
+|2
+the integral operators
+(Tf)（x)=
+Ky（x-y)f(y)dSy
+(±∈IR3)
+(6)
+Ja
+and
+(Kf)（x)=
+x（x-y）n（y）f（y)dry
+(xEIR²\T)
+(7)
+which are theanalogs of thecomplexT-operatorand Cauchy type operator correspond-
+Using（6),for an arbitrary element α EIH（C)thecorresponding operator Tais defined
+by
+I++
+foraSwith²≠0
+Ta
+II+T2α+II-To
+for aESwithαo0
+To+MaW
+for αESwithαo=0.
+where
+1
+M(~±a)(EC)，
+²=α²,
+=αo+y，
+2Y
+=αo-
+and
+=(x)(fM)
+0μ（x-y）f（y)dSy
+(μ∈C,xEIR).
+
+
+=== PAGE p-06.png ===
+OnaBiquaternionicBagModel
+（see [11]and [13]).Analogously,using（7),for an arbitrary element α E IH（C) the
+correspondingoperatorKaisdefinedbytheformula
+（II+K+II-K
+foraSwith²≠0
+Ka=
+II+K2α+II-Ko
+foraESwithαo≠0
+(Ko-MaVo
+forαESwithao=0
+where
+(Vμf)(x)
+9μ（x-y）n（y)f（y)dTy
+Remark thatII aremutually complementary projection operators.
+Letusintroduce the operators
+I+Sa)
+and
+Qa=I-Pa
+whereIis theidentity operatorand
+(Saf)（x)=2（Kaf)（x)
+(xEr).
+Here the integrals exist in the sense of Cauchyprincipal values.Now we have the
+following
+Theorem 1:Thefollowing statements are true:
+1.(The Borel-Pompey formula)Let f∈C(Ω)nC（S).Then
+(Kaf)（x)+(TaDaf)（x)=f（x)
+forallxE.
+2.（The Cauchy integral formula)LetfEC（S)n C（S)nKerDa（S).Then
+Kaf=fin.
+3.（ThePlemelj-Sokhotzkijformulas)Letf∈Ce（T)(0<e≤1).Then
+lim_（Kaf)（x)=（Paf)（y)
+and
+lim（Kaf)（x)=（-Qaf)（y)
+z-yEr
+for anyyET.
+4.（Involutiveness of the operator of singular integration)Letf∈Co（r)（0<
+∈<1).ThenS²f=f.
+5.Letf∈C（S)nC（s).ThenDaTaf=fin.
+6.(Cauchyintegral theorem)Let fEC（S)nKerDa（S).Then
+n（y)f（y)dry+
+f（y)ady=0.
+7.（TheMorera theorem)Letf∈C（S)andDaf∈Lp（S)(p>1).If for any
+Liapunov manifold without boundary s=OSs C
+nfds
+fadsls,
+Jas
+thenfisa-hyperholomorphicinS.
+Fromthestatements2and3ofTheorem1therefollows
+
+
+=== PAGE p-07.png ===
+8
+V.V.Kravchenko
+Theorem 2:A function f:T→IH（C) satisfying the Holder condition is the
+boundary value of a solution gof equation(4)in Sif and only if Paf=fonT.
+Moreover,if Paf=f onTis satisfied,then g=Kaf is the above mentioned solution
+of equation(4).
+4.Biquaternionic analog of the Dirac equation (1)
+Let us introduce a mappingAwhich transforms a function Φ:GcIR→C4 toa
+functionF=A[Φ]:GCIR→IH（C)bytherule
+F=（ReΦ0+iIm2)i+(ImΦ1-iRe3)i
+（Re+iIm3)i2-（ImΦ-iRe±2）i
+whereΦ=Φ（t,c1,2,-3）.Then
+A-(F)=（ReFo-iReF3,-ReF2+iReF1,
+ImF3+iImFo,-ImF-iImF2)
+The followinglemma gives some arithmetical properties of themappingA.
+Lemma 1 （see1o]):LetΦ:GcIR→Cbe some function.Then the following
+statementsare true:
+1.A（0)=(A()*
+2.A（r01)=ii1A（Φ）,A（r02)=ii2A（Φ）andA（Yo3)=-ii3A（Φ)
+3.A（iΦ）=-A（Φ）i3andA（s)=iA（Φ)i3where5=-iyo1723
+Let us consider the biquaternionic equation
+NF:=（io+D-miCMi)F=0.
+(8)
+Remember that Cis the conjugation operator defined by C（a)=Rea-iIma,D=
+Misf=fi3.
+Theorem3(see[10]):Between the solutionsof the Dirac equation (1)and the
+solutions of the biquaternionic equation(8) there erists a one-to-one correspondence
+given by the bijection A,namely,ifΦisa solution of equation（1),then F=A[Φ]∈
+Ker N and,vice versa,ifF is a solution of equation (8),thenΦ=A-[F]is a solution
+of equation(1).
+Referringfor theproof of the theorem to[10]weremark that it can be done by a
+straightforwardcalculation.
+
+
+=== PAGE p-08.png ===
+OnaBiquaternionicBagModel
+6
+The operator N defined by (8)is not convenient for furtherinvestigations because
+of the presence of the conjugation operator C.In[10] themost radical method for
+deliverance from it was usedconsidering only the massless spinor fields corresponding
+to the neitrino.Here,having in mind the massive quarks,we cannot permit ourselves
+such a simple way.Thus,themost urgentproblem isto remove theconjugation operator
+Cdifferently.
+The first step is based on the well-known matrix equality （see,e.g.,[14:p.88] and
+[15: p. 398]
+ )(cc cac)(
+A+BC
+0
+A-BC
+where A and B are some linear operators and Cis a linear operator with C=I.Let
+ustake
+A=i+D
+and
+B=-miMis
+ThendenotingN'=io+D+miCMiwehave
+()
+io+D
+-miMis
+miMis
+-io+D
+That is,if F∈KerN and G∈Ker N',then the functions f=（F+G)and g=
+（F*-G*) satisfy the system
+（iot+D)f-migi3=0
+(9)
+（-i0+D)g+mifi=0.
+RemarkthatF=f+g*and G=f-g*.
+For thesecondstepweintroduce thenotation
+1
+M1±iik
+（k=1,2,3).
+2
+Anypair of operatorsPandPwitha fixedkis a pair of mutually complementary
+projectors on the set of IH(C)-valued functions.Let us apply the operators Pand P
+to the first and second equality of system(9),respectively.Then,taking into account
+the commutationpropertyPMis=MsP，weobtain the system
+(io+D）P+f-miMisPg=0
+(10)
+(io-D)Pg-miMsP+f=0.
+Letus add and subtractboth equalitiesof this system.Thenfor thefunctions
+=P+f-Pg
+and
+=Pf-P+g
+wehavetwoseparate equations:
+P+（iat+D）+P（-iot+D）-mi2=0
+(11)
+(12)
+P+（-iot+D）+P（iot+D)+mi2=0.
+
+
+=== PAGE p-09.png ===
+10
+V.V.Kravchenko
+Remarkthatf=P++P-andg=-P+-P.Letusremarkfurther thatthe
+equations （11) and（12) are not independent.Indeed,if is any solution of equation
+（11),then the function:=pii=（P+-P） is a solution of equation（12) andvice
+versa.
+Thelaststep consistsinreturningfrom thefunctionpsatisfyingequation(1l)to the
+functionF satisfying equation(8),because (11) is the required biquaternionic equation
+which is equivalent to equation (8) and doesnot contain the conjugation operator C.
+Thus
+F=f+g*=P+o+P-（oii3)-C（P+（oii3)+P-)
+=(P+-P+C+P-(P+-P)+P(P+-P)C)
+=(P+（I-C)+P（P+-P)（(I+C)）.
+We took advantageof the obvious commutative equalitiesPC=CPF.Conversely,
+=(P+P+-CP+P)F=(P+P+-P-P+C)F.
+Letus denote
+u=P+P+-P-P+C
+and
+u-=P+（I-C)+P-（P+-P）(I+C).
+Then
+N=u-1Ru
+(13)
+where
+R=P+(io+D)+P（-iot+D)-mM²2
+is the operator of equation （11).Of course,equality（13) can beverified also bya
+straightforwardcalculation.
+5.Biquaternionic linear bagmodel
+Nowlet us establish the corresponding biquaternionic analog toequation(2).We should
+find out what happenswith the function =uA[Φ]when the original function is
+time-harmonic.Itwas shown in[10] that ifΦ=q（x)eiwt（w∈R),then
+A[Φ]=PA[q（x）]eiot+PA[q（x)]e-iwt
+= ewtp+A[q（x)] +e-iwtpA[q(x)].
+Applying the transformu to thisequalityweget
+（x)b]=（（x)]）-[（x)][]
+We obtain that the time-harmonic functionΦis transformed into the time-harmonic
+function=ewtp（x).Moreover,
+R(eiwtp（x）)=-w（P+-P-)(eiwtp（x))+D（ewtp（x))-mMi2(eip（x)).
+
+
+=== PAGE p-10.png ===
+OnaBiquaternionicBagModel
+11
+Thereforefor the amplitudepfrom(11)wehave theequation
+Dp-iwpi1-mpi2=0,
+(14)
+that is,the IH（C)-valued function p satisfies equation（4) with the parameter α=
+-（iwii+mi2).Thusequation（4)with the aboveparameter αis equivalent to equation
+(2).If q is a solution of equation (2),then p=uA[q] satisfies equation(4) and vice
+versa,ifp ∈KerDawith α=-（iwi+mi2),thenq=A-u-[p] isa solution of
+equation(2).
+Consequently,we are abletowritedownTheorem1andTheorem2forsolutionsof
+equation (2).
+Let us denote
+{A-1u-（II+K+II-K)uAifw²≠m²
+IKw,m:=A-u-1KauA=
+n（oN-yY)-n-）
+ifw²=m²
+（it is clear that the inclusion a ESis equivalent to the equality w²=m²) and,for
+CEr,
+(w,mq)（x)=2（IKwmq)（x)
+and
+IPw,m
+(I+Swm)
+（the integrals here exist in the sense of Cauchy principal values）.Then,for example,an
+analogof the Cauchyintegralformula fortime-harmonicmassivespinorfieldshasthe
+followingform.
+Theorem 4.Let q∈ C（)nC()nKer IDwm（).Thenq(x)=(IKwmq)(x) for
+allxES.
+Proof.From the hypothesisof the theorem itfollows that
+p:=uA[a]∈C（s)nC（s)nKerDa（)
+withα=-（iwi+mi2).Thenp=Kap in.That is,uA[q]=KauA[q].Thus
+q=A-u-1KauA[q]
+With areasoning along similar lineswe are able toobtain the analogs of allpoints
+ofTheorem 1.Herewerestrictourselves to the analogof Theorem 2.
+Theorem 5.Let be given a function p:=→C4 satisfying the Holder
+condition.In order for p to be a boundary value ofa solution g of equation(2) in S it is
+necessary and suffcient that p=Pw,mp on T.Moreover,if this condition is satisfyed,
+then g=IKwmp is the above mentioned solution of equation (2).
+Theproof is analogous tothatofTheorem4with theuseofTheorem 2.
+Nowlet us obtain the biquaternionic analog of the boundary condition(3).First of
+all we have to apply the mapping A to both sides of (3).Let us multiply (3) from the
+leftbyyo.Then theequality
+[(之na) (m0)]
+
+
+=== PAGE p-11.png ===
+12
+V.V.Kravchenko
+is equivalent to
+From the right partwe have Aliroq]=-(A[al)*i(see Lemma 1).From the left part,
+changing the normal to Iby that toIand usingLemma 1,we obtain
+#i
+(inA[al)]
+Thus,equality（3) turns into inA[a]+CA[a]i =0 on 0 or into the equivalent form
+（I+niMC）A[a]=0
+onr.
+(15)
+Let us denote
+（I±nC(P+-P））=（IniMiC).
+Then(15)canberewritten as
+Q-A[q]=0onr.
+It is easy toverify that theoperatorsQ+and Q-aremutually complementaryprojectors
+(16)
+on a set of IH（C)-valued functions which is invariant with respect to them.Then the
+operators S+=uQ+u- are also mutually complementary projectors.
+Itremains to obtain theexplicit form of theoperatorsS.From(13)itfollows that
+miCMis=u-mMiu.Thatis,u（iMisC)u-1=Mi2.Then
+(I=nu（iMisC）u-1)
+(πM2）)
+and,for p=uAlq],the equality（16) turns into the boundary condition
+S-p=0onr.
+Thus the boundary value problem(14),(17) is equivalent to thebagmodel(2),(3),and
+(17)
+the equivalenceis determined by thebijection uA.
+It is clear thatcondition （17) can be rewritten in the form p=S+p on I.Thus
+from Theorem2a simple criterion of solvability for theboundary-valueproblem(14),
+(17) follows.
+Theorem6.Theproblem（14),(17) fora given functionp∈C0（T)(0<∈≤
+1)p:I→IH(C)is soluable if and only if
+p=Pap=S+ponT.
+In this way the bag model (2),(3) is reduced to the boundary equation(18).
+(18)
+Conclusions.The biquaternionic analysis allows to develope enough methods for
+the treatment ofboundary-value problems relative to the operator D。（aE IH(C)).
+Some of the most simple problems were studied in[8,9,18,19]. The above consid-
+erations show thatall results in thisdirection are applicable to the analysis ofquark
+models.Moreover,it is imperative to build up a systematic solvability and Fredholm
+theory in connectionwith analogs ofHilbertandRiemann problems for the operator
+Da.
+
+
+=== PAGE p-12.png ===
+OnaBiquaternionicBagModel
+13
+References
+[1]Beresin,A.V.,Kurochkin,Yu.A.and E.A.Tolkachev:Quaternions in the Relativistic
+Physics(in Russian).Minsk:Nauka y Tekhnika 1989.
+[2]Beresin,A.V.,Tolkachev,E.A.and F.I.Federov:Lorentz transformations and the
+equations for spinor quaternions(in Russian).Dokl.Akad.Nauk BSSR 24（1980)4,308
+-310.
+[3]Bizadse,A.V.:Foundationsof theTheory of AnalyticFrunctions of a Complez Variable
+（in Russian).Moscow:Nauka 1984.
+[4]Close,F.:An introduction to Quarks and Partons(in Russian).Moscow:Mir 1982.
+[5]Dzhuraev,A.D.:Method of Singular Integral Equations (in Russian).Moscow:Nauka
+1987.
+[6]Gurlebeck,K.andW.SproBig:Quaternionic Analysis and Elliptic BoundaryValueProb-
+lems.Berlin:Akademie-Verlag1989.
+[7]Janushauskas,A.:Multivariate Elliptic Systems with Varying Coefficients(in Russian).
+Vilnus:Mokslas Publ.1990.
+[8]Kravchenko,V.V.:Integral Representations ofBiquaternionicHyperholomorphicFunc-
+tions and Their Applications(in Russian).Thesis. Odessa:State University 1993.
+[9]Kravchenko,V.V.:Generalized holomorphicvectorsanda-hyperholomorphicfunction
+theory.J.Nat.Geom.6(1994)(toappear).
+[10]Kravchenko,V.V.:Quaternion-valuedintegral representationsfortime-harmonicelectro-
+magnetic and spinor fields.Dokl. Akad.Nauk Russia (to appear).
+[11]Kravchenko,V.V.and M.V.Shapiro:On a generalized system of Cauchy-Riemann
+（1993),547-549.Engl.transl.in:Dokl.Russ.Acad.Sci.47(1993)2,315-319.
+[12]Kravchenko,V.V.and M.V.Shapiro:Helmholtz operator with a quaternionic wave num-
+ber and associated function theory.In:Deformations of Mathematical Structures.Part
+II:Hurwitz-Type Structure and Applications to Surface Physics(ed.:J.Lawrynowicz).
+Dordrecht:Kluwer Acad.Publ.1994,pp.101-128.
+[13]Kravchenko,V.V.and M.V.Shapiro:Helmholtz operator with a quaternionic wave
+number and associated function theory.Part II:Integral representations.Acta Appl.
+Math.32(1993),243-265.
+[14]Krupnik,N.Ya:Banach Algebras with Symbol and Singular Integral Operators (in Rus-
+sian).Kishinev:Shtiinca 1984.
+[15]Litvinchuk,G.S.:BoundaryValueProblems and Singular Integral Equations with Shift
+（in Russian).Moscow:Nauka 1977.
+[16]Liede,Huang:The ezistence anduniqueness theorems of thelinear andnonlinearRiemann-
+Hilbert problemsfor the generalizedholomorphicvector of the secondkind.ActaMath.
+Sci.（Engl.ed.)10 （1990),185-199.
+[17]Mostepanenko,V.M.and N.N.Trunov:Casimir's Effect and Its Applications(in Rus-
+sian).Moscow:Energoatomizdat1990.
+[18] Obolashvili,E.I.:Spatial generalized holomorphic vectors (in Russian).Dif.uravneniya
+11 (1975),108-115.
+[19] Shapiro,M.V.:On analogies of the Riemann boundary value problem for a class of
+hyperholomorphicfunctions.In:Integralequations and boundary value problems(eds.:
+ZhaoZhen and Wen Guochun).Singapore:World Sci.1991,pp.184-188.
+
+
+=== PAGE p-13.png ===
+14
+V.V.Kravchenko
+[20]Shapiro,M.V.and N.L.Vasilevski:QuaternionicW-hyperholomorphic functions,singular
+operators with quaternionic Cauchy kernels andanalogues of theRiemann boundary value
+problem.Preprint.MexicoCity:Dep.of Math.,CINVESTAV del IPN,Preprint Nr.102
+(1992),1-75.To appear as a two-part article in:Complex Variables,Theory and Appl.
+(1994).
+[21]Thomas,A.W.:Chiral symmetry and the bag model. A new starting point for nuclear
+physics.Adv.Nucl.Phys.13(1984),1-137.
+Received16.03.1994
+View publication stats

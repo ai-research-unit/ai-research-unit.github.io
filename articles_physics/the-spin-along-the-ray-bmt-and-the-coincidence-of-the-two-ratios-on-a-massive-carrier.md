@@ -14,8 +14,8 @@ ratio at which two ratios coincide.
 the momentum's rotation rate is $g/2$, and on a massive carrier this ratio coincides with the massless helicity's
 ratio, which is $1$, exactly when $g=2$. The coincidence is broken at one loop by $g-2=\alpha/\pi=2.32\times10^{-3}$.
 The title's second coincidence is the kinematical one: on a massive carrier the de Broglie relation
-$p=\gamma mv$ ties the short-wavelength parameter to the velocity ratio,
-$\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)=(\lambda_{m_e}/(2\pi L))1/(\gamma v)$, so $\varepsilon_{\mathrm{ad}}$ can be made small only by
+$p=\gamma mv$ ties the short-wavelength parameter to the velocity ratio, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $v=\tanh\theta_{\mathrm{rap}}$ the readings of one rapidity,
+$\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)=(\lambda_{m_e}/(2\pi L))1/(\sinh\theta_{\mathrm{rap}})$, so $\varepsilon_{\mathrm{ad}}$ can be made small only by
 sending $v\to1$.
 
 **The answer.**
@@ -49,13 +49,13 @@ $F^{\mu\nu}$, the spin's rest-frame precession is
 
 $$
 \frac{\mathrm d\mathbf S}{\mathrm d\tau}=\frac{e}{m}\Bigl[\frac{g}{2}\mathbf S\times\mathbf B
-+\Bigl(\frac{g}{2}-1\Bigr)\mathbf S\times(\boldsymbol\beta\times\mathbf E)\Bigr]+\cdots,
++\Bigl(\frac{g}{2}-1\Bigr)\mathbf S\times(\vec v\times\mathbf E)\Bigr]+\cdots,
 $$
 
-and the $\boldsymbol\beta\times\mathbf E$ term is the Thomas precession's, which the BMT form absorbs.
+and the $\vec v\times\mathbf E$ term is the Thomas precession's, which the BMT form absorbs.
 
 **The two rotations.** The momentum rotates because the Lorentz force bends it: for a magnetic field the orbital
-frequency is $\omega_{\mathrm{orbit}}=eB/(\gamma m)$. The spin rotates with
+frequency is $\omega_{\mathrm{orbit}}=eB/(m\cosh\theta_{\mathrm{rap}})$. The spin rotates with
 $\omega_{\mathrm{spin}}=(g/2)eB/m$ at leading order, so their ratio is $g/2$ times $\gamma$; in the combination the
 BMT equation uses, the ratio of the spin's precession *relative to the momentum* to the momentum's rotation is
 $g/2-1$.
@@ -76,8 +76,8 @@ identifies the two.
 
 **The velocity coincidence.** On a massive carrier the wavelength is not an independent datum: it is
 $\lambda=2\pi/p$ with $p=\gamma mv$, so the short-wavelength parameter is
-$\varepsilon_{\mathrm{ad}}=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\gamma v)$. For a Coulomb centre the bracket is $Z\alpha$, so
-$\varepsilon_{\mathrm{ad}}=Z\alpha\,1/(\gamma v)$: at $\gamma=1$ the parameter is larger than $Z\alpha$ and grows as the
+$\varepsilon_{\mathrm{ad}}=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\sinh\theta_{\mathrm{rap}})$. For a Coulomb centre the bracket is $Z\alpha$, so
+$\varepsilon_{\mathrm{ad}}=Z\alpha\,1/(\sinh\theta_{\mathrm{rap}})$: at $\theta_{\mathrm{rap}}=0$, $\gamma=1$, the parameter is larger than $Z\alpha$ and grows as the
 carrier slows, and it falls only as the carrier becomes ultra-relativistic. The short-wavelength corner is therefore
 a high-velocity corner on a massive carrier, and $\varepsilon_{\mathrm{ad}}$ and $v$ are one number up to the factor
 $\lambda_{m_e}/(2\pi L)$ — the identity the title calls the coincidence. On a massless carrier the wavelength and
@@ -99,7 +99,7 @@ field with frequency $(g/2)(eB/m)$. The helicity oscillates unless $g=2$; at $g=
 $(g/2-1)$ times the bending angle. At $g=2$ the spin follows the momentum exactly, which is the geometric statement
 of the coincidence.
 
-**The electric field's contribution.** The $\boldsymbol\beta\times\mathbf E$ term gives the Thomas precession, and its
+**The electric field's contribution.** The $\vec v\times\mathbf E$ term gives the Thomas precession, and its
 effect is to make the combination $g/2-1$ the relevant one. The article states it because the "two ratios" are
 ratios of *relative* precession, not of absolute rates.
 
@@ -118,7 +118,7 @@ The chain from the density to the spin's precession has three links, and the thi
 **The density.** Maxwell plus Dirac. The gyromagnetic ratio is the Dirac equation's $g=2$, and the anomalous
 correction is the loop's.
 
-**The ray's momentum.** The Lorentz force bends the momentum, and the orbit's frequency is $eB/(\gamma m)$. The link
+**The ray's momentum.** The Lorentz force bends the momentum, and the orbit's frequency is $eB/(m\cosh\theta_{\mathrm{rap}})$. The link
 is the classical motion.
 
 **The spin's transport.** The BMT equation transports the spin along the momentum's path, and the relative precession
@@ -200,13 +200,13 @@ automatically, which is why the corpus's exact-solution articles can bypass the 
 7. The breaking. $g-2=\alpha/\pi=2.32\times10^{-3}$.
 8. The anomalous part. $a_e=\alpha/2\pi=1.1614\times10^{-3}$.
 9. The precession per orbit. $a_e$ of a turn per turn.
-10. The Thomas term. $\boldsymbol\beta\times\mathbf E$, absorbed in BMT.
+10. The Thomas term. $\vec v\times\mathbf E$, absorbed in BMT.
 11. The spin's length. Preserved; the label $\frac12$.
 12. The straight ray. Helicity constant at $g=2$.
 13. The curved ray. Spin follows momentum at $g=2$.
 14. The muon. The anomalous precession's measurement.
 15. The two comparisons. $\alpha/\pi$ against $Z\alpha=7.3\times10^{-3}$; and
-$\varepsilon_{\mathrm{ad}}=(\lambda_{m_e}/(2\pi L))1/(\gamma v)=Z\alpha\,1/(\gamma v)$, so $\varepsilon_{\mathrm{ad}}$ is a velocity
+$\varepsilon_{\mathrm{ad}}=(\lambda_{m_e}/(2\pi L))1/(\sinh\theta_{\mathrm{rap}})=Z\alpha\,1/(\sinh\theta_{\mathrm{rap}})$, so $\varepsilon_{\mathrm{ad}}$ is a velocity
 parameter on a massive carrier.
 
 ## Summary
@@ -235,7 +235,7 @@ anomaly: the two ratios that coincide at tree level differ by exactly the one-lo
 | $g$ | the gyromagnetic ratio |
 | $a_e$ | $(g-2)/2$, the anomalous moment |
 | BMT | the Bargmann–Michel–Telegdi equation |
-| $\omega_{\mathrm{orbit}}$ | $eB/(\gamma m)$ |
+| $\omega_{\mathrm{orbit}}$ | $eB/(m\cosh\theta_{\mathrm{rap}})$ |
 | helicity | the spin's component along the momentum |
 
 ## Further Reading

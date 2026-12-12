@@ -1,0 +1,901 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/313447597
+
+MAXWELL EQUATIONS,THEIR HAMILTONIAN AND BIQUATERNIONIC FORMS
+AND PROPERTIES OF THEIR SOLUTIONS
+Article · June 2016
+
+CITATIONS
+
+READS
+
+0
+
+638
+
+1 author:
+Lyudmila Alexeyevna Alexeyeva
+Institute of Mathematics and Mathematical Modeling, Ministry of Education and Science of the Republic of Kazakhstan
+95 PUBLICATIONS 239 CITATIONS
+SEE PROFILE
+
+All content following this page was uploaded by Lyudmila Alexeyevna Alexeyeva on 08 February 2017.
+The user has requested enhancement of the downloaded file.
+
+Ìàòåìàòè÷åñêèé æóðíàë
+ÓÄÊ 29.05.33 + 29.05.03
+
+ISSN 16820525
+
+2016.  Òîì 16,  2.  Ñ. 90103.
+
+MAXWELL EQUATIONS,THEIR HAMILTONIAN
+AND BIQUATERNIONIC FORMS
+AND PROPERTIES OF THEIR SOLUTIONS
+L.A. Alexeyeva
+
+1
+
+Institute of Mathematics and Mathematical Modeling
+
+050010, Almaty, Pushkin street, 125, e-mail: alexeeva@math.kz
+
+The properties of system of Maxwell equations (MEqs.) of classic
+electrodynamics are considered and some imperfection of them are discussed.
+Their modication on the basis of a hamiltonian and biquaternionic form has been
+oered, which gives the connected hyperbolic system. This system liquidates these
+shortcomings. Solutions of modied MEqs are constructed, which possess some new
+properties. In particular, the electromagnetic waves are considered, which describe
+longitudinal electromagnetic waves of dierent polarization. Such waves are observed
+in nature but don't be described in classic electrodynamics. By use distribution theory
+the shock EM-waves with jump of tension on wave fronts are considered and conditions
+on fronts of shock waves are presented.
+Annotation:
+
+Maxwell equations, biquaternions, biwave equation, electromagnetic wave,
+shock EM-wave.
+Keywords:
+
+Processes of electromagnetic waves diraction are described by the Maxwell equations (MEqs), which make theoretical base of modern electrodynamics
+and quantum mechanics. There is an extensive bibliography connected with
+development of dierent methods for solving these equations and boundary
+value problems for them, applications of their solutions to a wide class of
+problems of electrodynamics and electrical equipment.
+Fine property of these equations is an opportunity to write down them
+in a complex form which reduces the number of the equations twice. This
+hamiltonian form of Maxwell equations (one vectorial equation for currents
+and one scalar equation for charges) is used not so widely. But reduction of
+the number of the equations simplies procedure of creation of their solutions
+Êëþ÷åâûå ñëîâà: Óðàâíåíèÿ Ìàêñâåëëà, áèêâàòåðíèîí, áèâîëíîâîå óðàâíåíèå,
+ýëåêòðîìàãíèòíàÿ âîëíà, óäàðíàÿ ÝÌ-âîëíà.
+
+2010 Mathematics Subject Classication: 78A25
+c
+⃝ L.A. Alexeyeva, 2016.
+
+Maxwell equations,their hamiltonian and biquaternionic forms...
+
+91
+
+by use the hamiltonian form. From this form it is easy to make a transition
+to a biquaternionic form MEqs in which this system is equivalent to one
+biquaternionic wave equation. This feature is noticed long ago and many works
+are devoted to representation of MEqs in algebras of hypercomplex numbers
+[1-6]. However, all these equations possess a number of mathematical features
+which do this system poorly connected and of a mixed hyperbolic-elliptic type,
+that contradict the wave nature of distribution of electromagnetic waves in
+environments. Besides they don't describe longitudinal electromagnetic waves,
+which are observed in practice. Therefore various attempts of improvement of
+this system for the description of the observed electromagnetic phenomena are
+made [7-8].
+In this article some imperfection of the system of Maxwell equations
+(MEqs.) are discussed and their modication on the basis of a biquaternionic
+form of these equations has been oered, which liquidates these shortcomings.
+Introduction of scalar α-elds in biquaternion of intensity of electromagnetic
+eld (EM-eld) allows to unite the vector and scalar MEqs in one connected
+system 8 equations. Modied Maxwell equations are the new strong hyperbolic
+system and we construct their solutions by use biquaternionic potentials and
+generalized function theory [9].
+Solutions of modied MEqs possess the dierent new properties which
+are considered here. In particular, they describe longitudinal electromagnetic
+waves. Also longitudinal EM-waves of dierent polarization for the modied
+Maxwell equations are constructed and some of their properties are described.
+Moreover, the shock EM-waves with jump of tension on wave fronts are
+considered and conditions on fronts of shock waves are presented.
+1. Maxwell equations
+
+The classic system of Maxwell equations has the form:
+rot E = −
+
+∂B
+,
+∂t
+
+∂D
+rot H =
++ j E (x, t),
+∂t
+div D = ρE (x, t),
+
+D = εE,
+
+div H = 0,
+
+B = µH,
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+(1)
+
+(2)
+
+92
+
+L.A. Alexeyeva
+
+x ∈ R3 , t ∈ R1 . Here electric conductivity ε and magnetic permeability µ are
+constants in isotropic EM-medium. Vectors E, H are the tentions of electric and
+magnetic elds, B is magnetic induction, D is electric displacement, j E (x, t)
+is the density of electric currents, ρE is the density of electric charges.
+
+In the theory of boundary value problems of electrodynamics the symmetric
+form of MEqs is commonly used which is invariant to exchange
+E ↔ H, −ε ↔ µ
+
+symmetric form of Maxwell equations:
+−ε∂t E + rotH = j E (x, t),
+εdivE = ρE (x, t),
+
+µ ∂t H + rotE = j H (x, t),
+−µ divH = ρH (x, t).
+
+(3)
+(4)
+
+It's equivalent to MEqs when magnetic charges and currents are equal to zero:
+ρH = 0,
+
+j H = 0.
+
+(5)
+
+The divergence in MEqs (3) gives charges conservation law:
+∂ρE
++ divj E = 0,
+∂t
+
+∂ρH
++ divj H = 0.
+∂t
+
+(6)
+
+Note that vectorial equations (3) of this system aren't connected with scalar
+equations (4). They are sucient for determination EM-eld, if electric currents
+are known.
+2.
+
+Vectorial Maxwell equations for currents.
+Shock electromagnetic waves and their properties
+
+Matrix form of two vectorial MEqs for electric currents are written in the
+form:
+(
+
+M (∂x , ∂t )
+
+
+E
+H
+
+)
+
+0
+Φ =  ∂3
+−∂2
+
+(
+
+)(
+) ( E )
+−ε∂t I
+Φ
+E
+j
+=
+=
+,
+Φ
+µ∂t I
+H
+jH
+
+
+
+1 0 0
+−∂3 ∂2
+0
+−∂1  , I =  0 1 0  .
+0 0 1
+∂1
+0
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+(7)
+
+Maxwell equations,their hamiltonian and biquaternionic forms...
+
+93
+
+From here follow that by given (known) currents this system is closed relative
+E, H and sucient for their denition. It is hyperbolic and its characteristic
+equation has the form
+νt2 (νt2 /c2 − ν12 − ν22 − ν32 )2 = 0,
+
+(8)
+
+∆
+where light speed c = √1εµ , (ν, νt ) =
+(ν1 , ν2 , ν3 , νt ) is a normal to characteristic
+surface F in Minkowski space M . Consequently we have two type of conditions
+on F :
+νt2 = 0 or (νt2 /c2 − ν12 − ν22 − ν32 )2 = 0.
+(9)
+
+In the rst case, any xed Lyapunov's surface (F (x) = const) in R3 is
+characteristic surface and Cauchy problem for this system doesn't resolved
+in its vicinity.
+In the second case, it denes a moving surface Ft in R3 and the solutions
+of (7) can have jumps of intensities ([E]F , [H]F ) of EM -elds on F . Such
+waves are called shock EM-waves. Vector ν = (ν1 , ν2 , ν3 ) is a normal to a wave
+∆
+front Ft in R3 , which is moving with light speed . Wave vector m =
+ν/ ∥ν∥ is
+directed towards the front movement and from (9) it follows
+c=−
+
+νt
+.
+∥ν∥
+
+In the space of distributions the classical decision of (7) (considered as
+generalized vector-function û ) satises the following system [10]:
+ˆ
+M û + (c2 + 1)−0,5 G [u]F δF (x, t) = J,
+
+(10)
+
+
+0
+−m3 m2
+εcI
+Γ
+0
+−m1  ,
+G=
+, Γ =  m3
+Γ −µcI
+−m2 m1
+0
+(
+)
+( E )
+ν
+E
+j
+u=
+, J=
+, m=
+.
+H
+H
+j
+∥ν∥
+(
+
+)
+
+
+
+Here singular generalized function [u]F δF (x, t) is a simple layer on F
+(generalized singular function), gap [u]F is a vectorial density of simple layer.
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+94
+
+L.A. Alexeyeva
+
+It follows from (10) that û is the generalized solution of Eqs.(7) only if
+this density is equal to 0. Then the next conditions on EM- waves fronts are
+performed:
+3
+∑
+
+Gij [uj ]F = 0, i, j = 1, 2, 3.
+
+j=1
+
+From here next corollaries follow.
+Corollary 1. On fronts of shock EM-waves the gaps of intensities satisfy the
+next conditions:
+√
+
+[E]Ft =
+
+µ
+[H]Ft × m,
+ε
+
+√
+[H]Ft = −
+
+ε
+[E]Ft × m.
+µ
+
+Here the sigh ” × ” denotes the vector product.
+Corollary 2. Shock electromagnetic waves are transverse:
+([E]Ft , m) = 0, ([H]Ft , m) = 0.
+
+About construction of solutions of Maxwell Eqs (7) and solving the boundary
+value problems for them see [10, 11].
+3. Scalar Maxwell equation for charges. Coulomb's potential
+
+Maxwell equations for electric charges have the next form:
+εdiv E = ρE (x, t),
+
+div H = 0.
+
+(11)
+
+From the second equation follow that magnetic charges don't exist.
+If to enter potentials of E-eld:
+E = grad u + rot U
+
+then from the rst Eq.(11) follow the elliptic equation for Coulomb's potential
+u:
+△u = ρE (x, t),
+(12)
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+Maxwell equations,their hamiltonian and biquaternionic forms...
+
+95
+
+where ∆ is Laplace operator. If the support over x of ρ(x, τ ) is limited, we get
+from (12) its damped on innity solution [9]:
+u(x, t) = −
+
+1
+4π
+
+∫
+
+supp ρ(y)
+
+ρE (y, t)
+dy1 dy2 dy3 .
+∥y − x∥
+
+(13)
+
+But it contradicts to wave nature of EM-wave expansion at alternating electric
+charges. By this cause this equation is usually used only for description of
+static electric elds generated by static charges ρE (x).
+4.
+
+Biquuaternions, biwave equation
+
+So, you see that classic system of MEqs is not connected and not hyperbolic.
+Here we'll give biform of MEqs following to [4]. For this purpose we give some
+denitions from biquaternions algebra [12].
+We consider the functional space of biquaternions (Bqs.) in Hamilton's form
+of quaternions representation [13]:
+B (M) = {F = f (τ, x) + F (τ, x)}
+∑
+on Minkowski space M = {(τ, x) : x = 3j=1 xj ej }, f (τ, x) is a complex
+functions , F (τ, x) is a three-dimensional complex vector-function. They
+are locally integrable and dierentiable on M or, in general case, they are
+generalized functions [9]; 1, e1 , e2 , e3 are the basic elements in biquaternions
+
+algebra.
+Summation and multiplication on B (M) have the forms:
+∆
+
+F + B = (f + F ) + (b + B) = (f + b) + (F + B),
+∆
+
+F ◦ B = (f + F ) ◦ (b + B) = f b − (F, B) + f B + bF + [F, B],
+
+where
+(F, B) =
+
+3
+∑
+
+Fk Bk ,
+
+[F, B] =
+
+k=1
+
+3
+∑
+
+ϵjkl Fj Bk el ,
+
+j,k,l=1
+
+are usual scalar and vector products in R3 , ϵjkl is a symbol of Leavy-Civitta.
+We denote
+f = scalF,
+
+F = V ectF.
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+96
+
+L.A. Alexeyeva
+
+This algebra is associative but not commutative. We call
+mutual biquaternion F − = f − F ,
+complexconjugate F̄ = f¯ + F̄ ,
+conjugate F ∗ = f¯ − F̄ .
+4.1 Mutual bigradients and their properties
+We will use the dierential operators (mutual bigradients):
+∇± B = (∂τ ± i∇) ◦ (b + B) = ∂τ b ∓ i(∇, B) ± i∇b ± ∂τ B ± i[∇, B]
+∆
+
+⇒
+
+∆
+
+∇± B = ∂τ b ∓ i divB ± i grad b ± ∂τ B ± i rotB.
+
+Their composition poses the useful property:
+∇+ ∇− = ∇− ∇+ = ∂τ2 − ∆ =  (dalambertian),
+
+which gives possibility easy to construct the solutions of biquaternionic wave
+equation(biwave Eq.)
+∇+ B = G
+
+⇒
+
+B = ∇− G.
+
+(14)
+
+The solutions of (14) are presented in the form
+B = ∇− (ψ ∗ G) + B 0 = ∇−
+
+∫
+
+∥y−x∥≤τ
+
+G(y, τ − ∥y − x∥)
+dy1 dy2 dy3 + B 0 (15)
+4π∥y − x∥
+
+where the rst summand is the convolution G(x, τ ) with the fundamental
+solution of D'Alembert equation
+ψ = (4π ∥x∥)−1 δ(τ − ∥x∥).
+
+Singular function ψ(x, τ ) is the simple layer on light cone (τ = ∥x∥):
+ψ = δ(τ )δ(x),
+B 0 is arbitrary solution of homogeneous D'Alembert equation.
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+Maxwell equations,their hamiltonian and biquaternionic forms...
+5.
+
+97
+
+Biquaternionic and hamiltonian form of MEqs
+
+If to introduce the biquaternions of EM -eld:
+EM-tension
+√
+√
+A=0+A=
+
+charge-current
+
+εE + i µH,
+
+√
+√
+Θ = (iρ + J) = iρE / ε + µj E ,
+
+energy-impuls
+Ξ = 0, 5 A∗ ◦ A = 0, 5 (Ā, A) − 0, 5 [A, Ā] = W + iP,
+
+where
+W =
+
+)
+1(
+ε ∥E∥2 + µ ∥H∥2 is adensityof energyof EM − f ield,
+2
+P = c−1 [E, H] is P ointingvector,
+
+then the Maxwell equations can be written in the form of the biwave equation:
+Biquaternonic form of Maxwell equations
+∇+ A = −Θ.
+
+(16)
+
+From here it follows that charges and currents are physical manifestation of
+the bigradient of tension of EM-eld! At their absence bigradient of tensions
+is equal to zero!
+If to write the scalar and vector part of (16) separately, we get
+Hamiltonian form of Maxwell equations [14]:
+div A = ρ,
+−∂τ A − irotA = J.
+
+(17)
+
+If to take mutual bigradients from (16) we get the wave equation for A:
+A = −∇− Θ.
+
+From here it follows (as scalA = 0) well known charges conservation law:
+∂τ ρ + div J = 0,
+
+(18)
+
+and wave equation for tensions:
+ A = −∇ρ − ∂τ J + i rot J.
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+(19)
+
+98
+
+6.
+
+L.A. Alexeyeva
+
+Generalized solutions of MEqs biform
+
+Solutions of MEqs biform are
+A = −∇− (ψ ∗ Θ) + A0 ,
+
+(20)
+
+where spinor A0 is arbitrary solution of homogeneous Maxwell equation:
+A0 = ∇− ψ 0 + i
+
+3
+∑
+
+∇− (ψ j ej ),
+
+(21)
+
+j=1
+
+ψ j = 0,
+
+∫
+
+φj (ξ) exp(−i(ξ, x) − i ∥ξ∥ t) dξ1 dξ2 dξ3
+
+ψj =
+
+(22)
+
+j = 0, 1, 2, 3, 4,
+∀φj (ξ) ∈ L1 (R3 ).
+
+R3
+
+As for Maxwell equations scalA = 0 then for potentials ψ j we have
+Lorentz calibrations:
+0
+
+∂t ψ =
+
+3
+∑
+
+∂j ψ j .
+
+j=1
+
+Let consider some examples of spinors.
+1. Plane waves in the direction of a vector e are generated by the potentials
+ψ j (x, τ ) = f ((e, x) − τ ),
+
+∥e∥ = 1,
+
+where f (τ ) is arbitrary generalized function.
+2. Elementary harmonic spherical ω -spinor, ω is a frequency of vibration.
+Its potentials in spherical coordinates (r, θ, φ) ) is
+ψ j (n, k, l) = jn (r)Pkl (cos θ)ei(lφ−ωτ ) ,
+jn are spherical Bessel functions, Pkl are associated Legendre polynomials.
+
+3. Spinors eld
+
+A0 = ∇−
+
+
+
+
+
+ψ0 + i
+
+3
+∑
+j=1
+
+ψ j ej
+
+
+
+
+
+∗ C(τ, x) ∀C(τ, x).
+
+Here C(τ, x) are arbitrary biquaternions which admit such convolutions.
+So, there are EM-elds without electric charges and currents.
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+Maxwell equations,their hamiltonian and biquaternionic forms...
+7.
+
+99
+
+Maxwell-Dirac equations and their properties
+
+We introduce a complex scalar eld
+ia1
+a2
+α(τ, x) = √ + √
+µ
+ε
+
+(23)
+
+in the tension Bq. of EM-eld
+(24)
+
+A=α+A
+
+and gravymagnetic charge and currents ρH , j H in Θ:
+(25)
+
+Θ = iρ + J,
+ρE
+ρH
+ρ = √ + i√ ,
+µ
+ε
+
+J=
+
+√
+√ E
+µj + i εj H .
+
+Then the biform of MEqs. (16) conserves the kind but its hamiltonian form
+is changed. It contains scalar α-eld which is connected, to the system:
+∂τ α − div A = −ρ,
+
+(26)
+
+∂τ A + grad α + irotA = −J.
+
+It is the hyperbolic system of dierential equations and its solutions can be
+presented in the form:
+α = −i∂τ (ψ ∗ ρ) + i
+
+3
+∑
+
+∂j ψ j ,
+
+j=1
+
+A = i∇ (ψ ∗ ρ) − (ψ ∗ J) ,τ +irot (ψ ∗ J) + i
+
+3
+∑
+
+∂τ ψ j ej + rot
+
+j=1
+
+3
+∑
+
+(27)
+ψ j ej .
+
+j=1
+
+From hamiltonian form (25) it's easy to get the connective system of
+Maxwell-Dirac equations
+∂E
++ c2 grad α1 = j E ,
+∂t
+∂H
+rotE + µ
+− c2 grad α2 = j H ,
+∂t
+εdivE + ∂t α1 = ρE ,
+rotH − ε
+
+−µdivH + ∂t α2 = ρH .
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+(28)
+
+100
+
+L.A. Alexeyeva
+
+We call this system so because its dierential operator coincides with
+dierential part of Dirac equations [15]. The solutions of this system can be
+obtained from (27) if to write separately their real and imaginary parts.
+8.
+
+Plane spinors of different polarization
+
+consider some plane waves generated by scalar potentials of the kind:
+ψj = f (η) ,
+
+η = (k, x) − ωt,
+
+∥k∥ = ω,
+
+where f is arbitrary function which describes the plane wave, moving in the
+direction of wave vector k with speed c = ω/∥k∥ = 1. They are the solutions of
+classic homogeneous wave equation. On its base it's easy to build plane waves
+of dierent polarizations.
+1. Longitudanal magnetic wave in direction H :
+A0 = ∇− ψ 0 = (∂τ − i∇) (f (η) + 0) = −ωf ′ (η) − ikf ′ (η) .
+
+2. Longitudanal electric wave in direction E :
+A0 = ∇− ψ 0 = (∂τ − i∇) (if (η) + 0) = −ωf ′ (η) − kf ′ (η) .
+
+3. Tesla's wave - EM-wave in direction E with torsion component H :
+A1 = (∂τ − i∇) (0 + f (η) e1 ) = ik1 f ′ (η) − ωe1 f ′ (η) − ik3 e2 f ′ (η) + ik2 e3 f ′ (η)
+
+as (E, H) = 0 and
+ωk1
+(E, k) = − √ f ′ (η) ,
+ε
+
+)
+(
+k3 k2 k3 k2
+(H, k) = − √ + √
+f ′ (η) = 0.
+µ
+µ
+
+4. Torsion wave - EM-wave in direction H with torsion component E .
+A1 = ∇− ψ 1 e1 = (∂τ − i∇) (0 + if (η) e1 ) = iωe1 f ′ (η)+k3 e2 f ′ (η)−k2 e3 f ′ (η) ,
+ωk1
+(H, k) = √ f ′ (η) , (E, k) = 0,
+µ
+
+(E, H) = 0.
+
+Here waves, names correspond to the ones in paper [8, Etkin V.A.].
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+Maxwell equations,their hamiltonian and biquaternionic forms...
+
+101
+
+9. Shock EM-wave and condition on wave front
+
+The equation for such waves in the distribution space is as follows:
+∇+ Â = Θ̂ + {ντ [α]F +( [A]F , ν) − iντ [A]F + ν × [A]F + i [α]F ν} δF .
+
+To be generalized solutions of (16) the second part in the right side must be
+equal to 0. By analogy to (9) we get
+Conditions on fronts of EM-waves:
+( [A]Fτ , m) = [α]Fτ ,
+
+[A]Fτ = im × [A]Fτ − [α]Fτ m.
+
+EM-waves are transverse only if [α]F = 0 , i.e when α-eld is continues.
+10. Conclusion
+
+Biform of Maxwell equations (16) constructed here is mathematically and
+physically inherently consistent. But it is unclosed. How to close this system
+by use the material equations for charges and currents see [16, 17].
+In paper [16] it was shown that ϱH , jH describe the gravymagnetic charges
+and currents and there the biwave equation is constructed for free charges and
+currents, which encloses the system for their denition.
+In paper [17] the system of biwave equations were constructed, which
+describe electro-gravimagnetic interaction of mass, charges and currents on
+the base of analogues of Newton laws. There it was shown that a scalar α-eld
+describes property of resistance-absorption of electro-gravimagnetic eld to the
+movement of external electric and gravimagnetic charges and currents.
+
+References
+
+1 Edmonds J.D. Eight Maxwell equations as one quaternionic // Amer. J. Phys.
+ 1978. V. 46,  4.  P. 430.
+2 Rodrigues W.A., Capelas de Oliviera. Dirac and Maxwell equations in the
+Cliord and spin Cliord bundles // International Journal of Theoretical Physics. 
+1990.  V. 29,  1.  P. 397-412.
+3 Kassandrov V.V. Biquaternion electrodynamics and Weyl-Cartan geometry of
+space-time // Gravitation and cosmology.  1995.  V. 1,  3.  P. 216-222.
+4 Alexeyeva L.A. Quaternions of Hamilton form of Maxwell equations //
+Mathematical journal.  2003.  V. 3,  4.  P. 20-24.
+5 Efremov A.P. Quaternions algebra,geometry and physical theories //
+Hypercomplex number in geometry and physics.  2004.  V. 1,  1.  P. 111-127.
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+102
+
+L.A. Alexeyeva
+
+6 Marchuk N.G.Equations od eld's theory and Cliord algebras.  MoscowIzhevsk, 2009.  362 p.
+7 Hvorostenko N.P. Longitudinal electromagnetic waves // News of Higher
+Education Institutions. Physics.  1992.   3.  P. 24-29.
+8 Etkin V.A. Longitudinal electromagnetic waves as corollary of Maxwell
+equations. www.sciteclibrary.ru/ texsts/rus/stat/st5558.pdf.
+9 Vladimirov V.S. Generalized functions in mathematical physics.  M.: Nauka,
+1976.  512 p.
+10 Alexeyeva L.A. Generalized solutions of nonstationary boundary value for
+Maxwell equations // Computational mathematics and mathematical physics.  2002.
+ V. 42,  1.  P. 76-88.
+11 Alekseeva L.A., Sautbekov S.S. Fundamental solutions of Maxwell equations
+// Dierential Equations.  1999.  V. 35,  1.  P. 125-127.
+12 Hamilton W.R. On a new Species of Imaginary Quantities connected with a
+theory of Quaternions // Proceedings of the Royal Irish Academy.  1843.  V. 2. 
+P. 424-434.
+13 Alexeyeva L.A. Biquaternions algebra and its applications by solving of
+some theoretical physics equations // Cliord Analysis. Cliord Algebras and their
+Applications.  2012.  V. 7,  1.  P. 19-39.
+14 Alexeyeva L.A. Hamilton form of Maxwell equations and its generalized
+solutions // Dierential Equations.  2003.  V. 39,  6.  P. 769-776.
+15 Ahiezer A.I., Berestezkiy D.B. Quantum electrodynamics.  M.: Nauka, 1981.
+ 320 p.
+16 Alexeyeva L.A. Biquaternionic Model of Electro-Gravimagnetic Field, Charges
+and Currents. Law of Inertia // J. of Modern Physics.  2016.  V. 7.  P. 435-444.
+17 Alexeyeva L.A. Newton's laws for a biquaternionic model of the electrogravimagnetic elds, charges, currents and their interactions // J. of Physical
+Mathematics.  2009.  V. 1.  Article ID S090604, 15 pages Alexeyeva.
+
+Received 29.04.2016
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+Maxwell equations,their hamiltonian and biquaternionic forms...
+
+103
+
+Àëåêñååâà Ë.À. ÌÀÊÑÂÅËË ÒÅÄÅÓËÅÐI, ÎËÀÐÄÛ ÃÀÌÈËÜÒÎÍÄÛ ÆÍÅ ÁÈÊÂÀÒÅÐÍÈÎÍÄÛ ÔÎÐÌÀËÀÐÛ ÌÅÍ ØÅØIÌÄÅÐIÍI ÀÑÈÅÒÒÅÐI
+Êëàññèêàëû© ýëåêòðîäèíàìèêàíû­ Ìàêñâåëë òå­äåóëåðiíi­ ©àñèåòòåði ©àðàñòûðûëàäû æºíå îëàðäû­ êåéáið êåìøiëiêòåði òàë©ûëàíàäû.
+Ìàêñâåëë òå­äåóëåðiíi­ ãàìèëüòîíäû æºíå áèêâàðòåíèîíäû ôîðìàëàðû
+íåãiçiíäåãi îñû òå­äåóëåðäi­ ìîäèôèêàöèÿñû ´ñûíûë¡àí, îë àòàë¡àí êåìøiëiêòåð îðûí àëìàéòûí áàéëàíûñ©àí òå­äåóëåð æ³éåñií áåðåäi. Ìîäèôèêàöèÿëàí¡àí òå­äåóëåðäi­ áið©àòàð æà­à ©àñèåòòåðäi èåëåíãåí øåøiìäåði ò´ð¡ûçûë¡àí. Àòàï àéò©àíäà, îëàð iñ æ³çiíäå áà©ûëàíàòûí, áiðà©
+êëàññèêàëû© ýëåêòðîäèíàìèêàäà ò³ñiíiêòåìåñií òàïïà¡àí, ºðàëóàí ïîëÿðëàí¡àí áîéëû© ýëåêòðîìàãíèòòiê òîë©ûíäàðäû ñèïàòòàé àëàäû. Ñîíûìåí
+©àòàð, òîë©ûí áà¡ûòûíäà ýëåêòðëiê æºíå ìàãíèòòiê êåðíåóëiãiíi­ à©ûðëû
+ñåêiðiñi áàð ñî©©ûëû ýëåêòðîìàãíèòòiê òîë©ûíäàð ©àðàñòûðûë¡àí. Øåøiìäåðäi­ ò´ð¡ûçó¡à æàëïûëàí¡àí ôóíêöèÿëàð òåîðèÿñû ïàéäàëàíûëàäû.
+Àëåêñååâà Ë.À. ÓÐÀÂÍÅÍÈß ÌÀÊÑÂÅËËÀ, ÈÕ ÃÀÌÈËÜÒÎÍÎÂÀ
+È ÁÈÊÂÀÒÅÐÍÈÎÍÍÀß ÔÎÐÌÛ È ÑÂÎÉÑÒÂÀ ÈÕ ÐÅØÅÍÈÉ
+Ðàññìàòðèâàþòñÿ ñâîéñòâà óðàâíåíèé Ìàêñâåëëà êëàññè÷åñêîé ýëåêòðîäèíàìèêè è îáñóæäàþòñÿ èõ íåêîòîðûå íåäîñòàòêè. Ïðåäëîæåíà ìîäèôèêàöèÿ óðàâíåíèé Ìàêñâåëëà íà îñíîâå ãàìèëüòîíîâîé è áèêâàòåðíèîííîé ôîðì ýòèõ óðàâíåíèé, êîòîðàÿ äàåò ñâÿçàííóþ ñèñòåìó óðàâíåíèé, ëèøåííóþ ýòèõ íåäîñòàòêîâ. Ïîñòðîåíû ðåøåíèÿ ìîäèôèöèðîâàííûõ óðàâíåíèé, êîòîðûå îáëàäàþò ðÿäîì íîâûõ ñâîéñòâ. Â ÷àñòíîñòè, îíè ìîãóò
+îïèñûâàòü ïðîäîëüíûå ýëåêòðîìàãíèòíûå âîëíû ðàçëè÷íîé ïîëÿðèçàöèè,
+êîòîðûå íàáëþäàþòñÿ íà ïðàêòèêå, íî íå íàõîäÿò îáúÿñíåíèÿ â êëàññè÷åñêîé ýëåêòðîäèíàìèêå. Ðàññìîòðåíû òàêæå óäàðíûå ýëåêòðîìàãíèòíûå
+âîëíû ñ êîíå÷íûì ñêà÷êîì ýëåêòðè÷åñêîé è ìàãíèòíîé íàïðÿæåííîñòåé íà
+ôðîíòå âîëíû. Äëÿ ïîñòðîåíèÿ ðåøåíèé èñïîëüçóåòñÿ òåîðèÿ îáîáùåííûõ
+ôóíêöèé.
+
+Ìàòåìàòè÷åñêèé æóðíàë.  2016.  Ò. 16,  2
+
+View publication stats
+
+

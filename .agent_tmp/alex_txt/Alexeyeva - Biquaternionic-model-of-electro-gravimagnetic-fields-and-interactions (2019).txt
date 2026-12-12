@@ -1,0 +1,468 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/338139847
+
+Biquaternionic Model of Electro-Gravimagnetic Fields and Interactions
+Corresponding author
+Article · December 2019
+
+CITATION
+
+READS
+
+1
+
+97
+
+2 authors, including:
+Lyudmila Alexeyevna Alexeyeva
+Institute of Mathematics and Mathematical Modeling, Ministry of Education and Science of the Republic of Kazakhstan
+95 PUBLICATIONS 239 CITATIONS
+SEE PROFILE
+
+All content following this page was uploaded by Lyudmila Alexeyevna Alexeyeva on 24 December 2019.
+The user has requested enhancement of the downloaded file.
+
+ISSN: 2639-0108
+Research Article
+
+Advances in Theoretical & Computational Physics
+
+Biquaternionic Model of Electro-Gravimagnetic Fields and Interactions
+Lyudmila Alexeyeva
+*
+
+Corresponding author
+
+Lyudmila Alexeyeva, Institute of Mathematics and Mathematical Modeling,
+Almaty, Kazakhstan; Email: alexeeva@math.kz
+
+Institute of Mathematics and Mathematical Modeling,
+Almaty, Kazakhstan
+
+Submitted: 29 Oct 2019; Accepted: 06 Nov 2019; Published: 14 Nov 2019
+
+Abstract
+
+The biquaternionic form of motion equations of electro-gravimagnetic charges and currents under action of external EGM-fields
+are considered. It is constructed in differential algebra of biquaternions by use biquaternionic generalization of Maxwell and
+Dirac equations. The field’s analogue of the three Newton laws is presented. The energy-pulse biquaternion of interaction are
+considered and the conditions of energy release, energy absorption and conservation are obtained.
+
+Keywords: Electro-Gravimagnetic Field, Charge, Current,
+Interaction, Energy-Pulse, Newton Laws, Biquaternions Algebra,
+Bigradient, Biwave Equation
+
+Introduction
+
+In papers, the author developed a biquaternionic model of the
+electro-gravimagnetic field (EGM-field) and electro-gravimagnetic
+interactions [1-3]. Its basis is made up of biquaternionic generalization
+of Maxwell and Dirac equations. They are constructed in differential
+algebra of biquaternions (Bqs) by use the wave complex conjugated
+differential operators (bigradients), which are the biquaternionic
+generalization of gradient operator on Minkowski space.
+In this model, the electric and gravimagnetic fields are united in
+one biquaternion of EGM-tension. It gives possibility to enter
+gravimagnetic and electric tensions, gravimagnetic and electric
+charges and currents and biquaternion of Charges-Current field
+(CC-field).
+The biquaternionic form of Maxwell equations expresses the CCfield biquaternions through the big radiant of EGM-field tension.
+The biquaternionic form of Dirac Equations. Determines the
+transformation of densities of mass-charges and currents under
+the influence of external EGM-fields. These two equations give
+possibility to construct the field’s analogues of three Newton’s laws
+for material point. In particular, in the absence of external fields,
+its biquaternionic wave (biwave) Equation for a free field of masscharges and currents, which is a field analogue of first Newton’s
+inertia law? The biquaternion energy-pulse of interaction are
+considered and the conditions of energy release, energy absorption
+and conservation are presented.
+Complex characteristics of electro-gravimagnetic field
+Let introduce known and new physical values, which characterize
+EGM-field, charges and currents:
+• vectors E and H are the tensions of electric and gravimagnetic
+Adv Theo Comp Phy, 2019
+
+field
+scalars ρ E , ρ H are the densities of electric and gravimagnetic
+charges
+• vectors j E , j H are the densities of electric and gravimagnetic
+current
+Here we united potential gravitational field with torsional magnetic
+field in one gravimagnetic field H. Also we united mass current with
+magnetic currents. By using these values, we introduce the complex
+characteristics of EGM-field:
+•
+
+EGM tension
+EGM-density
+EGM charge density
+EGM current density
+Here ρE (x,t), jE (x,t) are electric charges and electric current
+densities, ρH (x,t), jH (x,t) are a gravimagnetic charge density and
+current density; ε, μ are the constants of electric conductivity and
+magnetic permeability of vacuum
+is the light speed.
+Some Definions in Biquaternions Algebra
+For construction of this model, we used differential algebra of
+biquaternions. Let consider some definitions in it.
+Where f (x,τ), F (x,τ) are complex scalar and vector functions on
+Minkowski space
+
+. Conjugated biquaternion,
+
+where are complex conjugated to f, F.
+The sum and a product of biquaternions are defined so:
+
+www.opastonline.com
+
+Volume 2 | Issue 4 | 1 of 5
+
+Postulate1. Charge-current is the bigradient of EGM-Tension:
+(5)
+
+(1)
+
+It’s equal to the system of scalar and vector equations:
+(6)
+
+(2)
+Here (F,G), [F,G] are scalar and vector productions. Algebra of
+biquaternions is not commutative but associated.
+
+From here the Hamilton form of classic Maxwell equations [3]
+follows by α = 0:
+
+We use the biquaternionic wave operators – bigradients ∇+, ∇(mutual bigradient).
+Their actions are determined according to quaternion multiplication
+rule (2):
+
+For static fields from Eq.(3)1 we get well-known Poisson Eqs for
+scalar potential of electric and gravitational fields
+(8)
+
+(3)
+
+Eq.(5) gives possibility to construct A(τ, x) if Θ(τ, x) is known and
+otherwise.
+
+Their composition is commutative and gives classic wave operator:
+(4)
+It is very useful property for solving biquaternionic differential
+equations.
+Biquaternions of electro-gravimagnetic field
+We introduce the next Bqs. of EGM-field and charge-currents field
+(CC-field) [1]:
+
+By this cause we’ll name Eq (5) generalized Maxwell equations
+(GMEq).
+The power and density of acting forces
+Let’s consider the two EGM-fields
+A, A' and their charges and currents Θ,Θ' . We name a power-force
+the next Bq.
+(9)1
+which are acting from side of A' -field on the charge and current of
+A -field and otherwise
+
+Potential
+Tension
+
+(9)2
+
+Charge-current
+
+Power density of acting forces is the scalar part:
+
+EGM
+energy-pulse
+
+(10)
+
+In the case α= 0 you see here usual energy density W and Pointing
+vector P of EM-field:
+,
+
+EGM force F = FH + iFE is its vector part, which contains
+gravimagnetic force
+electric force
+
+Charge-current energy-pulse
+
+Connection between EGM-field and CC-field. Generalized
+Maxwell equation
+There is connection between these fields, which follows from
+Maxwell equations. It can be written in generalized biquaternionic
+form as the next postulate [2].
+Adv Theo Comp Phy, 2019
+
+(7)
+
+Here B = μH is analogue of a magnetic induction, D = εE is a vector
+of an electric offset.
+You can see that FH contains the next forces:
+Coulomb’s force -
+
+ρE E ';
+
+gravimagnetic force - ρH H '
+(it contains gravitational force in a potential part H ');
+
+www.opastonline.com
+
+Volume 2 | Issue 4 | 2 of 5
+
+Lorentz force jE × B '
+(more exactly, it contains it in rotational part H ' );
+
+Its scalar and vector part has the form
+CC conservation law
+
+gravielectric force - D ' × jH
+
+(16)1
+
+resistance-attraction force - Im (α J )
+The force FE contains new unknown forces as last two new forces
+in F H .
+The second and third Newton law analogue
+It’s natural to suppose that the action of forces from A-field to cargecurrent of A’-field is equal to the action of forces from A’- field
+to charge- current of A-field and opposite directed, as in the third
+Newton law. In biquaternionic form we have next postulate [4].
+Postulate 2. Action of EGM force is equal to contraction :
+(12)
+The analogue of the second Newton law has the next form.
+Postulate 3. The law of Θ(τ , x) change under the action of external
+EGM-field
+A'(τ, x) has the form
+(13)
+
+Inertia law
+(16)2
+Together with GMEq (1)
+(17)
+we have closed hyperbolic system of differential equations for
+A(τ, x), Θ(τ, x).
+About construction the solutions of this system see [5,6].
+The law of charge-currents interactions
+On the base of field analogue of Newton law about acting and
+contracting forces we have the law of the charge-current interactions:
+(18)
+(19)
+
+Here k is some constant of interaction, which is like to the
+gravitational constant in the Newton law for gravitational interaction.
+CC-field transformation equations
+Scalar and vector part (13) has the form
+(13)1
+(13)2
+From (13)2 we get next equations for real and imaginary part which
+define the motion of CC-field:
+CC-field transformation law
+(14)
+
+(20)
+Here Eq(18) corresponds to second Newton law which is written for
+charge-current each of interacting field. Eq. (19) is the third Newton
+law. Together with GMEq (20) for these fields they give closed
+system of the nonlinear differential equations for determination
+A, Θ, A’ , Θ’ .
+It is interesting that scalar part of Eq. (19) requires equality of the
+powers corresponding forces, acting on charges and currents of the
+other field. It’s like to known Betty identity which is written usually
+for forces work in solid mechanics.
+The first law of thermodynamics
+Тhe energy-momentum density of CC-field
+(21)
+
+(15)
+Eq.(14) describes the motion of gravimagnetic charges and currents
+under action of the external EGM- field. Consequently Eq. (15)
+defines the motion of electric charges and currents.
+The scalar Eq. (13)1 is the law of conservation of electric and
+gravimagnetic charges.
+As you see, the external EGM-field can essentially change CC-field.
+
+contains the density of CC-energy
+
+2
+
+Analogue of the Pointing vector is
+
+Free charge-current field. Inertia law
+Let’s consider CС-field in absence of external EGM actions . We
+name such field a free field. In this case F = 0 and from (13) we get
+free field equation:
+(16)
+Adv Theo Comp Phy, 2019
+
+2
+
+It includes Joule heat ║jE║ and the kinetic energy density ║jH║
+of mass currents. But not only because they also include the energy
+of rotating part of the currents (magnetic currents).
+
+www.opastonline.com
+
+(22)
+
+Volume 2 | Issue 4 | 3 of 5
+
+If to take scalar production Eq. (16)2 and (-iJ ) , then we obtain the
+Energy conservation law of charges-currents
+
+(23)
+which is similar to the first thermodynamics law. Here, the first term
+∂τ QJ characterizes the rate of heat change, and the other two sum
+is the
+Internal energy density U:
+
+From here we obtain next conditions for energy of charge-currents
+interaction:
+Energy release if
+
+(24)
+The right-hand side of (23) is the power of the external acting forces.
+United field equations and interaction energy
+If there are several (M) interacting charge-current fields, then
+
+(25)1
+(26)2
+It’s easy to see that the total field of interactions is free, because all
+acting forces are internal.
+(27)
+Energy-momentum of the united CC-field :
+
+(28)
+
+where the first two terms are the sum of the energy-momentum of
+interacting fields.
+Here we introduce energy-momentum interaction Bq.
+
+Energy absorption if
+Energy-momentum conservation if
+
+Conclusion
+
+We construct here biquaternionic forms of laws of electric and
+gravimagnetic charges and currents interaction by analogy to Newton
+laws, which gives the closed hyperbolic system of differential
+equations for their definition and determination of corresponding
+EGM-fields. For the free system of charges and currents, Eqs (22)
+and (24) define the behavior of CC-field and EGM-field over time if
+their initial states are known. After calculating the bigradients from
+here, the all fields, charges and currents can be defined according
+to their definitions. It’s the very suitable short form which contains
+the algorithm for their calculation.
+At building of charge-current transformations equation, we get as
+known gravitational, electric and magnetic forces, so we found the
+new forces, which are needed in experimental motivation to test
+this model on practice.
+Note also that the essential at building this model of EGM-field
+and CC-field is the differential algebra of biquaternions, without
+which such construction of differential equations was practically
+impossible. Biquaternionic field’s analogs of Newton laws are very
+convenient for description and calculation of interaction of charges
+and currents.
+At present time the quantum field theory is the most widespread
+and canonized. But this biquaternionic model of EGM-field and
+interactions is completely different. It is deterministic, based on the
+determination of the real physical characteristics of matter rather
+than probabilistic ones.
+
+Here
+
+There is an extensive bibliography on the construction of quaternion
+and biquaternion representations of the Maxwell and Dirac equations
+and their solutions (see, for example, [7-19]). In articles [3-7], the
+author also constructed solutions of biquaternionic wave equations.
+As their application a periodic system of elementary harmonic
+particles – bosons was constructed, based on the principle of a
+simple musical scale [20, 21].
+
+which in the original notation has the next form
+
+The work was reported at the international conference “Global
+summit on physics» in Paris as Plenary report at the invitation of
+the international organization Scientific Federation [22].
+
+Adv Theo Comp Phy, 2019
+
+www.opastonline.com
+
+Volume 2 | Issue 4 | 4 of 5
+
+Acknowledgement
+
+This work was supported by the Ministry of Education and Science
+of Rep. Kazakhstan (grant AP0532272-OT-18).
+
+References
+1.
+
+Alexeyeva LA (2009) Newton’s laws for a biquaternionic model
+of the electro-gravimagnetic field, charges, currents, and their
+interactions. Journal of Physical Mathematics 1:1-5.
+2. Alexeyeva LA (2016) Biquaternionic Model of ElectroGravimagnetic Field, Charges and Currents. Law of Inertia.
+Journal of modern physics 7: 435-444.
+3. Alexeyeva LA (2003) Hamilton form of Maxwell equations and
+its generalized solutions. Differential equations 39: 807-816.
+4. Alexeyeva LA (2016) Biquaternionic Form of Laws of ElectroGravimagnetic Charges and Currents Interactions. Journal of
+modern physics 11: 1351-1358.
+5. Alexeyeva LA (2012) Int J. Clifford Analysis, Clifford Algebras
+and Their Applications 7: 19-39.
+6. Alexeyeva LA (2013) Differential algebra of biquaternions. 4.
+Twistor and twistors fields. Mathematical Journal 13: 17-35.
+7. Rastall R (1964) Quaternions in Relativity. Review of Modern
+Physics 36: 820-832.
+8. Edmonds Jr (1978) Maxwell’s eight equations as one quaternion
+equation. American Journal of Physics 46: 430.
+9. Spilker GL (1983) Russian Academy of Sciences. Report of
+USSR Academy of Sciences 272: 1359-1363.
+10. Rotelli P (1989) The Dirac Equation on the Quaternion Field.
+Modern Physics Letters A 4: 933-940.
+11. Davies AJ (1990) Quaternionic Dirac equation. Physical Review
+D 41: 2628-2630.
+12. Finkelstein D, Jauch JM, Schiminovich S, Speise D (1992)
+
+Foundations of Quaternion Quantum Mechanics. Journal of
+Mathematical Physics 3: 207-220.
+13. Adler SL (1995) Quaternionic Quantum Mechanics and
+Quantum Fields. Oxford University Press, New York.
+14. Kassandrov VV (1995) Biquaternion Electrodynamics and
+Weyl-Cartan Geometry of Space-Time. Gravitation and
+Cosmology 1: 216-222.
+15. De LeoS, Rodrigues WA (1998) Quaternionic Electron Theory:
+Geometry, Algebra, and Dirac’s Spinors. International Journal
+of Theoretical Physics 37: 1707-1720.
+16. Kravchenko VV (2003) Quaternionic Equation for
+Electromagnetic Fields in Inhomogeneous Media. In: Begehr H,
+Gilbert R, Wah Wong M, Eds., Progress in Analysis 1: 361-366.
+17. Efremov AP (2004) Hypercomples Numbers in Geometry and
+Physics. Journal of Modern Physics 1: 111-127.
+18. Acevedo M, Lopez-Bonilla J, Sanchez-Meraz M (2005) Apeiron
+12: 371.
+19. Alexeyeva LA (2013) Differential Algebra of Biquaternions.
+Dirac Equation and Its Generalized Solutions. Progress in
+Analysis. Proceedings of the 8th Congress of the ISAAC,
+Moscow 153-161.
+20. Lyudmila Alexeyeva (2018)Periodic System of Atoms in
+Biquaternionic representation. Journal of Modern Physics 9:
+1633-1644.
+21. Alexeyeva LA (2019) Periodic system of atoms as simple
+gamma in biquaternionic representation, Scientific federation.
+2nd International conference on Quantum Mechanics and
+Nuclear Engineering. Keynote forum. Paris, 56.
+22. Alexeyeva LA (2019) Biquaternionic model of electrogravimagnetic fields an interactions. Scientific federation. 2nd
+Global summit on physics. Plenary forum. – Paris, 19.
+
+Copyright: ©2019 Lyudmila Alexeyeva. This is an open-access article
+distributed under the terms of the Creative Commons Attribution License,
+which permits unrestricted use, distribution, and reproduction in any
+medium, provided the original author and source are credited.
+Adv Theo Comp Phy, 2019
+
+View publication stats
+
+www.opastonline.com
+
+Volume 2 | Issue 4 | 5 of 5
+
+

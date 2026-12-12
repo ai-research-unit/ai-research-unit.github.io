@@ -14,7 +14,7 @@ scalars have no Compton wavelength?
 **The answer.**
 
 $$
-\boxed{\;\varepsilon_{\mathrm{ad}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi m\lambda}\ \text{and}\ \varepsilon_{\mathrm{ad}}=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
+\boxed{\;\varepsilon_{\mathrm{ad}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi m\lambda}\ \text{and}\ \varepsilon_{\mathrm{ad}}=\frac{1}{\sinh\theta_{\mathrm{rap}}}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
 $$
 
 **The claim.** The corner's small parameter is a ratio of lengths, and one of the two lengths is the Compton
@@ -22,7 +22,7 @@ wavelength $\bar\lambda_{C}=1/(2\pi m)$, which diverges as $m\to0$. At $\Xi=0$ f
 $m=0$, so the corner has no numerator for them. The parent grounds the corner on the sixteen scalars having "an
 intrinsic length: their Compton wavelength, $1.23\times10^{14}$ at $M_{\mathrm{VR}}$", and that number exists only
 because the parent's scalars carry the mass $\mu_{\Xi}$ that this case deletes. There is a second loss: the identity
-$\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$, which the parent prizes this corner for, is undefined on the same fifteen, because a
+$\varepsilon_{\mathrm{ad}}=1/\sinh\theta_{\mathrm{rap}}$, which the parent prizes this corner for, is undefined on the same fifteen, because a
 massless mode has no rest frame. The corner survives on the trace mode and states nothing about the fifteen.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$. Off the vacuum the fifteen's masses are $h_{i}\xi^{2}$ and
@@ -57,9 +57,9 @@ adiabatic expansion converge.
 | the eight Weyl fields | a length | none | none |
 
 **The identity the parent prizes.** On a massive scalar the only available length is the Compton wavelength, so the
-adiabatic ratio and the velocity ratio are the same number: $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=m/p=1/(\gamma\beta)$.
+adiabatic ratio and the velocity ratio are the same number: $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=m/p=1/\sinh\theta_{\mathrm{rap}}$.
 That identity is the corner's reward — it says the adiabatic expansion is a statement about velocity, and it lets the
-corner print a number another corner owns. In the parameter the identity is $\varepsilon_{\mathrm{ad}}=1/\sinh\theta_{\mathrm{rap}}=\operatorname{csch}\theta_{\mathrm{rap}}$, since $\gamma\beta=\sinh\theta_{\mathrm{rap}}$: it is a statement about the rapidity, monotone in it and defined for every finite angle. A massless mode has no rest frame, so its rapidity is not finite — it is the limit $\theta_{\mathrm{rap}}\to\infty$, where $\operatorname{csch}\theta_{\mathrm{rap}}\to0$ and the identity returns zero rather than nothing. The letter $\beta$ fails here twice over: $\beta=v$ needs the rest frame to measure $v$ from, and $\gamma$ then diverges at the same limit; the rapidity states the limit as the edge of its own range, which is what makes it the better variable at exactly this corner.
+corner print a number another corner owns. In the parameter the identity is $\varepsilon_{\mathrm{ad}}=1/\sinh\theta_{\mathrm{rap}}=\operatorname{csch}\theta_{\mathrm{rap}}$, since $\sinh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$: it is a statement about the rapidity, monotone in it and defined for every finite angle. A massless mode has no rest frame, so its rapidity is not finite — it is the limit $\theta_{\mathrm{rap}}\to\infty$, where $\operatorname{csch}\theta_{\mathrm{rap}}\to0$ and the identity returns zero rather than nothing. The letter $\beta$ fails here twice over: $\beta=v$ needs the rest frame to measure $v$ from, and $\gamma$ then diverges at the same limit; the rapidity states the limit as the edge of its own range, which is what makes it the better variable at exactly this corner.
 
 ## The Number That Vanishes
 
@@ -86,10 +86,10 @@ one on which the corner states anything at the vacuum.
 
 ## No Rest Frame
 
-**The definition of the velocity ratio.** $\gamma=1/\sqrt{1-\beta^{2}}=\cosh\theta_{\mathrm{rap}}$ with $\beta=v=\tanh\theta_{\mathrm{rap}}$ requires a frame in which the
+**The definition of the velocity ratio.** $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$ with $v=\tanh\theta_{\mathrm{rap}}$ requires a frame in which the
 mode is at rest, so that $\theta_{\mathrm{rap}}$ is measured from it. A massive particle has such a frame; a massless one does not,
 because it moves at the limiting speed in every inertial frame, which is $\theta_{\mathrm{rap}}=\infty$. So $\gamma$ is not merely large on a massless mode: it is not
-defined, and $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$ has the value $0$ at the limit and no value at a finite angle.
+defined, and $\varepsilon_{\mathrm{ad}}=1/\sinh\theta_{\mathrm{rap}}=\operatorname{csch}\theta_{\mathrm{rap}}$ has the value $0$ at the limit and no value at a finite angle.
 
 **The two readings of the corner, and which one fails.** The corner can be read as an adiabatic statement — many
 oscillations per variation — or as a velocity statement — slow motion. On the fifteen at $\Xi=0$ the first reading
@@ -99,7 +99,7 @@ same place: the mass.
 | reading | what it needs | available on the fifteen at $\Xi=0$? |
 |---|---|---|
 | adiabatic, $\bar\lambda_{C}/\lambda$ | a Compton wavelength | no |
-| velocity, $1/(\gamma\beta)$ | a rest frame | no |
+| velocity, $1/\sinh\theta_{\mathrm{rap}}$ | a rest frame | no |
 | both, on the trace at $4\mu_{s}$ | a mass | yes |
 
 **Why this is stronger than a lost number.** A corner that lost a numerical prefactor would still state a relation.

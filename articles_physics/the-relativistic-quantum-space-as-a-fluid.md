@@ -64,7 +64,7 @@ The factors are of four different types, and that is why the reading is a fluid 
 $$
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 \qquad
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
@@ -79,14 +79,14 @@ A fluid at an event is described by a density, a velocity and the internal varia
 | --- | --- | --- | --- | --- |
 | $\varrho$ | real, positive | $\varrho>0$ | density, $\rho_{\mathrm{num}}=\varrho^{2}$ | the scale |
 | $e^{i\theta_{\mathrm{pha}}}$ | central imaginary | $(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | action, $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | the phase |
-| $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive | $\theta_{\mathrm{bst}}\ge0$, unit axis $\vec u_{\mathrm b}$ | four-velocity, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ | the boost |
+| $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive | $\theta_{\mathrm{rap}}\ge0$, unit axis $\vec u_{\mathrm b}$ | four-velocity, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ | the boost |
 | $\tilde u_{\mathrm r}$ | real unit | $\theta_{\mathrm{rot}}\in[0,2\pi]$, unit axis $\vec u_{\mathrm r}$ | spin direction, $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | the rotor |
 
 The velocity and the spin are the two non-central factors, and each is read by its own bilinear. The boost is the Hermitian factor and the rotor is the real-unitary factor, so the algebra separates what a fluid separates: the motion and the internal rotation. The current reads the density and the boost. The spin reads the density and the rotor. The phase is read by neither, and it is read only by the argument of the quaternionic norm.
 
 | bilinear | value | reads | does not read |
 | --- | --- | --- | --- |
-| $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | $i\,\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ (spinor case; see below) | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ |
+| $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | $i\,\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ (spinor case; see below) | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ |
 | $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$ | a Hermitian element along $\vec s$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ |
 | $\langle\tilde\Xi\rangle_{\natural}$ | $\rho_{\mathrm{num}}e^{2i\theta_{\mathrm{pha}}}$ | $\rho_{\mathrm{num}}$, $2\theta_{\mathrm{pha}}$ | the two frames |
 
@@ -204,7 +204,7 @@ The family is thirty-six articles in three places. This one opens the eight that
 | $\varrho$ | Scale of the word; $\varrho>0$ |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | Proper density |
 | $\theta_{\mathrm{pha}}$ | Angle of the word; the action is $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ |
-| $\theta_{\mathrm{bst}}$ | Rapidity of the boost |
+| $\theta_{\mathrm{rap}}$ | Rapidity of the boost |
 | $\vec u_{\mathrm b}$ | Unit axis of the boost |
 | $\theta_{\mathrm{rot}}$ | Angle of the rotor |
 | $\vec u_{\mathrm r}$ | Unit axis of the rotor |
@@ -212,7 +212,7 @@ The family is thirty-six articles in three places. This one opens the eight that
 | $\tilde u_{\mathrm r}$ | The real unit rotor factor |
 | $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity of the fluid |
 | $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor |
-| $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ | Three-velocity |
+| $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$ | Three-velocity |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | The current |
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\tilde S_{\Psi}$ | The spin element, Hermitian |

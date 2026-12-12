@@ -49,7 +49,7 @@ is what makes the product of rotors compose Lorentz transformations, and it is t
 
 Three families of rotors are distinguished by the subspace they occupy. A pure boost along the unit direction $\vec u_{\mathrm b}\in\mathbb{B}_{H}$ with rapidity $\theta_{\mathrm{rap}}$,
 $$
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 $$
 is Hermitian, hence lies in $\mathbb{B}_{\Psi}$, and is unit-norm. A pure spatial rotation about $\vec u_{\mathrm r}\in\mathbb{B}_{H}$ by angle $\theta_{\mathrm{rot}}$,
 $$
@@ -134,7 +134,7 @@ $$
 \qquad
 (e_t,\tilde{R}_{\Phi,0})\circ(\tilde U_{\mathrm{lor}},0)=(\tilde U_{\mathrm{lor}},\tilde{R}_{\Phi,0}),
 $$
-and these agree only when $\tilde{R}_{\Phi,0}$ is fixed by $\mathrm{Ad}(\tilde U_{\mathrm{lor}})$. Equivalently, the commutator of a pure Lorentz transformation with a pure translation is the pure translation by $\mathrm{Ad}(\tilde U_{\mathrm{lor}})\tilde{R}_{\Phi,0}-\tilde{R}_{\Phi,0}$. For a boost and a displacement transverse to it this is nonzero whenever the displacement has a time component; for the boost $\tilde U_{\Psi,\mathrm b}$ along $\vec e_x$ with rapidity $\theta_{\mathrm{bst}}=0.9$ used below, a displacement $\tilde{R}_{\Phi,0}=0.4\,ie_t+0.25\vec e_x-0.35\vec e_y+0.15\vec e_z$ gives $\mathrm{Ad}(\tilde U_{\Psi,\mathrm b})\tilde{R}_{\Phi,0}-\tilde{R}_{\Phi,0}=-0.0834\,ie_t-0.3023\,\vec e_x$. The nonvanishing of this commutator is the group-theoretic content of the statement that translations are not merely added: a change of frame drags the origin with it.
+and these agree only when $\tilde{R}_{\Phi,0}$ is fixed by $\mathrm{Ad}(\tilde U_{\mathrm{lor}})$. Equivalently, the commutator of a pure Lorentz transformation with a pure translation is the pure translation by $\mathrm{Ad}(\tilde U_{\mathrm{lor}})\tilde{R}_{\Phi,0}-\tilde{R}_{\Phi,0}$. For a boost and a displacement transverse to it this is nonzero whenever the displacement has a time component; for the boost $\tilde U_{\Psi,\mathrm b}$ along $\vec e_x$ with rapidity $\theta_{\mathrm{rap}}=0.9$ used below, a displacement $\tilde{R}_{\Phi,0}=0.4\,ie_t+0.25\vec e_x-0.35\vec e_y+0.15\vec e_z$ gives $\mathrm{Ad}(\tilde U_{\Psi,\mathrm b})\tilde{R}_{\Phi,0}-\tilde{R}_{\Phi,0}=-0.0834\,ie_t-0.3023\,\vec e_x$. The nonvanishing of this commutator is the group-theoretic content of the statement that translations are not merely added: a change of frame drags the origin with it.
 
 ## A Composition Checked Directly
 
@@ -245,7 +245,7 @@ What the frame captures is the connected homogeneous group and its action; what 
 | $\tilde U_{\mathrm{lor}}\in SL(2,\mathbb{C})$ | Unit-norm biquaternion (Lorentz rotor) |
 | $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation (four-vector action) |
 | $\mathrm{Ad}:SL(2,\mathbb{C})\to SO^+(1,3)$ | Two-to-one covering homomorphism, kernel $\{\pm e_t\}$ |
-| $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | Boost rotor (Hermitian, in $\mathbb{B}_{\Psi}$) |
+| $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor (Hermitian, in $\mathbb{B}_{\Psi}$) |
 | $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | Rotation rotor (unit real quaternion) |
 | $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$, $\tilde U_{\Psi,\mathrm b}=\sqrt{-\frac{i}{c}\tilde{V}_{\Phi}^{\natural}}$ | Four-velocity and its frame rotor |
 | $\tilde{R}_{\Phi,0}\in\mathbb{B}_{\Phi}$ | Translation (displacement) |

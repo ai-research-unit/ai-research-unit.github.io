@@ -592,17 +592,17 @@ so the norm is preserved exactly when $\lvert N(\tilde U)\rvert=1$. The group is
 
 **The state space is preserved by $U(2)$ and by nothing else.** Positivity alone is preserved by every invertible congruence: if $\tilde X\ge0$ and $\tilde U$ is invertible then $\tilde U\tilde X\tilde U^{*}\ge0$, because the eigenvalues of a congruence by an invertible element keep their signs. The slice is the stronger condition. If $\Gamma_{\tilde U}$ maps the unit-scalar slice to itself, then $\mathrm{Sc}(\Gamma_{\tilde U}(\tilde{Ϛ}_\Psi))$ is constant over the slice, and a linear function constant on a hyperplane is a multiple of the functional that defines it, so $\tilde U^{*}\tilde U$ is a positive multiple of $e_t$. The multiple is a scale, and up to scale the condition is $\tilde U^{*}\tilde U=e_t$. The state space is the intersection of the cone with the slice, and it is preserved by the intersection of the two groups, which is $U(2)$.
 
-A boost therefore moves a mixed state off the slice, and the change is not a normalisation. For a boost of rapidity $\theta$ along $\vec e_x$ and a state with radius $r$ on the same axis, the conjugated element is
+A boost therefore moves a mixed state off the slice, and the change is not a normalisation. For a boost of rapidity $\theta_{\mathrm{rap}}$ along $\vec e_x$ and a state with radius $r$ on the same axis, the conjugated element is
 
 $$
 \Gamma_{\tilde U_{\mathrm b}}\bigl(\tilde{Ϛ}_\Psi\bigr)
-=\tfrac12\Bigl[\bigl(\cosh\theta+r\sinh\theta\bigr)e_t+i\bigl(\sinh\theta+r\cosh\theta\bigr)\vec e_x\Bigr],
+=\tfrac12\Bigl[\bigl(\cosh\theta_{\mathrm{rap}}+r\sinh\theta_{\mathrm{rap}}\bigr)e_t+i\bigl(\sinh\theta_{\mathrm{rap}}+r\cosh\theta_{\mathrm{rap}}\bigr)\vec e_x\Bigr],
 $$
 
-whose scalar part is $\tfrac12(\cosh\theta+r\sinh\theta)$ and whose normalised radius is
+whose scalar part is $\tfrac12(\cosh\theta_{\mathrm{rap}}+r\sinh\theta_{\mathrm{rap}})$ and whose normalised radius is
 
 $$
-r'=\frac{r+\tanh\theta}{1+r\tanh\theta}.
+r'=\frac{r+\tanh\theta_{\mathrm{rap}}}{1+r\tanh\theta_{\mathrm{rap}}}.
 $$
 
 The scalar part is not $\tfrac12$, so the image is not a state; after renormalisation the radius has changed, and for a mixed state it has increased. The formula is the addition law of velocities, and the next section reads it as one. The unit-scalar slice is not invariant under the Lorentz group, and the statement that it is invariant is the statement that the boost is a rotation, which it is not.
@@ -675,7 +675,7 @@ $$
 
 The linear entropy of the state of a particle is half the square of the inverse Lorentz factor. A massless particle has $\gamma=\infty$ and a pure state; a particle at rest has $\gamma=1$ and the maximally mixed state; and the mixedness falls as the particle is made relativistic. The quantity that measures how far a state is from a ray is the quantity that measures time dilation.
 
-A boost acts on the ball as velocity addition, which is the statement that the ball is the velocity space. A boost of rapidity $\theta$ along the state's own axis carries the radius by the addition law of the previous section, $r'=(r+\tanh\theta)/(1+r\tanh\theta)$. Writing the radius as the hyperbolic tangent of a rapidity, $r=\tanh\rho$, the law is $\rho'=\rho+\theta$. The ball is therefore the Klein model of velocity space: its radius is the hyperbolic tangent of the rapidity, its centre is the rest frame, its boundary is the speed of light, and a boost is a hyperbolic translation. The Euclidean radius that measures mixedness and the hyperbolic distance that measures rapidity are the same coordinate in two readings.
+A boost acts on the ball as velocity addition, which is the statement that the ball is the velocity space. A boost of rapidity $\theta$ along the state's own axis carries the radius by the addition law of the previous section, $r'=(r+\tanh\theta_{\mathrm{rap}})/(1+r\tanh\theta_{\mathrm{rap}})$. Writing the radius as the hyperbolic tangent of a rapidity, $r=\tanh\rho$, the law is $\rho'=\rho+\theta$. The ball is therefore the Klein model of velocity space: its radius is the hyperbolic tangent of the rapidity, its centre is the rest frame, its boundary is the speed of light, and a boost is a hyperbolic translation. The Euclidean radius that measures mixedness and the hyperbolic distance that measures rapidity are the same coordinate in two readings.
 
 The velocity is read off the state; with the speed one the four-velocity is the element itself.
 
@@ -844,7 +844,7 @@ Boundary. The theorem establishes necessity within this algebra's dynamics. It d
 
 ### I.12.x — A Boost Is Not a Symmetry of the State Space
 
-Read: the preservation of the cone by every invertible congruence, the preservation of the slice by $U(2)$, and the radius law $r'=(r+\tanh\theta)/(1+r\tanh\theta)$.
+Read: the preservation of the cone by every invertible congruence, the preservation of the slice by $U(2)$, and the radius law $r'=(r+\tanh\theta_{\mathrm{rap}})/(1+r\tanh\theta_{\mathrm{rap}})$.
 
 The two halves of the state space have different symmetry groups, and the intersection is the smaller one. Positivity is preserved by the general linear group; the unit-scalar condition only by the unitary group. The state space is the intersection of the cone and the slice, so its symmetry group is the intersection of the two, and a boost is in the first and not in the second.
 
@@ -860,7 +860,7 @@ Read: $\tilde V_\Phi=i\,e_t+\vec v=i\,e_t-\vec s_{\Psi}$, and $N(\tilde{Ϛ}_\Psi
 
 The dictionary makes the ball the set of velocities. Inverting the preparation map turns a normalised state into a four-velocity, and the inverse is defined on the whole ball. The centre is the rest frame, the boundary is the speed of light, and the radius is the speed fraction. The positivity of the state and the causal bound on a velocity are the same inequality, and this is the entry's sharpest structural statement.
 
-Velocity space is hyperbolic, and the ball is its Klein model. The composition of boosts along one axis is the addition law $r'=(r+\tanh\theta)/(1+r\tanh\theta)$, so the radius is the hyperbolic tangent of the rapidity. The Euclidean ball with the radius as coordinate is therefore the Klein model of hyperbolic three-space, and a boost is a hyperbolic translation. The pure states are the sphere at infinity.
+Velocity space is hyperbolic, and the ball is its Klein model. The composition of boosts along one axis is the addition law $r'=(r+\tanh\theta_{\mathrm{rap}})/(1+r\tanh\theta_{\mathrm{rap}})$, so the radius is the hyperbolic tangent of the rapidity. The Euclidean ball with the radius as coordinate is therefore the Klein model of hyperbolic three-space, and a boost is a hyperbolic translation. The pure states are the sphere at infinity.
 
 The mixedness of the state of a particle is its time-dilation factor. The linear entropy is $\tfrac12\gamma^{-2}$, so the state is pure for a massless particle, maximally mixed at rest, and mixed in proportion to $m/E$. Entropy, purity and rapidity are three names for one coordinate of the same ball, and the coordinate is the velocity.
 

@@ -63,7 +63,7 @@ closing the imaginary axis into a circle of circumference $\beta\frac{1}{2\pi}$ 
 
 Where a circumference is forced rather than chosen: in a two-level system $\beta$ is free and the circle whatever length the reservoir sets, so the geometry is a picture; the case where it does the work is a horizon — the boost's orbit closes in imaginary time with period $2\pi$ in the rapidity, regularity of the Euclidean chart fixes that period, and $\beta=2\pi/a$ follows ($a$ the acceleration). There the circumference is computed; here it is given. The two statements are one formula, $T\propto1/\beta$, read once as a theorem and once as a definition.
 
-Where the circle is absent: for a boost the generator is a pure vector and the element $e^{\theta\tilde n/2}$ is real with $\tilde n^{2}=-1$, so the flow is $e^{\theta}$ and $e^{-\theta}$ — a hyperbola, not a circle; there is no period and the parameter is a rapidity. The same algebra supplies a compact flow on one slice and a non-compact flow on the other.
+Where the circle is absent: for a boost the generator is a pure vector and the element $e^{\theta_{\mathrm{rap}}\tilde n/2}$ is real with $\tilde n^{2}=-1$, so the flow is $e^{\theta_{\mathrm{rap}}}$ and $e^{-\theta_{\mathrm{rap}}}$ — a hyperbola, not a circle; there is no period and the parameter is a rapidity. The same algebra supplies a compact flow on one slice and a non-compact flow on the other.
 
 ### 4. Inverse temperature is an inverse time, structurally
 

@@ -8,12 +8,12 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **Claim.** The short-wavelength corner is built on $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ with
 $\bar\lambda_{C}=1/(2\pi m)$. At $\Xi=0$ fifteen of the sixteen scalars have $m=0$, so the numerator is undefined
 for them; the parent's $1.23\times10^{14}$ at $M_{\mathrm{VR}}$ is a number only because the parent's scalars carry
-$\mu_{\Xi}$. And because a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ — the corner's
+$\mu_{\Xi}$. And because a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/\sinh\theta_{\mathrm{rap}}$ — the corner's
 prize — is undefined on the same fifteen. The corner survives on the trace mode alone, and is restored on all sixteen
 off the vacuum.
 
 $$
-\boxed{\;\varepsilon_{\mathrm{ad}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi m\lambda}\ \text{and}\ \varepsilon_{\mathrm{ad}}=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
+\boxed{\;\varepsilon_{\mathrm{ad}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi m\lambda}\ \text{and}\ \varepsilon_{\mathrm{ad}}=\frac{1}{\sinh\theta_{\mathrm{rap}}}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
 $$
 
 | quantity | the parent | this case |
@@ -43,8 +43,8 @@ are one term and they are exact for a different reason than the trace's expansio
 3. **The parent's m is the deleted mass.** $1.23\times10^{14}$ at $M_{\mathrm{VR}}$ is $1/(2\pi\mu_{\Xi})$
    evaluated where $\mu_{\Xi}\neq0$. Carry that number here and a deleted coefficient travels with it.
 
-4. **No rest frame, no velocity reading.** $\gamma=1/\sqrt{1-\beta^{2}}=\cosh\theta_{\mathrm{rap}}$ needs a frame where the mode is at rest. A
-   massless mode moves at the speed of light in every frame — its rapidity is not finite but infinite, $\theta_{\mathrm{rap}}\to\infty$ — so $\gamma$ diverges, and $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$ tends to $0$ at that edge and has no value at a finite angle.
+4. **No rest frame, no velocity reading.** $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$ needs a frame where the mode is at rest. A
+   massless mode moves at the speed of light in every frame — its rapidity is not finite but infinite, $\theta_{\mathrm{rap}}\to\infty$ — so $\gamma$ diverges, and $\varepsilon_{\mathrm{ad}}=1/\sinh\theta_{\mathrm{rap}}=\operatorname{csch}\theta_{\mathrm{rap}}$ tends to $0$ at that edge and has no value at a finite angle.
 
 5. **Both readings fail together.** The adiabatic reading needs a length; the velocity reading needs a frame. On the
    fifteen at $\Xi=0$ neither is available, and for the same reason.

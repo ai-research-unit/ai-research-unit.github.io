@@ -72,12 +72,12 @@ In the parameter the norm is $-\operatorname{sech}^{2}\theta_{\mathrm{rap}}$, wi
 So the Galilean flow element is not invertible element, and its norm is the reciprocal square of the Lorentz factor rather than $-1$. The relativistic articles normalise the flow to $\langle\tilde V_\Phi\rangle_{\natural}=-1$, and the element they use is
 
 $$
-\tilde V_{\Phi,\mathrm{rel}}=\gamma\,\tilde V_\Phi=i\gamma\,e_t+\gamma\vec v .
+\tilde V_{\Phi,\mathrm{rel}}=\gamma\,\tilde V_\Phi=i\gamma\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} .
 $$
 
 Multiplying an element by a central real scalar multiplies all four coefficients, so the difference between the two writings is a single number at each point. Euler's equation below is Galilean, so it is written on the unnormalised element; the relativistic articles write it on the normalised one. An article that mixed the two would carry a factor $\gamma$ that no term accounts for, and this one does not mix them.
 
-The velocity is the vector part and not the spatial part of a four-vector. This is the distinction the relativistic articles make and that a classical fluid does not have. For the Galilean element, $\vec v$ is the vector part; for the normalised one, $\gamma\vec v$ is. The two are not related by a relabelling, because $\gamma$ is a function of position, and §*The Vorticity* of [The Vorticity Form and the Irrotational Condition](the-vorticity-form-and-the-irrotational-condition.html) draws the consequence for the curl.
+The velocity is the vector part and not the spatial part of a four-vector. This is the distinction the relativistic articles make and that a classical fluid does not have. For the Galilean element, $\vec v$ is the vector part; for the normalised one, $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ is. The two are not related by a relabelling, because $\gamma$ is a function of position, and §*The Vorticity* of [The Vorticity Form and the Irrotational Condition](the-vorticity-form-and-the-irrotational-condition.html) draws the consequence for the curl.
 
 ## The Material Derivative Is a Pairing
 

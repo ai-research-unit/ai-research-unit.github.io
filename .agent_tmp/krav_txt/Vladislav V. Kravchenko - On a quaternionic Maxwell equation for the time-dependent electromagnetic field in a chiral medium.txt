@@ -1,0 +1,524 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/2090985
+
+
+
+On a quaternionic Maxwell equation for the time-dependent electromagnetic
+ﬁeld in a chiral medium
+
+Article in Journal of Physics A General Physics · September 2003
+DOI: 10.1088/0305-4470/37/16/013 · Source: arXiv
+
+
+
+
+CITATIONS                                                                                                  READS
+43                                                                                                         44
+
+
+3 authors:
+
+             Sergei Mikhailovich Grudsky                                                                                Kira V. Khmelnytskaya
+             Center for Research and Advanced Studies of the National Polytechnic Institute                             Autonomous University of Queretaro
+             97 PUBLICATIONS 966 CITATIONS                                                                              28 PUBLICATIONS 237 CITATIONS
+
+                 SEE PROFILE                                                                                              SEE PROFILE
+
+
+
+             Vladislav V Kravchenko
+             Center for Research and Advanced Studies of the National Polytechnic Institute
+             141 PUBLICATIONS 1,603 CITATIONS
+
+                 SEE PROFILE
+
+
+
+
+Some of the authors of this publication are also working on these related projects:
+
+
+                          DETERMINATION OF A LINEAR DIFFERENTIAL EQUATION ON HALF–LINE AND ITS SPECTRAL DISTRIBUTION FUNCTION FROM THE OTHERS RELATED View project
+
+
+
+                          Spectral Parameter Power Series Method applied to the analysis of optical and photonic fibers View project
+
+
+
+
+ All content following this page was uploaded by Vladislav V Kravchenko on 10 June 2013.
+
+ The user has requested enhancement of the downloaded file.
+                                          On a quaternionic Maxwell equation for the
+                                           time-dependent electromagnetic field in a
+
+
+
+
+arXiv:math-ph/0309062v1 30 Sep 2003
+                                                        chiral medium
+                                              Sergei M. Grudsky*, Kira V. Khmelnytskaya**,
+                                                        Vladislav V. Kravchenko**
+                                                           *Dept. of Mathematics
+                                                               CINVESTAV
+                                                      National Polytechnic Institute
+                                                               Mexico City
+                                                        **Dept. of Telecommunications,
+                                                         SEPI ESIME Zacatenco
+                                                      National Polytechnic Institute
+                                                      Av. IPN S/N, C.P.07738 D.F.
+                                                                  Mexico
+                                                                   February 5, 2008
+
+                                                                         Abstract
+                                               Maxwell’s equations for the time-dependent electromagnetic field
+                                           in a homogeneous chiral medium are reduced to a single quaternionic
+                                           equation. Its fundamental solution satisfying the causality principle is
+                                           obtained which allows us to solve the time-dependent chiral Maxwell
+                                           system with sources.
+
+
+                                      1    Introduction
+                                      We consider Maxwell’s equations for the time-dependent electromagnetic
+                                      field in a homogeneous chiral medium and show their equivalence to a sin-
+
+                                                                              1
+gle quaternionic equation. This result generalizes the well known (see [13],
+[6], [10]) quaternionic reformulation of the Maxwell equations for non-chiral
+media. Nevertheless the new quaternionic differential operator is essentially
+different from the quaternionic operator corresponding to the non-chiral case.
+We obtain a fundamental solution of the new operator in explicit form sat-
+isfying the causality principle. Its convolution with a quaternionic function
+representing sources of the electromagnetic field gives us a solution of the
+inhomogeneous Maxwell system in a whole space.
+
+
+2    Maxwell’s equations for chiral media
+Consider time-dependent Maxwell’s equations
+                               −
+                               →             −
+                                             →
+                           rot E (t, x) = −∂t B (t, x),                     (1)
+
+                          −
+                          →            −
+                                       →          −
+                                                  →
+                      rot H (t, x) = ∂t D (t, x) + j (t, x),                (2)
+
+                       −
+                       →          ρ(t, x)       −
+                                                →
+                   div E (t, x) =         , div H (t, x) = 0             (3)
+                                     ε
+with the Drude-Born-Fedorov constitutive relations corresponding to the chi-
+ral media [2], [11], [12]
+                    −
+                    →            −
+                                 →                 −
+                                                   →
+                    B (t, x) = µ( H (t, x) + β rot H (t, x)),               (4)
+
+                     −
+                     →            −
+                                  →                 −
+                                                    →
+                     D (t, x) = ε( E (t, x) + β rot E (t, x)),              (5)
+where β is the chirality measure of the medium. β, ε, µ are real scalars
+assumed to be constants. Note that the charge density ρ and the current
+        −
+        →                                                      −
+                                                               →
+density j are related by the continuity equation ∂t ρ + div j = 0.
+    Incorporating the constitutive relations (4), (5) into the system (1)-(3) we
+arrive at the main object of our study, the time-dependent Maxwell system
+for a homogeneous chiral medium
+               −
+               →              −
+                              →                   −
+                                                  →          −
+                                                             →
+           rot H (t, x) = ε(∂t E (t, x) + β∂t rot E (t, x)) + j (t, x),     (6)
+
+                    −
+                    →               −
+                                    →                   −
+                                                        →
+                rot E (t, x) = −µ(∂t H (t, x) + β∂t rot H (t, x)),          (7)
+
+                                        2
+                   −
+                   →          ρ(t, x)         −
+                                              →
+               div E (t, x) =         ,   div H (t, x) = 0.             (8)
+                                 ε
+  Application of rot to (6) and (7) allows us to separate the equations for
+−
+→     −
+      →
+E and H and to obtain in this way the wave equations for a chiral medium
+        −
+        →       −
+                →               −
+                                →                    −
+                                                     →       −
+                                                             →           −
+                                                                         →
+rot rot E +εµ∂t2 E +2βεµ∂t2 rot E +β 2 εµ∂t2 rot rot E = −µ∂t j −βµ∂t rot j ,
+                                                                         (9)
+
+            −
+            →        −
+                     →                −
+                                      →                     −
+                                                            →      −
+                                                                   →
+    rot rot H + εµ∂t2 H + 2βεµ∂t2 rot H + β 2 εµ∂t2 rot rot H = rot j .      (10)
+
+   It should be noted that when β = 0, (9) and (10) reduce to the wave
+equations for non-chiral media but in general to the difference of the usual
+non-chiral wave equations their chiral generalizations represent equations of
+fourth order.
+
+
+3     Some notations from quaternionic analysis
+We will consider biquaternion-valued functions defined in some domain Ω ⊂
+R3 . On the set of continuously differentiable such functions the well known
+Moisil-Teodoresco operator is defined by the expression D = i1 ∂x∂ 1 + i2 ∂x∂ 2 +
+i3 ∂x∂ 3 (see, e.g., [5]), where ik , k = 1, 2, 3 are basic quaternionic imaginary
+units. Denote Dα = D + α, where α ∈ C and Im α ≥ 0. The fundamental
+solution for this operator is known [9] (see also [10]):
+
+                                                   x          x
+      Kα (x) = − grad Θα (x) + αΘα (x) = (α +         2 − iα     )Θα (x),    (11)
+                                                  |x|        |x|
+
+where i is the usual complex imaginary unit commuting with ik , x = 3k=1 xk ik
+                                                                      P
+                  iα|x|
+and Θα (x) = − e4π|x| . Note that Kα fulfills the following radiation condition
+at infinity uniformly in all directions
+                       ix                  1
+                (1 +       ) · Kα (x) = o( ),    when |x| → ∞                (12)
+                       |x|                |x|
+
+which is in agreement with the Silver-Müller radiation conditions [8].
+
+
+                                         3
+4    Field equations in quaternionic form
+In this section we rewrite the field equations from Section 2 in quaternionic
+form.
+    Let us introduce the following quaternionic operator
+                            √        √
+                       M = β εµ∂t D + εµ∂t − iD                          (13)
+
+and consider the purely vectorial biquaternionic function
+                                            r
+                     −
+                     →          −
+                                →             µ−→
+                     V (t, x) = E (t, x) − i    H (t, x).                (14)
+                                              ε
+
+Proposition 1 The quaternionic equation
+                        r                r
+            −
+            →             µ−→              µ              iρ(t, x)
+          M V (t, x) = −    j (t, x) − β     ∂t ρ(t, x) +                (15)
+                          ε                ε                 ε
+                                                            −
+                                                            →      −
+                                                                   →
+is equivalent to the Maxwell system (6)-(8), the vectors E and H are solu-
+                                                                             −
+                                                                             →
+tions of (6)-(8) if and only if the purely vectorial biquaternionic function V
+defined by (14) is a solution of (15).
+
+  Proof. The scalar and the vector parts of (15) have the form
+                 r                                      r
+   √         −
+             →     µ     −
+                         →        −
+                                  →           −
+                                              →            µ      iρ
+ −β εµ∂t div E +     div H +i(div E +βµ∂t div H ) = −β       ∂t ρ+ , (16)
+                   ε                                       ε       ε
+
+                         r                                            r
+ √         −
+           → √       −
+                     →      µ     −
+                                  →        −
+                                           →           −
+                                                       →      −
+                                                              →          µ−→
+β εµ∂t rot E + εµ∂t E −       rot H −i(rot E +βµ∂t rot H +µ∂t H ) = −      j.
+                            ε                                            ε
+                                                                       (17)
+The real part of (17) coincides with (6) and the imaginary part coincides
+with (7). Applying divergence to the equation (17) and using the continuity
+equation gives us
+                          −
+                          →                −
+                                           → 1
+                   ∂t div H = 0 and ∂t div E = ∂t ρ.
+                                              ε
+Taking into account these two equalities we obtain from (16) that the vectors
+−
+→      −
+       →
+E and H satisfy equations (8).
+
+                                      4
+   It should be noted that for β = 0 from (13) we obtain the operator which
+was studied in [7] with the aid of the factorization of the wave operator for
+non-chiral media
+                                √              √
+                 εµ∂t2 − ∆x = ( εµ∂t + iD)( εµ∂t − iD).
+
+In the case under consideration we obtain a similar result. Let us denote by
+M ∗ the complex conjugate operator of M:
+                              √          √
+                      M ∗ = β εµ∂t D + εµ∂t + iD.
+
+For simplicity we consider now a sourceless situation. In this case the equa-
+tions (9) and (10) are homogeneous and can be represented as follows
+                                 −
+                                 →
+                             MM ∗ U (t, x) = 0,
+      −
+      →            −
+                   →        −
+                            →
+where U stands for E or for H .
+
+
+5    Fundamental solution of the operator M
+We will construct a fundamental solution of the operator M using the re-
+sults of the previous section and well known facts from quaternionic analysis.
+Consider the equation
+                    √           √
+                  (β εµ∂t D + εµ∂t − iD)f (t, x) = δ(t, x).
+
+Applying the Fourier transform F with respect to the time-variable t we
+obtain
+                    √          √
+                  (β εµiωD + εµiω − iD)F (ω, x) = δ(x),
+                               R∞
+where F (ω, x) = F {f (t, x)} = −∞ f (t, x)e−iωt dt. The last equation can be
+rewritten as follows
+                              √
+                    (D + α)(β εµω − 1)iF (ω, x) = δ(x),
+             √
+                 εµω
+where α = β √εµω−1 . The fundamental solution of Dα is given by (11), so we
+have
+               √                           x        x
+             (β εµω − 1)iF (ω, x) = (α + 2 − iα )Θα (x),
+                                          |x|      |x|
+from where
+
+                                      5
+                                                                                    √
+                 √                                          εµω
+                                                     i|x| β √εµω−1
+                 i εµω         ix      ix    1       e
+   F (ω, x) =   √           1−       + 2 √                          .
+              (β εµω − 1)2     |x|    |x| β εµω − 1     4π |x|
+
+We write it in a more convenient form
+                                                  
+                           1               1                ic(x)
+           F (ω, x) =           2 A (x) +     B (x) E (x) e ω−a ,
+                        (ω − a)           ω−a
+                                                        i|x|
+
+where a = β √1εµ , c (x) = β 2|x|
+                                                         β
+                               √ , E (x) = e     ,
+                                 εµ        4π|x|
+
+                                                                               
+            i             ix                         i              1    ix      x
+   A (x) = 3           1−           ,       B (x) = √                 1−       + 2 .
+          β εµ            |x|                      β εµ             β    |x|    |x|
+
+In order to obtain the fundamental solution f (t, x) we should apply the in-
+verse Fourier transform to F (ω, x). Among different regularizations of the
+resulting integral we should choose the one leading to a fundamental solution
+satisfying the causality principle, that is vanishing for t < 0. Such an election
+is done by introducing of a small parameter y > 0 in the following way
+
+                           f (t, x) = lim F −1 {F (z, x)}                               (18)
+                                            y→0
+
+where z = ω − iy. This regularization is in agreement with the condition
+Im α ≥ 0. We have
+                     Z ∞                                !
+                   1          1               1                    ic(x)
+F −1 {F (z, x)} =                 2 A (x) +        B (x) E (x) e ω−ay eiωt dω
+                  2π −∞ (ω − ay )           ω − ay
+                                                                         (19)
+where ay = a + iy. Expression (19) includes two integrals of the form
+                                    Z ∞       ic
+                             1             e ω−ay eiωt
+                       Ik =                              k
+                                                             dω,   k = 1, 2
+                            2π          −∞ (ω − ay )
+
+where c = c(x). We have
+                                    ∞
+                                                                            !
+                                           (ic)j
+                                                   Z ∞
+                          1 X                                  eiωt dω
+                    Ik =                                              j+k
+                                                                                .       (20)
+                         2π j=0              j!        −∞ (ω − ay )
+
+
+
+                                                   6
+Denote                                       Z ∞
+                                                       eiωt dω
+                                Ik,j (t) =                      j+k
+                                                                      .
+                                                 −∞ (ω − ay )
+
+For k = 1 and j = 0 we obtain (see, e.g., [3, Sect. 8.7])
+
+                                      I1,0 (t) = 2πiH(t)eitay
+
+where H is the Heaviside function. For all other cases, that is for k = 1
+and j = 1, ∞ and for k = 2 and j = 0, ∞ we have that j + k ≥ 2 and the
+integrand in (20) has a pole at the point ay of order j + k. Using a result
+from the residue theory [4, Sect. 4.3] we obtain
+                                          eiωt
+              Ik,j (t) = 2πi Res                       for t ≥ 0 and j + k ≥ 2.
+                               ay     (ω − ay )j+k
+Consider
+           eiωt                 1             ∂ j+k−1 iωt (it)j+k−1eiay t
+Res                j+k
+                       =                 lim          e =                            for t ≥ 0
+ ay    (ω − ay )           (j + k − 1)! ω→ay ∂ω j+k−1      (j + k − 1)!
+
+and j + k ≥ 2.
+    For t < 0 we have that Ik,j (t) is equal to the sum of residues with re-
+spect to singularities in the lower half-plane y < 0 which is zero because the
+integrand is analytic there. Thus we obtain
+                                                      (it)j+k−1 iay t
+                            Ik,j (t) = 2πiH(t)                   e .
+                                                    (j + k − 1)!
+Substitution of this result into (20) gives us
+                         ∞                                                   ∞
+                         X (−ct)j                                           X     (−ct)j
+      I1 = iH(t)eiay t                       and       I2 = −H(t)eiay t t                  .
+                         j=0
+                               j!j!                                         j=0
+                                                                                j!(j + 1)!
+
+Now using the series representations of the Bessel functions J0 and J1 (see
+e.g. [14, Chapter 5]) we obtain
+                         √                      r
+                                                     t iaǫ t  √ 
+                  iay t
+       I1 = iH(t)e J0 2 ct       and I2 = −H(t)        e J1 2 ct .
+                                                     c
+Substituting these expressions in (19) and then in (18) we arrive at the
+following expression for f :
+
+                                                   7
+                                                                     !
+                                          t  √                √ 
+                                      r
+   f (t, x) = H(t)eiat E (x) −A (x)         J1 2 ct + iB (x) J0 2 ct   .
+                                          c
+
+Finally we rewrite the obtained fundamental solution of the operator M in
+explicit form:
+                                  it
+                                  √
+                                                   p       !
+                               e β εµ             2 t |x|
+             f (t, x) = H(t) √        K 1 (x)J0          1
+                              β εµ      β
+                                                  β (εµ) 4
+                        iΘ 1 (x)         s            p        !!
+                                      ix        t     2    t |x|
+                      + β 1 1−                    J1           1    .
+                       β (εµ) 4       |x|     |x|     β (εµ) 4
+
+   Let us notice that f fulfills the causality principle requirement which
+guarantees that its convolution with the function from the right-hand side of
+(15) gives us the unique physically meaningful solution of the inhomogeneous
+Maxwell system (6)-(8) in a whole space.
+
+Acknowledgement 2 The authors wish to express their gratitute to CONA-
+CYT for the support of this work via the grant Cátedra Patrimonial No.
+010286 and a Research Project.
+
+
+
+
+References
+ [1] Athanasiadis C, Martin P and Stratis I Electromagnetic scattering by
+     a homogeneous chiral obstacle: boundary integral equations and low-
+     chirality approximations. SIAM J. Appl. Math. 59 (1999), 1745-1762.
+
+ [2] Athanasiadis C, Roach G and Stratis I A time domain analysis of wave
+     motions in chiral materials. Math. Nachr. 250 (2003), 3-16.
+
+ [3] Bremermann H Distributions, Complex Variables, and Fourier Trans-
+     forms. Addison-Wesley Publ., 1965.
+
+ [4] Derrick W Complex Analysis and Applications. Wadsworth, Inc., 1984.
+
+
+                                      8
+                          [5] Gürlebeck K and Sprössig W Quaternionic and Clifford Calculus for
+                              Physicists and Engineers. John Wiley & Sons, 1997.
+
+                          [6] Imaeda K A new formulation of classical electrodynamics. Nuovo Ci-
+                              mento B 32 (1976), 138-162.
+
+                          [7] Khmelnytskaya K V, Kravchenko V V and Rabinovich V S Métodos
+                              cuaterniónicos para los problemas de propagación de ondas electro-
+                              magnéticas producidas por fuentes en movimiento. Cientı́fica: The Mex-
+                              ican Journal of Electromechanical Engineering 5 (2001), 143-146.
+
+                          [8] Khmelnytskaya K V, Kravchenko V V and Rabinovich V S Quaternionic
+                              fundamental solutions for electromagnetic scattering problems and appli-
+                              cation. Zeitschrift für Analysis und ihre Anwendungen 22 (2003), 147–
+                              166.
+
+                          [9] Kravchenko V V On the relation between holomorphic biquaternionic
+                              functions and time-harmonic electromagnetic fields. Deposited in UkrIN-
+                              TEI, 29.12.1992, #2073 − Uk − 92, 18 pp. (Russian).
+
+                         [10] Kravchenko V V Applied quaternionic analysis. Heldermann-Verlag,
+                              Research and Exposition in Mathematics Series, v. 28, 2003.
+
+                         [11] Lakhtakia A Beltrami fields in chiral media. World Scientific, 1994.
+
+                         [12] Lindell I V, Sihvola A H, Tretyakov S A and Viitanen A J Electromag-
+                              netic waves in chiral and bi-isotropic media. Artech House, 1994.
+
+                         [13] Shneerson M S Maxwell’s equations and functional-invariant solutions of
+                              the wave equation. Differencialnye Uravneniya 4 (1968), 743-758 (Rus-
+                              sian).
+
+                         [14] Vladimirov V S Equations of mathematical physics. Nauka, 1984 (Rus-
+                              sian); Engl. transl. of the first edition: Marcel Dekker, 1971.
+
+
+
+
+                                                              9
+
+
+
+
+View publication stats
+

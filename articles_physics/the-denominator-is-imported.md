@@ -39,7 +39,7 @@ these two corners as the ones that lose their own reference, and the other one l
 **The definition.** $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$, with $\bar\lambda_{C}$ a Compton wavelength and $\lambda$
 the wavelength of the background's variation. The corner is $\varepsilon_{\mathrm{ad}}\to0$. In the parent it applies to the
 sixteen scalars, because the scalars are the only field with an intrinsic length; on them
-$\varepsilon_{\mathrm{ad}}=m/p=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$, so the adiabatic ratio and the velocity ratio are the same number, and the corner $\varepsilon_{\mathrm{ad}}\to0$ is the infinite-rapidity edge.
+$\varepsilon_{\mathrm{ad}}=m/p=1/(\sinh\theta_{\mathrm{rap}})=\operatorname{csch}\theta_{\mathrm{rap}}$, so the adiabatic ratio and the velocity ratio are the same number, and the corner $\varepsilon_{\mathrm{ad}}\to0$ is the infinite-rapidity edge.
 
 **A warning about the symbol.** The corpus uses $\varepsilon_{\mathrm{ad}}$ twice. The fermion row's weight is written
 $i\sum_{\imath}\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}$, where $\varepsilon_{\imath}$ is a sign pattern on the

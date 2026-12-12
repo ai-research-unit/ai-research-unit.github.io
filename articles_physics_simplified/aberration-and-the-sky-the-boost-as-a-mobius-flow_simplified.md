@@ -41,31 +41,31 @@ the projective version of the defining action on the spinor — the matrix multi
 
 ### 2. The aberration formula, from the congruence
 
-Let an observer move with velocity $\beta$ ($\beta$ the speed) along the $z$ axis; a ray the rest observer sees at angle $\theta$ from the axis is seen by the moving observer at $\theta'$ with
+Let an observer move with velocity $\tanh\theta_{\mathrm{rap}}$ ($\tanh\theta_{\mathrm{rap}}$ the speed) along the $z$ axis; a ray the rest observer sees at angle $\theta$ from the axis is seen by the moving observer at $\theta'$ with
 
 $$
-\cos\theta'=\frac{\cos\theta+\beta}{1+\beta\cos\theta},
+\cos\theta'=\frac{\cos\theta+\tanh\theta_{\mathrm{rap}}}{1+\tanh\theta_{\mathrm{rap}}\cos\theta},
 $$
 
-in the convention that the moving observer sees the stars crowd toward the direction of motion; the inverse is the same formula with $\beta\to-\beta$. The derivation: take the null element
+in the convention that the moving observer sees the stars crowd toward the direction of motion; the inverse is the same formula with $\tanh\theta_{\mathrm{rap}}\to-\tanh\theta_{\mathrm{rap}}$. The derivation: take the null element
 
 $$
 \tilde X=\tfrac12\bigl(e_t+i\sin\theta\,\vec e_x+i\cos\theta\,\vec e_z\bigr)
 $$
 
-and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec e_z$ by the congruence, $\tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}$, with $\tanh\theta_{\mathrm{rap}}=\beta$; the transformed element is again null, its time component is $\tfrac12(\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\cos\theta)$, and dividing the $z$ component by it gives the formula. It is verified at three angles with $\beta=0.6$: $\theta=0.2$ gives $\theta'=0.100250626$, $\theta=1$ gives $\theta'=0.533293254$, $\theta=2.5$ gives $\theta'=1.968525471$, each matching to nine digits.
+and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec e_z$ by the congruence, $\tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}$, with $v=\tanh\theta_{\mathrm{rap}}$; the transformed element is again null, its time component is $\tfrac12(\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\cos\theta)$, and dividing the $z$ component by it gives the formula. It is verified at three angles with $\tanh\theta_{\mathrm{rap}}=0.6$: $\theta=0.2$ gives $\theta'=0.100250626$, $\theta=1$ gives $\theta'=0.533293254$, $\theta=2.5$ gives $\theta'=1.968525471$, each matching to nine digits.
 
-The right-hand side is the restriction to the diagonal of a Möbius transformation — the projection of $z\mapsto\digamma_{\mathrm{mlt}}z$ onto the axis of symmetry, with $\digamma_{\mathrm{mlt}}=\sqrt{(1+\beta)/(1-\beta)}$ (the boost's multiplier) — so aberration is not special; it is one real slice of a fractional linear map.
+The right-hand side is the restriction to the diagonal of a Möbius transformation — the projection of $z\mapsto\digamma_{\mathrm{mlt}}z$ onto the axis of symmetry, with $\digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rap}}}$ (the boost's multiplier) — so aberration is not special; it is one real slice of a fractional linear map.
 
 ### 3. The boost is a flow, not a rotation
 
 In the coordinate $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$ a boost along $z$ is
 
 $$
-z\longmapsto\digamma_{\mathrm{mlt}}z,\qquad \digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rap}}}=\sqrt{\frac{1+\beta}{1-\beta}},
+z\longmapsto\digamma_{\mathrm{mlt}}z,\qquad \digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rap}}}=e^{\theta_{\mathrm{rap}}},
 $$
 
-verified exactly: at $\beta=0.6$ the ratio $z'/z$ is $2.000000000$ for three different sky points, and $\sqrt{(1+\beta)/(1-\beta)}=2$ for that velocity.
+verified exactly: at $\tanh\theta_{\mathrm{rap}}=0.6$ the ratio $z'/z$ is $2.000000000$ for three different sky points, and $e^{\theta_{\mathrm{rap}}}=2$ for that velocity.
 
 Letting the rapidity vary gives a one-parameter group of Möbius maps,
 
@@ -99,7 +99,7 @@ $$
 \mathrm{CR}=\frac{(z_1-z_3)(z_2-z_4)}{(z_1-z_4)(z_2-z_3)} .
 $$
 
-Four directions with angles and azimuths $(0.3,0.2)$, $(1.0,1.1)$, $(2.0,4.0)$, $(2.6,-0.7)$ give $\mathrm{CR}=0.839076+0.192655i$; after the map $z\mapsto(3z+i)/(iz+2)$ — an element of $SL_2(\mathbb{C})$ with all four coefficients nonzero, hence a boost composed with a rotation — the same four points give the same value, the difference being $0$ to twelve digits; the dilation $z\mapsto2z$ of the boost at $\beta=0.6$ preserves it too, as any dilation must.
+Four directions with angles and azimuths $(0.3,0.2)$, $(1.0,1.1)$, $(2.0,4.0)$, $(2.6,-0.7)$ give $\mathrm{CR}=0.839076+0.192655i$; after the map $z\mapsto(3z+i)/(iz+2)$ — an element of $SL_2(\mathbb{C})$ with all four coefficients nonzero, hence a boost composed with a rotation — the same four points give the same value, the difference being $0$ to twelve digits; the dilation $z\mapsto2z$ of the boost at $\tanh\theta_{\mathrm{rap}}=0.6$ preserves it too, as any dilation must.
 
 ### 5. The conformal factor
 
@@ -118,25 +118,25 @@ $$
 the two forms agreeing because $\lvert dz/d\theta\rvert=\frac{1}{2\sin^{2}(\theta/2)}$ and $1+\lvert z\rvert^{2}=\csc^{2}(\theta/2)$. Under a boost the metric is rescaled, $g\mapsto\Omega^{2}g$, with
 
 $$
-\Omega=\frac{\sqrt{1-\beta^{2}}}{1+\beta\cos\theta},
+\Omega=\frac{1/\cosh\theta_{\mathrm{rap}}}{1+\tanh\theta_{\mathrm{rap}}\cos\theta},
 $$
 
-$g$ being the round metric of the sky; with $\beta=\tanh\theta_{\mathrm{rap}}$ throughout; verified at $\theta=1$, $\beta=0.6$, that is $\theta_{\mathrm{rap}}=\operatorname{artanh}0.6=0.6931$, where the ratio of the transformed metric to the original is $0.364993406$ in both the $\theta$ and the $\theta_{\mathrm{azm}}$ direction, both equal to $(1-\beta^{2})/(1+\beta\cos\theta)^{2}$.
+$g$ being the round metric of the sky; with $v=\tanh\theta_{\mathrm{rap}}$ throughout; verified at $\theta=1$, $\tanh\theta_{\mathrm{rap}}=0.6$, that is $\theta_{\mathrm{rap}}=\operatorname{artanh}0.6=0.6931$, where the ratio of the transformed metric to the original is $0.364993406$ in both the $\theta$ and the $\theta_{\mathrm{azm}}$ direction, both equal to $(\operatorname{sech}^{2}\theta_{\mathrm{rap}})/(1+\tanh\theta_{\mathrm{rap}}\cos\theta)^{2}$.
 
 The equality of the two ratios is the statement that the map is conformal: it distorts lengths but not angles — a property of Möbius maps in general, and here it says a boost does not twist the sky. So aberration stretches the sky in the direction of motion and compresses it in the other, but a small shape goes to a similar small shape, rotated only by the map's own conformal rotation. That is the reason the sky's *shape* information is not destroyed by a boost: the cosmic microwave background's acoustic peaks are shifted and rescaled by a boost but not blurred, because the map is conformal; it is also why the celestial sphere's conformal structure, not its metric, is the Lorentz-invariant object. An observer's sky is a conformal sphere and the observer's state of motion a point of the Möbius group, so "the sky looks the same to everyone up to a Möbius map" is exact, the group implementing it being the block's group modulo its centre.
 
 ### 6. The two limits
 
-Small velocity: expanding the formula gives $\theta'\approx\theta-\beta\sin\theta$, so the displacement is proportional to the velocity and maximal at $\theta=\pi/2$, where it equals $\beta$ radians. Checked at $\beta=0.001$: the ratio $(\theta-\theta')/\beta$ is $0.479215$ at $\theta=0.5$, $0.931870$ at $\theta=1.2$ and $0.675712$ at $\theta=2.4$, against $\sin\theta=0.479426$, $0.932039$ and $0.675463$. The transverse displacement is $\beta\sin\theta$ because the boost moves the observer sideways relative to the line of sight by $\beta\sin\theta$ per unit time and the angle changes by that displacement divided by the unit distance; the $\sin\theta$ is the only geometric factor available.
+Small velocity: expanding the formula gives $\theta'\approx\theta-\tanh\theta_{\mathrm{rap}}\sin\theta$, so the displacement is proportional to the velocity and maximal at $\theta=\pi/2$, where it equals $\tanh\theta_{\mathrm{rap}}$ radians. Checked at $\tanh\theta_{\mathrm{rap}}=0.001$: the ratio $(\theta-\theta')/\tanh\theta_{\mathrm{rap}}$ is $0.479215$ at $\theta=0.5$, $0.931870$ at $\theta=1.2$ and $0.675712$ at $\theta=2.4$, against $\sin\theta=0.479426$, $0.932039$ and $0.675463$. The transverse displacement is $\tanh\theta_{\mathrm{rap}}\sin\theta$ because the boost moves the observer sideways relative to the line of sight by $\tanh\theta_{\mathrm{rap}}\sin\theta$ per unit time and the angle changes by that displacement divided by the unit distance; the $\sin\theta$ is the only geometric factor available.
 
-Large velocity: as $\beta\to1$ the whole sky crowds into a small cap around the forward direction, $\theta'\to0$ for every $\theta<\pi$. At $\beta=0.9999$, $\theta=1$ is seen at $0.0077$ and $\theta=3$ at $0.199$; the star exactly at $\theta=\pi$ stays at $\pi$ for every $\beta$, the second fixed point surviving the limit.
+Large velocity: as $\tanh\theta_{\mathrm{rap}}\to1$ the whole sky crowds into a small cap around the forward direction, $\theta'\to0$ for every $\theta<\pi$. At $\tanh\theta_{\mathrm{rap}}=0.9999$, $\theta=1$ is seen at $0.0077$ and $\theta=3$ at $0.199$; the star exactly at $\theta=\pi$ stays at $\pi$ for every $\tanh\theta_{\mathrm{rap}}$, the second fixed point surviving the limit.
 
-There is no direction with zero aberration except the axis: at $\theta=\pi/2$ the formula gives $\cos\theta'=\beta$, so $\theta'=\arccos\beta$, a substantial displacement at high speed — the perpendicular direction is not undistorted, and the only undistorted directions are the two poles. The aberration of starlight is a $\beta=10^{-4}$ effect for the Earth's orbital motion, of order $20$ arcseconds, measured in 1728; the relativistic formula's deviations from the classical one are of order $\beta^{2}\sim10^{-8}$ for the Earth and are measured for particles, not for stars.
+There is no direction with zero aberration except the axis: at $\theta=\pi/2$ the formula gives $\cos\theta'=\tanh\theta_{\mathrm{rap}}$, so $\theta'=\arccos\tanh\theta_{\mathrm{rap}}$, a substantial displacement at high speed — the perpendicular direction is not undistorted, and the only undistorted directions are the two poles. The aberration of starlight is a $\tanh\theta_{\mathrm{rap}}=10^{-4}$ effect for the Earth's orbital motion, of order $20$ arcseconds, measured in 1728; the relativistic formula's deviations from the classical one are of order $\tanh^{2}\theta_{\mathrm{rap}}\sim10^{-8}$ for the Earth and are measured for particles, not for stars.
 
 ## What the Article Does Not Claim
 
 - The boost does not preserve angles between different directions: it preserves only the conformal structure, i.e. angles between directions at the same point.
-- The perpendicular direction is not undistorted: at $\theta=\pi/2$ the displacement is $\arccos\beta$, not zero.
+- The perpendicular direction is not undistorted: at $\theta=\pi/2$ the displacement is $\arccos\tanh\theta_{\mathrm{rap}}$, not zero.
 - The fixed-point count alone does not distinguish a boost from a rotation; the orbit topology does.
 - Aberration is not a special formula: it is one real slice of a Möbius map.
 - The relativistic deviations are not measured for stars at the Earth's $10^{-4}$; they are measured for particles.
@@ -144,10 +144,10 @@ There is no direction with zero aberration except the axis: at $\theta=\pi/2$ th
 ## Five-Sentence Summary
 
 1. The sky is the two-sphere of null directions, coordinatised by $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$, and the Lorentz group acts on it by Möbius maps.
-2. A boost acts as $z\mapsto\digamma_{\mathrm{mlt}}z$ with $\digamma_{\mathrm{mlt}}=\sqrt{(1+\beta)/(1-\beta)}$, a flow with attracting forward and repelling backward fixed poles whose orbits are the meridians.
-3. The aberration formula $\cos\theta'=(\cos\theta+\beta)/(1+\beta\cos\theta)$ follows from the congruence action on a null element and is verified at three angles for $\beta=0.6$.
-4. The map is conformal, rescaling the round metric by $\Omega^{2}$ with $\Omega=\sqrt{1-\beta^{2}}/(1+\beta\cos\theta)$, verified isotropic to $0.364993406$ in both directions.
-5. At small velocity the displacement is $\beta\sin\theta$, and as $\beta\to1$ the sky crowds into a cap around the forward direction with only the two poles fixed.
+2. A boost acts as $z\mapsto\digamma_{\mathrm{mlt}}z$ with $\digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rap}}}$, a flow with attracting forward and repelling backward fixed poles whose orbits are the meridians.
+3. The aberration formula $\cos\theta'=(\cos\theta+\tanh\theta_{\mathrm{rap}})/(1+\tanh\theta_{\mathrm{rap}}\cos\theta)$ follows from the congruence action on a null element and is verified at three angles for $\tanh\theta_{\mathrm{rap}}=0.6$.
+4. The map is conformal, rescaling the round metric by $\Omega^{2}$ with $\Omega=1/\cosh\theta_{\mathrm{rap}}/(1+\tanh\theta_{\mathrm{rap}}\cos\theta)$, verified isotropic to $0.364993406$ in both directions.
+5. At small velocity the displacement is $\tanh\theta_{\mathrm{rap}}\sin\theta$, and as $\tanh\theta_{\mathrm{rap}}\to1$ the sky crowds into a cap around the forward direction with only the two poles fixed.
 
 ## One-Sentence Version
 

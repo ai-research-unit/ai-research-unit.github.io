@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/inverse-temperature-as-a-rapidity.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A boost of rapidity $\theta_{\mathrm{bst}}$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta_{\mathrm{bst}}/\lvert\vec h_{\Psi}\rvert$, so the quantity a boost translates is not the temperature but the dimensionless product $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ ($\beta$ the inverse temperature, $\lvert\vec h_{\Psi}\rvert$ the Hamiltonian magnitude), which is additive under composition of boosts and is the Klein-metric distance from the maximally mixed state — it is a rapidity, and so $T=0$ and $v=1$ turn out to be the same limit of the same parameter.
+**Claim.** A boost of rapidity $\theta_{\mathrm{rap}}$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta_{\mathrm{rap}}/\lvert\vec h_{\Psi}\rvert$, so the quantity a boost translates is not the temperature but the dimensionless product $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ ($\beta$ the inverse temperature, $\lvert\vec h_{\Psi}\rvert$ the Hamiltonian magnitude), which is additive under composition of boosts and is the Klein-metric distance from the maximally mixed state — it is a rapidity, and so $T=0$ and $v=1$ turn out to be the same limit of the same parameter.
 
 ## The Load-Bearing Ideas
 
@@ -30,10 +30,10 @@ Why the rapidity is the one that composes: if temperature were additive, two con
 A boost of rapidity $\Theta$ along $\vec u_{\Psi}$ applied to the maximally mixed state $\tfrac12e_t$ and projected gives the Gibbs state at $\beta=\Theta/\lvert\vec h_{\Psi}\rvert$; at $\Theta=0.3$, $0.9$, $1.7$, $3.0$ the radius reproduces $r=\tanh\Theta$ to twelve decimals. The orbit of the centre is the family and the family is the orbit — the one-parameter subgroup's orbit is a diameter, both halves of it (the full group's orbit is the whole ball, which is why a transitive action singles out no curve). There is no separate rule for negative temperature: $\Theta$ is signed, $z=-\tanh\Theta$ is monotone in it, and the whole line is one orbit traversed once.
 
 $$
-\Theta'=\Theta-\theta_{\mathrm{bst}}
+\Theta'=\Theta-\theta_{\mathrm{rap}}
 $$
 
-verified to $8.0\times10^{-16}$ on thirty pairs including $\beta=0$ and both signs; in radius $r'=\tanh(\Theta-\theta_{\mathrm{bst}})$, in temperature $1/T'=1/T-\theta_{\mathrm{bst}}/\lvert\vec h_{\Psi}\rvert$. It is a translation, not a scaling. The companion's moving frame computes $T_{\mathrm{obs}}=T/\gamma=T/\cosh\theta_{\mathrm{rap}}$, and the observer's period is $\beta_{\mathrm{obs}}=\beta\sinh\theta_{\mathrm{rap}}$ — a multiplication of the period by time dilation — a different function of $\theta$ which the article does not identify with this one; it claims the subtraction, which is the one that composes. A positive boost heats the state and passes it through infinite temperature into negative temperature.
+verified to $8.0\times10^{-16}$ on thirty pairs including $\beta=0$ and both signs; in radius $r'=\tanh(\Theta-\theta_{\mathrm{rap}})$, in temperature $1/T'=1/T-\theta_{\mathrm{rap}}/\lvert\vec h_{\Psi}\rvert$. It is a translation, not a scaling. The companion's moving frame computes $T_{\mathrm{obs}}=T/\gamma=T/\cosh\theta_{\mathrm{rap}}$, and the observer's period is $\beta_{\mathrm{obs}}=\beta\sinh\theta_{\mathrm{rap}}$ — a multiplication of the period by time dilation — a different function of $\theta$ which the article does not identify with this one; it claims the subtraction, which is the one that composes. A positive boost heats the state and passes it through infinite temperature into negative temperature.
 
 The parameter that translates is the parameter that measures: the Klein distance from the centre is $\operatorname{artanh}r$, and $\operatorname{artanh}(\tanh\Theta)=\Theta$, checked at $0.5$, $1.7$, $3.0$ to twelve decimals — the thermal rapidity is the arc length travelled from the maximally mixed state.
 
@@ -65,7 +65,7 @@ Why the collinear case has no gyration: one axis, and the group of boosts along 
 
 ### 4. One bound carries two names
 
-No finite rapidity gives $\lvert z\rvert=1$, so no finite temperature is zero: $z=-\tanh\Theta$ is strictly inside $(-1,1)$ for every real $\Theta$, the boundary being approached only as $\lvert\Theta\rvert\to\infty$ — the pure state $\tilde\Pi_{\mathrm{id}}(-\vec u_{\Psi})$, $T=0$, $r=1$. The kinematic statement is the same sentence: $v=\tanh\theta$ is strictly below one for every finite $\theta$, so since $r$ and $v$ are the same function of their rapidities, the boundary of the ball is the light cone of the thermal family, and the third law and the speed limit are one statement about the range of a rapidity. Negative temperature is inside: a state past the centre has $\Theta<0$ and $\lvert z\rvert<1$ still.
+No finite rapidity gives $\lvert z\rvert=1$, so no finite temperature is zero: $z=-\tanh\Theta$ is strictly inside $(-1,1)$ for every real $\Theta$, the boundary being approached only as $\lvert\Theta\rvert\to\infty$ — the pure state $\tilde\Pi_{\mathrm{id}}(-\vec u_{\Psi})$, $T=0$, $r=1$. The kinematic statement is the same sentence: $v=\tanh\theta_{\mathrm{rap}}$ is strictly below one for every finite $\theta$, so since $r$ and $v$ are the same function of their rapidities, the boundary of the ball is the light cone of the thermal family, and the third law and the speed limit are one statement about the range of a rapidity. Negative temperature is inside: a state past the centre has $\Theta<0$ and $\lvert z\rvert<1$ still.
 
 The rate is exponential with no free parameter: $1-\tanh\Theta=2e^{-2\Theta}/(1+e^{-2\Theta})$, so
 
@@ -79,15 +79,15 @@ No finite sequence reaches it: with $n$ contacts of rapidity $1$, $r=\tanh n$ �
 
 | thermal | kinematic |
 |---|---|
-| $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ | rapidity $\theta_{\mathrm{bst}}$ of the boost; $\beta$ is the inverse temperature, a length |
-| $r=\tanh\Theta$ | $v=\tanh\theta$ |
+| $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ | rapidity $\theta_{\mathrm{rap}}$ of the boost; $\beta$ is the inverse temperature, a length |
+| $r=\tanh\Theta$ | $v=\tanh\theta_{\mathrm{rap}}$ |
 | $T=\lvert\vec h_{\Psi}\rvert/\Theta$ | the reciprocal of the rapidity; no kinematic image |
 | the maximally mixed state | the rest frame |
 | the pure state | the light-like value |
 | $T=0$ | $v=1$ |
 | a thermal contact | a boost |
 | $1/T=1/T_1+1/T_2$ | $v=(v_1+v_2)/(1+v_1v_2)$ |
-| $S$, $C$ functions of $\Theta$ alone | $\gamma=\cosh\theta$ a function of $\theta$ alone |
+| $S$, $C$ functions of $\Theta$ alone | $\gamma=\cosh\theta_{\mathrm{rap}}$ a function of $\theta_{\mathrm{rap}}$ alone |
 | $\Theta\to\infty$ | $\theta\to\infty$ |
 
 The dictionary stops where the analogy stops: the thermal family has no second spatial direction, so no Wigner angle; the entries that are exact are exact, and the ones that are analogies name the two ends of one segment.
@@ -116,7 +116,7 @@ values $0.419974342$ at $\Theta=1$ and $0.282603299$ at $\Theta=2$ (sharp on the
 - It does not claim the thermal family is a geodesic submanifold beyond the diameter: it is a diameter, one dimension, geodesic of both metrics.
 - It does not settle the moving-frame temperature: $T/\gamma$ from the period and the translation of $\Theta$ from the state are readings of different objects, and their relation is left open.
 - It does not extend the composition law off the axis: it needs both boosts along $\vec u_{\Psi}$.
-- It does not claim $T/\gamma$ and $\Theta-\theta_{\mathrm{bst}}$ agree as functions of $\theta_{\mathrm{bst}}$: $\gamma_1\gamma_2\neq\gamma_{12}$, so $\beta\gamma$ is not a group coordinate, while $\Theta-\theta$ is.
+- It does not claim $T/\gamma$ and $\Theta-\theta_{\mathrm{rap}}$ agree as functions of $\theta_{\mathrm{rap}}$: $\gamma_1\gamma_2\neq\gamma_{12}$, so $\beta\gamma$ is not a group coordinate, while $\Theta-\theta$ is.
 - It does not claim the identification is empty relabelling: $\Theta$ is additive under the group action that exists, not under a reparametrisation chosen to make it so, and the law $\Theta'=\Theta-\theta$ is verified to $8.0\times10^{-16}$.
 
 ## Five-Sentence Summary

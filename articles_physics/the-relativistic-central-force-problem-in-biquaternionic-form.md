@@ -7,7 +7,7 @@
 
 A central force is one whose direction is the line joining the particle to a fixed centre and whose magnitude depends only on the distance. In non-relativistic mechanics the problem is solved by two conserved quantities, the energy and the angular momentum, and the orbit follows from Binet's equation. The companion articles of the sibling category have developed that solution inside the biquaternion algebra: the force is a real vector commuting with the position, the angular momentum is the vector part of the product $\vec r\vec p$, the motion is planar, and for the inverse-square law the orbit is a conic section, with the Runge–Lenz vector conserved as the mark of a hidden symmetry.
 
-This article treats the same problem relativistically. The change is a single one and it propagates everywhere: the inertial factor that resists the force is the **relativistic mass** $\gamma m$, not the rest mass $m$. The mass-shell relation replaces the non-relativistic energy–momentum relation, and the resulting orbit equation is the non-relativistic Binet equation with $m$ replaced by $\gamma m$. For a general central force the orbit then depends on the energy as well as on the angular momentum, and it is not closed. For the inverse-square force the equation stays linear and the orbit is an exact **precessing conic**, whose apsidal advance per revolution is the article's central result.
+This article treats the same problem relativistically. The change is a single one and it propagates everywhere: the inertial factor that resists the force is the **relativistic mass** $m\cosh\theta_{\mathrm{rap}}$, not the rest mass $m$. The mass-shell relation replaces the non-relativistic energy–momentum relation, and the resulting orbit equation is the non-relativistic Binet equation with $m$ replaced by $m\cosh\theta_{\mathrm{rap}}$. For a general central force the orbit then depends on the energy as well as on the angular momentum, and it is not closed. For the inverse-square force the equation stays linear and the orbit is an exact **precessing conic**, whose apsidal advance per revolution is the article's central result.
 
 Three things are established, and they are worth separating before the derivation begins.
 
@@ -15,7 +15,7 @@ Three things are established, and they are worth separating before the derivatio
 $$
 \frac{d^2u}{d\theta^2}+u = -\frac{(E-V)F(1/u)}{L^2u^2}, \qquad u=\frac{1}{r},
 $$
-is derived, where $E$ is the conserved total energy, $L$ the conserved angular momentum, $V$ the potential energy and $F=-dV/dr$ the radial force. It is the non-relativistic Binet equation with the rest mass replaced by the relativistic mass $E-V=\gamma m$.
+is derived, where $E$ is the conserved total energy, $L$ the conserved angular momentum, $V$ the potential energy and $F=-dV/dr$ the radial force. It is the non-relativistic Binet equation with the rest mass replaced by the relativistic mass $E-V=m\cosh\theta_{\mathrm{rap}}$.
 - **The precessing conic.** For the inverse-square force $F=-\kappa/r^2$ the equation is linear, and its solution is
 $$
 r(\theta)=\frac{p}{1+e\cos\omega(\theta-\theta_0)}, \qquad \omega^2=1-\frac{\kappa^2}{L^2},
@@ -42,21 +42,21 @@ with $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so the kinetic 
 and the two conserved quantities are the **generalized energy**
 
 $$
-E=\frac{\partial \mathcal{L}_{\text{part}}}{\partial\vec v}\cdot\vec v-\mathcal{L}_{\text{part}}=\gamma m+V(r),
+E=\frac{\partial \mathcal{L}_{\text{part}}}{\partial\vec v}\cdot\vec v-\mathcal{L}_{\text{part}}=m\cosh\theta_{\mathrm{rap}}+V(r),
 $$
 
 which includes the rest energy, and the **angular momentum**
 
 $$
-\vec L=\vec r\times\vec p, \qquad \vec p=\gamma m\vec v, \qquad L=|\vec L| .
+\vec L=\vec r\times\vec p, \qquad \vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}, \qquad L=|\vec L| .
 $$
 
 The energy is conserved because the potential is static, and the angular momentum because the force is central. The two conservation laws are what reduce the problem to quadrature, and in the framework's language they are respectively a central-scalar statement and a statement about the vector part of a quaternion product.
 
-It is useful to name the combination that appears at every step. From $E=\gamma m+V$,
+It is useful to name the combination that appears at every step. From $E=m\cosh\theta_{\mathrm{rap}}+V$,
 
 $$
-\gamma m=E-V=m_{\text{rel}},
+m\cosh\theta_{\mathrm{rap}}=E-V=m_{\text{rel}},
 $$
 
 the **relativistic mass**, which is a function of the event through $V(r)$. In the free asymptotic region $V\to0$ and $m_{\text{rel}}\to\gamma_\infty m=E$. The rest mass is recovered only in the non-relativistic limit.
@@ -91,7 +91,7 @@ $$
 (E-V)^2=\vec p^2+m^2 .
 $$
 
-Decomposing the momentum into radial and tangential parts, $\vec p^2=p_r^2+L^2/r^2$ with $p_r=\gamma\,m\,dr/dr'_t$, the mass-shell relation becomes the **radial constraint**
+Decomposing the momentum into radial and tangential parts, $\vec p^2=p_r^2+L^2/r^2$ with $p_r=m\\cosh\\theta_{\\mathrm{rap}}\,dr/dr'_t$, the mass-shell relation becomes the **radial constraint**
 
 $$
 (E-V)^2-m^2 = \left(p_r^2+\frac{L^2}{r^2}\right).
@@ -106,11 +106,11 @@ The left-hand side is fixed by the state $(E,L)$ and the right-hand side is non-
 Let $u=1/r$, so that the orbit is the function $u(\theta)$, and write every derivative with respect to $\theta$ explicitly. The radial momentum is related to $du/d\theta$ by a chain rule that is worth writing once:
 
 $$
-p_r=\gamma\,m\,dr/dr'_t=\gamma\,m\,\frac{dr}{d\theta}\,d\theta/dr'_t
-=\gamma m\left(-\frac{du/d\theta}{u^2}\right)\frac{L}{\gamma m r^2}=-L\,\frac{du}{d\theta} ,
+p_r=m\\cosh\\theta_{\\mathrm{rap}}\,dr/dr'_t=m\\cosh\\theta_{\\mathrm{rap}}\,\frac{dr}{d\theta}\,d\theta/dr'_t
+=m\cosh\theta_{\mathrm{rap}}\left(-\frac{du/d\theta}{u^2}\right)\frac{L}{m\cosh\theta_{\mathrm{rap}} r^2}=-L\,\frac{du}{d\theta} ,
 $$
 
-using $d\theta/dr'_t=L/(\gamma\,m\,r^2)$ from the definition of $L$. Substituting into the radial constraint,
+using $d\theta/dr'_t=L/(m\\cosh\\theta_{\\mathrm{rap}}\,r^2)$ from the definition of $L$. Substituting into the radial constraint,
 
 $$
 (E-V)^2-m^2 = L^2\left(\left(\frac{du}{d\theta}\right)^2+u^2\right). \tag{1}
@@ -134,17 +134,17 @@ $$
 \boxed{\;\frac{d^2u}{d\theta^2}+u=-\frac{(E-V)F(1/u)}{L^2u^2}=-\frac{m_{\text{rel}}F(1/u)}{L^2u^2}\;}.
 $$
 
-The second form is the one to read. Since $m_{\text{rel}}=E-V=\gamma m$, the relativistic Binet equation is **the non-relativistic Binet equation with the rest mass replaced by the relativistic mass**, the latter evaluated at the running radius. In the non-relativistic limit $\gamma\to1$ and $E\to m$, and the equation reduces to
+The second form is the one to read. Since $m_{\text{rel}}=E-V=m\cosh\theta_{\mathrm{rap}}$, the relativistic Binet equation is **the non-relativistic Binet equation with the rest mass replaced by the relativistic mass**, the latter evaluated at the running radius. In the non-relativistic limit $\gamma\to1$ and $E\to m$, and the equation reduces to
 
 $$
 \frac{d^2u}{d\theta^2}+u=-\frac{mF(1/u)}{L^2u^2},
 $$
 
-which is the equation of the companion article on the central-scalar limit. The angular momentum $L$ here is the relativistic angular momentum $\gamma\,m\,r^2d\theta/dr'_t$, not the non-relativistic $m\,r^2d\theta/dr'_t$.
+which is the equation of the companion article on the central-scalar limit. The angular momentum $L$ here is the relativistic angular momentum $m\\cosh\\theta_{\\mathrm{rap}}\,r^2d\theta/dr'_t$, not the non-relativistic $m\,r^2d\theta/dr'_t$.
 
 ### What the Relativistic Mass Changes
 
-The substitution $m\to\gamma m$ is not a relabelling, and it is worth stating what it does. In the non-relativistic problem the right-hand side of Binet's equation is a function of $u$ alone, because $m$ and $L$ are constants. Relativistically it is a function of $u$ alone as well, but through the combination $E-V$, which varies along the orbit. The consequence is that the equation is no longer of the Kepler type except for the one force law for which the $u$-dependence cancels in the right way. That force law is the inverse-square force, and it is treated next.
+The substitution $m\tom\cosh\theta_{\mathrm{rap}}$ is not a relabelling, and it is worth stating what it does. In the non-relativistic problem the right-hand side of Binet's equation is a function of $u$ alone, because $m$ and $L$ are constants. Relativistically it is a function of $u$ alone as well, but through the combination $E-V$, which varies along the orbit. The consequence is that the equation is no longer of the Kepler type except for the one force law for which the $u$-dependence cancels in the right way. That force law is the inverse-square force, and it is treated next.
 
 For a general power law $F=-\kappa r^{-n}$ the equation is nonlinear and the orbit is not a conic. The qualitative relativistic effects — a perihelion advance, a modification of the effective potential and the possible loss of a centrifugal barrier — are present for every central force, and the inverse-square case is the one that can be solved in closed form.
 
@@ -293,7 +293,7 @@ The non-relativistic inverse-square problem conserves, besides $\vec L$, the Run
 
 The orbit remains a conic **in the rotating frame** $\theta_{\mathrm{azm}}=\omega\theta$, so the shape of the orbit is preserved and the only relativistic effect on it is the uniform rotation of the apsidal line. Equivalently, the relativistic problem conserves the energy and the angular momentum as any planar central-force problem does, and the shape of the orbit is fixed by them; only the orientation is no longer fixed: the periapsis direction advances by $\mathcal{A}_{\mathrm{adv}}$ per revolution.
 
-A vector with the algebraic form of the Runge–Lenz vector is therefore **not conserved** in the relativistic problem, and the reason is visible in the equation of motion. For an ansatz $\vec A_{\text{rel}}=\vec p\times\vec L-\alpha\,\vec u_r$ with constant $\alpha$, the time derivative contains a term $\vec F\times\vec L=\kappa L\,\vec u_{\mathrm{azm}}/r^2$ from the force and a term $\alpha\,d\vec u_r/dr'_t=\alpha L\,\vec u_{\mathrm{azm}}/(\gamma mr^2)$ from the rotating unit vector, and the two cancel only if $\alpha=\gamma m\kappa=(E-V)\kappa^2$, which is not constant along the orbit. No choice of constant $\alpha$ removes both terms, and the deficit is exactly the precession.
+A vector with the algebraic form of the Runge–Lenz vector is therefore **not conserved** in the relativistic problem, and the reason is visible in the equation of motion. For an ansatz $\vec A_{\text{rel}}=\vec p\times\vec L-\alpha\,\vec u_r$ with constant $\alpha$, the time derivative contains a term $\vec F\times\vec L=\kappa L\,\vec u_{\mathrm{azm}}/r^2$ from the force and a term $\alpha\,d\vec u_r/dr'_t=\alpha L\,\vec u_{\mathrm{azm}}/(m\cosh\theta_{\mathrm{rap}}r^2)$ from the rotating unit vector, and the two cancel only if $\alpha=m\cosh\theta_{\mathrm{rap}}\kappa=(E-V)\kappa^2$, which is not constant along the orbit. No choice of constant $\alpha$ removes both terms, and the deficit is exactly the precession.
 
 What survives is a rotating-frame quantity: the vector constructed from the conic in the $(r,\theta_{\mathrm{azm}})$ plane has a fixed direction in that plane, and in the physical plane it rotates by $\mathcal{A}_{\mathrm{adv}}$ per revolution. The hidden symmetry of the non-relativistic problem is thus not destroyed but **deformed**: the compact $\mathrm{SO}(4)$ of the bound Kepler problem becomes a symmetry whose generator acquires a state-dependent phase, and the parameter of the deformation is $\kappa^2/(L^2)$, the same parameter that sets the precession.
 
@@ -327,15 +327,15 @@ What survives is a rotating-frame quantity: the vector constructed from the coni
 
 5. **Radiation and the self-force.** A particle on the precessing conic radiates if it is charged, and the radiation reaction changes the orbit. The framework treats the field as prescribed here; the back-reaction belongs to the field-theoretic articles of the framework.
 
-6. **Many bodies.** The energy $E=\gamma m+V$ is a per-particle quantity, and the proper-time form of the conservation law does not sum across particles with different Lorentz factors. The relativistic two-body problem, and its biquaternion reduction, is treated only in the centre-of-mass approximation here.
+6. **Many bodies.** The energy $E=m\cosh\theta_{\mathrm{rap}}+V$ is a per-particle quantity, and the proper-time form of the conservation law does not sum across particles with different Lorentz factors. The relativistic two-body problem, and its biquaternion reduction, is treated only in the centre-of-mass approximation here.
 
 ## Summary
 
-The relativistic central-force problem in biquaternionic form is the motion of a material-sector vector under a force $F(r)\vec u_r$ parallel to the position. The energy $E=\gamma m+V(r)$ and the angular momentum $\vec L=\vec r\times\vec p=\tfrac12[\vec r,\vec p]$ are conserved, the motion is planar, and the orbit satisfies the relativistic Binet equation
+The relativistic central-force problem in biquaternionic form is the motion of a material-sector vector under a force $F(r)\vec u_r$ parallel to the position. The energy $E=m\cosh\theta_{\mathrm{rap}}+V(r)$ and the angular momentum $\vec L=\vec r\times\vec p=\tfrac12[\vec r,\vec p]$ are conserved, the motion is planar, and the orbit satisfies the relativistic Binet equation
 
 $$
 \frac{d^2u}{d\theta^2}+u=-\frac{(E-V)F(1/u)}{L^2u^2}=-\frac{m_{\text{rel}}F(1/u)}{L^2u^2},
-\qquad u=\frac{1}{r},\quad m_{\text{rel}}=E-V=\gamma m,
+\qquad u=\frac{1}{r},\quad m_{\text{rel}}=E-V=m\cosh\theta_{\mathrm{rap}},
 $$
 
 which is the non-relativistic equation with the rest mass replaced by the relativistic mass.
@@ -381,11 +381,11 @@ In the limit $v\to0$ the frequency tends to unity, the orbit becomes the conic o
 | $\vec L=\vec r\times\vec p=\tfrac12[\vec r,\vec p]$, $L=\lvert\vec L\rvert$ | Angular momentum and its magnitude; vector part of $\vec r\vec p$ |
 | $V(r)$, $F(r)=-dV/dr$ | Central potential energy; radial force component |
 | $\kappa$ | Inverse-square coupling; $\kappa>0$ attractive; $\kappa=GMm$ for gravity |
-| $E=\gamma m+V(r)$ | Conserved total energy, including the rest energy |
+| $E=m\cosh\theta_{\mathrm{rap}}+V(r)$ | Conserved total energy, including the rest energy |
 | $\varepsilon=E-m$ | Energy measured from the rest energy |
 | $\gamma=1/\sqrt{1-\vec v^{2}}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor, read from the rapidity |
-| $m_{\text{rel}}=\gamma m=E-V$ | Relativistic mass |
-| $p_r=\gamma\,m\,dr/dr'_t=-L\,du/d\theta$ | Radial momentum; the chain-rule identity |
+| $m_{\text{rel}}=m\cosh\theta_{\mathrm{rap}}=E-V$ | Relativistic mass |
+| $p_r=m\\cosh\\theta_{\\mathrm{rap}}\,dr/dr'_t=-L\,du/d\theta$ | Radial momentum; the chain-rule identity |
 | $u=1/r$ | Binet variable; derivatives are written explicitly |
 | $(E-V)^2-m^2=L^2\left(\left(\frac{du}{d\theta}\right)^2+u^2\right)$ | The orbit constraint (mass-shell identity) |
 | $\frac{d^2u}{d\theta^2}+u=-m_{\text{rel}}F(1/u)/(L^2u^2)$ | Relativistic Binet equation |

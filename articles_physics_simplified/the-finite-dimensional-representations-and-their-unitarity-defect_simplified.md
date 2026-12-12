@@ -11,13 +11,13 @@
 
 A finite-dimensional representation of $\mathfrak{so}(1,3)_{\mathbb{C}}\cong\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ is a tensor product of one representation of each summand, labelled $(m,n)=(\tfrac{j_1}{2},\tfrac{j_2}{2})$ with $2m=j_1$ and $2n=j_2$ non-negative integers — integral because a finite-dimensional representation of $\mathfrak{sl}_2$ has integral or half-integral highest weight and the two summands here are each $\mathfrak{sl}_2$. The dimension is $\dim(m,n)=(2m+1)(2n+1)=(j_1+1)(j_2+1)$: $(0,0)$ the scalar of dimension $1$, $(1,0)$ and $(0,1)$ the self-dual and anti-self-dual spinors of dimension $2$, $(2,0)$ the self-dual two-form of dimension $3$, $(1,1)$ the four-vector of dimension $4$, $(2,2)$ the symmetric traceless two-tensor of dimension $9$.
 
-The trace is the character, and on the maximal torus — a rotation by $\theta_{\mathrm{rot}}$ about an axis and a boost of rapidity $\theta_{\mathrm{bst}}$ along it — it factorises:
+The trace is the character, and on the maximal torus — a rotation by $\theta_{\mathrm{rot}}$ about an axis and a boost of rapidity $\theta_{\mathrm{rap}}$ along it — it factorises:
 
 $$
 \chi_{j_1,j_2}(\theta_{\mathrm{rot}},\theta_{\mathrm{rap}})=\frac{\sin\bigl((j_1+1)(\theta_{\mathrm{rot}}-i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{rot}}-i\theta_{\mathrm{rap}})/2\bigr)}\cdot\frac{\sin\bigl((j_2+1)(\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{rot}}+i\theta_{\mathrm{rap}})/2\bigr)},
 $$
 
-the two factors the same function of the two conjugate complex parameters $\theta_{\mathrm{rot}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the bounded, periodic $SU(2)$ character $\sin((j_i+1)\theta_{\mathrm{rot}}/2)/\sin(\theta_{\mathrm{rot}}/2)$; at $\theta_{\mathrm{rot}}=0$ both become hyperbolic, $\sinh((j_i+1)\theta_{\mathrm{bst}}/2)/\sinh(\theta_{\mathrm{bst}}/2)$, and *unbounded* in $\theta_{\mathrm{rap}}$ — that unboundedness is the whole content of what follows. Writing the formula as a compact factor of argument $\theta_{\mathrm{rot}}$ times a hyperbolic factor of argument $\theta_{\mathrm{rap}}$ — a common shortcut — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.
+the two factors the same function of the two conjugate complex parameters $\theta_{\mathrm{rot}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the bounded, periodic $SU(2)$ character $\sin((j_i+1)\theta_{\mathrm{rot}}/2)/\sin(\theta_{\mathrm{rot}}/2)$; at $\theta_{\mathrm{rot}}=0$ both become hyperbolic, $\sinh((j_i+1)\theta_{\mathrm{rap}}/2)/\sinh(\theta_{\mathrm{rap}}/2)$, and *unbounded* in $\theta_{\mathrm{rap}}$ — that unboundedness is the whole content of what follows. Writing the formula as a compact factor of argument $\theta_{\mathrm{rot}}$ times a hyperbolic factor of argument $\theta_{\mathrm{rap}}$ — a common shortcut — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.
 
 ### 2. The weights, and why the boost is not like the rotation
 
@@ -56,7 +56,7 @@ the growth rate of the representation under a boost, $\lVert\rho(\exp(\theta_{\m
 | $(j_1,j_2)$ | $d$ | growth of the norm |
 |---|---|---|
 | $(0,0)$ | $0$ | bounded |
-| $(1,0)$, $(0,1)$ | $\tfrac12$ | $e^{\theta_{\mathrm{bst}}/2}$ |
+| $(1,0)$, $(0,1)$ | $\tfrac12$ | $e^{\theta_{\mathrm{rap}}/2}$ |
 | $(1,1)$ | $1$ | $e^{\theta_{\mathrm{rap}}}$ |
 | $(2,0)$ | $1$ | $e^{\theta_{\mathrm{rap}}}$ |
 | $(2,2)$ | $2$ | $e^{2\theta_{\mathrm{rap}}}$ |

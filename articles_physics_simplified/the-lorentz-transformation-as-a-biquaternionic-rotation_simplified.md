@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-lorentz-transformation-as-a-biquaternionic-rotation.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Under the $ir'_t$ convention the Minkowski interval becomes a Euclidean quadratic form, so the Lorentz transformation is a rotation of the complexified four-dimensional space, implemented on four-vectors by rotor conjugation $\tilde Q_2=\tilde U_{\mathrm b}\tilde Q\tilde U_{\mathrm b}^{*}$ with the boost biquaternion $\tilde U_{\mathrm b}=\exp(\tfrac{\theta_{\mathrm{bst}}}{2}i\vec u_{\mathrm b})$ — the imaginary unit in the vector part is exactly what makes the transformation a boost rather than a spatial rotation.
+**Claim.** Under the $ir'_t$ convention the Minkowski interval becomes a Euclidean quadratic form, so the Lorentz transformation is a rotation of the complexified four-dimensional space, implemented on four-vectors by rotor conjugation $\tilde Q_2=\tilde U_{\mathrm b}\tilde Q\tilde U_{\mathrm b}^{*}$ with the boost biquaternion $\tilde U_{\mathrm b}=\exp(\tfrac{\theta_{\mathrm{rap}}}{2}i\vec u_{\mathrm b})$ — the imaginary unit in the vector part is exactly what makes the transformation a boost rather than a spatial rotation.
 
 ## The Load-Bearing Ideas
 
@@ -18,13 +18,13 @@ With $x_0=ir'_t$ and $r'_t$ real the coordinates are complex, so the group that 
 ### 2. The boost biquaternion, and why $i$ appears
 
 $$
-\tilde U_{\Psi,\mathrm b}=\exp\Bigl(\frac{\theta_{\mathrm{bst}}}{2}i\vec u_{\mathrm b}\Bigr)=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}=\exp\Bigl(\frac{\theta_{\mathrm{rap}}}{2}i\vec u_{\mathrm b}\Bigr)=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 $$
 
-with rapidity $\theta_{\mathrm{bst}}$ and unit boost direction $\vec u_{\mathrm b}$, tied to the velocity $\vec v_b=v_b\vec u_{\mathrm b}$ by
+with rapidity $\theta_{\mathrm{rap}}$ and unit boost direction $\vec u_{\mathrm b}$, tied to the velocity $\vec v_b=v_b\vec u_{\mathrm b}$ by
 
 $$
-\cosh\theta_{\mathrm{bst}}=\gamma,\qquad \sinh\theta_{\mathrm{bst}}=\gamma v_b,\qquad \tanh\theta_{\mathrm{bst}}=v_b,\qquad \gamma=\frac{1}{\sqrt{1-v_b^{2}}}=\cosh\theta_{\mathrm{bst}},\qquad \theta_{\mathrm{bst}}=\theta_{\mathrm{rap}}\ \text{for the element's own boost}.
+\cosh\theta_{\mathrm{rap}}=\gamma,\qquad \sinh\theta_{\mathrm{rap}}=\gamma v_b,\qquad \tanh\theta_{\mathrm{rap}}=v_b,\qquad \gamma=\frac{1}{\sqrt{1-v_b^{2}}}=\cosh\theta_{\mathrm{rap}},\qquad \theta_{\mathrm{rap}}\ \text{for the element's own boost}.
 $$
 
 Four properties: it lies in the Hermitian subspace $\mathbb{B}_\Psi$ (real scalar part, purely imaginary vector part); it is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$; it has unit norm, since $\tilde U\tilde U^{\natural}=(\cosh^{2}\tfrac{\theta}{2}-\sinh^{2}\tfrac{\theta}{2})e_t=e_t$ using $\vec u_{\mathrm b}^{2}=-e_t$; and it is a rotor — an even element that generates a rotation by conjugation.
@@ -47,7 +47,7 @@ $$
 \tilde U_{\Psi,\mathrm b}=\sqrt{-i\tilde V_\Phi^{\natural}},
 $$
 
-because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{bst}}+i\sinh\theta_{\mathrm{bst}}\vec u_{\mathrm b}=\gamma+i\gamma\vec v$, and $-i\tilde V_\Phi^{\natural}=-i\gamma(i e_t-\vec v)=\gamma e_t+i\gamma\vec v$. The square root is multivalued by sign, and the two branches implement the same transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO^{+}(1,3)$; a boost by $-\theta_{\mathrm{bst}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{bst}}/2)>0$.
+because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rap}}+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}=\gamma+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, and $-i\tilde V_\Phi^{\natural}=-i\gamma(i e_t-\vec v)=\gamma e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. The square root is multivalued by sign, and the two branches implement the same transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO^{+}(1,3)$; a boost by $-\theta_{\mathrm{rap}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{rap}}/2)>0$.
 
 ### 5. The group, and the submanifold that is not a subgroup
 
@@ -55,7 +55,7 @@ The unit-norm biquaternions, $\{\tilde Q:\tilde Q\tilde Q^{\natural}=e_t\}$, for
 
 ### 6. What the algebra does not fix: the angle and the parameterisation
 
-Nothing in the algebra forces the boost's rotation angle to be imaginary — the algebra expresses a boost with a real angle as readily as one with an imaginary angle. That is what the constancy of the light speed forces, at second order; the first-order experiments place the same constraint on the velocity-addition law; and the rapidity with $\tanh\theta_{\mathrm{bst}}=v_b$ is an interpretation of the experiments and not of the algebra.
+Nothing in the algebra forces the boost's rotation angle to be imaginary — the algebra expresses a boost with a real angle as readily as one with an imaginary angle. That is what the constancy of the light speed forces, at second order; the first-order experiments place the same constraint on the velocity-addition law; and the rapidity with $\tanh\theta_{\mathrm{rap}}=v_b$ is an interpretation of the experiments and not of the algebra.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -82,7 +82,7 @@ What the experiments do and do not decide: they select the group $SO^{+}(1,3)$, 
 ## Five-Sentence Summary
 
 1. The $ir'_t$ convention turns the Minkowski interval into a Euclidean form in complex coordinates, so the Lorentz transformation is a complex rotation.
-2. The boost biquaternion $\cosh(\theta_{\mathrm{bst}}/2)+i\sinh(\theta_{\mathrm{bst}}/2)\vec u_{\mathrm b}$ is Hermitian, unit-norm and a rotor, and its imaginary vector part with $(i\vec u_{\mathrm b})^{2}=+e_t$ is exactly what distinguishes a timelike from a spacelike rotation.
+2. The boost biquaternion $\cosh(\theta_{\mathrm{rap}}/2)+i\sinh(\theta_{\mathrm{rap}}/2)\vec u_{\mathrm b}$ is Hermitian, unit-norm and a rotor, and its imaginary vector part with $(i\vec u_{\mathrm b})^{2}=+e_t$ is exactly what distinguishes a timelike from a spacelike rotation.
 3. Rotor conjugation preserves the anti-Hermitian subspace, preserves the biquaternion norm — the algebraic statement of interval invariance — and composes as a group action.
 4. The boost is the square root of the conjugate four-velocity up to $-i$, multivalued by a sign that lies in the kernel of the two-to-one map onto $SO^{+}(1,3)$, with boosts a symmetric submanifold rather than a subgroup and rotations the $SU(2)$ subgroup.
 5. The algebra cannot fix the imaginary angle or the rapidity, and the three optical experiments — aberration at first order, Fizeau at first order with $0.435$, Michelson–Morley at second order with $0.37$ fringe expected and zero seen — select the group, not the representation.

@@ -9,7 +9,7 @@
 
 ### 1. The interval rotor, and its polar decomposition
 
-With the lab-to-rest boost rotor $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm{rap}}$ (rapidity $\tanh\theta_{\mathrm{bst}}=v$, $\vec u_{\mathrm{rap}}$ the velocity direction, the rotor Hermitian and of unit norm), the rest frame one clock step later — the clock being the material length $r'_t=t'$ — is related to that at $t'$ by
+With the lab-to-rest boost rotor $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$ (rapidity $\tanh\theta_{\mathrm{rap}}=v$, $\vec u_{\mathrm{rap}}$ the velocity direction, the rotor Hermitian and of unit norm), the rest frame one clock step later — the clock being the material length $r'_t=t'$ — is related to that at $t'$ by
 
 $$
 \tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\,\tilde U_{\vec v}^{-1}=\tilde U_{\vec v+d\vec v}\,\tilde U_{\vec v}^{\natural} .
@@ -24,20 +24,20 @@ $$
 $\tilde u$ is the Thomas–Wigner rotation of the interval, a rotation rather than a boost because the transformation between two frames with the same direction of motion but different orientation is a rotation of their spatial triads. Its angle is the parent's Wigner angle for the product of the two rotors with directions $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_{\mathrm{rap}}$,
 
 $$
-\tan\frac{\theta_W}{2}=\frac{\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2}+\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\cos\theta_{\mathrm{btw}}},
+\tan\frac{\theta_W}{2}=\frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2}+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta_{\mathrm{btw}}},
 $$
 
 with $\theta_{\mathrm{btw}}$ the angle between those directions and, in this order, axis $-\vec u_{\vec u_x\times\vec u_y}$; this is exact for the finite step.
 
 ### 2. Taking the limit gives the rate
 
-With $d\vec v=\vec a\,dr'_t$ and $\vec a_\perp$ the part of $\vec a$ perpendicular to $\vec v$, the direction $\vec u_x$ turns from $\vec u_{\mathrm{rap}}$ by $\theta_{\mathrm{dfl}}=\frac{\lvert\vec a_\perp\rvert}{v}dr'_t+O(d{r'_{t}}^{2})$, so $\theta_{\mathrm{btw}}=\pi-\theta_{\mathrm{dfl}}$, $\sin\theta_{\mathrm{btw}}=\theta_{\mathrm{dfl}}$, $\cos\theta_{\mathrm{btw}}=-1+O(d{r'_{t}}^{2})$. The rapidity changes only through the parallel part of the acceleration, $d\theta_{\mathrm{rap}}=\frac{dv}{1-v^{2}}=\gamma^{2}(\vec a\cdot\vec u_{\mathrm{rap}})dr'_t$, and in the numerator of the angle formula the $d\theta_{\mathrm{rap}}$ term multiplies the already first-order $\theta_{\mathrm{dfl}}$, giving $\sinh^{2}\frac{\theta_{\mathrm{bst}}}{2}\theta_{\mathrm{dfl}}$. In the denominator the two $d\theta_{\mathrm{rap}}$ terms cancel exactly, leaving $1+O(d{r'_{t}}^{2})$ — the residual coming from $\cos\theta_{\mathrm{btw}}=-1+\frac12\theta_{\mathrm{dfl}}^{2}+\cdots$, already second order. Hence
+With $d\vec v=\vec a\,dr'_t$ and $\vec a_\perp$ the part of $\vec a$ perpendicular to $\vec v$, the direction $\vec u_x$ turns from $\vec u_{\mathrm{rap}}$ by $\theta_{\mathrm{dfl}}=\frac{\lvert\vec a_\perp\rvert}{v}dr'_t+O(d{r'_{t}}^{2})$, so $\theta_{\mathrm{btw}}=\pi-\theta_{\mathrm{dfl}}$, $\sin\theta_{\mathrm{btw}}=\theta_{\mathrm{dfl}}$, $\cos\theta_{\mathrm{btw}}=-1+O(d{r'_{t}}^{2})$. The rapidity changes only through the parallel part of the acceleration, $d\theta_{\mathrm{rap}}=\frac{dv}{1-v^{2}}=\gamma^{2}(\vec a\cdot\vec u_{\mathrm{rap}})dr'_t$, and in the numerator of the angle formula the $d\theta_{\mathrm{rap}}$ term multiplies the already first-order $\theta_{\mathrm{dfl}}$, giving $\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\theta_{\mathrm{dfl}}$. In the denominator the two $d\theta_{\mathrm{rap}}$ terms cancel exactly, leaving $1+O(d{r'_{t}}^{2})$ — the residual coming from $\cos\theta_{\mathrm{btw}}=-1+\frac12\theta_{\mathrm{dfl}}^{2}+\cdots$, already second order. Hence
 
 $$
-\tan\frac{\theta_W}{2}=\sinh^{2}\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}},\qquad \theta_W=(\cosh\theta_{\mathrm{rap}}-1)\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^{2}),
+\tan\frac{\theta_W}{2}=\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}},\qquad \theta_W=(\cosh\theta_{\mathrm{rap}}-1)\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^{2}),
 $$
 
-using $2\sinh^{2}(\theta_{\mathrm{bst}}/2)=\cosh\theta_{\mathrm{rap}}-1$, and since $\cosh\theta_{\mathrm{rap}}=\gamma$ and every rate here is a derivative in $r'_t$,
+using $2\sinh^{2}(\theta_{\mathrm{rap}}/2)=\cosh\theta_{\mathrm{rap}}-1$, and since $\cosh\theta_{\mathrm{rap}}=\gamma$ and every rate here is a derivative in $r'_t$,
 
 $$
 \omega_T=\frac{d\theta_W}{dr'_t}=(\gamma-1)\frac{\lvert\vec a_\perp\rvert}{v}=\frac{\gamma-1}{v^{2}}\lvert\vec a\times\vec v\rvert .
@@ -59,7 +59,7 @@ $$
 \vec\omega_T=-\frac{\gamma^{2}}{\gamma+1}av\,\vec e_z ,
 $$
 
-which the parent's own formula reproduces: here $d\vec v=a(dr'_t)\vec e_y$, the perpendicular acceleration leaves $d\theta_{\mathrm{rap}}=0$, $\theta_{\mathrm{dfl}}=a\,dr'_t/(v)$, $\theta_{\mathrm{btw}}=\pi-\theta_{\mathrm{dfl}}$, the angle formula collapses to $\tan\frac{\theta_W}{2}=\sinh^{2}\frac{\theta_{\mathrm{bst}}}{2}\theta_{\mathrm{dfl}}$, and the axis rule gives $-\vec u_x\times\vec u_y=-\frac{a\,dr'_t}{v}\vec e_z$. So the sign in the rate is not a convention chosen at the end: it is what the parent's formula produces once the composition order is fixed.
+which the parent's own formula reproduces: here $d\vec v=a(dr'_t)\vec e_y$, the perpendicular acceleration leaves $d\theta_{\mathrm{rap}}=0$, $\theta_{\mathrm{dfl}}=a\,dr'_t/(v)$, $\theta_{\mathrm{btw}}=\pi-\theta_{\mathrm{dfl}}$, the angle formula collapses to $\tan\frac{\theta_W}{2}=\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\theta_{\mathrm{dfl}}$, and the axis rule gives $-\vec u_x\times\vec u_y=-\frac{a\,dr'_t}{v}\vec e_z$. So the sign in the rate is not a convention chosen at the end: it is what the parent's formula produces once the composition order is fixed.
 
 Reversing the composition order, $\tilde U_{\mathrm{int,rev}}=\tilde U_{\vec v}^{-1}\tilde U_{\vec v+d\vec v}$, gives the rotation factor $\tilde u^{-1}$ — the same angle with the opposite axis — and flips the sign, making the circular precession of Problem 4 prograde instead of retrograde. The rotor's unstated *direction* is a separate matter: reading $\tilde U_{\vec v}$ as the rest-to-lab rotor gives $\tilde U_{\mathrm{int,inv}}=\tilde U_{\vec v+d\vec v}^{-1}\tilde U_{\vec v}$, which inverts each factor while keeping the order, and to first order its rotation vector is the *same*, not the opposite: inverting both factors changes the boost part but not the first-order rotation. So the unstated direction, applied consistently, does not by itself flip the sign; the sign is fixed by the order of composition, and that is why the rate is stated with its axis and not with its magnitude alone.
 

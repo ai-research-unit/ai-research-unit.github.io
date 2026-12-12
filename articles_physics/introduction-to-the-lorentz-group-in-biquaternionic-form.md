@@ -48,31 +48,31 @@ an antisymmetric array with $\binom{4}{2}=6$ entries. The six belong to $\mathrm
 
 ## Boosts and Rotations
 
-The two families. A **rotation** fixes the time axis and acts on space by an orthogonal matrix; it has an axis $\vec u_n$ and an angle $\theta$, is $R(\vec u_n,\theta)=\exp(-\theta\,\vec u_n\cdot\mathbf J)$, and returns to the identity at $\theta=2\pi$. A **boost** fixes a plane through the time axis and acts on the other two directions by a hyperbolic rotation. With $\boldsymbol\beta=\beta\vec u_n$, $\beta=\tanh\theta_{\mathrm{rap}}$ and $\gamma=(1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$,
+The two families. A **rotation** fixes the time axis and acts on space by an orthogonal matrix; it has an axis $\vec u_{\mathrm r}$ and an angle $\theta_{\mathrm{rot}}$, is $R(\vec u_{\mathrm r},\theta_{\mathrm{rot}})=\exp(-\theta_{\mathrm{rot}}\,\vec u_{\mathrm r}\cdot\mathbf J)$, and returns to the identity at $\theta=2\pi$. A **boost** fixes a plane through the time axis and acts on the other two directions by a hyperbolic rotation. With $\vec v=v\,\vec u_{\mathrm{rap}}$, $v=\tanh\theta_{\mathrm{rap}}$ and $\gamma=(1-v^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$,
 
 $$
-\Lambda_{\mathrm b}(\vec u_n,w)=
+\Lambda_{\mathrm b}(\vec u_{\mathrm{rap}},\theta_{\mathrm{rap}})=
 \begin{pmatrix}
-\gamma & -\gamma\boldsymbol\beta^{\mathsf T}\\
--\gamma\boldsymbol\beta & I+(\gamma-1)\,\vec u_n\vec u_n^{\mathsf T}
+\cosh\theta_{\mathrm{rap}} & -\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}^{\mathsf T}\\
+-\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} & I+(\cosh\theta_{\mathrm{rap}}-1)\,\vec u_{\mathrm{rap}}\vec u_{\mathrm{rap}}^{\mathsf T}
 \end{pmatrix},
 \qquad
-\beta=\tanh w,\quad \gamma=\cosh w .
+v=\tanh\theta_{\mathrm{rap}},\quad \gamma=\cosh\theta_{\mathrm{rap}} .
 $$
 
-Rapidity is the additive parameter. The velocity addition law is the addition theorem of the hyperbolic tangent, so two collinear boosts of rapidities $w_1$ and $w_2$ compose to one of rapidity $w_1+w_2$. This is the whole difference between the families: the parameter of a rotation is periodic and bounded, the parameter of a boost is not, so the rotations form a compact set and the boosts do not.
+Rapidity is the additive parameter. The velocity addition law is the addition theorem of the hyperbolic tangent, so two collinear boosts of rapidities $\theta_{\mathrm{rap},1}$ and $\theta_{\mathrm{rap},2}$ compose to one of rapidity $\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}$. This is the whole difference between the families: the parameter of a rotation is periodic and bounded, the parameter of a boost is not, so the rotations form a compact set and the boosts do not.
 
 The group is made of their products. Every element of $\mathrm{SO}^{+}(1,3)$ is a boost followed by a rotation,
 
 $$
-\boxed{\ \Lambda=\Lambda_{\mathrm b}(\vec\theta_{\mathrm{rap}})\,\Lambda_{\mathrm{rot}}(\vec u_n,\theta)\ }
+\boxed{\ \Lambda=\Lambda_{\mathrm b}(\vec\theta_{\mathrm{rap}})\,\Lambda_{\mathrm{rot}}(\vec u_{\mathrm r},\theta_{\mathrm{rot}})\ }
 $$
 
-and the three parameters are unique: the first column of $\Lambda$ is $(\gamma,-\gamma\vec v)$, so $\vec v$ is read off, and what remains after the boost is removed fixes the time axis and is therefore a rotation. So the boosts and the rotations generate the group, and two factors suffice: a frame is fixed by the velocity of the observer and the orientation of the observer's axes, and by nothing else.
+and the three parameters are unique: the first column of $\Lambda$ is $(\gamma,-\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}})$, so $\vec v$ is read off, and what remains after the boost is removed fixes the time axis and is therefore a rotation. So the boosts and the rotations generate the group, and two factors suffice: a frame is fixed by the velocity of the observer and the orientation of the observer's axes, and by nothing else.
 
 **This is not a product of groups.** The boosts are not closed under composition, since two boosts about different axes compose to a boost and a rotation, so the group is not $\mathrm{Boost}\times\mathrm{SU}(2)$; what is a product is the set of elements.
 
-The half-angle enters every boost. Because $\cosh w$ and $\sinh w$ factor through it, $\cosh\tfrac w2=\sqrt{(\gamma+1)/2}$ and $\sinh\tfrac w2=\sqrt{(\gamma-1)/2}$. At $\beta=0.6$ the values are $\gamma=1.25$, $w=0.693147$ and $\cosh\tfrac w2=1.060660$.
+The half-angle enters every boost. Because $\cosh\theta_{\mathrm{rap}}$ and $\sinh\theta_{\mathrm{rap}}$ factor through it, $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}=\sqrt{(\gamma+1)/2}$ and $\sinh\tfrac{\theta_{\mathrm{rap}}}{2}=\sqrt{(\gamma-1)/2}$. At $v=0.6$ the values are $\gamma=1.25$, $\theta_{\mathrm{rap}}=0.693147$ and $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}=1.060660$.
 
 ## The Same Group in the Biquaternion Algebra
 
@@ -130,18 +130,18 @@ The correspondence is one-to-one on operators. The two elements $\tilde U$ and $
 
 ## The Unit Element Is a Boost Times a Rotation
 
-The word. A boost of rapidity $\theta_{\mathrm{bst}}$ along the unit vector $\vec u_{\mathrm b}$ and a rotation of angle $\theta_{\mathrm{rot}}$ about $\vec u_{\mathrm r}$ are the two exponentials
+The word. A boost of rapidity $\theta_{\mathrm{rap}}$ along the unit vector $\vec u_{\mathrm b}$ and a rotation of angle $\theta_{\mathrm{rot}}$ about $\vec u_{\mathrm r}$ are the two exponentials
 
 $$
 \boxed{\ \tilde U=\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},\qquad
-\tilde U_{\mathrm b}=\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr),\qquad
+\tilde U_{\mathrm b}=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),\qquad
 \tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr)\ }
 $$
 
 with $\vec u_{\mathrm b},\vec u_{\mathrm r}\in S^{2}$, $\theta_{\mathrm{rap}}\ge0$ and $\theta_{\mathrm{rot}}\in[0,2\pi]$. Spelled out,
 
 $$
-\tilde U_{\mathrm b}=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r},
 $$
@@ -166,9 +166,9 @@ $$
 \tilde X\longmapsto\tilde U_{\mathrm b}\bigl(\tilde u_{\mathrm r}\tilde X\tilde u_{\mathrm r}^{*}\bigr)\tilde U_{\mathrm b}^{*}.
 $$
 
-The congruence of $\tilde U_{\mathrm b}$ is the boost matrix written above and the congruence of $\tilde u_{\mathrm r}$ is $R(\vec u_n,\theta)$, so the algebra reproduces the group decomposition element by element. The angle is halved in the element and whole in its action, because the congruence squares it: the parameters acting on a four-vector are $\theta_{\mathrm{rap}}$ and $\theta_{\mathrm{rot}}$, and not half of them.
+The congruence of $\tilde U_{\mathrm b}$ is the boost matrix written above and the congruence of $\tilde u_{\mathrm r}$ is $R(\vec u_{\mathrm r},\theta_{\mathrm{rot}})$, so the algebra reproduces the group decomposition element by element. The angle is halved in the element and whole in its action, because the congruence squares it: the parameters acting on a four-vector are $\theta_{\mathrm{rap}}$ and $\theta_{\mathrm{rot}}$, and not half of them.
 
-**The half-angle is not a convenience.** The eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{bst}}/2}$, and $\tilde u_{\mathrm r}$ is minus the identity at $\theta_{\mathrm{rot}}=2\pi$ while its congruence is the identity: the half is what the algebra needs so that its own elements square to the transformation, and the sign it produces is the two-to-one cover.
+**The half-angle is not a convenience.** The eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{rap}}/2}$, and $\tilde u_{\mathrm r}$ is minus the identity at $\theta_{\mathrm{rot}}=2\pi$ while its congruence is the identity: the half is what the algebra needs so that its own elements square to the transformation, and the sign it produces is the two-to-one cover.
 
 ## Summary
 

@@ -1,0 +1,1532 @@
+See discussions, stats, and author profiles for this publication at: http://www.researchgate.net/publication/24013827
+
+
+
+Biquaternions for analytic and numerical
+solution of equations of electrodynamics
+
+ARTICLE · FEBRUARY 2009
+Source: arXiv
+
+
+
+
+CITATION                                     DOWNLOADS                                               VIEWS
+
+1                                            72                                                      125
+
+
+
+2 AUTHORS, INCLUDING:
+
+                Vladislav V Kravchenko
+                Center for Research and Advanced Studies of…
+                100 PUBLICATIONS 905 CITATIONS
+
+                  SEE PROFILE
+
+
+
+
+                                                                                                     Available from: Vladislav V Kravchenko
+                                                                                                                  Retrieved on: 25 July 2015
+                                              Biquaternions for analytic and numerical
+
+
+
+
+arXiv:0902.3490v1 [math-ph] 20 Feb 2009
+                                              solution of equations of electrodynamics
+                                                  Kira V. Khmelnytskaya, Vladislav V. Kravchenko
+                                                            Department of Mathematics
+                                                          CINVESTAV del IPN, Queretaro
+                                                         Libramiento Norponiente No. 2000
+                                                              Fracc. Real de Juriquilla
+                                                                  Queretaro, Qro.
+                                                                     C.P. 76230
+                                                                     MEXICO
+                                                       e-mail: vkravchenko@qro.cinvestav.mx
+
+                                                                          12/02/2007
+
+
+                                                                             Abstract
+                                                   We give an overview of recent advances in analysis of equations of
+                                               electrodynamics with the aid of biquaternionic technique. We discuss
+                                               both models with constant and variable coefficients, integral repre-
+                                               sentations of solutions, a numerical method based on biquaternionic
+                                               fundamental solutions for solving standard electromagnetic scatter-
+                                               ing problems, relations between different operators of mathematical
+                                               physics including the Schrödinger, the Maxwell system, the conduc-
+                                               tivity equation and others leading to a deeper understanding of physics
+                                               and mathematical properties of the equations.
+
+
+                                          1    Introduction
+                                          Application of the algebra of biquaternions to equations of electromagnetism
+                                          has been subject of an important number of research articles and books (see,
+
+                                                                                 1
+e.g., [3], [4], [16], [17], [18], [28], [32], [35], [38], [40], [41], [42] and many
+others). The aim of this work is to present some recent results in the field
+concerning the usage of algebraic advantages of biquaternions for analytic and
+numerical solution of Maxwell’s system for chiral media as well as for inhomo-
+geneous media. Compared to a considerable number of publications dealing
+with biquaternionic reformulations of Maxwell’s equations for a vacuum or
+for a homogeneous isotropic medium, application of biquaternions to elec-
+tromagnetic models corresponding to more complicated media (a much more
+challenging object for studying) was discussed in relatively few sources ([13],
+[21], [23], [28], [31], [40], [41]). Meanwhile the possibility of representation of
+Maxwell’s system for a vacuum in the form of a single biquaternionic equation
+is known since 1919 [35], only recently it became clear how this result can
+be generalized for inhomogeneous media [27], [28] and for chiral media [13].
+An appropriate quaternionic or biquaternionic reformulation of a first order
+system of mathematical physics opens the way for applying different methods
+which in many aspects preserve the algebraic power of complex analysis. For
+example, it is not easy to arrive at the Cauchy integral formula for holomor-
+phic functions using two-component vector formalism or even more difficult
+task to develop using this formalism a holomorphic function into a Taylor
+series. No mathematician would consider such way of presenting complex
+function theory helpful or appropriate. However, this is precisely what is
+happening in the study of three or four-dimensional models of mathematical
+physics. Compare, e.g., the Stratton-Chu integrals written in their standard
+form (see, e.g., [10]) with their biquaternionic representation [26], [28], [32]
+which is in fact a convolution of a biquaternionic fundamental solution of
+the Maxwell operator with the electromagnetic field and it is quite evident
+that the latter is natural and elucidating. The meaning of the Stratton-Chu
+formulas as a Cauchy integral formula for the electromagnetic field becomes
+transparent and no doubt in their biquaternionic form the Stratton-Chu for-
+mulas could be included in a moderately advanced course of electromagnetic
+theory which is not the usual case up to now in spite of their central role in
+electrical engineering applications.
+    The results presented in this work are “essentially quaternionic” in the
+sense that it is not clear how they could be obtained with other techniques. In
+the first part (sections 2-5) we explain a numerical method for solving electro-
+magnetic scattering problems with an unusual for three-dimensional models
+precision by the aid of biquaternionic fundamental solutions which to the dif-
+ference of the usually utilized matrix fundamental solutions for the Maxwell
+
+                                        2
+equations (see, e.g., [1] and [12]) enjoy some advantageous properties. First
+of all they are not matrices but vectors (of four components). Second, they
+have a clear physical meaning of fields generated by point sources. Third,
+their singularity is lower than that of fundamental solutions based on a ma-
+trix approach. The main idea of this work is to explain how our approach
+works and how it can be used. We only formulate some necessary results like
+those about the completeness of our systems of quaternionic fundamental
+solutions in appropriate functional spaces referring the interested reader to
+some previous publications, in particular [23] where the corresponding proofs
+can be found.
+    In sections 6-8 we consider the time-dependent Maxwell system for chiral
+media, rewrite it in a biquaternionic form as a single equation and then
+construct explicitly a corresponding Green function. Section 9 is dedicated
+to the time-dependent Maxwell equations for inhomogeneous media. We
+show that these equations can also be written as a single biquaternionic
+equation. In a static case the corresponding quaternionic operator factorizes
+the stationary Schrödinger operator. We study relationship between solutions
+of these important physical equations.
+
+
+2    Biquaternionic fundamental solutions
+Let H(C) denote the set of complex quaternionsP(= biquaternions). Each
+element a of H(C) is represented in the form a = 3k=0 ak ik where {ak } ⊂ C,
+i0 is the unit and {ik | k = 1, 2, 3} are the quaternionic imaginary units:
+
+                 i20 = i0 = −i2k ; i0 ik = ik i0 = ik ,   k = 1, 2, 3;
+
+           i1 i2 = −i2 i1 = i3 ; i2 i3 = −i3 i2 = i1 ; i3 i1 = −i1 i3 = i2 .
+We denote the imaginary unit in C by i as usual. By definition i commutes
+with ik , k = 0, 3.
+    We will use the vector representation of complex quaternions, every a ∈
+H(C) is represented as follows a = a0 + − →a , where a0 is the scalar
+                                                                   P3 part of
+                      −
+                      →                                     −
+                                                            →
+a: Sc(a) = a0 , and a is the vector part of a: Vec(a) = a = k=1 ak ik .
+Complex quaternions of the form a = −  →a are called purely vectorial and can
+                                 3
+be identified with vectors from C . The operator of quaternionic conjugation
+we denote by CH : a = CH a = a0 − − →a.
+
+
+                                           3
+    Let us introduce the operator D = 3k=1 ik ∂k , where ∂k = ∂x∂ k , whose
+                                        P
+action on quaternion valued functions can be represented in a vector form as
+follows
+                                 −
+                                 →                −
+                                                  →
+                      Df = − div f + grad f0 + rot f .
+                         −
+                         →                             −
+                                                       →
+That is, Sc(Df ) = − div f and Vec(Df ) = grad f0 + rot f .
+    Denote Dα = D+α, where α is a complex constant. We have the following
+factorization of the Helmholtz operator [15]:
+                       ∆ + α2 = −Dα D−α = −D−α Dα .                           (1)
+Using the fundamental solution of the Helmholtz operator
+                                             eiα|x|
+                                θα (x) = −
+                                             4π |x|
+(we suppose that Im α ≥ 0), the fundamental solutions Kα and K−α for the
+operators Dα and D−α can be obtained from (1) in the following way
+
+             Kα = −(D − α)θα         and        K−α = −(D + α)θα .            (2)
+We have
+                                 D±α K±α = δ,
+where δ is the Dirac delta function.
+   From (2) we obtain the explicit form of Kα and K−α :
+                                       x      x
+                      K±α (x) = (±α + 2 − iα )θα (x).                          (3)
+                                      |x|    |x|
+           P3
+Here x =      k=1 xk ik . Note that Kα and K−α are full biquaternions with
+Sc(K±α (x)) = ±αθα (x) and Vec(K±α (x)) = − grad θα (x) = ( |x|x2 −iα |x|
+                                                                       x
+                                                                          )θα (x).
+   More information on the algebra of biquaternions and related calculus
+can be found in [28].
+
+
+3     Biquaternionic reformulation of Maxwell’s
+      equations in chiral media
+The operators Dα and D−α are closely related to the Maxwell equations.
+Consider the Maxwell system for a homogeneous chiral medium (see, e.g.,
+[34, 36])
+
+                                        4
+                       −
+                       →          −
+                                   →             −
+                                                 → 
+                   rot E (x) = −iα H (x) + β rot H (x)                      (4)
+and
+                        −
+                        →         −
+                                   →             −
+                                                 → 
+                    rot H (x) = iα E (x) + β rot E (x) ,                    (5)
+            √
+where α = ω εµ. Some examples of numerical values of β for physical media
+can be found, e.g., in [36]. We notice only that when β = 0 we obtain the
+Maxwell system for a homogeneous, isotropic achiral medium with the wave
+number α.
+                −
+                →       −
+                        →
+   The vectors E and H in (4) and (5) are complex. Consider the following
+purely vectorial biquaternionic functions
+                  −
+                  →   −
+                      →    −
+                           →                      −
+                                                  → − →    −
+                                                           →
+                  ϕ = E + iH             and      ψ = E − iH .
+                                                         −
+                                                         →
+It is easy to verify (see [21], [31] or [23]) that −
+                                                   →
+                                                   ϕ and ψ satisfy the following
+equations
+
+                                (D + α1 ) −
+                                          →
+                                          ϕ =0
+and
+                                         −
+                                         →
+                               (D − α2 ) ψ = 0,
+where
+                                α                         α
+                     α1 =            ,         α2 =            .
+                            (1 + αβ)                  (1 − αβ)
+
+Remark 1 If β = 0 then α1 = α2 = α and we arrive at the quaternionic
+form of the Maxwell equations in the achiral case (see [32, Sect. 9], [28]) but
+in general α1 and α2 are different and physically characterize the propagation
+of electromagnetic waves of opposing circular polarizations.
+                         −
+                         →     −
+                               →                                 −
+                                                                 →
+   Obviously the vectors E and H are easily recovered from −
+                                                           →
+                                                           ϕ and ψ :
+              −
+              → 1 −    −
+                       →                          −
+                                                  →  1 → −  →
+              E = (→
+                   ϕ + ψ)            and          H = (−ϕ − ψ ).
+                 2                                   2i
+
+
+
+
+                                          5
+4    Completeness of a system of biquaternionic
+     fundamental solutions
+Let Γ be a sufficiently smooth closed surface in R3 . Here we use the term
+sufficiently smooth for surfaces whose smoothness allows us to introduce the
+corresponding Sobolev space H s (Γ) for a given s ∈ R.
+    The interior domain enclosed by Γ we denote by Ω+ and the exterior by
+  −
+Ω .
+                −
+                →
+    Let −→
+         e and h be two complex vectors defined on Γ.
+                                   −
+                                   →
+Definition 2 We say that − →e and h are extendable into Ω+ if there exist
+                     −
+                     →     −
+                           →
+such pair of vectors E and H defined on Ω+ that equations (4) and (5) are
+                                 −
+                                 →            −
+                                              →      −
+                                                     →
+satisfied in Ω+ and on Γ we have E |Γ = −
+                                        →
+                                        e and H |Γ = h .
+                                        −
+                                        →
+Definition 3 The vectors −    →
+                              e and h are extendable into Ω− if there exist
+                      −
+                      →       −
+                              →
+such pair of vectors E and H defined on Ω− that equations (4) and (5) are
+satisfied in Ω− , the Silver-Müller condition
+                                           
+                            −
+                            →        x    −
+                                          →      1
+                            E−          × H = o( )                     (6)
+                                    |x|         |x|
+                                                                −
+                                                                →
+is fulfilled at infinity uniformly for all directions and on Γ: E |Γ = −
+                                                                       →
+                                                                       e and
+−
+→        −
+         →
+H |Γ = h .
+
+    With the aid of quaternionic analysis techniques these two introduced
+classes of vector functions can be completely described. For achiral media it
+was done in [25] (see also [32, Sect. 11]) and for chiral media in [21]. Here
+we recall these results without proof.
+    We will need the following operators
+                            Z
+              Sα f (x) = −2 Kα (x − y)−  →
+                                         n (y)f (y)dΓy , x ∈ Γ,           (7)
+                             Γ
+
+                       1                         1
+                 Pα = (I + Sα ) and Qα = (I − Sα )
+                       2                         2
+                       s
+which are bounded in H (Γ) for all real s. The function f in (7) is a biquater-
+nion valued function, −
+                      →
+                      n is the quaternionic representation of the outward
+
+
+                                      6
+with respect to Ω+ unitary normal on Γ: −    →
+                                             n = 3k=1 nk ik and all the prod-
+                                                 P
+ucts in the integrand in (7) are quaternionic products. From the numerous
+interesting properties of the operators Pα , Qα and Sα (see [32]) we will need
+only the following fact
+                                    −
+                                    →
+Theorem 4 Let complex vectors −
+                              →
+                              e and h belong to H s (Γ), s > 0. Then
+                         −
+                         →
+  1. in order for −
+                  →
+                  e and h to be extendable into Ω+ the following condition
+     is necessary and sufficient
+            −
+            →                                           −
+                                                        →
+      (−
+       →
+       e + i h ) ∈ im Pα1 (H s (Γ))      and      (−
+                                                   →
+                                                   e − i h ) ∈ im P−α2 (H s (Γ))
+                                                                              (8)
+      or which is the same
+      −
+      →   −
+          →             −
+                        →                        −
+                                                 →              −
+                                                                →
+      e +i h = Sα1 (−
+                    →
+                    e +i h )       and       −
+                                             →
+                                             e −i h = S−α2 (−
+                                                            →
+                                                            e −i h )       on Γ.
+
+                         −
+                         →
+  2. in order for −
+                  →
+                  e and h to be extendable into Ω− the following condition
+     is necessary and sufficient
+            −
+            →                                           −
+                                                        →
+      (−
+       →
+       e + i h ) ∈ im Qα1 (H s (Γ))      and      (−
+                                                   →
+                                                   e − i h ) ∈ im Q−α2 (H s (Γ))
+                                                                             (9)
+      or which is the same
+      −
+      →   −
+          →              −
+                         →                         −
+                                                   →               −
+                                                                   →
+      e +i h = −Sα1 (−
+                     →
+                     e +i h )         and      −
+                                               →
+                                               e −i h = −S−α2 (−
+                                                               →
+                                                               e −i h )       on Γ.
+
+    Now we will show how two systems of quaternionic fundamental solutions
+suitable for the approximation of the vector functions extendable into Ω+ or
+Ω− can be constructed.
+    By Γ− we denote a closed surface enclosed in Ω+ and being a boundary
+of a bounded domain V , and by Γ+ we denote a closed surface enclosing
+                                        ∞
+Ω+ as shown in the figure. By {yn− }n=1 we denote a set of points densely
+                                  ∞
+distributed on Γ− , and by {yn+ }n=1 a set of points densely distributed on Γ+ .
+For each of these two sets we construct a corresponding pair of systems of
+quaternionic fundamental solutions. The pair of systems
+                              ∞                                               ∞
+                                                K−α2 ,n (x) = K−α2 (x − yn+ ) n=1
+  +
+  Kα1 ,n (x) = Kα1 (x − yn+ ) n=1
+                                                +
+                                     and
+                                                                             (10)
+
+
+                                         7
+                     ∞
+corresponds to {yn+ }n=1 and the pair of systems
+  −                          ∞                                              ∞
+  Kα1 ,n (x) = Kα1 (x − yn− ) n=1
+                                               −
+                                     and       K−α2 ,n (x) = K−α2 (x − yn− ) n=1
+                                                                            (11)
+                    − ∞
+corresponds to {yn }n=1 .
+    The following theorems show us the possibility to apply the fundamental
+solutions (10) for the numerical solution of interior boundary value problems
+for the Maxwell equations (4), (5), and fundamental solutions (11) for the
+solution of exterior problems.
+                                                     −
+                                                     →
+Theorem 5 [23] Let two complex vectors −    →e and h belong to H s (Γ), s > 1,
+be extendable into Ω+ and both α12 and α22 be not eigenvalues of the Dirich-
+                                    −
+                                    →
+let problem in Ω+ . Then −    →
+                              e and h can be approximated with an arbitrary
+precision (in the norm of H s−1(Γ)) by right linear combinations of the form
+                            N               N
+                     −
+                     →   1 X +             X
+                                                +
+                     eN = (    Kα1 ,j aj +     K−α    b)
+                                                  2 ,j j
+                         2 j=1             j=1
+
+and
+                            N         N
+                    −
+                    →   1 X +        X
+                                          +
+                    hN = (    K aj −     K−α    b ),
+                                            2 ,j j
+                        2i j=1 α1 ,j j=1
+
+
+                                       8
+where aj and bj are constant complex quaternions.
+                                                    −
+                                                    →
+Theorem 6 [23] Let two complex vectors −    →e and h belong to H s (Γ), s > 1,
+be extendable into Ω− and let both α12 and α22 be not eigenvalues of the Dirich-
+                                   −
+                                   →
+let problem in V . Then − →
+                          e and h can be approximated with an arbitrary
+precision (in the norm of H s−1(Γ)) by right linear combinations of the form
+                            N         N
+                     −
+                     →   1 X −       X
+                                          −
+                     eN = (   K aj +     K−α    b)
+                                            2 ,j j
+                                                                           (12)
+                         2 j=1 α1 ,j j=1
+
+
+and
+                            N               N
+                    −
+                    →   1 X −              X
+                                                −
+                    hN = (     Kα1 ,j aj −     K−α    b ),
+                                                  2 ,j j
+                                                                           (13)
+                        2i j=1             j=1
+
+where aj and bj are constant complex quaternions.
+
+Remark 7 The right linear combinations in Theorem 5 and Theorem 6 are
+in general full quaternions. In order to ensure that they will be purely vecto-
+rial additionally to a usual boundary condition for the electromagnetic field
+we have to add the requirement that their scalar parts be equal to zero. We
+show how this can be easily achieved on some examples of numerical realiza-
+tion considered in the next section.
+
+
+5     Numerical realization
+Consider the exterior boundary value problem for the Maxwell equations
+corresponding to the model of electromagnetic scattering by a perfectly con-
+                                                         −
+                                                         →       −
+                                                                 →
+ducting body with a boundary Γ. Find two vectors E and H satisfying
+(4) and (5) in Ω− , the condition (6) at infinity and the following boundary
+condition                          i −
+                     h−
+                      →                 →
+                      E (x) × −
+                              →
+                              n (x) = f (x),        x ∈ Γ,              (14)
+       −
+       →
+where f is a given tangential field.
+   We look for the solutions in the form (12) and (13), applying the col-
+location method in order to find the coefficients aj and bj . Substitution of
+the vector part of (12) in (14) gives us two linearly independent equations in
+
+
+                                       9
+every collocation point. In each collocation point x ∈ Γ we must require also
+that
+                      N
+                      X                  N
+                                         X
+                           −                 −
+                  Sc(     Kα1 ,j (x)aj +   K−α 2 ,j
+                                                    (x)bj ) = 0,         (15)
+                        j=1                     j=1
+
+and
+                        N
+                        X                       N
+                                                X
+                  Sc(         Kα−1 ,j (x)aj −          −
+                                                      K−α2 ,j
+                                                              (x)bj ) = 0,       (16)
+                        j=1                     j=1
+
+which gives us other two linearly independent equations. Taking into account
+that in (12) and (13) we have 8N unknown complex quantities we need 2N
+collocation points. After having solved the corresponding system of linear
+algebraic equations we obtain the coefficients aj and bj and consequently the
+approximate solution of the problem. A good approximation of the boundary
+condition (14) guarantees a good approximation of the electromagnetic field
+in the domain Ω− due to the following estimate (see [12, p. 126])
+                  −
+                  →               −
+                                  →                    −
+                                                       →
+                  E             + H              ≤C −
+                                                    →
+                                                    n ×E
+                        ∞,Ω−
+                           r             ∞,Ω−
+                                            r                        L2 (Γ)
+
+where k·k∞,Ω−r stands for the supremum norm in any closed subset Ω−    r of Ω
+                                                                             −
+                                                     −
+and C is a positive constant depending on Γ and Ωr .
+   The method was tested [20], [22], [23] using different exact solutions. For
+example, let β = 0 and consequently α = α1 = α2 . The vectors
+                                 −
+                                 →m
+                                 E (x) = rot −
+                                             →
+                                             c θα (x)
+and
+                −
+                →m            1     −
+                                    →
+                H (x) = − rot E m (x),          x ∈ R3 \ {0} ,
+                             iα
+where −→
+       c ∈ R3 is constant, represent the electromagnetic field of a magnetic
+dipole situated at the origin [10, Sect. 4.2]. They satisfy (4) and (5) (for
+β = 0) as well as the Silver-Müller conditions at infinity.
+   Let Γ be an ellipsoid described by the equalities.
+
+            x1 = a cos η sin ν,       x2 = b sin η sin ν,        x3 = c cos ν,   (17)
+                                    −
+                                    →      −
+                                           →
+where 0 < η ≤ 2π, 0 < ν ≤6 π. Then E m and H m give us the solution of the
+following boundary value problem
+                        −
+                        →          −
+                                   →
+                    rot E (x) = −iα H (x),   x ∈ Ω− ,
+
+                                            10
+                          −
+                          →         −
+                                    →
+                      rot H (x) = iα E (x),     x ∈ Ω− ,
+                    h−
+                     →            i −→
+                     E (x) × −
+                             →
+                             n (x) = f (x),         x∈Γ
+where                                                      
+                         c3 ∂2 θα (x) − c2 ∂3 θα (x)
+              −
+              →
+              f (x) =  c1 ∂3 θα (x) − c3 ∂1 θα (x)  × −
+                                                         →
+                                                         n (x) .
+                         c2 ∂1 θα (x) − c1 ∂2 θα (x)
+   We give the numerical results for a = 5, b = 3 and c = 2 in (17). As the
+auxiliary surface Γ− containing points yn− we have chosen an ellipsoid interior
+with respect to Γ with a, b and c multiplied by 0.15. In the following table
+we present the results for α = 1 + 0.3i and for different values of N. The
+corresponding errors represent the absolute maximum difference between the
+exact and the approximate solutions at the points on the ellipsoid exterior
+with respect to Γ with a, b and c multiplied by 5.
+                                   −
+                                   →           −
+                                               →
+                       N Error for E Error for H
+                       10 0.441E-03  0.332E-03
+                       15 0.693E-05   0.713E-05
+                       20 0.162E-05   0.186E-05
+                       25 0.245E-06   0.248E-06
+                       30 0.113E-06   0.171E-06
+                       35 0.522E-07   0.409E-07
+
+    A quite fast convergence of the method can be appreciated (all numerical
+results were obtained on a PC Pentium 4).
+    Let us notice that the approximation by linear combinations of quater-
+nionic fundamental solutions can be applied to other classes of boundary
+value problems for the Maxwell system like for example the impedance prob-
+lem with the boundary condition
+     h−
+      →                  hh−
+                           →                      i − →
+      E (x) × −→
+               n (x) − ξ H (x) × −  →n (x) × −
+                                             →
+                    i                     i
+                                             n (x) = f (x),      x ∈ Γ.
+
+This implies some obvious changes in the matrix of coefficients of the system
+of linear algebraic equations corresponding to collocation points.
+    More results and analysis of numerical experiments were given in [20].
+
+
+
+                                      11
+6    Time-dependent Maxwell’s equations for chi-
+     ral media
+Consider time-dependent Maxwell’s equations
+                              −
+                              →             −
+                                            →
+                          rot E (t, x) = −∂t B (t, x),                    (18)
+
+                          −
+                          →            −
+                                       →          −
+                                                  →
+                      rot H (t, x) = ∂t D (t, x) + j (t, x),              (19)
+
+                       −
+                       →            ρ(t, x)       −
+                                                  →
+                   div E (t, x) =           , div H (t, x) = 0         (20)
+                                        ε
+with the Drude-Born-Fedorov constitutive relations corresponding to the chi-
+ral media (see, e.g., [2], [33], [36]):
+                    −
+                    →            −
+                                 →                 −
+                                                   →
+                    B (t, x) = µ( H (t, x) + β rot H (t, x)),             (21)
+                    −
+                    →            −
+                                 →                 −
+                                                   →
+                    D (t, x) = ε( E (t, x) + β rot E (t, x)),             (22)
+where β is the chirality measure of the medium. β, ε, µ are real scalars
+assumed to be constants. Note that the charge density ρ and the current
+        −
+        →                                                    −
+                                                             →
+density j are related by the continuity equation ∂t ρ + div j = 0.
+    Incorporating the constitutive relations (21), (22) into the system (18)-
+(20) we arrive at the time-dependent Maxwell system for a homogeneous
+chiral medium
+               −
+               →              −
+                              →                   −
+                                                  →          −
+                                                             →
+           rot H (t, x) = ε(∂t E (t, x) + β∂t rot E (t, x)) + j (t, x),   (23)
+                   −
+                   →                  −
+                                      →                  −
+                                                         →
+               rot E (t, x) = −µ(∂t H (t, x) + β∂t rot H (t, x)),         (24)
+
+                    −
+                    →          ρ(t, x)         −
+                                               →
+                div E (t, x) =         ,   div H (t, x) = 0.            (25)
+                                  ε
+  Application of rot to (23) and (24) allows us to separate the equations for
+−
+→     −
+      →
+E and H and to obtain in this way the wave equations for a chiral medium
+        −
+        →        −
+                 →              −
+                                →                    −
+                                                     →       −
+                                                             →           −
+                                                                         →
+rot rot E +εµ∂t2 E +2βεµ∂t2 rot E +β 2 εµ∂t2 rot rot E = −µ∂t j −βµ∂t rot j ,
+                                                                        (26)
+             −
+             →      2−→          2   −
+                                     →        2    2      −
+                                                          →      −
+                                                                 →
+     rot rot H + εµ∂t H + 2βεµ∂t rot H + β εµ∂t rot rot H = rot j .     (27)
+
+                                       12
+   It should be noted that when β = 0, (26) and (27) reduce to the wave
+equations for non-chiral media but in general to the difference of the usual
+non-chiral wave equations their chiral generalizations represent equations of
+fourth order.
+
+
+7    Field equations in a biquaternionic form
+In this section following [13] we rewrite the field equations from Section 6 in
+a biquaternionic form.
+    Let us introduce the following biquaternionic operator
+                                √          √
+                        M = β εµ∂t D + εµ∂t − iD                           (28)
+and consider the purely vectorial biquaternionic function
+                                            r
+                     −
+                     →          −
+                                →             µ−→
+                     V (t, x) = E (t, x) − i    H (t, x).                  (29)
+                                              ε
+Proposition 8 [13] The equation
+                            r                 r
+               −
+               →              µ−→               µ              iρ(t, x)
+             M V (t, x) = −      j (t, x) − β     ∂t ρ(t, x) +              (30)
+                              ε                 ε                 ε
+                                                                −
+                                                                →       −
+                                                                        →
+is equivalent to the Maxwell system (23)-(25), the vectors E and H are so-
+lutions of (23)-(25) if and only if the purely vectorial biquaternionic function
+−
+→
+V defined by (29) is a solution of (30).
+
+Proof. The scalar and the vector parts of (30) have the form
+                   r                                      r
+    √          −
+               →     µ     −
+                           →         −
+                                     →           −
+                                                 →           µ      iρ
+ −β εµ∂t div E +       div H +i(div E +βµ∂t div H ) = −β       ∂t ρ+ , (31)
+                     ε                                       ε       ε
+                          r                                            r
+ √         −
+           → √        −
+                      →     µ      −
+                                   →        −
+                                            →           −
+                                                        →      −
+                                                               →          µ−→
+β εµ∂t rot E + εµ∂t E −        rot H −i(rot E +βµ∂t rot H +µ∂t H ) = −      j.
+                             ε                                            ε
+                                                                        (32)
+The real part of (32) coincides with (23) and the imaginary part coincides
+with (24). Applying divergence to the equation (32) and using the continuity
+equation gives us
+                           −
+                           →                −
+                                            → 1
+                    ∂t div H = 0 and ∂t div E = ∂t ρ.
+                                               ε
+                                      13
+Taking into account these two equalities we obtain from (31) that the vectors
+−
+→       −
+        →
+E and H satisfy equations (25).
+   It should be noted that for β = 0 from (28) we obtain the biquaternionic
+Maxwell operator for a homogeneous achiral medium for which the following
+equality is valid
+                                √             √
+                  εµ∂t2 − ∆x = ( εµ∂t + iD)( εµ∂t − iD).
+
+In the case under consideration (β 6= 0) we obtain a similar result. Let us
+denote by M ∗ the complex conjugate operator of M:
+                              √          √
+                     M ∗ = β εµ∂t D + εµ∂t + iD.
+
+For simplicity we consider now a sourceless situation. In this case the equa-
+tions (26) and (27) are homogeneous and can be represented as follows
+                                 −
+                                 →
+                             MM ∗ U (t, x) = 0,
+      −
+      →            −
+                   →        −
+                            →
+where U stands for E or for H .
+
+
+8    Green function for the operator M
+Here we present a procedure from [13] which gives us a Green function for
+the operator M. Consider the equation
+                  √          √
+                (β εµ∂t D + εµ∂t − iD)f (t, x) = δ(t, x).
+
+Applying the Fourier transform F with respect to the time-variable t we
+obtain
+                    √          √
+                  (β εµiωD + εµiω − iD)F (ω, x) = δ(x),
+                               R∞
+where F (ω, x) = F {f (t, x)} = −∞ f (t, x)e−iωt dt. The last equation can be
+rewritten as follows
+                              √
+                    (D + α)(β εµω − 1)iF (ω, x) = δ(x),
+             √
+              εµω
+where α = β √εµω−1 . The fundamental solution of Dα is given by (3), so we
+have
+          √                                    x        x
+        (β εµω − 1)iF (ω, x) = Kα (x) = (α + 2 − iα )Θα (x),
+                                              |x|      |x|
+
+                                     14
+from where
+
+                                                                                 √
+                  √                                            εµω
+                                                     i|x| β √εµω−1
+                 i εµω
+                                 
+                               ix      ix    1       e
+   F (ω, x) =   √           1−       + 2 √                          .
+              (β εµω − 1)2     |x|    |x| β εµω − 1     4π |x|
+
+We write it in a more convenient form
+                                                  
+                           1              1                  ic(x)
+           F (ω, x) =            A (x) +     B (x)   E (x) e ω−a ,
+                        (ω − a)2         ω−a
+                                                     i|x|
+
+where a = β √1εµ , c (x) = β 2|x|
+                                                      β
+                               √ , E (x) = e     ,
+                                 εµ        4π|x|
+                                                                             
+            i             ix                         i            1    ix      x
+   A (x) = 3           1−           ,       B (x) = √               1−       + 2 .
+          β εµ            |x|                      β εµ           β    |x|    |x|
+In order to obtain the fundamental solution f (t, x) we should apply the in-
+verse Fourier transform to F (ω, x). Among different regularizations of the
+resulting integral we should choose the one leading to a fundamental solution
+satisfying the causality principle, that is vanishing for t < 0. Such an election
+is done by introducing a small parameter y > 0 in the following way
+
+                           f (t, x) = lim F −1 {F (z, x)}                            (33)
+                                            y→0
+
+where z = ω − iy. This regularization is in agreement with the condition
+Im α ≥ 0. We have
+                     Z ∞                                !
+                   1          1               1                    ic(x)
+F −1 {F (z, x)} =                 2 A (x) +        B (x) E (x) e ω−ay eiωt dω
+                  2π −∞ (ω − ay )           ω − ay
+                                                                         (34)
+where ay = a + iy. Expression (34) includes two integrals of the form
+                                    Z ∞       ic
+                             1             e ω−ay eiωt
+                       Ik =                            k
+                                                           dω,   k = 1, 2
+                            2π          −∞ (ω − ay )
+
+where c = c(x). We have
+                                    ∞
+                                                                         !
+                                           (ic)j
+                                                   Z ∞
+                          1 X                                eiωt dω
+                    Ik =                                           j+k
+                                                                             ,       (35)
+                         2π j=0              j!     −∞ (ω − ay )
+
+
+                                               15
+where the change of order of integration and summation is possible because
+the two necessary for this conditions are fulfilled: the series is uniformly con-
+vergent on each segment and the integrals of partial sums converge uniformly
+with respect to j. Denote
+                                     Z ∞
+                                            eiωt dω
+                          Ik,j (t) =               j+k
+                                                       .
+                                      −∞ (ω − ay )
+
+For k = 1 and j = 0 we obtain (see, e.g., [9, Sect. 8.7])
+                                      I1,0 (t) = 2πiH(t)eitay
+where H is the Heaviside function. For all other cases, that is for k = 1
+and j = 1, ∞ and for k = 2 and j = 0, ∞ we have that j + k ≥ 2 and the
+integrand in (35) has a pole at the point ay of order j + k. Using a result
+from the residue theory [11, Sect. 4.3] we obtain
+                                          eiωt
+              Ik,j (t) = 2πi Res                      for t ≥ 0 and j + k ≥ 2.
+                               ay     (ω − ay )j+k
+Consider
+           eiωt                 1             ∂ j+k−1 iωt (it)j+k−1eiay t
+Res                j+k
+                       =                 lim          e =                           for t ≥ 0
+ ay    (ω − ay )           (j + k − 1)! ω→ay ∂ω j+k−1      (j + k − 1)!
+and j + k ≥ 2.
+    For t < 0 we have that Ik,j (t) is equal to the sum of residues with re-
+spect to singularities in the lower half-plane y < 0 which is zero because the
+integrand is analytic there. Thus we obtain
+                                                    (it)j+k−1 iay t
+                            Ik,j (t) = 2πiH(t)                 e .
+                                                  (j + k − 1)!
+Substitution of this result into (35) gives us
+                         ∞                                                 ∞
+                         X (−ct)j                                          X     (−ct)j
+      I1 = iH(t)eiay t                      and       I2 = −H(t)eiay t t                  .
+                         j=0
+                               j!j!                                        j=0
+                                                                               j!(j + 1)!
+
+Now using the series representations of the Bessel functions J0 and J1 (see
+e.g. [44, Chapter 5]) we obtain
+                         √                      r
+                                                     t iay t  √ 
+                  iay t
+       I1 = iH(t)e J0 2 ct       and I2 = −H(t)        e J1 2 ct .
+                                                     c
+
+                                                 16
+Substituting these expressions in (34) and then in (33) we arrive at the
+following expression for f :
+
+                                                                      !
+                                       r
+                                           t  √                √ 
+    f (t, x) = H(t)eiat E (x) −A (x)         J1 2 ct + iB (x) J0 2 ct   .
+                                           c
+
+Finally we rewrite the obtained fundamental solution of the operator M in
+explicit form:
+                                  it
+                                  √
+                                                   p       !
+                               e β εµ             2 t |x|
+             f (t, x) = H(t) √        K 1 (x)J0          1
+                              β εµ      β
+                                                  β (εµ) 4
+                        iΘ 1 (x)         s            p        !!
+                                      ix        t     2    t |x|
+                      + β 1 1−                    J1           1    .
+                       β (εµ) 4       |x|     |x|     β (εµ) 4
+   Let us notice that f fulfills the causality principle requirement which
+guarantees that its convolution with the function from the right-hand side of
+(30) gives us the unique physically meaningful solution of the inhomogeneous
+Maxwell system (23)-(25) in a whole space.
+
+
+9     Inhomogeneous media
+Consider Maxwell’s equations in a nonchiral inhomogeneous medium. Thus
+we assume that ε and µ are functions of coordinates:
+
+                         ε = ε(x)      and µ = µ(x).
+
+Then the Maxwell system has the following form
+
+                              rot H = ε∂t E + j,                        (36)
+
+                              rot E = −µ∂t H,                           (37)
+                                div(εE) = ρ,                            (38)
+                               div (µH) = 0.                            (39)
+In this section following the procedure exposed in [28] we show that this
+system of equations can be written in the form of a single biquaternionic
+equation.
+
+                                       17
+   Equations (38) and (39) can be written as follows
+
+                                    grad ε        ρ
+                         div E+ <          , E >=
+                                      ε           ε
+and
+                                    grad µ
+                         div H+ <          , H >= 0.
+                                      µ
+Combining these equations with (36) and (37) we obtain the Maxwell system
+in the form
+                             grad ε                 ρ
+                      DE =<         , E > −µ∂t H −                    (40)
+                                ε                   ε
+and
+                              grad µ
+                      DH =<          , H > +ε∂t E + j.                (41)
+                                µ
+Let us make a simple observation: the scalar product of two vectors −
+                                                                    →
+                                                                    p and
+−
+→q can be written as follows
+                                 1 −
+                                   →       → →
+                                           −
+                       <−
+                        →  q >= − ( p M + M p )−
+                        p ,−
+                           →                   q.
+                                 2
+Using this fact, from (40) and (41) we obtain the pair of equations
+
+                       1 grad ε       1 grad ε         ρ
+                (D +            )E = − M ε E − µ∂t H −                (42)
+                       2 ε            2                ε
+and
+                       1 grad µ       1 grad µ
+               (D +             )H = − M µ H + ε∂t E + j.             (43)
+                       2 µ            2
+Note that                                 √
+                            1 grad ε  grad ε
+                                     = √     .
+                            2 ε           ε
+Then (42) can be rewritten in the following form
+                   1   √                         ρ
+                   √ D( ε · E) + E · −
+                                     →
+                                     ε = −µ∂t H − ,                   (44)
+                    ε                            ε
+
+where                                 √
+                              −
+                              →   grad ε
+                              ε := √     .
+                                      ε
+
+
+                                     18
+Analogously, (43) takes the form
+                       1  √             −
+                                        →
+                      √ D( µ · H) + H · µ = ε∂t E + j,                       (45)
+                        µ
+
+where                                    √
+                                 −
+                                 →   grad µ
+                                 µ := √     .
+                                         µ
+Introducing the notations
+                           −
+                           →   √               −
+                                               →   √
+                           E := εE,            H := µH,
+                      √                   √
+multiplying (44) by       ε and (45) by       µ we arrive at the equations
+
+                                → −
+                                −   →     1 −→    ρ
+                          (D + M ε ) E = − ∂t H − √ ,                        (46)
+                                          c        ε
+
+and
+                             → −
+                             −  → 1 −    → √
+                      (D + M µ ) H = ∂t E + µj,                      (47)
+                                     c
+                       √
+where as before c = 1/ εµ is the speed of propagation of electromagnetic
+waves in the medium.
+   Equations (46) and (47) can be rewritten in an even more elegant form.
+Consider the function
+                                  −
+                                  →     −
+                                        →
+                             V := E + i H.
+Let us apply to it the biquaternionic operator
+                                    1
+                                      ∂t + iD.
+                                    c
+We obtain
+               1           1 −→     −
+                                    →      1 −→     −
+                                                    →
+              ( ∂t + iD)V = ∂t E − D H + i( ∂t H + D E ).
+               c           c               c
+Applying (47) and (46) to the real and imaginary parts of this equation gives
+
+             1                →−
+                              −  →     →−
+                                       −  →   √     iρ
+            ( ∂t + iD)V = −i(M ε E + iM µ H) − µj − √ .                      (48)
+             c                                        ε
+
+
+                                          19
+Note that
+              −
+              → 1                           −
+                                            →  1
+              E = (V + V∗ )        and      H = (V − V∗ ).
+                 2                             2i
+Hence
+                 →−
+                 − →       →−
+                           − → 1        → −
+                                        − →       → −
+                                                  −   →
+               M ε E + iM µ H = (M ( ε + µ ) V+M ( ε − µ ) V∗ ).
+                                   2
+Let us notice that
+            −
+            →            grad c                         grad W
+            ε +− →µ =−              and    −
+                                           →ε −−
+                                               →
+                                               µ =−              ,
+                           c                                W
+            √ √
+where W = µ/ ε is the intrinsic wave impedance of the medium. Denote
+                            √                         √
+                −
+                →      grad   c            −
+                                           →    grad     W
+                 c := √             and    W := √           .      (49)
+                           c                         W
+Then
+                     →−
+                     − →        →−
+                                − →        →
+                                           −     −→
+                   M ε E + iM µ H = −(M c V+M W V∗ ).
+From (48) we obtain the Maxwell equations for an inhomogeneous medium
+in the following form
+               1             →
+                             −       −
+                                     →         √      iρ
+              ( ∂t + iD)V−M i c V−M iW V∗ = −( µj + √ ).          (50)
+               c                                        ε
+This equation first obtained in [27], [28] is completely equivalent to the
+Maxwell system (36)-(39) and represents Maxwell’s equation for inhomo-
+geneous media in a quaternionic form. We formulate this as the following
+statement.
+                       √             −
+                                     →
+Theorem 9 Let c = 1/ εµ, −   →c and W be defined by (49). Then two real-
+valued vectors E and H are√ solutions of the system (36)-(39) iff the purely
+                                   √
+vectorial biquaternion V = εE + i µH is a solution of (50).
+   Note that if ε and µ are constant (a homogeneous medium), equation
+(50) turns into a well known (at least since the work of C. Lanczos [35])
+biquaternionic reformulation of the Maxwell system in a vacuum which was
+rediscovered by many researchers (e.g., [18] and comments in [14]).
+Remark 10 Equation (50) can be considered as a generalization of the Vekua
+equation, well known in complex analysis, that describes generalized analytic
+functions [43]. Recently in [37] using the L. Bers approach [7] another gen-
+eralization of the Vekua equation was considered. Most likely some of the
+interesting results discussed in [37] can be obtained for (50) also. Their
+physical meaning would be of great interest.
+
+                                     20
+9.1    Static case and factorization of the Schrödinger op-
+       erator
+When the vectors of the electromagnetic field do not depend on time from
+(46) and (47) we obtain two independent equations
+                                  → −
+                                  −   →      ρ
+                            (D + M ε ) E = − √
+                                               ε
+and
+                                  → −
+                                  −   → √
+                            (D + M µ ) H = µj.
+    Let us consider the sourceless situation, that is we are interested in the
+solutions for the operator D + M α , where the complex quaternion −  →
+                                  →
+                                  −
+                                                                      α repre-
+      −
+      →     −
+            →
+sents ε or µ and has the form
+
+                                 −
+                                 →   grad f
+                                 α =        .
+                                       f
+The scalar function f is different from zero.
+                                              →
+                                              −
+    Note that the study of the operator D + α M practically reduces to that
+                                                             →
+                                                             −
+of D, as shown in [39]. In the case of the operator D + M α (which can be
+called the static Maxwell operator) the situation is quite different.
+    Consider the equation
+
+                           (−∆ + ν) g = 0       in Ω                       (51)
+where ν and g are complex valued functions, and Ω is a domain in R3 . We
+assume that g is twice continuously differentiable.
+
+Theorem 11 [29] Let f be a nonvanishing particular solution of (51). Then
+for any scalar twice continuously differentiable function g the following equal-
+ity holds,
+                            Df          Df
+                   (D + M f )(D − M f )g = (−∆ + ν) g.                      (52)
+
+Remark 12 The factorization (52) was obtained in [5], [6] in a form which
+required a solution of an associated biquaternionic Riccati equation. In [24]
+it was shown that the solution has necessarily the form Df /f with f being a
+solution of (51).
+
+Remark 13 Theorem 11 generalizes theorem 21 from [30].
+
+                                      21
+Remark 14 As g in (52) is a scalar function, the factorization of the Schrödinger
+operator can be written in the following form
+                                  Df
+                        (D + M f )f D(f −1 g) = (−∆ + ν) g,
+
+from which it is obvious that if g is a solution of (51) then the vector F =
+f D(f −1g) is a solution of the equation
+                                       Df
+                             (D + M f )F = 0                  in Ω.                        (53)
+
+The inverse result is given by the next statement where the following notation
+is used
+                   Zx                         Zy                       Zz
+ A[G](x, y, z) =        G1 (ξ, y0, z0 )dξ +        G2 (x, ζ, z0)dζ +        G3 (x, y, η)dη + C
+                   x0                         y0                       z0
+
+
+(C is an arbitrary complex constant).
+
+Theorem 15 [29] Let F be a solution of (53) in a simply connected domain
+Ω. Then g = f A[f −1F] is a solution of (51).
+
+   Moreover, a factorization of the operator div p grad +q is valid also.
+
+Theorem 16 [29] Let u0 be a nonvanishing particular solution of the equa-
+tion
+                 (div p grad +q)u = 0    in Ω ⊂ R3                   (54)
+with p, q and u being complex valued functions, p ∈ C 2 (Ω) and p 6= 0 in Ω.
+Then for any scalar function ϕ ∈ C 2 (Ω) the following equality holds
+                                                         Df             Df
+            (div p grad +q)ϕ = −p1/2 (D + M f )(D − M f )p1/2 ϕ                            (55)
+
+where f = p1/2 u0 .
+
+   Thus, if u is a solution of equation (54) then
+
+                           F = f D(f −1 p1/2 u) = f D(u−1
+                                                       0 u)
+
+is a solution of equation (53) (see remark 14). The inverse result has the
+following form.
+
+                                              22
+Theorem 17 [29] Let F be a solution of equation (53) in a simply connected
+domain Ω, where f = p1/2 u0 and u0 be a nonvanishing particular solution of
+(54). Then
+                             u = u0 A[f −1 F]
+is a solution of (54).
+   Notice that due to the fact that in (55) ϕ is scalar, we can rewrite the
+equality in the form
+                                                     Df        Df
+          (div p grad +q)ϕ = −p1/2 (D + M f )(D −                 CH )p1/2 ϕ.
+                                                                f
+Now, consider the equation
+                                    Df
+                             (D −      CH )W = 0,                               (56)
+                                    f
+where W is an H(C)-valued function. Equation (56) is a direct generalization
+of the main Vekua equation considered in [30]. Moreover, we show that it
+preserves some of its important properties.
+Theorem 18 [29] Let W = W0 + W be a solution of (56). Then W0 is a
+solution of the stationary Schrödinger equation
+                             − ∆W0 + νW0 = 0,                                   (57)
+where ν = ∆f /f . Moreover, the function u = f −1 W0 is a solution of the
+equation
+                          div(f 2 grad u) = 0                        (58)
+and the vector function v = f W is a solution of the equation
+                              rot(f −2 rot v) = 0.                              (59)
+Remark 19 [29] Observe that the functions
+                                    i1                 i2            i3
+                   F0 = f,   F1 =      ,        F2 =      ,   F3 =
+                                    f                  f             f
+give us a generating quartet for the equation (56). They are solutions of (56)
+and obviously any H(C)-valued function W can be represented in the form
+                                       3
+                                       X
+                               W =               ϕj Fj ,
+                                           j=0
+
+
+                                           23
+where ϕj are complex valued functions. It is easy to verify that the function
+W is a solution of (56) iff
+                               3
+                               X
+                                     (Dϕj ) Fj = 0                         (60)
+                               j=0
+
+in a complete analogy with the two-dimensional case. Denote
+
+                        w = ϕ0 + ϕ1 i1 + ϕ2 i2 + ϕ3 i3 .
+
+Then (60) can be written as follows
+                                                     1
+                        D(w + w)f + D(w − w)           =0
+                                                     f
+which is equivalent to the equation
+                                       1 − f2
+                              Dw =            Dw.
+                                       1 + f2
+Remark 20 The results of this section remain valid in the n-dimensional sit-
+uation if instead of quaternions the Clifford algebra Cl0,n (see, e.g.,
+                                                                     P[8], [16])
+                                                                        n
+is considered. The operator D is then introduced as follows D = j=1 ej ∂x∂ j
+where ej are the basic basis elements of the Clifford algebra.
+
+Acknowledgement 21 The authors wish to express their gratitude to CONA-
+CYT for supporting this work via the research project 50424.
+
+
+References
+ [1] Alexidze M A 1991 Fundamental functions in approximate solutions of
+     boundary value problems. Moscow: Nauka (in Russian).
+ [2] Athanasiadis C, Roach G and Stratis I 2003 A time domain analysis of
+     wave motions in chiral materials. Math. Nachr. 250, 3-16.
+ [3] Baylis W E 2004 Electrodynamics: A Modern Geometric Approach.
+     Boston: Birkhäuser.
+ [4] Berezin A V, Kurochkin Yu A and Tolkachev E A 1989 Quaternions in
+     relativistic physics. Minsk: Nauka y Tekhnika (in Russian).
+
+                                        24
+ [5] Bernstein S 1996 Factorization of solutions of the Schrödinger equation
+     In: Proceedings of the symposium Analytical and numerical methods in
+     quaternionic and Clifford analysis, Seiffen.
+
+ [6] Bernstein S and Gürlebeck K 1999 On a higher dimensional Miura trans-
+     form Complex Variables 38 307-19.
+
+ [7] Bers L 1952 Theory of pseudo-analytic functions. New York University.
+
+ [8] Brackx F, Delanghe R and Sommen F 1982 Clifford Analysis. Pitman
+     Publishing, Marshfield, MA.
+
+ [9] Bremermann H 1965 Distributions, Complex Variables, and Fourier
+     Transforms. Addison-Wesley Publ..
+
+[10] Colton D and Kress R 1983 Integral equations methods in scattering
+     theory. N. Y.: John Wiley and Sons.
+
+[11] Derrick W 1984 Complex Analysis and Applications. Wadsworth, Inc..
+
+[12] Doicu A, Eremin Yu and Wriedt Th 2000 Acoustic and electromagnetic
+     scattering analysis. London: Academic Press.
+
+[13] Grudsky S M, Khmelnytskaya K V and Kravchenko V V 2004 On a
+     quaternionic Maxwell equation for the time-dependent electromagnetic
+     field in a chiral medium. Journal of Physics A, v. 37, 16, 4641-4647.
+
+[14] Gsponer A and Hurni J-P 2004 Lanczos’s functional theory of electro-
+     dynamics: commentary on Lanczos’s Ph. D. dissertation, available from
+     www.arxiv org math-ph/0402012.
+
+[15] Gürlebeck K 1986 Hypercomplex factorization of the Helmholtz equa-
+     tion. Zeitschrift für Analysis und ihre Anwendungen, v.5, # 2, 125-131.
+
+[16] Gürlebeck K and Sprössig W 1997 Quaternionic and Clifford Calculus
+     for Physicists and Engineers. John Wiley & Sons.
+
+[17] Gürsey F and Tze H C 1996 On the role of division, Jordan and related
+     algebras in particle physics. Singapore: World Scientific.
+
+[18] Imaeda K 1976 A new formulation of classical electrodynamics. Nuovo
+     Cimento, v. 32 B, # 1, 138-162.
+
+                                     25
+[19] Jancewicz B 1989 Multivectors and Clifford Algebra in Electrodynamics.
+     World Scientific.
+
+[20] Khmelnytskaya K V 2005 Analytic and numerical solution of boundary
+     value problems for electromagnetic fields in chiral media. PhD thesis,
+     National Polytechnic Institute, Mexico (in Spanish).
+
+[21] Khmelnytskaya K V, Kravchenko V V and Oviedo H 2001 Quater-
+     nionic integral representations for electromagnetic fields in chiral media.
+     Telecommunications and Radio Engineering 56, # 4&5, 53-61.
+
+[22] Khmelnytskaya K V, Kravchenko V V and Rabinovich V S 2002 Quater-
+     nionic fundamental solutions for numerical analysis of boundary value
+     problems for the Maxwell equations. Proceedings of the Conference on
+     Computational and Mathematical Methods on Science and Engineering
+     CMMSE-2002 Alicante, Spain, 20-25 Sept. 2002, vol. II, 193-201.
+
+[23] Khmelnytskaya K V, Kravchenko V V and Rabinovich V S 2003 Quater-
+     nionic fundamental solutions for the numerical analysis of electromag-
+     netic scattering problems. Zeitschrift für Analysis und ihre Anwendun-
+     gen, v. 22, No. 1, 147–166.
+
+[24] Kravchenko V G, Kravchenko V V and Williams B D 2001 A quater-
+     nionic generalization of the Riccati differential equation. Kluwer Acad.
+     Publ., “Clifford Analysis and Its Applications”, Ed. by F. Brackx et al.,
+     143-154.
+
+[25] Kravchenko V V 1992 On the relation between holomorphic biquater-
+     nionic functions and time-harmonic electromagnetic fields. Deposited in
+     UkrINTEI, 29.12.1992, #2073 − Uk − 92, 18 pp. (in Russian).
+
+[26] Kravchenko V V 1995 Quaternion-valued integral representations for
+     time-harmonic electromagnetic and spinor fields. Doklady Akademii
+     Nauk, Russia, v. 341, # 5, 603–605; Engl. translation in Russian
+     Academy of Sciences. Doklady Mathematics, v. 51, No. 2, 287-289.
+
+[27] Kravchenko V V 2003 Quaternionic equation for electromagnetic fields
+     in inhomogeneous media. World Scientific, “Progress in Analysis”, v. 1,
+     Eds. H. Begehr, R. Gilbert and M. Wah Wong, 361-366.
+
+
+
+                                      26
+[28] Kravchenko V V 2003 Applied quaternionic analysis Lemgo: Helder-
+     mann Verlag.
+
+[29] Kravchenko V V 2006 On a factorization of second order elliptic opera-
+     tors and applications. Journal of Physics A: Mathematical and General,
+     39, No. 40, 12407-12425.
+
+[30] Kravchenko V V Recent developments in applied pseudoanalytic func-
+     tion theory. In this volume.
+
+[31] Kravchenko V V and Oviedo H 2003 On a quaternionic reformulation
+     of Maxwell’s equations for chiral media and its applications. Zeitschrift
+     für Analysis und ihre Anwendungen, v. 22, No. 3, 569 - 589.
+
+[32] Kravchenko V V and Shapiro M V 1996 Integral representations for spa-
+     tial models of mathematical physics. Harlow: Addison Wesley Longman
+     Ltd., Pitman Res. Notes in Math. Series, v. 351.
+
+[33] Lakhtakia A 1994 Beltrami fields in chiral media. Singapore: World
+     Scientific.
+
+[34] Lakhtakia A, Varadan V K and Varadan V V 1989 Time-harmonic
+     electromagnetic fields in chiral media. Berlin: Springer-Verlag, Lecture
+     Notes in Physics 355.
+
+[35] Lanczos C 1919 Die funktionentheoretischen Beziehungen der
+     Maxwellschen Aethergleichungen. Dissertation, Budapest (available
+     from www.arxiv.org physics/0408079).
+
+[36] Lindell I V, Sihvola A H, Tretyakov S A and Viitanen A J 1994 Elec-
+     tromagnetic Waves in Chiral and Bi-Isotropic Media. Boston-London:
+     Artech House.
+
+[37] Malonek H 1998 Generalizing the (F, G)-derivative in the sense of Bers.
+     Clifford Algebras and Their Application in Mathematical Physics (V.
+     Dietrich et al. eds.), Kluwer Acad. Publ., 247-257.
+
+[38] McIntosh A and Mitrea M 1999 Clifford algebras and Maxwell’s equa-
+     tions in Lipschitz domains. Mathematical Methods in the Applied Sci-
+     ences, v. 22, 1599-1620.
+
+
+                                     27
+[39] Sprössig W 1993 On the treatment of non–linear boundary value prob-
+     lems of a disturbed Dirac equation by hypercomplex methods. Complex
+     Variables, v. 23, 123–130.
+
+[40] Sprössig W 2005 Quaternionic analysis and Maxwell’s equations. Cubo,
+     v. 7, no. 2, 57–67.
+
+[41] Sprössig W 2006 Initial-value and boundary value problems with hyper-
+     complex methods. In: Clifford Analysis and Applications, Sirkka-Liisa
+     Eriksson (editor), Tampere University of Technology, Research Report
+     82.
+
+[42] Tanisli M 2006 Gauge transformation and electromagnetism with bi-
+     quaternions. Europhysics Letters 74 (4), pp. 569-573.
+
+[43] Vekua I N 1959 Generalized analytic functions. Moscow: Nauka (in Rus-
+     sian); English translation Oxford: Pergamon Press 1962.
+
+[44] Vladimirov V S 1984 Equations of mathematical physics. Moscow:
+     Nauka (Russian); Engl. transl. of the first edition: Marcel Dekker 1971.
+
+
+
+
+                                     28
+This figure "fig1.JPG" is available in "JPG" format from:
+
+        http://arXiv.org/ps/0902.3490v1
+

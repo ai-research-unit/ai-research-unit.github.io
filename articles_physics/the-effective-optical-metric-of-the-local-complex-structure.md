@@ -120,7 +120,7 @@ Read further, the conformal factor is a **dilaton** shape: the scene at each poi
 6. **The structural equality.** Gordon's static conformal factor $1/n^2=1/(\epsilon\mu)$ equals the framework's $dt'^2$ coefficient $c^2=1/(\epsilon\mu)$, which is why the agreement needs no extra assumption.
 7. **The length-coordinate form.** In $r'_t$ the interval is $-d{r'_t}^2+d\vec r^2$, with coefficient $1$ and no $c$; the medium appears only in the conversion $t'=r'_t/c$.
 8. **The aperture.** For $n=1.50$, $c=1/n=0.666667$ on the algebraic cone and on the optical cone alike.
-9. **The drag entry.** For $n=1.5$ and $v=0.3c_0$, $1-1/n^2=0.555556$ and $\gamma^2v=1.0989\times0.3=0.329670$, so $(1-1/n^2)\gamma^2v=0.183150$; the imaginary $v_t=i\gamma$ together with $Q_t=i q_t$ makes the interval coefficient $-0.183150$, the printed entry, while the framework's cross term is $0$ identically.
+9. **The drag entry.** For $n=1.5$ and $v=0.3c_0$, $1-1/n^2=0.555556$ and $\cosh^{2}\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}}=1.0989\times0.3=0.329670$, so $(1-1/n^2)\gamma^2v=0.183150$; the imaginary $v_t=i\gamma$ together with $Q_t=i q_t$ makes the interval coefficient $-0.183150$, the printed entry, while the framework's cross term is $0$ identically.
 10. **The sign pattern.** $\epsilon\mu>0$ gives $c^2>0$, one minus and inertia $(3,1)$; $\epsilon\mu<0$ gives $c^2<0$, no minus and inertia $(4,0)$.
 11. **The plasma point.** $\epsilon=1-\omega_p^2/\omega^2=-1$ at $\omega=\omega_p/\sqrt2$, so $c^2=1/(\epsilon\mu)<0$ and $n=1/c$ is imaginary.
 12. **The Wick rotation.** $c=i|c|$ gives $ir'_t=ic\,t'=i(i|c|)t'=-|c|t'$, real: the imaginary time direction has become the real one, and the inertia has changed from $(3,1)$ to $(4,0)$.

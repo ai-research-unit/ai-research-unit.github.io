@@ -72,7 +72,7 @@ The table states what each definition demands and what it gives. The third row i
 |---|---|---|---|---|
 | Quotient | $dF=\digamma_{\mathrm{jcb}}\,d\tilde Z$, one-sided | yes | yes, and it must exist | affine maps only |
 | Operator | $\tilde\nabla_\Phi F=0$ | yes | no | a complex vector space, infinite-dimensional |
-| Two-sided | $dF=L\,dZ\,R$ | no | no | the eikonal's class, one twistor coordinate, with the four components sharing $L$ and $R$ |
+| Two-sided | $dF=L\,dZ\,R$ | no | no | the eikonal's class, one projective coordinate, with the four components sharing $L$ and $R$ |
 
 The three are not three conventions for one object. The first is empty beyond the affine maps, and the interesting comparison is between the second and the third.
 
@@ -211,7 +211,7 @@ $$
 
 The quantity $\lvert\Box_\Phi\Sigma\rvert$ vanishes only where $\upsilon v=wp$, a codimension-one locus and not the domain. Checked at 20 random complex points: the eikonal held to $6\times10^{-14}$, the finite-difference floor, and the smallest value of $\lvert\Box_\Phi\Sigma\rvert$ was $0.64$.
 
-*The class the programme actually uses satisfies both.* The reason is that the rank-one factor is not an arbitrary pair of spinors but the twistor spinor itself. Write $\kappa_0=wG+\upsilon$ and $\kappa_1=vG+p$, let $\Pi_1=\partial\Pi/\partial\kappa_0$ and $\Pi_2=\partial\Pi/\partial\kappa_1$, and differentiate $\Pi(G,\kappa_0,\kappa_1)=0$ in each coordinate, with $\partial\Pi/\partial\upsilon=\Pi_1$, $\partial\Pi/\partial w=G\Pi_1$, $\partial\Pi/\partial p=\Pi_2$ and $\partial\Pi/\partial v=G\Pi_2$. The four derivatives of $G$ come out in closed form, and the ratio within each pair gives the two first-order relations
+*The class the programme actually uses satisfies both.* The reason is that the rank-one factor is not an arbitrary pair of spinors but the principal spinor of the frame itself. Write $\kappa_0=wG+\upsilon$ and $\kappa_1=vG+p$, let $\Pi_1=\partial\Pi/\partial\kappa_0$ and $\Pi_2=\partial\Pi/\partial\kappa_1$, and differentiate $\Pi(G,\kappa_0,\kappa_1)=0$ in each coordinate, with $\partial\Pi/\partial\upsilon=\Pi_1$, $\partial\Pi/\partial w=G\Pi_1$, $\partial\Pi/\partial p=\Pi_2$ and $\partial\Pi/\partial v=G\Pi_2$. The four derivatives of $G$ come out in closed form, and the ratio within each pair gives the two first-order relations
 
 $$
 \frac{\partial G}{\partial w}=G\,\frac{\partial G}{\partial\upsilon},\qquad \frac{\partial G}{\partial v}=G\,\frac{\partial G}{\partial p} ,
@@ -219,7 +219,7 @@ $$
 
 identically in $\Pi$; the general solution carries the four relations and the reason no numerical error enters them.
 
-For $\Sigma=G$, these are the rows of the condition $\mathsf D\Sigma=\digamma_{\mathrm{map}}Ξ_{\mathrm{wfn}}$ with the right factor the spinor $(1,G)$ and the left factor $\digamma_{\mathrm{map}}=(\partial G/\partial\upsilon,\partial G/\partial p)$: the right semi-derivative of a twistor-generated solution is the twistor spinor in the frame group $Ξ_{\mathrm{wfn},0}=1$. Multiplying the first by $\partial G/\partial p$ and the second by $\partial G/\partial\upsilon$ gives the eikonal; subtracting their cross-derivatives gives
+For $\Sigma=G$, these are the rows of the condition $\mathsf D\Sigma=\digamma_{\mathrm{map}}Ξ_{\mathrm{wfn}}$ with the right factor the spinor $(1,G)$ and the left factor $\digamma_{\mathrm{map}}=(\partial G/\partial\upsilon,\partial G/\partial p)$: the right semi-derivative of a generated solution is the principal spinor in the frame group $Ξ_{\mathrm{wfn},0}=1$. Multiplying the first by $\partial G/\partial p$ and the second by $\partial G/\partial\upsilon$ gives the eikonal; subtracting their cross-derivatives gives
 
 $$
 0=\frac{\partial}{\partial w}\left(\frac{\partial G}{\partial v}-G\frac{\partial G}{\partial p}\right)-\frac{\partial}{\partial v}\left(\frac{\partial G}{\partial w}-G\frac{\partial G}{\partial\upsilon}\right)
@@ -238,7 +238,7 @@ The consequence is worth stating plainly, because it cuts against the obvious re
 
 ## The General Solution
 
-### The Reduction to One Twistor Coordinate
+### The Reduction to One Projective Coordinate
 
 The rank-one criterion can be solved rather than merely imposed, and the solution is algebraic. The construction takes two steps, with two remarks after them.
 
@@ -268,7 +268,7 @@ so that $\partial G/\partial w=G\,\partial G/\partial\upsilon$ and $\partial G/\
 
 **The count.** The arbitrary datum is the function $\Pi$ of three arguments, and the composed $f$ adds no freedom, since it is one function of one argument. That is the count a single first-order equation in four variables requires, which is the reason the construction is a reduction of the eikonal rather than a family of special solutions inside it.
 
-The three arguments of $\Pi$ are the independent components of a projective twistor in the affine frame group $Ξ_{\mathrm{wfn},0}=1$: with $\pi=(1,G)$ the two components $\kappa_0,\kappa_1$ are those of $\omega=Z\pi$, so the pair $(\omega,\pi)$ obeys the Klein–Penrose incidence relation and $\Pi=0$ is an equation on a twistor. *Twistor Theory and Biquaternions* writes the same relation as $\omega=i\,x\pi$, the factor $i$ being the corpus's rescaling of the vector coordinates; the reading of $G$ as a projective spinor ratio is there as well and is not repeated.
+The three arguments of $\Pi$ are the independent components of the projective pair in the affine frame group $Ξ_{\mathrm{wfn},0}=1$: with $\pi=(1,G)$ the two components $\kappa_0,\kappa_1$ are those of $\omega=Z\pi$, so the pair $(\omega,\pi)$ obeys the Klein–Penrose incidence relation and $\Pi=0$ is an equation on the pair. Written out, the incidence is $\omega=i\,X\pi$: $X$ is the element of the algebra at which the pair is incident, $\pi$ a spinor of one chirality, $\omega$ the second slot of $Z$, and the factor $i$ is the corpus's rescaling of the vector coordinates. In a general frame the same relation reads $\tau=Z\zeta$, a multiplication that needs no incidence convention, and $G=\zeta_{1}/\zeta_{0}$ is the projective spinor ratio the incidence uses.
 
 ### What the Class Contains
 
@@ -284,7 +284,7 @@ The class is large in one direction and narrow in another, and the difference is
 | a component of $Z^2$, $\upsilon^2+wp$ | no | $\det\mathsf D\Sigma=-wp$ |
 | $F=A^2$ with $A=Q_t+\vec e_xQ_x$ | no | the scalar component has $\det\mathsf D\Sigma=z_0^2-z_1^2$ |
 
-Of the three non-examples, one is checked and two are immediate. The component $\upsilon^2+wp$ of $Z^2$ was checked on 100 random points against the closed form $-wp$, with a largest residual of $1.4\times10^{-9}$; the determinant of $\upsilon v$ is $\upsilon v$ by inspection; and the determinant $z_0^2-z_1^2$ of the single-plane witness vanishes exactly on the two planes $z_0=\pm z_1$. The four coordinate entries need no check, their gradients being constant. The class is not closed under multiplication: the product of two functions of $G$ is a function of $G$ and stays in, but the product $\upsilon v$ of two coordinate entries from different rows does not. What the class contains is an arbitrary function of three twistor arguments, carrying a coordinate that solves an algebraic equation — not a ring of functions.
+Of the three non-examples, one is checked and two are immediate. The component $\upsilon^2+wp$ of $Z^2$ was checked on 100 random points against the closed form $-wp$, with a largest residual of $1.4\times10^{-9}$; the determinant of $\upsilon v$ is $\upsilon v$ by inspection; and the determinant $z_0^2-z_1^2$ of the single-plane witness vanishes exactly on the two planes $z_0=\pm z_1$. The four coordinate entries need no check, their gradients being constant. The class is not closed under multiplication: the product of two functions of $G$ is a function of $G$ and stays in, but the product $\upsilon v$ of two coordinate entries from different rows does not. What the class contains is an arbitrary function of three projective arguments, carrying a coordinate that solves an algebraic equation — not a ring of functions.
 
 ## The Linear Sector
 
@@ -296,7 +296,7 @@ The word linear is used of three different objects in this neighbourhood, and th
 
 **A linear equation.** The corpus's condition $\tilde\nabla_\Phi F=0$ is linear in $F$ with constant coefficients, and its solution space is infinite-dimensional. This is the object the phrase refers to in this article.
 
-**A linearisation.** Linearising the eikonal about one of its solutions gives $2\langle\nabla\Sigma,\tilde\nabla_\Phi\delta\Sigma\rangle=0$, the polar form of the quadratic form taken between the gradient of the solution and the gradient of the perturbation. It is first order with **variable** coefficients, the coefficients being the gradient of the solution, and it is the transport equation along the rays. This is neither of the other two. It has the degree of the corpus's condition and none of its constancy, and it is not the wave equation, which is second order; on the two-sided class the wave equation comes from the twistor constraint rather than from a linearisation, as §*What the Eikonal Is Not* shows.
+**A linearisation.** Linearising the eikonal about one of its solutions gives $2\langle\nabla\Sigma,\tilde\nabla_\Phi\delta\Sigma\rangle=0$, the polar form of the quadratic form taken between the gradient of the solution and the gradient of the perturbation. It is first order with **variable** coefficients, the coefficients being the gradient of the solution, and it is the transport equation along the rays. This is neither of the other two. It has the degree of the corpus's condition and none of its constancy, and it is not the wave equation, which is second order; on the two-sided class the wave equation comes from the algebraic constraint rather than from a linearisation, as §*What the Eikonal Is Not* shows.
 
 The three are separated once and for all by that list: constants in the multipliers, constant coefficients in the equation, and constant coefficients nowhere.
 
@@ -312,7 +312,7 @@ Set the two conditions side by side. The comparison is a table of counts, and th
 | Degree in the first derivatives | one | two |
 | Characteristic set | $N(\zeta)=0$ | $N(\tilde\nabla_\Phi\Sigma)=0$ |
 | Linear in $F$ | yes | no |
-| Solutions obey a linear equation | that equation | yes, $\Box_\Phi\Sigma=0$ on the twistor class |
+| Solutions obey a linear equation | that equation | yes, $\Box_\Phi\Sigma=0$ on the generated class |
 | Solution set | a complex vector space | not a vector space |
 
 The rows that agree are the ones that matter, and three of them agree. The count agrees because the operator equation is four complex equations, one per component of the value, and the two-sided condition is four complex equations, one per component as well. The characteristic set agrees because the determinant of the symbol matrix is the norm, which is the same quadratic form the eikonal imposes on the gradient. And the linearity survives in a weaker but real form: the programme's solutions satisfy the wave equation as well as the eikonal, so the two conditions differ in degree rather than in linearity. Two first-order conditions with the same count of equations, the same cone and a common harmonic sector are as close as two different equations of this kind can be.
@@ -339,7 +339,7 @@ The corpus differentiates by an operator, $\tilde\nabla_\Phi F=0$. The alternati
 
 The two conditions have the same number of complex equations, four, and the same characteristic cone, the zero-divisor cone, since the determinant of the symbol matrix of $\tilde\nabla_\Phi$ is the norm. They differ in degree: one is linear in the first derivatives and one is quadratic. Neither contains the other, and the identity $\tilde Z$ and the single-plane holomorphic function $A^2$ are the two witnesses.
 
-The eikonal is scale covariant componentwise, conformally invariant without a weight, and not additive; its solutions are generated, on the programme's account, by an arbitrary function of three twistor arguments, with the coordinate resolved from an implicit equation and an arbitrary holomorphic function of it composed on the outside; its branch set is the locus $\Delta_\Phi=0$. The solution class the programme actually constructs satisfies $\Box_\Phi\Sigma=0$ as well, because the rank-one factor is the twistor spinor and the two first-order relations that the algebraic constraint imposes multiply to the eikonal and cross-differentiate to the wave equation. The failure of additivity is therefore what a quadratic condition costs, and it is the only thing it costs: the linear space survives, and the nonlinearity is inert on the class.
+The eikonal is scale covariant componentwise, conformally invariant without a weight, and not additive; its solutions are generated, on the programme's account, by an arbitrary function of three projective arguments, with the coordinate resolved from an implicit equation and an arbitrary holomorphic function of it composed on the outside; its branch set is the locus $\Delta_\Phi=0$. The solution class the programme actually constructs satisfies $\Box_\Phi\Sigma=0$ as well, because the rank-one factor is the principal spinor and the two first-order relations that the algebraic constraint imposes multiply to the eikonal and cross-differentiate to the wave equation. The failure of additivity is therefore what a quadratic condition costs, and it is the only thing it costs: the linear space survives, and the nonlinearity is inert on the class.
 
 ## Summary of Notation
 
@@ -357,7 +357,7 @@ The eikonal is scale covariant componentwise, conformally invariant without a we
 | $\Box_\Phi$ | The d'Alembertian, $\sum_\mu\partial^2/\partial Q_\mu^2$ |
 | $N(\tilde Q)$ | The biquaternion norm $\sum_\mu Q_\mu^2$, the determinant of $\mathsf M_2(\tilde Q)$ |
 | $\langle g_1,g_2\rangle$ | The polar form $\sum_\mu g_{1\mu}g_{2\mu}$ of the norm |
-| $\Pi$, $G$, $\kappa_0$, $\kappa_1$ | The generating function, the projective coordinate and the two twistor components |
+| $\Pi$, $G$, $\kappa_0$, $\kappa_1$ | The generating function, the projective coordinate and the two projective components |
 | $\Delta_\Phi$ | The derivative $\Pi_G+w\Pi_1+v\Pi_2$ of the composite $\Pi(G,wG+\upsilon,vG+p)$ |
 | $A$ | The single-plane variable $Q_t+\vec e_xQ_x$ |
 
@@ -371,6 +371,5 @@ The eikonal is scale covariant componentwise, conformally invariant without a we
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the cone as a topological object and its Lorentzian slices.
 - [Remarkable Subspaces and the Analysis](remarkable-subspaces-and-the-analysis.html), for the restriction of the operator to each real form and the elliptic and hyperbolic cases.
 - [The Differentiable Field: One Primary Equation and the Linear Sector of the Biquaternion Universe](../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-sector.html), the companion article, for the reading of the two-sided condition as a field equation.
-- [Twistor Theory and Biquaternions](../articles_physics/twistor-theory-and-biquaternions.html), for the incidence relation $\omega=i\,x\pi$ and the reading of $G$ as a projective spinor ratio.
 - [The Algebrodynamical Programme: Nonlinear Cauchy–Riemann Conditions, Self-Quantized Charge, and Induced Causal Geometry](../articles_physics/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry.html), for the source in which the two-sided condition is developed as a physical programme.
 - G. Scheffers, "Verallgemeinerung der Grundlagen der gewöhnlichen komplexen Funktionen", *Berichte der Sächsischen Akademie der Wissenschaften* **45** (1893), for the invariant-differential definition of differentiability over an algebra and its one-sided form.

@@ -296,7 +296,7 @@ No experiment separates the two formulations. What separates them is the origin 
 | $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The field, in its word |
 | $\varrho$, $\rho_{\mathrm{num}}=\varrho^{2}$ | Scale; proper density |
 | $\theta_{\mathrm{pha}}$ | Angle of the word; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ |
-| $\theta_{\mathrm{bst}}$, $\vec u_{\mathrm b}$ | Rapidity and unit axis of the boost |
+| $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | Rapidity and unit axis of the boost |
 | $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | Angle and unit axis of the rotor |
 | $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive boost factor |
 | $\tilde u_{\mathrm r}$ | Real unit rotor factor |

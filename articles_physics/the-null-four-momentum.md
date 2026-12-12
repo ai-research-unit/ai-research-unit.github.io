@@ -35,10 +35,10 @@ The distinction between the first list and the second is the distinction between
 The four-momentum of a particle of rest mass $m$ and velocity $\vec v$ is the element of the material sector $\mathbb{B}_{\Phi}$
 
 $$
-\tilde{P}_{\Phi} \;=\; m\tilde{V}_{\Phi} \;=\; \gamma m\left(i\,e_t + \vec v\right) \;=\; i\,E\,e_t + \vec p_\Phi,
+\tilde{P}_{\Phi} \;=\; m\tilde{V}_{\Phi} \;=\; m\left(i\,\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\right) \;=\; i\,E\,e_t + \vec p_\Phi,
 $$
 
-with $\gamma = (1-\vec v^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$, $\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$, $E=\gamma m=m\cosh\theta_{\mathrm{rap}}$ the relativistic energy and $\vec p=\gamma m\vec v=m\sinh\theta_{\mathrm{rap}}\,\vec u_p$ the three-momentum. The null case is $m=0$, where $E=\lvert\vec p\rvert$ at every finite angle and the angle survives only in the direction of $\vec p$; equivalently the massless mode sits at $\theta_{\mathrm{rap}}=\infty$, the edge of the range rather than a point inside it. The scalar part of $\tilde{P}_{\Phi}$ is purely imaginary and the vector part is real, which is exactly the defining shape of the material sector; the same holds for the four-velocity $\tilde{V}_{\Phi}$. The four-velocity is the four-momentum divided by one number, $m$, and that single number is where the mass enters.
+with $\gamma = (1-\vec v^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$, $\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}$, $E=m\cosh\theta_{\mathrm{rap}}=m\cosh\theta_{\mathrm{rap}}$ the relativistic energy and $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}=m\sinh\theta_{\mathrm{rap}}\,\vec u_p$ the three-momentum. The null case is $m=0$, where $E=\lvert\vec p\rvert$ at every finite angle and the angle survives only in the direction of $\vec p$; equivalently the massless mode sits at $\theta_{\mathrm{rap}}=\infty$, the edge of the range rather than a point inside it. The scalar part of $\tilde{P}_{\Phi}$ is purely imaginary and the vector part is real, which is exactly the defining shape of the material sector; the same holds for the four-velocity $\tilde{V}_{\Phi}$. The four-velocity is the four-momentum divided by one number, $m$, and that single number is where the mass enters.
 
 ### The norm is the shell
 
@@ -236,7 +236,7 @@ The cone does not derive masslessness. The mass enters as a single free real sca
 | $\mathbb{B}_{\Psi} = \mathrm{span}_\mathbb{R}\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$ | Informational (Hermitian) sector |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material coordinate; $\langle\tilde R_\Phi\rangle_{\natural}=-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
 | $\langle\tilde R_\Phi\rangle_{\natural}=0$ | The light cone; the material part of the zero-divisor set $\mathcal{Z}$ |
-| $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iEe_t+\vec p_\Phi$ | Four-momentum, in $\mathbb{B}_{\Phi}$; $E=\gamma m$, $\vec p=\gamma m\vec v$ |
+| $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iEe_t+\vec p_\Phi$ | Four-momentum, in $\mathbb{B}_{\Phi}$; $E=m\cosh\theta_{\mathrm{rap}}$, $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ |
 | $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ | Four-velocity, in $\mathbb{B}_{\Phi}$; $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ |
 | $\langle\tilde{P}_{\Phi}\rangle_{\natural}=-E^2+\vec p_\Phi^2=-m^2$ | Mass shell as a norm condition |
 | $m^2=-\langle\tilde{P}_{\Phi}\rangle_{\natural}$ | Mass as the value of the invariant |

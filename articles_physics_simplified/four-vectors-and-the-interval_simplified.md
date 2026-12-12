@@ -68,7 +68,7 @@ For $\tilde U\in\mathbb{B}$ with $N(\tilde U)=1$ the map $\Lambda_{\tilde U}(\ti
 The unit group is the double cover: $\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO^{+}(1,3)$ and $\mathbb{B}^{\times}_{1}\cong\mathrm{Spin}(1,3)$, the map two-to-one, the kernel being the centre $\{\pm e_t\}$ — the statement that a rotor and its negative are the same frame. Every unit factors as a boost and a rotation,
 
 $$
-\tilde U=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},\qquad \tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b},\qquad \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
+\tilde U=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},\qquad \tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},\qquad \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
 
 with the boost factor on the left because the two do not commute in general; the boost factor is Hermitian and informational, the rotation factor real and in the quaternion layer. Rotations are inside the sector — $\tilde u_{\mathrm r}$ is a material element of unit norm and its congruence rotates the spatial block and fixes the temporal coordinate — and boosts are not: a sector closed under its own invertibles would generate only rotations.
@@ -92,7 +92,7 @@ the two light-cone frequencies; for a massive momentum they are $f_{\mathrm{dop}
 | four-vector | element | components | norm $N$ | reading of the norm |
 | --- | --- | --- | --- | --- |
 | four-position | $\tilde R=ir'_te_t+\vec r$ | $(r'_t,r_x,r_y,r_z)$ | $-r_t'^{2}+\lvert\vec r\rvert^{2}$ | the squared interval |
-| four-velocity | $\tilde V_\Phi=i\gamma e_t+\gamma\vec v$ | $(\gamma,\gamma\vec v)$ | $-1$ | the normalisation |
+| four-velocity | $\tilde V_\Phi=i\gamma e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ | $(\gamma,\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}})$ | $-1$ | the normalisation |
 | four-momentum | $\tilde P_\Phi=iEe_t+\vec p$ | $(E,\vec p)$ | $-m^{2}$ | the mass shell |
 | four-wavevector | $\tilde\Upsilon_\Phi=i\omega e_t+2\pi\vec\nu_\Phi$ | $(\omega,\vec\nu_\Phi)$ | $0$ for light | the dispersion relation |
 | four-potential | $\tilde A_\Phi=ia'_te_t+\vec A$ | $(a'_t,\vec A)$ | representative-dependent | not an invariant |

@@ -136,10 +136,10 @@ The decay is kinematically allowed if and only if $M\ge m_1+m_2$: at $M=m_1+m_2$
 For a parent moving in the laboratory with velocity $\vec V$, the daughter four-momenta follow from their rest-frame values by $\tilde{P}_{\Phi,a}=\tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\mathrm{CM}}\tilde U_{\Psi,\mathrm b}^{*}$, where $\tilde U_{\Psi,\mathrm b}$ is the *inverse* of the rotor carrying the lab to the parent rest frame — the quaternion conjugate of $\tilde U_{\mathrm{CM}}$ —
 
 $$
-\tilde U_{\Psi,\mathrm b}=\tilde U_{\mathrm{CM}}^{\natural}=\cosh\frac{\theta_{\mathrm{bst}}}{2}-i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_V,\qquad \tanh\theta_{\mathrm{bst}}=V,
+\tilde U_{\Psi,\mathrm b}=\tilde U_{\mathrm{CM}}^{\natural}=\cosh\frac{\theta_{\mathrm{rap}}}{2}-i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_V,\qquad \tanh\theta_{\mathrm{rap}}=V,
 $$
 
-the sign of the vector part being opposite to the lab-to-rest rotor and holding the direction alone; a pure boost rotor is Hermitian, so $\tilde U_{\Psi,\mathrm b}\tilde{P}\tilde U_{\Psi,\mathrm b}^{*}$ and $\tilde U_{\Psi,\mathrm b}^{*}\tilde{P}\tilde U_{\Psi,\mathrm b}$ are the same expression, and the quaternion conjugate is not the Hermitian conjugate for a boost. In components this is the standard transformation, $E_a=\gamma(E_a^{*}+\vec V\cdot\vec p_a^{*})$ with $\gamma=\cosh\theta_{\mathrm{bst}}$, so with $\cos\theta_a^{*}$ the angle between $\vec V$ and $\vec p_a^{*}$,
+the sign of the vector part being opposite to the lab-to-rest rotor and holding the direction alone; a pure boost rotor is Hermitian, so $\tilde U_{\Psi,\mathrm b}\tilde{P}\tilde U_{\Psi,\mathrm b}^{*}$ and $\tilde U_{\Psi,\mathrm b}^{*}\tilde{P}\tilde U_{\Psi,\mathrm b}$ are the same expression, and the quaternion conjugate is not the Hermitian conjugate for a boost. In components this is the standard transformation, $E_a=\gamma(E_a^{*}+\vec V\cdot\vec p_a^{*})$ with $\gamma=\cosh\theta_{\mathrm{rap}}$, so with $\cos\theta_a^{*}$ the angle between $\vec V$ and $\vec p_a^{*}$,
 
 $$
 E_a=\gamma E_a^{*}\Bigl(1+Vv_a^{*}\cos\theta_a^{*}\Bigr),

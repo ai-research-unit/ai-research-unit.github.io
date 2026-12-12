@@ -13,7 +13,7 @@ the mass $\mu_{\Xi}$?
 **The answer.**
 
 $$
-\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }1/\mu_{\Xi},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}\ \text{holds identically sixteen times.}\;}
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }1/\mu_{\Xi},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\sinh\theta_{\mathrm{rap}})=\operatorname{csch}\theta_{\mathrm{rap}}\ \text{holds identically sixteen times.}\;}
 $$
 
 **The claim.** The deletion does not remove the corner's subject. Every one of the sixteen components keeps a
@@ -78,7 +78,7 @@ $$
 The fifteen share the first, the trace has the second. The corner's output is therefore a function on the
 sixteen with two values, and the function's two values are the corner's two numbers.
 
-**The parent's two identities.** On each block the identity $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=m/p=1/(\gamma\beta)$
+**The parent's two identities.** On each block the identity $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=m/p=1/(\sinh\theta_{\mathrm{rap}})$
 holds, with the block's own $m$. So the corner prints the identity twice, once per mass, and the ratio between
 the two printings is the parent's mass ratio.
 
@@ -113,7 +113,7 @@ fifteen-block number, now the number for all sixteen.
 | distinct masses among the sixteen | two | one |
 | distinct Compton wavelengths | two | one |
 | times the corner prints its number | twice | sixteen times |
-| times the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ holds | twice | sixteen times |
+| times the identity $\varepsilon_{\mathrm{ad}}=1/(\sinh\theta_{\mathrm{rap}})$ holds | twice | sixteen times |
 | what the output is a function of | the block | nothing: it is a constant |
 
 **Why "sixteen times" is the right description and not "once".** The corner is a statement about components. It
@@ -148,7 +148,7 @@ printed nothing are different, and this article's subject is the first.
 
 ## What the Corner Still Measures
 
-**The identity.** On every component, $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=m/p=1/(\gamma\beta)$ holds. The
+**The identity.** On every component, $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=m/p=1/(\sinh\theta_{\mathrm{rap}})$ holds. The
 identity is not weakened by the degeneracy: it is the same identity, evaluated at the same mass, sixteen times.
 So the corner still ties the adiabatic expansion to a velocity statement, and it still prints another corner's
 number. In the parameter the identity is $\varepsilon_{\mathrm{ad}}=\operatorname{csch}\theta_{\mathrm{rap}}$ on every component: one angle, sixteen times, and the small-$\varepsilon_{\mathrm{ad}}$ corner is $\theta_{\mathrm{rap}}\to\infty$.

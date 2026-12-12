@@ -342,9 +342,9 @@ which is the total kinetic energy of the daughters in the parent rest frame, spl
 If the parent is moving in the laboratory frame with velocity $\vec V$, the daughter four-momenta are obtained from their rest-frame values by the Hermitian pair $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\mathrm{CM}}\tilde U_{\Psi,\mathrm b}^{*}$, where $\tilde U_{\Psi,\mathrm b}$ is the **inverse** of the rotor that carries the laboratory frame to the parent rest frame — the quaternion conjugate of $\tilde U_{\mathrm{CM}}$ of the preceding section. The middle factor is the four-momentum in the parent rest frame; it carries no star, since the star on the right factor is the conjugation that makes the two-sided operator:
 
 $$
-\tilde U_{\Psi,\mathrm b} = \tilde U^{\natural}_{\mathrm{CM}} = \cosh\frac{\theta_{\mathrm{bst}}}{2} - i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_V,
+\tilde U_{\Psi,\mathrm b} = \tilde U^{\natural}_{\mathrm{CM}} = \cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_V,
 \qquad
-\tanh\theta_{\mathrm{bst}} = V,
+\tanh\theta_{\mathrm{rap}} = V,
 $$
 
 the sign of the vector part being opposite to that of the lab-to-rest rotor. The direction resides in that sign alone, and cannot be reversed by transposing the conjugation: a pure boost rotor is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, so $\tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\mathrm{CM}}\tilde U_{\Psi,\mathrm b}^{*}$ and $\tilde U_{\Psi,\mathrm b}^{*}\tilde{P}_{\Phi,a,\mathrm{CM}}\tilde U_{\Psi,\mathrm b}$ are the same expression. Note also that the quaternion conjugate is *not* the Hermitian conjugate here, since $\tilde U^{\natural}_{\mathrm{CM}} \neq \tilde U_{\mathrm{CM}}^{*}$ for a pure boost.

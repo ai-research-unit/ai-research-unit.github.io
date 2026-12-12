@@ -19,7 +19,7 @@ The findings are stated in advance.
 4. Latitude and entropy are visible to it; the boost that connects two observers is not.
 5. A boost scales the round metric of the pure-state sphere by a point-dependent factor and preserves every angle, verified to $1.2\times10^{-6}$ on a finite-difference probe that is limited by the probe.
 
-The notation is that of the foundational articles. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}$ real and $r=\lvert\vec s_{\Psi}\rvert<1$; the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; the star is the anti-involution fixing $\mathbb{B}_{\Psi}$; the scalar part is $\mathrm{Sc}\tilde Q$, and the trace of the $2\times2$ image is twice it. The rapidity is $\theta_{\mathrm{bst}}$, the boost rotor is $\tilde U_{\mathrm b}=\cosh(\theta_{\mathrm{bst}}/2)e_t+i\sinh(\theta_{\mathrm{bst}}/2)\vec u$ and the rotation rotor is $\tilde U_{\mathrm r}=\cos(\theta/2)e_t+\sin(\theta/2)\vec u$, both of unit norm. The Bures distance is the angle convention $d_{B}=\arccos F$, with $F$ the fidelity, so that two pure states at Bloch angle $\xi_{\mathrm{pot}}$ are at $d_{B}=\xi_{\mathrm{pot}}/2$.
+The notation is that of the foundational articles. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}$ real and $r=\lvert\vec s_{\Psi}\rvert<1$; the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; the star is the anti-involution fixing $\mathbb{B}_{\Psi}$; the scalar part is $\mathrm{Sc}\tilde Q$, and the trace of the $2\times2$ image is twice it. The rapidity is $\theta_{\mathrm{rap}}$, the boost rotor is $\tilde U_{\mathrm b}=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ and the rotation rotor is $\tilde U_{\mathrm r}=\cos(\theta/2)e_t+\sin(\theta/2)\vec u$, both of unit norm. The Bures distance is the angle convention $d_{B}=\arccos F$, with $F$ the fidelity, so that two pure states at Bloch angle $\xi_{\mathrm{pot}}$ are at $d_{B}=\xi_{\mathrm{pot}}/2$.
 
 The hemisphere is not re-derived here. *The Fubini–Study Geometry and the Biquaternion Norm* proves that the Bures ball is the northern hemisphere of a round three-sphere of radius $\tfrac12$, with the maximally mixed state at the pole, the pure states on the equator and the latitude equal to the purity. This article takes that picture as a coordinate system and asks what the group does inside it.
 
@@ -213,7 +213,7 @@ What survives is the conformal class of the boundary. A boost scales the round m
 | $F$ | the fidelity, $\cos d_{B}$ |
 | $\tilde L$ | the boost factor of the polar split, Hermitian of unit norm |
 | $\tilde R$ | the rotation factor, real of unit norm |
-| $\theta_{\mathrm{bst}}$ | the rapidity of a boost |
+| $\theta_{\mathrm{rap}}$ | the rapidity of a boost |
 | $2\,\mathrm{Sc}$ | the doubled scalar part; the trace of the $2\times2$ image |
 | $S_{\mathrm{lin}}$ | the linear entropy $\tfrac12(1-r^{2})$ |
 

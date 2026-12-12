@@ -224,24 +224,26 @@ The 2007 forms above assume that the charge–current of a field is conserved. T
 **The transformation law is the corpus's rotor.** The programme builds its Lorentz transformation from the biquaternion
 
 $$
-U = \cosh\theta_{\mathrm{bst}} + i\sinh\theta_{\mathrm{bst}}\,\vec u,
+U = \cosh\theta_{\mathrm{rap}} + i\sinh\theta_{\mathrm{rap}}\,\vec u,
 \qquad
 \|\vec u\| = 1,
 \qquad
 U\bar{U} = 1,
 $$
 
-and its own formula for the power–force biquaternion is written with the *doubled* angle, $\mathrm{ch}\,2\theta_{\mathrm{bst}}$ and $\mathrm{sh}\,2\theta_{\mathrm{bst}}$. The consistent interpretation is therefore that $\theta_{\mathrm{bst}}$ is the **half-rapidity**, the four-vector rapidity being $\theta_{\mathrm{rap}}=2\theta_{\mathrm{bst}}=\operatorname{artanh}v$,
+and its own formula for the power–force biquaternion is written with the *doubled* angle. That angle is the source's own letter, written $\theta_{\mathrm{src}}$ here, and it is half the rapidity,
 
 $$
-\cosh 2\theta_{\mathrm{bst}} = \gamma = \frac{1}{\sqrt{1-v^2}},
+\cosh\theta_{\mathrm{rap}} = \gamma = \frac{1}{\sqrt{1-v^2}},
 \qquad
-\sinh 2\theta_{\mathrm{bst}} = \gamma v,
+\sinh\theta_{\mathrm{rap}} = \sinh\theta_{\mathrm{rap}},
 \qquad
-\theta_{\mathrm{bst}} = \tfrac12\,\mathrm{artanh}\,v,
+\theta_{\mathrm{src}} = \tfrac12\,\operatorname{artanh}v,
+\qquad
+\theta_{\mathrm{rap}} = 2\theta_{\mathrm{src}} = \operatorname{artanh}v,
 $$
 
-so that $U$ is exactly the corpus's boost rotor $\tilde{U} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$ with $\theta_{\mathrm{bst}}$ the rapidity. Read as a full rapidity the transformations do not reproduce the standard boost; read as a half-rapidity they do. Since the rotor is Hermitian, $U^\dagger = U$, so the model's transformation is the corpus's conjugation
+so that $U$ is the corpus's boost rotor $\tilde{U} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$ with $\theta_{\mathrm{rap}}$ the rapidity, and the paper's doubling is the half-angle of that rotor read without its factor of two. Read as a full rapidity the transformations do not reproduce the standard boost; read as a half-rapidity they do. Since the rotor is Hermitian, $U^\dagger = U$, so the model's transformation is the corpus's conjugation
 
 $$
 \tilde{Q}_2 = \tilde{U}\,\tilde{Q}\,\tilde{U}^{*},
@@ -263,7 +265,7 @@ M_2 = \gamma\left(M - v\,\vec u\cdot\vec F\right),
 \vec F_2 = \vec F_{\perp} + \gamma\left(\vec F_{\parallel} - vM\,\vec u\right),
 $$
 
-So the model's covariance is not a new law requiring a new proof: it is the corpus's rotor action, and the paper's own intermediate display agrees with it term for term. Its final display of $M_2$ prints $+\gamma v\,\vec u\cdot\vec F$, which contradicts both that intermediate line and its own $\vec F_2$ line, since $(M,\vec F)$ transforms as a four-vector only with the relative minus; the corpus takes the sign that closes.
+So the model's covariance is not a new law requiring a new proof: it is the corpus's rotor action, and the paper's own intermediate display agrees with it term for term. Its final display of $M_2$ prints $+\sinh\theta_{\mathrm{rap}}\,\vec u\cdot\vec F$, which contradicts both that intermediate line and its own $\vec F_2$ line, since $(M,\vec F)$ transforms as a four-vector only with the relative minus; the corpus takes the sign that closes.
 
 **Slips in the source, recorded so that a reader returning to it is not misled.** The transformation lemma is correct as printed and needs no repair, and the reversal of the sign of $\tilde J_{\Phi,\mathrm{eg}}$ between the two papers is a convention, not a contradiction. What does not close is the component split of the force, treated in the companion article on the density force, where the source's second half is short by one factor of $c$ in one term; and the printed $M_2$ just noted. The paper's rewrite of the second law as the divergence of a stress pseudotensor, recorded below, inherits the same component line and does not reproduce it term for term either. None of these reaches the structural statements the corpus carries, and none of them is the transformation law.
 
@@ -307,7 +309,7 @@ so the scalar field is sourced by the external power — the very quantity whose
 
 The 2009 revision recorded above leaves one thread of the programme's relativistic treatment open. The transformation of the fields is there, and so is the failure of the conservation law; a proof that the *interaction equations themselves* keep their form under a Lorentz transformation is not. The author's 2017 paper supplies that proof: the charges–currents interaction system — the two second-law equations, the third-law reciprocity $A_2\circ\Theta = -A\circ\mathrm{Sd}_2$, and the two Maxwell equations — is invariant under the group of Poincaré–Lorentz transformations, and with it the paper derives the relativistic formulae for the densities of electric and gravimagnetic charges and currents, for the active power and for the forces.
 
-**The transformation is the corpus's rotor.** The paper builds its transformation from $L = UW$, the boost $U$ compounded with the spatial rotation $W$, and states the law on the coordinate biquaternion as a rotor two-sided operator — for the unit-norm rotor, the corpus's conjugation. The interpretation recorded in the revision applies unchanged: $U$ is the corpus's boost rotor with $\theta_{\mathrm{bst}}$ the half-rapidity, $\cosh 2\theta_{\mathrm{bst}} = \gamma$ and $\sinh 2\theta_{\mathrm{bst}} = \gamma v$, and since the rotor is unit-norm the law is the corpus's rotor conjugation $\tilde{Q}_2 = \tilde{U}\tilde{Q}\tilde{U}^{*}$ on the four-vectors of either sector. The charge–current biquaternion $\tilde J_{\Phi,\mathrm{eg}} = i\rho + \vec J$ and the power–force biquaternion $\tilde{\mathcal F} = M - i\vec F$ are four-vectors of the programme, and the theorem says that each transforms by that conjugation.
+**The transformation is the corpus's rotor.** The paper builds its transformation from $L = UW$, the boost $U$ compounded with the spatial rotation $W$, and states the law on the coordinate biquaternion as a rotor two-sided operator — for the unit-norm rotor, the corpus's conjugation. The interpretation recorded in the revision applies unchanged: $U$ is the corpus's boost rotor with $\theta_{\mathrm{rap}}$ the rapidity, $\cosh\theta_{\mathrm{rap}} = \gamma$ and $\sinh\theta_{\mathrm{rap}} = \sinh\theta_{\mathrm{rap}}$, and the paper's doubled angle is the half-angle of the rotor, and since the rotor is unit-norm the law is the corpus's rotor conjugation $\tilde{Q}_2 = \tilde{U}\tilde{Q}\tilde{U}^{*}$ on the four-vectors of either sector. The charge–current biquaternion $\tilde J_{\Phi,\mathrm{eg}} = i\rho + \vec J$ and the power–force biquaternion $\tilde{\mathcal F} = M - i\vec F$ are four-vectors of the programme, and the theorem says that each transforms by that conjugation.
 
 **The transformation formulae.** For a boost in the direction $\vec u$ with speed $v$ the theorem gives
 
@@ -612,8 +614,8 @@ The programme's later formulation goes further and reads the **monochromatic** s
 6. **The first law.** $D_-\tilde J_{\Phi,\mathrm{eg}}=0$ splits into $\partial_\tau\rho+\mathrm{div}\vec J=0$ and $\vec\nabla_\Phi\rho+\partial_\tau\vec J-i\,\mathrm{rot}\vec J=0$, checked against the product expansion to $5\times10^{-16}$.
 7. **The separate conservation.** The real and imaginary parts of the first law are $\partial_{r'_t}\rho_E+\mathrm{div}\vec j_E=0$ and $\partial_{r'_t}\rho_H+\mathrm{div}\vec j_H=0$, two conservation laws, so a free field cannot pass one charge into the other.
 8. **The scalar second law.** With $M=0$, $\kappa D_-\tilde J_{\Phi,\mathrm{eg}}=i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$ gives $(\vec E_2,\vec j_E)+(\vec H_2,\vec j_H)=0$ and $(\vec B_2,\vec j_E)-(\vec D_2,\vec j_H)=0$.
-9. **The half-rapidity.** $\cosh2\theta_{\mathrm{bst}}=\gamma$, $\sinh2\theta_{\mathrm{bst}}=\gamma v$ and $\theta_{\mathrm{bst}}=\tfrac12\mathrm{artanh}\,v$ are what make $U$ reproduce $M_2=\gamma(M-v\,\vec u\cdot\vec F)$ and $\vec F_2=\vec F_\perp+\gamma(\vec F_\parallel-vM\vec u)$; read as a full rapidity the same formulas fail.
-10. **The open source.** A four-vector with $M=0$ and $\vec F\neq0$ has $M_2=-\gamma v\,\vec u\cdot\vec F$, nonzero unless $\vec F\perp\vec u$; $M=0$ is therefore not a Lorentz-invariant condition.
+9. **The half-angle.** $\cosh\theta_{\mathrm{rap}}=\gamma$, $\sinh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$ and $\theta_{\mathrm{src}}=\tfrac12\operatorname{artanh}v$ are what make $U$ reproduce $M_2=\gamma(M-v\,\vec u\cdot\vec F)$ and $\vec F_2=\vec F_\perp+\gamma(\vec F_\parallel-vM\vec u)$; read as a full rapidity the same formulas fail.
+10. **The open source.** A four-vector with $M=0$ and $\vec F\neq0$ has $M_2=-\sinh\theta_{\mathrm{rap}}\,\vec u\cdot\vec F$, nonzero unless $\vec F\perp\vec u$; $M=0$ is therefore not a Lorentz-invariant condition.
 11. **The integrability.** With the scalar part retained, $Z\,\mathrm{Sc}((\tilde\nabla_\Phi)^\natural\tilde J_\Phi)=-\Box_\Phi(ia)$, hence $\Box_\Phi a\propto M$; the only two scalar terms available are $\mathrm{grad}\,a$ and $-\partial_\tau a$.
 12. **The static limit.** $\mu\,\mathrm{div}\vec H=-\rho_H$ with $\vec H=-\mathrm{grad}\,\xi_{\mathrm{scp}}$ gives $\Delta_\Phi\xi_{\mathrm{scp}}=\rho_H/\mu=4\pi\rho_{\mathrm{mass}}$ at $\mu=1/(4\pi)$; the Gaussian $\xi_{\mathrm{scp}}=-(M/r)\mathrm{erf}(r/\sqrt2\,\sigma)$ satisfies it, and the field law holds to $10^{-8}$.
 13. **The pair interaction.** For purely electric sources the general pair term collapses to $\tilde\Sigma_{\Psi,kl}=\rho_k\rho_l-(\vec J_k,\vec J_l)$, the $(+,-,-,-)$ Minkowski pairing, with the vector part vanishing identically; with magnetic charge present the cancellation fails.
@@ -668,8 +670,8 @@ The corpus's relation to the programme is the same as to every external completi
 | $\sigma_{H,i\imath},\ \sigma_{E,i\imath}$ | Stress pseudotensors of the gravimagnetic and electric halves |
 | $\theta_{\mathrm{pot}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau-\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ | Simple layer on the light cone, fundamental solution of $\Box_\Phi$ |
 | $M, \vec F$ | Power density and force density (scalar and vector parts of $\tilde{\mathcal F}$) |
-| $U = \cosh\theta_{\mathrm{bst}} + i\sinh\theta_{\mathrm{bst}}\,\vec u$ | Boost biquaternion of the revision, $\theta_{\mathrm{bst}}$ the half-rapidity |
-| $\gamma = 1/\sqrt{1-v^2}$ | Lorentz factor, $\cosh 2\theta_{\mathrm{bst}} = \gamma$, $\sinh 2\theta_{\mathrm{bst}} = \gamma v$ |
+| $U = \cosh\theta_{\mathrm{rap}} + i\sinh\theta_{\mathrm{rap}}\,\vec u$ | Boost biquaternion of the revision, $\theta_{\mathrm{rap}}$ the half-rapidity |
+| $\gamma = 1/\sqrt{1-v^2}$ | Lorentz factor, $\cosh\theta_{\mathrm{rap}} = \gamma$, $\sinh\theta_{\mathrm{rap}} = \sinh\theta_{\mathrm{rap}}$ |
 | $\tilde J_{\Phi,\mathrm{eg},2} = L\tilde J_{\Phi,\mathrm{eg}}L^{*}$, $\tilde{\mathcal F}_2 = L\tilde{\mathcal F}L^{*}$ | 2017 transformation of the charge–current and the power–force (four-vectors) |
 | $\rho_2 = \gamma(\rho + v(\vec u,\vec J))$, $\vec J_2 = \vec J_{\perp} + \gamma(\vec J_{\parallel} + v\rho\vec u)$ | 2017 charge–current transformation ($\rho^2-\|\vec J\|^2$ preserved) |
 | $\kappa$ | Single dimensional coupling constant of the interaction equation |

@@ -38,14 +38,14 @@ The 2-form is built on the four-velocity, which has four components, and the thr
 The two curls differ by a term in the gradient of the Lorentz factor. The identity is
 
 $$
-\vec\nabla_\Phi\times\bigl(\gamma\vec v\bigr)=\gamma\,\vec\nabla_\Phi\times\vec v+\vec\nabla_\Phi\gamma\times\vec v ,
+\vec\nabla_\Phi\times\bigl(\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\bigr)=\gamma\,\vec\nabla_\Phi\times\vec v+\vec\nabla_\Phi\gamma\times\vec v ,
 $$
 
 which is the product rule for the curl applied to the product of a scalar and a vector. It is checked by expanding both sides in components, and it is exact for every differentiable pair $(\gamma,\vec v)$.
 
-**So a flow that is irrotational in one reading need not be irrotational in the other.** The two curls agree only where $\vec\nabla_\Phi\gamma$ is parallel to $\vec v$, and a flow accelerated from rest has $\vec\nabla_\Phi\gamma$ transverse to $\vec v$ in general. The curl of $\vec v$ need not vanish even though $\omega_{\imath\jmath}=0$, because $\gamma\vec v$ and not $\vec v$ is the spatial part of a four-vector.
+**So a flow that is irrotational in one reading need not be irrotational in the other.** The two curls agree only where $\vec\nabla_\Phi\gamma$ is parallel to $\vec v$, and a flow accelerated from rest has $\vec\nabla_\Phi\gamma$ transverse to $\vec v$ in general. The curl of $\vec v$ need not vanish even though $\omega_{\imath\jmath}=0$, because $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and not $\vec v$ is the spatial part of a four-vector.
 
-The classical fluid's vorticity is the Galilean one, and that is a choice with a cost. An ordinary fluid's Euler equation is written on $\vec v$, not on $\gamma\vec v$, so the fluid's vorticity is $\vec\nabla_\Phi\times\vec v$ and the obstruction to a potential is $\vec\nabla_\Phi\times\vec v\ne0$. The cost is that the statement is frame-dependent: a change of frame changes $\gamma$ and therefore changes the Galilean curl. A covariant statement needs the 2-form, and a covariant fluid theory uses it.
+The classical fluid's vorticity is the Galilean one, and that is a choice with a cost. An ordinary fluid's Euler equation is written on $\vec v$, not on $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so the fluid's vorticity is $\vec\nabla_\Phi\times\vec v$ and the obstruction to a potential is $\vec\nabla_\Phi\times\vec v\ne0$. The cost is that the statement is frame-dependent: a change of frame changes $\gamma$ and therefore changes the Galilean curl. A covariant statement needs the 2-form, and a covariant fluid theory uses it.
 
 A reader who takes the 2-form as the fluid's vorticity will call a flow irrotational that the fluid calls rotational, and the difference is a real term $\vec\nabla_\Phi\gamma\times\vec v$, not a convention. The two statements are both exact and they are statements about different objects.
 

@@ -65,7 +65,7 @@ On the invertibles the two-factor pair refines:
 $$
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
 =\varrho\,e^{i\theta_{\mathrm{pha}}}
-\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)
+\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)
 \exp\Bigl(\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
@@ -75,7 +75,7 @@ with $\vec u_{\mathrm b},\vec u_{\mathrm r}$ the boost and rotor axes (real unit
 |---|---|---|---|---|
 | scale $\varrho$ | $\varrho$ | $\varrho>0$ | $1$ | positive real, central |
 | phase | $e^{i\theta_{\mathrm{pha}}}$ | $-\tfrac{\pi}{2}<\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$ | $1$ | unit complex scalar, central |
-| boost $\tilde U_{\mathrm b}$ | $\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | $N(\tilde U_{\mathrm b})=1$ | $3$ | Hermitian positive, norm one |
+| boost $\tilde U_{\mathrm b}$ | $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | $N(\tilde U_{\mathrm b})=1$ | $3$ | Hermitian positive, norm one |
 | rotor $\tilde u_{\mathrm r}$ | $\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | $N(\tilde u_{\mathrm r})=1$ | $3$ | unit real quaternion |
 
 The dimensions add to eight, and the addition is a theorem: $1+1+3+3=8$, the real dimension of the algebra; the scale and phase are central, the boost and rotor do not commute, and the boost stands on the left by definition. The word is a coordinate system on the group of invertibles whose only non-global chart is the phase's branch cut. The four factors bracket two ways: the Cartan pair $\tilde Q_H=\varrho\tilde U_{\mathrm b}$, $\tilde Q_0=e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$, and the modulus–unit pair $\varrho e^{i\theta_{\mathrm{pha}}}$, $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ — size versus orientation, and complex scaling versus unimodular part; neither is finer, and the second exists only on the group because it divides by the modulus.

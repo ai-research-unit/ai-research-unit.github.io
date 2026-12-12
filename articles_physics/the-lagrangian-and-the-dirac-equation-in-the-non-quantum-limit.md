@@ -18,7 +18,7 @@ with $\mathcal{V}$ a function of the boost, of the rotor and of the fixed direct
 
 In the Klein–Gordon and Proca families the limit is the deletion of one term — the scale's kinetic term — and the deletion changes one Euler–Lagrange equation and leaves the other. **In this family no such term exists**, so the limit cannot be a deletion, and the variational statement of it must be something else. What it is: the action's constraint structure.
 
-Every velocity enters linearly, so $\mathcal{L}=A_x(q)\dot q^{x}-U(q)$ with the eight coordinates $q=(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\text{two angles of }\vec u_{\mathrm b},\text{three of }\tilde u_{\mathrm r})$. The eight momenta are the components of $A$, so three of them vanish identically and the Hessian vanishes identically: no velocity is recoverable from a momentum. The Euler–Lagrange equations are $\Omega_{xy}\dot q^{y}=\partial_x U$ with $\Omega=\mathrm{d}A$, a closed and degenerate two-form.
+Every velocity enters linearly, so $\mathcal{L}=A_x(q)\dot q^{x}-U(q)$ with the eight coordinates $q=(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rap}},\text{two angles of }\vec u_{\mathrm b},\text{three of }\tilde u_{\mathrm r})$. The eight momenta are the components of $A$, so three of them vanish identically and the Hessian vanishes identically: no velocity is recoverable from a momentum. The Euler–Lagrange equations are $\Omega_{xy}\dot q^{y}=\partial_x U$ with $\Omega=\mathrm{d}A$, a closed and degenerate two-form.
 
 The vanishing momenta are the primary constraints, and their equations are the algebraic conditions — the mass shell and the polarisation of the frame. The flow $\Omega\dot q=\mathrm{d}U$ is first order in the coordinates and it transports the density, the velocity and the spin. The limit is therefore the split of one first-order system into constraints and flow, and the parameter $\epsilon$ is what separates them.
 
@@ -39,7 +39,7 @@ S=\int\mathrm{d}t'\;\Bigl\{\frac{1}{2\pi}\,\varrho^{2}\Bigl[\cosh\theta_{\mathrm
 U=\frac{1}{2\pi}\,2\pi\nu_m\,\varrho^{2}\,\mathcal{V}.
 $$
 
-The bracket is a one-form and it is the phase's momentum plus the spin's. Its first term is the phase rate weighted by $\cosh\theta_{\mathrm{rap}}=\gamma$; its second is the rotor's body angular velocity weighted by $\sinh\theta_{\mathrm{rap}}=\gamma\beta$. The two weights are the boost's two hyperbolic functions, so the one-form is the four-velocity contracted with the two rates.
+The bracket is a one-form and it is the phase's momentum plus the spin's. Its first term is the phase rate weighted by $\cosh\theta_{\mathrm{rap}}=\gamma$; its second is the rotor's body angular velocity weighted by $\sinh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$. The two weights are the boost's two hyperbolic functions, so the one-form is the four-velocity contracted with the two rates.
 
 The element action carries $\frac{1}{4\pi}$ and the display carries $\frac{1}{2\pi}$; the factor cancels from every Euler–Lagrange equation and is chosen so that the phase momentum comes out $\frac{1}{2\pi}\rho_{\mathrm{num}}\gamma$, the temporal component of the current.
 
@@ -85,7 +85,7 @@ Nothing is deleted, so the limit is an assignment. The two statements it makes a
 | the flow $\Omega\dot q=\mathrm{d}U$ | eight first-order transport equations | $1$ |
 | products of two flow equations | quadratic in the connections | $2$ |
 
-$p_r=0$ is the statement that the scale is not a dynamical variable, and its equation is the mass shell once $\mathcal V$ is evaluated on the constraint surface; $p_{\theta_{\mathrm{bst}}}=0$ and $p_{\vec u_{\mathrm b}}=0$ are the conditions that fix the boost's rapidity and axis, that is the polarisation of the frame by the momentum. The algebraic frame of the companion article is the vanishing of three momenta.
+$p_r=0$ is the statement that the scale is not a dynamical variable, and its equation is the mass shell once $\mathcal V$ is evaluated on the constraint surface; $p_{\theta_{\mathrm{rap}}}=0$ and $p_{\vec u_{\mathrm b}}=0$ are the conditions that fix the boost's rapidity and axis, that is the polarisation of the frame by the momentum. The algebraic frame of the companion article is the vanishing of three momenta.
 
 The flow is first order and it carries the density, the velocity and the spin, because the eight coordinates are the density, the phase, the rapidity, the boost's axis and the rotor's three angles. Three transport laws and one phase rate, which is what the companion's order one is.
 
@@ -213,7 +213,7 @@ The price is exact: with no discarded term there is no accuracy estimate, and wi
 |---|---|
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The polar word; defined where $N(\tilde\Xi)\neq0$ |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | The scale; the density |
-| $\theta_{\mathrm{bst}}$, $\tilde u_{\mathrm b}$ | The boost's rapidity and axis |
+| $\theta_{\mathrm{rap}}$, $\tilde u_{\mathrm b}$ | The boost's rapidity and axis |
 | $\vec\omega_{\mathrm r}$, $\vec u_{\mathrm{rot}}$ | The rotor's body angular velocity and axis |
 | $A_x(q)$ | The one-form whose components are the eight momenta |
 | $U=\frac{1}{2\pi}k_m \varrho^{2}\mathcal V$ | The mass potential |

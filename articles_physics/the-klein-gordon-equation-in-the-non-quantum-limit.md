@@ -16,12 +16,12 @@ What the second order changes against the first-order family, in one paragraph. 
 A second parameter appears, and it is not the first. $\epsilon=1/(2\pi\nu_{\Phi}L)$ measures the scale's gradient against the phase's. But the mass shell is a relation among quantities of size $m$, and the shift produced by the quantum potential can be measured against that too, which gives
 
 $$
-\delta=\frac{1}{2\pi\nu_mL}=\frac{1}{2\pi mL}=\epsilon\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\epsilon\,\gamma\beta=\epsilon\sinh\theta_{\mathrm{rap}} ,
+\delta=\frac{1}{2\pi\nu_mL}=\frac{1}{2\pi mL}=\epsilon\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\epsilon\,\sinh\theta_{\mathrm{rap}}=\epsilon\sinh\theta_{\mathrm{rap}} ,
 $$
 
 the Compton wavelength over the length on which the scale varies. **$\delta\ll1$ says the amplitude varies slowly on the Compton scale**, and that is the one-particle precondition: the region must be large against the length at which pairs are made.
 
-The two conditions are not the same condition, and the ordering matters. $\delta<\epsilon$ exactly when the particle is non-relativistic, $\lvert\vec p\rvert<m$, because $\gamma\beta<1$ there; for an ultra-relativistic particle $\delta>\epsilon$. So the semiclassical limit and the one-particle limit are independent, and a statement that takes $\epsilon\to0$ while holding $\gamma\beta$ fixed says nothing about $\delta$. **Both are needed and neither implies the other.**
+The two conditions are not the same condition, and the ordering matters. $\delta<\epsilon$ exactly when the particle is non-relativistic, $\lvert\vec p\rvert<m$, because $\sinh\theta_{\mathrm{rap}}<1$ there; for an ultra-relativistic particle $\delta>\epsilon$. So the semiclassical limit and the one-particle limit are independent, and a statement that takes $\epsilon\to0$ while holding $\sinh\theta_{\mathrm{rap}}$ fixed says nothing about $\delta$. **Both are needed and neither implies the other.**
 
 The criterion is written on what the equation differentiates. The covariant derivative acts on the phase, so the large number is $\nu_{\Phi}=\lvert\vec p\rvert$ and the small one is $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$. In the coupled families the same rule has to be applied to the mechanical momentum; here the potential is absent and the two coincide.
 
@@ -197,7 +197,7 @@ $$
 L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert .
 $$
 
-The reason is one line. Under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piϙ\Gamma$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ the canonical gradient shifts by $ϙ\vec\nabla_\Phi\Gamma$ and $\vec\pi$ does not, so a smallness defined on $\vec\nabla_\Phi S_{\tilde\Xi}$ changes value under a local transformation and the limit would be a statement about the chart. **The second parameter does not move at all**: $\delta=1/(2\pi\nu_mL)$ is built from the mass wave number, the Compton wavelength is the field's and not the potential's, and $\delta=\epsilon\gamma\beta$ survives with the same $\gamma\beta$.
+The reason is one line. Under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piϙ\Gamma$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ the canonical gradient shifts by $ϙ\vec\nabla_\Phi\Gamma$ and $\vec\pi$ does not, so a smallness defined on $\vec\nabla_\Phi S_{\tilde\Xi}$ changes value under a local transformation and the limit would be a statement about the chart. **The second parameter does not move at all**: $\delta=1/(2\pi\nu_mL)$ is built from the mass wave number, the Compton wavelength is the field's and not the potential's, and $\delta=\epsilon\sinh\theta_{\mathrm{rap}}$ survives with the same $\sinh\theta_{\mathrm{rap}}$.
 
 The potential can sharpen the first parameter and cannot touch the second. A large potential raises $\lvert\vec\pi\rvert$ and lowers $\epsilon$, so the coupling costs no accuracy and can buy some, and the price is a hypothesis the article names and does not check: the potential must vary slowly on the length $L$. A potential varying as fast as the phase would make the leading term vary as fast as the scale, and the expansion would be in the wrong quantity.
 
@@ -240,7 +240,7 @@ so the real part vanishes exactly on the parent's amplitude line and the imagina
 
 The norm reading was checked against the pair. The scalar part of $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}$ is $\left(\partial S/\partial r'_{t}\right)^{2}-\lvert\nabla S\rvert^{2}$, which is the left side of the amplitude line, and the parent's right side is $-m^{2}+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ with the sector's sign. The two agree at order zero, which is the statement that the shell is the norm's leading value.
 
-The two parameters were checked against each other. $\delta=\frac{1}{2\pi mL}$ and $\epsilon=\frac{1}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\epsilon=\lvert\vec p\rvert/m=\gamma\beta$, so $\delta<\epsilon$ exactly when $\gamma\beta<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
+The two parameters were checked against each other. $\delta=\frac{1}{2\pi mL}$ and $\epsilon=\frac{1}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\epsilon=\lvert\vec p\rvert/m=\sinh\theta_{\mathrm{rap}}$, so $\delta<\epsilon$ exactly when $\sinh\theta_{\mathrm{rap}}<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
 
 The discarded term's two sizes were checked. $2\lvert Q_{\mathrm{qnt}}\rvert/m=\frac{1}{4\pi^{2}}/(m^{2}L^{2})=\delta^{2}$ and $\lvert Q_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{1}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\epsilon^{2}$, the second with the Gaussian profile.
 
@@ -254,7 +254,7 @@ Order zero is the mass shell, and in the algebra it is the parent's statement th
 
 Order one is the transport equation, exact and untouched, which says the current is the proper density times the four-velocity and the charge density is that density times $\gamma$. The charge density's sign is the energy's sign, and the limit inherits the defect and does not repair it.
 
-Order two is the quantum potential, a functional of the density alone and built from the d'Alembertian rather than the Laplacian. Its size is $\delta^{2}$ against the rest energy and $\epsilon^{2}$ against the kinetic energy. The second parameter $\delta=\epsilon\gamma\beta$ is the one-particle condition, it is independent of $\epsilon$, and neither implies the other.
+Order two is the quantum potential, a functional of the density alone and built from the d'Alembertian rather than the Laplacian. Its size is $\delta^{2}$ against the rest energy and $\epsilon^{2}$ against the kinetic energy. The second parameter $\delta=\epsilon\sinh\theta_{\mathrm{rap}}$ is the one-particle condition, it is independent of $\epsilon$, and neither implies the other.
 
 With a connection the pair is the same pair in the mechanical variables, and the coupling is one substitution. The criterion moves from $\vec\nabla_\Phi S_{\tilde\Xi}$ to $\vec\pi$, because only $\vec\pi$ is invariant under the local transformation; $\delta$ does not move, because the Compton wavelength is the field's; and the order table does not move, because the substitution creates no parameter. The current velocity's vorticity becomes $ϙ\vec B/m$, and the kinematic velocity's acquires an energy-gradient term that survives with the field switched off, so it is the second order's and not the coupling's. **The coupling changes the value of every leading term and the accuracy of none.**
 
@@ -273,7 +273,7 @@ With a connection the pair is the same pair in the mechanical variables, and the
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde P_\Phi/m$ | The conserved current |
 | $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(m)=\gamma\rho_{\mathrm{num}}$ | The charge density |
 | $\epsilon=1/(2\pi\nu L)$, with $\nu=\nu_{\Phi}=\lvert\vec p\rvert$ free and $\nu=\nu_{\pi}=\lvert\vec\pi\rvert$ coupled | The semiclassical parameter |
-| $\delta=1/(2\pi\nu_mL)=\epsilon\gamma\beta$ | The one-particle parameter |
+| $\delta=1/(2\pi\nu_mL)=\epsilon\sinh\theta_{\mathrm{rap}}$ | The one-particle parameter |
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The covariant derivative; $ϙ$ the coupling, $-ϙ$ the electric charge |
 | $\mathcal E=-(\partial_{r'_{t}}S_{\tilde\Xi}-ϙa'_{t})$, $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A$ | The mechanical energy and momentum |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential |

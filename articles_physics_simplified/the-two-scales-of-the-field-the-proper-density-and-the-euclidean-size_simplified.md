@@ -53,7 +53,7 @@ $$
 \Bigl(\frac{\langle\tilde Q\rangle_{*}}{\lvert N\rvert}\Bigr)^{2}-\Bigl(\frac{2A}{\lvert N\rvert}\Bigr)^{2}=1\ \Rightarrow\ \cosh\theta_{\mathrm{rap}}=\frac{\langle\tilde Q\rangle_{*}}{\lvert N\rvert},\quad \tanh\theta_{\mathrm{rap}}=\frac{2A}{\langle\tilde Q\rangle_{*}} .
 $$
 
-What this says and does not say: the pair $(\langle\cdot\rangle_{*},2A)$ lies on a hyperbola of radius $\lvert N\rvert$ and $\tanh\theta_{\mathrm{bst}}\le1$ is a property of that hyperbola — it does not derive physical causality, since a velocity bound follows only after $\vec v$ is identified with a tangent of the angle, which is the reading's input and not the algebra's output.
+What this says and does not say: the pair $(\langle\cdot\rangle_{*},2A)$ lies on a hyperbola of radius $\lvert N\rvert$ and $\tanh\theta_{\mathrm{rap}}\le1$ is a property of that hyperbola — it does not derive physical causality, since a velocity bound follows only after $\vec v$ is identified with a tangent of the angle, which is the reading's input and not the algebra's output.
 
 Measured on three boosted elements with $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$ (second column from the eight real coordinates alone, third from the word's parameters):
 
@@ -67,22 +67,22 @@ Both columns agree to the seven decimals printed, a residual below $5\times10^{-
 
 ### 4. The size is a time component; the modulus is a scalar
 
-Boost an element by $\tilde U_{\mathrm{b}}=\cosh\frac{\theta_{\mathrm{bst},2}}{2}+i\sinh\frac{\theta_{\mathrm{bst},2}}{2}\vec u_{\mathrm b,2}$. The modulus does not move, because $N(\tilde U_{\mathrm{b}})=\cosh^{2}\frac{\theta_{\mathrm{bst},2}}{2}-\sinh^{2}\frac{\theta_{\mathrm{bst},2}}{2}=1$ and $N$ is multiplicative: $\lvert N(\tilde\Xi')\rvert=\varrho^{2}$ — the invariant length is invariant. The size moves as a time component: with $\theta_{\mathrm{btw}}$ the angle between the boost axis $\vec u_{\mathrm{b}}$ and $\vec u_{\mathrm b,2}$,
+Boost an element by $\tilde U_{\mathrm{b}}=\cosh\frac{\theta_{\mathrm{rap},2}}{2}+i\sinh\frac{\theta_{\mathrm{rap},2}}{2}\vec u_{\mathrm b,2}$. The modulus does not move, because $N(\tilde U_{\mathrm{b}})=\cosh^{2}\frac{\theta_{\mathrm{rap},2}}{2}-\sinh^{2}\frac{\theta_{\mathrm{rap},2}}{2}=1$ and $N$ is multiplicative: $\lvert N(\tilde\Xi')\rvert=\varrho^{2}$ — the invariant length is invariant. The size moves as a time component: with $\theta_{\mathrm{btw}}$ the angle between the boost axis $\vec u_{\mathrm{b}}$ and $\vec u_{\mathrm b,2}$,
 
 $$
-\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\bigl(\cosh\theta_{\mathrm{rap}}\cosh\theta_{\mathrm{bst},2}+\sinh\theta_{\mathrm{rap}}\sinh\theta_{\mathrm{bst},2}\cos\theta_{\mathrm{btw}}\bigr),
+\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\bigl(\cosh\theta_{\mathrm{rap}}\cosh\theta_{\mathrm{rap},2}+\sinh\theta_{\mathrm{rap}}\sinh\theta_{\mathrm{rap},2}\cos\theta_{\mathrm{btw}}\bigr),
 $$
 
-which is $\cosh\theta_{\mathrm{bst},2}(u_{t}+\tanh\theta_{\mathrm{bst},2}\vec u_{\mathrm b,2}\cdot\vec u)$ for the four-velocity $u_{\imath}=(\cosh\theta_{\mathrm{rap}},\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{b}})$, scaled by $\varrho^{2}$. The memorable cases: a boost along the flow gives $\varrho^{2}\cosh(\theta_{\mathrm{rap}}+\theta_{\mathrm{bst},2})$ — rapidities add; a boost perpendicular gives $\varrho^{2}\cosh\theta_{\mathrm{rap}}\cosh\theta_{\mathrm{bst},2}$ — Lorentz factors multiply.
+which is $\cosh\theta_{\mathrm{rap},2}(u_{t}+\tanh\theta_{\mathrm{rap},2}\vec u_{\mathrm b,2}\cdot\vec u)$ for the four-velocity $u_{\imath}=(\cosh\theta_{\mathrm{rap}},\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{b}})$, scaled by $\varrho^{2}$. The memorable cases: a boost along the flow gives $\varrho^{2}\cosh(\theta_{\mathrm{rap}}+\theta_{\mathrm{rap},2})$ — rapidities add; a boost perpendicular gives $\varrho^{2}\cosh\theta_{\mathrm{rap}}\cosh\theta_{\mathrm{rap},2}$ — Lorentz factors multiply.
 
-So the ratio is the flow's Lorentz factor and transforms as one, and "the Euclidean size is the coordinate density" is the statement that a coordinate density is a time component. $\lvert N\rvert$ is a scalar of the theory, $\langle\cdot\rangle_{*}$ is not, so "the field's size" is misleading wherever it appears in the reading: there is no Lorentz-invariant Euclidean size, only an invariant modulus and a frame-dependent time component. Verified with $\varrho=1$, $\theta_{\mathrm{rap}}=1.0986$, $\theta_{\mathrm{bst},2}=0.7$: the measured size and the displayed law agree to $1.3\times10^{-15}$ at $\theta_{\mathrm{btw}}=0^{\circ},30^{\circ},60^{\circ},90^{\circ},180^{\circ}$, and $\lvert N\rvert$ stays at $1$ to $2\times10^{-16}$ throughout.
+So the ratio is the flow's Lorentz factor and transforms as one, and "the Euclidean size is the coordinate density" is the statement that a coordinate density is a time component. $\lvert N\rvert$ is a scalar of the theory, $\langle\cdot\rangle_{*}$ is not, so "the field's size" is misleading wherever it appears in the reading: there is no Lorentz-invariant Euclidean size, only an invariant modulus and a frame-dependent time component. Verified with $\varrho=1$, $\theta_{\mathrm{rap}}=1.0986$, $\theta_{\mathrm{rap},2}=0.7$: the measured size and the displayed law agree to $1.3\times10^{-15}$ at $\theta_{\mathrm{btw}}=0^{\circ},30^{\circ},60^{\circ},90^{\circ},180^{\circ}$, and $\lvert N\rvert$ stays at $1$ to $2\times10^{-16}$ throughout.
 
 ### 5. The size *is* the current's time component at the spinor rung
 
-The current is $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ with $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm{b}}^{-2}$ and $\tilde U_{\Psi,\mathrm{b}}^{-2}=\cosh\theta_{\mathrm{bst}}-i\sinh\theta_{\mathrm{bst}}\vec u_{\mathrm{b}}$, so
+The current is $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ with $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm{b}}^{-2}$ and $\tilde U_{\Psi,\mathrm{b}}^{-2}=\cosh\theta_{\mathrm{rap}}-i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{b}}$, so
 
 $$
-\tilde J_{\Phi}=i\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v .
+\tilde J_{\Phi}=i\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} .
 $$
 
 The corpus writes four-vector time components with an imaginary coefficient ($\tilde P_{\Phi}=iE\,e_t+\vec p$), so the coefficient of $e_t$ in a current is $i$ times the physical time component:
@@ -105,7 +105,7 @@ $$
 \rho_{\mathrm{num}}=\lvert N\rvert\to0,\qquad \langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}\to\langle\tilde\Xi\rangle_{*}\neq0 .
 $$
 
-The clean case is a chiral field with $\tilde\Xi\vec e_z=-i\tilde\Xi$: $N=0$ and $\langle\tilde\Xi\rangle_{*}=2$ for $\tilde\Xi=e_t+i\vec e_z$, with no word to read. The cone is reached at infinite rapidity with vanishing scale — $\varrho\to0$, $\theta_{\mathrm{rap}}\to\infty$, with $\varrho\cosh\frac{\theta_{\mathrm{bst}}}{2}$ and $\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}$ finite — sending $\rho_{\mathrm{num}}\to0$ while the size tends to twice the square of the surviving half-amplitude (for the chiral element, $2$, and $j_{0}=2$). So the cone is where the ratio is undefined and the pair is not: $\cosh\theta_{\mathrm{rap}}$ diverges and $\varrho^{2}$ vanishes separately while the size is continuous, so a limit on the ratio is meaningless and a limit on $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is not.
+The clean case is a chiral field with $\tilde\Xi\vec e_z=-i\tilde\Xi$: $N=0$ and $\langle\tilde\Xi\rangle_{*}=2$ for $\tilde\Xi=e_t+i\vec e_z$, with no word to read. The cone is reached at infinite rapidity with vanishing scale — $\varrho\to0$, $\theta_{\mathrm{rap}}\to\infty$, with $\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}$ finite — sending $\rho_{\mathrm{num}}\to0$ while the size tends to twice the square of the surviving half-amplitude (for the chiral element, $2$, and $j_{0}=2$). So the cone is where the ratio is undefined and the pair is not: $\cosh\theta_{\mathrm{rap}}$ diverges and $\varrho^{2}$ vanishes separately while the size is continuous, so a limit on the ratio is meaningless and a limit on $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is not.
 
 | quantity | off the cone | on the cone | reason |
 |---|---|---|---|
@@ -115,7 +115,7 @@ The clean case is a chiral field with $\tilde\Xi\vec e_z=-i\tilde\Xi$: $N=0$ and
 | $\cosh\theta_{\mathrm{rap}}$ | finite, $\ge1$ | no value | the word's factor does not exist |
 | $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm{b}}$ | $\lvert\vec v\rvert<1$ | word absent; $\lvert\vec v\rvert\to 1$ on the limiting flow | the boost cannot be normalised |
 | $\varrho$ | $>0$ | $0$ | the modulus does not exist |
-| $A$ | $\le\langle\tilde\Xi\rangle_{*}/2$ | $=\langle\tilde\Xi\rangle_{*}/2$ | equality is $\tanh\theta_{\mathrm{bst}}=1$ |
+| $A$ | $\le\langle\tilde\Xi\rangle_{*}/2$ | $=\langle\tilde\Xi\rangle_{*}/2$ | equality is $\tanh\theta_{\mathrm{rap}}=1$ |
 
 The fourth and last rows are one statement: a zero divisor has $\lvert N\rvert=0$ and $A=\langle\cdot\rangle_{*}/2$, so its real and imaginary parts span a maximal parallelogram — as non-parallel as two vectors of fixed lengths allow — and the flow that would carry it moves at the unit speed in the limit.
 
@@ -129,12 +129,12 @@ The fourth and last rows are one statement: a zero divisor has $\lvert N\rvert=0
 
 For the vector row $N(\tilde A_{\Phi})=-m^{2}$, $\varrho=m$, $\langle\tilde A_{\Phi}\rangle_{*}=m^{2}\cosh2\theta_{\mathrm{rap}}$: the modulus is the mass and the density is the mass, while the Euclidean size is the energy squared at that rapidity. The sign in $\sqrt{-N}$ is what makes $\varrho$ real and positive on the timelike branch, where the norm is negative; each column is an exact identity for its carrier, and the difference between rows is the action of the boost on that carrier, not a hierarchy of accuracy.
 
-One boost, two angles, and the difference is how the carrier transforms: a spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{bst}}$ enters at half the rapidity; a four-vector by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at full rapidity. Hence $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ on a spinor and $\lvert N(\tilde A_{\Phi})\rvert\cosh2\theta_{\mathrm{rap}}$ on a four-vector, both for an element boosted from rest by $\theta_{\mathrm{rap}}$. For the vector, with $\tilde A_{\Phi}=m(i\cosh\theta_{\mathrm{rap}}e_t+\sinh\theta_{\mathrm{rap}}\vec u)$: $N=-m^{2}(\cosh^{2}-\sinh^{2})=-m^{2}$ and $\langle\cdot\rangle_{*}=m^{2}(\cosh^{2}+\sinh^{2})=m^{2}\cosh2\theta_{\mathrm{rap}}$. The factor of two is the carrier's: the four-vector carries the boost twice, once in each factor of the congruence — which explains why the vector-case ratio is $\cosh\theta_{\mathrm{rap},w}$ and not $\cosh\theta_{\mathrm{rap}}$, by the half-angle and not by a convention.
+One boost, two angles, and the difference is how the carrier transforms: a spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{rap}}$ enters at half the rapidity; a four-vector by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at full rapidity. Hence $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ on a spinor and $\lvert N(\tilde A_{\Phi})\rvert\cosh2\theta_{\mathrm{rap}}$ on a four-vector, both for an element boosted from rest by $\theta_{\mathrm{rap}}$. For the vector, with $\tilde A_{\Phi}=m(i\cosh\theta_{\mathrm{rap}}e_t+\sinh\theta_{\mathrm{rap}}\vec u)$: $N=-m^{2}(\cosh^{2}-\sinh^{2})=-m^{2}$ and $\langle\cdot\rangle_{*}=m^{2}(\cosh^{2}+\sinh^{2})=m^{2}\cosh2\theta_{\mathrm{rap}}$. The factor of two is the carrier's: the four-vector carries the boost twice, once in each factor of the congruence — which explains why the vector-case ratio is $\cosh\theta_{\mathrm{rap},w}$ and not $\cosh\theta_{\mathrm{rap}}$, by the half-angle and not by a convention.
 
 ## What the Article Does Not Claim
 
 - It does not claim a new algebraic theorem: the identity $\langle\tilde Q\rangle_{*}^{2}=\lvert N\rvert^{2}+4A^{2}$ is Lagrange's in $\mathbb{R}^{4}$; the contribution is the relation between the corpus's two names.
-- It does not derive physical causality: $\tanh\theta_{\mathrm{bst}}\le1$ is a property of the hyperbola, and the velocity bound enters only with the reading's identification $\vec v\leftrightarrow\tanh$.
+- It does not derive physical causality: $\tanh\theta_{\mathrm{rap}}\le1$ is a property of the hyperbola, and the velocity bound enters only with the reading's identification $\vec v\leftrightarrow\tanh$.
 - It does not extend the reading of the size as $j_{0}$ beyond the spinor rung: at the vector rung the current is the field strength's.
 - It does not settle whether a physical field puts an event on the cone.
 

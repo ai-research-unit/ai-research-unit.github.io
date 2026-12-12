@@ -11,7 +11,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. One equation, four real conditions, and it is linear
 
-Each four-momentum is $\tilde P_{\Phi,a}=m_a\tilde V_{\Phi,a}=iE_a\,e_t+\vec p_a$ with $\langle\tilde P_{\Phi,a}\rangle_{\natural}=-m_a^{2}$ (the biquaternion norm), $E_a=\gamma_am_a$ and $\vec p_a=\gamma_am_a\vec v_a$. Both sides of the conservation law lie in $\mathbb{B}_\Phi$ (imaginary scalar, real vector), a real four-dimensional subspace of the eight-real-dimensional algebra $\mathbb{B}$, so the single difference $i\delta_0e_t+\vec r_{12}$ vanishes iff its scalar and vector projections vanish separately:
+Each four-momentum is $\tilde P_{\Phi,a}=m_a\tilde V_{\Phi,a}=iE_a\,e_t+\vec p_a$ with $\langle\tilde P_{\Phi,a}\rangle_{\natural}=-m_a^{2}$ (the biquaternion norm), $E_a=m_a\cosh\theta_{\mathrm{rap},a}$ and $\vec p_a=\gamma_am_a\vec v_a$. Both sides of the conservation law lie in $\mathbb{B}_\Phi$ (imaginary scalar, real vector), a real four-dimensional subspace of the eight-real-dimensional algebra $\mathbb{B}$, so the single difference $i\delta_0e_t+\vec r_{12}$ vanishes iff its scalar and vector projections vanish separately:
 
 $$
 \mathrm{S}\bigl(\tilde P_{\Phi,\mathrm{in}}-\tilde P_{\Phi,\mathrm{out}}\bigr)=0\iff\sum_aE_a=\sum_fE_f,\qquad \mathrm{Vect}\bigl(\tilde P_{\Phi,\mathrm{in}}-\tilde P_{\Phi,\mathrm{out}}\bigr)=0\iff\sum_a\vec p_a=\sum_f\vec p_f .
@@ -66,7 +66,7 @@ Only $s$ is a mass. The construction $\langle\tilde P_\Phi\rangle_{\natural}=-M^
 Treating the total $\tilde P_\Phi=\tilde P_{\Phi,1}+\tilde P_{\Phi,2}$ as one body of mass $M_{\mathrm{tot}}=W$, with $\tilde P_\Phi\tilde P_\Phi^{\natural}=-W^{2}$, the parent's four-velocity-to-rotor relation gives
 
 $$
-\tilde U_{\mathrm{CM}}=\sqrt{-\frac{i}{W}\tilde P_\Phi^{\natural}}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_V,\qquad \tilde U_{\mathrm{CM}}\tilde U_{\mathrm{CM}}^{\natural}=e_t ,
+\tilde U_{\mathrm{CM}}=\sqrt{-\frac{i}{W}\tilde P_\Phi^{\natural}}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_V,\qquad \tilde U_{\mathrm{CM}}\tilde U_{\mathrm{CM}}^{\natural}=e_t ,
 $$
 
 a Hermitian element of $\mathbb{B}_\Psi$ with $\tanh\theta_{\mathrm{rap}}=V$ the COM rapidity, and direct substitution gives
@@ -141,7 +141,7 @@ $$
 for $M_{\mathrm{out}}=m_1+m_2+\delta m$: the projectile supplies the mass excess, diluted by the recoil of the heavy target. For $p+p\to p+p+\pi_0$ this gives $2m_\pi =8.8226\times10^{-21}$, within $3.5\%$ of the exact $9.1383\times10^{-21}$, the correction being the target's recoil kinetic energy that the approximation neglects. For elastic equal-mass scattering,
 
 $$
-\tan\theta_3=\frac{\sin\theta^{*}}{\gamma(1+\cos\theta^{*})}\to\tan\frac{\theta^{*}}{2},\qquad \tan\theta_4=\frac{\sin\theta^{*}}{\gamma(1-\cos\theta^{*})}\to\cot\frac{\theta^{*}}{2},
+\tan\theta_3=\frac{\sin\theta^{*}}{\cosh\theta_{\mathrm{rap}}(1+\cos\theta^{*})}\to\tan\frac{\theta^{*}}{2},\qquad \tan\theta_4=\frac{\sin\theta^{*}}{\cosh\theta_{\mathrm{rap}}(1-\cos\theta^{*})}\to\cot\frac{\theta^{*}}{2},
 $$
 
 so $\theta_3+\theta_4\to\pi/2$: right angles, the Newtonian result; the relativistic opening angle is always less than $\pi/2$, the deficit growing with $\gamma$ — at $T_{\mathrm{kin},1}=2m$ the instance gives $70.53^{\cir}$, $19.5^{\cir}$ below, so the limit is nowhere near valid at twice the rest energy, while for $T_{\mathrm{kin},1}\ll m$ the corrections are of order $V^{2}\sim T_{\mathrm{kin},1}/(m)$.

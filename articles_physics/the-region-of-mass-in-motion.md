@@ -668,19 +668,19 @@ N(L\tilde P L^{*})=N(\tilde P),\qquad
 B^{2}(L\tilde P L^{*})\neq B^{2}(\tilde P)\ \text{in general},
 $$
 
-for a boost rotor $L=\cosh\frac{\theta}{2}+i\sinh\frac{\theta}{2}\vec u$. Over nine rapidities from $-2$ to $2$, applied to the momentum with the energy in units of $m$ and the momentum in units of $m$, $E=1.6$ and $\lvert\vec p\rvert=1.249$, the norm was preserved to $9\times10^{-16}$ and $B^{2}$ ran from $0.0022$ to $110.3$.
+for a boost rotor $L=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$. Over nine rapidities from $-2$ to $2$, applied to the momentum with the energy in units of $m$ and the momentum in units of $m$, $E=1.6$ and $\lvert\vec p\rvert=1.249$, the norm was preserved to $9\times10^{-16}$ and $B^{2}$ ran from $0.0022$ to $110.3$.
 
 At one rapidity the vector part vanishes.
 
 $$
-\theta_{\mathrm{rest}}=\operatorname{artanh}\frac{\lvert\vec p\rvert}{E},
+\theta_{\mathrm{rap}}=\operatorname{artanh}\frac{\lvert\vec p\rvert}{E},
 \qquad
-B^{2}\bigl(L(\theta_{\mathrm{rest}})\tilde P L(\theta_{\mathrm{rest}})^{*}\bigr)=0 .
+B^{2}\bigl(L(\theta_{\mathrm{rap}})\tilde P L(\theta_{\mathrm{rap}})^{*}\bigr)=0 .
 $$
 
 At that value the computed momentum was $0$ to machine precision, the computed energy was $1.0000000000$, and the norm was unchanged. So the boost lands exactly on the wall, and on the scalar part of it.
 
-This is the precise sense in which the wall is the rest frame. The wall is not an obstruction that a motion cannot reach; it is the endpoint of the boost that removes the motion. A particle in motion is in the region, its rest frame is on the wall, and the passage between them is a boost. The region is open, so the passage is a limit and not a jump: for every rapidity other than $\theta_{\mathrm{rest}}$ the element is still in the region.
+This is the precise sense in which the wall is the rest frame. The wall is not an obstruction that a motion cannot reach; it is the endpoint of the boost that removes the motion. A particle in motion is in the region, its rest frame is on the wall, and the passage between them is a boost. The region is open, so the passage is a limit and not a jump: for every rapidity other than $\theta_{\mathrm{rap}}$ the element is still in the region.
 
 The invariance statement is therefore a two-part statement. The norm is Lorentz-invariant and the vector square is not. The first is the mass; the second is the magnitude of the momentum, which is frame-dependent and vanishes at exactly one rapidity. So the mass shell survives every boost, and the two-mode splitting survives every boost except the one that reaches the wall.
 
@@ -848,13 +848,13 @@ The boundary. The word *generic* is algebraic. A physical system can sit at rest
 
 ### I.10.r — One Rapidity Reaches the Wall, and It Is the Rest Frame
 
-Read: $N$ is boost-invariant, $B^{2}$ is not, and $B^{2}$ vanishes at $\theta_{\mathrm{rest}}=\operatorname{artanh}(\lvert\vec p\rvert/E)$.
+Read: $N$ is boost-invariant, $B^{2}$ is not, and $B^{2}$ vanishes at $\theta_{\mathrm{rap}}=\operatorname{artanh}(\lvert\vec p\rvert/E)$.
 
 The region is crossed by boosts and the crossing is a single point. A boost moves the element along a curve of constant $N$, and that curve meets the wall exactly once, at the rapidity that removes the momentum. The measured curve ran from $B^{2}=110.3$ to $B^{2}=0.0022$ over the sampled range, through zero at the rest rapidity.
 
 The interpretation is that the mass shell is the orbit and the wall is one of its points. The set of momenta of a given mass is a boost orbit, the orbit is a three-dimensional hyperboloid, and the rest frame is the vertex. At the vertex the vector part vanishes and the element is a scalar. So the two-mode picture holds everywhere on the shell except at its vertex, and the vertex is reached by a finite boost.
 
-The wall is therefore not a singularity of the motion, only of the description. The boost is defined at $\theta_{\mathrm{rest}}$ and beyond it; it is the two-term writing that fails at that one parameter value, and it fails because the two terms become equal.
+The wall is therefore not a singularity of the motion, only of the description. The boost is defined at $\theta_{\mathrm{rap}}$ and beyond it; it is the two-term writing that fails at that one parameter value, and it fails because the two terms become equal.
 
 The boundary. The statement is about one boost orbit. A general element of the region is not on a material boost orbit, and its vector part can be complex; the reading uses the material chart.
 
@@ -1002,8 +1002,7 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, the spinor spaces |
 | $\mathsf M_2^{Q}$ | the matrix of an element in the eigenbasis |
 | $\tilde P_\Phi=iEe_t+\vec p_\Phi$ | a material four-momentum |
-| $\theta_{\mathrm{rap}}$ | the rapidity, $\cosh\theta_{\mathrm{rap}}=E/(m)$ |
-| $\theta_{\mathrm{rest}}$ | the rapidity that carries the momentum to rest |
+| $\theta_{\mathrm{rap}}$ | the rapidity, $\cosh\theta_{\mathrm{rap}}=E/(m)$; it is also the rapidity that carries the momentum to rest |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$, $\varrho=\lvert N\rvert^{1/2}$ | the modulus of the polar word |
 | $\theta_{\mathrm{pha}}$ | the central phase of the polar word |
 | $\langle\tilde X\rangle_{*}$ | the Hermitian norm $\operatorname{S}(\tilde X\tilde X^{*})$ |

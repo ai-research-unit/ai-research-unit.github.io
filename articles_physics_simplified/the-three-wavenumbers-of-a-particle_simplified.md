@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-three-wavenumbers-of-a-particle.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Read the four-momentum $\tilde{P}_\Phi=iE\,e_t+\gamma m\vec v$ as it stands and its coordinates give three wave numbers — the temporal $\nu_t^{\prime}=E$, the momentum $\vec\nu_\Phi=\vec p$ and, from the norm, the mass $\nu_m=m$ — which satisfy $\nu_t^{\prime2}=\nu_\Phi^2+\nu_m^2$ exactly, and each of which is a scale at which a description changes, never an extent in space.
+**Claim.** Read the four-momentum $\tilde{P}_\Phi=iE\,e_t+m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ as it stands and its coordinates give three wave numbers — the temporal $\nu_t^{\prime}=E$, the momentum $\vec\nu_\Phi=\vec p$ and, from the norm, the mass $\nu_m=m$ — which satisfy $\nu_t^{\prime2}=\nu_\Phi^2+\nu_m^2$ exactly, and each of which is a scale at which a description changes, never an extent in space.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -25,7 +25,7 @@ $$
 \tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_t^{\prime2}+\vec\nu_\Phi^2=-\nu_m^2 .
 $$
 
-That box is the whole geometry: a right triangle with hypotenuse $\nu_t^{\prime}$ and legs $\nu_\Phi$ and $\nu_m$, so the energy wave number is the largest and $\nu_t^{\prime}=\sqrt{\nu_\Phi^2+\nu_m^2}$. The ratios are the kinematic parameters: $\nu_t^{\prime}/\nu_m=\gamma$, $\nu_\Phi/\nu_t^{\prime}=v$, $\nu_\Phi/\nu_m=\gamma v$, with $\cos\theta=v$ and $\sin\theta=1/\gamma$ at the angle opposite the mass side. At rest the hypotenuse coincides with the mass side; ultra-relativistically the mass side becomes negligible and $\nu_t^{\prime}\to\nu_\Phi$. The two moving wave numbers are equal at $v=1/\sqrt2$, the momentum one larger above that speed and smaller below.
+That box is the whole geometry: a right triangle with hypotenuse $\nu_t^{\prime}$ and legs $\nu_\Phi$ and $\nu_m$, so the energy wave number is the largest and $\nu_t^{\prime}=\sqrt{\nu_\Phi^2+\nu_m^2}$. The ratios are the kinematic parameters: $\nu_t^{\prime}/\nu_m=\gamma$, $\nu_\Phi/\nu_t^{\prime}=v$, $\nu_\Phi/\nu_m=\sinh\theta_{\mathrm{rap}}$, with $\cos\theta=v$ and $\sin\theta=1/\gamma$ at the angle opposite the mass side. At rest the hypotenuse coincides with the mass side; ultra-relativistically the mass side becomes negligible and $\nu_t^{\prime}\to\nu_\Phi$. The two moving wave numbers are equal at $v=1/\sqrt2$, the momentum one larger above that speed and smaller below.
 
 ### 3. The values
 

@@ -381,7 +381,7 @@ Two gaps remain, and one identification remains conditional. The field S-matrix 
 | $\tilde{\mathcal S}_{\Psi}\tilde{\mathcal S}_{\Psi}^{*}=e_t$ | Star-unitary element, $\mathrm{U}(2)$ |
 | $\tilde{\mathcal S}_{\Psi}=\tilde A_{\Phi}\tilde Q_0$, $\tilde A_{\Phi}=\sqrt{\tilde{\mathcal S}_{\Psi}\tilde{\mathcal S}_{\Psi}^{*}}$ | Cartan pairing of the S-matrix; $\tilde A_{\Phi}=e_t$ exactly when $\tilde{\mathcal S}_{\Psi}\tilde{\mathcal S}_{\Psi}^{*}=e_t$ |
 | $\tilde u\in\mathbb{B}_{H}$, $\langle\tilde u\rangle_{\natural}=1$ | Unit real quaternion, $\mathrm{SU}(2)$; spin rotation |
-| $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | Boost element, of unit quaternionic norm; $\theta_{\mathrm{bst}}$ is the rapidity |
+| $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost element, of unit quaternionic norm; $\theta_{\mathrm{rap}}$ is the rapidity |
 | $\tilde{Ξ}$ | Element of the module on which the S-matrix acts |
 | $\vec u_{\mathrm r}$ | Particular spatial direction: the one mode's parity axis, declared where it enters; the worked example is $\vec e_z$ |
 | $(-1)^F=i\vec u_{\mathrm r}$ | Fermion-parity element of the one mode |

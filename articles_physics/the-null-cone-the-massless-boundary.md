@@ -124,7 +124,7 @@ So the sky is the boundary of every mass shell, and the statement "the massless 
 
 ### The Limit of the Boost
 
-A boost of rapidity $\theta_{\mathrm{bst}}$ acting on a momentum of mass $m$ takes it to
+A boost of rapidity $\theta_{\mathrm{rap}}$ acting on a momentum of mass $m$ takes it to
 
 $$
 m\cosh\theta_{\mathrm{rap}},\qquad m\sinh\theta_{\mathrm{rap}},

@@ -33,7 +33,7 @@ S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}},\quad
 \varepsilon=\frac{\Xi_t}{\varrho\,e^{i\theta_{\mathrm{pha}}}}=\pm1 .
 $$
 
-The sign is $\pm1$ here because the centre is on the scaled unipotent sector $\Sigma_{10}$. A central element has $B^{2}=0$, and the parent article's identity $\varepsilon=\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)$ reads $1\cdot(\pm1)$ here: the boost is trivial and the rotor's angle is $0$ or $2\pi$. On the general field $\varepsilon$ is not $\pm1$, and the scalar case is the case in which the branch is a sign.
+The sign is $\pm1$ here because the centre is on the scaled unipotent sector $\Sigma_{10}$. A central element has $B^{2}=0$, and the parent article's identity $\varepsilon=\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)$ reads $1\cdot(\pm1)$ here: the boost is trivial and the rotor's angle is $0$ or $2\pi$. On the general field $\varepsilon$ is not $\pm1$, and the scalar case is the case in which the branch is a sign.
 
 Three data remain at each event, and they are the fluid's. The scale is the marker density. The angle is the action. The branch is the sign that a half turn of the phase deposits, and it is read off the element rather than chosen.
 
@@ -99,7 +99,7 @@ $$
 \partial_{t}\rho_{\mathrm{chg}}+\vec\nabla_\Phi\cdot\!\left(\rho_{\mathrm{chg}}\vec v\right)=0 .
 $$
 
-The algebra is one line: $\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec p)=m\nabla\cdot(\rho_{\mathrm{chg}}\vec v)$ because $\vec p=\gamma m\vec v$ and $\rho_{\mathrm{num}}\gamma=\rho_{\mathrm{chg}}$, and $\partial_{r'_t}(\rho_{\mathrm{num}}\partial_{r'_t}S_{\tilde\Xi})=-m\,\partial_{r'_t}\rho_{\mathrm{chg}}$.
+The algebra is one line: $\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec p)=m\nabla\cdot(\rho_{\mathrm{chg}}\vec v)$ because $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and $\rho_{\mathrm{num}}\gamma=\rho_{\mathrm{chg}}$, and $\partial_{r'_t}(\rho_{\mathrm{num}}\partial_{r'_t}S_{\tilde\Xi})=-m\,\partial_{r'_t}\rho_{\mathrm{chg}}$.
 
 The marker density obeys a different equation, and the difference is the time dilation. $\rho_{\mathrm{num}}$ is the density in the fluid's own frame; $\rho_{\mathrm{chg}}$ is the density in the frame in which the flow is measured. They differ by $\gamma$, and $\gamma$ is not constant along the flow. A reader who writes $\partial_t\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec v)=0$ has written the continuity equation of a different fluid; the correct statement carries $\rho_{\mathrm{chg}}$ on both occurrences.
 
@@ -120,10 +120,10 @@ The result is the acceleration law of the fluid, written with the momentum and n
 $$
 \boxed{\;\frac{\mathrm{d}\vec p}{\mathrm{d}t}=-\frac{1}{\gamma}\vec\nabla_\Phi Q_{\mathrm{qnt}}\;}
 \qquad
-\frac{\mathrm{d}}{\mathrm{d}t}=\partial_t+\vec v\cdot\nabla,\quad \vec p=m\gamma\vec v .
+\frac{\mathrm{d}}{\mathrm{d}t}=\partial_t+\vec v\cdot\nabla,\quad \vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} .
 $$
 
-**The factor $1/\gamma$ is the relativistic inertia, and it is the point of the display.** The force is the gradient of one scalar, so the flow is accelerated by a potential and by nothing else: no pressure gradient, no baroclinic term, no shear source. The inertia is $\gamma m$ rather than $m$, which is why the same gradient accelerates a fast flow less. At $\gamma\approx1$ the equation is the Bohm acceleration law of the non-relativistic fluid.
+**The factor $1/\gamma$ is the relativistic inertia, and it is the point of the display.** The force is the gradient of one scalar, so the flow is accelerated by a potential and by nothing else: no pressure gradient, no baroclinic term, no shear source. The inertia is $m\cosh\theta_{\mathrm{rap}}$ rather than $m$, which is why the same gradient accelerates a fast flow less. At $\gamma\approx1$ the equation is the Bohm acceleration law of the non-relativistic fluid.
 
 The sign is the sign of a force down the potential. $Q_{\mathrm{qnt}}$ enters the mass shell with a plus sign, so the fluid is pushed towards lower $Q_{\mathrm{qnt}}$. A localised packet has $Q_{\mathrm{qnt}}>0$ inside its core and $Q_{\mathrm{qnt}}\to0$ far out, so the force points outward and the packet spreads. That is the quantum spreading, in the fluid's language.
 
@@ -149,7 +149,7 @@ $$
 \vec\nabla_\Phi\times\vec v=\vec\nabla_\Phi\!\left(\frac{1}{m\gamma}\right)\times\vec p ,
 $$
 
-which need not vanish. A flow that is accelerated from rest develops a non-zero curl of $\vec v$ even though $\omega_{\imath\jmath}=0$. The reason is that $\vec v$ is not the spatial part of a four-vector; $\gamma\vec v$ is. The vorticity of a relativistic fluid is the 2-form of the four-velocity, and that one is zero. A reader who computes the curl of $\vec v$ and reports vorticity has computed a frame artefact.
+which need not vanish. A flow that is accelerated from rest develops a non-zero curl of $\vec v$ even though $\omega_{\imath\jmath}=0$. The reason is that $\vec v$ is not the spatial part of a four-vector; $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ is. The vorticity of a relativistic fluid is the 2-form of the four-velocity, and that one is zero. A reader who computes the curl of $\vec v$ and reports vorticity has computed a frame artefact.
 
 The scalar fluid is irrotational in the covariant sense, always, off the nodes. The spinor fluid is not: its velocity is a unit element squared rather than a gradient, so its vorticity 2-form is the antisymmetrised gradient of the frame element. That is the technical content of the phrase *spin fluid*, and the comparison is drawn in [The Spin-Half Fluid and the Takabayasi Correspondence](the-spin-half-fluid-and-the-takabayasi-correspondence.html).
 
@@ -196,7 +196,7 @@ The normalisation is invertible only where the quantum potential vanishes, and t
 
 The four-acceleration is minus the gradient of one scalar per unit mass, with no remainder. That is the criterion's third item verbatim, and the potential it names is $\digamma_{\mathrm{acc}}=Q_{\mathrm{qnt}}/m$: the quantum term alone, with $V=0$. The scalar fluid is therefore the pressureless member of the reverse map's family, and the family's nonlinear term is absent rather than small.
 
-The two frame failures carry $\gamma$ for one reason, and the reason is already in §The Vorticity. $\vec v$ is not the spatial part of a four-vector, $\gamma\vec v$ is, so a criterion written in $\vec v$ is a criterion written in a frame, and a projection costs a factor of $\gamma$ at each step. The four-velocity is $\tilde V_\Phi=\gamma\vec v+i\gamma e_t$, so $\sum_{\jmath} V_{\jmath}\partial_{\jmath}=\gamma\,\partial_{r'_t}+\gamma\vec v\cdot\nabla=\gamma\,\mathrm{D}$: the covariant derivative and the frame's differ by the single factor $\gamma$. Applying it to $p_j$ and then to $v_j=p_j/(m\gamma)$ gives
+The two frame failures carry $\gamma$ for one reason, and the reason is already in §The Vorticity. $\vec v$ is not the spatial part of a four-vector, $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ is, so a criterion written in $\vec v$ is a criterion written in a frame, and a projection costs a factor of $\gamma$ at each step. The four-velocity is $\tilde V_\Phi=\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}+i\gamma e_t$, so $\sum_{\jmath} V_{\jmath}\partial_{\jmath}=\gamma\,\partial_{r'_t}+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\cdot\nabla=\gamma\,\mathrm{D}$: the covariant derivative and the frame's differ by the single factor $\gamma$. Applying it to $p_j$ and then to $v_j=p_j/(m\gamma)$ gives
 
 $$
 \mathrm{D}p_j=-\frac{1}{\gamma}\partial_jQ_{\mathrm{qnt}},
@@ -288,7 +288,7 @@ Twelve statements, each one line, and each with its reason. This is what the sca
 7. A stress exists and is not a pressure. The quantum stress is anisotropic, and a divergence of an anisotropic stress is a force and not $-\rho_{\mathrm{num}}^{-1}\vec\nabla_\Phi p$.
 8. The flow is irrotational identically, off the nodes. The vorticity 2-form of the four-velocity vanishes for every solution, and that is stronger than the statement that a particular flow is curl-free.
 9. The circulation is quantised by the nodes and not by the flow. $\oint\vec p\cdot\mathrm{d}\vec l=h n$ around a loop that links a nodal line, and $hn/m$ is the circulation of $\vec p/m$ and not of $\vec v$.
-10. The curl of the three-velocity need not vanish, and it is not vorticity. $\vec\nabla_\Phi\times\vec v=\vec\nabla_\Phi(1/m\gamma)\times\vec p$: a frame artefact, since $\gamma\vec v$ and not $\vec v$ is the spatial part of a four-vector.
+10. The curl of the three-velocity need not vanish, and it is not vorticity. $\vec\nabla_\Phi\times\vec v=\vec\nabla_\Phi(1/m\gamma)\times\vec p$: a frame artefact, since $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and not $\vec v$ is the spatial part of a four-vector.
 11. The degenerate set is the nodal set, $\varrho=0$, of codimension two, and it is where the word, the fluid reading and the quantised circulation all begin.
 12. Its non-relativistic limit is the Madelung–Bohm fluid, with $\gamma\to1$, and it is the only one of the three whose classical counterpart is a textbook quantum fluid rather than a textbook continuum medium.
 
@@ -360,7 +360,7 @@ The one complex equation separates into two real equations without remainder. Th
 
 The conserved density is the charge density $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$, not the marker density, and the continuity equation is $\partial_t\rho_{\mathrm{chg}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{chg}}\vec v)=0$.
 
-The gradient of the mass shell is the acceleration law, $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, with $\vec p=m\gamma\vec v$. The force is a gradient and nothing else, and the inertia is $\gamma m$.
+The gradient of the mass shell is the acceleration law, $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, with $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. The force is a gradient and nothing else, and the inertia is $m\cosh\theta_{\mathrm{rap}}$.
 
 The four-velocity is a gradient, so the vorticity 2-form vanishes off the nodes. The curl of the three-velocity need not vanish, and it is a frame artefact. The circulation of the momentum is zero around a loop that links no node, and $h n$ around one that does.
 
@@ -387,9 +387,9 @@ With $V=0$ the reverse map's output is linear, and it is $(\Box_\Phi-4\pi^{2}\nu
 | $r'_t=ct$ | Material time coordinate, a length |
 | $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p_\Phi$ | Four-momentum |
 | $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ | Four-velocity, with $v_{\Phi,\imath}$ its components |
-| $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ | Three-momentum; also $\gamma m\vec v$ |
+| $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ | Three-momentum; also $m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ |
 | $\vec v=\vec p/(m\gamma)$ | Three-velocity |
-| $\gamma=E/(m)$ | Signed Lorentz factor, $\cosh\theta$ on the future sheet |
+| $\gamma=E/(m)$ | Signed Lorentz factor, $\cosh\theta_{\mathrm{rap}}$ on the future sheet |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | The current |
 | $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | Charge density, the temporal component of $\tilde J_{\Phi}$ |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | Quantum potential |

@@ -43,14 +43,14 @@ $$
 
 so $\rho(B_{\mathrm{boost},k})$ is Hermitian; anti-self-adjointness then forces $\rho(B_{\mathrm{boost},k})=0$. The boost generators and their brackets generate the whole Lie algebra, so $\rho=0$. Hence the only finite-dimensional $*$-unitary representation of $SL(2,\mathbb{C})$ is the trivial one, and the spinor representation is non-$*$-unitary.
 
-The obstruction is visible concretely on $S$. The standard Hermitian form $h(\tilde{Ξ},\xi_{\mathrm{alt}})=\tilde{Ξ}^{\dagger}\xi_{\mathrm{alt}}$ is invariant under the rotation subgroup $SU(2)$ but not under a boost, with $\theta_{\mathrm{rap}}$ the rapidity $\tanh\theta_{\mathrm{rap}}=v$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}+i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec u$, because
+The obstruction is visible concretely on $S$. The standard Hermitian form $h(\tilde{Ξ},\xi_{\mathrm{alt}})=\tilde{Ξ}^{\dagger}\xi_{\mathrm{alt}}$ is invariant under the rotation subgroup $SU(2)$ but not under a boost, with $\theta_{\mathrm{rap}}$ the rapidity $\tanh\theta_{\mathrm{rap}}=v$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u$, because
 
 $$
 h(\tilde U_{\Psi,\mathrm b}\tilde{Ξ},\tilde U_{\Psi,\mathrm b}\xi_{\mathrm{alt}})=\tilde{Ξ}^{\dagger}\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}\,\xi_{\mathrm{alt}},
-\qquad \tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{bst}}+i\sinh\theta_{\mathrm{bst}}\,\vec u\neq e_t .
+\qquad \tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rap}}+i\sinh\theta_{\mathrm{rap}}\,\vec u\neq e_t .
 $$
 
-For example, on a boost along $\vec e_z$ the operator $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}$ is $\mathrm{diag}(\exp(\theta_{\mathrm{bst}}),\exp(-\theta_{\mathrm{bst}}))$, which differs from the identity for every $\theta_{\mathrm{bst}}\neq0$. The invariant bilinear form on $S$ is instead the antisymmetric $\varepsilon(\tilde{Ξ},\xi_{\mathrm{alt}})=\tilde{Ξ}^T\epsilon\xi_{\mathrm{alt}}$, which is symplectic rather than Hermitian.
+For example, on a boost along $\vec e_z$ the operator $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}$ is $\mathrm{diag}(\exp(\theta_{\mathrm{rap}}),\exp(-\theta_{\mathrm{rap}}))$, which differs from the identity for every $\theta_{\mathrm{rap}}\neq0$. The invariant bilinear form on $S$ is instead the antisymmetric $\varepsilon(\tilde{Ξ},\xi_{\mathrm{alt}})=\tilde{Ξ}^T\epsilon\xi_{\mathrm{alt}}$, which is symplectic rather than Hermitian.
 
 ## The Two Fundamental Representations Are the two values
 

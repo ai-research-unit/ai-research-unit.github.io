@@ -23,7 +23,7 @@ $$
 (i\vec p)(i\vec p)=+\left(\vec p\cdot\vec p\right)e_t ,
 $$
 
-the minus of $\vec p\,\vec p=-(\vec p\cdot\vec p)e_t$ undone by the two factors of $i$. Three squares are in play and they must not be confused: the **Euclidean square** $\vec p\cdot\vec p=p_x^2+p_y^2+p_z^2$ is a number and is positive definite; the **algebra square** $\vec p\,\vec p=-(\vec p\cdot\vec p)e_t$ is an element and is negative definite; and the square of the **vector part**, $(i\vec p)(i\vec p)=+(\vec p\cdot\vec p)e_t$, is the third, positive again. The article writes $\vec p\cdot\vec p$ when a number is meant and $i\vec p$ when an element is meant. The letter $p$ is the source's and is reserved here for paravectors of $\mathcal{P}$; the corpus's canonical momentum is the tilded $\tilde p$, and its position four-vector is $\tilde R_\Phi$. The symbol $c$ is the speed of light in the medium, $\vec v$ is the particle velocity, $\vec u_{\mathrm{rap}}=\vec v/v$ and $\vec u_{\mathrm b}$ the unit directions of the velocity and of the boost, and $\theta_{\mathrm{bst}}$ the rapidity.
+the minus of $\vec p\,\vec p=-(\vec p\cdot\vec p)e_t$ undone by the two factors of $i$. Three squares are in play and they must not be confused: the **Euclidean square** $\vec p\cdot\vec p=p_x^2+p_y^2+p_z^2$ is a number and is positive definite; the **algebra square** $\vec p\,\vec p=-(\vec p\cdot\vec p)e_t$ is an element and is negative definite; and the square of the **vector part**, $(i\vec p)(i\vec p)=+(\vec p\cdot\vec p)e_t$, is the third, positive again. The article writes $\vec p\cdot\vec p$ when a number is meant and $i\vec p$ when an element is meant. The letter $p$ is the source's and is reserved here for paravectors of $\mathcal{P}$; the corpus's canonical momentum is the tilded $\tilde p$, and its position four-vector is $\tilde R_\Phi$. The symbol $c$ is the speed of light in the medium, $\vec v$ is the particle velocity, $\vec u_{\mathrm{rap}}=\vec v/v$ and $\vec u_{\mathrm b}$ the unit directions of the velocity and of the boost, and $\theta_{\mathrm{rap}}$ the rapidity.
 
 ## The Algebra of Physical Space Inside the Biquaternions
 
@@ -103,17 +103,17 @@ $$
 
 and the three pieces are the three objects of the algebra. The coefficient of $e_t$ is the **Minkowski inner product** of the two spacetime vectors; the rest is **pure**, a biparavector, with the real vector part $\vec p\times\vec q$ and the imaginary part $i(q_t\vec p-p_t\vec q)$. Setting $q=p$ kills the pure part and leaves the interval, which is why $p\,p^{\natural}$ is the form and not a coincidence of the notation; setting the two vectors orthogonal, $p_tq_t=\vec p\cdot\vec q$, kills the scalar part and leaves the plane they span. The signs are worth checking once against the computation: the real vector $\vec p\times\vec q$ carries a plus, because the two factors of $i$ in the term $(i\vec p)(-i\vec q)$ cancel, and each mixed term carries a single $i$, since only one factor of the pair is imaginary.
 
-**Proper velocity.** For a particle of velocity $\vec v=v\vec u_{\mathrm{rap}}=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, with $\beta=v=\tanh\theta_{\mathrm{rap}}$ and $\gamma=(1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$, the **proper velocity** is the paravector
+**Proper velocity.** For a particle of velocity $\vec v=v\vec u_{\mathrm{rap}}=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, with $v=\tanh\theta_{\mathrm{rap}}$ and $\gamma=\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}$, the **proper velocity** is the paravector
 
 $$
-\tilde V_{\Phi,\mathrm p}=\gamma\left(e_t+\beta\,i\vec u_{\mathrm{rap}}\right),
+\tilde V_{\Phi,\mathrm p}=\gamma\left(e_t+\tanh\theta_{\mathrm{rap}}\,i\vec u_{\mathrm{rap}}\right),
 \qquad
 \tilde V_{\Phi,\mathrm p}\,\tilde V_{\Phi,\mathrm p}^{\natural}
-=\gamma^2\left(e_t+\beta i\vec u_{\mathrm{rap}}\right)\left(e_t-\beta i\vec u_{\mathrm{rap}}\right)
-=\gamma^2\left(1-\beta^2\right)e_t=\cosh^2\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,e_t=e_t ,
+=\gamma^2\left(e_t+\tanh\theta_{\mathrm{rap}} i\vec u_{\mathrm{rap}}\right)\left(e_t-\tanh\theta_{\mathrm{rap}} i\vec u_{\mathrm{rap}}\right)
+=\gamma^2\left(\operatorname{sech}^{2}\theta_{\mathrm{rap}}\right)e_t=\cosh^2\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,e_t=e_t ,
 $$
 
-using $(i\vec u_{\mathrm{rap}})^2=e_t$ for a unit real vector. The unimodularity $\langle\tilde V_{\Phi,\mathrm p}\rangle_{\natural}=1$ is the paravector form of the constant length of the four-velocity. The corpus's four-velocity is the material element $\tilde V_{\Phi}=\gamma(i\,e_t+\vec v)=\gamma (ie_t+\beta\vec u_{\mathrm{rap}})\in\mathbb{B}_{\Phi}$, and the two are related by
+using $(i\vec u_{\mathrm{rap}})^2=e_t$ for a unit real vector. The unimodularity $\langle\tilde V_{\Phi,\mathrm p}\rangle_{\natural}=1$ is the paravector form of the constant length of the four-velocity. The corpus's four-velocity is the material element $\tilde V_{\Phi}=\gamma(i\,e_t+\vec v)=\gamma (ie_t+\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}})\in\mathbb{B}_{\Phi}$, and the two are related by
 
 $$
 \tilde V_{\Phi}=i\,\tilde V_{\Phi,\mathrm p}^{\natural},
@@ -121,21 +121,21 @@ $$
 \tilde V_{\Phi,\mathrm p}=-i\,\tilde V_{\Phi}^{\natural},
 $$
 
-which is the corpus's polar-word statement $\tilde V_{\Phi}=i\,\mathcal B_{\Psi}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ the four-vector factor. The paravector $\tilde V_{\Phi,\mathrm p}$ is Hermitian and its time component is real; the four-velocity $\tilde V_{\Phi}$ is anti-Hermitian and its time component is imaginary. The two are not related by the central $i$ alone: $i\tilde V_{\Phi,\mathrm p}=\gamma(ie_t-\beta\vec u_{\mathrm{rap}})$ carries the space part with the wrong sign, because $(i)(i\vec u_{\mathrm{rap}})=-\vec u_{\mathrm{rap}}$. The factor $i$ and the quaternion conjugation act together, $i\tilde V_{\Phi,\mathrm p}^{\natural}$, exactly as in the dictionary of the previous section.
+which is the corpus's polar-word statement $\tilde V_{\Phi}=i\,\mathcal B_{\Psi}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ the four-vector factor. The paravector $\tilde V_{\Phi,\mathrm p}$ is Hermitian and its time component is real; the four-velocity $\tilde V_{\Phi}$ is anti-Hermitian and its time component is imaginary. The two are not related by the central $i$ alone: $i\tilde V_{\Phi,\mathrm p}=\gamma(ie_t-\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}})$ carries the space part with the wrong sign, because $(i)(i\vec u_{\mathrm{rap}})=-\vec u_{\mathrm{rap}}$. The factor $i$ and the quaternion conjugation act together, $i\tilde V_{\Phi,\mathrm p}^{\natural}$, exactly as in the dictionary of the previous section.
 
 **The frame rotor is a paravector.** The corpus's frame rotor $\tilde U_{\Psi,\mathrm b}$ of *Norm and Pairing Conventions* is a Hermitian element of norm one, so it is a scalar plus an imaginary vector: $\tilde U_{\Psi,\mathrm b}\in\mathbb{B}_{\Psi}=\mathcal{P}$, and the rotor is itself a paravector, the half-angle one. Its square is the proper velocity, and with $\vec u_{\mathrm b}=\vec u_{\mathrm{rap}}$,
 
 $$
-\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{bst}}\,e_t+\sinh\theta_{\mathrm{bst}}\,i\vec u_{\mathrm{rap}}=\tilde V_{\Phi,\mathrm p},
+\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,i\vec u_{\mathrm{rap}}=\tilde V_{\Phi,\mathrm p},
 $$
 
-a derived form, the half-angle identity read on $\mathcal{P}$, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$. The rotor is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$, and unimodular, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=1$; its inverse is its quaternion conjugate, $\tilde U_{\Psi,\mathrm b}^{-1}=\tilde U_{\Psi,\mathrm b}^{\natural}$, so the four-vector factor is $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}=\tilde V_{\Phi,\mathrm p}^{\natural}$. The two relations together give the chain $\tilde V_{\Phi,\mathrm p}=\tilde U_{\Psi,\mathrm b}^{2}$, $\mathcal B_{\Psi}=\tilde V_{\Phi,\mathrm p}^{-1}$, $\tilde V_{\Phi}=i\,\tilde V_{\Phi,\mathrm p}^{\natural}$.
+a derived form, the half-angle identity read on $\mathcal{P}$, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\tanh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$. The rotor is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$, and unimodular, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=1$; its inverse is its quaternion conjugate, $\tilde U_{\Psi,\mathrm b}^{-1}=\tilde U_{\Psi,\mathrm b}^{\natural}$, so the four-vector factor is $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}=\tilde V_{\Phi,\mathrm p}^{\natural}$. The two relations together give the chain $\tilde V_{\Phi,\mathrm p}=\tilde U_{\Psi,\mathrm b}^{2}$, $\mathcal B_{\Psi}=\tilde V_{\Phi,\mathrm p}^{-1}$, $\tilde V_{\Phi}=i\,\tilde V_{\Phi,\mathrm p}^{\natural}$.
 
 ## The Boost Rule
 
 The computational advantage of the paravector interpretation is that the boost of a spacetime vector is a *product* rather than a two-sided operator with two factors.
 
-**Theorem (boost rule).** Let $\tilde U_{\Psi,\mathrm b}$ be a frame rotor of rapidity $\theta_{\mathrm{bst}}$ about the unit direction $\vec u_{\mathrm b}$, and $\tilde V_{\Phi,\mathrm p}=\tilde U_{\Psi,\mathrm b}^{2}$ the corresponding proper velocity. For a paravector $p=p_te_t+i\vec p$, split it into the part coplanar with the boost plane and the part orthogonal to it,
+**Theorem (boost rule).** Let $\tilde U_{\Psi,\mathrm b}$ be a frame rotor of rapidity $\theta_{\mathrm{rap}}$ about the unit direction $\vec u_{\mathrm b}$, and $\tilde V_{\Phi,\mathrm p}=\tilde U_{\Psi,\mathrm b}^{2}$ the corresponding proper velocity. For a paravector $p=p_te_t+i\vec p$, split it into the part coplanar with the boost plane and the part orthogonal to it,
 
 $$
 p_\parallel=p_te_t+i\left(\vec p\cdot\vec u_{\mathrm b}\right)\vec u_{\mathrm b} ,
@@ -161,8 +161,8 @@ so the cross terms in the congruence cancel and the squared term contributes a m
 
 $$
 \tilde U_{\Psi,\mathrm b}\,p_\perp\,\tilde U_{\Psi,\mathrm b}^{*}
-=\left(\cosh\frac{\theta_{\mathrm{bst}}}{2}+\sinh\frac{\theta_{\mathrm{bst}}}{2}i\vec u_{\mathrm b}\right)p_\perp\left(\cosh\frac{\theta_{\mathrm{bst}}}{2}+\sinh\frac{\theta_{\mathrm{bst}}}{2}i\vec u_{\mathrm b}\right)
-=\left(\cosh^2\frac{\theta_{\mathrm{bst}}}{2}-\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\right)p_\perp=p_\perp .
+=\left(\cosh\frac{\theta_{\mathrm{rap}}}{2}+\sinh\frac{\theta_{\mathrm{rap}}}{2}i\vec u_{\mathrm b}\right)p_\perp\left(\cosh\frac{\theta_{\mathrm{rap}}}{2}+\sinh\frac{\theta_{\mathrm{rap}}}{2}i\vec u_{\mathrm b}\right)
+=\left(\cosh^2\frac{\theta_{\mathrm{rap}}}{2}-\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\right)p_\perp=p_\perp .
 $$
 
 *The coplanar part.* The element $p_\parallel$ is a scalar plus a multiple of $i\vec u_{\mathrm b}$, hence commutes with $i\vec u_{\mathrm b}$ and with the rotor, and the congruence collapses to a square:
@@ -256,7 +256,7 @@ $$
 \vec v_{CA}=\left(0.5,\ 0.34641,\ 0\right) ,
 $$
 
-which is the textbook value $v_{y}=v_{y}'/[\gamma_{BA}(1+\beta_{BA}\beta_{x}')]$ with $\beta_{x}'=0$, the composed Lorentz factor being $\gamma_{CA}=1/\sqrt{1-0.5^2-0.34641^2}=1.2599$. The transverse part keeps its direction and loses the factor $\gamma_{BA}$, and no transverse velocity appears in the denominator because the component of $\vec v_{CB}$ along $\vec v_{BA}$ vanishes.
+which is the textbook value $v_{y}=v_{y}'/[\gamma_{BA}(1+\tanh\theta_{\mathrm{rap}}_{BA}\tanh\theta_{\mathrm{rap}}_{x}')]$ with $\tanh\theta_{\mathrm{rap}}_{x}'=0$, the composed Lorentz factor being $\gamma_{CA}=1/\sqrt{1-0.5^2-0.34641^2}=1.2599$. The transverse part keeps its direction and loses the factor $\gamma_{BA}$, and no transverse velocity appears in the denominator because the component of $\vec v_{CB}$ along $\vec v_{BA}$ vanishes.
 
 **The composite is not a boost.** $\tilde U_{CA}$ is a product of two Hermitian elements, hence Hermitian only when they commute. It is nevertheless of norm one, $\langle\tilde U_{CA}\rangle_{\natural}=1$, because the norm is multiplicative and each factor has norm one. Its polar word in the corpus's fixed order, taken from *Norm and Pairing Conventions*, §*The Word and Its Factors*, is
 
@@ -272,12 +272,12 @@ $$
 \tilde V_{\Phi,\mathrm p,CA}=\tilde V_{\Phi,\mathrm p,BA}\,\tilde V_{\Phi,\mathrm p,CB},
 $$
 
-the order of the factors being immaterial. Writing each factor as $\gamma(e_t+\beta i\vec u_{\mathrm{rap}})$ with a common direction and multiplying, the scalar part gives the composition of the Lorentz factors and the vector part the composition of the velocities,
+the order of the factors being immaterial. Writing each factor as $\gamma(e_t+\tanh\theta_{\mathrm{rap}} i\vec u_{\mathrm{rap}})$ with a common direction and multiplying, the scalar part gives the composition of the Lorentz factors and the vector part the composition of the velocities,
 
 $$
-\beta_{CA}=\frac{\beta_{BA}+\beta_{CB}}{1+\beta_{BA}\beta_{CB}},
+\tanh\theta_{\mathrm{rap}}_{CA}=\frac{\tanh\theta_{\mathrm{rap}}_{BA}+\tanh\theta_{\mathrm{rap}}_{CB}}{1+\tanh\theta_{\mathrm{rap}}_{BA}\tanh\theta_{\mathrm{rap}}_{CB}},
 \qquad
-\gamma_{CA}=\gamma_{BA}\gamma_{CB}\left(1+\beta_{BA}\beta_{CB}\right),
+\gamma_{CA}=\gamma_{BA}\gamma_{CB}\left(1+\tanh\theta_{\mathrm{rap}}_{BA}\tanh\theta_{\mathrm{rap}}_{CB}\right),
 $$
 
 which is the source's collinear composition law, written with the frame labels rather than with the indices $1,2$ of the source.
@@ -296,7 +296,7 @@ The one genuinely new object in the source's programme is not a change of basis 
 
 The algebra of physical space, $\mathrm{Cl}_{3,0}$, is the biquaternion algebra read as a real algebra, and its paravector space is the Hermitian subspace $\mathbb{B}_{\Psi}$, with the imaginary vectors $i\vec e_{\imath}$ as its three vector directions. Its quaternion conjugation ${}^{\natural}$ negates the three vector units and fixes $e_t$ and $i$; the star ${}^{*}$ fixes the three imaginary vectors and negates $i$, and it is the identity on $\mathbb{B}_{\Psi}$. Its Minkowski form $p\,p^{\natural}=(p_t^2-\vec p\cdot\vec p)e_t$ is the negative of the corpus norm of the material element $i\,p^{\natural}$, and the scalar part of $p\,q^{\natural}$ is the Minkowski inner product of two spacetime vectors.
 
-The proper velocity $\tilde V_{\Phi,\mathrm p}=\gamma(e_t+\beta i\vec u_{\mathrm{rap}})=\tilde U_{\Psi,\mathrm b}^{2}$ is unimodular, and the four-velocity is its material image, $\tilde V_{\Phi}=i\,\tilde V_{\Phi,\mathrm p}^{\natural}$. The boost of a paravector is the **rule** $p\mapsto\tilde V_{\Phi,\mathrm p}p_\parallel+p_\perp$, which fixes the part orthogonal to the boost plane and multiplies the coplanar part by the proper velocity; in the series' conventions this is the rotor congruence $\tilde U_{\Psi,\mathrm b}p\tilde U_{\Psi,\mathrm b}^{*}$, and the congruence multiplies the coplanar part on the left by the proper velocity while it fixes the orthogonal part. Biparavectors are the six planes — the pure subspace $\mathbb{B}_{V}$, three imaginary vector units and three real ones — and the field strength is one of them.
+The proper velocity $\tilde V_{\Phi,\mathrm p}=\gamma(e_t+\tanh\theta_{\mathrm{rap}} i\vec u_{\mathrm{rap}})=\tilde U_{\Psi,\mathrm b}^{2}$ is unimodular, and the four-velocity is its material image, $\tilde V_{\Phi}=i\,\tilde V_{\Phi,\mathrm p}^{\natural}$. The boost of a paravector is the **rule** $p\mapsto\tilde V_{\Phi,\mathrm p}p_\parallel+p_\perp$, which fixes the part orthogonal to the boost plane and multiplies the coplanar part by the proper velocity; in the series' conventions this is the rotor congruence $\tilde U_{\Psi,\mathrm b}p\tilde U_{\Psi,\mathrm b}^{*}$, and the congruence multiplies the coplanar part on the left by the proper velocity while it fixes the orthogonal part. Biparavectors are the six planes — the pure subspace $\mathbb{B}_{V}$, three imaginary vector units and three real ones — and the field strength is one of them.
 
 Rotors compose by multiplication and the composite is a norm-one element whose polar word has the Wigner rotation as its rotor factor; proper velocities compose by a product only for collinear boosts. The paravector interpretation is a presentation of the corpus's algebra with a real time and a one-sided boost; it introduces no new physics, and the one new identity of the source's programme is the boost of a plane wave.
 
@@ -315,7 +315,7 @@ Rotors compose by multiplication and the composite is a norm-one element whose p
 | $i\,p^{\natural}$ | Material element of the same event; the dual $ip$ is the reflected event |
 | $\vec u_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | Unit directions of the velocity and of the boost |
 | $\tilde U_{\Psi,\mathrm b}$ | Frame rotor, a Hermitian unit paravector |
-| $\tilde V_{\Phi,\mathrm p}=\tilde U_{\Psi,\mathrm b}^{2}$ | Proper velocity, unimodular, $\gamma(e_t+\beta i\vec u_{\mathrm{rap}})$ |
+| $\tilde V_{\Phi,\mathrm p}=\tilde U_{\Psi,\mathrm b}^{2}$ | Proper velocity, unimodular, $\gamma(e_t+\tanh\theta_{\mathrm{rap}} i\vec u_{\mathrm{rap}})$ |
 | $\tilde V_{\Phi}=i\,\tilde V_{\Phi,\mathrm p}^{\natural}$ | Four-velocity, in $\mathbb{B}_{\Phi}$ |
 | $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-vector factor of the complete polar decomposition |
 | $p_\parallel,\ p_\perp$ | Coplanar and orthogonal parts relative to the boost plane |

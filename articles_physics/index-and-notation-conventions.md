@@ -135,7 +135,7 @@ The twelve algebraic structures carry no code at all. A product is written by it
 | the central character of a one-dimensional invariant subspace | $\varsigma_{\mathrm{ctr}}$ |
 | the $\eta$ and $\eta'$ mesons | $\digamma_{\mathrm{mes}}$ |
 | Rindler time | $\upsilon_{\mathrm{rnd}}$ |
-| a kinematic rapidity | $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{bst}}$ |
+| a kinematic rapidity | $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rap}}$ |
 | baryon asymmetry | $\digamma_{\mathrm{bau}}$ |
 | magnetic diffusivity | $\digamma_{\mathrm{dif}}$ |
 | the eta invariant | $\varsigma_{\mathrm{aPS}}$ |

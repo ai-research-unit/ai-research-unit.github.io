@@ -25,7 +25,7 @@ The trap in this subject is to *assert* the thermality — to write down the exp
 
 **Relation to the parent.** *The KMS Condition and the Biquaternion Framework* is the parent article. It establishes two facts that this article uses unchanged: the imaginary time of the material sector is intrinsic, and the modular Hamiltonian $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$ of a finite-dimensional Gibbs state is a Hermitian element of $\mathbb{B}_{\Psi}$. It also leaves a gap, which is stated here rather than filled silently. Its modular Hamiltonian is defined through a density matrix in a **finite-dimensional** setting. The wedge-restricted Minkowski vacuum is a state on a field algebra; it is not given by a density matrix, and the parent neither defines the modular operator $\mathcal{M}_{\mathrm{mod}}$ nor the modular flow in that setting. The identification of the modular flow with the boost is the **Bisognano–Wichmann theorem** — established physics, imported here, not derived from the biquaternion algebra. What this article does with the gap is make the flow geometric in the one case where the standard theorem supplies it, and label precisely what remains outside the framework.
 
-- **Established, and recomputed below.** In the right wedge, the boost Killing vector $\zeta=r_x\partial/\partial r'_t+r'_t\partial/\partial r_x$ is future-directed; a boost by rapidity $\theta_{\mathrm{bst}}$ shifts Rindler time $\upsilon_{\mathrm{rnd}}$ by $\upsilon_{\mathrm{rnd}}\mapsto\upsilon_{\mathrm{rnd}}-\theta_{\mathrm{rap}}$ under the Lorentz rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec e_x$; the rotor lies in $\mathbb{B}_{\Psi}$, preserves $\mathbb{B}_{\Phi}$ and preserves the biquaternion norm. The massless two-point function along the orbit $\rho=\text{const}$ is $W=-\tfrac{1}{16\pi^2\rho^2}\sinh^{-2}\!\big(\tfrac{1}{2}(\delta\upsilon_{\mathrm{rnd}}-i\epsilon)\big)$ in the normalization used here; it is even and periodic under $\delta\upsilon_{\mathrm{rnd}}\mapsto\delta\upsilon_{\mathrm{rnd}}+2\pi i$, equivalently in imaginary proper time with period $\beta=2\pi/a$, giving the KMS strip $0<\mathrm{Im}\,\delta\tau<\beta$ and the boundary relation $W(\delta\tau+i\beta)=W(-\delta\tau)$. The surface gravity of the redshift-normalized boost $\xi=a\zeta$ is $\kappa=a$ on the horizon, so $T=\kappa/(2\pi)=a/(2\pi)$.
+- **Established, and recomputed below.** In the right wedge, the boost Killing vector $\zeta=r_x\partial/\partial r'_t+r'_t\partial/\partial r_x$ is future-directed; a boost by rapidity $\theta_{\mathrm{rap}}$ shifts Rindler time $\upsilon_{\mathrm{rnd}}$ by $\upsilon_{\mathrm{rnd}}\mapsto\upsilon_{\mathrm{rnd}}-\theta_{\mathrm{rap}}$ under the Lorentz rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec e_x$; the rotor lies in $\mathbb{B}_{\Psi}$, preserves $\mathbb{B}_{\Phi}$ and preserves the biquaternion norm. The massless two-point function along the orbit $\rho=\text{const}$ is $W=-\tfrac{1}{16\pi^2\rho^2}\sinh^{-2}\!\big(\tfrac{1}{2}(\delta\upsilon_{\mathrm{rnd}}-i\epsilon)\big)$ in the normalization used here; it is even and periodic under $\delta\upsilon_{\mathrm{rnd}}\mapsto\delta\upsilon_{\mathrm{rnd}}+2\pi i$, equivalently in imaginary proper time with period $\beta=2\pi/a$, giving the KMS strip $0<\mathrm{Im}\,\delta\tau<\beta$ and the boundary relation $W(\delta\tau+i\beta)=W(-\delta\tau)$. The surface gravity of the redshift-normalized boost $\xi=a\zeta$ is $\kappa=a$ on the horizon, so $T=\kappa/(2\pi)=a/(2\pi)$.
 - **Standard, and imported.** The Unruh effect itself; the Bisognano–Wichmann theorem; the KMS characterization of thermal equilibrium; the massless Wightman function and its pole structure; the definition of surface gravity.
 - **Interpretation.** Reading the modular flow as the biquaternionic boost flow, and the Rindler horizon as the zero-divisor cone, are structural interpretations of the standard construction. The algebra is consistent with them; it does not by itself force the thermal interpretation.
 - **Gaps, left visible.** The general modular operator of a field algebra is not constructed in the framework; the algebra of observables of a quantum field theory is infinite-dimensional, so the finite-dimensional interpretation of the modular flow as an inner automorphism is a model, not a derivation; and the framework does not derive thermality, only house it. These are collected in the open questions.
@@ -89,13 +89,13 @@ $$
 which is Hermitian, $G_1^\dagger=G_1$, and satisfies $G_1^2=e_t$. Its exponential is the **boost rotor** of the companion article on the Lorentz transformation,
 
 $$
-\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}}) = \exp\!\Big(\frac{\theta_{\mathrm{bst}}}{2}G_1\Big) = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec e_x \in \mathbb{B}_{\Psi},
+\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}}) = \exp\!\Big(\frac{\theta_{\mathrm{rap}}}{2}G_1\Big) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec e_x \in \mathbb{B}_{\Psi},
 $$
 
 which is Hermitian and of unit norm, $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural}=e_t$. It acts on the material sector by **rotor conjugation**
 
 $$
-\tilde R_\Phi \longmapsto \tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})\,\tilde R_\Phi\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}}),
+\tilde R_\Phi \longmapsto \tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\,\tilde R_\Phi\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}}),
 $$
 
 where we have used $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$. This is the two-sided action of the companion article on curved spacetime, not the commutator: for the boost generator the two differ, and it is the two-sided form that implements the boost.
@@ -119,7 +119,7 @@ $$
 r'_t \longmapsto r'_t - 2s\,r_x, \qquad r_x \longmapsto r_x - 2s\,r'_t
 $$
 
-for the flow parameter $s=\theta_{\mathrm{bst}}/2$. This is the sign that has to be fixed before anything else can be done; we record it explicitly and use the inverse orientation that advances $\upsilon_{\mathrm{rnd}}$ when we need a direction. The same computation shows that the boost preserves the biquaternion norm, $\langle\tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=\langle\tilde R_\Phi\rangle_{\natural}$, so $R$ is mapped to itself and the horizon to itself. Two checks beyond the case that suggested the formulas are recorded in the companion: the rotor maps $\upsilon_{\mathrm{rnd}}$ to $\upsilon_{\mathrm{rnd}}-\theta_{\mathrm{rap}}$ on an independently chosen orbit, and the biquaternion norm is preserved on a general element of $\mathbb{B}_{\Phi}$.
+for the flow parameter $s=\theta_{\mathrm{rap}}/2$. This is the sign that has to be fixed before anything else can be done; we record it explicitly and use the inverse orientation that advances $\upsilon_{\mathrm{rnd}}$ when we need a direction. The same computation shows that the boost preserves the biquaternion norm, $\langle\tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=\langle\tilde R_\Phi\rangle_{\natural}$, so $R$ is mapped to itself and the horizon to itself. Two checks beyond the case that suggested the formulas are recorded in the companion: the rotor maps $\upsilon_{\mathrm{rnd}}$ to $\upsilon_{\mathrm{rnd}}-\theta_{\mathrm{rap}}$ on an independently chosen orbit, and the biquaternion norm is preserved on a general element of $\mathbb{B}_{\Phi}$.
 
 **Which wedge.** The two wedges have opposite orientation. The boost generator whose flow is future-directed on $R$ is past-directed on $L$, so the modular Hamiltonians of the two wedges satisfy $H_{\mathrm{modular},L}=-H_{\mathrm{modular},R}$, and the surface gravities have opposite signs. The temperature is built from $|\kappa|=a$, so it is the same for both; but a statement about "the modular Hamiltonian" that omits the wedge is ambiguous, and we keep the wedge explicit.
 
@@ -167,7 +167,7 @@ $$
 \alpha_s:\ \tilde R_\Phi \longmapsto \tilde U_{\Psi,\mathrm b}(-2\pi s)\,\tilde R_\Phi\,\tilde U_{\Psi,\mathrm b}(-2\pi s),
 $$
 
-the argument $-2\pi s$ being the orientation that advances $\upsilon_{\mathrm{rnd}}$ (the opposite sign gives the left wedge). The sign is the one fixed above: the abstract boost by rapidity $2\pi s$ is represented here by the **inverse** rotor $\tilde U_{\Psi,\mathrm b}(-2\pi s)$ precisely because $\tilde U_{\Psi,\mathrm b}(+\theta_{\mathrm{bst}})$ shifts $\upsilon_{\mathrm{rnd}}$ by $-\theta_{\mathrm{bst}}$. Three features of this are worth separating.
+the argument $-2\pi s$ being the orientation that advances $\upsilon_{\mathrm{rnd}}$ (the opposite sign gives the left wedge). The sign is the one fixed above: the abstract boost by rapidity $2\pi s$ is represented here by the **inverse** rotor $\tilde U_{\Psi,\mathrm b}(-2\pi s)$ precisely because $\tilde U_{\Psi,\mathrm b}(+\theta_{\mathrm{rap}})$ shifts $\upsilon_{\mathrm{rnd}}$ by $-\theta_{\mathrm{rap}}$. Three features of this are worth separating.
 
 - **The generator is in $\mathbb{B}_{\Psi}$.** The modular Hamiltonian is represented by a Hermitian element of the informational sector, in agreement with the parent's algebraic fact that $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$ lies in $\mathbb{B}_{\Psi}$. Here the element is $G_1=i\vec e_x$, the boost generator, and the agreement is exact up to that normalization rather than analogical.
 - **The flow is an inner automorphism of the algebra** by a one-parameter family of unit-norm Hermitian rotors in $\mathbb{B}_{\Psi}$. In the finite-dimensional model in which observables are elements of $\mathbb{B}$, this realizes the modular flow as conjugation. In a genuine field theory the observable algebra is infinite-dimensional and the flow is not inner; the identification is a model, and it is flagged as such.
@@ -311,7 +311,7 @@ in agreement with the imaginary-time route. The two computations are independent
 The boost is invertible for every finite rapidity, so its polar word has scale one and no phase:
 
 $$
-\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
+\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 \qquad
 \varrho=1,\quad \theta_{\mathrm{pha}}=0,\quad \tilde u_{\mathrm r}=e_t,
 $$
@@ -321,17 +321,17 @@ with the boost factor equal to the element itself. The rapidity is twice the Ham
 **The scale collapse.** Write the rotor on the two idempotents of its axis, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_x)$:
 
 $$
-\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})=e^{\theta_{\mathrm{bst}}/2}\,\tilde\Pi_{\mathrm{id},+} + e^{-\theta_{\mathrm{bst}}/2}\,\tilde\Pi_{\mathrm{id},-} .
+\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=e^{\theta_{\mathrm{rap}}/2}\,\tilde\Pi_{\mathrm{id},+} + e^{-\theta_{\mathrm{rap}}/2}\,\tilde\Pi_{\mathrm{id},-} .
 $$
 
 At finite $\theta_{\mathrm{rap}}$ both terms are nonzero. As $\theta_{\mathrm{rap}}\to\infty$ the second vanishes and the first diverges, so the rotor has no limit in the algebra. The **renormalised** rotor does:
 
 $$
-e^{-\theta_{\mathrm{bst}}/2}\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\longrightarrow\tilde\Pi_{\mathrm{id},+},
+e^{-\theta_{\mathrm{rap}}/2}\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\longrightarrow\tilde\Pi_{\mathrm{id},+},
 \qquad \theta_{\mathrm{rap}}\to\infty,
 $$
 
-with the error $e^{-\theta_{\mathrm{rap}}}/2$ on each coefficient. The limit is a Hermitian idempotent and therefore a null element, $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural}=0$. This is the boundary value computed at infinite rapidity: the scale $\varrho=e^{-\theta_{\mathrm{bst}}/2}$ collapses, the rapidity diverges, and the direction $e_t+i\vec e_x$ survives.
+with the error $e^{-\theta_{\mathrm{rap}}}/2$ on each coefficient. The limit is a Hermitian idempotent and therefore a null element, $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural}=0$. This is the boundary value computed at infinite rapidity: the scale $\varrho=e^{-\theta_{\mathrm{rap}}/2}$ collapses, the rapidity diverges, and the direction $e_t+i\vec e_x$ survives.
 
 **The rate.** The rapidity is not a free parameter along the orbit; it is the Rindler time. On the orbit $\rho=\text{const}$ the proper time is $\tau=\rho\upsilon_{\mathrm{rnd}}$, and a boost by $\theta_{\mathrm{rap}}$ advances $\upsilon_{\mathrm{rnd}}$ by $\theta_{\mathrm{rap}}$, so
 
@@ -370,7 +370,7 @@ The Unruh temperature does not depend on the statistics of the field. The KMS bo
 
 **Established (physics).** The Unruh effect and the temperature $T=\frac{a}{4\pi^{2}}$; the Bisognano–Wichmann theorem; the KMS characterization of thermal equilibrium and its boundary relation; the massless Wightman function and its pole structure; the definition of surface gravity and its value $\kappa=a$ for the redshift-normalized boost.
 
-**Established (algebra), recomputed here.** The boost rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec e_x$ lies in $\mathbb{B}_{\Psi}$, is Hermitian and of unit norm, and preserves $\mathbb{B}_{\Phi}$ and the biquaternion norm; it shifts the Rindler time by $\upsilon_{\mathrm{rnd}}\mapsto\upsilon_{\mathrm{rnd}}-\theta_{\mathrm{rap}}$; its generator is $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ with the two-sided action; the horizon is the zero-divisor cone of $\mathbb{B}_{\Phi}$.
+**Established (algebra), recomputed here.** The boost rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec e_x$ lies in $\mathbb{B}_{\Psi}$, is Hermitian and of unit norm, and preserves $\mathbb{B}_{\Phi}$ and the biquaternion norm; it shifts the Rindler time by $\upsilon_{\mathrm{rnd}}\mapsto\upsilon_{\mathrm{rnd}}-\theta_{\mathrm{rap}}$; its generator is $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ with the two-sided action; the horizon is the zero-divisor cone of $\mathbb{B}_{\Phi}$.
 
 **Interpretation.** Reading the modular flow as the biquaternionic boost flow, and the Rindler horizon as the zero-divisor cone, are structural interpretations. The algebra is consistent with them and makes the flow explicit in the finite-dimensional model; it does not force the thermal interpretation.
 
@@ -399,7 +399,7 @@ The Unruh temperature does not depend on the statistics of the field. The KMS bo
 
 ## Summary
 
-An observer of constant proper acceleration $a$ in the Minkowski vacuum is confined to a Rindler wedge, and the vacuum restricted to that wedge is a thermal state with respect to the boost flow. In the biquaternion framework the wedge is a region of the material sector $\mathbb{B}_{\Phi}$ bounded by the **zero-divisor cone**, and the boost flow is generated by the Hermitian element $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ acting on $\mathbb{B}_{\Phi}$ by the two-sided rotor conjugation $\tilde R_\Phi\mapsto\tilde U_{\Psi,\mathrm b}\,\tilde R_\Phi\,\tilde U_{\Psi,\mathrm b}$ with $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec e_x$.
+An observer of constant proper acceleration $a$ in the Minkowski vacuum is confined to a Rindler wedge, and the vacuum restricted to that wedge is a thermal state with respect to the boost flow. In the biquaternion framework the wedge is a region of the material sector $\mathbb{B}_{\Phi}$ bounded by the **zero-divisor cone**, and the boost flow is generated by the Hermitian element $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ acting on $\mathbb{B}_{\Phi}$ by the two-sided rotor conjugation $\tilde R_\Phi\mapsto\tilde U_{\Psi,\mathrm b}\,\tilde R_\Phi\,\tilde U_{\Psi,\mathrm b}$ with $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec e_x$.
 
 By the Bisognano–Wichmann theorem — imported, not derived — the modular operator of the vacuum on the wedge is $\mathcal{M}_{\mathrm{mod}}=\exp(-2\pi H_{\mathrm{modular,boost}})$, so the modular flow is the boost by rapidity $2\pi s$; this realizes the parent's abstract modular Hamiltonian as the boost generator, whose image in the algebra is the Hermitian element $i\vec e_x\in\mathbb{B}_{\Psi}$. The thermality is derived from the two-point function. Along the accelerated orbit the massless Wightman function is
 
@@ -438,7 +438,7 @@ The framework supplies the algebraic home: the horizon as the zero-divisor cone,
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_x)$ | Idempotents of the boost axis; the horizon limit of the renormalised rotor is $\tilde\Pi_{\mathrm{id},+}$ |
 | $d\theta_{\mathrm{rap}}/d\tau=a$ | Rapidity rate along the orbit; the redshifted rate is $\kappa$ |
 | $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ | Boost generator (Hermitian) |
-| $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec e_x$ | Boost rotor (Hermitian, unit norm) |
+| $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec e_x$ | Boost rotor (Hermitian, unit norm) |
 | $\tilde R_\Phi\mapsto\tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}$ | Boost = rotor conjugation on $\mathbb{B}_{\Phi}$ |
 | $H_{\mathrm{modular,boost}},\ \mathcal{M}_{\mathrm{mod}}=\exp(-2\pi H_{\mathrm{modular,boost}})$ | Boost Hamiltonian; modular operator (Bisognano–Wichmann) |
 | $\alpha_s$ | Modular flow = boost by rapidity $2\pi s$ |

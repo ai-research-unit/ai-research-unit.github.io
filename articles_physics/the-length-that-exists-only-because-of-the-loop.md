@@ -19,7 +19,7 @@ $$
 of sixteen components have zero mass, so the numerator does not exist for any of them, and the corner's parameter is
 undefined rather than small. At the one-loop minimum the masses are generated and the numerator exists — but it is
 then a *loop* quantity, so $\varepsilon_{\mathrm{ad}}$'s numerator is the output of the calculation $\varepsilon_{\mathrm{ad}}$ is supposed to
-organise. And because a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$ is likewise
+organise. And because a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\sinh\theta_{\mathrm{rap}})=\operatorname{csch}\theta_{\mathrm{rap}}$ is likewise
 undefined at tree level on all sixteen.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$. One loop where the minimum is mentioned; leading log.
@@ -50,7 +50,7 @@ about a hierarchy between a probe and a particle.
 | $\lambda$ | the process | present | present |
 | $\bar\lambda_{C}=1/4\pi^{2}m$ | the theory | absent: $m=0$ on all sixteen | present: $m_{i}$ from $\partial^{2}V_{\mathrm{eff}}$ |
 | $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ | the ratio | undefined | defined, and a loop object |
-| $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ | the boost | undefined: no rest frame | defined per massive mode |
+| $\varepsilon_{\mathrm{ad}}=1/(\sinh\theta_{\mathrm{rap}})$ | the boost | undefined: no rest frame | defined per massive mode |
 
 **Why the table is the article.** Two of the four rows are the same statement read twice: the ratio and the identity
 both presuppose a mass, and the mass is the one thing the case does not have at tree level. A reader who expects the
@@ -134,7 +134,7 @@ neglecting the terms that produced it.
 ## The Identity and the Rest Frame
 
 **What the identity says.** In the parent the corner's parameter is identified with a boost's inverse Lorentz factor,
-$\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$, on the scalars. That identification is what lets the short-wavelength corner be read as
+$\varepsilon_{\mathrm{ad}}=1/(\sinh\theta_{\mathrm{rap}})$, on the scalars. That identification is what lets the short-wavelength corner be read as
 a kinematic corner: long probe wavelength, non-relativistic mode, the same small number on both sides. In the parameter it is $\varepsilon_{\mathrm{ad}}=\operatorname{csch}\theta_{\mathrm{rap}}$, one angle for the whole row, and the corner is its infinite-rapidity edge.
 
 **Why a rest frame is needed.** $\gamma$ and $\beta$ are defined relative to a frame in which the mode is at rest. A

@@ -82,7 +82,7 @@ $$
 \qquad \tilde X^{2}=+\theta_{\mathrm{rap}}^{2},\quad X_{\mathrm{uni}}^{2}=+e_t .
 $$
 
-This is the boost family: $X_{\mathrm{uni}}=i\vec u_{\mathrm b}$ and $\theta_{\mathrm{rap}}=\tfrac12\theta_{\mathrm{rap}}$, so the formula is $\cosh\tfrac{\theta_{\mathrm{bst}}}{2}+\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$.
+This is the boost family: $X_{\mathrm{uni}}=i\vec u_{\mathrm b}$ and $\theta_{\mathrm{rap}}=\tfrac12\theta_{\mathrm{rap}}$, so the formula is $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$.
 
 The menu writes the split case with the letter $\Rho$ for what is $\theta_{\mathrm{rap}}$ here and the compact case with the same letter for the real $\Rho$. Both are the same complex modulus evaluated on two different ranges of the complex plane, and the one formula above covers both.
 
@@ -244,7 +244,7 @@ Six real numbers, the real and imaginary parts of the three complex components o
 ### Cartan Coordinates
 
 $$
-\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
+\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
 six numbers $(\theta_{\mathrm{rap}},\vec u_{\mathrm b};\theta_{\mathrm{rot}},\vec u_{\mathrm r})$ with the directions on spheres. The ranges are

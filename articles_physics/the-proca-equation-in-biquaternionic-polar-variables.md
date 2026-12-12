@@ -88,25 +88,25 @@ $$
 \tilde A_\Phi=\mp\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}=\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b},
 $$
 
-the two signs being one pair written twice. The scalar potential is $a'_t=\varepsilon \varrho\cosh\frac{\theta_{\mathrm{bst}}}{2}$, so $\varepsilon=\mathrm{sign}\,a'_t$; the continuous parameters are $\varrho$, the rapidity and the two angles of $\vec u_{\mathrm b}$, and $\varepsilon$ is a label.
+the two signs being one pair written twice. The scalar potential is $a'_t=\varepsilon \varrho\cosh\frac{\theta_{\mathrm{rap}}}{2}$, so $\varepsilon=\mathrm{sign}\,a'_t$; the continuous parameters are $\varrho$, the rapidity and the two angles of $\vec u_{\mathrm b}$, and $\varepsilon$ is a label.
 
 **Spacelike branch.** Let $\langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}$. The first form is excluded by its norm, which is $-\varrho^{2}$ whatever the boost, so the decomposition has to be built from the direction. Write $\tilde A_\Phi=\varrho\tilde U\vec u$ with $\vec u$ a real unit vector. The boost of axis $\vec u$ is built from $e_t$ and $i\vec u$, both of which commute with $\vec u$, so $\tilde U\vec u=\vec u\tilde U$, and
 
 $$
 \tilde A_\Phi^{*}=\overline{\tilde A_\Phi}^{\natural}
-=\varrho\cosh\frac{\theta_{\mathrm{bst}}}{2}\vec u^{\natural}+i\,\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}
-=-\varrho\cosh\frac{\theta_{\mathrm{bst}}}{2}\vec u+i\,\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}
+=\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2}\vec u^{\natural}+i\,\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}
+=-\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2}\vec u+i\,\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}
 =-\tilde A_\Phi ,
 $$
 
 so the element is anti-Hermitian with no condition left over. In components,
 
 $$
-\tilde A_\Phi=\varrho\Bigl(\cosh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u\vec u\Bigr)
-=-i\,\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+\varrho\cosh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u ,
+\tilde A_\Phi=\varrho\Bigl(\cosh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u\vec u\Bigr)
+=-i\,\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u ,
 $$
 
-so $a'_t=-\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}$ and $\vec A=\varrho\cosh\frac{\theta_{\mathrm{bst}}}{2}\vec u$. The norm is $\varrho^{2}(\cosh^{2}-\sinh^{2})=\varrho^{2}$, and the rapidity is signed on this branch, because $\vec A$ points along $+\vec u$ and the sign of $a'_t$ must be carried by the rapidity.
+so $a'_t=-\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}$ and $\vec A=\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2}\vec u$. The norm is $\varrho^{2}(\cosh^{2}-\sinh^{2})=\varrho^{2}$, and the rapidity is signed on this branch, because $\vec A$ points along $+\vec u$ and the sign of $a'_t$ must be carried by the rapidity.
 
 **The locking is a consequence, not an extra condition.** The axis appears in the boost as $i\vec u$ and in the field as $\vec u$; it is one vector, so the boost axis and the direction of $\vec A$ are one parameter pair and not two. That is the whole content of the locking, and it is why the spacelike branch has four parameters — $\varrho$, one signed rapidity, two angles — and not five. Geometrically the branch is the hyperboloid $\vec A^{2}-(a'_t)^{2}=\varrho^{2}$, which is $\mathbb{R}_{+}\times S^{2}\times\mathbb{R}$ with the coordinates $\varrho$, $\vec u$ and the signed rapidity, and the reconstruction is everywhere smooth because a spacelike four-vector has $\vec A\neq0$.
 
@@ -120,29 +120,29 @@ $$
 \boxed{\;
 \tilde A_\Phi=
 \begin{cases}
-\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}},\vec u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^2<0,\\[4pt]
-\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}},\vec u)\,, & \langle\tilde A_\Phi\rangle_\natural=+\varrho^2>0,
+\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^2<0,\\[4pt]
+\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u)\,, & \langle\tilde A_\Phi\rangle_\natural=+\varrho^2>0,
 \end{cases}
 \qquad
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}
 \;}
 $$
 
-with $\varrho>0$, $\varepsilon=\pm1$, $\theta_{\mathrm{rap}}\ge0$ and $\vec u_{\mathrm b}\in S^2$ on the timelike branch, and $\theta_{\mathrm{rap}}\in\mathbb{R}$ with the axis $\vec u$ locked to the direction of $\vec A$ on the spacelike branch.
+with $\varrho>0$, $\varepsilon=\pm1$, $\theta_{\mathrm{rap}}\ge0$ and $\vec u_{\mathrm{rap}}\in S^2$ on the timelike branch, and $\theta_{\mathrm{rap}}\in\mathbb{R}$ with the axis $\vec u$ locked to the direction of $\vec A$ on the spacelike branch.
 
 In components the two branches read
 
 $$
-\text{timelike:}\quad a'_t=\varepsilon\,\varrho\cosh\frac{\theta_{\mathrm{bst}}}{2},\quad \vec A=-\varepsilon\,\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b};
+\text{timelike:}\quad a'_t=\varepsilon\,\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2},\quad \vec A=-\varepsilon\,\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b};
 $$
 
 $$
-\text{spacelike:}\quad a'_t=-\varrho\sinh\frac{\theta_{\mathrm{bst}}}{2},\quad \vec A=\varrho\cosh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u,\quad \vec u=\frac{\vec A}{\lvert\vec A\rvert}.
+\text{spacelike:}\quad a'_t=-\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2},\quad \vec A=\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u,\quad \vec u=\frac{\vec A}{\lvert\vec A\rvert}.
 $$
 
 **The count is four on each branch.** The timelike branch has $\varrho$, the two angles of $\vec u_{\mathrm b}$, the rapidity, and the discrete $\varepsilon$: four continuous parameters and one sign, for four components with a fixed sign of the norm. The spacelike branch has $\varrho$, the signed rapidity and the two angles of $\vec u$: four continuous parameters, no sign. The Minkowski square is $-\varrho^2$ on the first and $+\varrho^2$ on the second, so the two branches meet only on the light cone, which neither contains.
 
-**Uniqueness.** On the timelike branch $\varrho=\sqrt{-\langle\tilde A_\Phi\rangle_\natural}$ and $\varepsilon=\mathrm{sign}\,a'_t$; the boost is recovered from $\cosh\frac{\theta_{\mathrm{bst}}}{2}=\lvert a'_t\rvert/\varrho$ and $\sinh\frac{\theta_{\mathrm{bst}}}{2}=\lvert\vec A\rvert/\varrho$, and $\vec u_{\mathrm b}=-\varepsilon\vec A/\lvert\vec A\rvert$. The reconstruction fails only at $\vec A=0$, where the axis is undefined: that is the coordinate singularity of the branch, at the pure scalar-potential line, and it is a property of the chart and not of the field. On the spacelike branch $\vec u=\vec A/\lvert\vec A\rvert$ is determined by the field, and so is $\varrho=\sqrt{\langle\tilde A_\Phi\rangle_\natural}$ and $\theta_{\mathrm{rap}}=2\,\mathrm{arsinh}(-a'_t/\varrho)$; the reconstruction is unique with no singularity, because a spacelike four-vector always has $\vec A\neq0$.
+**Uniqueness.** On the timelike branch $\varrho=\sqrt{-\langle\tilde A_\Phi\rangle_\natural}$ and $\varepsilon=\mathrm{sign}\,a'_t$; the boost is recovered from $\cosh\frac{\theta_{\mathrm{rap}}}{2}=\lvert a'_t\rvert/\varrho$ and $\sinh\frac{\theta_{\mathrm{rap}}}{2}=\lvert\vec A\rvert/\varrho$, and $\vec u_{\mathrm b}=-\varepsilon\vec A/\lvert\vec A\rvert$. The reconstruction fails only at $\vec A=0$, where the axis is undefined: that is the coordinate singularity of the branch, at the pure scalar-potential line, and it is a property of the chart and not of the field. On the spacelike branch $\vec u=\vec A/\lvert\vec A\rvert$ is determined by the field, and so is $\varrho=\sqrt{\langle\tilde A_\Phi\rangle_\natural}$ and $\theta_{\mathrm{rap}}=2\,\mathrm{arsinh}(-a'_t/\varrho)$; the reconstruction is unique with no singularity, because a spacelike four-vector always has $\vec A\neq0$.
 
 **Compared with the Schrödinger word, two of the four factors are gone.** A real four-vector has no phase to endow with a parameter, so the central factor has nothing to carry; and the rotor has collapsed, to a sign on the timelike branch and to the direction $\vec u$ on the spacelike one. The word has two brackets, not four, and the missing two are exactly the phase and the rotor angle. The next section proves that in the algebra, and it is the local statement of the difference.
 
@@ -159,9 +159,9 @@ $$
 Write $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$ for the frame bracket, with $\partial_{\imath}=\partial/\partial R_{\imath}$. Its decomposition is fixed by the two elementary derivatives of the boost,
 
 $$
-\Gamma_{\imath}=\tfrac12\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}\,i\vec u_{\mathrm b}
-+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\cosh\frac{\theta_{\mathrm{bst}}}{2}\,\frac{\partial\vec u_{\mathrm b}}{\partial R_{\imath}}
-+\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}\frac{\partial\vec u_{\mathrm b}}{\partial R_{\imath}},
+\Gamma_{\imath}=\tfrac12\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}\,i\vec u_{\mathrm{rap}}
++i\sinh\frac{\theta_{\mathrm{rap}}}{2}\cosh\frac{\theta_{\mathrm{rap}}}{2}\,\frac{\partial\vec u_{\mathrm b}}{\partial R_{\imath}}
++\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\frac{\partial\vec u_{\mathrm b}}{\partial R_{\imath}},
 $$
 
 in which the first term is a Hermitian vector, the second is a Hermitian vector because $i$ times a real vector is Hermitian, and the third is a real vector because $\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ has no scalar part. So the frame bracket carries two types and no more, and its scalar part vanishes identically.
@@ -182,8 +182,8 @@ where the conjugation by $\vec u$ acts on the boost generator and returns a boos
 | --- | --- | --- | --- |
 | scale | real central scalar | $\partial_{\imath}\ln \varrho$ | $\partial_{\imath}\ln \varrho$ |
 | phase | central imaginary | $0$ identically | $0$ identically |
-| frame, rapidity part | Hermitian vector | $\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm b}$ | $-\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u$ |
-| frame, axis part | real vector | $\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ | $-\vec u\partial_{\imath}\vec u$ and the conjugated rapidity term |
+| frame, rapidity part | Hermitian vector | $\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm{rap}}$ | $-\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u$ |
+| frame, axis part | real vector | $\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ | $-\vec u\partial_{\imath}\vec u$ and the conjugated rapidity term |
 
 **The absence of the central bracket is the whole difference.** In the spinor case the central bracket is the gradient of the angle and it is the guidance equation: $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$. In the material sector there is no central bracket at all, so there is no phase gradient, no guidance, and no Madelung pair. What replaces it is a direction $\vec u$ carried by the frame, and the transport of that direction is a real-vector bracket, which the spinor's rotor also has. The material sector keeps the scale, the boost and the rotor's rôle, and it loses the phase. That is the polar form of "the Proca field is real".
 
@@ -229,9 +229,9 @@ where the second display is an equation in the scalar-free part of $\mathbb{B}$,
 
 **Why the scalar-free equation subtracts a trace.** The Maurer–Cartan term $\sum_{\imath}(\partial_{\imath}\Gamma_{\imath}+\Gamma_{\imath}^2)$ is not scalar-free: its scalar part is $\sum_{\imath}\mathrm{Sc}(\Gamma_{\imath}^2)$, and that piece is already the source of the first equation. Splitting the identity into scalar and scalar-free parts therefore requires the subtraction, and the second display without it would carry a scalar component that duplicates the first. The cross term needs no correction, because $\mathrm{Sc}(\Gamma_{\imath})=0$ identically. The two displays together are the identity, and neither alone is.
 
-**The subtraction is empty on a fixed axis.** For $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm b}$ the square is $\Gamma_{\imath}^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rap}})^{2}(i\vec u_{\mathrm b})^{2}=\tfrac14(\partial_{\imath}\theta_{\mathrm{rap}})^{2}$, a central element, so $\mathrm{Sc}(\Gamma_{\imath}^2)=\Gamma_{\imath}^2$ and the subtraction removes nothing. That is why the fixed-axis reduction below is unaffected, and why a form derived only on a fixed axis cannot reveal the missing term.
+**The subtraction is empty on a fixed axis.** For $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm{rap}}$ the square is $\Gamma_{\imath}^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rap}})^{2}(i\vec u_{\mathrm{rap}})^{2}=\tfrac14(\partial_{\imath}\theta_{\mathrm{rap}})^{2}$, a central element, so $\mathrm{Sc}(\Gamma_{\imath}^2)=\Gamma_{\imath}^2$ and the subtraction removes nothing. That is why the fixed-axis reduction below is unaffected, and why a form derived only on a fixed axis cannot reveal the missing term.
 
-**The first equation is a Klein–Gordon equation with a source.** The source is $\sum_{\imath}\mathrm{Sc}(\Gamma_{\imath}^2)$, the trace of the square of the frame's Maurer–Cartan form. It vanishes when the frame is constant, and it is positive for a pure rapidity gradient, because $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm b}$ gives $\Gamma_{\imath}^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rap}})^2(i\vec u_{\mathrm b})^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rap}})^2$ using $(i\vec u_{\mathrm b})^2=+e_t$. So
+**The first equation is a Klein–Gordon equation with a source.** The source is $\sum_{\imath}\mathrm{Sc}(\Gamma_{\imath}^2)$, the trace of the square of the frame's Maurer–Cartan form. It vanishes when the frame is constant, and it is positive for a pure rapidity gradient, because $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm{rap}}$ gives $\Gamma_{\imath}^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rap}})^2(i\vec u_{\mathrm{rap}})^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rap}})^2$ using $(i\vec u_{\mathrm{rap}})^2=+e_t$. So
 
 $$
 \bigl(\Box_\Phi-4\pi^{2}\nu_m^2\bigr)\varrho+\tfrac14\,\varrho\sum_{\imath}\Bigl(\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}\Bigr)^2=0
@@ -240,10 +240,10 @@ $$
 
 This is the closest analogue in this sector to the quantum potential of the scalar case: a term quadratic in the gradient of an angular parameter, added to the mass equation of the modulus. It is not the same object, because there is no phase and the term is built from the rapidity, not from the phase.
 
-**The second equation is a transport law with a conservation form.** With the axis fixed, the frame bracket is $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm b}$ and $\Gamma_{\imath}^2$ is central, so the traceless part of the second display reduces to
+**The second equation is a transport law with a conservation form.** With the axis fixed, the frame bracket is $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm{rap}}$ and $\Gamma_{\imath}^2$ is central, so the traceless part of the second display reduces to
 
 $$
-\tfrac12 i\vec u_{\mathrm b}\Bigl(\Box_\Phi\theta_{\mathrm{rap}}+2\sum_{\imath}\frac{\partial\ln \varrho}{\partial R_{\imath}}\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}\Bigr)=0
+\tfrac12 i\vec u_{\mathrm{rap}}\Bigl(\Box_\Phi\theta_{\mathrm{rap}}+2\sum_{\imath}\frac{\partial\ln \varrho}{\partial R_{\imath}}\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}\Bigr)=0
 \qquad\Longleftrightarrow\qquad
 \sum_{\imath}\frac{\partial}{\partial R_{\imath}}\Bigl(\varrho^2\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}\Bigr)=0 .
 $$
@@ -260,11 +260,11 @@ $$
 S=\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)=\frac{\partial a'_t}{\partial r'_t}+\vec\nabla_\Phi\cdot\vec A ,
 $$
 
-and substituting the word gives, with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{bst}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{bst}}}{2}$,
+and substituting the word gives, with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{rap}}}{2}$,
 
 $$
 S=\varepsilon\Bigl[\mathrm{ch}\,\frac{\partial \varrho}{\partial r'_t}-\mathrm{sh}\,\vec u_{\mathrm b}\cdot\nabla \varrho
-+\tfrac12 r\,\mathrm{sh}\,\frac{\partial\theta_{\mathrm{rap}}}{\partial r'_t}-\tfrac12 r\,\mathrm{ch}\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rap}}-r\,\mathrm{sh}\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0 .
++\tfrac12 r\,\mathrm{sh}\,\frac{\partial\theta_{\mathrm{rap}}}{\partial r'_t}-\tfrac12 r\,\mathrm{ch}\,\vec u_{\mathrm{rap}}\cdot\nabla\theta_{\mathrm{rap}}-r\,\mathrm{sh}\,\vec\nabla_\Phi\cdot\vec u_{\mathrm{rap}}\Bigr]=0 .
 $$
 
 The display is the divergence of the four-vector written in the word's variables, and nothing more: the first two terms are $\partial_{r'_t}(\varepsilon r\,\mathrm{ch})$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon r\,\mathrm{sh}\vec u_{\mathrm b})$. It is one equation on four parameters, and on shell it removes one of them, leaving the three polarizations of the source article's count.
@@ -318,7 +318,7 @@ so the boost is fixed by the amplitude and the whole spacetime dependence sits i
 
 $$
 \tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\,
-\tilde U_{\Psi,\mathrm b}\bigl(\theta_{\mathrm{bst}},\vec u_{\mathrm b}\bigr)\,
+\tilde U_{\Psi,\mathrm b}\bigl(\theta_{\mathrm{rap}},\vec u_{\mathrm b}\bigr)\,
 \tilde u_{\mathrm r}\bigl(\theta_{\mathrm{rot}},\vec u_{\mathrm r}\bigr),
 $$
 
@@ -412,8 +412,8 @@ with the second in the traceless part; for a fixed axis they reduce to a massive
 | $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ | Field-strength biquaternion |
 | $\Box_\Phi=\Delta_\Phi-\partial^2/\partial{r'_t}^2$ | d'Alembertian of the corpus |
 | $\partial/\partial R_t=-i\,\partial/\partial r'_t$ | The time-slot derivative |
-| $\tilde U_{\Psi,\mathrm b}$ | Boost, $\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ |
-| $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | Rapidity and boost axis |
+| $\tilde U_{\Psi,\mathrm b}$ | Boost, $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ |
+| $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm{rap}}$ | Rapidity and boost axis |
 | $\vec u$ | Real unit vector, the direction of $\vec A$ on the spacelike branch |
 | $\varepsilon=\pm1$ | Sign of $a'_t$ on the timelike branch |
 | $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$ | Frame bracket, the Maurer–Cartan form |

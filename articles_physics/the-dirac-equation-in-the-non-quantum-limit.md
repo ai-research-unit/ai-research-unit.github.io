@@ -132,7 +132,7 @@ The velocity's law. The boost's connection transports $\tilde V_\Phi$, and its c
 $$
 \frac{d\vec\pi}{dt'}=ϙ\bigl(\vec E+\vec v\times\vec B\bigr),
 \qquad
-\vec\pi=\gamma m\vec v ,
+\vec\pi=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} ,
 $$
 
 which is the coupled companion's subject: §*The Coupled Limit* below states it in the mechanical variables, and *Relativistic Mechanics from the Dirac Wave*, §*The Connection, and the Lorentz Force*, derives it from the coupled eikonal. The spin enters nowhere in it, and that absence is exact: a boost does not rotate a transverse direction.
@@ -147,7 +147,7 @@ with $\vec\Omega_{\mathrm{sp}}$ the precession's angular velocity, whose two con
 
 Why the two laws are separate and why that is the family's structure. The boost and the rotor are two independent factors of the word, so their connections are two independent brackets, so their transport laws are two. **A reader who expects one equation at order one has counted the factors wrong**: four factors, four brackets, three laws at order one because the phase's is order zero.
 
-The current and the spin are exact and the limit does not produce them. $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi=i\gamma\rho_{\mathrm{num}}\,e_{t}+\rho_{\mathrm{num}}\gamma\vec v$ and $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$ are the parent's displays, valid for every field of the class. **They are not orders of an expansion**: the first is the density times a unit four-vector and the second is the density times a unit direction, and neither carries a derivative. The limit's role is to leave them standing while it orders everything that does carry one.
+The current and the spin are exact and the limit does not produce them. $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi=i\gamma\rho_{\mathrm{num}}\,e_{t}+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$ are the parent's displays, valid for every field of the class. **They are not orders of an expansion**: the first is the density times a unit four-vector and the second is the density times a unit direction, and neither carries a derivative. The limit's role is to leave them standing while it orders everything that does carry one.
 
 ## The Coupled Limit
 
@@ -182,9 +182,9 @@ $$
 \qquad\Longrightarrow\qquad
 \tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(i\,e_t+\vec v\bigr),
 \qquad
-\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
-\vec\pi=\gamma m\vec v ,
+\vec\pi=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} ,
 $$
 
 so the rapidity is the trajectory's and the four-velocity is the one the path has. The canonical wavevector is then the mechanical one plus the potential's share, $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi$. **A reader who keeps the canonical momentum in the frame's slot gets a boost that is not the trajectory's**, and the error is first order in the potential.
@@ -209,7 +209,7 @@ the free shell with the mechanical variables in place of the canonical ones. One
 
 **The polarisation is the free relation in the kinetic frame.** The chiral link is $\tilde\Xi_0^{L}=-\mathcal B_\Psi\tilde\Xi_0^{R}$ with $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$, and $\mathcal B_\Psi$ is now the kinetic boost. The two values are therefore related in the frame of the trajectory; in the canonical frame the same relation would carry a boost that is not the velocity's, and the difference is the potential's.
 
-**The two momenta are different objects with different laws.** $\vec p=\vec\pi+ϙ\vec A=\gamma m\vec v+ϙ\vec A$ and $\partial_{r'_t}S=\Pi_t-ϙ\xi_{\mathrm{pot}}$. The canonical momentum is conserved only where the potential is; the kinetic one is what the force changes. Nothing in the free limit showed the difference, because without a potential there is none.
+**The two momenta are different objects with different laws.** $\vec p=\vec\pi+ϙ\vec A=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}+ϙ\vec A$ and $\partial_{r'_t}S=\Pi_t-ϙ\xi_{\mathrm{pot}}$. The canonical momentum is conserved only where the potential is; the kinetic one is what the force changes. Nothing in the free limit showed the difference, because without a potential there is none.
 
 ### Order One: the Same Three Laws in the Mechanical Variables
 
@@ -226,7 +226,7 @@ and its content changes only through $\vec v$, which is now the kinetic velocity
 $$
 \frac{d\vec\pi}{dt'}=q\bigl(\vec E+\vec v\times\vec B\bigr),
 \qquad
-\vec\pi=\gamma m\vec v ,
+\vec\pi=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} ,
 $$
 
 the same identity the free limit's connection produced, read in the mechanical variables. It is not re-derived here: *Relativistic Mechanics from the Dirac Wave*, §*The Connection, and the Lorentz Force*, obtains it from the coupled eikonal, which is the same statement at order zero, and that derivation and this one are two readings of one identity.

@@ -1,0 +1,1369 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/228609388
+
+
+
+On a Quaternionic Reformulation of Maxwell's Equations for Chiral Media and
+its Applications
+
+Article in Zeitschrift für Analysis und ihre Anwendungen = Journal of analysis and its applications · January 2003
+DOI: 10.4171/ZAA/1163
+
+
+
+
+CITATIONS                                                                                                 READS
+16                                                                                                        83
+
+
+2 authors:
+
+            Vladislav V Kravchenko                                                                                   Hector Oviedo
+            Center for Research and Advanced Studies of the National Polytechnic Institute                           Instituto Politécnico Nacional
+            141 PUBLICATIONS 1,603 CITATIONS                                                                         10 PUBLICATIONS 90 CITATIONS
+
+                SEE PROFILE                                                                                               SEE PROFILE
+
+
+
+
+Some of the authors of this publication are also working on these related projects:
+
+
+                        DETERMINATION OF A LINEAR DIFFERENTIAL EQUATION ON HALF–LINE AND ITS SPECTRAL DISTRIBUTION FUNCTION FROM THE OTHERS RELATED View project
+
+
+
+                        Spectral Parameter Power Series Method applied to the analysis of optical and photonic fibers View project
+
+
+
+
+ All content following this page was uploaded by Vladislav V Kravchenko on 01 December 2015.
+
+ The user has requested enhancement of the downloaded file.
+                                        Zeitschrift für Analysis und ihre Anwendungen
+                                              Journal for Analysis and its Applications
+                                                       Volume 22 (2003), No. 3, 569–589
+
+
+
+        On a Quaternionic Reformulation of
+                Maxwell’s Equations
+        for Chiral Media and its Applications
+                     V.V. Kravchenko and H. Oviedo
+
+
+
+
+Abstract. A quaternionic reformulation of the Maxwell equations for chiral media
+is proposed. Integral representations for solutions are constructed. A complete
+solution of the extendability problem for the electromagnetic fields in chiral media
+is obtained. Maxwell’s equations for inhomogeneous chiral media are studied also
+and some classes of solutions for slowly changing media are obtained.
+
+Keywords: Maxwell’s equations, chiral media, quaternionic analysis
+AMS subject classification: 30G35, 78A25
+
+
+1. Introduction
+
+Chiral media represent a class of media responding with both magnetic and
+electric polarization to electric or magnetic excitation and are frequently en-
+countered in nature. A multitude of organic molecules such as the DNA
+molecule exhibit chiral properties at different frequencies, the pupil of the eye
+is a chiral medium, and for many other examples we refer the reader to [5,
+13 - 16]. At present chiral materials are manufactured in several laboratories
+(see, e.g., [3, 15]) and are used in different branches of engineering.
+    In this work we apply the technique of quaternionic analysis for the study
+of Maxwell’s equations for chiral media. Considering homogeneous chiral me-
+dia we obtain the complete solution of the extendability problem for the elec-
+tromagnetic field, we show how from the quaternionic Stokes formula the
+electromagnetic energy-balance equation for chiral media is obtained, and us-
+ing the quaternionic Cauchy integral theorem we arrive at a new integral form
+of Maxwell’s equations for chiral media.
+
+Both authors: Escuela Sup. de Ing. Mecánica y Eléctrica del Inst. Polit. Nac., C.P.
+07738, D.F. México; vkravche@maya.esimez.ipn.mx and hoviedo@ipn.mx
+
+
+ISSN 0232-2064 / $ 2.50   c
+                          ° Heldermann Verlag Berlin
+570      V.V. Kravchenko and H. Oviedo
+
+    For slowly changing inhomogeneous chiral media we show that the cor-
+responding Maxwell equations can be diagonalized precisely as in the ho-
+mogeneous case, and this diagonalization is used for obtaining solutions for
+stratified chiral media.
+
+
+2. Preliminaries
+We denote the algebra of complex quaternions by H(C). The elements of
+                                                 P3
+H(C) are represented in the form q = k=0 qk ik where qk ∈ C, i0 = 1 and
+ik (k = 1, 2, 3) are standard quaternionic imaginary units: i2k = −1, i1 i2 =
+−i2 i1 = i3 , i2 i3 = −i3 i2 = i1 , i3 i1 = −i1 i3 = i2 . The complex imaginary unit
+i commutes with ik (k = 0, 1, 2, 3). We will use also the vector representation
+of complex quaternions. Namely, any q ∈ H(C) can be represented in the
+                                                                      P3
+form q = Sc(q) + Vec(q), where Sc(q) = q0 and Vec(q) = k=1 qk ik . The
+complex quaternions of the form q = Vec(q) are called purely vectorial, and we
+identify them with the vectors from C3 : q~ = Vec(q). The complex quaternion
+q = Sc(q) − Vec(q) = q0 − q~ is called conjugate to q. Note that p · q = q · p. We
+                                                            P3           P3
+will need also the usual complex conjugation q ∗ = k=0 qk∗ ik = k=0 (Re qk −
+iIm qk )ik .
+     It is convenient to use the notations p M q = p · q and M p q = q · p for the
+operators of multiplication from the left- and right-hand sides, respectively.
+Note that the scalar product h~      p, q~i of p~ and q~ can be represented as h~
+                                                                                p, q~i =
+   1 p
+     ~          p
+                ~
+− 2 ( M + M )~q.
+    We will consider H(C)-valued functions defined in some domain Ω ⊂ R3 .
+On the space C 1 (Ω; H(C)) the well known Moisil-Theodoresco operator D [12]
+is defined by the expression
+
+                                     ∂        ∂        ∂
+                           D = i1       + i2     + i3     .
+                                    ∂x1      ∂x2      ∂x3
+
+For f ∈ C 1 (Ω; H(C)) the expression Df can be rewritten in the form
+
+                           Df = −divf~ + gradf0 + rotf~                             (1)
+
+where the differential operators are defined in the usual way (for instance,
+         ¡ ∂                       ¢
+gradf0 = i1 ∂x 1
+                      ∂
+                 +i2 ∂x 2
+                               ∂
+                          +i3 ∂x 3
+                                     f0 ). Equality (1) means that Sc(Df ) = −divf~
+and Vec(Df ) = gradf0 +rotf~. An important property of D is the factorization
+                            2       2     2
+                   ∂      ∂     ∂
+D2 = −∆, where ∆ = ∂x 2 + ∂x2 + ∂x2 .
+                            1       2      3
+
+    Let us consider the operators
+
+                                    D±α = D ± α
+                       Quaternionic Reformulation of Maxwell’s Equations     571
+
+where α ∈ C. Purely vectorial solutions of the equation
+
+                                  (D + α)f = 0                                (2)
+
+are known as Beltrami fields (see, e.g., [13]) as well as force-free fields (see,
+e.g., [4, 18]). In general, we consider quaternionic solutions of (2), and the
+reduction of our results to the case of purely vectorial solutions allows us to
+analyze these important classes of physical fields by methods of quaternionic
+analysis.
+     Let Ω ⊂ R3 be an open bounded domain with closed piecewise smooth
+boundary Γ = ∂Ω. We will need the following well known facts (see, e.g., [12:
+pp. 66 - 67]).
+                                                                1
+    Theorem 1 (Quaternionic
+                  R              Stokes
+                                    R formula). If f, g ∈ C (Ω; H(C)) ∩
+C(Ω; H(C)), then Γ g · ~n · f dΓ = Ω (Dr [g] · f + g · D[f ]) dx where Dr is
+                 P3
+defined as Dr g = k=1 ∂k gik .
+    Theorem 2 (Quaternionic Cauchy’s integral theorem).R        If the function
+                                                                        R
+f ∈ C 1 (Ω; H(C)) ∩ C(Ω; H(C)) satisfies (2) in Ω, then Γ ~nf dΓ = −α Ω f dx.
+    The equality
+
+                   ∆ + α2 = −(D + α)(D − α) = −Dα D−α                         (3)
+
+holds. Suppose that Θα is a fundamental solution of the Helmholtz operator,
+i.e. (∆ + α2 )Θα = δ. Using (3) we construct the distributions
+
+                              K±α = −(D ∓ α)Θα                                (4)
+
+which are fundamental solutions of D±α , i.e. D±α K±α = δ.
+   Let us assume that Imα ≥ 0. Then the fundamental solution of the
+                                             iα|x|
+Helmholtz operator is chosen as Θα (x) = − e4π|x| . From (4) we obtain
+                                            ³          x         x´
+      K±α (x) = −gradΘα (x) ± αΘα (x) =         ±α+        − iα     Θα (x)
+                                                      |x|2      |x|
+            P3
+where x =     k=1 xk ik . Let us introduce the operators
+                          Z
+             Tα f (x) =   Kα (x − y)f (y) dΩy      (x ∈ R3 )
+                        Ω
+                         Z
+            Kα f (x) = − Kα (x − y)~n(y)f (y) dΓy (x ∈ R3 \Γ)
+                          Γ
+                          Z
+            Sα f (x) = −2 Kα (x − y)~n(y)f (y) dΓy (x ∈ Γ),
+                              Γ
+572        V.V. Kravchenko and H. Oviedo
+
+but also
+                                 Pα = 12 (I + Sα )
+                                 Qα = I − Pα
+
+where Γ = ∂Ω isPa closed Liapunov surface in R3 , the boundary of a bounded
+                   3
+domain Ω, ~n = k=1 nk ik is the outward unit normal on Γ and I is the identity
+operator. In the following theorem we summarize important properties of the
+above integral operators which show that Tα , Kα and Sα can be considered
+as natural spatial generalizations of the complex T -operator, the Cauchy-type
+operator and the operator of singular integration, respectively.
+    Theorem 3 (see [12]).
+   1) Borel-Pompeiu formula: If f ∈ C 1 (Ω; H(C)) ∩ C(Ω; H(C)), then K±α f
++T±α D±α f = f in Ω.
+    2) Cauchy integral formula: If f ∈ C 1 (Ω; H(C))∩C(Ω; H(C))∩kerD±α (Ω),
+then f = K±α f in Ω.
+    3) Plemelj-Sokhotski formulas: If f ∈ C 0,ε (Γ) for 0 < ε ≤ 1, then
+limΩ3x→y∈Γ K±α f (x) = P±α f (y) and limΩ63x→y∈Γ K±α f (x) = −Q±α f (y)
+for any y ∈ Γ.
+    4) Involutiveness of the operator of singular integration: If f ∈ C 0,ε (Γ)
+                     2
+for 0 < ε ≤ 1, then S±α f = f.
+    Remark 4. The Cauchy integral formula is also valid for unbounded
+                                                                 ¡          ¢
+                                                                         x
+domains. In this case f must also fulfill the radiation condition 1 ± i |x|   ·
+         ¡1¢
+f (x) = o |x| (|x| → ∞) uniformly for all directions (see [11, 17]). Then
+f (x) = −K±α f (x) for all x ∈ R3 \Ω.
+    Now let us consider the boundary value problem discussed in [10].
+    Problem 5. Given two complex quaternionic functions v ∈ C 0,ε (Γ; H(C))
+and g ∈ C(Ω; H(C)), find a function f ∈ C 1 (Ω; H(C)) ∩ C 0,ε (Ω; H(C)) (0 <
+ε < 1) such that                             )
+                             Dα f = g in Ω
+                                               .                          (5)
+                              f |Γ = v
+
+    We introduce a new function u = f − Tα g. Note that Tα g ∈ Wp1 (Ω) for
+any p > 1 (see [20]) and that, due to Sobolev’s embedding theorem (see, e.g.,
+[21: p. 287]), Tα g ∈ C 0,ε (Ω). If f solves problem (5), then u is a solution of
+the boundary value problem
+                                                 )
+                                 Dα u = 0 in Ω
+                                  u|Γ = w
+                       Quaternionic Reformulation of Maxwell’s Equations    573
+
+where w(x) = v(x) − Tα g(x) for x ∈ Γ. The solution of this problem exists if
+and only if (see [12: p. 113]) the function w fulfills the condition w = Sα w on
+Γ. In other words,
+                         v − Tα g = Sα v − Sα Tα g on Γ.                     (6)
+
+If this condition is fulfilled, then the solution is u = Kα w = Kα (v − Tα g).
+    Consider the expression Kα Tα g. From Borel-Pompeiu’s formula,
+
+                        Kα Tα g = (I − Tα Dα )Tα g = 0.                          (7)
+
+Thus u = Kα v. Moreover, (7) gives us that Pα Tα g = 0 on Γ, that is Tα g =
+−Sα Tα g, and condition (6) can be rewritten as v − Sα v = 2Tα g on Γ or
+
+                               Qα v = Tα g on Γ.                                 (8)
+
+Now, returning to boundary value Problem 5, we obtain its solution in the
+form
+                            f = Kα v + Tα g                           (9)
+
+under the necessary and sufficient condition (8). In fact, such a function
+obviously satisfies (5)1 , and due to the Plemelj-Sokhotski formulas and (8),
+we obtain on the boundary the required equality (5)2 : f |Γ = Pα v + (Tα g)|Γ =
+Pα v + Qα v = v. Thus the following fact is true.
+    Theorem 6. The solution of Problem 5 exists and has form (9) if and
+only if condition (8) is fulfilled.
+
+
+
+3. Electromagnetic fields in chiral media
+
+The complex amplitudes Ee and He of a time-harmonic electromagnetic field in
+a homogeneous isotropic chiral medium satisfy the usual system of Maxwell
+equations                                          
+                           e
+                       divE(x) = ρ(x)              
+                                                   
+                                    ε              
+                                                   
+                                                   
+                                                   
+                       rot e
+                          E(x) = iω eB(x)
+                                                                        (10)
+                           e
+                      rotH(x)          e
+                               = −iω D(x)   +ej(x) 
+                                                   
+                                                   
+                                                   
+                                                   
+                           e                       
+                      divH(x) = 0
+
+where ω is the frequency, ε is the permittivity of the medium, ρ and je are
+the charge density and the current density, respectively. The particularity
+of chiral media is reflected in the corresponding constitutive relations. The
+574        V.V. Kravchenko and H. Oviedo
+
+vectors De and B e are related to E
+                                  e and H
+                                        e via the Drude-Born-Fedorov relations
+(see, e.g., [13, 15, 16])
+                                    £               ¤ )
+                           e
+                          D(x)        e
+                                = ε E(x)        e
+                                         + βrotE(x)
+                                    £                ¤                    (11)
+                           e
+                          B(x)        e
+                                = µ H(x)         e
+                                          + βrotH(x)
+
+where µ is the permeability and β is the chirality measure of the medium.
+Using these constitutive relations, the Maxwell equations (10) can be written
+as                              £                 ¤        )
+                    e
+                rotE(x)           e
+                         = iωµ H(x)          e
+                                       + βrotH(x)
+                                  £                ¤         .
+                    e
+                rotH(x)  = −iωε E(x)e         e
+                                        + βrotE(x)   +e
+                                                      j(x)
+Introducing the notations
+
+                     ~ = √1 · E,
+                     E        e      ~ = √1 · H,
+                                     H        e      ~j = √1 · je
+                           µ               ε                ε
+
+we obtain the equations
+                               £               ¤           )
+                      ~
+                   rotE(x)       ~
+                           = ik H(x)       ~
+                                     + βrotH(x)
+                                 £               ¤                         (12)
+                      ~
+                   rotH(x)         ~
+                           = −ik E(x)        ~
+                                      + βrotE(x)   + ~j(x)
+             √
+where k = ω εµ in electromagnetic theory is known as the wave number. As
+the chiral medium distinguishes waves of opposing circular polarization and
+even their respective propagation speeds in general are different, it is natural
+to consider two wave numbers corresponding to propagation of left-handed
+and right-handed waves. This pair of wave numbers is introduced in Section
+4 (see Remark 8). Note that from (10)1 and (12)2 the continuity equation
+                                    ρ       i    ~
+                                     µε = − k divj                         (13)
+                                   √
+
+
+follows.
+
+
+4. Maxwell’s equations for chiral media
+   in quaternionic form
+Following [6], let us consider the purely vectorial biquaternionic functions
+
+                                     ~ + iH
+                                   Φ=E    ~
+                                                                           (14)
+                                     ~ − iH.
+                                   Ψ=E    ~
+
+We have
+                                           ~ + irotH.
+                          DΦ = − √ρµε + rotE       ~
+                        Quaternionic Reformulation of Maxwell’s Equations   575
+
+Using (12) we obtain
+                                          £                     ¤
+                            ~ + βrot ~
+           DΦ = − √ρµε + ik(H                   ~ + βrot ~
+                                    H) + i − ik(E       E) + ~j
+                                     ~ + iH)
+               = − √ρµε (1 − kβ) + k(E    ~ + kβ(DE
+                                                  ~ + iDH)
+                                                        ~ + i~j.
+
+That is,
+                   DΦ = − √ρµε (1 − kβ) + kΦ + kβDΦ + i~j.
+Thus the complex quaternionic function Φ satisfies the equation
+                    ³           k ´       ρ       ~j
+                        D−          Φ = −√ + i        .                     (15)
+                             1 − kβ       µε   1 − kβ
+
+By analogy we obtain for Ψ the equation
+                    ³           k ´       ρ       ~j
+                        D+          Ψ = −√ − i        .                     (16)
+                             1 + kβ       µε   1 + kβ
+
+Introducing the notations
+                                          k
+                                   α1 = 1+kβ
+                                          k
+                                                                            (17)
+                                   α2 = 1−kβ
+and using (13) we rewrite equations (15) - (16) as
+                                      i
+                         (D − α2 )Φ =   (α2~j + div~j)
+                                      k                                     (18)
+                                         i
+                         (D + α1 )Ψ = − (α1~j − div~j).
+                                        k
+In this way we proved the following
+    Proposition 7. Let E   ~ and H~ be solutions of the Maxwell equations (12).
+Then the pair of purely vectorial biquaternionic functions Φ and Ψ defined
+by (14) are solutions of equations (18), and vice versa, if two purely vectorial
+biquaternionic functions Φ and Ψ are solutions of equations (18), then the
+vectors
+                                ~ = 1 (Φ + Ψ)
+                                E    2
+                                                                           (19)
+                                ~
+                                H = 1 (Φ − Ψ)
+                                       2i
+
+are solutions of equations (12).
+    Note that in a sourceless situation equations (18) take the form
+
+                                 (D + α1 )Ψ = 0
+                                                                            (20)
+                                 (D − α2 )Φ = 0.
+576     V.V. Kravchenko and H. Oviedo
+
+    Remark 8. Introducing functions (14) we diagonalize the Maxwell equa-
+tions (12) and in this way there follows the Bohren transformation procedure
+(see, e.g., [16]). Nevertheless, the interpretation of Φ and Ψ not as solutions
+of the equations
+                                 rotΨ + α1 Ψ = 0
+                               rotΦ − α2 Φ = 0
+but of quaternionic equations (20) which possess much better properties allows
+us to obtain some results given below which were not obtained with traditional
+methods of vector analysis. The numbers α1 and α2 play the role of two
+different wave numbers corresponding to the propagation of electromagnetic
+waves of opposing circular polarizations. From (17) it can be observed that
+when the chirality measure of a medium β is equal to zero, then the numbers
+α1 and α2 coincide with the usual wave number k.
+
+
+5. Integral representations for solutions
+   of Maxwell’s equations in chiral media
+After having established in the preceding section a simple relation between
+solutions of Maxwell’s equations for chiral media and solutions of quaternionic
+equations (18) we can use the statements of Section 2 in order to obtain
+corresponding results for the vectors of the electromagnetic field.
+    Let Ω ⊂ R3 be a bounded domain with a Liapunov boundary Γ. Then
+using the Borel-Pompeiu formula in Theorem 3/item 1) we obtain for Φ and
+Ψ the equations
+                  i  £                  ¤
+         Ψ(x) = − Tα1 α1~j(x) − div~j(x) + Kα1 Ψ(x)
+                  k                                          (x ∈ Ω).
+                i    £                  ¤
+         Φ(x) = T−α2 α2~j(x) + div~j(x) + K−α2 Φ(x)
+                k
+Taking into account (19) and denoting T1 = Tα1 , T2 = T−α2 , K1 = Kα1 , K2 =
+K−α2 , Θ1 = Θα1 and Θ2 = Θ−α2 we obtain for the vectors of the electromag-
+netic field in Ω the integral representations
+                                                               
+                            i                      1
+                  E = − T1 (α1 j − divj) + K1 (E − iH) 
+                  ~                  ~      ~          ~    ~  
+                                                               
+                           2k                      2           
+                                                               
+                                                               
+                                                               
+                            i                      1           
+                       +      T2 (α2~j + div~j) + K2 (E     H) 
+                                                        ~ +i~  
+                           2k                      2                     (21)
+                  ~      1        ~       ~      1    ~    ~   
+                                                               
+                  H=        T1 (α1 j − divj) − K1 (E − iH)    
+                        2k                      2i             
+                                                               
+                                                               
+                                                               
+                            1                       1          
+                       +      T2 (α2 j + divj) + K2 (E + iH) 
+                                     ~      ~            ~   ~
+                           2k                      2i
+                         Quaternionic Reformulation of Maxwell’s Equations   577
+
+or, in a more explicit form,
+                    Z h
+                i                   ¡                  ¢ 
+       ~
+       E(x) =−          Kα1 (x − y) α1~j(y) − div~j(y)   
+               2k                                         
+                                                          
+                     Ω
+                                                  i       
+                                                          
+                              ¡                 ¢         
+                                                          
+              − K−α2 (x − y) α2~j(y) + div~j(y) dy        
+                                                          
+                                                          
+                                                          
+                   Z ³                                    
+                                                          
+                 1                     £               ¤  
+                                                          
+              −        Kα1 (x − y)~n(y) E(y) − iH(y) 
+                                         ~        ~       
+                                                          
+                 2 Γ                                      
+                                                          
+                                  £               ¤´      
+                                                          
+                                                          
+              + K−α2 (x − y)~n(y) E(y) + iH(y) dΓy 
+                                    ~        ~            
+                  Z ³                                             (x ∈ Ω)    (22)
+               1                  £                   ¤  
+       ~
+       H(x) =          Kα1 (x − y) α1~j(y) − div~j(y)     
+                                                          
+              2k Ω                                        
+                                                          
+                                                  ´       
+                                                          
+                              £                 ¤         
+                                                          
+                                 ~          ~
+              + K−α2 (x − y) α2 j(y) + divj(y) dy         
+                                                          
+                                                          
+                                                          
+                    Z ³                                   
+                                                          
+                 1                      £               ¤ 
+              +         Kα1 (x − y)~n(y) E(y) − iH(y) 
+                                          ~         ~     
+                                                          
+                                                          
+                 2i Γ                                     
+                                                          
+                                  £               ¤´      
+                                                          
+              −K   −α2(x − y)~n(y) E(y) + iH(y) dΓ 
+                                    ~        ~          y
+
+
+The vector parts herein are the Stratton-Chu formulas for chiral media which
+for a sourceless situation can be found, for example, in [1]; the scalar parts
+represent a certain kind of the Gauss formula (see the explanation in [12: p.
+                                         ~ and H
+120]), and are identities if the vectors E     ~ satisfy the Maxwell equations
+(12). Thus (21) represent a quaternionic form of the Stratton-Chu formulas
+and give us the possibility to reconstruct the solutions E~ and H
+                                                                ~ of equations
+(12) inside the domain by their values on the boundary.
+     Now let us consider the following question. When do we know that a pair
+ of vectors ~e and ~h defined on the boundary are boundary values of a pair of
+         ~ and H,
+ vectors E        ~ solutions of equations (12)? In other words, how can we
+ guarantee that a pair of vectors ~e and ~h are extendable from Γ into Ω in such
+ a way that their extensions E ~ and H~ satisfy equations (12) and coincide with
+       ~
+~e and h on Γ? We formulate this question as the following
+    Problem 9. Let Γ = ∂Ω be a closed Liapunov surface on which the
+vectors ~e and ~h satisfying the Hölder condition are given. Find two vectors
+~ and H
+E       ~ satisfying the Maxwell equations (12) in Ω and on the boundary Γ
+coinciding with ~e and ~h: E|            ~ Γ = ~h.
+                            ~ Γ = ~e and H|
+
+     Taking into account (14), we obtain that Problem 9 is equivalent to the
+following two problems:
+                                         ~ Γ = ~e + i~h
+      (18)1 in Ω with boundary condition Φ|
+and
+578      V.V. Kravchenko and H. Oviedo
+
+                                       Ψ|Γ = ~e − i~h.
+    (18)2 in Ω with boundary condition ~
+Applying Theorem 6 to each of these two problems and using (19) we arrive
+at the following result.
+    Theorem 10. The solution of Problem 9 exists and has the form
+                                                             
+                         i                    1
+                  E = − T1 (α1 j − divj) + K1 (~e − ih) 
+                  ~              ~       ~                ~  
+                                                             
+                        2k                    2              
+                                                             
+                                                             
+                                                             
+                         i                     1             
+                      +    T2 (α2 j + divj) + K2 (~e + ih) 
+                                 ~       ~                ~  
+                        2k                     2
+                  ~ = 1 T1 (α1~j − div~j) − 1 K1 (~e − i~h) 
+                  H                                          
+                                                             
+                      2k                    2i               
+                                                             
+                                                             
+                                                             
+                         1                     1             
+                                                             
+                      +    T2 (α2 j + divj) + K2 (~e + ih) 
+                                 ~       ~                 ~
+                        2k                     2i
+
+if and only if the two equalities
+                            Z n
+                          i                  £                 ¤
+               ~e(x) = −                         ~          ~
+                                 Kα1 (x − y) α1 j(y) − divj(y) 
+                         2k                                     
+                                                                
+                              Ω                                 
+                                                                
+                                       £                  ¤o    
+                                                                
+                      − K−α2 (x − y) α2 j(y) + divj(y) dy 
+                                          ~          ~          
+                                                                
+                           Z ³                                  
+                                                                
+                         1                       £            ¤ 
+                                                                
+                                                                
+                      −         Kα1 (x − y)~n(y) ~e(y) − ih(y) 
+                                                          ~     
+                                                                
+                         2 Γ                                    
+                                                                
+                                           £             ¤ ´    
+                                                                
+                                                                
+                      + K−α2 (x − y)~n(y) ~e(y) + i~h(y) dΓy   
+                          Z ³                                                (23)
+                                           £                  ¤ 
+               ~h(x) = 1        Kα1 (x − y) α1~j(y) − div~j(y) 
+                       2k Ω                                     
+                                                                
+                                                                
+                                                                
+                                       £                  ¤´    
+                                                                
+                      + K−α2 (x − y) α2 j(y) + divj(y) dy 
+                                          ~          ~          
+                                                                
+                                                                
+                            Z                                   
+                                                                
+                         1                      £             ¤ 
+                                                                
+                      +        (Kα1 (x − y)~n(y) ~e(y) − ih(y) 
+                                                          ~     
+                                                                
+                                                                
+                         2i Γ                                   
+                                                                
+                                           £             ¤ ´    
+                                                                
+                      − K−α (x − y)~n(y) ~e(y) + ih(y) dΓy 
+                               2
+                                                     ~
+
+
+for any x ∈ Γ are fulfilled.
+     Remark 11. The vector parts of equalities (23) reflect the quite well
+known (for the non-chiral media see, e.g., [19]) necessary condition that ~e
+and ~h must be boundary values of the corresponding Stratton-Chu integrals,
+but this is not a sufficient condition. The scalar parts give us the lacking
+information. Remaining in the framework of three-dimensional vector calculus
+it is not easy to find the reason for the necessity of the scalar parts from (23),
+but it becomes obvious in quaternionic terms.
+                         Quaternionic Reformulation of Maxwell’s Equations         579
+
+    Note that a similar result can be¡obtained ¢ for unbounded
+                                                           ¡ 1 ¢ domains also.
+                                             x
+In this case the radiation conditions 1 ± i |x| · f (x) = o |x| (|x| → ∞) in
+Remark 4 turn to be the Silver-Müller conditions for the electromagnetic field
+(see [7, 10]).
+
+
+6. Electromagnetic energy balance in chiral media
+We show that the electromagnetic energy balance equation is a simple corol-
+lary of the quaternionic Stokes theorem. In addition, a useful vector identity
+for the electromagnetic field in a chiral medium is obtained as vector part of
+the Stokes theorem.
+    Theorem 12 (Energy balance in chiral media). Let {E,            ~ H} ~ ⊂ C 1 (Ω) ∩
+C(Ω) be a solution of equations (12) and let Γ = ∂Ω be a closed piecewise
+smooth surface. Then the equality
+             Z
+                ­               ®
+           −       ~ ×H
+                  [E   ~ ∗ ], ~n dΓ
+              Γ
+                                 Z                            Z
+                      ik ∗            ~   ~ ∗         ik           ~ H~ ∗ i dx
+                =       ∗2   ∗2
+                                     hE, E i dx −       2   2
+                                                                  hH,             (24)
+                   1−k β           Ω                1−k β Ω
+                                    Z                           Z
+                           1             ~  ~ ∗        ikβ          ~ ∗ , ~ji dx
+                   +       ∗2   ∗2
+                                        hE, j i dx −      2   2
+                                                                   hH
+                     1−k β            Ω              1−k β Ω
+is valid. Besides, the vector equality
+    Z                    Z                    Z
+        ~     ~ i dΓ + H
+        Eh~n, H ∗            ~ h~
+                               ∗
+                                 E, ~ni dΓ − ~nh ~    ~ ∗ i dΓ
+                                                   E, H
+      Γ                    Γ                   Γ
+                  ³ k2 β ´ Z                           ikβ
+                                                                Z
+          = 2iIm                     ~    ~ ∗
+                                   [E × H ] dx +                        ~ ∗ ] dx
+                                                                  [~j × H          (25)
+                   1 − k2 β 2 Ω                     1 − k2 β 2 Ω
+                             Z                      Z
+                    1            ~    ~ ∗        1         ~ ∗ dx
+            −                   [E × j ] dx − √         ρH
+               1 − k ∗2 β ∗2 Ω                   µε Ω
+holds.
+    Proof. Using (1), (10)1 and (10)4 we obtain the equalities
+                                 ~ = − √ρ + rotE
+                                DE             ~
+                                        µε
+                                 ~ = rotH.
+                                DH      ~
+
+From (12) we have
+
+                ~ = − √ρ + rotE
+               DE               ~ = − √ρ + ik(H
+                                              ~ + β rotH)
+                                                       ~
+                       µε                µε
+                ~ = −ik(E
+               DH       ~ + β rotE)
+                                  ~ + ~j.
+580     V.V. Kravchenko and H. Oviedo
+
+Then
+
+          ~ = − √ρ + ik H
+         DE             ~ + ikβDH  ~
+                 µε
+                 ρ      ~ + k2 β E
+                                 ~ + k 2 β 2 rotE
+                                                ~ + ikβ~j
+            = − √ + ik H
+                 µε
+                                             ³            ´
+                 ρ
+            = − √ + ik H~ + k2 β E
+                                 ~ + k2 β 2 DE  ~ + √ρ      + ikβ~j.
+                 µε                                   µε
+
+We can write the last equality in the more convenient form
+
+                                       ¡ 2                   ¢
+                 ~ = − √ρ +
+                DE
+                               1
+                                        k  β ~ + ik H
+                                             E      ~ + ikβ~j .                   (26)
+                        µε 1 − k 2 β 2
+
+Analogously we have
+
+                        ~ = −ik(E
+                       DH        ~ + βrot ~
+                                          E) + ~j
+                                ~ + k2 β H
+                          = −ik E        ~ + k2 β 2 DH
+                                                     ~ + ~j.
+
+Taking the complex conjugation of the last equality yields
+
+                              1     ¡ ∗ ∗                      ¢
+                  ~∗ =
+                 DH                                  ~ ∗ + ~j ∗ .
+                                        ~ + k ∗2 β ∗ H
+                                     ik E                                         (27)
+                              ∗2
+                           1−k β ∗2
+
+
+From Theorem 1 we have
+              Z            Z
+                             ¡                ¢
+                 ~  ~ ∗
+                 E~nH dΓ =      ~ ·H
+                               DE  ~∗+E
+                                      ~ · DH
+                                           ~ ∗ dx.
+                   Γ                 Ω
+
+Using (26) - (27) we obtain
+        Z                               Z
+                                1          ¡ 2
+             ~ nH
+             E~ ~ ∗ dΓ = −                  k βE~ + ik H
+                                                       ~ + ikβ~j)H   ~ ∗ dx
+                                  2
+                            1−k β Ω  2
+         Γ
+                                          Z
+                                  1                                         ¢
+                          +                   ~ ∗E
+                                              E(ik ~ ∗ + k ∗2 β ∗ H
+                                                                  ~ ∗ + ~j ∗ dx
+                            1 − k ∗2 β ∗2 Ω
+                            Z
+                                  ρ ~∗
+                          −     √ H       dx.
+                              Ω   µε
+
+Now the scalar part of this equality gives us (24) and the vector part corre-
+sponds to (25)
+     The following fact is an analogue of Theorem 2 for the electromagnetic
+field in a chiral medium.
+                         Quaternionic Reformulation of Maxwell’s Equations   581
+
+    Theorem 13 (Quaternionic Cauchy’s integral theorem for chiral media).
+Let { ~
+     E, ~
+        H} ⊂ C 1 (Ω; H(C)) ∩ C(Ω; H(C)) satisfy the Maxwell equations
+
+                                ~ = ik(H
+                             rotE      ~ + βrotH)
+                                                ~
+                                ~ = −ik(E
+                             rotH        ~ + βrotE)
+                                                  ~
+
+in Ω. Then the equalities
+          Z                             Z                      Z
+                    ~ dΓ = (α 2 − α 1 )     ~ +   (α 2 + α1 )i     ~
+              [~n × E]                      Edx                    Hdx
+            Γ                   2         Ω            2        Ω
+          Z                                Z                     Z
+                    ~        (α2 + α1 )i      ~      (α2 − α1 )      ~
+             [~n × H] dΓ = −                  Edx +                  Hdx
+           Γ                      2         Ω            2         Ω
+
+and                                 Z
+                                                ~ dΓ = 0
+                                           h~n, Ei
+                                       Γ
+                                   Z
+                                             ~ dΓ = 0
+                                        h~n, Hi
+                                    Γ
+
+hold.
+                                 ~ and Φ
+   Proof. Consider the functions Ψ     ~ defined by (14). Applying The-
+orem 2 we get           Z              Z
+                            ~
+                          ~nΨdΓ = −α1     ~
+                                          Ψdx
+                             ZΓ                   Z     Ω
+
+                                     ~
+                                   ~nΦdΓ = α2           ~
+                                                        Φdx.
+                               Γ                    Ω
+
+That is, the pair of equalities
+                   Z                      Z           
+                       ~n(E − iH)dΓ = −α1 (E − iH) dx 
+                          ~     ~             ~    ~  
+                                                      
+                     Γ                     Ω
+                   Z                    Z                                    (28)
+                          ~ + iH)dΓ
+                                ~           ~ + iH)dx
+                                                 ~    
+                                                      
+                       ~n(E         = α2 (E           
+                     Γ                             Ω
+
+are valid. Adding and substracting them we obtain
+              Z                        Z                      Z
+                           (α2 −  α1 )           (α 2 + α1 )i
+                   ~n ~
+                     EdΓ =                 ~
+                                           Edx +                   ~
+                                                                  Hdx
+                Γ              2         Ω            2         Ω
+              Z                        Z                     Z
+                     ~     (α2 + α1 )      ~     (α2 − α1 )       ~
+                  ~nHdΓ =                  Edx +                 Hdx.
+                Γ              2i        Ω            2        Ω
+
+Rewriting this pair of equalities in a vector form finishes the proof
+582       V.V. Kravchenko and H. Oviedo
+
+7. Maxwell’s equations in inhomogeneous chiral media
+
+In this section we consider all the electromagnetic characteristics of the me-
+dium being continuously differentiable functions of spatial coordinates: ε =
+ε(x), µ = µ(x) and β = β(x). Then the Maxwell equations for a time-
+harmonic electromagnetic field in an inhomogeneous chiral medium have the
+form                              ¡                   ¢       )
+                 H(x) = −iωε(x) ~
+              rot ~                E(x) + β(x)rot ~
+                                                 E(x) + ~j(x)
+                                ¡                    ¢           .         (29)
+                  ~
+              rotE(x)             ~
+                      = iωµ(x) H(x)             ~
+                                       + β(x)rotH(x)
+Introducing the notations
+                    √              √
+                grad ε         grad µ                √
+            ε~ = √     ,     µ= √
+                             ~        ,       E~ =        ~
+                                                         εE,   ~ = √µH
+                                                               H     ~
+                    ε              µ
+
+and following arguments from [9] we obtain the pair of equations equivalent
+to the system above:
+                                                            √
+                        ~~
+                         ε    i       µ ~
+                                       ~         1~    ρ   i µ~
+             (D + M )E −        (D + M )H = − E − √ −          j
+                             kβ                  β       ε  kβ
+             (D + M ε~)E~ − ikβ(D + M ~µ )H      ~ − √ρ
+                                          ~ = ik H
+                                                       ε
+                     √
+where as before k = ω εµ. This pair of equations can be rewritten as
+                                             √              ~
+                            k 2 β E~      ikβ µ ~        ik H         ρ
+            (D + M )E~ =
+                     ~
+                     ε
+                                 2   2
+                                       +      2  2
+                                                   j  +     2  2
+                                                                 −√
+                          1−k β          1−k β          1−k β          ε
+                               2                            √
+                       ~ = k β H       ~−     ik      ~+      µ ~
+            (D + M ~µ )H                              E             j.
+                          1 − k2 β 2       1 − k2 β 2    1 − k2 β 2
+                 2
+Denote α = k2kβ 2β−1 . Introducing the functions
+
+                                   ~ = E~ + iH
+                                   Φ         ~
+                                                                           (30)
+                                   ~ = E~ − iH
+                                   Ψ         ~
+
+we obtain the equalities
+      ³                                       √
+              α ´~      ³ ε
+                           ~ ~       ~
+                                     µ
+                                       ~     i µ         ~    ρ ´
+        Dα +      Φ = −k M E + iM H + α 3 (kβ + 1)j + √
+                            k        k
+             kβ                              k β             k ε
+      ³                                       √                            (31)
+             α ~´       ³
+                           ~ε        µ
+                                     ~                        ρ ´
+                                       ~ − α i µ (1 − kβ)~j + √
+        Dα −      Ψ = −k M k E~ − iM k H                          .
+             kβ                              k3 β            k ε
+                       Quaternionic Reformulation of Maxwell’s Equations   583
+
+It is easy to see that ε~/k and ~µ/k are dimensionless magnitudes. For a slowly
+changing medium the absolute values of these two vectors are much less than
+one (see, e.g., [2]), and the first two terms on the right-hand side of (31) are
+negligible. Thus for a slowly changing chiral medium in the absence of sources
+and currents we obtain the equations
+
+                                  (D − α2 ) ~
+                                            Φ=0
+                                                                           (32)
+                                  (D + α1 ) ~
+                                           Ψ=0
+
+where α1 and α2 are defined by (17).
+    Let α be a complex-valued scalar function defined in Ω ⊂ R3 . We consider
+the equation
+                        (D + α(x))u(x) = 0       in Ω                    (33)
+where u is an H(C)-valued function. Following [8] (see also [10]) let us suppose
+that the scalar function φ is some solution of the eikonal equation
+
+                              (∇φ)2 = α2            in Ω.                  (34)
+
+Then note that the H(C)-valued functions Q± = α ± ∇φ are zero divisors in
+Ω. Let η = eφ . Then ∇φ = ∇η
+                           η and the operator D + α can be rewritten as
+
+
+                            D + α = η(D + Q+ )η −1 .
+
+Consequently, equation (33) reduces to the equation
+
+                         (D + Q+ (x))v(x) = 0               in Ω           (35)
+
+where v = uη . Note that this equation is equivalent to equation (33).
+    Let us look for the solution of equation (35) in the form
+
+                                      v = Q− s                             (36)
+
+where s is an H(C)-valued function. Substituting (36) into (35) we obtain
+the equation DQ− s = 0 for s. Assume that α depends only on one variable:
+α = α(x1 ). Then, e.g., the functions φ1 = iΘ and φ2 = −iΘ are solutions of
+(34). Here Θ is an antiderivative of α.
+    Let us consider first the function φ1 . We have
+
+                  η1 (x1 ) = eφ1 (x1 ) = eiΘ(x1 )
+                Q±
+                 1 (x1 ) = α(x1 ) ± ii1 α(x1 ) = α(x1 )(1 ± ii1 ).
+584     V.V. Kravchenko and H. Oviedo
+
+The function v is related with u by v = e−φ1 u, and we are looking for it in
+the form
+                         v(x) = α(x1 )(1 − ii1 )s(x).
+For the function s we obtain the equation
+
+                          D(α(x1 )(1 − ii1 )s(x)) = 0.                      (37)
+
+Let us denote f = α · s and use the quaternionic representation
+                                          ½
+                                             F 1 = f0 + f1 i 1
+                f = F1 + F2 i2     where
+                                             F 2 = f2 + f3 i 1 .
+
+We note that F1 and F2 commute with (1 − ii1 ) and (1 − ii1 )i2 = i2 (1 + ii1 ).
+Then equation (37) can be rewritten as
+                     ¡                                ¢
+                    D F1 (1 − ii1 ) + F2 i2 (1 + ii1 ) = 0.               (38)
+
+Note that DM (1±ii1 ) = M (1±ii1 ) D. Multiplying (38) from the right-hand side
+first by (1−ii1 ) and then by (1+ii1 ) we obtain that equation (38) is equivalent
+to the system                                        )
+                               D(F1 )(1 − ii1 ) = 0
+                                                       .                     (39)
+                             D(F2 i2 )(1 + ii1 ) = 0
+The last equation herein can be rewritten in the form D(F2 )(1−ii1 ) = 0. Thus,
+F1 and F2 must satisfy the same equation. Let us consider the equation (39)1 .
+Its solution obviously has the form
+
+                        F1 (x) = H1 (x) + S1 (x)(1 + ii1 )                  (40)
+
+where S1 is an arbitrary two-component function and H1 = h0 + h1 i1 satisfies
+the equation
+                                 DH1 = 0.                               (41)
+We note that the last term in (40) does not contribute in the final solution of
+equation (33) because of multiplication by Q− (see (36)).
+   In order to solve equation (41) we rewrite it in explicit form
+
+                      (i1 ∂1 + i2 ∂2 + i3 ∂3 )(h0 + h1 i1 ) = 0
+
+and obtain that it is equivalent to the system
+                                                 
+                               ∂1 h0 = ∂1 h1 = 0 
+                                                 
+                               ∂ 2 h0 + ∂ 3 h1 = 0       .                  (42)
+                                                     
+                                                     
+                               ∂ 3 h0 − ∂ 2 h1 = 0
+                              Quaternionic Reformulation of Maxwell’s Equations          585
+
+From here we have that H1 is independent of the variable x1 and is analytic
+in the usual complex sense with respect to the complex variable z = x3 +
+i1 x2 as (42)2−3 represent the corresponding Cauchy-Riemann conditions. More
+precisely, both ReH1 = Reh0 +i1 Reh1 and ImH1 = Imh0 +i1 Imh1 are analytic
+with respect to z.
+    In a similar way, F2 = H2 (x2 , x3 ) is an analytic function with respect to
+z. Thus,
+                           1 ¡                                  ¢
+                  s(x) =        H1 (x2 , x3 ) + H2 (x2 , x3 )i2
+                         α(x1 )
+
+and the function
+
+         b1 (x) = eφ1 (x1 ) α(x1 )(1 − ii1 )s(x)
+         u
+                            ¡                                                  ¢
+                = eiΘ(x1 ) H1 (x2 , x3 )(1 − ii1 ) + H2 (x2 , x3 )i2 (1 + ii1 )
+
+is a solution of equation(33). Moreover, due to the right H(C)-linearity of
+(33), the function
+
+                        ³                                                          ´
+              iΘ(x1 )
+   u1 (x) = e               H1 (x2 , x3 )(1 − ii1 )A1 + H2 (x2 , x3 )i2 (1 + ii1 )A2 ,   (43)
+
+
+where A1 and A2 are arbitrary constant complex quaternions, is also a solu-
+tion.
+    Taking the function φ2 as a solution of the eikonal equation (34) and
+repeating the procedure described above we arrive at another solution
+
+                     ³                                                         ´
+   u2 (x) = e−iΘ(x1 ) G1 (x2 , x3 )(1 + ii1 )B1 + G2 (x2 , x3 )i2 (1 − ii1 )B2           (44)
+
+
+of equation (33) where G1 and G2 , similarly to H1 and H2 , are analytic func-
+tions with respect to z, and B1 , B2 are arbitrary constant complex quater-
+nions. Thus, the following proposition is valid.
+
+    Proposition 14 [8]. Let Θ(x1 ) be an antiderivative of the function α(x1 ),
+let H1 , H2 and G1 , G2 satisfy the Cauchy-Riemann conditions (42)2−3 , and
+let A1 , A2 and B1 , B2 be arbitrary constant complex quaternions. Then the
+functions (43) − (44) are solutions of the equation
+
+                                     (D + α(x1 ))u(x) = 0.
+586      V.V. Kravchenko and H. Oviedo
+
+    From (43) - (44) we obtain the following expressions for ~     Φ and ~
+                                                                         Ψ:
+                                ³                                
+                  ~ = eiΘ2 (x1 ) H + (x2 , x3 )(1 − ii1 )A+
+                  Φ                                              
+                                    1                       1    
+                                                                 
+                                                        ´        
+                                                                 
+                           +                          +          
+                                                                 
+                      + H2 (x2 , x3 )i2 (1 + ii1 )A2             
+                                                                 
+                                                                 
+                                                                 
+                                     ³                           
+                                                                 
+                                                                +
+                      +e −iΘ2 (x1 )
+                                       G1 (x2 , x3 )(1 + ii1 )B1 
+                                        +
+                                                                 
+                                                                 
+                                                        ´        
+                                                                 
+                                                                 
+                                                                 
+                          +
+                      + G2 (x2 , x3 )i2 (1 − ii1 )B2  +          
+                                                                 
+                                  ³                                             (45)
+                  ~ = e−iΘ1 (x1 ) H − (x2 , x3 )(1 − ii1 )A− 
+                  Ψ                                              
+                                                                 
+                                      1                       1  
+                                                                 
+                                                        ´        
+                                                                 
+                           −                          −          
+                                                                 
+                      + H2 (x2 , x3 )i2 (1 + ii1 )A2             
+                                                                 
+                                   ³                             
+                                                                 
+                                                                 
+                                                              − 
+                      +e iΘ1 (x1 )
+                                     G1 (x2 , x3 )(1 + ii1 )B1 
+                                       −
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                        ´        
+                                                                 
+                          −
+                      + G (x , x )i (1 − ii )B        −          
+                             2   2   3   2           1   2
+
+where the functions H1± , H2± and G±           ±
+                                         1 , G2 satisfy the Cauchy-Riemann con-
+ditions (42)2−3 , Θ1 , Θ2 are antiderivative of α1 , α2 , respectively, and A±    ±
+                                                                             1 , A2
+and B1± , B2± are arbitrary constant complex quaternions which must be cho-
+sen in such a way that the scalar parts of the expressions on the right-hand
+sides of (45) be zero.
+    Let us consider the case A±           ±
+                                  2 = B2 = 0. Then omitting the subindex “1”
+we obtain ~Φ and ~ Ψ in the form
+                                                                
+                    ~
+                    Φ = eiΘ2 (x1 ) H + (x2 , x3 )(1 − ii1 )A+   
+                                                                
+                                                                
+                                                               +
+                         +e            G (x2 , x3 )(1 + ii1 )B 
+                             −iΘ2 (x1 ) +
+                                                                               (46)
+                    ~ = e−iΘ1 (x1 ) H − (x2 , x3 )(1 − ii1 )A− 
+                    Ψ                                           
+                                                                
+                                                                
+                             iΘ1 (x1 ) −                      − 
+                         +e           G (x2 , x3 )(1 + ii1 )B
+where H ± = h±          ±          ±  ±    ±                         ±    ±
+                   0 + h1 i1 and G = g0 + g1 i1 , and the functions h0 , h1 and
+g0± , g1± satisfy (42)2−3 . Note that
+           H ± · (1 − ii1 ) = h± · (1 − ii1 )         where h± = h±     ±
+                                                                  0 + ih1
+           G± · (1 + ii1 ) = g ± · (1 + ii1 )        where g ± = g0± − ig1± .
+     The scalar parts of the expressions on the right-hand sides in (46) are zero
+if and only if
+                    Sc((1 − ii1 )A± ) = Sc((1 + ii1 )B ± ) = 0
+which is equivalent to the conditions
+                                                (            P3
+                 A±      ±
+                  0 = −iA1                          A± =          ±
+                                                          k=0 ik Ak
+                                     where               P3
+                 B0± = iB1±                         B ± = k=0 ik Bk± .
+                        Quaternionic Reformulation of Maxwell’s Equations   587
+
+Under these conditions we obtain
+
+           (1 − ii1 )A± = a± (i2 − ii3 )         where a± = A±     ±
+                                                             2 + iA3
+           (1 + ii1 )B ± = b± (i2 + ii3 )        where b± = B2± − iB3± .
+
+Then, the functions (46) take the form
+                                                           
+                   ~ = eiΘ2 (x1 ) h+ (x2 , x3 )a+ (i2 − ii3 )
+                   Φ                                       
+                                                           
+                                                           
+                                                           
+                        +e           g (x , x )b (i + ii ) 
+                           −iΘ2 (x1 ) +
+                                             2
+                                                +
+                                                 3      2       3
+                                                                       .    (47)
+                  Ψ = e−iΘ1 (x1 ) h− (x2 , x3 )a− (i2 − ii3 ) 
+                                                              
+                                                              
+                                                              
+                                                              
+                         iΘ1 (x1 ) −            −
+                      +e          g (x2 , x3 )b (i2 + ii3 )
+
+Thus we obtain the following
+   Proposition 15. Let α1 and α2 be functions of x1 only; h± = h±           ±
+                                                                      0 + ih1
+and g ± = g0± − ig1± where the pairs h±     ±      ± ±
+                                       0 , h1 and g0 , g1 satisfy the Cauchy-
+Riemann conditions (42)2−3 , and let a± and b± be arbitrary constant complex
+numbers. Then the functions (47) are solutions of equations (32).
+    The corresponding vectors of the electromagnetic field are obtained in the
+form                       R
+               ~     1 h i α2 (x1 )dx1 +
+               E= √ e                  h (x2 , x3 )a+ (i2 − ii3 )
+                    2 ε
+                         R
+                      −i α2 (x1 )dx1 +
+                   +e               g (x2 , x3 )b+ (i2 + ii3 )
+                        R
+                          −i   α1 (x1 )dx1
+                     +e                h− (x2 , x3 )a− (i2 − ii3 )
+                       R                                       i
+                     i    α1 (x1 )dx1
+                                       −            −
+                  +e                  g (x2 , x3 )b (i2 + ii3 )
+                         h     R
+               ~ = √1
+               H           ei α2 (x1 )dx1 h+ (x2 , x3 )a+ (i2 − ii3 )
+                  2i µ
+                         R
+                     −i α2 (x1 )dx1 +
+                  +e                    g (x2 , x3 )b+ (i2 + ii3 )
+                         R
+                          −i   α1 (x1 )dx1
+                     −e                  h− (x2 , x3 )a− (i2 − ii3 )
+                          R                                      i
+                        i   α1 (x1 )dx1
+                                         −            −
+                     −e                 g (x2 , x3 )b (i2 + ii3 ) .
+
+They give us solution of (29) for a stratified chiral medium.
+   Acknowledgement. This work was supported by CONACYT Project
+32424-E, Mexico.
+588     V.V. Kravchenko and H. Oviedo
+
+References
+ [1] Athanasiadis, C., Martin, P. A. and I. G. Stratis.: Electromagnetic scattering
+     by a homogeneous chiral obstacle: boundary integral equations and low-chirality
+     approximations. SIAM J. Appl. Math. 59 (1999), 1745 – 1762.
+ [2] Babich, V. M. and V. S. Buldyrev.: Short-Wavelength Diffraction Theory.
+     Asymptotic Methods. Berlin: Springer Verlag 1991.
+ [3] Cory, H.: Chiral devices - an overview of canonical problems. J. Elect. Waves
+     Appl. 9 (1995), 805 – 829.
+ [4] Feng Qingzeng.: On force-free magnetic fields and Beltrami flows. Appl. Math.
+     & Mech. (English Edition) 18 (1997), 997 – 1003.
+ [5] Khmelnytskaya, K. V. and V.V. Kravchenko.: La chiralidad. Conversus 11
+     (2002), 50 – 53.
+ [6] Khmelnytskaya, K. V., Kravchenko, V.V. and H. Oviedo.: Quaternionic integral
+     representations for electromagnetic fields in chiral media. Telecommunications
+     and Radio Engineering 56 (2001)4-5, 53 – 61.
+ [7] Khmelnytskaya, K. V., Kravchenko, V.V. and V. S. Rabinovich: Quaternionic
+     fundamental solutions for electromagnetic scattering problems and application.
+     Z. Anal. Anw. 22 (2003), 147 – 166.
+ [8] Kravchenko, V. V.: On a new approach for solving Dirac equations with some
+     potentials and Maxwell’s system in inhomogeneous media (Oper. Theory: Adv.
+     & Appl.: Vol. 121). Basel: Birkhäuser Verlag 2001.
+ [9] Kravchenko, V. V.: Quaternionic reformulation of Maxwell’s equations for in-
+     homogeneous media and new solutions. Z. Anal. Anw. 21 (2002), 21 – 26.
+[10] Kravchenko, V. V.: Applied Quaternionic Analysis (Res. & Expos. Math. Ser.:
+     Vol. 28). Lemgo (Germany): Heldermann Verlag 2003.
+[11] Kravchenko, V. V. and R. Castillo: An analogue of the Sommerfeld radiation
+     condition for the Dirac operator. Math. Meth. in Appl. Sci. 25 (2002), 1383 –
+     1394.
+[12] Kravchenko, V. V., M. V. Shapiro.: Integral representations for spatial models
+     of mathematical physics (Pitman Res. Notes in Math. Ser.: Vol. 351). London:
+     Addison-Wesley Longman Ltd. 1996.
+[13] Lakhtakia, A.: Beltrami Fields in Chiral Media. Singapore: Word Sci. 1994.
+[14] Lakhtakia, A.: A mini-review on isotropic chiral mediums. In: Electromag-
+     netic Fields in Unconventional Materials and Structures (eds.: O. Singh and A.
+     Lakhtakia). New York: John Wiley & Sons 2000, pp. 125 – 149.
+[15] Lindell, I. V., Sihvola, A. H., Tretyakov, S. A. and A. J. Viitanen.: Electromag-
+     netic Waves in Chiral and Bi-Isotropic Media. Boston: Artech House 1994.
+[16] Lakhtakia, A., Varadan, V.K. and V.V. Varadan.: Time-Harmonic Electro-
+     magnetic Fields in Chiral Media. Lect. Notes Phys. 355 (1989).
+[17] McIntosh, A. and M. Mitrea.: Clifford algebras and Maxwell’s equations in
+     Lipschitz domains. Math. Meth. in Appl. Sci. 22 (1999), 1599 - 1620.
+                                     Quaternionic Reformulation of Maxwell’s Equations   589
+            View publication stats
+
+
+[18] Zaghloul, H. and O. Barajas.: Force-free magnetic fields. Amer. J. Phys. 58
+     (1990), 783 – 788.
+[19] Zhdanov, M. S.: Integral Transforms in Geophysics. Heidelberg: Springer-
+     Verlag 1988.
+Added in proof:
+[20] Gürlebeck, K., Shapiro, M. and W. Sprössig: On a Teodorescu transform for a
+     class of metaharmonic functions. J. Nat. Geom. 21 (2002), 17 – 38.
+[21] Kufner, A., John, O. and S. Fučik: Function Spaces. Leyden: Nordhoff Intern.
+     Publ. 1977.
+
+
+
+Received 07.02.2003
+

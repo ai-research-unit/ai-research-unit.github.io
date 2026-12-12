@@ -1,0 +1,830 @@
+arXiv:math-ph/0408027v7 31 May 2005
+
+Published in Foundations of Physics, Vol. 35, No. 5, May 2005, 865–880.
+
+Cornelius Lanczos’s derivation of the usual
+action integral of classical electrodynamics
+Andre Gsponer and Jean-Pierre Hurni1
+
+The usual action integral of classical electrodynamics is derived starting from Lanczos’s
+electrodynamics — a pure field theory in which charged particles are identified with
+singularities of the homogeneous Maxwell’s equations interpreted as a generalization
+of the Cauchy-Riemann regularity conditions from complex to biquaternion functions
+of four complex variables. It is shown that contrary to the usual theory based on the
+inhomogeneous Maxwell’s equations, in which charged particles are identified with the
+sources, there is no divergence in the self-interaction so that the mass is finite, and that
+the only approximations made in the derivation are the usual conditions required for the
+internal consistency of classical electrodynamics. Moreover, it is found that the radius
+of the boundary surface enclosing a singularity interpreted as an electron is on the same
+order as that of the hypothetical “bag” confining the quarks in a hadron, so that Lanczos’s
+electrodynamics is engaging the reconsideration of many fundamental concepts related to
+the nature of elementary particles.
+
+KEYWORDS: Lanczos electrodynamics; classical electrodynamics; infinities in
+electrodynamics; renormalization; action integral; polygenic work function.
+1
+
+Independent Scientific Research Institute, Box 30, CH-1211 Geneva-12, Switzerland; e-mail:
+isri@vtx.ch
+
+1
+
+1. INTRODUCTION
+One of the most fundamental equations of present-day physics, from classical electrodynamics to the Standard model of elementary particles, is the action
+integral for a charged particle in an external electromagnetic field
+Z τ2
+ZZZ
+h
+i
+1
+2
+~·~
+S=
+dτ −mc − eγ(ϕ − A
+β) +
+d3 Ω (| ~
+E|2 − | ~
+H|2 ) .
+(1)
+8π
+τ1
+In this equation dτ and d3 Ω are the proper time and three-dimensional volume
+elements; mpand e the mass and charge of the particle; β~ = ~v /c its velocity
+~ are the scalar and vector potentials, and
+and γ = 1/ 1 − β 2 ; while ϕ and A
+~ and H
+~ the electric and magnetic fields of the external electromagnetic field.
+E
+Using this action, and a few additional postulates, it is possible to derive all
+of classical electrodynamics. Similarly, in combination with other additional
+postulates, Eq. (1) is used as an explicit or implicit input to derive the basic
+equations of quantum mechanics and field theory. However, in both cases, there are
+conceptual difficulties, such as ambiguities and infinities, which are still unsolved,
+despite the enormous practical success of present-day theory.
+In his doctoral dissertation of 1919 Cornelius Lanczos showed that Eq. (1)
+could in fact be derived form a pure field theory, in which charged particles
+correspond to singularities in the Maxwell field interpreted as a biquaternionanalytic field generalizing to four complex dimensions the well-known CauchyRiemann theory of complex-analytic functions.(1,2) Consequently, instead of (1)
+the most fundamental equation in Lanczos’s electrodynamics is the action integral
+ZZZZ
+1
+d3 Ω dτ BB,
+Re
+(2)
+8π
+~ + iH
+~ is the total electromagnetic field of all particles and external
+where B = E
+fields, and the invariant scalar BB the squared modulus of this total field.2
+2
+
+Since Lanczos’s electrodynamics is a biquaternion (i.e., complex quaternion) field theory,
+we will use the quaternion formalism in this paper. However, as we will not make any detailed
+~ ) can
+calculations here, readers unfamiliar with quaternions (i.e., compounds such as Q = s + V
+interpret the quaternion algebra as an explicit whole symbol formalism combining scalars and
+ordinary vectors, in which all entities are either 4-vectors, such as the 4-velocity U = γ(1 − i ~
+β),
+~
+~
+the 4-potential A = ϕ − iA, the 4-gradient ∇ = ∂ict + ∇, and the hypersurface elements that will
+~ + iH.
+~
+be used in 4-dimensional integrations; or 6-vectors such as the electromagnetic field B = E
+~ = s−V
+~ , is equivalent to the tensor
+The quaternion conjugation operation, i.e., Q = s + V
+operation of raising/lowering an index so that the product QQ yields an invariant scalar. A few
+more quaternion definitions will be recalled in footnotes. For further details on quaternion notations
+and methods we refer the reader to the references given in Refs. 3 and 14.
+
+2
+
+In this paper it will be shown that not only is it possible to derive (1) from
+Lanczos’s action (2), but that this derivation is unambiguous and devoid of infinities. It will also be shown that in order to reach this conclusion it is necessary to
+properly define the boundary surface associated with the singularities, a field theoretical requirement which suggests a remarkable similarity between the structure
+of leptons and hadrons.3
+In this respect this paper is therefore a continuation and a conclusion of the
+commentary on Lanczos’s dissertation that we had written in 1994,4 and which
+was published in the Lanczos collection,(3) together with a facsimile of Lanczos’s
+handwritten dissertation.(1) Since then we have made considerable progress in our
+understanding of Lanczos’s electrodynamics and its relation to standard classical
+and quantum electrodynamics. In particular, one of the major problems we had in
+1994 was that the sign of the mass coming out of Lanczos derivation, Eq. (10) in
+Ref. 3, page 2-21, was difficult to understand and to accept. In fact that sign was
+correct, and our present understanding is that its interpretation — which we give
+in this paper — could be a major breakthrough in the explanation of the origin of
+infinities in electrodynamics.
+
+2. LANCZOS’S DERIVATION
+The most striking difference between Lanczos’s action integral (2) and the
+usual one (1) Ris the absence of an explicit “mass” (or “self-interaction”) term of
+the form mc2 dτ , as well as the absence of an “interaction” term featuring the
+scalar product eS[Ae U] of the 4-potential Ae of the external field by the 4-current
+eU of the particle:5 There is only a “field” term which has the same form as the
+third term in (1). This is because Lanczos’ electrodynamics is a pure field theory,
+which is fundamentally based on Maxwell’s homogeneous equations
+∇B = 0,
+
+(3)
+
+in contradistinction to the usual theory which is based on Maxwell’s inhomogeneous equations where charges and currents are postulated to be the causal sources
+3
+
+It should also be stressed that Lanczos’s electrodynamics is the first example of a modern field
+theory in which there is no “mass term” in the fundamental Lagrange function, and where “mass”
+arises as a result of self-interaction or symmetry breaking. See, e.g., Steven Weinberg, “A model
+of leptons,” Phys. Rev. Lett. 19, 1264 (1967).
+4
+In that commentary we did not write Lanczos’s action (2) using the operator “Re” but used a
+slightly more general formulation which is not needed here.
+5
+The operator S[ ] means that we take the scalar part of the bracketed quaternion expression.
+
+3
+
+of the fields.6 Therefore, in Lanczos electrodynamics, there are neither charges
+or currents, but simply singularities which are changing their positions in threedimensional space in any continuous manner.7
+For instance, writing the field of some particle as Bi , the action corresponding
+to its interaction with a given external field Be will be
+ZZZZ
+1
+Re
+d3 Ω dτ (Bi + Be )(Bi + Be )
+(4)
+8π
+which trivially leads to the expression
+ZZZZ
+h
+i
+1
+3
+d Ω dτ S Bi Bi + 2Be Bi + Be Be .
+Re
+8π
+
+(5)
+
+Therefore, in Lanczos’s electrodynamics, provided all integrals are feasible and
+finite, the first and second terms of this expression should yield the mass and
+interaction terms of the usual action integral (1), which in quaternion notation
+translates to
+ZZZZ
+Z
+Z
+h
+i
+1
+2
+d3 Ω dτ Be Be . (6)
+dτ − e dτ S Ae U + Re
+S = −mc
+8π
+
+3. THE USUAL INFINITE ELECTROMAGNETIC SELF-INTERACTION
+
+In practice, if one takes for Ai and Bi the Liénard-Wiechert potential and
+field of an arbitrarily moving particle (which in Lanczos’s electrodynamics are
+interpreted as the potential and field associated with a moving point singularity),
+i.e.,8
+U
+,
+Bi = ∇ ∧ Ai ,
+Ai = e
+(7)
+ξ
+6
+
+As Maxwell’s equations written in the form (3) provide a generalization of the CauchyRiemann regularity conditions from complex numbers to biquaternions, Eq. (3) is the basis of
+powerful developments in hyper-complex analysis which, however, will not be needed in this
+paper. For a recent advance in these developments, and references to earlier steps, see Ref. 4.
+7
+However, while such motions correspond to standard classical electrodynamics, in which ϕ
+~ are real, nothing prevents to consider worldlines in which singularities move into complex
+and A
+spacetime, a possibility that was investigated by Lanczos in his dissertation already,(2,3) and which
+can be shown to yield hadronic fields and interactions.(5)
+8
+Ai and Bi are the potential and field at the space-time point X produced by a charge e located
+at the point Z. The 4-velocity U = Ż, as well as the retarded distance ξ = S[U(X − Z)], are
+evaluated at the retarded proper time τr . The binary operator ∧ means that after making the
+quaternion product the scalar part is discarded so that the result is a vector.
+
+4
+
+and if the integrations in Eq. (5) are made in the “standard way,” that is as volume
+integrals over the whole of three-space, one finds out that in the general case both
+the mass and the interaction terms diverge. This is readily seen by calculating the
+mass term in the rest-frame of the particle, i.e.,
+Z ξ2 →∞
+Z
+ZZZZ
+1
+1
+2
+3
+Re
+dξ 2 ,
+d Ω dτ Bi Bi = dτ e
+(8)
+8π
+2ξ
+ξ1 →0
+which, referring to (1) or (6), gives for the mass the divergent expression
+2
+
+2
+
+mc = −e
+
+Z ξ2 →∞
+ξ1 →0
+
+dξ
+
+1
+1
+1
+2
+−
+lim
+) = −∞.
+=
+e
+(
+lim
+ξ1 →0 2ξ1
+ξ2 →∞ 2ξ2
+2ξ 2
+
+(9)
+
+According to the usual interpretation, which is prevalent since the end of the 19th
+century, this expression has two defects for our purpose: Not only does it lead to
+an infinite electromagnetic mass when ξ1 → 0, but its sign is wrong. However,
+if for some reason (as is arbitrarily done in quantum electrodynamics) the infinite
+term is discarded, one obtains a mass which is finite and of the correct sign,
+provided ξ2 is kept finite instead of made infinite. This observation (which we
+make with the benefit of hindsight) leads to the further observation that the infinite
+term in (9) could not be there in the first place. Indeed, if the integral (8) is made
+using distribution theory (or, equivalently in the present case, Hadamard’s theory
+of “finite parts of an integral”(8) ) the result is mathematically equal to what is
+obtained by discarding the infinite term. This can be seen by making a change of
+parametrization such that the angular integration is made over half instead of the
+full sphere. The 3-space integration in (8) gives then
+Z ξ2 →+∞
+ZZZ
+1
+1
+e2
+2
+3
+Re
+dξ 2 = − lim
+d Ω Bi Bi = e H
+,
+(10)
+ξ2 →∞ 2ξ2
+8π
+4ξ
+ξ2 →−∞
+where the last step comes from taking Hadamard’s finite part, see Ref. 8, page
+787.
+
+4. CALCULATION OF THE SELF-INTERACTION TERM
+While the previous section’s calculation of a finite value for the mass term is
+fully satisfactory from a mathematical point of view, a physically more intuitive
+reason for that finite result derives from the pure field theoretical character of
+Lanczos’s electrodynamics. The reason is that the “standard way” of calculating
+action integrals as volume integrals does not take the full nature of electromagnetic
+5
+
+singularities into account — a point that Lanczos strongly emphasized in his
+doctoral dissertation: The four-dimensional integrations should be made in the
+spirit of field theory, that is as hypersurface integrals.
+In principle, that is always possible since the homogeneous Maxwell’s equations (3) enable to use Gauss’s theorem to transform volume integrals into surface
+integrals. Moreover, calculating four-dimensional integrals as was done in Sec. 3,
+i.e., by going to the rest frame without taking causality explicitly into account,
+may lead to incorrect results — something that is less likely to occur when calculating surface integrals which by necessity require the boundary conditions to be
+explicitly considered and taken into account.
+The difficulty with this approach is that defining and calculating four-dimensional hypersurface integrals can be conceptually and technically difficult. In fact, in
+his doctoral dissertation, Lanczos was not able (or possibly did not even attempt)
+to perform such integrations in the general case and to show that all three terms
+in (5) could be finite and in agreement with (1). Neither did he later return to this
+problem.
+In our case, we were fortunate to find out that Paul Weiss (the particularly
+brilliant first Ph.D. student of Dirac) rediscovered the importance of general hypersurfaces in the calculation of four-dimensional quantum action integrals,(6) a
+point that opened the way to the later theories of Tomonoga, Schwinger, et al.,
+which led to modern quantum electrodynamics — see references in Ref. 3. In the
+same vein, Paul Weiss also developed powerful methods for the explicit calculation
+of four-dimensional surface integrals, using for this purpose the biquaternion algebra to make explicitly the spinor decomposition of four-vectors and six-vectors.(7)
+This formalism is particularly appropriate for the present problem because Lanczos’s electrodynamics is a biquaternion field theory, and because Weiss’s methods
+are designed to deal with arbitrarily accelerated motions. However, possibly at
+the expense of some technical difficulties, the same calculations may also be done
+using other methods or formalisms, which is why we do not show the details but
+only the major steps in the calculations.
+We therefore return to Eq. (5) and rewrite it using Maxwell’s equations (3), the
+relation between the four-potential and the field (7), as well as Gauss’s theorem to
+transform the first two terms into hypersurface integrals, i.e.,
+ZZZ
+ZZZ
+ZZZZ
+i
+1 h
+3
+3
+Re S
+Ai d Σ Bi + 2
+Ae d Σ Bi +
+d3 Ω dτ Be Be . (11)
+8π
+The next step is to chose an appropriate hypersurface enclosing the world line
+of the particle between two points corresponding to the proper times τ1 and τ2 .
+6
+
+For this purpose, although due to Gauss’s theorem any hypersurface bounding a
+causally connected four-volume could be used in principle, the most convenient
+one is Weiss’s proper tube of constant retarded radius ξ2 ,9 closed at both ends by
+the light cones erected at the times τ1 and τ2 . The advantages of this surface is
+that all calculations can be done exactly and consistently, because everything is
+expressed in terms of the invariant variables ξ and τ — the retarded distance and
+proper time which also appear in (7) — and because the closure of both ends of the
+proper tube by light cones insures that the boundaries define a causally connected
+subspace of spacetime.10
+Calculating the first (i.e., mass or self-interaction) term in (11), the contribution
+from the proper tube is found to be
+Z Z Z τ2 h
+Z τ2
+i
+1
+e2
+3
+Re
+S Ai d Σtube Bi = −
+dτ,
+(12)
+8π
+2ξ2 τ1
+τ1
+sphere
+
+and that from the two light cones
+Z Z Z ξ2 h
+i
+ξ2
+ξ2
+1
+S Ai d3 Σcones Bi = e2 ln( ) − e2 ln( ) ≡ 0.
+Re
+8π
+ξ1 τ2
+ξ1 τ1
+ξ1
+
+(13)
+
+sphere
+
+Therefore, by making a proper hypersurface integration, we find that while the
+contribution of the tube is finite (as could be expected), the divergence which was
+1/ξ1 for ξ1 → 0 in (9) where the “standard method” was used, is now logarithmic
+and such that it cancels out for any value of ξ1 and ξ2 . Therefore, the contribution
+from the two end cones, Eq. (13), is also zero in the limit ξ1 → 0, so that the total
+value of the mass term is equal to (12), which is finite.
+Consequently, we have reached the conclusion that in Lanczos’s electrodynamics the mass term is exactly equal to
+ZZZZ
+Z τ2
+1
+e2
+3
+Re
+d Ω dτ Bi Bi = −
+dτ,
+(14)
+8π
+2ξ2 τ1
+where ξ2 is the radius of a tube of constant retarded distance surrounding the
+worldline. Hence, as already observed in Sec. 3, if ξ2 6→ ∞ we may identify
+the factor e2 /2ξ2 with the non-zero mass m in (1), a procedure which requires a
+justification that will be given after calculating the interaction term.
+9
+
+Throughout this paper we use ξ2 for the retarded radius of a tube or sphere which is finite or
+such that ξ2 → ∞, while we use ξ1 for a radius such that ξ1 → 0.
+10
+Before Weiss the proper tube was used by Bhabha.(9) However, neither of them did close its
+ends with light cones because — following Dirac(10) — their intent was to let the radius of the
+tube tend to zero at the end of the calculation.
+
+7
+
+5. CALCULATION OF THE INTERACTION TERM
+To calculate the second (i.e., interaction) term in (11) it is necessary to remember that our goal is to derive the action integral (6) from Lanczos’s action
+(4), and that the usual action integral, i.e., Eqs. (6) or (1), implicitly assumes that
+the external field is “given,” that is non-affected by the motion of the particle,
+and influencing the motion of the particle solely by its value at the position of
+the particle. Consequently, if the particle is assumed to be of vanishingly small
+size, there is an implicit assumption that the external field is slowly varying in the
+region close to it.
+In principle this condition is satisfied by assuming (for the sake of the derivation) that the external field is constant, which has the advantage to simplify the
+calculation. However, if we postulate that Lanczos’s electrodynamics is the more
+fundamental theory from which the usual action is derived, it is better to assume
+that the external field may vary in space and time, albeit in such a way that its
+variation over the region of integration close to the worldline is negligible. Since
+in our case this region is defined by the proper tube and cones this leads to the
+conditions11
+∂
+ξ2 Ae ≪ Ae
+∀τ ∈ [τ1 , τ2 ],
+(15)
+∂ξ
+and
+∂
+∀ξ ∈ [ξ1 , ξ2 ].
+(16)
+ξ Ae ≪ Ae
+∂τ
+The contribution from the proper tube is then found to be
+Z τ1
+Z Z Z τ2 h
+h
+i
+i
+1
+3
+dτ S Ae (U + iξ2 U̇) ,
+Re
+S Ae d Σtube Bi = −e
+4π
+τ1
+τ1
+
+(17)
+
+sphere
+
+and that from the two light cones
+Z Z Z ξ2 h
+i
+h
+i τ2
+1
+S Ae d3 Σcones Bi = e(ξ2 − ξ1 )S Ae U
+Re
+.
+4π
+ξ1
+τ1
+
+(18)
+
+sphere
+
+As can be seen, both contributions are finite if ξ2 6→ ∞. Moreover, there is
+no divergence when letting ξ1 → 0. On the other hand, there is an additional
+contribution of the form iξ2 U̇ in (17), i.e., an “acceleration correction” to the
+four-velocity U, which is absent in the usual action (6). As a matter of fact, this
+11
+
+We write “Q ≪ R” to imply that the components of the quaternions Q and R satisfy a
+condition such that “|Qn | ≪ |Rn |.”
+
+8
+
+extra contribution gave us a lot of trouble in the 1994 version of our commentary
+on Lanczos’s dissertation.(3) However, in that commentary, we made the mistake
+of not closing the proper tube with end cones. Indeed, if we integrate by part the
+Ae U̇ term in (17), and then add (18) to (17), we get for the total interaction term
+Z τ1
+ZZZ h
+h
+i
+i
+1
+˙
+3
+dτ S (Ae + iξ2 Ae )U
+(19)
+Re
+S Ae d Σtotal Bi = −e
+4π
+τ1
+where the acceleration correction has disappeared and, instead, a contribution of
+the form iξ2 A˙ e has been added to the external potential.
+If we now compare this final result to the interaction term in the usual action
+(6) we see that this new contribution can be neglected because of the assumption
+(16), provided the radial integration is restricted to the interval ξ ∈ [0, ξ2 ] and
+ξ2 6→ ∞. Consequently, taking these assumptions into account, we see that in
+Lanczos’s electrodynamics the interaction term is
+Z τ1
+ZZZZ
+h
+i
+i
+h
+1
+3
+dτ S Ae U ,
+Re
+(20)
+d Ω dτ S Be Bi = −e
+4π
+τ1
+i.e., equal to the corresponding term in the usual action integral of classical electrodynamics.
+
+6. THE PROPER BOUNDARY POSTULATE
+All along this paper we have used the adjective “proper” to qualify algebraic
+quantities such as the proper time, and geometrical entities such as the proper tube,
+as a means to specify that these objects are consistently defined in accord with the
+principles of relativity and causality.
+On the other hand, we have not yet given much consideration to the physical
+interpretation of the domains of integration and to their boundaries in relation to
+Lanczos’s action principle (2), or more specifically (5) in our derivation of the
+action integral (1). In particular, we have implicitly assumed that the integrations
+in (5) should be made over all of three-space, i.e., that ξ2 → ∞, while the
+identification of (14) and (20) with the mass and interaction terms in (1) strongly
+suggests that the ξ-integration should be truncated at a finite value of ξ2 . Therefore,
+the initial assumption that all integrations should be made over all of three-space
+should be questioned, because otherwise the mass term (14) will be zero, and the
+interaction term (19) possibly infinite.
+In fact, quoting from Lanczos’s dissertation: “If the field-theoretical point of
+view is correct, the boundaries must also have a field-theoretical meaning,” see
+9
+
+Ref. 1, Chap. 8. This implies that the hypersurface surrounding the worldline
+that was used in the previous sections should have such a meaning. For practical
+reasons, and for consistency with the principles of relativity and causality, we took
+a proper tube closed at both ends by light cones. Nevertheless, due to Maxwell’s
+homogeneous equations and Gauss’s theorem, this hypersurface is equivalent to
+any other causally connected closed surface surrounding the worldline: The only
+difference is that after making the integrations some numerical factors in (14) or
+(20) could possibly be different. We therefore formulate the following postulate:
+Postulate: (i) The proper boundary hypersurface to be used for each
+term containing a singular field Bi in the action integral (5), i.e.,
+ZZZZ
+h
+i
+1
+Re
+d3 Ω dτ S Bi Bi + 2Be Bi + Be Be ,
+(21)
+8π
+is a proper tube of constant retarded distance closed at both ends by
+light cones; and (ii) the integration of these terms should be made
+over the inside of the subspace bounded by this tube.
+This postulate provides a geometrical picture of a charged particle as a singularity enclosed in a surface: the proper two-sphere of constant retarded distance
+which transported along the worldline defines the proper tube. Consequently, such
+a particle has a basic property: An “inside” and an “outside” which can be related
+to the concept of coupling. Indeed, the second clause in the postulate, which
+implies that the ξ-integrals in (14) and (19) have to be made between 0 and ξ2 ,
+is equivalent to the assumption that the external field Be couples exclusively with
+that part of the field Bi which is inside the proper sphere, just like it is only that
+part of Bi which couples with itself in the self-interaction term.12
+However, this geometrical picture should not be taken as a model of the
+electron. In particular, the proper sphere is not the border of some kind of a
+physical object but an abstract boundary, which can be seen by noting that there
+is no discontinuity in the potential or the field at this boundary. Moreover, there
+is no relation between this picture and the Abraham-Lorentz electron modeled as
+a localized distribution of charge. On the other hand, if we let the radius ξ2 → 0,
+the expressions (14) and (19) for the mass and interaction terms tend towards
+their usual expressions calculated in standard electrodynamics for a point charge,
+including the obnoxious infinite electromagnetic mass.13
+12
+
+This is why we have mnemonically written Ai and Bi for the Liénard-Wiechert potential and
+field of the moving singularity.
+13
+But, if we let ξ2 → ∞ we ultimately enclose all singularities in the universe: there is no truly
+external field and all masses are zero, so that one cannot derive the usual action integral anymore.
+
+10
+
+7. INTERPRETATION OF THE MASS OF A SINGULARITY
+In Secs. 4 to 6 we have seen that Lanczos’s electrodynamics applied to the
+motion of a singularity in an external field unambiguously leads to the expressions
+(14) and (20) for the mass and interaction terms, which fully agree with the
+corresponding terms in the usual action integral of classical electrodynamics (6),
+provided we make for the “mass” m the assignment
+mc2 =
+
+e2
+,
+2ξ2
+
+(22)
+
+which implies that ξ2 is equal to half the “classical electron radius,”
+re =
+
+e2
+,
+mc2
+
+(23)
+
+if m is taken as the mass of an electron or positron.
+This leads to the question of how to interpret this assignment, because (as seen
+in Sect. 3) the usual interpretation of the mass of a charged particle as its “electromagnetic mass,” i.e., the mass associated with the energy in the electromagnetic
+field surrounding the particle, is incompatible with Lanczos’s derivation: It would
+lead to a negative mass, which, besides, would be infinite if the energy density of
+the electromagnetic field is integrated between the location of the singularity and
+infinity.
+In fact, it is only if the integration of the self-interaction term is made under
+the constraint that we have a true biquaternion-analytic singularity, i.e., such that
+we have to take Hadamard’s finite part, or else to replace the volume integral
+by a hypersurface integral, that we get a mass of the correct sign; and only if
+the integration is made over a region bounded by a finite radius ξ2 that we get a
+non-zero value for the mass (22).
+Therefore, when calculating the self-interaction term, the proper sphere of
+radius ξ2 surrounding the singularity at every moment in its motion along the
+world line is acting as a boundary such that the energy within the proper sphere is
+equal to −mc2 , which because of the minus sign in (1) yields the mass given in
+(22), while the energy in the field outside the proper sphere is equal to +mc2 .
+For this reason, the well-known fact that the mass given by expression (22)
+corresponds to the energy in the electromagnetic field surrounding the particle
+integrated between 21 re and infinity is to be regarded as fortuitous, even though
+this occurrence may have some deep significance since the total energy obtained
+by integrating over the whole space is zero.
+11
+
+On the other hand, the negative energy within the proper sphere can be seen as
+a kind of “electromagnetic mass defect,” which may be interpreted as a “binding
+energy” explaining why singularities are possible and stable in Lanczos electrodynamics.14 However, considering that Lanczos’s electrodynamics is a field theory
+engaging the reconsideration of many fundamental concepts related to electrodynamics and elementary particles,15 it is better at this stage not to take such
+interpretations literally.
+In this spirit, the interpretation of the mass m given by (22) is that it is simply
+the inertial mass of the singularity, i.e., the mass appearing in (1) if that action
+integral is taken as the fundamental equation of classical electrodynamics.16
+This interpretation is confirmed by other applications of Lanczos’s electrodynamics, for instance the derivation of the Abraham-Lorentz-Dirac equation of
+motion.(10) Since this equation includes radiation reaction it cannot be derived
+from the action integral (1) without further assumptions. On the other hand, it
+is straightforward to derive it starting from Lanczos’s electrodynamics.(11) In the
+course of this derivation it is found, as in the present case, that all integrals are
+finite and that there is no direct relation between m and the usual concepts of
+“electromagnetic” and “mechanical” mass.17 Moreover, it is found that the radius
+ξ2 to be used to get the inertial mass through an assignment of the form (22) is not
+1
+r but 32 re , which means that the radius appearing in (22) is not a “fundamental
+2 e
+length,” but a length on the order of the classical electron radius whose precise
+value depends on the problem under consideration.
+In other words, the assignment (22) has to be understood as a simple normalization step by which the quantity obtained by integrating the self-interaction term
+in Lanczos’s action integral (5) is set equal to the “experimental” mass, i.e., the
+inertial mass in the sense of D’Alembert, see Ref. 12, Chap. IV.
+Therefore, contrary to the practice initiated in classical electrodynamics by
+Dirac,(10) and in quantum electrodynamics by Kramers,(13) there is no need for
+renormalization in Lanczos’s electrodynamics. For instance, in the present deriva14
+
+This interpretation would also explain why new phenomena, which are not described by the
+action integral (1) or (6), are possible for interaction energies larger than mc2 .
+15
+In this paper we have assumed that the singularity is a simple Liénard-Wiechert pole. Nothing
+prevents to consider more complicated singularities,(5) or clusters of several singularities at a
+distance on the order of re .
+16
+The mass m is then the factor multiplying the acceleration in the equation of motion which
+derives from the Lagrange function associated with the action integral (1).
+17
+In general the terms “mechanical mass,” “material mass,” and “inertial mass” are interchangeable and equal to the “experimental mass.” However, when dealing with the concept of renormalization, as will be done below, the mechanical mass is used to refer to a non-electromagnetic
+contribution to the experimentally measured mass.
+
+12
+
+tion of the mass appearing in the usual action integral (1), there is no need for the
+standard rule due to Dirac and Kramers, i.e.,
+mexp = mmec + mele ,
+
+(24)
+
+which comes from the iterative process of starting some classical or quantum
+calculation by using (either explicitly or implicitly) a principle such as the action
+integral (1) — in which m is interpreted as a “bare” or “mechanical” mass mmec
+to be corrected (i.e., renormalized) by a (possibly infinite) contribution mele at the
+end of the process. This is because our derivation is based on Lanczos’s action
+integral (2) — where there is no “mass” term — or equivalently18 Maxwell’s
+homogeneous equations (3) — where there is no “source” term — so that there is
+neither a mass nor a charge to renormalize.
+Finally, a truly unambiguous interpretation of mass in Lanczos’s electrodynamics is provided by Weiss’s derivation of the Abraham-Lorentz-Dirac equation
+of motion.(7) Indeed, using the quaternion methods he had developed for that
+purpose, Weiss obtained a fully independent (as well as mathematically and physically rigorous) derivation of that equation which avoids several pitfalls of Dirac’s
+derivation — something that is still not appreciated today.(14) Moreover, since
+Weiss used only Maxwell’s homogeneous equations and made only surface integrations, his derivation is in full accord with Lanczos’s electrodynamics, of which
+he was totally unaware. In particular, he introduced a polygenic work function
+(i.e., a non-integrable differential, see Ref. 12, Chap. I) which enabled him to
+obtain the Abraham-Lorentz-Dirac equation of motion by means of a variational
+principle directly related to D’Alembert’s principle, so that the mass appearing in
+his derivation is necessarily the inertial mass.19
+
+18
+
+See the Appendix of Lanczos’s dissertation and the Preface in Ref. 2.
+In Weiss’s original derivation the mass is infinite. However, by closing the proper tube and
+consistently dealing with the singular terms the mass turns out to be finite.(14)
+19
+
+13
+
+8. CONCLUSION
+In this paper we have successfully completed the proof sketched by Lanczos,
+in his dissertation of 1919, of his claim that the usual action integral of classical
+electrodynamics (1) can be derived from his more fundamental action integral (2).
+In the course of this derivation we have found that the mass term is exact and
+finite, and that the derivation of the interaction term requires the supplementary
+conditions (15) and (16). These conditions can be united in the four-dimensional
+requirement
+∂
+re
+∀τ ∈ [τ1 , τ2 ],
+(25)
+Ae ≪ Ae
+∂xn
+which means that the external field must be slowly varying with respect to all
+four coordinates xn ∈ {τ, x1 , x2 , x3 } over the full extent of the proper tube whose
+radius is on the order of the classical electron radius re . Thus, as this requirement
+is equivalent to the well-known conditions for the internal consistency of classical
+electrodynamics, we have succeeded in driving both the usual action integral and
+these conditions from Lanczos’s electrodynamics.20
+In this derivation an essential role is played by Lanczos’s identification of
+Maxwell’s homogeneous equations with a four-dimensional generalization of the
+Cauchy-Riemann analyticity conditions, which led him to postulate that electrodynamics is a pure field theory analytic over the biquaternion algebra. This postulate,
+summarized by Eq. (3), enables to replace four-volume integrals by three-surface
+integrals and to handle singularities in a consistent manner. It then turns out that
+the self-interaction integral leads to a finite mass term.
+Consequently, in Lanczos’s field-theoretical approach to electrodynamics the
+boundary conditions and the correct choice of the domains of integration are
+of fundamental importance, and essentially equivalent to the definition of the
+elementary physical objects described by the theory. This implies that the proper
+tube of finite radius surrounding the worldline has such a meaning. Since this
+tube is obtained by transporting a proper sphere along the worldline one is led to a
+remarkable observation, namely that the singularities in Lanczos’s electrodynamics
+are necessarily associated in a fundamental way to a proper sphere, and that for
+electrons this proper sphere has a radius on the order of re = 2.817 × 10−15 m,
+which is (as has often been noticed, e.g., Ref. 15, page 791) on the same order as
+20
+
+We recall that it is often considered that actually, because of quantum effects, classical
+electrodynamics is already not applicable for fields at least α−1 ≈ 137 times smaller than implied
+by (25). Our opinion is that if Lanczos’s electrodynamics is taken as a fundamental theory which
+encompasses classical electrodynamics, as well as some aspects of quantum theory and general
+relativity (see Ref. 5), its consequences must be consistent on their own.
+
+14
+
+the electromagnetic radius of protons and other elementary particles.21
+
+REFERENCES
+
+1. Kornel Lanczos, Die Funktionentheoretischen Beziehungen der Maxwellschen Aethergleichungen — Ein Beitrag zur Relativitäts- und Elektronentheorie (Verlagsbuchhandlung Josef Németh, Budapest, 1919). Reprinted
+in Cornelius Lanczos Collected Published Papers With Commentaries, W.R.
+Davis et al., eds. (North Carolina State University, Raleigh, 1998) Vol. VI,
+pages A-1 to A-82. Web site http://www.physics.ncsu.edu/lanczos.
+2. Cornelius Lanczos, The relations of the homogeneous Maxwell’s equations
+to the theory of functions — A contribution to the theory of relativity and
+electrons (1919, Typeseted by Jean-Pierre Hurni with a preface by Andre
+Gsponer, 2004); e-print arXiv:physics/0408079 available at
+http://arXiv.org/abs/physics/0408079.
+3. A. Gsponer and J.-P. Hurni, “Lanczos’s functional theory of electrodynamics
+— A commentary on Lanczos’s PhD dissertation, in Cornelius Lanczos
+Collected Published Papers With Commentaries, W.R. Davis et al., eds.
+(North Carolina State University, Raleigh, 1998) Vol. I, pages 2-15 to 2-23;
+e-print arXiv:math-ph/0402012 available at
+http://arXiv.org/abs/math-ph/0402012.
+4. K. Sano, “Another type of Cauchy’s integral formula in complex Clifford
+analysis,” Tokyo J. Math. 20, 187 (1997).
+5. A. Gsponer, “On the physical interpretation of singularities in LanczosNewman electrodynamics;” e-print arXiv:gr-qc/0405046 available at
+http://arXiv.org/abs/gr-qc/0405046.
+6. P. Weiss, Proc. Roy. Soc. A 156, 192 (1936); 169, 102 (1938); 169, 119
+(1938).
+7. P. Weiss, “On some applications of quaternions to restricted relativity and
+classical radiation theory,” Proc. Roy. Irish. Acad. 46, 129 (1941).
+21
+
+If this proper sphere is assimilated to a “bag,” which is readily observable for hadrons, the
+reason why it is not observable for electrons is that electronic bags are occupied by a single
+singularity, while there are two or more singularities in hadronic bags so that the electromagnetic
+radii of hadrons are non-zero. For an application of the proper sphere concept to the mass spectrum
+of quarks and leptons see Ref. 16.
+
+15
+
+8. R. Courant and D. Hilbert, Methods of Mathematical Physics (Interscience
+Publ., New York, 1962) Vol. 2.
+9. H.J. Bhabha, “Classical theory of mesons,” Proc. Roy. Soc. A 172, 384
+(1939).
+10. P.A.M. Dirac, “Classical theory of radiating electrons,” Proc. Roy. Soc. A
+167, 148 (1938).
+11. A. Gsponer, “Straightforward derivation of the Abraham-Lorentz-Dirac
+equation of motion,” Report ISRI-03-11 (2003).
+12. C. Lanczos, The Variational Principles of Mechanics (Dover, New York,
+1949, Fourth edition, 1970).
+13. H.A. Kramers, “Die Wechselwirkung zwischen geladenen Teilchen und
+Strahlungsfeld,” Nuovo Cim. 15, 108 (1938).
+14. A. Gsponer and J.-P. Hurni, “Paul Weiss’s derivation of the AbrahamLorentz-Dirac equation of motion,” Report ISRI-04-08 (2004).
+15. J.D. Jackson, Classical Electrodynamics (Wiley, New York, Second edition,
+1975).
+16. A. Gsponer, J.-P. Hurni, “Non-linear field theory for lepton and quark
+masses,” Hadronic Journal 19, 367 (1996); e-print arXiv:hep-ph/0201193
+available at http://arXiv.org/abs/hep-ph/0201193.
+
+16
+
+

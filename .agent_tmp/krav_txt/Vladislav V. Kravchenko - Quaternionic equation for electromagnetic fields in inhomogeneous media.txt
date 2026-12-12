@@ -1,0 +1,389 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/2089823
+
+
+
+Quaternionic equation for electromagnetic ﬁelds in inhomogeneous media
+
+Article · March 2002
+DOI: 10.1142/9789812794253_0042 · Source: arXiv
+
+
+
+
+CITATIONS                                                                                                  READS
+
+16                                                                                                         34
+
+
+1 author:
+
+             Vladislav V Kravchenko
+             Center for Research and Advanced Studies of the National Polytechnic Institute
+             141 PUBLICATIONS 1,603 CITATIONS
+
+                SEE PROFILE
+
+
+
+
+Some of the authors of this publication are also working on these related projects:
+
+
+                         DETERMINATION OF A LINEAR DIFFERENTIAL EQUATION ON HALF–LINE AND ITS SPECTRAL DISTRIBUTION FUNCTION FROM THE OTHERS RELATED View project
+
+
+
+                         Spectral Parameter Power Series Method applied to the analysis of optical and photonic fibers View project
+
+
+
+
+ All content following this page was uploaded by Vladislav V Kravchenko on 10 June 2013.
+
+ The user has requested enhancement of the downloaded file.
+                                      Quaternionic equation for electromagnetic fields
+                                                 in inhomogeneous media
+
+
+
+
+arXiv:math-ph/0202010v1 6 Feb 2002
+                                                           Vladislav V. Kravchenko
+                                                       Depto. de Telecomunicaciones,
+                                             Escuela Superior de Ingenierı́a Mecánica y Eléctrica,
+                                                       Instituto Politécnico Nacional,
+                                                         C.P.07738, D.F., MEXICO
+                                                    e-mail: vkravche@maya.esimez.ipn.mx
+                                                                   October 25, 2001
+
+                                                                           Abstract
+                                              We show that the Maxwell equations for arbitrary inhomogeneous me-
+                                          dia are equivalent to a single quaternionic equation which can be con-
+                                          sidered as a generalization of the Vekua equation for generalized analytic
+                                          functions.
+
+
+                                     1    Introduction
+                                     Quaternionic reformulation of the Maxwell equations in a vacuum is quite well
+                                     known (see, for example, [1], [6], [7], [13]). The system of Maxwell equations
+                                                            div D = div B = 0
+                                                                                                                       (1)
+                                                             rot E = −∂t B,         rot H = ∂t D,
+                                     where D = ε0 E and B = µ0 H (ε0 and µ0 are the permittivity and permeability
+                                     of free space), is equivalent to the quaternionic equation
+                                                                        1          −
+                                                                                   →
+                                                                    (      ∂t + iD) f = 0,                             (2)
+                                                                        c0
+                                     where c0 is the speed of light in a vacuum, D is the Moisil-Theodoresco operator
+                                                                      −
+                                                                      →
+                                     (see the definition below) and f is a purely vectorial complex quaternion. The
+                                     equivalence between (1) and (2) can be established by putting
+                                                           → √
+                                                           −                            → √
+                                                                                        −
+                                                        Re f = ε0 E         and     Im f = µ0 H.
+                                     The quaternionic approach to Maxwell’s equations for homogeneous media was
+                                     intensively used in a number of works (e.g., [8], [9], [10], [13]), but even the
+
+                                                                                1
+question as to how to write the Maxwell equations for arbitrary inhomogeneous
+media in a compact quaternionic form remained open until recently (an attempt
+in this direction can be found in [5, Section 4.5]). In [12] such a reformulation
+was proposed in the case of a time-harmonic electromagnetic field and in [11]
+for the time-dependent case. Here we make one additional step which leads us
+to Maxwell’s system in the form of a single quaternionic equation, which can
+be considered as a generalization of the well known in complex analysis Vekua
+equation describing generalized analytic functions [15].
+
+
+2     Preliminaries
+We will consider continuously differentiable functions of four variables (t, x1 , x2 , x3 )
+with values in the algebra of complex quaternions H(C). By D we denote the
+              P3
+operator D = k=1 ik ∂k . Here ∂k = ∂x∂ k and ik are the imaginary quaternionic
+units. Let us notice the following property of the operator D. Let ϕ be a scalar
+complex function and g be an H(C)-valued function. Then
+
+                             D[ϕ · g] = D[ϕ] · g + ϕ · D[g].                         (3)
+
+Taking into account that D[ϕ] = grad ϕ = i1 ∂1 ϕ + i2 ∂2 ϕ + i3 ∂3 ϕ and assuming
+that ϕ is different from zero we can rewrite (3) in the form
+
+                                     grad ϕ     1
+                              (D +          )g = D[ϕ · g].                           (4)
+                                       ϕ        ϕ
+We will use the following notations for the operators of multiplication from the
+left-hand side and from the right-hand side
+                      α
+                          M g := α · g    and     M α g := g · α,
+
+where α ∈ H(C). The usual complex conjugation we denote by “*”. Vectors
+from C3 are identified with purely vectorial complex quaternions. Note that
+for an H(C)-valued function g = g0 + −g
+                                      → the action of the operator D can be
+represented as follows
+
+                           Dg = − div −
+                                      →
+                                      g + grad g0 + rot −
+                                                        →
+                                                        g.
+
+
+3     Maxwell equations
+We assume that the relative permittivity εr and the relative permeability µr of
+the material are differentiable functions of coordinates εr = εr (x1 , x2 , x3 ) and
+µr = µr (x1 , x2 , x3 ). The permittivity and the permeability of the medium are
+introduced as follows
+
+                            ε = ε0 εr     and     µ = µ0 µr .
+
+
+
+                                            2
+Then Maxwell’s equations for an inhomogeneous medium have the form
+
+                              rot H = ε∂t E + j,                        (5)
+
+                                rot E = −µ∂t H,                         (6)
+
+                                 div(εE) = ρ,                           (7)
+
+                                 div (µH) = 0,                          (8)
+
+where all the magnitudes are real. Equations (7) and (8) can be written as
+follows
+                                      grad ε        ρ
+                           div E+ <          , E >=
+                                        ε           ε
+and
+                                      grad µ
+                          div H+ <           , H >= 0,
+                                        µ
+where < ·, · > denotes the usual scalar product. Combining these equations
+with (5) and (6) we obtain the Maxwell system in the form
+                                grad ε                ρ
+                        DE =<          , E > −µ∂t H −                   (9)
+                                  ε                   ε
+and
+                                grad µ
+                        DH =<          , H > +ε∂t E + j.               (10)
+                                  µ
+Let us make a simple observation: the scalar product of two vectors −
+                                                                    →
+                                                                    p and −
+                                                                          →
+                                                                          q
+can be represented as follows
+                                  1 −
+                            q >= − ( p M + M p )−
+                                             → →
+                        <−
+                         →
+                         p ,−
+                            →       →       −
+                                                q.
+                                  2
+Using this fact, from (9) and (10) we obtain the pair of equations
+                        1 grad ε       1 grad ε         ρ
+                 (D +            )E = − M ε E − µ∂t H −                (11)
+                        2 ε            2                ε
+and
+                        1 grad µ       1 grad µ
+                 (D +            )H = − M µ H + ε∂t E + j.             (12)
+                        2 µ            2
+Note that
+                                           √
+                             1 grad ε  grad ε
+                                      = √     .
+                             2 ε           ε
+
+                                        3
+Then using (4), equation (11) can be rewritten in the following form
+                    1   √                         ρ
+                    √ D( ε · E) + E · −
+                                      →
+                                      ε = −µ∂t H − ,                      (13)
+                     ε                            ε
+where
+                                         √
+                               → := grad
+                               −ε         ε
+                                      √     .
+                                        ε
+
+Analogously, (12) takes the form
+                      1  √
+                     √ D( µ · H) + H · −
+                                       →
+                                       µ = ε∂t E + j,                     (14)
+                       µ
+
+where
+                                         √
+                               → := grad
+                               −           µ
+                               µ      √      .
+                                        µ
+
+Introducing the notations
+                        −
+                        →    √        −
+                                      →    √
+                        E := εE,      H := µH
+                       √             √
+and multiplying (13) by ε and (14) by µ we arrive at the equations
+
+                             −→ −→     1 − →   ρ
+                       (D + M ε ) E = − ∂t H − √ ,                        (15)
+                                       c        ε
+and
+                              −→ − → 1 −  → √
+                        (D + M µ ) H = ∂t E + µj,                         (16)
+                                      c
+             √
+where c = 1/ εµ is the speed of propagation of electromagnetic waves in the
+medium.
+  Equations (15) and (16) can be rewritten even in a more elegant form.
+Consider the function
+                                −
+                                →    −
+                                     →    −→
+                                f := E + i H
+
+Let us apply to it the quaternionic Maxwell operator
+                                   1
+                                     ∂t + iD.
+                                   c
+We obtain
+               1        → 1 −
+                        −       →    −→     1 − →    −→
+              ( ∂t + iD) f = ∂t E − D H + i( ∂t H + D E ).
+               c            c               c
+For the real part of this expression we use equation (16) and for the imaginary
+part equation (15). Then we have
+
+                                       4
+              1        −
+                       →        →−
+                                −  →     −→−→    √     iρ
+             ( ∂t + iD) f = −i(M ε E + iM µ H ) − µj − √ .                    (17)
+              c                                          ε
+
+Note that
+               → 1 −
+               −    → −  →                     −
+                                               →  1 −→ − →
+               E = ( f + f ∗)         and      H = ( f − f ∗ ).
+                  2                               2i
+Hence
+               −→−→     −→−→ 1     −
+                                   → − → −  →     −
+                                                  → − → −  →
+              M ε E + iM µ H = (M ( ε + µ ) f +M ( ε − µ ) f ∗ ).
+                              2
+Let us notice that
+
+         −→           grad c                         grad W
+          ε +−→
+              µ =−               and    −→
+                                         ε −−→µ =−          ,
+                         c                             W
+         p
+where W = µ/ε is the intrinsic wave impedance of the medium. Denote
+                          √                         √
+             −
+             →      grad c              −→    grad W
+             c := √              and    W := √          .
+                         c                         W
+Then
+                      −→−→     −→−→      −→−→    →−
+                                                 − →
+                     M ε E + iM µ H = −(M c f +M W f ∗ ).
+
+From (17) we obtain the Maxwell equations for an inhomogeneous medium in
+the following form
+               1        −
+                        →      →−
+                               −  →     →−
+                                        − →       √     iρ
+              ( ∂t + iD) f −M i c f −M iW f ∗ = −( µj + √ )                   (18)
+               c                                          ε
+
+(compare with (2)). This equation is completely equivalent to the Maxwell
+system (5)-(8) and represents Maxwell’s equation for inhomogeneous media in
+a quaternionic form.
+
+Remark 1 Equation (18) can be considered as a generalization of the well
+known in complex analysis Vekua equation describing generalized analytic func-
+tions [15]. Recently in [14] using the L. Bers approach [2], [3] another quater-
+nionic generalization of the Vekua equation was considered. Probably some of
+the interesting results discussed in [14] can be obtained for (18) also. Then their
+physical meaning would be of a great interest.
+
+
+Acknowledgement 2 This work was supported by CONACYT Project 32424-
+E, Mexico.
+
+
+
+
+                                        5
+References
+[1] A. V. Berezin, Yu. A. Kurochkin and E. A. Tolkachev Quaternions in rela-
+    tivistic physics. (Nauka y Tekhnika, Minsk, 1989) (in Russian).
+[2] L. Bers Theory of pseudo-analytic functions. (New York University, Institute
+    of Mathematics and Mechanics, N.Y., 1953).
+[3] L. Bers An outline of the theory of pseudo-analytic functions. Bull. Amer.
+    Math. Soc., v. 62, 291-331 (1956).
+[4] K. Gürlebeck and W. Sprößig Quaternionic analysis and elliptic boundary
+    value problems (Akademie-Verlag, Berlin, 1989).
+[5] K. Gürlebeck, W. Sprössig Quaternionic and Clifford Calculus for Physicists
+    and Engineers. (John Wiley & Sons, 1997).
+[6] F. Gürsey, H. C. Tze On the role of division, Jordan and related algebras in
+    particle physics. (World Scientific, Singapore, 1996).
+[7] K. Imaeda A new formulation of classical electrodynamics. Nuovo Cimento,
+    v. 32 B, # 1, p. 138-162 (1976).
+[8] K.V. Khmelnytskaya, V. V. Kravchenko and H. Oviedo Quaternionic integral
+    representations for electromagnetic fields in chiral media. Telecommunica-
+    tions and Radio Engineering, v. 56, # 4-5, (2001) (to appear).
+[9] K. V. Khmelnytskaya, V. V. Kravchenko, V. S. Rabinovich Métodos del
+    análisis cuaterniónico en los problemas de propagación de ondas electro-
+    magnéticas producidas por las fuentes en movimiento. Proceedings of the
+    Second International Congress of Electromechanical and System Engineer-
+    ing Internacional de Ingenierı́a Electromecánica y de Sistemas, México D.F.
+    (1999).
+[10] V. V. Kravchenko On the relation between holomorphic biquaternionic func-
+    tions and time-harmonic electromagnetic fields. (Deposited in UkrINTEI,
+    29.12.1992, #2073 − U k − 92) (in Russian).
+[11] V. V. Kravchenko Applied quaternionic analysis. Maxwell’s system and
+    Dirac’s equation. World Scientific, “Functional-analytic and complex meth-
+    ods, their interactions, and applications to partial differential equations”,
+    Ed. by W. Tutschke, 143-160 (2001).
+[12] V. V. Kravchenko Quaternionic reformulation of Maxwell’s equations for
+    inhomogeneous media and new solutions. Zeitschrift für Analysis und ihre
+    Anwendungen (to appear).
+[13] V. V. Kravchenko and M. V. Shapiro Integral representations for spatial
+    models of mathematical physics (Addison-Wesley Longman Ltd., Pitman
+    Res. Notes in Math. Series, v. 351, London, 1996).
+
+
+                                       6
+                         [14] H. Malonek Generalizing the (F, G)-derivative in the sense of Bers. Clifford
+                             Algebras and Their Application in Mathematical Physics (V. Dietrich et al.
+                             eds.), Kluwer Acad. Publ., 247-257 (1998).
+                         [15] I. N. Vekua Generalized analytic functions.     (Pergamon Press, Oxford,
+                             1962).
+
+
+
+
+                                                                7
+
+
+
+
+View publication stats
+

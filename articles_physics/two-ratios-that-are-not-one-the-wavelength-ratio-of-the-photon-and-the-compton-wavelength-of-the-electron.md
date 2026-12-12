@@ -155,9 +155,9 @@ length, $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$, and the expansion is the s
 accuracy, and its first correction is $\varepsilon_{\mathrm{ad}}^{2}$.
 
 **The two carriers, one parameter.** For the photon the parameter is $\lambda/(2\pi L)$ with
-$\lambda=2\pi/k$; for the electron it is $\lambda_{m_e}/(2\pi L)$ times $1/(\gamma v)$. The two are not equal, and
+$\lambda=2\pi/k$; for the electron it is $\lambda_{m_e}/(2\pi L)$ times $1/(\sinh\theta_{\mathrm{rap}})$. The two are not equal, and
 their ratio is the carrier's momentum in units of its mass, $(p/m)^{-1}$ for the photon's case and
-$(\gamma v)^{-1}$ for the electron's.
+$(\sinh\theta_{\mathrm{rap}})^{-1}$ for the electron's.
 
 **What a subtraction would be.** There is nothing divergent to subtract: the phase is finite and exact in $Z\alpha$,
 and the only expansion is in $\varepsilon_{\mathrm{ad}}$. The corner's regulator is therefore kinematic, and its residue is the
@@ -174,8 +174,8 @@ and to the cross section, and it is the Molière expansion's first term. The def
 the exponentiation intact, so the corner's result is its leading term rather than a different model.
 
 **The deformation to a massless carrier.** A photon has no rest mass, so its Compton wavelength is infinite and its
-ratio to the inhomogeneity is $\lambda/(2\pi L)$ alone. The electron's ratio carries the extra $1/(\gamma v)$ because
-its Compton wavelength is finite, and the coincidence of the two ratios at $\gamma v=1$ is the article's subject.
+ratio to the inhomogeneity is $\lambda/(2\pi L)$ alone. The electron's ratio carries the extra $1/(\sinh\theta_{\mathrm{rap}})$ because
+its Compton wavelength is finite, and the coincidence of the two ratios at $\sinh\theta_{\mathrm{rap}}=1$ is the article's subject.
 
 **The branch with no carrier mass.** Taking $m\to0$ at fixed momentum sends the electron's ratio to zero and makes
 the electron's eikonal coincide with the photon's. The branch is the massless limit and it is not the physical one,
@@ -187,10 +187,10 @@ and the convention is part of every number in the article.
 
 **The ratios' numerical values.** For a photon in a field varying over $2.468\times10^{32}$, $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$ is
 $3.8\times10^{-5}$ at optical wavelengths; for a electron of energy $3.268\times10^{-20}$ in the same field, $\varepsilon_{\mathrm{ad}}$ is
-$\lambda_{m_e}/(2\pi L)\,1/(\gamma v)=3.9\times10^{-13}\times1.4\times10^{-4}=5.4\times10^{-17}$. The two are not equal,
+$\lambda_{m_e}/(2\pi L)\,1/(\sinh\theta_{\mathrm{rap}})=3.9\times10^{-13}\times1.4\times10^{-4}=5.4\times10^{-17}$. The two are not equal,
 and the ratio is the carrier's $\gamma$ in units of the mass.
 
-**The equality's condition.** The two ratios coincide when $\gamma v=1$, which no massive carrier reaches. The
+**The equality's condition.** The two ratios coincide when $\sinh\theta_{\mathrm{rap}}=1$, which no massive carrier reaches. The
 coincidence is therefore an identity in the massless limit and an inequality in every physical case, and the
 article's title states the inequality rather than a limit.
 

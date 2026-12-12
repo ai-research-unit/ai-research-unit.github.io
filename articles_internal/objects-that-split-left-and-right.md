@@ -281,7 +281,7 @@ The article's result is that this basis operator is **nilpotent exactly at** $|g
 
 **Corpus.**
 
-- [Twistor Theory and Biquaternions](../articles_physics/twistor-theory-and-biquaternions.html): the two reasons for the pair, the non-isomorphism of the three four-dimensional modules, the character count.
+- [Twistor Theory and Biquaternions](Speculations/Twistors/the-comparison-in-full-the-twistor-module-the-three-structures-on-four-complex-dimensions-and-the-absence-of-a-product.md): the two reasons for the pair, the non-isomorphism of the three four-dimensional modules, the character count.
 - [Exercise: Chirality and the Weyl Spinors](../articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html): the two values and the Weyl system.
 - [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html): the vector-like limit in the language of the Standard Model.
 
@@ -361,7 +361,7 @@ The one hole is the graviton. The corpus carries the helicity $\pm2$ and no invo
 - [The Dirac Equation in Biquaternionic Form](../articles_physics/the-free-dirac-equation-in-biquaternionic-form.html), for the pair, the two-sided form, and the mass as a non-integrable phase.
 - [Biquaternion Physical Interpretation of Operator Chirality](../articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html), for the basis operator, the eight objects the physics does not need, and the vector-like limit.
 - [The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane](../articles_physics/the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane.html), for the only inequivalent pair in the algebra.
-- [Twistor Theory and Biquaternions](../articles_physics/twistor-theory-and-biquaternions.html), for parity and incidence, the two reasons a chiral pair appears.
+- [Twistor Theory and Biquaternions](Speculations/Twistors/the-comparison-in-full-the-twistor-module-the-three-structures-on-four-complex-dimensions-and-the-absence-of-a-product.md), for parity and incidence, the two reasons a chiral pair appears.
 - [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html), for the classification and the gap of the chiral symmetry group.
 - [Left and Right Actions of Operators](left-and-right-actions-of-operators.html), for the two readings of the gradient and their difference.
 - [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html), for the mathematics of the slot label.

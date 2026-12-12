@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the lightlike solutions are the elements of $\Sigma_{01}$, the scaled idempotents at $\kappa=2Q_t$, and of $\Sigma_{00}$, the nilpotents.
 
-This article writes the biquaternionic Dirac equation in the polar variables. The word keeps all four factors: the boost and the rotor are both non-trivial, and the equation does not close to two equations. The logarithmic derivative separates into four coupled brackets — scale, phase, boost connection, rotor connection — which the equation constrains and does not close. Those four brackets are the spin-half-fluid equations — continuity, guidance, velocity transport, spin transport — and they are the biquaternionic form of the spin-half fluid of Takabayasi and Holland, not the two-equation Madelung fluid of the scalar case. What the word settles exactly is the plane-wave case: the momentum is the phase gradient, $\tilde\Upsilon_{\Phi}=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$; the velocity is the boost, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$; the mass term is the four-vector factor, $\tilde\Xi_{0}^{L}=-\mathcal B_{\Psi}\tilde\Xi_{0}^{R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$; and the mass shell is the frame's unitarity, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and the spin is $\rho_{\mathrm{num}}(\frac{1}{2\pi 2})i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$: the current reads the scale and the boost, the spin reads the scale and the rotor, and neither reads the phase. The general solution in free space is the Fourier superposition of plane-wave modes, and the word re-reads each mode. What the word fails on is the $N$-degenerate set, which is strictly larger than the nodal set. The sign $\varepsilon=\mathrm{Sc}\,\tilde\Xi/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is computed from the two angles and not chosen, and it equals $\pm1$ exactly on the spectrally degenerate sector $\Sigma_{10}$, where the rigidity constraint $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$ ties them.
+This article writes the biquaternionic Dirac equation in the polar variables. The word keeps all four factors: the boost and the rotor are both non-trivial, and the equation does not close to two equations. The logarithmic derivative separates into four coupled brackets — scale, phase, boost connection, rotor connection — which the equation constrains and does not close. Those four brackets are the spin-half-fluid equations — continuity, guidance, velocity transport, spin transport — and they are the biquaternionic form of the spin-half fluid of Takabayasi and Holland, not the two-equation Madelung fluid of the scalar case. What the word settles exactly is the plane-wave case: the momentum is the phase gradient, $\tilde\Upsilon_{\Phi}=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$; the velocity is the boost, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$; the mass term is the four-vector factor, $\tilde\Xi_{0}^{L}=-\mathcal B_{\Psi}\tilde\Xi_{0}^{R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$; and the mass shell is the frame's unitarity, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and the spin is $\rho_{\mathrm{num}}(\frac{1}{2\pi 2})i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$: the current reads the scale and the boost, the spin reads the scale and the rotor, and neither reads the phase. The general solution in free space is the Fourier superposition of plane-wave modes, and the word re-reads each mode. What the word fails on is the $N$-degenerate set, which is strictly larger than the nodal set. The sign $\varepsilon=\mathrm{Sc}\,\tilde\Xi/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is computed from the two angles and not chosen, and it equals $\pm1$ exactly on the spectrally degenerate sector $\Sigma_{10}$, where the rigidity constraint $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$ ties them.
 
 The Dirac equation of this corpus is one element of $\mathbb{B}$ acting on another by left multiplication. *The Free Dirac Equation in Biquaternionic Form* writes it as the chiral pair  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
@@ -26,19 +26,19 @@ This article substitutes a parametrisation of that one element into that one equ
 $$
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 \qquad
-\tilde U_{\Psi,\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr),
+\tilde U_{\Psi,\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),
 \qquad
 \tilde u_{\mathrm r}=\exp\Bigl(\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
-Here $\theta_{\mathrm{pha}}$ is the word's angle: a real angle in $(-\pi/2,\pi/2]$, the argument of the central factor $e^{i\theta_{\mathrm{pha}}}$, with $\theta_{\mathrm{bst}}\ge0$ the rapidity of the boost and $\theta_{\mathrm{rot}}\in[0,2\pi]$ the angle of the rotor.
+Here $\theta_{\mathrm{pha}}$ is the word's angle: a real angle in $(-\pi/2,\pi/2]$, the argument of the central factor $e^{i\theta_{\mathrm{pha}}}$, with $\theta_{\mathrm{rap}}\ge0$ the rapidity of the boost and $\theta_{\mathrm{rot}}\in[0,2\pi]$ the angle of the rotor.
 
 The four factors are a positive real scale, a central angle, a Hermitian positive boost and a real rotor.
 
-**The boost factor is not a phase, and the evaluation shows why.** With $\vec u_{\mathrm b}^2=-e_t$ the argument squares to $\bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\bigr)^2=+\tfrac{\theta_{\mathrm{rap}}^2}{4}\,e_t$, positive, so the series sums to the hyperbolic pair
+**The boost factor is not a phase, and the evaluation shows why.** With $\vec u_{\mathrm b}^2=-e_t$ the argument squares to $\bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\bigr)^2=+\tfrac{\theta_{\mathrm{rap}}^2}{4}\,e_t$, positive, so the series sums to the hyperbolic pair
 
 $$
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b} .
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b} .
 $$
 
 The scalar part is real and at least one, so the factor grows instead of turning; only the bivector part carries the $i$. The rotor is the opposite case: no $i$ stands in front of it, $\vec u_{\mathrm r}^2=-e_t$ makes the argument square negative, and $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r}$ has modulus one. Reading $\exp(i\theta_{\mathrm{rot}}\vec u)$ as an imaginary quantity is the error the two signs separate.
@@ -97,7 +97,7 @@ The four factors and their types are those of *The Complete Polar Decomposition 
 | --- | --- | --- | --- |
 | 1 | $\varrho$ | $\varrho>0$ | real central scale |
 | 2 | $e^{i\theta_{\mathrm{pha}}}$ | $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | central phase |
-| 3 | $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | $\theta_{\mathrm{bst}}\ge0$, $\vec u_{\mathrm b}$ a real unit vector | Hermitian positive, $N=1$ |
+| 3 | $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | $\theta_{\mathrm{rap}}\ge0$, $\vec u_{\mathrm b}$ a real unit vector | Hermitian positive, $N=1$ |
 | 4 | $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | $\theta_{\mathrm{rot}}\in[0,2\pi]$, $\vec u_{\mathrm r}$ a real unit vector | real unit quaternion, $N=1$ |
 
 The count closes. The scale is one real number, the angle one, the boost a rapidity and a unit axis, three, and the rotor an angle and a unit axis, three. That is $1+1+3+3=8$ against four complex coefficients.
@@ -114,21 +114,21 @@ $$
 
 $$
 \varepsilon:=\frac{\Xi_t}{\varrho\,e^{i\theta_{\mathrm{pha}}}}
-=\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}
--i\,\kappa\,\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},
+=\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}
+-i\,\kappa\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2},
 \qquad \kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}.
 $$
 
 **It is complex unless the axes are orthogonal.** The second term vanishes on the locus $\kappa=0$, and also at $\theta_{\mathrm{rap}}=0$ and at $\theta_{\mathrm{rot}}\in\{0,2\pi\}$, where one of its factors vanishes for another reason. Off those loci $\varepsilon$ is not real, and $\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is a complex number rather than a sign. **Either way it adds no parameter to the word.** The eight parameters are $\varrho$, $\theta_{\mathrm{pha}}$, the boost's three and the rotor's three; $\varepsilon$ is a function of four of them and is not independent data.
 
-**On the scaled unipotent sector $\Sigma_{10}$ it is $\pm1$, and the converse needs the orthogonal branch.** With $\kappa=0$ the condition $\lvert\varepsilon\rvert=1$ is $\cos^{2}(\theta_{\mathrm{rot}}/2)=\mathrm{sech}^{2}(\theta_{\mathrm{bst}}/2)$, which is $\sin^{2}(\theta_{\mathrm{rot}}/2)=\tanh^{2}(\theta_{\mathrm{bst}}/2)$, which is $B^{2}=0$. So on the sector $\varepsilon=\pm1$ and the sign is exact.
+**On the scaled unipotent sector $\Sigma_{10}$ it is $\pm1$, and the converse needs the orthogonal branch.** With $\kappa=0$ the condition $\lvert\varepsilon\rvert=1$ is $\cos^{2}(\theta_{\mathrm{rot}}/2)=\mathrm{sech}^{2}(\theta_{\mathrm{rap}}/2)$, which is $\sin^{2}(\theta_{\mathrm{rot}}/2)=\tanh^{2}(\theta_{\mathrm{rap}}/2)$, which is $B^{2}=0$. So on the sector $\varepsilon=\pm1$ and the sign is exact.
 
 **The converse fails when the axes are not orthogonal, and this is the one place where the two conditions separate.** $\lvert\varepsilon\rvert=1$ is one real equation on the three parameters $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rot}}$ and $\kappa$, and it has solutions with $\kappa\neq0$. At $\theta_{\mathrm{rap}}=2$, $\kappa=\tfrac12$ and $\theta_{\mathrm{rot}}=1.9356$ the display gives $\lvert\varepsilon\rvert=1.000$ together with $B^{2}/(\varrho^{2}e^{2i\theta_{\mathrm{pha}}})=0.468+0.847i$. So $\lvert\varepsilon\rvert=1$ does not identify the sector. The sector is identified by $B^{2}=0$, and $\varepsilon$ is $\pm1$ there and not elsewhere on the surface $\lvert\varepsilon\rvert=1$.
 
-**The sector forces the orthogonal branch, and the constraint is its definition.** The imaginary part of $B^{2}$ is $2\sinh\frac{\theta_{\mathrm{bst}}}{2}\cosh\frac{\theta_{\mathrm{bst}}}{2}\,\kappa\,\sin\frac{\theta_{\mathrm{rot}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}$, so $B^{2}=0$ requires $\kappa=0$ or $\theta_{\mathrm{rot}}\in\{0,\pi,2\pi\}$. The last three branches have a non-zero real part unless $\theta_{\mathrm{rap}}=0$ with $\theta_{\mathrm{rot}}\in\{0,2\pi\}$, and that corner is the central element. So on $\Sigma_{10}$ away from the centre the axes are orthogonal, and the sign ties the two angles by the rigidity constraint
+**The sector forces the orthogonal branch, and the constraint is its definition.** The imaginary part of $B^{2}$ is $2\sinh\frac{\theta_{\mathrm{rap}}}{2}\cosh\frac{\theta_{\mathrm{rap}}}{2}\,\kappa\,\sin\frac{\theta_{\mathrm{rot}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}$, so $B^{2}=0$ requires $\kappa=0$ or $\theta_{\mathrm{rot}}\in\{0,\pi,2\pi\}$. The last three branches have a non-zero real part unless $\theta_{\mathrm{rap}}=0$ with $\theta_{\mathrm{rot}}\in\{0,2\pi\}$, and that corner is the central element. So on $\Sigma_{10}$ away from the centre the axes are orthogonal, and the sign ties the two angles by the rigidity constraint
 
 $$
-\boxed{\;\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon\;}
+\boxed{\;\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon\;}
 $$
 
 with $\varepsilon=\pm1$ on that sector and not off it. In fluid language the constraint is a locking of velocity and spin: on $\Sigma_{10}$ the rapidity of the frame and the angle of the rotor cannot be chosen independently, so the velocity and the spin direction of the fluid are tied to one another. The general spin-fluid literature treats the two as independent variables, and this locking is a feature of the degenerate sector that has no counterpart there. The constraint is specific to $\Sigma_{10}$ and does not hold on the general $N$-regular element: it says that on that sector the boost and the rotor cannot be chosen independently, and that the word of a degenerate-spectrum field is a two-angle family and not a four-angle one.
@@ -136,11 +136,11 @@ with $\varepsilon=\pm1$ on that sector and not off it. In fluid language the con
 **The boost is the square root of the frame.** Squaring it gives
 
 $$
-\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{bst}}\,e_t+i\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b}
+\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rap}}\,e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}
 =\mathcal B_{\Psi}^{-1},
 $$
 
-so the exponent inside the boost is half the rapidity of the frame it produces. The rapidity $\theta_{\mathrm{bst}}$ is the kinematic one throughout: $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$ are read from $\tilde U_{\Psi,\mathrm b}^{2}$ and never from $\tilde U_{\Psi,\mathrm b}$ itself. Every factor of two in this article comes from that square and from nowhere else.
+so the exponent inside the boost is half the rapidity of the frame it produces. The rapidity $\theta_{\mathrm{rap}}$ is the kinematic one throughout: $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ are read from $\tilde U_{\Psi,\mathrm b}^{2}$ and never from $\tilde U_{\Psi,\mathrm b}$ itself. Every factor of two in this article comes from that square and from nowhere else.
 
 Two factors have norm one and two are central, and that sentence carries the whole of the next section. The two norms of the word are not a property of the four factors taken together: they are the statement that two of them are invertible and two are central, and the split of the four into those two pairs is where the two norms come from.
 
@@ -158,7 +158,7 @@ $$
 \rho_{\mathrm{num}}=\varrho^{2},\quad \gamma=\cosh\theta_{\mathrm{rap}}.
 $$
 
-*Proof.* The quaternion conjugation $\natural$ acts on the $\mathbb{H}$ factor, so it leaves the central $i$ alone, inverts the real rotor and inverts the Hermitian boost. The rotor and the boost cancel against their own inverses, the central part squares, and $\langle\tilde\Xi\rangle_{\natural}=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$. The star conjugation is the coefficient conjugation composed with $\natural$; it fixes a Hermitian factor, conjugates the central $i$ and inverts the rotor, so the phases cancel, the rotors cancel, and $\tilde\Xi\tilde\Xi^{*}=\varrho^{2}\tilde U_{\Psi,\mathrm b}^{2}$. Squaring the boost gives $\cosh\theta_{\mathrm{bst}}\,e_t+i\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b}$, whose scalar part is $\cosh\theta_{\mathrm{bst}}$.
+*Proof.* The quaternion conjugation $\natural$ acts on the $\mathbb{H}$ factor, so it leaves the central $i$ alone, inverts the real rotor and inverts the Hermitian boost. The rotor and the boost cancel against their own inverses, the central part squares, and $\langle\tilde\Xi\rangle_{\natural}=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$. The star conjugation is the coefficient conjugation composed with $\natural$; it fixes a Hermitian factor, conjugates the central $i$ and inverts the rotor, so the phases cancel, the rotors cancel, and $\tilde\Xi\tilde\Xi^{*}=\varrho^{2}\tilde U_{\Psi,\mathrm b}^{2}$. Squaring the boost gives $\cosh\theta_{\mathrm{rap}}\,e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$, whose scalar part is $\cosh\theta_{\mathrm{rap}}$.
 
 The two norms read different things, and the whole of the physics of the density is in which one is used.
 
@@ -247,12 +247,12 @@ $$
 \qquad
 \tilde P_{\Phi}=im\,\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
-\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
 \gamma=\cosh\theta_{\mathrm{rap}}.
 $$
 
-*Proof.* Squaring the boost gives $\cosh\theta_{\mathrm{rap}}\,e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$, so its inverse is $\cosh\theta_{\mathrm{rap}}\,e_t-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$. Multiplying by $i$ gives $i\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$, which is $\gamma(i\,e_t+\vec v)$ with the two identifications written.
+*Proof.* Squaring the boost gives $\cosh\theta_{\mathrm{rap}}\,e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so its inverse is $\cosh\theta_{\mathrm{rap}}\,e_t-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. Multiplying by $i$ gives $i\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, which is $\gamma(i\,e_t+\vec v)$ with the two identifications written.
 
 The inverse square is not decoration. The velocity of this field is bilinear in the field, so the frame appears in it twice: once in the boost the word deposits, and once again when the four-vector is formed. The conventions name that factor $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ and record the factor of two as the commonest error in the corpus (*Norm and Pairing Conventions*, §*The Four Objects Called a Boost*). A reader who takes the frame for the velocity finds a four-velocity of half the rapidity.
 
@@ -332,7 +332,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 The current of the field is the density times the four-velocity of the word,
 
 $$
-\boxed{\;\tilde J_{\Phi}=\rho_{\mathrm{num}}\,\tilde V_{\Phi}=i\gamma\rho_{\mathrm{num}}\,e_t+\rho_{\mathrm{num}}\gamma\vec v\;}
+\boxed{\;\tilde J_{\Phi}=\rho_{\mathrm{num}}\,\tilde V_{\Phi}=i\gamma\rho_{\mathrm{num}}\,e_t+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\;}
 $$
 
 and the display contains four of the eight parameters. The density multiplies and the boost supplies the rapidity and the direction. The angle is absent, and the rotor is absent as well.
@@ -344,8 +344,8 @@ The temporal slot is the charge density and the spatial part is the current dens
 The obvious candidate for the current is the algebra's own bilinear $i\tilde\Xi\tilde\Xi^{*}$, which is invariant under the central phase. The word evaluates it in one line. By the norm proposition $\tilde\Xi\tilde\Xi^{*}=\rho_{\mathrm{num}}\tilde U_{\Psi,\mathrm b}^{2}$, so
 
 $$
-i\tilde\Xi\tilde\Xi^{*}=i\rho_{\mathrm{num}}\bigl(\cosh\theta_{\mathrm{rap}}\,e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}\bigr)
-=\rho_{\mathrm{num}}\bigl(i\cosh\theta_{\mathrm{rap}}\,e_t-\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}\bigr).
+i\tilde\Xi\tilde\Xi^{*}=i\rho_{\mathrm{num}}\bigl(\cosh\theta_{\mathrm{rap}}\,e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\bigr)
+=\rho_{\mathrm{num}}\bigl(i\cosh\theta_{\mathrm{rap}}\,e_t-\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\bigr).
 $$
 
 Compare the two displays term by term. The temporal slots agree in sign. The spatial parts are opposite. The bilinear is the current of the mirror image of the motion, up to the factor of the unit speed that the four-velocity carries and the product of the field does not.
@@ -382,8 +382,8 @@ So the frame separates the eight parameters into two triples with a shared scale
 
 | observable | reads | does not read |
 | --- | --- | --- |
-| $\tilde J_{\Phi}$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ |
-| $\tilde S_{\Psi}$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ |
+| $\tilde J_{\Phi}$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm{rap}}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ |
+| $\tilde S_{\Psi}$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm{rap}}$ |
 | $\langle\tilde\Xi\rangle_{\natural}$ | $\rho_{\mathrm{num}}$, $2\theta_{\mathrm{pha}}$ | the two frames |
 
 The angle therefore lives in exactly one place, the argument of the quaternionic norm. Nothing in the current and nothing in the spin reads it, which is why the angle can be moved between the factors of the word without consequence. That is the precise sense in which the field carries an angle no bilinear of the algebra sees.
@@ -426,7 +426,7 @@ So the contrast is not that the word exists off the cone and nothing exists on i
 
 ### The Boundary Value
 
-The word has boundary values on the cone. A family with $\varrho=Re^{-Ξ_{\mathrm{wfn}}/2}$ and boost rapidity $\theta_{\mathrm{bst}}=Ξ_{\mathrm{wfn}}$ has a limit as $Ξ_{\mathrm{wfn}}\to\infty$, and the limit is nonzero: the collapsing scale and the diverging boost cancel, leaving the direction $e_t+i\vec u_{\mathrm b}$ of the boost. The stratum the limit reaches is decided by the rotor: the idempotent stratum where the scalar part of the limit is nonzero, the nilpotent stratum where it vanishes (*The Massless Limit as a Boundary Value of the Polar Word*).
+The word has boundary values on the cone. A family with $\varrho=Re^{-Ξ_{\mathrm{wfn}}/2}$ and boost rapidity $\theta_{\mathrm{rap}}=Ξ_{\mathrm{wfn}}$ has a limit as $Ξ_{\mathrm{wfn}}\to\infty$, and the limit is nonzero: the collapsing scale and the diverging boost cancel, leaving the direction $e_t+i\vec u_{\mathrm b}$ of the boost. The stratum the limit reaches is decided by the rotor: the idempotent stratum where the scalar part of the limit is nonzero, the nilpotent stratum where it vanishes (*The Massless Limit as a Boundary Value of the Polar Word*).
 
 Two things follow, and the second is the important one. The element has a limit, so the cone is reachable and the degenerate case is a boundary of the same theory and not a different one. The generator has no limit, and the limit is path-dependent, so the boundary value is not a value of the word: it is what the word does when its domain is exhausted.
 
@@ -475,7 +475,7 @@ $$
 \qquad
 \tilde V_\Phi=i\,\tilde U_{\Psi,\mathrm{b}}^{-2},
 \qquad
-\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
 \gamma=\cosh\theta_{\mathrm{rap}} .
 $$
@@ -531,16 +531,16 @@ What the polar form adds is the location. The frame is untouched by the tremblin
 At small rapidity the boost departs from the identity at first order,
 
 $$
-\tilde U_{\Psi,\mathrm b}=e_t+\frac{\theta_{\mathrm{bst}}}{2}\,i\vec u_{\mathrm b}+\cdots,
+\tilde U_{\Psi,\mathrm b}=e_t+\frac{\theta_{\mathrm{rap}}}{2}\,i\vec u_{\mathrm b}+\cdots,
 \qquad
 \tilde V_{\Phi}=i\,e_t+\vec v+\cdots,
 $$
 
 so the word becomes $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$: a scale, a phase and a rotor. That is the non-relativistic word, and it is the whole polar content of the two-component description.
 
-The velocity's first correction is second order, since $\cosh\theta_{\mathrm{rap}}=1+\theta_{\mathrm{rap}}^{2}/2$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}=\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$; the temporal slot therefore departs from $i$ at order $\theta_{\mathrm{rap}}^{2}/2$, which is the kinetic energy over $m$. The boost is the relativistic correction and the rotor is the part that survives at every speed.
+The velocity's first correction is second order, since $\cosh\theta_{\mathrm{rap}}=1+\theta_{\mathrm{rap}}^{2}/2$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}=\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$; the temporal slot therefore departs from $i$ at order $\theta_{\mathrm{rap}}^{2}/2$, which is the kinetic energy over $m$. The boost is the relativistic correction and the rotor is the part that survives at every speed.
 
-The mass term follows the same pattern. In the word its factor is $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$, and at small rapidity $\mathcal B_{\Psi}=e_t-i\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}+\cdots$, so the relation becomes $\tilde\Xi_{0}^{L}=-\tilde\Xi_{0}^{R}$ at leading order and the corrections are the boost. The limit keeps its leading term.
+The mass term follows the same pattern. In the word its factor is $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$, and at small rapidity $\mathcal B_{\Psi}=e_t-i\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}+\cdots$, so the relation becomes $\tilde\Xi_{0}^{L}=-\tilde\Xi_{0}^{R}$ at leading order and the corrections are the boost. The limit keeps its leading term.
 
 ### The Rotor Precesses
 
@@ -584,7 +584,7 @@ The field is one element and the two letters of the pair name its two parts. The
 
 The two norms separate. The quaternionic norm is $\langle\tilde\Xi\rangle_{\natural}=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ and the Hermitian norm is $\langle\tilde\Xi\rangle_{*}=\gamma\rho_{\mathrm{num}}$, the difference being that the star conjugation fixes the Hermitian boost while the natural conjugation inverts it and leaves the central $i$ alone. The density is the modulus of the first and it is the Lorentz scalar; the Hermitian norm is its time-dilated image. The norm's argument is twice the word's angle, and the doubling is the factor of two behind zitterbewegung.
 
-The derivative of the word separates into four brackets: a scale term, a phase term, a boost connection and a rotor connection. Read as fluid laws they are continuity, guidance, velocity transport and spin transport: a spin fluid, not a Madelung fluid. The variational companion substitutes the decomposition into the action and finds the kinetic term in closed form, $\frac{1}{2\pi}\varrho^{2}(\cosh\theta_{\mathrm{rap}}\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$ with $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ the rotor's body angular velocity and $\vec u_{\mathrm{rot}}$ the boost axis carried into the body frame. The momentum conjugate to the spin there is $-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rot}}$, so the spin is canonical only for a moving frame, and it carries no momentum at rest. The phase term is the four-momentum, $\tilde\nabla_\Phi\theta_{\mathrm{pha}}=\tilde\Upsilon_{\Phi}$; the boost is the four-velocity, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(i\,e_t+\vec v)$ with $\vec v=\tanh\theta_{\mathrm{bst}}\vec u_{\mathrm b}$ and $\gamma=\cosh\theta_{\mathrm{bst}}$. The inverse square appears because a four-vector is bilinear in the field. Its natural norm is $-1$, so the word's velocity is a unit timelike element for every field.
+The derivative of the word separates into four brackets: a scale term, a phase term, a boost connection and a rotor connection. Read as fluid laws they are continuity, guidance, velocity transport and spin transport: a spin fluid, not a Madelung fluid. The variational companion substitutes the decomposition into the action and finds the kinetic term in closed form, $\frac{1}{2\pi}\varrho^{2}(\cosh\theta_{\mathrm{rap}}\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$ with $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ the rotor's body angular velocity and $\vec u_{\mathrm{rot}}$ the boost axis carried into the body frame. The momentum conjugate to the spin there is $-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rot}}$, so the spin is canonical only for a moving frame, and it carries no momentum at rest. The phase term is the four-momentum, $\tilde\nabla_\Phi\theta_{\mathrm{pha}}=\tilde\Upsilon_{\Phi}$; the boost is the four-velocity, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(i\,e_t+\vec v)$ with $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and $\gamma=\cosh\theta_{\mathrm{rap}}$. The inverse square appears because a four-vector is bilinear in the field. Its natural norm is $-1$, so the word's velocity is a unit timelike element for every field.
 
 The mass term is a frame factor, and its scale is the scalar $\nu_m$. In polar variables the pair reads $\tilde\Xi_{0}^{L}=-\mathcal B_{\Psi}\tilde\Xi_{0}^{R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$, because $\nu_m$ cancels against the momentum it multiplies; at rest the factor is the identity and the relation is the plain sign. The factor has unit norm, so the scalar reappears in the mass shell, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, which is the frame's unitarity and not a fourth equation. Both sentences are readings of the chart, and the invariant is $\nu_m$.
 
@@ -610,20 +610,20 @@ The word fails on the zero divisors and nowhere else, that is on the $N$-degener
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | Scale and density; real and central |
 | $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | The word's angle; the norm's argument is $2\theta_{\mathrm{pha}}$ |
 | $\Xi_t=\mathrm{Sc}\,\tilde\Xi$ | Scalar coefficient of the field; the single complex number of the central case |
-| $\varrho\,e^{i\theta_{\mathrm{pha}}}$, $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Modulus of the norm (principal square root of $\langle\tilde\Xi\rangle_{\natural}$) and its branch; $\varepsilon=\pm1$ exactly on $\Sigma_{10}$, where $\cosh(\theta_{\mathrm{bst}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$ |
-| $\tilde U_{\Psi,\mathrm b}=\exp(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b})$ | Boost; Hermitian positive, $N=1$; rapidity $\theta_{\mathrm{bst}}\ge0$, unit axis $\vec u_{\mathrm b}$; $\tilde U_{\Psi,\mathrm b}^{2}=\mathcal B_{\Psi}^{-1}$ |
+| $\varrho\,e^{i\theta_{\mathrm{pha}}}$, $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Modulus of the norm (principal square root of $\langle\tilde\Xi\rangle_{\natural}$) and its branch; $\varepsilon=\pm1$ exactly on $\Sigma_{10}$, where $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$ |
+| $\tilde U_{\Psi,\mathrm b}=\exp(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$ | Boost; Hermitian positive, $N=1$; rapidity $\theta_{\mathrm{rap}}\ge0$, unit axis $\vec u_{\mathrm b}$; $\tilde U_{\Psi,\mathrm b}^{2}=\mathcal B_{\Psi}^{-1}$ |
 | $\tilde u_{\mathrm r}$ | Rotor; real unit quaternion, $N=1$; angle $\theta_{\mathrm{rot}}$, unit axis $\vec u_{\mathrm r}$ |
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | Quaternionic norm; on the field $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ |
 | $\langle\tilde Q\rangle_{*}=\operatorname{Sc}(\tilde Q\tilde Q^{*})$ | Hermitian norm; on the field $\gamma\rho_{\mathrm{num}}$ |
 | $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor of the frame |
-| $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$ | Velocity of the frame |
-| $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-vector factor; $\cosh\theta_{\mathrm{bst}}\,e_t-i\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b}$ |
+| $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ | Velocity of the frame |
+| $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-vector factor; $\cosh\theta_{\mathrm{rap}}\,e_t-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$ |
 | $\tilde V_{\Phi}=i\,\mathcal B_{\Psi}$ | Four-velocity of the word; $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$ |
 | $\tilde P_{\Phi}=im\,\mathcal B_{\Psi}$, $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$ | Four-momentum and four-wavevector; $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$ |
 | $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$, $\vec u_s^{2}=-e_t$ | Spin direction |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | Current |
 | $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{h}{4\pi}i\vec u_s$ | Spin element |
-| $i\tilde\Xi\tilde\Xi^{*}=\rho_{\mathrm{num}}(i\cosh\theta_{\mathrm{rap}}e_t-\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b})$ | The bilinear that is the mirror of the current |
+| $i\tilde\Xi\tilde\Xi^{*}=\rho_{\mathrm{num}}(i\cosh\theta_{\mathrm{rap}}e_t-\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}})$ | The bilinear that is the mirror of the current |
 | $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}$ | Norm; zero exactly on the zero divisors |
 
 ## Further Reading

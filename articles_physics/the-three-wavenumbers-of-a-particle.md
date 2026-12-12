@@ -8,7 +8,7 @@
 This article has one object and one operation. The object is the four-momentum of a particle of mass $m$,
 
 $$
-\tilde P_{\Phi}=i\,p_{t}^{\prime}\,e_{t}+\vec p_{\Phi}=i\,E\,e_{t}+\gamma m\,\vec v,
+\tilde P_{\Phi}=i\,p_{t}^{\prime}\,e_{t}+\vec p_{\Phi}=i\,E\,e_{t}+m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$
 
 and the operation is its division by the action constant. Define
@@ -37,7 +37,7 @@ $$
 \qquad\text{that is}\qquad
 \nu_t^{\prime}=p_{t}^{\prime}=E,
 \qquad
-\vec\nu_{\Phi}=\vec p_{\Phi}=\gamma m\,\vec v .
+\vec\nu_{\Phi}=\vec p_{\Phi}=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} .
 $$
 
 That matching is the whole deduction: the coordinates of the quotient are the coordinates of the momentum, in the same slot, and the number is the same number. The vector part has a modulus, $\nu_{\Phi}:=\lvert\vec\nu_{\Phi}\rvert$. The element has a biquaternion norm, and that norm fixes the mass wave number:
@@ -111,11 +111,11 @@ One is invariant and two are not. $\nu_m$ is built from three constants, so no b
 **The momentum, written as one element.** The four-momentum of a particle of mass $m$ is the mass times the four-velocity, $\tilde P_{\Phi}=m\tilde V_{\Phi}$, and in coefficients
 
 $$
-\tilde P_{\Phi}=i\,p_{t}^{\prime}\,e_{t}+\vec p_{\Phi}=i\,E\,e_{t}+\gamma m\,\vec v,
+\tilde P_{\Phi}=i\,p_{t}^{\prime}\,e_{t}+\vec p_{\Phi}=i\,E\,e_{t}+m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 \qquad
 p_{t}^{\prime}=E,
 \qquad
-\vec p_{\Phi}=\gamma m\,\vec v .
+\vec p_{\Phi}=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} .
 $$
 
 Its norm is the mass shell, $\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}$, and it is the object the Dirac, Klein–Gordon and Maxwell articles of the series carry.
@@ -199,7 +199,7 @@ Its inverse, up to the factor $2\pi$, is a distance, and each of the three dista
 **The mass sets the scale and the speed sets the ratio.** Divide any one length by the mass length, and the mass leaves the quotient:
 
 $$
-\frac{\lambda_{\Phi}}{\lambda_m}=\frac{1}{\gamma v},
+\frac{\lambda_{\Phi}}{\lambda_m}=\frac{1}{\sinh\theta_{\mathrm{rap}}},
 \qquad
 \frac{\lambda_t}{\lambda_m}=\frac{1}{\gamma},
 \qquad
@@ -208,7 +208,7 @@ $$
 
 The last is the ratio above, read on lengths. The first two say that at a fixed speed every length of the particle scales as $1/m$: double the mass and all three lengths halve. So the reading "the heavier the particle, the shorter its wavelength" is one fact about $1/m$ stated three times, and it holds of the mass length and the energy length as much as of the de Broglie one. The objection is that a heavier particle is also harder to accelerate, so that the comparison of two species at one speed is a comparison of two different preparations. It is, and that is why the ratios are taken at fixed $v$: they carry no mass at all, so they cannot be disturbed by one.
 
-The three lengths therefore have two different owners. The mass fixes the row of numbers — the scale $1/\nu_m$ of the species, and the scale $1/m$ of every other length of that species at a given speed. The state fixes the column — the position in the row, which is the ratio $\gamma v$. A statement about the first is a statement about the species and is true at every speed; a statement about the second is a statement about one preparation.
+The three lengths therefore have two different owners. The mass fixes the row of numbers — the scale $1/\nu_m$ of the species, and the scale $1/m$ of every other length of that species at a given speed. The state fixes the column — the position in the row, which is the ratio $\sinh\theta_{\mathrm{rap}}$. A statement about the first is a statement about the species and is true at every speed; a statement about the second is a statement about one preparation.
 
 ## The Relation Between the Three
 
@@ -249,14 +249,14 @@ $$
 \qquad
 \frac{\nu_{\Phi}}{\nu_t^{\prime}}=v,
 \qquad
-\frac{\nu_{\Phi}}{\nu_m}=\gamma v .
+\frac{\nu_{\Phi}}{\nu_m}=\sinh\theta_{\mathrm{rap}} .
 $$
 
 The triangle is the energy–momentum triangle, whose side ratios are the kinematic parameters: the angle opposite the mass side has $\cos\theta=v$ and $\sin\theta=1/\gamma$.
 
-The two limits. At rest, $p=0$ and $\nu_{\Phi}=0$, so the hypotenuse coincides with the mass side: $\nu_t^{\prime}=\nu_m$ and the momentum wave number vanishes. Ultra-relativistic, the mass side becomes negligible beside the other two, so $\nu_t^{\prime}\to \nu_{\Phi}$, and the mass wave number stays where it was. The approach is $\nu_{\Phi}=\gamma v \nu_m\approx\gamma \nu_m$ for $v\to1$. The mass wave number is the fixed side of the triangle and the other two turn about it.
+The two limits. At rest, $p=0$ and $\nu_{\Phi}=0$, so the hypotenuse coincides with the mass side: $\nu_t^{\prime}=\nu_m$ and the momentum wave number vanishes. Ultra-relativistic, the mass side becomes negligible beside the other two, so $\nu_t^{\prime}\to \nu_{\Phi}$, and the mass wave number stays where it was. The approach is $\nu_{\Phi}=\sinh\theta_{\mathrm{rap}} \nu_m\approx\gamma \nu_m$ for $v\to1$. The mass wave number is the fixed side of the triangle and the other two turn about it.
 
-Which of the two moving wave numbers is larger depends on the speed. Their ratio is $\nu_{\Phi}/\nu_m=\gamma v$. They are equal at $v=1/\sqrt{2}$, the momentum wave number is the larger above that speed and the smaller below it. At the speeds of ordinary matter the momentum wave number is enormously the smaller, and at the energies of a collider it is comparable with the energy wave number and far above the mass one.
+Which of the two moving wave numbers is larger depends on the speed. Their ratio is $\nu_{\Phi}/\nu_m=\sinh\theta_{\mathrm{rap}}$. They are equal at $v=1/\sqrt{2}$, the momentum wave number is the larger above that speed and the smaller below it. At the speeds of ordinary matter the momentum wave number is enormously the smaller, and at the energies of a collider it is comparable with the energy wave number and far above the mass one.
 
 The same relation, read on the four-momentum. The element carries the whole statement once, and the two norms are one line apart. The norm of the momentum is $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}$; and since the two elements are one element, their norms are one line:
 
@@ -667,7 +667,7 @@ The same count for a gas of atoms. Cool a gas until its wave number grows to the
 The wave number is proportional to the momentum. Since $p=\gamma mv$,
 
 $$
-\nu_{\Phi} =\gamma\,v\,\nu_m = \gamma v\,\nu_m .
+\nu_{\Phi} =\gamma\,v\,\nu_m = \sinh\theta_{\mathrm{rap}}\,\nu_m .
 $$
 
 At rest it vanishes; at $v=1/\sqrt{2}$ it equals the mass wave number; at $v\to1$ it approaches $\gamma \nu_m$ and grows without bound as the energy rises. The momentum and energy wave numbers can both be made arbitrarily large by raising the energy; only the mass wave number is fixed. At $3.2676\times10^{-17}$ an electron's momentum wave number is $3.2694\times10^{-17}$, and its energy wave number is the same number.
@@ -677,10 +677,10 @@ That is the resolution of a collider. Two beams collide with a wave number far a
 In the length it is one line. Invert the relation and divide by the mass length:
 
 $$
-\frac{\lambda_{\Phi}}{\lambda_m}=\frac{1}{\gamma v},
+\frac{\lambda_{\Phi}}{\lambda_m}=\frac{1}{\sinh\theta_{\mathrm{rap}}},
 $$
 
-so the de Broglie length is the mass length divided by $\gamma v$. The electron gives the ladder: $5.9585\times10^{23}$ at $v=0.1$, $1.0372\times10^{23}$ at $v=0.5$, and $5.9881\times10^{22}$ at $v=1/\sqrt{2}$, where the two lengths are equal. Above that speed the de Broglie length is the shorter of the two, and below it the longer. A proton at $v=0.5$ carries $5.6500\times10^{19}$, shorter than the electron's by the mass ratio $1836$.
+so the de Broglie length is the mass length divided by $\sinh\theta_{\mathrm{rap}}$. The electron gives the ladder: $5.9585\times10^{23}$ at $v=0.1$, $1.0372\times10^{23}$ at $v=0.5$, and $5.9881\times10^{22}$ at $v=1/\sqrt{2}$, where the two lengths are equal. Above that speed the de Broglie length is the shorter of the two, and below it the longer. A proton at $v=0.5$ carries $5.6500\times10^{19}$, shorter than the electron's by the mass ratio $1836$.
 
 The limit at rest is the one worth stating. As $v\to0$ the de Broglie length diverges while the mass length does not move: $5.9881\times10^{22}$ for the electron at every speed. A particle at rest has no de Broglie wavelength at all and a finite Compton wavelength, and the two statements are about two different lengths. The reading that a massive particle has a short wavelength comes from confusing them.
 
@@ -917,7 +917,7 @@ The heavy body is classical because its length is short. A grain of $1.8330\time
 
 **What the limit does depends on what is held fixed.** Hold the speed and send $\varepsilon_{\mathrm{cls}}\equiv\frac{1/(2\pi)}{S}\to0$: the three lengths all go to zero in proportion, because each is the inverse of a momentum or of an energy, and every ratio of §*What a Wave Number Is* is untouched. The triangle keeps its shape and loses its scale, and no length becomes large. Hold the wave number and let $\varepsilon_{\mathrm{cls}}\to0$: the momentum $\vec p_{\Phi}=\vec\nu_{\Phi}$ goes to zero, so the speed goes to zero and the particle comes to rest. The two readings are opposite, and *The Non-Quantum Limit of the Biquaternion Model* states both with the caution that the second is the one a fixed-wavelength statement of the limit actually makes.
 
-The reason the triangle cannot supply a second parameter. It has one shape, fixed by $v$ through $\nu_{\Phi}/\nu_m=\gamma v$, and a right triangle has no second degree of freedom. So no internal ratio of the three lengths can carry a parameter, and the classical limit cannot be a statement about those ratios. It can only be a statement about one radian against a length the apparatus supplies, which is the ratio $N$ of the first display.
+The reason the triangle cannot supply a second parameter. It has one shape, fixed by $v$ through $\nu_{\Phi}/\nu_m=\sinh\theta_{\mathrm{rap}}$, and a right triangle has no second degree of freedom. So no internal ratio of the three lengths can carry a parameter, and the classical limit cannot be a statement about those ratios. It can only be a statement about one radian against a length the apparatus supplies, which is the ratio $N$ of the first display.
 
 The objection, and the answer. A reader may say that the grain is classical because it is heavy, and that the criterion $N\gg1$ merely restates the fact in other units. It does not. Two grains of the same mass, one at rest and one at $3.3356\times10^{-12}$, have the same $\nu_m$ and de Broglie lengths that differ by an infinity; only the moving one has a finite $N$ at all. If mass made a body classical, a cold atom of large mass would be as classical as a cannonball, and a Bose–Einstein condensate of $10^{5}$ heavy atoms shows interference over its whole extent. The mass fixes the scale; the state fixes the classicality.
 
@@ -1017,11 +1017,11 @@ so the electron's mass length, $5.9881\times10^{22}$, entered physics as a measu
 
 Three wave numbers come from one division, $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$: the element's temporal coefficient is $\nu_t^{\prime}=E$, its vector part is $\vec\nu_{\Phi}=\vec p_{\Phi}$ with modulus $\nu_{\Phi}$, and its norm is $\nu_m=m$. The first two belong to the state and the third to the particle, and all three are read off the one element $\tilde\Upsilon_{\Phi}=i\nu_t^{\prime}e_t+\vec\nu_{\Phi}$.
 
-The mass shell is the box $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$. The three are the sides of a right triangle with the energy wave number the largest and the mass wave number the fixed side. The ratios of the sides are the kinematic parameters: $\nu_t^{\prime}/\nu_m=\gamma$, $\nu_{\Phi}/\nu_t^{\prime}=v$ and $\nu_{\Phi}/\nu_m=\gamma v$.
+The mass shell is the box $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$. The three are the sides of a right triangle with the energy wave number the largest and the mass wave number the fixed side. The ratios of the sides are the kinematic parameters: $\nu_t^{\prime}/\nu_m=\gamma$, $\nu_{\Phi}/\nu_t^{\prime}=v$ and $\nu_{\Phi}/\nu_m=\sinh\theta_{\mathrm{rap}}$.
 
 The mass wave number is where localization costs the rest energy: at $1/(2\pi\nu_m)$ the wave number spread is $\nu_m$ and the energy spread is $m$, so a second particle can be made and the one-particle description ends. It is the rest-frame clock, $\omega_C=2\pi\nu_m$, which is $1.0487\times10^{-22}$ for the electron. It is twice the trembling amplitude, and the amplitude times the trembling frequency is exactly one. It is the range of the force the particle carries, from $4.5618\times10^{-21}$ for the pion to $2.9818\times10^{-18}$ for the $Z$. It is the field that pays for a pair, $\frac{2\pi m^{2}}{e}=5.1276\times10^{-44}$ for the electron. It is the inverse of the Compton wavelength, and the wave number at which elastic scattering gives way. It is the scale the hydrogen atom is $21.8$ of, and that ratio is the inverse fine-structure constant over $2\pi$.
 
-The momentum wave number is the rate at which the phase winds. It fixes the fringe spacing $D/(d\,\nu_{\Phi})$, and no state is narrower than half the inverse of its spread. It is the ruler of a bound state: the ground state of hydrogen is the one whose momentum wave number is the inverse Bohr radius, and the Bohr condition is the statement that the orbit accumulates a whole number of turns of phase. It is what a crystal diffracts, $3.3019\times10^{-25}$ for a $3.2676\times10^{-27}$ electron and $4.0351\times10^{-25}$ for a thermal neutron. It sets quantum degeneracy through $n/\nu_T^{3}\sim1$, met by a metal and not by a gas at room temperature. It grows with speed as $\gamma v \nu_m$, and it is the resolution of a collider.
+The momentum wave number is the rate at which the phase winds. It fixes the fringe spacing $D/(d\,\nu_{\Phi})$, and no state is narrower than half the inverse of its spread. It is the ruler of a bound state: the ground state of hydrogen is the one whose momentum wave number is the inverse Bohr radius, and the Bohr condition is the statement that the orbit accumulates a whole number of turns of phase. It is what a crystal diffracts, $3.3019\times10^{-25}$ for a $3.2676\times10^{-27}$ electron and $4.0351\times10^{-25}$ for a thermal neutron. It sets quantum degeneracy through $n/\nu_T^{3}\sim1$, met by a metal and not by a gas at room temperature. It grows with speed as $\sinh\theta_{\mathrm{rap}} \nu_m$, and it is the resolution of a collider.
 
 The energy wave number is the temporal coefficient of $\tilde\Upsilon_{\Phi}$, and it is the wave number the particle would have if it were massless, with $\nu_{\Phi}/\nu_t^{\prime}=v$ the measure of how far it is from that. It is one radian per $1/(2\pi\nu_t^{\prime})$ of light travel. It is the inverse reach of a virtual deficit of energy, and the Yukawa range is the case of a deficit $m$. It is the inverse decay length, $\Gamma=1/(2\pi\tau)$: $8.2648\times10^{-37}$ for the pion and $5.1250\times10^{-19}$ for the $Z$. It is the largest of the three, and at the Planck energy it is the inverse Planck length.
 
@@ -1031,7 +1031,7 @@ None of the three is the size of the particle: the proton's charge radius times 
 
 The non-relativistic limit is one operation on the triangle. Split off the mass side exactly, $\nu_t^{\prime}=\nu_m+\Omega$, note that the triangle then reads $\nu_{\Phi}^{2}=2\nu_m\Omega+\Omega^{2}$, expand once, and keep the term linear in the excess. The quotient of the two terms, $\digamma_{\mathrm{nr}}=\Omega/(2\nu_m)$, is the small parameter, and the error of the truncation is $-\digamma_{\mathrm{nr}}/(1+\digamma_{\mathrm{nr}})$ in closed form. The leading term is $\Omega=p^{2}/2m$, and the first-order relation it carries, with $\nu_{\Phi}^{2}\to-\Delta_\Phi$, is the free Schrödinger equation. The mass length is not deleted by the limit: the coefficient of $\Delta_\Phi$ is $1/(4\pi\nu_m)$, and in clock time it is $1/(4\pi\nu_m)=4.7655\times10^{21}$ for the electron.
 
-**The scale is the mass and the ratio is the speed.** At a fixed $v$ every length of the particle scales as $1/m$, so "the heavier the particle, the shorter its wavelength" is one fact about the mass and is true of all three lengths. The ratios carry no mass: $\lambda_{\Phi}/\lambda_m=1/(\gamma v)$ and $\lambda_t/\lambda_m=1/\gamma$. The de Broglie length is infinite at rest while the mass length is not, and the two are different lengths that answer different questions.
+**The scale is the mass and the ratio is the speed.** At a fixed $v$ every length of the particle scales as $1/m$, so "the heavier the particle, the shorter its wavelength" is one fact about the mass and is true of all three lengths. The ratios carry no mass: $\lambda_{\Phi}/\lambda_m=1/(\sinh\theta_{\mathrm{rap}})$ and $\lambda_t/\lambda_m=1/\gamma$. The de Broglie length is infinite at rest while the mass length is not, and the two are different lengths that answer different questions.
 
 The classical limit is a statement about the state and not about the mass. The criterion is $L\gg\lambda_{\Phi}$, the number of wavelengths across the apparatus, and it never mentions $\nu_m$. Lowering the action at fixed speed shrinks every length in proportion and leaves every ratio; lowering it at fixed wave number brings the particle to rest.
 
@@ -1045,7 +1045,7 @@ The history is two relations and one measurement. Compton's shift, $\Delta\lambd
 | $\vec\nu_{\Phi}=\vec p_{\Phi}$, $\nu_{\Phi} =\lvert\vec\nu_{\Phi}\rvert$ | The vector part of $\tilde\Upsilon_{\Phi}$ and its modulus, the momentum wave number, the wave number of the state; $\mathsf{L}^{-1}$; a property of the state |
 | $\nu_t^{\prime} =E$ | The temporal coefficient of $\tilde\Upsilon_{\Phi}$, the energy wave number; $\mathsf{L}^{-1}$; the largest of the three |
 | $\lambda_m=1/\nu_m$, $\lambda_{\Phi}=1/\nu_{\Phi}$, $\lambda_t=1/\nu_t^{\prime}$ | The three wavelengths, the inverses of the three wave numbers; one radian of each is $\lambda/(2\pi)$, a quotient and not a symbol |
-| $\frac{\lambda_{\Phi}}{\lambda_m}=\frac{1}{\gamma v}$, $\frac{\lambda_t}{\lambda_m}=\frac{1}{\gamma}$, $\frac{\lambda_{\Phi}}{\lambda_t}=\frac{1}{v}$ | The three lengths at a fixed speed; the mass sets the scale and the state sets the ratio, so no ratio carries a mass |
+| $\frac{\lambda_{\Phi}}{\lambda_m}=\frac{1}{\sinh\theta_{\mathrm{rap}}}$, $\frac{\lambda_t}{\lambda_m}=\frac{1}{\gamma}$, $\frac{\lambda_{\Phi}}{\lambda_t}=\frac{1}{v}$ | The three lengths at a fixed speed; the mass sets the scale and the state sets the ratio, so no ratio carries a mass |
 | $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$ | The mass shell in wave numbers; the right triangle of the three |
 | $\frac{\nu_t^{\prime}}{\nu_m}=\gamma$, $\frac{\nu_{\Phi}}{\nu_t^{\prime}}=v$ | The side ratios, which are the kinematic parameters of the state |
 | $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=i\nu_t^{\prime}e_t+\vec\nu_{\Phi}$ | The wave-number biquaternion, the four-momentum in inverse lengths, an element of $\mathbb{B}_{\Phi}$; its norm is $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_t^{\prime\,2}+\vec\nu_{\Phi}^{\,2}=-\nu_m^{2}$; the gradient multiplies by $2\pi i\tilde\Upsilon_{\Phi}$ and the d'Alembertian by $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$ |

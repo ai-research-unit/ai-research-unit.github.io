@@ -100,7 +100,7 @@ The limit is not the approximation. The limit says which equations survive as $\
 
 The approximation needs a domain and the limit does not, because the truncated equation holds on a region of a solution and never on the whole solution: the ratio $\epsilon^{2}\lvert x^{2}/4\sigma^{2}-\tfrac12\rvert$ reaches one at $x\simeq2\sigma/\epsilon$ for every $\epsilon$.
 
-And the classicality length is $\epsilon$'s, not the mass length's. The corpus is explicit: $\delta=\epsilon\lvert\vec p\rvert/(m)<\epsilon$, so the limit implies the one-particle window and the window does not imply the limit. The two lengths differ by $1/(\gamma\beta)=\operatorname{csch}\theta_{\mathrm{rap}}$, which is $99.995$ at the working point (and $\operatorname{csch}0.010=99.998$, the same number to the digits the working point fixes) — so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $9.53\times10^{21}$ where the corpus puts it at $9.53\times10^{23}$.
+And the classicality length is $\epsilon$'s, not the mass length's. The corpus is explicit: $\delta=\epsilon\lvert\vec p\rvert/(m)<\epsilon$, so the limit implies the one-particle window and the window does not imply the limit. The two lengths differ by $1/(\sinh\theta_{\mathrm{rap}})=\operatorname{csch}\theta_{\mathrm{rap}}$, which is $99.995$ at the working point (and $\operatorname{csch}0.010=99.998$, the same number to the digits the working point fixes) — so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $9.53\times10^{21}$ where the corpus puts it at $9.53\times10^{23}$.
 
 The consequence for the lattice is exact and worth writing plainly: this section's coordinate is named for the constant sent to zero, but the category's operation is $\epsilon\to0$. The name is the coordinate; the operation is the corpus's realization of it. An article that names the constant is using the section's name, and one that writes $\epsilon\to0$ is naming what was computed; the corpus writes the operation.
 
@@ -211,7 +211,7 @@ The fluid subsections are the one place where the category's menu does not yet c
 7. The operation. $\epsilon\to0$ on the amplitude's gradient, since the algebra carries no $\frac{1}{2\pi}$ to set to zero.
 8. The three rows. Mass term, phase and bracket disagree under a limit on $\frac{1}{2\pi}$, so one knob cannot deliver both.
 9. The two inequalities. The gradient drops the momentum's quantum term, the Laplacian drops the quantum potential; orders $\epsilon$ and $\epsilon^{2}$.
-10. The classicality length. $\epsilon$'s and not $1/\nu_m$'s; the two differ by $1/(\gamma\beta)=99.995$.
+10. The classicality length. $\epsilon$'s and not $1/\nu_m$'s; the two differ by $1/(\sinh\theta_{\mathrm{rap}})=99.995$.
 11. The constants. $c$ derived from the norm's multiplicativity, $m$ added, $\frac{1}{2\pi}$ absent, $e$ inherited.
 12. The refusals. $a_e$, running, $h\to\gamma\gamma$, the Lamb shift, screening — five zeros with measured counterparts.
 13. The partitions. One partition is classical, two are quantum; the limit removes the second and not the wave.

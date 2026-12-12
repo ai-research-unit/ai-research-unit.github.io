@@ -93,7 +93,7 @@ $$
 \vec v=\frac{\vec\pi}{\mathcal{E}},
 $$
 
-which is $\vec\pi=\gamma m\vec v$ and $\mathcal{E}=\gamma m$ read backwards, and not $\vec\pi/m$ — the whole distance between this article and the Newtonian end.
+which is $\vec\pi=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and $\mathcal{E}=m\cosh\theta_{\mathrm{rap}}$ read backwards, and not $\vec\pi/m$ — the whole distance between this article and the Newtonian end.
 
 The gradient is the Lorentz force. Differentiate the coupled eikonal with respect to $x_{i}$ and use $\partial_{i}\partial_{t}S_{\tilde\Xi}=\partial_{t}\partial_{i}S_{\tilde\Xi}$:
 
@@ -155,7 +155,7 @@ The electron at $\beta=0.01$. $2\pi\nu_m=1.049\times10^{-22}$, $\frac{1}{2\pi\nu
 | the velocity from the flow | $\vec p/E$ | $\vec p/m$ | $\gamma=1.00005$, $\theta_{\mathrm{rap}}=0.010$ |
 | the kinetic energy | $E-m$ | $\lvert\vec p\rvert^{2}/2m$ | $\frac{\gamma+1}{2}=1.000025$ |
 
-The first row is exact at every $\beta$, since $\vec p/E=\gamma m\vec v/(\gamma m)=\vec v$. The second is exact as a ratio, $\frac{\lvert\vec p\rvert^{2}/2m}{E-m}=\frac{\gamma+1}{2}$, and the Newtonian value is high by $\frac{\gamma-1}{2}=2.5\times10^{-5}$.
+The first row is exact at every rapidity, since $\vec p/E=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}/(m\cosh\theta_{\mathrm{rap}})=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. The second is exact as a ratio, $\frac{\lvert\vec p\rvert^{2}/2m}{E-m}=\frac{\gamma+1}{2}$, and the Newtonian value is high by $\frac{\gamma-1}{2}=2.5\times10^{-5}$.
 
 The checks. The identity of §*Order Zero: the Mass Shell* was tested at five hundred values of $(x,t)$: its real line to $4.3\times10^{-14}$, its imaginary line to $3.6\times10^{-15}$, the latter equal to the continuity equation to $2.7\times10^{-15}$. The Lorentz force was derived symbolically for arbitrary $S_{\tilde\Xi}$, $\xi_{\mathrm{pot}}$, $\vec A$, with zero residual.
 

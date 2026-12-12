@@ -58,9 +58,9 @@ $$
 \tilde{\mathcal F}_{\Phi,\mathrm{frc}} = i\,\frac{\gamma P_{\text{mech}}}{c}\,e_t + \gamma\,\vec f.
 $$
 
-This is the biquaternion transcription of the Minkowski force $F_{\mathrm{lor},\imath} = (i\gamma P_{\text{mech}}/c,\ \gamma\vec f)$ in the $i r'_t$ convention, so the coefficient of $e_t$ is the $i r'_t$ time component $K_0$.
+This is the biquaternion transcription of the Minkowski force $F_{\mathrm{lor},\imath} = (i\cosh\theta_{\mathrm{rap}}P_{\text{mech}}/c,\ \cosh\theta_{\mathrm{rap}}\vec f)$ in the $i r'_t$ convention, so the coefficient of $e_t$ is the $i r'_t$ time component $K_0$.
 
-**Origin in the field tensor.** The component form is the contraction $F_{\mathrm{lor},\imath} = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$. In the $i r'_t$ convention the metric is Euclidean, so no metric factor arises and $v_{\jmath} = (i\gamma c,\ \gamma\vec v)$. The field tensor is the one fixed by the field-strength article,
+**Origin in the field tensor.** The component form is the contraction $F_{\mathrm{lor},\imath} = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$. In the $i r'_t$ convention the metric is Euclidean, so no metric factor arises and $v_{\jmath} = (i\gamma c,\ \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}})$. The field tensor is the one fixed by the field-strength article,
 
 $$
 F_{\imath\jmath} =
@@ -118,7 +118,7 @@ the biquaternion form of the Minkowski orthogonality $\sum_{\imath} F_{\mathrm{l
 
 The natural first guess is that the four-force is obtained by multiplying the field strength by the four-velocity and taking a real or imaginary part, in analogy with the way the field energy is obtained from $\tilde{F}\tilde{F}^{*}$. That guess fails, and it is worth seeing exactly why, because the failure dictates the shape of the correct formula.
 
-The field strength is a pure-vector biquaternion, $\tilde{F} = \vec F$ with $\vec F = i\vec E - c\vec B$, so its quaternion conjugate is $\tilde{F}^{\natural} = -\tilde{F}$. For a pure vector $\vec a$ and the four-velocity $\tilde{V}_{\Phi} = i\gamma c + \gamma\vec v$, the quaternion product rule $\vec a\vec b = -\vec a\cdot\vec b + \vec a\times\vec b$ gives
+The field strength is a pure-vector biquaternion, $\tilde{F} = \vec F$ with $\vec F = i\vec E - c\vec B$, so its quaternion conjugate is $\tilde{F}^{\natural} = -\tilde{F}$. For a pure vector $\vec a$ and the four-velocity $\tilde{V}_{\Phi} = i\gamma c + \sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, the quaternion product rule $\vec a\vec b = -\vec a\cdot\vec b + \vec a\times\vec b$ gives
 
 $$
 \tilde{F}\tilde{V}_{\Phi} = i\gamma c\,\tilde{F} - \gamma\left(\tilde{F}\cdot\vec v\right) + \gamma\left(\tilde{F}\times\vec v\right),
@@ -322,7 +322,7 @@ $$
 \tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\,\frac{E}{c}\,e_t + \vec p_\Phi,
 $$
 
-with $E = \gamma m$ and $\vec p = \gamma m\vec v$, and they satisfy the normalization and mass-shell conditions
+with $E = m\cosh\theta_{\mathrm{rap}}$ and $\vec p = m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, and they satisfy the normalization and mass-shell conditions
 
 $$
 \tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -c^2,
@@ -344,8 +344,8 @@ Three consequences follow at once.
 **Orthogonality.** Differentiating the mass shell, $\frac{d}{d\tau}(\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}) = \tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0$. In components this is the familiar $\sum_{\imath} F_{\mathrm{lor},\imath} P_{\imath} = 0$, which for the Lorentz force reads
 
 $$
-\left(i\gamma P_{\text{mech}}\right)\left(i\gamma m\right) + \left(\gamma\vec f\right)\cdot\left(\gamma m\vec v\right)
-= -\gamma^2 m\,P_{\text{mech}} + \gamma^2 m\left(\vec f\cdot\vec v\right) = 0,
+\left(i\cosh\theta_{\mathrm{rap}}\,P_{\text{mech}}\right)\left(i m\cosh\theta_{\mathrm{rap}}\right) + \left(\cosh\theta_{\mathrm{rap}}\,\vec f\right)\cdot\left(m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\right)
+= -m\cosh^{2}\theta_{\mathrm{rap}}\,P_{\text{mech}} + m\cosh\theta_{\mathrm{rap}}\sinh\theta_{\mathrm{rap}}\left(\vec f\cdot\vec u_{\mathrm{rap}}\right) = 0,
 $$
 
 since $\vec f\cdot\vec v = ϙ(\vec E + \vec v\times\vec B)\cdot\vec v = ϙ\,\vec E\cdot\vec v = P_{\text{mech}}$. The cancellation is exact.
@@ -471,11 +471,11 @@ where $\tilde U$ is the unit-norm biquaternion of the boost, and $\tilde{\mathca
 For a pure boost with velocity $\vec v_b$ — a frame boost, distinct from the particle velocity $\vec v$ — the boost biquaternion is
 
 $$
-\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u,
+\tilde U = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u,
 \qquad
-\tanh\theta_{\mathrm{bst}} = v_b,
+\tanh\theta_{\mathrm{rap}} = v_b,
 \qquad
-\gamma_b = \cosh\theta_{\mathrm{bst}} = \frac{1}{\sqrt{1 - \vec v_b^{2}}},
+\gamma_b = \cosh\theta_{\mathrm{rap}} = \frac{1}{\sqrt{1 - \vec v_b^{2}}},
 $$
 
 an element of $\mathbb{B}_{\Psi}$ (Hermitian, unit norm). The rotor conjugation then reproduces the standard component transformation
@@ -678,7 +678,7 @@ At the level of densities the companion programme replaces the per-particle forc
 | $P_{\text{mech}} = ϙ\,\vec E\cdot\vec v$ | Mechanical power |
 | $I_1 = \vec E^2 - c^2\vec B^2$ | First field invariant |
 | $I_2 = \vec E\cdot\vec B$ | Second field invariant |
-| $\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$ | Boost biquaternion (Hermitian, unit norm) |
+| $\tilde U = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ | Boost biquaternion (Hermitian, unit norm) |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
