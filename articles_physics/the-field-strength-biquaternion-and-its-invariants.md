@@ -164,7 +164,7 @@ $$
 = -\vec E^2 + c^2\vec B^2 - 2ic\,\vec E\cdot\vec B\;}.
 $$
 
-This is the central computation of the article. Written with the magnetic induction $\vec B = \mu\vec H$ and the medium speed of light $c = 1/\sqrt{\epsilon\mu}$, the real and imaginary parts become
+This is the central computation of the article. Written with the magnetic induction $\vec B = \mu\vec H$ and the medium speed of light $c = 1/\sqrt{\epsilon\mu}=1/n$, a dimensionless ratio, one in vacuum and $2/3$ at $n=3/2$, the real and imaginary parts become
 
 $$
 \mathrm{Re}\,\langle\tilde{F}\rangle_{\natural} = -\left(\vec E^2 - c^2\vec B^2\right),

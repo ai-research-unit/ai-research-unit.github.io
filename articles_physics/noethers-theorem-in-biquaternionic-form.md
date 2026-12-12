@@ -32,7 +32,7 @@ $$
 
 lies in $\mathbb{B}_{\Phi}$ and satisfies $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = i\,\mathrm{Sc}[(\Box_\Phi\tilde{Ξ}^{*})\tilde{Ξ} - \tilde{Ξ}^{*}(\Box_\Phi\tilde{Ξ})]$, which vanishes whenever the field obeys the Klein–Gordon equation, the sign of $\tilde{J}_{\Phi}$ being the one for which the charge density of a positive-frequency wave is positive; the same current for the Dirac field, whose components are $j_{\imath}=\mathrm{Sc}(\tilde{Ξ}^*e_{\imath}\tilde{Ξ}\,b_{\imath})$ with $b_t=e_t$ and $b_{\imath}=\vec e_z$, conserved at every mass, while the axial current is conserved only at $m=0$; the free-particle four-momentum $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ is the Noether charge of translation invariance, and the **total** four-momentum of an isolated system is conserved; and a translation acts on a plane wave by the central unit-modulus phase $\exp(-i\theta_{\mathrm{pwp}})$. What is standard, what is only transcribed, and what is interpretation is separated in its own section below.
 
-The angle is the Minkowski pairing of the four-momentum with the position, $\theta_{\mathrm{pwp}}=\omega r'_t/c-2\pi\vec\nu_\Phi\cdot\vec r$: both factors are real, so the angle is real, and the wave is $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$.
+The angle is the Minkowski pairing of the four-momentum with the position, $\theta_{\mathrm{pwp}}=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$: both factors are real, so the angle is real, and the wave is $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$.
 
 **Two defects in the read list, handled rather than repeated.** First, the four-force of the parent is defined by the **proper**-time derivative, $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$, so the sum $\sum_a\tilde{\mathcal F}_{\mathrm{frc},a}$ across bodies is *not* the rate of change of the total four-momentum unless all the Lorentz factors agree; *Exercise: Four-Momentum Conservation in a Collision* reports this, and the conservation law is stated correctly below. Second, the translation of a plane wave is by a **central phase**, $\exp(-i\theta_{\mathrm{pwp}})$, and the $i$ is not optional: the same scalar in a real exponential, $\exp(\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}))$, is a dilation and not a phase at all.
 
@@ -59,9 +59,9 @@ The symbols and the signs are fixed once, here, so that the derivations below ca
 
 **The pairings.** $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)$, the bilinear form, complex and indefinite of realified inertia $(4,4)$; $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$, the Hermitian form, real and positive definite of realified inertia $(8,0)$. The field Lagrangian uses the second.
 
-**The units.** $m$ a mass, $c$ the speed of light in the medium ($c_0$ in vacuum), $\vec v$ a particle or frame velocity, $d^{4}r=dr'_t\,dx\,dy\,dz$. The mass enters as an inverse length, the **mass parameter** $m_0:=m$, whose square carries the dimensions of $\Box_\Phi$, and the **mass wave number** is $\nu_m:=m_0/(2\pi)$.
+**The units.** $m$ a mass, $\vec v$ a particle or frame velocity, $d^{4}r=dr'_t\,dx\,dy\,dz$. The mass enters as an inverse length, the **mass parameter** $m_0:=m$, whose square carries the dimensions of $\Box_\Phi$, and the **mass wave number** is $\nu_m:=m_0/(2\pi)$.
 
-**The plane wave.** $\theta_{\mathrm{pwp}}=\omega r'_t/c-2\pi\vec\nu_\Phi\cdot\vec r\in\mathbb{R}$ and $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$, with $\omega$ an angular frequency and $\vec\nu_\Phi$ a spatial wave number. With $\tilde P_{\Phi}=i\frac{\omega}{c}e_t+2\pi\vec\nu_\Phi$ this is $\tilde\Xi\propto\exp(-i\theta_{\mathrm{pwp}})=\exp(i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde R_\Phi^{\natural}))$, and the mass shell is $\omega^{2}=c^{2}4\pi^{2}\vec\nu_\Phi^{2}+m_0^{2}c^{2}$.
+**The plane wave.** $\theta_{\mathrm{pwp}}=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r\in\mathbb{R}$ and $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$, with $\omega$ an angular frequency and $\vec\nu_\Phi$ a spatial wave number. With $\tilde P_{\Phi}=i\omega\,e_t+2\pi\vec\nu_\Phi$ this is $\tilde\Xi\propto\exp(-i\theta_{\mathrm{pwp}})=\exp(i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde R_\Phi^{\natural}))$, and the mass shell is $\omega^{2}=4\pi^{2}\vec\nu_\Phi^{2}+m_0^{2}$.
 
 **The one sign that matters.** Three objects carry a common overall sign, and the choice is fixed by the positivity of the energy density, not by convenience:
 
@@ -88,10 +88,10 @@ The free relativistic particle of rest mass $m$ has the action
 
 $$
 S[\tilde R_\Phi] = -m\int\sqrt{-\,d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}},
-\qquad d\tilde R_\Phi = ic\,dr'_t\,e_t + d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{B}_{\Phi} .
+\qquad d\tilde R_\Phi = i\,dr'_t\,e_t + d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{B}_{\Phi} .
 $$
 
-Because $d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural} = -d{r'_{t}}^2 +dr_x^2+dr_y^2+dr_z^2 = -c^2d\tau^2$ with $\tau$ the proper time, the action is $S = -m\int dr'_t/\gamma$, and the Lagrangian in the coordinate time $r'_t$ is
+Because $d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural} = -d{r'_{t}}^2 +dr_x^2+dr_y^2+dr_z^2 = -d\tau^2$ with $\tau$ the proper time, the action is $S = -m\int dr'_t/\gamma$, and the Lagrangian in the coordinate time $r'_t$ is
 
 $$
 \mathrm{Lag}(\vec v) = -m\sqrt{1-\vec v^{2}} = -\frac{m}{\gamma},
@@ -157,7 +157,7 @@ $$
 
 leaves both terms of $\mathcal{L}$ unchanged, because $\exp(i\theta_{\mathrm{cen}})$ is central and $\tilde{Ξ}^{*}\mapsto \exp(-i\theta_{\mathrm{cen}})\tilde{Ξ}^{*}$: the two phase factors in $((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*})(\tilde\nabla_\Phi\tilde{Ξ})$ cancel, and $\tilde{Ξ}^{*}\tilde{Ξ}$ is invariant. The symmetry therefore holds for the **massive** field as well as the massless one, because the mass term depends on $\tilde{Ξ}$ only through the invariant $\tilde{Ξ}^{*}\tilde{Ξ}$ — a fact used again below.
 
-**The variation, in one display.** Let the phase depend on the point, $\delta\xi_{\mathrm{scl}}=i\theta_{\mathrm{cen}}(x)\xi_{\mathrm{scl}}$ and $\delta{\xi_{\mathrm{scl}}}^{*}=-i\theta_{\mathrm{cen}}(x){\xi_{\mathrm{scl}}}^{*}$, and expand the variation of the action, integrating the derivative term by parts. Here and below $d^4r=d^4x=c\,d^4r_\Phi$ is the older measure, so the $1/c$ of the frame action is carried by the measure and the current is the current per unit $d^4x$:
+**The variation, in one display.** Let the phase depend on the point, $\delta\xi_{\mathrm{scl}}=i\theta_{\mathrm{cen}}(x)\xi_{\mathrm{scl}}$ and $\delta{\xi_{\mathrm{scl}}}^{*}=-i\theta_{\mathrm{cen}}(x){\xi_{\mathrm{scl}}}^{*}$, and expand the variation of the action, integrating the derivative term by parts. Here and below $d^4r=d^4x=d^4r_\Phi$ is the older measure, the frame action and the current sharing the same unit:
 
 $$
 \delta S=\int\Big[\frac{\partial\mathcal{L}}{\partial\xi_{\mathrm{scl}}}\,\delta\xi_{\mathrm{scl}}+\frac{\partial\mathcal{L}}{\partial(\partial\xi_{\mathrm{scl}}/\partial R_{\jmath})}\,\partial/\partial R_{\jmath}\,\delta\xi_{\mathrm{scl}}+\text{c.c.}\Big]d^{4}r
@@ -202,21 +202,21 @@ $$
 J_{\imath} = +2\,\mathrm{Im}\!\left({\xi_{\mathrm{scl}}}^{*}\frac{\partial\xi_{\mathrm{scl}}}{\partial R_{\imath}}\right)
 $$
 
-are real, the $i$ of the current multiplying the $-2i$ of the Wronskian to $+2$. Hence $\tilde{J}_{\Phi}\in\mathbb{B}_{\Phi}$, with imaginary scalar part and real vector part, exactly as the four-current of relativistic mechanics. **That is the proof of the sector statement**, and it is a two-line one: an element is fixed by $\flat=-{}^{*}$ exactly when $\tilde Q^{*}=-\tilde Q$, that is when $\overline{Q_t}=-Q_t$ and $\overline{Q_{\imath}}=+Q_{\imath}$ — imaginary scalar part, real vector part — and the two displays above are exactly those two statements. Writing $J_t = ic\rho$ recovers the parent's convention $\tilde{J}_{\Phi} = ic\rho\,e_t + \vec j$, with
+are real, the $i$ of the current multiplying the $-2i$ of the Wronskian to $+2$. Hence $\tilde{J}_{\Phi}\in\mathbb{B}_{\Phi}$, with imaginary scalar part and real vector part, exactly as the four-current of relativistic mechanics. **That is the proof of the sector statement**, and it is a two-line one: an element is fixed by $\flat=-{}^{*}$ exactly when $\tilde Q^{*}=-\tilde Q$, that is when $\overline{Q_t}=-Q_t$ and $\overline{Q_{\imath}}=+Q_{\imath}$ — imaginary scalar part, real vector part — and the two displays above are exactly those two statements. Writing $J_t = i\rho$ recovers the parent's convention $\tilde{J}_{\Phi} = i\rho\,e_t + \vec j$, with
 
 $$
-\rho = \frac{i}{c}\left({\xi_{\mathrm{scl}}}^{*}\partial/\partial r'_t\,\xi_{\mathrm{scl}} - \xi_{\mathrm{scl}}\,\partial/\partial r'_t\,{\xi_{\mathrm{scl}}}^{*}\right),
+\rho = i\left({\xi_{\mathrm{scl}}}^{*}\partial/\partial r'_t\,\xi_{\mathrm{scl}} - \xi_{\mathrm{scl}}\,\partial/\partial r'_t\,{\xi_{\mathrm{scl}}}^{*}\right),
 $$
 
-which is real and **positive** on a positive-frequency wave $\xi_{\mathrm{scl}}\propto\exp(-i\theta_{\mathrm{pwp}})$. The evaluation is two lines: with $\dot{\xi}_{\mathrm{scl}}:=\partial\xi_{\mathrm{scl}}/\partial r'_t$ and $\dot\theta_{\mathrm{pwp}}=\omega/c$,
+which is real and **positive** on a positive-frequency wave $\xi_{\mathrm{scl}}\propto\exp(-i\theta_{\mathrm{pwp}})$. The evaluation is two lines: with $\dot{\xi}_{\mathrm{scl}}:=\partial\xi_{\mathrm{scl}}/\partial r'_t$ and $\dot\theta_{\mathrm{pwp}}=\omega$,
 $$
-{\xi_{\mathrm{scl}}}^{*}\dot\xi_{\mathrm{scl}}=-i\frac{\omega}{c}\lvert\xi_{\mathrm{scl}}\rvert^{2},
+{\xi_{\mathrm{scl}}}^{*}\dot\xi_{\mathrm{scl}}=-i\omega\lvert\xi_{\mathrm{scl}}\rvert^{2},
 \qquad
-\xi_{\mathrm{scl}}\dot{\xi}_{\mathrm{scl}}^{*}=+i\frac{\omega}{c}\lvert\xi_{\mathrm{scl}}\rvert^{2},
+\xi_{\mathrm{scl}}\dot{\xi}_{\mathrm{scl}}^{*}=+i\omega\lvert\xi_{\mathrm{scl}}\rvert^{2},
 \qquad\text{so}\qquad
-\rho=\frac{1}{ic}\Big(+2i\frac{\omega}{c}\lvert\xi_{\mathrm{scl}}\rvert^{2}\Big)=\frac{2\omega}{c^{2}}\lvert\xi_{\mathrm{scl}}\rvert^{2}>0 .
+\rho=\frac{1}{i}\Big(+2i\omega\lvert\xi_{\mathrm{scl}}\rvert^{2}\Big)=2\omega\lvert\xi_{\mathrm{scl}}\rvert^{2}>0 .
 $$
-The $c^{2}$ and not a single $c$ is the whole content of the two conventions being used at once: one $c$ sits in the phase, $\omega r'_t/c$, and the other in the relation between the density and the temporal component, $J_t=ic\rho$. This is the sign convention of *The Free Klein–Gordon Equation in Biquaternionic Form*, and it is what fixes the sign of $\tilde{J}_{\Phi}$ above.
+The factor $\omega$ appearing twice — once in the phase, $\omega r'_t$, and once in the relation between the density and the temporal component, $J_t=i\rho$ — is the whole content of the two conventions being used at once. This is the sign convention of *The Free Klein–Gordon Equation in Biquaternionic Form*, and it is what fixes the sign of $\tilde{J}_{\Phi}$ above.
 
 ### Conservation and the Identity Behind It
 
@@ -238,21 +238,21 @@ $$
 \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\right) = 0 \quad\text{on shell},
 $$
 
-which is the continuity equation $c\,\partial/\partial r'_t\rho + \mathrm{div}\,\vec j = 0$. The reason the time component needs no separate sign is the same one met above: $\partial/\partial R_t=-i\,\partial/\partial r'_t$ meets $J_t=ic\rho$, and the two central imaginaries cancel, $(-i)(i)=1$, leaving the factor $c$ of the current and the plain $\partial/\partial r'_t$ of the continuity equation.
+which is the continuity equation $\partial\rho/\partial r'_t + \mathrm{div}\,\vec j = 0$. The reason the time component needs no separate sign is the same one met above: $\partial/\partial R_t=-i\,\partial/\partial r'_t$ meets $J_t=ic\rho$, and the two central imaginaries cancel, $(-i)(i)=1$, leaving the plain $\partial/\partial r'_t$ of the continuity equation.
 
 ### On What Case This Was Checked
 
 A single plane wave is a trap: for $\tilde{Ξ} = \tilde{Ξ}_0\exp(-i\theta_{\mathrm{pwp}})$ the current is *constant*, so its divergence vanishes whether or not the field is on shell, and the plane wave that suggests the formula cannot test it. The conservation was therefore checked on three other cases:
 
-- **a superposition of on-shell plane waves.** With the wave numbers in units of $\nu_m$ and the frequencies in units of $\nu_mc$, and the momenta $(|2\pi\vec\nu_\Phi|,\omega) = (0,1)$, $(\tfrac34,\tfrac54)$, $(\tfrac{5}{12},\tfrac{13}{12})$ all satisfying $\omega^2 = c^{2}\,4\pi^{2}\nu_{\Phi}^{2} + c^2\,4\pi^{2}\nu_m^2$, and amplitudes $1, \tfrac12, \tfrac13$, the current has non-constant cross terms, and $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi})$ cancels identically;
-- **a standing wave**, $\tilde{Ξ} = \sin(2\pi\nu_{\Phi,x}x)\cos(\omega r'_t/c) + i\sin(2\pi\nu_{\Phi,x}x)\sin(\omega r'_t/c)$ with $\omega^2 = c^2\,4\pi^{2}\nu_{\Phi,x}^{2} + c^2\,4\pi^{2}\nu_m^{2}$: this is on shell and is **not** a plane wave, and again $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi})$ vanishes identically;
+- **a superposition of on-shell plane waves.** With the wave numbers in units of $\nu_m$ and the frequencies in units of $\nu_m$, and the momenta $(|2\pi\vec\nu_\Phi|,\omega) = (0,1)$, $(\tfrac34,\tfrac54)$, $(\tfrac{5}{12},\tfrac{13}{12})$ all satisfying $\omega^2 = 4\pi^{2}\nu_{\Phi}^{2} + 4\pi^{2}\nu_m^2$, and amplitudes $1, \tfrac12, \tfrac13$, the current has non-constant cross terms, and $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi})$ cancels identically;
+- **a standing wave**, $\tilde{Ξ} = \sin(2\pi\nu_{\Phi,x}x)\cos(\omega r'_t) + i\sin(2\pi\nu_{\Phi,x}x)\sin(\omega r'_t)$ with $\omega^2 = 4\pi^{2}\nu_{\Phi,x}^{2} + 4\pi^{2}\nu_m^{2}$: this is on shell and is **not** a plane wave, and again $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi})$ vanishes identically;
 - **an off-shell field.** A two-mode field with one mode off shell gives a divergence proportional to the field equation, explicitly nonzero. The identity above was also confirmed on a generic three-mode field, off shell: the difference $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) - i\,\mathrm{Sc}[(\Box_\Phi\tilde{Ξ}^{*})\tilde{Ξ} - \tilde{Ξ}^{*}(\Box_\Phi\tilde{Ξ})]$ reduces to zero identically, and the divergence is $2\,\mathrm{Im}(\tilde{Ξ}^{*}\Box_\Phi\tilde{Ξ})$, which is what the identity gives.
 
 The last case is the honest statement of the theorem: the current is conserved **whenever** the field equation holds; off shell it need not be, and its divergence *is* the field equation.
 
 ### Relation to the Current Already in the Corpus
 
-*The Free Klein–Gordon Equation in Biquaternionic Form* posits the current with $\rho =\frac{i}{2\,m}(\tilde{Ξ}^{*}\partial/\partial r'_t\tilde{Ξ} - \tilde{Ξ}\partial/\partial r'_t\tilde{Ξ}^{*})$ and $\vec j = -\frac{i\,c}{4\pi\nu_m}(\tilde{Ξ}^{*}\vec\nabla_\Phi\tilde{Ξ} - \tilde{Ξ}\vec\nabla_\Phi\tilde{Ξ}^{*})$. Comparing component by component, that current equals $+\frac{c}{4\pi\nu_m}\tilde{J}_{\Phi}$: the Noether derivation reproduces the current the parent states, and fixes the normalization only up to the constant $\frac{c}{4\pi\nu_m}$ that a current may always be multiplied by. What the derivation adds is **why** that combination is the conserved one, and that it is forced by the phase symmetry rather than chosen.
+*The Free Klein–Gordon Equation in Biquaternionic Form* posits the current with $\rho =\frac{i}{2\,m}(\tilde{Ξ}^{*}\partial/\partial r'_t\tilde{Ξ} - \tilde{Ξ}\partial/\partial r'_t\tilde{Ξ}^{*})$ and $\vec j = -\frac{i}{4\pi\nu_m}(\tilde{Ξ}^{*}\vec\nabla_\Phi\tilde{Ξ} - \tilde{Ξ}\vec\nabla_\Phi\tilde{Ξ}^{*})$. Comparing component by component, that current equals $+\frac{1}{4\pi\nu_m}\tilde{J}_{\Phi}$: the Noether derivation reproduces the current the parent states, and fixes the normalization only up to the constant $\frac{1}{4\pi\nu_m}$ that a current may always be multiplied by. What the derivation adds is **why** that combination is the conserved one, and that it is forced by the phase symmetry rather than chosen.
 
 **Relation to the Maxwell source.** In the Maxwell article the source conservation is $Z\,\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = 0$ with $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$. Expanding, $Z\,\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = \partial/\partial r'_t\,\rho/\epsilon + Z\,\mathrm{div}\,\vec J$, so the Maxwell integrability condition is the same continuity equation as the conservation of $\tilde{J}_{\Phi}$ above. The electric four-current of the material sector is the Noether current of the central phase; the redundancy localized in *The Minimal Coupling in Biquaternionic Form* is the localization of the symmetry that produces it.
 
@@ -339,7 +339,7 @@ $$
 and combining them into the four-momentum,
 
 $$
-\boxed{\ \tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\frac{E}{c}\,e_t + \vec p_\Phi\ }
+\boxed{\ \tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi\ }
 \qquad (\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)).
 $$
 
@@ -352,21 +352,21 @@ For an isolated system of bodies $a$ the conserved object is the **total** four-
 $$
 \boxed{\;\tilde{P}_{\Phi,\mathrm{tot}} = \sum_a \tilde{P}_{\Phi,a},
 \qquad
-\frac{d\tilde{P}_{\Phi,\mathrm{tot}}}{dt'} = c\,\frac{d\tilde{P}_{\Phi,\mathrm{tot}}}{dr'_t} = 0\;},
+\frac{d\tilde{P}_{\Phi,\mathrm{tot}}}{dt'} = \frac{d\tilde{P}_{\Phi,\mathrm{tot}}}{dr'_t} = 0\;},
 $$
 
-a vanishing **coordinate**-time derivative; the clock is $t'=r'_t/c$, so $d/dt'=c\,d/dr'_t$ and the coordinate time is a length divided by the speed of light. The parent defines the four-force by the **proper**-time derivative of a single body, $\tilde{\mathcal F}_{\mathrm{frc},a} = d\tilde{P}_{\Phi,a}/d\tau_a$, and since $d\tau_a = dr'_t/(c\gamma_a)$,
+a vanishing **coordinate**-time derivative; the clock is $t'=r'_t$, so $d/dt'=d/dr'_t$ and the coordinate time is the material length itself. The parent defines the four-force by the **proper**-time derivative of a single body, $\tilde{\mathcal F}_{\mathrm{frc},a} = d\tilde{P}_{\Phi,a}/d\tau_a$, and since $d\tau_a = dr'_t/\gamma_a$,
 
 $$
-\frac{d\tilde{P}_{\Phi,a}}{dr'_t} = \frac{1}{c\gamma_a}\tilde{\mathcal F}_{\mathrm{frc},a},
+\frac{d\tilde{P}_{\Phi,a}}{dr'_t} = \frac{1}{\gamma_a}\tilde{\mathcal F}_{\mathrm{frc},a},
 \qquad\text{so}\qquad
-\sum_a \tilde{\mathcal F}_{\mathrm{frc},a} = \sum_a c\gamma_a\frac{d\tilde{P}_{\Phi,a}}{dr'_t} = \sum_a \gamma_a\frac{d\tilde{P}_{\Phi,a}}{dt'},
+\sum_a \tilde{\mathcal F}_{\mathrm{frc},a} = \sum_a \gamma_a\frac{d\tilde{P}_{\Phi,a}}{dr'_t} = \sum_a \gamma_a\frac{d\tilde{P}_{\Phi,a}}{dt'},
 $$
 
-which equals $c\,d\tilde{P}_{\Phi,\mathrm{tot}}/dr'_t = d\tilde{P}_{\Phi,\mathrm{tot}}/dt'$ only when all the $\gamma_a$ are equal. The parent's symbol $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ is a per-body proper-time rate and cannot be summed across bodies. The conservation law in terms of the parent's four-forces is therefore
+which equals $d\tilde{P}_{\Phi,\mathrm{tot}}/dr'_t = d\tilde{P}_{\Phi,\mathrm{tot}}/dt'$ only when all the $\gamma_a$ are equal. The parent's symbol $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ is a per-body proper-time rate and cannot be summed across bodies. The conservation law in terms of the parent's four-forces is therefore
 
 $$
-\sum_a \frac{1}{c\gamma_a}\tilde{\mathcal F}_{\mathrm{frc},a} = \frac{d\tilde{P}_{\Phi,\mathrm{tot}}}{dr'_t} = 0,
+\sum_a \frac{1}{\gamma_a}\tilde{\mathcal F}_{\mathrm{frc},a} = \frac{d\tilde{P}_{\Phi,\mathrm{tot}}}{dr'_t} = 0,
 $$
 
 or, in the integrated form that avoids the derivative altogether, $\sum_{\mathrm{in}}\tilde{P}_{\Phi} = \sum_{\mathrm{out}}\tilde{P}_{\Phi}$ for a collision. The exercise reports this defect; the corrected statement above is the one to use.
@@ -374,14 +374,14 @@ or, in the integrated form that avoids the derivative altogether, $\sum_{\mathrm
 **A numerical witness.** Two bodies connected by a translation-invariant interaction exchange momentum, so at some instant $d\tilde{P}_{\Phi,2}/dr'_t = -d\tilde{P}_{\Phi,1}/dr'_t = i\,e_t + \vec e_x$, and their Lorentz factors differ, $\gamma_1 = 5/3$, $\gamma_2 = 5/4$. Then $d\tilde{P}_{\Phi,\mathrm{tot}}/dr'_t = 0$, but
 
 $$
-\tilde{\mathcal F}_{\mathrm{frc},1} + \tilde{\mathcal F}_{\mathrm{frc},2} = c(\gamma_2 - \gamma_1)\left(i\,e_t + \vec e_x\right) = -\frac{5c}{12}\left(i\,e_t + \vec e_x\right) \neq 0 .
+\tilde{\mathcal F}_{\mathrm{frc},1} + \tilde{\mathcal F}_{\mathrm{frc},2} = (\gamma_2 - \gamma_1)\left(i\,e_t + \vec e_x\right) = -\frac{5}{12}\left(i\,e_t + \vec e_x\right) \neq 0 .
 $$
 
 The naive sum of the parent's four-forces is not zero even though the total four-momentum is conserved. For the collision of *Exercise: Four-Momentum Conservation in a Collision* ($E_1 = 3m$, equal masses, $\theta^* = 90^\circ$), the total four-momenta $\tilde{P}_{\Phi,\mathrm{in}}$ and $\tilde{P}_{\Phi,\mathrm{out}}$ were recomputed and agree component by component in the laboratory.
 
 ### What Translation Does to a Plane Wave
 
-A free field is a plane wave, and a translation acts on it by a central phase. With the series' phase convention $\tilde{Ξ} = \tilde{Ξ}_0\exp(-i\theta_{\mathrm{pwp}})$, whose phase is $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c$, and with $\tilde P_{\Phi}\in\mathbb{B}_{\Phi}$ and $\tilde R_\Phi\mapsto\tilde R_\Phi+\tilde{R}_{\Phi,0}$,
+A free field is a plane wave, and a translation acts on it by a central phase. With the series' phase convention $\tilde{Ξ} = \tilde{Ξ}_0\exp(-i\theta_{\mathrm{pwp}})$, whose phase is $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t$, and with $\tilde P_{\Phi}\in\mathbb{B}_{\Phi}$ and $\tilde R_\Phi\mapsto\tilde R_\Phi+\tilde{R}_{\Phi,0}$,
 
 $$
 \tilde{Ξ}\big|_{\tilde R_\Phi+\tilde{R}_{\Phi,0}} = \exp\!\bigl(i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural})\bigr)\,\tilde{Ξ}\big|_{\tilde R_\Phi},
@@ -389,13 +389,13 @@ $$
 \tilde{Ξ}_0\ \text{constant}.
 $$
 
-The multiplier is **central and of unit modulus**, because $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}) = \langle\tilde P_{\Phi},\tilde{R}_{\Phi,0}\rangle_{\natural}$ is real: writing $\tilde P_{\Phi} = i\frac{\omega}{c}e_t + 2\pi\vec\nu_\Phi$ and $\tilde{R}_{\Phi,0} = i R_{0t} e_t + \vec R_0$, with $R_{0t} = r'_{t,0}$,
+The multiplier is **central and of unit modulus**, because $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}) = \langle\tilde P_{\Phi},\tilde{R}_{\Phi,0}\rangle_{\natural}$ is real: writing $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ and $\tilde{R}_{\Phi,0} = i R_{0t} e_t + \vec R_0$, with $R_{0t} = r'_{t,0}$,
 
 $$
-\mathrm{Sc}\!\left(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}\right) = -\frac{\omega R_{0t}}{c} + 2\pi\vec\nu_\Phi\cdot\vec R_0 = 2\pi\vec\nu_\Phi\cdot\vec R_0-\omega r'_{t,0}/c .
+\mathrm{Sc}\!\left(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}\right) = -\omega R_{0t} + 2\pi\vec\nu_\Phi\cdot\vec R_0 = 2\pi\vec\nu_\Phi\cdot\vec R_0-\omega r'_{t,0} .
 $$
 
-What makes it a phase is the $i$: the same scalar in a real exponential is a dilation. For $\tilde P_{\Phi} = 2i\,e_t + 0.7\vec e_x - 0.3\vec e_y + 0.5\vec e_z$ and $\tilde{R}_{\Phi,0} = 0.4i\,e_t + 0.25\vec e_x - 0.35\vec e_y + 0.15\vec e_z$ (in the units of the check), $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}) = -0.445$ and the multiplier is $\exp(-0.445i)$, of modulus $1$, whereas $\exp(\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural})) = e^{-0.445}$ has modulus $0.641$. The $\natural$ inside the pairing must be the one the wave itself carries; the un-conjugated $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}) = -\frac{\omega R_{0t}}{c}-2\pi\vec\nu_\Phi\cdot\vec R_0$ belongs to the opposite sign convention for $\vec\nu_\Phi$ in the phase, and mixing the two flips the sign of $\vec\nu_\Phi\cdot\vec R_0$ alone. This central phase is the finite, field-space form of the translation subgroup; its infinitesimal generator is the derivation $\partial/\partial R_{\imath}$, and it is not a rotor, as *The Poincaré Group and the Biquaternion Frame* establishes.
+What makes it a phase is the $i$: the same scalar in a real exponential is a dilation. For $\tilde P_{\Phi} = 2i\,e_t + 0.7\vec e_x - 0.3\vec e_y + 0.5\vec e_z$ and $\tilde{R}_{\Phi,0} = 0.4i\,e_t + 0.25\vec e_x - 0.35\vec e_y + 0.15\vec e_z$ (in the units of the check), $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}) = -0.445$ and the multiplier is $\exp(-0.445i)$, of modulus $1$, whereas $\exp(\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural})) = e^{-0.445}$ has modulus $0.641$. The $\natural$ inside the pairing must be the one the wave itself carries; the un-conjugated $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}) = -\omega R_{0t}-2\pi\vec\nu_\Phi\cdot\vec R_0$ belongs to the opposite sign convention for $\vec\nu_\Phi$ in the phase, and mixing the two flips the sign of $\vec\nu_\Phi\cdot\vec R_0$ alone. This central phase is the finite, field-space form of the translation subgroup; its infinitesimal generator is the derivation $\partial/\partial R_{\imath}$, and it is not a rotor, as *The Poincaré Group and the Biquaternion Frame* establishes.
 
 ## The Energy–Momentum of the Field
 
@@ -446,9 +446,9 @@ positive for every configuration because each term is a square. The check, with 
 | item | value |
 |---|---|
 | field | $\xi_{\mathrm{scl}}=\exp(-i\theta_1)+\tfrac12\exp(-i\theta_2)$, both modes on shell |
-| mode 1 | $\vec\nu_\Phi=(0.6,0,0)$, $\omega=\sqrt{c^{2}4\pi^{2}\nu^{2}+m_0^{2}c^{2}}$ |
+| mode 1 | $\vec\nu_\Phi=(0.6,0,0)$, $\omega=\sqrt{4\pi^{2}\nu^{2}+m_0^{2}}$ |
 | mode 2 | $\vec\nu_\Phi=0.45\,(0.6,0.8,0)$, $\omega$ from the same shell |
-| constants | $m_0=1$, $c=1$ |
+| constants | $m_0=1$ |
 | scheme | centred differences, step $10^{-5}$, evaluated at $(r'_t,r_x,r_y,r_z)=(0.31,0.217,0.13,-0.09)$ |
 | result | $\bigl\lvert-\partial_0T_{0\jmath}+\sum_k\partial_kT_{k\jmath}\bigr\rvert<2\times10^{-6}$ for all four $\jmath$ |
 | result | $T_{\imath\jmath}=T_{\jmath\imath}$ to machine precision; $T_{00}$ equals the positive expression above to $10^{-14}$ |
@@ -470,7 +470,7 @@ So the correct statement is narrower than "a rank-two tensor cannot be a biquate
 
 ### The Maxwell Case in the Corpus Form
 
-For the electromagnetic field the four-component object is $\tilde\Sigma_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*} = W\,e_t + \frac{i}{c}\vec S\in\mathbb{B}_{\Psi}$, with $W$ the energy density and $\vec S = \vec E\times\vec H$ the Poynting vector. **The three conventions in that display are fixed once:** $\tilde F=i\vec E-c\vec B$ is the field-strength bivector of the Maxwell article, of scalar part zero and vector part $i\vec E-c\vec B$; $^{*}$ is the Hermitian conjugation of §*Conventions*, so $\tilde F^{*}=i\vec E+c\vec B$ for real fields; and $\epsilon$ is the permittivity of the medium, with $\mu$ its permeability and $c=1/\sqrt{\epsilon\mu}$. The factor $\epsilon/2$ is then not free: with these, the scalar part is $\tfrac{\epsilon}{2}(E^{2}+c^{2}B^{2})=\tfrac12(\epsilon E^{2}+B^{2}/\mu)$, which is the energy density of the medium, and the coefficient of the Poynting part is the normalization of *Exercise: The Electromagnetic Energy–Momentum Tensor*, quoted here and not used in the argument below. Its scalar divergence is the energy law,
+For the electromagnetic field the four-component object is $\tilde\Sigma_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*} = W\,e_t + \frac{i}{c}\vec S\in\mathbb{B}_{\Psi}$, with $W$ the energy density and $\vec S = \vec E\times\vec H$ the Poynting vector. **The three conventions in that display are fixed once, and this block alone is the medium one:** $\tilde F=i\vec E-c\vec B$ is the field-strength bivector of the Maxwell article, of scalar part zero and vector part $i\vec E-c\vec B$; $^{*}$ is the Hermitian conjugation of §*Conventions*, so $\tilde F^{*}=i\vec E+c\vec B$ for real fields; and $\epsilon$ is the permittivity of the medium, with $\mu$ its permeability and $c=1/\sqrt{\epsilon\mu}$. The factor $\epsilon/2$ is then not free: with these, the scalar part is $\tfrac{\epsilon}{2}(E^{2}+c^{2}B^{2})=\tfrac12(\epsilon E^{2}+B^{2}/\mu)$, which is the energy density of the medium, and the coefficient of the Poynting part is the normalization of *Exercise: The Electromagnetic Energy–Momentum Tensor*, quoted here and not used in the argument below. Its scalar divergence is the energy law,
 
 $$
 \mathrm{Sc}\!\left(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}\right) = -i\left(\frac{\partial W}{\partial r'_t}+\frac{1}{c}\,\mathrm{div}\,\vec S\right) = \frac{i}{c}\,\vec J\cdot\vec E ,
@@ -557,18 +557,18 @@ $$
 \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\right) = i\,\mathrm{Sc}\!\left[(\Box_\Phi\tilde{Ξ}^{*})\tilde{Ξ} - \tilde{Ξ}^{*}(\Box_\Phi\tilde{Ξ})\right],
 $$
 
-zero whenever the field is on shell. This is the framework form of $\langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural} = 0$; it reproduces the current the Klein–Gordon article posits, up to the conventional constant $c/(4\pi\nu_m)$, with $\rho=2\omega\lvert\xi_{\mathrm{scl}}\rvert^{2}/c^{2}>0$ on a positive-frequency wave; and its expansion at the Maxwell source is the charge-conservation condition $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}Z\,\tilde{J}_{\Phi}) = 0$.
+zero whenever the field is on shell. This is the framework form of $\langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural} = 0$; it reproduces the current the Klein–Gordon article posits, up to the conventional constant $1/(4\pi\nu_m)$, with $\rho=2\omega\lvert\xi_{\mathrm{scl}}\rvert^{2}>0$ on a positive-frequency wave; and its expansion at the Maxwell source is the charge-conservation condition $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}Z\,\tilde{J}_{\Phi}) = 0$.
 
 The same phase acts on the Dirac field — on both chiral parts alike, which is why it survives the mass — whose dynamics is the chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$, equivalently the one equation on the algebra $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}=-mi\bar{\tilde{Ξ}}\vec e_z$. The vector current has the components $j_{\imath}=\mathrm{Sc}(\tilde{Ξ}^*e_{\imath}\tilde{Ξ}\,b_{\imath})$, with $b_t=e_t$ and $b_{\imath}=\vec e_z$, conserved at every $m$; the axial current carries the unit $\vec e_z$ inside the product and obeys $\sum_{\imath}\partial j_{5\imath}/\partial R_{\imath} = 2im\,\mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ}\vec e_y)$, vanishing only at $m=0$. The mass therefore breaks the axial rotation and not the phase.
 
 For a **spacetime** symmetry, translation invariance gives the four-momentum
 
 $$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\frac{E}{c}e_t + \vec p_\Phi,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi,
 \qquad E = m\cosh\theta_{\mathrm{rap}},\quad \vec p_\Phi = m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
 $$
 
-as the Noether charge, conserved for a free particle. The conservation law for a system is the vanishing of the **coordinate**-time derivative of the total, $d\tilde{P}_{\Phi,\mathrm{tot}}/dt' = c\,d\tilde{P}_{\Phi,\mathrm{tot}}/dr'_t = 0$; the parent's proper-time four-force cannot be summed across bodies, and the correct form is $\sum_a\tilde{\mathcal F}_{\mathrm{frc},a}/(c\gamma_a) = 0$, or the integrated $\sum_{\mathrm{in}}\tilde{P}_{\Phi} = \sum_{\mathrm{out}}\tilde{P}_{\Phi}$. A translation acts on a plane wave by the central unit-modulus phase $\exp(-i\theta_{\mathrm{pwp}})$, with $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec R_0-\omega r'_{t,0}/c$.
+as the Noether charge, conserved for a free particle. The conservation law for a system is the vanishing of the **coordinate**-time derivative of the total, $d\tilde{P}_{\Phi,\mathrm{tot}}/dt' = d\tilde{P}_{\Phi,\mathrm{tot}}/dr'_t = 0$; the parent's proper-time four-force cannot be summed across bodies, and the correct form is $\sum_a\tilde{\mathcal F}_{\mathrm{frc},a}/\gamma_a = 0$, or the integrated $\sum_{\mathrm{in}}\tilde{P}_{\Phi} = \sum_{\mathrm{out}}\tilde{P}_{\Phi}$. A translation acts on a plane wave by the central unit-modulus phase $\exp(-i\theta_{\mathrm{pwp}})$, with $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec R_0-\omega r'_{t,0}$.
 
 The field translation current is the canonical energy–momentum, $-\partial T_{0\jmath}/\partial x_0+\sum_{\imath\in\{x,y,z\}}\partial T_{k\jmath}/\partial r_{\imath} = 0$ on shell in the real coordinates, with positive energy density $T_{00} = |\partial\xi_{\mathrm{scl}}/\partial r'_t|^2 + |\vec\nabla_\Phi\xi_{\mathrm{scl}}|^2 + 4\pi^{2}\nu_m^{2}\lvert\xi_{\mathrm{scl}}\rvert^2$. Rank two cannot be one biquaternion, so the framework packages it bilinearly; the Maxwell object $\tilde\Sigma_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*}$ is its time row, and $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}) = \frac{i}{c}\vec J\cdot\vec E$ is the energy law it carries. Lorentz invariance gives the angular-momentum bivector $\tilde L = \tfrac12\sum L_{\imath\jmath}\,e^{\natural}_{\imath} e_{\jmath}$, with the rank-three field current reduced to the rank-two particle bivector only when the spin term vanishes. The theorem is standard; the algebra supplies the home of each conserved object and the compact form of its divergence, and it supplies no conservation law the symmetries did not already give.
 
@@ -589,17 +589,17 @@ The field translation current is the canonical energy–momentum, $-\partial T_{
 | $\tilde R_\Phi = i r'_{t}\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position, in $\mathbb{B}_{\Phi}$ |
 | $\tilde{R}_{\Phi,0}\in\mathbb{B}_{\Phi}$ | Constant translation (displacement) |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity, $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -1$ |
-| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p_\Phi$ | Four-momentum, Noether charge of translation; real energy and momentum, so in $\mathbb{B}_{\Phi}$ |
+| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ | Four-momentum, Noether charge of translation; real energy and momentum, so in $\mathbb{B}_{\Phi}$ |
 | $\tilde{\mathcal F}_{\mathrm{frc},a} = d\tilde{P}_{\Phi,a}/d\tau_a$ | Four-force (proper-time derivative; not summable) |
 | $\tilde{Ξ} = \xi_{\mathrm{scl}}\,e_t\in\mathbb{B}_{C}$ | Complex biquaternion scalar field |
 | $\mathcal{L} = \sum_{\imath}(\partial{\xi_{\mathrm{scl}}}^{*}/\partial R_{\imath})(\partial\xi_{\mathrm{scl}}/\partial R_{\imath}) + 4\pi^{2}\nu_m^{2}\lvert\xi_{\mathrm{scl}}\rvert^2$ | Field Lagrangian density, $Q$ frame; its overall sign is the one for which $T_{00}>0$ |
 | $\nu_m$, $m_0=2\pi\nu_m=m$ | Mass wave number, and the mass parameter, the mass in the units of $\Box_\Phi$; $m_0^{2}$ is the coefficient of the mass term |
 | $A_{\imath\jmath} = (\partial_{\imath}{\xi_{\mathrm{scl}}}^{*})(\partial_{\jmath}\xi_{\mathrm{scl}})+(\partial_{\jmath}{\xi_{\mathrm{scl}}}^{*})(\partial_{\imath}\xi_{\mathrm{scl}})$ | The derivative part of the canonical tensor, before the $\varepsilon_{\imath}\delta_{\imath\jmath}\mathcal{L}$ term |
-| $\theta_{\mathrm{pwp}} = \omega r'_t/c-2\pi\vec\nu_\Phi\cdot\vec r$ | Plane-wave angle; $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$, $\omega^{2}=c^{2}4\pi^{2}\vec\nu_\Phi^{2}+m_0^{2}c^{2}$ |
-| $\rho = \frac{i}{c}\left({\xi_{\mathrm{scl}}}^{*}\dot\xi_{\mathrm{scl}}-\xi_{\mathrm{scl}}\dot{\xi_{\mathrm{scl}}}^{*}\right)=\frac{2\omega}{c^{2}}\lvert\xi_{\mathrm{scl}}\rvert^{2}$ | Charge density, $J_t=ic\rho$; positive on a positive-frequency wave |
+| $\theta_{\mathrm{pwp}} = \omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$ | Plane-wave angle; $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$, $\omega^{2}=4\pi^{2}\vec\nu_\Phi^{2}+m_0^{2}$ |
+| $\rho = i\left({\xi_{\mathrm{scl}}}^{*}\dot\xi_{\mathrm{scl}}-\xi_{\mathrm{scl}}\dot{\xi_{\mathrm{scl}}}^{*}\right)=2\omega\lvert\xi_{\mathrm{scl}}\rvert^{2}$ | Charge density, $J_t=i\rho$; positive on a positive-frequency wave |
 | $\tilde{J}_{\Phi} = i[(\tilde\nabla_\Phi\tilde{Ξ}^{*})\tilde{Ξ} - \tilde{Ξ}^{*}\tilde\nabla_\Phi\tilde{Ξ}]$ | Central-phase Noether current, in $\mathbb{B}_{\Phi}$ |
 | $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = \langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural} = \sum_{\imath}\partial J_{\imath}/\partial R_{\imath}$ | Divergence of the current, plain sum |
-| $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$ | Maxwell source $Z\,\tilde J_{\Phi}$; $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = 0$ is charge conservation |
+| $\tilde J_{\Phi} = i\rho\,e_t + \vec J$ | Maxwell source $Z\,\tilde J_{\Phi}$; $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = 0$ is charge conservation |
 | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | The Dirac field, an element of $\mathbb{B}$; the value of $\tilde{Ξ}_{L}$ is $-1$, of $\tilde{Ξ}_{R}$ is $+1$ |
 | $\tilde{Ξ}^*$ | The adjoint with which the currents are formed: the algebra's conjugation |
 | $j_{\imath}=\mathrm{Sc}(\tilde{Ξ}^*e_{\imath}\tilde{Ξ}\,b_{\imath})$, $b_t=e_t$, $b_{\imath}=\vec e_z$ | Vector current of the Dirac field; $j_t$ is its Hermitian norm |
@@ -608,9 +608,8 @@ The field translation current is the canonical energy–momentum, $-\partial T_{
 | $T_{\imath\jmath} = (\partial{\xi_{\mathrm{scl}}}^*/\partial x_{\imath})(\partial\xi_{\mathrm{scl}}/\partial x_{\jmath}) + (\partial\xi_{\mathrm{scl}}/\partial x_{\imath})(\partial{\xi_{\mathrm{scl}}}^*/\partial x_{\jmath}) + \varepsilon_{\imath}\delta_{\imath\jmath}\mathcal{L}_{\mathrm{scl},\xi}$ | Canonical energy–momentum in the real coordinates; the coefficient of $\mathcal{L}_{\mathrm{scl},\xi}$ is the plain form of the two units |
 | $\tilde\Sigma_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*} = W\,e_t + \frac{i}{c}\vec S$ | Maxwell energy–momentum (time row), in $\mathbb{B}_{\Psi}$; $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_{\Psi})=\frac{i}{c}\vec J\cdot\vec E$ |
 | $L_{\imath\jmath} = x_{\imath} p_{\jmath} - x_{\jmath} p_{\imath}$, $\tilde L = \tfrac12\sum L_{\imath\jmath}\,e^{\natural}_{\imath} e_{\jmath}$ | Angular momentum and its bivector |
-| $\tilde P_{\Phi} = i\frac{\omega}{c}e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector, in $\mathbb{B}_{\Phi}$; plane-wave phase $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c$ |
-| $\exp\!\bigl(i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural})\bigr)=\exp(-i\theta_{\mathrm{pwp}})$, $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural})=2\pi\vec\nu_\Phi\cdot\vec R_0-\omega r'_{t,0}/c$ | Central translation multiplier on a plane wave, of unit modulus |
-| $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
+| $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector, in $\mathbb{B}_{\Phi}$; plane-wave phase $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t$ |
+| $\exp\!\bigl(i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural})\bigr)=\exp(-i\theta_{\mathrm{pwp}})$, $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_{\Phi,0}^{\natural})=2\pi\vec\nu_\Phi\cdot\vec R_0-\omega r'_{t,0}$ | Central translation multiplier on a plane wave, of unit modulus |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle=\varepsilon_{\imath} Q_{1\imath}Q_{2\imath}$ | the general plain bilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |

@@ -63,27 +63,27 @@ Why the pairing is writable at all, in rotor terms. The compact factor is $SU(2)
 **The frame, declared once.** The kinetic operator of this article is built from four multipliers of the axis-free frame: the right multiplication by $\vec e_x$, and, for each spatial direction, the left multiplication by the unit of that direction followed by the right multiplication by $\vec e_y$. Written as actions on an element,
 
 $$
-c_0:\tilde{Ξ}\longmapsto\tilde{Ξ}\,\vec e_x,\qquad
-c_{\imath}:\tilde{Ξ}\longmapsto\vec e_{\imath}\,\tilde{Ξ}\,\vec e_y,\quad k=x,y,z .
+\digamma_{\mathrm{frm},0}:\tilde{Ξ}\longmapsto\tilde{Ξ}\,\vec e_x,\qquad
+\digamma_{\mathrm{frm},\imath}:\tilde{Ξ}\longmapsto\vec e_{\imath}\,\tilde{Ξ}\,\vec e_y,\quad \imath=x,y,z .
 $$
 
 The four are real: the coefficient conjugation fixes each of them, because it fixes the invertibles and negates only $i$, and none of the four carries an $i$. Two squares and six anticommutators are all that is used below,
 
 $$
-c_0^{2}=-1,\qquad c_{\imath}^{2}=+1,\qquad \{c_{\imath},c_{\jmath}\}=0\quad(\imath\neq\jmath),
+\digamma_{\mathrm{frm},0}^{2}=-1,\qquad \digamma_{\mathrm{frm},\imath}^{2}=+1,\qquad \{\digamma_{\mathrm{frm},\imath},\digamma_{\mathrm{frm},\jmath}\}=0\quad(\imath\neq\jmath),
 $$
 
-and they are read at once: $c_0^{2}$ is $\vec e_x^{2}=-1$, $c_{\imath}^{2}$ is $\vec e_{\imath}^{2}\vec e_y^{2}=(-1)(-1)=+1$, and a pair anticommutes because one quaternion unit passes the other and $\vec e_y$ passes $\vec e_y$.
+and they are read at once: $\digamma_{\mathrm{frm},0}^{2}$ is $\vec e_x^{2}=-1$, $\digamma_{\mathrm{frm},\imath}^{2}$ is $\vec e_{\imath}^{2}\vec e_y^{2}=(-1)(-1)=+1$, and a pair anticommutes because one quaternion unit passes the other and $\vec e_y$ passes $\vec e_y$.
 
 **The operator.** With $x_0=r'_t$ and $x_{\imath}$ the three spatial coordinates, and with $Q_t=i q'_t$, $Q_{\imath}=q_{\imath}$ the material reading of the four coordinates,
 
 $$
-D=\sum_{\imath} \varepsilon_{\imath}\, c_{\imath}\,\frac{\partial}{\partial x_{\imath}},\qquad
+D=\sum_{\imath} \varepsilon_{\imath}\, \digamma_{\mathrm{frm},\imath}\,\frac{\partial}{\partial x_{\imath}},\qquad
 \varepsilon=(1,-1,-1,-1),\qquad
 D^{2}=\Box_\Phi=\sum_{\imath}\frac{\partial^{2}}{\partial R_{\imath}^{2}}=-\frac{\partial^{2}}{\partial {r'_{t}}^{2}}+\Delta_\Phi .
 $$
 
-The sign vector is the one that makes the square the d'Alembertian: the time direction enters with $c_0^{2}=-1$ and the three space directions with $c_{\imath}^{2}=+1$. The minus on the time term of $\Box_\Phi$ is the square of the $i$ in $Q_t=i q'_t$: the derivative is taken with respect to a coefficient that is imaginary, and $i^{2}=-1$ is the whole of the sign. The operator carries no $i$; the $i$ of a plane wave comes from the wave and not from the frame.
+The sign vector is the one that makes the square the d'Alembertian: the time direction enters with $\digamma_{\mathrm{frm},0}^{2}=-1$ and the three space directions with $\digamma_{\mathrm{frm},\imath}^{2}=+1$. The minus on the time term of $\Box_\Phi$ is the square of the $i$ in $Q_t=i q'_t$: the derivative is taken with respect to a coefficient that is imaginary, and $i^{2}=-1$ is the whole of the sign. The operator carries no $i$; the $i$ of a plane wave comes from the wave and not from the frame.
 
 **The conjugation.** The charge conjugation of this article is
 
@@ -116,7 +116,7 @@ because every coefficient of $D$ is real and the central $i$ passes through the 
 **What the conjugation reverses.** The operator is real, and its symbol at fixed momentum is not. On a plane wave $\exp(-i\theta_{\mathrm{pwp}})$ the operator acts as the multiplier
 
 $$
-D_p=-i\sum_{\imath}\varepsilon_{\imath}\,p_{\imath}\,c_{\imath} ,
+D_p=-i\sum_{\imath}\varepsilon_{\imath}\,p_{\imath}\,\digamma_{\mathrm{frm},\imath} ,
 $$
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
@@ -195,9 +195,9 @@ The two combine, and the second is what makes the commuting case the mirror of t
 
 | Bilinear | Parity under the conjugation | Anticommuting self-conjugate field | Commuting element of the same fixed space |
 |---|---|---|---|
-| scalar pairing, built from $c_0$ | even | nonzero: the mass term is permitted | zero |
-| vector current, built from $c_{\imath}$ | odd | zero for every $\mu$ | nonzero |
-| axial current, built from $c_{\imath}$ and $\xi$ | even | nonzero | zero |
+| scalar pairing, built from $\digamma_{\mathrm{frm},0}$ | even | nonzero: the mass term is permitted | zero |
+| vector current, built from $\digamma_{\mathrm{frm},\imath}$ | odd | zero for every $\mu$ | nonzero |
+| axial current, built from $\digamma_{\mathrm{frm},\imath}$ and $\xi$ | even | nonzero | zero |
 
 The vanishing of the vector current is the statement that a self-conjugate field carries no fermion number. The two surviving bilinears are what such a field can couple to: the scalar, which is the mass, and the axial current, which is the spin density. The mass of a Majorana field is exactly the pairing of the field with its own conjugate, and the barrier that forbids it for a Weyl field does not exist here.
 
@@ -361,8 +361,8 @@ The left-handedness of the neutrino is empirical, and the mass values and mixing
 | $\mathbb{B}_{C} = \mathrm{span}_{\mathbb{R}}\{e_t, ie_t\}$ | Complex scalar subspace; the centre |
 | ${}^{\natural},\ \bar{\cdot},\ {}^{*}=({}^{\natural})^{\,*}$ | Quaternion, complex and Hermitian conjugations |
 | $Q^{\flat}=-Q^{*}$ | Algebra's real structure; fixed space $\mathbb{B}_{\Phi}$ |
-| $c_0:\tilde{Ξ}\mapsto\tilde{Ξ}\vec e_x$; $c_{\imath}:\tilde{Ξ}\mapsto\vec e_{\imath}\tilde{Ξ}\vec e_y$ | The four real multipliers of the frame; $c_0^2=-1$, $c_{\imath}^2=+1$, pairwise anticommuting |
-| $D=\sum_{\imath}\varepsilon_{\imath} c_{\imath}\partial/\partial x_{\imath}$ | Kinetic operator; $D^2=\Box_\Phi$; $D_p=-i\sum_{\imath}\varepsilon_{\imath} p_{\imath} c_{\imath}$ |
+| $\digamma_{\mathrm{frm},0}:\tilde{Ξ}\mapsto\tilde{Ξ}\vec e_x$; $\digamma_{\mathrm{frm},\imath}:\tilde{Ξ}\mapsto\vec e_{\imath}\tilde{Ξ}\vec e_y$ | The four real multipliers of the frame; $\digamma_{\mathrm{frm},0}^2=-1$, $\digamma_{\mathrm{frm},\imath}^2=+1$, pairwise anticommuting |
+| $D=\sum_{\imath}\varepsilon_{\imath} \digamma_{\mathrm{frm},\imath}\partial/\partial x_{\imath}$ | Kinetic operator; $D^2=\Box_\Phi$; $D_p=-i\sum_{\imath}\varepsilon_{\imath} p_{\imath} \digamma_{\mathrm{frm},\imath}$ |
 | $\Box_\Phi=-\partial^2/\partial {r'_{t}}^2+\Delta_\Phi$ | d'Alembertian; $\Delta_\Phi$ is the material Laplacian |
 | $\varepsilon=(1,-1,-1,-1)$ | Sign vector of the frame |
 | $\mathcal{C}:\tilde{Ξ}\mapsto i\bar{\tilde{Ξ}}$ | Charge conjugation; $\mathcal{C}^2=1$, $\xi\mathcal{C}=-\mathcal{C}\xi$, $\mathcal{C}D=D\mathcal{C}$ |

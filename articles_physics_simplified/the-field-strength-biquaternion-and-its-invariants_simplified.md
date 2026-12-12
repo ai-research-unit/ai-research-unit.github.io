@@ -5,7 +5,7 @@
 
 **Claim.** The field strength is the pure-vector biquaternion $\tilde F=i\vec E-c\vec B$, and its biquaternion norm is a single complex scalar whose real and imaginary parts are the two classical invariants $I_1=\vec E^2-c^2\vec B^2$ and $I_2=\vec E\cdot\vec B$ — so the field's own object is two numbers, while $\vec E$ and $\vec B$ separately are frame-dependent readings.
 
-**Symbols:** $\tilde F=\sum_{\imath} F_{\imath}\vec e_{\imath}$ with $F_{\imath}=iE_{\imath}-cB_{\imath}$; $\vec E$ the electric field, $\vec B=\mu\vec H$ the magnetic induction; $\epsilon$, $\mu$ the permittivity and permeability with $c=1/\sqrt{\epsilon\mu}$ and $Z=\sqrt{\mu/\epsilon}=c\mu$; $\langle\tilde Q\rangle_\natural=\operatorname{Sc}(\tilde Q\tilde Q^\natural)$ the biquaternion norm; $^{\natural}$ the quaternion conjugate; $\vec N=\vec E+ic\vec B$ the Riemann–Silberstein vector; $\star$ the Hodge dual with $\star^2=-1$; $\theta_{\mathrm{dua}}$ the duality angle; $\sigma$, $\omega$ the flow's rates.
+**Symbols:** $\tilde F=\sum_{\imath} F_{\imath}\vec e_{\imath}$ with $F_{\imath}=iE_{\imath}-cB_{\imath}$; $\vec E$ the electric field, $\vec B=\mu\vec H$ the magnetic induction; $\epsilon$, $\mu$ the permittivity and permeability with $c=1/\sqrt{\epsilon\mu}=1/n$, a dimensionless ratio, one in vacuum and $2/3$ at $n=3/2$; and $Z=\sqrt{\mu/\epsilon}=c\mu$; $\langle\tilde Q\rangle_\natural=\operatorname{Sc}(\tilde Q\tilde Q^\natural)$ the biquaternion norm; $^{\natural}$ the quaternion conjugate; $\vec N=\vec E+ic\vec B$ the Riemann–Silberstein vector; $\star$ the Hodge dual with $\star^2=-1$; $\theta_{\mathrm{dua}}$ the duality angle; $\sigma$, $\omega$ the flow's rates.
 
 ## The Load-Bearing Ideas
 

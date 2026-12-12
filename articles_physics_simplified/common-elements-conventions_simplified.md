@@ -45,7 +45,7 @@ A glyph whose element lies in a sector carries the sector as the first element o
 | $\tilde J_\Phi$ | four-current | $\mathrm{Q}\,\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $ic\rho e_t+\vec J=\rho_0\tilde V_\Phi$; Maxwell as $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$, $Z=\sqrt{\mu/\epsilon}$ |
 | $\tilde A_\Phi$ | four-potential | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $\mathbb{B}_\Phi$: $ia'_te_t+\vec A$, modulo $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\chi$ |
 | $\tilde\Sigma_\Psi$ | energy–momentum biquaternion | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-2}$ | $\mathbb{B}_\Psi$: $we_t+\frac{i}{c}\vec S_{\mathrm P}$, $w=\tfrac12(\epsilon\vec E^{2}+\mu\vec H^{2})$, $\vec S_{\mathrm P}=\vec E\times\vec H$ |
-| $\tilde F$ | field strength | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$ | $\mathbb{B}_V$: $i\vec E-c\vec B$, scalar part zero |
+| $\tilde F$ | field strength | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$ | $\mathbb{B}_V$: $i\vec E-c\vec B$ with $c=1/n$ the medium ratio, one in vacuum; scalar part zero |
 | $\tilde{Ξ}$ | generic field, Dirac field | none fixed | $\mathbb{B}$: $\tilde{Ξ}_L+\tilde{Ξ}_R$ |
 | $\tilde E_{\Phi,\imath}$ | frame field, tetrad | that of $g_{\imath\jmath}$ | $\mathbb{B}_\Phi$: $\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}=g_{\imath\jmath}$ |
 | $\tilde{Ϛ}_\Psi$ | state element | $1$ | $\mathbb{B}_\Psi$: $\tfrac12(e_t+i\vec s_\Psi)$, $\lvert\vec s_\Psi\rvert\le1$, pure at $=1$, $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$ |

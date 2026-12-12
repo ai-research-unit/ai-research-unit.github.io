@@ -60,7 +60,7 @@ $$
 
 with $B_{\mathrm{right}}(\theta_{\mathrm{rap}},\vec u)=B(\theta_{\mathrm{rap}},\vec u)$ the boost factor of the word used here.
 
-The material coordinate is $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$. Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ its vacuum value. The reduction formula is $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$.
+The material coordinate is $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$. Throughout the Original Planck Units are in force with $h=c_0=1$ and no speed of light is printed. The reduction formula is $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$.
 
 ## The Manifold of the Covering Group
 
@@ -256,19 +256,19 @@ $$
 
 This is the equal-rapidity form of the standard composition law; the general case of unequal rapidities is obtained by the same polar decomposition with two different rapidities.
 
-**Derivation.** Take the first boost along $\vec e_z$ and the second along $\vec u_2 = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$, so that the plane is spanned by $\vec e_x$ and $\vec e_z$ and the normal is $\vec e_y$. Writing $c = \cosh(\theta_{\mathrm{rap}}/2)$, $s = \sinh(\theta_{\mathrm{rap}}/2)$, the product has the expansion
+**Derivation.** Take the first boost along $\vec e_z$ and the second along $\vec u_2 = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$, so that the plane is spanned by $\vec e_x$ and $\vec e_z$ and the normal is $\vec e_y$. With the half-rapidity factors written out, the product has the expansion
 
 $$
-B_1B_2 = \left(c + is\,\vec e_z\right)\left(c + is\left(\sin\theta\,\vec e_x + \cos\theta\,\vec e_z\right)\right).
+B_1B_2 = \left(\cosh\tfrac{\theta_{\mathrm{rap}}}{2} + i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\,\vec e_z\right)\left(\cosh\tfrac{\theta_{\mathrm{rap}}}{2} + i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\left(\sin\theta\,\vec e_x + \cos\theta\,\vec e_z\right)\right).
 $$
 
 Using $\vec e_z \vec e_x = \vec e_y$ and $\vec e_z^2 = -e_t$, the product is
 
 $$
-B_1B_2 = \left(c^2 + s^2\cos\theta\right)
-+ i\,sc\sin\theta\,\vec e_x
-- s^2\sin\theta\,\vec e_y
-+ i\,sc\left(1+\cos\theta\right)\vec e_z .
+B_1B_2 = \left(\cosh^{2}\tfrac{\theta_{\mathrm{rap}}}{2} + \sinh^{2}\tfrac{\theta_{\mathrm{rap}}}{2}\cos\theta\right)
++ i\,\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\theta\,\vec e_x
+- \sinh^{2}\tfrac{\theta_{\mathrm{rap}}}{2}\sin\theta\,\vec e_y
++ i\,\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\left(1+\cos\theta\right)\vec e_z .
 $$
 
 The rotation part of this product is a rotation about $\vec e_y$, the normal to the plane, so write $\tilde u_{\mathrm r} = \cos\frac{\theta_{\mathrm{wgn}}}{2} + \sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r2}$ with $\vec u_{\mathrm r2} = \pm \vec e_y$. The configuration is symmetric under the reflection that fixes the $\vec e_x$–$\vec e_z$ plane and reverses $\vec e_y$, so the right polar boost carries no $\vec e_y$ component and $\tilde u_{\mathrm r}$ lies along $e_t$ and $\vec e_y$; the numerical polar decomposition below confirms both. Writing $B_{\mathrm{eff}} = B_{\mathrm{right}}(\theta_{\mathrm{rap},\mathrm{eff}},\vec u_{\mathrm{eff}}) = \cosh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2} + i\sinh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2}\vec u_{\mathrm{eff}}$ with $\vec u_{\mathrm{eff}}$ in the $\vec e_x$–$\vec e_z$ plane, and writing $M_{\imath}$ for the coefficient of $\vec e_{\imath}$ in a biquaternion $M$, the scalar and $\vec e_y$ components of $L = \tilde u_{\mathrm r} B_{\mathrm{eff}}$ are therefore
@@ -279,13 +279,13 @@ $$
 L_2 = \cosh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2}\,(\tilde u_{\mathrm r})_2 ,
 $$
 
-because the vector parts of $\tilde u_{\mathrm r}$ (along $\vec e_y$) and of $B_{\mathrm{eff}}$ (in the $\vec e_x$–$\vec e_z$ plane) are orthogonal, and because the product of $\vec e_y$ with the $\vec e_x$–$\vec e_z$ part of $B_{\mathrm{eff}}$ lies in the $\vec e_x$–$\vec e_z$ plane. Comparing with the expansion above, whose scalar part is $c^2+s^2\cos\theta$ and whose $\vec e_y$ coefficient is $-s^2\sin\theta$, the common factor $\cosh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2}$ cancels in the ratio and
+because the vector parts of $\tilde u_{\mathrm r}$ (along $\vec e_y$) and of $B_{\mathrm{eff}}$ (in the $\vec e_x$–$\vec e_z$ plane) are orthogonal, and because the product of $\vec e_y$ with the $\vec e_x$–$\vec e_z$ part of $B_{\mathrm{eff}}$ lies in the $\vec e_x$–$\vec e_z$ plane. Comparing with the expansion above, whose scalar part is $\cosh^{2}\frac{\theta_{\mathrm{rap}}}{2}+\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\cos\theta$ and whose $\vec e_y$ coefficient is $-\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\sin\theta$, the common factor $\cosh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2}$ cancels in the ratio and
 
 $$
-\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{s^2\sin\theta}{c^2 + s^2\cos\theta},
+\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\sin\theta}{\cosh^{2}\frac{\theta_{\mathrm{rap}}}{2} + \sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\cos\theta},
 $$
 
-which is the displayed formula in terms of $c = \cosh(\theta_{\mathrm{rap}}/2)$ and $s = \sinh(\theta_{\mathrm{rap}}/2)$. The verification below confirms it numerically.
+which is the displayed formula in terms of the half-rapidity hyperbolic functions. The verification below confirms it numerically.
 
 **Limits.** The formula has two instructive limits. For small rapidity, $\sinh(\theta_{\mathrm{rap}}/2)\approx\theta_{\mathrm{rap}}/2$ and $\cosh(\theta_{\mathrm{rap}}/2)\approx1$, so
 
@@ -399,7 +399,6 @@ with $\theta_{\mathrm{wgn}}\approx\tfrac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\the
 | $SO(3)\to SO^+(1,3)\to\mathbb{H}^3$ | Fibration; topology carried by the rotation fiber |
 | $\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2(\theta_{\mathrm{rap}}/2)\sin\theta}{\cosh^2(\theta_{\mathrm{rap}}/2)+\sinh^2(\theta_{\mathrm{rap}}/2)\cos\theta}$ | Wigner angle for two equal-rapidity boosts |
 | $\theta_{\mathrm{wgn}}\to\frac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\theta$ ($\theta_{\mathrm{rap}}\ll1$), $\theta_{\mathrm{wgn}}\to\theta$ ($\theta_{\mathrm{rap}}\to\infty$) | Small- and large-rapidity limits |
-| $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
 
 ## Further Reading
 

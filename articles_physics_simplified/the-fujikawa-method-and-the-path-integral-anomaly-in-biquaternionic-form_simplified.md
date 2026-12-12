@@ -55,7 +55,7 @@ $$
 A(x)=-\frac{\varkappa^2}{16\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=-\frac{\varkappa^2}{2\pi^2}\vec E\cdot\vec B=-\frac{\varkappa^2}{2\pi^2}I_2 ,
 $$
 
-a constant times the framework's second invariant of $\tilde{F}=i\vec E-c\vec B$.
+a constant times the framework's second invariant of $\tilde{F}=i\vec E-\vec B$.
 
 Where $1/16\pi^2$ comes from: the free coincidence kernel is $\langle r_x|e^{-\partial^2/M^2}|r_x\rangle=\int d^4p_E\,e^{-4\pi^{2}p_E^{2}/M^{2}}=\frac{M^4}{16\pi^2}$, and with $\frac{1}{2!M^4}$ for the two insertions the two combine to $\tfrac12\cdot M^{-4}\cdot M^4/16\pi^2=1/32\pi^2$; two insertions bring four units, whose trace in the standard four-component module is the four-index contraction, with $V^2$ carrying $(-\frac{i\varkappa}{2})^2=-\frac{\varkappa^2}{4}$.
 

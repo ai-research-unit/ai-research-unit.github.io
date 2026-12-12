@@ -45,7 +45,7 @@ $$
 
 and the corresponding Riemann invariants are constant along the two families of characteristics. A simple wave is a solution in which one invariant is uniform, and its characteristics are straight lines.
 
-The linear wave equation's characteristics are the same two speeds in one case only. A linear wave equation has characteristics $\mathrm{d}x/\mathrm{d}t'=\pm c_0$ with $c_0$ constant, which is the linearisation about a state at rest with constant sound speed. So the linear equation is the characteristics' *linearised* form, not their exact form. The distinction matters because a Riemann invariant is constant along a characteristic, and the constancy is what makes the exact solution nonlinear: two characteristics of the same family carry different invariants and therefore move at different speeds.
+The linear wave equation's characteristics are the same two speeds in one case only. A linear wave equation has characteristics $\mathrm{d}x/\mathrm{d}t'=\pm \digamma_{\mathrm{spd}}$ with $\digamma_{\mathrm{spd}}$ constant, which is the linearisation about a state at rest with constant sound speed. So the linear equation is the characteristics' *linearised* form, not their exact form. The distinction matters because a Riemann invariant is constant along a characteristic, and the constancy is what makes the exact solution nonlinear: two characteristics of the same family carry different invariants and therefore move at different speeds.
 
 That is the mechanism by which a smooth solution breaks. If the speed of a point depends on the value carried there, a profile with a decreasing speed steepens, and the steepening is the gradient catastrophe of the next section. A linear equation has no such mechanism, because its characteristic speeds are the same everywhere.
 
@@ -102,9 +102,9 @@ The linearisation smooths the catastrophe instead of removing the nonlinearity's
 Adding dispersion instead of viscosity gives the Korteweg–de Vries equation. In the weakly nonlinear long-wave limit of a shallow layer of depth $H_0$, the surface elevation obeys
 
 $$
-\partial_{t'}\digamma_{\mathrm{elv}}+c_0\,\partial_x\digamma_{\mathrm{elv}}+\tfrac32\frac{c_0}{H_0}\digamma_{\mathrm{elv}}\,\partial_x\digamma_{\mathrm{elv}}+\tfrac16c_0H_0^{2}\,\partial_{xxx}\digamma_{\mathrm{elv}}=0,
+\partial_{t'}\digamma_{\mathrm{elv}}+\digamma_{\mathrm{spd}}\,\partial_x\digamma_{\mathrm{elv}}+\tfrac32\frac{\digamma_{\mathrm{spd}}}{H_0}\digamma_{\mathrm{elv}}\,\partial_x\digamma_{\mathrm{elv}}+\tfrac16\digamma_{\mathrm{spd}}H_0^{2}\,\partial_{xxx}\digamma_{\mathrm{elv}}=0,
 \qquad
-c_0=\sqrt{g_{\mathrm{gr}}H_0},
+\digamma_{\mathrm{spd}}=\sqrt{g_{\mathrm{gr}}H_0},
 $$
 
 with $g_{\mathrm{gr}}$ the gravitational acceleration. Rescaling puts it in the standard form
@@ -179,7 +179,7 @@ The two linear objects of the article are a diffusion equation and a scattering 
 | $\xi_{\mathrm{pot}}$ | Potential with $u=\partial_x\xi_{\mathrm{pot}}$; Hopf–Lax function |
 | $Ξ_{\mathrm{wfn}}$ | Hopf–Cole potential |
 | $\digamma_{\mathrm{kin}}$ | Kinematic viscosity |
-| $c_0=\sqrt{g_{\mathrm{gr}}H_0}$ | Long-wave speed of the shallow layer |
+| $\digamma_{\mathrm{spd}}=\sqrt{g_{\mathrm{gr}}H_0}$ | Long-wave speed of the shallow layer |
 | $H_0$ | Rest depth of the layer |
 | $g_{\mathrm{gr}}$ | Gravitational acceleration |
 | $u_0$ | Amplitude of the KdV soliton; speed $2u_0$ |

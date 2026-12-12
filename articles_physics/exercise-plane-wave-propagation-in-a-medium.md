@@ -9,7 +9,7 @@ This is an exercise in the electromagnetism series. It applies the conventions o
 
 **What is assumed.** The algebra, the sectors, the conjugations, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Operator and Calculus Conventions* and *Frame and Metric Conventions*, and none is restated here. The field-strength biquaternion $\tilde{F} = i\,\vec E - c\,\vec B = i\,\vec E - Z\,\vec H$ (a pure vector), the four-current $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$, whose scaled source is $Z\,\tilde J_{\Phi} = \frac{i\rho}{\epsilon}e_t + Z\,\vec J$, the Maxwell equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$, the potential $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$, and the medium speed and impedance
 $$
-c = \frac{1}{\sqrt{\epsilon\mu}}, \qquad Z = \sqrt{\frac{\mu}{\epsilon}}, \qquad c_0 = 1, \qquad n(\omega) = \frac{1}{c(\omega)};
+c = \frac{1}{\sqrt{\epsilon\mu}}, \qquad Z = \sqrt{\frac{\mu}{\epsilon}}, \qquad n(\omega) = \frac{1}{c(\omega)};
 $$
 the constitutive relations $\vec D = \epsilon\vec E$ and $\vec B = \mu\vec H$, so that $\vec H = \vec B/\mu$; the Riemann–Silberstein combination $\tilde{F} = i\,\vec N$ with $\vec N = \vec E + ic\vec B$; the energy density $W = \frac{1}{2}(\epsilon\,\vec E^2 + \mu\,\vec H^2)$, the Poynting vector $\vec S = \vec E\times\vec H$, and the halved Hermitian form
 $$

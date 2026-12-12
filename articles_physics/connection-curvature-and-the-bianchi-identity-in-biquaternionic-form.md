@@ -254,7 +254,7 @@ Nor is a single family enough on its own. The strongest evidence is an *independ
 
 The minimal coupling article left open "the sense in which a single biquaternion equation carries" the Bianchi identity, and the covariant-derivative article recorded the negative result that the one-line equation $\tilde\nabla_\Phi\tilde{F}=0$ is the full source-free Maxwell system and not the Bianchi identity. That negative result is confirmed here by recomputation, and the reason is visible.
 
-For the abelian field-strength biquaternion $\tilde{F} = i\vec E - c\vec B = \vec F = \sum_{\imath\in\{x,y,z\}} F_{\imath} \vec e_{\imath}$, direct computation with the quaternion product gives the exact identities
+For the abelian field-strength biquaternion $\tilde{F} = i\vec E - \vec B = \vec F = \sum_{\imath\in\{x,y,z\}} F_{\imath} \vec e_{\imath}$, direct computation with the quaternion product gives the exact identities
 
 $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{F}
@@ -335,11 +335,10 @@ Two things are left visible. First, a **scope limitation**: the curvature is a c
 | $D_{k} F_{\imath\jmath} + D_{\imath} F_{\jmath k} + D_{\jmath} F_{k\imath}=0$ | Bianchi identity, three distinct indices, cyclic order as shown |
 | $D_{[k}F_{\imath\jmath]}=0$ | The same identity as the antisymmetric part of $DF$ |
 | $\sum_{k,\imath,\jmath,\rho}\varepsilon_{k}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\rho}\varepsilon_{k\imath\jmath\rho}D_{k} F_{\imath\jmath}=0$ | Contracted form, one equation for each $\rho$ |
-| $\tilde{F}=i\vec E-c\vec B$ | Abelian field-strength biquaternion, $\vec F=\sum_{\imath\in\{x,y,z\}} F_{\imath}\vec e_{\imath}$ |
+| $\tilde{F}=i\vec E-\vec B$ | Abelian field-strength biquaternion, $\vec F=\sum_{\imath\in\{x,y,z\}} F_{\imath}\vec e_{\imath}$ |
 | $\mathrm{div}(\vec F),\ \mathrm{curl}\,\vec F$ | Three-dimensional operators on the coefficient triple |
 | $-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\,\mathrm{Tr}(F_{\imath\jmath}F_{\imath\jmath})$ | Invariant Yang–Mills density (matrix trace) |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Inherited plain trace reading (distinct from the matrix trace) |
-| $c=1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
 
 ## Further Reading
 

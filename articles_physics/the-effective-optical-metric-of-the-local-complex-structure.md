@@ -15,7 +15,7 @@ That construction is announced as a **metric**, and the word invites a specific 
 
 This article takes up that separate question. The result is short and sharp: **in a static medium the framework's local metric is exactly the optical metric**, to machine precision and with no extra assumption, and the two independent boundaries — motion and anisotropy — show exactly where the framework's single scalar $c$ runs out. A third boundary is more interesting than either: when $\epsilon\mu$ changes sign the interval changes its sign pattern, from one minus on the time to none, and that change is the Wick rotation of the local structure.
 
-Throughout, the algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, and central $i$. The material sector is $\mathbb{B}_{\Phi}$ with $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and norm $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}=\sum_{\imath} Q_{\imath}^2$. The framework's local metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ on the four $Q_{\imath}$, and its interval is $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, whose one minus is the square of the $i$ in $Q_t=i q'_t$. Read in the time coordinate $t'$, with $r'_t=c\,t'$, it is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$. The medium speed is $c=1/\sqrt{\epsilon\mu}$, the vacuum speed $c_0=1$, and the refractive index $n=c_0/c$.
+Throughout, the algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, and central $i$. The material sector is $\mathbb{B}_{\Phi}$ with $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and norm $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}=\sum_{\imath} Q_{\imath}^2$. The framework's local metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ on the four $Q_{\imath}$, and its interval is $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, whose one minus is the square of the $i$ in $Q_t=i q'_t$. Read in the time coordinate $t'$, with $r'_t=c\,t'$, it is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$. The medium speed is $c=1/\sqrt{\epsilon\mu}$, the vacuum speed one, and the refractive index $n=1/c$.
 
 ## The Optical Metric of a Medium
 
@@ -27,7 +27,7 @@ g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+\left(1-\frac{1}{n^2}\right)v_
 \qquad
 \sum_{\imath} v_{\imath} v_{\imath}=-1 .
 $$
-Here $\delta_{\imath\jmath}=(1,1,1,1)$ is the unit metric on the four $Q_{\imath}$, and the metric is a quadratic form in those, $\sum_{\imath,\jmath}g_{\mathrm J,\imath\jmath}Q_{\imath} Q_{\jmath}$; the intervals are written below in the real coordinates $(r'_t,r_x,r_y,r_z)$, with $Q_t=i q'_t$ and $c=c_0=1$ in this section. The light rays of the medium are the null geodesics of $g_{\mathrm{J}}$, and the medium's index and velocity are read off from the geometry. The two features that matter here are the **conformal factor** attached to the velocity direction and the **off-diagonal drag terms** produced when $v_i\neq0$.
+Here $\delta_{\imath\jmath}=(1,1,1,1)$ is the unit metric on the four $Q_{\imath}$, and the metric is a quadratic form in those, $\sum_{\imath,\jmath}g_{\mathrm J,\imath\jmath}Q_{\imath} Q_{\jmath}$; the intervals are written below in the real coordinates $(r'_t,r_x,r_y,r_z)$, with $Q_t=i q'_t$ and $c=1$ in this section. The light rays of the medium are the null geodesics of $g_{\mathrm{J}}$, and the medium's index and velocity are read off from the geometry. The two features that matter here are the **conformal factor** attached to the velocity direction and the **off-diagonal drag terms** produced when $v_i\neq0$.
 
 ### The static case
 
@@ -35,7 +35,7 @@ For a medium at rest, $v_{\imath}=(i,0,0,0)$ and $v_tv_t=-1$, so the interval of
 $$
 -\frac{1}{n^2}\,d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2 .
 $$
-In units $c_0=1$, its null cone is
+In vacuum units the null cone is
 $$
 -\frac{d{r'_{t}}^2}{n^2}+dr_x^2+dr_y^2+dr_z^2=0
 \;\Longleftrightarrow\;
@@ -47,27 +47,27 @@ so the coordinate speed of light in the medium is $1/n$: the optical metric repr
 
 ### The exact agreement
 
-The interval of the framework's metric is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$ and $t'=r'_t/c$, and the interval of the static Gordon metric is $-\frac{c_0^2}{n^2}d{t'}^2+dr_x^2+dr_y^2+dr_z^2$. With the index $n=c_0/c$, so $c_0^2/n^2=c^2$, the two intervals are
+The interval of the framework's metric is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$ and $t'=r'_t/c$, and the interval of the static Gordon metric is $-\frac{1}{n^2}d{t'}^2+dr_x^2+dr_y^2+dr_z^2$. With the index $n=1/c$, so $1/n^2=c^2$, the two intervals are
 $$
-\boxed{\;-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2=-\frac{c_0^2}{n^2}\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2\;}.
+\boxed{\;-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2=-\frac{1}{n^2}\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2\;}.
 $$
 
 The two metrics are not merely similar or conformally related; in the time coordinate they are **the same quadratic form**, and the agreement was checked numerically for $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better. The identification of the framework's scale with the index is exact:
 $$
-\boxed{\;n=\frac{c_0}{c}=\frac{1}{c}\;}\qquad(c_0=1),\qquad c=\frac{1}{n}.
+\boxed{\;n=\frac{1}{c}\;},\qquad c=\frac{1}{n}.
 $$
 
-The reason is structural and not a coincidence. Gordon's conformal factor in the static case is $1/n^2=1/(\epsilon\mu)$ in vacuum units, and the framework's coefficient in the $d{t'}^2$ slot is $c^2=1/(\epsilon\mu)$; the two expressions are the same, so they coincide once $n$ is identified with $c_0/c$. The framework's algebra supplies the sign — the minus is $(i)^2$ — and the medium supplies the magnitude through the conversion, which is exactly the division of labour that *The Local Complex Structure and the Speed of Light* states. In the length coordinate the framework's form carries no coefficient at all, $-d{r'_{t}}^2+d\vec r^2$, and the medium is invisible in it; the correspondence is one of geometry, read in the time coordinate, and not of one shared coordinate.
+The reason is structural and not a coincidence. Gordon's conformal factor in the static case is $1/n^2=1/(\epsilon\mu)$ in vacuum units, and the framework's coefficient in the $d{t'}^2$ slot is $c^2=1/(\epsilon\mu)$; the two expressions are the same, so they coincide once $n$ is identified with $1/c$. The framework's algebra supplies the sign — the minus is $(i)^2$ — and the medium supplies the magnitude through the conversion, which is exactly the division of labour that *The Local Complex Structure and the Speed of Light* states. In the length coordinate the framework's form carries no coefficient at all, $-d{r'_{t}}^2+d\vec r^2$, and the medium is invisible in it; the correspondence is one of geometry, read in the time coordinate, and not of one shared coordinate.
 
 ### The null cone
 
-The null cone of the framework's form is the zero-divisor cone of the algebra at the point (*Four-Vectors and the Interval*). In the length coordinate that cone is the fixed $45^\circ$ cone, $\lvert d\vec r/dr'_t\rvert=1$, and it carries no $c$: it is the cone of the algebra at every point of every medium. Read in the time coordinate it has aperture $c$. The null cone of the optical metric has aperture $1/n$ in vacuum units. The two apertures are one number, $c=c_0/n$, which is the statement that the time-coordinate reading of the algebraic cone and the optical cone are one cone. For $n=1.50$ and $c_0=1$ the aperture is $0.666667$ on both sides.
+The null cone of the framework's form is the zero-divisor cone of the algebra at the point (*Four-Vectors and the Interval*). In the length coordinate that cone is the fixed $45^\circ$ cone, $\lvert d\vec r/dr'_t\rvert=1$, and it carries no $c$: it is the cone of the algebra at every point of every medium. Read in the time coordinate it has aperture $c$. The null cone of the optical metric has aperture $1/n$ in vacuum units. The two apertures are one number, $c=1/n$, which is the statement that the time-coordinate reading of the algebraic cone and the optical cone are one cone. For $n=1.50$ the aperture is $0.666667$ on both sides.
 
 ## Three Boundaries
 
 ### The moving medium and the drag that the algebra does not supply
 
-Gordon's metric for a moving medium has off-diagonal terms. For a medium of index $n=1.5$ moving at $v=0.3\,c_0$ the computed off-diagonal entries are
+Gordon's metric for a moving medium has off-diagonal terms. For a medium of index $n=1.5$ moving at $v=0.3$ the computed off-diagonal entries are
 $$
 g_{\mathrm{J},ti}=(-0.183150,\,0,\,0)\qquad(i=x,y,z),
 $$
@@ -115,12 +115,12 @@ Read further, the conformal factor is a **dilaton** shape: the scene at each poi
 1. **The interval.** $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=i^2d{r'_t}^2+d\vec r^2=-d{r'_t}^2+d\vec r^2$: one minus among four terms, inertia $(3,1)$.
 2. **The rest metric.** At $v_{\imath}=(i,0,0,0)$ with $v_{\imath} v_{\imath}=-1$, $g_{\mathrm{J},tt}=1+(1-1/n^2)(-1)=1/n^2$, so the Gordon interval is $-(1/n^2)d{r'_t}^2+d\vec r^2$.
 3. **The cone.** $-(d{r'_t}^2/n^2)+d\vec r^2=0$ gives $|d\vec r/dr'_t|=1/n=c$, the medium's coordinate light speed.
-4. **The agreement.** With $n=c_0/c$, $c_0^2/n^2=c^2$; the framework's interval and Gordon's are the same quadratic form at $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better.
+4. **The agreement.** With $n=1/c$, $1/n^2=c^2$; the framework's interval and Gordon's are the same quadratic form at $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better.
 5. **The scale identity.** $n=1/c$, equivalently $c=1/n$: the algebra's single scale is the index.
 6. **The structural equality.** Gordon's static conformal factor $1/n^2=1/(\epsilon\mu)$ equals the framework's $dt'^2$ coefficient $c^2=1/(\epsilon\mu)$, which is why the agreement needs no extra assumption.
 7. **The length-coordinate form.** In $r'_t$ the interval is $-d{r'_t}^2+d\vec r^2$, with coefficient $1$ and no $c$; the medium appears only in the conversion $t'=r'_t/c$.
 8. **The aperture.** For $n=1.50$, $c=1/n=0.666667$ on the algebraic cone and on the optical cone alike.
-9. **The drag entry.** For $n=1.5$ and $v=0.3c_0$, $1-1/n^2=0.555556$ and $\cosh^{2}\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}}=1.0989\times0.3=0.329670$, so $(1-1/n^2)\gamma^2v=0.183150$; the imaginary $v_t=i\gamma$ together with $Q_t=i q_t$ makes the interval coefficient $-0.183150$, the printed entry, while the framework's cross term is $0$ identically.
+9. **The drag entry.** For $n=1.5$ and $v=0.3$, $1-1/n^2=0.555556$ and $\cosh^{2}\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}}=1.0989\times0.3=0.329670$, so $(1-1/n^2)\gamma^2v=0.183150$; the imaginary $v_t=i\gamma$ together with $Q_t=i q_t$ makes the interval coefficient $-0.183150$, the printed entry, while the framework's cross term is $0$ identically.
 10. **The sign pattern.** $\epsilon\mu>0$ gives $c^2>0$, one minus and inertia $(3,1)$; $\epsilon\mu<0$ gives $c^2<0$, no minus and inertia $(4,0)$.
 11. **The plasma point.** $\epsilon=1-\omega_p^2/\omega^2=-1$ at $\omega=\omega_p/\sqrt2$, so $c^2=1/(\epsilon\mu)<0$ and $n=1/c$ is imaginary.
 12. **The Wick rotation.** $c=i|c|$ gives $ir'_t=ic\,t'=i(i|c|)t'=-|c|t'$, real: the imaginary time direction has become the real one, and the inertia has changed from $(3,1)$ to $(4,0)$.
@@ -128,7 +128,7 @@ Read further, the conformal factor is a **dilaton** shape: the scene at each poi
 
 ## Summary
 
-The framework's local complex structure produces at each point the unit interval $-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, which in the clock time $t'=r'_t/c$ reads $-c^2d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$. This article identifies it with the optical metric of the medium: in the static case $g_{\mathrm J}$ is exactly Gordon's metric $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$ with $v$ at rest, the identification being $n=c_0/c$, and and the null cone of the algebra, read in the clock time, is the optical-metric cone of aperture $c=1/n$.
+The framework's local complex structure produces at each point the unit interval $-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, which in the clock time $t'=r'_t/c$ reads $-c^2d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$. This article identifies it with the optical metric of the medium: in the static case $g_{\mathrm J}$ is exactly Gordon's metric $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$ with $v$ at rest, the identification being $n=1/c$, and and the null cone of the algebra, read in the clock time, is the optical-metric cone of aperture $c=1/n$.
 
 Three boundaries mark where the framework's single scalar runs out, and one of them is more than a boundary. The moving medium has off-diagonal drag terms $g_{\mathrm{J},ti}\neq0$ that the framework's metric cannot carry, because the local structure rescales the imaginary axis without rotating it; the four-velocity must be imported. A birefringent or anisotropic medium has two indices, and one scalar cannot carry them, so those cases belong to the chiral article and not to the metric interpretation. And $\epsilon\mu<0$ — a plasma or a metal below cutoff — flips the sign of $c^2$, turns the metric Riemannian of inertia $(4,0)$, and turns the imaginary time direction real: the dielectric sign selects between the Lorentzian and the Wick-rotated phases of the local complex structure.
 
@@ -143,8 +143,8 @@ The interpretation adds no prediction and no gravity. It is a repackaging of Gor
 | $i$ | Central scalar imaginary, $i^2=-1$ |
 | $\mathbb{B}_{\Phi}$ | Material sector, $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ |
 | $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}=\sum_{\imath} Q_{\imath}^2$ | Biquaternion norm; null cone $N=0$ |
-| $c=1/\sqrt{\epsilon\mu}$, $c_0=1$ | Medium speed, and the vacuum speed, which is the unit; $\epsilon$ and $\mu$ are pure numbers |
-| $n=c_0/c$ | Refractive index |
+| $c=1/\sqrt{\epsilon\mu}=1/n$ | Medium speed, a dimensionless ratio, one in vacuum; $\epsilon$ and $\mu$ are pure numbers |
+| $n=1/c$ | Refractive index |
 | $\delta_{\imath\jmath}=(1,1,1,1)$, $Q_t=i q'_t$ | The one metric; the framework's interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
 | $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$, $\sum_{\imath} v_{\imath} v_{\imath}=-1$ | Gordon's optical metric |
 | $g_{\mathrm{J},ti}$ | Drag terms; zero for a static medium, nonzero for a moving one |

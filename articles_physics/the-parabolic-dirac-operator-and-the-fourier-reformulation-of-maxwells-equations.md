@@ -217,7 +217,7 @@ so the scalar part of $L_{\mathcal{C}}R_{\pm}[\mp i w]$ solves the homogeneous w
 
 ### Maxwell's Equations and the Single Biquaternionic Equation
 
-The source takes Maxwell's equations in **Gaussian units**; its time is read here as the corpus's $r'_t=c\,t'$, which is why the curls carry $\partial/\partial r'_t$ and no factor $1/c$,
+The source takes Maxwell's equations in **Gaussian units**; its time is read here as the corpus's $r'_t=t'$, the two clocks agreeing through the unit value of the vacuum speed, which is why the curls carry $\partial/\partial r'_t$ and no extra factor,
 
 $$
 \mathrm{div}\,\vec{E} = 4\pi\rho, \qquad
@@ -234,7 +234,7 @@ $$
 \tag{13}
 $$
 
-This is the corpus's single equation, and the identification is exact. The corpus's field-strength biquaternion is $\tilde{F} = i\vec E - c\vec B$, and in vacuum, with the magnetic field quoted in units of $\vec E/c_0$, a change of unit for one quantity and not a setting of $c_0$, it reads $\tilde{F} = i(\vec E + i\vec B)$. The corpus's dual field strength (*Maxwell's Equations in the Biquaternionic Formulation*, Summary of Notation) is therefore $-i\tilde{F} = \vec E + i\vec B$, and the source's $\vec{\xi} = \kappa\,(\vec E + i\vec B)$, with $\kappa^{2}$ the source\'s vacuum permittivity, one here, is that dual field strength up to the constant $\kappa$, which drops out of the comparison of (13) and (14). With $\tilde\nabla_\Phi = D - i\partial/\partial r'_t$ and the source quoted as $Z\,\tilde{J}_{\Phi} = i\rho + \vec j$ in vacuum, the corpus's equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ becomes
+This is the corpus's single equation, and the identification is exact. The corpus's field-strength biquaternion is $\tilde{F} = i\vec E - \vec B$ in vacuum, and with the magnetic field quoted in the same units as the electric field — a change of unit for one quantity and not a setting of a speed — it reads $\tilde{F} = i(\vec E + i\vec B)$. The corpus's dual field strength (*Maxwell's Equations in the Biquaternionic Formulation*, Summary of Notation) is therefore $-i\tilde{F} = \vec E + i\vec B$, and the source's $\vec{\xi} = \kappa\,(\vec E + i\vec B)$, with $\kappa^{2}$ the source\'s vacuum permittivity, one here, is that dual field strength up to the constant $\kappa$, which drops out of the comparison of (13) and (14). With $\tilde\nabla_\Phi = D - i\partial/\partial r'_t$ and the source quoted as $Z\,\tilde{J}_{\Phi} = i\rho + \vec j$ in vacuum, the corpus's equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ becomes
 
 $$
 -i\,\tilde\nabla_\Phi\tilde F = -(\rho - i\vec j), \qquad \text{that is} \qquad (D - i\partial/\partial r'_t)\tilde F = -i(\rho - i\vec j).

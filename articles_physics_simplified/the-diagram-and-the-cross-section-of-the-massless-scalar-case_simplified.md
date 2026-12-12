@@ -37,11 +37,11 @@ the divergences add with multiplicity sixteen. Only infrared-safe observables ha
 ### 4. The self-energy
 
 $$
-\Pi_{ab}(0)=\delta_{ab}\Bigl(\frac{c_{2}}{16\pi^{2}}\Lambda^{2}+c_{0}\ln\frac{\Lambda}{\mu}+\text{finite}\Bigr).
+\Pi_{ab}(0)=\delta_{ab}\Bigl(\frac{\digamma_2}{16\pi^{2}}\Lambda^{2}+\digamma_0\ln\frac{\Lambda}{\mu}+\text{finite}\Bigr).
 $$
 
-$c_{2}\propto\operatorname{STr}M^{2}=0$ in a gauge-invariant scheme, so the quadratic divergence is *absent*, not
-subtracted — there is no mass counterterm and none is needed. What survives is $c_{0}$, the quartics' running. No
+$\digamma_2\propto\operatorname{STr}M^{2}=0$ in a gauge-invariant scheme, so the quadratic divergence is *absent*, not
+subtracted — there is no mass counterterm and none is needed. What survives is $\digamma_0$, the quartics' running. No
 mass is generated at $\Xi=0$; the mass is the curvature at the minimum of $V_{\mathrm{eff}}$.
 
 ### 5. The $2\to2$ amplitude
@@ -60,8 +60,8 @@ A reader who keeps only $\lambda_{1},\lambda_{2}$ has computed the fifteen-compo
 ### 6. The cross section and its logarithm
 
 Tree: $\sigma\propto\lvert\mathcal M_{0}\rvert^{2}/s$, a pure number over $s$. One loop:
-$\lvert\mathcal M_{0}\rvert^{2}(\alpha_{i}/4\pi)(c\ln(s/\mu^{2})+d)$, resummed by running the quartics to
-$\sqrt{s}$. At $\sqrt{s}\sim\phi_{*}$ the logarithm is $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$ — **the cross
+$\lvert\mathcal M_{0}\rvert^{2}(\alpha_{i}/4\pi)(\digamma_{\mathrm{adm}}\ln(s/\mu^{2})+d)$, resummed by running the quartics to
+$\sqrt{s}$. At $\sqrt{s}\sim\phi_{*}$ the logarithm is $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-\digamma_{\mathrm{adm}}$ — **the cross
 section's logarithm and the condensate's scale are the same number.** What it cannot be: a partonic cross section
 with an isolated massless scalar in the final state, or a resonance scan.
 

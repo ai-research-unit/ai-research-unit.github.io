@@ -3,9 +3,9 @@
 ----> <a href="../articles_physics/the-effective-optical-metric-of-the-local-complex-structure.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In a static medium the framework's local metric $-c^2dt^{\prime 2}+dr_x^2+dr_y^2+dr_z^2$ is exactly Gordon's optical metric, with the refractive index equal to the inverse of the algebra's own scale, $n=c_0/c$ — an identity verified to $10^{-14}$ or better that holds only for the conformal half of the optical geometry, not for the drag of a moving medium and not for birefringence.
+**Claim.** In a static medium the framework's local metric $-c^2dt^{\prime 2}+dr_x^2+dr_y^2+dr_z^2$ is exactly Gordon's optical metric, with the refractive index equal to the inverse of the algebra's own scale, $n=1/c$ — an identity verified to $10^{-14}$ or better that holds only for the conformal half of the optical geometry, not for the drag of a moving medium and not for birefringence.
 
-**Symbols:** $\tilde Q$ the biquaternionic position, $r_t^{\prime}=ct^{\prime}$ the temporal length, $\langle d\tilde Q\rangle_\natural=-d{r_t^{\prime}}^2+d\vec r^2$ the interval of inertia $(3,1)$; $\epsilon$, $\mu$ the medium constants, $c=1/\sqrt{\epsilon\mu}$; $n$ the refractive index, $c_0$ the vacuum speed; $g_{\mathrm J}$ Gordon's metric, $v_{\imath}$ the medium's four-velocity with $\sum_{\imath} v_{\imath} v_{\imath}=-1$.
+**Symbols:** $\tilde Q$ the biquaternionic position, $r_t^{\prime}=ct^{\prime}$ the temporal length, $\langle d\tilde Q\rangle_\natural=-d{r_t^{\prime}}^2+d\vec r^2$ the interval of inertia $(3,1)$; $\epsilon$, $\mu$ the medium constants, $c=1/\sqrt{\epsilon\mu}$; $n=1/c$ the refractive index; $g_{\mathrm J}$ Gordon's metric, $v_{\imath}$ the medium's four-velocity with $\sum_{\imath} v_{\imath} v_{\imath}=-1$.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ The local complex structure identifies the temporal direction with the imaginary
 
 ### 2. The static case: the two metrics are the same quadratic form
 
-For a medium at rest, $v_{\imath}=(i,0,0,0)$, so Gordon's interval is $-\frac{1}{n^2}d{r_t^{\prime}}^2+dr_x^2+dr_y^2+dr_z^2$, whose null cone gives coordinate speed $1/n$ — the optical metric reproduces the medium's light speed by construction. The framework's interval is $-c^2dt^{\prime 2}+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$ and $t^{\prime}=r_t^{\prime}/c$, while the static Gordon interval is $-\frac{c_0^2}{n^2}dt^{\prime 2}+dr_x^2+dr_y^2+dr_z^2$; with $n=c_0/c$, so that $c_0^2/n^2=c^2$, the two are not merely similar or conformally related but the same quadratic form in the time coordinate. The agreement was checked numerically for $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better, and it fixes the identification $n=c_0/c=1/c$ in units $c_0=1$. The reason is structural, not coincidental: Gordon's static conformal factor is $1/n^2=1/(\epsilon\mu)$ in vacuum units and the framework's $dt^{\prime 2}$ coefficient is $c^2=1/(\epsilon\mu)$ — the same expression, so they coincide once $n$ is read as the inverse of the algebra's scale. The null cone of the framework's form is the zero-divisor cone of the algebra at the point; in the length coordinate that cone is the fixed $45^\circ$ cone, $|d\vec r/dr_t^{\prime}|=1$, and it carries no $c$, since it is the cone of the algebra itself.
+For a medium at rest, $v_{\imath}=(i,0,0,0)$, so Gordon's interval is $-\frac{1}{n^2}d{r_t^{\prime}}^2+dr_x^2+dr_y^2+dr_z^2$, whose null cone gives coordinate speed $1/n$ — the optical metric reproduces the medium's light speed by construction. The framework's interval is $-c^2dt^{\prime 2}+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$ and $t^{\prime}=r_t^{\prime}/c$, while the static Gordon interval is $-\frac{1}{n^2}dt^{\prime 2}+dr_x^2+dr_y^2+dr_z^2$; with $n=1/c$, so that $1/n^2=c^2$, the two are not merely similar or conformally related but the same quadratic form in the time coordinate. The agreement was checked numerically for $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better, and it fixes the identification $n=1/c$. The reason is structural, not coincidental: Gordon's static conformal factor is $1/n^2=1/(\epsilon\mu)$ in vacuum units and the framework's $dt^{\prime 2}$ coefficient is $c^2=1/(\epsilon\mu)$ — the same expression, so they coincide once $n$ is read as the inverse of the algebra's scale. The null cone of the framework's form is the zero-divisor cone of the algebra at the point; in the length coordinate that cone is the fixed $45^\circ$ cone, $|d\vec r/dr_t^{\prime}|=1$, and it carries no $c$, since it is the cone of the algebra itself.
 
 ### 3. Three boundaries
 
@@ -42,14 +42,14 @@ It adds the exact identification of the framework's local metric with Gordon's o
 ## Five-Sentence Summary
 
 1. The local complex structure induces a Lorentzian metric of inertia $(3,1)$ from the algebra itself, in the unit $45^\circ$ form.
-2. In a static medium that metric and Gordon's optical metric are the same quadratic form in the time coordinate, with $n=c_0/c$, checked for four indices to $10^{-14}$ or better.
+2. In a static medium that metric and Gordon's optical metric are the same quadratic form in the time coordinate, with $n=1/c$, checked for four indices to $10^{-14}$ or better.
 3. The algebra's null cone is the optical cone, and in the length coordinate it carries no $c$.
 4. Three boundaries limit the identification: no drag terms for a moving medium ($g_{\mathrm J,ti}=0$ against Gordon's $-0.183150$), no two indices for a birefringent medium, and a sign change of $c^2$ below a plasma cutoff.
 5. The reading repackages a standard geometry, adds no prediction and does not deliver gravity.
 
 ## One-Sentence Version
 
-In a static medium the framework's algebra-induced metric coincides exactly with Gordon's optical metric at $n=c_0/c$, but it supplies only the conformal half of the optical geometry, not the drag, the birefringence or gravity.
+In a static medium the framework's algebra-induced metric coincides exactly with Gordon's optical metric at $n=1/c$, but it supplies only the conformal half of the optical geometry, not the drag, the birefringence or gravity.
 
 ## What This Simplification Omits
 

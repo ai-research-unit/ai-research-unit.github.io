@@ -134,7 +134,7 @@ The factor $Z$ that LSZ requires is the residue of the propagator at the biquate
 
 **Definition.** Writing the momentum-space two-point function near the mass shell as
 $$
-D_F(\tilde Q_{\Phi}) =\frac{Z}{N(\tilde Q_{\Phi})+m^{2}-i\epsilon}+c_0+c_1\,(N(\tilde Q_{\Phi})+m^{2})+\cdots  ,
+D_F(\tilde Q_{\Phi}) =\frac{Z}{N(\tilde Q_{\Phi})+m^{2}-i\epsilon}+\digamma_0+\digamma_1\,(N(\tilde Q_{\Phi})+m^{2})+\cdots  ,
 $$
 the wave-function renormalization is
 $$
@@ -146,10 +146,10 @@ the coefficient of the simple pole. In the framework the pole is at $\mathcal{M}
 
 **Interacting field, checked.** For the model propagator
 $$
-D(\mathcal{M}) = \frac{Z}{\mathcal{M}}+c_0+c_1\mathcal{M},
-\qquad Z=2.3,\ c_0=0.4,\ c_1=-0.7,\ m=0.7,
+D(\mathcal{M}) = \frac{Z}{\mathcal{M}}+\digamma_0+\digamma_1\mathcal{M},
+\qquad Z=2.3,\ \digamma_0=0.4,\ \digamma_1=-0.7,\ m=0.7,
 $$
-with $\mathcal{M}=N(\tilde Q_{\Phi})+m^{2}$, the residue was computed from both sides of the pole. Since $\delta D(\delta)=Z+c_0\delta+c_1\delta^2$, a step $\delta=\pm10^{-6}$ gives
+with $\mathcal{M}=N(\tilde Q_{\Phi})+m^{2}$, the residue was computed from both sides of the pole. Since $\delta D(\delta)=Z+\digamma_0\delta+\digamma_1\delta^2$, a step $\delta=\pm10^{-6}$ gives
 $$
 \delta D(\delta)\big|_{\delta=+10^{-6}} = 2.3000004 ,
 \qquad

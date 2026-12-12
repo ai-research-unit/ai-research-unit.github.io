@@ -126,15 +126,15 @@ $$
 is a constant plus a logarithm:
 
 $$
-\Pi_{ab}(0)=\delta_{ab}\Bigl(\frac{c_{2}}{16\pi^{2}}\Lambda^{2}+c_{0}\ln\frac{\Lambda}{\mu}+\text{finite}\Bigr),
+\Pi_{ab}(0)=\delta_{ab}\Bigl(\frac{\digamma_2}{16\pi^{2}}\Lambda^{2}+\digamma_0\ln\frac{\Lambda}{\mu}+\text{finite}\Bigr),
 $$
 
-with $c_{2}$ proportional to the supertrace of the mass-squared matrix, $\operatorname{STr}M^{2}$, and $c_{0}$ the
+with $\digamma_2$ proportional to the supertrace of the mass-squared matrix, $\operatorname{STr}M^{2}$, and $\digamma_0$ the
 coefficient of the quartic running.
 
-**The check that keeps the article honest.** $c_{2}=0$ in a gauge-invariant scheme, because the supertrace
+**The check that keeps the article honest.** $\digamma_2=0$ in a gauge-invariant scheme, because the supertrace
 vanishes: the scalar trace cancels against the gauge and fermion traces. So the quadratic divergence is *absent*,
-not subtracted — the case has no mass counterterm to absorb it, and does not need one. What survives is $c_{0}$,
+not subtracted — the case has no mass counterterm to absorb it, and does not need one. What survives is $\digamma_0$,
 the logarithmic running of the quartic, which is a coupling's running and not a mass.
 
 **What is generated where.** A mass is not generated at $\Xi=0$: the self-energy there is a constant and a
@@ -181,14 +181,14 @@ $\lvert\mathcal M_{0}\rvert^{2}$ a quartic polynomial in the couplings and a rat
 angle from the index contractions. It is finite at tree level and has no scale in it: the cross section is a pure
 number times $1/s$.
 
-**At one loop.** The correction is $\lvert\mathcal M_{0}\rvert^{2}\cdot(\alpha_{i}/4\pi)\bigl(c\ln(s/\mu^{2})+d\bigr)$ with $c$ the coefficient of the quartic's anomalous dimension in that channel. The
+**At one loop.** The correction is $\lvert\mathcal M_{0}\rvert^{2}\cdot(\alpha_{i}/4\pi)\bigl(\digamma_{\mathrm{adm}}\ln(s/\mu^{2})+d\bigr)$ with $\digamma_{\mathrm{adm}}$ the coefficient of the quartic's anomalous dimension in that channel. The
 logarithm is large when $s\gg\mu^{2}$ — which, since the only other scale is $\xi_{*}\ll\mu$, is the generic
 regime — and it must be resummed.
 
 **The resummed form.** Substituting the running couplings at the scale $\sqrt{s}$ sums the leading logs; the result
 is the tree cross section with $\lambda_{i}(\sqrt{s})$ in place of $\lambda_{i}(\mu)$. At $\sqrt{s}\sim\xi_{*}$,
 where the running couplings are evaluated at the generated scale, the logarithm is of order
-$\ln(\xi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, which is the transmutation exponent. **The cross section's logarithm
+$\ln(\xi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-\digamma_{\mathrm{adm}}$, which is the transmutation exponent. **The cross section's logarithm
 and the condensate's scale are the same number**, and that is the article's sharpest statement.
 
 **What the cross section cannot be.** It cannot be a partonic cross section with an isolated massless scalar in the
