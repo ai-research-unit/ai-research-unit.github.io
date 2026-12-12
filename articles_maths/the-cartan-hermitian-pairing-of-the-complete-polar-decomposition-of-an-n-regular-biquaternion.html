@@ -76,9 +76,9 @@
 <p>Every element of $\Sigma_{11}$ carries the complete polar decomposition, the ordered product of a positive real scale, a central phase and two unit factors,</p>
 <p>$$
 \tilde{Q} = \varrho\,\exp(i\theta_{\mathrm{pha}})\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
-= \varrho\,\exp(i\theta_{\mathrm{pha}})\,\exp\Bigl(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\,\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr) .
+= \varrho\,\exp(i\theta_{\mathrm{pha}})\,\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\,\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr) .
 $$</p>
-<p>The four factors, algebraic and exponential, are those of <em>The Complete Polar Decomposition of an N-Regular Biquaternion</em>, §<em>The Four Factors</em>: the scale $\varrho&gt;0$, the central phase $\exp(i\theta_{\mathrm{pha}})$ with $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rpd}}\ge0$ and the unit real rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}\in[0,2\pi]$. They are unique, so they can be grouped in pairs in exactly three ways. This article reads the grouping that puts the scale with the boost.</p>
+<p>The four factors, algebraic and exponential, are those of <em>The Complete Polar Decomposition of an N-Regular Biquaternion</em>, §<em>The Four Factors</em>: the scale $\varrho&gt;0$, the central phase $\exp(i\theta_{\mathrm{pha}})$ with $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{bst}}\ge0$ and the unit real rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}\in[0,2\pi]$. They are unique, so they can be grouped in pairs in exactly three ways. This article reads the grouping that puts the scale with the boost.</p>
 <p><strong>The Cartan Hermitian pairing</strong> is the grouping that multiplies the scale into the boost and the phase into the rotor:</p>
 <p>$$ \tilde{Q} = \tilde Q_H\,\tilde Q_0 , \qquad \tilde Q_H = \varrho\,\tilde U_{\mathrm b} , \qquad \tilde Q_0 = \exp(i\theta_{\mathrm{pha}})\,\tilde u_{\mathrm r}. $$</p>
 <p>It takes the first and the third factors of the word, the scale and the boost $\tilde U_{\mathrm b}$, into $\tilde Q_H$, and the second and the fourth, the phase and the rotor $\tilde u_{\mathrm r}$, into $\tilde Q_0$. The two factors are therefore of two different kinds: $\tilde Q_H$ is <strong>Hermitian and positive</strong>, $\tilde Q_0$ is <strong>$*$-unitary</strong>. The pairing is the matrix polar decomposition of the biquaternion, read in the algebra, and it is the form of the complete polar decomposition that the physics articles use for a unit-norm Lorentz rotor. It is called the <strong>Cartan pairing</strong> here because the two exponents of its factors lie in the two summands of the Cartan decomposition of the algebra as a real Lie algebra, one Hermitian and one anti-Hermitian; the Hermitian split of the exponents, and not the mere grouping of the factors, is what the name records.</p>
@@ -253,9 +253,9 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The first factor of the Cartan pairing is the element $\tilde Q_H = \varrho\tilde U_{\mathrm b} = \varrho\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}\,e_t + i\varrho\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}$: its scalar part $\varrho\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}$ is real and its vector part $i\varrho\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}$ is purely imaginary, so $\tilde Q_H$ lies in $\mathbb{B}_{\Psi}$.</p>
+<p>The first factor of the Cartan pairing is the element $\tilde Q_H = \varrho\tilde U_{\mathrm b} = \varrho\cosh\tfrac{\theta_{\mathrm{bst}}}{2}\,e_t + i\varrho\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}$: its scalar part $\varrho\cosh\tfrac{\theta_{\mathrm{bst}}}{2}$ is real and its vector part $i\varrho\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}$ is purely imaginary, so $\tilde Q_H$ lies in $\mathbb{B}_{\Psi}$.</p>
 <h3 id="positivity">Positivity</h3>
-<p>The first factor is not merely Hermitian: it is <strong>positive</strong>. In the matrix model $\mathsf{M}_2(\tilde Q_H)$ is Hermitian with eigenvalues $\varrho \exp(\pm\theta_{\mathrm{rpd}}/2)$, both positive since $\varrho&gt;0$, so $\tilde Q_H$ is positive definite (<em>Positivity and the Hermitian Cone of the Biquaternion Algebra with Hermitian Adjoint</em>, §<em>The Polar Decomposition</em>). Its determinant is the norm</p>
+<p>The first factor is not merely Hermitian: it is <strong>positive</strong>. In the matrix model $\mathsf{M}_2(\tilde Q_H)$ is Hermitian with eigenvalues $\varrho \exp(\pm\theta_{\mathrm{bst}}/2)$, both positive since $\varrho&gt;0$, so $\tilde Q_H$ is positive definite (<em>Positivity and the Hermitian Cone of the Biquaternion Algebra with Hermitian Adjoint</em>, §<em>The Polar Decomposition</em>). Its determinant is the norm</p>
 <p>$$
 \det\mathsf{M}_2(\tilde Q_H) = \langle\tilde Q_H\rangle_{\natural} = \varrho^{2}\,\langle\tilde U_{\mathrm b}\rangle_{\natural} = \varrho^{2} &gt; 0 ,
 $$</p>
@@ -284,7 +284,7 @@ $$</p>
 </tr>
 <tr>
 <td>eigenvalues</td>
-<td>$\varrho\exp(\pm\theta_{\mathrm{rpd}}/2)$ in the matrix model</td>
+<td>$\varrho\exp(\pm\theta_{\mathrm{bst}}/2)$ in the matrix model</td>
 </tr>
 <tr>
 <td>conjugation</td>
@@ -576,9 +576,9 @@ $$</p>
 <h3 id="the-two-exponents">The Two Exponents</h3>
 <p>The pairing is a <strong>Hermitian pairing</strong> because the two exponents of its factors lie in the two involutive subspaces. Writing the exponents of the definition,</p>
 <p>$$
-\tilde Q_H = \exp(\mathcal H) , \qquad \mathcal H = \ln \varrho\,e_t + i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b} , \qquad \tilde Q_0 = \exp(\mathcal K) , \qquad \mathcal K = i\theta_{\mathrm{pha}}\,e_t + \tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r} ,
+\tilde Q_H = \exp(\mathcal H) , \qquad \mathcal H = \ln \varrho\,e_t + i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b} , \qquad \tilde Q_0 = \exp(\mathcal K) , \qquad \mathcal K = i\theta_{\mathrm{pha}}\,e_t + \tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r} ,
 $$</p>
-<p>the first exponent has a real scalar part $\ln \varrho$ and a purely imaginary vector part $i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$, and the second has a purely imaginary scalar part $i\theta_{\mathrm{pha}}$ and a real vector part $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$. The two exponents are therefore of the two opposite kinds.</p>
+<p>the first exponent has a real scalar part $\ln \varrho$ and a purely imaginary vector part $i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$, and the second has a purely imaginary scalar part $i\theta_{\mathrm{pha}}$ and a real vector part $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$. The two exponents are therefore of the two opposite kinds.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -591,7 +591,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\mathcal H = \ln \varrho\,e_t + i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$</td>
+<td>$\mathcal H = \ln \varrho\,e_t + i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
 <td>real</td>
 <td>purely imaginary</td>
 <td>$\mathbb{B}_{\Psi}$, Hermitian</td>
@@ -606,7 +606,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The first exponent is the sum of two Hermitian terms, $(\ln \varrho)e_t\in\mathbb{B}_{\Psi}$ and $i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\in\mathbb{B}_{\Psi}$; the second is the sum of two anti-Hermitian terms, $i\theta_{\mathrm{pha}}\,e_t\in\mathbb{B}_{\Phi}$ and $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\in\mathbb{B}_{\Phi}$. The split of the four factors two and two is the split of the four exponents two and two, and it is exactly the Cartan grouping. The two exponents do not commute in general, so the element is not the exponential of their sum; the two factors are computed from the element and not by adding the four exponents of the companion article.</p>
+<p>The first exponent is the sum of two Hermitian terms, $(\ln \varrho)e_t\in\mathbb{B}_{\Psi}$ and $i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\in\mathbb{B}_{\Psi}$; the second is the sum of two anti-Hermitian terms, $i\theta_{\mathrm{pha}}\,e_t\in\mathbb{B}_{\Phi}$ and $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\in\mathbb{B}_{\Phi}$. The split of the four factors two and two is the split of the four exponents two and two, and it is exactly the Cartan grouping. The two exponents do not commute in general, so the element is not the exponential of their sum; the two factors are computed from the element and not by adding the four exponents of the companion article.</p>
 <h3 id="the-factors-are-not-the-sectors">The Factors Are Not the Sectors</h3>
 <p>The two exponents lie in the two subspaces, but the two <strong>factors</strong> do not. The Hermitian exponent exponentiates to a Hermitian positive element, and the anti-Hermitian exponent exponentiates to a $*$-unitary element; the anti-Hermitian object of the pair is therefore the logarithm $\ln \tilde Q_0 = \mathcal K$, not the factor $\tilde Q_0$ itself. The distinction is worth stating because the two sectors $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are linear subspaces and the second factor is not.</p>
 <div class="table-scroll"><table>
@@ -653,7 +653,7 @@ $$</p>
 $$</p>
 <p>and the split is the Cartan decomposition of the algebra as a real Lie algebra under the commutator,</p>
 <p>$$ \mathfrak{gl}(2,\mathbb{C}) = \mathfrak{u}(2) \oplus \mathfrak{p} , \qquad \mathfrak{u}(2) = \mathfrak{su}(2)\oplus i\mathbb{R} , \qquad \mathfrak{p} = \{\text{Hermitian matrices}\}. $$</p>
-<p>The compact summand $\mathfrak{u}(2)$ is spanned by the anti-Hermitian elements, the anti-Hermitian scalar $ie_t$ and the anti-Hermitian vectors $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$; the non-compact summand $\mathfrak{p}$ is spanned by the Hermitian elements, the real scalar $\ln \varrho\,e_t$ and the Hermitian vectors $i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$. The two summands are of real dimension four each, and their sum is the real dimension $8$ of the algebra. The exponent of $\mathfrak{u}(2)$ is the $*$-unitary group $\mathrm{U}(2)$ and the exponent of $\mathfrak{p}$ is the positive cone of the Hermitian elements, so the Cartan decomposition of the algebra reads the pairing at the level of the group.</p>
+<p>The compact summand $\mathfrak{u}(2)$ is spanned by the anti-Hermitian elements, the anti-Hermitian scalar $ie_t$ and the anti-Hermitian vectors $\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$; the non-compact summand $\mathfrak{p}$ is spanned by the Hermitian elements, the real scalar $\ln \varrho\,e_t$ and the Hermitian vectors $i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$. The two summands are of real dimension four each, and their sum is the real dimension $8$ of the algebra. The exponent of $\mathfrak{u}(2)$ is the $*$-unitary group $\mathrm{U}(2)$ and the exponent of $\mathfrak{p}$ is the positive cone of the Hermitian elements, so the Cartan decomposition of the algebra reads the pairing at the level of the group.</p>
 <h2 id="the-cartan-decomposition-of-the-group-of-invertibles">The Cartan Decomposition of the Group of Invertibles</h2>
 <h3 id="the-unit-norm-case">The Unit-Norm Case</h3>
 <p>For an element of unit norm, $\langle\tilde Q\rangle_{\natural} = e_t$, the scale and the phase are trivial, $\varrho = 1$ and $\exp(i\theta_{\mathrm{pha}}) = e_t$, and the Cartan pairing reduces to the product of the boost and the rotor,</p>
@@ -734,8 +734,8 @@ $$</p>
 \tilde H\tilde V=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U=Q_t\bigl(e_t+\vec\Pi_{\mathrm{nil}}\bigr),
 $$</p>
 <p>which is $Q_t$ times a unipotent element. This is the sector condition in the pairing.</p>
-<p><strong>Proposition (the factors are not unipotent).</strong> On the Jordan part, neither $\tilde H$ nor $\tilde V$ is unipotent. The positive factor has eigenvalues $\varrho e^{\pm\theta_{\mathrm{rpd}}/2}$, and the $*$-unitary factor has eigenvalues $e^{i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{axr}}/2)}$. Their product has the double eigenvalue $\varepsilon$.</p>
-<p><em>Proof.</em> The eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{rpd}}/2}$ because it is positive of unit norm; the eigenvalues of $\tilde u_{\mathrm r}$ are $e^{\pm i\theta_{\mathrm{axr}}/2}$ because it is a unit real quaternion; the phase shifts them by $e^{i\theta_{\mathrm{pha}}}$. The product is $\tilde U$, whose only eigenvalue is $\varepsilon$.</p>
+<p><strong>Proposition (the factors are not unipotent).</strong> On the Jordan part, neither $\tilde H$ nor $\tilde V$ is unipotent. The positive factor has eigenvalues $\varrho e^{\pm\theta_{\mathrm{bst}}/2}$, and the $*$-unitary factor has eigenvalues $e^{i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{axr}}/2)}$. Their product has the double eigenvalue $\varepsilon$.</p>
+<p><em>Proof.</em> The eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{bst}}/2}$ because it is positive of unit norm; the eigenvalues of $\tilde u_{\mathrm r}$ are $e^{\pm i\theta_{\mathrm{axr}}/2}$ because it is a unit real quaternion; the phase shifts them by $e^{i\theta_{\mathrm{pha}}}$. The product is $\tilde U$, whose only eigenvalue is $\varepsilon$.</p>
 <p>The factors are diagonalizable, and the product is not. They cannot commute: if they did, their product would be normal and hence diagonalizable, contradicting the non-scalar Jordan block. The non-commutativity of $\tilde H$ and $\tilde V$ is therefore exactly the defect of the element, read in the Cartan pairing.</p>
 <h3 id="the-two-signs">The Two Signs</h3>
 <p>The sign $\varepsilon$ is the scalar part of the unit factor. It is the only discrete datum of the pairing that the spectrum also carries. The two cases are:</p>
@@ -957,7 +957,7 @@ $$</p>
 </tbody>
 </table></div>
 <p>The Cartan pairing groups the scale with the boost into the Hermitian positive factor $\tilde Q_H=\varrho\tilde U_{\mathrm b}$ and the phase with the rotor into the $*$-unitary factor $\tilde Q_0=\exp(i\theta_{\mathrm{pha}})\tilde u_{\mathrm r}$. The first is the positive square root of $\tilde Q\tilde Q^{*}$, the second is $\tilde Q_H^{-1}\tilde Q$, and the pairing solves the single equation $\tilde Q\tilde Q^{*}=\tilde Q_H^{2}$. Both factors are functions of the element alone, and both are defined on the whole complement of the null cone. The Hamilton pairing is partial in both senses; the quaternion pairing is partial in its construction only; the Cartan pairing is total in both.</p>
-<p>The pairing is Hermitian because the exponents of its factors lie in the two involutive subspaces: $\ln\tilde Q_H=\ln \varrho\,e_t+i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ is Hermitian and $\ln\tilde Q_0=i\theta_{\mathrm{pha}}\,e_t+\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ is anti-Hermitian. This is the Cartan decomposition $\mathfrak{gl}(2,\mathbb{C})=\mathfrak{u}(2)\oplus\mathfrak{p}$. The factors themselves are not the sectors: the anti-Hermitian object is the logarithm of the second factor, not the second factor. In the unit-norm case the scale and the phase are trivial and the pairing becomes the Cartan decomposition $\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ of the group of invertibles. At the wall the two factors keep their form and only their product becomes unipotent, with $\operatorname{Sc}\tilde U=\pm1$.</p>
+<p>The pairing is Hermitian because the exponents of its factors lie in the two involutive subspaces: $\ln\tilde Q_H=\ln \varrho\,e_t+i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ is Hermitian and $\ln\tilde Q_0=i\theta_{\mathrm{pha}}\,e_t+\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ is anti-Hermitian. This is the Cartan decomposition $\mathfrak{gl}(2,\mathbb{C})=\mathfrak{u}(2)\oplus\mathfrak{p}$. The factors themselves are not the sectors: the anti-Hermitian object is the logarithm of the second factor, not the second factor. In the unit-norm case the scale and the phase are trivial and the pairing becomes the Cartan decomposition $\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ of the group of invertibles. At the wall the two factors keep their form and only their product becomes unipotent, with $\operatorname{Sc}\tilde U=\pm1$.</p>
 <h3 id="at-the-wall">At the Wall</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -985,7 +985,7 @@ $$</p>
 </tr>
 <tr>
 <td>factor eigenvalues</td>
-<td>$\varrho e^{\pm\theta_{\mathrm{rpd}}/2}$ and $e^{i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{axr}}/2)}$</td>
+<td>$\varrho e^{\pm\theta_{\mathrm{bst}}/2}$ and $e^{i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{axr}}/2)}$</td>
 </tr>
 <tr>
 <td>product eigenvalue</td>
@@ -1074,7 +1074,7 @@ $$</p>
 <td>the $*$-unitary group of the algebra, home of the second factor</td>
 </tr>
 <tr>
-<td>$\mathcal H = \ln \tilde Q_H = \ln \varrho\,e_t + i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$</td>
+<td>$\mathcal H = \ln \tilde Q_H = \ln \varrho\,e_t + i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
 <td>the Hermitian exponent, in $\mathbb{B}_{\Psi}$</td>
 </tr>
 <tr>
@@ -1082,7 +1082,7 @@ $$</p>
 <td>the anti-Hermitian exponent, in $\mathbb{B}_{\Phi}$</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$</td>
+<td>$\theta_{\mathrm{bst}}$, $\vec u_{\mathrm b}$</td>
 <td>rapidity and unit axis of the boost</td>
 </tr>
 <tr>

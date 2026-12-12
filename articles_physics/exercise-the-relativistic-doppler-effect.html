@@ -78,13 +78,13 @@
 <p>This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic Doppler effect, using the framework and the notation of the companion articles <em>Relativistic Mechanics in Biquaternionic Form</em> and <em>The Lorentz Transformation as a Biquaternionic Rotation</em>. Those two articles are the parents of this exercise: they set up the four-vectors of $\mathbb{B}_{\Phi}$ and the boost rotor that acts on them, and what follows applies them to the light of a moving source. Nothing new is introduced, and every result below is obtained from the tools already defined there.</p>
 <p><strong>What is assumed.</strong> The algebra, the sectors and the biquaternion norm are those of <em>Algebra and Element Conventions</em> and <em>Norm and Pairing Conventions</em>, and none is restated here. The four-wavevector $\tilde P_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ from the table of four-vectors in <em>Four-Vectors and the Interval</em>. The rotor conjugation $\tilde{Q} \mapsto \tilde U_{\Psi,\mathrm b}\tilde{Q}\tilde U_{\Psi,\mathrm b}^{*}$ by the Lorentz rotor $\tilde U_{\Psi,\mathrm b}$, with $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural} = e_t$, and the boost biquaternion
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u,
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u,
 \qquad
-\tanh\theta_{\mathrm{rpd}} = v_b,
+\tanh\theta_{\mathrm{rap}} = v_b,
 \qquad
-\cosh\theta_{\mathrm{rpd}} = \gamma,
+\cosh\theta_{\mathrm{rap}} = \gamma,
 \qquad
-\sinh\theta_{\mathrm{rpd}} = \gamma\beta .
+\sinh\theta_{\mathrm{rap}} = \gamma\beta .
 $$
 Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium; the numerical instance is in vacuum, where $c = 1$.</p>
 <p><strong>What is to be shown.</strong> The problems are: (1) the four-wavevector, its null biquaternion norm, its invariant phase, and an invariant expression for the frequency an observer measures; (2) the boost of the four-wavevector and the general Doppler formula; (3) the longitudinal case; (4) the transverse case — which is in fact <em>two</em> inequivalent cases; (5) aberration and the forward cone; (6) a numerical instance and the non-relativistic limit. Each problem is stated and then solved in full; the value of an exercise article is in the solutions.</p>
@@ -186,7 +186,7 @@ For the four-potential ($a = a'_t = \xi_{\mathrm{scp}}/c$, $\vec A$ the vector p
 $$
 \mathrm{Sc}(\tilde Q_2) = \mathrm{Sc}\!\left(\tilde U_{\Psi,\mathrm b}\tilde Q_1\tilde U_{\Psi,\mathrm b}\right) = \mathrm{Sc}\!\left(\tilde Q_1\tilde U_{\Psi,\mathrm b}^2\right),
 $$
-and $\tilde U_{\Psi,\mathrm b}^2 = \cosh\theta_{\mathrm{rpd}} + i\sinh\theta_{\mathrm{rpd}}\,\vec u = \gamma + i\gamma\beta\vec u$. Hence
+and $\tilde U_{\Psi,\mathrm b}^2 = \cosh\theta_{\mathrm{rap}} + i\sinh\theta_{\mathrm{rap}}\,\vec u = \gamma + i\gamma\beta\vec u$. Hence
 $$
 \mathrm{Sc}\!\left((ia + \vec A)(\gamma + i\gamma\beta\vec u)\right)
 = i\gamma a + i\gamma\beta\,\mathrm{Sc}\!\left(\vec A\vec u\right)
@@ -221,7 +221,7 @@ $$
 $$
 in agreement with (b).</p>
 <blockquote>
-<p><strong>Remark on the boost-direction convention.</strong> The rotor with vector part $+\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ carries the frame in which the four-vector components are given <em>to the frame moving with velocity $+\vec v_b$</em> relative to it. This is fixed by the parent's verification against the four-potential components, and it is the convention used throughout. Reversing it — using the inverse rotor $\tilde U_{\Psi,\mathrm b}^{\natural} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ in place of $\tilde U_{\Psi,\mathrm b}$ — interchanges emission and reception: it flips the sign of the Doppler term, giving $\omega_2 = \gamma\omega_0(1+\beta\cos\theta)$ in place of $\omega_2 = \gamma\omega_0(1-\beta\cos\theta)$, so that a receding observer ($\theta = 0$) is blueshifted rather than redshifted. Reversing the rotor therefore turns every receding observer into an approaching one. A sibling exercise in this series has found a parent article applying a boost rotor in the inverse direction in exactly this way; the present exercise pins the direction down before using it.</p>
+<p><strong>Remark on the boost-direction convention.</strong> The rotor with vector part $+\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ carries the frame in which the four-vector components are given <em>to the frame moving with velocity $+\vec v_b$</em> relative to it. This is fixed by the parent's verification against the four-potential components, and it is the convention used throughout. Reversing it — using the inverse rotor $\tilde U_{\Psi,\mathrm b}^{\natural} = \cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ in place of $\tilde U_{\Psi,\mathrm b}$ — interchanges emission and reception: it flips the sign of the Doppler term, giving $\omega_2 = \gamma\omega_0(1+\beta\cos\theta)$ in place of $\omega_2 = \gamma\omega_0(1-\beta\cos\theta)$, so that a receding observer ($\theta = 0$) is blueshifted rather than redshifted. Reversing the rotor therefore turns every receding observer into an approaching one. A sibling exercise in this series has found a parent article applying a boost rotor in the inverse direction in exactly this way; the present exercise pins the direction down before using it.</p>
 </blockquote>
 <h2 id="problem-3-longitudinal-doppler-the-two-factors">Problem 3: Longitudinal Doppler — The Two Factors</h2>
 <p><strong>Statement.</strong> (a) Derive the observed frequency for $\theta = 0$ and $\theta = \pi$. (b) Show that the two factors are reciprocals. (c) Express the result as a redshift.</p>
@@ -395,7 +395,7 @@ and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ thi
 <p><strong>Frequency invariant.</strong> An observer of four-velocity $\tilde{V}_{\Phi}$ measures $\omega_{\mathrm{obs}} = -\mathrm{Sc}(\tilde P_{\Phi}\tilde{V}_{\Phi}^{\natural})$; in the source frame this is $\gamma\omega_0(1-\beta\cos\theta)$.</p>
 </li>
 <li>
-<p><strong>General Doppler formula.</strong> Under the boost rotor $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$, with $\tanh\theta_{\mathrm{rpd}} = v_b$, the four-wavevector transforms by $\tilde P_{\Phi,2} = \tilde U_{\Psi,\mathrm b}\tilde P_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}$ and $\omega_2 = \gamma\omega_0(1-\beta\cos\theta)$, where $\theta$ is the source-frame angle between $\vec v_b$ and the propagation direction. The transformed wavevector is again null.</p>
+<p><strong>General Doppler formula.</strong> Under the boost rotor $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$, with $\tanh\theta_{\mathrm{rap}} = v_b$, the four-wavevector transforms by $\tilde P_{\Phi,2} = \tilde U_{\Psi,\mathrm b}\tilde P_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}$ and $\omega_2 = \gamma\omega_0(1-\beta\cos\theta)$, where $\theta$ is the source-frame angle between $\vec v_b$ and the propagation direction. The transformed wavevector is again null.</p>
 </li>
 <li>
 <p><strong>Longitudinal.</strong> $\omega_2 = \omega_0\sqrt{(1-\beta)/(1+\beta)}$ receding and $\omega_0\sqrt{(1+\beta)/(1-\beta)}$ approaching; the two factors are reciprocals, and $1+z = \sqrt{(1+\beta)/(1-\beta)}$.</p>
@@ -464,12 +464,12 @@ and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ thi
 <td>Observer four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$</td>
 </tr>
 <tr>
-<td>$\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$</td>
+<td>$\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$</td>
 <td>Boost biquaternion (Hermitian, unit norm)</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{rpd}}$</td>
-<td>Rapidity, $\tanh\theta_{\mathrm{rpd}} = v_b$</td>
+<td>$\theta_{\mathrm{rap}}$</td>
+<td>Rapidity, $\tanh\theta_{\mathrm{rap}} = v_b$</td>
 </tr>
 <tr>
 <td>$\beta = v_b$, $\gamma = (1-\beta^2)^{-1/2}$</td>

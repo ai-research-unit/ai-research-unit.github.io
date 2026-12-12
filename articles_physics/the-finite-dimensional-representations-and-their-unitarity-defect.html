@@ -133,15 +133,15 @@ $$</p>
 </tbody>
 </table></div>
 <h3 id="the-trace">The Trace</h3>
-<p>The trace of a representation is its <strong>character</strong>, and on the maximal torus — a rotation by $\theta_{\mathrm{axr}}$ about an axis and a boost of rapidity $\theta_{\mathrm{rpd}}$ along it — it factorises:</p>
+<p>The trace of a representation is its <strong>character</strong>, and on the maximal torus — a rotation by $\theta_{\mathrm{axr}}$ about an axis and a boost of rapidity $\theta_{\mathrm{rap}}$ along it — it factorises:</p>
 <p>$$
-\chi_{j_1,j_2}(\theta_{\mathrm{axr}},\theta_{\mathrm{rpd}})
-=\frac{\sin\bigl((j_1+1)(\theta_{\mathrm{axr}}-i\theta_{\mathrm{rpd}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}-i\theta_{\mathrm{rpd}})/2\bigr)}
+\chi_{j_1,j_2}(\theta_{\mathrm{axr}},\theta_{\mathrm{rap}})
+=\frac{\sin\bigl((j_1+1)(\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2\bigr)}
 \cdot
-\frac{\sin\bigl((j_2+1)(\theta_{\mathrm{axr}}+i\theta_{\mathrm{rpd}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}+i\theta_{\mathrm{rpd}})/2\bigr)} .
+\frac{\sin\bigl((j_2+1)(\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2\bigr)} .
 $$</p>
-<p>The two factors are the same function of the two conjugate complex parameters $\theta_{\mathrm{axr}}\mp i\theta_{\mathrm{rpd}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rpd}}=0$ both reduce to the $SU(2)$ character $\frac{\sin((j_i+1)\theta_{\mathrm{axr}}/2)}{\sin(\theta_{\mathrm{axr}}/2)}$, bounded and periodic; at $\theta_{\mathrm{axr}}=0$ both become hyperbolic, $\frac{\sinh((j_i+1)\theta_{\mathrm{rpd}}/2)}{\sinh(\theta_{\mathrm{rpd}}/2)}$, and <strong>unbounded</strong> in $\theta_{\mathrm{rpd}}$. That unboundedness is the whole content of the next two sections.</p>
-<p>Writing the formula with a compact factor of argument $\theta_{\mathrm{axr}}$ and a hyperbolic factor of argument $\theta_{\mathrm{rpd}}$ — which is a common shortcut in the literature — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.</p>
+<p>The two factors are the same function of the two conjugate complex parameters $\theta_{\mathrm{axr}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the $SU(2)$ character $\frac{\sin((j_i+1)\theta_{\mathrm{axr}}/2)}{\sin(\theta_{\mathrm{axr}}/2)}$, bounded and periodic; at $\theta_{\mathrm{axr}}=0$ both become hyperbolic, $\frac{\sinh((j_i+1)\theta_{\mathrm{rap}}/2)}{\sinh(\theta_{\mathrm{rap}}/2)}$, and <strong>unbounded</strong> in $\theta_{\mathrm{rap}}$. That unboundedness is the whole content of the next two sections.</p>
+<p>Writing the formula with a compact factor of argument $\theta_{\mathrm{axr}}$ and a hyperbolic factor of argument $\theta_{\mathrm{rap}}$ — which is a common shortcut in the literature — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.</p>
 <h2 id="the-general-representation">The General Representation</h2>
 <h3 id="the-construction">The Construction</h3>
 <p>The representation $(m,n)$ is the tensor product of the spin-$m$ and spin-$n$ representations of the two $\mathfrak{sl}_2$ summands. The rotation generators act diagonally on the two factors, $J_{\imath}=J^{(m)}_{\imath}\otimes I+I\otimes J^{(n)}_{\imath}$, and the boost generators act with opposite signs, $K_{\imath}=J^{(m)}_{\imath}\otimes I-I\otimes J^{(n)}_{\imath}$: that sign is the reason the complexified algebra splits into two commuting triples while the real form does not.</p>
@@ -164,7 +164,7 @@ $$</p>
 <h3 id="the-theorem">The Theorem</h3>
 <p><strong>A finite-dimensional unitary representation of a non-compact semisimple group is trivial.</strong> The Lorentz group is non-compact semisimple, so the only unitary finite-dimensional representation is the scalar.</p>
 <h3 id="the-mechanism">The Mechanism</h3>
-<p>Suppose a representation of dimension greater than one were unitary. Then for every real $\theta_{\mathrm{rpd}}$ the operator $\rho(\exp(\theta_{\mathrm{rpd}} K_z))$ would be unitary, hence of operator norm exactly one, and all its eigenvalues would have modulus one. But the eigenvalues are $e^{w\theta_{\mathrm{rpd}}}$ with $w$ running over the real differences of weights, and the extreme one is $e^{(m+n)\theta_{\mathrm{rpd}}}$, which has modulus $e^{(m+n)\theta_{\mathrm{rpd}}}$. For $\theta_{\mathrm{rpd}}\neq0$ and $m+n&gt;0$ that is not one.</p>
+<p>Suppose a representation of dimension greater than one were unitary. Then for every real $\theta_{\mathrm{rap}}$ the operator $\rho(\exp(\theta_{\mathrm{rap}} K_z))$ would be unitary, hence of operator norm exactly one, and all its eigenvalues would have modulus one. But the eigenvalues are $e^{w\theta_{\mathrm{rap}}}$ with $w$ running over the real differences of weights, and the extreme one is $e^{(m+n)\theta_{\mathrm{rap}}}$, which has modulus $e^{(m+n)\theta_{\mathrm{rap}}}$. For $\theta_{\mathrm{rap}}\neq0$ and $m+n&gt;0$ that is not one.</p>
 <p>So the failure is not a technicality of the inner product's choice: the spectrum itself forbids it. A representation is unitarisable only if its boost eigenvalues are purely imaginary, and here they are real.</p>
 <h3 id="the-compact-contrast">The Compact Contrast</h3>
 <p>Restricted to $SU(2)$, every finite-dimensional representation is unitary, because the rotation eigenvalues are $e^{i(\cdot)}$ and therefore on the unit circle. The defect is exactly the measure of how far the boost is from that situation: the boost's spectrum sits on the real axis where the rotation's sits on the circle.</p>
@@ -212,7 +212,7 @@ d(m,n):=\max\operatorname{spec}\bigl(\rho(K_z)\bigr)=m+n=\tfrac12(j_1+j_2).
 $$</p>
 <p>It is the growth rate of the representation under a boost:</p>
 <p>$$
-\bigl\lVert\rho\bigl(\exp(\theta_{\mathrm{rpd}} K_z)\bigr)\bigr\rVert\sim e^{d\theta_{\mathrm{rpd}}},\qquad \theta_{\mathrm{rpd}}\to\infty.
+\bigl\lVert\rho\bigl(\exp(\theta_{\mathrm{rap}} K_z)\bigr)\bigr\rVert\sim e^{d\theta_{\mathrm{rap}}},\qquad \theta_{\mathrm{rap}}\to\infty.
 $$</p>
 <h3 id="the-values">The Values</h3>
 <div class="table-scroll"><table>
@@ -232,22 +232,22 @@ $$</p>
 <tr>
 <td>$(1,0)$, $(0,1)$</td>
 <td>$\tfrac12$</td>
-<td>$e^{\theta_{\mathrm{rpd}}/2}$</td>
+<td>$e^{\theta_{\mathrm{rap}}/2}$</td>
 </tr>
 <tr>
 <td>$(1,1)$</td>
 <td>$1$</td>
-<td>$e^{\theta_{\mathrm{rpd}}}$</td>
+<td>$e^{\theta_{\mathrm{rap}}}$</td>
 </tr>
 <tr>
 <td>$(2,0)$</td>
 <td>$1$</td>
-<td>$e^{\theta_{\mathrm{rpd}}}$</td>
+<td>$e^{\theta_{\mathrm{rap}}}$</td>
 </tr>
 <tr>
 <td>$(2,2)$</td>
 <td>$2$</td>
-<td>$e^{2\theta_{\mathrm{rpd}}}$</td>
+<td>$e^{2\theta_{\mathrm{rap}}}$</td>
 </tr>
 </tbody>
 </table></div>
@@ -268,7 +268,7 @@ $$</p>
 <h3 id="the-two-valued-and-single-valued-labels">The Two-Valued and Single-Valued Labels</h3>
 <p>The centre $\{\pm I\}$ of the double cover acts on $(m,n)$ as $(-1)^{j_1+j_2}$. So the parity of $j_1+j_2$ decides whether the representation is single-valued on the Lorentz group or only on its double cover: $(1,1)$, the four-vector, is single-valued, and $(1,0)$, the self-dual spinor, is two-valued. The defect does not distinguish the two cases — $(1,0)$ and $(1,1)$ differ by a factor two in dimension and by a factor two in defect — so unitarity and single-valuedness are independent obstructions.</p>
 <h2 id="summary">Summary</h2>
-<p>The finite-dimensional representations of the Lorentz algebra are labelled $(\tfrac{j_1}{2},\tfrac{j_2}{2})$, of dimension $(j_1+1)(j_2+1)$, with character $\chi=\frac{\sin((j_1+1)(\theta_{\mathrm{axr}}-i\theta_{\mathrm{rpd}})/2)}{\sin((\theta_{\mathrm{axr}}-i\theta_{\mathrm{rpd}})/2)}\frac{\sin((j_2+1)(\theta_{\mathrm{axr}}+i\theta_{\mathrm{rpd}})/2)}{\sin((\theta_{\mathrm{axr}}+i\theta_{\mathrm{rpd}})/2)}$ on the torus. The boost's eigenvalues are the differences of the two weights and the largest is $\tfrac12(j_1+j_2)$, so under a boost the representation's norm grows like $e^{\frac12(j_1+j_2)\theta_{\mathrm{rpd}}}$. That growth is the unitarity defect, and it forbids a positive-definite invariant form for every representation except the scalar. Invariant Hermitian forms exist exactly for the self-conjugate labels $m=n$, and they are indefinite whenever nontrivial; the four-vector's is the Minkowski form, whose single negative sign is the geometry of spacetime rather than a flaw.</p>
+<p>The finite-dimensional representations of the Lorentz algebra are labelled $(\tfrac{j_1}{2},\tfrac{j_2}{2})$, of dimension $(j_1+1)(j_2+1)$, with character $\chi=\frac{\sin((j_1+1)(\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2)}{\sin((\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2)}\frac{\sin((j_2+1)(\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2)}{\sin((\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2)}$ on the torus. The boost's eigenvalues are the differences of the two weights and the largest is $\tfrac12(j_1+j_2)$, so under a boost the representation's norm grows like $e^{\frac12(j_1+j_2)\theta_{\mathrm{rap}}}$. That growth is the unitarity defect, and it forbids a positive-definite invariant form for every representation except the scalar. Invariant Hermitian forms exist exactly for the self-conjugate labels $m=n$, and they are indefinite whenever nontrivial; the four-vector's is the Minkowski form, whose single negative sign is the geometry of spacetime rather than a flaw.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -291,7 +291,7 @@ $$</p>
 <td>the rotation angle of the torus element</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{rpd}}$</td>
+<td>$\theta_{\mathrm{rap}}$</td>
 <td>the boost rapidity of the torus element</td>
 </tr>
 <tr>

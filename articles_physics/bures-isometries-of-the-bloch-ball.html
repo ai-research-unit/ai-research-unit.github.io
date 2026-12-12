@@ -86,7 +86,7 @@
 <li>Latitude and entropy are visible to it; the boost that connects two observers is not.</li>
 <li>A boost scales the round metric of the pure-state sphere by a point-dependent factor and preserves every angle, verified to $1.2\times10^{-6}$ on a finite-difference probe that is limited by the probe.</li>
 </ol>
-<p>The notation is that of the foundational articles. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}$ real and $r=\lvert\vec s_{\Psi}\rvert&lt;1$; the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; the star is the anti-involution fixing $\mathbb{B}_{\Psi}$; the scalar part is $\mathrm{Sc}\tilde Q$, and the trace of the $2\times2$ image is twice it. The rapidity is $\theta_{\mathrm{rpd}}$, the boost rotor is $\tilde U_{\mathrm b}=\cosh(\theta_{\mathrm{rpd}}/2)e_t+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u$ and the rotation rotor is $\tilde U_{\mathrm r}=\cos(\theta/2)e_t+\sin(\theta/2)\vec u$, both of unit norm. The Bures distance is the angle convention $d_{B}=\arccos F$, with $F$ the fidelity, so that two pure states at Bloch angle $\xi_{\mathrm{pot}}$ are at $d_{B}=\xi_{\mathrm{pot}}/2$.</p>
+<p>The notation is that of the foundational articles. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}$ real and $r=\lvert\vec s_{\Psi}\rvert&lt;1$; the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; the star is the anti-involution fixing $\mathbb{B}_{\Psi}$; the scalar part is $\mathrm{Sc}\tilde Q$, and the trace of the $2\times2$ image is twice it. The rapidity is $\theta_{\mathrm{rap}}$, the boost rotor is $\tilde U_{\mathrm b}=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ and the rotation rotor is $\tilde U_{\mathrm r}=\cos(\theta/2)e_t+\sin(\theta/2)\vec u$, both of unit norm. The Bures distance is the angle convention $d_{B}=\arccos F$, with $F$ the fidelity, so that two pure states at Bloch angle $\xi_{\mathrm{pot}}$ are at $d_{B}=\xi_{\mathrm{pot}}/2$.</p>
 <p>The hemisphere is not re-derived here. <em>The Fubini–Study Geometry and the Biquaternion Norm</em> proves that the Bures ball is the northern hemisphere of a round three-sphere of radius $\tfrac12$, with the maximally mixed state at the pole, the pure states on the equator and the latitude equal to the purity. This article takes that picture as a coordinate system and asks what the group does inside it.</p>
 <p>The companion articles supply the pieces:</p>
 <ul>
@@ -114,7 +114,7 @@
 <tbody>
 <tr>
 <td>$2\,\mathrm{Sc}$ of the image</td>
-<td>$\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}$</td>
+<td>$\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}$</td>
 <td>unchanged</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@ $$
 $$
 by the cyclicity of the trace in the defining representation. The right side equals $2\,\mathrm{Sc}\,\tilde Q$ for every $\tilde Q$ if and only if $\tilde U^{*}\tilde U=1$, which is the unitarity of $\tilde U$. On the group, $\tilde U=\tilde L\tilde R$ gives $\tilde U^{*}\tilde U=\tilde R^{*}\tilde L^{2}\tilde R$, so unitarity holds if and only if $\tilde L^{2}=1$, and $\tilde L$ positive gives $\tilde L=1$.</p>
 <p>The consequence is that the state space is exactly the set the rotations preserve. A congruence carries states to states when it carries the normalised slice to itself, and the slice is the level set $2\,\mathrm{Sc}=1$. So the congruences that act on the state space are the rotations, and this is the statement the corpus records as claim six of <em>States, Observables and the Born Weight</em>. Verified: a rotation leaves $2\,\mathrm{Sc}$ of a random Hermitian element fixed to $8.9\times10^{-16}$ and a boost changes it by up to $10.09$.</p>
-<p>The boost therefore acts on states only after a projection. The linear image has doubled scalar part $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}$, which is one only at $\theta_{\mathrm{rpd}}=0$; dividing by it produces a map that is defined on the state space and is not linear. So there are two maps, and neither is a channel: the linear one is not trace-preserving and the projected one is not affine.</p>
+<p>The boost therefore acts on states only after a projection. The linear image has doubled scalar part $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}$, which is one only at $\theta_{\mathrm{rap}}=0$; dividing by it produces a map that is defined on the state space and is not linear. So there are two maps, and neither is a channel: the linear one is not trace-preserving and the projected one is not affine.</p>
 <p>The non-affinity is a number. Take the two states of the order-reversal table below, $\vec s_{\Psi}=(0.3,0,0)$ and $\vec s_{\Psi}'=(-0.35,0,0)$, mix them with weight $\digamma_{\mathrm{mix}}=0.4$ and boost along $\vec e_x$ at rapidity $1$: the image of the mixture has coordinate $0.721015$ while the mixture of the images has $0.682370$, a difference of $0.038645$. The same comparison for a rotation of the same angle differs by $1.1\times10^{-16}$. A channel is affine on the state space by definition, so no boost is a channel.</p>
 <h3 id="the-channel-interpretation">The channel interpretation</h3>
 <p>The Bures metric is the metric of the channel category, and this is why it cannot see the boost. The Bures metric is monotone under completely positive trace-preserving maps, which is Petz's theorem, and it is the smallest of the monotone metrics. A monotone metric is one for which every channel is a contraction, so its isometries must be realised by channels that are themselves reversible, and the reversible channels are the unitary ones. So the isometries of the Bures metric are the unitary channels, and in this algebra those are the rotations.</p>
@@ -182,11 +182,11 @@ which follows from the lift at once: the centre lifts to $(1,\vec 0)$ and the an
 <p><strong>So the metric sees the shape of a configuration and not its placement.</strong> Two states at the same radii and the same mutual angle are at the same Bures distance wherever they sit in the ball. Everything the metric can say is said in the pair $(r,r')$ and the angle between them, and the direction of the pair is invisible.</p>
 <h2 id="what-the-metric-cannot-see">What the Metric Cannot See</h2>
 <h3 id="the-pole-moves">The pole moves</h3>
-<p>The latitude is measured from a state, and a boost moves that state. The pole of the hemisphere is the maximally mixed state, $\vec s_{\Psi}=0$. A boost carries it to radius $\tanh\theta_{\mathrm{rpd}}$, hence to latitude $\alpha=\arcsin(\tanh\theta_{\mathrm{rpd}})$, and the numbers are the table.</p>
+<p>The latitude is measured from a state, and a boost moves that state. The pole of the hemisphere is the maximally mixed state, $\vec s_{\Psi}=0$. A boost carries it to radius $\tanh\theta_{\mathrm{rap}}$, hence to latitude $\alpha=\arcsin(\tanh\theta_{\mathrm{rap}})$, and the numbers are the table.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>$\theta_{\mathrm{rpd}}$</th>
+<th>$\theta_{\mathrm{rap}}$</th>
 <th>the radius of the image of the pole</th>
 <th>its latitude $\alpha$</th>
 <th>its Bures distance from the pole</th>
@@ -253,18 +253,18 @@ which follows from the lift at once: the centre lifts to $(1,\vec 0)$ and the an
 <p>This is not a paradox and it is worth saying why. Purity is the distance from the maximally mixed state, and that state is frame-dependent by the previous subsection. Any ordering built on it inherits the dependence. The invariant object is the biquaternion norm of the element, which is another number entirely, and the previous article shows that it does not move.</p>
 <h3 id="the-third-law">The third law</h3>
 <p><strong>The pure boundary is at finite Bures distance, so the metric cannot express the third law.</strong> The distance from the centre to the boundary is $\pi/4=0.785398$, and the diameter of the ball is $\pi/2$, attained by two orthogonal pure states. Both are finite. In the Klein metric the same boundary is at infinite distance, and that is the metric in which "unreachable" is a statement about distance.</p>
-<p>The approach to the boundary is exponential in the rapidity, and this is the quantitative form of the difference. A path that runs along an axis with increasing rapidity sits at radius $\tanh\theta_{\mathrm{rpd}}$, and its Bures distance to the boundary point in the same direction is
+<p>The approach to the boundary is exponential in the rapidity, and this is the quantitative form of the difference. A path that runs along an axis with increasing rapidity sits at radius $\tanh\theta_{\mathrm{rap}}$, and its Bures distance to the boundary point in the same direction is
 $$
-d_{B}=\tfrac12\arccos\bigl(\tanh\theta_{\mathrm{rpd}}\bigr),
+d_{B}=\tfrac12\arccos\bigl(\tanh\theta_{\mathrm{rap}}\bigr),
 $$
-which tends to $e^{-\theta_{\mathrm{rpd}}}$ for large rapidity. The table records the ratio, and it tends to one.</p>
+which tends to $e^{-\theta_{\mathrm{rap}}}$ for large rapidity. The table records the ratio, and it tends to one.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>$\theta_{\mathrm{rpd}}$</th>
+<th>$\theta_{\mathrm{rap}}$</th>
 <th>the radius</th>
 <th>$d_{B}$ to the boundary</th>
-<th>$e^{-\theta_{\mathrm{rpd}}}$</th>
+<th>$e^{-\theta_{\mathrm{rap}}}$</th>
 <th>the ratio</th>
 </tr>
 </thead>
@@ -329,7 +329,7 @@ which tends to $e^{-\theta_{\mathrm{rpd}}}$ for large rapidity. The table record
 <h2 id="summary">Summary</h2>
 <p>The group splits into a boost and a rotation, and only the rotation preserves $2\,\mathrm{Sc}$. The polar decomposition $\tilde U=\tilde L\tilde R$ is unique, the linear congruence by $\tilde U$ preserves $2\,\mathrm{Sc}$ for every element if and only if $\tilde U$ is unitary, and on the group that means $\tilde L=1$. So the congruences that carry states to states are the rotations, which is why the state space is preserved by $U(2)$ and by nothing larger.</p>
 <p>The Bures metric is the metric of the channel category, and a boost is not a channel. The linear congruence of a boost is completely positive and not trace-preserving; the projected map is trace-preserving and not affine, with a non-affinity of $0.0112$ against $1.1\times10^{-16}$ for a rotation. The Bures metric is monotone under channels and its isometries are the unitary channels, which are the rotations. So the metric is blind to the boost for a structural reason and not by accident.</p>
-<p>Four consequences follow, and each is a number. The pole moves to latitude $\arcsin(\tanh\theta_{\mathrm{rpd}})$, so purity is a frame-dependent coordinate. Two states at radii $0.30$ and $0.35$ reverse their order under a boost of rapidity one, becoming $0.8642$ and $0.5612$. The pure boundary is at the finite Bures distance $\pi/4$, and the gap along such a path closes as $e^{-\theta_{\mathrm{rpd}}}$, so the third law is a statement about the group parameter and not about distance.</p>
+<p>Four consequences follow, and each is a number. The pole moves to latitude $\arcsin(\tanh\theta_{\mathrm{rap}})$, so purity is a frame-dependent coordinate. Two states at radii $0.30$ and $0.35$ reverse their order under a boost of rapidity one, becoming $0.8642$ and $0.5612$. The pure boundary is at the finite Bures distance $\pi/4$, and the gap along such a path closes as $e^{-\theta_{\mathrm{rap}}}$, so the third law is a statement about the group parameter and not about distance.</p>
 <p>What survives is the conformal class of the boundary. A boost scales the round metric of the pure-state sphere by a point-dependent factor and by the same factor in every direction at a point — the two principal scale factors agree to $1.2\times10^{-6}$ — while the lengths change, from $1.570796$ to $0.952036$ on the sample pair. So the group acts on the boundary by conformal maps, and that is the only place where the full six-dimensional action is visible in the geometry of the state space.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -377,7 +377,7 @@ which tends to $e^{-\theta_{\mathrm{rpd}}}$ for large rapidity. The table record
 <td>the rotation factor, real of unit norm</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{rpd}}$</td>
+<td>$\theta_{\mathrm{rap}}$</td>
 <td>the rapidity of a boost</td>
 </tr>
 <tr>

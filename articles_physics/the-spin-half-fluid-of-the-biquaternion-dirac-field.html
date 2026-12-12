@@ -104,9 +104,9 @@ $$</p>
 <p>$$
 \tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(i\,e_t+\vec v\bigr),
 \qquad
-\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
 \qquad
-\gamma=\cosh\theta_{\mathrm{rpd}},
+\gamma=\cosh\theta_{\mathrm{rap}},
 \qquad
 \langle\tilde V_{\Phi}\rangle_{\natural}=-1.
 $$</p>
@@ -160,7 +160,7 @@ $$</p>
 <p>The counting is worth writing out because it is the whole obstruction. A closed one-form on four coordinates has, at each event, four components subject to the six conditions $\partial_{\imath} v_{\jmath}=\partial_{\jmath} v_{\imath}$; the solution set is one function. The velocity of the word has four components subject to one condition, $\langle\tilde V_\Phi\rangle_{\natural}=-1$, so it has three functions of the four coordinates. The gap between three and one is two functions at each event, and those two functions are what the word "spin fluid" names. The scalar field has one function, its action, and no gap.</p>
 <p>The two functions have a classical name and the medium has a classical type. Two functions beyond a gradient is the count of a Clebsch pair: a velocity that is not a gradient reads $\vec\nabla_\Phi\xi_{\mathrm{pot},\mathrm{clb}}/m+\alpha_{\mathrm{clb}}\vec\nabla_\Phi\beta_{\mathrm{clb}}/m$, and its vorticity is the wedge of the pair — in the case where that wedge is the whole vorticity, which is the rank-two case and the only rotational case three dimensions allows. The rank question is settled two paragraphs below, in §<em>What the Clebsch reading tells</em>: the vorticity proper is rank two for every solution, and only the raw derivative reaches higher, through the acceleration. What no pair supplies is the orientation, which the Dirac field carries as the rotor and which a classical fluid does not have at all. A medium with a velocity and an independent orientation is a Cosserat medium, a micropolar fluid, and in its relativistic form the Weyssenhoff–Raabe spin fluid; the classical fluid is its constrained case, in which the orientation is locked to the velocity gradient and the stress is symmetric. The kinematics of the spin-half fluid are those of the general member, and <a href="the-clebsch-potentials-and-the-rank-of-the-vorticity.html">The Clebsch Potentials and the Rank of the Vorticity</a> carries the identification with the count.</p>
 <h3 id="the-closure-test-written-out">The closure test, written out</h3>
-<p>The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=i\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rpd}}$ and $\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,</p>
+<p>The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=i\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,</p>
 <p>$$
 i\,\frac{\partial\gamma}{\partial r_{\imath}}
 =\frac{\partial}{\partial r'_t}\bigl(\gamma v_{\imath}\bigr),
@@ -190,15 +190,15 @@ $$</p>
 <h3 id="the-shear-flow-and-the-check">The shear flow, and the check</h3>
 <p>A spatially varying rapidity is enough. Take a frame whose axis is fixed along $\vec e_y$ and whose rapidity varies with $r_x$ only:</p>
 <p>$$
-\theta_{\mathrm{rpd}}(r_x)=0.4+0.2\sin(1.3\,r_x),
+\theta_{\mathrm{rap}}(r_x)=0.4+0.2\sin(1.3\,r_x),
 \qquad
 \vec u_{\mathrm b}=\vec e_y,
 \qquad
-v_{\Phi,y}(r_x)=\sinh\theta_{\mathrm{rpd}}(r_x),
+v_{\Phi,y}(r_x)=\sinh\theta_{\mathrm{rap}}(r_x),
 $$</p>
-<p>the last equality being $\gamma v_y=\cosh\theta_{\mathrm{rpd}}\tanh\theta_{\mathrm{rpd}}=\sinh\theta_{\mathrm{rpd}}$. Then</p>
+<p>the last equality being $\gamma v_y=\cosh\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$. Then</p>
 <p>$$
-\omega_{xy}=\frac{\partial v_{\Phi,y}}{\partial r_x}=\cosh\theta_{\mathrm{rpd}}\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r_x}\ne0,
+\omega_{xy}=\frac{\partial v_{\Phi,y}}{\partial r_x}=\cosh\theta_{\mathrm{rap}}\,\frac{\partial\theta_{\mathrm{rap}}}{\partial r_x}\ne0,
 $$</p>
 <p>and the flow has a circulation around any loop in the $xy$ plane that spans a difference of rapidity. The check was run with unit speed and the rapidity profile above. At $r_x=0.2$, $0.7$ and $1.1$ the difference quotient of $v_{\Phi,y}$ and the closed form $\cosh\theta\,\partial\theta/\partial r_x$ agreed to $1.1\times10^{-10}$ or better, with two of the three agreeing to the last bit. The circulation of the flow, $\oint v_{\Phi,y}\,dr_x$ around the unit square $0\le r_x\le1$, $0\le r_y\le1$ and equal by Stokes to $\int\!\int\omega_{xy}\,dr_xdr_y$ over it, was $0.217\,277\,988\,784\,168\,5$ against the closed form $[\sinh\theta(1)-\sinh\theta(0)]=0.217\,277\,988\,784\,168\,5$, agreeing to all fifteen digits printed. The same loop on the scalar flow of a quadratic action gave a curl of exactly zero.</p>
 <p>So the vorticity is real, it is produced by the frame's gradient alone, and the scalar sector cannot produce it. That is the difference the title of this article names.</p>
@@ -460,11 +460,11 @@ $$</p>
 <td>Proper density</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{rpd}}$</td>
+<td>$\theta_{\mathrm{rap}}$</td>
 <td>Rapidity of the boost</td>
 </tr>
 <tr>
-<td>$\gamma=\cosh\theta_{\mathrm{rpd}}$</td>
+<td>$\gamma=\cosh\theta_{\mathrm{rap}}$</td>
 <td>Lorentz factor</td>
 </tr>
 <tr>
@@ -472,7 +472,7 @@ $$</p>
 <td>Unit vector of the boost axis</td>
 </tr>
 <tr>
-<td>$\vec v=\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$</td>
+<td>$\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$</td>
 <td>Three-velocity</td>
 </tr>
 <tr>
