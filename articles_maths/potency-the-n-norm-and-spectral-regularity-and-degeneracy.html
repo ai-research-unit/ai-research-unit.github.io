@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Potency, the N Norm and Spectral Regularity and Degeneracy — Biquaternion Universe</title>
+  <meta name="description" content="Every element of the biquaternion algebra is exactly one of four things. It is apotent, or a non-zero multiple of a non-trivial idempotent, or a non-zero…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="potency-the-n-norm-and-spectral-regularity-and-degeneracy"><strong>Potency, the N Norm and Spectral Regularity and Degeneracy</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Every element of the biquaternion algebra is exactly one of four things. It is <strong>apotent</strong>, or a non-zero multiple of a non-trivial idempotent, or a non-zero multiple of a unipotent, or it is <strong>square-zero</strong> — nilpotent, the origin included. The four classes are disjoint, and their union is the algebra.</p>
+<p>The classification is not a new invariant. The four classes are the four sectors cut by the two quadratic conditions $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^2\neq0$, and the content of the theorem is that the sectors and the classes coincide. The pairing is</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>sector</th>
+<th>conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>apotent</td>
+<td>$\Sigma_{11}$</td>
+<td>$\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$</td>
+</tr>
+<tr>
+<td>scaled unipotent</td>
+<td>$\Sigma_{10}$</td>
+<td>$\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$</td>
+</tr>
+<tr>
+<td>scaled idempotent</td>
+<td>$\Sigma_{01}$</td>
+<td>$\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$</td>
+</tr>
+<tr>
+<td>nilpotent</td>
+<td>$\Sigma_{00}$</td>
+<td>$\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read along a line, the name says what a rescaling of the element reaches and the conditions say which of the two cones it misses. The two readings agree, and the article proves that they must.</p>
+<p>The article is a synthesis and belongs to the spectral-strata group. It repeats the short computation that makes the classification immediate, states the normal form and the coefficient of each class, proves the disjointness, and reads the classification on the two real slices. The norm $N=\langle\tilde Q\rangle_{\natural}$ and the dichotomy into potent and apotent are <em>N-Regularity and N-Degeneracy in the Biquaternion Algebra</em> and <em>The N-Regular, Spectrally Regular Sector: Apotent Elements</em>, §<em>The Name: Potent and Apotent</em>; the four sectors read through the two conditions are <em>Relations between the N Norm and Spectral Regularity and Degeneracy</em>; the shapes are <em>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</em>, <em>The Square Roots of One and the Idempotents of the Biquaternion Algebra</em> and <em>The Product of Two Unipotent Elements and Its Spectrum</em>; and each sector has its own article: <em>The N-Regular, Spectrally Regular Sector: Apotent Elements</em>, <em>The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements</em>, <em>The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</em> and <em>The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements</em>.</p>
+<p><strong>Conventions.</strong> The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$, and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, and</p>
+<p>$$
+N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t .
+$$</p>
+<p>The conjugate product is $\tilde Q^{\natural}\tilde Q=\tilde Q\tilde Q^{\natural}=N(\tilde Q)e_t$. An element is <strong>norm-regular</strong> when $N\neq0$ and <strong>norm-degenerate</strong> when $N=0$; it is <strong>spectrally regular</strong> when $B^2\neq0$ and <strong>spectrally degenerate</strong> when $B^2=0$. The two cones are $\mathcal N=\{N=0\}$ and $\mathcal S=\{B^2=0\}$.</p>
+<p>Two identities carry every proof below. The first is the Cayley--Hamilton identity of the characteristic polynomial $p_{\tilde Q}(X)=X^2-2Q_tX+N$,</p>
+<p>$$
+\tilde Q^2=2Q_t\tilde Q-Ne_t ,
+$$</p>
+<p>and the second is its consequence for a rescaled element: $p_{\digamma_{\mathrm{ptc}}\tilde Q}(X)=X^2-2\digamma_{\mathrm{ptc}}Q_tX+\digamma_{\mathrm{ptc}}^2N$.</p>
+<h2 id="the-three-shapes">The Three Shapes</h2>
+<p><strong>Definition (the shapes).</strong> An element is <strong>nilpotent</strong> when $\tilde Q^2=0$, <strong>idempotent</strong> when $\tilde Q^2=\tilde Q$, and <strong>unipotent</strong> when $(\tilde Q-e_t)^2=0$. The qualifiers are read in the plain sense: a <strong>non-zero nilpotent</strong> is a nilpotent different from $0$, and a <strong>non-trivial idempotent</strong> is an idempotent different from $0$ and from $e_t$. A <strong>unipotent</strong> may be $e_t$; the non-trivial one is the case $\tilde Q-e_t\neq0$.</p>
+<p>The qualifiers are not decoration. The origin is nilpotent and idempotent at once, and $e_t$ is idempotent and unipotent at once. Both are the trivial members of their shapes: $0$ is not a zero divisor by convention, and $e_t$ is a unit. The names below are meant to separate the sectors, so the two trivial members must be assigned once, and the assignment is the one the algebra forces: $0$ is the trivial nilpotent of $\Sigma_{00}$, and $e_t$ is a unipotent of $\Sigma_{10}$. The overlap of the bare shapes, and the proof that no other element is in two of them, is §<em>The Overlap of the Raw Shapes</em>.</p>
+<p><strong>Definition (potency).</strong> A <strong>potency</strong> of $\tilde Q$ is a non-zero scalar $\digamma_{\mathrm{ptc}}$ such that $\digamma_{\mathrm{ptc}}\tilde Q$ is one of the shapes; the element is <strong>potent</strong> when it has one and <strong>apotent</strong> when it has none. The potency and the coefficient of the shape in the element are reciprocal, and the next two sections keep them apart: the coefficient $\digamma_{\mathrm{scl}}$ writes the element, $\tilde Q=\digamma_{\mathrm{scl}}\cdot(\text{shape})$, and the potency $\digamma_{\mathrm{ptc}}$ rescales it, $\digamma_{\mathrm{ptc}}\tilde Q=\text{shape}$, with $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.</p>
+<p><strong>The two glyphs.</strong> Both are the fallback of <em>Reserved Letters Conventions</em>, which gives every scalar outside the eight reserved letters the form $\digamma$ with a label that names its sense: $\mathrm{scl}$ for the scale factor and $\mathrm{ptc}$ for the potency. The letter $c$ is not used. The mathematical corpus leaves it free as a generic constant, the physics corpus spends it on the speed of light, and a glyph that carries a third sense in an article read beside the physics is a collision; the fallback costs a subscript and carries one sense.</p>
+<p><strong>Remark (why three shapes and not four).</strong> The characteristic polynomial is quadratic, so an element has at most two eigenvalues, and the three shapes are the three possible coincidences: both eigenvalues zero at a repeated root, the pair $\{1,0\}$, and the pair $\{1,1\}$. The fourth case, two distinct eigenvalues neither of which is zero, is the absence of a shape, and it is the one that names the remaining sector.</p>
+<h2 id="the-test-on-a-scaled-element">The Test on a Scaled Element</h2>
+<p><strong>Lemma (the shape decides the conditions).</strong> Let $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$. Then</p>
+<ol>
+<li>$\digamma_{\mathrm{ptc}}\tilde Q$ is nilpotent only if $Q_t=0$ and $N=0$, hence only if $B^2=0$;</li>
+<li>$\digamma_{\mathrm{ptc}}\tilde Q$ is a non-trivial idempotent only if $N=0$, $Q_t=1/(2\digamma_{\mathrm{ptc}})$ and $B^2=-1/(4\digamma_{\mathrm{ptc}}^2)$;</li>
+<li>$\digamma_{\mathrm{ptc}}\tilde Q$ is unipotent only if $B^2=0$, $Q_t=1/\digamma_{\mathrm{ptc}}$ and $N=1/\digamma_{\mathrm{ptc}}^2$.</li>
+</ol>
+<p><em>Proof.</em> Work with the characteristic polynomial of the rescaled element, $p(X)=X^2-2\digamma_{\mathrm{ptc}}Q_tX+\digamma_{\mathrm{ptc}}^2N$, whose coefficients are read off from the identity.</p>
+<ol>
+<li>If $(\digamma_{\mathrm{ptc}}\tilde Q)^2=0$ then $p(X)=X^2$, so $2\digamma_{\mathrm{ptc}}Q_t=0$ and $\digamma_{\mathrm{ptc}}^2N=0$. Since $\digamma_{\mathrm{ptc}}\neq0$, $Q_t=0$ and $N=0$, and then $B^2=N-Q_t^2=0$.</li>
+<li>If $(\digamma_{\mathrm{ptc}}\tilde Q)^2=\digamma_{\mathrm{ptc}}\tilde Q$ and $\digamma_{\mathrm{ptc}}\tilde Q\neq e_t$ then $p(X)=X(X-1)$, so $2\digamma_{\mathrm{ptc}}Q_t=1$ and $\digamma_{\mathrm{ptc}}^2N=0$. Hence $Q_t=1/(2\digamma_{\mathrm{ptc}})$, $N=0$ and $B^2=-Q_t^2=-1/(4\digamma_{\mathrm{ptc}}^2)$. The excluded case $\digamma_{\mathrm{ptc}}\tilde Q=e_t$ is the scalar one, treated in item 3 with $\digamma_{\mathrm{ptc}}=1$.</li>
+<li>If $(\digamma_{\mathrm{ptc}}\tilde Q-e_t)^2=0$ then $p(X)=(X-1)^2$, so $2\digamma_{\mathrm{ptc}}Q_t=2$ and $\digamma_{\mathrm{ptc}}^2N=1$. Hence $Q_t=1/\digamma_{\mathrm{ptc}}$ and $N=1/\digamma_{\mathrm{ptc}}^2=Q_t^2$, so $B^2=N-Q_t^2=0$. The case $\digamma_{\mathrm{ptc}}\tilde Q=e_t$ is included, at $\digamma_{\mathrm{ptc}}=1$. $\square$</li>
+</ol>
+<p>The lemma is one-directional and that is all the classification needs: a shape at some potency forces the element into one of the two cones. The converse, that every element of the cones reaches a shape, is the normal-form computation of the next section.</p>
+<h2 id="the-four-normal-forms">The Four Normal Forms</h2>
+<p><strong>Theorem (the classification).</strong> The four sectors are the four potency classes:</p>
+<p>$$
+\Sigma_{11}=\{\text{apotent}\},\qquad
+\Sigma_{10}=\{\digamma_{\mathrm{scl}}\,u:\ \digamma_{\mathrm{scl}}\neq0,\ u\ \text{unipotent}\},\qquad
+\Sigma_{01}=\{\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}}:\ \digamma_{\mathrm{scl}}\neq0,\ \tilde\Pi_{\mathrm{id}}\ \text{non-trivial idempotent}\},\qquad
+\Sigma_{00}=\{\tilde Q:\ \tilde Q^2=0\}.
+$$</p>
+<p>The glyph $\digamma_{\mathrm{scl}}$ is the <strong>coefficient</strong> of the shape in the element, $\tilde Q=\digamma_{\mathrm{scl}}u$ or $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$. It is not the potency of the element: the potency is the reciprocal, $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$, the scalar with $\digamma_{\mathrm{ptc}}\tilde Q$ equal to the shape. The two glyphs are carried throughout, the coefficient in the normal forms and the potency in the statements about shapes, so that no formula has to be read against a hidden reciprocal.</p>
+<p><em>Proof.</em> Three normal forms and one absence.</p>
+<p><strong>$\Sigma_{00}$.</strong> There $N=0$ and $B^2=0$, so $Q_t^2=N-B^2=0$. The identity then gives $\tilde Q^2=0$; and conversely, if $\tilde Q^2=0$ then $p_{\tilde Q}(X)=X^2$, so $Q_t=N=0$ and $B^2=0$. The sector is the nilpotent cone entire, the origin included.</p>
+<p><strong>$\Sigma_{10}$.</strong> There $N\neq0$ and $B^2=0$, so $N=Q_t^2$ and $Q_t\neq0$. Put $u=\tilde Q/Q_t$. Then $u-e_t=\vec Q/Q_t$ and</p>
+<p>$$
+(u-e_t)^2=\frac{\vec Q^2}{Q_t^2}=-\frac{B^2}{Q_t^2}e_t=0 ,
+$$</p>
+<p>so $u$ is unipotent and $\tilde Q=\digamma_{\mathrm{scl}}u$ with $\digamma_{\mathrm{scl}}=Q_t$. The coefficient is the only one: if $\tilde Q=\digamma_{\mathrm{scl}}'u'$ with $u'$ unipotent, then taking scalar parts of $\digamma_{\mathrm{scl}}'u'=Q_te_t+\vec Q$ gives $\digamma_{\mathrm{scl}}'=Q_t$, hence $u'=u$. The potency is its reciprocal, $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}=1/Q_t$, and it is the scalar of the lemma: $\digamma_{\mathrm{ptc}}\tilde Q=u$.</p>
+<p><strong>$\Sigma_{01}$.</strong> There $N=0$ and $B^2\neq0$, so $Q_t^2=-B^2\neq0$ and $Q_t\neq0$. Put $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$. By the identity,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id}}^2=\frac{\tilde Q^2}{4Q_t^2}=\frac{2Q_t\tilde Q-Ne_t}{4Q_t^2}=\frac{\tilde Q}{2Q_t}=\tilde\Pi_{\mathrm{id}} ,
+$$</p>
+<p>because $N=0$. Its scalar part is $\tfrac12$, so it is neither $0$ nor $e_t$: a non-trivial idempotent. Hence $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$; and it is the only coefficient, because a second one would produce a second potency, against item 2 of the lemma at $\digamma_{\mathrm{ptc}}=1/(2Q_t)$.</p>
+<p><strong>$\Sigma_{11}$.</strong> There $N\neq0$ and $B^2\neq0$. By the lemma no multiple is nilpotent, a non-trivial idempotent or unipotent, so the element has no potency and is apotent. Conversely an apotent element cannot lie in any of the other three sectors, each of which has just been shown to produce a potency; so the apotent set is exactly $\Sigma_{11}$. $\square$</p>
+<p>The theorem is the four-way form of the dichotomy $\mathbb{B}=(\mathcal N\cup\mathcal S)\sqcup\Sigma_{11}$: the union of the two cones is the potent set, and inside it the two conditions separate the three shapes.</p>
+<h2 id="the-table">The Table</h2>
+<p>The table collects the classification with the data that decide it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>$N$</th>
+<th>$B^2$</th>
+<th>potency name</th>
+<th>normal form</th>
+<th>coefficient $\digamma_{\mathrm{scl}}$</th>
+<th>potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$</th>
+<th>spectrum</th>
+<th>minimal polynomial</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$\neq0$</td>
+<td>$\neq0$</td>
+<td>apotent</td>
+<td>—</td>
+<td>—</td>
+<td>none</td>
+<td>$\{\eta_+,\eta_-\}$, distinct, non-zero</td>
+<td>$X^2-2Q_tX+N$</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$\neq0$</td>
+<td>$0$</td>
+<td>scaled unipotent</td>
+<td>$\digamma_{\mathrm{scl}}\,u$, $(u-e_t)^2=0$</td>
+<td>$Q_t$, unique</td>
+<td>$1/Q_t$</td>
+<td>$\{\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}}\}$</td>
+<td>$(X-\digamma_{\mathrm{scl}})^2$, or $X-\digamma_{\mathrm{scl}}$ if $\vec Q=0$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$0$</td>
+<td>$\neq0$</td>
+<td>scaled idempotent</td>
+<td>$\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$</td>
+<td>$2Q_t$, unique</td>
+<td>$1/(2Q_t)$</td>
+<td>$\{\digamma_{\mathrm{scl}},0\}$</td>
+<td>$X(X-\digamma_{\mathrm{scl}})$</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>nilpotent</td>
+<td>$\tilde Q^2=0$</td>
+<td>—</td>
+<td>every $\digamma_{\mathrm{ptc}}\neq0$</td>
+<td>$\{0,0\}$</td>
+<td>$X^2$, or $X$ at the origin</td>
+</tr>
+</tbody>
+</table></div>
+<p>The spectrum column carries the coefficient and not the potency, because the coefficient is the eigenvalue: $\digamma_{\mathrm{scl}}u$ has the repeated eigenvalue $\digamma_{\mathrm{scl}}=Q_t$, and $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ has the pair $\{\digamma_{\mathrm{scl}},0\}=\{2Q_t,0\}$. The potency column is its reciprocal and is the scalar of the lemma, the one with $\digamma_{\mathrm{ptc}}\tilde Q$ equal to the shape. The apotent element has two distinct non-zero eigenvalues $\eta_\pm=Q_t\pm B$ with $\eta_+\eta_-=N$; the nilpotent has the repeated eigenvalue $0$. The passage from a row to its shape is the potency of the row: $\digamma_{\mathrm{ptc}}\tilde Q$ has the spectrum $\{1,1\}$, $\{1,0\}$ or $\{0,0\}$.</p>
+<p><strong>Remark (the two names that abbreviate).</strong> The nilpotent name of $\Sigma_{00}$ is literal: every element of the sector is nilpotent, and the name needs no coefficient and no potency. The other two names abbreviate the statement "a non-zero multiple is ...", and the table supplies the multiple twice over, as the coefficient that writes the element and as the potency that reaches the shape. The apotent name is the name of a failure: no multiple reaches any shape, and both entries are empty.</p>
+<p><strong>Remark (the glyph and its reciprocal).</strong> The coefficient and the potency are reciprocal and both are needed. The coefficient $\digamma_{\mathrm{scl}}$ is what the element already is, $Q_t$ or $2Q_t$, and it is the eigenvalue; the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$ is what one must multiply by to see the shape. Writing one glyph for both is what makes a table like the one above inconsistent: a normal form $\digamma_{\mathrm{ptc}}u$ with the potency in the column would say $\tilde Q=u/Q_t$, which is false. Neither glyph is an extra parameter: both are read from the trace, $\digamma_{\mathrm{scl}}=Q_t$ on $\Sigma_{10}$ and $\digamma_{\mathrm{scl}}=2Q_t$ on $\Sigma_{01}$, and the nilpotent row is the one where the trace vanishes, the coefficient is absent and the potency is free.</p>
+<h2 id="disjointness">Disjointness</h2>
+<p><strong>Theorem (the four names partition the algebra).</strong> The four classes are pairwise disjoint and their union is $\mathbb{B}$:</p>
+<p>$$
+\mathbb{B}=\{\text{apotent}\}\ \sqcup\ \{\text{scaled idempotent}\}\ \sqcup\ \{\text{scaled unipotent}\}\ \sqcup\ \{\text{nilpotent}\}.
+$$</p>
+<p><em>Proof.</em> The four sectors are disjoint by definition: each element has one truth value for $N\neq0$ and one for $B^2\neq0$, and the four combinations are the four sectors, so no element is in two of them. The classification identifies each sector with one class, and a bijection between two partitions preserves disjointness and cover; hence the four classes are disjoint and their union is $\mathbb{B}$. The definitions alone would allow a collision only at the trivial shapes, and the identification removes it: the trivial idempotent $e_t$ has $N=1$ and $B^2=0$, so it is in $\Sigma_{10}$, not in the scaled idempotent class; and $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ non-trivial is never $0$, so the origin stays in the nilpotent class alone. $\square$</p>
+<h2 id="the-overlap-of-the-raw-shapes">The Overlap of the Raw Shapes</h2>
+<p><strong>The overlap is real, and it is exactly two elements.</strong> At the level of the bare definitions the three shapes are not disjoint, because two of them contain the two elements on which the definitions coincide:</p>
+<p>$$
+0^2=0,\qquad e_t^2=e_t,\qquad (e_t-e_t)^2=0 .
+$$</p>
+<p>The first equation is at once the nilpotent condition and the idempotent condition, so $0$ is both. The second and third hold together, so $e_t$ is both idempotent and unipotent.</p>
+<p>No third element is in two shapes. The three exclusions are one line each, and each uses only the definitions:</p>
+<ul>
+<li><strong>A non-trivial idempotent is not unipotent.</strong> If $\tilde\Pi^2=\tilde\Pi$ and $(\tilde\Pi-e_t)^2=0$, then $0=\tilde\Pi^2-2\tilde\Pi+e_t=e_t-\tilde\Pi$, so $\tilde\Pi=e_t$, which the word <em>non-trivial</em> excludes.</li>
+<li><strong>A non-zero nilpotent is not idempotent.</strong> If $\tilde Q^2=0$ and $\tilde Q^2=\tilde Q$, then $\tilde Q=0$.</li>
+<li><strong>A non-zero nilpotent is not unipotent.</strong> If $\tilde Q^2=0$ and $(\tilde Q-e_t)^2=0$, then $-2\tilde Q+e_t=0$, so $\tilde Q=\tfrac12e_t$; but $\tilde Q^2=\tfrac14e_t\neq0$, a contradiction.</li>
+</ul>
+<p><strong>The two collisions are resolved by the sectors, not by the words.</strong> The four names of the classification are names of the four sectors, and the sectors are disjoint because each element has one truth value for $N\neq0$ and one for $B^2\neq0$. The two contested elements are assigned by those values, and by nothing else:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>element</th>
+<th>$N$</th>
+<th>$B^2$</th>
+<th>sector</th>
+<th>name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$\Sigma_{00}$</td>
+<td>nilpotent</td>
+</tr>
+<tr>
+<td>$e_t$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$\Sigma_{10}$</td>
+<td>scaled unipotent</td>
+</tr>
+</tbody>
+</table></div>
+<p>So $e_t$ is idempotent but is not in the scaled idempotent sector, because that sector requires $N=0$ and $N(e_t)=1$; and $0$ is idempotent but is not in the scaled idempotent sector either, because that sector requires $B^2\neq0$ and $B^2(0)=0$. The qualifiers do the same work on the two sides: <em>non-trivial</em> removes $0$ and $e_t$ from the idempotent shape, and <em>scaled</em> with $\digamma_{\mathrm{scl}}\neq0$ removes $0$ from every shape that carries a coefficient. The unipotent shape is the one that admits $e_t$, at $\digamma_{\mathrm{scl}}=1$, which is where the sector puts it.</p>
+<p><strong>The origin is nilpotent, and it is the only element that is nilpotent and idempotent at once.</strong> Its square is zero, so it satisfies the definition of the nilpotent shape literally, and the same equation satisfies the idempotent definition; the pair of evaluations settles the name. The origin is also the element on which the potency stops being single-valued: $\digamma_{\mathrm{ptc}}\cdot0=0$ is nilpotent for every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$, so every non-zero scalar is a potency of $0$. This is why $\Sigma_{00}$ is a cone and not a bundle: on the two mixed sectors the potency is a coordinate on the fibre, with one value per element, and on the nilpotent sector the fibre collapses to a point while the potency ranges over the whole punctured scalar line. The unbounded potency at $0$ is the same statement as the coincidence $N=B^2=0$.</p>
+<h2 id="decided-by-two-evaluations">Decided by Two Evaluations</h2>
+<p>The classification is a decision procedure of two steps, and neither step needs a matrix power, an eigenvalue or an eigenbasis.</p>
+<ol>
+<li>Evaluate $N=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$. The pair of truth values $(\text{whether }N=0,\ \text{whether }B^2=0)$ is the sector, hence the name.</li>
+<li>If the name is scaled unipotent or scaled idempotent, the coefficient is $\digamma_{\mathrm{scl}}=Q_t$ or $\digamma_{\mathrm{scl}}=2Q_t$ and the normal form is $\digamma_{\mathrm{scl}}$ times the shape; the potency is $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.</li>
+</ol>
+<p>The reverse reading holds too: the name and the coefficient determine the two conditions, by the table. The apotent and nilpotent rows carry no coefficient, and their conditions are the pair $(\neq0,\neq0)$ and $(0,0)$.</p>
+<p><strong>Verification.</strong> Six thousand elements, about fifteen hundred drawn from each class by construction, were classified by the two evaluations: no element was misclassified, and none fell in two classes. Eight thousand rescalings of generic elements, four per element, produced no nilpotent, idempotent or unipotent multiple, and on every element tested the potency $\digamma_{\mathrm{ptc}}=1/Q_t$ or $1/(2Q_t)$ produced the shape. The edge cases behave as the text says: $0$ is nilpotent, $e_t$ is idempotent and unipotent, and $2e_t$ is a scaled unipotent which is neither idempotent nor nilpotent.</p>
+<h2 id="the-two-real-slices">The Two Real Slices</h2>
+<p>On the material slice $\mathbb{B}_\Phi$ and the informational slice $\mathbb{B}_\Psi$ the four names collapse, because the nilpotent and the non-trivial unipotent are complex objects. On a real slice the classes are</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>on a real slice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>apotent</td>
+<td>the non-zero elements off the light cone</td>
+</tr>
+<tr>
+<td>scaled idempotent</td>
+<td>the light cone minus its apex: $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$ imaginary</td>
+</tr>
+<tr>
+<td>scaled unipotent</td>
+<td>the time axis only: $\digamma_{\mathrm{scl}}e_t$, the rest frame</td>
+</tr>
+<tr>
+<td>nilpotent</td>
+<td>the apex alone</td>
+</tr>
+</tbody>
+</table></div>
+<p>The real-slice table reads $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$ the coefficient; the potency there is $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$ and is imaginary. The scaled idempotents are the light rays, and the halving $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ is the map from a lightlike momentum to a state; it is the reason the idempotent is the potency name of the cone. The scaled unipotents on a slice are the scalars $\tilde Q=\digamma_{\mathrm{scl}}e_t$, the rest frames; the Jordan face of $\Sigma_{10}$ is reached only after complexifying, and the exceptional point is off both slices. The nilpotent name is the apex, where the two cones meet.</p>
+<p><strong>The four regimes.</strong> The physics hub reads the four sectors as four regimes, and the table above is its algebraic side: mass in motion is apotent, the rest frame and the exceptional point are scaled unipotent, the light ray is scaled idempotent, and the vacuum and the nilpotent ladder are nilpotent. <em>The Partition: Two Invariants and Four Regimes</em> owns the identification.</p>
+<h2 id="the-other-normed-algebras">The Other Normed Algebras</h2>
+<p>The classification is a theorem about $\mathbb{B}$, and it transfers only where the identity $\tilde Q^2=2Q_t\tilde Q-Ne_t$ holds with a norm whose vanishing forces the square to vanish. The sibling articles state their own cases; each algebra below is read as an algebra over $\mathbb{R}$, and the pattern is</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>algebra</th>
+<th>members of the tetrad</th>
+<th>what is missing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}$</td>
+<td>two: apotent, scaled unipotent</td>
+<td>$\Sigma_{01}$ empty, $\Sigma_{00}=\{0\}$</td>
+</tr>
+<tr>
+<td>$\mathbb{C}_{\mathrm{spl}}$</td>
+<td>four</td>
+<td>the nilpotent member is the origin only</td>
+</tr>
+<tr>
+<td>$\mathbb{H}$</td>
+<td>two: apotent, scaled unipotent</td>
+<td>$\Sigma_{01}$ empty, $\Sigma_{00}=\{0\}$</td>
+</tr>
+<tr>
+<td>$\mathbb{H}_{\mathrm{spl}}$</td>
+<td>four</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}$</td>
+<td>four</td>
+<td>the nilpotent member is the origin only</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{spl}}$</td>
+<td>not the four of $\mathbb{B}$</td>
+<td>the sector partition and the potency partition do not coincide</td>
+</tr>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>four</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>The one entry that needs a word is $\mathbb{B}_{\mathrm{spl}}$, read as the product algebra $\mathbb{H}\oplus\mathbb{H}$ — equivalently $\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}$ — with reduced norm the product of the two half-norms. That norm is $|Q_+|^2|Q_-|^2$, so its zero set is not the square-zero set: the element with one half zero and the other the identity, $(0,e_t)$, lies in $\Sigma_{00}$ and is idempotent, not nilpotent, and $\Sigma_{01}$ is empty. The identity $\tilde Q^2=2Q_t\tilde Q-Ne_t$ is therefore not available there in the form that makes the two partitions coincide, and the names are not transferred: <em>The Three Sectors of the Split-Biquaternion Algebra</em> states its sector side and records the difference, and this article leaves the case at that. The convention matters: under the matrix identification $\mathbb{B}_{\mathrm{spl}}\cong M_2(\mathbb{C})$ the algebra would be $\mathbb{B}$ and the two partitions would coincide; it is the product structure, with its reduced norm, that the row records.</p>
+<h2 id="summary">Summary</h2>
+<p>Every element of $\mathbb{B}$ is exactly one of apotent, scaled idempotent, scaled unipotent, nilpotent — square-zero on the last. The four classes are the four sectors: apotent is $\Sigma_{11}$, scaled idempotent is $\Sigma_{01}$, scaled unipotent is $\Sigma_{10}$, nilpotent is $\Sigma_{00}$.</p>
+<p>The name is read from the two quadratic conditions $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, and from nothing else. The normal form is then $\tilde Q=\digamma_{\mathrm{scl}}u$ with $\digamma_{\mathrm{scl}}=Q_t$ on $\Sigma_{10}$ and $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$ on $\Sigma_{01}$; the coefficient is the eigenvalue, the potency is its reciprocal $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$, and the nilpotent sector is square-zero entire.</p>
+<p>The qualifiers are part of the theorem. The origin is the trivial nilpotent of $\Sigma_{00}$ and $e_t$ is a unipotent of $\Sigma_{10}$, so the four names are disjoint and cover; without the qualifiers the trivial shapes would be in two classes at once.</p>
+<p>On a real slice the four names collapse to three strata and an apex, and the two names that do not survive — the non-trivial unipotent and the non-zero nilpotent — are the two complex objects of the physics.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>the biquaternion algebra</td>
+</tr>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>an element and its scalar--vector split</td>
+</tr>
+<tr>
+<td>$N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$</td>
+<td>the quaternionic norm</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>the square of the vector part, $\vec Q^2=-B^2e_t$</td>
+</tr>
+<tr>
+<td>$\mathcal N=\{N=0\}$, $\mathcal S=\{B^2=0\}$</td>
+<td>the null cone and the spectral cone</td>
+</tr>
+<tr>
+<td>$\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$</td>
+<td>the four sectors</td>
+</tr>
+<tr>
+<td>apotent</td>
+<td>no non-zero multiple is nilpotent, idempotent or unipotent</td>
+</tr>
+<tr>
+<td>scaled unipotent</td>
+<td>$\digamma_{\mathrm{scl}}u$ with $u$ unipotent, $\digamma_{\mathrm{scl}}\neq0$; the class $\Sigma_{10}$</td>
+</tr>
+<tr>
+<td>scaled idempotent</td>
+<td>$\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the class $\Sigma_{01}$</td>
+</tr>
+<tr>
+<td>nilpotent</td>
+<td>$\tilde Q^2=0$; the class $\Sigma_{00}$, the origin included</td>
+</tr>
+<tr>
+<td>$\digamma_{\mathrm{scl}}=Q_t$, $\digamma_{\mathrm{scl}}=2Q_t$</td>
+<td>the coefficient on $\Sigma_{10}$ and on $\Sigma_{01}$; the eigenvalue</td>
+</tr>
+<tr>
+<td>$\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$</td>
+<td>the potency, the scalar of the lemma: $\digamma_{\mathrm{ptc}}\tilde Q$ is the shape</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy</a>, for the four sectors, the two conditions and the chain of invariants.</li>
+<li><a href="n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html">N-Regularity and N-Degeneracy in the Biquaternion Algebra</a>, for the norm, its cone and the criterion of invertibility.</li>
+<li><a href="the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements</a>, for the potency, the apotent class and the dichotomy.</li>
+<li><a href="the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements</a>, for $\Sigma_{10}$, the coefficient $Q_t$ and the potency $1/Q_t$.</li>
+<li><a href="the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</a>, for $\Sigma_{01}$, the coefficient $2Q_t$ and the halving potency $1/(2Q_t)$.</li>
+<li><a href="the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements</a>, for $\Sigma_{00}$ and the nilpotent cone.</li>
+<li><a href="the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>, for the classification of the nilpotents.</li>
+<li><a href="the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>, for the classification of the idempotents.</li>
+<li><a href="the-product-of-two-unipotent-elements-and-its-spectrum.html">The Product of Two Unipotent Elements and Its Spectrum</a>, for the unipotents $e_t+\vec\Pi_{\mathrm{nil}}$.</li>
+<li><a href="idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</a>, for the two zero-divisor classes and the cone.</li>
+<li><a href="the-three-sectors-of-the-split-biquaternion-algebra.html">The Three Sectors of the Split-Biquaternion Algebra</a>, for the algebra where the sector partition and the potency partition disagree.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

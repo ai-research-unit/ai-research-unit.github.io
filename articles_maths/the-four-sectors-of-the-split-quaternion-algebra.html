@@ -141,10 +141,11 @@ $$</p>
 </tbody>
 </table></div>
 <p><em>Proof.</em> The values in the table are computed from $S=-q_x^2+q_y^2+q_z^2$ and $t^2-S$. In each row the signs of $S$ and of $t^2-S$ match the sector. For the last row, $(\vec e_x+\vec e_y)^2=\vec e_x^2+\vec e_x\vec e_y+\vec e_y\vec e_x+\vec e_y^2=-1+\vec e_z-\vec e_z+1=0$, so $S=0$. The witnesses show that $\Sigma_{10}$ contains the scalar $1$ and the non-scalar $1+\vec e_x+\vec e_y$, and that $\Sigma_{00}$ contains the origin and the non-zero nilpotent $\vec e_x+\vec e_y$.</p>
+<p><strong>Remark (the four names).</strong> The witnesses make the four potency names concrete: $\Sigma_{11}$ is apotent, $\Sigma_{01}$ contains the scaled idempotent $(1+\vec e_y)/2$, $\Sigma_{10}$ contains the trivial unipotent $1$, and $\Sigma_{00}$ contains the non-zero nilpotent $\vec e_x+\vec e_y$. All four names are asserted, and here the nilpotent member is not merely the origin.</p>
 <h2 id="description-of-each-sector">Description of Each Sector</h2>
-<h3 id="math97-invertibles-off-both-cones">$\Sigma_{11}$: Invertibles off Both Cones</h3>
+<h3 id="math104-invertibles-off-both-cones">$\Sigma_{11}$: Invertibles off Both Cones</h3>
 <p>On $\Sigma_{11}$ the norm is non-zero and $S\neq0$. The element is invertible, the two eigenvalues $t\pm\sqrt S$ are distinct, and $L_q$ is semisimple. The minimal polynomial is $(\lambda-t)^2-S$, the characteristic polynomial is its square, over $\mathbb C$ each eigenspace has dimension $2$ and an eigenbasis exists. The eigenvalues are real when $S&gt;0$ and a complex conjugate pair when $S&lt;0$. The sector is open in $\mathbb{H}_{\mathrm{spl}}$ and has dimension $4$.</p>
-<h3 id="math109-invertibles-on-the-spectral-cone">$\Sigma_{10}$: Invertibles on the Spectral Cone</h3>
+<h3 id="math116-invertibles-on-the-spectral-cone">$\Sigma_{10}$: Invertibles on the Spectral Cone</h3>
 <p>On $\Sigma_{10}$ the norm is $t^2-S=t^2$, so the element is invertible exactly when $t\neq0$; the condition $t^2\neq S=0$ already gives $t\neq0$. Thus every element of $\Sigma_{10}$ is invertible on the spectral cone. The sector splits into two parts:</p>
 <p>$$
 \Sigma_{10}^{\mathrm s}=\{q:t\neq0,\ \vec v=0\},\qquad
@@ -153,13 +154,13 @@ $$</p>
 <p>The first is the punctured scalar line. On it $q=t$ and $L_q=t\,\mathrm{id}$; the minimal polynomial is $\lambda-t$, the Jordan type is $(1,1,1,1)$, and the element is semisimple. It has dimension $1$.</p>
 <p>The second is the defective part. On it $\vec v^2=0$, $\vec v\neq0$, and $L_q$ has minimal polynomial $(\lambda-t)^2$, characteristic polynomial $(\lambda-t)^4$, eigenspace $\ker L_{\vec v}$ of dimension $2$, and Jordan type $(2,2)$. No eigenbasis exists. It has dimension $3$.</p>
 <p>An invertible element on the spectral cone is therefore defective exactly when its vector part is non-zero. The scalar units are semisimple. The element $1+\vec e_x+\vec e_y$ is a defective unit, with inverse $1-\vec e_x-\vec e_y$.</p>
-<h3 id="math133-zero-divisors-off-the-spectral-cone">$\Sigma_{01}$: Zero Divisors off the Spectral Cone</h3>
+<h3 id="math140-zero-divisors-off-the-spectral-cone">$\Sigma_{01}$: Zero Divisors off the Spectral Cone</h3>
 <p>On $\Sigma_{01}$ the norm is zero and $S=t^2\neq0$. The element is a zero divisor and is spectrally regular. Its eigenvalues are $0$ and $2t$, its minimal polynomial is $\lambda(\lambda-2t)$, and its characteristic polynomial is $\lambda^2(\lambda-2t)^2$. It is semisimple, with an eigenbasis, and each eigenspace has dimension $2$. Moreover</p>
 <p>$$
 q^2=2tq,
 $$</p>
 <p>so $e=q/(2t)$ is a non-zero idempotent, $f=1-e$ is a non-zero idempotent, $ef=0$, and $q=2t\,e$ is the spectral decomposition. The sector has dimension $3$; it is open in the zero-divisor cone, which is smooth off the origin. The element $1+\vec e_y$ is an example, with $e=(1+\vec e_y)/2$ and $f=(1-\vec e_y)/2$.</p>
-<h3 id="math150-the-nilpotent-cone-and-the-origin">$\Sigma_{00}$: The Nilpotent Cone and the Origin</h3>
+<h3 id="math157-the-nilpotent-cone-and-the-origin">$\Sigma_{00}$: The Nilpotent Cone and the Origin</h3>
 <p>On $\Sigma_{00}$ both conditions hold: $t=0$ and $S=0$. The element is $q=\vec v$ with $\vec v^2=0$, so $q^2=0$. Conversely, if $q^2=0$ then $q\in\Sigma_{00}$: from $q^2=(t^2+S)+2t\vec v$, either $\vec v\neq0$ gives $t=0$ and then $S=0$, or $\vec v=0$ gives $t=0$ and $S=0$. Hence $\Sigma_{00}$ is exactly the nilpotent cone</p>
 <p>$$
 N_V=\{q=\vec v:\vec v^2=0\}=\{q_x^2=q_y^2+q_z^2\}.

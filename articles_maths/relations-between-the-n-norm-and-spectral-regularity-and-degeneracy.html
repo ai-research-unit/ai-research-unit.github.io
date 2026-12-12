@@ -73,11 +73,11 @@
         <h1 id="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy"><strong>Relations between the N Norm and Spectral Regularity and Degeneracy</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p>The biquaternion algebra carries many quadratic conditions on one element; this article compares two of them. The <strong>quaternionic norm</strong> $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, is multiplicative; it vanishes exactly on the non-invertibles, and its zero locus is the <strong>null cone</strong> $\mathcal{N}$. The <strong>square of the vector part</strong> $B^2$ carries no scalar term and is not multiplicative; it vanishes exactly when the two eigenvalues of $\tilde Q$ coincide, and its zero locus is the <strong>spectral-degenerate cone</strong> $\mathcal S$. The first condition decides invertibility, the second decides whether the spectrum is separated. The two are studied one at a time in <em>N-Regularity and N-Degeneracy in the Biquaternion Algebra</em> and <em>The Spectrum of a Biquaternion</em>; this article compares them.</p>
-<p>The comparison is organised by the pair of predicates $(N\neq0,\ B^2\neq0)$. The pair cuts $\mathbb{B}$ into four <strong>sectors</strong>, and the same four sectors are the four degeneration patterns of the characteristic polynomial. Each sector is treated in its own article: <em>The N-Regular, Spectrally Regular Sector</em>, <em>The N-Regular, Spectrally Degenerate Sector</em>, <em>The N-Degenerate, Spectrally Regular Sector</em> and <em>The N-Degenerate, Spectrally Degenerate Sector</em>. The index $i$ in $\Sigma_{ij}$ is the norm and the index $j$ the spectrum; the four articles are ordered $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$, the units first and the null cone second.</p>
-<p><strong>Naming.</strong> $\mathcal N$ is the <strong>null cone of the quaternionic norm</strong>, qualified at first use and then the null cone. $\mathcal S$ is the <strong>spectral-degenerate cone</strong> and is never called a null cone, because $B^2$ is not a norm on $\mathbb{B}$. The norm $N$ is complex-valued: it is the determinant of the matrix model and an algebraic norm, not a positive norm. An element is <strong>norm-regular</strong> when $N\neq0$ and <strong>norm-degenerate</strong> when $N=0$; it is <strong>spectrally regular</strong> when $B^2\neq0$ and <strong>spectrally degenerate</strong> when $B^2=0$. The adjective is written in full wherever the two could collide.</p>
+<p>The comparison is organised by the pair of predicates $(N\neq0,\ B^2\neq0)$. The pair cuts $\mathbb{B}$ into four <strong>sectors</strong>, and the same four sectors are the four degeneration patterns of the characteristic polynomial. Each sector is treated in its own article: <em>The N-Regular, Spectrally Regular Sector: Apotent Elements</em>, <em>The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements</em>, <em>The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</em> and <em>The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements</em>. The index $i$ in $\Sigma_{ij}$ is the norm and the index $j$ the spectrum; the four articles are ordered $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$, the units first and the null cone second.</p>
+<p><strong>Naming.</strong> $\mathcal N$ is the <strong>null cone of the quaternionic norm</strong>, qualified at first use and then the null cone. $\mathcal S$ is the <strong>spectral-degenerate cone</strong> and is never called a null cone, because $B^2$ is not a norm on $\mathbb{B}$. The norm $N$ is complex-valued: it is the determinant of the matrix model and an algebraic norm, not a positive norm. An element is <strong>norm-regular</strong> when $N\neq0$ and <strong>norm-degenerate</strong> when $N=0$; it is <strong>spectrally regular</strong> when $B^2\neq0$ and <strong>spectrally degenerate</strong> when $B^2=0$. The adjective is written in full wherever the two could collide. The four sectors carry a second set of names, drawn from the three shapes an element can reach by rescaling — the <strong>nilpotent</strong>, the <strong>idempotent</strong> and the <strong>unipotent</strong> — together with the one sector in which no rescaling reaches any of them, the <strong>apotent</strong> sector. The two sets name the same partition from two sides; §<em>The Four Names</em> defines the terms and proves that the potency names are exhaustive.</p>
 <p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$, $\vec e_k^2=-e_t$ and complex coefficients. The conjugation is the $\mathbb{C}$-linear quaternion conjugation $\tilde Q^{\natural}=Q_t-\vec Q$, an anti-involution of order two fixing the centre. The vector part is $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, and</p>
 <p>$$
-B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t,\qquad \langle\tilde Q\rangle_{\natural}=\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q=\tilde Q\tilde Q^{\natural}=(Q_t^2+B^2)e_t.
+B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t,\qquad \langle\tilde Q\rangle_{\natural}e_t=\tilde Q^{\natural}\tilde Q=\tilde Q\tilde Q^{\natural}=(Q_t^2+B^2)e_t.
 $$</p>
 <p>The number $B$ is a fixed complex square root of $B^2$; the other root only exchanges the two eigenvalues. The algebra and its conventions are <em>Introduction to the Algebra of Biquaternions</em>.</p>
 <h2 id="the-four-sectors">The Four Sectors</h2>
@@ -88,6 +88,7 @@ $$</p>
 \Sigma_{01}=\{N=0,\ B^2\neq0\},\qquad
 \Sigma_{00}=\{N=0,\ B^2=0\}.
 $$</p>
+<p>The four carry the potency names in the same order: $\Sigma_{11}$ is the <strong>apotent</strong> sector, $\Sigma_{10}$ the <strong>scaled unipotent</strong>, $\Sigma_{01}$ the <strong>scaled idempotent</strong>, and $\Sigma_{00}$ the <strong>nilpotent</strong> one. The names are fixed and compared in <em>Potency, the N Norm and Spectral Regularity and Degeneracy</em>; only the two mixed sectors use the word <em>scaled</em>, because only there does a non-zero coefficient appear.</p>
 <p><strong>Theorem (partition into four sectors).</strong> The algebra is the disjoint union</p>
 <p>$$
 \mathbb{B}=\Sigma_{11}\sqcup\Sigma_{10}\sqcup\Sigma_{01}\sqcup\Sigma_{00}.
@@ -261,8 +262,8 @@ $$</p>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>$N=0$, $B^2\neq0$</td>
-<td>$\{c,0\}$, $c\neq0$</td>
-<td>$c\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent</td>
+<td>$\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$</td>
+<td>$\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent</td>
 <td>$0$</td>
 <td>$p_{\tilde Q}$, squarefree</td>
 </tr>
@@ -276,10 +277,62 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
+<p><strong>Remark (the two degenerate rows as element classes).</strong> The row $\Sigma_{01}$ is the set of non-zero complex multiples of non-trivial idempotents; the row $\Sigma_{00}$ is the origin together with the non-zero nilpotents. Both classes are zero divisors, both are non-invertible, and both lie in the null cone. They differ in the spectral condition: $B^2\neq0$ at the idempotents, so they are spectrally regular, and $B^2=0$ at the nilpotents, so they are spectrally degenerate. <em>Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</em> records the status table.</p>
 <p><strong>Remark (the two mixed sectors).</strong> $\Sigma_{10}$ and $\Sigma_{01}$ are the independence witnesses: $\Sigma_{10}$ is invertible with no eigenbasis, $\Sigma_{01}$ is a zero divisor with a full one. Neither cone contains the other, and these are the sectors that show it.</p>
 <p><strong>Theorem (the norm does not separate the strata).</strong> Let $Q_t\neq0$ and let $\vec\Pi_{\mathrm{nil}}\neq0$ with $\vec\Pi_{\mathrm{nil}}^2=0$. The scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm $Q_t^2$, the same trace $2Q_t$, and therefore the same characteristic polynomial $(X-Q_t)^2$. Their minimal polynomials are $X-Q_t$ and $(X-Q_t)^2$. At the other degenerate sector the same happens: the origin and a non-zero nilpotent share the norm $0$, the trace $0$ and the characteristic polynomial $X^2$, and differ in the minimal polynomial, $X$ against $X^2$.</p>
 <p><em>Proof.</em> The element $\vec\Pi_{\mathrm{nil}}$ is pure and square-zero, so $N(Q_te_t+\vec\Pi_{\mathrm{nil}})=Q_t^2$ and the scalar part is $Q_t$. The scalar satisfies $\tilde Q-Q_te_t=0$; the Jordan element satisfies $(\tilde Q-Q_te_t)^2=0$ and $\tilde Q-Q_te_t\neq0$. The nilpotent case is the same computation at $Q_t=0$.</p>
 <p><strong>Corollary (the norm does not see the strata).</strong> At fixed $Q_t$ the scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm, and the origin and every non-zero nilpotent have norm $0$. The norm therefore cannot distinguish the scalar line from the Jordan part, nor the origin from the non-zero nilpotents.</p>
+<h2 id="the-four-names">The Four Names</h2>
+<p>The sectors carry two sets of names: the invariant names, <em>norm-regular</em> or <em>norm-degenerate</em> and <em>spectrally regular</em> or <em>spectrally degenerate</em>, and the potency names, <strong>nilpotent</strong>, <strong>idempotent</strong>, <strong>unipotent</strong> and <strong>apotent</strong>. The two sets are the same partition read from two sides.</p>
+<p><strong>Definition (potency).</strong> A non-zero complex scalar $\digamma_{\mathrm{ptc}}$ is a <strong>potency</strong> of $\tilde Q$ when $\digamma_{\mathrm{ptc}}\tilde Q$ is nilpotent, idempotent or unipotent. The element is <strong>potent</strong> when it has a potency and <strong>apotent</strong> when it has none.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>conditions</th>
+<th>potency name</th>
+<th>shape</th>
+<th>potency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$, $B^2\neq0$</td>
+<td>apotent</td>
+<td>none</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$N\neq0$, $B^2=0$</td>
+<td>unipotent</td>
+<td>$(\tilde Q/Q_t-e_t)^2=0$</td>
+<td>$\digamma_{\mathrm{ptc}}=1/Q_t$, unique</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$, $B^2\neq0$</td>
+<td>idempotent</td>
+<td>$(\tilde Q/(2Q_t))^2=\tilde Q/(2Q_t)$</td>
+<td>$\digamma_{\mathrm{ptc}}=1/(2Q_t)$, unique</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$N=0$, $B^2=0$</td>
+<td>nilpotent</td>
+<td>$\tilde Q^2=0$</td>
+<td>every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (the potency dichotomy).</strong> $\tilde Q$ is apotent if and only if it lies in $\Sigma_{11}$; equivalently</p>
+<p>$$
+\mathbb{B}=\underbrace{\mathcal N\cup\mathcal S}_{\text{potent}}\ \sqcup\ \underbrace{\Sigma_{11}}_{\text{apotent}} .
+$$</p>
+<p><em>Proof.</em> The identity $\tilde Q^2=2Q_t\tilde Q-Ne_t$ shows that a nilpotent or unipotent multiple forces $B^2=0$, and that an idempotent multiple forces $N=0$ or $B^2=0$; conversely the rescaling $1/Q_t$ on $\Sigma_{10}$ and $1/(2Q_t)$ on $\Sigma_{01}$ produces the shape. The computation is in <em>The N-Regular, Spectrally Regular Sector: Apotent Elements</em>, §<em>The Name: Potent and Apotent</em>.</p>
+<p><strong>Remark (the names are exact only up to scale).</strong> $\Sigma_{00}$ is the nilpotent cone entire, so its name is literal. On $\Sigma_{10}$ and $\Sigma_{01}$ the name abbreviates the statement "a non-zero multiple is unipotent, resp. idempotent", and the scale that does it is the normal form already in use in the table above. $\Sigma_{11}$ admits no such scale, and the name records the absence: neither cone is met, the element is invertible with two distinct eigenvalues, and the sector is the apotent one.</p>
+<p><strong>The synthesis.</strong> The four names as a partition of the algebra, each with its normal form, its scale and its spectrum, are <em>Potency, the N Norm and Spectral Regularity and Degeneracy</em>.</p>
 <h2 id="the-chain-of-invariants">The Chain of Invariants</h2>
 <p><strong>Theorem (what each invariant separates).</strong></p>
 <div class="table-scroll"><table>
@@ -442,7 +495,7 @@ $$</p>
 <p>The biquaternion algebra carries many quadratic conditions; this article compares two of them. The quaternionic norm $N=Q_t^2+B^2$ is the constant term of the characteristic polynomial and the product of the eigenvalues; it is multiplicative, and it decides invertibility. The square of the vector part $B^2$ is the discriminant up to $-4$ and vanishes exactly when the two eigenvalues coincide; it is not multiplicative, and it decides whether the spectrum is separated. The null cone is the locus of an eigenvalue at zero, the spectral-degenerate cone the locus of a double eigenvalue.</p>
 <p>The pair of predicates $(N\neq0,\ B^2\neq0)$ cuts the algebra into four sectors, and the four sectors are the four degeneration patterns of a quadratic: two distinct non-zero roots, a double non-zero root, two distinct roots with one zero, a double root at zero. The origin is doubly degenerate and belongs to $\Sigma_{00}$; it is not a fifth case. The finer reading separates the punctured scalar line from the Jordan part and the origin from the non-zero nilpotents, but that split is by the minimal polynomial, not by the two conditions.</p>
 <p>The two cones are independent: neither contains the other, and they meet exactly on the nilpotent cone, along which they are tangent away from the origin. The null cone is a semigroup, the spectral cone is neither multiplicative nor additive.</p>
-<p>The four sectors are compared by their spectrum, normal form, norm and minimal polynomial. The norm separates two types, the characteristic polynomial exactly the four sectors, and the minimal polynomial the six strata. The norm is therefore the coarsest invariant: it cannot separate the scalar line from the Jordan part, nor the origin from the non-zero nilpotents. The characteristic polynomial is complete off the spectral cone and exactly two-to-one on it.</p>
+<p>The four sectors are compared by their spectrum, normal form, norm and minimal polynomial. The norm separates two types, the characteristic polynomial exactly the four sectors, and the minimal polynomial the six strata. The norm is therefore the coarsest invariant: it cannot separate the scalar line from the Jordan part, nor the origin from the non-zero nilpotents. The same four sectors are named by <strong>potency</strong>, the freedom to reach one of the three shapes by rescaling: $\Sigma_{00}$ is the <strong>nilpotent</strong> sector, $\Sigma_{01}$ the <strong>idempotent</strong> sector, $\Sigma_{10}$ the <strong>unipotent</strong> sector, and $\Sigma_{11}$ the <strong>apotent</strong> sector, the only one in which no scale produces any shape. The potency names are exhaustive because a nilpotent or unipotent multiple forces $B^2=0$ and an idempotent multiple forces $N=0$ or $B^2=0$. The characteristic polynomial is complete off the spectral cone and exactly two-to-one on it.</p>
 <p>The two decompositions follow the two conditions. The eigenbasis follows the discriminant: it exists on $\Sigma_{11}\cup\Sigma_{01}$, has one term on the punctured scalar line, and fails on the Jordan part and on the non-zero nilpotents. The polar decomposition follows the norm: it exists on $\Sigma_{11}\cup\Sigma_{10}$ and fails on the null cone. The operator readings are the same pair of loci: the two-sided operator is singular exactly on the null cone, and the inner derivation is nilpotent exactly on the spectral-degenerate cone.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -502,6 +555,10 @@ $$</p>
 <td>the scalar and Jordan strata of $\Sigma_{10}$</td>
 </tr>
 <tr>
+<td>potent, apotent</td>
+<td>an element is <strong>potent</strong> when some $\digamma_{\mathrm{ptc}}\tilde Q$, $\digamma_{\mathrm{ptc}}\neq0$, is nilpotent, idempotent or unipotent, and <strong>apotent</strong> when none is; the potent set is $\mathcal N\cup\mathcal S$ and the apotent set is $\Sigma_{11}$</td>
+</tr>
+<tr>
 <td>$\varrho\,e^{i\theta_{\mathrm{pha}}},\tilde U$</td>
 <td>the modulus and the unit factor, $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ with $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ and $\langle\tilde U\rangle_{\natural}=1$</td>
 </tr>
@@ -527,10 +584,11 @@ $$</p>
 <ul>
 <li><a href="n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html">N-Regularity and N-Degeneracy in the Biquaternion Algebra</a>, for the multiplicative norm, the null cone, its pure and non-pure strata, the group of invertibles and the zero divisors.</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the spectral criterion, the characteristic polynomial, the spectral-degenerate cone, the vertex and its complement, the spectral decomposition and the eigenbasis.</li>
-<li><a href="the-n-regular-spectrally-regular-sector.html">The N-Regular, Spectrally Regular Sector</a>, for $\Sigma_{11}$, the complement of the union of the two cones.</li>
-<li><a href="the-n-regular-spectrally-degenerate-sector.html">The N-Regular, Spectrally Degenerate Sector</a>, for $\Sigma_{10}$, the scalar line and the Jordan part.</li>
-<li><a href="the-n-degenerate-spectrally-regular-sector.html">The N-Degenerate, Spectrally Regular Sector</a>, for $\Sigma_{01}$, the scaled idempotents and the spectrum $\{c,0\}$.</li>
-<li><a href="the-n-degenerate-spectrally-degenerate-sector.html">The N-Degenerate, Spectrally Degenerate Sector</a>, for $\Sigma_{00}$, the nilpotent cone and the origin.</li>
+<li><a href="the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements</a>, for $\Sigma_{11}$, the complement of the union of the two cones.</li>
+<li><a href="the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements</a>, for $\Sigma_{10}$, the scalar line and the Jordan part.</li>
+<li><a href="the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</a>, for $\Sigma_{01}$, the scaled idempotents and the spectrum $\{c,0\}$.</li>
+<li><a href="the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements</a>, for $\Sigma_{00}$, the nilpotent cone and the origin.</li>
+<li><a href="idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</a>, for the membership, the status table and the spectral split of the two degenerate rows.</li>
 <li><em>Relations between Polar Decomposition and Eigenbasis of a Biquaternion</em>, for the comparison of the two decompositions factor by factor.</li>
 <li><a href="two-sided-operators-on-the-n-regular-sector.html">Two-Sided Operators on the N-Regular Sector</a>, for the two-sided operator, its spectrum and its rank on the null cone.</li>
 <li><a href="the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a>, for the eigenvalue decomposition, the eigenprojections and the degenerate regimes.</li>
@@ -540,6 +598,7 @@ $$</p>
 <li>
 <p><a href="the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Complete Polar Decomposition of an N-Regular Biquaternion</a>, for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$ and its failure at $N=0$.</p>
 </li>
+<li><a href="potency-the-n-norm-and-spectral-regularity-and-degeneracy.html">Potency, the N Norm and Spectral Regularity and Degeneracy</a>, for the four sectors read as the four potency classes and their partition of the algebra.</li>
 </ul>
       </div>
     </main>

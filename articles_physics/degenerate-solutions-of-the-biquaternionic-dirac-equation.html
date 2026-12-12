@@ -81,6 +81,7 @@
 <p>The second is that the degenerate set is the cone, and the cone carries exactly two non-zero sectors, $\Sigma_{01}$ and $\Sigma_{00}$. Each has a component form, a worked example and a reading. The readings are the ones the polar companion gives from the other side: $\Sigma_{01}$ is a ray that keeps a direction and a weight, and $\Sigma_{00}$ is a null direction that keeps neither.</p>
 <p>The third is that at $\nu_m=0$ the two lines of the pair decouple, and every non-zero one-sided solution is degenerate. Degeneracy is then not a codimension-two accident but the generic case, which is why a massless field is written as a sum of two one-sided fields: the sum is generically an invertible element, and the interference of the two parts is what carries the norm.</p>
 <p><strong>A warning about letters.</strong> Three different objects are called $L$ and $R$ in the corpus, and one of them cannot be substituted into the pair. The next section separates the three. The separation is not pedantry: the substitution that looks most natural makes both lines of the pair vanish, so a reader who takes it writes an article about the zero field.</p>
+<p>The sector the article works on, $\Sigma_{01}$, is the <strong>scaled idempotent</strong> sector: its elements are $\tilde Q=2Q_t\tilde\Pi_{\mathrm{id}}$, idempotent there and at no other coefficient, at the potency $\digamma_{\mathrm{ptc}}=1/(2Q_t)$.</p>
 <h2 id="the-equation-and-the-field">The Equation and the Field</h2>
 <p>The equation is the chiral pair of <em>The Free Dirac Equation in Biquaternionic Form</em>,</p>
 <p>$$
@@ -193,7 +194,7 @@ A=\bigl(1-\gamma\bigr)e_t=\begin{cases}0, &amp; \nu'_t=+\nu_m,\\[2pt] 2e_t, &amp
 $$</p>
 <p>On the branch $\nu'_t=+\nu_m$ the factor vanishes, so $\tilde\Xi_{0}=A\tilde\Xi_{0,R}=0$: the single-frequency plane wave has no polarization, although its two components are separately non-zero and opposite, $\tilde\Xi_{0,L}=-\tilde\Xi_{0,R}$. On the other branch the factor is $2e_t$, an invertible element, and the field survives.</p>
 <p>This asymmetry belongs to the sign convention of the pair and not to the physics: the polarization is the sum of the two components, and at $+\nu_m$ the two components cancel in that sum. The hypothesis $N(A)\neq0$ of the proposition fails exactly here, and the rest frame is the one momentum at which the map $\tilde X\mapsto\tilde\Xi_{0}$ is not a bijection. The consequence is worth stating once, because it is easy to misread a table of rest-frame solutions: a rest-frame field of this corpus is a superposition of the two branches, one of each sign of the frequency, and no single-frequency rest field of the positive branch exists.</p>
-<h2 id="the-sector-math150-a-scaled-projection">The Sector $\Sigma_{01}$: a Scaled Projection</h2>
+<h2 id="the-sector-math153-a-scaled-projection">The Sector $\Sigma_{01}$: a Scaled Projection</h2>
 <h3 id="the-condition-and-its-form">The Condition and Its Form</h3>
 <p>The first sector is $\Sigma_{01}=\{\tilde\Xi^{2}=\eta\tilde\Xi,\ \eta\neq0\}$. Its spectrum is $\{\eta,0\}$, the two eigenvalues are distinct, and the minimal polynomial $X(X-\eta)$ is squarefree. The element is $\eta$ times a non-trivial idempotent, and the idempotent is $\tilde\Pi_{\mathrm{id}}=\tilde\Xi/\eta$.</p>
 <p><strong>In components.</strong> With $\vec Z=\vec Q/Q_t$ the element is</p>
@@ -240,10 +241,10 @@ $$</p>
 <p>$$
 i\kappa\,e_t+\kappa\,\vec n=2i\kappa\,\tilde\Pi_{\mathrm{id}}(-\vec n),
 $$</p>
-<p>so the massless momentum itself sits in this sector, with $\kappa$ its wave number.</p>
+<p>so the massless momentum itself sits in this sector, with $\kappa$ its wave number and $\digamma_{\mathrm{scl}}=2i\kappa$ the coefficient of the idempotent in it.</p>
 <p>The sector keeps a direction and a weight and has no frame. That is what makes it the sector of a ray and not of a transformation: the idempotent says which plane survives and the weight says how much and with what phase, and neither says how the field is moving. A moving field of this sector has its frame in the momentum, and the momentum's frame is the factor $A$ that the proposition of §<em>The Norm of the Factor</em> shows to be blind to degeneracy.</p>
-<h2 id="the-sector-math222-a-nilpotent">The Sector $\Sigma_{00}$: a Nilpotent</h2>
-<h3 id="the-condition-and-its-form-for-math223">The Condition and Its Form for $\Sigma_{00}$</h3>
+<h2 id="the-sector-math226-a-nilpotent">The Sector $\Sigma_{00}$: a Nilpotent</h2>
+<h3 id="the-condition-and-its-form-for-math227">The Condition and Its Form for $\Sigma_{00}$</h3>
 <p>The second sector is $\Sigma_{00}=\{\tilde\Xi^{2}=0,\ \tilde\Xi\neq0\}$. Its only eigenvalue is $0$, its minimal polynomial is $X^{2}$ off the apex, and it has no spectral decomposition at all: no non-trivial idempotent commutes with a non-zero nilpotent.</p>
 <p><strong>In components.</strong> The scalar part vanishes, so the condition falls on the vector part alone:</p>
 <p>$$
@@ -257,7 +258,7 @@ Q_x^{2}+Q_y^{2}+Q_z^{2}=0 .
 $$</p>
 <p>Written in real coordinates $\vec Q=\vec\rho+i\vec\rho'$ the two equations are $\lvert\vec\rho\rvert=\lvert\vec\rho'\rvert$ and $\vec\rho\cdot\vec\rho'=0$: two real three-vectors of equal length at right angles, which in the electromagnetic reading are the electric and magnetic parts of a null bivector. The sector has four real parameters, one common length, one direction for the first vector and one angle for the second, and the apex is its only point that is not a nilpotent.</p>
 <p><strong>In the matrix model.</strong> The sector is the set of rank-one matrices with zero trace, and Cayley–Hamilton reads $M^{2}=0$ directly.</p>
-<h3 id="the-split-of-a-degenerate-field-in-math232">The Split of a Degenerate Field in $\Sigma_{00}$</h3>
+<h3 id="the-split-of-a-degenerate-field-in-math236">The Split of a Degenerate Field in $\Sigma_{00}$</h3>
 <p>With the same momentum, the polarization $\tilde\Xi_{0}=\vec e_x+i\vec e_y$ gives</p>
 <p>$$
 \tilde\Xi_{0,R}=\frac{1+\sqrt3}{2}\bigl(\vec e_x+i\vec e_y\bigr),
@@ -271,7 +272,7 @@ $$</p>
 $$</p>
 <p>the cross terms cancelling because the quaternion units anticommute.</p>
 <p><strong>The image is the kernel.</strong> In the matrix model the image of left multiplication is the set of elements whose columns lie in the image of $\tilde\Xi$, and the kernel is the set whose columns lie in the kernel of $\tilde\Xi$. Both are of complex dimension two, and the image lies inside the kernel because $\tilde\Xi^{2}=0$. The element sends the algebra onto the plane it kills, and a nilpotent of index two is a shift.</p>
-<h3 id="the-physical-interpretation-of-math243">The Physical Interpretation of $\Sigma_{00}$</h3>
+<h3 id="the-physical-interpretation-of-math247">The Physical Interpretation of $\Sigma_{00}$</h3>
 <p>The element is pure, and a nilpotent is neither Hermitian nor anti-Hermitian, so it lies in neither $\mathbb{B}_\Phi$ nor $\mathbb{B}_\Psi$. A physical four-momentum has a non-zero scalar part, so no momentum is a nilpotent and this sector carries no momentum of its own.</p>
 <p>Two physical objects sit here. The first is the null field strength. Write $\tilde F=i\vec V-\vec W$ with $\vec V$ and $\vec W$ the rescaled electric and magnetic vectors, both real and both pure. Then</p>
 <p>$$

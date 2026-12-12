@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Polar Decomposition of an N-Degenerate Biquaternion — Biquaternion Universe</title>
-  <meta name="description" content="The general polar decomposition of The Polar Decomposition of a Biquaternion writes every biquaternion as">
+  <meta name="description" content="The names. The article works on the null cone, that is on: the scaled idempotents, with coefficient, and the nilpotents.">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -72,6 +72,7 @@
       <div class="article-body">
         <h1 id="the-polar-decomposition-of-an-n-degenerate-biquaternion"><strong>The Polar Decomposition of an N-Degenerate Biquaternion</strong></h1>
 <h2 id="introduction">Introduction</h2>
+<p><strong>The names.</strong> The article works on the null cone, that is on $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents.</p>
 <p>The general polar decomposition of <em>The Polar Decomposition of a Biquaternion</em> writes every biquaternion as</p>
 <p>$$
 \tilde Q=\tilde Q_H\,\tilde Q_0,
@@ -171,23 +172,23 @@ $$</p>
 <p>The factor $\tilde Q_0$ is not $*$-unitary: its product with its conjugate is the rank-one projection $\tilde Q_H/(2a)$, not $e_t$. At the origin, $\tilde Q_H=0$, $\tilde Q_H^{+}=0$ and $\tilde Q_0=0$.</p>
 <h2 id="the-two-sectors">The Two Sectors</h2>
 <p>The null cone splits into the two sectors of the spectral problem, $\Sigma_{01}$ and $\Sigma_{00}$.</p>
-<h3 id="the-sector-math96">The sector $\Sigma_{01}$</h3>
+<h3 id="the-sector-math98">The sector $\Sigma_{01}$</h3>
 <p>$$
 \Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$</p>
-<p>It is <em>The N-Degenerate, Spectrally Regular Sector</em>. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=c\,\tilde\Pi_{\mathrm{id}}$ with $c\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.</p>
-<h3 id="the-sector-math106">The sector $\Sigma_{00}$</h3>
+<p>It is <em>The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</em>. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.</p>
+<h3 id="the-sector-math108">The sector $\Sigma_{00}$</h3>
 <p>$$
 \Sigma_{00}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}=0\}.
 $$</p>
-<p>It is <em>The N-Degenerate, Spectrally Degenerate Sector</em>. The two conditions give $Q_t=0$ and $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$, so the element is pure and square-zero:</p>
+<p>It is <em>The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements</em>. The two conditions give $Q_t=0$ and $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$, so the element is pure and square-zero:</p>
 <p>$$
 \tilde Q=\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad \tilde Q^{2}=0 .
 $$</p>
 <p>The sector splits into the origin, where $\tilde Q_H=0$ and $\tilde Q_0=0$, and the nonzero nilpotents, where $\tilde Q_H$ has rank one and $\tilde Q_0$ is a partial isometry of rank one. The nonzero nilpotents are the pure elements of the nilpotent cone (<em>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</em>).</p>
 <p>The two sectors are disjoint. The origin lies in $\Sigma_{00}$, and it is the only element at which $a=0$. On both sectors the two-factor decomposition exists, and on neither does the four-factor word exist.</p>
 <h2 id="examples">Examples</h2>
-<h3 id="example-1-the-sector-math117">Example 1: the sector $\Sigma_{01}$</h3>
+<h3 id="example-1-the-sector-math119">Example 1: the sector $\Sigma_{01}$</h3>
 <p>$$
 \tilde Q=e_t+i\vec e_x .
 $$</p>
@@ -202,7 +203,7 @@ $$</p>
 e_t+i\vec e_x=\bigl(e_t+i\vec e_x\bigr)\cdot\frac{e_t+i\vec e_x}{2}.
 $$</p>
 <p>The factor $\tilde Q_0$ is a projection, hence a partial isometry, but not $*$-unitary: $\tilde Q_0\tilde Q_0^{*}=\tilde Q_0$ is a rank-one projection, not the identity.</p>
-<h3 id="example-2-the-sector-math128">Example 2: the sector $\Sigma_{01}$</h3>
+<h3 id="example-2-the-sector-math130">Example 2: the sector $\Sigma_{01}$</h3>
 <p>$$
 \tilde Q=e_t+\vec e_x+i\vec e_y+i\vec e_z .
 $$</p>
@@ -217,7 +218,7 @@ e_t+\vec e_x+i\vec e_y+i\vec e_z
 =\bigl(\sqrt2\,e_t+i\sqrt2\,\vec e_z\bigr)\cdot\frac{\tilde Q}{2\sqrt2}.
 $$</p>
 <p>The factor $\tilde Q_0$ is a partial isometry of rank one, not $*$-unitary.</p>
-<h3 id="example-3-the-sector-math138-a-nonzero-nilpotent">Example 3: the sector $\Sigma_{00}$, a nonzero nilpotent</h3>
+<h3 id="example-3-the-sector-math140-a-nonzero-nilpotent">Example 3: the sector $\Sigma_{00}$, a nonzero nilpotent</h3>
 <p>$$
 \tilde Q=\vec e_x+i\vec e_y .
 $$</p>
