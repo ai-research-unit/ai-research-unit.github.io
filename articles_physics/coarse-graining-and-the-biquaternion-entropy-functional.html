@@ -178,7 +178,7 @@ $$</p>
 \;\ge\; p\,\mathcal{S}\!\left(\tilde{Ϛ}_{\Psi,1}\right) + (1-p)\,\mathcal{S}\!\left(\tilde{Ϛ}_{\Psi,2}\right),
 $$</p>
 <p>A mixture is never less entropic than the average of its constituents. This is the elementary form of the second law for the sector. The comparison is against the <strong>average</strong> and not against each constituent separately: mixing the maximally mixed state with a pure state in equal parts gives $\mathcal{S} = h(\tfrac{1}{2}) = 0.5623351$, which is below the $\log 2 = 0.6931472$ of the maximally mixed state alone, so the mixture can have lower entropy than a particular constituent even though it can never have lower entropy than the mean.</p>
-<p>The functional is measured in nats. The thermodynamic entropy is the same number, $\mathcal{S}_{\rm th} = \mathcal{S}$; the algebra supplies the dimensionless information content, and the unit is a convention of thermodynamics rather than of the algebra.</p>
+<p>The functional is measured in nats. The thermodynamic entropy is the same number, $\mathcal{S}_{\mathrm{th}} = \mathcal{S}$; the algebra supplies the dimensionless information content, and the unit is a convention of thermodynamics rather than of the algebra.</p>
 <h2 id="the-entropy-is-a-function-of-the-biquaternion-norm">The Entropy Is a Function of the Biquaternion Norm</h2>
 <p>The biquaternion norm of the state and the entropy of the state are not independent quantities. The biquaternion norm gives $|\vec s_{\Psi}|$ directly, and the entropy is a function of $|\vec s_{\Psi}|$; composing the two eliminates the Bloch vector and leaves a function of the biquaternion norm alone.</p>
 <p>Inverting $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac{1}{4}(1-|\vec s_{\Psi}|^2)e_t$ gives</p>
@@ -266,15 +266,15 @@ $$</p>
 <h3 id="the-coarse-grained-entropy">The Coarse-Grained Entropy</h3>
 <p>With the coarse-graining fixed, the <strong>coarse-grained entropy</strong> is the entropy functional evaluated on the image,</p>
 <p>$$
-\mathcal{S}_{\rm cg}\!\left[\tilde{Ϛ}_{\Psi};Ξ\right] = \mathcal{S}\!\left(Ξ(\tilde{Ϛ}_{\Psi})\right) = -2\,\mathrm{Sc}\!\left(Ξ(\tilde{Ϛ}_{\Psi})\logΞ(\tilde{Ϛ}_{\Psi})\right).
+\mathcal{S}_{\mathrm{cg}}\!\left[\tilde{Ϛ}_{\Psi};Ξ\right] = \mathcal{S}\!\left(Ξ(\tilde{Ϛ}_{\Psi})\right) = -2\,\mathrm{Sc}\!\left(Ξ(\tilde{Ϛ}_{\Psi})\logΞ(\tilde{Ϛ}_{\Psi})\right).
 $$</p>
-<p>For the pointer conditional expectation $Ξ_{\vec u}$, the image is $\tilde{Ϛ}_{\Psi,\rm cg} = \tfrac{1}{2}(e_t + i(\vec u\cdot\vec s_{\Psi})\vec u)$, whose eigenvalues are</p>
+<p>For the pointer conditional expectation $Ξ_{\vec u}$, the image is $\tilde{Ϛ}_{\Psi,\mathrm{cg}} = \tfrac{1}{2}(e_t + i(\vec u\cdot\vec s_{\Psi})\vec u)$, whose eigenvalues are</p>
 <p>$$
 p_\pm = \tfrac{1}{2}\left(1 \pm \vec u\cdot\vec s_{\Psi}\right),
 $$</p>
 <p>the classical probabilities of the two pointer outcomes. The coarse-grained entropy is therefore the binary Shannon entropy</p>
 <p>$$
-\boxed{\;\mathcal{S}_{\rm cg}\!\left[\tilde{Ϛ}_{\Psi};Ξ_{\vec u}\right] = -p_+\log p_+ - p_-\log p_- = h\!\left(|\vec u\cdot\vec s_{\Psi}|\right)\;}.
+\boxed{\;\mathcal{S}_{\mathrm{cg}}\!\left[\tilde{Ϛ}_{\Psi};Ξ_{\vec u}\right] = -p_+\log p_+ - p_-\log p_- = h\!\left(|\vec u\cdot\vec s_{\Psi}|\right)\;}.
 $$</p>
 <p>This is the article's second main formula. It is the entropy of the classical record the coarse description keeps, and it is manifestly a function of the retained component of the Bloch vector alone.</p>
 <h2 id="monotonicity-under-coarse-graining">Monotonicity Under Coarse-Graining</h2>
@@ -335,7 +335,7 @@ $$</p>
 <p>and the biquaternion norm is likewise invariant. This is the biquaternion form of <strong>Liouville's theorem</strong>: the fine-grained description carries a constant amount of information, and the reversible flow merely permutes it. The companion article <em>Similitudes Between Biquaternion Rotors and Hamiltonian Flow</em> develops the generator-level correspondence between the rotor and the Hamiltonian flow; the conservation of the biquaternion norm is the invariant that the correspondence preserves.</p>
 <p><strong>Coarse-graining produces the increase.</strong> If a fixed coarse-graining $Ξ$ is applied to the state of a reversible flow $\tilde{Ϛ}_{\Psi}(r'_t) = \tilde Q(r'_t)\tilde{Ϛ}_{\Psi}(0)\tilde Q(r'_t)^{*}$, the entropy of the coarse description,</p>
 <p>$$
-\mathcal{S}_{\rm cg}(r'_t) = \mathcal{S}\!\left(Ξ(\tilde{Ϛ}_{\Psi}(r'_t))\right) \ge \mathcal{S}\!\left(\tilde{Ϛ}_{\Psi}(r'_t)\right) = \mathcal{S}\!\left(\tilde{Ϛ}_{\Psi}(0)\right),
+\mathcal{S}_{\mathrm{cg}}(r'_t) = \mathcal{S}\!\left(Ξ(\tilde{Ϛ}_{\Psi}(r'_t))\right) \ge \mathcal{S}\!\left(\tilde{Ϛ}_{\Psi}(r'_t)\right) = \mathcal{S}\!\left(\tilde{Ϛ}_{\Psi}(0)\right),
 $$</p>
 <p>is at least the fine-grained value at every instant, but it need not grow with $r'_t$: the rotor can carry the transverse component onto the pointer axis and back, and the coarse-grained entropy then oscillates with no trend. A single application of $Ξ$ raises the entropy once and then leaves it fixed, since $Ξ$ is idempotent. Neither a reversible flow nor a fixed coarse-graining produces a <em>monotone</em> increase on its own; what produces one is a <strong>one-parameter family of contractions</strong> applied along the flow. The dephasing semigroup is the canonical example — it is the curve $Ξ_{p(r'_t)}$ from the identity at $r'_t=0$ towards the pointer coarse-graining as $r'_t\to\infty$ — and for it the entropy of the evolving state rises monotonically. Both the flow and the contraction are needed for the inequality to bite, and the second law of the sector is a statement about the pair. This is exactly the classical structure of the Gibbs and Boltzmann entropies, now written with the algebra's own instruments.</p>
 <p>The dephasing rate makes the statement quantitative: the fine-grained value $\mathcal{S}(\tilde{Ϛ}_{\Psi}(0))$ is the conserved reference, the evolving state's entropy increases at rate $\Gamma\,(s_\perp(r'_t)^2/s(r'_t))\,\mathrm{artanh}\,s(r'_t)$, and the total production over an infinite time is $h(|\vec u\cdot\vec s_{\Psi}(0)|) - h(|\vec s_{\Psi}(0)|)$, the entropy of the retained classical bit less the entropy of the state.</p>
@@ -469,11 +469,11 @@ $$</p>
 <td>Action of the pointer coarse-graining</td>
 </tr>
 <tr>
-<td>$\mathcal{S}_{\rm cg}[\tilde{Ϛ}_{\Psi};Ξ] = \mathcal{S}(Ξ(\tilde{Ϛ}_{\Psi}))$</td>
+<td>$\mathcal{S}_{\mathrm{cg}}[\tilde{Ϛ}_{\Psi};Ξ] = \mathcal{S}(Ξ(\tilde{Ϛ}_{\Psi}))$</td>
 <td>Coarse-grained entropy</td>
 </tr>
 <tr>
-<td>$\mathcal{S}_{\rm cg} = h(\lvert\vec u\cdot\vec s_{\Psi}\rvert)$</td>
+<td>$\mathcal{S}_{\mathrm{cg}} = h(\lvert\vec u\cdot\vec s_{\Psi}\rvert)$</td>
 <td>Coarse-grained entropy, pointer basis</td>
 </tr>
 <tr>

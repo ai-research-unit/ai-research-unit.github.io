@@ -75,9 +75,10 @@
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 <p><strong>Claim.</strong> The group of unit-norm biquaternions is $SL(2,\mathbb{C})$; its real Lie algebra splits into two commuting $\mathrm{SU}(2)$ copies only after complexification, its finite-dimensional representations are labelled by a pair $(m,n)$ of half-integers of dimension $(2m+1)(2n+1)$, and the two-to-one cover decides which of them descend to the Lorentz group and which are genuine spin representations.</p>
+<p>Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-boosts-do-not-close-the-composition-law">1. The boosts do not close: the composition law</h3>
-<p>For two boosts about $\vec u_x$ and $\vec u_y$, with $c_i=\cosh(\theta_{\mathrm{bst},i}/2)$ and $s_i=\sinh(\theta_{\mathrm{bst},i}/2)$, using $\vec u_x\vec u_y=-\vec u_x\cdot\vec u_y+\vec u_x\times\vec u_y$,</p>
+<p>For two boosts about $\vec u_x$ and $\vec u_y$, with $c_i=\cosh(\theta_{\mathrm{bst},i}/2)$ and $s_i=\sinh(\theta_{\mathrm{bst},i}/2)$ — the $\theta_{\mathrm{bst},i}$ are the boosts' rapidities, $\theta_{\mathrm{rap},i}=2\theta_{\mathrm{bst},i}=\operatorname{artanh}\lvert\vec v_i\rvert$ — using $\vec u_x\vec u_y=-\vec u_x\cdot\vec u_y+\vec u_x\times\vec u_y$,</p>
 <p>$$
 \tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}=\underbrace{\bigl(c_1c_2+s_1s_2\,\vec u_x\cdot\vec u_y\bigr)+i\bigl(c_1s_2\vec u_y+s_1c_2\vec u_x\bigr)}_{\text{Hermitian}}-\underbrace{s_1s_2\,\vec u_x\times\vec u_y}_{\text{anti-Hermitian}}.
 $$</p>
@@ -92,7 +93,7 @@ $$</p>
 [\vec e_j,\vec e_{\imath}]=2\varepsilon_{j\imath l}\vec e_l,\qquad [\vec e_j,B_{\mathrm{boost},k}]=2\varepsilon_{j\imath l}B_{\mathrm{boost},l},\qquad [B_{\mathrm{boost},j},B_{\mathrm{boost},k}]=-2\varepsilon_{j\imath l}\vec e_l .
 $$</p>
 <p>The first two say the rotations form the compact subalgebra $\mathrm{SU}(2)\cong\mathrm{SO}(3)$ and the boosts transform as a vector under it; the third is the infinitesimal statement that the boosts do not close — the bracket of two boost generators is a rotation generator, which is the Lie-algebraic origin of the Thomas–Wigner rotation. The Killing form is diagonal in that basis, $B(\vec e_j,\vec e_{\imath})=-16\delta_{j\imath}$, $B(B_{\mathrm{boost},j},B_{\mathrm{boost},k})=+16\delta_{j\imath}$, $B(\vec e_j,B_{\mathrm{boost},k})=0$, with inertia $(3,3)$ — negative definite on the compact part, positive definite on the boost directions, which is the Lie-algebraic expression of non-compactness. The exponential is neither injective nor surjective (an $M$ maps to $e_t$ exactly when it is diagonalisable with eigenvalues in $2\pi i\mathbb{Z}$; a matrix with a nontrivial Jordan block and eigenvalue $-1$ is no exponential), but every unit element is a product $\exp(M)\exp(N)$ by the Cartan decomposition.</p>
-<h3 id="3-two-math44-halves-after-complexification-only">3. Two $\mathrm{SU}(2)$ halves, after complexification only</h3>
+<h3 id="3-two-math50-halves-after-complexification-only">3. Two $\mathrm{SU}(2)$ halves, after complexification only</h3>
 <p>With $\mathsf{i}$ the complexification unit — a formal scalar, not the scalar imaginary $i\in\mathbb{B}$ — and $N_{\imath,\pm}=\tfrac12(\vec e_{\imath}\pm\mathsf{i}B_{\mathrm{boost},k})$,</p>
 <p>$$
 [N_{j,+},N_{\imath,+}]=2\varepsilon_{j\imath l}N_l^{+},\qquad [N_{j,-},N_{\imath}^{-}]=2\varepsilon_{j\imath l}N_l^{-},\qquad [N_{j,+},N_{\imath}^{-}]=0,

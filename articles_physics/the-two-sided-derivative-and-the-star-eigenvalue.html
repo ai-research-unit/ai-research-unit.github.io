@@ -126,9 +126,9 @@ $$</p>
 $$</p>
 <p>and every connection value decomposes accordingly:</p>
 <p>$$
-\vec\Gamma_{\imath}=\vec\omega_{\imath}+\vec\beta_{\imath},\qquad \vec\omega_{\imath}^{*}=-\vec\omega_{\imath},\qquad \vec\beta_{\imath}^{*}=+\vec\beta_{\imath}.
+\vec\Gamma_{\imath}=\vec\omega_{\imath}+\vec b_{\imath},\qquad \vec\omega_{\imath}^{*}=-\vec\omega_{\imath},\qquad \vec b_{\imath}^{*}=+\vec b_{\imath}.
 $$</p>
-<p>The names are the physical ones: $\vec\omega_{\imath}$ is the <strong>rotation part</strong> of the connection and $\vec\beta_{\imath}$ the <strong>boost part</strong>. The eigenvalues are real and the decomposition is canonical — it is not a choice of basis, since an eigenspace decomposition of a linear map is invariant — so the split of a connection into its rotation and boost halves is well defined for every connection and no convention enters.</p>
+<p>The names are the physical ones: $\vec\omega_{\imath}$ is the <strong>rotation part</strong> of the connection and $\vec b_{\imath}$ the <strong>boost part</strong>. The eigenvalues are real and the decomposition is canonical — it is not a choice of basis, since an eigenspace decomposition of a linear map is invariant — so the split of a connection into its rotation and boost halves is well defined for every connection and no convention enters.</p>
 <p><strong>The identity.</strong> Let $\vec G$ be scalar-free with $\vec G^{*}=\sigma\vec G$, $\sigma=\pm1$. Then</p>
 <p>$$
 \vec G\tilde Q+\tilde Q\vec G^{*}=\vec G\tilde Q+\sigma\,\tilde Q\vec G=
@@ -139,14 +139,14 @@ $$</p>
 $$</p>
 <p>This is the whole of the article's technical content, and it is one line: the two-sided prescription is a commutator on one eigenspace and an anticommutator on the other. Applying the identity component by component gives the decomposition of the derivative itself,</p>
 <p>$$
-\boxed{\;D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+[\vec\omega_{\imath},\tilde Q]+\{\vec\beta_{\imath},\tilde Q\}\;},
+\boxed{\;D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+[\vec\omega_{\imath},\tilde Q]+\{\vec b_{\imath},\tilde Q\}\;},
 $$</p>
 <p>which was checked on a hundred random connections and material elements with no residual. The two-sided derivative is a <strong>commutator plus an anticommutator</strong>, and the two terms are the two halves of the local Lorentz group.</p>
 <p><strong>Why the anticommutator is not optional, stated as an identity rather than a warning.</strong> A commutator-only derivative preserves the scalar part of $\tilde Q$ identically, since $\mathrm{Sc}([\vec G,\tilde Q])=0$ for every $\vec G$. But a boost does not preserve the scalar part: the test case above sends $i q'_t$ into $-2q_x i e_t$, changing the time coefficient. So a commutator-only derivative cannot generate a boost on the material sector, and its covariance group is the rotation subgroup $\mathfrak{su}(2)$ rather than the Lorentz algebra. The anticommutator is exactly the part that moves the scalar part, and the boost half of the connection is exactly what supplies it.</p>
 <h2 id="the-rotor-level-twin">The Rotor-Level Twin</h2>
 <p>The same split appears at the level of finite transformations, and in a form that is easier to remember than the infinitesimal one.</p>
 <p><strong>A rotation rotor is unitary in the algebra's sense.</strong> For $\tilde U=\cos(\xi_{\mathrm{pot}}/2)e_t+\sin(\xi_{\mathrm{pot}}/2)\vec u$ with $\vec u$ a unit spatial vector, $\tilde U^{*}=\cos(\xi_{\mathrm{pot}}/2)e_t-\sin(\xi_{\mathrm{pot}}/2)\vec u=\tilde U^{-1}$, and $\tilde U\tilde U^{\natural}=e_t$ because $\vec u^{2}=-e_t$. So $\tilde U^{*}=\tilde U^{-1}$.</p>
-<p><strong>A boost rotor is Hermitian.</strong> For $\tilde U=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u$, the star leaves the coefficient of $i\vec u$ alone, so $\tilde U^{*}=\tilde U$, and $\tilde U\tilde U^{\natural}=\cosh^{2}(\theta/2)-\sinh^{2}(\theta/2)\cdot(i\vec u)^{2}=e_t$ because $(i\vec u)^{2}=+\vec u^{2}\cdot i^{2}=+e_t$. So $\tilde U^{*}=\tilde U\neq\tilde U^{-1}$.</p>
+<p><strong>A boost rotor is Hermitian.</strong> For $\tilde U=\cosh(\theta_{\mathrm{bst}}/2)e_t+i\sinh(\theta_{\mathrm{bst}}/2)\vec u$ — the rotor's angle $\theta_{\mathrm{bst}}$, half the element's rapidity $\theta_{\mathrm{rap}}=2\theta_{\mathrm{bst}}$, so a four-velocity written with $\theta_{\mathrm{bst}}$ is off by two — the star leaves the coefficient of $i\vec u$ alone, so $\tilde U^{*}=\tilde U$, and $\tilde U\tilde U^{\natural}=\cosh^{2}(\theta_{\mathrm{bst}}/2)-\sinh^{2}(\theta_{\mathrm{bst}}/2)\cdot(i\vec u)^{2}=e_t$ because $(i\vec u)^{2}=+\vec u^{2}\cdot i^{2}=+e_t$. So $\tilde U^{*}=\tilde U\neq\tilde U^{-1}$.</p>
 <p>Both were checked on explicit rotors, and the two statements are the rotor-level twin of the eigenvalue split: the compact half of the group satisfies $\tilde U^{*}=\tilde U^{-1}$, the noncompact half satisfies $\tilde U^{*}=\tilde U$, and no element of the group satisfies both unless it is $\pm e_t$. The boost rotor's Hermiticity is the finite form of "the boost generators are Hermitian", and it is the reason a boost is a Hermitian operation while a rotation is a unitary one.</p>
 <p><strong>What that means for an action written with $\tilde U^{-1}$.</strong> Since $\tilde U^{*}=\tilde U^{-1}$ only on the compact half, an action written as $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{-1}$ agrees with rotor conjugation on rotations and disagrees on boosts. That action is the adjoint action, its derivative is the commutator, and its covariance group is the complexification of $\mathfrak{su}(2)$ read as a Lie algebra rather than the Lorentz algebra acting on the vector. The finite statement and the infinitesimal one are the same statement.</p>
 <h2 id="why-the-commutator-prescription-fails-and-what-it-would-be-right-for">Why the Commutator Prescription Fails, and What It Would Be Right For</h2>
@@ -203,7 +203,7 @@ $$</p>
 <p><strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
 <h2 id="summary">Summary</h2>
 <p>The two-sided derivative is forced by the conjugacy of the rotor action: the infinitesimal generator is $\vec G\tilde Q+\tilde Q\vec G^{*}$, so a connection must compensate on both sides, and no left connection can absorb the right product.</p>
-<p>Star acts on the six-dimensional scalar-free subspace with eigenvalues $-1$ on the rotation generators $\vec e_{\imath}$ and $+1$ on the boost generators $i\vec e_{\imath}$. Consequently the two-sided derivative is a commutator on the rotation half and an anticommutator on the boost half, $D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+[\vec\omega_{\imath},\tilde Q]+\{\vec\beta_{\imath},\tilde Q\}$, and this was checked on a hundred random cases with no residual.</p>
+<p>Star acts on the six-dimensional scalar-free subspace with eigenvalues $-1$ on the rotation generators $\vec e_{\imath}$ and $+1$ on the boost generators $i\vec e_{\imath}$. Consequently the two-sided derivative is a commutator on the rotation half and an anticommutator on the boost half, $D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+[\vec\omega_{\imath},\tilde Q]+\{\vec b_{\imath},\tilde Q\}$, and this was checked on a hundred random cases with no residual.</p>
 <p>The rotor-level twin states the same thing: a rotation rotor satisfies $\tilde U^{*}=\tilde U^{-1}$ and a boost rotor satisfies $\tilde U^{*}=\tilde U$. The commutator prescription is therefore the derivative of the adjoint action, correct for bivectors and for connections, and correct for the frame only on the compact subgroup, where the two actions coincide.</p>
 <p>What the derivative does not supply is the connection. Metric compatibility and torsion freedom are conditions imposed on independent values, and the curvature is the ordinary Lie-algebra curvature. The holonomy is where the chain leaves the algebra, because the path-ordered exponential is an integral and the framework is pointwise.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -248,7 +248,7 @@ $$</p>
 <td>boost generators; $^{*}$-eigenvalue $\sigma=+1$</td>
 </tr>
 <tr>
-<td>$\vec\Gamma_{\imath}=\vec\omega_{\imath}+\vec\beta_{\imath}$</td>
+<td>$\vec\Gamma_{\imath}=\vec\omega_{\imath}+\vec b_{\imath}$</td>
 <td>connection; rotation part plus boost part</td>
 </tr>
 <tr>
