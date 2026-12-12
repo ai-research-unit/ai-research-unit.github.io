@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Biquaternion Framework, Relativity and Quantum Theory: Empirical Equivalence Through Three Isomorphisms on the Developed Domains (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. On every developed domain — relativistic kinematics, the Maxwell and Dirac equations, the linearised gravitational dictionary, the Newtonian limit…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-biquaternion-framework-relativity-and-quantum-theory-empirical-equivalence-through-three-isomorphisms-on-the-developed-domains-simplified"><strong>The Biquaternion Framework, Relativity and Quantum Theory: Empirical Equivalence Through Three Isomorphisms on the Developed Domains (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/empirical-equivalence-with-relativity-and-quantum-theory-through-three-isomorphisms.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> On every developed domain — relativistic kinematics, the Maxwell and Dirac equations, the linearised gravitational dictionary, the Newtonian limit, and the one- and few-qubit sector — the framework and the standard theory it reformulates assign the same number to the same measurement. The equality is a result, not an accident: the two formulations' objects correspond under three maps that preserve the operations a prediction is built from. Equivalence is a relation between formulations on a domain, not a defect of one of them.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-equivalence-must-deliver">1. What equivalence must deliver</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>requirement</th>
+<th>what fails it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E1</td>
+<td>a bijection on states</td>
+<td>a state with no counterpart</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>an isomorphism on observables, preserving the product and the adjoint</td>
+<td>a map that preserves only the vector space</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>the same prediction pairing</td>
+<td>the same states with different weights</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>the dynamics and the tensor product carried</td>
+<td>a different composition rule</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>E4 is the sharp one.</strong> Quaternionic quantum theory maps its one-particle space to a complex Hilbert space and still fails, because the tensor product of two quaternion modules is not a quaternion module. A proof that stops at E3 has proved too little.</p>
+<h3 id="2-the-three-maps">2. The three maps</h3>
+<ul>
+<li><strong>The algebra.</strong> $\mathbb{B}\cong M_2(\mathbb{C})$ is a theorem. The $2\times2$ isomorphism $\mathsf{M}_2$ preserves sum, product and adjoint, and carries the scalar part to half the trace.</li>
+<li><strong>The material sector.</strong> $\tilde Q_\Phi=i q'_t e_t+\vec q_\Phi\mapsto(q'_t,q_x,q_y,q_z)$ is a linear bijection onto $\mathbb{R}^{3,1}$ carrying the norm to $-(q'_t)^{2}+\lvert\vec q_\Phi\rvert^{2}$. The Lorentz group is the norm's automorphism group on this sector, with the rotors as its double cover.</li>
+<li><strong>The informational sector.</strong> The restriction of $\mathsf{M}_2$ to $\mathbb{B}_\Psi$ is a bijection onto the Hermitian matrices and an isomorphism of Jordan algebras. States go to density matrices, observables to Hermitian matrices, the Hermitian pairing to the trace rule, the $*$-unitary congruence to $U\varrho U^{\dagger}$, and the idempotent update to $P\varrho P/\operatorname{tr}(P\varrho)$.</li>
+</ul>
+<p><strong>Why six rows suffice.</strong> Sum, product, adjoint, pairing, evolution and measurement generate every prediction, and each map carries its operation to the standard one; an induction over the operations then carries any prediction to the identical number. That is the lemma the full article states.</p>
+<p><strong>The place a careless proof breaks.</strong> $\mathbb{B}_\Psi$ is not a subalgebra: the product of two Hermitian elements is Hermitian only when they commute. The standard operator product is the algebra product with one conjugation on a factor, and $\mathsf{M}_2$ carries it because it preserves the adjoint.</p>
+<h3 id="3-relativity-domain-by-domain">3. Relativity, domain by domain</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>domain</th>
+<th>framework</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>interval, light cone, causal structure</td>
+<td>the norm on $\mathbb{B}_\Phi$</td>
+<td>exact, same form</td>
+</tr>
+<tr>
+<td>Lorentz group</td>
+<td>unit-norm elements</td>
+<td>exact, same group</td>
+</tr>
+<tr>
+<td>relativistic mechanics</td>
+<td>four-vectors, mass shell</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>Maxwell and Dirac</td>
+<td>one product, one element, one derivative</td>
+<td>exact transcription</td>
+</tr>
+<tr>
+<td>linearised gravity</td>
+<td>carried metric, transcribed equation</td>
+<td>exact where transcribed</td>
+</tr>
+<tr>
+<td>Newtonian limit</td>
+<td>$\gamma=1$ from the trace reversal</td>
+<td>exact, no deviation</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Where the claim stops.</strong> The non-linear Einstein equation is not reached, no action for the frame exists, and the frame is inserted by hand. Equivalence is asserted for the kinematical fibre, the linearised sector and the Newtonian limit, and not for the dynamics of general relativity.</p>
+<h3 id="4-quantum-theory-domain-by-domain">4. Quantum theory, domain by domain</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>domain</th>
+<th>framework</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one qubit: states, observables, weights</td>
+<td>positive and Hermitian elements</td>
+<td>bijection, same numbers</td>
+</tr>
+<tr>
+<td>pure states</td>
+<td>idempotents</td>
+<td>same set</td>
+</tr>
+<tr>
+<td>evolution and measurement</td>
+<td>congruence and two-sided idempotent map</td>
+<td>same maps</td>
+</tr>
+<tr>
+<td>spin</td>
+<td>action of the units on the module</td>
+<td>same representation</td>
+</tr>
+<tr>
+<td>composites, Bell, CHSH</td>
+<td>tensor powers, $\mathbb{C}^{2^{n}}$</td>
+<td>same space, same bound</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Where the claim stops.</strong> The Hamiltonian is imported, the element algebra is one-carrier, there is no canonical commutation relation in it, the measurement problem is not solved, and no quantum field theory is developed. Each is a place where the framework assigns no prediction, so equivalence is not claimed there.</p>
+<h3 id="5-the-defence-unfalsifiable-is-not-the-same-as-indiscriminable">5. The defence: unfalsifiable is not the same as indiscriminable</h3>
+<ul>
+<li><strong>Falsifiable</strong>: some observation would refute the theory.</li>
+<li><strong>Discriminable</strong>: some observation would separate it from a rival.</li>
+</ul>
+<p>Equivalence destroys the second and leaves the first intact. If the prediction sets coincide, whatever refutes the standard theory refutes the framework through the same map. <strong>The cost is confirmation, not content.</strong></p>
+<h3 id="6-the-other-charges">6. The other charges</h3>
+<ul>
+<li><em>"It adds nothing."</em> It adds no number, but it adds theorems and an order of explanation: the Lorentz group from the norm, the Born form from positivity, the complex structure from the centre, the two sectors from one conjugation.</li>
+<li><em>"A bigger algebra must predict more."</em> An algebra can shift a prediction in two ways: by adding a term with a coefficient, or by restricting the states it admits. Neither happens: the maps are bijections, so nothing is excluded, and no action beyond the rotor is written, so nothing is added.</li>
+<li><em>"It has no $SU(3)$, no three-level system, no QFT."</em> True of the whole of quantum theory, false of the domains claimed. The particle model lives on the enlarged carrier $M_4(\mathbb{C})$ and imports its group, content and breaking; imported structure preserves equivalence and adds no prediction.</li>
+</ul>
+<h3 id="7-what-would-break-it">7. What would break it</h3>
+<ol>
+<li><strong>A map that fails</strong> — a domain where no bijection preserves the pairing.</li>
+<li><strong>A derived deviation</strong> — a number the algebra fixes and the standard theory does not. None is on record; the particle model's extra states sit above an unbounded scale.</li>
+<li><strong>A coupling with a coefficient</strong> — an action joining the sectors beyond the rotor. None exists.</li>
+</ol>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>Not confirmation, not truth, not completeness, not novelty.</li>
+<li>Not equivalence with the Standard Model, quantum field theory, or the non-linear dynamics of general relativity: those domains are not developed. The particle model lies outside the claim, because it lives on the enlarged carrier $M_4(\mathbb{C})$ and imports its group and content.</li>
+<li>Not that the framework and standard physics are one theory. It claims equal predictions, not equal objects.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>On every developed domain the framework predicts what the standard theory predicts, and the reason is three structure-preserving maps.</li>
+<li>The algebra is $M_2(\mathbb{C})$, the material sector is Minkowski space with the Lorentz group as the norm's automorphisms, and the informational sector is the Hermitian operator space.</li>
+<li>Each map preserves the operations a prediction is made of, so the numbers are identical term by term.</li>
+<li>Equivalence removes discriminability and keeps falsifiability: the framework is refuted by whatever refutes the standard theory on the same domain.</li>
+<li>What the framework gains is an order of explanation, not a new number; what it pays is that no experiment can select it.</li>
+</ol>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
