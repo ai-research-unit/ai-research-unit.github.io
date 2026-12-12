@@ -987,9 +987,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `an-external-construction-of-space-from-quaternionic-spinors`
 - `the-biquaternion-basis-of-a-unified-field-fibre-bundle`
 - `the-weyl-curvature-hypothesis-and-twistor-space-as-the-arena`
-- `twistor-theory-and-biquaternions`
-- `the-instanton-monad-the-euclidean-route-and-the-passages-moved-here`
-- `congruence-twistors-and-the-fields-they-generate`
+- `the-null-congruences-generated-by-a-complex-eikonal-and-the-fields-they-carry`
 - `the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry`
 
 ## Category 15 — Standard Model, 202 articles, 4 shards

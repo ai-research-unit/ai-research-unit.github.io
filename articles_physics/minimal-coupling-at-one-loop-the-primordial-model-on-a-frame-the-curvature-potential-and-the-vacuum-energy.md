@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The question.** [The companion article](minimal-coupling-and-the-total-action-with-the-primordial-model.html) puts the primordial action on a frame and stops at $S$: the substitution, the blind coupling, the three curvature channels, the odd tadpole, and a ledger of six things it leaves. Two of the six are quantitative. The value of $\xi_{1}$, $\xi_{2}$ and $\xi_{R}$ is one, and the vacuum energy at one loop is the other, which that article names in as many words — "no article of the block computes it". This article writes the next term of the effective action, which is where both are decided, and the answer to the first is not a value but a derivative.
+**The question.** [The companion article](minimal-coupling-and-the-total-action-with-the-primordial-model.html) puts the primordial action on a frame and stops at $S$: the substitution, the blind coupling, the three curvature channels, the odd tadpole, and a ledger of six things it leaves. Two of the six are quantitative. The value of $\xi_{1}$, $\xi_{2}$ and $\xi_{R}$ is one, and the vacuum energy at one loop is the other, which that article names in as many words — "no article of the block computed it", the sentence it carried until this one closed the item. This article writes the next term of the effective action, which is where both are decided, and the answer to the first is not a value but a derivative.
 
 **The answer, in one line.** The effective action on a frame is the action on a frame plus the determinant of its own second variation:
 

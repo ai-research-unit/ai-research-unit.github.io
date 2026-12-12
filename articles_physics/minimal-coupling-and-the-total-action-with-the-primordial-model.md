@@ -311,7 +311,7 @@ The last two rows are the ones worth stating twice, and they are one fact. Above
 2. The spin connection's equation: the fermion's entry is stated and not solved, as in the companion article.
 3. The functional whose frame variation is $\mathcal G_{\imath\jmath}$; every source statement above is independent of it.
 4. Whether $\xi_{R}\neq0$ is compatible with the boundary conditions the restructuring assumes. The article shows the group survives it; it does not show the transition does.
-5. The vacuum energy at one loop above VR, where the zero-point sum of fifteen vectors, sixteen fermion states and sixteen scalars would have to be compared with the measured $\Lambda$. Above VR that sum is the whole of the problem, and no article of the block computes it.
+5. The vacuum energy at one loop above VR, where the zero-point sum of fifteen vectors, sixteen fermion states and sixteen scalars would have to be compared with the measured $\Lambda$. Above VR that sum is the whole of the problem, and no article of the block computed it; [Minimal Coupling at One Loop](minimal-coupling-at-one-loop-the-primordial-model-on-a-frame-the-curvature-potential-and-the-vacuum-energy.html) now does.
 6. The vacuum above VR once $R\sim M_{\mathrm{VR}}^{2}$. There $\langle\operatorname{tr}\Xi\rangle\sim M_{\mathrm{VR}}$ and the linearised minimisation used here is invalid, so the displacement at the restructuring needs the full potential and not the quadratic approximation.
 
 ## Summary

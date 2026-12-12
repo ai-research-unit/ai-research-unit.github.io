@@ -387,13 +387,13 @@ The Unruh temperature does not depend on the statistics of the field. The KMS bo
 
 2. **The flow beyond the model.** The modular flow is inner in the finite-dimensional model. Is there a biquaternionic structure — a crossed product, or a module with a trace — in which the wedge flow becomes inner in a controlled infinite-dimensional sense?
 
-3. **The horizon as an algebraic object.** The horizon is the zero-divisor cone. Do the zero divisors, which have no inverse, play the role of the horizon's degeneracy in a derivation of the temperature, rather than only in its description?
+3. **The horizon as an algebraic object.** The horizon is the zero-divisor cone. Do the zero divisors, which have no inverse, play the role of the horizon's degeneracy in a derivation of the temperature, rather than only in its description? The question is answered in [The Light Cone as the Biquaternion Zero-Divisor Cone](the-light-cone-as-the-biquaternion-zero-divisor-cone.html), §*The Cone as a Horizon*: the cone supplies the locus and the flow and not the scale, so a derivation from the degeneracy alone fixes the shape of the answer and imports the one rate it needs.
 
 4. **The detector.** The Planck factor was obtained from the field two-point function. A biquaternionic treatment of the Unruh–DeWitt detector, including the detector's internal two-level structure (which the Fock-space article realizes for one fermionic mode), is not given here.
 
 5. **The fermionic twist at a horizon.** The statistics does not change the temperature, but the antiperiodicity does change the time-ordered correlators. Does the single-mode grading of the Fock-space article extend to a module statement about the Rindler horizon?
 
-6. **Hawking radiation.** The same argument with the surface gravity of a black-hole horizon should give the Hawking temperature. Whether the biquaternion framework adds anything there, or only transcribes the standard derivation, is open, and is the subject of the planned companion article.
+6. **Hawking radiation.** The same argument with the surface gravity of a black-hole horizon should give the Hawking temperature. Whether the biquaternion framework adds anything there, or only transcribes the standard derivation, is taken up in [Hawking Radiation in Biquaternionic Form](hawking-radiation-in-biquaternionic-form.html), whose verdict is that the framework houses the argument and does not derive it.
 
 7. **Empirical contact.** As everywhere in the framework, the question is whether any of this yields a prediction distinguishing it from standard quantum field theory. The Unruh effect as presented is a reformulation.
 

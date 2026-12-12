@@ -390,4 +390,4 @@ determinant $-36$, hence index $3$. There are therefore three integer triples an
 - [The AXF Matrices: Axis-Free, Integer Entries](../articles_physics/the-axf-matrices-axis-free-integer-entries.html). The frame, the sixteen words and the ten properties.
 - [Expressing Lie Algebras via Biquaternions](../articles_internal/expressing-lie-algebras-via-biquaternions.html). The algebra as endomorphisms, the Conway words and the length.
 - [Matrix Representations Conventions](../articles_maths/matrix-representations-conventions.html). The rules the displays obey: an array carries no tilde, and the operator is the object.
-- [Flavour Research: The Ladder Arithmetic](flavour-research.html). Where $D$ enters the flavour arithmetic, and what it does not give there.
+- [Flavour Research: The Ladder Arithmetic](Flavours/flavour-research.html). Where $D$ enters the flavour arithmetic, and what it does not give there.
