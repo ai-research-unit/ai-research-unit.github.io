@@ -211,7 +211,7 @@ $$</p>
 <p>so the scalar part of $L_{\mathcal{C}}R_{\pm}[\mp i w]$ solves the homogeneous wave equation if and only if the scalar part of $(D \mp i\partial/\partial r'_t)w$ vanishes, that is if and only if $\mathrm{div}\,\vec{w} \pm i\partial/\partial r'_t w_0 = 0$. In the time-independent case this is exactly the condition that the vector field be solenoidal, which is the class the heterogeneous div-curl literature requires. The vector part of the right-hand side need not vanish, so it is only the scalar part of the transform that is a wave solution without further correction; the correction itself is the completion (7) of the previous section.</p>
 <h2 id="explicit-vectorial-solutions-of-the-maxwell-system">Explicit Vectorial Solutions of the Maxwell System</h2>
 <h3 id="maxwells-equations-and-the-single-biquaternionic-equation">Maxwell's Equations and the Single Biquaternionic Equation</h3>
-<p>The source takes Maxwell's equations in <strong>Gaussian units</strong>; its time is read here as the corpus's $r'_t=c\,t'$, which is why the curls carry $\partial/\partial r'_t$ and no factor $1/c$,</p>
+<p>The source takes Maxwell's equations in <strong>Gaussian units</strong>; its time is read here as the corpus's $r'_t=t'$, the two clocks agreeing through the unit value of the vacuum speed, which is why the curls carry $\partial/\partial r'_t$ and no extra factor,</p>
 <p>$$
 \mathrm{div}\,\vec{E} = 4\pi\rho, \qquad
 \mathrm{div}\,\vec{B} = 0, \qquad
@@ -224,7 +224,7 @@ $$</p>
 (D - i\partial/\partial r'_t)\vec{\xi} = -4\pi(\rho - i\vec j).
 \tag{13}
 $$</p>
-<p>This is the corpus's single equation, and the identification is exact. The corpus's field-strength biquaternion is $\tilde{F} = i\vec E - c\vec B$, and in vacuum, with the magnetic field quoted in units of $\vec E/c_0$, a change of unit for one quantity and not a setting of $c_0$, it reads $\tilde{F} = i(\vec E + i\vec B)$. The corpus's dual field strength (<em>Maxwell's Equations in the Biquaternionic Formulation</em>, Summary of Notation) is therefore $-i\tilde{F} = \vec E + i\vec B$, and the source's $\vec{\xi} = \kappa\,(\vec E + i\vec B)$, with $\kappa^{2}$ the source\'s vacuum permittivity, one here, is that dual field strength up to the constant $\kappa$, which drops out of the comparison of (13) and (14). With $\tilde\nabla_\Phi = D - i\partial/\partial r'_t$ and the source quoted as $Z\,\tilde{J}_{\Phi} = i\rho + \vec j$ in vacuum, the corpus's equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ becomes</p>
+<p>This is the corpus's single equation, and the identification is exact. The corpus's field-strength biquaternion is $\tilde{F} = i\vec E - \vec B$ in vacuum, and with the magnetic field quoted in the same units as the electric field — a change of unit for one quantity and not a setting of a speed — it reads $\tilde{F} = i(\vec E + i\vec B)$. The corpus's dual field strength (<em>Maxwell's Equations in the Biquaternionic Formulation</em>, Summary of Notation) is therefore $-i\tilde{F} = \vec E + i\vec B$, and the source's $\vec{\xi} = \kappa\,(\vec E + i\vec B)$, with $\kappa^{2}$ the source\'s vacuum permittivity, one here, is that dual field strength up to the constant $\kappa$, which drops out of the comparison of (13) and (14). With $\tilde\nabla_\Phi = D - i\partial/\partial r'_t$ and the source quoted as $Z\,\tilde{J}_{\Phi} = i\rho + \vec j$ in vacuum, the corpus's equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ becomes</p>
 <p>$$
 -i\,\tilde\nabla_\Phi\tilde F = -(\rho - i\vec j), \qquad \text{that is} \qquad (D - i\partial/\partial r'_t)\tilde F = -i(\rho - i\vec j).
 \tag{14}
@@ -241,7 +241,7 @@ $$</p>
 \tag{15}
 $$</p>
 <p>a <strong>purely vectorial</strong> solution of (13), whose real part is the electric field $\vec{E}$ and whose imaginary part is the magnetic field $\vec{B}$. This is the source's Theorem 13, and its structure — solve by the right inverse, then kill the scalar part by adding a kernel element from the harmonic-conjugate construction — is a route complementary to the retarded-convolution solution the corpus records: the same equation, but a constructive family of purely vectorial solutions in place of the single causal convolution.</p>
-<h3 id="the-homogeneous-medium-and-the-parameter-math176">The Homogeneous Medium and the Parameter $\digamma_{\mathrm{prm}}$</h3>
+<h3 id="the-homogeneous-medium-and-the-parameter-math173">The Homogeneous Medium and the Parameter $\digamma_{\mathrm{prm}}$</h3>
 <p>The source repeats the analysis for the slightly perturbed operator $D \pm i\digamma_{\mathrm{prm}}\partial/\partial r'_t$ with $\digamma_{\mathrm{prm}} \in \mathbb{R}$, whose kernel is characterised by (4) with $\partial/\partial r'_t$ replaced by $\digamma_{\mathrm{prm}}\partial/\partial r'_t$ (its Corollary 14) and whose right inverse is the $\digamma_{\mathrm{prm}}$-scaled transform</p>
 <p>$$
 L_{\mathcal{C}}R_{\pm,k}[w](r_x,r'_t) := \int_0^{r'_{t}}\int_{\mathbb{R}^3} \exp\bigl(i\theta_{\mathrm{fou}}\bigr) \exp\bigl(\mp 2\pi\digamma_{\mathrm{prm}}^{-1}(r'_t-s)2\pi\vec\nu_\Phi\bigr) \mathcal{F}(w)(2\pi\vec\nu_\Phi,s)\,d2\pi\vec\nu_\Phi\,ds,
