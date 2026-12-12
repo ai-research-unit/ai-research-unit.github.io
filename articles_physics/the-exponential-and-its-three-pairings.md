@@ -9,7 +9,7 @@ This entry reads the polar-decomposition subsection of the mathematical category
 
 $$
 \boxed{\;\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},\qquad
-\tilde U_{\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr),\qquad
+\tilde U_{\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),\qquad
 \tilde u_{\mathrm r}=\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
@@ -31,7 +31,7 @@ The second objection is that three pairings of one word cannot all be physical. 
 
 The third objection is that the degenerate sector is empty of content because it has no eigenbasis. It has no eigenbasis and it has a lock. On $\Sigma_{10}$ the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is the scalar part times a unipotent written in an orthogonal frame. A sector with one angle of freedom instead of two is a sector with a prediction, and the corpus reads that prediction as the rest frame and the exceptional point.
 
-The letters. The algebra is $\mathbb{B}$; the element is $\tilde Q=Q_te_t+\vec Q$; the norms are $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and $B^{2}=\langle\vec Q,\vec Q\rangle_{\natural}$; the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$; the unit factor is $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$. The two unit factors are the boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rpd}}$ and the rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}$. The eigenvalues are $\eta_{\pm}=Q_t\pm iB$. The sectors are $\Sigma_{11}$ (the apotent sector) for $N\neq0$, $B^{2}\neq0$ and $\Sigma_{10}$ for $N\neq0$, $B^{2}=0$. The three pairings are named by their first factor: quaternion, Hamilton, Cartan.
+The letters. The algebra is $\mathbb{B}$; the element is $\tilde Q=Q_te_t+\vec Q$; the norms are $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and $B^{2}=\langle\vec Q,\vec Q\rangle_{\natural}$; the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$; the unit factor is $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$. The two unit factors are the boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rap}}$ and the rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}$. The eigenvalues are $\eta_{\pm}=Q_t\pm iB$. The sectors are $\Sigma_{11}$ (the apotent sector) for $N\neq0$, $B^{2}\neq0$ and $\Sigma_{10}$ for $N\neq0$, $B^{2}=0$. The three pairings are named by their first factor: quaternion, Hamilton, Cartan.
 
 Boundaries. The complete polar decomposition, with its four factors, is the subject of *The Complete Polar Decomposition of an N-Regular Biquaternion*; the exponential and the logarithm are *Biquaternion Elementary Functions*; the spectrum is *Spectral Regularity and Degeneracy in the Biquaternion Algebra*; the sectors are the four sector articles. The physical dictionary of the pairings is the companion entry *The Polar Decomposition and Its Three Pairings*, and the readings below are carried at length in the archived articles named with each. This entry states the decomposition, its two sectors, its three pairings and its two actions. It does not select a pairing, it does not derive a dynamics, and it does not claim that the word is conserved.
 
@@ -56,9 +56,9 @@ The two articles that carry the most weight are the first of each block, which p
 
 ## The Results in Brief
 
-**The word.** Every element with $N\neq0$ is $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd}}\ge0$, $\theta_{\mathrm{axr}}\in[0,2\pi]$ and two real unit axes. The word is unique up to the directions where an axis is undefined.
+**The word.** Every element with $N\neq0$ is $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rap}}\ge0$, $\theta_{\mathrm{axr}}\in[0,2\pi]$ and two real unit axes. The word is unique up to the directions where an axis is undefined.
 
-The seven data. $\varrho=\sqrt{|N|}$, $\theta_{\mathrm{pha}}=\tfrac12\operatorname{Arg}N$, $\cosh\theta_{\mathrm{rpd}}=\lVert\tilde Q\rVert^{2}/|N|$, the boost axis from the imaginary parts of the cross products, and the rotor recovered from $\tilde Q$, the boost and the phase. Verified: on three random elements of $\Sigma_{11}$ the reconstructed element differs from the original by at most $1.5\times10^{-16}$, and the two unit factors have norm one to $1\times10^{-16}$.
+The seven data. $\varrho=\sqrt{|N|}$, $\theta_{\mathrm{pha}}=\tfrac12\operatorname{Arg}N$, $\cosh\theta_{\mathrm{rap}}=\lVert\tilde Q\rVert^{2}/|N|$, the boost axis from the imaginary parts of the cross products, and the rotor recovered from $\tilde Q$, the boost and the phase. Verified: on three random elements of $\Sigma_{11}$ the reconstructed element differs from the original by at most $1.5\times10^{-16}$, and the two unit factors have norm one to $1\times10^{-16}$.
 
 The parameter count. $1+1+(1+2)+(1+2)=8$, the real dimension of the group of invertibles. The word is a chart on that group, not on the algebra.
 
@@ -68,7 +68,7 @@ The normal case. The two polar factors commute with $\tilde Q$ exactly when $\ti
 
 The non-normal gap. The spectrum determines $\{\varrho,\theta_{\mathrm{pha}},U_t\}$ and stops. The rapidity, the angle and the axes are three further unknowns for one complex equation, and the worked example exhibits two different words with the same spectrum.
 
-The rigid sector. On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, the angles satisfy $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon$, the axes are orthogonal on the Jordan part, and the closed form reduces the four parameters to one complex number, one angle and a frame.
+The rigid sector. On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, the angles satisfy $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon$, the axes are orthogonal on the Jordan part, and the closed form reduces the four parameters to one complex number, one angle and a frame.
 
 The three pairings. Quaternion: $\tilde Q=\tilde q\exp(i\tilde\Theta)$ with $\tilde q=\varrho\tilde u_{\mathrm r}$ a real quaternion. Hamilton: $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\exp(\vec U\Theta)$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}$ central and $\vec U$ a root of $-e_t$. Cartan: $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H^{2}=\tilde Q\tilde Q^{*}$ Hermitian positive and $\tilde Q_0$ $*$-unitary.
 
@@ -103,14 +103,14 @@ The parameter count is the chart's dimension. The data are $\ln \varrho$, $\thet
 The two unit factors are exponentials of pure elements with opposite signs of the square. The axis of the boost satisfies $\vec u_{\mathrm b}^{2}=-e_t$ and its exponent carries an $i$, so the square of the exponent is positive and the exponential is a hyperbolic cosine with an imaginary sine:
 
 $$
-\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r}.
 $$
 
 The rotor has no $i$ in front, so its exponent squares negative and the exponential is a circular cosine with a real sine. One factor is Hermitian and has scalar part at least one; the other is a real quaternion and has scalar part in $[-1,1]$. This is the whole content of the word: a dilation, a central turn, a hyperbolic turn and a circular turn, in that order.
 
-**The order is forced and the uniqueness is up to the axes.** The four factors are read off in the order written, and the only freedom is the direction of an axis where the corresponding angle vanishes. At $\theta_{\mathrm{rpd}}=0$ the boost is $e_t$ and its axis is undefined; at $\theta_{\mathrm{axr}}\in\{0,2\pi\}$ the rotor is $\pm e_t$ and its axis is undefined. Nothing else is free.
+**The order is forced and the uniqueness is up to the axes.** The four factors are read off in the order written, and the only freedom is the direction of an axis where the corresponding angle vanishes. At $\theta_{\mathrm{rap}}=0$ the boost is $e_t$ and its axis is undefined; at $\theta_{\mathrm{axr}}\in\{0,2\pi\}$ the rotor is $\pm e_t$ and its axis is undefined. Nothing else is free.
 
 The word is a chart, so it says nothing about time. A chart of a group describes positions, not trajectories. The corpus's flow language attaches to the exponential of an element, which is a one-parameter subgroup and therefore a trajectory; the word attaches to an element, which is a point. The two are related and not identical, and the entry keeps them apart: the logarithm recovers the word from the element, and the exponential generates the flow from a generator.
 
@@ -118,16 +118,16 @@ The word is a chart, so it says nothing about time. A chart of a group describes
 
 | wall | equation | stratum | what happens to the word | what happens to the eigenbasis |
 | --- | --- | --- | --- | --- |
-| null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$, the scaled idempotent and the nilpotent sectors | $\varrho\to0$, $\theta_{\mathrm{rpd}}\to\infty$ | none exists |
+| null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$, the scaled idempotent and the nilpotent sectors | $\varrho\to0$, $\theta_{\mathrm{rap}}\to\infty$ | none exists |
 | spectral cone | $B^{2}=0$ | $\Sigma_{10}\cup\Sigma_{00}$, the scaled unipotent and the nilpotent sectors | finite limit, the word of the limit | idempotents diverge |
 
 The two walls fail in opposite directions. Approaching the null cone along the standard family
 
 $$
-\tilde Q(\theta_{\mathrm{rpd}})=R e^{-\theta_{\mathrm{rpd}}/2}\,\omega\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\tilde u_{\mathrm r},
+\tilde Q(\theta_{\mathrm{rap}})=R e^{-\theta_{\mathrm{rap}}/2}\,\omega\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\tilde u_{\mathrm r},
 $$
 
-the modulus falls as $e^{-\theta_{\mathrm{rpd}}/2}$ and the boost grows as $e^{+\theta_{\mathrm{rpd}}/2}$, and the product converges to $\frac{R\omega}{2}(e_t+i\vec u_{\mathrm b})\tilde u_{\mathrm r}$, a null element of rank one. The word diverges in both of its parameters and the element has a limit: the chart breaks and the group does not.
+the modulus falls as $e^{-\theta_{\mathrm{rap}}/2}$ and the boost grows as $e^{+\theta_{\mathrm{rap}}/2}$, and the product converges to $\frac{R\omega}{2}(e_t+i\vec u_{\mathrm b})\tilde u_{\mathrm r}$, a null element of rank one. The word diverges in both of its parameters and the element has a limit: the chart breaks and the group does not.
 
 Which stratum the limit lands on is decided by the rotor and not by the rate. Write $\tilde u_{\mathrm r}=a\,e_t+b\,\vec u_{\mathrm b}+\tilde u_\perp$ with $a,b\in\mathbb{R}$ and $\tilde u_\perp$ orthogonal to $\vec u_{\mathrm b}$, and put $L$ for the limit. Then
 
@@ -179,7 +179,7 @@ $$
 \tilde Q=\Bigl(1-\frac{i}{2}\Bigr)e_t+\frac{1+i}{\sqrt2}\vec e_x+\frac{1}{\sqrt2}\vec e_y+\frac{i}{2}\vec e_z .
 $$
 
-Its norm is $1$, its vector form is $\frac14$, and it is non-normal because $\vec Q\times\overline{\vec Q}=(-i/\sqrt2,\,i/\sqrt2,\,i)\neq0$. Its word has $\theta_{\mathrm{rpd}}=1.7627471740$, $\vec u_{\mathrm b}=\vec e_x$, $\theta_{\mathrm{axr}}=\pi/2$, $\vec u_{\mathrm r}=(\vec e_x+\vec e_y)/\sqrt2$ and $c=1/\sqrt2$. The eigenvalues of the unit factor have moduli $0.480533816$ and $2.081019$ and arguments $\pm0.674888846$.
+Its norm is $1$, its vector form is $\frac14$, and it is non-normal because $\vec Q\times\overline{\vec Q}=(-i/\sqrt2,\,i/\sqrt2,\,i)\neq0$. Its word has $\theta_{\mathrm{rap}}=1.7627471740$, $\vec u_{\mathrm b}=\vec e_x$, $\theta_{\mathrm{axr}}=\pi/2$, $\vec u_{\mathrm r}=(\vec e_x+\vec e_y)/\sqrt2$ and $c=1/\sqrt2$. The eigenvalues of the unit factor have moduli $0.480533816$ and $2.081019$ and arguments $\pm0.674888846$.
 
 The gap is the whole point of the comparison. The normal-case formula, which reads the rapidity from the ratio of the moduli, gives $\log(2.081019/0.480534)=1.465715$ and an angle of $1.350$. The true values are $1.763$ and $1.571$. Both words have the same spectrum, both are legitimate, and only one belongs to the element. The eigenbasis is not a polar basis and the spectrum does not know the difference.
 
@@ -214,31 +214,31 @@ so the unit factor is unipotent up to a sign and the sign is the only trace of t
 The word is constrained, not free. On $\Sigma_{11}$ the two angles are independent; here they are tied. The scalar part of the unit factor is $c_{\mathrm b}c_{\mathrm r}-i s_{\mathrm b}s_{\mathrm r}c$, and it must equal the real number $\varepsilon$. Its imaginary part vanishes and its real part is $\varepsilon$:
 
 $$
-\boxed{\;\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon\;},
+\boxed{\;\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon\;},
 \qquad
-\sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0 .
+\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0 .
 $$
 
 One complex equation on the six parameters of the unit factor, which is why the unipotent set has real dimension four.
 
-The frame is orthogonal on the Jordan part. There $\theta_{\mathrm{rpd}}>0$, $\theta_{\mathrm{axr}}\notin\{0,\pi,2\pi\}$ and $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$, and the two angles are tied by
+The frame is orthogonal on the Jordan part. There $\theta_{\mathrm{rap}}>0$, $\theta_{\mathrm{axr}}\notin\{0,\pi,2\pi\}$ and $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$, and the two angles are tied by
 
 $$
-\Bigl\lvert\cos\frac{\theta_{\mathrm{axr}}}{2}\Bigr\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{rpd}}}{2}},\qquad
+\Bigl\lvert\cos\frac{\theta_{\mathrm{axr}}}{2}\Bigr\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{rap}}}{2}},\qquad
 \varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{axr}}}{2}.
 $$
 
 The rapidity is a function of the spin angle and the sign is a function of the quadrant. The independent data are the angle, the boost axis and the rotor axis in the great circle orthogonal to the boost axis: $1+2+1=4$, the dimension of the punctured nilpotent cone.
 
-The lock is checkable in one line. At $\theta_{\mathrm{axr}}=0.5,1,2,3$ the relation gives $\theta_{\mathrm{rpd}}=0.505291$, $1.044476$, $2.452382$, $6.681355$, and the product $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)$ is $1.000000000000$ in all four cases. As $\theta_{\mathrm{axr}}\to\pi$ the rapidity diverges; $\theta_{\mathrm{axr}}=\pi$ itself is not attained, because it would force $\cos(\theta_{\mathrm{axr}}/2)=0$.
+The lock is checkable in one line. At $\theta_{\mathrm{axr}}=0.5,1,2,3$ the relation gives $\theta_{\mathrm{rap}}=0.505291$, $1.044476$, $2.452382$, $6.681355$, and the product $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{axr}}/2)$ is $1.000000000000$ in all four cases. As $\theta_{\mathrm{axr}}\to\pi$ the rapidity diverges; $\theta_{\mathrm{axr}}=\pi$ itself is not attained, because it would force $\cos(\theta_{\mathrm{axr}}/2)=0$.
 
 ### The Closed Form
 
 The whole sector has one shape.
 
 $$
-\tilde Q=Q_t\Bigl(e_t+i\tanh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}+\tan\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r}
-+i\tanh\frac{\theta_{\mathrm{rpd}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}\Bigr).
+\tilde Q=Q_t\Bigl(e_t+i\tanh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}+\tan\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r}
++i\tanh\frac{\theta_{\mathrm{rap}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}\Bigr).
 $$
 
 The complex number $Q_t$ carries the scale and the phase; the bracket is a unipotent written in an orthogonal frame, and it is automatically null because the three coefficients satisfy $\tanh^{2}-\tan^{2}+\tanh^{2}\tan^{2}=0$ under the locking relation. The cross term carries the plus sign because its coefficient is imaginary.
@@ -287,7 +287,7 @@ $$
 \tilde Q=\tilde q\exp(i\tilde\Theta),\qquad \tilde q=\varrho\tilde u_{\mathrm r},\qquad \exp(i\tilde\Theta)=e^{i\theta_{\mathrm{pha}}}\,\tilde u_{\mathrm r}^{-1}\tilde U_{\mathrm b}\tilde u_{\mathrm r}.
 $$
 
-The rotor is moved to the left, past the central phase, next to the scale; the boost is conjugated by the rotor so that the two non-central factors can stand together on the right as one exponential of a real quaternion. The modulus is an ordinary quaternion in its polar form and the exponent has scalar part $\theta_{\mathrm{pha}}$ and pure part $\tfrac12\theta_{\mathrm{rpd}}\vec u_{\mathrm b}'$ with the boost axis rotated by the rotor.
+The rotor is moved to the left, past the central phase, next to the scale; the boost is conjugated by the rotor so that the two non-central factors can stand together on the right as one exponential of a real quaternion. The modulus is an ordinary quaternion in its polar form and the exponent has scalar part $\theta_{\mathrm{pha}}$ and pure part $\tfrac12\theta_{\mathrm{rap}}\vec u_{\mathrm b}'$ with the boost axis rotated by the rotor.
 
 Verified. On four random elements of $\Sigma_{11}$ the product $\tilde q\exp(i\tilde\Theta)$ reproduces $\tilde Q$ to $1.8\times10^{-15}$, the modulus is a real quaternion to $3\times10^{-16}$ in its imaginary part, and $N(\tilde q)=\varrho^{2}$ to $2\times10^{-15}$.
 
@@ -315,7 +315,7 @@ $$
 \tilde Q=\tilde Q_H\tilde Q_0,\qquad \tilde Q_H=\sqrt{\tilde Q\tilde Q^{*}}=\varrho\tilde U_{\mathrm b},\qquad \tilde Q_0=\tilde Q_H^{-1}\tilde Q=e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}.
 $$
 
-The first factor is Hermitian and positive, the second is $*$-unitary, and the two exponents lie in the two summands of the Cartan decomposition of the algebra as a real Lie algebra: $\ln\tilde Q_H=\ln \varrho\,e_t+i\tfrac12\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ in the Hermitian sector, $\ln\tilde Q_0=i\theta_{\mathrm{pha}}e_t+\tfrac12\theta_{\mathrm{axr}}\vec u_{\mathrm r}$ in the anti-Hermitian one.
+The first factor is Hermitian and positive, the second is $*$-unitary, and the two exponents lie in the two summands of the Cartan decomposition of the algebra as a real Lie algebra: $\ln\tilde Q_H=\ln \varrho\,e_t+i\tfrac12\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ in the Hermitian sector, $\ln\tilde Q_0=i\theta_{\mathrm{pha}}e_t+\tfrac12\theta_{\mathrm{axr}}\vec u_{\mathrm r}$ in the anti-Hermitian one.
 
 Verified. On random elements $\tilde Q_H$ is Hermitian to $0$, $\tilde Q_H^{2}=\tilde Q\tilde Q^{*}$ to $8.9\times10^{-16}$, $\tilde Q_0\tilde Q_0^{*}=e_t$ to $6.6\times10^{-16}$ and the product reproduces $\tilde Q$ to $4.0\times10^{-16}$.
 
@@ -406,7 +406,7 @@ Three cases exhaust the word. If $A^{*}=A$ the two slots carry the same exponent
 | --- | --- | --- | --- | --- |
 | scale $\varrho$ | $\ln \varrho$ | real scalar | $\ln \varrho$ | $2\ln \varrho$, a dilation $\varrho^{2}$ |
 | phase $e^{i\theta_{\mathrm{pha}}}$ | $i\theta_{\mathrm{pha}}$ | imaginary scalar | $\theta_{\mathrm{pha}}$ | $0$ |
-| boost $\tilde U_{\mathrm b}$ | $i\tfrac12\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ | imaginary vector | $\tfrac12\theta_{\mathrm{rpd}}$ | $\theta_{\mathrm{rpd}}$, a rapidity |
+| boost $\tilde U_{\mathrm b}$ | $i\tfrac12\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ | imaginary vector | $\tfrac12\theta_{\mathrm{rap}}$ | $\theta_{\mathrm{rap}}$, a rapidity |
 | rotor $\tilde u_{\mathrm r}$ | $\tfrac12\theta_{\mathrm{axr}}\vec u_{\mathrm r}$ | real vector | $\tfrac12\theta_{\mathrm{axr}}$ | $\theta_{\mathrm{axr}}$, a rotation |
 
 The numbers are exact and elementary. For a boost of rapidity $0.9$ the one-slot eigenvalues are $e^{\pm0.45}=1.568312$ and $0.637628$; the two-slot eigenvalues are $e^{\pm0.9}=2.459603$ and $0.406570$ together with $1$ twice. The scale and the phase are central, so their rows are read as scalar multipliers; for a purely central element the spectrum collapses and the table is a table of scalars.
@@ -529,7 +529,7 @@ The object. The doubling rule, and the four objects that the corpus calls a boos
 
 The warrant. The scale doubles its exponent, the phase produces nothing, the boost and the rotor double theirs; and for a four-vector element the word's rapidity is twice the kinematic rapidity.
 
-The reading. A factor that appears in three of four rows and in both actions is a factor that will be dropped. The corpus states the three characteristic errors and their checks: reading a four-vector's word rapidity as its kinematic rapidity doubles it; using the frame rotor where the four-vector factor belongs halves it; and identifying the Lorentz factor with $\cosh\theta_{\mathrm{rpd},w}$ instead of $\cosh(\theta_{\mathrm{rpd},w}/2)$ overstates the energy. Each error is a factor two and each is invisible in a single exponential. *The Polar Decomposition and Its Three Pairings*, §*The Factor of Two*, and *Norm and Pairing Conventions*, §*The Four Objects Called a Boost*, are the corpus's bookkeeping; *Exercise: Boosting a Four-Velocity and Rapidity Composition* is the worked case.
+The reading. A factor that appears in three of four rows and in both actions is a factor that will be dropped. The corpus states the three characteristic errors and their checks: reading a four-vector's word rapidity as its kinematic rapidity doubles it; using the frame rotor where the four-vector factor belongs halves it; and identifying the Lorentz factor with $\cosh\theta_{\mathrm{rap},w}$ instead of $\cosh(\theta_{\mathrm{rap},w}/2)$ overstates the energy. Each error is a factor two and each is invisible in a single exponential. *The Polar Decomposition and Its Three Pairings*, §*The Factor of Two*, and *Norm and Pairing Conventions*, §*The Four Objects Called a Boost*, are the corpus's bookkeeping; *Exercise: Boosting a Four-Velocity and Rapidity Composition* is the worked case.
 
 The limit. The bookkeeping fixes the relation between the word's parameters and the kinematic ones; it does not fix which object a given article means. That is a matter of convention, and the convention must be read off the article rather than inferred.
 
@@ -551,7 +551,7 @@ The readings are the archive's. Each of the eight is labelled, bounded, and carr
 
 **The word is a coordinate chart on the group of invertibles.** $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with eight real parameters, unique up to the directions where an axis vanishes, verified to $1.5\times10^{-16}$ on random elements of the regular sector.
 
-Two sectors, two shapes. On $\Sigma_{11}$ the element has two distinct eigenvalues and a two-mode flow with reciprocal exponents. On $\Sigma_{10}$ it is a scalar times a unipotent, the eigenvalues coincide, the angles are tied by $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon$, the axes are orthogonal, and the closed form reduces four parameters to one complex number, one angle and a frame.
+Two sectors, two shapes. On $\Sigma_{11}$ the element has two distinct eigenvalues and a two-mode flow with reciprocal exponents. On $\Sigma_{10}$ it is a scalar times a unipotent, the eigenvalues coincide, the angles are tied by $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon$, the axes are orthogonal, and the closed form reduces four parameters to one complex number, one angle and a frame.
 
 The two walls fail in opposite directions. At the null cone the word diverges and the element has a limit; at the spectral cone the word has a limit and the eigenbasis diverges. The polar decomposition crosses the spectral wall and the spectral decomposition does not.
 
@@ -580,9 +580,9 @@ Eight readings, each with a boundary. The word is a flow split into rate and fra
 | the Euclidean norm | $\lVert\tilde Q\rVert^{2}$ | $\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2}$ |
 | the modulus | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | $\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$, $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ |
 | the unit factor | $\tilde U$ | $\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ |
-| the boost | $\tilde U_{\mathrm b}$ | $\exp(i\tfrac12\theta_{\mathrm{rpd}}\vec u_{\mathrm b})$, Hermitian, positive |
+| the boost | $\tilde U_{\mathrm b}$ | $\exp(i\tfrac12\theta_{\mathrm{rap}}\vec u_{\mathrm b})$, Hermitian, positive |
 | the rotor | $\tilde u_{\mathrm r}$ | $\exp(\tfrac12\theta_{\mathrm{axr}}\vec u_{\mathrm r})$, a real quaternion |
-| the rapidity | $\theta_{\mathrm{rpd}}$ | real, non-negative, with axis $\vec u_{\mathrm b}\in S^{2}$ |
+| the rapidity | $\theta_{\mathrm{rap}}$ | real, non-negative, with axis $\vec u_{\mathrm b}\in S^{2}$ |
 | the rotor angle | $\theta_{\mathrm{axr}}$ | in $[0,2\pi]$, with axis $\vec u_{\mathrm r}\in S^{2}$ |
 | the eigenvalues | $\eta_{\pm}$ | $Q_t\pm iB$, distinct and nonzero on $\Sigma_{11}$ |
 | the regular sector | $\Sigma_{11}$ | $N\neq0$ and $B^{2}\neq0$ |

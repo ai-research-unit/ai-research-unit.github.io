@@ -17,7 +17,7 @@ What is not new. The algebra is that of *Relativistic Mechanics in Biquaternioni
 
 Two limits, not one. The kinematic limit is the subject here: the vector part of the element is small compared with the temporal part. The central-scalar restriction, separated in *The Central-Scalar Limit of Classical Mechanics in Biquaternionic Form*, says which directions of the algebra are occupied and holds at any speed. A slowly moving spinning top satisfies the kinematic limit and violates the central-scalar restriction.
 
-The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the quaternion basis is $e_{t}=1, \vec e_{x}, \vec e_{y}, \vec e_{z}$ with $\vec e_{\imath}^{2}=-e_{t}$ and $\vec e_{\imath}\vec e_{\jmath}=\varepsilon_{\imath\jmath k}\vec e_{\imath}$, and $i$ is the scalar imaginary, central in $\mathbb{B}$. The material sector is $\mathbb{B}_{\Phi}=\mathrm{span}_{\mathbb{R}}\{ie_{t},\vec e_{x},\vec e_{y},\vec e_{z}\}$, the anti-Hermitian one, and the informational sector is $\mathbb{B}_{\Psi}=\mathrm{span}_{\mathbb{R}}\{e_{t},i\vec e_{x},i\vec e_{y},i\vec e_{z}\}$, the Hermitian one. The four-position is $\tilde R_{\Phi}=i\,r'_{t}\,e_{t}+\vec r$, both it and $\tilde V_{\Phi}$ in $\mathbb{B}_{\Phi}$. The rapidity is $\theta_{\mathrm{rpd}}$. Throughout, $\beta=\lvert\vec v\rvert$ and $\gamma=1/\sqrt{1-\beta^{2}}$.
+The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the quaternion basis is $e_{t}=1, \vec e_{x}, \vec e_{y}, \vec e_{z}$ with $\vec e_{\imath}^{2}=-e_{t}$ and $\vec e_{\imath}\vec e_{\jmath}=\varepsilon_{\imath\jmath k}\vec e_{\imath}$, and $i$ is the scalar imaginary, central in $\mathbb{B}$. The material sector is $\mathbb{B}_{\Phi}=\mathrm{span}_{\mathbb{R}}\{ie_{t},\vec e_{x},\vec e_{y},\vec e_{z}\}$, the anti-Hermitian one, and the informational sector is $\mathbb{B}_{\Psi}=\mathrm{span}_{\mathbb{R}}\{e_{t},i\vec e_{x},i\vec e_{y},i\vec e_{z}\}$, the Hermitian one. The four-position is $\tilde R_{\Phi}=i\,r'_{t}\,e_{t}+\vec r$, both it and $\tilde V_{\Phi}$ in $\mathbb{B}_{\Phi}$. The rapidity is $\theta_{\mathrm{rap}}$. Throughout, $\beta=\lvert\vec v\rvert$ and $\gamma=1/\sqrt{1-\beta^{2}}$.
 
 ## The Element and Its Norm
 
@@ -74,7 +74,7 @@ Both ratios are exact at every speed; their series give the truncation order. Th
 
 The strongest objection: why not keep the norm exact? The two slots are one degree of freedom short of the constraint, so one can instead fix $\vec v$ and solve $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$ for the temporal coefficient, which gives $\sqrt{1+\beta^{2}}=1+\frac{\beta^{2}}{2}-\frac{\beta^{4}}{8}+\cdots$. That element satisfies the norm exactly at every speed. It is not the one to keep, because the norm is not the observable: the energy is, and the coefficient $\frac{1}{2}\beta^{2}$ is what makes $\mathcal{E}$ equal both $\frac{1}{2}mv^{2}$ and $\frac{p^{2}}{2m}$ in the same scheme. The two choices agree at the order kept and part at order $\beta^{4}$; the truncated element of the rule has $\langle\tilde V_{\Phi,1}\rangle_{\natural}=-\left(1+\frac{\beta^{4}}{4}\right)$, a relative error of $2.5\times10^{-9}$ at $\beta=0.01$.
 
-The same statement in the rapidity. With $\gamma=\cosh\theta_{\mathrm{rpd}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rpd}}$, the constraint reads $\cosh^{2}\theta_{\mathrm{rpd}}-\sinh^{2}\theta_{\mathrm{rpd}}=1$, and the series is $\gamma-1=\frac{\theta_{\mathrm{rpd}}^{2}}{2}+\frac{\theta_{\mathrm{rpd}}^{4}}{24}+\cdots$. The limit is the statement that the rapidity is small, and the excess is the squared rapidity, halved at leading order.
+The same statement in the rapidity. With $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$, the constraint reads $\cosh^{2}\theta_{\mathrm{rap}}-\sinh^{2}\theta_{\mathrm{rap}}=1$, and the series is $\gamma-1=\frac{\theta_{\mathrm{rap}}^{2}}{2}+\frac{\theta_{\mathrm{rap}}^{4}}{24}+\cdots$. The limit is the statement that the rapidity is small, and the excess is the squared rapidity, halved at leading order.
 
 ## The Scale
 
@@ -196,7 +196,7 @@ The scale attaches once. Every element of the family $\tilde X_{\Phi}=\digamma_{
 | $E=\gamma m$, $\vec p=\gamma m\vec v$ | Energy and momentum; the components of $\tilde P_{\Phi}=m\tilde V_{\Phi}$ |
 | $\mathcal{E} = E-m = \left(\gamma-1\right)m$ | Excess energy; equal to $\frac{1}{2}mv^{2}$ after truncation |
 | $\rho=\gamma\rho_{0}$, $\vec j=\rho\vec v$ | Charge density and current of $\tilde J_{\Phi}=\rho_{0}\tilde V_{\Phi}$ |
-| $\theta_{\mathrm{rpd}} = \operatorname{artanh}\beta$ | Rapidity; the additive parameter of the boost |
+| $\theta_{\mathrm{rap}} = \operatorname{artanh}\beta$ | Rapidity; the additive parameter of the boost |
 | $r'_{t} = t$ | Material time |
 
 ## Further Reading

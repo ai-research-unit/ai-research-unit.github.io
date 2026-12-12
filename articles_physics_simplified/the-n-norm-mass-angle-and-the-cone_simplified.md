@@ -65,7 +65,7 @@ On the invertibles the two-factor pair refines:
 $$
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
 =\varrho\,e^{i\theta_{\mathrm{pha}}}
-\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)
+\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)
 \exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
@@ -75,7 +75,7 @@ with $\vec u_{\mathrm b},\vec u_{\mathrm r}$ the boost and rotor axes (real unit
 |---|---|---|---|---|
 | scale $\varrho$ | $\varrho$ | $\varrho>0$ | $1$ | positive real, central |
 | phase | $e^{i\theta_{\mathrm{pha}}}$ | $-\tfrac{\pi}{2}<\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$ | $1$ | unit complex scalar, central |
-| boost $\tilde U_{\mathrm b}$ | $\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | $N(\tilde U_{\mathrm b})=1$ | $3$ | Hermitian positive, norm one |
+| boost $\tilde U_{\mathrm b}$ | $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | $N(\tilde U_{\mathrm b})=1$ | $3$ | Hermitian positive, norm one |
 | rotor $\tilde u_{\mathrm r}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | $N(\tilde u_{\mathrm r})=1$ | $3$ | unit real quaternion |
 
 The dimensions add to eight, and the addition is a theorem: $1+1+3+3=8$, the real dimension of the algebra; the scale and phase are central, the boost and rotor do not commute, and the boost stands on the left by definition. The word is a coordinate system on the group of invertibles whose only non-global chart is the phase's branch cut. The four factors bracket two ways: the Cartan pair $\tilde Q_H=\varrho\tilde U_{\mathrm b}$, $\tilde Q_0=e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$, and the modulus–unit pair $\varrho e^{i\theta_{\mathrm{pha}}}$, $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ — size versus orientation, and complex scaling versus unimodular part; neither is finer, and the second exists only on the group because it divides by the modulus.
@@ -84,7 +84,7 @@ The dimensions add to eight, and the addition is a theorem: $1+1+3+3=8$, the rea
 
 | Wall | Equation | What happens | What survives |
 |---|---|---|---|
-| null cone | $N=0$ | $\varrho\to0$, $\theta_{\mathrm{rpd}}\to\infty$ | the two-factor pair, rank one |
+| null cone | $N=0$ | $\varrho\to0$, $\theta_{\mathrm{rap}}\to\infty$ | the two-factor pair, rank one |
 | spectral cone | $B^{2}=0$ | the eigenvalues coalesce, $\vec Z$ diverges | the word, and the four factors |
 
 The null cone is where the word has no domain — no scale and no phase, because the number they are made from is zero. Approaching it, the scale and rapidity move in opposite directions with a finite product:
@@ -93,7 +93,7 @@ $$
 \tilde Q(\theta)=K\,e^{-\theta/2}\,\omega\exp\Bigl(i\frac{\theta}{2}\vec u_{\mathrm b}\Bigr)\tilde u_{\mathrm r}\longrightarrow\frac{K\omega}{2}\bigl(e_t+i\vec u_{\mathrm b}\bigr)\tilde u_{\mathrm r},\qquad\theta\to\infty,
 $$
 
-with $K>0$ and $\lvert\omega\rvert=1$: every member is invertible with scale $Ke^{-\theta/2}$ and rapidity $\theta$, and the limit is a nonzero null element of rank one. The Hermitian norm stays finite, $H(\tilde Q)=\varrho^{2}\cosh\theta_{\mathrm{rpd}}=K^{2}e^{-\theta}\cosh\theta\to K^{2}/2$, the trace of the rank-one projection — one measure collapses, one diverges, one stays finite, and the finiteness of the last is why the two-factor pair survives the wall.
+with $K>0$ and $\lvert\omega\rvert=1$: every member is invertible with scale $Ke^{-\theta/2}$ and rapidity $\theta$, and the limit is a nonzero null element of rank one. The Hermitian norm stays finite, $H(\tilde Q)=\varrho^{2}\cosh\theta_{\mathrm{rap}}=K^{2}e^{-\theta}\cosh\theta\to K^{2}/2$, the trace of the rank-one projection — one measure collapses, one diverges, one stays finite, and the finiteness of the last is why the two-factor pair survives the wall.
 
 The spectral cone fails differently: at $B^{2}=0$ the eigenvalues coalesce and the root $\vec Z=-i\vec Q/B$ diverges, so no spectral idempotent has a limit; but the word does, because the modulus is continuous in the norm and the Cartan factors are continuous functions of the unit factor. The polar data pass through the spectral wall; the spectral data do not. The two cones meet on the nilpotent stratum, the only place where both decompositions fail, and they are otherwise independent — so an element can be regular in the norm and spectrally degenerate, or the reverse. "The massless limit" names the first wall and not the second: the element survives, the amplitude survives, the frame loses a rank, and nothing about the spectrum is involved — a spectrally degenerate element can be perfectly massive.
 

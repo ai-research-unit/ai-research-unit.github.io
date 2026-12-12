@@ -29,7 +29,7 @@ What the article establishes, in five sentences. The parent's pair is exact, and
 
 What is not new. The relativistic Madelung pair is Takabayasi's, the mass shell is the parent's, and the quantum potential's density-functional form is standard. Added here: the separation of the criterion from the one-particle ratio $\delta$, the window between them and the statement that neither implies the other, the norm reading of the mass shell as a normalisation rather than an energy balance, and the two denominators of the discarded term's size.
 
-The restriction is the parent's. The pair is the central field's, $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_{t}$, and the parent proves that class is invariant only under a central Hamiltonian. The limit is defined there, as in the first-order family.
+The restriction is the parent's. The pair is the central field's, $\theta_{\mathrm{rap}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_{t}$, and the parent proves that class is invariant only under a central Hamiltonian. The limit is defined there, as in the first-order family.
 
 Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ with $\varrho>0$; $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ on the material sector, with $r'_{t}=t'$; $\rho_{\mathrm{num}}=\varrho^{2}$ the proper density; $\nu_m=m$ and $\nu_{\Phi}=\lvert\vec p\rvert$; $\tilde P_\Phi=iE e_{t}+\vec p_\Phi$ with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-\partial_{r'_{t}}S_{\tilde\Xi}$.
 

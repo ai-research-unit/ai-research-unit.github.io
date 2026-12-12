@@ -127,7 +127,7 @@ which is the continuity equation of [The Schrödinger Fluid](schrodinger-fluid-e
 
 *It closes on its own.* The phase equation contains $\rho$ and $\vec v$ and no other object, so density and velocity are a closed pair. **That closure is what makes the fluid reading legitimate**, and it is a statement about the action's two coordinates and not about a truncation.
 
-*The conserved object is the density.* In the element-valued writing the conserved object was the charge density $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, which differed from $\varrho^{2}$ by the flow's Lorentz factor. **With a scalar field the two coincide**, the factor is $1$, and a reader who carried the old identification across would be multiplying by a $\gamma$ that no longer exists.
+*The conserved object is the density.* In the element-valued writing the conserved object was the charge density $\varrho^{2}\cosh\theta_{\mathrm{rap}}$, which differed from $\varrho^{2}$ by the flow's Lorentz factor. **With a scalar field the two coincide**, the factor is $1$, and a reader who carried the old identification across would be multiplying by a $\gamma$ that no longer exists.
 
 ## The Variation: The Scale Equation Is the Guidance
 

@@ -35,7 +35,7 @@ A glyph whose element lies in a sector carries the sector as the first element o
 | $\tilde\Pi_{\mathrm{id}}$ | idempotent; Hermitian one is a pure state | $1$ | $\mathbb{B}$; $\mathbb{B}_\Psi$ when Hermitian; $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ is the state module |
 | $\tilde{Ζ}$ | root of a central value, $\tilde{Ζ}^{2}=Q_te_t$ | printed only when the unit is a square | $\mathbb{B}$; for a root of $1$ the idempotents are $\tfrac12(e_t\pm\tilde{Ζ})$ |
 | $\tilde U$ | $N$-norm-one element, $\langle\tilde U\rangle_{\natural}=e_t$ | $1$ | $\mathbb{B}$: $\mathbb{B}^{\times}_1\cong\mathrm{SL}(2,\mathbb{C})$, not $*$-unitary |
-| $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive boost, frame rotor | $1$ | $\mathbb{B}_\Psi$: $\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$, $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}\neq e_t$ |
+| $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive boost, frame rotor | $1$ | $\mathbb{B}_\Psi$: $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$, $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}\neq e_t$ |
 | $\mathcal B_\Psi$ | four-vector boost factor | $1$ | $\mathbb{B}_\Psi$: $\tilde U_{\Psi,\mathrm b}^{-2}$, the factor a four-vector element carries |
 | $\tilde R_\Phi$ | material four-position | $\mathrm{L}$ | $\mathbb{B}_\Phi$: $ir'_te_t+\vec r_\Phi=r'_t(ie_t+\vec\beta)$, $\vec\beta=\vec v$ |
 | $\tilde H_\Psi$ | informational four-position | $\mathrm{L}$ | $\mathbb{B}_\Psi$: $h_te_t+i\vec h_\Psi$, $\langle\tilde H_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$ |

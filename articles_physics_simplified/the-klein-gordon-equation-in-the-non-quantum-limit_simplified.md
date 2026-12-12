@@ -42,7 +42,7 @@ The connection enters as one additive central term, real in the temporal slot an
 
 ## What the Article Does Not Claim
 
-It does not claim the two parameters are one condition, and it does not claim the limit is good at order $\epsilon^{2}$ against the rest energy. It does not claim to remove the charge-sign defect, and it does not claim convergence of the amplitude's series. The relativistic Madelung pair is Takabayasi's, the mass shell the parent's, and the density-functional quantum potential standard; what is added is the separation of the criterion from $\delta$ and the two readings of the second order. The restriction is the parent's: the pair is the central field's, $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$, a class invariant only under a central Hamiltonian.
+It does not claim the two parameters are one condition, and it does not claim the limit is good at order $\epsilon^{2}$ against the rest energy. It does not claim to remove the charge-sign defect, and it does not claim convergence of the amplitude's series. The relativistic Madelung pair is Takabayasi's, the mass shell the parent's, and the density-functional quantum potential standard; what is added is the separation of the criterion from $\delta$ and the two readings of the second order. The restriction is the parent's: the pair is the central field's, $\theta_{\mathrm{rap}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$, a class invariant only under a central Hamiltonian.
 
 ## Five-Sentence Summary
 

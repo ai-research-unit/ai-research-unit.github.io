@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/spin-velocity-locking-on-the-degenerate-sector.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** On the spectrally degenerate sector ($B^{2}=0$ with $N\neq0$) the fluid's speed is a function of its spin angle and nothing else — $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon=\pm1$, so a field that fixes its spin angle has no freedom left in its rapidity — and the lock is not a choice but the condition that the element be spectrally degenerate, its sharpest consequence being that the fully helical state sits at a Lorentz factor of exactly three.
+**Claim.** On the spectrally degenerate sector ($B^{2}=0$ with $N\neq0$) the fluid's speed is a function of its spin angle and nothing else — $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon=\pm1$, so a field that fixes its spin angle has no freedom left in its rapidity — and the lock is not a choice but the condition that the element be spectrally degenerate, its sharpest consequence being that the fully helical state sits at a Lorentz factor of exactly three.
 
 **The potency name.** The sector is the **scaled unipotent** class, on its scalar face and on its Jordan face alike.
 
@@ -17,7 +17,7 @@ The sector is the set of elements that are invertible and spectrally degenerate:
 |---|---|---|
 | scale $\varrho$ | free | free |
 | phase $\theta_{\mathrm{pha}}$ | free | free |
-| rapidity $\theta_{\mathrm{rpd}}$ | free | a function of $\theta_{\mathrm{axr}}$ |
+| rapidity $\theta_{\mathrm{rap}}$ | free | a function of $\theta_{\mathrm{axr}}$ |
 | boost axis $\vec u_{\mathrm{b}}$ | free unit vector | free unit vector |
 | rotor angle $\theta_{\mathrm{axr}}$ | free | the independent one |
 | rotor axis $\vec u_{\mathrm r}$ | free unit vector | orthogonal to $\vec u_{\mathrm{b}}$ |
@@ -27,7 +27,7 @@ Six real parameters, of which scale and phase use no motion, leave four for the 
 
 ### 2. The lemma and the theorem
 
-With $c_b=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{axr}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{axr}}}{2}$:
+With $c_b=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{axr}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{axr}}}{2}$:
 
 $$
 \frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a,\qquad \lvert\varepsilon\rvert^{2}=c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2},
@@ -39,9 +39,9 @@ $$
 \tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}=\bigl(c_bc_a-i\kappa s_bs_a\bigr)e_t+c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w,
 $$
 
-so the vector part is $\vec Q=c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w$ and $\vec Q\cdot\vec Q=c_b^{2}s_a^{2}-s_b^{2}c_a^{2}-s_b^{2}s_a^{2}\lvert\vec u\times\vec v\rvert^{2}+2i\kappa c_bs_as_bc_a$ with $\lvert\vec u\times\vec v\rvert^{2}=1-\kappa^{2}$. Checked on six random configurations with $\vec u_{\mathrm{b}}=\vec e_x$: two of them $0.004741+0.137403i$ at $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\kappa)=(0.971,0.935,0.302)$ and $0.992595+0.005292i$ at $(0.217,3.322,-0.269)$.
+so the vector part is $\vec Q=c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w$ and $\vec Q\cdot\vec Q=c_b^{2}s_a^{2}-s_b^{2}c_a^{2}-s_b^{2}s_a^{2}\lvert\vec u\times\vec v\rvert^{2}+2i\kappa c_bs_as_bc_a$ with $\lvert\vec u\times\vec v\rvert^{2}=1-\kappa^{2}$. Checked on six random configurations with $\vec u_{\mathrm{b}}=\vec e_x$: two of them $0.004741+0.137403i$ at $(\theta_{\mathrm{rap}},\theta_{\mathrm{axr}},\kappa)=(0.971,0.935,0.302)$ and $0.992595+0.005292i$ at $(0.217,3.322,-0.269)$.
 
-$B^{2}=0$ needs both parts to vanish. The imaginary part $2\kappa c_bc_as_bs_a$ vanishes (with $c_b>0$ always) exactly when $\kappa=0$, $s_a=0$ or $s_b=0$. In the first case the real part is $1-c_b^{2}c_a^{2}$, so $B^{2}=0$ is the identity $c_b^{2}c_a^{2}=1$; in the second ($\theta_{\mathrm{axr}}=0$ or $\pi$) the real part is $1-c_b^{2}=-s_b^{2}$, vanishing only at $\theta_{\mathrm{rpd}}=0$; in the third ($\theta_{\mathrm{rpd}}=0$) it is $1-c_a^{2}=s_a^{2}$, vanishing only at $\theta_{\mathrm{axr}}=0$ — and both of those are the scalar line, one point of the first case. So off the scalar line the imaginary part forces $\kappa=0$ and then the real part the identity:
+$B^{2}=0$ needs both parts to vanish. The imaginary part $2\kappa c_bc_as_bs_a$ vanishes (with $c_b>0$ always) exactly when $\kappa=0$, $s_a=0$ or $s_b=0$. In the first case the real part is $1-c_b^{2}c_a^{2}$, so $B^{2}=0$ is the identity $c_b^{2}c_a^{2}=1$; in the second ($\theta_{\mathrm{axr}}=0$ or $\pi$) the real part is $1-c_b^{2}=-s_b^{2}$, vanishing only at $\theta_{\mathrm{rap}}=0$; in the third ($\theta_{\mathrm{rap}}=0$) it is $1-c_a^{2}=s_a^{2}$, vanishing only at $\theta_{\mathrm{axr}}=0$ — and both of those are the scalar line, one point of the first case. So off the scalar line the imaginary part forces $\kappa=0$ and then the real part the identity:
 
 $$
 \text{Theorem. }\tilde\Xi\in\Sigma_{10}\iff\kappa=0\text{ and }c_b^{2}c_a^{2}=1.
@@ -53,13 +53,13 @@ The identity's two branches: since $c_b\ge1$ and $\lvert c_a\rvert\le1$, $\lvert
 
 ### 3. The kinematics: speed is a function of the spin angle
 
-From $c_bc_a=\pm1$: $c_b=1/\lvert c_a\rvert$ and $\cosh\theta_{\mathrm{rpd}}=2c_b^{2}-1$, so
+From $c_bc_a=\pm1$: $c_b=1/\lvert c_a\rvert$ and $\cosh\theta_{\mathrm{rap}}=2c_b^{2}-1$, so
 
 $$
-\gamma=2\sec^{2}\frac{\theta_{\mathrm{axr}}}{2}-1,\qquad v=\tanh\theta_{\mathrm{rpd}},\qquad \beta=\sqrt{1-\frac{1}{\gamma^{2}}}.
+\gamma=2\sec^{2}\frac{\theta_{\mathrm{axr}}}{2}-1,\qquad v=\tanh\theta_{\mathrm{rap}},\qquad \beta=\sqrt{1-\frac{1}{\gamma^{2}}}.
 $$
 
-| $\theta_{\mathrm{axr}}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}$ | $\theta_{\mathrm{rpd}}$ | $\gamma$ | $v$ |
+| $\theta_{\mathrm{axr}}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}$ | $\theta_{\mathrm{rap}}$ | $\gamma$ | $v$ |
 |---|---|---|---|---|
 | $0$ | $1$ | $0$ | $1$ | $0$ |
 | $\pi/2$ | $0.707107$ | $1.76275$ | $3$ | $0.942809$ |
@@ -81,7 +81,7 @@ Checked on three sector elements: at $\theta_{\mathrm{axr}}=0.5$ the spin is $(0
 
 ### 5. The antipode: a divergence in the chart, not a massless element
 
-At $\theta_{\mathrm{axr}}=\pi$ the second factor is zero while the first is at least one, so no rapidity satisfies the identity. The failure is a divergence and not a jump: as the spin angle approaches $\pi$ the rapidity grows without bound and the velocity tends to $1$; checked directly on $B^{2}$, at $\theta_{\mathrm{axr}}=\pi$ with orthogonal axes the value is $+1$ at $\theta_{\mathrm{rpd}}=2$, $+1$ at $8$ and $+1$ at $20$ — the element moves further from the sector as the rapidity grows, $B^{2}$ staying at $1-c_b^{2}c_a^{2}=1$ as the theorem predicts. The limit is null in the motion and not in the element: the norm is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ at every rapidity, so it is the *velocity* that becomes null, not the field — the sector's far end is a massless limit of the motion at a fixed element, not a massless element. What sits there is a transverse spin at the speed of light: at $\theta_{\mathrm{axr}}=\pi$ the spin is $-\vec e_z$, orthogonal to the motion, with helicity zero. A standard massless particle has helicity $\pm1$, so the sector's far end is not the standard massless state; it is the chart's degeneracy.
+At $\theta_{\mathrm{axr}}=\pi$ the second factor is zero while the first is at least one, so no rapidity satisfies the identity. The failure is a divergence and not a jump: as the spin angle approaches $\pi$ the rapidity grows without bound and the velocity tends to $1$; checked directly on $B^{2}$, at $\theta_{\mathrm{axr}}=\pi$ with orthogonal axes the value is $+1$ at $\theta_{\mathrm{rap}}=2$, $+1$ at $8$ and $+1$ at $20$ — the element moves further from the sector as the rapidity grows, $B^{2}$ staying at $1-c_b^{2}c_a^{2}=1$ as the theorem predicts. The limit is null in the motion and not in the element: the norm is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ at every rapidity, so it is the *velocity* that becomes null, not the field — the sector's far end is a massless limit of the motion at a fixed element, not a massless element. What sits there is a transverse spin at the speed of light: at $\theta_{\mathrm{axr}}=\pi$ the spin is $-\vec e_z$, orthogonal to the motion, with helicity zero. A standard massless particle has helicity $\pm1$, so the sector's far end is not the standard massless state; it is the chart's degeneracy.
 
 ### 6. What the locking does not give
 
@@ -90,7 +90,7 @@ Not the Frenkel condition. The lock says nothing about the spin's transversality
 Not the connection. The lock fixes the values of rapidity and spin angle and leaves their gradients free. The four brackets of the polar derivative are still four, constrained jointly and not closed; on the sector they collapse by one, since
 
 $$
-\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}=\pm\sec\frac{\theta_{\mathrm{axr}}}{2}\frac{\partial\theta_{\mathrm{axr}}}{\partial R_{\imath}},
+\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}=\pm\sec\frac{\theta_{\mathrm{axr}}}{2}\frac{\partial\theta_{\mathrm{axr}}}{\partial R_{\imath}},
 $$
 
 with the branch's sign, so the velocity's transport is tied to the spin's — but the spin's transport equation is still missing. The lock is a constraint on the state and not a dynamics: it reduces the number of independent fields and does not close the system.
@@ -113,7 +113,7 @@ with the branch's sign, so the velocity's transport is tied to the spin's — bu
 
 ## One-Sentence Version
 
-In biquaternion form spectral degeneracy ties the rapidity to the spin angle by $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\pm1$, so a sector field's speed, Lorentz factor and helicity are all functions of its spin angle, maximal helicity occurring at $\gamma=3$.
+In biquaternion form spectral degeneracy ties the rapidity to the spin angle by $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{axr}}/2)=\pm1$, so a sector field's speed, Lorentz factor and helicity are all functions of its spin angle, maximal helicity occurring at $\gamma=3$.
 
 ## What This Simplification Omits
 

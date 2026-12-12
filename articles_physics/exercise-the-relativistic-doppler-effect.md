@@ -9,13 +9,13 @@ This is one of the exercises in the relativity series. It is a set of worked pro
 
 **What is assumed.** The algebra, the sectors and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-wavevector $\tilde P_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ from the table of four-vectors in *Four-Vectors and the Interval*. The rotor conjugation $\tilde{Q} \mapsto \tilde U_{\Psi,\mathrm b}\tilde{Q}\tilde U_{\Psi,\mathrm b}^{*}$ by the Lorentz rotor $\tilde U_{\Psi,\mathrm b}$, with $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural} = e_t$, and the boost biquaternion
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u,
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u,
 \qquad
-\tanh\theta_{\mathrm{rpd}} = v_b,
+\tanh\theta_{\mathrm{rap}} = v_b,
 \qquad
-\cosh\theta_{\mathrm{rpd}} = \gamma,
+\cosh\theta_{\mathrm{rap}} = \gamma,
 \qquad
-\sinh\theta_{\mathrm{rpd}} = \gamma\beta .
+\sinh\theta_{\mathrm{rap}} = \gamma\beta .
 $$
 Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium; the numerical instance is in vacuum, where $c = 1$.
 
@@ -128,7 +128,7 @@ The scalar component is easily checked directly. Because $\mathrm{Sc}$ is cyclic
 $$
 \mathrm{Sc}(\tilde Q_2) = \mathrm{Sc}\!\left(\tilde U_{\Psi,\mathrm b}\tilde Q_1\tilde U_{\Psi,\mathrm b}\right) = \mathrm{Sc}\!\left(\tilde Q_1\tilde U_{\Psi,\mathrm b}^2\right),
 $$
-and $\tilde U_{\Psi,\mathrm b}^2 = \cosh\theta_{\mathrm{rpd}} + i\sinh\theta_{\mathrm{rpd}}\,\vec u = \gamma + i\gamma\beta\vec u$. Hence
+and $\tilde U_{\Psi,\mathrm b}^2 = \cosh\theta_{\mathrm{rap}} + i\sinh\theta_{\mathrm{rap}}\,\vec u = \gamma + i\gamma\beta\vec u$. Hence
 $$
 \mathrm{Sc}\!\left((ia + \vec A)(\gamma + i\gamma\beta\vec u)\right)
 = i\gamma a + i\gamma\beta\,\mathrm{Sc}\!\left(\vec A\vec u\right)
@@ -166,7 +166,7 @@ $$
 $$
 in agreement with (b).
 
-> **Remark on the boost-direction convention.** The rotor with vector part $+\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ carries the frame in which the four-vector components are given *to the frame moving with velocity $+\vec v_b$* relative to it. This is fixed by the parent's verification against the four-potential components, and it is the convention used throughout. Reversing it — using the inverse rotor $\tilde U_{\Psi,\mathrm b}^{\natural} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ in place of $\tilde U_{\Psi,\mathrm b}$ — interchanges emission and reception: it flips the sign of the Doppler term, giving $\omega_2 = \gamma\omega_0(1+\beta\cos\theta)$ in place of $\omega_2 = \gamma\omega_0(1-\beta\cos\theta)$, so that a receding observer ($\theta = 0$) is blueshifted rather than redshifted. Reversing the rotor therefore turns every receding observer into an approaching one. A sibling exercise in this series has found a parent article applying a boost rotor in the inverse direction in exactly this way; the present exercise pins the direction down before using it.
+> **Remark on the boost-direction convention.** The rotor with vector part $+\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ carries the frame in which the four-vector components are given *to the frame moving with velocity $+\vec v_b$* relative to it. This is fixed by the parent's verification against the four-potential components, and it is the convention used throughout. Reversing it — using the inverse rotor $\tilde U_{\Psi,\mathrm b}^{\natural} = \cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ in place of $\tilde U_{\Psi,\mathrm b}$ — interchanges emission and reception: it flips the sign of the Doppler term, giving $\omega_2 = \gamma\omega_0(1+\beta\cos\theta)$ in place of $\omega_2 = \gamma\omega_0(1-\beta\cos\theta)$, so that a receding observer ($\theta = 0$) is blueshifted rather than redshifted. Reversing the rotor therefore turns every receding observer into an approaching one. A sibling exercise in this series has found a parent article applying a boost rotor in the inverse direction in exactly this way; the present exercise pins the direction down before using it.
 
 ## Problem 3: Longitudinal Doppler — The Two Factors
 
@@ -323,7 +323,7 @@ and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ thi
 
 2. **Frequency invariant.** An observer of four-velocity $\tilde{V}_{\Phi}$ measures $\omega_{\mathrm{obs}} = -\mathrm{Sc}(\tilde P_{\Phi}\tilde{V}_{\Phi}^{\natural})$; in the source frame this is $\gamma\omega_0(1-\beta\cos\theta)$.
 
-3. **General Doppler formula.** Under the boost rotor $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$, with $\tanh\theta_{\mathrm{rpd}} = v_b$, the four-wavevector transforms by $\tilde P_{\Phi,2} = \tilde U_{\Psi,\mathrm b}\tilde P_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}$ and $\omega_2 = \gamma\omega_0(1-\beta\cos\theta)$, where $\theta$ is the source-frame angle between $\vec v_b$ and the propagation direction. The transformed wavevector is again null.
+3. **General Doppler formula.** Under the boost rotor $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$, with $\tanh\theta_{\mathrm{rap}} = v_b$, the four-wavevector transforms by $\tilde P_{\Phi,2} = \tilde U_{\Psi,\mathrm b}\tilde P_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}$ and $\omega_2 = \gamma\omega_0(1-\beta\cos\theta)$, where $\theta$ is the source-frame angle between $\vec v_b$ and the propagation direction. The transformed wavevector is again null.
 
 4. **Longitudinal.** $\omega_2 = \omega_0\sqrt{(1-\beta)/(1+\beta)}$ receding and $\omega_0\sqrt{(1+\beta)/(1-\beta)}$ approaching; the two factors are reciprocals, and $1+z = \sqrt{(1+\beta)/(1-\beta)}$.
 
@@ -348,8 +348,8 @@ and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ thi
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position |
 | $\tilde P_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector, $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ for light |
 | $\tilde{V}_{\Phi} = \gamma_b(ic\,e_t + \vec v_b)$ | Observer four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |
-| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ | Boost biquaternion (Hermitian, unit norm) |
-| $\theta_{\mathrm{rpd}}$ | Rapidity, $\tanh\theta_{\mathrm{rpd}} = v_b$ |
+| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ | Boost biquaternion (Hermitian, unit norm) |
+| $\theta_{\mathrm{rap}}$ | Rapidity, $\tanh\theta_{\mathrm{rap}} = v_b$ |
 | $\beta = v_b$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
 | $\vec v_b$ | Observer-frame velocity relative to the source frame |
 | $\vec u_{\Phi,0}$ | Source-frame propagation direction |

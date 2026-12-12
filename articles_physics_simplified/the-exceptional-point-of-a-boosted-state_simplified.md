@@ -13,21 +13,21 @@ Diagonalising along the axis of $\vec s_\Psi$ gives eigenvalues $\eta_\pm=\frac1
 
 ### 2. The centre is the exceptional point of the state
 
-At $r=0$ the state is $\frac12e_t$: a scalar, with both eigenvalues $\frac12$, eigenspace the whole of $\mathbb{C}^{2}$, and no axis selected because none can be. Every other state has a unique axis and a unique orthogonal complement; the centre has neither. The congruence of the centre is $\tilde U(\frac12e_t)\tilde U^{*}=\frac12\tilde U\tilde U^{*}$: for a $*$-unitary $\tilde U$ it is fixed exactly (so the centre is the unique state fixed by all channels), while for a boost, being Hermitian, $\tilde U^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\vec n$ and the image renormalises to the state of radius $\tanh\theta_{\mathrm{rpd}}$ along the boost axis — the Gibbs state of the Hamiltonian with that axis and gap $\beta\omega=\theta_{\mathrm{rpd}}$. The centre is the fixed point of the compact part and the starting point of every thermal path, which are one statement: it has no axis, so a channel has nothing to move and a boost has everything to give it. The degeneracy is stable — not a coincidence a perturbation splits but the vanishing of the only spectral datum — and the element is semi-simple, its minimal polynomial linear, so it is not a Jordan defect; it is the other kind of exceptional point, where the eigenvalue map itself is critical, a minimum of the spread and a maximum of the entropy $S(r)=-\frac{1+r}{2}\ln\frac{1+r}{2}-\frac{1-r}{2}\ln\frac{1-r}{2}$, which is $\ln2$ at $r=0$ and $0$ at $r=1$.
+At $r=0$ the state is $\frac12e_t$: a scalar, with both eigenvalues $\frac12$, eigenspace the whole of $\mathbb{C}^{2}$, and no axis selected because none can be. Every other state has a unique axis and a unique orthogonal complement; the centre has neither. The congruence of the centre is $\tilde U(\frac12e_t)\tilde U^{*}=\frac12\tilde U\tilde U^{*}$: for a $*$-unitary $\tilde U$ it is fixed exactly (so the centre is the unique state fixed by all channels), while for a boost, being Hermitian, $\tilde U^{2}=\cosh\theta_{\mathrm{rap}}+i\sinh\theta_{\mathrm{rap}}\vec n$ and the image renormalises to the state of radius $\tanh\theta_{\mathrm{rap}}$ along the boost axis — the Gibbs state of the Hamiltonian with that axis and gap $\beta\omega=\theta_{\mathrm{rap}}$. The centre is the fixed point of the compact part and the starting point of every thermal path, which are one statement: it has no axis, so a channel has nothing to move and a boost has everything to give it. The degeneracy is stable — not a coincidence a perturbation splits but the vanishing of the only spectral datum — and the element is semi-simple, its minimal polynomial linear, so it is not a Jordan defect; it is the other kind of exceptional point, where the eigenvalue map itself is critical, a minimum of the spread and a maximum of the entropy $S(r)=-\frac{1+r}{2}\ln\frac{1+r}{2}-\frac{1-r}{2}\ln\frac{1-r}{2}$, which is $\ln2$ at $r=0$ and $0$ at $r=1$.
 
 ### 3. What a boost does, exactly
 
-With the boost rotor $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec n$ (unit quaternionic norm, not $*$-unitary) and $\vec s_\Psi=s_\parallel\vec n+\vec s_\perp$ (components along and across the boost axis),
+With the boost rotor $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec n$ (unit quaternionic norm, not $*$-unitary) and $\vec s_\Psi=s_\parallel\vec n+\vec s_\perp$ (components along and across the boost axis),
 
 $$
-2\,\mathrm{Sc}\bigl(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi\bigr)=\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}},\qquad
-\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi=\tfrac12\bigl(\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}\bigr)e_t+\tfrac12 i\bigl(\vec s_\perp+(s_\parallel\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}})\vec n\bigr),
+2\,\mathrm{Sc}\bigl(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi\bigr)=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}},\qquad
+\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi=\tfrac12\bigl(\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}\bigr)e_t+\tfrac12 i\bigl(\vec s_\perp+(s_\parallel\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}})\vec n\bigr),
 $$
 
 so the transverse part is carried unchanged while the axial part is replaced by $s_\parallel\cosh\theta+\sinh\theta$: a longitudinal part appears. At $\theta=0.8$ with $s_\parallel=0.6$ the doubled scalar part is $1.870299$, the axial coefficient becomes $0.845283$ and the renormalised radius is $0.903996$; the same boost applied to $s_\perp=0.6$ leaves the transverse coefficient at $0.300000$, creates the axial coefficient $0.444041$ and gives radius $0.801374$ — all four numbers being the formulas evaluated at those arguments. The renormalised radius is
 
 $$
-r'=\frac{\sqrt{s_\perp^{2}+(s_\parallel\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}})^{2}}}{\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}},
+r'=\frac{\sqrt{s_\perp^{2}+(s_\parallel\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}})^{2}}}{\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}},
 $$
 
 and the denominator is positive for every state and every finite rapidity, since $\cosh\theta>\lvert\sinh\theta\rvert$ and $\lvert s_\parallel\rvert<1$.
@@ -59,8 +59,8 @@ On the real slice $B^{2}$ is a sum of three real squares and vanishes only at $\
 ## Five-Sentence Summary
 
 1. The state's spectrum is $\frac12(1\pm r)$, degenerate exactly at the centre $r=0$, where it is the scalar $\frac12e_t$ with no axis.
-2. That centre is the exceptional point of the state: semi-simple, of stable degeneracy, fixed by every channel, moved by every boost to the axial state of radius $\tanh\theta_{\mathrm{rpd}}$, and the maximum of the entropy at $\ln2$.
-3. A boost rescales the state by $\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}$, leaves the transverse Bloch vector untouched, and adds the axial component $s_\parallel\cosh\theta+\sinh\theta$, as the numbers $1.870299$, $0.845283$, $0.903996$ and $0.300000$, $0.444041$, $0.801374$ at $\theta=0.8$ show.
+2. That centre is the exceptional point of the state: semi-simple, of stable degeneracy, fixed by every channel, moved by every boost to the axial state of radius $\tanh\theta_{\mathrm{rap}}$, and the maximum of the entropy at $\ln2$.
+3. A boost rescales the state by $\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}$, leaves the transverse Bloch vector untouched, and adds the axial component $s_\parallel\cosh\theta+\sinh\theta$, as the numbers $1.870299$, $0.845283$, $0.903996$ and $0.300000$, $0.444041$, $0.801374$ at $\theta=0.8$ show.
 4. The renormalised radius tends to one monotonically as the rapidity grows, so the boundary is the limit set of every orbit, no finite boost reaches the trace-zero plane, and the only fixed points are the two axial pure states.
 5. The material exceptional point is a Jordan defect reached only by complexifying the momentum, whereas the informational one is a real, semi-simple, unavoidable point — the two ways a spectrum can degenerate, one supplied by each sector.
 

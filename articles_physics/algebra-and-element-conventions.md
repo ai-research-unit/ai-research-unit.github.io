@@ -399,7 +399,7 @@ The base conventions are one object read in order. The algebra is $\mathbb{B}=\m
 
 The conjugations cut the algebra into the remarkable subspaces, and the subspaces carry the two sector names. Multiplication by $i$ is the bijection between the two sectors, and it fixes the names of the two readings, the material reading on $\mathbb{B}_{\Phi}$ and the informational reading on $\mathbb{B}_{\Psi}$. **There is no dictionary**, because there is nothing to map: the parameters are the coordinates, $(q_t,\ i q'_t)$ on the time slot and $(q_x,q_y,q_z)$ with $(i q'_x,i q'_y,i q'_z)$ on the space slots, and the physical reading names them once, $q_t=h_t$, $q'_t=r'_t$, $q_{\imath}=r_{\imath}$, $q'_{\imath}=h'_{\imath}$. The only conversion in the scheme is $c$, between the length coordinate and the second. The pure elements — those with no scalar part — are written with the arrow and without the tilde, $\vec Q$. A duo-complex number is written $Q=(Q_{\blacktriangle},Q_{\blacktriangledown})$, a pair of complex coordinates with no product, and the reduced biquaternion $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ is that pair together with the multiplication by $j$.
 
-The angle is real and is one letter: $\theta$, with a subscript naming it, the $i$ of a rotation sitting in the exponential; the central phase is the real argument and the boost is the imaginary one, $i\theta_{\mathrm{rpd}}$. The rest of the conventions is in the nine companion articles — products and forms, norms and pairings, special elements, frames, matrix models, operators and calculus, indices and notation, physical units and common elements, and the reserved letters — each stated after the one it depends on.
+The angle is real and is one letter: $\theta$, with a subscript naming it, the $i$ of a rotation sitting in the exponential; the central phase is the real argument and the boost is the imaginary one, $i\theta_{\mathrm{rap}}$. The rest of the conventions is in the nine companion articles — products and forms, norms and pairings, special elements, frames, matrix models, operators and calculus, indices and notation, physical units and common elements, and the reserved letters — each stated after the one it depends on.
 
 ## Summary of Notation
 
@@ -426,7 +426,7 @@ The angle is real and is one letter: $\theta$, with a subscript naming it, the $
 | $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ | The reduced biquaternion, a duo-complex pair with the multiplication by $j$ |
 | $\xi$; $Ξ$ | The generic field, real and complex: $\xi$ a real scalar field, $Ξ$ a complex one, the case following the coefficient, §*The Elements and their Coefficients* |
 | $\tilde\xi$; $\tilde{Ξ}$ | The generic field as an element, quaternion layer and biquaternion layer, $\tilde{Ξ}=Ξ e_t$ when central; the caret names the role, `scl` the scalar, `sp` the spinor, `fop` the field operator |
-| $\theta_{\mathrm{rpd}}$ | The rapidity, the real angle whose imaginary value $i\theta_{\mathrm{rpd}}$ is the boost's argument |
+| $\theta_{\mathrm{rap}}$ | The rapidity, the real angle whose imaginary value $i\theta_{\mathrm{rap}}$ is the boost's argument |
 
 ## Further Reading
 

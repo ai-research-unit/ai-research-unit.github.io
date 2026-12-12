@@ -21,7 +21,7 @@ $$
 \tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\vec u\ \ (\langle\tilde A_\Phi\rangle_\natural>0),
 $$
 
-with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rpd}}$ and axis $\vec u_{\mathrm b}$. On the timelike branch the parameters are $\varrho$ and the boost's three; on the spacelike branch they are $\varrho$, the signed rapidity and the direction $\vec u$. Two branches, four parameters each.
+with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rap}}$ and axis $\vec u_{\mathrm b}$. On the timelike branch the parameters are $\varrho$ and the boost's three; on the spacelike branch they are $\varrho$, the signed rapidity and the direction $\vec u$. Two branches, four parameters each.
 
 Three things are established, and their status differs.
 
@@ -53,7 +53,7 @@ The conventions are those of the two companion articles: $\mathbb{B}=\mathbb{C}\
 
 ## Conventions
 
-The conventions are the corpus's, restated here for the chart. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $\varrho>0$ is the scale, $\theta_{\mathrm{rpd}}\ge0$ the rapidity and $\vec u_{\mathrm b}$ the boost axis, so that $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ on the branch. The measure is $\mathrm{d}^4r$, the pairing is $\mathrm{Sc}(\cdot)$ and $\mathrm{Re}\,\mathrm{Sc}(\cdot\cdot)$ for the field term, $\nu_m=m$, and the chart's velocities are the material-time derivatives. The branch is the timelike one; the spacelike branch is named where it matters and is not followed here.
+The conventions are the corpus's, restated here for the chart. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $\varrho>0$ is the scale, $\theta_{\mathrm{rap}}\ge0$ the rapidity and $\vec u_{\mathrm b}$ the boost axis, so that $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ on the branch. The measure is $\mathrm{d}^4r$, the pairing is $\mathrm{Sc}(\cdot)$ and $\mathrm{Re}\,\mathrm{Sc}(\cdot\cdot)$ for the field term, $\nu_m=m$, and the chart's velocities are the material-time derivatives. The branch is the timelike one; the spacelike branch is named where it matters and is not followed here.
 
 ## The Action in Polar Variables
 
@@ -88,7 +88,7 @@ $$
 
 with the last term read from the branch. The three pieces are the full quadratic of the conjugate gradient, the negative square of its scalar part, and the mass. The middle piece is not a fixing term added by hand: it is what the projection removes, and it is present in the element form already, hidden inside $\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)$. In the chart it is displayed, and displayed is where its rôle can be read: its variation is what produces the Lorenz condition as an equation.
 
-The parameters. On the timelike branch the field is $\tilde A_{\Phi}(q)$ with $q=(\varrho,\theta_{\mathrm{rpd}},\theta_1,\theta_2)$ and the two angles parametrizing $\vec u_{\mathrm b}$; the discrete $\varepsilon$ is not varied, because it is a label and not a coordinate. On the spacelike branch $q=(\varrho,\theta_{\mathrm{rpd}},\theta_1,\theta_2)$ with the angles those of $\vec u$. In both cases four.
+The parameters. On the timelike branch the field is $\tilde A_{\Phi}(q)$ with $q=(\varrho,\theta_{\mathrm{rap}},\theta_1,\theta_2)$ and the two angles parametrizing $\vec u_{\mathrm b}$; the discrete $\varepsilon$ is not varied, because it is a label and not a coordinate. On the spacelike branch $q=(\varrho,\theta_{\mathrm{rap}},\theta_1,\theta_2)$ with the angles those of $\vec u$. In both cases four.
 
 The pairing. Inherited, and the substitution cannot disturb it. The parent pairs with $\mathrm{Re}\,\mathrm{Sc}(\cdot\cdot)$ — the field term's reality is the explicit $\mathrm{Re}$ — and with $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})$ for the mass. The chart writes $\tilde A_\Phi=\varrho\,u$ with $u$ a unit element, and the mass term becomes $\tfrac12\nu_m^{2}\varrho^{2}$, real. The field term's $\mathrm{Re}$ still does its work: the chart's $\varrho$ is real, so the term is the real part of a product of real multiples of $\tilde F(u)\tilde F(u)$.
 
@@ -130,9 +130,9 @@ the subtraction of $\mathrm{Sc}(\Gamma_{\imath}^2)$ being what makes the display
 Both are exactly the equations that the direct substitution of the word into the field equation gives, which is the content of the change-of-variables argument: the variational route and the substitution route are the same route. For a fixed boost axis the pair reduces to
 
 $$
-\bigl(\Box_\Phi-4\pi^{2}\nu_m^2\bigr)\varrho+\tfrac14\varrho\sum_{\imath}\Bigl(\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}\Bigr)^2=0,
+\bigl(\Box_\Phi-4\pi^{2}\nu_m^2\bigr)\varrho+\tfrac14\varrho\sum_{\imath}\Bigl(\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}\Bigr)^2=0,
 \qquad
-\sum_{\imath}\frac{\partial}{\partial R_{\imath}}\Bigl(\varrho^2\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}\Bigr)=0 ,
+\sum_{\imath}\frac{\partial}{\partial R_{\imath}}\Bigl(\varrho^2\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}\Bigr)=0 ,
 $$
 
 which is the form the polar article verifies numerically. The mass term enters the first with the sign $+\nu_m^2\varrho$ on the timelike branch, as the branch's sign of the mass term requires.
@@ -143,7 +143,7 @@ The parameter basis and the four brackets. One derivative, four types, for the m
 
 $$
 \tilde A_\Phi^{-1}\partial\tilde A_\Phi
-=\partial\ln\varrho+i\,\partial\theta_{\mathrm{pha}}+\tfrac12\partial\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}+\tfrac12\bigl(\partial\theta_{\mathrm{axr}}\,\vec u_{\mathrm r}+\ldots\bigr),
+=\partial\ln\varrho+i\,\partial\theta_{\mathrm{pha}}+\tfrac12\partial\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}+\tfrac12\bigl(\partial\theta_{\mathrm{axr}}\,\vec u_{\mathrm r}+\ldots\bigr),
 $$
 
 real scalar, central imaginary, Hermitian and real vector. The brackets are a property of the parameterisation and of the algebra's type decomposition; they are not a feature of any one field.
@@ -161,10 +161,10 @@ One equation on four parameters. The chart's form of the condition is
 
 $$
 S=\varepsilon\Bigl[\mathrm{ch}\,\partial_{r'_t}\varrho-\mathrm{sh}\,\vec u_{\mathrm b}\cdot\nabla \varrho
-+\tfrac12rs\,\partial_{r'_t}\theta_{\mathrm{rpd}}-\tfrac12rc\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rpd}}-rs\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0,
++\tfrac12rs\,\partial_{r'_t}\theta_{\mathrm{rap}}-\tfrac12rc\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rap}}-rs\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0,
 $$
 
-with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$. It is the divergence of the four-vector in the chart's variables, and it is the secondary constraint. On shell it removes one of the four parameters and leaves three.
+with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{rap}}}{2}$. It is the divergence of the four-vector in the chart's variables, and it is the secondary constraint. On shell it removes one of the four parameters and leaves three.
 
 It is implied, and the variational reading says why. In the element form the condition follows from the divergence of the equation. In the chart it follows from the variation of the $-\tfrac12S^2$ term together with the rest, and it is the statement that the longitudinal part of the field is not free. There is no multiplier attached to it, and there is no orbit along which it could be reached: it is one equation among the four.
 
@@ -181,7 +181,7 @@ $$
 
 an outer product of four vectors in three dimensions. Its rank is therefore at most three, and it is exactly three wherever the four vectors $\partial\vec A/\partial q_i$ span $\mathbb{R}^3$, which they do at a generic point of the branch. So there is one null direction, and the chart has one primary constraint.
 
-The null direction is the scalar potential. The four derivatives of $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ along the branch are not independent: the combination that changes $\varrho$ and $\theta_{\mathrm{rpd}}$ while holding the product $\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}$ fixed leaves $\vec A$ unchanged and changes $a'_t=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}$. That combination is the null vector, and it is exactly the direction in which the field changes by the gradient of a function of time — the primary constraint $\pi_=0$ of the vector field, written in the chart's letters.
+The null direction is the scalar potential. The four derivatives of $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ along the branch are not independent: the combination that changes $\varrho$ and $\theta_{\mathrm{rap}}$ while holding the product $\varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}$ fixed leaves $\vec A$ unchanged and changes $a'_t=\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2}$. That combination is the null vector, and it is exactly the direction in which the field changes by the gradient of a function of time — the primary constraint $\pi_=0$ of the vector field, written in the chart's letters.
 
 The Lorenz condition is the secondary constraint. Preserving the primary constraint in time produces the Lorenz condition, which in the chart is the single scalar equation displayed in the polar article. So the pair is second class, the physical count is three, and the chart's four parameters lose one on shell. That is the same count as the polarizations, and the same count as the element form's.
 
@@ -200,7 +200,7 @@ Why the Schrödinger case differs. There the Lagrangian is linear in $\dot\theta
 
 ### The Reconstruction and Its Limits
 
-The reconstruction is exact on a branch. The chart is a diffeomorphism from the parameter domain onto one branch of the material sector's N-regular set, so the word can be inverted there: the two norms give $\varrho$ and $\theta_{\mathrm{rpd}}$, the direction gives $\theta_{\mathrm{pha}}$, and the residual rotor gives $\theta_{\mathrm{axr}}$ and $\vec u_{\mathrm r}$. The inverse is the bijection read backwards and adds nothing to the action.
+The reconstruction is exact on a branch. The chart is a diffeomorphism from the parameter domain onto one branch of the material sector's N-regular set, so the word can be inverted there: the two norms give $\varrho$ and $\theta_{\mathrm{rap}}$, the direction gives $\theta_{\mathrm{pha}}$, and the residual rotor gives $\theta_{\mathrm{axr}}$ and $\vec u_{\mathrm r}$. The inverse is the bijection read backwards and adds nothing to the action.
 
 **The branch is an input and not an output.** This is the article's central qualification. The two branches differ by the sign of the algebraic mass term, $+\tfrac12\nu_m^{2}\varrho^{2}$ on the timelike one and $-\tfrac12\nu_m^{2}\varrho^{2}$ on the spacelike one, and **that sign is not a function of the eight parameters**. The chart is a chart on one branch; to move to the other the reader changes a discrete datum first and reconstructs afterwards. A reconstruction that claimed to recover the branch from the parameters would be claiming to recover a sign from a magnitude, and it cannot.
 
@@ -208,7 +208,7 @@ The scale's limit. $\varrho>0$ excludes the zero element, so a field that reache
 
 The angle's limits. The rotor's angle must be closed at $2\pi$, or the word misses every element whose rotor factor is $-e_t$; the phase ranges over a half-open interval of length $\pi$, because the element and its negative are distinct while a shift by $\pi$ is not a symmetry of the action. Neither is a convention of this article; both are properties of the parameterisation it inherits.
 
-What the reconstruction does not give. The flow. The bijection makes the variation the same variation, which is what the Euler–Lagrange section uses; it does not make the constrained system's flow the element equation's flow, and the article says so. The frame's reconstruction has a further weakness here: the mass term is a function of the frame, $R(\theta_{\mathrm{rpd}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})\varrho^{2}$, so the reconstructed frame is constrained by the potential and is not a free coordinate. That is not a defect of the map — it is the statement that the Proca field's frame is where the mass is extremal.
+What the reconstruction does not give. The flow. The bijection makes the variation the same variation, which is what the Euler–Lagrange section uses; it does not make the constrained system's flow the element equation's flow, and the article says so. The frame's reconstruction has a further weakness here: the mass term is a function of the frame, $R(\theta_{\mathrm{rap}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})\varrho^{2}$, so the reconstructed frame is constrained by the potential and is not a free coordinate. That is not a defect of the map — it is the statement that the Proca field's frame is where the mass is extremal.
 
 ## The Noether Currents: The Stress and the Absence of a Charge
 
@@ -269,7 +269,7 @@ The chart is a diffeomorphism onto the branch, so its Euler–Lagrange equations
 | $\langle\tilde Q\rangle_\natural=\tilde Q\tilde Q^{\natural}$ | Quaternionic norm; real on $\mathbb{B}_\Phi$ |
 | $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ | Timelike branch of the word |
 | $\tilde A_\Phi=\varrho\tilde U_{\Psi,\mathrm b}\vec u$ | Spacelike branch, boost axis locked to $\vec u$ |
-| $\varrho>0$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$, $\vec u$ | Modulus, rapidity, boost axis, direction |
+| $\varrho>0$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$, $\vec u$ | Modulus, rapidity, boost axis, direction |
 | $\varepsilon=\pm1$ | Sign of the scalar potential, timelike branch |
 | $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$ | Frame bracket (Maurer–Cartan form) |
 | $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ | Lorenz scalar |

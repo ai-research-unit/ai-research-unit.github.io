@@ -182,7 +182,7 @@ $$
 \qquad\Longrightarrow\qquad
 \tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(i\,e_t+\vec v\bigr),
 \qquad
-\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
 \qquad
 \vec\pi=\gamma m\vec v ,
 $$

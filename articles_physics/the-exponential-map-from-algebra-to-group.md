@@ -75,16 +75,16 @@ This is the rotation family: $X_{\mathrm{uni}}$ is a real unit vector $\vec u_{\
 
 ### The Split Case
 
-When $\Rho$ is imaginary, write $\Rho=i\theta_{\mathrm{rpd}}$ with $\theta_{\mathrm{rpd}}$ real and $\tilde X=\theta_{\mathrm{rpd}}\,X_{\mathrm{uni}}$ with $X_{\mathrm{uni}}^{2}=+e_t$. Then
+When $\Rho$ is imaginary, write $\Rho=i\theta_{\mathrm{rap}}$ with $\theta_{\mathrm{rap}}$ real and $\tilde X=\theta_{\mathrm{rap}}\,X_{\mathrm{uni}}$ with $X_{\mathrm{uni}}^{2}=+e_t$. Then
 
 $$
-\exp(\tilde X)=\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,X_{\mathrm{uni}},
-\qquad \tilde X^{2}=+\theta_{\mathrm{rpd}}^{2},\quad X_{\mathrm{uni}}^{2}=+e_t .
+\exp(\tilde X)=\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\,X_{\mathrm{uni}},
+\qquad \tilde X^{2}=+\theta_{\mathrm{rap}}^{2},\quad X_{\mathrm{uni}}^{2}=+e_t .
 $$
 
-This is the boost family: $X_{\mathrm{uni}}=i\vec u_{\mathrm b}$ and $\theta_{\mathrm{rpd}}=\tfrac12\theta_{\mathrm{rpd}}$, so the formula is $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$.
+This is the boost family: $X_{\mathrm{uni}}=i\vec u_{\mathrm b}$ and $\theta_{\mathrm{rap}}=\tfrac12\theta_{\mathrm{rap}}$, so the formula is $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$.
 
-The menu writes the split case with the letter $\Rho$ for what is $\theta_{\mathrm{rpd}}$ here and the compact case with the same letter for the real $\Rho$. Both are the same complex modulus evaluated on two different ranges of the complex plane, and the one formula above covers both.
+The menu writes the split case with the letter $\Rho$ for what is $\theta_{\mathrm{rap}}$ here and the compact case with the same letter for the real $\Rho$. Both are the same complex modulus evaluated on two different ranges of the complex plane, and the one formula above covers both.
 
 ### One Formula, Two Ranges
 
@@ -93,7 +93,7 @@ The statements of the two subsections are the statement of the single formula, r
 | range of $\Rho$ | generator | exponential | group element |
 |---|---|---|---|
 | $\Rho$ real | $\Rho\vec u_{\mathrm r}$, $\vec u_{\mathrm r}^{2}=-e_t$ | $\cos\Rho+\sin\Rho\,\vec u_{\mathrm r}$ | rotation by $2\Rho$ |
-| $\Rho=i\theta_{\mathrm{rpd}}$ | $i\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, $\vec u_{\mathrm b}^{2}=-e_t$ | $\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ | boost by $2\theta_{\mathrm{rpd}}$ |
+| $\Rho=i\theta_{\mathrm{rap}}$ | $i\theta_{\mathrm{rap}}\vec u_{\mathrm b}$, $\vec u_{\mathrm b}^{2}=-e_t$ | $\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$ | boost by $2\theta_{\mathrm{rap}}$ |
 | $\Rho=0$ | nilpotent | $e_t+\tilde X$ | a wall element |
 
 The third row is the degenerate case: a nonzero scalar-free nilpotent is exactly the sort of element whose $\Rho$ vanishes, because $\langle\tilde X\rangle_{\natural}=0$.
@@ -244,14 +244,14 @@ Six real numbers, the real and imaginary parts of the three complex components o
 ### Cartan Coordinates
 
 $$
-\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
+\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
-six numbers $(\theta_{\mathrm{rpd}},\vec u_{\mathrm b};\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ with the directions on spheres. The ranges are
+six numbers $(\theta_{\mathrm{rap}},\vec u_{\mathrm b};\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ with the directions on spheres. The ranges are
 
 | coordinate | range | what its endpoints mean |
 |---|---|---|
-| $\theta_{\mathrm{rpd}}$ | $[0,\infty)$ | $0$ is the identity, $\infty$ is the speed of light |
+| $\theta_{\mathrm{rap}}$ | $[0,\infty)$ | $0$ is the identity, $\infty$ is the speed of light |
 | $\vec u_{\mathrm b}$ | $S^{2}$ | the boost axis |
 | $\theta_{\mathrm{axr}}$ | $[0,2\pi]$ | $2\pi$ returns $-e_t$ |
 
@@ -272,7 +272,7 @@ The exponential of a scalar-free biquaternion has the closed form $\exp(\tilde X
 | $\tilde X$ | a scalar-free element of the algebra |
 | $\Rho^{2}=\mathrm{Sc}(\tilde X^{2})=-\langle\tilde X\rangle_{\natural}$ | the complex modulus of the generator |
 | $X_{\mathrm{uni}}$ | an invertible element generator, $X_{\mathrm{uni}}^{2}=\pm e_t$ |
-| $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{axr}}$ | rapidity and rotation angle, twice the arguments |
+| $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{axr}}$ | rapidity and rotation angle, twice the arguments |
 | $\mathfrak{k}$, $\mathfrak{p}$ | rotations and boosts |
 | $\tilde N$ | a nilpotent, $\tilde N^{2}=0$, $\tilde N\neq0$ |
 | $\operatorname{ad}_{\tilde X}$ | the adjoint map $[\tilde X,\cdot]$ |

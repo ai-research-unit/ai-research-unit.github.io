@@ -134,7 +134,7 @@ The twelve algebraic structures carry no code at all. A product is written by it
 | the diagonal functional of a cut (the *Peirce functional* of the maths owner) | $\varsigma_{\mathrm{prc}}$ |
 | the central character of a one-dimensional invariant subspace | $\varsigma_{\mathrm{ctr}}$ |
 | the $\eta$ and $\eta'$ mesons | $\digamma_{\mathrm{mes}}$ |
-| Rindler time and rapidity | $\upsilon_{\mathrm{rnd}}$, $\upsilon_{\mathrm{rpd}}$ |
+| Rindler time and rapidity | $\upsilon_{\mathrm{rnd}}$, $\upsilon_{\mathrm{rap}}$ |
 | baryon asymmetry | $\digamma_{\mathrm{bau}}$ |
 | magnetic diffusivity | $\digamma_{\mathrm{dif}}$ |
 | the eta invariant | $\varsigma_{\mathrm{aPS}}$ |

@@ -186,7 +186,7 @@ $$
 
 $$
 \boxed{\;
-\mathrm{U}(\mathbb{B}_{\mathrm{spl}}) = \left\{u\,\exp(\theta_{\mathrm{rpd}} j) : u\in Sp(1),\ \theta_{\mathrm{rpd}}\in\mathbb{R}\right\}, \qquad \exp(\theta_{\mathrm{rpd}} j) = \cosh\theta_{\mathrm{rpd}} + j\sinh\theta_{\mathrm{rpd}}
+\mathrm{U}(\mathbb{B}_{\mathrm{spl}}) = \left\{u\,\exp(\theta_{\mathrm{bst}} j) : u\in Sp(1),\ \theta_{\mathrm{bst}}\in\mathbb{R}\right\}, \qquad \exp(\theta_{\mathrm{bst}} j) = \cosh\theta_{\mathrm{bst}} + j\sinh\theta_{\mathrm{bst}}
 \;},
 $$
 
@@ -196,16 +196,16 @@ $$
 v\longmapsto u\,v\,u^{\natural} ,
 $$
 
-so that the image is the group $SO(3)$ of rotations of the spacelike three-plane. The factor $\exp(\theta_{\mathrm{rpd}} j)$ lies in the kernel of the action.
+so that the image is the group $SO(3)$ of rotations of the spacelike three-plane. The factor $\exp(\theta_{\mathrm{bst}} j)$ lies in the kernel of the action.
 
-*Proof.* Write $\tilde S = a + jb$. Then $\tilde S\tilde{S}^{*} = (aa^{\natural} - bb^{\natural}) + j(ba^{\natural} - ab^{\natural}) = e_t$ gives the two conditions $aa^{\natural} - bb^{\natural} = 1$ and $ab^{\natural} = ba^{\natural}$; the second says $ab^{\natural}$ is real. Writing $b = tu$ with $t = \lvert b\rvert$ and $u\in Sp(1)$, the first condition forces $a = \pm\sqrt{1 + t^2}\,u$, so $\tilde S = \pm u(\cosh\theta_{\mathrm{rpd}} + j\sinh\theta_{\mathrm{rpd}})$ with $\sinh\theta_{\mathrm{rpd}} = t$, and since $j$ is central the factor $\cosh\theta_{\mathrm{rpd}} + j\sinh\theta_{\mathrm{rpd}} = \exp(\theta_{\mathrm{rpd}} j)$ commutes with $u$; the sign is absorbed into $u$, giving the stated decomposition, of dimension $3+1$. For the action, let $\tilde{Q} = a' + jb'$ with $a'\in\operatorname{Im}\mathbb{H}$ and $b'\in\mathbb{R}$, so that $\tilde{Q}\in\mathbb{B}_{\Phi}$. Then $\tilde{Q}^{*} = -a' - jb' = -\tilde{Q}$, and
+*Proof.* Write $\tilde S = a + jb$. Then $\tilde S\tilde{S}^{*} = (aa^{\natural} - bb^{\natural}) + j(ba^{\natural} - ab^{\natural}) = e_t$ gives the two conditions $aa^{\natural} - bb^{\natural} = 1$ and $ab^{\natural} = ba^{\natural}$; the second says $ab^{\natural}$ is real. Writing $b = tu$ with $t = \lvert b\rvert$ and $u\in Sp(1)$, the first condition forces $a = \pm\sqrt{1 + t^2}\,u$, so $\tilde S = \pm u(\cosh\theta_{\mathrm{bst}} + j\sinh\theta_{\mathrm{bst}})$ with $\sinh\theta_{\mathrm{bst}} = t$, and since $j$ is central the factor $\cosh\theta_{\mathrm{bst}} + j\sinh\theta_{\mathrm{bst}} = \exp(\theta_{\mathrm{bst}} j)$ commutes with $u$; the sign is absorbed into $u$, giving the stated decomposition, of dimension $3+1$. For the action, let $\tilde{Q} = a' + jb'$ with $a'\in\operatorname{Im}\mathbb{H}$ and $b'\in\mathbb{R}$, so that $\tilde{Q}\in\mathbb{B}_{\Phi}$. Then $\tilde{Q}^{*} = -a' - jb' = -\tilde{Q}$, and
 
 $$
-\tilde S\tilde{Q}\tilde{S}^{*} = u(a' + jb')\exp(\theta_{\mathrm{rpd}} j)\big(u^{\natural} - ju^{\natural}\,\sinh\theta_{\mathrm{rpd}}\big)
+\tilde S\tilde{Q}\tilde{S}^{*} = u(a' + jb')\exp(\theta_{\mathrm{bst}} j)\big(u^{\natural} - ju^{\natural}\,\sinh\theta_{\mathrm{bst}}\big)
 = u a'u^{\natural} + j\,b' ,
 $$
 
-because $j$ is central, $\exp(\theta_{\mathrm{rpd}} j)$ is central with $\exp(\theta_{\mathrm{rpd}} j)\exp(\theta_{\mathrm{rpd}} j){}^{*} = \exp(-\theta_{\mathrm{rpd}} j)\exp(\theta_{\mathrm{rpd}} j) = e_t$, and $b'$ is real and therefore commutes with $u$. Hence the first component is the adjoint action $a'\mapsto ua'u^{\natural}$ on the imaginary quaternions and the second is unchanged. The adjoint action of $Sp(1)$ on $\operatorname{Im}\mathbb{H}$ is the standard surjection $Sp(1)\to SO(3)$ with kernel $\{\pm1\}$, by *Quaternion Rotations and Reflections*, so the image is $SO(3)$. Preservation of $g$ follows because the displayed formula has $g$-norms $\lvert a'\rvert^2 - (b')^2$ unchanged. Finally the action of $\exp(\theta_{\mathrm{rpd}} j)$ alone is trivial, so this factor lies in the kernel.
+because $j$ is central, $\exp(\theta_{\mathrm{bst}} j)$ is central with $\exp(\theta_{\mathrm{bst}} j)\exp(\theta_{\mathrm{bst}} j){}^{*} = \exp(-\theta_{\mathrm{bst}} j)\exp(\theta_{\mathrm{bst}} j) = e_t$, and $b'$ is real and therefore commutes with $u$. Hence the first component is the adjoint action $a'\mapsto ua'u^{\natural}$ on the imaginary quaternions and the second is unchanged. The adjoint action of $Sp(1)$ on $\operatorname{Im}\mathbb{H}$ is the standard surjection $Sp(1)\to SO(3)$ with kernel $\{\pm1\}$, by *Quaternion Rotations and Reflections*, so the image is $SO(3)$. Preservation of $g$ follows because the displayed formula has $g$-norms $\lvert a'\rvert^2 - (b')^2$ unchanged. Finally the action of $\exp(\theta_{\mathrm{bst}} j)$ alone is trivial, so this factor lies in the kernel.
 
 The $*$-unitary group therefore realises the **elliptic** part of the Lorentz group: the compact subgroup $SO(3)\subset SO^{+}(3,1)$ of spacelike rotations, which fixes the timelike direction $je_t$ and acts on the spacelike three-plane. The rotations obtained are exactly the conjugates of the quaternion rotations into the split biquaternion algebra.
 
@@ -253,7 +253,7 @@ $$
 
 fixing a null vector and no other, with $\langle\cdot\rangle_{\natural}$ nilpotent.
 
-The elliptic type is realised in the algebra by the exponentials of the quaternion vector fields in the $*$-unitary group of the preceding subsection; the hyperbolic type is realised by the split complex units $\exp(\theta_{\mathrm{rpd}} j)$ and by their conjugates; both are exponents of elements with square $-e_t$ and $+e_t$ respectively in the algebra, in the sense of the exponentials of *Split-Biquaternion Roots of Minus One*. The parabolic type is not realised in the algebra at all, and the reason is structural:
+The elliptic type is realised in the algebra by the exponentials of the quaternion vector fields in the $*$-unitary group of the preceding subsection; the hyperbolic type is realised by the split complex units $\exp(\theta_{\mathrm{bst}} j)$ and by their conjugates; both are exponents of elements with square $-e_t$ and $+e_t$ respectively in the algebra, in the sense of the exponentials of *Split-Biquaternion Roots of Minus One*. The parabolic type is not realised in the algebra at all, and the reason is structural:
 
 **Proposition.** The split biquaternion algebra $\mathbb{B}_{\mathrm{spl}}$ contains no non-zero nilpotent element, and consequently no element of $\mathbb{B}_{\mathrm{spl}}$ exponentiates to a parabolic one-parameter subgroup; the parabolic one-parameter subgroups exist only in the isometry group of the Lorentzian form, not in the algebra acting on itself.
 
@@ -402,7 +402,7 @@ In $(\mathbb{B}_{\Phi},g)$ the level set $g = -1$ is a hyperboloid of two sheets
 | $\operatorname{H}_{\tilde U}(\tilde Q) = \tilde U\tilde Q\tilde U^{*}$ | The bilinear two-sided operator of a general unit; the inner automorphism on the $*$-unitary subgroup |
 | $\langle\tilde U\rangle_{\natural,+}\langle\tilde U\rangle_{\natural,-}$ | The defect of the two-sided operator, the real scaling of the split-biquaternion norm |
 | kernel of $\operatorname{H}$ | The central $*$-unitary group, the split complex units of modulus one |
-| $\exp(\theta_{\mathrm{rpd}} j) = \cosh\theta_{\mathrm{rpd}} + j\sinh\theta_{\mathrm{rpd}}$ | Split complex unit, hyperbolic one-parameter group |
+| $\exp(\theta_{\mathrm{bst}} j) = \cosh\theta_{\mathrm{bst}} + j\sinh\theta_{\mathrm{bst}}$ | Split complex unit, hyperbolic one-parameter group |
 | $S(\mathbb{B}_{\mathrm{spl}})\cong S^3\times S^3$ | Norm-one unit sphere |
 | $C_0$, $C_{\pm1}$ | Null cone and hyperboloids in $\mathbb{B}_{\Phi}$ |
 | $\mathbb{H}\tilde\Pi_{\mathrm{id},1}$, $\mathbb{H}\tilde\Pi_{\mathrm{id},2}$ | The two ideals, the set of zero divisors |

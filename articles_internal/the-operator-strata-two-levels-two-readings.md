@@ -40,13 +40,13 @@ each of multiplicity two, each with a two-dimensional eigenspace. The minimal po
 
 $$
 \boxed{\;\tilde Q=\varrho\,e^{i\alpha}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
-=\varrho\,e^{i\alpha}\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta}{2}\vec u_{\mathrm r}\Bigr)\;}
+=\varrho\,e^{i\alpha}\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
 with
 
 $$
-\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_{t}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_{t}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta}{2}\,e_{t}+\sin\frac{\theta}{2}\,\vec u_{\mathrm r}.
 $$
@@ -90,9 +90,9 @@ $$
 so its two eigenvalues coincide and it has no eigenbasis — the word's unit part is not a genuine boost times a genuine rotation. **The two angles are locked**:
 
 $$
-\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}},
+\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}},
 \qquad
-\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{rpd}}}{2}=a ,
+\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{rap}}}{2}=a ,
 $$
 
 where $\vec\Pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A\cdot\vec B=0$ and $\lvert\vec A\rvert=\lvert\vec B\rvert=a$. **One real number $a$ replaces the two angles.** The corpus says the consequence in one line: "the four word parameters reduce to the single complex number $Q_{t}$, one angle and a frame."
@@ -166,12 +166,12 @@ with minimal polynomial $x^{2}$, not $x$. The image lies inside the kernel and t
 **The two unit factors, defined once.** Every polar word in this article is built from these two, so they are written here and not repeated.
 
 $$
-\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_{t}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_{t}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta}{2}\,e_{t}+\sin\frac{\theta}{2}\,\vec u_{\mathrm r},
 $$
 
-with $\theta_{\mathrm{rpd}}\ge0$, $\theta\in[0,2\pi)$, and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit vectors. $\tilde U_{\mathrm b}$ is the boost, $\tilde u_{\mathrm r}$ the rotor, and both have norm one.
+with $\theta_{\mathrm{rap}}\ge0$, $\theta\in[0,2\pi)$, and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit vectors. $\tilde U_{\mathrm b}$ is the boost, $\tilde u_{\mathrm r}$ the rotor, and both have norm one.
 
 **The word, written out in each stratum.** The third column is the point of the table: it shows exactly which factor exists in each case.
 
@@ -187,9 +187,9 @@ with $\theta_{\mathrm{rpd}}\ge0$, $\theta\in[0,2\pi)$, and $\vec u_{\mathrm b},\
 **The constraint that locks the two angles at $\Sigma_{10}$.** The unit part must be $\pm$unipotent, and that forces
 
 $$
-\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}},
+\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}},
 \qquad
-\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{rpd}}}{2}=a,
+\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{rap}}}{2}=a,
 \qquad
 \vec\Pi_{\mathrm{nil}}=\vec A+i\vec B,\ \ \vec A\cdot\vec B=0,\ \ \lvert\vec A\rvert=\lvert\vec B\rvert=a .
 $$
@@ -214,7 +214,7 @@ so $\tilde Q_{H}^{2}=2a\tilde Q_{H}$ and $\tilde Q_{H}$ has rank one. Verified o
 
 | stratum | free data of the word | count | real dim | spin readings | carrier element here |
 |---|---|---|---|---|---|
-| $\Sigma_{11}$ | $\varrho$, $\alpha$, $\theta_{\mathrm{rpd}}$, $\theta$, $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$ | $1+1+1+1+2+2$ | $8$ | $2\times\tfrac12$ and $0\oplus1$ | $\vec e_z$ (spin $1$) |
+| $\Sigma_{11}$ | $\varrho$, $\alpha$, $\theta_{\mathrm{rap}}$, $\theta$, $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$ | $1+1+1+1+2+2$ | $8$ | $2\times\tfrac12$ and $0\oplus1$ | $\vec e_z$ (spin $1$) |
 | $\Sigma_{10}$ | $Q_{t}$, $a$, $\vec A$ direction, $\vec B$ direction in the plane $\perp\vec A$ | $2+1+2+1$ | $6$ | $2\times\tfrac12$ and $0\oplus1$ | $e_t$ (spin $0$) |
 | $\Sigma_{01}$ | $c$, the minimal idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec\zeta)$, $\vec\zeta^{2}=e_t$ | $2+4$ | $6$ | $2\times\tfrac12$ and $0\oplus1$ | $\tilde\Pi_{\mathrm{id},\pm}$ (spin $\tfrac12$) |
 | $\Sigma_{00}$ | none: the element itself, $\vec\Pi_{\mathrm{nil}}^{2}=0$ | $4$ | $4$ | $2\times\tfrac12$ and $0\oplus1$ | none: the element is nilpotent |
@@ -448,7 +448,7 @@ $$
 **The word is the §1.1 word with the mass in the scale slot.** $\Rho=\nu_{m}$, so $\tilde\Upsilon=\nu_{m}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with both unit factors of norm one. The free parameter is the rapidity
 
 $$
-\theta_{\mathrm{rpd}}=2\operatorname{artanh}\frac{\lvert\vec p\rvert}{p_{t}},
+\theta_{\mathrm{rap}}=2\operatorname{artanh}\frac{\lvert\vec p\rvert}{p_{t}},
 $$
 
 and the rotor is $\pm e_{t}$: **the momentum's word is a boost, never a rotation.** The two sides of the pair are the two values; the mass is the coefficient of that pair; the second-order equation on each part is Klein–Gordon.
@@ -461,7 +461,7 @@ $$
 \Box\tilde\Xi=4\pi^{2}\nu_{m}^{2}\tilde\Xi,\qquad \Delta\tilde\Xi=0 .
 $$
 
-The field is annihilated by the spatial Laplacian — a plane wave of zero wave vector — and the only operator acting is the time derivative. In the word of §1.2 the lock gives $a=0$, hence $\theta_{\mathrm{rpd}}=0$ and $\theta=0$, and the word collapses to its scale $\nu_{m}$.
+The field is annihilated by the spatial Laplacian — a plane wave of zero wave vector — and the only operator acting is the time derivative. In the word of §1.2 the lock gives $a=0$, hence $\theta_{\mathrm{rap}}=0$ and $\theta=0$, and the word collapses to its scale $\nu_{m}$.
 
 **This is the stratum where the second gate is visible in physics**: $B^{2}(\tilde\nabla)=\Delta$ vanishes on the solution because the momentum has no vector part. There is no locked angle to find, because there is no angle at all.
 
@@ -518,7 +518,7 @@ Recomputed on 96 elements at the operator level (24 in each stratum region), on 
 | §1.1 $\mathrm{rank}\,L=4$, two eigenspaces of dimension two, $(L-\lambda_{+})(L-\lambda_{-})$ nilpotent | 24/24, 24/24, 24/24 |
 | §1.1 the word $re^{i\alpha}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ recomputed from the coordinates reproduces $\tilde Q$ | 30/30 |
 | §1.2 $\mathrm{rank}\,L=4$, $\mathrm{rank}(L-Q_{t})=2$, $(L-Q_{t})^{2}=0$ | 24/24, 24/24, 24/24 |
-| §1.2 the lock $\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}}$ and $\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{rpd}}}{2}=a$ | 30/30, 30/30 |
+| §1.2 the lock $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}}$ and $\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{rap}}}{2}=a$ | 30/30, 30/30 |
 | §1.3 $\mathrm{rank}\,L=2$, $L^{2}=cL$, $L^{2}\neq0$ | 24/24, 24/24, 24/24 |
 | §1.3 $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_{t})$ is idempotent and $\tilde Q=2Q_{t}\tilde\Pi_{\mathrm{id}}$ | 30/30 |
 | §1.3/§1.4 two-factor pair: $\tilde Q\tilde Q^{*}=\langle\tilde Q\rangle_{*}e_{t}+i\vec W$ with $\lvert\vec W\rvert=\langle\tilde Q\rangle_{*}$, $\tilde Q_{H}^{2}=2a\tilde Q_{H}$, $\tilde Q_{H}\tilde Q_{0}=\tilde Q$ | 40/40 in each stratum |

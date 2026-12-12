@@ -274,16 +274,16 @@ The acceleration field opposes the retarded transverse acceleration, and it is $
 
 **Solution (a).** The convention, fixed by the relativity exercises, is that
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2} + i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u,
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap},b}}{2} + i\sinh\frac{\theta_{\mathrm{rap},b}}{2}\vec u,
 \qquad
-\tanh\theta_{\mathrm{rpd},b} = v_b,
+\tanh\theta_{\mathrm{rap},b} = v_b,
 $$
 carries the *laboratory* to the frame moving with $+\vec v_b$. Applied to the rest four-velocity $\tilde{V}_{\Phi,0} = i\,e_t$ it gives
 $$
 \tilde U_{\Psi,\mathrm b}\,\tilde{V}_{\Phi,0}\,\tilde U_{\Psi,\mathrm b}^{*}
 = i\,e_t\,\tilde U_{\Psi,\mathrm b}^2
-= ic\left(\cosh\theta_{\mathrm{rpd},b} + i\sinh\theta_{\mathrm{rpd},b}\,\vec u\right)
-= ic\cosh\theta_{\mathrm{rpd},b} - c\sinh\theta_{\mathrm{rpd},b}\,\vec u,
+= ic\left(\cosh\theta_{\mathrm{rap},b} + i\sinh\theta_{\mathrm{rap},b}\,\vec u\right)
+= ic\cosh\theta_{\mathrm{rap},b} - c\sinh\theta_{\mathrm{rap},b}\,\vec u,
 $$
 whose velocity is $-\vec v_b$. Equivalently, the rotor carries the lab to the frame with velocity $+\vec v_b$; a particle at rest in the lab appears, in that frame, to move with $-\vec v_b$. This was checked numerically: for $\vec v_b = 0.6c\,\vec u_z$ the conjugated rest four-velocity has velocity exactly $-0.6c\,\vec u_z$. We use this convention consistently; the conjugate $\tilde U_{\Psi,\mathrm b}^{\natural} = \tilde U_{\Psi,\mathrm b}^{-1}$ generates the inverse (moving-to-lab) transformation.
 
@@ -428,7 +428,7 @@ The exercise confirms the parent's field formulas on accelerated worldlines and 
 | $\tilde{\mathcal L}_{\Phi,\mathrm{ret}} = \tilde{\mathcal L}_{\Phi}(\vec u_R) = i\tilde\Pi_{\mathrm{id}}(\vec u_R) = \tfrac{i}{2}e_t-\tfrac12\vec u_R$ | Future null four-vector of the retarded pure state; the null factor of $\tilde\Lambda_{\Phi,\mathrm{ret}}$ is $-2\tilde{\mathcal L}_{\Phi,\mathrm{ret}}$ |
 | $\tilde{F}_v, \tilde{F}_a$ | Velocity and acceleration (radiation) parts of the field |
 | $\vec E_v, \vec E_a$ | Their electric components; $\vec B = \frac{1}{c}\vec u_R\times\vec E$ |
-| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u$ | Boost rotor; carries lab to the frame moving with $+\vec v_b$ |
+| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap},b}}{2}+i\sinh\frac{\theta_{\mathrm{rap},b}}{2}\vec u$ | Boost rotor; carries lab to the frame moving with $+\vec v_b$ |
 | $\tilde{F}_2 = \tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b}$ | Boost transformation of the field (similarity, not conjugation) |
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Pairing formula |

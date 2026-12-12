@@ -40,17 +40,17 @@ $$
 \qquad
 \text{spacelike:}\quad \tilde A_\Phi=\varrho\,\tilde U\,\vec u ,
 \qquad
-\tilde U=\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr) ,
+\tilde U=\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr) ,
 $$
 
-with $\varrho\ge0$ the scale, $\varepsilon=\pm1$ the branch label, $\theta_{\mathrm{rpd}}\ge0$ the rapidity, $\vec u_{\mathrm b}$ the boost axis and $\vec u$ a real unit vector. The parent's bracket table is quoted and not re-derived:
+with $\varrho\ge0$ the scale, $\varepsilon=\pm1$ the branch label, $\theta_{\mathrm{rap}}\ge0$ the rapidity, $\vec u_{\mathrm b}$ the boost axis and $\vec u$ a real unit vector. The parent's bracket table is quoted and not re-derived:
 
 | bracket | type | timelike branch | spacelike branch |
 | --- | --- | --- | --- |
 | scale | real central scalar | $\partial_{\imath}\ln \varrho$ | $\partial_{\imath}\ln \varrho$ |
 | phase | central imaginary | $0$ identically | $0$ identically |
-| frame, rapidity part | Hermitian vector | $\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}$ | $-\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u$ |
-| frame, axis part | real vector | $\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ | $-\vec u\,\partial_{\imath}\vec u$ and the conjugated rapidity term |
+| frame, rapidity part | Hermitian vector | $\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u_{\mathrm b}$ | $-\tfrac12\partial_{\imath}\theta_{\mathrm{rap}}\,i\vec u$ |
+| frame, axis part | real vector | $\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ | $-\vec u\,\partial_{\imath}\vec u$ and the conjugated rapidity term |
 
 **The invariant is the only one the field carries.** $\langle\tilde A_\Phi\rangle_\natural=-(a_t')^{2}+\vec A^{2}$, real and indefinite, and the two branches are its two signs. On a mode the same number is $\langle A\rangle_\natural=-\lvert a_t'\rvert^{2}+\lvert\vec a\rvert^{2}$, an indefinite quadratic form on the amplitude. Everything the article says about the branch is a statement about that form.
 
@@ -150,10 +150,10 @@ What would be needed to recover the piecewiseness is a statement about the phase
 
 $$
 S=\varepsilon\Bigl[\mathrm{ch}\,\frac{\partial \varrho}{\partial r'_t}-\mathrm{sh}\,\vec u_{\mathrm b}\cdot\nabla \varrho
-+\tfrac12 rs\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r'_t}-\tfrac12 rc\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rpd}}-r\,\mathrm{sh}\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0 ,
++\tfrac12 rs\,\frac{\partial\theta_{\mathrm{rap}}}{\partial r'_t}-\tfrac12 rc\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rap}}-r\,\mathrm{sh}\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0 ,
 $$
 
-with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, and observes that the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\vec u_{\mathrm b})$. On a mode every derivative becomes a multiplication, so the display collapses to
+with $\mathrm{ch}=\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $\mathrm{sh}=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, and observes that the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\vec u_{\mathrm b})$. On a mode every derivative becomes a multiplication, so the display collapses to
 
 $$
 [kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a=0 ,
@@ -203,7 +203,7 @@ What the transform does with the piecewiseness is relocate it. A Fourier mode is
 | $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The interval in wave numbers |
 | $\nu_m=m$ | The mass wave number |
 | $\tilde A_\Phi=\varepsilon i \varrho\tilde U$, $\varrho\tilde U\vec u$ | The word on the timelike and spacelike branches |
-| $\varrho,\ \varepsilon,\ \theta_{\mathrm{rpd}},\ \vec u_{\mathrm b},\ \vec u$ | Scale, branch label, rapidity, boost axis, spacelike direction |
+| $\varrho,\ \varepsilon,\ \theta_{\mathrm{rap}},\ \vec u_{\mathrm b},\ \vec u$ | Scale, branch label, rapidity, boost axis, spacelike direction |
 | $\langle A\rangle_\natural=-\lvert a_t'\rvert^{2}+\lvert\vec a\rvert^{2}$ | The invariant; an indefinite quadratic form on the amplitudes |
 | $[kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a$ | The Lorenz form of a mode; the parent's $S$ up to $-i$ |
 | $\sigma_{\imath\jmath}=(k^{2}-4\pi^{2}\nu_m^{2})\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$ | The Proca symbol, quoted from the form companion |

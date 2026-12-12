@@ -29,21 +29,21 @@ verified on a hundred states to $2.8\times10^{-17}$: the impurity is a quarter o
 
 ### 3. The congruence is a Lorentz transformation and does not preserve the slice
 
-For $\tilde U=\cosh(\theta_{\mathrm{rpd}}/2)e_t+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u$ (rapidity $\theta_{\mathrm{rpd}}$, real unit axis $\vec u$) and $\tilde Q=h_te_t+i\vec h$, splitting $\vec h$ into $h_\parallel=\vec h\cdot\vec u$ and $\vec h_\perp$:
+For $\tilde U=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ (rapidity $\theta_{\mathrm{rap}}$, real unit axis $\vec u$) and $\tilde Q=h_te_t+i\vec h$, splitting $\vec h$ into $h_\parallel=\vec h\cdot\vec u$ and $\vec h_\perp$:
 
 $$
-\mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{rpd}}+h_\parallel\sinh\theta_{\mathrm{rpd}}\bigr)e_t+i\bigl(h_\parallel\cosh\theta_{\mathrm{rpd}}+h_t\sinh\theta_{\mathrm{rpd}}\bigr)\vec u+i\vec h_\perp ,
+\mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{rap}}+h_\parallel\sinh\theta_{\mathrm{rap}}\bigr)e_t+i\bigl(h_\parallel\cosh\theta_{\mathrm{rap}}+h_t\sinh\theta_{\mathrm{rap}}\bigr)\vec u+i\vec h_\perp ,
 $$
 
 which is the Lorentz transformation of $(h_t,\vec h)$ along $\vec u$ — a computation, not an analogy — verified on a hundred random boosts and states to $1.8\times10^{-15}$. On a state the doubled scalar part of the image is
 
 $$
-2\,\mathrm{Sc}\,\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_\Psi)=\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}},
+2\,\mathrm{Sc}\,\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_\Psi)=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}},
 $$
 
-equal to one only at $\theta_{\mathrm{rpd}}=0$: the image is not a normalised state, and the representative must be chosen again — that is what "projective" means here, and it is the definition of the Klein model, whose points are rays of the cone. The radius is therefore a coordinate the group discards and not one it preserves; after projection it moves by velocity addition, $r'=(r+\tanh\theta_{\mathrm{rpd}})/(1+r\tanh\theta_{\mathrm{rpd}})$. The invariance sits in $N$, and everything beside it runs:
+equal to one only at $\theta_{\mathrm{rap}}=0$: the image is not a normalised state, and the representative must be chosen again — that is what "projective" means here, and it is the definition of the Klein model, whose points are rays of the cone. The radius is therefore a coordinate the group discards and not one it preserves; after projection it moves by velocity addition, $r'=(r+\tanh\theta_{\mathrm{rap}})/(1+r\tanh\theta_{\mathrm{rap}})$. The invariance sits in $N$, and everything beside it runs:
 
-| $\theta_{\mathrm{rpd}}$ | $2\,\mathrm{Sc}$ of image | $N$ of image | radius after projection | $N$ of projected state | its entropy |
+| $\theta_{\mathrm{rap}}$ | $2\,\mathrm{Sc}$ of image | $N$ of image | radius after projection | $N$ of projected state | its entropy |
 |---|---|---|---|---|---|
 | $0$ | $1.000000$ | $0.250000$ | $0.000000$ | $0.250000$ | $0.693147$ |
 | $0.5$ | $1.127626$ | $0.250000$ | $0.462117$ | $0.196612$ | $0.582203$ |
@@ -87,7 +87,7 @@ $\xi_{\mathrm{pot}}$ the angle between the axes, verified on a hundred random pa
 
 1. The norm is one polynomial up to sign on the two sectors, $h_t^{2}-\lvert\vec h\rvert^{2}$ of signature $(1,3)$ and $-E^{2}+\lvert\vec p\rvert^{2}$ of signature $(3,1)$, and because multiplication by $i$ negates it the two sectors have literally the same automorphism group.
 2. A state is a four-vector, $\frac12(1,\vec s_\Psi)$ with $N=\frac14(1-\lvert\vec s_\Psi\rvert^{2})$, living in the open ball cut from the future cone by the hyperplane $2\,\mathrm{Sc}=1$.
-3. The congruence is a Lorentz transformation — the temporal component mixes with the parallel one and the perpendicular one is untouched — but it sends $2\,\mathrm{Sc}$ to $\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}$, so it moves the state off its slice and acts only projectively, leaving the radius to change by velocity addition.
+3. The congruence is a Lorentz transformation — the temporal component mixes with the parallel one and the perpendicular one is untouched — but it sends $2\,\mathrm{Sc}$ to $\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}$, so it moves the state off its slice and acts only projectively, leaving the radius to change by velocity addition.
 4. The ball carries two metrics: the Klein metric, preserved exactly to $1.7\times10^{-15}$ and matching the velocity-space metric of the material sector, and the Bures metric, changed by a boost (from $0.355646$ to $0.131964$ on the sample pair), which the polar split explains since $\tilde R$ isometry and $\tilde L$ is not.
 5. The Wigner angle is one number read twice — the rotational part of a product of boosts and the residual rotation of the ball — and it is relational, registering only in a comparison, with Thomas precession as its differential.
 

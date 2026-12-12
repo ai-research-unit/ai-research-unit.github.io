@@ -11,13 +11,13 @@
 
 A finite-dimensional representation of $\mathfrak{so}(1,3)_{\mathbb{C}}\cong\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ is a tensor product of one representation of each summand, labelled $(m,n)=(\tfrac{j_1}{2},\tfrac{j_2}{2})$ with $2m=j_1$ and $2n=j_2$ non-negative integers — integral because a finite-dimensional representation of $\mathfrak{sl}_2$ has integral or half-integral highest weight and the two summands here are each $\mathfrak{sl}_2$. The dimension is $\dim(m,n)=(2m+1)(2n+1)=(j_1+1)(j_2+1)$: $(0,0)$ the scalar of dimension $1$, $(1,0)$ and $(0,1)$ the self-dual and anti-self-dual spinors of dimension $2$, $(2,0)$ the self-dual two-form of dimension $3$, $(1,1)$ the four-vector of dimension $4$, $(2,2)$ the symmetric traceless two-tensor of dimension $9$.
 
-The trace is the character, and on the maximal torus — a rotation by $\theta_{\mathrm{axr}}$ about an axis and a boost of rapidity $\theta_{\mathrm{rpd}}$ along it — it factorises:
+The trace is the character, and on the maximal torus — a rotation by $\theta_{\mathrm{axr}}$ about an axis and a boost of rapidity $\theta_{\mathrm{rap}}$ along it — it factorises:
 
 $$
-\chi_{j_1,j_2}(\theta_{\mathrm{axr}},\theta_{\mathrm{rpd}})=\frac{\sin\bigl((j_1+1)(\theta_{\mathrm{axr}}-i\theta_{\mathrm{rpd}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}-i\theta_{\mathrm{rpd}})/2\bigr)}\cdot\frac{\sin\bigl((j_2+1)(\theta_{\mathrm{axr}}+i\theta_{\mathrm{rpd}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}+i\theta_{\mathrm{rpd}})/2\bigr)},
+\chi_{j_1,j_2}(\theta_{\mathrm{axr}},\theta_{\mathrm{rap}})=\frac{\sin\bigl((j_1+1)(\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}-i\theta_{\mathrm{rap}})/2\bigr)}\cdot\frac{\sin\bigl((j_2+1)(\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2\bigr)}{\sin\bigl((\theta_{\mathrm{axr}}+i\theta_{\mathrm{rap}})/2\bigr)},
 $$
 
-the two factors the same function of the two conjugate complex parameters $\theta_{\mathrm{axr}}\mp i\theta_{\mathrm{rpd}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rpd}}=0$ both reduce to the bounded, periodic $SU(2)$ character $\sin((j_i+1)\theta_{\mathrm{axr}}/2)/\sin(\theta_{\mathrm{axr}}/2)$; at $\theta_{\mathrm{axr}}=0$ both become hyperbolic, $\sinh((j_i+1)\theta_{\mathrm{rpd}}/2)/\sinh(\theta_{\mathrm{rpd}}/2)$, and *unbounded* in $\theta_{\mathrm{rpd}}$ — that unboundedness is the whole content of what follows. Writing the formula as a compact factor of argument $\theta_{\mathrm{axr}}$ times a hyperbolic factor of argument $\theta_{\mathrm{rpd}}$ — a common shortcut — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.
+the two factors the same function of the two conjugate complex parameters $\theta_{\mathrm{axr}}\mp i\theta_{\mathrm{rap}}$, one per $\mathfrak{sl}_2$ summand. At $\theta_{\mathrm{rap}}=0$ both reduce to the bounded, periodic $SU(2)$ character $\sin((j_i+1)\theta_{\mathrm{axr}}/2)/\sin(\theta_{\mathrm{axr}}/2)$; at $\theta_{\mathrm{axr}}=0$ both become hyperbolic, $\sinh((j_i+1)\theta_{\mathrm{rap}}/2)/\sinh(\theta_{\mathrm{rap}}/2)$, and *unbounded* in $\theta_{\mathrm{rap}}$ — that unboundedness is the whole content of what follows. Writing the formula as a compact factor of argument $\theta_{\mathrm{axr}}$ times a hyperbolic factor of argument $\theta_{\mathrm{rap}}$ — a common shortcut — is wrong for a mixed rotation-and-boost element: it gives the right answer only when one of the two angles vanishes.
 
 ### 2. The weights, and why the boost is not like the rotation
 
@@ -35,7 +35,7 @@ The statements are checked against explicit matrices. For $(1,1)$ — the four-v
 
 A representation is unitary when the module carries a positive-definite Hermitian form $\langle\cdot,\cdot\rangle$ with $\langle\rho(\tilde U)u,\rho(\tilde U)v\rangle=\langle u,v\rangle$ for every group element — for the algebra, every generator anti-Hermitian. The theorem: a finite-dimensional unitary representation of a non-compact semisimple group is trivial; the Lorentz group is non-compact semisimple, so the only unitary finite-dimensional representation is the scalar.
 
-The mechanism: if a representation of dimension greater than one were unitary, then for every real $\theta_{\mathrm{rpd}}$ the operator $\rho(\exp(\theta_{\mathrm{rpd}}K_z))$ would be unitary, hence of operator norm exactly one with all eigenvalues of modulus one — but the eigenvalues are $e^{w\theta_{\mathrm{rpd}}}$ with $w$ over the real differences of weights, and the extreme one is $e^{(m+n)\theta_{\mathrm{rpd}}}$, of modulus $e^{(m+n)\theta_{\mathrm{rpd}}}$, which for $\theta_{\mathrm{rpd}}\neq0$ and $m+n>0$ is not one. So the failure is not a technicality of the inner product's choice: the spectrum itself forbids it — a representation is unitarisable only if its boost eigenvalues are purely imaginary, and here they are real.
+The mechanism: if a representation of dimension greater than one were unitary, then for every real $\theta_{\mathrm{rap}}$ the operator $\rho(\exp(\theta_{\mathrm{rap}}K_z))$ would be unitary, hence of operator norm exactly one with all eigenvalues of modulus one — but the eigenvalues are $e^{w\theta_{\mathrm{rap}}}$ with $w$ over the real differences of weights, and the extreme one is $e^{(m+n)\theta_{\mathrm{rap}}}$, of modulus $e^{(m+n)\theta_{\mathrm{rap}}}$, which for $\theta_{\mathrm{rap}}\neq0$ and $m+n>0$ is not one. So the failure is not a technicality of the inner product's choice: the spectrum itself forbids it — a representation is unitarisable only if its boost eigenvalues are purely imaginary, and here they are real.
 
 The compact contrast: restricted to $SU(2)$ every finite-dimensional representation is unitary, because the rotation eigenvalues are $e^{i(\cdot)}$ and lie on the unit circle; the defect is exactly the measure of how far the boost is from that situation — the boost's spectrum sits on the real axis where the rotation's sits on the circle. And the failure is not the absence of an invariant bilinear form — such forms exist for many of these representations, the Minkowski form on the four-vector being one — but the absence of a *positive-definite* one, a statement about the signs in the inertia and not about existence.
 
@@ -51,15 +51,15 @@ $$
 d(m,n):=\max\operatorname{spec}\bigl(\rho(K_z)\bigr)=m+n=\tfrac12(j_1+j_2),
 $$
 
-the growth rate of the representation under a boost, $\lVert\rho(\exp(\theta_{\mathrm{rpd}}K_z))\rVert\sim e^{d\theta_{\mathrm{rpd}}}$ as $\theta_{\mathrm{rpd}}\to\infty$:
+the growth rate of the representation under a boost, $\lVert\rho(\exp(\theta_{\mathrm{rap}}K_z))\rVert\sim e^{d\theta_{\mathrm{rap}}}$ as $\theta_{\mathrm{rap}}\to\infty$:
 
 | $(j_1,j_2)$ | $d$ | growth of the norm |
 |---|---|---|
 | $(0,0)$ | $0$ | bounded |
-| $(1,0)$, $(0,1)$ | $\tfrac12$ | $e^{\theta_{\mathrm{rpd}}/2}$ |
-| $(1,1)$ | $1$ | $e^{\theta_{\mathrm{rpd}}}$ |
-| $(2,0)$ | $1$ | $e^{\theta_{\mathrm{rpd}}}$ |
-| $(2,2)$ | $2$ | $e^{2\theta_{\mathrm{rpd}}}$ |
+| $(1,0)$, $(0,1)$ | $\tfrac12$ | $e^{\theta_{\mathrm{rap}}/2}$ |
+| $(1,1)$ | $1$ | $e^{\theta_{\mathrm{rap}}}$ |
+| $(2,0)$ | $1$ | $e^{\theta_{\mathrm{rap}}}$ |
+| $(2,2)$ | $2$ | $e^{2\theta_{\mathrm{rap}}}$ |
 
 Two properties: it vanishes only for the trivial representation — $d=0$ requires $m=n=0$ — so "the defect" separates the scalar from everything else exactly as unitarity does; and it is additive under tensor products, since $(m_1,n_1)\otimes(m_2,n_2)$ decomposes into labels with $m\leq m_1+m_2$ and $n\leq n_1+n_2$, so the maximum defect in the product is $d_1+d_2$ — the defect is a grading, and a theory built from these representations has a defect equal to the sum of its constituents'. The name is apt: the defect is the size of the "unphysical" part of the boost, the number that has to be removed, by passing to an infinite-dimensional representation, before a positive-definite form can exist — in the principal series the boost's spectrum becomes continuous and purely imaginary, and the defect is replaced by a continuous parameter.
 
@@ -80,7 +80,7 @@ The centre $\{\pm I\}$ of the double cover acts on $(m,n)$ as $(-1)^{j_1+j_2}$, 
 
 1. Finite-dimensional representations are labelled by a pair of integers $(j_1,j_2)$, with dimension $(j_1+1)(j_2+1)$ and a character that factorises into one $\mathfrak{sl}_2$ factor per summand.
 2. The compact generator has imaginary eigenvalues, the boost generator real ones, so the largest boost eigenvalue is $m+n=\tfrac12(j_1+j_2)$, verified against explicit matrices at rapidity $1.1$.
-3. No non-trivial finite-dimensional representation is unitary, because unitary boosts would have eigenvalues of modulus one while these have modulus $e^{(m+n)\theta_{\mathrm{rpd}}}$.
+3. No non-trivial finite-dimensional representation is unitary, because unitary boosts would have eigenvalues of modulus one while these have modulus $e^{(m+n)\theta_{\mathrm{rap}}}$.
 4. Invariant Hermitian forms exist only for self-conjugate labels $m=n$, and they are indefinite whenever the representation is nontrivial, the four-vector's Minkowski form being the cleanest case.
 5. The defect $d=m+n$ is the growth rate, vanishes only for the scalar, and is additive under tensor products, so it grades the finite-dimensional theory.
 

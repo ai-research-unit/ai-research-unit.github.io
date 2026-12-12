@@ -27,7 +27,7 @@ The relation to vorticity: the vorticity 2-form is the *antisymmetric* part of t
 
 ### 3. Three consequences, one line of algebra each
 
-With $v_{\Phi,t}=ic\gamma$, $v_{\Phi,k}=\gamma v_{\imath}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$ ($\gamma$ the Lorentz factor, $\theta_{\mathrm{rpd}}$ the rapidity, $\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$, $\vec u_{\mathrm b}$ the direction):
+With $v_{\Phi,t}=ic\gamma$, $v_{\Phi,k}=\gamma v_{\imath}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ ($\gamma$ the Lorentz factor, $\theta_{\mathrm{rap}}$ the rapidity, $\vec v=c\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$, $\vec u_{\mathrm b}$ the direction):
 
 - The Lorentz factor does not vary in time: the $(t,t)$ entry gives $\partial\gamma/\partial r'_t=0$ — a rigid flow has a constant time-dilation factor along its own time direction; no element changes its rapidity as it moves.
 - Neither expansion nor shear: the spatial entries give $\partial_{r_{\imath}}(\gamma v_{\imath})=0$ and $\partial_{r_j}(\gamma v_{\imath})+\partial_{r_{\imath}}(\gamma v_j)=0$ — the spatial current density's symmetric gradient is zero, the classical statement that a rigid body's velocity field is an antisymmetric matrix plus a translation, and a rigid rotation is left free.
@@ -39,7 +39,7 @@ With $\gamma$ held constant a flow can be rigid and vortical at once — the cla
 
 ### 5. The check: $0$ against $0.471\,438$
 
-Evaluated with $c=2$, central differences of step $10^{-6}$, at the event $(r'_t,r_x,r_y,r_z)=(0.3,0.5,0.7,1.1)$: uniform translation, $\theta_{\mathrm{rpd}}=0.4$ and $\vec u_{\mathrm b}=\vec e_y$ everywhere, gives a largest entry of $0$, exactly, in double precision; the transverse shear flow $\theta_{\mathrm{rpd}}(r_x)=0.4+0.2\sin(1.3r_x)$ gives a largest entry of $0.471\,438$, attained at the $(r_x,r_y)$ pair, equal to the single derivative $\partial_{r_x}(\gamma v_y)=c\cosh\theta\,\partial_{r_x}\theta$ computed independently, and the $(t,r_x)$ entry carries $c\,\partial_{r_x}\gamma=c\sinh\theta\,\partial_{r_x}\theta=0.225\,583$ at the same event. The entries with $\upsilon_{\mathrm{rnd}}$ along the flow vanish because nothing depends on $r_y$; the entry across the flow does not. The shear flow fails in two families of entries — no-shear and acceleration — and the translation in none, so the condition is not vacuous.
+Evaluated with $c=2$, central differences of step $10^{-6}$, at the event $(r'_t,r_x,r_y,r_z)=(0.3,0.5,0.7,1.1)$: uniform translation, $\theta_{\mathrm{rap}}=0.4$ and $\vec u_{\mathrm b}=\vec e_y$ everywhere, gives a largest entry of $0$, exactly, in double precision; the transverse shear flow $\theta_{\mathrm{rap}}(r_x)=0.4+0.2\sin(1.3r_x)$ gives a largest entry of $0.471\,438$, attained at the $(r_x,r_y)$ pair, equal to the single derivative $\partial_{r_x}(\gamma v_y)=c\cosh\theta\,\partial_{r_x}\theta$ computed independently, and the $(t,r_x)$ entry carries $c\,\partial_{r_x}\gamma=c\sinh\theta\,\partial_{r_x}\theta=0.225\,583$ at the same event. The entries with $\upsilon_{\mathrm{rnd}}$ along the flow vanish because nothing depends on $r_y$; the entry across the flow does not. The shear flow fails in two families of entries — no-shear and acceleration — and the translation in none, so the condition is not vacuous.
 
 ### 6. The pointwise temperature and Tolman's law, quoted
 

@@ -48,17 +48,17 @@ $$
 B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}
 =\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}\neq\tilde U_{\Psi,\mathrm b}.
 $$
-The two words are the left and the right polar decompositions of the same rotor. They share the rotation factor and differ in the boost: the rapidity magnitude is the same, the axis is $\tilde u_{\mathrm r}^{-1}\vec u\,\tilde u_{\mathrm r}$. Only the rotation factor and the Wigner angle are independent of the complete polar decomposition. A **pure boost** of rapidity $\theta_{\mathrm{rpd}}$ along the unit real vector $\vec u$ is
+The two words are the left and the right polar decompositions of the same rotor. They share the rotation factor and differ in the boost: the rapidity magnitude is the same, the axis is $\tilde u_{\mathrm r}^{-1}\vec u\,\tilde u_{\mathrm r}$. Only the rotation factor and the Wigner angle are independent of the complete polar decomposition. A **pure boost** of rapidity $\theta_{\mathrm{rap}}$ along the unit real vector $\vec u$ is
 
 $$
-B(\theta_{\mathrm{rpd}},\vec u) = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\,\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u,
+B(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u,
 \qquad
 B\in\mathbb{B}_{\Psi},
 \qquad
 B = B^{*} ,
 $$
 
-with $B_{\mathrm{right}}(\theta_{\mathrm{rpd}},\vec u)=B(\theta_{\mathrm{rpd}},\vec u)$ the boost factor of the word used here.
+with $B_{\mathrm{right}}(\theta_{\mathrm{rap}},\vec u)=B(\theta_{\mathrm{rap}},\vec u)$ the boost factor of the word used here.
 
 The material coordinate is $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$. Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ its vacuum value. The reduction formula is $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$.
 
@@ -183,29 +183,29 @@ This is the familiar belt or plate trick: a rotation by $2\pi$ of an object atta
 
 ## The Topology of the Boost Manifold
 
-The boosts are the other factor of the polar decomposition, and their manifold is simpler. A pure boost of rapidity $\theta_{\mathrm{rpd}}$ along the unit direction $\vec u$ has the rotor
+The boosts are the other factor of the polar decomposition, and their manifold is simpler. A pure boost of rapidity $\theta_{\mathrm{rap}}$ along the unit direction $\vec u$ has the rotor
 
 $$
-B(\theta_{\mathrm{rpd}},\vec u) = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\,\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u
-= \exp\!\left(\frac{\theta_{\mathrm{rpd}}}{2}\,i\vec u\right),
+B(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u
+= \exp\!\left(\frac{\theta_{\mathrm{rap}}}{2}\,i\vec u\right),
 \qquad
-\theta_{\mathrm{rpd}}\in\mathbb{R},
+\theta_{\mathrm{rap}}\in\mathbb{R},
 \qquad
 \vec u\in S^2 .
 $$
 
-It is Hermitian, $B^{*} = B$, of unit norm, and positive. The pair $(\theta_{\mathrm{rpd}},\vec u)$ is not unique: $\theta_{\mathrm{rpd}} = 0$ is the identity for every direction, and $(\theta_{\mathrm{rpd}},\vec u)$ and $(-\theta_{\mathrm{rpd}},-\vec u)$ describe the same boost. The boost manifold is therefore the space of scalar-free Hermitian generators,
+It is Hermitian, $B^{*} = B$, of unit norm, and positive. The pair $(\theta_{\mathrm{rap}},\vec u)$ is not unique: $\theta_{\mathrm{rap}} = 0$ is the identity for every direction, and $(\theta_{\mathrm{rap}},\vec u)$ and $(-\theta_{\mathrm{rap}},-\vec u)$ describe the same boost. The boost manifold is therefore the space of scalar-free Hermitian generators,
 
 $$
-\mathcal{B} = \left\{\, \tfrac{\theta_{\mathrm{rpd}}}{2}\,i\vec u : \theta_{\mathrm{rpd}}\in\mathbb{R},\ \vec u\in S^2 \,\right\} = i\,\mathbb{R}^3 ,
+\mathcal{B} = \left\{\, \tfrac{\theta_{\mathrm{rap}}}{2}\,i\vec u : \theta_{\mathrm{rap}}\in\mathbb{R},\ \vec u\in S^2 \,\right\} = i\,\mathbb{R}^3 ,
 $$
 
-the image of the exponential map on the three-dimensional space of pure imaginary vectors, and it is **diffeomorphic to $\mathbb{R}^3$** with coordinates $\vec\beta = \theta_{\mathrm{rpd}}\,\vec u$. It is contractible: every loop in $\mathcal{B}$ shrinks to a point, and there is no nontrivial topology to be found. Consequently the homotopy type of the group is that of its compact factor, $SO^{+}(1,3)\simeq SO(3)\times\mathbb{R}^3\simeq SO(3)$ and $SL(2,\mathbb{C})\simeq SU(2)\times\mathbb{R}^3\simeq SU(2)$.
+the image of the exponential map on the three-dimensional space of pure imaginary vectors, and it is **diffeomorphic to $\mathbb{R}^3$** with coordinates $\vec\beta = \theta_{\mathrm{rap}}\,\vec u$. It is contractible: every loop in $\mathcal{B}$ shrinks to a point, and there is no nontrivial topology to be found. Consequently the homotopy type of the group is that of its compact factor, $SO^{+}(1,3)\simeq SO(3)\times\mathbb{R}^3\simeq SO(3)$ and $SL(2,\mathbb{C})\simeq SU(2)\times\mathbb{R}^3\simeq SU(2)$.
 
-The exponential parametrization is global and injective from $\mathbb{R}^3$ onto the boosts, because for a pure imaginary vector $\vec w = i\theta_{\mathrm{rpd}}\vec u$ the exponential is the closed form above, and
+The exponential parametrization is global and injective from $\mathbb{R}^3$ onto the boosts, because for a pure imaginary vector $\vec w = i\theta_{\mathrm{rap}}\vec u$ the exponential is the closed form above, and
 
 $$
-B(\theta_{\mathrm{rpd}},\vec u)\,B(\xi,\vec u) = B(\theta_{\mathrm{rpd}}+\xi,\vec u)
+B(\theta_{\mathrm{rap}},\vec u)\,B(\xi,\vec u) = B(\theta_{\mathrm{rap}}+\xi,\vec u)
 $$
 
 for collinear directions; the rapidity is the additive coordinate on each line. The boosts therefore form a **symmetric space**
@@ -241,22 +241,22 @@ and its third homotopy group is $\pi_3(S^3) = \mathbb{Z}$, carried by the compac
 Boosts do not form a group. The product of two boost rotors is a unit-norm rotor, hence by the right polar decomposition a rotation times a boost,
 
 $$
-B(\theta_{\mathrm{rpd},1},\vec u_x)\,B(\theta_{\mathrm{rpd},2},\vec u_y) = \tilde u_{\mathrm r}(\theta_{\mathrm{wgn}},\vec u_{\mathrm r2})\,B_{\mathrm{right}}(\theta_{\mathrm{rpd},\mathrm{eff}},\vec u_{\mathrm{eff}}),
+B(\theta_{\mathrm{rap},1},\vec u_x)\,B(\theta_{\mathrm{rap},2},\vec u_y) = \tilde u_{\mathrm r}(\theta_{\mathrm{wgn}},\vec u_{\mathrm r2})\,B_{\mathrm{right}}(\theta_{\mathrm{rap},\mathrm{eff}},\vec u_{\mathrm{eff}}),
 $$
 
 where $\tilde u_{\mathrm r}$ is the rotation factor and $B_{\mathrm{right}}$ is the right polar boost, the rotation-conjugate of the corpus boost $\tilde U_{\Psi,\mathrm b}$; the angle $\theta_{\mathrm{wgn}}$ is the same in either word. The rotation factor is present whenever the two boost directions are not collinear. This rotation is the **Thomas–Wigner rotation**; it is the group-theoretic statement that the boost manifold is not a subgroup, and it is the physical face of the fact recorded above, that the topology and the non-closure both come from the rotation directions.
 
-For two boosts of equal rapidity $\theta_{\mathrm{rpd}}$ whose directions make an angle $\theta$, the Wigner rotation axis is the normal to the plane of the two directions and the Wigner angle $\theta_{\mathrm{wgn}}$ is given by
+For two boosts of equal rapidity $\theta_{\mathrm{rap}}$ whose directions make an angle $\theta$, the Wigner rotation axis is the normal to the plane of the two directions and the Wigner angle $\theta_{\mathrm{wgn}}$ is given by
 
 $$
 \boxed{\;
-\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2\dfrac{\theta_{\mathrm{rpd}}}{2}\,\sin\theta}
-{\cosh^2\dfrac{\theta_{\mathrm{rpd}}}{2} + \sinh^2\dfrac{\theta_{\mathrm{rpd}}}{2}\,\cos\theta} \;}
+\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2\dfrac{\theta_{\mathrm{rap}}}{2}\,\sin\theta}
+{\cosh^2\dfrac{\theta_{\mathrm{rap}}}{2} + \sinh^2\dfrac{\theta_{\mathrm{rap}}}{2}\,\cos\theta} \;}
 $$
 
 This is the equal-rapidity form of the standard composition law; the general case of unequal rapidities is obtained by the same polar decomposition with two different rapidities.
 
-**Derivation.** Take the first boost along $\vec e_z$ and the second along $\vec u_2 = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$, so that the plane is spanned by $\vec e_x$ and $\vec e_z$ and the normal is $\vec e_y$. Writing $c = \cosh(\theta_{\mathrm{rpd}}/2)$, $s = \sinh(\theta_{\mathrm{rpd}}/2)$, the product has the expansion
+**Derivation.** Take the first boost along $\vec e_z$ and the second along $\vec u_2 = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$, so that the plane is spanned by $\vec e_x$ and $\vec e_z$ and the normal is $\vec e_y$. Writing $c = \cosh(\theta_{\mathrm{rap}}/2)$, $s = \sinh(\theta_{\mathrm{rap}}/2)$, the product has the expansion
 
 $$
 B_1B_2 = \left(c + is\,\vec e_z\right)\left(c + is\left(\sin\theta\,\vec e_x + \cos\theta\,\vec e_z\right)\right).
@@ -271,37 +271,37 @@ B_1B_2 = \left(c^2 + s^2\cos\theta\right)
 + i\,sc\left(1+\cos\theta\right)\vec e_z .
 $$
 
-The rotation part of this product is a rotation about $\vec e_y$, the normal to the plane, so write $\tilde u_{\mathrm r} = \cos\frac{\theta_{\mathrm{wgn}}}{2} + \sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r2}$ with $\vec u_{\mathrm r2} = \pm \vec e_y$. The configuration is symmetric under the reflection that fixes the $\vec e_x$–$\vec e_z$ plane and reverses $\vec e_y$, so the right polar boost carries no $\vec e_y$ component and $\tilde u_{\mathrm r}$ lies along $e_t$ and $\vec e_y$; the numerical polar decomposition below confirms both. Writing $B_{\mathrm{eff}} = B_{\mathrm{right}}(\theta_{\mathrm{rpd},\mathrm{eff}},\vec u_{\mathrm{eff}}) = \cosh\frac{\theta_{\mathrm{rpd},\mathrm{eff}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd},\mathrm{eff}}}{2}\vec u_{\mathrm{eff}}$ with $\vec u_{\mathrm{eff}}$ in the $\vec e_x$–$\vec e_z$ plane, and writing $M_{\imath}$ for the coefficient of $\vec e_{\imath}$ in a biquaternion $M$, the scalar and $\vec e_y$ components of $L = \tilde u_{\mathrm r} B_{\mathrm{eff}}$ are therefore
+The rotation part of this product is a rotation about $\vec e_y$, the normal to the plane, so write $\tilde u_{\mathrm r} = \cos\frac{\theta_{\mathrm{wgn}}}{2} + \sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r2}$ with $\vec u_{\mathrm r2} = \pm \vec e_y$. The configuration is symmetric under the reflection that fixes the $\vec e_x$–$\vec e_z$ plane and reverses $\vec e_y$, so the right polar boost carries no $\vec e_y$ component and $\tilde u_{\mathrm r}$ lies along $e_t$ and $\vec e_y$; the numerical polar decomposition below confirms both. Writing $B_{\mathrm{eff}} = B_{\mathrm{right}}(\theta_{\mathrm{rap},\mathrm{eff}},\vec u_{\mathrm{eff}}) = \cosh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2} + i\sinh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2}\vec u_{\mathrm{eff}}$ with $\vec u_{\mathrm{eff}}$ in the $\vec e_x$–$\vec e_z$ plane, and writing $M_{\imath}$ for the coefficient of $\vec e_{\imath}$ in a biquaternion $M$, the scalar and $\vec e_y$ components of $L = \tilde u_{\mathrm r} B_{\mathrm{eff}}$ are therefore
 
 $$
-\mathrm{Sc}(L) = \cos\frac{\theta_{\mathrm{wgn}}}{2}\,\cosh\frac{\theta_{\mathrm{rpd},\mathrm{eff}}}{2},
+\mathrm{Sc}(L) = \cos\frac{\theta_{\mathrm{wgn}}}{2}\,\cosh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2},
 \qquad
-L_2 = \cosh\frac{\theta_{\mathrm{rpd},\mathrm{eff}}}{2}\,(\tilde u_{\mathrm r})_2 ,
+L_2 = \cosh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2}\,(\tilde u_{\mathrm r})_2 ,
 $$
 
-because the vector parts of $\tilde u_{\mathrm r}$ (along $\vec e_y$) and of $B_{\mathrm{eff}}$ (in the $\vec e_x$–$\vec e_z$ plane) are orthogonal, and because the product of $\vec e_y$ with the $\vec e_x$–$\vec e_z$ part of $B_{\mathrm{eff}}$ lies in the $\vec e_x$–$\vec e_z$ plane. Comparing with the expansion above, whose scalar part is $c^2+s^2\cos\theta$ and whose $\vec e_y$ coefficient is $-s^2\sin\theta$, the common factor $\cosh\frac{\theta_{\mathrm{rpd},\mathrm{eff}}}{2}$ cancels in the ratio and
+because the vector parts of $\tilde u_{\mathrm r}$ (along $\vec e_y$) and of $B_{\mathrm{eff}}$ (in the $\vec e_x$–$\vec e_z$ plane) are orthogonal, and because the product of $\vec e_y$ with the $\vec e_x$–$\vec e_z$ part of $B_{\mathrm{eff}}$ lies in the $\vec e_x$–$\vec e_z$ plane. Comparing with the expansion above, whose scalar part is $c^2+s^2\cos\theta$ and whose $\vec e_y$ coefficient is $-s^2\sin\theta$, the common factor $\cosh\frac{\theta_{\mathrm{rap},\mathrm{eff}}}{2}$ cancels in the ratio and
 
 $$
 \tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{s^2\sin\theta}{c^2 + s^2\cos\theta},
 $$
 
-which is the displayed formula in terms of $c = \cosh(\theta_{\mathrm{rpd}}/2)$ and $s = \sinh(\theta_{\mathrm{rpd}}/2)$. The verification below confirms it numerically.
+which is the displayed formula in terms of $c = \cosh(\theta_{\mathrm{rap}}/2)$ and $s = \sinh(\theta_{\mathrm{rap}}/2)$. The verification below confirms it numerically.
 
-**Limits.** The formula has two instructive limits. For small rapidity, $\sinh(\theta_{\mathrm{rpd}}/2)\approx\theta_{\mathrm{rpd}}/2$ and $\cosh(\theta_{\mathrm{rpd}}/2)\approx1$, so
+**Limits.** The formula has two instructive limits. For small rapidity, $\sinh(\theta_{\mathrm{rap}}/2)\approx\theta_{\mathrm{rap}}/2$ and $\cosh(\theta_{\mathrm{rap}}/2)\approx1$, so
 
 $$
-\theta_{\mathrm{wgn}}\approx\frac{(\theta_{\mathrm{rpd}})^{2}}{2}\sin\theta
-\qquad(\theta_{\mathrm{rpd}}\ll1),
+\theta_{\mathrm{wgn}}\approx\frac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\theta
+\qquad(\theta_{\mathrm{rap}}\ll1),
 $$
 
-a purely relativistic effect: it vanishes as $v^{2}$. For large rapidity, $\sinh(\theta_{\mathrm{rpd}}/2)\approx\cosh(\theta_{\mathrm{rpd}}/2)\approx \exp(\theta_{\mathrm{rpd}}/2)/2$, so the ratio tends to $\sin\theta/(1+\cos\theta) = \tan(\theta/2)$ and
+a purely relativistic effect: it vanishes as $v^{2}$. For large rapidity, $\sinh(\theta_{\mathrm{rap}}/2)\approx\cosh(\theta_{\mathrm{rap}}/2)\approx \exp(\theta_{\mathrm{rap}}/2)/2$, so the ratio tends to $\sin\theta/(1+\cos\theta) = \tan(\theta/2)$ and
 
 $$
 \theta_{\mathrm{wgn}}\ \longrightarrow\ \theta
-\qquad(\theta_{\mathrm{rpd}}\to\infty),
+\qquad(\theta_{\mathrm{rap}}\to\infty),
 $$
 
-the Wigner angle saturating at the angle between the two boost directions. The verification confirmed both limits: at $\theta_{\mathrm{rpd}} = 20$ and $\theta = 1.0$ the formula gave $\theta_{\mathrm{wgn}} = 0.9999999955$, and at $\theta_{\mathrm{rpd}} = 0.001$ it gave $\theta_{\mathrm{wgn}} = 4.2\times10^{-7}$.
+the Wigner angle saturating at the angle between the two boost directions. The verification confirmed both limits: at $\theta_{\mathrm{rap}} = 20$ and $\theta = 1.0$ the formula gave $\theta_{\mathrm{wgn}} = 0.9999999955$, and at $\theta_{\mathrm{rap}} = 0.001$ it gave $\theta_{\mathrm{wgn}} = 4.2\times10^{-7}$.
 
 The interpretation of the limit is worth stating, because it is purely kinematic and non-quantum. A single boost is a boost; two boosts in different directions are a boost accompanied by a rotation whose angle grows with the rapidity from zero and saturates at the angle between the directions. The composition of frame transformations is therefore path-dependent in the boost directions, and the rotation that closes the gap is the holonomy of the boost manifold. It lies in the same compact subgroup that generates the nontrivial loop of the previous sections, now read as the obstruction to boosts forming a subgroup.
 
@@ -319,7 +319,7 @@ It is worth being precise about what is *not* claimed here. The sign that a roto
 
 ## What the Algebra Supplies and What Is Standard
 
-**Supplied by the algebra.** The explicit rotor parametrization of the cover, and therefore the concrete loop $R(\theta_{\mathrm{axr}}) = \cos(\theta_{\mathrm{axr}}/2)+\sin(\theta_{\mathrm{axr}}/2)\vec u_{\mathrm r}$ with $R(2\pi) = -e_t$; the identification of the two sheets with the sign $\pm e_t$; the boost rotor $\tilde U_{\Psi,\mathrm b} = \exp(\tfrac{\theta_{\mathrm{rpd}}}{2}i\vec u)$ and the global exponential parametrization of the boost manifold by $\mathbb{R}^3$; and the derivation of the Wigner angle and its limits directly from the quaternion product and the polar decomposition.
+**Supplied by the algebra.** The explicit rotor parametrization of the cover, and therefore the concrete loop $R(\theta_{\mathrm{axr}}) = \cos(\theta_{\mathrm{axr}}/2)+\sin(\theta_{\mathrm{axr}}/2)\vec u_{\mathrm r}$ with $R(2\pi) = -e_t$; the identification of the two sheets with the sign $\pm e_t$; the boost rotor $\tilde U_{\Psi,\mathrm b} = \exp(\tfrac{\theta_{\mathrm{rap}}}{2}i\vec u)$ and the global exponential parametrization of the boost manifold by $\mathbb{R}^3$; and the derivation of the Wigner angle and its limits directly from the quaternion product and the polar decomposition.
 
 **Standard topology transcribed.** The polar decomposition of $GL_2(\mathbb{C})$, the diffeomorphism $SL(2,\mathbb{C})\cong SU(2)\times\mathbb{R}^3$, the deformation retraction, the fibration $SO(3)\to SO^+(1,3)\to\mathbb{H}^3$, and the homotopy groups $\pi_1(SO(3)) = \mathbb{Z}/2$, $\pi_3(S^3) = \mathbb{Z}$ are standard Lie-group topology. The Thomas–Wigner rotation and its angle are standard relativistic kinematics. The algebra reproduces and unifies them; it does not replace them.
 
@@ -366,19 +366,19 @@ The generator is the rotation rotor $R(\theta_{\mathrm{axr}}) = \cos(\theta_{\ma
 The boost manifold is
 
 $$
-\mathcal{B} = \left\{\,B(\theta_{\mathrm{rpd}},\vec u) = \cosh\tfrac{\theta_{\mathrm{rpd}}}{2} + i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u\,\right\}
+\mathcal{B} = \left\{\,B(\theta_{\mathrm{rap}},\vec u) = \cosh\tfrac{\theta_{\mathrm{rap}}}{2} + i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u\,\right\}
 \cong\mathbb{R}^3\cong\mathbb{H}^3\cong SL(2,\mathbb{C})/SU(2),
 $$
 
 contractible and carrying none of the topology; the decomposition of the group into rotations and boosts is the fibration $SO(3)\to SO^+(1,3)\to\mathbb{H}^3$, whose contractible base leaves the entire $\mathbb{Z}/2$ in the rotation fiber. Boosts do not form a subgroup: for two equal-rapidity boosts separated by $\theta$,
 
 $$
-B_1B_2 = \tilde u_{\mathrm r}(\theta_{\mathrm{wgn}},\vec u_{\mathrm r2})\,B_{\mathrm{right}}(\theta_{\mathrm{rpd},\mathrm{eff}},\vec u_{\mathrm{eff}}),
+B_1B_2 = \tilde u_{\mathrm r}(\theta_{\mathrm{wgn}},\vec u_{\mathrm r2})\,B_{\mathrm{right}}(\theta_{\mathrm{rap},\mathrm{eff}},\vec u_{\mathrm{eff}}),
 \qquad
-\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2\tfrac{\theta_{\mathrm{rpd}}}{2}\sin\theta}{\cosh^2\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh^2\tfrac{\theta_{\mathrm{rpd}}}{2}\cos\theta},
+\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2\tfrac{\theta_{\mathrm{rap}}}{2}\sin\theta}{\cosh^2\tfrac{\theta_{\mathrm{rap}}}{2}+\sinh^2\tfrac{\theta_{\mathrm{rap}}}{2}\cos\theta},
 $$
 
-with $\theta_{\mathrm{wgn}}\approx\tfrac{(\theta_{\mathrm{rpd}})^{2}}{2}\sin\theta$ for small rapidity and $\theta_{\mathrm{wgn}}\to\theta$ as $\theta_{\mathrm{rpd}}\to\infty$. The two-sheeted cover and the Wigner rotation are the same compact structure seen from the topological and the compositional side.
+with $\theta_{\mathrm{wgn}}\approx\tfrac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\theta$ for small rapidity and $\theta_{\mathrm{wgn}}\to\theta$ as $\theta_{\mathrm{rap}}\to\infty$. The two-sheeted cover and the Wigner rotation are the same compact structure seen from the topological and the compositional side.
 
 ## Summary of Notation
 
@@ -393,12 +393,12 @@ with $\theta_{\mathrm{wgn}}\approx\tfrac{(\theta_{\mathrm{rpd}})^{2}}{2}\sin\the
 | $\ker\pi = \{\pm e_t\}$, $\pi_1(SO^+(1,3))=\mathbb{Z}/2$ | Two-sheeted universal cover |
 | $SL(2,\mathbb{C}) = \{\tilde U_{\mathrm{lor}}:\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=e_t\}\cong SU(2)\times\mathbb{R}^3$ | Covering group manifold |
 | $R(\theta_{\mathrm{axr}}) = \cos\frac{\theta_{\mathrm{axr}}}{2} + \sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | Rotation rotor; $R(2\pi)=-e_t$, $R(4\pi)=e_t$ |
-| $B_{\mathrm{right}}(\theta_{\mathrm{rpd}},\vec u) = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ | Right polar boost, $B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}=\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ |
-| $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}},\vec u) = \sqrt{\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{*}}$ | Left polar boost of the corpus word $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\tilde U_{\Psi,\mathrm b}\neq B_{\mathrm{right}}$ |
+| $B_{\mathrm{right}}(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ | Right polar boost, $B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}=\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ |
+| $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u) = \sqrt{\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{*}}$ | Left polar boost of the corpus word $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\tilde U_{\Psi,\mathrm b}\neq B_{\mathrm{right}}$ |
 | $\mathcal{B}\cong\mathbb{R}^3\cong\mathbb{H}^3\cong SL(2,\mathbb{C})/SU(2)$ | Boost manifold (hyperbolic three-space), contractible |
 | $SO(3)\to SO^+(1,3)\to\mathbb{H}^3$ | Fibration; topology carried by the rotation fiber |
-| $\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2(\theta_{\mathrm{rpd}}/2)\sin\theta}{\cosh^2(\theta_{\mathrm{rpd}}/2)+\sinh^2(\theta_{\mathrm{rpd}}/2)\cos\theta}$ | Wigner angle for two equal-rapidity boosts |
-| $\theta_{\mathrm{wgn}}\to\frac{(\theta_{\mathrm{rpd}})^{2}}{2}\sin\theta$ ($\theta_{\mathrm{rpd}}\ll1$), $\theta_{\mathrm{wgn}}\to\theta$ ($\theta_{\mathrm{rpd}}\to\infty$) | Small- and large-rapidity limits |
+| $\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2(\theta_{\mathrm{rap}}/2)\sin\theta}{\cosh^2(\theta_{\mathrm{rap}}/2)+\sinh^2(\theta_{\mathrm{rap}}/2)\cos\theta}$ | Wigner angle for two equal-rapidity boosts |
+| $\theta_{\mathrm{wgn}}\to\frac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\theta$ ($\theta_{\mathrm{rap}}\ll1$), $\theta_{\mathrm{wgn}}\to\theta$ ($\theta_{\mathrm{rap}}\to\infty$) | Small- and large-rapidity limits |
 | $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
 
 ## Further Reading

@@ -235,7 +235,7 @@ $$
 \beta = \frac{\beta_1+\beta_2}{1+\beta_1\beta_2},
 $$
 
-the standard relativistic addition formula; as a check, $k(0.5)k(0.6) = 3.4641016\ldots = k(0.8461538\ldots)$, and $0.8461538\ldots = (0.5+0.6)/(1+0.5\cdot0.6)$ is the composed velocity computed in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*. In rapidities the multiplication of $k$-factors is the addition of rapidities, since $k = \exp(\theta_{\mathrm{rpd}})$; the exchange of signals composes the same abelian group as the boosts. There is no value of $\beta_1,\beta_2$ with $|\beta_i| < 1$ for which the composed speed reaches $1$, which is the exchange form of the barrier of the companion article.
+the standard relativistic addition formula; as a check, $k(0.5)k(0.6) = 3.4641016\ldots = k(0.8461538\ldots)$, and $0.8461538\ldots = (0.5+0.6)/(1+0.5\cdot0.6)$ is the composed velocity computed in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*. In rapidities the multiplication of $k$-factors is the addition of rapidities, since $k = \exp(\theta_{\mathrm{rap}})$; the exchange of signals composes the same abelian group as the boosts. There is no value of $\beta_1,\beta_2$ with $|\beta_i| < 1$ for which the composed speed reaches $1$, which is the exchange form of the barrier of the companion article.
 
 The k-factor is a Lorentz scalar in the following limited sense: it is the ratio of two proper-time intervals and is therefore independent of any coordinate system, though it depends on the pair of observers. It is the invariant content of the exchange, the coordinate-free datum that the two observers can agree on without synchronising their clocks.
 
@@ -246,9 +246,9 @@ The k-factor is a Lorentz scalar in the following limited sense: it is the ratio
 Let frame $S_2$ move with velocity $\vec v_b = v_b\,\vec u_x$ relative to frame $S$, and let each frame synchronise its clocks by the Einstein rule. The transformation from the coordinates of $S_2$ to those of $S$ is the rotor conjugation with the boost biquaternion
 
 $$
-\tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_x,
+\tilde U = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_x,
 \qquad
-\tanh\theta_{\mathrm{rpd}} = v_b,
+\tanh\theta_{\mathrm{rap}} = v_b,
 $$
 
 of the companion article *The Lorentz Transformation as a Biquaternionic Rotation*. For a displacement $\tilde{A}_{\Phi} = i a\,e_t + \vec A$ of $\mathbb{B}_{\Phi}$, with $a = \delta r'_t$ and $\vec A = \delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, the scalar component transforms by the component action verified in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*:
@@ -259,7 +259,7 @@ a = \gamma\left(a_2 + \beta A_{2,\parallel}\right),
 A_{2,\parallel} = \vec u_x\cdot\vec A_2,
 $$
 
-the inverse of the relations $a_2 = \gamma(a-\beta A_\parallel)$, $A_{2,\parallel} = \gamma(A_\parallel-\beta a)$. The sign is the direction convention of the parent articles: the rotor with vector part $+\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ carries $S$ to the frame moving with $+\vec v_b$, and the inverse relation above carries $S_2$ back to $S$.
+the inverse of the relations $a_2 = \gamma(a-\beta A_\parallel)$, $A_{2,\parallel} = \gamma(A_\parallel-\beta a)$. The sign is the direction convention of the parent articles: the rotor with vector part $+\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ carries $S$ to the frame moving with $+\vec v_b$, and the inverse relation above carries $S_2$ back to $S$.
 
 Now apply this to two events that are simultaneous in $S_2$ and separated along the boost direction by $\delta x_2$. Then $a_2 = \delta r'_{t,2} = 0$ and $A_{2,\parallel} = \delta x_2$, so
 
@@ -381,7 +381,7 @@ The exchange of information and the synchronisation of clocks are built from the
 | $\tau$, $\delta\tau$ | Proper time |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ | Clock four-velocity |
 | $\beta = v_b$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
-| $\tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost rotor, $\tanh\theta_{\mathrm{rpd}}=\beta$ |
+| $\tilde U = \cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor, $\tanh\theta_{\mathrm{rap}}=\beta$ |
 | $r'_{t,1},r'_{t,2},r'_{t,3}$ | Emission, reflection and reception times of the radar round trip |
 | $\varepsilon$ | Reichenbach synchronisation parameter, $r'_{t,2}=r'_{t,1}+\varepsilon(r'_{t,3}-r'_{t,1})$ |
 | $k = \sqrt{(1+\beta)/(1-\beta)}$ | Bondi k-factor |

@@ -15,14 +15,14 @@ The article uses the group theory of *The Wigner Angle of Two Boosts: Closed For
 
 ## A Boost Is Not a Channel
 
-**The doubled scalar part is the test.** A state of the informational sector is $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ with $\vec s_\Psi$ real and $\lvert\vec s_\Psi\rvert<1$, and its doubled scalar part is one. Under a congruence by a boost of rapidity $\theta_{\mathrm{rpd}}$ whose axis makes the projection $s_\parallel$ with $\vec s_\Psi$,
+**The doubled scalar part is the test.** A state of the informational sector is $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ with $\vec s_\Psi$ real and $\lvert\vec s_\Psi\rvert<1$, and its doubled scalar part is one. Under a congruence by a boost of rapidity $\theta_{\mathrm{rap}}$ whose axis makes the projection $s_\parallel$ with $\vec s_\Psi$,
 
 $$
 2\,\mathrm{Sc}\left(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi\right)
-=\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}} .
+=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}} .
 $$
 
-This is one only at $\theta_{\mathrm{rpd}}=0$. Every other boost moves the state off the slice, and a map that does not preserve the slice is not a map of the state space at all: its linear form is not trace-preserving, and the image is not a state.
+This is one only at $\theta_{\mathrm{rap}}=0$. Every other boost moves the state off the slice, and a map that does not preserve the slice is not a map of the state space at all: its linear form is not trace-preserving, and the image is not a state.
 
 The reading of that failure is not that boosts are unphysical. A boost is a change of frame, and a change of frame is not something an experimenter does to a system. The failure says exactly that: the group of frame changes contains elements that are not operations, and a boost is one of them. The informational sector is what tells the two apart.
 
@@ -81,7 +81,7 @@ The product of two boosts is a boost times a gyration. The boost is a congruence
 | $\vec s_\Psi$, $\lvert\vec s_\Psi\rvert<1$ | the Bloch vector and the radius |
 | $\operatorname{gyr}[\vec u,\vec v]$ | the gyration matrix of the pair of velocities |
 | $2\,\mathrm{Sc}$ | the doubled scalar part, the test of the slice |
-| $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{wgn}}$ | the rapidity of a boost and the angle of a gyration |
+| $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{wgn}}$ | the rapidity of a boost and the angle of a gyration |
 
 ## Further Reading
 

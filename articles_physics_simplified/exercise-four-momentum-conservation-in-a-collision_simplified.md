@@ -66,10 +66,10 @@ Only $s$ is a mass. The construction $\langle\tilde P_\Phi\rangle_{\natural}=-M^
 Treating the total $\tilde P_\Phi=\tilde P_{\Phi,1}+\tilde P_{\Phi,2}$ as one body of mass $M_{\rm tot}=W$, with $\tilde P_\Phi\tilde P_\Phi^{\natural}=-W^{2}$, the parent's four-velocity-to-rotor relation gives
 
 $$
-\tilde U_{\rm CM}=\sqrt{-\frac{i}{W}\tilde P_\Phi^{\natural}}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V,\qquad \tilde U_{\rm CM}\tilde U_{\rm CM}^{\natural}=e_t ,
+\tilde U_{\rm CM}=\sqrt{-\frac{i}{W}\tilde P_\Phi^{\natural}}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_V,\qquad \tilde U_{\rm CM}\tilde U_{\rm CM}^{\natural}=e_t ,
 $$
 
-a Hermitian element of $\mathbb{B}_\Psi$ with $\tanh\theta_{\mathrm{rpd}}=V$ the COM rapidity, and direct substitution gives
+a Hermitian element of $\mathbb{B}_\Psi$ with $\tanh\theta_{\mathrm{rap}}=V$ the COM rapidity, and direct substitution gives
 
 $$
 \tilde U_{\rm CM}\tilde P_\Phi\tilde U_{\rm CM}^{*}=iM_{\rm tot}\,e_t=iWe_t :

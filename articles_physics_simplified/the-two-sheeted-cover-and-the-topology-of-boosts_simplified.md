@@ -23,7 +23,7 @@ The half-angle dependence is the whole phenomenon. The path $\theta_{\mathrm{axr
 
 ### 3. The boosts are contractible and carry no topology
 
-A pure boost is $B(\theta_{\mathrm{rpd}},\vec u)=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u=\exp(\tfrac{\theta_{\mathrm{rpd}}}{2}i\vec u)$ with $\theta_{\mathrm{rpd}}\in\mathbb{R}$, $\vec u\in S^{2}$ — Hermitian, of unit norm, positive. The pair is not unique ($\theta_{\mathrm{rpd}}=0$ is the identity for every direction, and $(\theta_{\mathrm{rpd}},\vec u)$ with $(-\theta_{\mathrm{rpd}},-\vec u)$ is the same boost), so the boost manifold is $\mathcal{B}=\{(\theta_{\mathrm{rpd}}/2)i\vec u\}=i\mathbb{R}^{3}$, diffeomorphic to $\mathbb{R}^{3}$ with coordinates $\vec\beta=\theta_{\mathrm{rpd}}\vec u$, and contractible: every loop in $\mathcal{B}$ shrinks to a point. The parametrisation is global and injective, and $B(\theta_{\mathrm{rpd}},\vec u)B(\xi,\vec u)=B(\theta_{\mathrm{rpd}}+\xi,\vec u)$ for collinear directions, the rapidity being the additive coordinate on each line. So the boosts form the symmetric space
+A pure boost is $B(\theta_{\mathrm{rap}},\vec u)=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u=\exp(\tfrac{\theta_{\mathrm{rap}}}{2}i\vec u)$ with $\theta_{\mathrm{rap}}\in\mathbb{R}$, $\vec u\in S^{2}$ — Hermitian, of unit norm, positive. The pair is not unique ($\theta_{\mathrm{rap}}=0$ is the identity for every direction, and $(\theta_{\mathrm{rap}},\vec u)$ with $(-\theta_{\mathrm{rap}},-\vec u)$ is the same boost), so the boost manifold is $\mathcal{B}=\{(\theta_{\mathrm{rap}}/2)i\vec u\}=i\mathbb{R}^{3}$, diffeomorphic to $\mathbb{R}^{3}$ with coordinates $\vec\beta=\theta_{\mathrm{rap}}\vec u$, and contractible: every loop in $\mathcal{B}$ shrinks to a point. The parametrisation is global and injective, and $B(\theta_{\mathrm{rap}},\vec u)B(\xi,\vec u)=B(\theta_{\mathrm{rap}}+\xi,\vec u)$ for collinear directions, the rapidity being the additive coordinate on each line. So the boosts form the symmetric space
 
 $$
 \mathcal{B}\cong SL(2,\mathbb{C})/SU(2)\cong\mathbb{H}^{3},
@@ -44,16 +44,16 @@ The non-compact boost directions contribute nothing; the entire $\mathbb{Z}/2$ i
 Boosts do not form a group: the product of two boost rotors is a unit-norm rotor, hence by the polar decomposition a rotation times a boost,
 
 $$
-B(\theta_{\mathrm{rpd},1},\vec u_x)B(\theta_{\mathrm{rpd},2},\vec u_y)=\tilde u_{\mathrm r}(\theta_{\mathrm{wgn}},\vec u_{\mathrm r2})B_{\mathrm{right}}(\theta_{\mathrm{rpd},\mathrm{eff}},\vec u_{\mathrm{eff}}),
+B(\theta_{\mathrm{rap},1},\vec u_x)B(\theta_{\mathrm{rap},2},\vec u_y)=\tilde u_{\mathrm r}(\theta_{\mathrm{wgn}},\vec u_{\mathrm r2})B_{\mathrm{right}}(\theta_{\mathrm{rap},\mathrm{eff}},\vec u_{\mathrm{eff}}),
 $$
 
-the rotation factor present whenever the two directions are not collinear. For two boosts of equal rapidity $\theta_{\mathrm{rpd}}$ whose directions make an angle $\theta$, the axis is the normal to their plane and
+the rotation factor present whenever the two directions are not collinear. For two boosts of equal rapidity $\theta_{\mathrm{rap}}$ whose directions make an angle $\theta$, the axis is the normal to their plane and
 
 $$
-\tan\frac{\theta_{\mathrm{wgn}}}{2}=\frac{\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\sin\theta}{\cosh^{2}\frac{\theta_{\mathrm{rpd}}}{2}+\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\cos\theta},
+\tan\frac{\theta_{\mathrm{wgn}}}{2}=\frac{\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\sin\theta}{\cosh^{2}\frac{\theta_{\mathrm{rap}}}{2}+\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\cos\theta},
 $$
 
-the unequal case following from the same polar decomposition with two rapidities. Two limits: for small rapidity $\theta_{\mathrm{wgn}}\approx\tfrac{(\theta_{\mathrm{rpd}})^{2}}{2}\sin\theta$, a purely relativistic effect vanishing as $v^{2}$; for large rapidity the ratio tends to $\tan(\theta/2)$ and $\theta_{\mathrm{wgn}}\to\theta$, saturating at the angle between the two boost directions. Verified: at $\theta_{\mathrm{rpd}}=20$ and $\theta=1.0$ the formula gives $\theta_{\mathrm{wgn}}=0.9999999955$, and at $\theta_{\mathrm{rpd}}=0.001$ it gives $\theta_{\mathrm{wgn}}=4.2\times10^{-7}$.
+the unequal case following from the same polar decomposition with two rapidities. Two limits: for small rapidity $\theta_{\mathrm{wgn}}\approx\tfrac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\theta$, a purely relativistic effect vanishing as $v^{2}$; for large rapidity the ratio tends to $\tan(\theta/2)$ and $\theta_{\mathrm{wgn}}\to\theta$, saturating at the angle between the two boost directions. Verified: at $\theta_{\mathrm{rap}}=20$ and $\theta=1.0$ the formula gives $\theta_{\mathrm{wgn}}=0.9999999955$, and at $\theta_{\mathrm{rap}}=0.001$ it gives $\theta_{\mathrm{wgn}}=4.2\times10^{-7}$.
 
 The reading is purely kinematic and non-quantum: a single boost is a boost; two boosts in different directions are a boost accompanied by a rotation whose angle grows with the rapidity from zero and saturates at the angle between the directions; the composition of frame transformations is therefore path-dependent in the boost directions, and the rotation that closes the gap is the holonomy of the boost manifold — lying in the same compact subgroup that generates the nontrivial loop, now read as the obstruction to the boosts forming a subgroup.
 
@@ -68,7 +68,7 @@ The reading is purely kinematic and non-quantum: a single boost is a boost; two 
 1. The conjugation map is a two-sheeted covering of the restricted Lorentz group by the simply connected $SL(2,\mathbb{C})$, with kernel $\{\pm e_t\}$ and fundamental group $\mathbb{Z}/2\mathbb{Z}$.
 2. The nontrivial loop is a rotation by $2\pi$, where $R(2\pi)=-e_t$ while $R(4\pi)=e_t$, so the generator is traversed twice to become contractible — the belt trick read as the continuous choice of rotor.
 3. The boosts form a manifold diffeomorphic to $\mathbb{R}^{3}$, indeed hyperbolic three-space $SL(2,\mathbb{C})/SU(2)$, contractible, so the fibration transfers the whole topology to the compact fibre and no boost path carries the nontrivial class.
-4. Two non-collinear boosts compose to a boost times a Thomas–Wigner rotation of angle $\tan(\theta_{\mathrm{wgn}}/2)=\sinh^{2}\tfrac{\theta_{\mathrm{rpd}}}{2}\sin\theta/(\cosh^{2}\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh^{2}\tfrac{\theta_{\mathrm{rpd}}}{2}\cos\theta)$, growing as $\tfrac{\theta_{\mathrm{rpd}}^{2}}{2}\sin\theta$ at small rapidity and saturating at $\theta$, the holonomy of the boost manifold.
+4. Two non-collinear boosts compose to a boost times a Thomas–Wigner rotation of angle $\tan(\theta_{\mathrm{wgn}}/2)=\sinh^{2}\tfrac{\theta_{\mathrm{rap}}}{2}\sin\theta/(\cosh^{2}\tfrac{\theta_{\mathrm{rap}}}{2}+\sinh^{2}\tfrac{\theta_{\mathrm{rap}}}{2}\cos\theta)$, growing as $\tfrac{\theta_{\mathrm{rap}}^{2}}{2}\sin\theta$ at small rapidity and saturating at $\theta$, the holonomy of the boost manifold.
 5. The sign of the cover has no observable consequence on four-vectors, and only a one-sided action can see it.
 
 ## One-Sentence Version

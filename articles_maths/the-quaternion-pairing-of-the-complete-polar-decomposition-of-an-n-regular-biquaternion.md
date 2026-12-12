@@ -8,10 +8,10 @@ Every element of $\Sigma_{11}$ carries the complete polar decomposition, the ord
 
 $$
 \tilde{Q} = \varrho\,\exp(i\theta_{\mathrm{pha}})\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
-= \varrho\,\exp(i\theta_{\mathrm{pha}})\,\exp\Bigl(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\,\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr) .
+= \varrho\,\exp(i\theta_{\mathrm{pha}})\,\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\,\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr) .
 $$
 
-The four factors, algebraic and exponential, are those of *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Four Factors*: the scale $\varrho>0$, the central phase $\exp(i\theta_{\mathrm{pha}})$ with $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rpd}}\ge0$ and the unit real rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}\in[0,2\pi]$. They are unique, so they can be grouped in pairs in exactly three ways. This article reads the grouping that puts the scale with the rotor.
+The four factors, algebraic and exponential, are those of *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Four Factors*: the scale $\varrho>0$, the central phase $\exp(i\theta_{\mathrm{pha}})$ with $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{bst}}\ge0$ and the unit real rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}\in[0,2\pi]$. They are unique, so they can be grouped in pairs in exactly three ways. This article reads the grouping that puts the scale with the rotor.
 
 **The quaternion pairing** is the grouping that joins the scale to the rotor and the phase to the boost, and writes the element with a real quaternion modulus $\tilde q$ and a real quaternion angle $\tilde\Theta$:
 
@@ -19,7 +19,7 @@ $$
 \tilde{Q} = \tilde q\,\exp(i\tilde\Theta), \qquad \tilde q = \varrho\,\tilde u_{\mathrm r}, \qquad \exp(i\tilde\Theta) = \exp(i\theta_{\mathrm{pha}})\,\tilde u_{\mathrm r}^{-1}\tilde U_{\mathrm b}\tilde u_{\mathrm r} .
 $$
 
-The fourth factor of the word, the rotor $\tilde u_{\mathrm r}$, is moved to the left, past the central phase, next to the scale, and the boost is conjugated by it so that the two non-central factors can stand together on the right as one exponential. The modulus $\tilde q = \varrho\tilde u_{\mathrm r}$ is a real quaternion, and the angle is the real quaternion $\tilde\Theta = \theta_{\mathrm{pha}}+\theta_{\mathrm b}\vec u_{\mathrm b}'$, with $\theta_{\mathrm b} = \theta_{\mathrm{rpd}}/2$ half the rapidity and $\vec u_{\mathrm b}' = \tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ the boost axis rotated by the rotor. The element is thus determined by the two real quaternions $\tilde q$ and $\tilde\Theta$. The split itself is made by the real quaternion part $\tilde q_r$ of the element, which the construction has to invert. The pairing is not named for the complex numbers. Its only complex object is the central phase, and $\mathbb{C}$ has a polar decomposition of its own in *Modulus–Unit Polar Decomposition of Complex Numbers*; the older name *complex representation* invited a confusion that the name here avoids. One reading of the first factor is worth stating at the outset: written $\tilde q = \varrho\tilde u_{\mathrm r}$, the modulus $\tilde q$ is the polar decomposition of an ordinary quaternion in the sense of *Modulus–Unit Polar Decomposition of Quaternions*, with the same two factors and the same symbols. The pairing therefore carries the polar word of the quaternion algebra as its first factor, and only the second factor leaves that algebra.
+The fourth factor of the word, the rotor $\tilde u_{\mathrm r}$, is moved to the left, past the central phase, next to the scale, and the boost is conjugated by it so that the two non-central factors can stand together on the right as one exponential. The modulus $\tilde q = \varrho\tilde u_{\mathrm r}$ is a real quaternion, and the angle is the real quaternion $\tilde\Theta = \theta_{\mathrm{pha}}+\theta_{\mathrm b}\vec u_{\mathrm b}'$, with $\theta_{\mathrm b} = \theta_{\mathrm{bst}}/2$ half the rapidity and $\vec u_{\mathrm b}' = \tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ the boost axis rotated by the rotor. The element is thus determined by the two real quaternions $\tilde q$ and $\tilde\Theta$. The split itself is made by the real quaternion part $\tilde q_r$ of the element, which the construction has to invert. The pairing is not named for the complex numbers. Its only complex object is the central phase, and $\mathbb{C}$ has a polar decomposition of its own in *Modulus–Unit Polar Decomposition of Complex Numbers*; the older name *complex representation* invited a confusion that the name here avoids. One reading of the first factor is worth stating at the outset: written $\tilde q = \varrho\tilde u_{\mathrm r}$, the modulus $\tilde q$ is the polar decomposition of an ordinary quaternion in the sense of *Modulus–Unit Polar Decomposition of Quaternions*, with the same two factors and the same symbols. The pairing therefore carries the polar word of the quaternion algebra as its first factor, and only the second factor leaves that algebra.
 
 The pairing is **partial**: its modulus is a composite object, the product of the scale and the rotor, and the pairing as constructed is available only where that object can be read from the parts of the element. The other partial pairing, the Hamilton one, groups the scale with the phase and the boost with the rotor; the third grouping, in which the scale joins the boost and the phase joins the rotor, is not partial and is *The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion*.
 
@@ -65,10 +65,10 @@ $$
 The modulus is a real quaternion, of norm $\langle\tilde q\rangle_{\natural} = \varrho^2$, and the exponential is central in its phase but not in its boost: the boost has been conjugated by the rotor, so that it can stand to the right of the modulus in the canonical order. Writing the conjugated boost as
 
 $$
-\tilde u_{\mathrm r}^{-1}\tilde U_{\mathrm b}\tilde u_{\mathrm r} = \cosh\theta_{\mathrm b}\,e_t + i\sinh\theta_{\mathrm b}\,\vec u_{\mathrm b}', \qquad \theta_{\mathrm b} = \frac{\theta_{\mathrm{rpd}}}{2},
+\tilde u_{\mathrm r}^{-1}\tilde U_{\mathrm b}\tilde u_{\mathrm r} = \cosh\theta_{\mathrm b}\,e_t + i\sinh\theta_{\mathrm b}\,\vec u_{\mathrm b}', \qquad \theta_{\mathrm b} = \frac{\theta_{\mathrm{bst}}}{2},
 $$
 
-with $\theta_{\mathrm{rpd}}$ the rapidity of $\tilde U_{\mathrm b}$ and $\vec u_{\mathrm b}'$ its axis rotated by the rotor, the exponent is
+with $\theta_{\mathrm{bst}}$ the rapidity of $\tilde U_{\mathrm b}$ and $\vec u_{\mathrm b}'$ its axis rotated by the rotor, the exponent is
 
 $$
 \boxed{\; \tilde\Theta = \theta_{\mathrm{pha}} + \theta_{\mathrm b}\,\vec u_{\mathrm b}' \;},
@@ -132,7 +132,7 @@ $$
 \qquad \tilde\Theta = \theta_{\mathrm{pha}}+\theta_{\mathrm b}\vec u_{\mathrm b}' ,
 $$
 
-with $\theta_{\mathrm b}=\theta_{\mathrm{rpd}}/2$ and $\vec u_{\mathrm b}'=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$. It is not central and not real in general: its scalar part is $\exp(i\theta_{\mathrm{pha}})\cosh\theta_{\mathrm b}$ and its vector part $\exp(i\theta_{\mathrm{pha}})\,i\sinh\theta_{\mathrm b}\,\vec u_{\mathrm b}'$. It is nevertheless the element divided on the left by the modulus,
+with $\theta_{\mathrm b}=\theta_{\mathrm{bst}}/2$ and $\vec u_{\mathrm b}'=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$. It is not central and not real in general: its scalar part is $\exp(i\theta_{\mathrm{pha}})\cosh\theta_{\mathrm b}$ and its vector part $\exp(i\theta_{\mathrm{pha}})\,i\sinh\theta_{\mathrm b}\,\vec u_{\mathrm b}'$. It is nevertheless the element divided on the left by the modulus,
 
 $$
 \boxed{\; \exp(i\tilde\Theta)=\tilde q^{-1}\tilde Q \;},
@@ -328,7 +328,7 @@ $$
 \qquad
 \tilde q=\varrho\tilde u_{\mathrm r},
 \qquad
-\tilde{Ξ}=\theta_{\mathrm{pha}}+\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}',
+\tilde{Ξ}=\theta_{\mathrm{pha}}+\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}',
 $$
 
 with $\tilde q$ a real quaternion of norm $\varrho$ and $\tilde{Ξ}$ a real quaternion. The vector part of $\tilde{Ξ}$ is orthogonal to $\tilde q$.
@@ -354,24 +354,24 @@ The construction is partial. The factorisation exists on all of $\Sigma_{10}$; t
 The word of the sector is rigid:
 
 $$
-\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon,
+\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon,
 \qquad
-\sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0.
+\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0.
 $$
 
-On the Jordan part the second equation gives $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$, and the first gives $|\cos\frac{\theta_{\mathrm{axr}}}{2}|=1/\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ with $\varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{axr}}}{2}$. The pairing reads these relations on its two factors:
+On the Jordan part the second equation gives $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$, and the first gives $|\cos\frac{\theta_{\mathrm{axr}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$ with $\varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{axr}}}{2}$. The pairing reads these relations on its two factors:
 
 | Pairing datum | Word datum | Sector condition |
 |---|---|---|
 | $\tilde q=\varrho\tilde u_{\mathrm r}$ | $\varrho,\theta_{\mathrm{axr}},\vec u_{\mathrm r}$ | $\lvert\tilde q\rvert=\varrho>0$ |
 | $\operatorname{Sc}\tilde{Ξ}=\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{pha}}$ | none beyond the branch |
-| $\operatorname{Vect}\tilde{Ξ}=\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}'$ | $\theta_{\mathrm{rpd}},\vec u_{\mathrm b}$ | $\vec u_{\mathrm b}'\perp\vec u_{\mathrm r}$ |
-| $\cos\tilde{Ξ}=\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{rpd}}}{2}-\sin\theta_{\mathrm{pha}}\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}'$ | the phase and the boost | $\operatorname{Sc}\cos\tilde{Ξ}=\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ |
+| $\operatorname{Vect}\tilde{Ξ}=\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}'$ | $\theta_{\mathrm{bst}},\vec u_{\mathrm b}$ | $\vec u_{\mathrm b}'\perp\vec u_{\mathrm r}$ |
+| $\cos\tilde{Ξ}=\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{bst}}}{2}-\sin\theta_{\mathrm{pha}}\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}'$ | the phase and the boost | $\operatorname{Sc}\cos\tilde{Ξ}=\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{bst}}}{2}$ |
 
 The last row separates the phase from the boost. The rigidity is not read from $\cos\tilde{Ξ}$ alone; it relates the boost angle to the scalar part of the rotor,
 
 $$
-\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\operatorname{Sc}\tilde u_{\mathrm r}=\varepsilon.
+\cosh\frac{\theta_{\mathrm{bst}}}{2}\,\operatorname{Sc}\tilde u_{\mathrm r}=\varepsilon.
 $$
 
 This is the same wall as $\operatorname{Sc}\tilde U=\pm1$, read in the pairing: $\operatorname{Sc}\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}$.
@@ -384,7 +384,7 @@ $$
 \tilde Q=e_t+\vec e_x+i\vec e_y.
 $$
 
-The polar data are $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{rpd}}=2\operatorname{arcosh}\sqrt2$, $\theta_{\mathrm{axr}}=\frac{\pi}{2}$,
+The polar data are $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=2\operatorname{arcosh}\sqrt2$, $\theta_{\mathrm{axr}}=\frac{\pi}{2}$,
 
 $$
 \vec u_{\mathrm b}=\frac{\vec e_y+\vec e_z}{\sqrt2},
@@ -408,7 +408,7 @@ $$
 and the exponent is
 
 $$
-\tilde{Ξ}=\frac{\theta_{\mathrm{rpd}}}{2}\frac{\vec e_y-\vec e_z}{\sqrt2}
+\tilde{Ξ}=\frac{\theta_{\mathrm{bst}}}{2}\frac{\vec e_y-\vec e_z}{\sqrt2}
 =\beta\vec u,
 \qquad
 \beta=\operatorname{arcosh}\sqrt2,
@@ -447,7 +447,7 @@ as the construction requires. The modulus and the vector part of the exponent ar
 |---|---|---|
 | axes | not orthogonal in general | orthogonal on the Jordan part |
 | modulus and exponent | no orthogonality in general | $\tilde q\perp\operatorname{Vect}\tilde{Ξ}$ |
-| scalar part of $\cos\tilde{Ξ}$ | $\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{rpd}}}{2}$, arbitrary | $\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{rpd}}}{2}$; the rigidity uses $\operatorname{Sc}\tilde u_{\mathrm r}$ |
+| scalar part of $\cos\tilde{Ξ}$ | $\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{bst}}}{2}$, arbitrary | $\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{bst}}}{2}$; the rigidity uses $\operatorname{Sc}\tilde u_{\mathrm r}$ |
 | construction domain | $\tilde q_r\neq0$, plus $N\neq0$ | $\tilde q_r\neq0$, plus $N\neq0$ |
 | factorisation | all of $\Sigma_{11}$ | all of $\Sigma_{10}$ |
 
@@ -481,10 +481,10 @@ $$
 matching the modulus $\tilde q_r(\cos\tilde\Theta)^{-1}$ of the construction with $\tilde q_r = 1+\vec e_x+2\vec e_y$, and the exponent is
 
 $$
-\tilde\Theta = \theta_{\mathrm{pha}} + \frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}' = 0.190253 - 0.169108\,\vec e_x - 0.338216\,\vec e_y ,
+\tilde\Theta = \theta_{\mathrm{pha}} + \frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}' = 0.190253 - 0.169108\,\vec e_x - 0.338216\,\vec e_y ,
 $$
 
-where $\theta_{\mathrm{rpd}} = 0.756273220$ is the rapidity of $\tilde U_{\mathrm b}$ and $\vec u_{\mathrm b}' = -(1,2,0)/\sqrt5$ is its axis, unchanged by the rotor because the rotor's axis is parallel to it.
+where $\theta_{\mathrm{bst}} = 0.756273220$ is the rapidity of $\tilde U_{\mathrm b}$ and $\vec u_{\mathrm b}' = -(1,2,0)/\sqrt5$ is its axis, unchanged by the rotor because the rotor's axis is parallel to it.
 
 The two partial regroupings of the same four factors are therefore displayed on one element, the Hamilton regrouping of it being computed in *The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion*, and their moduli are visibly different objects: a complex scalar and a real quaternion. The third pairing, the Cartan pairing, groups the four factors differently again and is treated in *The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion*.
 
@@ -547,9 +547,9 @@ Under the three conjugations complex conjugation fixes the modulus and flips the
 |---|---|
 | equation | $\tilde Q=\tilde q\exp(i\tilde{Ξ})$ |
 | modulus | $\tilde q=\varrho\tilde u_{\mathrm r}$, a real quaternion of norm $\varrho$ |
-| exponent | $\tilde{Ξ}=\theta_{\mathrm{pha}}+\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}'$, a real quaternion |
+| exponent | $\tilde{Ξ}=\theta_{\mathrm{pha}}+\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}'$, a real quaternion |
 | sector inertia | $\vec u_{\mathrm b}'\perp\vec u_{\mathrm r}$, hence $\tilde q\perp\operatorname{Vect}\tilde{Ξ}$ |
-| rigidity | $\cosh\frac{\theta_{\mathrm{rpd}}}{2}\operatorname{Sc}\tilde u_{\mathrm r}=\varepsilon=\pm1$ on the Jordan part |
+| rigidity | $\cosh\frac{\theta_{\mathrm{bst}}}{2}\operatorname{Sc}\tilde u_{\mathrm r}=\varepsilon=\pm1$ on the Jordan part |
 | construction | $\tan\tilde{Ξ}=\tilde q_r^{-1}\tilde q_i$, $\tilde q=\tilde q_r(\cos\tilde{Ξ})^{-1}$ |
 | domain | factorisation on $\Sigma_{10}$; construction where $\tilde q_r\neq0$ |
 
@@ -568,7 +568,7 @@ Under the three conjugations complex conjugation fixes the modulus and flips the
 | $\lambda_\pm = Q_t\pm iB = \varrho\,e^{i\theta_{\mathrm{pha}}}\exp(\pm i\Theta)$ | the eigenvalues of $\tilde Q$, the coefficients of its eigenvalue decomposition |
 | $\tilde q = \varrho\tilde u_{\mathrm r}$ | quaternion modulus, the real quaternion that is the polar decomposition of the ordinary quaternions |
 | $\tilde\Theta = \theta_{\mathrm{pha}}+\theta_{\mathrm b}\vec u_{\mathrm b}'$ | quaternion angle, a real quaternion |
-| $\theta_{\mathrm b} = \theta_{\mathrm{rpd}}/2$, $\vec u_{\mathrm b}'$ | half the boost rapidity, and the rotor-rotated boost axis |
+| $\theta_{\mathrm b} = \theta_{\mathrm{bst}}/2$, $\vec u_{\mathrm b}'$ | half the boost rapidity, and the rotor-rotated boost axis |
 | ${}^{\natural}$, $\bar{\cdot}$, ${}^{*}$ | quaternion, coefficientwise and Hermitian conjugation |
 
 ## Further Reading

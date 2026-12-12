@@ -145,7 +145,7 @@ $$
 M \ge m_1 + m_2,
 $$
 
-with equality if and only if $\vec v_1 = \vec v_2$. Both follow below from $\cosh\theta_{\mathrm{rpd},\rm rel}\ge1$.
+with equality if and only if $\vec v_1 = \vec v_2$. Both follow below from $\cosh\theta_{\mathrm{rap},\rm rel}\ge1$.
 
 ## Conservation in the Biquaternion Formulation
 
@@ -198,7 +198,7 @@ $$
 \tilde U_{\rm CM}\tilde U^{\natural}_{\rm CM} = e_t\;}.
 $$
 
-Its rapidity $\theta_{\mathrm{rpd}}$ satisfies $\cosh\theta_{\mathrm{rpd}} = E_{\rm tot}/(M)$ and $\sinh\theta_{\mathrm{rpd}}\,\vec u = \vec P_{\rm tot}/M$, so its velocity is $\vec V_{\rm CM} = \vec P_{\rm tot}/E_{\rm tot}$; the branch with $\mathrm{Sc}(\tilde U_{\rm CM}) > 0$ is the physical one. The frame is unique up to spatial rotations, which leave $\tilde{P}_{\Phi,\rm CM} = iM\,e_t$ unchanged.
+Its rapidity $\theta_{\mathrm{rap}}$ satisfies $\cosh\theta_{\mathrm{rap}} = E_{\rm tot}/(M)$ and $\sinh\theta_{\mathrm{rap}}\,\vec u = \vec P_{\rm tot}/M$, so its velocity is $\vec V_{\rm CM} = \vec P_{\rm tot}/E_{\rm tot}$; the branch with $\mathrm{Sc}(\tilde U_{\rm CM}) > 0$ is the physical one. The frame is unique up to spatial rotations, which leave $\tilde{P}_{\Phi,\rm CM} = iM\,e_t$ unchanged.
 
 ### Constituent Energies and Momentum
 
@@ -238,7 +238,7 @@ $$
 p^* = \frac{1}{2M}\sqrt{\left[M^2 - (m_1+m_2)^2\right]\left[M^2 - (m_1-m_2)^2\right]}.
 $$
 
-The radicand is non-negative when $M \ge m_1+m_2$: a pair with relative motion has at least the rest energy of its constituents. At $M = m_1+m_2$ the momentum vanishes and the two bodies are at relative rest. The speeds are $v_a^* = p^*/E_a^*$, so $\tanh(\theta_{\mathrm{rpd}})^{*}_a = p^*/E_a^*$ for the individual COM rapidities.
+The radicand is non-negative when $M \ge m_1+m_2$: a pair with relative motion has at least the rest energy of its constituents. At $M = m_1+m_2$ the momentum vanishes and the two bodies are at relative rest. The speeds are $v_a^* = p^*/E_a^*$, so $\tanh(\theta_{\mathrm{rap}})^{*}_a = p^*/E_a^*$ for the individual COM rapidities.
 
 ## The Relative Four-Velocity and the Relative Rapidity
 
@@ -264,7 +264,7 @@ $$
 = \gamma_1\gamma_2\left(1 - \vec v_1\cdot\vec v_2\right).
 $$
 
-This quantity is $\ge 1$, since it is a Lorentz factor, and it equals $1$ exactly when $\vec v_1 = \vec v_2$. Introducing the **relative rapidity** $\theta_{\mathrm{rpd},\rm rel}$ by $\cosh\theta_{\mathrm{rpd},\rm rel} = \gamma_{\rm rel}$, the relative speed is $v_{\rm rel} = \tanh\theta_{\mathrm{rpd},\rm rel}$. In terms of the two velocities in an arbitrary frame,
+This quantity is $\ge 1$, since it is a Lorentz factor, and it equals $1$ exactly when $\vec v_1 = \vec v_2$. Introducing the **relative rapidity** $\theta_{\mathrm{rap},\rm rel}$ by $\cosh\theta_{\mathrm{rap},\rm rel} = \gamma_{\rm rel}$, the relative speed is $v_{\rm rel} = \tanh\theta_{\mathrm{rap},\rm rel}$. In terms of the two velocities in an arbitrary frame,
 
 $$
 v_{\rm rel} = \frac{\sqrt{\left|\vec v_1-\vec v_2\right|^2 - 1\left|\vec v_1\times\vec v_2\right|^2}}{1 - \vec v_1\cdot\vec v_2},
@@ -273,9 +273,9 @@ $$
 which reduces to the Galilean $|\vec v_2-\vec v_1|$ when both speeds are small. The rapidities compose additively along the common axis of relative motion:
 
 $$
-\theta_{\mathrm{rpd},\rm rel} = (\theta_{\mathrm{rpd}})^{*}_1 + (\theta_{\mathrm{rpd}})^{*}_2,
+\theta_{\mathrm{rap},\rm rel} = (\theta_{\mathrm{rap}})^{*}_1 + (\theta_{\mathrm{rap}})^{*}_2,
 \qquad
-\tanh(\theta_{\mathrm{rpd}})^{*}_a = \frac{p^*}{E_a^*},
+\tanh(\theta_{\mathrm{rap}})^{*}_a = \frac{p^*}{E_a^*},
 $$
 
 with the two bodies moving in opposite directions in the COM frame. This is the relativistic velocity-composition law: the relative rapidity is the sum of the two COM rapidities.
@@ -286,10 +286,10 @@ Combining the mass-shell relations with the polarization identity gives the inva
 
 $$
 \boxed{\;
-M^2 = m_1^2 + m_2^2 + 2m_1m_2\cosh\theta_{\mathrm{rpd},\rm rel}\;}.
+M^2 = m_1^2 + m_2^2 + 2m_1m_2\cosh\theta_{\mathrm{rap},\rm rel}\;}.
 $$
 
-This is the central relation of the two-body kinematics. It exhibits the three contributions to the pair's rest energy: the two rest energies and the relative kinetic energy, the latter encoded in $\cosh\theta_{\mathrm{rpd},\rm rel}$. Since $\cosh\theta_{\mathrm{rpd},\rm rel} \ge 1$, it immediately gives the subadditivity bound
+This is the central relation of the two-body kinematics. It exhibits the three contributions to the pair's rest energy: the two rest energies and the relative kinetic energy, the latter encoded in $\cosh\theta_{\mathrm{rap},\rm rel}$. Since $\cosh\theta_{\mathrm{rap},\rm rel} \ge 1$, it immediately gives the subadditivity bound
 
 $$
 M^2 \ge \left(m_1^2 + m_2^2 + 2m_1m_2\right) = (m_1+m_2)^2,
@@ -297,7 +297,7 @@ $$
 
 hence $M \ge m_1+m_2$, with equality if and only if the relative rapidity vanishes, that is, if and only if the two bodies are at relative rest. The pair's mass is thus the invariant that measures the energy locked in the relative motion.
 
-Two special cases are worth recording. First, if the two bodies are at relative rest, $\theta_{\mathrm{rpd},\rm rel} = 0$ and $M = m_1+m_2$: the masses add. Second, if body 2 is at rest in the chosen frame (a fixed-target configuration, with $\vec v_2 = 0$ and $\vec v_1 = \vec v$), then $\gamma_{\rm rel} = \gamma_1$ and
+Two special cases are worth recording. First, if the two bodies are at relative rest, $\theta_{\mathrm{rap},\rm rel} = 0$ and $M = m_1+m_2$: the masses add. Second, if body 2 is at rest in the chosen frame (a fixed-target configuration, with $\vec v_2 = 0$ and $\vec v_1 = \vec v$), then $\gamma_{\rm rel} = \gamma_1$ and
 
 $$
 M^2 = m_1^2 + m_2^2 + 2m_2E_1,
@@ -342,9 +342,9 @@ which is the total kinetic energy of the daughters in the parent rest frame, spl
 If the parent is moving in the laboratory frame with velocity $\vec V$, the daughter four-momenta are obtained from their rest-frame values by the Hermitian pair $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$, where $\tilde U_{\Psi,\mathrm b}$ is the **inverse** of the rotor that carries the laboratory frame to the parent rest frame — the quaternion conjugate of $\tilde U_{\rm CM}$ of the preceding section. The middle factor is the four-momentum in the parent rest frame; it carries no star, since the star on the right factor is the conjugation that makes the two-sided operator:
 
 $$
-\tilde U_{\Psi,\mathrm b} = \tilde U^{\natural}_{\rm CM} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_V,
+\tilde U_{\Psi,\mathrm b} = \tilde U^{\natural}_{\rm CM} = \cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_V,
 \qquad
-\tanh\theta_{\mathrm{rpd}} = V,
+\tanh\theta_{\mathrm{rap}} = V,
 $$
 
 the sign of the vector part being opposite to that of the lab-to-rest rotor. The direction resides in that sign alone, and cannot be reversed by transposing the conjugation: a pure boost rotor is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, so $\tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$ and $\tilde U_{\Psi,\mathrm b}^{*}\tilde{P}_{\Phi,a,\rm CM}\tilde U_{\Psi,\mathrm b}$ are the same expression. Note also that the quaternion conjugate is *not* the Hermitian conjugate here, since $\tilde U^{\natural}_{\rm CM} \neq \tilde U_{\rm CM}^{*}$ for a pure boost.
@@ -357,7 +357,7 @@ E_a = \gamma\left(E_a^* + \vec V\cdot\vec p_a^*\right),
 \vec p_a = \vec p_a^* + \frac{\gamma-1}{V^2}\left(\vec V\cdot\vec p_a^*\right)\vec V + \gamma\,E_a^*\vec V,
 $$
 
-with $\gamma = \cosh\theta_{\mathrm{rpd}}$. Writing $\cos\theta_a^*$ for the angle between $\vec V$ and $\vec p_a^*$, the lab energy takes the compact form
+with $\gamma = \cosh\theta_{\mathrm{rap}}$. Writing $\cos\theta_a^*$ for the angle between $\vec V$ and $\vec p_a^*$, the lab energy takes the compact form
 
 $$
 E_a = \gamma E_a^*\left(1 + Vv_a^*\cos\theta_a^*\right),
@@ -401,10 +401,10 @@ Thus the leading non-relativistic reduction is the familiar one: a fictitious bo
 
 The non-relativistic limit provides an independent consistency check against the known Newtonian two-body results. Let $\vec v_1, \vec v_2$ be small.
 
-**Invariant mass.** Expanding $\cosh\theta_{\mathrm{rpd},\rm rel} = 1 + (\theta_{\mathrm{rpd}})^{2}_{\rm rel}/2 + O((\theta_{\mathrm{rpd}})^{4}_{\rm rel})$ with $\theta_{\mathrm{rpd},\rm rel} \approx v_{\rm rel}$,
+**Invariant mass.** Expanding $\cosh\theta_{\mathrm{rap},\rm rel} = 1 + (\theta_{\mathrm{rap}})^{2}_{\rm rel}/2 + O((\theta_{\mathrm{rap}})^{4}_{\rm rel})$ with $\theta_{\mathrm{rap},\rm rel} \approx v_{\rm rel}$,
 
 $$
-M^2 = (m_1+m_2)^2 + m_1m_2\,(\theta_{\mathrm{rpd}})^{2}_{\rm rel} + O\!\left(v_{\rm rel}^4\right),
+M^2 = (m_1+m_2)^2 + m_1m_2\,(\theta_{\mathrm{rap}})^{2}_{\rm rel} + O\!\left(v_{\rm rel}^4\right),
 $$
 
 and taking the square root,
@@ -447,7 +447,7 @@ the light daughter carrying the larger share. The conservation law $\tilde{P}_{\
 
 Everything above is kinematic. The first systematic dynamics of two interacting relativistic spin-$\tfrac12$ particles is the **Breit equation** (Breit 1929), also called the **Dirac–Coulomb–Breit equation**. For $N$ particles it reads
 
-$$i\frac{\partial\theta_{\mathrm{rpd}}}{\partial  r'_t} = \left(\sum_i  H_{\mathrm D}(i) + \sum_{\imath>j}\frac{ϙ_iϙ_j}{r_{ij}} + \sum_{\imath>j} B_{ij}\right)\theta_{\mathrm{rpd}} ,
+$$i\frac{\partial\theta_{\mathrm{rap}}}{\partial  r'_t} = \left(\sum_i  H_{\mathrm D}(i) + \sum_{\imath>j}\frac{ϙ_iϙ_j}{r_{ij}} + \sum_{\imath>j} B_{ij}\right)\theta_{\mathrm{rap}} ,
 $$
 
 where $H_{\mathrm D}(i)$ is the one-particle Dirac Hamiltonian of particle $i$, the Coulomb term is instantaneous, and the **Breit operator**
@@ -456,7 +456,7 @@ $$
 B_{ij} = -\frac{1}{2r_{ij}}\left[\boldsymbol\alpha(i)\cdot\boldsymbol\alpha(j) + \frac{\left(\boldsymbol\alpha(i)\cdot\vec r_{ij}\right)\left(\boldsymbol\alpha(j)\cdot\vec r_{ij}\right)}{r_{ij}^2}\right]
 $$
 
-adds the magnetic and retardation corrections of order $1$. The wave function $\theta_{\mathrm{rpd}}$ is a $4^N$-component spinor, the tensor product of $N$ Dirac spinors.
+adds the magnetic and retardation corrections of order $1$. The wave function $\theta_{\mathrm{rap}}$ is a $4^N$-component spinor, the tensor product of $N$ Dirac spinors.
 
 The one-particle Dirac Hamiltonians together with the instantaneous Coulomb term form the **Dirac–Coulomb** operator; adding $B$ gives the **Dirac–Coulomb–Breit** Hamiltonian $H_{\mathrm{DCB}}$. In the non-relativistic reduction it becomes the **Breit–Pauli** Hamiltonian, a sum of terms with distinct physical meanings: the non-relativistic kinetic term and potential $H_0$; the relativistic kinetic correction $H_1=-\frac{1}{8}\sum_ip_i^4/m_i^3$; the orbit–orbit magnetic-dipole term $H_2$; the spin–orbit term $H_3$; the Darwin term $H_4$; the spin–spin term $H_5$, with a contact part proportional to $\delta(\vec r_{ij})$ (the Fermi contact interaction) and a dipole–dipole part; and the external-field coupling $H_6$. These are the terms by which the Breit Hamiltonian reproduces fine structure, the Darwin term and the spin–spin splitting of positronium.
 
@@ -486,7 +486,7 @@ The Breit equation is an approximation in both senses at once: quantum-mechanica
 
 The relativistic two-body problem in the biquaternion framework is expressed entirely through the three operations of the algebra restricted to the material sector $\mathbb{B}_{\Phi}$: addition, the biquaternion norm, and the rotor conjugation. The two four-momenta $\tilde{P}_{\Phi,1}, \tilde{P}_{\Phi,2}$ are elements of $\mathbb{B}_{\Phi}$; their sum $\tilde{P}_{\Phi} = \tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}$ is again in $\mathbb{B}_{\Phi}$, with norm $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -M^2$, which defines the invariant mass $M$ of the pair. Conservation of four-momentum is the single equation $\tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2} = \text{constant}$, whose scalar and vector parts are energy and momentum conservation.
 
-The centre-of-momentum frame is reached by the boost biquaternion $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi}^{\natural}/(M)}$, which rotates the total four-momentum to $iM\,e_t$; in that frame the pair has back-to-back momenta and energies $E_1^*$ and $E_2^*$ fixed by the masses. The relative motion is characterised by the relative rapidity $\theta_{\mathrm{rpd},\rm rel}$, defined by $\cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$; the invariant mass satisfies $M^2 = m_1^2+m_2^2+2m_1m_2\cosh\theta_{\mathrm{rpd},\rm rel}$. The kinematic reduction to an effective one-body problem is the exact dispersion relation $M = \sqrt{m_1^2+p^{*2}}+\sqrt{m_2^2+p^{*2}}$, whose non-relativistic limit is the reduced-mass kinetic energy.
+The centre-of-momentum frame is reached by the boost biquaternion $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi}^{\natural}/(M)}$, which rotates the total four-momentum to $iM\,e_t$; in that frame the pair has back-to-back momenta and energies $E_1^*$ and $E_2^*$ fixed by the masses. The relative motion is characterised by the relative rapidity $\theta_{\mathrm{rap},\rm rel}$, defined by $\cosh\theta_{\mathrm{rap},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$; the invariant mass satisfies $M^2 = m_1^2+m_2^2+2m_1m_2\cosh\theta_{\mathrm{rap},\rm rel}$. The kinematic reduction to an effective one-body problem is the exact dispersion relation $M = \sqrt{m_1^2+p^{*2}}+\sqrt{m_2^2+p^{*2}}$, whose non-relativistic limit is the reduced-mass kinetic energy.
 
 A two-body decay is the special case in which the total four-momentum is $\tilde{P}_{\Phi,A} = iM\,e_t$; the general results then give the daughter energies, the common momentum magnitude $p^*$, the threshold condition $M \ge m_1+m_2$, and the boost to the laboratory frame. The non-relativistic limit reproduces the Newtonian centre-of-mass motion, the reduced mass, and the partition of the released energy, confirming that the framework reduces correctly to the established theory.
 
@@ -506,8 +506,8 @@ The dynamics of two *interacting* spin-$\tfrac12$ particles begins with the Brei
 | $\tilde{P}_{\Phi} = \tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}$ | Total four-momentum |
 | $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -M^2$ | Invariant mass of the pair |
 | $\tilde{V}_{\Phi,2\vert1}$ | Relative four-velocity (body 2 in the rest frame of body 1) |
-| $\gamma_{\rm rel} = \cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$ | Relative Lorentz factor |
-| $\theta_{\mathrm{rpd},\rm rel}$ | Relative rapidity, $v_{\rm rel} = \tanh\theta_{\mathrm{rpd},\rm rel}$ |
+| $\gamma_{\rm rel} = \cosh\theta_{\mathrm{rap},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$ | Relative Lorentz factor |
+| $\theta_{\mathrm{rap},\rm rel}$ | Relative rapidity, $v_{\rm rel} = \tanh\theta_{\mathrm{rap},\rm rel}$ |
 | $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi}^{\natural}/(M)}$ | Boost biquaternion to the centre-of-momentum frame |
 | $E_a^*,$ $\vec p_a^*$ | Energy and momentum in the centre-of-momentum frame |
 | $p^*$ | Common momentum magnitude, $\vec p_1^* = -\vec p_2^* = \vec p^*$ |

@@ -120,19 +120,19 @@ and the determinant of the matrix is the square of the modulus. This is the reas
 
 ### The Singular Values as the Two Scales
 
-The singular values of $\mathsf{M}_2(\tilde Q)$ are the square roots of the eigenvalues of $\mathsf{M}_2\mathsf{M}_2^{\dagger}$. On the group of invertibles, with $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ a boost of rapidity $\theta_{\mathrm{rpd}}$ times a rotation, the two singular values are
+The singular values of $\mathsf{M}_2(\tilde Q)$ are the square roots of the eigenvalues of $\mathsf{M}_2\mathsf{M}_2^{\dagger}$. On the group of invertibles, with $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ a boost of rapidity $\theta_{\mathrm{rap}}$ times a rotation, the two singular values are
 
 $$
-s_{\pm}=e^{\pm\theta_{\mathrm{rpd}}/2},
+s_{\pm}=e^{\pm\theta_{\mathrm{rap}}/2},
 $$
 
 and in general, with modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$,
 
 $$
-s_{\pm}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,e^{\pm\theta_{\mathrm{rpd}}/2}.
+s_{\pm}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,e^{\pm\theta_{\mathrm{rap}}/2}.
 $$
 
-**The check.** For $\theta_{\mathrm{rpd}}=1.7$ and $\theta_{\mathrm{axr}}=0.9$, the two singular values of the image are $2.33964685$ and $0.42741493$, against $e^{0.85}=2.33964685$ and $e^{-0.85}=0.42741493$. Their product is $1$, the modulus is $1$, and the rotation contributes nothing: singular values are invariant under the unitary factor, so they see the boost and only the boost.
+**The check.** For $\theta_{\mathrm{rap}}=1.7$ and $\theta_{\mathrm{axr}}=0.9$, the two singular values of the image are $2.33964685$ and $0.42741493$, against $e^{0.85}=2.33964685$ and $e^{-0.85}=0.42741493$. Their product is $1$, the modulus is $1$, and the rotation contributes nothing: singular values are invariant under the unitary factor, so they see the boost and only the boost.
 
 That last sentence is the physical content. The singular values of a frame transformation are its two scales, and the two scales are fixed by the rapidity. A rotation changes the matrix and leaves the two singular values alone.
 
@@ -216,7 +216,7 @@ It would be wrong to end on the losses. The map is an isomorphism of associative
 
 ## Summary
 
-The matrix model's determinant is the algebra's complex form, $\det\mathsf{M}_2(\tilde Q)=N=Q_t^{2}+B^{2}$, and it is not the interval. The interval is the same determinant on the Hermitian slice $Q_t=q_t$ real, $Q_j=iq_j$ real, where the image is Hermitian and the determinant reads $q_t^{2}-\lvert\vec q\rvert^{2}$. The trace is twice the time. The determinant is the modulus squared. The singular values are the two scales $re^{\pm\theta_{\mathrm{rpd}}/2}$, and they see the boost and not the rotation. Each of the two walls has one image, given by one condition on $\operatorname{tr}M$ and $\det M$, and the interior of each wall is invisible to any scalar reading. The scale and the phase are both a modulus, so the matrix cannot separate them, and the coordinate description of the group is two-to-one for that reason.
+The matrix model's determinant is the algebra's complex form, $\det\mathsf{M}_2(\tilde Q)=N=Q_t^{2}+B^{2}$, and it is not the interval. The interval is the same determinant on the Hermitian slice $Q_t=q_t$ real, $Q_j=iq_j$ real, where the image is Hermitian and the determinant reads $q_t^{2}-\lvert\vec q\rvert^{2}$. The trace is twice the time. The determinant is the modulus squared. The singular values are the two scales $re^{\pm\theta_{\mathrm{rap}}/2}$, and they see the boost and not the rotation. Each of the two walls has one image, given by one condition on $\operatorname{tr}M$ and $\det M$, and the interior of each wall is invisible to any scalar reading. The scale and the phase are both a modulus, so the matrix cannot separate them, and the coordinate description of the group is two-to-one for that reason.
 
 ## Summary of Notation
 
@@ -227,7 +227,7 @@ The matrix model's determinant is the algebra's complex form, $\det\mathsf{M}_2(
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the squared modulus of the vector part |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | a chosen square root of $N$, the modulus |
 | $q_t,\vec q$ | real four-vector coordinates, on the Hermitian slice |
-| $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ | rapidity and axis of the boost |
+| $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | rapidity and axis of the boost |
 | $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | angle and axis of the rotation |
 | $r$, $\theta_{\mathrm{pha}}$ | scale and central phase |
 | $s_{\pm}$ | the two singular values |

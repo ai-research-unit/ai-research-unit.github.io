@@ -217,7 +217,7 @@ On the invertibles the two-factor pair refines into four factors, and the refine
 $$
 \boxed{\;\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
 =\varrho\,e^{i\theta_{\mathrm{pha}}}\,
-\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)
+\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)
 \exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
@@ -226,7 +226,7 @@ with the ranges
 $$
 \varrho>0,\qquad
 \theta_{\mathrm{pha}}\in\Bigl(-\frac{\pi}{2},\frac{\pi}{2}\Bigr],\qquad
-\theta_{\mathrm{rpd}}\ge0,\qquad
+\theta_{\mathrm{rap}}\ge0,\qquad
 \theta_{\mathrm{axr}}\in[0,2\pi],
 $$
 
@@ -236,7 +236,7 @@ and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit three-vectors, the **boost
 | --- | --- | --- | --- | --- |
 | scale $\varrho$ | $\varrho$ | $\varrho>0$ | $1$ | positive real, central |
 | phase | $e^{i\theta_{\mathrm{pha}}}$ | $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | $1$ | unit complex scalar, central |
-| boost $\tilde U_{\mathrm b}$ | $\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | $N(\tilde U_{\mathrm b})=1$ | $3$ | Hermitian positive, norm one |
+| boost $\tilde U_{\mathrm b}$ | $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | $N(\tilde U_{\mathrm b})=1$ | $3$ | Hermitian positive, norm one |
 | rotor $\tilde u_{\mathrm r}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | $N(\tilde u_{\mathrm r})=1$ | $3$ | unit real quaternion |
 
 **The four dimensions add to eight, and the addition is a theorem.** $1+1+3+3=8$, the real dimension of the algebra. The scale and the phase are central and commute with everything. The boost and the rotor do not commute, and the order of the word is part of the definition: the boost stands on the left.
@@ -258,7 +258,7 @@ The two bracketings answer different questions and neither is finer. The Cartan 
 
 Two worked elements show the four factors separated.
 
-| element | $N$ | $B^{2}$ | $\varrho$ | $e^{i\theta_{\mathrm{pha}}}$ | $\theta_{\mathrm{rpd}}$ | sector |
+| element | $N$ | $B^{2}$ | $\varrho$ | $e^{i\theta_{\mathrm{pha}}}$ | $\theta_{\mathrm{rap}}$ | sector |
 | --- | --- | --- | --- | --- | --- | --- |
 | $e_t+\vec e_x$ | $2$ | $1$ | $\sqrt2$ | $1$ | $0$ | regular, regular |
 | $e_t+\vec e_x+i\vec e_y$ | $1$ | $0$ | $1$ | $1$ | $\operatorname{arccosh}3$ | regular, degenerate |
@@ -281,7 +281,7 @@ The word exists on the complement of two cones, and the two cones fail different
 
 | wall | equation | what happens | what survives |
 | --- | --- | --- | --- |
-| null cone | $N=0$ | $\varrho\to0$, $\theta_{\mathrm{rpd}}\to\infty$ | the two-factor pair, rank one |
+| null cone | $N=0$ | $\varrho\to0$, $\theta_{\mathrm{rap}}\to\infty$ | the two-factor pair, rank one |
 | spectral cone | $B^{2}=0$ | the eigenvalues coalesce, $\vec Z$ diverges | the word, and the four factors |
 
 The null cone is where the modulus vanishes and the word has no domain. An element of the cone has no scale and no phase, because the number they are made from is zero. As an element approaches the cone from the regular side the scale and the rapidity move in opposite directions and their product stays finite:
@@ -299,7 +299,7 @@ with $K>0$ a constant and $\lvert\omega\rvert=1$. Every member of the family is 
 The Hermitian norm does not diverge and does not vanish. Along the same family, in the notation of the previous entry,
 
 $$
-H(\tilde Q)=\varrho^{2}\cosh\theta_{\mathrm{rpd}}=K^{2}e^{-\theta}\cosh\theta\longrightarrow\frac{K^{2}}{2},
+H(\tilde Q)=\varrho^{2}\cosh\theta_{\mathrm{rap}}=K^{2}e^{-\theta}\cosh\theta\longrightarrow\frac{K^{2}}{2},
 $$
 
 a finite limit that is the trace of the rank-one projection. So one measure collapses, one diverges, and one stays finite and tends to $K^{2}/2$. The three behaviours are the three measures, and the finiteness of the middle one is why the two-factor pair survives the wall.
@@ -506,11 +506,11 @@ The phase is a property of the element's norm and not of a state. The reading is
 
 ### I.9.f — The Scale Is $m$ and the Boost Is the Motion
 
-On a timelike four-momentum $\tilde Q_H=\varrho\tilde U_{\mathrm b}$ with $\varrho=m$, and $H=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$.
+On a timelike four-momentum $\tilde Q_H=\varrho\tilde U_{\mathrm b}$ with $\varrho=m$, and $H=\varrho^{2}\cosh\theta_{\mathrm{rap}}$.
 
-The polar factor of the previous entry separates into a scale and a boost, and the two are multiplied. The scale is $m$ and the boost is the motion, and the Hermitian norm is the product of the two, with the factor $\cosh\theta_{\mathrm{rpd}}$ carrying how much the motion has inflated the amplitude.
+The polar factor of the previous entry separates into a scale and a boost, and the two are multiplied. The scale is $m$ and the boost is the motion, and the Hermitian norm is the product of the two, with the factor $\cosh\theta_{\mathrm{rap}}$ carrying how much the motion has inflated the amplitude.
 
-The physical interpretation is that an amplitude is not a mass. The amplitude of the previous entry is mass times boost, and it equals the mass only in the frame where the element is at rest. The previous entry said this with the Hermitian norm; this entry says it with the norm, and the two statements are one: $\lvert N\rvert=\varrho^{2}$ and $H=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, so the ratio of the amplitude to the mass is the Lorentz factor.
+The physical interpretation is that an amplitude is not a mass. The amplitude of the previous entry is mass times boost, and it equals the mass only in the frame where the element is at rest. The previous entry said this with the Hermitian norm; this entry says it with the norm, and the two statements are one: $\lvert N\rvert=\varrho^{2}$ and $H=\varrho^{2}\cosh\theta_{\mathrm{rap}}$, so the ratio of the amplitude to the mass is the Lorentz factor.
 
 The identity $\varrho=m$ uses $N=-m^{2}$, and it is a reading of the sector. That the scale is $m$ in every frame is a property of the decomposition and not a dynamical theorem.
 
@@ -520,7 +520,7 @@ The family $\tilde Q(\theta)=Re^{-\theta/2}\omega\exp(i\theta\vec u_{\mathrm b}/
 
 The element has a limit and its factors do not. The scale collapses and the rapidity diverges, and the product stays finite because the divergence is exponential in both directions. The Hermitian norm converges to a finite value, so the amplitude of the previous entry converges too; only the word fails, and it fails at the limit and not before it.
 
-The physical interpretation is that the massless limit is a limit of a product and not of a parameter. A massless particle is not a particle with a small mass: the limit is taken along a family in which the mass and the boost move together, and no member of the family is massless. The statement that a massless particle has no rest frame is the statement that the rapidity is unbounded, read at the limit. For the material momentum the data are $K=2E$, $\omega=i$, $\vec u_{\mathrm b}=-\vec p/\lvert\vec p\rvert$, $\tilde u_{\mathrm r}=e_t$ and $\theta=2\theta_{\mathrm{rpd}}$, and the limit is $\tilde P_\Phi$ itself to a relative defect $e^{-2\theta_{\mathrm{rpd}}}$.
+The physical interpretation is that the massless limit is a limit of a product and not of a parameter. A massless particle is not a particle with a small mass: the limit is taken along a family in which the mass and the boost move together, and no member of the family is massless. The statement that a massless particle has no rest frame is the statement that the rapidity is unbounded, read at the limit. For the material momentum the data are $K=2E$, $\omega=i$, $\vec u_{\mathrm b}=-\vec p/\lvert\vec p\rvert$, $\tilde u_{\mathrm r}=e_t$ and $\theta=2\theta_{\mathrm{rap}}$, and the limit is $\tilde P_\Phi$ itself to a relative defect $e^{-2\theta_{\mathrm{rap}}}$.
 
 The family is one path to the cone, and the limiting element depends on the path through the direction and the rotor. The statement is about limits of a family and not about a canonical degeneration.
 
@@ -610,7 +610,7 @@ The quaternionic norm is the multiplicative measure of the algebra; its vanishin
 | the scale and the phase | $\varrho$ the geometric mean of the eigenvalue moduli, $\theta_{\mathrm{pha}}$ the mean of their phases |
 | the word | $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$, of real dimensions $1+1+3+3=8$ |
 | the two bracketings | $\tilde Q_H=\varrho\tilde U_{\mathrm b}$ and $\tilde Q_0=e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$ |
-| the amplitude law | $H=\lvert N\rvert\cosh\theta_{\mathrm{rpd}}$, so $H=\lvert N\rvert$ exactly at zero rapidity |
+| the amplitude law | $H=\lvert N\rvert\cosh\theta_{\mathrm{rap}}$, so $H=\lvert N\rvert$ exactly at zero rapidity |
 | the cone pair | $\tilde Q_H=ae_t+i\vec W/(2a)$, $\lvert\vec W\rvert=2a^{2}$, $\tilde Q_0=\tilde Q/(2a)$, $H(\tilde Q_0)=\tfrac12$ |
 | the rank | $2$ off the cone, $1$ on the nonzero cone, $0$ at the origin |
 | the material sector | $N=-p_0^{2}+\lvert\vec p\rvert^{2}$; phase $1$ spacelike, $i$ timelike; scale $m$ timelike |
@@ -640,7 +640,7 @@ The three statements to carry away are these. The quaternionic norm is the only 
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | the modulus, the principal square root of $N$ in $\mathcal H$ |
 | $\varrho,\ \theta_{\mathrm{pha}}$ | the scale $\varrho=\lvert N\rvert^{1/2}$ and the phase angle |
 | $\theta_{\mathrm{pha}}$ | the phase angle of the modulus, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ |
-| $\theta_{\mathrm{rpd}}$ | the rapidity, written $\Xi$ in the previous entry |
+| $\theta_{\mathrm{rap}}$ | the rapidity, written $\Xi$ in the previous entry |
 | $\theta_{\mathrm{axr}}$ | the rotor angle, written $\Theta$ in the previous entry |
 | $\vec u_{\mathrm b},\ \vec u_{\mathrm r}$ | the boost axis and the rotor axis, real unit three-vectors |
 | $\tilde U_{\mathrm b},\ \tilde u_{\mathrm r}$ | the boost, Hermitian positive of norm one, and the rotor, a unit real quaternion |

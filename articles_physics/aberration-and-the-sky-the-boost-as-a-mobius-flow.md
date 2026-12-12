@@ -79,13 +79,13 @@ $$
 \tilde X=\tfrac12\bigl(e_t+i\sin\theta\,\vec e_x+i\cos\theta\,\vec e_z\bigr)
 $$
 
-and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+\,i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec e_z$ by the congruence, with $\tanh\theta_{\mathrm{rpd}}=\beta$:
+and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{rap}}}{2}+\,i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec e_z$ by the congruence, with $\tanh\theta_{\mathrm{rap}}=\beta$:
 
 $$
 \tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}.
 $$
 
-The transformed element is again null, and its time component is $\tfrac12(\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\cos\theta)$. Dividing the $z$ component by the time component gives
+The transformed element is again null, and its time component is $\tfrac12(\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\cos\theta)$. Dividing the $z$ component by the time component gives
 
 $$
 \cos\theta'=\frac{\cos\theta+\beta}{1+\beta\cos\theta},
@@ -106,7 +106,7 @@ In the coordinate $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$ a boost along $z$
 $$
 z\longmapsto\digamma_{\mathrm{mlt}} z,
 \qquad
-\digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rpd}}}=\sqrt{\frac{1+\beta}{1-\beta}} .
+\digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rap}}}=\sqrt{\frac{1+\beta}{1-\beta}} .
 $$
 
 The verification is exact: at $\beta=0.6$ the ratio $z'/z$ is $2.000000000$ for three different sky points, and $\sqrt{(1+\beta)/(1-\beta)}=2$ for that velocity.
@@ -158,7 +158,7 @@ A Möbius map is classified by its fixed points and by its multiplier, and the t
 | parabolic | $z\mapsto z+1$ | one, double | a null translation, the wall element |
 | loxodromic | $z\mapsto\digamma_{\mathrm{mlt}} z$, $\lvert\digamma_{\mathrm{mlt}}\rvert\neq1$ | two, the axis directions | a boost times a rotation about the axis |
 
-The multiplier is the frame's spectrum read on the sky: $\lvert\digamma_{\mathrm{mlt}}\rvert=e^{\theta_{\mathrm{rpd}}}$ and $\arg\digamma_{\mathrm{mlt}}=\theta_{\mathrm{axr}}$. So a boost is the loxodromic case with $\digamma_{\mathrm{mlt}}$ real and positive, a rotation is the elliptic case with $\lvert\digamma_{\mathrm{mlt}}\rvert=1$, and the parabolic case is the one whose multiplier is $1$ with a single fixed point — the unipotent element that the exponential chart reaches only in a limit. A pure boost therefore sits in the loxodromic class, and the word "hyperbolic" used above is the name of the real-positive subcase.
+The multiplier is the frame's spectrum read on the sky: $\lvert\digamma_{\mathrm{mlt}}\rvert=e^{\theta_{\mathrm{rap}}}$ and $\arg\digamma_{\mathrm{mlt}}=\theta_{\mathrm{axr}}$. So a boost is the loxodromic case with $\digamma_{\mathrm{mlt}}$ real and positive, a rotation is the elliptic case with $\lvert\digamma_{\mathrm{mlt}}\rvert=1$, and the parabolic case is the one whose multiplier is $1$ with a single fixed point — the unipotent element that the exponential chart reaches only in a limit. A pure boost therefore sits in the loxodromic class, and the word "hyperbolic" used above is the name of the real-positive subcase.
 
 ### The Cross-Ratio Check
 
@@ -257,8 +257,8 @@ The sky is the sphere of null directions, coordinatised by $z=\cot(\theta/2)e^{i
 | $\theta,\theta_{\mathrm{azm}}$ | polar angle and azimuth on the sky |
 | $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$ | the sky coordinate adapted to the boost |
 | $\beta$ | speed |
-| $\theta_{\mathrm{rpd}}=\operatorname{artanh}\beta$ | rapidity |
-| $\digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rpd}}}$ | the Möbius dilation |
+| $\theta_{\mathrm{rap}}=\operatorname{artanh}\beta$ | rapidity |
+| $\digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rap}}}$ | the Möbius dilation |
 | $\Omega$ | the conformal factor |
 
 ## Further Reading

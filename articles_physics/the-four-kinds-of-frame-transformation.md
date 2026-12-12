@@ -63,7 +63,7 @@ The element is conjugate to a rotation. The whole rotation subgroup is elliptic,
 $\tau$ real with $\lvert\tau\rvert>2$. Then $\tau^{2}-4>0$ and the eigenvalues are real and distinct with product one:
 
 $$
-\eta_{\pm}=\pm e^{\pm\theta_{\mathrm{rpd}}/2},\qquad \lvert\tau\rvert=2\cosh\tfrac{\theta_{\mathrm{rpd}}}{2},\qquad\theta_{\mathrm{rpd}}>0,
+\eta_{\pm}=\pm e^{\pm\theta_{\mathrm{rap}}/2},\qquad \lvert\tau\rvert=2\cosh\tfrac{\theta_{\mathrm{rap}}}{2},\qquad\theta_{\mathrm{rap}}>0,
 $$
 
 with the sign $+$ when $\tau>2$ and $-$ when $\tau<-2$. The element is conjugate to a boost. Every boost is hyperbolic.
@@ -99,7 +99,7 @@ A conjugacy class of $SL_2(\mathbb{C})$ is determined by its eigenvalues, which 
 | class | $\tau$ | eigenvalues | representative |
 |---|---|---|---|
 | elliptic | $2\cos\tfrac{\theta_{\mathrm{axr}}}{2}$, $\lvert\tau\rvert<2$ | $e^{\pm i\theta_{\mathrm{axr}}/2}$ | rotation through $\theta_{\mathrm{axr}}$ |
-| hyperbolic | $\pm2\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}$, $\lvert\tau\rvert>2$ | $\pm e^{\pm\theta_{\mathrm{rpd}}/2}$ | boost of rapidity $\theta_{\mathrm{rpd}}$ |
+| hyperbolic | $\pm2\cosh\tfrac{\theta_{\mathrm{rap}}}{2}$, $\lvert\tau\rvert>2$ | $\pm e^{\pm\theta_{\mathrm{rap}}/2}$ | boost of rapidity $\theta_{\mathrm{rap}}$ |
 | parabolic | $\pm2$ | $\pm1$ double | $e_t\pm\tilde X$, $\tilde X$ null |
 | loxodromic | $2r\cos\tfrac{\theta_{\mathrm{axr}}}{2}+i(\ldots)$ | $re^{i\theta_{\mathrm{axr}}/2}$, $r^{-1}e^{-i\theta_{\mathrm{axr}}/2}$ | boost times rotation, same axis |
 
@@ -205,7 +205,7 @@ The parabolic class is not a measure-zero accident: each of the two parabolic cl
 
 ### The Elliptic Boundary
 
-$\lvert\tau\rvert\to2$ from below is a rotation whose angle tends to $0$ or $2\pi$; from above is a boost whose rapidity tends to $0$ with a sign of trace fixed by the sheet. So the same boundary is approached from two sides by two different one-parameter families, and the boundary point itself is a unipotent element and belongs to neither. Note also that infinite rapidity is *not* on this boundary: a boost of rapidity $\theta_{\mathrm{rpd}}$ has $\lvert\tau\rvert=2\cosh(\theta_{\mathrm{rpd}}/2)$, which runs to infinity, so the light-like limit is at infinity and not at $\lvert\tau\rvert=2$.
+$\lvert\tau\rvert\to2$ from below is a rotation whose angle tends to $0$ or $2\pi$; from above is a boost whose rapidity tends to $0$ with a sign of trace fixed by the sheet. So the same boundary is approached from two sides by two different one-parameter families, and the boundary point itself is a unipotent element and belongs to neither. Note also that infinite rapidity is *not* on this boundary: a boost of rapidity $\theta_{\mathrm{rap}}$ has $\lvert\tau\rvert=2\cosh(\theta_{\mathrm{rap}}/2)$, which runs to infinity, so the light-like limit is at infinity and not at $\lvert\tau\rvert=2$.
 
 ## Summary
 
@@ -217,7 +217,7 @@ The Lorentz group has four conjugacy classes, classified by the trace $\tau=2Q_t
 |---|---|
 | $\tau=2Q_t$ | the trace of the matrix, the classifier |
 | $\theta_{\mathrm{axr}}$ | the elliptic angle, i.e. the rotation angle of the elliptic class |
-| $\theta_{\mathrm{rpd}}$ | the hyperbolic rapidity of the hyperbolic class |
+| $\theta_{\mathrm{rap}}$ | the hyperbolic rapidity of the hyperbolic class |
 | $\mu=re^{i\theta_{\mathrm{axr}}/2}$ | the loxodromic eigenvalue, $\theta_{\mathrm{axr}}$ its phase angle |
 | unipotent | $e_t+\tilde X$ with $\tilde X^{2}=0$, $\tilde X\neq0$ |
 | fixed null direction | a light-like direction preserved by the transformation |

@@ -80,7 +80,7 @@ The last point is where a blanket repair fails. The algebra has two involutions 
 
 So the replacement of $U^{-1}$ by $U^{*}$ is silent in the compact articles, and it is wrong on the Lorentz slice. There the correct rewrite is $U^{-1}\to U^{\natural}$. The example is the boost rotor of *Exercise: Duality Rotation and the Riemann–Silberstein Vector*,
 $$
-\tilde U_{\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 \qquad
 \tilde U_{\mathrm b}^{*}=\tilde U_{\mathrm b},
 \qquad

@@ -184,6 +184,7 @@ which for a matrix is $\bigl(\operatorname{tr}(X^{*}X)\bigr)^{1/2}$, the norm th
 | $\mathrm{cov}$ | the universal cover here, the covariant fundamental solution there |
 | $\mathrm{cts}$ | the continuous dual |
 | $\mathrm{def}$ | the defining spin; the deformation stratum |
+| $\mathrm{bst}$ | the boost parameter of the hyperbolic factor, $\theta_{\mathrm{bst}}$; equal to the parameter of a boost rotor, and twice the parameter of the corresponding four-vector factor, $\mathcal B_\Psi=\tilde U_{\mathrm b}^{-2}$, which is the factor of two of the polar decomposition |
 | $\mathrm{dfc}$ | the defective part, $\Sigma_{\mathrm{dfc},10}$ |
 | $\mathrm{dif}$ | the difference, or antisymmetrised, product |
 | $\mathrm{est}$ | an unbiased estimator |

@@ -12,13 +12,13 @@
 $G=SL_2(\mathbb{C})$ has the minimal parabolic subgroup
 
 $$
-B=MAN,\qquad M=\bigl\{\operatorname{diag}(e^{i\theta_{\mathrm{axr}}/2},e^{-i\theta_{\mathrm{axr}}/2})\bigr\},\quad A=\bigl\{\operatorname{diag}(e^{\theta_{\mathrm{rpd}}/2},e^{-\theta_{\mathrm{rpd}}/2})\bigr\},\quad N=\bigl\{\begin{pmatrix}1&z\\0&1\end{pmatrix}\bigr\},
+B=MAN,\qquad M=\bigl\{\operatorname{diag}(e^{i\theta_{\mathrm{axr}}/2},e^{-i\theta_{\mathrm{axr}}/2})\bigr\},\quad A=\bigl\{\operatorname{diag}(e^{\theta_{\mathrm{rap}}/2},e^{-\theta_{\mathrm{rap}}/2})\bigr\},\quad N=\bigl\{\begin{pmatrix}1&z\\0&1\end{pmatrix}\bigr\},
 $$
 
 with $M$ compact, $A$ the boost and $N$ the null translations; the quotient $G/B$ is the sky, $\mathbb{CP}^{1}$. A character of $B$ is fixed by two data,
 
 $$
-\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}\bigl(m(\theta_{\mathrm{axr}})a(\theta_{\mathrm{rpd}})n\bigr)=e^{in_{\mathrm{par}}\theta_{\mathrm{axr}}}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rpd}}},\qquad n_{\mathrm{par}}\in\tfrac12\mathbb{Z},\quad \digamma_{\mathrm{par}}\in\mathbb{C},
+\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}\bigl(m(\theta_{\mathrm{axr}})a(\theta_{\mathrm{rap}})n\bigr)=e^{in_{\mathrm{par}}\theta_{\mathrm{axr}}}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}},\qquad n_{\mathrm{par}}\in\tfrac12\mathbb{Z},\quad \digamma_{\mathrm{par}}\in\mathbb{C},
 $$
 
 and the induced representation $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}=\operatorname{Ind}_B^G\chi$ acts on sections of a line bundle over the sky, $\digamma_{\mathrm{par}}$ being the exponent, the weight with which the boost subgroup rescales the fibre.
@@ -27,19 +27,19 @@ This is the right starting point because every irreducible admissible representa
 
 ### 2. The principal series: imaginary exponent, ordinary inner product
 
-The principal series is $\digamma_{\mathrm{par}}=i\rho$ with $\rho\in\mathbb{R}$, and the character is then unitary, since $\lvert e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rpd}}}\rvert=1$ for real $\theta_{\mathrm{rpd}}$ — a character into the unit circle. Induction preserves unitarity when the inducing character is unitary and the inducing subgroup is closed and unimodular-compatible; concretely the inner product
+The principal series is $\digamma_{\mathrm{par}}=i\rho$ with $\rho\in\mathbb{R}$, and the character is then unitary, since $\lvert e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}}\rvert=1$ for real $\theta_{\mathrm{rap}}$ — a character into the unit circle. Induction preserves unitarity when the inducing character is unitary and the inducing subgroup is closed and unimodular-compatible; concretely the inner product
 
 $$
 \langle f_1,f_2\rangle=\int_{G/B}\overline{f_1(x)}f_2(x)\,d\mu(x)
 $$
 
-on $L^{2}$ sections is invariant, because the cocycle appearing when the group acts is $\chi$ evaluated on the $B$-component and its modulus is one — the invariance of the inner product *is* the statement $\lvert\chi\rvert=1$. That is the whole proof, and the contrast with the finite-dimensional case is exact: there the same computation produces the factor $e^{(n_{\mathrm{par}}+n)\theta_{\mathrm{rpd}}}$, whose modulus is not one, and the representation fails.
+on $L^{2}$ sections is invariant, because the cocycle appearing when the group acts is $\chi$ evaluated on the $B$-component and its modulus is one — the invariance of the inner product *is* the statement $\lvert\chi\rvert=1$. That is the whole proof, and the contrast with the finite-dimensional case is exact: there the same computation produces the factor $e^{(n_{\mathrm{par}}+n)\theta_{\mathrm{rap}}}$, whose modulus is not one, and the representation fails.
 
 The labels are $(i\rho,n_{\mathrm{par}})$ with $\rho\in\mathbb{R}$ and $2n_{\mathrm{par}}\in\mathbb{Z}$ — one continuous and one discrete — the continuous label replacing the finite-dimensional defect $\tfrac12(j_1+j_2)$, the growth it measured being absent because the parameter is imaginary. This is the home of the massless and continuous-spin representations: $\rho$ is the continuous-spin parameter, $n_{\mathrm{par}}$ a helicity-like charge, and the massless representations sit at the boundary values of $\rho$ where the module becomes reducible.
 
 ### 3. The complementary series: real exponent, nonlocal inner product
 
-The complementary series is $\digamma_{\mathrm{par}}$ real with $0<\lvert\digamma_{\mathrm{par}}\rvert<1$, the same inducing data and a *different* inner product. For real $\digamma_{\mathrm{par}}$ the character has modulus $e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rpd}}}\neq1$, so the $L^{2}$ inner product is not invariant — the group action rescales sections by a positive factor depending on the point — and the naive product is not the one to use. Instead one uses the intertwining operator
+The complementary series is $\digamma_{\mathrm{par}}$ real with $0<\lvert\digamma_{\mathrm{par}}\rvert<1$, the same inducing data and a *different* inner product. For real $\digamma_{\mathrm{par}}$ the character has modulus $e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}}\neq1$, so the $L^{2}$ inner product is not invariant — the group action rescales sections by a positive factor depending on the point — and the naive product is not the one to use. Instead one uses the intertwining operator
 
 $$
 (J_{\digamma_{\mathrm{par}}}f)(x)=\int_{G/B}\lvert c(x,y)\rvert^{-1-\digamma_{\mathrm{par}}}f(y)\,d\mu(y),
@@ -100,4 +100,4 @@ The unitary dual of the Lorentz group is one induced catalogue: the imaginary ex
 
 - The Rankin–Selberg-style details of the intertwining operator, the non-degeneracy condition on the discrete-series labels, and the Summary of Notation and Further Reading.
 
-Kept: the $MAN$ decomposition with all three subgroups named and the sky identification; the character with both parameters and their ranges; the exponent's meaning; the subquotient theorem and its consequence; both parameter identifications; the principal range, modulus-one argument, the $L^{2}$ inner product, the cocycle reason and the finite-dimensional contrast with $e^{(n_{\mathrm{par}}+n)\theta_{\mathrm{rpd}}}$; the principal labels with $\tfrac12\mathbb{Z}$; the massless and continuous-spin placement; the complementary range, the failure of the $L^{2}$ product, the full intertwining kernel, the positivity range and the indefiniteness outside; the parameter-plane reading of the name; the discrete series definition, the rank criterion with both ranks, its labels and the below-versus-above contrast; the temperedness definition with $L^{2+\epsilon}$ and the status of all three series; the Plancherel support and the measure-zero statement; the $\pm1$ degeneration with the spin-chain comparison; the integer reducibility points; the $\digamma_{\mathrm{par}}=0$ double role and the spherical caveat; the $n_{\mathrm{par}}=0$ case and the matrix-valued kernel; the contragredient rule with both series' behaviours; the three-row label table; the not-mass-and-spin warning with the fibre picture; the Casimir's real value, monotonicity and reducibility agreement; the no-growth reading; the massless boundary statement; the thermal and cosmological uses with the scaling-dimension and unitarity-bound bridge; and all four disclaimers.
+Kept: the $MAN$ decomposition with all three subgroups named and the sky identification; the character with both parameters and their ranges; the exponent's meaning; the subquotient theorem and its consequence; both parameter identifications; the principal range, modulus-one argument, the $L^{2}$ inner product, the cocycle reason and the finite-dimensional contrast with $e^{(n_{\mathrm{par}}+n)\theta_{\mathrm{rap}}}$; the principal labels with $\tfrac12\mathbb{Z}$; the massless and continuous-spin placement; the complementary range, the failure of the $L^{2}$ product, the full intertwining kernel, the positivity range and the indefiniteness outside; the parameter-plane reading of the name; the discrete series definition, the rank criterion with both ranks, its labels and the below-versus-above contrast; the temperedness definition with $L^{2+\epsilon}$ and the status of all three series; the Plancherel support and the measure-zero statement; the $\pm1$ degeneration with the spin-chain comparison; the integer reducibility points; the $\digamma_{\mathrm{par}}=0$ double role and the spherical caveat; the $n_{\mathrm{par}}=0$ case and the matrix-valued kernel; the contragredient rule with both series' behaviours; the three-row label table; the not-mass-and-spin warning with the fibre picture; the Casimir's real value, monotonicity and reducibility agreement; the no-growth reading; the massless boundary statement; the thermal and cosmological uses with the scaling-dimension and unitarity-bound bridge; and all four disclaimers.

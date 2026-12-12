@@ -185,7 +185,7 @@ For a central phase $\tilde U=e^{i\theta_{\mathrm{pha}}}e_t$ the congruence is t
 
 ### The Time Axis Under the Adjoint
 
-Take a boost of rapidity $\theta_{\mathrm{rpd}}$ along $\vec u_{\mathrm b}$ and the timelike element $ie_t$. Then
+Take a boost of rapidity $\theta_{\mathrm{rap}}$ along $\vec u_{\mathrm b}$ and the timelike element $ie_t$. Then
 
 $$
 \mathrm{Ad}_{\tilde U_{\mathrm b}}(ie_t)=\tilde U_{\mathrm b}\,ie_t\,\tilde U_{\mathrm b}^{-1}=ie_t,
@@ -201,10 +201,10 @@ The same element under the congruence gives
 
 $$
 \mathrm{Cg}_{\tilde U_{\mathrm b}}(ie_t)=ie_t\tilde U_{\mathrm b}\tilde U_{\mathrm b}^{*}
-=i\cosh\theta_{\mathrm{rpd}}\,e_t-\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+=i\cosh\theta_{\mathrm{rap}}\,e_t-\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
 $$
 
-which is the four-velocity of a frame moving with speed $\tanh\theta_{\mathrm{rpd}}$ along $-\vec u_{\mathrm b}$. The sign is the passive reading: the frame is boosted along $+\vec u_{\mathrm b}$ and the coordinate velocity of the original rest frame is reversed.
+which is the four-velocity of a frame moving with speed $\tanh\theta_{\mathrm{rap}}$ along $-\vec u_{\mathrm b}$. The sign is the passive reading: the frame is boosted along $+\vec u_{\mathrm b}$ and the coordinate velocity of the original rest frame is reversed.
 
 So the congruence moves the time axis, and it moves it by exactly the Lorentz transformation. Verified numerically at rapidity $0.8$: the image is $1.337435\,i e_t-0.888106\,\vec u_{\mathrm b}$ against $\cosh 0.8=1.337435$ and $\sinh 0.8=0.888106$.
 

@@ -33,7 +33,7 @@ The equation constrains the four and does not determine them: the Dirac equation
 
 ### 3. The current and the spin separate the same way, for different reasons
 
-Both formulations separate current from spin: his current is $\rho v_\imath$ and the word's is $\rho_{\mathrm{num}}\tilde V_\Phi$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rpd}}$ and $\vec u_{\mathrm b}$; his spin density is $\rho w_\imath$ and the word's is $\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$ and $\vec u_{\mathrm r}$; neither reads the other's angle, his $\theta$ or the word's $\theta_{\mathrm{pha}}$. The separation is the same and the reason is not: in the tensor formulation the current and the spin are different bilinears, while in the word the current reads the Hermitian factor and the spin reads the real rotor.
+Both formulations separate current from spin: his current is $\rho v_\imath$ and the word's is $\rho_{\mathrm{num}}\tilde V_\Phi$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rap}}$ and $\vec u_{\mathrm b}$; his spin density is $\rho w_\imath$ and the word's is $\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$ and $\vec u_{\mathrm r}$; neither reads the other's angle, his $\theta$ or the word's $\theta_{\mathrm{pha}}$. The separation is the same and the reason is not: in the tensor formulation the current and the spin are different bilinears, while in the word the current reads the Hermitian factor and the spin reads the real rotor.
 
 ### 4. The domain is smaller in the word
 

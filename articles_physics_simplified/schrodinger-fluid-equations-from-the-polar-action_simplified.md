@@ -51,7 +51,7 @@ $$
 \partial_{t'}\rho+\vec\nabla_\Phi\cdot\left(\rho\vec v\right)=0,\qquad \vec v=\frac{\vec\nabla_\Phi S}{m}.
 $$
 
-**It is a coordinate's equation and not a construction**: the equation route obtains continuity by multiplying the wave equation by $\Xi^{\star}$ and subtracting its conjugate, whereas here nothing is constructed. **It closes on its own**, since it contains $\rho$ and $\vec v$ and no other object. **And the conserved object is the density**: in the element-valued writing it was the charge density $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, and with a scalar field the Lorentz factor is $1$ and the two coincide.
+**It is a coordinate's equation and not a construction**: the equation route obtains continuity by multiplying the wave equation by $\Xi^{\star}$ and subtracting its conjugate, whereas here nothing is constructed. **It closes on its own**, since it contains $\rho$ and $\vec v$ and no other object. **And the conserved object is the density**: in the element-valued writing it was the charge density $\varrho^{2}\cosh\theta_{\mathrm{rap}}$, and with a scalar field the Lorentz factor is $1$ and the two coincide.
 
 ### 5. The scale's equation is guidance
 

@@ -36,10 +36,10 @@ $$
 
 The word has a second face, in which the boost and the rotor are written as exponentials. Each of the two unit factors is the exponential of one real parameter along one real unit axis, and the two factors differ in the nature of the axis.
 
-The boost $\tilde U_{\mathrm b}$ is the Hermitian positive definite factor of norm one. Its axis $\vec u_{\mathrm b}$ is a real unit vector and its parameter is the rapidity $\theta_{\mathrm{rpd}}\ge0$, and the imaginary unit in front of the axis makes it a Lorentz boost,
+The boost $\tilde U_{\mathrm b}$ is the Hermitian positive definite factor of norm one. Its axis $\vec u_{\mathrm b}$ is a real unit vector and its parameter is the rapidity $\theta_{\mathrm{bst}}\ge0$, and the imaginary unit in front of the axis makes it a Lorentz boost,
 
 $$
-\tilde U_{\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr).
+\tilde U_{\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr).
 $$
 
 The rotor $\tilde u_{\mathrm r}$ is a unit real quaternion, an element of $SU(2)$. Its axis $\vec u_{\mathrm r}$ is a real unit vector and its parameter is the rotor angle $\theta_{\mathrm{axr}}\in[0,2\pi]$, and the axis enters without an imaginary unit, so the exponential is an ordinary cosine and sine and the factor is a spatial rotation,
@@ -51,7 +51,7 @@ $$
 The two exponentials are the two unit factors of the word, and the word reads
 
 $$
-\boxed{\;\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\;}
+\boxed{\;\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
 The boxed equality is the **complete polar decomposition** of the biquaternion in its exponential face. It holds on the $\natural$-regular elements, those with nonzero quaternionic norm $\langle\tilde Q\rangle_{\natural}\neq0$, equivalently on the invertible biquaternions. The scale and the phase are the logarithm and the argument of the modulus. The four factors regroup in three ways, one per pairing, and the table below gives the three usual decompositions.
@@ -243,7 +243,7 @@ Combining the two splits, with each unit factor written as an exponential of one
 $$
 \boxed{\;
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
-=\varrho\,e^{i\theta_{\mathrm{pha}}}\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)
+=\varrho\,e^{i\theta_{\mathrm{pha}}}\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)
 \;}
 $$
 
@@ -252,7 +252,7 @@ with
 $$
 \varrho>0,\qquad
 \theta_{\mathrm{pha}}\in\Bigl(-\frac{\pi}{2},\frac{\pi}{2}\Bigr],\qquad
-\theta_{\mathrm{rpd}}\ge0,\qquad
+\theta_{\mathrm{bst}}\ge0,\qquad
 \theta_{\mathrm{axr}}\in[0,2\pi],
 $$
 
@@ -264,7 +264,7 @@ The closed forms and the exponentials are the same four factors, and the table g
 |---|---|---|---|---|---|
 | $\varrho$ | $\varrho=\lvert\langle\tilde Q\rangle_{\natural}\rvert^{1/2}$ | $\ln \varrho$ | $\varrho>0$ | $1$ | positive real, central |
 | $e^{i\theta_{\mathrm{pha}}}$ | $e^{i\theta_{\mathrm{pha}}}=\varrho\,e^{i\theta_{\mathrm{pha}}}/\varrho$ | $i\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{pha}}\in(-\frac{\pi}{2},\frac{\pi}{2}]$ | $1$ | unit complex scalar, central |
-| $\tilde U_{\mathrm b}$ | $(\tilde U\tilde U^{*})^{1/2}$, or $\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | $i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | $\theta_{\mathrm{rpd}}\ge0$, $\vec u_{\mathrm b}\in S^{2}$ | $3$ | Hermitian positive definite, norm one |
+| $\tilde U_{\mathrm b}$ | $(\tilde U\tilde U^{*})^{1/2}$, or $\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | $i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | $\theta_{\mathrm{bst}}\ge0$, $\vec u_{\mathrm b}\in S^{2}$ | $3$ | Hermitian positive definite, norm one |
 | $\tilde u_{\mathrm r}$ | $\tilde U_{\mathrm b}^{-1}\tilde U$, or $\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | $\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | $\theta_{\mathrm{axr}}\in[0,2\pi]$, $\vec u_{\mathrm r}\in S^{2}$ | $3$ | unit real quaternion, $SU(2)$ |
 
 The four dimensions add to eight, $8=1+1+3+3$, the real dimension of the algebra. The scale and the phase are central and commute with the other two; the boost and the rotor do not commute, and their order is part of the definition: the boost is the left Hermitian factor, so the word is boost then rotor. The other order gives a different pair, $\tilde u_{\mathrm r}\tilde U_{\mathrm b}=(\tilde u_{\mathrm r}\tilde U_{\mathrm b}\tilde u_{\mathrm r}^{-1})\tilde u_{\mathrm r}$, equal to the first exactly when the boost and the rotor commute.
@@ -288,9 +288,9 @@ The four separate factors are not continuous across the negative real axis of th
 Let
 
 $$
-c_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2},
+c_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2},
 \qquad
-s_{\mathrm b}=\sinh\frac{\theta_{\mathrm{rpd}}}{2},
+s_{\mathrm b}=\sinh\frac{\theta_{\mathrm{bst}}}{2},
 \qquad
 c_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2},
 \qquad
@@ -337,7 +337,7 @@ The data are
 $$
 \underbrace{1}_{\ln \varrho}
 +\underbrace{1}_{\theta_{\mathrm{pha}}}
-+\underbrace{1+2}_{\theta_{\mathrm{rpd}},\vec u_{\mathrm b}}
++\underbrace{1+2}_{\theta_{\mathrm{bst}},\vec u_{\mathrm b}}
 +\underbrace{1+2}_{\theta_{\mathrm{axr}},\vec u_{\mathrm r}}
 =8,
 $$
@@ -352,7 +352,7 @@ $$
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},
 $$
 
-with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\frac{\pi}{2},\frac{\pi}{2}]$, $\tilde U_{\mathrm b}$ Hermitian positive of norm one, and $\tilde u_{\mathrm r}$ a unit real quaternion. Consequently it has the exponential word above; the axes are unique when $\theta_{\mathrm{rpd}}>0$ and $\theta_{\mathrm{axr}}\notin\{0,2\pi\}$.
+with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\frac{\pi}{2},\frac{\pi}{2}]$, $\tilde U_{\mathrm b}$ Hermitian positive of norm one, and $\tilde u_{\mathrm r}$ a unit real quaternion. Consequently it has the exponential word above; the axes are unique when $\theta_{\mathrm{bst}}>0$ and $\theta_{\mathrm{axr}}\notin\{0,2\pi\}$.
 
 *Proof.* The modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is the principal square root of $N$, and $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ has norm one. The matrix image of $\tilde U$ lies in $SL(2,\mathbb{C})$. The global Cartan decomposition
 
@@ -364,7 +364,7 @@ P=\{\text{positive Hermitian of determinant }1\},
 K=SU(2),
 $$
 
-gives a unique factorization $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with $\tilde U_{\mathrm b}\in P$ and $\tilde u_{\mathrm r}\in K$. A positive Hermitian determinant-one matrix is the exponential of a unique Hermitian traceless matrix, which is $i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ with $\theta_{\mathrm{rpd}}\ge0$ and a unit axis. A $*$-unitary determinant-one matrix is the exponential of an anti-Hermitian traceless matrix, which is $\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ with $\theta_{\mathrm{axr}}\in[0,2\pi]$. The endpoint $\theta_{\mathrm{axr}}=2\pi$ is the central rotor $-e_t$, where the axis is undefined. The scale and the phase are the polar coordinates of $\varrho\,e^{i\theta_{\mathrm{pha}}}$, unique in the branch.
+gives a unique factorization $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with $\tilde U_{\mathrm b}\in P$ and $\tilde u_{\mathrm r}\in K$. A positive Hermitian determinant-one matrix is the exponential of a unique Hermitian traceless matrix, which is $i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ with $\theta_{\mathrm{bst}}\ge0$ and a unit axis. A $*$-unitary determinant-one matrix is the exponential of an anti-Hermitian traceless matrix, which is $\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ with $\theta_{\mathrm{axr}}\in[0,2\pi]$. The endpoint $\theta_{\mathrm{axr}}=2\pi$ is the central rotor $-e_t$, where the axis is undefined. The scale and the phase are the polar coordinates of $\varrho\,e^{i\theta_{\mathrm{pha}}}$, unique in the branch.
 
 The proof uses only the invertibility of $\tilde Q$; the spectral condition $B^2\neq0$ enters only through the domain, not through the existence. This is why the theorem holds on the wall as it stands, with the same proof and the same ranges.
 
@@ -384,14 +384,14 @@ The uniqueness is a statement about the factors, not about a coordinate on the b
 
 ### The Degeneracies
 
-The boost axis is undefined at $\theta_{\mathrm{rpd}}=0$, where the boost is the identity. The rotor axis is undefined at $\theta_{\mathrm{axr}}=0$, where the rotor is the identity, and at $\theta_{\mathrm{axr}}=2\pi$, where the rotor is $-e_t$ for every axis. These are the usual coordinate singularities of polar coordinates; the element is smooth there and the word is unique.
+The boost axis is undefined at $\theta_{\mathrm{bst}}=0$, where the boost is the identity. The rotor axis is undefined at $\theta_{\mathrm{axr}}=0$, where the rotor is the identity, and at $\theta_{\mathrm{axr}}=2\pi$, where the rotor is $-e_t$ for every axis. These are the usual coordinate singularities of polar coordinates; the element is smooth there and the word is unique.
 
 | Parameter | Range | Unique? |
 |---|---|---|
 | $\varrho$ | $(0,\infty)$ | yes |
 | $\theta_{\mathrm{pha}}$ | $(-\frac{\pi}{2},\frac{\pi}{2}]$ | yes: the branch |
-| $\theta_{\mathrm{rpd}}$ | $[0,\infty)$ | yes |
-| $\vec u_{\mathrm b}$ | $S^2$ | no: undefined at $\theta_{\mathrm{rpd}}=0$ |
+| $\theta_{\mathrm{bst}}$ | $[0,\infty)$ | yes |
+| $\vec u_{\mathrm b}$ | $S^2$ | no: undefined at $\theta_{\mathrm{bst}}=0$ |
 | $\theta_{\mathrm{axr}}$ | $[0,2\pi]$ | yes |
 | $\vec u_{\mathrm r}$ | $S^2$ | no: undefined at $\theta_{\mathrm{axr}}\in\{0,2\pi\}$ |
 
@@ -505,13 +505,13 @@ On the sector $N\neq0$ and $B^2\neq0$. Here $\operatorname{Arg}$ is the principa
 
 $$
 \boxed{\;\tilde Q=\varrho e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
-=\varrho e^{i\theta_{\mathrm{pha}}}\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\;}
+=\varrho e^{i\theta_{\mathrm{pha}}}\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
 with the two unit factors
 
 $$
-\boxed{\;\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},\qquad
+\boxed{\;\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},\qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r}\;}
 $$
 
@@ -526,11 +526,11 @@ $$
 $$
 
 $$
-\boxed{\;\cosh\theta_{\mathrm{rpd}}=\frac{\lVert\tilde Q\rVert^2}{|N|},\qquad \theta_{\mathrm{rpd}}=\operatorname{arcosh}\frac{\lVert\tilde Q\rVert^2}{|N|}\;}
+\boxed{\;\cosh\theta_{\mathrm{bst}}=\frac{\lVert\tilde Q\rVert^2}{|N|},\qquad \theta_{\mathrm{bst}}=\operatorname{arcosh}\frac{\lVert\tilde Q\rVert^2}{|N|}\;}
 $$
 
 $$
-\boxed{\;C=\sqrt{\frac{\lVert\tilde Q\rVert^2+|N|}{2}},\qquad S=\sqrt{\frac{\lVert\tilde Q\rVert^2-|N|}{2}},\qquad \cosh\frac{\theta_{\mathrm{rpd}}}{2}=\frac{C}{\sqrt{|N|}},\qquad \sinh\frac{\theta_{\mathrm{rpd}}}{2}=\frac{S}{\sqrt{|N|}}\;}
+\boxed{\;C=\sqrt{\frac{\lVert\tilde Q\rVert^2+|N|}{2}},\qquad S=\sqrt{\frac{\lVert\tilde Q\rVert^2-|N|}{2}},\qquad \cosh\frac{\theta_{\mathrm{bst}}}{2}=\frac{C}{\sqrt{|N|}},\qquad \sinh\frac{\theta_{\mathrm{bst}}}{2}=\frac{S}{\sqrt{|N|}}\;}
 $$
 
 $$
@@ -554,7 +554,7 @@ $$
 \boxed{\;\vec u_{\mathrm r}=\frac{e^{-i\theta_{\mathrm{pha}}}\bigl(C\vec Q-iS(Q_t\vec u_{\mathrm b}+\vec u_{\mathrm b}\times\vec Q)\bigr)}{\bigl\lVert C\vec Q-iS(Q_t\vec u_{\mathrm b}+\vec u_{\mathrm b}\times\vec Q)\bigr\rVert}\;}
 $$
 
-The boost axis is undefined when $\theta_{\mathrm{rpd}}=0$; the rotor axis is undefined when $\theta_{\mathrm{axr}}\in\{0,2\pi\}$. The vector $\mathrm{Vect}\tilde u_{\mathrm r}$ is the vector part of $\tilde u_{\mathrm r}$. At $\theta_{\mathrm{rpd}}=0$ the boost is $e_t$, and the box for $\tilde u_{\mathrm r}$ reduces to $\tilde u_{\mathrm r}=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$.
+The boost axis is undefined when $\theta_{\mathrm{bst}}=0$; the rotor axis is undefined when $\theta_{\mathrm{axr}}\in\{0,2\pi\}$. The vector $\mathrm{Vect}\tilde u_{\mathrm r}$ is the vector part of $\tilde u_{\mathrm r}$. At $\theta_{\mathrm{bst}}=0$ the boost is $e_t$, and the box for $\tilde u_{\mathrm r}$ reduces to $\tilde u_{\mathrm r}=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$.
 
 *Proof.*
 
@@ -597,19 +597,19 @@ $$
 \tilde U\tilde U^*=\tilde U_{\mathrm b}\tilde u_{\mathrm r}\tilde u_{\mathrm r}^*\tilde U_{\mathrm b}^*=\tilde U_{\mathrm b}^2.
 $$
 
-With $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ and $\vec u_{\mathrm b}^2=-1$,
+With $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ and $\vec u_{\mathrm b}^2=-1$,
 
 $$
-\tilde U_{\mathrm b}^2=\cosh\theta_{\mathrm{rpd}}\,e_t+i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}.
+\tilde U_{\mathrm b}^2=\cosh\theta_{\mathrm{bst}}\,e_t+i\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b}.
 $$
 
-Comparing the scalar parts gives $\cosh\theta_{\mathrm{rpd}}=\lVert\tilde Q\rVert^2/|N|$ and $\theta_{\mathrm{rpd}}=\operatorname{arcosh}(\lVert\tilde Q\rVert^2/|N|)$; the argument is real because $\lVert\tilde Q\rVert^2\ge|N|$ by Cauchy–Schwarz. Comparing the vector parts gives $\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}=\vec a$, hence $\vec u_{\mathrm b}=\vec a/\lVert\vec a\rVert$ when $\theta_{\mathrm{rpd}}>0$. The box for $\tilde U_{\mathrm b}$ follows from $\cosh\frac{\theta_{\mathrm{rpd}}}{2}=\sqrt{(\lVert\tilde Q\rVert^2+|N|)/(2|N|)}$ and $\sinh\frac{\theta_{\mathrm{rpd}}}{2}=\sqrt{(\lVert\tilde Q\rVert^2-|N|)/(2|N|)}$.
+Comparing the scalar parts gives $\cosh\theta_{\mathrm{bst}}=\lVert\tilde Q\rVert^2/|N|$ and $\theta_{\mathrm{bst}}=\operatorname{arcosh}(\lVert\tilde Q\rVert^2/|N|)$; the argument is real because $\lVert\tilde Q\rVert^2\ge|N|$ by Cauchy–Schwarz. Comparing the vector parts gives $\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b}=\vec a$, hence $\vec u_{\mathrm b}=\vec a/\lVert\vec a\rVert$ when $\theta_{\mathrm{bst}}>0$. The box for $\tilde U_{\mathrm b}$ follows from $\cosh\frac{\theta_{\mathrm{bst}}}{2}=\sqrt{(\lVert\tilde Q\rVert^2+|N|)/(2|N|)}$ and $\sinh\frac{\theta_{\mathrm{bst}}}{2}=\sqrt{(\lVert\tilde Q\rVert^2-|N|)/(2|N|)}$.
 
-**The rotor.** The boost is Hermitian of norm one, so $\tilde U_{\mathrm b}^{-1}=\tilde U_{\mathrm b}^{\natural}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t-i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$. Therefore
+**The rotor.** The boost is Hermitian of norm one, so $\tilde U_{\mathrm b}^{-1}=\tilde U_{\mathrm b}^{\natural}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t-i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$. Therefore
 
 $$
 \tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U
-=\frac{1}{\varrho\,e^{i\theta_{\mathrm{pha}}}}\Bigl(\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t-i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\tilde Q.
+=\frac{1}{\varrho\,e^{i\theta_{\mathrm{pha}}}}\Bigl(\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t-i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\tilde Q.
 $$
 
 Substituting the half-angle values, and using $\varrho\,e^{i\theta_{\mathrm{pha}}}=\varrho e^{i\theta_{\mathrm{pha}}}$ and $\varrho^2=|N|$, gives the box for $\tilde u_{\mathrm r}$.
@@ -624,7 +624,7 @@ $$
 
 Taking the real part of the scalar part gives the box for $\theta_{\mathrm{axr}}$. Taking the norm of the vector part gives $\sin\frac{\theta_{\mathrm{axr}}}{2}=\lVert C\vec Q-iS(Q_t\vec u_{\mathrm b}+\vec u_{\mathrm b}\times\vec Q)\rVert/|N|$, and $\vec u_{\mathrm r}=\mathrm{Vect}\tilde u_{\mathrm r}/\sin\frac{\theta_{\mathrm{axr}}}{2}$ is the box for $\vec u_{\mathrm r}$.
 
-**The assembly.** The boost box gives $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ and the rotor box gives $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$; their product is $\tilde U_{\mathrm b}\tilde u_{\mathrm r}=\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$, which is the word.
+**The assembly.** The boost box gives $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ and the rotor box gives $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$; their product is $\tilde U_{\mathrm b}\tilde u_{\mathrm r}=\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$, which is the word.
 
 **Check.** For
 
@@ -632,7 +632,7 @@ $$
 \tilde Q=\Bigl(1-\frac{i}{2}\Bigr)e_t+\frac{1+i}{\sqrt2}\vec e_x+\frac{1}{\sqrt2}\vec e_y+\frac{i}{2}\vec e_z,
 $$
 
-one has $N=1$ and $\lVert\tilde Q\rVert^2=3$, hence $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{rpd}}=1.762747174$, $\vec a=2\sqrt2\,\vec e_x$ and $\vec u_{\mathrm b}=\vec e_x$. The boxes give
+one has $N=1$ and $\lVert\tilde Q\rVert^2=3$, hence $\varrho=1$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{bst}}=1.762747174$, $\vec a=2\sqrt2\,\vec e_x$ and $\vec u_{\mathrm b}=\vec e_x$. The boxes give
 
 $$
 \tilde U_{\mathrm b}=\sqrt2\,e_t+i\vec e_x,
@@ -667,13 +667,13 @@ since $Q_t^{-1}=(q_t-iq'_t)/(q_t^2+q_t'{}^2)$ and $\vec\Pi_{\mathrm{nil}}=\vec Q
 
 $$
 \boxed{\;\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})=\varrho e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
-=\varrho e^{i\theta_{\mathrm{pha}}}\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\;}
+=\varrho e^{i\theta_{\mathrm{pha}}}\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
 with the two unit factors
 
 $$
-\boxed{\;\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},\qquad
+\boxed{\;\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},\qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r}\;}
 $$
 
@@ -690,7 +690,7 @@ $$
 $$
 
 $$
-\boxed{\;\theta_{\mathrm{rpd}}=2\operatorname{arsinh}a\;}
+\boxed{\;\theta_{\mathrm{bst}}=2\operatorname{arsinh}a\;}
 $$
 
 $$
@@ -707,7 +707,7 @@ $$
 \tilde U_{\mathrm b}=\sqrt{1+a^2}\,e_t+\frac{i}{\sqrt{1+a^2}}\bigl(\vec B+\vec A\times\vec B\bigr)\;}
 $$
 
-On the scalar line $a=0$ one has $\vec\Pi_{\mathrm{nil}}=0$, $\theta_{\mathrm{rpd}}=0$, and $\theta_{\mathrm{axr}}=0$ if $\varepsilon=+1$, $\theta_{\mathrm{axr}}=2\pi$ if $\varepsilon=-1$; both axes are arbitrary.
+On the scalar line $a=0$ one has $\vec\Pi_{\mathrm{nil}}=0$, $\theta_{\mathrm{bst}}=0$, and $\theta_{\mathrm{axr}}=0$ if $\varepsilon=+1$, $\theta_{\mathrm{axr}}=2\pi$ if $\varepsilon=-1$; both axes are arbitrary.
 
 *Proof.*
 
@@ -743,21 +743,21 @@ $$
 \tilde U\tilde U^*=(1+2a^2)e_t+2i\bigl(\vec B+\vec A\times\vec B\bigr).
 $$
 
-**The boost.** Since $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with $\tilde u_{\mathrm r}$ $*$-unitary, $\tilde U\tilde U^*=\tilde U_{\mathrm b}^2$. With $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$,
+**The boost.** Since $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with $\tilde u_{\mathrm r}$ $*$-unitary, $\tilde U\tilde U^*=\tilde U_{\mathrm b}^2$. With $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$,
 
 $$
-\tilde U_{\mathrm b}^2=\cosh\theta_{\mathrm{rpd}}\,e_t+i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}.
+\tilde U_{\mathrm b}^2=\cosh\theta_{\mathrm{bst}}\,e_t+i\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b}.
 $$
 
-Comparing the scalar parts gives $\cosh\theta_{\mathrm{rpd}}=1+2a^2=1+2\sinh^2\frac{\theta_{\mathrm{rpd}}}{2}$, so $\sinh\frac{\theta_{\mathrm{rpd}}}{2}=a$, $\cosh\frac{\theta_{\mathrm{rpd}}}{2}=\sqrt{1+a^2}$ and $\theta_{\mathrm{rpd}}=2\operatorname{arsinh}a$. Comparing the vector parts gives $\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}=2(\vec B+\vec A\times\vec B)$. Since $\vec A\cdot\vec B=0$,
+Comparing the scalar parts gives $\cosh\theta_{\mathrm{bst}}=1+2a^2=1+2\sinh^2\frac{\theta_{\mathrm{bst}}}{2}$, so $\sinh\frac{\theta_{\mathrm{bst}}}{2}=a$, $\cosh\frac{\theta_{\mathrm{bst}}}{2}=\sqrt{1+a^2}$ and $\theta_{\mathrm{bst}}=2\operatorname{arsinh}a$. Comparing the vector parts gives $\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b}=2(\vec B+\vec A\times\vec B)$. Since $\vec A\cdot\vec B=0$,
 
 $$
 \lVert\vec B+\vec A\times\vec B\rVert^2=\lVert\vec B\rVert^2+\lVert\vec A\times\vec B\rVert^2=a^2+a^4=a^2(1+a^2),
 $$
 
-so $2\lVert\vec B+\vec A\times\vec B\rVert=2a\sqrt{1+a^2}=\sinh\theta_{\mathrm{rpd}}$. This gives the boxes for $\vec u_{\mathrm b}$ and $\tilde U_{\mathrm b}$.
+so $2\lVert\vec B+\vec A\times\vec B\rVert=2a\sqrt{1+a^2}=\sinh\theta_{\mathrm{bst}}$. This gives the boxes for $\vec u_{\mathrm b}$ and $\tilde U_{\mathrm b}$.
 
-**The rotor.** Put $c=\sqrt{1+a^2}$ and $w=\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}=(\vec B+\vec A\times\vec B)/c$, so that $\tilde U_{\mathrm b}=c\,e_t+iw$. The candidate
+**The rotor.** Put $c=\sqrt{1+a^2}$ and $w=\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}=(\vec B+\vec A\times\vec B)/c$, so that $\tilde U_{\mathrm b}=c\,e_t+iw$. The candidate
 
 $$
 \tilde u_{\mathrm r}=\varepsilon\,\frac{e_t+\vec A}{c}
@@ -787,7 +787,7 @@ $$
 =\varepsilon\,\frac{\vec A}{a}.
 $$
 
-**The scalar line.** If $a=0$ then $\vec B=0$ and $\vec A=0$, so $\vec\Pi_{\mathrm{nil}}=0$ and $\tilde Q=Q_te_t$. Then $\theta_{\mathrm{rpd}}=0$, and the rotor is $\varepsilon e_t$, that is, $\theta_{\mathrm{axr}}=0$ for $\varepsilon=+1$ and $\theta_{\mathrm{axr}}=2\pi$ for $\varepsilon=-1$. Both axes are arbitrary.
+**The scalar line.** If $a=0$ then $\vec B=0$ and $\vec A=0$, so $\vec\Pi_{\mathrm{nil}}=0$ and $\tilde Q=Q_te_t$. Then $\theta_{\mathrm{bst}}=0$, and the rotor is $\varepsilon e_t$, that is, $\theta_{\mathrm{axr}}=0$ for $\varepsilon=+1$ and $\theta_{\mathrm{axr}}=2\pi$ for $\varepsilon=-1$. Both axes are arbitrary.
 
 **Check.** For
 
@@ -798,7 +798,7 @@ $$
 one has $\vec A=\vec e_y$, $\vec B=(\vec e_x+\vec e_z)/\sqrt2$, $a=1$, $Q_t=1$, $\varepsilon=1$. The boxes give
 
 $$
-\theta_{\mathrm{rpd}}=1.762747174,\qquad
+\theta_{\mathrm{bst}}=1.762747174,\qquad
 \theta_{\mathrm{axr}}=\frac{\pi}{2},\qquad
 \vec u_{\mathrm b}=\vec e_x,\qquad
 \vec u_{\mathrm r}=\vec e_y,\qquad
@@ -937,22 +937,22 @@ In this case the common axis is $\pm i\vec{Ζ}$ whenever it is defined, and
 
 $$
 \boxed{\;
-\tilde Q=\varrho e^{i\theta_{\mathrm{pha}}}\exp\Bigl(\frac{\theta_{\mathrm{axr}}+i\theta_{\mathrm{rpd}}}{2}\vec u\Bigr),
+\tilde Q=\varrho e^{i\theta_{\mathrm{pha}}}\exp\Bigl(\frac{\theta_{\mathrm{axr}}+i\theta_{\mathrm{bst}}}{2}\vec u\Bigr),
 \qquad
 \vec u=\pm i\vec{Ζ},
 \;}
 $$
 
-with the sign chosen so that $\theta_{\mathrm{rpd}}\ge0$. The eigenvalues of the unit factor are
+with the sign chosen so that $\theta_{\mathrm{bst}}\ge0$. The eigenvalues of the unit factor are
 
 $$
-\boxed{\mu_\pm=e^{\mp\frac{\theta_{\mathrm{rpd}}}{2}}e^{\pm i\frac{\theta_{\mathrm{axr}}}{2}}},
+\boxed{\mu_\pm=e^{\mp\frac{\theta_{\mathrm{bst}}}{2}}e^{\pm i\frac{\theta_{\mathrm{axr}}}{2}}},
 $$
 
 and the spectrum of $\tilde U$ determines the two angles,
 
 $$
-\theta_{\mathrm{rpd}}=\ln\Bigl\lvert\frac{\mu_-}{\mu_+}\Bigr\rvert,
+\theta_{\mathrm{bst}}=\ln\Bigl\lvert\frac{\mu_-}{\mu_+}\Bigr\rvert,
 \qquad
 \theta_{\mathrm{axr}}=2\arg\mu_+\pmod{2\pi}.
 $$
@@ -967,9 +967,9 @@ $$
 
 which gives 1. If 3 holds, both factors are functions of $\tilde U$, hence diagonal in its eigenbasis, so their axes are the two eigenlines, which are $\pm i\vec{Ζ}$; this gives 4. If 4 holds, the two exponents commute, so the product is the exponential of their sum, which gives 5. If 5 holds, $\tilde Q$ is a scalar multiple of the exponential of a complex multiple of a real pure vector, and such an exponential is normal; this gives 1.
 
-For the formula, write $\tilde U_{\mathrm b}=\exp(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u)$ and $\tilde u_{\mathrm r}=\exp(\frac{\theta_{\mathrm{axr}}}{2}\vec u)$ on the common axis. Their product is $\exp(\frac{\theta_{\mathrm{axr}}+i\theta_{\mathrm{rpd}}}{2}\vec u)$ because the exponents commute. On the two eigenlines the product acts by $e^{-\theta_{\mathrm{rpd}}/2}e^{i\theta_{\mathrm{axr}}/2}$ and $e^{\theta_{\mathrm{rpd}}/2}e^{-i\theta_{\mathrm{axr}}/2}$; with the labelling of $\mu_\pm$ fixed by $\lambda_\pm$, and the sign of the common axis chosen accordingly, this is the displayed pair $e^{\mp\theta_{\mathrm{rpd}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$. The extraction of the angles follows from the moduli and the arguments.
+For the formula, write $\tilde U_{\mathrm b}=\exp(i\frac{\theta_{\mathrm{bst}}}{2}\vec u)$ and $\tilde u_{\mathrm r}=\exp(\frac{\theta_{\mathrm{axr}}}{2}\vec u)$ on the common axis. Their product is $\exp(\frac{\theta_{\mathrm{axr}}+i\theta_{\mathrm{bst}}}{2}\vec u)$ because the exponents commute. On the two eigenlines the product acts by $e^{-\theta_{\mathrm{bst}}/2}e^{i\theta_{\mathrm{axr}}/2}$ and $e^{\theta_{\mathrm{bst}}/2}e^{-i\theta_{\mathrm{axr}}/2}$; with the labelling of $\mu_\pm$ fixed by $\lambda_\pm$, and the sign of the common axis chosen accordingly, this is the displayed pair $e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$. The extraction of the angles follows from the moduli and the arguments.
 
-The display is the **amalgamation** of the four factors into one exponential. The complex angle is $\frac{\theta_{\mathrm{axr}}+i\theta_{\mathrm{rpd}}}{2}$; the real part is the rotor angle and the imaginary part is the rapidity. The sign of the imaginary part is the sign convention of the boost: the other choice reverses the common axis.
+The display is the **amalgamation** of the four factors into one exponential. The complex angle is $\frac{\theta_{\mathrm{axr}}+i\theta_{\mathrm{bst}}}{2}$; the real part is the rotor angle and the imaginary part is the rapidity. The sign of the imaginary part is the sign convention of the boost: the other choice reverses the common axis.
 
 **Remark (the axes in the normal case).** The common axis is $\pm i\vec{Ζ}$. Since $\vec{Ζ}=-i\vec Q/B$ and $\vec Q=\omega\vec u$, the axis is $\pm\vec u$: the real direction of the vector part. The eigenbasis and the polar frame are the same frame. The element is normal exactly when its vector part has a real direction; a complex vector part with two independent real directions is non-normal.
 
@@ -985,11 +985,11 @@ $$
 [\tilde u_{\mathrm r},\tilde Q]\neq0,
 $$
 
-and the axes are not the eigenlines. The eigenvalues $\mu_\pm$ still determine the unordered pair $\{\mu_+,\mu_-\}$, but they do not determine $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm b}$ or $\vec u_{\mathrm r}$.
+and the axes are not the eigenlines. The eigenvalues $\mu_\pm$ still determine the unordered pair $\{\mu_+,\mu_-\}$, but they do not determine $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm b}$ or $\vec u_{\mathrm r}$.
 
-*Proof.* The factors commute with $\tilde Q$ exactly when the element is normal, by the theorem. If they do not commute, they are not diagonal in the eigenbasis, so their axes cannot be the eigenlines. The eigenvalues of $\tilde U$ are functions of $U_t$ alone, by $\mu_\pm=U_t\pm i\sqrt{1-U_t^2}$; the word parameters also depend on the relative angle of the axes, through $\operatorname{Sc}\tilde U=c_{\mathrm b}c_{\mathrm r}-i s_{\mathrm b}s_{\mathrm r}c$. There are different triples $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},c)$ with the same $U_t$, hence the same spectrum, and with different words.
+*Proof.* The factors commute with $\tilde Q$ exactly when the element is normal, by the theorem. If they do not commute, they are not diagonal in the eigenbasis, so their axes cannot be the eigenlines. The eigenvalues of $\tilde U$ are functions of $U_t$ alone, by $\mu_\pm=U_t\pm i\sqrt{1-U_t^2}$; the word parameters also depend on the relative angle of the axes, through $\operatorname{Sc}\tilde U=c_{\mathrm b}c_{\mathrm r}-i s_{\mathrm b}s_{\mathrm r}c$. There are different triples $(\theta_{\mathrm{bst}},\theta_{\mathrm{axr}},c)$ with the same $U_t$, hence the same spectrum, and with different words.
 
-The last sentence is the precise statement of the gap. In the normal case $c=\pm1$, and the pair $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}})$ is recovered from the spectrum. In the non-normal case $c$ is a third unknown, and the spectrum is one complex equation for three real unknowns.
+The last sentence is the precise statement of the gap. In the normal case $c=\pm1$, and the pair $(\theta_{\mathrm{bst}},\theta_{\mathrm{axr}})$ is recovered from the spectrum. In the non-normal case $c$ is a third unknown, and the spectrum is one complex equation for three real unknowns.
 
 **Example.** Let $\tilde Q=\bigl(1-\frac{i}{2}\bigr)e_t+\frac{1+i}{\sqrt2}\vec e_x+\frac{1}{\sqrt2}\vec e_y+\frac{i}{2}\vec e_z$. It is N-regular and spectrally regular, and non-normal, because
 
@@ -1001,7 +1001,7 @@ $$
 Its word has
 
 $$
-\theta_{\mathrm{rpd}}=1.7627471740,
+\theta_{\mathrm{bst}}=1.7627471740,
 \qquad
 \vec u_{\mathrm b}=\vec e_x,
 \qquad
@@ -1012,7 +1012,7 @@ $$
 c=\frac{1}{\sqrt2}.
 $$
 
-The eigenvalues of the unit factor have moduli $0.480533816$ and $2.081019$, and arguments $\pm0.674888846$. The normal-case formulas would give $\theta_{\mathrm{rpd}}=1.466$ and $\theta_{\mathrm{axr}}=1.350$, not the true $1.763$ and $1.571$. The spectrum is the same; the reading is not.
+The eigenvalues of the unit factor have moduli $0.480533816$ and $2.081019$, and arguments $\pm0.674888846$. The normal-case formulas would give $\theta_{\mathrm{bst}}=1.466$ and $\theta_{\mathrm{axr}}=1.350$, not the true $1.763$ and $1.571$. The spectrum is the same; the reading is not.
 
 The example is case 5 of the worked examples. The gap is not a rounding effect: the ratio of the two moduli is $4.331$, whose logarithm is $1.466$, while the rapidity is $1.763$.
 
@@ -1025,7 +1025,7 @@ The comparison is a count of real data.
 | $N$, $B^2$ | $4$ | $\varrho,\theta_{\mathrm{pha}},U_t$ |
 | spectrum $\{\lambda_+,\lambda_-\}$ | $4$ | the same, in spectral form |
 | eigenprojectors $\tilde\Pi_{\mathrm{id},\pm}$ | $4$ | the eigenlines; the polar axes only in the normal case |
-| word $(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ | $8$ | the element |
+| word $(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ | $8$ | the element |
 
 The spectrum and the eigenprojectors together determine the element. The polar word is another eight data. The two parametrizations share the four data $(\varrho,\theta_{\mathrm{pha}},U_t)$; the spectrum determines the remaining data only in the normal case, where the eigenprojectors are the polar axes. In the non-normal case the eigenprojectors do not determine the polar axes, and the spectrum does not determine the two angles.
 
@@ -1050,9 +1050,9 @@ $$
 and the parameters satisfy
 
 $$
-\boxed{\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon},
+\boxed{\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon},
 \qquad
-\boxed{\sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0}.
+\boxed{\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0}.
 $$
 
 *Proof.* By the normal form, $\tilde U=\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^2=0$. Its scalar part is $\varepsilon$, and
@@ -1071,7 +1071,7 @@ The two equations are the whole constraint. The scalar part of the unit factor i
 **Theorem (the orthogonal frame).** On the Jordan part of $\Sigma_{10}$, the word has
 
 $$
-\theta_{\mathrm{rpd}}>0,
+\theta_{\mathrm{bst}}>0,
 \qquad
 \theta_{\mathrm{axr}}\notin\{0,\pi,2\pi\},
 \qquad
@@ -1081,14 +1081,14 @@ $$
 and the two angles are tied by
 
 $$
-\boxed{\Bigl\lvert\cos\frac{\theta_{\mathrm{axr}}}{2}\Bigr\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{rpd}}}{2}}},
+\boxed{\Bigl\lvert\cos\frac{\theta_{\mathrm{axr}}}{2}\Bigr\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{bst}}}{2}}},
 \qquad
 \varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{axr}}}{2}.
 $$
 
-Conversely, every choice of $\theta_{\mathrm{axr}}\in(0,\pi)\cup(\pi,2\pi)$, of $\vec u_{\mathrm b}\in S^2$ and of $\vec u_{\mathrm r}$ in the great circle orthogonal to $\vec u_{\mathrm b}$, with $\theta_{\mathrm{rpd}}$ defined by the displayed relation, gives a word of an element of the Jordan part.
+Conversely, every choice of $\theta_{\mathrm{axr}}\in(0,\pi)\cup(\pi,2\pi)$, of $\vec u_{\mathrm b}\in S^2$ and of $\vec u_{\mathrm r}$ in the great circle orthogonal to $\vec u_{\mathrm b}$, with $\theta_{\mathrm{bst}}$ defined by the displayed relation, gives a word of an element of the Jordan part.
 
-*Proof.* On the Jordan part $\vec\Pi_{\mathrm{nil}}\neq0$, so $\tilde U\neq\varepsilon e_t$. If $\theta_{\mathrm{rpd}}=0$ then $c_{\mathrm b}=1$ and the first constraint gives $c_{\mathrm r}=\pm1$, so $\theta_{\mathrm{axr}}\in\{0,2\pi\}$ and the component form is $\tilde U=\pm e_t$, a contradiction. Hence $\theta_{\mathrm{rpd}}>0$ and $s_{\mathrm b}>0$. If $\theta_{\mathrm{axr}}=0$ or $2\pi$ then $s_{\mathrm r}=0$ and the component form is again scalar. If $\theta_{\mathrm{axr}}=\pi$ then $c_{\mathrm r}=0$, and the first constraint gives $0=\pm1$, impossible. Hence $\theta_{\mathrm{axr}}\notin\{0,\pi,2\pi\}$ and $s_{\mathrm r}>0$. The second constraint then forces $c=0$. The first gives $|c_{\mathrm b}c_{\mathrm r}|=1$, which is the displayed relation, and the sign of $c_{\mathrm r}$ is the sign of $\varepsilon$. The converse is a direct substitution: with orthogonal axes and the relation, the scalar part is $\varepsilon$ and the vector part is null, so the unit factor is unipotent and the element lies in the Jordan part.
+*Proof.* On the Jordan part $\vec\Pi_{\mathrm{nil}}\neq0$, so $\tilde U\neq\varepsilon e_t$. If $\theta_{\mathrm{bst}}=0$ then $c_{\mathrm b}=1$ and the first constraint gives $c_{\mathrm r}=\pm1$, so $\theta_{\mathrm{axr}}\in\{0,2\pi\}$ and the component form is $\tilde U=\pm e_t$, a contradiction. Hence $\theta_{\mathrm{bst}}>0$ and $s_{\mathrm b}>0$. If $\theta_{\mathrm{axr}}=0$ or $2\pi$ then $s_{\mathrm r}=0$ and the component form is again scalar. If $\theta_{\mathrm{axr}}=\pi$ then $c_{\mathrm r}=0$, and the first constraint gives $0=\pm1$, impossible. Hence $\theta_{\mathrm{axr}}\notin\{0,\pi,2\pi\}$ and $s_{\mathrm r}>0$. The second constraint then forces $c=0$. The first gives $|c_{\mathrm b}c_{\mathrm r}|=1$, which is the displayed relation, and the sign of $c_{\mathrm r}$ is the sign of $\varepsilon$. The converse is a direct substitution: with orthogonal axes and the relation, the scalar part is $\varepsilon$ and the vector part is null, so the unit factor is unipotent and the element lies in the Jordan part.
 
 The frame is therefore orthogonal, and one of the two angles is a function of the other. The independent data of the unipotent factor are one angle and a frame: $\theta_{\mathrm{axr}}$ (one real number), $\vec u_{\mathrm b}$ (two), and $\vec u_{\mathrm r}$ in the orthogonal circle (one), which is four real dimensions, the dimension of the punctured nilpotent cone.
 
@@ -1101,21 +1101,21 @@ Substituting the constraints into the component form gives the shape of the whol
 $$
 \boxed{\;
 \tilde Q=Q_t\Bigl(e_t+
-i\tanh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}
+i\tanh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}
 +\tan\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r}
-+i\tanh\frac{\theta_{\mathrm{rpd}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}\Bigr)
++i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}\Bigr)
 \;}
 $$
 
-with $\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon$; on the Jordan part the two axes are orthogonal. Equivalently,
+with $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon$; on the Jordan part the two axes are orthogonal. Equivalently,
 
 $$
 \boxed{\;
 \tilde Q=Q_t\Bigl(e_t+\vec\Pi_{\mathrm{nil}}\Bigr),
 \qquad
-\vec\Pi_{\mathrm{nil}}=i\tanh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}
+\vec\Pi_{\mathrm{nil}}=i\tanh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}
 +\tan\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r}
-+i\tanh\frac{\theta_{\mathrm{rpd}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}.
++i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}.
 \;}
 $$
 
@@ -1123,25 +1123,25 @@ $$
 
 $$
 i s_{\mathrm b}c_{\mathrm r}
-=i\varepsilon\tanh\frac{\theta_{\mathrm{rpd}}}{2},
+=i\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2},
 \qquad
 c_{\mathrm b}s_{\mathrm r}
 =\varepsilon\tan\frac{\theta_{\mathrm{axr}}}{2},
 \qquad
 i s_{\mathrm b}s_{\mathrm r}
-=i\varepsilon\tanh\frac{\theta_{\mathrm{rpd}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}.
+=i\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}.
 $$
 
-The vector part of the unit factor is $\varepsilon$ times the bracket, and $\tilde U=\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, so the bracket is $\vec\Pi_{\mathrm{nil}}$; hence $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$. On the scalar line $\tan\frac{\theta_{\mathrm{axr}}}{2}=\tanh\frac{\theta_{\mathrm{rpd}}}{2}=0$, and the same display reduces to $Q_te_t$.
+The vector part of the unit factor is $\varepsilon$ times the bracket, and $\tilde U=\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, so the bracket is $\vec\Pi_{\mathrm{nil}}$; hence $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$. On the scalar line $\tan\frac{\theta_{\mathrm{axr}}}{2}=\tanh\frac{\theta_{\mathrm{bst}}}{2}=0$, and the same display reduces to $Q_te_t$.
 
 The formula is the exact shape of the sector. The complex number $Q_t$ carries the scale and the phase; the rest is a unipotent written in the frame. The vector part is automatically null: with the three orthogonal directions, its square is
 
 $$
-\vec\Pi_{\mathrm{nil}}^2=\tanh^2\frac{\theta_{\mathrm{rpd}}}{2}-\tan^2\frac{\theta_{\mathrm{axr}}}{2}
-+\tanh^2\frac{\theta_{\mathrm{rpd}}}{2}\tan^2\frac{\theta_{\mathrm{axr}}}{2},
+\vec\Pi_{\mathrm{nil}}^2=\tanh^2\frac{\theta_{\mathrm{bst}}}{2}-\tan^2\frac{\theta_{\mathrm{axr}}}{2}
++\tanh^2\frac{\theta_{\mathrm{bst}}}{2}\tan^2\frac{\theta_{\mathrm{axr}}}{2},
 $$
 
-which vanishes by $|\cos\frac{\theta_{\mathrm{axr}}}{2}|=1/\cosh\frac{\theta_{\mathrm{rpd}}}{2}$. The cross term carries the plus sign because its coefficient is imaginary.
+which vanishes by $|\cos\frac{\theta_{\mathrm{axr}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$. The cross term carries the plus sign because its coefficient is imaginary.
 
 **Remark (the scalar factor).** The unit factor depends only on $\theta_{\mathrm{axr}}$ and the frame, not on $Q_t$. Changing $Q_t$ by a nonzero complex number changes the scale and the phase, and possibly the sign $\varepsilon$, but leaves $\vec\Pi_{\mathrm{nil}}$ unchanged. The sector is the product of the scalar line $\mathbb{C}^{\times}$ with the punctured nilpotent cone; the frame and the two angles are functions of the second factor alone, and the sign is carried by the first.
 
@@ -1154,7 +1154,7 @@ The wall splits into two strata. The scalar line is the set $\vec\Pi_{\mathrm{ni
 On the scalar line $\vec\Pi_{\mathrm{nil}}=0$, the element is $Q_te_t$, the unit factor is $\varepsilon e_t$, and
 
 $$
-\theta_{\mathrm{rpd}}=0,
+\theta_{\mathrm{bst}}=0,
 \qquad
 \theta_{\mathrm{axr}}\in\{0,2\pi\},
 \qquad
@@ -1175,7 +1175,7 @@ The sign $\varepsilon$ is fixed by the branch: if $\varrho\,e^{i\theta_{\mathrm{
 On the Jordan part $\vec\Pi_{\mathrm{nil}}\neq0$, the element is defective: its minimal polynomial is $(X-Q_t)^2$, its geometric multiplicity is one, and it has no eigenbasis. The word has
 
 $$
-\theta_{\mathrm{rpd}}>0,
+\theta_{\mathrm{bst}}>0,
 \qquad
 \theta_{\mathrm{axr}}\in(0,\pi)\cup(\pi,2\pi),
 \qquad
@@ -1188,7 +1188,7 @@ $$
 \tilde Q=Q_t\Bigl(e_t+\vec\Pi_{\mathrm{nil}}(\theta_{\mathrm{axr}},\vec u_{\mathrm b},\vec u_{\mathrm r})\Bigr),
 $$
 
-with $\vec\Pi_{\mathrm{nil}}$ as in the closed form and $\theta_{\mathrm{rpd}}$ determined by $\theta_{\mathrm{axr}}$. The data are
+with $\vec\Pi_{\mathrm{nil}}$ as in the closed form and $\theta_{\mathrm{bst}}$ determined by $\theta_{\mathrm{axr}}$. The data are
 
 $$
 \underbrace{2}_{Q_t}
@@ -1200,7 +1200,7 @@ $$
 
 the real dimension of the sector. The rapidity and the sign are functions of the angle.
 
-The Jordan part is unbounded: as $\theta_{\mathrm{axr}}\to\pi$, $\theta_{\mathrm{rpd}}\to\infty$ and $|\vec\Pi_{\mathrm{nil}}|\to\infty$. The value $\theta_{\mathrm{axr}}=\pi$ is not attained, because it would force $c_{\mathrm r}=0$ and violate the scalar constraint.
+The Jordan part is unbounded: as $\theta_{\mathrm{axr}}\to\pi$, $\theta_{\mathrm{bst}}\to\infty$ and $|\vec\Pi_{\mathrm{nil}}|\to\infty$. The value $\theta_{\mathrm{axr}}=\pi$ is not attained, because it would force $c_{\mathrm r}=0$ and violate the scalar constraint.
 
 ### The Chart of the Wall
 
@@ -1217,7 +1217,7 @@ $$
 the real dimension of the wall. The rapidity and the sign are determined by
 
 $$
-\cosh\frac{\theta_{\mathrm{rpd}}}{2}=\frac{1}{\lvert\cos\frac{\theta_{\mathrm{axr}}}{2}\rvert},
+\cosh\frac{\theta_{\mathrm{bst}}}{2}=\frac{1}{\lvert\cos\frac{\theta_{\mathrm{axr}}}{2}\rvert},
 \qquad
 \varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{axr}}}{2}.
 $$
@@ -1235,7 +1235,7 @@ from $\mathbb{C}^{\times}\times\bigl((0,\pi)\cup(\pi,2\pi)\bigr)\times US^2$ to 
 The coordinate lines are three families:
 
 - the **scalar line** $Q_t\mapsto Q_t(e_t+\vec\Pi_{\mathrm{nil}})$, a complex plane with the origin removed;
-- the **angle line** $\theta_{\mathrm{axr}}\mapsto Q_t(e_t+\vec\Pi_{\mathrm{nil}}(\theta_{\mathrm{axr}},\ldots))$, a non-compact curve from the scalar line to infinity, with $\theta_{\mathrm{rpd}}$ growing as $\theta_{\mathrm{axr}}\to\pi$;
+- the **angle line** $\theta_{\mathrm{axr}}\mapsto Q_t(e_t+\vec\Pi_{\mathrm{nil}}(\theta_{\mathrm{axr}},\ldots))$, a non-compact curve from the scalar line to infinity, with $\theta_{\mathrm{bst}}$ growing as $\theta_{\mathrm{axr}}\to\pi$;
 - the **frame sphere** $(\vec u_{\mathrm b},\vec u_{\mathrm r})\mapsto Q_t(e_t+\vec\Pi_{\mathrm{nil}})$, a circle bundle over $S^2$.
 
 The sector retracts onto the scalar line, because the nilpotent part can be contracted to zero along $\vec\Pi_{\mathrm{nil}}\mapsto(1-t)\vec\Pi_{\mathrm{nil}}$, which stays null. Hence $\Sigma_{10}$ is connected and $\pi_1(\Sigma_{10})=\mathbb{Z}$, carried by the phase of $Q_t$.
@@ -1280,7 +1280,7 @@ The parameters are coordinates on the group, and their ranges make the word map 
 
 - the **scale line** $\varrho\mapsto \varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$, a half-line;
 - the **phase circle** $\theta_{\mathrm{pha}}\mapsto \varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$, a circle cut to a half-open interval by the branch;
-- the **boost hyperbola** $\theta_{\mathrm{rpd}}\mapsto \varrho e^{i\theta_{\mathrm{pha}}}\exp(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})\tilde u_{\mathrm r}$, a non-compact ray;
+- the **boost hyperbola** $\theta_{\mathrm{bst}}\mapsto \varrho e^{i\theta_{\mathrm{pha}}}\exp(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b})\tilde u_{\mathrm r}$, a non-compact ray;
 - the **rotor arc** $\theta_{\mathrm{axr}}\mapsto \varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\exp(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$, a great semicircle from $e_t$ to $-e_t$.
 
 ### The Conformal Factor
@@ -1364,7 +1364,7 @@ Three logarithms meet in this section. The Cartan logarithm is the Hermitian exp
 Write $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ and put
 
 $$
-\tilde H=\operatorname{Log}\tilde U_{\mathrm b}=i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b},
+\tilde H=\operatorname{Log}\tilde U_{\mathrm b}=i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b},
 \qquad
 \tilde K=\operatorname{Log}\tilde u_{\mathrm r}=\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}.
 $$
@@ -1400,14 +1400,14 @@ where the last term is a logarithm inside $\mathfrak{gl}(2,\mathbb{C})$, not ins
 The **formal exponent** is the sum of the four exponents,
 
 $$
-\tilde Q_{\log}=\ln \varrho+i\theta_{\mathrm{pha}}+i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}+\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}.
+\tilde Q_{\log}=\ln \varrho+i\theta_{\mathrm{pha}}+i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}+\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}.
 $$
 
 It is not the single logarithm in general. The **log defect** is the Baker–Campbell–Hausdorff correction, whose first term is
 
 $$
 \frac12[\tilde H,\tilde K]
-=\frac{i\theta_{\mathrm{rpd}}\theta_{\mathrm{axr}}}{4}\,\vec u_{\mathrm b}\times\vec u_{\mathrm r}
+=\frac{i\theta_{\mathrm{bst}}\theta_{\mathrm{axr}}}{4}\,\vec u_{\mathrm b}\times\vec u_{\mathrm r}
 \in\mathfrak{p}.
 $$
 
@@ -1420,9 +1420,9 @@ The exponential is not injective. Its kernel contains the central periods $2\pi 
 The polar parameters do not cut the fibre of the exponential to one point: the four exponents sum to the formal exponent, which is not a logarithm. What they cut to one point, up to the axis degeneracies, is the fibre of the **word map**
 
 $$
-(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})
+(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})
 \longmapsto
-\varrho e^{i\theta_{\mathrm{pha}}}\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)
+\varrho e^{i\theta_{\mathrm{pha}}}\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)
 \exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr).
 $$
 
@@ -1461,7 +1461,7 @@ The operator form of this single exponent is in §*The Exponential at the Wall* 
 The **formal exponent** is the sum of the four exponents,
 
 $$
-\tilde Q_{\log}=\ln \varrho+i\theta_{\mathrm{pha}}+i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}+\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}.
+\tilde Q_{\log}=\ln \varrho+i\theta_{\mathrm{pha}}+i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}+\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}.
 $$
 
 It is not the logarithm. The true logarithm is
@@ -1476,22 +1476,22 @@ $$
 \boxed{\;
 \operatorname{Log}\tilde Q-\tilde Q_{\log}
 =i\pi\frac{1-\varepsilon}{2}
-+i\Bigl(\varepsilon\tanh\frac{\theta_{\mathrm{rpd}}}{2}-\frac{\theta_{\mathrm{rpd}}}{2}\Bigr)\vec u_{\mathrm b}
++i\Bigl(\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2}-\frac{\theta_{\mathrm{bst}}}{2}\Bigr)\vec u_{\mathrm b}
 +\Bigl(\varepsilon\tan\frac{\theta_{\mathrm{axr}}}{2}-\frac{\theta_{\mathrm{axr}}}{2}\Bigr)\vec u_{\mathrm r}
-+i\varepsilon\tanh\frac{\theta_{\mathrm{rpd}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}.
++i\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\;\vec u_{\mathrm b}\times\vec u_{\mathrm r}.
 \;}
 $$
 
-The **defect** is the norm of $\exp(\tilde Q_{\log})-\tilde Q$, not the norm of the log defect, because the exponential is not linear. The log defect shows the three corrections: the scalar period, the nonlinear terms $\varepsilon\tanh\frac{\theta_{\mathrm{rpd}}}{2}-\frac{\theta_{\mathrm{rpd}}}{2}$ and $\varepsilon\tan\frac{\theta_{\mathrm{axr}}}{2}-\frac{\theta_{\mathrm{axr}}}{2}$, and the cross term. The numerical defect is computed in the worked examples.
+The **defect** is the norm of $\exp(\tilde Q_{\log})-\tilde Q$, not the norm of the log defect, because the exponential is not linear. The log defect shows the three corrections: the scalar period, the nonlinear terms $\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2}-\frac{\theta_{\mathrm{bst}}}{2}$ and $\varepsilon\tan\frac{\theta_{\mathrm{axr}}}{2}-\frac{\theta_{\mathrm{axr}}}{2}$, and the cross term. The numerical defect is computed in the worked examples.
 
-On the Jordan part the cross term is nonzero, because $\theta_{\mathrm{rpd}}>0$, $\theta_{\mathrm{axr}}\notin\{0,\pi,2\pi\}$ and the axes are orthogonal. The formal exponent is therefore not the logarithm. The cross term has the shape of the first correction of the Baker–Campbell–Hausdorff series,
+On the Jordan part the cross term is nonzero, because $\theta_{\mathrm{bst}}>0$, $\theta_{\mathrm{axr}}\notin\{0,\pi,2\pi\}$ and the axes are orthogonal. The formal exponent is therefore not the logarithm. The cross term has the shape of the first correction of the Baker–Campbell–Hausdorff series,
 
 $$
 \frac12[\tilde H,\tilde K]
-=\frac{i\theta_{\mathrm{rpd}}\theta_{\mathrm{axr}}}{4}\,\vec u_{\mathrm b}\times\vec u_{\mathrm r},
+=\frac{i\theta_{\mathrm{bst}}\theta_{\mathrm{axr}}}{4}\,\vec u_{\mathrm b}\times\vec u_{\mathrm r},
 $$
 
-with the sign of $\varepsilon$; the exact log defect also contains the nonlinear terms $\varepsilon\tanh\frac{\theta_{\mathrm{rpd}}}{2}-\frac{\theta_{\mathrm{rpd}}}{2}$ and $\varepsilon\tan\frac{\theta_{\mathrm{axr}}}{2}-\frac{\theta_{\mathrm{axr}}}{2}$.
+with the sign of $\varepsilon$; the exact log defect also contains the nonlinear terms $\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2}-\frac{\theta_{\mathrm{bst}}}{2}$ and $\varepsilon\tan\frac{\theta_{\mathrm{axr}}}{2}-\frac{\theta_{\mathrm{axr}}}{2}$.
 
 On the scalar line the cross term is absent, and the formal exponent is a logarithm: for $\varepsilon=+1$ it is $\ln \varrho+i\theta_{\mathrm{pha}}$, and for $\varepsilon=-1$ it is $\ln \varrho+i\theta_{\mathrm{pha}}+\pi\vec u_{\mathrm r}$, whose exponential is $-\varrho\,e^{i\theta_{\mathrm{pha}}}$ for every invertible $\vec u_{\mathrm r}$.
 
@@ -1626,7 +1626,7 @@ of real dimensions $4$ and $4$. The scale and the boost lie in $\mathfrak H$; th
 
 ### The Singular Values
 
-The two scales of the matrix are $\varrho e^{\theta_{\mathrm{rpd}}/2}$ and $\varrho e^{-\theta_{\mathrm{rpd}}/2}$, each with multiplicity one in the regular sector. Their product is $\varrho^2=|\varrho\,e^{i\theta_{\mathrm{pha}}}|^2$, and their ratio is $e^{\theta_{\mathrm{rpd}}}$. The determinant is $N=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$, of modulus $\varrho^2$.
+The two scales of the matrix are $\varrho e^{\theta_{\mathrm{bst}}/2}$ and $\varrho e^{-\theta_{\mathrm{bst}}/2}$, each with multiplicity one in the regular sector. Their product is $\varrho^2=|\varrho\,e^{i\theta_{\mathrm{pha}}}|^2$, and their ratio is $e^{\theta_{\mathrm{bst}}}$. The determinant is $N=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$, of modulus $\varrho^2$.
 
 ### The Picture at the Wall
 
@@ -1642,7 +1642,7 @@ $$
 \mathcal N\neq0.
 $$
 
-The matrix is $Q_t$ times a single unipotent Jordan block. Its eigenvalue is $Q_t$, with algebraic multiplicity two and geometric multiplicity one; its determinant is $Q_t^2$; its two singular values are $\varrho e^{\theta_{\mathrm{rpd}}/2}$ and $\varrho e^{-\theta_{\mathrm{rpd}}/2}$. The polar factors are the positive and $*$-unitary factors of the block, and the $*$-unitary factor is the rotor. The sign $\varepsilon$ is the sign of the scalar part of the unit block.
+The matrix is $Q_t$ times a single unipotent Jordan block. Its eigenvalue is $Q_t$, with algebraic multiplicity two and geometric multiplicity one; its determinant is $Q_t^2$; its two singular values are $\varrho e^{\theta_{\mathrm{bst}}/2}$ and $\varrho e^{-\theta_{\mathrm{bst}}/2}$. The polar factors are the positive and $*$-unitary factors of the block, and the $*$-unitary factor is the rotor. The sign $\varepsilon$ is the sign of the scalar part of the unit block.
 
 The spectral reading is degenerate in the matrix picture: the matrix has no eigenbasis, the two eigenvalues coincide, and the diagonal form does not exist. The polar decomposition still exists, because it is the Cartan decomposition of $SL(2,\mathbb{C})$, which does not require diagonalizability. This is the matrix form of the contrast between the two cases.
 
@@ -1786,7 +1786,7 @@ The sector is the complement of the union of two cones.
 
 | Wall | Equation | Stratum | What happens to the word |
 |---|---|---|---|
-| null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$ | $\varrho\to0$, $\theta_{\mathrm{rpd}}\to\infty$ |
+| null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$ | $\varrho\to0$, $\theta_{\mathrm{bst}}\to\infty$ |
 | spectral cone | $B^2=0$ | $\Sigma_{10}\cup\Sigma_{00}$ | word finite, eigenbasis degenerates |
 
 The two cones meet at $\Sigma_{00}$, the nilpotent stratum. The two walls behave differently, and the difference is the subject of this section.
@@ -1796,21 +1796,21 @@ The two cones meet at $\Sigma_{00}$, the nilpotent stratum. The two walls behave
 On the null cone the modulus vanishes and no unit factor exists. A nonzero element of the cone is a zero divisor of rank one. As an element of the sector approaches the cone with $B^2$ bounded away from zero, the rapidity diverges and the scale collapses. The standard family is
 
 $$
-\tilde Q(\theta_{\mathrm{rpd}})=R e^{-\theta_{\mathrm{rpd}}/2}\,\omega\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)\tilde u_{\mathrm r},
+\tilde Q(\theta_{\mathrm{bst}})=R e^{-\theta_{\mathrm{bst}}/2}\,\omega\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\tilde u_{\mathrm r},
 \qquad
-\theta_{\mathrm{rpd}}>0,
+\theta_{\mathrm{bst}}>0,
 $$
 
-with $R>0$, $|\omega|=1$ and unit axes. Every member is invertible, with modulus $R e^{-\theta_{\mathrm{rpd}}/2}$, and its word has rapidity $\theta_{\mathrm{rpd}}$. The limit is
+with $R>0$, $|\omega|=1$ and unit axes. Every member is invertible, with modulus $R e^{-\theta_{\mathrm{bst}}/2}$, and its word has rapidity $\theta_{\mathrm{bst}}$. The limit is
 
 $$
-\tilde Q(\theta_{\mathrm{rpd}})\longrightarrow
+\tilde Q(\theta_{\mathrm{bst}})\longrightarrow
 \frac{R\omega}{2}\bigl(e_t+i\vec u_{\mathrm b}\bigr)\tilde u_{\mathrm r},
 \qquad
-\theta_{\mathrm{rpd}}\to\infty,
+\theta_{\mathrm{bst}}\to\infty,
 $$
 
-a nonzero null element of rank one. It is nilpotent exactly when $\tilde u_{\mathrm r}$ anticommutes with $\vec u_{\mathrm b}$, and it has nonzero scalar part otherwise. The scale vanishes as $e^{-\theta_{\mathrm{rpd}}/2}$ and the boost diverges as $e^{\theta_{\mathrm{rpd}}/2}$; the product stays finite.
+a nonzero null element of rank one. It is nilpotent exactly when $\tilde u_{\mathrm r}$ anticommutes with $\vec u_{\mathrm b}$, and it has nonzero scalar part otherwise. The scale vanishes as $e^{-\theta_{\mathrm{bst}}/2}$ and the boost diverges as $e^{\theta_{\mathrm{bst}}/2}$; the product stays finite.
 
 ### The Spectral Cone
 
@@ -1888,18 +1888,18 @@ The complete polar decomposition of an $\natural$-regular biquaternion is the mo
 | eigenvalues | $\lambda_\pm=Q_t\pm iB$ |
 | eigenbasis | $\vec{Ζ}=-i\vec Q/B$, $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\pm\vec{Ζ})$ |
 | unit-factor eigenvalues | $\mu_\pm=\lambda_\pm/(\varrho\,e^{i\theta_{\mathrm{pha}}})=U_t\pm i\sqrt{1-U_t^2}$ |
-| normal case | $\mu_\pm=e^{\mp\theta_{\mathrm{rpd}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$, axes $\pm i\vec{Ζ}$ |
+| normal case | $\mu_\pm=e^{\mp\theta_{\mathrm{bst}}/2}e^{\pm i\theta_{\mathrm{axr}}/2}$, axes $\pm i\vec{Ζ}$ |
 | normal criterion | $\vec Q\times\overline{\vec Q}=0$ |
 | spectral wall | $B^2=0\iff U_t=\pm1$ |
-| explicit data | §*The Result in Terms of the Coordinates*: boxes for $\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd}},\vec u_{\mathrm b},\tilde U_{\mathrm b},\tilde u_{\mathrm r},\theta_{\mathrm{axr}},\vec u_{\mathrm r}$ |
+| explicit data | §*The Result in Terms of the Coordinates*: boxes for $\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\vec u_{\mathrm b},\tilde U_{\mathrm b},\tilde u_{\mathrm r},\theta_{\mathrm{axr}},\vec u_{\mathrm r}$ |
 | domain, wall | $N\neq0$, $B^2=0$ |
 | normal form | $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$, $\vec\Pi_{\mathrm{nil}}^2=0$ |
 | unit factor, wall | $\tilde U=\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, $\varepsilon=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ |
-| scalar constraint | $\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon$ |
-| axis constraint | $\sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$ |
-| Jordan part | $\theta_{\mathrm{rpd}}>0$, $\theta_{\mathrm{axr}}\notin\{0,\pi,2\pi\}$, $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$ |
-| angle relation | $\bigl|\cos\frac{\theta_{\mathrm{axr}}}{2}\bigr|=1/\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ |
-| closed form, wall | $\tilde Q=Q_t\bigl(e_t+i\tanh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}+\tan\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}+i\tanh\frac{\theta_{\mathrm{rpd}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}\bigr)$ |
+| scalar constraint | $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon$ |
+| axis constraint | $\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$ |
+| Jordan part | $\theta_{\mathrm{bst}}>0$, $\theta_{\mathrm{axr}}\notin\{0,\pi,2\pi\}$, $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$ |
+| angle relation | $\bigl|\cos\frac{\theta_{\mathrm{axr}}}{2}\bigr|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$ |
+| closed form, wall | $\tilde Q=Q_t\bigl(e_t+i\tanh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}+\tan\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}+i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}\bigr)$ |
 | exact logarithm | $\operatorname{Log}\tilde Q=\log Q_t+\vec\Pi_{\mathrm{nil}}$ |
 | product criterion | $B^2(\tilde Q_1\tilde Q_2)=Q_{t1}^2Q_{t2}^2\sigma(2-\sigma)$, $s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$ |
 | dimension, wall | $6$: $Q_t$ (2), angles (2), frame (3), angle relation (1) |
@@ -1910,7 +1910,7 @@ The complete polar decomposition of an $\natural$-regular biquaternion is the mo
 |---|---|---|
 | decomposition of | the element $\tilde Q$ | the unit factor $\tilde U$ |
 | factors | two idempotents | positive Hermitian times $*$-unitary |
-| coefficients | $\lambda_\pm$ | exponentials of $\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}}$ |
+| coefficients | $\lambda_\pm$ | exponentials of $\theta_{\mathrm{bst}},\theta_{\mathrm{axr}}$ |
 | diagonal in the eigenbasis | always | exactly when normal |
 | survives $B^2\to0$ | no on the Jordan part | yes |
 | real dimension | $8$ | $8$ |
@@ -1926,7 +1926,7 @@ The four statements to carry away are these. On the $\natural$-regular set the g
 - Off the wall the eigenbasis exists because the two eigenvalues are distinct. It is a spectral basis, not a polar basis. The polar factors are diagonal in it exactly for the normal elements, and those are exactly the elements whose two axes are parallel and whose word is a single exponential.
 - In the non-normal case the spectrum determines the eigenvalues of the unit factor but not the rapidity, the rotor angle or the axes. The polar word carries four real data that the spectrum does not.
 - On the wall the unit factor is $\pm$unipotent: its two eigenvalues coincide, its minimal polynomial is a square, and it has no eigenbasis. The word still exists, with four real data: the scalar part, one angle and a frame.
-- On the wall the scalar part of the unit factor is $\pm1$. This one complex equation ties the two angles, $\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\pm1$, and on the Jordan part it forces the two axes to be orthogonal.
+- On the wall the scalar part of the unit factor is $\pm1$. This one complex equation ties the two angles, $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\pm1$, and on the Jordan part it forces the two axes to be orthogonal.
 - The true logarithm on the wall is exact and truncated, $\log Q_t+\vec\Pi_{\mathrm{nil}}$. The formal exponent is not a logarithm: the log defect is the cross term plus the nonlinear terms of the two angles.
 - The word is continuous across the spectral wall; the eigenbasis is not. This is the precise sense in which the polar decomposition is a decomposition of the group and the spectral decomposition is a decomposition of the element.
 
@@ -1961,7 +1961,7 @@ The four statements to carry away are these. On the $\natural$-regular set the g
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=\varrho e^{i\theta_{\mathrm{pha}}}$ | the modulus, principal square root of $N$ |
 | $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | the unit factor |
 | $\tilde U_{\mathrm b},\tilde u_{\mathrm r}$ | the Hermitian positive factor and the rotor, $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ |
-| $\theta_{\mathrm{rpd}}$ | the rapidity |
+| $\theta_{\mathrm{bst}}$ | the rapidity |
 | $\theta_{\mathrm{axr}}$ | the rotor angle |
 | $\vec u_{\mathrm b},\vec u_{\mathrm r}$ | the two axes |
 | $c=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ | the cosine between the axes |
@@ -1974,8 +1974,8 @@ The four statements to carry away are these. On the $\natural$-regular set the g
 | $\mathsf M(\tilde Q)$ | the matrix $Q_tI-iQ_x\sigma_x-iQ_y\sigma_y-iQ_z\sigma_z$ |
 | $c_{\mathrm b},s_{\mathrm b},c_{\mathrm r},s_{\mathrm r}$ | the half-angle cosines and sines |
 | $\lVert\tilde Q\rVert^2=|Q_t|^2+|\vec Q|^2$ | the Euclidean norm squared of the coordinates |
-| $\vec a$ | the vector $\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ |
-| $C,S$ | the half-angle numerators, $\cosh\frac{\theta_{\mathrm{rpd}}}{2}=C/\sqrt{|N|}$, $\sinh\frac{\theta_{\mathrm{rpd}}}{2}=S/\sqrt{|N|}$ |
+| $\vec a$ | the vector $\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b}$ |
+| $C,S$ | the half-angle numerators, $\cosh\frac{\theta_{\mathrm{bst}}}{2}=C/\sqrt{|N|}$, $\sinh\frac{\theta_{\mathrm{bst}}}{2}=S/\sqrt{|N|}$ |
 | $\mathrm{Vect}\tilde X$ | the vector part of $\tilde X$ |
 | $\Sigma_{10}$ | the N-regular, spectrally degenerate sector |
 | $\vec\Pi_{\mathrm{nil}}=\vec Q/Q_t$ | the nilpotent direction on the wall, $\vec\Pi_{\mathrm{nil}}^2=0$ |

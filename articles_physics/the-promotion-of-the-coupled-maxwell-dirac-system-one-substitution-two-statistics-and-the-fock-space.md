@@ -261,14 +261,14 @@ The promotion changes what the fields **are** and leaves every number where it w
 $$
 \underbrace{\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi}_{\text{the covariant derivative}},
 \qquad
-\underbrace{J^{t}=ϙ\,\rho_{\mathrm{chg}},\quad \rho_{\mathrm{chg}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}}_{\text{the current}},
+\underbrace{J^{t}=ϙ\,\rho_{\mathrm{chg}},\quad \rho_{\mathrm{chg}}=\varrho^{2}\cosh\theta_{\mathrm{rap}}}_{\text{the current}},
 \qquad
 \underbrace{\tilde A_\Phi\mapsto\tilde A_\Phi-\tfrac{1}{2\pi ϙ}\tilde\nabla_\Phi\Gamma}_{\text{the local transformation}} .
 $$
 
 **The three appearances are two, plus one that is forced.** The derivative carries $ϙ$ **once upward** and the transformation carries it **once downward**, and the two powers are reciprocal because the transformation must undo the derivative's shift: the derivative's $+ 2\pi i\,ϙ\tilde A_\Phi$ meets the shift $-\frac{1}{2\pi ϙ}\tilde\nabla_\Phi\Gamma$ and their product is $-i\tilde\nabla_\Phi\Gamma$, cancelling the field's phase rotation **with no $ϙ$ left over**. A theory in which the two powers were not reciprocal would not have a group action, and the invariance would fail at second order in $\Gamma$. So the transformation's appearance is not independent evidence: **it is the derivative's appearance read backwards**, and the over-determination is what makes the count checkable by reading three lines.
 
-**The current's appearance is the independent one, and it is a physical statement.** Nothing in the local phase forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; a different source would give a different theory with the same symmetry algebra. So of the three, **two are algebra and one is physics**, and "one constant" means that the physics one and the algebra two are the same symbol. That coincidence is the content of the claim, and it is why the claim is falsifiable rather than tautological.
+**The current's appearance is the independent one, and it is a physical statement.** Nothing in the local phase forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rap}}$; a different source would give a different theory with the same symmetry algebra. So of the three, **two are algebra and one is physics**, and "one constant" means that the physics one and the algebra two are the same symbol. That coincidence is the content of the claim, and it is why the claim is falsifiable rather than tautological.
 
 **What the count forbids, one term at a time.** Each candidate addition is a candidate for a **second symbol**, and the test is which appearance it breaks:
 
@@ -336,7 +336,7 @@ equal-time delta; the fermion's carries one mode per unit cell, the cell, and it
 graded bracket's two signs are the two statistics, the normal ordering is the one subtraction, and the equations of
 motion, the parameters and the vertex are unchanged.
 
-**What "the parameters are unchanged" means, counted.** There are two of them, not one: the coupling $ϙ$ and the mass frequency $\nu_m$. The coupling appears **three times** — in the covariant derivative, in the current and in the local transformation — and of those, two are algebra and one is physics, since nothing in the phase symmetry forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. The mass appears **once**, in the mass term, because no symmetry protects it. **A constant's multiplicity is the fingerprint of what it is**, and each forbidden addition to the theory is a candidate for a second symbol, named by the appearance it would break.
+**What "the parameters are unchanged" means, counted.** There are two of them, not one: the coupling $ϙ$ and the mass frequency $\nu_m$. The coupling appears **three times** — in the covariant derivative, in the current and in the local transformation — and of those, two are algebra and one is physics, since nothing in the phase symmetry forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rap}}$. The mass appears **once**, in the mass term, because no symmetry protects it. **A constant's multiplicity is the fingerprint of what it is**, and each forbidden addition to the theory is a candidate for a second symbol, named by the appearance it would break.
 
 ## Summary of Notation
 

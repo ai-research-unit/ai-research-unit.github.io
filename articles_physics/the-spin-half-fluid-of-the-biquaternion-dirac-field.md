@@ -45,9 +45,9 @@ The four-velocity is the inverse square of the frame element, and that is the fa
 $$
 \tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(i\,e_t+\vec v\bigr),
 \qquad
-\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
 \qquad
-\gamma=\cosh\theta_{\mathrm{rpd}},
+\gamma=\cosh\theta_{\mathrm{rap}},
 \qquad
 \langle\tilde V_{\Phi}\rangle_{\natural}=-1.
 $$
@@ -131,7 +131,7 @@ The two functions have a classical name and the medium has a classical type. Two
 
 ### The closure test, written out
 
-The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=i\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rpd}}$ and $\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,
+The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=i\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,
 
 $$
 i\,\frac{\partial\gamma}{\partial r_{\imath}}
@@ -178,17 +178,17 @@ That is the precise sense in which the vorticity is sourced by the frame's gradi
 A spatially varying rapidity is enough. Take a frame whose axis is fixed along $\vec e_y$ and whose rapidity varies with $r_x$ only:
 
 $$
-\theta_{\mathrm{rpd}}(r_x)=0.4+0.2\sin(1.3\,r_x),
+\theta_{\mathrm{rap}}(r_x)=0.4+0.2\sin(1.3\,r_x),
 \qquad
 \vec u_{\mathrm b}=\vec e_y,
 \qquad
-v_{\Phi,y}(r_x)=\sinh\theta_{\mathrm{rpd}}(r_x),
+v_{\Phi,y}(r_x)=\sinh\theta_{\mathrm{rap}}(r_x),
 $$
 
-the last equality being $\gamma v_y=\cosh\theta_{\mathrm{rpd}}\tanh\theta_{\mathrm{rpd}}=\sinh\theta_{\mathrm{rpd}}$. Then
+the last equality being $\gamma v_y=\cosh\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}}=\sinh\theta_{\mathrm{rap}}$. Then
 
 $$
-\omega_{xy}=\frac{\partial v_{\Phi,y}}{\partial r_x}=\cosh\theta_{\mathrm{rpd}}\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r_x}\ne0,
+\omega_{xy}=\frac{\partial v_{\Phi,y}}{\partial r_x}=\cosh\theta_{\mathrm{rap}}\,\frac{\partial\theta_{\mathrm{rap}}}{\partial r_x}\ne0,
 $$
 
 and the flow has a circulation around any loop in the $xy$ plane that spans a difference of rapidity. The check was run with unit speed and the rapidity profile above. At $r_x=0.2$, $0.7$ and $1.1$ the difference quotient of $v_{\Phi,y}$ and the closed form $\cosh\theta\,\partial\theta/\partial r_x$ agreed to $1.1\times10^{-10}$ or better, with two of the three agreeing to the last bit. The circulation of the flow, $\oint v_{\Phi,y}\,dr_x$ around the unit square $0\le r_x\le1$, $0\le r_y\le1$ and equal by Stokes to $\int\!\int\omega_{xy}\,dr_xdr_y$ over it, was $0.217\,277\,988\,784\,168\,5$ against the closed form $[\sinh\theta(1)-\sinh\theta(0)]=0.217\,277\,988\,784\,168\,5$, agreeing to all fifteen digits printed. The same loop on the scalar flow of a quadratic action gave a curl of exactly zero.
@@ -377,10 +377,10 @@ The scalar case is the frozen-frame sector: with no frame element there is nothi
 | $\varrho=\lvert\langle\tilde\Xi\rangle_{\natural}\rvert^{1/2}$ | The scale |
 | $\tilde U$ | The frame element, a unit element of $\mathbb{B}$ |
 | $\rho_{\mathrm{num}}=\langle\tilde\Xi\rangle_{\natural}=\varrho^{2}$ | Proper density |
-| $\theta_{\mathrm{rpd}}$ | Rapidity of the boost |
-| $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor |
+| $\theta_{\mathrm{rap}}$ | Rapidity of the boost |
+| $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor |
 | $\vec u_{\mathrm b}$ | Unit vector of the boost axis |
-| $\vec v=\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ | Three-velocity |
+| $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ | Three-velocity |
 | $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity of the fluid |
 | $\tilde U_{\Psi,\mathrm b}$ | The boost factor of the frame |
 | $\tilde u_{\mathrm r}$ | The spatial rotor |

@@ -19,7 +19,7 @@ The word is $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm
 
 A bilinear is a product of the element with a conjugate of itself. There are two conjugations in use. The natural conjugation $\natural$ inverts an invertible element and leaves the central $i$ alone. The star conjugation $*$ is $\natural$ composed with coefficient conjugation, so it fixes a Hermitian factor, conjugates the central $i$ and inverts a real rotor. The two are the corpus's pair, and their difference is what makes two bilinears out of one product.
 
-*Proposition.* With the word as above, and with $\rho_{\mathrm{num}}=\varrho^{2}$ and $\gamma=\cosh\theta_{\mathrm{rpd}}$,
+*Proposition.* With the word as above, and with $\rho_{\mathrm{num}}=\varrho^{2}$ and $\gamma=\cosh\theta_{\mathrm{rap}}$,
 
 $$
 \tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi},
@@ -41,7 +41,7 @@ The three displays are three different extractions of one product, and the diffe
 
 **The current is invariant under the phase and under the rotor, and the invariance is exact.** Shifting $\theta_{\mathrm{pha}}$ by any angle multiplies the element by a central phase and leaves $\tilde J_{\Phi}$ unchanged, because the current is built from the density and the frame and neither contains a central factor. Replacing the rotor by any other rotor leaves it unchanged for the same reason.
 
-At $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$, $\theta_{\mathrm{rpd}}=0.9$, $\vec u_{\mathrm b}=\vec e_x$, $\theta_{\mathrm{axr}}=1.2$, $\vec u_{\mathrm r}=\vec e_y$ and the velocity in light-speed units, the current is $\tilde J_{\Phi}=2.42192\,i\,e_t+1.73481\,\vec e_x$. A shift of the phase by $0.77$ changes every component by $0$, and a change of the rotor angle by $0.5$ changes every component by $0$. The two zeros are exact and not small.
+At $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$, $\theta_{\mathrm{rap}}=0.9$, $\vec u_{\mathrm b}=\vec e_x$, $\theta_{\mathrm{axr}}=1.2$, $\vec u_{\mathrm r}=\vec e_y$ and the velocity in light-speed units, the current is $\tilde J_{\Phi}=2.42192\,i\,e_t+1.73481\,\vec e_x$. A shift of the phase by $0.77$ changes every component by $0$, and a change of the rotor angle by $0.5$ changes every component by $0$. The two zeros are exact and not small.
 
 The current's own norm is fixed by the density alone. From $\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=i^{2}\tilde U_{\Psi,\mathrm b}^{-2}\tilde U_{\Psi,\mathrm b}^{2}=-1$,
 
@@ -74,15 +74,15 @@ The algebra's own candidate for a current is $i\tilde\Xi\tilde\Xi^{*}$, and it i
 *Proposition.* With the word as above,
 
 $$
-i\tilde\Xi\tilde\Xi^{*}=i\rho_{\mathrm{num}}\bigl(\cosh\theta_{\mathrm{rpd}}\,e_t+i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}\bigr)
-=\rho_{\mathrm{num}}\bigl(i\cosh\theta_{\mathrm{rpd}}\,e_t-\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}\bigr).
+i\tilde\Xi\tilde\Xi^{*}=i\rho_{\mathrm{num}}\bigl(\cosh\theta_{\mathrm{rap}}\,e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}\bigr)
+=\rho_{\mathrm{num}}\bigl(i\cosh\theta_{\mathrm{rap}}\,e_t-\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}\bigr).
 $$
 
-*Proof.* By the norm proposition of The Dirac Equation in Biquaternionic Polar Variables, $\tilde\Xi\tilde\Xi^{*}=\rho_{\mathrm{num}}\tilde U_{\Psi,\mathrm b}^{2}$, and squaring the boost gives $\cosh\theta_{\mathrm{rpd}}e_t+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$. Multiplication by the central $i$ distributes over the two slots.
+*Proof.* By the norm proposition of The Dirac Equation in Biquaternionic Polar Variables, $\tilde\Xi\tilde\Xi^{*}=\rho_{\mathrm{num}}\tilde U_{\Psi,\mathrm b}^{2}$, and squaring the boost gives $\cosh\theta_{\mathrm{rap}}e_t+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$. Multiplication by the central $i$ distributes over the two slots.
 
-**The temporal slots agree and the spatial parts are opposite.** Comparing the two displays term by term, the temporal slot of $i\tilde\Xi\tilde\Xi^{*}$ is $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}$ and the temporal slot of $\tilde J_{\Phi}$ is $i\,\gamma\rho_{\mathrm{num}}$; they agree up to the unit. The spatial slot of the first is $-\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ and of the second $+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$; they are opposite.
+**The temporal slots agree and the spatial parts are opposite.** Comparing the two displays term by term, the temporal slot of $i\tilde\Xi\tilde\Xi^{*}$ is $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rap}}$ and the temporal slot of $\tilde J_{\Phi}$ is $i\,\gamma\rho_{\mathrm{num}}$; they agree up to the unit. The spatial slot of the first is $-\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and of the second $+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$; they are opposite.
 
-With $\varrho=1.3$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{rpd}}=0.89997$ and a trivial rotor, the display gives $i\tilde\Xi\tilde\Xi^{*}=2.42192\,i\,e_t-1.73481\,\vec e_x$ with vanishing $y$ and $z$ slots, and the current gives $2.42192\,i\,e_t+1.73481\,\vec e_x$ with the same two slots empty. The temporal entries are in the ratio $+1$ and the $x$ entries in the ratio $-1$; with the velocity in light-speed units the ratios are $+1$ and $-1$. The reversal is exact, and the agreement is in the slots where both objects are non-zero — a ratio taken in a slot where both vanish says nothing.
+With $\varrho=1.3$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{rap}}=0.89997$ and a trivial rotor, the display gives $i\tilde\Xi\tilde\Xi^{*}=2.42192\,i\,e_t-1.73481\,\vec e_x$ with vanishing $y$ and $z$ slots, and the current gives $2.42192\,i\,e_t+1.73481\,\vec e_x$ with the same two slots empty. The temporal entries are in the ratio $+1$ and the $x$ entries in the ratio $-1$; with the velocity in light-speed units the ratios are $+1$ and $-1$. The reversal is exact, and the agreement is in the slots where both objects are non-zero — a ratio taken in a slot where both vanish says nothing.
 
 The star conjugation inverts the rotor and fixes the boost, so the bilinear carries the velocity twice and the spin not at all; the outer $i$ then reverses the spatial part, because a real spatial vector times $i$ is imaginary while the temporal slot is already imaginary.
 
@@ -174,7 +174,7 @@ The derivative of the word separates into four brackets of four types, and the b
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The element and its word |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | Amplitude and density |
 | $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | Phase; the range that makes the norm's argument injective |
-| $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Rapidity, boost axis, Lorentz factor |
+| $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ | Rapidity, boost axis, Lorentz factor |
 | $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | Rotor angle and axis |
 | $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\langle\tilde Q\rangle_{\natural}$, $\tilde Q^{*}$ | Quaternionic norm and star conjugation |

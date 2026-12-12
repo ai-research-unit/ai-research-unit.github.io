@@ -123,7 +123,7 @@ $$
 $$
 is $3.0\times10^{-16}$ for a rotation of $40^\circ$ and $2.9\times10^{-16}$ for one of $120^\circ$; for a boost it is $0.101822$ at rapidity $0.3$, $0.141042$ at $1$ and $0.070345$ at $2$.
 
-The proof is the scalar part. The congruence is linear and normalisation divides by $2\,\mathrm{Sc}$, so the map is affine exactly when the divisor is one, that is, when $2\,\mathrm{Sc}$ is preserved on the whole slice. The doubled scalar part under the congruence is $\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}$, which is constant in $\vec s$ only when $\sinh\theta_{\mathrm{rpd}}=0$. That is the theorem of the companion article, read as a statement about mixtures rather than about slices.
+The proof is the scalar part. The congruence is linear and normalisation divides by $2\,\mathrm{Sc}$, so the map is affine exactly when the divisor is one, that is, when $2\,\mathrm{Sc}$ is preserved on the whole slice. The doubled scalar part under the congruence is $\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}$, which is constant in $\vec s$ only when $\sinh\theta_{\mathrm{rap}}=0$. That is the theorem of the companion article, read as a statement about mixtures rather than about slices.
 
 The consequence is a prohibition. An affine group element is a rotation, a rotation preserves the radius, and the radius is $\tanh(\beta\lvert\vec h_\Psi\rvert)$. So the only affine group elements that leave the temperature alone are the rotations, and they leave it alone exactly. No group element that is a channel changes a temperature.
 
@@ -220,7 +220,7 @@ It does not give a master equation. The generator $\dot{\vec s}=-\gamma\vec s$ i
 
 **It does not claim that the thermal family is unique.** Any one-parameter family of states with a fixed axis has the same geometry. What the article claims is about the temperature, which is the parameter of this family, and about the two categories.
 
-It does not prove that no other group element acts affinely. It proves the equivalence with $2\,\mathrm{Sc}$ and quotes the computation of $\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}$; the equivalence is the proof.
+It does not prove that no other group element acts affinely. It proves the equivalence with $2\,\mathrm{Sc}$ and quotes the computation of $\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}$; the equivalence is the proof.
 
 ## Summary
 

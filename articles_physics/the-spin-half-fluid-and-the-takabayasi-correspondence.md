@@ -118,7 +118,7 @@ Both formulations separate the current from the spin, and both separate them the
 
 | object | Takabayasi | polar word |
 | --- | --- | --- |
-| current | $\rho v_{\imath}$ | $\rho_{\mathrm{num}}\tilde V_{\Phi}$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ |
+| current | $\rho v_{\imath}$ | $\rho_{\mathrm{num}}\tilde V_{\Phi}$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ |
 | spin density | $\rho w_{\imath}$ | $\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$, reading $\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ |
 | what neither reads | $\theta$ | $\theta_{\mathrm{pha}}$ |
 
@@ -296,7 +296,7 @@ No experiment separates the two formulations. What separates them is the origin 
 | $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The field, in its word |
 | $\varrho$, $\rho_{\mathrm{num}}=\varrho^{2}$ | Scale; proper density |
 | $\theta_{\mathrm{pha}}$ | Angle of the word; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ |
-| $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ | Rapidity and unit axis of the boost |
+| $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | Rapidity and unit axis of the boost |
 | $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | Angle and unit axis of the rotor |
 | $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive boost factor |
 | $\tilde u_{\mathrm r}$ | Real unit rotor factor |

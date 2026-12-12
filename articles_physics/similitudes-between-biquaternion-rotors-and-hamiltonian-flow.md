@@ -26,8 +26,8 @@ The article is organized as follows. First the two constructions are set down in
 The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$ and $\vec e_j \vec e_{\imath} = \varepsilon_{j\imath l} \vec e_l$ for $j \neq k$, the scalar imaginary is $i$, and the two four-dimensional real subspaces are the anti-Hermitian material space $\mathbb{B}_{\Phi}$ (imaginary scalar, real vector) and the Hermitian informational space $\mathbb{B}_{\Psi}$ (real scalar, imaginary vector). The real quaternion subspace is $\mathbb{B}_{H}$, the centre (the complex scalars) is $\mathbb{B}_{C}$, and the reduction formula is $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$. The rotor is fixed by the convention $\langle R\rangle_{\natural} = R R^{\natural} = e_t$, and $\tilde Q_3$ in the title map stands for $R^{*}$. For the boost, we use the **positive-rapidity convention**: the rotor built with $+V$ carries the laboratory frame to the moving frame, so that
 
 $$
-\Lambda = \exp\!\left(+\frac{\theta_{\mathrm{rpd}}}{2}\,i\vec u_{\mathrm b}\right)
-= \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
+\Lambda = \exp\!\left(+\frac{\theta_{\mathrm{rap}}}{2}\,i\vec u_{\mathrm b}\right)
+= \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
 \qquad \Lambda\,\tilde{V}_{\Phi,\mathrm{lab}}\,\Lambda^{*} = i\,e_t ,
 $$
 
@@ -43,7 +43,7 @@ $$
 
 This is a **group action**: $\rho(R_1)\rho(R_2) = \rho(R_1 R_2)$, because $R_2^\dagger R_1^\dagger = (R_1 R_2)^{*}$. It preserves $\mathbb{B}_{\Phi}$ and the biquaternion norm $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$.
 
-**The action is an inner automorphism only in the $*$-unitary sector.** If $R$ is $*$-unitary in the matrix sense, $R R^{*} = e_t$, then $R^{*} = R^{-1}$ and $\rho(R) = \mathrm{Ad}_R$ is conjugation, an algebra automorphism. A boost rotor, however, is **Hermitian**, $\Lambda^{*} = \Lambda$, with $\Lambda^2 = \cosh\theta_{\mathrm{rpd}} + i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b} \neq e_t$, so $\rho(\Lambda)(XY) = \Lambda XY\Lambda$ while $\rho(\Lambda)(\tilde{Q})\rho(\Lambda)(Y) = \Lambda \tilde{Q} \Lambda^2 Y \Lambda$; the two differ whenever $\Lambda^2 \neq e_t$. So the rotor is a group action on the algebra in every case, but it is an action by **algebra automorphisms** only in the $*$-unitary subgroup, which for unit-norm biquaternions is exactly the rotation group $SU(2)$.
+**The action is an inner automorphism only in the $*$-unitary sector.** If $R$ is $*$-unitary in the matrix sense, $R R^{*} = e_t$, then $R^{*} = R^{-1}$ and $\rho(R) = \mathrm{Ad}_R$ is conjugation, an algebra automorphism. A boost rotor, however, is **Hermitian**, $\Lambda^{*} = \Lambda$, with $\Lambda^2 = \cosh\theta_{\mathrm{rap}} + i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b} \neq e_t$, so $\rho(\Lambda)(XY) = \Lambda XY\Lambda$ while $\rho(\Lambda)(\tilde{Q})\rho(\Lambda)(Y) = \Lambda \tilde{Q} \Lambda^2 Y \Lambda$; the two differ whenever $\Lambda^2 \neq e_t$. So the rotor is a group action on the algebra in every case, but it is an action by **algebra automorphisms** only in the $*$-unitary subgroup, which for unit-norm biquaternions is exactly the rotation group $SU(2)$.
 
 Consider a one-parameter subgroup $R(r'_t) = \exp(r'_t\,G)$ with $\langle R(r'_t)\rangle_{\natural} = e_t$. Its infinitesimal generator is the vector field on $\mathbb{B}_{\Phi}$ obtained by differentiating the action,
 
@@ -206,12 +206,12 @@ The spin orbit uses $*$-unitary rotors (rotations). The relativistic part of $SU
 In the positive-rapidity convention fixed in the Introduction, the boost rotor is
 
 $$
-\Lambda \;=\; \exp\!\left(+\frac{\theta_{\mathrm{rpd}}}{2}\,i\vec u_{\mathrm b}\right) \;=\; \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b} ,
+\Lambda \;=\; \exp\!\left(+\frac{\theta_{\mathrm{rap}}}{2}\,i\vec u_{\mathrm b}\right) \;=\; \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b} ,
 $$
 
 which satisfies $\langle \Lambda\rangle_{\natural} = e_t$ and is Hermitian, $\Lambda^{*} = \Lambda$. Acting on the laboratory four-velocity $\tilde{V}_{\Phi,\mathrm{lab}} = \gamma(i\,e_t + \vec v)$ with $\vec u_{\mathrm b} = \vec u_v$, it gives the rest-frame four-velocity, $\Lambda\,\tilde{V}_{\Phi,\mathrm{lab}}\,\Lambda^{*} = i\,e_t$; verified at $v = 0.3$ and $v = 0.6$ (the transformed time component is $i$, and the spatial part vanishes at the $10^{-16}$ level). The rotor conjugation by a boost also preserves $\mathbb{B}_{\Phi}$ and the biquaternion norm, as it must.
 
-The generator of this rotor is $G = \tfrac{1}{2} i\vec u_{\mathrm b}$ (so that $\Lambda = \exp(\theta_{\mathrm{rpd}} G)$), which lies in the **scalar-free part of $\mathbb{B}_{\Psi}$**, not in $\mathbb{B}_{\Phi}$. Its action on the algebra is the anticommutator $\zeta_G(\tilde{Q}) = GX + XG$, which, as computed above, is **not a derivation** of $\mathbb{B}$: the Leibniz defect is $0.51$ on a representative case, and the finite map $\rho(\Lambda)$ is not an algebra automorphism (defect $0.62$). So in the boost sector the rotor is still a group action on the algebra and still preserves the biquaternion norm, but it is an action by linear maps that are **not algebra automorphisms**, generated by a linear map that is **not a derivation**.
+The generator of this rotor is $G = \tfrac{1}{2} i\vec u_{\mathrm b}$ (so that $\Lambda = \exp(\theta_{\mathrm{rap}} G)$), which lies in the **scalar-free part of $\mathbb{B}_{\Psi}$**, not in $\mathbb{B}_{\Phi}$. Its action on the algebra is the anticommutator $\zeta_G(\tilde{Q}) = GX + XG$, which, as computed above, is **not a derivation** of $\mathbb{B}$: the Leibniz defect is $0.51$ on a representative case, and the finite map $\rho(\Lambda)$ is not an algebra automorphism (defect $0.62$). So in the boost sector the rotor is still a group action on the algebra and still preserves the biquaternion norm, but it is an action by linear maps that are **not algebra automorphisms**, generated by a linear map that is **not a derivation**.
 
 The generator-level correspondence with Hamiltonian flow is **lost** in the boost sector, and for a sharper reason than a change of character: the infinitesimal boost is not a vector field on the spin orbit at all. For $G = \tfrac12 i\vec u_{\mathrm b}$ and $\vec S$ a point of the orbit,
 
@@ -282,7 +282,7 @@ The similitude is exact on the coadjoint orbit for the linear Hamiltonians, and 
 | $D_H = \{\cdot,H\}$ | Hamiltonian (Poisson) derivation |
 | $\vec S$, $\{S_i,S_j\} = \varepsilon_{\imath\jmath\ell}S_{\imath}$ | Coadjoint-orbit coordinate; Lie–Poisson bracket |
 | $H_G = 2G\cdot\vec S$ | Hamiltonian generating the rotor flow $G$ |
-| $\Lambda = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost rotor (positive rapidity, laboratory to moving frame) |
+| $\Lambda = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor (positive rapidity, laboratory to moving frame) |
 
 ## Further Reading
 

@@ -155,7 +155,7 @@ The first pair says that in a free field the electric and the gravimagnetic char
 
 The source draws two further consequences for a free field, and the corpus records them as the programme's. The electric and the gravimagnetic charge density can each be of either sign; and under a **stationary vibration** — the monochromatic free solutions of the same law, developed in *Harmonic Elementary Particles and the Periodic System of Atoms* — the electric charge is said to pass into the gravimagnetic charge and back. The second claim sits in visible tension with the two separate conservation laws displayed just above, which forbid such an interchange in a free field; the source does not reconcile the two, and it gives no rate and no selection rule for the transfer.
 
-The source also writes the free charge–current as a **spinor**, $\tilde J_{\Phi,\mathrm{eg}} = D_{-}\theta_{\mathrm{rpd},0} + i\sum_{\imath} D_{-}(\theta_{\mathrm{rpd},\imath} \vec e_{\imath})$ with $\Box_\Phi\theta_{\mathrm{rpd},j} = 0$, naming a **pulsar** for a scalar potential and a **spinor** for a vector potential, and adding convolutions it calls **fibers**, **tissue** and **body** for matter on a line, on a surface and over a volume. That construction, its closed forms and its particle interpretation are developed in *Harmonic Elementary Particles and the Periodic System of Atoms*, which builds them from the same free-field law; the physical content of the free field recorded here is the pair of equations above.
+The source also writes the free charge–current as a **spinor**, $\tilde J_{\Phi,\mathrm{eg}} = D_{-}\theta_{\mathrm{rap},0} + i\sum_{\imath} D_{-}(\theta_{\mathrm{rap},\imath} \vec e_{\imath})$ with $\Box_\Phi\theta_{\mathrm{rap},j} = 0$, naming a **pulsar** for a scalar potential and a **spinor** for a vector potential, and adding convolutions it calls **fibers**, **tissue** and **body** for matter on a line, on a surface and over a volume. That construction, its closed forms and its particle interpretation are developed in *Harmonic Elementary Particles and the Periodic System of Atoms*, which builds them from the same free-field law; the physical content of the free field recorded here is the pair of equations above.
 
 ### The second law: the interaction equation
 
@@ -241,7 +241,7 @@ $$
 \theta = \tfrac12\,\mathrm{artanh}\,v,
 $$
 
-so that $U$ is exactly the corpus's boost rotor $\tilde{U} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ with $\theta_{\mathrm{rpd}}$ the rapidity. Read as a full rapidity the transformations do not reproduce the standard boost; read as a half-rapidity they do. Since the rotor is Hermitian, $U^\dagger = U$, so the model's transformation is the corpus's conjugation
+so that $U$ is exactly the corpus's boost rotor $\tilde{U} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ with $\theta_{\mathrm{rap}}$ the rapidity. Read as a full rapidity the transformations do not reproduce the standard boost; read as a half-rapidity they do. Since the rotor is Hermitian, $U^\dagger = U$, so the model's transformation is the corpus's conjugation
 
 $$
 \tilde{Q}_2 = \tilde{U}\,\tilde{Q}\,\tilde{U}^{*},
@@ -496,12 +496,12 @@ $$
 is solved by applying the conjugate bigradient to the source and convolving with the fundamental solution of the wave equation,
 
 $$
-K = D^{\mp}G * \theta_{\mathrm{rpd}},
+K = D^{\mp}G * \theta_{\mathrm{rap}},
 \qquad
-\Box_\Phi\theta_{\mathrm{rpd}} = \delta(\tau)\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),
+\Box_\Phi\theta_{\mathrm{rap}} = \delta(\tau)\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),
 $$
 
-and with the **simple layer on the light cone** $\theta_{\mathrm{rpd}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau - \|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ the convolution vanishes at $\tau = 0$, which is what makes the Cauchy data separable. This is the programme's route to its Cauchy problem: the inverse of a *first-order* operator is another first-order operator applied to the scalar wave kernel, so no second-order Green tensor is needed for the bigradient equations themselves. For given charge–current and initial data the field is then an integral of the source over its past cone,
+and with the **simple layer on the light cone** $\theta_{\mathrm{rap}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau - \|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ the convolution vanishes at $\tau = 0$, which is what makes the Cauchy data separable. This is the programme's route to its Cauchy problem: the inverse of a *first-order* operator is another first-order operator applied to the scalar wave kernel, so no second-order Green tensor is needed for the bigradient equations themselves. For given charge–current and initial data the field is then an integral of the source over its past cone,
 
 $$
 4\pi\,\tilde F(\tau,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = -iD^-\!\int_{\|\vec y-(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|\le \tau}\frac{\tilde J_{\Phi,\mathrm{eg}}(\tau-r,\vec y)}{r}\,dV(\vec y) + \tau^{-1}\!\int_{r=\tau}\!\tilde F_0\,dS - i\tau^{-1}\!\int_{r=\tau}\!\tilde J_{\Phi,\mathrm{eg}}(0,\vec y)\,dS,
@@ -513,7 +513,7 @@ which is the Kirchhoff formula of the scalar wave equation written for the biqua
 The interaction is treated the same way and becomes a **system of integral equations**. Applying the inversion to the second law gives, for the source of one field,
 
 $$
-\kappa\,\tilde J_{\Phi,\mathrm{eg}} = D_{+}\!\left\{H(\tau)\tilde{\mathcal F} * \theta_{\mathrm{rpd}}\right\} + \tilde{\mathcal F}(0,\cdot) *_{x}\theta_{\mathrm{rpd}} + \kappa\,D_{+}\!\left\{\tilde J_{\Phi,\mathrm{eg},0} *_{x}\theta_{\mathrm{rpd}}\right\},
+\kappa\,\tilde J_{\Phi,\mathrm{eg}} = D_{+}\!\left\{H(\tau)\tilde{\mathcal F} * \theta_{\mathrm{rap}}\right\} + \tilde{\mathcal F}(0,\cdot) *_{x}\theta_{\mathrm{rap}} + \kappa\,D_{+}\!\left\{\tilde J_{\Phi,\mathrm{eg},0} *_{x}\theta_{\mathrm{rap}}\right\},
 $$
 
 with the convolution taken over the spatial variables only and $H$ the Heaviside function. The right side contains $\tilde J_{\Phi,\mathrm{eg}}$ itself, through the force $\tilde{\mathcal F} = i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$, so the equation is the integral form of the nonlinear second law and is solved by iteration; when one field dominates, the second field's equation is left out and the remaining one is linear in the weaker source, which is the form the programme's applications take. The corpus adds nothing here — the factorization $\Box_\Phi = D_{-}D_{+}$, the simple-layer kernel and the Kirchhoff formula are standard, and the corpus's own Cauchy and layer material is in the article just named — but the transfer is exact, and it shows that the programme's nonlinear law is an integral equation of the second kind rather than a new evolution equation.
@@ -576,16 +576,16 @@ $$
 
 together with the two transverse relations. The normal (longitudinal) components of the electric and magnetic jumps are therefore exactly the jumps of the two real parts of the scalar field; when $[\alpha]=0$ both vanish and the fronts are transverse, which is the classical Maxwell case. The source reads this as the statement that the scalar field "describes the property of attraction–resistance of the EGM-field to the movement of external charges and currents", and the corpus keeps the name **attraction–resistance field** for it. This is the mirror of the $\tilde J_{\Phi,\mathrm{eg}}$-fronts: those are longitudinal when the charge jump is non-zero, and the field fronts are longitudinal when the scalar-field jump is non-zero.
 
-At the level of smooth solutions the programme constructs the corresponding waves from scalar plane potentials. Take $\theta_{\mathrm{rpd},j} = f(\upsilon_{\mathrm{rpd}})$ with $\upsilon_{\mathrm{rpd}} = (2\pi\vec\nu_\Phi,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \omega\tau$ and $\|2\pi\vec\nu_\Phi\| = \omega$, and $A = D_{-}\theta_{\mathrm{rpd},j}$. The amplitude of $f$ is normalised so that the entries carry no half power of the medium; in the source's amplitude the entries below are larger by the square root of the permittivity. The four modes are
+At the level of smooth solutions the programme constructs the corresponding waves from scalar plane potentials. Take $\theta_{\mathrm{rap},j} = f(\upsilon_{\mathrm{rap}})$ with $\upsilon_{\mathrm{rap}} = (2\pi\vec\nu_\Phi,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \omega\tau$ and $\|2\pi\vec\nu_\Phi\| = \omega$, and $A = D_{-}\theta_{\mathrm{rap},j}$. The amplitude of $f$ is normalised so that the entries carry no half power of the medium; in the source's amplitude the entries below are larger by the square root of the permittivity. The four modes are
 
 | Mode | Potential | $(\vec E,\vec\nu_\Phi)$ | $(\vec H,\vec\nu_\Phi)$ |
 |---|---|---|---|
-| Longitudinal magnetic | $f$ | $0$ | $-Z^{-1}\|\vec\nu_\Phi\|^2 \frac{df}{d\upsilon_{\mathrm{rpd}}}$ |
-| Longitudinal electric | $if$ | $\|\vec\nu_\Phi\|^2 \frac{df}{d\upsilon_{\mathrm{rpd}}}$ | $0$ |
-| Tesla's wave | $f \vec e_x$ | $-\omega k_1 \frac{df}{d\upsilon_{\mathrm{rpd}}}$ | $0$ |
-| Torsion wave | $if \vec e_x$ | $0$ | $-Z^{-1}\omega k_1 \frac{df}{d\upsilon_{\mathrm{rpd}}}$ |
+| Longitudinal magnetic | $f$ | $0$ | $-Z^{-1}\|\vec\nu_\Phi\|^2 \frac{df}{d\upsilon_{\mathrm{rap}}}$ |
+| Longitudinal electric | $if$ | $\|\vec\nu_\Phi\|^2 \frac{df}{d\upsilon_{\mathrm{rap}}}$ | $0$ |
+| Tesla's wave | $f \vec e_x$ | $-\omega k_1 \frac{df}{d\upsilon_{\mathrm{rap}}}$ | $0$ |
+| Torsion wave | $if \vec e_x$ | $0$ | $-Z^{-1}\omega k_1 \frac{df}{d\upsilon_{\mathrm{rap}}}$ |
 
-the first two being pure longitudinal electric and magnetic waves, and the last two the modes the source names after Etkin. Applying $D_{-}$ to the potential gives the field directly; the construction was checked, and the longitudinal properties of all four modes follow from it with residuals at machine precision, as do the exact components of the Tesla mode. The source attributes the physical longitudinal electromagnetic waves to Hvorostenko and to Etkin and offers the modes as their EGM explanation; the corpus records the construction and the attribution. One printed result does not reproduce: the torsion-mode components in the source disagree with the source's own construction in one sign and one omitted term, while the other three modes reproduce exactly, so a reader returning to the PDF should confirm that one line. The exact derived form is $A = \frac{df}{d\upsilon_{\mathrm{rpd}}}(-k_1 - i\omega \vec e_x + k_3 \vec e_y - k_2 \vec e_z)$.
+the first two being pure longitudinal electric and magnetic waves, and the last two the modes the source names after Etkin. Applying $D_{-}$ to the potential gives the field directly; the construction was checked, and the longitudinal properties of all four modes follow from it with residuals at machine precision, as do the exact components of the Tesla mode. The source attributes the physical longitudinal electromagnetic waves to Hvorostenko and to Etkin and offers the modes as their EGM explanation; the corpus records the construction and the attribution. One printed result does not reproduce: the torsion-mode components in the source disagree with the source's own construction in one sign and one omitted term, while the other three modes reproduce exactly, so a reader returning to the PDF should confirm that one line. The exact derived form is $A = \frac{df}{d\upsilon_{\mathrm{rap}}}(-k_1 - i\omega \vec e_x + k_3 \vec e_y - k_2 \vec e_z)$.
 
 ## The Programme's Empirical Claims
 
@@ -666,7 +666,7 @@ The corpus's relation to the programme is the same as to every external completi
 | $\tilde\Pi_{\mathrm{id},k l}$ | Interaction energy–momentum of a pair of fields (from the field strengths) |
 | $\tilde{\Sigma}_{\Psi,k l}$ | 2009 form of the same, from the charge–current biquaternions |
 | $\sigma_{H,i\imath},\ \sigma_{E,i\imath}$ | Stress pseudotensors of the gravimagnetic and electric halves |
-| $\theta_{\mathrm{rpd}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau-\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ | Simple layer on the light cone, fundamental solution of $\Box_\Phi$ |
+| $\theta_{\mathrm{rap}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau-\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ | Simple layer on the light cone, fundamental solution of $\Box_\Phi$ |
 | $M, \vec F$ | Power density and force density (scalar and vector parts of $\tilde{\mathcal F}$) |
 | $U = \cosh\theta + i\sinh\theta\,\vec u$ | Boost biquaternion of the revision, $\theta$ the half-rapidity |
 | $\gamma = 1/\sqrt{1-v^2}$ | Lorentz factor, $\cosh 2\theta = \gamma$, $\sinh 2\theta = \gamma v$ |

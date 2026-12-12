@@ -59,7 +59,7 @@ Both ratios are exact at every speed and their series give the truncation order;
 
 Why not keep the norm exact? The two slots are one degree of freedom short of the constraint, so one can instead fix $\vec v$ and solve for the temporal coefficient, $\sqrt{1+\beta^{2}}=1+\frac{\beta^{2}}{2}-\frac{\beta^{4}}{8}+\cdots$, which satisfies the norm exactly at every speed. That element is not the one to keep, because the norm is not the observable — the energy is — and the coefficient $\frac12\beta^{2}$ is what makes the kinetic energy $\mathcal{E}$ equal both $\frac12mv^{2}$ and $\frac{p^{2}}{2m}$ in the same scheme. The two choices agree at the order kept and part at order $\beta^{4}$: the truncated element has $\langle\tilde V_{\Phi,1}\rangle_{\natural}=-(1+\frac{\beta^{4}}{4})$, a relative error of $2.5\times10^{-9}$ at $\beta=0.01$.
 
-In rapidity $\theta_{\mathrm{rpd}}$: with $\gamma=\cosh\theta_{\mathrm{rpd}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rpd}}$ the constraint reads $\cosh^{2}\theta_{\mathrm{rpd}}-\sinh^{2}\theta_{\mathrm{rpd}}=1$, and $\gamma-1=\frac{\theta_{\mathrm{rpd}}^{2}}{2}+\frac{\theta_{\mathrm{rpd}}^{4}}{24}+\cdots$; the limit is the statement that the rapidity is small, and the excess is the squared rapidity, halved at leading order.
+In rapidity $\theta_{\mathrm{rap}}$: with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$ the constraint reads $\cosh^{2}\theta_{\mathrm{rap}}-\sinh^{2}\theta_{\mathrm{rap}}=1$, and $\gamma-1=\frac{\theta_{\mathrm{rap}}^{2}}{2}+\frac{\theta_{\mathrm{rap}}^{4}}{24}+\cdots$; the limit is the statement that the rapidity is small, and the excess is the squared rapidity, halved at leading order.
 
 ### 3. The scale attaches once
 

@@ -29,11 +29,12 @@
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
-# The build files -- AI_Stop_do_not_build_do_not_touch.py, build_diff.py, build_external.py, sync_index.py --
-# are the only route from the .md sources to the deploy folder. A change here
-# rewrites pages wholesale and can delete deployed files, so it is made only on
-# the user's explicit request, never as a side effect of another task.
-"""Incremental build: redeploy only what changed since the last AI_Stop_do_not_build_do_not_touch.
+# The build files -- AI_Stop_do_not_build_do_not_touch.py,
+# AI_Stop_do_not_build_do_not_touch_diff.py, AI_Stop_do_not_build_do_not_touch_external.py,
+# sync_index.py -- are the only route from the .md sources to the deploy folder.
+# A change here rewrites pages wholesale and can delete deployed files, so it is
+# made only on the user's explicit request, never as a side effect of another task.
+"""Incremental build: redeploy only what changed since the last full build.
 
 AI_Stop_do_not_build_do_not_touch.py is the sweep. It rebuilds the whole site and, before it starts, stamps
 the moment in `build_state`. This script reads that moment and rebuilds only the
@@ -92,13 +93,13 @@ def main():
     # without this test the deployed pages keep the old markup and stay stale
     # while the build reports success.
     code_changed = (AI_Stop_do_not_build_do_not_touch.newer_than(AI_Stop_do_not_build_do_not_touch.SRC / "AI_Stop_do_not_build_do_not_touch.py", since)
-                    or AI_Stop_do_not_build_do_not_touch.newer_than(AI_Stop_do_not_build_do_not_touch.SRC / "build_diff.py", since))
+                    or AI_Stop_do_not_build_do_not_touch.newer_than(AI_Stop_do_not_build_do_not_touch.SRC / "AI_Stop_do_not_build_do_not_touch_diff.py", since))
     if article_tpl:
         print("article_template.html changed — every article page is rebuilt.")
     if index_tpl:
         print("index_template.html changed — every root page is rebuilt.")
     if code_changed:
-        print("AI_Stop_do_not_build_do_not_touch.py or build_diff.py changed — every root page and article page is rebuilt.")
+        print("a build script changed — every root page and article page is rebuilt.")
 
     rebuilt = 0
 

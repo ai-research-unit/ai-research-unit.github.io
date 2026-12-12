@@ -72,7 +72,7 @@ $$
 
 is $3.0\times10^{-16}$ for a $40^\circ$ rotation and $2.9\times10^{-16}$ for $120^\circ$; for a boost it is $0.101822$ at rapidity $0.3$, $0.141042$ at $1$ and $0.070345$ at $2$.
 
-The proof is the scalar part: the congruence is linear and normalisation divides by $2\,\mathrm{Sc}$, so the map is affine exactly when the divisor is one on the whole slice; under the congruence $2\,\mathrm{Sc}$ becomes $\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}$ ($s_{\parallel}$ the component along the axis), constant in $\vec s$ only when $\sinh\theta_{\mathrm{rpd}}=0$. The consequence is a prohibition: an affine group element is a rotation, a rotation preserves the radius, the radius is $\tanh(\beta\lvert\vec h_{\Psi}\rvert)$ — no group element that is a channel changes a temperature. A thermal operation must move the radius and preserve mixtures, and the maps satisfying both are the affine contractions of the ball toward a fixed point, which are not congruences.
+The proof is the scalar part: the congruence is linear and normalisation divides by $2\,\mathrm{Sc}$, so the map is affine exactly when the divisor is one on the whole slice; under the congruence $2\,\mathrm{Sc}$ becomes $\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}$ ($s_{\parallel}$ the component along the axis), constant in $\vec s$ only when $\sinh\theta_{\mathrm{rap}}=0$. The consequence is a prohibition: an affine group element is a rotation, a rotation preserves the radius, the radius is $\tanh(\beta\lvert\vec h_{\Psi}\rvert)$ — no group element that is a channel changes a temperature. A thermal operation must move the radius and preserve mixtures, and the maps satisfying both are the affine contractions of the ball toward a fixed point, which are not congruences.
 
 ### 4. The semigroup that does the work, and its fixed point
 
@@ -140,7 +140,7 @@ Each column is complete on one axis and empty on the other: the group has the ex
 - It does not say the boost is unphysical: as a change of frame it is exact and useful; it is not an operation an observer performs on a system.
 - It does not give a master equation: $\dot{\vec s}=-\gamma\vec s$ is the simplest exactly solvable member; deriving a bath's $\gamma$ and fixed point is outside the article.
 - It does not claim the thermal family is unique: any one-parameter family with a fixed axis has the same geometry; the claim is about the temperature and the two categories.
-- It does not prove no other group element acts affinely: it proves the equivalence with $2\,\mathrm{Sc}$ and quotes the computation of $\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}$ — the equivalence is the proof.
+- It does not prove no other group element acts affinely: it proves the equivalence with $2\,\mathrm{Sc}$ and quotes the computation of $\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}$ — the equivalence is the proof.
 - It does not identify the translation with the relativistic $T/\gamma$: that is read from the period of the thermal element along imaginary time, while the translation is a property of the projected congruence of one state, with no period entering.
 
 ## Five-Sentence Summary

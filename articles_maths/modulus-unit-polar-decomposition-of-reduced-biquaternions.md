@@ -115,9 +115,9 @@ Conversely,
 
 $$
 \breve M_{\mathrm{mod}}=\frac{\varrho_++\varrho_-}{2}+j\,\frac{\varrho_+-\varrho_-}{2}
-=\varrho\bigl(\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}}\bigr),
+=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr),
 \qquad
-\varrho=\sqrt{\varrho_+\varrho_-},\qquad \theta_{\mathrm{rpd}}=\operatorname{artanh}\frac{\varrho_+-\varrho_-}{\varrho_++\varrho_-}.
+\varrho=\sqrt{\varrho_+\varrho_-},\qquad \theta_{\mathrm{bst}}=\operatorname{artanh}\frac{\varrho_+-\varrho_-}{\varrho_++\varrho_-}.
 $$
 
 *Proof.* Since $\breve M_{\mathrm{mod}}^2=q+jq'$ and $\breve M_{\mathrm{mod}}^2=(x^2+y^2)+2xyj$, one has $x^2+y^2=q$ and $2xy=q'$. Hence
@@ -126,7 +126,7 @@ $$
 (x+y)^2=x^2+y^2+2xy=q+q'=|Q_{+}|^2,
 $$
 
-because $|Q_{+}|^2=|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2+2\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})=q+q'$; and similarly $(x-y)^2=q-q'=|Q_{-}|^2$. Both $x\pm y$ are positive because $x>|y|$, so $\varrho_\pm=|Q_{\pm}|$. The product is $\varrho_+\varrho_-=x^2-y^2=\sqrt{q^2-q'{}^2}$. The parametrisation is the identity $\cosh\theta_{\mathrm{rpd}}\pm\sinh\theta_{\mathrm{rpd}}=e^{\pm\theta_{\mathrm{rpd}}}$ applied to $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{rpd}}}$.
+because $|Q_{+}|^2=|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2+2\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})=q+q'$; and similarly $(x-y)^2=q-q'=|Q_{-}|^2$. Both $x\pm y$ are positive because $x>|y|$, so $\varrho_\pm=|Q_{\pm}|$. The product is $\varrho_+\varrho_-=x^2-y^2=\sqrt{q^2-q'{}^2}$. The parametrisation is the identity $\cosh\theta_{\mathrm{bst}}\pm\sinh\theta_{\mathrm{bst}}=e^{\pm\theta_{\mathrm{bst}}}$ applied to $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$.
 
 The modulus therefore carries two positive scales, $\varrho_+$ and $\varrho_-$. The reduced norm sees only their product $\varrho_+\varrho_-$, and the Euclidean norm only their sum of squares $\varrho_+^2+\varrho_-^2$; neither form distinguishes the two scales from their interchange, and the pair carries the sign of the boost, which both forms lose. No scalar modulus exists, and the modulus is genuinely two-dimensional.
 
@@ -189,7 +189,7 @@ The three sets coincide only in the complex algebra, where the norm is definite 
 
 ### The Count of the Parameters
 
-An invertible element carries four real parameters. The modulus carries two, the scales $\varrho_+,\varrho_-$, equivalently the radius $\varrho>0$ and the boost $\theta_{\mathrm{rpd}}\in\mathbb{R}$. The unit factor carries two, the two circles of $T^2$. The counts add:
+An invertible element carries four real parameters. The modulus carries two, the scales $\varrho_+,\varrho_-$, equivalently the radius $\varrho>0$ and the boost $\theta_{\mathrm{bst}}\in\mathbb{R}$. The unit factor carries two, the two circles of $T^2$. The counts add:
 
 $$
 4=2+2.
@@ -238,7 +238,7 @@ $$
 
 The first identity follows from $(\breve Q_1\breve Q_2)\overline{(\breve Q_1\breve Q_2)}=\breve Q_1\bar{\breve Q}_1\breve Q_2\bar{\breve Q}_2=\breve r_1^2\breve r_2^2$ and from $\breve r_1\breve r_2\in P$; the second is the definition of $u$ and the cancellation of the moduli.
 
-Since $P\cong\mathbb{R}_{>0}\times\mathbb{R}$ under $(\varrho,\theta_{\mathrm{rpd}})\mapsto\varrho(\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}})$, and $T^2\cong S^1\times S^1$,
+Since $P\cong\mathbb{R}_{>0}\times\mathbb{R}$ under $(\varrho,\theta_{\mathrm{bst}})\mapsto\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$, and $T^2\cong S^1\times S^1$,
 
 $$
 {\mathbb{B}_{\mathrm{red}}}^{\times}\cong\mathbb{R}_{>0}\times\mathbb{R}\times T^2\cong\mathbb{R}^2\times T^2.
@@ -252,7 +252,7 @@ $$
 
 **Theorem.** The torus $T^2$ is the maximal compact subgroup of ${\mathbb{B}_{\mathrm{red}}}^{\times}$.
 
-*Proof.* Let $K\subset{\mathbb{B}_{\mathrm{red}}}^{\times}$ be a compact subgroup. The modulus map $\breve Q\mapsto\breve M_{\mathrm{mod}}$ is a continuous homomorphism onto $P$, so its image is a compact subgroup of $P$. A compact subgroup of $P$ is trivial: in the coordinates $(\varrho,\theta_{\mathrm{rpd}})$ of $P\cong\mathbb{R}_{>0}\times\mathbb{R}$, a nontrivial element has $\theta_{\mathrm{rpd}}\neq0$ or $\varrho\neq1$; its powers have $|n\theta_{\mathrm{rpd}}|\to\infty$ or $\varrho^n\to0$ or $\infty$, and no such sequence stays in a compact set. Hence every element of $K$ has modulus $1$, that is $K\subset T^2$. The torus is compact, so it is maximal.
+*Proof.* Let $K\subset{\mathbb{B}_{\mathrm{red}}}^{\times}$ be a compact subgroup. The modulus map $\breve Q\mapsto\breve M_{\mathrm{mod}}$ is a continuous homomorphism onto $P$, so its image is a compact subgroup of $P$. A compact subgroup of $P$ is trivial: in the coordinates $(\varrho,\theta_{\mathrm{bst}})$ of $P\cong\mathbb{R}_{>0}\times\mathbb{R}$, a nontrivial element has $\theta_{\mathrm{bst}}\neq0$ or $\varrho\neq1$; its powers have $|n\theta_{\mathrm{bst}}|\to\infty$ or $\varrho^n\to0$ or $\infty$, and no such sequence stays in a compact set. Hence every element of $K$ has modulus $1$, that is $K\subset T^2$. The torus is compact, so it is maximal.
 
 The compact factor is two-dimensional, not one-dimensional as in $\mathbb{C}$ and not zero-dimensional as in the split-complex algebra. The rank of the compact group is two.
 
@@ -338,7 +338,7 @@ and the $n$-th roots of an invertible element have modulus $\breve M_{\mathrm{mo
 
 *Proof.* The power is the repeated product. On the torus, an $n$-th root is a pair $(u_{+},u_{-})$ whose $n$-th powers are the two prescribed circular components of the target unit factor; each of the two complex equations has $n$ roots, and the choices are independent, giving $n^2$.
 
-The group of invertibles in polar form is the product of the cone and the torus, and the product law multiplies the scales and the unit factors. The algebra is commutative, so the unit factor carries no rotor: the compact directions are the two scalar phases, and the split unit $j$ acts only through the relative scale $\varrho_+/\varrho_-=e^{2\theta_{\mathrm{rpd}}}$. This is the reason the polar word is a pair of complex polar words and not a richer object.
+The group of invertibles in polar form is the product of the cone and the torus, and the product law multiplies the scales and the unit factors. The algebra is commutative, so the unit factor carries no rotor: the compact directions are the two scalar phases, and the split unit $j$ acts only through the relative scale $\varrho_+/\varrho_-=e^{2\theta_{\mathrm{bst}}}$. This is the reason the polar word is a pair of complex polar words and not a richer object.
 
 ## The Two Axes
 
@@ -346,7 +346,7 @@ The group of invertibles in polar form is the product of the cone and the torus,
 
 The bar fixes $1$ and $j$ and negates $i$ and $ij$, so its fixed space is the **scale plane** $\mathbb{R}\{1,j\}$ and its anti-fixed space is the **angle plane** $\mathbb{R}\{i,ij\}$.
 
-The algebra is the direct sum $\mathbb{B}_{\mathrm{red}}=\mathbb{R}\{1,j\}\oplus\mathbb{R}\{i,ij\}$, and the two planes are each of real dimension two. The modulus lies in $\mathbb{R}\{1,j\}$: it is bar-fixed and positive. The angle of the logarithm lies in $\mathbb{R}\{i,ij\}$: the exponent of *Polar Decomposition of Reduced Biquaternions* is $\breve Q_{\log}=\breve L_{\mathrm{log}}+i\Theta$ with $\breve L_{\mathrm{log}}=\ln\varrho+j\theta_{\mathrm{rpd}}\in\mathbb{R}\{1,j\}$ and $i\Theta=i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}\in\mathbb{R}\{i,ij\}$. The unit factor itself is not in $\mathbb{R}\{i,ij\}$; it is the exponential of an element of $\mathbb{R}\{i,ij\}$, and it winds around the torus.
+The algebra is the direct sum $\mathbb{B}_{\mathrm{red}}=\mathbb{R}\{1,j\}\oplus\mathbb{R}\{i,ij\}$, and the two planes are each of real dimension two. The modulus lies in $\mathbb{R}\{1,j\}$: it is bar-fixed and positive. The angle of the logarithm lies in $\mathbb{R}\{i,ij\}$: the exponent of *Polar Decomposition of Reduced Biquaternions* is $\breve Q_{\log}=\breve L_{\mathrm{log}}+i\Theta$ with $\breve L_{\mathrm{log}}=\ln\varrho+j\theta_{\mathrm{bst}}\in\mathbb{R}\{1,j\}$ and $i\Theta=i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}\in\mathbb{R}\{i,ij\}$. The unit factor itself is not in $\mathbb{R}\{i,ij\}$; it is the exponential of an element of $\mathbb{R}\{i,ij\}$, and it winds around the torus.
 
 ### The Roots of Plus One, Zero and Minus One
 
@@ -513,23 +513,23 @@ $$
 
 ### The Hyperbolic Line
 
-For $\breve Q=\exp(j\theta_{\mathrm{rpd}})=\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}}$ the coefficients are $Q_{\blacktriangle}=\cosh\theta_{\mathrm{rpd}}$ and $Q_{\blacktriangledown}=\sinh\theta_{\mathrm{rpd}}$, so
+For $\breve Q=\exp(j\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}$ the coefficients are $Q_{\blacktriangle}=\cosh\theta_{\mathrm{bst}}$ and $Q_{\blacktriangledown}=\sinh\theta_{\mathrm{bst}}$, so
 
 $$
-Q_{+}=e^{\theta_{\mathrm{rpd}}},\qquad Q_{-}=e^{-\theta_{\mathrm{rpd}}},\qquad
-\varrho_+=e^{\theta_{\mathrm{rpd}}},\qquad \varrho_-=e^{-\theta_{\mathrm{rpd}}}.
+Q_{+}=e^{\theta_{\mathrm{bst}}},\qquad Q_{-}=e^{-\theta_{\mathrm{bst}}},\qquad
+\varrho_+=e^{\theta_{\mathrm{bst}}},\qquad \varrho_-=e^{-\theta_{\mathrm{bst}}}.
 $$
 
 The modulus is
 
 $$
-\breve M_{\mathrm{mod}}=\frac{e^{\theta_{\mathrm{rpd}}}+e^{-\theta_{\mathrm{rpd}}}}{2}+j\,\frac{e^{\theta_{\mathrm{rpd}}}-e^{-\theta_{\mathrm{rpd}}}}{2}=\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}}=\breve Q,
+\breve M_{\mathrm{mod}}=\frac{e^{\theta_{\mathrm{bst}}}+e^{-\theta_{\mathrm{bst}}}}{2}+j\,\frac{e^{\theta_{\mathrm{bst}}}-e^{-\theta_{\mathrm{bst}}}}{2}=\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}=\breve Q,
 $$
 
 and the unit factor is $1$. The relative scale is
 
 $$
-\frac{\varrho_+}{\varrho_-}=e^{2\theta_{\mathrm{rpd}}},
+\frac{\varrho_+}{\varrho_-}=e^{2\theta_{\mathrm{bst}}},
 $$
 
 which is the boost parameter of the split-complex companion. There is no separate boost factor: the split unit $j$ is absorbed into the two scales, and the boost is their ratio.
@@ -626,7 +626,7 @@ with positive definite $M_{\breve M_{\mathrm{mod}}}$ with eigenvalues $\varrho_+
 | $P=\{x+jy:x>\lvert y\rvert\}$ | the positive cone of the modulus |
 | $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ | the modulus, an element of $P$ |
 | $\varrho_+=\lvert Q_{+}\rvert$, $\varrho_-=\lvert Q_{-}\rvert$ | the two scales |
-| $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}})$ | the modulus in radius and boost |
+| $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$ | the modulus in radius and boost |
 | $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$ | the unit factor |
 | $T^2=\{u:u\bar u=1\}$ | the unit torus |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}\cong P\times T^2$ | the polar splitting of the group of invertibles |

@@ -182,7 +182,7 @@ The fourth column differs from row to row, and the difference separates conserva
 
 A boost therefore fixes the quaternionic norm and moves the doubled scalar part. Applied to a four-momentum at rest, it gives the numbers below.
 
-| $\theta_{\mathrm{rpd}}$ | $E/m$ | $\langle\tilde P_{\Phi}\rangle_\natural/(-m^{2})$ | $\lvert BB^{*}-e_t\rvert$ |
+| $\theta_{\mathrm{rap}}$ | $E/m$ | $\langle\tilde P_{\Phi}\rangle_\natural/(-m^{2})$ | $\lvert BB^{*}-e_t\rvert$ |
 | --- | --- | --- | --- |
 | $0$ | $1.000000$ | $1.000000$ | $0$ |
 | $0.5$ | $1.127626$ | $1.000000$ | $0.649$ |
@@ -395,15 +395,15 @@ $$
 Mass is the norm, and the mass shell is the level set of the norm. The eigenvalues are the two branches of the square root,
 
 $$
-\eta_{\pm}=im\,e^{\pm\theta_{\mathrm{rpd}}},\qquad
-\cosh\theta_{\mathrm{rpd}}=\frac{E}{m},\qquad
-\sinh\theta_{\mathrm{rpd}}=\frac{\lvert\vec p\rvert}{m},
+\eta_{\pm}=im\,e^{\pm\theta_{\mathrm{rap}}},\qquad
+\cosh\theta_{\mathrm{rap}}=\frac{E}{m},\qquad
+\sinh\theta_{\mathrm{rap}}=\frac{\lvert\vec p\rvert}{m},
 $$
 
 and their product is $-m^2$. The product is frame-independent; the two factors are not, and their dependence is the Doppler rescaling. The ratio is the squared Doppler factor,
 
 $$
-\frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rpd}}}.
+\frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rap}}}.
 $$
 
 This is the corpus's spectral reading of a four-vector, and the article only recalls it: mass is the product, energy the sum, momentum the difference, rapidity the ratio.
@@ -415,21 +415,21 @@ The two readings combine in the Hamilton pairing,
 $$
 \tilde P_{\Phi}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,e^{\vec U\Theta},\qquad
 \varrho\,e^{i\theta_{\mathrm{pha}}}=im,\qquad
-\Theta=-i\theta_{\mathrm{rpd}},\qquad
+\Theta=-i\theta_{\mathrm{rap}},\qquad
 \vec U=\vec u_p,
 $$
 
 where $\vec u_p$ is the unit along the momentum. Expanding the exponential gives
 
 $$
-\tilde P_{\Phi}=im\bigl(\cosh\theta_{\mathrm{rpd}}-i\sinh\theta_{\mathrm{rpd}}\,\vec u_p\bigr)
-=i\,m\cosh\theta_{\mathrm{rpd}}\,e_t+m\sinh\theta_{\mathrm{rpd}}\,\vec u_p,
+\tilde P_{\Phi}=im\bigl(\cosh\theta_{\mathrm{rap}}-i\sinh\theta_{\mathrm{rap}}\,\vec u_p\bigr)
+=i\,m\cosh\theta_{\mathrm{rap}}\,e_t+m\sinh\theta_{\mathrm{rap}}\,\vec u_p,
 $$
 
 so that
 
 $$
-E=m\cosh\theta_{\mathrm{rpd}},\qquad \lvert\vec p\rvert=m\sinh\theta_{\mathrm{rpd}} .
+E=m\cosh\theta_{\mathrm{rap}},\qquad \lvert\vec p\rvert=m\sinh\theta_{\mathrm{rap}} .
 $$
 
 The energy is the **product** of the central scalar and a frame factor. It is not the sum of a mass term and an information term. The exact additive split is the mass shell,
@@ -441,7 +441,7 @@ $$
 and its additive form at fixed mass is
 
 $$
-E=m+T,\qquad T=m(\cosh\theta_{\mathrm{rpd}}-1),
+E=m+T,\qquad T=m(\cosh\theta_{\mathrm{rap}}-1),
 $$
 
 where $T$ is the kinetic energy. The first term is the rest energy and the second is the energy of motion. Neither term is an entropy.
@@ -449,7 +449,7 @@ where $T$ is the kinetic energy. The first term is the rest energy and the secon
 The same factorisation governs the action. For a free particle the action is minus the mass times the proper time,
 
 $$
-S=-m\tau,\qquad \tau=\int\frac{dt}{\gamma},\qquad \gamma=\cosh\theta_{\mathrm{rpd}} .
+S=-m\tau,\qquad \tau=\int\frac{dt}{\gamma},\qquad \gamma=\cosh\theta_{\mathrm{rap}} .
 $$
 
 The mass is the invariant coefficient and the frame factor is the conversion between coordinate time and proper time. The phase $\exp(i\theta_{\mathrm{act}})$ therefore carries the mass in its amplitude and the frame in its clock. This is the sharpest form of the split on the material side: **the action is the mass times the proper time, and the frame information is the rate at which proper time is spent.**
@@ -619,9 +619,9 @@ The rest of this section sets the two ledgers side by side. It gives each one a 
 
 ### The Material Ledger: The Doubled Scalar Part Is a Frame Label
 
-**One particle, two frames.** A muon has $m=3.45\times10^{-21}$. At rest its energy is $3.45\times10^{-21}$ and its rapidity is zero. At $E=3.27\times10^{-19}$ its rapidity is $\theta_{\mathrm{rpd}}=5.24$, because $\cosh\theta_{\mathrm{rpd}}=94.6$, and its momentum is $3.27\times10^{-19}$. The doubled scalar part grows by the factor $94.6$. The norm is the same number in both frames.
+**One particle, two frames.** A muon has $m=3.45\times10^{-21}$. At rest its energy is $3.45\times10^{-21}$ and its rapidity is zero. At $E=3.27\times10^{-19}$ its rapidity is $\theta_{\mathrm{rap}}=5.24$, because $\cosh\theta_{\mathrm{rap}}=94.6$, and its momentum is $3.27\times10^{-19}$. The doubled scalar part grows by the factor $94.6$. The norm is the same number in both frames.
 
-The eigenvalues show the mechanism. They are $im\,e^{+\theta_{\mathrm{rpd}}}$ and $im\,e^{-\theta_{\mathrm{rpd}}}$, and they move apart by the same factor in opposite directions. Their product is fixed by construction, and their sum is not. The doubled scalar part is the sum and the norm is the product, so one number moves and the other cannot. This is the whole ledger in one line of algebra.
+The eigenvalues show the mechanism. They are $im\,e^{+\theta_{\mathrm{rap}}}$ and $im\,e^{-\theta_{\mathrm{rap}}}$, and they move apart by the same factor in opposite directions. Their product is fixed by construction, and their sum is not. The doubled scalar part is the sum and the norm is the product, so one number moves and the other cannot. This is the whole ledger in one line of algebra.
 
 **Two particles, one energy.** An electron and a proton at $E=3.27\times10^{-20}$ have the same doubled scalar part, $2i(3.27\times10^{-20})$. Their norms are $-2.79\times10^{-46}$ and $-9.40\times10^{-40}$, a ratio of $3.4\times10^{6}$. That number does not tell the two particles apart. The norm does.
 
@@ -691,7 +691,7 @@ Rows one and two hold the norm and vary the doubled scalar part. Rows five and s
 
 The phrase admits three readings, and only one of them is exact.
 
-The **additive reading** is $E=m+h_0 I$. It is exact only if $I$ is defined as the kinetic energy in units of the rest energy, $I=\cosh\theta_{\mathrm{rpd}}-1$, and then the coefficient is not a universal $h_0$ but the mass itself, $E=m(1+I)$. The quantity $I$ is a frame factor, not an entropy, and the additive split is the rest energy plus the kinetic energy.
+The **additive reading** is $E=m+h_0 I$. It is exact only if $I$ is defined as the kinetic energy in units of the rest energy, $I=\cosh\theta_{\mathrm{rap}}-1$, and then the coefficient is not a universal $h_0$ but the mass itself, $E=m(1+I)$. The quantity $I$ is a frame factor, not an entropy, and the additive split is the rest energy plus the kinetic energy.
 
 The **ledger reading** is that the material and informational accounts describe the same energy in two ways. Within one isolated system the identity $E=m$ is exact, and the entropy is a function of the state. Across a partition the accounts exchange: the erasure of one bit in a memory lowers the memory's entropy by $\log2$ and delivers at least $T\log2$ of heat to the environment. The exchange rate is the temperature, and it is a property of the partition, not a constant of nature.
 
@@ -759,7 +759,7 @@ The first two are conventions: they join the phase unit to the information unit 
 
 The corpus has no $h_0$. The algebra fixes the cone scale and the bit, and it imports $\frac{1}{2\pi}$ and the thermal scale. A universal constant converting energy into information would be a new postulate, and the article records it as a proposal rather than a result.
 
-The slot that a naive $h_0$ would occupy is already occupied twice, by two different rates. In mechanics the rate is unity, and it is exact: $E=m$ for a system at rest, and $E=m\cosh\theta_{\mathrm{rpd}}$ for a particle in motion. In thermodynamics the rate is $T$, and it is a state variable: $Q_{\min}=T\log2$ per bit erased. The two rates are not independent, because the thermal energy of a body contributes to its rest mass, and that is the double-counting objection of the previous section. A single $h_0$ would have to replace both, and the corpus gives no equation in which it would sit without changing one of them.
+The slot that a naive $h_0$ would occupy is already occupied twice, by two different rates. In mechanics the rate is unity, and it is exact: $E=m$ for a system at rest, and $E=m\cosh\theta_{\mathrm{rap}}$ for a particle in motion. In thermodynamics the rate is $T$, and it is a state variable: $Q_{\min}=T\log2$ per bit erased. The two rates are not independent, because the thermal energy of a body contributes to its rest mass, and that is the double-counting objection of the previous section. A single $h_0$ would have to replace both, and the corpus gives no equation in which it would sit without changing one of them.
 
 What would fix $h_0$ is a derivation of $\frac{1}{2\pi}$ from the algebra. The corpus does not have one: $\frac{1}{2\pi}$ enters through the phase and the spin generators, and no algebraic condition selects its value. Absent that derivation, $h_0$ remains a name for a missing bridge, and the honest statement is the one the corpus already makes about its scales: the algebra supplies the flat kinematics and imports the dynamics.
 
@@ -770,7 +770,7 @@ What would fix $h_0$ is a derivation of $\frac{1}{2\pi}$ from the algebra. The c
 | the doubled scalar part is the sum of the eigenvalues and the norm their product | established | the characteristic polynomial; checked on 100 elements |
 | energy is twice the scalar part of the four-momentum | established | $2\,\mathrm{Sc}\tilde P_{\Phi}=2iE$; checked |
 | mass is the modulus, $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$ | established | $\langle\tilde P_{\Phi}\rangle_\natural=-m^2$; checked |
-| $E=m\cosh\theta_{\mathrm{rpd}}$ | established | the Hamilton pairing; checked |
+| $E=m\cosh\theta_{\mathrm{rap}}$ | established | the Hamilton pairing; checked |
 | the norm is preserved by unit-norm congruence | established | multiplicativity of the quaternionic norm; checked |
 | the doubled scalar part is preserved by $*$-unitary conjugation | established | cyclicity and $\tilde U^*\tilde U=e_t$; checked |
 | the norm is preserved by $*$-unitary conjugation | established | $\lvert\langle\tilde U\rangle_\natural\rvert^2=1$; checked |
@@ -811,7 +811,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 - The algebra attaches two numbers to an element: the doubled scalar part, which is the sum of the two eigenvalues, and the quaternionic norm, which is their product and the determinant of the $2\times2$ image. A similarity fixes both because a similarity fixes the spectrum.
 - On $\mathbb{B}_{\Phi}$ twice the scalar part is energy, $E=-i\,\mathrm{Sc}\,\tilde P_{\Phi}$, and the norm is mass, $\langle\tilde P_{\Phi}\rangle_\natural=-m^2$; the mass is the central modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$.
 - The anti-Hermitian sector carries the generators, and no element of either sector carries a rate. For $\tilde Q=-\tilde Q^{*}$, $\exp(r'_t\tilde Q)$ is $*$-unitary, and the energy generator $-i\tilde H_\Psi$ is anti-Hermitian. A survival probability can fall: the width is the imaginary part of the central self-energy, the pole is a second-sheet zero of a Hermitian resolvent, and the probability removed from one slot is the probability in the eliminated one. The exponential is a fit over an intermediate window; the exact curve starts quadratically and ends as a power law.
-- The material split is a factorisation, not a sum: $\tilde P_{\Phi}=\varrho\,e^{i\theta_{\mathrm{pha}}} e^{\vec U\Theta}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$, $\Theta=-i\theta_{\mathrm{rpd}}$, $\vec U=\vec u_p$, hence $E=m\cosh\theta_{\mathrm{rpd}}$.
+- The material split is a factorisation, not a sum: $\tilde P_{\Phi}=\varrho\,e^{i\theta_{\mathrm{pha}}} e^{\vec U\Theta}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$, $\Theta=-i\theta_{\mathrm{rap}}$, $\vec U=\vec u_p$, hence $E=m\cosh\theta_{\mathrm{rap}}$.
 - Mass conservation is the norm conservation of the total four-momentum. Mass is not additive; the mass of a sum carries the cross term $2\langle\tilde P_{\Phi,1},\tilde P_{\Phi,2}\rangle_\natural$.
 - On $\mathbb{B}_{\Psi}$ twice the scalar part is the normalisation, $2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}=1$, and the quaternionic norm is the information, $\langle\tilde{Ϛ}_{\Psi}\rangle_\natural=\tfrac14(1-s^2)$; the entropy is a function of that norm alone.
 - Information is conserved only in the reversible sense: $*$-unitary conjugation preserves the doubled scalar part and the norm, and hence the entropy. Coarse-graining preserves that number, increases the norm and increases the entropy.
@@ -835,7 +835,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 | $\langle\tilde Q_1,\tilde Q_2\rangle_*=\mathrm{Sc}(\tilde Q_1\tilde Q_2^*)$ | the Hermitian form |
 | $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$ | the four-momentum |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$ | the mass modulus, the central scalar of the material side |
-| $\theta_{\mathrm{rpd}}$ | the rapidity, $\cosh\theta_{\mathrm{rpd}}=E/m$, $\sinh\theta_{\mathrm{rpd}}=\lvert\vec p\rvert/(m)$ |
+| $\theta_{\mathrm{rap}}$ | the rapidity, $\cosh\theta_{\mathrm{rap}}=E/m$, $\sinh\theta_{\mathrm{rap}}=\lvert\vec p\rvert/(m)$ |
 | $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | the state, $\lvert\vec s_{\Psi}\rvert\le1$ |
 | $S(\tilde{Ϛ}_{\Psi})=h((1+\lvert\vec s_{\Psi}\rvert)/2)$ | the von Neumann entropy |
 | $P=2\langle\tilde{Ϛ}_{\Psi},\tilde{Ϛ}_{\Psi}\rangle_*$ | the purity, $P+2\langle\tilde{Ϛ}_{\Psi}\rangle_\natural=1$ |

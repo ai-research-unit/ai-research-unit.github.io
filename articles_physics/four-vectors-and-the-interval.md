@@ -89,7 +89,7 @@ with no temporal part and no dependence on $r'_{1t}$ or $r'_{2t}$. The temporal 
 
 **The Lorentz action is a congruence by an invertible element, and the invertible need not be in the sector.** For any invertible $\tilde U$ the map $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ carries $\mathbb{B}_{\Phi}$ into itself, since $(\tilde U\tilde Q\tilde U^{*})^{*}=\tilde U\tilde Q^{*}\tilde U^{*}=-\tilde U\tilde Q\tilde U^{*}$. The norm scales by $\lvert N(\tilde U)\rvert^{2}$, so the action is by isometries exactly on the elements with $\lvert N(\tilde U)\rvert=1$, a set of real dimension $7$ strictly larger than the norm-one group.
 
-For a momentum $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ the eigenvalues are $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$, the two frequencies are $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rpd}}}$ for a massive momentum, and the product is the mass squared.
+For a momentum $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ the eigenvalues are $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$, the two frequencies are $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rap}}}$ for a massive momentum, and the product is the mass squared.
 
 The eigenprojectors lie in the other sector. They are $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\mp i\vec u_p)$, Hermitian idempotents, so $\tilde\Pi_{\mathrm{id},\pm}\in\mathbb{B}_{\Psi}$ although $\tilde P_{\Phi}\in\mathbb{B}_{\Phi}$. The decomposition of a material element is written with informational idempotents.
 
@@ -321,7 +321,7 @@ Every unit factors into a boost and a rotation. A unit-norm biquaternion is a He
 $$
 \tilde U=\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 \qquad
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r},
 $$
@@ -374,12 +374,12 @@ f_{\mathrm{dop},+}-f_{\mathrm{dop},-}=2\lvert\vec p\rvert,
 f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}.
 $$
 
-The pair is the Doppler pair of the momentum's own rapidity. For $m>0$ the rapidity is fixed by $\cosh\theta_{\mathrm{rpd}}=E/m$ and $\sinh\theta_{\mathrm{rpd}}=\lvert\vec p\rvert/m$, so
+The pair is the Doppler pair of the momentum's own rapidity. For $m>0$ the rapidity is fixed by $\cosh\theta_{\mathrm{rap}}=E/m$ and $\sinh\theta_{\mathrm{rap}}=\lvert\vec p\rvert/m$, so
 
 $$
-f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rpd}}},
+f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rap}}},
 \qquad
-\frac{f_{\mathrm{dop},+}}{f_{\mathrm{dop},-}}=e^{2\theta_{\mathrm{rpd}}},
+\frac{f_{\mathrm{dop},+}}{f_{\mathrm{dop},-}}=e^{2\theta_{\mathrm{rap}}},
 $$
 
 and the two frequencies are the rest frequency $m$ scaled by the two reciprocal Doppler factors. The product is the mass squared and does not depend on the frame; the ratio is the squared Doppler factor and depends on nothing else.
@@ -512,7 +512,7 @@ Boundary. The projectors are a basis of a two-dimensional complex space and not 
 
 Read: the eigenvalues, the rapidity and the ratio of §*The Spectrum of a Biquaternion*, and *The Spectral Reading of a Four-Vector*.
 
-The two eigenvalues are imaginary and their quotients by $i$ are the two light-cone frequencies. For a massive momentum they are $m\,e^{\pm\theta_{\mathrm{rpd}}}$, the rest frequency scaled by the two reciprocal Doppler factors of the momentum's own rapidity. The sum is twice the energy, the difference twice the momentum, the ratio the squared Doppler factor, and the product the mass squared.
+The two eigenvalues are imaginary and their quotients by $i$ are the two light-cone frequencies. For a massive momentum they are $m\,e^{\pm\theta_{\mathrm{rap}}}$, the rest frequency scaled by the two reciprocal Doppler factors of the momentum's own rapidity. The sum is twice the energy, the difference twice the momentum, the ratio the squared Doppler factor, and the product the mass squared.
 
 Only the product is invariant. A boost rescales the two factors reciprocally and leaves the product alone. The two factors are therefore not two properties of the particle: they are one property read in two frames at once, and the invariant is the mass.
 
@@ -643,7 +643,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | the action | $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$, sector preserved for every invertible $\tilde U$, norm scaled by $\lvert N(\tilde U)\rvert^{2}$ |
 | the group | $\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO^{+}(1,3)$, $\mathbb{B}^{\times}_{1}\cong\mathrm{Spin}(1,3)$ |
 | the factorisation | $\tilde U=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, boost informational, rotation material |
-| the spectrum | $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$; $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rpd}}}$; $f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}$ |
+| the spectrum | $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$; $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rap}}}$; $f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}$ |
 | the projectors | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u_p)$, Hermitian idempotents, null elements, in $\mathbb{B}_{\Psi}$ |
 | the degeneracies | $\vec p=0$: repeated eigenvalue; $E=\lvert\vec p\rvert$: null element, one zero eigenvalue |
 | the null set | the zero-divisor cone, real dimension three, apex excluded from the divisors |
@@ -664,9 +664,9 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | the Lorentz rotor | $\tilde U$ | an invertible element, $N(\tilde U)=1$ |
 | the boost factor | $\tilde U_{\Psi,\mathrm b}$ | $\cosh\tfrac{\theta}{2}+i\sinh\tfrac{\theta}{2}\vec u_{\mathrm b}$, Hermitian |
 | the rotation factor | $\tilde u_{\mathrm r}$ | $\cos\tfrac{\theta}{2}+\sin\tfrac{\theta}{2}\vec u_{\mathrm r}$, real |
-| the rapidity | $\theta_{\mathrm{rpd}}$ | $\tanh\theta_{\mathrm{rpd}}=\lvert\vec p\rvert/E$ |
+| the rapidity | $\theta_{\mathrm{rap}}$ | $\tanh\theta_{\mathrm{rap}}=\lvert\vec p\rvert/E$ |
 | the eigenvalues | $\eta_{\pm}$ | $i(E\pm\lvert\vec p\rvert)$ |
-| the frequencies | $f_{\mathrm{dop},\pm}$ | $\eta_{\pm}/i=m\,e^{\pm\theta_{\mathrm{rpd}}}$ |
+| the frequencies | $f_{\mathrm{dop},\pm}$ | $\eta_{\pm}/i=m\,e^{\pm\theta_{\mathrm{rap}}}$ |
 | the projectors | $\tilde\Pi_{\mathrm{id},\pm}$ | $\tfrac12(e_t\mp i\vec u_p)$, Hermitian idempotents |
 | the four-velocity | $\tilde V_{\Phi}$ | $i\gamma e_t+\gamma\vec v$, norm $-1$ |
 | the four-momentum | $\tilde P_{\Phi}$ | $iEe_t+\vec p$, norm $-m^{2}$ |

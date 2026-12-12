@@ -45,7 +45,7 @@ Units and conventions. All statements are algebraic and hold at one event or at 
 
 ## Two Charts, Two Domains
 
-The fluid chart is a chart on values. Given $\tilde\Xi$, it extracts $\varrho$, $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rpd}}$ and the two axes. The extraction is total off the value cone and undefined on it, because the word needs $\varrho^{2}=\lvert N(\tilde\Xi)\rvert$ and the norm vanishes there.
+The fluid chart is a chart on values. Given $\tilde\Xi$, it extracts $\varrho$, $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rap}}$ and the two axes. The extraction is total off the value cone and undefined on it, because the word needs $\varrho^{2}=\lvert N(\tilde\Xi)\rvert$ and the norm vanishes there.
 
 The Fourier chart is a chart on labels. Given a mode, it names a point $\tilde\Upsilon_\Phi$ and writes the mode's weight as the reciprocal of the symbol at that point. The extraction is total off the pole set and undefined on it, because the reciprocal needs $\mathcal N(\tilde\Upsilon_\Phi)\neq0$ and the symbol vanishes there.
 

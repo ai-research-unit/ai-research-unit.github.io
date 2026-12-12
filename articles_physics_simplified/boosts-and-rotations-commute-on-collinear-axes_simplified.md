@@ -3,17 +3,17 @@
 ----> <a href="../articles_physics/boosts-and-rotations-commute-on-collinear-axes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A boost and a rotation commute exactly when their axes are collinear, or when one factor is the identity, and the criterion is the one-line commutator $[\tilde U_\Psi,\tilde u_{\mathrm r}]=2i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\sin\tfrac{\theta_{\mathrm{axr}}}{2}(\vec u_{\mathrm b}\times\vec u_{\mathrm r})$; the elements that can be written as such a product are exactly the normal elements, which are the unitarily diagonalisable ones, form a four-dimensional submanifold rather than a subgroup, and have both physically named numbers in their spectrum.
+**Claim.** A boost and a rotation commute exactly when their axes are collinear, or when one factor is the identity, and the criterion is the one-line commutator $[\tilde U_\Psi,\tilde u_{\mathrm r}]=2i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{axr}}}{2}(\vec u_{\mathrm b}\times\vec u_{\mathrm r})$; the elements that can be written as such a product are exactly the normal elements, which are the unitarily diagonalisable ones, form a four-dimensional submanifold rather than a subgroup, and have both physically named numbers in their spectrum.
 
 ## The Load-Bearing Ideas
 
 ### 1. The commutator, and the three ways it vanishes
 
 $$
-\tilde U_\Psi=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b},\qquad \tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r},
+\tilde U_\Psi=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},\qquad \tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r},
 $$
 
-with $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit vectors, $\vec u^{2}=-e_t$ for each. Writing $a=\tfrac12\theta_{\mathrm{rpd}}$ and $b=\tfrac12\theta_{\mathrm{axr}}$, the two products differ only in the last term, $\vec u_{\mathrm b}\vec u_{\mathrm r}$ against $\vec u_{\mathrm r}\vec u_{\mathrm b}$, and for two real pure quaternions $\vec u_{\mathrm b}\vec u_{\mathrm r}-\vec u_{\mathrm r}\vec u_{\mathrm b}=2\vec u_{\mathrm b}\times\vec u_{\mathrm r}$, so
+with $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit vectors, $\vec u^{2}=-e_t$ for each. Writing $a=\tfrac12\theta_{\mathrm{rap}}$ and $b=\tfrac12\theta_{\mathrm{axr}}$, the two products differ only in the last term, $\vec u_{\mathrm b}\vec u_{\mathrm r}$ against $\vec u_{\mathrm r}\vec u_{\mathrm b}$, and for two real pure quaternions $\vec u_{\mathrm b}\vec u_{\mathrm r}-\vec u_{\mathrm r}\vec u_{\mathrm b}=2\vec u_{\mathrm b}\times\vec u_{\mathrm r}$, so
 
 $$
 \boxed{\ [\tilde U_\Psi,\tilde u_{\mathrm r}]=2i\sinh a\,\sin b\,(\vec u_{\mathrm b}\times\vec u_{\mathrm r})\ }
@@ -60,10 +60,10 @@ up to the identifications at the degenerate points, of dimension four; the two o
 With a common axis the element is diagonal in the basis of spin states along that axis, and its two eigenvalues are the products of the two factors' eigenvalues:
 
 $$
-\eta_{+}=\mu,\qquad \eta_{-}=\mu^{-1},\qquad \mu=\exp\Bigl(\tfrac12\bigl(\theta_{\mathrm{rpd}}-i\theta_{\mathrm{axr}}\bigr)\Bigr),
+\eta_{+}=\mu,\qquad \eta_{-}=\mu^{-1},\qquad \mu=\exp\Bigl(\tfrac12\bigl(\theta_{\mathrm{rap}}-i\theta_{\mathrm{axr}}\bigr)\Bigr),
 $$
 
-the relative sign of the two angles fixed by the relative sense of the two axes: if the rotation axis is $-\vec u_{\mathrm b}$ the phase is the complex conjugate. So for the normal class the spectrum carries *both* physically named numbers, in an additive combination, and the axis is the only thing it loses — the case in which "the spectrum of a Lorentz transformation" is nearly honest. The eigenvalues coincide exactly when both parameters vanish modulo the periods, $\theta_{\mathrm{rpd}}=0$ and $\theta_{\mathrm{axr}}\in\{0,2\pi\}$, that is at $\pm e_t$ — the two central elements, and the only points at which the normal surface's spectrum degenerates.
+the relative sign of the two angles fixed by the relative sense of the two axes: if the rotation axis is $-\vec u_{\mathrm b}$ the phase is the complex conjugate. So for the normal class the spectrum carries *both* physically named numbers, in an additive combination, and the axis is the only thing it loses — the case in which "the spectrum of a Lorentz transformation" is nearly honest. The eigenvalues coincide exactly when both parameters vanish modulo the periods, $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{axr}}\in\{0,2\pi\}$, that is at $\pm e_t$ — the two central elements, and the only points at which the normal surface's spectrum degenerates.
 
 ### 6. The half-turn, and the central rotation
 
@@ -83,7 +83,7 @@ Since $\sin b=\sin\tfrac{\pi}{2}=1$, a half-turn commutes with a boost only when
 1. The commutator of a boost factor and a rotation factor is $2i\sinh a\sin b$ times the vector product of the axes, so it vanishes only when the axes are collinear or one factor is central.
 2. The structural reason is that collinear factors live in the commutative complex span of $e_t$ and the common axis, and the product is then determined by two angles and the axis line.
 3. The products with commuting factors are exactly the normal elements, which are the unitarily diagonalisable ones, closed under inverses and unitary conjugation but not under products.
-4. They form a four-dimensional manifold $\mathbb{R}^{2}\times\mathbb{RP}^{2}$, and their spectrum carries the rapidity and the rotation angle additively as $\mu=\exp(\tfrac12(\theta_{\mathrm{rpd}}-i\theta_{\mathrm{axr}}))$ with $\eta_\pm=\mu^{\pm1}$, losing only the axis.
+4. They form a four-dimensional manifold $\mathbb{R}^{2}\times\mathbb{RP}^{2}$, and their spectrum carries the rapidity and the rotation angle additively as $\mu=\exp(\tfrac12(\theta_{\mathrm{rap}}-i\theta_{\mathrm{axr}}))$ with $\eta_\pm=\mu^{\pm1}$, losing only the axis.
 5. The half-turn is the rotation whose rotor is a pure real quaternion with eigenvalues $\pm i$, still commuting only on collinear axes, while the element that commutes with everything is $-e_t$, the rotation by $2\pi$.
 
 ## One-Sentence Version

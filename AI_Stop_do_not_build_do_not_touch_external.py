@@ -29,13 +29,14 @@
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
-# The build files -- build.py, build_diff.py, build_external.py, sync_index.py --
-# are the only route from the .md sources to the deploy folder. A change here
-# rewrites pages wholesale and can delete deployed files, so it is made only on
-# the user's explicit request, never as a side effect of another task.
+# The build files -- AI_Stop_do_not_build_do_not_touch.py,
+# AI_Stop_do_not_build_do_not_touch_diff.py, AI_Stop_do_not_build_do_not_touch_external.py,
+# sync_index.py -- are the only route from the .md sources to the deploy folder.
+# A change here rewrites pages wholesale and can delete deployed files, so it is
+# made only on the user's explicit request, never as a side effect of another task.
 """Build only the external conversions: articles_external/**/*.md -> .html.
 
-Scope is one folder. Unlike build.py and build_diff.py, this script writes
+Scope is one folder. Unlike the full and incremental builds, this script writes
 nothing outside <deploy>/articles_external/:
 
     no root page (index, maths.html, physics.html, disclaimer, contact),
@@ -47,14 +48,14 @@ conversion pass must not republish, restamp or prune the site already deployed.
 No menu links these pages either: they are reachable by url only, like the
 internal collection.
 
-    python3 build_external.py                  every conversion
-    python3 build_external.py Pati-Salam       one source subfolder
-    python3 build_external.py Pati-Salam/Addazi*.md   matching files
+    python3 AI_Stop_do_not_build_do_not_touch_external.py                  every conversion
+    python3 AI_Stop_do_not_build_do_not_touch_external.py Pati-Salam       one source subfolder
+    python3 AI_Stop_do_not_build_do_not_touch_external.py Pati-Salam/Addazi*.md   matching files
 """
 import sys
 from pathlib import Path
 
-import build
+import AI_Stop_do_not_build_do_not_touch as build
 
 FOLDER = "articles_external"
 
@@ -84,7 +85,9 @@ def sources(args):
         elif target.is_dir():
             found.extend(target.rglob("*.md"))
         else:
-            matches = sorted(COLLECTION["src"].rglob(arg))
+            # rglob rejects an absolute pattern, and a misspelt path is the
+            # common case here, so only relative args are treated as patterns.
+            matches = [] if path.is_absolute() else sorted(COLLECTION["src"].rglob(arg))
             if not matches:
                 print(f"Warning: {arg} matches nothing — skipped.")
             found.extend(m for m in matches if m.suffix == ".md")
@@ -99,11 +102,21 @@ def prune():
     """
     if not COLLECTION["deploy"].is_dir():
         return
+    emptied = set()
     for page in COLLECTION["deploy"].rglob("*.html"):
         rel = page.relative_to(COLLECTION["deploy"])
         if not (COLLECTION["src"] / rel).with_suffix(".md").exists():
             page.unlink()
+            emptied.add(page.parent)
             print(f"Removed orphan: {FOLDER}/{rel}")
+    # Mirror the source tree: a subfolder whose last page went is gone there too.
+    for folder in sorted(emptied, key=lambda p: len(p.parts), reverse=True):
+        while (folder != COLLECTION["deploy"] and folder.is_dir()
+               and not any(folder.iterdir())):
+            stale = folder
+            folder = folder.parent
+            stale.rmdir()
+            print(f"Removed empty folder: {FOLDER}/{stale.relative_to(COLLECTION['deploy'])}")
 
 
 def main():
@@ -122,8 +135,8 @@ def main():
     # below the site root; build_article derives the ../ prefix from the path.
     built = 0
     for f in files:
-        build.build_article(COLLECTION, f, [])
-        built += 1
+        if build.build_article(COLLECTION, f, []):
+            built += 1
 
     prune()
     print(f"Done: {built} conversion{'s' if built != 1 else ''} built.")

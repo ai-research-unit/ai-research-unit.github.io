@@ -66,9 +66,9 @@ v_{\Phi,t}=ic\gamma,
 \qquad
 v_{\Phi,k}=\gamma v_{\imath},
 \qquad
-\gamma=\cosh\theta_{\mathrm{rpd}},
+\gamma=\cosh\theta_{\mathrm{rap}},
 \qquad
-\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\vec v=c\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
 $$
 
 which is the polar form's display with the density factored out.
@@ -111,8 +111,8 @@ What survives globally is uniform translation. With $\gamma$ and $\vec u_{\mathr
 
 The condition was evaluated on two flows, and the numbers separate them. With $c=2$, the component spelling above, and central differences of step $10^{-6}$ at the event $(r'_t,r_x,r_y,r_z)=(0.3,0.5,0.7,1.1)$:
 
-- Uniform translation, $\theta_{\mathrm{rpd}}=0.4$ and $\vec u_{\mathrm b}=\vec e_y$ everywhere: the largest of the sixteen entries of $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}$ was $0$, exactly, in double precision.
-- The transverse shear flow of the spin-half-fluid article, $\theta_{\mathrm{rpd}}(r_x)=0.4+0.2\sin(1.3r_x)$ with $\vec u_{\mathrm b}=\vec e_y$: the largest entry was $0.471\,438$, attained at the $(r_x,r_y)$ pair, and it equals the single derivative $\partial_{r_x}(\gamma v_y)=c\cosh\theta\,\partial_{r_x}\theta$ computed independently at that event. The entries with $\upsilon_{\mathrm{rnd}}$ along the flow vanish, because nothing in the flow depends on $r_y$; the entry with $\upsilon_{\mathrm{rnd}}$ across the flow does not, because the rapidity and with it $\gamma$ vary with $r_x$, and the $(t,r_x)$ entry carries $c\,\partial_{r_x}\gamma=c\sinh\theta\,\partial_{r_x}\theta=0.225\,583$ at the same event. That second failure is the content of paragraph (c): a stationary flow whose Lorentz factor varies in space is not rigid either, and the shear entry is only the larger of the two violations.
+- Uniform translation, $\theta_{\mathrm{rap}}=0.4$ and $\vec u_{\mathrm b}=\vec e_y$ everywhere: the largest of the sixteen entries of $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}$ was $0$, exactly, in double precision.
+- The transverse shear flow of the spin-half-fluid article, $\theta_{\mathrm{rap}}(r_x)=0.4+0.2\sin(1.3r_x)$ with $\vec u_{\mathrm b}=\vec e_y$: the largest entry was $0.471\,438$, attained at the $(r_x,r_y)$ pair, and it equals the single derivative $\partial_{r_x}(\gamma v_y)=c\cosh\theta\,\partial_{r_x}\theta$ computed independently at that event. The entries with $\upsilon_{\mathrm{rnd}}$ along the flow vanish, because nothing in the flow depends on $r_y$; the entry with $\upsilon_{\mathrm{rnd}}$ across the flow does not, because the rapidity and with it $\gamma$ vary with $r_x$, and the $(t,r_x)$ entry carries $c\,\partial_{r_x}\gamma=c\sinh\theta\,\partial_{r_x}\theta=0.225\,583$ at the same event. That second failure is the content of paragraph (c): a stationary flow whose Lorentz factor varies in space is not rigid either, and the shear entry is only the larger of the two violations.
 
 The second flow therefore fails the rigidity condition in two of its families of entries — the no-shear part and the acceleration part — and the first satisfies both. The condition is not vacuous: it separates exactly the flows that the classical theory calls rigid from those it does not.
 
@@ -292,10 +292,10 @@ The verdict on the gate is that a local temperature is available, and that the p
 | $v_{\Phi,\imath}$ | Component spelling of the velocity element, index low |
 | $v_{\Phi,t}=ic\gamma$, $v_{\Phi,k}=\gamma v_{\imath}$ | The two families of components |
 | $\tilde V_{\Phi}$ | The velocity as an element, with $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
-| $\theta_{\mathrm{rpd}}$ | Rapidity |
-| $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor |
+| $\theta_{\mathrm{rap}}$ | Rapidity |
+| $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor |
 | $\vec u_{\mathrm b}$ | Unit vector of the flow's axis |
-| $\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ | Three-velocity |
+| $\vec v=c\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$ | Three-velocity |
 | $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ | Vorticity, the antisymmetric half of the gradient |
 | $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}$ | Rigidity, the symmetric half of the gradient |
 | $\beta=\frac{1}{2\pi T}$ | Inverse temperature: the imaginary-time circumference, a length |

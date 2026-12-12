@@ -46,7 +46,7 @@ $$
 \tilde U^{-1}=\tilde U^{\natural},
 $$
 
-because the norm is central: $\tilde U\tilde U^{\natural}=\langle\tilde U\rangle_{\natural}=e_t$ and equally $\tilde U^{\natural}\tilde U=e_t$. The quaternion conjugate is therefore the group inverse on $G$, and it is a two-sided inverse rather than a one-sided one for exactly that reason. On a boost, $\tilde U_{\mathrm b}(\vec u_{\mathrm b},\theta_{\mathrm{rpd}})^{-1}=\tilde U_{\mathrm b}(\vec u_{\mathrm b},-\theta_{\mathrm{rpd}})$; on a rotation, $\tilde u_{\mathrm r}(\vec u_{\mathrm r},\theta_{\mathrm{axr}})^{-1}=\tilde u_{\mathrm r}(\vec u_{\mathrm r},-\theta_{\mathrm{axr}})$.
+because the norm is central: $\tilde U\tilde U^{\natural}=\langle\tilde U\rangle_{\natural}=e_t$ and equally $\tilde U^{\natural}\tilde U=e_t$. The quaternion conjugate is therefore the group inverse on $G$, and it is a two-sided inverse rather than a one-sided one for exactly that reason. On a boost, $\tilde U_{\mathrm b}(\vec u_{\mathrm b},\theta_{\mathrm{rap}})^{-1}=\tilde U_{\mathrm b}(\vec u_{\mathrm b},-\theta_{\mathrm{rap}})$; on a rotation, $\tilde u_{\mathrm r}(\vec u_{\mathrm r},\theta_{\mathrm{axr}})^{-1}=\tilde u_{\mathrm r}(\vec u_{\mathrm r},-\theta_{\mathrm{axr}})$.
 
 ### The Centre
 
@@ -82,7 +82,7 @@ and the pair is unique. The Hermitian factor is a positive Hermitian matrix of d
 
 Three facts about this description are needed later, and each is proved in *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation*.
 
-- The Hermitian factor is a pure boost: it is $\tilde U_{\mathrm b}=\exp(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})$.
+- The Hermitian factor is a pure boost: it is $\tilde U_{\mathrm b}=\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$.
 - The unitary factor is a pure rotation: it is $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$.
 - Positivity is what makes the pair unique, and positivity of a Hermitian matrix of determinant one is an open condition, so the pair varies smoothly.
 
@@ -124,7 +124,7 @@ The count from the defining condition: eight real coordinates, two real equation
 
 ### Three Plus Three
 
-The count from the second description: the boosts contribute three parameters, the rapidity vector $\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, and the rotations contribute three, the axis-angle vector $\theta_{\mathrm{axr}}\vec u_{\mathrm r}$. The sum is six, and it is a genuine sum and not a product of independent sets, because the pair is unique once positivity is imposed.
+The count from the second description: the boosts contribute three parameters, the rapidity vector $\theta_{\mathrm{rap}}\vec u_{\mathrm b}$, and the rotations contribute three, the axis-angle vector $\theta_{\mathrm{axr}}\vec u_{\mathrm r}$. The sum is six, and it is a genuine sum and not a product of independent sets, because the pair is unique once positivity is imposed.
 
 The two parametrisations are therefore coordinates and not just labels. Every element of the group is a boost of some rapidity along some direction followed by a rotation of some angle about some axis, and no information is thrown away in saying so.
 
@@ -164,7 +164,7 @@ is a closed submanifold of dimension three, diffeomorphic to $\mathbb{R}^{3}$ th
 Three consequences, each of which is used later.
 
 - **It retracts onto $SU(2)$.** Every element is uniquely a positive Hermitian factor times a unitary one, so the group is homeomorphic to $\mathbb{R}^{3}\times SU(2)$ and deformation-retracts onto $SU(2)\cong S^{3}$. It is therefore connected and simply connected, and its fundamental group is trivial. That triviality is what makes the double cover of the Lorentz group a cover of a simply connected group.
-- **It is not compact.** The rapidity is unbounded. A compact group has a finite invariant measure of finite total mass, and this one does not: the measure on the boosts grows like $\sinh^{2}\theta_{\mathrm{rpd}}$. *The Invariant Measure on the Mass Shell* is the article that uses the growth.
+- **It is not compact.** The rapidity is unbounded. A compact group has a finite invariant measure of finite total mass, and this one does not: the measure on the boosts grows like $\sinh^{2}\theta_{\mathrm{rap}}$. *The Invariant Measure on the Mass Shell* is the article that uses the growth.
 - **Its two ends.** Because the boosts are a vector space, the group has one end, and the Lorentz group obtained by quotienting by $\{\pm e_t\}$ has one end as well. This is the topological reason a boost cannot be continuously undone by rotations alone.
 
 ## The Exponential Chart
@@ -186,7 +186,7 @@ $$
 \exp(ia\vec u)=\cosh a+i\sinh a\,\vec u\quad(\vec u^{2}=-e_t),
 $$
 
-and these two lines are the rotation and the boost of the block in exponential form. With the half-angle convention, a rotation of angle $\theta_{\mathrm{axr}}$ is $\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$ and a boost of rapidity $\theta_{\mathrm{rpd}}$ is $\exp(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})$.
+and these two lines are the rotation and the boost of the block in exponential form. With the half-angle convention, a rotation of angle $\theta_{\mathrm{axr}}$ is $\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$ and a boost of rapidity $\theta_{\mathrm{rap}}$ is $\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$.
 
 ### Where It Stops Being One-to-One
 
@@ -195,7 +195,7 @@ The chart is a local diffeomorphism away from its cut and it covers the group ex
 - **The axes meet at the far point.** With a fixed axis, the rotation family is $\tilde u_{\mathrm r}(\theta_{\mathrm{axr}})=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, so $\theta_{\mathrm{axr}}$ and $\theta_{\mathrm{axr}}+4\pi$ give the same element and $\theta_{\mathrm{axr}}+2\pi$ gives its negative. The chart is one-to-one on $0\le\theta_{\mathrm{axr}}<4\pi$ along each fixed axis, and the two ends coincide.
 - **One element, every axis.** At $\theta_{\mathrm{axr}}=2\pi$ every axis gives the same element, $-e_t$. The sphere of radius $\pi$ in the rotation part of the algebra therefore collapses to a point of the group, and the chart is not injective on any neighbourhood of that sphere.
 - **The identity is not isolated in the fibre.** $\exp(2\pi k\,\vec u)=e_t$ and $\exp((2k+1)\pi\,\vec u)=-e_t$ for every integer $k$ and every invertible $\vec u$, so the fibre over each of the two central elements contains a whole family of spheres.
-- **The rapidity is injective but unbounded.** Along a fixed boost axis the map $\theta_{\mathrm{rpd}}\mapsto\exp(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})$ is injective on $\mathbb{R}$, since $\cosh$ and $\sinh$ are injective on the pair. The non-injectivity of the chart is entirely the compact direction's.
+- **The rapidity is injective but unbounded.** Along a fixed boost axis the map $\theta_{\mathrm{rap}}\mapsto\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$ is injective on $\mathbb{R}$, since $\cosh$ and $\sinh$ are injective on the pair. The non-injectivity of the chart is entirely the compact direction's.
 
 ### Why the Fibre Matters Physically
 
@@ -222,7 +222,7 @@ The group of unit-norm biquaternions is the set of elements whose quaternionic n
 | $K$ | the maximal compact subgroup, $\cong SU(2)$, the rotations |
 | $P$ | the positive Hermitian elements of unit norm, the boosts |
 | $\tilde Q_\Psi\tilde\Upsilon$ | the polar pair, boost times rotation |
-| $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ | rapidity and boost axis |
+| $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | rapidity and boost axis |
 | $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | rotation angle and axis |
 
 ## Further Reading

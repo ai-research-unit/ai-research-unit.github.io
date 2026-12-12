@@ -53,7 +53,7 @@ $$
 \tilde X=\tfrac12\bigl(e_t+i\sin\theta\,\vec e_x+i\cos\theta\,\vec e_z\bigr)
 $$
 
-and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec e_z$ by the congruence, $\tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}$, with $\tanh\theta_{\mathrm{rpd}}=\beta$; the transformed element is again null, its time component is $\tfrac12(\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\cos\theta)$, and dividing the $z$ component by it gives the formula. It is verified at three angles with $\beta=0.6$: $\theta=0.2$ gives $\theta'=0.100250626$, $\theta=1$ gives $\theta'=0.533293254$, $\theta=2.5$ gives $\theta'=1.968525471$, each matching to nine digits.
+and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec e_z$ by the congruence, $\tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}$, with $\tanh\theta_{\mathrm{rap}}=\beta$; the transformed element is again null, its time component is $\tfrac12(\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\cos\theta)$, and dividing the $z$ component by it gives the formula. It is verified at three angles with $\beta=0.6$: $\theta=0.2$ gives $\theta'=0.100250626$, $\theta=1$ gives $\theta'=0.533293254$, $\theta=2.5$ gives $\theta'=1.968525471$, each matching to nine digits.
 
 The right-hand side is the restriction to the diagonal of a Möbius transformation — the projection of $z\mapsto\digamma_{\mathrm{mlt}}z$ onto the axis of symmetry, with $\digamma_{\mathrm{mlt}}=\sqrt{(1+\beta)/(1-\beta)}$ (the boost's multiplier) — so aberration is not special; it is one real slice of a fractional linear map.
 
@@ -62,7 +62,7 @@ The right-hand side is the restriction to the diagonal of a Möbius transformati
 In the coordinate $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$ a boost along $z$ is
 
 $$
-z\longmapsto\digamma_{\mathrm{mlt}}z,\qquad \digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rpd}}}=\sqrt{\frac{1+\beta}{1-\beta}},
+z\longmapsto\digamma_{\mathrm{mlt}}z,\qquad \digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rap}}}=\sqrt{\frac{1+\beta}{1-\beta}},
 $$
 
 verified exactly: at $\beta=0.6$ the ratio $z'/z$ is $2.000000000$ for three different sky points, and $\sqrt{(1+\beta)/(1-\beta)}=2$ for that velocity.
@@ -91,7 +91,7 @@ The three Möbius classes are exactly the three kinds of frame change on the sky
 | parabolic | $z\mapsto z+1$ | one, double | a null translation, the wall element |
 | loxodromic | $z\mapsto\digamma_{\mathrm{mlt}}z$, $\lvert\digamma_{\mathrm{mlt}}\rvert\neq1$ | two, the axis directions | a boost times a rotation about the axis |
 
-The multiplier is the frame's spectrum read on the sky: $\lvert\digamma_{\mathrm{mlt}}\rvert=e^{\theta_{\mathrm{rpd}}}$ and $\arg\digamma_{\mathrm{mlt}}=\theta_{\mathrm{axr}}$ ($\theta_{\mathrm{axr}}$ the rotation angle about the axis). So a boost is the loxodromic case with real positive $\digamma_{\mathrm{mlt}}$, a rotation the elliptic case with $\lvert\digamma_{\mathrm{mlt}}\rvert=1$, and the parabolic case the one with multiplier $1$ and a single fixed point — the unipotent element the exponential chart reaches only in a limit; a pure boost therefore sits in the loxodromic class, "hyperbolic" naming the real-positive subcase.
+The multiplier is the frame's spectrum read on the sky: $\lvert\digamma_{\mathrm{mlt}}\rvert=e^{\theta_{\mathrm{rap}}}$ and $\arg\digamma_{\mathrm{mlt}}=\theta_{\mathrm{axr}}$ ($\theta_{\mathrm{axr}}$ the rotation angle about the axis). So a boost is the loxodromic case with real positive $\digamma_{\mathrm{mlt}}$, a rotation the elliptic case with $\lvert\digamma_{\mathrm{mlt}}\rvert=1$, and the parabolic case the one with multiplier $1$ and a single fixed point — the unipotent element the exponential chart reaches only in a limit; a pure boost therefore sits in the loxodromic class, "hyperbolic" naming the real-positive subcase.
 
 The check is the cross-ratio, which every Möbius map preserves:
 

@@ -55,7 +55,7 @@ $\lambda$ carries the wavelength and nothing else, in the three forms $\lambda_m
 
 | Role | Letter | Example |
 |---|---|---|
-| an angle, real, subscripted by its name | $\theta$ | $\theta_{\mathrm{cph}}$, $\theta_{\mathrm{rpd}}$ |
+| an angle, real, subscripted by its name | $\theta$ | $\theta_{\mathrm{cph}}$, $\theta_{\mathrm{rap}}$ |
 | a wave number, with wavelength $\lambda=1/\nu$ | $\nu$ | $\nu_m$ |
 | an eigenvalue, the spectrum | $\eta$ | $\eta_\pm$, $\eta_{1,2}$, $\bar\eta$ |
 | a scalar factor, subscripted by its sense | $\digamma$ | $\digamma_{\mathrm{kin}}$, $\digamma_{\mathrm{blt}}$ |

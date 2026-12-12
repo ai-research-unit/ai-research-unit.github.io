@@ -9,7 +9,7 @@
 
 ### 1. Two charts on two variables, with different codimensions
 
-The fluid chart is a chart on values: given $\tilde\Xi$ it extracts $\varrho$, $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rpd}}$ and the two axes, totally off the value cone and undefined on it, since the word needs $\varrho^{2}=\lvert N(\tilde\Xi)\rvert$. The Fourier chart is a chart on labels: given a mode it names a point $\tilde\Upsilon_{\Phi}$ (the label, a four-vector with imaginary time coefficient, $\tilde\Upsilon_{\Phi}=i\nu_t'e_t+\vec\nu_{\Phi}$) and writes the weight as the reciprocal of the symbol there, totally off the pole set and undefined on it.
+The fluid chart is a chart on values: given $\tilde\Xi$ it extracts $\varrho$, $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rap}}$ and the two axes, totally off the value cone and undefined on it, since the word needs $\varrho^{2}=\lvert N(\tilde\Xi)\rvert$. The Fourier chart is a chart on labels: given a mode it names a point $\tilde\Upsilon_{\Phi}$ (the label, a four-vector with imaginary time coefficient, $\tilde\Upsilon_{\Phi}=i\nu_t'e_t+\vec\nu_{\Phi}$) and writes the weight as the reciprocal of the symbol there, totally off the pole set and undefined on it.
 
 |  | fluid chart | Fourier chart |
 |---|---|---|

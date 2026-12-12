@@ -28,10 +28,11 @@
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
-# The build files -- build.py, build_diff.py, build_external.py, sync_index.py --
-# are the only route from the .md sources to the deploy folder. A change here
-# rewrites pages wholesale and can delete deployed files, so it is made only on
-# the user's explicit request, never as a side effect of another task.
+# The build files -- AI_Stop_do_not_build_do_not_touch.py,
+# AI_Stop_do_not_build_do_not_touch_diff.py, AI_Stop_do_not_build_do_not_touch_external.py,
+# sync_index.py -- are the only route from the .md sources to the deploy folder.
+# A change here rewrites pages wholesale and can delete deployed files, so it is
+# made only on the user's explicit request, never as a side effect of another task.
 import re
 import shutil
 import subprocess
@@ -75,13 +76,13 @@ DEPLOY     = Path("/home/hp/Documents/1_Doc/Projects/ai-research/ai-research-uni
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
-# One date for the whole site: the moment the last build started. build_diff.py
-# reads it to decide which pages to rebuild. It lives in the source folder,
+# One date for the whole site: the moment the last build started. The incremental
+# script reads it to decide which pages to rebuild. It lives in the source folder,
 # never in the deploy folder.
 STATE_FILE = SRC / "build_state"
 
-TEMPLATE       = (SRC / "article_template.html").read_text()
-INDEX_TEMPLATE = (SRC / "index_template.html").read_text()
+TEMPLATE       = (SRC / "article_template.html").read_text(encoding="utf-8")
+INDEX_TEMPLATE = (SRC / "index_template.html").read_text(encoding="utf-8")
 
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
@@ -517,7 +518,7 @@ def sync_index():
     hand: editing index.md is undone by the next build. Only the first heading
     differs (see INDEX_TITLE). The write is skipped when the content already
     matches, so an unchanged article leaves index.md's mtime alone and the
-    incremental build in build_diff.py stays incremental.
+    incremental build in the diff script stays incremental.
     """
     if not INDEX_SOURCE.exists():
         print(f"Warning: {INDEX_SOURCE.relative_to(SRC)} not found — index.md kept as it is.")
@@ -536,7 +537,7 @@ def newer_than(path, since):
 
 
 def write_state(moment):
-    """Record when this build started, for build_diff.py.
+    """Record when this build started, for the incremental script.
 
     The start, not the end: a source edited while the build runs then carries an
     mtime past the record, so the next incremental build still sees it.
@@ -603,7 +604,7 @@ def menu_order(menu_md, folder):
     if not path.exists():
         return {}
     order = {}
-    for slug in re.findall(rf'href="{folder}/([^"]+)\.html"', path.read_text()):
+    for slug in re.findall(rf'href="{folder}/([^"]+)\.html"', path.read_text(encoding="utf-8")):
         order.setdefault(slug, len(order))
     return order
 
@@ -643,6 +644,12 @@ def write_sitemaps():
     folder gets a copy of each so the hosts can serve them.
     """
     urls = sitemap_urls()
+    # A missing root .md was already reported by build_root_page; its stat() here
+    # would abort the build, sitemaps being written last.
+    missing = [path for path, src in urls if not src.exists()]
+    if missing:
+        print(f"Warning: {', '.join(missing)} not found — left out of the sitemaps.")
+        urls = [(path, src) for path, src in urls if src.exists()]
     for name, host in SITEMAPS:
         lines = ['<?xml version="1.0" encoding="UTF-8"?>',
                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -713,7 +720,7 @@ def menu_summary(body_html, title):
 
 def build_root_page(md_path, out_name, articles, is_menu=False):
     if md_path.exists():
-        raw = md_path.read_text()
+        raw = md_path.read_text(encoding="utf-8")
         meta, body_md = parse_frontmatter(raw)
 
         body_html = md_to_html(body_md)
@@ -728,14 +735,15 @@ def build_root_page(md_path, out_name, articles, is_menu=False):
             .replace("{body_attr}",   ' class="menu"' if is_menu else "")
             .replace("{index_items}", body_html)
         )
-        (DEPLOY / out_name).write_text(html)
+        (DEPLOY / out_name).write_text(html, encoding="utf-8")
         print(f"Built: {out_name}")
-    else:
-        print(f"Warning: {md_path.name} not found at {md_path}")
+        return True
+    print(f"Warning: {md_path.name} not found at {md_path}")
+    return False
 
 
 def build_article(coll, f, articles):
-    raw = f.read_text()
+    raw = f.read_text(encoding="utf-8")
     meta, body_md = parse_frontmatter(raw)
     # parse_frontmatter always defines "title" (default ""), so .get()'s
     # default never fires — fall back explicitly.
@@ -759,8 +767,9 @@ def build_article(coll, f, articles):
         .replace("{root}",       root)
         .replace("{body}",       body_html)
     )
-    out.write_text(html)
+    out.write_text(html, encoding="utf-8")
     print(f"Built: {coll['src'].name}/{rel.with_suffix('.html')}")
+    return True
 
 
 # DO NOT MODIFY THIS FILE WITHOUT EXPLICIT USER APPROVAL.
@@ -863,6 +872,12 @@ def prune_orphans():
     # comparison is on the path relative to the collection and not on the stem:
     # two drafts of the same name in different subfolders are two pages.
     for coll in COLLECTIONS:
+        # An absent source folder left `articles` empty because the tree is not
+        # there, not because its pages were deleted; pruning would wipe the whole
+        # deployed collection on a wrong checkout or a bad mount.
+        if not coll["src"].is_dir():
+            print(f"Warning: {coll['src'].name}/ missing — orphans kept.")
+            continue
         built = {str(f.relative_to(coll["src"]).with_suffix(".html")) for f in coll["articles"]}
         emptied = set()
         for stale in coll["deploy"].rglob("*.html"):

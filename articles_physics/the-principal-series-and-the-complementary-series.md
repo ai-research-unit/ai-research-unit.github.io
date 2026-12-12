@@ -20,7 +20,7 @@ The group $G=SL_2(\mathbb{C})$ has a minimal parabolic subgroup
 $$
 B=MAN,\qquad
 M=\Bigl\{\operatorname{diag}(e^{i\theta_{\mathrm{axr}}/2},e^{-i\theta_{\mathrm{axr}}/2})\Bigr\},\quad
-A=\Bigl\{\operatorname{diag}(e^{\theta_{\mathrm{rpd}}/2},e^{-\theta_{\mathrm{rpd}}/2})\Bigr\},\quad
+A=\Bigl\{\operatorname{diag}(e^{\theta_{\mathrm{rap}}/2},e^{-\theta_{\mathrm{rap}}/2})\Bigr\},\quad
 N=\Bigl\{\begin{pmatrix}1&z\\0&1\end{pmatrix}\Bigr\},
 $$
 
@@ -31,7 +31,7 @@ with $M$ compact, $A$ the boost and $N$ the null translations. The quotient $G/B
 A character of $B$ is fixed by two data:
 
 $$
-\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}\bigl(m(\theta_{\mathrm{axr}})a(\theta_{\mathrm{rpd}})n\bigr)=e^{in_{\mathrm{par}}\theta_{\mathrm{axr}}}\,e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rpd}}},
+\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}\bigl(m(\theta_{\mathrm{axr}})a(\theta_{\mathrm{rap}})n\bigr)=e^{in_{\mathrm{par}}\theta_{\mathrm{axr}}}\,e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}},
 \qquad n_{\mathrm{par}}\in\tfrac12\mathbb{Z},\quad \digamma_{\mathrm{par}}\in\mathbb{C}.
 $$
 
@@ -55,7 +55,7 @@ $$
 \digamma_{\mathrm{par}}=i\rho,\qquad \rho\in\mathbb{R}.
 $$
 
-The character is then unitary: $\lvert e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rpd}}}\rvert=1$ for real $\theta_{\mathrm{rpd}}$, so $\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ is a character into the unit circle.
+The character is then unitary: $\lvert e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}}\rvert=1$ for real $\theta_{\mathrm{rap}}$, so $\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ is a character into the unit circle.
 
 ### Why It Is Unitary
 
@@ -67,7 +67,7 @@ $$
 
 on $L^{2}$ sections is invariant, because the cocycle that appears when the group acts is $\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ evaluated on the $B$-component, and its modulus is one. So the invariance of the inner product is the statement $\lvert\chi\rvert=1$.
 
-That is the whole proof, and it is worth contrasting with the finite-dimensional case: there, the same computation produces the factor $e^{(n_{\mathrm{par}}+n)\theta_{\mathrm{rpd}}}$, whose modulus is not one, and the representation fails.
+That is the whole proof, and it is worth contrasting with the finite-dimensional case: there, the same computation produces the factor $e^{(n_{\mathrm{par}}+n)\theta_{\mathrm{rap}}}$, whose modulus is not one, and the representation fails.
 
 ### The Labels
 
@@ -97,7 +97,7 @@ with the same inducing data and a *different* inner product.
 
 ### Why the $L^{2}$ Product Fails There
 
-For real $\digamma_{\mathrm{par}}$ the character has modulus $e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rpd}}}\neq1$, so the $L^{2}$ inner product is not invariant: the group action rescales sections by a positive factor that depends on the point. The naive product is therefore not the one to use.
+For real $\digamma_{\mathrm{par}}$ the character has modulus $e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}}\neq1$, so the $L^{2}$ inner product is not invariant: the group action rescales sections by a positive factor that depends on the point. The naive product is therefore not the one to use.
 
 ### The Nonlocal Product
 
@@ -203,15 +203,15 @@ The block does not construct the series as a Hilbert space, does not prove the p
 
 ## Summary
 
-The irreducible unitary representations of the Lorentz group are induced from the Borel subgroup with a character $e^{2im\alpha}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rpd}}}$. For $\digamma_{\mathrm{par}}$ purely imaginary the induced $L^{2}$ representation is unitary with the ordinary inner product, and that is the principal series, labelled $(i\rho,n_{\mathrm{par}})$. For real $\digamma_{\mathrm{par}}$ with $\lvert\digamma_{\mathrm{par}}\rvert<1$ a nonlocal intertwining operator supplies an invariant product and the representation is unitary, and that is the complementary series. At $\lvert\digamma_{\mathrm{par}}\rvert=1$ the operator degenerates, and at integer $\digamma_{\mathrm{par}}$ the representation has a finite-dimensional subquotient, which is how the finite-dimensional representations of the previous article appear as points of the same catalogue. The finite-dimensional defect has no counterpart here: the parameter is imaginary or small, and the boost's growth is a phase or is absorbed. The third series is the discrete one: it is not induced from the Borel subgroup but occurs as a direct summand of $L^{2}(G)$, and it exists because the group and its maximal compact subgroup have the same rank. Of the three, the principal and the discrete series are tempered and the complementary series is not, so the Plancherel density lives on the principal series.
+The irreducible unitary representations of the Lorentz group are induced from the Borel subgroup with a character $e^{2im\alpha}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}}$. For $\digamma_{\mathrm{par}}$ purely imaginary the induced $L^{2}$ representation is unitary with the ordinary inner product, and that is the principal series, labelled $(i\rho,n_{\mathrm{par}})$. For real $\digamma_{\mathrm{par}}$ with $\lvert\digamma_{\mathrm{par}}\rvert<1$ a nonlocal intertwining operator supplies an invariant product and the representation is unitary, and that is the complementary series. At $\lvert\digamma_{\mathrm{par}}\rvert=1$ the operator degenerates, and at integer $\digamma_{\mathrm{par}}$ the representation has a finite-dimensional subquotient, which is how the finite-dimensional representations of the previous article appear as points of the same catalogue. The finite-dimensional defect has no counterpart here: the parameter is imaginary or small, and the boost's growth is a phase or is absorbed. The third series is the discrete one: it is not induced from the Borel subgroup but occurs as a direct summand of $L^{2}(G)$, and it exists because the group and its maximal compact subgroup have the same rank. Of the three, the principal and the discrete series are tempered and the complementary series is not, so the Plancherel density lives on the principal series.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
 | $B=MAN$ | the minimal parabolic subgroup |
-| $\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ | the character $e^{in_{\mathrm{par}}\theta_{\mathrm{axr}}}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rpd}}}$ |
-| $\theta_{\mathrm{rpd}}$ | the boost coordinate of the Borel element, i.e. the rapidity, written $\theta_{\mathrm{rpd}}$ elsewhere in the block |
+| $\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ | the character $e^{in_{\mathrm{par}}\theta_{\mathrm{axr}}}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}}$ |
+| $\theta_{\mathrm{rap}}$ | the boost coordinate of the Borel element, i.e. the rapidity, written $\theta_{\mathrm{rap}}$ elsewhere in the block |
 | $\digamma_{\mathrm{par}}$ | the exponent, the continuous parameter |
 | $n_{\mathrm{par}}$ | the discrete charge, the $M$-weight |
 | $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ | the induced representation |

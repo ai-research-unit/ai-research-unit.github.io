@@ -68,7 +68,7 @@ For $\tilde U\in\mathbb{B}$ with $N(\tilde U)=1$ the map $\Lambda_{\tilde U}(\ti
 The unit group is the double cover: $\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO^{+}(1,3)$ and $\mathbb{B}^{\times}_{1}\cong\mathrm{Spin}(1,3)$, the map two-to-one, the kernel being the centre $\{\pm e_t\}$ — the statement that a rotor and its negative are the same frame. Every unit factors as a boost and a rotation,
 
 $$
-\tilde U=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},\qquad \tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b},\qquad \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r},
+\tilde U=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},\qquad \tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},\qquad \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r},
 $$
 
 with the boost factor on the left because the two do not commute in general; the boost factor is Hermitian and informational, the rotation factor real and in the quaternion layer. Rotations are inside the sector — $\tilde u_{\mathrm r}$ is a material element of unit norm and its congruence rotates the spatial block and fixes the temporal coordinate — and boosts are not: a sector closed under its own invertibles would generate only rotations.
@@ -85,7 +85,7 @@ $$
 \eta_{\pm}=i\left(E\pm B\right),\qquad \eta_{+}+\eta_{-}=2iE,\qquad \eta_{+}\eta_{-}=-m^{2},
 $$
 
-the two light-cone frequencies; for a massive momentum they are $f_{\mathrm{dop},\pm}=me^{\pm\theta_{\mathrm{rpd}}}$ and their product is the mass squared. The eigenprojectors are Hermitian idempotents, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u_p)$, so they lie in $\mathbb{B}_\Psi$ although $\tilde P_\Phi\in\mathbb{B}_\Phi$: the modes of a four-vector are states, and the sector that carries the vector does not carry its own decomposition. The branch is data: the pair of frequencies is fixed once the momentum is given, but saying both are non-negative needs $E\geq\lvert\vec p\rvert$, the choice of the future sheet, and the two sheets are not exchanged by the proper orthochronous group — so the branch is a Lorentz-invariant declaration and not a representative.
+the two light-cone frequencies; for a massive momentum they are $f_{\mathrm{dop},\pm}=me^{\pm\theta_{\mathrm{rap}}}$ and their product is the mass squared. The eigenprojectors are Hermitian idempotents, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u_p)$, so they lie in $\mathbb{B}_\Psi$ although $\tilde P_\Phi\in\mathbb{B}_\Phi$: the modes of a four-vector are states, and the sector that carries the vector does not carry its own decomposition. The branch is data: the pair of frequencies is fixed once the momentum is given, but saying both are non-negative needs $E\geq\lvert\vec p\rvert$, the choice of the future sheet, and the two sheets are not exchanged by the proper orthochronous group — so the branch is a Lorentz-invariant declaration and not a representative.
 
 ### 6. Seven four-vectors, one object in seven costumes
 

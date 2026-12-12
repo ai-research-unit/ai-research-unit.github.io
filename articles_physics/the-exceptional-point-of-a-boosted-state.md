@@ -46,13 +46,13 @@ $$
 \tilde U\left(\tfrac12 e_t\right)\tilde U^{*}=\tfrac12\,\tilde U\tilde U^{*},
 $$
 
-and the factor decides the whole question. When $\tilde U$ is $*$-unitary, $\tilde U\tilde U^{*}=e_t$ and the centre is fixed exactly; that is the class of channels, and the centre is the only state fixed by all of them. When $\tilde U$ is a boost it is Hermitian and $\tilde U^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\,\vec n$, so the image is
+and the factor decides the whole question. When $\tilde U$ is $*$-unitary, $\tilde U\tilde U^{*}=e_t$ and the centre is fixed exactly; that is the class of channels, and the centre is the only state fixed by all of them. When $\tilde U$ is a boost it is Hermitian and $\tilde U^{2}=\cosh\theta_{\mathrm{rap}}+i\sinh\theta_{\mathrm{rap}}\,\vec n$, so the image is
 
 $$
-\mathrm{Cg}_{\tilde U_{\mathrm b}}\left(\tfrac12 e_t\right)=\tfrac12\left(\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\,\vec n\right),
+\mathrm{Cg}_{\tilde U_{\mathrm b}}\left(\tfrac12 e_t\right)=\tfrac12\left(\cosh\theta_{\mathrm{rap}}+i\sinh\theta_{\mathrm{rap}}\,\vec n\right),
 $$
 
-which renormalises to the state of radius $\tanh\theta_{\mathrm{rpd}}$ along the boost axis. **So a boost does not fix the centre: it carries it to the axial state of its own rapidity**, which is the Gibbs state of the Hamiltonian whose axis is $\vec n$ and whose gap satisfies $\beta\omega=\theta_{\mathrm{rpd}}$. The centre is the fixed point of the compact and channel part of the group and the starting point of every thermal path, and the two properties are one statement: it is the state with no axis, so a channel has nothing to move and a boost has everything to give it.
+which renormalises to the state of radius $\tanh\theta_{\mathrm{rap}}$ along the boost axis. **So a boost does not fix the centre: it carries it to the axial state of its own rapidity**, which is the Gibbs state of the Hamiltonian whose axis is $\vec n$ and whose gap satisfies $\beta\omega=\theta_{\mathrm{rap}}$. The centre is the fixed point of the compact and channel part of the group and the starting point of every thermal path, and the two properties are one statement: it is the state with no axis, so a channel has nothing to move and a boost has everything to give it.
 
 The word names the place where a family of operators stops being diagonalisable in a stable way. At the centre the spectrum is degenerate, and the degeneracy is stable: it is not the coincidence of two eigenvalues that a perturbation splits, it is the vanishing of the only spectral datum there is. The element is semi-simple — its minimal polynomial is linear — so it is not a Jordan defect. It is the other kind of exceptional point: the one where the eigenvalue map itself has a critical point, and here the critical point is a minimum of the spread and a maximum of the entropy.
 
@@ -66,18 +66,18 @@ which is $\ln 2$ at $r=0$ and $0$ at $r=1$. The exceptional point is the maximum
 
 ## What a Boost Does to a State
 
-The exact action. A boost is a Hermitian rotor, $\tilde U_{\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\,\vec n$, of unit quaternionic norm and not $*$-unitary. Write $\vec s_\Psi=s_\parallel\vec n+\vec s_\perp$. Then
+The exact action. A boost is a Hermitian rotor, $\tilde U_{\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\,\vec n$, of unit quaternionic norm and not $*$-unitary. Write $\vec s_\Psi=s_\parallel\vec n+\vec s_\perp$. Then
 
 $$
-2\,\mathrm{Sc}\left(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi\right)=\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}},
+2\,\mathrm{Sc}\left(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi\right)=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}},
 $$
 
 and the image, before normalisation, is
 
 $$
 \mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi
-=\tfrac12\left(\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}\right)e_t
-+\tfrac12 i\left(\vec s_\perp+\left(s_\parallel\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\right)\vec n\right).
+=\tfrac12\left(\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}\right)e_t
++\tfrac12 i\left(\vec s_\perp+\left(s_\parallel\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\right)\vec n\right).
 $$
 
 The transverse part is untouched and a longitudinal part appears. The component of $\vec s_\Psi$ perpendicular to the boost axis is carried unchanged, while the axial component is replaced by $s_\parallel\cosh\theta+\sinh\theta$. At $\theta=0.8$ and $s_\parallel=0.6$ the doubled scalar part is $1.870299$, the axial coefficient becomes $0.845283$, and the renormalised radius is $0.903996$; the same boost applied to $s_\perp=0.6$ leaves the transverse coefficient at $0.300000$, creates an axial coefficient $0.444041$, and gives the renormalised radius $0.801374$. All four numbers are the two formulas above evaluated at those arguments.
@@ -85,7 +85,7 @@ The transverse part is untouched and a longitudinal part appears. The component 
 The renormalised radius is a function of the pair $(r,\theta)$ and the angle to the axis. Dividing the vector part by the doubled scalar part,
 
 $$
-r'=\frac{\sqrt{s_\perp^{2}+\left(s_\parallel\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\right)^{2}}}{\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}},
+r'=\frac{\sqrt{s_\perp^{2}+\left(s_\parallel\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\right)^{2}}}{\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}},
 $$
 
 and the denominator is positive for every state and every finite rapidity, because $\cosh\theta>\lvert\sinh\theta\rvert$ and $\lvert s_\parallel\rvert<1$. So **no finite boost sends a state to the trace-zero plane**, and every image is a state after normalisation.
@@ -121,7 +121,7 @@ The state's spectrum is $\tfrac12(1\pm r)$ and it degenerates only at the centre
 | $r=\lvert\vec s_\Psi\rvert$ | the Bloch radius, the only spectral datum |
 | $\eta_{\pm}=\tfrac12(1\pm r)$ | the two eigenvalues of the state |
 | $s_\parallel$, $\vec s_\perp$ | the projections of the Bloch vector on and off the boost axis |
-| $\theta_{\mathrm{rpd}}$ | the rapidity of the boost |
+| $\theta_{\mathrm{rap}}$ | the rapidity of the boost |
 | $2\,\mathrm{Sc}$ | the doubled scalar part, the trace of the $2\times2$ image |
 | $r'$ | the renormalised radius of the image |
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the vector square whose vanishing is the material degeneration |

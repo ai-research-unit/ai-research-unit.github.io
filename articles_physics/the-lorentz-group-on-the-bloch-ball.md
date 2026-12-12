@@ -15,11 +15,11 @@ The findings are stated in advance.
 
 1. The norm on the two sectors is one polynomial. On $\mathbb{B}_{\Psi}$ it reads $h_t^2-\lvert\vec h\rvert^2$ with signature $(1,3)$; on $\mathbb{B}_{\Phi}$ it reads $-E^2+\lvert\vec p\rvert^2$ with signature $(3,1)$. Multiplication by $i$ carries one plane onto the other and negates the form, so the two automorphism groups are the same group.
 2. The state is a four-vector, exactly. The map $\tilde Q\mapsto(h_t,\vec h)$ is a linear isometry of $(\mathbb{B}_{\Psi},N)$ onto $\mathbb{R}^{1,3}$. A state is $\tfrac12(1,\vec s_{\Psi})$, the interior of the future cone intersected with the hyperplane $2\,\mathrm{Sc}=1$.
-3. The congruence is a Lorentz transformation and it does not preserve the hyperplane. A boost sends $2\,\mathrm{Sc}$ to $\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,s_{\parallel}$, so the doubled scalar part leaves one; only after dividing by it does the image land on the ball again, and then its radius has moved.
+3. The congruence is a Lorentz transformation and it does not preserve the hyperplane. A boost sends $2\,\mathrm{Sc}$ to $\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\,s_{\parallel}$, so the doubled scalar part leaves one; only after dividing by it does the image land on the ball again, and then its radius has moved.
 4. Two metrics live on the ball and only one belongs to the group. The Klein metric is preserved to $1.7\times10^{-15}$ over a hundred draws; the Bures metric changes under a boost, by $0.224$ on the sample pair given below. The polar split $U=LR$ says why: $R$ is a Bures isometry and $L$ is not.
 5. The Wigner angle is one number read twice. It is the rotational part of a product of two boosts, it is the residual rotation of the ball, and it is relational: no single state registers it.
 
-The notation is that of the foundational articles. A Hermitian element is $\tilde Q_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert<1$. The rapidity is written $\theta_{\mathrm{rpd}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{rpd}}/2)e_t+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u$, Hermitian of unit norm.
+The notation is that of the foundational articles. A Hermitian element is $\tilde Q_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert<1$. The rapidity is written $\theta_{\mathrm{rap}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$, Hermitian of unit norm.
 
 The companion articles supply the pieces:
 
@@ -108,20 +108,20 @@ The fourth row is the material analogue and it is not the same object. The mater
 
 ### The boost in components
 
-**A boost acts on the four-vector by the Lorentz formula, and this is a computation, not an analogy.** Let $\tilde U=\cosh(\theta_{\mathrm{rpd}}/2)e_t+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u$ with $\vec u$ a real unit vector, and let $\tilde Q=h_te_t+i\vec h$. Write $h_{\parallel}=\vec h\cdot\vec u$ and $\vec h_{\perp}=\vec h-h_{\parallel}\vec u$. Then
+**A boost acts on the four-vector by the Lorentz formula, and this is a computation, not an analogy.** Let $\tilde U=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ with $\vec u$ a real unit vector, and let $\tilde Q=h_te_t+i\vec h$. Write $h_{\parallel}=\vec h\cdot\vec u$ and $\vec h_{\perp}=\vec h-h_{\parallel}\vec u$. Then
 $$
-\mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{rpd}}+h_{\parallel}\sinh\theta_{\mathrm{rpd}}\bigr)e_t
-+i\bigl(h_{\parallel}\cosh\theta_{\mathrm{rpd}}+h_t\sinh\theta_{\mathrm{rpd}}\bigr)\vec u
+\mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{rap}}+h_{\parallel}\sinh\theta_{\mathrm{rap}}\bigr)e_t
++i\bigl(h_{\parallel}\cosh\theta_{\mathrm{rap}}+h_t\sinh\theta_{\mathrm{rap}}\bigr)\vec u
 +i\vec h_{\perp},
 $$
 which is the Lorentz transformation of $(h_t,\vec h)$ along $\vec u$: the temporal component mixes with the parallel one, the perpendicular one is untouched. Verified on a hundred random boosts and states, worst deviation $1.8\times10^{-15}$.
 
 On a state the formula is the same formula with $h_t=\tfrac12$. The image is
 $$
-\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_{\Psi})=\tfrac12\Bigl[\bigl(\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}\bigr)e_t
-+i\bigl(s_{\parallel}\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\bigr)\vec u+i\vec s_{\perp}\Bigr],
+\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_{\Psi})=\tfrac12\Bigl[\bigl(\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}\bigr)e_t
++i\bigl(s_{\parallel}\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\bigr)\vec u+i\vec s_{\perp}\Bigr],
 $$
-where $s_{\parallel}=\vec s_{\Psi}\cdot\vec u$. The doubled scalar part of the image is $\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}$, and it is one only at $\theta_{\mathrm{rpd}}=0$.
+where $s_{\parallel}=\vec s_{\Psi}\cdot\vec u$. The doubled scalar part of the image is $\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}$, and it is one only at $\theta_{\mathrm{rap}}=0$.
 
 ### Rotations
 
@@ -141,14 +141,14 @@ So the two clauses of the title have precise content. The group is one group. Th
 
 **The doubled scalar part of the image is a function of the rapidity, and it is not one except at the identity.** For the centre, $s_{\parallel}=0$ and
 $$
-2\,\mathrm{Sc}\,\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_{\Psi})=\cosh\theta_{\mathrm{rpd}},\qquad
-\lvert\vec s_{\Psi}'\rvert=\tanh\theta_{\mathrm{rpd}},\qquad
-N\bigl(\tilde{Ϛ}_{\Psi}'\bigr)=\frac{1}{4\cosh^{2}\theta_{\mathrm{rpd}}},
+2\,\mathrm{Sc}\,\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_{\Psi})=\cosh\theta_{\mathrm{rap}},\qquad
+\lvert\vec s_{\Psi}'\rvert=\tanh\theta_{\mathrm{rap}},\qquad
+N\bigl(\tilde{Ϛ}_{\Psi}'\bigr)=\frac{1}{4\cosh^{2}\theta_{\mathrm{rap}}},
 $$
 where $\tilde{Ϛ}_{\Psi}'$ is the projected image and $N$ of the image before projection is $\tfrac14$ at every rapidity.
 The table gives the numbers, computed to machine precision from the closed form.
 
-| $\theta_{\mathrm{rpd}}$ | $2\,\mathrm{Sc}$ of the image | $N$ of the image | the radius after projection | $N$ of the projected state | its entropy |
+| $\theta_{\mathrm{rap}}$ | $2\,\mathrm{Sc}$ of the image | $N$ of the image | the radius after projection | $N$ of the projected state | its entropy |
 | --- | --- | --- | --- | --- | --- |
 | $0$ | $1.000000$ | $0.250000$ | $0.000000$ | $0.250000$ | $0.693147$ |
 | $0.5$ | $1.127626$ | $0.250000$ | $0.462117$ | $0.196612$ | $0.582203$ |
@@ -163,7 +163,7 @@ The third column is the invariant and the rest are not. The norm of the image is
 
 A boost is not a change of the state, and the numbers make the distinction sharp. Take the state along $(0.3,0.4,0)$ rescaled to radius $1/1.1=0.9091$, so that its entropy is $0.1849$. Apply the congruence with a boost along $\vec e_x$ at four rapidities and project each image.
 
-| $\theta_{\mathrm{rpd}}$ | the radius | the entropy | $N$ of the element | $2\,\mathrm{Sc}$ of the image |
+| $\theta_{\mathrm{rap}}$ | the radius | the entropy | $N$ of the element | $2\,\mathrm{Sc}$ of the image |
 | --- | --- | --- | --- | --- |
 | $0.0$ | $0.909091$ | $0.184907$ | $0.043388430$ | $1.000000$ |
 | $0.5$ | $0.955476$ | $0.106717$ | $0.043388430$ | $1.411860$ |
@@ -262,7 +262,7 @@ The objection is that a shared group makes the two sectors one theory, and that 
 
 **The answer is that the two balls differ in what fills them, and the difference is measurable.** The material ball is filled by $\vec v$, a vector whose length is fixed by the four-velocity normalisation at every point of the trajectory, and the element is the four-velocity itself, an anti-Hermitian object of norm $-1$. The informational ball is filled by $\vec s_{\Psi}$, a vector whose length is the state's own purity, and the element is the state, a Hermitian object of norm $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$. The two agree on the group, on the metric and on the shape; they disagree on the invariant, on the sign of the form and on what a point means.
 
-The disagreement has a number. For a boost of rapidity $\theta_{\mathrm{rpd}}$ the material four-velocity has $\gamma=\cosh\theta_{\mathrm{rpd}}$ and its norm stays at $-1$; the informational element has $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rpd}}$ after the boost, its norm stays at its original value, and the projected state's norm is $\tfrac14\cosh^{-2}\theta_{\mathrm{rpd}}$. The material object needs no projection, because the normalisation is built into the four-velocity and the boost preserves it. The informational object needs one, because its normalisation is a coordinate the boost moves. That is the whole asymmetry, and it is the reason the corpus says mass is pinned twice and normalisation once.
+The disagreement has a number. For a boost of rapidity $\theta_{\mathrm{rap}}$ the material four-velocity has $\gamma=\cosh\theta_{\mathrm{rap}}$ and its norm stays at $-1$; the informational element has $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rap}}$ after the boost, its norm stays at its original value, and the projected state's norm is $\tfrac14\cosh^{-2}\theta_{\mathrm{rap}}$. The material object needs no projection, because the normalisation is built into the four-velocity and the boost preserves it. The informational object needs one, because its normalisation is a coordinate the boost moves. That is the whole asymmetry, and it is the reason the corpus says mass is pinned twice and normalisation once.
 
 A second objection is that the Bures metric is the natural metric on states, so the article's group is the wrong group. The answer is that both metrics are natural and they answer different questions. The Bures metric is the metric of distinguishability and its isometry group is the rotation subgroup; the Klein metric is the metric of the group action and its isometry group is the congruence group. A statement about frames must use the second; a statement about measurement must use the first. Confusing them produces exactly the table that puts the running quantity on the norm.
 
@@ -295,7 +295,7 @@ What the sharing buys is a dictionary with a fixed grammar. The group tells whic
 | $\mathsf{X}$ | the isometry $\tilde Q=h_te_t+i\vec h\mapsto(h_t,\vec h)$ |
 | $\tilde{Ϛ}_{\Psi}$ | the state $\tfrac12(e_t+i\vec s_{\Psi})$ |
 | $\vec s_{\Psi}$ | the state's vector, the radius $\lvert\vec s_{\Psi}\rvert$ its impurity coordinate |
-| $\theta_{\mathrm{rpd}}$ | the rapidity of a boost |
+| $\theta_{\mathrm{rap}}$ | the rapidity of a boost |
 | $d_{K}$ | the Klein distance on the ball |
 | $d_{B}$ | the Bures distance on the ball |
 | $\tilde L,\tilde R$ | the Hermitian and unitary factors of the polar split |

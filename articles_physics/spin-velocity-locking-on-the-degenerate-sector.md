@@ -8,7 +8,7 @@
 On the spectrally degenerate sector the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The sector is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy
 
 $$
-\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon,
+\cosh\frac{\theta_{\mathrm{rap}}}{2}\,\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon,
 \qquad \varepsilon=\pm1,
 $$
 
@@ -40,7 +40,7 @@ The sector is the intersection of two real conditions and therefore has six dime
 | --- | --- | --- |
 | scale $\varrho$ | free | free |
 | phase $\theta_{\mathrm{pha}}$ | free | free |
-| rapidity $\theta_{\mathrm{rpd}}$ | free | a function of $\theta_{\mathrm{axr}}$ |
+| rapidity $\theta_{\mathrm{rap}}$ | free | a function of $\theta_{\mathrm{axr}}$ |
 | boost axis $\vec u_{\mathrm b}$ | free unit vector | free unit vector |
 | rotor angle $\theta_{\mathrm{axr}}$ | free | the independent one |
 | rotor axis $\vec u_{\mathrm r}$ | free unit vector | orthogonal to $\vec u_{\mathrm b}$ |
@@ -54,7 +54,7 @@ The count is the sector's dimension and the fluid's degrees of freedom at once. 
 
 The closed form of $B^{2}$ on the word contains the sign $\varepsilon$ and a term that is purely imaginary.
 
-*Lemma.* With $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ and the shorthand $c_b=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{axr}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{axr}}}{2}$,
+*Lemma.* With $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ and the shorthand $c_b=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{axr}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{axr}}}{2}$,
 
 $$
 \frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon\rvert^{2}+2i\kappa\,c_bc_a\,s_bs_a,
@@ -79,7 +79,7 @@ $$
 
 and $\lvert\vec u\times\vec v\rvert^{2}=1-\kappa^{2}$. Replacing $s_a^{2}$ by $1-c_a^{2}$ in the first term turns $c_b^{2}s_a^{2}-s_b^{2}$ into $1-c_b^{2}c_a^{2}$, and the $\kappa^{2}$ term absorbs into $\lvert\varepsilon\rvert^{2}$ as written.
 
-Checked on six random configurations. With $\vec u_{\mathrm b}=\vec e_x$, $\vec u_{\mathrm r}$ at cosine $\kappa$, and six random triples of $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\kappa)$, the computed $B^{2}$ agrees with the display to every printed digit. Two of the six: at $\theta_{\mathrm{rpd}}=0.971$, $\theta_{\mathrm{axr}}=0.935$, $\kappa=0.302$ the value is $0.004741+0.137403i$; at $\theta_{\mathrm{rpd}}=0.217$, $\theta_{\mathrm{axr}}=3.322$, $\kappa=-0.269$ it is $0.992595+0.005292i$.
+Checked on six random configurations. With $\vec u_{\mathrm b}=\vec e_x$, $\vec u_{\mathrm r}$ at cosine $\kappa$, and six random triples of $(\theta_{\mathrm{rap}},\theta_{\mathrm{axr}},\kappa)$, the computed $B^{2}$ agrees with the display to every printed digit. Two of the six: at $\theta_{\mathrm{rap}}=0.971$, $\theta_{\mathrm{axr}}=0.935$, $\kappa=0.302$ the value is $0.004741+0.137403i$; at $\theta_{\mathrm{rap}}=0.217$, $\theta_{\mathrm{axr}}=3.322$, $\kappa=-0.269$ it is $0.992595+0.005292i$.
 
 ### The Theorem
 
@@ -90,8 +90,8 @@ Checked on six random configurations. With $\vec u_{\mathrm b}=\vec e_x$, $\vec 
 *Proof.* By the lemma, $B^{2}=0$ needs both the real and the imaginary parts of $1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a$ to vanish. The imaginary part is $2\kappa c_bc_as_bs_a$, and $c_b>0$ always, so it vanishes exactly when $\kappa=0$ or $s_a=0$ or $s_b=0$. Take the three cases.
 
 - $\kappa=0$: the imaginary part vanishes identically and the real part is $1-c_b^{2}c_a^{2}$, so $B^{2}=0$ is the identity $c_b^{2}c_a^{2}=1$.
-- $s_a=0$, that is $\theta_{\mathrm{axr}}=0$ or $\pi$: the imaginary part vanishes, and the real part is $1-c_b^{2}c_a^{2}$ with $c_a^{2}=1$, which is $1-c_b^{2}=-s_b^{2}$, vanishing only at $\theta_{\mathrm{rpd}}=0$. That is the scalar line, which is one point of the first case.
-- $s_b=0$, that is $\theta_{\mathrm{rpd}}=0$: the imaginary part vanishes, the real part is $1-c_a^{2}=s_a^{2}$, vanishing only at $\theta_{\mathrm{axr}}=0$. That is again the scalar line.
+- $s_a=0$, that is $\theta_{\mathrm{axr}}=0$ or $\pi$: the imaginary part vanishes, and the real part is $1-c_b^{2}c_a^{2}$ with $c_a^{2}=1$, which is $1-c_b^{2}=-s_b^{2}$, vanishing only at $\theta_{\mathrm{rap}}=0$. That is the scalar line, which is one point of the first case.
+- $s_b=0$, that is $\theta_{\mathrm{rap}}=0$: the imaginary part vanishes, the real part is $1-c_a^{2}=s_a^{2}$, vanishing only at $\theta_{\mathrm{axr}}=0$. That is again the scalar line.
 
 So on the complement of the scalar line the imaginary part forces $\kappa=0$, and then the real part forces the identity. The scalar line itself is contained in the first case.
 
@@ -110,19 +110,19 @@ The two sheets are the two signs of $\varepsilon$ and they are not related by a 
 
 ### Speed Is a Function of the Spin Angle
 
-Eliminating the rapidity gives the Lorentz factor directly in the spin angle. From $c_bc_a=\pm1$, $c_b=1/\lvert c_a\rvert$ and $\cosh\theta_{\mathrm{rpd}}=2c_b^{2}-1$, so
+Eliminating the rapidity gives the Lorentz factor directly in the spin angle. From $c_bc_a=\pm1$, $c_b=1/\lvert c_a\rvert$ and $\cosh\theta_{\mathrm{rap}}=2c_b^{2}-1$, so
 
 $$
 \gamma=2\sec^{2}\frac{\theta_{\mathrm{axr}}}{2}-1,
 \qquad
-v=\tanh\theta_{\mathrm{rpd}},
+v=\tanh\theta_{\mathrm{rap}},
 \qquad
 \beta=\sqrt{1-\frac{1}{\gamma^{2}}}.
 $$
 
 Each row is a spin angle, and the speed is not a free entry.
 
-| $\theta_{\mathrm{axr}}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}$ | $\theta_{\mathrm{rpd}}$ | $\gamma$ | $v$ |
+| $\theta_{\mathrm{axr}}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}$ | $\theta_{\mathrm{rap}}$ | $\gamma$ | $v$ |
 | --- | --- | --- | --- | --- |
 | $0$ | $1$ | $0$ | $1$ | $0$ |
 | $\pi/2$ | $0.707107$ | $1.76275$ | $3$ | $0.942809$ |
@@ -158,9 +158,9 @@ The general configuration has the same structure with a different projection. Wi
 
 ## The Antipode
 
-**At a spin angle of a half turn the constraint has no finite solution.** The identity reads $\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\pm1$, and at $\theta_{\mathrm{axr}}=\pi$ the second factor is zero while the first is at least one, so no rapidity satisfies it.
+**At a spin angle of a half turn the constraint has no finite solution.** The identity reads $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\pm1$, and at $\theta_{\mathrm{axr}}=\pi$ the second factor is zero while the first is at least one, so no rapidity satisfies it.
 
-The failure is a divergence and not a jump. As the spin angle approaches $\pi$, the rapidity grows without bound and the velocity tends to $1$. Checked directly on $B^{2}$: at $\theta_{\mathrm{axr}}=\pi$ and $\vec u_{\mathrm r}\perp\vec u_{\mathrm b}$, the value is $+1$ at $\theta_{\mathrm{rpd}}=2$, $+1$ at $8$ and $+1$ at $20$ — the element moves further and further from the sector as the rapidity grows, and $B^{2}$ stays at the value $1-c_b^{2}c_a^{2}=1$ that the theorem predicts.
+The failure is a divergence and not a jump. As the spin angle approaches $\pi$, the rapidity grows without bound and the velocity tends to $1$. Checked directly on $B^{2}$: at $\theta_{\mathrm{axr}}=\pi$ and $\vec u_{\mathrm r}\perp\vec u_{\mathrm b}$, the value is $+1$ at $\theta_{\mathrm{rap}}=2$, $+1$ at $8$ and $+1$ at $20$ — the element moves further and further from the sector as the rapidity grows, and $B^{2}$ stays at the value $1-c_b^{2}c_a^{2}=1$ that the theorem predicts.
 
 The limit is null in the motion and not in the element. The norm of the element is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ for every rapidity, so the element stays an invertible element at the antipode's approach: it is the *velocity* that becomes null, not the field. That distinction matters for the reading, because it says that the sector's far end is a massless limit of the motion at a fixed element and not a massless element.
 
@@ -179,7 +179,7 @@ Under that other condition the sector would be almost empty. With the spin along
 The lock fixes the values of the rapidity and the spin angle and leaves their gradients free. The four brackets of the polar derivative are still four, and the field equation still constrains them jointly without closing them. On the sector they collapse by one, because the rapidity's gradient is the spin angle's gradient times $\pm\sec(\theta_{\mathrm{axr}}/2)$,
 
 $$
-\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}
+\frac{\partial\theta_{\mathrm{rap}}}{\partial R_{\imath}}
 =\pm\sec\frac{\theta_{\mathrm{axr}}}{2}\,\frac{\partial\theta_{\mathrm{axr}}}{\partial R_{\imath}},
 $$
 
@@ -197,7 +197,7 @@ Interpretation. That the sector is a fluid with one internal angle. That the ful
 
 ## Summary
 
-On the spectrally degenerate sector $B^{2}=0$ with $N\neq0$ the two frames' axes are necessarily orthogonal, and the two angles satisfy $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\pm1$. The sector therefore has six real parameters against the generic eight, and its motion has one independent angle.
+On the spectrally degenerate sector $B^{2}=0$ with $N\neq0$ the two frames' axes are necessarily orthogonal, and the two angles satisfy $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{axr}}/2)=\pm1$. The sector therefore has six real parameters against the generic eight, and its motion has one independent angle.
 
 The Lorentz factor is $2\sec^{2}(\theta_{\mathrm{axr}}/2)-1$, so the speed is a function of the spin angle: rest at zero, $\gamma=3$ at a quarter turn, $\gamma=7$ at a third of a turn, and the speed of light at a half turn, where no finite rapidity solves the identity.
 
@@ -216,7 +216,7 @@ The lock is a constraint on the state and not a dynamics: it ties the velocity's
 | $c_a,s_a$ | $\cos$, $\sin$ of half the rotor angle |
 | $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Scalar part relative to the modulus |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Modulus of the norm |
-| $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor |
+| $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor |
 | $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 
 ## Further Reading

@@ -30,13 +30,13 @@ $$
 \tilde U\,\vec e_x\,\tilde U^{*} = \vec e_x, \qquad
 \tilde U\,\vec e_y\,\tilde U^{*} = \vec e_y,
 \qquad
-\tilde U\,\vec e_z\,\tilde U^{*} = \cosh\theta_{\mathrm{rpd}}\,\vec e_z - i\sinh\theta_{\mathrm{rpd}},
+\tilde U\,\vec e_z\,\tilde U^{*} = \cosh\theta_{\mathrm{rap}}\,\vec e_z - i\sinh\theta_{\mathrm{rap}},
 $$
 (so the candidate does not even preserve the pure-vector subspace on $\vec e_z$, producing a scalar part), hence
 $$
 \tilde U\,\tilde F\,\tilde U^{*} = iE_0\,\vec e_x,
 $$
-which is **not** $\tilde F_{\mathrm D}$: the transverse electric field is left unchanged, with no $\cosh\theta_{\mathrm{rpd}}$ enhancement and no induced magnetic field. The natural candidate fails on a boost. This is the sharpest form of the gap: the four-vector conjugation, which is the only Lorentz action the parents exhibit, is not the Lorentz action of the field strength.
+which is **not** $\tilde F_{\mathrm D}$: the transverse electric field is left unchanged, with no $\cosh\theta_{\mathrm{rap}}$ enhancement and no induced magnetic field. The natural candidate fails on a boost. This is the sharpest form of the gap: the four-vector conjugation, which is the only Lorentz action the parents exhibit, is not the Lorentz action of the field strength.
 
 **Solution (c).** For the same boost, the transformation
 $$
@@ -44,14 +44,14 @@ $$
 $$
 does reproduce the standard result:
 $$
-\tilde U^{\natural}\,\vec e_x\,\tilde U = \cosh\theta_{\mathrm{rpd}}\,\vec e_x - i\sinh\theta_{\mathrm{rpd}}\,\vec e_y,
+\tilde U^{\natural}\,\vec e_x\,\tilde U = \cosh\theta_{\mathrm{rap}}\,\vec e_x - i\sinh\theta_{\mathrm{rap}}\,\vec e_y,
 \qquad
-\tilde U^{\natural}\,\vec e_y\,\tilde U = \cosh\theta_{\mathrm{rpd}}\,\vec e_y + i\sinh\theta_{\mathrm{rpd}}\,\vec e_x,
+\tilde U^{\natural}\,\vec e_y\,\tilde U = \cosh\theta_{\mathrm{rap}}\,\vec e_y + i\sinh\theta_{\mathrm{rap}}\,\vec e_x,
 $$
 so
 $$
 \boxed{\;\tilde U^{\natural}\,\tilde F\,\tilde U
-= i\cosh\theta_{\mathrm{rpd}}\,E_0\,\vec e_x + \sinh\theta_{\mathrm{rpd}}\,E_0\,\vec e_y = \tilde F_{\mathrm D}\;}.
+= i\cosh\theta_{\mathrm{rap}}\,E_0\,\vec e_x + \sinh\theta_{\mathrm{rap}}\,E_0\,\vec e_y = \tilde F_{\mathrm D}\;}.
 $$
 The boost is therefore reproduced by $\tilde U^{-1}\tilde F\tilde U$, while the rotation of part (a) is reproduced by $\tilde U\tilde F\tilde U^{*}$. The two cases require different orderings, so no single one of these adjoint actions, with the parents' rotor conventions, is the Lorentz transformation law of $\tilde F$. The parent gives no law at all, and its claim that the two pieces "transform independently under the Lorentz group" is therefore unverified: the abstract representation-theoretic statement that the self-dual and anti-self-dual pieces carry the two complex conjugate three-dimensional representations is standard, but the biquaternion realization of that statement is not supplied, and the obvious candidate for it is false. Determining the correct biquaternion action — plausibly an adjoint action conjugated by a fixed linear map on the field-strength space — is left open. **This is the gap this exercise reports in its parent.**
 

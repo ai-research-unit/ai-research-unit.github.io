@@ -10,7 +10,7 @@ The fluid reading calls one number the density and never asks what the field's s
 The two numbers are not equal, and their ratio is the boost. Off the null cone,
 
 $$
-\frac{\langle\tilde\Xi\rangle_{*}}{\lvert N(\tilde\Xi)\rvert}=\cosh\theta_{\mathrm{rpd}},
+\frac{\langle\tilde\Xi\rangle_{*}}{\lvert N(\tilde\Xi)\rvert}=\cosh\theta_{\mathrm{rap}},
 \qquad
 \rho_{\mathrm{num}}=\lvert N(\tilde\Xi)\rvert=\varrho^{2},
 $$
@@ -19,7 +19,7 @@ so the proper density is the Euclidean size divided by the fluid's own Lorentz f
 
 Three consequences, and they are the article. First, the Euclidean size is not a second and looser notion of density: at the spinor rung it is the time component of the reading's own number current, up to the algebra's $i$, so the two numbers are the invariant length and the time component of one four-vector. Second, at the scalar rungs the ratio is identically one, because a central element has no second real dimension to be non-parallel to; that is why the reading could be written below the spinor rung and exhibit none of this. Third, on the null cone the ratio has no value and diverges along every approach to it, while the Euclidean size stays at the field's full size: the chart's density vanishes where the field does not.
 
-What is new here, stated plainly. The identity $\langle\tilde Q\rangle_{*}^{2}=\lvert N(\tilde Q)\rvert^{2}+4A^{2}$ is Lagrange's identity in $\mathbb{R}^{4}$, applied to the real and imaginary four-vectors of the coefficients; it is classical, and no algebraic theorem is claimed. The contribution is interpretive and organizational: the corpus has one number under two names, $\varrho^{2}$ and $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, and two articles spell it differently without a stated relation. This article supplies the relation, identifies which name belongs to which quantity, and records what each name does at the cone. Two further statements are proved here and are not quotations: the transformation law of §*Transformation Properties*, which shows that the Euclidean size is the time component and the modulus the invariant length, and the factor of two between the spinor and vector carriers of §*The Factor of Two, and the Two Carriers*.
+What is new here, stated plainly. The identity $\langle\tilde Q\rangle_{*}^{2}=\lvert N(\tilde Q)\rvert^{2}+4A^{2}$ is Lagrange's identity in $\mathbb{R}^{4}$, applied to the real and imaginary four-vectors of the coefficients; it is classical, and no algebraic theorem is claimed. The contribution is interpretive and organizational: the corpus has one number under two names, $\varrho^{2}$ and $\varrho^{2}\cosh\theta_{\mathrm{rap}}$, and two articles spell it differently without a stated relation. This article supplies the relation, identifies which name belongs to which quantity, and records what each name does at the cone. Two further statements are proved here and are not quotations: the transformation law of §*Transformation Properties*, which shows that the Euclidean size is the time component and the modulus the invariant length, and the factor of two between the spinor and vector carriers of §*The Factor of Two, and the Two Carriers*.
 
 The identities are proved in §*Appendix: The Algebra* from the eight real coordinates. The numerical values quoted throughout were computed independently of the word's parameters, from the eight real coordinates, and their residuals are collected in §*Appendix: The Algebra*, §*The Numerical Checks*; they confirm the algebra and are not a substitute for it. The polar word, its four factors and the density $\rho_{\mathrm{num}}=\varrho^{2}$ are [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html); the current and its reading are The Spin-Half Fluid of the Biquaternion Dirac Field; the ratio of the two invariants as a rapidity is [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) for the vector case, and this article supplies the spinor case and the factor of two between them; the cone is [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) and [The Partition: Two Invariants and Four Regimes](the-partition-two-invariants-and-four-regimes.html); the degenerate factorisation is [The Polar Decomposition of an N-Degenerate Biquaternion](../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html).
 
@@ -34,12 +34,12 @@ The two cases. An element is **$N$-regular** when $N(\tilde Q)\neq0$, which is e
 The complete polar decomposition. On the regular elements, and only there, $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ the central phase, $\tilde U_{\Psi,\mathrm b}$ the boost factor, $\tilde u_{\mathrm r}$ the rotor [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html). With $\vec u_{\mathrm b}$ a real unit pure quaternion, $\vec u_{\mathrm b}^{2}=-e_t$, the boost factor is
 
 $$
-\tilde U_{\Psi,\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr)=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},
 $$
 
-with $\theta_{\mathrm{rpd}}\ge0$ the rapidity. The half-angle in the exponent is the subject of §*The Factor of Two, and the Two Carriers*.
+with $\theta_{\mathrm{rap}}\ge0$ the rapidity. The half-angle in the exponent is the subject of §*The Factor of Two, and the Two Carriers*.
 
-The two names for the density. The fluid articles write $\rho_{\mathrm{num}}=\varrho^{2}$ and call it the **proper density**. The polar-variable articles write $n=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ and call it the density The Coupled Dirac Equation in Biquaternionic Polar Variables. This article shows that the first is the invariant length of the current and the second its time component, and proposes no change of letters: **the two names stay, and the relation between them is the subject.**
+The two names for the density. The fluid articles write $\rho_{\mathrm{num}}=\varrho^{2}$ and call it the **proper density**. The polar-variable articles write $n=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ and call it the density The Coupled Dirac Equation in Biquaternionic Polar Variables. This article shows that the first is the invariant length of the current and the second its time component, and proposes no change of letters: **the two names stay, and the relation between them is the subject.**
 
 Units. The field $\tilde\Xi$ carries the amplitude's units, $\varrho$ and $\langle\tilde\Xi\rangle_{*}$ their square, $\rho_{\mathrm{num}}$ and $n$ the invertibles of a number density, and $j_0$ density times velocity. No numerical value in this article depends on the invertibles, all statements being ratios or identities between quantities of the same dimension.
 
@@ -56,7 +56,7 @@ $$
 whereas
 
 $$
-\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}=n .
+\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}=n .
 $$
 
 The second is not a function of the four factors one at a time, and it is not multiplicative. $e_t+i\vec e_x$ and $e_t-i\vec e_x$ each have Euclidean size $2$ and their product is $0$, so $\langle\cdot\rangle_{*}$ is not a homomorphism; the modulus $N$ is. What the size does have is invariance: the phase and the rotor act on the four complex coefficients by unitary transformations and leave the size fixed, while the boost acts hyperbolically and moves it. The invariant is the modulus and the frame-dependent number is the size, which §*Transformation Properties* makes precise.
@@ -71,7 +71,7 @@ The two numbers on five elements.
 | $e_t+i\vec e_z$ | $0$ | $0$ | $2$ | no value |
 | $\vec e_x+i\vec e_y$ | $0$ | $0$ | $2$ | no value |
 
-The first row is a real element, its rapidity is zero, and the two numbers agree. The second is a pure boost with $\varrho=\sqrt3$ and $\cosh\theta_{\mathrm{rpd}}=5/3$. The third carries a central phase, which the ratio does not see. The last two are on the cone: there the ratio has no value and the Euclidean size is still two — not small, not zero, and not tending to zero.
+The first row is a real element, its rapidity is zero, and the two numbers agree. The second is a pure boost with $\varrho=\sqrt3$ and $\cosh\theta_{\mathrm{rap}}=5/3$. The third carries a central phase, which the ratio does not see. The last two are on the cone: there the ratio has no value and the Euclidean size is still two — not small, not zero, and not tending to zero.
 
 ## The Inequality, and What Equality Means
 
@@ -114,8 +114,8 @@ Divide by $\lvert N\rvert^{2}$ and the square is a hyperbolic identity.
 $$
 \Bigl(\frac{\langle\tilde Q\rangle_{*}}{\lvert N\rvert}\Bigr)^{2}-\Bigl(\frac{2A}{\lvert N\rvert}\Bigr)^{2}=1,
 \qquad\text{hence}\qquad
-\cosh\theta_{\mathrm{rpd}}=\frac{\langle\tilde Q\rangle_{*}}{\lvert N\rvert},\quad
-\tanh\theta_{\mathrm{rpd}}=\frac{2A}{\langle\tilde Q\rangle_{*}} ,
+\cosh\theta_{\mathrm{rap}}=\frac{\langle\tilde Q\rangle_{*}}{\lvert N\rvert},\quad
+\tanh\theta_{\mathrm{rap}}=\frac{2A}{\langle\tilde Q\rangle_{*}} ,
 $$
 
 for an element off the cone and $N$-regular.
@@ -124,7 +124,7 @@ What the second display says and does not say. It says that the parametrisation 
 
 Measured on three boosted elements with $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$. The second column is computed from the eight real coordinates alone, the third from the word's parameter:
 
-| $\theta_{\mathrm{rpd}}$ | $\langle\cdot\rangle_{*}/\lvert N\rvert$ | $\cosh\theta_{\mathrm{rpd}}$ | $2A/\langle\cdot\rangle_{*}$ | $\tanh\theta_{\mathrm{rpd}}$ |
+| $\theta_{\mathrm{rap}}$ | $\langle\cdot\rangle_{*}/\lvert N\rvert$ | $\cosh\theta_{\mathrm{rap}}$ | $2A/\langle\cdot\rangle_{*}$ | $\tanh\theta_{\mathrm{rap}}$ |
 | --- | --- | --- | --- | --- |
 | $0.5493$ | $1.1547005$ | $1.1547005$ | $0.5000000$ | $0.5000000$ |
 | $1.0986$ | $1.6666667$ | $1.6666667$ | $0.8000000$ | $0.8000000$ |
@@ -134,7 +134,7 @@ Both columns agree to the seven decimals printed, a residual below $5\times10^{-
 
 ## Transformation Properties
 
-The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an $N$-regular element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, and act on the left by a boost factor of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$,
+The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an $N$-regular element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, and act on the left by a boost factor of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$,
 
 $$
 \tilde U_{\mathrm b}(\xi_{\mathrm{pot}},\vec u_{\xi_{\mathrm{pot}}})=\cosh\frac{\xi_{\mathrm{pot}}}{2}+i\sinh\frac{\xi_{\mathrm{pot}}}{2}\vec u_{\xi_{\mathrm{pot}}} .
@@ -149,21 +149,21 @@ $$
 The Euclidean size moves as a time component. With $\chi$ the angle between $\vec u_{\mathrm b}$ and $\vec u_{\xi_{\mathrm{pot}}}$,
 
 $$
-\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rpd}}\sinh\xi_{\mathrm{pot}}\cos\chi\Bigr),
+\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rap}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rap}}\sinh\xi_{\mathrm{pot}}\cos\chi\Bigr),
 $$
 
-which is $\gamma_{\xi_{\mathrm{pot}}}\bigl(u_{t}+\beta_{\xi_{\mathrm{pot}}}\,\vec u_{\xi_{\mathrm{pot}}}\cdot\vec u\bigr)$ for the four-velocity $u_{\imath}=(\cosh\theta_{\mathrm{rpd}},\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b})$, its temporal component first and all indices low, scaled by $\varrho^{2}$. The two special cases are the memorable ones: for a boost along the flow, $\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\cosh(\theta_{\mathrm{rpd}}+\xi_{\mathrm{pot}})$, the rapidity adding; for a boost perpendicular to it, $\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}$, the two Lorentz factors multiplying. *Proof and residuals: §*Appendix: The Algebra*, §*The Boost Composition*.*
+which is $\gamma_{\xi_{\mathrm{pot}}}\bigl(u_{t}+\beta_{\xi_{\mathrm{pot}}}\,\vec u_{\xi_{\mathrm{pot}}}\cdot\vec u\bigr)$ for the four-velocity $u_{\imath}=(\cosh\theta_{\mathrm{rap}},\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b})$, its temporal component first and all indices low, scaled by $\varrho^{2}$. The two special cases are the memorable ones: for a boost along the flow, $\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\cosh(\theta_{\mathrm{rap}}+\xi_{\mathrm{pot}})$, the rapidity adding; for a boost perpendicular to it, $\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}\cosh\xi_{\mathrm{pot}}$, the two Lorentz factors multiplying. *Proof and residuals: §*Appendix: The Algebra*, §*The Boost Composition*.*
 
-So the ratio is the flow's Lorentz factor and transforms as one. $\langle\tilde\Xi\rangle_{*}/\lvert N\rvert=\cosh\theta_{\mathrm{rpd}}$ is the time component of the four-velocity, and the sentence "the Euclidean size is the coordinate density" is the statement that a coordinate density is a time component. $\lvert N\rvert$ is a scalar of the theory; $\langle\cdot\rangle_{*}$ is not, and the phrase "the field's size" is therefore misleading wherever it appears in the reading: the field has no Lorentz-invariant Euclidean size, it has an invariant modulus and a frame-dependent time component.
+So the ratio is the flow's Lorentz factor and transforms as one. $\langle\tilde\Xi\rangle_{*}/\lvert N\rvert=\cosh\theta_{\mathrm{rap}}$ is the time component of the four-velocity, and the sentence "the Euclidean size is the coordinate density" is the statement that a coordinate density is a time component. $\lvert N\rvert$ is a scalar of the theory; $\langle\cdot\rangle_{*}$ is not, and the phrase "the field's size" is therefore misleading wherever it appears in the reading: the field has no Lorentz-invariant Euclidean size, it has an invariant modulus and a frame-dependent time component.
 
-Verified on five angles and three boosts. With $\varrho=1$, $\theta_{\mathrm{rpd}}=1.0986$, $\xi_{\mathrm{pot}}=0.7$, the measured $\langle\tilde\Xi'\rangle_{*}$ and the displayed law agree to $1.3\times10^{-15}$ at $\chi=0^{\cir},30^{\cir},60^{\cir},90^{\cir},180^{\cir}$, and $\lvert N\rvert$ stays at $1$ to $2\times10^{-16}$ throughout.
+Verified on five angles and three boosts. With $\varrho=1$, $\theta_{\mathrm{rap}}=1.0986$, $\xi_{\mathrm{pot}}=0.7$, the measured $\langle\tilde\Xi'\rangle_{*}$ and the displayed law agree to $1.3\times10^{-15}$ at $\chi=0^{\cir},30^{\cir},60^{\cir},90^{\cir},180^{\cir}$, and $\lvert N\rvert$ stays at $1$ to $2\times10^{-16}$ throughout.
 
 ## The Element's Size Is the Current's Time Component
 
 At the spinor rung the Euclidean size is already in the reading, under another name. The current is $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ with $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$ The Spin-Half Fluid of the Biquaternion Dirac Field, where
 
 $$
-\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rpd}}-i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rap}}-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
 \qquad
 \tilde J_\Phi=i\gamma\rho_{\mathrm{num}}\,e_t+\rho_{\mathrm{num}}\gamma\vec v .
 $$
@@ -178,13 +178,13 @@ $$
 
 with $j_0=\gamma\rho_{\mathrm{num}}=\mathrm{Im}\,\mathrm{S}(\tilde J_\Phi)$ the real time component. The first display is the form to quote; the bare $\mathrm{S}(\tilde J_\Phi)$ is wrong by a factor $i$ and would give an imaginary density.
 
-Checked on three words, with $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$ and $\theta_{\mathrm{rpd}}\in\{0,1.0986\}$, and with $\varrho=0.7$, $\theta_{\mathrm{pha}}=-2$, $\theta_{\mathrm{rpd}}=2.5$: the two sides of the second display agree to $4\times10^{-16}$, and $\mathrm{Re}\,\mathrm{S}(\tilde J_\Phi)$ vanishes to $0$.
+Checked on three words, with $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$ and $\theta_{\mathrm{rap}}\in\{0,1.0986\}$, and with $\varrho=0.7$, $\theta_{\mathrm{pha}}=-2$, $\theta_{\mathrm{rap}}=2.5$: the two sides of the second display agree to $4\times10^{-16}$, and $\mathrm{Re}\,\mathrm{S}(\tilde J_\Phi)$ vanishes to $0$.
 
 Write the current's components plainly. The element $\tilde J_\Phi$ is the corpus's biquaternion current, whose scalar coefficient is $i$ times the physical time component. Put $j_0=\gamma\rho_{\mathrm{num}}$ for the number density and $\vec j=\gamma\rho_{\mathrm{num}}\vec v$ for the flux, so that $\tilde J_\Phi=ij_0e_t+\vec j$. Then $\mathrm{S}(\tilde J_\Phi)=ij_0$ and $\langle\tilde\Xi\rangle_{*}=j_0$, the second display of this section.
 
 So the pair of numbers is one four-vector's invariant length and time component. The proper density is the invariant length; the Euclidean size is the time component; the ratio is the Lorentz factor of the flow that carries it. The spatial components of the current are not discussed here and are not implied by any statement above: what is claimed is the pair $(j_0,\lvert j\rvert)$ against the two numbers, and only through the standard relation $j_0=\gamma\rho_{\mathrm{num}}$ which the corpus's $\tilde V_\Phi$ already states.
 
-Two names, and one letter twice. A reader who takes $\rho_{\mathrm{num}}=\varrho^{2}$ for the field's size is reading $j_0/\gamma$; a reader who takes $n$ for the proper density is reading $j_0$ unnormalised. Neither name is wrong and the pair is the standard one; the error is to use one where the other is meant, and it costs exactly the factor $\cosh\theta_{\mathrm{rpd}}$ — one at rest, and unbounded near the cone, which is precisely the regime where the two are confused.
+Two names, and one letter twice. A reader who takes $\rho_{\mathrm{num}}=\varrho^{2}$ for the field's size is reading $j_0/\gamma$; a reader who takes $n$ for the proper density is reading $j_0$ unnormalised. Neither name is wrong and the pair is the standard one; the error is to use one where the other is meant, and it costs exactly the factor $\cosh\theta_{\mathrm{rap}}$ — one at rest, and unbounded near the cone, which is precisely the regime where the two are confused.
 
 ## The Scalar Rungs Show Nothing
 
@@ -195,7 +195,7 @@ $$
 \quad\Longrightarrow\quad A=0,\quad \langle\tilde\Xi\rangle_{*}=\lvert N(\tilde\Xi)\rvert .
 $$
 
-The reason is dimensional and not dynamical. A central element's eight real coordinates occupy a two-dimensional real subspace, and the real and imaginary parts lie on the same real line through the origin, so the parallelogram they span has no area. No boost exists in one complex dimension, so $\cosh\theta_{\mathrm{rpd}}=1$ identically and the Schrödinger and Klein–Gordon rungs have one scale and not two.
+The reason is dimensional and not dynamical. A central element's eight real coordinates occupy a two-dimensional real subspace, and the real and imaginary parts lie on the same real line through the origin, so the parallelogram they span has no area. No boost exists in one complex dimension, so $\cosh\theta_{\mathrm{rap}}=1$ identically and the Schrödinger and Klein–Gordon rungs have one scale and not two.
 
 That is why the reading could be written for the scalar rungs and say nothing about this. Every statement about the two scales is invisible below the spinor rung, and the three quantities that separate them — the boost, the velocity and the $\gamma$ — are exactly the ones the first-order rung does not have. The two scales appear when the element stops being central and not before, which is the same threshold at which the reading's fluid equations acquire the spin terms that keep them from closing. *Why they do not close is The Spin-Half Fluid of the Biquaternion Dirac Field, §on the non-closure of the three bilinears, and is not re-derived here.*
 
@@ -206,7 +206,7 @@ The complete polar decomposition exists exactly on the $N$-regular set, so on th
 $$
 \rho_{\mathrm{num}}=\lvert N\rvert\longrightarrow0,
 \qquad
-\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}\longrightarrow\langle\tilde\Xi\rangle_{*}\neq0 .
+\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}\longrightarrow\langle\tilde\Xi\rangle_{*}\neq0 .
 $$
 
 The gap is unbounded and the field is not small. A chiral field with $\tilde\Xi\vec e_z=-i\tilde\Xi$ is the clean case: $N=0$ and $\langle\tilde\Xi\rangle_{*}=2$ for $\tilde\Xi=e_t+i\vec e_z$, with no word to read.
@@ -215,13 +215,13 @@ The cone is reached at infinite rapidity with a vanishing scale. The massless pa
 
 $$
 \varrho\longrightarrow0,\qquad
-\theta_{\mathrm{rpd}}\longrightarrow\infty,\qquad
-\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2},\ \varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\ \text{finite},
+\theta_{\mathrm{rap}}\longrightarrow\infty,\qquad
+\varrho\cosh\frac{\theta_{\mathrm{rap}}}{2},\ \varrho\sinh\frac{\theta_{\mathrm{rap}}}{2}\ \text{finite},
 $$
 
 which sends $\rho_{\mathrm{num}}\to0$ and $\langle\tilde\Xi\rangle_{*}\to$ twice the square of the surviving half-amplitude. For the chiral element the two values are $1$ and $1$, so the Euclidean size is $2$ in the limit and $j_0$ is $2$.
 
-So the cone is where the ratio is undefined and the pair is not. $\cosh\theta_{\mathrm{rpd}}$ diverges and $\varrho^{2}$ vanishes separately while $\langle\tilde\Xi\rangle_{*}$ is continuous: a limit taken on the ratio is meaningless and a limit taken on the pair $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is not. That is the boundary-value statement of [The Massless Regime](the-massless-regime.html), read as a statement about two numbers instead of about the word.
+So the cone is where the ratio is undefined and the pair is not. $\cosh\theta_{\mathrm{rap}}$ diverges and $\varrho^{2}$ vanishes separately while $\langle\tilde\Xi\rangle_{*}$ is continuous: a limit taken on the ratio is meaningless and a limit taken on the pair $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is not. That is the boundary-value statement of [The Massless Regime](the-massless-regime.html), read as a statement about two numbers instead of about the word.
 
 ## What Each Variable Becomes
 
@@ -231,9 +231,9 @@ The chart's variables and the algebra's numbers on the two regions.
 | --- | --- | --- | --- |
 | $\rho_{\mathrm{num}}=\varrho^{2}=\lvert N\rvert$ | $>0$ | $0$ | the norm vanishes |
 | $\langle\tilde\Xi\rangle_{*}$ | $\ge\rho_{\mathrm{num}}$ | $>0$ | definite on the whole algebra |
-| $n=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | $=\langle\tilde\Xi\rangle_{*}$ | $=\langle\tilde\Xi\rangle_{*}$ | the same number throughout |
-| $\cosh\theta_{\mathrm{rpd}}$ | finite, $\ge1$ | no value | the word's factor does not exist |
-| $\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ | $\lvert\vec v\rvert=\tanh\theta_{\mathrm{rpd}}\lt 1$ | the word does not exist; $\lvert\vec v\rvert\to 1$ along the limiting flow | the boost cannot be normalised |
+| $n=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ | $=\langle\tilde\Xi\rangle_{*}$ | $=\langle\tilde\Xi\rangle_{*}$ | the same number throughout |
+| $\cosh\theta_{\mathrm{rap}}$ | finite, $\ge1$ | no value | the word's factor does not exist |
+| $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$ | $\lvert\vec v\rvert=\tanh\theta_{\mathrm{rap}}\lt 1$ | the word does not exist; $\lvert\vec v\rvert\to 1$ along the limiting flow | the boost cannot be normalised |
 | $\varrho$ | $>0$ | $0$ | the modulus does not exist |
 | $A$ | $\le\langle\tilde\Xi\rangle_{*}/2$ | $=\langle\tilde\Xi\rangle_{*}/2$ | equality is $\tanh\theta=1$ |
 
@@ -246,32 +246,32 @@ The four rungs, with the angle at which the boost sits in the element.
 | rung | element | $\langle\cdot\rangle_{*}/\lvert N\rvert$ | the density in use |
 | --- | --- | --- | --- |
 | Schrödinger, Klein–Gordon | central | $1$ | $\rho_{\mathrm{num}}=\varrho^{2}$ |
-| spin, spinor | $\tilde\Xi$ | $\cosh\theta_{\mathrm{rpd}}$ | $\rho_{\mathrm{num}}=\varrho^{2}$ and $n=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ |
-| Proca, spin one | $\tilde A_\Phi$ timelike | $\cosh2\theta_{\mathrm{rpd}}$ | $\varrho=m=\sqrt{-N(\tilde A_\Phi)}$ |
+| spin, spinor | $\tilde\Xi$ | $\cosh\theta_{\mathrm{rap}}$ | $\rho_{\mathrm{num}}=\varrho^{2}$ and $n=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ |
+| Proca, spin one | $\tilde A_\Phi$ timelike | $\cosh2\theta_{\mathrm{rap}}$ | $\varrho=m=\sqrt{-N(\tilde A_\Phi)}$ |
 
-The scalar rows have one number and the other two have two. The vector row's ratio is the spinor's at doubled rapidity for a timelike potential boosted from rest by $\theta_{\mathrm{rpd}}$. There
+The scalar rows have one number and the other two have two. The vector row's ratio is the spinor's at doubled rapidity for a timelike potential boosted from rest by $\theta_{\mathrm{rap}}$. There
 
 $$
-N(\tilde A_\Phi)=-m^{2},\qquad \varrho=m=\sqrt{-N(\tilde A_\Phi)},\qquad \langle\tilde A_\Phi\rangle_{*}=m^{2}\cosh2\theta_{\mathrm{rpd}},
+N(\tilde A_\Phi)=-m^{2},\qquad \varrho=m=\sqrt{-N(\tilde A_\Phi)},\qquad \langle\tilde A_\Phi\rangle_{*}=m^{2}\cosh2\theta_{\mathrm{rap}},
 $$
 
 so the modulus is the mass and the density is the mass, $\varrho^{2}=m^{2}$, while the Euclidean size is the energy squared at that rapidity. **The sign in $\sqrt{-N(\tilde A_\Phi)}$ is what makes $\varrho$ real and positive on the timelike branch**, where the norm is negative The Spin-One Fluid; writing $\sqrt{-A^{2}}$ with the corpus's shorthand $A^{2}=\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}$ invites a collision with the area and is not used here. Each middle column is an exact identity for its carrier; the difference between the rows is the action of the boost on that carrier, and not a hierarchy of accuracy.
 
 ### The Factor of Two, and the Two Carriers
 
-One boost, two angles, and the difference is how the carrier transforms. A spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{rpd}}$ enters the element at half the rapidity. A four-vector transforms by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at the full rapidity. Hence  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+One boost, two angles, and the difference is how the carrier transforms. A spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{rap}}$ enters the element at half the rapidity. A four-vector transforms by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at the full rapidity. Hence  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
-\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}
+\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}
 \qquad\text{on a spinor,}
 \qquad
-\langle\tilde A_\Phi\rangle_{*}=\lvert N(\tilde A_\Phi)\rvert\cosh2\theta_{\mathrm{rpd}}
+\langle\tilde A_\Phi\rangle_{*}=\lvert N(\tilde A_\Phi)\rvert\cosh2\theta_{\mathrm{rap}}
 \qquad\text{on a four-vector,}
 $$
 
-both for an element boosted from rest by $\theta_{\mathrm{rpd}}$.
+both for an element boosted from rest by $\theta_{\mathrm{rap}}$.
 
-*Proof of the vector case.* Write $\tilde A_\Phi=m\bigl(i\cosh\theta_{\mathrm{rpd}}e_t+\sinh\theta_{\mathrm{rpd}}\vec u\bigr)$, the corpus's four-vector shape with an imaginary time coefficient. Its coefficients are $im\cosh\theta$ and $m\sinh\theta\,u_{\imath}$, so
+*Proof of the vector case.* Write $\tilde A_\Phi=m\bigl(i\cosh\theta_{\mathrm{rap}}e_t+\sinh\theta_{\mathrm{rap}}\vec u\bigr)$, the corpus's four-vector shape with an imaginary time coefficient. Its coefficients are $im\cosh\theta$ and $m\sinh\theta\,u_{\imath}$, so
 
 $$
 N=(im\cosh\theta)^{2}+(m\sinh\theta)^{2}\sum_{\imath\in\{x,y,z\}}u_{\imath}^{2}=-m^{2}\bigl(\cosh^{2}-\sinh^{2}\bigr)=-m^{2},
@@ -280,10 +280,10 @@ $$
 using $\sum_{\imath\in\{x,y,z\}}u_{\imath}^{2}=1$ and $(im\cosh\theta)^{2}=-m^{2}\cosh^{2}\theta$; and
 
 $$
-\langle\tilde A_\Phi\rangle_{*}=m^{2}\bigl(\cosh^{2}+\sinh^{2}\bigr)=m^{2}\cosh2\theta_{\mathrm{rpd}} .
+\langle\tilde A_\Phi\rangle_{*}=m^{2}\bigl(\cosh^{2}+\sinh^{2}\bigr)=m^{2}\cosh2\theta_{\mathrm{rap}} .
 $$
 
-So the ratio is $\cosh2\theta_{\mathrm{rpd}}$ and the modulus is mass-squared. The factor of two is the carrier's: the same rapidity appears doubled because the four-vector carries the boost twice, once in each factor of the congruence. This is the warning of [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), that its ratio is $\cosh\theta_{\mathrm{rpd},w}$ and not $\cosh\theta_{\mathrm{rpd}}$, explained by the half-angle and not by a convention.
+So the ratio is $\cosh2\theta_{\mathrm{rap}}$ and the modulus is mass-squared. The factor of two is the carrier's: the same rapidity appears doubled because the four-vector carries the boost twice, once in each factor of the congruence. This is the warning of [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), that its ratio is $\cosh\theta_{\mathrm{rap},w}$ and not $\cosh\theta_{\mathrm{rap}}$, explained by the half-angle and not by a convention.
 
 ## Limits
 
@@ -301,7 +301,7 @@ No statement about measurement. The two numbers are properties of the element. W
 
 ## Summary
 
-The field has two numbers and the reading uses one. The modulus of the quaternionic norm is the proper density, $\rho_{\mathrm{num}}=\varrho^{2}$; the Euclidean size is $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; their ratio is the flow's Lorentz factor.
+The field has two numbers and the reading uses one. The modulus of the quaternionic norm is the proper density, $\rho_{\mathrm{num}}=\varrho^{2}$; the Euclidean size is $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$; their ratio is the flow's Lorentz factor.
 
 The identity is Lagrange's in four dimensions. $\langle\tilde Q\rangle_{*}^{2}=\lvert N(\tilde Q)\rvert^{2}+4A^{2}$ with $A$ the area of the parallelogram of real and imaginary parts. **No new algebra is claimed**; what is supplied is the relation between two names the corpus already uses and the inventory of what each name does at the cone.
 
@@ -309,7 +309,7 @@ The two numbers are one four-vector's length and time component. $\lvert N\rvert
 
 The scalar rungs cannot show it. A central element has collinear real and imaginary parts, $A=0$, the ratio is one, and no boost exists in one complex dimension. The two scales appear exactly where the element stops being central.
 
-On the cone the ratio has no value and the pair does. $\rho_{\mathrm{num}}\to0$, $\cosh\theta_{\mathrm{rpd}}$ diverges, $\langle\tilde\Xi\rangle_{*}$ stays at full size, and the reason is that a zero divisor's real and imaginary parts are maximally non-parallel. A limit taken on the ratio is meaningless; a limit taken on the pair is the boundary value the massless article computes.
+On the cone the ratio has no value and the pair does. $\rho_{\mathrm{num}}\to0$, $\cosh\theta_{\mathrm{rap}}$ diverges, $\langle\tilde\Xi\rangle_{*}$ stays at full size, and the reason is that a zero divisor's real and imaginary parts are maximally non-parallel. A limit taken on the ratio is meaningless; a limit taken on the pair is the boundary value the massless article computes.
 
 ## Summary of Notation
 
@@ -320,11 +320,11 @@ On the cone the ratio has no value and the pair does. $\rho_{\mathrm{num}}\to0$,
 | $\mathrm{S}\,\tilde Q$ | the scalar part $Q_t$ |
 | $\varrho$ | the word's scale, with $\varrho^{2}=\lvert N(\tilde\Xi)\rvert$ |
 | $\theta_{\mathrm{pha}}$ | the central phase of the word |
-| $\theta_{\mathrm{rpd}}$ | the boost's rapidity, with $\gamma=\cosh\theta_{\mathrm{rpd}}$ |
+| $\theta_{\mathrm{rap}}$ | the boost's rapidity, with $\gamma=\cosh\theta_{\mathrm{rap}}$ |
 | $\xi_{\mathrm{pot}}$, $\vec u_{\xi_{\mathrm{pot}}}$ | the rapidity of an applied boost and its real unit axis |
 | $\chi$ | the angle between that axis and the flow's axis $\vec u_{\mathrm b}$ |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | the proper density, the invariant length of the current |
-| $n=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | the coordinate density, $j_0$ |
+| $n=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ | the coordinate density, $j_0$ |
 | $a$, $b$ | the real and imaginary four-vectors of the coefficients |
 | $A$, $A^{2}$ | the area of the parallelogram of $a$ and $b$, with $A^{2}=\sum_{j\lt k}(a_jb_{\imath}-a_{\imath} b_j)^{2}$ |
 | $\tilde A_\Phi$ | the Proca potential, a different object from $A$ |
@@ -336,7 +336,7 @@ On the cone the ratio has no value and the pair does. $\rho_{\mathrm{num}}\to0$,
 
 Claim. $\lvert N(\tilde Q)\rvert\le\langle\tilde Q\rangle_{*}$ for every $\tilde Q$, with equality if and only if $\tilde Q=\varkappa\tilde R$, $\varkappa$ a complex unit and $\tilde R$ real.
 
-*Proof.* With $Q_{\imath}=r_{\imath} e^{i\omicron_{\mathrm{pot},\imath}}$ and $r_{\imath}\ge0$, $N=\sum_{\imath} r_{\imath}^{2}e^{2i\omicron_{\mathrm{pot},\imath}}$ and $\langle\cdot\rangle_{*}=\sum_{\imath} r_{\imath}^{2}$. The modulus of a sum is at most the sum of the moduli, each modulus being $r_{\imath}^{2}$. Equality holds exactly when the summands $r_{\imath}^{2}e^{2i\omicron_{\mathrm{pot},\imath}}$ are non-negative real multiples of one another, so that $2\omicron_{\mathrm{pot},\imath}\equiv2\varkappa_0$ modulo $2\pi$ for a single angle $\varkappa_0$ and every $\mu$ with $r_{\imath}\neq0$. That is $\omicron_{\mathrm{pot},\imath}\equiv\varkappa_0/2$ modulo $\pi$, so $Q_{\imath}=\varkappa\,\epsilon_{\imath} r_{\imath}$ with $\varkappa=e^{i\varkappa_0/2}$ and $\epsilon_{\imath}=\pm1$, and the signs are carried by the real coefficients of $\tilde R$. Conversely a real element has all $Q_{\imath}$ real, its summands $Q_{\imath}^{2}\ge0$ real non-negative, and equality. The case of a real element is the case of a trivial boost, since $\theta_{\mathrm{rpd}}=0$ exactly when $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$ has real coefficients up to the central phase.
+*Proof.* With $Q_{\imath}=r_{\imath} e^{i\omicron_{\mathrm{pot},\imath}}$ and $r_{\imath}\ge0$, $N=\sum_{\imath} r_{\imath}^{2}e^{2i\omicron_{\mathrm{pot},\imath}}$ and $\langle\cdot\rangle_{*}=\sum_{\imath} r_{\imath}^{2}$. The modulus of a sum is at most the sum of the moduli, each modulus being $r_{\imath}^{2}$. Equality holds exactly when the summands $r_{\imath}^{2}e^{2i\omicron_{\mathrm{pot},\imath}}$ are non-negative real multiples of one another, so that $2\omicron_{\mathrm{pot},\imath}\equiv2\varkappa_0$ modulo $2\pi$ for a single angle $\varkappa_0$ and every $\mu$ with $r_{\imath}\neq0$. That is $\omicron_{\mathrm{pot},\imath}\equiv\varkappa_0/2$ modulo $\pi$, so $Q_{\imath}=\varkappa\,\epsilon_{\imath} r_{\imath}$ with $\varkappa=e^{i\varkappa_0/2}$ and $\epsilon_{\imath}=\pm1$, and the signs are carried by the real coefficients of $\tilde R$. Conversely a real element has all $Q_{\imath}$ real, its summands $Q_{\imath}^{2}\ge0$ real non-negative, and equality. The case of a real element is the case of a trivial boost, since $\theta_{\mathrm{rap}}=0$ exactly when $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$ has real coefficients up to the central phase.
 
 ### The Lagrange Identity
 
@@ -372,22 +372,22 @@ the sum over the six coordinate planes. Substituting gives the claim. The bracke
 
 ### The Polar Ratio
 
-Claim. $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ and $\lvert N(\tilde\Xi)\rvert=\varrho^{2}$ for an $N$-regular element.
+Claim. $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ and $\lvert N(\tilde\Xi)\rvert=\varrho^{2}$ for an $N$-regular element.
 
-*Proof.* The Euclidean size is not multiplicative in general — $e_t+i\vec e_x$ and $e_t-i\vec e_x$ each have size $2$ and their product is $0$ — so the factors are handled one at a time. Multiplication by the central phase multiplies every coefficient by a unit complex number and leaves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ fixed. Right multiplication by the real unit $\tilde u_{\mathrm r}$ acts on the four complex coefficients by the same real orthogonal $4\times4$ matrix that it induces on $\mathbb{R}^{4}$, and an orthogonal real matrix preserves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$; the same holds for left multiplication, since the real unit quaternions act orthogonally on both sides. What remains is the boost factor alone, whose two coefficients are $\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ and $i\sinh\frac{\theta_{\mathrm{rpd}}}{2}u_{\imath}$, so
+*Proof.* The Euclidean size is not multiplicative in general — $e_t+i\vec e_x$ and $e_t-i\vec e_x$ each have size $2$ and their product is $0$ — so the factors are handled one at a time. Multiplication by the central phase multiplies every coefficient by a unit complex number and leaves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ fixed. Right multiplication by the real unit $\tilde u_{\mathrm r}$ acts on the four complex coefficients by the same real orthogonal $4\times4$ matrix that it induces on $\mathbb{R}^{4}$, and an orthogonal real matrix preserves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$; the same holds for left multiplication, since the real unit quaternions act orthogonally on both sides. What remains is the boost factor alone, whose two coefficients are $\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $i\sinh\frac{\theta_{\mathrm{rap}}}{2}u_{\imath}$, so
 
 $$
-\langle\tilde U_{\Psi,\mathrm b}\rangle_{*}=\cosh^{2}\frac{\theta_{\mathrm{rpd}}}{2}+\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\sum_{\imath\in\{x,y,z\}}u_{\imath}^{2}=\cosh^{2}+\sinh^{2}=\cosh\theta_{\mathrm{rpd}} .
+\langle\tilde U_{\Psi,\mathrm b}\rangle_{*}=\cosh^{2}\frac{\theta_{\mathrm{rap}}}{2}+\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\sum_{\imath\in\{x,y,z\}}u_{\imath}^{2}=\cosh^{2}+\sinh^{2}=\cosh\theta_{\mathrm{rap}} .
 $$
 
 For the modulus, $N$ is multiplicative, by the theorem of [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), and $N$ of a central phase is that phase squared, $N$ of a real unit is $1$, and $N(\tilde U_{\Psi,\mathrm b})=\cosh^{2}-\sinh^{2}=1$; hence $N(\tilde\Xi)=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$. **The contrast is the article in one line: the modulus is multiplicative and the size is not, which is why the modulus is the invariant and the size is a frame-dependent quantity.** The half-angle in the exponent becomes a full angle in the ratio, which is the origin of every factor of two in this article.
 
 ### The Boost Composition
 
-Claim. For $\tilde\Xi$ with rapidity $\theta_{\mathrm{rpd}}$ about the real unit axis $\vec u_{\mathrm b}$ and a boost of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$, with $\cos\chi=\vec u_{\mathrm b}\cdot\vec u_{\xi_{\mathrm{pot}}}$,
+Claim. For $\tilde\Xi$ with rapidity $\theta_{\mathrm{rap}}$ about the real unit axis $\vec u_{\mathrm b}$ and a boost of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$, with $\cos\chi=\vec u_{\mathrm b}\cdot\vec u_{\xi_{\mathrm{pot}}}$,
 
 $$
-\langle\tilde U_{\mathrm b}(\xi_{\mathrm{pot}},\vec u_{\xi_{\mathrm{pot}}})\tilde\Xi\rangle_{*}=\varrho^{2}\bigl(\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rpd}}\sinh\xi_{\mathrm{pot}}\cos\chi\bigr),
+\langle\tilde U_{\mathrm b}(\xi_{\mathrm{pot}},\vec u_{\xi_{\mathrm{pot}}})\tilde\Xi\rangle_{*}=\varrho^{2}\bigl(\cosh\theta_{\mathrm{rap}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rap}}\sinh\xi_{\mathrm{pot}}\cos\chi\bigr),
 \qquad
 \lvert N(\tilde U_{\mathrm b}(\xi_{\mathrm{pot}},\vec u_{\xi_{\mathrm{pot}}})\tilde\Xi)\rvert=\varrho^{2}.
 $$
@@ -410,13 +410,13 @@ $$
 \frac{\langle\tilde U_{\mathrm b}\tilde\Xi\rangle_{*}}{\varrho^{2}}=(c_hc_{\xi_{\mathrm{pot}}}+s_hs_{\xi_{\mathrm{pot}}}\cos\chi)^{2}+s_h^{2}s_{\xi_{\mathrm{pot}}}^{2}\sin^{2}\chi+\bigl(c_h^{2}s_{\xi_{\mathrm{pot}}}^{2}+s_h^{2}c_{\xi_{\mathrm{pot}}}^{2}+2c_hs_hc_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}\cos\chi\bigr).
 $$
 
-Adding the $\cos^{2}\chi$ and $\sin^{2}\chi$ terms, the first and third pieces give $c_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})+s_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})=(c_h^{2}+s_h^{2})\cosh\xi_{\mathrm{pot}}$, and the two cross terms give $4c_hs_hc_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}\cos\chi$. With $c_h^{2}+s_h^{2}=\cosh\theta_{\mathrm{rpd}}$ and $2c_hs_h=\sinh\theta_{\mathrm{rpd}}$, $2c_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}=\sinh\xi_{\mathrm{pot}}$, the total is $\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rpd}}\sinh\xi_{\mathrm{pot}}\cos\chi$. That is the time component of $u_{\imath}=(\cosh\theta_{\mathrm{rpd}},\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b})$ under a boost of rapidity $\xi_{\mathrm{pot}}$ about $\vec u_{\xi_{\mathrm{pot}}}$, multiplied by $\varrho^{2}$.
+Adding the $\cos^{2}\chi$ and $\sin^{2}\chi$ terms, the first and third pieces give $c_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})+s_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})=(c_h^{2}+s_h^{2})\cosh\xi_{\mathrm{pot}}$, and the two cross terms give $4c_hs_hc_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}\cos\chi$. With $c_h^{2}+s_h^{2}=\cosh\theta_{\mathrm{rap}}$ and $2c_hs_h=\sinh\theta_{\mathrm{rap}}$, $2c_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}=\sinh\xi_{\mathrm{pot}}$, the total is $\cosh\theta_{\mathrm{rap}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rap}}\sinh\xi_{\mathrm{pot}}\cos\chi$. That is the time component of $u_{\imath}=(\cosh\theta_{\mathrm{rap}},\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b})$ under a boost of rapidity $\xi_{\mathrm{pot}}$ about $\vec u_{\xi_{\mathrm{pot}}}$, multiplied by $\varrho^{2}$.
 
 ### The Scalar Part of the Current
 
 Claim. $\mathrm{S}(\tilde J_\Phi)=i\,\gamma\rho_{\mathrm{num}}=i\langle\tilde\Xi\rangle_{*}$.
 
-*Proof.* $\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rpd}}-i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, so $i\tilde U_{\Psi,\mathrm b}^{-2}=i\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, whose scalar part is $i\cosh\theta_{\mathrm{rpd}}$ and whose vector part is real. Multiplying by the central scalar $\rho_{\mathrm{num}}$ leaves the scalar part $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}$. By the polar ratio, $\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}=\langle\tilde\Xi\rangle_{*}$. The $i$ is the corpus's convention that the time coefficient of a four-vector is imaginary, as at $\tilde P_\Phi=iE\,e_t+\vec p_\Phi$; the real time component is therefore $j_0=\mathrm{Im}\,\mathrm{S}(\tilde J_\Phi)=\langle\tilde\Xi\rangle_{*}$.
+*Proof.* $\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rap}}-i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$, so $i\tilde U_{\Psi,\mathrm b}^{-2}=i\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$, whose scalar part is $i\cosh\theta_{\mathrm{rap}}$ and whose vector part is real. Multiplying by the central scalar $\rho_{\mathrm{num}}$ leaves the scalar part $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rap}}$. By the polar ratio, $\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rap}}=\langle\tilde\Xi\rangle_{*}$. The $i$ is the corpus's convention that the time coefficient of a four-vector is imaginary, as at $\tilde P_\Phi=iE\,e_t+\vec p_\Phi$; the real time component is therefore $j_0=\mathrm{Im}\,\mathrm{S}(\tilde J_\Phi)=\langle\tilde\Xi\rangle_{*}$.
 
 ### The Numerical Checks
 
@@ -425,14 +425,14 @@ All residuals are on the quantities named and were computed from the eight real 
 | check | statement | residual |
 | --- | --- | --- |
 | the Lagrange identity | $\langle\cdot\rangle_{*}^{2}-\lvert N\rvert^{2}-4A^{2}$ on $20000$ random elements | $5.7\times10^{-13}$ |
-| the polar ratio | $\langle\cdot\rangle_{*}/\lvert N\rvert$ against $\cosh\theta_{\mathrm{rpd}}$, three elements | $\lt 5\times10^{-8}$ |
+| the polar ratio | $\langle\cdot\rangle_{*}/\lvert N\rvert$ against $\cosh\theta_{\mathrm{rap}}$, three elements | $\lt 5\times10^{-8}$ |
 | the boost, collinear | $\varrho^{2}\cosh(\theta+\xi_{\mathrm{pot}})$, $\xi_{\mathrm{pot}}\in\{0,0.5493,1.2\}$ | $1.8\times10^{-15}$ |
 | the boost, perpendicular | $\varrho^{2}\cosh\theta\cosh\xi_{\mathrm{pot}}$, $\xi_{\mathrm{pot}}\in\{0.5493,1.2\}$ | $8.9\times10^{-16}$ |
 | the boost, five angles | $\chi\in\{0,30,60,90,180\}^{\cir}$, $\xi_{\mathrm{pot}}=0.7$ | $1.3\times10^{-15}$ |
 | the modulus under a boost | $\lvert N\rvert$ before and after | $2.2\times10^{-16}$ |
 | the current | $\mathrm{S}(\tilde J_\Phi)/(i)$ against $\langle\cdot\rangle_{*}$ | $4.4\times10^{-16}$ |
 
-The polar-ratio row's bound is looser than the others for a reason of method, not of accuracy. Every other comparison holds two quantities of the same kind; that row compares a number computed from the eight real coordinates with a number computed from the word's parameters, so the discrepancy includes the error of the parameter extraction ($\theta_{\mathrm{rpd}}$ recovered from the coefficients, then $\cosh$ taken) as well as the arithmetic. The identity itself is exact, and the exact statement is the appendix's; the row measures the transcription, and its bound is the extraction's.
+The polar-ratio row's bound is looser than the others for a reason of method, not of accuracy. Every other comparison holds two quantities of the same kind; that row compares a number computed from the eight real coordinates with a number computed from the word's parameters, so the discrepancy includes the error of the parameter extraction ($\theta_{\mathrm{rap}}$ recovered from the coefficients, then $\cosh$ taken) as well as the arithmetic. The identity itself is exact, and the exact statement is the appendix's; the row measures the transcription, and its bound is the extraction's.
 
 These are checks, not proofs. The proofs are the five claims above; the numbers confirm that the claims were transcribed correctly into the corpus's conventions, and nothing more.
 

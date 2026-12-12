@@ -189,9 +189,9 @@ $$
 The material part of the region is $\{\vec r\neq0,\ \lvert\vec r\rvert\neq\lvert q'_t\rvert\}$ in the coordinates $\tilde Q=iq'_te_t+\vec r$, and the spectrum is
 
 $$
-\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rpd}}},
+\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rap}}},
 \qquad
-\cosh\theta_{\mathrm{rpd}}=\frac{E}{m}.
+\cosh\theta_{\mathrm{rap}}=\frac{E}{m}.
 $$
 
 A boost preserves $N$ and moves $B^{2}$. Over nine rapidities the norm was preserved to $9\times10^{-16}$ while $B^{2}$ ran from $0.0022$ to $110.3$. At the single rapidity $\theta=\operatorname{artanh}(\lvert\vec p\rvert/E)$ the momentum vanishes and $B^{2}$ vanishes with it: the boost lands on the wall.
@@ -624,10 +624,10 @@ The region is not a causal class. It contains the timelike momenta $\lvert\vec p
 The two eigenvalues are the two light-cone frequencies of one momentum.
 
 $$
-\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rpd}}},
+\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rap}}},
 \qquad
-\cosh\theta_{\mathrm{rpd}}=\frac{E}{m},\qquad
-\sinh\theta_{\mathrm{rpd}}=\frac{\lvert\vec p\rvert}{m}.
+\cosh\theta_{\mathrm{rap}}=\frac{E}{m},\qquad
+\sinh\theta_{\mathrm{rap}}=\frac{\lvert\vec p\rvert}{m}.
 $$
 
 The four elementary readings of the pair are then
@@ -636,7 +636,7 @@ $$
 \eta_{+}+\eta_{-}=2iE,\qquad
 \eta_{+}-\eta_{-}=2i\lvert\vec p\rvert,\qquad
 \eta_{+}\eta_{-}=-m^{2},\qquad
-\frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rpd}}}.
+\frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rap}}}.
 $$
 
 The first two are the kinematics and the third is the invariant. The sum of the two frequencies is twice the energy, their difference is twice the momentum, and their product is minus the mass squared. The ratio is the square of the Doppler factor, which is why the pair is called the Doppler pair: the two eigenvalues are what one frequency becomes when it is read in the two null directions of the momentum.
@@ -970,7 +970,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 - The pair of nilpotents needs an auxiliary direction, because no rotation-natural rational formula exists; the pair is unique up to one complex rescaling.
 - Each minimal left ideal carries both eigenvalues under left multiplication; the value index is the right eigenvalue.
 - The region is inverse-closed and not product-closed: a product lands in the region or on the wall $B^{2}=0$, and squaring leaves the region exactly when $Q_t=0$.
-- On the material sector the spectrum is the Doppler pair $i\,m\,e^{\pm\theta_{\mathrm{rpd}}}$; sum, difference, product and ratio are energy, momentum, mass and rapidity.
+- On the material sector the spectrum is the Doppler pair $i\,m\,e^{\pm\theta_{\mathrm{rap}}}$; sum, difference, product and ratio are energy, momentum, mass and rapidity.
 - A boost preserves $N$ and moves $B^{2}$, and the single rapidity $\operatorname{artanh}(\lvert\vec p\rvert/E)$ lands the element on the wall: the rest frame is the vertex of the mass shell.
 - Two null momenta sum to a region element unless they are parallel, with invariant mass $m^{2}=2E_1E_2(1-\cos\theta)$; the mass belongs to the sum.
 - The region is the domain of the polar word, and its flow is unitary exactly on the material sector.
@@ -1002,7 +1002,7 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, the spinor spaces |
 | $\mathsf M_2^{Q}$ | the matrix of an element in the eigenbasis |
 | $\tilde P_\Phi=iEe_t+\vec p_\Phi$ | a material four-momentum |
-| $\theta_{\mathrm{rpd}}$ | the rapidity, $\cosh\theta_{\mathrm{rpd}}=E/(m)$ |
+| $\theta_{\mathrm{rap}}$ | the rapidity, $\cosh\theta_{\mathrm{rap}}=E/(m)$ |
 | $\theta_{\mathrm{rest}}$ | the rapidity that carries the momentum to rest |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$, $\varrho=\lvert N\rvert^{1/2}$ | the modulus of the polar word |
 | $\theta_{\mathrm{pha}}$ | the central phase of the polar word |

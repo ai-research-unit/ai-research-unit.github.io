@@ -603,7 +603,7 @@ $$
 | article | what it carries for the limit | worth |
 |---|---|---|
 | *The Fourier Transform and the Proca Equation in Biquaternionic Form* | the symbol $\sigma=(\nu^{2}-\nu_m^{2})\delta-\nu^{{\imath}}\nu_{{\jmath}}$, eigenvalues $\{\nu^{2}-\nu_m^{2},\nu^{2}-\nu_m^{2},\nu^{2}-\nu_m^{2},-\nu_m^{2}\}$, determinant $-\nu_m^{2}(\nu^{2}-\nu_m^{2})^{3}$; on shell rank one with a three-dimensional Lorenz kernel; the count $3-0=3$ against Maxwell's $3-1=2$ | the limit's ray content |
-| *The Proca Equation in Biquaternionic Polar Variables* | the two-branch word and its absence of a phase; the exact pair: a massive scale equation with a rapidity-gradient source, and $\partial_{\imath}(\varrho^{2}\partial_{\imath}\theta_{\mathrm{rpd}})=0$; the Lorenz condition as one divergence | the limit's obstruction |
+| *The Proca Equation in Biquaternionic Polar Variables* | the two-branch word and its absence of a phase; the exact pair: a massive scale equation with a rapidity-gradient source, and $\partial_{\imath}(\varrho^{2}\partial_{\imath}\theta_{\mathrm{rap}})=0$; the Lorenz condition as one divergence | the limit's obstruction |
 | *The Fourier Transform and the Proca Equation in Biquaternionic Polar Variables* | the symbol is even in the wave number, so it has no odd slot, so the chart has no guidance equation; the branch is not a spectral property | why the free limit cannot be written |
 | *The Lagrangian and the Proca Equation in Polar Variables* | the chart Lagrangian, the mass term's sign as the branch, the Hessian of rank three with the scalar potential as null direction, the Lorenz condition as the secondary constraint | the limit's constrained structure |
 | *The Lagrangian and the Proca Equation in Momentum Space* | the form at a mode; the longitudinal coefficient $\tfrac12(2\pi\nu_m)^{2}=2\pi^{2}\nu_m^{2}$ independent of momentum; the absent $\omega^{2}$ in the $A_0^{2}$ coefficient | the limit's constraint |
@@ -627,8 +627,8 @@ $$
 $$
 \tilde A_\Phi=
 \begin{cases}
-\varepsilon_{\mathrm{wrd}}\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}},\vec u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}<0,\\[2pt]
-\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}},\vec u), & \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}>0 .
+\varepsilon_{\mathrm{wrd}}\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}<0,\\[2pt]
+\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u), & \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}>0 .
 \end{cases}
 $$
 
@@ -691,7 +691,7 @@ so on the shell three amplitudes are annihilated and the fourth is multiplied by
 **Write the word with the phase, and count eight against eight.**
 
 $$
-\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\left(\theta_{\mathrm{rpd}},\vec u_{\mathrm b}\right)\tilde u_{\mathrm r}\left(\theta_{\mathrm{axr}},\vec u_{\mathrm r}\right) ,
+\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\left(\theta_{\mathrm{rap}},\vec u_{\mathrm b}\right)\tilde u_{\mathrm r}\left(\theta_{\mathrm{axr}},\vec u_{\mathrm r}\right) ,
 \qquad
 \langle\tilde A\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}} .
 $$

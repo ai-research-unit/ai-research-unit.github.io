@@ -18,10 +18,10 @@ turns into a theorem, and the continuous word does not carry it as data. The las
 
 ### The Map
 
-The map takes the eight parameters to the element. With $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, $\theta_{\mathrm{rpd}}\ge0$ with a unit axis $\vec u_{\mathrm b}$, and $\theta_{\mathrm{axr}}\in[0,2\pi]$ with a unit axis $\vec u_{\mathrm r}$,
+The map takes the eight parameters to the element. With $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, $\theta_{\mathrm{rap}}\ge0$ with a unit axis $\vec u_{\mathrm b}$, and $\theta_{\mathrm{axr}}\in[0,2\pi]$ with a unit axis $\vec u_{\mathrm r}$,
 
 $$
-(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})
+(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rap}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})
 \longmapsto
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}.
 $$
@@ -30,7 +30,7 @@ The count is $1+1+3+3=8$ against the eight real components of an element, so the
 
 ### The Fibres
 
-At $\theta_{\mathrm{rpd}}=0$ the boost axis is free, and the element does not see it. The boost is $\cosh 0\,e_t+i\sinh 0\,\vec u_{\mathrm b}=e_t$ for every $\vec u_{\mathrm b}$, so a whole circle of parameter choices returns one element. The velocity is $-1$ times the inverse square of that boost, which is the same for all of them, so the fluid does not see the free axis either.
+At $\theta_{\mathrm{rap}}=0$ the boost axis is free, and the element does not see it. The boost is $\cosh 0\,e_t+i\sinh 0\,\vec u_{\mathrm b}=e_t$ for every $\vec u_{\mathrm b}$, so a whole circle of parameter choices returns one element. The velocity is $-1$ times the inverse square of that boost, which is the same for all of them, so the fluid does not see the free axis either.
 
 At $\theta_{\mathrm{axr}}=0$ the rotor axis is free, and again the element does not see it. The rotor is $\cos 0\,e_t+\sin 0\,\vec u_{\mathrm r}=e_t$, and the spin direction is $\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}=\vec e_z$ for every axis. Checked on two axes: with $\vec u_{\mathrm r}=\vec e_x$ and with $\vec u_{\mathrm r}=\vec e_y$ the spin direction is $(0,0,1)$ in both cases, to every printed digit.
 
@@ -117,8 +117,8 @@ The other closures are conditions on the spin's transport. A condition of Frenke
 The sign $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is a function of four parameters and not an independent datum. Its display is
 
 $$
-\varepsilon=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}
--i\,\kappa\,\sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2},
+\varepsilon=\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}
+-i\,\kappa\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2},
 \qquad
 \kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r},
 $$
@@ -145,7 +145,7 @@ The second objection is that the corpus should have made the choice once and for
 
 ## What Is Established and What Is Interpretation
 
-Established. That the map from parameters to elements is injective on the stated ranges except at $\theta_{\mathrm{rpd}}=0$ and $\theta_{\mathrm{axr}}=0$, where a circle of parameter choices returns one element and the fluid variables are constant on the circle. That the ranges remove the identification $(\varrho,\theta_{\mathrm{pha}})\sim(-\varrho,\theta_{\mathrm{pha}}+\pi)$, checked to $3.55\times10^{-16}$. That the Gordon split is defined up to a total divergence. That the sign $\varepsilon$ is a function of four parameters.
+Established. That the map from parameters to elements is injective on the stated ranges except at $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{axr}}=0$, where a circle of parameter choices returns one element and the fluid variables are constant on the circle. That the ranges remove the identification $(\varrho,\theta_{\mathrm{pha}})\sim(-\varrho,\theta_{\mathrm{pha}}+\pi)$, checked to $3.55\times10^{-16}$. That the Gordon split is defined up to a total divergence. That the sign $\varepsilon$ is a function of four parameters.
 
 Interpretation. That the choice of density is a choice of fluid and not a renaming, since the two values $\rho_{\mathrm{num}}$ and $\gamma\rho_{\mathrm{num}}$ obey different equations. That the choice of subsidiary condition is a choice of spin fluid. That the sign's relocation into $\varepsilon$ is a consequence of the ranges rather than a convention. Each is argued here and none is proved.
 

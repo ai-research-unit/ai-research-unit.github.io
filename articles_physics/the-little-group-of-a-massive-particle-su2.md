@@ -147,17 +147,17 @@ $W$ depends on the choice of standard section $L_{\tilde P}$. Change the section
 
 ### The Two-Boost Case
 
-The standard case is a product of two boosts, of rapidities $\theta_{\mathrm{rpd},1}$ and $\theta_{\mathrm{rpd},2}$, whose directions make an angle $\theta$. The product is not a boost when $\theta\neq0$, and its little-group part is a rotation about the normal to the two directions. Its angle $\theta_{\mathrm{wgn}}$ is the Thomas–Wigner angle.
+The standard case is a product of two boosts, of rapidities $\theta_{\mathrm{rap},1}$ and $\theta_{\mathrm{rap},2}$, whose directions make an angle $\theta$. The product is not a boost when $\theta\neq0$, and its little-group part is a rotation about the normal to the two directions. Its angle $\theta_{\mathrm{wgn}}$ is the Thomas–Wigner angle.
 
 ### The Small-Rapidity Limit
 
-For equal small rapidities $\theta_{\mathrm{rpd}}$ and angle $\theta$ between the directions,
+For equal small rapidities $\theta_{\mathrm{rap}}$ and angle $\theta$ between the directions,
 
 $$
-\theta_{\mathrm{wgn}}\ \approx\ \tfrac12\,\theta_{\mathrm{rpd}}^{2}\sin\theta ,
+\theta_{\mathrm{wgn}}\ \approx\ \tfrac12\,\theta_{\mathrm{rap}}^{2}\sin\theta ,
 $$
 
-which is second order in the rapidity. The value is verified numerically: at $\theta_{\mathrm{rpd}}=0.05$ and $\theta=\pi/2$ the measured angle is $1.24948\times10^{-3}$ against $\theta_{\mathrm{rpd}}^{2}/2=1.25\times10^{-3}$, and the ratio tends to one as $\theta_{\mathrm{rpd}}\to0$.
+which is second order in the rapidity. The value is verified numerically: at $\theta_{\mathrm{rap}}=0.05$ and $\theta=\pi/2$ the measured angle is $1.24948\times10^{-3}$ against $\theta_{\mathrm{rap}}^{2}/2=1.25\times10^{-3}$, and the ratio tends to one as $\theta_{\mathrm{rap}}\to0$.
 
 ### Why Second Order
 

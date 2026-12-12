@@ -27,7 +27,7 @@ $$
 \tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\vec u\quad(\langle\tilde A_\Phi\rangle_\natural>0),
 $$
 
-with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rpd}}$ about the unit axis $\vec u_{\mathrm b}$. The branch followed here is the timelike one; the spacelike branch is named where it matters.
+with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rap}}$ about the unit axis $\vec u_{\mathrm b}$. The branch followed here is the timelike one; the spacelike branch is named where it matters.
 
 The letters. The measure is $\mathrm{d}^{4}r$, $\partial/\partial R_t=-i\,\partial/\partial r'_t$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=m$. The fluid's velocity is the unit four-vector $u_{\imath}$, the field is $A_{\imath}=\varrho u_{\imath}$, and the derivative of the direction is $\Omega_{\imath\jmath}=D_{\imath}u_{\jmath}-D_{\jmath}u_{\imath}$ with $D$ the projected gradient. The field strength splits algebraically,
 
@@ -118,7 +118,7 @@ The argument, in three steps.
 
 **What is not claimed.** The article does not redisplay the stress's computation; *The Lagrangian and the Spin-One Fluid* owns it and this article cites the result. What the article claims is the *reason*: the equation of state is barotropic because the mass term is algebraic, and it is stiff because the algebraic term is quadratic.
 
-The contrast with the scalar rung. There the mass term is $-\varrho^{2}\cosh\theta_{\mathrm{rpd}}\,4\pi^{2}\nu_m^{2}$, which is algebraic but carries the frame's rapidity. It is therefore not a function of the density alone, and the scalar fluid's equation of state is not barotropic in the same sense. The vector rung's chart has no rapidity in the density, because the field is the current and the density is its modulus. That is why the vector rung is the one with a clean barotropic equation of state.
+The contrast with the scalar rung. There the mass term is $-\varrho^{2}\cosh\theta_{\mathrm{rap}}\,4\pi^{2}\nu_m^{2}$, which is algebraic but carries the frame's rapidity. It is therefore not a function of the density alone, and the scalar fluid's equation of state is not barotropic in the same sense. The vector rung's chart has no rapidity in the density, because the field is the current and the density is its modulus. That is why the vector rung is the one with a clean barotropic equation of state.
 
 ## The Two Branches, the Charge and the Count
 
@@ -152,7 +152,7 @@ The Proca polar action varies into four equations, and the fluid's two are the d
 | --- | --- |
 | $\tilde A_\Phi$ | the field, an anti-Hermitian material element |
 | $\varrho>0$, $\varepsilon=\pm1$ | modulus and branch sign |
-| $\tilde U_{\Psi,\mathrm b}$ | boost of rapidity $\theta_{\mathrm{rpd}}$ about $\vec u_{\mathrm b}$ |
+| $\tilde U_{\Psi,\mathrm b}$ | boost of rapidity $\theta_{\mathrm{rap}}$ about $\vec u_{\mathrm b}$ |
 | $A_{\imath}=\varrho u_{\imath}$ | the field as density times unit flow |
 | $\Omega_{\imath\jmath}=D_{\imath}u_{\jmath}-D_{\jmath}u_{\imath}$ | derivative of the direction |
 | $F_{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u$ | the algebraic split of the field strength |

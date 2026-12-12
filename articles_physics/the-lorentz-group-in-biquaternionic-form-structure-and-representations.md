@@ -20,7 +20,7 @@ $$
 \mathbb{B}_{\Phi}=\{\tilde{Q}:\tilde{Q}^{*}=-\tilde{Q}\},\qquad
 \mathbb{B}_{\Psi}=\{\tilde{Q}:\tilde{Q}^{*}=\tilde{Q}\},
 $$
-and $\mathbb{B}_{H}$ is the real-quaternion subspace, the fixed-point set of complex conjugation. Throughout, $c$ denotes the speed of light in the medium, $c=1/\sqrt{\epsilon\mu}$, and $c_0$ the vacuum speed of light. The symbol $\vec v_b$ (or $\vec u_{\mathrm b}$) denotes a boost direction and $\theta_{\mathrm{rpd}}$ a rapidity.
+and $\mathbb{B}_{H}$ is the real-quaternion subspace, the fixed-point set of complex conjugation. Throughout, $c$ denotes the speed of light in the medium, $c=1/\sqrt{\epsilon\mu}$, and $c_0$ the vacuum speed of light. The symbol $\vec v_b$ (or $\vec u_{\mathrm b}$) denotes a boost direction and $\theta_{\mathrm{rap}}$ a rapidity.
 
 ## Rotors, Boosts, and Rotations
 
@@ -41,11 +41,11 @@ because the biquaternion norm is the determinant, $\langle\tilde{Q}\rangle_{\nat
 
 Two families of rotors have a direct geometric meaning.
 
-A **pure boost** along the unit direction $\vec u_{\mathrm b}\in\mathbb{B}_{H}$ (a pure real unit quaternion, $\vec u_{\mathrm b}^2=-e_t$) with **rapidity** $\theta_{\mathrm{rpd}}$ is
+A **pure boost** along the unit direction $\vec u_{\mathrm b}\in\mathbb{B}_{H}$ (a pure real unit quaternion, $\vec u_{\mathrm b}^2=-e_t$) with **rapidity** $\theta_{\mathrm{rap}}$ is
 $$
-\tilde U_{\Psi,\mathrm b}=\exp\!\left(\frac{\theta_{\mathrm{rpd}}}{2}\,i\vec u_{\mathrm b}\right)
-=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
-\qquad \tanh\theta_{\mathrm{rpd}}=v_b,
+\tilde U_{\Psi,\mathrm b}=\exp\!\left(\frac{\theta_{\mathrm{rap}}}{2}\,i\vec u_{\mathrm b}\right)
+=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
+\qquad \tanh\theta_{\mathrm{rap}}=v_b,
 $$
 where $v_b=|\vec v_b|$ is the speed of the boosted frame. It is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$, hence lies in $\mathbb{B}_{\Psi}$, and it has unit norm; with the positivity required by the complete polar decomposition it is the boost factor of a general rotor. A **pure spatial rotation** about $\vec u_{\mathrm r}\in\mathbb{B}_{H}$ by angle $\theta_{\mathrm{axr}}$ is
 $$
@@ -74,7 +74,7 @@ The identity is $e_t$, and the inverse is the quaternion conjugate,
 $$
 \tilde U_{\mathrm{lor}}{}^{-1}=\tilde U_{\mathrm{lor}}{}^{\natural},
 $$
-since $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=\tilde U_{\mathrm{lor}}{}^{\natural}\tilde U_{\mathrm{lor}}=\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=e_t$; the biquaternion norm of a biquaternion is central, so the two-sided inverse is the quaternion conjugate. For a boost this gives $\tilde U_{\Psi,\mathrm b}(\vec u_{\mathrm b},\theta_{\mathrm{rpd}})^{-1}=\tilde U_{\Psi,\mathrm b}(\vec u_{\mathrm b},-\theta_{\mathrm{rpd}})=\tilde U_{\Psi,\mathrm b}^{\natural}$, and for a rotation $\tilde u_{\mathrm r}(\vec u_{\mathrm r},\theta_{\mathrm{axr}})^{-1}=\tilde u_{\mathrm r}(\vec u_{\mathrm r},-\theta_{\mathrm{axr}})$.
+since $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=\tilde U_{\mathrm{lor}}{}^{\natural}\tilde U_{\mathrm{lor}}=\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=e_t$; the biquaternion norm of a biquaternion is central, so the two-sided inverse is the quaternion conjugate. For a boost this gives $\tilde U_{\Psi,\mathrm b}(\vec u_{\mathrm b},\theta_{\mathrm{rap}})^{-1}=\tilde U_{\Psi,\mathrm b}(\vec u_{\mathrm b},-\theta_{\mathrm{rap}})=\tilde U_{\Psi,\mathrm b}^{\natural}$, and for a rotation $\tilde u_{\mathrm r}(\vec u_{\mathrm r},\theta_{\mathrm{axr}})^{-1}=\tilde u_{\mathrm r}(\vec u_{\mathrm r},-\theta_{\mathrm{axr}})$.
 
 **Dimension and topology.** As a real Lie group, $SL(2,\mathbb{C})$ has real dimension $6$ (complex dimension $3$); its maximal compact subgroup is $SU(2)$, the rotation group. It is connected and simply connected. These facts belong to the companion articles on the exponential and on biquaternion topology; the relevant consequence is used below.
 
@@ -120,11 +120,11 @@ Physically the group of invertibles is the whole linear group of the framework: 
 
 The elementary reason that the boosts do not form a subgroup is visible in the product of two boost rotors. Let
 $$
-\tilde U_{\mathrm{lor},1}=\cosh\frac{\theta_{\mathrm{rpd},1}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},1}}{2}\vec u_x,
+\tilde U_{\mathrm{lor},1}=\cosh\frac{\theta_{\mathrm{rap},1}}{2}+i\sinh\frac{\theta_{\mathrm{rap},1}}{2}\vec u_x,
 \qquad
-\tilde U_{\mathrm{lor},2}=\cosh\frac{\theta_{\mathrm{rpd},2}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},2}}{2}\vec u_y,
+\tilde U_{\mathrm{lor},2}=\cosh\frac{\theta_{\mathrm{rap},2}}{2}+i\sinh\frac{\theta_{\mathrm{rap},2}}{2}\vec u_y,
 $$
-and write $c_i=\cosh(\theta_{\mathrm{rpd},i}/2)$, $s_i=\sinh(\theta_{\mathrm{rpd},i}/2)$. Using $\vec u_x\vec u_y=-\,\vec u_x\cdot\vec u_y+\vec u_x\times\vec u_y$ for pure real unit quaternions, the product is
+and write $c_i=\cosh(\theta_{\mathrm{rap},i}/2)$, $s_i=\sinh(\theta_{\mathrm{rap},i}/2)$. Using $\vec u_x\vec u_y=-\,\vec u_x\cdot\vec u_y+\vec u_x\times\vec u_y$ for pure real unit quaternions, the product is
 $$
 \tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}
 = \underbrace{\bigl(c_1c_2+s_1s_2\,\vec u_x\cdot\vec u_y\bigr)
@@ -149,9 +149,9 @@ $$
 The factor $\tilde U_{\Psi,\mathrm b}$ is a boost; the factor $\tilde u_{\mathrm r}$ is the **Thomas–Wigner rotation**. If $\theta_{\mathrm{axr}}\in[0,\pi]$ is the angle between the two boost directions, the rotation angle $\theta_{\mathrm{wgn}}$ is determined by
 $$
 \boxed{\ \tan\frac{\theta_{\mathrm{wgn}}}{2}
-=\frac{\sinh\frac{\theta_{\mathrm{rpd},1}}{2}\,\sinh\frac{\theta_{\mathrm{rpd},2}}{2}\,\sin\theta}
-{\cosh\frac{\theta_{\mathrm{rpd},1}}{2}\,\cosh\frac{\theta_{\mathrm{rpd},2}}{2}
-+\sinh\frac{\theta_{\mathrm{rpd},1}}{2}\,\sinh\frac{\theta_{\mathrm{rpd},2}}{2}\,\cos\theta}\ }
+=\frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\,\sinh\frac{\theta_{\mathrm{rap},2}}{2}\,\sin\theta}
+{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\,\cosh\frac{\theta_{\mathrm{rap},2}}{2}
++\sinh\frac{\theta_{\mathrm{rap},1}}{2}\,\sinh\frac{\theta_{\mathrm{rap},2}}{2}\,\cos\theta}\ }
 $$
 and the rotation axis is the line through $\vec u_x\times\vec u_y$. With the rotation rotor written as $\tilde u_{\mathrm r}=\cos(\theta_{\mathrm{wgn}}/2)+\sin(\theta_{\mathrm{wgn}}/2)\vec u_{\mathrm r}$, the axis for the product $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ in the order written is
 $$
@@ -159,23 +159,23 @@ $$
 $$
 reversing the order of the two boosts reverses the sense of the rotation, while leaving the angle $\theta_{\mathrm{wgn}}$ unchanged.
 
-The boost factor $\tilde U_{\Psi,\mathrm b}$ has rapidity $\theta_{\mathrm{rpd},\mathrm c}$ fixed by the usual composite-rapidity relation
+The boost factor $\tilde U_{\Psi,\mathrm b}$ has rapidity $\theta_{\mathrm{rap},\mathrm c}$ fixed by the usual composite-rapidity relation
 $$
-\cosh\theta_{\mathrm{rpd},\mathrm c}
-=\cosh\theta_{\mathrm{rpd},1}\cosh\theta_{\mathrm{rpd},2}+\sinh\theta_{\mathrm{rpd},1}\sinh\theta_{\mathrm{rpd},2}\cos\theta ,
+\cosh\theta_{\mathrm{rap},\mathrm c}
+=\cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}+\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2}\cos\theta ,
 $$
 that is, the rapidity of the relativistic composition of the two boost velocities. The rotation factor is the obstruction to the composed transformation being a pure boost.
 
 Several special cases are worth recording.
 
-- **Collinear boosts** ($\theta=0$ or $\theta=\pi$): $\sin\theta=0$, so $\theta_{\mathrm{wgn}}=0$ and the product is a pure boost. For $\theta=0$ the rapidities add, $\theta_{\mathrm{rpd},\mathrm c}=\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}$; for $\theta=\pi$ they subtract, $\theta_{\mathrm{rpd},\mathrm c}=|\theta_{\mathrm{rpd},1}-\theta_{\mathrm{rpd},2}|$. In both cases rapidities combine exactly as for collinear velocities.
-- **One trivial boost** ($\theta_{\mathrm{rpd},1}=0$ or $\theta_{\mathrm{rpd},2}=0$): $\theta_{\mathrm{wgn}}=0$, as it must be.
+- **Collinear boosts** ($\theta=0$ or $\theta=\pi$): $\sin\theta=0$, so $\theta_{\mathrm{wgn}}=0$ and the product is a pure boost. For $\theta=0$ the rapidities add, $\theta_{\mathrm{rap},\mathrm c}=\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}$; for $\theta=\pi$ they subtract, $\theta_{\mathrm{rap},\mathrm c}=|\theta_{\mathrm{rap},1}-\theta_{\mathrm{rap},2}|$. In both cases rapidities combine exactly as for collinear velocities.
+- **One trivial boost** ($\theta_{\mathrm{rap},1}=0$ or $\theta_{\mathrm{rap},2}=0$): $\theta_{\mathrm{wgn}}=0$, as it must be.
 - **Small velocities.** For $v_1,v_2\ll c$, expanding the formula gives
 $$
 \theta_{\mathrm{wgn}}\approx\frac{1}{2}\frac{|\vec v_1\times\vec v_2|}{c^2},
 $$
 the familiar leading Thomas-precession angle. For two boosts of $0.01\,c$ at right angles this gives $\theta_{\mathrm{wgn}}\approx5.0\times10^{-5}$.
-- **Large rapidities.** If $\theta_{\mathrm{rpd},1},\theta_{\mathrm{rpd},2}\to\infty$ at fixed $\theta\in(0,\pi)$, the formula gives $\tan(\theta_{\mathrm{wgn}}/2)\to\tan(\theta/2)$, hence $\theta_{\mathrm{wgn}}\to\theta$. The limiting Wigner angle is the angle between the two boost directions.
+- **Large rapidities.** If $\theta_{\mathrm{rap},1},\theta_{\mathrm{rap},2}\to\infty$ at fixed $\theta\in(0,\pi)$, the formula gives $\tan(\theta_{\mathrm{wgn}}/2)\to\tan(\theta/2)$, hence $\theta_{\mathrm{wgn}}\to\theta$. The limiting Wigner angle is the angle between the two boost directions.
 
 The composition law of a boost $\tilde U_{\Psi,\mathrm b}$ and a rotation $\tilde u_{\mathrm r}$ is immediate: $\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and $\tilde u_{\mathrm r}\tilde U_{\Psi,\mathrm b}$ are both unit-norm biquaternions and both correspond to general Lorentz transformations, but they are generally different elements of the group, differing by the rotation $\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}^{-1}\tilde u_{\mathrm r}\tilde U_{\Psi,\mathrm b}$; the non-commutativity of boosts and rotations is the group-level statement of the same non-closure.
 
@@ -428,10 +428,10 @@ The group of unit-norm biquaternions is $SL(2,\mathbb{C})$, the double cover of 
 Within the group, the rotations form the subgroup $SU(2)\subset\mathbb{B}_{H}$, while the boosts are the Hermitian unit-norm biquaternions $\mathcal{B}\subset\mathbb{B}_{\Psi}$. The boosts are closed under inverse but not under multiplication: the product of two boost rotors is Hermitian exactly when the boosts are collinear, and otherwise is a boost times a rotation. The rotation angle is the Thomas–Wigner angle,
 $$
 \tan\frac{\theta_{\mathrm{wgn}}}{2}
-=\frac{\sinh\frac{\theta_{\mathrm{rpd},1}}{2}\sinh\frac{\theta_{\mathrm{rpd},2}}{2}\sin\theta}
-{\cosh\frac{\theta_{\mathrm{rpd},1}}{2}\cosh\frac{\theta_{\mathrm{rpd},2}}{2}+\sinh\frac{\theta_{\mathrm{rpd},1}}{2}\sinh\frac{\theta_{\mathrm{rpd},2}}{2}\cos\theta},
+=\frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta}
+{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2}+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta},
 $$
-about the axis $-\vec u_x\times\vec u_y$; the boost factor has the composite rapidity $\cosh\theta_{\mathrm{rpd},\mathrm c}=\cosh\theta_{\mathrm{rpd},1}\cosh\theta_{\mathrm{rpd},2}+\sinh\theta_{\mathrm{rpd},1}\sinh\theta_{\mathrm{rpd},2}\cos\theta$. Every unit-norm biquaternion has a unique polar decomposition $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ into a boost and a rotation.
+about the axis $-\vec u_x\times\vec u_y$; the boost factor has the composite rapidity $\cosh\theta_{\mathrm{rap},\mathrm c}=\cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}+\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2}\cos\theta$. Every unit-norm biquaternion has a unique polar decomposition $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ into a boost and a rotation.
 
 The real Lie algebra is $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$, spanned by rotations $\vec e_{\imath}$ and boosts $B_{\mathrm{boost},k}=i\vec e_{\imath}$, with $[B_{\mathrm{boost},j},B_{\mathrm{boost},k}]=-2\varepsilon_{j\imath l}\vec e_l$; its complexification splits into two commuting $\mathrm{SU}(2)$'s, the self-dual and anti-self-dual halves. The finite-dimensional irreducibles are the $(m,n)$, $m,n\in\tfrac12\mathbb{Z}_{\geq0}$, of dimension $(2m+1)(2n+1)$; the biquaternion algebra carries $(\tfrac12,\tfrac12)$ under conjugation. Representations with $m+n\in\mathbb{Z}$ descend to $SO^+(1,3)$; those with $m+n\in\tfrac12+\mathbb{Z}$ are genuine spin representations of the double cover.
 
@@ -451,9 +451,9 @@ The group that carries the transformations is represented as follows. The group 
 | $\tilde U_{\mathrm{lor}}\in SL(2,\mathbb{C})$ | Unit-norm biquaternion (Lorentz rotor) |
 | $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation (four-vector action) |
 | $\mathrm{Ad}:SL(2,\mathbb{C})\to SO^+(1,3)$ | Two-to-one covering homomorphism, kernel $\{\pm e_t\}$ |
-| $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost rotor (Hermitian positive, in $\mathbb{B}_{\Psi}$) |
+| $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor (Hermitian positive, in $\mathbb{B}_{\Psi}$) |
 | $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | Rotation rotor (unit real quaternion, in $SU(2)$) |
-| $\theta_{\mathrm{rpd}}$ | Rapidity, $\tanh\theta_{\mathrm{rpd}}=v_b$ |
+| $\theta_{\mathrm{rap}}$ | Rapidity, $\tanh\theta_{\mathrm{rap}}=v_b$ |
 | $\theta_{\mathrm{wgn}}$ | Thomas–Wigner rotation angle |
 | $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | Cartan (polar) decomposition: boost times rotation |
 | $\vec e_{\imath}$, $B_{\mathrm{boost},k}=i\vec e_{\imath}$ | Rotation and boost generators |

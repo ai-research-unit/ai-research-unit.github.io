@@ -47,7 +47,7 @@ $$
 -M^{2}=-m_1^{2}-m_2^{2}+2\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle,\qquad\text{i.e.}\qquad M^{2}=m_1^{2}+m_2^{2}-2\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle,
 $$
 
-and in components $M^{2}=(E_1+E_2)^{2}-(\vec p_1+\vec p_2)^{2}$, the standard invariant mass of a two-body system. "Invariant" means $\langle\tilde{P}_\Phi\rangle_{\natural}$ is unchanged by rotor conjugation; $M$ is also called the *centre-of-momentum energy*. Two structural facts follow: the total four-momentum of two future-directed timelike four-momenta is again future-directed timelike, because the future cone is convex; and $M\ge m_1+m_2$, with equality if and only if $\vec v_1=\vec v_2$ — both following from $\cosh\theta_{\mathrm{rpd},\mathrm{rel}}\ge1$.
+and in components $M^{2}=(E_1+E_2)^{2}-(\vec p_1+\vec p_2)^{2}$, the standard invariant mass of a two-body system. "Invariant" means $\langle\tilde{P}_\Phi\rangle_{\natural}$ is unchanged by rotor conjugation; $M$ is also called the *centre-of-momentum energy*. Two structural facts follow: the total four-momentum of two future-directed timelike four-momenta is again future-directed timelike, because the future cone is convex; and $M\ge m_1+m_2$, with equality if and only if $\vec v_1=\vec v_2$ — both following from $\cosh\theta_{\mathrm{rap},\mathrm{rel}}\ge1$.
 
 ### 3. Conservation is one equation for one element
 
@@ -73,7 +73,7 @@ $$
 \tilde U_{\mathrm{CM}}=\sqrt{-\frac{i}{M}\,\tilde{P}_\Phi^{\natural}},\qquad \tilde U_{\mathrm{CM}}\tilde U_{\mathrm{CM}}^{\natural}=e_t,
 $$
 
-with rapidity $\cosh\theta_{\mathrm{rpd}}=E_{\mathrm{tot}}/(M)$, $\sinh\theta_{\mathrm{rpd}}\vec u=\vec P_{\mathrm{tot}}/(M)$, hence velocity $\vec V_{\mathrm{CM}}=\vec P_{\mathrm{tot}}/E_{\mathrm{tot}}$, the branch $\mathrm{Sc}(\tilde U_{\mathrm{CM}})>0$ being the physical one; the frame is unique up to spatial rotations, which leave $iM\,e_t$ unchanged.
+with rapidity $\cosh\theta_{\mathrm{rap}}=E_{\mathrm{tot}}/(M)$, $\sinh\theta_{\mathrm{rap}}\vec u=\vec P_{\mathrm{tot}}/(M)$, hence velocity $\vec V_{\mathrm{CM}}=\vec P_{\mathrm{tot}}/E_{\mathrm{tot}}$, the branch $\mathrm{Sc}(\tilde U_{\mathrm{CM}})>0$ being the physical one; the frame is unique up to spatial rotations, which leave $iM\,e_t$ unchanged.
 
 In that frame the two four-momenta are $iE_1^{*}\,e_t+\vec p^{*}$ and $iE_2^{*}\,e_t-\vec p^{*}$ with $\vec p^{*}=\vec p_1^{*}=-\vec p_2^{*}$; summing gives $E_1^{*}+E_2^{*}=M$, and the two shell relations $E_a^{*2}=m_a^{2}+p^{*2}$ (with $p^{*2}=\vec p^{*}\cdot\vec p^{*}$) give, after subtracting and eliminating $p^{*}$,
 
@@ -87,7 +87,7 @@ $$
 p^{*}=\frac{1}{2M}\sqrt{\bigl[M^{2}-(m_1+m_2)^{2}\bigr]\bigl[M^{2}-(m_1-m_2)^{2}\bigr]} .
 $$
 
-The radicand is non-negative when $M\ge m_1+m_2$: a pair with relative motion has at least the rest energy of its constituents. At $M=m_1+m_2$ the momentum vanishes and the bodies are at relative rest; the speeds are $v_a^{*}=p^{*}/E_a^{*}$, so $\tanh(\theta_{\mathrm{rpd}})^{*}_a=p^{*}/E_a^{*}$ for the individual COM rapidities.
+The radicand is non-negative when $M\ge m_1+m_2$: a pair with relative motion has at least the rest energy of its constituents. At $M=m_1+m_2$ the momentum vanishes and the bodies are at relative rest; the speeds are $v_a^{*}=p^{*}/E_a^{*}$, so $\tanh(\theta_{\mathrm{rap}})^{*}_a=p^{*}/E_a^{*}$ for the individual COM rapidities.
 
 ### 5. The relative rapidity is the invariant of the pair
 
@@ -103,21 +103,21 @@ $$
 \gamma_{\mathrm{rel}}=-\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle=\gamma_1\gamma_2\Bigl(1-\vec v_1\cdot\vec v_2\Bigr)\ge1,
 $$
 
-equal to $1$ exactly when $\vec v_1=\vec v_2$. With the *relative rapidity* defined by $\cosh\theta_{\mathrm{rpd},\mathrm{rel}}=\gamma_{\mathrm{rel}}$, the relative speed is $v_{\mathrm{rel}}=\tanh\theta_{\mathrm{rpd},\mathrm{rel}}$, and in an arbitrary frame
+equal to $1$ exactly when $\vec v_1=\vec v_2$. With the *relative rapidity* defined by $\cosh\theta_{\mathrm{rap},\mathrm{rel}}=\gamma_{\mathrm{rel}}$, the relative speed is $v_{\mathrm{rel}}=\tanh\theta_{\mathrm{rap},\mathrm{rel}}$, and in an arbitrary frame
 
 $$
 v_{\mathrm{rel}}=\frac{\sqrt{\lvert\vec v_1-\vec v_2\rvert^{2}-1\lvert\vec v_1\times\vec v_2\rvert^{2}}}{1-\vec v_1\cdot\vec v_2},
 $$
 
-which reduces to the Galilean $\lvert\vec v_2-\vec v_1\rvert$ when both speeds are small. The rapidities compose additively along the common axis, $\theta_{\mathrm{rpd},\mathrm{rel}}=(\theta_{\mathrm{rpd}})^{*}_1+(\theta_{\mathrm{rpd}})^{*}_2$ with $\tanh(\theta_{\mathrm{rpd}})^{*}_a=p^{*}/E_a^{*}$: the relative rapidity is the sum of the two COM rapidities.
+which reduces to the Galilean $\lvert\vec v_2-\vec v_1\rvert$ when both speeds are small. The rapidities compose additively along the common axis, $\theta_{\mathrm{rap},\mathrm{rel}}=(\theta_{\mathrm{rap}})^{*}_1+(\theta_{\mathrm{rap}})^{*}_2$ with $\tanh(\theta_{\mathrm{rap}})^{*}_a=p^{*}/E_a^{*}$: the relative rapidity is the sum of the two COM rapidities.
 
 Combining the mass-shell relations with the polarisation identity gives the central relation of two-body kinematics:
 
 $$
-M^{2}=m_1^{2}+m_2^{2}+2m_1m_2\cosh\theta_{\mathrm{rpd},\mathrm{rel}} .
+M^{2}=m_1^{2}+m_2^{2}+2m_1m_2\cosh\theta_{\mathrm{rap},\mathrm{rel}} .
 $$
 
-It exhibits three contributions to the pair's rest energy — the two rest energies and the relative kinetic energy, the latter encoded in $\cosh\theta_{\mathrm{rpd},\mathrm{rel}}$ — and since $\cosh\ge1$ it gives $M^{2}\ge(m_1+m_2)^{2}$, hence $M\ge m_1+m_2$ with equality if and only if the relative rapidity vanishes. Two special cases: at relative rest $\theta_{\mathrm{rpd},\mathrm{rel}}=0$ and the masses add; and for a fixed target ($\vec v_2=0$, $\vec v_1=\vec v$), $\gamma_{\mathrm{rel}}=\gamma_1$ and $M^{2}=m_1^{2}+m_2^{2}+2m_2E_1$ with $E_1=\gamma_1m_1$, the standard fixed-target invariant mass, expressed through the pairing as $\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle=-E_1m_2$.
+It exhibits three contributions to the pair's rest energy — the two rest energies and the relative kinetic energy, the latter encoded in $\cosh\theta_{\mathrm{rap},\mathrm{rel}}$ — and since $\cosh\ge1$ it gives $M^{2}\ge(m_1+m_2)^{2}$, hence $M\ge m_1+m_2$ with equality if and only if the relative rapidity vanishes. Two special cases: at relative rest $\theta_{\mathrm{rap},\mathrm{rel}}=0$ and the masses add; and for a fixed target ($\vec v_2=0$, $\vec v_1=\vec v$), $\gamma_{\mathrm{rel}}=\gamma_1$ and $M^{2}=m_1^{2}+m_2^{2}+2m_2E_1$ with $E_1=\gamma_1m_1$, the standard fixed-target invariant mass, expressed through the pairing as $\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle=-E_1m_2$.
 
 ### 6. The decay configuration, and the lab frame
 
@@ -136,10 +136,10 @@ The decay is kinematically allowed if and only if $M\ge m_1+m_2$: at $M=m_1+m_2$
 For a parent moving in the laboratory with velocity $\vec V$, the daughter four-momenta follow from their rest-frame values by $\tilde{P}_{\Phi,a}=\tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\mathrm{CM}}\tilde U_{\Psi,\mathrm b}^{*}$, where $\tilde U_{\Psi,\mathrm b}$ is the *inverse* of the rotor carrying the lab to the parent rest frame — the quaternion conjugate of $\tilde U_{\mathrm{CM}}$ —
 
 $$
-\tilde U_{\Psi,\mathrm b}=\tilde U_{\mathrm{CM}}^{\natural}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}-i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V,\qquad \tanh\theta_{\mathrm{rpd}}=V,
+\tilde U_{\Psi,\mathrm b}=\tilde U_{\mathrm{CM}}^{\natural}=\cosh\frac{\theta_{\mathrm{rap}}}{2}-i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_V,\qquad \tanh\theta_{\mathrm{rap}}=V,
 $$
 
-the sign of the vector part being opposite to the lab-to-rest rotor and holding the direction alone; a pure boost rotor is Hermitian, so $\tilde U_{\Psi,\mathrm b}\tilde{P}\tilde U_{\Psi,\mathrm b}^{*}$ and $\tilde U_{\Psi,\mathrm b}^{*}\tilde{P}\tilde U_{\Psi,\mathrm b}$ are the same expression, and the quaternion conjugate is not the Hermitian conjugate for a boost. In components this is the standard transformation, $E_a=\gamma(E_a^{*}+\vec V\cdot\vec p_a^{*})$ with $\gamma=\cosh\theta_{\mathrm{rpd}}$, so with $\cos\theta_a^{*}$ the angle between $\vec V$ and $\vec p_a^{*}$,
+the sign of the vector part being opposite to the lab-to-rest rotor and holding the direction alone; a pure boost rotor is Hermitian, so $\tilde U_{\Psi,\mathrm b}\tilde{P}\tilde U_{\Psi,\mathrm b}^{*}$ and $\tilde U_{\Psi,\mathrm b}^{*}\tilde{P}\tilde U_{\Psi,\mathrm b}$ are the same expression, and the quaternion conjugate is not the Hermitian conjugate for a boost. In components this is the standard transformation, $E_a=\gamma(E_a^{*}+\vec V\cdot\vec p_a^{*})$ with $\gamma=\cosh\theta_{\mathrm{rap}}$, so with $\cos\theta_a^{*}$ the angle between $\vec V$ and $\vec p_a^{*}$,
 
 $$
 E_a=\gamma E_a^{*}\Bigl(1+Vv_a^{*}\cos\theta_a^{*}\Bigr),
@@ -163,7 +163,7 @@ $$
 
 That single degree of freedom is the kinematic content of "the two-body problem reduces to an effective one-body problem": the total COM motion is free, only the relative motion carries dynamical information. In the non-relativistic limit the dispersion relation is that of a particle of *reduced mass* $\mu=m_1m_2/(m_1+m_2)$, since expanding the square roots gives $M=(m_1+m_2)+p^{*2}/(2\mu)+O(p^{*4})$. The exact *dynamical* reduction of two interacting relativistic bodies is more delicate: the interaction and a synchronisation convention between the worldlines must be specified, and different conventions give inequivalent effective equations; the kinematic reduction is independent of such choices.
 
-The non-relativistic limit checks against Newtonian mechanics: expanding $\cosh\theta_{\mathrm{rpd},\mathrm{rel}}=1+(\theta_{\mathrm{rpd}})_{\mathrm{rel}}^{2}/2+O((\theta_{\mathrm{rpd}})_{\mathrm{rel}}^{4})$ with $\theta_{\mathrm{rpd},\mathrm{rel}}\approx v_{\mathrm{rel}}$, $M=(m_1+m_2)+\frac12\mu v_{\mathrm{rel}}^{2}+O(v_{\mathrm{rel}}^{4})$; the COM velocity becomes $\vec V_{\mathrm{CM}}\approx(m_1\vec v_1+m_2\vec v_2)/(m_1+m_2)$ with $\vec v_1^{*}\approx-m_2\vec v_{\mathrm{rel}}/(m_1+m_2)$, $\vec v_2^{*}\approx m_1\vec v_{\mathrm{rel}}/(m_1+m_2)$ and total kinetic energy $\frac12\mu v_{\mathrm{rel}}^{2}$; the COM momentum is $p^{*}\approx\mu v_{\mathrm{rel}}$ with individual kinetic energies $(E_1^{*}-m_1)\approx\frac{m_2}{m_1+m_2}\frac12\mu v_{\mathrm{rel}}^{2}$ and $(E_2^{*}-m_2)\approx\frac{m_1}{m_1+m_2}\frac12\mu v_{\mathrm{rel}}^{2}$; and for a decay with $M=m_1+m_2+Q$, $Q\ll(m_1+m_2)$, the released energy splits as $E_1^{*}-m_1\approx\frac{m_2}{m_1+m_2}Q$ and $E_2^{*}-m_2\approx\frac{m_1}{m_1+m_2}Q$, the light daughter carrying the larger share. Every Newtonian two-body result is recovered.
+The non-relativistic limit checks against Newtonian mechanics: expanding $\cosh\theta_{\mathrm{rap},\mathrm{rel}}=1+(\theta_{\mathrm{rap}})_{\mathrm{rel}}^{2}/2+O((\theta_{\mathrm{rap}})_{\mathrm{rel}}^{4})$ with $\theta_{\mathrm{rap},\mathrm{rel}}\approx v_{\mathrm{rel}}$, $M=(m_1+m_2)+\frac12\mu v_{\mathrm{rel}}^{2}+O(v_{\mathrm{rel}}^{4})$; the COM velocity becomes $\vec V_{\mathrm{CM}}\approx(m_1\vec v_1+m_2\vec v_2)/(m_1+m_2)$ with $\vec v_1^{*}\approx-m_2\vec v_{\mathrm{rel}}/(m_1+m_2)$, $\vec v_2^{*}\approx m_1\vec v_{\mathrm{rel}}/(m_1+m_2)$ and total kinetic energy $\frac12\mu v_{\mathrm{rel}}^{2}$; the COM momentum is $p^{*}\approx\mu v_{\mathrm{rel}}$ with individual kinetic energies $(E_1^{*}-m_1)\approx\frac{m_2}{m_1+m_2}\frac12\mu v_{\mathrm{rel}}^{2}$ and $(E_2^{*}-m_2)\approx\frac{m_1}{m_1+m_2}\frac12\mu v_{\mathrm{rel}}^{2}$; and for a decay with $M=m_1+m_2+Q$, $Q\ll(m_1+m_2)$, the released energy splits as $E_1^{*}-m_1\approx\frac{m_2}{m_1+m_2}Q$ and $E_2^{*}-m_2\approx\frac{m_1}{m_1+m_2}Q$, the light daughter carrying the larger share. Every Newtonian two-body result is recovered.
 
 ### 8. The Breit equation is where the dynamics begins
 
@@ -183,7 +183,7 @@ Three properties matter: it is the dynamical counterpart of the kinematics above
 1. The two four-momenta are elements of $\mathbb{B}_{\Phi}$ whose sum is again in $\mathbb{B}_{\Phi}$, with total energy and momentum as scalar and vector parts, while the norm is multiplicative but not additive.
 2. The polarisation identity supplies the mixed term, and the pair's invariant mass is the norm of the sum, $M^{2}=m_1^{2}+m_2^{2}-2\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle$, bounded below by $m_1+m_2$ with equality only at relative rest.
 3. Conservation is the single equation $\tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}=\text{constant}$, and the COM frame is reached by $\tilde U_{\mathrm{CM}}=\sqrt{-i\tilde{P}_\Phi^{\natural}/(M)}$, which gives $E_1^{*}$, $E_2^{*}$ and $p^{*}$ fixed by the masses.
-4. The relative rapidity, read from $-\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$, gives the central relation $M^{2}=m_1^{2}+m_2^{2}+2m_1m_2\cosh\theta_{\mathrm{rpd},\mathrm{rel}}$ and the exact one-body dispersion relation $M=\sqrt{m_1^{2}+p^{*2}}+\sqrt{m_2^{2}+p^{*2}}$, whose non-relativistic limit is the reduced-mass kinetic energy.
+4. The relative rapidity, read from $-\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$, gives the central relation $M^{2}=m_1^{2}+m_2^{2}+2m_1m_2\cosh\theta_{\mathrm{rap},\mathrm{rel}}$ and the exact one-body dispersion relation $M=\sqrt{m_1^{2}+p^{*2}}+\sqrt{m_2^{2}+p^{*2}}$, whose non-relativistic limit is the reduced-mass kinetic energy.
 5. Decay is the case of a total four-momentum $iM\,e_t$, and the dynamics of interacting spin-$\tfrac12$ pairs begins with the Breit equation, whose instantaneous synchronisation is the standard choice of the convention the article leaves open.
 
 ## One-Sentence Version
@@ -194,4 +194,4 @@ Two relativistic bodies need only addition, the norm and rotor conjugation: the 
 
 - The conventions paragraph, the six open questions, the detailed Breit-operator display, the full component form of the lab boost, and the Summary of Notation and Further Reading.
 
-Kept: both four-momenta with $\gamma_a$, both mass-shell relations, both four-velocities; the pairing definition with its component form, properties, inertia $(3,1)$, momentum and velocity values and conjugation invariance; the total four-momentum and the non-additivity with the $\overline{\tilde Q_2\tilde Q_1^{\natural}}$ step and the polarisation identity; the invariant mass in all three forms and the two structural facts with the $\cosh\ge1$ origin; conservation as one equation, the four-force form, the covariance argument, the common-coordinate-time remark and the external-force caveat; the COM frame definition, the star convention, $iM\,e_t$ with the branch, $\tilde U_{\mathrm{CM}}$ with its norm and rapidity relations, the $\vec V_{\mathrm{CM}}$ formula and the rotation freedom; $E_1^{*}$, $E_2^{*}$, $p^{*}$ with the radicand condition, the $M=m_1+m_2$ case and $v_a^{*}$; the relative four-velocity with $\tilde U_1$, $\gamma_{\mathrm{rel}}$ in both forms, the $\ge1$ and equality cases, $\cosh\theta_{\mathrm{rpd},\mathrm{rel}}$, $\tanh$, the cross-product formula, the Galilean limit, the rapidity sum; the central relation with its three contributions and the subadditivity bound, the relative-rest and fixed-target cases with $\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle=-E_1m_2$; the decay configuration with the table, the threshold, $Q$, the $m_2/m_1$ split, the lab boost with $\tilde U_{\Psi,\mathrm b}$, the Hermitian remark and both energy bounds; the exact dispersion relation and its inversion, the reduced mass with $O(p^{*4})$, the dynamical-reduction caveat; every non-relativistic limit result including the $H_0$–$H_6$ list and $H_1$; the Breit equation's content, its three properties, its two-fold approximation and the Bethe–Salpeter remark; and all four disclaimers.
+Kept: both four-momenta with $\gamma_a$, both mass-shell relations, both four-velocities; the pairing definition with its component form, properties, inertia $(3,1)$, momentum and velocity values and conjugation invariance; the total four-momentum and the non-additivity with the $\overline{\tilde Q_2\tilde Q_1^{\natural}}$ step and the polarisation identity; the invariant mass in all three forms and the two structural facts with the $\cosh\ge1$ origin; conservation as one equation, the four-force form, the covariance argument, the common-coordinate-time remark and the external-force caveat; the COM frame definition, the star convention, $iM\,e_t$ with the branch, $\tilde U_{\mathrm{CM}}$ with its norm and rapidity relations, the $\vec V_{\mathrm{CM}}$ formula and the rotation freedom; $E_1^{*}$, $E_2^{*}$, $p^{*}$ with the radicand condition, the $M=m_1+m_2$ case and $v_a^{*}$; the relative four-velocity with $\tilde U_1$, $\gamma_{\mathrm{rel}}$ in both forms, the $\ge1$ and equality cases, $\cosh\theta_{\mathrm{rap},\mathrm{rel}}$, $\tanh$, the cross-product formula, the Galilean limit, the rapidity sum; the central relation with its three contributions and the subadditivity bound, the relative-rest and fixed-target cases with $\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle=-E_1m_2$; the decay configuration with the table, the threshold, $Q$, the $m_2/m_1$ split, the lab boost with $\tilde U_{\Psi,\mathrm b}$, the Hermitian remark and both energy bounds; the exact dispersion relation and its inversion, the reduced mass with $O(p^{*4})$, the dynamical-reduction caveat; every non-relativistic limit result including the $H_0$–$H_6$ list and $H_1$; the Breit equation's content, its three properties, its two-fold approximation and the Bethe–Salpeter remark; and all four disclaimers.

@@ -710,7 +710,7 @@ $$
 and their ratio is
 
 $$
-\frac{E-\lvert\vec p\rvert}{E+\lvert\vec p\rvert}=e^{-2\theta_{\mathrm{rpd}}}.
+\frac{E-\lvert\vec p\rvert}{E+\lvert\vec p\rvert}=e^{-2\theta_{\mathrm{rap}}}.
 $$
 
 At $\vec p=0$ the ratio is one and the two moduli coincide at $m$; at $\lvert\vec p\rvert=E$ it is zero and the smaller one is gone. The rank drop is the limit of a ratio that the boost sets, not a separate condition.

@@ -19,9 +19,9 @@ The findings are stated in advance.
 
 The notation is that of the foundational articles: $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, quaternion units $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$ and $\vec e_x\vec e_y = \vec e_z$, central scalar $i$, reduction $2\,\mathrm{Sc}(\tilde{Q}) = 2\,\mathrm{Sc}(\tilde{Q})$, biquaternion norm $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$, Hermitian sector $\mathbb{B}_{\Psi}$, anti-Hermitian sector $\mathbb{B}_{\Phi}$, and the matrix model $\mathsf M_2$ with $\vec e_{\imath}\mapsto-i\sigma_{\imath}$, $i\mapsto iI_2$. The boost rotor is
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b} = \exp((\theta_{\mathrm{rpd}}/2)\,i\vec u_{\mathrm b}), \qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1 ,
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b} = \exp((\theta_{\mathrm{rap}}/2)\,i\vec u_{\mathrm b}), \qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1 ,
 $$
-with $\theta_{\mathrm{rpd}}$ the rapidity and $\vec u_{\mathrm b}$ the boost direction; the four-velocity of a particle boosted from rest is $\tilde{V}_{\Phi} = ic\,\tilde U_{\Psi,\mathrm b}^{-1}\tilde U_{\Psi,\mathrm b}^{-1{}^{*}}$. The Wigner rotation is $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b},\tilde{V}_{\Phi}) = \tilde U_{\tilde{V}_{\Phi,2}}\tilde U_{\Psi,\mathrm b}\tilde U_{\tilde{V}_{\Phi}}^{-1}\in SU(2)$ with $\tilde{V}_{\Phi,2} = \tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}$.
+with $\theta_{\mathrm{rap}}$ the rapidity and $\vec u_{\mathrm b}$ the boost direction; the four-velocity of a particle boosted from rest is $\tilde{V}_{\Phi} = ic\,\tilde U_{\Psi,\mathrm b}^{-1}\tilde U_{\Psi,\mathrm b}^{-1{}^{*}}$. The Wigner rotation is $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b},\tilde{V}_{\Phi}) = \tilde U_{\tilde{V}_{\Phi,2}}\tilde U_{\Psi,\mathrm b}\tilde U_{\tilde{V}_{\Phi}}^{-1}\in SU(2)$ with $\tilde{V}_{\Phi,2} = \tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}$.
 
 The companion articles supply the pieces:
 - Companion article *The Relativistic Qubit in Biquaternionic Form*, for the little group, the Wigner rotation, and the two actions of the unit-norm group.
@@ -43,8 +43,8 @@ $$
 $$
 The first bracket closes the rotation subalgebra, the second says that the boosts form a representation of the rotations, and the third — the decisive one — says that the **boosts do not close**: the commutator of two boosts is a rotation. This is the algebraic origin of everything that follows. A boost is the exponential of the pure element $\tfrac12 i\vec u_{\mathrm b}$ along its unit direction,
 $$
-\tilde U_{\Psi,\mathrm b} = \exp\!\bigl(\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}\cdot i\mathbf{e}/2\bigr)
-= \cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b} ,
+\tilde U_{\Psi,\mathrm b} = \exp\!\bigl(\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}\cdot i\mathbf{e}/2\bigr)
+= \cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b} ,
 $$
 which is Hermitian because $(\tfrac12 i\vec u_{\mathrm b})^2=+\tfrac14 e_t$, so the exponential is the hyperbolic sum written, not a phase. The set of pure boosts is therefore the exponential of a three-dimensional real subspace of Hermitian generators, and it is a symmetric space rather than a group: the product of two boosts is a boost times a rotation, by the third bracket. The correction is the BCH defect of the four-factor word, computed in *The Exponential Word and Its Boundary*: the formal exponents do not add, and the difference is the rotation.
 
@@ -62,7 +62,7 @@ $$
 $$
 which preserves the biquaternion norm because $\langle\tilde U_{\Psi,\mathrm b}\tilde{Q}\tilde U_{\Psi,\mathrm b}^{*}\rangle_{\natural} = \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}\langle\tilde{Q}\rangle_{\natural}\langle\tilde U_{\Psi,\mathrm b}^{*}\rangle_{\natural} = \langle\tilde{Q}\rangle_{\natural}$: the interval, the mass shell, and the light cone are all invariant. On the informational sector it acts on the spinor by left multiplication, and that action is not $*$-unitary: $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b} = e_t$ fails for a boost, so the spinor norm is scaled,
 $$
-\langle\tilde U_{\Psi,\mathrm b}\zeta|\tilde U_{\Psi,\mathrm b}\zeta\rangle = \langle\zeta|\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}|\zeta\rangle = \langle\zeta|\zeta\rangle + i\sinh\theta_{\mathrm{rpd}}\,\langle\zeta|\vec u_{\mathrm b}|\zeta\rangle .
+\langle\tilde U_{\Psi,\mathrm b}\zeta|\tilde U_{\Psi,\mathrm b}\zeta\rangle = \langle\zeta|\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}|\zeta\rangle = \langle\zeta|\zeta\rangle + i\sinh\theta_{\mathrm{rap}}\,\langle\zeta|\vec u_{\mathrm b}|\zeta\rangle .
 $$
 A boost therefore has a norm-preserving action on four-vectors and a non-trivial, non-$*$-unitary action on spinors. The physically $*$-unitary spin operation is neither of these; it is the little-group part extracted below.
 
@@ -102,38 +102,38 @@ a rotation about the axis normal to the plane of the two boost directions, by an
 Each boost is a Hamilton word of a degenerate kind. On the Hermitian axis $\vec U=i\vec u_{\mathrm b}$, which satisfies $\vec U^{2}=e_t$, the rotor is
 
 $$
-\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})=\exp\!\Big(\frac{\theta_{\mathrm{rpd}}}{2}i\vec u_{\mathrm b}\Big)
+\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=\exp\!\Big(\frac{\theta_{\mathrm{rap}}}{2}i\vec u_{\mathrm b}\Big)
 =\varrho\,e^{i\theta_{\mathrm{pha}}}\,e^{\vec U\Theta},
 \qquad
-\varrho\,e^{i\theta_{\mathrm{pha}}}=e_t,\quad \Theta=\frac{\theta_{\mathrm{rpd}}}{2}\in\mathbb{R},
+\varrho\,e^{i\theta_{\mathrm{pha}}}=e_t,\quad \Theta=\frac{\theta_{\mathrm{rap}}}{2}\in\mathbb{R},
 $$
 
-and on the real axis $\vec u_{\mathrm b}$ the same element reads $\Theta=i\theta_{\mathrm{rpd}}/2$. The angle is real on the Hermitian axis and imaginary on the real one; the element is the same, and the pair $(\vec U,\Theta)$ is not. The invariant content is the exponent $i\theta_{\mathrm{rpd}}\vec u_{\mathrm b}/2$.
+and on the real axis $\vec u_{\mathrm b}$ the same element reads $\Theta=i\theta_{\mathrm{rap}}/2$. The angle is real on the Hermitian axis and imaginary on the real one; the element is the same, and the pair $(\vec U,\Theta)$ is not. The invariant content is the exponent $i\theta_{\mathrm{rap}}\vec u_{\mathrm b}/2$.
 The last expression is the reason the word *amplitude* needs care here. On the Hermitian axis $\vec U^{2}=+e_t$, so
 
 $$
-\exp\Big(\frac{\theta_{\mathrm{rpd}}}{2}i\vec u_{\mathrm b}\Big)=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec U,
+\exp\Big(\frac{\theta_{\mathrm{rap}}}{2}i\vec u_{\mathrm b}\Big)=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec U,
 $$
 
-a real scalar part that grows with $\theta_{\mathrm{rpd}}$ and a real bivector part. The scalar part is not one, so the factor is not a phase of unit modulus; calling it $\varrho\,e^{i\theta_{\mathrm{pha}}} e^{\vec U\Theta}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}=e_t$ names the scale of the axis and hides the growth in the scalar coordinate, which is $\cosh(\theta_{\mathrm{rpd}}/2)$.
+a real scalar part that grows with $\theta_{\mathrm{rap}}$ and a real bivector part. The scalar part is not one, so the factor is not a phase of unit modulus; calling it $\varrho\,e^{i\theta_{\mathrm{pha}}} e^{\vec U\Theta}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}=e_t$ names the scale of the axis and hides the growth in the scalar coordinate, which is $\cosh(\theta_{\mathrm{rap}}/2)$.
 
-**The defect.** The product of two boosts is not the exponential of the sum of their exponents, and the first correction is a compact rotation. With $\tilde{H}_{\Psi,k}=\frac{\theta_{\mathrm{rpd},k}}{2}i\vec u_{\imath}$,
+**The defect.** The product of two boosts is not the exponential of the sum of their exponents, and the first correction is a compact rotation. With $\tilde{H}_{\Psi,k}=\frac{\theta_{\mathrm{rap},k}}{2}i\vec u_{\imath}$,
 
 $$
 \operatorname{Log}\bigl(\exp\tilde{H}_{\Psi,2}\exp\tilde{H}_{\Psi,1}\bigr)
 =\tilde{H}_{\Psi,2}+\tilde{H}_{\Psi,1}+\frac12[\tilde{H}_{\Psi,2},\tilde{H}_{\Psi,1}]+\cdots,
 \qquad
 \frac12[\tilde{H}_{\Psi,2},\tilde{H}_{\Psi,1}]
-=\frac{\theta_{\mathrm{rpd},1}\theta_{\mathrm{rpd},2}}{4}\,\vec u_1\times\vec u_2 .
+=\frac{\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}}{4}\,\vec u_1\times\vec u_2 .
 $$
 
 The commutator is a real pure quaternion, hence a rotation generator, and its magnitude is the half-angle of the leading Wigner rotation. The leading angle is therefore
 
 $$
-\theta_{\mathrm{wgn}}\simeq\frac{\theta_{\mathrm{rpd},1}\theta_{\mathrm{rpd},2}}{2}\sin\xi_{\mathrm{pot}},
+\theta_{\mathrm{wgn}}\simeq\frac{\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}}{2}\sin\xi_{\mathrm{pot}},
 $$
 
-where $\xi_{\mathrm{pot}}$ is the angle between the two boost directions. For small rapidities this is the $\theta_{\mathrm{wgn}}\approx\frac12\theta_{\mathrm{rpd}}\xi\sin\xi_{\mathrm{pot}}$ recorded in the summary, and for right angles and $\theta_{\mathrm{rpd},1}=1,\theta_{\mathrm{rpd},2}=0.5$ it gives $14.32^\circ$ against the exact $12.9146^\circ$. The ratio is $0.90$ at these rapidities and $0.99996$ at $(0.02,0.01)$: the defect is the first term of a series, not the exact angle.
+where $\xi_{\mathrm{pot}}$ is the angle between the two boost directions. For small rapidities this is the $\theta_{\mathrm{wgn}}\approx\frac12\theta_{\mathrm{rap}}\xi\sin\xi_{\mathrm{pot}}$ recorded in the summary, and for right angles and $\theta_{\mathrm{rap},1}=1,\theta_{\mathrm{rap},2}=0.5$ it gives $14.32^\circ$ against the exact $12.9146^\circ$. The ratio is $0.90$ at these rapidities and $0.99996$ at $(0.02,0.01)$: the defect is the first term of a series, not the exact angle.
 
 **The exact factor.** The Cartan decomposition of the product is the exact statement,
 
@@ -194,13 +194,13 @@ then the spin operation would be momentum-independent, the cocycle would be a ho
 
 ### The information imprinted on a single spin
 
-The information content of a boost, in its narrowest sense, is the rotation it imprints on a spin, and the amount is governed by the Wigner angle. For a boost of rapidity $\theta_{\mathrm{rpd}}$ and a particle of rapidity $\xi = \mathrm{atanh}(v)$ at angle $\theta$ to the boost axis, the angle vanishes at $\theta = 0,\pi$ and is largest for transverse momentum, and for $\theta = \pi/2$ it is given exactly by
+The information content of a boost, in its narrowest sense, is the rotation it imprints on a spin, and the amount is governed by the Wigner angle. For a boost of rapidity $\theta_{\mathrm{rap}}$ and a particle of rapidity $\xi = \mathrm{atanh}(v)$ at angle $\theta$ to the boost axis, the angle vanishes at $\theta = 0,\pi$ and is largest for transverse momentum, and for $\theta = \pi/2$ it is given exactly by
 $$
-\boxed{\ \tan\theta_{\mathrm{wgn}} = \frac{\sinh\theta_{\mathrm{rpd}}\,\sinh\xi}{\cosh\theta_{\mathrm{rpd}} + \cosh\xi} .\ }
+\boxed{\ \tan\theta_{\mathrm{wgn}} = \frac{\sinh\theta_{\mathrm{rap}}\,\sinh\xi}{\cosh\theta_{\mathrm{rap}} + \cosh\xi} .\ }
 $$
 For a particle of speed $0.5$ this gives the following values, with the dephasing factor $\cos\theta_{\mathrm{wgn}}$ and the entropy $h((1+\cos\theta_{\mathrm{wgn}})/2)$ that the boost imprints on a transverse spin:
 
-| $\theta_{\mathrm{rpd}}$ | $\theta_{\mathrm{wgn}}$ | $\cos\theta_{\mathrm{wgn}}$ | $h\!\left(\frac{1+\cos\theta_{\mathrm{wgn}}}{2}\right)$ |
+| $\theta_{\mathrm{rap}}$ | $\theta_{\mathrm{wgn}}$ | $\cos\theta_{\mathrm{wgn}}$ | $h\!\left(\frac{1+\cos\theta_{\mathrm{wgn}}}{2}\right)$ |
 |---:|---:|---:|---:|
 | $0.25$ | $3.81681^\circ$ | $0.997782$ | $0.012486$ |
 | $0.50$ | $7.50939^\circ$ | $0.991423$ | $0.039902$ |
@@ -209,9 +209,9 @@ For a particle of speed $0.5$ this gives the following values, with the dephasin
 | $2.00$ | $23.06780^\circ$ | $0.920042$ | $0.242196$ |
 | $3.00$ | $27.26584^\circ$ | $0.888891$ | $0.309540$ |
 
-The rotation angle grows with the rapidity and saturates at a finite value; the dephasing factor falls and the entropy rises. The asymptotics are worth recording: for large $\theta_{\mathrm{rpd}}$ and fixed $\xi$, $\tan\theta_{\mathrm{wgn}}\to\sinh\xi$, so the angle saturates at $\arctan(\sinh\xi)$ — the same finite angle for every transverse spin of the particle, in agreement with the velocity-addition limit — and the dephasing factor saturates at $\cos(\arctan(\sinh\xi)) = 1/\cosh\xi = \sqrt{1-v^{2}}$. Only in the ultrarelativistic limit $\xi\to\infty$ does this reach zero and the entropy approach one bit; for $v = 0.5$ the saturating angle is $30^\circ$, the dephasing factor $0.8660$, and the entropy $0.3546$. For small rapidities the angle is $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rpd}}\xi\sin\theta$, so the information a slow boost imprints on a spin is second order in the velocities.
+The rotation angle grows with the rapidity and saturates at a finite value; the dephasing factor falls and the entropy rises. The asymptotics are worth recording: for large $\theta_{\mathrm{rap}}$ and fixed $\xi$, $\tan\theta_{\mathrm{wgn}}\to\sinh\xi$, so the angle saturates at $\arctan(\sinh\xi)$ — the same finite angle for every transverse spin of the particle, in agreement with the velocity-addition limit — and the dephasing factor saturates at $\cos(\arctan(\sinh\xi)) = 1/\cosh\xi = \sqrt{1-v^{2}}$. Only in the ultrarelativistic limit $\xi\to\infty$ does this reach zero and the entropy approach one bit; for $v = 0.5$ the saturating angle is $30^\circ$, the dephasing factor $0.8660$, and the entropy $0.3546$. For small rapidities the angle is $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rap}}\xi\sin\theta$, so the information a slow boost imprints on a spin is second order in the velocities.
 
-**The parameters of a boost and of its rotation.** A boost has three parameters — a direction and a rapidity — while, once the momentum is fixed, its Wigner rotation has its axis determined by the two directions: the axis is perpendicular to both, so the whole rotation is summarised by the single angle $\theta_{\mathrm{wgn}}(\theta_{\mathrm{rpd}},\theta)$. The map from boosts to rotations is therefore not injective, and a spin measurement cannot recover the boost completely: a boost and its rotation share the transverse plane, the rapidity is encoded only through the angle, and many boosts share a Wigner angle. A spin collinear with the boost conveys no information about the boost at all, up to phase.
+**The parameters of a boost and of its rotation.** A boost has three parameters — a direction and a rapidity — while, once the momentum is fixed, its Wigner rotation has its axis determined by the two directions: the axis is perpendicular to both, so the whole rotation is summarised by the single angle $\theta_{\mathrm{wgn}}(\theta_{\mathrm{rap}},\theta)$. The map from boosts to rotations is therefore not injective, and a spin measurement cannot recover the boost completely: a boost and its rotation share the transverse plane, the rapidity is encoded only through the angle, and many boosts share a Wigner angle. A spin collinear with the boost conveys no information about the boost at all, up to phase.
 
 **How well can a boost be read from a spin?** The transverse spin states produced by two different boosts are the dephased states with Bloch vectors of length $\cos\theta_{\mathrm{wgn},1}$ and $\cos\theta_{\mathrm{wgn},2}$ along the Wigner axis, and for qubits the trace distance between two such states is one half the Euclidean distance of their Bloch vectors,
 $$
@@ -288,7 +288,7 @@ Three algebraic facts about a boost are therefore three faces of one statement. 
 
 ## Summary
 
-A boost is the Hermitian unit-norm biquaternion $\tilde U_{\Psi,\mathrm b} = \cosh(\theta_{\mathrm{rpd}}/2)e_t + i\sinh(\theta_{\mathrm{rpd}}/2)\vec u_{\mathrm b}$. It acts on four-vectors by congruence, preserving the biquaternion norm, and on spinors by a non-$*$-unitary left multiplication. Its product with another boost is not a boost: the Cartan decomposition writes
+A boost is the Hermitian unit-norm biquaternion $\tilde U_{\Psi,\mathrm b} = \cosh(\theta_{\mathrm{rap}}/2)e_t + i\sinh(\theta_{\mathrm{rap}}/2)\vec u_{\mathrm b}$. It acts on four-vectors by congruence, preserving the biquaternion norm, and on spinors by a non-$*$-unitary left multiplication. Its product with another boost is not a boost: the Cartan decomposition writes
 $$
 \tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1} = \tilde U_{\Psi,\mathrm b}\,\tilde U_{\mathrm{Wig}}, \qquad \tilde U_{\mathrm{Wig}}\in SU(2),
 $$
@@ -299,7 +299,7 @@ $$
 $$
 obeying the cocycle condition $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi}) = \tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2},\tilde U_{\Psi,\mathrm b,1}\tilde{V}_{\Phi})\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi})$. For a boost along $x$ of rapidity $1$ followed by one along $y$ of rapidity $0.5$, the rotation is $0.99366\,e_t+0.11246\,\vec e_z$, an angle of $12.9146^\circ$ about $\vec u_z$.
 
-Operationally the boost is a **controlled rotation**: on a momentum superposition it acts as $\sum_{\imath}\lvert p_{i,2}\rangle\langle p_i\rvert\otimes\tilde U_{\mathrm{Wig},i}$, with the momentum as control and the branch-dependent Wigner rotation as the operation on the target. The factorisation into a momentum operation times a spin operation is forbidden by the bracket $[\tfrac12 i\vec e_j,\tfrac12 i\vec e_{\imath}] = -\epsilon_{j\imath l}\tfrac12\vec e_l$, and the Wigner rotation is the obstruction. The angle is zero for collinear boosts and exact for transverse ones, $\tan\theta_{\mathrm{wgn}} = \sinh\theta_{\mathrm{rpd}}\sinh\xi/(\cosh\theta_{\mathrm{rpd}}+\cosh\xi)$; it grows with the rapidity towards $\arctan(\sinh\xi)$, so the entropy imprinted on a transverse spin, $h((1+\cos\theta_{\mathrm{wgn}})/2)$, approaches $h((1+1/\cosh\xi)/2)$ and reaches one bit only in the ultrarelativistic limit, while for small rapidities $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rpd}}\xi\sin\theta$. The information a boost carries is the pair (angle, axis) of its Wigner rotation, and a spin collinear with the boost carries none of it.
+Operationally the boost is a **controlled rotation**: on a momentum superposition it acts as $\sum_{\imath}\lvert p_{i,2}\rangle\langle p_i\rvert\otimes\tilde U_{\mathrm{Wig},i}$, with the momentum as control and the branch-dependent Wigner rotation as the operation on the target. The factorisation into a momentum operation times a spin operation is forbidden by the bracket $[\tfrac12 i\vec e_j,\tfrac12 i\vec e_{\imath}] = -\epsilon_{j\imath l}\tfrac12\vec e_l$, and the Wigner rotation is the obstruction. The angle is zero for collinear boosts and exact for transverse ones, $\tan\theta_{\mathrm{wgn}} = \sinh\theta_{\mathrm{rap}}\sinh\xi/(\cosh\theta_{\mathrm{rap}}+\cosh\xi)$; it grows with the rapidity towards $\arctan(\sinh\xi)$, so the entropy imprinted on a transverse spin, $h((1+\cos\theta_{\mathrm{wgn}})/2)$, approaches $h((1+1/\cosh\xi)/2)$ and reaches one bit only in the ultrarelativistic limit, while for small rapidities $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rap}}\xi\sin\theta$. The information a boost carries is the pair (angle, axis) of its Wigner rotation, and a spin collinear with the boost carries none of it.
 
 Because the boost parameter space is curved, a closed path of boosts that returns the four-velocity to its starting value returns the spin only up to a rotation. For the loop $0\to\vec v_1\to\vec v_2\to0$ with a boost along $x$ of rapidity $a$ and one along $y$ of rapidity $b$, the holonomy is a rotation about $\vec u_z$ by $6.86557^\circ$, $12.91464^\circ$, $24.10915^\circ$, and $32.71532^\circ$ for $(a,b) = (0.5,0.5)$, $(1,0.5)$, $(1,1)$, $(1.5,1)$. This is the Thomas–Wigner holonomy, and its rate form is Thomas precession; it is the information a path of boosts carries beyond the information in its endpoints.
 
@@ -307,9 +307,9 @@ Because the boost parameter space is curved, a closed path of boosts that return
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost rotor, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1$, Hermitian |
+| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2}e_t + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1$, Hermitian |
 | $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | General Lorentz rotor; its boost factor is $\tilde U_{\Psi,\mathrm b}$ and its rotation factor is the Wigner rotation $\tilde u_{\mathrm r}=\tilde U_{\mathrm{Wig}}$ |
-| $\theta_{\mathrm{rpd}}$ | Rapidity |
+| $\theta_{\mathrm{rap}}$ | Rapidity |
 | $\vec u_{\mathrm b}$ | Boost direction |
 | $\xi = \mathrm{atanh}(v)$ | Particle rapidity |
 | $\tfrac12 i\vec e_{\imath}\in\mathbb{B}_{\Psi}^{0}$ | Boost generators (pure elements, informational) |
@@ -318,11 +318,11 @@ Because the boost parameter space is curved, a closed path of boosts that return
 | $SL(2,\mathbb{C}) = SU(2)\cdot\exp(p)$ | Cartan decomposition |
 | $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b},\tilde{V}_{\Phi})$ | Wigner rotation, $\in SU(2)$ |
 | $\theta_{\mathrm{wgn}}$, $\vec u_{\mathrm r}$ | Wigner angle and axis, $\vec u_{\mathrm r}\perp\vec u_{\mathrm b},\vec u_p$ |
-| $\varrho\,e^{i\theta_{\mathrm{pha}}}=e_t$, $\vec U=i\vec u_{\mathrm b}$, $\Theta=\theta_{\mathrm{rpd}}/2$ | Hamilton data of a boost on the Hermitian axis |
-| $\frac12[\tilde{H}_{\Psi,2},\tilde{H}_{\Psi,1}]=\frac{\theta_{\mathrm{rpd},1}\theta_{\mathrm{rpd},2}}{4}\vec u_1\times\vec u_2$ | First BCH defect of two boosts; the leading Wigner rotation generator |
+| $\varrho\,e^{i\theta_{\mathrm{pha}}}=e_t$, $\vec U=i\vec u_{\mathrm b}$, $\Theta=\theta_{\mathrm{rap}}/2$ | Hamilton data of a boost on the Hermitian axis |
+| $\frac12[\tilde{H}_{\Psi,2},\tilde{H}_{\Psi,1}]=\frac{\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}}{4}\vec u_1\times\vec u_2$ | First BCH defect of two boosts; the leading Wigner rotation generator |
 | $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi}) = \tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,2},\tilde U_{\Psi,\mathrm b,1}\tilde{V}_{\Phi})\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b,1},\tilde{V}_{\Phi})$ | Cocycle condition |
 | $\sum_{\imath}\lvert p_{i,2}\rangle\langle p_i\rvert\otimes\tilde U_{\mathrm{Wig},i}$ | Boost as a controlled rotation |
-| $\tan\theta_{\mathrm{wgn}} = \sinh\theta_{\mathrm{rpd}}\sinh\xi/(\cosh\theta_{\mathrm{rpd}}+\cosh\xi)$ | Exact angle at $\theta = \pi/2$ |
+| $\tan\theta_{\mathrm{wgn}} = \sinh\theta_{\mathrm{rap}}\sinh\xi/(\cosh\theta_{\mathrm{rap}}+\cosh\xi)$ | Exact angle at $\theta = \pi/2$ |
 | $h\!\left(\frac{1+\cos\theta_{\mathrm{wgn}}}{2}\right)$ | Spin entropy imprinted on a transverse spin |
 | $\tilde{P}_{\Phi} = \tilde U_{\vec v_2}\tilde U_{\Psi,\mathrm b,y}(b)\tilde U_{\Psi,\mathrm b,x}(a)$ | Holonomy of a closed velocity loop |
 | $d\vec\Omega_{\mathrm{T}}/dr'_t = -\frac{\gamma-1}{v^2}\vec v\times d\vec v/dr'_t$, $\vec\omega_{\mathrm{T}}=d\vec\Omega_{\mathrm{T}}/dr'_t$ | Thomas precession, as a twist and as a rate |

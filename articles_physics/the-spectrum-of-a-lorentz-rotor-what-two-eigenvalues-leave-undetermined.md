@@ -38,7 +38,7 @@ For the two families the spectrum is even smaller:
 
 | element | eigenvalues | spectral parameters |
 |---|---|---|
-| boost of rapidity $\theta_{\mathrm{rpd}}$ | $e^{\pm\theta_{\mathrm{rpd}}/2}$, real positive | the modulus only, $\log\varrho\,e^{i\theta_{\mathrm{pha}}}=\theta_{\mathrm{rpd}}/2$ |
+| boost of rapidity $\theta_{\mathrm{rap}}$ | $e^{\pm\theta_{\mathrm{rap}}/2}$, real positive | the modulus only, $\log\varrho\,e^{i\theta_{\mathrm{pha}}}=\theta_{\mathrm{rap}}/2$ |
 | rotation of angle $\theta_{\mathrm{axr}}$ | $e^{\pm i\theta_{\mathrm{axr}}/2}$, on the unit circle | the phase only, $\theta_{\mathrm{pha}}=\theta_{\mathrm{axr}}/2$ |
 | general | $\mu$, $\mu^{-1}$ | both |
 
@@ -105,11 +105,11 @@ Because it tells a reader where to look for the missing information. For a boost
 
 ### The Counterexample
 
-Take any rapidity $\theta_{\mathrm{rpd}}>0$ and any two distinct unit vectors $\vec u\neq\vec u'$. Then
+Take any rapidity $\theta_{\mathrm{rap}}>0$ and any two distinct unit vectors $\vec u\neq\vec u'$. Then
 
 $$
-\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u\Bigr),\qquad
-\tilde U'=\exp\Bigl(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u'\Bigr)
+\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u\Bigr),\qquad
+\tilde U'=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u'\Bigr)
 $$
 
 have the same spectrum and are different elements. They are conjugate to one another by a rotation, so the whole family is one conjugacy class, and the conjugating element is precisely the frame change that the spectrum does not record. The family is two-dimensional.
@@ -152,10 +152,10 @@ With the spectrum and the projectors fixed there is still the order (which eigen
 
 ### The Family
 
-Fix a spectrum, i.e. fix the rapidity $\theta_{\mathrm{rpd}}$ of a boost or the rotation angle $\theta_{\mathrm{axr}}$ of a rotation. The frames with that spectrum are
+Fix a spectrum, i.e. fix the rapidity $\theta_{\mathrm{rap}}$ of a boost or the rotation angle $\theta_{\mathrm{axr}}$ of a rotation. The frames with that spectrum are
 
 $$
-\{\tilde U(\vec n,\theta_{\mathrm{rpd}}):\ \lvert\vec n\rvert=1\}\times\mathbb{Z}_{2}
+\{\tilde U(\vec n,\theta_{\mathrm{rap}}):\ \lvert\vec n\rvert=1\}\times\mathbb{Z}_{2}
 $$
 
 for the boost case: every axis, in both sheets. The family is two-dimensional and connected apart from the sheet label, and it is one equivalence class of the relation "has the same spectrum".
@@ -164,7 +164,7 @@ for the boost case: every axis, in both sheets. The family is two-dimensional an
 
 | | frame | spectrum | class |
 |---|---|---|---|
-| boost | $\vec n\in S^{2}$, $\theta_{\mathrm{rpd}}\in\mathbb{R}$ | one real number | $S^{2}\times\mathbb{Z}_{2}$ |
+| boost | $\vec n\in S^{2}$, $\theta_{\mathrm{rap}}\in\mathbb{R}$ | one real number | $S^{2}\times\mathbb{Z}_{2}$ |
 | rotation | $\vec n\in S^{2}$, $\theta_{\mathrm{axr}}\in(-\pi,\pi]$ | one real modulus | $S^{2}\times\mathbb{Z}_{2}$ |
 
 So the spectrum discards two of the three continuous parameters and one of the two discrete ones. That is the quantitative form of the loss the title names: no amount of care with the spectrum recovers it.
@@ -180,7 +180,7 @@ $$
 whose word has
 
 $$
-\theta_{\mathrm{rpd}}=1.762747,\quad \vec u_{\mathrm b}=\vec e_x,\quad
+\theta_{\mathrm{rap}}=1.762747,\quad \vec u_{\mathrm b}=\vec e_x,\quad
 \theta_{\mathrm{axr}}=\tfrac{\pi}{2},\quad \vec u_{\mathrm r}=\tfrac{\vec e_x+\vec e_y}{\sqrt2},\quad c=\tfrac{1}{\sqrt2}.
 $$
 
@@ -207,14 +207,14 @@ so $1.466$ and $1.350$ — not the true $1.763$ and $1.571$. The gap is not a ro
 The reason is visible in the scalar part. For a word whose axes make an angle $\gamma$,
 
 $$
-Q_t=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}\cos\tfrac{\theta_{\mathrm{axr}}}{2}
--i\,\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,c,
+Q_t=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\cos\tfrac{\theta_{\mathrm{axr}}}{2}
+-i\,\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,c,
 \qquad c=\cos\gamma ,
 $$
 
-and the two angles do not fix $Q_t$ unless $c$ is known. For the element above, $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}=\sqrt2$ and $\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}=1$, so the real part is $\sqrt2\cdot\tfrac{1}{\sqrt2}=1$ and the imaginary part is $\tfrac{1}{\sqrt2}\cdot\tfrac{1}{\sqrt2}=\tfrac12$, giving $Q_t=1-\tfrac{i}{2}$ as computed. A reader who uses the parallel-axis formula $\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}$ gets the real part $1$ and misses the imaginary part entirely, hence a real spectrum where the element has a complex one.
+and the two angles do not fix $Q_t$ unless $c$ is known. For the element above, $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}=\sqrt2$ and $\sinh\tfrac{\theta_{\mathrm{rap}}}{2}=1$, so the real part is $\sqrt2\cdot\tfrac{1}{\sqrt2}=1$ and the imaginary part is $\tfrac{1}{\sqrt2}\cdot\tfrac{1}{\sqrt2}=\tfrac12$, giving $Q_t=1-\tfrac{i}{2}$ as computed. A reader who uses the parallel-axis formula $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}$ gets the real part $1$ and misses the imaginary part entirely, hence a real spectrum where the element has a complex one.
 
-So the two named angles are not functions of the spectrum. The spectrum carries $(\log\varrho\,e^{i\theta_{\mathrm{pha}}},\theta_{\mathrm{pha}})$; the frame carries $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\vec u_{\mathrm b},\vec u_{\mathrm r})$ up to the sheet. The direction between the axes is the datum that the spectrum does not carry, and the worked element is the smallest case in which its absence is visible.
+So the two named angles are not functions of the spectrum. The spectrum carries $(\log\varrho\,e^{i\theta_{\mathrm{pha}}},\theta_{\mathrm{pha}})$; the frame carries $(\theta_{\mathrm{rap}},\theta_{\mathrm{axr}},\vec u_{\mathrm b},\vec u_{\mathrm r})$ up to the sheet. The direction between the axes is the datum that the spectrum does not carry, and the worked element is the smallest case in which its absence is visible.
 
 ### The One-Parameter Family About the Boost Axis
 
@@ -232,10 +232,10 @@ For the worked element, with $\vec u_{\mathrm b}=\vec e_x$, the eigenvalues are 
 
 ### The Verification
 
-Take $\theta_{\mathrm{rpd}}=0.8$ and the two axes $\vec e_x$ and $\vec e_y$. The two frames' eigenvalues are both
+Take $\theta_{\mathrm{rap}}=0.8$ and the two axes $\vec e_x$ and $\vec e_y$. The two frames' eigenvalues are both
 
 $$
-e^{\theta_{\mathrm{rpd}}/2}=1.491825,\qquad e^{-\theta_{\mathrm{rpd}}/2}=0.670320,
+e^{\theta_{\mathrm{rap}}/2}=1.491825,\qquad e^{-\theta_{\mathrm{rap}}/2}=0.670320,
 $$
 
 to six places, so the spectra are equal. The matrices differ, and the difference has norm $0.821505$ — not a small discrepancy but a difference of the same order as the elements themselves.
@@ -254,9 +254,9 @@ The question "does the spectrum determine the frame" is answered by the dimensio
 
 ### The Order
 
-The two eigenvalues are $\mu$ and $\mu^{-1}$ and the two projectors are $\Pi_+$ and $\Pi_-$; nothing in the spectrum says which goes with which. Exchanging them replaces $\mu$ by $\mu^{-1}$, that is, reverses the sign of the parameter. So the order is the choice of sign of the rapidity or of the angle, and the block fixes it by requiring $\theta_{\mathrm{rpd}}\ge0$.
+The two eigenvalues are $\mu$ and $\mu^{-1}$ and the two projectors are $\Pi_+$ and $\Pi_-$; nothing in the spectrum says which goes with which. Exchanging them replaces $\mu$ by $\mu^{-1}$, that is, reverses the sign of the parameter. So the order is the choice of sign of the rapidity or of the angle, and the block fixes it by requiring $\theta_{\mathrm{rap}}\ge0$.
 
-For a boost this is not a symmetry of the parametrisation but a convention: the boost along $\vec u$ with rapidity $\theta_{\mathrm{rpd}}$ equals the boost along $-\vec u$ with rapidity $-\theta_{\mathrm{rpd}}$, and the spectrum is the same for both.
+For a boost this is not a symmetry of the parametrisation but a convention: the boost along $\vec u$ with rapidity $\theta_{\mathrm{rap}}$ equals the boost along $-\vec u$ with rapidity $-\theta_{\mathrm{rap}}$, and the spectrum is the same for both.
 
 ### The Sheet
 
@@ -280,7 +280,7 @@ $$
 K_z=\tfrac12 i\vec e_z,\qquad \mathsf{M}_2(K_z)=\tfrac12\sigma_z,
 $$
 
-and the boost of rapidity $\theta_{\mathrm{rpd}}$ is $\exp(\theta_{\mathrm{rpd}}K_z)$. The two eigenspinors of $\mathsf{M}_2(K_z)$ have eigenvalues $\pm\tfrac12$.
+and the boost of rapidity $\theta_{\mathrm{rap}}$ is $\exp(\theta_{\mathrm{rap}}K_z)$. The two eigenspinors of $\mathsf{M}_2(K_z)$ have eigenvalues $\pm\tfrac12$.
 
 ### The Weight Definition
 
@@ -290,10 +290,10 @@ $$
 w_\pm(K_z)=\pm\tfrac12 .
 $$
 
-Then the representation's action of the group element $\exp(\theta_{\mathrm{rpd}} K_z)$ on the weight vector is multiplication by
+Then the representation's action of the group element $\exp(\theta_{\mathrm{rap}} K_z)$ on the weight vector is multiplication by
 
 $$
-e^{\theta_{\mathrm{rpd}}\,w_\pm(K_z)}=e^{\pm\theta_{\mathrm{rpd}}/2},
+e^{\theta_{\mathrm{rap}}\,w_\pm(K_z)}=e^{\pm\theta_{\mathrm{rap}}/2},
 $$
 
 which is exactly the eigenvalue computed above.
@@ -302,13 +302,13 @@ which is exactly the eigenvalue computed above.
 
 | object | value on the fundamental | where it appears |
 |---|---|---|
-| weight $w_+$ | $+\tfrac12$ | $\eta_{+}=e^{+\theta_{\mathrm{rpd}}/2}$ |
+| weight $w_+$ | $+\tfrac12$ | $\eta_{+}=e^{+\theta_{\mathrm{rap}}/2}$ |
 | $B$, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square root of the squared vector part, and the square itself | — |
 | $\eta_{\pm}=Q_t\pm iB$ | the two eigenvalues of the general element | — |
 | $\vec Z=-i\vec Q/B$, $P_\pm=\tfrac12(e_t\pm\vec Z)$ | the unit vector of the vector part and the two eigenprojectors | — |
-| weight $w_-$ | $-\tfrac12$ | $\eta_{-}=e^{-\theta_{\mathrm{rpd}}/2}$ |
+| weight $w_-$ | $-\tfrac12$ | $\eta_{-}=e^{-\theta_{\mathrm{rap}}/2}$ |
 | sum $w_++w_-$ | $0$ | $\det=1$ |
-| root of the adjoint | $\pm1$ | eigenvalue ratio $e^{2\theta_{\mathrm{rpd}}}$ |
+| root of the adjoint | $\pm1$ | eigenvalue ratio $e^{2\theta_{\mathrm{rap}}}$ |
 
 The last row is the statement that the adjoint's eigenvalues are $\pm\alpha$ with $\alpha$ the root, and the fundamental's are $\pm\tfrac12\alpha$: one factor of two, which is the same factor of two that makes the fundamental a spinor rather than a vector.
 
@@ -327,7 +327,7 @@ The fundamental representation has eigenvalues $\pm\tfrac12\alpha$ on the same C
 
 ### The Shift by $\rho$
 
-The sum of the two weights is zero, and the Weyl vector is $\rho=\tfrac12\alpha$. Adding $\rho$ to each weight gives $\{0,1\}$, the two integers that label the two states of a two-level system. That shift is the reason the eigenvalues $e^{\pm\theta_{\mathrm{rpd}}/2}$ are conventionally rewritten as $e^{\theta_{\mathrm{rpd}}/2}$ and $e^{-\theta_{\mathrm{rpd}}/2}$ rather than as a symmetric pair around one, and it is the reason the second Casimir's eigenvalues are $m(m+1)$ rather than $m^{2}$.
+The sum of the two weights is zero, and the Weyl vector is $\rho=\tfrac12\alpha$. Adding $\rho$ to each weight gives $\{0,1\}$, the two integers that label the two states of a two-level system. That shift is the reason the eigenvalues $e^{\pm\theta_{\mathrm{rap}}/2}$ are conventionally rewritten as $e^{\theta_{\mathrm{rap}}/2}$ and $e^{-\theta_{\mathrm{rap}}/2}$ rather than as a symmetric pair around one, and it is the reason the second Casimir's eigenvalues are $m(m+1)$ rather than $m^{2}$.
 
 ### Why Two and Only Two
 
@@ -354,7 +354,7 @@ At $\tilde H=e_t$ both eigenvalues are $1$ and the eigenprojectors are undefined
 
 ### The Reading at the Boundary
 
-The rapidity $\theta_{\mathrm{rpd}}\to\infty$ is *not* a degenerate case: the eigenvalues run to $\infty$ and $0$ and stay distinct. The degenerate case is the opposite end, $\theta_{\mathrm{rpd}}=0$, the identity. This is worth saying because a reader who expects degeneracy at the speed of light will look in the wrong place: at the light speed the eigenvalues are infinite and zero, and the spinor transformation is singular in the limit but its two eigenvalues remain distinguishable for every finite rapidity.
+The rapidity $\theta_{\mathrm{rap}}\to\infty$ is *not* a degenerate case: the eigenvalues run to $\infty$ and $0$ and stay distinct. The degenerate case is the opposite end, $\theta_{\mathrm{rap}}=0$, the identity. This is worth saying because a reader who expects degeneracy at the speed of light will look in the wrong place: at the light speed the eigenvalues are infinite and zero, and the spinor transformation is singular in the limit but its two eigenvalues remain distinguishable for every finite rapidity.
 
 ### The Rotation's Degenerate Case
 

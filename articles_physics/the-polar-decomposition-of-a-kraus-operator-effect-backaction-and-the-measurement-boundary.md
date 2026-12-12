@@ -134,7 +134,7 @@ Trace preservation of a one-Kraus channel is not the same as trace preservation 
 
 ### The Word Off the Cone
 
-Off the null cone the two polar factors refine into the four factors of the complete polar decomposition. With $\tilde U_{\Psi,\mathrm b}=\exp\bigl(i\tfrac{\theta_{\mathrm{rpd},w}}{2}\vec u_{\mathrm b}\bigr)$ a positive Hermitian boost and $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\bigr)$ a unit real quaternion,
+Off the null cone the two polar factors refine into the four factors of the complete polar decomposition. With $\tilde U_{\Psi,\mathrm b}=\exp\bigl(i\tfrac{\theta_{\mathrm{rap},w}}{2}\vec u_{\mathrm b}\bigr)$ a positive Hermitian boost and $\tilde u_{\mathrm r}=\exp\bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\bigr)$ a unit real quaternion,
 
 $$
 \tilde M_{\mathrm{kraus}}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
@@ -152,7 +152,7 @@ The grouping is the Cartan one: the scale sits with the boost and the phase with
 | --- | --- | --- | --- | --- |
 | scale | $\varrho$ | $\varrho>0$ | $1$ | $\tilde M_{\mathrm{kraus},H}$ |
 | phase | $e^{i\theta_{\mathrm{pha}}}$ | $\theta_{\mathrm{pha}}\in[0,2\pi)$ | $1$ | $\tilde M_{\mathrm{kraus},0}$ |
-| boost | $\tilde U_{\Psi,\mathrm b}$ | $\theta_{\mathrm{rpd},w}\ge0$, unit $\vec u_{\mathrm b}$ | $3$ | $\tilde M_{\mathrm{kraus},H}$ |
+| boost | $\tilde U_{\Psi,\mathrm b}$ | $\theta_{\mathrm{rap},w}\ge0$, unit $\vec u_{\mathrm b}$ | $3$ | $\tilde M_{\mathrm{kraus},H}$ |
 | rotor | $\tilde u_{\mathrm r}$ | $\theta_{\mathrm{axr}}\in[0,2\pi)$, unit $\vec u_{\mathrm r}$ | $3$ | $\tilde M_{\mathrm{kraus},0}$ |
 
 ### The Effect in the Word
@@ -165,13 +165,13 @@ $$
 =\tilde u_{\mathrm r}^{-1}\,\varrho^{2}\tilde U_{\Psi,\mathrm b}^{2}\,\tilde u_{\mathrm r}.
 $$
 
-The phase cancels because it is central. Since $\tilde U_{\Psi,\mathrm b}^{2}=\exp(i\theta_{\mathrm{rpd},w}\vec u_{\mathrm b})$ has eigenvalues $e^{\pm\theta_{\mathrm{rpd},w}}$, the effect has eigenvalues
+The phase cancels because it is central. Since $\tilde U_{\Psi,\mathrm b}^{2}=\exp(i\theta_{\mathrm{rap},w}\vec u_{\mathrm b})$ has eigenvalues $e^{\pm\theta_{\mathrm{rap},w}}$, the effect has eigenvalues
 
 $$
-\varrho^{2}e^{+\theta_{\mathrm{rpd},w}}\quad\text{and}\quad \varrho^{2}e^{-\theta_{\mathrm{rpd},w}}.
+\varrho^{2}e^{+\theta_{\mathrm{rap},w}}\quad\text{and}\quad \varrho^{2}e^{-\theta_{\mathrm{rap},w}}.
 $$
 
-Its eigenvector for the larger eigenvalue is $\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}$, the boost axis turned back by the rotor, for $\theta_{\mathrm{rpd},w}>0$. Generically, of the eight parameters the effect keeps four — the scale, the rapidity and the composite direction $\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}$ — and loses the phase, the rotation angle and the split between the two axes. This is the quantitative form of the statement that the probability sees the strength and not the backaction.
+Its eigenvector for the larger eigenvalue is $\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}$, the boost axis turned back by the rotor, for $\theta_{\mathrm{rap},w}>0$. Generically, of the eight parameters the effect keeps four — the scale, the rapidity and the composite direction $\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}$ — and loses the phase, the rotation angle and the split between the two axes. This is the quantitative form of the statement that the probability sees the strength and not the backaction.
 
 ### The Boost as a Bias
 
@@ -180,9 +180,9 @@ The rotor and the boost are not the same kind of factor. On a state $\tilde{Ϛ}_
 The boost changes the trace, mixes the scalar and parallel parts, and leaves the transverse part alone. Writing $\tilde{Ϛ}_{\Psi}=a e_t+i\vec b$ with $a=\tfrac12$ and $\vec b=\tfrac12\vec s_{\Psi}$,
 
 $$
-a_2=a\cosh\theta_{\mathrm{rpd},w}+b_\parallel\sinh\theta_{\mathrm{rpd},w},
+a_2=a\cosh\theta_{\mathrm{rap},w}+b_\parallel\sinh\theta_{\mathrm{rap},w},
 \qquad
-b_{\parallel,2}=b_\parallel\cosh\theta_{\mathrm{rpd},w}+a\sinh\theta_{\mathrm{rpd},w},
+b_{\parallel,2}=b_\parallel\cosh\theta_{\mathrm{rap},w}+a\sinh\theta_{\mathrm{rap},w},
 \qquad
 \vec b_{\perp,2}=\vec b_\perp .
 $$
@@ -190,24 +190,24 @@ $$
 Normalising by $a_2$ gives the action on the Bloch ball,
 
 $$
-r'_\parallel=\frac{s_\parallel+\tanh\theta_{\mathrm{rpd},w}}{1+s_\parallel\tanh\theta_{\mathrm{rpd},w}},
+r'_\parallel=\frac{s_\parallel+\tanh\theta_{\mathrm{rap},w}}{1+s_\parallel\tanh\theta_{\mathrm{rap},w}},
 \qquad
-\vec s_{\Psi,\perp}'=\frac{\vec s_{\Psi,\perp}}{\cosh\theta_{\mathrm{rpd},w}+s_\parallel\sinh\theta_{\mathrm{rpd},w}},
+\vec s_{\Psi,\perp}'=\frac{\vec s_{\Psi,\perp}}{\cosh\theta_{\mathrm{rap},w}+s_\parallel\sinh\theta_{\mathrm{rap},w}},
 $$
 
-with $s_\parallel=\vec s_{\Psi}\cdot\vec u_{\mathrm b}$. The poles $\pm\vec u_{\mathrm b}$ are fixed, the boundary sphere is mapped to itself, and every interior point moves toward $+\vec u_{\mathrm b}$. This is velocity addition along the boost axis, with strength $\tanh\theta_{\mathrm{rpd},w}$, and it is not a rotation of the ball.
+with $s_\parallel=\vec s_{\Psi}\cdot\vec u_{\mathrm b}$. The poles $\pm\vec u_{\mathrm b}$ are fixed, the boundary sphere is mapped to itself, and every interior point moves toward $+\vec u_{\mathrm b}$. This is velocity addition along the boost axis, with strength $\tanh\theta_{\mathrm{rap},w}$, and it is not a rotation of the ball.
 
 ### The Contraction Bound
 
 An outcome is admissible when its effect lies below the identity. The eigenvalues above make this one inequality:
 
 $$
-\boxed{\;\tilde{\mathcal E}_{\Psi}\le e_t \iff \varrho^{2}e^{\theta_{\mathrm{rpd},w}}\le1\;}
+\boxed{\;\tilde{\mathcal E}_{\Psi}\le e_t \iff \varrho^{2}e^{\theta_{\mathrm{rap},w}}\le1\;}
 $$
 
-for $\theta_{\mathrm{rpd},w}\ge0$, which forces $\varrho\le1$. The scale and the rapidity trade against each other, and a strong boost needs a small scale.
+for $\theta_{\mathrm{rap},w}\ge0$, which forces $\varrho\le1$. The scale and the rapidity trade against each other, and a strong boost needs a small scale.
 
-The worked example of §*A Worked Unsharp Outcome* saturates the bound. Its strength has eigenvalues $0.6$ and $1$, so $\varrho=\sqrt{0.6}=0.7746$ and $\theta_{\mathrm{rpd},w}=\ln(1/0.6)=0.5108$; then $\varrho^{2}e^{\theta_{\mathrm{rpd},w}}=0.6\times1.6667=1$ exactly, and the effect has eigenvalues $0.36$ and $1$. The complement of the effect is rank one, as that example notes, and that is the same statement.
+The worked example of §*A Worked Unsharp Outcome* saturates the bound. Its strength has eigenvalues $0.6$ and $1$, so $\varrho=\sqrt{0.6}=0.7746$ and $\theta_{\mathrm{rap},w}=\ln(1/0.6)=0.5108$; then $\varrho^{2}e^{\theta_{\mathrm{rap},w}}=0.6\times1.6667=1$ exactly, and the effect has eigenvalues $0.36$ and $1$. The complement of the effect is rank one, as that example notes, and that is the same statement.
 
 ## Effects as Squares
 
@@ -389,7 +389,7 @@ The channel-level statement is the correction that the polar programme makes to 
 | backaction | the partial isometry $\tilde M_{\mathrm{kraus},0}$, $*$-unitary off the cone, rank one on it |
 | effect | $\tilde{\mathcal E}_{\Psi}=\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},0}^{*}\tilde M_{\mathrm{kraus},H}^{2}\tilde M_{\mathrm{kraus},0}$, eigenvalues $\sigma_i^{2}$ |
 | four factors | $\tilde M_{\mathrm{kraus}}=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, $\tilde M_{\mathrm{kraus},H}=\varrho\tilde U_{\Psi,\mathrm b}$, $\tilde M_{\mathrm{kraus},0}=e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$ |
-| effect in the word | eigenvalues $\varrho^{2}e^{\pm\theta_{\mathrm{rpd},w}}$; admissible iff $\varrho^{2}e^{\theta_{\mathrm{rpd},w}}\le1$ |
+| effect in the word | eigenvalues $\varrho^{2}e^{\pm\theta_{\mathrm{rap},w}}$; admissible iff $\varrho^{2}e^{\theta_{\mathrm{rap},w}}\le1$ |
 | one-Kraus channel | $\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}=e_t$ iff $\tilde M_{\mathrm{kraus},H}=e_t$ and $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus}}$ $*$-unitary |
 | sharp outcome | $\tilde M_{\mathrm{kraus}}=\tilde\Pi_{\mathrm{id}}$: $\tilde M_{\mathrm{kraus},H}=\tilde M_{\mathrm{kraus},0}=\tilde\Pi_{\mathrm{id}}$, $\tilde{\mathcal E}_{\Psi}=\tilde\Pi_{\mathrm{id}}$, on the null cone |
 | soft rank-one outcome | $\tilde M_{\mathrm{kraus}}=\sigma\tilde\Pi_{\mathrm{id}}$: $\tilde M_{\mathrm{kraus},H}=\sigma\tilde\Pi_{\mathrm{id}}$, $\tilde M_{\mathrm{kraus},0}=\tilde\Pi_{\mathrm{id}}$, $\tilde{\mathcal E}_{\Psi}=\sigma^{2}\tilde\Pi_{\mathrm{id}}$ |
@@ -409,7 +409,7 @@ The channel-level statement is the correction that the polar programme makes to 
 | $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},H}^{+}\tilde M_{\mathrm{kraus}}$ | partial-isometry (backaction) factor |
 | $\tilde M_{\mathrm{kraus},H}^{+}$ | Moore–Penrose inverse |
 | $\tilde{\mathcal E}_{\Psi}=\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},0}^{*}\tilde M_{\mathrm{kraus},H}^{2}\tilde M_{\mathrm{kraus},0}$ | effect of the outcome |
-| $\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd},w},\theta_{\mathrm{axr}}$ | scale, central phase, word rapidity, rotor angle |
+| $\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rap},w},\theta_{\mathrm{axr}}$ | scale, central phase, word rapidity, rotor angle |
 | $\tilde U_{\Psi,\mathrm b},\tilde u_{\mathrm r}$ | positive Hermitian boost, unit real quaternion rotor |
 | $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ | rank-one Hermitian idempotent, $\vec u$ a real unit vector |
 | $\tilde\Pi_{\mathrm{id},\mathrm i}=\tilde M_{\mathrm{kraus},0}^{*}\tilde M_{\mathrm{kraus},0}$, $\tilde\Pi_{\mathrm{id},\mathrm f}=\tilde M_{\mathrm{kraus},0}\tilde M_{\mathrm{kraus},0}^{*}$ | initial and final projections of $\tilde M_{\mathrm{kraus},0}$ |

@@ -60,13 +60,13 @@ the rest point $\vec p=0$ and the light cone — checked on a hundred random rea
 The spectrum *is* the Doppler pair:
 
 $$
-\eta_{\pm}=i\Bigl(E\pm\lvert\vec p\rvert\Bigr)=i\,m\,e^{\pm\theta_{\mathrm{rpd}}},\qquad \cosh\theta_{\mathrm{rpd}}=\frac{E}{m},\quad \sinh\theta_{\mathrm{rpd}}=\frac{\lvert\vec p\rvert}{m},
+\eta_{\pm}=i\Bigl(E\pm\lvert\vec p\rvert\Bigr)=i\,m\,e^{\pm\theta_{\mathrm{rap}}},\qquad \cosh\theta_{\mathrm{rap}}=\frac{E}{m},\quad \sinh\theta_{\mathrm{rap}}=\frac{\lvert\vec p\rvert}{m},
 $$
 
 and the four elementary readings of the pair are
 
 $$
-\eta_{+}+\eta_{-}=2iE,\qquad \eta_{+}-\eta_{-}=2i\lvert\vec p\rvert,\qquad \eta_{+}\eta_{-}=-m^{2},\qquad \frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rpd}}}.
+\eta_{+}+\eta_{-}=2iE,\qquad \eta_{+}-\eta_{-}=2i\lvert\vec p\rvert,\qquad \eta_{+}\eta_{-}=-m^{2},\qquad \frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rap}}}.
 $$
 
 The sum is twice the energy, the difference twice the momentum, the product minus the mass squared, and the ratio the square of the Doppler factor — which is why the pair is called the Doppler pair: the two eigenvalues are what one frequency becomes when read in the two null directions of the momentum. The fourth reading couples the other three: a boost preserves the product and shifts the logarithm of the ratio by twice the rapidity, which is rapidity addition, a statement about the spectral pair and not about a coordinate transformation. On the spacelike branch $\varrho=\lvert N\rvert^{1/2}$ is a proper length rather than a mass, and the mass column above is $m=\sqrt{-N}$, the reading the causal sign gives and not the modulus of the polar word.
@@ -116,7 +116,7 @@ The centre $\mathbb{C}e_t$ has real dimension $2$ and $B^{2}=0$ at every point, 
 1. The region is the complement of the two cones $N=0$ and $B^{2}=0$: open, dense, connected but not simply connected, of real dimension eight, containing no group because it excludes the identity.
 2. On it the spectrum is a distinct non-zero pair $\eta_\pm=Q_t\pm iB$, the two-term writing is unique with both terms null, and the invariants are the product and minus a quarter of the squared difference.
 3. The spectrum fixes the invariants only; the direction is a second datum carried by the eigenprojections, so an element is a spectrum plus a frame.
-4. On the material sector the pair is the Doppler pair $i\,m\,e^{\pm\theta_{\mathrm{rpd}}}$, whose sum, difference, product and ratio are energy, momentum, mass and rapidity.
+4. On the material sector the pair is the Doppler pair $i\,m\,e^{\pm\theta_{\mathrm{rap}}}$, whose sum, difference, product and ratio are energy, momentum, mass and rapidity.
 5. A boost preserves the norm and moves the vector square, reaching the wall at exactly one rapidity — the rest frame — while the sum of two null momenta carries a mass that belongs to neither.
 
 ## One-Sentence Version

@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic kinematics of a two-body decay, using the framework and the notation of the companion article *The Relativistic Two-Body Problem in Biquaternionic Form*. That article is the parent of this exercise: it sets up the kinematics, and what follows applies it. Nothing new is introduced, and every result below is obtained from the tools already defined there.
 
-**What is assumed.** The algebra, the sectors, the conjugations and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and the relative rapidity is $\theta_{\mathrm{rpd},\rm rel}$ with $\cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$. The units are the Original Planck Units, so the speed one and no speed of light appears in the displays that follow.
+**What is assumed.** The algebra, the sectors, the conjugations and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and the relative rapidity is $\theta_{\mathrm{rap},\rm rel}$ with $\cosh\theta_{\mathrm{rap},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$. The units are the Original Planck Units, so the speed one and no speed of light appears in the displays that follow.
 
 **What is to be shown.** The problems are: (1) the daughter energies and momentum in the centre-of-momentum frame of a parent at rest; (2) the general case of a moving parent, through the boost biquaternion the parent constructs; (3) the invariant mass of each pair in a three-body decay; (4) the threshold and the opening-angle conditions; (5) a numerical instance, checked to several digits; (6) the non-relativistic limit. Each problem is stated and then solved in full; the value of an exercise article is in the solutions.
 
@@ -60,7 +60,7 @@ The speeds follow from $\vec p_a^* = \gamma_a^* m_a \vec v_a^*$ and $E_a^* = \ga
 $$
 v_a^* = \frac{p^*}{E_a^*},
 \qquad
-\tanh(\theta_{\mathrm{rpd}})^{*}_a = \frac{p^*}{E_a^*} .
+\tanh(\theta_{\mathrm{rap}})^{*}_a = \frac{p^*}{E_a^*} .
 $$
 
 **Threshold.** A physical parent always has $M > |m_1 - m_2|$, so the second factor under the square root is positive. The radicand is therefore non-negative exactly when $M \ge m_1 + m_2$. At $M = m_1 + m_2$ one has $p^* = 0$ and $E_a^* = m_a$: the daughters emerge at rest, and the decay has no kinetic energy to distribute. Hence the decay is kinematically allowed if and only if $M \ge m_1 + m_2$, i.e. if and only if the released energy
@@ -99,12 +99,12 @@ in the laboratory, so that $\vec V$ is the parent's velocity in the lab. (a) Con
 $$
 -\frac{i}{M}\tilde{P}_{\Phi,A}^{\natural}
 = \frac{E}{M}e_t + i\frac{\vec P}{M}
-= \cosh\theta_{\mathrm{rpd}}\,e_t + i\sinh\theta_{\mathrm{rpd}}\,\vec u_V,
+= \cosh\theta_{\mathrm{rap}}\,e_t + i\sinh\theta_{\mathrm{rap}}\,\vec u_V,
 $$
-with $\cosh\theta_{\mathrm{rpd}} = E/(M) = \Gamma$, $\sinh\theta_{\mathrm{rpd}} = |\vec P|/(M) = \Gamma V$, hence $\tanh\theta_{\mathrm{rpd}} = V$. This is an element of $\mathbb{B}_{\Psi}$ of unit norm, since $\cosh^2\theta_{\mathrm{rpd}} - \sinh^2\theta_{\mathrm{rpd}} = 1$. Its principal square root, with $\mathrm{Sc} > 0$, is the boost biquaternion
+with $\cosh\theta_{\mathrm{rap}} = E/(M) = \Gamma$, $\sinh\theta_{\mathrm{rap}} = |\vec P|/(M) = \Gamma V$, hence $\tanh\theta_{\mathrm{rap}} = V$. This is an element of $\mathbb{B}_{\Psi}$ of unit norm, since $\cosh^2\theta_{\mathrm{rap}} - \sinh^2\theta_{\mathrm{rap}} = 1$. Its principal square root, with $\mathrm{Sc} > 0$, is the boost biquaternion
 $$
 \tilde U_{\rm CM} = \sqrt{-\frac{i}{M}\tilde{P}_{\Phi,A}^{\natural}}
-= \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_V,
+= \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_V,
 \qquad
 \tilde U_{\rm CM}\tilde U^{\natural}_{\rm CM} = e_t .
 $$
@@ -126,15 +126,15 @@ Hence $\tilde U_{\rm CM}\tilde{P}_{\Phi,A}\tilde U_{\rm CM}^{*} = iM\,e_t$, whic
 
 **Solution (b).** The rotation generated by $\tilde U_{\rm CM}$ carries the lab to the COM frame. The inverse rotation is generated by the quaternion conjugate,
 $$
-\tilde U^{\natural}_{\rm CM} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_V
-= \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,(-\vec u_V),
+\tilde U^{\natural}_{\rm CM} = \cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_V
+= \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,(-\vec u_V),
 $$
 which is the boost biquaternion of the same rapidity in the opposite direction. The COM daughter four-momenta are therefore carried to the laboratory by
 $$
 \tilde{P}_{\Phi,a} = \tilde U^{\natural}_{\rm CM}\,\tilde{P}_{\Phi,a,\rm CM}\,\tilde U^{\natural}_{\rm CM}{}^{*} .
 $$
 
-> **Remark on the parent's boost convention.** The parent writes the rest-to-lab rotation as $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$ with $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V$, the quaternion conjugate of the rotor that carries the laboratory frame to the parent rest frame - the sign of the vector part being opposite to that of the lab-to-rest rotor, as the parent states. That rotor produces $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$, in agreement with the component formula quoted immediately below it in the parent; the biquaternion and component forms therefore agree. We work with the physical convention, in which a forward-emitted daughter ($\vec V\cdot\vec p_a^* > 0$) gains energy, and which corresponds to the inverse rotor above.
+> **Remark on the parent's boost convention.** The parent writes the rest-to-lab rotation as $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a,\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$ with $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_V$, the quaternion conjugate of the rotor that carries the laboratory frame to the parent rest frame - the sign of the vector part being opposite to that of the lab-to-rest rotor, as the parent states. That rotor produces $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$, in agreement with the component formula quoted immediately below it in the parent; the biquaternion and component forms therefore agree. We work with the physical convention, in which a forward-emitted daughter ($\vec V\cdot\vec p_a^* > 0$) gains energy, and which corresponds to the inverse rotor above.
 
 **Solution (c).** Applying the component form of the rotation with the inverse rotor — equivalently, the standard Lorentz transformation with velocity $\vec V$ — gives
 $$
@@ -142,7 +142,7 @@ E_a = \gamma\left(E_a^* + \vec V\cdot\vec p_a^*\right),
 \qquad
 \vec p_a = \vec p_a^* + \frac{\gamma-1}{V^2}\left(\vec V\cdot\vec p_a^*\right)\vec V + \gamma E_a^*\vec V,
 $$
-with $\gamma = \cosh\theta_{\mathrm{rpd}} = \Gamma$. Writing $\cos\theta_a^*$ for the angle between $\vec V$ and $\vec p_a^*$, and using $v_a^* = p^*/E_a^*$,
+with $\gamma = \cosh\theta_{\mathrm{rap}} = \Gamma$. Writing $\cos\theta_a^*$ for the angle between $\vec V$ and $\vec p_a^*$, and using $v_a^* = p^*/E_a^*$,
 $$
 E_a = \gamma E_a^*\left(1 + Vv_a^*\cos\theta_a^*\right).
 $$
@@ -401,7 +401,7 @@ We have worked the relativistic kinematics of a two-body decay as an application
 
 1. **COM frame ($A$ at rest).** The daughters are back to back with $E_1^* + E_2^* = M$, individual energies $E_a^* = (M^2 + m_a^2 - m_b^2)/(2M)$, common momentum $p^* = \frac{1}{2M}\sqrt{[M^2-(m_1+m_2)^2][M^2-(m_1-m_2)^2]}$, speeds $v_a^* = p^*/E_a^*$, and released energy $Q = (M-m_1-m_2) = T_{\mathrm{kin},1} + T_{\mathrm{kin},2}$. The decay is allowed iff $M \ge m_1 + m_2$.
 
-2. **Moving parent.** The parent constructs $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V$, which carries the lab to the COM frame; the inverse rotation, which carries the COM daughters to the lab, is generated by the quaternion conjugate $\tilde U^{\natural}_{\rm CM}$. It gives $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$ and the standard momentum formula, with the lab energy of each daughter confined to $\gamma E_a^*(1 \pm Vv_a^*)$.
+2. **Moving parent.** The parent constructs $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_V$, which carries the lab to the COM frame; the inverse rotation, which carries the COM daughters to the lab, is generated by the quaternion conjugate $\tilde U^{\natural}_{\rm CM}$. It gives $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$ and the standard momentum formula, with the lab energy of each daughter confined to $\gamma E_a^*(1 \pm Vv_a^*)$.
 
 3. **Three-body decay.** The pair mass is $M_{ij}^2 = m_i^2 + m_j^2 - 2\langle\tilde{P}_{\Phi,i},\tilde{P}_{\Phi,j}\rangle$; equivalently $M_{12}^2 = (M - E_3^*)^2 - p_3^{*2}$, with $(m_1+m_2) \le M_{12} \le M - m_3$ and $\sum_{\imath<j}M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.
 
@@ -425,7 +425,7 @@ We have worked the relativistic kinematics of a two-body decay as an application
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p_\Phi$ | Four-momentum, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ |
 | $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)}$ | Boost biquaternion, lab to COM frame |
 | $\tilde U^{\natural}_{\rm CM}$ | Quaternion conjugate, COM to lab |
-| $\theta_{\mathrm{rpd}}$ | COM rapidity, $\tanh\theta_{\mathrm{rpd}} = V$ |
+| $\theta_{\mathrm{rap}}$ | COM rapidity, $\tanh\theta_{\mathrm{rap}} = V$ |
 | $M$, $m_1$, $m_2$ | Parent and daughter masses |
 | $Q = (M-m_1-m_2)$ | Released energy |
 | $E_a^*$, $\vec p_a^*$, $p^*$ | COM energies, momenta, common magnitude |
@@ -434,7 +434,7 @@ We have worked the relativistic kinematics of a two-body decay as an application
 | $M_{ij}$ | Invariant mass of pair $(i,j)$ |
 | $\theta$, $\theta_{\min}$ | Lab opening angle and its minimum |
 | $\mu = m_1m_2/(m_1+m_2)$ | Non-relativistic reduced mass |
-| $\gamma = \cosh\theta_{\mathrm{rpd}}$ | Lorentz factor of the parent in the lab |
+| $\gamma = \cosh\theta_{\mathrm{rap}}$ | Lorentz factor of the parent in the lab |
 
 ## Further Reading
 

@@ -7,7 +7,7 @@ This article computes the polar decomposition of eight reduced biquaternions, on
 Each case is read from the two complex coordinates $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$. The modulus, the boost and the two phases are computed from them by the formulas of §*The Method*, and the word is checked against the reconstruction
 
 $$
-\breve Q=\varrho\bigl(\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}).
+\breve Q=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}).
 $$
 
 The eight cases cover the generic element, the complex scalar, the two pure phases, the boundary of the principal diamond, the hyperbolic line, the central discrete element and the zero divisor.
@@ -19,7 +19,7 @@ The eight cases cover the generic element, the complex scalar, the two pure phas
 | Central phase | $i$ | the phase $\theta_{\mathrm{pha}}=\pi/2$ |
 | Split phase | $ij$ | the phase $\theta_{\mathrm{phb}}=\pi/2$ |
 | Boundary of the diamond | $j$ | $\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=-\pi/2$, $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert=\pi$ |
-| Hyperbolic line | $\exp(j\ln2)$ | the boost $\theta_{\mathrm{rpd}}=\ln2$, both phases zero |
+| Hyperbolic line | $\exp(j\ln2)$ | the boost $\theta_{\mathrm{bst}}=\ln2$, both phases zero |
 | Central discrete | $-1$ | the corner $\theta_{\mathrm{pha}}=\pi$, $\theta_{\mathrm{phb}}=0$ |
 | Zero divisor | $1+j$ | $C_+C_-=0$, but no polar word |
 
@@ -29,7 +29,7 @@ C_+=Q_{\blacktriangle}+Q_{\blacktriangledown},
 C_-=Q_{\blacktriangle}-Q_{\blacktriangledown}.
 $$
 
-Their product $C_+C_-=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ is written in full throughout. The modulus is $\varrho>0$, the boost is $\theta_{\mathrm{rpd}}\in\mathbb{R}$, and the phases $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ are taken in the half-open principal diamond $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi$, with the boundary half-open. Errors are Euclidean in the four real coefficients and are computed in double precision; a displayed zero is exact in that precision, and displayed decimals are rounded.
+Their product $C_+C_-=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ is written in full throughout. The modulus is $\varrho>0$, the boost is $\theta_{\mathrm{bst}}\in\mathbb{R}$, and the phases $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ are taken in the half-open principal diamond $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi$, with the boundary half-open. Errors are Euclidean in the four real coefficients and are computed in double precision; a displayed zero is exact in that precision, and displayed decimals are rounded.
 
 **The plan.** The method is stated once (§*The Method*). The eight cases follow (§*The Eight Cases*), each with its components, its polar data, its two factors and its check. The summary collects the results in two tables and reads the patterns across the cases (§*Summary*). The eigenbasis, the idempotents and the spinors of the same eight cases are collected in *Worked Examples of Polar Decomposition with Eigenbasis of Reduced Biquaternions*.
 
@@ -51,7 +51,7 @@ $$
 \varrho=\sqrt{\lvert C_+C_-\rvert}
 =\sqrt{\lvert Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2\rvert},
 \qquad
-\theta_{\mathrm{rpd}}=\tfrac12\ln\left\lvert\frac{C_+}{C_-}\right\rvert,
+\theta_{\mathrm{bst}}=\tfrac12\ln\left\lvert\frac{C_+}{C_-}\right\rvert,
 $$
 
 and the two phases are
@@ -65,18 +65,18 @@ $$
 with $\operatorname{Arg}$ the principal argument in $(-\pi,\pi]$. The last two formulas give the representative in the principal diamond. The two scales are
 
 $$
-\lvert C_+\rvert=\varrho e^{\theta_{\mathrm{rpd}}},
+\lvert C_+\rvert=\varrho e^{\theta_{\mathrm{bst}}},
 \qquad
-\lvert C_-\rvert=\varrho e^{-\theta_{\mathrm{rpd}}},
+\lvert C_-\rvert=\varrho e^{-\theta_{\mathrm{bst}}},
 $$
 
 and the product and ratio read
 
 $$
 C_+C_-=\varrho^2e^{2i\theta_{\mathrm{pha}}}
-=\bigl(\varrho e^{\theta_{\mathrm{rpd}}}\bigr)\bigl(\varrho e^{-\theta_{\mathrm{rpd}}}\bigr)e^{2i\theta_{\mathrm{pha}}},
+=\bigl(\varrho e^{\theta_{\mathrm{bst}}}\bigr)\bigl(\varrho e^{-\theta_{\mathrm{bst}}}\bigr)e^{2i\theta_{\mathrm{pha}}},
 \qquad
-\frac{C_+}{C_-}=e^{2\theta_{\mathrm{rpd}}}e^{2i\theta_{\mathrm{phb}}}.
+\frac{C_+}{C_-}=e^{2\theta_{\mathrm{bst}}}e^{2i\theta_{\mathrm{phb}}}.
 $$
 
 An element is invertible exactly when $C_+C_-\neq0$.
@@ -88,19 +88,19 @@ The polar word separates the element into a real-hyperbolic factor and a torus f
 $$
 \breve Q=\breve M_{\mathrm{mod}}\,u,
 \qquad
-\breve M_{\mathrm{mod}}=\varrho\bigl(\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}}\bigr),
+\breve M_{\mathrm{mod}}=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr),
 \qquad
 u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}).
 $$
 
-The four real numbers $\varrho,\theta_{\mathrm{rpd}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ are the exponent
+The four real numbers $\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ are the exponent
 
 $$
-\operatorname{Log}\breve Q=\ln\varrho+j\theta_{\mathrm{rpd}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}
-=\bigl(\ln\varrho+i\theta_{\mathrm{pha}}\bigr)+j\bigl(\theta_{\mathrm{rpd}}+i\theta_{\mathrm{phb}}\bigr).
+\operatorname{Log}\breve Q=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}
+=\bigl(\ln\varrho+i\theta_{\mathrm{pha}}\bigr)+j\bigl(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}}\bigr).
 $$
 
-The factor $\breve M_{\mathrm{mod}}$ carries the two real scales $\varrho e^{\pm\theta_{\mathrm{rpd}}}$ in the two complex components, and $u$ carries the two phases $\theta_{\mathrm{pha}}\pm\theta_{\mathrm{phb}}$.
+The factor $\breve M_{\mathrm{mod}}$ carries the two real scales $\varrho e^{\pm\theta_{\mathrm{bst}}}$ in the two complex components, and $u$ carries the two phases $\theta_{\mathrm{pha}}\pm\theta_{\mathrm{phb}}$.
 
 ### The Matrix Picture
 
@@ -110,7 +110,7 @@ $$
 \mathsf M(\breve Q)=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix},
 $$
 
-has determinant $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=C_+C_-$. The two scales $\lvert C_+\rvert=\varrho e^{\theta_{\mathrm{rpd}}}$ and $\lvert C_-\rvert=\varrho e^{-\theta_{\mathrm{rpd}}}$ govern its action, each repeated.
+has determinant $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=C_+C_-$. The two scales $\lvert C_+\rvert=\varrho e^{\theta_{\mathrm{bst}}}$ and $\lvert C_-\rvert=\varrho e^{-\theta_{\mathrm{bst}}}$ govern its action, each repeated.
 
 ### The Null Cone
 
@@ -145,7 +145,7 @@ $$
 $$
 
 $$
-\theta_{\mathrm{rpd}}=\tfrac12\ln\frac{5}{\sqrt{29}}=-0.03710500127956826,
+\theta_{\mathrm{bst}}=\tfrac12\ln\frac{5}{\sqrt{29}}=-0.03710500127956826,
 $$
 
 $$
@@ -162,7 +162,7 @@ The two phases satisfy $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{
 
 $$
 \boxed{\;
-\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}})
+\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})
 =\frac{5+\sqrt{29}}{2}+j\,\frac{5-\sqrt{29}}{2}
 =5.1925824036-0.1925824036\,j
 \;},
@@ -212,7 +212,7 @@ The two components coincide, with $\lvert C_\pm\rvert=\sqrt2$.
 $$
 \varrho=\sqrt{\lvert 2i\rvert}=\sqrt2,
 \qquad
-\theta_{\mathrm{rpd}}=0,
+\theta_{\mathrm{bst}}=0,
 \qquad
 \theta_{\mathrm{pha}}=\tfrac12\bigl(2\cdot\tfrac{\pi}{4}\bigr)=\tfrac{\pi}{4},
 \qquad
@@ -296,7 +296,7 @@ The two components are opposite, with $\lvert C_\pm\rvert=1$.
 $$
 \varrho=1,
 \qquad
-\theta_{\mathrm{rpd}}=0,
+\theta_{\mathrm{bst}}=0,
 \qquad
 \theta_{\mathrm{pha}}=0,
 \qquad
@@ -380,7 +380,7 @@ $$
 $$
 \varrho=\sqrt{2\cdot\tfrac12}=1,
 \qquad
-\theta_{\mathrm{rpd}}=\tfrac12\ln4=\ln2,
+\theta_{\mathrm{bst}}=\tfrac12\ln4=\ln2,
 \qquad
 \theta_{\mathrm{pha}}=\theta_{\mathrm{phb}}=0.
 $$
@@ -482,7 +482,7 @@ Its components give
 $$
 \varrho=\sqrt{\delta(2+\delta)},
 \qquad
-\theta_{\mathrm{rpd}}=\tfrac12\ln\frac{2+\delta}{\delta},
+\theta_{\mathrm{bst}}=\tfrac12\ln\frac{2+\delta}{\delta},
 \qquad
 \theta_{\mathrm{pha}}=\theta_{\mathrm{phb}}=0,
 $$
@@ -490,12 +490,12 @@ $$
 and the factor is
 
 $$
-\breve L_{\delta}=\varrho(\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}})=(1+\delta)+j=\breve Q_\delta.
+\breve L_{\delta}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})=(1+\delta)+j=\breve Q_\delta.
 $$
 
-The two scales are $\varrho e^{\theta_{\mathrm{rpd}}}=2+\delta$ and $\varrho e^{-\theta_{\mathrm{rpd}}}=\delta$. The table gives the approach.
+The two scales are $\varrho e^{\theta_{\mathrm{bst}}}=2+\delta$ and $\varrho e^{-\theta_{\mathrm{bst}}}=\delta$. The table gives the approach.
 
-| $\delta$ | $\varrho$ | $\theta_{\mathrm{rpd}}$ | $\varrho e^{\theta_{\mathrm{rpd}}}$ | $\varrho e^{-\theta_{\mathrm{rpd}}}$ |
+| $\delta$ | $\varrho$ | $\theta_{\mathrm{bst}}$ | $\varrho e^{\theta_{\mathrm{bst}}}$ | $\varrho e^{-\theta_{\mathrm{bst}}}$ |
 |---|---|---|---|---|
 | $0.1$ | $0.4582575695$ | $1.522261219$ | $2.1$ | $0.1$ |
 | $0.01$ | $0.1417744688$ | $2.651652454$ | $2.01$ | $0.01$ |
@@ -507,7 +507,7 @@ As $\delta\to0$, the modulus tends to $0$, the boost diverges, and the larger sc
 
 ### Main Results
 
-| Case | $\breve Q$ | $Q_{\blacktriangle}$ | $Q_{\blacktriangledown}$ | $C_+C_-$ | $\varrho$ | $\theta_{\mathrm{rpd}}$ | $\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{phb}}$ |
+| Case | $\breve Q$ | $Q_{\blacktriangle}$ | $Q_{\blacktriangledown}$ | $C_+C_-$ | $\varrho$ | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{phb}}$ |
 |---|---|---|---|---|---|---|---|---|
 | $1$ | $3+4i+j(1-i)$ | $3+4i$ | $1-i$ | $-7+26i$ | $5.1890099283$ | $-0.0371050013$ | $0.9168955292$ | $-0.2733944204$ |
 | $2$ | $1+i$ | $1+i$ | $0$ | $2i$ | $\sqrt2$ | $0$ | $\pi/4$ | $0$ |
@@ -533,12 +533,12 @@ As $\delta\to0$, the modulus tends to $0$, the boost diverges, and the larger sc
 
 ### What the Cases Show
 
-- The two complex components determine the polar data. In every invertible the four numbers $\varrho,\theta_{\mathrm{rpd}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ are read from $C_+$ and $C_-$ by the formulas of §*The Two Complex Components*, and $\lvert C_+\rvert$ and $\lvert C_-\rvert$ are the two scales.
-- The central rows have $Q_{\blacktriangledown}=0$, hence $C_+=C_-$. The elements $1+i$, $i$ and $-1$ have $\theta_{\mathrm{rpd}}=0$ and lie on the torus; the two components coincide and the phases add.
-- The elements $i$ and $ij$ are the two pure phases, with $\theta_{\mathrm{pha}}=\pi/2$ and $\theta_{\mathrm{phb}}=\pi/2$ respectively. Both have $\varrho=1$ and $\theta_{\mathrm{rpd}}=0$; the difference is the phase, not the modulus.
+- The two complex components determine the polar data. In every invertible the four numbers $\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ are read from $C_+$ and $C_-$ by the formulas of §*The Two Complex Components*, and $\lvert C_+\rvert$ and $\lvert C_-\rvert$ are the two scales.
+- The central rows have $Q_{\blacktriangledown}=0$, hence $C_+=C_-$. The elements $1+i$, $i$ and $-1$ have $\theta_{\mathrm{bst}}=0$ and lie on the torus; the two components coincide and the phases add.
+- The elements $i$ and $ij$ are the two pure phases, with $\theta_{\mathrm{pha}}=\pi/2$ and $\theta_{\mathrm{phb}}=\pi/2$ respectively. Both have $\varrho=1$ and $\theta_{\mathrm{bst}}=0$; the difference is the phase, not the modulus.
 - The elements $j$ and $-1$ lie on the boundary of the principal diamond. The first has $\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=-\pi/2$; the second is the corner $(\pi,0)$. The polar data are still unique there, because the boundary is taken half-open.
 - The hyperbolic line $\exp(j\ln2)$ has both phases zero and the boost $\ln2$. Its two scales are $2$ and $\tfrac12$, the two values of $\lvert C_\pm\rvert$.
-- The zero divisor $1+j$ has $C_-=0$, but no polar word. The family shows the rate $\varrho\to0$, $\theta_{\mathrm{rpd}}\to\infty$ with $\varrho e^{\theta_{\mathrm{rpd}}}\to2$.
+- The zero divisor $1+j$ has $C_-=0$, but no polar word. The family shows the rate $\varrho\to0$, $\theta_{\mathrm{bst}}\to\infty$ with $\varrho e^{\theta_{\mathrm{bst}}}\to2$.
 
 ## Summary of Notation
 
@@ -550,11 +550,11 @@ As $\delta\to0$, the modulus tends to $0$, the boost diverges, and the larger sc
 | $C_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | the two complex components |
 | $C_+C_-=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ | the product of the components |
 | $\varrho=\sqrt{\lvert C_+C_-\rvert}$ | the modulus |
-| $\theta_{\mathrm{rpd}}$ | the real boost |
+| $\theta_{\mathrm{bst}}$ | the real boost |
 | $\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ | the two phases, in the principal diamond |
-| $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{rpd}}+j\sinh\theta_{\mathrm{rpd}})$ | the real-hyperbolic factor |
+| $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$ | the real-hyperbolic factor |
 | $u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$ | the torus factor |
-| $\operatorname{Log}\breve Q=(\ln\varrho+i\theta_{\mathrm{pha}})+j(\theta_{\mathrm{rpd}}+i\theta_{\mathrm{phb}})$ | the principal logarithm |
+| $\operatorname{Log}\breve Q=(\ln\varrho+i\theta_{\mathrm{pha}})+j(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})$ | the principal logarithm |
 | $\mathsf M(\breve Q)$ | the block matrix $\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix}$ |
 | $\delta$ | the parameter of the boundary family of case 8 |
 

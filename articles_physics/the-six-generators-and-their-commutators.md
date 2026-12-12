@@ -36,10 +36,10 @@ $$
 Each is a pure vector with imaginary coefficients, so each is Hermitian, $K_{\imath}^{*}=K_{\imath}$. It exponentiates to the boost,
 
 $$
-\exp(\theta_{\mathrm{rpd}}K_{\vec u})=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u ,
+\exp(\theta_{\mathrm{rap}}K_{\vec u})=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u ,
 $$
 
-with the rapidity $\theta_{\mathrm{rpd}}$ and $\tanh\theta_{\mathrm{rpd}}=v$.
+with the rapidity $\theta_{\mathrm{rap}}$ and $\tanh\theta_{\mathrm{rap}}=v$.
 
 ### The Two Kinds, in One Table
 
@@ -251,7 +251,7 @@ The six generators are $J_{\imath}=\tfrac12\vec e_{\imath}$, anti-Hermitian and 
 | $\langle\cdot,\cdot\rangle_{\mathrm{tr}}$ | the trace form $\operatorname{Tr}(\mathsf{M}_2(T_a)\mathsf{M}_2(T_b))$ |
 | $B$ | the Killing form |
 | $C=\tfrac12(\vec K^{2}-\vec J^{2})$ | the quadratic Casimir in the anti-Hermitian convention |
-| $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{axr}}$ | rapidity and rotation angle |
+| $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{axr}}$ | rapidity and rotation angle |
 
 ## Further Reading
 

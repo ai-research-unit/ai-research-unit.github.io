@@ -124,13 +124,13 @@ So the sky is the boundary of every mass shell, and the statement "the massless 
 
 ### The Limit of the Boost
 
-A boost of rapidity $\theta_{\mathrm{rpd}}$ acting on a momentum of mass $m$ takes it to
+A boost of rapidity $\theta_{\mathrm{rap}}$ acting on a momentum of mass $m$ takes it to
 
 $$
-m\cosh\theta_{\mathrm{rpd}},\qquad m\sinh\theta_{\mathrm{rpd}},
+m\cosh\theta_{\mathrm{rap}},\qquad m\sinh\theta_{\mathrm{rap}},
 $$
 
-in the time and boost directions. As $\theta_{\mathrm{rpd}}\to\infty$ with $m$ fixed, both components grow without bound and the ratio tends to one: the momentum becomes null. So the null cone is reached at infinite rapidity, and it is a limit and not a value.
+in the time and boost directions. As $\theta_{\mathrm{rap}}\to\infty$ with $m$ fixed, both components grow without bound and the ratio tends to one: the momentum becomes null. So the null cone is reached at infinite rapidity, and it is a limit and not a value.
 
 ### The Contraction
 
