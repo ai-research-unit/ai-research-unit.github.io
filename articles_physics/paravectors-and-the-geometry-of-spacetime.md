@@ -23,7 +23,7 @@ $$
 (i\vec p)(i\vec p)=+\left(\vec p\cdot\vec p\right)e_t ,
 $$
 
-the minus of $\vec p\,\vec p=-(\vec p\cdot\vec p)e_t$ undone by the two factors of $i$. Three squares are in play and they must not be confused: the **Euclidean square** $\vec p\cdot\vec p=p_x^2+p_y^2+p_z^2$ is a number and is positive definite; the **algebra square** $\vec p\,\vec p=-(\vec p\cdot\vec p)e_t$ is an element and is negative definite; and the square of the **vector part**, $(i\vec p)(i\vec p)=+(\vec p\cdot\vec p)e_t$, is the third, positive again. The article writes $\vec p\cdot\vec p$ when a number is meant and $i\vec p$ when an element is meant. The letter $p$ is the source's and is reserved here for paravectors of $\mathcal{P}$; the corpus's canonical momentum is the tilded $\tilde p$, and its position four-vector is $\tilde R_\Phi$. The symbol $c$ is the speed of light in the medium, $\vec v$ is the particle velocity, $\vec u_v=\vec v/v$ and $\vec u_{\mathrm b}$ the unit directions of the velocity and of the boost, and $\theta_{\mathrm{rap}}$ the rapidity.
+the minus of $\vec p\,\vec p=-(\vec p\cdot\vec p)e_t$ undone by the two factors of $i$. Three squares are in play and they must not be confused: the **Euclidean square** $\vec p\cdot\vec p=p_x^2+p_y^2+p_z^2$ is a number and is positive definite; the **algebra square** $\vec p\,\vec p=-(\vec p\cdot\vec p)e_t$ is an element and is negative definite; and the square of the **vector part**, $(i\vec p)(i\vec p)=+(\vec p\cdot\vec p)e_t$, is the third, positive again. The article writes $\vec p\cdot\vec p$ when a number is meant and $i\vec p$ when an element is meant. The letter $p$ is the source's and is reserved here for paravectors of $\mathcal{P}$; the corpus's canonical momentum is the tilded $\tilde p$, and its position four-vector is $\tilde R_\Phi$. The symbol $c$ is the speed of light in the medium, $\vec v$ is the particle velocity, $\vec u_v=\vec v/v$ and $\vec u_{\mathrm b}$ the unit directions of the velocity and of the boost, and $\theta_{\mathrm{bst}}$ the rapidity.
 
 ## The Algebra of Physical Space Inside the Biquaternions
 
@@ -126,7 +126,7 @@ which is the corpus's polar-word statement $\tilde V_{\Phi}=i\,\mathcal B_{\Psi}
 **The frame rotor is a paravector.** The corpus's frame rotor $\tilde U_{\Psi,\mathrm b}$ of *Norm and Pairing Conventions* is a Hermitian element of norm one, so it is a scalar plus an imaginary vector: $\tilde U_{\Psi,\mathrm b}\in\mathbb{B}_{\Psi}=\mathcal{P}$, and the rotor is itself a paravector, the half-angle one. Its square is the proper velocity, and with $\vec u_{\mathrm b}=\vec u_v$,
 
 $$
-\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,i\vec u_v=\tilde V_{\Phi,\mathrm p},
+\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{bst}}\,e_t+\sinh\theta_{\mathrm{bst}}\,i\vec u_v=\tilde V_{\Phi,\mathrm p},
 $$
 
 a derived form, the half-angle identity read on $\mathcal{P}$, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$. The rotor is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$, and unimodular, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=1$; its inverse is its quaternion conjugate, $\tilde U_{\Psi,\mathrm b}^{-1}=\tilde U_{\Psi,\mathrm b}^{\natural}$, so the four-vector factor is $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}=\tilde V_{\Phi,\mathrm p}^{\natural}$. The two relations together give the chain $\tilde V_{\Phi,\mathrm p}=\tilde U_{\Psi,\mathrm b}^{2}$, $\mathcal B_{\Psi}=\tilde V_{\Phi,\mathrm p}^{-1}$, $\tilde V_{\Phi}=i\,\tilde V_{\Phi,\mathrm p}^{\natural}$.
@@ -135,7 +135,7 @@ a derived form, the half-angle identity read on $\mathcal{P}$, with $\gamma=\cos
 
 The computational advantage of the paravector interpretation is that the boost of a spacetime vector is a *product* rather than a two-sided operator with two factors.
 
-**Theorem (boost rule).** Let $\tilde U_{\Psi,\mathrm b}$ be a frame rotor of rapidity $\theta_{\mathrm{rap}}$ about the unit direction $\vec u_{\mathrm b}$, and $\tilde V_{\Phi,\mathrm p}=\tilde U_{\Psi,\mathrm b}^{2}$ the corresponding proper velocity. For a paravector $p=p_te_t+i\vec p$, split it into the part coplanar with the boost plane and the part orthogonal to it,
+**Theorem (boost rule).** Let $\tilde U_{\Psi,\mathrm b}$ be a frame rotor of rapidity $\theta_{\mathrm{bst}}$ about the unit direction $\vec u_{\mathrm b}$, and $\tilde V_{\Phi,\mathrm p}=\tilde U_{\Psi,\mathrm b}^{2}$ the corresponding proper velocity. For a paravector $p=p_te_t+i\vec p$, split it into the part coplanar with the boost plane and the part orthogonal to it,
 
 $$
 p_\parallel=p_te_t+i\left(\vec p\cdot\vec u_{\mathrm b}\right)\vec u_{\mathrm b} ,

@@ -131,10 +131,10 @@ The set of such rotors is the group $SL(2,\mathbb{C})$, the double cover of the 
 The different Lorentz transformations have rotors in different subspaces. A **pure boost** along the unit direction $\vec u_{\mathrm b}$ has the rotor
 
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b} \in \mathbb{B}_{\Psi} ,
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b} \in \mathbb{B}_{\Psi} ,
 $$
 
-which is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, and hence acts by $\tilde R_\Phi \mapsto \tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}$. The rapidity $\theta_{\mathrm{rap}}$ is related to the frame velocity $V = V\vec u_{\mathrm b}$ by
+which is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, and hence acts by $\tilde R_\Phi \mapsto \tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}$. The rapidity $\theta_{\mathrm{bst}}$ is related to the frame velocity $V = V\vec u_{\mathrm b}$ by
 
 $$
 \cosh\theta_{\mathrm{rap}} = \gamma_V, \qquad \sinh\theta_{\mathrm{rap}} = \gamma_V V, \qquad \tanh\theta_{\mathrm{rap}} = V, \qquad \gamma_V = \frac{1}{\sqrt{1 - V^2}} .
@@ -172,10 +172,10 @@ The free particle has a non-relativistic limit, and its transformation law has o
 
 ### Expanding the Boost Rotor
 
-Let the frame move with small velocity $V \ll 1$ along $\vec u_{\mathrm b}$, so that the rapidity is small, $\theta_{\mathrm{rap}} \approx V$. Expanding the boost rotor,
+Let the frame move with small velocity $V \ll 1$ along $\vec u_{\mathrm b}$, so that the rapidity is small, $\theta_{\mathrm{bst}} \approx V$. Expanding the boost rotor,
 
 $$
-\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b} = e_t + \frac{iV}{2}\,\vec u_{\mathrm b} + O\!\left(V^2\right) .
+\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b} = e_t + \frac{iV}{2}\,\vec u_{\mathrm b} + O\!\left(V^2\right) .
 $$
 
 To first order in $V$ the rotor is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, so the action on a material vector is $\tilde R_\Phi \mapsto \tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}$, and hence
@@ -261,7 +261,7 @@ The transcription is transparent under the isomorphism $\mathsf{M}_2$ of the alg
 | Four-momentum $p_{\imath} = (E, \vec p)$ | $\tilde{P}_{\Phi} = iE\,e_t + \vec p_\Phi$ | $\mathbb{B}_{\Phi}$ |
 | Four-force $f_{\imath}$ | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$ | $\mathbb{B}_{\Phi}$ |
 | Lorentz transformation $\Lambda_{\imath\jmath}$ | rotor conjugation $\tilde U_{\mathrm{lor}}(\cdot)\tilde U_{\mathrm{lor}}{}^{*}$ | rotor in $\mathbb{B}$ |
-| Boost | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | $\mathbb{B}_{\Psi}$ |
+| Boost | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | $\mathbb{B}_{\Psi}$ |
 | Spatial rotation | $R(\cdot)R^{*}$ | $\mathbb{B}_{H}$ |
 | Galilean boost (NR limit) | $(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) \mapsto (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \vec V r'_t$, $r'_t \mapsto r'_t$ | shear of $\mathbb{B}_{\Phi}$ |
 
@@ -301,7 +301,7 @@ The free particle occupies only the material sector, carries no internal vector,
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$ | Four-force; $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = 0$ for the free particle |
 | $\tilde U_{\mathrm{lor}} \in \mathbb{B}$, $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t$ | Lorentz rotor; frame transformation |
 | $\tilde R_\Phi \mapsto \tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation (frame change) |
-| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor, in $\mathbb{B}_{\Psi}$; $\tanh\theta_{\mathrm{rap}} = V$ |
+| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ | Boost rotor, in $\mathbb{B}_{\Psi}$; $\tanh\theta_{\mathrm{bst}} = V$ |
 | $R = \cos\frac{\theta_{\mathrm{rot}}}{2} + \sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | Rotation rotor, in $\mathbb{B}_{H}$ |
 | $\langle\tilde R_\Phi\rangle_{\natural} = \tilde R_\Phi\tilde{R}_\Phi^{\natural}$ | Biquaternion norm; invariant interval on $\mathbb{B}_{\Phi}$ |
 | $r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z - \vec V r'_t$ | Galilean shear (non-relativistic limit) |

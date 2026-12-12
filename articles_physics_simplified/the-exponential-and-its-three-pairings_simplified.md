@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-exponential-and-its-three-pairings.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Every invertible-off-the-cone element has one word — $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with $\tilde U_{\mathrm b}=\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$ and $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$, eight real parameters in a chart on the group of invertibles — and four factors can be bracketed in exactly three ways, giving three pairings whose first factors are a complex scalar, a real quaternion and a Hermitian positive element, only one of which is total.
+**Claim.** Every invertible-off-the-cone element has one word — $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with $\tilde U_{\mathrm b}=\exp(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b})$ and $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$, eight real parameters in a chart on the group of invertibles — and four factors can be bracketed in exactly three ways, giving three pairings whose first factors are a complex scalar, a real quaternion and a Hermitian positive element, only one of which is total.
 
 **The potency name.** The word exists off the null cone; on $\Sigma_{10}$ the unit factor is a **scaled unipotent**, $\tilde Q/Q_t=e_t+$ a nilpotent.
 

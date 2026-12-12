@@ -28,7 +28,7 @@ The objection must come first: any complex field can be written as modulus times
 The factors are of four different types, which is why the reading is a fluid and not a relabelling: the scale is real and central, the phase central imaginary, the boost Hermitian positive, the rotor a real unit quaternion. The word is
 
 $$
-\tilde U_{\Psi,\mathrm{b}}=\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{b}},\qquad
+\tilde U_{\Psi,\mathrm{b}}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm{b}},\qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
 
@@ -38,7 +38,7 @@ with $\varrho>0$, $-\tfrac{\pi}{2}<\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$, $\th
 |---|---|---|---|---|
 | $\varrho$ | real, positive | $\varrho>0$ | density, $\rho_{\mathrm{num}}=\varrho^{2}$ | the scale |
 | $e^{i\theta_{\mathrm{pha}}}$ | central imaginary | $-\tfrac{\pi}{2}<\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$ | action, $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | the phase |
-| $\tilde U_{\Psi,\mathrm{b}}$ | Hermitian positive | $\theta_{\mathrm{rap}}\ge0$, unit axis $\vec u_{\mathrm{b}}$ | four-velocity, $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm{b}}^{-2}$ | the boost |
+| $\tilde U_{\Psi,\mathrm{b}}$ | Hermitian positive | $\theta_{\mathrm{bst}}\ge0$, unit axis $\vec u_{\mathrm{b}}$ | four-velocity, $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm{b}}^{-2}$ | the boost |
 | $\tilde u_{\mathrm r}$ | real unit | $\theta_{\mathrm{rot}}\in[0,2\pi]$, unit axis $\vec u_{\mathrm r}$ | spin direction, $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | the rotor |
 
 The velocity and the spin are the two non-central factors, each read by its own bilinear; the boost is the Hermitian factor and the rotor the real-unitary one, so the algebra separates what a fluid separates — motion and internal rotation:

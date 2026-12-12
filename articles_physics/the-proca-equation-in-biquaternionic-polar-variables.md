@@ -120,11 +120,11 @@ $$
 \boxed{\;
 \tilde A_\Phi=
 \begin{cases}
-\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^2<0,\\[4pt]
-\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u)\,, & \langle\tilde A_\Phi\rangle_\natural=+\varrho^2>0,
+\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}},\vec u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^2<0,\\[4pt]
+\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}},\vec u)\,, & \langle\tilde A_\Phi\rangle_\natural=+\varrho^2>0,
 \end{cases}
 \qquad
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}
 \;}
 $$
 
@@ -318,7 +318,7 @@ so the boost is fixed by the amplitude and the whole spacetime dependence sits i
 
 $$
 \tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\,
-\tilde U_{\Psi,\mathrm b}\bigl(\theta_{\mathrm{rap}},\vec u_{\mathrm b}\bigr)\,
+\tilde U_{\Psi,\mathrm b}\bigl(\theta_{\mathrm{bst}},\vec u_{\mathrm b}\bigr)\,
 \tilde u_{\mathrm r}\bigl(\theta_{\mathrm{rot}},\vec u_{\mathrm r}\bigr),
 $$
 
@@ -412,7 +412,7 @@ with the second in the traceless part; for a fixed axis they reduce to a massive
 | $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ | Field-strength biquaternion |
 | $\Box_\Phi=\Delta_\Phi-\partial^2/\partial{r'_t}^2$ | d'Alembertian of the corpus |
 | $\partial/\partial R_t=-i\,\partial/\partial r'_t$ | The time-slot derivative |
-| $\tilde U_{\Psi,\mathrm b}$ | Boost, $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ |
+| $\tilde U_{\Psi,\mathrm b}$ | Boost, $\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ |
 | $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | Rapidity and boost axis |
 | $\vec u$ | Real unit vector, the direction of $\vec A$ on the spacelike branch |
 | $\varepsilon=\pm1$ | Sign of $a'_t$ on the timelike branch |

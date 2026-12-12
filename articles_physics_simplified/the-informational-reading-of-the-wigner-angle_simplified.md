@@ -9,10 +9,10 @@
 
 ### 1. A boost is not a channel, and the doubled scalar part is the test
 
-A state is $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ with $\vec s_\Psi$ real and $\lvert\vec s_\Psi\rvert<1$, and its doubled scalar part is one. Under a congruence $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ by a boost of rapidity $\theta_{\mathrm{rap}}$ whose axis makes the projection $s_\parallel$ with $\vec s_\Psi$,
+A state is $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ with $\vec s_\Psi$ real and $\lvert\vec s_\Psi\rvert<1$, and its doubled scalar part is one. Under a congruence $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ by a boost of rapidity $\theta_{\mathrm{bst}}$ whose axis makes the projection $s_\parallel$ with $\vec s_\Psi$,
 
 $$
-2\,\mathrm{Sc}\bigl(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi\bigr)=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}},
+2\,\mathrm{Sc}\bigl(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi\bigr)=\cosh\theta_{\mathrm{bst}}+s_\parallel\sinh\theta_{\mathrm{bst}},
 $$
 
 which is one only at $\theta_{\mathrm{rap}}=0$; every other boost moves the state off the slice, and a map that does not preserve the slice is not a map of the state space at all — its linear form is not trace-preserving and the image is not a state. The reading of that failure is not that boosts are unphysical: a boost is a change of frame, and a change of frame is not something an experimenter does to a system; the group of frame changes contains elements that are not operations, and a boost is one of them. The projective repair exists and is still not a channel: acting on the ball and renormalising gives a Möbius flow, which is not affine and does not preserve the Bures distance — the correct description of what an observer in another frame assigns, and not an operation any laboratory performs. The distinction between *what another frame assigns* and *what an operation does* is what the article keeps.

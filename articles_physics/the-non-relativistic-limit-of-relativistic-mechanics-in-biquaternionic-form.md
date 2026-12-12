@@ -196,7 +196,7 @@ The scale attaches once. Every element of the family $\tilde X_{\Phi}=\digamma_{
 | $E=\gamma m$, $\vec p=\gamma m\vec v$ | Energy and momentum; the components of $\tilde P_{\Phi}=m\tilde V_{\Phi}$ |
 | $\mathcal{E} = E-m = \left(\gamma-1\right)m$ | Excess energy; equal to $\frac{1}{2}mv^{2}$ after truncation |
 | $\rho=\gamma\rho_{0}$, $\vec j=\rho\vec v$ | Charge density and current of $\tilde J_{\Phi}=\rho_{0}\tilde V_{\Phi}$ |
-| $\theta_{\mathrm{rap}} = \operatorname{artanh}\beta$ | Rapidity; the additive parameter of the boost |
+| $\theta_{\mathrm{bst}} = \operatorname{artanh}\beta$ | Rapidity; the additive parameter of the boost |
 | $r'_{t} = t$ | Material time |
 
 ## Further Reading

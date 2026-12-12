@@ -42,7 +42,7 @@ $$
 
 ### The Trace
 
-The trace of a representation is its **character**, and on the maximal torus — a rotation by $\theta_{\mathrm{rot}}$ about an axis and a boost of rapidity $\theta_{\mathrm{rap}}$ along it — it factorises:
+The trace of a representation is its **character**, and on the maximal torus — a rotation by $\theta_{\mathrm{rot}}$ about an axis and a boost of rapidity $\theta_{\mathrm{bst}}$ along it — it factorises:
 
 $$
 \chi_{j_1,j_2}(\theta_{\mathrm{rot}},\theta_{\mathrm{rap}})
@@ -200,7 +200,7 @@ The finite-dimensional representations of the Lorentz algebra are labelled $(\tf
 | $(\tfrac{j_1}{2},\tfrac{j_2}{2})$, $(m,n)$ | the finite-dimensional labels |
 | $\chi_{j_1,j_2}$ | the character, the trace of the representation |
 | $\theta_{\mathrm{rot}}$ | the rotation angle of the torus element |
-| $\theta_{\mathrm{rap}}$ | the boost rapidity of the torus element |
+| $\theta_{\mathrm{bst}}$ | the boost rapidity of the torus element |
 | $d=\tfrac12(j_1+j_2)$ | the unitarity defect |
 | self-conjugate | $m=n$, so that $\overline{(m,n)}\cong(m,n)$ |
 | inertia | the number of positive and negative signs of an invariant form |

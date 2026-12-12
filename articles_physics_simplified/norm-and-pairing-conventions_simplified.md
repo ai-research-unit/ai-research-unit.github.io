@@ -54,10 +54,10 @@ $$
 
 of real dimension four, and the two conditions are independent: $\mathrm{U}(2)\cap\mathrm{SL}(2,\mathbb{C})=\mathrm{SU}(2)=S^{3}$; the set $\{H=1\}$ contains $\mathrm{U}(2)$ strictly (dimension seven against four); and $\mathbb{B}^{\times}_{1}$ does not contain $\mathrm{U}(2)$, since $\mathrm{U}(2)\not\subset\mathrm{SL}(2,\mathbb{C})$. A boost is a unit element and is not $*$-unitary: $\tilde U_{\Psi,\mathrm b}$ is $N$-norm one and $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}\neq e_t$. The glyph asserts the first and never the second; an article needing a $*$-unitary element states $\tilde Q^{*}\tilde Q=e_t$.
 
-The letter $u$ names a unit element and nothing else: never a velocity, a speed, a Lorentz factor or a rapidity (the letter of a motion is $v$, the four-velocity is $\tilde V_{\Phi}$). The exponential is $\exp(\cdot)$, never $e^{\cdot}$, since $e$ is the base. Coordinates carry the unit's letter and their direction's label, $\tilde U=U_te_t+U_x\vec e_x+U_y\vec e_y+U_z\vec e_z$ with $U_{\imath}=u_{\imath}+iu'_{\imath}$; subscripts may be added, $\tilde U_1,\tilde U_2$. The boost of rapidity $\theta_{\mathrm{rap}}$ along the unit $\vec u_{\mathrm b}$ is the Hermitian norm-one element
+The letter $u$ names a unit element and nothing else: never a velocity, a speed, a Lorentz factor or a rapidity (the letter of a motion is $v$, the four-velocity is $\tilde V_{\Phi}$). The exponential is $\exp(\cdot)$, never $e^{\cdot}$, since $e$ is the base. Coordinates carry the unit's letter and their direction's label, $\tilde U=U_te_t+U_x\vec e_x+U_y\vec e_y+U_z\vec e_z$ with $U_{\imath}=u_{\imath}+iu'_{\imath}$; subscripts may be added, $\tilde U_1,\tilde U_2$. The boost of rapidity $\theta_{\mathrm{bst}}$ along the unit $\vec u_{\mathrm b}$ is the Hermitian norm-one element
 
 $$
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}.
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}.
 $$
 
 ### 3. The polar word and the two norms it is read against
@@ -74,7 +74,7 @@ The modulus is the square root of the quaternionic norm, not of the Hermitian on
 
 ### 4. Four objects called a boost, and the four-momentum
 
-Four distinct objects carry the word, and the factor of two between them is the most common error in the corpus. The frame rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$ has exponent angle $\theta_{\mathrm{rap}}/2$ and acts linearly on a spinor by left multiplication; the four-vector factor $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})^{-2}=\cosh\theta_{\mathrm{rap}}e_t-i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ has exponent angle $-\theta_{\mathrm{rap}}$; the generator is the Hermitian element $\tfrac12 i\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ whose exponential is the frame rotor; and the rapidities are $\theta_{\mathrm{rap}}$ (kinematic) and $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$ for a four-vector element, whose word axis is opposite the frame axis. A four-vector is bilinear in the spinor, so the word stores the boost in the frame rotor and deposits it twice in the four-vector.
+Four distinct objects carry the word, and the factor of two between them is the most common error in the corpus. The frame rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$ has exponent angle $\theta_{\mathrm{bst}}/2$ and acts linearly on a spinor by left multiplication; the four-vector factor $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})^{-2}=\cosh\theta_{\mathrm{bst}}e_t-i\sinh\theta_{\mathrm{bst}}\vec u_{\mathrm b}$ has exponent angle $-\theta_{\mathrm{bst}}$; the generator is the Hermitian element $\tfrac12 i\theta_{\mathrm{bst}}\vec u_{\mathrm b}$ whose exponential is the frame rotor; and the rapidities are $\theta_{\mathrm{rap}}$ (kinematic) and $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$ for a four-vector element, whose word axis is opposite the frame axis. A four-vector is bilinear in the spinor, so the word stores the boost in the frame rotor and deposits it twice in the four-vector.
 
 With $\tilde P_{\Phi}=i(E)e_t+\vec p$, $E=m\cosh\theta_{\mathrm{rap}}$ and $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_p$,
 
@@ -82,7 +82,7 @@ $$
 \tilde P_{\Phi}=im\,\mathcal B_{\Psi},\quad \mathcal B_{\Psi}=e^{-i\theta_{\mathrm{rap}}\vec u_p},\quad \varrho e^{i\theta_{\mathrm{pha}}}=im,\quad \Theta=-i\theta_{\mathrm{rap}},\quad \vec U=\vec u_p,
 $$
 
-with $B=\lvert\vec p\rvert$ and eigenvalues $\eta_{\pm}=Q_t\pm iB=im\,e^{\pm\theta_{\mathrm{rap}}}$. Since $\vec u_p^{2}=-e_t$, $\mathcal B_{\Psi}=\cosh\theta_{\mathrm{rap}}e_t-i\sinh\theta_{\mathrm{rap}}\vec u_p$: its scalar part is real and at least one, the $i$ sits only on the bivector term, and it is not a phase. Three errors to avoid: writing $\Theta=+i\theta_{\mathrm{rap}}$ swaps the eigenvalues; using $\theta_{\mathrm{rap}}$ for the word parameter when the element is a four-vector halves the rapidity; taking the frame rotor for the four-vector factor gives $im\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$, a four-vector of rapidity $\theta_{\mathrm{rap}}/2$. The Hamilton axis points along the momentum, the word's axis in $\mathcal B_{\Psi}$ opposite it.
+with $B=\lvert\vec p\rvert$ and eigenvalues $\eta_{\pm}=Q_t\pm iB=im\,e^{\pm\theta_{\mathrm{rap}}}$. Since $\vec u_p^{2}=-e_t$, $\mathcal B_{\Psi}=\cosh\theta_{\mathrm{rap}}e_t-i\sinh\theta_{\mathrm{rap}}\vec u_p$: its scalar part is real and at least one, the $i$ sits only on the bivector term, and it is not a phase. Three errors to avoid: writing $\Theta=+i\theta_{\mathrm{rap}}$ swaps the eigenvalues; using $\theta_{\mathrm{rap}}$ for the word parameter when the element is a four-vector halves the rapidity; taking the frame rotor for the four-vector factor gives $im\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$, a four-vector of rapidity $\theta_{\mathrm{bst}}/2$. The Hamilton axis points along the momentum, the word's axis in $\mathcal B_{\Psi}$ opposite it.
 
 ### 5. Trace, determinant and the Born ratio
 

@@ -22,19 +22,19 @@ Everything is the one identity $[\vec e_\alpha,\vec e_\beta]=2\vec e_\alpha\time
 
 ### 2. The product of two boosts, exactly
 
-With $\tilde B_i=\cosh a_i+i\sinh a_i\vec u_i$, $a_i=\tfrac12\theta_{\mathrm{rap},i}$, and $\vec u_1\cdot\vec u_2=\cos\theta$, and using $\vec u_1\vec u_2=-\cos\theta+\vec u_1\times\vec u_2$,
+With $\tilde B_i=\cosh a_i+i\sinh a_i\vec u_i$, $a_i=\tfrac12\theta_{\mathrm{bst},i}$, and $\vec u_1\cdot\vec u_2=\cos\theta$, and using $\vec u_1\vec u_2=-\cos\theta+\vec u_1\times\vec u_2$,
 
 $$
 \tilde B_1\tilde B_2=\underbrace{\bigl(\cosh a_1\cosh a_2+\cos\theta\sinh a_1\sinh a_2\bigr)}_{\text{scalar}}+\underbrace{\bigl(-\sinh a_1\sinh a_2\,\vec u_1\times\vec u_2\bigr)}_{\text{real vector}}+i\underbrace{\bigl(\sinh a_1\cosh a_2\vec u_1+\cosh a_1\sinh a_2\vec u_2\bigr)}_{\text{imaginary vector}}.
 $$
 
-The three parts are exactly the three pieces the Cartan word needs: the scalar part is real and positive and equals $\cosh\tfrac{\theta_{\mathrm{rap},12}}{2}\cos\tfrac{\theta_{\mathrm{wgn}}}{2}$, the product of the resulting boost's half-rapidity factor and the rotation's half-angle factor; the real vector part is proportional to $\vec u_1\times\vec u_2$ and is the rotation; the imaginary vector part is the resulting boost's direction. So a product of two boosts is never a boost: the real vector part is nonzero exactly when $\vec u_1\times\vec u_2\neq0$ and both rapidities are nonzero — the bracket table read off a product. The exact statements are
+The three parts are exactly the three pieces the Cartan word needs: the scalar part is real and positive and equals $\cosh\tfrac{\theta_{\mathrm{bst},12}}{2}\cos\tfrac{\theta_{\mathrm{wgn}}}{2}$, the product of the resulting boost's half-rapidity factor and the rotation's half-angle factor; the real vector part is proportional to $\vec u_1\times\vec u_2$ and is the rotation; the imaginary vector part is the resulting boost's direction. So a product of two boosts is never a boost: the real vector part is nonzero exactly when $\vec u_1\times\vec u_2\neq0$ and both rapidities are nonzero — the bracket table read off a product. The exact statements are
 
 $$
-\cos\tfrac{\theta_{\mathrm{wgn}}}{2}=\frac{S}{\sqrt{S^{2}+\lvert\vec v\rvert^{2}}},\qquad \tan\tfrac{\theta_{\mathrm{wgn}}}{2}=\frac{\lvert\vec v\rvert}{S},\qquad \cosh\theta_{\mathrm{rap},12}=\cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}+\cos\theta\,\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2},
+\cos\tfrac{\theta_{\mathrm{wgn}}}{2}=\frac{S}{\sqrt{S^{2}+\lvert\vec v\rvert^{2}}},\qquad \tan\tfrac{\theta_{\mathrm{wgn}}}{2}=\frac{\lvert\vec v\rvert}{S},\qquad \cosh\theta_{\mathrm{bst},12}=\cosh\theta_{\mathrm{bst},1}\cosh\theta_{\mathrm{bst},2}+\cos\theta\,\sinh\theta_{\mathrm{bst},1}\sinh\theta_{\mathrm{bst},2},
 $$
 
-with $S$ the scalar part, $\vec v$ the real vector part, and $\theta_{\mathrm{rap},12}$ the resulting rapidity; the form is not an ansatz, since writing the product as $\tilde R\tilde B_{12}$ puts all of $\vec v$ in the rotation's half-angle and all of the imaginary part in the boost's half-rapidity, giving $\tan\tfrac{\theta_{\mathrm{wgn}}}{2}=\lvert\vec v\rvert/S$ and $\cosh^{2}\tfrac{\theta_{\mathrm{rap},12}}{2}=S^{2}+\lvert\vec v\rvert^{2}$. Verified against a polar decomposition of the matrix product to $10^{-10}$ on random pairs, with the axis anti-parallel to $\vec u_1\times\vec u_2$ to machine precision.
+with $S$ the scalar part, $\vec v$ the real vector part, and $\theta_{\mathrm{rap},12}$ the resulting rapidity; the form is not an ansatz, since writing the product as $\tilde R\tilde B_{12}$ puts all of $\vec v$ in the rotation's half-angle and all of the imaginary part in the boost's half-rapidity, giving $\tan\tfrac{\theta_{\mathrm{wgn}}}{2}=\lvert\vec v\rvert/S$ and $\cosh^{2}\tfrac{\theta_{\mathrm{bst},12}}{2}=S^{2}+\lvert\vec v\rvert^{2}$. Verified against a polar decomposition of the matrix product to $10^{-10}$ on random pairs, with the axis anti-parallel to $\vec u_1\times\vec u_2$ to machine precision.
 
 The statement to carry: two boosts along different directions compose to a boost plus a rotation about the axis perpendicular to both, with rotation angle of order $\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}$ — the bracket table with the parameters put back, and all the physics the exact formula is used for.
 
@@ -46,7 +46,7 @@ $$
 \ln\bigl(e^{\tilde X}e^{\tilde Y}\bigr)=\tilde X+\tilde Y+\tfrac12[\tilde X,\tilde Y]+\tfrac1{12}\bigl[\tilde X,[\tilde X,\tilde Y]\bigr]-\tfrac1{12}\bigl[\tilde Y,[\tilde X,\tilde Y]\bigr]+\ldots
 $$
 
-The first two terms are the naive addition of parameters; the third is the first correction, and it is a commutator — so the failure of additivity is not an accident of the parametrisation but the first term after the linear one. For two boosts, $\tilde X=ia\vec u_1$ and $\tilde Y=ib\vec u_2$, $[\tilde X,\tilde Y]=-2ab\,\vec u_1\times\vec u_2$, a real vector and therefore a rotation generator, of coefficient $ab\sin\theta$; exponentiating a rotation generator of coefficient $m$ rotates through $2m$, so the first correction is a rotation through $2ab\sin\theta=\tfrac12\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}\sin\theta$ — exactly the leading term of the Thomas–Wigner angle, so the series and the closed form are the same statement at different orders.
+The first two terms are the naive addition of parameters; the third is the first correction, and it is a commutator — so the failure of additivity is not an accident of the parametrisation but the first term after the linear one. For two boosts, $\tilde X=ia\vec u_1$ and $\tilde Y=ib\vec u_2$, $[\tilde X,\tilde Y]=-2ab\,\vec u_1\times\vec u_2$, a real vector and therefore a rotation generator, of coefficient $ab\sin\theta$; exponentiating a rotation generator of coefficient $m$ rotates through $2m$, so the first correction is a rotation through $2ab\sin\theta=\tfrac12\theta_{\mathrm{bst},1}\theta_{\mathrm{bst},2}\sin\theta$ — exactly the leading term of the Thomas–Wigner angle, so the series and the closed form are the same statement at different orders.
 
 Verified in the matrix model: with $a=b=10^{-3}$ and perpendicular axes the residual $\lVert e^{\tilde X}e^{\tilde Y}-\exp(\tilde X+\tilde Y+\tfrac12[\tilde X,\tilde Y])\rVert$ is $3.3\times10^{-10}$; with $a=b=10^{-2}$ it is $3.4\times10^{-7}$, larger by the expected factor $10^{3}$, so the residual is $O(a^{3})$ and not $O(a^{2})$. The rotation part extracted by polar decomposition is $4.99167\times10^{-3}$ at $a=b=0.05$ against $2a^{2}=5.0\times10^{-3}$.
 
@@ -61,7 +61,7 @@ Because $[\mathfrak p,\mathfrak p]\subset\mathfrak k$ is not zero, $\exp(\mathfr
 For small rapidities
 
 $$
-\theta_{\mathrm{wgn}}=\tfrac12\,\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}\,\sin\theta+O(\theta^{3}),
+\theta_{\mathrm{wgn}}=\tfrac12\,\theta_{\mathrm{bst},1}\theta_{\mathrm{bst},2}\,\sin\theta+O(\theta^{3}),
 $$
 
 with $\theta$ the angle between the directions; verified numerically — at $\theta_{\mathrm{rap},1}=\theta_{\mathrm{rap},2}=10^{-3}$ the computed angle agrees to six significant figures, and at $0.05$ to four. The factor $\tfrac12$ is one line: $\lvert\vec v\rvert=\sinh\tfrac{\theta_1}{2}\sinh\tfrac{\theta_2}{2}\sin\theta\approx\tfrac{\theta_1\theta_2}{4}\sin\theta$ while $S\to1$, so $\tan\tfrac{\theta_{\mathrm{wgn}}}{2}$ is half the angle — and the same half appears from the commutator, since the BCH series puts $\tfrac12$ in front of the bracket.
@@ -87,13 +87,13 @@ A particle boosted along one direction and then along another has its spin rotat
 
 1. The bracket table, all of it from $[\vec e_\alpha,\vec e_\beta]=2\vec e_\alpha\times\vec e_\beta$ and the factor $i$, has $[K,K]=-\epsilon J$: two boosts bracket to a rotation.
 2. The product of two boosts splits into a positive scalar, a real vector along $\vec u_1\times\vec u_2$ (the rotation) and an imaginary vector (the resulting boost), with $\tan\tfrac{\theta_{\mathrm{wgn}}}{2}=\lvert\vec v\rvert/S$ verified to $10^{-10}$.
-3. The Baker–Campbell–Hausdorff series makes the failure quantitative, its first correction being a rotation through $\tfrac12\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}\sin\theta$, with residual $O(a^{3})$ at $3.3\times10^{-10}$ and $3.4\times10^{-7}$.
+3. The Baker–Campbell–Hausdorff series makes the failure quantitative, its first correction being a rotation through $\tfrac12\theta_{\mathrm{bst},1}\theta_{\mathrm{bst},2}\sin\theta$, with residual $O(a^{3})$ at $3.3\times10^{-10}$ and $3.4\times10^{-7}$.
 4. Because $[\mathfrak p,\mathfrak p]\subset\mathfrak k$ is nonzero, the boosts are not closed, which is why they are a submanifold and not a subgroup and why rapidities do not add.
 5. The angle is $\tfrac12\theta_1\theta_2\sin\theta$ at small rapidity, tends to the geometric angle at equal large rapidity ($1.570615$ against $1.570796$ at rapidity $10$), depends on the order, and saturates.
 
 ## One-Sentence Version
 
-Two boosts multiply to a boost and a Thomas–Wigner rotation about the axis perpendicular to both directions, of size $\tfrac12\theta_{\mathrm{rap},1}\theta_{\mathrm{rap},2}\sin\theta$ at small rapidity — the single fact that $[K,K]\neq0$, and the reason boosts are a submanifold rather than a subgroup.
+Two boosts multiply to a boost and a Thomas–Wigner rotation about the axis perpendicular to both directions, of size $\tfrac12\theta_{\mathrm{bst},1}\theta_{\mathrm{bst},2}\sin\theta$ at small rapidity — the single fact that $[K,K]\neq0$, and the reason boosts are a submanifold rather than a subgroup.
 
 ## What This Simplification Omits
 

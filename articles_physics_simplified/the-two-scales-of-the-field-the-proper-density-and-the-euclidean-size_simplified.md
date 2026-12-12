@@ -79,7 +79,7 @@ So the ratio is the flow's Lorentz factor and transforms as one, and "the Euclid
 
 ### 5. The size *is* the current's time component at the spinor rung
 
-The current is $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ with $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm{b}}^{-2}$ and $\tilde U_{\Psi,\mathrm{b}}^{-2}=\cosh\theta_{\mathrm{rap}}-i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{b}}$, so
+The current is $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ with $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm{b}}^{-2}$ and $\tilde U_{\Psi,\mathrm{b}}^{-2}=\cosh\theta_{\mathrm{bst}}-i\sinh\theta_{\mathrm{bst}}\vec u_{\mathrm{b}}$, so
 
 $$
 \tilde J_{\Phi}=i\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v .
@@ -129,7 +129,7 @@ The fourth and last rows are one statement: a zero divisor has $\lvert N\rvert=0
 
 For the vector row $N(\tilde A_{\Phi})=-m^{2}$, $\varrho=m$, $\langle\tilde A_{\Phi}\rangle_{*}=m^{2}\cosh2\theta_{\mathrm{rap}}$: the modulus is the mass and the density is the mass, while the Euclidean size is the energy squared at that rapidity. The sign in $\sqrt{-N}$ is what makes $\varrho$ real and positive on the timelike branch, where the norm is negative; each column is an exact identity for its carrier, and the difference between rows is the action of the boost on that carrier, not a hierarchy of accuracy.
 
-One boost, two angles, and the difference is how the carrier transforms: a spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{rap}}$ enters at half the rapidity; a four-vector by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at full rapidity. Hence $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ on a spinor and $\lvert N(\tilde A_{\Phi})\rvert\cosh2\theta_{\mathrm{rap}}$ on a four-vector, both for an element boosted from rest by $\theta_{\mathrm{rap}}$. For the vector, with $\tilde A_{\Phi}=m(i\cosh\theta_{\mathrm{rap}}e_t+\sinh\theta_{\mathrm{rap}}\vec u)$: $N=-m^{2}(\cosh^{2}-\sinh^{2})=-m^{2}$ and $\langle\cdot\rangle_{*}=m^{2}(\cosh^{2}+\sinh^{2})=m^{2}\cosh2\theta_{\mathrm{rap}}$. The factor of two is the carrier's: the four-vector carries the boost twice, once in each factor of the congruence — which explains why the vector-case ratio is $\cosh\theta_{\mathrm{rap},w}$ and not $\cosh\theta_{\mathrm{rap}}$, by the half-angle and not by a convention.
+One boost, two angles, and the difference is how the carrier transforms: a spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{bst}}$ enters at half the rapidity; a four-vector by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at full rapidity. Hence $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ on a spinor and $\lvert N(\tilde A_{\Phi})\rvert\cosh2\theta_{\mathrm{rap}}$ on a four-vector, both for an element boosted from rest by $\theta_{\mathrm{rap}}$. For the vector, with $\tilde A_{\Phi}=m(i\cosh\theta_{\mathrm{rap}}e_t+\sinh\theta_{\mathrm{rap}}\vec u)$: $N=-m^{2}(\cosh^{2}-\sinh^{2})=-m^{2}$ and $\langle\cdot\rangle_{*}=m^{2}(\cosh^{2}+\sinh^{2})=m^{2}\cosh2\theta_{\mathrm{rap}}$. The factor of two is the carrier's: the four-vector carries the boost twice, once in each factor of the congruence — which explains why the vector-case ratio is $\cosh\theta_{\mathrm{rap},w}$ and not $\cosh\theta_{\mathrm{rap}}$, by the half-angle and not by a convention.
 
 ## What the Article Does Not Claim
 

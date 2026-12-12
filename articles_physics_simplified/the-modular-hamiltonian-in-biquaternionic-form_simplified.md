@@ -144,7 +144,7 @@ $$
 G_1=i\vec e_x\in\mathbb{B}_{\Psi},\qquad G_1^{2}=e_t,\qquad G_1^{\dagger}=G_1,
 $$
 
-with rotor $\tilde U_{\Psi,\mathrm{b}}(\theta_{\mathrm{rap}})=\exp(\tfrac{\theta_{\mathrm{rap}}}{2}G_1)=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec e_x$ ($\theta_{\mathrm{rap}}$ the rapidity) acting on the material sector by conjugation, $\tilde R_{\Phi}\mapsto\tilde U_{\Psi,\mathrm{b}}\tilde R_{\Phi}\tilde U_{\Psi,\mathrm{b}}$. Since Bisognano–Wichmann gives $\mathcal{M}_{\mathrm{mod}}=\exp(-2\pi G_1)$,
+with rotor $\tilde U_{\Psi,\mathrm{b}}(\theta_{\mathrm{bst}})=\exp(\tfrac{\theta_{\mathrm{bst}}}{2}G_1)=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}+i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec e_x$ ($\theta_{\mathrm{bst}}$ the rapidity) acting on the material sector by conjugation, $\tilde R_{\Phi}\mapsto\tilde U_{\Psi,\mathrm{b}}\tilde R_{\Phi}\tilde U_{\Psi,\mathrm{b}}$. Since Bisognano–Wichmann gives $\mathcal{M}_{\mathrm{mod}}=\exp(-2\pi G_1)$,
 
 $$
 \tilde H_{\Psi,\mathrm{modular},W}=2\pi G_1=2\pi i\vec e_x,
@@ -152,7 +152,7 @@ $$
 
 and the two wedges have opposite orientation: the generator whose flow is future-directed on the right is past-directed on the left, so $\tilde H_{\Psi,\mathrm{modular},L}=-\tilde H_{\Psi,\mathrm{modular},R}$ and "the wedge modular Hamiltonian" is wedge-dependent, while the norm entering the temperature is the same.
 
-Three checks, recomputed symbolically: the rotor is the boost, $r'_t\mapsto r'_t\cosh\theta_{\mathrm{rap}}-r_x\sinh\theta_{\mathrm{rap}}$, $r_x\mapsto r_x\cosh\theta_{\mathrm{rap}}-r'_t\sinh\theta_{\mathrm{rap}}$, with $\langle\tilde U_{\Psi,\mathrm{b}}\tilde R_{\Phi}\tilde U_{\Psi,\mathrm{b}}\rangle_{\natural}=\langle\tilde R_{\Phi}\rangle_{\natural}$; the generator is $G_1$ through the anticommutator, $\frac{d}{d\theta_{\mathrm{rap}}}(\cdot)|_{0}=\tfrac12\{G_1,\tilde R_{\Phi}\}$, whose exponentiation reproduces the rotor action with $\delta_{G_1}=\tfrac12\{G_1,\cdot\}$; and the commutator $[G_1,\tilde R_{\Phi}]$ is *not* the boost — it vanishes on the boost plane $r_y=r_z=0$ and in general generates a rotation in the orthogonal plane,
+Three checks, recomputed symbolically: the rotor is the boost, $r'_t\mapsto r'_t\cosh\theta_{\mathrm{rap}}-r_x\sinh\theta_{\mathrm{rap}}$, $r_x\mapsto r_x\cosh\theta_{\mathrm{rap}}-r'_t\sinh\theta_{\mathrm{rap}}$, with $\langle\tilde U_{\Psi,\mathrm{b}}\tilde R_{\Phi}\tilde U_{\Psi,\mathrm{b}}\rangle_{\natural}=\langle\tilde R_{\Phi}\rangle_{\natural}$; the generator is $G_1$ through the anticommutator, $\frac{d}{d\theta_{\mathrm{bst}}}(\cdot)|_{0}=\tfrac12\{G_1,\tilde R_{\Phi}\}$, whose exponentiation reproduces the rotor action with $\delta_{G_1}=\tfrac12\{G_1,\cdot\}$; and the commutator $[G_1,\tilde R_{\Phi}]$ is *not* the boost — it vanishes on the boost plane $r_y=r_z=0$ and in general generates a rotation in the orthogonal plane,
 
 $$
 [G_1,\tilde R_{\Phi}]=(0,0,-2ir_z,2ir_y).

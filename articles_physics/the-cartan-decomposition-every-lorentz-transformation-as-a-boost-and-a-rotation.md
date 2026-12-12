@@ -28,7 +28,7 @@ $$
 with
 
 $$
-\tilde U_{\Psi}=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),
+\tilde U_{\Psi}=\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr),
 \qquad
 \tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
@@ -39,7 +39,7 @@ and $\vec u_{\mathrm b},\vec u_{\mathrm r}$ unit real vectors. The boost factor 
 
 | factor | lies in | condition | parameters |
 |---|---|---|---|
-| $\tilde U_\Psi$ | $\mathbb{B}_\Psi\cap G$ | Hermitian, positive, det $1$ | $\theta_{\mathrm{rap}}\in[0,\infty)$, $\vec u_{\mathrm b}\in S^{2}$ |
+| $\tilde U_\Psi$ | $\mathbb{B}_\Psi\cap G$ | Hermitian, positive, det $1$ | $\theta_{\mathrm{bst}}\in[0,\infty)$, $\vec u_{\mathrm b}\in S^{2}$ |
 | $\tilde u_{\mathrm r}$ | $SU(2)\subset\mathbb{B}_H$ | $*$-unitary, real coefficients | $\theta_{\mathrm{rot}}\in[0,2\pi]$, $\vec u_{\mathrm r}\in S^{2}$ |
 
 The two factors are not interchangeable and they are not symmetric in their roles: the boost factor is the unique positive Hermitian square root of something, and the rotation factor is a leftover.
@@ -189,7 +189,7 @@ $G\cong\mathbb{R}^{3}\times SU(2)$ is a diffeomorphism, so $G$ is connected, sim
 
 ### The Identity
 
-$\tilde U_{\mathrm{lor}}=e_t$ has $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{rot}}=0$. The boost direction and the rotation axis are both undefined at that point, and the word's parameters are not coordinates there in the strict sense: the map from parameters to elements is not injective on a neighbourhood of the origin of the direction spheres. This is the usual defect of a spherical parametrisation and it is repaired by using the vector parameters $\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and $\theta_{\mathrm{rot}}\vec u_{\mathrm r}$, which are single-valued.
+$\tilde U_{\mathrm{lor}}=e_t$ has $\theta_{\mathrm{bst}}=0$ and $\theta_{\mathrm{rot}}=0$. The boost direction and the rotation axis are both undefined at that point, and the word's parameters are not coordinates there in the strict sense: the map from parameters to elements is not injective on a neighbourhood of the origin of the direction spheres. This is the usual defect of a spherical parametrisation and it is repaired by using the vector parameters $\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and $\theta_{\mathrm{rot}}\vec u_{\mathrm r}$, which are single-valued.
 
 ### The Central Elements
 

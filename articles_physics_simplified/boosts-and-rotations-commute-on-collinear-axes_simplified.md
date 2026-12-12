@@ -3,14 +3,14 @@
 ----> <a href="../articles_physics/boosts-and-rotations-commute-on-collinear-axes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A boost and a rotation commute exactly when their axes are collinear, or when one factor is the identity, and the criterion is the one-line commutator $[\tilde U_\Psi,\tilde u_{\mathrm r}]=2i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}(\vec u_{\mathrm b}\times\vec u_{\mathrm r})$; the elements that can be written as such a product are exactly the normal elements, which are the unitarily diagonalisable ones, form a four-dimensional submanifold rather than a subgroup, and have both physically named numbers in their spectrum.
+**Claim.** A boost and a rotation commute exactly when their axes are collinear, or when one factor is the identity, and the criterion is the one-line commutator $[\tilde U_\Psi,\tilde u_{\mathrm r}]=2i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}(\vec u_{\mathrm b}\times\vec u_{\mathrm r})$; the elements that can be written as such a product are exactly the normal elements, which are the unitarily diagonalisable ones, form a four-dimensional submanifold rather than a subgroup, and have both physically named numbers in their spectrum.
 
 ## The Load-Bearing Ideas
 
 ### 1. The commutator, and the three ways it vanishes
 
 $$
-\tilde U_\Psi=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},\qquad \tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
+\tilde U_\Psi=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}+i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b},\qquad \tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
 
 with $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit vectors, $\vec u^{2}=-e_t$ for each. Writing $a=\tfrac12\theta_{\mathrm{rap}}$ and $b=\tfrac12\theta_{\mathrm{rot}}$, the two products differ only in the last term, $\vec u_{\mathrm b}\vec u_{\mathrm r}$ against $\vec u_{\mathrm r}\vec u_{\mathrm b}$, and for two real pure quaternions $\vec u_{\mathrm b}\vec u_{\mathrm r}-\vec u_{\mathrm r}\vec u_{\mathrm b}=2\vec u_{\mathrm b}\times\vec u_{\mathrm r}$, so

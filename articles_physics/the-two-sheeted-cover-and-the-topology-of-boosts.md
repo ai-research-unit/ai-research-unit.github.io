@@ -48,10 +48,10 @@ $$
 B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}
 =\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}\neq\tilde U_{\Psi,\mathrm b}.
 $$
-The two words are the left and the right polar decompositions of the same rotor. They share the rotation factor and differ in the boost: the rapidity magnitude is the same, the axis is $\tilde u_{\mathrm r}^{-1}\vec u\,\tilde u_{\mathrm r}$. Only the rotation factor and the Wigner angle are independent of the complete polar decomposition. A **pure boost** of rapidity $\theta_{\mathrm{rap}}$ along the unit real vector $\vec u$ is
+The two words are the left and the right polar decompositions of the same rotor. They share the rotation factor and differ in the boost: the rapidity magnitude is the same, the axis is $\tilde u_{\mathrm r}^{-1}\vec u\,\tilde u_{\mathrm r}$. Only the rotation factor and the Wigner angle are independent of the complete polar decomposition. A **pure boost** of rapidity $\theta_{\mathrm{bst}}$ along the unit real vector $\vec u$ is
 
 $$
-B(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u,
+B(\theta_{\mathrm{bst}},\vec u) = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\,\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u,
 \qquad
 B\in\mathbb{B}_{\Psi},
 \qquad
@@ -183,7 +183,7 @@ This is the familiar belt or plate trick: a rotation by $2\pi$ of an object atta
 
 ## The Topology of the Boost Manifold
 
-The boosts are the other factor of the polar decomposition, and their manifold is simpler. A pure boost of rapidity $\theta_{\mathrm{rap}}$ along the unit direction $\vec u$ has the rotor
+The boosts are the other factor of the polar decomposition, and their manifold is simpler. A pure boost of rapidity $\theta_{\mathrm{bst}}$ along the unit direction $\vec u$ has the rotor
 
 $$
 B(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\,\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u
@@ -205,7 +205,7 @@ the image of the exponential map on the three-dimensional space of pure imaginar
 The exponential parametrization is global and injective from $\mathbb{R}^3$ onto the boosts, because for a pure imaginary vector $\vec w = i\theta_{\mathrm{rap}}\vec u$ the exponential is the closed form above, and
 
 $$
-B(\theta_{\mathrm{rap}},\vec u)\,B(\xi,\vec u) = B(\theta_{\mathrm{rap}}+\xi,\vec u)
+B(\theta_{\mathrm{bst}},\vec u)\,B(\xi,\vec u) = B(\theta_{\mathrm{bst}}+\xi,\vec u)
 $$
 
 for collinear directions; the rapidity is the additive coordinate on each line. The boosts therefore form a **symmetric space**
@@ -241,12 +241,12 @@ and its third homotopy group is $\pi_3(S^3) = \mathbb{Z}$, carried by the compac
 Boosts do not form a group. The product of two boost rotors is a unit-norm rotor, hence by the right polar decomposition a rotation times a boost,
 
 $$
-B(\theta_{\mathrm{rap},1},\vec u_x)\,B(\theta_{\mathrm{rap},2},\vec u_y) = \tilde u_{\mathrm r}(\theta_{\mathrm{wgn}},\vec u_{\mathrm r2})\,B_{\mathrm{right}}(\theta_{\mathrm{rap},\mathrm{eff}},\vec u_{\mathrm{eff}}),
+B(\theta_{\mathrm{bst},1},\vec u_x)\,B(\theta_{\mathrm{bst},2},\vec u_y) = \tilde u_{\mathrm r}(\theta_{\mathrm{wgn}},\vec u_{\mathrm r2})\,B_{\mathrm{right}}(\theta_{\mathrm{rap},\mathrm{eff}},\vec u_{\mathrm{eff}}),
 $$
 
 where $\tilde u_{\mathrm r}$ is the rotation factor and $B_{\mathrm{right}}$ is the right polar boost, the rotation-conjugate of the corpus boost $\tilde U_{\Psi,\mathrm b}$; the angle $\theta_{\mathrm{wgn}}$ is the same in either word. The rotation factor is present whenever the two boost directions are not collinear. This rotation is the **Thomas–Wigner rotation**; it is the group-theoretic statement that the boost manifold is not a subgroup, and it is the physical face of the fact recorded above, that the topology and the non-closure both come from the rotation directions.
 
-For two boosts of equal rapidity $\theta_{\mathrm{rap}}$ whose directions make an angle $\theta$, the Wigner rotation axis is the normal to the plane of the two directions and the Wigner angle $\theta_{\mathrm{wgn}}$ is given by
+For two boosts of equal rapidity $\theta_{\mathrm{bst}}$ whose directions make an angle $\theta$, the Wigner rotation axis is the normal to the plane of the two directions and the Wigner angle $\theta_{\mathrm{wgn}}$ is given by
 
 $$
 \boxed{\;
@@ -319,7 +319,7 @@ It is worth being precise about what is *not* claimed here. The sign that a roto
 
 ## What the Algebra Supplies and What Is Standard
 
-**Supplied by the algebra.** The explicit rotor parametrization of the cover, and therefore the concrete loop $R(\theta_{\mathrm{rot}}) = \cos(\theta_{\mathrm{rot}}/2)+\sin(\theta_{\mathrm{rot}}/2)\vec u_{\mathrm r}$ with $R(2\pi) = -e_t$; the identification of the two sheets with the sign $\pm e_t$; the boost rotor $\tilde U_{\Psi,\mathrm b} = \exp(\tfrac{\theta_{\mathrm{rap}}}{2}i\vec u)$ and the global exponential parametrization of the boost manifold by $\mathbb{R}^3$; and the derivation of the Wigner angle and its limits directly from the quaternion product and the polar decomposition.
+**Supplied by the algebra.** The explicit rotor parametrization of the cover, and therefore the concrete loop $R(\theta_{\mathrm{rot}}) = \cos(\theta_{\mathrm{rot}}/2)+\sin(\theta_{\mathrm{rot}}/2)\vec u_{\mathrm r}$ with $R(2\pi) = -e_t$; the identification of the two sheets with the sign $\pm e_t$; the boost rotor $\tilde U_{\Psi,\mathrm b} = \exp(\tfrac{\theta_{\mathrm{bst}}}{2}i\vec u)$ and the global exponential parametrization of the boost manifold by $\mathbb{R}^3$; and the derivation of the Wigner angle and its limits directly from the quaternion product and the polar decomposition.
 
 **Standard topology transcribed.** The polar decomposition of $GL_2(\mathbb{C})$, the diffeomorphism $SL(2,\mathbb{C})\cong SU(2)\times\mathbb{R}^3$, the deformation retraction, the fibration $SO(3)\to SO^+(1,3)\to\mathbb{H}^3$, and the homotopy groups $\pi_1(SO(3)) = \mathbb{Z}/2$, $\pi_3(S^3) = \mathbb{Z}$ are standard Lie-group topology. The Thomas–Wigner rotation and its angle are standard relativistic kinematics. The algebra reproduces and unifies them; it does not replace them.
 
@@ -366,7 +366,7 @@ The generator is the rotation rotor $R(\theta_{\mathrm{rot}}) = \cos(\theta_{\ma
 The boost manifold is
 
 $$
-\mathcal{B} = \left\{\,B(\theta_{\mathrm{rap}},\vec u) = \cosh\tfrac{\theta_{\mathrm{rap}}}{2} + i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u\,\right\}
+\mathcal{B} = \left\{\,B(\theta_{\mathrm{bst}},\vec u) = \cosh\tfrac{\theta_{\mathrm{bst}}}{2} + i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec u\,\right\}
 \cong\mathbb{R}^3\cong\mathbb{H}^3\cong SL(2,\mathbb{C})/SU(2),
 $$
 
@@ -394,7 +394,7 @@ with $\theta_{\mathrm{wgn}}\approx\tfrac{(\theta_{\mathrm{rap}})^{2}}{2}\sin\the
 | $SL(2,\mathbb{C}) = \{\tilde U_{\mathrm{lor}}:\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=e_t\}\cong SU(2)\times\mathbb{R}^3$ | Covering group manifold |
 | $R(\theta_{\mathrm{rot}}) = \cos\frac{\theta_{\mathrm{rot}}}{2} + \sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | Rotation rotor; $R(2\pi)=-e_t$, $R(4\pi)=e_t$ |
 | $B_{\mathrm{right}}(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$ | Right polar boost, $B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}=\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ |
-| $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u) = \sqrt{\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{*}}$ | Left polar boost of the corpus word $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\tilde U_{\Psi,\mathrm b}\neq B_{\mathrm{right}}$ |
+| $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}},\vec u) = \sqrt{\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{*}}$ | Left polar boost of the corpus word $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\tilde U_{\Psi,\mathrm b}\neq B_{\mathrm{right}}$ |
 | $\mathcal{B}\cong\mathbb{R}^3\cong\mathbb{H}^3\cong SL(2,\mathbb{C})/SU(2)$ | Boost manifold (hyperbolic three-space), contractible |
 | $SO(3)\to SO^+(1,3)\to\mathbb{H}^3$ | Fibration; topology carried by the rotation fiber |
 | $\tan\frac{\theta_{\mathrm{wgn}}}{2} = \frac{\sinh^2(\theta_{\mathrm{rap}}/2)\sin\theta}{\cosh^2(\theta_{\mathrm{rap}}/2)+\sinh^2(\theta_{\mathrm{rap}}/2)\cos\theta}$ | Wigner angle for two equal-rapidity boosts |

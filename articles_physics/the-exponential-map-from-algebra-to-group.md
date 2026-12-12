@@ -244,7 +244,7 @@ Six real numbers, the real and imaginary parts of the three complex components o
 ### Cartan Coordinates
 
 $$
-\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
+\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
 six numbers $(\theta_{\mathrm{rap}},\vec u_{\mathrm b};\theta_{\mathrm{rot}},\vec u_{\mathrm r})$ with the directions on spheres. The ranges are

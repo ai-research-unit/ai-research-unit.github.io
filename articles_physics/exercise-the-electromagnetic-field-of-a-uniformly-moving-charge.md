@@ -35,11 +35,11 @@ with $\vec E_a$ linear in $d\vec\beta/dt'_{\mathrm{ret}}$. The velocity field is
 
 **The one convention used here, stated once.** The boost rotor
 $$
-\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rap},b}}{2} + i\,\sinh\frac{\theta_{\mathrm{rap},b}}{2}\,\vec u,
+\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\,\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u,
 \qquad
 \vec u = \frac{\vec v_b}{v_b},
 \qquad
-\tanh\theta_{\mathrm{rap},b} = v_b,
+\tanh\theta_{\mathrm{bst}} = v_b,
 $$
 **carries the laboratory to the frame moving with $+\vec v_b$**: applied to the rest four-velocity it produces velocity $-\vec v_b$, i.e. $\tilde U_{\vec v_b}(i\,e_t)\tilde U_{\vec v_b}^{*}$ has velocity $-\vec v_b$. This is the convention fixed by the boosting and two-body exercises of the relativity series and used by the parent. The field strength is rank two, and under this rotor it transforms by the **similarity** $\tilde{F}_2 = \tilde U^{\natural}_{\vec v_b}\tilde{F}\tilde U_{\vec v_b}$, not by the four-vector rotor conjugation $\tilde U_{\mathrm{lor}}\tilde{F}\tilde U_{\mathrm{lor}}{}^{*}$, where $\tilde U_{\mathrm{lor}}$ is a general Lorentz rotor; that is the parent's Problem 5 and we use its result.
 
@@ -270,18 +270,18 @@ In this precise sense — the pancake at fixed impact parameter — the ultrarel
 
 **Solution (a).** We use the convention of the Introduction and of the parent: the rotor
 $$
-\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rap},b}}{2} + i\,\sinh\frac{\theta_{\mathrm{rap},b}}{2}\,\vec u,
+\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\,\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u,
 \qquad
-\tanh\theta_{\mathrm{rap},b} = v_b,
+\tanh\theta_{\mathrm{bst}} = v_b,
 $$
 **carries the laboratory to the frame moving with $+\vec v_b$**. On the rest four-velocity $\tilde{V}_{\Phi,0} = i\,e_t$, using $\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$ (a pure boost is Hermitian),
 $$
 \tilde U_{\vec v_b}\,\tilde{V}_{\Phi,0}\,\tilde U_{\vec v_b}^{*}
 = ic\,\tilde U_{\vec v_b}^2
-= ic\left(\cosh\theta_{\mathrm{rap},b} + i\sinh\theta_{\mathrm{rap},b}\,\vec u\right)
-= ic\cosh\theta_{\mathrm{rap},b} - c\sinh\theta_{\mathrm{rap},b}\,\vec u,
+= ic\left(\cosh\theta_{\mathrm{bst}} + i\sinh\theta_{\mathrm{bst}}\,\vec u\right)
+= ic\cosh\theta_{\mathrm{bst}} - c\sinh\theta_{\mathrm{bst}}\,\vec u,
 $$
-whose velocity is $-c\tanh\theta_{\mathrm{rap},b}\,\vec u = -\vec v_b$. So the rotor built with $+\vec v_b$ carries the lab to the frame moving with $+\vec v_b$; a particle at rest in the lab appears in that frame to move with $-\vec v_b$.
+whose velocity is $-c\tanh\theta_{\mathrm{bst}}\,\vec u = -\vec v_b$. So the rotor built with $+\vec v_b$ carries the lab to the frame moving with $+\vec v_b$; a particle at rest in the lab appears in that frame to move with $-\vec v_b$.
 
 **Solution (b).** The field strength is a rank-two object, not a four-vector, so the rotor conjugation $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ that acts on $\mathbb{B}_{\Phi}$ does **not** apply. As established by the parent's Problem 5, a pure boost acts on the field by the **similarity**
 $$
@@ -436,7 +436,7 @@ Two things are recorded rather than closed. The first is a clarification: "purel
 | $\vec u_R-\vec\beta = \vec d/R$, $\vec u_R\cdot\vec d = D$ | Present-position identities of Problem 1 |
 | $\vec E, \vec B$ | Electric field and magnetic induction; $\vec B = \vec v\times\vec E/c^2$ |
 | $I_1 = \vec E^2-c^2\vec B^2$, $I_2 = \vec E\cdot\vec B$ | Field invariants |
-| $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rap},b}}{2}+i\sinh\frac{\theta_{\mathrm{rap},b}}{2}\vec u$, $\tanh\theta_{\mathrm{rap},b} = v_b$ | Boost rotor; carries the lab to the frame moving with $+\vec v_b$ |
+| $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$, $\tanh\theta_{\mathrm{bst}} = v_b$ | Boost rotor; carries the lab to the frame moving with $+\vec v_b$ |
 | $\tilde{F}_2 = \tilde U^{\natural}_{\vec v_b}\tilde{F}\tilde U_{\vec v_b}$ | Boost of the field (similarity, not rotor conjugation) |
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Scalar-part reading of the plain form (recorded, not used) |

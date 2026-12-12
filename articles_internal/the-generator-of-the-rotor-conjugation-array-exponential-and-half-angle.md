@@ -232,7 +232,7 @@ because the curve $t\mapsto e^{t\tilde A}\tilde Xe^{t\tilde A^{*}}$ satisfies $\
 |---|---|---|---|---|
 | scale $\varrho$ | $\ln\varrho\,e_t$, Hermitian and central | $2\ln\varrho\,\mathrm{id}$ | $2\ln\varrho\,\mathrm I_4$ | $\varrho^2\mathrm I_4$ |
 | phase $e^{i\theta_{\mathrm{pha}}}$ | $i\theta_{\mathrm{pha}}e_t$, anti-Hermitian and central | $0$ | $0$ | $\mathrm I_4$ |
-| boost $\tilde U_{\mathrm b}$ | $i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$, Hermitian | $\tilde A\tilde X+\tilde X\tilde A$ | $\mathsf A(D_{\tilde A})$, symmetric | $B_+$ on $\beta_{\Psi}$ and $B_-=B_+^{-1}$ on $\beta_{\Xi}$ |
+| boost $\tilde U_{\mathrm b}$ | $i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$, Hermitian | $\tilde A\tilde X+\tilde X\tilde A$ | $\mathsf A(D_{\tilde A})$, symmetric | $B_+$ on $\beta_{\Psi}$ and $B_-=B_+^{-1}$ on $\beta_{\Xi}$ |
 | rotor $\tilde u_{\mathrm r}$ | $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, anti-Hermitian | $\mathrm{ad}_{\tilde A}$ | $\theta_{\mathrm{rot}}\mathsf K$, skew | $\operatorname{diag}(1,\mathsf R)$ |
 
 The first two rows are exact: the array of $D_{\tilde A}$ is $2\ln\varrho\,\mathrm I_4$ for the scale and the zero array for the phase, both with residual $0$. The rotor row is the theorem above. The boost row is §*The Two Sectors and the Boost*.
@@ -338,7 +338,7 @@ of spectrum $\{e^{0.9i},e^{-0.9i},1,1\}$ to nine digits, of determinant one, ort
 
 **The rotor array is the same on the three bases.** Because $i$ is central and the rotor commutes with it, the array of the rotor conjugation is the same on $\beta_{\mathrm{coef}}$, on $\beta_{\Psi}$ and on $\beta_{\Xi}$, to $1.3\cdot10^{-16}$. The vector part is carried by $i\vec b$ on the Hermitian sector and by $\vec b$ on the anti-Hermitian sector, and the sign difference is absorbed by the $i$.
 
-**The boost is not, and the two sectors are inverse to one another.** The boost is a congruence and not a conjugation, $\mathrm{Sd}_{\tilde U_{\mathrm b}}(\tilde X)=\tilde U_{\mathrm b}\tilde X\tilde U_{\mathrm b}$, and its two sector arrays are $B_+$ and $B_-=B_+^{-1}$ of *Two-Sided Operators on the N-Regular Sector*, §*The Boost*. On the anti-Hermitian basis, with $\theta_{\mathrm{rap}}=0.8$ about $(0.3,-0.5,0.81)$ normalised, the array is real to $1.5\cdot10^{-17}$ and
+**The boost is not, and the two sectors are inverse to one another.** The boost is a congruence and not a conjugation, $\mathrm{Sd}_{\tilde U_{\mathrm b}}(\tilde X)=\tilde U_{\mathrm b}\tilde X\tilde U_{\mathrm b}$, and its two sector arrays are $B_+$ and $B_-=B_+^{-1}$ of *Two-Sided Operators on the N-Regular Sector*, §*The Boost*. On the anti-Hermitian basis, with $\theta_{\mathrm{bst}}=0.8$ about $(0.3,-0.5,0.81)$ normalised, the array is real to $1.5\cdot10^{-17}$ and
 
 $$
 \Lambda_{\tilde U_{\mathrm b}}=\exp\bigl(\mathsf A(D_{\tilde A})\bigr),\qquad

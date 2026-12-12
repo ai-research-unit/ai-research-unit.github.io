@@ -19,10 +19,10 @@ The rest four-momentum $im\,e_t$ is central, so the definition reads $\tilde{P}_
 
 ### 2. The sign, and what is read off
 
-For a pure boost of rapidity $\theta_{\mathrm{rap}}$ along the unit vector $\vec u$,
+For a pure boost of rapidity $\theta_{\mathrm{bst}}$ along the unit vector $\vec u$,
 
 $$
-\tilde U=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t-i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u,
+\tilde U=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t-i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u,
 $$
 
 which is the *quaternion conjugate* of the lab-to-moving boost biquaternion $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$. The sign is fixed by the definition: the eigenspinor carries the rest frame to the laboratory, so it is the inverse of the lab-to-moving rotor, and $\tilde U^{\natural}=\tilde U^{-1}$ for a unit rotor.

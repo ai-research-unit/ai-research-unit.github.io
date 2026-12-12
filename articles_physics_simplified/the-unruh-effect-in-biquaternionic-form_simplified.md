@@ -13,7 +13,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. The wedge and the boost
 
-In the material sector, restricted to the $x$–$r'_t$ plane, a point is $\tilde R_\Phi=ir'_te_t+r_x\vec e_x$ with $\langle\tilde R_\Phi\rangle_{\natural}=-{r'_t}^{2}+r_x^{2}$, and the right Rindler wedge is $R=\{x>|r'_t|\}$, whose boundary is the light cone — which in $\mathbb B_\Phi$ is exactly the zero-divisor cone. The boost $\zeta=r_x\partial/\partial r'_t+r'_t\partial/\partial r_x$ is future-directed in the wedge, and a boost by rapidity $\theta_{\mathrm{rap}}$ shifts Rindler time by a constant, so the accelerated trajectory is an orbit of $\zeta$ and its proper acceleration is $a=1/\rho$ for the orbit of radius $\rho$.
+In the material sector, restricted to the $x$–$r'_t$ plane, a point is $\tilde R_\Phi=ir'_te_t+r_x\vec e_x$ with $\langle\tilde R_\Phi\rangle_{\natural}=-{r'_t}^{2}+r_x^{2}$, and the right Rindler wedge is $R=\{x>|r'_t|\}$, whose boundary is the light cone — which in $\mathbb B_\Phi$ is exactly the zero-divisor cone. The boost $\zeta=r_x\partial/\partial r'_t+r'_t\partial/\partial r_x$ is future-directed in the wedge, and a boost by rapidity $\theta_{\mathrm{bst}}$ shifts Rindler time by a constant, so the accelerated trajectory is an orbit of $\zeta$ and its proper acceleration is $a=1/\rho$ for the orbit of radius $\rho$.
 
 ### 2. The boost is the modular Hamiltonian
 

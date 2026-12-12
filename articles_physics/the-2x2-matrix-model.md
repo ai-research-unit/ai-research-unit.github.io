@@ -120,7 +120,7 @@ and the determinant of the matrix is the square of the modulus. This is the reas
 
 ### The Singular Values as the Two Scales
 
-The singular values of $\mathsf{M}_2(\tilde Q)$ are the square roots of the eigenvalues of $\mathsf{M}_2\mathsf{M}_2^{\dagger}$. On the group of invertibles, with $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ a boost of rapidity $\theta_{\mathrm{rap}}$ times a rotation, the two singular values are
+The singular values of $\mathsf{M}_2(\tilde Q)$ are the square roots of the eigenvalues of $\mathsf{M}_2\mathsf{M}_2^{\dagger}$. On the group of invertibles, with $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ a boost of rapidity $\theta_{\mathrm{bst}}$ times a rotation, the two singular values are
 
 $$
 s_{\pm}=e^{\pm\theta_{\mathrm{rap}}/2},
@@ -227,7 +227,7 @@ The matrix model's determinant is the algebra's complex form, $\det\mathsf{M}_2(
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the squared modulus of the vector part |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | a chosen square root of $N$, the modulus |
 | $q_t,\vec q$ | real four-vector coordinates, on the Hermitian slice |
-| $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | rapidity and axis of the boost |
+| $\theta_{\mathrm{bst}}$, $\vec u_{\mathrm b}$ | rapidity and axis of the boost |
 | $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | angle and axis of the rotation |
 | $r$, $\theta_{\mathrm{pha}}$ | scale and central phase |
 | $s_{\pm}$ | the two singular values |

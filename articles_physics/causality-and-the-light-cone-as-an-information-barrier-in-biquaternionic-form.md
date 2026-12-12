@@ -270,13 +270,13 @@ where $\theta_{\mathrm{rap}}$ is the **rapidity** and $\vec u$ the boost directi
 
 $$
 \tilde U_2\tilde U_1
-= \cosh\frac{\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}}{2} + i\sinh\frac{\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}}{2}\vec u,
+= \cosh\frac{\theta_{\mathrm{bst},1}+\theta_{\mathrm{bst},2}}{2} + i\sinh\frac{\theta_{\mathrm{bst},1}+\theta_{\mathrm{bst},2}}{2}\vec u,
 $$
 
 as verified in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*. The corresponding velocities compose by the hyperbolic addition law
 
 $$
-w = \tanh(\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2})
+w = \tanh(\theta_{\mathrm{bst},1}+\theta_{\mathrm{bst},2})
 = \frac{v_1+v_2}{1+v_1v_2} .
 $$
 
@@ -438,7 +438,7 @@ The information-theoretic interpretation is that $J_{+}(p)$ is the set of events
 | $\mathcal{Z}$ | Light cone: the $N=0$ locus of $\mathbb{B}_{\Phi}$, the material-sector part of the zero-divisor set of $\mathbb{B}$ |
 | $p \preceq q$ | Causal order: $\langle\tilde{Q}_{qp}\rangle_{\natural}\le 0$ and $\delta r'_t\ge 0$ |
 | $J_{+}(p)$, $J_{-}(p)$, $E(p)$ | Causal future, causal past, and elsewhere of $p$ |
-| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=e_t$ | Boost rotor (unit-norm biquaternion) |
+| $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u$, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=e_t$ | Boost rotor (unit-norm biquaternion) |
 | $\tilde R_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation |
 | $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ | Four-velocity |
 | $\beta = \lvert\vec v\rvert$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |

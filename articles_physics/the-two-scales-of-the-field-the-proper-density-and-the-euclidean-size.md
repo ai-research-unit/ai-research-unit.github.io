@@ -34,7 +34,7 @@ The two cases. An element is **$N$-regular** when $N(\tilde Q)\neq0$, which is e
 The complete polar decomposition. On the regular elements, and only there, $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ the central phase, $\tilde U_{\Psi,\mathrm b}$ the boost factor, $\tilde u_{\mathrm r}$ the rotor [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html). With $\vec u_{\mathrm b}$ a real unit pure quaternion, $\vec u_{\mathrm b}^{2}=-e_t$, the boost factor is
 
 $$
-\tilde U_{\Psi,\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr)=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b},
 $$
 
 with $\theta_{\mathrm{rap}}\ge0$ the rapidity. The half-angle in the exponent is the subject of §*The Factor of Two, and the Two Carriers*.
@@ -134,7 +134,7 @@ Both columns agree to the seven decimals printed, a residual below $5\times10^{-
 
 ## Transformation Properties
 
-The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an $N$-regular element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, and act on the left by a boost factor of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$,
+The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an $N$-regular element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{bst}}}{2}$, and act on the left by a boost factor of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$,
 
 $$
 \tilde U_{\mathrm b}(\xi_{\mathrm{pot}},\vec u_{\xi_{\mathrm{pot}}})=\cosh\frac{\xi_{\mathrm{pot}}}{2}+i\sinh\frac{\xi_{\mathrm{pot}}}{2}\vec u_{\xi_{\mathrm{pot}}} .
@@ -163,7 +163,7 @@ Verified on five angles and three boosts. With $\varrho=1$, $\theta_{\mathrm{rap
 At the spinor rung the Euclidean size is already in the reading, under another name. The current is $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ with $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$ The Spin-Half Fluid of the Biquaternion Dirac Field, where
 
 $$
-\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rap}}-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{bst}}-i\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b},
 \qquad
 \tilde J_\Phi=i\gamma\rho_{\mathrm{num}}\,e_t+\rho_{\mathrm{num}}\gamma\vec v .
 $$
@@ -259,7 +259,7 @@ so the modulus is the mass and the density is the mass, $\varrho^{2}=m^{2}$, whi
 
 ### The Factor of Two, and the Two Carriers
 
-One boost, two angles, and the difference is how the carrier transforms. A spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{rap}}$ enters the element at half the rapidity. A four-vector transforms by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at the full rapidity. Hence  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+One boost, two angles, and the difference is how the carrier transforms. A spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{bst}}$ enters the element at half the rapidity. A four-vector transforms by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at the full rapidity. Hence  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 \langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}
@@ -320,7 +320,7 @@ On the cone the ratio has no value and the pair does. $\rho_{\mathrm{num}}\to0$,
 | $\mathrm{S}\,\tilde Q$ | the scalar part $Q_t$ |
 | $\varrho$ | the word's scale, with $\varrho^{2}=\lvert N(\tilde\Xi)\rvert$ |
 | $\theta_{\mathrm{pha}}$ | the central phase of the word |
-| $\theta_{\mathrm{rap}}$ | the boost's rapidity, with $\gamma=\cosh\theta_{\mathrm{rap}}$ |
+| $\theta_{\mathrm{bst}}$ | the boost's rapidity, with $\gamma=\cosh\theta_{\mathrm{bst}}$ |
 | $\xi_{\mathrm{pot}}$, $\vec u_{\xi_{\mathrm{pot}}}$ | the rapidity of an applied boost and its real unit axis |
 | $\chi$ | the angle between that axis and the flow's axis $\vec u_{\mathrm b}$ |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | the proper density, the invariant length of the current |
@@ -377,14 +377,14 @@ Claim. $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ and $
 *Proof.* The Euclidean size is not multiplicative in general — $e_t+i\vec e_x$ and $e_t-i\vec e_x$ each have size $2$ and their product is $0$ — so the factors are handled one at a time. Multiplication by the central phase multiplies every coefficient by a unit complex number and leaves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ fixed. Right multiplication by the real unit $\tilde u_{\mathrm r}$ acts on the four complex coefficients by the same real orthogonal $4\times4$ matrix that it induces on $\mathbb{R}^{4}$, and an orthogonal real matrix preserves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$; the same holds for left multiplication, since the real unit quaternions act orthogonally on both sides. What remains is the boost factor alone, whose two coefficients are $\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $i\sinh\frac{\theta_{\mathrm{rap}}}{2}u_{\imath}$, so
 
 $$
-\langle\tilde U_{\Psi,\mathrm b}\rangle_{*}=\cosh^{2}\frac{\theta_{\mathrm{rap}}}{2}+\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\sum_{\imath\in\{x,y,z\}}u_{\imath}^{2}=\cosh^{2}+\sinh^{2}=\cosh\theta_{\mathrm{rap}} .
+\langle\tilde U_{\Psi,\mathrm b}\rangle_{*}=\cosh^{2}\frac{\theta_{\mathrm{bst}}}{2}+\sinh^{2}\frac{\theta_{\mathrm{bst}}}{2}\sum_{\imath\in\{x,y,z\}}u_{\imath}^{2}=\cosh^{2}+\sinh^{2}=\cosh\theta_{\mathrm{bst}} .
 $$
 
 For the modulus, $N$ is multiplicative, by the theorem of [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), and $N$ of a central phase is that phase squared, $N$ of a real unit is $1$, and $N(\tilde U_{\Psi,\mathrm b})=\cosh^{2}-\sinh^{2}=1$; hence $N(\tilde\Xi)=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$. **The contrast is the article in one line: the modulus is multiplicative and the size is not, which is why the modulus is the invariant and the size is a frame-dependent quantity.** The half-angle in the exponent becomes a full angle in the ratio, which is the origin of every factor of two in this article.
 
 ### The Boost Composition
 
-Claim. For $\tilde\Xi$ with rapidity $\theta_{\mathrm{rap}}$ about the real unit axis $\vec u_{\mathrm b}$ and a boost of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$, with $\cos\chi=\vec u_{\mathrm b}\cdot\vec u_{\xi_{\mathrm{pot}}}$,
+Claim. For $\tilde\Xi$ with rapidity $\theta_{\mathrm{bst}}$ about the real unit axis $\vec u_{\mathrm b}$ and a boost of rapidity $\xi_{\mathrm{pot}}$ about the real unit axis $\vec u_{\xi_{\mathrm{pot}}}$, with $\cos\chi=\vec u_{\mathrm b}\cdot\vec u_{\xi_{\mathrm{pot}}}$,
 
 $$
 \langle\tilde U_{\mathrm b}(\xi_{\mathrm{pot}},\vec u_{\xi_{\mathrm{pot}}})\tilde\Xi\rangle_{*}=\varrho^{2}\bigl(\cosh\theta_{\mathrm{rap}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rap}}\sinh\xi_{\mathrm{pot}}\cos\chi\bigr),
@@ -410,13 +410,13 @@ $$
 \frac{\langle\tilde U_{\mathrm b}\tilde\Xi\rangle_{*}}{\varrho^{2}}=(c_hc_{\xi_{\mathrm{pot}}}+s_hs_{\xi_{\mathrm{pot}}}\cos\chi)^{2}+s_h^{2}s_{\xi_{\mathrm{pot}}}^{2}\sin^{2}\chi+\bigl(c_h^{2}s_{\xi_{\mathrm{pot}}}^{2}+s_h^{2}c_{\xi_{\mathrm{pot}}}^{2}+2c_hs_hc_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}\cos\chi\bigr).
 $$
 
-Adding the $\cos^{2}\chi$ and $\sin^{2}\chi$ terms, the first and third pieces give $c_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})+s_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})=(c_h^{2}+s_h^{2})\cosh\xi_{\mathrm{pot}}$, and the two cross terms give $4c_hs_hc_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}\cos\chi$. With $c_h^{2}+s_h^{2}=\cosh\theta_{\mathrm{rap}}$ and $2c_hs_h=\sinh\theta_{\mathrm{rap}}$, $2c_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}=\sinh\xi_{\mathrm{pot}}$, the total is $\cosh\theta_{\mathrm{rap}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rap}}\sinh\xi_{\mathrm{pot}}\cos\chi$. That is the time component of $u_{\imath}=(\cosh\theta_{\mathrm{rap}},\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b})$ under a boost of rapidity $\xi_{\mathrm{pot}}$ about $\vec u_{\xi_{\mathrm{pot}}}$, multiplied by $\varrho^{2}$.
+Adding the $\cos^{2}\chi$ and $\sin^{2}\chi$ terms, the first and third pieces give $c_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})+s_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})=(c_h^{2}+s_h^{2})\cosh\xi_{\mathrm{pot}}$, and the two cross terms give $4c_hs_hc_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}\cos\chi$. With $c_h^{2}+s_h^{2}=\cosh\theta_{\mathrm{rap}}$ and $2c_hs_h=\sinh\theta_{\mathrm{rap}}$, $2c_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}=\sinh\xi_{\mathrm{pot}}$, the total is $\cosh\theta_{\mathrm{rap}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rap}}\sinh\xi_{\mathrm{pot}}\cos\chi$. That is the time component of $u_{\imath}=(\cosh\theta_{\mathrm{bst}},\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b})$ under a boost of rapidity $\xi_{\mathrm{pot}}$ about $\vec u_{\xi_{\mathrm{pot}}}$, multiplied by $\varrho^{2}$.
 
 ### The Scalar Part of the Current
 
 Claim. $\mathrm{S}(\tilde J_\Phi)=i\,\gamma\rho_{\mathrm{num}}=i\langle\tilde\Xi\rangle_{*}$.
 
-*Proof.* $\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rap}}-i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$, so $i\tilde U_{\Psi,\mathrm b}^{-2}=i\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$, whose scalar part is $i\cosh\theta_{\mathrm{rap}}$ and whose vector part is real. Multiplying by the central scalar $\rho_{\mathrm{num}}$ leaves the scalar part $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rap}}$. By the polar ratio, $\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rap}}=\langle\tilde\Xi\rangle_{*}$. The $i$ is the corpus's convention that the time coefficient of a four-vector is imaginary, as at $\tilde P_\Phi=iE\,e_t+\vec p_\Phi$; the real time component is therefore $j_0=\mathrm{Im}\,\mathrm{S}(\tilde J_\Phi)=\langle\tilde\Xi\rangle_{*}$.
+*Proof.* $\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{bst}}-i\sinh\theta_{\mathrm{bst}}\vec u_{\mathrm b}$, so $i\tilde U_{\Psi,\mathrm b}^{-2}=i\cosh\theta_{\mathrm{bst}}+\sinh\theta_{\mathrm{bst}}\vec u_{\mathrm b}$, whose scalar part is $i\cosh\theta_{\mathrm{bst}}$ and whose vector part is real. Multiplying by the central scalar $\rho_{\mathrm{num}}$ leaves the scalar part $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rap}}$. By the polar ratio, $\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rap}}=\langle\tilde\Xi\rangle_{*}$. The $i$ is the corpus's convention that the time coefficient of a four-vector is imaginary, as at $\tilde P_\Phi=iE\,e_t+\vec p_\Phi$; the real time component is therefore $j_0=\mathrm{Im}\,\mathrm{S}(\tilde J_\Phi)=\langle\tilde\Xi\rangle_{*}$.
 
 ### The Numerical Checks
 

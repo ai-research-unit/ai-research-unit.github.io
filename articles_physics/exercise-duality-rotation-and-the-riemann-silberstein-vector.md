@@ -284,8 +284,8 @@ On a pure rotation the candidate works.
 
 **Solution (b).** Take now the pure boost along $\vec e_z$ with the parent's boost biquaternion
 $$
-\tilde U = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec e_z,
-\qquad \tanh\theta_{\mathrm{rap}} = v_b,
+\tilde U = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec e_z,
+\qquad \tanh\theta_{\mathrm{bst}} = v_b,
 $$
 which is Hermitian, $\tilde U^{*} = \tilde U$. For simplicity take the vacuum with $\epsilon=\mu=1$ and quote the magnetic field in units of $\vec E$, so that $\vec H$ and $\vec B$ are one array; take the same transverse electric field $\vec E = E_0 \vec e_x$, $\vec B = 0$, so $\tilde F = iE_0 \vec e_x$. The standard boost formulas of the parent give
 $$
@@ -305,7 +305,7 @@ $$
 \tilde U\,\vec e_x\,\tilde U^{*} = \vec e_x, \qquad
 \tilde U\,\vec e_y\,\tilde U^{*} = \vec e_y,
 \qquad
-\tilde U\,\vec e_z\,\tilde U^{*} = \cosh\theta_{\mathrm{rap}}\,\vec e_z - i\sinh\theta_{\mathrm{rap}},
+\tilde U\,\vec e_z\,\tilde U^{*} = \cosh\theta_{\mathrm{bst}}\,\vec e_z - i\sinh\theta_{\mathrm{bst}},
 $$
 (so the candidate does not even preserve the pure-vector subspace on $\vec e_z$, producing a scalar part), hence
 $$
@@ -319,9 +319,9 @@ $$
 $$
 does reproduce the standard result:
 $$
-\tilde U^{\natural}\,\vec e_x\,\tilde U = \cosh\theta_{\mathrm{rap}}\,\vec e_x - i\sinh\theta_{\mathrm{rap}}\,\vec e_y,
+\tilde U^{\natural}\,\vec e_x\,\tilde U = \cosh\theta_{\mathrm{bst}}\,\vec e_x - i\sinh\theta_{\mathrm{bst}}\,\vec e_y,
 \qquad
-\tilde U^{\natural}\,\vec e_y\,\tilde U = \cosh\theta_{\mathrm{rap}}\,\vec e_y + i\sinh\theta_{\mathrm{rap}}\,\vec e_x,
+\tilde U^{\natural}\,\vec e_y\,\tilde U = \cosh\theta_{\mathrm{bst}}\,\vec e_y + i\sinh\theta_{\mathrm{bst}}\,\vec e_x,
 $$
 so
 $$
@@ -357,7 +357,7 @@ The boost is therefore reproduced by $\tilde U^{-1}\tilde F\tilde U$, while the 
 9. **The quarter turn.** At $\theta_{\mathrm{dua}}=\pi/4$ the doubled angle is $\pi/2$: from $I_1=-7$, $I_2=0$ the formulas give $I_{1,\mathrm D}=0$ and $2cI_{2,\mathrm D}=7$, and the invariant is $49=4\cdot\tfrac{49}{4}$.
 10. **The explicit fields.** $\vec E=(3,0,0)$, $\vec B=(0,4,0)$, $\theta_{\mathrm{dua}}=\pi/4$ gives $\vec E_{\mathrm D}=(3,4,0)/\sqrt2$, $\vec B_{\mathrm D}=(-3,4,0)/\sqrt2$; then $\vec E_{\mathrm D}^2=\vec B_{\mathrm D}^2=\tfrac{25}{2}$, $I_{1,\mathrm D}=0$, $I_{2,\mathrm D}=-\tfrac92+\tfrac{16}{2}=\tfrac72$, and $\vec S=(0,0,12)=(3,0,0)\times(0,4,0)$ is unchanged.
 11. **The medium impedance.** $Z=\sqrt{\mu/\epsilon}=1/(c\epsilon)$; the rotation carries the factor $c$, so the unrescaled form $\vec E\mapsto\vec E\cos\theta_{\mathrm{dua}}+\vec H\sin\theta_{\mathrm{dua}}$ coincides with it only when $Z=1$, that is $\epsilon=\mu$.
-12. **The boost.** With $\tilde U=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec e_z$ and $\tilde F=iE_0\vec e_x$, the candidate gives $\tilde U\tilde F\tilde U^{*}=iE_0\vec e_x$, while $\tilde U^{\natural}\tilde F\tilde U=i\cosh\theta_{\mathrm{rap}}E_0\vec e_x+\sinh\theta_{\mathrm{rap}}E_0\vec e_y$ because $\tilde U^{\natural}\vec e_x\tilde U=\cosh\theta_{\mathrm{rap}}\vec e_x-i\sinh\theta_{\mathrm{rap}}\vec e_y$ and $-i\cdot i=1$.
+12. **The boost.** With $\tilde U=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}+i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec e_z$ and $\tilde F=iE_0\vec e_x$, the candidate gives $\tilde U\tilde F\tilde U^{*}=iE_0\vec e_x$, while $\tilde U^{\natural}\tilde F\tilde U=i\cosh\theta_{\mathrm{bst}}E_0\vec e_x+\sinh\theta_{\mathrm{bst}}E_0\vec e_y$ because $\tilde U^{\natural}\vec e_x\tilde U=\cosh\theta_{\mathrm{bst}}\vec e_x-i\sinh\theta_{\mathrm{bst}}\vec e_y$ and $-i\cdot i=1$.
 13. **The conjugate phases.** $\vec N_{\mathrm D}^{*}=\exp(+i\theta_{\mathrm{dua}})\vec N^{*}$ while $\vec N_{\mathrm D}^{\natural}=-\vec N_{\mathrm D}=\exp(-i\theta_{\mathrm{dua}})\vec N^{\natural}$: the star carries the opposite phase and the quaternion conjugate the same one.
 14. **The counting.** $\vec N=(E_x+icB_x)\vec e_x+(E_y+icB_y)\vec e_y+(E_z+icB_z)\vec e_z$ has three complex components, that is six real ones, the six of $(\vec E,c\vec B)$; $\vec N^{*}$ adds no data.
 
@@ -373,7 +373,7 @@ which is exactly $\vec N\mapsto \exp(-i\theta_{\mathrm{dua}})\vec N$ and, becaus
 
 Duality preserves the Hermitian form: the energy density $W$ and the Poynting vector $\vec S$ are unchanged. It rotates the biquaternion norm by the doubled phase, $\langle\tilde F\rangle_{\natural}\mapsto \exp(-2i\theta_{\mathrm{dua}})\langle\tilde F\rangle_{\natural}$, so the pair $(I_1,2cI_2)$ rotates by $2\theta_{\mathrm{dua}}$ and $I_1^2 + 4c^2I_2^2$ is invariant. It is a symmetry of the source-free Maxwell equations and of the biquaternionic equation $\tilde\nabla_\Phi\tilde F = 0$; with electric sources alone it is not a symmetry, because at $\theta_{\mathrm{dua}} = \pi/2$ the rotation turns the electric source into a term of magnetic form. The discrete ancestor of the rotation is the classical substitution symmetry — interchange of $\vec E$ and $\vec H$ together with $\epsilon$ and $\mu$ — which the absence of magnetic charge also breaks; dropping that condition makes the symmetry exact.
 
-One defect in the parent is recorded, and one earlier reading of it is withdrawn. The withdrawn reading took the parent's $\bar{\vec N}$ for the quaternion conjugate and concluded that the displayed duality transformation was inconsistent; with $\bar{\cdot}$ the coefficient conjugate and ${}^{\natural}$ the quaternion one, the object transforming as $\exp(+i\theta_{\mathrm{dua}})$ is the coefficient conjugate $\vec E - ic\vec B$, which the parent now writes $\vec N^*$, and no contradiction arises. The defect that remains is notational in a smaller sense and physical in the larger: $\vec N$ alone already carries the six real field components, so $\vec N$ and $\vec N^*$ are not independent, and the independence the parent attributes to the two halves holds only after complexification. Second, the parent's claim that the two pieces transform independently under the Lorentz group has no biquaternion realization in the article; the natural candidate $\tilde F\mapsto\tilde U\tilde F\tilde U^{*}$ works for a pure spatial rotation but fails on a pure boost, where it leaves a transverse electric field unchanged instead of producing the $\cosh\theta_{\mathrm{rap}}$ enhancement and the induced magnetic field. The boost is reproduced by $\tilde U^{-1}\tilde F\tilde U$, and the two cases require different orderings, so the correct general law is left open. This is the gap the exercise reports.
+One defect in the parent is recorded, and one earlier reading of it is withdrawn. The withdrawn reading took the parent's $\bar{\vec N}$ for the quaternion conjugate and concluded that the displayed duality transformation was inconsistent; with $\bar{\cdot}$ the coefficient conjugate and ${}^{\natural}$ the quaternion one, the object transforming as $\exp(+i\theta_{\mathrm{dua}})$ is the coefficient conjugate $\vec E - ic\vec B$, which the parent now writes $\vec N^*$, and no contradiction arises. The defect that remains is notational in a smaller sense and physical in the larger: $\vec N$ alone already carries the six real field components, so $\vec N$ and $\vec N^*$ are not independent, and the independence the parent attributes to the two halves holds only after complexification. Second, the parent's claim that the two pieces transform independently under the Lorentz group has no biquaternion realization in the article; the natural candidate $\tilde F\mapsto\tilde U\tilde F\tilde U^{*}$ works for a pure spatial rotation but fails on a pure boost, where it leaves a transverse electric field unchanged instead of producing the $\cosh\theta_{\mathrm{bst}}$ enhancement and the induced magnetic field. The boost is reproduced by $\tilde U^{-1}\tilde F\tilde U$, and the two cases require different orderings, so the correct general law is left open. This is the gap the exercise reports.
 
 ## Summary of Notation
 

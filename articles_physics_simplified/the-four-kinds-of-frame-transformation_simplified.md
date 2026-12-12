@@ -52,7 +52,7 @@ The central elements: $\tau=\pm2$ with the element central means $\tilde U=\pm e
 
 The negative hyperbolic trace: $\tau<-2$ is hyperbolic with both eigenvalues negative; its square has positive eigenvalues, so on the projective group it is a boost and on the group a boost times $-e_t$ — a reader who classifies the projective transformation sees only $\lvert\tau\rvert$, which is why the sign of the trace is presentational in the projective group and real in the group.
 
-The boundary: $\lvert\tau\rvert\to2$ from below is a rotation whose angle tends to $0$ or $2\pi$; from above is a boost whose rapidity tends to $0$ with the sign of trace fixed by the sheet — so the same boundary is approached from two sides by two different one-parameter families, and the boundary point itself is unipotent and belongs to neither. Infinite rapidity is *not* on this boundary: a boost of rapidity $\theta_{\mathrm{rap}}$ has $\lvert\tau\rvert=2\cosh(\theta_{\mathrm{rap}}/2)$, which runs to infinity, so the light-like limit is at infinity and not at $\lvert\tau\rvert=2$.
+The boundary: $\lvert\tau\rvert\to2$ from below is a rotation whose angle tends to $0$ or $2\pi$; from above is a boost whose rapidity tends to $0$ with the sign of trace fixed by the sheet — so the same boundary is approached from two sides by two different one-parameter families, and the boundary point itself is unipotent and belongs to neither. Infinite rapidity is *not* on this boundary: a boost of rapidity $\theta_{\mathrm{bst}}$ has $\lvert\tau\rvert=2\cosh(\theta_{\mathrm{bst}}/2)$, which runs to infinity, so the light-like limit is at infinity and not at $\lvert\tau\rvert=2$.
 
 ### 8. A frame freezes the description, not the data
 

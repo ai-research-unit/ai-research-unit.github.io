@@ -10,10 +10,10 @@
 ### 1. The product form and what each factor is
 
 $$
-\boxed{\ \tilde U_{\mathrm{lor}}=\tilde U_\Psi\,\tilde u_{\mathrm r}\ },\qquad \tilde U_\Psi=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),\qquad \tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr).
+\boxed{\ \tilde U_{\mathrm{lor}}=\tilde U_\Psi\,\tilde u_{\mathrm r}\ },\qquad \tilde U_\Psi=\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr),\qquad \tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr).
 $$
 
-The boost factor lies in $\mathbb{B}_\Psi\cap G$, is Hermitian ($\tilde U_\Psi^{*}=\tilde U_\Psi$), of unit norm, with positive-definite image, and has parameters $\theta_{\mathrm{rap}}\ge0$ and $\vec u_{\mathrm b}\in S^{2}$. The rotation factor is a unit real quaternion in $SU(2)\subset\mathbb{B}_H$, $*$-unitary with real coefficients, with $\theta_{\mathrm{rot}}\in[0,2\pi]$ and $\vec u_{\mathrm r}\in S^{2}$. The two are not interchangeable and not symmetric in their roles: the boost factor is the unique positive Hermitian square root of something, and the rotation factor is a leftover. The boost is on the left because that is the left polar decomposition of the matrix, $\mathsf M_2(\tilde U)=\mathsf M_2(\tilde U_\Psi)\mathsf M_2(\tilde u_{\mathrm r})$; the other word exists too, with different factors.
+The boost factor lies in $\mathbb{B}_\Psi\cap G$, is Hermitian ($\tilde U_\Psi^{*}=\tilde U_\Psi$), of unit norm, with positive-definite image, and has parameters $\theta_{\mathrm{bst}}\ge0$ and $\vec u_{\mathrm b}\in S^{2}$. The rotation factor is a unit real quaternion in $SU(2)\subset\mathbb{B}_H$, $*$-unitary with real coefficients, with $\theta_{\mathrm{rot}}\in[0,2\pi]$ and $\vec u_{\mathrm r}\in S^{2}$. The two are not interchangeable and not symmetric in their roles: the boost factor is the unique positive Hermitian square root of something, and the rotation factor is a leftover. The boost is on the left because that is the left polar decomposition of the matrix, $\mathsf M_2(\tilde U)=\mathsf M_2(\tilde U_\Psi)\mathsf M_2(\tilde u_{\mathrm r})$; the other word exists too, with different factors.
 
 ### 2. The matrix theorem, and why positivity carries the uniqueness
 

@@ -9,7 +9,7 @@
 
 ### 1. The interval rotor, and its polar decomposition
 
-With the lab-to-rest boost rotor $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_v$ (rapidity $\tanh\theta_{\mathrm{rap}}=v$, $\vec u_v$ the velocity direction, the rotor Hermitian and of unit norm), the rest frame one clock step later — the clock being the material length $r'_t=t'$ — is related to that at $t'$ by
+With the lab-to-rest boost rotor $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_v$ (rapidity $\tanh\theta_{\mathrm{bst}}=v$, $\vec u_v$ the velocity direction, the rotor Hermitian and of unit norm), the rest frame one clock step later — the clock being the material length $r'_t=t'$ — is related to that at $t'$ by
 
 $$
 \tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\,\tilde U_{\vec v}^{-1}=\tilde U_{\vec v+d\vec v}\,\tilde U_{\vec v}^{\natural} .
@@ -24,7 +24,7 @@ $$
 $\tilde u$ is the Thomas–Wigner rotation of the interval, a rotation rather than a boost because the transformation between two frames with the same direction of motion but different orientation is a rotation of their spatial triads. Its angle is the parent's Wigner angle for the product of the two rotors with directions $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_v$,
 
 $$
-\tan\frac{\theta_W}{2}=\frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2}+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta_{\mathrm{btw}}},
+\tan\frac{\theta_W}{2}=\frac{\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2}+\sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\cos\theta_{\mathrm{btw}}},
 $$
 
 with $\theta_{\mathrm{btw}}$ the angle between those directions and, in this order, axis $-\vec u_{\vec u_x\times\vec u_y}$; this is exact for the finite step.

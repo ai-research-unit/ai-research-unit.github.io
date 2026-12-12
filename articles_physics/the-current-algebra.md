@@ -78,7 +78,7 @@ i\tilde\Xi\tilde\Xi^{*}=i\rho_{\mathrm{num}}\bigl(\cosh\theta_{\mathrm{rap}}\,e_
 =\rho_{\mathrm{num}}\bigl(i\cosh\theta_{\mathrm{rap}}\,e_t-\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}\bigr).
 $$
 
-*Proof.* By the norm proposition of The Dirac Equation in Biquaternionic Polar Variables, $\tilde\Xi\tilde\Xi^{*}=\rho_{\mathrm{num}}\tilde U_{\Psi,\mathrm b}^{2}$, and squaring the boost gives $\cosh\theta_{\mathrm{rap}}e_t+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$. Multiplication by the central $i$ distributes over the two slots.
+*Proof.* By the norm proposition of The Dirac Equation in Biquaternionic Polar Variables, $\tilde\Xi\tilde\Xi^{*}=\rho_{\mathrm{num}}\tilde U_{\Psi,\mathrm b}^{2}$, and squaring the boost gives $\cosh\theta_{\mathrm{bst}}e_t+i\sinh\theta_{\mathrm{bst}}\vec u_{\mathrm b}$. Multiplication by the central $i$ distributes over the two slots.
 
 **The temporal slots agree and the spatial parts are opposite.** Comparing the two displays term by term, the temporal slot of $i\tilde\Xi\tilde\Xi^{*}$ is $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rap}}$ and the temporal slot of $\tilde J_{\Phi}$ is $i\,\gamma\rho_{\mathrm{num}}$; they agree up to the unit. The spatial slot of the first is $-\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and of the second $+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$; they are opposite.
 

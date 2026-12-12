@@ -331,14 +331,14 @@ G_1^2=e_t,
 \qquad
 G_1^\dagger=G_1 ,
 $$
-which is the generator $K_1=i\vec e_x$ of the Lorentz-group companion in the spatial direction $\vec e_x$. Its exponential is the boost rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$, the unit-norm biquaternion that implements the Lorentz transformation:
+which is the generator $K_1=i\vec e_x$ of the Lorentz-group companion in the spatial direction $\vec e_x$. Its exponential is the boost rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$, the unit-norm biquaternion that implements the Lorentz transformation:
 $$
-\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=\exp\!\Big(\frac{\theta_{\mathrm{rap}}}{2}G_1\Big)
-=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec e_x\ \in\mathbb{B}_{\Psi},
+\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})=\exp\!\Big(\frac{\theta_{\mathrm{bst}}}{2}G_1\Big)
+=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec e_x\ \in\mathbb{B}_{\Psi},
 \qquad
-\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\tilde U_{\Psi,\mathrm b}^{\natural}(\theta_{\mathrm{rap}})=e_t,
+\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})\tilde U_{\Psi,\mathrm b}^{\natural}(\theta_{\mathrm{bst}})=e_t,
 $$
-and its action on the material sector is the rotor conjugation $\tilde R_\Phi\mapsto\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\tilde R_\Phi\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$ (the rotor is Hermitian). Because Bisognano–Wichmann gives $\mathcal{M}_{\mathrm{mod}}=\exp(-2\pi G_1)$, the modular Hamiltonian of the wedge is
+and its action on the material sector is the rotor conjugation $\tilde R_\Phi\mapsto\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})\tilde R_\Phi\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$ (the rotor is Hermitian). Because Bisognano–Wichmann gives $\mathcal{M}_{\mathrm{mod}}=\exp(-2\pi G_1)$, the modular Hamiltonian of the wedge is
 $$
 \boxed{\;\tilde H_{\Psi,\mathrm{modular},W}=2\pi\,G_1=2\pi\,i\,\vec e_x\;},
 $$
@@ -354,10 +354,10 @@ r_x\longmapsto r_x\cosh\theta_{\mathrm{rap}}-r'_t\sinh\theta_{\mathrm{rap}},
 $$
 Second, the generator of this action is $G_1$ through the **anticommutator**,
 $$
-\frac{d}{d\theta_{\mathrm{rap}}}\Big(\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\tilde R_\Phi\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\Big)\Big|_{\theta_{\mathrm{rap}}=0}
+\frac{d}{d\theta_{\mathrm{bst}}}\Big(\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})\tilde R_\Phi\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})\Big)\Big|_{\theta_{\mathrm{bst}}=0}
 =\tfrac12\{G_1,\tilde R_\Phi\}=\tfrac12\big(G_1\tilde R_\Phi+\tilde R_\Phi\,G_1\big),
 $$
-and exponentiating this derivation reproduces the finite rotor action, $\exp(\theta_{\mathrm{rap}}\,\delta_{G_1})\tilde R_\Phi=\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\tilde R_\Phi\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$, with $\delta_{G_1}=\tfrac12\{G_1,\cdot\,\}$. Third, the **commutator** $[G_1,\tilde R_\Phi]$ is *not* the boost: on the boost plane $r_y=r_z=0$ it vanishes, and in general it generates a rotation in the orthogonal plane,
+and exponentiating this derivation reproduces the finite rotor action, $\exp(\theta_{\mathrm{bst}}\,\delta_{G_1})\tilde R_\Phi=\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})\tilde R_\Phi\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$, with $\delta_{G_1}=\tfrac12\{G_1,\cdot\,\}$. Third, the **commutator** $[G_1,\tilde R_\Phi]$ is *not* the boost: on the boost plane $r_y=r_z=0$ it vanishes, and in general it generates a rotation in the orthogonal plane,
 $$
 [G_1,\tilde R_\Phi]=\big(0,\,0,\,-2i\,r_z,\,2i\,r_y\big)
 \quad\text{for}\quad \tilde R_\Phi=i r'_t e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z .
@@ -446,7 +446,7 @@ The one structural question the finite-dimensional model cannot settle is locali
 | $\vec a=-\tfrac12\log(\eta_{+}/\eta_{-})\vec u_s$ | Vector part of $\tilde H_{\Psi,\mathrm{modular}}$ |
 | $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t$ | Gibbs-state modular Hamiltonian |
 | $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ | Boost generator ($=K_1$ in the Lorentz-group companion) |
-| $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec e_x$ | Boost rotor (Hermitian, unit norm) |
+| $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec e_x$ | Boost rotor (Hermitian, unit norm) |
 | $\tilde H_{\Psi,\mathrm{modular},W}=2\pi G_1$ | Wedge modular Hamiltonian (Bisognano–Wichmann) |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

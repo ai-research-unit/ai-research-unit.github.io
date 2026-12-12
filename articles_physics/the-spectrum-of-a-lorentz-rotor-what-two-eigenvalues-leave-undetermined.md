@@ -38,7 +38,7 @@ For the two families the spectrum is even smaller:
 
 | element | eigenvalues | spectral parameters |
 |---|---|---|
-| boost of rapidity $\theta_{\mathrm{rap}}$ | $e^{\pm\theta_{\mathrm{rap}}/2}$, real positive | the modulus only, $\log\varrho\,e^{i\theta_{\mathrm{pha}}}=\theta_{\mathrm{rap}}/2$ |
+| boost of rapidity $\theta_{\mathrm{bst}}$ | $e^{\pm\theta_{\mathrm{bst}}/2}$, real positive | the modulus only, $\log\varrho\,e^{i\theta_{\mathrm{pha}}}=\theta_{\mathrm{rap}}/2$ |
 | rotation of angle $\theta_{\mathrm{rot}}$ | $e^{\pm i\theta_{\mathrm{rot}}/2}$, on the unit circle | the phase only, $\theta_{\mathrm{pha}}=\theta_{\mathrm{rot}}/2$ |
 | general | $\mu$, $\mu^{-1}$ | both |
 
@@ -108,8 +108,8 @@ Because it tells a reader where to look for the missing information. For a boost
 Take any rapidity $\theta_{\mathrm{rap}}>0$ and any two distinct unit vectors $\vec u\neq\vec u'$. Then
 
 $$
-\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u\Bigr),\qquad
-\tilde U'=\exp\Bigl(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u'\Bigr)
+\tilde U=\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u\Bigr),\qquad
+\tilde U'=\exp\Bigl(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u'\Bigr)
 $$
 
 have the same spectrum and are different elements. They are conjugate to one another by a rotation, so the whole family is one conjugacy class, and the conjugating element is precisely the frame change that the spectrum does not record. The family is two-dimensional.
@@ -155,7 +155,7 @@ With the spectrum and the projectors fixed there is still the order (which eigen
 Fix a spectrum, i.e. fix the rapidity $\theta_{\mathrm{rap}}$ of a boost or the rotation angle $\theta_{\mathrm{rot}}$ of a rotation. The frames with that spectrum are
 
 $$
-\{\tilde U(\vec n,\theta_{\mathrm{rap}}):\ \lvert\vec n\rvert=1\}\times\mathbb{Z}_{2}
+\{\tilde U(\vec n,\theta_{\mathrm{bst}}):\ \lvert\vec n\rvert=1\}\times\mathbb{Z}_{2}
 $$
 
 for the boost case: every axis, in both sheets. The family is two-dimensional and connected apart from the sheet label, and it is one equivalence class of the relation "has the same spectrum".
@@ -280,7 +280,7 @@ $$
 K_z=\tfrac12 i\vec e_z,\qquad \mathsf{M}_2(K_z)=\tfrac12\sigma_z,
 $$
 
-and the boost of rapidity $\theta_{\mathrm{rap}}$ is $\exp(\theta_{\mathrm{rap}}K_z)$. The two eigenspinors of $\mathsf{M}_2(K_z)$ have eigenvalues $\pm\tfrac12$.
+and the boost of rapidity $\theta_{\mathrm{bst}}$ is $\exp(\theta_{\mathrm{bst}}K_z)$. The two eigenspinors of $\mathsf{M}_2(K_z)$ have eigenvalues $\pm\tfrac12$.
 
 ### The Weight Definition
 

@@ -55,7 +55,7 @@ and the two factors are the two spinor chiralities — a complex null direction 
 
 The mass shell of mass $m$ is the hyperboloid $N=m^{2}$ in the Hermitian representative and $N=-m^{2}$ in the material one — the sign is the representative's and the cone is common to both. Its boundary in the projectivised momentum space is the null cone: as $m\to0$ the hyperboloid approaches the cone and the projectivised hyperboloid approaches the sky, so the sky is the boundary of every mass shell.
 
-A boost of rapidity $\theta_{\mathrm{rap}}$ acting on a mass $m$ takes it to $(m\cosh\theta_{\mathrm{rap}},m\sinh\theta_{\mathrm{rap}})$ in the time and boost directions; as $\theta_{\mathrm{rap}}\to\infty$ with $m$ fixed both components grow without bound and their ratio tends to one, so the momentum becomes null — the cone is reached at *infinite rapidity*, and it is a limit and not a value.
+A boost of rapidity $\theta_{\mathrm{bst}}$ acting on a mass $m$ takes it to $(m\cosh\theta_{\mathrm{bst}},m\sinh\theta_{\mathrm{bst}})$ in the time and boost directions; as $\theta_{\mathrm{rap}}\to\infty$ with $m$ fixed both components grow without bound and their ratio tends to one, so the momentum becomes null — the cone is reached at *infinite rapidity*, and it is a limit and not a value.
 
 The stabiliser changes in that limit. For $m>0$ it is $SU(2)$, the rotations about the momentum; for $m=0$ it is $E(2)$, the Euclidean group of the plane — the rotations *and* the two null rotations that shear the momentum. So the little group *grows*, and that growth is why the massless labels are not a limit of the massive ones in the naive sense: the compact part survives, and the two extra generators leave the null momentum fixed without being rotations.
 

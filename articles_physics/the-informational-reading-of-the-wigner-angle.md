@@ -15,7 +15,7 @@ The article uses the group theory of *The Wigner Angle of Two Boosts: Closed For
 
 ## A Boost Is Not a Channel
 
-**The doubled scalar part is the test.** A state of the informational sector is $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ with $\vec s_\Psi$ real and $\lvert\vec s_\Psi\rvert<1$, and its doubled scalar part is one. Under a congruence by a boost of rapidity $\theta_{\mathrm{rap}}$ whose axis makes the projection $s_\parallel$ with $\vec s_\Psi$,
+**The doubled scalar part is the test.** A state of the informational sector is $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ with $\vec s_\Psi$ real and $\lvert\vec s_\Psi\rvert<1$, and its doubled scalar part is one. Under a congruence by a boost of rapidity $\theta_{\mathrm{bst}}$ whose axis makes the projection $s_\parallel$ with $\vec s_\Psi$,
 
 $$
 2\,\mathrm{Sc}\left(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi\right)
@@ -81,7 +81,7 @@ The product of two boosts is a boost times a gyration. The boost is a congruence
 | $\vec s_\Psi$, $\lvert\vec s_\Psi\rvert<1$ | the Bloch vector and the radius |
 | $\operatorname{gyr}[\vec u,\vec v]$ | the gyration matrix of the pair of velocities |
 | $2\,\mathrm{Sc}$ | the doubled scalar part, the test of the slice |
-| $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{wgn}}$ | the rapidity of a boost and the angle of a gyration |
+| $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{wgn}}$ | the rapidity of a boost and the angle of a gyration |
 
 ## Further Reading
 

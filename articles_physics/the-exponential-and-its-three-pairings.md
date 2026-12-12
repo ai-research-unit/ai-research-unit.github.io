@@ -9,7 +9,7 @@ This entry reads the polar-decomposition subsection of the mathematical category
 
 $$
 \boxed{\;\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},\qquad
-\tilde U_{\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr),\qquad
+\tilde U_{\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr),\qquad
 \tilde u_{\mathrm r}=\exp\Bigl(\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
@@ -31,7 +31,7 @@ The second objection is that three pairings of one word cannot all be physical. 
 
 The third objection is that the degenerate sector is empty of content because it has no eigenbasis. It has no eigenbasis and it has a lock. On $\Sigma_{10}$ the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is the scalar part times a unipotent written in an orthogonal frame. A sector with one angle of freedom instead of two is a sector with a prediction, and the corpus reads that prediction as the rest frame and the exceptional point.
 
-The letters. The algebra is $\mathbb{B}$; the element is $\tilde Q=Q_te_t+\vec Q$; the norms are $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and $B^{2}=\langle\vec Q,\vec Q\rangle_{\natural}$; the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$; the unit factor is $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$. The two unit factors are the boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rap}}$ and the rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{rot}}$. The eigenvalues are $\eta_{\pm}=Q_t\pm iB$. The sectors are $\Sigma_{11}$ (the apotent sector) for $N\neq0$, $B^{2}\neq0$ and $\Sigma_{10}$ for $N\neq0$, $B^{2}=0$. The three pairings are named by their first factor: quaternion, Hamilton, Cartan.
+The letters. The algebra is $\mathbb{B}$; the element is $\tilde Q=Q_te_t+\vec Q$; the norms are $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and $B^{2}=\langle\vec Q,\vec Q\rangle_{\natural}$; the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$; the unit factor is $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$. The two unit factors are the boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{bst}}$ and the rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{rot}}$. The eigenvalues are $\eta_{\pm}=Q_t\pm iB$. The sectors are $\Sigma_{11}$ (the apotent sector) for $N\neq0$, $B^{2}\neq0$ and $\Sigma_{10}$ for $N\neq0$, $B^{2}=0$. The three pairings are named by their first factor: quaternion, Hamilton, Cartan.
 
 Boundaries. The complete polar decomposition, with its four factors, is the subject of *The Complete Polar Decomposition of an N-Regular Biquaternion*; the exponential and the logarithm are *Biquaternion Elementary Functions*; the spectrum is *Spectral Regularity and Degeneracy in the Biquaternion Algebra*; the sectors are the four sector articles. The physical dictionary of the pairings is the companion entry *The Polar Decomposition and Its Three Pairings*, and the readings below are carried at length in the archived articles named with each. This entry states the decomposition, its two sectors, its three pairings and its two actions. It does not select a pairing, it does not derive a dynamics, and it does not claim that the word is conserved.
 
@@ -103,7 +103,7 @@ The parameter count is the chart's dimension. The data are $\ln \varrho$, $\thet
 The two unit factors are exponentials of pure elements with opposite signs of the square. The axis of the boost satisfies $\vec u_{\mathrm b}^{2}=-e_t$ and its exponent carries an $i$, so the square of the exponent is positive and the exponential is a hyperbolic cosine with an imaginary sine:
 
 $$
-\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r}.
 $$
@@ -406,7 +406,7 @@ Three cases exhaust the word. If $A^{*}=A$ the two slots carry the same exponent
 | --- | --- | --- | --- | --- |
 | scale $\varrho$ | $\ln \varrho$ | real scalar | $\ln \varrho$ | $2\ln \varrho$, a dilation $\varrho^{2}$ |
 | phase $e^{i\theta_{\mathrm{pha}}}$ | $i\theta_{\mathrm{pha}}$ | imaginary scalar | $\theta_{\mathrm{pha}}$ | $0$ |
-| boost $\tilde U_{\mathrm b}$ | $i\tfrac12\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ | imaginary vector | $\tfrac12\theta_{\mathrm{rap}}$ | $\theta_{\mathrm{rap}}$, a rapidity |
+| boost $\tilde U_{\mathrm b}$ | $i\tfrac12\theta_{\mathrm{bst}}\vec u_{\mathrm b}$ | imaginary vector | $\tfrac12\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{bst}}$, a rapidity |
 | rotor $\tilde u_{\mathrm r}$ | $\tfrac12\theta_{\mathrm{rot}}\vec u_{\mathrm r}$ | real vector | $\tfrac12\theta_{\mathrm{rot}}$ | $\theta_{\mathrm{rot}}$, a rotation |
 
 The numbers are exact and elementary. For a boost of rapidity $0.9$ the one-slot eigenvalues are $e^{\pm0.45}=1.568312$ and $0.637628$; the two-slot eigenvalues are $e^{\pm0.9}=2.459603$ and $0.406570$ together with $1$ twice. The scale and the phase are central, so their rows are read as scalar multipliers; for a purely central element the spectrum collapses and the table is a table of scalars.
@@ -580,7 +580,7 @@ Eight readings, each with a boundary. The word is a flow split into rate and fra
 | the Euclidean norm | $\lVert\tilde Q\rVert^{2}$ | $\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2}$ |
 | the modulus | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | $\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$, $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ |
 | the unit factor | $\tilde U$ | $\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ |
-| the boost | $\tilde U_{\mathrm b}$ | $\exp(i\tfrac12\theta_{\mathrm{rap}}\vec u_{\mathrm b})$, Hermitian, positive |
+| the boost | $\tilde U_{\mathrm b}$ | $\exp(i\tfrac12\theta_{\mathrm{bst}}\vec u_{\mathrm b})$, Hermitian, positive |
 | the rotor | $\tilde u_{\mathrm r}$ | $\exp(\tfrac12\theta_{\mathrm{rot}}\vec u_{\mathrm r})$, a real quaternion |
 | the rapidity | $\theta_{\mathrm{rap}}$ | real, non-negative, with axis $\vec u_{\mathrm b}\in S^{2}$ |
 | the rotor angle | $\theta_{\mathrm{rot}}$ | in $[0,2\pi]$, with axis $\vec u_{\mathrm r}\in S^{2}$ |

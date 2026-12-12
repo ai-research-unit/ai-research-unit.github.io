@@ -30,7 +30,7 @@ $$
 \tilde U\,\vec e_x\,\tilde U^{*} = \vec e_x, \qquad
 \tilde U\,\vec e_y\,\tilde U^{*} = \vec e_y,
 \qquad
-\tilde U\,\vec e_z\,\tilde U^{*} = \cosh\theta_{\mathrm{rap}}\,\vec e_z - i\sinh\theta_{\mathrm{rap}},
+\tilde U\,\vec e_z\,\tilde U^{*} = \cosh\theta_{\mathrm{bst}}\,\vec e_z - i\sinh\theta_{\mathrm{bst}},
 $$
 (so the candidate does not even preserve the pure-vector subspace on $\vec e_z$, producing a scalar part), hence
 $$
@@ -44,9 +44,9 @@ $$
 $$
 does reproduce the standard result:
 $$
-\tilde U^{\natural}\,\vec e_x\,\tilde U = \cosh\theta_{\mathrm{rap}}\,\vec e_x - i\sinh\theta_{\mathrm{rap}}\,\vec e_y,
+\tilde U^{\natural}\,\vec e_x\,\tilde U = \cosh\theta_{\mathrm{bst}}\,\vec e_x - i\sinh\theta_{\mathrm{bst}}\,\vec e_y,
 \qquad
-\tilde U^{\natural}\,\vec e_y\,\tilde U = \cosh\theta_{\mathrm{rap}}\,\vec e_y + i\sinh\theta_{\mathrm{rap}}\,\vec e_x,
+\tilde U^{\natural}\,\vec e_y\,\tilde U = \cosh\theta_{\mathrm{bst}}\,\vec e_y + i\sinh\theta_{\mathrm{bst}}\,\vec e_x,
 $$
 so
 $$

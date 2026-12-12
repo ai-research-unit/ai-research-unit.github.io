@@ -46,7 +46,7 @@ $$
 with
 
 $$
-\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_{t}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_{t}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta}{2}\,e_{t}+\sin\frac{\theta}{2}\,\vec u_{\mathrm r}.
 $$
@@ -166,7 +166,7 @@ with minimal polynomial $x^{2}$, not $x$. The image lies inside the kernel and t
 **The two unit factors, defined once.** Every polar word in this article is built from these two, so they are written here and not repeated.
 
 $$
-\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_{t}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_{t}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\frac{\theta}{2}\,e_{t}+\sin\frac{\theta}{2}\,\vec u_{\mathrm r},
 $$

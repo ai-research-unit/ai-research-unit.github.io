@@ -8,7 +8,7 @@
 A boost and a rotation commute exactly when their axes are parallel, or when one of the two is the identity. The proof is one line of quaternion algebra, and it gives the exact criterion
 
 $$
-[\tilde U_\Psi,\tilde u_{\mathrm r}]=2i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\bigl(\vec u_{\mathrm b}\times\vec u_{\mathrm r}\bigr).
+[\tilde U_\Psi,\tilde u_{\mathrm r}]=2i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\bigl(\vec u_{\mathrm b}\times\vec u_{\mathrm r}\bigr).
 $$
 
 The elements of the group that can be written this way are exactly the **normal** elements, those satisfying $\tilde U\tilde U^{*}=\tilde U^{*}\tilde U$. They are the elements that a unitary matrix diagonalises, they form a four-dimensional submanifold rather than a subgroup, and their spectra are read off the two parameters.
@@ -22,7 +22,7 @@ The article assumes *The Cartan Decomposition: Every Lorentz Transformation as a
 ### The Two Factors
 
 $$
-\tilde U_\Psi=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},
+\tilde U_\Psi=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}+i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b},
 \qquad
 \tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
@@ -217,13 +217,13 @@ The half-turn's rotor being a generator means that a half-turn can be written as
 
 ## Summary
 
-A boost and a rotation commute exactly when their axes are collinear, or when one factor is the identity. The exact commutator is $2i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}(\vec u_{\mathrm b}\times\vec u_{\mathrm r})$. The elements that admit such a word are the normal elements, $\tilde U\tilde U^{*}=\tilde U^{*}\tilde U$, which are exactly the elements that a unitary diagonalises; they form a four-dimensional manifold, not a subgroup, fibred over the axis line. On a normal element the spectrum is $\{e^{(\theta_{\mathrm{rap}}\pm i\theta_{\mathrm{rot}})/2}\}$ and carries both parameters, losing only the axis. The half-turn is exceptional because its rotor is a pure real quaternion, scalar-free, with spectrum $\pm i$; it is not an exception to the commutation criterion, and the element that commutes with everything is the rotation by $2\pi$.
+A boost and a rotation commute exactly when their axes are collinear, or when one factor is the identity. The exact commutator is $2i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}(\vec u_{\mathrm b}\times\vec u_{\mathrm r})$. The elements that admit such a word are the normal elements, $\tilde U\tilde U^{*}=\tilde U^{*}\tilde U$, which are exactly the elements that a unitary diagonalises; they form a four-dimensional manifold, not a subgroup, fibred over the axis line. On a normal element the spectrum is $\{e^{(\theta_{\mathrm{bst}}\pm i\theta_{\mathrm{rot}})/2}\}$ and carries both parameters, losing only the axis. The half-turn is exceptional because its rotor is a pure real quaternion, scalar-free, with spectrum $\pm i$; it is not an exception to the commutation criterion, and the element that commutes with everything is the rotation by $2\pi$.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
-| $\tilde U_\Psi=\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$ | the boost factor, the positive Hermitian one |
+| $\tilde U_\Psi=\exp(i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b})$ | the boost factor, the positive Hermitian one |
 | $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$ | the rotation factor |
 | $a=\tfrac12\theta_{\mathrm{rap}}$, $b=\tfrac12\theta_{\mathrm{rot}}$ | half-angles |
 | $\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ | the vector product that measures the failure of commutation |

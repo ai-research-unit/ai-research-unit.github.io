@@ -21,7 +21,7 @@ $$
 \tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\vec u\ \ (\langle\tilde A_\Phi\rangle_\natural>0),
 $$
 
-with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rap}}$ and axis $\vec u_{\mathrm b}$. On the timelike branch the parameters are $\varrho$ and the boost's three; on the spacelike branch they are $\varrho$, the signed rapidity and the direction $\vec u$. Two branches, four parameters each.
+with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{bst}}$ and axis $\vec u_{\mathrm b}$. On the timelike branch the parameters are $\varrho$ and the boost's three; on the spacelike branch they are $\varrho$, the signed rapidity and the direction $\vec u$. Two branches, four parameters each.
 
 Three things are established, and their status differs.
 

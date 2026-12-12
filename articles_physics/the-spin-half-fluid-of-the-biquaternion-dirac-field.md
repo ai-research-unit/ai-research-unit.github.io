@@ -377,7 +377,7 @@ The scalar case is the frozen-frame sector: with no frame element there is nothi
 | $\varrho=\lvert\langle\tilde\Xi\rangle_{\natural}\rvert^{1/2}$ | The scale |
 | $\tilde U$ | The frame element, a unit element of $\mathbb{B}$ |
 | $\rho_{\mathrm{num}}=\langle\tilde\Xi\rangle_{\natural}=\varrho^{2}$ | Proper density |
-| $\theta_{\mathrm{rap}}$ | Rapidity of the boost |
+| $\theta_{\mathrm{bst}}$ | Rapidity of the boost |
 | $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor |
 | $\vec u_{\mathrm b}$ | Unit vector of the boost axis |
 | $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ | Three-velocity |

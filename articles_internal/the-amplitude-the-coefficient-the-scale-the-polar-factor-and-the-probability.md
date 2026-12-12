@@ -77,7 +77,7 @@ $$
 **The polar word.** Every element of the algebra off the zero-divisor cone is written in four factors,
 
 $$
-\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\bigl(\theta_{\mathrm{rap}},\vec u_{\mathrm b}\bigr)\,\tilde u_{\mathrm r}\bigl(\theta_{\mathrm{rot}},\vec u_{\mathrm r}\bigr),
+\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\bigl(\theta_{\mathrm{bst}},\vec u_{\mathrm b}\bigr)\,\tilde u_{\mathrm r}\bigl(\theta_{\mathrm{rot}},\vec u_{\mathrm r}\bigr),
 $$
 
 with $\varrho>0$, a phase in $(-\pi/2,\pi/2]$, a boost and a rotor. The first factor is the scale, and the corpus calls the equation for it *the amplitude equation*.

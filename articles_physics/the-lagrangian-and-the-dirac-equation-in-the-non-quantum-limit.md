@@ -85,7 +85,7 @@ Nothing is deleted, so the limit is an assignment. The two statements it makes a
 | the flow $\Omega\dot q=\mathrm{d}U$ | eight first-order transport equations | $1$ |
 | products of two flow equations | quadratic in the connections | $2$ |
 
-$p_r=0$ is the statement that the scale is not a dynamical variable, and its equation is the mass shell once $\mathcal V$ is evaluated on the constraint surface; $p_{\theta_{\mathrm{rap}}}=0$ and $p_{\vec u_{\mathrm b}}=0$ are the conditions that fix the boost's rapidity and axis, that is the polarisation of the frame by the momentum. The algebraic frame of the companion article is the vanishing of three momenta.
+$p_r=0$ is the statement that the scale is not a dynamical variable, and its equation is the mass shell once $\mathcal V$ is evaluated on the constraint surface; $p_{\theta_{\mathrm{bst}}}=0$ and $p_{\vec u_{\mathrm b}}=0$ are the conditions that fix the boost's rapidity and axis, that is the polarisation of the frame by the momentum. The algebraic frame of the companion article is the vanishing of three momenta.
 
 The flow is first order and it carries the density, the velocity and the spin, because the eight coordinates are the density, the phase, the rapidity, the boost's axis and the rotor's three angles. Three transport laws and one phase rate, which is what the companion's order one is.
 
@@ -213,7 +213,7 @@ The price is exact: with no discarded term there is no accuracy estimate, and wi
 |---|---|
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The polar word; defined where $N(\tilde\Xi)\neq0$ |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | The scale; the density |
-| $\theta_{\mathrm{rap}}$, $\tilde u_{\mathrm b}$ | The boost's rapidity and axis |
+| $\theta_{\mathrm{bst}}$, $\tilde u_{\mathrm b}$ | The boost's rapidity and axis |
 | $\vec\omega_{\mathrm r}$, $\vec u_{\mathrm{rot}}$ | The rotor's body angular velocity and axis |
 | $A_x(q)$ | The one-form whose components are the eight momenta |
 | $U=\frac{1}{2\pi}k_m \varrho^{2}\mathcal V$ | The mass potential |

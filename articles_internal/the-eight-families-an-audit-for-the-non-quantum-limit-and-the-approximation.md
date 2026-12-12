@@ -627,8 +627,8 @@ $$
 $$
 \tilde A_\Phi=
 \begin{cases}
-\varepsilon_{\mathrm{wrd}}\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}<0,\\[2pt]
-\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}},\vec u), & \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}>0 .
+\varepsilon_{\mathrm{wrd}}\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}},\vec u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}<0,\\[2pt]
+\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}},\vec u), & \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}>0 .
 \end{cases}
 $$
 
@@ -691,7 +691,7 @@ so on the shell three amplitudes are annihilated and the fourth is multiplied by
 **Write the word with the phase, and count eight against eight.**
 
 $$
-\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\left(\theta_{\mathrm{rap}},\vec u_{\mathrm b}\right)\tilde u_{\mathrm r}\left(\theta_{\mathrm{rot}},\vec u_{\mathrm r}\right) ,
+\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\left(\theta_{\mathrm{bst}},\vec u_{\mathrm b}\right)\tilde u_{\mathrm r}\left(\theta_{\mathrm{rot}},\vec u_{\mathrm r}\right) ,
 \qquad
 \langle\tilde A\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}} .
 $$

@@ -47,7 +47,7 @@ $$
 \tilde u\,e_t\,\tilde u^{*} = e_t ,
 $$
 
-because $e_t$ is central and a unit real quaternion has $\tilde u^{*} = \tilde u^{\natural} = \tilde u^{-1}$; a rotation moves the three vector units among themselves and leaves $e_t$ where it is. A **boost** is the other kind of rotor, and on the temporal unit it is not trivial. A pure boost of rapidity $\theta_{\mathrm{rap}}$ along the unit real vector $\vec u$ is $B(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u$, and on the temporal unit it acts as
+because $e_t$ is central and a unit real quaternion has $\tilde u^{*} = \tilde u^{\natural} = \tilde u^{-1}$; a rotation moves the three vector units among themselves and leaves $e_t$ where it is. A **boost** is the other kind of rotor, and on the temporal unit it is not trivial. A pure boost of rapidity $\theta_{\mathrm{bst}}$ along the unit real vector $\vec u$ is $B(\theta_{\mathrm{bst}},\vec u) = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u$, and on the temporal unit it acts as
 
 $$
 B\,e_t\,B^{*} = \cosh\theta_{\mathrm{rap}}\,e_t + i\sinh\theta_{\mathrm{rap}}\,\vec u \in \mathbb{B}_{\Psi} ,
@@ -222,7 +222,7 @@ All of the mathematics the article uses is verified: $e_t$ is the identity and c
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{*} = \mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ | Hermitian (probability) form; positive definite, $\sum_{\imath}\lvert Q_{\imath}\rvert^2$ |
 | $\mathrm{Sc}(\tilde Q) = Q_t$ | Scalar part, the temporal coefficient of the element |
 | $\tilde U \in \mathbb{B}^\times_1$, $\langle\tilde U\rangle_{\natural} = e_t$ | Rotor of the Lorentz action $\tilde Q \mapsto \tilde U\tilde Q\tilde U^{*}$, which preserves $\langle\tilde Q\rangle_{\natural}$ |
-| $B(\theta_{\mathrm{rap}},\vec u) = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u$ | Boost rotor of rapidity $\theta_{\mathrm{rap}}$ along the unit real vector $\vec u$; the rotation fixes $e_t$ and the boost carries it into $\mathbb{B}_{\Psi}$ |
+| $B(\theta_{\mathrm{bst}},\vec u) = \cosh\frac{\theta_{\mathrm{bst}}}{2} + i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u$ | Boost rotor of rapidity $\theta_{\mathrm{bst}}$ along the unit real vector $\vec u$; the rotation fixes $e_t$ and the boost carries it into $\mathbb{B}_{\Psi}$ |
 | $\partial/\partial R_t$ | The temporal derivative in the biquaternionic gradient |
 
 ## Further Reading

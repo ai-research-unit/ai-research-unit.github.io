@@ -95,7 +95,7 @@ Factors multiply under composition: for collinear legs, $2\pi\nu_{AC}=2\pi\nu_{A
 
 ### 5. Simultaneity is frame-dependent
 
-Let frame $S_2$ move with $\vec v_b=v_b\vec u_x$ relative to $S$, each synchronising by the Einstein rule, the boost biquaternion being $\tilde U=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_x$ with $\tanh\theta_{\mathrm{rap}}=v_b$. For a displacement $i a\,e_t+\vec A$ with $a=\delta r'_t$, the scalar component transforms as
+Let frame $S_2$ move with $\vec v_b=v_b\vec u_x$ relative to $S$, each synchronising by the Einstein rule, the boost biquaternion being $\tilde U=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_x$ with $\tanh\theta_{\mathrm{bst}}=v_b$. For a displacement $i a\,e_t+\vec A$ with $a=\delta r'_t$, the scalar component transforms as
 
 $$
 a=\gamma\bigl(a_2+\beta A_{2,\parallel}\bigr),\qquad A_{2,\parallel}=\vec u_x\cdot\vec A_2,

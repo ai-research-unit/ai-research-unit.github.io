@@ -40,7 +40,7 @@ $$
 \qquad
 \text{spacelike:}\quad \tilde A_\Phi=\varrho\,\tilde U\,\vec u ,
 \qquad
-\tilde U=\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr) ,
+\tilde U=\exp\Bigl(i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}\Bigr) ,
 $$
 
 with $\varrho\ge0$ the scale, $\varepsilon=\pm1$ the branch label, $\theta_{\mathrm{rap}}\ge0$ the rapidity, $\vec u_{\mathrm b}$ the boost axis and $\vec u$ a real unit vector. The parent's bracket table is quoted and not re-derived:
