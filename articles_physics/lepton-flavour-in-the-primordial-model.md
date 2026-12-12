@@ -142,6 +142,7 @@ What the restructuring must supply is named and not invented: a second matrix, a
 | $B_V$ | the three lines, $\operatorname{span}\{\vec e_{x},\vec e_{y},\vec e_{z}\}$ |
 | $M_X$ | the sextet's mass, $M_X^{2}=32v^{2}=16g_4^{2}v_C^{2}$ |
 | $g_4$ | the model's single connection coupling |
+| $v$ | the condensate, $v=v_C$; **not** the Higgs vacuum expectation value $8.0458\times10^{-18}$ that the corpus's count of dimensionless numbers calls $v$ |
 | $U_{de}$, $U_{s\mu}$ | mixing entries below $M_{\mathrm{VR}}$, not computed in the corpus |
 | $P_{L}$, $P_{R}$ | the chiral projectors of the two values |
 | $f_K$ | the kaon decay constant, an imported hadronic number |

@@ -283,3 +283,4 @@ The letter $\rho$ carries the mass ratio in this article and is given the subscr
 - [The CKM Matrix and CP Violation in Biquaternionic Form](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). The misalignment between the flavour basis and the mass basis.
 - [Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies](lepton-flavour-in-the-primordial-model.html). The operator's chiral structure, and the question of the generation matrix that the mass sector leaves open.
 - [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The frame whose module the ladder multiplies.
+- `articles_internal/the-measured-dimensionless-numbers.md`. The same twelve masses as entries $01/31$ to $10/31$, with Koide's $Q$ quoted for all four rows and the reason it is a relation and not one of the thirty-one.
