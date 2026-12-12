@@ -320,7 +320,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <tr>
 <td>$\tilde R_\Phi$</td>
 <td>Material four-position, the material coordinate biquaternion</td>
-<td>$\tilde R_\Phi=ir'_te_t+\vec r_\Phi=ir'_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z=r'_t(ie_t+\vec\beta)$, with $\vec r_\Phi=\int\vec\beta\,dr'_t$ and $\vec\beta=\vec v$</td>
+<td>$\tilde R_\Phi=ir'_te_t+\vec r_\Phi=ir'_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z=r'_t(ie_t+\vec\beta)$, with $\vec r_\Phi=\int\vec\beta\,dr'_t$ and $\vec\beta=\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The material part of the coordinate biquaternion, and the position of a world line; the translation displacement of the causality article is $\tilde{R}_{\Phi,\mathrm d}$ and of the Poincaré and conformal articles is $\tilde{R}_{\Phi,0}$. Its vector part is pure, $\vec r_\Phi=r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$, and carries the arrow without the tilde. Earlier articles wrote the position as $\tilde Q$, which now denotes the general element; the second point of a convolution is $\tilde{R}_{\Phi,2}$</td>
@@ -328,7 +328,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <tr>
 <td>$\tilde P_{\Phi}$</td>
 <td>Four-momentum</td>
-<td>$\tilde P_{\Phi}=ip'_te_t+\vec p_{\Phi}=ip'_te_t+p_x\vec e_x+p_y\vec e_y+p_z\vec e_z=iEe_t+\gamma m\vec v$, with $p'_t=E$, $p_{\imath}=\gamma m v_{\imath}$ and $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2$</td>
+<td>$\tilde P_{\Phi}=ip'_te_t+\vec p_{\Phi}=ip'_te_t+p_x\vec e_x+p_y\vec e_y+p_z\vec e_z=iEe_t+\gamma m\vec v=im\cosh\theta_{\mathrm{rap}}\,e_t+m\sinh\theta_{\mathrm{rap}}\,\hat n$, with $p'_t=E=m\cosh\theta_{\mathrm{rap}}$, $p_{\imath}=\gamma m v_{\imath}=m\sinh\theta_{\mathrm{rap}}\,n_{\imath}$ and $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>$\tilde P_{\Phi}=m\tilde V_{\Phi}$; the letter is never generic. The temporal coefficient is a momentum and not a time; in these units it is the energy, $p'_t=E$, and no axis is a time</td>
@@ -352,10 +352,10 @@ The two words are the left and the right polar decompositions of the same rotor.
 <tr>
 <td>$\tilde V_{\Phi}$</td>
 <td>Four-velocity</td>
-<td>$\tilde V_{\Phi}=iv'_te_t+\vec v_{\Phi}=iv'_te_t+v_x\vec e_x+v_y\vec e_y+v_z\vec e_z=v'_t(e_t+\vec\beta)$, with $v'_t=\gamma=(1-\beta^2)^{-1/2}$, $\vec v_{\Phi}=\gamma\vec v$, $\vec\beta=\vec v$ and $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$</td>
+<td>$\tilde V_{\Phi}=iv'_te_t+\vec v_{\Phi}=iv'_te_t+v_x\vec e_x+v_y\vec e_y+v_z\vec e_z=v'_t(e_t+\vec\beta)=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n$, with $v'_t=\gamma=(1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$, $\vec v_{\Phi}=\gamma\vec v=\sinh\theta_{\mathrm{rap}}\,\hat n$, $\vec\beta=\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n$ and $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
-<td>$\langle\tilde V_{\Phi}\rangle_{\natural}=-1$; both coefficients are velocities in the Planck unit, and the temporal one is $d r'_t/d\tau$ with $\tau$ the proper time</td>
+<td>$\langle\tilde V_{\Phi}\rangle_{\natural}=-1$; both coefficients are velocities in the Planck unit, and the temporal one is $d r'_t/d\tau$ with $\tau$ the proper time. The parameter is the rapidity, $\beta=\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$, $\gamma\beta=\sinh\theta_{\mathrm{rap}}$; the coefficients $\gamma$ and $\gamma\vec v$ are its readings</td>
 </tr>
 <tr>
 <td>$\tilde Q_{\Phi}$</td>
@@ -423,6 +423,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 </tr>
 </tbody>
 </table></div>
+<p><strong>The rapidity.</strong> Three rows above now carry $\theta_{\mathrm{rap}}$: the four-position, the four-momentum and the four-velocity. It is one parameter, defined by $\beta=\tanh\theta_{\mathrm{rap}}$, so that $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$, and it is the angle whose addition is the composition of boosts. The coefficients $\vec\beta=\vec v$, $\gamma$ and $\gamma\vec v$ remain the measured readings and are not replaced; the parameter is the rapidity, the readings are what a laboratory compares. The four objects called a <em>boost</em> and the factor of two between them are separated once in <em>Norm and Pairing Conventions</em>, §<em>The Four Objects Called a Boost</em>; the glyph is spent once in <em>Reserved Letters Conventions</em>, §<em>Angles: $\theta$</em>.</p>
 <h3 id="the-fields">The Fields</h3>
 <p>The table lists the fields most often written as biquaternions. A scalar field is not one of them and takes no row: it is the plain letter with no tilde, $\xi$ when the value at each point is real and $Ξ$ when it is complex, the case alone deciding, <em>Algebra and Element Conventions</em>, §<em>The Elements and their Coefficients</em>. Central in the Higgs, axion and effective-potential articles, where the field is a complex scalar and hence the majuscule.</p>
 <div class="table-scroll"><table>

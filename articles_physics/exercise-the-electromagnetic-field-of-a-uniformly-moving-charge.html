@@ -130,7 +130,13 @@ $$
 \qquad
 \vec B = \vec v\times\vec E,
 $$
-with $\gamma = (1-\beta^2)^{-1/2}$. The electric field is radial <em>from the present position</em>, falls as $1/d^2$ at fixed direction, and is anisotropic: enhanced by $\gamma$ in the plane transverse to the motion and suppressed by $1/\gamma^2$ along it. Surfaces of constant $D$ — hence of constant scalar potential — are oblate spheroids flattened along the direction of motion, which is the "Heaviside ellipsoid" of the title.</p>
+with $\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$. In the parameter the same field is
+$$
+\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2 + d_\perp^2\operatorname{sech}^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
+\qquad
+\vec B = \tanh\theta_{\mathrm{rap}}\,\hat n\times\vec E ,
+$$
+since $1-\beta^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ and $1/\gamma^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$: the whole anisotropy is the one number $\cosh\theta_{\mathrm{rap}}$, the spheroid's axis ratio, and the field is the Coulomb field compressed by $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ along the motion. The transverse enhancement is $\gamma=\cosh\theta_{\mathrm{rap}}$ and the longitudinal suppression is $1/\gamma^{2}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$, so the two effects are the two readings of one angle and not two independent factors. The electric field is radial <em>from the present position</em>, falls as $1/d^2$ at fixed direction, and is anisotropic: enhanced by $\gamma$ in the plane transverse to the motion and suppressed by $1/\gamma^2$ along it. Surfaces of constant $D$ — hence of constant scalar potential — are oblate spheroids flattened along the direction of motion, which is the "Heaviside ellipsoid" of the title.</p>
 <h2 id="the-problem">The Problem</h2>
 <p>The parent gives the velocity field in terms of the retarded separation $\vec R$ and the retarded denominator $\kappa$. For a charge in uniform motion that description is not the most economical one: the retarded time equation can be solved exactly, so $\vec R$, $R$ and $\kappa$ can all be eliminated in favour of the present separation $\vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z)$, which is the quantity a laboratory observer actually measures. The exercise is to carry out that elimination and then to <em>verify</em> the closed form rather than assert it. The specific demands are:</p>
 <ol>
@@ -518,8 +524,8 @@ which is radial from the <em>present</em> position, falls as $1/d^2$ at fixed di
 <td>Retarded denominator in closed form</td>
 </tr>
 <tr>
-<td>$\gamma = (1-\beta^2)^{-1/2}$</td>
-<td>Lorentz factor of the (constant) velocity</td>
+<td>$\gamma = (1-\beta^2)^{-1/2}=\cosh\theta_{\mathrm{rap}}$</td>
+<td>Lorentz factor of the (constant) velocity, read from the rapidity</td>
 </tr>
 <tr>
 <td>$\vec u_R-\vec\beta = \vec d/R$, $\vec u_R\cdot\vec d = D$</td>

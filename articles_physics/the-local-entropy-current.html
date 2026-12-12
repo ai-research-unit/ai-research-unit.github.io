@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Local Entropy Current — Biquaternion Universe</title>
-  <meta name="description" content="an element of the material sector with a real temporal coefficient and a real vector part, and the second law reads">
+  <meta name="description" content="with and; the second form is the current as the proper density times the four-velocity of the flow, and the is the temporal coefficient read from the…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -77,11 +77,13 @@
 <h2 id="introduction">Introduction</h2>
 <p>The current is</p>
 <p>$$
-\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right),
+\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right)
+=s_{\mathrm{ent}}\left(\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n\right),
 \qquad
-\vec\beta_{\mathrm{vel}}=\vec v,
+\vec\beta_{\mathrm{vel}}=\vec v=\tanh\theta_{\mathrm{rap}}\,\hat n,
 $$</p>
-<p>an element of the material sector with a real temporal coefficient and a real vector part, and the second law reads</p>
+<p>with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $\gamma\beta=\sinh\theta_{\mathrm{rap}}$; the second form is the current as the proper density times the four-velocity of the flow, and the $\gamma$ is the temporal coefficient read from the angle.</p>
+<p>It is also an element of the material sector with a real temporal coefficient and a real vector part, and the second law reads</p>
 <p>$$
 \mathrm{Sc}\left((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\right)\ge 0 .
 $$</p>
@@ -90,16 +92,16 @@ $$</p>
 <p>What the current is not. It is not the entropy functional's gradient, and it is not the informational sector's state: it lives in $\mathbb{B}_\Phi$ and its coefficients are the fluid's own thermodynamic quantities. The two sectors meet in the norm, as they do throughout the corpus, and the meeting is stated where it occurs rather than assumed at the outset.</p>
 <h2 id="the-current-and-its-hermiticity">The Current and Its Hermiticity</h2>
 <h3 id="the-definition">The definition</h3>
-<p>The entropy current is the proper entropy density carried along the flow, and the flow element supplies the direction. With the flow element of <a href="the-local-thermal-state-of-a-fluid.html">The Local Thermal State of a Fluid</a>, $\tilde V_\Phi=\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)$, and with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, the entropy current is the element</p>
+<p>The entropy current is the proper entropy density carried along the flow, and the flow element supplies the direction. With the flow element of <a href="the-local-thermal-state-of-a-fluid.html">The Local Thermal State of a Fluid</a>, $\tilde V_\Phi=\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\hat n$, and with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, the entropy current is the element</p>
 <p>$$
 \tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right)
 =s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right),
 $$</p>
 <p>whose components, written low on the pattern of $\nu_{\Phi,\imath}$, are</p>
 <p>$$
-J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\,\gamma,
+J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\,\gamma=s_{\mathrm{ent}}\cosh\theta_{\mathrm{rap}},
 \qquad
-J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\,\gamma\,\beta_{\mathrm{vel},k}.
+J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\,\gamma\,\beta_{\mathrm{vel},k}=s_{\mathrm{ent}}\sinh\theta_{\mathrm{rap}}\,n_k.
 $$</p>
 <p>The temporal component is the density and the spatial ones are the flux, and the factor $i$ that the flow element carries has been dropped in passing from the flow to the current. That is the whole of the construction, and it is worth being explicit about why the factor is dropped: a displacement is imaginary in its temporal slot because the corpus measures imaginary time, while a <em>density</em> is a real number per unit proper volume and its temporal slot is real. The flow element and the current therefore differ by exactly one $i$, and that difference is what the Hermiticity declaration formalises.</p>
 <p>In <a href="equilibrium-partition-function-in-a-moving-frame.html">Equilibrium Partition Function in a Moving Frame</a> the thermal element is $\tilde\beta_\Phi=\beta\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)$: same direction, same $\gamma$, but anti-Hermitian because it is a displacement along imaginary time. The pair $\tilde\beta_\Phi$ and $\tilde J_{\Phi,\mathrm{ent}}$ are the two ways the corpus writes "the same direction, once for a length and once for a density", and a reader who has both in view will not confuse a period with an entropy.</p>
@@ -273,8 +275,8 @@ $$</p>
 <td>Dimensionless velocity</td>
 </tr>
 <tr>
-<td>$\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}$</td>
-<td>Boost factor</td>
+<td>$\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}=\cosh\theta_{\mathrm{rap}}$, $\beta_{\mathrm{vel}}=\tanh\theta_{\mathrm{rap}}$</td>
+<td>Boost factor, read from the rapidity</td>
 </tr>
 <tr>
 <td>$\langle\ \rangle_{\natural}$</td>
