@@ -187,7 +187,7 @@ The origin has the pair $(0,0)$ and is neither an invertible element nor a zero 
 
 **Theorem (the algebraic norm on the null set).** The restriction of the algebraic norm to the null set is onto $\mathbb{C}$; on the punctured null set it is onto $\mathbb{C}^*$. Hence the algebraic norm is not a function of the Krein norm.
 
-*Proof.* For $\tilde Q=c(e_t+\vec e_x)$ one has $\langle\tilde Q\rangle_{\natural*}=|c|^2(1-1)=0$ and $\langle\tilde Q\rangle_{\natural}=c^2(1+1)=2c^2$. As $c$ ranges over $\mathbb{C}$, or over $\mathbb{C}^*$, the value $2c^2$ ranges over $\mathbb{C}$, or over $\mathbb{C}^*$.
+*Proof.* For $\tilde Q=\digamma_{\mathrm{amp}}(e_t+\vec e_x)$ one has $\langle\tilde Q\rangle_{\natural*}=|\digamma_{\mathrm{amp}}|^2(1-1)=0$ and $\langle\tilde Q\rangle_{\natural}=\digamma_{\mathrm{amp}}^2(1+1)=2\digamma_{\mathrm{amp}}^2$. As $\digamma_{\mathrm{amp}}$ ranges over $\mathbb{C}$, or over $\mathbb{C}^*$, the value $2\digamma_{\mathrm{amp}}^2$ ranges over $\mathbb{C}$, or over $\mathbb{C}^*$.
 
 **Remark (the contrast with the quaternionic norm).** For the quaternionic norm the non-zero set is exactly the group of invertibles, and the zero set is the algebraic null cone, whose punctured part is the zero-divisor set. For the Krein norm the non-zero set is a union of two sign regions that is not a group, and the zero set is a real cone of codimension one that meets both the group of invertibles and the zero-divisor set. The independence is two-way: $e_t$ and $\vec e_x$ have the same algebraic norm $1$ and Krein norms $1$ and $-1$, while the null set carries every algebraic norm. The Krein norm measures a metric position; the quaternionic norm measures invertibility.
 

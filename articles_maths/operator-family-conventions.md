@@ -227,7 +227,7 @@ Four families, $L$, $R$, $LR$ and $\Theta$: left multiplication, right multiplic
 | $C_{\Pi}$ | The change from the Peirce frame to the coefficient frame |
 | $e_t,\vec e_x,\vec e_y,\vec e_z$ | The units of the algebra; $e_t$ is its identity |
 | $E_{ij}$, $\mathrm{I}_4$, $\mathrm{I}_2$ | The matrix units and the two identities |
-| $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ | The four strata, norm bit first |
+| $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ | The four strata, norm bit first; the potency names apotent, scaled unipotent, scaled idempotent and nilpotent in that order |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | The two halves, fixed and anti-fixed under the star |
 | $\operatorname{rank}$, $\ell$, $\dim_{\mathbb{C}}$, $\dim_{\mathbb{R}}$ | Rank, length and dimension with its field |
 | $\{\lambda\,\mathrm{I}_4:\lambda\geq0\}$ | The closed ray of the identity |

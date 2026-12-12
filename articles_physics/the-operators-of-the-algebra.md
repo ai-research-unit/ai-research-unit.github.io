@@ -443,7 +443,7 @@ The one-sided operators.
 | --- | --- | --- | --- | --- |
 | $\Sigma_{11}$ | $4$ | $\eta_{+},\eta_{-}$, each twice | diagonal | $\mathbb{B}$ |
 | $\Sigma_{10}$ | $4$ | $Q_t$, algebraic multiplicity $4$ | diagonal on the scalar line, $J_2\oplus J_2$ on the Jordan line | $\mathbb{B}$ |
-| $\Sigma_{01}$ | $2$ | $c,0$, multiplicities $2,2$ | diagonal | the isotropic plane $\tilde Q\mathbb{B}$ |
+| $\Sigma_{01}$ | $2$ | $\digamma_{\mathrm{scl}},0$, multiplicities $2,2$ | diagonal | the isotropic plane $\tilde Q\mathbb{B}$ |
 | $\Sigma_{00}$ | $2$ | $0$, algebraic multiplicity $4$ | $J_2(0)\oplus J_2(0)$ | $\mathbb{C}\tilde\pi_{\mathrm{nil}}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ |
 
 The two-sided operators.
@@ -452,7 +452,7 @@ The two-sided operators.
 | --- | --- | --- | --- | --- |
 | $\Sigma_{11}$ | $4$ | $\eta_i\bar\eta_j$ | semisimple | $\mathbb{B}$ |
 | $\Sigma_{10}$ | $4$ | $\lvert Q_t\rvert^{2}$, multiplicity $4$ | diagonal on the scalar line, $J_3\oplus J_1$ on the Jordan line | $\mathbb{B}$ |
-| $\Sigma_{01}$ | $1$ | $\lvert c\rvert^{2},0$ | diagonal | the null line $\mathbb{C}P$ |
+| $\Sigma_{01}$ | $1$ | $\lvert\digamma_{\mathrm{scl}}\rvert^{2},0$ | diagonal | the null line $\mathbb{C}P$ |
 | $\Sigma_{00}$ | $1$ | $0$ | $J_2(0)\oplus0\oplus0$ | the null line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ |
 
 **Reading the two tables.** Along a row, the rank drops when the norm vanishes and the Jordan type leaves the semisimple case when the vector part squares to zero. Along a column, the eigenvalues become the four products $\eta_i\bar\eta_j$: the scale survives as its square, the phase cancels, and the pair of eigenvalues of the element becomes a quartet on the regular sectors and a doubled pair on the degenerate ones. The four rows are the four regimes of one action, and the two tables are the whole of the sector theory of the operators.

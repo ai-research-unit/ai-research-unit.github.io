@@ -13,6 +13,8 @@ $$
 
 The predicates are the ones the partition entry named. The norm $N$ asks whether the element has an invariant magnitude. The vector square $B^{2}$ asks whether its two eigenvalues are separated. On this stratum both answers are yes, and it is the only stratum on which both are yes. The other three strata are the walls, and the entries that follow this one read them.
 
+**The potency name.** The region is the **apotent sector** $\Sigma_{11}$: no non-zero complex multiple of an element of it is nilpotent, idempotent or unipotent, so the element has no shape at any scale.
+
 The first claim is that this is the only stratum on which the phrase *two modes* is a statement about the element and not about an approximation. The spectral decomposition $\tilde Q=\eta_{+}e_++\eta_{-}e_-$ has two terms here, both coefficients non-zero, both idempotents non-trivial, and the writing is unique. Everywhere else in the algebra one of those four properties fails. So the two-mode picture is exact on this stratum and degenerate off it.
 
 The second claim is that the region carries more than its spectrum. The spectrum fixes the trace and the norm and nothing else. The direction of the vector part is a second datum, and it is carried by the eigenprojections. An element of the region is a spectrum together with a frame, and the two are not interchangeable.

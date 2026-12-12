@@ -325,11 +325,11 @@ The formula says that the sign is a property of the element and the value is a p
 The algebraic norm is not a function of the K norm, and the reason is that it is onto on the null set.
 
 $$
-\mathrm{Kr}\bigl(c(e_t+\vec e_x)\bigr)=0,
+\mathrm{Kr}\bigl(\digamma_{\mathrm{amp}}(e_t+\vec e_x)\bigr)=0,
 \qquad
-N\bigl(c(e_t+\vec e_x)\bigr)=2c^{2},
+N\bigl(\digamma_{\mathrm{amp}}(e_t+\vec e_x)\bigr)=2\digamma_{\mathrm{amp}}^{2},
 \qquad
-c\in\mathbb{C}^{\times}.
+\digamma_{\mathrm{amp}}\in\mathbb{C}^{\times}.
 $$
 
 So the wall carries every non-zero algebraic norm, and the value carries none. In the other direction $e_t$ and $\vec e_x$ have the same algebraic norm, $1$, and values $1$ and $-1$. The two invariants are independent, and neither decides the other.
@@ -463,7 +463,7 @@ $$
 
 The $J$-self-adjoint and the $J$-unitary operators are the subject of the cited article. The point for this entry is that the adjoint needs only non-degeneracy, and non-degeneracy is a property of the form that survives at every point of the algebra, including the wall.
 
-The level sets of the value are single orbits of the isometry group. For $c>0$ the set $\{\mathrm{Kr}=c\}$ is $\mathrm{U}(1,3)/\mathrm{U}(3)$, for $c<0$ it is $\mathrm{U}(1,3)/\mathrm{U}(1,2)$, and both are of real dimension seven. The positive family is the complex hyperbolic ball, the negative family is its exterior, and the wall is the boundary at infinity of the first. That geometry is the subject of *The Krein Level Sets and the Hyperbolic Structure* and is quoted here, not rebuilt.
+The level sets of the value are single orbits of the isometry group. For $\digamma_{\mathrm{lvl}}>0$ the set $\{\mathrm{Kr}=\digamma_{\mathrm{lvl}}\}$ is $\mathrm{U}(1,3)/\mathrm{U}(3)$, for $\digamma_{\mathrm{lvl}}<0$ it is $\mathrm{U}(1,3)/\mathrm{U}(1,2)$, and both are of real dimension seven. The positive family is the complex hyperbolic ball, the negative family is its exterior, and the wall is the boundary at infinity of the first. That geometry is the subject of *The Krein Level Sets and the Hyperbolic Structure* and is quoted here, not rebuilt.
 
 ## The Interpretations
 
@@ -675,7 +675,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | positive implies invertible | no positive element is a zero divisor; every zero divisor has $\mathrm{Kr}\le0$, with equality on $\mathcal K_{\mathrm d}$ |
 | the converses | fail: $e_t+2\vec e_x$ negative unit, $e_t+\vec e_x$ null unit, $\vec e_x+i\vec e_y$ negative zero divisor |
 | inversion | $\mathrm{Kr}(\tilde Q^{-1})=\mathrm{Kr}(\tilde Q)/\lvert N(\tilde Q)\rvert^{2}$; the sign is preserved, the value rescaled |
-| the independence | $e_t$ and $\vec e_x$ have $N=1$ and values $1,-1$; $c(e_t+\vec e_x)$ has value $0$ and any $2c^{2}$ |
+| the independence | $e_t$ and $\vec e_x$ have $N=1$ and values $1,-1$; $\digamma_{\mathrm{amp}}(e_t+\vec e_x)$ has value $0$ and any $2\digamma_{\mathrm{amp}}^{2}$ |
 | no spectral split | the value is not a coefficient of $p_{\tilde Q}$, is not similarity-invariant, and is moved by the isometries |
 | the same polynomial | $Q_t=1$ with vector parts $(i,0,0)$ and $(1,i,i)$: both $X^{2}-2X$, values $0$ and $-2$ |
 | the similarity witness | conjugation by $e_t+2i\vec e_x$ keeps $B^{2}=1$ and moves the value from $-1$ to $-41/9$ |
@@ -685,7 +685,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | the state slice | $\mathrm{Kr}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})=N$; positive mixed, null pure, negative not a state |
 | the operators | $L_{\tilde Q}$ of rank $4$ on the invertibles and $2$ on the zero divisors; $\mathrm{Sd}_{\tilde Q}$ invertible on the invertibles and of rank $1$ on the null cone |
 | the adjoint | the K adjoint $T^{\dagger}=JT^{*}J$ exists everywhere; the polar decomposition exists exactly on the invertibles |
-| the level sets | $\{\mathrm{Kr}=c\}$ is $\mathrm{U}(1,3)/\mathrm{U}(3)$ for $c>0$ and $\mathrm{U}(1,3)/\mathrm{U}(1,2)$ for $c<0$, both of dimension $7$ |
+| the level sets | $\{\mathrm{Kr}=\digamma_{\mathrm{lvl}}\}$ is $\mathrm{U}(1,3)/\mathrm{U}(3)$ for $\digamma_{\mathrm{lvl}}>0$ and $\mathrm{U}(1,3)/\mathrm{U}(1,2)$ for $\digamma_{\mathrm{lvl}}<0$, both of dimension $7$ |
 | the geometry | the positive family is the complex hyperbolic ball, its boundary the wall, the level sets the Bergman spheres |
 | the readings | weight, inertia, light cone, mass, mixedness, frame choice, and the price of an indefinite state space |
 

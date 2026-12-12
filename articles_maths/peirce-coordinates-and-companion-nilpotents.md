@@ -177,10 +177,10 @@ $$
 C(\tilde\Pi_{\mathrm{id},+})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-} .
 $$
 
-For $x=a\tilde\Pi_{\mathrm{id},+} + b\vec\Pi_{\mathrm{nil},+} + c\vec\Pi_{\mathrm{nil},-} + d\tilde\Pi_{\mathrm{id},-}$ one has $x\tilde\Pi_{\mathrm{id},+}=a\tilde\Pi_{\mathrm{id},+} + c\vec\Pi_{\mathrm{nil},-}$ and $x\vec\Pi_{\mathrm{nil},-}=b\tilde\Pi_{\mathrm{id},+} + d\vec\Pi_{\mathrm{nil},-}$, so the Peirce matrix is
+For $x=a\tilde\Pi_{\mathrm{id},+} + b\vec\Pi_{\mathrm{nil},+} + \digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-} + d\tilde\Pi_{\mathrm{id},-}$ one has $x\tilde\Pi_{\mathrm{id},+}=a\tilde\Pi_{\mathrm{id},+} + \digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}$ and $x\vec\Pi_{\mathrm{nil},-}=b\tilde\Pi_{\mathrm{id},+} + d\vec\Pi_{\mathrm{nil},-}$, so the Peirce matrix is
 
 $$
-P(x)=\begin{pmatrix}a&b\\ c&d\end{pmatrix}.
+P(x)=\begin{pmatrix}a&b\\ \digamma_{\mathrm{nil},-}&d\end{pmatrix}.
 $$
 
 The matrix model is recovered as the Peirce matrix in the frame, not assumed.

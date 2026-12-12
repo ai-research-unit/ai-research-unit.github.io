@@ -97,7 +97,7 @@ the first index recording $N\neq0$ and the second $B^{2}\neq0$. On $\Sigma_{11}$
 | $\Sigma_{11}$ | $4$ | $\lambda_+,\lambda_-$, each twice | diagonal, $\operatorname{diag}(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$ | $\mathbb{B}$ | $\mathbb{B}$ |
 | $\Sigma_{10}^{\mathrm{s}}$ | $4$ | $Q_t$, algebraic multiplicity $4$, geometric $4$ | diagonal, $\operatorname{diag}(Q_t,Q_t,Q_t,Q_t)$ | $\mathbb{B}$ | $\mathbb{B}$ |
 | $\Sigma_{10}^{\mathrm{J}}$ | $4$ | $Q_t$, algebraic multiplicity $4$, geometric $2$ | $J_2(Q_t)\oplus J_2(Q_t)$ | $\mathbb{B}$ | $\mathbb{B}$ |
-| $\Sigma_{01}$ | $2$ | $c,0$, multiplicities $2,2$ | diagonal, $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ | the totally isotropic plane $\tilde Q\mathbb{B}$ | the totally isotropic plane $\mathbb{B}\tilde Q$ |
+| $\Sigma_{01}$ | $2$ | $\digamma_{\mathrm{scl}},0$, multiplicities $2,2$ | diagonal, $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ | the totally isotropic plane $\tilde Q\mathbb{B}$ | the totally isotropic plane $\mathbb{B}\tilde Q$ |
 | $\Sigma_{00}$ | $2$ | $0$, algebraic multiplicity $4$, geometric $2$ | $J_2(0)\oplus J_2(0)$ | $\mathbb{C}\tilde\pi_{\mathrm{nil}}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},+}=\ker L_{\tilde\pi_{\mathrm{nil}}}$ | $\mathbb{C}\tilde\pi_{\mathrm{nil}}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}=\ker R_{\tilde\pi_{\mathrm{nil}}}$ |
 
 The two image columns differ on the null strata. On $\Sigma_{01}$ the planes $\tilde Q\mathbb{B}$ and $\mathbb{B}\tilde Q$ are distinct and meet in $\mathbb{C}\tilde\Pi_{\mathrm{id}}$; on $\Sigma_{00}$ the two planes are distinct and meet in $\mathbb{C}\tilde\pi_{\mathrm{nil}}$. On $\Sigma_{11}$ and $\Sigma_{10}$ both images are the whole algebra.

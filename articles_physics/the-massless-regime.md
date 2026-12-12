@@ -13,6 +13,8 @@ $$
 
 The two predicates are the ones the partition entry named, and here they give opposite answers. The norm fails: the element is a zero divisor, it has no inverse, and it lies on the wall of the group of invertibles. The vector square holds: the two eigenvalues are distinct, the eigenbasis exists, and the corner decomposition attached to the element is unique.
 
+**The potency name.** The stratum is the **scaled idempotent sector** $\Sigma_{01}$: every element is $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent and $\digamma_{\mathrm{scl}}=2Q_t$.
+
 Every element of the stratum is a non-zero complex multiple of a primitive idempotent, with coefficient $\digamma_{\mathrm{scl}}=2Q_t\neq0$; every spectral description survives because the two eigenvalues $\digamma_{\mathrm{scl}}$ and $0$ are distinct; and every description that needs a magnitude fails, because the magnitude is zero. One predicate is false and the other is true, and the descriptions divide exactly along that line.
 
 On a null line no modulus is available, so the usual normalisation $\tilde Q/\sqrt N$ has no value. It is replaced by $\tilde Q/(2Q_t)$, which is the idempotent of the line, and the replacement is canonical: each null line that is not a nilpotent line contains exactly one idempotent. So the stratum carries a section of its own projectivisation, and the section is not a choice.

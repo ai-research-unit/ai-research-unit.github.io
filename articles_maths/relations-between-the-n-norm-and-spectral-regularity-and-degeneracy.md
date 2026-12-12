@@ -39,12 +39,12 @@ $$
 
 In cone notation the sectors are $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, $\Sigma_{01}=\mathcal N\setminus\mathcal S$ and $\Sigma_{00}=\mathcal N\cap\mathcal S$.
 
-| sector | conditions | name |
-|---|---|---|
-| $\Sigma_{11}$ | $N\neq0$, $B^2\neq0$ | doubly regular |
-| $\Sigma_{10}$ | $N\neq0$, $B^2=0$ | norm-regular, spectrally degenerate |
-| $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | norm-degenerate, spectrally regular |
-| $\Sigma_{00}$ | $N=0$, $B^2=0$ | doubly degenerate |
+| sector | conditions | name | potency |
+|---|---|---|---|
+| $\Sigma_{11}$ | $N\neq0$, $B^2\neq0$ | doubly regular | apotent |
+| $\Sigma_{10}$ | $N\neq0$, $B^2=0$ | norm-regular, spectrally degenerate | scaled unipotent |
+| $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | norm-degenerate, spectrally regular | scaled idempotent |
+| $\Sigma_{00}$ | $N=0$, $B^2=0$ | doubly degenerate | nilpotent |
 
 **Remark (the origin).** The origin has $N=0$ and $B^2=0$, so it lies in $\Sigma_{00}$. Degeneracy is a value of a condition, not an extra case: an element that is degenerate for both conditions is doubly degenerate. The same reading places the punctured scalar line in $\Sigma_{10}$ and the non-zero nilpotents in $\Sigma_{00}$; neither is a sector, because a sector is fixed by the two predicates alone.
 

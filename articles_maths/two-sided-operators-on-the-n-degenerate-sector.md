@@ -682,7 +682,7 @@ $$
 
 for every complex $t$. The eigenvalues are $e^{t\lvert\digamma_{\mathrm{scl}}\rvert^{2}}$ and $1$ (three times); the determinant is $e^{t\lvert\digamma_{\mathrm{scl}}\rvert^{2}}$. The group is invertible for every $t$, although the generator $\mathrm{Sd}_{\tilde Q}$ is singular. It dilates the image line and fixes the kernel hyperplane.
 
-**The element flow.** The exponential $\exp(t\tilde Q)=e_t+(e^{tc}-1)\tilde\Pi_{\mathrm{id}}$ is invertible for every $t$, and it lies in $\Sigma_{11}$ for generic $t\neq0$; at the exceptional values $e^{tc}=1$ it is $e_t$ on the wall $\Sigma_{10}$. Its two-sided operator $\mathrm{Sd}_{\exp(t\tilde Q)}$ is therefore a conformal Lorentz transformation, with the generator $\mathrm{Sd}_{\tilde Q}$:
+**The element flow.** The exponential $\exp(t\tilde Q)=e_t+(e^{t\digamma_{\mathrm{scl}}}-1)\tilde\Pi_{\mathrm{id}}$ is invertible for every $t$, and it lies in $\Sigma_{11}$ for generic $t\neq0$; at the exceptional values $e^{t\digamma_{\mathrm{scl}}}=1$ it is $e_t$ on the wall $\Sigma_{10}$. Its two-sided operator $\mathrm{Sd}_{\exp(t\tilde Q)}$ is therefore a conformal Lorentz transformation, with the generator $\mathrm{Sd}_{\tilde Q}$:
 
 $$
 \mathrm{Sd}_{\exp(t\tilde Q)}
@@ -882,7 +882,7 @@ The phase $e^{i\beta}$ cancels in the two-sided operator. The two-sided operator
 | kernel | $\{\tilde X:\tilde\Pi_{\mathrm{id}}\tilde X\tilde\Pi_{\mathrm{id}}^{*}=0\}$, a hyperplane |
 | scalar collapse | $\mathrm{Sd}_{\tilde Q}=4a^{2}\mathrm{Sd}_{\tilde Q_0}$ |
 | exponential | $\exp(t\mathrm{Sd}_{\tilde Q})=I+(e^{t\lvert\digamma_{\mathrm{scl}}\rvert^{2}}-1)\mathrm{Sd}_{\tilde\Pi_{\mathrm{id}}}$ |
-| element flow | $\exp(t\tilde Q)=e_t+(e^{tc}-1)\tilde\Pi_{\mathrm{id}}$, a unit in $\Sigma_{11}$ for generic $t\neq0$ |
+| element flow | $\exp(t\tilde Q)=e_t+(e^{t\digamma_{\mathrm{scl}}}-1)\tilde\Pi_{\mathrm{id}}$, a unit in $\Sigma_{11}$ for generic $t\neq0$ |
 
 ### Main Results on the Nilpotents
 

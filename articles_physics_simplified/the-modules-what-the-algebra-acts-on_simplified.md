@@ -69,18 +69,18 @@ $$
 Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\jmath_+,\qquad a\in\mathbb{C},\quad \jmath_+\in\mathbb{B}_{-+},
 $$
 
-and every negative spinor the mirror form; $a$ is the diagonal part and $\jmath_+$ the nilpotent part, both intrinsic, while the coordinate $c$ of $\jmath_+$ in a chosen basis is not. The ladder has two rungs:
+and every negative spinor the mirror form; $a$ is the diagonal part and $\jmath_+$ the nilpotent part, both intrinsic, while the coordinate $\digamma_{\mathrm{nil},-}$ of $\jmath_+$ in a chosen basis is not. The ladder has two rungs:
 
 $$
-\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=c\,\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-},
+\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=\digamma_{\mathrm{nil},-}\,\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-},
 $$
 
 so one nilpotent keeps the mixed part and kills the diagonal part, the other does the reverse; both are square-zero and the two composites are the projections onto the two lines. Why the cap is two is module-theoretic: a spinor space is two complex lines, a rung is a map between two lines, so there are two steps and a third would have to leave the carrier.
 
-The representative acts on coordinates, not on the element: $a'=a$, $c'=t^{-1}c$, $b'=tb$, $d'=d$ for $t\in\mathbb{C}^{\times}$. The Hermitian norm, when the family is Hermitian and $|t|=1$, is
+The representative acts on coordinates, not on the element: $a'=a$, $\digamma_{\mathrm{nil},-}'=t^{-1}\digamma_{\mathrm{nil},-}$, $b'=tb$, $d'=d$ for $t\in\mathbb{C}^{\times}$. The Hermitian norm, when the family is Hermitian and $|t|=1$, is
 
 $$
-\operatorname{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})=\tfrac12\bigl(|a|^{2}+|c|^{2}\bigr),
+\operatorname{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})=\tfrac12\bigl(|a|^{2}+|\digamma_{\mathrm{nil},-}|^{2}\bigr),
 $$
 
 and it is invariant under the circle $|t|=1$ and not under the full $\mathbb{C}^{\times}$ — so the two entries of a column carry the two probabilities in the Hermitian representative, and in that representative only; in the general case there is no invariant norm and no probability. Right multiplication is the other action and does not respect the split (it preserves $S_+$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$), and the star does not exchange the two spinor spaces: if the family is Hermitian, $S_+^{*}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, the right row, which is not $S_-$ — the chirality operator belongs to the left grouping, the star groups by the right index.
@@ -149,7 +149,7 @@ The algebra acting on itself gives one simple two-complex-dimensional module rep
 
 - The readings I.4.f (composition and probability as two structures), I.4.g (the operator acts on one side), I.4.i's coordinate discussion and I.4.k in full; the detailed $\beta|_S$ matrix; the Summary of Notation and Further Reading.
 
-Kept: the regular-module table with Artinian, semisimple, simple and length; the endomorphism and bimodule-endomorphism statements; the ideal lattice with the real-dimension-four minimal ideals; the base-field-independence argument; the annihilator statement for nilpotent and non-nilpotent zero divisors; the simple module with $\dim_{\mathbb{C}}S=2$, the free-iff-even parity, the real-structure criterion and the Morita equivalence with doubled dimensions; the spinor split, the intrinsic form, the two rungs with their cap reason, the representative action with $a'=a$, $c'=t^{-1}c$ and the norm $\tfrac12(|a|^{2}+|c|^{2})$ under $|t|=1$; the star's right-index grouping; the invisible Pauli splitting with the $\vec n$ test and the grading $-iR_{\vec e_z}$; the unpolarized form, Gram matrix, $10+6$ split and swap; and the projective-line category with its Möbius action, Borel stabiliser, the $t\mapsto-1/\bar t$ no-fixed-point result and the celestial-sphere boundary.
+Kept: the regular-module table with Artinian, semisimple, simple and length; the endomorphism and bimodule-endomorphism statements; the ideal lattice with the real-dimension-four minimal ideals; the base-field-independence argument; the annihilator statement for nilpotent and non-nilpotent zero divisors; the simple module with $\dim_{\mathbb{C}}S=2$, the free-iff-even parity, the real-structure criterion and the Morita equivalence with doubled dimensions; the spinor split, the intrinsic form, the two rungs with their cap reason, the representative action with $a'=a$, $\digamma_{\mathrm{nil},-}'=t^{-1}\digamma_{\mathrm{nil},-}$ and the norm $\tfrac12(|a|^{2}+|\digamma_{\mathrm{nil},-}|^{2})$ under $|t|=1$; the star's right-index grouping; the invisible Pauli splitting with the $\vec n$ test and the grading $-iR_{\vec e_z}$; the unpolarized form, Gram matrix, $10+6$ split and swap; and the projective-line category with its Möbius action, Borel stabiliser, the $t\mapsto-1/\bar t$ no-fixed-point result and the celestial-sphere boundary.
 
 ## Situation in Case of a Particular Spatial Direction
 

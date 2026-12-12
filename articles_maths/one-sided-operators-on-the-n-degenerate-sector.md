@@ -667,7 +667,7 @@ $$
 
 The phase $\digamma_{\mathrm{scl}}/\lvert\digamma_{\mathrm{scl}}\rvert$ is carried by $\tilde Q_0$; the modulus $2a=\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}$ is the scalar. The one-sided operator therefore keeps the phase. The two-sided operator of the companion article keeps only $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$ and cancels the phase.
 
-When $\tilde\Pi_{\mathrm{id}}$ is Hermitian, $\kappa=1$ and $\tilde Q_0=(\digamma_{\mathrm{scl}}/\lvert\digamma_{\mathrm{scl}}\rvert)\tilde\Pi_{\mathrm{id}}$. Then $L_{\tilde Q}=cL_{\tilde\Pi_{\mathrm{id}}}$ with $L_{\tilde\Pi_{\mathrm{id}}}$ an orthogonal projection, and the clean word is a scale $\digamma_{\mathrm{scl}}$ times a projection. When $\tilde\Pi_{\mathrm{id}}$ is not Hermitian, $L_{\tilde\Pi_{\mathrm{id}}}$ is only $\sqrt{\kappa}$ times a partial isometry; the scalar collapse through $\tilde Q_0$ is the correct statement. The non-Hermitian example of §*Worked Examples* shows the difference.
+When $\tilde\Pi_{\mathrm{id}}$ is Hermitian, $\kappa=1$ and $\tilde Q_0=(\digamma_{\mathrm{scl}}/\lvert\digamma_{\mathrm{scl}}\rvert)\tilde\Pi_{\mathrm{id}}$. Then $L_{\tilde Q}=\digamma_{\mathrm{scl}}L_{\tilde\Pi_{\mathrm{id}}}$ with $L_{\tilde\Pi_{\mathrm{id}}}$ an orthogonal projection, and the clean word is a scale $\digamma_{\mathrm{scl}}$ times a projection. When $\tilde\Pi_{\mathrm{id}}$ is not Hermitian, $L_{\tilde\Pi_{\mathrm{id}}}$ is only $\sqrt{\kappa}$ times a partial isometry; the scalar collapse through $\tilde Q_0$ is the correct statement. The non-Hermitian example of §*Worked Examples* shows the difference.
 
 ### The modulus and the singular value
 
@@ -730,32 +730,32 @@ On both strata the exponential of the singular operator is invertible for every 
 
 ### The exponential on the idempotent multiples
 
-**The operator exponential.** Since $L_{\tilde Q}=cL_{\tilde\Pi_{\mathrm{id}}}$ and $L_{\tilde\Pi_{\mathrm{id}}}^{2}=L_{\tilde\Pi_{\mathrm{id}}}$,
+**The operator exponential.** Since $L_{\tilde Q}=\digamma_{\mathrm{scl}}L_{\tilde\Pi_{\mathrm{id}}}$ and $L_{\tilde\Pi_{\mathrm{id}}}^{2}=L_{\tilde\Pi_{\mathrm{id}}}$,
 
 $$
 \boxed{\;
 \exp\bigl(tL_{\tilde Q}\bigr)
-=I+\bigl(e^{tc}-1\bigr)L_{\tilde\Pi_{\mathrm{id}}}
+=I+\bigl(e^{t\digamma_{\mathrm{scl}}}-1\bigr)L_{\tilde\Pi_{\mathrm{id}}}
 \;}
 $$
 
-for every complex $t$, and the same formula holds for $R_{\tilde Q}$. The eigenvalues of $\exp(tL_{\tilde Q})$ are $e^{tc}$ (twice) and $1$ (twice); the determinant is $e^{2tc}$. The group is a line of projections interpolating between the identity and the kernel projection. It is invertible for every $t$, even though $L_{\tilde Q}$ is singular.
+for every complex $t$, and the same formula holds for $R_{\tilde Q}$. The eigenvalues of $\exp(tL_{\tilde Q})$ are $e^{t\digamma_{\mathrm{scl}}}$ (twice) and $1$ (twice); the determinant is $e^{2t\digamma_{\mathrm{scl}}}$. The group is a line of projections interpolating between the identity and the kernel projection. It is invertible for every $t$, even though $L_{\tilde Q}$ is singular.
 
 **The element exponential.** Since $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$,
 
 $$
 \exp\bigl(t\tilde Q\bigr)
-=e_t+\bigl(e^{tc}-1\bigr)\tilde\Pi_{\mathrm{id}} .
+=e_t+\bigl(e^{t\digamma_{\mathrm{scl}}}-1\bigr)\tilde\Pi_{\mathrm{id}} .
 $$
 
 The quaternionic norm of the exponential is
 
 $$
 \bigl\langle\exp(t\tilde Q)\bigr\rangle_{\natural}
-=e^{tc},
+=e^{t\digamma_{\mathrm{scl}}},
 $$
 
-because $\tilde\Pi_{\mathrm{id}}^{\natural}=\tilde\Pi_{\mathrm{id}}'$ and $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}'=0$. The exponential is invertible for every $t$. Its $B^{2}$ is $-\tfrac14(e^{tc}-1)^{2}$, which is non-zero for generic $t\neq0$; it vanishes exactly when $e^{tc}=1$, where the exponential is $e_t$ on the wall $\Sigma_{10}$. Hence the flow lies in the doubly regular sector $\Sigma_{11}$ for generic $t\neq0$. For generic $t$, a zero divisor of $\Sigma_{01}$ has an exponential that is invertible with distinct eigenvalues. The one-sided rate is $\digamma_{\mathrm{scl}}$; the two-sided rate of the companion article is $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$.
+because $\tilde\Pi_{\mathrm{id}}^{\natural}=\tilde\Pi_{\mathrm{id}}'$ and $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}'=0$. The exponential is invertible for every $t$. Its $B^{2}$ is $-\tfrac14(e^{t\digamma_{\mathrm{scl}}}-1)^{2}$, which is non-zero for generic $t\neq0$; it vanishes exactly when $e^{t\digamma_{\mathrm{scl}}}=1$, where the exponential is $e_t$ on the wall $\Sigma_{10}$. Hence the flow lies in the doubly regular sector $\Sigma_{11}$ for generic $t\neq0$. For generic $t$, a zero divisor of $\Sigma_{01}$ has an exponential that is invertible with distinct eigenvalues. The one-sided rate is $\digamma_{\mathrm{scl}}$; the two-sided rate of the companion article is $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$.
 
 ### The exponential on the nilpotents
 
@@ -934,8 +934,8 @@ The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert\digamma_{
 | scalar | $a=\sqrt{\langle\tilde Q\rangle_{*}/2}=\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}/2$ |
 | partial isometry | $\tilde Q_0=\tilde Q/(2a)=(\digamma_{\mathrm{scl}}/\lvert\digamma_{\mathrm{scl}}\rvert)\tilde\Pi_{\mathrm{id}}/\sqrt{\kappa}$ |
 | overlap | $v^{\dagger}u=Q_t/a=\digamma_{\mathrm{scl}}/(2a)$, $\lvert v^{\dagger}u\rvert=1/\sqrt{\kappa}$ |
-| one-sided operators | $L_{\tilde Q}=cL_{\tilde\Pi_{\mathrm{id}}}$, $R_{\tilde Q}=cR_{\tilde\Pi_{\mathrm{id}}}$ |
-| squares | $L_{\tilde Q}^{2}=cL_{\tilde Q}$, $R_{\tilde Q}^{2}=cR_{\tilde Q}$ |
+| one-sided operators | $L_{\tilde Q}=\digamma_{\mathrm{scl}}L_{\tilde\Pi_{\mathrm{id}}}$, $R_{\tilde Q}=\digamma_{\mathrm{scl}}R_{\tilde\Pi_{\mathrm{id}}}$ |
+| squares | $L_{\tilde Q}^{2}=\digamma_{\mathrm{scl}}L_{\tilde Q}$, $R_{\tilde Q}^{2}=\digamma_{\mathrm{scl}}R_{\tilde Q}$ |
 | rank | $2$ for both |
 | spectrum | $\{\digamma_{\mathrm{scl}},0\}$, algebraic multiplicities $2,2$, geometric multiplicities $2,2$ |
 | Jordan form | diagonal, $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ and $\operatorname{diag}(\digamma_{\mathrm{scl}},0,\digamma_{\mathrm{scl}},0)$ |
@@ -945,8 +945,8 @@ The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert\digamma_{
 | image | $\tilde Q\mathbb{B}$ and $\mathbb{B}\tilde Q$, totally isotropic planes |
 | kernel | the annihilator planes, meeting in $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ |
 | scalar collapse | $L_{\tilde Q}=2aL_{\tilde Q_0}$, $R_{\tilde Q}=2aR_{\tilde Q_0}$ |
-| exponential | $\exp(tL_{\tilde Q})=I+(e^{tc}-1)L_{\tilde\Pi_{\mathrm{id}}}$ |
-| element flow | $\exp(t\tilde Q)=e_t+(e^{tc}-1)\tilde\Pi_{\mathrm{id}}$, a unit in $\Sigma_{11}$ for generic $t\neq0$ |
+| exponential | $\exp(tL_{\tilde Q})=I+(e^{t\digamma_{\mathrm{scl}}}-1)L_{\tilde\Pi_{\mathrm{id}}}$ |
+| element flow | $\exp(t\tilde Q)=e_t+(e^{t\digamma_{\mathrm{scl}}}-1)\tilde\Pi_{\mathrm{id}}$, a unit in $\Sigma_{11}$ for generic $t\neq0$ |
 
 ### Main Results on the Nilpotents
 

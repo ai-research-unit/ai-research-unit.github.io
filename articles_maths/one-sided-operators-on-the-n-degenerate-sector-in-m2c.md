@@ -170,8 +170,8 @@ $$
 
 **On $\Sigma_{01}$.** With $A=\digamma_{\mathrm{scl}}\Pi$ and $\Pi^2=\Pi$,
 $$
-\exp(tA)=\mathrm I_2+\left(e^{tc}-1\right)\Pi,\qquad
-\exp\left(tL_A\right)=\mathrm I_4+\left(e^{tc}-1\right)L_\Pi,
+\exp(tA)=\mathrm I_2+\left(e^{t\digamma_{\mathrm{scl}}}-1\right)\Pi,\qquad
+\exp\left(tL_A\right)=\mathrm I_4+\left(e^{t\digamma_{\mathrm{scl}}}-1\right)L_\Pi,
 $$
 verified to $4\cdot10^{-16}$. The group is the identity plus a multiple of a rank-two projection: a one-parameter family of affine maps along one direction of the operator space.
 
@@ -181,7 +181,7 @@ $$
 $$
 verified exactly. The group is a transvection, and the operator $L_A$ is its infinitesimal generator.
 
-**The contrast.** On $\Sigma_{01}$ the group has the eigenvalue $e^{tc}$ twice and $1$ twice; on $\Sigma_{00}$ it is unipotent with a single eigenvalue $1$ and two blocks of size two.
+**The contrast.** On $\Sigma_{01}$ the group has the eigenvalue $e^{t\digamma_{\mathrm{scl}}}$ twice and $1$ twice; on $\Sigma_{00}$ it is unipotent with a single eigenvalue $1$ and two blocks of size two.
 
 ## Worked Examples
 
@@ -191,7 +191,7 @@ verified exactly. The group is a transvection, and the operator $L_A$ is its inf
 
 **The standard nilpotent.** $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$: $L_A$ has rank two and $L_A^2=0$, so its type is $J_2(0)\oplus J_2(0)$, and $\exp(tL_A)=\mathrm I_4+tL_A$.
 
-**A complex scalar multiple.** $A=\digamma_{\mathrm{scl}}\Pi$ with $\Pi$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{tc}-1)L_\Pi$.
+**A complex scalar multiple.** $A=\digamma_{\mathrm{scl}}\Pi$ with $\Pi$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{t\digamma_{\mathrm{scl}}}-1)L_\Pi$.
 
 ## Where $n=2$ Differs
 
@@ -209,7 +209,7 @@ On the null cone $\det A=0$, $A\neq0$, the matrix is rank one, $A=2auv^{\dagger}
 
 On $\Sigma_{01}$ the matrix is $\digamma_{\mathrm{scl}}\Pi$ with $\Pi$ idempotent, $a=|Q_t|\sqrt\kappa$, $\cos\theta=1/\sqrt\kappa$, and $A_0^2=(Q_t/a)A_0$. On $\Sigma_{00}$ the canonical pair $\Pi_\pm=(\mathrm I_2\pm \digamma_{\mathrm{scl}}\cdot\sigma)/2$ satisfies $\Pi_+A=A$ and $A\Pi_-=A$, with $AA^{\dagger}=4a^2\Pi_+$.
 
-The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{tc}-1)L_\Pi$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.
+The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(\digamma_{\mathrm{scl}},\digamma_{\mathrm{scl}},0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{t\digamma_{\mathrm{scl}}}-1)L_\Pi$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.
 
 ## Summary of Notation
 

@@ -13,6 +13,8 @@ $$
 
 Both predicates are false, and this is the only stratum of which that is true. The element has no inverse: it is a zero divisor of the plain product. The two eigenvalues coincide: they are equal and they are both zero. The first section of the series separated the two questions — can the element be inverted, can its two eigenvalues be told apart? — and this is the single stratum on which the two answers are the same answer.
 
+**The potency name.** The sector is the **nilpotent sector** $\Sigma_{00}$, and the name is literal: every element of it is square zero.
+
 The first claim is that the failure is total and simultaneous. Invertibility, the eigenbasis, the corner decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail here, and they fail for one reason: the element is square zero. Nothing about this stratum is a partial failure, and nothing about it is a failure of the algebra. The algebra keeps working; it is the element that has collapsed.
 
 The second claim is that the collapse is not an absence of structure. A square-zero element still carries a flag $0\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, still has a Jordan block, still generates a flow, and still has a left and a right annihilator. The structure is thinner than on the other three strata and it is not empty. What is lost is the spectrum, not the geometry.

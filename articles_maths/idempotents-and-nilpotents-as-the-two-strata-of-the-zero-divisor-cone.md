@@ -262,9 +262,9 @@ The qualifiers matter. The origin is in the cone but is not a zero divisor; $e_t
 | $\tilde\Pi_{\mathrm{id}}$ | a non-trivial idempotent, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ |
 | $\vec{Ζ}$ | a pure root of $1$, $\vec{Ζ}^2=e_t$, $B^2=-1$, and $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec{Ζ})$ |
 | $\tilde\Pi_{\mathrm{nil}}$ | a non-zero nilpotent, $\tilde\Pi_{\mathrm{nil}}^2=0$ |
-| $\Sigma_{01}=\{N=0,\ B^2\neq0\}$ | the norm-degenerate, spectrally regular sector |
-| $\Sigma_{00}=\{N=0,\ B^2=0\}$ | the doubly degenerate sector |
-| $\Sigma_{10}=\{N\neq0,\ B^2=0\}$, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$ | the unipotent and apotent sectors, outside the cone |
+| $\Sigma_{01}=\{N=0,\ B^2\neq0\}$ | the norm-degenerate, spectrally regular sector, the scaled idempotent sector |
+| $\Sigma_{00}=\{N=0,\ B^2=0\}$ | the doubly degenerate sector, the nilpotent sector |
+| $\Sigma_{10}=\{N\neq0,\ B^2=0\}$, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$ | the scaled unipotent and apotent sectors, outside the cone |
 
 ## Further Reading
 

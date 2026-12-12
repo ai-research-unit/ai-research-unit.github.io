@@ -131,12 +131,12 @@ $$
 $$
 \mathcal K_{\mathrm d}\setminus\{0\}
 =\mathbb{C}^{\times}\cdot(e_t+iS^2)
-=\{c(e_t+i\vec u)\ :\ c\in\mathbb{C}^{\times},\ \vec u\in S^2\},
+=\{\digamma_{\mathrm{amp}}(e_t+i\vec u)\ :\ \digamma_{\mathrm{amp}}\in\mathbb{C}^{\times},\ \vec u\in S^2\},
 $$
 
-that is, the union of the complex lines $\mathbb{C}(e_t+i\vec u)$. These are exactly the doubly null Peirce lines, whose idempotents and Peirce decompositions are *Peirce Decompositions of the Biquaternion Algebra*, and whose minimal ideals are *The Polarized Module of the Biquaternion Algebra*. The parametrisation by $(c,\vec u)$ is a bijection, and $\mathcal K_{\mathrm d}\setminus\{0\}$ is homotopy equivalent to $S^1\times S^2$.
+that is, the union of the complex lines $\mathbb{C}(e_t+i\vec u)$. These are exactly the doubly null Peirce lines, whose idempotents and Peirce decompositions are *Peirce Decompositions of the Biquaternion Algebra*, and whose minimal ideals are *The Polarized Module of the Biquaternion Algebra*. The parametrisation by $(\digamma_{\mathrm{amp}},\vec u)$ is a bijection, and $\mathcal K_{\mathrm d}\setminus\{0\}$ is homotopy equivalent to $S^1\times S^2$.
 
-*Proof.* The computation of the preceding theorem gives the first equality; the identification with the Peirce lines is the classification of *Peirce Decompositions of the Biquaternion Algebra*. Injectivity: $c(e_t+i\vec u)=c'(e_t+i\vec u')$ forces $c=c'$ from the scalar parts and then $\vec u=\vec u'$.
+*Proof.* The computation of the preceding theorem gives the first equality; the identification with the Peirce lines is the classification of *Peirce Decompositions of the Biquaternion Algebra*. Injectivity: $\digamma_{\mathrm{amp}}(e_t+i\vec u)=\digamma_{\mathrm{amp}}'(e_t+i\vec u')$ forces $\digamma_{\mathrm{amp}}=\digamma_{\mathrm{amp}}'$ from the scalar parts and then $\vec u=\vec u'$.
 
 **Theorem (the idempotents).** For $\vec u\in S^2$ the element
 
@@ -181,7 +181,7 @@ $$
 
 is surjective. On $\mathcal K_{\mathrm d}$ it is identically zero.
 
-*Proof.* For $\tilde Q=c(e_t+\vec e_x)$ with $c\neq0$ one has $\langle\tilde Q\rangle_{\natural*}=|c|^2(1-1)=0$ and $\langle\tilde Q\rangle_{\natural}=2c^2$, which ranges over $\mathbb{C}^{\times}$ as $c$ does. On the doubly null set the norm vanishes by definition.
+*Proof.* For $\tilde Q=\digamma_{\mathrm{amp}}(e_t+\vec e_x)$ with $\digamma_{\mathrm{amp}}\neq0$ one has $\langle\tilde Q\rangle_{\natural*}=|\digamma_{\mathrm{amp}}|^2(1-1)=0$ and $\langle\tilde Q\rangle_{\natural}=2\digamma_{\mathrm{amp}}^2$, which ranges over $\mathbb{C}^{\times}$ as $\digamma_{\mathrm{amp}}$ does. On the doubly null set the norm vanishes by definition.
 
 **Corollary (the two strata are not separated by the metric).** Both strata lie in the single orbit $\mathcal K\setminus\{0\}$ of $\mathrm{U}(1,3)$; the isometry group moves a point of $\mathcal K_{\mathrm d}$ to a point of $\mathcal K_{\mathrm u}$. The stratum is an invariant of the algebra, not of the form.
 
@@ -265,7 +265,7 @@ The pair of witnesses is $e_t+\vec e_x$, of pair $(0,2)$, and $e_t+i\vec e_x$, o
 | descriptions | totally isotropic line; totally isotropic real plane; every non-zero point has $Q_t\neq0$ |
 | geometry | real cone of dimension $7$, smooth off the apex, $\mathcal K\setminus\{0\}\cong\mathbb{C}^{\times}\times S^5$, one orbit of $\mathrm{U}(1,3)$ |
 | strata | $\mathcal K_{\mathrm d}$: Peirce lines and the origin, dimension $4$, zero divisors; $\mathcal K_{\mathrm u}$: isotropic units, dimension $7$, open dense |
-| doubly null | $c(e_t+i\vec u)$, the idempotents $\tfrac12(e_t+i\vec u)$ and their complements |
+| doubly null | $\digamma_{\mathrm{amp}}(e_t+i\vec u)$, the idempotents $\tfrac12(e_t+i\vec u)$ and their complements |
 | algebraic norm | $0$ on $\mathcal K_{\mathrm d}$; onto $\mathbb{C}^{\times}$ on $\mathcal K_{\mathrm u}$ |
 | multiplication | not closed: null times null can be positive, negative or null |
 | inversion | preserves the null set, and $\mathcal K_{\mathrm u}$ is inversion-stable |
