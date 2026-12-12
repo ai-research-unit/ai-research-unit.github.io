@@ -106,7 +106,7 @@ $$</p>
 <tr>
 <td>boost of rapidity $\theta_{\mathrm{bst}}$</td>
 <td>$e^{\pm\theta_{\mathrm{bst}}/2}$, real positive</td>
-<td>the modulus only, $\log\varrho\,e^{i\theta_{\mathrm{pha}}}=\theta_{\mathrm{rap}}/2$</td>
+<td>the modulus only, $\log\varrho\,e^{i\theta_{\mathrm{pha}}}=\theta_{\mathrm{bst}}/2$</td>
 </tr>
 <tr>
 <td>rotation of angle $\theta_{\mathrm{rot}}$</td>
@@ -277,11 +277,11 @@ $$</p>
 <h3 id="the-cross-term-is-the-missing-datum">The Cross Term Is the Missing Datum</h3>
 <p>The reason is visible in the scalar part. For a word whose axes make an angle $\gamma$,</p>
 <p>$$
-Q_t=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\cos\tfrac{\theta_{\mathrm{rot}}}{2}
--i\,\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,c,
+Q_t=\cosh\tfrac{\theta_{\mathrm{bst}}}{2}\cos\tfrac{\theta_{\mathrm{rot}}}{2}
+-i\,\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,c,
 \qquad c=\cos\gamma ,
 $$</p>
-<p>and the two angles do not fix $Q_t$ unless $c$ is known. For the element above, $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}=\sqrt2$ and $\sinh\tfrac{\theta_{\mathrm{rap}}}{2}=1$, so the real part is $\sqrt2\cdot\tfrac{1}{\sqrt2}=1$ and the imaginary part is $\tfrac{1}{\sqrt2}\cdot\tfrac{1}{\sqrt2}=\tfrac12$, giving $Q_t=1-\tfrac{i}{2}$ as computed. A reader who uses the parallel-axis formula $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}$ gets the real part $1$ and misses the imaginary part entirely, hence a real spectrum where the element has a complex one.</p>
+<p>and the two angles do not fix $Q_t$ unless $c$ is known. For the element above, $\cosh\tfrac{\theta_{\mathrm{bst}}}{2}=\sqrt2$ and $\sinh\tfrac{\theta_{\mathrm{bst}}}{2}=1$, so the real part is $\sqrt2\cdot\tfrac{1}{\sqrt2}=1$ and the imaginary part is $\tfrac{1}{\sqrt2}\cdot\tfrac{1}{\sqrt2}=\tfrac12$, giving $Q_t=1-\tfrac{i}{2}$ as computed. A reader who uses the parallel-axis formula $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}$ gets the real part $1$ and misses the imaginary part entirely, hence a real spectrum where the element has a complex one.</p>
 <p>So the two named angles are not functions of the spectrum. The spectrum carries $(\log\varrho\,e^{i\theta_{\mathrm{pha}}},\theta_{\mathrm{pha}})$; the frame carries $(\theta_{\mathrm{rap}},\theta_{\mathrm{rot}},\vec u_{\mathrm b},\vec u_{\mathrm r})$ up to the sheet. The direction between the axes is the datum that the spectrum does not carry, and the worked element is the smallest case in which its absence is visible.</p>
 <h3 id="the-one-parameter-family-about-the-boost-axis">The One-Parameter Family About the Boost Axis</h3>
 <p>The class has a symmetry that the axis count alone hides. Conjugating a frame by a rotation about its own boost axis preserves the spectrum:</p>
@@ -295,7 +295,7 @@ $$</p>
 <h3 id="the-verification">The Verification</h3>
 <p>Take $\theta_{\mathrm{rap}}=0.8$ and the two axes $\vec e_x$ and $\vec e_y$. The two frames' eigenvalues are both</p>
 <p>$$
-e^{\theta_{\mathrm{rap}}/2}=1.491825,\qquad e^{-\theta_{\mathrm{rap}}/2}=0.670320,
+e^{\theta_{\mathrm{bst}}/2}=1.491825,\qquad e^{-\theta_{\mathrm{bst}}/2}=0.670320,
 $$</p>
 <p>to six places, so the spectra are equal. The matrices differ, and the difference has norm $0.821505$ — not a small discrepancy but a difference of the same order as the elements themselves.</p>
 <p>So the counterexample is not exotic: two of the three coordinate axes give it, and every pair of distinct axes does.</p>
@@ -327,7 +327,7 @@ w_\pm(K_z)=\pm\tfrac12 .
 $$</p>
 <p>Then the representation's action of the group element $\exp(\theta_{\mathrm{rap}} K_z)$ on the weight vector is multiplication by</p>
 <p>$$
-e^{\theta_{\mathrm{rap}}\,w_\pm(K_z)}=e^{\pm\theta_{\mathrm{rap}}/2},
+e^{\theta_{\mathrm{rap}}\,w_\pm(K_z)}=e^{\pm\theta_{\mathrm{bst}}/2},
 $$</p>
 <p>which is exactly the eigenvalue computed above.</p>
 <h3 id="the-dictionary">The Dictionary</h3>
@@ -343,7 +343,7 @@ $$</p>
 <tr>
 <td>weight $w_+$</td>
 <td>$+\tfrac12$</td>
-<td>$\eta_{+}=e^{+\theta_{\mathrm{rap}}/2}$</td>
+<td>$\eta_{+}=e^{+\theta_{\mathrm{bst}}/2}$</td>
 </tr>
 <tr>
 <td>$B$, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$</td>
@@ -363,7 +363,7 @@ $$</p>
 <tr>
 <td>weight $w_-$</td>
 <td>$-\tfrac12$</td>
-<td>$\eta_{-}=e^{-\theta_{\mathrm{rap}}/2}$</td>
+<td>$\eta_{-}=e^{-\theta_{\mathrm{bst}}/2}$</td>
 </tr>
 <tr>
 <td>sum $w_++w_-$</td>
@@ -386,7 +386,7 @@ $$</p>
 <h3 id="the-weights">The Weights</h3>
 <p>The fundamental representation has eigenvalues $\pm\tfrac12\alpha$ on the same Cartan. So the two Weyl weights are half the two roots, and the "half" is the spin.</p>
 <h3 id="the-shift-by-math169">The Shift by $\rho$</h3>
-<p>The sum of the two weights is zero, and the Weyl vector is $\rho=\tfrac12\alpha$. Adding $\rho$ to each weight gives $\{0,1\}$, the two integers that label the two states of a two-level system. That shift is the reason the eigenvalues $e^{\pm\theta_{\mathrm{rap}}/2}$ are conventionally rewritten as $e^{\theta_{\mathrm{rap}}/2}$ and $e^{-\theta_{\mathrm{rap}}/2}$ rather than as a symmetric pair around one, and it is the reason the second Casimir's eigenvalues are $m(m+1)$ rather than $m^{2}$.</p>
+<p>The sum of the two weights is zero, and the Weyl vector is $\rho=\tfrac12\alpha$. Adding $\rho$ to each weight gives $\{0,1\}$, the two integers that label the two states of a two-level system. That shift is the reason the eigenvalues $e^{\pm\theta_{\mathrm{bst}}/2}$ are conventionally rewritten as $e^{\theta_{\mathrm{bst}}/2}$ and $e^{-\theta_{\mathrm{bst}}/2}$ rather than as a symmetric pair around one, and it is the reason the second Casimir's eigenvalues are $m(m+1)$ rather than $m^{2}$.</p>
 <h3 id="why-two-and-only-two">Why Two and Only Two</h3>
 <p>The fundamental representation is two-dimensional, so it has two weights. The number of weights equals the dimension, and the number of independent ones equals the rank, here one. For the Lorentz algebra the rank is two, so a representation's weights are labelled by two integers, which is the $(m,n)$ of the block.</p>
 <h2 id="the-degenerate-case">The Degenerate Case</h2>

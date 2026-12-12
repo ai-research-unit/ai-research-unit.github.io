@@ -159,19 +159,19 @@ The perpendicular part of the acceleration does not change the speed and hence d
 <p><em>The numerator of (4).</em> To first order,
 $$
 \sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}\sin\theta_{\mathrm{btw}}
-=\left[\sinh\frac{\theta_{\mathrm{rap}}}{2}+\frac12\cosh\frac{\theta_{\mathrm{rap}}}{2}\,d\theta_{\mathrm{rap}}\right]\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}
-=\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
+=\left[\sinh\frac{\theta_{\mathrm{bst}}}{2}+\frac12\cosh\frac{\theta_{\mathrm{bst}}}{2}\,d\theta_{\mathrm{rap}}\right]\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}
+=\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
 \tag{10}
 $$
 because the $d\theta_{\mathrm{rap}}$ term multiplies the already first-order $\theta_{\mathrm{dfl}}$.</p>
-<p><em>The denominator of (4).</em> To zeroth order, $\cosh^2\frac{\theta_{\mathrm{rap}}}{2}-\sinh^2\frac{\theta_{\mathrm{rap}}}{2}=1$. The first-order $d\theta_{\mathrm{rap}}$ terms cancel between the two products,
+<p><em>The denominator of (4).</em> To zeroth order, $\cosh^2\frac{\theta_{\mathrm{bst}}}{2}-\sinh^2\frac{\theta_{\mathrm{bst}}}{2}=1$. The first-order $d\theta_{\mathrm{rap}}$ terms cancel between the two products,
 $$
 \cosh\frac{\theta_{\mathrm{bst},1}}{2}\cosh\frac{\theta_{\mathrm{bst},2}}{2}
-=\cosh^2\frac{\theta_{\mathrm{rap}}}{2}+\frac12\cosh\frac{\theta_{\mathrm{rap}}}{2}\sinh\frac{\theta_{\mathrm{rap}}}{2}\,d\theta_{\mathrm{rap}}+O(d{r'_{t}}^2),
+=\cosh^2\frac{\theta_{\mathrm{bst}}}{2}+\frac12\cosh\frac{\theta_{\mathrm{bst}}}{2}\sinh\frac{\theta_{\mathrm{bst}}}{2}\,d\theta_{\mathrm{rap}}+O(d{r'_{t}}^2),
 $$
 $$
 \sinh\frac{\theta_{\mathrm{bst},1}}{2}\sinh\frac{\theta_{\mathrm{bst},2}}{2}
-=\sinh^2\frac{\theta_{\mathrm{rap}}}{2}+\frac12\sinh\frac{\theta_{\mathrm{rap}}}{2}\cosh\frac{\theta_{\mathrm{rap}}}{2}\,d\theta_{\mathrm{rap}}+O(d{r'_{t}}^2),
+=\sinh^2\frac{\theta_{\mathrm{bst}}}{2}+\frac12\sinh\frac{\theta_{\mathrm{bst}}}{2}\cosh\frac{\theta_{\mathrm{bst}}}{2}\,d\theta_{\mathrm{rap}}+O(d{r'_{t}}^2),
 $$
 and multiplying the second by $\cos\theta_{\mathrm{btw}}=-1+O(d{r'_{t}}^2)$ gives
 $$
@@ -182,11 +182,11 @@ $$
 The two $d\theta_{\mathrm{rap}}$ terms cancel exactly; the residual $O(d{r'_{t}}^2)$ comes from $\cos\theta_{\mathrm{btw}}=-1+\tfrac12{\theta_{\mathrm{dfl}}}^2+\cdots$, which is already second order.</p>
 <p><em>The angle.</em> Combining (10) and (11),
 $$
-\tan\frac{\theta_W}{2}=\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2)
+\tan\frac{\theta_W}{2}=\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2)
 \ \Longrightarrow\
-\theta_W=2\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2)=(\cosh\theta_{\mathrm{rap}}-1)\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
+\theta_W=2\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2)=(\cosh\theta_{\mathrm{rap}}-1)\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
 $$
-where $2\sinh^2(\theta_{\mathrm{rap}}/2)=\cosh\theta_{\mathrm{rap}}-1$. With $\cosh\theta_{\mathrm{rap}}=\gamma$ and (7),
+where $2\sinh^2(\theta_{\mathrm{bst}}/2)=\cosh\theta_{\mathrm{rap}}-1$. With $\cosh\theta_{\mathrm{rap}}=\gamma$ and (7),
 $$
 \theta_W=(\gamma-1)\,\frac{|\vec a_\perp|}{v}\,\frac{dr'_t}{c}+O\!\left(\frac{d{r'_{t}}^{2}}{c^{2}}\right).
 \tag{12}
@@ -239,8 +239,8 @@ $$
 $$
 Directly from the parent's formula: here $d\vec v=a\,(dr'_t/c)\,\vec e_y$, $\theta_{\mathrm{rap},1}=\theta_{\mathrm{rap},2}=\theta_{\mathrm{rap}}+O(d{r'_{t}}^2)$ (the acceleration is perpendicular to $\vec v$, so $d\theta_{\mathrm{rap}}=0$ by (9)), $\theta_{\mathrm{dfl}}=a\,dr'_t/(c\,v)$, and $\theta_{\mathrm{btw}}=\pi-\theta_{\mathrm{dfl}}$. Then (4) collapses to
 $$
-\tan\frac{\theta_W}{2}=\frac{\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\sin\theta_{\mathrm{dfl}}}{\cosh^2\frac{\theta_{\mathrm{rap}}}{2}-\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\cos\theta_{\mathrm{dfl}}}
-=\sinh^2\frac{\theta_{\mathrm{rap}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
+\tan\frac{\theta_W}{2}=\frac{\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\sin\theta_{\mathrm{dfl}}}{\cosh^2\frac{\theta_{\mathrm{bst}}}{2}-\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\cos\theta_{\mathrm{dfl}}}
+=\sinh^2\frac{\theta_{\mathrm{bst}}}{2}\,\theta_{\mathrm{dfl}}+O(d{r'_{t}}^2),
 $$
 and the parent's axis rule places the rotation along $-(\vec u_x\times\vec u_y)$: in the basis used, $\vec u_x=\vec u_{\vec v+d\vec v}=\vec e_x+\frac{a\,dr'_t}{c\,v}\vec e_y$ is the direction of the first factor $\tilde U_{\vec v+d\vec v}$, $\vec u_y=-\vec u_v=-\vec e_x$ that of the second factor $\tilde U_{\vec v}^{\natural}$, and
 $$
