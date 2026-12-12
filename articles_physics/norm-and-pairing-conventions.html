@@ -309,9 +309,9 @@ $$</p>
 <p>The case rule splits the glyph, as for the elements: $\tilde U$ in the biquaternion and split-biquaternion layers, $\tilde u$ in the quaternion and split-quaternion ones, $U$ in the complex, split-complex, dual and reduced biquaternion ones. The pure case carries the arrow, $\vec u$ and $\vec U$.</p>
 <p>The coordinates carry the letter of the unit element: in $\mathbb{B}$ it is $\tilde U = U_te_t + U_x\vec e_x + U_y\vec e_y + U_z\vec e_z$ with $U_{\imath} = u_{\imath} + iu'_{\imath}$ and vector part $\vec U = \vec u + i\vec u'$; in $\mathbb{H}$ it is $\tilde u = u_te_t + u_x\vec e_x + u_y\vec e_y + u_z\vec e_z$ with real $u_{\imath}$. A coordinate carries the label of its direction, as the base does: the scalar coordinate is $U_t$ and the vector coordinates are $U_x, U_y, U_z$, and likewise $u_t, u_x, u_y, u_z$ for the quaternion-layer element $\tilde u$; a role label is written in the upright roman where the statement names a role. It is allowed to add subscripts when several unit elements are used, $\tilde U_1, \tilde U_2$.</p>
 <p>The letter $u$ names a unit element and nothing else. A velocity, a speed, a Lorentz factor and a rapidity are never written $u$ or $U$: the letter of a motion is $v$, and the four-velocity is the element $\tilde V_{\Phi}$. A $*$-unitary group is written $\mathrm{U}(1)$, $SU(2)$, $SU(3)$, and its Lie algebra in the upright roman, $\mathrm{u}(1)$, $\mathrm{su}(2)$, $\mathrm{su}(3)$.</p>
-<p>The boost is a unit element, not a letter. The boost of rapidity $\theta_{\mathrm{rap}}$ along the unit $\vec u_{\mathrm b}$ is
+<p>The boost is a unit element, not a letter. The boost of rapidity $\theta_{\mathrm{bst}}$ along the unit $\vec u_{\mathrm b}$ is
 $$
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b},
 $$
 a Hermitian element of norm one; it carries the glyph $\tilde U$ of every unit element. It is the <strong>frame rotor</strong>; the four-vector factor $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ is a different object, and §<em>The Polar Word and the Three Pairings</em> separates the four objects called a boost. Where an infinitesimal generator is needed it is read from the exponential as the pure element $\tfrac12 i\vec u_{\mathrm b}$, and the Lorentz brackets are written on the pure elements $\tfrac12\vec e_{\imath}$ and $\tfrac12 i\vec e_{\imath}$. No letter $\mathrm{Kr}$ is introduced for the Lorentz boost.</p>
 <h2 id="the-polar-word-and-the-three-pairings">The Polar Word and the Three Pairings</h2>
@@ -414,16 +414,16 @@ $$</p>
 <tbody>
 <tr>
 <td>frame rotor</td>
-<td>$\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$</td>
-<td>$\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$</td>
-<td>$\theta_{\mathrm{rap}}/2$</td>
-<td>the Lorentz rotor; its congruence is the boost of rapidity $\theta_{\mathrm{rap}}$; linear in the spinor</td>
+<td>$\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$</td>
+<td>$\cosh\frac{\theta_{\mathrm{bst}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
+<td>$\theta_{\mathrm{bst}}/2$</td>
+<td>the Lorentz rotor; its congruence is the boost of rapidity $\theta_{\mathrm{bst}}$; linear in the spinor</td>
 </tr>
 <tr>
 <td>four-vector factor</td>
-<td>$\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})^{-2}$</td>
-<td>$\cosh\theta_{\mathrm{rap}}\,e_t-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}$</td>
-<td>$-\theta_{\mathrm{rap}}$</td>
+<td>$\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})^{-2}$</td>
+<td>$\cosh\theta_{\mathrm{bst}}\,e_t-i\sinh\theta_{\mathrm{bst}}\,\vec u_{\mathrm b}$</td>
+<td>$-\theta_{\mathrm{bst}}$</td>
 <td>the inverse square of the frame rotor; the factor a four-vector element carries</td>
 </tr>
 <tr>
@@ -431,7 +431,7 @@ $$</p>
 <td>$\tfrac12 i\theta_{\mathrm{rap}}\vec u_{\mathrm b}$</td>
 <td>—</td>
 <td>—</td>
-<td>the Hermitian element whose exponential is $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$</td>
+<td>the Hermitian element whose exponential is $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$</td>
 </tr>
 <tr>
 <td>rapidities</td>
@@ -443,7 +443,7 @@ $$</p>
 </tbody>
 </table></div>
 <p>The fourth factor of the word, $\tilde u_{\mathrm r}$, is a rotation and not a boost. The word <em>boost</em> alone is not a name: a statement must say whether it means the frame rotor, the four-vector factor, the generator or a rapidity. In the word table the letter $\vec u_{\mathrm b}$ names the axis of the word's factor; for a transformation it coincides with the frame axis, and for a four-vector it is opposite it.</p>
-<p><strong>Linear and bilinear.</strong> The frame rotor acts on a spinor by left multiplication, $\xi\mapsto\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\xi$, and on a four-vector by the congruence $X\mapsto\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})X\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})^{*}$. A four-vector is bilinear in the spinor, so the factor that the four-vector element itself carries is the inverse square, $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})^{-2}=e^{-i\theta_{\mathrm{rap}}\vec u_{\mathrm b}}$: the same boost, read twice. The word stores the boost in the frame rotor and deposits it twice in the four-vector; its parameter is $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$.</p>
+<p><strong>Linear and bilinear.</strong> The frame rotor acts on a spinor by left multiplication, $\xi\mapsto\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})\xi$, and on a four-vector by the congruence $X\mapsto\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})X\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})^{*}$. A four-vector is bilinear in the spinor, so the factor that the four-vector element itself carries is the inverse square, $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})^{-2}=e^{-i\theta_{\mathrm{bst}}\vec u_{\mathrm b}}$: the same boost, read twice. The word stores the boost in the frame rotor and deposits it twice in the four-vector; its parameter is $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{bst}}$.</p>
 <h3 id="the-four-momentum">The Four-Momentum</h3>
 <p>Let $\tilde P_{\Phi}=i(E)e_t+\vec p_\Phi$ with $E=m\cosh\theta_{\mathrm{rap}}$ and $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_p$, so that $\theta_{\mathrm{rap}}$ is the kinematic rapidity. Then</p>
 <p>$$
@@ -458,8 +458,8 @@ $$</p>
 \mathcal B_{\Psi}=\cosh\theta_{\mathrm{rap}}\,e_t-i\sinh\theta_{\mathrm{rap}}\,\vec u_p .
 $$</p>
 <p>Its scalar part is $\cosh\theta_{\mathrm{rap}}$, real and at least one, and the magnitude $e^{\pm\theta_{\mathrm{rap}}}$ of the two eigenvalues is that scalar part read on the axis. The $i$ sits only on the bivector term.</p>
-<p>The word's parameter here is $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$, and the third factor of the word is $\mathcal B_{\Psi}$, whose axis is $-\vec u_p$. The frame rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$ has the axis $+\vec u_p$.</p>
-<p><strong>Three errors to avoid.</strong> Writing $\Theta=+i\theta_{\mathrm{rap}}$ swaps the two eigenvalues. Writing $\theta_{\mathrm{rap}}$ for the word parameter when the element is a four-vector halves the word's rapidity, because $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$. Taking the frame rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$ for the four-vector factor gives $im\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})$, a four-vector of rapidity $\theta_{\mathrm{rap}}/2$. The Hamilton axis $\vec U=\vec Q/B$ points along the momentum; the word's axis in $\mathcal B_{\Psi}$ points opposite it, because $\mathcal B_{\Psi}=e^{-i\theta_{\mathrm{rap}}\vec u_p}$ is a boost of rapidity $\theta_{\mathrm{rap}}$ about $-\vec u_p$.</p>
+<p>The word's parameter here is $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$, and the third factor of the word is $\mathcal B_{\Psi}$, whose axis is $-\vec u_p$. The frame rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$ has the axis $+\vec u_p$.</p>
+<p><strong>Three errors to avoid.</strong> Writing $\Theta=+i\theta_{\mathrm{rap}}$ swaps the two eigenvalues. Writing $\theta_{\mathrm{rap}}$ for the word parameter when the element is a four-vector halves the word's rapidity, because $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$. Taking the frame rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$ for the four-vector factor gives $im\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{bst}})$, a four-vector of rapidity $\theta_{\mathrm{bst}}/2$. The Hamilton axis $\vec U=\vec Q/B$ points along the momentum; the word's axis in $\mathcal B_{\Psi}$ points opposite it, because $\mathcal B_{\Psi}=e^{-i\theta_{\mathrm{bst}}\vec u_p}$ is a boost of rapidity $\theta_{\mathrm{bst}}$ about $-\vec u_p$.</p>
 <h3 id="the-trace-and-the-normalised-state">The Trace and the Normalised State</h3>
 <p>The trace is the trace of the $2\times2$ image and nothing else,</p>
 <p>$$
