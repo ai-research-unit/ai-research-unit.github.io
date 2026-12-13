@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nullness Is Not Radiation: A Static Null Field, Its Divergence-Free Flux, and the Source Radiation Needs (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Nullness is a pointwise algebraic condition: equal electric and magnetic magnitudes, orthogonality,. Radiation is a process: a bounded source…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs-simplified"><strong>Nullness Is Not Radiation: A Static Null Field, Its Divergence-Free Flux, and the Source Radiation Needs (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Nullness is a pointwise algebraic condition: equal electric and magnetic magnitudes, orthogonality, $\lvert\vec S\rvert=W$. Radiation is a process: a bounded source, changing in time, sending energy to infinity. The static null field of the worked example satisfies the first and radiates nothing; its flux is steady, divergence-free on the punctured domain, and supplied entirely by its own string. The acceleration field of a moving charge satisfies the same pointwise algebra and radiates, because its congruence is fixed by a changing source.</p>
+<p><strong>Symbols:</strong> $I_1=\vec E\cdot\vec E-\vec H\cdot\vec H$, $I_2=\vec E\cdot\vec H$ the invariants; $W$ and $\vec S$ the energy density and flux; $\digamma_{\mathrm{amp}}=e^{i\theta_{\mathrm{azm}}}/(2r\cos^{2}(\theta/2))$ the amplitude of the example; $\beta=r'_t+r$ the advanced null coordinate.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-criterion-is-pointwise-and-invariant">1. The criterion is pointwise and invariant</h3>
+<p>$I_1=I_2=0$ is equivalent to $\lvert\vec S\rvert=W$. Both are algebraic at a point and both are scalars, so a field null in one frame is null in all. That is all "in every frame" asserts: a pointwise relation has no destination in it.</p>
+<h3 id="2-the-example-satisfies-it-and-does-not-move">2. The example satisfies it and does not move</h3>
+<p>$W=\lvert\digamma_{\mathrm{amp}}\rvert^{2}=1/(4r^{2}\cos^{4}(\theta/2))$ and $\vec S=-W\vec u_r$, so $\lvert\vec S\rvert=W$ exactly. Nothing depends on $r'_t$; the field is static.</p>
+<h3 id="3-the-flux-is-steady-and-fed-by-the-string">3. The flux is steady and fed by the string</h3>
+<p>$r^{2}W$ is independent of $r$, so $\nabla\cdot\vec S=0$. The flux through every sphere is the same, $\pi[\csc^{2}(\varepsilon/2)-1]$, and it equals the flux through a tube around the string. The string supplies it at a constant rate forever.</p>
+<h3 id="4-what-radiation-needs">4. What radiation needs</h3>
+<p>A bounded source that changes: the Liénard–Wiechert field carries the retarded position, velocity and acceleration, and its congruence is the retarded family. Energy crosses a large sphere per unit time and the energy inside decreases.</p>
+<h3 id="5-a-charge-at-rest-has-no-acceleration-field">5. A charge at rest has no acceleration field</h3>
+<p>The Coulomb field has $I_1=\vec E^{2}\ne0$: not null, no congruence. The static example is not the limit of the radiation field; it is the same construction applied to a point at rest.</p>
+<h3 id="6-the-two-agree-in-the-misleading-place">6. The two agree in the misleading place</h3>
+<p>Both have $W\sim1/r^{2}$, so a reader who looks at the power law sees one object. What decides is the bookkeeping of the source: the string for the example, the changing motion for the charge.</p>
+<h3 id="7-the-energy-statement">7. The energy statement</h3>
+<p>The total flux of the example is infinite, and the divergence is a property of the idealised singular solution. It is not a claim that the field radiates an infinite amount.</p>
+<h2 id="the-accounting">The Accounting</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+<th>Where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The example is null pointwise</td>
+<td>Derived</td>
+<td>$\lvert\vec E_1\rvert=\lvert\vec H_1\rvert$, $\vec E_1\perp\vec H_1$</td>
+</tr>
+<tr>
+<td>The example is static</td>
+<td>Derived</td>
+<td>no $r'_t$ in $G$ or $d\beta$</td>
+</tr>
+<tr>
+<td>Its flux is divergence-free</td>
+<td>Derived</td>
+<td>$r^{2}W$ independent of $r$</td>
+</tr>
+<tr>
+<td>Its flux is fed by the string</td>
+<td>Derived</td>
+<td>the divergence theorem on the shell</td>
+</tr>
+<tr>
+<td>Radiation needs a changing source</td>
+<td>Stated</td>
+<td>the retarded field and the Coulomb limit</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-last-line">The Last Line</h2>
+<p>The null relation says what the field is doing at a point; it cannot say where the energy goes. Radiation is a statement about a source, and the example has none but its own singularity.</p>
+<h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the axis of the flux, which is null, and the projection read is the sign of the flow.</p>
+<h3 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h3>
+<p>$e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; the flux is along $-\vec u_{\mathrm r}$ and the transverse plane carries $\vec E_1,\vec H_1$.</p>
+<h3 id="the-peirce-basis">The Peirce Basis</h3>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>$\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ are the two rays of the axis, and the inward flow of the example is the ray $i\tilde\Pi_{\mathrm{id},+}$; the identities are stated in <a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html">the particular null direction</a>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Map — Biquaternion Universe</title>
+  <meta name="description" content="Site Map">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // Same patch as article_template.html: KaTeX 0.16 has no metrics for
+    // U+03DA (Ϛ), so the tilde sits on the glyph instead of above it.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <span class="site-title">Biquaternion Universe</span>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="index.html" class="active">Index</a></li>
+      <li><a href="physics.html">Physics</a></li>
+      <li><a href="physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="maths.html">Maths</a></li>
+      <li><a href="site_map.html">Site map</a></li>
+      <li><a href="disclaimer.html">Disclaimer</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="site-map"><strong>Site Map</strong></h1>
+<h2 id="physics">Physics</h2>
+<ul>
+<li><a href="physics.html#biquaternion-universe">Biquaternion Universe</a></li>
+<li><a href="physics.html#biquaternion-universe-relativity">Biquaternion Universe Relativity</a></li>
+<li><a href="physics.html#biquaternion-universe-generic-model">Biquaternion Universe Generic Model</a></li>
+<li><a href="physics.html#biquaternion-universe-primordial-model">Biquaternion Universe Primordial Model</a></li>
+<li><a href="physics.html#biquaternion-universe-primordial-model-force-free">Biquaternion Universe Primordial Model Force-Free</a></li>
+<li><a href="physics.html#biquaternion-universe-primordial-model-traceless-yukawa">Biquaternion Universe Primordial Model Traceless-Yukawa</a></li>
+<li><a href="physics.html#biquaternion-universe-primordial-model-massless-traceless">Biquaternion Universe Primordial Model Massless-Traceless</a></li>
+<li><a href="physics.html#biquaternion-universe-primordial-model-massless-scalar">Biquaternion Universe Primordial Model Massless-Scalar</a></li>
+<li><a href="physics.html#biquaternion-universe-primordial-model-degenerate-scalar">Biquaternion Universe Primordial Model Degenerate-Scalar</a></li>
+<li><a href="physics.html#biquaternion-universe-primordial-model-no-scalar">Biquaternion Universe Primordial Model No-Scalar</a></li>
+<li><a href="physics.html#biquaternion-universe-standard-model">Biquaternion Universe Standard Model</a></li>
+<li><a href="physics.html#biquaternion-universe-standard-model-force-free">Biquaternion Universe Standard Model Force-Free</a></li>
+<li><a href="physics.html#biquaternion-universe-quantum-chromodynamics">Biquaternion Universe Quantum Chromodynamics</a></li>
+<li><a href="physics.html#biquaternion-universe-quantum-electrodynamics">Biquaternion Universe Quantum Electrodynamics</a></li>
+<li><a href="physics.html#biquaternion-universe-gravity-and-cosmology">Biquaternion Universe Gravity and Cosmology</a></li>
+</ul>
+<h2 id="physics-simplified">Physics (simplified)</h2>
+<ul>
+<li><a href="physics_simplified.html#biquaternion-universe">Biquaternion Universe</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-relativity">Biquaternion Universe Relativity</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-generic-model">Biquaternion Universe Generic Model</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-primordial-model">Biquaternion Universe Primordial Model</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-primordial-model-force-free">Biquaternion Universe Primordial Model Force-Free</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-primordial-model-traceless-yukawa">Biquaternion Universe Primordial Model Traceless-Yukawa</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-primordial-model-massless-traceless">Biquaternion Universe Primordial Model Massless-Traceless</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-primordial-model-massless-scalar">Biquaternion Universe Primordial Model Massless-Scalar</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-primordial-model-degenerate-scalar">Biquaternion Universe Primordial Model Degenerate-Scalar</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-primordial-model-no-scalar">Biquaternion Universe Primordial Model No-Scalar</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-standard-model">Biquaternion Universe Standard Model</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-standard-model-force-free">Biquaternion Universe Standard Model Force-Free</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-quantum-chromodynamics">Biquaternion Universe Quantum Chromodynamics</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-quantum-electrodynamics">Biquaternion Universe Quantum Electrodynamics</a></li>
+<li><a href="physics_simplified.html#biquaternion-universe-gravity-and-cosmology">Biquaternion Universe Gravity and Cosmology</a></li>
+</ul>
+<h2 id="mathematics">Mathematics</h2>
+<ul>
+<li><a href="maths.html#introduction-and-conventions">Introduction and Conventions</a></li>
+<li><strong><a href="maths.html#part-i-algebra">PART I : ALGEBRA</a></strong><ul>
+<li><a href="maths.html#foundations-of-algebra">Foundations of Algebra</a></li>
+<li><a href="maths.html#groups">Groups</a></li>
+<li><a href="maths.html#rings-and-fields">Rings and Fields</a></li>
+<li><a href="maths.html#linear-spaces">Linear Spaces</a></li>
+<li><a href="maths.html#algebras">Algebras</a></li>
+<li><a href="maths.html#symmetric-algebras">Symmetric Algebras</a></li>
+<li><a href="maths.html#anti-symmetric-algebras">Anti-symmetric Algebras</a></li>
+<li><a href="maths.html#higher-algebra">Higher Algebra</a></li>
+<li><a href="maths.html#linear-spaces-over-algebras">Linear Spaces over Algebras</a></li>
+<li><a href="maths.html#sesqualgebras">Sesqualgebras</a></li>
+<li><a href="maths.html#algebras-with-a-degree-2-form">Algebras with a degree-2 form</a></li>
+<li><a href="maths.html#sesqualgebras-with-a-degree-2-form">Sesqualgebras with a degree-2 form</a></li>
+</ul>
+</li>
+<li><strong><a href="maths.html#part-ii-topology">PART II : TOPOLOGY</a></strong><ul>
+<li><a href="maths.html#foundations-of-topology">Foundations of Topology</a></li>
+<li><a href="maths.html#topology-on-groups">Topology on Groups</a></li>
+<li><a href="maths.html#topology-on-rings-and-fields">Topology on Rings and Fields</a></li>
+<li><a href="maths.html#topology-on-linear-spaces">Topology on Linear Spaces</a></li>
+<li><a href="maths.html#topology-on-algebras">Topology on Algebras</a></li>
+<li><a href="maths.html#topology-on-sesqualgebras">Topology on Sesqualgebras</a></li>
+<li><a href="maths.html#topology-on-algebras-with-a-degree-2-form">Topology on Algebras with a degree-2 form</a></li>
+<li><a href="maths.html#topology-on-sesqualgebras-with-a-degree-2-form">Topology on Sesqualgebras with a degree-2 form</a></li>
+<li><a href="maths.html#algebraic-topology">Algebraic Topology</a></li>
+<li><a href="maths.html#sheaves-and-cohomology">Sheaves and Cohomology</a></li>
+<li><a href="maths.html#algebraic-geometry">Algebraic Geometry</a></li>
+<li><a href="maths.html#geometric-topology">Geometric Topology</a></li>
+</ul>
+</li>
+<li><strong><a href="maths.html#part-iii-analysis">PART III : ANALYSIS</a></strong><ul>
+<li><a href="maths.html#foundations-of-analysis">Foundations of Analysis</a></li>
+<li><a href="maths.html#analysis-on-groups">Analysis on Groups</a></li>
+<li><a href="maths.html#analysis-on-rings-and-fields">Analysis on Rings and Fields</a></li>
+<li><a href="maths.html#analysis-on-linear-spaces">Analysis on Linear Spaces</a></li>
+<li><a href="maths.html#analysis-on-algebras">Analysis on Algebras</a></li>
+<li><a href="maths.html#convexity-and-order">Convexity and Order</a></li>
+<li><a href="maths.html#smooth-manifolds-and-differential-topology">Smooth Manifolds and Differential Topology</a></li>
+<li><a href="maths.html#differential-equations">Differential Equations</a></li>
+<li><a href="maths.html#lie-groups">Lie Groups</a></li>
+<li><a href="maths.html#probability-and-ergodic-theory">Probability and Ergodic Theory</a></li>
+<li><a href="maths.html#dynamical-systems">Dynamical Systems</a></li>
+<li><a href="maths.html#fractal-analysis">Fractal Analysis</a></li>
+</ul>
+</li>
+<li><strong><a href="maths.html#part-iv-geometry">PART IV : GEOMETRY</a></strong><ul>
+<li><a href="maths.html#foundations-of-geometry">Foundations of Geometry</a></li>
+<li><a href="maths.html#geometry-on-groups">Geometry on Groups</a></li>
+<li><a href="maths.html#geometry-on-rings-and-fields">Geometry on Rings and Fields</a></li>
+<li><a href="maths.html#geometry-on-linear-spaces">Geometry on Linear Spaces</a></li>
+<li><a href="maths.html#geometry-on-algebras">Geometry on Algebras</a></li>
+<li><a href="maths.html#synthesis-of-geometry-and-analysis">Synthesis of Geometry and Analysis</a></li>
+<li><a href="maths.html#fractal-geometry">Fractal Geometry</a></li>
+</ul>
+</li>
+<li><strong><a href="maths.html#part-v-catalogues">PART V : CATALOGUES</a></strong><ul>
+<li><a href="maths.html#catalogue-of-algebra">Catalogue of Algebra</a></li>
+<li><a href="maths.html#catalogue-of-topology">Catalogue of Topology</a></li>
+<li><a href="maths.html#catalogue-of-analysis">Catalogue of Analysis</a></li>
+<li><a href="maths.html#catalogue-of-geometry">Catalogue of Geometry</a></li>
+</ul>
+</li>
+<li><strong><a href="maths.html#part-vi-synthetic-studies">PART VI : SYNTHETIC STUDIES</a></strong><ul>
+<li><a href="maths.html#booleans">Booleans</a></li>
+<li><a href="maths.html#natural-numbers">Natural Numbers</a></li>
+<li><a href="maths.html#integers">Integers</a></li>
+<li><a href="maths.html#rational-numbers">Rational Numbers</a></li>
+<li><a href="maths.html#real-numbers">Real Numbers</a></li>
+<li><a href="maths.html#complex-numbers">Complex Numbers</a></li>
+<li><a href="maths.html#split-complex-numbers">Split-Complex Numbers</a></li>
+<li><a href="maths.html#dual-numbers">Dual Numbers</a></li>
+<li><a href="maths.html#duo-complex-numbers">Duo-Complex Numbers</a></li>
+<li><a href="maths.html#reduced-biquaternions">Reduced Biquaternions</a></li>
+<li><a href="maths.html#quaternions">Quaternions</a></li>
+<li><a href="maths.html#split-quaternions">Split-Quaternions</a></li>
+<li><a href="maths.html#biquaternions">Biquaternions</a></li>
+<li><a href="maths.html#split-biquaternions">Split-Biquaternions</a></li>
+<li><a href="maths.html#matrix-algebras-r">The Matrix Algebras $M_n(\mathbb{R})$</a></li>
+<li><a href="maths.html#matrix-algebras-c">The Matrix Algebras $M_n(\mathbb{C})$</a></li>
+<li><a href="maths.html#m2c">$M_2(\mathbb{C})$</a></li>
+<li><a href="maths.html#m3c">$M_3(\mathbb{C})$</a></li>
+<li><a href="maths.html#m4c">$M_4(\mathbb{C})$</a></li>
+<li><a href="maths.html#m5c">$M_5(\mathbb{C})$</a></li>
+<li><a href="maths.html#m6c">$M_6(\mathbb{C})$</a></li>
+<li><a href="maths.html#structural-comparison-around-biquaternions">Structural Comparison around Biquaternions</a></li>
+</ul>
+</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

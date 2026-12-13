@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move — Biquaternion Universe</title>
+  <meta name="description" content="Null Electromagnetic Fields: Two Eikonals Force the Principal Direction to Be Geodesic and Shear-Free ends with an open question: &quot;Whether the string is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move"><strong>The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><em>Null Electromagnetic Fields: Two Eikonals Force the Principal Direction to Be Geodesic and Shear-Free</em> ends with an open question: "Whether the string is an artefact of the chart or a property of the solution is a question this article leaves open." The question has an answer, and the answer is not a single word. The string is where the chart degenerates, and the direction field is perfectly regular there; but the representative written in that chart is not, and a representative written in the other chart is. The locus that does not move is neither half-axis: it is the point $r=0$ and the direction field itself.</p>
+<p><strong>The claim.</strong> The two affine charts of the stereographic coordinate produce two representatives of one construction, each singular on its own string and each regular on the other's. The direction field extends smoothly across both strings. What survives every chart is the singularity at $r=0$, the direction field $\vec n=\vec u_r$, and the antipodal relation between the charts. The string is therefore a locus of the <em>representative</em>, not of the <em>direction</em>; and the contrast with the branch locus of the complex-displaced solution, which is a locus of the solution, is what makes the difference visible.</p>
+<h2 id="the-two-charts">The Two Charts</h2>
+<p>The stereographic coordinate of the sphere is</p>
+<p>$$
+G=\frac{x+iy}{z+r}=\tan\frac{\theta}{2}\,e^{i\theta_{\mathrm{azm}}},\qquad \lvert G\rvert=\tan\frac{\theta}{2},
+$$</p>
+<p>the coordinate of the chart in which the north pole is the origin and the south pole is the point at infinity. The second affine chart is</p>
+<p>$$
+G'=\frac{1}{G}=\frac{z+r}{x+iy}=\cot\frac{\theta}{2}\,e^{-i\theta_{\mathrm{azm}}},\qquad \lvert G'\rvert=\cot\frac{\theta}{2},
+$$</p>
+<p>the chart in which the south pole is the origin. Both are coordinates on the same $\mathbb{CP}^1$; they differ by the transition function $G\mapsto1/G$, which is the standard one.</p>
+<p><strong>The two strings.</strong> $G$ is undefined where its denominator vanishes, that is on the negative $z$-axis, $\theta=\pi$, $r&gt;0$: there $x=y=0$ and $z+r=0$. $G'=1/G$ is infinite where $G$ vanishes, that is on the positive $z$-axis, $\theta=0$, $r&gt;0$. Written as a ratio of two functions, $G'=(z+r)/(x+iy)$ has a denominator that vanishes on the whole axis and a numerator that vanishes with it only on the negative half, so the ratio is finite on the negative half and infinite on the positive one. Each chart has exactly one string, and the two strings are the two halves of the axis, exchanged by the transition function.</p>
+<h2 id="the-field-in-the-two-charts">The Field in the Two Charts</h2>
+<p>The field is $C=dG\wedge d\beta$ with $\beta=r'_t+r$. In the second chart, $dG'=-dG/G^{2}$, so</p>
+<p>$$
+C'=dG'\wedge d\beta=-\frac{1}{G^{2}}\,C .
+$$</p>
+<p>The rescaled form is again closed, and the reason is one line: $dC'=d(-G^{-2})\wedge dG\wedge d\beta=2G^{-3}dG\wedge dG\wedge d\beta=0$. It is again null and duality-pure, because it is $dG'\wedge d\beta$ and the two factors are null and orthogonal. So the two charts produce two members of the same family, differing by the factor $-1/G^{2}$.</p>
+<p><strong>The factor is not a profile.</strong> A profile multiplies $C$ by a function of $\beta$ alone and leaves the field a solution; the factor here is a function of the angular coordinates and not of $\beta$, and it also leaves the field a solution, for the different reason that $dG\wedge dG=0$. The general member of the family is $f(G,\beta)\,dG\wedge d\beta$ with $f$ arbitrary, since $df\wedge dG\wedge d\beta=0$ always. The two charts are two members of that family, and neither is preferred by the construction.</p>
+<p><strong>The divergences exchange.</strong> The energy density scales by the modulus squared of the factor, $W'=W/\lvert G\rvert^{4}$. Near the negative axis $\lvert G\rvert\to\infty$, so $W'\to0$: the second chart's representative is regular where the first diverges. Near the positive axis $\lvert G\rvert\to0$, so $W'\to\infty$: the divergence has moved to the other string. Each representative has exactly one string, and it is the string of its own chart.</p>
+<h2 id="the-direction-field-extends-across-both-strings">The Direction Field Extends Across Both Strings</h2>
+<p>The direction field is the Bloch vector of the spinor $\zeta=(1,G)$,</p>
+<p>$$
+\vec n=\frac{1}{1+\lvert G\rvert^{2}}\bigl(G+\bar G,\;-i(G-\bar G),\;1-\lvert G\rvert^{2}\bigr)=\vec u_r,
+$$</p>
+<p>identically, for every point away from the axis. On the negative axis the limit $G\to\infty$ gives $\vec n\to-\vec u_z$, which is the value the field already has there: the direction is continuous across the string. On the positive axis $G=0$ and $\vec n=+\vec u_z$. So the map $x\mapsto\vec n(x)$ is a smooth map into the sphere on the whole of $\mathbb{R}^{3}\setminus\{0\}$, and the two axes are not special for it.</p>
+<p><strong>Why the coordinate fails and the direction does not.</strong> In homogeneous coordinates the spinor is $\zeta\propto(z+r,\;x+iy)$. On the negative axis both entries vanish, so the representative vanishes and its direction is undefined <em>as a ratio</em>, though the limit of the ratio is well defined and equals the point at infinity of the chart. That is the precise content of "the string is the chart": the affine coordinate is the ratio of two functions that vanish together there, and the ratio has a limit; what has no limit is the <em>normalisation</em> of the representative, which is what the amplitude of $C$ is built from.</p>
+<h2 id="what-is-invariant">What Is Invariant</h2>
+<p>Three statements survive every chart.</p>
+<ul>
+<li><strong>The singularity at $r=0$.</strong> The map $\vec n$ has no limit as $r\to0$: the direction depends on the approach. This is a locus of the direction field, and no chart removes it.</li>
+<li><strong>The direction field.</strong> $\vec n=\vec u_r$ everywhere else, and it is the same field in both charts. The two charts parametrise the same map; they differ in where their coordinate degenerates.</li>
+<li><strong>The antipodal relation.</strong> The map $G\mapsto-1/\bar G$ sends $\vec n$ to $-\vec n$. The second chart is not that map: it sends $\vec n$ to $(x,-y,-z)/r$, a half-turn about the $x$-axis. A formula moved between the charts without the substitution reverses the wrong components.</li>
+</ul>
+<p><strong>The honest statement about the energy.</strong> The energy density diverges on a half-axis for each representative, and the two half-axes are different. No profile removes either divergence, because a profile is a function of $\beta$ and the divergent factor is angular. So the divergence is real for each representative. What is not real is the <em>choice</em> of which half-axis carries it: that choice is the choice of chart.</p>
+<h2 id="the-contrast-with-the-branch-locus">The Contrast with the Branch Locus</h2>
+<p>The complex-displaced solution of <em>The Complex-Displaced Singularity and the Circle Electron</em> supplies the opposite case, and the contrast is the criterion.</p>
+<p>There the kernel is built from $r_b^{2}=r_x^{2}+r_y^{2}+(r_z+i\rho_{\mathrm{dsp}})^{2}$, and the singular set is the zero set of that radicand: $r_z=0$ together with $r_x^{2}+r_y^{2}=\rho_{\mathrm{dsp}}^{2}$, a ring. The defining equation is a polynomial in the coordinates with no chart in it, so the ring is chart-covariant by construction. The disk the ring bounds is a branch locus of the square root: across it the root changes sign, the potential changes sign, and the field strength changes sign with it. That is a multi-valuedness of the function, visible in the field, and it is not removed by any change of chart.</p>
+<p>The criterion is therefore:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>The string</th>
+<th>The ring</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Is the locus defined by an equation in the coordinates, without a chart?</td>
+<td>No: it is the zero of the chart's denominator</td>
+<td>Yes: it is the zero of the radicand</td>
+</tr>
+<tr>
+<td>Does the direction field extend across it?</td>
+<td>Yes</td>
+<td>No: the two sheets meet on the ring</td>
+</tr>
+<tr>
+<td>Does a change of chart move it?</td>
+<td>Yes, to the antipode</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Is it visible in the field strength?</td>
+<td>Only through the normalisation</td>
+<td>Yes, through the sign</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What this article does not say.</strong> It does not say the field is regular on the string. It says the opposite: each representative diverges on its own string, and the direction is what is regular. It also does not say that the string is unphysical. It says that the string is a locus of the representative, and that the physical content of the construction — the direction field and the single singular point — is what a statement about the solution should name.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The moduli.</strong> $\lvert G\rvert=\sqrt{x^{2}+y^{2}}/(z+r)=r\sin\theta/(r(1+\cos\theta))=\tan(\theta/2)$; the same computation with $z+r$ in the numerator gives $\cot(\theta/2)$.</li>
+<li><strong>The transition.</strong> $d(1/G)=-dG/G^{2}$, by the chain rule.</li>
+<li><strong>The closure.</strong> $dC'=2G^{-3}dG\wedge dG\wedge d\beta=0$, since the wedge of a one-form with itself vanishes.</li>
+<li><strong>The energy ratio.</strong> $\lvert C'\rvert^{2}=\lvert C\rvert^{2}/\lvert G\rvert^{4}$: at $\theta=\pi/2$ both charts agree, $\lvert G\rvert=\lvert G'\rvert=1$; at $\theta=0.1$ the ratio is $\tan^{4}(0.05)=6.3\times10^{-6}$, so the second chart's density is that much smaller there.</li>
+<li><strong>The limit on the string.</strong> $G\to\infty$ as $\theta\to\pi$, and $\vec n\to(0,0,-1)$ from the formula; $G=0$ at $\theta=0$ gives $\vec n=(0,0,1)$.</li>
+<li><strong>The spinor's zero.</strong> $\zeta\propto(z+r,\,x+iy)$ vanishes exactly at $x=y=0$, $z=-r$, that is on the negative half-axis.</li>
+<li><strong>The half-turn.</strong> $G'=(x-iy)/(r-z)$ returns $(x,-y,-z)/r$, as computed in the direction article; it is not $-\vec u_r$.</li>
+<li><strong>The ring.</strong> $r_x^{2}+r_y^{2}+(r_z+i\rho_{\mathrm{dsp}})^{2}=0$ with $r_z=0$ gives $r_x^{2}+r_y^{2}=\rho_{\mathrm{dsp}}^{2}$ and no other real solution.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The stereographic construction has two affine charts, and each is singular on one half-axis. In the other chart the representative is regular there, indeed vanishing, and singular on the opposite half-axis. The direction field is $\vec u_r$ everywhere away from the origin and extends smoothly across both strings, so the string is a locus of the chart and of the representative's normalisation, not of the direction. The invariant content is the singular point $r=0$, the direction field, and the antipodal relation $G\mapsto-1/\bar G$; the second chart is a half-turn, not the antipode. The ring of the complex-displaced solution is the opposite case, a locus defined without a chart and visible in the field strength, and the comparison gives the test the corpus should apply to any singularity it meets: ask what equation defines it, and whether a change of chart moves it.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G$</td>
+<td>The stereographic coordinate $(x+iy)/(z+r)=\tan(\theta/2)e^{i\theta_{\mathrm{azm}}}$</td>
+</tr>
+<tr>
+<td>$G'=1/G$</td>
+<td>The second affine chart, $(z+r)/(x+iy)=\cot(\theta/2)e^{-i\theta_{\mathrm{azm}}}$</td>
+</tr>
+<tr>
+<td>$\zeta\propto(z+r,\,x+iy)$</td>
+<td>The homogeneous spinor, vanishing on the negative half-axis</td>
+</tr>
+<tr>
+<td>$\vec n$</td>
+<td>The direction field, $\vec u_r$ away from the origin</td>
+</tr>
+<tr>
+<td>$r_b^{2}$</td>
+<td>The complex displaced distance whose zero set is the ring</td>
+</tr>
+<tr>
+<td>$\rho_{\mathrm{dsp}}$</td>
+<td>The radius of the circle electron, the magnitude of the displacement</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="null-electromagnetic-fields-two-eikonals-force-the-principal-direction-to-be-geodesic-and-shear-free.html">Null Electromagnetic Fields: Two Eikonals Force the Principal Direction to Be Geodesic and Shear-Free</a>, for the field $C=dG\wedge d\beta$, its string, and the open question this article closes.</li>
+<li><a href="the-complex-displaced-singularity-and-the-circle-electron.html">The Complex-Displaced Singularity and the Circle Electron</a>, for the ring, the branch disk and the two sheets that the contrast table of this article uses.</li>
+<li><a href="the-profile-freedom-of-a-null-field-one-function-of-one-characteristic-and-the-three-conditions-it-leaves-intact.html">The Profile Freedom of a Null Field: One Function of One Characteristic, and the Three Conditions It Leaves Intact</a>, for the profile that removes the growth in $r$, which is the freedom N2 exercises.</li>
+<li><a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html">The Particular Null Direction</a>, for the direction field as the declared axis and for the two charts of the spinor.</li>
+<li><a href="the-optical-scalars-of-the-radial-null-congruence-zero-shear-zero-twist-and-the-expansion-that-follows-the-ray.html">The Optical Scalars of the Radial Null Congruence</a>, for the energy density and the cutoff that locates the divergence on the string.</li>
+<li><a href="the-mariot-robinson-theorem-in-spin-coefficient-form-the-four-maxwell-equations-and-the-two-that-force-geodesy-and-shear-freeness.html">The Mariot–Robinson Theorem in Spin-Coefficient Form: The Four Maxwell Equations and the Two That Force Geodesy and Shear-Freeness</a>, for the proof that this direction field is geodesic and shear-free.</li>
+<li><a href="nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs.html">Nullness Is Not Radiation</a>, for what the divergence of the representative does and does not imply for the field.</li>
+</ul>
+<h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the two charts and the direction field are stated above in coordinates that name no preferred axis. Here the declared axis is the chart's pole, the axis its coordinate measures from, and the projection read is the direction field. The symbol $\vec u_{\mathrm r}$ already names the radial unit of the field in this article, so the declared axis is written $\vec u_z$. It is a spatial direction, and the two rays along it are not the string: the string is the antipodal point, the one the coordinate sends to infinity.</p>
+<h3 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h3>
+<p>The four Hermitian units $e_t,i\vec u_z,i\vec u_x,i\vec u_y$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector. In the chart $G=(x+iy)/(z+r)$ the declared axis is $\vec u_z$, the completion is $\vec u_x,\vec u_y$, and the azimuth of the chart is the phase of $x+iy$. The direction field of the example is radial and is not the axis: $\vec n=\vec u_r$ at every point away from the origin, while the axis of the chart is the fixed $\vec u_z$ from which the angle $\theta$ is measured.</p>
+<h3 id="the-peirce-basis">The Peirce Basis</h3>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_z)$ are idempotent, Hermitian and of vanishing norm, and their imaginary multiples are the two future rays along the chart's axis, with material four-vectors $\tfrac12(1,\mp\vec u_z)$. Neither ray is the string. The string is the point $-\vec u_z$, the value the direction field takes on the negative axis and the point at which $G\to\infty$; a change of chart moves the string to the other pole and leaves the field and the locus $r=0$ fixed. The identities are stated in <a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html">the particular null direction</a>; this section is their instance here.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

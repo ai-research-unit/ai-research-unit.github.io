@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A point label is not a tensor factor; a mode is. A thousand fermions, one per site with two values each (the grading&#x27;s two values; any two-valued…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-modes-are-the-factors-a-fermion-field-as-a-multi-qubit-register-simplified"><strong>The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A point label is not a tensor factor; a mode is. A thousand fermions, one per site with two values each (the grading's two values; any two-valued internal index would do), give a register of exactly $2^{1000}$ dimensions — one thousand qubits — inside a many-body space of $2^{2000}$.</p>
+<p><strong>Symbols:</strong> $\mathcal{B}$ the algebra bundle, one copy of $\mathbb{B}$ per point; $W=\bigoplus_iW_i$ the one-particle space, $N$ sites of two modes; $\Lambda W$ the antisymmetric algebra; $N_i=n_{i,0}+n_{i,1}$ the site occupation, eigenvalues $0,1,2$; $\Pi_{\mathrm{occ}}=\prod_iN_i(2-N_i)$ the projector onto one mode per site.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The fibre is the algebra bundle, not the tangent bundle.</strong> The identification of a fibre with $T_xM\oplus T_xM$ is a choice of frame; the frame is extra data.</p>
+</li>
+<li>
+<p><strong>A sum is not a product.</strong> $W=\bigoplus_iW_i$ has dimension $2N$ and its label selects a summand. $W=\bigotimes_iW_i$ would have dimension $2^{N}$ and its label would select a factor. A particle is somewhere, so the mode space is the sum.</p>
+</li>
+<li>
+<p><strong>The product appears one level up, after the constraint.</strong> $\Lambda W$ has dimension $4^{N}$; its single-occupancy sector is $\bigotimes_i\mathbb{C}^{2}$, dimension $2^{N}$. That sector is the register.</p>
+</li>
+<li>
+<p><strong>Exclusion and the occupancy constraint are different.</strong> Exclusion is the antisymmetry of $\Lambda W$: each <em>mode</em> is $0$ or $1$. It does not limit the <em>site</em>: two fermions in the two different modes of one site give $N_i=2$, which exclusion allows. The projector $N_i(2-N_i)$ is the extra constraint "exactly one mode occupied per site", and it — not exclusion — is what selects the register.</p>
+</li>
+<li>
+<p><strong>The count at a thousand.</strong> $2^{2000}\approx10^{602}$ for the full algebra, $2^{1000}\approx10^{301}$ for the register, $\binom{2000}{1000}\approx10^{600}$ for the fixed-particle-number space. Three questions, three numbers; the proposal asks the second.</p>
+</li>
+<li>
+<p><strong>Curvature adds gluing and no count.</strong> Transition functions are inner automorphisms; the holonomy moves each site's factor by a Möbius map, so it moves the register by the tensor product of $N$ such maps. Which register is <em>called</em> the register changes; how many factors there are does not.</p>
+</li>
+<li>
+<p><strong>The isomorphism is graded.</strong> $\Pi_{\mathrm{occ}}\Lambda W$ and $\bigotimes_i\mathbb{C}^{2}$ are isomorphic as vector spaces, both of dimension $2^{N}$; the operator algebras are not the same. Fermionic creators anticommute, so odd operators at different sites anticommute, and the Jordan–Wigner string is the nonlocal sign that turns the graded product into the plain one.</p>
+</li>
+<li>
+<p><strong>The continuum needs a cutoff.</strong> Local algebras of type $\mathrm{III}_{1}$ have no canonical tensor factorisation; the split property gives only an approximate one. Every multi-qubit count in the corpus is made after a truncation, and the truncation is physical input.</p>
+</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Points supply sites, modes supply factors, and the single-occupancy projector — not exclusion, which acts on modes and not on sites — is what turns one into the other; so a thousand fermions give exactly a thousand qubits, provided the modes are truncated.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The bundle's transition functions in detail, the proof of the sector isomorphism, the graded-product table, the holonomy statement, the three-way comparison at $N=2$, and the discussion of why the site factorisation is not canonical in the continuum.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

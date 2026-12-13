@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain Algebra Is the Multi-Qubit Algebra: $\otimes_{j}\mathbb{B}_{j}\cong M_{2^{N}}(\mathbb{C})$ and the String as the Central Bit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A chain of sites each carrying has algebra, complex dimension and real dimension. The centre of the real form is, a product of copies of: the one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-algebra-is-the-multi-qubit-algebra-math0-and-the-string-as-the-central-bit-simplified"><strong>The Chain Algebra Is the Multi-Qubit Algebra: $\otimes_{j}\mathbb{B}_{j}\cong M_{2^{N}}(\mathbb{C})$ and the String as the Central Bit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chain-algebra-is-the-multi-qubit-algebra.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A chain of $N$ sites each carrying $\mathbb{B}$ has algebra $\mathbb{B}^{\otimes N}\cong M_{2^{N}}(\mathbb{C})$, complex dimension $4^{N}$ and real dimension $8^{N}$. The centre of the real form is $\mathbb{C}^{\,2^{N-1}}$, a product of $2^{N-1}$ copies of $\mathbb{C}$: the one central bit of the two-site case is the first of a family.</p>
+<p><strong>Symbols:</strong> $N$ sites; $i_{S}$ subset products of central scalars with $i_{S}^{2}=(-1)^{|S|}$; $J_{N}=i^{\otimes N}$; $p_{j}=i\vec u_{j}$ the one-site parity; $P=\prod_{j}p_{j}$ the string.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-dimensions">1. The dimensions</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$N$</th>
+<th>$\dim_{\mathbb{C}}$</th>
+<th>$\dim_{\mathbb{R}}$</th>
+<th>$\dim_{\mathbb{R}}Z$</th>
+<th>central idempotents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$4$</td>
+<td>$8$</td>
+<td>$2$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$16$</td>
+<td>$64$</td>
+<td>$4$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$64$</td>
+<td>$512$</td>
+<td>$8$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$256$</td>
+<td>$4096$</td>
+<td>$16$</td>
+<td>$8$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-the-central-bits">2. The central bits</h3>
+<p>The centre is spanned by the $2^{N}$ subset products $i_{S}$; the even ones are involutions and there are $2^{N-1}$ of them. Their atoms $\tfrac12(1\pm i_{S})$ are minimal central idempotents, hence superselection sectors: $N-1$ independent bits, not one. At $N=2$ the idempotents are $\tfrac12(1\pm J)$ with $J=i\otimes i$, splitting $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_{4}\oplus M_{4}$.</p>
+<h3 id="3-the-string-is-not-the-central-bit">3. The string is not the central bit</h3>
+<p>$p_{j}=i\vec u_{j}$ is an involution at each site ($p_{j}^{2}=1$), and $P=\prod_{j}p_{j}$ is an involution for every $N$. At $N=2$,</p>
+<p>$$
+P=(i\vec u_{1})\otimes(i\vec u_{2})=-\vec u_{1}\otimes\vec u_{2},\qquad J_{2}=i\otimes i,
+$$</p>
+<p>different elements with different eigenspaces: $P$ separates even from odd mode number, $J_{2}$ separates the two matrix-algebra summands. They agree on the <em>sign</em>, not on the element.</p>
+<h3 id="4-what-the-chain-adds-and-does-not-add">4. What the chain adds and does not add</h3>
+<p>The chain adds the ordered cut: $N-1$ cuts, each a bipartition, which is the discrete area law — one bit per cut, $S_A\le\lvert\partial A\rvert\log2$. It does not add the single-occupancy constraint: the qubit register is a sector of the exterior algebra, not the whole mode space, and the projector that selects it, $\prod_iN_i(2-N_i)$, is separate from exclusion, which acts on modes.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>No Jordan–Wigner construction, no derivation of the split, no Hamiltonian. It also does not identify the central bit with the string, and says why the identification fails.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fibres Are Not the Qubits: Why a Bundle of Algebras Carries No Multi-Qubit Register — Biquaternion Universe</title>
+  <meta name="description" content="What this article is. A boundary. The Algebra Bundle over a Curved Base constructs and states what it does not give: no metric, no frame, no connection.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fibres-are-not-the-qubits-why-a-bundle-of-algebras-carries-no-multi-qubit-register"><strong>The Fibres Are Not the Qubits: Why a Bundle of Algebras Carries No Multi-Qubit Register</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fibres-are-not-the-multi-qubit-register_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>What this article is.</strong> A boundary. <em>The Algebra Bundle over a Curved Base</em> constructs $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ and states what it does not give: no metric, no frame, no connection. There is a fourth thing it does not give, and it is the one a reader supplies without noticing: <strong>a register</strong>. The fibre at $x$ is $\mathbb{B}$, and $\mathbb{B}\cong\mathsf M_2(\mathbb{C})$ is the algebra of one qubit, so the sentence "a field of qubits" writes itself. It is not the bundle. It is a section of a different bundle, and the difference is a count, not a taste.</p>
+<p><strong>The claim, in three parts.</strong></p>
+<ol>
+<li><strong>The register is not the algebra.</strong> On one fibre, the algebras are all the same and the registers are not: a register is a complete family of $d$ idempotents, and the families of one fibre form a manifold of real dimension $d^{2}-d$ — two at $d=2$, the Bloch sphere. The bundle carries the algebra; a register is a <em>choice</em> of family inside the fibre.</li>
+<li><strong>Transport moves the choice.</strong> The connection of <em>The Connection Is a Derivation</em> moves a register around a loop by the holonomy, and the holonomy acts on registers through Möbius transformations. A register that comes back to itself has been fixed by the holonomy; the phase it carries when it does is the geometric phase of <em>The Berry Phase and Geometric Phases</em>. The two articles are statements about the same object seen from two sides.</li>
+<li><strong>A global register is a reduction of the structure group.</strong> A field of registers is a section of the bundle of registers, and sections of an associated bundle $P\times_{G}(G/H)$ are exactly reductions of $P$ to $H$. So "the universe has a qubit at each point" is not a property of $\mathcal{B}$; it is the existence of a reduction of the frame bundle, and the corpus does not assert it.</li>
+</ol>
+<p><strong>What is used and what is new.</strong> The bundle, the connection and the geometric phase are the corpus's. The register reading of a Peirce family is <em>The Register Is a Peirce Family</em>. New here: the count $d^{2}-d$, the coincidence at $d=2$ and its failure at $d=4$, the identification of the stabiliser of a register with a Borel subgroup, and the sentence that a global register is a field of null flags.</p>
+<p><strong>The strongest objection, stated first.</strong> This is differential geometry, not the framework, and every statement is available in any treatment of spinor bundles. True, and the article claims nothing else. Its content is negative and it is worth writing down because the corpus uses it: an article that says "the fibre is one qubit" is correct, and an article that concludes "so the bundle is many qubits" is wrong by a dimension count.</p>
+<p><strong>The order.</strong> <em>The Fibre and Its Registers</em> fixes the count. <em>What the Bundle Actually Carries</em> names the bundle of registers and its structure group. <em>Transport Around a Loop</em> derives the holonomy criterion. <em>The Count That Separates the Two Objects</em> compares registers with states. <em>A Field of Qubits Is a Field of Null Flags</em> identifies the stabiliser. <em>What This Changes</em> draws the consequence for the many-qubit programme.</p>
+<h2 id="the-fibre-and-its-registers">The Fibre and Its Registers</h2>
+<p><strong>The objects, and their dimensions.</strong> Let $d=2^{n}$, so that one fibre is $\mathbb{B}^{\otimes n}\cong\mathsf M_d(\mathbb{C})$ when $n$ qubits sit over one point. A <strong>register</strong> is a complete family $\{P_1,\dots,P_d\}$ of rank-one idempotents with $\sum_k P_k=e_t$ and $P_kP_l=\delta_{kl}P_k$, as in <em>The Register Is a Peirce Family</em>. The unitary group acts transitively on the family, and the stabiliser of one is the torus $\mathrm U(1)^{d}$ of phases, so</p>
+<p>$$
+\mathcal{R}_d \;=\; \mathrm U(d)/\mathrm U(1)^{d},
+\qquad
+\dim_{\mathbb R}\mathcal R_d \;=\; d^{2}-d .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align: right;">$n$</th>
+<th style="text-align: right;">$d=2^{n}$</th>
+<th style="text-align: right;">$\dim_{\mathbb R}$ of the registers</th>
+<th style="text-align: right;">$\dim_{\mathbb R}$ of the states</th>
+<th style="text-align: right;">$\dim_{\mathbb R}$ of the algebra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">32</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">128</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading of the table.</strong> The registers of one qubit are a two-sphere: the Bloch sphere. This is the only case in which the register and a <em>pure state</em> have the same dimension, and it is the reason the identification "the family is the state" survives in the one-qubit literature — at $d=2$ the orthogonal complement of a line is another line, so a pure state determines its family and nothing is left over. At $d=4$ the register has twelve parameters and the pure states have six: <strong>two different objects, and the second is a quotient of the first only after a choice of frame.</strong></p>
+<p><strong>What the fibre therefore is.</strong> The fibre is an algebra. An algebra is not a register, exactly as a Hilbert space is not a basis. The bundle of algebras is the object that glues the algebra; the register is the object that a basis supplies, and a bundle of bases is a frame bundle.</p>
+<h2 id="what-the-bundle-actually-carries">What the Bundle Actually Carries</h2>
+<p><strong>The associated bundle of registers.</strong> The frame bundle $P$ has structure group $\mathrm{SO}^{+}(1,3)$, which acts on $\mathbb{B}$ by $Q\mapsto\Lambda Q\Lambda^{-1}$. The same action on the register manifold goes through $\mathrm{PSL}(2,\mathbb{C})\cong\mathrm{SO}^{+}(1,3)$ and is the Möbius action on $\mathbb{CP}^{1}=\mathcal R_2$: a register is a point of the sphere, and a frame transformation moves it by a fractional linear map. So the bundle of registers over $M$ is</p>
+<p>$$
+\mathcal{R} \;=\; P\times_{\mathrm{SO}^{+}(1,3)}\mathcal R_2 ,
+$$</p>
+<p>whose fibre is a two-sphere and whose total space is five-dimensional over a four-dimensional base.</p>
+<p><strong>Two bundles, one gluing.</strong> $\mathcal{B}$ and $\mathcal{R}$ are associated to the same $P$ by the same group and differ only in the fibre: a vector space of dimension eight on one side, a two-sphere on the other. Both are legitimately "the algebra over $M$", and only the first is a vector bundle. The second is a fibre bundle with a nonlinear fibre, and that is why its sections are not fields in the vector-bundle sense.</p>
+<p><strong>The count of the bundle's sections.</strong> For a fibre bundle with fibre $G/H$ associated to a principal $G$-bundle, the sections are in bijection with the reductions of structure group to $H$. This is the only fact the article needs, and it is a theorem:</p>
+<p>$$
+\Gamma\bigl(P\times_G (G/H)\bigr) \;\longleftrightarrow\; \bigl\{\text{reductions of } P \text{ to } H\bigr\} .
+$$</p>
+<p>Applied here with $G=\mathrm{SO}^{+}(1,3)$ and $H$ the stabiliser of a register, it converts the question "is there a qubit at every point?" into "does the frame bundle reduce to $H$?", which is a question with an answer and not a convention.</p>
+<h2 id="transport-around-a-loop">Transport Around a Loop</h2>
+<p><strong>What a connection does to a register.</strong> A register is a family of idempotents; the connection differentiates elements of the algebra, and the derivative of an idempotent is not an idempotent. Transport is therefore defined by parallel transport of the <em>family</em>: the family at $\gamma(1)$ is the holonomy image of the family at $\gamma(0)$,</p>
+<p>$$
+\{P_k(1)\} \;=\; \bigl\{\,U_\gamma P_k(0) U_\gamma^{-1}\,\bigr\},
+\qquad
+U_\gamma=\mathcal P\exp\!\Bigl(-\oint_\gamma A\Bigr)\in\mathrm{SL}(2,\mathbb{C}) .
+$$</p>
+<p><strong>The criterion.</strong> The register returns to itself after the loop iff $U_\gamma$ normalises every $P_k(0)$, that is, iff the image of $U_\gamma$ in $\mathrm{PSL}(2,\mathbb{C})$ lies in the stabiliser of the family. When it does, the family is unchanged and the individual idempotents may each acquire a phase; that phase is the geometric phase.</p>
+<p><strong>The two familiar cases.</strong> If the loop is contractible and the connection is flat, $U_\gamma$ is in the centre and every register returns. If the loop encloses a region of curvature, $U_\gamma$ is a general Möbius transformation and a generic register is <em>carried to a different register</em> — which is not a defect of the construction but the statement that a register is a choice and not a canonical object. Between the two extremes sits the abelian case computed in <em>The Berry Phase and Geometric Phases</em>: there the holonomy is a rotation about the axis the register singles out, the family returns, and the phase is the solid angle.</p>
+<p><strong>What this says about "a qubit at each point".</strong> A field of registers must be a field of <em>fixed points</em> of the holonomy along every loop, which is possible only if the connection is reducible to the stabiliser. A generic curved geometry admits no such field.</p>
+<h2 id="the-count-that-separates-the-two-objects">The Count That Separates the Two Objects</h2>
+<p><strong>The one-qubit coincidence.</strong> At $d=2$, $\dim\mathcal R_2=2=\dim\mathbb{CP}^{1}$, and the map "state $\mapsto$ its family" is a bijection: the second idempotent is $e_t-P_1$. So for one qubit over one point, "the register" and "the pure state" are two names for one thing, and the phrase "the fibre is a qubit" is harmless.</p>
+<p><strong>The many-qubit failure.</strong> At $d=4$ the register has twelve parameters and the pure states six, and at $d=2^{n}$ the two counts are $d(d-1)=2^{n}(2^{n}-1)$ and $2^{n+1}-2$. The ratio grows like $2^{n-1}$. So "the fibre is $n$ qubits" is a statement about the algebra and not about a register: the algebra has $n$ qubits' worth of <em>structure</em>, and a register is one of many choices of how to read it.</p>
+<p><strong>Why the count matters for the corpus.</strong> Every statement in the multi-qubit articles is a statement inside a chosen family — the index is a factor, the value is a basis vector, the spinor is a column. Each is true <em>after</em> the family is chosen, and none identifies the family with the algebra. The count makes the difference quantitative: at $d=2$ the choice costs nothing, and at $d=4$ it costs six parameters.</p>
+<h2 id="a-field-of-qubits-is-a-field-of-null-flags">A Field of Qubits Is a Field of Null Flags</h2>
+<p><strong>The stabiliser, named.</strong> A register of $\mathbb{B}$ is an ordered pair of orthogonal lines in $S=\mathbb{C}^{2}$. The stabiliser of such a pair in $\mathrm{PSL}(2,\mathbb{C})$ is the group of upper-triangular matrices: it preserves the first line and the flag it spans. Upper-triangular is the <strong>Borel subgroup</strong>, and the Borel subgroup of $\mathrm{PSL}(2,\mathbb{C})$ is the stabiliser of a <strong>null flag</strong> — a null direction together with a half-plane inside its orthogonal complement.</p>
+<p><strong>The translation.</strong> By the section–reduction theorem, a global register exists iff the frame bundle reduces to the Borel, that is, iff $M$ carries a smooth field of null flags. The two objects are not analogous; they are the same object in two languages.</p>
+<p><strong>What the corpus does not supply.</strong> $\mathcal{B}$ is built from $P$ by the automorphism action; a reduction of $P$ to the Borel is extra data, and no article in the corpus produces one. So the honest sentence is: the bundle gives the algebra at every point, and a field of qubits would require a field of null flags, which is a further choice the construction neither makes nor forbids.</p>
+<p><strong>What would settle it.</strong> A reduction to the Borel is measured by a class in $H^{1}(M;\mathrm{SO}^{+}(1,3)/B)$; for a Lorentzian four-manifold the existence question is decided by the vanishing of a characteristic class of the frame bundle, and the value of that class in the corpus's geometry is not computed here. The article states the reduction and stops.</p>
+<h2 id="what-this-changes-for-the-many-qubit-programme">What This Changes for the Many-Qubit Programme</h2>
+<p><strong>Three consequences, each a sentence.</strong></p>
+<ol>
+<li><strong>The register reading is fibrewise.</strong> <em>The Register Is a Peirce Family</em> is a statement about one algebra, and it stays true after the bundle is formed, because the product survives the gluing. What does not survive is a <em>choice</em> of family: the bundle carries no preferred one.</li>
+<li><strong>Composition over a curved base needs sections, not just fibres.</strong> $n$ qubits at a point are $M_{2^{n}}(\mathbb{C})$; a field of $n$ registers is $n$ sections of $\mathcal R$, and their mutual commutation is automatic only in a trivialisation, where the sections are constant. This is the geometric content of "the tensor power is canonical".</li>
+<li><strong>The flat case is the one the corpus computes.</strong> Every many-qubit statement in the corpus is made over a point or over a flat base, where the register can be chosen once and held fixed. That is not a limitation of the algebra; it is the condition under which a register exists.</li>
+</ol>
+<h2 id="limits">Limits</h2>
+<p>The article does not compute the characteristic class, does not assert that a reduction exists for any particular metric, and does not touch the one-sided fields. It also does not claim that a curved base obstructs <em>entanglement</em>: the algebra bundle is enough for states, channels and partial traces at each point, and the reduction is needed only for a <em>labelled</em> register. A reader who wants only "the algebra is there" needs nothing from this article beyond its first section.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$</td>
+<td>the algebra bundle over the base $M$</td>
+</tr>
+<tr>
+<td>$d=2^{n}$</td>
+<td>degree of the fibre algebra, $n$ qubits' worth</td>
+</tr>
+<tr>
+<td>$\mathcal{R}_d=\mathrm U(d)/\mathrm U(1)^{d}$</td>
+<td>the registers of one fibre, real dimension $d^{2}-d$</td>
+</tr>
+<tr>
+<td>$\mathcal{R}=P\times_{\mathrm{SO}^{+}(1,3)}\mathcal R_2$</td>
+<td>the bundle of registers, fibre a two-sphere</td>
+</tr>
+<tr>
+<td>$U_\gamma$</td>
+<td>the holonomy of a loop, in $\mathrm{SL}(2,\mathbb{C})$</td>
+</tr>
+<tr>
+<td>$B$</td>
+<td>the Borel subgroup, the stabiliser of a register</td>
+</tr>
+<tr>
+<td>null flag</td>
+<td>a null direction with a half-plane in its orthogonal complement</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-algebra-bundle-over-a-curved-base.html">The Algebra Bundle over a Curved Base</a>. The construction this article bounds.</li>
+<li><a href="the-connection-is-a-derivation.html">The Connection Is a Derivation</a>. The connection whose holonomy transports a register.</li>
+<li><a href="the-berry-phase-and-geometric-phases-in-biquaternionic-form.html">The Berry Phase and Geometric Phases in Biquaternionic Form</a>. The abelian case of the holonomy criterion.</li>
+<li><a href="../articles_maths/the-register-is-a-peirce-family.html">The Register Is a Peirce Family</a>. The fibrewise statement, and the count of families.</li>
+<li><a href="../articles_maths/the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>. Why $n$ qubits at a point are $M_{2^{n}}(\mathbb{C})$.</li>
+<li><a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>. The many-qubit statements made over a point.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

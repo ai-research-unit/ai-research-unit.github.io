@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A declared spatial direction and a null ray are one datum read in two sectors. The declared axis fixes two idempotents; multiplied by they are the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names-simplified"><strong>The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A declared spatial direction and a null ray are one datum read in two sectors. The declared axis $\vec u_{\mathrm r}$ fixes two idempotents; multiplied by $i$ they are the two future null rays along that axis, with four-vectors $\tfrac12(1,\mp\vec u_{\mathrm r})$. A null leg of a null field is a positive multiple of one of them, so "which ray" is a discrete choice — the choice of idempotent — and not a sign convention. A congruence is the same declaration made at every point, a map into the sphere.</p>
+<p><strong>Symbols:</strong> $\vec u_{\mathrm r}$ the declared real unit pure element with $\vec u_{\mathrm r}^{2}=-1$; $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ its ordered completion; $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ the two projectors; $\zeta=(1,G)$ the spinor with stereographic coordinate $G$; $\vec n$ its Bloch vector.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-datum-two-idempotents">1. One datum, two idempotents</h3>
+<p>$\vec u_{\mathrm r}$ is Hermitian and pure: it is an observable, and its square is $-1$. It fixes $\tilde\Pi_{\mathrm{id},\pm}$, which are Hermitian, idempotent, orthogonal, sum to the identity, and have vanishing norm — a projector onto a null direction is a zero divisor.</p>
+<h3 id="2-multiplying-by-math13-moves-to-the-material-sector">2. Multiplying by $i$ moves to the material sector</h3>
+<p>$i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(ie_t\mp\vec u_{\mathrm r})$ is anti-Hermitian, and with $Q_t=i q'_t$ its material four-vector is $\tfrac12(1,\mp\vec u_{\mathrm r})$: null, future, the two rays of the axis. So the declared direction names a plane of projectors in one sector and the two light rays in the other, and the passage is multiplication by $i$.</p>
+<h3 id="3-the-frame-legs-are-the-rays">3. The frame legs are the rays</h3>
+<p>The orthonormal frame adapted to the axis has legs $\vec u_t\pm\vec u_{\mathrm r}$, with four-vectors $(1,\pm\vec u_{\mathrm r})$. These are the same two rays: $\vec u_t+\vec u_{\mathrm r}\leftrightarrow2i\tilde\Pi_{\mathrm{id},-}$ and $\vec u_t-\vec u_{\mathrm r}\leftrightarrow2i\tilde\Pi_{\mathrm{id},+}$. The equality is an equality of four-vectors, not of elements: a frame leg is a basis letter, an idempotent is a projector.</p>
+<h3 id="4-inward-and-outward-are-the-two-projectors">4. Inward and outward are the two projectors</h3>
+<p>A null direction is a ray, not a line. The future ray along the axis and the future ray against it are $\tilde\Pi_{\mathrm{id},-}$ and $\tilde\Pi_{\mathrm{id},+}$. When an article says "outward" or "inward" it is naming one of the two, and the whole ambiguity of the null-field example is that choice, not a convention about signs.</p>
+<h3 id="5-a-congruence-is-a-direction-field">5. A congruence is a direction field</h3>
+<p>The conditional sections declare one axis, once. A congruence declares one at every point: a map $\vec u_{\mathrm r}:\text{domain}\to S^{2}$. Geodesy is the transport equation $\partial\vec n/\partial r'_t+(\vec n\cdot\vec\nabla_\Phi)\vec n=0$, and shear-freeness is the conformal distortion of the transverse metric. Both are conditions on one map, which is why the conditional sections and the null-field articles talk about the same object.</p>
+<h3 id="6-chart-spinor-bloch-vector">6. Chart, spinor, Bloch vector</h3>
+<p>$G=\tan(\theta/2)e^{i\theta_{\mathrm{azm}}}$, $\zeta=(1,G)$, and $\vec n=(G+\bar G,-i(G-\bar G),1-\lvert G\rvert^{2})/(1+\lvert G\rvert^{2})$ returns $\vec u_r$. The declared axis, the Bloch vector of the spinor and the principal null direction are one direction in three languages.</p>
+<h3 id="7-the-chart-caveat">7. The chart caveat</h3>
+<p>The second chart $G'=1/G$ returns $(x,-y,-z)/r$, a half-turn about the $x$-axis, <strong>not</strong> $-\vec u_r$. The antipodal direction is $G\mapsto-1/\bar G$. A formula moved between charts without the substitution reverses the wrong components, and the error is invisible in the modulus. The two charts and the substitution are the subject of <a href="the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move_simplified.html">the string is the chart</a>.</p>
+<h2 id="the-accounting">The Accounting</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+<th>Where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm}$ are idempotent and null</td>
+<td>Derived</td>
+<td>$\vec u_{\mathrm r}^{2}=-1$</td>
+</tr>
+<tr>
+<td>$i\tilde\Pi_{\mathrm{id},\pm}$ has four-vector $\tfrac12(1,\mp\vec u_{\mathrm r})$</td>
+<td>Derived</td>
+<td>$Q_t=i q'_t$</td>
+</tr>
+<tr>
+<td>The frame legs are the two rays</td>
+<td>Derived</td>
+<td>comparison of four-vectors</td>
+</tr>
+<tr>
+<td>A congruence is a direction field</td>
+<td>Definition</td>
+<td>the map into $S^{2}$</td>
+</tr>
+<tr>
+<td>The second chart is a half-turn</td>
+<td>Checked</td>
+<td>the formula at $G'=1/G$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-last-line">The Last Line</h2>
+<p>The corpus has been carrying one datum in two languages and a sign without a reason. The datum is the declared direction; the two languages are its projectors and its rays; the sign is the choice of projector.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

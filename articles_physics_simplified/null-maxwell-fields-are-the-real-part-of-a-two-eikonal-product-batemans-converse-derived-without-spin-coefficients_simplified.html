@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Null Maxwell Fields Are the Real Part of a Two-Eikonal Product: Bateman&#x27;s Converse Derived Without Spin Coefficients (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every real null solution of the source-free Maxwell equations is the real part of, and the three eikonal conditions are consequences of the field…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="null-maxwell-fields-are-the-real-part-of-a-two-eikonal-product-batemans-converse-derived-without-spin-coefficients-simplified"><strong>Null Maxwell Fields Are the Real Part of a Two-Eikonal Product: Bateman's Converse Derived Without Spin Coefficients (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/null-maxwell-fields-are-the-real-part-of-a-two-eikonal-product-batemans-converse-derived-without-spin-coefficients.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Every real null solution of the source-free Maxwell equations is the real part of $d\alpha\wedge d\beta$, and the three eikonal conditions are consequences of the field equations rather than hypotheses on a chosen pair. The proof is one application of Frobenius's theorem to the annihilator of the field; it uses no spin coefficients and no Newman–Penrose equations. A real null field also has a normal form of its own, $F=f\,du\wedge dv$ with real closed legs, one null and one spacelike; exactly one leg can be real, and it is real exactly when the principal direction has zero twist.</p>
+<p><strong>Symbols:</strong> $C$, $F$ the complex and real null two-forms, $F=\mathrm{Re}\,C$; $G=F+i\star F$ the duality-pure complexification, $\star G=-iG$; $\alpha,\beta$ Bateman's two eikonals; $u,v$ the real closed legs; $f(\alpha,\beta)$ the profile; $\theta,\psi$ the two legs of a simple form; $\ker C$ the two-dimensional annihilator; $k,s$ the null and spacelike legs of the real field; $I_1=\vec E^2-\vec B^2$, $I_2=\vec E\cdot\vec B$; $\vec N=\vec E+i\vec B$; $\star(\vec E,\vec B)=(\vec B,-\vec E)$, $\star^2=-1$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-nullness-makes-the-complexification-simple">1. Nullness makes the complexification simple</h3>
+<p>For a real form, $F\wedge F$ is proportional to $I_2$ and $F\wedge\star F$ to $I_1$, so a real null field is simple (rank two). For the complexification, $\vec E_G=\vec E+i\vec B$ and $\vec B_G=-i(\vec E+i\vec B)$, so $\star G=-iG$ identically and $\vec N_G=2\vec N$; hence $G\cdot G=2(I_1+2iI_2)$ and $G$ is null exactly when $F$ is. For a duality-pure form, $C\wedge C$ is proportional to $C\cdot\star C=\pm i\,C\cdot C$, so duality-purity plus nullness gives simplicity in one condition: the two legs of $G$ are null and orthogonal.</p>
+<h3 id="2-the-annihilator-is-two-dimensional-and-totally-null">2. The annihilator is two-dimensional and totally null</h3>
+<p>For $C=\theta\wedge\psi$ the annihilator is spanned by the two raised legs, and the image is spanned by the legs. For the complex form the plane is totally null: every vector in it is null and any two are orthogonal, so which leg is principal is a choice of basis. For the real field the plane is only degenerate, one null direction and one spacelike, because for a null $k$ the quotient $k^\perp/\mathbb{R}k$ is positive definite; two real orthogonal null vectors are proportional, so a real totally null plane does not exist in this signature.</p>
+<h3 id="3-closure-makes-the-legs-gradients">3. Closure makes the legs gradients</h3>
+<p>If $dC=0$ then $\ker C$ is integrable: for sections $X,Y$, Cartan's identity gives $i_{[X,Y]}C=L_Xi_YC-i_YL_XC=0$. Frobenius gives coordinates with $\ker C=\mathrm{span}\{\partial_p,\partial_q\}$, so $C=f\,du\wedge dv$, and $dC=0$ forces $f=f(u,v)$. In the complex case $du$, $dv$ span a totally null plane, so they are null and orthogonal automatically; then $\alpha=\int f\,du$, $\beta=v$ satisfy the three conditions and $C=d\alpha\wedge d\beta$ after absorbing $f$.</p>
+<h3 id="4-the-three-conditions-are-the-field-equations">4. The three conditions are the field equations</h3>
+<p>Since $d(d\alpha\wedge d\beta)=0$ always, for a null field the Bateman representation is equivalent to $dC=0$. It is not an ansatz with three equations to solve; every null solution has a pair, and the pair is the field's own two-plane. The pair is unique up to $\mathrm{GL}(2,\mathbb{C})$ on that plane, the determinant going into the profile, and the profile $f(\alpha,\beta)$ is absorbed by $\alpha\mapsto\int f\,d\alpha$.</p>
+<h3 id="5-the-real-normal-form-and-why-one-leg-must-be-complex">5. The real normal form, and why one leg must be complex</h3>
+<p>The real field's two closed legs span only a degenerate plane, so neither need be null. Two real null legs would be proportional, hence $F=0$; so at most one leg is real. A real null leg exists exactly when $k^\flat$ is proportional to a closed form, which for null $k$ is $k\wedge dk=0$, zero twist. The worked static example is the twist-free case, with $d\beta=dr'_t+dr$ real; a twisting principal direction has no real leg and both eikonals complex.</p>
+<h3 id="6-what-the-checks-show">6. What the checks show</h3>
+<p>The plane wave and the profile family are exact. On the worked example the invariants and $C\wedge C$ vanish to $10^{-15}$ and $\star C=+iC$. The Frobenius step, computed from the components by singular-value decomposition, closes to $3.4\times10^{-11}$ for the null Maxwell field and fails at $0.19$–$0.61$ for a field that is null pointwise but does not solve Maxwell: nullness alone gives simplicity, closure gives the normal form. The complex kernel's Gram matrix vanishes to $1.4\times10^{-15}$; the real kernel's has eigenvalues below $7\times10^{-16}$ and at $1.00$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim a new theorem of differential geometry: a simple closed $p$-form is locally a product of $p$ closed one-forms, and this is the case $p=2$.</li>
+<li>It does not globalise the result: Frobenius is local, and the twisting families have no such chart.</li>
+<li>It does not re-derive the Mariot–Robinson theorem, which is independent: geodesy and shear-freeness of the real direction is a statement about optical scalars, the normal form a statement about eikonals.</li>
+<li>It does not exhibit a twisting null solution, so the "no real leg" branch is stated as a criterion and not as an example.</li>
+<li>It says nothing about the profile's dynamics, the singular locus, or non-null fields.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A null real field's complexification $F+i\star F$ is duality-pure and null, hence simple, with two null orthogonal legs.</li>
+<li>Its annihilator is a two-dimensional totally null plane, and $dC=0$ makes that plane integrable by one Cartan identity, so Frobenius gives coordinates in which $C=f(u,v)\,du\wedge dv$ with $du$, $dv$ null and orthogonal.</li>
+<li>Setting $\alpha=\int f\,du$ and $\beta=v$ produces Bateman's pair, so the three eikonal conditions are consequences of the field equations, not hypotheses on them.</li>
+<li>The real field's own normal form has two real closed legs spanning a degenerate plane, and at most one of them is null because two real orthogonal null vectors are proportional.</li>
+<li>A real leg exists exactly when the principal direction is twist-free, which is the case of the worked static example; a twisting direction forces both eikonals complex.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A null Maxwell field is the real part of a two-eikonal product because its duality-pure complexification is a simple closed form whose totally null annihilator is integrable, and the three eikonal conditions are what that normal form says rather than what it assumes.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full statements with their regularity hypotheses, the proof of the lemma in the general form used, the discussion of uniqueness and of the corpus's two profile freedoms as coordinate slices of $\mathrm{GL}(2,\mathbb{C})$, the numbers of the checks in full, the notation table and the further reading.</li>
+<li>The argument that the complex two-plane is the one the companion article's "null two-plane" phrasing must be read as naming.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the four algebraic steps (invariants, complexification, annihilator, Frobenius); the equivalence of the representation with the Maxwell equations; the real normal form and the twist criterion; the impossibility of two real null legs; and the separation of nullness from closure in the numerical check.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

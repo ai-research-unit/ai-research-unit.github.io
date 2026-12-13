@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain Algebra Is the Multi-Qubit Algebra: $\otimes_{j}\mathbb{B}_{j}\cong M_{2^{N}}(\mathbb{C})$ and the String as the Central Bit — Biquaternion Universe</title>
+  <meta name="description" content="A chain of sites, each carrying one copy of, has the algebra, and the centre of its real form is a product of copies of. The first statement is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-algebra-is-the-multi-qubit-algebra-math0-and-the-string-as-the-central-bit"><strong>The Chain Algebra Is the Multi-Qubit Algebra: $\otimes_{j}\mathbb{B}_{j}\cong M_{2^{N}}(\mathbb{C})$ and the String as the Central Bit</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-chain-algebra-is-the-multi-qubit-algebra_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>A chain of $N$ sites, each carrying one copy of $\mathbb{B}$, has the algebra $\mathbb{B}^{\otimes N}\cong M_{2^{N}}(\mathbb{C})$, and the centre of its real form is a product of $2^{N-1}$ copies of $\mathbb{C}$.</strong> The first statement is the multi-qubit box with the chain's index; the second is the exact content of the "central bit", and it says that the one bit of the two-site case is the first of a family, not the whole family.</p>
+<p>The article states the two algebras with their dimensions, computes the centre and its idempotents, and separates two objects that the literature identifies too quickly: the central involution $J_{N}=i^{\otimes N}$ and the parity string $P=\prod_{j}(i\vec u_{j})$. They carry the same sign and they are not the same element. The distinction is the reason this article exists.</p>
+<h2 id="the-chain-algebra">The Chain Algebra</h2>
+<p><strong>The complex algebra.</strong> $N$ sites, each with $\mathbb{B}_{j}\cong M_{2}(\mathbb{C})$. The tensor product over $\mathbb{C}$ is</p>
+<p>$$
+\mathbb{B}_{1}\otimes_{\mathbb{C}}\cdots\otimes_{\mathbb{C}}\mathbb{B}_{N}\cong M_{2^{N}}(\mathbb{C}),
+$$</p>
+<p>of complex dimension $4^{N}$. The proof is the matrix tensor-product rule applied $N-1$ times, as in <a href="../articles_maths/the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>.</p>
+<p><strong>The real algebra.</strong> The tensor product over $\mathbb{R}$ has real dimension $8^{N}$ and complexifies to the algebra above:</p>
+<p>$$
+\Bigl(\bigotimes_{j=1}^{N}{}_{\mathbb{R}}\,\mathbb{B}_{j}\Bigr)\otimes_{\mathbb{R}}\mathbb{C}\;\cong\;M_{2^{N}}(\mathbb{C})\otimes_{\mathbb{R}}\mathbb{C}\;\cong\;M_{2^{N}}(\mathbb{C})\oplus M_{2^{N}}(\mathbb{C}).
+$$</p>
+<p>The complexification is a sum of two copies because the real algebra is not central over $\mathbb{R}$: its centre is larger than $\mathbb{R}$, and that is the subject of the next section.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$N$</th>
+<th>complex dimension $4^{N}$</th>
+<th>real dimension $8^{N}$</th>
+<th>site parities</th>
+<th>$\dim_{\mathbb{R}}$ centre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$4$</td>
+<td>$8$</td>
+<td>$1$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$16$</td>
+<td>$64$</td>
+<td>$2$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$64$</td>
+<td>$512$</td>
+<td>$3$</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$256$</td>
+<td>$4096$</td>
+<td>$4$</td>
+<td>$16$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-centre-and-the-central-bits">The Centre and the Central Bits</h2>
+<p><strong>The centre.</strong> The centre of a tensor product of algebras is the tensor product of the centres, and the centre of $\mathbb{B}$ over $\mathbb{R}$ is $\mathbb{C}e_{t}$, of real dimension two. Hence</p>
+<p>$$
+Z\Bigl(\bigotimes_{j}{}_{\mathbb{R}}\mathbb{B}_{j}\Bigr)=\bigotimes_{j}{}_{\mathbb{R}}\mathbb{C}\;\cong\;\mathbb{C}^{\,2^{N-1}},
+$$</p>
+<p>a product of $2^{N-1}$ copies of $\mathbb{C}$. The dimension over $\mathbb{R}$ is $2^{N}$, and the number of minimal central idempotents is $2^{N-1}$.</p>
+<p><strong>The idempotents.</strong> The centre is spanned by the subset products</p>
+<p>$$
+i_{S}=\prod_{j\in S}i_{j},\qquad S\subseteq\{1,\dots,N\},
+$$</p>
+<p>with $i_{j}$ the central $i$ at site $j$. Each satisfies $i_{S}^{2}=(-1)^{|S|}$, so the elements with $|S|$ even are involutions; there are $2^{N-1}$ of them, and with the identity they form a Boolean algebra of $2^{N}$ elements whose atoms are the $2^{N-1}$ minimal central idempotents $\tfrac12(1\pm i_{S})$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$N$</th>
+<th>$\dim_{\mathbb{R}}Z$</th>
+<th>minimal central idempotents</th>
+<th>central bits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$2$</td>
+<td>$1$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$4$</td>
+<td>$2$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$8$</td>
+<td>$4$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$16$</td>
+<td>$8$</td>
+<td>$3$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading.</strong> A central idempotent splits the algebra into a direct sum of two-sided ideals, and a two-sided ideal is a superselection sector. The centre of the chain algebra therefore supplies $N-1$ independent bits of superselection data, not one. At $N=2$ that is the single bit of <a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>; at $N$ sites it is a register of its own, and it is not the qubit register. One bit per pair of sites, structurally, is the count.</p>
+<p><strong>The distinguished element.</strong> At $N=2$ the two minimal central idempotents are $\tfrac12(1\pm J)$ with $J=i\otimes i$, and they split $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_{4}(\mathbb{C})\oplus M_{4}(\mathbb{C})$ into its two summands. This is the central involution of <a href="../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html">The Tensor Product of Two Biquaternion Algebras</a>, and it is the object the corpus calls the central bit.</p>
+<h2 id="the-parity-string">The Parity String</h2>
+<p><strong>The one-site parity.</strong> At a site with a declared unit imaginary quaternion $\vec u_{j}$, the element</p>
+<p>$$
+p_{j}=i\vec u_{j}
+$$</p>
+<p>is a Hermitian involution: $p_{j}^{2}=i^{2}\vec u_{j}^{2}=(-1)(-1)=1$. It commutes with the even products at the site and anticommutes with the two odd generators orthogonal to $\vec u_{j}$. It is the grading operator of the two-mode Clifford algebra at that site.</p>
+<p><strong>The string.</strong> The product</p>
+<p>$$
+P=\prod_{j=1}^{N}p_{j}=i^{N}\prod_{j=1}^{N}\vec u_{j}
+$$</p>
+<p>is again an involution, $P^{2}=1$, whatever $N$ is. For $N$ even it lies in the real quaternion part of the algebra times a sign; for $N$ odd it lies in $i$ times that part. It implements the $\mathbb{Z}_{2}$ grading of the mode algebra: it commutes with every even product of the mode generators and anticommutes with every odd one.</p>
+<p><strong>The correction, stated plainly.</strong> $P$ and $J_{N}=i^{\otimes N}$ are not the same element. At $N=2$,</p>
+<p>$$
+P=(i\vec u_{1})\otimes(i\vec u_{2})=-\vec u_{1}\otimes\vec u_{2},\qquad J_{2}=i\otimes i,
+$$</p>
+<p>and the two differ by the real unit $\vec u_{1}\otimes\vec u_{2}$ up to sign. They also have different eigenspaces: $P$ separates even from odd mode number, and $J_{2}$ separates the two matrix-algebra summands. What they share is the <em>sign structure</em>: each is the nontrivial involution of a distinguished $\mathbb{Z}_{2}$, and each is the unique such element in its own construction. <strong>The identity sometimes written between the central bit and the string is a statement about the label, not about the element.</strong></p>
+<p><strong>Why the label is the same.</strong> Both involutions are the image of the same abstract $\mathbb{Z}_{2}$: the grading of the mode algebra and the grading of the tensor product are both the sign of the number of "material" factors. The corpus derives the sign twice, once in the algebra of the tensor product and once in the Jordan–Wigner construction, and the two derivations agree on the sign and disagree on the representative.</p>
+<h2 id="the-chain-as-a-register">The Chain as a Register</h2>
+<p><strong>The identification.</strong> The chain algebra is the multi-qubit algebra with the site index as the tensor index: one site, one factor, one subsystem. The identification is exact, and it is used in three places in the corpus: the ladder operators of <a href="the-jordan-wigner-transformation-in-biquaternionic-form.html">The Jordan–Wigner Transformation in Biquaternionic Form</a>, the reduction by partial trace over a block of modes in <a href="coarse-graining-and-the-biquaternion-entropy-functional.html">Coarse Graining and the Biquaternion Entropy Functional</a>, and the gate action on $\mathbb{B}^{\otimes n}$ in <a href="quantum-gates-and-circuits-in-biquaternionic-form.html">Quantum Gates and Circuits in Biquaternionic Form</a>.</p>
+<p><strong>What a chain adds.</strong> The site index is ordered, so a chain has a notion of <em>block</em>: a contiguous set of sites, its complement, and the cut between them. The number of cuts of an $N$-site chain is $N-1$, and each cut is a bipartition of the register. This is the discrete area law: one bond crossing the cut carries at most one bit, so $S_A\le\lvert\partial A\rvert\log2$ with $\lvert\partial A\rvert$ the number of cuts. It is the only structure the chain has that the unordered register does not, and it is a bound on the entropy — not the count of parameters a reduction discards, which is $d_A^{2}(d_B^{2}-1)$ and depends on the sizes of both sides.</p>
+<p><strong>What a chain does not add.</strong> The chain does not supply the single-occupancy constraint, and the constraint is not part of the algebra: it is the projector $\prod_iN_i(2-N_i)$ on the exterior algebra, and it selects a sector rather than a subalgebra. Exclusion is already in $\Lambda W$ and acts on modes; the projector acts on sites. A chain of $N$ sites with two modes per site has $4^{N}$ mode-dimensions and the qubit register is a subspace of the exterior algebra, not the whole of it. That is <a href="atoms-before-qubits-the-multi-qubit-register.html">Atoms Before Qubits</a>.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<ul>
+<li>It does not construct the Jordan–Wigner map; that is the article of that name, cited above.</li>
+<li>It does not derive the multi-qubit split; that is <a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>.</li>
+<li>It does not claim that the chain is a lattice with a Hamiltonian. No dynamics is introduced.</li>
+<li>It does not identify the central bit with the string, and it states exactly why the identification fails.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>number of sites of the chain</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{j}$</td>
+<td>the copy of $\mathbb{B}$ at site $j$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}^{\otimes N}\cong M_{2^{N}}(\mathbb{C})$</td>
+<td>the chain algebra</td>
+</tr>
+<tr>
+<td>$i_{S}$</td>
+<td>subset product of central scalars, $i_{S}^{2}=(-1)^{\lvert S\rvert}$</td>
+</tr>
+<tr>
+<td>$J_{N}=i^{\otimes N}$</td>
+<td>the total central element, an involution for $N$ even</td>
+</tr>
+<tr>
+<td>$p_{j}=i\vec u_{j}$</td>
+<td>the one-site parity, an involution</td>
+</tr>
+<tr>
+<td>$P=\prod_{j}p_{j}$</td>
+<td>the parity string</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html">The Tensor Product of Two Biquaternion Algebras</a>, for the real and complex products and the central involution at $N=2$.</li>
+<li><a href="../articles_maths/the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>, for the tensor-power rule and the degree table.</li>
+<li><a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>, for the failure of the partial star to descend.</li>
+<li><a href="the-jordan-wigner-transformation-in-biquaternionic-form.html">The Jordan–Wigner Transformation in Biquaternionic Form</a>, for the ladder and the string in the chain.</li>
+<li><a href="coarse-graining-and-the-biquaternion-entropy-functional.html">Coarse Graining and the Biquaternion Entropy Functional</a>, for the block reduction on a chain.</li>
+<li><a href="atoms-before-qubits-the-multi-qubit-register.html">Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</a>, for the occupancy constraint inside the tensor power.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -60,9 +60,10 @@
     </div>
     <ul class="sidebar-nav">
       <li><a href="../index.html">Index</a></li>
-      <li><a href="../maths.html">Maths</a></li>
       <li><a href="../physics.html">Physics</a></li>
       <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
       <li><a href="../disclaimer.html">Disclaimer</a></li>
       <li><a href="../contact.html">Contact</a></li>
     </ul>
@@ -360,13 +361,13 @@ $$</p>
 \cos^2\theta = \frac{1-v^2}{1+v^2\cot^2\alpha} ,
 $$</p>
 <p>where $\theta$ is the angle between $\vec p$ and $\vec q$ and $v=|\delta\vec X|/\delta T$ is the speed; at $v=0$ it forces $\cos^2\theta=1$, the pair parallel or antiparallel, which the source reads as a possible origin of spin.</p>
-<p>The relation is an identity, not a numerical coincidence. Put $u=\lvert\vec p\rvert$, $w=\lvert\vec q\rvert$ and $c=\cos\theta$. The phase invariant gives $\tan\alpha=2uwc/(u^2-w^2)$, and the interval element gives $v^2=4u^2w^2(1-c^2)/(u^2+w^2)^2$ since $\lvert\vec X\rvert=2uw\sin\theta$ and $T=u^2+w^2$. Then</p>
+<p>The relation is an identity, not a numerical coincidence. Put $u=\lvert\vec p\rvert$ and $w=\lvert\vec q\rvert$, with $\theta$ the angle between them. The phase invariant gives $\tan\alpha=2uw\cos\theta/(u^2-w^2)$, and the interval element gives $v^2=4u^2w^2\sin^{2}\theta/(u^2+w^2)^2$ since $\lvert\vec X\rvert=2uw\sin\theta$ and $T=u^2+w^2$. Then</p>
 <p>$$
-1+v^2\cot^2\alpha = \frac{(u^2-w^2)^2+4u^2w^2c^2}{(u^2+w^2)^2c^2},
+1+v^2\cot^2\alpha = \frac{(u^2-w^2)^2+4u^2w^2\cos^{2}\theta}{(u^2+w^2)^2\cos^{2}\theta},
 \qquad
-1-v^2 = \frac{(u^2-w^2)^2+4u^2w^2c^2}{(u^2+w^2)^2},
+1-v^2 = \frac{(u^2-w^2)^2+4u^2w^2\cos^{2}\theta}{(u^2+w^2)^2},
 $$</p>
-<p>so the ratio is $c^2=\cos^2\theta$. The derivation uses only the definitions of $T$, $\vec X$ and $\alpha$, so it covers both readings of the relation: the positions, with $v=\lvert\vec X\rvert/T$, and the increments, with $v=\lvert\delta\vec X\rvert/\delta T$ and the pair $\vec p,\vec q$ replaced by its increments. The invariance of $\alpha$ and the relation were also checked on random data (below).</p>
+<p>so the ratio is $\cos^{2}\theta$. The derivation uses only the definitions of $T$, $\vec X$ and $\alpha$, so it covers both readings of the relation: the positions, with $v=\lvert\vec X\rvert/T$, and the increments, with $v=\lvert\delta\vec X\rvert/\delta T$ and the pair $\vec p,\vec q$ replaced by its increments. The invariance of $\alpha$ and the relation were also checked on random data (below).</p>
 <p><strong>Two slips of the source, recorded rather than repaired.</strong> First, the power of $|z_0|$. The local complex null cone of the source's dynamics is $\sigma=z_0^2$ — its equation for the relative coordinate, equivalent to the vanishing of the determinant — so taking moduli gives $|\sigma|=|z_0|^2$, hence $S=|\sigma|=|z_0|^2$ and</p>
 <p>$$
 T^2-|\vec X|^2 = S^2 = |z_0|^4 .
@@ -596,8 +597,8 @@ $$</p>
 <td>Boosts do not close; infinitesimal Wigner rotation</td>
 </tr>
 <tr>
-<td>$c = 1/\sqrt{\epsilon\mu}$, $c_0$</td>
-<td>Speed of light in the medium; in vacuum</td>
+<td>$c = 1/\sqrt{\epsilon\mu}=1/n$</td>
+<td>Speed of light in the medium; one in vacuum</td>
 </tr>
 <tr>
 <td>$\langle\tilde{Q}_1,\tilde{Q}_2\rangle$</td>

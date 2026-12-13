@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence — Biquaternion Universe</title>
+  <meta name="description" content="What this article is. A count and an identification. The Three Canonical Forms on fixes the symmetric form, the Hermitian form and the alternating form…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-three-forms-on-the-square-nine-pairings-two-invariants-and-the-multi-qubit-concurrence"><strong>The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>What this article is.</strong> A count and an identification. <em>The Three Canonical Forms on $\mathbb{C}^2$</em> fixes the symmetric form $\varepsilon$, the Hermitian form $h$ and the alternating form $\omega$ on $S=\mathbb{C}^2$. <em>The Tensor Square of $\mathbb{C}^2$</em> fixes the decomposition $S\otimes S=\operatorname{sym}^2S\oplus\Lambda^2S$, with $4=3+1$. Neither article squares the three forms. This one does, and the count that comes out is the reason two-qubit entanglement is measured by a single object.</p>
+<p><strong>The claim, in three parts.</strong></p>
+<ol>
+<li><strong>Nine pairings, three types.</strong> Each of the three forms can be placed on either factor of $S\otimes S$, giving nine bilinear forms on a four-dimensional space: two symmetric, two alternating, five Hermitian. The type of a product is the product of the types, and the two sign flips of an alternating form are what make $\omega\otimes\omega$ symmetric.</li>
+<li><strong>Two invariants diagonally, one locally.</strong> Under the diagonal $\mathrm{SL}(2,\mathbb{C})$ the invariant bilinear forms on $S\otimes S$ are two-dimensional, spanned by $\varepsilon\otimes\varepsilon$ and $\omega\otimes\omega$, and both are nondegenerate. Under the <em>local</em> group $\mathrm{SL}(2,\mathbb{C})\times\mathrm{SL}(2,\mathbb{C})$, which changes the basis of each factor separately, only $\omega\otimes\omega$ survives. That drop from two to one is the algebraic reason the concurrence is a single number.</li>
+<li><strong>One determinant, read twice.</strong> The singlet is $\omega$ read as an element of $\Lambda^2S$; the concurrence of a pure two-qubit state is $\omega$ applied to the two columns of the coefficient matrix. The same form supplies the entangled vector and the number that measures it, and that is why the two-qubit case has one entanglement monotone and not a family.</li>
+</ol>
+<p><strong>What is used and what is new.</strong> The three forms and the square are the corpus's. New here: the table of the nine pairings with their types, the two-dimensionality of the invariant forms on the square, and the reading of $\det c$ as $\omega$ evaluated on the columns.</p>
+<p><strong>The order.</strong> <em>The Nine Pairings</em> gives the table. <em>The Two Invariants</em> proves the two-dimensionality and nondegeneracy. <em>The Determinant</em> states the reading and checks it on four states. <em>What the Count Says</em> draws the consequence. <em>Limits</em> fixes what is not claimed.</p>
+<h2 id="the-nine-pairings">The Nine Pairings</h2>
+<p><strong>The table.</strong> A pairing is a choice of one form for each factor. The type of the product is the product of the types, with $\text{alt}\cdot\text{alt}=\text{sym}$ because two sign flips cancel.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>first factor</th>
+<th>second factor</th>
+<th>form on $S\otimes S$</th>
+<th>type</th>
+<th style="text-align: right;">space of such forms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varepsilon$</td>
+<td>$\varepsilon$</td>
+<td>$\varepsilon\otimes\varepsilon$</td>
+<td>symmetric</td>
+<td style="text-align: right;">$10$</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>$\omega$</td>
+<td>$\omega\otimes\omega$</td>
+<td>symmetric</td>
+<td style="text-align: right;">$10$</td>
+</tr>
+<tr>
+<td>$\varepsilon$</td>
+<td>$\omega$</td>
+<td>$\varepsilon\otimes\omega$</td>
+<td>alternating</td>
+<td style="text-align: right;">$6$</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>$\varepsilon$</td>
+<td>$\omega\otimes\varepsilon$</td>
+<td>alternating</td>
+<td style="text-align: right;">$6$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>$h$</td>
+<td>$h\otimes h$</td>
+<td>Hermitian</td>
+<td style="text-align: right;">$16$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>$\varepsilon$</td>
+<td>$h\otimes\varepsilon$</td>
+<td>Hermitian</td>
+<td style="text-align: right;">$16$</td>
+</tr>
+<tr>
+<td>$\varepsilon$</td>
+<td>$h$</td>
+<td>$\varepsilon\otimes h$</td>
+<td>Hermitian</td>
+<td style="text-align: right;">$16$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>$\omega$</td>
+<td>$h\otimes\omega$</td>
+<td>Hermitian</td>
+<td style="text-align: right;">$16$</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>$h$</td>
+<td>$\omega\otimes h$</td>
+<td>Hermitian</td>
+<td style="text-align: right;">$16$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count of types.</strong> Two symmetric, two alternating, five Hermitian. The asymmetry is not an accident of the table: it is the count of ordered pairs from a set of three with one element, $h$, distinguishable by its conjugation behaviour.</p>
+<p><strong>The sign that produces a symmetric product.</strong> For $a,b,c,d\in S$,</p>
+<p>$$
+(\omega\otimes\omega)(a\otimes b,\,c\otimes d)=\omega(a,c)\,\omega(b,d)=\omega(c,a)\,\omega(d,b),
+$$</p>
+<p>because $\omega$ changes sign twice. A single alternating factor changes sign once, which is the alternating row. <strong>An alternating form on a two-dimensional space is the only source of a symmetric product with an odd total degree</strong>, and that is the algebraic origin of the singlet.</p>
+<h2 id="the-two-invariants">The Two Invariants</h2>
+<p><strong>The invariant forms, diagonally.</strong> An $\mathrm{SL}(2,\mathbb{C})$-invariant bilinear form on $S\otimes S$ is an invariant element of $(S^{*})^{\otimes4}$, and the invariant space of four spinor indices is two-dimensional, spanned by the two ways of pairing them. Concretely the two are</p>
+<p>$$
+\varepsilon\otimes\varepsilon
+\qquad\text{and}\qquad
+\omega\otimes\omega ,
+$$</p>
+<p>and the statement of this section is that these two span the whole invariant space: <strong>two, not one, and not three.</strong></p>
+<p><strong>Both are nondegenerate.</strong> In the product basis $(e_0\otimes e_0,\,e_0\otimes e_1,\,e_1\otimes e_0,\,e_1\otimes e_1)$, the matrix of $\omega\otimes\omega$ is</p>
+<p>$$
+\begin{pmatrix}
+0&amp;0&amp;0&amp;1\\
+0&amp;0&amp;-1&amp;0\\
+0&amp;-1&amp;0&amp;0\\
+1&amp;0&amp;0&amp;0
+\end{pmatrix},
+\qquad \det=1 ,
+$$</p>
+<p>and the matrix of $\varepsilon\otimes\varepsilon$ is the corresponding array of $\varepsilon$'s with the same determinant. So both invariants are nondegenerate forms on a four-dimensional space, and neither is a metric of definite signature.</p>
+<p><strong>What the two see.</strong> $\varepsilon\otimes\varepsilon$ is the form of the symmetric square read in the product basis; $\omega\otimes\omega$ is the form whose only nonvanishing entries pair $e_0\otimes e_0$ with $e_1\otimes e_1$ and $e_0\otimes e_1$ with $e_1\otimes e_0$. The second is the one that vanishes on the three triplet directions taken singly and pairs them with their partners, and it is the one that survives as the symplectic structure of the composed system.</p>
+<p><strong>The local group keeps one of them.</strong> Let $u\otimes v$ act with $u,v\in\mathrm{SL}(2,\mathbb{C})$. Then</p>
+<p>$$
+(\omega\otimes\omega)(ua\otimes vb,\,uc\otimes vd)=(\det u)(\det v)\,\omega(a,c)\omega(b,d)=\omega(a,c)\omega(b,d),
+$$</p>
+<p>so $\omega\otimes\omega$ is invariant under the local group. The same computation for $\varepsilon\otimes\varepsilon$ gives $\varepsilon(a,c)\varepsilon(b,d)$ only when $u=v$, so it is invariant diagonally and not locally. <strong>The local group is the one that matters physically</strong> — a basis change in one subsystem is not a basis change in the other — and its unique invariant bilinear form is $\omega\otimes\omega$. One invariant, one measure.</p>
+<p><strong>The mixed pairings are not invariants.</strong> $\varepsilon\otimes\omega$ is invariant under the diagonal $\mathrm{SL}(2)$ only up to the sign of one factor, and its invariance group is smaller. The corpus uses it, in the form of the twisted product of <em>The Tensor Square of $\mathbb{C}^2$</em>, but it is not an invariant of the full group and it is not one of the two.</p>
+<h2 id="the-determinant">The Determinant</h2>
+<p><strong>The reading.</strong> Let $|\psi\rangle=\sum_{i,j}c_{ij}\,e_i\otimes e_j$ and let $c$ be the $2\times2$ matrix of coefficients. Its two columns are two vectors of $S$, and</p>
+<p>$$
+\det c=\omega(\text{column}_1,\text{column}_2) ,
+$$</p>
+<p>the alternating form applied to the pair of columns. So $\det c$ is a reading of $\omega$ — the same form that produced the singlet — and it is the unique invariant of the coefficient matrix under the local group, since $\det(ucv^{\mathsf T})=\det u\,\det c\,\det v=\det c$ for $u,v\in\mathrm{SL}(2,\mathbb{C})$ and the determinant is the only such polynomial of degree two. Under the diagonal group there is a second quadratic invariant, $\left(\psi_{01}-\psi_{10}\right)^{2}$, and it is blind to entanglement: it is the square of the antisymmetric part and it is nonzero for a product state.</p>
+<p><strong>The concurrence.</strong> For a normalised pure state the concurrence is $C=2\lvert\det c\rvert$. The factor two normalises the maximally entangled states to one.</p>
+<p><strong>The check, on four states.</strong> Every entry is exact.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>state</th>
+<th>$c$</th>
+<th style="text-align: right;">$\det c$</th>
+<th style="text-align: right;">$C=2\lvert\det c\rvert$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\lvert 00\rangle$</td>
+<td>$\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix}$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>$(\lvert 00\rangle+\lvert 01\rangle)/\sqrt2$</td>
+<td>$\tfrac{1}{\sqrt2}\begin{pmatrix}1&amp;1\\0&amp;0\end{pmatrix}$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>$(\lvert 00\rangle+\lvert 11\rangle)/\sqrt2$</td>
+<td>$\tfrac{1}{\sqrt2}\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}$</td>
+<td style="text-align: right;">$\tfrac12$</td>
+<td style="text-align: right;">$1$</td>
+</tr>
+<tr>
+<td>$(\lvert 01\rangle-\lvert 10\rangle)/\sqrt2$</td>
+<td>$\tfrac{1}{\sqrt2}\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$</td>
+<td style="text-align: right;">$-\tfrac12$</td>
+<td style="text-align: right;">$1$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading of the table.</strong> The two product states have linearly dependent columns and zero determinant. The two maximally entangled states have maximal determinant in modulus, and the singlet differs from the triplet state only in the <em>sign</em>: the determinant sees the singlet and the $m=0$ triplet as two signs of one modulus. That is the quantitative form of the statement that the singlet is $\omega$, since the state whose coefficient matrix is $\omega$ itself has $\det\omega=1$ and $C=2$ — the unnormalised singlet.</p>
+<p><strong>Why the sign is not observable.</strong> $C$ uses the modulus. The sign of $\det c$ records the orientation of the pair of columns, which a basis change in one factor flips. The entanglement is the modulus; the sign is the frame.</p>
+<h2 id="what-the-count-says">What the Count Says</h2>
+<p><strong>One form, two jobs.</strong> The nine pairings contain exactly one form that is alternating in one factor and alternating in the other, hence symmetric overall: $\omega\otimes\omega$. The same $\omega$ supplies the singlet vector, since $\Lambda^2S=\mathbb{C}\omega$, and the determinant, since $\det c=\omega(\text{col}_1,\text{col}_2)$. So the two facts of the two-qubit case that look independent — <em>there is a singlet</em> and <em>there is a concurrence</em> — are one fact about one form.</p>
+<p><strong>The count of invariants is the count of monotones.</strong> Under the local group the invariant space is one-dimensional, generated by $\omega\otimes\omega$, so a polynomial entanglement measure of degree two is unique up to scale, and the concurrence is it. The diagonal group has a second invariant, and that invariant is not a measure of entanglement but a measure of the state's own antisymmetry — which is why the two-qubit case has one monotone and three qubits have several.</p>
+<p><strong>The comparison with three systems.</strong> For three factors the invariant space of six spinor indices is larger, and the corresponding measures are not unique: the three-tangle and the pairwise concurrences are different invariants and none of them dominates. The two-system case is the last in which the count leaves nothing to choose.</p>
+<h2 id="limits">Limits</h2>
+<p>The article treats pure states and forms. The extension of the concurrence to mixed states by the convex roof is a statement about a convex set and not about $\omega$, and it is not made here. The article does not claim that $\omega$ is the only invariant form: it is the only one invariant under the local group, and under the diagonal group $\varepsilon\otimes\varepsilon$ sits beside it. The two correspond to the two summands of $4=3+1$, and the choice between seeing them is a choice of which projection one applies to the state.</p>
+<h2 id="summary">Summary</h2>
+<p>The three forms on $S$ give nine pairings on $S\otimes S$; the diagonal invariants are two, $\varepsilon\otimes\varepsilon$ and $\omega\otimes\omega$, the local invariant is one, $\omega\otimes\omega$, and it is nondegenerate; it is symmetric precisely because an alternating form flips sign twice, and it is the same form that gives the singlet, $\Lambda^2S=\mathbb{C}\omega$, and the concurrence, $C=2\lvert\omega(\text{col}_1,\text{col}_2)\rvert=2\lvert\det c\rvert$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S=\mathbb{C}^{2}$</td>
+<td>the defining module</td>
+</tr>
+<tr>
+<td>$\varepsilon$</td>
+<td>the symmetric nondegenerate form on $S$</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>the alternating nondegenerate form on $S$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>the Hermitian form on $S$</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>the $2\times2$ coefficient matrix of a two-qubit state</td>
+</tr>
+<tr>
+<td>$\det c$</td>
+<td>$\omega$ applied to the two columns of $c$</td>
+</tr>
+<tr>
+<td>$C=2\lvert\det c\rvert$</td>
+<td>the concurrence of a pure two-qubit state</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>. The three forms before squaring.</li>
+<li><a href="the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^2$</a>. The decomposition $4=3+1$ and the twisted product.</li>
+<li><a href="the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>. Why a second index is a second subsystem.</li>
+<li><a href="../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>. The concurrence in its physical setting, and the mixed-state extension.</li>
+<li><a href="the-register-is-a-peirce-family.html">The Register Is a Peirce Family</a>. The basis in which the coefficient matrix is written.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

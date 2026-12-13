@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fibres Are Not the Qubits: Why a Bundle of Algebras Carries No Multi-Qubit Register (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The algebra bundle carries an algebra at every point, and an algebra is not a register: a register is a choice of complete family of idempotents…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fibres-are-not-the-qubits-why-a-bundle-of-algebras-carries-no-multi-qubit-register-simplified"><strong>The Fibres Are Not the Qubits: Why a Bundle of Algebras Carries No Multi-Qubit Register (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fibres-are-not-the-multi-qubit-register.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The algebra bundle carries an algebra at every point, and an algebra is not a register: a register is a <em>choice</em> of complete family of idempotents inside the fibre, the choices form a manifold of real dimension $d^{2}-d$, and a field of registers is a further reduction of the frame bundle that the bundle construction neither supplies nor forbids.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}\cong\mathsf M_2(\mathbb{C})$ the one-qubit algebra, $d=2^{n}$ the degree of the fibre algebra; $P\to M$ the orthonormal frame bundle with structure group $\mathrm{SO}^{+}(1,3)$; $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ the algebra bundle; $\mathcal R_d=\mathrm U(d)/\mathrm U(1)^{d}$ the registers of one fibre; $U_\gamma$ the holonomy of a loop; $B$ the Borel subgroup.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>A register is a complete family of $d$ rank-one idempotents.</strong> The unitary group moves one family to any other, and the stabiliser is the phase torus, so the registers of one fibre have real dimension $d^{2}-d$: $2$ at $d=2$, $12$ at $d=4$, $56$ at $d=8$.</p>
+</li>
+<li>
+<p><strong>At one qubit the register and the pure state coincide, and only there.</strong> At $d=2$ both have dimension two, because the orthogonal complement of a line is another line. At $d=4$ the register has twelve parameters and the pure states six. The phrase "the fibre is a qubit" is harmless at $d=2$ and wrong at $d=4$.</p>
+</li>
+<li>
+<p><strong>The bundle of registers is a different bundle with the same gluing.</strong> Same $P$, same group $\mathrm{SO}^{+}(1,3)$, fibre a two-sphere instead of an eight-dimensional vector space. Its sections are not vector fields.</p>
+</li>
+<li>
+<p><strong>The connection turns a loop into a Möbius transformation of the register.</strong> The register returns to itself only if the holonomy fixes it; when it does, the phase it acquires is the geometric phase. A generic curved geometry admits no field of fixed registers.</p>
+</li>
+<li>
+<p><strong>A global register is a reduction of the structure group.</strong> Sections of $P\times_G(G/H)$ are exactly reductions of $P$ to $H$. So "a qubit at every point" is not a property of $\mathcal{B}$; it is a question about the frame bundle.</p>
+</li>
+<li>
+<p><strong>The stabiliser of a register is the Borel subgroup, so a field of registers is a field of null flags.</strong> A register is an ordered pair of orthogonal spinor lines, and the matrices fixing such a pair are upper triangular. The corpus builds $\mathcal{B}$; it does not build the reduction, and this article states the question rather than answering it.</p>
+</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The fibre is an algebra and a register is a choice inside it, so a field of qubits is a field of null flags — a reduction of the frame bundle that the algebra bundle does not provide.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The derivation of the dimension formula from the transitive action, the section–reduction theorem in its bijective form, the explicit holonomy integral, the comparison table across $n=1,2,3$, and the discussion of which characteristic class would decide existence. It also omits the <em>Limits</em> section, which matters: nothing here obstructs doing states, channels and partial traces fibrewise; only a <em>labelled</em> register needs the reduction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

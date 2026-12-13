@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Optical Scalars of the Radial Null Congruence: Zero Shear, Zero Twist, and the Expansion That Follows the Ray (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The inward radial congruence of the static null field has expansion, zero shear, zero twist, and null-tetrad coefficient. The shear vanishes…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-optical-scalars-of-the-radial-null-congruence-zero-shear-zero-twist-and-the-expansion-that-follows-the-ray-simplified"><strong>The Optical Scalars of the Radial Null Congruence: Zero Shear, Zero Twist, and the Expansion That Follows the Ray (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-optical-scalars-of-the-radial-null-congruence-zero-shear-zero-twist-and-the-expansion-that-follows-the-ray.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The inward radial congruence of the static null field has expansion $\Theta=-2/r$, zero shear, zero twist, and null-tetrad coefficient $\rho=1/r=-\Theta/2$. The shear vanishes because the Hessian of the radius is pure trace on the transverse plane; the twist because the ray is a gradient; the geodesy because the ray is null and a gradient. The flux is exactly divergence-free on the punctured domain, the flux through every sphere is the same, and that common flux is infinite: it diverges as $4\pi/\varepsilon^{2}$ at the string.</p>
+<p><strong>Symbols:</strong> $k=\vec u_t-\vec u_r$ the ray; $\Theta=\nabla_{\imath}k^{\imath}$ the expansion; $\sigma$ the shear; $\omega$ the twist; $\rho$ the null-tetrad expansion coefficient; $\beta=r'_t+r$ the advanced null coordinate; $W$ and $\vec S$ the energy density and the Poynting vector; $\varepsilon$ the angular cutoff at the string.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-ray-is-a-gradient-and-the-twist-dies">1. The ray is a gradient, and the twist dies</h3>
+<p>$d\beta=(1,1,0,0)$, so $k=-\nabla\beta$. A gradient is hypersurface-orthogonal, $\nabla_{[\imath}k_{\jmath]}=0$: the congestion is orthogonal to the contracting spheres. Twist zero, structurally.</p>
+<h3 id="2-the-geodesy-is-one-line">2. The geodesy is one line</h3>
+<p>$k^{\jmath}\nabla_{\jmath}k_{\imath}=\tfrac12\nabla_{\imath}(k\cdot k)=0$ because the ray is null. So the ray is geodesic and affinely parametrised, and the spin coefficient $\varepsilon$ vanishes.</p>
+<h3 id="3-the-expansion-is-a-trace-the-shear-is-its-absence">3. The expansion is a trace, the shear is its absence</h3>
+<p>$\nabla_{\imath}k_{\jmath}=-(1/r)(\delta_{\imath\jmath}-\hat r_{\imath}\hat r_{\jmath})$ is the transverse projector over $r$. Its trace is $-2/r$, hence $\Theta=-2/r$, and it has no trace-free part, hence $\sigma=0$. Spherical symmetry in one line.</p>
+<h3 id="4-the-coefficient-is-minus-half-the-expansion">4. The coefficient is minus half the expansion</h3>
+<p>For a real ray $\Theta=-(\rho+\bar\rho)=-2\rho$, so $\rho=1/r$. The congruence is contracting, and the coefficient of a contracting real congruence is positive. Take $\rho$ for the expansion and the sign goes wrong.</p>
+<h3 id="5-the-flux-is-exactly-conserved">5. The flux is exactly conserved</h3>
+<p>$W=1/(4r^{2}\cos^{4}(\theta/2))$ and $\vec S=-W\vec u_r$. Then $r^{2}W=1/(4\cos^{4}(\theta/2))$ is independent of $r$, so $\nabla\cdot\vec S=(1/r^{2})\partial_r(r^{2}W)=0$. Exact, and independent of the profile.</p>
+<h3 id="6-the-common-flux-is-infinite">6. The common flux is infinite</h3>
+<p>With a cap of angular radius $\varepsilon$ excised at the string, the flux through a sphere is $\pi[\csc^{2}(\varepsilon/2)-1]$: $1254.5$ at $\varepsilon=0.1$, $125661.6$ at $0.01$, $1.2566\times10^{7}$ at $0.001$. Growth as $\varepsilon^{-2}$, total divergence $4\pi/\varepsilon^{2}$.</p>
+<h3 id="7-nothing-accumulates">7. Nothing accumulates</h3>
+<p>The flux through the outer sphere equals the flux through a tube around the string, since the divergence vanishes between them. The energy inside any region is steady; the flow is fed by the string.</p>
+<h2 id="the-accounting">The Accounting</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+<th>Where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Theta=-2/r$</td>
+<td>Derived</td>
+<td>the Hessian of $r$</td>
+</tr>
+<tr>
+<td>$\sigma=0$</td>
+<td>Derived</td>
+<td>the Hessian is pure trace</td>
+</tr>
+<tr>
+<td>$\omega=0$</td>
+<td>Derived</td>
+<td>$k=-\nabla\beta$</td>
+</tr>
+<tr>
+<td>$\rho=1/r$</td>
+<td>Derived</td>
+<td>$\Theta=-2\rho$ for a real ray</td>
+</tr>
+<tr>
+<td>$\nabla\cdot\vec S=0$</td>
+<td>Derived</td>
+<td>$r^{2}W$ independent of $r$</td>
+</tr>
+<tr>
+<td>The total flux diverges</td>
+<td>Derived</td>
+<td>the cutoff integral, three values</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-last-line">The Last Line</h2>
+<p>Three scalars, one of them non-zero, one conservation law, one divergence: the example is as clean as a null congruence can be, and its infinity is at the string alone.</p>
+<h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the radial axis of the congruence, which is null, and the projection read is the sign of the flow.</p>
+<h3 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h3>
+<p>$e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; the ray is the combination $\vec u_t-\vec u_{\mathrm r}$ and the transverse legs are $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$.</p>
+<h3 id="the-peirce-basis">The Peirce Basis</h3>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>$\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ are the two rays of the axis, and the inward ray of this article is $i\tilde\Pi_{\mathrm{id},+}$; the identities and the sign are stated once in <a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html">the particular null direction</a>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

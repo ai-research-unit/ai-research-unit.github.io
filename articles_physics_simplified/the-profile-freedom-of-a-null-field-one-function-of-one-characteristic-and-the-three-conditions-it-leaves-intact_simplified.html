@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Profile Freedom of a Null Field: One Function of One Characteristic, and the Three Conditions It Leaves Intact (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The general Bateman field is with free. Multiplying by preserves closure, nullness and duality-purity, and it preserves the two legs, hence the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-profile-freedom-of-a-null-field-one-function-of-one-characteristic-and-the-three-conditions-it-leaves-intact-simplified"><strong>The Profile Freedom of a Null Field: One Function of One Characteristic, and the Three Conditions It Leaves Intact (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-profile-freedom-of-a-null-field-one-function-of-one-characteristic-and-the-three-conditions-it-leaves-intact.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The general Bateman field is $C=f(\alpha,\beta)\,d\alpha\wedge d\beta$ with $f$ free. Multiplying by $f$ preserves closure, nullness and duality-purity, and it preserves the two legs, hence the principal null direction and the whole congruence. It changes the energy density by $|f|^{2}$ and nothing the theorem sees. A profile $f(\beta)$ changes the radial falloff and cannot touch the angular factor; a factor depending on the other characteristic can move an angular divergence, and does so only by a zero.</p>
+<p><strong>Symbols:</strong> $\alpha,\beta$ the two eikonal characteristics, null and orthogonal; $f(\alpha,\beta)$ the amplitude; $f(\beta)$ the corpus's profile; $\digamma_{\mathrm{amp}}=e^{i\theta_{\mathrm{azm}}}/(2r\cos^{2}(\theta/2))$ the amplitude of the example at $f=1$; $W_f=|f|^{2}|\digamma_{\mathrm{amp}}|^{2}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-amplitude-is-free">1. The amplitude is free</h3>
+<p>$dC=df\wedge d\alpha\wedge d\beta=0$ for every $f$, because $df$ is a combination of $d\alpha$ and $d\beta$ and the wedge of a one-form with itself vanishes. The field equations impose nothing on $f$.</p>
+<h3 id="2-three-conditions-survive">2. Three conditions survive</h3>
+<p>Closure, as above. Nullness, because the legs of $f\,d\alpha\wedge d\beta$ are the same two covectors. Duality-purity, because $\star$ is real-linear and commutes with the scalar. So the three rows of the nullness table are properties of $(\alpha,\beta)$ alone.</p>
+<h3 id="3-the-direction-does-not-move">3. The direction does not move</h3>
+<p>$C\wedge d\alpha=f\,d\alpha\wedge d\alpha\wedge d\beta=0$ and the same for $d\beta$: the annihilator plane is the same for every $f\ne0$, so the principal null direction, and with it the geodesic shear-free congruence, is unchanged.</p>
+<h3 id="4-a-profile-is-not-a-gauge-choice">4. A profile is not a gauge choice</h3>
+<p>What changes is the transverse data: $\vec E$ and $\vec H$ scale by $f$, the density by $|f|^{2}$, the flux with it. The field is a different field with the same geometry, and the corpus's "fixed up to a function" is a statement about that division of labour.</p>
+<h3 id="5-what-a-profile-can-do">5. What a profile can do</h3>
+<p>$W_f=|f(\beta)|^{2}/(4r^{2}\cos^{4}(\theta/2))$. With $f=1$ the density falls as $1/r^{2}$; with $f=\beta$ it is finite at large $r$ along a fixed direction; with $f=1/\beta^{2}$ it falls as $1/r^{6}$.</p>
+<h3 id="6-what-a-profile-cannot-do">6. What a profile cannot do</h3>
+<p>The factor $\cos^{-4}(\theta/2)$ depends on the angle and not on $\beta$, so no profile cancels it and no profile regularises the string. A profile can remove a divergence only by vanishing there, and then the field vanishes too.</p>
+<h3 id="7-the-wider-freedom">7. The wider freedom</h3>
+<p>A factor depending on the other characteristic is not of the form $f(\beta)$; the charts of the stereographic coordinate differ by $-1/G^{2}$, which is such a factor and which turns a divergence at the string into a zero. The second row of the table is a genuine two-variable freedom of the field, the third a change of description.</p>
+<h2 id="the-accounting">The Accounting</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Depends on</th>
+<th>Changes the congruence</th>
+<th>Can move an angular divergence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$f(\beta)$</td>
+<td>the advanced characteristic</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>$f(\alpha,\beta)$</td>
+<td>both</td>
+<td>No</td>
+<td>Yes, by a zero</td>
+</tr>
+<tr>
+<td>a change of the $\alpha$-chart</td>
+<td>neither; a coordinate change</td>
+<td>No</td>
+<td>Yes, by a vanishing factor</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-last-line">The Last Line</h2>
+<p>The congruence is geometry and belongs to the pair of characteristics; the amplitude is the field's scale and belongs to nobody. Confusing the two is what makes a profile look like a gauge choice and a string look like a conservation law.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The stratified discussion of the wider freedom, the eight checks, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the freedom and the one-line closure; the three surviving conditions with their reasons; the invariance of the direction; the profile's power and its limit at the angular factor; the three-row classification.</p>
+<h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the direction of the profile's characteristic, which is null, and the projection read is the wave front.</p>
+<p>The profile is a function of the advanced characteristic and not of the axis; the conditional reading touches it only through the normalisation of the two rays, stated in <a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html">the particular null direction</a>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

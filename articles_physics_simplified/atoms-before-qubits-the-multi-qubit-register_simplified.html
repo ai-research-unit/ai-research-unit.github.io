@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The qubit register is not the tensor power of the mode space; it is one sector of the exterior algebra. With sites of two modes each, and; the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="atoms-before-qubits-the-single-occupancy-constraint-of-the-multi-qubit-register-simplified"><strong>Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/atoms-before-qubits-the-multi-qubit-register.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The qubit register is not the tensor power of the mode space; it is one sector of the exterior algebra. With $n$ sites of two modes each, $W=\mathbb{C}^{2n}$ and $\dim\Lambda W=4^{n}$; the sector with exactly one occupied mode per site has dimension $2^{n}$ and is $S^{\otimes n}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-four-dimensions-four-questions">1. Four dimensions, four questions</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>modes</th>
+<th>$\dim\Lambda W=4^{n}$</th>
+<th>single occupancy $2^{n}$</th>
+<th>$\Lambda^{n}W=\binom{2n}{n}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>$2$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$4$</td>
+<td>$16$</td>
+<td>$4$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$6$</td>
+<td>$64$</td>
+<td>$8$</td>
+<td>$20$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$8$</td>
+<td>$256$</td>
+<td>$16$</td>
+<td>$70$</td>
+</tr>
+</tbody>
+</table></div>
+<p>$\Lambda^{n}W$ is <em>not</em> the register: it allows both fermions at one site and none at another. Exclusion alone does not exclude that — the two fermions sit in the two different modes of the site, $N_{i}=2$, which antisymmetry permits. The projector is the extra constraint.</p>
+<h3 id="2-the-projector">2. The projector</h3>
+<p>The occupation number $N_{i}=\sum_{\epsilon}a_{i,\epsilon}^{\dagger}a_{i,\epsilon}$ defines the sector $\mathcal{H}_{\mathrm{reg}}=\{\psi:N_{i}\psi=\psi\ \forall i\}$, with projector $\prod_{i}N_{i}(2-N_{i})$ — not $\prod_{i}N_{i}$, which annihilates an empty site but doubles a doubly occupied one. On the sector the creators $a_{i,0}^{\dagger},a_{i,1}^{\dagger}$ give $2^{n}$ independent vectors, so $\mathcal{H}_{\mathrm{reg}}\cong S^{\otimes n}$ as vector spaces.</p>
+<h3 id="3-the-sign">3. The sign</h3>
+<p>Fermionic creators give the basis vectors the sign of the reordering permutation, so the isomorphism is graded; that sign is the parity carried by the chain algebra.</p>
+<h3 id="4-why-the-constraint-is-not-a-restriction-of-the-algebra">4. Why the constraint is not a restriction of the algebra</h3>
+<p>On the sector the bilinears generate $\otimes_{i}M_{2}(\mathbb{C})=M_{2^{n}}(\mathbb{C})$, exactly the register algebra: the constraint selects a module, not a smaller algebra. The same pattern as $\operatorname{Sym}^{2s}(S)\subset S^{\otimes 2s}$ and the Rarita–Schwinger constraints.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>No field quantisation, no Jordan–Wigner derivation, no claim that the register <em>is</em> atoms, no bosonic case.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bispinor Space Is the Two-Qubit Space: Two Subsystems, Two Values, Two Indices (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The element of carries two binary distinctions and only one is a pair of subsystems. The two values, are two copies of the module under one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bispinor-space-is-the-two-qubit-space-two-subsystems-two-values-two-indices-simplified"><strong>The Bispinor Space Is the Two-Qubit Space: Two Subsystems, Two Values, Two Indices (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-bispinor-space-is-the-two-qubit-space.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The element of $\mathbb{B}$ carries two binary distinctions and only one is a pair of subsystems. The two <em>values</em> $S_{+}=\mathbb{B}\Pi$, $S_{-}=\mathbb{B}Q$ are two copies of the module under one diagonal action: a direct sum, $4=2+2$. The two <em>indices</em> are a left and a right action: a tensor product, $4=2\times2$. The first leaves a commutant and the second does not.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-test-that-separates-them">1. The test that separates them</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reading</th>
+<th>decomposition</th>
+<th>acting algebra</th>
+<th>commutant</th>
+<th>module</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>two values</td>
+<td>$4=2+2$</td>
+<td>$M_{2}$, degree $2$</td>
+<td>$M_{2}$, dimension $4$</td>
+<td>reducible</td>
+</tr>
+<tr>
+<td>two indices</td>
+<td>$4=2\times2$</td>
+<td>$M_{4}$, degree $4$</td>
+<td>$\mathbb{C}$, dimension $1$</td>
+<td>irreducible</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two subsystems require the two algebras to generate the full endomorphism algebra. On the direct sum they do not: one copy of $\mathbb{B}$ acts on both values with the same matrix.</p>
+<h3 id="2-the-exchange-and-the-singlet">2. The exchange and the singlet</h3>
+<p>Transposing the two indices is the flip $a\otimes b\mapsto b\otimes a$, inner in $M_{2}\otimes M_{2}$, and it is the exchange of the two subsystems. Under it</p>
+<p>$$
+S\otimes S=\operatorname{Sym}^{2}S\oplus\Lambda^{2}S,\qquad 4=3+1,
+$$</p>
+<p>triplet plus singlet. In the two-value reading $\Lambda^{2}(S\oplus S)=0$ and there is no singlet: this is the sharpest test of which reading is in force.</p>
+<h3 id="3-the-form-that-detects-the-singlet">3. The form that detects the singlet</h3>
+<p>$\omega\otimes\omega$ pairs the singlet with itself and vanishes on the triplet; on a two-qubit state its value is $2\det c$, whose modulus is the concurrence. The alternating form exists because the space is a product.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not prove the tensor-product theorem, does not compute the partial trace, and does not assign a state. The two values are a real structure on one system, not a subsystem.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

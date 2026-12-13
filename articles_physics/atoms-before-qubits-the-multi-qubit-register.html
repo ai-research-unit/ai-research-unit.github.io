@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register — Biquaternion Universe</title>
+  <meta name="description" content="The qubit register is not the tensor power of the mode space; it is one sector of the exterior algebra of the mode space. Take sites with two modes each…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="atoms-before-qubits-the-single-occupancy-constraint-of-the-multi-qubit-register"><strong>Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/atoms-before-qubits-the-multi-qubit-register_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The qubit register is not the tensor power of the mode space; it is one sector of the exterior algebra of the mode space.</strong> Take $n$ sites with two modes each, so that the single-particle space is $W=\mathbb{C}^{2n}$. The antisymmetric algebra $\Lambda W$ has dimension $4^{n}$, and the sector in which each site carries exactly one occupied mode has dimension $2^{n}$. That sector is $\otimes_{i}(\mathbb{C}^{2})_{i}=S^{\otimes n}$, and it is the register. The distinction costs one projector and it is the difference between a correct and an incorrect count. It also costs one distinction in vocabulary: <strong>exclusion</strong> is the antisymmetry of $\Lambda W$, which limits each <em>mode</em> to $0$ or $1$; <strong>the occupancy constraint</strong> is the projector, which limits each <em>site</em> to one occupied mode. Only the second selects the sector.</p>
+<p>The article gives the four dimensions that occur, the projector that selects the sector, and the reason the constraint is the same kind of constraint as the symmetric-power and Rarita–Schwinger conditions already used in the corpus.</p>
+<h2 id="the-mode-space-and-its-exterior-algebra">The Mode Space and Its Exterior Algebra</h2>
+<p><strong>The modes.</strong> Each site carries two modes, one per value, so the single-particle space is</p>
+<p>$$
+W=\bigoplus_{i=1}^{n}W_{i},\qquad W_{i}=\mathbb{C}^{2},\qquad \dim_{\mathbb{C}}W=2n .
+$$</p>
+<p>The antisymmetric algebra is $\Lambda W=\bigoplus_{k}\Lambda^{k}W$, of total dimension $\sum_{k}\binom{2n}{k}=2^{2n}=4^{n}$.</p>
+<p><strong>The three dimensions that are easily confused.</strong> For $n=2$: $\dim\Lambda W=16$, $\dim S^{\otimes2}=4$, and $\dim\Lambda^{2}W=\binom{4}{2}=6$. The three numbers are all different, and each answers a different question.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>modes $2n$</th>
+<th>$\dim\Lambda W=4^{n}$</th>
+<th>single occupancy $2^{n}$</th>
+<th>$\dim\Lambda^{n}W=\binom{2n}{n}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>$2$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$4$</td>
+<td>$16$</td>
+<td>$4$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$6$</td>
+<td>$64$</td>
+<td>$8$</td>
+<td>$20$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$8$</td>
+<td>$256$</td>
+<td>$16$</td>
+<td>$70$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What each column counts.</strong> $\Lambda W$ is everything, including the vacuum and the fully occupied state. $\Lambda^{n}W$ is the sector of exactly $n$ fermions, in any $n$ of the $2n$ modes; it is not the register, because it allows both fermions to sit at one site and none at another. <strong>Exclusion does not rule that out</strong>: the two fermions would occupy the two <em>different</em> modes of the site, $N_{i}=2$, which antisymmetry permits. The constraint that removes it is the projector, and nothing else. The single-occupancy sector requires one at every site, and it is the only one of the four with dimension $2^{n}$.</p>
+<h2 id="the-constraint">The Constraint</h2>
+<p><strong>The projector.</strong> Let $a_{i,\epsilon}$, $a_{i,\epsilon}^{\dagger}$ be the mode operators at site $i$ and value $\epsilon$, and let</p>
+<p>$$
+N_{i}=\sum_{\epsilon}a_{i,\epsilon}^{\dagger}a_{i,\epsilon}
+$$</p>
+<p>be the occupation number of site $i$. The single-occupancy sector is the joint eigenspace</p>
+<p>$$
+\mathcal{H}_{\mathrm{reg}}=\Bigl\{\psi\in\Lambda W: N_{i}\psi=\psi\ \text{for every }i\Bigr\},
+$$</p>
+<p>with projector $\prod_{i}N_{i}(2-N_{i})$. On a site the eigenvalues of $N_{i}$ are $0,1,2$, and $N_{i}(2-N_{i})$ equals $1$ at $N_{i}=1$ and $0$ at $N_{i}=0$ and at $N_{i}=2$; so each factor is the projection onto the singly occupied site and the product is the projection onto the sector. <strong>The bare product $\prod_{i}N_{i}$ does not project</strong>: it annihilates an empty site but multiplies a doubly occupied one by $2$.</p>
+<p><strong>The isomorphism.</strong> On the sector, the operators $a_{i,0}^{\dagger}$ and $a_{i,1}^{\dagger}$ create the two values at site $i$ without obstruction, and the sector is spanned by</p>
+<p>$$
+\bigl(a_{1,\epsilon_{1}}^{\dagger}\cdots a_{n,\epsilon_{n}}^{\dagger}\bigr)|0\rangle,\qquad \epsilon\in\{0,1\}^{n},
+$$</p>
+<p>of which there are $2^{n}$ and which are linearly independent. The sector is therefore isomorphic, <strong>as a vector space</strong>, to $S^{\otimes n}$ with $S=\mathbb{C}^{2}$, and the isomorphism is the one that reads the occupancy of site $i$ as the $i$-th index.</p>
+<p><strong>The sign that the isomorphism carries.</strong> Because the creators are fermionic, the basis vectors acquire the sign of the permutation that reorders them, and the isomorphism to $S^{\otimes n}$ is an isomorphism of <em>graded</em> spaces, not of plain spaces. The parity of the permutation is the central bit of <a href="the-chain-algebra-is-the-multi-qubit-algebra.html">The Chain Algebra Is the Multi-Qubit Algebra</a>, and it is the reason a fermionic register carries a superselection rule that a bosonic one does not.</p>
+<h2 id="why-the-constraint-is-not-a-restriction-of-the-algebra">Why the Constraint Is Not a Restriction of the Algebra</h2>
+<p><strong>The algebra is the same.</strong> On the single-occupancy sector the algebra generated by the bilinears $a_{i,\epsilon}^{\dagger}a_{i,\epsilon'}$ is $\otimes_{i}M_{2}(\mathbb{C})=M_{2^{n}}(\mathbb{C})$, which is the register algebra exactly. The constraint does not cut the algebra down; it selects a module for it. The exterior algebra is larger, and its full endomorphism algebra is much larger than $M_{2^{n}}$; the sector is a minimal module of a subalgebra.</p>
+<p><strong>The precedent in the corpus.</strong> The same pattern occurs twice already. The symmetric power $\operatorname{Sym}^{2s}(S)$ is a constrained subspace of $S^{\otimes 2s}$, and it is the carrier of spin $s$; the antisymmetric power $\Lambda^{2s}(S)$ is the carrier of the other half-integer tower. The Rarita–Schwinger constraints remove the spin-½ admixture from the tensor cube, leaving a constrained subspace. The single-occupancy constraint is of this kind: a linear condition inside a tensor power, whose solution is the object of interest.</p>
+<p><strong>The lesson.</strong> A tensor power by itself is too large; every physically realised register is a sector of one. The qubit register's sector is the single-occupancy sector of $\Lambda(\mathbb{C}^{2n})$, and the count $2^{n}$ is the count of occupancy patterns with one atom per site.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<ul>
+<li>It does not quantise a fermionic field; the mode operators are the abstract ladder of a finite chain.</li>
+<li>It does not derive the Jordan–Wigner transformation; that is <a href="the-jordan-wigner-transformation-in-biquaternionic-form.html">The Jordan–Wigner Transformation in Biquaternionic Form</a>, and it is the map that carries the constraint.</li>
+<li>It does not claim that the register <em>is</em> a set of atoms. The atoms supply the constraint and the sign; the register is the sector.</li>
+<li>It does not treat the bosonic case, where the analogous constraint is a fixed total occupation and the sector is a symmetric power.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n$</td>
+<td>number of sites, equal to the number of qubit indices</td>
+</tr>
+<tr>
+<td>$W=\mathbb{C}^{2n}$</td>
+<td>the single-particle mode space, two modes per site</td>
+</tr>
+<tr>
+<td>$\Lambda W$</td>
+<td>the exterior algebra, dimension $4^{n}$</td>
+</tr>
+<tr>
+<td>$N_{i}$</td>
+<td>occupation number of site $i$</td>
+</tr>
+<tr>
+<td>$\mathcal{H}_{\mathrm{reg}}$</td>
+<td>the single-occupancy sector, dimension $2^{n}$</td>
+</tr>
+<tr>
+<td>$a_{i,\epsilon}^{\dagger}$</td>
+<td>the creator of value $\epsilon$ at site $i$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-jordan-wigner-transformation-in-biquaternionic-form.html">The Jordan–Wigner Transformation in Biquaternionic Form</a>, for the ladder and the string that implement the constraint.</li>
+<li><a href="the-chain-algebra-is-the-multi-qubit-algebra.html">The Chain Algebra Is the Multi-Qubit Algebra</a>, for the algebra that acts on the sector.</li>
+<li><a href="../articles_maths/the-register-is-a-peirce-family.html">The Register Is a Peirce Family</a>, for the same values read in an idempotent basis.</li>
+<li><a href="../articles_maths/the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>, for the register that the sector is isomorphic to.</li>
+<li><a href="quantum-gates-and-circuits-in-biquaternionic-form.html">Quantum Gates and Circuits in Biquaternionic Form</a>, for the gate action once the sector is identified.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
