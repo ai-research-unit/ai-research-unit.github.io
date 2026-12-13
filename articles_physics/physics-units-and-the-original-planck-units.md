@@ -168,6 +168,8 @@ $$
 
 **The conversions, for a page that meets an SI number.** Multiplying a value in an SI unit by the entry gives its number of Planck units: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, and $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$ in Planck energies.
 
+**A duration converted, as the check.** The primordial phase's clock, computed in *The Duration of the Primordial Phase*, is $4.29\times10^{25}$ Planck times. Since $1\ \mathrm{s}$ is $7.399\,815\times10^{42}$ Planck times, that is $5.8\times10^{-18}\ \mathrm{s}$: the phase is over in a fraction of a second after the Big Bang. The conversion is the whole of the translation; the number the article computes is the Planck ratio, and it is unchanged.
+
 **At rest, one number carries four letters.** Since $E_{\mathrm{rest}}=mc_0^{2}$, $T=mc_0^{2}/k_B$ and $\nu_m=mc_0/h$, and since $hc_0/l_P=E_P$,
 
 $$

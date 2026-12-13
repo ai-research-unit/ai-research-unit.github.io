@@ -36,7 +36,7 @@ Thirty of the thirty-one e-folds cost one per cent of the phase's clock; the fin
 
 ### 3. Short against the age, long in its own units
 
-One interaction at $8.169\times10^{-15}$ takes $1.95\times10^{13}$, so the phase lasts $2.2\times10^{12}$ of them. Thermal equilibration runs at $\Gamma/H=\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$, so the phase lasts $8.2\times10^{10}$ equilibration times. By e-folds it exceeds the whole post-nucleosynthesis history, $31.5$ against $22.2$, while taking $7.5\times10^{34}$ times less time than the age of the universe.
+One interaction at $8.169\times10^{-15}$ takes $1.95\times10^{13}$, so the phase lasts $2.2\times10^{12}$ of them. Thermal equilibration runs at $\Gamma/H=\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$, so the phase lasts $8.2\times10^{10}$ equilibration times. By e-folds it exceeds the whole post-nucleosynthesis history, $31.5$ against $22.2$, while taking $7.5\times10^{34}$ times less time than the age of the universe. Read on the standard cosmological clock, the whole phase is over in $5.8\times10^{-18}$ s, a fraction of a second after the Big Bang; the Planck ratio and the seconds are the same duration.
 
 ### 4. What the duration decides
 

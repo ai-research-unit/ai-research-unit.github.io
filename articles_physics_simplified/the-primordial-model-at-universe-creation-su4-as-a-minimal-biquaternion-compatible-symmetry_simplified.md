@@ -9,7 +9,7 @@
 
 ## 1. The assumption
 
-The model describes an unbroken primordial phase. The title's *universe creation* names that phase, not an event this article computes. The assumption has four parts:
+The model describes an unbroken primordial phase. The title's *universe creation* names that phase, not an event this article computes. Read on the standard cosmological clock, the phase is over in a fraction of a second after the Big Bang; *The Duration of the Primordial Phase* puts its clock at $4.29\times10^{25}$ Planck times, or $5.8\times10^{-18}$ s, conditional on a bath and radiation domination. The assumption has four parts:
 
 - **The formalism.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is the algebra of the model; complex dimension four, real dimension eight.
 - **One internal symmetry.** One simple internal group and one gauge coupling; no second factor and no abelian direction of its own.
