@@ -15,7 +15,7 @@ A context is a maximal set of mutually commuting observables — a maximal commu
 
 ### 2. The single qubit has no obstruction
 
-For the native qubit every context contains at most two orthogonal rank-one idempotents, $\tilde\Pi_{\mathrm{id},1}(\vec u_z)$ and $\tilde\Pi_{\mathrm{id},2}(\vec u_z)$, and the assignment $v_{\upsilon_{\mathrm{hdd}}}(\tilde\Pi_{\mathrm{id},1,2}(\vec u_z))=1$ when $\pm\vec u_z\cdot\vec u_{\upsilon_{\mathrm{hdd}}}>0$ and $0$ otherwise — with a convention on the measure-zero equator — is consistent within each context. The reason no extension exists is the scarcity of contexts: two rank-one idempotents of a qubit lie in a common context only if they are orthogonal. So the obstruction cannot be exhibited by the native unit alone; it requires a composite, and the smallest the framework supplies is two qubits.
+For the native qubit every context contains at most two orthogonal rank-one idempotents, $\tilde\Pi_{\mathrm{id},+}(\vec u_z)$ and $\tilde\Pi_{\mathrm{id},-}(\vec u_z)$, and the assignment $v_{\upsilon_{\mathrm{hdd}}}(\tilde\Pi_{\mathrm{id},\pm}(\vec u_z))=1$ when $\pm\vec u_z\cdot\vec u_{\upsilon_{\mathrm{hdd}}}>0$ and $0$ otherwise — with a convention on the measure-zero equator — is consistent within each context. The reason no extension exists is the scarcity of contexts: two rank-one idempotents of a qubit lie in a common context only if they are orthogonal. So the obstruction cannot be exhibited by the native unit alone; it requires a composite, and the smallest the framework supplies is two qubits.
 
 ### 3. Kochen–Specker: the statement and its hypothesis
 

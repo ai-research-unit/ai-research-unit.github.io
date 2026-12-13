@@ -105,7 +105,7 @@ The normalised Hermitian form, read through the scalar part, is $2\,\mathrm{Sc}(
 
 ### Cloning versus copying
 
-For an orthogonal family — for instance the two states of any idempotent basis $\{\tilde\Pi_{\mathrm{id},1}(\vec u),\tilde\Pi_{\mathrm{id},2}(\vec u)\}$ — cloning is possible: the $*$-unitary that copies in that basis, $\tilde Q(|0\rangle\otimes|0\rangle)=|0\rangle\otimes|0\rangle$, $\tilde Q(|1\rangle\otimes|0\rangle)=|1\rangle\otimes|1\rangle$, does the job. This is not quantum cloning but classical copying in a known basis, and it uses no information about the state beyond the bit that distinguishes the two orthogonal alternatives. The theorem's content is that the ability to copy in one basis confers no ability to copy in any other.
+For an orthogonal family — for instance the two states of any idempotent basis $\{\tilde\Pi_{\mathrm{id},+}(\vec u),\tilde\Pi_{\mathrm{id},-}(\vec u)\}$ — cloning is possible: the $*$-unitary that copies in that basis, $\tilde Q(|0\rangle\otimes|0\rangle)=|0\rangle\otimes|0\rangle$, $\tilde Q(|1\rangle\otimes|0\rangle)=|1\rangle\otimes|1\rangle$, does the job. This is not quantum cloning but classical copying in a known basis, and it uses no information about the state beyond the bit that distinguishes the two orthogonal alternatives. The theorem's content is that the ability to copy in one basis confers no ability to copy in any other.
 
 ## The Obstruction is Linearity
 

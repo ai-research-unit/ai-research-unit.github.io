@@ -98,15 +98,15 @@ For Bell-diagonal states the quantum mutual information is thus a function of th
 To extract classical information from a bipartite quantum state one must measure. A projective measurement on $B$ along a direction $\vec u$ has idempotents
 
 $$
-\tilde\Pi_{\mathrm{id},1,2} = \tfrac12\bigl(e_t \pm i\vec u\bigr) \quad\text{on }B,
+\tilde\Pi_{\mathrm{id},\pm} = \tfrac12\bigl(e_t \pm i\vec u\bigr) \quad\text{on }B,
 \qquad
- e_t\otimes\tilde\Pi_{\mathrm{id},1,2} \ \text{on } AB ,
+ e_t\otimes\tilde\Pi_{\mathrm{id},\pm} \ \text{on } AB ,
 $$
 
-with outcomes of probability $p_\pm = 4\,\mathrm{S}[(e_t\otimes\tilde\Pi_{\mathrm{id},1,2})\tilde{Ϛ}_{\Psi,AB}]$ at normalisation, and conditional states of $A$
+with outcomes of probability $p_\pm = 4\,\mathrm{S}[(e_t\otimes\tilde\Pi_{\mathrm{id},\pm})\tilde{Ϛ}_{\Psi,AB}]$ at normalisation, and conditional states of $A$
 
 $$
-\tilde{Ϛ}_{\Psi,A|\pm} = \frac{2\,\mathrm{S}_B\bigl[(e_t\otimes\tilde\Pi_{\mathrm{id},1,2})\tilde{Ϛ}_{\Psi,AB}(e_t\otimes\tilde\Pi_{\mathrm{id},1,2})\bigr]}{p_\pm}.
+\tilde{Ϛ}_{\Psi,A|\pm} = \frac{2\,\mathrm{S}_B\bigl[(e_t\otimes\tilde\Pi_{\mathrm{id},\pm})\tilde{Ϛ}_{\Psi,AB}(e_t\otimes\tilde\Pi_{\mathrm{id},\pm})\bigr]}{p_\pm}.
 $$
 
 The conditional entropy of $A$ given the measurement is $S(A|\{\tilde\Pi_{\mathrm{id}}\}) = \sum_\pm p_\pm S(\tilde{Ϛ}_{\Psi,A|\pm})$, and the **classical mutual information** extractable by that measurement is
@@ -286,7 +286,7 @@ with marginals $\tilde{Ϛ}_{\Psi,A} = \tilde{Ϛ}_{\Psi,B} = \tfrac12 e_t$ and en
 | $\tilde{Ϛ}_{\Psi,A} = 2\,\mathrm{S}_B\tilde{Ϛ}_{\Psi,AB}$, $\tilde{Ϛ}_{\Psi,B} = 2\,\mathrm{S}_A\tilde{Ϛ}_{\Psi,AB}$ | Marginal states |
 | $S(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\log_2\tilde{Ϛ}_{\Psi})$ | Von Neumann entropy (bits) |
 | $I(A:B) = S(\tilde{Ϛ}_{\Psi,A})+S(\tilde{Ϛ}_{\Psi,B})-S(\tilde{Ϛ}_{\Psi,AB})$ | Quantum mutual information |
-| $\tilde\Pi_{\mathrm{id},1,2} = \tfrac12(e_t\pm i\vec u)$ | Projective measurement on $B$ |
+| $\tilde\Pi_{\mathrm{id},\pm} = \tfrac12(e_t\pm i\vec u)$ | Projective measurement on $B$ |
 | $J(A\lvertB) = S(\tilde{Ϛ}_{\Psi,A})-S(A\rvert\{\tilde\Pi_{\mathrm{id}}\})$ | Classical mutual information |
 | $D(A\lvertB) = I(A:B)-\max J(A\rvertB)$ | Quantum discord |
 | $c_j = 4\,\mathrm{S}(\tilde{Ϛ}_{\Psi,AB}\tilde{H}_{\Psi,j}^{*})$ | Correlation coefficients |

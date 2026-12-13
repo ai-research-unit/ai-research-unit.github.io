@@ -312,9 +312,9 @@ so the line is closed under multiplication and inversion, and it is a subgroup o
 Every complete pair of idempotents gives a two-term writing with equal coefficients.
 
 $$
-\tilde Q=Q_t\tilde\Pi_{\mathrm{id},1}+Q_{t}\tilde\Pi_{\mathrm{id},2},\qquad
-\tilde\Pi_{\mathrm{id},1+}\tilde\Pi_{\mathrm{id},2}=e_t,\qquad
-\tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2}=0,
+\tilde Q=Q_t\tilde\Pi_{\mathrm{id},+}+Q_{t}\tilde\Pi_{\mathrm{id},-},\qquad
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad
+\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,
 $$
 
 and the pair is not determined by $\tilde Q$. The canonical corner decomposition attached to the element has one term, $\tilde Q=Q_te_t$; every two-term refinement is a choice.

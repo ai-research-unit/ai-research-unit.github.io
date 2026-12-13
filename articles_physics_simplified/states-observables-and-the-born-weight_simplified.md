@@ -20,10 +20,10 @@ The Hermitian form is positive definite (Euclidean); the quaternionic norm is in
 
 ### 2. An observable is an element, with two eigenvalues
 
-The spectral theorem here is one multiplication: with $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$ and the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\frac12(e_t\pm i\vec u)$,
+The spectral theorem here is one multiplication: with $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$ and the idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\frac12(e_t\pm i\vec u)$,
 
 $$
-\tilde H_\Psi=h_te_t+i\vec h_\Psi=(h_t+\lvert\vec h_\Psi\rvert)\tilde\Pi_{\mathrm{id},1}(\vec u_\Psi)+(h_t-\lvert\vec h_\Psi\rvert)\tilde\Pi_{\mathrm{id},2}(\vec u_\Psi),
+\tilde H_\Psi=h_te_t+i\vec h_\Psi=(h_t+\lvert\vec h_\Psi\rvert)\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)+(h_t-\lvert\vec h_\Psi\rvert)\tilde\Pi_{\mathrm{id},-}(\vec u_\Psi),
 $$
 
 because $(i\vec u)^{2}=e_t$ for a unit $\vec u$, so $i\vec u$ is a root of $+e_t$ and the halves of the axis are idempotents. The eigenvalues are $\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert$: two numbers per axis and one overall, all real. The idempotents are a two-sphere (one per unit direction), the axis is a parameter the algebra does not supply, and at $\vec h_\Psi=0$ the observable is central with coincident eigenvalues and no direction — a measurement of it gives the same number in every state.
@@ -54,7 +54,7 @@ $$
 \langle\tilde H_\Psi\rangle_{\tilde{Ϛ}_\Psi}=\frac{\langle\tilde{Ϛ}_\Psi,\tilde H_\Psi\rangle_*}{\langle\tilde{Ϛ}_\Psi,e_t\rangle_*}=\frac{\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde H_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_\Psi)}=h_t+\vec s_\Psi\cdot\vec h_\Psi ,
 $$
 
-the three-line derivation turning on the fact that the cross-product term of $\tilde{Ϛ}_\Psi\tilde H_\Psi$ is a real pure quaternion with no scalar part, so its sign cancels in the quotient. For a measurement along a unit axis $\vec u$ (the projector $\tilde\Pi_{\mathrm{id},1}(\vec u)$, eigenvalues one and zero),
+the three-line derivation turning on the fact that the cross-product term of $\tilde{Ϛ}_\Psi\tilde H_\Psi$ is a real pure quaternion with no scalar part, so its sign cancels in the quotient. For a measurement along a unit axis $\vec u$ (the projector $\tilde\Pi_{\mathrm{id},+}(\vec u)$, eigenvalues one and zero),
 
 $$
 p_\pm=\tfrac12(1\pm\vec u\cdot\vec s_\Psi),\qquad p_++p_-=1,

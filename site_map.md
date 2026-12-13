@@ -39,7 +39,7 @@
 ## Mathematics
 
 - [Introduction and Conventions](maths.html#introduction-and-conventions)
-- **[PART I : ALGEBRA](maths.html#part-i-algebra)**
+- [PART I : ALGEBRA](maths.html#part-i-algebra)
     - [Foundations of Algebra](maths.html#foundations-of-algebra)
     - [Groups](maths.html#groups)
     - [Rings and Fields](maths.html#rings-and-fields)
@@ -52,7 +52,7 @@
     - [Sesqualgebras](maths.html#sesqualgebras)
     - [Algebras with a degree-2 form](maths.html#algebras-with-a-degree-2-form)
     - [Sesqualgebras with a degree-2 form](maths.html#sesqualgebras-with-a-degree-2-form)
-- **[PART II : TOPOLOGY](maths.html#part-ii-topology)**
+- [PART II : TOPOLOGY](maths.html#part-ii-topology)
     - [Foundations of Topology](maths.html#foundations-of-topology)
     - [Topology on Groups](maths.html#topology-on-groups)
     - [Topology on Rings and Fields](maths.html#topology-on-rings-and-fields)
@@ -65,7 +65,7 @@
     - [Sheaves and Cohomology](maths.html#sheaves-and-cohomology)
     - [Algebraic Geometry](maths.html#algebraic-geometry)
     - [Geometric Topology](maths.html#geometric-topology)
-- **[PART III : ANALYSIS](maths.html#part-iii-analysis)**
+- [PART III : ANALYSIS](maths.html#part-iii-analysis)
     - [Foundations of Analysis](maths.html#foundations-of-analysis)
     - [Analysis on Groups](maths.html#analysis-on-groups)
     - [Analysis on Rings and Fields](maths.html#analysis-on-rings-and-fields)
@@ -78,7 +78,7 @@
     - [Probability and Ergodic Theory](maths.html#probability-and-ergodic-theory)
     - [Dynamical Systems](maths.html#dynamical-systems)
     - [Fractal Analysis](maths.html#fractal-analysis)
-- **[PART IV : GEOMETRY](maths.html#part-iv-geometry)**
+- [PART IV : GEOMETRY](maths.html#part-iv-geometry)
     - [Foundations of Geometry](maths.html#foundations-of-geometry)
     - [Geometry on Groups](maths.html#geometry-on-groups)
     - [Geometry on Rings and Fields](maths.html#geometry-on-rings-and-fields)
@@ -86,12 +86,12 @@
     - [Geometry on Algebras](maths.html#geometry-on-algebras)
     - [Synthesis of Geometry and Analysis](maths.html#synthesis-of-geometry-and-analysis)
     - [Fractal Geometry](maths.html#fractal-geometry)
-- **[PART V : CATALOGUES](maths.html#part-v-catalogues)**
+- [PART V : CATALOGUES](maths.html#part-v-catalogues)
     - [Catalogue of Algebra](maths.html#catalogue-of-algebra)
     - [Catalogue of Topology](maths.html#catalogue-of-topology)
     - [Catalogue of Analysis](maths.html#catalogue-of-analysis)
     - [Catalogue of Geometry](maths.html#catalogue-of-geometry)
-- **[PART VI : SYNTHETIC STUDIES](maths.html#part-vi-synthetic-studies)**
+- [PART VI : SYNTHETIC STUDIES](maths.html#part-vi-synthetic-studies)
     - [Booleans](maths.html#booleans)
     - [Natural Numbers](maths.html#natural-numbers)
     - [Integers](maths.html#integers)

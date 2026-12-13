@@ -38,7 +38,7 @@ $$
 \tilde{Ϛ}_{\Psi}^2 = \tilde{Ϛ}_{\Psi} \qquad \Longleftrightarrow \qquad |\vec s_{\Psi}| = 1 .
 $$
 
-For $\vec s_{\Psi} \neq 0$ the pure state is the rank-one Hermitian idempotent $\tilde\Pi_{\mathrm{id},1}(\vec u_s) = \tfrac{1}{2}(e_t + i\vec u_s)$, with $\vec u_s = \vec s_{\Psi}/|\vec s_{\Psi}|$ a unit pure real quaternion; the complementary idempotent $\tilde\Pi_{\mathrm{id},2}(\vec u_s) = \tfrac{1}{2}(e_t - i\vec u_s)$ corresponds to the antipodal point. The pure states are the boundary sphere of the Bloch ball, which is also the normalised slice of the future light cone of the biquaternion norm, since
+For $\vec s_{\Psi} \neq 0$ the pure state is the rank-one Hermitian idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u_s) = \tfrac{1}{2}(e_t + i\vec u_s)$, with $\vec u_s = \vec s_{\Psi}/|\vec s_{\Psi}|$ a unit pure real quaternion; the complementary idempotent $\tilde\Pi_{\mathrm{id},-}(\vec u_s) = \tfrac{1}{2}(e_t - i\vec u_s)$ corresponds to the antipodal point. The pure states are the boundary sphere of the Bloch ball, which is also the normalised slice of the future light cone of the biquaternion norm, since
 
 $$
 \langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac{1}{4}\left(1 - |\vec s_{\Psi}|^2\right)e_t .
@@ -73,8 +73,8 @@ The companion article *Quantum Channels and the Reversible/Irreversible Dichotom
 Let $\vec u$ be a unit pure real quaternion and let
 
 $$
-\tilde\Pi_{\mathrm{id},1}(\vec u) = \tfrac{1}{2}\left(e_t + i\vec u\right), \qquad
-\tilde\Pi_{\mathrm{id},2}(\vec u) = \tfrac{1}{2}\left(e_t - i\vec u\right)
+\tilde\Pi_{\mathrm{id},+}(\vec u) = \tfrac{1}{2}\left(e_t + i\vec u\right), \qquad
+\tilde\Pi_{\mathrm{id},-}(\vec u) = \tfrac{1}{2}\left(e_t - i\vec u\right)
 $$
 
 be the complementary idempotents along $\vec u$. For $p \in [0,1]$ the **dephasing channel** along $\vec u$ is
@@ -82,18 +82,18 @@ be the complementary idempotents along $\vec u$. For $p \in [0,1]$ the **dephasi
 $$
 Ξ_{\mathrm{deph},p}(\tilde{Ϛ}_{\Psi})
 = (1-p)\,\tilde{Ϛ}_{\Psi}
-+ p\left(\tilde\Pi_{\mathrm{id},1}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},2}\right).
++ p\left(\tilde\Pi_{\mathrm{id},+}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},-}\right).
 $$
 
 It is completely positive and trace preserving, with Kraus operators
 
 $$
 \tilde M_{\mathrm{kraus},0} = \sqrt{1-p}\,e_t, \qquad
-\tilde M_{\mathrm{kraus},1} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},1}(\vec u), \qquad
-\tilde M_{\mathrm{kraus},2} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},2}(\vec u),
+\tilde M_{\mathrm{kraus},1} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},+}(\vec u), \qquad
+\tilde M_{\mathrm{kraus},2} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},-}(\vec u),
 $$
 
-whose normalization $\sum_l \tilde M_{\mathrm{kraus},l}^{*} \tilde M_{\mathrm{kraus},l} = (1-p)e_t + p(\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2}) = e_t$ holds because the idempotents are Hermitian and complementary. The channel is **unital**: it fixes the maximally mixed state $\tilde{Ϛ}_{\Psi} = \tfrac12 e_t$, so it is not a depolarizing map that pushes states toward the centre; it is a map that pushes them toward an *axis*.
+whose normalization $\sum_l \tilde M_{\mathrm{kraus},l}^{*} \tilde M_{\mathrm{kraus},l} = (1-p)e_t + p(\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}) = e_t$ holds because the idempotents are Hermitian and complementary. The channel is **unital**: it fixes the maximally mixed state $\tilde{Ϛ}_{\Psi} = \tfrac12 e_t$, so it is not a depolarizing map that pushes states toward the centre; it is a map that pushes them toward an *axis*.
 
 On the Bloch vector the channel acts by
 
@@ -144,9 +144,9 @@ $$
 Its image is the **diameter** of the Bloch ball along $\vec u$: the set of states with $\vec s_{\Psi} \parallel \vec u$. It is non-$*$-unitary and it is idempotent, $(Ξ_{\mathrm{deph},1})^2 = Ξ_{\mathrm{deph},1}$. It is also **measure-and-forget**: measuring the observable $\alpha = i\vec u$ and discarding the outcome leaves precisely
 
 $$
-p_+\,\tilde\Pi_{\mathrm{id},1} + p_-\,\tilde\Pi_{\mathrm{id},2} = Ξ_{\mathrm{deph},1}(\tilde{Ϛ}_{\Psi}),
+p_+\,\tilde\Pi_{\mathrm{id},+} + p_-\,\tilde\Pi_{\mathrm{id},-} = Ξ_{\mathrm{deph},1}(\tilde{Ϛ}_{\Psi}),
 \qquad
-p_\pm = \frac{2\langle\tilde\Pi_{\mathrm{id},1,2},\tilde{Ϛ}_{\Psi}\rangle_{*}}{2\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}} = \frac{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1,2}\tilde{Ϛ}_{\Psi})}{2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})} = \tfrac12\left(1 \pm \vec u\cdot\vec s_{\Psi}\right),
+p_\pm = \frac{2\langle\tilde\Pi_{\mathrm{id},\pm},\tilde{Ϛ}_{\Psi}\rangle_{*}}{2\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}} = \frac{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}\tilde{Ϛ}_{\Psi})}{2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})} = \tfrac12\left(1 \pm \vec u\cdot\vec s_{\Psi}\right),
 $$
 
 the classical mixture of the two pointer outcomes. The star is inert on $\mathbb{B}_{\Psi}$, and the scalar part of the product is real and non-negative there, so $p_\pm\in[0,1]$. Full dephasing is a non-selective measurement: it records the populations $p_\pm$ and destroys the coherences, but it does not select one of the two outcomes. The output is a mixture, not a pure state.
@@ -179,7 +179,7 @@ $$
 
 which is a decreasing function of $|\vec s_{\Psi}|$, increases strictly for any state with $s_\perp \neq 0$.
 
-Two features of this trajectory matter for the projection question. First, the state leaves the sphere unless $s_\perp = 0$, i.e., unless it was already in the pointer basis. A generic pure state becomes mixed, and the idempotent it started as is deformed into a non-idempotent element; the only idempotents that survive full dephasing are the two pointer states $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$, at $s_\parallel = \pm1$. Second, the trajectory has a limit but the limit is reached only asymptotically: for every finite $r'_t$ with $0 < \exp(-\Gamma r'_t) < 1$, the transverse component is nonzero and the state is not in the image of the fully dephasing map. The "projection" onto the pointer axis is the $r'_t \to \infty$ endpoint of a contraction, not an operation performed at any finite time.
+Two features of this trajectory matter for the projection question. First, the state leaves the sphere unless $s_\perp = 0$, i.e., unless it was already in the pointer basis. A generic pure state becomes mixed, and the idempotent it started as is deformed into a non-idempotent element; the only idempotents that survive full dephasing are the two pointer states $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$, at $s_\parallel = \pm1$. Second, the trajectory has a limit but the limit is reached only asymptotically: for every finite $r'_t$ with $0 < \exp(-\Gamma r'_t) < 1$, the transverse component is nonzero and the state is not in the image of the fully dephasing map. The "projection" onto the pointer axis is the $r'_t \to \infty$ endpoint of a contraction, not an operation performed at any finite time.
 
 At full strength $p=1$, and only then, the contraction is total: the transverse component is annihilated, the image is the pointer diameter, and the map fixes its image pointwise. That is the precise sense in which the end product of complete decoherence is a projection of the Bloch ball onto a diameter. For $0 < p < 1$, the map is an *affine contraction toward that diameter*: its image is a squashed ellipsoid, strictly larger than the diameter, and its fixed-point set is the diameter itself.
 
@@ -198,10 +198,10 @@ It is worth being explicit that this is exact and not a metaphor: the condition 
 At $p = 1$ the channel itself is idempotent, and the projection metaphor becomes exact in a strong operator-algebraic sense. Write $A$ for the complex span of the two pointer idempotents,
 
 $$
-A = \left\{ z_+\,\tilde\Pi_{\mathrm{id},1}(\vec u) + z_-\,\tilde\Pi_{\mathrm{id},2}(\vec u) \;:\; z_\pm \in \mathbb{C} \right\},
+A = \left\{ z_+\,\tilde\Pi_{\mathrm{id},+}(\vec u) + z_-\,\tilde\Pi_{\mathrm{id},-}(\vec u) \;:\; z_\pm \in \mathbb{C} \right\},
 $$
 
-a two-dimensional commutative ${}^{*}$-subalgebra of $\mathbb{B}$, isomorphic to $\mathbb{C} \oplus \mathbb{C}$ — the algebra of operators diagonal in the pointer basis. Then $Ξ_{\mathrm{deph},1}$ has the following properties, all of them direct consequences of $\tilde\Pi_{\mathrm{id},1,2}^2 = \tilde\Pi_{\mathrm{id},1,2}$, $\tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2} = 0$, and $\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2} = e_t$:
+a two-dimensional commutative ${}^{*}$-subalgebra of $\mathbb{B}$, isomorphic to $\mathbb{C} \oplus \mathbb{C}$ — the algebra of operators diagonal in the pointer basis. Then $Ξ_{\mathrm{deph},1}$ has the following properties, all of them direct consequences of $\tilde\Pi_{\mathrm{id},\pm}^2 = \tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-} = 0$, and $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t$:
 
 1. **Idempotent:** $(Ξ_{\mathrm{deph},1})^2 = Ξ_{\mathrm{deph},1}$.
 2. **Scalar-part preserving:** $2\,\mathrm{Sc}(Ξ_{\mathrm{deph},1}(\tilde{Q})) = 2\,\mathrm{Sc}(\tilde{Q})$.
@@ -212,7 +212,7 @@ a two-dimensional commutative ${}^{*}$-subalgebra of $\mathbb{B}$, isomorphic to
 Properties 1–5 are the defining properties of the **conditional expectation that preserves the scalar part** onto $A$. Because the Hermitian form $2\langle\tilde H_\Psi,\tilde{Q}\rangle_{*} = 2(h_t\,Q_t + \vec h_\Psi\cdot\vec Q)$ is positive definite on $\mathbb{B}_{\Psi}$, property 5 says that, restricted to Hermitian elements, $Ξ_{\mathrm{deph},1}$ is exactly the **orthogonal projection** of $\mathbb{B}_{\Psi}$ onto the Hermitian part of $A$, namely $\mathrm{span}_{\mathbb{R}}\{e_t, i\vec u\}$: it is the closest pointer-diagonal operator to $\tilde{Q}$ in the Hilbert–Schmidt geometry. Equivalently, in the pointer basis,
 
 $$
-Ξ_{\mathrm{deph},1}(\tilde{Ϛ}_{\Psi}) = 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},1}(\vec u)\,\tilde{Ϛ}_{\Psi}\right)\tilde\Pi_{\mathrm{id},1}(\vec u) + 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},2}(\vec u)\,\tilde{Ϛ}_{\Psi}\right)\tilde\Pi_{\mathrm{id},2}(\vec u),
+Ξ_{\mathrm{deph},1}(\tilde{Ϛ}_{\Psi}) = 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},+}(\vec u)\,\tilde{Ϛ}_{\Psi}\right)\tilde\Pi_{\mathrm{id},+}(\vec u) + 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},-}(\vec u)\,\tilde{Ϛ}_{\Psi}\right)\tilde\Pi_{\mathrm{id},-}(\vec u),
 $$
 
 the diagonal part of $\tilde{Ϛ}_{\Psi}$ in that basis. This is the strongest sense in which "idempotent projection" is a correct description: full dephasing *is* a projection, in the exact sense of a conditional expectation that preserves the scalar part, and its image is the set of states diagonal in the pointer basis.
@@ -225,9 +225,9 @@ There is a further, sharper way to see that it is not a projection, which also l
 
 Two further caveats complete the honest accounting.
 
-First, the non-selective character. Full dephasing is a *measurement without selection*: it produces the mixture $p_+\tilde\Pi_{\mathrm{id},1} + p_-\tilde\Pi_{\mathrm{id},2}$ and does not choose between the outcomes. It is a projection in the operator-algebraic sense, not a collapse onto a single idempotent. The selective update $\tilde{Ϛ}_{\Psi} \mapsto \tilde\Pi_{\mathrm{id},1}$, discussed in *Quantum Physics in Biquaternionic Form*, is a different operation; decoherence as such does not perform it.
+First, the non-selective character. Full dephasing is a *measurement without selection*: it produces the mixture $p_+\tilde\Pi_{\mathrm{id},+} + p_-\tilde\Pi_{\mathrm{id},-}$ and does not choose between the outcomes. It is a projection in the operator-algebraic sense, not a collapse onto a single idempotent. The selective update $\tilde{Ϛ}_{\Psi} \mapsto \tilde\Pi_{\mathrm{id},+}$, discussed in *Quantum Physics in Biquaternionic Form*, is a different operation; decoherence as such does not perform it.
 
-Second, idempotency alone does not single out dephasing. The completely depolarizing map at full strength, $\tilde{Ϛ}_{\Psi} \mapsto \tfrac12 e_t$, is also idempotent and preserves the scalar part, and it is a conditional expectation onto the scalars. In general, a trace-preserving idempotent channel on a qubit is a conditional expectation onto a ${}^{*}$-subalgebra of $\mathbb{B}$ (its Hermitian part lying in $\mathbb{B}_{\Psi}$), and the nontrivial possibilities are the pointer subalgebras $A = \mathbb{C}\tilde\Pi_{\mathrm{id},1} \oplus \mathbb{C}\tilde\Pi_{\mathrm{id},2}$ (dephasing in some basis) and the scalars $\mathbb{C}e_t$ (full depolarization), together with the identity. So "idempotent projection" is a class, not a synonym for decoherence; what distinguishes dephasing within that class is that its fixed algebra is non-central, i.e., it selects a basis rather than erasing all directions alike.
+Second, idempotency alone does not single out dephasing. The completely depolarizing map at full strength, $\tilde{Ϛ}_{\Psi} \mapsto \tfrac12 e_t$, is also idempotent and preserves the scalar part, and it is a conditional expectation onto the scalars. In general, a trace-preserving idempotent channel on a qubit is a conditional expectation onto a ${}^{*}$-subalgebra of $\mathbb{B}$ (its Hermitian part lying in $\mathbb{B}_{\Psi}$), and the nontrivial possibilities are the pointer subalgebras $A = \mathbb{C}\tilde\Pi_{\mathrm{id},+} \oplus \mathbb{C}\tilde\Pi_{\mathrm{id},-}$ (dephasing in some basis) and the scalars $\mathbb{C}e_t$ (full depolarization), together with the identity. So "idempotent projection" is a class, not a synonym for decoherence; what distinguishes dephasing within that class is that its fixed algebra is non-central, i.e., it selects a basis rather than erasing all directions alike.
 
 ## Pointer Basis and Einselection
 
@@ -235,18 +235,18 @@ The dephasing channel is specified by a single unit vector $\vec u$, and everyth
 
 The algebra supports the following statements once $\vec u$ is fixed.
 
-- **The pointer basis is a commutative subalgebra.** The two idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$ commute and generate $A \cong \mathbb{C}\oplus\mathbb{C}$. These are the minimal projections of $A$, and they are the only pure states fixed by the channel: the states on the pointer diameter that are pure are exactly $\vec s_{\Psi} = \pm\vec u$.
-- **The pointer states are the robust states.** Under $Ξ_{\mathrm{deph},p}$, the fixed states for every $p \in (0,1]$ are exactly the pointer-diagonal states $s_\perp = 0$; the populations of the pointer idempotents are invariants, $p_\pm=\langle\tilde\Pi_{\mathrm{id},1,2},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1,2}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, whose numerator is $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1,2}\tilde{Ϛ}_{\Psi}^{*})$, while the coherences between them decay. The pointer states are the states whose measurement statistics are unaffected by the channel; superpositions are not.
-- **The channel is invariant under the pointer phase rotation.** $Ξ_{\mathrm{deph},p}$ commutes with conjugation by $\exp(-i\theta_{\mathrm{cen}}\alpha)$ with $\theta_{\mathrm{cen}}$ real, $\alpha = i\vec u$, the one-parameter group of unitaries that fixes $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$. The symmetry group of the pointer basis is the $\mathrm{U}(1)$ generated by the pointer observable $\alpha = i\vec u$; the pointer idempotents are precisely the pure states invariant under it.
+- **The pointer basis is a commutative subalgebra.** The two idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ commute and generate $A \cong \mathbb{C}\oplus\mathbb{C}$. These are the minimal projections of $A$, and they are the only pure states fixed by the channel: the states on the pointer diameter that are pure are exactly $\vec s_{\Psi} = \pm\vec u$.
+- **The pointer states are the robust states.** Under $Ξ_{\mathrm{deph},p}$, the fixed states for every $p \in (0,1]$ are exactly the pointer-diagonal states $s_\perp = 0$; the populations of the pointer idempotents are invariants, $p_\pm=\langle\tilde\Pi_{\mathrm{id},\pm},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, whose numerator is $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}\tilde{Ϛ}_{\Psi}^{*})$, while the coherences between them decay. The pointer states are the states whose measurement statistics are unaffected by the channel; superpositions are not.
+- **The channel is invariant under the pointer phase rotation.** $Ξ_{\mathrm{deph},p}$ commutes with conjugation by $\exp(-i\theta_{\mathrm{cen}}\alpha)$ with $\theta_{\mathrm{cen}}$ real, $\alpha = i\vec u$, the one-parameter group of unitaries that fixes $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$. The symmetry group of the pointer basis is the $\mathrm{U}(1)$ generated by the pointer observable $\alpha = i\vec u$; the pointer idempotents are precisely the pure states invariant under it.
 
 What the algebra does **not** supply is which $\vec u$ is selected. The direction is an input to the dephasing channel, not an output of it. In the physical account of einselection, $\vec u$ is determined by the system–environment interaction: the environment couples to a particular observable, and the pointer basis is the eigenbasis of that observable, the basis in which the interaction is diagonal. The biquaternion framework represents the *consequence* of that coupling — the channel $Ξ_{\mathrm{deph},p}$ and the subalgebra $A$ — but it contains no dynamics of system–environment coupling from which $\vec u$ could be derived. The framework therefore supports the *structure* of einselection (a preferred commutative subalgebra, stable idempotents, decaying coherences) without deriving the *selection* (why that subalgebra). That limitation is intrinsic to the operational interpretation, in which the channel is the data and the environment is not described.
 
 ## The Measurement Problem as an Element Count
 
-**The reformulation, in one paragraph.** Fix a state $\tilde\varrho_\Psi$ and a pointer axis $\vec u$. Two conditions are imposed on the post-measurement element: **(i)** it is diagonal in the pointer basis — it carries no coherence between $\tilde\Pi_{\mathrm{id},1}(\vec u)$ and $\tilde\Pi_{\mathrm{id},2}(\vec u)$; **(ii)** it has the correct weights $p_\pm=\tfrac12(1\pm\vec u\cdot\vec s_\Psi)$. The element satisfying both is
+**The reformulation, in one paragraph.** Fix a state $\tilde\varrho_\Psi$ and a pointer axis $\vec u$. Two conditions are imposed on the post-measurement element: **(i)** it is diagonal in the pointer basis — it carries no coherence between $\tilde\Pi_{\mathrm{id},+}(\vec u)$ and $\tilde\Pi_{\mathrm{id},-}(\vec u)$; **(ii)** it has the correct weights $p_\pm=\tfrac12(1\pm\vec u\cdot\vec s_\Psi)$. The element satisfying both is
 
 $$
-\tilde\varrho_{\Psi,d}=\tfrac12\left(1+\vec u\cdot\vec s_\Psi\right)\tilde\Pi_{\mathrm{id},1}(\vec u)+\tfrac12\left(1-\vec u\cdot\vec s_\Psi\right)\tilde\Pi_{\mathrm{id},2}(\vec u),
+\tilde\varrho_{\Psi,d}=\tfrac12\left(1+\vec u\cdot\vec s_\Psi\right)\tilde\Pi_{\mathrm{id},+}(\vec u)+\tfrac12\left(1-\vec u\cdot\vec s_\Psi\right)\tilde\Pi_{\mathrm{id},-}(\vec u),
 $$
 
 **and it is the unique one.**
@@ -255,7 +255,7 @@ $$
 
 **The one case where the difference disappears.** At $|\vec u\cdot\vec s_\Psi|=1$ — a pure state aligned with the pointer axis — the mixture **is** an endpoint. That is the case of every textbook collapse example: the state measured is an eigenstate of the measured observable, so the "collapse" moves the state nowhere, and the selection step is invisible because it agrees with the statistics. **The collapse postulate looks harmless precisely where it is vacuous**, and every informative measurement is off-axis, where the two conditions disagree with any single outcome.
 
-**What the algebra does and does not contain.** It contains the reversible evolution $\tilde\varrho\mapsto\tilde r\tilde\varrho\tilde r^{*}$; the two conditional updates $\tilde\varrho\mapsto p_\pm\tilde\Pi_{\mathrm{id},\pm}$, normalised to the idempotent itself; and their statistical average, which is $\tilde\varrho_{\Psi,d}$ above. It contains **no element and no operation carrying the index $\pm$**: no element selects $\tilde\Pi_{\mathrm{id},1}$ over $\tilde\Pi_{\mathrm{id},2}$, and none selects the $*$-unitary branch over the idempotent branch. **The state determines the numbers but not which outcome**, and that sentence, translated into the algebra, is "the outcome index is not an algebraic coordinate".
+**What the algebra does and does not contain.** It contains the reversible evolution $\tilde\varrho\mapsto\tilde r\tilde\varrho\tilde r^{*}$; the two conditional updates $\tilde\varrho\mapsto p_\pm\tilde\Pi_{\mathrm{id},\pm}$, normalised to the idempotent itself; and their statistical average, which is $\tilde\varrho_{\Psi,d}$ above. It contains **no element and no operation carrying the index $\pm$**: no element selects $\tilde\Pi_{\mathrm{id},+}$ over $\tilde\Pi_{\mathrm{id},-}$, and none selects the $*$-unitary branch over the idempotent branch. **The state determines the numbers but not which outcome**, and that sentence, translated into the algebra, is "the outcome index is not an algebraic coordinate".
 
 **What the reformulation changes.** It does not solve the problem; it **relocates** it. The question stops being "when does a superposition collapse" — a question about a process the algebra never contains — and becomes **"does any element carry the outcome index"**, a question about a set, whose answer is a clean and checkable no. That is the honest exchange: **a postulate removed from the axioms and replaced by a definite negative statement about the algebra.** Nothing predictive is lost, because no prediction ever used the index: the Born weights, the dephasing channel and every cross section are functions of $\tilde\varrho_\Psi$ alone.
 
@@ -269,7 +269,7 @@ The dephasing channel answers that question in a precise and limited way. Two ob
 
 First, full dephasing *is* the operation the classical side of the criterion uses. At $p=1$, $Ξ_{\mathrm{deph},1}$ is a non-selective idempotent operation on the partition: it is a projective measurement followed by discarding the outcome. An idempotent acting on one partition, with a $*$-unitary filter on the other, is exactly the classical pattern $\tilde Q_A \otimes \tilde\Pi_{\mathrm{id},B}$ of the divide article. So the fully decohered partition has, operationally, the classical profile: its only idempotent measurements are the commuting pointer ones, and its remaining structure is a classical probability distribution over them.
 
-Second, partial dephasing explains how a partition gets there. For $0<p<1$, the coherence that the quantum case requires — the transverse Bloch components, which make two non-commuting measurements jointly informative — is damped but not erased. The map is a contraction toward the pointer diameter, and for every $0<p\le1$ the only pure states in its image are the two pointer idempotents; in the coarse-grained description, therefore, the idempotents surviving on a decohered partition are $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$, which commute and span only a commutative subalgebra, so no two *incompatible* idempotents remain and the partition's state space has become a classical simplex. In this operational sense the count of usable idempotents is indeed dynamical, as the divide article conjectured.
+Second, partial dephasing explains how a partition gets there. For $0<p<1$, the coherence that the quantum case requires — the transverse Bloch components, which make two non-commuting measurements jointly informative — is damped but not erased. The map is a contraction toward the pointer diameter, and for every $0<p\le1$ the only pure states in its image are the two pointer idempotents; in the coarse-grained description, therefore, the idempotents surviving on a decohered partition are $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$, which commute and span only a commutative subalgebra, so no two *incompatible* idempotents remain and the partition's state space has become a classical simplex. In this operational sense the count of usable idempotents is indeed dynamical, as the divide article conjectured.
 
 Two qualifications keep this honest. First, decoherence does not remove the idempotents from the algebra; it removes the *coherences between them* from the state. The non-commuting idempotents still exist mathematically; what fails is that a decohered state cannot support the kind of joint-measurement structure the quantum case needs. Second, the divide article's structural refinement — that quantum non-separability lives in a *fundamental* element of $\mathbb{B}_{\Psi}^{\otimes n}$ while classical non-separability lives in a *derived* coherence matrix — is echoed here but with a caveat. Decoherence makes the reduced/system state a classical probability distribution over pointer idempotents, which has the profile of a derived element. But by Stinespring dilation the full system-plus-environment state remains a fundamental state of a larger algebra; the classicality is a feature of the discarded description, not of the world. The framework can express that, but it does not supply the environment that would make it a physical statement rather than a formal one.
 
@@ -367,21 +367,21 @@ One many-qubit case belongs here because a source overstates it. The singlet $\l
 | $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Scalar imaginary, $i^2 = -1$ |
 | $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ | State with Bloch vector $\vec s_{\Psi}$, $\lvert\vec s_{\Psi}\rvert\leq1$ |
-| $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t \pm i\vec u)$ | Pointer idempotents (pure states along $\vec u$) |
+| $\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac12(e_t \pm i\vec u)$ | Pointer idempotents (pure states along $\vec u$) |
 | $2\,\mathrm{Sc}(\tilde Q)$ | Twice the scalar part, the number the old trace symbol carried |
 | $2\langle\tilde\Pi_{\mathrm{id}},\tilde Q_\Psi\rangle_{*} = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi)$ | Born weight of $\tilde\Pi_{\mathrm{id}}$ in the state $\tilde Q_\Psi$ |
 | $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^2) = \tfrac12(1 + \lvert\vec s_{\Psi}\rvert^2)$ | Purity |
 | $\tilde{Ϛ}_{\Psi}^2 - \tilde{Ϛ}_{\Psi} = \tfrac14(\lvert\vec s_{\Psi}\rvert^2-1)e_t$ | Deviation from idempotency (mixedness) |
 | $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac14(1-\lvert\vec s_{\Psi}\rvert^2)e_t$ | Biquaternion norm (positivity condition) |
 | $Ξ_{\mathrm{deph},p}$ | Dephasing channel of strength $p \in [0,1]$ along $\vec u$ |
-| $Ξ_{\mathrm{deph},p}(\tilde{Ϛ}_{\Psi}) = (1-p)\tilde{Ϛ}_{\Psi} + p(\tilde\Pi_{\mathrm{id},1}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},2})$ | Dephasing action on states |
-| $\tilde M_{\mathrm{kraus},0} = \sqrt{1-p}\,e_t,\ \tilde M_{\mathrm{kraus},1,2} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},1,2}$ | Kraus operators of dephasing |
+| $Ξ_{\mathrm{deph},p}(\tilde{Ϛ}_{\Psi}) = (1-p)\tilde{Ϛ}_{\Psi} + p(\tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},-})$ | Dephasing action on states |
+| $\tilde M_{\mathrm{kraus},0} = \sqrt{1-p}\,e_t,\ \tilde M_{\mathrm{kraus},1,2} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},\pm}$ | Kraus operators of dephasing |
 | $\vec s_{\Psi} \mapsto (1-p)\vec s_{\Psi} + p(\vec u\cdot\vec s_{\Psi})\vec u$ | Dephasing action on the Bloch vector |
 | $Ξ_{\mathrm{deph},p} \circ Ξ_{\mathrm{deph},q} = Ξ_{\mathrm{deph},p+q-pq}$ | Composition law |
 | $\alpha = i\vec u$, $\alpha^2 = e_t$ | Pointer observable |
 | $\alpha\otimes e_t+e_t\otimes\alpha$ | Collective dephasing generator (total spin) |
 | $\lvert\tilde{Ξ}_\rangle = \tfrac{1}{\sqrt2}(\lvert01\rangle-\lvert10\rangle)$ | Singlet; decoherence-free for collective dephasing |
-| $A = \mathbb{C}\tilde\Pi_{\mathrm{id},1} \oplus \mathbb{C}\tilde\Pi_{\mathrm{id},2}$ | Pointer (commutative) subalgebra |
+| $A = \mathbb{C}\tilde\Pi_{\mathrm{id},+} \oplus \mathbb{C}\tilde\Pi_{\mathrm{id},-}$ | Pointer (commutative) subalgebra |
 | $S(\tilde{Ϛ}_{\Psi}) = -\eta_{+}\log\eta_{+} - \eta_{-}\log\eta_{-}$ | Von Neumann entropy, $\eta_{\pm} = \tfrac12(1\pm\lvert\vec s_{\Psi}\rvert)$ |
 | $Ξ(\tilde{Ϛ}_{\Psi}) = \sum_l \tilde M_{\mathrm{kraus},l}\tilde{Ϛ}_{\Psi}\tilde M_{\mathrm{kraus},l}^{*}$ | Kraus representation of a channel |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |

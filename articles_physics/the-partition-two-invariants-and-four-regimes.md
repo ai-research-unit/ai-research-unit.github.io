@@ -176,7 +176,7 @@ $$
 The product of two unipotents leaves its regime, and its type is decided by one number.
 
 $$
-T=U_1U_2,\qquad U_i=e_t+\vec\Pi_{\mathrm{nil},i},\qquad \vec\Pi_{\mathrm{nil},i}^{2}=0,\qquad s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2},
+T=U_+U_-,\qquad U_{\pm}=e_t+\vec\Pi_{\mathrm{nil},\pm},\qquad \vec\Pi_{\mathrm{nil},\pm}^{2}=0,\qquad s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-},
 $$
 
 $$
@@ -430,11 +430,11 @@ A unipotent is $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a no
 The product of two of them stays in the norm-one slice and leaves the wall.
 
 $$
-T=U_1U_2=e_t+\vec\Pi_{\mathrm{nil},1+}\vec\Pi_{\mathrm{nil},2+}\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2},\qquad \operatorname{Tr}T=2+t,\qquad \det T=1,
+T=U_+U_-=e_t+\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-},\qquad \operatorname{Tr}T=2+t,\qquad \det T=1,
 $$
 
 $$
-p_T(\eta)=\eta^{2}-(2+t)\eta+1,\qquad t=2\,\mathrm{Sc}(\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2})=-2s,\qquad s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2} .
+p_T(\eta)=\eta^{2}-(2+t)\eta+1,\qquad t=2\,\mathrm{Sc}(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-})=-2s,\qquad s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-} .
 $$
 
 So the product is described by one complex number, and the criterion is one equation.
@@ -443,7 +443,7 @@ $$
 Q_t(T)=1+\frac{t}{2}=1-s,\qquad B^{2}(T)=-\frac{t(t+4)}{4}=s(2-s).
 $$
 
-The product is regular exactly when $s\notin\{0,2\}$. At $s=0$ the single eigenvalue is $1$: the product is $e_t$ when $\vec\Pi_{\mathrm{nil},2}=-\vec\Pi_{\mathrm{nil},1}$ and a non-trivial unipotent otherwise. At $s=2$ the single eigenvalue is $-1$ and the product is $-e_t$ times a non-trivial unipotent. The element $-e_t$ itself cannot occur, because a unipotent has scalar part one.
+The product is regular exactly when $s\notin\{0,2\}$. At $s=0$ the single eigenvalue is $1$: the product is $e_t$ when $\vec\Pi_{\mathrm{nil},-}=-\vec\Pi_{\mathrm{nil},+}$ and a non-trivial unipotent otherwise. At $s=2$ the single eigenvalue is $-1$ and the product is $-e_t$ times a non-trivial unipotent. The element $-e_t$ itself cannot occur, because a unipotent has scalar part one.
 
 On the regular set the type is decided by the interval and not by the sign.
 
@@ -462,8 +462,8 @@ The warning is worth a sentence of its own. A positive pairing does not mean the
 Two pairings of the same nilpotent give the two regular types.
 
 $$
-\vec\Pi_{\mathrm{nil},1}=\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad
-\vec\Pi_{\mathrm{nil},2}=-\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad s=\frac{1}{2} .
+\vec\Pi_{\mathrm{nil},+}=\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad
+\vec\Pi_{\mathrm{nil},-}=-\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad s=\frac{1}{2} .
 $$
 
 Both are pure nilpotents, the pairing is one half, and the product is
@@ -477,7 +477,7 @@ which is elliptic: the eigenvalues are the sixth roots of unity.
 Replacing the second nilpotent by its negative gives the other type.
 
 $$
-\vec\Pi_{\mathrm{nil},3}=-\vec\Pi_{\mathrm{nil},2},\qquad s=-\frac{1}{2},\qquad Q_t=\frac{3}{2},\qquad B^{2}=-\frac{5}{4},\qquad \eta_{\pm}=\frac{3\pm\sqrt{5}}{2},
+\vec\Pi_{\mathrm{nil},-}\mapsto-\vec\Pi_{\mathrm{nil},-},\qquad s=-\frac{1}{2},\qquad Q_t=\frac{3}{2},\qquad B^{2}=-\frac{5}{4},\qquad \eta_{\pm}=\frac{3\pm\sqrt{5}}{2},
 $$
 
 which is hyperbolic: real, reciprocal and positive. The two products differ only in the pairing of the two nilpotent parts, and that difference is the difference between a rotation and a boost.
@@ -612,7 +612,7 @@ The boundary. The identity is algebraic and it says nothing about a dynamics. Th
 
 ### I.10.j — Two One-Mode Motions Compose into a Two-Mode One
 
-Read: $U_1U_2$ with $U_i=e_t+\vec\Pi_{\mathrm{nil},i}$, both defective, and $B^{2}(U_1U_2)=s(2-s)$.
+Read: $U_+U_-$ with $U_{\pm}=e_t+\vec\Pi_{\mathrm{nil},\pm}$, both defective, and $B^{2}(U_+U_-)=s(2-s)$.
 
 The defect is not inherited. Two elements of the spectral wall compose into an element off it whenever $s\notin\{0,2\}$, and the product is invertible with two distinct eigenvalues.
 
@@ -721,7 +721,7 @@ The three statements to carry away are these. The partition is by two independen
 | $\Sigma_{\mathrm{s},10}$, $\Sigma_{\mathrm{J},10}$ | the scalar line and the Jordan part |
 | $\vec\Pi_{\mathrm{nil}}$ | a non-zero pure nilpotent, $\vec\Pi_{\mathrm{nil}}^{2}=0$ |
 | $U=e_t+\vec\Pi_{\mathrm{nil}}$ | a unipotent: a unit of norm one with the double eigenvalue $1$ |
-| $s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$ | the pairing of two nilpotent parts, with $t=-2s$ |
+| $s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-}$ | the pairing of two nilpotent parts, with $t=-2s$ |
 | $L_{\tilde Q}$ | left multiplication, of rank $4$, $2$ or $0$ |
 | $\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*}$ | the sandwich, singular exactly on $\mathcal N$ |
 | $\mathrm{ad}_{\tilde Q}$ | the inner derivation, nilpotent exactly on $\mathcal S$ |

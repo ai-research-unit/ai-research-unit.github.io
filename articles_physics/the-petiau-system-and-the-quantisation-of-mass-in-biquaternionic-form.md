@@ -262,7 +262,7 @@ The empirical side is kept separate: **Barut's** formula $M(N)=M_e\bigl(1+\tfrac
 | $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*},\ \tilde m_{\mathrm{fld}}^{*}\tilde m_{\mathrm{fld}}$ | Mass-squared operators of $\tilde Q_1$ and $\tilde Q_2$ |
 | $\det\mathsf{M}_2(\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*})=\lvert\langle\tilde m_{\mathrm{fld}}\rangle_{\natural}\rvert^2$ | Determinant identity; vanishing forces a massless mode |
 | $\sigma=\tfrac12(e_t+i\vec u_{\jmath})$ | Idempotent (nullquat), $\sigma^2=\sigma$, $\langle \sigma\rangle_{\natural}=0$ |
-| $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\tfrac12(e_t\pm i\vec u)$ | Hermitian idempotents; mass eigenvalues $1,0$ |
+| $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$ | Hermitian idempotents; mass eigenvalues $1,0$ |
 | $\vec e_x+i\vec e_y$ | Singular mass field; mass-squareds $4,0$ |
 | $\mathrm{sn}(z,k),\ \mathrm{cn}(z,k)$ | Jacobi elliptic functions of modulus $k$ |
 | $k\in[0,1]$ | Modulus; $k=0$ de Broglie, $k=1$ soliton |

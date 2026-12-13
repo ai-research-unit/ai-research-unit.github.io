@@ -86,7 +86,7 @@ with $L$ the left multiplication, $\mathrm{Sd}$ the sandwich and $\mathrm{ad}$ t
 The product of two unipotents leaves its regime, and its type is decided by one complex number:
 
 $$
-T=U_1U_2,\qquad U_i=e_t+\vec\Pi_{\mathrm{nil},i},\qquad \vec\Pi_{\mathrm{nil},i}^{2}=0,\qquad s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2},
+T=U_+U_-,\qquad U_{\pm}=e_t+\vec\Pi_{\mathrm{nil},\pm},\qquad \vec\Pi_{\mathrm{nil},\pm}^{2}=0,\qquad s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-},
 $$
 
 $$

@@ -9,7 +9,7 @@
 
 ### 1. The state space, and the biquaternion norm as depth inside the cone
 
-A state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})\in\mathbb{B}_{\Psi}$ with $\vec s_{\Psi}=r_1\vec e_x+r_2\vec e_y+r_3\vec e_z\in\mathbb{R}^{3}$ the Bloch vector ($e_t$ the algebra's unit); its scalar part is real, its vector part purely imaginary, and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$. Positivity is exactly the closed unit ball, $\tilde{Ϛ}_{\Psi}\ge0\Leftrightarrow\lvert\vec s_{\Psi}\rvert\le1$, so the states form the Bloch ball, whose boundary sphere is the pure states, the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\tfrac12(e_t\pm i\vec u)$, $\lvert\vec u\rvert=1$, $\tilde\Pi_{\mathrm{id},1,2}^{2}=\tilde\Pi_{\mathrm{id},1,2}$, with $\tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2}=0$ and $\tilde\Pi_{\mathrm{id},1}+\tilde\Pi_{\mathrm{id},2}=e_t$.
+A state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})\in\mathbb{B}_{\Psi}$ with $\vec s_{\Psi}=r_1\vec e_x+r_2\vec e_y+r_3\vec e_z\in\mathbb{R}^{3}$ the Bloch vector ($e_t$ the algebra's unit); its scalar part is real, its vector part purely imaginary, and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$. Positivity is exactly the closed unit ball, $\tilde{Ϛ}_{\Psi}\ge0\Leftrightarrow\lvert\vec s_{\Psi}\rvert\le1$, so the states form the Bloch ball, whose boundary sphere is the pure states, the idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$, $\lvert\vec u\rvert=1$, $\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm}$, with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$.
 
 The biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath}Q_{\imath}^{2}$ evaluates on a state to a scalar multiple of the identity:
 
@@ -26,16 +26,16 @@ The logarithm exists exactly on the invertibles $\mathbb{B}^{\times}=\{\tilde Q:
 In its own basis, with $\vec u_s=\vec s_{\Psi}/\lvert\vec s_{\Psi}\rvert$,
 
 $$
-\tilde{Ϛ}_{\Psi}=\eta_{+}\tilde\Pi_{\mathrm{id},1}(\vec u_s)+\eta_{-}\tilde\Pi_{\mathrm{id},2}(\vec u_s),\qquad \eta_{\pm}=\tfrac12(1\pm\lvert\vec s_{\Psi}\rvert),
+\tilde{Ϛ}_{\Psi}=\eta_{+}\tilde\Pi_{\mathrm{id},+}(\vec u_s)+\eta_{-}\tilde\Pi_{\mathrm{id},-}(\vec u_s),\qquad \eta_{\pm}=\tfrac12(1\pm\lvert\vec s_{\Psi}\rvert),
 $$
 
-the classical probabilities of the two pointer outcomes, non-negative and summing to one; $\log\tilde{Ϛ}_{\Psi}=(\log\eta_{+})\tilde\Pi_{\mathrm{id},1}+(\log\eta_{-})\tilde\Pi_{\mathrm{id},2}$ is the principal branch, and with $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1,2})=\tfrac12$,
+the classical probabilities of the two pointer outcomes, non-negative and summing to one; $\log\tilde{Ϛ}_{\Psi}=(\log\eta_{+})\tilde\Pi_{\mathrm{id},+}+(\log\eta_{-})\tilde\Pi_{\mathrm{id},-}$ is the principal branch, and with $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm})=\tfrac12$,
 
 $$
 \mathcal{S}(\tilde{Ϛ}_{\Psi})=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=-\eta_{+}\log\eta_{+}-\eta_{-}\log\eta_{-}=h(\lvert\vec s_{\Psi}\rvert),\qquad h(r_x)=-\tfrac{1+r_x}{2}\log\tfrac{1+r_x}{2}-\tfrac{1-r_x}{2}\log\tfrac{1-r_x}{2},
 $$
 
-with $h(0)=\log2$ and $h(1)=0$. A real number, computed from the algebra's product, logarithm and trace — the classical Shannon entropy of the two-outcome distribution. Checked on the interior superposition $\tilde{Ϛ}_{\Psi}=\tfrac12(\tilde\Pi_{\mathrm{id},1}(\vec e_x)+\tilde\Pi_{\mathrm{id},1}(\vec e_y))$, where $\lvert\vec s_{\Psi}\rvert=1/\sqrt2$ and both routes give
+with $h(0)=\log2$ and $h(1)=0$. A real number, computed from the algebra's product, logarithm and trace — the classical Shannon entropy of the two-outcome distribution. Checked on the interior superposition $\tilde{Ϛ}_{\Psi}=\tfrac12(\tilde\Pi_{\mathrm{id},+}(\vec e_x)+\tilde\Pi_{\mathrm{id},+}(\vec e_y))$, where $\lvert\vec s_{\Psi}\rvert=1/\sqrt2$ and both routes give
 
 $$
 \mathcal{S}=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=0.4164955307\ldots,
@@ -59,10 +59,10 @@ The entropy of a state is a function of its biquaternion norm and of nothing els
 
 A coarse-graining is a map $\Xi:\mathbb{B}_{\Psi}\to\mathbb{B}_{\Psi}$ with four conditions, each operational: linearity (a coarse-graining of a mixture is the mixture of coarse-grainings, the description acting on the preparation); complete positivity (positivity preserved jointly with any reference system, which distinguishes a physical operation); preservation of the scalar part, $2\,\mathrm{Sc}(\Xi(\tilde{Ϛ}_{\Psi}))=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, equivalently $\Xi^{*}(e_t)=e_t$, so a state goes to a state; and idempotency and unitality, $\Xi\circ\Xi=\Xi$ (discarding a distinction twice is discarding it once) and $\Xi(e_t)=e_t$ (the maximally mixed state is already as coarse as possible).
 
-Such a map is a conditional expectation: it projects the state space onto the states of a commutative subalgebra — the quantities the description retains. For a single qubit the commutative subalgebras are two-dimensional, generated by a pair of orthogonal idempotents, and the expectation onto the one generated by $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$ is the fully dephasing map
+Such a map is a conditional expectation: it projects the state space onto the states of a commutative subalgebra — the quantities the description retains. For a single qubit the commutative subalgebras are two-dimensional, generated by a pair of orthogonal idempotents, and the expectation onto the one generated by $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ is the fully dephasing map
 
 $$
-\Xi_{\vec u}(\tilde{Ϛ}_{\Psi})=\tilde\Pi_{\mathrm{id},1}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},1}(\vec u)+\tilde\Pi_{\mathrm{id},2}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},2}(\vec u),
+\Xi_{\vec u}(\tilde{Ϛ}_{\Psi})=\tilde\Pi_{\mathrm{id},+}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+}(\vec u)+\tilde\Pi_{\mathrm{id},-}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},-}(\vec u),
 $$
 
 which on the Bloch vector acts by $\vec s_{\Psi}\mapsto(\vec u\cdot\vec s_{\Psi})\vec u$, annihilating the transverse component and retaining the axial one; the image is the diameter of the ball along $\vec u$, the classical bit retained.

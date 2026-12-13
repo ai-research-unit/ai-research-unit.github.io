@@ -138,7 +138,7 @@ verified for all sixteen pairs $(\imath,\jmath)$ and likewise for $P_R$. The ind
 The two nilpotents are not independent. Their sum and their product were verified,
 
 $$
-\vec\Pi_{\mathrm{nil},1+}\vec\Pi_{\mathrm{nil},-}=i\vec e_x,\qquad
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=i\vec e_x,\qquad
 \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r}),\qquad
 \tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+} ,
 $$
