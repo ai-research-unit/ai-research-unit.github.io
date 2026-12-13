@@ -233,6 +233,8 @@ The physical meaning is that entanglement is one kind of quantum correlation and
 
 **4. Many parties.** For three and more subsystems there are several inequivalent discord-like measures. What is their form in $\mathbb{B}^{\otimes n}$, and does the reduction over one factor suffice to define them?
 
+*Reading of the symbol.* $\mathbb{B}^{\otimes n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$; the reading of the register is fixed in [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html).
+
 **5. Empirical content.** Discord in biquaternion form is the standard quantity transcribed; it predicts nothing new.
 
 ## Situation in Case of a Particular Spatial Direction

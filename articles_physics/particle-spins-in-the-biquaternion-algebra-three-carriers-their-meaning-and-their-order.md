@@ -270,7 +270,7 @@ The order is a cost and not a rank. The thinnest band in the menu is the one tha
 - [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html), for the catalogue, the closures and the proof that a fourth carrier does not exist.
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), [The Spin-Half Spaces](the-spin-half-spaces.html) and [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the three carriers each read on its own.
 - §*Spin Is the Casimir Label, and the Arrow Is a Shadow* and §*Why These Two Structures and Not Another Pair*, above, for the same three values read as Casimir labels and for the dimension count that forces two lists.
-- [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-composition-entanglement-and-entropy.html), for the commutant and the superselection structure.
+- [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the commutant and the superselection structure.
 - [Integer Spin Quantization and the Adjoint Action on the Material Sector](the-spin-statistics-theorem-in-biquaternionic-form.html), for the quantization of the adjoint carrier.
 - [The Covariant Derivative and Connection in Biquaternionic Form](the-covariant-derivative-and-connection-in-biquaternionic-form.html), for the connection as the carrier's field.
 - [The Chiral Theory and the Lagrangian: The Pion and the Decay Constant](the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html), for the pion as a unit quaternion and the diagonal adjoint case.

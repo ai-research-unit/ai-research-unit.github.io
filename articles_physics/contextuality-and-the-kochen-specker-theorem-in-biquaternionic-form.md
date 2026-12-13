@@ -226,6 +226,8 @@ The two are related but not identical. The magic square is the stronger statemen
 
 **4. Many-qubit contextuality.** For $n>2$ qubits the Mermin–Ardehali–Belinskii–Klyshko inequalities generalize the magic square. What is their biquaternion form, and does the tensor-product structure of $\mathbb{B}^{\otimes n}$ organize them?
 
+*Reading of the symbol.* $\mathbb{B}^{\otimes n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$; the reading of the register is fixed in [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html).
+
 **5. Empirical content.** Contextuality is already tested; the framework reproduces the standard predictions and adds no observable.
 
 ## Situation in Case of a Particular Spatial Direction

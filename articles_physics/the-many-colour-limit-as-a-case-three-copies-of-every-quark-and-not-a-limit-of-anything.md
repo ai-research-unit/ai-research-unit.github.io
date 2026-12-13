@@ -70,7 +70,7 @@ fixed by the layer's content. A reader looking for a $1/N_c$ expansion will find
 for the planar approximation will find that every diagram is planar, because the set of diagrams is empty. The two
 readings agree only in the trivial sense that an empty set is planar at every order.
 
-## The Informational Sector: Composition, Entanglement and Entropy
+## The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 The only $N$-dependence in the layer is the entropy, and the entropy is a count.
 

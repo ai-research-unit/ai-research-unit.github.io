@@ -33,7 +33,7 @@ truncation: the discarded piece is not a term of a series in the corner's own co
 the carrier roster is twenty-five. The colour entropy is $\ln3=1.0986$. The strong sector's first non-planar
 correction is $1/N^{2}=0.111$.
 
-## The Informational Sector: Composition, Entanglement and Entropy
+## The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 The informational reading of the corner is a reading of a number, and the number has no series behind it.
 
@@ -213,6 +213,6 @@ is deleted rather than never having existed.
 - [Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram](../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html). The identity behind the additive entropy.
 - [The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$](../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html). The vacuous constraint.
 - [The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything](../articles_physics/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything.html). The same number read as content.
-- [The Informational Sector: Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html). The general counting.
+- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The general counting.
 - [The Informational Sector in the Force-Free Layer: One Carrier, No Charge and the Cut](../articles_physics/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut.html). The layer's informational content.
 - [Entanglement at $1/N\to0$: What the Fluid Keeps and the Field Loses](../articles_physics/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses.html). The same ratio read as an entanglement statement.

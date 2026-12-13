@@ -1,6 +1,6 @@
-# __The Informational Sector: Composition, Entanglement and Entropy (simplified)__
+# __The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy (simplified)__
 
-----> <a href="../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html">Full version of this article</a>
+----> <a href="../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** What composes is the module, not the element: one qubit has three parameters, two have fifteen, and nine of them are correlations no biquaternion element can carry. The tensor product is $M_4(\mathbb{C})$, the sector label dies there, four corners collapse to two, and the resulting entropy chain is closed-form.
@@ -67,7 +67,7 @@ $$
 C_{AB}^2+C_{AC}^2+|\vec s_A|^2\le1
 $$
 
-on three hundred random states, saturating exactly at GHZ and $W$; saturation is the vanishing of the hyperdeterminant. Relative entropy is closed-form in the Bloch vectors ($0.6046559092$ against $0.7233102495$ on a generic pair); strong subadditivity is strict by $\log2=0.693147$ on GHZ; the replica moments are power sums with $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$ and $S_A=h(\cos^2\theta)$ ($0.4255547593$ at $\theta=0.4$); and the area law is the count of cuts, $S_A\le|\partial A|\log2$, attained by a chain of Bell pairs.
+on three hundred random states, saturating exactly at GHZ and $W$; saturation is the vanishing of the hyperdeterminant. Relative entropy is closed-form in the Bloch vectors ($0.6046559092$ against $0.7233102495$ on a generic pair); strong subadditivity is strict by $\log2=0.693147$ on GHZ; the replica moments are power sums with $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$ and $S_A=h(\cos^2\theta)$ ($0.4255547593$ at $\theta=0.4$); and the area law is the bound $S_A\le|\partial A|\log2$ — one bit per cut — attained by a chain of Bell pairs.
 
 **Why relative entropy and not the von Neumann entropy**, and the closed form's three properties. The von Neumann entropy is the relative entropy's value at $\mathrm I/\dim$, so relative entropy is the more general object; it is also **monotone**, which is what strong subadditivity is read off, and **the only one of the two defined on a type III local algebra**, where there is no trace and therefore no density matrix. The closed form is **not a function of the Bloch distance alone** — two pairs at the same separation but different radii or directions differ, because $r$, $r'$ and the angle all enter — and it is **manifestly asymmetric**, the binary-entropy term depending on $r$ alone. Near coincidence $S=\lvert\delta\vec s\rvert^{2}/\bigl(2(1-r^{2})\bigr)+O(\lvert\delta\rvert^{3})$, so **a nearly pure state is distinguished divergingly well**, the $1-r^{2}$ of the logarithm, the quadratic coefficient and the zero-divisor cone being one gap seen three times.
 
@@ -85,4 +85,4 @@ on three hundred random states, saturating exactly at GHZ and $W$; saturation is
 2. The complex tensor product is $M_4(\mathbb{C})$, and its single quotient relation forces the two central scalars to be one.
 3. The partial star fails to descend, so no per-subsystem sector label exists, and the four corners collapse to $2^{n-1}$ by one identity.
 4. Positivity of a two-qubit state is the Klein-four character condition, and the four survivors are the Bell projectors; the central bit is frozen, not lost.
-5. Entanglement is then a determinant of inertia $(2,2)$ rather than an observable, and the entropy chain above is closed-form, with the area law as a count of cuts.
+5. Entanglement is then a determinant of inertia $(2,2)$ rather than an observable, and the entropy chain above is closed-form, with the area law as the bound $S_A\le\lvert\partial A\rvert\log2$ — one bit per cut.

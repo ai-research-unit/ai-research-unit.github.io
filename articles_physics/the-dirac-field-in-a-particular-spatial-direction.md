@@ -148,3 +148,4 @@ The Dirac equation in $\mathbb{B}$ is the chiral pair $\tilde\nabla_\Phi\tilde\X
 - *The Dirac Equation in an Oriented Orthonormal Basis* (internal), for the basis and its invariance.
 - [The Vacuum and the Nilpotent Ladder](the-vacuum-and-the-nilpotent-ladder.html), for the occupied mode.
 - [Fock Space and Creation/Annihilation Operators in Biquaternionic Form](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html), for the mode algebra.
+- [The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html), for the two future rays the projectors name, which is the null reading of the declared direction used here.

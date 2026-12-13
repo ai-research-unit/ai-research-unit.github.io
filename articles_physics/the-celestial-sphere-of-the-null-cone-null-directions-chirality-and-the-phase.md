@@ -1,6 +1,6 @@
 # __The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase__
 
-----> <a href="../articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-value-and-the-phase_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -94,7 +94,7 @@ The interpretation also fixes the boundary of the object. The sphere is the set 
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the null direction of the sphere's point, and the projection read is the chirality.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the null direction of the sphere's point, and the projection read is the chirality. The two future rays along that axis are $i\tilde\Pi_{\mathrm{id},\pm}$, with four-vectors $\tfrac12(1,\mp\vec u_{\mathrm r})$; the point of the sphere named by $\vec u_{\mathrm r}$ is the ray $\tfrac12(1,+\vec u_{\mathrm r})=i\tilde\Pi_{\mathrm{id},-}$ up to scale, and the opposite point is the other ray. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
 
 ### The Oriented Orthonormal Basis
 
@@ -133,4 +133,6 @@ The null cone of the biquaternion norm is the zero-divisor cone, and on the mate
 - [The Null Four-Momentum: The Cone Derives the Unit Speed, the Mass Term Is Added](the-null-four-momentum.html) — the massless shell as the zero-divisor cone and the limits of the derivation.
 - [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html) — the central imaginary that carries a material element to the informational sector, where the rank-one Hermitian element lives.
 - [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html) (mathematics) — the Segre embedding, the quadric $\mathbb{P}^1\times\mathbb{P}^1$, the two rulings and the link of the cone as an $S^1$-bundle over the projectivised cone $S^2\times S^2$.
-- [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) — the Lorentz action on the lightlike directions and the null cone.
+- [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html)
+- [The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html) — the declared axis with its two projectors, and the two future rays the projectors name.
+- [The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move](the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move.html) — the sphere's two charts, the spinor pair that covers it, and the locus fixed by the change of chart. — the Lorentz action on the lightlike directions and the null cone.

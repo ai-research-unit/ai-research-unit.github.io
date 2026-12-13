@@ -53,7 +53,7 @@ So they differ in kind: chirality is a fixed side, the same in every frame and f
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the declared axis is the momentum's own direction in the massless case, and the displayed projection is the helicity weight. The two future rays along that axis are $i\tilde\Pi_{\mathrm{id},\pm}$, with four-vectors $\tfrac12(1,\mp\vec u_{\mathrm r})$; the momentum is the ray $\tfrac12(1,+\vec u_{\mathrm r})=i\tilde\Pi_{\mathrm{id},-}$ up to the energy, so the projector's index is the sign of the direction; the two helicities are the two values printed on that one ray. The identity is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html).
 
 ### The Oriented Orthonormal Basis
 

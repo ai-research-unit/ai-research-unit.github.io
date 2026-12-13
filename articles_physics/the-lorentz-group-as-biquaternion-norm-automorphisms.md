@@ -374,15 +374,15 @@ $$
 
 where $\theta$ is the angle between $\vec p$ and $\vec q$ and $v=|\delta\vec X|/\delta T$ is the speed; at $v=0$ it forces $\cos^2\theta=1$, the pair parallel or antiparallel, which the source reads as a possible origin of spin.
 
-The relation is an identity, not a numerical coincidence. Put $u=\lvert\vec p\rvert$, $w=\lvert\vec q\rvert$ and $c=\cos\theta$. The phase invariant gives $\tan\alpha=2uwc/(u^2-w^2)$, and the interval element gives $v^2=4u^2w^2(1-c^2)/(u^2+w^2)^2$ since $\lvert\vec X\rvert=2uw\sin\theta$ and $T=u^2+w^2$. Then
+The relation is an identity, not a numerical coincidence. Put $u=\lvert\vec p\rvert$ and $w=\lvert\vec q\rvert$, with $\theta$ the angle between them. The phase invariant gives $\tan\alpha=2uw\cos\theta/(u^2-w^2)$, and the interval element gives $v^2=4u^2w^2\sin^{2}\theta/(u^2+w^2)^2$ since $\lvert\vec X\rvert=2uw\sin\theta$ and $T=u^2+w^2$. Then
 
 $$
-1+v^2\cot^2\alpha = \frac{(u^2-w^2)^2+4u^2w^2c^2}{(u^2+w^2)^2c^2},
+1+v^2\cot^2\alpha = \frac{(u^2-w^2)^2+4u^2w^2\cos^{2}\theta}{(u^2+w^2)^2\cos^{2}\theta},
 \qquad
-1-v^2 = \frac{(u^2-w^2)^2+4u^2w^2c^2}{(u^2+w^2)^2},
+1-v^2 = \frac{(u^2-w^2)^2+4u^2w^2\cos^{2}\theta}{(u^2+w^2)^2},
 $$
 
-so the ratio is $c^2=\cos^2\theta$. The derivation uses only the definitions of $T$, $\vec X$ and $\alpha$, so it covers both readings of the relation: the positions, with $v=\lvert\vec X\rvert/T$, and the increments, with $v=\lvert\delta\vec X\rvert/\delta T$ and the pair $\vec p,\vec q$ replaced by its increments. The invariance of $\alpha$ and the relation were also checked on random data (below).
+so the ratio is $\cos^{2}\theta$. The derivation uses only the definitions of $T$, $\vec X$ and $\alpha$, so it covers both readings of the relation: the positions, with $v=\lvert\vec X\rvert/T$, and the increments, with $v=\lvert\delta\vec X\rvert/\delta T$ and the pair $\vec p,\vec q$ replaced by its increments. The invariance of $\alpha$ and the relation were also checked on random data (below).
 
 **Two slips of the source, recorded rather than repaired.** First, the power of $|z_0|$. The local complex null cone of the source's dynamics is $\sigma=z_0^2$ — its equation for the relative coordinate, equivalent to the vanishing of the determinant — so taking moduli gives $|\sigma|=|z_0|^2$, hence $S=|\sigma|=|z_0|^2$ and
 
@@ -580,7 +580,7 @@ where $\sigma=z_1^2+z_2^2+z_3^2$. On that route the Minkowski form is induced fr
 | $\pi:SL(2,\mathbb{C})\to SO^+(1,3)$, $\ker\pi=\{\pm e_t\}$ | Two-to-one covering homomorphism |
 | $\mathfrak{sl}(2,\mathbb{C}) = \{X:\mathrm{Sc}(X)=0\}$ | Lie algebra; $\mathcal{J}_{\imath}=\vec e_{\imath}$ (rotations), $\mathcal{K}_{\imath}=i\vec e_{\imath}$ (boosts) |
 | $[\mathcal{K}_{\imath},\mathcal{K}_{\jmath}]=-2\varepsilon_{\imath\jmath k}\mathcal{J}_{\imath}$ | Boosts do not close; infinitesimal Wigner rotation |
-| $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
+| $c = 1/\sqrt{\epsilon\mu}=1/n$ | Speed of light in the medium; one in vacuum |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 

@@ -152,4 +152,6 @@ Boundaries are unchanged. The bundle comes with no metric, no selected frame, no
 - [The Connection Is a Derivation](the-connection-is-a-derivation.html), for step five: why every scalar-free connection is a connection of this bundle.
 - [Two Obstructions: the Spin Structure and the Idempotent](two-obstructions-the-spin-structure-and-the-idempotent.html), for the one-sided field, the double cover, $w_{2}$ and the idempotent field.
 - [Bundles of Algebras](../articles_maths/bundles-of-algebras.html), for the general construction this article applies.
+- [The Fibres Are Not the Qubits: Why a Bundle of Algebras Carries No Multi-Qubit Register](the-fibres-are-not-the-multi-qubit-register.html), for the register as a choice inside a fibre, the dimension $d^{2}-d$, and the reduction to the Borel.
+- [The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register](the-modes-are-the-factors-of-a-multi-qubit-register.html), for many copies at neighbouring points, the count at each scale, and what the gluing does to a register.
 - [The Hopf Fibration and the Biquaternion Bundle](../articles_maths/the-hopf-fibration-and-the-biquaternion-bundle.html), for the principal bundle inside the algebra, its structure group and its classifying integer.

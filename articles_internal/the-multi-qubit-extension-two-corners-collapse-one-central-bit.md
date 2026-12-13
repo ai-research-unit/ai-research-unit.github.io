@@ -32,8 +32,8 @@
 | [Exercise: The Reduced State of an Entangled Subsystem](archives/Standard Model Approximations/exercise-the-reduced-state-of-an-entangled-subsystem.html) | Rank inflation under the partial scalar part |
 | [Quantum Teleportation in Biquaternionic Form](../articles_physics/superdense-coding-in-biquaternionic-form.html) | Three factors, $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$ |
 | [Exercise: The CHSH Inequality and Tsirelson's Bound](archives/Standard Model Approximations/exercise-the-chsh-inequality-and-tsirelsons-bound.html) | The Bell operator as one element of $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$ |
-| [Entanglement Entropy and the Replica Trick](../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html) | Entropy from tensor powers |
-| [The Area Law of Entanglement Entropy](../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html) | The scaling statement |
+| [Entanglement Entropy and the Replica Trick](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html) | Entropy from tensor powers |
+| [The Area Law of Entanglement Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html) | The scaling statement |
 | [Quantum Discord and Correlations Beyond Entanglement](../articles_physics/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form.html) | Correlations that are not entanglement |
 | [Covariant Qubit Channels](../articles_physics/covariant-qubit-channels.html) | Channels as congruences |
 | [No-Cloning and the Algebraic Obstruction](../articles_physics/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form.html) | The quadratic cloning map against affine evolution |

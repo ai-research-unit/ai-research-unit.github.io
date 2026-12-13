@@ -64,6 +64,12 @@
 <a href="articles_physics_simplified/the-quantum-relativity-tension-and-the-biquaternion-framework_simplified.html">The Quantum–Relativity Tension and the Biquaternion Framework (simplified)</a>
 <!-- the seven structural difficulties between quantum mechanics and relativity — the parameter against the coordinate, the axiomatic Born rule, spin–statistics needing field theory, measurement outside the formalism, quantisation as a recipe, the oscillatory path integral, and non-locality against causality — each with what an answer must deliver; the common ground: one biquaternion space carrying a lattice of conjugations and both an indefinite Lorentzian form and a positive-definite Hilbert form, with one action form $\Gamma_{\tilde{A}_{\Phi}}(\tilde{Q})=\tilde{A}_{\Phi}\tilde{Q}\tilde{A}_{\Phi}^{*}$ serving the Lorentz rotors, the quantum operations and the measurement update; the seven ideas the framework brings against the difficulties — states and observables in one subspace so the Born rule is a trace pairing, on a spinor module of one idempotent and one nilpotent basis with the Born pairing of Gram matrix $\tfrac12 I_2$, so that the two amplitudes are the two coefficients and the quantum half has a positive definite inner product before any interpretation, symmetries and operators in one biquaternion space, the signs from $i^2=-1$, the time as a coordinate of the algebra, the two evolutions as two classes of acting element, the two statistics from two classes of representation, and one zero cone for the light cone and the quantum correlation — each with the mechanism and the edge; the seven programmes with what exists and the blocking object of each. physical readings. -->
 
+<a href="articles_physics_simplified/quantum-physics-in-biquaternionic-form_simplified.html">Quantum Physics in Biquaternionic Form (simplified)</a>
+<!-- the same article, stripped to its load-bearing ideas: the dictionary from the usual representation, with the three warnings on the matrix as a display, on the coefficient $i$ against the units $\vec e_\imath$ and on the congruence a similarity only on the $*$-unitary group, and the test that a translated formula has closed; both forms on $\mathbb{B}_{\Psi}$; the idempotents and the Bloch ball as the slice of the future light cone; the Born rule as the normalised Hermitian form with the forced $\tfrac12$ and the Lüders update; rotor conjugation and the symmetry group with $\mathbb{B}_{\Phi}$ as its Lie algebra; the ten-point checklist, with composition fixed by the total star that descends and left open by the partial star that does not. -->
+
+<a href="articles_physics_simplified/relativity-in-biquaternionic-form_simplified.html">Relativity in Biquaternionic Form (simplified)</a>
+<!-- the same article, stripped to its load-bearing ideas: the dictionary from the usual writing with its three warnings on the matrix as a display, on the coefficient $i$ against the units $\vec e_\imath$ and on the congruence a similarity only on the $*$-unitary group, and the test that a translated formula has closed; one metric with the imaginary time and the Lorentzian minus as $i^2$; the event as an element with the interval as its norm and the light cone as the zero-divisor cone; the boost and rotation rotors separated by one factor of $i$, with the numerical check at $\theta_{\mathrm{rap}}=0.8$; the multiplicativity of the norm and the failure of the automorphism property; the two normalisations and the three groups $\mathrm{U}(2)$, $\mathrm{SL}(2,\mathbb{C})$, $\mathrm{SU}(2)$; the six generators with the Lorentzian bracket; the four-vectors and their norms with the field strength as the exception; the Doppler factor, the aberration and the velocity-addition law as arithmetic; the empirical boundary. -->
+
 <a href="articles_physics_simplified/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory_simplified.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory (simplified)</a>
 <!-- the programme, quaternions placed as the scalar field; the objections: the commutative scalar field of the propositional structure, with the Piron-Soler concession that the pure lattice admits R, C and H; the spectral objection and why it is weaker than stated, the quaternionic spectral theorem holding for Hermitian matrices with a real spectrum, what remains being the forced real diagonal, the one-sided placement of the scalar and the conjugacy-class spectrum of a general operator whose representative choice is a maximal commutative subfield; the alternative descriptions of one system that several positive metrics allow when the generator is anti-Hermitian, with the two mean values of the two-level example, and their disappearance here, a metric for the whole observable algebra commuting with the whole matrix algebra and therefore unique up to scale; the phase group, SU(2) against the abelian U(1) interference needs; composition as the decisive objection, $\mathbb{H}\otimes_\mathbb{R}\mathbb{H}\cong M_4(\mathbb{R})$ and the order-two class in the Brauer group, which no better analysis repairs; the author's own verdict that consistency forces a complex structure and no experimental separation remains; the field-theory form of the programme, where the correspondence principle breaks down on all three of its routes and the classical limit is recovered only by a complex projection, and the indefinite metric the second-order fermion forces on a state space, against the corpus's indefinite forms, which are never state spaces; what the framework does differently, the scalar field being the centre and every requirement met by construction, the forcing theorem that makes the objection a theorem of the corpus, and the relocation of the quaternion structure to the representation as spin generators, the Minkowski sector and the Lorentz group; the objection the framework inherits, $\mathbb{B}\otimes_\mathbb{C}\mathbb{B}\cong M_4(\mathbb{C})$, managed by owning it, by tensor powers of the module and by the one-mode reading; the balance sheet, distinctiveness paid for consistency; what is not claimed. physical readings. -->
 
@@ -1838,7 +1844,7 @@
      three tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* under *Biquaternion
      Universe Particle Generic Model*. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **The section states the construction once, and the other four categories state their own instance.**
      The one-qubit objects are above: the state, the Born weight and the two slices in *Fields,
@@ -1868,7 +1874,7 @@
      angle, manifestly asymmetric, with a near-coincidence coefficient $1/\bigl(2(1-r^{2})\bigr)$ that
      diverges at purity, the same gap as the logarithm and the zero-divisor cone; strong subadditivity strict
      by $\log2=0.693147$ on GHZ; the replica moments as power sums, $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$
-     and $S_A=h(\cos^2\theta)$ ($0.4255547593$ at $\theta=0.4$); and the area law as a count of cuts,
+     and $S_A=h(\cos^2\theta)$ ($0.4255547593$ at $\theta=0.4$); and the area law as a bound, one bit per cut,
      $S_A\le\lvert\partial A\rvert\log2$, attained by a chain of Bell pairs and independent of volume.
      **What it does not do**: it does not re-derive the state space or the entropy of the slot above, it
      does not import the area-law coefficient, it does not claim a new inequality, and it does not settle
@@ -1877,8 +1883,11 @@
      teleportation shows the three facts together — the resource is a state and not a channel, no-signalling is
      the blindness of the partial trace, and no-cloning is that identity read backwards. -->
 
-<a href="articles_physics_simplified/the-informational-sector-composition-entanglement-and-entropy_simplified.html">The Informational Sector: Composition, Entanglement and Entropy (simplified)</a>
+<a href="articles_physics_simplified/the-informational-sector-multi-qubit-composition-entanglement-and-entropy_simplified.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy (simplified)</a>
 
+
+<a href="articles_physics_simplified/exercise-the-four-corners-of-a-two-qubit-state_simplified.html">Exercise: The Four Corners of a Two-Qubit State (simplified)</a>
+<!-- the corners hand you the marginals; the phase of the off-diagonal corner is the entanglement; the nuclear norm is not the concurrence. -->
 <!-- the informational block of the non-relativistic band, carried here whole: the von Neumann entropy, the positive cone and POVMs, contextuality, the unbiased bases, Bell, the discord, no-cloning, decoherence, the channels and gates, the code, and the two ledgers of Landauer and Maxwell's demon. -->
 
 <a href="articles_physics_simplified/von-neumann-entropy-and-the-biquaternion-norm_simplified.html">Von Neumann Entropy and the Biquaternion Norm (simplified)</a>
@@ -1925,6 +1934,34 @@
 
 <a href="articles_physics_simplified/quantum-gates-and-circuits-in-biquaternionic-form_simplified.html">Quantum Gates and Circuits in Biquaternionic Form (simplified)</a>
 <!-- the gate group; the standard single-qubit gate set; composition of gates as algebraic product; multi-qubit gates and the tensor arena; preparing a Bell state; gates and the irreversible channels. -->
+<!-- the two routes; the complex and real tensor products; the biquaternion reading at one factor; the counts $3$, $15$, $9$. -->
+
+<!-- the partial star does not descend and the total star does; the corner identity; the parity rule; the Bell basis read through the collapse. -->
+
+<!-- the sign condition; the concurrence form; the central bit; the blindness of the reduction. -->
+
+<!-- product and non-product elements; the singlet as one whole; the partial trace and its blindness; the concurrence; no-signalling. -->
+
+<!-- the four Bell states as idempotents; the basis and the product basis; the singlet; measurement and preparation. -->
+
+<!-- two inequivalent kinds; the table of $\rho_A$, the concurrences, $\tau$ and the hyperdeterminant; the saturation of $C_{AB}^2+C_{AC}^2\le4\det\rho_A$. -->
+
+<!-- $S_A\le\lvert\partial A\rvert\log2$; bond cutting; matrix-product states; the discrete law as one bit per cut. -->
+
+<!-- what the tensor product would have to supply; what it supplies instead; the boundary left open. -->
+
+<a href="articles_physics_simplified/the-bispinor-space-is-the-two-qubit-space_simplified.html">The Bispinor Space Is the Two-Qubit Space (simplified)</a>
+<!-- two values $4=2+2$ against two indices $4=2\times2$; the commutant test; the exchange and $4=3+1$; the form that detects the singlet. -->
+
+<a href="articles_physics_simplified/the-chain-algebra-is-the-multi-qubit-algebra_simplified.html">The Chain Algebra Is the Multi-Qubit Algebra (simplified)</a>
+<!-- $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$; the centre $\mathbb{C}^{2^{N-1}}$ and its $N-1$ bits; the string is not the central bit; what a chain adds. -->
+
+<a href="articles_physics_simplified/atoms-before-qubits-the-multi-qubit-register_simplified.html">Atoms Before Qubits: The Multi-Qubit Register (simplified)</a>
+<!-- $\Lambda W$ of dimension $4^n$ against the sector $2^n$; the projector $\prod_iN_i(2-N_i)$; the fermionic sign; the algebra on the sector. -->
+
+<a href="articles_physics_simplified/the-modes-are-the-factors-of-a-multi-qubit-register_simplified.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register (simplified)</a>
+<!-- points supply sites, modes supply factors, and the single-occupancy projector — not exclusion — selects the sector; a thousand fermions give $2^{1000}$; curvature adds gluing and no count; the continuum needs a cutoff. -->
+
 
 <a href="articles_physics_simplified/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form_simplified.html">Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form (simplified)</a>
 <!-- the Pauli group and stabilizers; the Knill–Laflamme condition; the three-qubit bit-flip code; the five-qubit perfect code; what the framework adds and what it does not. -->
@@ -2748,7 +2785,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      [the fluid article's](articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html),
      and this section is the thermodynamic reading of the same sentence. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **The instance, and the one place in the series where the split is not a free choice.** The construction
      is *Biquaternion Universe Generic Model*, §*The Informational Sector*, and is not repeated.
@@ -3418,7 +3455,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      every splitting, so no thermal mass is generated anywhere in the band. The rung and its three tests are stated
      once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **The section is the category's instance of the informational construction, and the instance is a degenerate
      one.** The construction is *Biquaternion Universe Generic Model*'s and is cited, not repeated. The
@@ -3696,7 +3733,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- **The parent's bath and trace identity are unchanged**; the Yukawa contributes one structure instead of
      two, and the trace direction carries no fermionic degrees of freedom. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-traceless-yukawa-case_simplified.html">The Informational Sector in the Traceless-Yukawa Case (simplified)</a>
 <!-- **Fifteen graded directions**: the fermion bilinear couples to $\Xi_{0}$, so the trace direction is
@@ -3949,7 +3986,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics_simplified/the-thermodynamics-of-the-massless-traceless-case_simplified.html">The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace (simplified)</a>
 <!-- the count $60$ and $59$, the two baths, and the loop-generated vacuum energy. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- a **connector**: no generator and no invariant moved, so the three constructions are the parent's; what
      moved is the value of the densities on low-energy states, because fifteen directions cost nothing. -->
@@ -4158,7 +4195,7 @@ to slow down. -->
 <a href="articles_physics_simplified/the-thermodynamics-of-the-massless-scalar-case_simplified.html">The Thermodynamics of the Massless-Scalar Case: A Radiation-Like Sixteen and No Trace Bath (simplified)</a>
 <!-- the count $60$, the radiation-like sixteen, and the condensate's crossing. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-massless-scalar-case_simplified.html">The Informational Sector in the Massless-Scalar Case: The Same Grading and a Fully Degenerate Ground State (simplified)</a>
 <!-- the grading unchanged, and a fully degenerate ground state. -->
@@ -4212,9 +4249,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-transmutation-that-is-not-the-instanton_simplified.html">The Transmutation That Is Not the Instanton (simplified)</a>
 <!-- the instanton weight is untouched because it is a function of $g_{4}$ alone; the case's scale is $e^{-2(f/A+c)}$, same shape and different argument. -->
-
-
-
 
 #### The trace-mode limit: μΞ/(μΞ+4μs)→0
 
@@ -4344,7 +4378,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics_simplified/the-thermodynamics-of-the-degenerate-scalar-case_simplified.html">The Thermodynamics of the Degenerate-Scalar Case: A Single Scalar Mass and No Trace Bath (simplified)</a>
 <!-- $g_{*}=60$ inherited and a single step at $\mu_{\Xi}$. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-degenerate-scalar-case_simplified.html">The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State (simplified)</a>
 <!-- no preferred basis from the masses, and the basis the loop supplies. -->
@@ -4381,8 +4415,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/one-number-two-objects_simplified.html">One Number, Two Objects (simplified)</a>
 <!-- $\alpha_{4}/\pi$ is a genuine remainder on the spectrum, whose classical value is $\mu_{\Xi}$, and the entirety of the split, which has none. -->
-
-
 
 #### The short-wavelength limit: ε_ad→0
 
@@ -4528,7 +4560,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics_simplified/the-thermodynamics-of-the-no-scalar-case_simplified.html">The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum (simplified)</a>
 <!-- $g_{*}=44$, a radiation equation of state and a purely quantum trace. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-no-scalar-case_simplified.html">The Informational Sector in the No-Scalar Case: The Gauge–Fermion Fock Space and the Missing Sixteen (simplified)</a>
 <!-- The gauge--fermion Fock space and the missing sixteen. -->
@@ -4596,9 +4628,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-ratio-with-no-operands_simplified.html">The Ratio With No Operands (simplified)</a>
 <!-- the ratio is not $0/0$ but operandless: the trace component and $\mu_{s}$ left with the block, so the corner separates a truncated theory from a degenerate one. -->
-
-
-
 
 #### The nine, refused and unnamed
 
@@ -5364,7 +5393,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      modulus and the flow is pure gauge, and the pressure is the free energy's derivative. **The closure therefore waits on the
      free energy and not on the fluid**, since the three tests are the master section's and are not restated per band. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- this model's instance, and the section states no general construction: that is *Biquaternion Universe
      Particle Generic Model*, §*The Informational Sector*. **The question this category forces and the other
@@ -6022,7 +6051,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/the-free-entropy-current-local-thermal-equilibrium-without-collisions_simplified.html">The Free Entropy Current: Local Thermal Equilibrium Without Collisions (simplified)</a>
 <!-- the entropy current as the density times the velocity; its conservation from the continuity and Euler equations; the zero collision term and the zero H-theorem production; the local thermal state and the local KMS condition; and the absence of viscosity and heat conduction. -->
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **The instance with no counterpart.** De-gauging takes the couplings to zero along the ray that holds the
      masses fixed, so the carrier keeps its mass and loses its charge, and with the charge go the constraint,
@@ -6431,7 +6460,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state_simplified.html">The QCD Thermodynamics: The Quark-Gluon Plasma, the Confinement Transition, and the Equation of State (simplified)</a>
 <!-- the two closures; the plasma and its degrees of freedom; the transition at about $5.0975\times10^{-21}$
      with the centre symmetry exact only in the pure-gauge theory. -->
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **the instance that asks whether a bipartition exists at all.** Every other instance asks what a
      bipartition of two carriers holds; here the observable algebra is the singlet subalgebra, so the colour
@@ -6885,7 +6914,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-photon-gas-and-the-pair-plasma-two-statistics-and-one-temperature_simplified.html">The Photon Gas and the Pair Plasma: Two Statistics and One Temperature (simplified)</a>
 
-### The Informational Sector: Composition, Entanglement and Entropy
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **The instance whose two sides are different carriers**, and the only one where the reduction is over a
      factor that is not a copy. The construction is *Biquaternion Universe Generic Model*,
@@ -6939,14 +6968,24 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 ### The Particular Cases
 
-<!-- the self-dual potential, the null field and the shear-free congruence, the boost as a rotation and a
-     dilation, the shock waves, the radiation from accelerated charges, the retarded potentials and the
-     circle electron; the approximation lattice is the general ledger and the cases are its electromagnetic
-     corner. -->
+<!-- the self-dual potential, the particular null direction, the null field and the shear-free congruence,
+     its optical scalars, its profile freedom and the two charts, the boost as a rotation and a dilation,
+     the shock waves, the radiation from accelerated charges, the static null field that does not radiate,
+     the retarded potentials and the circle electron; the approximation lattice is the general ledger and
+     the cases are its electromagnetic corner. -->
 
 <a href="articles_physics_simplified/the-complex-potential-of-a-self-dual-maxwell-field_simplified.html">The Complex Potential of a Self-Dual Maxwell Field (simplified)</a>
 
-<a href="articles_physics_simplified/null-electromagnetic-fields-and-the-shear-free-congruence_simplified.html">Null Electromagnetic Fields and the Shear-Free Congruence (simplified)</a>
+<a href="articles_physics_simplified/the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html">The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names (simplified)</a>
+
+<a href="articles_physics_simplified/null-electromagnetic-fields-two-eikonals-force-the-principal-direction-to-be-geodesic-and-shear-free_simplified.html">Null Electromagnetic Fields: Two Eikonals Force the Principal Direction to Be Geodesic and Shear-Free (simplified)</a>
+
+<a href="articles_physics_simplified/null-maxwell-fields-are-the-real-part-of-a-two-eikonal-product-batemans-converse-derived-without-spin-coefficients_simplified.html">Null Maxwell Fields Are the Real Part of a Two-Eikonal Product: Bateman's Converse Derived Without Spin Coefficients (simplified)</a>
+<!-- the normal form of a null field; the complexification F+i*F made duality-pure, null and simple; the totally null annihilator; Frobenius on it once, which is where the Maxwell equations enter; the three eikonal conditions as consequences; the real normal form with one null and one spacelike closed leg; the twist criterion for a real eikonal leg; the GL(2,C) freedom of the pair and the profile f(alpha,beta); the checks that separate nullness from closure. -->
+
+<a href="articles_physics_simplified/the-optical-scalars-of-the-radial-null-congruence-zero-shear-zero-twist-and-the-expansion-that-follows-the-ray_simplified.html">The Optical Scalars of the Radial Null Congruence: Zero Shear, Zero Twist, and the Expansion That Follows the Ray (simplified)</a>
+
+<a href="articles_physics_simplified/the-profile-freedom-of-a-null-field-one-function-of-one-characteristic-and-the-three-conditions-it-leaves-intact_simplified.html">The Profile Freedom of a Null Field: One Function of One Characteristic, and the Three Conditions It Leaves Intact (simplified)</a>
 
 <a href="articles_physics_simplified/the-boost-of-an-electromagnetic-plane-wave-as-a-rotation-and-a-dilation_simplified.html">The Boost of an Electromagnetic Plane Wave as a Rotation and a Dilation (simplified)</a>
 
@@ -6954,13 +6993,15 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/radiation-from-accelerated-charges-in-biquaternionic-form_simplified.html">Radiation from Accelerated Charges in Biquaternionic Form (simplified)</a>
 
+<a href="articles_physics_simplified/nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs_simplified.html">Nullness Is Not Radiation: A Static Null Field, Its Divergence-Free Flux, and the Source Radiation Needs (simplified)</a>
+
 <a href="articles_physics_simplified/exercise-the-retarded-potentials-and-the-greens-function_simplified.html">Exercise: The Retarded Potentials and the Green's Function (simplified)</a>
+
+<a href="articles_physics_simplified/the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move_simplified.html">The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move (simplified)</a>
 
 <a href="articles_physics_simplified/the-complex-displaced-singularity-and-the-circle-electron_simplified.html">The Complex-Displaced Singularity and the Circle Electron (simplified)</a>
 <a href="articles_physics_simplified/the-electron-clock-as-a-literal-object_simplified.html">The Electron Clock as a Literal Object: What the Path Supplies and What It Cannot (simplified)</a>
 <!-- the trembling read as a path: a massless charge on a null helix of radius $1/(4\pi\nu_{m_e})$, period $4.0466\times10^{-21}$ s, $h/2$ of action per turn; the Dirac current as the period average; the spin as orbital angular momentum $\hbar/2=1/(4\pi)$; the rest energy as $S\cdot\Omega_\zeta=\nu_{m_e}$, minimal coupling with the rotational momentum; the half-angle agreement with the corpus's factor of two, a consistency check; the null bivector $i(\vec e_x+i\vec e_y)$ and the coupling that denies a null spin a real moment; the moment as $g=1$ by the corpus's convective theorem and $g=2$ as $r_{\mathrm{chg}}=2r_{\mathrm{nrg}}$; the size bound and the fork; the channeling number, its calibration and the second-spacing test; and what is not claimed. -->
-
-
 
 ### Approximations
 
@@ -7126,6 +7167,9 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/the-algebra-bundle-over-a-curved-base_simplified.html">The Algebra Bundle over a Curved Base (simplified)</a>
 <!-- the associated bundle of the frame bundle by the algebra's automorphism group; inner gluing and the product on the fibres; the invisible sign and no spin structure; $T^{2}\times S^{2}$ twisted with algebra fibres; the two actions and which field uses which -->
 
+<a href="articles_physics_simplified/the-fibres-are-not-the-multi-qubit-register_simplified.html">The Fibres Are Not the Qubits: Why a Bundle of Algebras Carries No Multi-Qubit Register (simplified)</a>
+<!-- a register is a choice inside the fibre, $d^{2}-d$ parameters; register equals pure state only at one qubit; a field of registers is a reduction, hence a field of null flags. -->
+
 <a href="articles_physics_simplified/the-connection-is-a-derivation_simplified.html">The Connection Is a Derivation (simplified)</a>
 <!-- derivations inner and six-dimensional; product-preserving iff derivation-valued; the corpus's connection already qualifies; the scalar direction is a dilation; the contorsion is the residual -->
 
@@ -7153,6 +7197,8 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-twelve-spin-coefficients-in-the-null-tetrad_simplified.html">The Twelve Spin Coefficients in the Null Tetrad (simplified)</a>
 <!-- the connection in the null frame, $\Gamma_{abc}$ antisymmetric in the last pair and $4\times6=24$ real, twelve complex, the third count from the six-dimensional bivector $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$ taken four ways; the twelve named and grouped as $\kappa,\sigma,\rho,\tau$ on $\nabla l$, $\pi,\varsigma_{\mathrm{nps}},\mu,\jmath$ on $\nabla n$ and the four real $\varepsilon,\gamma,\beta,\alpha$; the four directional derivatives and the six commutators that carry the coefficients; the weight rule, each coefficient a contraction of one gradient with two legs, $\nabla l\sim(1,0)$ and $\nabla n\sim(-1,0)$ and $\nabla m\sim(0,1)$, reproducing $\kappa(2,1)$, $\sigma(1,2)$, $\rho(1,0)$, $\tau(0,1)$ and the negative weights of the $n$ block; the two quadruples as the two idempotent corners and the asymmetry $lm=\sigma m$, $ml=0$ as the reason the boost is not an algebra automorphism; the three readings of the coefficients, connection in the frame, non-integrability of the frame and optical scalars $\rho$ and $\sigma$; and Goldberg–Sachs, geodesic and shear-free equivalent to $\tilde{Ξ}_0=0$ in an Einstein space, as a theorem the algebra hosts the vocabulary of and does not derive. -->
+
+<a href="articles_physics_simplified/the-mariot-robinson-theorem-in-spin-coefficient-form-the-four-maxwell-equations-and-the-two-that-force-geodesy-and-shear-freeness_simplified.html">The Mariot–Robinson Theorem in Spin-Coefficient Form: The Four Maxwell Equations, and the Two That Force Geodesy and Shear-Freeness (simplified)</a>
 
 <a href="articles_physics_simplified/the-gap_simplified.html">The Gap: Three Native Objects and Three Transcribed (simplified)</a>
 <!-- the ledger once, itemised: native, the four legs as zero divisors and rank-one matrices, the identity with the matrix-unit basis, the multiplication table, the block-antidiagonal pairing, the trace criterion, the sphere of idempotents and the link, the dyad and its normalization, the inner products and the interval, the bivector for the connection's values, and the spinor module $S$; not native, the connection, the curvature and the dynamics with the global structure, in increasing order of severity; and the notation of the section in one table. -->

@@ -5710,6 +5710,9 @@
 <a href="articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^2$</a>
 <!-- $\mathbb{C}^2\otimes_{\mathbb{C}}\mathbb{C}^2\cong\mathbb{C}^4$; the decomposition $\operatorname{sym}^2\oplus\Lambda^2$ of dimensions $3+1$; the isomorphism with $M_2(\mathbb{C})$ only after a choice of bilinear form; the twisted product; and the relation to $\operatorname{End}(\mathbb{C}^2)$ and to the biquaternion algebra $\mathbb{B}\cong M_2(\mathbb{C})$. -->
 
+<a href="articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence</a>
+<!-- the nine pairings of $\varepsilon$, $\omega$, $h$ on the two factors and their types; $\omega\otimes\omega$ symmetric because an alternating form flips sign twice; the invariant forms two diagonally and one under the local group; $\det c=\omega(\text{col}_1,\text{col}_2)$ and the table of four states with $C=2\lvert\det c\rvert$; why one form supplies both the singlet and the concurrence. -->
+
 #### Matrix Representations
 
 <a href="articles_maths/m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a>
@@ -6533,6 +6536,16 @@
 
 <a href="articles_maths/the-tensor-product-of-two-biquaternion-algebras.html">The Tensor Product of Two Biquaternion Algebras</a>
 <!-- the two tensor products and the quotient relation that separates them; the complex tensor product $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, central simple of degree four, with no non-trivial two-sided ideal and hence no sector decomposition; the partial star ${}^{*}\otimes\mathrm{id}$ and the failure of descent, with the two-line proof, and the total star ${}^{*}\otimes{}^{*}$ that descends and is the Hermitian adjoint with fixed space of real dimension sixteen; the corner identity $(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu$ and the parity rule, by which the $2^{n}$ corners collapse onto the Hermitian and anti-Hermitian parts of $M_{2^{n}}(\mathbb{C})$; the real tensor product $M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, its centre of real dimension four, the central involution $\mathsf J=i\otimes i$ and the idempotents $u,v$; the identification of the physical summand, the one with $\mathsf J=-1$, with $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$; the star on each summand as an involution of the second kind; the count $2^{n-1}$; and what the tensor product is not. The companion articles are *Introduction to the Algebra of Biquaternions*, *The Group of Involutions of the Biquaternion Algebra*, *Subspaces and Decompositions of the Biquaternion Algebra* and *The Category of Modules in the Biquaternion Algebra*. -->
+
+<a href="articles_maths/the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>
+<!-- the two identities $\operatorname{End}(S^{\otimes n})=\mathbb{B}^{\otimes n}$ and $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$ from $M_m\otimes M_n\cong M_{mn}$ applied $n-1$ times; the degree table $d=2^n$ with the dimensions $2^n$, $4^n$ and $8^n$; the trace $\operatorname{Tr}=\operatorname{Tr}_\mathbb{B}^{\otimes n}$ with $\operatorname{Tr}_\mathbb{B}(e_t)=2$; the biquaternion reading available at $n=1$ only, with the real form of dimension $8^n$ surviving and no star per factor; the subsystems as the bipartitions $2^{n-1}-1$ and the tripartitions $S(n,3)$; $M_6\cong M_2\otimes M_3$ as the counterexample showing that a factorization is not a qubit decomposition; the sixteen real parameters of basis ambiguity at $d=4$. -->
+
+<a href="articles_maths/the-register-is-a-peirce-family.html">The Register Is a Peirce Family</a>
+<!-- the complete family $\{P_k\}$ with $d=2^n$ values, $d^2$ lines and the rule $A_{kl}A_{mn}\subseteq\delta_{lm}A_{kn}$; the coarse idempotents $\Pi_b$ of rank $d/2$ and the recursion $M_{2^n}=M_2\otimes\cdots\otimes M_2$ as a maximal chain of coarse splits; the $(2d-3)!!$ binary arrangements, $1$, $15$, $135135$ at $d=2,4,8$; the frame group $t_kt_l^{-1}$ of dimension $d-1$, the local subgroup $n-1$ and the non-local remainder $d-n$; the Hermitian case with $d(d-1)/2$ off-diagonal parameters; the warning that value, line and subsystem are three different objects. -->
+
+<a href="articles_maths/the-partial-trace-of-a-multi-qubit-register.html">The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards</a>
+<!-- the reduction as $\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over one family; the discarded count $d_A^{2}(d_B^{2}-1)$, twelve at two qubits; the permutation and unitary invariances of the sum, and why they are the blindness of the sector; the first family not summed. -->
+
 
 #### Matrix Representations
 
@@ -7492,6 +7505,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-split-biquaternion-iterated-function-systems.html">The Split-Biquaternion Iterated Function Systems</a>
 <!-- the contractions of the split-biquaternion algebra in the indefinite metric and the self-similar sets they produce; the systems compatible with the Clifford splitting, whose attractors are the union of two Clifford attractors; the failure of the open set condition at the null cone and the self-similar sets that meet it; the comparison with the biquaternion and the split-quaternion systems. -->
 
+<div id="matrix-algebras-r"></div>
 ## The Matrix Algebras $M_n(\mathbb{R})$
 
 <!-- the real matrices before the complex ones: the same spine, over the base field where the involution does not produce a positive definite form and where the antisymmetric half is a Lie algebra. Two things exist here and nowhere over $\mathbb{C}$: exactly two conjugacy classes of involutions of the first kind, the transpose and the symplectic, whose fixed spaces have the same dimension $n(n+1)/2$ but one is a Jordan algebra and the other a Lie algebra; and a spectrum that is not contained in the base field, so the Jordan form carries rotation blocks and $\mathrm{GL}_n(\mathbb{R})$ has two components. The trace form is indefinite, of inertia $(n(n+1)/2,\,n(n-1)/2)$, so no form of this algebra is both invariant and definite. The entries marked NEW are planned and not yet written; each becomes an anchor line with its own comment when the article exists. -->
@@ -7721,6 +7735,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/coda-mnr-the-split-form-and-the-passage-to-mnc.html">Coda: $M_n(\mathbb{R})$, the Split Form, and the Passage to $M_n(\mathbb{C})$</a>
 <!-- the three phenomena that exist only over $\mathbb{R}$: the two involution classes with fixed spaces $\operatorname{Sym}_n$ and $\mathfrak{sp}_n$ of equal dimension, the spectrum leaving the base field, and the indefinite trace form with no definite invariant companion; $M_n(\mathbb{R})$ as the split real form with diagonal Cartan of dimension $n$ and $M_m(\mathbb{H})$ as the other form for even $n$; a real-against-complex dictionary; what complexification does to the halves, the cone, the exponential and the two components; and the closing statement of the series. -->
 
+<div id="matrix-algebras-c"></div>
 ## The Matrix Algebras $M_n(\mathbb{C})$
 
 <!-- the general-$n$ theory: the algebra and its two base fields, the involutions and the halves they cut, the triangular decomposition and its contrast with the symmetric one, the two products the split forces, the forms, the Peirce construction at arbitrary $n$, the spectrum, the exponential with the rotor, the operators and the topological and geometric readings. The entries marked NEW are planned and not yet written; each becomes an anchor line with its own comment when the article exists. -->
@@ -8024,6 +8039,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 ### The Five Categories
 
 <!-- the five categories that follow instantiate the construction at $n=2,3,4,5,6$, in that order. Each repeats the spine with the data of its $n$, and adds the arithmetic of that dimension: the corner recursion, the singular set, the spectral strata. -->
+<div id="m2c"></div>
 ## $M_2(\mathbb{C})$
 
 <!-- the base case $n=2$, laid out on the spine of the general category and not on the layout of the instantiated ones. The subsections repeat those of $M_n(\mathbb{C})$ in the same order, and each article is the $n=2$ statement of the general one. What the dimension adds is the arithmetic of two: two real forms, a characteristic polynomial of degree two, an antisymmetric half that is one line and therefore abelian, exactly one rotation plane, and a trace form of inertia $(3,1)$ on the real matrices. The entries marked NEW are planned and not yet written. -->
@@ -8389,6 +8405,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/coda-the-base-case-and-the-passage-to-m3c.html">Coda: the Base Case and the Passage to $M_3(\mathbb{C})$</a>
 <!-- the base case collected: the eight real and four complex dimensions, the halves of the two base fields, and the trace and the determinant as the two spectral coefficients; the statements that hold at every order, the antisymmetric bracket, the duality of the halves and the Peirce and polar decompositions; the four accidents of order two, the one-dimensional antisymmetric part, the simple rotations, the Lorentzian cone and the sphere of Hermitian idempotents; the departures at order three, the three-dimensional orthogonal algebra, non-simple rotations, the cubic cone and the two Grassmannians of projections; and the passage to the next case. -->
 
+<div id="m3c"></div>
 ## $M_3(\mathbb{C})$
 
 ### Algebra
@@ -8480,6 +8497,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-topology-of-m3c.html">The Topology of $M_3(\mathbb{C})$</a>
 <!-- $M_3(\mathbb{C})\cong\mathbb{R}^{18}$ contractible; $GL_3(\mathbb{C})\simeq U(3)$; $\pi_1=\mathbb{Z}$ and $\pi_2=0$; the space of idempotents of rank $p$ homotopy equivalent to $\operatorname{Gr}(p,3)$; the flag variety simply connected; the determinant bundle and its first Chern class. -->
 
+<div id="m4c"></div>
 ## $M_4(\mathbb{C})$
 
 <!-- the same spine as $M_n(\mathbb{C})$, instantiated at $n=4$, together with the articles that exist only at this dimension: the Kronecker factorisation into $M_2\otimes M_2$, the gamma frame and the complexified Dirac algebra, the two graded halves and the Peirce $\mathfrak{su}_2$, the Pfaffian and the Klein quadric on the antisymmetric sector, the extraspecial group of the two-sided matrices. The entries marked NEW are planned and not yet written; each becomes an anchor line with its own comment when the article exists. -->
@@ -8967,6 +8985,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/coda-m4c-and-the-kronecker-reading.html">Coda: $M_4(\mathbb{C})$ and the Kronecker Reading</a>
 <!-- what the category established, one algebra of dimension four, one operator algebra of dimension sixteen and one matrix model of dimension sixteen, kept apart throughout; the trace form of inertia $(10,6)$ on the model, with the two halves as its eigenspaces, so that the symmetric decomposition and the form are one split read twice; the Kronecker thread $M_4(\mathbb{C})\cong M_2(\mathbb{C})\otimes M_2(\mathbb{C})$, which is $\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}\cong\operatorname{End}(\mathbb{B})$ once the factors are named as the left and the right multiplications; every special feature of order four coming from $4=2\cdot2$; and the failure at order three, where the reading disappears, $\mathfrak{so}(3)$ is simple and the trace form has inertia $(6,3)$. -->
 
+<div id="m5c"></div>
 ## $M_5(\mathbb{C})$
 
 ### Algebra
@@ -9058,6 +9077,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-topology-of-m5c.html">The Topology of $M_5(\mathbb{C})$</a>
 <!-- $M_5(\mathbb{C})\cong\mathbb{R}^{50}$ contractible; $GL_5(\mathbb{C})\simeq U(5)$; $\pi_1=\mathbb{Z}$ and $\pi_2=0$; the space of idempotents of rank $p$ homotopy equivalent to $\operatorname{Gr}(p,5)$; the flag variety simply connected; the determinant bundle and its first Chern class. -->
 
+<div id="m6c"></div>
 ## $M_6(\mathbb{C})$
 
 ### Algebra

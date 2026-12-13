@@ -105,6 +105,6 @@ To break equivalence the framework must deploy a structure not already in the pa
 
 - [The Biquaternion Framework, Relativity and Quantum Theory: Empirical Equivalence Through Three Isomorphisms on the Developed Domains](empirical-equivalence-with-relativity-and-quantum-theory-through-three-isomorphisms.html). The demonstration this article's premise rests on: the three isomorphisms that carry every prediction, the two domain tables, and the answer to the charge that equivalence is a failure.
 - [What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html). The negative programme: what would make the "cannot" verdicts theorems.
-- [The Informational Sector: Composition, Entanglement and Entropy](the-informational-sector-composition-entanglement-and-entropy.html). The entropy functional, now closed-form in the finite algebra.
+- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The entropy functional, now closed-form in the finite algebra.
 - [The Hierarchy Problem and Naturalness](the-hierarchy-problem-and-naturalness.html). Where a scale would have to enter, and what it would cost.
 - [Reading an Extra Component: The Gürsey Default, the Reversion Test, and the Prior-Art Warning](reading-an-extra-component-the-gursey-default-the-reversion-test-and-the-prior-art-warning.html). Why a surplus structure is not a prediction.

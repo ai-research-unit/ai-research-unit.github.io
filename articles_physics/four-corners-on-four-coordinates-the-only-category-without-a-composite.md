@@ -55,7 +55,7 @@ subject.
 **The pairing.** Four coordinates give six pairs. A composite corner would be one of the six. The layer has none,
 and the next two sections say why.
 
-## The Informational Sector: Composition, Entanglement and Entropy
+## The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 The count is an informational statement: each corner's distance is a number, and the numbers do not multiply into a
 fifth.

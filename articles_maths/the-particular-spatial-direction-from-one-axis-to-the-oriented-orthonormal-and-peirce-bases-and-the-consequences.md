@@ -288,3 +288,4 @@ A particular spatial direction is one declared real unit pure element $\vec u_{\
 - [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the potent tag, the Peirce basis and the frame group used here.
 - [Reserved Letters Conventions](reserved-letters-conventions.html), for the element families and the fallback glyph $\digamma$.
 - [The Dirac Field in a Particular Spatial Direction](../articles_physics/the-dirac-field-in-a-particular-spatial-direction.html), for the physical reading of the column, which this article does not claim.
+- [The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names](../articles_physics/the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html), for the same axis read in the material sector: the two projectors multiplied by $i$ are the two future light rays it names.

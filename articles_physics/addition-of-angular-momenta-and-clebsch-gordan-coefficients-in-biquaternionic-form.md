@@ -338,6 +338,8 @@ Here $\theta_{\mathrm{pha}}$ is the phase of the polar form: it is the argument 
 
 The second case the framework supports explicitly is $1\otimes1$, where each factor is itself a composite of two fundamental modules. The coupled states therefore live in the four-fold tensor power of the spinor module, on which $\mathbb{B}^{\otimes4}$ acts; equivalently, in the tensor product of the two symmetric squares of the two-qubit subalgebras. The coupled states in the product basis $|s_{1z}\rangle|s_{2z}\rangle$, $m_a\in\{1,0,-1\}$, are
 
+*Reading of the symbol.* $\mathbb{B}^{\otimes4}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{16}(\mathbb{C})$ on $S^{\otimes4}=\mathbb{C}^{16}$; the reading of the register is fixed in [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html).
+
 $$
 |2,2\rangle=|1\rangle|1\rangle ,
 $$

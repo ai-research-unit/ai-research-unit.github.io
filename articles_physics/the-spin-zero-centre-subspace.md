@@ -445,7 +445,7 @@ Spin zero forbids an internal vector and everything built from one: the intrinsi
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the placement of the carriers among them.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the multiplicativity of the norm and its vanishing on the non-invertible elements.
 - [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html), for the article this one is the first case of.
-- [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-composition-entanglement-and-entropy.html), for the real line as the classical limit.
+- [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the real line as the classical limit.
 - [The Extension of the Central Phase: The Centre Bounds the Symmetry Group](the-extension-of-the-central-phase-the-centre-bounds-the-symmetry-group.html), for centrality as globality and the ceiling at $\mathrm{U}(2)$.
 - [The Higgs Mechanism in Biquaternionic Form](the-higgs-mechanism-in-biquaternionic-form.html), for the two modes of the broken vacuum.
 - [The Spinor Module in Biquaternionic Form and Its Lorentz Action](the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html), for the carrier whose norm vanishes and whose mass is a pairing, taken up in *The Spin-Half Spaces*.

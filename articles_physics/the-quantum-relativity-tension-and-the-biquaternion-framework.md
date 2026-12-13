@@ -296,7 +296,7 @@ Three interpretations cut across the difficulties. The arrow of process is the s
 - Companion article [The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form](the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form.html), for the clock structure of Programme 7.
 - Companion article The Free Dirac Equation in Biquaternionic Form and [Relativistic Mechanics in Biquaternionic Form](relativistic-mechanics-in-biquaternionic-form.html), for the classical relativistic parts.
 - Companion article [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html), for Programme 6.
-- Companion article [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-composition-entanglement-and-entropy.html), for the classical limit of Programme 6.
+- Companion article [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the classical limit of Programme 6.
 - Companion article [The Path Integral in Biquaternionic Form](the-path-integral-and-the-schrodinger-equation-in-biquaternionic-form.html), for Programme 5 and the missing measure.
 - Companion article [Quantum Gravity in the Biquaternion Framework: The Two-Sided Obstruction and the Modular Temperature](quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html), for the gravitational case of Programme 3.
 - Companion article [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html), for what would count as a test.

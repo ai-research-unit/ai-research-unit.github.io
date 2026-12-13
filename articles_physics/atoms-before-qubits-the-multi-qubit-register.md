@@ -1,0 +1,91 @@
+# __Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register__
+
+----> <a href="../articles_physics_simplified/atoms-before-qubits-the-multi-qubit-register_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The qubit register is not the tensor power of the mode space; it is one sector of the exterior algebra of the mode space.** Take $n$ sites with two modes each, so that the single-particle space is $W=\mathbb{C}^{2n}$. The antisymmetric algebra $\Lambda W$ has dimension $4^{n}$, and the sector in which each site carries exactly one occupied mode has dimension $2^{n}$. That sector is $\otimes_{i}(\mathbb{C}^{2})_{i}=S^{\otimes n}$, and it is the register. The distinction costs one projector and it is the difference between a correct and an incorrect count. It also costs one distinction in vocabulary: **exclusion** is the antisymmetry of $\Lambda W$, which limits each *mode* to $0$ or $1$; **the occupancy constraint** is the projector, which limits each *site* to one occupied mode. Only the second selects the sector.
+
+The article gives the four dimensions that occur, the projector that selects the sector, and the reason the constraint is the same kind of constraint as the symmetric-power and Rarita–Schwinger conditions already used in the corpus.
+
+## The Mode Space and Its Exterior Algebra
+
+**The modes.** Each site carries two modes, one per value, so the single-particle space is
+
+$$
+W=\bigoplus_{i=1}^{n}W_{i},\qquad W_{i}=\mathbb{C}^{2},\qquad \dim_{\mathbb{C}}W=2n .
+$$
+
+The antisymmetric algebra is $\Lambda W=\bigoplus_{k}\Lambda^{k}W$, of total dimension $\sum_{k}\binom{2n}{k}=2^{2n}=4^{n}$.
+
+**The three dimensions that are easily confused.** For $n=2$: $\dim\Lambda W=16$, $\dim S^{\otimes2}=4$, and $\dim\Lambda^{2}W=\binom{4}{2}=6$. The three numbers are all different, and each answers a different question.
+
+| $n$ | modes $2n$ | $\dim\Lambda W=4^{n}$ | single occupancy $2^{n}$ | $\dim\Lambda^{n}W=\binom{2n}{n}$ |
+| --- | --- | --- | --- | --- |
+| $1$ | $2$ | $4$ | $2$ | $2$ |
+| $2$ | $4$ | $16$ | $4$ | $6$ |
+| $3$ | $6$ | $64$ | $8$ | $20$ |
+| $4$ | $8$ | $256$ | $16$ | $70$ |
+
+**What each column counts.** $\Lambda W$ is everything, including the vacuum and the fully occupied state. $\Lambda^{n}W$ is the sector of exactly $n$ fermions, in any $n$ of the $2n$ modes; it is not the register, because it allows both fermions to sit at one site and none at another. **Exclusion does not rule that out**: the two fermions would occupy the two *different* modes of the site, $N_{i}=2$, which antisymmetry permits. The constraint that removes it is the projector, and nothing else. The single-occupancy sector requires one at every site, and it is the only one of the four with dimension $2^{n}$.
+
+## The Constraint
+
+**The projector.** Let $a_{i,\epsilon}$, $a_{i,\epsilon}^{\dagger}$ be the mode operators at site $i$ and value $\epsilon$, and let
+
+$$
+N_{i}=\sum_{\epsilon}a_{i,\epsilon}^{\dagger}a_{i,\epsilon}
+$$
+
+be the occupation number of site $i$. The single-occupancy sector is the joint eigenspace
+
+$$
+\mathcal{H}_{\mathrm{reg}}=\Bigl\{\psi\in\Lambda W: N_{i}\psi=\psi\ \text{for every }i\Bigr\},
+$$
+
+with projector $\prod_{i}N_{i}(2-N_{i})$. On a site the eigenvalues of $N_{i}$ are $0,1,2$, and $N_{i}(2-N_{i})$ equals $1$ at $N_{i}=1$ and $0$ at $N_{i}=0$ and at $N_{i}=2$; so each factor is the projection onto the singly occupied site and the product is the projection onto the sector. **The bare product $\prod_{i}N_{i}$ does not project**: it annihilates an empty site but multiplies a doubly occupied one by $2$.
+
+**The isomorphism.** On the sector, the operators $a_{i,0}^{\dagger}$ and $a_{i,1}^{\dagger}$ create the two values at site $i$ without obstruction, and the sector is spanned by
+
+$$
+\bigl(a_{1,\epsilon_{1}}^{\dagger}\cdots a_{n,\epsilon_{n}}^{\dagger}\bigr)|0\rangle,\qquad \epsilon\in\{0,1\}^{n},
+$$
+
+of which there are $2^{n}$ and which are linearly independent. The sector is therefore isomorphic, **as a vector space**, to $S^{\otimes n}$ with $S=\mathbb{C}^{2}$, and the isomorphism is the one that reads the occupancy of site $i$ as the $i$-th index.
+
+**The sign that the isomorphism carries.** Because the creators are fermionic, the basis vectors acquire the sign of the permutation that reorders them, and the isomorphism to $S^{\otimes n}$ is an isomorphism of *graded* spaces, not of plain spaces. The parity of the permutation is the central bit of [The Chain Algebra Is the Multi-Qubit Algebra](the-chain-algebra-is-the-multi-qubit-algebra.html), and it is the reason a fermionic register carries a superselection rule that a bosonic one does not.
+
+## Why the Constraint Is Not a Restriction of the Algebra
+
+**The algebra is the same.** On the single-occupancy sector the algebra generated by the bilinears $a_{i,\epsilon}^{\dagger}a_{i,\epsilon'}$ is $\otimes_{i}M_{2}(\mathbb{C})=M_{2^{n}}(\mathbb{C})$, which is the register algebra exactly. The constraint does not cut the algebra down; it selects a module for it. The exterior algebra is larger, and its full endomorphism algebra is much larger than $M_{2^{n}}$; the sector is a minimal module of a subalgebra.
+
+**The precedent in the corpus.** The same pattern occurs twice already. The symmetric power $\operatorname{Sym}^{2s}(S)$ is a constrained subspace of $S^{\otimes 2s}$, and it is the carrier of spin $s$; the antisymmetric power $\Lambda^{2s}(S)$ is the carrier of the other half-integer tower. The Rarita–Schwinger constraints remove the spin-½ admixture from the tensor cube, leaving a constrained subspace. The single-occupancy constraint is of this kind: a linear condition inside a tensor power, whose solution is the object of interest.
+
+**The lesson.** A tensor power by itself is too large; every physically realised register is a sector of one. The qubit register's sector is the single-occupancy sector of $\Lambda(\mathbb{C}^{2n})$, and the count $2^{n}$ is the count of occupancy patterns with one atom per site.
+
+## What the Article Does Not Do
+
+- It does not quantise a fermionic field; the mode operators are the abstract ladder of a finite chain.
+- It does not derive the Jordan–Wigner transformation; that is [The Jordan–Wigner Transformation in Biquaternionic Form](the-jordan-wigner-transformation-in-biquaternionic-form.html), and it is the map that carries the constraint.
+- It does not claim that the register *is* a set of atoms. The atoms supply the constraint and the sign; the register is the sector.
+- It does not treat the bosonic case, where the analogous constraint is a fixed total occupation and the sector is a symmetric power.
+
+## Summary of Notation
+
+| symbol | meaning |
+| --- | --- |
+| $n$ | number of sites, equal to the number of qubit indices |
+| $W=\mathbb{C}^{2n}$ | the single-particle mode space, two modes per site |
+| $\Lambda W$ | the exterior algebra, dimension $4^{n}$ |
+| $N_{i}$ | occupation number of site $i$ |
+| $\mathcal{H}_{\mathrm{reg}}$ | the single-occupancy sector, dimension $2^{n}$ |
+| $a_{i,\epsilon}^{\dagger}$ | the creator of value $\epsilon$ at site $i$ |
+
+## Further Reading
+
+- [The Jordan–Wigner Transformation in Biquaternionic Form](the-jordan-wigner-transformation-in-biquaternionic-form.html), for the ladder and the string that implement the constraint.
+- [The Chain Algebra Is the Multi-Qubit Algebra](the-chain-algebra-is-the-multi-qubit-algebra.html), for the algebra that acts on the sector.
+- [The Register Is a Peirce Family](../articles_maths/the-register-is-a-peirce-family.html), for the same values read in an idempotent basis.
+- [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html), for the register that the sector is isomorphic to.
+- [Quantum Gates and Circuits in Biquaternionic Form](quantum-gates-and-circuits-in-biquaternionic-form.html), for the gate action once the sector is identified.

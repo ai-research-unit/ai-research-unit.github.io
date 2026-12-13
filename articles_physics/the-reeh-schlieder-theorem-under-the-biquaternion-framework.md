@@ -232,6 +232,8 @@ The proof in the free case is the standard free-field proof: the vacuum two-poin
 
 **3. The zero-divisor witness after truncation.** The witness $\vec\Pi_{\mathrm{nil},+}$ is an element of the four-dimensional algebra. How does it behave under the inclusion $\mathbb{B}\hookrightarrow\mathbb{B}^{\otimes n}$, and is there a corresponding element of the local algebra in the infinite limit that the spectrum condition excludes?
 
+*Reading of the symbol.* $\mathbb{B}^{\otimes n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$; the reading of the register is fixed in [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html).
+
 **4. Entanglement across the boundary.** The theorem's first consequence is that the vacuum is entangled across any region partition. The area law of the companion article is the quantitative statement about that entanglement; whether the framework's closed-form entropies connect the two in a regulated model is open here.
 
 **5. Empirical contact.** As everywhere in the subcategory, no prediction distinguishing the interpretation from standard quantum field theory is derived.

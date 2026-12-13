@@ -391,9 +391,10 @@ def heading_title(text):
 # ── CHANGED: Disclaimer now comes *before* Contact, both at the end ──
 def build_nav_index(articles):
     items = []
-    items.append('<li><a href="maths.html">Maths</a></li>')
     items.append('<li><a href="physics.html">Physics</a></li>')
     items.append('<li><a href="physics_simplified.html">Physics (simplified)</a></li>')
+    items.append('<li><a href="maths.html">Maths</a></li>')
+    items.append('<li><a href="site_map.html">Site map</a></li>')
     items.append('<li><a href="disclaimer.html">Disclaimer</a></li>')
     items.append('<li><a href="contact.html">Contact</a></li>')
     return "\n      ".join(items)
@@ -401,12 +402,14 @@ def build_nav_index(articles):
 def build_nav_article(articles, current_stem=None, depth=1):
     root = "../" * depth
     items = []
-    items.append(f'<li><a href="{root}maths.html">Maths</a></li>')
     items.append(f'<li><a href="{root}physics.html">Physics</a></li>')
     items.append(f'<li><a href="{root}physics_simplified.html">Physics (simplified)</a></li>')
+    items.append(f'<li><a href="{root}maths.html">Maths</a></li>')
+    items.append(f'<li><a href="{root}site_map.html">Site map</a></li>')
     items.append(f'<li><a href="{root}disclaimer.html">Disclaimer</a></li>')
     items.append(f'<li><a href="{root}contact.html">Contact</a></li>')
     return "\n      ".join(items)
+
 # ─────────────────────────────────────────────────────────────────────
 
 
@@ -810,6 +813,7 @@ ROOT_PAGES = [
     ("maths.md",      "maths.html",      True),
     ("physics.md",    "physics.html",    True),
     ("physics_simplified.md", "physics_simplified.html", True),
+    ("site_map.md",   "site_map.html",   False),
     ("disclaimer.md", "disclaimer.html", False),
     ("contact.md",    "contact.html",    False),
 ]

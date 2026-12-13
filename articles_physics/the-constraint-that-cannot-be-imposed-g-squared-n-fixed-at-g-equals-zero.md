@@ -96,7 +96,7 @@ expansion of a product, and a product has no expansion.
 computes it, $0.333$. The *mechanism* is what differs: the strong sector's is a constraint on a coupling, and the
 free layer's is a statement about content.
 
-## The Informational Sector: Composition, Entanglement and Entropy
+## The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 The informational sector counts, and the count is where the degeneration is visible as a number.
 
@@ -110,7 +110,7 @@ if the theory had no expansion at all — which it does.
 **The comparison the article wants.** The strong sector's $0.333$ is the distance to the planar limit. The free
 layer's $0.333$ is the distance to nothing. The same numeral, two different objects: one is a correction's size, the
 other is a content's reciprocal. [The informational-sector
-article](../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html)
+article](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html)
 makes the second statement; this one makes the contrast.
 
 **The edge.** A corner's discarded piece must be a term or a correction. Here the discarded piece is neither: it is
@@ -231,6 +231,6 @@ That is the degeneration the article records: a limit of the content where the d
 - [The Planar Limit and the Two Small Parameters at $N=3$](../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html). The constraint in its own setting.
 - [Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram](../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html). What survives of the expansion.
 - [What the Counting Counts: When There Is Nothing to Count](../articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html). The variable without the mechanism.
-- [The Informational Sector: Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html). The content count.
+- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The content count.
 - [Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder](../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html). The expansion the free layer lacks.
 - [The Planar Limit and the Two Small Parameters at $N=3$](../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html). The weight $N^{2-2h}$ in its natural habitat.

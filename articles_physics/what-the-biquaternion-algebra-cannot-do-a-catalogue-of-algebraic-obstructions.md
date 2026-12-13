@@ -203,6 +203,8 @@ and the dimension of the tensor square is the product of the two dimensions.
 
 **Remedy.** Pass to tensor powers $\mathbb{B}^{\otimes n}$ or to the tensor powers of the space the algebra acts on; the resulting state spaces are the higher-dimensional generalisations of the Bloch ball, not products of copies of it.
 
+*Reading of the symbol.* $\mathbb{B}^{\otimes n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$ (see [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html)); the generalisations are of the state space of $M_{2^{n}}$, not of the biquaternion algebra.
+
 ### O14. The norm-preserving unit is forced into the centre
 
 **Statement.** There is no quantum dynamics over $\mathbb{B}$ that preserves the Hermitian norm for every Hermitian generator and whose unit is a non-central root of $-e_t$. A dynamics $i\,\frac{1}{2\pi}\,\partial/\partial r'_t\tilde{Ξ}=\tilde{Ζ}\tilde Q_\Psi\tilde{Ξ}$ preserves the Hermitian norm for every $\tilde Q_\Psi\in\mathbb{B}_{\Psi}$ only if $\tilde{Ζ}=\pm i e_t$.

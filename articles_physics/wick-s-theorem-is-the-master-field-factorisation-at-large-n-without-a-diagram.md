@@ -59,7 +59,7 @@ loop joining the factors; such a diagram needs a vertex, and there is none.
 products. The collisionless Boltzmann hierarchy closes at the second moment for exactly this reason: a Gaussian's
 higher cumulants are zero.
 
-## The Informational Sector: Composition, Entanglement and Entropy
+## The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 Factorisation has an informational reading, and the reading is where the free layer's identity is sharpest.
 
@@ -81,7 +81,7 @@ $1/N^{2}=0.111$. The informational correction is therefore $0.111$ times an $O(1
 is zero and the correction is absent, not small.
 
 **The edge.** The informational article
-([the-informational-sector-composition-entanglement-and-entropy](../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html))
+([the-informational-sector-multi-qubit-composition-entanglement-and-entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html))
 counts the content; this one says why the count is exact. The two together are the mean-field corner's whole
 informational content.
 
@@ -229,7 +229,7 @@ content: the master field is not a limit, it is the measure.
 
 - [The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$](../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html). The constraint this article's identity makes unnecessary.
 - [What the Counting Counts: When There Is Nothing to Count](../articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html). The variable in the informational slot.
-- [The Informational Sector: Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html). The content count that factorisation makes additive.
+- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The content count that factorisation makes additive.
 - [The Free Effective Theory: The Leading Term and the Interaction-Sized Error](../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html). The other place where a series terminates.
 - [The Planar Limit and the Two Small Parameters at $N=3$](../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html). The expansion this identity replaces.
 - [The Chain of QCD: The Generating Functional, the Colour Trace and the Cross Section](../articles_physics/the-chain-of-qcd-the-generating-functional-the-colour-trace-and-the-cross-section.html). Where the planar series is infinite.

@@ -287,5 +287,5 @@ law and dynamics are all outside.
 - [The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction and Frame Dependence](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html) — the instance that this one must not copy.
 - [The Spin–Charge Hilbert Space and the $\mathrm{SU}(3)$ Supermultiplets](the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form.html) — the group theory of the invariant subalgebra.
 - [Confinement and the Loss of Partonic Information in Biquaternionic Form](confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html) — the negative statement in its longest form.
-- [The Informational Sector: Composition, Entanglement and Entropy](the-informational-sector-composition-entanglement-and-entropy.html) — the architecture's statement of what an informational section is.
+- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html) — the architecture's statement of what an informational section is.
 - [The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form](the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html) — the order parameter whose melting is a further loss.

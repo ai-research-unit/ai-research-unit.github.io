@@ -189,7 +189,7 @@ An object that is invariant under the largest compact group is not the same obje
 | [The H Norm: Amplitude and Frame](../articles_physics/the-h-norm-amplitude-and-frame.html) | the polar factor | $\tilde Q_H$ |
 | [The S-Matrix in Biquaternionic Form](../articles_physics/the-s-matrix-in-biquaternionic-form.html) | the Cartan amplitude, the Born weight | $\tilde A_{\Phi}$, $P_{i\to f}$ |
 | [The Path Integral in Biquaternionic Form](../articles_physics/the-path-integral-and-the-schrodinger-equation-in-biquaternionic-form.html) | the transition amplitude | the kernel |
-| [Null Electromagnetic Fields and the Shear-Free Congruence](../articles_physics/null-electromagnetic-fields-and-the-shear-free-congruence.html) | the coefficient of a null field | $\digamma_{\mathrm{amp}}$ |
+| [Null Electromagnetic Fields: Two Eikonals Force the Principal Direction to Be Geodesic and Shear-Free](../articles_physics/null-electromagnetic-fields-two-eikonals-force-the-principal-direction-to-be-geodesic-and-shear-free.html) | the coefficient of a null field | $\digamma_{\mathrm{amp}}$ |
 
 ## Summary
 

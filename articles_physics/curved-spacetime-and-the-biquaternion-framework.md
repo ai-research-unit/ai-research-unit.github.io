@@ -626,6 +626,8 @@ Companion articles of this category, each a development of one of the sections a
 - [The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap](the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap.html), for what this boundary leaves unbuilt and what would close each item.
 - [Black Hole Thermodynamics in Biquaternionic Form](black-hole-thermodynamics-in-biquaternionic-form.html), for the horizon thermodynamics the corpus hosts and transcribes.
 - [Horizons Without a Global Structure](horizons-without-a-global-structure.html), for which horizon statements are pointwise and which are not.
+- [The Fibres Are Not the Qubits: Why a Bundle of Algebras Carries No Multi-Qubit Register](the-fibres-are-not-the-multi-qubit-register.html), for the register as a reduction rather than a fibre, and the $d^{2}-d$ count at $d=2,4,8$.
+- [The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register](the-modes-are-the-factors-of-a-multi-qubit-register.html), for one copy per point against one mode per site, and the type-$\mathrm{III}_{1}$ obstruction to a point-per-factor reading.
 - [FLRW in the Frame Route](flrw-in-the-frame-route.html), for the explicit cosmological frame.
 - [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html), for the single missing object and why the algebra cannot supply it.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.

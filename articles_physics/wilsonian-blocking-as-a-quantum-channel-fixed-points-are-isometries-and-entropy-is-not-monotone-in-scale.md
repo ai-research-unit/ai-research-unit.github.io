@@ -29,7 +29,7 @@ $$
 \mathrm{Tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$
 
-normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-informational-sector-composition-entanglement-and-entropy.html) and of the entanglement exercise.
+normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html) and of the entanglement exercise.
 
 **The two differ in three of the four defining properties**, and the differences are not technical.
 
@@ -220,4 +220,4 @@ Two boundaries are left visible. The construction is exact on a finite chain and
 - D. Petz, "Monotonicity of quantum relative entropy revisited," *Reviews in Mathematical Physics* **15** (2003) 79–91, for the precise statement of the monotone used above.
 - E. Witten, "Notes on some entanglement properties of quantum field theory," *Reviews of Modern Physics* **90** (2018) 045003, for the type III obstruction to a subsystem entropy in the continuum and for relative entropy as the replacement.
 - R. Haag, *Local Quantum Physics* (Springer, 1996), for the local algebras and the absence of a trace.
-- Companion articles: [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html); [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html); [Covariant Qubit Channels](covariant-qubit-channels.html); [Relative Entropy and the Biquaternion Framework](the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form.html); [The Area Law of Entanglement Entropy in Biquaternionic Form](the-informational-sector-composition-entanglement-and-entropy.html); [The Renormalization Group in Biquaternionic Form](the-renormalization-group-in-biquaternionic-form.html); [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html).
+- Companion articles: [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html); [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html); [Covariant Qubit Channels](covariant-qubit-channels.html); [Relative Entropy and the Biquaternion Framework](the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form.html); [The Area Law of Entanglement Entropy in Biquaternionic Form](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html); [The Renormalization Group in Biquaternionic Form](the-renormalization-group-in-biquaternionic-form.html); [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html).

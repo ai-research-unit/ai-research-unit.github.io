@@ -375,7 +375,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits`
 - `the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum`
 - `the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert`
-- `the-informational-sector-composition-entanglement-and-entropy`
+- `the-informational-sector-multi-qubit-composition-entanglement-and-entropy`
 - `von-neumann-entropy-and-the-biquaternion-norm`
 - `the-holevo-bound-and-accessible-information-in-biquaternionic-form`
 - `povms-and-the-positive-cone-in-biquaternionic-form`
@@ -896,7 +896,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-ether-and-photons-in-the-electro-gravimagnetic-programme`
 - `subluminal-and-superluminal-electromagnetic-waves-in-biquaternionic-form`
 - `the-complex-potential-of-a-self-dual-maxwell-field`
-- `null-electromagnetic-fields-and-the-shear-free-congruence`
+- `null-electromagnetic-fields-two-eikonals-force-the-principal-direction-to-be-geodesic-and-shear-free`
 - `the-boost-of-an-electromagnetic-plane-wave-as-a-rotation-and-a-dilation`
 - `shock-electromagnetic-waves`
 - `radiation-from-accelerated-charges-in-biquaternionic-form`

@@ -227,6 +227,8 @@ and the other $|S|-1$ idempotents $\tilde\Pi_{\mathrm{id},\xi}$ have the syndrom
 
 **3. Commutative subalgebras and code classification.** Stabilizer codes correspond to commutative subgroups of the Pauli group, and their classification is a problem in finite abelian groups. In the algebra, is there a classification of the commutative subalgebras of $\mathbb{B}^{\otimes n}$ that yields the code classification directly?
 
+*Reading of the symbol.* $\mathbb{B}^{\otimes n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$; the reading of the register is fixed in [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html).
+
 **4. Fault tolerance.** The threshold theorem requires that the error-correction machinery itself be protected. Does the algebraic formulation — with the recovery itself a channel on $\mathbb{B}_{\Psi}^{\otimes n}$ — give a transparent form of the concatenation and its error propagation?
 
 **5. Empirical content.** The codes and the stabilizer formalism are standard and experimentally realized; the framework reproduces them and adds no prediction.

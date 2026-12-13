@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The question.** This is the *The Informational Sector: Composition, Entanglement and Entropy* sub-slot of the
+**The question.** This is the *The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy* sub-slot of the
 large-$N$ limit. The fluid description keeps five variables per point. What happens to the entanglement the field
 carried?
 
