@@ -18,7 +18,7 @@ The model describes an unbroken primordial phase. The title's *universe creation
 
 The assumption does not fix the coefficients, the vacuum of the lower-energy theory, the number of generations or the realization by nature. It does not supply a completion above the phase.
 
-Why this model? The generic architecture needs a fill at the highest rung, and the primordial model is the most economical fill in which the symmetry is the full operator algebra of the four-line copy. *Most economical* means one simple group, no second factor, no extra abelian direction, one gauge coupling, and the full algebra used. The title's *minimal* carries the same sense: the model's economy, not a smallest group. The comparison is a judgement about the premise, not a theorem about nature; the article does not define a simplicity functional.
+Why this model? The generic architecture needs a fill at the highest rung, and the primordial model is the most economical fill in which the symmetry is the full operator algebra of the four-line copy. *Most economical* means one simple group, no second factor, no extra abelian direction, one gauge coupling, and the full algebra used. The title's *minimal* carries the same sense: the model's economy, not a smallest group. The comparison is a judgement about the premise, not a theorem about nature; the article does not define a simplicity functional. Beside the economy stands a theorem: $\mathrm{SU}(4)$ is the only compact simple group with a faithful irreducible module of complex type on the four lines, the rivals of dimension four being quaternionic (*The Symmetry Group $\mathrm{SU}(4)$ of the Primordial Model*, §*The Only Group of Its Kind*).
 
 ## 2. The carrier and the three carriers
 

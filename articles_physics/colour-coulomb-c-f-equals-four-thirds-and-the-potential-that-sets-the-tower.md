@@ -59,7 +59,7 @@ $v^2$ the Coulomb solution sets. Remove the Coulomb term and the tower has no sc
 ## The Field Equation
 
 **The static equation.** In the static limit the gluon's equation reduces to Gauss's law,
-$\partial_\imath G^{a\imath0}=g_s\left(i\bar q\,\vec e_{0}\,T^a\,q\,\vec e_{\mathrm{spt}(0)}\right)$, linearised in the field. Its solution for a point colour charge
+$\partial_{\imath} G^{a\imath0}=g_s\left(i\bar q\,\vec e_{0}\,T^a\,q\,\vec e_{\mathrm{spt}(0)}\right)$, linearised in the field. Its solution for a point colour charge
 is $A^a_0=g_sT^a/(8\pi^2\,r)$, and the energy of the field is the potential.
 
 **The linearisation's status.** The full equation has the $f^{ab}$ term, and the linearisation drops it. The dropped

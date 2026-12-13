@@ -31,7 +31,7 @@ The contrasts: the Dirac mass pairs $\tilde\Xi_L$ with $\tilde\Xi_R$ on the iden
 
 The framework calls $\flat$ the algebra's real structure and the neutrino companion calls $\mathcal{C}$ a real structure too; both are antilinear, both are involutions, both have fixed spaces of real dimension $4$ — and they are different.
 
-$\flat$ acts on the algebra, is defined on the generators by $e_t\mapsto-e_t$, $\vec e_\imath\mapsto\vec e_\imath$, $i\mapsto i$, has fixed space $\mathbb{B}_\Phi$, and is *not* respected by the kinetic operator. $\mathcal{C}$ acts on the module $\mathcal{S}_{\mathrm{rep}}=S\oplus\bar{S}$, is $\mathcal{C}[\tilde\Xi]=-\vec e_y\tilde\Xi^{*}\vec e_y$ with $\mathcal{C}^2=+1$, has the Majorana space as fixed space, and *is* respected by the kinetic operator — the CPT companion verifies on the free equation that $\mathcal{C}$ carries solutions to solutions.
+$\flat$ acts on the algebra, is defined on the generators by $e_t\mapsto-e_t$, $\vec e_{\imath}\mapsto\vec e_{\imath}$, $i\mapsto i$, has fixed space $\mathbb{B}_\Phi$, and is *not* respected by the kinetic operator. $\mathcal{C}$ acts on the module $\mathcal{S}_{\mathrm{rep}}=S\oplus\bar{S}$, is $\mathcal{C}[\tilde\Xi]=-\vec e_y\tilde\Xi^{*}\vec e_y$ with $\mathcal{C}^2=+1$, has the Majorana space as fixed space, and *is* respected by the kinetic operator — the CPT companion verifies on the free equation that $\mathcal{C}$ carries solutions to solutions.
 
 The dimension count does not identify them: the algebras and the modules have parallel vocabularies — conjugation, real structure, sectors, the chirality operator — and the parallel is not an identity.
 

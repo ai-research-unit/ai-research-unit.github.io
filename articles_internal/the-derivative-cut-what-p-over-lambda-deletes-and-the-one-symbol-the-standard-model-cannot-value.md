@@ -187,7 +187,7 @@ operators, and four more that violate baryon number. With three generations the 
 |---|---|---|
 | four-fermion, charged | $(\bar q\mathbf{g}_{\mu} q)(\bar q\mathbf{g}_{\mu} q)$ | contact interactions, proton decay (with leptons) |
 | four-fermion, neutral | $(\bar\ell\gamma\ell)(\bar\ell\gamma\ell)$ | compositeness bounds |
-| dipoles | $\bar qS_{\mu\nu}q\,G^{\mu\nu}$, $\bar\ellS_{\mu\nu}\ell\,B^{\mu\nu}$ | anomalous moments, electric dipole moments |
+| dipoles | $\bar qS_{\mu\nu}q\,G^{\mu\nu}$, $\bar\ell S_{\mu\nu}\ell\,B^{\mu\nu}$ | anomalous moments, electric dipole moments |
 | Higgs–gauge | $H^\dagger H\,B_{\mu\nu}B^{\mu\nu}$ | shifts $h\to\gamma\gamma$, $h\to ZZ$ |
 | Higgs–fermion | $H^\dagger H\,\bar L H e_R$ | shifts Yukawa couplings |
 | pure Higgs | $\left(H^\dagger H\right)^{3}$ | shifts the trilinear and quartic |

@@ -41,7 +41,7 @@ $$
 [kA]:=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a ,
 $$
 
-the material contraction of the four-wave-number with the amplitude, so that $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ has symbol $-i[kA]$ on a mode. $[kA]$ is the Lorenz form of the amplitude, and the sign is the one the parent's plane-wave section fixes: it finds $\mathrm{Sc}(i\tilde P_\Phi^{\natural}\tilde A_{\Phi,0})=-\omegaA_t+2\pi i\vec\nu_\Phi\cdot\vec a$, which is $i[kA]$ with $A_t=i a_t'$.
+the material contraction of the four-wave-number with the amplitude, so that $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ has symbol $-i[kA]$ on a mode. $[kA]$ is the Lorenz form of the amplitude, and the sign is the one the parent's plane-wave section fixes: it finds $\mathrm{Sc}(i\tilde P_\Phi^{\natural}\tilde A_{\Phi,0})=-\omega A_t+2\pi i\vec\nu_\Phi\cdot\vec a$, which is $i[kA]$ with $A_t=i a_t'$.
 
 The symbol of the Proca operator, in the four-component reading. The parent's component equation is $\partial_{\imath} F_{\imath\jmath}=-4\pi^{2}\nu_m^{2}A_{\jmath}$ with $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, and its symbol is the matrix
 
@@ -226,7 +226,7 @@ the difference being $2\pi iϙ(F^{(1)}-F^{(2)})$ and nothing else. The point is 
 
 **The field strength's extra term has no symbol.** The coupled field strength is $\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A)+2\pi iϙ\,\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$, and the second term is a product of two potentials, which is a convolution in frequency space and not a multiplier. It is not small — between $0.7$ and $12$ over a hundred random draws — so a frequency-space account that kept only the derivative term would be wrong by an amount of order one. The obstruction above and this term are one object seen at two resolutions: the curvature as a constant multiplier, and the curvature's potential as a convolution.
 
-**The phase is a translation of the argument and not a degree of freedom.** A constant central unit multiplies the word's leftmost factor, so a local transformation shifts $\pi_\imath$ and leaves $F_\Phi$ alone; in frequency space the symbol's dependence on the parameter is the translation of its argument and nothing else. The symbol is therefore blind to the phase coordinate, and the blindness is a translation rather than an invariance — a distinction the polar companion's §*The Symbol Is Blind to the Coordinate* is about.
+**The phase is a translation of the argument and not a degree of freedom.** A constant central unit multiplies the word's leftmost factor, so a local transformation shifts $\pi_{\imath}$ and leaves $F_\Phi$ alone; in frequency space the symbol's dependence on the parameter is the translation of its argument and nothing else. The symbol is therefore blind to the phase coordinate, and the blindness is a translation rather than an invariance — a distinction the polar companion's §*The Symbol Is Blind to the Coordinate* is about.
 
 **A background with curvature has no symbol at all.** The transform diagonalises a constant-coefficient operator and does nothing for a variable one, so the closest a symbol can come is the constant-connection symbol at the background's value at a point. That approximation is exact in $\pi$ and wrong in $F_\Phi$, which is the sharpest form the limitation takes, and it is why the element form's exact statements are confined to zero curvature.
 

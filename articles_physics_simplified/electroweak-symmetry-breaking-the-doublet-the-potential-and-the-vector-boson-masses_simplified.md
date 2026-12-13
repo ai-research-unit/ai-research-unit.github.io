@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** One complex scalar doublet of hypercharge $\tfrac12$ breaks $SU(2)_L\times\mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$, its four real components becoming one massive scalar and three longitudinal polarisations, and the connections acquire $M_W=\frac{gv}{2}$, $M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}$, $M_\gamma=0$ with $v=8.0456\times10^{-18}$.
 
-**Symbols:** $\omicron_{\mathrm{pot}}=(\omicron_{\mathrm{pot}}^+,\ \omicron_{\mathrm{pot}}^0)$ the doublet with components of charge $+1$ and $0$; $Y_{\mathrm{hch}}=\tfrac12$ its hypercharge; $\mu^2$ and $\digamma_{\mathrm{qtc}}>0$ the potential's two parameters; $v$ the vacuum value; $h$ the physical scalar; $W_{a,\imath}$ ($a=1,2,3$) and $B_\imath$ the four connections; $g$ and $g_{\mathrm Y}$ their couplings; $\tau_a=\tfrac12\sigma_a$; $T_3$ the third weak isospin; $Q=T_3+Y$ the charge; $\theta_W$ the mixing angle; $M_H$ the scalar mass.
+**Symbols:** $\omicron_{\mathrm{pot}}=(\omicron_{\mathrm{pot}}^+,\ \omicron_{\mathrm{pot}}^0)$ the doublet with components of charge $+1$ and $0$; $Y_{\mathrm{hch}}=\tfrac12$ its hypercharge; $\mu^2$ and $\digamma_{\mathrm{qtc}}>0$ the potential's two parameters; $v$ the vacuum value; $h$ the physical scalar; $W_{a,\imath}$ ($a=1,2,3$) and $B_{\imath}$ the four connections; $g$ and $g_{\mathrm Y}$ their couplings; $\tau_a=\tfrac12\sigma_a$; $T_3$ the third weak isospin; $Q=T_3+Y$ the charge; $\theta_W$ the mixing angle; $M_H$ the scalar mass.
 
 Standing: the mechanism is standard theory, transcribed; the biquaternion framework supplies the abelian version as a construction and reaches the group of the non-abelian version, not the representation.
 
@@ -37,12 +37,12 @@ What this does not claim: the doublet is a carrier choice and is imported, not d
 
 ### 3. The covariant derivative at the vacuum gives the mass term, and the third bracket is the whole mechanism
 
-With $D_\imath\omicron_{\mathrm{pot}}=\partial_\imath\omicron_{\mathrm{pot}}+ig\sum_a\tau_aW_{a,\imath}\omicron_{\mathrm{pot}}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath\omicron_{\mathrm{pot}}$, the four actions on the vacuum are $g\tau_1\omicron_{\mathrm{pot},0}=\frac{g}{2}\omicron_{\mathrm{pot},0}^{\uparrow}$, $g\tau_2\omicron_{\mathrm{pot},0}=\frac{ig}{2}\omicron_{\mathrm{pot},0}^{\uparrow}$, $g\tau_3\omicron_{\mathrm{pot},0}=-\frac{g}{2}\omicron_{\mathrm{pot},0}$, $g_{\mathrm Y}Y_{\mathrm{hch}}\omicron_{\mathrm{pot},0}=+\frac{g_{\mathrm Y}}{2}\omicron_{\mathrm{pot},0}$.
+With $D_{\imath}\omicron_{\mathrm{pot}}=\partial_{\imath}\omicron_{\mathrm{pot}}+ig\sum_a\tau_aW_{a,\imath}\omicron_{\mathrm{pot}}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_{\imath}\omicron_{\mathrm{pot}}$, the four actions on the vacuum are $g\tau_1\omicron_{\mathrm{pot},0}=\frac{g}{2}\omicron_{\mathrm{pot},0}^{\uparrow}$, $g\tau_2\omicron_{\mathrm{pot},0}=\frac{ig}{2}\omicron_{\mathrm{pot},0}^{\uparrow}$, $g\tau_3\omicron_{\mathrm{pot},0}=-\frac{g}{2}\omicron_{\mathrm{pot},0}$, $g_{\mathrm Y}Y_{\mathrm{hch}}\omicron_{\mathrm{pot},0}=+\frac{g_{\mathrm Y}}{2}\omicron_{\mathrm{pot},0}$.
 
-The kinetic term $-\sum_\imath(D_\imath\omicron_{\mathrm{pot}})^\dagger(D_\imath\omicron_{\mathrm{pot}})$ at the vacuum is a quadratic form in the four connections:
+The kinetic term $-\sum_{\imath}(D_{\imath}\omicron_{\mathrm{pot}})^\dagger(D_{\imath}\omicron_{\mathrm{pot}})$ at the vacuum is a quadratic form in the four connections:
 
 $$
-\mathcal{L}_{\mathrm{mass}}=-\frac{v^2}{8}\left[g^2(W_{1,\imath})^2+g^2(W_{2,\imath})^2+(gW_{3,\imath}-g_{\mathrm Y}B_\imath)^2\right].
+\mathcal{L}_{\mathrm{mass}}=-\frac{v^2}{8}\left[g^2(W_{1,\imath})^2+g^2(W_{2,\imath})^2+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^2\right].
 $$
 
 The third bracket is the mechanism in one expression: the combination $gW_3-g_{\mathrm Y}B$ is not zero and not one of the original fields, it is a specific linear combination whose orthogonal partner $g_{\mathrm Y}W_3+gB$ is absent — and that absence is the masslessness of the photon. The two charged directions carry the same coefficient because the vacuum is neutral and they are related by the residual $\mathrm{U}(1)_{\mathrm{em}}$; the equality $M_{W_1}=M_{W_2}$ is the residual symmetry and not arithmetic.
@@ -57,7 +57,7 @@ In the basis $(W_1,W_2,W_3,B)$ the squared-mass matrix is $\frac{v^2}{4}$ times 
 | zero | $M_\gamma^2=0$ | the photon |
 | neutral | $M_Z^2=(g^2+g_{\mathrm Y}^2)v^2/4$ | the $Z$ |
 
-The neutral block's trace is $\frac{v^2}{4}(g^2+g_{\mathrm Y}^2)$ and its determinant is $(\frac{v^2}{4})^2[g^2g_{\mathrm Y}^2-(-gg_{\mathrm Y})^2]=0$ identically, for every $g$, $g_{\mathrm Y}$ and $v$: the zero eigenvalue is structural and not a fine-tuning. The eigenvectors give $A_\imath=\sin\theta_WW_{3,\imath}+\cos\theta_WB_\imath$, $Z_\imath=\cos\theta_WW_{3,\imath}-\sin\theta_WB_\imath$ with $\tan\theta_W=g_{\mathrm Y}/g$ — the angle is the one that diagonalises the neutral block and is not an independent input.
+The neutral block's trace is $\frac{v^2}{4}(g^2+g_{\mathrm Y}^2)$ and its determinant is $(\frac{v^2}{4})^2[g^2g_{\mathrm Y}^2-(-gg_{\mathrm Y})^2]=0$ identically, for every $g$, $g_{\mathrm Y}$ and $v$: the zero eigenvalue is structural and not a fine-tuning. The eigenvectors give $A_{\imath}=\sin\theta_WW_{3,\imath}+\cos\theta_WB_{\imath}$, $Z_{\imath}=\cos\theta_WW_{3,\imath}-\sin\theta_WB_{\imath}$ with $\tan\theta_W=g_{\mathrm Y}/g$ — the angle is the one that diagonalises the neutral block and is not an independent input.
 
 The trace sum rule $2M_W^2+M_Z^2=\frac{v^2}{4}(3g^2+g_{\mathrm Y}^2)$ holds; checked against the numbers, both sides are $2.2689\times10^{-35}$, so the check is one on the arithmetic and not on the physics. The two masses satisfy $M_Z=M_W/\cos\theta_W$, exact at tree level, so measuring both is measuring the angle; the on-shell value is $1-M_W^2/M_Z^2=0.22305$. The unbroken direction carries $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W=\frac{gg_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}}$, numerically $0.3134$ with $g=0.6517$, $g_{\mathrm Y}=0.3574$, giving $\alpha^{-1}=127.95$ at $M_Z$.
 
@@ -67,7 +67,7 @@ Before: four massless connections, $4\times2=8$, plus four real scalar component
 
 The eaten components are the two real parts of $\omicron_{\mathrm{pot}}^+$ (the charged Goldstones, longitudinal $W_\pm$) and the imaginary part of $\omicron_{\mathrm{pot}}^0$ (the neutral Goldstone, longitudinal $Z$); the fourth, the real part of $\omicron_{\mathrm{pot}}^0$ after the shift, is $h$. Four generators minus one surviving gives three broken, and three is the number of eaten components — the Goldstone theorem in its counting form.
 
-The spectrum, with couplings fixed by the masses and not by free constants: $g_{hWW}=2M_W^2/v$, $g_{hZZ}=2M_Z^2/v$, $g_{hhWW}=2M_W^2/v^2=g^2/2$, $g_{hhZZ}=(g^2+g_{\mathrm Y}^2)/2$, $g_{hhh}=3M_H^2/v$, $g_{hhhh}=3M_H^2/v^2$ — the proportionality follows because mass and coupling come from the same term $|D_\imath\omicron_{\mathrm{pot}}|^2$ at different orders in $h$.
+The spectrum, with couplings fixed by the masses and not by free constants: $g_{hWW}=2M_W^2/v$, $g_{hZZ}=2M_Z^2/v$, $g_{hhWW}=2M_W^2/v^2=g^2/2$, $g_{hhZZ}=(g^2+g_{\mathrm Y}^2)/2$, $g_{hhh}=3M_H^2/v$, $g_{hhhh}=3M_H^2/v^2$ — the proportionality follows because mass and coupling come from the same term $|D_{\imath}\omicron_{\mathrm{pot}}|^2$ at different orders in $h$.
 
 ### 6. The numbers: three routes, one genuine test, and a correction with a name
 

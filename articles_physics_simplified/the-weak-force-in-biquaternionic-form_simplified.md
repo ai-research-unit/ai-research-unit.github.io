@@ -7,18 +7,18 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** The $V-A$ vertex is a single basis operator in the algebra — $\Gamma_{\imath}(g_V-g_A\xi)$, whose right multiplier is a sum — and its square is $\varepsilon_{\imath}(g_V^2-g_A^2)I_4$, so the vertex is nilpotent exactly when $|g_A|=|g_V|$, which is where maximal parity violation sits, while the neutral current at the measured mixing angle is far from null.
 
-**Symbols:** $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_\imath^2=-e_t$, $\vec e_j\vec e_\imath=-\delta_{j\imath}e_t+\sum_l\varepsilon_{j\imath l}\vec e_l$; $L_a$ and $R_b$ the left and right multiplications; $\Gamma_t=iR_{\mathrm{axf},\vec e_x}$ and $\Gamma_{\imath}=iL_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y}$ the vector vertex, $\xi=-iR_{\mathrm{axf},\vec e_z}$ the chirality operator, $\varepsilon_\imath$ the metric sign, $g_V$ and $g_A$ the vector and axial weights, $P_{L,R}$ the chiral projectors, and $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x+\vec e_y)$ the two nilpotents of the pair.
+**Symbols:** $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, $\vec e_j\vec e_{\imath}=-\delta_{j\imath}e_t+\sum_l\varepsilon_{j\imath l}\vec e_l$; $L_a$ and $R_b$ the left and right multiplications; $\Gamma_t=iR_{\mathrm{axf},\vec e_x}$ and $\Gamma_{\imath}=iL_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y}$ the vector vertex, $\xi=-iR_{\mathrm{axf},\vec e_z}$ the chirality operator, $\varepsilon_{\imath}$ the metric sign, $g_V$ and $g_A$ the vector and axial weights, $P_{L,R}$ the chiral projectors, and $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x+\vec e_y)$ the two nilpotents of the pair.
 
-Standing: the article treats the process level, not the carriers — the companion $W$/$Z$ article settles the bosons and states plainly that it stops at the chiral coupling. The coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ is transcribed from the weak-force Lagrangian article, which obtains the contact $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_\imath\varepsilon_\imath J_{+,\imath}J_{-,\imath}$; with $G_{\mathrm F}=1.0920\times10^{34}$ the contact is accurate to a part per million at low momentum transfer.
+Standing: the article treats the process level, not the carriers — the companion $W$/$Z$ article settles the bosons and states plainly that it stops at the chiral coupling. The coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ is transcribed from the weak-force Lagrangian article, which obtains the contact $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath}J_{-,\imath}$; with $G_{\mathrm F}=1.0920\times10^{34}$ the contact is accurate to a part per million at low momentum transfer.
 
 ## The Load-Bearing Ideas
 
 ### 1. The chiral vertex is one basis operator, and its multipliers are named
 
-The vector vertex is one basis operator and so is the axial one, $\Gamma_\imath\xi$; the object the weak interaction uses is their difference, and by linearity of the right factor it is a basis operator too:
+The vector vertex is one basis operator and so is the axial one, $\Gamma_{\imath}\xi$; the object the weak interaction uses is their difference, and by linearity of the right factor it is a basis operator too:
 
 $$
-\Gamma_\imath(g_V-g_A\xi)=g_V\Gamma_\imath-g_A\Gamma_\imath\xi ,
+\Gamma_{\imath}(g_V-g_A\xi)=g_V\Gamma_{\imath}-g_A\Gamma_{\imath}\xi ,
 $$
 
 whose two terms share the same left multiplier and differ only in the right one, so the sum is the single basis operator with the summed right multiplier — $g_Vi\vec e_x-g_A\vec e_y$ in the time component and $g_Vi\vec e_y+g_A\vec e_x$ in a spatial one.
@@ -29,15 +29,15 @@ The idempotent pair closes: $\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}=i
 
 ### 2. The square identity, and nilpotency as a criterion
 
-The square of a basis operator is the basis operator of the squares, $L_aR_bL_aR_b=L_{a^2}R_{b^2}$, so with a nilpotent right multiplier the square is carried by the left factor: $(g_Vi\vec e_x-g_A\vec e_y)^2=-g_V^2\vec e_x^2+g_A^2\vec e_y^2=g_V^2-g_A^2$, the cross term vanishing because distinct quaternion units anticommute — the same value in a spatial component, with the sign difference carried by $\Gamma_\imath^2=-I_4$. Hence
+The square of a basis operator is the basis operator of the squares, $L_aR_bL_aR_b=L_{a^2}R_{b^2}$, so with a nilpotent right multiplier the square is carried by the left factor: $(g_Vi\vec e_x-g_A\vec e_y)^2=-g_V^2\vec e_x^2+g_A^2\vec e_y^2=g_V^2-g_A^2$, the cross term vanishing because distinct quaternion units anticommute — the same value in a spatial component, with the sign difference carried by $\Gamma_{\imath}^2=-I_4$. Hence
 
 $$
-\big(\Gamma_\imath(g_V-g_A\xi)\big)^2=\varepsilon_\imath(g_V^2-g_A^2)I_4 ,
+\big(\Gamma_{\imath}(g_V-g_A\xi)\big)^2=\varepsilon_{\imath}(g_V^2-g_A^2)I_4 ,
 $$
 
 an identity checked to $2.3\times10^{-16}$ for $(g_V,g_A)\in\{(1,0),(1,\tfrac12),(1,1),(1,-1),(1,2),(1,i),(1,0.3+0.4i),(1,2-i)\}$ and $\imath=t,x,y,z$.
 
-Three things follow. First, the chiral vertex is nilpotent and only the chiral one is: the square vanishes if and only if $g_A^2=g_V^2$, that is for $V-A$ and $V+A$ and for no other ratio; for $g_A^2\neq g_V^2$ the operator is not merely non-null but invertible, with determinant $(g_V^2-g_A^2)^2$ in each component. Second, two adjacent vertices annihilate and the index does not matter: since $\xi$ anticommutes with every frame basis operator, $P_L\Gamma_\jmath=\Gamma_\jmath P_R$, so $\Gamma_\imath P_L\Gamma_\jmath P_L=\Gamma_\imath\Gamma_\jmath P_RP_L=0$, verified for all sixteen pairs $(\imath,\jmath)$ and likewise for $P_R$ — what does the work is the value flip, one projector at each vertex, so the prohibition is about adjacency. Third, the identity is Dirac's: it is the statement $\Gamma_\imath\xi=-\xi\Gamma_\imath$, so that $\Gamma_\imath(g_V-g_A\xi)=(g_V+g_A\xi)\Gamma_\imath$.
+Three things follow. First, the chiral vertex is nilpotent and only the chiral one is: the square vanishes if and only if $g_A^2=g_V^2$, that is for $V-A$ and $V+A$ and for no other ratio; for $g_A^2\neq g_V^2$ the operator is not merely non-null but invertible, with determinant $(g_V^2-g_A^2)^2$ in each component. Second, two adjacent vertices annihilate and the index does not matter: since $\xi$ anticommutes with every frame basis operator, $P_L\Gamma_{\jmath}=\Gamma_{\jmath} P_R$, so $\Gamma_{\imath} P_L\Gamma_{\jmath} P_L=\Gamma_{\imath}\Gamma_{\jmath} P_RP_L=0$, verified for all sixteen pairs $(\imath,\jmath)$ and likewise for $P_R$ — what does the work is the value flip, one projector at each vertex, so the prohibition is about adjacency. Third, the identity is Dirac's: it is the statement $\Gamma_{\imath}\xi=-\xi\Gamma_{\imath}$, so that $\Gamma_{\imath}(g_V-g_A\xi)=(g_V+g_A\xi)\Gamma_{\imath}$.
 
 ### 3. Two rates show the two faces of the structure
 
@@ -59,7 +59,7 @@ Nullness would need $4\sin^2\theta_W=0$ or $4\sin^2\theta_W=2$. This is not a de
 
 ### 5. Parity, the mass, and what nilpotency forbids
 
-Parity is the internal factor $\varsigma_{\mathrm{pty}}=iR_{\vec e_x}$, satisfying $\varsigma_{\mathrm{pty}}P_R=P_L\varsigma_{\mathrm{pty}}$, and it reverses the axial weight: $\varsigma_{\mathrm{pty}}\Gamma_t(g_V-g_A\xi)\varsigma_{\mathrm{pty}}=\Gamma_t(g_V+g_A\xi)$ and $\varsigma_{\mathrm{pty}}\Gamma_\imath(g_V-g_A\xi)\varsigma_{\mathrm{pty}}=-\Gamma_\imath(g_V+g_A\xi)$, both verified exactly. So parity does not annihilate a chiral vertex, it exchanges $V-A$ with $V+A$; a parity-invariant theory needs $g_A=0$, the pure vector of Fermi's original coupling, and maximal violation is $|g_A|=|g_V|$.
+Parity is the internal factor $\varsigma_{\mathrm{pty}}=iR_{\vec e_x}$, satisfying $\varsigma_{\mathrm{pty}}P_R=P_L\varsigma_{\mathrm{pty}}$, and it reverses the axial weight: $\varsigma_{\mathrm{pty}}\Gamma_t(g_V-g_A\xi)\varsigma_{\mathrm{pty}}=\Gamma_t(g_V+g_A\xi)$ and $\varsigma_{\mathrm{pty}}\Gamma_{\imath}(g_V-g_A\xi)\varsigma_{\mathrm{pty}}=-\Gamma_{\imath}(g_V+g_A\xi)$, both verified exactly. So parity does not annihilate a chiral vertex, it exchanges $V-A$ with $V+A$; a parity-invariant theory needs $g_A=0$, the pure vector of Fermi's original coupling, and maximal violation is $|g_A|=|g_V|$.
 
 The Dirac mass bilinear is value-odd: $\tilde{\Xi}_L^{\dagger}iR_{\vec e_x}\tilde{\Xi}_L=\tilde{\Xi}^{\dagger}P_LiR_{\vec e_x}P_L\tilde{\Xi}=\tilde{\Xi}^{\dagger}iR_{\vec e_x}P_RP_L\tilde{\Xi}=0$ — a mass term with nothing to pair, so a field of definite value is massless and its weak vertex is null, both read off one basis operator.
 
@@ -83,10 +83,10 @@ Of order $10^{-7}$: SLAC E158 measured $-131\pm14\pm10$ ppb; MOLLER at Jefferson
 
 | Item | Status |
 |---|---|
-| The vector vertex as a basis operator | Supplied: $\Gamma_\imath$, the corpus's frame basis operator |
-| The axial vertex as a basis operator | Supplied: $\Gamma_\imath\xi$, with a non-nilpotent multiplier |
+| The vector vertex as a basis operator | Supplied: $\Gamma_{\imath}$, the corpus's frame basis operator |
+| The axial vertex as a basis operator | Supplied: $\Gamma_{\imath}\xi$, with a non-nilpotent multiplier |
 | The chiral vertex as a single basis operator | Supplied: the multiplier table, verified exactly |
-| Nilpotency of the chiral vertex | Supplied: $(g_V^2-g_A^2)\Gamma_\imath^2$, zero at $\lvert g_A\rvert=\lvert g_V\rvert$ only |
+| Nilpotency of the chiral vertex | Supplied: $(g_V^2-g_A^2)\Gamma_{\imath}^2$, zero at $\lvert g_A\rvert=\lvert g_V\rvert$ only |
 | The idempotent pair as the right multipliers | Supplied: $\vec\Pi_{\mathrm{nil},+}$ for $L$, $\vec\Pi_{\mathrm{nil},-}$ for $R$ |
 | Maximal parity violation | Supplied: the null condition is $\lvert g_A\rvert=\lvert g_V\rvert$ |
 | The contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | Transcribed: standard input |
@@ -101,7 +101,7 @@ The rows from the coupling downward decide the verdict: the framework's account 
 ## Five-Sentence Summary
 
 1. The vector and axial vertices are each a basis operator, and their difference is one basis operator whose right multiplier is the sum $g_Vi\vec e_x-g_A\vec e_y$.
-2. Its square is $\varepsilon_\imath(g_V^2-g_A^2)I_4$, checked to $2.3\times10^{-16}$, so it is nilpotent exactly at $|g_A|=|g_V|$ and invertible otherwise, while adjacent vertices annihilate for all sixteen index pairs because each carries a value flip.
+2. Its square is $\varepsilon_{\imath}(g_V^2-g_A^2)I_4$, checked to $2.3\times10^{-16}$, so it is nilpotent exactly at $|g_A|=|g_V|$ and invertible otherwise, while adjacent vertices annihilate for all sixteen index pairs because each carries a value flip.
 3. The two rates — $\tau=1.6186\times10^{37}$ against $1.6257\times10^{37}$, and the pion ratio $1.2833\times10^{-4}$ against $1.2300\times10^{-4}$ — test the normalisation and the single value flip of that structure.
 4. The neutral current is not null, because its weights make the ratio $1/|1-4\sin^2\theta_W|$ and the electron's weak charge is near a thirteenth, so the asymmetry is small but nonzero.
 5. Parity reverses the axial weight rather than annihilating the vertex, the mass bilinear is odd under the chirality operator, and what the framework lacks is the scale, the choice that only $L$ couples, and a non-central action.
@@ -112,7 +112,7 @@ In the algebra the $V-A$ vertex is a single basis operator with a nilpotent righ
 
 ## What This Simplification Omits
 
-- The introduction's framing and its bullets, the explicit current $J_{+,\imath}=\tilde{\Xi}_{\mathrm{u}}^{\dagger}iR_{\vec e_x}\mathbf{g}_\imath(1-\mathsf{V}_{\mathrm{vol}})\tilde{\Xi}_{\mathrm{d}}$ and the derivation of the $\sqrt2$ from the ladder, the normalisation-non-uniqueness remark, the summary, the notation table and the further reading.
+- The introduction's framing and its bullets, the explicit current $J_{+,\imath}=\tilde{\Xi}_{\mathrm{u}}^{\dagger}iR_{\vec e_x}\mathbf{g}_{\imath}(1-\mathsf{V}_{\mathrm{vol}})\tilde{\Xi}_{\mathrm{d}}$ and the derivation of the $\sqrt2$ from the ladder, the normalisation-non-uniqueness remark, the summary, the notation table and the further reading.
 
 Kept: the claim; the symbol list and algebra relations; the standing statement including the transcribed coefficient and $G_{\mathrm F}$; the contact formula; the chiral vertex decomposition; the full multiplier table in words with both sectors and the null-cone remark; the Peirce closure with all three products; the square-of-basis-operators rule and both component computations; the identity with the $2.3\times10^{-16}$ check over all eight weight pairs; the three consequences including invertibility, determinant, the sixteen-pair annihilation and Dirac's anticommutation; both rates with $f_\pi$ and the $0.44\%$ and $4.3\%$ residuals; the neutral current's weights, ratio, weak charge and the "not a defect" reading; the parity identities and the $g_A=0$ condition; the mass bilinear's vanishing; the three things nilpotency does not forbid; and the full status table.
 

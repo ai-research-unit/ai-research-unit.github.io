@@ -35,7 +35,7 @@ The hand check: put $\tilde A_\Phi=a_t^{\prime}e_t$ alone, spatially constant; t
 
 The phase rotation is not a symmetry: for a complex field $\tilde\Xi\to e^{i\alpha}\tilde\Xi$ leaves the kinetic term invariant and produces the conserved density of the Schrödinger and Dirac articles, but for the Proca field it is not defined, because $e^{i\alpha}\tilde A_\Phi$ is not anti-Hermitian.
 
-The would-be current $j_\imath\propto\mathrm{Im}(\tilde A^*\tilde F)$ is unavailable for the same reason, and the electromagnetic current of the interacting theory is not a Noether current of this action. What remains: the global symmetries are translations and Lorentz transformations, giving energy–momentum and angular momentum, and the stress tensor is symmetric, conserved on solutions, positive in energy, and traceless only where the field's trace vanishes, with trace exactly $-\nu_m^2\langle\tilde A_\Phi\rangle_{\natural}$.
+The would-be current $j_{\imath}\propto\mathrm{Im}(\tilde A^*\tilde F)$ is unavailable for the same reason, and the electromagnetic current of the interacting theory is not a Noether current of this action. What remains: the global symmetries are translations and Lorentz transformations, giving energy–momentum and angular momentum, and the stress tensor is symmetric, conserved on solutions, positive in energy, and traceless only where the field's trace vanishes, with trace exactly $-\nu_m^2\langle\tilde A_\Phi\rangle_{\natural}$.
 
 ### 5. What the principle adds and what it only relabels
 

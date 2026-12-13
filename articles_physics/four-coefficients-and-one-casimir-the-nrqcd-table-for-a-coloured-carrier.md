@@ -31,7 +31,7 @@ $$
 $$
 
 **Standing.** $\tilde{Ξ}_{\mathrm{sp}}$ is the two-component coloured spinor; $\vec B$ and $\vec E$ are the chromomagnetic and
-chromoelectric fields, $B^\imath=\tfrac12\epsilon^{\imath jk}G^{jk}$; every colour index is imported. The four
+chromoelectric fields, $B^{\imath}=\tfrac12\epsilon^{\imath jk}G^{jk}$; every colour index is imported. The four
 coefficients are $c_F$, $c_D$, $f_1$, $f_2$; at tree level $c_F=c_D=1$ and the $f$'s are zero.
 
 ## Fields, Representations and Admissible Terms

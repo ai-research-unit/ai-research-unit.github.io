@@ -395,7 +395,7 @@ The interior of the ball carries the standard Bures metric, whose boundary restr
 | $J(v)=\vec{u}\times v$ | Complex structure on the boundary |
 | $\omega=\tfrac14\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$ | Symplectic (Kähler) form |
 | $w=\tan(\theta/2)\exp(i\theta_{\mathrm{azm}})$ | Stereographic (affine) coordinate |
-| $K=\log(1+\lvertw\rvert^2)$ | Kähler potential; $ds^2=g_{w\bar{w}}\,dw\,d\bar{w}$, $g_{w\bar{w}}=1/(1+\lvertw\rvert^2)^2$ |
+| $K=\log(1+\lvert w\rvert^2)$ | Kähler potential; $ds^2=g_{w\bar{w}}\,dw\,d\bar{w}$, $g_{w\bar{w}}=1/(1+\lvert w\rvert^2)^2$ |
 | $D=\sin(\theta/2)$ | Trace distance of two pure states |
 | $ds^2_{\mathrm{Bures}}$ | Bures metric of the ball (standard import) |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

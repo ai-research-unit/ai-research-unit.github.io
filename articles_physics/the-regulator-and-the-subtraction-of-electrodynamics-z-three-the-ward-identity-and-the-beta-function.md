@@ -330,7 +330,7 @@ does not compute.
 
 **The claim.** The model needs **seven** counterterms, one per independent structure of the functional; **one** Ward identity makes one of them dependent; and **one** counterterm a naive count would demand is **forbidden** — the photon's mass. Seven, six independent, one protected zero is the model's whole statement about renormalisability.
 
-**The seven.** $\delta Z_A$ for the photon's transverse divergence, $\delta Z_\tilde{Ξ}$ and $\delta m_\tilde{Ξ}$ for the fermion's wavefunction and mass, $\delta Z_\Xi$ and $\delta m_\Xi$ for the scalar's, $\delta q$ for the vertex, $\delta\varpi$ for the quartic. Seven because the functional has seven independent structures — one kinetic per carrier, one mass per matter carrier, one vertex, one quartic — and a counterterm must match a structure the functional has.
+**The seven.** $\delta Z_A$ for the photon's transverse divergence, $\delta Z_{\tilde{Ξ}}$ and $\delta m_{\tilde{Ξ}}$ for the fermion's wavefunction and mass, $\delta Z_\Xi$ and $\delta m_\Xi$ for the scalar's, $\delta q$ for the vertex, $\delta\varpi$ for the quartic. Seven because the functional has seven independent structures — one kinetic per carrier, one mass per matter carrier, one vertex, one quartic — and a counterterm must match a structure the functional has.
 
 **The identity.** $\delta q/q=\tfrac12\,\delta Z_A$. The Ward identity $Z_1=Z_2$ makes the vertex's renormalisation equal the fermion's, so $Z_q=Z_1^{-1}Z_2Z_A^{-1/2}=Z_A^{-1/2}$ and one divergence is not independent. The factor of $\tfrac12$ is the field strength's square root at a three-field vertex; a missing half gives a beta function wrong by two.
 

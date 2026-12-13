@@ -5,15 +5,15 @@
 
 **Claim.** The electroweak theory is one action with two phases — the breaking is a classical statement about where a potential's minimum sits, not a change of action — and the vector masses $m_W=gv/2$ and $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ are the coefficients its scalar gradient term produces about that minimum.
 
-**Symbols:** $W_{a,\imath}$ the three $\mathrm{SU}(2)_L$ connections with $a=1,2,3$ and $\imath$ the spacetime index, $B_\imath$ the $\mathrm{U}(1)_Y$ connection, $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath}W_{c,\jmath}$ and $B_{\imath\jmath}$ their field strengths, $\omicron_{\mathrm{hgs}}$ the complex doublet, $\tau_a$ the three generators in the doublet, $[\tau_a,\tau_b]=i\varepsilon_{abc}\tau_c$ (so $T_3$ has eigenvalues $\pm\tfrac12$), $g$ and $g_{\mathrm Y}$ the couplings, $Y_{\mathrm{hch}}=+\tfrac12$ the doublet's hypercharge, and $\digamma_{\mathrm{qt}}$ the quartic coupling.
+**Symbols:** $W_{a,\imath}$ the three $\mathrm{SU}(2)_L$ connections with $a=1,2,3$ and $\imath$ the spacetime index, $B_{\imath}$ the $\mathrm{U}(1)_Y$ connection, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath}W_{c,\jmath}$ and $B_{\imath\jmath}$ their field strengths, $\omicron_{\mathrm{hgs}}$ the complex doublet, $\tau_a$ the three generators in the doublet, $[\tau_a,\tau_b]=i\varepsilon_{abc}\tau_c$ (so $T_3$ has eigenvalues $\pm\tfrac12$), $g$ and $g_{\mathrm Y}$ the couplings, $Y_{\mathrm{hch}}=+\tfrac12$ the doublet's hypercharge, and $\digamma_{\mathrm{qt}}$ the quartic coupling.
 
 The action, in four terms:
 
 $$
-S=\int\mathrm{d}^4x\,\Bigl\{-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}+(D_\imath\omicron_{\mathrm{hgs}})^{\dagger}D_\imath\omicron_{\mathrm{hgs}}-V(\omicron_{\mathrm{hgs}})+\mathcal{L}_{\mathrm{matter}}\Bigr\},
+S=\int\mathrm{d}^4x\,\Bigl\{-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}+(D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}-V(\omicron_{\mathrm{hgs}})+\mathcal{L}_{\mathrm{matter}}\Bigr\},
 $$
 
-with $D_\imath\omicron_{\mathrm{hgs}}=(\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath)\omicron_{\mathrm{hgs}}$, $V(\omicron_{\mathrm{hgs}})=-\mu^2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}+\digamma_{\mathrm{qt}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})^2$ with $\mu^2>0$, and $\mathcal{L}_{\mathrm{matter}}$ the fermion kinetic terms and Yukawa couplings, which the article names and does not expand.
+with $D_{\imath}\omicron_{\mathrm{hgs}}=(\partial_{\imath}+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_{\imath})\omicron_{\mathrm{hgs}}$, $V(\omicron_{\mathrm{hgs}})=-\mu^2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}+\digamma_{\mathrm{qt}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})^2$ with $\mu^2>0$, and $\mathcal{L}_{\mathrm{matter}}$ the fermion kinetic terms and Yukawa couplings, which the article names and does not expand.
 
 One convention is a warning: the corpus carries the $\mathrm{U}(1)$ connection and the $\mathrm{SU}(2)$ group exactly — the compact factor being the unit real quaternions $\mathrm{Spin}(3)=S^3$ — but not the way electroweak theory uses that group, so the group is the algebra's and the representation is imported.
 
@@ -26,7 +26,7 @@ The potential's minimum sits at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mat
 In the unitary chart, $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{0}{v+h}$ with $h$ the physical scalar, the gradient term becomes
 
 $$
-(D_\imath\omicron_{\mathrm{hgs}})^{\dagger}D_\imath\omicron_{\mathrm{hgs}}\supset\frac{v^2}{8}\Bigl[g^2((W_{1,\imath})^2+(W_{2,\imath})^2)+(gW_{3,\imath}-g_{\mathrm Y}B_\imath)^2\Bigr]+\frac{g^2v}{2}h\,W_+W_-+\cdots,
+(D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}\supset\frac{v^2}{8}\Bigl[g^2((W_{1,\imath})^2+(W_{2,\imath})^2)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^2\Bigr]+\frac{g^2v}{2}h\,W_+W_-+\cdots,
 $$
 
 a mass term for $W_\pm=(W_1\mp iW_2)/\sqrt2$ and $Z=(gW_3-g_{\mathrm Y}B)/\sqrt{g^2+g_{\mathrm Y}^2}$, and none for $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^2+g_{\mathrm Y}^2}$: the masses are $m_W=gv/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.
@@ -35,7 +35,7 @@ The display is not a fixing term and not a quantisation: it is the same action e
 
 ### 2. The variation gives three equations and four constraints
 
-Varying $W_{a,\imath}$ and $B_\imath$ gives $D_\imath W_{a,\imath\jmath}=J_{a,\jmath}$ and $\partial_\imath B_{\imath\jmath}=J_{Y,\jmath}$ with the covariant divergence on the left because the field strength is non-abelian; varying $\omicron_{\mathrm{hgs}}^{\dagger}$ gives the covariant Klein–Gordon equation $D_\imath D_\imath\omicron_{\mathrm{hgs}}=-\partial V/\partial\omicron_{\mathrm{hgs}}^{\dagger}$; varying the fermions gives their covariant Dirac equations.
+Varying $W_{a,\imath}$ and $B_{\imath}$ gives $D_{\imath} W_{a,\imath\jmath}=J_{a,\jmath}$ and $\partial_{\imath} B_{\imath\jmath}=J_{Y,\jmath}$ with the covariant divergence on the left because the field strength is non-abelian; varying $\omicron_{\mathrm{hgs}}^{\dagger}$ gives the covariant Klein–Gordon equation $D_{\imath} D_{\imath}\omicron_{\mathrm{hgs}}=-\partial V/\partial\omicron_{\mathrm{hgs}}^{\dagger}$; varying the fermions gives their covariant Dirac equations.
 
 Taking the time components gives Gauss's law for each generator — four constraints and not evolution equations — and the divergence of the spatial equations reproduces them, because the currents are covariantly conserved by the matter equations.
 

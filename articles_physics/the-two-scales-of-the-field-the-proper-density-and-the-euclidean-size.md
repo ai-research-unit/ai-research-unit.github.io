@@ -156,7 +156,7 @@ which is $\cosh\theta_{\mathrm{rap},2}\bigl(u_{t}+\tanh\theta_{\mathrm{rap},2}\,
 
 So the ratio is the flow's Lorentz factor and transforms as one. $\langle\tilde\Xi\rangle_{*}/\lvert N\rvert=\cosh\theta_{\mathrm{rap}}$ is the time component of the four-velocity, and the sentence "the Euclidean size is the coordinate density" is the statement that a coordinate density is a time component. $\lvert N\rvert$ is a scalar of the theory; $\langle\cdot\rangle_{*}$ is not, and the phrase "the field's size" is therefore misleading wherever it appears in the reading: the field has no Lorentz-invariant Euclidean size, it has an invariant modulus and a frame-dependent time component.
 
-Verified on five angles and three boosts. With $\varrho=1$, $\theta_{\mathrm{rap}}=1.0986$, $\theta_{\mathrm{rap},2}=0.7$, the measured $\langle\tilde\Xi'\rangle_{*}$ and the displayed law agree to $1.3\times10^{-15}$ at $\theta_{\mathrm{btw}}=0^{\cir},30^{\cir},60^{\cir},90^{\cir},180^{\cir}$, and $\lvert N\rvert$ stays at $1$ to $2\times10^{-16}$ throughout.
+Verified on five angles and three boosts. With $\varrho=1$, $\theta_{\mathrm{rap}}=1.0986$, $\theta_{\mathrm{rap},2}=0.7$, the measured $\langle\tilde\Xi'\rangle_{*}$ and the displayed law agree to $1.3\times10^{-15}$ at $\theta_{\mathrm{btw}}=0^{\circ},30^{\circ},60^{\circ},90^{\circ},180^{\circ}$, and $\lvert N\rvert$ stays at $1$ to $2\times10^{-16}$ throughout.
 
 ## The Element's Size Is the Current's Time Component
 
@@ -428,7 +428,7 @@ All residuals are on the quantities named and were computed from the eight real 
 | the polar ratio | $\langle\cdot\rangle_{*}/\lvert N\rvert$ against $\cosh\theta_{\mathrm{rap}}$, three elements | $\lt 5\times10^{-8}$ |
 | the boost, collinear | $\varrho^{2}\cosh(\theta_{\mathrm{rap}}+\theta_{\mathrm{rap},2})$, $\theta_{\mathrm{rap},2}\in\{0,0.5493,1.2\}$ | $1.8\times10^{-15}$ |
 | the boost, perpendicular | $\varrho^{2}\cosh\theta_{\mathrm{rap}}\cosh\theta_{\mathrm{rap},2}$, $\theta_{\mathrm{rap},2}\in\{0.5493,1.2\}$ | $8.9\times10^{-16}$ |
-| the boost, five angles | $\theta_{\mathrm{btw}}\in\{0,30,60,90,180\}^{\cir}$, $\theta_{\mathrm{rap},2}=0.7$ | $1.3\times10^{-15}$ |
+| the boost, five angles | $\theta_{\mathrm{btw}}\in\{0,30,60,90,180\}^{\circ}$, $\theta_{\mathrm{rap},2}=0.7$ | $1.3\times10^{-15}$ |
 | the modulus under a boost | $\lvert N\rvert$ before and after | $2.2\times10^{-16}$ |
 | the current | $\mathrm{S}(\tilde J_\Phi)/(i)$ against $\langle\cdot\rangle_{*}$ | $4.4\times10^{-16}$ |
 

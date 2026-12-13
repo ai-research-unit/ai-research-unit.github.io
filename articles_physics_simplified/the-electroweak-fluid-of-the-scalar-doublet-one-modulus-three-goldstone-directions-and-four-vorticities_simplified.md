@@ -5,7 +5,7 @@
 
 **Claim.** The doublet admits the exact polar decomposition $H=\rho U\chi_0$ with $\rho>0$ and $U\in\mathrm{SU}(2)$, so the counting is $4=1+3$ — one modulus and three directions — and because two of those directions are the $\mathrm{SU}(2)/\mathrm{U}(1)$ coset and the third is the phase, the electroweak fluid exists as a chart but is one-dimensional as a physical fluid: its velocity is a gauge direction, and the phase is eaten.
 
-**Symbols:** $H$ the complex doublet of hypercharge $Y=\tfrac12$; $\rho$ the modulus; $\chi_0=(1,0)$; $U\in\mathrm{SU}(2)$ the orientation; $A^a_\imath$ ($a=1,2,3$) and $B_\imath$ the four connections; $\mathbb{F}^a_{\imath\jmath}$ and $B_{\imath\jmath}$ their field strengths; $g,g_Y$ the couplings; $V(\rho)=-\mu^2\rho^2+\lambda\rho^4$ the potential; $w$ the equation-of-state ratio; $M_{\mathrm{VR}}$ the scale below which the chart is drawn.
+**Symbols:** $H$ the complex doublet of hypercharge $Y=\tfrac12$; $\rho$ the modulus; $\chi_0=(1,0)$; $U\in\mathrm{SU}(2)$ the orientation; $A^a_{\imath}$ ($a=1,2,3$) and $B_{\imath}$ the four connections; $\mathbb{F}^a_{\imath\jmath}$ and $B_{\imath\jmath}$ their field strengths; $g,g_Y$ the couplings; $V(\rho)=-\mu^2\rho^2+\lambda\rho^4$ the potential; $w$ the equation-of-state ratio; $M_{\mathrm{VR}}$ the scale below which the chart is drawn.
 
 ## The Load-Bearing Ideas
 
@@ -17,7 +17,7 @@ The potential depends on $H^{\dagger}H=\rho^2$ alone, so every direction of $U$ 
 
 ### 2. The covariant derivative splits the word
 
-$D_\imath H=(\partial_\imath-igA^a_\imath\frac{\tau_a}{2}-ig_YYB_\imath)H$. The bracket $H^{\dagger}D_\imath H$ has a real part, the density's transport, and an imaginary part, the phase's gradient; the orientation's connection is the Hermitian traceless part. The fluid's velocity is the phase's gradient over the modulus, and it is exactly the direction the gauge field eats.
+$D_{\imath} H=(\partial_{\imath}-igA^a_{\imath}\frac{\tau_a}{2}-ig_YYB_{\imath})H$. The bracket $H^{\dagger}D_{\imath} H$ has a real part, the density's transport, and an imaginary part, the phase's gradient; the orientation's connection is the Hermitian traceless part. The fluid's velocity is the phase's gradient over the modulus, and it is exactly the direction the gauge field eats.
 
 ### 3. The five fluid objects, one of them not independent
 
@@ -33,9 +33,9 @@ The density and the equation of state are physical; the vorticity is the gauge s
 
 ### 4. The equations, and where the flow goes
 
-The doublet's equation is $D_\imath D_\imath H+\frac{\partial V}{\partial H^{\dagger}}=0$. Split along $H$ and orthogonal to it: the along-$H$ equation is $\Box_\Phi\rho+\rho\mathcal{A}^2+\frac{\partial V}{\partial\rho}=0$, with $\mathcal{A}^2=\frac{g^2}{4}A^a_\imath A^a_\imath+\frac{g_Y^2}{4}B_\imath B_\imath$ — the Higgs equation with the gauge fields' contribution; the three orthogonal equations are the Goldstone equations, which in unitary gauge are the longitudinal modes.
+The doublet's equation is $D_{\imath} D_{\imath} H+\frac{\partial V}{\partial H^{\dagger}}=0$. Split along $H$ and orthogonal to it: the along-$H$ equation is $\Box_\Phi\rho+\rho\mathcal{A}^2+\frac{\partial V}{\partial\rho}=0$, with $\mathcal{A}^2=\frac{g^2}{4}A^a_{\imath} A^a_{\imath}+\frac{g_Y^2}{4}B_{\imath} B_{\imath}$ — the Higgs equation with the gauge fields' contribution; the three orthogonal equations are the Goldstone equations, which in unitary gauge are the longitudinal modes.
 
-The four Yang–Mills equations are the vorticity's: $\sum_\imath\varepsilon_\imath D_\imath\mathbb{F}^a_{\imath\jmath}=gj^a_\jmath$ and $\sum_\imath\varepsilon_\imath\partial_\imath B_{\imath\jmath}=g_Yj_{Y,\jmath}$, with the doublet's current $j^a_\jmath=i(H^{\dagger}\tau^aD_\jmath H-(D_\jmath H)^{\dagger}\tau^aH)/2$ and its hypercharge partner. The $B$ equation is abelian with vanishing ordinary divergence; the three $\mathrm{SU}(2)$ ones are non-abelian and their ordinary divergences fail to vanish. The Gauss law is the temporal constraint: no $\partial_t^2$ of $A^a_0,B_0$ appears because the connections have no tree-level mass, so the potentials are fixed by the charges; after breaking, one combination is the photon's Gauss law and the other the weak bosons'. Continuity is the phase's equation: the phase direction's current is the hypercharge current, whose ordinary divergence vanishes because the abelian field strength's divergence is identically zero, and whose covariant divergence states the doublet's charge conservation.
+The four Yang–Mills equations are the vorticity's: $\sum_{\imath}\varepsilon_{\imath} D_{\imath}\mathbb{F}^a_{\imath\jmath}=gj^a_{\jmath}$ and $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} B_{\imath\jmath}=g_Yj_{Y,\jmath}$, with the doublet's current $j^a_{\jmath}=i(H^{\dagger}\tau^aD_{\jmath} H-(D_{\jmath} H)^{\dagger}\tau^aH)/2$ and its hypercharge partner. The $B$ equation is abelian with vanishing ordinary divergence; the three $\mathrm{SU}(2)$ ones are non-abelian and their ordinary divergences fail to vanish. The Gauss law is the temporal constraint: no $\partial_t^2$ of $A^a_0,B_0$ appears because the connections have no tree-level mass, so the potentials are fixed by the charges; after breaking, one combination is the photon's Gauss law and the other the weak bosons'. Continuity is the phase's equation: the phase direction's current is the hypercharge current, whose ordinary divergence vanishes because the abelian field strength's divergence is identically zero, and whose covariant divergence states the doublet's charge conservation.
 
 ### 5. The flow is not gauge invariant, and that is the sector's mark
 
@@ -45,7 +45,7 @@ This is a negative mark: the strong sector's fluid also has a gauge-dependent fl
 
 ### 6. Three configurations, and what is not claimed
 
-The vacuum $H=(0,v/\sqrt2)$, constant, $A^a_\imath=B_\imath=0$, with $\partial V/\partial\rho=0$ and $p=-V(v)$: the fluid at rest, its pressure the vacuum energy, which is the sector's cosmological term. The homogeneous modulus $H=(0,\xi_{\mathrm{scl}}(t)/\sqrt2)$, $A=B=0$, obeying $\ddot\xi_{\mathrm{scl}}+3H\dot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in a cosmological background or $\ddot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in flat space. The abelian limit's vortex: for $g\to0$ the sector reduces to $\mathrm{U}(1)_Y$ with a charged scalar, and the Nielsen–Olesen solution $H=\rho(r)e^{in\theta}$, $B_\theta=n/(g_Yr)$ is static with quantised vorticity $n$ — a standard solution of the abelian limit, not a non-abelian one.
+The vacuum $H=(0,v/\sqrt2)$, constant, $A^a_{\imath}=B_{\imath}=0$, with $\partial V/\partial\rho=0$ and $p=-V(v)$: the fluid at rest, its pressure the vacuum energy, which is the sector's cosmological term. The homogeneous modulus $H=(0,\xi_{\mathrm{scl}}(t)/\sqrt2)$, $A=B=0$, obeying $\ddot\xi_{\mathrm{scl}}+3H\dot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in a cosmological background or $\ddot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in flat space. The abelian limit's vortex: for $g\to0$ the sector reduces to $\mathrm{U}(1)_Y$ with a charged scalar, and the Nielsen–Olesen solution $H=\rho(r)e^{in\theta}$, $B_\theta=n/(g_Yr)$ is static with quantised vorticity $n$ — a standard solution of the abelian limit, not a non-abelian one.
 
 No generic non-abelian solution is known: the four Yang–Mills equations coupled to one modulus are not integrable in closed form, and the three Goldstone equations are the constraints that remove the flow. The full sector's $Z$ vortex is not claimed, and no gauge-invariant velocity is constructed — whether one exists, by a Wilson line or in a fixed gauge, is not attempted, and the finite-temperature free energy is not written.
 

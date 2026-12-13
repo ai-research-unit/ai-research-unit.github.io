@@ -72,7 +72,7 @@ Four operators, and only one of them raises the order.
 
 | operator | added to | the equation becomes | order | ghost? |
 |---|---|---|---|---|
-| $\bar\xiS_{\imath\jmath}\xi F^{\imath\jmath}/\Lambda$ | fermion | first order with a magnetic-moment term | $1$ | no |
+| $\bar\xi S_{\imath\jmath}\xi F^{\imath\jmath}/\Lambda$ | fermion | first order with a magnetic-moment term | $1$ | no |
 | $\bar\xi\xi\operatorname{tr}\Xi^{2}/\Lambda$ | scalar | cubic in $\xi$, still second order | $2$ | no |
 | $(\bar\xi\xi)^{2}/\Lambda^{2}$ | scalar | quartic in $\xi$, still second order | $2$ | no |
 | $\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}/\Lambda^{2}$ | gauge | $D(F^{2})$, three derivatives of $A$ | $3$ | yes |

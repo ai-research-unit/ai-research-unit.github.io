@@ -272,7 +272,7 @@ the transition's informational content.
 | $S(A)$ | entanglement entropy of region $A$ |
 | $\alpha$ | the area-law coefficient |
 | $n$ | number of bonds |
-| $\lvertq\bar q\rangle$ | the singlet state |
+| $\lvert q\bar q\rangle$ | the singlet state |
 
 ## Summary
 

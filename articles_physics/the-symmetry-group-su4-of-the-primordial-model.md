@@ -11,7 +11,7 @@ $$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(4),\qquad \dim\mathfrak{su}(4)=15,\qquad \operatorname{rank}=3\ }
 $$
 
-Fifteen generators: twelve that move one line into another and three traceless diagonal ones. One group and nothing beside it — no second factor, no strong group made local, no abelian direction of its own. The primordial force is not a group *and* something else; it is the smallest compact simple group large enough to hold the four lines of the carrier as one multiplet, and everything the block states is a count on its fifteen.
+Fifteen generators: twelve that move one line into another and three traceless diagonal ones. One group and nothing beside it — no second factor, no strong group made local, no abelian direction of its own. The primordial force is not a group *and* something else; it is the only compact simple group that holds the four lines of the carrier as one irreducible multiplet of complex type — the module is not isomorphic to its conjugate — and everything the block states is a count on its fifteen. §*The Only Group of Its Kind* proves that uniqueness and states what each relaxed hypothesis would admit.
 
 Why this is the rung and not an assumption. A force, in this series, is a gauged generator; the ladder of the series is nested, and this is its fourth rung. The counts are $0,\,3,\,8,\,15$ for $\mathrm{SU}(1),\mathrm{SU}(2),\mathrm{SU}(3),\mathrm{SU}(4)$, and the increments are $3,\,5,\,7$. The primordial force is the rung at which the count is largest:
 $$
@@ -49,6 +49,28 @@ Proposition (the two layers of the claim). The group acts on a formal copy of th
 *Proof.* The generators $T_{a}$ are $4\times4$ matrices acting on the four-line carrier $\mathbb{C}^{4}$; $\mathbb{B}\cong M_2(\mathbb{C})$ is four *complex* dimensional and its elements act on a two-dimensional module, so a $4\times4$ generator cannot be an element of $\mathbb{B}$ acting on $\mathbb{B}$ by left multiplication. It is instead an endomorphism of the carrier, built from products of the algebra's units, and the group's containment is that of endomorphism algebras rather than of elements. This is the corpus's *Layer B*: the group has an address, the algebra is not entered. Verified by comparing the module dimensions, two for $\mathbb{B}$ and four for the carrier.
 
 Remark (why the layer distinction is load-bearing). The block's claim that the primordial force is "the algebra's own" and the block's claim that "no generator is an element of $\mathbb{B}$" are both true, and they are true in different layers. Layer A is the algebra's elements; Layer B is the endomorphisms of a formal copy of the carrier. A statement that mixes them is wrong even when both halves are right, and the mixing is the single most common error the block's own articles correct.
+
+## The Only Group of Its Kind
+
+**Two senses of minimal, and the one that is a theorem.** In the companion article the word *minimal* is used in the sense of economy: one simple group, no second factor, no abelian direction, one coupling, the full operator algebra used. That is a comparison of premises, and it is a judgement. Beside it stands a statement that is not a judgement — among compact simple groups that hold the four lines as one irreducible multiplet, exactly one has a module that is not isomorphic to its conjugate, and it is $\mathrm{SU}(4)$. Minimal in this second sense is a uniqueness, and it is proved here.
+
+Proposition (the four-line module determines the group). Let $G$ be a compact connected simple Lie group with a faithful irreducible complex representation on $V=\mathbb{C}^{4}$. If $V$ is of complex type, $V\ncong V^{*}$, then $G\cong\mathrm{SU}(4)$ and $V$ is its defining representation.
+
+*Proof.* $G\subset\mathrm{U}(V)$, and the determinant of $G$ is a one-dimensional representation of a simple group, hence trivial, so $G\subset\mathrm{SU}(V)=\mathrm{SU}(4)$. The compact simple groups with a faithful irreducible module of complex dimension four are, from the Weyl dimension formula, exactly $\mathrm{SU}(2)$ through its spin-$\tfrac32$ representation, $\mathrm{Sp}(2)$ through its defining representation, and $\mathrm{SU}(4)$ through its defining representation, together with the quotients $\mathrm{SO}(3)$ and $\mathrm{SO}(5)$, which are locally the same two groups as $\mathrm{SU}(2)$ and $\mathrm{Sp}(2)$. ($\mathrm{SU}(3)$ has no four-dimensional irreducible module at all — its lowest dimensions are $1,\,3,\,\bar3,\,6,\,8$ — and every other compact simple group starts above four — $5$ for $\mathrm{SU}(5)$, $6$ for $\mathrm{Sp}(3)$, $7$ for $G_{2}$ and $\mathrm{SO}(7)$, $8$ for the spinor of $\mathrm{SO}(8)$, $26$ for $F_{4}$.) The three candidates are separated by the invariant bilinear form, which computes the Frobenius–Schur indicator of the module: a $G$-invariant $B$ solves $B h+h^{T}B=0$ for every Hermitian generator $h$, and the solution space is
+
+| group | module | invariant forms | type | $\mathbf4\cong\bar{\mathbf4}$ |
+|---|---|---|---|---|
+| $\mathrm{SU}(2)$ | spin $\tfrac32$ | one, antisymmetric | quaternionic | yes |
+| $\mathrm{Sp}(2)$ | defining | one, antisymmetric | quaternionic | yes |
+| $\mathrm{SU}(4)$ | defining | none | complex | no |
+
+Only $\mathrm{SU}(4)$ has no invariant bilinear form, that is, only for it is the module not isomorphic to its conjugate. Verified by solving $B h+h^{T}B=0$ on the three generator sets — fifteen, ten and three Hermitian matrices — and reading the symmetry of the one-dimensional solution where it exists.
+
+Remark (what each relaxed hypothesis admits). Drop *complex type* and three groups qualify rather than one: the four lines are one multiplet of the spin-$\tfrac32$ of $\mathrm{SU}(2)$, and $\mathrm{Sp}(2)$ holds them as its defining module. Drop *simple* and $\mathrm{SU}(2)\times\mathrm{SU}(2)$ enters through $\mathbf2\otimes\mathbf2$ — *one group and nothing beside it* is exactly the clause that removes it. The third clause is the carrier's contribution and selects nothing: four lines are four complex dimensions, and the dimension is assumed with the carrier in every article of the block. So two clauses select and one locates, and the selection is not decoration.
+
+Remark (the complex type is the block's own content, not an extra premise). The fermion content of the category is the pair $\mathbf4\oplus\bar{\mathbf4}$, the quartet and the antiquartet, and the anomaly cancels by pairing: the coefficient is $+1$ on $\mathbf4$ and $-1$ on $\bar{\mathbf4}$ (*Classification of the Fermions*). A coefficient of that shape presupposes that the two members are distinct representations, and on a quaternionic module the cubic invariant vanishes identically — the anomaly coefficient of the four of $\mathrm{Sp}(2)$ is zero — so a module with $\mathbf4\cong\bar{\mathbf4}$ has no antiquartet to pair with. The hypothesis of the proposition is therefore not added here; it is the content the block already states. Verified: the cubic invariant $\operatorname{tr}(T_{a}\{T_{b},T_{c}\})$ is nonzero on the four of $\mathrm{SU}(4)$ and vanishes on all $10^{3}$ triples of the four of $\mathrm{Sp}(2)$.
+
+Remark (what this changes and what it does not). It does not make the group a derivation of nature: the hypothesis that nature uses this structure is untouched, and the carrier is still assumed. What it removes is the word *economical* from the one place where it was doing work — given the carrier, the four-line multiplet and the complex type, the choice among candidates is empty. It is also consistent with the corpus's statement that compatibility is "a specification, not a filter": the fifteen are fixed as the traceless compact part of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_{4}(\mathbb{C})$, and the proposition's content is that a reader who drops the specification and asks the classification question arrives at the same group.
 
 ## What the Fifteen Act On
 
@@ -99,7 +121,7 @@ $$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(4),\quad \dim=15=12+3,\quad \operatorname{rank}=3,\quad \text{one coupling } g_4\ }
 $$
 
-The fifteen are twelve line-mixing directions and three traceless diagonals, which is four diagonal cells minus the trace; one group, one grid, one copy. The group acts on a formal copy of the four-line carrier and not inside the algebra, so its generators are endomorphisms of $\mathbb{B}$ and the algebra is not entered. Above $M_{\mathrm{VR}}$ all fifteen are massless; below it the frame splits them nine and six. The rung below is the stabiliser of a line, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$, and the descent removes the seven directions that move it. The rank cannot rise from three, so the weak factors of the rung below arrive as an index and not as debris — the obstruction that makes the ladder a ladder and not a tree.
+The fifteen are twelve line-mixing directions and three traceless diagonals, which is four diagonal cells minus the trace; one group, one grid, one copy. The group is also the only compact simple group that holds the four lines as one irreducible multiplet of complex type, so the word *minimal* is a uniqueness and not only an economy (§*The Only Group of Its Kind*). The group acts on a formal copy of the four-line carrier and not inside the algebra, so its generators are endomorphisms of $\mathbb{B}$ and the algebra is not entered. Above $M_{\mathrm{VR}}$ all fifteen are massless; below it the frame splits them nine and six. The rung below is the stabiliser of a line, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$, and the descent removes the seven directions that move it. The rank cannot rise from three, so the weak factors of the rung below arrive as an index and not as debris — the obstruction that makes the ladder a ladder and not a tree.
 
 ## Summary of Notation
 
@@ -109,6 +131,7 @@ The fifteen are twelve line-mixing directions and three traceless diagonals, whi
 | $T_{a}$, $a=1,\dots,15$ | The generators; twelve off-diagonal, three traceless diagonal |
 | $g_4$ | The single coupling of the category |
 | $(t,x,y,z)$ | The four lines of the carrier; coordinates on the table, not charges |
+| $\mathbf4$, $\bar{\mathbf4}$ | The quartet and the antiquartet; $\mathbf4\ncong\bar{\mathbf4}$ for $\mathrm{SU}(4)$, which is its complex type |
 | $16=1+15$ | Sixteen cells, one trace, fifteen generators |
 | $M_{\mathrm{VR}}$ | The restructuring scale; above it the phase is unbroken |
 | $\operatorname{ad}(iD)$ | The adjoint action of the vacuum frame; its kernel is the surviving algebra |

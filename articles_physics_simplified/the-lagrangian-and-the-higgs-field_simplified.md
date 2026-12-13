@@ -12,8 +12,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 The scalar block of the electroweak action, with the connections removed:
 
 $$
-S=\int\mathrm{d}^4x\,\Bigl\{\partial_\imath\omicron_{\mathrm{hgs}}^{\dagger}\partial_\imath\omicron_{\mathrm{hgs}}-V(\omicron_{\mathrm{hgs}})\Bigr\}
-=\int\mathrm{d}^4x\,\Bigl\{\tfrac12\partial_\imath r\,\partial_\imath r+\tfrac{r^2}{2}\partial_\imath\theta_A\partial_\imath\theta_A+\tfrac{\mu^2}{2}r^2-\tfrac{\varpi_{\mathrm{cpl}}}{4}r^4\Bigr\},
+S=\int\mathrm{d}^4x\,\Bigl\{\partial_{\imath}\omicron_{\mathrm{hgs}}^{\dagger}\partial_{\imath}\omicron_{\mathrm{hgs}}-V(\omicron_{\mathrm{hgs}})\Bigr\}
+=\int\mathrm{d}^4x\,\Bigl\{\tfrac12\partial_{\imath} r\,\partial_{\imath} r+\tfrac{r^2}{2}\partial_{\imath}\theta_A\partial_{\imath}\theta_A+\tfrac{\mu^2}{2}r^2-\tfrac{\varpi_{\mathrm{cpl}}}{4}r^4\Bigr\},
 $$
 
 with $V=-\mu^2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}+\varpi_{\mathrm{cpl}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})^2$ and $\theta_A$ the three angular coordinates of the four-sphere $r=\mathrm{const}$.
@@ -64,11 +64,11 @@ What it does not resolve: the same display gives a vacuum energy: $V(v)=-\pi^{3}
 
 ### 5. The current vanishes in the unitary chart and goes into the angles
 
-The action is invariant under the global phase $\omicron_{\mathrm{hgs}}\mapsto e^{i\theta}\omicron_{\mathrm{hgs}}$, with current $J_{Y,\imath}=i(\omicron_{\mathrm{hgs}}^{\dagger}\partial_\imath\omicron_{\mathrm{hgs}}-\partial_\imath\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})$, conserved by the equation of motion. In the unitary chart the doublet has one real non-zero component and $J_{Y,\imath}$ vanishes identically there, because $\omicron_{\mathrm{hgs}}^{\dagger}\partial_\imath\omicron_{\mathrm{hgs}}$ is real when $\omicron_{\mathrm{hgs}}$ is real and the two terms cancel.
+The action is invariant under the global phase $\omicron_{\mathrm{hgs}}\mapsto e^{i\theta}\omicron_{\mathrm{hgs}}$, with current $J_{Y,\imath}=i(\omicron_{\mathrm{hgs}}^{\dagger}\partial_{\imath}\omicron_{\mathrm{hgs}}-\partial_{\imath}\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})$, conserved by the equation of motion. In the unitary chart the doublet has one real non-zero component and $J_{Y,\imath}$ vanishes identically there, because $\omicron_{\mathrm{hgs}}^{\dagger}\partial_{\imath}\omicron_{\mathrm{hgs}}$ is real when $\omicron_{\mathrm{hgs}}$ is real and the two terms cancel.
 
 The current has gone into the three angular directions, which carry it in proportion to their gradients; those directions are the would-be Goldstones, and the connection that eats them is the companion article's subject. The count from the potential alone agrees: $O(4)$ has six generators, $O(3)$ has three, so $6-3=3$ do not annihilate the vacuum, and one linear combination of the four electroweak generators survives — the electromagnetic one.
 
-The stress: with the flat directions frozen, $T_{\imath\jmath}=\partial_\imath h\,\partial_\jmath h-\delta_{\imath\jmath}(\frac12\partial h^2-V(h))$ and $T_{00}=\frac12\dot{h}^2+\frac12(\nabla h)^2+V(h)-V(v)$, the constant subtracted so that the vacuum's energy is zero by definition — and read without the subtraction $T_{00}$ carries the constant $V(v)$. Kinetic and gradient terms are sums of squares and the potential is bounded below by its minimum, so the energy is positive.
+The stress: with the flat directions frozen, $T_{\imath\jmath}=\partial_{\imath} h\,\partial_{\jmath} h-\delta_{\imath\jmath}(\frac12\partial h^2-V(h))$ and $T_{00}=\frac12\dot{h}^2+\frac12(\nabla h)^2+V(h)-V(v)$, the constant subtracted so that the vacuum's energy is zero by definition — and read without the subtraction $T_{00}$ carries the constant $V(v)$. Kinetic and gradient terms are sums of squares and the potential is bounded below by its minimum, so the energy is positive.
 
 ### 6. What is added, relabelled, and not reached
 

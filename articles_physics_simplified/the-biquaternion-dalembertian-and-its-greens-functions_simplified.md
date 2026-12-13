@@ -13,7 +13,7 @@
 
 The gradient is $\tilde\nabla_\Phi=e_t\partial/\partial R_t+\vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial/\partial R_z$, with $\partial/\partial R_t=-i\partial/\partial r_t^{\prime}$ — real spatial derivatives and a time derivative carrying the $i r_t^{\prime}$ factor.
 
-Its conjugate reverses the vector part and keeps the scalar part, $(\tilde\nabla_\Phi)^{\natural}=\sum_\imath e_\imath^*\partial/\partial R_\imath$ using $e_t^*=e_t$ and $\vec e_\imath^*=-\vec e_\imath$ — the only algebraic input the construction needs.
+Its conjugate reverses the vector part and keeps the scalar part, $(\tilde\nabla_\Phi)^{\natural}=\sum_{\imath} e_{\imath}^*\partial/\partial R_{\imath}$ using $e_t^*=e_t$ and $\vec e_{\imath}^*=-\vec e_{\imath}$ — the only algebraic input the construction needs.
 
 Two warnings govern every manipulation: the coefficients are operators, not complex numbers, so $\tilde\nabla_\Phi$ is not an element of the algebra; and left versus right action matters for the first-order kernel, which will not be central, though not for the d'Alembertian, which will be.
 
@@ -21,7 +21,7 @@ Two warnings govern every manipulation: the coefficients are operators, not comp
 
 The two second-order operators built from the gradient are equal, $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi-\partial^2/\partial r_t^{\prime2}$, and the operator is central: a scalar multiple of the identity as an operator, commuting with every biquaternion.
 
-Because the $i r_t^{\prime}$ coordinate turns it into the four-dimensional Euclidean Laplacian, $\Box_\Phi=\sum_\imath\partial^2/\partial R_\imath^2$, the inversion of the wave operator is the classical inversion of the Laplacian — which is the point of the $i r_t^{\prime}$ convention, and why the framework's Green's functions are the standard ones of potential theory. Centrality also means $\Box_\Phi$ may be moved through any algebraic factor, so a source equation $\Box_\Phi\tilde\Xi=\tilde{J}_\Phi$ is solved by $\tilde\Xi(\tilde R_\Phi)=-\int G(\tilde R_\Phi,\tilde R_{\Phi,2})\tilde{J}_\Phi(\tilde R_{\Phi,2})d^4Q_2$, the minus sign and the sign of the source equation being a matched pair.
+Because the $i r_t^{\prime}$ coordinate turns it into the four-dimensional Euclidean Laplacian, $\Box_\Phi=\sum_{\imath}\partial^2/\partial R_{\imath}^2$, the inversion of the wave operator is the classical inversion of the Laplacian — which is the point of the $i r_t^{\prime}$ convention, and why the framework's Green's functions are the standard ones of potential theory. Centrality also means $\Box_\Phi$ may be moved through any algebraic factor, so a source equation $\Box_\Phi\tilde\Xi=\tilde{J}_\Phi$ is solved by $\tilde\Xi(\tilde R_\Phi)=-\int G(\tilde R_\Phi,\tilde R_{\Phi,2})\tilde{J}_\Phi(\tilde R_{\Phi,2})d^4Q_2$, the minus sign and the sign of the source equation being a matched pair.
 
 ### 3. The kernels, and what distinguishes them
 

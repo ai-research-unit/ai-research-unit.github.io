@@ -3,9 +3,9 @@
 ----> <a href="../articles_physics/spin-one-fluid-equations-from-the-proca-polar-action.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Varying the Proca polar action gives four Euler–Lagrange equations, none of which is a fluid coordinate's equation: continuity is the divergence across all four — the identity that the divergence of an antisymmetric field strength vanishes, which is the Lorenz condition, and since the field is the current $A_\imath=\varrho u_\imath$ it is the continuity equation — while the Euler equation is the projection transverse to the flow, and the mass term alone yields the stiff equation of state $\epsilon=p=\frac12m^2\varrho^2$.
+**Claim.** Varying the Proca polar action gives four Euler–Lagrange equations, none of which is a fluid coordinate's equation: continuity is the divergence across all four — the identity that the divergence of an antisymmetric field strength vanishes, which is the Lorenz condition, and since the field is the current $A_{\imath}=\varrho u_{\imath}$ it is the continuity equation — while the Euler equation is the projection transverse to the flow, and the mass term alone yields the stiff equation of state $\epsilon=p=\frac12m^2\varrho^2$.
 
-**Symbols:** $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ the timelike branch with $\varrho>0$ the scale, $\varepsilon=\pm1$ the branch label, $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rap}}$ about unit axis $\vec u_{\mathrm b}$; $u_\imath$ the unit four-velocity; $A_\imath=\varrho u_\imath$; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $F_{\mathrm{gco}}=r\Omega+dr\wedge u$ the field strength in the chart; $\nu_m=m$; $m^2$ the mass-squared; $\epsilon$ energy density and $p$ pressure; $\gamma$ the Lorentz factor.
+**Symbols:** $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ the timelike branch with $\varrho>0$ the scale, $\varepsilon=\pm1$ the branch label, $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rap}}$ about unit axis $\vec u_{\mathrm b}$; $u_{\imath}$ the unit four-velocity; $A_{\imath}=\varrho u_{\imath}$; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $F_{\mathrm{gco}}=r\Omega+dr\wedge u$ the field strength in the chart; $\nu_m=m$; $m^2$ the mass-squared; $\epsilon$ energy density and $p$ pressure; $\gamma$ the Lorentz factor.
 
 ## The Load-Bearing Ideas
 
@@ -13,11 +13,11 @@
 
 The action is $S[\tilde A_\Phi]=\int d^4r[\frac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)-\frac12 4\pi^2\nu_m^2\langle\tilde A_\Phi\rangle_{\natural}]$, and because the conjugate gradient splits additively into a scalar and a pure vector, the field term is $\frac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)=\frac12\mathrm{Re}\,\mathrm{Sc}[((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)^2]-\frac12S^2$.
 
-The field strength splits algebraically as $F_{\mathrm{gco}}=r\Omega+dr\wedge u$, with $r$ the density, $\Omega_{\imath\jmath}=D_\imath u_\jmath-D_\jmath u_\imath$ built from the projected gradient $D$ — the identity $F(D)(ru)=r(Du)+dr\wedge u$ read in the chart.
+The field strength splits algebraically as $F_{\mathrm{gco}}=r\Omega+dr\wedge u$, with $r$ the density, $\Omega_{\imath\jmath}=D_{\imath} u_{\jmath}-D_{\jmath} u_{\imath}$ built from the projected gradient $D$ — the identity $F(D)(ru)=r(Du)+dr\wedge u$ read in the chart.
 
 ### 2. Continuity is the divergence of all four equations
 
-The field strength is antisymmetric, so the divergence of its divergence vanishes: $\partial_\imath(\text{the field equation})_\imath=0$ gives $m^2\sum_\imath\varepsilon_\imath\partial_\imath A_\imath=0$ and hence $\sum_\imath\varepsilon_\imath\partial_\imath(\varrho u_\imath)=0$, which is the Lorenz condition. Since the field is the current, the Lorenz condition is the continuity equation — so continuity is not one of the four equations but what the four say when the identity is applied.
+The field strength is antisymmetric, so the divergence of its divergence vanishes: $\partial_{\imath}(\text{the field equation})_{\imath}=0$ gives $m^2\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} A_{\imath}=0$ and hence $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\varrho u_{\imath})=0$, which is the Lorenz condition. Since the field is the current, the Lorenz condition is the continuity equation — so continuity is not one of the four equations but what the four say when the identity is applied.
 
 The identification needs no step, unlike the three rungs above, where the conserved current is a bilinear or a product of two factors: here the field is the current and the velocity, so no computation stands between them. The objection — that four equations means the count of two is wrong — is answered by the count: four equations, two fluid equations, and the difference is the two components that the identity and the branch condition absorb.
 
@@ -39,7 +39,7 @@ The article does not redisplay the stress's computation — the Lagrangian compa
 
 ### 5. The branches, the charge and the count
 
-The two branches differ by the sign of the mass term and by the sign of the charge density, which is $\gamma\varepsilon\varrho$ on the timelike branch; the fluid's proper density is $\varrho$, positive by construction. The current is the field: $J_\imath=A_\imath$ is conserved on the Lorenz surface and its conservation is continuity — the sharpest difference from the three rungs above, where the current is a bilinear or a product of factors.
+The two branches differ by the sign of the mass term and by the sign of the charge density, which is $\gamma\varepsilon\varrho$ on the timelike branch; the fluid's proper density is $\varrho$, positive by construction. The current is the field: $J_{\imath}=A_{\imath}$ is conserved on the Lorenz surface and its conservation is continuity — the sharpest difference from the three rungs above, where the current is a bilinear or a product of factors.
 
 The count of conserved densities is one, the charge, and no spin: the spin of the massive vector is not in the chart, because the material sector's word carries the direction of the flow and not an orientation.
 

@@ -12,7 +12,7 @@
 The array of an operator is read by columns, the $j$-th column being the product with the $j$-th unit:
 
 $$
-L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[\tilde Qe_\jmath\bigr]_{\imath},\qquad R_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[e_\jmath\tilde Q\bigr]_{\imath},\qquad e_\mu\in\{e_t,\vec e_x,\vec e_y,\vec e_z\},
+L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[\tilde Qe_{\jmath}\bigr]_{\imath},\qquad R_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[e_{\jmath}\tilde Q\bigr]_{\imath},\qquad e_\mu\in\{e_t,\vec e_x,\vec e_y,\vec e_z\},
 $$
 
 with the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the product $\vec e_x\vec e_y=\vec e_z$ cyclically, and $E_{jk}$ the matrix unit; the scalar unit $e_t$ is the identity, so the temporal line is the lepton line of the model. $L$ and $R$ name the side of the multiplication in the algebra and not a chirality: the six arrays they index are a real basis of $\mathfrak{so}(4)\subset\mathfrak{su}(4)$, no fermion chirality is assigned to a side, and the chirality assignment is a declaration made below $M_{\mathrm{VR}}$.

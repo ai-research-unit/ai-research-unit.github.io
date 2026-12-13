@@ -11,7 +11,7 @@
 
 ### 1. The operator, its symbol, and the defining equation
 
-On a plane wave the substitution $\partial/\partial r_t^{\prime}\to-i\omega$ and $\partial/\partial R_\imath\to ik_\imath$ gives $\Box_\Phi\mapsto4\pi^2\nu_t^{\prime 2}-4\pi^2\nu_\Phi^2$, so $\Box_\Phi-4\pi^2\nu_m^2\mapsto4\pi^2(\nu_t^{\prime 2}-\nu_\Phi^2-\nu_m^2)$, vanishing precisely on the mass shell $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\nu_m^2$, equivalently $\nu_t^{\prime 2}=\nu_\Phi^2+\nu_m^2$ — the level set of the biquaternion norm at the fixed negative value $-\nu_m^2$, a two-sheeted hyperboloid.
+On a plane wave the substitution $\partial/\partial r_t^{\prime}\to-i\omega$ and $\partial/\partial R_{\imath}\to ik_{\imath}$ gives $\Box_\Phi\mapsto4\pi^2\nu_t^{\prime 2}-4\pi^2\nu_\Phi^2$, so $\Box_\Phi-4\pi^2\nu_m^2\mapsto4\pi^2(\nu_t^{\prime 2}-\nu_\Phi^2-\nu_m^2)$, vanishing precisely on the mass shell $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\nu_m^2$, equivalently $\nu_t^{\prime 2}=\nu_\Phi^2+\nu_m^2$ — the level set of the biquaternion norm at the fixed negative value $-\nu_m^2$, a two-sheeted hyperboloid.
 
 The defining equation is fixed once: $(\Box_\Phi-4\pi^2\nu_m^2)G(\tilde R_\Phi)=-\delta^{(4)}(\tilde R_\Phi)$ with $\delta^{(4)}=\delta(r_t^{\prime})\delta^{(3)}(\vec r)$, the convolution using the physical measure $d^3y\,dr_{t,2}^{\prime}$; and the article works with $\Box_\Phi-4\pi^2\nu_m^2$ and never with $-\Box_\Phi+4\pi^2\nu_m^2$, so the momentum amplitude is $G(\omega,\vec p)=\frac{1}{4\pi^{2}\vec p^{2}+4\pi^2\nu_m^2-\omega^2}=\frac{1}{N+4\pi^2\nu_m^2}$, with the pole at $N=-4\pi^2\nu_m^2$.
 

@@ -33,7 +33,7 @@ $$
 \tilde\beta_{\Phi}=\beta\tilde V_{\Phi}=\beta\gamma\bigl(ie_t+\vec v\bigr),\qquad \langle\tilde\beta_{\Phi}\rangle_{\natural}=\beta^{2}(-1)=-\beta^{2}.
 $$
 
-The norm is unchanged by the boost, and that is the whole of the statement that the period is a scalar. What the boost changes is the *direction* of the displacement: it acquires a spatial part $\beta\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so the thermal circle is tilted in any frame in which the fluid moves. In components, all indices low, $\beta_{\Phi,t}=i\beta\gamma$ and $\beta_{\Phi,k}=\beta\gammav_{k}$ — the temporal component is $i$ times a length, the $i$ belonging to the element exactly as $p_{\Phi,t}=iE$ carries the $i$ of the same slot, and the product of two $i$'s is what makes the contraction below real.
+The norm is unchanged by the boost, and that is the whole of the statement that the period is a scalar. What the boost changes is the *direction* of the displacement: it acquires a spatial part $\beta\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so the thermal circle is tilted in any frame in which the fluid moves. In components, all indices low, $\beta_{\Phi,t}=i\beta\gamma$ and $\beta_{\Phi,k}=\beta\gamma v_{k}$ — the temporal component is $i$ times a length, the $i$ belonging to the element exactly as $p_{\Phi,t}=iE$ carries the $i$ of the same slot, and the product of two $i$'s is what makes the contraction below real.
 
 ### 3. The exponent is a contraction, and it is boost-independent — hence $Z$ is a scalar
 
@@ -49,7 +49,7 @@ $$
 -2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}=2\pi\beta\gamma\Bigl(E-\vec v\cdot\vec p\Bigr),
 $$
 
-the second term a chemical potential for momentum: the thermal weight favours momenta moving with the fluid, with coefficient $\beta\gammav_{k}$; it vanishes on the flow's own momentum only when combined with the first term, and that cancellation is the invariance — the standard reading of a boost as a momentum chemical potential, quoted. On that momentum $E=m\cosh\theta_{\mathrm{rap}}$, $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and the bracket is $m\cosh\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m/\cosh\theta_{\mathrm{rap}}$. In the parameter, $\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ and $m\cosh\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m\operatorname{sech}\theta_{\mathrm{rap}}$; the thermal letter $\beta$ stays the inverse temperature, a length, and the angle is the only velocity.
+the second term a chemical potential for momentum: the thermal weight favours momenta moving with the fluid, with coefficient $\beta\gamma v_{k}$; it vanishes on the flow's own momentum only when combined with the first term, and that cancellation is the invariance — the standard reading of a boost as a momentum chemical potential, quoted. On that momentum $E=m\cosh\theta_{\mathrm{rap}}$, $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and the bracket is $m\cosh\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m/\cosh\theta_{\mathrm{rap}}$. In the parameter, $\tanh\theta_{\mathrm{rap}}$, $\gamma=\cosh\theta_{\mathrm{rap}}$ and $m\cosh\theta_{\mathrm{rap}}\operatorname{sech}^{2}\theta_{\mathrm{rap}}=m\operatorname{sech}\theta_{\mathrm{rap}}$; the thermal letter $\beta$ stays the inverse temperature, a length, and the angle is the only velocity.
 
 Hence the article's main result, a negative one:
 

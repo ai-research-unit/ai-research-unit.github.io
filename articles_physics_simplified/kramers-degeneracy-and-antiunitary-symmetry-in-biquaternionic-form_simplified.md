@@ -5,7 +5,7 @@
 
 **Claim.** Kramers' theorem follows from one word — antiunitary — and in this algebra the sign $\mathcal T^2=-e_t$ is not an independent fact but the $2\pi$ rotor seen on the state space: $\mathcal T=UK$ with $U=n\cdot e$ real and $U^2=-e_t$ gives $\mathcal T^2=UU^*=U^2=-e_t$ for every axis, so Kramers degeneracy and the fermionic $2\pi$ phase are one sign.
 
-**Symbols:** $\mathcal T$ the time-reversal operator; $K$ the module's conjugation; $U=n\cdot e$ the rotation element for angle $\pi$ about unit real direction $n$; $e_t=1$ and $\vec e_x,\vec e_y,\vec e_z$ the quaternion units with $\vec e_\imath^2=-e_t$; $*$ Hermitian conjugation; $H$ the Hamiltonian; $J_{\mathrm q}$ the quaternionic structure; $\varepsilon=i\sigma_y$ the invariant antisymmetric form; $s$ the spin; $N$ half the complex dimension.
+**Symbols:** $\mathcal T$ the time-reversal operator; $K$ the module's conjugation; $U=n\cdot e$ the rotation element for angle $\pi$ about unit real direction $n$; $e_t=1$ and $\vec e_x,\vec e_y,\vec e_z$ the quaternion units with $\vec e_{\imath}^2=-e_t$; $*$ Hermitian conjugation; $H$ the Hamiltonian; $J_{\mathrm q}$ the quaternionic structure; $\varepsilon=i\sigma_y$ the invariant antisymmetric form; $s$ the spin; $N$ half the complex dimension.
 
 ## The Load-Bearing Ideas
 

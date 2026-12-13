@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-symmetry-group-su4-of-the-primordial-model.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The category carries one compact group and nothing beside it — $\mathrm{Sym}=\mathrm{SU}(4)$, $\dim=15$, $\operatorname{rank}=3$, one coupling $g_4$ — the smallest compact simple group large enough to hold the four lines of the carrier as one multiplet, with twelve generators that move one line into another and three traceless diagonal ones, and every statement the block makes is a count on those fifteen.
+**Claim.** The category carries one compact group and nothing beside it — $\mathrm{Sym}=\mathrm{SU}(4)$, $\dim=15$, $\operatorname{rank}=3$, one coupling $g_4$ — the only compact simple group that holds the four lines of the carrier as one irreducible multiplet of complex type, with twelve generators that move one line into another and three traceless diagonal ones, and every statement the block makes is a count on those fifteen.
 
 ## The Load-Bearing Ideas
 
@@ -47,6 +47,10 @@ The subgroup of $\mathrm{SU}(4)$ fixing a complex line is $\mathrm{U}(3)$, whose
 ### 6. The rank obstruction: the weak factors are not debris
 
 The rank of $\mathfrak{su}(4)$ is three, and a maximal torus of a subalgebra lies in a maximal torus of the algebra, so the rank of every subalgebra is at most three; the endpoint requires rank $5$ — the three the kernel keeps plus the two the weak factors bring on their own — and no chain of breakings reaches five from three, in any order, at any temperature, with any dynamics. The weak factors therefore arrive as an *index* on the condensate that breaks the group and not as fragments of it.
+
+### 7. The group is the only one of its kind
+
+*Minimal* is used in two senses. In the sense of economy — one simple group, one coupling, the full operator algebra used — it is a judgement about the premise. In the second sense it is a theorem: among compact simple groups with a faithful irreducible module of complex dimension four, only $\mathrm{SU}(4)$ has a module not isomorphic to its conjugate. The rivals, $\mathrm{SU}(2)$ through spin $\tfrac32$ and $\mathrm{Sp}(2)$ through its defining module, carry their four dimensions quaternionically, with an antisymmetric invariant form, so their module is isomorphic to its conjugate and $\bar{\mathbf4}$ is not a distinct object. The complex type is the block's own fermion content, the pair $\mathbf4\oplus\bar{\mathbf4}$, and not an extra premise. (Full version, §*The Only Group of Its Kind*.)
 
 ## What the Category Does Not Supply
 

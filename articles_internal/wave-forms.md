@@ -232,7 +232,7 @@ An exponent may be a sum of such angles, a difference, or a fixed multiple. What
 | $\theta_{\mathrm{axw}}$ | $2\pi\nu(r_z\cos\theta_{\mathrm{axc}}-r'_t)$, the X-wave phase | the wave number, the coordinates and the time are real |
 | $\theta_{\mathrm{cld}}$ | $-\eta\ln\sin^2(\theta_{\mathrm{sct}}/2)$, the Coulomb distortion | $\eta$ is real and the sine is positive |
 | $\theta_{\mathrm{trf}}$ | $-2\pi(\vec\nu_{\Phi,2}-\vec\nu_\Phi)\cdot\vec r$, the momentum-transfer phase | two real wave vectors and a real position |
-| $\theta_{\mathrm{dgp}}$ | $2\piE\,T$, the dynamical phase in the length convention | the energy, the duration and $\frac{1}{2\pi}$ are real |
+| $\theta_{\mathrm{dgp}}$ | $2\pi E\,T$, the dynamical phase in the length convention | the energy, the duration and $\frac{1}{2\pi}$ are real |
 | $\theta_{\mathrm{rte}}$ | $\theta_{\mathrm{rat}}/2$, the exponent angle of a rotor | half of a real angle; the divisor is the fixed number two |
 | $\theta_{\mathrm{spp}}$ | $\theta_{\mathrm{pwt}}/2$, the spinor half-angle | half of a real angle; the divisor is the fixed number two |
 | $\theta_{\mathrm{wbn}}$ | the electroweak mixing angle, written $\sin^2\theta_{\mathrm{wbn}}$ | an angle of a unitary mixing, and its sine squared is real |

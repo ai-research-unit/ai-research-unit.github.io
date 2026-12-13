@@ -248,7 +248,7 @@ Equivalence is not only a constraint; it is the ground on which the framework's 
 |---|---|
 | $\mathbb{B}$ | the biquaternion algebra, $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$ |
 | $e_t$ | the unit of the basis, the scalar axis, and the order unit of the positive cone |
-| $e_x,e_y,e_z$ | the three vector units, with $e_\imath^{2}=-1$ |
+| $e_x,e_y,e_z$ | the three vector units, with $e_{\imath}^{2}=-1$ |
 | $\operatorname{Sc}\tilde Q$ | the scalar part, the coefficient of $e_t$ |
 | $\mathbb{B}_\Phi$ | the material sector, anti-Hermitian, the four-vectors |
 | $\mathbb{B}_\Psi$ | the informational sector, Hermitian, states and observables |

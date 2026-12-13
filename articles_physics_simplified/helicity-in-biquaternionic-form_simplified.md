@@ -5,7 +5,7 @@
 
 **Claim.** Helicity is met on two levels and they are one object seen from two sides: on a carrier it is the operator $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ — the spin projected on a declared momentum axis, with spectrum $\frac{1}{2\pi}h$, $h\in\{-s,\dots,s\}$ — and on a null momentum it is the weight of the little group's scaling, because a rank-one momentum factors as $\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^T$ and an object of helicity $h$ scales as $r_t^{\prime-2h}$.
 
-**Symbols:** $\vec p$ the momentum; $\vec u_p=\vec p/|\vec p|$ the declared axis; $\vec S$ the rotation generator on the carrier; $\digamma_{\mathrm{hlc}}$ the helicity operator; $h$ the helicity eigenvalue (and, separately, Planck's constant in $\frac{1}{2\pi}$); $s$ the spin; $\tilde P_\Phi=iEe_t+\vec p$ the momentum element; $\langle\tilde Q\rangle_{\natural}$ the biquaternion norm; $\mathsf{M}_2$ the $2\times2$ matrix representation; $\varpi_{\mathrm{twz}},\bar\varpi_{\mathrm{twz}}$ the two spinor factors; $r_t^{\prime}$ the scaling; $d_\imath,d_{\bar k}$ the spinor degrees; $\epsilon$ the symplectic form.
+**Symbols:** $\vec p$ the momentum; $\vec u_p=\vec p/|\vec p|$ the declared axis; $\vec S$ the rotation generator on the carrier; $\digamma_{\mathrm{hlc}}$ the helicity operator; $h$ the helicity eigenvalue (and, separately, Planck's constant in $\frac{1}{2\pi}$); $s$ the spin; $\tilde P_\Phi=iEe_t+\vec p$ the momentum element; $\langle\tilde Q\rangle_{\natural}$ the biquaternion norm; $\mathsf{M}_2$ the $2\times2$ matrix representation; $\varpi_{\mathrm{twz}},\bar\varpi_{\mathrm{twz}}$ the two spinor factors; $r_t^{\prime}$ the scaling; $d_{\imath},d_{\bar k}$ the spinor degrees; $\epsilon$ the symplectic form.
 
 ## The Load-Bearing Ideas
 
@@ -19,7 +19,7 @@ On a carrier of spin $s$ the spectrum is $\frac{1}{2\pi}h$ with $h\in\{-s,-s+1,\
 
 $\vec L\cdot\vec p=(\vec r\times\vec p)\cdot\vec p=0$, and in the algebra this is one line: the orbital operator is $\vec L=\mathrm{Vect}(\vec r\tilde p)$ with $\tilde p=-i\frac{1}{2\pi}\vec\nabla_\Phi$, so its projection on the momentum vanishes identically.
 
-The orbital part occupies the central scalar slot $e_t$ and the spin part the vector slots $i\vec e_\imath$; the vanishing is what makes that asymmetry harmless for this one projection.
+The orbital part occupies the central scalar slot $e_t$ and the spin part the vector slots $i\vec e_{\imath}$; the vanishing is what makes that asymmetry harmless for this one projection.
 
 ### 3. A null momentum is a zero divisor, and rank one is factorisability
 
@@ -35,7 +35,7 @@ The two brackets $\langle ij\rangle=\varpi_{\mathrm{twz},i}^T\epsilon\varpi_{\ma
 
 Sending $\varpi_{\mathrm{twz}}\mapsto r_t^{\prime}\varpi_{\mathrm{twz}}$ and $\bar\varpi_{\mathrm{twz}}\mapsto r_t^{\prime-1}\bar\varpi_{\mathrm{twz}}$ leaves the momentum invariant; for a real momentum the reality condition fixes the modulus and leaves the phase, so the freedom is a $U(1)$, realised inside the algebra as the rotation about $\vec p$.
 
-An object of helicity $h$ scales as $r_t^{\prime-2h}$, so a monomial of $\varpi$-degree $d_\imath$ and $\bar\varpi$-degree $d_{\bar k}$ in a particle of definite helicity has $h=\frac12(d_{\bar k}-d_\imath)$. The spinor has $d_\imath=+1$ and hence $h=-\frac12$, its conjugate $h=+\frac12$: the fundamental carrier is the object of weight $\pm\frac12$, which is the operator's own statement at the momentum axis.
+An object of helicity $h$ scales as $r_t^{\prime-2h}$, so a monomial of $\varpi$-degree $d_{\imath}$ and $\bar\varpi$-degree $d_{\bar k}$ in a particle of definite helicity has $h=\frac12(d_{\bar k}-d_{\imath})$. The spinor has $d_{\imath}=+1$ and hence $h=-\frac12$, its conjugate $h=+\frac12$: the fundamental carrier is the object of weight $\pm\frac12$, which is the operator's own statement at the momentum axis.
 
 Two qualifications stay explicit: the full little group of a massless particle is $ISO(2)$ and not $U(1)$, and only the compact part acts nontrivially on finite-helicity states — that is the part the factorisation exhibits.
 
@@ -72,7 +72,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 1. Helicity is the projection $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ on a declared momentum axis, with spectrum $\frac{1}{2\pi}h$ for $h$ from $-s$ to $s$, so the carrier fixes the list and the state selects a member.
 2. The orbital part contributes nothing, $\vec L\cdot\vec p=0$, because the orbital operator's projection on the momentum vanishes identically in the algebra.
 3. At $m=0$ the momentum is a zero divisor of rank one and therefore factorises as $\varpi\bar\varpi^T$, which is the spinor-helicity construction rather than an analogy, with the brackets being the symplectic form's antisymmetry.
-4. The little group's scaling $r_t^{\prime}$ gives helicity as a weight, $h=\frac12(d_{\bar k}-d_\imath)$, so the fundamental spinor has $h=-\frac12$ and its conjugate $+\frac12$.
+4. The little group's scaling $r_t^{\prime}$ gives helicity as a weight, $h=\frac12(d_{\bar k}-d_{\imath})$, so the fundamental spinor has $h=-\frac12$ and its conjugate $+\frac12$.
 5. The limit $m\to0$ is singular in rank, factorisation and little group — the defect being the additive $m^2e_t$ in $\tilde P_\Phi^2=2iE\tilde P_\Phi+m^2e_t$ — while the operator itself is continuous, and chirality differs from helicity in being a fixed slot rather than a projection.
 
 ## One-Sentence Version

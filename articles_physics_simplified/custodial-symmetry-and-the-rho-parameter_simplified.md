@@ -34,7 +34,7 @@ The two parameters matter: one parameter has three real dimensions while $SU(2)_
 At the vacuum the scalar kinetic term produces
 
 $$
-\mathcal{L}_\text{mass}=\frac{v^2}{8}\left[g^2\left(\sum_\imath W_{1,\imath}W_{1,\imath}+\sum_\imath W_{2,\imath}W_{2,\imath}\right)+(gW_{3,\imath}-g_{\mathrm{Y}}B_\imath)^2\right]+\cdots,
+\mathcal{L}_\text{mass}=\frac{v^2}{8}\left[g^2\left(\sum_{\imath} W_{1,\imath}W_{1,\imath}+\sum_{\imath} W_{2,\imath}W_{2,\imath}\right)+(gW_{3,\imath}-g_{\mathrm{Y}}B_{\imath})^2\right]+\cdots,
 $$
 
 so with $W_\pm=(W_1\mp iW_2)/\sqrt2$ we get $M_W^2=\frac{g^2v^2}{4}$, and the neutral mass matrix in the $(W_3,B)$ basis is $\frac{v^2}{4}$ times the symmetric array of $g^2$, $-gg_{\mathrm{Y}}$, $-gg_{\mathrm{Y}}$ and $g_{\mathrm{Y}}^2$, with $\det\mathcal{M}^2=0$ and $\mathrm{tr}\,\mathcal{M}^2=\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)$, whose nonzero eigenvalue is $M_Z^2=\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)$.

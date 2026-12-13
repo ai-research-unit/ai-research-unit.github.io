@@ -71,7 +71,7 @@ $$
 and varying with respect to $A_0$ gives $G=0$.
 
 **The fermion's momenta.** For the Dirac field the density is first order in $\partial_0\tilde{Ξ}_{\mathrm{sp}}$, so
-$\Pi_\tilde{Ξ}_{\mathrm{sp}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$ — the momentum is not independent of the field. That relation is a primary constraint of
+$\Pi_{\tilde{Ξ}_{\mathrm{sp}}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$ — the momentum is not independent of the field. That relation is a primary constraint of
 the fermionic sector, and it is second class: it can be solved, and solving it turns the Poisson bracket into the
 Dirac bracket, which is the anticommutator. The article records the structure and leaves the algebra to the
 promotion slot.
@@ -278,7 +278,7 @@ the transverse ones, and the two that do not are the scalar and the longitudinal
 8. The quantum condition. $(\partial_i\Pi_i-j_0)\lvert\text{phys}\rangle=0$.
 9. The Coulomb gauge. $\nabla^{2}A_0=-j_0$; instantaneous potential.
 10. The Hamiltonian. Transverse radiation plus Coulomb energy.
-11. The fermion. $\Pi_\tilde{Ξ}_{\mathrm{sp}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$; second class; Dirac bracket gives the anticommutator.
+11. The fermion. $\Pi_{\tilde{Ξ}_{\mathrm{sp}}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$; second class; Dirac bracket gives the anticommutator.
 12. The gauge fixing. A further choice; not physical.
 13. The energy. $\mathcal H=T_{00}$ on the surface; Maxwell part positive.
 14. The three gauges. Coulomb, Lorenz, axial: all give two.

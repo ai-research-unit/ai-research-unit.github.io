@@ -13,9 +13,9 @@
 
 ### 1. The brackets are the types of the symbol
 
-A general element of $\mathbb{B}$ splits into a real central, an imaginary central, a Hermitian vector and an anti-Hermitian vector part, and the symbol fills the first and one vector slot only: $\sigma=(k^2-4\pi^2\nu_m^2)\delta_{\imath\jmath}-2\pi\nu_\imath 2\pi\nu_\jmath$, with imaginary central part $=0$ and anti-Hermitian vector part $=0$.
+A general element of $\mathbb{B}$ splits into a real central, an imaginary central, a Hermitian vector and an anti-Hermitian vector part, and the symbol fills the first and one vector slot only: $\sigma=(k^2-4\pi^2\nu_m^2)\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$, with imaginary central part $=0$ and anti-Hermitian vector part $=0$.
 
-The scalar part multiplies every amplitude direction by the same number — what the parent's scale bracket does when differentiated; the rank-one part carries every amplitude onto a multiple of the wave number — what the frame bracket does. On the material sector the imaginary central slot is empty, which is the parent's point: the potential is $ia_t^{\prime}e_t+\vec A$ with real coefficients and the word's parameters number four — scale, rapidity, axis and branch. The symbol has no imaginary central part because $k^2-\nu_m^2$ and $\nu_\imath\nu_\jmath$ are both real; a real matrix commutes with complex conjugation and cannot generate a phase. What replaces the phase is the frame, carried in the vector part: the parent's third and fourth rows are the symbol's two vector types.
+The scalar part multiplies every amplitude direction by the same number — what the parent's scale bracket does when differentiated; the rank-one part carries every amplitude onto a multiple of the wave number — what the frame bracket does. On the material sector the imaginary central slot is empty, which is the parent's point: the potential is $ia_t^{\prime}e_t+\vec A$ with real coefficients and the word's parameters number four — scale, rapidity, axis and branch. The symbol has no imaginary central part because $k^2-\nu_m^2$ and $\nu_{\imath}\nu_{\jmath}$ are both real; a real matrix commutes with complex conjugation and cannot generate a phase. What replaces the phase is the frame, carried in the vector part: the parent's third and fourth rows are the symbol's two vector types.
 
 ### 2. A phase needs an odd symbol, and the Proca symbol is even
 
@@ -51,7 +51,7 @@ The transform neither creates nor removes the branches, because they exist as so
 
 The parent's divergence display becomes one algebraic equation: $[kA]=2\pi\nu_t^{\prime}a_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec a=0$, one linear condition on the four amplitudes, and it is the Lorenz plane.
 
-It is the same plane as the symbol's kernel, named in the chart's letters: the form companion computes the kernel on the shell and finds it three-dimensional and annihilated to $3\times10^{-17}$, and here the same plane is written as the vanishing of one linear form. The chart's letters and the amplitude's components are related by a change of basis and not by a transform, since the word's four parameters are a polar decomposition of the same four numbers. What the chart adds is the reading of the condition as a transport equation: the parent identifies $S$ with $\sum_\imath\partial_\imath(ru_\imath)$ on the timelike branch, the conservation of the field's own current in the flow's own density.
+It is the same plane as the symbol's kernel, named in the chart's letters: the form companion computes the kernel on the shell and finds it three-dimensional and annihilated to $3\times10^{-17}$, and here the same plane is written as the vanishing of one linear form. The chart's letters and the amplitude's components are related by a change of basis and not by a transform, since the word's four parameters are a polar decomposition of the same four numbers. What the chart adds is the reading of the condition as a transport equation: the parent identifies $S$ with $\sum_{\imath}\partial_{\imath}(ru_{\imath})$ on the timelike branch, the conservation of the field's own current in the flow's own density.
 
 ## Five-Sentence Summary
 

@@ -226,7 +226,7 @@ at one order and at two.
 ## Klein–Gordon: the Square, and the Carrier That Holds One Number
 
 **The operator is a norm.** $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is the biquaternion norm of the
-gradient element, exactly as $\tilde Q\tilde Q^{\natural}=\sum_\imath Q_\imath^{2}$ is the norm of $\tilde Q$: the
+gradient element, exactly as $\tilde Q\tilde Q^{\natural}=\sum_{\imath} Q_{\imath}^{2}$ is the norm of $\tilde Q$: the
 mixed products cancel in pairs, by anticommutation in the two spatial slots and by sign in a mixed slot. This is the
 one place where the writing is more than a relabelling, and it is the subject of *What the Algebra Adds* below.
 
@@ -235,7 +235,7 @@ complex number, $\tilde\Xi=\xi e_t$ with $\xi$ complex, living on the centre $\m
 central and scalar, so read on a general element it is four decoupled copies,
 
 $$
-\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\Xi_\imath=0,
+\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\Xi_{\imath}=0,
 \qquad \imath\in\{t,x,y,z\},
 $$
 

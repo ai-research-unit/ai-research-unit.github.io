@@ -570,9 +570,9 @@ Each beam is a ray to three parts in a million. The instrument's signal is a pha
 accurate. Neither corner produces the interference, and neither suppresses it. **The interferometer is a
 counterexample to the sentence "the classical limit removes interference".**
 
-### 7.8 The rainbow: geometric optics gives $42^{\cir}$, Airy gives the supernumeraries
+### 7.8 The rainbow: geometric optics gives $42^{\circ}$, Airy gives the supernumeraries
 
-Descartes' geometric optics gives the primary bow at $42.4^{\cir}$ and the secondary at $50.4^{\cir}$, and it gives
+Descartes' geometric optics gives the primary bow at $42.4^{\circ}$ and the secondary at $50.4^{\circ}$, and it gives
 an infinite intensity at the caustic. Airy's uniform approximation replaces the caustic by an Airy function whose
 width scales as
 
@@ -581,7 +581,7 @@ $$
 $$
 
 with $a$ the drop radius. At $a=2.4683\times10^{31}$ and $\lambda=1.2342\times10^{28}$ this is $6.3\times10^{-3}$ rad, or
-$0.36^{\cir}$, which is the order of the observed spacing of the supernumerary arcs.
+$0.36^{\circ}$, which is the order of the observed spacing of the supernumerary arcs.
 
 **The two corners here are row 4 and its repair.** Geometric optics ($\varepsilon_{\mathrm{ad}}\to0$) gives the angle; the $\varepsilon_{\mathrm{ad}}^{2}$
 term gives the fringe width; the Airy repair gives the fringes themselves. **The rainbow's colour is the wavelength
@@ -663,13 +663,13 @@ Two levels with a minimum gap $\Delta$ and a sweep rate $v=\left\lvert d\left(E_
 diabatic probability is
 
 $$
-P=\exp\left(-\frac{2\pi\Delta^{2}}{\varsigmav}\right).
+P=\exp\left(-\frac{2\pi\Delta^{2}}{\varsigma v}\right).
 $$
 
 At $\Delta=3.267\times10^{-35}$ and $v=4.415\times10^{-69}$ per unit time, in Planck units,
 
 $$
-\frac{2\pi\Delta^{2}}{\varsigmav}=9.55,\qquad P=7.1\times10^{-5}.
+\frac{2\pi\Delta^{2}}{\varsigma v}=9.55,\qquad P=7.1\times10^{-5}.
 $$
 
 **The reading.** The exponent is one over the adiabatic parameter, as in §7.9, and the survival probability is

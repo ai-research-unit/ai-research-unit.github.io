@@ -287,8 +287,8 @@ positive definite and bounded below, whereas the biquaternion norm $\langle\tild
 | $\tilde{A}_{\Phi,\mathbb{B}_{\Psi}} = \tfrac12(\tilde{A}_{\Phi} + \tilde{A}_{\Phi}^{*})$, $\tilde{A}_{\Phi,\mathbb{B}_{\Phi}} = \tfrac12(\tilde{A}_{\Phi} - \tilde{A}_{\Phi}^{*})$ | Sector components: $r_x\,e_t$ and $i\varpi\,e_t$ |
 | $d\tilde{A}_{\Phi}/dt' = -i\omega\tilde{A}_{\Phi}$ | Amplitude equation; generator $-i\omega\,e_t \in \mathbb{B}_{\Phi}$ |
 | $\exp(-i\theta_{\mathrm{pwt}})$ | Phase rotation; sector exchange on the centre |
-| $E = \tfrac12 m\omega^2\lverta\rvert^2$ | Energy; the Hermitian form of the amplitude |
-| $\tilde{A}_{\Phi}\tilde{A}_{\Phi}^{*} = \lverta\rvert^2e_t$ | Hermitian form (positive definite) |
+| $E = \tfrac12 m\omega^2\lvert a\rvert^2$ | Energy; the Hermitian form of the amplitude |
+| $\tilde{A}_{\Phi}\tilde{A}_{\Phi}^{*} = \lvert a\rvert^2e_t$ | Hermitian form (positive definite) |
 | $\langle\tilde{A}_{\Phi}\rangle_{\natural} = a^2e_t$ | Biquaternion norm (indefinite) |
 | $J = i\lvert_{\mathbb{B}_{C}}$ | Complex structure of the phase plane; swaps the two sectors |
 | $\{x, p\} = 1$ | Poisson bracket; bracket conventions of the companion article |

@@ -29,7 +29,7 @@ survival, and it refuses a "classical non-relativistic" theory in which the colo
 $$
 \boxed{\;\mathcal L\;\xrightarrow[\varepsilon_{\mathrm{cls}}\to0]{}\;\mathcal L_{\text{cl}}\;\xrightarrow[v\to0]{}\;
 \tilde{Ξ}_{\mathrm{sp}}^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\tilde{Ξ}_{\mathrm{sp}}-\tfrac14G^2+\frac{c_F}{2m}\tilde{Ξ}_{\mathrm{sp}}^\dagger\vec\sigma\cdot g_s\vec B\tilde{Ξ}_{\mathrm{sp}};
-\qquad \frac{dQ^a}{d\tau}=-g_sf^{ab}u^\mu A^b_\mu Q^\;}
+\qquad \frac{dQ^a}{d\tau}=-g_sf^{ab}u^\mu A^b_\mu Q\;}
 $$
 
 **Standing.** $C_F=\tfrac43$; $\alpha_s(\mu=6.54\times10^{-20})=0.2672$; the two-collapse result is the corner's density, and

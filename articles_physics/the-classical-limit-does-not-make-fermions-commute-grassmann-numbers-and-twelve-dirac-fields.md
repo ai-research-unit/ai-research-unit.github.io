@@ -28,7 +28,7 @@ $$
 $$
 
 **The four parts.** (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$; the coordinate is the one the commutator carries. (2) The term it
-would have to touch is the fermion row $-\sum_{\mu}\bar{\tilde{Ξ}}_{\mathrm{sp}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_{\mathrm{sp},f})\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar{\tilde{Ξ}}_{\mathrm{sp}}_f\tilde{Ξ}_{\mathrm{sp},f}$; it touches the row's
+would have to touch is the fermion row $-\sum_{\mu}\bar{\tilde{Ξ}}_{\mathrm{sp},f}\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_{\mathrm{sp},f})\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar{\tilde{Ξ}}_{\mathrm{sp},f}\tilde{Ξ}_{\mathrm{sp},f}$; it touches the row's
 normalisation and not its algebra, because the row is even in $\tilde{Ξ}_{\mathrm{sp}}$. (3) The number it prints is none: the
 vanishing anticommutator is a zero, and a zero is not a difference between two algebras. (4) What it refuses is a
 commuting classical Dirac field — the one thing a reader expects the corner to produce.
@@ -51,7 +51,7 @@ transition surprises.
 is forty-eight component fields, each of which is odd. The density's fermion row is a bilinear,
 
 $$
--\sum_{\mu}\bar{\tilde{Ξ}}_{\mathrm{sp}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_{\mathrm{sp},f})\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar{\tilde{Ξ}}_{\mathrm{sp}}_f\tilde{Ξ}_{\mathrm{sp},f} ,
+-\sum_{\mu}\bar{\tilde{Ξ}}_{\mathrm{sp},f}\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_{\mathrm{sp},f})\,\vec e_{\mathrm{spt}(\mu)} - m_f\bar{\tilde{Ξ}}_{\mathrm{sp},f}\tilde{Ξ}_{\mathrm{sp},f} ,
 $$
 
 and a bilinear in odd objects is even. That is why the density itself is a commuting object and why the action is a

@@ -302,7 +302,7 @@ For $N$ spin-1/2 particles in the symmetric subspace the constellation has $N$ s
 | $\varkappa_{\mathrm{stg}}\mapsto\dfrac{a^*\varkappa_{\mathrm{stg}}-b^*}{b\varkappa_{\mathrm{stg}}+a}$ | Möbius action on the star |
 | $\mathcal{A} = -\sin^2\tfrac{\theta}{2}\,d\theta_{\mathrm{azm}}$ | Berry connection in stereographic coordinates |
 | $-\tfrac12\Omega_{\mathrm{sgn}}$ | Geometric phase discarded by the star map |
-| $\lvertW\rangle$, $\lverts,s_z\rangle$ | Symmetric multi-spin-1/2 states and Dicke states |
+| $\lvert W\rangle$, $\lvert s,s_z\rangle$ | Symmetric multi-spin-1/2 states and Dicke states |
 
 ## Further Reading
 

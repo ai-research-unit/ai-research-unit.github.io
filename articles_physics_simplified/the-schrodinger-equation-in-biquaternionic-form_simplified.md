@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** The biquaternionic Schrödinger equation is $i\,\partial_{r'_t}\Xi=\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi$, with $\Xi$ a complex number at each point, $\Delta_\Phi=\sum_{k}\partial^2_{r_k}$ and $V$ real. The field is a scalar in the centre, the operator is real and therefore central, and the two sector labels of the framework classify the operator and not the field.
 
-**Symbols:** $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ the biquaternions; $e_t=1$, $\vec e_x,\vec e_y,\vec e_z$ the quaternion units with $\vec e_\imath^{2}=-e_t$; $i$ the central scalar imaginary; $\mathbb B_C$ the centre; $\mathbb B_\Psi$ the Hermitian sector and $\mathbb B_\Phi$ the anti-Hermitian one; $\Xi$ the field, central, with $\mathrm{Sc}\,\Xi=\Xi$; $m$ the mass and $V$ the potential; $\hbar=1/(2\pi)$; $\mathrm{Sc}$ the scalar part.
+**Symbols:** $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ the biquaternions; $e_t=1$, $\vec e_x,\vec e_y,\vec e_z$ the quaternion units with $\vec e_{\imath}^{2}=-e_t$; $i$ the central scalar imaginary; $\mathbb B_C$ the centre; $\mathbb B_\Psi$ the Hermitian sector and $\mathbb B_\Phi$ the anti-Hermitian one; $\Xi$ the field, central, with $\mathrm{Sc}\,\Xi=\Xi$; $m$ the mass and $V$ the potential; $\hbar=1/(2\pi)$; $\mathrm{Sc}$ the scalar part.
 
 ## The Load-Bearing Ideas
 
@@ -30,7 +30,7 @@ If $Z_{\mathrm{nc}}\partial_{r'_t}\Xi$ is central for a nonvanishing central fie
 | object | where it lives | central | role |
 | --- | --- | --- | --- |
 | $i$ | $\mathbb B_C$ | yes | the $i$ of the equation; a phase |
-| $\vec e_\imath$ | the real quaternion part | no | rotation generators |
+| $\vec e_{\imath}$ | the real quaternion part | no | rotation generators |
 | $\vec u$ | unit sphere of that part | no | rotor axes, for a two-component field |
 
 ### 5. The rotor, the density, and what collapses

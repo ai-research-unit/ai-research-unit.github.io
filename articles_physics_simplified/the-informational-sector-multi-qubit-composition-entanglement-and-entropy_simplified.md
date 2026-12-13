@@ -35,7 +35,7 @@ Material-times-material is minus informational-times-informational, and the two 
 
 ### 5. Four of eight candidates are states
 
-Positivity of $\tilde\Pi_\epsilon=\tfrac14(e_t\otimes e_t+\sum_\imath\epsilon_\imath\vec e_\imath\otimes\vec e_\imath)$ requires $\epsilon_1\epsilon_2\epsilon_3=+1$ — the four characters of the Klein four-group. Those four are idempotent, orthogonal, of unit trace and complete: the Bell basis. The other four have spectrum $(-\tfrac12,\tfrac12,\tfrac12,\tfrac12)$.
+Positivity of $\tilde\Pi_\epsilon=\tfrac14(e_t\otimes e_t+\sum_{\imath}\epsilon_{\imath}\vec e_{\imath}\otimes\vec e_{\imath})$ requires $\epsilon_1\epsilon_2\epsilon_3=+1$ — the four characters of the Klein four-group. Those four are idempotent, orthogonal, of unit trace and complete: the Bell basis. The other four have spectrum $(-\tfrac12,\tfrac12,\tfrac12,\tfrac12)$.
 
 ### 6. The bit is frozen, not lost
 

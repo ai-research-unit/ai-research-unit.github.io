@@ -299,7 +299,7 @@ Fermionic squeezing requires at least two modes. For $n$ modes the Bogoliubov gr
 | $m_{\mathrm{fop},k}$ | Majorana operators, $\{m_{\mathrm{fop},k},m_{\mathrm{fop},l}\}=2\delta_{\imath l}e_t$; for one mode the basis operators $iL_x$, $iL_y$ |
 | $O(2n)$, $\mathrm{U}(n)$, $O(2n)/\mathrm{U}(n)$ | Bogoliubov group, Fock subgroup, squeezing coset (discrete at $n=1$) |
 | $n(n-1)$, $n(n+1)$ | Squeezing-coset dimensions (fermion, boson) |
-| $\lvertu\rvert^2=(1+\exp(-\beta\omega))^{-1}$, $\lvertv\rvert^2=(\exp(\beta\omega)+1)^{-1}$ | Thermal fermionic coefficients |
+| $\lvert u\rvert^2=(1+\exp(-\beta\omega))^{-1}$, $\lvert v\rvert^2=(\exp(\beta\omega)+1)^{-1}$ | Thermal fermionic coefficients |
 | $\tilde H_\Psi=A\tilde\Pi_{\mathrm{id},-}+B\tilde\Pi_{\mathrm{id},+}$ | One-mode quadratic Hamiltonian (automatically diagonal) |
 
 ## Further Reading

@@ -256,7 +256,7 @@ $$
 \vec v_{CA}=\left(0.5,\ 0.34641,\ 0\right) ,
 $$
 
-which is the textbook value $v_{y}=v_{y}'/[\gamma_{BA}(1+\tanh\theta_{\mathrm{rap}}_{BA}\tanh\theta_{\mathrm{rap}}_{x}')]$ with $\tanh\theta_{\mathrm{rap}}_{x}'=0$, the composed Lorentz factor being $\gamma_{CA}=1/\sqrt{1-0.5^2-0.34641^2}=1.2599$. The transverse part keeps its direction and loses the factor $\gamma_{BA}$, and no transverse velocity appears in the denominator because the component of $\vec v_{CB}$ along $\vec v_{BA}$ vanishes.
+which is the textbook value $v_{y}=v_{y}'/[\gamma_{BA}(1+\tanh\theta_{\mathrm{rap},BA}\tanh\theta_{\mathrm{rap},x}')]$ with $\tanh\theta_{\mathrm{rap},x}'=0$, the composed Lorentz factor being $\gamma_{CA}=1/\sqrt{1-0.5^2-0.34641^2}=1.2599$. The transverse part keeps its direction and loses the factor $\gamma_{BA}$, and no transverse velocity appears in the denominator because the component of $\vec v_{CB}$ along $\vec v_{BA}$ vanishes.
 
 **The composite is not a boost.** $\tilde U_{CA}$ is a product of two Hermitian elements, hence Hermitian only when they commute. It is nevertheless of norm one, $\langle\tilde U_{CA}\rangle_{\natural}=1$, because the norm is multiplicative and each factor has norm one. Its polar word in the corpus's fixed order, taken from *Norm and Pairing Conventions*, §*The Word and Its Factors*, is
 
@@ -275,9 +275,9 @@ $$
 the order of the factors being immaterial. Writing each factor as $\gamma(e_t+\tanh\theta_{\mathrm{rap}} i\vec u_{\mathrm{rap}})$ with a common direction and multiplying, the scalar part gives the composition of the Lorentz factors and the vector part the composition of the velocities,
 
 $$
-\tanh\theta_{\mathrm{rap}}_{CA}=\frac{\tanh\theta_{\mathrm{rap}}_{BA}+\tanh\theta_{\mathrm{rap}}_{CB}}{1+\tanh\theta_{\mathrm{rap}}_{BA}\tanh\theta_{\mathrm{rap}}_{CB}},
+\tanh\theta_{\mathrm{rap},CA}=\frac{\tanh\theta_{\mathrm{rap},BA}+\tanh\theta_{\mathrm{rap},CB}}{1+\tanh\theta_{\mathrm{rap},BA}\tanh\theta_{\mathrm{rap},CB}},
 \qquad
-\gamma_{CA}=\gamma_{BA}\gamma_{CB}\left(1+\tanh\theta_{\mathrm{rap}}_{BA}\tanh\theta_{\mathrm{rap}}_{CB}\right),
+\gamma_{CA}=\gamma_{BA}\gamma_{CB}\left(1+\tanh\theta_{\mathrm{rap},BA}\tanh\theta_{\mathrm{rap},CB}\right),
 $$
 
 which is the source's collinear composition law, written with the frame labels rather than with the indices $1,2$ of the source.

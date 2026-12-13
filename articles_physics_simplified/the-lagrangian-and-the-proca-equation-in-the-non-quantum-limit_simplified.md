@@ -5,7 +5,7 @@
 
 **Claim.** In the Proca action the amplitude's kinetic term and the mass term carry the same derivative count and are both of order $\nu_m^{2}$ for every solution, so deleting one is not an approximation but a change of theory: in this chart no non-quantum limit exists, and the obstruction is visible in two coefficients of one display.
 
-**Symbols:** the Proca action $S=\int d^{4}\varrho\{\frac12\sum_\imath\varepsilon_\imath(\partial_\imath\varrho)^{2}-\frac12 4\pi^{2}\nu_m^{2}\varrho^{2}+\text{(the frame's terms)}\}$, with $\varrho$ the real amplitude, $\varepsilon_\imath$ the metric signs of the material sector, $\nu_m=m$ the mass wave number, $\tilde A_\Phi=\varepsilon i\varrho\tilde U$ the timelike branch's word with $\tilde U$ the frame; $\Box_\Phi$ the d'Alembertian; $\mathrm{Sc}$ the scalar part, $\tilde\nabla_\Phi$ the gradient; $\vec E,\vec B$ the chart's fields, $\mathcal H$ the energy density; $\epsilon$ and $\delta$ the small parameters of the other families; $\omega$ the temporal frequency, $\vec\nu_\Phi$ the momentum wave number.
+**Symbols:** the Proca action $S=\int d^{4}\varrho\{\frac12\sum_{\imath}\varepsilon_{\imath}(\partial_{\imath}\varrho)^{2}-\frac12 4\pi^{2}\nu_m^{2}\varrho^{2}+\text{(the frame's terms)}\}$, with $\varrho$ the real amplitude, $\varepsilon_{\imath}$ the metric signs of the material sector, $\nu_m=m$ the mass wave number, $\tilde A_\Phi=\varepsilon i\varrho\tilde U$ the timelike branch's word with $\tilde U$ the frame; $\Box_\Phi$ the d'Alembertian; $\mathrm{Sc}$ the scalar part, $\tilde\nabla_\Phi$ the gradient; $\vec E,\vec B$ the chart's fields, $\mathcal H$ the energy density; $\epsilon$ and $\delta$ the small parameters of the other families; $\omega$ the temporal frequency, $\vec\nu_\Phi$ the momentum wave number.
 
 The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
 
@@ -13,7 +13,7 @@ The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\
 
 ### 1. Three blocks, no hierarchy
 
-The amplitude's kinetic block $\frac12\sum_\imath\varepsilon_\imath(\partial_\imath\varrho)^{2}$ carries two derivatives on the amplitude and is of order $\nu_m^{2}$; the mass block $-\frac12\nu_m^{2}\varrho^{2}$ carries none and is of order $\nu_m^{2}$; the frame's terms carry two derivatives on the boost's connection and are of order $\nu_m^{2}$. All three carry $\nu_m^{2}$ and two derivatives, and that is the whole of the difficulty: there is no hierarchy among them. The frame's connection enters through the covariant derivative, so the action is the free scalar action of the amplitude plus a sigma-model term for the frame.
+The amplitude's kinetic block $\frac12\sum_{\imath}\varepsilon_{\imath}(\partial_{\imath}\varrho)^{2}$ carries two derivatives on the amplitude and is of order $\nu_m^{2}$; the mass block $-\frac12\nu_m^{2}\varrho^{2}$ carries none and is of order $\nu_m^{2}$; the frame's terms carry two derivatives on the boost's connection and are of order $\nu_m^{2}$. All three carry $\nu_m^{2}$ and two derivatives, and that is the whole of the difficulty: there is no hierarchy among them. The frame's connection enters through the covariant derivative, so the action is the free scalar action of the amplitude plus a sigma-model term for the frame.
 
 ### 2. Why the two amplitude terms are the same size
 

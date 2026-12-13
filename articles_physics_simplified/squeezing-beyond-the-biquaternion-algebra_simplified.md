@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** Squeezing inside the algebra is central — $S(\zeta)=\exp[\frac12(\bar\zeta a^{2}-\zeta a^{\dagger 2})]$ is a $*$-unitary central element acting on a module element as $S\otimes I_2$ — so it squeezes the envelope and cannot squeeze the module; contraction, deformation, enlargement and completion all take the operation outside $\mathbb{B}$. Three boundaries, each a different kind of "beyond".
 
-**Symbols:** $m$ the mass; $\omega$ the frequency; $a$, $a^{\dagger}$ the central ladder operators with $[a,a^{\dagger}]=e_t$; $\zeta=r\exp(i\theta_{\mathrm{sqz}})$ the squeeze parameter, $r$ the squeeze rapidity and $\theta_{\mathrm{sqz}}$ the squeeze angle; $\delta x^{2}$, $\delta p^{2}$ the quadrature variances; $\mathsf{M}_2$ the matrix isomorphism with $\mathsf{M}_2(i\vec e_\imath)=-i\sigma_\imath$; $E_1,E_2,E_3$ the rescaled generators; $\epsilon$ the contraction parameter; $q$ the deformation parameter; $\theta_{\mathrm{rat}}$ the rotation angle.
+**Symbols:** $m$ the mass; $\omega$ the frequency; $a$, $a^{\dagger}$ the central ladder operators with $[a,a^{\dagger}]=e_t$; $\zeta=r\exp(i\theta_{\mathrm{sqz}})$ the squeeze parameter, $r$ the squeeze rapidity and $\theta_{\mathrm{sqz}}$ the squeeze angle; $\delta x^{2}$, $\delta p^{2}$ the quadrature variances; $\mathsf{M}_2$ the matrix isomorphism with $\mathsf{M}_2(i\vec e_{\imath})=-i\sigma_{\imath}$; $E_1,E_2,E_3$ the rescaled generators; $\epsilon$ the contraction parameter; $q$ the deformation parameter; $\theta_{\mathrm{rat}}$ the rotation angle.
 
 ## The Load-Bearing Ideas
 
@@ -21,7 +21,7 @@ The central algebra gives the boxed Bogoliubov transformation $S^{*}aS=a\cosh r-
 
 ### 3. Module squeezing needs a non-central generator
 
-A module squeeze would need the generators that produce the spin structure, since $\mathsf{M}_2(i\vec e_\imath)=-i\sigma_\imath$ and $\exp(i\theta_{\mathrm{rat}}\vec e_\imath)$ acts as a spin rotation. In the matrix image a central $*$-unitary is $\exp(i\theta_{\mathrm{pha}})I_2$, which sends the column with entries $1$ and $0$ to $\exp(i\theta_{\mathrm{pha}})$ times itself, preserving the component weights, while $\exp(i\theta_{\mathrm{rat}}\sigma_1/2)$ transfers weight from the first component to the second. So the central squeeze cannot change the module orientation or the relative weights; a squeeze built on a non-central generator is spin squeezing, and it lives in the sibling spin subcategories, not here.
+A module squeeze would need the generators that produce the spin structure, since $\mathsf{M}_2(i\vec e_{\imath})=-i\sigma_{\imath}$ and $\exp(i\theta_{\mathrm{rat}}\vec e_{\imath})$ acts as a spin rotation. In the matrix image a central $*$-unitary is $\exp(i\theta_{\mathrm{pha}})I_2$, which sends the column with entries $1$ and $0$ to $\exp(i\theta_{\mathrm{pha}})$ times itself, preserving the component weights, while $\exp(i\theta_{\mathrm{rat}}\sigma_1/2)$ transfers weight from the first component to the second. So the central squeeze cannot change the module orientation or the relative weights; a squeeze built on a non-central generator is spin squeezing, and it lives in the sibling spin subcategories, not here.
 
 ### 4. Contraction degenerates the norm along with the algebra
 

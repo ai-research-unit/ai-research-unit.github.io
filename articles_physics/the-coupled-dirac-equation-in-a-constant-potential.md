@@ -227,7 +227,7 @@ What is not checked is anything beyond the constant background. The Coulomb prob
 ## Summary
 
 The coupled biquaternion Dirac equation is solved in closed form by a constant potential, and the reason is that a
-constant potential is a pure gradient. With $\Gamma=-\sum_\imath A_\imath R_\imath$ one has
+constant potential is a pure gradient. With $\Gamma=-\sum_{\imath} A_{\imath} R_{\imath}$ one has
 $\tilde A_\Phi=-\tilde\nabla_\Phi\Gamma$, so
 
 $$
@@ -274,7 +274,7 @@ shift read as a charge. The charges are formal, and the article claims no more.
 | $\nu_m$ | Mass wave number, the radius of the mass shell |
 | $\kappa_t,\vec\kappa$ | Kinetic components: $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\kappa_te_t+\vec\kappa$ |
 | $\pi_t,\vec\pi$ | Canonical components: $\tilde\Upsilon_\Phi=i\pi_te_t+\vec\pi$ |
-| $\Gamma$ | The phase function, $\Gamma=-\sum_\imath A_\imath R_\imath$ for constant $\tilde A_\Phi$ |
+| $\Gamma$ | The phase function, $\Gamma=-\sum_{\imath} A_{\imath} R_{\imath}$ for constant $\tilde A_\Phi$ |
 | $E=\int\mathrm{d}^3r\,\mathrm{Re}\,\mathrm{Sc}[\tilde\Xi^{*}\frac{i}{2\pi}\partial_{r'_t}\tilde\Xi]$ | Conserved energy, formal; $\rho\pi_t$ on a plane wave |
 | $\vec P=\int\mathrm{d}^3r\,\mathrm{Re}\,\mathrm{Sc}[\tilde\Xi^{*}(-\frac{i}{2\pi})\vec\nabla_\Phi\tilde\Xi]$ | Conserved momentum, formal |
 | $\vec J$ | Conserved angular momentum, orbital part on $\nabla_{\mathrm{gco}}$ plus the spin $\vec S$ |

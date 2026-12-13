@@ -5,7 +5,7 @@
 
 **Claim.** On the framework's state space the von Neumann entropy is a function of the biquaternion norm alone, $S(\tilde Ϛ_\Psi)=H(\langle\tilde Ϛ_\Psi\rangle_{\natural})$ with $H(N)=h(\frac{1+\sqrt{1-4N}}{2})$ and $h(p)=-p\log p-(1-p)\log(1-p)$; equivalently it is a function of the single scalar by which the state fails to be idempotent.
 
-**Symbols:** $\tilde Ϛ_\Psi=\frac12(e_t+i\vec s_\Psi)$ the state with Bloch vector $\vec s_\Psi=r_1\vec e_x+r_2\vec e_y+r_3\vec e_z$, real $r_\imath$; $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_\imath Q_\imath^{2}$ the biquaternion norm; $N=\langle\tilde Ϛ_\Psi\rangle_{\natural}$; $P$ the purity; $\eta_\pm=\frac12(1\pm\lvert\vec s_\Psi\rvert)$ the spectrum; $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\frac12(e_t\pm i\vec u)$ the idempotents; $M(\cdot)$ the matrix image; $\rho_{\mathrm{B}}$ the Bloch radius; $\tilde U$ a $*$-unitary rotor.
+**Symbols:** $\tilde Ϛ_\Psi=\frac12(e_t+i\vec s_\Psi)$ the state with Bloch vector $\vec s_\Psi=r_1\vec e_x+r_2\vec e_y+r_3\vec e_z$, real $r_{\imath}$; $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath} Q_{\imath}^{2}$ the biquaternion norm; $N=\langle\tilde Ϛ_\Psi\rangle_{\natural}$; $P$ the purity; $\eta_\pm=\frac12(1\pm\lvert\vec s_\Psi\rvert)$ the spectrum; $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\frac12(e_t\pm i\vec u)$ the idempotents; $M(\cdot)$ the matrix image; $\rho_{\mathrm{B}}$ the Bloch radius; $\tilde U$ a $*$-unitary rotor.
 
 ## The Load-Bearing Ideas
 

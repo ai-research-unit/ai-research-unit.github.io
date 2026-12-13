@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;\mathcal L\xrightarrow[\varepsilon_{\mathrm{cls}}\to0]{}\mathcal L_{\text{cl}}\xrightarrow[v\to0]{}
 \psi^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\psi-\tfrac14G^2+\frac{c_F}{2m}\psi^\dagger\vec\sigma\cdot g_s\vec B\psi;
-\qquad \frac{dQ^a}{d\tau}=-g_sf^{ab}u^\mu A^b_\mu Q^\;}
+\qquad \frac{dQ^a}{d\tau}=-g_sf^{ab}u^\mu A^b_\mu Q\;}
 $$
 
 ## The Corner in Brief

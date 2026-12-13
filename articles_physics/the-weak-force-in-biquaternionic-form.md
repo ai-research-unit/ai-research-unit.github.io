@@ -227,9 +227,9 @@ with $E_{\mathrm{beam}}$ the **laboratory** beam energy and not the centre-of-ma
 | The vector vertex as a basis operator | **Supplied.** $\Gamma_{\imath}$, the corpus's frame basis operator |
 | The axial vertex as a basis operator | **Supplied.** $\Gamma_{\imath}\xi$, a basis operator with a non-nilpotent multiplier |
 | The chiral vertex as a single basis operator | **Supplied.** The multiplier table, verified exactly |
-| Nilpotency of the chiral vertex | **Supplied.** $(g_V^2-g_A^2)\Gamma_{\imath}^2$, zero at $\lvertg_A\rvert=\lvertg_V\rvert$ only |
+| Nilpotency of the chiral vertex | **Supplied.** $(g_V^2-g_A^2)\Gamma_{\imath}^2$, zero at $\lvert g_A\rvert=\lvert g_V\rvert$ only |
 | The idempotent pair as the right multipliers | **Supplied.** $\vec\Pi_{\mathrm{nil},+}$ for $L$, $\vec\Pi_{\mathrm{nil},-}$ for $R$ |
-| Maximal parity violation | **Supplied.** The null condition is $\lvertg_A\rvert=\lvertg_V\rvert$ |
+| Maximal parity violation | **Supplied.** The null condition is $\lvert g_A\rvert=\lvert g_V\rvert$ |
 | The contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | **Transcribed.** Standard input |
 | The muon lifetime and the pion ratio | **Transcribed and recomputed.** $1.6186\times10^{37}$ and $1.2833\times10^{-4}$ |
 | The coupling $g$ and the W mass | **Imported.** The framework has no scale |

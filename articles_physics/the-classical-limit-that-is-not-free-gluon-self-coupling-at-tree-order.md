@@ -88,7 +88,7 @@ do not: the sum of two solutions fails the equation by a term proportional to $g
 first order in the coupling, so it is not a small correction to a linear law; it is the absence of the law.
 
 **Gauss's law and the constraint.** The time component of the equation is a constraint,
-$D_\imath G^{\imath0}_a=g_s\left(i\bar q\,\vec e_{0}\,T_a\,q\,\vec e_{\mathrm{spt}(0)}\right)$, and it is first class: its bracket with itself closes on the
+$D_{\imath} G^{\imath0}_a=g_s\left(i\bar q\,\vec e_{0}\,T_a\,q\,\vec e_{\mathrm{spt}(0)}\right)$, and it is first class: its bracket with itself closes on the
 structure constants. That closure is the classical statement of the non-abelianity, and it survives the corner. In
 the abelian case the same bracket closes on zero and the constraint is a single abelian statement.
 
@@ -111,7 +111,7 @@ exists because a cancellation makes the nonlinear terms vanish or become total d
 the corner's equation with the corner's coupling.
 
 **The energy of a static field, and the sign of the interaction.** For a static configuration the energy is
-$\int\mathrm d^3x\,\tfrac12(E^a_\imath)^2$ plus the magnetic part, and the cross terms between two separated colour
+$\int\mathrm d^3x\,\tfrac12(E^a_{\imath})^2$ plus the magnetic part, and the cross terms between two separated colour
 sources are not the abelian ones: the adjoint charges contract with $f^{abc}$ as well as with $\delta^{ab}$, so the
 interaction of two colour sources depends on their colour orientations and not only on their magnitudes. The corner
 prints this as a matrix of interactions rather than a product of charges.

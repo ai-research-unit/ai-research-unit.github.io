@@ -3,16 +3,16 @@
 ----> <a href="../articles_physics/the-lagrangian-and-the-weak-force.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The four-fermion contact is not a model but what the charged-current action becomes when the $W$ is solved for: the Gaussian elimination is exact, and only the momentum expansion is an approximation, giving $S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\sum_\imath J_{+,\imath}J_{-,\imath}$ with $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}$.
+**Claim.** The four-fermion contact is not a model but what the charged-current action becomes when the $W$ is solved for: the Gaussian elimination is exact, and only the momentum expansion is an approximation, giving $S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\sum_{\imath} J_{+,\imath}J_{-,\imath}$ with $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}$.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Symbols:** $W_{\pm,\imath}$ the complex massive vector fields with mass $M_W=2.6265\times10^{-18}$, $W_{+,\imath\jmath}=\partial_\imath W_{+,\jmath}-\partial_\jmath W_{+,\imath}$ its curvature, $J_{+,\imath}=\bar{\tilde{\Xi}}_{\mathrm{u}}\,\mathbf{g}_\imath(1-\mathsf{V}_{\mathrm{vol}})\tilde{\Xi}_{\mathrm{d}}$ the charged current with $\mathrm{u}$ and $\mathrm{d}$ the upper and lower members of a doublet and $J_{-,\imath}=J_{+,\imath}^{\dagger}$, $g$ the coupling, and $G_F=1.0920\times10^{34}$ the Fermi constant.
+**Symbols:** $W_{\pm,\imath}$ the complex massive vector fields with mass $M_W=2.6265\times10^{-18}$, $W_{+,\imath\jmath}=\partial_{\imath} W_{+,\jmath}-\partial_{\jmath} W_{+,\imath}$ its curvature, $J_{+,\imath}=\bar{\tilde{\Xi}}_{\mathrm{u}}\,\mathbf{g}_{\imath}(1-\mathsf{V}_{\mathrm{vol}})\tilde{\Xi}_{\mathrm{d}}$ the charged current with $\mathrm{u}$ and $\mathrm{d}$ the upper and lower members of a doublet and $J_{-,\imath}=J_{+,\imath}^{\dagger}$, $g$ the coupling, and $G_F=1.0920\times10^{34}$ the Fermi constant.
 
 The action is
 
 $$
-S=\int d^4r\Bigl[-\tfrac12\sum_{\imath,\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2\sum_\imath W_{+,\imath}W_{-,\imath}-\frac{g}{2\sqrt2}\sum_\imath(W_{+,\imath}J_{+,\imath}+W_{-,\imath}J_{-,\imath})\Bigr],
+S=\int d^4r\Bigl[-\tfrac12\sum_{\imath,\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2\sum_{\imath} W_{+,\imath}W_{-,\imath}-\frac{g}{2\sqrt2}\sum_{\imath}(W_{+,\imath}J_{+,\imath}+W_{-,\imath}J_{-,\imath})\Bigr],
 $$
 
 whose stationarity conditions are the $W$'s own equations and whose third term is the vertex.
@@ -25,7 +25,7 @@ Standing: the current, its $V-A$ form and every rate are standard; the corpus co
 
 In the unitary fixing condition the $W$'s equation is algebraic in momentum space, $(-k^2+M_W^2)W_{+,\imath}(k)=\frac{g}{2\sqrt2}J_{+,\imath}(k)$ — with $k$ the momentum — so $W_{+,\imath}(k)=\frac{g}{2\sqrt2}J_{+,\imath}(k)/(M_W^2-k^2)$.
 
-Substituting back gives the non-local effective action $S_{\mathrm{eff}}=-\frac{g^2}{8}\int d^4r\,d^4r'\sum_\imath J_{+,\imath}(r)G(r-r')J_{-,\imath}(r')$ with $G(k)=1/(M_W^2-k^2)$: the Gaussian integration is exact, and no approximation has entered.
+Substituting back gives the non-local effective action $S_{\mathrm{eff}}=-\frac{g^2}{8}\int d^4r\,d^4r'\sum_{\imath} J_{+,\imath}(r)G(r-r')J_{-,\imath}(r')$ with $G(k)=1/(M_W^2-k^2)$: the Gaussian integration is exact, and no approximation has entered.
 
 The approximation is the momentum expansion. For $|k^2|\ll M_W^2$, $G(k)=M_W^{-2}(1+k^2/M_W^2+\cdots)$, and the leading term gives the contact with a correction $O(\partial^2/M_W^2)$ suppressed by $k^2/M_W^2$. At a momentum transfer of $3.2644\times10^{-21}$ that ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay — which is why the $W$ is never seen as a propagating degree of freedom there.
 
@@ -49,7 +49,7 @@ What the structure predicts: $\Gamma(\pi\to e\xi_{\mathrm{neu}})/\Gamma(\pi\to\m
 
 ### 4. The charged current is the ladder current, and the weak isospin current is not conserved by the vacuum
 
-Before breaking, the fermion sector is invariant under global $\mathrm{SU}(2)_L$ with Noether currents $J_{a,\imath}=\bar{\tilde{\Xi}}\mathbf{g}_\imath\tau_a\tilde{\Xi}$; the ladder combinations $J_{\pm,\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ are the charged currents, and the $W$'s interaction term is what making the symmetry local does to them.
+Before breaking, the fermion sector is invariant under global $\mathrm{SU}(2)_L$ with Noether currents $J_{a,\imath}=\bar{\tilde{\Xi}}\mathbf{g}_{\imath}\tau_a\tilde{\Xi}$; the ladder combinations $J_{\pm,\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ are the charged currents, and the $W$'s interaction term is what making the symmetry local does to them.
 
 The charged current is conserved in the massless limit and fails to be conserved when the fermions have mass, because a mass term couples the two values and the current is one of them; the divergence is proportional to the mass. The axial current's divergence contains the triangle anomaly, which cancels between the doublet's members in the Standard Model. Translation invariance gives $T_{\imath\jmath}$ with fermion and $W$ contributions, nonzero trace because of the mass. And no conserved charge survives the breaking except the electric charge: the weak isospin current is not conserved by the vacuum, which is the same statement as the $W$'s mass.
 

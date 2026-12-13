@@ -98,7 +98,7 @@ $$
 
 *The rapidity $\theta_{\mathrm{rap},1}$.* Since $\tanh\theta_{\mathrm{rap}}=v$, the change of rapidity under $v\mapsto v+(\vec a\cdot\vec u_{\mathrm{rap}})dr'_t$ is
 $$
-d\theta_{\mathrm{rap}}=\frac{dv}{1-v^{2}}=\gamma^{2}(\vec a\cdot\vec u_{\mathrm{rap}})\,dr'_t+O(dr'_t^{2}),
+d\theta_{\mathrm{rap}}=\frac{dv}{1-v^{2}}=\gamma^{2}(\vec a\cdot\vec u_{\mathrm{rap}})\,dr'_t+O({dr'_t}^{2}),
 \qquad\text{so}\qquad \theta_{\mathrm{rap},1}=\theta_{\mathrm{rap}}+d\theta_{\mathrm{rap}},\quad \theta_{\mathrm{rap},2}=\theta_{\mathrm{rap}} .
 \tag{9}
 $$

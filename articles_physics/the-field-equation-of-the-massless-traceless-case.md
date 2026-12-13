@@ -79,7 +79,7 @@ D_{\mu}F^{\mu\nu}=g_{4}J^{\nu},
 J^{\nu}=J^{\nu}_{\text{fermion}}+J^{\nu}_{\text{scalar}},
 $$
 
-with the fermion current $\bar\xiiL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{a}\xi$ and the scalar current
+with the fermion current $\bar\xi iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{a}\xi$ and the scalar current
 $i[\Xi,D^{\nu}\Xi]$ in the adjoint. This is the parent's equation character for character. Two things are worth
 saying and neither is a change:
 

@@ -235,7 +235,7 @@ and the fermion obeys the Dirac equation, now for the operator field. The Hamilt
 same density, normal-ordered, and it generates the promoted time evolution:
 
 $$
-H=\int\mathrm d^{3}r\;\bigl(\Pi_\mu\partial_0A_\mu+\pi_\tilde{Ξ}_{\mathrm{sp}}\partial_0\tilde{Ξ}_{\mathrm{sp}}-\mathcal L\bigr)_{\text{normal-ordered}} .
+H=\int\mathrm d^{3}r\;\bigl(\Pi_\mu\partial_0A_\mu+\pi_{\tilde{Ξ}_{\mathrm{sp}}}\partial_0\tilde{Ξ}_{\mathrm{sp}}-\mathcal L\bigr)_{\text{normal-ordered}} .
 $$
 
 **The normal ordering.** It moves the annihilation operators to the right and sets the vacuum energy to zero. It is

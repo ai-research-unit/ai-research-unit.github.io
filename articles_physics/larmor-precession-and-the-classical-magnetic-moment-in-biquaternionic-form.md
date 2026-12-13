@@ -352,7 +352,7 @@ $$
 
 **One formula, both values, and no dynamics in either.** The factor two is not a coincidence of a particular charge distribution; it is the ratio of two weights, and the weights are fixed by the double cover.
 
-**The half shows up twice, and the two appearances are the same half.** The generator acting on the two-dimensional module is the half-unit $g_{\imath}=-\tfrac12\vec e_{\imath}$, with $[g_i,g_j]=-\varepsilon_{\imath\jmath\ell}g_{\imath}$, so a rotation through $\theta$ is $\exp(-\theta\sum_\imath\vec u_\imath g_\imath)$: the coefficient of the generator is $\theta/2$ while the rotation angle is $\theta$. The observable intrinsic angular momentum is that generator multiplied by the sector-exchanging $i$,
+**The half shows up twice, and the two appearances are the same half.** The generator acting on the two-dimensional module is the half-unit $g_{\imath}=-\tfrac12\vec e_{\imath}$, with $[g_i,g_j]=-\varepsilon_{\imath\jmath\ell}g_{\imath}$, so a rotation through $\theta$ is $\exp(-\theta\sum_{\imath}\vec u_{\imath} g_{\imath})$: the coefficient of the generator is $\theta/2$ while the rotation angle is $\theta$. The observable intrinsic angular momentum is that generator multiplied by the sector-exchanging $i$,
 
 $$
 \tilde S_{\Psi,k}=-\,i\frac{1}{2\pi}g_{\imath}=\frac{1}{4\pi}i\vec e_{\imath},

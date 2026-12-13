@@ -41,7 +41,7 @@ The number $y$ multiplies that contraction and carries nothing else. It cannot c
 | --- | --- | --- |
 | $y$ as written | $2$ | — |
 | rephasing $\xi$ and $\bar\xi$ | $-1$ | one relative phase between the two halves |
-| physical | $\mathbf 1$ | the modulus, $\lverty\rvert$ |
+| physical | $\mathbf 1$ | the modulus, $\lvert y\rvert$ |
 
 The count is $2-1=1$, and the removed phase is not approximate: a common rotation of $\xi$ and the opposite rotation of $\bar\xi$ moves $y\to e^{i\xi}y$, which no vertex can see because no vertex compares the two halves' phases.
 
@@ -66,8 +66,8 @@ The third is that the four Dirac masses of one generation are two numbers from o
 
 | field | line | mass |
 | --- | --- | --- |
-| the lepton | $t$ | $3v\,\lverty\rvert$ |
-| the three quarks | $x,y,z$ | $v\,\lverty\rvert$ |
+| the lepton | $t$ | $3v\,\lvert y\rvert$ |
+| the three quarks | $x,y,z$ | $v\,\lvert y\rvert$ |
 
 Four Dirac fermions, two distinct values, one parameter, and a ratio of three fixed by the diagonal.
 
@@ -135,7 +135,7 @@ No loop and no running. The masses above are tree-level and defined at the scale
 | removed by rephasing | $1$ | $1$ |
 | physical parameters | $2-1$ | $1$ |
 | the operator's invariance | $\bar{\mathbf4}\otimes\mathbf4\supset\mathbf1$ | $\mathbf{15}\oplus\mathbf1$ |
-| lepton-line mass | $3v\,\lverty\rvert$ | $3\times$ the spatial case |
+| lepton-line mass | $3v\,\lvert y\rvert$ | $3\times$ the spatial case |
 | spatial degeneracy | three lines, one entry | exact |
 | distinct masses per generation | one lepton, three quarks | $2$ values from $1$ number |
 | the mixing matrix | there is none | absent |
@@ -165,7 +165,7 @@ No see-saw in this sector. The matrix's operator gives a Dirac mass only. With t
 | $\Delta_R$ | the stage doublet $(\mathbf4,\mathbf1,\mathbf2)$; its vacuum supplies the $\nu_R$ Majorana mass |
 | $D=\operatorname{diag}(-3,1,1,1)$ | the diagonal the scalar takes |
 | $v$ | its scale, $v^{2}=-\mu^{2}/2\lambda$ |
-| $\lverty\rvert$ | the one physical parameter after rephasing |
+| $\lvert y\rvert$ | the one physical parameter after rephasing |
 
 ## Further Reading
 

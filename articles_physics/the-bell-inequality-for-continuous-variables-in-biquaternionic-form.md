@@ -280,7 +280,7 @@ The quadrature sign was the trap within the trap. The exponent is $\mathrm{Re}(\
 | $D(\alpha)=\exp(\alpha a_{\mathrm{fop}}^{\dagger}-\bar\alpha a_{\mathrm{fop}})$ | Displacement operator |
 | $\mathsf{P}(\alpha)=D(\alpha)(-1)^{\vec u}D(\alpha)^\dagger$ | Displaced parity, spectrum $\{\pm1\}$, $\mathsf{P}(\alpha)^2=1$ |
 | $\langle\mathsf{P}(\alpha)\rangle=\pi W_1(\alpha)$ | Parity expectation from the Wigner function ($x$–$p$ normalisation, $\int W_1 d^2\alpha=\tfrac12$) |
-| $\lvertr\rangle=\mathrm{sech}\,r\sum_n(\tanh r)^n\rvertn\rangle_1\lvertn\rangle_2$ | Two-mode squeezed vacuum |
+| $\lvert r\rangle=\mathrm{sech}\,r\sum_n(\tanh r)^n\rvert n\rangle_1\lvert n\rangle_2$ | Two-mode squeezed vacuum |
 | $\bar n=\sinh^2 r$, $p_n=\mathrm{sech}^2r\,\tanh^{2n}r$ | Mean occupation and thermal marginal |
 | $\mathrm{Var}(x_1-x_2)=\mathrm{Var}(p_1+p_2)=\exp(-2r)$ | Squeezed (quiet) EPR combinations |
 | $E(\alpha,\beta)=\exp(-2\cosh2r(\lvert\alpha\rvert^2+\lvert\beta\rvert^2)+4\sinh2r\,\mathrm{Re}(\alpha\beta))$ | Parity correlator of the TMSV |

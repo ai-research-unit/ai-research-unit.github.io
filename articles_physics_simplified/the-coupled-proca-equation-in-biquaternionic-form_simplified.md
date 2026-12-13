@@ -5,7 +5,7 @@
 
 **Claim.** Coupling the Proca field to a connection forces the carrier from the real material sector to the whole algebra, because the sector is not closed under multiplication ($\vec e_x\vec e_x=-e_t$); on that complex carrier the mass term stays invariant, the field strength acquires a bilinear extra term the free curl does not have, the Lorenz condition survives in covariant form as an identity with a source — the curvature term of the covariant d'Alembertian is a pure vector, but it multiplies the pure-vector field strength into a scalar — a constant scalar potential shifts the energy exactly, and the phase symmetry the free field lacks supplies the charge current the inhomogeneous Maxwell equation needs.
 
-**Symbols:** $\tilde A\in\mathbb{B}$ the complex potential (eight real numbers), $\tilde A_\Phi\in\mathbb{B}_\Phi$ the connection; $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ the covariant derivative; $\natural$ the quaternion conjugate, $*$ coefficient conjugation, $\mathrm{Sc}$ the scalar part, $\mathrm{Vect}$ the pure-vector part ($\mathbb{B}_V$); $\tilde F$ the field strength, $\tilde F_\Phi$ the connection's curvature; $\tilde C=2\pi iϙ\tilde A_\Phi$ the coupling element of a constant background; $\tilde\Upsilon_\Phi$ the wavevector biquaternion; $\nu_m=m$ the mass wave number; $ϙ$ the charge; $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ the central phase; $j_\imath$ the charge current.
+**Symbols:** $\tilde A\in\mathbb{B}$ the complex potential (eight real numbers), $\tilde A_\Phi\in\mathbb{B}_\Phi$ the connection; $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ the covariant derivative; $\natural$ the quaternion conjugate, $*$ coefficient conjugation, $\mathrm{Sc}$ the scalar part, $\mathrm{Vect}$ the pure-vector part ($\mathbb{B}_V$); $\tilde F$ the field strength, $\tilde F_\Phi$ the connection's curvature; $\tilde C=2\pi iϙ\tilde A_\Phi$ the coupling element of a constant background; $\tilde\Upsilon_\Phi$ the wavevector biquaternion; $\nu_m=m$ the mass wave number; $ϙ$ the charge; $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ the central phase; $j_{\imath}$ the charge current.
 
 ## The Load-Bearing Ideas
 
@@ -21,7 +21,7 @@ $$
 \tilde F=\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A\bigr)+2\pi i\,ϙ\,\mathrm{Vect}\bigl(\tilde A_\Phi^{\natural}\tilde A\bigr).
 $$
 
-The second term is bilinear in the two potentials and runs from $0.7$ to $12$ over a hundred random draws, so it is not a correction. It is the algebra's form of what a non-abelian field strength carries, produced by the non-commutativity of the units: $[D_\imath,D_\jmath]=2\pi iϙF_{\Phi,\imath\jmath}$. In the Dirac equation the field strength is not in the equation at all and the coupling enters once; that contrast is the band's structural centre.
+The second term is bilinear in the two potentials and runs from $0.7$ to $12$ over a hundred random draws, so it is not a correction. It is the algebra's form of what a non-abelian field strength carries, produced by the non-commutativity of the units: $[D_{\imath},D_{\jmath}]=2\pi iϙF_{\Phi,\imath\jmath}$. In the Dirac equation the field strength is not in the equation at all and the coupling enters once; that contrast is the band's structural centre.
 
 ### 3. Covariance is exact, massive as well as massless
 
@@ -29,7 +29,7 @@ Under $\tilde A\mapsto\digamma_{\mathrm{cph}}\tilde A$, $\tilde A_\Phi\mapsto\ti
 
 ### 4. The constraint survives with a source, and the ordinary divergence does not
 
-The covariant d'Alembertian splits as $\sum_\imath\tilde\nabla_{\mathrm{gco},\Phi,\imath}^2+2\pi iϙ\tilde F_\Phi$: a central scalar part plus a pure vector. The scalar part of the *operator* is free of the curvature — but the operator's vector part multiplies the field strength, which is itself a pure vector, and the scalar part of a product of two pure vectors is $-\vec u\cdot\vec v$. So the trace of the equation is an identity with a source,
+The covariant d'Alembertian splits as $\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^2+2\pi iϙ\tilde F_\Phi$: a central scalar part plus a pure vector. The scalar part of the *operator* is free of the curvature — but the operator's vector part multiplies the field strength, which is itself a pure vector, and the scalar part of a product of two pure vectors is $-\vec u\cdot\vec v$. So the trace of the equation is an identity with a source,
 
 $$
 \mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=\frac{2\pi iϙ}{4\pi^{2}\nu_m^{2}}\,\mathrm{Sc}\bigl(\tilde F_\Phi\tilde F\bigr),
@@ -39,7 +39,7 @@ the background curvature contracted with the field strength over the mass square
 
 ### 5. A constant scalar potential is an exact shift, and the current exists
 
-For $\tilde C$ central and real, the symbol gains a term in the temporal slot only, and the roots move by one amount, $f_{\mathrm{frq}}=\pm\sqrt{\vec\nu_\Phi^2+\nu_m^2}-ϙ a'_t$, that is $E\mapsto E-ϙ a'_t$ in the frequency, with the particle and the antiparticle moving oppositely. The shift is exact because zero curvature means pure representative. A magnetic constant potential is a pure vector, does not commute, and changes the basis rather than the spectrum. The phase is now a symmetry, so the Noether current $j_\imath=\mathrm{Sc}(\tilde A^{*}i\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde A)$ exists, is invariant and is conserved — the source the free article's §*No Second Current* says the free equation does not have. It is not $i\tilde A\tilde A^{*}$: that bilinear carries no derivative, so its divergence cannot be the equation's.
+For $\tilde C$ central and real, the symbol gains a term in the temporal slot only, and the roots move by one amount, $f_{\mathrm{frq}}=\pm\sqrt{\vec\nu_\Phi^2+\nu_m^2}-ϙ a'_t$, that is $E\mapsto E-ϙ a'_t$ in the frequency, with the particle and the antiparticle moving oppositely. The shift is exact because zero curvature means pure representative. A magnetic constant potential is a pure vector, does not commute, and changes the basis rather than the spectrum. The phase is now a symmetry, so the Noether current $j_{\imath}=\mathrm{Sc}(\tilde A^{*}i\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde A)$ exists, is invariant and is conserved — the source the free article's §*No Second Current* says the free equation does not have. It is not $i\tilde A\tilde A^{*}$: that bilinear carries no derivative, so its divergence cannot be the equation's.
 
 ## Five-Sentence Summary
 

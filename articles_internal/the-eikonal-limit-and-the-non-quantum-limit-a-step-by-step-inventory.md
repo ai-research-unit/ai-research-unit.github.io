@@ -942,7 +942,7 @@ $$
 The squared equation says that the norm of the symbol $i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)1$ equals $\nu_{m}^{2}$. That symbol is a wave number: the $1$ is the conversion of §1.6 applied to momenta, and it is what lets a momentum be compared with $\nu_{m}$ at all. Multiplication by the central $i$ flips the sign of the norm, since every squared coefficient changes sign, so
 
 $$
-\left\langlei\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)\right\rangle_{\natural}
+\left\langle i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)\right\rangle_{\natural}
 =\frac{1}{h^{2}}\left[\Pi_{t}^{2}-\left\lvert\vec\pi\right\rvert^{2}\right]=\nu_{m}^{2}.
 $$
 

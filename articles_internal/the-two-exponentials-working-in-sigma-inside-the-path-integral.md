@@ -166,9 +166,9 @@ never terminates. Measured at $\epsilon=0.3$: amplitudes $0.0466$, $0.3071$, $0.
 
 ## 8. Where the Log Chart Is the Right Chart
 
-**The saddle point of a product.** Whenever the answer is a product of many factors, the log turns the product into a sum and the saddle point into an additive condition. The corpus's own [fluid criterion article](../articles_physics/criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html) already works this way: its kinetic term is the logarithmic derivative $\mathcal A_\imath=\tilde\Xi^{-1}\partial_\imath\tilde\Xi$, and its four algebraic parts are the density's logarithm, the phase's gradient, the boost's connection and the rotor's.
+**The saddle point of a product.** Whenever the answer is a product of many factors, the log turns the product into a sum and the saddle point into an additive condition. The corpus's own [fluid criterion article](../articles_physics/criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html) already works this way: its kinetic term is the logarithmic derivative $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$, and its four algebraic parts are the density's logarithm, the phase's gradient, the boost's connection and the rotor's.
 
-**The gauge sector, where it is forced.** A connection is a logarithmic derivative by definition: for a pure gauge field $A_\mu=\frac{1}{ig}\partial_\mu\ln U$, and on the lattice $\mathcal A_\imath=\ln\tilde U_\imath/(ia\kappa)$. There is no formulation of a gauge theory without a logarithm somewhere, and the log chart is where the logarithm is the variable rather than a derived object.
+**The gauge sector, where it is forced.** A connection is a logarithmic derivative by definition: for a pure gauge field $A_\mu=\frac{1}{ig}\partial_\mu\ln U$, and on the lattice $\mathcal A_{\imath}=\ln\tilde U_{\imath}/(ia\kappa)$. There is no formulation of a gauge theory without a logarithm somewhere, and the log chart is where the logarithm is the variable rather than a derived object.
 
 **Strong coupling, where the group variable is the good one.** The lattice measure is the Haar measure, which is what the Jacobian computes. So the log chart and the lattice chart are the same chart seen from two sides: on the group the measure is flat (invariant) and the action is non-polynomial; on the algebra the action is polynomial and the measure is not flat. **A calculation should live where the harder object is flatter** — and which one is flatter is decided by the coupling, not by taste.
 
@@ -230,7 +230,7 @@ The expression $Z=\int\mathcal{D}\tilde\Xi\,e^{iS[\tilde\Xi]}$ with $\tilde\Xi=e
 | $Z$, $Z[J]$ | the path integral at zero and at a fixed source |
 | $\Gamma$ | the effective action |
 | $\mathcal{D}\tilde\Xi$ | the measure |
-| $\Theta_\imath$ | the logarithmic derivative $\tilde\Xi^{-1}\partial_\imath\tilde\Xi$ |
+| $\Theta_{\imath}$ | the logarithmic derivative $\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$ |
 
 ## Further Reading
 
@@ -238,7 +238,7 @@ The expression $Z=\int\mathcal{D}\tilde\Xi\,e^{iS[\tilde\Xi]}$ with $\tilde\Xi=e
 
 **The promotion.** [The Lagrangian and the Second Quantisation](../articles_physics/the-lagrangian-and-the-second-quantisation.html) states the four steps and the field-redefinition invariance of the Peierls bracket. [The Promotion of the Free Fields](../articles_physics/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html) states what each quantisation costs. [Fock Space and Creation/Annihilation Operators](../articles_physics/fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html) states the ladder. [The Quantisation Hub](../articles_physics/the-quantisation-hub-the-sixteen-articles-that-import-the-promotion.html) indexes the sixteen and says none of them derives the promotion.
 
-**The logarithmic derivative.** [The Fluid Criterion](../articles_physics/criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html) builds its kinetic term from $\mathcal A_\imath=\tilde\Xi^{-1}\partial_\imath\tilde\Xi$. [Lattice Connection Theory](../articles_physics/lattice-connection-theory-and-the-biquaternion-path-integral.html) writes the link variable as the exponential and the connection as its logarithm.
+**The logarithmic derivative.** [The Fluid Criterion](../articles_physics/criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html) builds its kinetic term from $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$. [Lattice Connection Theory](../articles_physics/lattice-connection-theory-and-the-biquaternion-path-integral.html) writes the link variable as the exponential and the connection as its logarithm.
 
 **The earlier note in this series.** [The Action, the Field Equations, and the Admissibility of the Log Variable](the-action-the-field-equations-and-the-admissibility-of-the-log-variable.html) treats the same substitution at the level of the field equation rather than the integral.
 

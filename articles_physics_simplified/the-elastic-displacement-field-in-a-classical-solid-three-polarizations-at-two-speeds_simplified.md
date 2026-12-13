@@ -5,13 +5,13 @@
 
 **Claim.** The elastic displacement is a spin-one vector whose gradient splits as $3\otimes3=1\oplus3\oplus5$ — dilatation, local rotation, shear — but the energy prices only the spin-zero dilatation and the spin-two shear, so the local rotation is free and the field carries three polarisations at exactly two speeds.
 
-**Symbols:** $\vec u(\vec r,t)=\sum_\imath u_\imath\vec e_\imath$ the displacement, a pure real quaternion; $\theta=\sum_\imath\partial_\imath u_\imath$ the dilatation; $\Omega_{\imath\jmath}=\frac12(\partial_\imath u_\jmath-\partial_\jmath u_\imath)$ the local rotation; $\Sigma_{\imath\jmath}=\frac12(\partial_\imath u_\jmath+\partial_\jmath u_\imath)-\frac13\theta\delta_{\imath\jmath}$ the shear; $\rho$ density; $\lambda,\mu$ Lamé parameters, $K=\lambda+\frac23\mu$ the bulk modulus; $\mathcal E$ energy density, $\sigma_{\imath\jmath}$ stress; $c_L,c_T$ longitudinal and transverse speeds; $\omega$ frequency, $\vec k$ angular wavevector, $\vec\nu=\vec k/2\pi$ wave number vector; $\vec\epsilon$ polarisation amplitude; $\nu$ Poisson ratio; $D=\sum_\imath\vec e_\imath\partial_\imath$ the vector derivative.
+**Symbols:** $\vec u(\vec r,t)=\sum_{\imath} u_{\imath}\vec e_{\imath}$ the displacement, a pure real quaternion; $\theta=\sum_{\imath}\partial_{\imath} u_{\imath}$ the dilatation; $\Omega_{\imath\jmath}=\frac12(\partial_{\imath} u_{\jmath}-\partial_{\jmath} u_{\imath})$ the local rotation; $\Sigma_{\imath\jmath}=\frac12(\partial_{\imath} u_{\jmath}+\partial_{\jmath} u_{\imath})-\frac13\theta\delta_{\imath\jmath}$ the shear; $\rho$ density; $\lambda,\mu$ Lamé parameters, $K=\lambda+\frac23\mu$ the bulk modulus; $\mathcal E$ energy density, $\sigma_{\imath\jmath}$ stress; $c_L,c_T$ longitudinal and transverse speeds; $\omega$ frequency, $\vec k$ angular wavevector, $\vec\nu=\vec k/2\pi$ wave number vector; $\vec\epsilon$ polarisation amplitude; $\nu$ Poisson ratio; $D=\sum_{\imath}\vec e_{\imath}\partial_{\imath}$ the vector derivative.
 
 ## The Load-Bearing Ideas
 
 ### 1. The displacement is spin one and the gradient has three irreducible pieces
 
-$\vec u$ lies in the vector part of the material sector, the same three directions as position, and it is spin one; the mass density, the Lamé moduli, the energy density and the dilatation are central scalars. Its gradient splits under rotations as $\partial_\imath u_\jmath=\frac13\theta\delta_{\imath\jmath}+\Omega_{\imath\jmath}+\Sigma_{\imath\jmath}$.
+$\vec u$ lies in the vector part of the material sector, the same three directions as position, and it is spin one; the mass density, the Lamé moduli, the energy density and the dilatation are central scalars. Its gradient splits under rotations as $\partial_{\imath} u_{\jmath}=\frac13\theta\delta_{\imath\jmath}+\Omega_{\imath\jmath}+\Sigma_{\imath\jmath}$.
 
 | Piece | Object | Dimension | Spin | Elastic role |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ The isotropic elastic energy density is $\mathcal E=\frac12\lambda\theta^{2}+\mu
 
 ### 3. The equation of motion and the two speeds
 
-Momentum balance $\rho\ddot u_\imath=\sum_\jmath\partial_\jmath\sigma_{\imath\jmath}$ gives $\rho\ddot{\vec u}=(K+\frac13\mu)\nabla\theta+\mu\nabla^{2}\vec u=(\lambda+\mu)\nabla(\nabla\cdot\vec u)+\mu\nabla^{2}\vec u$. The Helmholtz decomposition $\vec u=\nabla\xi_{\mathrm{scl}}+\nabla\times\vec A$ with $\nabla\cdot\vec A=0$ separates the branches. For a plane wave $\vec u=\vec\epsilon e^{i\theta_{\mathrm{pwp}}}$ with $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$, $\rho\omega^{2}\vec\epsilon=\mu k^{2}\vec\epsilon+(K+\frac13\mu)\vec k(\vec k\cdot\vec\epsilon)$, whose eigen-directions give two cases.
+Momentum balance $\rho\ddot u_{\imath}=\sum_{\jmath}\partial_{\jmath}\sigma_{\imath\jmath}$ gives $\rho\ddot{\vec u}=(K+\frac13\mu)\nabla\theta+\mu\nabla^{2}\vec u=(\lambda+\mu)\nabla(\nabla\cdot\vec u)+\mu\nabla^{2}\vec u$. The Helmholtz decomposition $\vec u=\nabla\xi_{\mathrm{scl}}+\nabla\times\vec A$ with $\nabla\cdot\vec A=0$ separates the branches. For a plane wave $\vec u=\vec\epsilon e^{i\theta_{\mathrm{pwp}}}$ with $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$, $\rho\omega^{2}\vec\epsilon=\mu k^{2}\vec\epsilon+(K+\frac13\mu)\vec k(\vec k\cdot\vec\epsilon)$, whose eigen-directions give two cases.
 
 | Case | Condition | Dispersion | Speed | Count |
 | --- | --- | --- | --- | --- |

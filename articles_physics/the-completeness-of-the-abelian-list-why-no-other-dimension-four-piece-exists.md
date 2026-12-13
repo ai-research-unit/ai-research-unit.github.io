@@ -14,7 +14,7 @@ built from the abelian content is one of seven:
 
 $$
 \boxed{\;
-\bigl\{\,F^{2},\ \ F\tilde F,\ \-\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)},\ \ \bar{\tilde{Ξ}}\tilde{Ξ},\ \
+\bigl\{\,F^{2},\ \ F\tilde F,\ -\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)},\ \ \bar{\tilde{Ξ}}\tilde{Ξ},\ \
 (D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi),\ \ \Xi^{\natural}\Xi,\ \ (\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}\,\bigr\}
 \;}
 $$

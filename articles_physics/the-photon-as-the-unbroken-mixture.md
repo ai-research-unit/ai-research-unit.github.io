@@ -198,7 +198,7 @@ One article and one completed sentence, and nothing else.
 | the left-handed neutrino | $(\tfrac12,-\tfrac12,0)\cdot d$ | $0$ |
 | the three routes | null vector, charge vector, two lepton lines | one direction |
 | the rank | two vacua in three dimensions | $2$, one null direction |
-| the first vacuum's norm | $\lverta_1\rvert^{2}=\tfrac14+\tfrac38$ | $\tfrac58=0.625$ |
+| the first vacuum's norm | $\lvert a_1\rvert^{2}=\tfrac14+\tfrac38$ | $\tfrac58=0.625$ |
 | nullness for every vev | $\mathcal M^{2}d=\sum v_i^{2}a_i(a_i\cdot d)$ | $0$, identically |
 | the mixture's field strength | constant coefficients | $F=\mathrm dA$, no extra term |
 | observability | partners far above the electroweak scale | none |

@@ -301,7 +301,7 @@ In the algebra the mean spin is a linear reading of the plain form $2\,\mathrm{S
 | $\tilde{S}_{\Psi,\alpha}^{(i)} =\frac{1}{4\pi}ie_\alpha^{(i)}$ | Spin operator of particle $i$ |
 | $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{\imath}\tilde{S}_{\Psi,\alpha}^{(i)}$ | Collective spin |
 | $\tilde S_{\Psi,\mathrm{tot},\pm} = \tilde S_{\Psi,\mathrm{tot},1}\pm i\tilde S_{\Psi,\mathrm{tot},2}$ | Collective raising/lowering operators |
-| $\lverts_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, $s_{\mathrm{tot}} = N/2$ | Dicke states |
+| $\lvert s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, $s_{\mathrm{tot}} = N/2$ | Dicke states |
 | $\vec u(\theta,\theta_{\mathrm{azm}})$ | Direction of the collective mean spin |
 | $a, a^\dagger$ | Bosonic mode operators |
 | $g$ | Single-spin coupling to the mode |

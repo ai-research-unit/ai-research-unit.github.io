@@ -44,7 +44,7 @@ Fv_{-3/2}=\sqrt3\,v_{-1/2},\qquad Fv_{-1/2}=2v_{1/2},\qquad Fv_{1/2}=\sqrt3\,v_{
 $$
 and $E$ is the mirror ladder with the same coefficients.
 
-*Proof.* The coefficients are those of the ladder operators of the spin $	frac32$ representation, which are $\sqrt{j(j+1)-m(m+1)}$; for $j=\tfrac32$ the three values are $\sqrt3$, $2$ and $\sqrt3$.
+*Proof.* The coefficients are those of the ladder operators of the spin $\tfrac32$ representation, which are $\sqrt{j(j+1)-m(m+1)}$; for $j=\tfrac32$ the three values are $\sqrt3$, $2$ and $\sqrt3$.
 
 **Corollary.** The highest weight vector is annihilated by $E$ and generates the module under $F$.
 

@@ -19,7 +19,7 @@ The rotation acts on the right and only there: a local transformation of the com
 
 ### 2. The classical statement, and the two currents
 
-The mass term is not invariant: $\tilde{\Xi}_2^{\dagger}\nu_m\tilde{\Xi}_2=\nu_m\tilde{\Xi}^{\dagger}\tilde{\Xi}(\cos2\alpha\,\mathbb{1}+\sin2\alpha\,\omega)$, with the angle doubling from $e^{2\alpha\omega}$ — the classical explicit breaking. Classically the massless action is invariant, and Noether gives the axial current $j_{5\imath}=\tilde{\Xi}^{\dagger}\omega\vec e_\imath\tilde{\Xi}$ with $\langle\tilde{\nabla}_\Phi,\tilde{J}_{\Phi,5}\rangle_\natural=0$ on shell; the vector current is the same bilinear without the pseudoscalar, $j_\imath=\tilde{\Xi}^{\dagger}\vec e_\imath\tilde{\Xi}$, and the two rotate into one another as a two-vector.
+The mass term is not invariant: $\tilde{\Xi}_2^{\dagger}\nu_m\tilde{\Xi}_2=\nu_m\tilde{\Xi}^{\dagger}\tilde{\Xi}(\cos2\alpha\,\mathbb{1}+\sin2\alpha\,\omega)$, with the angle doubling from $e^{2\alpha\omega}$ — the classical explicit breaking. Classically the massless action is invariant, and Noether gives the axial current $j_{5\imath}=\tilde{\Xi}^{\dagger}\omega\vec e_{\imath}\tilde{\Xi}$ with $\langle\tilde{\nabla}_\Phi,\tilde{J}_{\Phi,5}\rangle_\natural=0$ on shell; the vector current is the same bilinear without the pseudoscalar, $j_{\imath}=\tilde{\Xi}^{\dagger}\vec e_{\imath}\tilde{\Xi}$, and the two rotate into one another as a two-vector.
 
 The question is then exact: a change of variables multiplies the measure by the Jacobian whatever the integrand, so a symmetry of the action is a symmetry of the integral only if that determinant is one.
 
@@ -29,7 +29,7 @@ Writing the rotation as $\tilde{\Xi}_2=\tilde{\Xi}e^{\alpha\omega}$ with $U=e^{\
 
 Hence $(\det U)^{-2}=\exp(-i\theta_{\mathrm{anm}})$ with $\theta_{\mathrm{anm}}=2\int d^4r\,\alpha(x)a(x)$ and $a(x)=\lim_{M\to\infty}\mathrm{tr}[\rho_\omega e^{-\mathcal{H}/M^2}]_x$; the factor $2$ is the two determinants, one for $\tilde{\Xi}$ and one for $\tilde{\Xi}^{\dagger}$.
 
-The regulator is the d'Alembertian with the connection included, $\mathcal{H}=-(\tilde{D}\tilde{D}^{\natural})_E$, whose scalar part is $-\Box_\Phi$ and whose remainder is a bivector from $[D_\imath,D_\jmath]=i\varkappa F_{\imath\jmath}$; the subscript $E$ is the continuation on which $\mathcal{H}$ has no negative eigenvalue and the exponential converges — a computational device and not a second physics.
+The regulator is the d'Alembertian with the connection included, $\mathcal{H}=-(\tilde{D}\tilde{D}^{\natural})_E$, whose scalar part is $-\Box_\Phi$ and whose remainder is a bivector from $[D_{\imath},D_{\jmath}]=i\varkappa F_{\imath\jmath}$; the subscript $E$ is the continuation on which $\mathcal{H}$ has no negative eigenvalue and the exponential converges — a computational device and not a second physics.
 
 ### 4. The symbol is not an algebra trace, and that is a theorem
 
@@ -37,7 +37,7 @@ For every element $h$ of the algebra, $\mathrm{tr}(\ell_h\rho_\omega)=0$ — the
 
 The side decides the value: $\mathrm{tr}(\ell_\omega\ell_h)=\mathrm{tr}(\ell_{\omega h})=4\,\mathrm{Sc}(\omega h)$, which is zero only when $\omega h$ has no scalar part; at $h=\vec e_z$ the product is $\omega\vec e_z=e_t$ and the trace is $4$. Recomputed, the right-inserted trace is exactly $0$ for $h$ equal to $e_t$, $\vec e_x$, $\vec e_y$ or $\vec e_z$, and the left-inserted one is $0$ at the first three and $4$ at the fourth. All $24$ orders of the four distinct units give exactly $0$; the products of one, two and three units give exactly $0$; the four basis elements give exactly $0$.
 
-Why: the four-index symbol is antisymmetric in four indices and needs four independent directions a trace can see, but in the algebra the product of four distinct units is $\pm e_t$ or $\pm\vec e_\imath$ and never a multiple of the four-index object. What follows: the coefficient is *transcribed*, not computed from an algebra trace — the regulated trace in the four-dimensional fermion module is $a(x)=-\frac{\varkappa^2}{32\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, quoted from the literature, the minus being the orientation bookkeeping of the all-low-index symbol.
+Why: the four-index symbol is antisymmetric in four indices and needs four independent directions a trace can see, but in the algebra the product of four distinct units is $\pm e_t$ or $\pm\vec e_{\imath}$ and never a multiple of the four-index object. What follows: the coefficient is *transcribed*, not computed from an algebra trace — the regulated trace in the four-dimensional fermion module is $a(x)=-\frac{\varkappa^2}{32\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, quoted from the literature, the minus being the orientation bookkeeping of the all-low-index symbol.
 
 ### 5. The symbol, the cone and the null bivectors
 

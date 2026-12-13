@@ -35,11 +35,11 @@ The two objects live on different carriers of different dimensions, and the tabl
 |---|---|---|
 | carrier | $\mathbb{B}_\Phi$ | $\mathbb{B}_V$ |
 | real dimension | $4$ | $6$ |
-| norm | $-(a_t^{\prime})^2+\vec A^2$, real | $\sum_\imath f_\imath^2$, complex |
+| norm | $-(a_t^{\prime})^2+\vec A^2$, real | $\sum_{\imath} f_{\imath}^2$, complex |
 | cone, in equations | one real | two real |
 | cone, dimension and codimension | $3$, and $1$ | $4$, and $2$ |
 | trace $2Q_t$ | $2ia_t^{\prime}$ | $0$ |
-| $B^2$ | $\vec A^2$ | $\sum_\imath f_\imath^2$ |
+| $B^2$ | $\vec A^2$ | $\sum_{\imath} f_{\imath}^2$ |
 | sector of the cone | $\Sigma_{01}$ | $\Sigma_{00}$ |
 
 On its cone $\tilde F^2=0$, so a non-zero field strength is in $\Sigma_{00}$: it cannot be in $\Sigma_{01}$, because a pure vector squares to a scalar (the cross terms vanish), so $\tilde F^2=\eta\tilde F$ with $\eta\neq0$ would put a scalar equal to a vector. The trace decides, and the two results are one result read twice: $\Sigma_{01}$ needs $\eta=2Q_t\neq0$, $\Sigma_{00}$ needs a vanishing trace.

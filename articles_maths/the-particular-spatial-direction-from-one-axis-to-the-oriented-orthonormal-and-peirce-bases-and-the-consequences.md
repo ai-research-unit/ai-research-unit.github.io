@@ -16,7 +16,7 @@ Nothing here is a field equation, a Lagrangian or a physics statement. The artic
 
 ## The Axis and Its Consequences
 
-**The datum.** Let $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ be the biquaternion algebra, with $e_t$ the identity, $\vec e_\imath$ the three real pure units, $\vec e_\imath^{2}=-e_t$, and $i$ the central imaginary. A **particular spatial direction** is a real unit pure element
+**The datum.** Let $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ be the biquaternion algebra, with $e_t$ the identity, $\vec e_{\imath}$ the three real pure units, $\vec e_{\imath}^{2}=-e_t$, and $i$ the central imaginary. A **particular spatial direction** is a real unit pure element
 
 $$
 \vec u_{\mathrm r}\in\mathbb{B},\qquad \vec u_{\mathrm r}^{\natural}=-\vec u_{\mathrm r},\qquad \langle\vec u_{\mathrm r}\rangle_{\natural}=1,\qquad \vec u_{\mathrm r}^{2}=-e_t,
@@ -113,7 +113,7 @@ $$
 e_t,\qquad i\vec u_{\mathrm r1},\qquad i\vec u_{\mathrm r2},\qquad i\vec u_{\mathrm r3}
 $$
 
-are simultaneously a $\mathbb{C}$-basis of $\mathbb{B}$ and an $\mathbb{R}$-basis of the Hermitian sector $\mathbb{B}_\Psi$, and each of them is Hermitian, $(i\vec u_k)^{*}=i\vec u_k$, which the real pure units $\vec e_\imath$ are not. This is the **oriented orthonormal basis**: orthonormal because the four are mutually orthogonal under the quaternionic norm, oriented because the order of $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ fixes the volume element, and Hermitian because each basis element is its own star. It is set out, with the proof that any oriented orthonormal basis does the same work and that the coordinates must be complex, in *The Dirac Equation in an Oriented Orthonormal Basis*; the present article takes it as given.
+are simultaneously a $\mathbb{C}$-basis of $\mathbb{B}$ and an $\mathbb{R}$-basis of the Hermitian sector $\mathbb{B}_\Psi$, and each of them is Hermitian, $(i\vec u_k)^{*}=i\vec u_k$, which the real pure units $\vec e_{\imath}$ are not. This is the **oriented orthonormal basis**: orthonormal because the four are mutually orthogonal under the quaternionic norm, oriented because the order of $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ fixes the volume element, and Hermitian because each basis element is its own star. It is set out, with the proof that any oriented orthonormal basis does the same work and that the coordinates must be complex, in *The Dirac Equation in an Oriented Orthonormal Basis*; the present article takes it as given.
 
 **What the basis is for, and what it is not.** The basis is the way to *write* the algebra: a $\mathbb{C}$-linear map from $\mathbb{B}$ to $\mathbb{C}^{4}$ that carries the product to a matrix product, the star to a conjugate transpose, and the norm to a determinant. It is a **coordinate choice on objects link one has already fixed**. Every projector, corner, ideal and split above is defined before a coordinate is chosen, and the coordinates compute them; the reverse reading, that the basis is the datum and the decomposition its consequence, inverts the chain.
 

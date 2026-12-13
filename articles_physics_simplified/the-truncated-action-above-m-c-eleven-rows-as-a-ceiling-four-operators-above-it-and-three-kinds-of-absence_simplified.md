@@ -34,7 +34,7 @@ The ceiling is on the row and not on the operator, and that is what admits the m
 
 | operator | $d_{\mathrm{op}}$ | $d_{\text{coeff}}$ | what it would do |
 |---|---|---|---|
-| $\bar\xiS_{\imath\jmath}\xi F^{\imath\jmath}$ | $5$ | $-1$ | an anomalous moment, hence a precessing helicity |
+| $\bar\xi S_{\imath\jmath}\xi F^{\imath\jmath}$ | $5$ | $-1$ | an anomalous moment, hence a precessing helicity |
 | $\bar\xi\xi\operatorname{tr}\Xi^2$ | $5$ | $-1$ | a mass from the scalar's bilinear, with no condensate |
 | $(\bar\xi\xi)^2$ | $6$ | $-2$ | a four-fermion contact term |
 | $\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}$ | $6$ | $-2$ | a third-order gauge self-coupling |
