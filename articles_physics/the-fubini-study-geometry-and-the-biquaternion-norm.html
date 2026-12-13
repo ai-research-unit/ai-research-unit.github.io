@@ -90,7 +90,7 @@ $$</p>
 $$
 \omega \;=\; -\,i\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id}}\,[\delta_1\tilde\Pi_{\mathrm{id}},\delta_2\tilde\Pi_{\mathrm{id}}]\right) \;=\; \tfrac14\,\vec{u}\cdot(\delta_1\vec{u}\times\delta_2\vec{u}).
 $$
-The <strong>geodesic distance</strong> is $d_{\mathrm{FS}}(\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}) = \arccos\lvert\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\rvert = \theta/2$, so that the trace distance of the companion article <em>Exercise: The Bloch Ball and the Geometry of Mixed States</em> is the sine of the Fubini–Study distance, $D = \sin d_{\mathrm{FS}}$. And on the interior the metric is the <strong>Bures metric</strong>, whose boundary restriction is the Fubini–Study metric; the flat quadratic form $-\tfrac14|d\vec s_{\Psi}|^2$ that the biquaternion norm also supplies is <em>not</em> that interior metric, so the biquaternion norm gives the boundary exactly and the flat geometry everywhere, but not the metrically distinguished interior.</p>
+The <strong>geodesic distance</strong> is $d_{\mathrm{FS}}(\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}) = \arccos\lvert\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\rvert = \theta/2$, so that the trace distance of the companion article <em>Exercise: The Bloch Ball and the Geometry of Mixed States</em> is the sine of the Fubini–Study distance, $D = \sin d_{\mathrm{FS}}$. And on the interior the metric is the <strong>Bures metric</strong>, whose boundary restriction is the Fubini–Study metric; the flat quadratic form $-\tfrac14|d\vec s_{\Psi}|^2$ that the biquaternion norm also supplies is <em>not</em> that interior metric, so the biquaternion norm gives the boundary exactly and the flat geometry everywhere, but not the metrically distinguished interior.</p>
 <p>The article proceeds as follows. The state space and its two forms are recalled; the pure states are identified with the rays of the state module and with the points of $\mathbb{P}^1(\mathbb{C})$; the transition probability is computed from the normalised Hermitian form; the Fubini–Study line element is computed from the biquaternion norm in two independent ways, from the Hermitian idempotent displacement and from the spinor, and the two agree; the complex structure and the Kähler form are exhibited; geodesics and distances are collected; and the Bures extension and the limits of the algebra's own contribution are stated. What the article does not do is the informational interpretation of the same geometry, which belongs to the informational articles, and the spin-specific interpretations, which belong to the spin articles.</p>
 <h2 id="the-state-space-and-its-two-forms">The State Space and Its Two Forms</h2>
 <p>An element of the Hermitian subspace is $\tilde Q_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t\in\mathbb{R}$ and $\vec h_\Psi\in\mathbb{R}^3$, and the state space is the normalised hyperplane of the future cone,
@@ -164,11 +164,11 @@ $$</p>
 $$
 D\bigl(\tilde\Pi_{\mathrm{id}}(\vec{u}_1),\tilde\Pi_{\mathrm{id}}(\vec{u}_2)\bigr)=\tfrac12\bigl|\vec{u}_1-\vec{u}_2\bigr|=\sin\frac{\theta}{2},
 \qquad
-D^2+2\langle\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}\rangle_{*}=1 ,
+D^2+2\langle\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\rangle_{*}=1 ,
 $$
 so that the trace distance and the transition probability carry the same information on the boundary. The Fubini–Study distance introduced in the next section is the remaining side of the same triangle of equivalent data,
 $$
-d_{\mathrm{FS}}=\frac{\theta}{2}=\arcsin D=\arccos\sqrt{2\langle\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}\rangle_{*}} .
+d_{\mathrm{FS}}=\frac{\theta}{2}=\arcsin D=\arccos\sqrt{2\langle\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\rangle_{*}} .
 $$</p>
 <h2 id="the-fubinistudy-line-element-from-the-biquaternion-norm">The Fubini–Study Line Element from the Biquaternion Norm</h2>
 <p>The biquaternion norm vanishes on the pure states, so it assigns them a <em>length</em> zero. What a quadratic form does at a null direction is supply the metric as its second variation, and this section computes that second variation in two independent ways. The first uses the Hermitian idempotent displacement, the second the spinor, and their agreement is the derivation of the line element.</p>
@@ -302,9 +302,9 @@ $$
 \qquad
 D\bigl(\tilde\Pi_{\mathrm{id}}(\vec{u}_1),\tilde\Pi_{\mathrm{id}}(\vec{u}_2)\bigr)=\sin d_{\mathrm{FS}},
 \qquad
-d_{\mathrm{FS}}=\arccos\sqrt{2\langle\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}\rangle_{*}}=\arcsin D\;}.
+d_{\mathrm{FS}}=\arccos\sqrt{2\langle\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\rangle_{*}}=\arcsin D\;}.
 $$
-The first is the plain form, the second the trace distance of the companion article <em>Exercise: The Bloch Ball and the Geometry of Mixed States</em>, and the third the Fubini–Study distance. They are not three independent geometries but one: the plain form gives the squared cosine, the trace distance gives the sine, and the Fubini–Study distance is the angle. The complementarity identity $D^2+2\langle\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}\rangle_{*}=1$ of the exercise article is the Pythagorean identity of the same triangle.</p>
+The first is the plain form, the second the trace distance of the companion article <em>Exercise: The Bloch Ball and the Geometry of Mixed States</em>, and the third the Fubini–Study distance. They are not three independent geometries but one: the plain form gives the squared cosine, the trace distance gives the sine, and the Fubini–Study distance is the angle. The complementarity identity $D^2+2\langle\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\rangle_{*}=1$ of the exercise article is the Pythagorean identity of the same triangle.</p>
 <p><strong>Uniqueness and invariance.</strong> The $*$-unitary group $\mathrm{U}(2)$ acts transitively on the rays, and its image $SO(3)$ acts transitively on the boundary sphere. Any metric on the boundary that is invariant under this action is a multiple of the round metric, so the algebra's own symmetry group fixes the Fubini–Study metric <strong>up to scale</strong>. The scale is then fixed by the normalised Hermitian form, through the identification of the transition probability with $\cos^2 d_{\mathrm{FS}}$; equivalently, by the requirement that the line element be $-\langle\delta\tilde\Pi_{\mathrm{id}}\rangle_{\natural}$, whose normalization is $\mathrm{Sc}(e_t)=1$. This is a two-step determination worth naming: the symmetry fixes the metric up to a constant, and the normalisation fixes the constant. Neither step imports a geometric posit beyond the algebra's two forms.</p>
 <p><strong>Units.</strong> The line element has been written so that $\vec{u}$ is a unit vector, i.e. the Bloch vector is measured in units in which the ball has radius one. If the physical Bloch vector is measured with a radius $r_0$, then the metric is multiplied by $r_0^2$ and the distance by $r_0$; the dimensionless statements above are the ones fixed by the algebra, and the physical conversion is a separate posit, like the identification of $\vec{u}$ with a direction in space.</p>
 <h2 id="the-ball-the-bures-metric-and-what-the-biquaternion-norm-does-not-give">The Ball: the Bures Metric and What the Biquaternion Norm Does Not Give</h2>
@@ -348,7 +348,7 @@ $$</p>
 <p><strong>The Fubini–Study metric is the second variation of the biquaternion norm on the null boundary.</strong> This is the central identity: the biquaternion norm vanishes on the pure states, and its negative on tangential displacements is the line element, $ds^2_{\mathrm{FS}}=-\langle\delta\tilde\Pi_{\mathrm{id}}\rangle_{\natural}$. The biquaternion norm is therefore not idle on the state space even though it vanishes on the pure states; it is the metric generator.</p>
 </li>
 <li>
-<p><strong>The Hermitian form supplies the probability, not the distance.</strong> The transition probability $2\langle\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}\rangle_{*}$ is the two-point function of the Hermitian form, and the Fubini–Study distance is its arccosine-square-root. The two forms divide the geometry between them: the Hermitian form gives the overlap, the biquaternion norm gives the length, and the Kähler structure relates them.</p>
+<p><strong>The Hermitian form supplies the probability, not the distance.</strong> The transition probability $2\langle\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\rangle_{*}$ is the two-point function of the Hermitian form, and the Fubini–Study distance is its arccosine-square-root. The two forms divide the geometry between them: the Hermitian form gives the overlap, the biquaternion norm gives the length, and the Kähler structure relates them.</p>
 </li>
 <li>
 <p><strong>The geometry is that of the state <em>module</em>, descended to the state space.</strong> The complex structure, the Hopf fibration and the projective line belong to the module $\mathbb{B}\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}^2$; the metric descends to the boundary of $\mathbb{B}_{\Psi}$ through the bilinear map $\tilde{Ξ}\mapsto\tilde{Ξ}\tilde{Ξ}^{\dagger}$. The complex structure does <strong>not</strong> live on $\mathbb{B}_{\Psi}$, where multiplication by $i$ exchanges the two sectors; treating $\mathbb{B}_{\Psi}$ itself as a complex vector space is the characteristic error that this separation avoids.</p>
@@ -429,7 +429,7 @@ $$</p>
 <td>Spinor in the state module</td>
 </tr>
 <tr>
-<td>$2\langle\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}\rangle_{*}$</td>
+<td>$2\langle\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\rangle_{*}$</td>
 <td>Transition probability of two pure states</td>
 </tr>
 <tr>

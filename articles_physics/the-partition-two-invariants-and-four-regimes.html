@@ -348,7 +348,7 @@ $$</p>
 <h3 id="two-unipotent-motions-in-brief">Two Unipotent Motions, in Brief</h3>
 <p>The product of two unipotents leaves its regime, and its type is decided by one number.</p>
 <p>$$
-T=U_1U_2,\qquad U_i=e_t+\vec\Pi_{\mathrm{nil},i},\qquad \vec\Pi_{\mathrm{nil},i}^{2}=0,\qquad s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2},
+T=U_+U_-,\qquad U_{\pm}=e_t+\vec\Pi_{\mathrm{nil},\pm},\qquad \vec\Pi_{\mathrm{nil},\pm}^{2}=0,\qquad s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-},
 $$</p>
 <p>$$
 Q_t(T)=1-s,\qquad B^{2}(T)=1-Q_t^{2}=s(2-s),\qquad N(T)=1 .
@@ -595,16 +595,16 @@ $$</p>
 <p>A unipotent is $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a non-zero pure nilpotent: a unit of norm one, with the double eigenvalue $1$ and no eigenbasis. It is the shear of the algebra, and it lies in one of the two strata of the spectral wall.</p>
 <p>The product of two of them stays in the norm-one slice and leaves the wall.</p>
 <p>$$
-T=U_1U_2=e_t+\vec\Pi_{\mathrm{nil},1+}\vec\Pi_{\mathrm{nil},2+}\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2},\qquad \operatorname{Tr}T=2+t,\qquad \det T=1,
+T=U_+U_-=e_t+\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-},\qquad \operatorname{Tr}T=2+t,\qquad \det T=1,
 $$</p>
 <p>$$
-p_T(\eta)=\eta^{2}-(2+t)\eta+1,\qquad t=2\,\mathrm{Sc}(\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2})=-2s,\qquad s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2} .
+p_T(\eta)=\eta^{2}-(2+t)\eta+1,\qquad t=2\,\mathrm{Sc}(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-})=-2s,\qquad s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-} .
 $$</p>
 <p>So the product is described by one complex number, and the criterion is one equation.</p>
 <p>$$
 Q_t(T)=1+\frac{t}{2}=1-s,\qquad B^{2}(T)=-\frac{t(t+4)}{4}=s(2-s).
 $$</p>
-<p>The product is regular exactly when $s\notin\{0,2\}$. At $s=0$ the single eigenvalue is $1$: the product is $e_t$ when $\vec\Pi_{\mathrm{nil},2}=-\vec\Pi_{\mathrm{nil},1}$ and a non-trivial unipotent otherwise. At $s=2$ the single eigenvalue is $-1$ and the product is $-e_t$ times a non-trivial unipotent. The element $-e_t$ itself cannot occur, because a unipotent has scalar part one.</p>
+<p>The product is regular exactly when $s\notin\{0,2\}$. At $s=0$ the single eigenvalue is $1$: the product is $e_t$ when $\vec\Pi_{\mathrm{nil},-}=-\vec\Pi_{\mathrm{nil},+}$ and a non-trivial unipotent otherwise. At $s=2$ the single eigenvalue is $-1$ and the product is $-e_t$ times a non-trivial unipotent. The element $-e_t$ itself cannot occur, because a unipotent has scalar part one.</p>
 <p>On the regular set the type is decided by the interval and not by the sign.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -652,8 +652,8 @@ $$</p>
 <h3 id="the-two-worked-cases">The Two Worked Cases</h3>
 <p>Two pairings of the same nilpotent give the two regular types.</p>
 <p>$$
-\vec\Pi_{\mathrm{nil},1}=\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad
-\vec\Pi_{\mathrm{nil},2}=-\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad s=\frac{1}{2} .
+\vec\Pi_{\mathrm{nil},+}=\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad
+\vec\Pi_{\mathrm{nil},-}=-\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad s=\frac{1}{2} .
 $$</p>
 <p>Both are pure nilpotents, the pairing is one half, and the product is</p>
 <p>$$
@@ -662,7 +662,7 @@ $$</p>
 <p>which is elliptic: the eigenvalues are the sixth roots of unity.</p>
 <p>Replacing the second nilpotent by its negative gives the other type.</p>
 <p>$$
-\vec\Pi_{\mathrm{nil},3}=-\vec\Pi_{\mathrm{nil},2},\qquad s=-\frac{1}{2},\qquad Q_t=\frac{3}{2},\qquad B^{2}=-\frac{5}{4},\qquad \eta_{\pm}=\frac{3\pm\sqrt{5}}{2},
+\vec\Pi_{\mathrm{nil},-}\mapsto-\vec\Pi_{\mathrm{nil},-},\qquad s=-\frac{1}{2},\qquad Q_t=\frac{3}{2},\qquad B^{2}=-\frac{5}{4},\qquad \eta_{\pm}=\frac{3\pm\sqrt{5}}{2},
 $$</p>
 <p>which is hyperbolic: real, reciprocal and positive. The two products differ only in the pairing of the two nilpotent parts, and that difference is the difference between a rotation and a boost.</p>
 <h3 id="the-image-theorem">The Image Theorem</h3>
@@ -732,7 +732,7 @@ $$</p>
 <p>The physical interpretation is that a coalesced mode has a short memory of its action. An element that acts by conjugation can carry a perturbation only to second order when its spectrum has merged, and to all orders when it has not.</p>
 <p>The boundary. The identity is algebraic and it says nothing about a dynamics. The word <em>memory</em> is a reading of the length of a polynomial and not of a physical relaxation.</p>
 <h3 id="i10j-two-one-mode-motions-compose-into-a-two-mode-one">I.10.j — Two One-Mode Motions Compose into a Two-Mode One</h3>
-<p>Read: $U_1U_2$ with $U_i=e_t+\vec\Pi_{\mathrm{nil},i}$, both defective, and $B^{2}(U_1U_2)=s(2-s)$.</p>
+<p>Read: $U_+U_-$ with $U_{\pm}=e_t+\vec\Pi_{\mathrm{nil},\pm}$, both defective, and $B^{2}(U_+U_-)=s(2-s)$.</p>
 <p>The defect is not inherited. Two elements of the spectral wall compose into an element off it whenever $s\notin\{0,2\}$, and the product is invertible with two distinct eigenvalues.</p>
 <p>The physical interpretation is that composing two shears produces a rotation or a boost, and never another shear. A shear is a null transformation: it fixes one direction and displaces everything else along it. Two of them, about different null directions, compose into a transformation of the elliptic or the hyperbolic type.</p>
 <p>The composition is the elementary mechanism by which a two-mode object is built from one-mode objects. The regime of the factors is not the regime of the product, so the partition is not preserved by multiplication.</p>
@@ -887,7 +887,7 @@ $$</p>
 <td>a unipotent: a unit of norm one with the double eigenvalue $1$</td>
 </tr>
 <tr>
-<td>$s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$</td>
+<td>$s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-}$</td>
 <td>the pairing of two nilpotent parts, with $t=-2s$</td>
 </tr>
 <tr>

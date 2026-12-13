@@ -116,7 +116,7 @@ $$</p>
 <p>and it coincides with $C_+$. To see this, if $h_t\geq|\vec h_\Psi|$ then $h_t\,a_t+\vec h_\Psi\cdot\vec a\geq h_t\,a_t-|\vec h_\Psi|\,|\vec a|\geq0$ for every $a_t\geq|\vec a|$, so $C_+^{*}\supseteq C_+$. Conversely, if $h_t&lt;|\vec h_\Psi|$, take $\tilde{\mathcal E}_{\Psi}$ on the boundary with $\vec a = -\digamma_{\mathrm{mix}}\,\vec u_\Psi$ and $a_t = \digamma_{\mathrm{mix}}$; then $h_t\,a_t+\vec h_\Psi\cdot\vec a = \digamma_{\mathrm{mix}}(h_t-|\vec h_\Psi|)&lt;0$ for $\digamma_{\mathrm{mix}}&gt;0$, so $\tilde H_\Psi\notin C_+^{*}$. Hence $C_+^{*}=C_+$: <strong>the positive cone is self-dual with respect to the Hermitian form.</strong></p>
 <p>The self-duality is what makes the Hermitian form the natural pairing of measurement theory. The same pairing that gives the Born rule, $p_y = \langle\tilde{Ϛ}_{\Psi},\tilde{\mathcal E}_{\Psi,y}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, expresses the duality between states and effects, and it makes the cone its own dual. There is no second pairing needed to define the allowed measurements.</p>
 <h3 id="extremal-rays-and-the-pure-states">Extremal rays and the pure states</h3>
-<p>The extreme rays of $C_+$ are the rays through the rank-one Hermitian idempotents $\tilde\Pi_{\mathrm{id},1}(\vec u) = \tfrac12(e_t+i\vec u)$ and their positive multiples; every positive element is a non-negative combination of these. On the normalised slice — the intersection of $C_+$ with the affine hyperplane $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}) = 1$ — the extreme points are exactly the pure states. This is the cone-theoretic statement of the fact, developed in the companion articles, that the Bloch ball is the normalised slice of the cone and its boundary is the set of idempotents. The normalized states are a section of the cone, and the pure states are its extreme rays.</p>
+<p>The extreme rays of $C_+$ are the rays through the rank-one Hermitian idempotents $\tilde\Pi_{\mathrm{id},+}(\vec u) = \tfrac12(e_t+i\vec u)$ and their positive multiples; every positive element is a non-negative combination of these. On the normalised slice — the intersection of $C_+$ with the affine hyperplane $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}) = 1$ — the extreme points are exactly the pure states. This is the cone-theoretic statement of the fact, developed in the companion articles, that the Bloch ball is the normalised slice of the cone and its boundary is the set of idempotents. The normalized states are a section of the cone, and the pure states are its extreme rays.</p>
 <h2 id="effects">Effects</h2>
 <h3 id="definition">Definition</h3>
 <p>An <strong>effect</strong> is a positive element bounded above by the identity:</p>
@@ -137,7 +137,7 @@ $$</p>
 <p>$$
 \boxed{\;\tilde{\mathcal E}_{\Psi}^2 = \tilde{\mathcal E}_{\Psi} \quad\Longleftrightarrow\quad \tilde{\mathcal E}_{\Psi}\in\mathrm{ext}[0,e_t]\;},
 $$</p>
-<p>i.e. the elements $a_t = 1$ with $|\vec a|=0$ (the identity) and $a_t = \tfrac12$ with $|\vec a| = \tfrac12$ (the rank-one Hermitian idempotents). A <strong>projective measurement</strong> uses only these extreme effects; a general measurement uses interior effects, which are convex combinations $\tilde{\mathcal E}_{\Psi} = t\tilde\Pi_{\mathrm{id},1} + (1-t)\tilde\Pi_{\mathrm{id},2}$ of orthogonal idempotents. An interior effect is a "soft" outcome: it responds partially to both alternatives, which is exactly what allows a measurement to have more outcomes than the dimension.</p>
+<p>i.e. the elements $a_t = 1$ with $|\vec a|=0$ (the identity) and $a_t = \tfrac12$ with $|\vec a| = \tfrac12$ (the rank-one Hermitian idempotents). A <strong>projective measurement</strong> uses only these extreme effects; a general measurement uses interior effects, which are convex combinations $\tilde{\mathcal E}_{\Psi} = t\tilde\Pi_{\mathrm{id},+} + (1-t)\tilde\Pi_{\mathrm{id},-}$ of orthogonal idempotents. An interior effect is a "soft" outcome: it responds partially to both alternatives, which is exactly what allows a measurement to have more outcomes than the dimension.</p>
 <h3 id="the-born-rule-for-effects">The Born rule for effects</h3>
 <p>For any state $\tilde{Ϛ}_{\Psi}$ and effect $\tilde{\mathcal E}_{\Psi}$ the probability is the normalised Hermitian form</p>
 <p>$$
@@ -196,15 +196,15 @@ $$</p>
 <p>This is <strong>Naimark's dilation theorem</strong>, the measurement analogue of Stinespring's dilation for channels. In the framework's language, the dilation adjoins an ancillary factor and replaces the general effects by orthogonal idempotents; the price is that the ancillary factor must be reduced over, which is precisely the information loss that a non-projective measurement represents. The dilation is standard; it is cited, not derived, and it belongs to the same circle of ideas as the Kraus representation of channels. It also shows why the framework's general measurement theory does not require abandoning the idempotent picture of a projective measurement: it embeds it in a larger algebra.</p>
 <h2 id="two-worked-examples">Two Worked Examples</h2>
 <h3 id="the-trine-povm">The trine POVM</h3>
-<p>Let $\vec u_{\imath}$, $k=1,2,3$, be three unit vectors in the equatorial plane at $120^\circ$ from one another, so that $\sum_{\imath\in\{x,y,z\}}\vec u_{\imath} = 0$ and $\sum_{\imath\in\{x,y,z\}}\tilde\Pi_{\mathrm{id},1}(\vec u_{\imath}) = \tfrac32 e_t$. Define</p>
+<p>Let $\vec u_{\imath}$, $k=1,2,3$, be three unit vectors in the equatorial plane at $120^\circ$ from one another, so that $\sum_{\imath\in\{x,y,z\}}\vec u_{\imath} = 0$ and $\sum_{\imath\in\{x,y,z\}}\tilde\Pi_{\mathrm{id},+}(\vec u_{\imath}) = \tfrac32 e_t$. Define</p>
 <p>$$
-\tilde{\mathcal E}_{\Psi,k} = \tfrac{2}{3}\,\tilde\Pi_{\mathrm{id},1}(\vec u_{\imath}), \qquad k=1,2,3 .
+\tilde{\mathcal E}_{\Psi,k} = \tfrac{2}{3}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\imath}), \qquad k=1,2,3 .
 $$</p>
 <p>Each $\tilde{\mathcal E}_{\Psi,k}$ is an effect — its coefficients are $a_t = \tfrac13$ and $|\vec a| = \tfrac13$, on the boundary of the interval — and they resolve the identity:</p>
 <p>$$
-\sum_{\imath\in\{x,y,z\}}\tilde{\mathcal E}_{\Psi,k} = \tfrac{2}{3}\sum_{\imath\in\{x,y,z\}}\tilde\Pi_{\mathrm{id},1}(\vec u_{\imath}) = \tfrac{2}{3}\cdot\tfrac{3}{2}e_t = e_t .
+\sum_{\imath\in\{x,y,z\}}\tilde{\mathcal E}_{\Psi,k} = \tfrac{2}{3}\sum_{\imath\in\{x,y,z\}}\tilde\Pi_{\mathrm{id},+}(\vec u_{\imath}) = \tfrac{2}{3}\cdot\tfrac{3}{2}e_t = e_t .
 $$</p>
-<p>The trine POVM has three outcomes, which no projective measurement of a qubit can have. For the three equally likely states $\tilde{Ϛ}_{\Psi,k} = \tilde\Pi_{\mathrm{id},1}(\vec u_{\imath})$, the probability of correctly identifying the state is</p>
+<p>The trine POVM has three outcomes, which no projective measurement of a qubit can have. For the three equally likely states $\tilde{Ϛ}_{\Psi,k} = \tilde\Pi_{\mathrm{id},+}(\vec u_{\imath})$, the probability of correctly identifying the state is</p>
 <p>$$
 P_{\mathrm{succ}} = \frac{1}{3}\sum_{\imath\in\{x,y,z\}}2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,k}\tilde{\mathcal E}_{\Psi,k}^{*})
 = \frac{1}{3}\sum_{\imath\in\{x,y,z\}}2\,\mathrm{Sc}\!\left(\tilde{Ϛ}_{\Psi,k}\,\tfrac23\tilde{Ϛ}_{\Psi,k}\right)
@@ -351,7 +351,7 @@ $$</p>
 <td>Naimark dilation</td>
 </tr>
 <tr>
-<td>$\tilde{\mathcal E}_{\Psi,k} = \tfrac23\tilde\Pi_{\mathrm{id},1}(\vec u_{\imath})$</td>
+<td>$\tilde{\mathcal E}_{\Psi,k} = \tfrac23\tilde\Pi_{\mathrm{id},+}(\vec u_{\imath})$</td>
 <td>Trine POVM</td>
 </tr>
 <tr>

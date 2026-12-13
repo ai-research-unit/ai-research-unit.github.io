@@ -94,15 +94,15 @@ $$</p>
 <p>$$
 \tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}}, \qquad 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}) = 1, \qquad \tilde\Pi_{\mathrm{id}}\geq0 .
 $$</p>
-<p>It is $\tilde\Pi_{\mathrm{id},1}(\vec u) = \tfrac12(e_t + i\vec u)$ for a unit vector $\vec u\in\mathbb{R}^3$, and its orthogonal complement is $\tilde\Pi_{\mathrm{id},2}(\vec u) = \tfrac12(e_t-i\vec u)$. The pair satisfies</p>
+<p>It is $\tilde\Pi_{\mathrm{id},+}(\vec u) = \tfrac12(e_t + i\vec u)$ for a unit vector $\vec u\in\mathbb{R}^3$, and its orthogonal complement is $\tilde\Pi_{\mathrm{id},-}(\vec u) = \tfrac12(e_t-i\vec u)$. The pair satisfies</p>
 <p>$$
-\tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2} = 0, \qquad \tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2} = e_t ,
+\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-} = 0, \qquad \tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t ,
 $$</p>
-<p>so $\{\tilde\Pi_{\mathrm{id},1}(\vec u),\tilde\Pi_{\mathrm{id},2}(\vec u)\}$ is a complete orthogonal family: an <strong>idempotent basis</strong> of the defining module. Every basis of the module arises this way, one basis for each direction $\vec u$ on the Bloch sphere; a basis is a pair of antipodal pure states.</p>
+<p>so $\{\tilde\Pi_{\mathrm{id},+}(\vec u),\tilde\Pi_{\mathrm{id},-}(\vec u)\}$ is a complete orthogonal family: an <strong>idempotent basis</strong> of the defining module. Every basis of the module arises this way, one basis for each direction $\vec u$ on the Bloch sphere; a basis is a pair of antipodal pure states.</p>
 <h3 id="the-normalised-hermitian-form-between-idempotents">The normalised Hermitian form between idempotents</h3>
 <p>For two directions $\vec u,\vec v$ the normalised Hermitian form of the positive idempotents, read as the scalar pairing, is</p>
 <p>$$
-2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},1}(\vec u)\tilde\Pi_{\mathrm{id},1}(\vec v)\bigr)
+2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u)\tilde\Pi_{\mathrm{id},+}(\vec v)\bigr)
 = \tfrac{1}{4}\cdot 2\,\mathrm{Sc}\bigl((e_t+i\vec u)(e_t+i\vec v)\bigr)
 = \tfrac{1}{4}\bigl(2 - 2\,\vec u\cdot\vec v\bigr)
 = \tfrac{1}{2}\bigl(1 - \vec u\cdot\vec v\bigr),
@@ -115,7 +115,7 @@ $$</p>
 <h3 id="the-three-coordinate-bases">The three coordinate bases</h3>
 <p>The algebra singles out three directions — the axes $\vec u_x,\vec u_y,\vec u_z$ of the imaginary units — and with them three idempotent bases:</p>
 <p>$$
-\mathcal{B}_{\imath} = \bigl\{\tilde\Pi_{\mathrm{id},1}(\vec u_{\imath}),\ \tilde\Pi_{\mathrm{id},2}(\vec u_{\imath})\bigr\}, \qquad k=1,2,3 .
+\mathcal{B}_{\imath} = \bigl\{\tilde\Pi_{\mathrm{id},+}(\vec u_{\imath}),\ \tilde\Pi_{\mathrm{id},-}(\vec u_{\imath})\bigr\}, \qquad k=1,2,3 .
 $$</p>
 <p>Explicitly, using $\tilde Q_x=i\vec e_x$, $\tilde Q_y=i\vec e_y$, $\tilde Q_z=i\vec e_z$,</p>
 <p>$$
@@ -157,7 +157,7 @@ $$</p>
 <h3 id="the-overlap-matrix">The overlap matrix</h3>
 <p>Arrange the six pure states as columns in the order</p>
 <p>$$
-\bigl(\tilde\Pi_{\mathrm{id},1}(\vec u_x),\tilde\Pi_{\mathrm{id},2}(\vec u_x),\tilde\Pi_{\mathrm{id},1}(\vec u_y),\tilde\Pi_{\mathrm{id},2}(\vec u_y),\tilde\Pi_{\mathrm{id},1}(\vec u_z),\tilde\Pi_{\mathrm{id},2}(\vec u_z)\bigr).
+\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u_x),\tilde\Pi_{\mathrm{id},-}(\vec u_x),\tilde\Pi_{\mathrm{id},+}(\vec u_y),\tilde\Pi_{\mathrm{id},-}(\vec u_y),\tilde\Pi_{\mathrm{id},+}(\vec u_z),\tilde\Pi_{\mathrm{id},-}(\vec u_z)\bigr).
 $$</p>
 <p>The matrix of overlaps read from the plain form $M_{ab} = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},a}\tilde\Pi_{\mathrm{id},b})$ has block structure in $2\times2$ blocks: the diagonal blocks are the identity (orthonormal within a basis), and the off-diagonal blocks are $\tfrac12 J$, where $J$ is the all-ones $2\times2$ matrix (unbiased across bases). Thus</p>
 <p>$$
@@ -175,7 +175,7 @@ $$</p>
 <h3 id="verification-for-the-qubit">Verification for the qubit</h3>
 <p>Let $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$ and let $r_{\imath} = \vec s_{\Psi}\cdot\vec u_{\imath}$. In basis $\mathcal{B}_{\imath}$ the two outcome probabilities are $p_\pm^{(k)} = \tfrac12(1\pm r_{\imath})$. The contribution of basis $k$ to the sum is</p>
 <p>$$
-p_+^{(k)}\tilde\Pi_{\mathrm{id},1}(\vec u_{\imath}) + p_-^{(k)}\tilde\Pi_{\mathrm{id},2}(\vec u_{\imath})
+p_+^{(k)}\tilde\Pi_{\mathrm{id},+}(\vec u_{\imath}) + p_-^{(k)}\tilde\Pi_{\mathrm{id},-}(\vec u_{\imath})
 = \tfrac12\bigl(e_t + i r_{\imath}\vec u_{\imath}\bigr),
 $$</p>
 <p>as follows by expanding the two terms. Summing over the three bases gives</p>
@@ -193,7 +193,7 @@ $$</p>
 <p>$$
 H(A) + H(B) \ \geq\ \log_2\frac{1}{c} = \log_2 2 = 1 \ \text{bit} .
 $$</p>
-<p>The bound is attained at the eigenstates of one of the two bases: for the eigenstate $\tilde\Pi_{\mathrm{id},1}(\vec u_x)$ of the first basis, the first measurement is certain, $H(A) = 0$, while the second measurement is uniform, $H(B) = h_2(\tfrac12) = 1$ bit, so the sum is exactly one bit. The algebra supplies the interpretation: the overlap of an idempotent of one basis with an idempotent of another is the normalised Hermitian form, read through the scalar part, $\tfrac12$, and a uniform two-outcome distribution carries exactly one bit. Two complementary bases therefore cannot both be known, and the minimum ignorance is one bit — the qubit cannot carry the information of two complementary observables at once. This is the entropic restatement of the algebraic fact that $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},s}(\vec u_j)\tilde\Pi_{\mathrm{id},s_2}(\vec u_{\imath})^{*}) = \tfrac12$ across bases.</p>
+<p>The bound is attained at the eigenstates of one of the two bases: for the eigenstate $\tilde\Pi_{\mathrm{id},+}(\vec u_x)$ of the first basis, the first measurement is certain, $H(A) = 0$, while the second measurement is uniform, $H(B) = h_2(\tfrac12) = 1$ bit, so the sum is exactly one bit. The algebra supplies the interpretation: the overlap of an idempotent of one basis with an idempotent of another is the normalised Hermitian form, read through the scalar part, $\tfrac12$, and a uniform two-outcome distribution carries exactly one bit. Two complementary bases therefore cannot both be known, and the minimum ignorance is one bit — the qubit cannot carry the information of two complementary observables at once. This is the entropic restatement of the algebraic fact that $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},s}(\vec u_j)\tilde\Pi_{\mathrm{id},s_2}(\vec u_{\imath})^{*}) = \tfrac12$ across bases.</p>
 <h3 id="the-frame-identity">The frame identity</h3>
 <p>Summing the idempotents of a complete set of bases gives a resolution of the identity that underlies the reconstruction formula below. Each basis resolves the identity on its own, $\sum_{s}\tilde\Pi_{\mathrm{id},s}(\vec u_{\imath}) = e_t$, so summing over the three bases gives</p>
 <p>$$
@@ -288,7 +288,7 @@ $$</p>
 <td>Idempotent basis</td>
 </tr>
 <tr>
-<td>$2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id},2}^{*})$</td>
+<td>$2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id},-}^{*})$</td>
 <td>Overlap of two idempotents, read in the Hermitian form</td>
 </tr>
 <tr>
@@ -296,7 +296,7 @@ $$</p>
 <td>Mutual unbiasedness</td>
 </tr>
 <tr>
-<td>$\mathcal{B}_{\imath} = \{\tilde\Pi_{\mathrm{id},1,2}(\vec u_{\imath})\}$</td>
+<td>$\mathcal{B}_{\imath} = \{\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\imath})\}$</td>
 <td>The three coordinate bases</td>
 </tr>
 <tr>

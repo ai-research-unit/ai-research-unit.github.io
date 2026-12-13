@@ -107,9 +107,9 @@ $$</p>
 <h3 id="the-spin-12-splitting">The Spin-1/2 Splitting</h3>
 <p>The observable $\tilde{H}_{\Psi,Z}$ has the spectral decomposition</p>
 <p>$$
-\tilde{H}_{\Psi,Z} = -\frac{f_{\mathrm{frq},L}}{2}\,\tilde\Pi_{\mathrm{id},1}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\,\tilde\Pi_{\mathrm{id},2}(\vec u),
+\tilde{H}_{\Psi,Z} = -\frac{f_{\mathrm{frq},L}}{2}\,\tilde\Pi_{\mathrm{id},+}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\,\tilde\Pi_{\mathrm{id},-}(\vec u),
 $$</p>
-<p>because $\sum_{\imath\in\{x,y,z\}}  u_{\imath}\tilde{S}_{\Psi,k}\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \pm\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},1,2}(\vec u)$ and $\tilde{H}_{\Psi,Z}\propto \sum_{\imath\in\{x,y,z\}} u_{\imath}\tilde{S}_{\Psi,k}$. The two eigenvalues are</p>
+<p>because $\sum_{\imath\in\{x,y,z\}}  u_{\imath}\tilde{S}_{\Psi,k}\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \pm\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ and $\tilde{H}_{\Psi,Z}\propto \sum_{\imath\in\{x,y,z\}} u_{\imath}\tilde{S}_{\Psi,k}$. The two eigenvalues are</p>
 <p>$$
 E_\pm = \pm\frac{f_{\mathrm{frq},L}}{2},
 $$</p>
@@ -117,7 +117,7 @@ $$</p>
 <p>$$
 \boxed{\;\delta E_{\mathrm{Zeeman}} =\frac{1}{2\pi}|\omega_L| =\frac{1}{2\pi}|\gamma|B\;},
 $$</p>
-<p>linear in the field and independent of its direction. The direction $\vec u$ enters only through the two eigenstates $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$: rotating the field rotates the eigenbasis on the Bloch sphere but leaves the two energy levels fixed. This is a clean algebraic statement: a scalar-free Hermitian element of $\mathbb{B}_{\Psi}$ has eigenvalues $\pm|\vec h_\Psi|$, and $|\vec h_\Psi|$ depends on the magnitude of the vector part alone.</p>
+<p>linear in the field and independent of its direction. The direction $\vec u$ enters only through the two eigenstates $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$: rotating the field rotates the eigenbasis on the Bloch sphere but leaves the two energy levels fixed. This is a clean algebraic statement: a scalar-free Hermitian element of $\mathbb{B}_{\Psi}$ has eigenvalues $\pm|\vec h_\Psi|$, and $|\vec h_\Psi|$ depends on the magnitude of the vector part alone.</p>
 <p>For an electron, $\gamma = -2\pi g_{e}\,\mu_{B}$ with $g_e\approx2.0023$; the two levels are separated by $\frac{1}{2\pi}|\omega_L| = g_e\mu_B B$. The magnitude of the splitting, and with it the numerical value of the gyromagnetic ratio, is external data: the algebra supplies the two-dimensional spectral structure and the isotropy, not the value of $\gamma$. The spin g-factor close to 2 is a relativistic (Dirac) result and belongs to the relativistic companion series; the orbital g-factor and the Landé factor for coupled $L$–$S$ systems belong to the companion article <em>Angular Momentum and Spin in Biquaternionic Form</em>.</p>
 <h3 id="the-g-tensor-and-anisotropy">The g-Tensor and Anisotropy</h3>
 <p>For a spin in a crystal or on a molecule, the magnetic coupling need not be isotropic: the response of the moment to the field is a tensor rather than a number. The most general linear coupling of a spin-1/2 to a magnetic field is</p>
@@ -155,8 +155,8 @@ $$</p>
 <p>$$
 \boxed{\;E_\pm = \pm\,dE\;},
 $$</p>
-<p>a <strong>linear</strong> Stark splitting. The eigenstates are $\tilde\Pi_{\mathrm{id},1,2}(\vec u_x)$, the equal superpositions of the two parity eigenstates, which carry opposite permanent dipole moments $\pm d$ along $\vec u_x$ and are therefore shifted linearly by the field. This is the situation of the hydrogen $n=2$ manifold, where the $2s$ and $2p$ states are degenerate and the Stark effect is linear; the degeneracy is what permits a permanent dipole moment to exist in the field direction.</p>
-<p>In the algebra the linear Stark effect is nothing but the spectral decomposition of a scalar-free Hermitian element with a vector part along the field axis: $\tilde{H}_{\Psi,S} = -dE\,i\vec e_x = -dE\,(\tilde\Pi_{\mathrm{id},1}(\vec u_x)-\tilde\Pi_{\mathrm{id},2}(\vec u_x))$, so the two eigenvalues are $\mp dE$ and the two eigenstates are the two idempotents of the field axis. The essential input is the degeneracy; without it the two idempotents are not degenerate and the linear splitting is modified, as the next subsection shows.</p>
+<p>a <strong>linear</strong> Stark splitting. The eigenstates are $\tilde\Pi_{\mathrm{id},\pm}(\vec u_x)$, the equal superpositions of the two parity eigenstates, which carry opposite permanent dipole moments $\pm d$ along $\vec u_x$ and are therefore shifted linearly by the field. This is the situation of the hydrogen $n=2$ manifold, where the $2s$ and $2p$ states are degenerate and the Stark effect is linear; the degeneracy is what permits a permanent dipole moment to exist in the field direction.</p>
+<p>In the algebra the linear Stark effect is nothing but the spectral decomposition of a scalar-free Hermitian element with a vector part along the field axis: $\tilde{H}_{\Psi,S} = -dE\,i\vec e_x = -dE\,(\tilde\Pi_{\mathrm{id},+}(\vec u_x)-\tilde\Pi_{\mathrm{id},-}(\vec u_x))$, so the two eigenvalues are $\mp dE$ and the two eigenstates are the two idempotents of the field axis. The essential input is the degeneracy; without it the two idempotents are not degenerate and the linear splitting is modified, as the next subsection shows.</p>
 <h3 id="quadratic-stark-and-the-polarizability">Quadratic Stark and the Polarizability</h3>
 <p>Now take a non-degenerate pair, with unperturbed splitting $f_{\mathrm{frq},0}$ and the same off-diagonal coupling,</p>
 <p>$$
@@ -296,7 +296,7 @@ $$</p>
 \tilde{H}_{\Psi,Z} = -\gamma B\,\tilde{S}_{\Psi}(\vec u) = -\frac{f_{\mathrm{frq},L}}{2}\,i\vec u,
 \qquad \omega_L = \gamma B,
 $$</p>
-<p>with the spectral decomposition $\tilde{H}_{\Psi,Z} = -\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},1}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},2}(\vec u)$ and linear, isotropic splitting $\delta E =\frac{1}{2\pi}|\omega_L| =\frac{1}{2\pi}|\gamma|B$. The field direction selects the eigenbasis $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$ and not the eigenvalues.</p>
+<p>with the spectral decomposition $\tilde{H}_{\Psi,Z} = -\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},+}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},-}(\vec u)$ and linear, isotropic splitting $\delta E =\frac{1}{2\pi}|\omega_L| =\frac{1}{2\pi}|\gamma|B$. The field direction selects the eigenbasis $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ and not the eigenvalues.</p>
 <p>The <strong>Stark coupling</strong> is off-diagonal in the energy basis, $\tilde{H}_{\Psi,S} = -E\,d\,i\vec e_x$ in a two-level truncation, and its effect depends on the degeneracy. For a degenerate pair it gives the linear Stark splitting $E_\pm = \pm Ed$, the exact spectrum of a scalar-free Hermitian element with the vector part along the field. For a non-degenerate pair with splitting $f_{\mathrm{frq},0}$ it gives $E_\pm = \pm\sqrt{(\frac{f_{\mathrm{frq},0}}{2})^2+(Ed)^2}$, whose expansion is the quadratic Stark shift</p>
 <p>$$
 \delta E_0 = -\frac{E^{2}\,d^{2}}{f_{\mathrm{frq},0}} = -\frac{1}{2}\alpha E^2,
