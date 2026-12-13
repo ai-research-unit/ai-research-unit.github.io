@@ -5,9 +5,21 @@
 
 In theoretical physics, progress often begins by finding the right algebraic setting — a single mathematical structure in which seemingly separate phenomena appear as complementary facets of one object. Standard physics treats special relativity and quantum mechanics in distinct formalisms: real four-vectors and Lorentzian intervals on one side, complex Hilbert spaces and Hermitian operators on the other. This programme begins with the observation that both structures already live inside a single eight-dimensional algebra, the biquaternions $\mathbb{B} = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{H}$, splitting cleanly into its anti-Hermitian material subspace $\mathbb{B}_\Phi$ and its Hermitian informational subspace $\mathbb{B}_\Psi$. Unifying the two sectors at the algebraic level does not alter their established predictions; instead, it puts causal geometry, spinor symmetries, quantum states, and measurement rules into a common language — exposing cross-sector links and structural constraints that remain hidden when the two theories are kept apart.
 
-## Core Hypothesis
+## The Starting Point: A Result about Biquaternions
 
-The central hypothesis of this programme is that the biquaternion algebra is not merely a convenient representation of known physics, but the underlying structure from which the familiar relativistic and quantum sectors arise. What is mathematics is stated as such: the algebra carries a definite form, a Lorentzian form and a positive cone, and those facts hold whatever the universe turns out to be. What is hypothesis is the further claim that this structure is the one nature uses. The universe that uses it is curved — that the base is a manifold with a metric is adopted, not derived, since the algebra supplies the copy at a point and nothing in it selects a metric on the base — and each of its points carries a flat tangent copy: the real tangent space there is the material sector $\mathbb{B}_\Phi$, its complexification is the **biquaternion algebra** $\mathbb{B} = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{H}$, and an element of that complexified tangent space is written as a biquaternionic coordinate
+The starting point is not a speculation but a result. It is possible to write both the equations of relativity and those of quantum physics in a single mathematical framework, the biquaternions $\mathbb{B} = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{H}$.
+
+This opens the door to a structural unification of relativity and quantum physics that departs from no empirical result.
+
+Using a common mathematical framework for both relativity and quantum physics makes calculations and theoretical research much easier and more convenient, including for AI agents. Moreover, a common framework exposes structural links that remain hidden when the two theories are kept apart.
+
+In essence, this rewriting is empirically equivalent to existing physics, which means it is fully compatible with the results of existing experiments. That said, it is possible to go further and develop new theories using this biquaternion framework.
+
+What is mathematics is stated as such: the algebra carries a definite form, a Lorentzian form and a positive cone, and those facts hold whatever the universe turns out to be.
+
+What is a hypothesis, and one claim only, is the further step: that nature uses this algebra — that the biquaternion structure is not merely a common language for the two theories but the structure the universe is made of.
+
+The universe that uses it is curved — that the base is a manifold with a metric is adopted, not derived, since the algebra supplies the copy at a point and nothing in it selects a metric on the base — and each of its points carries a flat tangent copy: the real tangent space there is the material sector $\mathbb{B}_\Phi$, its complexification is the **biquaternion algebra** $\mathbb{B} = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{H}$, and an element of that complexified tangent space is written as a biquaternionic coordinate
 
 $$
 \tilde{Q} = Q_t e_t + \vec Q = Q_t e_t + Q_x \vec e_x + Q_y \vec e_y + Q_z \vec e_z,
